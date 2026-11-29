@@ -18,9 +18,10 @@ test("Fuentes: dos campos de clave; con solo la de Gemini, la IA la usa sola y s
   await page.goto("/"); await page.click("nav [data-go=lib]"); await page.click("#aiDet > summary");
   await expect(page.locator("#keyIn")).toBeVisible(); await expect(page.locator("#gKeyIn")).toBeVisible();
   await expect(page.locator("#aiEstado")).toContainText("sin clave");
-  await page.fill("#gKeyIn", "sk-ant-mala"); await page.click("#gKeySave");
-  await expect(page.locator("#toast")).toContainText("AIza");
-  await page.fill("#gKeyIn", "AIzaPrueba123"); await page.click("#gKeySave");
+  await page.fill("#gKeyIn", "corta"); await page.click("#gKeySave");
+  await expect(page.locator("#toast")).toContainText("completa, sin espacios");
+  // las claves de Google no siempre empiezan por «AIza» (las nuevas, por ejemplo, empiezan por «AQ.»)
+  await page.fill("#gKeyIn", "AQ.Ab8RN6Jprueba1234567890xyz"); await page.click("#gKeySave");
   await expect(page.locator("#aiEstado")).toContainText("usa Gemini");
   expect(await page.evaluate(() => [proveedor(), !!getKey(), !!claveWeb()])).toEqual(["gemini", true, false]);
   await expect(page.locator('[data-prov="claude"]')).toBeDisabled();
@@ -31,7 +32,7 @@ test("Fuentes: dos campos de clave; con solo la de Gemini, la IA la usa sola y s
   await expect(page.locator("#aiEstado")).toContainText("usa Claude");
   expect(await page.evaluate(() => [proveedor(), !!claveWeb(), S.aiProv])).toEqual(["claude", true, "claude"]);
   // las claves no van a la copia de seguridad ni a S
-  expect(await page.evaluate(() => JSON.stringify(S).includes("AIza"))).toBe(false);
+  expect(await page.evaluate(() => JSON.stringify(S).includes("AQ.Ab8"))).toBe(false);
 });
 
 test("callForTool con Gemini: modelo Neon (Hydrogen si es ligero), clave en el encabezado y esquema de la herramienta", async ({ page }) => {
