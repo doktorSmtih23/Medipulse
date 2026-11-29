@@ -810,7 +810,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Férula de muñeca por 2 semanas y luego movilizar libremente",
         "Yeso que incluya el primer dedo por 2 a 3 meses",
-        "Cirugía inmediata en todos los casos",
+        "Cirugía inmediata con tornillo",
         "Vendaje elástico y analgésicos"
       ],
       "correct": 1,

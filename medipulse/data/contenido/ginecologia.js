@@ -435,7 +435,7 @@ MP_CONTENIDO.agregar({
         "Benznidazol desde ya, para evitar la transmisión congénita",
         "Nifurtimox en el tercer trimestre, cuando ya terminó la organogénesis",
         "No tratar en el embarazo; tratar al terminar la lactancia",
-        "No tratarla nunca, porque la fase crónica no tiene tratamiento"
+        "No tratarla, porque la fase crónica no tiene tratamiento"
       ],
       "correct": 2,
       "whyCorrect": "La infección crónica no justifica tratamiento durante el embarazo, por riesgos de teratogenicidad inciertos y efectos adversos. Se trata después de la lactancia exclusiva, y el recién nacido expuesto se sigue para confirmar o descartar la transmisión congénita, cuyo tratamiento precoz es altamente efectivo.",
@@ -856,7 +856,7 @@ MP_CONTENIDO.agregar({
       "topic": "Anticoncepción · Lactancia y acetato de medroxiprogesterona",
       "difficulty": "residencia",
       "src": "udea_gin26",
-      "vignette": "Mujer de 26 años, lactancia exclusiva, a las <span class='hy'>3 semanas posparto</span>. Pide la inyección trimestral de acetato de medroxiprogesterona. Según los criterios de la OMS 2025, ¿qué categoría tiene?",
+      "vignette": "Mujer de 26 años, lactancia exclusiva, a las <span class='hy'>3 semanas posparto</span>. Pide la inyección trimestral de acetato de medroxiprogesterona. Según los criterios médicos de elegibilidad de la OMS, ¿qué categoría tiene?",
       "options": [
         "Categoría 4: contraindicada",
         "Categoría 3: solo si no hay otra opción",
