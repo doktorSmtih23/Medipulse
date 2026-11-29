@@ -28,7 +28,7 @@ async function renderSrc(){
   const boton = (id, txt, clase = "btn sm") => `<button class="${clase}" id="${id}">${txt}</button>`;
   const botones = (s.apunte ? boton("srcLib", "📓 Ir a la libreta", "btn primary sm") : "")
     + boton("srcOpen", "📄 Abrir PDF") + boton("srcMeta", "✏️ Datos") + boton("srcVer", "⬆ Subir versión nueva")
-    + (getKey() ? boton("srcChk", "🔎 ¿Hay versión más nueva?") : "") + boton("srcPack", "📦 Exportar pack")
+    + (claveWeb() ? boton("srcChk", "🔎 ¿Hay versión más nueva?") : "") + boton("srcPack", "📦 Exportar pack")
     + `<button class="btn ghost sm" id="srcDel" style="color:var(--bad)">Eliminar</button>`;
   $("#srcHead").innerHTML = `<div class="row" style="gap:6px"><span class="tag">${tipo}</span>${badge(srcState(s.id))}</div>
     <h2 style="margin-top:8px;word-break:break-word">${esc(s.title)}</h2>

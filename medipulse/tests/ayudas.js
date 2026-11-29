@@ -40,6 +40,28 @@ async function simularIA(page, responder){
   return peticiones;
 }
 
+// Igual que simularIA, pero para Gemini: la respuesta es un JSON dentro de candidates[0].content.parts[0].text.
+// responder(body) devuelve {json} (respuesta buena), {status, msg} (error) o {json, fin: "MAX_TOKENS"}.
+async function simularGemini(page, responder){
+  const peticiones = [];
+  const cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "POST, OPTIONS"};
+  await page.route("https://generativelanguage.googleapis.com/**", async route => {
+    const req = route.request();
+    if (req.method() === "OPTIONS") return route.fulfill({status: 204, headers: cors});
+    const body = req.postDataJSON(); peticiones.push({url: req.url(), clave: req.headers()["x-goog-api-key"], body});
+    const r = await responder(body);
+    if (r.status) return route.fulfill({status: r.status, headers: {...cors, "content-type": "application/json"}, body: JSON.stringify({error: {message: r.msg || "simulado"}})});
+    await route.fulfill({status: 200, headers: {...cors, "content-type": "application/json"},
+      body: JSON.stringify({candidates: [{content: {parts: [{text: JSON.stringify(r.json)}]}, finishReason: r.fin || "STOP"}]})});
+  });
+  return peticiones;
+}
+async function abrirConGemini(page){
+  await page.goto("/");
+  await page.evaluate(() => localStorage.setItem("medipulse_gemini_key", "AIzaPrueba123"));
+  await page.reload();
+}
+
 async function abrirConClave(page){
   await page.goto("/");
   await page.evaluate(() => localStorage.setItem("medipulse_api_key", "sk-ant-prueba"));
@@ -56,4 +78,4 @@ async function subirPdf(page, archivo = PDF_PRUEBA){
 // Sin desplazamiento horizontal en la pantalla actual.
 const sinDesborde = page => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
-module.exports = { PDF_PRUEBA, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde };
+module.exports = { PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde };

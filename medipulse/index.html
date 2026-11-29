@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-title" content="MediPulse" />
 <!-- Política de seguridad (CSP): solo se ejecuta código de la app y del CDN de respaldo (jsdelivr); solo se conecta a
      Anthropic (IA con tu clave) y al servidor de la beta. El archivo único la quita (lleva sus scripts en línea). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.anthropic.com https://emcuteelhckkakzxxuvs.supabase.co https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdn.jsdelivr.net; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.anthropic.com https://generativelanguage.googleapis.com https://emcuteelhckkakzxxuvs.supabase.co https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdn.jsdelivr.net; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="icon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -243,7 +243,7 @@
       <div class="card">
         <h3>🔒 Cuida tu clave</h3>
         <ul class="small">
-          <li><b>Dónde se guarda:</b> solo en el navegador de este dispositivo. MediPulse solo la envía a Anthropic, nunca a otro servidor, y no la incluye en el respaldo que exportas.</li>
+          <li><b>Dónde se guarda:</b> solo en el navegador de este dispositivo. MediPulse solo la envía a su proveedor (Anthropic para la clave de Claude, Google para la de Gemini), nunca a otro servidor, y no la incluye en el respaldo que exportas.</li>
           <li><b>Quién puede verla:</b> cualquiera que use este navegador. No la guardes en una computadora compartida o pública.</li>
           <li><b>No la compartas</b> ni la pegues en chats, correos, capturas de pantalla o código. Quien la tenga puede gastar tu saldo.</li>
           <li><b>Si crees que alguien la vio:</b> en la Consola, entra a <b>API Keys</b>, elimínala y crea otra. La anterior deja de funcionar al instante.</li>
@@ -275,8 +275,8 @@
         <h3>Preguntas frecuentes</h3>
         <details><summary>¿Puedo usar mi suscripción de Claude Pro o Max?</summary><p class="small">No. La suscripción es para usar Claude en claude.ai y sus apps; la API se paga aparte, por uso.</p></details>
         <details><summary>¿Cuánto me va a costar al mes?</summary><p class="small">Depende de cuánto generes. Un uso típico (algunos PDF por semana y una revisión de vigencia al mes) suele quedar en pocos dólares. Con el límite del paso 3 nunca pagas más de lo que decides.</p></details>
-        <details><summary>¿Qué datos se envían a Anthropic?</summary><p class="small">Solo lo necesario para cada acción: el texto de las páginas que eliges de tu PDF, los nombres de tus fuentes o las preguntas que vas a actualizar. Tu progreso, tu racha y tus estadísticas nunca salen del dispositivo.</p></details>
-        <details><summary>¿Qué modelo usa la app?</summary><p class="small">Claude Opus 5.5, con respaldo automático a otro modelo si el primero no puede responder una solicitud.</p></details>
+        <details><summary>¿Qué datos se envían a Anthropic o a Google?</summary><p class="small">Solo lo necesario para cada acción: el texto de las páginas que eliges de tu PDF, los nombres de tus fuentes o las preguntas que vas a actualizar. Van a Anthropic si usas Claude y a Google si usas Gemini (en Fuentes eliges cuál). Tu progreso, tu racha y tus estadísticas nunca salen del dispositivo.</p></details>
+        <details><summary>¿Qué modelo usa la app?</summary><p class="small">Con Claude: Claude Opus 5.5 (según el nivel que elijas), con respaldo automático a otro modelo si el primero no puede responder. Con Gemini: Gemini Neon para analizar y generar, y Gemini Hydrogen para lo ligero.</p></details>
         <details><summary>¿La IA puede equivocarse?</summary><p class="small">Sí. Por eso nada entra a tu banco sin que lo revises, cada pregunta indica su fuente y página, y las preguntas actualizadas llevan la marca “verifícalo”.</p></details>
         <details><summary>¿Y si no quiero pagar nada?</summary><p class="small">No necesitas la clave. Puedes leer tus PDF, crear fichas a mano, ver las recomendaciones de la guía y traer preguntas de tu propia IA con «📥 Pegar de otra IA», gratis, y revisar la vigencia de las fuentes a mano con el botón 🔗 de cada una.</p></details>
       </div>
@@ -418,6 +418,7 @@
 <script src="js/recuerdo.js"></script>
 <script src="js/fichas-hy.js"></script>
 <script src="js/progreso.js"></script>
+<script src="js/gemini.js"></script>
 <script src="js/fuentes.js"></script>
 <script src="js/compromiso.js"></script>
 <script src="js/ia-costo.js"></script>

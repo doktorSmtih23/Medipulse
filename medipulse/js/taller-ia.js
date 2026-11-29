@@ -33,7 +33,7 @@ function estAuto(){
   const sel = autoSel(); if (!sel) { el.textContent = ""; return; }
   const chars = sel.pages.reduce((x,p)=>x+p.length, 0);
   if (chars > MAX_AI_CHARS) { el.innerHTML = `<span style="color:var(--bad)">El documento es muy largo para leerlo completo de una vez. Elige un tema del índice.</span>`; return; }
-  el.textContent = `${pagesLabel(sel)} · costo aprox. ${aiEstimateLine(chars, {outTokens: 12*400 + 6000})} (se cobra a tu cuenta de Anthropic).`;
+  el.textContent = `${pagesLabel(sel)} · costo aprox. ${aiEstimateLine(chars, {outTokens: 12*400 + 6000})} (${aiCobro()}).`;
 }
 function bindAuto(){
   $("#aCount").value = gen.aCount || "auto"; $("#aFocus").value = gen.aFocus || "";
@@ -130,9 +130,17 @@ function aiGenerateImage(dataUrl, ctx){
   return aiGenerate({nums: [ctx.page || 1], pages: [""]}, ctx.title || "", ask, dataUrl);
 }
 async function aiGenerate(sel, title, ask, imagen){
-  const Anthropic = await loadSDK();
-  const client = new Anthropic({apiKey: getKey(), dangerouslyAllowBrowser: true});
   const doc = sel.pages.map((p,i)=>`[pág. ${sel.nums[i]}]\n${p}`).join("\n\n");
+  const pedido = imagen ? `Imagen tomada de «${title.replace(/"/g,"'")}».\n\n${ask}${cur() ? dupYaExiste(cur().id) : ""}`
+    : (cur() && docInfo(cur().id) && docInfo(cur().id).danados ? NOTA_SIMBOLOS + "\n" : "") + ask + (cur() ? dupYaExiste(cur().id) : "");
+  let data;
+  if (proveedor() === "gemini") {
+    data = await geminiGenerar({system: GEN_SYSTEM, schema: genSchema(), parts: imagen
+      ? [{inlineData: {mimeType: "image/jpeg", data: imagen.split(",")[1]}}, {text: pedido}]
+      : [{text: `<documento titulo="${title.replace(/"/g,"'")}">\n${doc}\n</documento>`}, {text: pedido}]});
+  } else {
+  const Anthropic = await loadSDK();
+  const client = new Anthropic({apiKey: getKeyClaude(), dangerouslyAllowBrowser: true});
   let msg;
   const {params, level} = aiParams();
   const soltar = await pantallaEncendida();
@@ -144,9 +152,9 @@ async function aiGenerate(sel, title, ask, imagen){
       system: GEN_SYSTEM,
       messages: [{role: "user", content: imagen ? [
         {type: "image", source: {type: "base64", media_type: "image/jpeg", data: imagen.split(",")[1]}},
-        {type: "text", text: `Imagen tomada de «${title.replace(/"/g,"'")}».\n\n${ask}${cur() ? dupYaExiste(cur().id) : ""}`}] : [
+        {type: "text", text: pedido}] : [
         {type: "text", text: `<documento titulo="${title.replace(/"/g,"'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}},
-        {type: "text", text: (cur() && docInfo(cur().id) && docInfo(cur().id).danados ? NOTA_SIMBOLOS + "\n" : "") + ask + (cur() ? dupYaExiste(cur().id) : "")}]}]
+        {type: "text", text: pedido}]}]
     }, params));
     msg = await stream.finalMessage();
   } catch(e) { throw apiErr(Anthropic, e); }
@@ -155,7 +163,8 @@ async function aiGenerate(sel, title, ask, imagen){
   if (msg.stop_reason === "refusal") throw uerr("La IA no procesó este texto. Prueba con otras páginas.");
   if (msg.stop_reason === "max_tokens") throw uerr("La respuesta quedó incompleta. Pide menos preguntas o menos páginas.");
   const txt = msg.content.filter(b=>b.type==="text").map(b=>b.text).join("");
-  let data; try { data = JSON.parse(txt); } catch(e) { throw uerr("La respuesta de la IA no tuvo el formato esperado. Inténtalo de nuevo."); }
+  try { data = JSON.parse(txt); } catch(e) { throw uerr("La respuesta de la IA no tuvo el formato esperado. Inténtalo de nuevo."); }
+  }
   const fixPage = p => sel.nums.includes(+p) ? +p : sel.nums[0];
   const textoDoc = cur() && recCache[cur().id] ? recCache[cur().id].pages.join("\n") : sel.pages.join("\n");
   const citas = x => (Array.isArray(x.citas) ? x.citas : []).filter(c => c && okStr(c.texto)).slice(0, 3)

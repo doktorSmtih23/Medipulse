@@ -3,7 +3,9 @@
 // ===================================================================
 const KEY_API = "medipulse_api_key";
 let memKey = "";   // respaldo en memoria cuando el navegador no deja guardar
-function getKey(){ try { return localStorage.getItem(KEY_API) || memKey; } catch(e) { return memKey; } }
+function getKeyClaude(){ try { return localStorage.getItem(KEY_API) || memKey; } catch(e) { return memKey; } }
+// Clave del proveedor de IA en uso (Claude o Gemini, ver gemini.js): con ella la app sabe si hay IA disponible.
+function getKey(){ return claveActiva(); }
 function setKey(k){ memKey = k || ""; try { k ? localStorage.setItem(KEY_API, k) : localStorage.removeItem(KEY_API); } catch(e) {} }
 // Este archivo es el único que agrega o quita fuentes de S.sources; los demás usan estas dos funciones.
 const agregarFuente = s => { S.sources.push(s); return s; };
@@ -205,19 +207,30 @@ function renderLib(){
 }
 
 function renderAiBox(){
-  const k = getKey();
-  $("#aiEstado") && ($("#aiEstado").textContent = k ? "· clave guardada" : "· sin clave");
-  $("#aiBox").innerHTML = k
-    ? `<p class="small" style="margin:0">✓ Clave guardada en este dispositivo (termina en …${esc(k.slice(-4))}). Al generar desde un PDF puedes pedir <b>casos clínicos tipo examen</b> con explicación, perla y trampa.</p>
-       <div style="margin-top:10px">${aiLevelHTML()}</div>
-       <div class="row" style="margin-top:10px"><button class="btn ghost" id="keyDel" style="color:var(--bad)">Quitar clave</button><button class="btn ghost sm" data-go="guide">📖 Guía y solución de problemas</button></div>`
-    : `<p class="small" style="margin:0 0 10px">Sin IA puedes leer tus PDF, crear fichas a mano y ver las recomendaciones de la guía: gratis y sin internet. Con una clave de la API de Claude, la app además genera <b>fichas y casos clínicos tipo examen</b>.</p>
-       <label class="fld">Clave de API de Anthropic<input type="password" id="keyIn" placeholder="sk-ant-…" autocomplete="off"></label>
-       <div class="row" style="margin-top:10px"><button class="btn primary" id="keySave">Guardar clave</button></div>
-       <p class="xs muted" style="margin:10px 0 0">Se guarda solo en este navegador y solo se envía a la API de Anthropic. Se paga aparte de Claude Pro/Max, por uso. Antes de cada acción la app muestra cuánto costará, aproximadamente.</p>
-       <button class="btn sm" data-go="guide" style="margin-top:10px">📖 ¿No tienes clave? Guía paso a paso</button>`;
-  $("#keySave") && ($("#keySave").onclick = ()=>{ const v = $("#keyIn").value.trim(); if (!/^sk-ant-/.test(v)) return toast("La clave debe empezar con sk-ant-"); setKey(v); renderAiBox(); toast(CAN_STORE ? "Clave guardada ✓" : "Clave lista para esta sesión. En la vista previa no se guarda al cerrar."); });
-  $("#keyDel") && ($("#keyDel").onclick = ()=>{ if (confirm("¿Quitar la clave de este dispositivo?")) { setKey(""); renderAiBox(); } });
+  const kc = getKeyClaude(), kg = getKeyGemini(), prov = proveedor();
+  $("#aiEstado") && ($("#aiEstado").textContent = kc || kg ? `· clave guardada (usa ${nombreProveedor()})` : "· sin clave");
+  const guardada = (ids, quitar) => `<p class="small" style="margin:0">✓ Clave guardada en este dispositivo (termina en …${esc((ids === "g" ? kg : kc).slice(-4))}).</p>
+       <div class="row" style="margin-top:6px"><button class="btn ghost sm" id="${quitar}" style="color:var(--bad)">Quitar clave</button></div>`;
+  $("#aiBox").innerHTML = `${kc || kg ? "" : `<p class="small" style="margin:0 0 10px">Sin IA puedes leer tus PDF, crear fichas a mano y ver las recomendaciones de la guía: gratis y sin internet. Con una clave de Claude o de Gemini, la app además genera <b>fichas y casos clínicos tipo examen</b>.</p>`}
+    ${kc || kg ? `<div class="xs muted">Usar</div><div class="chips" id="aiProv" style="margin-bottom:10px">${[["claude", "Claude", kc], ["gemini", "Gemini", kg]].map(([k, n, tiene]) =>
+      `<button class="chip2${prov === k ? " on" : ""}" data-prov="${k}" aria-pressed="${prov === k}" ${tiene ? "" : "disabled"} title="${tiene ? "" : "Guarda primero su clave"}">${n}${tiene ? "" : " (sin clave)"}</button>`).join("")}</div>` : ""}
+    <div class="stack" style="gap:10px"><b class="small">Claude (Anthropic)</b>
+      ${kc ? guardada("c", "keyDel") : `<label class="fld">Clave de API de Anthropic<input type="password" id="keyIn" placeholder="sk-ant-…" autocomplete="off"></label>
+        <div class="row"><button class="btn primary" id="keySave">Guardar clave</button></div>
+        <p class="xs muted" style="margin:0">Se guarda solo en este navegador y solo se envía a la API de Anthropic. Se paga aparte de Claude Pro/Max, por uso. Antes de cada acción la app muestra cuánto costará, aproximadamente.</p>`}</div>
+    <div class="stack" style="gap:10px;margin-top:18px"><b class="small">Gemini (Google)</b>
+      ${kg ? guardada("g", "gKeyDel") : `<label class="fld">Clave de API de Gemini<input type="password" id="gKeyIn" placeholder="AIza…" autocomplete="off"></label>
+        <div class="row"><button class="btn primary" id="gKeySave">Guardar clave</button></div>
+        <p class="xs muted" style="margin:0">Se guarda solo en este navegador y solo se envía a Google al usar la IA. La versión gratuita tiene límites de uso: si se llenan o el servicio se cae, la app te lo avisa y puedes cambiar a Claude. No incluye la revisión de vigencia de guías, que usa la búsqueda web de Claude.</p>`}</div>
+    ${kc || kg ? `<div style="margin-top:14px">${aiLevelHTML()}</div>` : ""}
+    <div class="row" style="margin-top:10px"><button class="btn sm" data-go="guide">📖 ${kc || kg ? "Guía y solución de problemas" : "¿No tienes clave? Guía paso a paso"}</button></div>`;
+  const guardar = msg => { renderAiBox(); toast(CAN_STORE ? msg : "Clave lista para esta sesión. En la vista previa no se guarda al cerrar."); };
+  $("#keySave") && ($("#keySave").onclick = ()=>{ const v = $("#keyIn").value.trim(); if (!/^sk-ant-/.test(v)) return toast("La clave debe empezar con sk-ant-"); setKey(v); guardar("Clave guardada ✓"); });
+  $("#gKeySave") && ($("#gKeySave").onclick = ()=>{ const v = $("#gKeyIn").value.trim(); if (!/^AIza/.test(v)) return toast("La clave de Gemini debe empezar con AIza");
+    setKeyGemini(v); if (!getKeyClaude()) elegirProveedor("gemini"); guardar("Clave de Gemini guardada ✓"); });
+  $("#keyDel") && ($("#keyDel").onclick = ()=>{ if (confirm("¿Quitar la clave de Claude de este dispositivo?")) { setKey(""); renderAiBox(); } });
+  $("#gKeyDel") && ($("#gKeyDel").onclick = ()=>{ if (confirm("¿Quitar la clave de Gemini de este dispositivo?")) { setKeyGemini(""); renderAiBox(); } });
+  document.querySelectorAll("[data-prov]").forEach(b => b.onclick = () => { elegirProveedor(b.dataset.prov); renderAiBox(); toast("La IA usará " + nombreProveedor()); });
   bindAiLevel(renderAiBox);
 }
 
