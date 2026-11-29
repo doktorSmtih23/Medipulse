@@ -279,6 +279,8 @@ Reglas:
 - Una sola respuesta correcta y defendible; distractores plausibles, de longitud y estilo parecidos.
 - No agregues datos clínicos que contradigan la explicación. Si agregas un dato (laboratorio, imagen, antecedente), que sea coherente y realista.
 - Más difícil no es más largo: quita pistas obvias, exige integrar datos y discriminar entre opciones cercanas.
+- Reemplaza todo distractor que un médico general descarte sin saber el tema por uno competitivo (el valor de la guía anterior, el umbral de otra población, una conducta correcta en otro contexto). Quita coletillas que delatan ("como en adultos", "siempre", "nunca").
+- Quita del enunciado el año o la versión de la guía y cualquier frase que diga que algo cambió.
 - Exactamente ${n} opciones; "correct" es el índice (0 a ${n - 1}) de la correcta. Reparte la posición de la correcta.
 - Marca entre [[dobles corchetes]] los 2 a 4 datos clave del caso.
 - "porOpcion": una frase por opción, en el mismo orden: por qué es correcta o por qué no.
@@ -304,7 +306,7 @@ async function revisarVersion(box){
     const r = await callForTool({system: `Eres un revisor de preguntas del examen de residencia médica. Revisas una pregunta y señalas solo problemas reales:
 - "error": un dato médico incorrecto o desactualizado, o una respuesta marcada como correcta que no lo es.
 - "ambigua": más de una opción defendible, o ninguna correcta.
-- "pista": algo del enunciado o de las opciones que delata la respuesta sin razonar (la opción más larga, una palabra repetida, un dato patognomónico innecesario).
+- "pista": algo del enunciado o de las opciones que delata la respuesta sin razonar (la opción más larga, una palabra repetida, un dato patognomónico innecesario, el año o la versión de la guía en el enunciado, una coletilla como "como en adultos" o "siempre", o un distractor que cualquier médico general descarta sin conocer el tema, que deja la pregunta en una elección entre dos).
 - "estilo": redacción confusa, opciones heterogéneas o explicación que no coincide con la pregunta.
 Si no hay problemas, "veredicto" es "bien" y la lista puede quedar vacía. Máximo 6 observaciones, cada una en una frase concreta que diga qué cambiar. Español neutro, sin markdown.`,
       tools: [T_REVISION], label: "Revisar pregunta", user: preguntaTexto(v)}, "report_revision");

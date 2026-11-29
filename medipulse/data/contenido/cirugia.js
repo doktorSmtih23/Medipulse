@@ -601,7 +601,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Antibiótico oral por 10 días y control",
         "Baños de asiento, analgésicos y control",
-        "Fistulotomía en el mismo acto siempre",
+        "Fistulotomía en el mismo acto quirúrgico",
         "Drenaje quirúrgico del absceso"
       ],
       "correct": 3,
@@ -2686,7 +2686,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 38 años con epistaxis anterior recurrente; en la rinoscopia se ve el punto sangrante en el septo izquierdo y también vasos prominentes en el derecho. ¿Qué haces al cauterizar?",
       "options": [
         "Cauterizar ambos lados del septo en la misma sesión",
-        "Nunca cauterizar: solo taponamiento anterior",
+        "No cauterizar: solo taponamiento anterior",
         "Solo el lado que sangra, de preferencia eléctrica",
         "Usar solo nitrato de plata, que falla menos"
       ],

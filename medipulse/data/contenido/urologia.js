@@ -111,7 +111,7 @@ MP_CONTENIDO.agregar({
         "Dieta baja en calcio, menos de 400 mg al día",
         "Suspender todos los productos lácteos de por vida",
         "Calcio de 1 a 1,2 g al día, sin restringirlo",
-        "Calcio libre, pero solo en suplementos y nunca con comida"
+        "Calcio libre, pero solo en suplementos lejos de la comida"
       ],
       "correct": 2,
       "whyCorrect": "Restringir el calcio aumenta el riesgo: el calcio de la comida se une al oxalato en el intestino; si falta, se absorbe más oxalato y se excreta más por la orina. Se recomienda 1 a 1,2 g/día, sin restricción.",
@@ -312,7 +312,7 @@ MP_CONTENIDO.agregar({
       "src": "nrdp_litiasis26",
       "vignette": "Mujer de 44 años a quien le hicieron una <span class='hy'>ureteroscopia sin complicaciones</span> por un cálculo ureteral. Pregunta si es obligatorio dejarle catéter doble J. ¿Qué dice la evidencia?",
       "options": [
-        "Siempre se deja, durante al menos 6 semanas completas",
+        "Se deja de rutina, al menos 6 semanas completas",
         "Sin él aumentan las urgencias y reoperaciones",
         "El beneficio de dejarlo de rutina es incierto",
         "Solo se deja en los hombres"
@@ -509,7 +509,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 29 años con ITU recurrente tratada con éxito. Pregunta si un tratamiento más largo o un urocultivo de control evitarán nuevas infecciones. ¿Qué le dices?",
       "options": [
         "Sí: 14 días de antibiótico reducen la recurrencia",
-        "Sí: siempre se repite el cultivo al terminar",
+        "Sí: se repite el cultivo al terminar",
         "Alargar el tratamiento no reduce la recurrencia",
         "Necesita cistoscopia tras cada episodio"
       ],

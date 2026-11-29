@@ -334,7 +334,7 @@ MP_CONTENIDO.agregar({
       "topic": "Cardiología · Insuficiencia cardíaca",
       "difficulty": "residencia",
       "src": "esc_ic26",
-      "vignette": "Hombre de 68 años con disnea de esfuerzo progresiva y edema maleolar. NT-proBNP 1.200 pg/mL. El ecocardiograma muestra <span class='hy'>FEVI 45 %</span>. Según la guía ESC 2026 de insuficiencia cardíaca, ¿cómo se clasifica?",
+      "vignette": "Hombre de 68 años con disnea de esfuerzo progresiva y edema maleolar. NT-proBNP 1.200 pg/mL. El ecocardiograma muestra <span class='hy'>FEVI 45 %</span>. ¿Cómo se clasifica su insuficiencia cardíaca?",
       "options": [
         "Insuficiencia cardíaca con fracción de eyección reducida",
         "Insuficiencia cardíaca con fracción de eyección levemente reducida",
@@ -591,7 +591,7 @@ MP_CONTENIDO.agregar({
       "topic": "Neumología · NAC: duración del antibiótico",
       "difficulty": "basica",
       "src": "acin_nac26",
-      "vignette": "Según la guía colombiana de NAC 2026, ¿cuánto debe durar el antibiótico en un adulto con NAC no grave que mejora y está clínicamente estable?",
+      "vignette": "¿Cuánto debe durar el antibiótico en un adulto con NAC no grave que mejora y está clínicamente estable?",
       "options": [
         "3 días en total",
         "5 días en total",
@@ -913,7 +913,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Gestante de 28 semanas con disnea y taquicardia. Tiene <span class='hy'>criterios YEARS que sugieren TEP</span> y la <span class='hy'>radiografía de tórax es normal</span>. Requiere imagen. ¿Cuál es el estudio diagnóstico razonable?",
       "options": [
         "No hacer imágenes por el riesgo fetal y anticoagular empíricamente",
-        "Gammagrafía de perfusión de dosis baja, siempre",
+        "Gammagrafía de perfusión de dosis baja como primera imagen",
         "AngioTC de tórax de baja dosis de radiación",
         "Ecocardiograma para confirmar el diagnóstico"
       ],
@@ -2047,7 +2047,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Penicilina benzatínica 2,4 millones UI en dosis única hoy",
         "Penicilina benzatínica 2,4 millones UI semanal por 3 semanas",
-        "Penicilina cristalina IV por 14 días hospitalizada siempre",
+        "Penicilina cristalina IV por 14 días hospitalizada",
         "Doxiciclina 100 mg cada 12 horas por 7 días como primera línea"
       ],
       "correct": 1,
@@ -2647,7 +2647,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "No es exacerbación: debe durar más de 14 días",
         "Es exacerbación, pero hay que buscar neumonía y otras causas",
-        "Es exacerbación y siempre la causa una bacteria",
+        "Es exacerbación y requiere antibiótico por ser bacteriana",
         "No es exacerbación si no hay fiebre"
       ],
       "correct": 1,
@@ -2668,7 +2668,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: el empeoramiento de la exacerbación ocurre en pocos días, hasta 14; no debe durar más.",
         "Correcta: cumple la definición, y otras condiciones como la neumonía pueden simularla o empeorarla.",
-        "No: las causas más frecuentes son infecciones virales o bacterianas y la contaminación, no siempre una bacteria.",
+        "No: las causas más frecuentes son infecciones virales o bacterianas y la contaminación; no se asume una bacteria.",
         "No: la definición se basa en el empeoramiento de disnea, tos y esputo; no exige fiebre."
       ]
     },
@@ -2784,7 +2784,7 @@ MP_CONTENIDO.agregar({
         "Después de que fallen los primeros intentos de desfibrilación",
         "Antes de la primera descarga, para que el corazón responda mejor",
         "Al mismo tiempo que la primera descarga, sin pausar la RCP",
-        "Nunca: en la FV solo se usan antiarrítmicos y descargas"
+        "No se usa: en la FV bastan antiarrítmicos y descargas"
       ],
       "correct": 0,
       "whyCorrect": "En los adultos en paro con ritmo desfibrilable es razonable administrar la adrenalina después de que hayan fallado los primeros intentos de desfibrilación. Si la FV no responde a la desfibrilación, se puede considerar amiodarona o lidocaína.",
@@ -3488,9 +3488,9 @@ MP_CONTENIDO.agregar({
       "vignette": "Durante una RCP en un adulto de contextura promedio, el dispositivo de retroalimentación marca compresiones de <span class='hy'>7 cm</span> de profundidad, a 110 por minuto, y el reanimador se apoya en el tórax entre una y otra. ¿Qué le corriges?",
       "options": [
         "Unos 5 cm, sin pasar de 6, dejando reexpandir el tórax",
-        "Nada: más profundidad siempre da más flujo cerebral al paciente",
+        "Nada: más profundidad da más flujo cerebral al paciente",
         "Bajar la frecuencia a 80 por minuto para compensar la profundidad",
-        "Comprimir solo 3 cm, como en los niños, para evitar las fracturas"
+        "Comprimir solo 3 cm para evitar las fracturas costales"
       ],
       "correct": 0,
       "whyCorrect": "ILCOR recomienda comprimir aproximadamente 5 cm, evitar profundidades excesivas (más de 6 cm en un adulto promedio) y no apoyarse en el tórax entre compresiones para permitir su reexpansión completa. La frecuencia recomendada es de 100 a 120 por minuto, así que 110 está bien.",
@@ -3879,7 +3879,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "No: todavía falta demostrar la diseminación en el tiempo",
         "Sí: lesiones típicas en 4 de 5 localizaciones bastan",
-        "No: los criterios exigen siempre un segundo brote",
+        "No: los criterios exigen un segundo brote clínico",
         "Solo si las bandas oligoclonales salen positivas"
       ],
       "correct": 1,
@@ -4056,7 +4056,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 42 años al que, estudiando una cefalea, le encuentran una malformación arteriovenosa cerebral que nunca ha sangrado y no le da síntomas. ¿Qué es lo habitual?",
       "options": [
         "Resecarla pronto para evitar que llegue a sangrar",
-        "Embolizarla de rutina en todos los casos",
+        "Embolizarla de rutina para prevenir la ruptura",
         "No tratarla de rutina; decidir en equipo",
         "Radiocirugía inmediata sin más estudios"
       ],
@@ -4654,7 +4654,7 @@ MP_CONTENIDO.agregar({
         "Hiperventilación breve a PaCO2 30–35 mmHg",
         "PaCO2 menor de 25 mmHg hasta la cirugía",
         "Hiperventilación por 24 horas a 30 mmHg",
-        "No modificar la ventilación en ningún caso"
+        "Mantener la PaCO2 en 40 mmHg hasta la cirugía"
       ],
       "correct": 0,
       "whyCorrect": "La hiperventilación puede usarse como puente: un curso breve (menos de 2 horas) a PaCO2 de 30 a 35 mmHg mientras se da el tratamiento definitivo. Prolongarla produce vasoconstricción e isquemia cerebral.",
@@ -4675,7 +4675,7 @@ MP_CONTENIDO.agregar({
         "Correcta: curso breve (menos de 2 horas) a PaCO2 de 30 a 35 mmHg como puente.",
         "No: la meta es 30 a 35 mmHg; más baja aumenta el riesgo de isquemia.",
         "No: prolongarla produce vasoconstricción e isquemia cerebral.",
-        "No: un curso breve es una medida puente aceptada mientras llega el tratamiento definitivo."
+        "No: un curso breve de hiperventilación es una medida puente aceptada mientras llega el tratamiento definitivo."
       ]
     },
     {

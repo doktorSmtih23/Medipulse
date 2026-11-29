@@ -6,8 +6,8 @@
 // Niveles de dificultad: [clave, nombre, qué se le pide a la IA, para quién]. «avanzada» conserva su clave por las plantillas guardadas.
 const LEVELS = [["basica", "Básica", "conceptos y definiciones", "repaso de conceptos"],
   ["residencia", "Examen de residencia", "aplicación clínica y distractores plausibles", "quien prepara el examen"],
-  ["dificil", "Difícil", "distractores muy parecidos entre sí y datos que hay que integrar para decidir", "quien prepara el examen y ya domina lo básico"],
-  ["avanzada", "Especialista", "nivel de subespecialidad: detalles finos, matices y controversias", "residentes y especialistas"]];
+  ["dificil", "Difícil", "distractores muy parecidos entre sí (los cuatro competitivos) y datos que hay que integrar para decidir", "quien prepara el examen y ya domina lo básico"],
+  ["avanzada", "Especialista", "nivel de subespecialidad: detalles finos, matices y controversias; los cuatro distractores competitivos (p. ej. el umbral de la guía anterior o de otra población) y sin pistas en el enunciado", "residentes y especialistas"]];
 // La pestaña tiene dos secciones: «💎 Fichas» (la IA elige lo más relevante) y «🩺 Casos» (taller-casos.js).
 function renderAiTab(){
   const b = $("#gBody"), sub = gen.sub === "casos" ? "casos" : "fichas";
@@ -105,6 +105,8 @@ Reglas:
 - Fichas high-yield: "title" es el tema concreto de la ficha (que se entienda sin leer el documento); "badge" una etiqueta corta (p. ej. "Ensayo fase II", "Umbral", "Algoritmo"); "thresholds" de 2 a 4 datos clave, cada uno con "label" (qué es, corto) y "val" (el dato exacto: cifra, dosis, criterio, fármaco o resultado); "redFlag" la señal de alarma o el hallazgo que no se puede pasar por alto (vacío si no aplica); "trap" el error típico o el distractor favorito (vacío si no aplica); "relevance" de 1 a 5 según qué tan probable es que se pregunte en el examen o cambie la conducta clínica (5 = imprescindible); "why" una frase que explique por qué es high-yield.
 - Qué es high-yield: umbrales y puntos de corte, criterios diagnósticos, tratamiento de primera línea y dosis, contraindicaciones, banderas rojas, resultados principales de los estudios con sus cifras, y lo que cambió frente a la práctica o la guía anterior. No es high-yield: autores, financiación, detalles metodológicos menores, antecedentes históricos ni datos que no cambian decisiones.
 - La opción correcta no debe delatarse por ser la más larga ni la más detallada: escribe los distractores con el mismo nivel de detalle y deja la explicación para "whyCorrect".
+- Distractores competitivos: cada opción incorrecta debe poder elegirla un médico que estudió el tema pero no lo domina (el valor o la conducta de la guía anterior, el umbral de otra población o de otra edad, una conducta correcta en otro momento, una medida que mira un solo parámetro). Nada absurdo ni que se descarte sin saber el tema. Sin coletillas que delaten ("como en adultos", "siempre", "nunca", "en todos los casos").
+- El enunciado no da pistas: no nombres el año ni la versión de la guía ("según las guías de 2025", "la recomendación actual") ni digas que algo cambió; pregunta por la conducta en el paciente. Si el dato cambió frente a la guía anterior, usa el valor anterior como distractor.
 - "clase": la clave de la clase de caso que pidió el médico (por ejemplo "conducta" o "diferenciales"). Si no pidió clases, pon "otro".
 - No hagas preguntas sobre autores, revistas, financiación ni la estructura del documento, salvo que el médico lo pida.
 - "specialty" es la más cercana de la lista permitida; "area" es la especialidad o subespecialidad real del tema (p. ej. Neurología, Psiquiatría, Infectología, Dermatología).

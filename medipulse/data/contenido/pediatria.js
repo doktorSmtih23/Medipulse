@@ -1345,7 +1345,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Niño de 9 años con 10 días de tos seca, cefalea, malestar y febrícula; crépitos difusos bilaterales. Está estable y se maneja en casa. Se sospecha <span class='hy'>Mycoplasma pneumoniae</span>. ¿Qué indicas?",
       "options": [
         "Amoxicilina en dosis alta y control en 48 horas",
-        "Amoxicilina más azitromicina siempre juntas para cubrir todo",
+        "Amoxicilina más azitromicina juntas para cubrir todo",
         "Azitromicina sola, con prueba confirmatoria si hay",
         "Levofloxacino oral por 7 días por ser la mejor cobertura"
       ],
@@ -1478,7 +1478,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Hacerla ya, antes de iniciar cualquier antibiótico",
         "Diferirla hasta estabilizarlo; antibiótico ya",
-        "No hacerla nunca en neonatos por el riesgo de herniación",
+        "No hacerla en neonatos por el riesgo de herniación",
         "Hacerla solo si el hemocultivo sale negativo"
       ],
       "correct": 1,
@@ -1540,7 +1540,7 @@ MP_CONTENIDO.agregar({
       "src": "aap_ivu26",
       "vignette": "Niño de 2 años, no circuncidado, con su <span class='hy'>primera infección urinaria febril</span> por E. coli, que respondió bien. La ecografía renal y de vías urinarias es normal. ¿Pides cistouretrografía miccional?",
       "options": [
-        "Sí: siempre tras la primera IVU febril",
+        "Sí: es parte del estudio de la primera IVU febril",
         "No de rutina con ecografía normal",
         "Sí, y además gammagrafía DMSA",
         "Solo si la fiebre duró más de 24 horas"
@@ -2086,7 +2086,7 @@ MP_CONTENIDO.agregar({
       "src": "pai_jornada26",
       "vignette": "Niña de 11 años con <span class='hy'>lupus en tratamiento inmunosupresor</span>. Sus padres preguntan por la vacuna contra el VPH. ¿Qué esquema corresponde?",
       "options": [
-        "Una sola dosis, como en las niñas sanas",
+        "Una sola dosis, por su edad",
         "Dos dosis, a los 0 y 6 meses",
         "Tres dosis, a los 0, 2 y 6 meses",
         "No se aplica mientras esté inmunosuprimida"
@@ -2650,7 +2650,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Vena periférica del dorso de la mano",
         "Catéter venoso umbilical",
-        "Vía intraósea en la tibia, siempre de entrada",
+        "Vía intraósea en la tibia como primera opción",
         "Vía intramuscular en el muslo"
       ],
       "correct": 1,
@@ -2721,7 +2721,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Niño de 7 años con neumonía y <span class='hy'>empiema</span> que necesita drenaje. No tiene loculaciones extensas. El cirujano pregunta si hace una toracoscopia de entrada. ¿Qué sugiere IDSA 2026 como primera línea?",
       "options": [
         "Tubo de tórax con fibrinolíticos intrapleurales",
-        "Toracoscopia (VATS) de entrada en todos los casos",
+        "Toracoscopia (VATS) de entrada",
         "Solo antibiótico intravenoso, sin drenar el líquido",
         "Toracotomía abierta con decorticación inmediata"
       ],

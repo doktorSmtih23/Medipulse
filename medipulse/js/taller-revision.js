@@ -2,6 +2,21 @@
 // TALLER · REVISIÓN ANTES DE GUARDAR
 // ===================================================================
 // La revisión de lo propuesto (por la IA o sin ella) antes de guardarlo.
+// ---------- Pistas que delatan la respuesta (sin IA) ----------
+// Lo que un auditor de preguntas señala primero: el año o la versión de la guía en el enunciado (orienta hacia
+// «lo más nuevo»), coletillas absolutas o comparativas en una opción y la correcta mucho más larga que las demás.
+const PISTA_ANIO = /\b(gu[ií]as?|recomendaciones|consenso|criterios|actualizaci[oó]n)\b[^.?¿]{0,40}\b(19|20)\d{2}\b|\b(19|20)\d{2}\b[^.?¿]{0,25}\b(gu[ií]as?|recomendaciones|consenso|criterios|actualizaci[oó]n)\b/i;
+const PISTA_COLETILLA = /\b(como en (los |las )?(adultos|niños|ni[ñn]as|hombres|mujeres)|siempre(?! que)|nunca|en todos los casos|en ning[uú]n caso|de forma universal)\b/i;
+function pistasDe(q){
+  const out = [], ops = (q.options || []).map(String);
+  if (PISTA_ANIO.test(String(q.vignette || ""))) out.push("El enunciado nombra el año o la versión de la guía: orienta hacia la opción «más nueva». Pregunta por la conducta en el paciente y deja el valor anterior como distractor.");
+  ops.forEach((o, j) => { const m = o.match(PISTA_COLETILLA);
+    if (m) out.push(`La opción ${"ABCDE"[j]} dice «${m[0]}»: las coletillas absolutas o comparativas se descartan sin saber el tema.`); });
+  const L = ops.map(o => o.length), c = L[q.correct], otras = L.filter((_, j) => j !== q.correct);
+  if (otras.length && c > 1.3 * Math.max(...otras)) out.push("La correcta es mucho más larga que las demás: recórtala o iguala el detalle de los distractores.");
+  return out;
+}
+const pistasHTML = q => (p => p.length ? `<div class="note trap xs" style="margin:6px 0 0"><b>🙈 Posibles pistas</b><ul style="margin:4px 0 0;padding-left:18px">${p.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "")(pistasDe(q));
 // ---------- Revisión antes de guardar ----------
 // Vista previa de una ficha propuesta, tal como se verá en la app
 const hyPrevHTML = c => `<div class="hyprev" style="border-top-color:${SPEC_COLOR[c.specialty]||"var(--accent)"}">
@@ -49,7 +64,7 @@ function renderReview(){
         </div></div>` : `
       <div class="cand ${c.on?"":"off"}" id="cand${i}"><input type="checkbox" data-ci="${i}" ${c.on?"checked":""} aria-label="Incluir">
         <div style="min-width:0">
-          <div class="xs muted">${qtLabel(c.qtype)} · ${esc(c.specialty)}${c.area ? ` (${esc(c.area)})` : ""} · ${esc(c.topic)} · ${pagsTxt(c)}</div>${dupAvisoHTML(c._dup, "q")}
+          <div class="xs muted">${qtLabel(c.qtype)} · ${esc(c.specialty)}${c.area ? ` (${esc(c.area)})` : ""} · ${esc(c.topic)} · ${pagsTxt(c)}</div>${dupAvisoHTML(c._dup, "q")}${pistasHTML(c)}
           ${dupPliega(c, `${imgTag(c.img)}<p class="small" style="margin:6px 0">${esc(c.vignette)}</p>
           <ol type="A" class="small" style="margin:0;padding-left:22px">${c.options.map((o,j)=>`<li style="${j===c.correct?"color:var(--ok);font-weight:700":""}">${esc(o)}${j===c.correct?" ✓":""}</li>`).join("")}</ol>
           <p class="xs muted" style="margin:6px 0 0">${esc(c.whyCorrect)}</p>

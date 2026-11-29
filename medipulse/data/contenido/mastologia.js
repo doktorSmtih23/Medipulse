@@ -83,7 +83,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 58 años. La biopsia con aguja gruesa de una lesión mamográfica informa <span class='hy'>carcinoma lobulillar in situ pleomórfico</span>. ¿Qué conducta quirúrgica corresponde?",
       "options": [
         "Observación con una mamografía de control a los 6 meses",
-        "Solo quimioprevención, sin cirugía en ningún caso",
+        "Solo quimioprevención, sin cirugía",
         "Escisión diagnóstica sin importar el estado de los márgenes",
         "Escisión con margen negativo"
       ],
@@ -212,7 +212,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Sí, y si es normal se cancela la cirugía",
         "Sí, para decidir la extensión de la mastectomía",
-        "Sí, siempre se pide con toda atipia",
+        "Sí, se pide con toda atipia",
         "No: no es necesaria ni cambia la decisión"
       ],
       "correct": 3,
