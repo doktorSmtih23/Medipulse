@@ -219,14 +219,14 @@ function renderAiBox(){
         <div class="row"><button class="btn primary" id="keySave">Guardar clave</button></div>
         <p class="xs muted" style="margin:0">Se guarda solo en este navegador y solo se envía a la API de Anthropic. Se paga aparte de Claude Pro/Max, por uso. Antes de cada acción la app muestra cuánto costará, aproximadamente.</p>`}</div>
     <div class="stack" style="gap:10px;margin-top:18px"><b class="small">Gemini (Google)</b>
-      ${kg ? guardada("g", "gKeyDel") : `<label class="fld">Clave de API de Gemini<input type="password" id="gKeyIn" placeholder="AIza…" autocomplete="off"></label>
+      ${kg ? guardada("g", "gKeyDel") : `<label class="fld">Clave de API de Gemini<input type="password" id="gKeyIn" placeholder="Pega tu clave de Gemini" autocomplete="off"></label>
         <div class="row"><button class="btn primary" id="gKeySave">Guardar clave</button></div>
         <p class="xs muted" style="margin:0">Se guarda solo en este navegador y solo se envía a Google al usar la IA. La versión gratuita tiene límites de uso: si se llenan o el servicio se cae, la app te lo avisa y puedes cambiar a Claude. No incluye la revisión de vigencia de guías, que usa la búsqueda web de Claude.</p>`}</div>
     ${kc || kg ? `<div style="margin-top:14px">${aiLevelHTML()}</div>` : ""}
     <div class="row" style="margin-top:10px"><button class="btn sm" data-go="guide">📖 ${kc || kg ? "Guía y solución de problemas" : "¿No tienes clave? Guía paso a paso"}</button></div>`;
   const guardar = msg => { renderAiBox(); toast(CAN_STORE ? msg : "Clave lista para esta sesión. En la vista previa no se guarda al cerrar."); };
   $("#keySave") && ($("#keySave").onclick = ()=>{ const v = $("#keyIn").value.trim(); if (!/^sk-ant-/.test(v)) return toast("La clave debe empezar con sk-ant-"); setKey(v); guardar("Clave guardada ✓"); });
-  $("#gKeySave") && ($("#gKeySave").onclick = ()=>{ const v = $("#gKeyIn").value.trim(); if (!/^AIza/.test(v)) return toast("La clave de Gemini debe empezar con AIza");
+  $("#gKeySave") && ($("#gKeySave").onclick = ()=>{ const v = $("#gKeyIn").value.trim(); if (v.length < 20 || /\s/.test(v)) return toast("Pega la clave de Gemini completa, sin espacios");
     setKeyGemini(v); if (!getKeyClaude()) elegirProveedor("gemini"); guardar("Clave de Gemini guardada ✓"); });
   $("#keyDel") && ($("#keyDel").onclick = ()=>{ if (confirm("¿Quitar la clave de Claude de este dispositivo?")) { setKey(""); renderAiBox(); } });
   $("#gKeyDel") && ($("#gKeyDel").onclick = ()=>{ if (confirm("¿Quitar la clave de Gemini de este dispositivo?")) { setKeyGemini(""); renderAiBox(); } });
