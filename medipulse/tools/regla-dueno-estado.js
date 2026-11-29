@@ -24,7 +24,7 @@ const DUENOS = {
   estudio: "estudio",
   perlas: "hoy", metaMin: "hoy",
   lastBackup: "datos", backupSnooze: "datos", iosWarnOk: "datos",
-  aiSpend: "ia-costo", aiLevel: "ia-costo",
+  aiSpend: "ia-costo", aiLevel: "ia-costo", aiProv: "gemini",
   especialidades: "especialidades",
   recons: "reconstrucciones",
   exam: "estado"

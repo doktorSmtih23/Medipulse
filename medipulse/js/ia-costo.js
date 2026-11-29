@@ -34,6 +34,7 @@ function aiEstimate(chars, {light = false, web = false, outTokens = 5000} = {}){
   return ((chars / CHARS_PER_TOKEN + 1500) * L.inp + outTokens * L.out) / 1e6;
 }
 function aiEstimateLine(chars, opts){
+  if (proveedor() === "gemini") return `Gemini ${geminiModelo(opts && opts.light) === GEMINI_MODELOS.ligero ? "Hydrogen" : "Neon"}, gratis`;
   const lv = aiParams(opts || {}).level;
   return `≈ ${usd(aiEstimate(chars, opts))} · ${AI_LEVELS[lv].name}`;
 }
@@ -69,6 +70,7 @@ function aiSpendMonth(){ return (S.aiSpend || {})[todayKey().slice(0, 7)] || 0; 
 
 // Selector de nivel (en Fuentes, junto a la clave).
 function aiLevelHTML(){
+  if (proveedor() === "gemini") return `<p class="xs muted" style="margin:0">Con Gemini no hay niveles de costo: <b>Neon</b> analiza y genera, y <b>Hydrogen</b> hace las tareas ligeras. Es gratis, con límites de uso: si se llegan a llenar o el servicio se cae, la app solo te avisa.</p>`;
   return `<label class="fld">Nivel de la IA<select id="aiLevelSel">${Object.entries(AI_LEVELS).map(([k, L]) =>
     `<option value="${k}" ${aiLevel() === k ? "selected" : ""}>${L.name} · ${L.mname}</option>`).join("")}</select></label>
     <p class="xs muted" style="margin:6px 0 0">Equilibrado cuesta la mitad que Calidad máxima; Económico, unas 40 veces menos, con más riesgo de errores. Gastado este mes: <b>≈ ${usd(aiSpendMonth())}</b> (estimado; el valor exacto está en tu cuenta de Anthropic). <button class="linkbtn" data-go="ahorro">💸 Cómo gastar menos</button></p>`;

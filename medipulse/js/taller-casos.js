@@ -138,7 +138,7 @@ function casosEstimar(){
   if (!c.sel) { el.innerHTML = `<span style="color:var(--bad)">No encuentro el texto en este dispositivo. Vuelve a agregar la fuente.</span>`; return; }
   const chars = c.sel.pages.reduce((x, p) => x + p.length, 0), n = casosTotal(c);
   if (chars > MAX_AI_CHARS) { el.innerHTML = `<span style="color:var(--bad)">Es demasiado texto para una sola vez. Elige un tema del índice.</span>`; return; }
-  el.textContent = `${n} caso${n === 1 ? "" : "s"} · costo aprox. ${aiEstimateLine(chars, {outTokens: n * 700 + 4000})} (se cobra a tu cuenta de Anthropic).`;
+  el.textContent = `${n} caso${n === 1 ? "" : "s"} · costo aprox. ${aiEstimateLine(chars, {outTokens: n * 700 + 4000})} (${aiCobro()}).`;
 }
 function bindCasos(){
   const box = $("#casosBox"); if (!box) return;

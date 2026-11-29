@@ -12,7 +12,7 @@ Este repositorio contiene **MediPulse** (`medipulse/`), una app web de estudio p
 2. **Un cambio, un módulo** cuando se pueda. Cada PR dice qué módulo toca y por qué.
 3. **Sin frameworks ni paso de compilación.** HTML, CSS y JavaScript planos, cargados con `<script src>` clásicos.
 4. **Funciona sin internet.** Nada de CDNs nuevos: las librerías van en `medipulse/vendor/`. Las únicas funciones que necesitan red son las de IA.
-5. **Los datos del usuario se quedan en su dispositivo** (`localStorage` e IndexedDB). No se envían a ningún servidor propio ni de terceros, salvo el texto que el usuario manda a la API de Claude al usar la IA y, en la beta, **el correo con el que inicia sesión** (Supabase Auth, ver `medipulse/SERVIDOR.md`). La cuenta solo controla quién entra; no guarda datos de estudio.
+5. **Los datos del usuario se quedan en su dispositivo** (`localStorage` e IndexedDB). No se envían a ningún servidor propio ni de terceros, salvo el texto que el usuario manda a la API de Claude o a la de Gemini (Google) al usar la IA, según el proveedor que elija en Fuentes, y, en la beta, **el correo con el que inicia sesión** (Supabase Auth, ver `medipulse/SERVIDOR.md`). La cuenta solo controla quién entra; no guarda datos de estudio.
 6. **Contenido médico verificable:** cada caso, tarjeta y ficha cita su fuente (`src`); no se inventan cifras; se usa la versión vigente de las guías.
 
 ## Cómo trabaja el autor (léelo antes de proponer o entregar)
@@ -80,6 +80,7 @@ Los scripts se cargan **en este orden** (ver el final de `index.html`). Comparte
 | `js/taller-casos.js` | Taller · «🩺 Casos de este documento»: tipos de caso según la clase de documento (guía, revisión, estudio), cantidades propuestas con lo que se encuentra sin IA (recomendaciones por grado, resultados con cifras; solo los conteos que existen), partes del índice a cubrir y plantillas |
 | `js/taller-leer.js` | Taller · leer y crear: el PDF tal cual, búsqueda, selección, recorte y capturas para armar fichas |
 | `js/taller-revision.js` | Taller · revisión de lo propuesto antes de guardarlo |
+| `js/gemini.js` | IA con Gemini (opcional, convive con Claude): clave (`medipulse_gemini_key`), proveedor en uso (`proveedor`, `claveActiva`, `claveWeb`), modelos Neon/Hydrogen, errores en español (límite, caída, clave) y `geminiGenerar`. Va antes de `fuentes.js` |
 | `js/vigencia.js` | Llamadas a la API de Claude (`callForTool`, `apiErr`), revisión de vigencia y actualización de ítems |
 | `js/analisis.js` | Analizar un documento: visor de la página original, mapa por capítulos, auditoría MBE, revisión de tema y pase de revista |
 | `js/perfil.js` | Enfoque de estudio por tipo de pregunta (`FOCUS`, `qKind`, `focusLine`) y diagnóstico rápido |
@@ -123,7 +124,8 @@ Para ver la app en un visor que abre un solo HTML (por ejemplo, el panel de arch
 - **Seguridad:** todo texto que venga del usuario, de un PDF, de un pack o de la IA se escapa con `esc()` antes de ponerlo en `innerHTML`. Prohibido `eval`, `new Function` o insertar HTML recibido sin limpiar (ver `sanitizeVig`).
 - **Nunca** escribir claves de API ni secretos en el código. La clave la guarda cada usuario en su navegador (`medipulse_api_key`).
 - **Compatibilidad de datos:** no cambies la clave de `localStorage` ni el significado de campos existentes de `S`; si agregas campos, ponles valor por defecto en `BLANK()`, y añádelos al respaldo y al borrado de progreso si corresponde.
-- **IA:** modelo `claude-opus-5-5`, con `fallbacks: "default"`. Las respuestas se piden con esquema JSON (`output_config.format`) o con herramienta `strict`. Todo lo que genera la IA pasa por una revisión del usuario antes de guardarse y queda marcado como generado con IA.
+- **IA con dos proveedores que conviven** (`js/gemini.js`): el usuario guarda la clave de Claude, la de Gemini o las dos, y elige «Usar: Claude / Gemini» en Fuentes (`S.aiProv`; `proveedor()` decide, `getKey()` es la clave del proveedor en uso y `claveWeb()` solo existe con Claude). Toda llamada pasa por `callForTool` o `aiGenerate`, que se desvían a `geminiGenerar` (modelos en `GEMINI_MODELOS`: `gemini-4-neon` para lo pesado y `gemini-4-hydrogen` para lo ligero o el nivel Económico). Gemini es gratis y con límites: no se estima costo; si se llena el límite o el servicio se cae, solo se informa (nunca cambia de proveedor por su cuenta). Lo que usa la búsqueda web de Claude (vigencia de guías) no está con Gemini. Las pruebas simulan Gemini con `simularGemini` (`tests/ayudas.js`).
+- **IA con Claude:** modelo `claude-opus-5-5`, con `fallbacks: "default"`. Las respuestas se piden con esquema JSON (`output_config.format`) o con herramienta `strict`. Todo lo que genera la IA pasa por una revisión del usuario antes de guardarse y queda marcado como generado con IA.
 - **Interfaz:** primero celular (sin desplazamiento horizontal a 360 px), colores solo con variables de `app.css`, textos en español neutro y con verbos que dicen qué pasa.
 - **Caché:** cada cambio sube la versión de `CACHE` en `sw.js` (`medipulse-vN`).
 

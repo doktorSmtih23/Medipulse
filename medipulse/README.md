@@ -52,7 +52,7 @@ Al abrirla eliges cómo te sientes y la app arma la sesión:
 Los datos se guardan solo en el dispositivo: el progreso en `localStorage` y los PDF en IndexedDB. El respaldo exportado no incluye los PDF ni la clave de API.
 
 ## Clave de API (opcional)
-Las funciones con IA usan la clave de API de Claude del propio usuario. Guía paso a paso para obtenerla, costos, seguridad y solución de problemas: **[GUIA_CLAVE_API.md](GUIA_CLAVE_API.md)** (también dentro de la app: Fuentes → Generación con IA → 📖 Guía paso a paso).
+Las funciones con IA usan la clave de API del propio usuario: de Claude, de Gemini (gratis, con límites de uso) o las dos, y en Fuentes elige cuál usar. Guía paso a paso para obtenerla, costos, seguridad y solución de problemas: **[GUIA_CLAVE_API.md](GUIA_CLAVE_API.md)** (también dentro de la app: Fuentes → Generación con IA → 📖 Guía paso a paso).
 
 ## Archivos de terceros (`vendor/`)
 - `pdf.min.mjs`, `pdf.worker.min.mjs`: pdf.js 4.10.38, versión legacy (Mozilla, licencia Apache 2.0; `LICENSE-pdfjs`).

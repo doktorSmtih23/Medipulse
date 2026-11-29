@@ -32,9 +32,13 @@ function apiErr(A, e){
 // Maneja pause_turn de la búsqueda web reenviando la respuesta tal cual.
 // El modelo depende del nivel elegido (ia-costo.js); el costo de toda la acción se registra al final.
 async function callForTool({system, tools, user, light = false, label = "IA"}, toolName){
-  const A = await loadSDK();
-  const client = new A({apiKey: getKey(), dangerouslyAllowBrowser: true});
   const web = tools.some(t => t.type && t.type.startsWith("web_search"));
+  if (proveedor() === "gemini") {
+    if (web) throw uerr("Esta función usa la búsqueda web de Claude. Elige Claude en Fuentes → Generación con IA para usarla.");
+    return geminiGenerar({system, parts: geminiPartes(user), schema: tools.find(t => t.name === toolName).input_schema, light});
+  }
+  const A = await loadSDK();
+  const client = new A({apiKey: getKeyClaude(), dangerouslyAllowBrowser: true});
   const {params, level} = aiParams({light, web});
   const messages = [{role: "user", content: user}], usage = {};
   const soltar = await pantallaEncendida();
@@ -171,7 +175,7 @@ function renderChkTop(){
   if (!chkSel) chkSel = new Set(all.filter(s=>needsCheck(s.id)).map(s=>s.id));
   const n = chkSel.size;
   const prevStatus = $("#chkStatus") ? $("#chkStatus").innerHTML : "";
-  $("#chkTop").innerHTML = getKey() ? `
+  $("#chkTop").innerHTML = claveWeb() ? `
     <p class="small" style="margin:0">Claude busca en la web (sitio oficial, revista, PubMed) si hay una edición o actualización más reciente de cada fuente seleccionada y resume qué cambió. Después puedes actualizar las preguntas afectadas.</p>
     <div class="row" style="gap:6px"><span class="xs muted">Seleccionar:</span><button class="btn sm" data-sel="pend">Pendientes</button><button class="btn sm" data-sel="all">Todas</button><button class="btn sm" data-sel="none">Ninguna</button></div>
     <div class="xs muted">${n} seleccionada${n===1?"":"s"} · costo aprox. US$${(Math.ceil(n/5)*0.25).toFixed(2)} (incluye las búsquedas web) · ~1 min por cada 5 fuentes</div>
@@ -195,12 +199,12 @@ function rowHTML(s){
   }
   if (c && c.note) det += `<div class="xs muted" style="margin-top:4px">${esc(c.note)}</div>`;
   let acts = "";
-  if (st === "outdated") acts += `${getKey() && n ? `<button class="btn primary sm" data-rev="${s.id}">Actualizar ${n} ítems con IA</button>` : ""}<button class="btn sm" data-upnew="${s.id}">⬆ Subir PDF de la nueva versión</button><button class="btn ghost sm" data-dis="${s.id}">Ignorar aviso</button>`;
+  if (st === "outdated") acts += `${claveWeb() && n ? `<button class="btn primary sm" data-rev="${s.id}">Actualizar ${n} ítems con IA</button>` : ""}<button class="btn sm" data-upnew="${s.id}">⬆ Subir PDF de la nueva versión</button><button class="btn ghost sm" data-dis="${s.id}">Ignorar aviso</button>`;
   if (st === "adopted" && c.replacedBy) acts += `<button class="btn sm" data-open="${c.replacedBy}">Abrir la nueva versión</button>`;
   acts += `<a class="btn ghost sm" href="${searchUrl(s)}" target="_blank" rel="noopener">🔗 Buscar</a>`;
   if (st !== "current") acts += `<button class="btn ghost sm" data-man="${s.id}|current">Marcar vigente</button>`;
   if (st !== "outdated" && st !== "adopted") acts += `<button class="btn ghost sm" data-man="${s.id}|outdated">Marcar desactualizada</button>`;
-  return `<div class="srcitem"><input type="checkbox" data-cs="${s.id}" ${chkSel.has(s.id)?"checked":""} ${getKey()?"":"hidden"} aria-label="Seleccionar" style="flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--accent)">
+  return `<div class="srcitem"><input type="checkbox" data-cs="${s.id}" ${chkSel.has(s.id)?"checked":""} ${claveWeb()?"":"hidden"} aria-label="Seleccionar" style="flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--accent)">
     <div style="flex:1;min-width:0"><div class="small" style="word-break:break-word"><b>${s.builtin ? "" : "📄 "}${esc(s.t)}</b></div>
       <div class="row xs muted" style="gap:6px;margin-top:4px">${badge(st)}<span>${esc(s.r)}</span>${c ? `<span>· revisada el ${fmtDate(c.at)}${c.by==="manual"?" (a mano)":""}</span>` : ""}<span>· ${n} ítems</span></div>
       ${det}<div class="row" style="margin-top:8px;gap:6px">${acts}</div></div></div>`;
@@ -426,8 +430,8 @@ function renderSrcBanner(){
   let html = "";
   const stale = [["q",S.userQ],["c",S.userC],["h",S.userH]].reduce((a,[k,arr])=>a + arr.filter(o=>o.src===s.id && o.stale && !S.hidden[k+o.id]).length, 0);
   if (stale) html += `<div class="card stack" style="border-color:var(--warn)">
-      <p class="small" style="margin:0"><b>⚠ ${stale} ítem${stale===1?"":"s"} son de la versión anterior de este PDF.</b> ${getKey() ? `Claude puede compararlos con las págs. ${gen.from}–${gen.to} de la versión nueva (cambia el rango en la pestaña 🤖 del taller) y proponer correcciones.` : "Revísalos, o archívalos y genera preguntas nuevas."}</p>
-      <div class="row" style="gap:6px">${getKey() ? `<button class="btn primary sm" id="stRev">Revisar con IA</button>` : ""}<button class="btn sm" id="stKeep">Mantener todos</button><button class="btn ghost sm" id="stArch" style="color:var(--bad)">Archivar todos</button></div></div>`;
+      <p class="small" style="margin:0"><b>⚠ ${stale} ítem${stale===1?"":"s"} son de la versión anterior de este PDF.</b> ${claveWeb() ? `Claude puede compararlos con las págs. ${gen.from}–${gen.to} de la versión nueva (cambia el rango en la pestaña 🤖 del taller) y proponer correcciones.` : "Revísalos, o archívalos y genera preguntas nuevas."}</p>
+      <div class="row" style="gap:6px">${claveWeb() ? `<button class="btn primary sm" id="stRev">Revisar con IA</button>` : ""}<button class="btn sm" id="stKeep">Mantener todos</button><button class="btn ghost sm" id="stArch" style="color:var(--bad)">Archivar todos</button></div></div>`;
   if (s.replaces && SRC_BY_ID[s.replaces]) {
     const old = SRC_BY_ID[s.replaces], n = countItems(s.replaces);
     html += `<div class="card small">📌 Esta es la versión nueva de <b>${esc(old.t)}</b> (${esc(old.r)}). Genera preguntas aquí abajo.${n ? `<div class="row" style="margin-top:8px;gap:6px"><span>Los ${n} ítems incluidos de la versión anterior siguen en tu banco.</span><button class="btn sm" id="oldArch">Archivarlos</button></div>` : ""}</div>`;
