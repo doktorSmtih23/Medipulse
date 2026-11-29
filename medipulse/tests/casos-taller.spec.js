@@ -70,7 +70,9 @@ test("crear casos: la petición pide cada clase con su cantidad, sin fichas, y c
   await abrirCasos(page, "REV");
   await page.click("#cGo");
   await expect(page.locator("#candList")).toBeVisible();
-  const pide = peticiones.at(-1).messages[0].content.map(b => b.text).join("\n");
+  await expect(page.locator("#cStatus .spin")).toHaveCount(0);
+  // Se piden en tandas de hasta 6: entre todas están todas las clases pedidas
+  const pide = peticiones.map(p => p.messages[0].content.map(b => b.text).join("\n")).join("\n");
   expect(pide).toContain("Genera solo casos");
   expect(pide).toContain('de clase "diferenciales"');
   expect(pide).not.toContain('de clase "nohacer"');
@@ -139,4 +141,37 @@ test("estilo de examen: se elige de las reconstrucciones, reparte los casos como
   const pide = peticiones.at(-1).messages[0].content.map(b => b.text).join("\n");
   expect(pide).toContain("Estilo del examen UdeA 2026");
   expect(pide).toContain("nunca de los ejemplos");
+});
+
+test("30 casos se piden en tandas de hasta 6 (ninguna respuesta llega al máximo de la IA) y cada tanda sabe lo que ya se creó", async ({ page }) => {
+  await abrirCasos(page, "REV");
+  for (const [k, v] of [["conducta", 15], ["diferenciales", 15], ["diagnostico", 0], ["datos", 0]]) {
+    await page.fill(`[data-ccant="${k}"]`, String(v)); await page.locator(`[data-ccant="${k}"]`).dispatchEvent("change"); }
+  const n = await page.evaluate(() => casosTotal(gen.casos));
+  await expect(page.locator("#cEst")).toContainText(`en ${Math.ceil(n / 6)} tandas de hasta 6`);
+  const antes = peticiones.length;
+  await page.click("#cGo");
+  await expect(page.locator("#candList")).toBeVisible();
+  await expect(page.locator("#cStatus .spin")).toHaveCount(0, {timeout: 30_000});
+  await expect.poll(() => peticiones.length - antes).toBe(Math.ceil(n / 6));
+  const pedidos = peticiones.slice(antes).map(p => p.messages[0].content.map(b => b.text).join("\n"));
+  const cuantos = t => [...t.matchAll(/- (\d+) de clase/g)].reduce((a, m) => a + +m[1], 0);
+  expect(pedidos.map(cuantos).every(x => x <= 6)).toBe(true);
+  expect(pedidos.map(cuantos).reduce((a, b) => a + b, 0)).toBe(n);
+  expect(pedidos[0]).not.toContain("Ya creaste casos");
+  expect(pedidos[1]).toContain("Ya creaste casos sobre estos temas");
+  expect(pedidos[1]).toContain("Parkinson · Diferenciales");
+});
+
+test("si una tanda falla, se conservan los casos de las anteriores y se dice qué pasó", async ({ page }) => {
+  let llamadas = 0;
+  errores.splice(0); page.removeAllListeners("console"); page.removeAllListeners("pageerror");
+  page.on("pageerror", e => errores.push(e.message));   // el 400 simulado sale en la consola como recurso fallido: es esperado
+  await page.unrouteAll({behavior: "ignoreErrors"});
+  await simularIA(page, () => (++llamadas === 2 ? {status: 400} : {json: CASOS}));
+  await abrirCasos(page, "REV");
+  await page.fill('[data-ccant="diferenciales"]', "10"); await page.locator('[data-ccant="diferenciales"]').dispatchEvent("change");
+  await page.click("#cGo");
+  await expect(page.locator("#cStatus")).toContainText("Se conservan los 2 casos de las tandas anteriores", {timeout: 60_000});
+  await expect(page.locator("#candList .cand")).toHaveCount(2);
 });

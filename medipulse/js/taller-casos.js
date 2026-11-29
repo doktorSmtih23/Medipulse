@@ -89,6 +89,16 @@ function casosEstado(){
 const nivelTxt = k => { const l = LEVELS.find(x => x[0] === k) || LEVELS[1]; return `<b>${l[1]}:</b> ${esc(l[2])}. Para ${esc(l[3])}.`; };
 // Topes: por tipo, y por vez (la respuesta de la IA tiene un largo máximo: unos 700 tokens por caso).
 const CASOS_MAX_TIPO = 20, CASOS_MAX = 30;
+// Se piden en tandas: cada caso (con explicación, análisis por opción y citas) ocupa unos 1.000 tokens, y una
+// sola respuesta con 30 superaba el máximo de la IA: se cortaba, se perdía todo y se cobraba igual. Con tandas
+// de 6, cada respuesta queda muy por debajo del límite, lo ya creado se conserva si una tanda falla y el
+// documento se relee desde la caché (~10 % del costo de lectura).
+const CASOS_TANDA = 6;
+function casosTandas(c){
+  const cola = c.tipos.flatMap(x => Array(c.cant[x.k] || 0).fill(x.k)), out = [];
+  for (let i = 0; i < cola.length; i += CASOS_TANDA) out.push(cola.slice(i, i + CASOS_TANDA).reduce((a, k) => (a[k] = (a[k] || 0) + 1, a), {}));
+  return out;
+}
 // Opciones del tema: todo el documento o un tema del índice (los subtemas, con sangría).
 function temasOpciones(){
   const s = cur(), items = (s && s.indice && s.indice.items) || [], sel = gen.manual ? "m" : gen.tema == null ? "" : String(gen.tema);
@@ -128,7 +138,7 @@ function casosHTML(){
       <div class="row" style="gap:6px"><button class="btn ghost sm" id="gSaveTpl">💾 Guardar como plantilla</button>${tpls.length ? `<button class="btn ghost sm" id="gDelTpl">🗑 Borrar plantillas</button>` : ""}</div>
     </div></details>
     <div id="cEst" class="xs muted"></div>
-    ${total > CASOS_MAX ? `<p class="xs" style="margin:0;color:var(--bad)">Máximo ${CASOS_MAX} casos por vez: la respuesta de la IA tiene un largo máximo. Baja las cantidades o créalos en dos tandas.</p>` : ""}
+    ${total > CASOS_MAX ? `<p class="xs" style="margin:0;color:var(--bad)">Máximo ${CASOS_MAX} casos por vez. Baja las cantidades o créalos en otra ronda.</p>` : ""}
     <button class="btn primary block" id="cGo" ${genBusy || !getKey() || !total || total > CASOS_MAX ? "disabled" : ""}>🩺 Crear ${total} caso${total === 1 ? "" : "s"}</button>
     <div id="cStatus" class="small"></div>
   </div>`;
@@ -138,7 +148,8 @@ function casosEstimar(){
   if (!c.sel) { el.innerHTML = `<span style="color:var(--bad)">No encuentro el texto en este dispositivo. Vuelve a agregar la fuente.</span>`; return; }
   const chars = c.sel.pages.reduce((x, p) => x + p.length, 0), n = casosTotal(c);
   if (chars > MAX_AI_CHARS) { el.innerHTML = `<span style="color:var(--bad)">Es demasiado texto para una sola vez. Elige un tema del índice.</span>`; return; }
-  el.textContent = `${n} caso${n === 1 ? "" : "s"} · costo aprox. ${aiEstimateLine(chars, {outTokens: n * 700 + 4000})} (${aiCobro()}).`;
+  const k = Math.max(1, Math.ceil(n / CASOS_TANDA));
+  el.textContent = `${n} caso${n === 1 ? "" : "s"}${k > 1 ? ` en ${k} tandas de hasta ${CASOS_TANDA}` : ""} · costo aprox. ${aiEstimateLine(chars * (1 + 0.1 * (k - 1)), {outTokens: n * 1000 + 3000 * k})} (${aiCobro()}).`;
 }
 function bindCasos(){
   const box = $("#casosBox"); if (!box) return;
@@ -174,14 +185,16 @@ function bindCasos(){
   casosEstimar();
 }
 // Lo que se le pide a la IA: cuántos casos de cada clase, qué partes cubrir, dificultad, idioma e instrucciones.
-function casosAsk(c){
+function casosAsk(c, cant, hechos){
+  cant = cant || c.cant;
   const lv = LEVELS.find(l => l[0] === gen.level) || LEVELS[1], t = temaActual();
   const partes = c.partes.filter(p => c.partesOn.has(p));
   return [
     `Documento: ${DESIGNS[estDiseno(cur())] || "documento"}.`,
     t ? `Tema: ${t.title}. Pregunta solo sobre este tema.` : "Tema: el contenido de las páginas entregadas.",
     "Genera solo casos (deja \"fichas\" vacío). Cantidad por clase; en \"clase\" pon la clave indicada:",
-    ...c.tipos.filter(x => c.cant[x.k] > 0).map(x => `- ${c.cant[x.k]} de clase "${x.k}" (qtype "${x.qtype}"): ${x.pide}.`),
+    ...c.tipos.filter(x => cant[x.k] > 0).map(x => `- ${cant[x.k]} de clase "${x.k}" (qtype "${x.qtype}"): ${x.pide}.`),
+    hechos && hechos.length ? `Ya creaste casos sobre estos temas; no los repitas y busca otros datos del documento: ${hechos.slice(-30).join("; ")}.` : "",
     partes.length && partes.length < c.partes.length ? `Reparte los casos entre estas partes del documento: ${partes.join("; ")}.` : "",
     `Dificultad: ${lv[1]} (${lv[2]}).`,
     gen.lang === "en" ? "Idioma: escribe todo en inglés." : "Idioma: escribe en español neutro y conserva los términos técnicos del documento tal como aparecen.",
@@ -200,14 +213,26 @@ async function runCasos(){
   if (!casosTotal(c)) return st.innerHTML = `<span style="color:var(--bad)">Pide al menos un caso.</span>`;
   if (casosTotal(c) > CASOS_MAX) return st.innerHTML = `<span style="color:var(--bad)">Máximo ${CASOS_MAX} casos por vez.</span>`;
   genBusy = true; $("#cGo").disabled = true;
-  try {
-    st.innerHTML = `<span class="spin"></span> Claude está leyendo las ${pagesLabel(c.sel)} y redactando los casos. Puede tardar 1–3 minutos; no cierres la app.`;
-    cands = await aiGenerate(c.sel, s.title, casosAsk(c));
-    cands.forEach(x => { x.level = gen.level; }); // el nivel elegido viaja con cada caso hasta guardarlo
-    st.innerHTML = cands.length ? "" : `<span style="color:var(--warn)">La IA no encontró suficiente información para esos casos en este tema.</span>`;
-  } catch(err) {
-    st.innerHTML = `<span style="color:var(--bad)">${esc(err.userMsg || ("No se pudo generar: " + (err.message || err)))}</span> · <button class="linkbtn" data-go="guide">ver soluciones</button>`;
-  } finally { genBusy = false; const b = $("#cGo"); if (b) b.disabled = false; }
+  const tandas = casosTandas(c), total = casosTotal(c), hechos = [];
+  let creados = [], fallo = null, detener = false;
+  const progreso = i => {
+    st.innerHTML = `<span class="spin"></span> ${tandas.length > 1 ? `Tanda ${i + 1} de ${tandas.length} · ` : ""}Claude está leyendo las ${pagesLabel(c.sel)} y redactando ${tandas.length > 1 ? "esta tanda" : "los casos"}. ${creados.length ? `Ya van ${creados.length} de ${total}. ` : ""}No cierres la app.${tandas.length > 1 && i + 1 < tandas.length ? ` <button class="linkbtn" id="cParar">Detener después de esta tanda</button>` : ""}`;
+    const b = $("#cParar"); if (b) b.onclick = () => { detener = true; b.replaceWith(document.createTextNode("Se detendrá al terminar esta tanda.")); };
+  };
+  for (let i = 0; i < tandas.length && !detener; i++) {
+    progreso(i);
+    try {
+      const nuevos = await aiGenerate(c.sel, s.title, casosAsk(c, tandas[i], hechos));
+      nuevos.forEach(x => { x.level = gen.level; hechos.push(x.topic); }); // el nivel elegido viaja con cada caso hasta guardarlo
+      creados = creados.concat(nuevos);
+      if (tandas.length > 1) { cands = creados; renderReview(); }   // lo ya creado se ve y queda a salvo aunque falle la siguiente
+    } catch(err) { fallo = err; break; }
+  }
+  cands = creados;
+  if (fallo) st.innerHTML = `<span style="color:var(--bad)">${esc(fallo.userMsg || ("No se pudo generar: " + (fallo.message || fallo)))}</span>${creados.length ? ` Se conservan los ${creados.length} casos de las tandas anteriores.` : ""} · <button class="linkbtn" data-go="guide">ver soluciones</button>`;
+  else if (!creados.length) st.innerHTML = `<span style="color:var(--warn)">La IA no encontró suficiente información para esos casos en este tema.</span>`;
+  else st.innerHTML = detener && creados.length < total ? `Detenido: ${creados.length} de ${total} casos.` : "";
+  genBusy = false; const b = $("#cGo"); if (b) b.disabled = false;
   renderReview();
   if (cands && cands.length) $("#reviewBox").scrollIntoView({behavior: "smooth", block: "start"});
 }
