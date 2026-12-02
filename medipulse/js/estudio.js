@@ -9,7 +9,7 @@
 // ===================================================================
 const EST_RITMOS = [{k: "25/5", t: 25, d: 5, l: 15, n: "Clásico"}, {k: "50/10", t: 50, d: 10, l: 20, n: "Bloques largos"}, {k: "15/3", t: 15, d: 3, l: 10, n: "Si estás cansado"}];
 const EST_AUTO = [["todo", "Casi todo"], ["mitad", "La mitad"], ["poco", "Poco"]];
-let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false};   // tipo null: el que se sugiere solo
+let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};   // tipo null: el que se sugiere solo
 const estD = () => S.estudio || (S.estudio = {cfg: {ritmo: "25/5"}, ses: [], informes: [], actual: null});
 const estRitmo = () => EST_RITMOS.find(r => r.k === (estD().cfg.ritmo || "25/5")) || EST_RITMOS[0];
 const estAct = () => estD().actual;
@@ -64,7 +64,7 @@ async function renderEstudio(){
   const a = estAct(), turno = ++estTurno;
   if (!a) return renderEstInicio(box, turno);
   estPantalla(!!a.fase);
-  ({preparando: estPreparando, antes: estAntes, leer: estLeer, recordar: estRecordar, descanso: estDescanso, listo: estListo, cierre: estCierre})[a.paso](box, a);
+  ({preparando: estPreparando, previo: estPrevio, antes: estAntes, leer: estLeer, recordar: estRecordar, descanso: estDescanso, listo: estListo, cierre: estCierre})[a.paso](box, a);
 }
 // Mientras corre un bloque o un descanso, la pantalla no se apaga: así el aviso suena a tiempo.
 let estLock = null;
@@ -93,6 +93,9 @@ async function renderEstInicio(box, turno){
       <div class="xs muted">Ritmo (pomodoro)</div>
       <div class="chips">${EST_RITMOS.map(x => `<button class="chip2${x.k === r.k ? " on" : ""}" data-ritmo="${x.k}">${x.k} · ${x.n}</button>`).join("")}</div>
       <p class="xs muted" style="margin:0">${r.t} min de lectura y ${r.d} de descanso; cada 4 bloques, un descanso de ${r.l}.</p>
+      ${!paper && s && getKey() ? `<div class="guiabox stack"><b class="small">🎯 Pre-test de la IA</b>
+        <label class="row check" style="gap:8px"><input type="checkbox" id="estPreIA" ${estNuevo.preIA !== false ? "checked" : ""}><span class="small">Que la IA haga el pre-test con tu documento: hasta ${EST_PRE_MAX} preguntas por sesión, cada una con su cita (${aiEstimateLine(30000, {outTokens: 1500})})</span></label>
+        <p class="xs muted" style="margin:0">Se responde antes de leer; no cuenta en tu progreso de Casos. Sin IA se usan los casos del banco sobre el tema.</p></div>` : ""}
       <div class="guiabox stack">
         <b class="small">🔎 Preguntas de búsqueda activa</b>
         <p class="xs muted" style="margin:0">${estEsPaper(s) ? "Escribe 3 a 5 preguntas que quieras responder al leer (p. ej. resultado principal, NNT, seguridad). Leerás buscándolas." : "Antes de leer recibes 5 o 6 preguntas sobre lo fundamental del tema. Lees buscando esas respuestas: tu cerebro queda enganchado a encontrarlas y retiene justo lo importante."}</p>
@@ -114,21 +117,25 @@ async function renderEstInicio(box, turno){
       ${estEsPaper(s) ? `<div class="dupaviso repetida" role="note" id="estNotaPaper">🔬 Es un <b>estudio original</b> (${esc(DESIGNS[estDiseno(s)].replace(/^\S+\s/, ""))}). Los estudios se analizan en el <button class="linkbtn" data-go="mbe">laboratorio MBE</button>; aquí puedes leerlo con el reloj y tus propias preguntas, pero <b>sin IA</b>, para no gastar en algo que MBE hace mejor. <button class="linkbtn" id="estNoPaper">¿Es una revisión?</button></div>` : ""}
       ${items.length ? `<label class="fld">Subtema <span class="xs muted">(opcional)</span><select id="estInd"><option value="-1">Todo el documento</option>${items.map((x, i) => `<option value="${i}" ${estNuevo.indice === i ? "selected" : ""}>${esc(x.title)} (${x.from === x.to ? `pág. ${x.from}` : `págs. ${x.from}–${x.to}`})</option>`).join("")}</select></label>` : ""}
       ${!estEsPaper(s) && estNuevo.indice >= 0 && items[estNuevo.indice] && estSoloMetodos(items[estNuevo.indice].title) ? `<div class="dupaviso repetida" role="note" id="estNotaMet">⚠️ Elegiste solo <b>${esc(items[estNuevo.indice].title)}</b>: ahí no están los resultados y las preguntas saldrían de detalles sin valor. Mejor elige <b>Todo el documento</b> o los resultados.</div>` : ""}
-      <button class="btn primary block" id="estGo">▶ Empezar la sesión</button>
+      ${estPlanHTML(s, items)}
+      <button class="btn primary block" id="estGo">▶ Empezar la sesión${estPlanActual(s, items) ? " 1" : ""}</button>
       <p class="xs" style="margin:0;color:var(--bad)" id="estErr"></p>
       ${plegable("estopc", `<b class="small">⚙️ Opciones de la sesión</b> <span class="xs muted">ritmo ${r.k}, preguntas y plantilla</span>`, `<div class="stack" style="margin-top:8px">${opciones}</div>`)}
     </div>
     ${paper ? "" : `<div class="card">${plegable("estguia", `<b>📘 Cómo estudiar ${T.como}</b>`, estGuiaHTML(tipo))}</div>`}
+    ${estEnCursoHTML()}
     <div class="card stack" id="estAnalisis">${estAnalisisHTML()}</div>
     ${ses.length ? `<div class="card">${plegable("estses", `<b>Tus sesiones</b> <span class="xs muted">${ses.length}</span>`, ses.slice().reverse().slice(0, 30).map(x => `<div class="qrow"><div style="flex:1;min-width:0"><b class="small" style="overflow-wrap:anywhere">${esc(x.tema)}</b>
       <div class="xs muted">${fmtDate(x.ini)} · ${x.min} min · ${x.completos}/${x.bloques} bloques · ${x.puntos} puntos${x.pre && x.post ? ` · pre ${x.pre.ok}/${x.pre.n} → post ${x.post.ok}/${x.post.n}` : ""}</div></div></div>`).join(""))}</div>` : ""}`;
-  $("#estDoc").onchange = e => { estNuevo.src = e.target.value; estNuevo.indice = -1; const d = S.sources.find(x => x.id === estNuevo.src); estNuevo.tipo = null; if (d && (!estNuevo.tema || estNuevo.tema === estNuevo.temaDoc)) { estNuevo.tema = estTemaCorto(d.title); estNuevo.temaDoc = estNuevo.tema; } renderEstudio(); };
+  $("#estDoc").onchange = e => { estNuevo.src = e.target.value; estNuevo.indice = -1; estNuevo.nSes = 0; estNuevo.planIA = null; estNuevo.dividir = true; const d = S.sources.find(x => x.id === estNuevo.src); estNuevo.tipo = null; if (d && (!estNuevo.tema || estNuevo.tema === estNuevo.temaDoc)) { estNuevo.tema = estTemaCorto(d.title); estNuevo.temaDoc = estNuevo.tema; } renderEstudio(); };
   box.querySelectorAll("[data-esttipo]").forEach(b => b.onclick = () => { estNuevo.tipo = b.dataset.esttipo; renderEstudio(); });
   box.querySelectorAll("[data-estpl]").forEach(b => b.onclick = () => { estNuevo.plIA = b.dataset.estpl === "ia"; renderEstudio(); });
-  $("#estInd") && ($("#estInd").onchange = e => { estNuevo.indice = +e.target.value; renderEstudio(); });
+  $("#estInd") && ($("#estInd").onchange = e => { estNuevo.indice = +e.target.value; estNuevo.nSes = 0; estNuevo.planIA = null; renderEstudio(); });
   // Sin tipo elegido, el sugerido sigue al tema mientras se escribe («Toracostomía» → Procedimiento).
   $("#estTema").oninput = e => { estNuevo.tema = e.target.value; if (!estNuevo.tipo) { const k = estTipoAuto(s, estNuevo.tema); box.querySelectorAll("[data-esttipo]").forEach(c => c.classList.toggle("on", c.dataset.esttipo === k)); } };
   $("#estNoPaper") && ($("#estNoPaper").onclick = () => { s.design = "REV"; save(); renderEstudio(); });
+  $("#estPreIA") && ($("#estPreIA").onchange = e => { estNuevo.preIA = e.target.checked; });
+  estBindPlan(box, s, items); estBindEnCurso(box);
   $("#estGuiaIA") && ($("#estGuiaIA").onchange = e => { estNuevo.guiaIA = e.target.checked; });
   $("#estMias").oninput = e => { estNuevo.mias = e.target.value; };
   box.querySelectorAll("[data-ritmo]").forEach(b => b.onclick = () => { estD().cfg.ritmo = b.dataset.ritmo; save(); renderEstudio(); });
@@ -136,15 +143,13 @@ async function renderEstInicio(box, turno){
     const base = $("#estTema").value.trim();
     if (!base) return $("#estErr").textContent = "Escribe el tema que vas a estudiar.";
     // El tema es el documento (p. ej. «Enfermedad de Parkinson»); la parte del índice es el subtema.
-    const it = estNuevo.indice >= 0 ? items[estNuevo.indice] : null, tema = it && norm(it.title) !== norm(base) ? `${base} · ${it.title}` : base;
-    estD().actual = {id: "e" + Date.now(), ini: Date.now(), tema, src: estNuevo.src || null, desde: it ? it.from : 1, hasta: it ? it.to : (s ? s.pages : 0),
-      ritmo: r.k, paso: "antes", saber: "", pre: {ids: estCasos(base, estNuevo.src), resp: {}}, post: {resp: {}}, bloques: [], tipo: paper ? "enf" : estNuevo.tipo || estTipoAuto(s, base), plantilla: {}, auto: [], ia: null, fase: null,
-      guia: estNuevo.mias.split("\n").map(x => x.replace(/^\s*(?:\d+[.)]|[-•*])\s*/, "").trim()).filter(Boolean).slice(0, 10).map(p => ({p, r: "", page: 0, propia: true, mia: "", auto: ""}))};
-    const conIA = getKey() && estNuevo.guiaIA && !paper, conPl = !!(getKey() && estNuevo.plIA && !paper);
-    estD().actual.plIA = conPl; estD().actual.prepGuia = !!conIA;
-    estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false};
-    if (conIA || conPl) { estD().actual.paso = "preparando"; save(); renderEstudio(); estPreparar(estD().actual, {guia: conIA, plantilla: conPl}); }
-    else { save(); renderEstudio(); }
+    const it = estNuevo.indice >= 0 ? items[estNuevo.indice] : null, tema = it && norm(it.title) !== norm(base) ? `${base} · ${it.title}` : base, rangos = estPlanActual(s, items);
+    if (rangos) {
+      const plan = {id: "p" + Date.now(), tema, src: s.id, tipo: estNuevo.tipo || estTipoAuto(s, base), creado: Date.now(), opts: {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA, preIA: estNuevo.preIA !== false},
+        rangos: rangos.map(x => ({desde: x.desde, hasta: x.hasta, titulo: x.titulo || "", hecha: null, puntos: []}))};
+      estPlanes().push(plan); return estCrearSesion({plan, k: 0, fromForm: true});
+    }
+    estCrearSesion({base, tema, s, desde: it ? it.from : 1, hasta: it ? it.to : (s ? s.pages : 0), paper, fromForm: true});
   };
   estBindAnalisis();
 }
@@ -176,17 +181,17 @@ function estNuevoBloque(a){
 }
 // Pre-test y post-test: los mismos casos. En el pre-test no se muestra la respuesta (sería una pista).
 function estQuiz(box, a, cual){
-  const ids = a.pre.ids, resp = a[cual].resp, i = ids.findIndex(id => resp[id] === undefined), q = qById(ids[i]);
+  const ids = a.pre.ids, resp = a[cual].resp, i = ids.findIndex(id => resp[id] === undefined), q = estQ(a, ids[i]);
   if (!q) { ids.forEach(id => { if (resp[id] === undefined) resp[id] = -1; }); save(); return renderEstudio(); }
   box.innerHTML = `<div class="card stack">${estCabecera(a, cual === "pre" ? "pre-test" : "post-test")}
-    <p class="xs muted" style="margin:0">${cual === "pre" ? `Pre-test: ${ids.length === 1 ? "1 caso" : ids.length + " casos"} del banco sobre este tema. Responde lo que puedas; las respuestas las verás al final.` : `Post-test: los mismos casos del inicio. Ahora sí verás cómo te fue.`} · ${i + 1} de ${ids.length}</p>
+    <p class="xs muted" style="margin:0">${cual === "pre" ? `Pre-test: ${ids.length === 1 ? "1 pregunta" : ids.length + " preguntas"} ${a.pre.ia ? "que la IA hizo con las páginas de esta sesión" : "del banco sobre este tema"}. Responde lo que puedas; las respuestas las verás al final.` : `Post-test: los mismos casos del inicio. Ahora sí verás cómo te fue.`} · ${i + 1} de ${ids.length}</p>
     <p class="vignette" style="margin:4px 0">${sanitizeVig(q.vignette)}</p>
     <div id="opts">${q.options.map((o, j) => `<div class="optrow"><button class="opt" data-eo="${j}"><span class="l">${"ABCDE"[j]}</span><span>${esc(o)}</span></button></div>`).join("")}</div>
     ${cual === "pre" ? `<button class="linkbtn xs" id="estSaltar" style="align-self:flex-start">Saltar el pre-test</button>` : ""}</div>`;
   estBindCab(box, a);
   box.querySelectorAll("[data-eo]").forEach(b => b.onclick = () => {
     resp[q.id] = +b.dataset.eo;
-    if (cual === "post") { const ok = +b.dataset.eo === q.correct; grade("q" + q.id, ok ? 2 : 0); contarCaso(q.specialty, ok); registrarRespuesta(q, +b.dataset.eo, ok, false); }
+    if (cual === "post" && !q.ia) { const ok = +b.dataset.eo === q.correct; grade("q" + q.id, ok ? 2 : 0); contarCaso(q.specialty, ok); registrarRespuesta(q, +b.dataset.eo, ok, false); }
     save(); renderEstudio(); });
   $("#estSaltar") && ($("#estSaltar").onclick = () => { a.pre = {ids: [], resp: {}}; save(); renderEstudio(); });   // sin pre-test no hay post-test
 }
@@ -289,15 +294,15 @@ function estListo(box, a){
 const estPuntos = a => a.bloques.flatMap(b => String(b.recuerdo || "").split("\n").map(l => l.replace(/^\s*(?:\d+[.)]|[-•*])\s*/, "").trim()).filter(Boolean));
 function estResumen(a){
   const min = Math.round(a.bloques.reduce((s, b) => s + ((b.fin || Date.now()) - b.ini) / 6e4, 0));
-  const pre = a.pre.ids.length ? {n: a.pre.ids.length, ok: a.pre.ids.filter(id => { const q = qById(id); return q && a.pre.resp[id] === q.correct; }).length} : null;
+  const pre = a.pre.ids.length ? {n: a.pre.ids.length, ok: a.pre.ids.filter(id => { const q = estQ(a, id); return q && a.pre.resp[id] === q.correct; }).length} : null;
   const postN = Object.keys(a.post.resp).length;
-  const post = postN ? {n: postN, ok: a.pre.ids.filter(id => { const q = qById(id); return q && a.post.resp[id] === q.correct; }).length} : null;
+  const post = postN ? {n: postN, ok: a.pre.ids.filter(id => { const q = estQ(a, id); return q && a.post.resp[id] === q.correct; }).length} : null;
   return {min, pre, post, puntos: estPuntos(a).length, completos: a.bloques.filter(b => b.completo).length};
 }
 function estCierre(box, a){
   if (a.postHaciendo && a.pre.ids.length && Object.keys(a.post.resp).length < a.pre.ids.length) return estQuiz(box, a, "post");
   const r = estResumen(a), pts = estPuntos(a);
-  const tabla = r.post ? `<div class="stack" style="gap:4px">${a.pre.ids.map((id, i) => { const q = qById(id); if (!q) return ""; const p = a.pre.resp[id] === q.correct, s = a.post.resp[id] === q.correct;
+  const tabla = r.post ? `<div class="stack" style="gap:4px">${a.pre.ids.map((id, i) => { const q = estQ(a, id); if (!q) return ""; const p = a.pre.resp[id] === q.correct, s = a.post.resp[id] === q.correct;
       return `<div class="xs">${i + 1}. ${esc(q.topic || "Caso")}: antes ${p ? "✅" : "❌"} · después ${s ? "✅" : "❌"}${!s ? ` · correcta: <b>${esc(q.options[q.correct])}</b>` : ""}</div>`; }).join("")}</div>` : "";
   box.innerHTML = `<div class="card stack">
     <div class="xs muted">Sesión de estudio · cierre</div><b style="overflow-wrap:anywhere">${esc(a.tema)}</b>
@@ -331,7 +336,7 @@ function estCierre(box, a){
     const ses = Object.assign({id: a.id, tema: a.tema, src: a.src, ini: a.ini, fin: Date.now(), ritmo: a.ritmo, hora: new Date(a.ini).getHours(), bloques: a.bloques.length,
       pausas: a.bloques.reduce((s, b) => s + (b.pausas || 0), 0), auto: a.bloques.map(b => b.auto).filter(Boolean), saber: !!a.saber.trim(), plantilla: Object.values(a.plantilla).filter(x => x && x.trim()).length,
       ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null}, r);
-    estD().ses.push(ses); if (estD().ses.length > 300) estD().ses.splice(0, estD().ses.length - 300);
+    estPlanCerrarSesion(a, ses); estD().ses.push(ses); if (estD().ses.length > 300) estD().ses.splice(0, estD().ses.length - 300);
     logToday().sec += r.min * 60;
     estD().actual = null; save(); refreshChips(); toast("Sesión guardada ✓"); renderEstudio();
   };
@@ -488,7 +493,7 @@ Español neutro, sin markdown.${focusLine()}`,
 function estGuiaLista(a){ return `<ol class="small guialista">${a.guia.map(g => `<li>${esc(g.p)}</li>`).join("")}</ol>`; }
 function estPreparando(box, a){
   box.innerHTML = `<div class="card stack">${estCabecera(a, "preparando")}
-    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa"].filter(Boolean).join(" y ")}…</p>
+    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test de esta sesión"].filter(Boolean).join(" y ")}…</p>
     <div id="estGuiaMsg" class="small"></div></div>`;
   estBindCab(box, a);
 }
@@ -540,5 +545,6 @@ Español neutro, sin markdown.${focusLine()}`,
 async function estPreparar(a, o){
   if (o.guia) await estGenGuia(a);
   if (o.plantilla) await estGenPlantilla(a);
-  if (estAct() === a) { a.paso = "antes"; save(); if (currentView === "estudio") renderEstudio(); }
+  if (o.pretest) await estGenPretest(a);
+  if (estAct() === a) { a.paso = estPasoInicial(a); save(); if (currentView === "estudio") renderEstudio(); }
 }

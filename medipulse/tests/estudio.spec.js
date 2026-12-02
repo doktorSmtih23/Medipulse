@@ -151,7 +151,7 @@ test.describe("preguntas de búsqueda activa", () => {
     await expect(page.locator("#estTema")).not.toHaveValue("");
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Qué hallazgo define el caso?");
-    const p = peticiones.at(-1);
+    const p = peticiones.find(x => x.tools[0].name === "report_preguntas");
     expect(p.tools.map(t => t.name)).toEqual(["report_preguntas"]);
     expect(p.messages[0].content[0].text).toContain("<documento");
     expect(p.system).toContain("tomada SOLO del documento");
@@ -198,7 +198,7 @@ test.describe("preguntas de búsqueda activa", () => {
     await expect(page.locator("#estNotaMet")).toHaveCount(0);
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Cuál es la primera línea?");
-    const p = peticiones.at(-1);
+    const p = peticiones.find(x => x.tools[0].name === "report_preguntas");
     expect(p.system).toContain("NO preguntes por características basales");
     expect(p.system).toContain("de la más fundamental a la menos");
     expect(p.system).not.toContain("como aparecen en el documento");
@@ -256,7 +256,7 @@ test("Estudio con un solo caso de pre-test: singular, y sin documento no pide ab
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Bronquiolitis");
   await page.click("#estGo");
-  await expect(page.locator("#v-estudio")).toContainText("Pre-test: 1 caso del banco");
+  await expect(page.locator("#v-estudio")).toContainText("Pre-test: 1 pregunta del banco");
   await page.click("[data-eo] >> nth=0");
   await expect(page.locator("#v-estudio")).toContainText("Pre-test hecho (1 caso)");
   await page.click("#estLeer"); await page.click("#estFin");
