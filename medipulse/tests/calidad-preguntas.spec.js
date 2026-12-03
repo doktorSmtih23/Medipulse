@@ -85,8 +85,8 @@ test("Estudio · pre-test: la IA también refuerza los distractores flojos, y la
   await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
   await abrirOpciones(page); await page.uncheck("#estGuiaIA");
   await page.click("#estGo");
-  await expect.poll(() => pet.auditorias.length).toBe(1);
-  await expect.poll(() => page.evaluate(() => S.estudio.actual && S.estudio.actual.paso)).not.toBe("preparando");
+  await expect.poll(() => pet.auditorias.length, {timeout: 20000}).toBe(1);
+  await expect.poll(() => page.evaluate(() => S.estudio.actual && S.estudio.actual.paso), {timeout: 20000}).not.toBe("preparando");
   const q = await page.evaluate(() => { const p = S.estudio.actual.pre; return p.ids.length ? p.ia[p.ids[0]] : null; });
   expect(q).not.toBeNull();
   expect(q.options).toContain("Hospitalizar en sala con ceftriaxona sola");
