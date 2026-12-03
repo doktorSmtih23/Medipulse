@@ -17,7 +17,7 @@ async function docCorto(page, n = 10){
   await expect(page.locator("#estTema")).not.toHaveValue("");
 }
 // Historial con n sesiones revisadas, ok de cada 10 ítems correctos.
-const conHistorial = (page, n, ok) => page.evaluate(({n, ok}) => { const D = estD(); for (let i = 0; i < n; i++) D.ses.push({id: "x" + i, tema: "T", ini: Date.now() - i * 1000, fin: Date.now(), ritmo: "25/5", hora: 10, bloques: 1, completos: 1, min: 10, puntos: 2, auto: [], pausas: 0, rev: {n: 10, ok, parcial: 10 - ok, mal: 0, expl: 0}}); save(); }, {n, ok});
+const conHistorial = (page, n, ok, control = false) => page.evaluate(({n, ok, control}) => { const D = estD(); for (let i = 0; i < n; i++) D.ses.push({id: "x" + i + (control ? "c" : ""), control, tema: "T", ini: Date.now() - i * 1000, fin: Date.now(), ritmo: "25/5", hora: 10, bloques: 1, completos: 1, min: 10, puntos: 2, auto: [], pausas: 0, rev: {n: 10, ok, parcial: 10 - ok, mal: 0, expl: 0}}); save(); }, {n, ok, control});
 
 test("calibración: se marca seguro/dudo/adivino (opcional) y al cierre se avisan los errores con seguridad", async ({ page }) => {
   errores = vigilarErrores(page); await page.goto("/");
@@ -51,7 +51,9 @@ test("el nivel de apoyo sale de las revisiones: sin historial no aparece; con bu
   await page.evaluate(() => { estD().ses = []; save(); });
   await conHistorial(page, 3, 5); expect((await nivel()).nivel).toBe("alto");      // mucho error: el apoyo no se retira
   await page.evaluate(() => { estD().ses = []; save(); });
-  await conHistorial(page, 6, 9); expect((await nivel()).nivel).toBe("bajo");
+  await conHistorial(page, 6, 9); expect(await nivel()).toMatchObject({nivel: "medio", pideControl: true});   // sin sesión de control no se llega a «bajo»
+  await conHistorial(page, 1, 5, true); expect((await nivel()).nivel).toBe("medio");                           // control mal: sigue en medio
+  await conHistorial(page, 1, 9, true); expect(await nivel()).toMatchObject({nivel: "bajo", pideControl: false});
   await page.reload(); await page.click("nav [data-go=estudio]");
   await expect(page.locator("#estNivel")).toContainText("nivel de apoyo: bajo");
 });

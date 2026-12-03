@@ -39,13 +39,16 @@ function estCalibraHTML(a){
 // Se calcula con las revisiones de las últimas sesiones: mientras más estable lo correcto, menos apoyo se ofrece.
 function estNivel(){
   const rs = estD().ses.filter(s => s.rev && s.rev.n).slice(-6), n = rs.reduce((t, s) => t + s.rev.n, 0), ok = rs.reduce((t, s) => t + s.rev.ok, 0), pct = n ? ok / n : 0;
-  const nivel = rs.length >= 6 && pct >= 0.8 ? "bajo" : rs.length >= 3 && pct >= 0.7 ? "medio" : "alto";
-  return {nivel, sesiones: rs.length, pct: Math.round(pct * 100)};
+  // Para llegar a «bajo» no basta con lo que sale con ayuda: hace falta haber pasado una sesión de control (sin IA).
+  const ctl = estD().ses.filter(s => s.control && s.rev && s.rev.n).slice(-2), cn = ctl.reduce((t, s) => t + s.rev.n, 0), cok = ctl.reduce((t, s) => t + s.rev.ok, 0), controlOk = cn > 0 && cok / cn >= 0.7;
+  const alcanzaBajo = rs.length >= 6 && pct >= 0.8;
+  const nivel = alcanzaBajo && controlOk ? "bajo" : alcanzaBajo || (rs.length >= 3 && pct >= 0.7) ? "medio" : "alto";
+  return {nivel, sesiones: rs.length, pct: Math.round(pct * 100), pideControl: alcanzaBajo && !controlOk};
 }
 const EST_NIVEL_TXT = {alto: "La IA te acompaña: plantilla y preguntas ya hechas.", medio: "La plantilla de la IA se abre después de que intentes tú primero.", bajo: "Ya recuerdas bien: prueba escribir tú las preguntas de búsqueda y llenar la plantilla a mano."};
 function estNivelHTML(){
   const n = estNivel(); if (!n.sesiones) return "";
-  return `<div class="xs muted" id="estNivel">🪜 Tu nivel de apoyo: <b>${n.nivel}</b> · ${n.pct} % de tus últimas revisiones salió correcto. ${EST_NIVEL_TXT[n.nivel]}</div>`;
+  return `<div class="xs muted" id="estNivel">🪜 Tu nivel de apoyo: <b>${n.nivel}</b> · ${n.pct} % de tus últimas revisiones salió correcto. ${EST_NIVEL_TXT[n.nivel]}${n.pideControl ? " Para pasar a «bajo» falta una sesión de control sin IA." : ""}</div>`;
 }
 // «Primero intenta»: con apoyo medio o bajo, la plantilla de la IA se desbloquea después de escribir lo que ya sabes.
 const estPlOculta = a => !!(a.plIA && a.intenta && !a.verPl);
