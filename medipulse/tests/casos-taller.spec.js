@@ -168,7 +168,7 @@ test("si una tanda falla, se conservan los casos de las anteriores y se dice qu√
   errores.splice(0); page.removeAllListeners("console"); page.removeAllListeners("pageerror");
   page.on("pageerror", e => errores.push(e.message));   // el 400 simulado sale en la consola como recurso fallido: es esperado
   await page.unrouteAll({behavior: "ignoreErrors"});
-  await simularIA(page, () => (++llamadas === 2 ? {status: 400} : {json: CASOS}));
+  await simularIA(page, b => (b.tools && b.tools[0].name === "report_auditoria" ? {json: {}} : ++llamadas === 2 ? {status: 400} : {json: CASOS}));   // la revisi√≥n de distractores no cuenta como tanda
   await abrirCasos(page, "REV");
   await page.fill('[data-ccant="diferenciales"]', "10"); await page.locator('[data-ccant="diferenciales"]').dispatchEvent("change");
   await page.click("#cGo");
