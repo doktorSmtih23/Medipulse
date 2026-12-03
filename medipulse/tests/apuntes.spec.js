@@ -102,3 +102,12 @@ test("el área de la libreta es libre y se edita; las fichas la llevan como etiq
   await page.click(".eSave");
   expect(await page.evaluate(() => [S.userH[0].specialty, S.userH[0].badge])).toEqual(["Medicina Interna", "Otorrinolaringología"]);
 });
+
+test("escribir en el buscador y quedarse sin libretas antes de que termine la espera no deja un error de JavaScript", async ({ page }) => {
+  await page.goto("/"); await conLibreta(page);
+  await page.click("#apBack");
+  await expect(page.locator("#apQ")).toBeVisible();
+  // el buscador solo existe si hay libretas: si se borran durante los 300 ms de espera, no hay dónde devolver el foco
+  await page.evaluate(() => { const i = document.querySelector("#apQ"); i.value = "x"; i.dispatchEvent(new Event("input")); apLibs().length = 0; save(); });
+  await page.waitForTimeout(500);
+});

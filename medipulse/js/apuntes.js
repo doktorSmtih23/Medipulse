@@ -205,7 +205,7 @@ function renderLibretas(){
     apLibs().push(lib); save(); apCur = lib.id; apNuevaEntrada(lib);
   };
   $("#apQ") && ($("#apQ").oninput = () => { apQuery = $("#apQ").value; clearTimeout(renderLibretas._t);
-    renderLibretas._t = setTimeout(() => { renderLibretas(); const i = $("#apQ"); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 300); });
+    renderLibretas._t = setTimeout(() => { renderLibretas(); const i = $("#apQ"); if (!i) return; i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 300); });
   $("#apVf") && ($("#apVf").onclick = () => { apSoloVerif = !apSoloVerif; renderLibretas(); });
   document.querySelectorAll("[data-apopen]").forEach(b => b.onclick = () => { apCur = b.dataset.apopen; apEdit = null; renderApuntes(); scrollTo(0, 0); });
 }
