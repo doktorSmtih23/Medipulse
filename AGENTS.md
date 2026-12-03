@@ -5,6 +5,7 @@ Este repositorio contiene **MediPulse** (`medipulse/`), una app web de estudio p
 > La raíz del repo solo redirige a `medipulse/`. La app Flutter antigua (exam_checker_app) se eliminó; quedan `build/web/` y `web/` con un service worker que la desinstala de los dispositivos que la tenían. No los borres.
 
 **Antes de proponer una función, lee [PRODUCTO.md](PRODUCTO.md):** define para quién es MediPulse, qué promete, qué NO es y cómo decidir si algo entra.
+**Evidencia de los métodos de estudio:** [EVIDENCIA.md](EVIDENCIA.md) (solo referencia; no se muestra en la app).
 
 ## Principios
 
