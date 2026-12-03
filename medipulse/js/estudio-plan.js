@@ -107,29 +107,11 @@ function estBindEnCurso(box){
 function estPlanCerrarSesion(a, ses){
   if (!a.plan) return;
   const p = estPlanes().find(x => x.id === a.plan.id), r = p && p.rangos[a.plan.k];
-  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); }
+  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); r.confusiones = estConfusiones(a); }
   ses.plan = {id: a.plan.id, k: a.plan.k, n: a.plan.n};
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }
 
-// ---------- recuerdo de la sesión anterior ----------
-function estPrevio(box, a){
-  const p = estPlanes().find(x => x.id === a.plan.id), prev = p && p.rangos[a.plan.k - 1], pr = a.previo || (a.previo = {texto: "", comp: false, auto: ""});
-  box.innerHTML = `<div class="card stack">${estCabecera(a, `sesión ${a.plan.k + 1} de ${a.plan.n} · recuerdo de la anterior`)}
-    <p class="small" style="margin:0"><b>Antes de abrir nada nuevo:</b> escribe de memoria lo que recuerdas de la sesión anterior${prev ? ` (págs. ${prev.desde}–${prev.hasta}${prev.titulo ? ` · ${esc(prev.titulo)}` : ""}).` : "."}</p>
-    <textarea id="estPrevTx" rows="5" ${pr.comp ? "readonly" : ""} placeholder="Lo que recuerdes, sin mirar…">${esc(pr.texto)}</textarea>
-    <p class="xs muted" style="margin:0">Recordar después de un intervalo, aunque cueste, fija más que releer. No pasa nada si se te olvidó mucho: eso es justo lo que muestra.</p>
-    ${pr.comp ? `<div class="note" style="margin:0"><b>Lo que escribiste al final de la sesión anterior:</b>${prev && prev.puntos && prev.puntos.length ? `<ol class="small" style="margin:4px 0 0;padding-left:18px">${prev.puntos.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : `<div class="xs muted">No dejaste puntos escritos en esa sesión.</div>`}</div>
-      <div class="xs muted">¿Cuánto recordaste?</div><div class="chips">${EST_AUTO.map(([k, t]) => `<button class="chip2${pr.auto === k ? " on" : ""}" data-pauto="${k}">${t}</button>`).join("")}</div>
-      <button class="btn primary block" id="estPrevSig">Seguir con el pre-test de esta sesión</button>`
-      : `<button class="btn primary block" id="estPrevComp">Comparar con mis puntos de la sesión anterior</button><button class="linkbtn xs" id="estPrevSaltar" style="align-self:flex-start">Saltar este paso</button>`}</div>`;
-  estBindCab(box, a);
-  $("#estPrevTx").oninput = e => { pr.texto = e.target.value; save(); };
-  $("#estPrevComp") && ($("#estPrevComp").onclick = () => { if (!pr.texto.trim()) return toast("Escribe lo que recuerdes antes de comparar."); pr.comp = true; save(); renderEstudio(); });
-  $("#estPrevSaltar") && ($("#estPrevSaltar").onclick = () => { a.paso = "antes"; save(); renderEstudio(); });
-  $("#estPrevSig") && ($("#estPrevSig").onclick = () => { a.paso = "antes"; save(); renderEstudio(); });
-  box.querySelectorAll("[data-pauto]").forEach(b => b.onclick = () => { pr.auto = b.dataset.pauto; save(); renderEstudio(); });
-}
 const estPasoInicial = a => a.plan && a.plan.k > 0 ? "previo" : "antes";
 
 // ---------- pre-test de la IA ----------
@@ -150,6 +132,7 @@ async function estGenPretest(a){
   try {
     await getRec(s.id); const info = docInfo(s.id), nums = [];
     for (let p = a.desde || 1; p <= (a.hasta || s.pages); p++) if (info && info.pages[p - 1]) nums.push(p);
+    const conf = estConfusionesPlan(a);
     const doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS), textoPag = nums.map(p => info.pages[p - 1]).join("\n");
     const r = await callForTool({light: true, label: "Pre-test de la sesión", tools: [T_PRETEST], system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Diseñas el PRE-TEST de una sesión de estudio: preguntas que el médico responde ANTES de leer, para activar lo que ya sabe y mostrarle qué buscar. Un error aquí no es grave; la pregunta fallada se aprende mejor después.
 Reglas:
@@ -159,7 +142,7 @@ Reglas:
 - La respuesta correcta debe poder comprobarse SOLO con el documento: "cita" es una frase COPIADA TAL CUAL del documento que la respalda y "page" su página según las marcas [pág. N]. Si no puedes citarla, no hagas la pregunta.
 - "concepto": qué concepto fundamental trabaja la pregunta, en pocas palabras.
 Español neutro, sin markdown.${focusLine()}`,
-      user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.`}]}, "report_pretest");
+      user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.${conf.length ? `\nConfusiones que el estudiante mostró en sesiones anteriores de este tema: ${conf.join(" | ")}. Si estas páginas lo permiten, incluye 1 o 2 preguntas que pongan a prueba esos puntos (sin decir que vienen de sus errores).` : ""}`}]}, "report_pretest");
     const ia = {}, ids = [];
     (r.preguntas || []).filter(x => estPreguntaValida(x, textoPag)).slice(0, EST_PRE_MAX).forEach((x, i) => {
       const orden = shuffle([0, 1, 2, 3]), id = `ia${a.id}_${i}`;   // el modelo tiende a poner la correcta en la misma letra
@@ -188,8 +171,9 @@ function estCrearSesion(o){
     bloques: [], tipo, plantilla: {}, auto: [], ia: null, fase: null, guia: guiaMia};
   if (plan) a.plan = {id: plan.id, k, n: plan.rangos.length};
   const clave = !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
-  a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre;
+  const conEnf = conPre;
+  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf;
   estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};
-  if (conIA || conPl || conPre) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre}); }
+  if (conIA || conPl || conPre || conEnf) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
 }

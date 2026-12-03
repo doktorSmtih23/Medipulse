@@ -104,12 +104,14 @@ test.describe("plan por sesiones", () => {
     await page.click("[data-estseg]");
     expect(await page.evaluate(() => ({paso: S.estudio.actual.paso, k: S.estudio.actual.plan.k, d: S.estudio.actual.desde, h: S.estudio.actual.hasta}))).toEqual({paso: "previo", k: 1, d: 10, h: 21});
     await expect(page.locator("#estBox")).toContainText("recuerdo de la anterior");
-    await page.click("#estPrevComp");   // sin escribir nada no deja comparar
-    await expect(page.locator("#estPrevTx")).toBeEditable();
-    await page.fill("#estPrevTx", "Recuerdo el punto uno");
+    // sin IA, la pregunta sale del punto «dato → valor» que se escribió: corta, no un cuadro libre de «todo lo que recuerdas»
+    await expect(page.locator('[data-enf="previo:0"]')).toBeVisible();
+    await expect(page.locator("#estBox")).toContainText("¿Punto dos?");
+    await expect(page.locator("#estPrevTx")).toHaveCount(0);
+    await page.fill('[data-enf="previo:0"]', "5 mg creo");
     await page.click("#estPrevComp");
-    await expect(page.locator("#estBox")).toContainText("Punto dos → 5 mg");
-    await page.click('[data-pauto="mitad"]');
+    await expect(page.locator("#estBox")).toContainText("5 mg");
+    await page.click('[data-pe="0:medio"]');
     await page.click("#estPrevSig");
     await expect(page.locator("#estSaber")).toBeVisible();
     await cierreRapido(page, "1. Punto de la sesión dos");

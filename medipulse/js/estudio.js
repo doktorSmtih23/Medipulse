@@ -93,8 +93,8 @@ async function renderEstInicio(box, turno){
       <div class="xs muted">Ritmo (pomodoro)</div>
       <div class="chips">${EST_RITMOS.map(x => `<button class="chip2${x.k === r.k ? " on" : ""}" data-ritmo="${x.k}">${x.k} · ${x.n}</button>`).join("")}</div>
       <p class="xs muted" style="margin:0">${r.t} min de lectura y ${r.d} de descanso; cada 4 bloques, un descanso de ${r.l}.</p>
-      ${!paper && s && getKey() ? `<div class="guiabox stack"><b class="small">🎯 Pre-test de la IA</b>
-        <label class="row check" style="gap:8px"><input type="checkbox" id="estPreIA" ${estNuevo.preIA !== false ? "checked" : ""}><span class="small">Que la IA haga el pre-test con tu documento: hasta ${EST_PRE_MAX} preguntas por sesión, cada una con su cita (${aiEstimateLine(30000, {outTokens: 1500})})</span></label>
+      ${!paper && s && getKey() ? `<div class="guiabox stack"><b class="small">🎯 Pre-test y preguntas de enfoque de la IA</b>
+        <label class="row check" style="gap:8px"><input type="checkbox" id="estPreIA" ${estNuevo.preIA !== false ? "checked" : ""}><span class="small">Que la IA haga el pre-test (hasta ${EST_PRE_MAX} preguntas por sesión) y ${EST_ENF_MAX} preguntas de enfoque, con tu documento y la cita de cada una (${aiEstimateLine(30000, {outTokens: 1500})})</span></label>
         <p class="xs muted" style="margin:0">Se responde antes de leer; no cuenta en tu progreso de Casos. Sin IA se usan los casos del banco sobre el tema.</p></div>` : ""}
       <div class="guiabox stack">
         <b class="small">🔎 Preguntas de búsqueda activa</b>
@@ -117,6 +117,7 @@ async function renderEstInicio(box, turno){
       ${estEsPaper(s) ? `<div class="dupaviso repetida" role="note" id="estNotaPaper">🔬 Es un <b>estudio original</b> (${esc(DESIGNS[estDiseno(s)].replace(/^\S+\s/, ""))}). Los estudios se analizan en el <button class="linkbtn" data-go="mbe">laboratorio MBE</button>; aquí puedes leerlo con el reloj y tus propias preguntas, pero <b>sin IA</b>, para no gastar en algo que MBE hace mejor. <button class="linkbtn" id="estNoPaper">¿Es una revisión?</button></div>` : ""}
       ${items.length ? `<label class="fld">Subtema <span class="xs muted">(opcional)</span><select id="estInd"><option value="-1">Todo el documento</option>${items.map((x, i) => `<option value="${i}" ${estNuevo.indice === i ? "selected" : ""}>${esc(x.title)} (${x.from === x.to ? `pág. ${x.from}` : `págs. ${x.from}–${x.to}`})</option>`).join("")}</select></label>` : ""}
       ${!estEsPaper(s) && estNuevo.indice >= 0 && items[estNuevo.indice] && estSoloMetodos(items[estNuevo.indice].title) ? `<div class="dupaviso repetida" role="note" id="estNotaMet">⚠️ Elegiste solo <b>${esc(items[estNuevo.indice].title)}</b>: ahí no están los resultados y las preguntas saldrían de detalles sin valor. Mejor elige <b>Todo el documento</b> o los resultados.</div>` : ""}
+      ${estNivelHTML()}
       ${estPlanHTML(s, items)}
       <button class="btn primary block" id="estGo">▶ Empezar la sesión${estPlanActual(s, items) ? " 1" : ""}</button>
       <p class="xs" style="margin:0;color:var(--bad)" id="estErr"></p>
@@ -167,11 +168,10 @@ function estAntes(box, a){
     ${ids.length ? `<p class="small" style="margin:0">✓ Pre-test hecho (${hechas} caso${hechas === 1 ? "" : "s"}). Verás cómo te fue al final, comparado con el post-test.</p>`
       : `<p class="xs muted" style="margin:0" id="estSinPre">Sin pre-test: tu banco aún no tiene casos de este tema. Cuando los tengas (generados de tus PDF o creados por ti), la sesión empezará midiendo lo que sabes y al final verás cuánto mejoraste.</p>`}
     ${a.guia.length ? `<div class="guiabox"><b class="small">🔎 Lee buscando la respuesta a estas preguntas</b>${estGuiaLista(a)}<p class="xs muted" style="margin:6px 0 0">Las tendrás a la vista mientras lees y las responderás de memoria al final de cada bloque.</p></div>` : ""}
-    <label class="fld">¿Qué sabes ya de este tema? Escríbelo sin mirar nada (2 minutos).<textarea id="estSaber" rows="5" placeholder="Lo que recuerdes: definición, causas, cómo se presenta, cómo se trata…">${esc(a.saber)}</textarea></label>
-    <p class="xs muted" style="margin:0">Recordar antes de leer activa lo que ya sabes y te muestra qué buscar en el texto.</p>
+    ${estEnfoqueAntesHTML(a)}
     <button class="btn primary block" id="estLeer">▶ Empezar a leer · bloque de ${estRitmo().t} min</button></div>`;
   estBindCab(box, a);
-  $("#estSaber").oninput = e => { a.saber = e.target.value; save(); };
+  estBindEnfoqueAntes(box, a);
   $("#estLeer").onclick = () => estNuevoBloque(a);
 }
 function estNuevoBloque(a){
@@ -186,9 +186,10 @@ function estQuiz(box, a, cual){
   box.innerHTML = `<div class="card stack">${estCabecera(a, cual === "pre" ? "pre-test" : "post-test")}
     <p class="xs muted" style="margin:0">${cual === "pre" ? `Pre-test: ${ids.length === 1 ? "1 pregunta" : ids.length + " preguntas"} ${a.pre.ia ? "que la IA hizo con las páginas de esta sesión" : "del banco sobre este tema"}. Responde lo que puedas; las respuestas las verás al final.` : `Post-test: los mismos casos del inicio. Ahora sí verás cómo te fue.`} · ${i + 1} de ${ids.length}</p>
     <p class="vignette" style="margin:4px 0">${sanitizeVig(q.vignette)}</p>
+    ${estConfHTML(a, cual, q)}
     <div id="opts">${q.options.map((o, j) => `<div class="optrow"><button class="opt" data-eo="${j}"><span class="l">${"ABCDE"[j]}</span><span>${esc(o)}</span></button></div>`).join("")}</div>
     ${cual === "pre" ? `<button class="linkbtn xs" id="estSaltar" style="align-self:flex-start">Saltar el pre-test</button>` : ""}</div>`;
-  estBindCab(box, a);
+  estBindCab(box, a); estBindConf(box, a, cual, q);
   box.querySelectorAll("[data-eo]").forEach(b => b.onclick = () => {
     resp[q.id] = +b.dataset.eo;
     if (cual === "post" && !q.ia) { const ok = +b.dataset.eo === q.correct; grade("q" + q.id, ok ? 2 : 0); contarCaso(q.specialty, ok); registrarRespuesta(q, +b.dataset.eo, ok, false); }
@@ -206,11 +207,13 @@ function estLeer(box, a){
     <p class="xs muted" style="margin:0;text-align:center">${a.plIA ? "Lee con la plantilla de la IA al lado: confírmala en el documento y corrígela si hace falta." : "Lee con un objetivo: llena la plantilla con tus palabras."} Al terminar el bloque escribirás de memoria lo más importante.</p>
     <p class="xs muted" style="margin:0;text-align:center">📵 La pantalla se queda encendida para avisarte al terminar. Deja el celular boca abajo y lee en papel o en el computador.</p></div>
     ${a.guia.length ? `<div class="card">${plegable("estbusca", `<b>🔎 Lo que estás buscando</b> <span class="xs muted">${a.guia.length} preguntas</span>`, estGuiaLista(a), true)}</div>` : ""}
-    <div class="card">${plegable("estplant", a.plIA ? `<b>📝 Plantilla de lectura</b> <span class="xs muted">llenada por la IA</span>` : `<b>📝 Plantilla de lectura: qué extraer</b>`, `<div class="stack" style="gap:6px;margin-top:6px">
+    ${estPlGate(a)}
+    <div class="card"${estPlOculta(a) ? ' style="display:none"' : ""}>${plegable("estplant", a.plIA ? `<b>📝 Plantilla de lectura</b> <span class="xs muted">llenada por la IA</span>` : `<b>📝 Plantilla de lectura: qué extraer</b>`, `<div class="stack" style="gap:6px;margin-top:6px">
       ${a.plIA ? `<p class="xs muted" style="margin:0">Estúdiala con el documento al lado${pdf ? " (toca la página para abrirla)" : ""}; corrige o completa lo que quieras. Al terminar el bloque la escribirás de memoria.</p>` : ""}
       ${estTipo(a.tipo).pl.map(([k, t, d]) => { const pg = a.plPag && a.plPag[k];
         return `<label class="fld"><span>${t}${pg ? ` ${pdf ? `<button class="linkbtn xs" data-plpag="${pg}">pág. ${pg}</button>` : `<span class="xs muted">pág. ${pg}</span>`}` : ""}</span><textarea rows="${Math.max(2, Math.min(8, String(a.plantilla[k] || "").split("\n").reduce((n, l) => n + Math.ceil((l.length + 1) / 38), 0)))}" data-pl="${k}" placeholder="${esc(d)}">${esc(a.plantilla[k] || "")}</textarea></label>`; }).join("")}</div>`, true)}</div>`;
   estBindCab(box, a);
+  estBindGate(a);
   $("#estPausa").onclick = () => { const f = a.fase; if (!f) return; if (f.pausa) { f.pausado += Date.now() - f.pausa; f.pausa = null; } else { f.pausa = Date.now(); a.bloques.at(-1).pausas = (a.bloques.at(-1).pausas || 0) + 1; } save(); renderEstudio(); };
   $("#estFin").onclick = () => { estCerrarBloque(a, estRestante(a) <= 60); a.fase = null; a.paso = "recordar"; save(); renderEstudio(); };
   $("#estPdf") && ($("#estPdf").onclick = () => openPdf(a.src, a.desde || 1));
@@ -311,6 +314,8 @@ function estCierre(box, a){
     <div class="grid3"><div class="kpi"><b>${r.min}</b><span>min de lectura</span></div><div class="kpi"><b>${r.completos}/${a.bloques.length}</b><span>bloques completos</span></div><div class="kpi"><b>${r.puntos}</b><span>puntos recordados</span></div></div>
     ${r.pre && r.post ? `<div class="note pearl" style="margin:0"><b>Pre-test ${r.pre.ok}/${r.pre.n} → post-test ${r.post.ok}/${r.post.n}</b>${r.post.ok > r.pre.ok ? " · mejoraste en esta sesión." : r.post.ok === r.pre.ok ? " · sin cambio: repasa lo que fallaste." : ""}${tabla}<div class="xs muted" style="margin-top:4px">Lo que fallaste en el post-test vuelve en tu repaso.</div></div>`
       : a.pre.ids.length ? `<div class="note stack" style="margin:0"><b class="small">📝 Falta el post-test: ${a.pre.ids.length === 1 ? "el mismo caso" : `los mismos ${a.pre.ids.length} casos`} del inicio</b><div class="xs muted">Sin él no sabrás cuánto aprendiste en esta sesión.</div><button class="btn primary block" id="estPost">📝 Hacer el post-test</button></div>` : ""}
+    ${estCalibraHTML(a)}
+    ${estEnfoqueCierreHTML(a)}
     ${a.guia.length ? `<div class="guiabox stack"><b class="small">🔎 Tus preguntas de búsqueda activa</b>
       <p class="xs muted" style="margin:0">Mira la respuesta y marca si la tenías. Lo que no tenías es lo primero que debes repasar.</p>
       ${a.guia.map((g, i) => `<div class="gcierre"><b class="small">${i + 1}. ${esc(g.p)}</b>
@@ -321,6 +326,7 @@ function estCierre(box, a){
     ${pts.length ? `<button class="btn" id="estFicha">💎 Convertir mis ${pts.length} puntos en una ficha</button><div id="estFichaBox"></div>` : `<p class="xs muted" style="margin:0">No escribiste puntos de memoria: en la próxima sesión, el recuerdo activo es lo que más fija lo leído.</p>`}
     ${r.pre && !r.post && a.pre.ids.length ? `<button class="btn ghost block" id="estGuardar">Terminar sin post-test</button>` : `<button class="btn primary block" id="estGuardar">✓ Terminar y guardar la sesión</button>`}
     <button class="linkbtn xs" id="estDescartar" style="align-self:center;color:var(--bad)">Descartar esta sesión</button></div>`;
+  estBindEnfoqueCierre(box, a);
   $("#estPost") && ($("#estPost").onclick = () => { a.postHaciendo = true; save(); renderEstudio(); });
   box.querySelectorAll("[data-ga]").forEach(b => b.onclick = () => { const [i, k] = b.dataset.ga.split(":"); a.guia[+i].auto = k; save(); renderEstudio(); });
   $("#estFichaGuia") && ($("#estFichaGuia").onclick = () => {
@@ -337,7 +343,7 @@ function estCierre(box, a){
   $("#estGuardar").onclick = () => {
     const ses = Object.assign({id: a.id, tema: a.tema, src: a.src, ini: a.ini, fin: Date.now(), ritmo: a.ritmo, hora: new Date(a.ini).getHours(), bloques: a.bloques.length,
       pausas: a.bloques.reduce((s, b) => s + (b.pausas || 0), 0), auto: a.bloques.map(b => b.auto).filter(Boolean), saber: !!a.saber.trim(), plantilla: Object.values(a.plantilla).filter(x => x && x.trim()).length,
-      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null, rev: estRevCuenta(a)}, r);
+      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null, enfoque: estEnfoqueCuenta(a), rev: estRevCuenta(a), calib: estCalibra(a), nivel: estNivel().nivel}, r);
     estPlanCerrarSesion(a, ses); estD().ses.push(ses); if (estD().ses.length > 300) estD().ses.splice(0, estD().ses.length - 300);
     logToday().sec += r.min * 60;
     estD().actual = null; save(); refreshChips(); toast("Sesión guardada ✓"); renderEstudio();
@@ -367,6 +373,9 @@ function estMetricas(){
     puntosPorBloque: bloques ? +(ses30.reduce((a, s) => a + s.puntos, 0) / bloques).toFixed(1) : null, recuerdoAutoevaluado: auto,
     sesionesConPrePost: conPrePost.length, mejoraPrePostPuntos: mejora == null ? null : Math.round(mejora * 100),
     sesionesConFicha: ses30.filter(s => s.ficha).length,
+    revision30: (r => r.length ? {sesiones: r.length, items: r.reduce((a, s) => a + s.rev.n, 0), correctos: r.reduce((a, s) => a + s.rev.ok, 0), aMedias: r.reduce((a, s) => a + s.rev.parcial, 0), porCorregir: r.reduce((a, s) => a + s.rev.mal, 0), explicados: r.reduce((a, s) => a + (s.rev.expl || 0), 0)} : null)(ses30.filter(s => s.rev && s.rev.n)),
+    calibracion30: (c => c.length ? {sesiones: c.length, erroresConSeguridad: c.reduce((a, s) => a + s.calib.malSeguro.length, 0), seguro: c.reduce((a, s) => a + s.calib.seguro, 0), seguroAcertado: c.reduce((a, s) => a + s.calib.seguroOk, 0)} : null)(ses30.filter(s => s.calib)),
+    nivelApoyoIA: estNivel().nivel,
     preguntasBusqueda: (g => g.length ? {sesiones: g.length, preguntas: g.reduce((a, x) => a + x.n, 0), respondidasDeMemoria: g.reduce((a, x) => a + x.respondidas, 0), lasTenia: g.reduce((a, x) => a + x.si, 0), aMedias: g.reduce((a, x) => a + x.medio, 0), noLasTenia: g.reduce((a, x) => a + x.no, 0)} : null)(ses30.filter(s => s.guia).map(s => s.guia)), sesionesConQueSabes: ses30.filter(s => s.saber).length, franjaHoraria: fr, ritmos: ses30.reduce((o, s) => (o[s.ritmo] = (o[s.ritmo] || 0) + 1, o), {}),
     temas30: [...new Set(ses30.map(s => s.tema))].slice(0, 20),
     diasActivos7, diasActivos30: diasCon(30), minutosTotales30: Math.round(log.reduce((a, [, l]) => a + (l.sec || 0), 0) / 60),
@@ -414,6 +423,8 @@ function estConsejos(m){
   if (m.diasActivos7 < 3) c.push([`Estudiaste ${m.diasActivos7} día${m.diasActivos7 === 1 ? "" : "s"} esta semana. Es mejor 25 minutos diarios que 3 horas un solo día.`, null]);
   if (m.focosDebiles.length) c.push([`Tu punto más débil: ${m.focosDebiles[0]}. Practica tus vulnerabilidades.`, "banco"]);
   if (m.erroresConSeguridad) c.push([m.erroresConSeguridad === 1 ? "1 error cometido con seguridad: es un concepto mal aprendido; estúdialo en una sesión." : `${m.erroresConSeguridad} errores cometidos con seguridad: son conceptos mal aprendidos; estúdialos en una sesión.`, "banco"]);
+  if (m.revision30 && m.revision30.items >= 6 && m.revision30.porCorregir / m.revision30.items >= 0.3) c.push([`En tus revisiones, ${Math.round(m.revision30.porCorregir / m.revision30.items * 100)} % de lo que escribes de memoria sale por corregir. Recuerda menos puntos pero con el dato exacto (cifras, unidades), y compara con la página antes de seguir.`, null]);
+  if (m.calibracion30 && m.calibracion30.erroresConSeguridad >= 2) c.push([`${m.calibracion30.erroresConSeguridad} veces marcaste «seguro» y fallaste: son los conceptos que más conviene reaprender. Vuélvelos ficha.`, null]);
   if (m.sesiones30 >= 2 && m.sesionesConFicha === 0) c.push(["No conviertes tus puntos en fichas: sin ficha, lo que recordaste no entra al repaso espaciado.", null]);
   return c;
 }
@@ -495,7 +506,7 @@ Español neutro, sin markdown.${focusLine()}`,
 function estGuiaLista(a){ return `<ol class="small guialista">${a.guia.map(g => `<li>${esc(g.p)}</li>`).join("")}</ol>`; }
 function estPreparando(box, a){
   box.innerHTML = `<div class="card stack">${estCabecera(a, "preparando")}
-    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test de esta sesión"].filter(Boolean).join(" y ")}…</p>
+    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test y las preguntas de enfoque de esta sesión"].filter(Boolean).join(" y ")}…</p>
     <div id="estGuiaMsg" class="small"></div></div>`;
   estBindCab(box, a);
 }
@@ -548,5 +559,6 @@ async function estPreparar(a, o){
   if (o.guia) await estGenGuia(a);
   if (o.plantilla) await estGenPlantilla(a);
   if (o.pretest) await estGenPretest(a);
+  if (o.enfoque) await estGenEnfoque(a);
   if (estAct() === a) { a.paso = estPasoInicial(a); save(); if (currentView === "estudio") renderEstudio(); }
 }

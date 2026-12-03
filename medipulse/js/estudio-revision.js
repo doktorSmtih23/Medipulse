@@ -18,7 +18,10 @@ const EST_VEREDICTO = {correcto: ["✅", "Correcto"], parcial: ["🟡", "A media
 function estEscritos(a, b){
   const pts = String(b.recuerdo || "").split("\n").map(l => l.replace(/^\s*(?:\d+[.)]|[-•*])\s*/, "").trim()).filter(Boolean).map((texto, i) => ({ref: "p" + (i + 1), tipo: "punto de memoria", texto}));
   const resp = (a.guia || []).map((g, i) => ({ref: "g" + (i + 1), tipo: "respuesta a una pregunta", pregunta: g.p, texto: String(g.mia || "").trim()})).filter(x => x.texto);
-  return [...pts, ...resp];
+  // Las preguntas de enfoque (antes de leer y recuerdo de la sesión anterior) se revisan con el primer bloque.
+  const enf = a.bloques[0] === b ? [...(a.enfoque ? a.enfoque.antes : []).map((g, i) => ({ref: "e" + (i + 1), tipo: "respuesta a una pregunta de enfoque", pregunta: g.p, texto: String(g.mia || "").trim()})),
+    ...(a.enfoque ? (a.enfoque.previo.length ? a.enfoque.previo : a.enfoque.previoLocal || []) : []).map((g, i) => ({ref: "r" + (i + 1), tipo: "respuesta sobre la sesión anterior", pregunta: g.p, texto: String(g.mia || "").trim()}))].filter(x => x.texto) : [];
+  return [...pts, ...resp, ...enf];
 }
 const estPuedeRevisar = (a, b) => !!getKey() && estEscritos(a, b).length > 0 && !estEsPaper(a.src && S.sources.find(x => x.id === a.src));
 
@@ -71,7 +74,8 @@ function estRevisionMemHTML(a, b){
       return `<div class="gcierre"><div class="xs muted">${e.pregunta ? esc(e.pregunta) : "Tu punto"}</div><div class="small"><i>«${esc(e.texto)}»</i></div>
         <div class="small" style="margin-top:2px">${ic} <b>${tx}.</b> ${esc(x.comentario)}</div>
         ${x.correccion ? `<div class="small" style="margin-top:2px"><b>Correcto:</b> ${esc(x.correccion)}${x.page ? ` ${pdf ? `<button class="linkbtn xs" data-revpag="${x.page}">pág. ${x.page}</button>` : `<span class="xs muted">(pág. ${x.page})</span>`}` : ""}</div>${x.cita ? `<div class="xs muted">«${esc(x.cita)}»</div>` : ""}` : ""}
-        ${x.sinVerificar ? `<div class="xs" style="color:var(--warn)">La IA propuso una corrección que no encontré en el documento: no la tomes como dato; búscalo en la página.</div>` : ""}</div>`; }).join("")}</div>
+        ${x.sinVerificar ? `<div class="xs" style="color:var(--warn)">La IA propuso una corrección que no encontré en el documento: no la tomes como dato; búscalo en la página.</div>` : ""}
+        ${x.veredicto !== "correcto" ? `<label class="fld" style="margin-top:4px"><span class="xs">✍️ Explícalo con tus palabras: ¿por qué estaba así?</span><textarea rows="2" data-expl="${esc(x.ref)}" placeholder="Una o dos frases">${esc(x.expl || "")}</textarea></label>` : ""}</div>`; }).join("")}</div>
     <p class="xs muted" style="margin:0">Revisión de la IA ${rev.conDoc ? "con el documento de esta sesión" : "sin documento: verifícala en tu fuente"}. Puede equivocarse: ante la duda, manda lo que dice la página.</p></div>`;
 }
 function estBindRevMem(a, b){
@@ -80,10 +84,12 @@ function estBindRevMem(a, b){
     try { await estRevMemoria(a, b); save(); if (estAct() === a && currentView === "estudio") renderEstudio(); }
     catch(e) { $("#estRevMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Revisar lo que escribí"; }
   });
+  document.querySelectorAll("[data-expl]").forEach(t => t.oninput = () => { const x = b.rev && b.rev.items.find(i => i.ref === t.dataset.expl); if (x) { x.expl = t.value; save(); } });
   document.querySelectorAll("[data-revpag]").forEach(x => x.onclick = e => { e.preventDefault(); openPdf(a.src, +x.dataset.revpag); });
 }
 // Cifras para el historial de la sesión: cuántos ítems revisados salieron correctos, a medias o por corregir.
 function estRevCuenta(a){
   const revs = a.bloques.map(b => b.rev).filter(Boolean); if (!revs.length) return null;
-  const todos = revs.flatMap(r => r.items); return {n: todos.length, ok: todos.filter(x => x.veredicto === "correcto").length, parcial: todos.filter(x => x.veredicto === "parcial").length, mal: todos.filter(x => x.veredicto === "incorrecto").length};
+  const todos = revs.flatMap(r => r.items); return {n: todos.length, ok: todos.filter(x => x.veredicto === "correcto").length, parcial: todos.filter(x => x.veredicto === "parcial").length, mal: todos.filter(x => x.veredicto === "incorrecto").length,
+    expl: todos.filter(x => x.veredicto !== "correcto" && String(x.expl || "").trim()).length};
 }

@@ -47,7 +47,7 @@ test("la IA revisa lo que escribió el usuario: corrige con cita verificada y no
   expect(await sinDesborde(page)).toBe(true);
   // la revisión queda en el bloque y se resume en la sesión guardada
   await page.click("#estCerrar"); await page.click("#estGuardar");
-  expect(await page.evaluate(() => S.estudio.ses.at(-1).rev)).toEqual({n: 2, ok: 0, parcial: 1, mal: 1});
+  expect(await page.evaluate(() => S.estudio.ses.at(-1).rev)).toEqual({n: 2, ok: 0, parcial: 1, mal: 1, expl: 0});
 });
 
 test("sin clave no se ofrece la revisión; con la IA caída el error se muestra y se puede reintentar", async ({ page }) => {
