@@ -34,7 +34,8 @@ Reglas de esta revisión:
 - No inventes datos médicos: si dudas de una cifra o una dosis, no la uses.
 Español neutro, sin markdown.`;
 
-const auditTexto = (q, i) => `[${i}]\nCaso: ${q.vignette}\nOpciones:\n${q.options.map((o, j) => `${"ABCDE"[j]}) ${o}`).join("\n")}\nCorrecta: ${"ABCDE"[q.correct]}${q.whyCorrect ? `\nExplicación: ${q.whyCorrect}` : ""}${(q.citas || []).length ? `\nRespaldo en el documento: ${q.citas.map(c => c.texto).join(" | ")}` : q.cita ? `\nRespaldo en el documento: ${q.cita}` : ""}`;
+const auditTexto = (q, i) => `[${i}]\nCaso: ${q.vignette}\nOpciones:\n${q.options.map((o, j) => `${"ABCDE"[j]}) ${o}`).join("\n")}\nCorrecta: ${"ABCDE"[q.correct]}${q.whyCorrect ? `\nExplicación: ${q.whyCorrect}` : ""}${auditCitas(q) ? `\nRespaldo en el documento: ${auditCitas(q)}` : ""}`;
+const auditCitas = q => [].concat(q.citas || q.cita || []).map(c => c && typeof c === "object" ? c.texto : c).filter(Boolean).join(" | ");
 
 // Aplica los reemplazos de una pregunta. Devuelve los índices realmente cambiados.
 function auditAplicar(q, reforzar){
@@ -68,4 +69,26 @@ async function qAuditar(preguntas, label = "Reforzar distractores"){
     } catch(e) { /* la pregunta original sirve: no se bloquea la generación por esta pasada */ }
   }
   return n;
+}
+
+// Igual que qAuditar, pero NO cambia las preguntas: devuelve las propuestas para que la persona las apruebe una por una.
+// Cada propuesta: {q, cambios: [{opcion, antes, nueva, nota}]}. «progreso» recibe (hechas, total) al terminar cada lote.
+async function qProponer(preguntas, label = "Auditar el banco", progreso){
+  const lista = (preguntas || []).filter(q => q && typeof q.vignette === "string" && Array.isArray(q.options) && q.options.length >= 4 && Number.isInteger(q.correct));
+  const propuestas = []; let fallos = 0;
+  for (let k = 0; k < lista.length; k += AUDIT_LOTE) {
+    const lote = lista.slice(k, k + AUDIT_LOTE);
+    try {
+      const r = await callForTool({system: AUDIT_SYSTEM, tools: [T_AUDITORIA], label, user: lote.map(auditTexto).join("\n\n")}, "report_auditoria");
+      (Array.isArray(r && r.items) ? r.items : []).forEach(it => {
+        const q = it && Number.isInteger(it.i) ? lote[it.i] : null; if (!q) return;
+        const copia = Object.assign({}, q, {options: q.options.slice(), porOpcion: Array.isArray(q.porOpcion) ? q.porOpcion.slice() : q.porOpcion});
+        const hechos = auditAplicar(copia, it.reforzar); if (!hechos.length) return;
+        propuestas.push({q, cambios: hechos.map(o => ({opcion: o, antes: q.options[o], nueva: copia.options[o],
+          nota: Array.isArray(copia.porOpcion) ? copia.porOpcion[o] : "No: " + String((it.reforzar.find(x => x.opcion === o) || {}).descarta || "").replace(/^descartada porque\s*/i, "")}))});
+      });
+    } catch(e) { fallos++; }
+    if (progreso) progreso(Math.min(k + AUDIT_LOTE, lista.length), lista.length);
+  }
+  return {propuestas, fallos, total: lista.length};
 }
