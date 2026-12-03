@@ -5,6 +5,8 @@ const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = requ
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
+// El cuadro libre de «lo que recuerdas» va plegado cuando hay preguntas puntuales: se abre si hace falta.
+const llenaRec = async (page, x) => { if (!(await page.locator("#estRec").isVisible())) await page.click('[data-pleg="estrecfree"] summary'); await page.fill("#estRec", x); };
 const terminarBloque = page => page.evaluate(() => { S.estudio.actual.fase.ini -= 60 * 60 * 1000; estTic(); });
 
 test("la barra tiene Estudio en vez de Simulacro y MBE ya no tiene «Revisión de tema»", async ({ page }) => {
@@ -37,7 +39,7 @@ test("sesión completa sin IA: pre-test, lectura, recuerdo, ficha y post-test", 
   // termina el bloque → recuerdo activo
   await terminarBloque(page);
   await expect(page.locator("#estRec")).toBeVisible();
-  await page.fill("#estRec", "1. Fiebre → ≥ 5 días\n2. Coronarias → ecocardiograma\n3. Tratamiento → IGIV y aspirina");
+  await llenaRec(page, "1. Fiebre → ≥ 5 días\n2. Coronarias → ecocardiograma\n3. Tratamiento → IGIV y aspirina");
   await page.click("#estComp");
   await page.click('[data-auto="mitad"]');
   await page.click("#estCerrar");
@@ -116,7 +118,7 @@ test("con un documento: al recordar se puede comparar con la revisión de tema d
   await page.click("#estGo");
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await page.click("#estLeer"); await terminarBloque(page);
-  await page.fill("#estRec", "Algo que recuerdo"); await page.click("#estComp");
+  await llenaRec(page, "Algo que recuerdo"); await page.click("#estComp");
   await page.click("#estIA");
   await expect(page.locator("#estBox")).toContainText("Bandera Y");
   expect(peticiones.at(-1).tools.map(t => t.name)).toEqual(["report_topic"]);
@@ -134,7 +136,7 @@ test.describe("preguntas de búsqueda activa", () => {
     await expect(page.locator('[data-pleg="estbusca"]')).toContainText("¿Cuál es la primera línea?");
     await terminarBloque(page);
     await page.fill('[data-gm="0"]', "Fiebre de 5 días");
-    await page.fill("#estRec", "Un punto"); await page.click("#estComp"); await page.click("#estCerrar");
+    await llenaRec(page, "Un punto"); await page.click("#estComp"); await page.click("#estCerrar");
     await page.click('[data-ga="0:si"]'); await page.click('[data-ga="1:no"]');
     await page.click("#estGuardar");
     expect(await page.evaluate(() => S.estudio.ses.at(-1).guia)).toEqual({n: 2, respondidas: 1, si: 1, medio: 0, no: 1, ia: false});
@@ -157,7 +159,7 @@ test.describe("preguntas de búsqueda activa", () => {
     expect(p.system).toContain("tomada SOLO del documento");
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);
-    await page.fill("#estRec", "Algo"); await page.click("#estComp"); await page.click("#estCerrar");
+    await llenaRec(page, "Algo"); await page.click("#estComp"); await page.click("#estCerrar");
     await page.locator('[data-pleg="gr1"] summary').click();
     await expect(page.locator('[data-pleg="gr1"]')).toContainText("El fármaco Y");
     await expect(page.locator('[data-pleg="gr1"] summary')).toContainText("pág. 2");
@@ -183,7 +185,7 @@ test.describe("preguntas de búsqueda activa", () => {
     await expect(page.locator("#estBox")).toContainText("¿Cuál fue el NNT?");
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);
-    await page.fill("#estRec", "Algo"); await page.click("#estComp");
+    await llenaRec(page, "Algo"); await page.click("#estComp");
     await expect(page.locator("#estIA")).toHaveCount(0);
     expect(peticiones.length).toBe(0);
     // Si la detección se equivocó, el usuario la corrige y vuelve la IA (con su aviso si elige solo «Métodos»).
@@ -271,7 +273,7 @@ test("con pre-test, el cierre pone el post-test como paso principal y deja termi
   await page.click("#estGo");
   await page.click("[data-eo] >> nth=0");
   await page.click("#estLeer"); await page.click("#estFin");
-  await page.fill("#estRec", "VSR → principal agente");
+  await llenaRec(page, "VSR → principal agente");
   await page.click("#v-estudio button.primary >> nth=0");
   await page.locator("#v-estudio button", {hasText: "Terminar la sesión"}).click();
   await expect(page.locator("#estPost")).toHaveClass(/primary/);
@@ -349,7 +351,7 @@ test.describe("tipo de material", () => {
     await expect(page.locator('[data-plpag="1"]').first()).toBeVisible();
     await expect(page.locator("#estPdf")).toBeVisible();   // los PDF subidos no guardan «kind»: igual se ofrece abrirlo
     await terminarBloque(page);
-    await page.fill("#estRec", "CURB-65"); await page.click("#estComp");
+    await llenaRec(page, "CURB-65"); await page.click("#estComp");
     await expect(page.locator('[data-pleg="estplcomp"]')).toContainText("CURB-65 ≥ 2 → hospitalizar");
     expect(await sinDesborde(page)).toBe(true);
   });
