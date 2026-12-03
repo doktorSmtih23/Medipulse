@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Mastología",
   "prefijo": "mas",
   "paquete": "mastologia",
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": "mas-c01",
@@ -49,7 +49,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 46 años, sin antecedente de cáncer de mama. La biopsia con aguja gruesa de unas calcificaciones informa <span class='hy'>carcinoma lobulillar in situ clásico</span>, <span class='hy'>concordante</span> con la imagen. ¿Cuál es la conducta?",
       "options": [
         "Escisión quirúrgica de toda la zona con márgenes negativos",
-        "Mastectomía bilateral profiláctica como primera opción de manejo",
+        "Escisión diagnóstica sin importar los márgenes",
         "Observación, asesoría de riesgo y ofrecer quimioprevención",
         "Radioterapia sobre la mama afectada después de la biopsia"
       ],
@@ -70,7 +70,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-25",
       "porOpcion": [
         "No: el CLIS clásico concordante no requiere escisión.",
-        "No: se asesora y se ofrecen estrategias de reducción del riesgo, incluida la quimioprevención.",
+        "No: el CLIS clásico concordante no requiere escisión; se observa y se ofrece quimioprevención.",
         "Correcta: observación, asesoría del riesgo y ofrecer quimioprevención.",
         "No: el CLIS clásico concordante se observa; se ofrecen estrategias de reducción del riesgo."
       ]
@@ -210,7 +210,7 @@ MP_CONTENIDO.agregar({
       "src": "asbrs_atipia26",
       "vignette": "Mujer de 50 años con <span class='hy'>hiperplasia ductal atípica</span> en biopsia con aguja gruesa de calcificaciones, concordante. Le indicarán escisión diagnóstica. ¿Pides resonancia antes para buscar un cáncer oculto?",
       "options": [
-        "Sí, y si es normal se cancela la cirugía",
+        "Sí, y si capta se cambia a mastectomía",
         "Sí, para decidir la extensión de la mastectomía",
         "Sí, se pide con toda atipia",
         "No: no es necesaria ni cambia la decisión"
@@ -227,7 +227,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-25",
       "porOpcion": [
-        "No: la resonancia no debe cambiar la decisión de hacer la escisión.",
+        "No: la resonancia no cambia la decisión de la escisión diagnóstica en una atipia.",
         "No: no se indica mastectomía por una hiperplasia ductal atípica.",
         "No: con hiperplasia ductal atípica concordante no hace falta más imagen.",
         "Correcta: la resonancia no es necesaria ni debe cambiar la decisión de escisión."
@@ -272,7 +272,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Resonancia de mama cada 6 meses durante 5 años",
         "Mamografía a los 6 meses y luego tamizaje",
-        "Biopsia repetida cada año",
+        "Mamografía a los 3 meses y luego anual con resonancia",
         "Ninguno: vuelve al tamizaje habitual en 2 años"
       ],
       "correct": 1,
@@ -289,7 +289,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: la resonancia anual se considera solo tras una evaluación integral del riesgo.",
         "Correcta: mamografía a los 6 meses y luego tamizaje según la edad.",
-        "No: el seguimiento propuesto es la mamografía a los 6 meses.",
+        "No: se hace mamografía a los 6 meses y luego tamizaje habitual, sin resonancia.",
         "No: se puede considerar una mamografía a los 6 meses antes de volver al tamizaje."
       ]
     },
@@ -300,10 +300,10 @@ MP_CONTENIDO.agregar({
       "src": "asbrs_atipia26",
       "vignette": "Mujer de 52 años, sin antecedente de cáncer, con <span class='hy'>carcinoma lobulillar in situ pleomórfico, receptor de estrógeno positivo</span>, ya extirpado con margen negativo. ¿Qué más le ofreces?",
       "options": [
-        "Mastectomía bilateral como única opción",
+        "Mastectomía bilateral con reconstrucción inmediata",
         "Radioterapia de toda la mama de rutina",
         "Quimioprevención y asesoría del riesgo",
-        "Nada más: la escisión fue curativa"
+        "Reescisión para ampliar el margen a 5 mm"
       ],
       "correct": 2,
       "whyCorrect": "Con CLIS pleomórfico o florido se asesora sobre el riesgo aumentado de por vida. Si el receptor de estrógeno es positivo, se ofrece quimioprevención; si no se conoce, se considera en todas.",
@@ -317,10 +317,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-25",
       "porOpcion": [
-        "No: con receptor de estrógeno positivo se ofrece quimioprevención y asesoría del riesgo.",
+        "No: con margen negativo se ofrece quimioprevención, no mastectomía.",
         "No: lo que se ofrece es quimioprevención y asesoría del riesgo.",
         "Correcta: receptor de estrógeno positivo: quimioprevención y asesoría del riesgo.",
-        "No: el riesgo de por vida sigue aumentado; se asesora y se ofrece quimioprevención."
+        "No: el margen ya es negativo y no se exige ampliarlo."
       ]
     },
     {

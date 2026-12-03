@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": 5,
@@ -15,10 +15,10 @@ MP_CONTENIDO.agregar({
       "src": "afp_croup",
       "vignette": "Niño de 2 años con cuadro de 2 días de rinorrea y febrícula, quien presenta esta noche <span class='hy'>tos perruna (metálica), disfonía y estridor inspiratorio en reposo</span> sin babeo ni posición en trípode. ¿Cuál es la terapia inicial más efectiva?",
       "options": [
-        "Nebulización con salbutamol y amoxicilina oral",
+        "Budesonida nebulizada sola y alta a casa",
         "Intubación endotraqueal inmediata en quirófano bajo sospecha de epiglotitis",
         "Dexametasona dosis única + adrenalina racémica nebulizada",
-        "Azitromicina oral y vapor frío domiciliario"
+        "Dexametasona oral y observar 30 minutos sin adrenalina"
       ],
       "correct": 2,
       "whyCorrect": "Es un crup con estridor en reposo, es decir, moderado a grave: se trata con corticoide más adrenalina nebulizada. La dosis estándar es dexametasona oral única de 0.6 mg/kg (máximo 12 mg). Tras la adrenalina se vigila 2 a 4 horas por el riesgo de recaída.",
@@ -40,10 +40,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-15",
       "porOpcion": [
-        "No: el crup moderado a grave se trata con corticoide y adrenalina nebulizada.",
+        "No: con estridor en reposo el tratamiento es dexametasona más adrenalina racémica; la budesonida sola es insuficiente.",
         "No: no hay babeo ni posición en trípode; es un crup, no una epiglotitis.",
         "Correcta: crup con estridor en reposo: dexametasona más adrenalina nebulizada.",
-        "No: todo crup recibe corticoide, y el moderado a grave, adrenalina nebulizada."
+        "No: el estridor en reposo exige además adrenalina racémica nebulizada."
       ]
     },
     {
@@ -93,7 +93,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Oxígeno, hidratación y aspirar secreciones solo si estorban",
         "Salbutamol horario programado más nebulización con solución salina hipertónica",
-        "Ribavirina intravenosa de rutina por la gravedad del cuadro",
+        "Heliox y ventilación no invasiva de entrada",
         "Prednisolona oral 2 mg/kg más amoxicilina-clavulanato por 7 días"
       ],
       "correct": 0,
@@ -118,7 +118,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: bronquiolitis con saturación menor de 90 %: oxígeno y soporte; aspirar solo si las secreciones estorban.",
         "No: en la bronquiolitis no se usan salbutamol ni solución salina hipertónica.",
-        "No: el manejo de la bronquiolitis es de soporte.",
+        "No: primero se da oxígeno y soporte; el apoyo ventilatorio se reserva para la falla respiratoria.",
         "No: en la bronquiolitis no se usan corticoides ni antibióticos."
       ]
     },
@@ -132,7 +132,7 @@ MP_CONTENIDO.agregar({
         "Inmunoglobulina IV 2 g/kg más ácido acetilsalicílico",
         "Amoxicilina por probable escarlatina y control en 48 horas",
         "Prednisolona oral y observación hospitalaria por 72 horas",
-        "Ibuprofeno a horario y control en 48 horas si sigue la fiebre"
+        "Aspirina en dosis baja sola por 6 semanas, sin inmunoglobulina"
       ],
       "correct": 0,
       "whyCorrect": "Con fiebre y 4 o más criterios clínicos principales es una enfermedad de Kawasaki completa; la AHA 2024 permite diagnosticarla desde el día 4 de fiebre. El tratamiento estándar es IGIV 2 g/kg en 8 a 12 horas, más aspirina. Tratar dentro de los 10 días de fiebre reduce la dilatación y los aneurismas coronarios.",
@@ -161,7 +161,7 @@ MP_CONTENIDO.agregar({
         "Correcta: Kawasaki completo: IGIV 2 g/kg más aspirina.",
         "No: con fiebre y 4 o más criterios principales es un Kawasaki completo, no escarlatina.",
         "No: el tratamiento estándar es la IGIV 2 g/kg más aspirina.",
-        "No: tratar dentro de los 10 días de fiebre reduce los aneurismas; no se espera."
+        "No: la inmunoglobulina IV en los primeros 10 días es la que previene los aneurismas coronarios; la aspirina sola no basta."
       ]
     },
     {
@@ -172,7 +172,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Lactante de <span class='hy'>4 meses</span> con 6 días de fiebre, conjuntivitis bilateral sin secreción, labios rojos y edema de manos y pies. Se diagnostica enfermedad de Kawasaki. El ecocardiograma muestra la descendente anterior con <span class='hy'>Z score 3,1</span>. ¿Tratamiento inicial?",
       "options": [
         "IGIV 2 g/kg sola y ecocardiograma de control al alta",
-        "Esperar 36 horas para ver si responde antes de decidir la terapia",
+        "IGIV 2 g/kg y aspirina, reservando el adyuvante si persiste la fiebre",
         "IGIV 2 g/kg y aspirina, más un adyuvante como corticoide",
         "Infliximab en lugar de IGIV por tener ya una dilatación coronaria"
       ],
@@ -205,7 +205,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-15",
       "porOpcion": [
         "No: con rasgos de alto riesgo se considera intensificar con un adyuvante.",
-        "No: esperar la resistencia para intensificar es la trampa.",
+        "No: con dilatación coronaria ya presente (alto riesgo) el adyuvante se agrega desde el inicio, no después.",
         "Correcta: alto riesgo (menor de 6 meses y Z score de 2,5 o más): IGIV y aspirina más un adyuvante.",
         "No: la IGIV sigue siendo el estándar; en alto riesgo se le suma un adyuvante."
       ]
@@ -753,7 +753,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Esperar hasta el año para dar huevo, cuando el intestino ya madura",
         "Pedir pruebas de alergia antes de dar huevo",
-        "Dar solo la clara después de los 2 años",
+        "Dar solo la yema desde los 6 meses y la clara después del año",
         "Incluir huevo cocido desde ya, al menos 2 veces por semana"
       ],
       "correct": 3,
@@ -774,7 +774,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: la introducción de alérgenos no debe retrasarse.",
         "No: la introducción temprana de alérgenos es segura; no se retrasa.",
-        "No: la introducción de alérgenos no debe retrasarse.",
+        "No: se incluye el huevo cocido completo desde ya, sin separar la clara de la yema.",
         "Correcta: huevo cocido desde el inicio de la alimentación complementaria, al menos 2 veces por semana."
       ]
     },
@@ -923,8 +923,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Lactante de 5 meses cuyo perímetro cefálico estaba en el percentil 25 y hoy está en el <span class='hy'>percentil 90</span>, con <span class='hy'>fontanela abombada</span>. El desarrollo va bien. ¿Qué haces?",
       "options": [
         "Tranquilizar: el percentil 90 es normal",
-        "Solo pedir el perímetro cefálico de los padres",
-        "Medir de nuevo en 6 meses",
+        "Medir el perímetro de los padres: si es grande, es macrocefalia familiar",
+        "Repetir la medición en 1 mes y decidir si sigue creciendo",
         "Neuroimagen (ecografía transfontanelar o RM)"
       ],
       "correct": 3,
@@ -940,8 +940,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-22",
       "porOpcion": [
         "No: lo alarmante es la trayectoria: cruzó dos o más líneas de percentil.",
-        "No: con fontanela abombada y cruce de percentiles se estudia con neuroimagen.",
-        "No: cruzar dos o más percentiles con fontanela abombada exige estudiar ya.",
+        "No: un cruce de percentiles con fontanela abombada no se atribuye a macrocefalia familiar sin descartar hidrocefalia.",
+        "No: la fontanela abombada con cruce de percentiles exige neuroimagen sin esperar un mes.",
         "Correcta: neuroimagen por cruce de percentiles con fontanela abombada."
       ]
     },
@@ -1602,8 +1602,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Yeso cerrado y control radiográfico en 6 semanas",
         "Reducción quirúrgica y fijación",
-        "Vendaje elástico y carga inmediata del miembro",
-        "Tracción por 3 semanas"
+        "Reducción cerrada bajo sedación e inmovilización con yeso",
+        "Aparato ortopédico removible con movilización temprana"
       ],
       "correct": 1,
       "whyCorrect": "Las fracturas que comprometen el cartílago de crecimiento (epifisiólisis) son quirúrgicas en los tipos III y IV con desplazamiento mayor de 2 mm, para evitar la epifisiodesis (cierre prematuro de la fisis), su complicación más frecuente.",
@@ -1619,8 +1619,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: los tipos III y IV desplazados más de 2 mm son quirúrgicos.",
         "Correcta: Salter-Harris III con más de 2 mm de desplazamiento: reducción quirúrgica y fijación.",
-        "No: es una fractura fisaria desplazada; es quirúrgica.",
-        "No: los tipos III y IV desplazados más de 2 mm son quirúrgicos."
+        "No: una fractura desplazada que compromete la superficie articular (Salter-Harris III) requiere reducción anatómica con fijación.",
+        "No: con desplazamiento hay que reducir y fijar; moverla sin hacerlo arriesga el cierre prematuro de la fisis."
       ]
     },
     {
@@ -2213,7 +2213,7 @@ MP_CONTENIDO.agregar({
         "Seguirla un año más: así no vuelve el acné",
         "No pasar de 3 meses de antibiótico",
         "Cambiarla a minociclina, que es más segura",
-        "Dejarla de por vida a dosis más bajas"
+        "Mantenerla 12 meses solo durante los meses de mayor actividad del acné"
       ],
       "correct": 1,
       "whyCorrect": "Se recomienda limitar el antibiótico sistémico para el acné a 3 meses; prolongarlo debe ser excepcional por el riesgo de resistencia. Doxiciclina y limeciclina se prefieren sobre minociclina y tetraciclina.",
@@ -2234,7 +2234,7 @@ MP_CONTENIDO.agregar({
         "No: el antibiótico sistémico para el acné se limita a 3 meses.",
         "Correcta: limitar el antibiótico sistémico a 3 meses.",
         "No: la doxiciclina se prefiere sobre la minociclina.",
-        "No: prolongar el antibiótico debe ser excepcional por el riesgo de resistencia."
+        "No: los antibióticos orales se limitan a unos 3 meses por el riesgo de resistencia."
       ]
     },
     {
@@ -2578,8 +2578,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Al menos un tercio del diámetro, unos 4 cm",
         "Unos 5 a 6 cm, igual que en el adulto",
-        "Apenas 1 cm, para no fracturar costillas",
-        "La que se logre, a 60 compresiones por minuto"
+        "Al menos la mitad del diámetro, unos 6 cm",
+        "Al menos 2 cm, para no lesionar el hígado"
       ],
       "correct": 0,
       "whyCorrect": "ILCOR sugiere comprimir el tórax del lactante al menos un tercio de su diámetro anteroposterior, unos 4 cm; en el niño, al menos un tercio, unos 5 cm. La frecuencia puede ser de 100 a 120 por minuto, como en el adulto.",
@@ -2599,8 +2599,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: al menos un tercio del diámetro anteroposterior, unos 4 cm.",
         "No: unos 5 cm es en el niño; en el lactante, unos 4 cm.",
-        "No: se comprime al menos un tercio del tórax, unos 4 cm.",
-        "No: la frecuencia es de 100 a 120 por minuto, con al menos un tercio de profundidad."
+        "No: la profundidad recomendada es de al menos un tercio del diámetro, unos 4 cm; comprimir la mitad aumenta el riesgo de lesión.",
+        "No: 2 cm es insuficiente; se comprime al menos un tercio del diámetro, unos 4 cm."
       ]
     },
     {

@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": "psq-c01",
@@ -88,7 +88,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Alprazolam en dosis bajas por tiempo indefinido",
         "Sertralina o venlafaxina, con revisión periódica",
-        "Haloperidol en la noche para las pesadillas",
+        "Paroxetina más risperidona desde el inicio",
         "Ningún fármaco: el TEPT solo se trata con psicoterapia"
       ],
       "correct": 1,
@@ -109,7 +109,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: el fármaco que NICE considera es venlafaxina o un ISRS como la sertralina, no una benzodiacepina.",
         "Correcta: venlafaxina o un ISRS como la sertralina, revisando el tratamiento con regularidad.",
-        "No: no es lo que indica NICE; la opción es venlafaxina o un ISRS.",
+        "No: sin psicosis no se indica antipsicótico; el fármaco de primera línea es un ISRS o venlafaxina.",
         "No: si la persona prefiere fármacos, NICE indica considerar venlafaxina o un ISRS."
       ]
     },
@@ -160,8 +160,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Peso, cintura, PA, glucemia o HbA1c, lípidos, prolactina y ECG",
         "Solo hemograma, porque el riesgo principal es la agranulocitosis",
-        "Electroencefalograma y tomografía de cráneo a todos",
-        "Nada antes; el control metabólico empieza a los 3 meses"
+        "Solo peso y glucemia, lo que más cambia con el fármaco",
+        "Perfil metabólico y ECG solo si hay antecedente cardiaco"
       ],
       "correct": 0,
       "whyCorrect": "Antes de iniciar un antipsicótico se registran peso, perímetro de cintura, pulso y presión arterial, glucemia en ayunas o HbA1c, perfil lipídico y prolactina, trastornos del movimiento y estado nutricional. Se ofrece un ECG si hay riesgo cardiovascular específico, como la hipertensión.",
@@ -185,8 +185,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: línea de base metabólica, prolactina y ECG porque tiene hipertensión.",
         "No: la línea de base de NICE es metabólica, cardiovascular y de prolactina, no solo un hemograma.",
-        "No: no están en la línea de base que indica NICE antes del antipsicótico.",
-        "No: las mediciones se hacen y se registran antes de empezar."
+        "No: la línea de base incluye PA, lípidos, prolactina y ECG.",
+        "No: la línea de base completa se registra en todos antes de iniciar."
       ]
     },
     {
@@ -235,8 +235,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 26 años con <span class='hy'>obsesiones de contaminación y lavado de manos</span> de 3 horas al día que ya le afectan el trabajo (deterioro funcional moderado). ¿Qué le ofreces?",
       "options": [
         "Benzodiacepina para la ansiedad",
-        "Psicoanálisis de largo plazo",
-        "Antipsicótico atípico de inicio",
+        "TCC de baja intensidad guiada, sin fármaco",
+        "ISRS más antipsicótico desde el inicio",
         "ISRS o TCC intensiva con exposición"
       ],
       "correct": 3,
@@ -252,8 +252,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-26",
       "porOpcion": [
         "No: el tratamiento que indica NICE es un ISRS o una TCC con exposición y prevención de respuesta.",
-        "No: la psicoterapia indicada es la TCC con exposición y prevención de respuesta.",
-        "No: NICE ofrece de inicio un ISRS o TCC intensiva, no un antipsicótico.",
+        "No: con deterioro moderado se ofrece ISRS o TCC intensiva con exposición.",
+        "No: el antipsicótico solo se agrega si falla el ISRS.",
         "Correcta: con deterioro moderado se elige entre un ISRS o TCC intensiva con exposición."
       ]
     },
@@ -267,7 +267,7 @@ MP_CONTENIDO.agregar({
         "Solo TCC de baja intensidad",
         "Solo un ISRS y control en 6 meses",
         "ISRS y TCC con exposición, combinados",
-        "Una benzodiacepina hasta que mejore"
+        "ISRS y TCC de baja intensidad, combinados"
       ],
       "correct": 2,
       "whyCorrect": "En el adulto con TOC y deterioro funcional grave se ofrece el tratamiento combinado: ISRS más TCC con exposición y prevención de respuesta.",
@@ -288,7 +288,7 @@ MP_CONTENIDO.agregar({
         "No: la TCC de baja intensidad es para el deterioro leve.",
         "No: con deterioro grave se ofrece el tratamiento combinado, no un solo fármaco.",
         "Correcta: con deterioro grave, ISRS más TCC con exposición y prevención de respuesta.",
-        "No: el tratamiento que indica NICE en el TOC grave es ISRS más TCC."
+        "No: con deterioro grave se requiere TCC intensiva con exposición."
       ]
     }
   ],
