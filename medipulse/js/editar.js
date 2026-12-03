@@ -286,6 +286,7 @@ Reglas:
 - "porOpcion": una frase por opción, en el mismo orden: por qué es correcta o por qué no.
 - "cambios": de 2 a 5 frases cortas con lo que cambiaste y por qué la hace más difícil.
 - Ajusta la explicación, la perla y la trampa a la nueva versión.
+${CALIDAD_Q}
 Español neutro, sin markdown.${focusLine()}`,
       tools: [T_DIFICIL], label: "Hacer más difícil",
       user: `${preguntaTexto(v)}\n\n${ideas.length ? `Cómo hacerla más difícil:\n- ${ideas.join("\n- ")}\n` : ""}${edBase.instr.trim() ? `Instrucciones del médico: ${edBase.instr.trim()}\n` : ""}`}, "report_version");

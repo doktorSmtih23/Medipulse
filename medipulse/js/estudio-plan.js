@@ -142,10 +142,13 @@ Reglas:
 - NO preguntes características basales, número de pacientes ni detalles que no cambian la conclusión.
 - La respuesta correcta debe poder comprobarse SOLO con el documento: "cita" es una frase COPIADA TAL CUAL del documento que la respalda y "page" su página según las marcas [pág. N]. Si no puedes citarla, no hagas la pregunta.
 - "concepto": qué concepto fundamental trabaja la pregunta, en pocas palabras.
+${CALIDAD_Q}
+La "cita" respalda SOLO la opción correcta; los distractores salen de escenarios vecinos, no del documento.
 Español neutro, sin markdown.${focusLine()}`,
       user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.${conf.length ? `\nConfusiones que el estudiante mostró en sesiones anteriores de este tema: ${conf.join(" | ")}. Si estas páginas lo permiten, incluye 1 o 2 preguntas que pongan a prueba esos puntos (sin decir que vienen de sus errores).` : ""}`}]}, "report_pretest");
-    const ia = {}, ids = [];
-    (r.preguntas || []).filter(x => estPreguntaValida(x, textoPag)).slice(0, EST_PRE_MAX).forEach((x, i) => {
+    const ia = {}, ids = [], validas = (r.preguntas || []).filter(x => estPreguntaValida(x, textoPag)).slice(0, EST_PRE_MAX);
+    await qAuditar(validas, "Reforzar el pre-test");
+    validas.forEach((x, i) => {
       const orden = shuffle([0, 1, 2, 3]), id = `ia${a.id}_${i}`;   // el modelo tiende a poner la correcta en la misma letra
       ia[id] = {id, ia: true, topic: String(x.concepto || "").trim().slice(0, 80) || "Pregunta del pre-test", vignette: String(x.vignette).trim(), options: orden.map(j => String(x.options[j]).trim()),
         correct: orden.indexOf(x.correct), page: x.page > 0 && x.page <= s.pages ? x.page : 0, cita: String(x.cita).trim(), specialty: s.spec || "Medicina Interna"};

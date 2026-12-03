@@ -112,7 +112,9 @@ Reglas:
 - "specialty" es la más cercana de la lista permitida; "area" es la especialidad o subespecialidad real del tema (p. ej. Neurología, Psiquiatría, Infectología, Dermatología).
 - "citas": de 1 a 3 frases copiadas textualmente del documento, sin cambiar ni una palabra (máximo 300 caracteres cada una), que respalden los datos del ítem; cada una con su "page". Si el ítem junta datos de varias páginas, incluye una cita de cada página. "page" es la página principal.
 - "whyCorrect", "pearl", "trap", "why" y "redFlag" también deben salir del documento. Si el documento no menciona una trampa, una bandera roja o por qué algo es importante, deja ese campo vacío: no lo completes con conocimiento propio.
-- Texto plano, sin markdown ni LaTeX.`;
+- Texto plano, sin markdown ni LaTeX.
+
+${CALIDAD_Q}`;
 // Petición para que la IA elija por sí misma lo más relevante
 function autoAsk(o){
   o = o || {};
@@ -176,6 +178,7 @@ async function aiGenerate(sel, title, ask, imagen){
   const lab = gen.label.trim(), withLab = t => lab ? (t ? `${lab} · ${t}` : lab) : t;
   const qs = (data.questions||[]).filter(q=>okStr(q.vignette) && Array.isArray(q.options) && q.options.length===4 && q.options.every(okStr) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<4)
     .map(q=>{ const cs = citas(q); return {kind:"q", on:true, qtype: ["caso","critica","directa"].includes(q.qtype) ? q.qtype : "caso", tipo: (typeof CASO_TIPO_DE !== "undefined" && CASO_TIPO_DE[q.clase]) || undefined, specialty: ESPS().includes(q.specialty)?q.specialty:"Medicina Interna", area: (q.area||"").trim(), topic:withLab(q.topic||""), vignette:q.vignette, options:q.options, correct:q.correct, whyCorrect:q.whyCorrect||"", porOpcion: Array.isArray(q.porOpcion) && q.porOpcion.length === (q.options||[]).length ? q.porOpcion.map(t => String(t||"").trim()) : undefined, pearl:q.pearl||"", trap:q.trap||"", page:fixPage(q.page), pages: paginas(q, cs), citas: cs}; });
+  if (qs.length && !imagen) { const n = await qAuditar(qs); if (n) toast(`La IA reforzó ${n} distractor${n === 1 ? "" : "es"} flojo${n === 1 ? "" : "s"}.`); }
   const hs = (data.fichas||[]).filter(h=>okStr(h.title) && Array.isArray(h.thresholds) && h.thresholds.length && h.thresholds.every(x=>x && okStr(x.label) && okStr(x.val)))
     .map(h=>{ const cs = citas(h); return {kind:"h", on:true, specialty: ESPS().includes(h.specialty)?h.specialty:"Medicina Interna", area: (h.area||"").trim(), title:withLab(h.title), badge:h.badge||"", thresholds:h.thresholds.slice(0,6).map(x=>({label:x.label, val:x.val})), redFlag:h.redFlag||"", trap:h.trap||"", relevance: Math.max(1, Math.min(5, parseInt(h.relevance)||3)), why: h.why||"", page:fixPage(h.page), pages: paginas(h, cs), citas: cs}; })
     .sort((a,b)=>b.relevance-a.relevance);

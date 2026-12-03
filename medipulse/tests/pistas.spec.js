@@ -58,3 +58,16 @@ test("las reglas que recibe la IA piden distractores competitivos y un enunciado
   expect(sys).toContain("Distractores competitivos");
   expect(sys).toContain("no nombres el año ni la versión de la guía");
 });
+
+// Auditoría del banco (dic. 2026): distractores absurdos o que se contradecían solos se reemplazaron por escenarios vecinos.
+// Esta lista evita que vuelvan: ningún archivo de contenido conserva el texto flojo de antes.
+test("los distractores flojos que se reforzaron en el banco no vuelven", async () => {
+  const fs = require("fs"), path = require("path");
+  const dir = path.join(__dirname, "..", "data", "contenido");
+  const textos = fs.readdirSync(dir).filter(f => f.endsWith(".js")).map(f => fs.readFileSync(path.join(dir, f), "utf8")).join("\n");
+  const viejos = ["Tomar 5 litros de agua al día o incluso más", "Solo se deja en los hombres", "Naloxona en dosis alta antes que el desfibrilador",
+    "Naloxona 2 mg IV en bolo", "Trasplante hepático urgente sin más medidas", "Esperar 15 minutos el efecto completo", "Mastectomía bilateral como única opción",
+    "Biopsia repetida cada año", "Una benzodiacepina hasta que mejore", "Nada antes; el control metabólico empieza a los 3 meses"];
+  expect(viejos.filter(v => textos.includes(v))).toEqual([]);
+  expect(textos).toContain("Orinar 1,5 L al día (tomar 2 L)");   // el reemplazo quedó guardado
+});

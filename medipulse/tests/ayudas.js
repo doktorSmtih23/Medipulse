@@ -20,10 +20,12 @@ function vigilarErrores(page, {ignorar = []} = {}){
 //   {status: 500}                    → error del servicio
 // Devuelve la lista de peticiones recibidas para revisar qué se envió.
 async function simularIA(page, responder){
-  const peticiones = [];
+  const peticiones = []; peticiones.auditorias = [];
   const ev = (t, d) => `event: ${t}\ndata: ${JSON.stringify(d)}\n\n`;
   await page.route("https://api.anthropic.com/**", async route => {
-    const body = route.request().postDataJSON(); peticiones.push(body);
+    const body = route.request().postDataJSON();
+    // La revisión de distractores (segunda pasada) se lleva aparte: las pruebas que cuentan o leen «la última petición» miran solo lo que pidieron ellas.
+    if (body.tools && body.tools[0] && body.tools[0].name === "report_auditoria") peticiones.auditorias.push(body); else peticiones.push(body);
     const r = await responder(body);
     if (r.status) return route.fulfill({status: r.status, headers: {"content-type": "application/json", "access-control-allow-origin": "*"},
       body: JSON.stringify({type: "error", error: {type: "api_error", message: "simulado"}})});

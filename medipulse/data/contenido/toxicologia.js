@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Toxicología",
   "prefijo": "tox",
   "paquete": "toxicologia",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-03",
   "revision": "verificada",
   "casos": [
     {
@@ -162,7 +162,7 @@ MP_CONTENIDO.agregar({
         "Fomepizol de rutina junto a la acetilcisteína",
         "Hemodiálisis y acetilcisteína a ≥12,5 mg/kg/h",
         "Carbón activado en dosis múltiples por sonda",
-        "Trasplante hepático urgente sin más medidas"
+        "Acetilcisteína a 12,5 mg/kg/h sin hemodiálisis"
       ],
       "correct": 1,
       "whyCorrect": "Con un nivel de 900 µg/mL o más y acidosis o alteración de la conciencia por el acetaminofén se recomienda hemodiálisis además de la acetilcisteína. Durante la diálisis, la infusión IV debe ir a 12,5 mg/kg/h o más.",
@@ -183,7 +183,7 @@ MP_CONTENIDO.agregar({
         "No: el consenso no encontró datos para recomendar fomepizol de rutina.",
         "Correcta: nivel de 900 µg/mL o más con acidosis y estupor indica hemodiálisis, con la acetilcisteína IV a 12,5 mg/kg/h o más.",
         "No: lo indicado en este escenario es la hemodiálisis, no el carbón en dosis múltiples.",
-        "No: el trasplante se consulta ante daño hepático progresivo, no reemplaza la diálisis ni la acetilcisteína."
+        "No: con estupor, acidosis y nivel de 950 µg/mL hay criterio de hemodiálisis."
       ]
     },
     {
@@ -232,7 +232,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 34 años con sobredosis de heroína presenciada por su pareja. Al llegar, <span class='hy'>no responde, no respira y no tiene pulso</span>. Tienes naloxona intranasal en el maletín. ¿Cuál es la prioridad?",
       "options": [
         "Naloxona intranasal y esperar 2 minutos su efecto",
-        "Naloxona en dosis alta antes que el desfibrilador",
+        "Intubación orotraqueal antes de cualquier otra medida",
         "Solo ventilaciones hasta que actúe la naloxona IN",
         "RCP de alta calidad; naloxona sin interrumpirla"
       ],
@@ -253,7 +253,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-27",
       "porOpcion": [
         "No: no se retrasa la RCP esperando el efecto de la naloxona.",
-        "No: la naloxona no revierte la fibrilación ventricular; la RCP y la desfibrilación van primero.",
+        "No: sin pulso la prioridad son las compresiones de alta calidad.",
         "No: sin pulso se dan compresiones y ventilaciones, no solo ventilaciones.",
         "Correcta: en paro, RCP de alta calidad; la naloxona solo si no interfiere con ella."
       ]
@@ -306,7 +306,7 @@ MP_CONTENIDO.agregar({
         "6 mg IV: duplicar la dosis",
         "3 mg IV: repetir la misma dosis",
         "1 mg IV cada 5 minutos",
-        "Esperar 15 minutos el efecto completo"
+        "Pralidoxima sola y reevaluar a los 15 minutos"
       ],
       "correct": 0,
       "whyCorrect": "Si a los 3 a 5 minutos no hay mejoría en los parámetros, se duplica la dosis de atropina y se sigue duplicando mientras no haya respuesta. Repetir la dosis inicial retrasa la atropinización: algunos pacientes requieren decenas o cientos de miligramos.",
@@ -323,7 +323,7 @@ MP_CONTENIDO.agregar({
         "Correcta: sin respuesta a los 5 minutos, se duplica la dosis (de 3 a 6 mg).",
         "No: repetir la dosis inicial retrasa la atropinización; se duplica.",
         "No: dosis menores retrasan aún más la atropinización; se duplica.",
-        "No: la atropina actúa en pocos minutos; a los 3 a 5 minutos sin respuesta se duplica."
+        "No: con broncorrea y bradicardia la prioridad es la atropina titulada, duplicando la dosis."
       ]
     },
     {
@@ -408,7 +408,7 @@ MP_CONTENIDO.agregar({
         "Doblar el bolo de atropina hasta secar",
         "Corticoide IV por neumonitis química",
         "Medir volúmenes y gases; intubar a tiempo",
-        "Fisioterapia de cuello y vigilancia diaria"
+        "Pralidoxima en bolo para revertir la debilidad"
       ],
       "correct": 2,
       "whyCorrect": "La debilidad para flexionar el cuello es un signo temprano del síndrome intermedio, que puede progresar a falla respiratoria. Se miden el volumen corriente o minuto y los gases, y un valor acordado localmente dispara la sedación y la intubación profilácticas.",
@@ -429,7 +429,7 @@ MP_CONTENIDO.agregar({
         "No: los signos muscarínicos ya están controlados; la debilidad del cuello anuncia el síndrome intermedio.",
         "No: el papel de los corticoides en la neumonitis no se conoce y no trata la falla respiratoria.",
         "Correcta: debilidad del cuello con uso de accesorios: medir volúmenes y gases e intubar de forma profiláctica.",
-        "No: estos pacientes pueden progresar a falla respiratoria y requieren vigilancia estrecha."
+        "No: el síndrome intermedio exige soporte ventilatorio; las oximas no lo revierten."
       ]
     },
     {
@@ -442,7 +442,7 @@ MP_CONTENIDO.agregar({
         "Atropina titulada, sin oximas",
         "Pralidoxima 30 mg/kg y luego en infusión",
         "Obidoxima 250 mg y luego en infusión",
-        "Fisostigmina IV para revertir el cuadro"
+        "Atropina titulada más pralidoxima si hay fasciculaciones"
       ],
       "correct": 0,
       "whyCorrect": "El manejo inicial del carbamato es el mismo de los organofosforados: estabilizar y atropinizar de forma individual. Pero las oximas no se recomiendan en la intoxicación por carbamatos.",
@@ -463,7 +463,7 @@ MP_CONTENIDO.agregar({
         "Correcta: en el carbamato se titula la atropina y no se recomiendan oximas.",
         "No: es el esquema de pralidoxima para organofosforados; en carbamatos no se recomiendan oximas.",
         "No: la obidoxima también es una oxima; no se recomienda en carbamatos.",
-        "No: la fisostigmina inhibe la acetilcolinesterasa y empeoraría el cuadro colinérgico."
+        "No: en carbamatos la inhibición es reversible y las oximas no se indican."
       ]
     },
     {
@@ -476,7 +476,7 @@ MP_CONTENIDO.agregar({
         "Nivel sérico de difenhidramina urgente",
         "ECG sin efecto de tricíclicos",
         "TAC de cráneo simple sin lesiones",
-        "Una prueba terapéutica con flumazenil"
+        "Gasometría arterial con lactato"
       ],
       "correct": 1,
       "whyCorrect": "La fisostigmina puede causar arritmias y muerte si hay toxicidad por antidepresivos tricíclicos. Solo se aplica después de un ECG de 12 derivaciones sin efectos cardiacos de tricíclicos. Debe haber atropina a la cabecera por si se pasa a un exceso colinérgico.",
@@ -497,7 +497,7 @@ MP_CONTENIDO.agregar({
         "No: el nivel no decide el uso de fisostigmina; el ECG sí.",
         "Correcta: la fisostigmina solo se aplica tras un ECG sin efectos de tricíclicos.",
         "No: el requisito es el ECG, por el riesgo de arritmias con tricíclicos.",
-        "No: el flumazenil es antídoto de benzodiacepinas, no del toxidrome anticolinérgico."
+        "No: lo que define la seguridad de la fisostigmina es el ECG sin efecto de tricíclicos."
       ]
     },
     {
@@ -508,7 +508,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 52 años con epilepsia que toma <span class='hy'>alprazolam a diario desde hace años</span>. La traen somnolienta tras tomar muchas tabletas. Responde al estímulo verbal, protege la vía aérea y tiene <span class='hy'>signos vitales normales</span>. ¿Qué haces?",
       "options": [
         "Flumazenil 0,2 mg IV en bolo",
-        "Naloxona 2 mg IV en bolo",
+        "Intubación profiláctica por la sobredosis",
         "Carbón activado por sonda",
         "Soporte, sin flumazenil"
       ],
@@ -529,7 +529,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-27",
       "porOpcion": [
         "No: es tolerante y tiene epilepsia; el flumazenil puede precipitar abstinencia o convulsiones.",
-        "No: no hay depresión respiratoria ni miosis de un toxidrome opioide.",
+        "No: responde al estímulo verbal y protege la vía aérea; basta el soporte.",
         "No: con depresión del sistema nervioso central el carbón está contraindicado por aspiración.",
         "Correcta: soporte sin flumazenil por la tolerancia y la epilepsia."
       ]

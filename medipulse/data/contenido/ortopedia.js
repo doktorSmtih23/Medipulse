@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": "ort-c01",
@@ -718,7 +718,7 @@ MP_CONTENIDO.agregar({
       "src": "cto_tm",
       "vignette": "Adolescente con una lesión agresiva en el fémur distal en la radiografía. En el servicio de urgencias proponen hacer la <span class='hy'>biopsia hoy</span>, antes de la resonancia, para «ganar tiempo». ¿Qué es lo correcto?",
       "options": [
-        "Biopsiar hoy en urgencias con cualquier abordaje",
+        "Biopsia incisional en urgencias con un abordaje transverso",
         "Biopsia excisional de todo el tumor ahora",
         "Completar imagen y que biopsie el cirujano",
         "No biopsiar: tratar según la radiografía"
@@ -735,7 +735,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-25",
       "porOpcion": [
-        "No: todos los estudios de imagen se completan antes de la biopsia.",
+        "No: el trayecto de la biopsia debe planearse para resecarse junto con el tumor; lo decide el cirujano oncológico tras completar la imagen.",
         "No: la biopsia excisional solo se hace en tumores benignos.",
         "Correcta: completar la imagen y que biopsie el cirujano que hará la resección.",
         "No: se necesita biopsia, hecha después de completar la imagen."

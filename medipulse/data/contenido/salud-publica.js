@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Epidemiología y Estadística",
   "prefijo": "sp",
   "paquete": "salud-publica",
-  "actualizado": "2026-11-24",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": 19,
@@ -645,7 +645,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 55 años, sin antecedentes familiares ni síntomas. Nunca se ha tamizado para cáncer colorrectal y en su municipio no hay colonoscopia disponible. ¿Qué le ordenas?",
       "options": [
         "Sangre oculta inmunoquímica cada 2 años",
-        "Colonoscopia cada 5 años, obligatoria aunque no haya",
+        "Colonoscopia cada 10 años, remitiéndolo a otro municipio",
         "Antígeno carcinoembrionario anual como tamizaje",
         "Nada hasta que tenga sangrado o cambio del hábito"
       ],
@@ -662,7 +662,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-23",
       "porOpcion": [
         "Correcta: sin colonoscopia disponible, sangre oculta inmunoquímica cada 2 años desde los 50.",
-        "No: la colonoscopia cada 10 años es la opción cuando está disponible.",
+        "No: si no hay colonoscopia disponible el tamizaje se hace con sangre oculta inmunoquímica cada 2 años.",
         "No: el antígeno carcinoembrionario no sirve como tamizaje.",
         "No: desde los 50 años se tamiza sin esperar síntomas."
       ]

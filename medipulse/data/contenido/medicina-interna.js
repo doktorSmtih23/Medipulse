@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": 1,
@@ -186,10 +186,10 @@ MP_CONTENIDO.agregar({
       "src": "ukka_k",
       "vignette": "Paciente con ERC estadio 5 llega por debilidad muscular. <span class='hy'>K+ sérico 7.1 mEq/L</span> y ECG muestra <span class='hy'>ondas T picudas y ensanchamiento del QRS</span>. ¿Cuál es el primer fármaco a administrar?",
       "options": [
-        "Resina de intercambio iónico (poliestireno sulfonato) vía oral",
-        "Insulina 10 U con 25 g de glucosa IV como única medida",
+        "Salbutamol nebulizado a dosis alta (10 a 20 mg)",
+        "Insulina rápida 10 U con 25 g de glucosa IV",
         "Gluconato de calcio al 10 %, 30 mL IV en 10 minutos",
-        "Furosemida oral y restricción dietética de potasio"
+        "Bicarbonato de sodio 50 mEq IV en bolo para corregir la acidosis"
       ],
       "correct": 2,
       "whyCorrect": "Con hiperkalemia y cambios en el ECG, lo primero es proteger el corazón con calcio IV: gluconato de calcio al 10 %, 30 mL en 10 minutos (o cloruro de calcio al 10 %, 10 mL en 5 minutos, en el contexto de reanimación). El calcio no baja el K+; después se redistribuye y se elimina.",
@@ -211,10 +211,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-15",
       "porOpcion": [
-        "No: el resonio ya no se usa de rutina en la hiperkalemia aguda.",
-        "No: con cambios en el ECG primero se protege el corazón con calcio; la insulina va después.",
+        "No: baja el potasio, pero con QRS ensanchado primero se estabiliza la membrana con calcio.",
+        "No: pasa el potasio a la célula, pero no protege el miocardio; va después del calcio.",
         "Correcta: con cambios en el ECG, primero calcio IV: gluconato de calcio al 10 %, 30 mL en 10 minutos.",
-        "No: con cambios en el ECG lo primero es proteger el corazón con calcio IV."
+        "No: su efecto sobre el potasio es inconsistente y no estabiliza la membrana; no es el primer fármaco."
       ]
     },
     {
@@ -1093,7 +1093,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 76 años con 1 año de <span class='hy'>marcha lenta, de base amplia, «magnética»</span>, con dificultad para girar, y <span class='hy'>urgencia urinaria</span>. Fuerza y sensibilidad normales. La RM muestra <span class='hy'>ventriculomegalia (índice de Evans 0,34)</span>. ¿Qué prueba confirma el diagnóstico y predice la respuesta a la derivación?",
       "options": [
         "Punción lumbar de gran volumen con medición de la marcha antes y después",
-        "Una segunda resonancia a los 6 meses para ver si los ventrículos siguen creciendo",
+        "Derivación ventriculoperitoneal de inmediato, porque la RM ya confirma el diagnóstico",
         "PET con amiloide para descartar enfermedad de Alzheimer",
         "Electromiografía de miembros inferiores para buscar neuropatía"
       ],
@@ -1138,7 +1138,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-15",
       "porOpcion": [
         "Correcta: punción lumbar de 30 a 50 mL: la mejoría de la marcha confirma y predice la respuesta a la derivación.",
-        "No: la imagen es necesaria para el diagnóstico, pero no predice la respuesta al tratamiento.",
+        "No: la ventriculomegalia no basta; hay que demostrar la respuesta a la punción de gran volumen antes de operar.",
         "No: la prueba que confirma y predice la respuesta es la punción lumbar de gran volumen.",
         "No: fuerza y sensibilidad son normales; la prueba indicada es la punción lumbar de gran volumen."
       ]
@@ -1205,9 +1205,9 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de <span class='hy'>58 años</span> con deterioro cognitivo de <span class='hy'>inicio rápido</span> en pocos meses, que ya le impide trabajar. Su esposa lo confirma. La RM no muestra infartos ni tumor. ¿Qué evaluación diagnóstica adicional debe considerarse?",
       "options": [
         "Estudios de LCR o pruebas genéticas, por ser una demencia atípica",
-        "Ninguna: es Alzheimer típico y basta iniciar donepezilo",
-        "Repetir el MoCA en 1 año",
-        "Solo pruebas de tiroides y vitamina B12"
+        "Enfermedad de Alzheimer típica: iniciar donepezilo y reevaluar en 6 meses",
+        "Repetir el MoCA en 3 meses y observar la evolución",
+        "Pruebas de tiroides, B12 y VDRL; si son normales, diagnosticar Alzheimer"
       ],
       "correct": 0,
       "whyCorrect": "Inicio antes de los 65 años, comienzo rápido o compromiso de varios dominios sin afectar la memoria episódica son rasgos de demencia atípica. En esos casos puede considerarse evaluar con biomarcadores en LCR o pruebas genéticas, además de la historia corroborada por un familiar y el examen mental.",
@@ -1234,9 +1234,9 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-15",
       "porOpcion": [
         "Correcta: inicio antes de los 65 años y curso rápido: considerar LCR o pruebas genéticas.",
-        "No: el inicio antes de los 65 años y el comienzo rápido son rasgos de demencia atípica.",
-        "No: los rasgos atípicos piden considerar LCR o pruebas genéticas, no esperar.",
-        "No: en la demencia atípica puede considerarse LCR o pruebas genéticas."
+        "No: un deterioro de inicio rápido en meses no es el curso del Alzheimer típico y obliga a buscar otras causas.",
+        "No: esperar retrasa el estudio de una demencia rápidamente progresiva, que requiere evaluación adicional ya.",
+        "No: descartar causas reversibles es necesario, pero un curso rápido exige además estudios de LCR o genéticos."
       ]
     },
     {
@@ -1731,8 +1731,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Que ya pasó lo peor y puede irse a casa sin controles",
         "Que la fase crítica suele ser ahora: vigilarlo",
-        "Que puede volver a trabajar mañana",
-        "Que solo vuelva si reaparece la fiebre alta"
+        "Que puede irse si toma abundante líquido oral y acetaminofén",
+        "Que vuelva a control en una semana con hemograma"
       ],
       "correct": 1,
       "whyCorrect": "La fase crítica ocurre en general entre los días 4 y 6 de la enfermedad y suele coincidir con la defervescencia. Ahí aparece la fuga de plasma, que puede llevar al choque; dura unas 48 a 72 horas.",
@@ -1748,8 +1748,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: la caída de la fiebre suele coincidir con la fase crítica.",
         "Correcta: la fase crítica suele ser entre los días 4 y 6, con la caída de la fiebre.",
-        "No: está en la fase crítica, cuando aparece la fuga de plasma.",
-        "No: el riesgo es ahora, sin fiebre: la fase crítica coincide con la defervescencia."
+        "No: el líquido oral ayuda, pero la caída de la fiebre marca el inicio de la fase crítica y exige vigilancia.",
+        "No: la fase crítica ocurre en las primeras horas tras la caída de la fiebre; una semana es demasiado tarde."
       ]
     },
     {
@@ -1762,7 +1762,7 @@ MP_CONTENIDO.agregar({
         "Transfundir plaquetas para prevenir sangrado",
         "No transfundir: no previene el sangrado",
         "Transfundir plasma fresco congelado",
-        "Dar corticoide para subir las plaquetas"
+        "Transfundir plaquetas solo si bajan de 10.000/mm³, aunque no haya sangrado"
       ],
       "correct": 1,
       "whyCorrect": "En pacientes con trombocitopenia, la transfusión profiláctica de plaquetas no previene el sangrado y puede contribuir a la sobrecarga de líquidos. La transfusión de sangre se reserva para el sangrado grave.",
@@ -1779,7 +1779,7 @@ MP_CONTENIDO.agregar({
         "No: la transfusión profiláctica de plaquetas no previene el sangrado y puede sobrecargar de líquidos.",
         "Correcta: no previene el sangrado y puede contribuir a la sobrecarga de líquidos.",
         "No: la transfusión de sangre se reserva para el sangrado grave, y ella no sangra.",
-        "No: los corticoides no mejoraron el curso del dengue en los ensayos."
+        "No: sin sangrado no se transfunde de forma profiláctica, y aquí además las plaquetas están por encima de ese valor."
       ]
     },
     {
@@ -1924,7 +1924,7 @@ MP_CONTENIDO.agregar({
         "Ascitis no complicada: repetir en 48 horas",
         "Peritonitis bacteriana espontánea",
         "Peritonitis secundaria: cirugía urgente",
-        "Nada: el Gram es negativo"
+        "Bacteriascitis: no tratar hasta que crezca el cultivo"
       ],
       "correct": 1,
       "whyCorrect": "La peritonitis bacteriana espontánea se diagnostica con más de 250 neutrófilos/μL en el líquido ascítico, aunque el Gram y el cultivo sean negativos. Se trata con antibiótico y albúmina.",
@@ -1941,7 +1941,7 @@ MP_CONTENIDO.agregar({
         "No: más de 250 neutrófilos/μL ya es peritonitis bacteriana espontánea.",
         "Correcta: más de 250 neutrófilos/μL en el líquido ascítico, aunque el Gram sea negativo.",
         "No: en el cirrótico con ascitis, más de 250 neutrófilos/μL define la peritonitis bacteriana espontánea.",
-        "No: el diagnóstico no exige Gram ni cultivo positivos."
+        "No: con 250 o más neutrófilos/μL es peritonitis bacteriana espontánea aunque el Gram sea negativo; se trata sin esperar el cultivo."
       ]
     },
     {
@@ -1953,8 +1953,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Neomicina oral hasta normalizar el amonio sérico del todo",
         "Lactulosa para lograr 2 a 3 deposiciones blandas al día",
-        "Restringir la proteína de la dieta a cero hasta que despierte",
-        "Flumazenil IV y medir el amonio cada 6 horas para guiar dosis"
+        "Dieta hipoproteica estricta (0,5 g/kg) hasta que mejore",
+        "Rifaximina sola como primera línea, sin lactulosa"
       ],
       "correct": 1,
       "whyCorrect": "La lactulosa es la primera línea en la encefalopatía hepática: 10 a 20 g 2 a 3 veces al día, con meta de 2 a 3 deposiciones blandas. La rifaximina 550 mg cada 12 horas se agrega para prevenir recurrencias. La dieta debe ser alta en proteína.",
@@ -1970,8 +1970,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: la primera línea es la lactulosa, con meta de 2 a 3 deposiciones blandas.",
         "Correcta: lactulosa, con meta de 2 a 3 deposiciones blandas al día.",
-        "No: la dieta debe ser alta en proteína.",
-        "No: la primera línea es la lactulosa, guiada por las deposiciones."
+        "No: la restricción proteica prolongada empeora la desnutrición del cirrótico y no se recomienda en la encefalopatía.",
+        "No: la rifaximina se agrega para prevenir recurrencias; la primera línea es la lactulosa."
       ]
     },
     {
@@ -1984,7 +1984,7 @@ MP_CONTENIDO.agregar({
         "Transfundir 2 unidades de glóbulos rojos y ácido tranexámico IV",
         "No transfundir aún (umbral 7 g/dL) y no dar tranexámico",
         "Transfundir hasta una hemoglobina de 10 g/dL por seguridad",
-        "Solo ácido tranexámico IV, sin necesidad de endoscopia"
+        "Endoscopia en las primeras 72 horas, sin transfusión ni ácido tranexámico"
       ],
       "correct": 1,
       "whyCorrect": "En la hemorragia digestiva alta, la estrategia de transfusión es restrictiva: umbral de Hb menor de 7 g/dL en el paciente sin enfermedad cardiovascular. El ácido tranexámico no se recomienda. Se da inhibidor de bomba y endoscopia temprana.",
@@ -2001,7 +2001,7 @@ MP_CONTENIDO.agregar({
         "No: el umbral de transfusión es de 7 g/dL y el tranexámico no se recomienda.",
         "Correcta: transfusión restrictiva (umbral de 7 g/dL) y sin ácido tranexámico.",
         "No: la estrategia es restrictiva, con umbral de hemoglobina menor de 7 g/dL.",
-        "No: el ácido tranexámico no se recomienda, y va endoscopia temprana."
+        "No: la endoscopia debe hacerse temprano, en las primeras 24 horas, una vez estabilizado el paciente."
       ]
     },
     {
@@ -2013,8 +2013,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Solo inhibidor de bomba de protones",
         "Terlipresina más ceftriaxona",
-        "Ácido tranexámico más vitamina K",
-        "Propranolol IV en bolo"
+        "Inhibidor de bomba de protones más eritromicina IV antes de la endoscopia",
+        "Carvedilol oral a dosis plena desde el ingreso"
       ],
       "correct": 1,
       "whyCorrect": "En el sangrado variceal se da un vasoactivo (terlipresina) y profilaxis antibiótica (ceftriaxona), con endoscopia temprana: ESGE y AASLD la piden antes de 12 horas. Un curso de 48 horas de terlipresina y ceftriaxona no fue inferior a 5 días tras la hemostasia.",
@@ -2034,8 +2034,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: el sangrado variceal lleva vasoactivo (terlipresina) y antibiótico profiláctico.",
         "Correcta: terlipresina más ceftriaxona, con endoscopia temprana.",
-        "No: lo indicado junto con la endoscopia es terlipresina más ceftriaxona.",
-        "No: el betabloqueador es para la prevención, no para el episodio agudo."
+        "No: la eritromicina mejora la visualización, pero no controla el sangrado variceal ni previene infecciones.",
+        "No: el betabloqueador es profilaxis posterior; no controla el sangrado agudo."
       ]
     },
     {
@@ -2105,7 +2105,7 @@ MP_CONTENIDO.agregar({
       "src": "malj_malaria22",
       "vignette": "Hombre de 30 años que volvió hace 10 días de una zona minera del Chocó. Fiebre, ictericia y <span class='hy'>confusión</span>; la gota gruesa muestra Plasmodium falciparum. ¿Cuál es el antimalárico de elección?",
       "options": [
-        "Cloroquina oral por 3 días",
+        "Quinina oral más doxiciclina por 7 días",
         "Artesunato intravenoso",
         "Quinina intravenosa como primera línea",
         "Artemeter-lumefantrina oral ambulatoria"
@@ -2122,7 +2122,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-23",
       "porOpcion": [
-        "No: es malaria grave por P. falciparum; no se trata por vía oral.",
+        "No: es un esquema para malaria no complicada; con confusión e ictericia (malaria grave) se usa artesunato IV.",
         "Correcta: malaria grave: artesunato parenteral, que reduce la mortalidad frente a la quinina.",
         "No: el artesunato reemplazó a la quinina porque reduce la mortalidad.",
         "No: la malaria grave no se trata por vía oral ni de forma ambulatoria."
@@ -2137,7 +2137,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Iniciar ya dolutegravir + emtricitabina/tenofovir",
         "Nada: la profilaxis solo sirve en las primeras 24 horas",
-        "Esperar una semana y tomar la prueba de VIH de control",
+        "Dar solo tenofovir/emtricitabina, sin un tercer fármaco",
         "Iniciar zidovudina/lamivudina con lopinavir/ritonavir"
       ],
       "correct": 0,
@@ -2158,7 +2158,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: dentro de las 72 horas, cuanto antes, con 3 medicamentos como DTG + FTC/TDF.",
         "No: la profilaxis se puede iniciar hasta las 72 horas; a las 30 todavía sirve.",
-        "No: la profilaxis se inicia tan pronto como sea posible, sin esperar.",
+        "No: la profilaxis posexposición usa tres fármacos activos, con dolutegravir como tercero.",
         "No: la guía no recomienda la columna de zidovudina/lamivudina ni el lopinavir/ritonavir."
       ]
     },
@@ -2272,7 +2272,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 36 años con VIH recién diagnosticado, sin síntomas neurológicos, con <span class='hy'>CD4 de 80 células/mm³</span>. Ya pediste el antígeno de criptococo en suero. Mientras llega el resultado, ¿qué haces?",
       "options": [
         "Punción lumbar de rutina antes de decidir",
-        "Anfotericina B hasta tener el resultado",
+        "Anfotericina B más flucitosina por 2 semanas, desde ya",
         "Fluconazol hasta tener el resultado",
         "Nada hasta que aparezcan síntomas"
       ],
@@ -2289,7 +2289,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-23",
       "porOpcion": [
         "No: con CD4 menores de 100 se inicia fluconazol mientras llega el antígeno.",
-        "No: la profilaxis mientras llega el antígeno es con fluconazol.",
+        "No: es el tratamiento de la meningitis criptocócica confirmada; aquí no hay síntomas ni antígeno positivo.",
         "Correcta: con CD4 menores de 100, fluconazol hasta tener el antígeno sérico.",
         "No: con menos de 100 CD4 no se esperan síntomas: profilaxis con fluconazol."
       ]
@@ -2341,8 +2341,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Recambio plasmático, corticoides y rituximab",
         "Transfundir plaquetas y esperar ADAMTS13",
-        "Solo corticoides orales y control en 1 semana",
-        "Hemodiálisis urgente por microangiopatía"
+        "Transfundir glóbulos rojos y vigilar: la anemia es la prioridad",
+        "Plasma fresco congelado en infusión, sin recambio, mientras llega ADAMTS13"
       ],
       "correct": 0,
       "whyCorrect": "La PTT inmune se trata de inmediato con recambio plasmático, corticoides y rituximab: así la supervivencia pasa de casi cero a cerca del 93 %. Su hallazgo patognomónico es la microangiopatía trombótica con ADAMTS13 menor del 10 %.",
@@ -2366,8 +2366,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: recambio plasmático, corticoides y rituximab de inmediato, sin esperar ADAMTS13.",
         "No: el tratamiento no espera el resultado de ADAMTS13.",
-        "No: el tratamiento es recambio plasmático, corticoides y rituximab, desde ya.",
-        "No: el tratamiento de la PTT inmune es recambio plasmático, corticoides y rituximab."
+        "No: no trata la causa; sin recambio plasmático la PTT tiene una mortalidad muy alta.",
+        "No: la infusión sola es insuficiente; el recambio retira los anticuerpos y repone ADAMTS13."
       ]
     },
     {
@@ -2445,9 +2445,9 @@ MP_CONTENIDO.agregar({
       "src": "jim_dengue24",
       "vignette": "Mujer de 30 años con choque por dengue. Recibió tres bolos de cristaloide y sigue hipotensa y taquicárdica. El <span class='hy'>hematocrito bajó de 48 % a 36 %</span> sin mejoría clínica. ¿Qué sospechas?",
       "options": [
-        "Que ya se recuperó: el hematocrito bajó",
+        "Reabsorción de líquidos de la fase de recuperación: restringir líquidos",
         "Sobrecarga de volumen: dar furosemida",
-        "Que ya no hay extravasación de plasma",
+        "Miocarditis por dengue: iniciar dobutamina como primera medida",
         "Sangrado oculto: buscarlo y tratarlo"
       ],
       "correct": 3,
@@ -2466,9 +2466,9 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-26",
       "porOpcion": [
-        "No: un hematocrito que baja solo indica mejoría si el paciente está estable.",
+        "No: sigue en choque; la reabsorción cursa con mejoría clínica, no con hipotensión y taquicardia persistentes.",
         "No: hematocrito que baja con choque persistente obliga a buscar sangrado oculto.",
-        "No: ese descenso, sin mejoría clínica, no es recuperación: hay que buscar sangrado.",
+        "No: es posible, pero un hematocrito que cae con choque persistente obliga a buscar primero un sangrado.",
         "Correcta: hematocrito que baja sin mejoría clínica: buscar y tratar un sangrado oculto."
       ]
     },
@@ -2614,7 +2614,7 @@ MP_CONTENIDO.agregar({
         "Cigarrillo electrónico: es la ayuda más segura y efectiva",
         "Consejería con reemplazo de nicotina o fármacos para dejar de fumar",
         "Reducir a 5 cigarrillos al día, sin otra ayuda",
-        "Esperar a que tenga una exacerbación para motivarlo"
+        "Vareniclina sin consejería, porque la consejería no aporta"
       ],
       "correct": 1,
       "whyCorrect": "La consejería, el reemplazo de nicotina y la farmacoterapia aumentan de forma confiable la abstinencia a largo plazo. Por ahora no hay evidencia de la efectividad ni de la seguridad del cigarrillo electrónico como ayuda para dejar de fumar.",
@@ -2635,7 +2635,7 @@ MP_CONTENIDO.agregar({
         "No: GOLD dice que no hay evidencia de su efectividad ni de su seguridad para dejar de fumar.",
         "Correcta: consejería con reemplazo de nicotina o farmacoterapia aumentan la abstinencia a largo plazo.",
         "No: GOLD recomienda apoyar a todo fumador para dejar de fumar, no solo reducir.",
-        "No: a todo fumador se le debe animar y apoyar para dejar de fumar desde ya."
+        "No: la consejería combinada con fármacos es más efectiva que cualquiera de las dos solas."
       ]
     },
     {
@@ -2893,7 +2893,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "No la necesita: 150 min/semana moderados o 75 vigorosos",
         "Sí: prueba de esfuerzo antes de cualquier ejercicio moderado",
-        "Sí: ecocardiograma y prueba de esfuerzo por ser sedentario",
+        "Sí: prueba de esfuerzo solo porque tiene más de 40 años",
         "No la necesita, pero solo puede caminar 20 minutos al día"
       ],
       "correct": 0,
@@ -2918,7 +2918,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: sin prueba de rutina; al menos 150 min/semana moderados o 75 vigorosos.",
         "No: la prueba de rutina no es necesaria en la mayoría de los asintomáticos y puede ser una barrera.",
-        "No: no se piden estudios de rutina en un adulto asintomático para empezar a hacer ejercicio.",
+        "No: en adultos asintomáticos sin enfermedad cardiovascular la edad sola no obliga a la prueba de esfuerzo.",
         "No: la meta es al menos 150 minutos por semana de actividad moderada, y hay más beneficio con más volumen."
       ]
     },
@@ -3235,7 +3235,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Diagnosticar hipertensión e iniciar tratamiento ya",
         "Repetirla tras 5 minutos de reposo, bien tomada",
-        "Tomarla de pie para confirmar la cifra elevada",
+        "Tomarla en el brazo opuesto y promediarla con esta cifra",
         "Usar un brazalete más pequeño para que ajuste"
       ],
       "correct": 1,
@@ -3264,7 +3264,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: una sola lectura no basta para decidir, y menos una tomada sin la técnica correcta.",
         "Correcta: repetirla sentado, tras más de 5 minutos de reposo, sin hablar y con la técnica correcta.",
-        "No: se toma sentado, con la espalda apoyada y el brazo a la altura del corazón.",
+        "No: promediar con una medición mal tomada no corrige el error; hay que repetirla con técnica correcta tras el reposo.",
         "No: se usa el brazalete del tamaño correcto, no uno más pequeño."
       ]
     },
@@ -3489,8 +3489,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Unos 5 cm, sin pasar de 6, dejando reexpandir el tórax",
         "Nada: más profundidad da más flujo cerebral al paciente",
-        "Bajar la frecuencia a 80 por minuto para compensar la profundidad",
-        "Comprimir solo 3 cm para evitar las fracturas costales"
+        "Subir la frecuencia a 130 por minuto para compensar",
+        "Comprimir 4 cm para equilibrar flujo y fracturas costales"
       ],
       "correct": 0,
       "whyCorrect": "ILCOR recomienda comprimir aproximadamente 5 cm, evitar profundidades excesivas (más de 6 cm en un adulto promedio) y no apoyarse en el tórax entre compresiones para permitir su reexpansión completa. La frecuencia recomendada es de 100 a 120 por minuto, así que 110 está bien.",
@@ -3514,8 +3514,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: unos 5 cm, sin pasar de 6 cm, y sin apoyarse para que el tórax se reexpanda.",
         "No: ILCOR recomienda evitar las profundidades mayores de 6 cm en un adulto promedio.",
-        "No: 110 por minuto está dentro de lo recomendado (100 a 120); lo que se corrige es la profundidad.",
-        "No: en el adulto la profundidad recomendada es de unos 5 cm."
+        "No: la frecuencia recomendada es de 100 a 120 por minuto; subirla reduce la profundidad y el llenado del tórax.",
+        "No: la profundidad recomendada es de unos 5 cm sin pasar de 6; 4 cm es insuficiente."
       ]
     },
     {
@@ -3566,7 +3566,7 @@ MP_CONTENIDO.agregar({
         "No: el trombolítico de rutina en el paro no mejora los desenlaces",
         "Sí: la alteplasa en todo paro prolongado mejora la supervivencia",
         "Sí, pero solo si el paro ocurre fuera del hospital, como en este caso",
-        "Sí, combinada con un bolo de hidroxietilalmidón para mantener la perfusión"
+        "Sí, si lleva más de 10 minutos de RCP sin respuesta en asistolia"
       ],
       "correct": 0,
       "whyCorrect": "ILCOR recomienda no administrar trombolíticos de rutina durante la RCP: en los ensayos aleatorizados no mejoraron ningún desenlace crítico ni importante. Esto no reemplaza la recomendación específica para el paro asociado a tromboembolismo pulmonar, que no cambia. Tampoco se usa hidroxietilalmidón durante la RCP ni tras el retorno de la circulación.",
@@ -3591,7 +3591,7 @@ MP_CONTENIDO.agregar({
         "Correcta: el trombolítico de rutina durante la RCP no mejoró ningún desenlace crítico ni importante.",
         "No: ILCOR recomienda no dar trombolíticos de rutina durante la RCP.",
         "No: la recomendación contra el trombolítico de rutina no depende del lugar del paro.",
-        "No: el hidroxietilalmidón no se usa durante la RCP ni después, y el trombolítico de rutina tampoco."
+        "No: la asistolia prolongada por sí sola no es indicación de trombolisis sin sospecha de tromboembolismo pulmonar."
       ]
     },
     {
@@ -3641,8 +3641,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Esperar la biopsia para no alterar el resultado",
         "Prednisona 40–60 mg y ecografía urgente",
-        "Antiinflamatorio y control en un mes si persiste",
-        "Tomografía de cráneo y, si es normal, dar de alta"
+        "Prednisona 10 mg y biopsia en 2 semanas",
+        "Resonancia cerebral urgente antes de decidir el tratamiento"
       ],
       "correct": 1,
       "whyCorrect": "Con alta sospecha clínica, el reto es confirmar pronto el diagnóstico sin retrasar el tratamiento por el riesgo de complicaciones isquémicas, sobre todo la pérdida visual permanente. EULAR recomienda iniciar prednisona oral a 40–60 mg al día. La prueba de primera línea es la ecografía de las arterias temporales y axilares, con remisión a una clínica de vía rápida en 24 a 48 horas.",
@@ -3666,8 +3666,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: con alta sospecha, el tratamiento no se retrasa por el riesgo isquémico.",
         "Correcta: prednisona 40–60 mg sin retrasar el tratamiento, y ecografía temporal y axilar pronto.",
-        "No: es una sospecha de arteritis con riesgo de pérdida visual; se trata ya con glucocorticoides.",
-        "No: la prueba de primera línea es la ecografía de las arterias temporales y axilares."
+        "No: esa dosis no previene la ceguera; con sospecha alta se da 40 a 60 mg desde hoy.",
+        "No: no define la conducta y retrasa el corticoide que previene la pérdida de la visión."
       ]
     },
     {
@@ -3708,8 +3708,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 71 años con sospecha de arteritis de células gigantes que recibe prednisona desde hace <span class='hy'>2 semanas</span>. La ecografía de las arterias temporales sale negativa. ¿Cómo la interpretas?",
       "options": [
         "Descarta la arteritis: suspender la prednisona",
-        "Confirma que la arteritis ya está en remisión",
-        "Es negativa porque la técnica fue inadecuada",
+        "Hace innecesaria la biopsia: una ecografía negativa equivale a una biopsia negativa",
+        "Es esperable y la descarta si además la VSG ya se normalizó",
         "No la descarta: baja la sensibilidad"
       ],
       "correct": 3,
@@ -3729,8 +3729,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-27",
       "porOpcion": [
         "No: tras días de tratamiento la ecografía pierde sensibilidad; un negativo no descarta.",
-        "No: un negativo tras el tratamiento puede deberse a la menor sensibilidad, no a remisión.",
-        "No: la explicación esperable es que el tratamiento atenúa el edema y baja la sensibilidad.",
+        "No: tras los glucocorticoides la sensibilidad baja en ambas pruebas; una negativa no descarta el diagnóstico.",
+        "No: la VSG también se normaliza con el tratamiento y no descarta la arteritis.",
         "Correcta: el tratamiento atenúa el edema de la pared; un negativo tardío no la descarta."
       ]
     },
@@ -3744,7 +3744,7 @@ MP_CONTENIDO.agregar({
         "Tocilizumab desde el inicio",
         "Metotrexato en dosis altas como monoterapia",
         "Nada: la prednisona sola por 3 años es lo indicado",
-        "Cambiar la prednisona por aspirina a dosis altas"
+        "Azatioprina como ahorrador de glucocorticoides de primera línea"
       ],
       "correct": 0,
       "whyCorrect": "El tocilizumab, inhibidor del receptor de la interleucina 6, es eficaz como terapia ahorradora de glucocorticoides y está aprobado para la arteritis. Las guías avalan usarlo con glucocorticoides, incluso al inicio, en pacientes con alto riesgo de recaída o de toxicidad por glucocorticoides, como ella.",
@@ -3765,7 +3765,7 @@ MP_CONTENIDO.agregar({
         "Correcta: con alto riesgo de toxicidad por glucocorticoides, tocilizumab desde el inicio.",
         "No: el ahorrador de glucocorticoides con eficacia clara y aprobado es el tocilizumab.",
         "No: con diabetes y osteoporosis, las guías avalan agregar tocilizumab desde el inicio.",
-        "No: el tratamiento se basa en glucocorticoides, con tocilizumab como ahorrador."
+        "No: el tocilizumab es el ahorrador con mejor evidencia en la arteritis de células gigantes."
       ]
     },
     {
@@ -3845,7 +3845,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Bajar el LDL ≥ 50 % y a menos de 70",
         "No tratar: el CAC solo sirve si es mayor de 1000",
-        "Reducir el LDL 10 % con dieta y ejercicio",
+        "Reducir el LDL ≥ 30 % con una estatina de moderada intensidad",
         "Meta de LDL menor de 130 mg/dL"
       ],
       "correct": 0,
@@ -3866,7 +3866,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: CAC de 100 a 299: reducir el LDL al menos 50 % y llevarlo a menos de 70.",
         "No: con CAC mayor de 0 se recomienda iniciar tratamiento, sobre todo desde 100.",
-        "No: con CAC de 100 a 299 la meta es reducir el LDL al menos 50 %.",
+        "No: con calcio coronario de 100 a 299 se recomienda bajar el LDL ≥ 50 % y a menos de 70 mg/dL.",
         "No: con CAC de 100 a 299 la meta es LDL menor de 70 mg/dL."
       ]
     },
@@ -3916,7 +3916,7 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 56 años, hipertenso y fumador, con un cuadro clínico sugestivo de desmielinización. La resonancia muestra lesiones periventriculares y yuxtacorticales. ¿Qué hallazgos se recomiendan con fuerza para confirmar la esclerosis múltiple?",
       "options": [
         "Ninguno: con esas lesiones típicas ya se hace el diagnóstico",
-        "Una tomografía de cráneo con contraste",
+        "Más de 9 lesiones en T2, que bastan por su número",
         "Lesiones medulares, LCR positivo o signo de la vena central",
         "Esperar 2 años y repetir la resonancia"
       ],
@@ -3937,7 +3937,7 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-27",
       "porOpcion": [
         "No: con más de 50 años y riesgo vascular se recomienda confirmar con hallazgos más específicos.",
-        "No: lo que se recomienda es buscar lesiones medulares, LCR positivo o signo de la vena central.",
+        "No: el número de lesiones no distingue la esclerosis múltiple de la enfermedad vascular a esta edad.",
         "Correcta: lesiones medulares, LCR positivo o signo de la vena central (Select-6).",
         "No: se recomienda confirmar con hallazgos específicos, no solo esperar."
       ]
@@ -3990,7 +3990,7 @@ MP_CONTENIDO.agregar({
         "Sí: evitan cualquier secuela",
         "Aceleran la recuperación, no la secuela final",
         "No sirven y están contraindicados en los brotes agudos",
-        "Solo si se dan por 6 meses"
+        "Mejoran la recuperación y evitan la secuela si se dan en las primeras 48 horas"
       ],
       "correct": 1,
       "whyCorrect": "Las dosis altas de corticoides pueden acelerar la recuperación de un brote agudo, pero no parecen mejorar la discapacidad residual. Por eso, los pros y contras de usarlos en un brote confirmado se discuten con cada paciente.",
@@ -4011,7 +4011,7 @@ MP_CONTENIDO.agregar({
         "No: aceleran la recuperación, pero no parecen mejorar la discapacidad residual.",
         "Correcta: aceleran la recuperación, pero no parecen mejorar la discapacidad residual.",
         "No: pueden acelerar la recuperación; los pros y contras se discuten con el paciente.",
-        "No: se usan en dosis altas en el brote agudo, no por meses."
+        "No: aceleran la recuperación del brote, pero no cambian la secuela final aunque se den temprano."
       ]
     },
     {
@@ -4228,7 +4228,7 @@ MP_CONTENIDO.agregar({
         "Se descarta Guillain-Barré por el LCR normal",
         "Los estudios pueden ser normales al inicio",
         "Es una miopatía porque hay reflejos",
-        "Repetir la punción en 6 meses"
+        "Repetir el LCR a las 6 semanas, porque la disociación albuminocitológica no aparece antes"
       ],
       "correct": 1,
       "whyCorrect": "En la fase temprana del Guillain-Barré los reflejos todavía pueden estar presentes y la disociación albuminocitológica y la neuroconducción pueden ser normales. Los estudios apoyan el diagnóstico, pero normales al inicio no lo descartan.",
@@ -4249,7 +4249,7 @@ MP_CONTENIDO.agregar({
         "No: al inicio el LCR puede ser normal; no lo descarta.",
         "Correcta: al inicio, reflejos, LCR y neuroconducción pueden ser normales.",
         "No: al inicio del Guillain-Barré los reflejos todavía pueden estar presentes.",
-        "No: un LCR normal temprano no descarta, y no se esperan 6 meses."
+        "No: una proteína normal en los primeros días no descarta el diagnóstico, y no se espera para tratar."
       ]
     },
     {
@@ -4259,7 +4259,7 @@ MP_CONTENIDO.agregar({
       "src": "cont_gbs26",
       "vignette": "Hombre de 45 años con oftalmoplejía, ataxia y arreflexia de inicio subagudo, 10 días después de una infección respiratoria. ¿Qué anticuerpo se espera y cuál es el pronóstico?",
       "options": [
-        "Anti-acetilcolina; mala recuperación",
+        "Anti-GM1; recuperación lenta y con secuelas axonales",
         "Anti-GQ1b; recuperación usualmente buena",
         "Anti-NMDA; obliga a buscar y resecar un teratoma",
         "Anti-MOG; recaídas frecuentes"
@@ -4276,7 +4276,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-27",
       "porOpcion": [
-        "No: en el Miller Fisher el anticuerpo típico es el anti-GQ1b, con buena recuperación.",
+        "No: el anticuerpo característico del Miller Fisher es anti-GQ1b y su pronóstico suele ser bueno.",
         "Correcta: anti-GQ1b en 85 a 90 %, y la recuperación suele ser buena.",
         "No: el anticuerpo del Miller Fisher es el anti-GQ1b.",
         "No: el anticuerpo del Miller Fisher es el anti-GQ1b."
@@ -4291,8 +4291,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Hemograma, metabólico, B12 y electroforesis con inmunofijación",
         "Biopsia de nervio sural de entrada, para tipificar la neuropatía",
-        "Resonancia de toda la columna",
-        "Ninguno: es diabética y no hay que estudiar nada"
+        "Estudios de conducción nerviosa y electromiografía de rutina en todos",
+        "Solo glucemia y HbA1c, porque la causa es diabética"
       ],
       "correct": 0,
       "whyCorrect": "En la presentación típica de la neuropatía diabética periférica, el estudio puede limitarse a hemograma, panel metabólico completo, vitamina B12 y electroforesis de proteínas séricas con inmunofijación. Los rasgos atípicos (inicio agudo, debilidad temprana, asimetría, arreflexia difusa o disautonomía grave temprana) obligan a buscar otra causa.",
@@ -4312,8 +4312,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: en la presentación típica basta con hemograma, metabólico, B12 y electroforesis con inmunofijación.",
         "No: en la presentación típica el estudio puede limitarse a laboratorio básico.",
-        "No: en la presentación típica basta con hemograma, metabólico, B12 y electroforesis.",
-        "No: aun en la típica se piden hemograma, metabólico, B12 y electroforesis con inmunofijación."
+        "No: en la presentación típica de la neuropatía diabética no se piden de rutina para diagnosticarla.",
+        "No: en la presentación típica se descartan además causas tratables como el déficit de B12 y la gammapatía monoclonal."
       ]
     },
     {
@@ -4487,7 +4487,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "EEG para buscar estatus no convulsivo",
         "Esperar: es el estado posictal esperado",
-        "Flumazenil para revertir el lorazepam",
+        "Una tercera benzodiacepina profiláctica y observarla en sala",
         "RM cerebral antes de cualquier otro estudio"
       ],
       "correct": 0,
@@ -4508,7 +4508,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: sigue inconsciente sin crisis visibles; el EEG busca un estatus no convulsivo tratable.",
         "No: el estatus no convulsivo puede seguir al convulsivo y es una causa tratable de coma.",
-        "No: el flumazenil puede desencadenar convulsiones y no busca la causa del coma.",
+        "No: sin crisis visibles hay que descartar un estatus no convulsivo con EEG, no repetir benzodiacepinas a ciegas.",
         "No: la guía pide EEG si sigue inconsciente sin crisis visibles; la RM queda a criterio del especialista."
       ]
     },
@@ -4590,7 +4590,7 @@ MP_CONTENIDO.agregar({
         "Esperar anticuerpos de otro laboratorio de referencia",
         "Suspender la anestesia y observar",
         "Inmunoterapia (esteroide, IgIV o recambio)",
-        "Lobectomía temporal urgente"
+        "Dieta cetogénica como primer tratamiento"
       ],
       "correct": 2,
       "whyCorrect": "Es un estatus súper refractario de inicio nuevo sin causa (NORSE). Se considera encefalitis autoinmune o estatus inmunomediado: la inmunoterapia puede indicarse aun con serología negativa. De primera línea: metilprednisolona 1 g/día por 3 días, IgIV o plasmaféresis.",
@@ -4607,7 +4607,7 @@ MP_CONTENIDO.agregar({
         "No: la inmunoterapia puede indicarse aun con serología negativa.",
         "No: si las crisis recurren al retirar la anestesia, esta se reinicia; no basta observar.",
         "Correcta: NORSE sin causa: inmunoterapia (metilprednisolona, IgIV o plasmaféresis) aun con serología negativa.",
-        "No: la cirugía se plantea ante una lesión focal causante, que aquí no existe."
+        "No: es una terapia coadyuvante tardía; aquí se busca una causa inmunológica y se inicia inmunoterapia."
       ]
     },
     {
@@ -4756,7 +4756,7 @@ MP_CONTENIDO.agregar({
         "Salina hipertónica en bolo",
         "Manitol 1 g/kg en 15 minutos",
         "Manitol en infusión continua",
-        "Dextrosa al 10 % en bolo"
+        "Furosemida IV 40 mg para reducir el edema cerebral"
       ],
       "correct": 0,
       "whyCorrect": "La solución salina hipertónica es de elección cuando está indicada la terapia hiperosmolar. El manitol no se prefiere en el paciente en choque porque puede agravarlo. Se prefieren bolos de 2 mL/kg a la infusión.",
@@ -4777,7 +4777,7 @@ MP_CONTENIDO.agregar({
         "Correcta: en choque, solución salina hipertónica en bolo; el manitol puede agravarlo.",
         "No: el manitol no se prefiere en choque porque puede agravarlo.",
         "No: el manitol no se prefiere en choque, y se usa en bolos, no en infusión.",
-        "No: solo se usan líquidos iso o hiperosmóticos; la dextrosa no es terapia hiperosmolar."
+        "No: los diuréticos de asa no son terapia hiperosmolar y empeoran la hipovolemia del choque."
       ]
     },
     {

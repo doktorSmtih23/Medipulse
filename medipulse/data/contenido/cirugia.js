@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": 6,
@@ -16,8 +16,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Mujer de 46 años consulta por dolor en hipocondrio derecho de 36 horas, fiebre de 38.4°C y vómitos. <span class='hy'>Signo de Murphy positivo</span>. Leucocitos 15.200/mm³. Ecografía: litiasis vesicular, pared engrosada de 5 mm y líquido pericolecístico. <span class='hy'>Bilirrubina total y fosfatasa alcalina normales</span>. ¿Conducta?",
       "options": [
         "CPRE urgente antes de cualquier intervención quirúrgica",
-        "Colangiorresonancia obligatoria para descartar colangitis aguda",
-        "Manejo ambulatorio con analgésicos y colecistectomía electiva en 3 meses",
+        "Colangiorresonancia antes de operar para descartar coledocolitiasis",
+        "Colecistostomía percutánea como tratamiento definitivo",
         "Antibioticoterapia IV + colecistectomía laparoscópica temprana"
       ],
       "correct": 3,
@@ -41,8 +41,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-15",
       "porOpcion": [
         "No: no hay colestasis (bilirrubina y fosfatasa normales); es una colecistitis aguda leve.",
-        "No: no hay datos de colangitis; el diagnóstico de colecistitis aguda ya está hecho.",
-        "No: diferir la colecistectomía en quien tolera la cirugía es la trampa.",
+        "No: sin datos de colangitis ni de obstrucción biliar no se pide de rutina; la colecistitis se opera de forma temprana.",
+        "No: se reserva para pacientes de alto riesgo quirúrgico; esta paciente puede operarse de forma temprana.",
         "Correcta: colecistitis aguda grado I: antibiótico y colecistectomía laparoscópica temprana."
       ]
     },
@@ -92,8 +92,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 21 años con <span class='hy'>dolor periumbilical que migró a fosa ilíaca derecha</span> hace 14 horas, anorexia, náuseas, T° 37.9°C, Blumberg positivo y leucocitos 14.500/mm³ con neutrofilia. ¿Conducta?",
       "options": [
         "Apendicectomía laparoscópica en las primeras 24 horas",
-        "Colonoscopia diagnóstica para descartar enfermedad inflamatoria",
-        "Metronidazol oral ambulatorio como única medida, sin cirugía",
+        "Tomografía de abdomen y pelvis con contraste, y operar solo si es positiva",
+        "Metronidazol oral ambulatorio, sin cirugía",
         "Alta con analgésicos y control en 24 horas si persiste el dolor"
       ],
       "correct": 0,
@@ -121,8 +121,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-15",
       "porOpcion": [
         "Correcta: apendicectomía laparoscópica en las primeras 24 horas del ingreso.",
-        "No: es un cuadro típico de apendicitis no complicada.",
-        "No: el antibiótico sin cirugía exige vigilancia clínica y decisión compartida; no es un manejo ambulatorio sin control.",
+        "No: con cuadro clásico y leucocitosis el diagnóstico es clínico y no se retrasa la cirugía por imágenes adicionales.",
+        "No: el metronidazol solo no cubre los gérmenes de la apendicitis y el cuadro requiere apendicectomía temprana.",
         "No: es una apendicitis; se opera en las primeras 24 horas."
       ]
     },
@@ -178,7 +178,7 @@ MP_CONTENIDO.agregar({
         "Iniciar meropenem profiláctico para evitar la infección de la necrosis",
         "Ayuno estricto y nutrición parenteral total hasta que mejore el dolor",
         "Nutrición enteral iniciada dentro de las 72 horas, sin antibiótico profiláctico",
-        "Atribuir el cuadro al alcohol y no estudiar otras causas"
+        "CPRE urgente a las 24 horas aunque no haya colangitis"
       ],
       "correct": 2,
       "whyCorrect": "En la pancreatitis aguda grave o moderadamente grave, NICE indica ofrecer nutrición enteral, iniciada dentro de las 72 horas del ingreso; la parenteral solo si la enteral falla o está contraindicada. No se ofrecen antimicrobianos profilácticos.",
@@ -207,7 +207,7 @@ MP_CONTENIDO.agregar({
         "No: NICE indica no ofrecer antimicrobianos profilácticos.",
         "No: se ofrece nutrición enteral en las primeras 72 horas; la parenteral solo si la enteral falla.",
         "Correcta: nutrición enteral en las primeras 72 horas, sin antibiótico profiláctico.",
-        "No: no se asume que la causa es el alcohol solo porque bebe; además tiene colelitiasis."
+        "No: la CPRE urgente se reserva para colangitis u obstrucción biliar persistente; la pancreatitis biliar sin ellas no la requiere."
       ]
     },
     {
@@ -392,8 +392,8 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 58 años, hipertenso, con dolor torácico desgarrante irradiado a la espalda. PA <span class='hy'>186/104 mmHg, FC 108 lpm</span>. La angiotomografía confirma una disección aguda de aorta. Mientras se define la conducta quirúrgica, ¿cuál es el primer fármaco?",
       "options": [
         "Nitroprusiato IV como primera medida, para bajar rápido la presión arterial",
-        "Furosemida IV en bolo para reducir el volumen circulante y la presión",
-        "Nifedipino sublingual y control de la presión arterial a los 30 minutos",
+        "Hidralazina IV en bolo para bajar la presión rápidamente",
+        "Enalaprilato IV como primera medida",
         "Betabloqueador IV (esmolol, labetalol o metoprolol) hasta FC 60 a 70"
       ],
       "correct": 3,
@@ -417,8 +417,8 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-11-21",
       "porOpcion": [
         "No: un vasodilatador solo produce taquicardia refleja; primero el betabloqueador.",
-        "No: el manejo es antiimpulso: primero betabloqueador IV.",
-        "No: el manejo es antiimpulso: primero betabloqueador IV.",
+        "No: los vasodilatadores directos aumentan la taquicardia y el estrés de la pared aórtica; primero se da un betabloqueador.",
+        "No: primero se baja la frecuencia cardiaca; un vasodilatador solo aumenta la fuerza de eyección contra la pared aórtica.",
         "Correcta: betabloqueador IV hasta FC de 60 a 70; después, vasodilatador si hace falta."
       ]
     },
@@ -892,7 +892,7 @@ MP_CONTENIDO.agregar({
         "Ligar la cava infrarrenal",
         "Injerto protésico de interposición",
         "Reparo con parche aunque prolongue la cirugía",
-        "Trasladar sin control del sangrado"
+        "Shunt temporal de la cava y reparo diferido a las 24 horas"
       ],
       "correct": 0,
       "whyCorrect": "En el segmento infrarrenal la circulación colateral (venas lumbares) hace que la ligadura se tolere. En un paciente inestable con sangrado activo y lesiones asociadas, la ligadura es una opción descrita. En lesiones suprarrenales y retrohepáticas generalmente no se liga.",
@@ -913,7 +913,7 @@ MP_CONTENIDO.agregar({
         "Correcta: en el segmento infrarrenal la ligadura se tolera y es una opción en el inestable.",
         "No: con contaminación intestinal no se usa injerto protésico.",
         "No: en control de daños no se insiste en una reconstrucción larga.",
-        "No: el sangrado se controla en la cirugía; la ligadura infrarrenal es una opción."
+        "No: con el paciente inestable la cava infrarrenal se liga para acortar la cirugía; el shunt no es la conducta habitual."
       ]
     },
     {
@@ -960,7 +960,7 @@ MP_CONTENIDO.agregar({
         "Endoscopia digestiva alta urgente para ver el desgarro",
         "Tomografía con contraste o esofagografía por TC",
         "Esofagograma con bario, que da mejor detalle de la mucosa",
-        "Troponina seriada y alta si es negativa"
+        "Radiografía de tórax y, si es normal, observar con analgesia"
       ],
       "correct": 1,
       "whyCorrect": "Sospecha de Boerhaave (ruptura espontánea tras vómitos, hombre de 40 a 60 años). La tomografía con contraste y la esofagografía por TC son el estudio de elección. Si se usa esofagograma, el contraste debe ser hidrosoluble: el bario causa mediastinitis química.",
@@ -981,7 +981,7 @@ MP_CONTENIDO.agregar({
         "No: el estudio de elección es la tomografía con contraste o la esofagografía por TC.",
         "Correcta: tomografía con contraste o esofagografía por TC.",
         "No: el bario causa mediastinitis química; si se usa esofagograma, el contraste es hidrosoluble.",
-        "No: el cuadro tras vómitos con enfisema subcutáneo sugiere Boerhaave; se estudia con tomografía."
+        "No: la radiografía puede ser normal las primeras horas; la sospecha de perforación esofágica exige imagen con contraste."
       ]
     },
     {
@@ -1599,7 +1599,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Reduce la infección de órgano y espacio y la mortalidad",
         "No cambia la infección superficial ni la profunda",
-        "Su beneficio no tiene ningún costo en efectos adversos",
+        "Reduce la infección superficial sin aumentar los efectos adversos",
         "NNT 21 para evitar 1 infección; NNH 18 para ampollas"
       ],
       "correct": 3,
@@ -1620,7 +1620,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: no redujo la infección de órgano y espacio ni la mortalidad.",
         "No: sí redujo la infección superficial y la profunda.",
-        "No: el NNH fue 18 para ampollas y 11 para eventos adversos del dispositivo.",
+        "No: el beneficio viene con efectos adversos de la piel, como las ampollas (NNH 18).",
         "Correcta: NNT 21 para evitar una infección y NNH 18 para ampollas."
       ]
     },
@@ -1759,10 +1759,10 @@ MP_CONTENIDO.agregar({
       "src": "teas_nvpo26",
       "vignette": "En un ensayo con 232 mujeres con náusea y vómito posoperatorios moderados a graves tras cirugía de tiroides o de columna cervical, la estimulación eléctrica del punto PC6 logró remisión a las 2 h en 77,6 % frente a 55,2 % con metoclopramida. El NNT fue 4,46. ¿Cómo lo interpretas?",
       "options": [
-        "Hay que tratar 446 pacientes para lograr 1 mejoría",
+        "Hay que tratar 25 pacientes para lograr 1 mejoría",
         "Cerca de 5 tratadas logran 1 remisión adicional",
         "Sirve igual para hombres y cualquier cirugía",
-        "El NNT bajo prueba que no hubo sesgo"
+        "El efecto es significativo, así que no necesita confirmación en otros ensayos"
       ],
       "correct": 1,
       "whyCorrect": "Un NNT de 4,46 quiere decir que, por cada 5 pacientes tratadas con estimulación en vez de metoclopramida, 1 más logra alivio importante. La recaída a las 24 h también fue menor: 12,2 % frente a 56,3 %.",
@@ -1780,10 +1780,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-25",
       "porOpcion": [
-        "No: un NNT de 4,46 significa cerca de 5 pacientes, no 446.",
+        "No: el NNT es cercano a 5; un valor de 25 no corresponde a lo observado.",
         "Correcta: por cada 5 tratadas con estimulación, 1 más logra la remisión.",
         "No: el estudio solo incluyó mujeres; no se puede generalizar.",
-        "No: el NNT mide el tamaño del efecto, no la ausencia de sesgo."
+        "No: un solo ensayo de 232 mujeres con cirugías específicas no permite generalizar sin replicación."
       ]
     },
     {
@@ -1988,7 +1988,7 @@ MP_CONTENIDO.agregar({
         "Solución salina 0,9 % a 3 ml/kg/h",
         "Bolo de 20 ml/kg y Ringer a 3 ml/kg/h",
         "Lactato de Ringer a 1,5 ml/kg/h",
-        "Dextrosa al 5 % a 1,5 ml/kg/h"
+        "Lactato de Ringer a 5 a 10 ml/kg/h durante 24 horas"
       ],
       "correct": 2,
       "whyCorrect": "Se usa lactato de Ringer a un ritmo moderado de 1,5 ml/kg/h. El bolo se da solo si hay hipovolemia o hipotensión al ingreso, y se añaden líquidos según el hematocrito y los signos clínicos.",
@@ -2013,7 +2013,7 @@ MP_CONTENIDO.agregar({
         "No: se usa lactato de Ringer a 1,5 ml/kg/h.",
         "No: el bolo es solo si hay hipovolemia o hipotensión; los líquidos agresivos dieron más sobrecarga.",
         "Correcta: lactato de Ringer a 1,5 ml/kg/h.",
-        "No: el líquido recomendado es el lactato de Ringer."
+        "No: la reanimación agresiva aumenta la sobrecarga de volumen sin mejorar los desenlaces."
       ]
     },
     {
@@ -2393,7 +2393,7 @@ MP_CONTENIDO.agregar({
       "src": "das25",
       "vignette": "Se declaró la intubación fallida en un adulto y vas a pasar al <span class='hy'>plan B</span>. Tienes disponibles dispositivos supraglóticos de primera y de segunda generación. ¿Cuál usas y cuántos intentos haces?",
       "options": [
-        "Primera generación, porque se inserta más rápido; sin límite",
+        "Primera generación, porque se inserta más rápido, con un máximo de tres intentos",
         "Segunda generación, con un máximo de tres intentos de inserción",
         "Cualquiera de los dos, hasta lograr intubar a través de él",
         "Segunda generación, pero solo un intento antes de la cricotiroidotomía"
@@ -2418,7 +2418,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-26",
       "porOpcion": [
-        "No: los de segunda generación van antes que los de primera, y los intentos se limitan a tres.",
+        "No: la segunda generación sella mejor, protege contra la aspiración y permite ventilar a mayor presión.",
         "Correcta: supraglótico de segunda generación, con un máximo de tres intentos de inserción.",
         "No: no da igual; los de segunda generación reducen el riesgo de aspiración y van primero.",
         "No: se permiten hasta tres intentos con el supraglótico antes de declararlo fallido."

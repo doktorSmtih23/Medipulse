@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": "uro-c01",
@@ -145,7 +145,7 @@ MP_CONTENIDO.agregar({
         "Orinar 2 a 2,5 L al día (tomar 2,5 a 3 L)",
         "Tomar cerca de 1 litro de agua repartido durante el día",
         "Lograr una diuresis de al menos 1 litro diario",
-        "Tomar 5 litros de agua al día o incluso más"
+        "Orinar 1,5 L al día (tomar 2 L)"
       ],
       "correct": 0,
       "whyCorrect": "La meta es producir 2 a 2,5 L de orina al día, lo que exige tomar 2,5 a 3 L. En un ensayo, lograr al menos 2 L/día de orina bajó la recurrencia de 27,0 % a 12,1 % en 5 años.",
@@ -166,7 +166,7 @@ MP_CONTENIDO.agregar({
         "Correcta: la meta es orinar 2 a 2,5 L al día, lo que exige tomar 2,5 a 3 L.",
         "No: 1 L es una meta baja; hay que tomar 2,5 a 3 L.",
         "No: la meta de diuresis es de 2 a 2,5 L al día.",
-        "No: la meta es tomar 2,5 a 3 L para orinar 2 a 2,5 L."
+        "No: la meta tras litiasis es una diuresis de 2 a 2,5 L, que exige tomar más de 2 L."
       ]
     },
     {
@@ -315,7 +315,7 @@ MP_CONTENIDO.agregar({
         "Se deja de rutina, al menos 6 semanas completas",
         "Sin él aumentan las urgencias y reoperaciones",
         "El beneficio de dejarlo de rutina es incierto",
-        "Solo se deja en los hombres"
+        "Se deja de rutina durante 1 a 2 semanas"
       ],
       "correct": 2,
       "whyCorrect": "Cada vez más cirujanos no dejan doble J después de una ureteroscopia no complicada: una revisión Cochrane encontró un beneficio incierto sobre las consultas de urgencia no planeadas y las intervenciones adicionales.",
@@ -332,7 +332,7 @@ MP_CONTENIDO.agregar({
         "No: no es obligatorio; el beneficio de dejarlo de rutina es incierto.",
         "No: la revisión Cochrane encontró un beneficio incierto sobre urgencias e intervenciones adicionales.",
         "Correcta: tras una ureteroscopia no complicada, el beneficio del doble J de rutina es incierto.",
-        "No: la evidencia sobre el doble J no depende del sexo; su beneficio de rutina es incierto."
+        "No: en una ureteroscopia sin complicaciones el beneficio de dejarlo de rutina es incierto."
       ]
     },
     {

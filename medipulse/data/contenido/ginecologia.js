@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-03",
   "casos": [
     {
       "id": 4,
@@ -17,8 +17,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Sulfato de magnesio IV (4 g en 5–15 min, luego 1 g/h) + labetalol o nifedipino oral",
         "Alfamelildopa oral 500 mg cada 8 horas y control ambulatorio en 48 horas",
-        "Diazepam IV en infusión + losartán oral 50 mg",
-        "Furosemida IV + inducción del parto diferida hasta las 37 semanas"
+        "Nifedipino oral y control en 24 horas; sulfato de magnesio solo si convulsiona",
+        "Labetalol IV y manejo expectante hasta las 37 semanas"
       ],
       "correct": 0,
       "whyCorrect": "Es una preeclampsia con hipertensión grave (más de 160/110 mmHg) y signos de gravedad: cefalea, escotomas, epigastralgia, plaquetas en descenso y transaminasas elevadas. NICE indica considerar el sulfato de magnesio (4 g IV en 5–15 minutos y luego 1 g/h por 24 horas) y tratar de inmediato la hipertensión grave con labetalol (oral o IV), nifedipino oral o hidralazina IV.",
@@ -50,8 +50,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: con hipertensión grave y signos de severidad: sulfato de magnesio (4 g IV en 5–15 min y 1 g/h) más labetalol, nifedipino o hidralazina.",
         "No: es una preeclampsia con signos de gravedad e hipertensión grave: no es de manejo ambulatorio, y NICE indica tratarla de inmediato con labetalol, nifedipino oral o hidralazina IV.",
-        "No: el diazepam no reemplaza al sulfato de magnesio, y el losartán (ARA-II) se suspende en el embarazo.",
-        "No: la furosemida no está entre los fármacos que indica NICE y no previene la eclampsia; con signos de severidad no se difiere el manejo."
+        "No: con cefalea, fosfenos y epigastralgia (signos de gravedad) el magnesio se da como profilaxis, sin esperar la convulsión.",
+        "No: con signos de gravedad y alteración de plaquetas y transaminasas se estabiliza y se interrumpe el embarazo; no se espera."
       ]
     },
     {
@@ -61,10 +61,10 @@ MP_CONTENIDO.agregar({
       "src": "nice_ip",
       "vignette": "Puérpera inmediata tras parto vaginal prolongado presenta <span class='hy'>sangrado vaginal abundante (&gt; 1000 mL), PA 82/50 mmHg, FC 122 lpm y útero blando por encima del ombligo</span>. ¿Causa más probable y primera medida farmacológica?",
       "options": [
-        "Acretismo placentario · Histerectomía inmediata sin reanimación",
-        "Desgarro cervical · Sutura inmediata sin uterotónicos",
+        "Retención de restos placentarios · Revisión de la cavidad con legrado antes de dar uterotónicos",
+        "Desgarro cervical · Sutura inmediata, dejando los uterotónicos para después",
         "Atonía uterina · Masaje uterino bimanual + oxitocina IV + ácido tranexámico",
-        "Coagulopatía primaria · Transfusión aislada de plaquetas"
+        "Coagulopatía por consumo · Plasma fresco congelado y esperar la respuesta del útero"
       ],
       "correct": 2,
       "whyCorrect": "Útero blando por encima del ombligo tras un parto prolongado: atonía uterina. NICE indica pedir ayuda, vaciar la vejiga, masaje uterino, uterotónicos y líquidos IV; además de los uterotónicos, ácido tranexámico 1 g IV en 10 minutos, que se repite a los 30 minutos o más si sigue sangrando.",
@@ -86,10 +86,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-11-15",
       "porOpcion": [
-        "No: no se omite la reanimación; y el útero blando por encima del ombligo tras un parto prolongado orienta a atonía.",
-        "No: el útero blando por encima del ombligo indica atonía, y NICE indica uterotónicos de inmediato.",
+        "No: con útero blando por encima del ombligo lo más probable es atonía; masaje y uterotónicos van primero.",
+        "No: el útero blando indica atonía y los uterotónicos no se difieren.",
         "Correcta: atonía uterina: masaje, uterotónicos y ácido tranexámico 1 g IV junto con ellos.",
-        "No: el cuadro es de atonía uterina; la primera medida es masaje, uterotónicos, líquidos y ácido tranexámico."
+        "No: es una causa menos frecuente; con útero blando lo primero es tratar la atonía y reanimar."
       ]
     },
     {
@@ -261,7 +261,7 @@ MP_CONTENIDO.agregar({
         "Aspirina antes de la concepción y heparina profiláctica con embarazo viable",
         "Solo progesterona vaginal desde la concepción hasta la semana 12",
         "Prednisona más inmunoglobulina intravenosa durante el primer trimestre",
-        "Ningún tratamiento: la aspirina y la heparina no sirven en la pérdida recurrente"
+        "Heparina a dosis plenas durante todo el embarazo, sin aspirina"
       ],
       "correct": 0,
       "whyCorrect": "Con síndrome antifosfolípido el tratamiento estándar es aspirina en dosis bajas (81 a 100 mg al día), idealmente desde antes de la concepción, más heparina (de bajo peso molecular o no fraccionada) en dosis profilácticas desde que se confirma un embarazo viable.",
@@ -282,7 +282,7 @@ MP_CONTENIDO.agregar({
         "Correcta: síndrome antifosfolípido: aspirina desde antes de concebir y heparina profiláctica con embarazo viable.",
         "No: el tratamiento estándar en el síndrome antifosfolípido es aspirina más heparina.",
         "No: el tratamiento estándar en el síndrome antifosfolípido es aspirina en dosis bajas más heparina profiláctica.",
-        "No: eso aplica a la pérdida recurrente inexplicada; con síndrome antifosfolípido sí se tratan."
+        "No: en el síndrome antifosfolípido obstétrico se combina aspirina con heparina profiláctica; la dosis plena es para el antecedente trombótico."
       ]
     },
     {
@@ -827,7 +827,7 @@ MP_CONTENIDO.agregar({
         "Repetir ecografía en 3 meses",
         "Laparoscopia de quistectomía en su hospital",
         "Remitir a ginecología oncológica",
-        "Anticonceptivos orales y nuevo control"
+        "CA-125 y repetir la ecografía en 6 semanas antes de remitir"
       ],
       "correct": 2,
       "whyCorrect": "Cumple reglas M de IOTA (tumor multilocular sólido irregular de 100 mm o más y ascitis): alto riesgo de malignidad. Las lesiones de alto riesgo, O-RADS 4 o 5, deben operarse por ginecología oncológica para una citorreducción correcta.",
@@ -848,7 +848,7 @@ MP_CONTENIDO.agregar({
         "No: cumple reglas M de IOTA con ascitis: alto riesgo de malignidad; no se espera.",
         "No: las lesiones de alto riesgo deben operarse por ginecología oncológica.",
         "Correcta: alto riesgo de malignidad: remitir a ginecología oncológica.",
-        "No: es una masa de alto riesgo de malignidad; debe operarse por ginecología oncológica."
+        "No: una masa sólida irregular con ascitis es sospechosa de malignidad y se remite a ginecología oncológica sin esperar."
       ]
     },
     {
@@ -1275,7 +1275,7 @@ MP_CONTENIDO.agregar({
         "Sulfato de magnesio como neuroprotector",
         "Progesterona vaginal diaria hasta la semana 36",
         "Indometacina en dosis alta para frenar las contracciones",
-        "Ningún otro fármaco: los corticoides bastan para todo"
+        "Sulfato de magnesio solo si desarrolla preeclampsia"
       ],
       "correct": 0,
       "whyCorrect": "Cuando se prevé un parto inminente antes de las 32 semanas, se recomienda sulfato de magnesio como neuroprotector: los prematuros cuyas madres lo recibieron tienen menos parálisis cerebral.",
@@ -1296,7 +1296,7 @@ MP_CONTENIDO.agregar({
         "Correcta: parto inminente antes de las 32 semanas: sulfato de magnesio como neuroprotector (menos parálisis cerebral).",
         "No: ante un parto inminente antes de las 32 semanas, lo que se recomienda para proteger al feto es el sulfato de magnesio.",
         "No: el trabajo de parto no se detuvo y el parto es inminente: lo que falta es la neuroprotección, no otro tocolítico.",
-        "No: los corticoides no dan la neuroprotección; el magnesio se suma aunque no haya preeclampsia."
+        "No: como neuroprotector se indica en parto pretérmino inminente aunque no haya preeclampsia."
       ]
     },
     {
@@ -1568,7 +1568,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Estrógeno más progestágeno para los síntomas",
         "Estrógeno solo, porque protege el corazón",
-        "Nada: la terapia hormonal es solo para prevenir infartos",
+        "Solo isoflavonas de soya, porque la terapia hormonal no trata los bochornos",
         "Estrógeno solo, iniciado a los 65 años"
       ],
       "correct": 0,
@@ -1589,7 +1589,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: con útero, estrógeno más progestágeno para los bochornos.",
         "No: con útero se necesita progestágeno, y la terapia hormonal no se indica para proteger el corazón.",
-        "No: la terapia hormonal es lo más eficaz para los bochornos; no se indica para prevenir enfermedad cardiovascular.",
+        "No: la terapia hormonal es el tratamiento más eficaz de los síntomas vasomotores.",
         "No: tiene útero y bochornos ahora; necesita estrógeno más progestágeno."
       ]
     },
