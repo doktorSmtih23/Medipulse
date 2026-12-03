@@ -107,7 +107,7 @@ function estBindEnCurso(box){
 function estPlanCerrarSesion(a, ses){
   if (!a.plan) return;
   const p = estPlanes().find(x => x.id === a.plan.id), r = p && p.rangos[a.plan.k];
-  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); }
+  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); r.confusiones = estConfusiones(a); }
   ses.plan = {id: a.plan.id, k: a.plan.k, n: a.plan.n};
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }
@@ -150,6 +150,7 @@ async function estGenPretest(a){
   try {
     await getRec(s.id); const info = docInfo(s.id), nums = [];
     for (let p = a.desde || 1; p <= (a.hasta || s.pages); p++) if (info && info.pages[p - 1]) nums.push(p);
+    const conf = estConfusionesPlan(a);
     const doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS), textoPag = nums.map(p => info.pages[p - 1]).join("\n");
     const r = await callForTool({light: true, label: "Pre-test de la sesión", tools: [T_PRETEST], system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Diseñas el PRE-TEST de una sesión de estudio: preguntas que el médico responde ANTES de leer, para activar lo que ya sabe y mostrarle qué buscar. Un error aquí no es grave; la pregunta fallada se aprende mejor después.
 Reglas:
@@ -159,7 +160,7 @@ Reglas:
 - La respuesta correcta debe poder comprobarse SOLO con el documento: "cita" es una frase COPIADA TAL CUAL del documento que la respalda y "page" su página según las marcas [pág. N]. Si no puedes citarla, no hagas la pregunta.
 - "concepto": qué concepto fundamental trabaja la pregunta, en pocas palabras.
 Español neutro, sin markdown.${focusLine()}`,
-      user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.`}]}, "report_pretest");
+      user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.${conf.length ? `\nConfusiones que el estudiante mostró en sesiones anteriores de este tema: ${conf.join(" | ")}. Si estas páginas lo permiten, incluye 1 o 2 preguntas que pongan a prueba esos puntos (sin decir que vienen de sus errores).` : ""}`}]}, "report_pretest");
     const ia = {}, ids = [];
     (r.preguntas || []).filter(x => estPreguntaValida(x, textoPag)).slice(0, EST_PRE_MAX).forEach((x, i) => {
       const orden = shuffle([0, 1, 2, 3]), id = `ia${a.id}_${i}`;   // el modelo tiende a poner la correcta en la misma letra
@@ -188,7 +189,7 @@ function estCrearSesion(o){
     bloques: [], tipo, plantilla: {}, auto: [], ia: null, fase: null, guia: guiaMia};
   if (plan) a.plan = {id: plan.id, k, n: plan.rangos.length};
   const clave = !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
-  a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre;
+  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre;
   estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};
   if (conIA || conPl || conPre) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
