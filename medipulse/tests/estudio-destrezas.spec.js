@@ -109,7 +109,7 @@ test("las confusiones de una sesión pasan al pre-test de la siguiente, y «Cóm
   errores = vigilarErrores(page);
   const pet = await simularIA(page, b => ({
     report_revision_memoria: {tool: "report_revision_memoria", input: {items: [{ref: "p1", veredicto: "incorrecto", comentario: "Mal.", correccion: "", page: 0, cita: ""}], resumen: {entiende_bien: [], confusiones: ["Mezcla dosis total con dosis por kg"], repasar: []}}},
-    report_pretest: {tool: "report_pretest", input: {preguntas: []}}, report_preguntas: {tool: "report_preguntas", input: {preguntas: []}}}[b.tools[0].name]));
+    report_enfoque: {tool: "report_enfoque", input: {antes: [], previo: []}}, report_pretest: {tool: "report_pretest", input: {preguntas: []}}, report_preguntas: {tool: "report_preguntas", input: {preguntas: []}}}[b.tools[0].name]));
   await abrirConClave(page); await docCorto(page, 30);
   await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
   await page.click("#estGo"); await expect.poll(() => page.evaluate(() => S.estudio.actual.paso)).not.toBe("preparando");

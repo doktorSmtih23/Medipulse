@@ -18,7 +18,10 @@ const EST_VEREDICTO = {correcto: ["✅", "Correcto"], parcial: ["🟡", "A media
 function estEscritos(a, b){
   const pts = String(b.recuerdo || "").split("\n").map(l => l.replace(/^\s*(?:\d+[.)]|[-•*])\s*/, "").trim()).filter(Boolean).map((texto, i) => ({ref: "p" + (i + 1), tipo: "punto de memoria", texto}));
   const resp = (a.guia || []).map((g, i) => ({ref: "g" + (i + 1), tipo: "respuesta a una pregunta", pregunta: g.p, texto: String(g.mia || "").trim()})).filter(x => x.texto);
-  return [...pts, ...resp];
+  // Las preguntas de enfoque (antes de leer y recuerdo de la sesión anterior) se revisan con el primer bloque.
+  const enf = a.bloques[0] === b ? [...(a.enfoque ? a.enfoque.antes : []).map((g, i) => ({ref: "e" + (i + 1), tipo: "respuesta a una pregunta de enfoque", pregunta: g.p, texto: String(g.mia || "").trim()})),
+    ...(a.enfoque ? (a.enfoque.previo.length ? a.enfoque.previo : a.enfoque.previoLocal || []) : []).map((g, i) => ({ref: "r" + (i + 1), tipo: "respuesta sobre la sesión anterior", pregunta: g.p, texto: String(g.mia || "").trim()}))].filter(x => x.texto) : [];
+  return [...pts, ...resp, ...enf];
 }
 const estPuedeRevisar = (a, b) => !!getKey() && estEscritos(a, b).length > 0 && !estEsPaper(a.src && S.sources.find(x => x.id === a.src));
 

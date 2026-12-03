@@ -112,24 +112,6 @@ function estPlanCerrarSesion(a, ses){
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }
 
-// ---------- recuerdo de la sesión anterior ----------
-function estPrevio(box, a){
-  const p = estPlanes().find(x => x.id === a.plan.id), prev = p && p.rangos[a.plan.k - 1], pr = a.previo || (a.previo = {texto: "", comp: false, auto: ""});
-  box.innerHTML = `<div class="card stack">${estCabecera(a, `sesión ${a.plan.k + 1} de ${a.plan.n} · recuerdo de la anterior`)}
-    <p class="small" style="margin:0"><b>Antes de abrir nada nuevo:</b> escribe de memoria lo que recuerdas de la sesión anterior${prev ? ` (págs. ${prev.desde}–${prev.hasta}${prev.titulo ? ` · ${esc(prev.titulo)}` : ""}).` : "."}</p>
-    <textarea id="estPrevTx" rows="5" ${pr.comp ? "readonly" : ""} placeholder="Lo que recuerdes, sin mirar…">${esc(pr.texto)}</textarea>
-    <p class="xs muted" style="margin:0">Recordar después de un intervalo, aunque cueste, fija más que releer. No pasa nada si se te olvidó mucho: eso es justo lo que muestra.</p>
-    ${pr.comp ? `<div class="note" style="margin:0"><b>Lo que escribiste al final de la sesión anterior:</b>${prev && prev.puntos && prev.puntos.length ? `<ol class="small" style="margin:4px 0 0;padding-left:18px">${prev.puntos.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : `<div class="xs muted">No dejaste puntos escritos en esa sesión.</div>`}</div>
-      <div class="xs muted">¿Cuánto recordaste?</div><div class="chips">${EST_AUTO.map(([k, t]) => `<button class="chip2${pr.auto === k ? " on" : ""}" data-pauto="${k}">${t}</button>`).join("")}</div>
-      <button class="btn primary block" id="estPrevSig">Seguir con el pre-test de esta sesión</button>`
-      : `<button class="btn primary block" id="estPrevComp">Comparar con mis puntos de la sesión anterior</button><button class="linkbtn xs" id="estPrevSaltar" style="align-self:flex-start">Saltar este paso</button>`}</div>`;
-  estBindCab(box, a);
-  $("#estPrevTx").oninput = e => { pr.texto = e.target.value; save(); };
-  $("#estPrevComp") && ($("#estPrevComp").onclick = () => { if (!pr.texto.trim()) return toast("Escribe lo que recuerdes antes de comparar."); pr.comp = true; save(); renderEstudio(); });
-  $("#estPrevSaltar") && ($("#estPrevSaltar").onclick = () => { a.paso = "antes"; save(); renderEstudio(); });
-  $("#estPrevSig") && ($("#estPrevSig").onclick = () => { a.paso = "antes"; save(); renderEstudio(); });
-  box.querySelectorAll("[data-pauto]").forEach(b => b.onclick = () => { pr.auto = b.dataset.pauto; save(); renderEstudio(); });
-}
 const estPasoInicial = a => a.plan && a.plan.k > 0 ? "previo" : "antes";
 
 // ---------- pre-test de la IA ----------
@@ -189,8 +171,9 @@ function estCrearSesion(o){
     bloques: [], tipo, plantilla: {}, auto: [], ia: null, fase: null, guia: guiaMia};
   if (plan) a.plan = {id: plan.id, k, n: plan.rangos.length};
   const clave = !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
-  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre;
+  const conEnf = conPre;
+  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf;
   estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};
-  if (conIA || conPl || conPre) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre}); }
+  if (conIA || conPl || conPre || conEnf) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
 }
