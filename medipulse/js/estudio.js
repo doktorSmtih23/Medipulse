@@ -231,11 +231,13 @@ function estCerrarBloque(a, completo){ const b = a.bloques.at(-1); if (b && !b.f
 // ---------- 3. recuerdo activo ----------
 function estRecordar(box, a){
   const b = a.bloques.at(-1), clave = !!getKey(), src = a.src && S.sources.find(x => x.id === a.src);
-  const comparando = !!b.comparar;
+  const comparando = !!b.comparar, enf = estEnf(a).antes, hayPreg = enf.length + a.guia.length > 0;
   box.innerHTML = `<div class="card stack">${estCabecera(a, `bloque ${a.bloques.length} · recuerdo activo`)}
-    <p class="small" style="margin:0"><b>Sin mirar ${src ? "el documento" : "lo que leíste"}</b>, escribe de memoria los 3 a 5 puntos más importantes del bloque. Uno por línea; si es un dato, usa «→» (p. ej. «Pleocitosis → > 5/μl»).</p>
-    <textarea id="estRec" rows="6" ${comparando ? "readonly" : ""} placeholder="1. …">${esc(b.recuerdo)}</textarea>
-    ${a.guia.length ? `<div class="guiabox stack"><b class="small">🔎 Tus preguntas: respóndelas de memoria (las que puedas)</b>${a.guia.map((g, i) => `<label class="fld">${i + 1}. ${esc(g.p)}<textarea rows="2" data-gm="${i}" placeholder="Tu respuesta, sin mirar">${esc(g.mia)}</textarea></label>`).join("")}</div>` : ""}
+    ${hayPreg ? `<p class="small" style="margin:0"><b>Sin mirar ${src ? "el documento" : "lo que leíste"}</b>, responde de memoria lo que puedas, en una frase cada una. Dejar una en blanco está bien: justo eso muestra qué repasar.</p>`
+      : `<p class="small" style="margin:0"><b>Sin mirar ${src ? "el documento" : "lo que leíste"}</b>, escribe de memoria lo más importante del bloque: 1 a 3 puntos, uno por línea. Si es un dato, usa «→» (p. ej. «Pleocitosis → > 5/μl»).</p>`}
+    ${enf.length ? `<div class="guiabox stack"><b class="small">🎯 Las preguntas de enfoque, ahora que leíste</b>${enf.map((g, i) => `<label class="fld">${i + 1}. ${esc(g.p)}<textarea rows="1" data-ep="${i}" placeholder="Una frase, sin mirar">${esc(g.post || "")}</textarea></label>`).join("")}</div>` : ""}
+    ${a.guia.length ? `<div class="guiabox stack"><b class="small">🔎 Tus preguntas de búsqueda: respóndelas de memoria (las que puedas)</b>${a.guia.map((g, i) => `<label class="fld">${i + 1}. ${esc(g.p)}<textarea rows="1" data-gm="${i}" placeholder="Tu respuesta, sin mirar">${esc(g.mia)}</textarea></label>`).join("")}</div>` : ""}
+    ${plegable("estrecfree", `<span class="small">✍️ ${hayPreg ? "Algo más que recuerdes (opcional)" : "Lo más importante del bloque"}</span>`, `<textarea id="estRec" rows="${hayPreg ? 3 : 4}" ${comparando ? "readonly" : ""} placeholder="${hayPreg ? "Otro dato que quieras fijar…" : "1. …"}">${esc(b.recuerdo)}</textarea>`, !hayPreg || !!b.recuerdo.trim())}
     ${comparando ? `<div class="note" style="margin:0"><b>Ahora compara:</b> ${src ? "abre el documento" : "vuelve a lo que leíste"} y revisa qué faltó o quedó mal. Lo que no recordaste es justo lo que debes repasar.</div>
       ${a.plIA && Object.values(a.plantilla).some(x => x && x.trim()) ? plegable("estplcomp", `<b class="small">📝 La plantilla, para comparar</b>`, `<div class="small stack" style="gap:6px;margin-top:6px">${estTipo(a.tipo).pl.filter(([k]) => (a.plantilla[k] || "").trim()).map(([k, t]) => `<div><b>${t}</b>${a.plPag && a.plPag[k] ? ` <span class="xs muted">pág. ${a.plPag[k]}</span>` : ""}<div style="white-space:pre-line">${esc(a.plantilla[k])}</div></div>`).join("")}</div>`, true) : ""}
       <div class="xs muted">¿Cuánto recordaste del bloque?</div>
@@ -247,8 +249,9 @@ function estRecordar(box, a){
     <div id="estIAMsg" class="small"></div></div>`;
   estBindCab(box, a);
   $("#estRec").oninput = e => { b.recuerdo = e.target.value; save(); };
+  box.querySelectorAll("[data-ep]").forEach(t => t.oninput = () => { enf[+t.dataset.ep].post = t.value; save(); });
   box.querySelectorAll("[data-gm]").forEach(t => t.oninput = () => { a.guia[+t.dataset.gm].mia = t.value; save(); });
-  $("#estComp") && ($("#estComp").onclick = () => { if (!b.recuerdo.trim()) return toast("Escribe al menos un punto de memoria antes de comparar."); b.comparar = true; save(); renderEstudio(); });
+  $("#estComp") && ($("#estComp").onclick = () => { if (!b.recuerdo.trim() && !a.guia.some(g => g.mia.trim()) && !enf.some(g => (g.post || "").trim())) return toast("Responde al menos una pregunta de memoria antes de comparar."); b.comparar = true; save(); renderEstudio(); });
   box.querySelectorAll("[data-auto]").forEach(x => x.onclick = () => { b.auto = x.dataset.auto; save(); renderEstudio(); });
   $("#estDesc") && ($("#estDesc").onclick = () => { const r = EST_RITMOS.find(x => x.k === a.ritmo) || estRitmo(), largo = a.bloques.length % 4 === 0; a.paso = "descanso"; estFase("descanso", largo ? r.l : r.d); renderEstudio(); });
   $("#estOtro") && ($("#estOtro").onclick = () => estNuevoBloque(a));

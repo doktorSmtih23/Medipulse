@@ -107,7 +107,8 @@ function estBindEnCurso(box){
 function estPlanCerrarSesion(a, ses){
   if (!a.plan) return;
   const p = estPlanes().find(x => x.id === a.plan.id), r = p && p.rangos[a.plan.k];
-  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); r.confusiones = estConfusiones(a); }
+  if (r) { r.hecha = a.id; r.puntos = estPuntos(a).slice(0, 10); r.confusiones = estConfusiones(a);
+    r.preg = [...(a.enfoque ? a.enfoque.antes : []), ...a.guia].filter(g => g.r && g.fuente === "doc").slice(0, 3).map(g => ({p: g.p, r: g.r, page: g.page || 0, cita: g.cita || ""})); }
   ses.plan = {id: a.plan.id, k: a.plan.k, n: a.plan.n};
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }

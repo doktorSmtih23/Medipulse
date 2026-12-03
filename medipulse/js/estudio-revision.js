@@ -21,7 +21,8 @@ function estEscritos(a, b){
   // Las preguntas de enfoque (antes de leer y recuerdo de la sesión anterior) se revisan con el primer bloque.
   const enf = a.bloques[0] === b ? [...(a.enfoque ? a.enfoque.antes : []).map((g, i) => ({ref: "e" + (i + 1), tipo: "respuesta a una pregunta de enfoque", pregunta: g.p, texto: String(g.mia || "").trim()})),
     ...(a.enfoque ? (a.enfoque.previo.length ? a.enfoque.previo : a.enfoque.previoLocal || []) : []).map((g, i) => ({ref: "r" + (i + 1), tipo: "respuesta sobre la sesión anterior", pregunta: g.p, texto: String(g.mia || "").trim()}))].filter(x => x.texto) : [];
-  return [...pts, ...resp, ...enf];
+  const post = (a.enfoque ? a.enfoque.antes : []).map((g, i) => ({ref: "f" + (i + 1), tipo: "respuesta después de leer a una pregunta de enfoque", pregunta: g.p, texto: String(g.post || "").trim()})).filter(x => x.texto);
+  return [...pts, ...resp, ...enf, ...post];
 }
 const estPuedeRevisar = (a, b) => !!getKey() && estEscritos(a, b).length > 0 && !estEsPaper(a.src && S.sources.find(x => x.id === a.src));
 

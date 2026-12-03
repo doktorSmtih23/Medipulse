@@ -78,4 +78,13 @@ async function subirPdf(page, archivo = PDF_PRUEBA){
 // Sin desplazamiento horizontal en la pantalla actual.
 const sinDesborde = page => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
-module.exports = { PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde };
+// Abre las «Opciones de la sesión». Si la pantalla se vuelve a dibujar justo después del clic, el plegable
+// se cierra de nuevo: se reintenta hasta que quede abierto (y visible el contenido).
+async function abrirOpciones(page){
+  await expect(async () => {
+    if (!(await page.locator('[data-pleg="estopc"]').evaluate(d => d.open))) await page.click('[data-pleg="estopc"] summary', {timeout: 2000});
+    await expect(page.locator('[data-pleg="estopc"] .pleg-in').first()).toBeVisible({timeout: 1000});
+  }).toPass({timeout: 15000});
+}
+
+module.exports = { abrirOpciones, PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde };

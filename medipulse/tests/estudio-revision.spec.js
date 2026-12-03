@@ -1,6 +1,6 @@
 // «Revisar lo que escribí» (estudio-revision.js): la IA lee los puntos y respuestas del usuario y dice cómo entiende el tema.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -13,7 +13,7 @@ async function sesionConPuntos(page, puntos){
     r.pages = Array.from({length: 10}, (_, i) => `Capítulo ${w(i + 50)}\nEl hallazgo ${w(i + 1)} del cuadro exige una conducta ${w(i + 8)} con dosis específica de ${i + 4} miligramos`); delete r._info; s.pages = 10; s.design = "REV"; save(); });
   await page.click("nav [data-go=estudio]");
   await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA"); await page.uncheck("#estPreIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA"); await page.uncheck("#estPreIA");
   await page.click("#estGo");
   await page.click("#estLeer"); await page.evaluate(() => { S.estudio.actual.fase.ini -= 3600000; estTic(); });
   await page.fill("#estRec", puntos); await page.click("#estComp");

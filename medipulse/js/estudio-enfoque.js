@@ -22,6 +22,9 @@ async function estTextoRango(s, desde, hasta){
 }
 // Sin IA: de los puntos «dato → valor» de la sesión anterior se sacan preguntas cortas («¿dato?»).
 function estEnfoqueLocal(rango){
+  // Primero las preguntas que ya tenían respuesta del documento en esa sesión; si no hubo, los puntos «dato → valor».
+  const pg = (rango && rango.preg || []).slice(0, EST_ENF_MAX).map(g => ({p: g.p, r: g.r, page: g.page || 0, cita: g.cita || "", fuente: "mis preguntas", mia: "", auto: ""}));
+  if (pg.length) return pg;
   return (rango && rango.puntos || []).map(x => x.split(AP_SEP).map(y => y.trim()).filter(Boolean)).filter(p => p.length >= 2 && p[0].length <= 80)
     .slice(0, EST_ENF_MAX).map(p => ({p: `¿${p[0].replace(/[¿?]/g, "")}?`, r: p.slice(1).join(" → "), page: 0, cita: "", fuente: "mis puntos", mia: "", auto: ""}));
 }
@@ -40,7 +43,7 @@ Reglas:
 Español neutro, sin markdown.${focusLine()}`,
       user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema de la sesión: ${a.tema}.`}]}, "report_enfoque");
     const buenas = (xs, texto) => (xs || []).filter(x => x && String(x.pregunta || "").trim() && String(x.respuesta || "").trim() && citaEnTexto(String(x.cita || ""), texto)).slice(0, EST_ENF_MAX)
-      .map(x => ({p: String(x.pregunta).trim(), r: String(x.respuesta).trim(), page: x.page > 0 && x.page <= s.pages ? x.page : 0, cita: String(x.cita).trim(), fuente: "doc", mia: "", auto: ""}));
+      .map(x => ({p: String(x.pregunta).trim(), r: String(x.respuesta).trim(), page: x.page > 0 && x.page <= s.pages ? x.page : 0, cita: String(x.cita).trim(), fuente: "doc", mia: "", post: "", auto: ""}));
     const e = estEnf(a); e.antes = buenas(r.antes, act.plano); e.previo = ant ? buenas(r.previo, ant.plano) : [];
     return !!(e.antes.length || e.previo.length);
   } catch(err) { toast((err.userMsg || err.message) + " · Sin preguntas de enfoque de la IA."); return false; }
@@ -98,7 +101,7 @@ function estBindEnfoqueAntes(box, a){
 function estEnfoqueCierreHTML(a){
   const qs = estEnf(a).antes; if (!qs.length) return "";
   return `<div class="guiabox stack"><b class="small">🎯 Tus preguntas de enfoque</b><p class="xs muted" style="margin:0">Mira la respuesta y marca si la tenías.</p>
-    ${qs.map((g, i) => `<div class="gcierre"><b class="small">${i + 1}. ${esc(g.p)}</b><div class="xs" style="margin-top:4px"><span class="muted">Tu respuesta:</span> ${g.mia.trim() ? esc(g.mia) : "<i class=\"muted\">(no la respondiste)</i>"}</div>${estEnfRespuesta(g, "en" + i)}
+    ${qs.map((g, i) => `<div class="gcierre"><b class="small">${i + 1}. ${esc(g.p)}</b><div class="xs" style="margin-top:4px"><span class="muted">Antes de leer:</span> ${g.mia.trim() ? esc(g.mia) : "<i class=\"muted\">(en blanco)</i>"}</div>${(g.post || "").trim() ? `<div class="xs"><span class="muted">Después de leer:</span> ${esc(g.post)}</div>` : ""}${estEnfRespuesta(g, "en" + i)}
       <div class="chips" style="margin-top:6px">${[["si", "✓ La tenía"], ["medio", "~ A medias"], ["no", "✗ No la tenía"]].map(([k, t]) => `<button class="chip2${g.auto === k ? " on" : ""}" data-ea="${i}:${k}">${t}</button>`).join("")}</div></div>`).join("")}</div>`;
 }
 function estBindEnfoqueCierre(box, a){

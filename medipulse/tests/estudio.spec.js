@@ -1,10 +1,12 @@
 // Sesión de estudio (estudio.js): pre-test, lectura con pomodoro y plantilla, recuerdo activo, cierre con
 // ficha y post-test; «Cómo estudias» sin IA y con IA (solo cifras).
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
+// El cuadro libre de «lo que recuerdas» va plegado cuando hay preguntas puntuales: se abre si hace falta.
+const llenaRec = async (page, x) => { if (!(await page.locator("#estRec").isVisible())) await page.click('[data-pleg="estrecfree"] summary'); await page.fill("#estRec", x); };
 const terminarBloque = page => page.evaluate(() => { S.estudio.actual.fase.ini -= 60 * 60 * 1000; estTic(); });
 
 test("la barra tiene Estudio en vez de Simulacro y MBE ya no tiene «Revisión de tema»", async ({ page }) => {
@@ -37,7 +39,7 @@ test("sesión completa sin IA: pre-test, lectura, recuerdo, ficha y post-test", 
   // termina el bloque → recuerdo activo
   await terminarBloque(page);
   await expect(page.locator("#estRec")).toBeVisible();
-  await page.fill("#estRec", "1. Fiebre → ≥ 5 días\n2. Coronarias → ecocardiograma\n3. Tratamiento → IGIV y aspirina");
+  await llenaRec(page, "1. Fiebre → ≥ 5 días\n2. Coronarias → ecocardiograma\n3. Tratamiento → IGIV y aspirina");
   await page.click("#estComp");
   await page.click('[data-auto="mitad"]');
   await page.click("#estCerrar");
@@ -112,11 +114,11 @@ test("con un documento: al recordar se puede comparar con la revisión de tema d
   const id = await page.evaluate(() => S.sources.at(-1).id);
   await page.selectOption("#estDoc", id);
   await expect(page.locator("#estTema")).not.toHaveValue("");   // el tema se llena con el título del documento
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
   await page.click("#estGo");
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await page.click("#estLeer"); await terminarBloque(page);
-  await page.fill("#estRec", "Algo que recuerdo"); await page.click("#estComp");
+  await llenaRec(page, "Algo que recuerdo"); await page.click("#estComp");
   await page.click("#estIA");
   await expect(page.locator("#estBox")).toContainText("Bandera Y");
   expect(peticiones.at(-1).tools.map(t => t.name)).toEqual(["report_topic"]);
@@ -127,14 +129,14 @@ test.describe("preguntas de búsqueda activa", () => {
     errores = vigilarErrores(page); await page.goto("/");
     await page.click("nav [data-go=estudio]");
     await page.fill("#estTema", "Tema sin casos xyz");
-    await page.click('[data-pleg="estopc"] summary'); await page.fill("#estMias", "¿Cuál es el criterio diagnóstico?\n¿Cuál es la primera línea?");
+    await abrirOpciones(page); await page.fill("#estMias", "¿Cuál es el criterio diagnóstico?\n¿Cuál es la primera línea?");
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("Lee buscando la respuesta a estas preguntas");
     await page.click("#estLeer");
     await expect(page.locator('[data-pleg="estbusca"]')).toContainText("¿Cuál es la primera línea?");
     await terminarBloque(page);
     await page.fill('[data-gm="0"]', "Fiebre de 5 días");
-    await page.fill("#estRec", "Un punto"); await page.click("#estComp"); await page.click("#estCerrar");
+    await llenaRec(page, "Un punto"); await page.click("#estComp"); await page.click("#estCerrar");
     await page.click('[data-ga="0:si"]'); await page.click('[data-ga="1:no"]');
     await page.click("#estGuardar");
     expect(await page.evaluate(() => S.estudio.ses.at(-1).guia)).toEqual({n: 2, respondidas: 1, si: 1, medio: 0, no: 1, ia: false});
@@ -157,7 +159,7 @@ test.describe("preguntas de búsqueda activa", () => {
     expect(p.system).toContain("tomada SOLO del documento");
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);
-    await page.fill("#estRec", "Algo"); await page.click("#estComp"); await page.click("#estCerrar");
+    await llenaRec(page, "Algo"); await page.click("#estComp"); await page.click("#estCerrar");
     await page.locator('[data-pleg="gr1"] summary').click();
     await expect(page.locator('[data-pleg="gr1"]')).toContainText("El fármaco Y");
     await expect(page.locator('[data-pleg="gr1"] summary')).toContainText("pág. 2");
@@ -176,14 +178,14 @@ test.describe("preguntas de búsqueda activa", () => {
     await page.click("nav [data-go=estudio]");
     await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
     await expect(page.locator("#estNotaPaper")).toContainText("laboratorio MBE");
-    await page.click('[data-pleg="estopc"] summary'); await expect(page.locator("#estGuiaIA")).toHaveCount(0);
+    await abrirOpciones(page); await expect(page.locator("#estGuiaIA")).toHaveCount(0);
     await expect(page.locator("#estMias")).toBeVisible();   // abierto: con un estudio, las preguntas las escribes tú
     await page.fill("#estMias", "¿Cuál fue el NNT?");
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Cuál fue el NNT?");
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);
-    await page.fill("#estRec", "Algo"); await page.click("#estComp");
+    await llenaRec(page, "Algo"); await page.click("#estComp");
     await expect(page.locator("#estIA")).toHaveCount(0);
     expect(peticiones.length).toBe(0);
     // Si la detección se equivocó, el usuario la corrige y vuelve la IA (con su aviso si elige solo «Métodos»).
@@ -271,7 +273,7 @@ test("con pre-test, el cierre pone el post-test como paso principal y deja termi
   await page.click("#estGo");
   await page.click("[data-eo] >> nth=0");
   await page.click("#estLeer"); await page.click("#estFin");
-  await page.fill("#estRec", "VSR → principal agente");
+  await llenaRec(page, "VSR → principal agente");
   await page.click("#v-estudio button.primary >> nth=0");
   await page.locator("#v-estudio button", {hasText: "Terminar la sesión"}).click();
   await expect(page.locator("#estPost")).toHaveClass(/primary/);
@@ -330,7 +332,7 @@ test.describe("tipo de material", () => {
     await page.evaluate(() => { const s = S.sources.at(-1); s.design = "GPC"; s.title = "Guía de práctica clínica de la NAC"; save(); });
     await page.click("nav [data-go=estudio]");
     await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
-    await page.click('[data-pleg="estopc"] summary'); await expect(page.locator('[data-estpl="yo"]')).toHaveClass(/on/);       // por defecto la llena el usuario
+    await abrirOpciones(page); await expect(page.locator('[data-estpl="yo"]')).toHaveClass(/on/);       // por defecto la llena el usuario
     await page.click('[data-estpl="ia"]');
     await expect(page.locator("#estPlNota")).toContainText("con la página de cada dato");
     await page.click("#estGo");
@@ -349,7 +351,7 @@ test.describe("tipo de material", () => {
     await expect(page.locator('[data-plpag="1"]').first()).toBeVisible();
     await expect(page.locator("#estPdf")).toBeVisible();   // los PDF subidos no guardan «kind»: igual se ofrece abrirlo
     await terminarBloque(page);
-    await page.fill("#estRec", "CURB-65"); await page.click("#estComp");
+    await llenaRec(page, "CURB-65"); await page.click("#estComp");
     await expect(page.locator('[data-pleg="estplcomp"]')).toContainText("CURB-65 ≥ 2 → hospitalizar");
     expect(await sinDesborde(page)).toBe(true);
   });
