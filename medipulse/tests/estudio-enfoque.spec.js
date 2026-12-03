@@ -1,7 +1,7 @@
 // Preguntas de enfoque (estudio-enfoque.js): 2 o 3 preguntas puntuales en vez de «escribe todo lo que recuerdas»,
 // antes de leer y al empezar la sesión siguiente. Distintas de las preguntas de búsqueda activa y del pre-test.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -26,7 +26,7 @@ test("con IA: antes de leer salen preguntas de enfoque (solo las que se pueden c
     {pregunta: "¿Qué conducta exige el hallazgo clave?", respuesta: "La conducta específica con su dosis", page: 3, cita: fraseDe(3)},
     {pregunta: "¿Pregunta inventada?", respuesta: "No se puede comprobar", page: 2, cita: "Esta frase no está en ninguna página del documento de prueba"}]}} : {tool: b.tools[0].name, input: {preguntas: []}});
   await abrirConClave(page); await docLargo(page, 30);
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
   await page.click("#estGo"); await listo(page);
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await expect(page.locator("#estBox")).toContainText("Para enfocar esta sesión");
@@ -58,7 +58,7 @@ test("sesión siguiente con IA: las preguntas del recuerdo son sobre la sesión 
     return {tool: n, input: {preguntas: []}};
   });
   await abrirConClave(page); await docLargo(page, 30);
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
   await page.click("#estGo"); await listo(page);
   await page.evaluate(() => { const a = S.estudio.actual; a.bloques.push({ini: Date.now(), fin: Date.now(), completo: true, recuerdo: "1. x → y", auto: ""}); a.paso = "cierre"; save(); renderEstudio(); });
   await page.click("#estGuardar");
@@ -114,7 +114,7 @@ test.describe("recuerdo al terminar el bloque: preguntas puntuales, no «escribe
       : b.tools[0].name === "report_revision_memoria" ? {tool: b.tools[0].name, input: {items: [{ref: "f1", veredicto: "parcial", comentario: "Falta la dosis.", correccion: "", page: 0, cita: ""}], resumen: {entiende_bien: [], confusiones: [], repasar: []}}}
       : {tool: b.tools[0].name, input: {preguntas: []}});
     await abrirConClave(page); await docLargo(page, 30);
-    await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
+    await abrirOpciones(page); await page.uncheck("#estGuiaIA");
     await page.click("#estGo"); await listo(page);
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);

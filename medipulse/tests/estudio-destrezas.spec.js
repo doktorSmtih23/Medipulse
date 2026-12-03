@@ -1,7 +1,7 @@
 // Fase 2 (estudio-destrezas.js): calibración, nivel de apoyo que se retira, «primero intenta», autoexplicación y
 // confusiones que pasan al pre-test de la sesión siguiente.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -63,7 +63,7 @@ test("primero intenta: con apoyo medio, la plantilla de la IA se abre solo despu
   await simularIA(page, b => b.tools[0].name === "report_plantilla" ? {tool: "report_plantilla", input: Object.fromEntries(Object.keys(b.tools[0].input_schema.properties).map(k => [k, {texto: "Dato de prueba", page: 1}]))} : {tool: b.tools[0].name, input: {preguntas: []}});
   await abrirConClave(page); await docCorto(page);
   await conHistorial(page, 3, 8);
-  await page.click('[data-pleg="estopc"] summary'); await page.click('[data-estpl="ia"]');
+  await abrirOpciones(page); await page.click('[data-estpl="ia"]');
   await page.uncheck("#estPreIA"); await page.uncheck("#estGuiaIA");
   await page.click("#estGo");
   await expect.poll(() => page.evaluate(() => S.estudio.actual.paso)).not.toBe("preparando");
@@ -96,7 +96,7 @@ test("autoexplicación: lo marcado como incorrecto pide explicarlo con las propi
     {ref: "p2", veredicto: "correcto", comentario: "Bien.", correccion: "", page: 0, cita: ""}],
     resumen: {entiende_bien: [], confusiones: ["Mezcla dosis total con dosis por kg"], repasar: []}}}));
   await abrirConClave(page); await docCorto(page);
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA"); await page.uncheck("#estPreIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA"); await page.uncheck("#estPreIA");
   await page.click("#estGo"); await page.click("#estLeer"); await terminarBloque(page);
   await page.fill("#estRec", "1. dosis de 60 mg por kg\n2. algo correcto"); await page.click("#estComp");
   await page.click("#estRevMem");
@@ -113,7 +113,7 @@ test("las confusiones de una sesión pasan al pre-test de la siguiente, y «Cóm
     report_revision_memoria: {tool: "report_revision_memoria", input: {items: [{ref: "p1", veredicto: "incorrecto", comentario: "Mal.", correccion: "", page: 0, cita: ""}], resumen: {entiende_bien: [], confusiones: ["Mezcla dosis total con dosis por kg"], repasar: []}}},
     report_enfoque: {tool: "report_enfoque", input: {antes: [], previo: []}}, report_pretest: {tool: "report_pretest", input: {preguntas: []}}, report_preguntas: {tool: "report_preguntas", input: {preguntas: []}}}[b.tools[0].name]));
   await abrirConClave(page); await docCorto(page, 30);
-  await page.click('[data-pleg="estopc"] summary'); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
   await page.click("#estGo"); await expect.poll(() => page.evaluate(() => S.estudio.actual.paso)).not.toBe("preparando");
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await page.click("#estLeer"); await terminarBloque(page);

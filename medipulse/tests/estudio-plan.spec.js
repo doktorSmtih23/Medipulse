@@ -1,7 +1,7 @@
 // Sesión de estudio con IA, fase 1 (estudio-plan.js): documento largo → varias sesiones, pre-test de la IA por
 // sesión (con cita verificada) y recuerdo de la sesión anterior al empezar la siguiente.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -196,7 +196,7 @@ test.describe("pre-test de la IA por sesión", () => {
     errores = vigilarErrores(page);
     const pet = await simularIA(page, () => ({tool: "report_preguntas", input: {preguntas: []}}));
     await abrirConClave(page); await docLargo(page, 12);
-    await page.click('[data-pleg="estopc"] summary');
+    await abrirOpciones(page);
     await expect(page.locator("#estPreIA")).toBeChecked();
     await page.uncheck("#estPreIA");
     await page.click("#estGo");
@@ -204,7 +204,7 @@ test.describe("pre-test de la IA por sesión", () => {
     await page.evaluate(() => { S.estudio.actual = null; save(); });
     await page.goto("/"); await page.evaluate(() => localStorage.removeItem("medipulse_api_key")); await page.reload();
     await page.click("nav [data-go=estudio]");
-    await page.click('[data-pleg="estopc"] summary');
+    await abrirOpciones(page);
     await expect(page.locator("#estPreIA")).toHaveCount(0);
   });
 });
