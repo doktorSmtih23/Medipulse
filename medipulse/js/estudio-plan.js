@@ -8,7 +8,7 @@
 // Sin clave de API todo sigue funcionando: el corte es el heurístico y el pre-test sale del banco.
 // El plan vive en S.estudio.planes; la sesión en curso lleva a.plan = {id, k, n}.
 // ===================================================================
-const EST_PAG_SES = 12, EST_PAG_MIN_PLAN = 16, EST_PRE_MAX = 5;
+const EST_PAG_SES = 12, EST_PAG_MIN_PLAN = 16, EST_PRE_MAX = 8;
 const estPlanes = () => { const D = estD(); return D.planes || (D.planes = []); };
 // Pregunta de una sesión: las de la IA viven en la propia sesión; las demás, en el banco.
 const estQ = (a, id) => (a.pre.ia && a.pre.ia[id]) || qById(id);
@@ -20,8 +20,10 @@ function estPlanHeur(s, items, n, desde = 1, hasta = s.pages){
   const cortes = [];
   for (let k = 1; k < n; k++) {
     const ideal = desde + Math.round(k * P / n), prev = cortes.at(-1) || desde;
-    let c = bordes.reduce((best, b) => Math.abs(b - ideal) < Math.abs(best - ideal) ? b : best, Infinity);
-    if (!isFinite(c) || Math.abs(c - ideal) > P / (2 * n)) c = ideal;
+    // Se corta solo donde empieza un tema del índice: el más cercano al punto ideal que deje lugar a las demás sesiones.
+    const libres = bordes.filter(b => b > prev && b <= hasta - (n - k));
+    let c = libres.reduce((best, b) => Math.abs(b - ideal) < Math.abs(best - ideal) ? b : best, Infinity);
+    if (!isFinite(c)) c = ideal;   // sin índice (o sin temas libres) no hay dónde apoyarse: corte por páginas
     cortes.push(Math.min(Math.max(c, prev + 1), hasta - (n - k)));
   }
   const ini = [desde, ...cortes];
@@ -43,7 +45,7 @@ async function estPlanIA(s, desde, hasta){
   await getRec(s.id); const info = docInfo(s.id), lineas = [];
   for (let p = desde; p <= hasta; p++) lineas.push(`[pág. ${p}] ${String((info && info.pages[p - 1]) || "").replace(/\s+/g, " ").slice(0, 220)}`);
   const r = await callForTool({light: true, label: "Plan de sesiones", tools: [T_PLAN], system: `Eres un profesor de medicina que organiza el estudio de un documento para un médico que prepara el examen de residencia.
-Parte las páginas ${desde} a ${hasta} en sesiones de estudio de unos 10 a 14 páginas (nunca más de 20), cortando donde cambia el tema (secciones, no a mitad de una idea). Las sesiones cubren TODO el rango, de seguido, sin huecos ni solapes: la primera empieza en la pág. ${desde} y la última termina en la pág. ${hasta}. Si el documento es corto, devuelve 2 sesiones como mínimo solo si de verdad hay dos temas; si no, una. "titulo": de qué trata la sesión, en pocas palabras. Español neutro.`,
+Parte las páginas ${desde} a ${hasta} en sesiones de estudio de unas 10 a 14 páginas (nunca más de 20), POR TEMAS: cada corte va donde empieza una sección o tema nuevo, nunca a mitad de un tema; si hace falta, una sesión puede ser algo más corta o más larga para no partir un tema. Las sesiones cubren TODO el rango, de seguido, sin huecos ni solapes: la primera empieza en la pág. ${desde} y la última termina en la pág. ${hasta}. Si el documento es corto, devuelve 2 sesiones como mínimo solo si de verdad hay dos temas; si no, una. "titulo": de qué trata la sesión, en pocas palabras. Español neutro.`,
     user: `<documento titulo="${s.title.replace(/"/g, "'")}" paginas="${s.pages}">\nInicio de cada página:\n${lineas.join("\n").slice(0, 40000)}\n</documento>`}, "report_plan");
   const rangos = (r.sesiones || []).map(x => ({desde: x.desde, hasta: x.hasta, titulo: String(x.titulo || "").trim().slice(0, 80)}));
   if (!estPlanValido(rangos, desde, hasta)) throw uerr("La IA no devolvió unos cortes que cubran el documento. Se queda el corte automático.");
@@ -70,7 +72,7 @@ function estPlanHTML(s, items){
     <button class="btn sm" id="estDividir">Dividir en ${rec} sesiones</button></div>`;
   const opts = [...new Set([Math.max(2, rec - 1), rec, rec + 1])].filter(x => x <= h - d + 1);
   return `<div class="guiabox stack" id="estPlan"><b class="small">✂️ Te recomiendo ${rec} sesiones, no una</b>
-    <p class="xs muted" style="margin:0">Son ${h - d + 1} páginas. Estudiar unas ${EST_PAG_SES} páginas por sesión, con descanso entre ellas y repasando al empezar la siguiente, se recuerda más que leerlo todo de una vez.${estNuevo.planIA && estNuevo.planIA.clave === `${s.id}:${d}:${h}` ? " Cortes propuestos por la IA." : ""}</p>
+    <p class="xs muted" style="margin:0">Son ${h - d + 1} páginas. Estudiar unas ${EST_PAG_SES} páginas por sesión, con descanso entre ellas y repasando al empezar la siguiente, se recuerda más que leerlo todo de una vez. ${items.length ? "Los cortes van donde empieza un tema, para no partirlos." : "Este documento no tiene índice: el corte automático es por páginas; la IA puede cortarlo por temas."}${estNuevo.planIA && estNuevo.planIA.clave === `${s.id}:${d}:${h}` ? " Cortes propuestos por la IA." : ""}</p>
     <div class="chips" id="estNSes">${opts.map(x => `<button class="chip2${x === n ? " on" : ""}" data-nses="${x}">${x} sesiones</button>`).join("")}</div>
     <ol class="small" style="margin:0;padding-left:18px" id="estPlanLista">${plan.map(x => `<li>págs. ${x.desde}–${x.hasta}${x.titulo ? ` · ${esc(x.titulo)}` : ""}</li>`).join("")}</ol>
     <div class="row" style="gap:6px;flex-wrap:wrap">${clave ? `<button class="btn sm ghost" id="estPlanIA">🤖 Que la IA proponga los cortes (${aiEstimateLine(Math.min(40000, (h - d + 1) * 220), {outTokens: 400})})</button>` : ""}<button class="btn sm ghost" id="estUna">Mejor todo de una vez</button></div>
@@ -151,7 +153,7 @@ async function estGenPretest(a){
     const doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS), textoPag = nums.map(p => info.pages[p - 1]).join("\n");
     const r = await callForTool({light: true, label: "Pre-test de la sesión", tools: [T_PRETEST], system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Diseñas el PRE-TEST de una sesión de estudio: preguntas que el médico responde ANTES de leer, para activar lo que ya sabe y mostrarle qué buscar. Un error aquí no es grave; la pregunta fallada se aprende mejor después.
 Reglas:
-- Hasta ${EST_PRE_MAX} preguntas (menos si el texto no da para tantas), de opción múltiple con exactamente 4 opciones y una sola correcta, sobre lo FUNDAMENTAL de estas páginas: lo que cambia una conducta, un diagnóstico, un umbral o una dosis. Material: ${estTipo(a.tipo).n.replace(/^\S+\s/, "").toLowerCase()}; pregunta por ${estTipo(a.tipo).foco}.
+- Hasta ${EST_PRE_MAX} preguntas (menos si el texto no da para tantas), de opción múltiple con exactamente 4 opciones y una sola correcta, repartidas entre los distintos temas de estas páginas (una por tema principal cuando se pueda, sin repetir el mismo tema), sobre lo FUNDAMENTAL de cada uno: lo que cambia una conducta, un diagnóstico, un umbral o una dosis. Material: ${estTipo(a.tipo).n.replace(/^\S+\s/, "").toLowerCase()}; pregunta por ${estTipo(a.tipo).foco}.
 - Formato examen: un caso clínico breve («Mujer de 45 años con…») o una pregunta directa. Los distractores deben ser plausibles (diagnósticos o conductas vecinas), nunca absurdos.
 - NO preguntes características basales, número de pacientes ni detalles que no cambian la conclusión.
 - La respuesta correcta debe poder comprobarse SOLO con el documento: "cita" es una frase COPIADA TAL CUAL del documento que la respalda y "page" su página según las marcas [pág. N]. Si no puedes citarla, no hagas la pregunta.

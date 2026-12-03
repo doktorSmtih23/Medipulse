@@ -232,6 +232,7 @@ function estRecordar(box, a){
       ${a.plIA && Object.values(a.plantilla).some(x => x && x.trim()) ? plegable("estplcomp", `<b class="small">📝 La plantilla, para comparar</b>`, `<div class="small stack" style="gap:6px;margin-top:6px">${estTipo(a.tipo).pl.filter(([k]) => (a.plantilla[k] || "").trim()).map(([k, t]) => `<div><b>${t}</b>${a.plPag && a.plPag[k] ? ` <span class="xs muted">pág. ${a.plPag[k]}</span>` : ""}<div style="white-space:pre-line">${esc(a.plantilla[k])}</div></div>`).join("")}</div>`, true) : ""}
       <div class="xs muted">¿Cuánto recordaste del bloque?</div>
       <div class="chips">${EST_AUTO.map(([k, t]) => `<button class="chip2${b.auto === k ? " on" : ""}" data-auto="${k}">${t}</button>`).join("")}</div>
+      ${estRevisionMemHTML(a, b)}
       ${a.ia ? plegable("estia", `<b>🤖 Revisión de la IA para comparar</b>`, estIaHTML(a.ia)) : clave && src && !estEsPaper(src) && estTipo(a.tipo) === EST_TIPOS.enf ? `<button class="btn sm ghost" id="estIA">🤖 Comparar con una revisión de la IA (${aiEstimateLine(4000, {outTokens: 2500})})</button>` : ""}
       <div class="row" style="gap:6px"><button class="btn primary" id="estDesc">☕ Descanso</button><button class="btn" id="estOtro">Otro bloque sin descanso</button><button class="btn ghost" id="estCerrar">Terminar la sesión</button></div>`
       : `<button class="btn primary block" id="estComp">Listo: comparar con el documento</button>`}
@@ -245,6 +246,7 @@ function estRecordar(box, a){
   $("#estOtro") && ($("#estOtro").onclick = () => estNuevoBloque(a));
   $("#estCerrar") && ($("#estCerrar").onclick = () => { a.paso = "cierre"; save(); renderEstudio(); });
   $("#estIA") && ($("#estIA").onclick = () => estRevisionIA(a));
+  estBindRevMem(a, b);
 }
 // La «Revisión de tema» con IA ahora vive aquí: se muestra solo después de recordar, para comparar.
 async function estRevisionIA(a){
@@ -335,7 +337,7 @@ function estCierre(box, a){
   $("#estGuardar").onclick = () => {
     const ses = Object.assign({id: a.id, tema: a.tema, src: a.src, ini: a.ini, fin: Date.now(), ritmo: a.ritmo, hora: new Date(a.ini).getHours(), bloques: a.bloques.length,
       pausas: a.bloques.reduce((s, b) => s + (b.pausas || 0), 0), auto: a.bloques.map(b => b.auto).filter(Boolean), saber: !!a.saber.trim(), plantilla: Object.values(a.plantilla).filter(x => x && x.trim()).length,
-      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null}, r);
+      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null, rev: estRevCuenta(a)}, r);
     estPlanCerrarSesion(a, ses); estD().ses.push(ses); if (estD().ses.length > 300) estD().ses.splice(0, estD().ses.length - 300);
     logToday().sec += r.min * 60;
     estD().actual = null; save(); refreshChips(); toast("Sesión guardada ✓"); renderEstudio();

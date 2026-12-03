@@ -59,6 +59,10 @@ test.describe("plan por sesiones", () => {
     });
     expect(r.malos).toEqual([]);
     expect(r.cortes).toEqual([[1, 9, "A"], [10, 21, "B"], [22, 30, "C"]]);
+    // con índice, ningún corte cae a mitad de un tema (siempre en el inicio de uno)
+    const mitad = await page.evaluate(() => { const items = [{title: "A", from: 1, to: 9}, {title: "B", from: 10, to: 21}, {title: "C", from: 22, to: 30}], malos = [];
+      for (const n of [2, 3]) estPlanHeur({pages: 30}, items, n, 1, 30).slice(1).forEach(x => { if (![10, 22].includes(x.desde)) malos.push([n, x.desde]); }); return malos; });
+    expect(mitad).toEqual([]);
   });
 
   test("un documento corto no se divide, y se puede elegir estudiarlo todo de una vez", async ({ page }) => {
@@ -139,7 +143,7 @@ test.describe("pre-test de la IA por sesión", () => {
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("que la IA hizo con las páginas de esta sesión");
     const req = pet.find(x => x.tools[0].name === "report_pretest");
-    expect(req.system).toContain("Hasta 5 preguntas");
+    expect(req.system).toContain("Hasta 8 preguntas");
     expect(req.messages[0].content[0].text).toContain("[pág. 10]");
     expect(req.messages[0].content[0].text).not.toContain("[pág. 11]");   // solo las páginas de esta sesión
     const pre = await page.evaluate(() => S.estudio.actual.pre);
