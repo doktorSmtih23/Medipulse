@@ -9,7 +9,7 @@
 // ===================================================================
 const EST_RITMOS = [{k: "25/5", t: 25, d: 5, l: 15, n: "Clásico"}, {k: "50/10", t: 50, d: 10, l: 20, n: "Bloques largos"}, {k: "15/3", t: 15, d: 3, l: 10, n: "Si estás cansado"}];
 const EST_AUTO = [["todo", "Casi todo"], ["mitad", "La mitad"], ["poco", "Poco"]];
-let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};   // tipo null: el que se sugiere solo
+let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true, control: false};   // tipo null: el que se sugiere solo
 const estD = () => S.estudio || (S.estudio = {cfg: {ritmo: "25/5"}, ses: [], informes: [], actual: null});
 const estRitmo = () => EST_RITMOS.find(r => r.k === (estD().cfg.ritmo || "25/5")) || EST_RITMOS[0];
 const estAct = () => estD().actual;
@@ -76,7 +76,7 @@ async function estPantalla(on){
 }
 document.addEventListener("visibilitychange", () => { const a = estAct(); if (document.visibilityState === "visible" && a && a.fase) estPantalla(true); });
 function estCabecera(a, sub){
-  return `<div class="row" style="gap:8px"><div style="min-width:0;flex:1"><div class="xs muted">Sesión de estudio · ${esc(sub)}</div><b style="overflow-wrap:anywhere">${esc(a.tema)}</b></div>
+  return `<div class="row" style="gap:8px"><div style="min-width:0;flex:1"><div class="xs muted">Sesión de estudio · ${esc(sub)}${a.control ? " · 🧪 control sin IA" : ""}</div><b style="overflow-wrap:anywhere">${esc(a.tema)}</b></div>
     <button class="btn ghost sm" id="estSalir">Terminar</button></div>`;
 }
 function estBindCab(box, a){ $("#estSalir").onclick = () => { a.paso = "cierre"; if (a.fase && a.fase.tipo === "leer") estCerrarBloque(a, false); a.fase = null; save(); renderEstudio(); }; }
@@ -117,6 +117,8 @@ async function renderEstInicio(box, turno){
       ${estEsPaper(s) ? `<div class="dupaviso repetida" role="note" id="estNotaPaper">🔬 Es un <b>estudio original</b> (${esc(DESIGNS[estDiseno(s)].replace(/^\S+\s/, ""))}). Los estudios se analizan en el <button class="linkbtn" data-go="mbe">laboratorio MBE</button>; aquí puedes leerlo con el reloj y tus propias preguntas, pero <b>sin IA</b>, para no gastar en algo que MBE hace mejor. <button class="linkbtn" id="estNoPaper">¿Es una revisión?</button></div>` : ""}
       ${items.length ? `<label class="fld">Subtema <span class="xs muted">(opcional)</span><select id="estInd"><option value="-1">Todo el documento</option>${items.map((x, i) => `<option value="${i}" ${estNuevo.indice === i ? "selected" : ""}>${esc(x.title)} (${x.from === x.to ? `pág. ${x.from}` : `págs. ${x.from}–${x.to}`})</option>`).join("")}</select></label>` : ""}
       ${!estEsPaper(s) && estNuevo.indice >= 0 && items[estNuevo.indice] && estSoloMetodos(items[estNuevo.indice].title) ? `<div class="dupaviso repetida" role="note" id="estNotaMet">⚠️ Elegiste solo <b>${esc(items[estNuevo.indice].title)}</b>: ahí no están los resultados y las preguntas saldrían de detalles sin valor. Mejor elige <b>Todo el documento</b> o los resultados.</div>` : ""}
+      ${getKey() ? `<label class="row check" style="gap:8px"><input type="checkbox" id="estControl" ${estNuevo.control ? "checked" : ""}><span class="small">🧪 Sesión de control: sin ninguna ayuda de la IA</span></label>
+      ${estNuevo.control ? `<p class="xs muted" style="margin:0" id="estControlNota">No habrá pre-test, plantilla ni preguntas de la IA: estudias por tu cuenta y mides lo que logras. Al final puedes pedir su revisión, que solo mide.</p>` : ""}` : ""}
       ${estNivelHTML()}
       ${estPlanHTML(s, items)}
       <button class="btn primary block" id="estGo">▶ Empezar la sesión${estPlanActual(s, items) ? " 1" : ""}</button>
@@ -125,6 +127,7 @@ async function renderEstInicio(box, turno){
     </div>
     ${paper ? "" : `<div class="card">${plegable("estguia", `<b>📘 Cómo estudiar ${T.como}</b>`, estGuiaHTML(tipo))}</div>`}
     ${estEnCursoHTML()}
+    <div class="card">${plegable("esttab", `<b>🧭 Tus destrezas</b>`, `<div style="margin-top:8px">${estTableroHTML()}</div>`)}</div>
     <div class="card stack" id="estAnalisis">${estAnalisisHTML()}</div>
     ${ses.length ? `<div class="card">${plegable("estses", `<b>Tus sesiones</b> <span class="xs muted">${ses.length}</span>`, ses.slice().reverse().slice(0, 30).map(x => `<div class="qrow"><div style="flex:1;min-width:0"><b class="small" style="overflow-wrap:anywhere">${esc(x.tema)}</b>
       <div class="xs muted">${fmtDate(x.ini)} · ${x.min} min · ${x.completos}/${x.bloques} bloques · ${x.puntos} puntos${x.pre && x.post ? ` · pre ${x.pre.ok}/${x.pre.n} → post ${x.post.ok}/${x.post.n}` : ""}</div></div></div>`).join(""))}</div>` : ""}`;
@@ -135,6 +138,8 @@ async function renderEstInicio(box, turno){
   // Sin tipo elegido, el sugerido sigue al tema mientras se escribe («Toracostomía» → Procedimiento).
   $("#estTema").oninput = e => { estNuevo.tema = e.target.value; if (!estNuevo.tipo) { const k = estTipoAuto(s, estNuevo.tema); box.querySelectorAll("[data-esttipo]").forEach(c => c.classList.toggle("on", c.dataset.esttipo === k)); } };
   $("#estNoPaper") && ($("#estNoPaper").onclick = () => { s.design = "REV"; save(); renderEstudio(); });
+  $("#estControl") && ($("#estControl").onchange = e => { estNuevo.control = e.target.checked; renderEstudio(); });
+  estBindTablero();
   $("#estPreIA") && ($("#estPreIA").onchange = e => { estNuevo.preIA = e.target.checked; });
   estBindPlan(box, s, items); estBindEnCurso(box);
   $("#estGuiaIA") && ($("#estGuiaIA").onchange = e => { estNuevo.guiaIA = e.target.checked; });
@@ -148,9 +153,9 @@ async function renderEstInicio(box, turno){
     if (rangos) {
       const plan = {id: "p" + Date.now(), tema, src: s.id, tipo: estNuevo.tipo || estTipoAuto(s, base), creado: Date.now(), opts: {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA, preIA: estNuevo.preIA !== false},
         rangos: rangos.map(x => ({desde: x.desde, hasta: x.hasta, titulo: x.titulo || "", hecha: null, puntos: []}))};
-      estPlanes().push(plan); return estCrearSesion({plan, k: 0, fromForm: true});
+      estPlanes().push(plan); return estCrearSesion({plan, k: 0, fromForm: true, control: estNuevo.control});
     }
-    estCrearSesion({base, tema, s, desde: it ? it.from : 1, hasta: it ? it.to : (s ? s.pages : 0), paper, fromForm: true});
+    estCrearSesion({base, tema, s, desde: it ? it.from : 1, hasta: it ? it.to : (s ? s.pages : 0), paper, fromForm: true, control: estNuevo.control});
   };
   estBindAnalisis();
 }
@@ -343,7 +348,7 @@ function estCierre(box, a){
   $("#estGuardar").onclick = () => {
     const ses = Object.assign({id: a.id, tema: a.tema, src: a.src, ini: a.ini, fin: Date.now(), ritmo: a.ritmo, hora: new Date(a.ini).getHours(), bloques: a.bloques.length,
       pausas: a.bloques.reduce((s, b) => s + (b.pausas || 0), 0), auto: a.bloques.map(b => b.auto).filter(Boolean), saber: !!a.saber.trim(), plantilla: Object.values(a.plantilla).filter(x => x && x.trim()).length,
-      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null, enfoque: estEnfoqueCuenta(a), rev: estRevCuenta(a), calib: estCalibra(a), nivel: estNivel().nivel}, r);
+      ficha: !!a.ficha, ia: !!a.ia, guia: a.guia.length ? {n: a.guia.length, respondidas: a.guia.filter(g => g.mia.trim()).length, si: a.guia.filter(g => g.auto === "si").length, medio: a.guia.filter(g => g.auto === "medio").length, no: a.guia.filter(g => g.auto === "no").length, ia: a.guia.some(g => g.fuente)} : null, control: !!a.control, enfoque: estEnfoqueCuenta(a), rev: estRevCuenta(a), calib: estCalibra(a), nivel: estNivel().nivel}, r);
     estPlanCerrarSesion(a, ses); estD().ses.push(ses); if (estD().ses.length > 300) estD().ses.splice(0, estD().ses.length - 300);
     logToday().sec += r.min * 60;
     estD().actual = null; save(); refreshChips(); toast("Sesión guardada ✓"); renderEstudio();

@@ -170,10 +170,11 @@ function estCrearSesion(o){
   const a = D.actual = {id: "e" + Date.now(), ini: Date.now(), tema, src: s ? s.id : null, desde, hasta, ritmo: r.k, paso: "antes", saber: "", pre: {ids: estCasos(base, s ? s.id : ""), resp: {}}, post: {resp: {}},
     bloques: [], tipo, plantilla: {}, auto: [], ia: null, fase: null, guia: guiaMia};
   if (plan) a.plan = {id: plan.id, k, n: plan.rangos.length};
-  const clave = !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
+  const control = !!o.control, clave = !control && !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
   const conEnf = conPre;
   a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf;
-  estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true};
+  if (control) a.control = true;
+  estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true, control: false};
   if (conIA || conPl || conPre || conEnf) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
 }
