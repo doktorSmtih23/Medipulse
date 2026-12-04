@@ -64,7 +64,7 @@ async function renderEstudio(){
   const a = estAct(), turno = ++estTurno;
   if (!a) return renderEstInicio(box, turno);
   estPantalla(!!a.fase);
-  ({preparando: estPreparando, previo: estPrevio, antes: estAntes, leer: estLeer, recordar: estRecordar, descanso: estDescanso, listo: estListo, cierre: estCierre})[a.paso](box, a);
+  ({preparando: estPreparando, mapa: estMapa, previo: estPrevio, antes: estAntes, leer: estLeer, recordar: estRecordar, descanso: estDescanso, listo: estListo, cierre: estCierre})[a.paso](box, a);
 }
 // Mientras corre un bloque o un descanso, la pantalla no se apaga: así el aviso suena a tiempo.
 let estLock = null;
@@ -333,8 +333,10 @@ function estCierre(box, a){
       ${a.guia.some(g => g.r) ? `<button class="btn" id="estFichaGuia">💎 Ficha con las preguntas y sus respuestas</button><div id="estFichaGuiaBox"></div>` : ""}</div>` : ""}
     ${pts.length ? `<button class="btn" id="estFicha">💎 Convertir mis ${pts.length} puntos en una ficha</button><div id="estFichaBox"></div>` : `<p class="xs muted" style="margin:0">No escribiste puntos de memoria: en la próxima sesión, el recuerdo activo es lo que más fija lo leído.</p>`}
     ${r.pre && !r.post && a.pre.ids.length ? `<button class="btn ghost block" id="estGuardar">Terminar sin post-test</button>` : `<button class="btn primary block" id="estGuardar">✓ Terminar y guardar la sesión</button>`}
-    <button class="linkbtn xs" id="estDescartar" style="align-self:center;color:var(--bad)">Descartar esta sesión</button></div>`;
+    <button class="linkbtn xs" id="estDescartar" style="align-self:center;color:var(--bad)">Descartar esta sesión</button></div>
+    ${estKitHTML(a)}`;
   estBindEnfoqueCierre(box, a);
+  estBindKit(a);
   $("#estPost") && ($("#estPost").onclick = () => { a.postHaciendo = true; save(); renderEstudio(); });
   box.querySelectorAll("[data-ga]").forEach(b => b.onclick = () => { const [i, k] = b.dataset.ga.split(":"); a.guia[+i].auto = k; save(); renderEstudio(); });
   $("#estFichaGuia") && ($("#estFichaGuia").onclick = () => {
@@ -514,7 +516,7 @@ Español neutro, sin markdown.${focusLine()}`,
 function estGuiaLista(a){ return `<ol class="small guialista">${a.guia.map(g => `<li>${esc(g.p)}</li>`).join("")}</ol>`; }
 function estPreparando(box, a){
   box.innerHTML = `<div class="card stack">${estCabecera(a, "preparando")}
-    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test y las preguntas de enfoque de esta sesión"].filter(Boolean).join(" y ")}…</p>
+    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.preparaMapa && "el mapa de conceptos centrales", a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test y las preguntas de enfoque de esta sesión"].filter(Boolean).join(" y ")}…</p>
     <div id="estGuiaMsg" class="small"></div></div>`;
   estBindCab(box, a);
 }
@@ -564,6 +566,7 @@ Español neutro, sin markdown.${focusLine()}`,
 }
 // Lo que la IA prepara antes de empezar: las preguntas, la plantilla o ambas.
 async function estPreparar(a, o){
+  if (o.mapa) await estGenMapa(a);
   if (o.guia) await estGenGuia(a);
   if (o.plantilla) await estGenPlantilla(a);
   if (o.pretest) await estGenPretest(a);

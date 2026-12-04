@@ -113,7 +113,7 @@ function estPlanCerrarSesion(a, ses){
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }
 
-const estPasoInicial = a => a.plan && a.plan.k > 0 ? "previo" : "antes";
+const estPasoInicial = a => a.mapaConceptos && a.mapaConceptos.length && !a.mapaVisto ? "mapa" : a.plan && a.plan.k > 0 ? "previo" : "antes";
 
 // ---------- pre-test de la IA ----------
 const T_PRETEST = {name: "report_pretest", description: "Entrega las preguntas del pre-test.", strict: true,
@@ -175,10 +175,10 @@ function estCrearSesion(o){
     bloques: [], tipo, plantilla: {}, auto: [], ia: null, fase: null, guia: guiaMia};
   if (plan) a.plan = {id: plan.id, k, n: plan.rangos.length};
   const control = !!o.control, clave = !control && !!getKey(), conIA = clave && op.guiaIA && !paper, conPl = clave && op.plIA && !paper, conPre = clave && op.preIA !== false && !!s && !paper;
-  const conEnf = conPre;
-  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf;
+  const conEnf = conPre, conMapa = clave && !paper && !!s && (!plan || k === 0);
+  a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf; a.preparaMapa = !!conMapa;
   if (control) a.control = true;
   estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true, control: false};
-  if (conIA || conPl || conPre || conEnf) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf}); }
+  if (conIA || conPl || conPre || conEnf || conMapa) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf, mapa: conMapa}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
 }
