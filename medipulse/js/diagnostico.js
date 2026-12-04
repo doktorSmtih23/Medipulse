@@ -81,9 +81,6 @@ function diagCandadoHTML(que){
     <p class="xs" style="margin:4px 0 8px">${p.hechos ? `Te faltan <b>${faltan}</b> de ${p.total} casos.` : `Son ${p.total} casos, en bloques de ${DIAG_BLOQUE} (unos 12 minutos cada uno).`} Tu diagnóstico decide qué te conviene practicar.</p>
     <button class="btn sm primary" data-go="diag">🎯 ${p.hechos ? "Seguir el diagnóstico" : "Hacer el diagnóstico"}</button></div>`;
 }
-// ¿Puede practicar libremente? (10 casos al día antes del diagnóstico)
-const diagPuedePracticar = () => diagHecho() || diagLibresHoy() < DIAG_LIBRES_DIA;
-
 // ---------- Pantalla del diagnóstico ----------
 function renderDiag(){
   const box = $("#diagBox"); if (!box) return;

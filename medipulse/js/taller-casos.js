@@ -42,7 +42,6 @@ const CASO_TIPOS = {
 };
 // El tipo de pregunta de la app para cada clase de caso que devuelve la IA.
 const CASO_TIPO_DE = Object.fromEntries(Object.values(CASO_TIPOS).flat().map(x => [x.k, x.tipo]));
-const CASO_CLASES = [...new Set(Object.values(CASO_TIPOS).flat().map(x => x.k))];
 
 // Clase del documento: guía, estudio original o revisión (lo demás se trata como revisión).
 function casosFamilia(s){

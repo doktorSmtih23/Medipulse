@@ -130,8 +130,7 @@ function elegirAlAzar(pool, n){
   return shuffle(out);
 }
 
-const pctTxt = x => Math.round(tasa(x) * 100);
-const barra = (lbl, x, color) => `<div class="bar"><span class="small">${lbl}</span><div class="track"><i style="width:${Math.round(x.ok / x.n * 100)}%;background:${color || "var(--accent)"}"></i></div><b class="small">${Math.round(x.ok / x.n * 100)} %</b></div>`;
+const barra =(lbl, x, color) => `<div class="bar"><span class="small">${lbl}</span><div class="track"><i style="width:${Math.round(x.ok / x.n * 100)}%;background:${color || "var(--accent)"}"></i></div><b class="small">${Math.round(x.ok / x.n * 100)} %</b></div>`;
 // Los casos de tus vulnerabilidades: los del tipo de pregunta y especialidad donde fallas (también los
 // que no has visto, para medir el área), los que fallaste, los que fallas una y otra vez y los errores
 // con seguridad o aciertos frágiles de tus auditorías. Nada más: «Mis vulnerabilidades» no es al azar.
