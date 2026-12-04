@@ -139,11 +139,3 @@ function pickQuestions(n, {spec=null, preferSpec=null}={}){
   const out=[]; for (const q of [...due,...unseen,...rest]) { if(!out.includes(q)) out.push(q); if(out.length>=n) break; }
   return shuffle(out).map(q=>({t:"q",id:q.id}));
 }
-function pickCards(n, spec=null){
-  let pool = FLASH.filter(c=>!spec||c.specialty===spec);
-  const due = pool.filter(c=>isDue("c"+c.id));
-  const unseen = shuffle(pool.filter(c=>!S.srs["c"+c.id]));
-  const rest = shuffle(pool.filter(c=>S.srs["c"+c.id] && !isDue("c"+c.id))).sort((a,b)=>S.srs["c"+a.id].b - S.srs["c"+b.id].b);
-  const out=[]; for (const c of [...due,...unseen,...rest]) { if(!out.includes(c)) out.push(c); if(out.length>=n) break; }
-  return out.map(c=>({t:"c",id:c.id}));
-}
