@@ -24,27 +24,37 @@ function imagenesUsadas(){
   [...(S.userH || []), ...S.userQ, ...Object.values(S.over || {})].forEach(x => { if (x && typeof x.img === "string" && x.img.startsWith("img:")) keys.add(x.img); });
   return [...keys];
 }
-async function exportBackup(){
-  S.lastBackup = Date.now(); delete S.backupSnooze; save();
+// S con las imágenes usadas incluidas (solo si hay alguna), tal como se guarda en el archivo de copia y
+// en el servidor de sincronización.
+async function datosConImagenes(){
   const imagenes = {};
   for (const k of imagenesUsadas()) { const v = typeof imgGet === "function" ? await imgGet(k) : null; if (v) imagenes[k] = v; }
-  const b = new Blob([JSON.stringify(Object.keys(imagenes).length ? Object.assign({}, S, {_imagenes: imagenes}) : S, null, 1)], {type: "application/json"});
+  return Object.keys(imagenes).length ? Object.assign({}, S, {_imagenes: imagenes}) : S;
+}
+async function exportBackup(){
+  S.lastBackup = Date.now(); delete S.backupSnooze; save();
+  const b = new Blob([JSON.stringify(await datosConImagenes(), null, 1)], {type: "application/json"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "medipulse-respaldo-" + todayKey() + ".json"; a.click();
   toast("Copia descargada ✓ Guárdala fuera del dispositivo (correo o Drive).");
   renderDataWarn(); if (currentView === "prog") renderProg();
 }
 
+// Reemplaza S por los datos de una copia (de un archivo o del servidor de sincronización) y refresca la
+// pantalla. Guarda antes lo que había, para poder volver con undoImport().
+async function aplicarRespaldo(d, {avisar = true} = {}){
+  try { localStorage.setItem(KEY_ANTES, JSON.stringify(S)); } catch(e) {}
+  const imagenes = d._imagenes && typeof d._imagenes === "object" ? d._imagenes : {}; delete d._imagenes;
+  for (const [k, v] of Object.entries(imagenes)) if (/^img:/.test(k) && /^data:image\//.test(v)) await imgSet(k, v);
+  S = Object.assign(BLANK(), d); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn(); renderProg();
+  if (avisar) toast("Copia importada ✓");
+}
 function importBackup(file){
   return file.text().then(async t => {
     let d;
     try { d = JSON.parse(t); if (!d || typeof d !== "object" || !d.srs || !d.log) throw 0; }
     catch(_) { toast("Archivo no válido: no es una copia de MediPulse."); return; }
     if (hasData() && !confirm(`Esto reemplaza tus datos actuales por los de la copia (${Object.keys(d.srs).length} ítems con repaso). Lo que tienes ahora se guarda aparte en este dispositivo por si quieres volver. ¿Continuar?`)) return;
-    try { localStorage.setItem(KEY_ANTES, JSON.stringify(S)); } catch(e) {}
-    const imagenes = d._imagenes && typeof d._imagenes === "object" ? d._imagenes : {}; delete d._imagenes;
-    for (const [k, v] of Object.entries(imagenes)) if (/^img:/.test(k) && /^data:image\//.test(v)) await imgSet(k, v);
-    S = Object.assign(BLANK(), d); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn(); renderProg();
-    toast("Copia importada ✓");
+    await aplicarRespaldo(d);
   });
 }
 
@@ -82,6 +92,10 @@ function renderDataWarn(){
 
 // Bloque «Tus datos» en Progreso: fecha de la última copia y opción de deshacer una importación.
 function renderBackupInfo(){
+  const priv = $("#datosPriv");
+  if (priv) priv.textContent = (typeof sincActiva === "function" && sincActiva()
+    ? "Con tu cuenta de la beta activa, también se guarda en el servidor, para verlo igual en tus otros dispositivos. Solo tú puedes verlo. Sin cuenta, todo se queda en este dispositivo."
+    : "Todo se guarda solo en este dispositivo.") + " La copia incluye tu progreso, tus fichas y preguntas (con sus imágenes), pero no los PDF ni tu clave de API. Guárdala fuera del dispositivo (correo o Drive).";
   const el = $("#bkInfo"); if (!el) return;
   const fecha = S.lastBackup ? new Date(S.lastBackup).toLocaleDateString("es", {day: "numeric", month: "long", year: "numeric"}) : null;
   let antes = false; try { antes = !!localStorage.getItem(KEY_ANTES); } catch(e) {}

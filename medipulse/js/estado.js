@@ -43,6 +43,7 @@ function save(){
   ESPACIO_USADO = txt.length * 2;   // localStorage guarda texto en UTF-16: 2 bytes por carácter
   try { localStorage.setItem(KEY, txt); } catch(e) { ok = !CAN_STORE; }
   if (SAVE_FAILED === ok || alto !== ESPACIO_USADO > ESPACIO_AVISO) { SAVE_FAILED = !ok; if (typeof renderDataWarn === "function") renderDataWarn(); }
+  if (typeof sincMarcar === "function") sincMarcar();
 }
 
 const todayKey = (d=new Date()) => new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);

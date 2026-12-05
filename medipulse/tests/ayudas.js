@@ -1,6 +1,36 @@
 // Utilidades compartidas por las pruebas.
-const path = require("path");
+const path = require("path"), fs = require("fs");
 const { expect } = require("@playwright/test");
+
+// ---------- Servidor de la beta (Supabase) simulado: Auth y REST (esta última, para sincronizar entre
+// dispositivos). Nunca se llega al servidor real: todo lo intercepta Playwright. ----------
+const URL_SB = fs.readFileSync(path.join(__dirname, "..", "data", "servidor.js"), "utf8").match(/url: "(https:\/\/[^"]+)"/)[1];
+const b64 = o => Buffer.from(JSON.stringify(o)).toString("base64").replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
+const token = email => `${b64({alg: "HS256"})}.${b64({email, role: "authenticated"})}.firma`;
+const SESION = email => ({access_token: token(email), refresh_token: "r-" + email, expires_in: 3600, user: {email}});
+const jsonRoute = (route, status, body) => route.fulfill({status, headers: {"content-type": "application/json", "access-control-allow-origin": "*", "access-control-allow-headers": "*"}, body: JSON.stringify(body)});
+
+// Activa el servidor en data/servidor.js y simula su API. authResponder(ruta, body) → [status, json] para
+// /auth/v1/; restResponder(metodo, ruta, body) → [status, json] para /rest/v1/ (donde vive el progreso
+// sincronizado). Sin restResponder, REST responde 204 sin datos, para que ninguna prueba sin sincronizar
+// toque la red real por accidente.
+async function conServidor(page, authResponder, {anon = "anon-publica", restResponder} = {}){
+  const llamadas = [];
+  await page.route("**/data/servidor.js", r => r.fulfill({contentType: "text/javascript", body: `const MP_SERVIDOR = {url: "${URL_SB}", anon: "${anon}"};`}));
+  await page.route(URL_SB + "/auth/v1/**", async r => {
+    if (r.request().method() === "OPTIONS") return jsonRoute(r, 200, {});
+    const ruta = r.request().url().slice((URL_SB + "/auth/v1/").length), body = r.request().postDataJSON();
+    llamadas.push({ruta, body, apikey: r.request().headers()["apikey"]});
+    const [st, d] = await authResponder(ruta, body); return jsonRoute(r, st, d);
+  });
+  await page.route(URL_SB + "/rest/v1/**", async r => {
+    if (r.request().method() === "OPTIONS") return jsonRoute(r, 200, {});
+    const ruta = r.request().url().slice((URL_SB + "/rest/v1/").length), body = r.request().postDataJSON();
+    const [st, d] = restResponder ? await restResponder(r.request().method(), ruta, body) : [204, null];
+    return jsonRoute(r, st, d);
+  });
+  return llamadas;
+}
 
 const PDF_PRUEBA = path.join(__dirname, "fixtures", "articulo-prueba.pdf");
 
@@ -89,4 +119,4 @@ async function abrirOpciones(page){
   }).toPass({timeout: 15000});
 }
 
-module.exports = { abrirOpciones, PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde };
+module.exports = { abrirOpciones, PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde, conServidor, token, SESION, b64 };
