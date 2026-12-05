@@ -330,7 +330,7 @@ function estCierre(box, a){
     ${estEnfoqueCierreHTML(a)}
     ${a.guia.length ? `<div class="guiabox stack"><b class="small">🔎 Tus preguntas de búsqueda activa</b>
       <p class="xs muted" style="margin:0">Mira la respuesta y marca si la tenías. Lo que no tenías es lo primero que debes repasar.</p>
-      ${a.guia.map((g, i) => `<div class="gcierre"><b class="small">${i + 1}. ${esc(g.p)}</b>
+      ${a.guia.map((g, i) => `<div class="gcierre"><b class="small">${i + 1}. ${g.bloqueTxt ? `${esc(g.bloqueTxt)}: ` : ""}${esc(g.p)}</b>
         <div class="xs" style="margin-top:4px"><span class="muted">Tu respuesta:</span> ${g.mia.trim() ? esc(g.mia) : "<i class=\"muted\">(no la respondiste)</i>"}</div>
         ${g.r ? plegable("gr" + i, `<span class="xs">Ver la respuesta${g.page ? ` (pág. ${g.page})` : ""}</span>`, `<div class="small" style="margin-top:4px">${esc(g.r)}</div>${g.fuente === "ia" ? `<div class="xs muted">Respuesta de la IA sin documento: verifícala en tu fuente.</div>` : ""}`) : `<div class="xs muted">Búscala en tu fuente para comprobarla.</div>`}
         <div class="chips" style="margin-top:6px">${[["si", "✓ La tenía"], ["medio", "~ A medias"], ["no", "✗ No la tenía"]].map(([k, t]) => `<button class="chip2${g.auto === k ? " on" : ""}" data-ga="${i}:${k}">${t}</button>`).join("")}</div></div>`).join("")}

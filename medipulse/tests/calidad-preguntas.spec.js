@@ -83,7 +83,7 @@ test("Estudio · pre-test: la IA también refuerza los distractores flojos, y la
   });
   await page.click("nav [data-go=estudio]");
   await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
-  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA"); await page.click('[data-estpl="yo"]');
   await page.click("#estGo");
   await expect.poll(() => pet.auditorias.length, {timeout: 20000}).toBe(1);
   await expect.poll(() => page.evaluate(() => S.estudio.actual && S.estudio.actual.paso), {timeout: 20000}).not.toBe("preparando");
