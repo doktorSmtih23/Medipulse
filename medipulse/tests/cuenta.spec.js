@@ -1,27 +1,6 @@
 // Inicio de sesión de la beta (js/cuenta.js) con un Supabase simulado: nunca se usa el servidor real.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores } = require("./ayudas");
-
-// El dominio del servidor configurado (data/servidor.js): la CSP de la app solo permite conectarse a ese.
-// La red está simulada: nunca se llega al servidor real.
-const URL_SB = require("fs").readFileSync(require("path").join(__dirname, "..", "data", "servidor.js"), "utf8").match(/url: "(https:\/\/[^"]+)"/)[1];
-const b64 = o => Buffer.from(JSON.stringify(o)).toString("base64").replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
-const token = email => `${b64({alg: "HS256"})}.${b64({email, role: "authenticated"})}.firma`;
-const SESION = email => ({access_token: token(email), refresh_token: "r-" + email, expires_in: 3600, user: {email}});
-const json = (route, status, body) => route.fulfill({status, headers: {"content-type": "application/json", "access-control-allow-origin": "*", "access-control-allow-headers": "*"}, body: JSON.stringify(body)});
-
-// Activa el servidor en data/servidor.js y simula la API de Supabase Auth. responder(ruta, body) → [status, json]
-async function conServidor(page, responder, {anon = "anon-publica"} = {}){
-  const llamadas = [];
-  await page.route("**/data/servidor.js", r => r.fulfill({contentType: "text/javascript", body: `const MP_SERVIDOR = {url: "${URL_SB}", anon: "${anon}"};`}));
-  await page.route(URL_SB + "/auth/v1/**", async r => {
-    if (r.request().method() === "OPTIONS") return json(r, 200, {});
-    const ruta = r.request().url().slice((URL_SB + "/auth/v1/").length), body = r.request().postDataJSON();
-    llamadas.push({ruta, body, apikey: r.request().headers()["apikey"]});
-    const [st, d] = await responder(ruta, body); return json(r, st, d);
-  });
-  return llamadas;
-}
+const { vigilarErrores, conServidor, token, SESION, b64 } = require("./ayudas");
 
 let errores;
 test.beforeEach(({ page }) => { errores = vigilarErrores(page, {ignorar: [/status of [45]\d\d/]}); });

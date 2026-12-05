@@ -70,6 +70,37 @@ El inicio de sesión solo se pide en la app publicada (https). En el computador 
 3. Escribe un correo no invitado: debe decir «Ese correo no está invitado a la beta».
 4. Elimina tu usuario en Supabase, abre la app con internet: debe pedir el correo de nuevo.
 
+## 9. Sincronizar el progreso entre dispositivos (opcional)
+Con esto, quien inicia sesión en la beta ve el mismo progreso (casos, fichas, apuntes) en todos sus dispositivos: se guarda también en el servidor, ligado a su cuenta (`js/sync.js`). Sin este paso, la cuenta sigue funcionando igual que antes: solo controla quién entra, y el progreso se queda en cada dispositivo.
+
+**Table Editor** (o **SQL Editor** → **New query**, pega y ejecuta esto):
+```sql
+create table public.progreso (
+  user_id uuid primary key default auth.uid() references auth.users(id) on delete cascade,
+  datos jsonb not null,
+  actualizado timestamptz not null default now()
+);
+alter table public.progreso enable row level security;
+create policy "cada persona ve y cambia solo su propio progreso"
+  on public.progreso for all
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
+create or replace function public.progreso_actualizado()
+returns trigger language plpgsql as $$
+begin
+  new.actualizado = now();
+  return new;
+end;
+$$;
+create trigger progreso_set_actualizado
+before insert or update on public.progreso
+for each row execute function public.progreso_actualizado();
+```
+Con **Row Level Security** activo y esa política, cada persona solo puede leer y escribir su propia fila; nadie (ni con la clave publishable) puede ver el progreso de otra cuenta. No hace falta nada más en el panel: la app ya sabe usar esta tabla en cuanto existe.
+
+Para quitarlo más adelante: borra la tabla (`drop table public.progreso;`). El progreso de cada persona sigue intacto en su dispositivo; solo deja de sincronizarse entre los suyos.
+
 ## Qué protege y qué no
-- **Protege:** que solo los invitados usen la app publicada y que se pueda quitar el acceso.
+- **Protege:** que solo los invitados usen la app publicada, que se pueda quitar el acceso y, con el paso 9, que cada persona solo pueda ver y cambiar su propio progreso sincronizado.
 - **No protege:** el código y el contenido incluido siguen siendo públicos en GitHub (el repositorio y GitHub Pages). Para cerrarlos haría falta un servidor que entregue la app solo a quien tiene sesión; eso se decide después de la beta, junto con el modelo de cobro.

@@ -72,7 +72,7 @@ function mostrarLogin(msg){
       <p class="xs muted" style="margin:0">¿Tienes la app instalada en el iPhone? Usa el código: el enlace se abre en Safari y no en la app.</p>
     </div>
     <div id="lgMsg" class="small" role="alert"></div>
-    <p class="xs muted" style="margin:0">Solo usamos tu correo para dejarte entrar. Tu progreso, tus fichas y tus apuntes se quedan en este dispositivo.</p>
+    <p class="xs muted" style="margin:0">Usamos tu correo para dejarte entrar. Tu progreso, tus fichas y tus apuntes también se guardan en el servidor con tu cuenta, para que se vean igual en todos tus dispositivos; solo tú puedes verlos.</p>
     <p class="xs muted legal" style="margin:0">⚕️ MediPulse es una herramienta de estudio. No sustituye el juicio clínico.</p></div>`;
   const msgEl = $("#lgMsg"), go = $("#lgGo");
   const enviar = async () => {
@@ -102,6 +102,7 @@ function mostrarLogin(msg){
 function ocultarLogin(){ document.body.classList.remove("gated"); const g = $("#loginGate"); g.hidden = true; g.innerHTML = ""; }
 function entrar(s){
   guardarSesion(s); ocultarLogin(); toast("Sesión iniciada ✓");
+  if (typeof sincronizar === "function") sincronizar();
   if (currentView === "prog") renderProg();
 }
 
@@ -140,7 +141,7 @@ async function cerrarSesion(){
 function renderCuentaInfo(){
   const el = $("#cuentaBox"); if (!el) return;
   const s = cuentaActiva() && leerSesion();
-  el.innerHTML = s ? `<div class="row" style="gap:8px"><span class="small">👤 Sesión de la beta: <b>${esc(s.email || "activa")}</b></span><div class="spacer"></div><button class="btn ghost sm" id="logoutBtn">Cerrar sesión</button></div>` : "";
+  el.innerHTML = s ? `<div class="row" style="gap:8px"><span class="small">👤 Sesión de la beta: <b>${esc(s.email || "activa")}</b></span><div class="spacer"></div><button class="btn ghost sm" id="logoutBtn">Cerrar sesión</button></div>${typeof sincEstadoHTML === "function" ? sincEstadoHTML() : ""}` : "";
   $("#logoutBtn") && ($("#logoutBtn").onclick = cerrarSesion);
 }
 iniciarCuenta();
