@@ -311,11 +311,13 @@ function endSession(showSummary){
   $("#sessBar").style.width="100%";
   $("#sessStage").textContent="Resumen"; $("#sessCount").textContent=""; $("#sessTimer").textContent=fmt((Date.now()-s.start)/1000);
   $("#sessBody").innerHTML = `<div class="card center stack">
-    <div class="big">${s.lazy?"🌱":s.tag==="fire"?"🏆":"🎯"}</div>
-    <h3>${s.lazy?"¡Listo! Hoy sí estudiaste.":"Sesión terminada"}</h3>
+    <div class="sess-head">
+      <div class="sess-badge${s.lazy?" lazy":""}"><span class="big">${s.lazy?"🌱":s.tag==="fire"?"🏆":"🎯"}</span></div>
+      <h3>${s.lazy?"¡Listo! Hoy sí estudiaste.":"Sesión terminada"}</h3>
+    </div>
     <div class="grid3">
       <div class="kpi"><b>${mins}</b><span>min</span></div>
-      <div class="kpi"><b>${q.length?qok+"/"+q.length:"—"}</b><span>casos</span></div>
+      <div class="kpi${q.length && qok===q.length?" ok":""}"><b>${q.length?qok+"/"+q.length:"—"}</b><span>casos</span></div>
       <div class="kpi"><b>${c.length}</b><span>fichas</span></div>
     </div>
     ${s.skipped ? `<p class="xs muted" style="margin:0">Pasaste ${s.skipped} pregunta${s.skipped===1?"":"s"} sin responder: siguen disponibles.</p>` : ""}
@@ -326,7 +328,7 @@ function endSession(showSummary){
     ${rec.length ? `<button class="btn block" id="recBtn">✍️ Recuerdo libre de lo que fallaste (${rec.length})</button>` : ""}
     ${fichasFallosHTML(ff)}
     ${ref ? `<div class="note trap" style="text-align:left;margin:0"><b>🧱 Bloque de refuerzo: ${esc(refuerzoTitulo(ref))}</b><div class="xs" style="margin-top:4px">${refuerzoPor(ref)}</div><button class="btn sm" id="refBtn" style="margin-top:8px">Hacer el bloque · ${ref.items.length} casos</button></div>` : ""}
-    <p class="muted small" style="margin:0">🔥 Racha: <b>${streak()}</b> día${streak()===1?"":"s"}. ${s.lazy?"Lo difícil era empezar. ¿Y si haces otros 5 minutos ahora que ya entraste en ritmo?":"Lo que fallaste vuelve en tu repaso en el momento justo."}</p>
+    <div class="note" style="text-align:left;margin:0"><b>🔥 Racha: ${streak()} día${streak()===1?"":"s"}</b><div class="xs muted" style="margin-top:4px">${s.lazy?"Lo difícil era empezar. ¿Y si haces otros 5 minutos ahora que ya entraste en ritmo?":"Lo que fallaste vuelve en tu repaso en el momento justo."}</div></div>
     ${s.lazy?'<button class="btn primary block" id="moreBtn">Otros 5 minutos 💪</button>':""}
     <button class="btn ${s.lazy?"ghost":"primary"} block" data-go="hoy">Volver a Hoy</button></div>`;
   $("#diagGo") && ($("#diagGo").onclick = ()=>{ const sp = $("#diagGo").dataset.spec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });

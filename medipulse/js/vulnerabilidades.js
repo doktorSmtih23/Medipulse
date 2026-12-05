@@ -168,7 +168,10 @@ function vulnResumen(results){
   const por = {}; qs.forEach(r => { const k = qKind(qById(r.id)), x = por[k] || (por[k] = {n: 0, ok: 0}); x.n++; if (r.ok) x.ok++; });
   const mot = {}; qs.forEach(r => { const e = r.ri != null && S.resp && S.resp[r.ri]; if (e && e.m) mot[e.m] = (mot[e.m] || 0) + 1; });
   const peor = Object.entries(por).filter(([, x]) => x.ok < x.n).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n)[0];
-  return `<div class="small" style="text-align:left"><div class="chips" style="justify-content:center">${Object.entries(por).map(([k, x]) => `<span class="chip">${esc(QMETODO[k].t)} ${x.ok}/${x.n}</span>`).join("")}</div>
+  const clase = x => x.n && x.ok === x.n ? "ok" : x.n && !x.ok ? "bad" : "";
+  return `<div class="small" style="text-align:left">
+    <p class="xs muted" style="margin:0 0 6px">Por tipo de pregunta:</p>
+    <div class="chips" style="justify-content:center">${Object.entries(por).map(([k, x]) => `<span class="chip ${clase(x)}">${esc(QMETODO[k].t)} ${x.ok}/${x.n}</span>`).join("")}</div>
     ${peor ? `<p class="xs muted" style="margin:6px 0 0;text-align:center">Lo que más te costó hoy: <b>${esc(QMETODO[peor[0]].t)}</b>.${Object.keys(mot).length ? ` Motivo más marcado: ${esc(MOTIVOS.find(m => m.k === Object.entries(mot).sort((a, b) => b[1] - a[1])[0][0]).t)}.` : ""}</p>` : ""}</div>`;
 }
 
