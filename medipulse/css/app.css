@@ -52,6 +52,8 @@ header.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
 .brand svg,.brand img{width:26px;height:26px;border-radius:6px}
 .spacer{flex:1}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--subtle);border:1px solid var(--border);font-size:13px;font-weight:600;white-space:nowrap}
+.chip.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.chip.bad{background:var(--bad-soft);color:var(--bad);border-color:transparent}
 .iconbtn{background:none;border:1px solid var(--border);border-radius:10px;width:36px;height:36px;display:grid;place-items:center}
 main{padding:20px 0 24px}
 .view{display:none}.view.on{display:block}
@@ -66,6 +68,12 @@ main{padding:20px 0 24px}
 .kpi{background:var(--subtle);border-radius:12px;padding:10px 12px}
 .kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
 .kpi span{font-size:12.5px;color:var(--muted)}
+.kpi.ok b{color:var(--ok)}
+.sess-head{display:flex;flex-direction:column;align-items:center;gap:10px}
+.sess-head h3{margin:0}
+.sess-badge{width:84px;height:84px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}
+.sess-badge.lazy{background:var(--lazy-soft)}
+.sess-badge .big{line-height:1}
 .btn{border:1px solid var(--border);background:var(--panel);border-radius:12px;padding:10px 16px;font-weight:600}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .btn.ghost{background:transparent}

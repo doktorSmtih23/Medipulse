@@ -96,8 +96,10 @@ $$;
 create trigger progreso_set_actualizado
 before insert or update on public.progreso
 for each row execute function public.progreso_actualizado();
+
+grant select, insert, update on public.progreso to authenticated;
 ```
-Con **Row Level Security** activo y esa política, cada persona solo puede leer y escribir su propia fila; nadie (ni con la clave publishable) puede ver el progreso de otra cuenta. No hace falta nada más en el panel: la app ya sabe usar esta tabla en cuanto existe.
+Con **Row Level Security** activo y esa política, cada persona solo puede leer y escribir su propia fila; nadie (ni con la clave publishable) puede ver el progreso de otra cuenta. El `grant` final es necesario aparte de la política: sin él, Postgres niega el acceso antes de llegar a evaluarla («permission denied for table progreso»). No hace falta nada más en el panel: la app ya sabe usar esta tabla en cuanto existe.
 
 Para quitarlo más adelante: borra la tabla (`drop table public.progreso;`). El progreso de cada persona sigue intacto en su dispositivo; solo deja de sincronizarse entre los suyos.
 
