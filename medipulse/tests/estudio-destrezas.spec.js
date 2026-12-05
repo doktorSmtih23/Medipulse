@@ -114,7 +114,7 @@ test("las confusiones de una sesión pasan al pre-test de la siguiente, y «Cóm
     report_enfoque: {tool: "report_enfoque", input: {antes: [], previo: []}}, report_pretest: {tool: "report_pretest", input: {preguntas: []}}, report_preguntas: {tool: "report_preguntas", input: {preguntas: []}},
     report_mapa: {tool: "report_mapa", input: {conceptos: []}}}[b.tools[0].name]));
   await abrirConClave(page); await docCorto(page, 30);
-  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA"); await page.click('[data-estpl="yo"]');
   await page.click("#estGo"); await expect.poll(() => page.evaluate(() => S.estudio.actual.paso)).not.toBe("preparando");
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await page.click("#estLeer"); await terminarBloque(page);

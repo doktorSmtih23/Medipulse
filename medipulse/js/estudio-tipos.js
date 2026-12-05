@@ -107,12 +107,13 @@ async function estGenPlantilla(a){
     const seccion = {type: "object", additionalProperties: false, required: ["texto", "page"], properties: {texto: {type: "string"}, page: {type: "integer"}}};
     const tool = {name: "report_plantilla", description: "Entrega la plantilla de lectura llena.", strict: true,
       input_schema: {type: "object", additionalProperties: false, required: T.pl.map(x => x[0]), properties: Object.fromEntries(T.pl.map(([k]) => [k, seccion]))}};
-    const r = await callForTool({system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Llenas la plantilla de lectura de una sesión de estudio: el médico la estudiará y después la escribirá de memoria.
+    const r = await callForTool({system: `Eres un profesor de medicina interna que hace el análisis profundo de un tema clínico para que un médico lo estudie bien, no de pasada. Llenas la plantilla de lectura de una sesión de estudio: el médico la estudiará bloque por bloque y después escribirá cada bloque de memoria.
 El material es ${T.n.replace(/^\S+\s/, "").toLowerCase()}. Secciones:
 ${T.pl.map(([k, t, d]) => `- "${k}" (${t.replace(/^\S+\s/, "")}): ${d}.`).join("\n")}
 Reglas:
-- Solo lo que se pregunta en el examen y cambia la conducta: criterios, cifras, umbrales, dosis y trampas. Nada de relleno.
-- Cada sección en 2 a 4 líneas cortas, una idea por línea, sin viñetas ni markdown. Si es un dato, usa «→» (p. ej. «Pleocitosis → > 5/μl»).
+- Profundidad real, no un resumen de titulares: en cada sección explica la relación (causa → mecanismo → consecuencia clínica), no solo liste nombres. Un hallazgo sin decir por qué importa o cuándo cambia la conducta no sirve.
+- Prioriza lo que se pregunta en el examen y cambia la conducta: criterios, hallazgos al examen físico, el diferencial con el dato exacto que lo distingue, cifras, umbrales, dosis y trampas típicas. Nada de relleno ni generalidades que aplican a cualquier tema.
+- Cada sección en 3 a 6 líneas cortas, una idea por línea, sin viñetas ni markdown. Si es un dato, usa «→» (p. ej. «Pleocitosis → > 5/μl»).
 - ${s ? `Tomado SOLO del documento. "page" es la página donde está lo principal de la sección, según las marcas [pág. N]. Si el documento no trae nada de una sección, deja "texto" vacío y "page" en 0.` : `Según el conocimiento médico vigente; "page" es 0.`}
 Español neutro.${focusLine()}`,
       tools: [tool], label: "Plantilla de lectura",

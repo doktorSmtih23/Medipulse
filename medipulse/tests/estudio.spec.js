@@ -201,8 +201,8 @@ test.describe("preguntas de búsqueda activa", () => {
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Cuál es la primera línea?");
     const p = peticiones.find(x => x.tools[0].name === "report_preguntas");
-    expect(p.system).toContain("NO preguntes por características basales");
-    expect(p.system).toContain("de la más fundamental a la menos");
+    expect(p.system).toContain("UN reto por cada bloque");
+    expect(p.system).toContain("exige RAZONAR");
     expect(p.system).not.toContain("como aparecen en el documento");
   });
 
@@ -216,9 +216,9 @@ test.describe("preguntas de búsqueda activa", () => {
     await page.fill("#estTema", "Síndrome de Susac");
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Cuál es la primera línea?");
-    const p = peticiones.at(-1);
-    expect(p.system).toContain("mecanismo central");
-    expect(p.system).toContain("NO preguntes por características basales");
+    const p = peticiones.find(x => x.tools[0].name === "report_preguntas");
+    expect(p.system).toContain("dividido en estos bloques");
+    expect(p.system).toContain("exige RAZONAR");
   });
 });
 
@@ -319,7 +319,7 @@ test.describe("tipo de material", () => {
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("¿Cuál es la indicación?");
     expect(peticiones.at(-1).system).toContain("El material es procedimiento");
-    expect(peticiones.at(-1).system).toContain("reparos anatómicos");
+    expect(peticiones.at(-1).system).toContain("Técnica paso a paso");
     expect(await page.evaluate(() => S.estudio.actual.tipo)).toBe("proc");
   });
 
@@ -332,8 +332,7 @@ test.describe("tipo de material", () => {
     await page.evaluate(() => { const s = S.sources.at(-1); s.design = "GPC"; s.title = "Guía de práctica clínica de la NAC"; save(); });
     await page.click("nav [data-go=estudio]");
     await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
-    await abrirOpciones(page); await expect(page.locator('[data-estpl="yo"]')).toHaveClass(/on/);       // por defecto la llena el usuario
-    await page.click('[data-estpl="ia"]');
+    await abrirOpciones(page); await expect(page.locator('[data-estpl="ia"]')).toHaveClass(/on/);       // con documento, por defecto la analiza la IA
     await expect(page.locator("#estPlNota")).toContainText("con la página de cada dato");
     await page.click("#estGo");
     // primero esperar a que la petición salga (si no, «preparando» aún no aparece y la espera pasa de largo)
@@ -361,7 +360,7 @@ test.describe("tipo de material", () => {
     await page.goto("/");
     await page.click("nav [data-go=estudio]");
     await expect(page.locator("[data-estpl]")).toHaveCount(0);
-    await expect(page.locator("#estPlBox")).toContainText("Con tu clave de API, la IA puede llenarla por ti");
+    await expect(page.locator("#estPlBox")).toContainText("Con tu clave de API, la IA puede hacer el análisis por ti");
   });
 
   test("el tema corto quita «Guía de…», «Diagnosis and management of», «Estado del arte» y el año", async ({ page }) => {

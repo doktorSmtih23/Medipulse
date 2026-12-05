@@ -113,7 +113,7 @@ function estPlanCerrarSesion(a, ses){
   if (a.previo) ses.previo = a.previo.auto || (a.previo.texto && a.previo.texto.trim() ? "sin_marcar" : "");
 }
 
-const estPasoInicial = a => a.mapaConceptos && a.mapaConceptos.length && !a.mapaVisto ? "mapa" : a.plan && a.plan.k > 0 ? "previo" : "antes";
+const estPasoInicial = a => ((a.mapaConceptos && a.mapaConceptos.length) || (a.objetivos && a.objetivos.length)) && !a.mapaVisto ? "mapa" : a.plan && a.plan.k > 0 ? "previo" : "antes";
 
 // ---------- pre-test de la IA ----------
 const T_PRETEST = {name: "report_pretest", description: "Entrega las preguntas del pre-test.", strict: true,
@@ -168,7 +168,7 @@ function estCrearSesion(o){
     s = plan.src ? S.sources.find(x => x.id === plan.src) : null; base = plan.tema; desde = plan.rangos[k].desde; hasta = plan.rangos[k].hasta;
     tema = `${base} · sesión ${k + 1} de ${plan.rangos.length}`; tipo = plan.tipo; op = plan.opts;
     if (plan.src && !s) return toast("El documento de este tema ya no está en tu biblioteca.");
-  } else { tipo = o.paper ? "enf" : estNuevo.tipo || estTipoAuto(s, base); op = {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA, preIA: estNuevo.preIA !== false}; }
+  } else { tipo = o.paper ? "enf" : estNuevo.tipo || estTipoAuto(s, base); op = {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA == null ? !!s : estNuevo.plIA, preIA: estNuevo.preIA !== false}; }
   const paper = estEsPaper(s), r = estRitmo();
   const guiaMia = !o.fromForm ? [] : estNuevo.mias.split("\n").map(x => x.replace(/^\s*(?:\d+[.)]|[-•*])\s*/, "").trim()).filter(Boolean).slice(0, 10).map(p => ({p, r: "", page: 0, propia: true, mia: "", auto: ""}));
   const a = D.actual = {id: "e" + Date.now(), ini: Date.now(), tema, src: s ? s.id : null, desde, hasta, ritmo: r.k, paso: "antes", saber: "", pre: {ids: estCasos(base, s ? s.id : ""), resp: {}}, post: {resp: {}},
@@ -178,7 +178,7 @@ function estCrearSesion(o){
   const conEnf = conPre, conMapa = clave && !paper && !!s && (!plan || k === 0);
   a.intenta = estNivel().nivel !== "alto"; a.plIA = !!conPl; a.prepGuia = !!conIA; a.preparaPre = !!conPre; a.preparaEnf = !!conEnf; a.preparaMapa = !!conMapa;
   if (control) a.control = true;
-  estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true, control: false};
+  estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: null, preIA: true, control: false};
   if (conIA || conPl || conPre || conEnf || conMapa) { a.paso = "preparando"; save(); renderEstudio(); estPreparar(a, {guia: conIA, plantilla: conPl, pretest: conPre, enfoque: conEnf, mapa: conMapa}); }
   else { a.paso = estPasoInicial(a); save(); renderEstudio(); }
 }
