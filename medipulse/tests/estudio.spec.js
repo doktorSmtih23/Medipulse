@@ -114,7 +114,7 @@ test("con un documento: al recordar se puede comparar con la revisión de tema d
   const id = await page.evaluate(() => S.sources.at(-1).id);
   await page.selectOption("#estDoc", id);
   await expect(page.locator("#estTema")).not.toHaveValue("");   // el tema se llena con el título del documento
-  await abrirOpciones(page); await page.uncheck("#estGuiaIA");
+  await abrirOpciones(page); await page.uncheck("#estGuiaIA"); await page.click('[data-estpl="yo"]');
   await page.click("#estGo");
   if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
   await page.click("#estLeer"); await terminarBloque(page);
@@ -145,14 +145,14 @@ test.describe("preguntas de búsqueda activa", () => {
   test("con IA y documento: la IA las diseña desde el documento; al cerrar se ve la respuesta con su página y se hace ficha", async ({ page }) => {
     errores = vigilarErrores(page);
     const peticiones = await simularIA(page, () => ({tool: "report_preguntas", input: {preguntas: [
-      {pregunta: "¿Qué hallazgo define el caso?", concepto: "diagnóstico", respuesta: "El hallazgo X", page: 1},
+      {bloque: "cuadro", pregunta: "¿Qué hallazgo define el caso?", concepto: "diagnóstico", respuesta: "El hallazgo X", page: 1},
       {pregunta: "¿Cuál es la primera línea?", concepto: "tratamiento", respuesta: "El fármaco Y", page: 2}]}}));
     await abrirConClave(page); await subirPdf(page);
     await page.click("nav [data-go=estudio]");
     await page.selectOption("#estDoc", await page.evaluate(() => S.sources.at(-1).id));
     await expect(page.locator("#estTema")).not.toHaveValue("");
     await page.click("#estGo");
-    await expect(page.locator("#estBox")).toContainText("¿Qué hallazgo define el caso?");
+    await expect(page.locator("#estBox")).toContainText("🩺 Cuadro típico: ¿Qué hallazgo define el caso?");
     const p = peticiones.find(x => x.tools[0].name === "report_preguntas");
     expect(p.tools.map(t => t.name)).toEqual(["report_preguntas"]);
     expect(p.messages[0].content[0].text).toContain("<documento");
@@ -160,6 +160,7 @@ test.describe("preguntas de búsqueda activa", () => {
     if (await page.locator("#estSaltar").count()) await page.click("#estSaltar");
     await page.click("#estLeer"); await terminarBloque(page);
     await llenaRec(page, "Algo"); await page.click("#estComp"); await page.click("#estCerrar");
+    await expect(page.locator(".gcierre").first()).toContainText("🩺 Cuadro típico: ¿Qué hallazgo define el caso?");
     await page.locator('[data-pleg="gr1"] summary').click();
     await expect(page.locator('[data-pleg="gr1"]')).toContainText("El fármaco Y");
     await expect(page.locator('[data-pleg="gr1"] summary')).toContainText("pág. 2");
