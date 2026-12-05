@@ -9,7 +9,7 @@
 // ===================================================================
 const EST_RITMOS = [{k: "25/5", t: 25, d: 5, l: 15, n: "Clásico"}, {k: "50/10", t: 50, d: 10, l: 20, n: "Bloques largos"}, {k: "15/3", t: 15, d: 3, l: 10, n: "Si estás cansado"}];
 const EST_AUTO = [["todo", "Casi todo"], ["mitad", "La mitad"], ["poco", "Poco"]];
-let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: false, preIA: true, control: false};   // tipo null: el que se sugiere solo
+let estNuevo = {src: "", tema: "", indice: -1, guiaIA: true, mias: "", tipo: null, plIA: null, preIA: true, control: false};   // tipo null: el que se sugiere solo; plIA null: por defecto la IA analiza si hay documento, si no la llena el usuario
 const estD = () => S.estudio || (S.estudio = {cfg: {ritmo: "25/5"}, ses: [], informes: [], actual: null});
 const estRitmo = () => EST_RITMOS.find(r => r.k === (estD().cfg.ritmo || "25/5")) || EST_RITMOS[0];
 const estAct = () => estD().actual;
@@ -89,6 +89,7 @@ async function renderEstInicio(box, turno){
   if (turno !== estTurno || estAct()) return;   // llegó tarde: ya hay otra pantalla
   const items = s && s.indice ? s.indice.items : [];
   const ses = estD().ses, paper = estEsPaper(s), tipo = estNuevo.tipo || estTipoAuto(s, estNuevo.tema), T = estTipo(tipo);
+  const plIAEfectivo = estNuevo.plIA == null ? !!s : estNuevo.plIA;   // sin elegir: la IA analiza si hay documento, si no lo llena el usuario
   const opciones = `
       <div class="xs muted">Ritmo (pomodoro)</div>
       <div class="chips">${EST_RITMOS.map(x => `<button class="chip2${x.k === r.k ? " on" : ""}" data-ritmo="${x.k}">${x.k} · ${x.n}</button>`).join("")}</div>
@@ -97,16 +98,16 @@ async function renderEstInicio(box, turno){
         <label class="row check" style="gap:8px"><input type="checkbox" id="estPreIA" ${estNuevo.preIA !== false ? "checked" : ""}><span class="small">Que la IA haga el pre-test (hasta ${EST_PRE_MAX} preguntas por sesión) y ${EST_ENF_MAX} preguntas de enfoque, con tu documento y la cita de cada una (${aiEstimateLine(30000, {outTokens: 1500})})</span></label>
         <p class="xs muted" style="margin:0">Se responde antes de leer; no cuenta en tu progreso de Casos. Sin IA se usan los casos del banco sobre el tema.</p></div>` : ""}
       <div class="guiabox stack">
-        <b class="small">🔎 Preguntas de búsqueda activa</b>
-        <p class="xs muted" style="margin:0">${estEsPaper(s) ? "Escribe 3 a 5 preguntas que quieras responder al leer (p. ej. resultado principal, NNT, seguridad). Leerás buscándolas." : "Antes de leer recibes 5 o 6 preguntas sobre lo fundamental del tema. Lees buscando esas respuestas: tu cerebro queda enganchado a encontrarlas y retiene justo lo importante."}</p>
-        ${estEsPaper(s) ? "" : getKey() ? `<label class="row check" style="gap:8px"><input type="checkbox" id="estGuiaIA" ${estNuevo.guiaIA ? "checked" : ""}><span class="small">Que la IA las diseñe${s ? " a partir de tu documento" : " sobre el tema"} (${aiEstimateLine(s ? 30000 : 500, {outTokens: 1500})})</span></label>` : `<p class="xs muted" style="margin:0">Con tu clave de API, la IA las diseña. Sin ella, escribe las tuyas:</p>`}
+        <b class="small">🎯 Objetivos y retos por bloque</b>
+        <p class="xs muted" style="margin:0">${estEsPaper(s) ? "Escribe 3 a 5 preguntas que quieras responder al leer (p. ej. resultado principal, NNT, seguridad). Leerás buscándolas." : "Antes de leer recibes los objetivos de la sesión y un reto por bloque del tema (diferenciales, hallazgos clave, tratamiento…) que exige razonar, no solo recordar un dato. Los respondes de memoria al terminar."}</p>
+        ${estEsPaper(s) ? "" : getKey() ? `<label class="row check" style="gap:8px"><input type="checkbox" id="estGuiaIA" ${estNuevo.guiaIA ? "checked" : ""}><span class="small">Que la IA los diseñe${s ? " a partir de tu documento" : " sobre el tema"} (${aiEstimateLine(s ? 30000 : 500, {outTokens: 1500})})</span></label>` : `<p class="xs muted" style="margin:0">Con tu clave de API, la IA los diseña. Sin ella, escribe tus propias preguntas:</p>`}
         ${plegable("estmias", `<span class="small">✍️ Escribir mis propias preguntas</span>`, `<textarea id="estMias" rows="4" placeholder="Una por línea. p. ej.\n${esc(T.preg)}">${esc(estNuevo.mias)}</textarea>`, !getKey() || estEsPaper(s))}
       </div>
-      ${paper ? "" : `<div class="guiabox stack" id="estPlBox"><b class="small">📝 Plantilla de lectura</b>
-        <p class="xs muted" style="margin:0">Mientras lees se llena: ${T.pl.map(x => x[1].replace(/^\S+\s/, "").toLowerCase()).join(", ")}.</p>
-        ${getKey() ? `<div class="chips"><button class="chip2${estNuevo.plIA ? "" : " on"}" data-estpl="yo">✍️ La lleno yo</button><button class="chip2${estNuevo.plIA ? " on" : ""}" data-estpl="ia">🤖 Que la IA la llene</button></div>
-        <p class="xs muted" style="margin:0" id="estPlNota">${estNuevo.plIA ? `La IA la llena ${s ? "desde tu documento, con la página de cada dato" : "con el conocimiento médico vigente"} (${aiEstimateLine(s ? 30000 : 500, {outTokens: 2000})}). Tú la estudias con el reloj y al terminar cada bloque la escribes de memoria, igual que siempre.` : "Llenarla tú fija más lo que lees. Si no tienes tiempo, la IA puede llenarla."}</p>`
-          : `<p class="xs muted" style="margin:0">Con tu clave de API, la IA puede llenarla por ti.</p>`}</div>`}`;
+      ${paper ? "" : `<div class="guiabox stack" id="estPlBox"><b class="small">📝 Análisis profundo por bloque</b>
+        <p class="xs muted" style="margin:0">Bloques de esta sesión: ${T.pl.map(x => x[1].replace(/^\S+\s/, "").toLowerCase()).join(", ")}.</p>
+        ${getKey() ? `<div class="chips"><button class="chip2${plIAEfectivo ? "" : " on"}" data-estpl="yo">✍️ La lleno yo</button><button class="chip2${plIAEfectivo ? " on" : ""}" data-estpl="ia">🤖 Que la IA la llene</button></div>
+        <p class="xs muted" style="margin:0" id="estPlNota">${plIAEfectivo ? `La IA analiza cada bloque en profundidad ${s ? "desde tu documento, con la página de cada dato" : "con el conocimiento médico vigente"} (${aiEstimateLine(s ? 30000 : 500, {outTokens: 2000})}). Tú estudias ese análisis bloque por bloque y al terminar cada uno lo escribes de memoria.` : "Llenarla tú fija más lo que lees. Si no tienes tiempo, la IA puede llenarla."}</p>`
+          : `<p class="xs muted" style="margin:0">Con tu clave de API, la IA puede hacer el análisis por ti.</p>`}</div>`}`;
   box.innerHTML = `
     <div class="card stack">
       <h3 style="font-size:16px">Nueva sesión</h3>
@@ -151,7 +152,7 @@ async function renderEstInicio(box, turno){
     // El tema es el documento (p. ej. «Enfermedad de Parkinson»); la parte del índice es el subtema.
     const it = estNuevo.indice >= 0 ? items[estNuevo.indice] : null, tema = it && norm(it.title) !== norm(base) ? `${base} · ${it.title}` : base, rangos = estPlanActual(s, items);
     if (rangos) {
-      const plan = {id: "p" + Date.now(), tema, src: s.id, tipo: estNuevo.tipo || estTipoAuto(s, base), creado: Date.now(), opts: {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA, preIA: estNuevo.preIA !== false},
+      const plan = {id: "p" + Date.now(), tema, src: s.id, tipo: estNuevo.tipo || estTipoAuto(s, base), creado: Date.now(), opts: {guiaIA: estNuevo.guiaIA, plIA: estNuevo.plIA == null ? !!s : estNuevo.plIA, preIA: estNuevo.preIA !== false},
         rangos: rangos.map(x => ({desde: x.desde, hasta: x.hasta, titulo: x.titulo || "", hecha: null, puntos: []}))};
       estPlanes().push(plan); return estCrearSesion({plan, k: 0, fromForm: true, control: estNuevo.control});
     }
@@ -320,6 +321,9 @@ function estCierre(box, a){
   box.innerHTML = `<div class="card stack">
     <div class="xs muted">Sesión de estudio · cierre</div><b style="overflow-wrap:anywhere">${esc(a.tema)}</b>
     <div class="grid3"><div class="kpi"><b>${r.min}</b><span>min de lectura</span></div><div class="kpi"><b>${r.completos}/${a.bloques.length}</b><span>bloques completos</span></div><div class="kpi"><b>${r.puntos}</b><span>puntos recordados</span></div></div>
+    ${(a.objetivos || []).length ? `<div class="guiabox stack"><b class="small">🎯 ¿Cumpliste los objetivos de esta sesión?</b>
+      ${a.objetivos.map((o, i) => `<label class="row check" style="gap:8px"><input type="checkbox" data-objok="${i}" ${a.objetivosOk && a.objetivosOk[i] ? "checked" : ""}><span class="small">${esc(o)}</span></label>`).join("")}
+      <p class="xs muted" style="margin:0">Lo que marques sin cumplir es lo primero que repasar, no algo para memorizar más rápido.</p></div>` : ""}
     ${r.pre && r.post ? `<div class="note pearl" style="margin:0"><b>Pre-test ${r.pre.ok}/${r.pre.n} → post-test ${r.post.ok}/${r.post.n}</b>${r.post.ok > r.pre.ok ? " · mejoraste en esta sesión." : r.post.ok === r.pre.ok ? " · sin cambio: repasa lo que fallaste." : ""}${tabla}<div class="xs muted" style="margin-top:4px">Lo que fallaste en el post-test vuelve en tu repaso.</div></div>`
       : a.pre.ids.length ? `<div class="note stack" style="margin:0"><b class="small">📝 Falta el post-test: ${a.pre.ids.length === 1 ? "el mismo caso" : `los mismos ${a.pre.ids.length} casos`} del inicio</b><div class="xs muted">Sin él no sabrás cuánto aprendiste en esta sesión.</div><button class="btn primary block" id="estPost">📝 Hacer el post-test</button></div>` : ""}
     ${estCalibraHTML(a)}
@@ -337,6 +341,7 @@ function estCierre(box, a){
     ${estKitHTML(a)}`;
   estBindEnfoqueCierre(box, a);
   estBindKit(a);
+  box.querySelectorAll("[data-objok]").forEach(c => c.onchange = () => { a.objetivosOk = a.objetivosOk || {}; a.objetivosOk[c.dataset.objok] = c.checked; save(); });
   $("#estPost") && ($("#estPost").onclick = () => { a.postHaciendo = true; save(); renderEstudio(); });
   box.querySelectorAll("[data-ga]").forEach(b => b.onclick = () => { const [i, k] = b.dataset.ga.split(":"); a.guia[+i].auto = k; save(); renderEstudio(); });
   $("#estFichaGuia") && ($("#estFichaGuia").onclick = () => {
@@ -513,17 +518,18 @@ Español neutro, sin markdown.${focusLine()}`,
 
 // ---------- 🔎 preguntas de búsqueda activa ----------
 // Pre-preguntas: leer buscando respuestas concretas fija mejor justo esa información (efecto de las pre-preguntas).
-function estGuiaLista(a){ return `<ol class="small guialista">${a.guia.map(g => `<li>${esc(g.p)}</li>`).join("")}</ol>`; }
+function estGuiaLista(a){ return `<ol class="small guialista">${a.guia.map(g => `<li>${g.bloqueTxt ? `<b>${esc(g.bloqueTxt)}:</b> ` : ""}${esc(g.p)}</li>`).join("")}</ol>`; }
 function estPreparando(box, a){
   box.innerHTML = `<div class="card stack">${estCabecera(a, "preparando")}
-    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.preparaMapa && "el mapa de conceptos centrales", a.plIA && "tu plantilla de lectura", a.prepGuia !== false && "tus preguntas de búsqueda activa", a.preparaPre && "el pre-test y las preguntas de enfoque de esta sesión"].filter(Boolean).join(" y ")}…</p>
+    <p class="small" style="margin:0"><span class="spin"></span> La IA está preparando ${[a.preparaMapa && "el mapa de conceptos centrales", a.plIA && "el análisis profundo del tema", a.prepGuia !== false && "tus objetivos y los retos por bloque", a.preparaPre && "el pre-test y las preguntas de enfoque de esta sesión"].filter(Boolean).join(" y ")}…</p>
     <div id="estGuiaMsg" class="small"></div></div>`;
   estBindCab(box, a);
 }
-const T_GUIA = {name: "report_preguntas", description: "Entrega las preguntas de búsqueda activa.", strict: true,
-  input_schema: {type: "object", additionalProperties: false, required: ["preguntas"], properties: {
-    preguntas: {type: "array", items: {type: "object", additionalProperties: false, required: ["pregunta", "concepto", "respuesta", "page"], properties: {
-      pregunta: {type: "string"}, concepto: {type: "string"}, respuesta: {type: "string"}, page: {type: "integer"}}}}}}};
+const T_GUIA = {name: "report_preguntas", description: "Entrega los objetivos de la sesión y un reto de razonamiento por bloque.", strict: true,
+  input_schema: {type: "object", additionalProperties: false, required: ["objetivos", "preguntas"], properties: {
+    objetivos: {type: "array", items: {type: "string"}},
+    preguntas: {type: "array", items: {type: "object", additionalProperties: false, required: ["bloque", "pregunta", "respuesta", "page"], properties: {
+      bloque: {type: "string"}, pregunta: {type: "string"}, respuesta: {type: "string"}, page: {type: "integer"}}}}}}};
 // Tipo de documento: el que confirmó la IA al analizarlo o, si no, el estimado por palabras clave (sin IA).
 const ESTUDIO_PAPERS = ["ECA", "META", "OBS"];
 function estDiseno(s){
@@ -537,7 +543,7 @@ const estEsPaper = s => !!s && ESTUDIO_PAPERS.includes(estDiseno(s));
 // Tema del índice que solo cubre los métodos de un estudio: ahí no hay nada que preguntar.
 const estSoloMetodos = t => /^\s*(?:\d+[.)]?\s*)?(?:m[eé]todos?|methods?|materials? and methods|materiales y m[eé]todos|dise[ñn]o del estudio|study design|participants?|participantes|population|poblaci[oó]n|patients?|pacientes|statistical analysis|an[aá]lisis estad[ií]stico)\b/i.test(t || "");
 async function estGenGuia(a){
-  const s = a.src && S.sources.find(x => x.id === a.src);
+  const s = a.src && S.sources.find(x => x.id === a.src), T = estTipo(a.tipo);
   if (estEsPaper(s)) return;   // nunca se gasta IA en un estudio original
   try {
     let doc = "";
@@ -546,23 +552,28 @@ async function estGenGuia(a){
       for (let p = a.desde || 1; p <= (a.hasta || s.pages); p++) if (info && info.pages[p - 1]) nums.push(p);
       doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS);
     }
-    const r = await callForTool({system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Diseñas preguntas de búsqueda activa: preguntas que el médico lee ANTES de estudiar un tema para leer buscando sus respuestas.
+    const r = await callForTool({system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Antes de que el médico lea, le planteas hacia dónde va su estudio y lo retas a razonar, no solo a recordar un dato suelto.
+El material es ${T.n.replace(/^\S+\s/, "").toLowerCase()}, dividido en estos bloques: ${T.pl.map(([k, t]) => `"${k}" (${t.replace(/^\S+\s/, "")})`).join(", ")}.
 Reglas:
-- Entre 5 y 6 preguntas, solo sobre lo fundamental del tema. El material es ${estTipo(a.tipo).n.replace(/^\S+\s/, "").toLowerCase()}: pregunta por ${estTipo(a.tipo).foco}.
-- NO preguntes por características basales, número de pacientes reclutados o aleatorizados, porcentajes descriptivos de la muestra, escalas de ingreso ni detalles de métodos que no cambian la conclusión: eso no se pregunta en el examen.
-- Preguntas abiertas, cortas y concretas («¿Cuál es…?», «¿Qué dato separa…?», «¿Cuándo está indicado…?»), que se respondan en una o dos frases. Sin opciones múltiples. No reveles la respuesta en la pregunta.
-- Ordénalas de la más fundamental a la menos.
-- "concepto": qué concepto fundamental trabaja la pregunta, en pocas palabras.
-- "respuesta": la respuesta breve y exacta${s ? `, tomada SOLO del documento; "page" es la página según las marcas [pág. N]. Si el documento no responde algo fundamental, no hagas esa pregunta` : `, según el conocimiento médico vigente; "page" es 0`}.
+- "objetivos": de 3 a 5 objetivos de aprendizaje concretos y verificables para esta sesión (qué debe poder hacer el médico al terminar: distinguir, decidir, reconocer, calcular…), no "estudiar ${a.tema}" en genérico. Cada uno apunta a uno de los bloques.
+- "preguntas": UN reto por cada bloque de la lista (ni más ni menos; si un bloque de verdad no aplica al tema, omítelo). "bloque" es la clave exacta del bloque («${T.pl[0][0]}», «${T.pl[1] ? T.pl[1][0] : T.pl[0][0]}», …).
+- Cada reto es un caso breve o una situación concreta que exige RAZONAR, no solo recordar un dato aislado: comparar con un diferencial, decidir la conducta ante un hallazgo, justificar por qué algo SÍ o NO aplica, detectar la trampa típica de examen. Nunca una pregunta de definición pura («¿Qué es…?»). Formato: 2 a 4 frases, abierta, sin opciones múltiples. No reveles la respuesta en la pregunta.
+- Entre los retos, cubre de verdad: el diferencial que más se confunde (con el dato que lo separa), un hallazgo clave al examen físico o de la presentación típica, y un umbral, dosis o decisión de tratamiento concreta — no solo el dato más obvio del tema.
+- "respuesta": la respuesta exacta y razonada (no solo el dato, sino por qué)${s ? `, tomada SOLO del documento; "page" es la página según las marcas [pág. N]. Si el documento no permite plantear el reto de un bloque, omite ese bloque` : `, según el conocimiento médico vigente; "page" es 0`}.
 Español neutro, sin markdown.${focusLine()}`,
-      tools: [T_GUIA], label: "Preguntas de búsqueda activa",
+      tools: [T_GUIA], label: "Objetivos y retos de la sesión",
       user: s ? [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${doc}\n</documento>`, cache_control: {type: "ephemeral"}}, {type: "text", text: `Tema a estudiar: ${a.tema}.`}]
              : `Tema a estudiar: ${a.tema}.`}, "report_preguntas");
-    const ps = (r.preguntas || []).filter(x => x && x.pregunta).slice(0, 6).map(x => ({p: String(x.pregunta).trim(), concepto: String(x.concepto || ""), r: String(x.respuesta || "").trim(),
-      page: s && x.page > 0 && x.page <= s.pages ? x.page : 0, fuente: s ? "doc" : "ia", mia: "", auto: ""}));
-    if (!ps.length) throw uerr("La IA no devolvió preguntas.");
+    const bloques = new Set(T.pl.map(([k]) => k));
+    const ps = (r.preguntas || []).filter(x => x && x.pregunta).slice(0, T.pl.length + 1).map(x => { const k = bloques.has(x.bloque) ? x.bloque : "";
+      const bl = T.pl.find(([bk]) => bk === k);
+      return {p: String(x.pregunta).trim(), bloque: k, bloqueTxt: bl ? bl[1] : "", r: String(x.respuesta || "").trim(),
+        page: s && x.page > 0 && x.page <= s.pages ? x.page : 0, fuente: s ? "doc" : "ia", mia: "", auto: ""}; });
+    if (!ps.length) throw uerr("La IA no devolvió retos.");
     a.guia = [...ps, ...a.guia];
-  } catch(e) { toast((e.userMsg || e.message) + " · Sigues sin preguntas de la IA."); }
+    const obj = (r.objetivos || []).map(x => String(x || "").trim()).filter(Boolean).slice(0, 5);
+    if (obj.length) a.objetivos = obj;
+  } catch(e) { toast((e.userMsg || e.message) + " · Sigues sin objetivos ni retos de la IA."); }
 }
 // Lo que la IA prepara antes de empezar: las preguntas, la plantilla o ambas.
 async function estPreparar(a, o){

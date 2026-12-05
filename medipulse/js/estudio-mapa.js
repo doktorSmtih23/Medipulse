@@ -46,17 +46,19 @@ Español neutro, sin markdown.${focusLine()}`,
 }
 
 function estMapa(box, a){
-  const src = a.src && S.sources.find(x => x.id === a.src), pdf = !!src && (src.kind === "pdf" || !src.kind);
-  box.innerHTML = `<div class="card stack">${estCabecera(a, "mapa del tema")}
-    <p class="small" style="margin:0">Antes de leer, esto es lo que sostiene el tema: ${a.mapaConceptos.length} idea${a.mapaConceptos.length === 1 ? "" : "s"} base que alguien que solo repasó por encima no sabría conectar. Léelas y ve a buscarlas en el texto.</p>
-    <div class="stack" style="gap:10px">${a.mapaConceptos.map((c, i) => `<div class="guiabox stack" style="gap:4px">
+  const src = a.src && S.sources.find(x => x.id === a.src), pdf = !!src && (src.kind === "pdf" || !src.kind), conceptos = a.mapaConceptos || [], objetivos = a.objetivos || [];
+  box.innerHTML = `<div class="card stack">${estCabecera(a, "antes de empezar")}
+    ${objetivos.length ? `<div class="guiabox stack"><b class="small">🎯 Objetivos de esta sesión</b><p class="xs muted" style="margin:0">Al terminar deberías poder:</p>
+      <ol class="small" style="margin:0;padding-left:18px">${objetivos.map(o => `<li>${esc(o)}</li>`).join("")}</ol></div>` : ""}
+    ${conceptos.length ? `<p class="small" style="margin:0">${objetivos.length ? "Esto es lo que sostiene el tema" : "Antes de leer, esto es lo que sostiene el tema"}: ${conceptos.length} idea${conceptos.length === 1 ? "" : "s"} base que alguien que solo repasó por encima no sabría conectar. Léelas y ve a buscarlas en el texto.</p>
+    <div class="stack" style="gap:10px">${conceptos.map((c, i) => `<div class="guiabox stack" style="gap:4px">
       <b class="small">${i + 1}. ${esc(c.nombre)}</b>
       <div class="small">${esc(c.explicacion)}</div>
       <div class="xs" style="margin-top:2px"><b>Por qué importa:</b> ${esc(c.importancia)}</div>
       ${c.relaciona.length ? `<div class="xs muted">Se conecta con: ${c.relaciona.map(esc).join(", ")}</div>` : ""}
       <div class="xs" style="margin-top:2px;color:var(--warn)"><b>⚠️ Error típico:</b> ${esc(c.error_tipico)}</div>
       ${c.ejemplo ? `<div class="xs muted"><b>Ejemplo:</b> ${esc(c.ejemplo)}</div>` : ""}
-      ${c.page ? `<div class="xs muted">${pdf ? `<button class="linkbtn xs" data-mapag="${c.page}">Ver en la pág. ${c.page}</button>` : `pág. ${c.page}`}</div>` : ""}</div>`).join("")}</div>
+      ${c.page ? `<div class="xs muted">${pdf ? `<button class="linkbtn xs" data-mapag="${c.page}">Ver en la pág. ${c.page}</button>` : `pág. ${c.page}`}</div>` : ""}</div>`).join("")}</div>` : ""}
     <button class="btn primary block" id="estMapaGo">▶ Seguir con la sesión</button></div>`;
   estBindCab(box, a);
   box.querySelectorAll("[data-mapag]").forEach(b => b.onclick = e => { e.preventDefault(); openPdf(a.src, +b.dataset.mapag); });
