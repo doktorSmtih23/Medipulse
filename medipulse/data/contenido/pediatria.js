@@ -3064,6 +3064,44 @@ MP_CONTENIDO.agregar({
         "No: el hallazgo sugiere maltrato y amerita estudio de imagen (serie esquelética), no solo manejo local de la piel.",
         "No: una equimosis auricular siempre es sospechosa (TEN-4), sin importar la edad o el desarrollo motor del niño."
       ]
+    },
+    {
+      "id": "ped-c90",
+      "topic": "Maltrato infantil · Mordedura humana",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niño de 3 años es traído a consulta por otro motivo y, al examen físico, se encuentra incidentalmente en el hombro una lesión ovalada en fase de resolución, compatible con mordedura humana. El padre refiere que «se la hizo jugando con su hermano de 5 años»; la madre, interrogada por separado, dice que no sabe cómo se la hizo y que la notó hace más de una semana, sin haber consultado antes.",
+      "options": [
+        "Aceptar la explicación del padre: una mordedura entre hermanos de esta edad es un hallazgo esperado del juego habitual",
+        "El retraso en la consulta no es relevante si la lesión ya está en resolución y sin signos de infección",
+        "El relato cambiante, el retraso en la consulta y la mordedura humana son indicadores de maltrato; se documenta y se activa la ruta de protección",
+        "Basta el relato de un cuidador; no es necesario contrastar la versión de los demás antes de decidir la conducta"
+      ],
+      "correct": 2,
+      "whyCorrect": "Una explicación incongruente con el tipo de lesión o que cambia entre cuidadores, y el retraso en la consulta sin motivo claro, son indicadores históricos de sospecha de maltrato. Sumados al hallazgo físico de una mordedura humana, el cuadro amerita documentar la lesión y activar la ruta de protección, independientemente de que la lesión ya esté en resolución o de que un solo cuidador ofrezca una explicación tranquilizadora.",
+      "pearl": "Relato que cambia entre cuidadores + retraso en la consulta + mordedura humana: indicadores históricos y físicos de maltrato que se suman, no se descartan entre sí.",
+      "trap": "Aceptar la explicación de un solo cuidador sin contrastarla con la del otro, restar importancia al retraso en la consulta porque la lesión ya sanó, o no reconocer el relato cambiante como señal de alarma.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Indicadores históricos",
+          "texto": "Explicación incongruente con el tipo de lesión o cambiante entre cuidadores."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Indicadores históricos",
+          "texto": "Retraso en la consulta o presencia de lesiones previas inexplicadas."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Hallazgos físicos",
+          "texto": "Lesiones con patrón reconocible, como marcas de cinturón, cordón o manos. Mordeduras humanas."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el relato de juego entre hermanos no explica por qué la madre, por separado, dice no saber cómo ocurrió la lesión.",
+        "No: el retraso en la consulta es en sí un indicador histórico de sospecha, sin importar el estado de resolución de la lesión.",
+        "Correcta: relato cambiante + retraso en la consulta + mordedura humana son indicadores de maltrato; se documenta y se activa la ruta de protección.",
+        "No: un relato cambiante o incongruente entre cuidadores es precisamente lo que debe hacer sospechar maltrato."
+      ]
     }
   ],
   "fichas": [
