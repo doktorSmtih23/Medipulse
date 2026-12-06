@@ -3144,6 +3144,52 @@ MP_CONTENIDO.agregar({
         "No: la azitromicina sola no cubre al neumococo, que sigue siendo el patógeno bacteriano más frecuente.",
         "Correcta: ampicilina parenteral en dosis alta es la primera línea en el niño hospitalizado y bien vacunado."
       ]
+    },
+    {
+      "id": "ped-c92",
+      "topic": "Neumología · Neumonía necrotizante vs. absceso",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 5 años con neumonía complicada por S. aureus, con antibiótico apropiado durante 4 días, en quien persiste la fiebre y empeora el patrón radiográfico. La TC de tórax (indicada por la sospecha de complicación) muestra múltiples cavidades de pared mal definida con pérdida de la arquitectura pulmonar normal, sin una cavidad única de pared gruesa. El cirujano de tórax pregunta si programa resección quirúrgica de entrada.",
+      "options": [
+        "Neumonía necrotizante, no absceso; se continúa el antibiótico de amplio espectro, sin cirugía de entrada",
+        "Es un absceso pulmonar típico; se programa drenaje quirúrgico inmediato, como en todo absceso pulmonar",
+        "El empeoramiento radiográfico obliga a una resección quirúrgica temprana para evitar más destrucción del pulmón",
+        "Ante cualquier complicación cavitaria del pulmón se indica toracotomía con decorticación de entrada"
+      ],
+      "correct": 0,
+      "whyCorrect": "La neumonía necrotizante es destrucción y licuefacción del parénquima pulmonar, con posible progresión a neumatoceles o fístula broncopleural, vista sobre todo con S. aureus; el absceso es, en cambio, una cavidad de pared gruesa, hallazgo raro y más típico de malformación pulmonar previa, aspiración o inmunodeficiencia. La TC diferencia ambas entidades cuando la radiografía simple no puede. No existen guías para el tratamiento de la neumonía necrotizante ni del absceso, pero la mayoría parece tratarse adecuadamente solo con al menos 2 semanas de antibiótico con actividad contra S. pneumoniae, S. pyogenes y S. aureus, sin cirugía de entrada.",
+      "pearl": "Neumonía necrotizante: destrucción/licuefacción difusa, sin cavidad única de pared gruesa (eso es absceso, raro). La TC distingue ambas cuando la radiografía no puede. Ambas se tratan casi siempre solo con antibiótico ≥2 semanas, sin cirugía de entrada.",
+      "trap": "Confundir la neumonía necrotizante con un absceso solo por ver cavidades en la imagen, o asumir que toda complicación cavitaria necesita cirugía temprana en vez de antibiótico prolongado.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 7, Complications of Pediatric CAP",
+          "texto": "Necrotizing pneumonia: Lung parenchymal destruction and liquefaction of unclear pathophysiology, possibly from ischemic events related to vascular compromise. Progression to pneumatoceles and bronchopleural fistula may occur. Mostly seen in S. aureus infection, but can occur with S. pneumoniae and Klebsiella spp and Pseudomonas spp."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 7, Complications of Pediatric CAP",
+          "texto": "Abscess: Thickly walled cavity containing purulent material secondary to suppuration and parenchymal necrosis. Rare. More common in pre-existing lung malformation, aspiration or immunodeficiency."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Imaging",
+          "texto": "Chest CT is most useful when complications are suspected based on clinical findings, yet CXR is nondiagnostic or inconclusive; for example, CT can differentiate between necrotizing pneumonia and lung abscess when CXR often cannot."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "Currently, there are no guidelines for the treatment of lung abscesses and necrotizing pneumonias, although most seem to be adequately treated with at least 2 weeks of antibiotics alone."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "Antibiotic therapy with activity against S. pneumoniae, S. pyogenes, and S. aureus is indicated in complicated CAP, based on local antibiotic resistance patterns."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: destrucción y licuefacción del parénquima sin cavidad de pared gruesa es neumonía necrotizante; se trata con antibiótico, sin cirugía de entrada.",
+        "No: el absceso es una cavidad de pared gruesa, hallazgo raro y distinto a lo descrito en la TC de este paciente.",
+        "No: la mayoría de las neumonías necrotizantes se tratan adecuadamente solo con antibiótico, sin cirugía temprana.",
+        "No: la cirugía no es la conducta inicial; la mayoría responde a al menos 2 semanas de antibiótico."
+      ]
     }
   ],
   "fichas": [
