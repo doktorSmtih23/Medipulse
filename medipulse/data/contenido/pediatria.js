@@ -2984,6 +2984,460 @@ MP_CONTENIDO.agregar({
         "No: el estudio de control recomendado es repetir la serie esquelética, no la gammagrafía de inmediato.",
         "No: el control se hace a los 10-14 días, no a los 3 meses."
       ]
+    },
+    {
+      "id": "ped-c88",
+      "topic": "Maltrato infantil · Trauma craneal abusivo",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 4 meses consulta por un episodio de hipotonía seguido de una convulsión, sin antecedente de trauma referido por los cuidadores. Al examen físico no se palpan hematomas ni lesiones en piel. La TC de cráneo simple muestra colecciones subdurales bilaterales de diferentes densidades, sin fractura craneal. El equipo discute si el examen cutáneo normal permite excluir el maltrato antes de ampliar el estudio.",
+      "options": [
+        "El examen cutáneo sin hematomas en piel descarta el trauma craneal abusivo; no se requieren más estudios",
+        "El hallazgo sugiere coagulopatía (hemofilia, púrpura trombocitopénica); se difiere la sospecha de maltrato hasta descartarla",
+        "Con hematomas subdurales ya documentados, no se requiere serie esquelética si no hay fracturas visibles al examen físico",
+        "Sugestivo de trauma craneal abusivo aun sin lesiones cutáneas, infrecuentes en este mecanismo; se amplía con fondo de ojo y RM"
+      ],
+      "correct": 3,
+      "whyCorrect": "Las colecciones subdurales de diferentes densidades son un hallazgo altamente sugestivo de trauma craneal abusivo, y la ausencia de lesiones cutáneas no lo descarta: las marcas por presión en tórax o extremidades son infrecuentes en este mecanismo. Ante sospecha de lesión del SNC en un lactante ≤24 meses, la tabla ACR 2023 indica serie esquelética completa además de la TC de cráneo, independientemente de los hallazgos del examen físico cutáneo, y puede ser apropiado ampliar con RM simple cerebral y de columna (que valora trombosis de venas puente, hematomas crónicos y lesiones ligamentarias cervicales) y fondo de ojo. Los diferenciales hematológicos se evalúan en paralelo, no en lugar de la sospecha de maltrato.",
+      "pearl": "Hematomas subdurales de distintas densidades + ausencia de lesiones cutáneas no descarta trauma craneal abusivo: las marcas por presión son infrecuentes en este mecanismo. Sospecha de lesión de SNC en ≤24 meses: serie esquelética completa + TC de cráneo, aunque el examen cutáneo sea normal.",
+      "trap": "Asumir que un examen cutáneo normal excluye el maltrato, diferir la sospecha hasta descartar coagulopatía, u omitir la serie esquelética por no haber fracturas visibles al examen físico.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Las fracturas de cráneo múltiples, bilaterales o que cruzan suturas, así como los hematomas subdurales de diferentes densidades, son hallazgos altamente sugestivos."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Ausencia o escasas lesiones cutáneas externas, dado que las marcas por presión en tórax o extremidades son infrecuentes."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 3, Recomendaciones de estudios imagenológicos según ACR 2023",
+          "texto": "Sospecha de lesión del sistema nervioso central (SNC): ≤24 meses, serie esquelética completa + TC de cráneo simple. Puede ser apropiado realizar RM simple cerebral y de columna completa."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Trastornos hematológicos: hemofilia, púrpura trombocitopénica idiopática."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: las marcas por presión en tórax o extremidades son infrecuentes en el trauma craneal abusivo; su ausencia no lo descarta.",
+        "No: los diferenciales hematológicos se evalúan en paralelo, no en lugar de la sospecha de maltrato.",
+        "No: ante sospecha de lesión de SNC en ≤24 meses, la tabla ACR indica serie esquelética aunque no haya fracturas visibles al examen físico.",
+        "Correcta: sugestivo de maltrato aun sin lesiones cutáneas; se amplía el estudio con fondo de ojo y RM."
+      ]
+    },
+    {
+      "id": "ped-c89",
+      "topic": "Maltrato infantil · Quemadura con patrón",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niña de 18 meses es traída por una quemadura en ambos pies y el tercio distal de las piernas, bilateral y simétrica, con un límite horizontal nítido que respeta la rodilla, sin salpicaduras ni quemaduras en el tronco. La madre refiere que «se metió sola a la tina mientras la bañaba, se distrajo un momento». Al examen también se palpa una equimosis aislada en el pabellón auricular izquierdo.",
+      "options": [
+        "Quemadura en calcetín con bordes netos y equimosis auricular (TEN-4+): sugestivo de inmersión forzada; se amplía con serie esquelética",
+        "Aceptar el relato: es un mecanismo esperable de exploración en una niña de esta edad al meter los pies en agua caliente",
+        "Quemadura de bajo grado que no amerita ningún estudio adicional distinto al manejo local de la piel",
+        "La equimosis auricular aislada en una niña que ya camina no amerita evaluación adicional"
+      ],
+      "correct": 0,
+      "whyCorrect": "El patrón de quemadura bilateral, simétrico, en 'calcetín' y con bordes definidos es característico de inmersión forzada. Sumado a la equimosis auricular (hallazgo siempre considerado altamente sospechoso en la escala TEN-4 FACESp, independiente de la edad o el desarrollo motor del niño), el cuadro es sugestivo de maltrato. Ante sospecha de abuso sin lesiones neurológicas, óseas o viscerales aparentes en un paciente ≤24 meses, la tabla ACR 2023 indica serie esquelética completa además de la TC de cráneo simple.",
+      "pearl": "Quemadura simétrica, bilateral, en 'calcetín' o 'guante', con bordes netos: patrón de inmersión forzada. Una sola equimosis auricular siempre es sospechosa (TEN-4). Sospecha de abuso sin hallazgos neuro/óseos/viscerales evidentes ≤24 meses: serie esquelética + TC de cráneo.",
+      "trap": "Aceptar un mecanismo exploratorio espontáneo para un patrón característico de inmersión forzada, restar importancia a una equimosis auricular aislada por la edad, o limitarse al manejo local de la quemadura sin ampliar el estudio.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Quemaduras distribuidas simétricamente, zonas perineales/nalgas, patrón de «guante» o «calcetín» (inmersión forzada), bordes definidos que reproducen objeto caliente como cigarrillo."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 2, Escala TEN-4 FACESp",
+          "texto": "Ear (oreja): Hematomas o lesiones auriculares son altamente sospechosos."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 3, Recomendaciones de estudios imagenológicos según ACR 2023",
+          "texto": "Sospecha de abuso sin lesiones neurológicas, óseas o viscerales aparentes: ≤24 meses, serie esquelética completa + TC de cráneo simple."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: patrón en calcetín + equimosis auricular (TEN-4+) sugieren inmersión forzada; se amplía con serie esquelética.",
+        "No: el patrón bilateral, simétrico y de bordes netos en calcetín es característico de inmersión forzada, no de exploración espontánea.",
+        "No: el hallazgo sugiere maltrato y amerita estudio de imagen (serie esquelética), no solo manejo local de la piel.",
+        "No: una equimosis auricular siempre es sospechosa (TEN-4), sin importar la edad o el desarrollo motor del niño."
+      ]
+    },
+    {
+      "id": "ped-c90",
+      "topic": "Maltrato infantil · Mordedura humana",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niño de 3 años es traído a consulta por otro motivo y, al examen físico, se encuentra incidentalmente en el hombro una lesión ovalada en fase de resolución, compatible con mordedura humana. El padre refiere que «se la hizo jugando con su hermano de 5 años»; la madre, interrogada por separado, dice que no sabe cómo se la hizo y que la notó hace más de una semana, sin haber consultado antes.",
+      "options": [
+        "Aceptar la explicación del padre: una mordedura entre hermanos de esta edad es un hallazgo esperado del juego habitual",
+        "El retraso en la consulta no es relevante si la lesión ya está en resolución y sin signos de infección",
+        "El relato cambiante, el retraso en la consulta y la mordedura humana son indicadores de maltrato; se documenta y se activa la ruta de protección",
+        "Basta el relato de un cuidador; no es necesario contrastar la versión de los demás antes de decidir la conducta"
+      ],
+      "correct": 2,
+      "whyCorrect": "Una explicación incongruente con el tipo de lesión o que cambia entre cuidadores, y el retraso en la consulta sin motivo claro, son indicadores históricos de sospecha de maltrato. Sumados al hallazgo físico de una mordedura humana, el cuadro amerita documentar la lesión y activar la ruta de protección, independientemente de que la lesión ya esté en resolución o de que un solo cuidador ofrezca una explicación tranquilizadora.",
+      "pearl": "Relato que cambia entre cuidadores + retraso en la consulta + mordedura humana: indicadores históricos y físicos de maltrato que se suman, no se descartan entre sí.",
+      "trap": "Aceptar la explicación de un solo cuidador sin contrastarla con la del otro, restar importancia al retraso en la consulta porque la lesión ya sanó, o no reconocer el relato cambiante como señal de alarma.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Indicadores históricos",
+          "texto": "Explicación incongruente con el tipo de lesión o cambiante entre cuidadores."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Indicadores históricos",
+          "texto": "Retraso en la consulta o presencia de lesiones previas inexplicadas."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Hallazgos físicos",
+          "texto": "Lesiones con patrón reconocible, como marcas de cinturón, cordón o manos. Mordeduras humanas."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el relato de juego entre hermanos no explica por qué la madre, por separado, dice no saber cómo ocurrió la lesión.",
+        "No: el retraso en la consulta es en sí un indicador histórico de sospecha, sin importar el estado de resolución de la lesión.",
+        "Correcta: relato cambiante + retraso en la consulta + mordedura humana son indicadores de maltrato; se documenta y se activa la ruta de protección.",
+        "No: un relato cambiante o incongruente entre cuidadores es precisamente lo que debe hacer sospechar maltrato."
+      ]
+    },
+    {
+      "id": "ped-c91",
+      "topic": "Neumología · NAC hospitalizada: antibiótico de primera línea",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 6 años, sano y con esquema de vacunación completo, es hospitalizado por neumonía adquirida en la comunidad con un derrame paraneumónico pequeño, sin signos de sepsis. El equipo discute el antibiótico parenteral de primera línea.",
+      "options": [
+        "Ceftriaxona parenteral, por su amplio espectro y mejor cobertura de S. pneumoniae resistente a penicilina",
+        "Vancomicina parenteral de entrada por el riesgo de S. aureus resistente a meticilina",
+        "Azitromicina parenteral como monoterapia, cubriendo también los atípicos desde el inicio",
+        "Ampicilina parenteral en dosis alta (300-400 mg/kg/día); la ceftriaxona se reserva para el no vacunado por completo"
+      ],
+      "correct": 3,
+      "whyCorrect": "La ampicilina parenteral en dosis alta (300-400 mg/kg/día) es el agente de elección en la mayoría de los pacientes hospitalizados, porque alcanza niveles séricos más altos y supera la resistencia neumocócica; S. pneumoniae sigue siendo el patógeno bacteriano más frecuente en este grupo. Las cefalosporinas de tercera generación se reservan para el niño con sepsis, vacunación parcial o nula, o menor de 6 meses. La vancomicina o la clindamicina se agregan solo cuando se busca cobertura de SARM, y la azitromicina sola no cubre al neumococo.",
+      "pearl": "Niño hospitalizado, bien vacunado, sin sepsis: ampicilina parenteral en dosis alta es la primera línea. Ceftriaxona: sepsis, vacunación incompleta o <6 meses. Vancomicina/clindamicina: solo si se busca SARM.",
+      "trap": "Elegir ceftriaxona por costumbre en todo niño hospitalizado, agregar vancomicina sin sospecha de SARM, o cubrir atípicos en monoterapia sin cubrir al neumococo.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Parenteral high-dose ampicillin (300-400mg/kg/d) monotherapy has been the agent of choice for most patients as ampicillin can reach higher serum levels and overcome pneumococcal resistance."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Additionally, third-generation cephalosporins should be considered empirical treatment in patients who present with sepsis, are partially immunized, unvaccinated, or children younger than 6 months of age."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Clindamycin and vancomycin are used when MRSA coverage is desired, though local resistance patterns should be considered."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "S. pneumoniae remains the leading bacterial pathogen in this population, although other pathogens such as Mycoplasma pneumoniae, Staphylococcus aureus, Streptococcus pyogenes, non-typeable H. influenzae and M. catarrhalis should be included in the differential in specific clinical settings."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la ceftriaxona se reserva para el niño con sepsis, parcialmente vacunado, no vacunado o menor de 6 meses.",
+        "No: la vancomicina se agrega solo si se busca cobertura de SARM, no de entrada en este caso.",
+        "No: la azitromicina sola no cubre al neumococo, que sigue siendo el patógeno bacteriano más frecuente.",
+        "Correcta: ampicilina parenteral en dosis alta es la primera línea en el niño hospitalizado y bien vacunado."
+      ]
+    },
+    {
+      "id": "ped-c92",
+      "topic": "Neumología · Neumonía necrotizante vs. absceso",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 5 años con neumonía complicada por S. aureus, con antibiótico apropiado durante 4 días, en quien persiste la fiebre y empeora el patrón radiográfico. La TC de tórax (indicada por la sospecha de complicación) muestra múltiples cavidades de pared mal definida con pérdida de la arquitectura pulmonar normal, sin una cavidad única de pared gruesa. El cirujano de tórax pregunta si programa resección quirúrgica de entrada.",
+      "options": [
+        "Neumonía necrotizante, no absceso; se continúa el antibiótico de amplio espectro, sin cirugía de entrada",
+        "Es un absceso pulmonar típico; se programa drenaje quirúrgico inmediato, como en todo absceso pulmonar",
+        "El empeoramiento radiográfico obliga a una resección quirúrgica temprana para evitar más destrucción del pulmón",
+        "Ante cualquier complicación cavitaria del pulmón se indica toracotomía con decorticación de entrada"
+      ],
+      "correct": 0,
+      "whyCorrect": "La neumonía necrotizante es destrucción y licuefacción del parénquima pulmonar, con posible progresión a neumatoceles o fístula broncopleural, vista sobre todo con S. aureus; el absceso es, en cambio, una cavidad de pared gruesa, hallazgo raro y más típico de malformación pulmonar previa, aspiración o inmunodeficiencia. La TC diferencia ambas entidades cuando la radiografía simple no puede. No existen guías para el tratamiento de la neumonía necrotizante ni del absceso, pero la mayoría parece tratarse adecuadamente solo con al menos 2 semanas de antibiótico con actividad contra S. pneumoniae, S. pyogenes y S. aureus, sin cirugía de entrada.",
+      "pearl": "Neumonía necrotizante: destrucción/licuefacción difusa, sin cavidad única de pared gruesa (eso es absceso, raro). La TC distingue ambas cuando la radiografía no puede. Ambas se tratan casi siempre solo con antibiótico ≥2 semanas, sin cirugía de entrada.",
+      "trap": "Confundir la neumonía necrotizante con un absceso solo por ver cavidades en la imagen, o asumir que toda complicación cavitaria necesita cirugía temprana en vez de antibiótico prolongado.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 7, Complications of Pediatric CAP",
+          "texto": "Necrotizing pneumonia: Lung parenchymal destruction and liquefaction of unclear pathophysiology, possibly from ischemic events related to vascular compromise. Progression to pneumatoceles and bronchopleural fistula may occur. Mostly seen in S. aureus infection, but can occur with S. pneumoniae and Klebsiella spp and Pseudomonas spp."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 7, Complications of Pediatric CAP",
+          "texto": "Abscess: Thickly walled cavity containing purulent material secondary to suppuration and parenchymal necrosis. Rare. More common in pre-existing lung malformation, aspiration or immunodeficiency."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Imaging",
+          "texto": "Chest CT is most useful when complications are suspected based on clinical findings, yet CXR is nondiagnostic or inconclusive; for example, CT can differentiate between necrotizing pneumonia and lung abscess when CXR often cannot."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "Currently, there are no guidelines for the treatment of lung abscesses and necrotizing pneumonias, although most seem to be adequately treated with at least 2 weeks of antibiotics alone."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "Antibiotic therapy with activity against S. pneumoniae, S. pyogenes, and S. aureus is indicated in complicated CAP, based on local antibiotic resistance patterns."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: destrucción y licuefacción del parénquima sin cavidad de pared gruesa es neumonía necrotizante; se trata con antibiótico, sin cirugía de entrada.",
+        "No: el absceso es una cavidad de pared gruesa, hallazgo raro y distinto a lo descrito en la TC de este paciente.",
+        "No: la mayoría de las neumonías necrotizantes se tratan adecuadamente solo con antibiótico, sin cirugía temprana.",
+        "No: la cirugía no es la conducta inicial; la mayoría responde a al menos 2 semanas de antibiótico."
+      ]
+    },
+    {
+      "id": "ped-c93",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: primer paso (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "En sala de partos, el equipo ya completó el asesoramiento prenatal, la reunión informativa y la comprobación del equipamiento. <span class='hy'>En el instante del nacimiento</span>, ¿cuál es el paso inmediato ANTES de evaluar si es gestación a término, si tiene buen tono y si respira o llora?",
+      "options": [
+        "Colocar el pulsioxímetro en la mano derecha para la lectura del minuto 1",
+        "Iniciar el plan de manejo del cordón umbilical",
+        "Secar, calentar y estimular táctilmente en la cuna de calor radiante",
+        "Aspirar secreciones de boca y nariz con pera de goma de forma rutinaria"
+      ],
+      "correct": 1,
+      "whyCorrect": "El Algoritmo de Reanimación Neonatal AHA 2025 sitúa iniciar el plan de manejo del cordón umbilical como el primer paso inmediato tras el nacimiento, justo antes de evaluar las 3 preguntas (¿gestación a término? ¿buen tono? ¿respira o llora?).",
+      "pearl": "AHA 2025 actualizó el algoritmo para dar protagonismo al manejo del cordón en el momento mismo del nacimiento.",
+      "trap": "Saltar directo a secar/calentar/estimular o a la pulsioximetría, que son pasos posteriores.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Nacimiento Iniciar el plan de manejo del cordón umbilical ¿Gestación a término? ¿Buen tono? ¿Respira o llora?"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el pulsioxímetro se coloca después, si hay dificultad respiratoria/cianosis persistente o requiere ventilaciones.",
+        "Correcta: el algoritmo coloca el manejo del cordón justo tras el nacimiento, antes de las 3 preguntas de evaluación.",
+        "No: calentar, secar, posicionar y estimular corresponden a la rama 'No' tras evaluar término, tono y respiración.",
+        "No: la aspiración rutinaria no precede al manejo del cordón y solo se hace si es necesario despejar la vía aérea."
+      ]
+    },
+    {
+      "id": "ped-c94",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: dificultad respiratoria persistente (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido a término que recibió pasos iniciales (calentar, secar, posicionar, estimular). Al reevaluar dentro del primer minuto, <span class='hy'>no presenta jadeos, boqueos ni apnea</span> y su FC es de 128/min, pero persiste con <span class='hy'>dificultad respiratoria marcada y cianosis central</span>. ¿Cuál es la secuencia indicada?",
+      "options": [
+        "Administrar ventilación con presión positiva, pulsioxímetro y evaluar monitor cardíaco",
+        "Colocar pulsioxímetro, administrar oxígeno si es necesario y considerar CPAP",
+        "Pasar a contacto piel con piel con los padres y continuar observación de rutina",
+        "Realizar acciones correctivas de ventilación e intubar de inmediato"
+      ],
+      "correct": 1,
+      "whyCorrect": "Si no hay jadeos/boqueos/apnea ni FC <100/min pero sí dificultad respiratoria o cianosis persistente, el algoritmo indica exactamente: pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+      "pearl": "Dificultad respiratoria/cianosis con buena FC = pulsioxímetro + O2 si hace falta + considerar CPAP, no VPP.",
+      "trap": "Tratarlo como si tuviera apnea o FC <100/min e iniciar VPP, que corresponde a la otra rama del algoritmo.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿Presenta dificultad respiratoria o cianosis persistente? Pulsioxímetro Oxígeno si es necesario Considerar CPAP"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la ventilación con presión positiva corresponde a la rama de apnea/jadeos o FC <100/min, que este recién nacido no tiene.",
+        "Correcta: con dificultad respiratoria o cianosis persistente, el algoritmo indica pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+        "No: el contacto piel con piel con atención de rutina es solo si el recién nacido no tiene dificultad respiratoria ni cianosis.",
+        "No: la intubación inmediata no aplica aquí; con FC 128/min no hay bradicardia que la justifique."
+      ]
+    },
+    {
+      "id": "ped-c95",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <100/min tras ventilación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con apnea al nacer. Se completaron pasos iniciales y se iniciaron ventilaciones con presión positiva con mascarilla facial y pulsioxímetro. Al reevaluar, la <span class='hy'>FC persiste en 82/min</span>. ¿Cuál es el paso siguiente?",
+      "options": [
+        "Iniciar compresiones torácicas coordinadas 3:1 con oxígeno al 100%",
+        "Acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y monitor cardíaco",
+        "Administrar la primera dosis de adrenalina por catéter venoso umbilical",
+        "Aumentar la FiO2 al 100% y observar 2 minutos sin modificar la mascarilla facial"
+      ],
+      "correct": 1,
+      "whyCorrect": "Si tras ventilar la FC sigue <100/min, el paso obligatorio antes de pasar a compresiones es: acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y colocar monitor cardíaco.",
+      "pearl": "FC <100/min tras VPP → corregir la ventilación y monitorizar con ECG, no saltar directo a compresiones.",
+      "trap": "Pasar directamente a compresiones torácicas o a adrenalina sin antes optimizar la ventilación y monitorizar.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <100/min? Sí Acciones correctivas de ventilación Considerar intubación o mascarilla laríngea Monitor cardíaco"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: las compresiones 3:1 solo se inician si la FC es <60/min tras asegurar una ventilación efectiva.",
+        "Correcta: el algoritmo exige corregir la ventilación, considerar vía aérea avanzada y colocar monitor cardíaco antes de compresiones.",
+        "No: la adrenalina se reserva para FC <60/min persistente pese a vía aérea avanzada y compresiones.",
+        "No: subir FiO2 sin corregir la eficacia de la ventilación ni monitorizar con ECG no resuelve la bradicardia."
+      ]
+    },
+    {
+      "id": "ped-c96",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <60/min (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido en reanimación: ya se hicieron acciones correctivas de ventilación con mascarilla facial y se colocó monitor cardíaco, pero la <span class='hy'>FC desciende a 50/min</span>. ¿Cuál es el bloque completo de acciones indicado?",
+      "options": [
+        "Continuar ventilación con mascarilla facial, compresiones 15:2 y mantener FiO2 al 21%",
+        "Intubar o mascarilla laríngea, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO",
+        "Administrar adrenalina endotraqueal inmediata y diferir las compresiones torácicas 60 segundos",
+        "Iniciar compresiones torácicas continuas sin pausas con mascarilla facial y colocar CPAP"
+      ],
+      "correct": 1,
+      "whyCorrect": "Con FC <60/min pese a las acciones correctivas, el algoritmo exige simultáneamente: intubar o mascarilla laríngea, compresiones coordinadas 3:1 con ventilaciones, oxígeno al 100% y acceso venoso umbilical o intraóseo.",
+      "pearl": "FC <60/min en el neonato: vía aérea avanzada + compresiones 3:1 + O2 100% + CVU/IO, todo junto, no por partes.",
+      "trap": "Usar relación 15:2 (la de adultos) o mascarilla facial sola en lugar de vía aérea avanzada.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <60/min? Sí Intubar o colocar mascarilla laríngea Compresiones torácicas Coordinar 3:1 con ventilaciones Oxígeno al 100% CVU o IO"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: en el neonato la relación es 3:1 (no 15:2), requiere vía aérea avanzada y FiO2 al 100%.",
+        "Correcta: vía aérea avanzada, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO, todo simultáneo.",
+        "No: las compresiones y la vía aérea avanzada preceden a la adrenalina, que se da por CVU o IO.",
+        "No: las compresiones se coordinan 3:1 con ventilaciones; el CPAP no aplica en bradicardia <60/min."
+      ]
+    },
+    {
+      "id": "ped-c97",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: adrenalina y causas reversibles (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido ya intubado, recibiendo compresiones torácicas coordinadas 3:1 con oxígeno al 100% y con catéter venoso umbilical instalado. Al reevaluar, la <span class='hy'>FC persiste en 45/min</span>. ¿Cuál es el paso siguiente exacto?",
+      "options": [
+        "Administrar adrenalina por vía CVU o IO cada 3-5 minutos; si la FC sigue <60/min, considerar hipovolemia y neumotórax",
+        "Administrar bicarbonato de sodio IV y repetir adrenalina cada 1-2 minutos",
+        "Suspender las compresiones 30 segundos para hacer radiografía de tórax antes de la adrenalina",
+        "Administrar atropina IV por CVU y cambiar la relación compresión-ventilación a 5:1"
+      ],
+      "correct": 0,
+      "whyCorrect": "El paso final del algoritmo ante FC persistente <60/min es adrenalina por CVU o IO cada 3-5 minutos y, si continúa <60/min, considerar dos causas reversibles: hipovolemia y neumotórax.",
+      "pearl": "Adrenalina neonatal: cada 3-5 min por CVU/IO; si no responde, pensar en hipovolemia o neumotórax.",
+      "trap": "Usar bicarbonato, atropina, o suspender compresiones para estudios de imagen antes de dar adrenalina.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Adrenalina por vía CVU o IO cada 3-5 minutos Si la FC sigue siendo <60/min: Considerar hipovolemia Considerar neumotórax"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: adrenalina cada 3-5 minutos por CVU o IO; si persiste <60/min, descartar hipovolemia y neumotórax.",
+        "No: la adrenalina se repite cada 3-5 minutos, no 1-2, y el bicarbonato no forma parte de este paso.",
+        "No: nunca se suspenden las compresiones ni se retrasa la adrenalina para esperar imágenes.",
+        "No: la atropina no está indicada en la bradicardia neonatal hipóxico-isquémica y la relación sigue siendo 3:1."
+      ]
+    },
+    {
+      "id": "ped-c98",
+      "topic": "Neonatología · Tabla de objetivo de SpO2 en la reanimación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con pulsioxímetro colocado tras pinzamiento diferido del cordón de 60 segundos. El interno pregunta cuál es la <span class='hy'>meta de saturación al minuto 1</span> y cómo progresa la tabla AHA 2025. ¿Qué responde?",
+      "options": [
+        "La tabla inicia al minuto 1 con una meta de 60%-65% y sube 5 puntos porcentuales cada minuto hasta llegar a 95% en el minuto 10",
+        "En 2025 la tabla comienza a los 2 minutos (65%-70%) por el pinzamiento ≥60 s, sigue 3 min 70-75%, 4 min 75-80%, 5 min 80-85% y 10 min 85-95%",
+        "En 2025 la tabla comienza a los 2 minutos con una meta de 75%-80% y exige alcanzar al menos 95% antes de cumplirse el minuto 5",
+        "La tabla inicia a los 3 minutos con 70%-75% porque el pulsioxímetro no logra una lectura fiable antes de ese momento"
+      ],
+      "correct": 1,
+      "whyCorrect": "AHA 2025 modificó la tabla para que inicie a los 2 minutos (65%-70%), porque el pinzamiento diferido ≥60 s hace que no se obtenga lectura rutinaria al minuto 1.",
+      "pearl": "La tabla neonatal ya no empieza al minuto 1; ahora arranca a los 2 minutos por el pinzamiento diferido del cordón.",
+      "trap": "Usar la tabla antigua (minuto 1: 60-65%) o inventar metas de saturación más altas y más tempranas.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Tabla de objetivo de saturación de oxígeno",
+          "texto": "Tabla de objetivo de saturación de oxígeno 2 min 65%-70% 3 min 70%-75% 4 min 75%-80% 5 min 80%-85% 10 min 85%-95%"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: esa era la tabla previa, que incluía el minuto 1 (60%-65%); ya no se usa.",
+        "Correcta: la tabla 2025 inicia a los 2 minutos (65%-70%) y sigue la progresión 3-4-5-10 min descrita.",
+        "No: esos umbrales son erróneos y provocarían hiperoxia innecesaria en los primeros minutos.",
+        "No: el pulsioxímetro sí puede leer antes, pero la tabla oficial 2025 inicia exactamente a los 2 minutos (65%-70%)."
+      ]
+    },
+    {
+      "id": "ped-c99",
+      "topic": "Maltrato infantil · Fracturas de clavícula, manos y pies",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 3 meses, no deambulador, es traído a control de rutina. Al examen se palpa crepitación en el tercio medio de la clavícula derecha. El parto fue vaginal, sin distocia de hombros ni otra complicación registrada, y los cuidadores no refieren ningún evento traumático. La radiografía confirma una fractura de clavícula. ¿Cómo se interpreta este hallazgo según su grado de especificidad para maltrato?",
+      "options": [
+        "Es un hallazgo de alta especificidad, porque ocurre en un lactante no deambulador sin antecedente de parto traumático",
+        "Es de baja especificidad porque toda fractura de clavícula ocurre durante el parto, sea o no traumático",
+        "Solo las fracturas de falanges o metatarsos tienen valor diagnóstico; la clavícula debe excluirse del análisis",
+        "Es indistinguible de una fractura de parto y no amerita estudio adicional, sin importar la edad ni la movilidad"
+      ],
+      "correct": 0,
+      "whyCorrect": "Las fracturas de clavícula en lactantes no deambuladores son de alta especificidad para maltrato. La ausencia de parto traumático, sumada a la falta de mecanismo accidental plausible en quien aún no camina, eleva la sospecha en lugar de descartarla.",
+      "pearl": "Fractura de clavícula en lactante no deambulador sin parto traumático: alta especificidad para maltrato.",
+      "trap": "Asumir que toda fractura de clavícula en un lactante es secuela de parto, o descartar las fracturas de manos/pies/clavícula como poco informativas.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Patrones de fractura en trauma no accidental",
+          "texto": "Fracturas de clavícula (en lactantes no deambuladores)."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Fracturas de manos, pies y clavícula",
+          "texto": "Las fracturas de metacarpos, falanges, metatarsos o clavícula pueden observarse en casos de abuso, especialmente en niños no ambulantes, donde estos mecanismos accidentales son poco probables."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: en un lactante no deambulador sin antecedente de parto traumático, la fractura de clavícula es de alta especificidad para maltrato.",
+        "No: la ausencia de distocia de hombros o de otro antecedente de parto traumático es justo lo que eleva la sospecha, no la descarta.",
+        "No: las fracturas de falanges, metatarsos y clavícula sí aportan valor diagnóstico cuando ocurren en niños no ambulantes.",
+        "No: la especificidad depende de la edad, la movilidad y el antecedente de parto; no es indistinguible en todos los casos."
+      ]
+    },
+    {
+      "id": "ped-c100",
+      "topic": "Maltrato infantil · Diagnósticos diferenciales",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niño de 2 años es remitido por sospecha de maltrato tras presentar su segunda fractura de fémur en 8 meses, ambas tras caídas desde su propia altura. Al examen tiene escleras azuladas, y los padres refieren que dos tíos paternos tuvieron «fracturas frecuentes» en la infancia. No hay equimosis en zonas de alto riesgo ni lesiones en distintos estadios de curación. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Activar de inmediato la ruta de protección por maltrato, dado que ya son dos fracturas en el mismo niño",
+        "Considerar osteogénesis imperfecta como diferencial, por las escleras azuladas, el mecanismo de baja energía y el antecedente familiar",
+        "Descartar cualquier causa médica no traumática, porque esos diagnósticos diferenciales solo aplican en adultos",
+        "Solicitar únicamente la serie esquelética, sin valorar antecedentes familiares ni hallazgos cutáneos asociados"
+      ],
+      "correct": 1,
+      "whyCorrect": "Hay que descartar condiciones médicas que simulan maltrato antes de concluirlo. La osteogénesis imperfecta (fragilidad ósea con fracturas múltiples) es clave ante escleras azuladas, baja energía y antecedente familiar de fracturas.",
+      "pearl": "Dos fracturas de baja energía no bastan para concluir maltrato: escleras azuladas y antecedente familiar obligan a descartar primero la osteogénesis imperfecta.",
+      "trap": "Concluir maltrato solo por el número de fracturas, sin descartar condiciones médicas que lo simulan (osteogénesis imperfecta, trastornos hematológicos, deficiencias nutricionales).",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Diagnósticos diferenciales",
+          "texto": "La distinción entre lesiones accidentales y abusivas requiere descartar condiciones médicas o traumáticas que puedan simular maltrato"
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Diagnósticos diferenciales",
+          "texto": "Osteogénesis imperfecta: fragilidad ósea con fracturas múltiples."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: dos fracturas de baja energía con escleras azuladas y antecedente familiar exigen descartar primero una causa médica, no activar la ruta de inmediato.",
+        "Correcta: las escleras azuladas, el mecanismo de baja energía y el antecedente familiar de fracturas orientan a osteogénesis imperfecta como diferencial.",
+        "No: los diagnósticos diferenciales del maltrato (hematológicos, osteogénesis imperfecta, deficiencias nutricionales) aplican igual en la infancia.",
+        "No: los antecedentes familiares y los hallazgos cutáneos son parte esencial de la evaluación, no un dato prescindible."
+      ]
     }
   ],
   "fichas": [

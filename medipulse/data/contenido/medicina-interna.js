@@ -4987,6 +4987,386 @@ MP_CONTENIDO.agregar({
         "No: los ergotamínicos solo se consideran tras fallar las otras opciones, y antes se prueban otros dos triptanes.",
         "No: antes de cambiar de clase se prueban otros dos triptanes."
       ]
+    },
+    {
+      "id": "mi-c131",
+      "topic": "Urgencias · Atragantamiento en el embarazo avanzado (AHA 2025)",
+      "difficulty": "basica",
+      "src": "aha_rcp",
+      "vignette": "Gestante de 35 semanas se atraganta con una pastilla: <span class='hy'>no puede hablar, cianosis facial</span>, aún responde. Ya se confirmó seguridad y se activó el sistema de emergencias. ¿Qué secuencia de maniobras aplicas?",
+      "options": [
+        "Ciclos de 5 compresiones abdominales altas seguidas de 5 golpes en la espalda",
+        "Ciclos de 5 golpes en la espalda (palmadas) seguidos de 5 presiones en el pecho",
+        "Únicamente presiones en el pecho continuas, sin golpes en la espalda, por el embarazo",
+        "Recostarla en decúbito lateral izquierdo y esperar a que pierda la conciencia para iniciar RCP"
+      ],
+      "correct": 1,
+      "whyCorrect": "Para pacientes en las últimas fases del embarazo (o cuando el reanimador no puede rodear el abdomen), el algoritmo de OVACE en adultos reemplaza las 5 compresiones abdominales por 5 presiones en el pecho, manteniendo el ciclo inicial de 5 golpes en la espalda.",
+      "pearl": "Embarazo avanzado con OVACE grave: golpes en la espalda + presiones en el pecho, no compresiones abdominales.",
+      "trap": "Dar compresiones abdominales como en cualquier adulto, o retrasar la maniobra esperando a que pierda la conciencia.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 6: Algoritmo de obstrucción de la vía aérea por cuerpo extraño en adultos",
+          "texto": "Para las pacientes en las últimas fases del embarazo, o cuando el reanimador no pueda rodear el abdomen de la paciente, se deben realizar 5 presiones en el pecho en su lugar."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: las compresiones abdominales están contraindicadas en el embarazo avanzado y el orden está invertido.",
+        "Correcta: en embarazo avanzado se cambian las compresiones abdominales por presiones en el pecho, manteniendo los golpes en la espalda.",
+        "No: los golpes en la espalda no están contraindicados y siguen siendo la primera maniobra del ciclo.",
+        "No: retrasar la desobstrucción hasta el paro cardíaco compromete gravemente a la madre y al feto."
+      ]
+    },
+    {
+      "id": "mi-c132",
+      "topic": "Reanimación · Estabilización inicial tras el RCE (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Hombre de 59 años en urgencias logra <span class='hy'>retorno de la circulación espontánea (RCE)</span> tras 8 minutos de RCP. ¿Cuál es la secuencia ordenada de la estabilización inicial según el Algoritmo de Atención Posparo Cardíaco en Adultos?",
+      "options": [
+        "ECG de 12 derivaciones, control de temperatura a 33°C, vía aérea avanzada, control hemodinámico",
+        "Manejar vía aérea, oxigenación/ventilación, control hemodinámico (PAM ≥65 mmHg) y pruebas diagnósticas tempranas",
+        "Control hemodinámico (PAM ≥80 mmHg), FiO2 21% inmediata, ECG de 12 derivaciones, evaluación neurológica",
+        "Pruebas diagnósticas tempranas (TAC cráneo-pelvis), angiografía coronaria, ajuste de PCO2 a 25-30 mmHg"
+      ],
+      "correct": 1,
+      "whyCorrect": "La estabilización inicial tras el RCE sigue 4 bloques en orden: manejar la vía aérea, oxigenación/ventilación (SpO2 90-98% / PaO2 60-105 mmHg y PCO2 35-45 mmHg), control hemodinámico (PAM ≥65 mmHg) y pruebas diagnósticas tempranas (ECG de 12 derivaciones, evaluar TAC o ecografía).",
+      "pearl": "Tras el RCE: vía aérea → oxigenación/ventilación → PAM ≥65 → pruebas diagnósticas. El pronóstico neurológico viene después.",
+      "trap": "Adelantar el control de temperatura o el pronóstico neurológico antes de asegurar vía aérea y hemodinamia.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 7: Algoritmo de atención posparo cardíaco en adultos",
+          "texto": "Proporcione oxigenación y ventilación Objetivo de SpO2 de 90%-98% (Pao2 de 60-105 mmHg) Objetivo de PCO2 de 35-45 mmHg Controle la hemodinamia PAM objetivo de ≥65 mmHg"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el control deliberado de temperatura pertenece al manejo continuado, no a la estabilización inicial.",
+        "Correcta: vía aérea, oxigenación/ventilación con esas metas, PAM ≥65 mmHg y luego pruebas diagnósticas tempranas.",
+        "No: la PAM objetivo es ≥65 mmHg (no ≥80) y no se baja la FiO2 a ciegas antes de confirmar SpO2 fiable.",
+        "No: no se traslada a TAC antes de estabilizar vía aérea/hemodinamia, y la hipocapnia (25-30 mmHg) es perjudicial."
+      ]
+    },
+    {
+      "id": "mi-c133",
+      "topic": "Reanimación · Posparo: coma persistente pese a suspender sedación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Mujer de 68 años en UCI, recuperó circulación propia tras un paro fuera del hospital. Le retiran los sedantes y el bloqueante neuromuscular para valorarla, pero <span class='hy'>no abre los ojos ni obedece órdenes</span>. ¿Qué conjunto de medidas le corresponde?",
+      "options": [
+        "Cuidados críticos continuos + temperatura 32-37,5°C ≥36 h + EEG + angiografía si procede + pronóstico diferido ≥72 h",
+        "Cuidados críticos continuos + angiografía coronaria únicamente, difiriendo el EEG salvo que aparezcan convulsiones",
+        "Control de temperatura por 24 horas + pronóstico neurológico definitivo a las 24 horas con reflejo pupilar aislado",
+        "Extubación precoz + TAC cerebral a las 6 horas para definir retiro de soporte vital"
+      ],
+      "correct": 0,
+      "whyCorrect": "Ante 'no sigue instrucciones', se activan 5 pilares: cuidados críticos continuos, temperatura (32-37,5°C ≥36 h), EEG, angiografía si procede y pronóstico multimodal diferido (≥72 h desde el RCE o la normotermia).",
+      "pearl": "Paciente posparo que no obedece órdenes: temperatura ≥36 h + EEG + pronóstico diferido ≥72 h, nunca antes.",
+      "trap": "Omitir el control deliberado de temperatura o el EEG, o pronosticar con un solo hallazgo (reflejo pupilar) a las 24 h.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 7: Algoritmo de atención posparo cardíaco en adultos",
+          "texto": "No o no está seguro Cuidados críticos continuos Estrategia deliberada para controlar la temperatura EEG Angiografía coronaria cuando sea apropiado Pronóstico multimodal en el momento adecuado"
+        },
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Control de la temperatura en adultos tras un paro cardíaco",
+          "texto": "2025 (actualización): Es razonable que el control de la temperatura se mantenga durante al menos 36 horas en pacientes adultos que siguen sin responder a instrucciones verbales tras el RCE."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: los 5 pilares (críticos continuos, temperatura ≥36 h, EEG, angiografía si procede, pronóstico diferido ≥72 h) aplican aquí.",
+        "No: omite el control deliberado de temperatura y el EEG, obligatorios en quien no sigue instrucciones.",
+        "No: el control de temperatura es ≥36 horas (no 24) y el pronóstico es multimodal y diferido ≥72 horas, no un solo reflejo a las 24 h.",
+        "No: un paciente que no sigue instrucciones no se extuba ni se pronostica a las 6 horas."
+      ]
+    },
+    {
+      "id": "mi-c134",
+      "topic": "Reanimación · Posparo: buen despertar neurológico temprano (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Hombre de 52 años, FV presenciada dentro del hospital, con restablecimiento del ritmo en 3 minutos. Ya sin sedantes, <span class='hy'>abre los ojos espontáneamente y hace lo que se le pide</span>. ¿Qué le corresponde a partir de aquí?",
+      "options": [
+        "Solo cuidados críticos continuos y angiografía coronaria si procede, sin temperatura dirigida ni electroencefalograma",
+        "Hipotermia a 33°C por 36 horas, EEG continuo y pronóstico multimodal a las 72 horas",
+        "Alta hospitalaria directa tras 6 horas de observación si el ECG inicial no tiene elevación del ST",
+        "EEG continuo obligatorio por 48 horas y profilaxis anticonvulsiva con levetiracetam"
+      ],
+      "correct": 0,
+      "whyCorrect": "La rama 'Sí' a '¿Sigue instrucciones?' contempla solo dos bloques: cuidados críticos continuos y angiografía coronaria cuando sea apropiado. El control deliberado de temperatura, el EEG de coma y el pronóstico multimodal se reservan para quienes no siguen instrucciones.",
+      "pearl": "Si el paciente posparo obedece órdenes con claridad, no se le aplica el protocolo de temperatura/EEG/pronóstico del paciente comatoso.",
+      "trap": "Aplicar el protocolo de hipotermia/EEG/pronóstico diferido a un paciente que ya está despierto y obedece órdenes.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 7: Algoritmo de atención posparo cardíaco en adultos",
+          "texto": "Sí Cuidados críticos continuos Angiografía coronaria cuando sea apropiado"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: en la rama 'Sí' solo corresponden cuidados críticos continuos y angiografía coronaria cuando sea apropiado.",
+        "No: aplica erróneamente la rama de paciente comatoso (temperatura, EEG, pronóstico diferido) a quien obedece órdenes.",
+        "No: todo superviviente de paro requiere cuidados críticos continuos y estudio de la etiología antes de pensar en el alta.",
+        "No: no se indica EEG de rutina ni anticonvulsivos profilácticos en pacientes despiertos que siguen instrucciones."
+      ]
+    },
+    {
+      "id": "mi-c135",
+      "topic": "Reanimación · Posparo: criterios para intervención cardíaca de emergencia (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Paciente adulto logra RCE tras paro extrahospitalario. Al revisar 'Trate las etiologías y complicaciones del paro', ¿cuál conjunto reúne exactamente los criterios para evaluar una intervención cardíaca de emergencia?",
+      "options": [
+        "Elevación persistente del segmento ST, shock cardiogénico, arritmias ventriculares recurrentes o refractarias, o isquemia miocárdica grave",
+        "Cualquier troponina positiva aislada, bradicardia sinusal leve, edad >65 años o antecedente de hipertensión",
+        "Bloqueo de rama derecha crónico, ritmo inicial en asistolia, acidosis láctica leve o fiebre posparo",
+        "Únicamente elevación del segmento ST en derivaciones anteriores, excluyendo el shock cardiogénico"
+      ],
+      "correct": 0,
+      "whyCorrect": "El recuadro de manejo continuado enumera exactamente cuatro escenarios para evaluar intervención cardíaca de emergencia: elevación persistente del ST, shock cardiogénico, arritmias ventriculares recurrentes o refractarias, e isquemia miocárdica grave.",
+      "pearl": "Posparo: intervención urgente solo con ST persistente, shock, arritmias ventriculares recurrentes/refractarias o isquemia grave; no por troponina aislada.",
+      "trap": "Indicar angiografía de urgencia solo por una troponina elevada o por hallazgos inespecíficos (asistolia inicial, acidosis leve).",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 7: Algoritmo de atención posparo cardíaco en adultos",
+          "texto": "Evalúe realizar una intervención cardíaca de emergencia: Presencia de elevación persistente del segmento ST Shock cardiogénico Arritmias ventriculares recurrentes o refractarias Isquemia miocárdica grave"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: son exactamente los cuatro criterios del algoritmo para evaluar intervención cardíaca de emergencia.",
+        "No: una troponina positiva aislada tras RCP es muy frecuente y por sí sola no indica angiografía de emergencia.",
+        "No: la asistolia inicial y el bloqueo de rama crónico no son criterios de intervención cardíaca emergente.",
+        "No: es incompleta, excluye el shock cardiogénico, las arritmias ventriculares refractarias y la isquemia miocárdica grave."
+      ]
+    },
+    {
+      "id": "mi-c136",
+      "topic": "Reanimación · Paro en el paciente con DAVI: primer paso (AHA 2025)",
+      "difficulty": "dificil",
+      "src": "aha_rcp",
+      "vignette": "Ingresa un hombre de 62 años portador de un <span class='hy'>dispositivo de asistencia ventricular izquierda (DAVI) permanente</span>, hallado inconsciente en su domicilio. ¿Cuál es el primer paso exacto al abordarlo?",
+      "options": [
+        "Palpar el pulso carotídeo 10 segundos y, si está ausente, iniciar compresiones torácicas de inmediato",
+        "Ventilar si es necesario y evaluar la perfusión (color y temperatura de la piel, llenado capilar, PAM >50 mmHg, PETCO2 >20 mmHg)",
+        "Desconectar las baterías del DAVI para reiniciar el controlador antes de valorar al paciente",
+        "Administrar adrenalina 1 mg IV y desfibrilar de forma empírica"
+      ],
+      "correct": 1,
+      "whyCorrect": "El algoritmo de DAVI indica primero ventilar si es necesario y evaluar la perfusión. Estos pacientes de flujo continuo pueden no tener pulso palpable, así que la RCP depende de la perfusión (piel, llenado capilar, PAM >50 o PETCO2 >20 mmHg), no del pulso.",
+      "pearl": "En el paciente con DAVI, la ausencia de pulso palpable es habitual y NO confirma por sí sola un paro cardíaco: se evalúa la perfusión.",
+      "trap": "Asumir paro solo por no palpar pulso, o desconectar el DAVI a ciegas antes de valorar al paciente.",
+      "cita": [
+        {
+          "donde": "Cao et al, Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025 AHA Guidelines for CPR and ECC, Left Ventricular Assist Devices",
+          "texto": "Perfusion is considered adequate if any of the following is present: (1) normal skin color and temperature; (2) normal capillary refill; (3) mean arterial pressure greater than 50 mm Hg; (4) partial pressure of end-tidal carbon dioxide greater than 20 mm Hg."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la ausencia de pulso palpable es habitual en pacientes con DAVI y no confirma por sí sola un paro cardíaco.",
+        "Correcta: ventilar si hace falta y evaluar la perfusión (piel, llenado capilar, PAM >50 mmHg o PETCO2 >20 mmHg).",
+        "No: nunca se desconectan las fuentes de energía a ciegas antes de evaluar la perfusión y las alarmas.",
+        "No: no se dan fármacos de paro ni descargas sin antes confirmar hipoperfusión/paro ni ritmo desfibrilable."
+      ]
+    },
+    {
+      "id": "mi-c137",
+      "topic": "Reanimación · DAVI sin pulso palpable pero bien perfundido (AHA 2025)",
+      "difficulty": "dificil",
+      "src": "aha_rcp",
+      "vignette": "Mujer de 55 años, portadora de un dispositivo de asistencia ventricular, se encuentra inconsciente y sin pulso radial. Al explorarla: <span class='hy'>piel tibia y rosada, llenado capilar de 2 s, PAM por Doppler de 64 mmHg y PETCO2 de 34 mmHg</span>. ¿Qué indica el algoritmo?",
+      "options": [
+        "Iniciar compresiones torácicas externas de inmediato, porque la ausencia de pulso palpable indica paro cardíaco",
+        "No realizar compresiones externas; tratar causas de falta de respuesta no relacionadas con el DAVI y vigilar la perfusión",
+        "Apagar el controlador del DAVI para verificar si el paciente recupera un pulso propio palpable",
+        "Administrar 1 mg de adrenalina IV de inmediato y trasladar urgentemente a la sala de hemodinamia"
+      ],
+      "correct": 1,
+      "whyCorrect": "Con perfusión adecuada (piel normal, llenado capilar normal, PAM >50 mmHg y PETCO2 >20 mmHg), NO se realizan compresiones torácicas externas; se evalúan y tratan causas no relacionadas con el DAVI (p. ej., dysrhythmia, hemorragia, hipoglucemia, hipoxia, ACV) y se monitorea la perfusión.",
+      "pearl": "DAVI + perfusión adecuada (PAM >50, PETCO2 >20) = NO comprimir; buscar causas no-DAVI de la falta de respuesta.",
+      "trap": "Comprimir solo porque no hay pulso palpable, ignorando que la perfusión (PAM/PETCO2) es adecuada.",
+      "cita": [
+        {
+          "donde": "Cao et al, Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025 AHA Guidelines for CPR and ECC, Left Ventricular Assist Devices",
+          "texto": "Do not perform external chest compressions • Assess and treat non-LVAD causes of unresponsiveness"
+        },
+        {
+          "donde": "Cao et al, Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025 AHA Guidelines for CPR and ECC, Left Ventricular Assist Devices",
+          "texto": "Non-LVAD Causes of Unresponsiveness • Dysrhythmia • Hemorrhage/Hypovolemia • Hypoglycemia • Hypoxia • Overdose • Right ventricular failure • Sepsis • Stroke"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: comprimir innecesariamente a un paciente con DAVI bien perfundido expone a riesgo sin beneficio.",
+        "Correcta: con perfusión adecuada no se comprime; se buscan causas no-DAVI (arritmia, hemorragia, hipoglucemia, ACV, etc.).",
+        "No: apagar el DAVI en un paciente dependiente del dispositivo precipitaría un paro cardíaco real.",
+        "No: la adrenalina de paro no está indicada si la perfusión es adecuada."
+      ]
+    },
+    {
+      "id": "mi-c138",
+      "topic": "Reanimación · DAVI con hipoperfusión franca: cuándo comprimir (AHA 2025)",
+      "difficulty": "dificil",
+      "src": "aha_rcp",
+      "vignette": "Hombre con dispositivo de asistencia ventricular izquierda no responde a estímulos. Al examinarlo encuentra <span class='hy'>piel fría, llenado capilar de 5 s, PAM por Doppler de 35 mmHg y PETCO2 de 12 mmHg</span>. ¿Cuál es la secuencia completa indicada?",
+      "options": [
+        "Compresiones torácicas externas con evaluación del DAVI por un segundo reanimador, tratar causas no relacionadas, continuar SVB/SVA y contactar al centro de DAV",
+        "Evaluar primero cables, baterías y controlador durante 3 minutos; solo si no enciende, iniciar compresiones",
+        "Realizar únicamente ventilaciones con bolsa-mascarilla y trasladar sin compresiones al centro de DAV",
+        "Suspender la evaluación del DAVI por completo y tratar exclusivamente como un paro convencional, sin contactar al centro de DAV"
+      ],
+      "correct": 0,
+      "whyCorrect": "Con perfusión inadecuada, el algoritmo exige compresiones torácicas de inmediato mientras un segundo reanimador evalúa el DAVI y se tratan causas no relacionadas, continuando con SVB/SVA, transporte y contacto con el centro del DAV.",
+      "pearl": "Perfusión inadecuada en DAVI: comprimir ya, en paralelo con la evaluación del dispositivo por un segundo reanimador.",
+      "trap": "Retrasar las compresiones para revisar primero el dispositivo, u omitir el contacto con el centro de DAV.",
+      "cita": [
+        {
+          "donde": "Cao et al, Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025 AHA Guidelines for CPR and ECC, Left Ventricular Assist Devices",
+          "texto": "Perform external chest compressions • Assess LVAD function, if second rescuer available • Assess and treat non-LVAD causes for unresponsiveness"
+        },
+        {
+          "donde": "Cao et al, Part 10: Adult and Pediatric Special Circumstances of Resuscitation, 2025 AHA Guidelines for CPR and ECC, Left Ventricular Assist Devices",
+          "texto": "Transport Contact VAD center • Continue to monitor perfusion"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: compresiones de inmediato, un segundo reanimador evalúa el DAVI, y se continúa a transporte contactando al centro de DAV.",
+        "No: nunca se retrasan las compresiones torácicas para revisar primero el dispositivo; ambas acciones van en paralelo.",
+        "No: sin compresiones ante hipoperfusión severa, el paciente fallecerá durante el traslado.",
+        "No: evaluar/reiniciar el DAVI y contactar al centro de DAV son pasos explícitos e indispensables del algoritmo."
+      ]
+    },
+    {
+      "id": "mi-c139",
+      "topic": "Reanimación · Taquicardia de complejo ancho estable refractaria (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Hombre de 56 años, consciente, sin dolor torácico, PA 124/78, saturación 97%. Monitor: taquicardia regular de complejo ancho a 175/min. <span class='hy'>Se intentan maniobras vagales y tratamiento farmacológico, pero persiste en la misma taquicardia</span>. ¿Cuál es el paso siguiente?",
+      "options": [
+        "Administrar una segunda carga de verapamilo IV antes de considerar terapia eléctrica",
+        "Realizar cardioversión eléctrica sincronizada para restablecer el ritmo sinusal",
+        "Aplicar desfibrilación no sincronizada a 360 J",
+        "Observar durante 6 horas en urgencias ya que permanece hemodinámicamente estable"
+      ],
+      "correct": 1,
+      "whyCorrect": "En taquicardia de complejo ancho hemodinámicamente estable, pueden intentarse maniobras vagales o adenosina; si el paciente permanece en la misma taquicardia tras estas terapias, se recomienda la cardioversión sincronizada para restablecer el ritmo sinusal.",
+      "pearl": "Taquicardia de complejo ancho estable que no responde a vagales/fármacos: cardioversión sincronizada, no más fármacos ni desfibrilación asíncrona.",
+      "trap": "Escalar antiarrítmicos (verapamilo puede precipitar colapso si el origen es ventricular) o desfibrilar sin sincronizar con pulso presente.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Taquicardia de complejo ancho",
+          "texto": "2025 (actualización): La cardioversión sincronizada se recomienda para el tratamiento agudo de pacientes adultos con taquicardia de complejo ancho hemodinámicamente estable cuando las maniobras vagales y el tratamiento farmacológico son ineficaces o están contraindicados."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el verapamilo puede precipitar colapso hemodinámico o FV si la taquicardia de complejo ancho es de origen ventricular.",
+        "Correcta: si vagales y fármacos fallan, se recomienda cardioversión sincronizada para restablecer el ritmo sinusal.",
+        "No: en un paciente con pulso y taquicardia monomórfica se usa cardioversión sincronizada, no desfibrilación asíncrona.",
+        "No: observar sin cardiovertir expone a deterioro hemodinámico súbito."
+      ]
+    },
+    {
+      "id": "mi-c140",
+      "topic": "Reanimación · Bradicardia inestable refractaria al tratamiento médico (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Mujer de 74 años con bloqueo AV completo a 32/min, PA 70/42, alteración del estado mental. <span class='hy'>No respondió a atropina ni a infusión cronotrópica</span> y persiste en shock. ¿Cuál es el paso razonable siguiente?",
+      "options": [
+        "Utilizar estimulación cardíaca transvenosa temporal para aumentar la FC y mejorar los síntomas hasta el tratamiento definitivo",
+        "Repetir dosis adicionales de atropina indefinidamente hasta completar 6 mg en total",
+        "Iniciar una infusión continua de amiodarona IV para intentar estabilizar el nodo auriculoventricular",
+        "Realizar cardioversión eléctrica sincronizada inmediata con 200 julios de energía"
+      ],
+      "correct": 0,
+      "whyCorrect": "En bradicardia hemodinámicamente inestable persistente y refractaria al tratamiento médico, es razonable usar estimulación cardíaca transvenosa temporal hasta corregir la causa subyacente o colocar un marcapasos permanente.",
+      "pearl": "Bradicardia inestable que no responde a atropina/cronotrópicos: marcapasos transvenoso temporal como puente, no más fármacos.",
+      "trap": "Repetir atropina más allá de su dosis máxima, dar amiodarona (empeora la conducción AV) o cardiovertir una bradicardia.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Manejo inicial de la bradicardia",
+          "texto": "2025 (nuevo): En pacientes adultos con bradicardia hemodinámicamente inestable persistente y refractaria al tratamiento médico, es razonable utilizar estimulación cardíaca transvenosa temporal para aumentar la frecuencia cardiaca y mejorar los síntomas."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: estimulación transvenosa temporal como puente hasta corregir la causa o colocar marcapasos permanente.",
+        "No: la atropina tiene dosis máxima (3 mg) y es ineficaz en bloqueos infranodales refractarios.",
+        "No: la amiodarona empeora la bradicardia y la conducción AV.",
+        "No: la cardioversión eléctrica es para taquiarritmias, nunca para bradicardias."
+      ]
+    },
+    {
+      "id": "mi-c141",
+      "topic": "Reanimación · Vía aérea en trauma craneal y cervical (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Trabajador de 38 años con caída de 4 m, trauma craneoencefálico y sospecha de trauma cervical, con <span class='hy'>obstrucción de la vía aérea superior</span>. Tras tracción mandibular y cánula orofaríngea, <span class='hy'>la vía aérea sigue obstruida</span> y no logra ventilarlo. ¿Cuál es la secuencia correcta?",
+      "options": [
+        "Mantener únicamente la tracción mandibular y aceptar la hipoxemia para proteger la médula espinal",
+        "Abrir la vía aérea mediante la extensión de la cabeza y elevación del mentón",
+        "Retirar la cánula orofaríngea e iniciar compresiones torácicas aunque tenga pulso",
+        "Esperar la radiografía lateral de columna cervical antes de modificar la posición de la cabeza"
+      ],
+      "correct": 1,
+      "whyCorrect": "Si la tracción mandibular y el dispositivo de vía aérea no logran abrirla, los reanimadores entrenados deben hacer extensión de cabeza y elevación del mentón: la vía aérea permeable es prioritaria.",
+      "pearl": "Si falla la tracción mandibular: extensión de cabeza y elevación del mentón; la vía aérea permeable manda sobre el riesgo cervical teórico.",
+      "trap": "Aceptar la hipoxemia por 'proteger' la columna, o esperar estudios de imagen antes de abrir la vía aérea.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Soporte vital básico para adultos",
+          "texto": "En el caso de un adulto con traumatismo craneal y cervical, si no se puede abrir la vía aérea con la tracción mandibular y la inserción de un dispositivo de manejo de la vía aérea, los reanimadores entrenados deben abrir la vía aérea mediante la extensión de la cabeza y elevación del mentón."
+        },
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Soporte vital básico para adultos",
+          "texto": "Motivo: Es prioritario abrir la vía aérea de un paciente con traumatismo. Si bien en los traumatismos craneales y cervicales se prefiere la tracción mandibular, en los pacientes con traumatismo se hace hincapié en la importancia de una vía aérea permeable para la oxigenación y la ventilación."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la hipoxia por vía aérea obstruida mata más rápido y con más certeza que el riesgo teórico de la maniobra.",
+        "Correcta: si la tracción mandibular y el dispositivo de vía aérea no bastan, se abre con extensión de cabeza y elevación del mentón.",
+        "No: si el paciente tiene pulso, no se inician compresiones torácicas; el problema es la obstrucción de la vía aérea.",
+        "No: nunca se difiere la apertura de una vía aérea obstruida esperando estudios radiológicos."
+      ]
+    },
+    {
+      "id": "mi-c142",
+      "topic": "Reanimación · Regla universal de terminación de la reanimación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Un equipo escalonado del SEM (personal de SVB y SVA) atiende en la escena a un adulto de 71 años en <span class='hy'>paro cardíaco extrahospitalario</span>. ¿Qué combinación de criterios permite considerar la terminación de la reanimación en la escena según la Regla Universal?",
+      "options": [
+        "Paro no presenciado por profesionales del SEM + sin descarga eléctrica aplicada + sin retorno de la circulación espontánea (RCE)",
+        "Paro presenciado por familiares + edad >70 años + ausencia de acceso IV en los primeros 5 minutos",
+        "Cualquier paro extrahospitalario de más de 10 minutos, priorizando el traslado inmediato con RCP en curso en ambulancia",
+        "Valor único de ETCO2 <15 mmHg a los 5 minutos, independientemente de si hubo descarga eléctrica"
+      ],
+      "correct": 0,
+      "whyCorrect": "La Regla Universal de Terminación de la Reanimación, válida en SEM escalonados (SVB + SVA), usa tres criterios exactos: paro no presenciado por profesionales del SEM, sin descarga eléctrica (de un DEA) y sin RCE, todos antes del transporte.",
+      "pearl": "UTOR = mismos 3 criterios de la regla BLS: no presenciado por el SEM + sin descarga + sin RCE, antes de trasladar.",
+      "trap": "Usar la edad, el acceso IV o un solo valor de ETCO2 como criterio de terminación, ninguno de los cuales forma parte de la regla.",
+      "cita": [
+        {
+          "donde": "Wigginton et al, Advanced Life Support: 2025 AHA Guidelines for CPR and ECC, Termination of Resuscitative Measures (Figura 3)",
+          "texto": "Arrest not witnessed by emergency medical services personnel No return of spontaneous circulation (before transport) No AED shock was delivered (before transport)"
+        },
+        {
+          "donde": "Wigginton et al, Advanced Life Support: 2025 AHA Guidelines for CPR and ECC, Termination of Resuscitative Measures",
+          "texto": "The UTOR rule, which uses the same criteria as the BLS rule (ie, arrest not witnessed by EMS professionals; no shock delivered; no ROSC), has been prospectively validated in combined BLS/ALS, or tiered response, EMS agencies."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: los tres criterios exactos son paro no presenciado por el SEM, sin descarga eléctrica y sin RCE.",
+        "No: la edad y la dificultad de acceso IV no forman parte de los criterios de la Regla Universal.",
+        "No: trasladar con RCP en curso compromete la calidad de las compresiones; se prioriza reanimar en la escena.",
+        "No: un valor aislado de ETCO2 a los 5 minutos no sustituye los criterios validados de la Regla Universal."
+      ]
     }
   ],
   "fichas": [
