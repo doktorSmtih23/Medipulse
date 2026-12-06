@@ -3370,6 +3370,74 @@ MP_CONTENIDO.agregar({
         "No: esos umbrales son erróneos y provocarían hiperoxia innecesaria en los primeros minutos.",
         "No: el pulsioxímetro sí puede leer antes, pero la tabla oficial 2025 inicia exactamente a los 2 minutos (65%-70%)."
       ]
+    },
+    {
+      "id": "ped-c99",
+      "topic": "Maltrato infantil · Fracturas de clavícula, manos y pies",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 3 meses, no deambulador, es traído a control de rutina. Al examen se palpa crepitación en el tercio medio de la clavícula derecha. El parto fue vaginal, sin distocia de hombros ni otra complicación registrada, y los cuidadores no refieren ningún evento traumático. La radiografía confirma una fractura de clavícula. ¿Cómo se interpreta este hallazgo según su grado de especificidad para maltrato?",
+      "options": [
+        "Es un hallazgo de alta especificidad, porque ocurre en un lactante no deambulador sin antecedente de parto traumático",
+        "Es de baja especificidad porque toda fractura de clavícula ocurre durante el parto, sea o no traumático",
+        "Solo las fracturas de falanges o metatarsos tienen valor diagnóstico; la clavícula debe excluirse del análisis",
+        "Es indistinguible de una fractura de parto y no amerita estudio adicional, sin importar la edad ni la movilidad"
+      ],
+      "correct": 0,
+      "whyCorrect": "Las fracturas de clavícula en lactantes no deambuladores son de alta especificidad para maltrato. La ausencia de parto traumático, sumada a la falta de mecanismo accidental plausible en quien aún no camina, eleva la sospecha en lugar de descartarla.",
+      "pearl": "Fractura de clavícula en lactante no deambulador sin parto traumático: alta especificidad para maltrato.",
+      "trap": "Asumir que toda fractura de clavícula en un lactante es secuela de parto, o descartar las fracturas de manos/pies/clavícula como poco informativas.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Patrones de fractura en trauma no accidental",
+          "texto": "Fracturas de clavícula (en lactantes no deambuladores)."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Fracturas de manos, pies y clavícula",
+          "texto": "Las fracturas de metacarpos, falanges, metatarsos o clavícula pueden observarse en casos de abuso, especialmente en niños no ambulantes, donde estos mecanismos accidentales son poco probables."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: en un lactante no deambulador sin antecedente de parto traumático, la fractura de clavícula es de alta especificidad para maltrato.",
+        "No: la ausencia de distocia de hombros o de otro antecedente de parto traumático es justo lo que eleva la sospecha, no la descarta.",
+        "No: las fracturas de falanges, metatarsos y clavícula sí aportan valor diagnóstico cuando ocurren en niños no ambulantes.",
+        "No: la especificidad depende de la edad, la movilidad y el antecedente de parto; no es indistinguible en todos los casos."
+      ]
+    },
+    {
+      "id": "ped-c100",
+      "topic": "Maltrato infantil · Diagnósticos diferenciales",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niño de 2 años es remitido por sospecha de maltrato tras presentar su segunda fractura de fémur en 8 meses, ambas tras caídas desde su propia altura. Al examen tiene escleras azuladas, y los padres refieren que dos tíos paternos tuvieron «fracturas frecuentes» en la infancia. No hay equimosis en zonas de alto riesgo ni lesiones en distintos estadios de curación. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Activar de inmediato la ruta de protección por maltrato, dado que ya son dos fracturas en el mismo niño",
+        "Considerar osteogénesis imperfecta como diferencial, por las escleras azuladas, el mecanismo de baja energía y el antecedente familiar",
+        "Descartar cualquier causa médica no traumática, porque esos diagnósticos diferenciales solo aplican en adultos",
+        "Solicitar únicamente la serie esquelética, sin valorar antecedentes familiares ni hallazgos cutáneos asociados"
+      ],
+      "correct": 1,
+      "whyCorrect": "Hay que descartar condiciones médicas que simulan maltrato antes de concluirlo. La osteogénesis imperfecta (fragilidad ósea con fracturas múltiples) es clave ante escleras azuladas, baja energía y antecedente familiar de fracturas.",
+      "pearl": "Dos fracturas de baja energía no bastan para concluir maltrato: escleras azuladas y antecedente familiar obligan a descartar primero la osteogénesis imperfecta.",
+      "trap": "Concluir maltrato solo por el número de fracturas, sin descartar condiciones médicas que lo simulan (osteogénesis imperfecta, trastornos hematológicos, deficiencias nutricionales).",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Diagnósticos diferenciales",
+          "texto": "La distinción entre lesiones accidentales y abusivas requiere descartar condiciones médicas o traumáticas que puedan simular maltrato"
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Diagnósticos diferenciales",
+          "texto": "Osteogénesis imperfecta: fragilidad ósea con fracturas múltiples."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: dos fracturas de baja energía con escleras azuladas y antecedente familiar exigen descartar primero una causa médica, no activar la ruta de inmediato.",
+        "Correcta: las escleras azuladas, el mecanismo de baja energía y el antecedente familiar de fracturas orientan a osteogénesis imperfecta como diferencial.",
+        "No: los diagnósticos diferenciales del maltrato (hematológicos, osteogénesis imperfecta, deficiencias nutricionales) aplican igual en la infancia.",
+        "No: los antecedentes familiares y los hallazgos cutáneos son parte esencial de la evaluación, no un dato prescindible."
+      ]
     }
   ],
   "fichas": [
