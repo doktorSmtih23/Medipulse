@@ -69,6 +69,15 @@ main{padding:20px 0 24px}
 .kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
 .kpi span{font-size:12.5px;color:var(--muted)}
 .kpi.ok b{color:var(--ok)}
+#progKpis .kpi-hero{background:none;padding:0;display:flex;align-items:baseline;gap:10px}
+#progKpis .kpi-hero b{font-size:40px;color:var(--accent)}
+#progKpis .kpi-hero span{font-size:14px}
+#progKpis .kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+#progKpis .kpi-row .kpi-mini{background:none;padding:0;border-left:2px solid var(--border);padding-left:10px}
+#progKpis .kpi-row .kpi-mini b{font-size:17px}
+#progKpis .kpi-row .kpi-mini span{font-size:11.5px}
+.card.vacio{background:none;border:1px dashed var(--border);box-shadow:none;text-align:center;padding:22px 18px}
+.icono-chip{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-1px;margin-right:1px}
 .sess-head{display:flex;flex-direction:column;align-items:center;gap:10px}
 .sess-head h3{margin:0}
 .sess-badge{width:84px;height:84px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}
@@ -492,7 +501,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 @keyframes latido{0%,100%{transform:scale(1)}15%{transform:scale(1.45)}30%{transform:scale(1)}45%{transform:scale(1.25)}}
 .pulso-pie{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px}.pulso-pie b{color:var(--text)}
 .pulso-datos{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}.pulso-datos b{color:var(--text)}
-.sig-k{margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sig-k{margin:0 0 6px;font-size:14px;font-weight:700;color:var(--muted)}
 .seguir{width:100%;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,var(--go),color-mix(in srgb,var(--go) 80%,#000));color:#fff;text-align:left;box-shadow:0 6px 18px color-mix(in srgb,var(--go) 30%,transparent);transition:transform .15s,box-shadow .15s}
 .seguir:hover{box-shadow:0 8px 22px color-mix(in srgb,var(--go) 38%,transparent)}
 .seguir:active{transform:scale(.98)}
@@ -509,7 +518,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 .rota-dots{display:flex;justify-content:center;gap:8px;margin-top:8px}
 .rota-dots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:var(--border);transition:width .2s,background .2s}
 .rota-dots button.on{width:22px;background:var(--accent)}
-.rota-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;align-items:center;flex-wrap:wrap}.rota-k b{letter-spacing:.08em;font-size:11.5px}
+.rota-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;align-items:center;flex-wrap:wrap}.rota-k b{font-size:13px}
 .rel-v{font-size:14.5px;margin:8px 0}
 .rel-ops{display:grid;gap:6px}
 .rel-op{text-align:left;border:1px solid var(--border);background:var(--subtle);border-radius:12px;padding:9px 12px;font-size:14px;color:var(--text)}

@@ -11,15 +11,26 @@ function renderProg(){
   const days=Object.values(S.log), tot=days.reduce((a,l)=>a+l.sec,0), q=days.reduce((a,l)=>a+l.q,0), ok=days.reduce((a,l)=>a+l.ok,0);
   const mastered=Object.values(S.srs).filter(r=>r.b>=3).length;
   $("#progKpis").innerHTML = `
-    <div class="kpi"><b>${streak()}</b><span>días de racha</span></div>
-    <div class="kpi"><b>${(tot/3600).toFixed(1).replace(".", ",")} h</b><span>estudiadas</span></div>
-    <div class="kpi"><b>${q?Math.round(ok/q*100)+"%":"—"}</b><span>aciertos en ${q} caso${q===1?"":"s"}</span></div>
-    <div class="kpi"><b>${mastered}</b><span>ítems dominados (≥ 1 semana)</span></div>`;
-  const st=specStats();
-  $("#bars").innerHTML = ESPS().filter(s => esBasica(s) || (st[s] && st[s].n)).map(s=>{ const x=st[s], p=x.n?Math.round(x.ok/x.n*100):null;
-    const col = p==null?"var(--border)":p>=70?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";
-    return `<button class="bar barbtn" data-bspec="${s}"><span>${s}</span><div class="track"><i style="width:${p??100}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
-  document.querySelectorAll("[data-bspec]").forEach(b=>b.onclick=()=>{ const sp = b.dataset.bspec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });
+    <div class="kpi kpi-hero"><b>${streak()}</b><span>días de racha</span></div>
+    <div class="kpi-row">
+      <div class="kpi kpi-mini"><b>${(tot/3600).toFixed(1).replace(".", ",")} h</b><span>estudiadas</span></div>
+      <div class="kpi kpi-mini"><b>${q?Math.round(ok/q*100)+"%":"—"}</b><span>aciertos en ${q} caso${q===1?"":"s"}</span></div>
+      <div class="kpi kpi-mini"><b>${mastered}</b><span>ítems dominados (≥ 1 semana)</span></div>
+    </div>`;
+  const st=specStats(), domEspCard=$("#domEspCard");
+  if (!q) {
+    domEspCard.classList.add("vacio");
+    domEspCard.innerHTML = `<p style="margin:0;font-size:15px">Aún no hay datos de desempeño</p>
+      <p class="muted xs" style="margin:6px 0 16px">Responde tu primer caso y aquí vas a ver en qué especialidad fallas más.</p>
+      <button class="btn primary sm" data-go="banco">Ir a practicar</button>`;
+  } else {
+    domEspCard.classList.remove("vacio");
+    domEspCard.innerHTML = `<h3 style="font-size:16px">Dominio por especialidad</h3><p class="muted xs" style="margin:4px 0 0">% de aciertos en casos clínicos. Gris = aún sin datos. Toca un área para practicarla.</p><div class="bars" id="bars"></div>`;
+    $("#bars").innerHTML = ESPS().filter(s => esBasica(s) || (st[s] && st[s].n)).map(s=>{ const x=st[s], p=x.n?Math.round(x.ok/x.n*100):null;
+      const col = p==null?"var(--border)":p>=70?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";
+      return `<button class="bar barbtn" data-bspec="${s}"><span>${s}</span><div class="track"><i style="width:${p??100}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
+    document.querySelectorAll("[data-bspec]").forEach(b=>b.onclick=()=>{ const sp = b.dataset.bspec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });
+  }
   const ts = tipoStats();
   $("#tipoBars").innerHTML = FOCUS.slice(1).map(f=>{ const x = ts[f.k], p = pct(x), col = p==null?"var(--border)":p>=70?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";
     return `<button class="bar barbtn" data-btipo="${f.k}"><span>${esc(f.t)}${focusOf().k===f.k?" 🎯":""}</span><div class="track"><i style="width:${p??100}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
