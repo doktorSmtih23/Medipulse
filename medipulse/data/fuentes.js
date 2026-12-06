@@ -53,6 +53,7 @@ const SOURCES = [
   {id:"euroguiderm_ae25", t:"European Guideline (EuroGuiDerm) on atopic eczema: Living update (Wollenberg A et al.)", r:"Journal of the European Academy of Dermatology and Venereology, 2025", y:2025, k:"guideline"},
   {id:"res3280", norma:true, t:"Resolución 3280 de 2018: Rutas Integrales de Atención para la Promoción y Mantenimiento de la Salud y Materno Perinatal", r:"Ministerio de Salud y Protección Social de Colombia, 2018", y:2018, k:"guideline", v:"Vigente; el tamizaje neonatal lo actualizan las Resoluciones 207 de 2024 y 117 de 2026"},
   {id:"lancet_dengue", t:"Dengue (Seminar, Paz-Bailey G et al.)", r:"Lancet, 2024; 403", y:2024, k:"article"},
+  {id:"jama_bcdr21", t:"Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics (Pierce MC et al.)", r:"JAMA Network Open, 2021; 4(4):e215832", y:2021, k:"article"},
   {id:"udea_ped26", t:"Memorias del XLII Curso de actualización en Pediatría 2026", r:"Universidad de Antioquia, Facultad de Medicina, 2026", y:2026, k:"book"},
   {id:"udea_gin26", t:"Memorias del XXXIV Curso de actualización en Ginecología y Obstetricia 2026", r:"Universidad de Antioquia, Facultad de Medicina, 2026", y:2026, k:"book"},
   {id:"udea_cir25", t:"Memorias del VIII Curso de actualización en Cirugía general 2025", r:"Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},

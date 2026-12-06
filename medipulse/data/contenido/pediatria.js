@@ -2882,6 +2882,104 @@ MP_CONTENIDO.agregar({
         "No: la confirmación es con prueba molecular en muestra respiratoria y heces.",
         "No: la tuberculina no diagnostica enfermedad activa; se usa la prueba molecular."
       ]
+    },
+    {
+      "id": "ped-c85",
+      "topic": "Maltrato infantil · Fracturas costales posteriores",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 6 meses, hijo de madre adolescente, consulta por tos. En la radiografía de tórax solicitada por el cuadro respiratorio se hallan de manera incidental <span class='hy'>múltiples fracturas costales posteriores bilaterales</span>, unas con callo óseo denso y otras con línea de fractura nítida sin callo. No hay antecedente de trauma, caída ni maniobras de reanimación. ¿Cuál es la interpretación correcta?",
+      "options": [
+        "Hallazgo esperable por la manipulación habitual del lactante al cargarlo; no amerita estudio adicional",
+        "Patognomónico de maltrato hasta demostrar lo contrario, por su localización posterior y los distintos estadios de curación",
+        "Sugiere osteogénesis imperfecta tipo I; se solicita colágeno tipo I antes de sospechar maltrato",
+        "Secuela esperada de compresiones torácicas por una reanimación cardiopulmonar reciente"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las fracturas costales anteriores o anterolaterales pueden verse por RCP en niños mayores, pero las posteriores, múltiples o en diferentes estadios de evolución, deben interpretarse como patognomónicas de maltrato hasta demostrar lo contrario. La osteogénesis imperfecta es un diagnóstico diferencial real del trauma no accidental, pero no cambia la conducta inicial: ante este patrón se activa la ruta de protección mientras el equipo interdisciplinario descarta otras causas.",
+      "pearl": "Fractura costal posterior, sin antecedente de trauma o RCP, en distintos estadios de curación: patognomónica de maltrato hasta demostrar lo contrario.",
+      "trap": "Dejarse desviar por un diferencial real (osteogénesis imperfecta) o por un mecanismo que no aplica (RCP no explica fracturas posteriores) para no activar la ruta de protección.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Las fracturas anteriores o anterolaterales pueden observarse en etapas avanzadas del proceso de abuso o en lesiones por reanimación cardiopulmonar (RCP) en niños mayores, pero las fracturas costales posteriores, múltiples o en diferentes estadios de evolución deben interpretarse como patognomónicas de maltrato hasta demostrar lo contrario."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Osteogénesis imperfecta: fragilidad ósea con fracturas múltiples."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: una fractura costal posterior sin trauma explicado no es un hallazgo esperable de la manipulación habitual.",
+        "Correcta: patognomónica de maltrato por localización posterior y estadios de curación distintos; se activa la ruta de protección.",
+        "No: la osteogénesis imperfecta es un diferencial real, pero no reemplaza la sospecha inicial ni la ruta de protección.",
+        "No: la RCP explica fracturas costales anteriores o anterolaterales, no las posteriores."
+      ]
+    },
+    {
+      "id": "ped-c86",
+      "topic": "Maltrato infantil · Trauma abdominal oculto",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niña de 20 meses con equimosis en el torso y el pabellón auricular (hallazgos TEN-4 positivos), traída porque «se tropezó con la mesa». Está irritable, pero el abdomen es blando, depresible, sin dolor a la palpación ni distensión. El equipo quiere decidir qué marcador bioquímico pedir primero para descartar una lesión visceral oculta.",
+      "options": [
+        "El examen abdominal normal excluye lesión visceral; no se requieren estudios adicionales del abdomen",
+        "Solicitar amilasa y lipasa como tamizaje inicial, porque el páncreas es el órgano sólido más lesionado en el maltrato",
+        "Solicitar AST y ALT como tamizaje inicial; valores >80 UI/L justifican ampliar con TC de abdomen y pelvis con contraste",
+        "Diferir cualquier estudio abdominal hasta que aparezcan signos clínicos de peritonismo"
+      ],
+      "correct": 2,
+      "whyCorrect": "Hasta el 80 % de los niños con lesión abdominal por maltrato no presenta signos abdominales visibles, por lo que un abdomen blando no la descarta. La AAP recomienda las transaminasas hepáticas, no la amilasa ni la lipasa, como marcador bioquímico inicial: valores de AST o ALT >80 UI/L justifican una TC de abdomen con contraste, y umbrales más altos (AST >200 UI/L o ALT >125 UI/L) aumentan la especificidad para detectar trauma oculto.",
+      "pearl": "Transaminasas (AST/ALT), no amilasa/lipasa, como tamizaje bioquímico inicial de trauma abdominal oculto en sospecha de maltrato; >80 UI/L amerita TC de abdomen con contraste.",
+      "trap": "Confiar en un abdomen normal, o pedir amilasa/lipasa pensando en el páncreas en vez de las transaminasas que recomienda la AAP.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Aunque la presencia de hematomas o dolor a la palpación aumenta la probabilidad de lesión interna, hasta el 80 % de los niños afectados no presentan signos abdominales visibles."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "La Academia Americana de Pediatría recomienda el uso de transaminasas hepáticas como marcador inicial en la evaluación de maltrato físico. Valores de ALT o AST >80 UI/L justifican una TC abdominal con contraste, mientras que umbrales más altos (AST >200 UI/L o ALT >125 UI/L) aumentan su especificidad para detectar trauma oculto."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: hasta el 80 % de las lesiones viscerales por maltrato no dan signos abdominales visibles.",
+        "No: la AAP recomienda transaminasas, no amilasa/lipasa, como marcador bioquímico inicial.",
+        "Correcta: transaminasas como tamizaje inicial; si AST o ALT >80 UI/L, TC de abdomen y pelvis con contraste.",
+        "No: hasta el 80 % no da signos clínicos; no se debe esperar a que aparezcan."
+      ]
+    },
+    {
+      "id": "ped-c87",
+      "topic": "Maltrato infantil · Serie esquelética de control",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 4 meses con sospecha de maltrato por una equimosis retroauricular sin trauma referido. La serie esquelética inicial no muestra fracturas. El equipo de protección considera cerrar el caso con ese resultado negativo. ¿Qué recomiendas?",
+      "options": [
+        "Aceptar el resultado: una serie esquelética inicial normal descarta trauma óseo no accidental",
+        "Repetir la serie esquelética de control a los 10-14 días, porque fracturas sutiles pueden no verse en fase aguda",
+        "Solicitar gammagrafía ósea de inmediato en lugar de repetir las radiografías",
+        "Esperar 3 meses para evaluar consolidación antes de repetir cualquier estudio óseo"
+      ],
+      "correct": 1,
+      "whyCorrect": "La serie esquelética de seguimiento es parte esencial de la evaluación del niño con sospecha de maltrato y debe repetirse entre 10 y 14 días después del estudio inicial cuando la primera serie fue normal; omitirla puede llevar a subdiagnóstico, en especial en lactantes pequeños con fracturas costales o metafisarias sutiles o invisibles en fase aguda.",
+      "pearl": "Serie esquelética inicial normal no descarta maltrato: repetir a los 10-14 días detecta fracturas costales o metafisarias sutiles, invisibles en fase aguda.",
+      "trap": "Cerrar el caso con una sola serie esquelética inicial normal, o reemplazar el control por otro estudio no recomendado para este fin.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "La serie esquelética de seguimiento constituye una parte esencial de la evaluación del niño con sospecha de maltrato. Debe realizarse aproximadamente entre 10 y 14 días después del estudio inicial cuando la primera serie haya sido normal. La omisión de este estudio puede llevar a subdiagnóstico, especialmente en lactantes pequeños, donde las fracturas metafisarias y costales pueden ser sutiles o no visibles en la fase aguda."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: una serie esquelética inicial normal no descarta trauma óseo no accidental.",
+        "Correcta: repetir la serie esquelética a los 10-14 días, porque fracturas sutiles pueden no verse en fase aguda.",
+        "No: el estudio de control recomendado es repetir la serie esquelética, no la gammagrafía de inmediato.",
+        "No: el control se hace a los 10-14 días, no a los 3 meses."
+      ]
     }
   ],
   "fichas": [
