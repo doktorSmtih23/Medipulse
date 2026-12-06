@@ -3190,6 +3190,186 @@ MP_CONTENIDO.agregar({
         "No: la mayoría de las neumonías necrotizantes se tratan adecuadamente solo con antibiótico, sin cirugía temprana.",
         "No: la cirugía no es la conducta inicial; la mayoría responde a al menos 2 semanas de antibiótico."
       ]
+    },
+    {
+      "id": "ped-c93",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: primer paso (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "En sala de partos, el equipo ya completó el asesoramiento prenatal, la reunión informativa y la comprobación del equipamiento. <span class='hy'>En el instante del nacimiento</span>, ¿cuál es el paso inmediato ANTES de evaluar si es gestación a término, si tiene buen tono y si respira o llora?",
+      "options": [
+        "Colocar el pulsioxímetro en la mano derecha para la lectura del minuto 1",
+        "Iniciar el plan de manejo del cordón umbilical",
+        "Secar, calentar y estimular táctilmente en la cuna de calor radiante",
+        "Aspirar secreciones de boca y nariz con pera de goma de forma rutinaria"
+      ],
+      "correct": 1,
+      "whyCorrect": "El Algoritmo de Reanimación Neonatal AHA 2025 sitúa iniciar el plan de manejo del cordón umbilical como el primer paso inmediato tras el nacimiento, justo antes de evaluar las 3 preguntas (¿gestación a término? ¿buen tono? ¿respira o llora?).",
+      "pearl": "AHA 2025 actualizó el algoritmo para dar protagonismo al manejo del cordón en el momento mismo del nacimiento.",
+      "trap": "Saltar directo a secar/calentar/estimular o a la pulsioximetría, que son pasos posteriores.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Nacimiento Iniciar el plan de manejo del cordón umbilical ¿Gestación a término? ¿Buen tono? ¿Respira o llora?"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: el pulsioxímetro se coloca después, si hay dificultad respiratoria/cianosis persistente o requiere ventilaciones.",
+        "Correcta: el algoritmo coloca el manejo del cordón justo tras el nacimiento, antes de las 3 preguntas de evaluación.",
+        "No: calentar, secar, posicionar y estimular corresponden a la rama 'No' tras evaluar término, tono y respiración.",
+        "No: la aspiración rutinaria no precede al manejo del cordón y solo se hace si es necesario despejar la vía aérea."
+      ]
+    },
+    {
+      "id": "ped-c94",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: dificultad respiratoria persistente (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido a término que recibió pasos iniciales (calentar, secar, posicionar, estimular). Al reevaluar dentro del primer minuto, <span class='hy'>no presenta jadeos, boqueos ni apnea</span> y su FC es de 128/min, pero persiste con <span class='hy'>dificultad respiratoria marcada y cianosis central</span>. ¿Cuál es la secuencia indicada?",
+      "options": [
+        "Administrar ventilación con presión positiva, pulsioxímetro y evaluar monitor cardíaco",
+        "Colocar pulsioxímetro, administrar oxígeno si es necesario y considerar CPAP",
+        "Pasar a contacto piel con piel con los padres y continuar observación de rutina",
+        "Realizar acciones correctivas de ventilación e intubar de inmediato"
+      ],
+      "correct": 1,
+      "whyCorrect": "Si no hay jadeos/boqueos/apnea ni FC <100/min pero sí dificultad respiratoria o cianosis persistente, el algoritmo indica exactamente: pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+      "pearl": "Dificultad respiratoria/cianosis con buena FC = pulsioxímetro + O2 si hace falta + considerar CPAP, no VPP.",
+      "trap": "Tratarlo como si tuviera apnea o FC <100/min e iniciar VPP, que corresponde a la otra rama del algoritmo.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿Presenta dificultad respiratoria o cianosis persistente? Pulsioxímetro Oxígeno si es necesario Considerar CPAP"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la ventilación con presión positiva corresponde a la rama de apnea/jadeos o FC <100/min, que este recién nacido no tiene.",
+        "Correcta: con dificultad respiratoria o cianosis persistente, el algoritmo indica pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+        "No: el contacto piel con piel con atención de rutina es solo si el recién nacido no tiene dificultad respiratoria ni cianosis.",
+        "No: la intubación inmediata no aplica aquí; con FC 128/min no hay bradicardia que la justifique."
+      ]
+    },
+    {
+      "id": "ped-c95",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <100/min tras ventilación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con apnea al nacer. Se completaron pasos iniciales y se iniciaron ventilaciones con presión positiva con mascarilla facial y pulsioxímetro. Al reevaluar, la <span class='hy'>FC persiste en 82/min</span>. ¿Cuál es el paso siguiente?",
+      "options": [
+        "Iniciar compresiones torácicas coordinadas 3:1 con oxígeno al 100%",
+        "Acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y monitor cardíaco",
+        "Administrar la primera dosis de adrenalina por catéter venoso umbilical",
+        "Aumentar la FiO2 al 100% y observar 2 minutos sin modificar la mascarilla facial"
+      ],
+      "correct": 1,
+      "whyCorrect": "Si tras ventilar la FC sigue <100/min, el paso obligatorio antes de pasar a compresiones es: acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y colocar monitor cardíaco.",
+      "pearl": "FC <100/min tras VPP → corregir la ventilación y monitorizar con ECG, no saltar directo a compresiones.",
+      "trap": "Pasar directamente a compresiones torácicas o a adrenalina sin antes optimizar la ventilación y monitorizar.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <100/min? Sí Acciones correctivas de ventilación Considerar intubación o mascarilla laríngea Monitor cardíaco"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: las compresiones 3:1 solo se inician si la FC es <60/min tras asegurar una ventilación efectiva.",
+        "Correcta: el algoritmo exige corregir la ventilación, considerar vía aérea avanzada y colocar monitor cardíaco antes de compresiones.",
+        "No: la adrenalina se reserva para FC <60/min persistente pese a vía aérea avanzada y compresiones.",
+        "No: subir FiO2 sin corregir la eficacia de la ventilación ni monitorizar con ECG no resuelve la bradicardia."
+      ]
+    },
+    {
+      "id": "ped-c96",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <60/min (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido en reanimación: ya se hicieron acciones correctivas de ventilación con mascarilla facial y se colocó monitor cardíaco, pero la <span class='hy'>FC desciende a 50/min</span>. ¿Cuál es el bloque completo de acciones indicado?",
+      "options": [
+        "Continuar ventilación con mascarilla facial, compresiones 15:2 y mantener FiO2 al 21%",
+        "Intubar o mascarilla laríngea, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO",
+        "Administrar adrenalina endotraqueal inmediata y diferir las compresiones torácicas 60 segundos",
+        "Iniciar compresiones torácicas continuas sin pausas con mascarilla facial y colocar CPAP"
+      ],
+      "correct": 1,
+      "whyCorrect": "Con FC <60/min pese a las acciones correctivas, el algoritmo exige simultáneamente: intubar o mascarilla laríngea, compresiones coordinadas 3:1 con ventilaciones, oxígeno al 100% y acceso venoso umbilical o intraóseo.",
+      "pearl": "FC <60/min en el neonato: vía aérea avanzada + compresiones 3:1 + O2 100% + CVU/IO, todo junto, no por partes.",
+      "trap": "Usar relación 15:2 (la de adultos) o mascarilla facial sola en lugar de vía aérea avanzada.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <60/min? Sí Intubar o colocar mascarilla laríngea Compresiones torácicas Coordinar 3:1 con ventilaciones Oxígeno al 100% CVU o IO"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: en el neonato la relación es 3:1 (no 15:2), requiere vía aérea avanzada y FiO2 al 100%.",
+        "Correcta: vía aérea avanzada, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO, todo simultáneo.",
+        "No: las compresiones y la vía aérea avanzada preceden a la adrenalina, que se da por CVU o IO.",
+        "No: las compresiones se coordinan 3:1 con ventilaciones; el CPAP no aplica en bradicardia <60/min."
+      ]
+    },
+    {
+      "id": "ped-c97",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: adrenalina y causas reversibles (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido ya intubado, recibiendo compresiones torácicas coordinadas 3:1 con oxígeno al 100% y con catéter venoso umbilical instalado. Al reevaluar, la <span class='hy'>FC persiste en 45/min</span>. ¿Cuál es el paso siguiente exacto?",
+      "options": [
+        "Administrar adrenalina por vía CVU o IO cada 3-5 minutos; si la FC sigue <60/min, considerar hipovolemia y neumotórax",
+        "Administrar bicarbonato de sodio IV y repetir adrenalina cada 1-2 minutos",
+        "Suspender las compresiones 30 segundos para hacer radiografía de tórax antes de la adrenalina",
+        "Administrar atropina IV por CVU y cambiar la relación compresión-ventilación a 5:1"
+      ],
+      "correct": 0,
+      "whyCorrect": "El paso final del algoritmo ante FC persistente <60/min es adrenalina por CVU o IO cada 3-5 minutos y, si continúa <60/min, considerar dos causas reversibles: hipovolemia y neumotórax.",
+      "pearl": "Adrenalina neonatal: cada 3-5 min por CVU/IO; si no responde, pensar en hipovolemia o neumotórax.",
+      "trap": "Usar bicarbonato, atropina, o suspender compresiones para estudios de imagen antes de dar adrenalina.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Adrenalina por vía CVU o IO cada 3-5 minutos Si la FC sigue siendo <60/min: Considerar hipovolemia Considerar neumotórax"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: adrenalina cada 3-5 minutos por CVU o IO; si persiste <60/min, descartar hipovolemia y neumotórax.",
+        "No: la adrenalina se repite cada 3-5 minutos, no 1-2, y el bicarbonato no forma parte de este paso.",
+        "No: nunca se suspenden las compresiones ni se retrasa la adrenalina para esperar imágenes.",
+        "No: la atropina no está indicada en la bradicardia neonatal hipóxico-isquémica y la relación sigue siendo 3:1."
+      ]
+    },
+    {
+      "id": "ped-c98",
+      "topic": "Neonatología · Tabla de objetivo de SpO2 en la reanimación (AHA 2025)",
+      "difficulty": "residencia",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con pulsioxímetro colocado tras pinzamiento diferido del cordón de 60 segundos. El interno pregunta cuál es la <span class='hy'>meta de saturación al minuto 1</span> y cómo progresa la tabla AHA 2025. ¿Qué responde?",
+      "options": [
+        "La tabla inicia al minuto 1 con una meta de 60%-65% y sube 5 puntos porcentuales cada minuto hasta llegar a 95% en el minuto 10",
+        "En 2025 la tabla comienza a los 2 minutos (65%-70%) por el pinzamiento ≥60 s, sigue 3 min 70-75%, 4 min 75-80%, 5 min 80-85% y 10 min 85-95%",
+        "En 2025 la tabla comienza a los 2 minutos con una meta de 75%-80% y exige alcanzar al menos 95% antes de cumplirse el minuto 5",
+        "La tabla inicia a los 3 minutos con 70%-75% porque el pulsioxímetro no logra una lectura fiable antes de ese momento"
+      ],
+      "correct": 1,
+      "whyCorrect": "AHA 2025 modificó la tabla para que inicie a los 2 minutos (65%-70%), porque el pinzamiento diferido ≥60 s hace que no se obtenga lectura rutinaria al minuto 1.",
+      "pearl": "La tabla neonatal ya no empieza al minuto 1; ahora arranca a los 2 minutos por el pinzamiento diferido del cordón.",
+      "trap": "Usar la tabla antigua (minuto 1: 60-65%) o inventar metas de saturación más altas y más tempranas.",
+      "cita": [
+        {
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Tabla de objetivo de saturación de oxígeno",
+          "texto": "Tabla de objetivo de saturación de oxígeno 2 min 65%-70% 3 min 70%-75% 4 min 75%-80% 5 min 80%-85% 10 min 85%-95%"
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: esa era la tabla previa, que incluía el minuto 1 (60%-65%); ya no se usa.",
+        "Correcta: la tabla 2025 inicia a los 2 minutos (65%-70%) y sigue la progresión 3-4-5-10 min descrita.",
+        "No: esos umbrales son erróneos y provocarían hiperoxia innecesaria en los primeros minutos.",
+        "No: el pulsioxímetro sí puede leer antes, pero la tabla oficial 2025 inicia exactamente a los 2 minutos (65%-70%)."
+      ]
     }
   ],
   "fichas": [
