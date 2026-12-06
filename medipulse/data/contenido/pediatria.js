@@ -3102,6 +3102,48 @@ MP_CONTENIDO.agregar({
         "Correcta: relato cambiante + retraso en la consulta + mordedura humana son indicadores de maltrato; se documenta y se activa la ruta de protección.",
         "No: un relato cambiante o incongruente entre cuidadores es precisamente lo que debe hacer sospechar maltrato."
       ]
+    },
+    {
+      "id": "ped-c91",
+      "topic": "Neumología · NAC hospitalizada: antibiótico de primera línea",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 6 años, sano y con esquema de vacunación completo, es hospitalizado por neumonía adquirida en la comunidad con un derrame paraneumónico pequeño, sin signos de sepsis. El equipo discute el antibiótico parenteral de primera línea.",
+      "options": [
+        "Ceftriaxona parenteral, por su amplio espectro y mejor cobertura de S. pneumoniae resistente a penicilina",
+        "Vancomicina parenteral de entrada por el riesgo de S. aureus resistente a meticilina",
+        "Azitromicina parenteral como monoterapia, cubriendo también los atípicos desde el inicio",
+        "Ampicilina parenteral en dosis alta (300-400 mg/kg/día); la ceftriaxona se reserva para el no vacunado por completo"
+      ],
+      "correct": 3,
+      "whyCorrect": "La ampicilina parenteral en dosis alta (300-400 mg/kg/día) es el agente de elección en la mayoría de los pacientes hospitalizados, porque alcanza niveles séricos más altos y supera la resistencia neumocócica; S. pneumoniae sigue siendo el patógeno bacteriano más frecuente en este grupo. Las cefalosporinas de tercera generación se reservan para el niño con sepsis, vacunación parcial o nula, o menor de 6 meses. La vancomicina o la clindamicina se agregan solo cuando se busca cobertura de SARM, y la azitromicina sola no cubre al neumococo.",
+      "pearl": "Niño hospitalizado, bien vacunado, sin sepsis: ampicilina parenteral en dosis alta es la primera línea. Ceftriaxona: sepsis, vacunación incompleta o <6 meses. Vancomicina/clindamicina: solo si se busca SARM.",
+      "trap": "Elegir ceftriaxona por costumbre en todo niño hospitalizado, agregar vancomicina sin sospecha de SARM, o cubrir atípicos en monoterapia sin cubrir al neumococo.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Parenteral high-dose ampicillin (300-400mg/kg/d) monotherapy has been the agent of choice for most patients as ampicillin can reach higher serum levels and overcome pneumococcal resistance."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Additionally, third-generation cephalosporins should be considered empirical treatment in patients who present with sepsis, are partially immunized, unvaccinated, or children younger than 6 months of age."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Clindamycin and vancomycin are used when MRSA coverage is desired, though local resistance patterns should be considered."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "S. pneumoniae remains the leading bacterial pathogen in this population, although other pathogens such as Mycoplasma pneumoniae, Staphylococcus aureus, Streptococcus pyogenes, non-typeable H. influenzae and M. catarrhalis should be included in the differential in specific clinical settings."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: la ceftriaxona se reserva para el niño con sepsis, parcialmente vacunado, no vacunado o menor de 6 meses.",
+        "No: la vancomicina se agrega solo si se busca cobertura de SARM, no de entrada en este caso.",
+        "No: la azitromicina sola no cubre al neumococo, que sigue siendo el patógeno bacteriano más frecuente.",
+        "Correcta: ampicilina parenteral en dosis alta es la primera línea en el niño hospitalizado y bien vacunado."
+      ]
     }
   ],
   "fichas": [
