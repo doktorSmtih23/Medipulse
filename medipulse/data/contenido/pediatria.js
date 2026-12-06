@@ -3026,6 +3026,44 @@ MP_CONTENIDO.agregar({
         "No: ante sospecha de lesión de SNC en ≤24 meses, la tabla ACR indica serie esquelética aunque no haya fracturas visibles al examen físico.",
         "Correcta: sugestivo de maltrato aun sin lesiones cutáneas; se amplía el estudio con fondo de ojo y RM."
       ]
+    },
+    {
+      "id": "ped-c89",
+      "topic": "Maltrato infantil · Quemadura con patrón",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Niña de 18 meses es traída por una quemadura en ambos pies y el tercio distal de las piernas, bilateral y simétrica, con un límite horizontal nítido que respeta la rodilla, sin salpicaduras ni quemaduras en el tronco. La madre refiere que «se metió sola a la tina mientras la bañaba, se distrajo un momento». Al examen también se palpa una equimosis aislada en el pabellón auricular izquierdo.",
+      "options": [
+        "Quemadura en calcetín con bordes netos y equimosis auricular (TEN-4+): sugestivo de inmersión forzada; se amplía con serie esquelética",
+        "Aceptar el relato: es un mecanismo esperable de exploración en una niña de esta edad al meter los pies en agua caliente",
+        "Quemadura de bajo grado que no amerita ningún estudio adicional distinto al manejo local de la piel",
+        "La equimosis auricular aislada en una niña que ya camina no amerita evaluación adicional"
+      ],
+      "correct": 0,
+      "whyCorrect": "El patrón de quemadura bilateral, simétrico, en 'calcetín' y con bordes definidos es característico de inmersión forzada. Sumado a la equimosis auricular (hallazgo siempre considerado altamente sospechoso en la escala TEN-4 FACESp, independiente de la edad o el desarrollo motor del niño), el cuadro es sugestivo de maltrato. Ante sospecha de abuso sin lesiones neurológicas, óseas o viscerales aparentes en un paciente ≤24 meses, la tabla ACR 2023 indica serie esquelética completa además de la TC de cráneo simple.",
+      "pearl": "Quemadura simétrica, bilateral, en 'calcetín' o 'guante', con bordes netos: patrón de inmersión forzada. Una sola equimosis auricular siempre es sospechosa (TEN-4). Sospecha de abuso sin hallazgos neuro/óseos/viscerales evidentes ≤24 meses: serie esquelética + TC de cráneo.",
+      "trap": "Aceptar un mecanismo exploratorio espontáneo para un patrón característico de inmersión forzada, restar importancia a una equimosis auricular aislada por la edad, o limitarse al manejo local de la quemadura sin ampliar el estudio.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Quemaduras distribuidas simétricamente, zonas perineales/nalgas, patrón de «guante» o «calcetín» (inmersión forzada), bordes definidos que reproducen objeto caliente como cigarrillo."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 2, Escala TEN-4 FACESp",
+          "texto": "Ear (oreja): Hematomas o lesiones auriculares son altamente sospechosos."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 3, Recomendaciones de estudios imagenológicos según ACR 2023",
+          "texto": "Sospecha de abuso sin lesiones neurológicas, óseas o viscerales aparentes: ≤24 meses, serie esquelética completa + TC de cráneo simple."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "Correcta: patrón en calcetín + equimosis auricular (TEN-4+) sugieren inmersión forzada; se amplía con serie esquelética.",
+        "No: el patrón bilateral, simétrico y de bordes netos en calcetín es característico de inmersión forzada, no de exploración espontánea.",
+        "No: el hallazgo sugiere maltrato y amerita estudio de imagen (serie esquelética), no solo manejo local de la piel.",
+        "No: una equimosis auricular siempre es sospechosa (TEN-4), sin importar la edad o el desarrollo motor del niño."
+      ]
     }
   ],
   "fichas": [
