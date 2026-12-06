@@ -97,9 +97,11 @@ function subPestanas(v){
 const vistas = () => ({hoy:renderHoy, banco:renderBanco, tarjetas:renderHY, prog:renderProg, lib:renderLib, src:renderSrc, check:renderCheck, guide:renderGuide, mbe:renderMbe, new:renderNew, rep:renderRep, apuntes:renderApuntes, instalar:renderInstalar, ahorro:renderAhorro, estudio:renderEstudio, diag:renderDiag});
 document.addEventListener("click", e=>{ const g=e.target.closest("[data-go]"); if(g) go(g.dataset.go); });
 // Contadores de la cabecera con su nombre visible (en el celular no hay texto emergente).
+const ICONO_RACHA = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`;
+const ICONO_REPASO = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>`;
 function refreshChips(){
   const st = streak(), due = dueKeys().length;
-  $("#streakChip").innerHTML = `<b>🔥 ${st}</b><small>${st === 1 ? "día" : "días"}</small>`;
-  $("#dueChip").innerHTML = `<b>🔁 ${due}</b><small>${due === 1 ? "repaso" : "repasos"}</small>`;
+  $("#streakChip").innerHTML = `<b>${ICONO_RACHA} ${st}</b><small>${st === 1 ? "día" : "días"}</small>`;
+  $("#dueChip").innerHTML = `<b>${ICONO_REPASO} ${due}</b><small>${due === 1 ? "repaso" : "repasos"}</small>`;
 }
 const fmt = s => { s=Math.max(0,Math.round(s)); return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0"); };

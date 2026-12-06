@@ -69,6 +69,15 @@ main{padding:20px 0 24px}
 .kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
 .kpi span{font-size:12.5px;color:var(--muted)}
 .kpi.ok b{color:var(--ok)}
+#progKpis .kpi-hero{background:none;padding:0;display:flex;align-items:baseline;gap:10px}
+#progKpis .kpi-hero b{font-size:40px;color:var(--accent)}
+#progKpis .kpi-hero span{font-size:14px}
+#progKpis .kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+#progKpis .kpi-row .kpi-mini{background:none;padding:0;border-left:2px solid var(--border);padding-left:10px}
+#progKpis .kpi-row .kpi-mini b{font-size:17px}
+#progKpis .kpi-row .kpi-mini span{font-size:11.5px}
+.card.vacio{background:none;border:1px dashed var(--border);box-shadow:none;text-align:center;padding:22px 18px}
+.icono-chip{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-1px;margin-right:1px}
 .sess-head{display:flex;flex-direction:column;align-items:center;gap:10px}
 .sess-head h3{margin:0}
 .sess-badge{width:84px;height:84px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}
