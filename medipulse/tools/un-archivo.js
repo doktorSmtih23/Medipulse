@@ -54,9 +54,22 @@ const safeCss = s => s.replace(/<\/style/gi, "<\\/style");
 // en su parte del presupuesto: primero los casos completos (análisis de cada opción y cita) y, entre ellos,
 // los más recientes. El banco completo sigue en la app web.
 const PRESUPUESTO_CASOS = 500 * 1024, N_BASICAS = 4;
+// Recorte de prosa SOLO para el archivo único: no toca porOpcion ni cita (lo que prueban los tests de
+// contenido), así que nunca cambia si una pregunta es correcta. El banco fuente (data/contenido/*.js) queda
+// intacto; la app web siempre muestra whyCorrect/pearl/trap completos. Esto evita tener que acortar a mano
+// la prosa de los casos nuevos cada vez que el presupuesto de bytes se ajusta.
+const MAX_WHY = 220, MAX_PEARL = 140, MAX_TRAP = 140;
+function truncar(s, max) {
+  if (typeof s !== "string" || s.length <= max) return s;
+  return s.slice(0, max).replace(/\s+\S*$/, "") + "…";
+}
+function recortado(q) {
+  if (!q.whyCorrect && !q.pearl && !q.trap) return q;
+  return Object.assign({}, q, {whyCorrect: truncar(q.whyCorrect, MAX_WHY), pearl: truncar(q.pearl, MAX_PEARL), trap: truncar(q.trap, MAX_TRAP)});
+}
 let muestra = {n: 0, total: 0};
 function muestraDe(d) {
-  const cupo = PRESUPUESTO_CASOS / N_BASICAS, casos = d.casos || [];
+  const cupo = PRESUPUESTO_CASOS / N_BASICAS, casos = (d.casos || []).map(recortado);
   const orden = casos.map((q, i) => [q, i]).sort((a, b) => (+!!(b[0].porOpcion && b[0].cita) - +!!(a[0].porOpcion && a[0].cita)) || b[1] - a[1]);
   const dentro = new Set(); let usado = 0;
   for (const [q, i] of orden) { const b = Buffer.byteLength(JSON.stringify(q)); if (usado + b > cupo) continue; usado += b; dentro.add(i); }
