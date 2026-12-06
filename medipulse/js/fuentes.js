@@ -196,7 +196,7 @@ function renderLib(){
       }).join(""))
     : `<p class="muted small" style="margin:0">Aún no tienes documentos. Empieza con el PDF de una guía de práctica clínica o con tus apuntes de una rotación.</p>`);
   document.querySelectorAll("[data-src]").forEach(b=>b.onclick=()=>openSrc(b.dataset.src));
-  renderAiBox(); renderEspCard(); renderVigCard(); renderRepCard();
+  renderAiBox(); renderEspCard(); renderVigCard(); renderRepCard(); renderCmpBox();
   const cnt = {}; [...BUILTIN_Q, ...BUILTIN_F, ...HY_CARDS].forEach(x=>{ if (x.src) cnt[x.src] = (cnt[x.src]||0) + 1; });
   $("#bsCount").textContent = `(${SOURCES.length})`; $("#bsChecked").textContent = SOURCES_CHECKED;
   $("#builtinSrc").innerHTML = SOURCES.slice().sort((a,b)=>b.y-a.y || (cnt[b.id]||0)-(cnt[a.id]||0)).map(s=>`
@@ -204,6 +204,71 @@ function renderLib(){
       <div style="flex:1;min-width:0"><div class="small"><b>${esc(s.t)}</b></div><div class="xs muted">${esc(s.r)} · ${cnt[s.id]||0} ítems${s.k!=="book" && !s.norma?` · <a class="linkbtn" href="${pubmed(s.t)}" target="_blank" rel="noopener">PubMed</a>`:""}</div>${s.v?`<div class="xs" style="color:var(--warn);margin-top:2px">${esc(s.v)}</div>`:""}</div>
       <button class="btn" data-bsrc="${s.id}">Estudiar</button></div>`).join("");
   document.querySelectorAll("[data-bsrc]").forEach(b=>b.onclick=()=>studySource(b.dataset.bsrc));
+}
+
+// ---------- consenso: una sola sesión para varios artículos del mismo tema ----------
+const CMP_MAX_DOCS = 3, CMP_MAX_PAGINAS = 60, CMP_GUIA_MAX = 16;
+let cmpSel = [];
+const cmpPaginas = s => s.pages || 0;
+const cmpEsGuiaLarga = s => estTipoAuto(s) === "guia" && cmpPaginas(s) > CMP_GUIA_MAX;
+const cmpElegible = s => s.kind!=="pack" && !s.consenso;
+const cmpTotal = () => cmpSel.reduce((a, id) => { const s = S.sources.find(x => x.id === id); return a + (s ? cmpPaginas(s) : 0); }, 0);
+function renderCmpBox(){
+  const box = $("#cmpBox"); if (!box) return;
+  const docs = S.sources.filter(cmpElegible);
+  if (docs.length < 2) { box.innerHTML = ""; return; }
+  cmpSel = cmpSel.filter(id => docs.some(s => s.id === id));
+  const total = cmpTotal(), guias = cmpSel.map(id => docs.find(s => s.id === id)).filter(cmpEsGuiaLarga);
+  const puedeSesion = cmpSel.length >= 2 && cmpSel.length <= CMP_MAX_DOCS && total <= CMP_MAX_PAGINAS && !guias.length;
+  box.innerHTML = plegable("cmp", `<b>🔀 Varios documentos, un mismo tema</b>`, `
+    <p class="xs muted" style="margin:0">Marca hasta ${CMP_MAX_DOCS} artículos (máx. ${CMP_MAX_PAGINAS} págs.) y genera una sesión que compara lo que dicen. Las guías largas (>${CMP_GUIA_MAX} págs.) se estudian mejor solas.</p>
+    <div class="stack" style="gap:4px;margin-top:8px">${docs.map(s => { const larga = cmpEsGuiaLarga(s), marcado = cmpSel.includes(s.id);
+      return `<label class="row check" style="opacity:${larga?.5:1}"><input type="checkbox" data-cmp="${esc(s.id)}" ${marcado?"checked":""} ${larga?"disabled":""}>
+        <span class="small">${esc(s.title)} <span class="xs muted">· ${cmpPaginas(s)} págs${larga?" · larga":""}</span></span></label>`; }).join("")}</div>
+    <p class="xs muted" style="margin:6px 0 0">${cmpSel.length}/${CMP_MAX_DOCS} docs · ${total}/${CMP_MAX_PAGINAS} págs</p>
+    <div class="row" style="margin-top:8px">
+      <button class="btn sm" id="cmpGo" ${puedeSesion?"":"disabled"}>🔀 Sesión conjunta</button>
+      <button class="btn sm ghost" id="cmpPrompt" ${cmpSel.length?"":"disabled"}>📝 Prompt para tu IA</button>
+    </div>
+    <div id="cmpOut"></div>`);
+  box.querySelectorAll("[data-cmp]").forEach(c => c.onchange = () => {
+    const id = c.dataset.cmp;
+    if (c.checked) { if (cmpSel.length >= CMP_MAX_DOCS) { c.checked = false; return toast(`Máx. ${CMP_MAX_DOCS}.`); } cmpSel.push(id); }
+    else cmpSel = cmpSel.filter(x => x !== id);
+    renderCmpBox();
+  });
+  $("#cmpGo") && ($("#cmpGo").onclick = cmpCrearSesion);
+  $("#cmpPrompt") && ($("#cmpPrompt").onclick = cmpMostrarPrompt);
+}
+async function cmpCrearSesion(){
+  const docs = cmpSel.map(id => S.sources.find(x => x.id === id)).filter(Boolean);
+  if (docs.length < 2) return;
+  const bt = $("#cmpGo"); bt.disabled = true; bt.innerHTML = `<span class="spin"></span>`;
+  try {
+    const pages = [];
+    for (const s of docs) {
+      const rec = await getRec(s.id).catch(() => null);
+      pages.push(`=== INICIO: ${s.title} ===`);
+      (rec && rec.pages ? rec.pages : []).forEach(p => pages.push(p));
+      pages.push(`=== FIN: ${s.title} ===`);
+    }
+    const id = "m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+    const rec = {blob: null, pages}, chars = pages.reduce((a, p) => a + p.length, 0);
+    await idb.put(id, rec); recCache[id] = rec;
+    const titulo = "Consenso: " + docs.map(s => s.title).join(" + ");
+    agregarFuente({id, title: titulo.length > 120 ? titulo.slice(0, 117) + "…" : titulo, pages: pages.length, chars, added: Date.now(), recien: Date.now(), spec: docs[0].spec || "Medicina Interna", kind: "text", consenso: true});
+    save(); cmpSel = []; toast("Sesión creada ✓"); openSrc(id);
+  } catch(e) { toast("No se pudo crear: " + (e.message || e)); bt.disabled = false; bt.innerHTML = "🔀 Sesión conjunta"; }
+}
+function cmpMostrarPrompt(){
+  const docs = cmpSel.map(id => S.sources.find(x => x.id === id)).filter(Boolean);
+  if (!docs.length) return;
+  const lista = docs.map((s, i) => `${i+1}. ${s.title}`).join("\n");
+  const texto = `Preparo el examen de residencia. Analiza estos documentos sobre el mismo tema:\n${lista}\n\nEntrégame UN SOLO documento (PDF si puedes) con: 1) Identificación de cada uno (título, autor/sociedad, año). 2) Qué cambió frente a una versión anterior. 3) Coincidencias entre todos. 4) Diferencias, con cita y página de cada uno. 5) Recomendaciones fuertes/alta evidencia (según su propia escala: COR/LOE, GRADE, NICE…), con cita y página. 6) Recomendaciones débiles, condicionales o que hacen daño sin matices, con cita y página. 7) Cifras y umbrales duros (dosis, cortes, tiempos), con cita y página. 8) Qué debe actualizar quien ya conocía el tema.\n\nQue el resultado sea un PDF que pueda volver a subir a mi app de estudio.`;
+  $("#cmpOut").innerHTML = `<div class="stack" style="margin-top:8px"><textarea id="cmpPromptTxt" rows="10" readonly style="font-size:12px">${esc(texto)}</textarea>
+    <div class="row"><button class="btn sm" id="cmpCopiar">📋 Copiar</button></div>
+    <p class="xs muted" style="margin:0">Pégalo en tu IA con los documentos. El PDF que te dé, súbelo con «📋 Pegar texto».</p></div>`;
+  $("#cmpCopiar").onclick = () => { try { navigator.clipboard.writeText(texto).then(() => toast("Prompt copiado ✓"), () => toast("No se pudo copiar")); } catch(e) { toast("No se pudo copiar"); } };
 }
 
 function renderAiBox(){
