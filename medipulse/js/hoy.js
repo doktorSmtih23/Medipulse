@@ -210,7 +210,7 @@ function relPregunta(){
 function renderRelampago(){
   const box = $("#relCard"), q = relPregunta(); box.hidden = !q; if (!q) return;
   const o = relHoy.o, hecho = o != null, ok = o === q.correct;
-  box.innerHTML = `<div class="rota-k"><b>⚡ PREGUNTA RELÁMPAGO</b><span class="muted">${esc(q.specialty)}</span></div>
+  box.innerHTML = `<div class="rota-k"><b>⚡ Pregunta relámpago</b><span class="muted">${esc(q.specialty)}</span></div>
     <p class="vignette rel-v">${sanitizeVig(q.vignette)}</p>
     <div class="rel-ops">${q.options.map((x, i) => `<button class="rel-op${hecho && i === q.correct ? " ok" : ""}${hecho && i === o && !ok ? " bad" : ""}" data-rel="${i}" ${hecho ? "disabled" : ""}><b>${"ABCDE"[i]}</b> ${esc(x)}</button>`).join("")}</div>
     ${hecho ? `<p class="small rel-fb ${ok ? "ok" : "bad"}"><b>${ok ? "✓ Correcto." : `✗ Era la ${"ABCDE"[q.correct]}. Vuelve en tu repaso.`}</b> ${esc(q.whyCorrect || "")}</p>` : `<p class="xs muted" style="margin:8px 0 0">Responde con un toque: cuenta como cualquier caso.</p>`}`;
@@ -234,7 +234,7 @@ function renderSemana(st){
   const fila = (t, va, vb, fl) => `<div class="sem-f"><span>${t}</span><b>${va}</b><span class="muted">${hayAntes ? vb : "—"}</span>${hayAntes ? fl : "<span></span>"}</div>`;
   const dias = [...Array(7)].map((_, i) => { const d = new Date(Date.now() - (6 - i) * DAY), x = S.log[todayKey(d)];
     return {ini: d.toLocaleDateString("es", {weekday: "narrow"}).toUpperCase(), on: !!(x && (x.sec > 0 || x.q > 0 || x.c > 0)), hoy: i === 6}; });
-  $("#semCard").innerHTML = `<div class="rota-k"><b>📅 TU SEMANA</b><span class="muted">últimos 7 días</span></div>
+  $("#semCard").innerHTML = `<div class="rota-k"><b>📅 Tu semana</b><span class="muted">últimos 7 días</span></div>
     <div class="sem-f sem-cab"><span></span><span>Esta</span><span>Anterior</span><span></span></div>
     ${fila("⏱️ Minutos", Math.round(a.sec / 60), Math.round(b.sec / 60), flechaDe(a.sec / 60, b.sec / 60, 5))}
     ${fila("🩺 Casos", a.q, b.q, flechaDe(a.q, b.q, 3))}
@@ -246,7 +246,7 @@ function renderSemana(st){
 }
 function renderReto(){
   const w = weakestSpec();
-  $("#retoCard").innerHTML = `<div class="rota-k"><b>⏱️ RETO DE 3 MINUTOS</b><span class="muted">contra el reloj</span></div>
+  $("#retoCard").innerHTML = `<div class="rota-k"><b>⏱️ Reto de 3 minutos</b><span class="muted">contra el reloj</span></div>
     <p class="reto-t">3 casos de <b>${esc(w)}</b> en 3 minutos.</p>
     <p class="xs muted" style="margin:0 0 10px">Como en el examen: sin pistas y con el reloj corriendo. Al final ves cuáles fallaste y por qué.</p>
     <button class="btn primary" id="doReto">Aceptar el reto</button>`;

@@ -501,7 +501,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 @keyframes latido{0%,100%{transform:scale(1)}15%{transform:scale(1.45)}30%{transform:scale(1)}45%{transform:scale(1.25)}}
 .pulso-pie{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px}.pulso-pie b{color:var(--text)}
 .pulso-datos{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}.pulso-datos b{color:var(--text)}
-.sig-k{margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sig-k{margin:0 0 6px;font-size:14px;font-weight:700;color:var(--muted)}
 .seguir{width:100%;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,var(--go),color-mix(in srgb,var(--go) 80%,#000));color:#fff;text-align:left;box-shadow:0 6px 18px color-mix(in srgb,var(--go) 30%,transparent);transition:transform .15s,box-shadow .15s}
 .seguir:hover{box-shadow:0 8px 22px color-mix(in srgb,var(--go) 38%,transparent)}
 .seguir:active{transform:scale(.98)}
@@ -518,7 +518,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 .rota-dots{display:flex;justify-content:center;gap:8px;margin-top:8px}
 .rota-dots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:var(--border);transition:width .2s,background .2s}
 .rota-dots button.on{width:22px;background:var(--accent)}
-.rota-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;align-items:center;flex-wrap:wrap}.rota-k b{letter-spacing:.08em;font-size:11.5px}
+.rota-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;align-items:center;flex-wrap:wrap}.rota-k b{font-size:13px}
 .rel-v{font-size:14.5px;margin:8px 0}
 .rel-ops{display:grid;gap:6px}
 .rel-op{text-align:left;border:1px solid var(--border);background:var(--subtle);border-radius:12px;padding:9px 12px;font-size:14px;color:var(--text)}

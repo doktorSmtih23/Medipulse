@@ -33,7 +33,7 @@ test("recuadro que cambia: 4 recuadros con sus puntos; los puntos llevan a cada 
   await expect(page.locator("#rotaDots button.on")).toHaveCount(1);
   await page.click('#rotaDots [data-rota="3"]');
   await expect(page.locator('#rotaDots [data-rota="3"]')).toHaveClass(/on/);
-  await expect(page.locator("#retoCard")).toContainText("RETO DE 3 MINUTOS");
+  await expect(page.locator("#retoCard")).toContainText("Reto de 3 minutos");
   await page.click("#doReto");
   await expect(page.locator("#sessBody")).toBeVisible();
   expect(await page.evaluate(() => [sess.stages[0].items.length, sess.stages[0].limit, sess.stages[0].exam])).toEqual([3, 180, true]);
