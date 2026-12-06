@@ -2984,6 +2984,48 @@ MP_CONTENIDO.agregar({
         "No: el estudio de control recomendado es repetir la serie esquelética, no la gammagrafía de inmediato.",
         "No: el control se hace a los 10-14 días, no a los 3 meses."
       ]
+    },
+    {
+      "id": "ped-c88",
+      "topic": "Maltrato infantil · Trauma craneal abusivo",
+      "difficulty": "residencia",
+      "src": "udea_ped26",
+      "vignette": "Lactante de 4 meses consulta por un episodio de hipotonía seguido de una convulsión, sin antecedente de trauma referido por los cuidadores. Al examen físico no se palpan hematomas ni lesiones en piel. La TC de cráneo simple muestra colecciones subdurales bilaterales de diferentes densidades, sin fractura craneal. El equipo discute si el examen cutáneo normal permite excluir el maltrato antes de ampliar el estudio.",
+      "options": [
+        "El examen cutáneo sin hematomas en piel descarta el trauma craneal abusivo; no se requieren más estudios",
+        "El hallazgo sugiere coagulopatía (hemofilia, púrpura trombocitopénica); se difiere la sospecha de maltrato hasta descartarla",
+        "Con hematomas subdurales ya documentados, no se requiere serie esquelética si no hay fracturas visibles al examen físico",
+        "Sugestivo de trauma craneal abusivo aun sin lesiones cutáneas, infrecuentes en este mecanismo; se amplía con fondo de ojo y RM"
+      ],
+      "correct": 3,
+      "whyCorrect": "Las colecciones subdurales de diferentes densidades son un hallazgo altamente sugestivo de trauma craneal abusivo, y la ausencia de lesiones cutáneas no lo descarta: las marcas por presión en tórax o extremidades son infrecuentes en este mecanismo. Ante sospecha de lesión del SNC en un lactante ≤24 meses, la tabla ACR 2023 indica serie esquelética completa además de la TC de cráneo, independientemente de los hallazgos del examen físico cutáneo, y puede ser apropiado ampliar con RM simple cerebral y de columna (que valora trombosis de venas puente, hematomas crónicos y lesiones ligamentarias cervicales) y fondo de ojo. Los diferenciales hematológicos se evalúan en paralelo, no en lugar de la sospecha de maltrato.",
+      "pearl": "Hematomas subdurales de distintas densidades + ausencia de lesiones cutáneas no descarta trauma craneal abusivo: las marcas por presión son infrecuentes en este mecanismo. Sospecha de lesión de SNC en ≤24 meses: serie esquelética completa + TC de cráneo, aunque el examen cutáneo sea normal.",
+      "trap": "Asumir que un examen cutáneo normal excluye el maltrato, diferir la sospecha hasta descartar coagulopatía, u omitir la serie esquelética por no haber fracturas visibles al examen físico.",
+      "cita": [
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Las fracturas de cráneo múltiples, bilaterales o que cruzan suturas, así como los hematomas subdurales de diferentes densidades, son hallazgos altamente sugestivos."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Ausencia o escasas lesiones cutáneas externas, dado que las marcas por presión en tórax o extremidades son infrecuentes."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 3, Recomendaciones de estudios imagenológicos según ACR 2023",
+          "texto": "Sospecha de lesión del sistema nervioso central (SNC): ≤24 meses, serie esquelética completa + TC de cráneo simple. Puede ser apropiado realizar RM simple cerebral y de columna completa."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
+          "texto": "Trastornos hematológicos: hemofilia, púrpura trombocitopénica idiopática."
+        }
+      ],
+      "verificado": "2026-12-06",
+      "porOpcion": [
+        "No: las marcas por presión en tórax o extremidades son infrecuentes en el trauma craneal abusivo; su ausencia no lo descarta.",
+        "No: los diferenciales hematológicos se evalúan en paralelo, no en lugar de la sospecha de maltrato.",
+        "No: ante sospecha de lesión de SNC en ≤24 meses, la tabla ACR indica serie esquelética aunque no haya fracturas visibles al examen físico.",
+        "Correcta: sugestivo de maltrato aun sin lesiones cutáneas; se amplía el estudio con fondo de ojo y RM."
+      ]
     }
   ],
   "fichas": [
