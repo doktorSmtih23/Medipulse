@@ -2888,21 +2888,25 @@ MP_CONTENIDO.agregar({
       "topic": "Maltrato infantil · Fracturas costales posteriores",
       "difficulty": "residencia",
       "src": "udea_ped26",
-      "vignette": "Lactante de 6 meses, hijo de madre adolescente, consulta por tos. En la radiografía de tórax solicitada por el cuadro respiratorio se hallan de manera incidental <span class='hy'>múltiples fracturas costales posteriores bilaterales</span>, unas con callo óseo denso y otras con línea de fractura nítida sin callo. Los cuidadores refieren que hace unas semanas lo sostuvieron con fuerza por el tórax porque «se resbalaba de los brazos». ¿Cuál es la interpretación correcta?",
+      "vignette": "Lactante de 6 meses consulta por tos. En la radiografía de tórax solicitada por el cuadro respiratorio se hallan de manera incidental <span class='hy'>múltiples fracturas costales posteriores bilaterales</span>, unas con callo óseo denso y otras con línea de fractura nítida, sin callo. Los cuidadores refieren que el parto fue instrumentado con fórceps y que «desde el nacimiento ya sabían que tenía unas costillas rotas», sin haber consultado antes. ¿Cuál es la interpretación correcta?",
       "options": [
-        "El mecanismo referido (sostenerlo con fuerza por el tórax al cargarlo) explica el hallazgo; no amerita estudio adicional",
+        "Las fracturas corresponden a secuelas del parto instrumentado hace 6 meses; no amerita estudio adicional",
         "Patognomónico de maltrato hasta demostrar lo contrario, por su localización posterior y los distintos estadios de curación",
         "Sugiere osteogénesis imperfecta tipo I; se solicita colágeno tipo I antes de sospechar maltrato",
         "Secuela esperada de compresiones torácicas por una reanimación cardiopulmonar reciente"
       ],
       "correct": 1,
-      "whyCorrect": "La fuerza que ejerce un cuidador al sostener a un lactante, incluso con firmeza, no alcanza el umbral biomecánico necesario para fracturar costillas; ese tipo de relato es, de hecho, la explicación que suelen ofrecer los cuidadores y no debe aceptarse sin más. Las fracturas costales anteriores o anterolaterales sí pueden verse por RCP en niños mayores, pero las posteriores, múltiples o en diferentes estadios de evolución, deben interpretarse como patognomónicas de maltrato hasta demostrar lo contrario, independientemente del relato. La osteogénesis imperfecta es un diferencial real, pero no cambia la conducta inicial: se activa la ruta de protección mientras el equipo interdisciplinario la descarta.",
-      "pearl": "Fractura costal posterior, sin antecedente de trauma o RCP, en distintos estadios de curación: patognomónica de maltrato hasta demostrar lo contrario, aunque el cuidador ofrezca una explicación mecánica cotidiana.",
-      "trap": "Aceptar el relato del cuidador (sostenerlo con fuerza al cargarlo) como explicación suficiente, o dejarse desviar por un diferencial real (osteogénesis imperfecta) o por un mecanismo que no aplica (RCP no explica fracturas posteriores), para no activar la ruta de protección.",
+      "whyCorrect": "Una fractura costal del parto, ocurrida hace 6 meses, ya estaría remodelada (restauración de la continuidad cortical y desaparición de la línea de fractura en más de 21 días); la fractura con línea nítida y sin callo que se describe corresponde a fase aguda (0 a 7 días), lo que descarta el origen obstétrico referido. Junto con la localización posterior y los distintos estadios de curación, el hallazgo debe interpretarse como patognomónico de maltrato hasta demostrar lo contrario. La osteogénesis imperfecta es un diferencial real, pero no cambia la conducta inicial: se activa la ruta de protección mientras el equipo interdisciplinario la descarta.",
+      "pearl": "Fractura costal posterior en distintos estadios de curación, con al menos una en fase aguda meses después de un parto: el relato obstétrico no explica la cronología. Patognomónica de maltrato hasta demostrar lo contrario.",
+      "trap": "Aceptar el relato obstétrico sin aplicar la cronología radiográfica (una fractura de hace 6 meses ya estaría remodelada), o dejarse desviar por un diferencial real (osteogénesis imperfecta) o por un mecanismo que no aplica (RCP no explica fracturas posteriores), para no activar la ruta de protección.",
       "cita": [
         {
           "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
           "texto": "Las fracturas anteriores o anterolaterales pueden observarse en etapas avanzadas del proceso de abuso o en lesiones por reanimación cardiopulmonar (RCP) en niños mayores, pero las fracturas costales posteriores, múltiples o en diferentes estadios de evolución deben interpretarse como patognomónicas de maltrato hasta demostrar lo contrario."
+        },
+        {
+          "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos · Tabla 5, Hallazgos radiográficos según tiempo de evolución",
+          "texto": "Fase aguda: línea de fractura nítida, sin evidencia de callo óseo, 0-7 días. (…) Remodelación: restauración de la continuidad cortical y desaparición progresiva de la línea de fractura, >21 días."
         },
         {
           "donde": "Maltrato físico infantil: aspectos clínicos, epidemiológicos e imagenológicos",
@@ -2911,7 +2915,7 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-12-06",
       "porOpcion": [
-        "No: sostener con fuerza a un lactante al cargarlo no alcanza la fuerza biomecánica necesaria para fracturar costillas; es la explicación típica que ofrecen los cuidadores.",
+        "No: una fractura del parto, hace 6 meses, ya estaría remodelada; la fractura en fase aguda no encaja con ese relato.",
         "Correcta: patognomónica de maltrato por localización posterior y estadios de curación distintos; se activa la ruta de protección.",
         "No: la osteogénesis imperfecta es un diferencial real, pero no reemplaza la sospecha inicial ni la ruta de protección.",
         "No: la RCP explica fracturas costales anteriores o anterolaterales, no las posteriores."
