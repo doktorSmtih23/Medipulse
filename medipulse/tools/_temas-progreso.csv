@@ -115,3 +115,54 @@ ort-c28,Ortopedia y Traumatología,Luxaciones,enfermedad
 ort-c29,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
 ort-c30,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
 ort-c31,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+gin-c09,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c16,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c28,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c29,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c30,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c32,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c33,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c40,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c41,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c42,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c43,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+4,Ginecología,Preeclampsia / trastornos hipertensivos del embarazo,enfermedad
+gin-c05,Ginecología,Preeclampsia / trastornos hipertensivos del embarazo,enfermedad
+12,Ginecología,Hemorragia posparto,enfermedad
+gin-c19,Ginecología,Hemorragia posparto,enfermedad
+gin-c20,Ginecología,Hemorragia posparto,enfermedad
+18,Ginecología,Hemorragia del 1er trimestre,enfermedad
+gin-c17,Ginecología,Hemorragia del 1er trimestre,enfermedad
+gin-c18,Ginecología,Hemorragia del 1er trimestre,enfermedad
+25,Ginecología,Hemorragia del 3er trimestre (placenta previa),enfermedad
+gin-c01,Ginecología,Hemorragia del 3er trimestre (placenta previa),enfermedad
+gin-c02,Ginecología,Oligohidramnios,enfermedad
+gin-c03,Ginecología,Hiperprolactinemia,enfermedad
+gin-c04,Ginecología,Pérdida gestacional recurrente (SAF),enfermedad
+gin-c06,Ginecología,Corioamnionitis,enfermedad
+gin-c07,Ginecología,Endometriosis,enfermedad
+gin-c08,Ginecología,Depresión posparto,enfermedad
+gin-c10,Ginecología,Preservación de la fertilidad,concepto
+gin-c11,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c12,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c13,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c14,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c15,Ginecología,Distocia del 2º periodo del parto,enfermedad
+gin-c21,Ginecología,Masa anexial / cáncer de ovario,enfermedad
+gin-c22,Ginecología,Anticoncepción,concepto
+gin-c23,Ginecología,Anticoncepción,concepto
+gin-c24,Ginecología,Trauma del suelo pélvico posparto,enfermedad
+gin-c25,Ginecología,Tamizaje de cáncer (mama/cuello uterino),tamizaje/prevención
+gin-c31,Ginecología,Tamizaje de cáncer (mama/cuello uterino),tamizaje/prevención
+gin-c26,Ginecología,Tromboembolismo venoso en el embarazo,enfermedad
+gin-c27,Ginecología,Terapia hormonal (afirmación de género / menopausia),enfermedad
+gin-c44,Ginecología,Terapia hormonal (afirmación de género / menopausia),enfermedad
+gin-c34,Ginecología,Ruptura prematura de membranas pretérmino,enfermedad
+gin-c35,Ginecología,Parto pretérmino: neuroprotección fetal,enfermedad
+gin-c36,Ginecología,Infecciones vaginales (Trichomonas/vaginosis),enfermedad
+gin-c37,Ginecología,Infecciones vaginales (Trichomonas/vaginosis),enfermedad
+gin-c38,Ginecología,Sangrado uterino anormal,enfermedad
+gin-c39,Ginecología,Sangrado uterino anormal,enfermedad
+gin-c45,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
+gin-c46,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
+gin-c47,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
