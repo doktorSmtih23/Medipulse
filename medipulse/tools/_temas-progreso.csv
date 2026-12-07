@@ -36,3 +36,20 @@ tox-c13,Toxicología,Intoxicación por carbamatos,fármaco/tóxico
 tox-c14,Toxicología,Intoxicación por anticolinérgicos,fármaco/tóxico
 tox-c15,Toxicología,Intoxicación por benzodiacepinas,fármaco/tóxico
 tox-c16,Toxicología,Intoxicación por antidepresivos tricíclicos,fármaco/tóxico
+uro-c01,Urología,Litiasis urinaria,enfermedad
+uro-c02,Urología,Litiasis urinaria,enfermedad
+uro-c03,Urología,Litiasis urinaria,enfermedad
+uro-c04,Urología,Litiasis urinaria,enfermedad
+uro-c05,Urología,Litiasis urinaria,enfermedad
+uro-c06,Urología,Litiasis urinaria,enfermedad
+uro-c07,Urología,Litiasis urinaria,enfermedad
+uro-c08,Urología,Litiasis urinaria,enfermedad
+uro-c09,Urología,Litiasis urinaria,enfermedad
+uro-c10,Urología,Litiasis urinaria,enfermedad
+uro-c11,Urología,Prostatitis bacteriana (aguda o crónica),enfermedad
+uro-c12,Urología,Prostatitis bacteriana (aguda o crónica),enfermedad
+uro-c13,Urología,IVU,enfermedad
+uro-c14,Urología,IVU,enfermedad
+uro-c15,Urología,IVU,enfermedad
+uro-c16,Urología,IVU,enfermedad
+uro-c17,Urología,Tamizaje de cáncer de próstata,tamizaje/prevención
