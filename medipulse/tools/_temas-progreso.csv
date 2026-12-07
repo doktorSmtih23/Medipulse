@@ -53,3 +53,30 @@ uro-c14,Urología,IVU,enfermedad
 uro-c15,Urología,IVU,enfermedad
 uro-c16,Urología,IVU,enfermedad
 uro-c17,Urología,Tamizaje de cáncer de próstata,tamizaje/prevención
+sp-19,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-20,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c01,Epidemiología y Estadística,SCA,enfermedad
+sp-c02,Epidemiología y Estadística,Hipertensión arterial,enfermedad
+sp-c03,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-c04,Epidemiología y Estadística,Sesgos y confusión,concepto
+sp-c05,Epidemiología y Estadística,Sesgos y confusión,concepto
+sp-c06,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c07,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-c08,Epidemiología y Estadística,Interpretación de resultados de ensayos clínicos,concepto
+sp-c09,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c10,Epidemiología y Estadística,TEP,enfermedad
+sp-c11,Epidemiología y Estadística,TEP,enfermedad
+sp-c12,Epidemiología y Estadística,TEP,enfermedad
+sp-c13,Epidemiología y Estadística,TEP,enfermedad
+sp-c14,Epidemiología y Estadística,SCA,enfermedad
+sp-c15,Epidemiología y Estadística,SCA,enfermedad
+sp-c16,Epidemiología y Estadística,SCA,enfermedad
+sp-c17,Epidemiología y Estadística,SCA,enfermedad
+sp-c18,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c19,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c20,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c21,Epidemiología y Estadística,TEP,enfermedad
+sp-c22,Epidemiología y Estadística,Sepsis,enfermedad
+sp-c23,Epidemiología y Estadística,Sepsis,enfermedad
+sp-c24,Epidemiología y Estadística,ACV,enfermedad
+sp-c25,Epidemiología y Estadística,Hipertensión arterial,enfermedad
