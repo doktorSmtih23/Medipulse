@@ -113,33 +113,45 @@ function answerQ(q, o, exam, c){
     contarCaso(q.specialty, ok);
     ri = registrarRespuesta(q, o, ok, false, c); save(); }
   sess.results.push({t:"q",id:q.id,ok,ri,c:c||undefined});
-  $("#opts").classList.add("done"); $(".vignette").classList.add("hints"); $("#skipRow") && $("#skipRow").remove();
-  document.querySelectorAll("#opts .opt").forEach((b,i)=>{ b.disabled=true; if(i===q.correct) b.classList.add("right"); else if(i===o) b.classList.add("wrong"); });
-  $("#fbBox").innerHTML = `
-    <div class="stack" style="margin-top:14px">
-      <div class="xs muted">Tema: <b>${esc(q.topic || "Caso clínico")}</b>${q.area ? ` · Área: ${esc(q.area)}` : ""}</div>
-      <div class="fb ${ok?"ok":"bad"}"><h4>${ok?"✓ Correcto":"✗ Incorrecto"}</h4><div>${esc(q.whyCorrect)}</div>
-        ${cl && cl.msg ? `<div class="fbpie audnota ${cl.k}"><b>${cl.t}.</b> ${esc(cl.msg)}</div>` : !ok && !prueba ? `<div class="fbpie">↻ Volverá en tu repaso.</div>` : ""}</div>
-      ${ok || prueba ? "" : motivoHTML(ri)}
-      ${porOpcionHTML(q, o)}
-      ${q.pearl ? `<div class="note pearl"><b>💎 Perla:</b> ${esc(q.pearl)}</div>` : ""}
-      ${q.trap ? `<div class="note trap" style="white-space:pre-line"><b>⚠️ Trampa:</b> ${esc(q.trap)}</div>` : ""}
-      ${srcLine(q)}
-      ${enfoqueTrasResponder(q)}
-      ${prueba ? `<div class="note xs" style="margin:0">▶ Era una prueba de tu versión: no se guardó ni cuenta en tu progreso.</div>` : ""}
-      <div ${prueba ? "hidden" : ""}><div class="acciones-caso"><button class="btn sm ghost" id="repBtn" title="¿Error o dato desactualizado? Repórtalo">🚩 Reportar error</button><button class="btn sm ghost" id="fixBtn">✏️ Corregir</button><button class="btn sm ghost" id="verBtn">📝 Mi versión</button><button class="btn sm ghost" id="archBtn">🗄️ Archivar</button></div><div id="repBox"></div><div id="fixBox"></div></div>
-      <button class="btn primary block" id="nextBtn">${prueba ? "← Volver a editar" : "Siguiente →"}</button>
-    </div>`;
+  // Pinta la tarjeta con lo que haya en q en ese momento: se vuelve a llamar tras una corrección,
+  // para que el cambio se vea sin salir de la pregunta ni repetir la calificación.
+  function pintarFb(){
+    $(".vignette").innerHTML = sanitizeVig(q.vignette);
+    $("#opts").classList.add("done"); $(".vignette").classList.add("hints"); $("#skipRow") && $("#skipRow").remove();
+    document.querySelectorAll("#opts .opt").forEach((b,i)=>{ b.disabled=true; b.classList.remove("right","wrong");
+      b.querySelector("span:last-child").textContent = q.options[i]; if(i===q.correct) b.classList.add("right"); else if(i===o) b.classList.add("wrong"); });
+    $("#fbBox").innerHTML = `
+      <div class="stack" style="margin-top:14px">
+        <div class="xs muted">Tema: <b>${esc(q.topic || "Caso clínico")}</b>${q.area ? ` · Área: ${esc(q.area)}` : ""}</div>
+        <div class="fb ${ok?"ok":"bad"}"><h4>${ok?"✓ Correcto":"✗ Incorrecto"}</h4><div>${esc(q.whyCorrect)}</div>
+          ${cl && cl.msg ? `<div class="fbpie audnota ${cl.k}"><b>${cl.t}.</b> ${esc(cl.msg)}</div>` : !ok && !prueba ? `<div class="fbpie">↻ Volverá en tu repaso.</div>` : ""}</div>
+        ${ok || prueba ? "" : motivoHTML(ri)}
+        ${porOpcionHTML(q, o)}
+        ${q.pearl ? `<div class="note pearl"><b>💎 Perla:</b> ${esc(q.pearl)}</div>` : ""}
+        ${q.trap ? `<div class="note trap" style="white-space:pre-line"><b>⚠️ Trampa:</b> ${esc(q.trap)}</div>` : ""}
+        ${srcLine(q)}
+        ${enfoqueTrasResponder(q)}
+        ${prueba ? `<div class="note xs" style="margin:0">▶ Era una prueba de tu versión: no se guardó ni cuenta en tu progreso.</div>` : ""}
+        <div ${prueba ? "hidden" : ""}><div class="acciones-caso"><button class="btn sm ghost" id="markBtn" title="Guárdala para revisarla después, sin salir de aquí">🔖 Marcar para revisión</button><button class="btn sm ghost" id="repBtn" title="¿Error o dato desactualizado? Repórtalo">🚩 Reportar error</button><button class="btn sm ghost" id="fixBtn">✏️ Corregir</button><button class="btn sm ghost" id="verBtn">📝 Mi versión</button><button class="btn sm ghost" id="archBtn">🗄️ Archivar</button></div><div id="repBox"></div><div id="fixBox"></div></div>
+        <button class="btn primary block" id="nextBtn">${prueba ? "← Volver a editar" : "Siguiente →"}</button>
+      </div>`;
+    $("#markBtn").onclick = ()=>{
+      if (reportarRapido("q"+q.id, "Distractores poco plausibles o muy fáciles")) {
+        $("#markBtn").replaceWith(Object.assign(document.createElement("span"), {className: "xs muted archivado", textContent: "🔖 Marcada: la revisas en Fuentes → Reportes."}));
+      } else toast("Ya estaba marcada.");
+    };
+    $("#repBtn").onclick = ()=>openReportForm("q"+q.id, $("#repBox"));
+    $("#fixBtn").onclick = ()=>openCorregir("q", q, $("#fixBox"), nq => { q = nq; pintarFb(); });
+    $("#verBtn").onclick = ()=>{ if (confirmLeave()) { go("new"); editarCaso(q); } };
+    $("#archBtn").onclick = ()=>{ archivar("q"+q.id); olvidarRepaso("q"+q.id); rebuild(); save(); refreshChips();
+      $("#archBtn").replaceWith(Object.assign(document.createElement("span"), {className: "xs muted archivado", textContent: "🗄️ Archivado: no volverá a salir. Lo restauras en Casos, al final de la lista."})); };
+    $("#nextBtn").onclick=()=>{ if (prueba) return terminarPrueba(); sess.i++; renderItem(); };
+    $("#nextBtn").focus({preventScroll:true});
+  }
+  pintarFb();
   // La explicación queda debajo de las opciones: se sube para que se vea sin adivinar que hay que bajar.
   requestAnimationFrame(() => { const r = $("#fbBox").getBoundingClientRect();
     if (r.top > innerHeight * .55) scrollBy({top: r.top - innerHeight * .4, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
-  $("#repBtn").onclick = ()=>openReportForm("q"+q.id, $("#repBox"));
-  $("#fixBtn").onclick = ()=>openCorregir("q", q, $("#fixBox"));
-  $("#verBtn").onclick = ()=>{ if (confirmLeave()) { go("new"); editarCaso(q); } };
-  $("#archBtn").onclick = ()=>{ archivar("q"+q.id); olvidarRepaso("q"+q.id); rebuild(); save(); refreshChips();
-    $("#archBtn").replaceWith(Object.assign(document.createElement("span"), {className: "xs muted archivado", textContent: "🗄️ Archivado: no volverá a salir. Lo restauras en Casos, al final de la lista."})); };
-  $("#nextBtn").onclick=()=>{ if (prueba) return terminarPrueba(); sess.i++; renderItem(); };
-  $("#nextBtn").focus({preventScroll:true});
 }
 
 // Confianza en la práctica: se pregunta al elegir la opción y antes de ver la respuesta. Se apaga con

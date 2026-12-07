@@ -1,7 +1,15 @@
 // ===================================================================
 // REPORTES DE PREGUNTAS
 // ===================================================================
-const REP_REASONS = ["La guía cambió o el dato está desactualizado", "Punto de corte o dato numérico dudoso", "Dos opciones parecen correctas", "La respuesta marcada es incorrecta", "Error de redacción"];
+const REP_REASONS = ["La guía cambió o el dato está desactualizado", "Punto de corte o dato numérico dudoso", "Dos opciones parecen correctas", "La respuesta marcada es incorrecta", "Error de redacción", "Distractores poco plausibles o muy fáciles"];
+// Marcado de un toque desde la sesión: guarda el reporte sin abrir ningún formulario ni salir de la pregunta.
+// Si ya había un reporte abierto para este ítem, no duplica: devuelve false y quien llama avisa que ya estaba marcado.
+function reportarRapido(key, reason){
+  if (S.reports.some(r=>r.key===key && r.status==="open")) return false;
+  S.reports.push({id: "r"+Date.now().toString(36), key, at: Date.now(), reason, comment: "", status: "open"});
+  save();
+  return true;
+}
 function openReportForm(key, box){
   if (!box) return;
   if (box.innerHTML) { box.innerHTML = ""; return; }
