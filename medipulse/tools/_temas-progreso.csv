@@ -1,9 +1,22 @@
-id,especialidad,tema
-psq-c01,Psiquiatría,Estrés postraumático
-psq-c02,Psiquiatría,Estrés postraumático
-psq-c03,Psiquiatría,Estrés postraumático
-psq-c04,Psiquiatría,Esquizofrenia
-psq-c05,Psiquiatría,Esquizofrenia
-psq-c06,Psiquiatría,Esquizofrenia
-psq-c07,Psiquiatría,TOC
-psq-c08,Psiquiatría,TOC
+id,especialidad,tema,tipo
+psq-c01,Psiquiatría,Estrés postraumático,enfermedad
+psq-c02,Psiquiatría,Estrés postraumático,enfermedad
+psq-c03,Psiquiatría,Estrés postraumático,enfermedad
+psq-c04,Psiquiatría,Esquizofrenia,enfermedad
+psq-c05,Psiquiatría,Esquizofrenia,enfermedad
+psq-c06,Psiquiatría,Esquizofrenia,enfermedad
+psq-c07,Psiquiatría,TOC,enfermedad
+psq-c08,Psiquiatría,TOC,enfermedad
+mas-c01,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c02,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c03,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c04,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c05,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c06,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c07,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c08,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c09,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c10,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c11,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+mas-c12,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+mas-c13,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
