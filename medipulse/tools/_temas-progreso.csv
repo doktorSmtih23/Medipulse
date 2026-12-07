@@ -1,0 +1,520 @@
+id,especialidad,tema,tipo
+psq-c01,Psiquiatría,Estrés postraumático,enfermedad
+psq-c02,Psiquiatría,Estrés postraumático,enfermedad
+psq-c03,Psiquiatría,Estrés postraumático,enfermedad
+psq-c04,Psiquiatría,Esquizofrenia,enfermedad
+psq-c05,Psiquiatría,Esquizofrenia,enfermedad
+psq-c06,Psiquiatría,Esquizofrenia,enfermedad
+psq-c07,Psiquiatría,TOC,enfermedad
+psq-c08,Psiquiatría,TOC,enfermedad
+mas-c01,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c02,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c03,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c04,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c05,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c06,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c07,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c08,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c09,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c10,Mastología,Lesiones de mama con atipia,enfermedad
+mas-c11,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+mas-c12,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+mas-c13,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+tox-c01,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c02,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c03,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c04,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c05,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c06,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c07,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c08,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c09,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c10,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c11,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c12,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c13,Toxicología,Intoxicación por carbamatos,fármaco/tóxico
+tox-c14,Toxicología,Intoxicación por anticolinérgicos,fármaco/tóxico
+tox-c15,Toxicología,Intoxicación por benzodiacepinas,fármaco/tóxico
+tox-c16,Toxicología,Intoxicación por antidepresivos tricíclicos,fármaco/tóxico
+uro-c01,Urología,Litiasis urinaria,enfermedad
+uro-c02,Urología,Litiasis urinaria,enfermedad
+uro-c03,Urología,Litiasis urinaria,enfermedad
+uro-c04,Urología,Litiasis urinaria,enfermedad
+uro-c05,Urología,Litiasis urinaria,enfermedad
+uro-c06,Urología,Litiasis urinaria,enfermedad
+uro-c07,Urología,Litiasis urinaria,enfermedad
+uro-c08,Urología,Litiasis urinaria,enfermedad
+uro-c09,Urología,Litiasis urinaria,enfermedad
+uro-c10,Urología,Litiasis urinaria,enfermedad
+uro-c11,Urología,Prostatitis bacteriana (aguda o crónica),enfermedad
+uro-c12,Urología,Prostatitis bacteriana (aguda o crónica),enfermedad
+uro-c13,Urología,IVU,enfermedad
+uro-c14,Urología,IVU,enfermedad
+uro-c15,Urología,IVU,enfermedad
+uro-c16,Urología,IVU,enfermedad
+uro-c17,Urología,Tamizaje de cáncer de próstata,tamizaje/prevención
+sp-19,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-20,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c01,Epidemiología y Estadística,SCA,enfermedad
+sp-c02,Epidemiología y Estadística,Hipertensión arterial,enfermedad
+sp-c03,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-c04,Epidemiología y Estadística,Sesgos y confusión,concepto
+sp-c05,Epidemiología y Estadística,Sesgos y confusión,concepto
+sp-c06,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c07,Epidemiología y Estadística,Pruebas diagnósticas y medidas epidemiológicas,concepto
+sp-c08,Epidemiología y Estadística,Interpretación de resultados de ensayos clínicos,concepto
+sp-c09,Epidemiología y Estadística,Diseño de estudios epidemiológicos,concepto
+sp-c10,Epidemiología y Estadística,TEP,enfermedad
+sp-c11,Epidemiología y Estadística,TEP,enfermedad
+sp-c12,Epidemiología y Estadística,TEP,enfermedad
+sp-c13,Epidemiología y Estadística,TEP,enfermedad
+sp-c14,Epidemiología y Estadística,SCA,enfermedad
+sp-c15,Epidemiología y Estadística,SCA,enfermedad
+sp-c16,Epidemiología y Estadística,SCA,enfermedad
+sp-c17,Epidemiología y Estadística,SCA,enfermedad
+sp-c18,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c19,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c20,Epidemiología y Estadística,Tamizaje de cáncer (mama/colon/próstata),tamizaje/prevención
+sp-c21,Epidemiología y Estadística,TEP,enfermedad
+sp-c22,Epidemiología y Estadística,Sepsis,enfermedad
+sp-c23,Epidemiología y Estadística,Sepsis,enfermedad
+sp-c24,Epidemiología y Estadística,ACV,enfermedad
+sp-c25,Epidemiología y Estadística,Hipertensión arterial,enfermedad
+ort-c01,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c02,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c03,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c04,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c05,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c06,Ortopedia y Traumatología,Ortopedia infantil,enfermedad
+ort-c07,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+ort-c08,Ortopedia y Traumatología,Luxaciones,enfermedad
+ort-c09,Ortopedia y Traumatología,Fracturas de MMSS,enfermedad
+ort-c10,Ortopedia y Traumatología,Complicaciones de las fracturas,enfermedad
+ort-c11,Ortopedia y Traumatología,Lesiones de tejidos blandos,enfermedad
+ort-c12,Ortopedia y Traumatología,Lesiones de tejidos blandos,enfermedad
+ort-c13,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c14,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c15,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c16,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c17,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c18,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c19,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c20,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c21,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c22,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c23,Ortopedia y Traumatología,Tumores óseos,enfermedad
+ort-c24,Ortopedia y Traumatología,Tumores óseos,enfermedad
+cir-c27,Ortopedia y Traumatología,Complicaciones de las fracturas,enfermedad
+cir-c28,Ortopedia y Traumatología,Fracturas de MMSS,enfermedad
+cir-c29,Ortopedia y Traumatología,Luxaciones,enfermedad
+cir-c30,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+ort-c25,Ortopedia y Traumatología,Luxaciones,enfermedad
+ort-c26,Ortopedia y Traumatología,Luxaciones,enfermedad
+ort-c27,Ortopedia y Traumatología,Luxaciones,enfermedad
+ort-c28,Ortopedia y Traumatología,Luxaciones,enfermedad
+ort-c29,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+ort-c30,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+ort-c31,Ortopedia y Traumatología,Fracturas de MMII,enfermedad
+gin-c09,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c16,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c28,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c29,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c30,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c32,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c33,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c40,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c41,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c42,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+gin-c43,Ginecología,Control prenatal (tamizajes y profilaxis de rutina),tamizaje/prevención
+4,Ginecología,Preeclampsia / trastornos hipertensivos del embarazo,enfermedad
+gin-c05,Ginecología,Preeclampsia / trastornos hipertensivos del embarazo,enfermedad
+12,Ginecología,Hemorragia posparto,enfermedad
+gin-c19,Ginecología,Hemorragia posparto,enfermedad
+gin-c20,Ginecología,Hemorragia posparto,enfermedad
+18,Ginecología,Hemorragia del 1er trimestre,enfermedad
+gin-c17,Ginecología,Hemorragia del 1er trimestre,enfermedad
+gin-c18,Ginecología,Hemorragia del 1er trimestre,enfermedad
+25,Ginecología,Hemorragia del 3er trimestre (placenta previa),enfermedad
+gin-c01,Ginecología,Hemorragia del 3er trimestre (placenta previa),enfermedad
+gin-c02,Ginecología,Oligohidramnios,enfermedad
+gin-c03,Ginecología,Hiperprolactinemia,enfermedad
+gin-c04,Ginecología,Pérdida gestacional recurrente (SAF),enfermedad
+gin-c06,Ginecología,Corioamnionitis,enfermedad
+gin-c07,Ginecología,Endometriosis,enfermedad
+gin-c08,Ginecología,Depresión posparto,enfermedad
+gin-c10,Ginecología,Preservación de la fertilidad,concepto
+gin-c11,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c12,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c13,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c14,Ginecología,Cardiopatía materna y embarazo,enfermedad
+gin-c15,Ginecología,Distocia del 2º periodo del parto,enfermedad
+gin-c21,Ginecología,Masa anexial / cáncer de ovario,enfermedad
+gin-c22,Ginecología,Anticoncepción,concepto
+gin-c23,Ginecología,Anticoncepción,concepto
+gin-c24,Ginecología,Trauma del suelo pélvico posparto,enfermedad
+gin-c25,Ginecología,Tamizaje de cáncer (mama/cuello uterino),tamizaje/prevención
+gin-c31,Ginecología,Tamizaje de cáncer (mama/cuello uterino),tamizaje/prevención
+gin-c26,Ginecología,Tromboembolismo venoso en el embarazo,enfermedad
+gin-c27,Ginecología,Terapia hormonal (afirmación de género / menopausia),enfermedad
+gin-c44,Ginecología,Terapia hormonal (afirmación de género / menopausia),enfermedad
+gin-c34,Ginecología,Ruptura prematura de membranas pretérmino,enfermedad
+gin-c35,Ginecología,Parto pretérmino: neuroprotección fetal,enfermedad
+gin-c36,Ginecología,Infecciones vaginales (Trichomonas/vaginosis),enfermedad
+gin-c37,Ginecología,Infecciones vaginales (Trichomonas/vaginosis),enfermedad
+gin-c38,Ginecología,Sangrado uterino anormal,enfermedad
+gin-c39,Ginecología,Sangrado uterino anormal,enfermedad
+gin-c45,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
+gin-c46,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
+gin-c47,Ginecología,Otras condiciones en el embarazo (dermatitis atópica/dengue/atragantamiento),enfermedad
+6,Cirugía,Colecistitis aguda,enfermedad
+10,Cirugía,Taponamiento cardíaco traumático,enfermedad
+15,Cirugía,Apendicitis aguda,enfermedad
+24,Cirugía,Colangitis aguda,enfermedad
+cir-c01,Cirugía,Pancreatitis aguda,enfermedad
+cir-c02,Cirugía,Coledocolitiasis,enfermedad
+cir-c03,Cirugía,Trauma rectal penetrante,enfermedad
+cir-c04,Cirugía,Fascitis necrotizante (gangrena de Fournier),enfermedad
+cir-c05,Cirugía,Nódulo pulmonar solitario,enfermedad
+cir-c06,Cirugía,Infección del sitio quirúrgico,enfermedad
+cir-c07,Cirugía,Disección aórtica aguda,enfermedad
+cir-c08,Cirugía,Isquemia arterial aguda de extremidad,enfermedad
+cir-c09,Cirugía,Esófago de Barrett,enfermedad
+cir-c10,Cirugía,Invaginación intestinal,enfermedad
+cir-c11,Cirugía,Apendicitis aguda,enfermedad
+cir-c12,Cirugía,Ingesta de cuerpo extraño,enfermedad
+cir-c13,Cirugía,Absceso anorrectal,enfermedad
+cir-c14,Cirugía,Nódulo tiroideo,enfermedad
+cir-c15,Cirugía,Diverticulitis aguda,enfermedad
+cir-c16,Cirugía,Criptorquidia,enfermedad
+cir-c17,Cirugía,Fisura anal,enfermedad
+cir-c18,Cirugía,Hemotórax traumático,enfermedad
+cir-c19,Cirugía,Trauma hepático,enfermedad
+cir-c20,Cirugía,Choque hemorrágico traumático (control de daños),enfermedad
+cir-c21,Cirugía,Trauma vascular mayor (cuello/abdomen),enfermedad
+cir-c22,Cirugía,Trauma vascular mayor (cuello/abdomen),enfermedad
+cir-c23,Cirugía,Isquemia arterial aguda de extremidad,enfermedad
+cir-c24,Cirugía,Síndrome de Boerhaave,enfermedad
+cir-c25,Cirugía,Hernia hiatal paraesofágica,enfermedad
+cir-c26,Cirugía,Analgesia multimodal perioperatoria,concepto
+cir-c31,Cirugía,Hernia inguinal,enfermedad
+cir-c32,Cirugía,Hernia inguinal,enfermedad
+cir-c33,Cirugía,Hernia inguinal,enfermedad
+cir-c34,Cirugía,Hernia inguinal,enfermedad
+cir-c35,Cirugía,Hernia inguinal,enfermedad
+cir-c36,Cirugía,Diverticulitis aguda,enfermedad
+cir-c37,Cirugía,Diverticulitis aguda,enfermedad
+cir-c38,Cirugía,Hemotórax traumático,enfermedad
+cir-c39,Cirugía,Neumotórax traumático,enfermedad
+cir-c40,Cirugía,Tórax inestable (volet costal),enfermedad
+cir-c41,Cirugía,Neumotórax traumático,enfermedad
+cir-c42,Cirugía,Trauma de colon,enfermedad
+cir-c43,Cirugía,Trauma de colon,enfermedad
+cir-c44,Cirugía,Trauma rectal penetrante,enfermedad
+cir-c45,Cirugía,Choque hemorrágico traumático (control de daños),enfermedad
+cir-c46,Cirugía,Quemaduras,enfermedad
+cir-c47,Cirugía,Quemaduras,enfermedad
+cir-c48,Cirugía,Infección del sitio quirúrgico,enfermedad
+cir-c49,Cirugía,Trauma toracoabdominal / hernia diafragmática traumática,enfermedad
+cir-c50,Cirugía,Trauma toracoabdominal / hernia diafragmática traumática,enfermedad
+cir-c51,Cirugía,Trauma toracoabdominal / hernia diafragmática traumática,enfermedad
+cir-c52,Cirugía,Trauma toracoabdominal / hernia diafragmática traumática,enfermedad
+cir-c53,Cirugía,Náusea y vómito posoperatorios,concepto
+cir-c54,Cirugía,Colecistitis aguda,enfermedad
+cir-c55,Cirugía,Colecistitis aguda,enfermedad
+cir-c56,Cirugía,Colecistitis aguda,enfermedad
+cir-c57,Cirugía,Colecistitis aguda,enfermedad
+cir-c58,Cirugía,Pancreatitis aguda,enfermedad
+cir-c59,Cirugía,Pancreatitis aguda,enfermedad
+cir-c60,Cirugía,Pancreatitis aguda,enfermedad
+cir-c61,Cirugía,Pancreatitis aguda,enfermedad
+cir-c62,Cirugía,Pancreatitis aguda,enfermedad
+cir-c63,Cirugía,Pancreatitis aguda,enfermedad
+cir-c64,Cirugía,Pancreatitis aguda,enfermedad
+cir-c65,Cirugía,Pancreatitis aguda,enfermedad
+cir-c66,Cirugía,Coledocolitiasis,enfermedad
+cir-c67,Cirugía,Coledocolitiasis,enfermedad
+cir-c68,Cirugía,Colelitiasis sintomática,enfermedad
+cir-c69,Cirugía,Pancreatitis aguda,enfermedad
+cir-c70,Cirugía,Pancreatitis aguda,enfermedad
+cir-c71,Cirugía,Vía aérea difícil,concepto
+cir-c72,Cirugía,Vía aérea difícil,concepto
+cir-c73,Cirugía,Vía aérea difícil,concepto
+cir-c74,Cirugía,Vía aérea difícil,concepto
+cir-c75,Cirugía,Vía aérea difícil,concepto
+cir-c76,Cirugía,Quemaduras,enfermedad
+cir-c77,Cirugía,Pie diabético,enfermedad
+cir-c78,Cirugía,Pie diabético,enfermedad
+cir-c79,Cirugía,Epistaxis,enfermedad
+cir-c80,Cirugía,Epistaxis,enfermedad
+cir-c81,Cirugía,Mordedura de perro,enfermedad
+cir-c82,Cirugía,Quemaduras,enfermedad
+5,Pediatría,Laringotraqueítis (crup),enfermedad
+11,Pediatría,Gastroenteritis aguda (deshidratación),enfermedad
+17,Pediatría,Bronquiolitis,enfermedad
+22,Pediatría,Enfermedad de Kawasaki,enfermedad
+ped-c01,Pediatría,Enfermedad de Kawasaki,enfermedad
+ped-c02,Pediatría,Enfermedad de Kawasaki,enfermedad
+ped-c03,Pediatría,Síndrome inflamatorio multisistémico pediátrico (MIS-C),enfermedad
+ped-c04,Pediatría,Enfermedad de Kawasaki,enfermedad
+ped-c05,Pediatría,Enfermedad de Kawasaki,enfermedad
+ped-c06,Pediatría,Síndrome de Tourette,enfermedad
+ped-c07,Pediatría,Síndrome de Tourette,enfermedad
+ped-c08,Pediatría,Síndrome de Tourette,enfermedad
+ped-c09,Pediatría,Tiña de la cabeza,enfermedad
+ped-c10,Pediatría,Hipotiroidismo subclínico,enfermedad
+ped-c11,Pediatría,Maltrato infantil,enfermedad
+ped-c12,Pediatría,Choque séptico pediátrico,enfermedad
+ped-c13,Pediatría,Síndrome de Down (crecimiento),enfermedad
+ped-c14,Pediatría,Síndrome de West,enfermedad
+ped-c15,Pediatría,Anemia de células falciformes,enfermedad
+ped-c16,Pediatría,Alimentación complementaria,concepto
+ped-c17,Pediatría,Citomegalovirus congénito,enfermedad
+ped-c18,Pediatría,Tamizaje neonatal ampliado,tamizaje/prevención
+ped-c19,Pediatría,Corazón del atleta pediátrico,concepto
+ped-c20,Pediatría,Convulsión febril,enfermedad
+ped-c21,Pediatría,Macrocefalia,enfermedad
+ped-c22,Pediatría,Analgesia en el dolor pediátrico,concepto
+ped-c23,Pediatría,Choque hipovolémico traumático (pediatría),enfermedad
+ped-c24,Pediatría,Choque hipovolémico traumático (pediatría),enfermedad
+ped-c25,Pediatría,Delirium en UCI pediátrica,enfermedad
+ped-c26,Pediatría,Anemia ferropénica,enfermedad
+ped-c27,Pediatría,Acné,enfermedad
+ped-c28,Pediatría,Lesión pulmonar asociada a vapeo (EVALI),enfermedad
+ped-c29,Pediatría,Miocarditis (falla cardíaca aguda),enfermedad
+ped-c30,Pediatría,Cardiopatía congénita crítica: tamizaje con pulsooximetría,tamizaje/prevención
+ped-c31,Pediatría,Hipotiroidismo congénito,enfermedad
+ped-c32,Pediatría,Tamizaje neonatal ampliado,tamizaje/prevención
+ped-c33,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c34,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c35,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c36,Pediatría,Asma,enfermedad
+ped-c37,Pediatría,Sepsis neonatal,enfermedad
+ped-c38,Pediatría,Sepsis neonatal,enfermedad
+ped-c39,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c40,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c41,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c42,Pediatría,Fracturas fisarias (Salter-Harris),enfermedad
+ped-c43,Pediatría,Displasia de cadera,enfermedad
+ped-c44,Pediatría,Malaria grave en niños,enfermedad
+ped-c45,Pediatría,Tuberculosis en niños,enfermedad
+ped-c46,Pediatría,VIH perinatal,enfermedad
+ped-c47,Pediatría,VIH perinatal,enfermedad
+ped-c48,Pediatría,VIH perinatal,enfermedad
+ped-c49,Pediatría,VIH perinatal,enfermedad
+ped-c50,Pediatría,Ictericia neonatal,enfermedad
+ped-c51,Pediatría,Ictericia neonatal,enfermedad
+ped-c52,Pediatría,Colestasis neonatal,enfermedad
+ped-c53,Pediatría,Ictericia neonatal,enfermedad
+ped-c54,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c55,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c56,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c57,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c58,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c59,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c60,Pediatría,Esquema de vacunación pediátrica,tamizaje/prevención
+ped-c65,Pediatría,Acné,enfermedad
+ped-c66,Pediatría,Dermatitis atópica,enfermedad
+ped-c67,Pediatría,Dengue,enfermedad
+ped-c68,Pediatría,Dengue,enfermedad
+ped-c69,Pediatría,Dengue,enfermedad
+ped-c70,Pediatría,Dengue,enfermedad
+ped-c71,Pediatría,Dengue,enfermedad
+ped-c72,Pediatría,Dengue,enfermedad
+ped-c73,Pediatría,Dengue,enfermedad
+ped-c74,Pediatría,Dengue,enfermedad
+ped-c75,Pediatría,Atragantamiento (obstrucción de vía aérea por cuerpo extraño),enfermedad
+ped-c76,Pediatría,Reanimación cardiopulmonar pediátrica,concepto
+ped-c77,Pediatría,Cuidados posparo cardiaco pediátrico,concepto
+ped-c78,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c79,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c80,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c81,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c82,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c83,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c84,Pediatría,Tuberculosis en niños,enfermedad
+ped-c85,Pediatría,Maltrato infantil,enfermedad
+ped-c86,Pediatría,Maltrato infantil,enfermedad
+ped-c87,Pediatría,Maltrato infantil,enfermedad
+ped-c88,Pediatría,Maltrato infantil,enfermedad
+ped-c89,Pediatría,Maltrato infantil,enfermedad
+ped-c90,Pediatría,Maltrato infantil,enfermedad
+ped-c91,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c92,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c93,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c94,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c95,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c96,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c97,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c98,Pediatría,Reanimación neonatal (algoritmo NRP),concepto
+ped-c99,Pediatría,Maltrato infantil,enfermedad
+ped-c100,Pediatría,Maltrato infantil,enfermedad
+ped-c101,Pediatría,Reflujo vesicoureteral,enfermedad
+ped-c102,Pediatría,Reflujo vesicoureteral,enfermedad
+ped-c103,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c104,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c105,Pediatría,Reflujo vesicoureteral,enfermedad
+ped-c106,Pediatría,Reflujo vesicoureteral,enfermedad
+ped-c107,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c108,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c109,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c110,Pediatría,Infección urinaria (IVU) pediátrica,enfermedad
+ped-c111,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c112,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c113,Pediatría,Derrame paraneumónico / empiema,enfermedad
+ped-c114,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c115,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+ped-c116,Pediatría,Neumonía adquirida en la comunidad (NAC),enfermedad
+1,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+2,Medicina Interna,Sepsis / choque séptico,enfermedad
+3,Medicina Interna,Cetoacidosis diabética,enfermedad
+7,Medicina Interna,ACV isquémico,enfermedad
+8,Medicina Interna,Intoxicación por acetaminofén,fármaco/tóxico
+9,Medicina Interna,Meningitis bacteriana aguda,enfermedad
+13,Medicina Interna,Hiperkalemia,enfermedad
+14,Medicina Interna,Anafilaxia,enfermedad
+16,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+21,Medicina Interna,Arritmias,enfermedad
+23,Medicina Interna,Intoxicación por organofosforados,fármaco/tóxico
+26,Medicina Interna,Hiponatremia,enfermedad
+mi-c01,Medicina Interna,Insuficiencia cardíaca,enfermedad
+mi-c02,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c03,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c04,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c05,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c06,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c07,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c08,Medicina Interna,Neumonía adquirida en la comunidad (NAC),enfermedad
+mi-c09,Medicina Interna,Enfermedad renal diabética,enfermedad
+mi-c10,Medicina Interna,Enfermedad renal diabética,enfermedad
+mi-c11,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+mi-c12,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+mi-c13,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+mi-c14,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+mi-c15,Medicina Interna,Tromboembolismo pulmonar (TEP),enfermedad
+mi-c16,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+mi-c17,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+mi-c18,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+mi-c19,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+mi-c20,Medicina Interna,Hidrocefalia de presión normal,enfermedad
+mi-c21,Medicina Interna,Hidrocefalia de presión normal,enfermedad
+mi-c22,Medicina Interna,Demencia rápidamente progresiva,enfermedad
+mi-c23,Medicina Interna,Tamizaje de deterioro cognitivo,tamizaje/prevención
+mi-c24,Medicina Interna,Neuropatía diabética,enfermedad
+mi-c25,Medicina Interna,Neuropatía diabética,enfermedad
+mi-c26,Medicina Interna,Onicomicosis,enfermedad
+mi-c27,Medicina Interna,Tiña crural,enfermedad
+mi-c28,Medicina Interna,Síndrome coronario agudo (SCA),enfermedad
+mi-c29,Medicina Interna,Hiperaldosteronismo primario,enfermedad
+mi-c30,Medicina Interna,Profilaxis de endocarditis infecciosa,tamizaje/prevención
+mi-c31,Medicina Interna,Encefalitis herpética,enfermedad
+mi-c32,Medicina Interna,Síndrome de Guillain-Barré,enfermedad
+mi-c33,Medicina Interna,Síndrome vestibular agudo,enfermedad
+mi-c34,Medicina Interna,Encefalopatía de Wernicke,enfermedad
+mi-c35,Medicina Interna,Dengue,enfermedad
+mi-c36,Medicina Interna,Dengue,enfermedad
+mi-c37,Medicina Interna,Dengue,enfermedad
+mi-c38,Medicina Interna,Dengue,enfermedad
+mi-c39,Medicina Interna,Dengue,enfermedad
+mi-c40,Medicina Interna,Asma,enfermedad
+mi-c41,Medicina Interna,Asma,enfermedad
+mi-c42,Medicina Interna,Peritonitis bacteriana espontánea,enfermedad
+mi-c43,Medicina Interna,Encefalopatía hepática,enfermedad
+mi-c44,Medicina Interna,Hemorragia digestiva alta no variceal,enfermedad
+mi-c45,Medicina Interna,Hemorragia digestiva alta variceal,enfermedad
+mi-c46,Medicina Interna,Sífilis,enfermedad
+mi-c47,Medicina Interna,Sífilis,enfermedad
+mi-c48,Medicina Interna,Malaria grave,enfermedad
+mi-c49,Medicina Interna,VIH,enfermedad
+mi-c50,Medicina Interna,VIH,enfermedad
+mi-c51,Medicina Interna,VIH,enfermedad
+mi-c52,Medicina Interna,VIH,enfermedad
+mi-c53,Medicina Interna,VIH,enfermedad
+mi-c54,Medicina Interna,VIH,enfermedad
+mi-c55,Medicina Interna,Púrpura trombocitopénica trombótica (PTT),enfermedad
+mi-c56,Medicina Interna,Síndrome de intestino irritable,enfermedad
+mi-c57,Medicina Interna,Dengue,enfermedad
+mi-c58,Medicina Interna,Dengue,enfermedad
+mi-c59,Medicina Interna,EPOC,enfermedad
+mi-c60,Medicina Interna,EPOC,enfermedad
+mi-c61,Medicina Interna,EPOC,enfermedad
+mi-c62,Medicina Interna,EPOC,enfermedad
+mi-c63,Medicina Interna,EPOC,enfermedad
+mi-c64,Medicina Interna,EPOC,enfermedad
+mi-c65,Medicina Interna,Atragantamiento,enfermedad
+mi-c66,Medicina Interna,Atragantamiento,enfermedad
+mi-c67,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c68,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c69,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c70,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c71,Medicina Interna,Prescripción de ejercicio,concepto
+mi-c72,Medicina Interna,Prescripción de ejercicio,concepto
+mi-c73,Medicina Interna,Prescripción de ejercicio,concepto
+mi-c74,Medicina Interna,Prescripción de ejercicio,concepto
+mi-c75,Medicina Interna,Prescripción de ejercicio,concepto
+mi-c76,Medicina Interna,Hipertensión arterial,enfermedad
+mi-c77,Medicina Interna,Hipertensión arterial,enfermedad
+mi-c78,Medicina Interna,Hipertensión arterial,enfermedad
+mi-c79,Medicina Interna,ACV isquémico,enfermedad
+mi-c80,Medicina Interna,Hipertensión arterial,enfermedad
+mi-c81,Medicina Interna,Hipertensión arterial,enfermedad
+mi-c82,Medicina Interna,EPOC,enfermedad
+mi-c83,Medicina Interna,EPOC,enfermedad
+mi-c84,Medicina Interna,EPOC,enfermedad
+mi-c85,Medicina Interna,EPOC,enfermedad
+mi-c86,Medicina Interna,EPOC,enfermedad
+mi-c87,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c88,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c89,Medicina Interna,Paro cardiorrespiratorio / reanimación (RCP),concepto
+mi-c90,Medicina Interna,Ahogamiento,enfermedad
+mi-c91,Medicina Interna,Arteritis de células gigantes,enfermedad
+mi-c92,Medicina Interna,Arteritis de células gigantes,enfermedad
+mi-c93,Medicina Interna,Arteritis de células gigantes,enfermedad
+mi-c94,Medicina Interna,Arteritis de células gigantes,enfermedad
+mi-c95,Medicina Interna,Tamizaje del pie diabético,tamizaje/prevención
+mi-c96,Medicina Interna,Calcio coronario (tamizaje de riesgo cardiovascular),tamizaje/prevención
+mi-c97,Medicina Interna,Calcio coronario (tamizaje de riesgo cardiovascular),tamizaje/prevención
+mi-c98,Medicina Interna,Esclerosis múltiple,enfermedad
+mi-c99,Medicina Interna,Esclerosis múltiple,enfermedad
+mi-c100,Medicina Interna,Esclerosis múltiple,enfermedad
+mi-c101,Medicina Interna,Esclerosis múltiple,enfermedad
+mi-c102,Medicina Interna,Tamizaje de aneurisma intracraneal,tamizaje/prevención
+mi-c103,Medicina Interna,Malformación arteriovenosa cerebral no rota,enfermedad
+mi-c104,Medicina Interna,Estenosis carotídea sintomática,enfermedad
+mi-c105,Medicina Interna,Estenosis intracraneal sintomática,enfermedad
+mi-c106,Medicina Interna,Hemorragia intracerebral,enfermedad
+mi-c107,Medicina Interna,Hemorragia intracerebral,enfermedad
+mi-c108,Medicina Interna,Síndrome de Guillain-Barré,enfermedad
+mi-c109,Medicina Interna,Síndrome de Guillain-Barré,enfermedad
+mi-c110,Medicina Interna,Neuropatía diabética,enfermedad
+mi-c111,Medicina Interna,Neuropatía diabética,enfermedad
+mi-c112,Medicina Interna,Hallazgos neurológicos normales del envejecimiento,concepto
+mi-c113,Medicina Interna,Tuberculosis pulmonar,enfermedad
+mi-c114,Medicina Interna,Tuberculosis pulmonar,enfermedad
+mi-c115,Medicina Interna,Estatus epiléptico,enfermedad
+mi-c116,Medicina Interna,Estatus epiléptico,enfermedad
+mi-c117,Medicina Interna,Estatus epiléptico,enfermedad
+mi-c118,Medicina Interna,Estatus epiléptico,enfermedad
+mi-c119,Medicina Interna,Estatus epiléptico,enfermedad
+mi-c120,Medicina Interna,Hipertensión endocraneana / herniación cerebral,enfermedad
+mi-c121,Medicina Interna,Hipertensión endocraneana / herniación cerebral,enfermedad
+mi-c122,Medicina Interna,Hipertensión endocraneana / herniación cerebral,enfermedad
+mi-c123,Medicina Interna,Hipertensión endocraneana / herniación cerebral,enfermedad
+mi-c124,Medicina Interna,Hipertensión endocraneana / herniación cerebral,enfermedad
+mi-c125,Medicina Interna,Hemorragia subaracnoidea,enfermedad
+mi-c126,Medicina Interna,Hemorragia subaracnoidea,enfermedad
+mi-c127,Medicina Interna,Hemorragia subaracnoidea,enfermedad
+mi-c128,Medicina Interna,Hemorragia subaracnoidea,enfermedad
+mi-c129,Medicina Interna,Migraña,enfermedad
+mi-c130,Medicina Interna,Migraña,enfermedad
+mi-c131,Medicina Interna,Atragantamiento,enfermedad
+mi-c132,Medicina Interna,Cuidados posparo cardiaco,concepto
+mi-c133,Medicina Interna,Cuidados posparo cardiaco,concepto
+mi-c134,Medicina Interna,Cuidados posparo cardiaco,concepto
+mi-c135,Medicina Interna,Cuidados posparo cardiaco,concepto
+mi-c136,Medicina Interna,Paro cardiaco en paciente con DAVI,concepto
+mi-c137,Medicina Interna,Paro cardiaco en paciente con DAVI,concepto
+mi-c138,Medicina Interna,Paro cardiaco en paciente con DAVI,concepto
+mi-c139,Medicina Interna,Arritmias,enfermedad
+mi-c140,Medicina Interna,Arritmias,enfermedad
+mi-c141,Medicina Interna,Vía aérea en trauma craneocervical,concepto
+mi-c142,Medicina Interna,Criterios de terminación de la reanimación,concepto

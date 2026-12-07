@@ -12,7 +12,9 @@
 //   - el servidor tiene algo que no se ha traído aquí y aquí no hay nada en juego (sin datos propios, o
 //     sin cambios desde la última vez que se sincronizó este dispositivo) → se trae, sin preguntar.
 //   - el servidor tiene algo que no se ha traído Y aquí también hay datos propios sin subir (de verdad
-//     editaste en los dos dispositivos sin que se alcanzaran a combinar) → se pregunta cuál conservar.
+//     usaste la app en los dos dispositivos sin que se alcanzaran a combinar) → se combinan los dos con
+//     sincFusionar() (js/fusion.js) y se sube el resultado. No se pregunta nada: el progreso se suma, como
+//     en cualquier otra app con varios dispositivos.
 //   - aquí hay cambios y el servidor no tiene nada más nuevo → se sube.
 // ===================================================================
 const KEY_SYNC = "medipulse_sync_marca";   // {srv: hora del servidor ya aplicada, local: S en ese momento}
@@ -52,12 +54,12 @@ async function sincronizar(){
     if (!remoto){
       if (hayDatos) await sincEmpujar();
     } else if (remotoNuevo){
-      // Lo del servidor no se ha traído aquí todavía. Solo hay algo que perder (y por tanto algo que
-      // preguntar) si aquí también hay datos propios sin subir; si aquí no hay nada en juego, se trae sin más.
+      // Lo del servidor no se ha traído aquí todavía. Solo hace falta combinar si aquí también hay datos
+      // propios sin subir; si aquí no hay nada en juego, se trae sin más.
       if (hayDatos && cambioLocal){
-        const usarRemoto = confirm("Hay cambios en este dispositivo y en otro, sin combinar todavía.\n\nAceptar: usar los del otro dispositivo (se pierden los de aquí).\nCancelar: mantener los de aquí (se reemplazan los del otro).");
-        if (usarRemoto) { await aplicarRespaldo(Object.assign({}, remoto.datos), {avisar: false}); sincMarcaGuardar(remoto.actualizado); toast("Se usaron los datos del otro dispositivo ✓"); }
-        else await sincEmpujar();
+        await aplicarRespaldo(sincFusionar(S, remoto.datos), {avisar: false});
+        await sincEmpujar();
+        toast("Progreso combinado con tu otro dispositivo ✓");
       } else { await aplicarRespaldo(Object.assign({}, remoto.datos), {avisar: false}); sincMarcaGuardar(remoto.actualizado); }
     } else if (cambioLocal) await sincEmpujar();
     sincEstado = "sincronizado";
