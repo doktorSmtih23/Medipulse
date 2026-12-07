@@ -41,16 +41,25 @@ test("sin datos propios en juego, lo del servidor se trae sin preguntar", async 
   await expect.poll(() => page.evaluate(() => Object.keys(S.srs))).toEqual(["q7"]);
 });
 
-test("cambios en los dos dispositivos sin combinar: pregunta y respeta lo elegido (el diálogo se acepta solo)", async ({ page }) => {
+test("cambios en los dos dispositivos sin combinar: se fusionan, sin preguntar nada", async ({ page }) => {
   // Datos propios ya presentes antes del primer contacto con el servidor (nunca se sincronizó este
-  // dispositivo): un conflicto real, no una secuencia. vigilarErrores acepta todo diálogo (confirm)
-  // automáticamente: por eso esta prueba cubre la rama «usar lo remoto».
-  await page.addInitScript(() => localStorage.setItem("medipulse_v2", JSON.stringify({srs: {q2: {b: 1, due: Date.now(), n: 1, ok: 1, last: Date.now()}}, log: {}})));
-  await conServidor(page, () => [200, SESION("ana@ejemplo.com")], {restResponder: (metodo) => metodo === "GET"
-    ? [200, [{datos: {srs: {q9: {b: 1, due: Date.now(), n: 1, ok: 1, last: Date.now()}}, log: {}}, actualizado: "2026-01-01T00:00:00Z"}]]
-    : [204, null]});
+  // dispositivo): un conflicto real, no una secuencia. Antes esto abría un confirm() preguntando cuál
+  // conservar (y se perdía el otro); ahora se combinan los dos y no debe aparecer ningún diálogo.
+  await page.addInitScript(() => localStorage.setItem("medipulse_v2", JSON.stringify({srs: {q2: {b: 1, due: Date.now(), n: 1, ok: 1, last: Date.now()}}, log: {"2026-01-01": {sec: 300, q: 5, ok: 4, c: 0}}})));
+  let subido = null, dialogos = 0;
+  page.on("dialog", () => { dialogos++; });
+  await conServidor(page, () => [200, SESION("ana@ejemplo.com")], {restResponder: (metodo, ruta, body) => {
+    if (metodo === "GET") return [200, [{datos: {srs: {q9: {b: 1, due: Date.now(), n: 1, ok: 1, last: Date.now()}}, log: {"2026-01-01": {sec: 600, q: 3, ok: 2, c: 1}}}, actualizado: "2026-01-01T00:00:00Z"}]];
+    if (metodo === "POST") { subido = body[0].datos; return [200, [{user_id: "u1", datos: body[0].datos, actualizado: "2026-01-02T00:00:00Z"}]]; }
+    return [204, null];
+  }});
   await entrar(page);
-  await expect.poll(() => page.evaluate(() => Object.keys(S.srs))).toEqual(["q9"]);   // ganó lo remoto (diálogo aceptado)
+  // Los dos ítems de progreso quedan: nada se pierde ni se pregunta.
+  await expect.poll(() => page.evaluate(() => Object.keys(S.srs).sort())).toEqual(["q2", "q9"]);
+  await expect.poll(() => page.evaluate(() => S.log["2026-01-01"])).toEqual({sec: 900, q: 8, ok: 6, c: 1, esp: {}});
+  expect(dialogos).toBe(0);
+  // Y lo combinado se sube al servidor, para que el otro dispositivo también lo vea la próxima vez.
+  await expect.poll(() => subido && Object.keys(subido.srs).sort()).toEqual(["q2", "q9"]);
 });
 
 test("si falla la conexión, no se pierde nada local ni se rompe la pantalla", async ({ page }) => {
