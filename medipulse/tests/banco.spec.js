@@ -265,6 +265,13 @@ test.describe("auditoría a ciegas en el modo examen", () => {
     await page.click("#auditSkip");
     await expect(page.locator("#sessBody .big")).toContainText("%");
   });
+
+  test("el resultado del simulacro muestra la trampa de cada caso, no solo la perla", async ({ page }) => {
+    await page.evaluate(() => startSession({label: "Simulacro", tag: "fire", stages: [{name: "x", exam: true, limit: 999, items: [{t: "q", id: 2}]}]}));
+    await page.click("#opts .opt >> nth=0"); await page.click("#nextBtn");
+    await page.click("#auditSkip");
+    await expect(page.locator("#sessBody .note.trap")).toContainText(await page.evaluate(() => qById(2).trap));
+  });
 });
 
 test("con mis filtros: tema, tipo y estado junto a la cantidad; Empezar usa exactamente eso", async ({ page }) => {
