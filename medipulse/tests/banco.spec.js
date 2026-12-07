@@ -25,6 +25,12 @@ test("especialidades, tipo y estado; la lista no muestra el tema ni la fuente", 
   expect(await sinDesborde(page)).toBe(true);
 });
 
+test("la búsqueda encuentra un caso por un dato de la explicación o la perla, no solo del enunciado", async ({ page }) => {
+  await page.click('#qModo [data-modo="filtros"]');
+  await page.fill("#qQuery", "curvas especificas down");
+  await expect.poll(() => page.$$eval("#qList [data-q1]", bs => bs.map(b => qById(b.dataset.q1).id))).toEqual(["ped-c13"]);
+});
+
 test("estudiar un caso o una especialidad desde la lista; el tema se ve solo al responder", async ({ page }) => {
   await page.click('#qSpecs [data-sp="Pediatría"]');
   await page.locator("#qList details.qgrupo summary").first().click();   // la lista está plegada

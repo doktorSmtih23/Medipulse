@@ -14,10 +14,13 @@ function qEstado(q){
   if (isFail(q)) return {k: "fail", t: "Fallado"};
   return r.b >= 3 ? {k: "ok", t: "Dominado"} : {k: "rev", t: "En repaso"};
 }
+// Busca también en la explicación, la perla, la trampa y las opciones: lo que uno recuerda de un caso
+// suele ser el dato de la explicación, no una palabra textual del enunciado.
 function qCoincide(q, txt){
   if (!txt) return true;
   const s = srcInfo(q.src) || {};
-  const h = norm([q.topic, q.specialty, String(q.vignette).replace(/<[^>]+>/g, ""), s.t || "", s.r || ""].join(" "));
+  const h = norm([q.topic, q.specialty, String(q.vignette).replace(/<[^>]+>/g, ""), s.t || "", s.r || "",
+    q.whyCorrect || "", q.pearl || "", q.trap || "", (q.options || []).join(" ")].join(" "));
   return txt.split(/\s+/).every(w => h.includes(w));
 }
 function estudiarCasos(qs, label){
