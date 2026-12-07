@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-07",
   "casos": [
     {
       "id": 5,
@@ -3437,6 +3437,510 @@ MP_CONTENIDO.agregar({
         "Correcta: las escleras azuladas, el mecanismo de baja energía y el antecedente familiar de fracturas orientan a osteogénesis imperfecta como diferencial.",
         "No: los diagnósticos diferenciales del maltrato (hematológicos, osteogénesis imperfecta, deficiencias nutricionales) aplican igual en la infancia.",
         "No: los antecedentes familiares y los hallazgos cutáneos son parte esencial de la evaluación, no un dato prescindible."
+      ]
+    },
+    {
+      "id": "ped-c101",
+      "topic": "Nefrología · IVU: profilaxis antibiótica en reflujo vesicoureteral",
+      "difficulty": "dificil",
+      "src": "aap_ivu26",
+      "tipo": "conducta",
+      "vignette": "Niña de 18 meses con <span class='hy'>reflujo vesicoureteral grado II</span> confirmado tras una pielonefritis febril. Está asintomática y sin nuevos episodios. La familia pregunta si debe recibir profilaxis antibiótica continua. ¿Qué le explicas?",
+      "options": [
+        "Indicarla de rutina en todo reflujo vesicoureteral grado II: reduce la IVU febril recurrente y la cicatriz renal",
+        "No indicarla de rutina: la recurrencia y la cicatriz renal son similares con o sin profilaxis, y puede subir la resistencia",
+        "Indicarla solo cuando ya hubo dos o más pielonefritis febriles documentadas en el mismo niño",
+        "Indicarla de forma continua únicamente en niñas, por su mayor riesgo de recurrencia de IVU"
+      ],
+      "correct": 1,
+      "whyCorrect": "La revisión que sustenta la guía AAP 2026 halló tasas similares de IVU recurrente ('breakthrough') y de cicatriz renal con o sin profilaxis antibiótica continua (CAP), mientras que la resistencia antibiótica puede aumentar con su uso; por eso no se indica de rutina en el reflujo vesicoureteral.",
+      "pearl": "La decisión de profilaxis se individualiza; no se basa solo en el grado de reflujo ni en el sexo.",
+      "trap": "Asumir que más profilaxis siempre protege más: la evidencia no muestra menos cicatriz renal con CAP, y sí más resistencia.",
+      "cita": [
+        {
+          "donde": "AAP 2026, revisión técnica sobre profilaxis antibiótica continua (CAP) en reflujo vesicoureteral y disfunción vesicointestinal",
+          "texto": "Rates of breakthrough UTI and renal scarring may be similar among children who receive CAP compared with those who do not, but rates of antibiotic-resistant UTI may increase with administration of CAP."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: los estudios muestran tasas similares de IVU recurrente y de cicatriz renal con o sin profilaxis.",
+        "Correcta: tasas similares de recurrencia y cicatriz renal, con posible aumento de resistencia bajo profilaxis.",
+        "No: el número de pielonefritis previas no cambia la conclusión de la revisión sobre la eficacia de la profilaxis.",
+        "No: el sexo no es el criterio que determina la indicación de profilaxis según la evidencia revisada."
+      ]
+    },
+    {
+      "id": "ped-c102",
+      "topic": "Nefrología · IVU: precisión de la ecografía para reflujo vesicoureteral",
+      "difficulty": "avanzada",
+      "src": "aap_ivu26",
+      "tipo": "datos",
+      "vignette": "Niño de 10 meses con su primera infección urinaria febril. La ecografía renal y de vías urinarias es normal. El residente concluye que esto <span class='hy'>descarta un reflujo vesicoureteral de alto grado</span>. ¿Qué le explicas sobre el valor de esta prueba?",
+      "options": [
+        "La ecografía normal descarta con seguridad cualquier grado de reflujo vesicoureteral",
+        "La ecografía tiene baja precisión para detectar reflujo: una normal no lo descarta, ni siquiera de alto grado",
+        "La ecografía solo pierde precisión en el reflujo de bajo grado; para el de alto grado es un estándar confiable",
+        "La ecografía solo pierde precisión en la IVU recurrente; tras la primera IVU febril es muy confiable"
+      ],
+      "correct": 1,
+      "whyCorrect": "La revisión técnica que sustenta la guía AAP 2026 halló que la sensibilidad y especificidad combinadas de la ecografía renal y vesical para detectar reflujo vesicoureteral tras la primera IVU febril son bajas (~50 % y ~71 %), y la precisión no mejora de forma relevante para el reflujo de alto grado ni se mantiene en la IVU recurrente. Una ecografía normal no descarta reflujo.",
+      "pearl": "Una ecografía renal y vesical normal no excluye un reflujo vesicoureteral, ni siquiera de alto grado.",
+      "trap": "Interpretar una ecografía normal como 'no tiene reflujo', cuando la prueba por sí sola es poco confiable para esa pregunta.",
+      "cita": [
+        {
+          "donde": "AAP 2026, revisión técnica sobre la precisión diagnóstica de la ecografía (RBUS) para reflujo vesicoureteral",
+          "texto": "The pooled sensitivity and specificity for children with their first UTI are 50% (95% confidence interval [CI], 42% to 58%) and 71% (95% CI, 62% to 78%), respectively. Accuracy does not substantially improve when restricted to the detection of high-grade (III-V) VUR (sensitivity: 66% [95% CI, 60% to 72%], specificity: 77% [95% CI, 71% to 82%]) or to children with recurrent UTI (sensitivity: 26% [95% CI, 23% to 28%], specificity: 79% [95% CI 76% to 81%])."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: la sensibilidad combinada es de solo ~50 %, por lo que una ecografía normal no descarta reflujo.",
+        "Correcta: sensibilidad y especificidad bajas (~50 %/71 %), que no mejoran de forma relevante para el reflujo de alto grado.",
+        "No: para el reflujo de alto grado la sensibilidad sube solo a ~66 %, lejos de ser un estándar confiable.",
+        "No: en la IVU recurrente la sensibilidad cae aún más (~26 %), no mejora."
+      ]
+    },
+    {
+      "id": "ped-c103",
+      "topic": "Neumología · NAC hospitalizada: duración y paso a vía oral",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niño de 5 años hospitalizado por neumonía adquirida en la comunidad no complicada, con ampicilina parenteral. A las 48 horas está <span class='hy'>afebril, con buena tolerancia oral y mejoría clínica franca</span>. El equipo discute cuánto debe durar el tratamiento total. ¿Qué conducta sigue la evidencia?",
+      "options": [
+        "Completar un curso parenteral de 7 a 10 días en el hospital, sin pasar a la vía oral",
+        "Mantener la vía parenteral hasta completar 10 días antes de siquiera considerar el paso a vía oral",
+        "Pasar a un oral tras la mejoría clínica: un curso corto total tiene cura clínica similar a uno parenteral más largo",
+        "Suspender el antibiótico en cuanto esté afebril, sin completar más días de tratamiento"
+      ],
+      "correct": 2,
+      "whyCorrect": "Según la revisión de Pediatrics in Review 2026, los niños hospitalizados con NAC no complicada que mejoran clínicamente con antibiótico parenteral dentro de 1 a 3 días y pasan a un curso oral corto tienen tasas de cura clínica y de fracaso de tratamiento similares a quienes reciben cursos parenterales más prolongados.",
+      "pearl": "La mejoría clínica y la tolerancia oral, no un número fijo de días IV, son las que guían el paso a vía oral.",
+      "trap": "Prolongar la vía parenteral por costumbre, sin que eso mejore los desenlaces frente a un paso oportuno a oral.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Hospitalized children with uncomplicated pneumonia who are improving clinically with parenteral antibiotics within 1 to 3 days of therapy and who were transitioned to a 3-day course of oral antibiotic therapy had similar clinical cure rates and treatment failure rates as those receiving longer parenteral antibiotic courses."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: un curso parenteral prolongado no mostró mejores desenlaces que el paso oportuno a oral.",
+        "No: el paso a oral se decide por la mejoría clínica, no por completar un número fijo de días IV.",
+        "Correcta: pasar a oral tras la mejoría clínica, con un curso corto total, tiene cura clínica y fracaso similares a un curso parenteral más largo.",
+        "No: la mejoría clínica no exime de completar el curso de antibiótico recomendado."
+      ]
+    },
+    {
+      "id": "ped-c104",
+      "topic": "Neumología · NAC: criterios de hospitalización",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niña de 2 años, con esquema de vacunación incompleto, con neumonía clínica no complicada. Está alerta, tolera bien la vía oral y <span class='hy'>sin tirajes ni otros signos de dificultad respiratoria grave</span>. Su frecuencia respiratoria es de 42/min (bajo el percentil 90 para la edad) y su saturación de oxígeno es 97 % en aire ambiente, a nivel del mar. ¿Amerita hospitalización por este cuadro?",
+      "options": [
+        "No: sin hipoxemia, dificultad respiratoria grave ni signos de alarma, se maneja de forma ambulatoria",
+        "Sí, toda neumonía en un niño menor de 2 años debe hospitalizarse sin más evaluación",
+        "Sí, porque su frecuencia respiratoria está elevada para la edad",
+        "Sí, porque tiene el esquema de vacunación incompleto"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los criterios propuestos para hospitalizar por NAC incluyen hipoxemia (SatO₂ <90 % a nivel del mar) o cianosis, dificultad respiratoria grave (taquipnea mayor al percentil 90 para la edad, apnea, quejido, aleteo nasal), neumonía complicada, sepsis o bacteriemia, signos de alarma (letargia o alteración del estado de conciencia, desnutrición grave, convulsiones), mala tolerancia oral o vómito persistente, infección confirmada o sospechada por SARM o S. pyogenes, y comorbilidades que aumentan el riesgo de desenlaces graves. Ni la edad ni el esquema de vacunación incompleto son, por sí mismos, criterio de hospitalización.",
+      "pearl": "Los criterios de hospitalización se basan en la gravedad clínica, no en la edad ni en el esquema de vacunación por sí solos.",
+      "trap": "Hospitalizar solo por la edad o por el esquema de vacunación incompleto, sin evaluar signos de gravedad.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management (Tabla 5)",
+          "texto": "Hypoxemia (pulse oximetry <90% on room air at sea level) or cyanosis; Severe respiratory distress: Tachypnea >90th percentile maximum respiratory rate for age, Apnea, Grunting, Nasal Flaring; Complicated pneumonia; Sepsis or bacteremia; Presence of danger signs: Lethargy or altered mentation, Severe malnutrition, Seizures; Poor oral intake or persistent vomiting; Confirmed or suspected infection by MRSA or Streptococcus pyogenes; Comorbid conditions that increase the risk for severe outcomes."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Summary",
+          "texto": "Patients with increased risk for severe disease and unfavorable outcomes are candidates for inpatient management of pneumonia (Level of evidence: strong)."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "Correcta: sin hipoxemia, dificultad respiratoria grave ni signos de alarma, puede manejarse ambulatoriamente.",
+        "No: la edad por sí sola no es un criterio de hospitalización en los criterios propuestos.",
+        "No: su frecuencia respiratoria está bajo el percentil 90 para la edad, por lo que no cumple el criterio de taquipnea grave.",
+        "No: el esquema de vacunación incompleto influye en la elección del antibiótico, no es un criterio de hospitalización por sí mismo."
+      ]
+    },
+    {
+      "id": "ped-c105",
+      "topic": "Nefrología · IVU: cuándo ofrecer cistouretrografía miccional",
+      "difficulty": "dificil",
+      "src": "aap_ivu26",
+      "tipo": "conducta",
+      "vignette": "Niño de 18 meses con <span class='hy'>su segunda IVU febril</span>, con ecografía renal y vesical normal en ambos episodios. ¿Le ofreces cistouretrografía miccional (CUMS)?",
+      "options": [
+        "Sí: en menores de 2 años, la segunda IVU febril es indicación para ofrecer CUMS",
+        "No: con ecografía normal en ambos episodios, la CUMS ya no aporta nada",
+        "Sí, pero solo si el segundo episodio fue por un germen distinto de E. coli",
+        "No: la CUMS tras la primera IVU febril ya descartó un reflujo relevante"
+      ],
+      "correct": 0,
+      "whyCorrect": "La guía AAP 2026 sugiere ofrecer CUMS en menores de 2 años con una segunda IVU febril, en niños de 2 años o más con una segunda IVU febril sin otro factor de riesgo explicativo, y en quienes tienen anomalías relevantes en la ecografía. La ecografía normal en ambos episodios no descarta un reflujo clínicamente relevante.",
+      "pearl": "La indicación de CUMS tras la primera IVU febril (solo con ecografía anormal) es distinta de la indicación tras una segunda IVU febril, ya indicada en menores de 2 años incluso con ecografía normal.",
+      "trap": "Asumir que, si ya se decidió no hacer CUMS tras la primera IVU febril, tampoco se ofrece tras una segunda.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 5B: The AAP Guideline Panel suggests offering VCUG in: children with clinically relevant abnormalities detected on RBUS after a first febrile UTI, all children younger than 2 years with a second febrile UTI, and children 2 years or older with a second febrile UTI and no alternative explanatory risk factors (conditional recommendation, high certainty of evidence of test accuracy, low certainty of evidence of overall effect)."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "Correcta: en menores de 2 años, la segunda IVU febril es indicación para ofrecer CUMS, aunque la ecografía sea normal.",
+        "No: la ecografía normal no descarta un reflujo clínicamente relevante; la segunda IVU febril sigue siendo indicación.",
+        "No: el germen distinto de E. coli es un factor adicional, pero aquí ya hace indicación la segunda IVU febril en sí.",
+        "No: la decisión tras la primera IVU febril no determina la conducta tras una segunda."
+      ]
+    },
+    {
+      "id": "ped-c106",
+      "topic": "Nefrología · IVU: profilaxis en reflujo vesicoureteral de alto riesgo",
+      "difficulty": "avanzada",
+      "src": "aap_ivu26",
+      "tipo": "conducta",
+      "vignette": "Niño de 3 años con <span class='hy'>reflujo vesicoureteral grado IV y cicatriz renal demostrada</span> tras una pielonefritis febril recurrente. La familia pregunta por la profilaxis antibiótica continua.",
+      "options": [
+        "No ofrecerla bajo ninguna circunstancia: la evidencia global no muestra beneficio neto de la profilaxis en el reflujo vesicoureteral",
+        "Solo si además tiene disfunción intestinal y vesical, sin otro criterio de alto riesgo presente",
+        "Indicarla de rutina a todo grado de reflujo, igual que en el grado I-II de bajo riesgo",
+        "Es una opción razonable: a diferencia del bajo riesgo, en el reflujo de alto riesgo la profilaxis sí es válida"
+      ],
+      "correct": 3,
+      "whyCorrect": "La guía AAP 2026 sugiere no usar profilaxis de rutina en el reflujo de bajo riesgo (grado I-II sin disfunción intestinal y vesical), pero reconoce que en el reflujo de alto riesgo (grado IV o V, reflujo intrarrenal, cicatriz renal demostrada, anomalías estructurales, pielonefritis recurrente, bacteriemia con ingreso a UCI, o disfunción intestinal y vesical) la profilaxis es una opción, no una recomendación de rutina.",
+      "pearl": "El reflujo grado III queda en una categoría de riesgo poco clara; ahí la profilaxis puede considerarse para familias que valoran más la posible reducción de infecciones que la exposición a antibióticos.",
+      "trap": "Tratar 'profilaxis no es de rutina' como 'profilaxis nunca se ofrece', sin distinguir el reflujo de bajo riesgo del de alto riesgo.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "The panel recognized, through comprehensive evidence review, that grade III VUR spans an unclear risk category... For children with high-risk VUR, CAP is an option. The panel defined high-risk VUR as the presence of any of the following: Grade IV or grade V VUR; Intrarenal reflux; Demonstrated renal scarring/nephropathy; Renal/ureteral structural or cortical abnormalities; Recurrent pyelonephritis; Bacteremia resulting in intensive care unit admission; BBD (excluding functional constipation)."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: en el reflujo de alto riesgo la guía sí reconoce la profilaxis como una opción válida.",
+        "No: la disfunción intestinal y vesical es uno de los criterios de alto riesgo, pero este caso ya cumple otro (grado IV con cicatriz renal).",
+        "No: en el reflujo grado I-II de bajo riesgo la guía sugiere no usarla de rutina.",
+        "Correcta: la profilaxis es una opción razonable en el reflujo de alto riesgo, a diferencia del de bajo riesgo."
+      ]
+    },
+    {
+      "id": "ped-c107",
+      "topic": "Nefrología · IVU: tratamiento corto en la cistitis sin fiebre",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "tipo": "datos",
+      "vignette": "Niña de 4 años, previamente sana, con ardor miccional y necesidad urgente de orinar desde ayer, <span class='hy'>sin fiebre</span>. El laboratorio confirma la infección. La familia pregunta cuántos días necesita de antibiótico.",
+      "options": [
+        "3 a 5 días",
+        "5 a 7 días",
+        "10 a 14 días",
+        "Un solo día, en dosis única"
+      ],
+      "correct": 0,
+      "whyCorrect": "En niños de 2 años o más, sin anomalía anatómica conocida, con síntomas urinarios bajos (cistitis) sin fiebre, la guía AAP 2026 sugiere un curso de 3 a 5 días. El curso de 5 a 7 días se reserva para la IVU febril (pielonefritis) en este mismo grupo, o para el lactante de 2 a 24 meses.",
+      "pearl": "La duración depende del cuadro, no de una regla única: la cistitis afebril en mayores de 2 años, la IVU febril en el mismo grupo, y el lactante pequeño tienen duraciones distintas.",
+      "trap": "Usar el mismo curso de 5 a 7 días para toda IVU, sin distinguir la cistitis afebril del cuadro febril.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "The panel suggests a 3- to 5-d course of antibiotics for children 2 y and older with no known underlying anatomic abnormalities of the urinary tract presenting with nonfebrile UTI with referred urinary symptoms suggestive of cystitis (specifically urinary urgency and incontinence, dysuria, or urinary frequency)."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "Correcta: cistitis afebril en mayores de 2 años sin anomalía conocida, 3 a 5 días.",
+        "No: 5 a 7 días se reserva para la IVU febril o para el lactante de 2 a 24 meses.",
+        "No: un curso tan prolongado no está indicado para este cuadro sin complicaciones.",
+        "No: la dosis única no es el esquema recomendado en este grupo."
+      ]
+    },
+    {
+      "id": "ped-c108",
+      "topic": "Nefrología · IVU: duración en el lactante de 2 a 24 meses",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "tipo": "datos",
+      "vignette": "Lactante de 10 meses, con buen estado general y buena tolerancia oral, que tiene <span class='hy'>fiebre y una infección urinaria confirmada</span>. El equipo pediátrico decide la duración total del antibiótico.",
+      "options": [
+        "3 a 5 días, igual que en el niño mayor con cistitis",
+        "10 a 14 días, por ser menor de 1 año",
+        "Depende solo de si el urocultivo se negativiza a las 48 horas",
+        "5 a 7 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "La guía AAP 2026 sugiere un curso de 5 a 7 días para los lactantes de 2 a 24 meses con IVU. El curso de 3 a 5 días es para la cistitis afebril en mayores de 2 años; un curso más prolongado (>7 días) se reserva para grupos de mayor riesgo (8 días a 2 meses, anomalía anatómica, bacteriemia asociada o falta de respuesta inicial).",
+      "pearl": "La edad (2 a 24 meses) por sí sola ya define una duración distinta de la del niño mayor, con o sin fiebre.",
+      "trap": "Prolongar el tratamiento a 10-14 días solo por la edad, sin que haya otro factor de riesgo.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "The Panel suggests a 5- to 7-d course of antibiotics for children ages 2 mo to 24 mos with UTI."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: el curso de 3 a 5 días es para la cistitis afebril en mayores de 2 años, no para este grupo de edad.",
+        "No: un curso tan prolongado no está indicado solo por la edad, sin otro factor de riesgo.",
+        "No: la duración se define por el cuadro y la edad, no por repetir el urocultivo a las 48 horas.",
+        "Correcta: 5 a 7 días para los lactantes de 2 a 24 meses con IVU."
+      ]
+    },
+    {
+      "id": "ped-c109",
+      "topic": "Nefrología · IVU: tratamiento de la pielonefritis febril en el preescolar",
+      "difficulty": "dificil",
+      "src": "aap_ivu26",
+      "tipo": "datos",
+      "vignette": "Niño de 4 años con malestar, dolor lumbar y <span class='hy'>temperatura de 39,5 °C</span>; el laboratorio confirma la infección urinaria. El equipo decide cuánto debe durar el antibiótico.",
+      "options": [
+        "5 a 7 días",
+        "3 a 5 días, igual que cualquier IVU en un niño de esta edad",
+        "Un único día de antibiótico parenteral y luego observación",
+        "14 días, por tratarse de pielonefritis"
+      ],
+      "correct": 0,
+      "whyCorrect": "En niños de 2 años o más sin anomalía anatómica conocida, la guía AAP 2026 sugiere 5 a 7 días cuando hay signos y síntomas de pielonefritis (como fiebre ≥39 °C); el curso de 3 a 5 días es para la cistitis afebril en este mismo grupo de edad.",
+      "pearl": "Misma edad, distinta duración: lo que cambia el curso es si hay fiebre/pielonefritis o solo cistitis.",
+      "trap": "Usar siempre el mismo curso corto (3-5 días) en el niño mayor, sin distinguir cistitis de pielonefritis febril.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "The panel suggests a 5- to 7-d course of antibiotics for children 2 y and older with no known underlying anatomic abnormalities of the urinary tract presenting with signs and symptoms concerning for pyelonephritis (eg, fever ≥102.2°F)."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "Correcta: 5 a 7 días cuando hay signos de pielonefritis, como la fiebre ≥39 °C, en el niño de 2 años o más.",
+        "No: 3 a 5 días es el curso para la cistitis afebril, no para la pielonefritis febril.",
+        "No: un solo día de antibiótico no es el esquema recomendado para este cuadro.",
+        "No: 14 días no corresponde a este grupo sin otro factor de alto riesgo."
+      ]
+    },
+    {
+      "id": "ped-c110",
+      "topic": "Nefrología · IVU: cuándo prolongar el tratamiento más de 7 días",
+      "difficulty": "avanzada",
+      "src": "aap_ivu26",
+      "tipo": "conducta",
+      "vignette": "Lactante de 5 meses con IVU febril y <span class='hy'>hemocultivo positivo para el mismo germen</span> (bacteriemia asociada). Tras la mejoría clínica inicial, el equipo decide la duración total del tratamiento. ¿Qué curso sigue la evidencia?",
+      "options": [
+        "El mismo curso de 5 a 7 días que cualquier lactante de 2 a 24 meses con IVU febril",
+        "3 a 5 días, porque ya mejoró clínicamente",
+        "Suspender el antibiótico apenas el hemocultivo se negativice, sin importar los días",
+        "Un curso más prolongado (más de 7 días), por la bacteriemia asociada"
+      ],
+      "correct": 3,
+      "whyCorrect": "La guía AAP 2026 reconoce que un curso antimicrobiano más prolongado (>7 días) puede ofrecerse a lactantes de 8 días a 2 meses, niños con anomalía anatómica genitourinaria, niños con bacteriemia asociada, o niños que no responden al curso inicial. La bacteriemia asociada es, por sí sola, uno de esos criterios de alto riesgo.",
+      "pearl": "La bacteriemia asociada a la IVU es uno de los criterios que justifican prolongar el tratamiento más allá de 7 días, aunque haya mejoría clínica.",
+      "trap": "Aplicar el curso estándar de 5 a 7 días a un lactante con bacteriemia asociada, sin reconocer el criterio de alto riesgo.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "A more prolonged antimicrobial course (>7 days) may be provided for infants age 8 d to 2 mos; children with underlying anatomic genitourinary abnormalities; children who have associated bacteremia; or children who do not respond (with resolved or resolving signs and symptoms) to their initial antimicrobial course."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: la bacteriemia asociada es un criterio de alto riesgo que justifica un curso más prolongado, no el estándar de 5 a 7 días.",
+        "No: la mejoría clínica no descarta el criterio de alto riesgo que supone la bacteriemia asociada.",
+        "No: la duración se decide por los criterios de riesgo, no solo por la negativización del hemocultivo.",
+        "Correcta: la bacteriemia asociada justifica un curso más prolongado (>7 días), pese a la mejoría clínica."
+      ]
+    },
+    {
+      "id": "ped-c111",
+      "topic": "Neumología · NAC ambulatoria: frecuencia de la dosis de amoxicilina",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "tipo": "datos",
+      "vignette": "Niño de 3 años con NAC no complicada que se tratará con amoxicilina en dosis alta (90 mg/kg/día) de forma ambulatoria. La madre pregunta si es mejor dividirla en <span class='hy'>2 o en 3 tomas al día</span>.",
+      "options": [
+        "Dividida en 2 tomas al día: tan eficaz como en 3 tomas, con mejor adherencia",
+        "Dividida en 3 tomas al día: la única forma de alcanzar niveles adecuados contra el neumococo",
+        "En una sola toma al día, para mejorar aún más la adherencia",
+        "La frecuencia no importa, solo importa completar los días de tratamiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "Al comparar la misma dosis diaria de amoxicilina en alta dosis, dividirla en 2 tomas al día parece ser tan eficaz como en 3 tomas, con el beneficio de mejor adherencia; por eso se considera de primera línea en contextos con alta resistencia del neumococo a los betalactámicos.",
+      "pearl": "La dosis diaria total (90 mg/kg/día) es lo que importa para superar la resistencia; dividirla en 2 tomas no reduce la eficacia.",
+      "trap": "Asumir que más tomas al día siempre significa mejor cobertura antibiótica.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tratamiento",
+          "texto": "When comparing the same daily dose, dividing the amoxicillin dose in twice daily doses seems to be as efficacious as 3 times daily doses, with the benefit of better compliance, and thus should be considered as a first-line treatment in settings where high S. pneumoniae B-lactam resistance is common."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "Correcta: dividida en 2 tomas, la misma dosis diaria es tan eficaz como en 3 tomas, con mejor adherencia.",
+        "No: la evidencia muestra eficacia similar entre 2 y 3 tomas al día con la misma dosis diaria.",
+        "No: la evidencia compara 2 y 3 tomas al día, no una sola toma diaria.",
+        "No: la frecuencia de la dosis sí se discute porque afecta la adherencia, aunque la dosis diaria total sea la misma."
+      ]
+    },
+    {
+      "id": "ped-c112",
+      "topic": "Neumología · NAC ambulatoria: fracaso del tratamiento inicial",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niño de 5 años con NAC no complicada en tratamiento ambulatorio con amoxicilina. A las 72 horas <span class='hy'>sigue con fiebre y sin mejoría clínica</span>, pero no cumple criterios de hospitalización. ¿Qué haces?",
+      "options": [
+        "Repetir amoxicilina por otro curso completo, sin cambiar de antibiótico",
+        "Hospitalizar solo porque no respondió a las 72 horas, aunque no cumpla otros criterios",
+        "Cambiar a un agente oral de segunda línea (p. ej., amoxicilina-clavulánico o cefuroxima)",
+        "Suspender el antibiótico y esperar, porque la mayoría de las NAC en niños son virales"
+      ],
+      "correct": 2,
+      "whyCorrect": "El fracaso del tratamiento se considera cuando no hay mejoría clínica o de laboratorio pese a 48 horas de antibiótico apropiado. En quienes fracasan el tratamiento ambulatorio y no cumplen criterios de hospitalización, se puede usar un agente oral de segunda línea como amoxicilina-clavulánico, cefprozilo, cefuroxima, cefpodoxima, levofloxacina o linezolid.",
+      "pearl": "El fracaso del tratamiento se define por la falta de mejoría a las 48 horas, no solo por persistir la fiebre un día más.",
+      "trap": "Hospitalizar automáticamente ante cualquier fracaso ambulatorio, sin evaluar si cumple los criterios de ingreso.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tratamiento",
+          "texto": "Treatment failure is considered when there is a lack of clinical or laboratory improvement despite receiving 48 hours of appropriate antibiotic administration."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tratamiento",
+          "texto": "Patients who present with uncomplicated pneumonia with failed outpatient treatment and who do not meet inpatient criteria may benefit from an oral second-line agent, such as amoxicillin-clavulanate, cefprozil, cefuroxime, cefpodoxime, levofloxacin, or linezolid."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: ante el fracaso del tratamiento se cambia a un agente de segunda línea, no se repite el mismo antibiótico.",
+        "No: el fracaso del tratamiento ambulatorio no es, por sí solo, un criterio de hospitalización si no cumple los demás criterios.",
+        "Correcta: un agente oral de segunda línea es la opción cuando falla el tratamiento ambulatorio y no hay criterios de hospitalización.",
+        "No: la falta de mejoría a las 48-72 horas, con un diagnóstico clínico de NAC, no es momento de suspender el tratamiento."
+      ]
+    },
+    {
+      "id": "ped-c113",
+      "topic": "Neumología · NAC hospitalizada: sospecha de Staphylococcus aureus",
+      "difficulty": "avanzada",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niño de 7 años hospitalizado por NAC con <span class='hy'>neumonía necrotizante y derrame pleural grande</span>; se sospecha Staphylococcus aureus sensible a meticilina. El equipo discute el antibiótico.",
+      "options": [
+        "Ceftriaxona sola: amplio espectro y primera opción para toda NAC hospitalizada, sin excepción",
+        "Evitar la ceftriaxona sola: tiene más fracasos frente a S. aureus que otras cefalosporinas anti-estafilocócicas",
+        "Azitromicina sola, porque cubre bien tanto al neumococo como al estafilococo en este contexto",
+        "Ampicilina sola en dosis estándar para neumococo, sin ninguna cobertura adicional para estafilococo"
+      ],
+      "correct": 1,
+      "whyCorrect": "La ceftriaxona tiene tasas de fracaso del tratamiento más altas frente a S. aureus sensible a meticilina, comparada con otras cefalosporinas anti-estafilocócicas, y no debe usarse cuando se sospecha neumonía por S. aureus. La clindamicina o la vancomicina se usan cuando se busca cobertura de SARM, considerando los patrones locales de resistencia.",
+      "pearl": "Un cuadro necrotizante o con derrame grande debe hacer sospechar S. aureus y replantear la cobertura habitual para neumococo.",
+      "trap": "Asumir que la ceftriaxona, por ser de amplio espectro, cubre bien cualquier neumonía bacteriana, incluida la estafilocócica.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Inpatient Management",
+          "texto": "Ceftriaxone has higher treatment failure rates when treating methicillin-sensitive Staphylococcus aureus pneumonia, when compared to other anti-staphylococcal cephalosporins, and should not be used when S. aureus pneumonia is suspected. Clindamycin and vancomycin are used when MRSA coverage is desired, though local resistance patterns should be considered."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: la ceftriaxona tiene más fracasos frente a S. aureus sensible a meticilina y no debe usarse sola si se sospecha este germen.",
+        "Correcta: la ceftriaxona debe evitarse sola cuando se sospecha S. aureus, por sus mayores tasas de fracaso frente a este germen.",
+        "No: la azitromicina sola no cubre adecuadamente ni al neumococo ni al estafilococo en este contexto.",
+        "No: ante la sospecha de S. aureus se necesita cobertura adicional, no solo la cobertura habitual para neumococo."
+      ]
+    },
+    {
+      "id": "ped-c114",
+      "topic": "Neumología · NAC hospitalizada: fracaso del tratamiento y complicaciones",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niño de 6 años hospitalizado por NAC, con antibiótico apropiado para su peso. A las 72 horas <span class='hy'>persiste febril y sin mejoría clínica ni de laboratorio</span>. ¿Qué debe hacerse primero?",
+      "options": [
+        "Cambiar empíricamente a un antibiótico de más amplio espectro, sin más estudios",
+        "Esperar una semana más, porque la fiebre puede persistir varios días incluso con buena respuesta",
+        "Repetir solo el hemograma y la PCR, que son suficientes para identificar la complicación",
+        "Investigar complicaciones (p. ej., con ecografía o radiografía de tórax), dado que hay fracaso del tratamiento"
+      ],
+      "correct": 3,
+      "whyCorrect": "El fracaso del tratamiento (falta de mejoría clínica o de laboratorio pese a 48 horas de antibiótico apropiado) obliga a sospechar e investigar complicaciones, con radiografía o ecografía según el caso; el hemograma, la PCR y la procalcitonina no aportan beneficio adicional para identificar complicaciones.",
+      "pearl": "Ante el fracaso del tratamiento, se buscan complicaciones con imágenes, no solo con más exámenes de sangre.",
+      "trap": "Cambiar de antibiótico a ciegas ante el fracaso, sin antes buscar una complicación que lo explique.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "However, it is paramount to suspect complications in all children with CAP presenting with treatment failure. In such instances, CXRs or ultrasonography are recommended as initial steps in evaluation. Laboratory testing with CBC, CRP, PCT, and blood culture do not provide additional benefit identifying complications."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: antes de cambiar el antibiótico a ciegas, se debe investigar una posible complicación.",
+        "No: el fracaso del tratamiento (sin mejoría a las 48 horas) ya amerita investigar, no solo esperar más días.",
+        "No: el hemograma, la PCR y la procalcitonina no aportan beneficio adicional para identificar complicaciones.",
+        "Correcta: el fracaso del tratamiento obliga a sospechar e investigar complicaciones, con imágenes como paso inicial."
+      ]
+    },
+    {
+      "id": "ped-c115",
+      "topic": "Neumología · NAC: desnutrición como factor de gravedad",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "tipo": "conducta",
+      "vignette": "Niño de 2 años con NAC clínica y <span class='hy'>desnutrición grave</span> (peso muy bajo para la edad). No tiene hipoxemia ni dificultad respiratoria grave en este momento. ¿Cómo influye la desnutrición en la decisión de manejo?",
+      "options": [
+        "No influye: la decisión depende solo de la saturación de oxígeno y la dificultad respiratoria",
+        "Aumenta el riesgo de desenlaces graves y de muerte, y debe pesar en la decisión de manejo",
+        "Solo importa si además tiene bajo peso al nacer, no la desnutrición actual",
+        "La desnutrición únicamente cambia la elección del antibiótico, no el riesgo de muerte"
+      ],
+      "correct": 1,
+      "whyCorrect": "Los niños con desnutrición moderada admitidos por neumonía tuvieron el doble de riesgo de morir comparados con niños con peso normal para la edad, y los hospitalizados con desnutrición grave tuvieron un riesgo 4,5 veces mayor. La desnutrición es, por tanto, un indicador de peor pronóstico que debe considerarse más allá de los signos vitales en el momento de la evaluación.",
+      "pearl": "La desnutrición, no solo la hipoxemia o la dificultad respiratoria, es un predictor independiente de mortalidad en la NAC pediátrica.",
+      "trap": "Evaluar la gravedad de la NAC solo por los signos vitales del momento, sin considerar comorbilidades como la desnutrición.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Risk Factors",
+          "texto": "Children with moderate malnutrition who were admitted with pneumonia were twice as likely to die when compared with children with a normal weight for age. Furthermore, children hospitalized with severe malnutrition were 4.5 times as likely to die."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: la desnutrición es, por sí misma, un factor que aumenta el riesgo de desenlaces graves.",
+        "Correcta: la desnutrición aumenta el riesgo de muerte y debe pesar en la decisión de manejo, más allá de los signos vitales actuales.",
+        "No: la desnutrición actual, no solo el antecedente de bajo peso al nacer, es la que se asocia a mayor mortalidad.",
+        "No: la desnutrición se asocia a mayor riesgo de muerte, no solo a un cambio en el antibiótico."
+      ]
+    },
+    {
+      "id": "ped-c116",
+      "topic": "Neumología · NAC: valor de la procalcitonina",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "tipo": "critica",
+      "vignette": "Niño de 4 años hospitalizado por NAC con procalcitonina elevada. El residente concluye que esto <span class='hy'>confirma una etiología bacteriana</span> y que amerita vigilancia más estrecha. ¿Qué le corriges?",
+      "options": [
+        "Nada: la procalcitonina elevada por sí sola ya confirma una etiología bacteriana",
+        "Descarta causa bacteriana, porque es un marcador exclusivamente viral",
+        "No confirma causa bacteriana, pero sí se asocia a peores desenlaces y mayor estancia hospitalaria",
+        "No aporta ninguna información útil en la NAC pediátrica"
+      ],
+      "correct": 2,
+      "whyCorrect": "Una procalcitonina (PCT) más alta se asoció con peores desenlaces de la neumonía y mayor estancia hospitalaria, por lo que puede usarse para estratificar el riesgo; sin embargo, una PCT alta no aumentó la probabilidad de neumonía bacteriana ni fue diferente entre quienes recibieron antibiótico y quienes no, por lo que no confirma por sí sola una etiología bacteriana.",
+      "pearl": "La procalcitonina es útil para pronóstico (gravedad, estancia), no para distinguir etiología bacteriana de viral.",
+      "trap": "Usar una procalcitonina elevada como 'prueba' de que la neumonía es bacteriana.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Laboratory and Microbiologic Testing",
+          "texto": "Increased PCT was seen with both worse pneumonia outcomes and increased hospital length of stay. However, high PCT did not increase the odds of bacterial pneumonia, nor did it differ between those who received antibiotics and those who had not received antibiotics beforehand."
+        }
+      ],
+      "verificado": "2026-12-07",
+      "porOpcion": [
+        "No: una PCT alta no aumentó la probabilidad de neumonía bacteriana en los estudios revisados.",
+        "No: la PCT no es un marcador exclusivamente viral; una PCT alta tampoco descarta causa bacteriana.",
+        "Correcta: la PCT alta se asocia a peores desenlaces y mayor estancia, pero no confirma por sí sola una causa bacteriana.",
+        "No: la PCT sí aporta información pronóstica (desenlaces, estancia), aunque no diagnostique la etiología."
       ]
     }
   ],
