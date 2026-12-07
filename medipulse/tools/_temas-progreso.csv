@@ -20,3 +20,19 @@ mas-c10,Mastología,Lesiones de mama con atipia,enfermedad
 mas-c11,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
 mas-c12,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
 mas-c13,Mastología,Tamizaje de cáncer de mama (mamografía),tamizaje/prevención
+tox-c01,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c02,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c03,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c04,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c05,Toxicología,Intoxicación por acetaminofén,fármaco/tóxico
+tox-c06,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c07,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c08,Toxicología,Intoxicación por opioides,fármaco/tóxico
+tox-c09,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c10,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c11,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c12,Toxicología,Intoxicación por organofosforados,fármaco/tóxico
+tox-c13,Toxicología,Intoxicación por carbamatos,fármaco/tóxico
+tox-c14,Toxicología,Intoxicación por anticolinérgicos,fármaco/tóxico
+tox-c15,Toxicología,Intoxicación por benzodiacepinas,fármaco/tóxico
+tox-c16,Toxicología,Intoxicación por antidepresivos tricíclicos,fármaco/tóxico
