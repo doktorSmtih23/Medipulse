@@ -127,12 +127,17 @@ function answerQ(q, o, exam, c){
       ${srcLine(q)}
       ${enfoqueTrasResponder(q)}
       ${prueba ? `<div class="note xs" style="margin:0">▶ Era una prueba de tu versión: no se guardó ni cuenta en tu progreso.</div>` : ""}
-      <div ${prueba ? "hidden" : ""}><div class="acciones-caso"><button class="btn sm ghost" id="repBtn" title="¿Error o dato desactualizado? Repórtalo">🚩 Reportar error</button><button class="btn sm ghost" id="fixBtn">✏️ Corregir</button><button class="btn sm ghost" id="verBtn">📝 Mi versión</button><button class="btn sm ghost" id="archBtn">🗄️ Archivar</button></div><div id="repBox"></div><div id="fixBox"></div></div>
+      <div ${prueba ? "hidden" : ""}><div class="acciones-caso"><button class="btn sm ghost" id="markBtn" title="Guárdala para revisarla después, sin salir de aquí">🔖 Marcar para revisión</button><button class="btn sm ghost" id="repBtn" title="¿Error o dato desactualizado? Repórtalo">🚩 Reportar error</button><button class="btn sm ghost" id="fixBtn">✏️ Corregir</button><button class="btn sm ghost" id="verBtn">📝 Mi versión</button><button class="btn sm ghost" id="archBtn">🗄️ Archivar</button></div><div id="repBox"></div><div id="fixBox"></div></div>
       <button class="btn primary block" id="nextBtn">${prueba ? "← Volver a editar" : "Siguiente →"}</button>
     </div>`;
   // La explicación queda debajo de las opciones: se sube para que se vea sin adivinar que hay que bajar.
   requestAnimationFrame(() => { const r = $("#fbBox").getBoundingClientRect();
     if (r.top > innerHeight * .55) scrollBy({top: r.top - innerHeight * .4, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+  $("#markBtn").onclick = ()=>{
+    if (reportarRapido("q"+q.id, "Distractores poco plausibles o muy fáciles")) {
+      $("#markBtn").replaceWith(Object.assign(document.createElement("span"), {className: "xs muted archivado", textContent: "🔖 Marcada: la revisas en Fuentes → Reportes."}));
+    } else toast("Ya estaba marcada.");
+  };
   $("#repBtn").onclick = ()=>openReportForm("q"+q.id, $("#repBox"));
   $("#fixBtn").onclick = ()=>openCorregir("q", q, $("#fixBox"));
   $("#verBtn").onclick = ()=>{ if (confirmLeave()) { go("new"); editarCaso(q); } };
