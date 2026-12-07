@@ -1,0 +1,161 @@
+// ===================================================================
+// FUSIONAR EL PROGRESO ENTRE DOS DISPOSITIVOS
+// Cuando los dos dispositivos cambiaron algo desde la última vez que se sincronizaron (js/sync.js), en vez
+// de preguntar cuál conservar y descartar el otro, se combinan:
+//   - el progreso (repasos, racha, estadísticas, gasto de IA del mes...) se suma o se queda con lo más
+//     avanzado de cada lado.
+//   - lo que el usuario creó o subió (preguntas y fichas propias, fuentes, notas, apuntes, reportes...) se
+//     une por id; si el mismo id aparece en los dos lados con contenido distinto, se trata como una edición
+//     (gana la más reciente) o, si no hay forma de saberlo, como un choque de numeración (el ítem de aquí
+//     conserva su id; el del otro dispositivo recibe uno nuevo, para no perder ninguno de los dos).
+//   - las preferencias de este dispositivo (tema, nivel de la IA, avisos ya vistos...) se quedan como están
+//     aquí: no tiene sentido traerlas del otro.
+// No escribe en S ni lo necesita: recibe dos copias (la de aquí, S, y la que trajo el servidor) y devuelve
+// una nueva, que sync.js aplica con aplicarRespaldo() y vuelve a subir.
+// ===================================================================
+
+function fusJSONigual(a, b){ return JSON.stringify(a) === JSON.stringify(b); }
+function fusConcatSinDup(a, b){
+  a = a || []; b = b || [];
+  const vistos = new Set(a.map(x => JSON.stringify(x))), out = a.slice();
+  for (const x of b) { const s = JSON.stringify(x); if (!vistos.has(s)) { vistos.add(s); out.push(x); } }
+  return out;
+}
+// Objeto plano clave→número (p. ej. perlas.vista, S.refuerzo): por clave, el mayor de los dos lados.
+function fusMaxPorClave(a, b){
+  a = a || {}; b = b || {};
+  const out = {};
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) out[k] = Math.max(a[k] || 0, b[k] || 0);
+  return out;
+}
+// Objeto plano clave→registro con un campo de fecha (S.check, S.over): por clave, se queda con el registro
+// que tenga la fecha más reciente; si uno de los dos lados no tiene la clave, se usa el que sí la tenga.
+function fusGanaMasReciente(a, b, campoFecha){
+  a = a || {}; b = b || {};
+  const out = {};
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])){
+    const x = a[k], y = b[k];
+    out[k] = !x ? y : !y ? x : (y[campoFecha] || 0) >= (x[campoFecha] || 0) ? y : x;
+  }
+  return out;
+}
+// Renombra las claves de un objeto clave→valor según un mapa {claveVieja: claveNueva} (para S.srs, S.hidden,
+// S.over, cuando un ítem propio del otro dispositivo recibió un id nuevo por chocar con uno de aquí).
+function fusRenombrarClaves(dic, mapa){
+  if (!dic || !Object.keys(mapa).length) return dic || {};
+  const out = Object.assign({}, dic);
+  for (const [vieja, nueva] of Object.entries(mapa)) if (vieja in out) { out[nueva] = out[vieja]; delete out[vieja]; }
+  return out;
+}
+// Arreglos con id (S.notes, S.reports, S.sources, S.apuntes): unión por id; si el mismo id trae contenido
+// distinto en los dos lados, gana el que tenga el campo de fecha más reciente.
+function fusUnirPorId(a, b, campoFecha){
+  const porId = new Map((a || []).map(it => [String(it.id), it]));
+  for (const it of (b || [])){
+    const clave = String(it.id), actual = porId.get(clave);
+    if (!actual || fusJSONigual(actual, it)) { porId.set(clave, it); continue; }
+    if ((it[campoFecha] || 0) >= (actual[campoFecha] || 0)) porId.set(clave, it);
+  }
+  return [...porId.values()];
+}
+// Arreglos sin id, identificados por un campo tipo nombre (S.tpls por «name», S.especialidades por
+// «nombre»): unión por ese campo; ante un choque de contenido se conserva el de aquí.
+function fusUnirPorNombre(a, b, campo){
+  const porNombre = new Map((a || []).map(it => [it[campo], it]));
+  for (const it of (b || [])) if (!porNombre.has(it[campo])) porNombre.set(it[campo], it);
+  return [...porNombre.values()];
+}
+
+// Los ítems propios (S.userQ/userC/userH) usan un id numérico correlativo (S.seq). Si los dos dispositivos
+// crearon ítems nuevos por separado después de la última sincronización, pueden haber usado el mismo
+// número para cosas distintas: se detecta (mismo id, contenido distinto, sin que sea una edición) y el del
+// otro dispositivo recibe un id nuevo. Devuelve el arreglo combinado y, en `fuera`, los cambios de id
+// (clave «tipo+idViejo» → «tipo+idNuevo») para trasladar S.srs/S.hidden/S.over de esos ítems.
+function fusUnirPropios(prefijo, a, b, contador, remapa){
+  const porId = new Map((a || []).map(it => [String(it.id), it]));
+  for (const it of (b || [])){
+    const clave = String(it.id), actual = porId.get(clave);
+    if (!actual) { porId.set(clave, it); continue; }
+    if (fusJSONigual(actual, it)) continue;
+    // Si cualquiera de los dos tiene `updated` (vigencia.js edita en el sitio y lo marca), es una edición
+    // real del mismo ítem: gana la más reciente, no un choque de numeración.
+    if (actual.updated || it.updated){
+      if ((it.updated || 0) > (actual.updated || 0)) porId.set(clave, it);
+      continue;
+    }
+    contador.n++;
+    const nuevoId = contador.n;
+    porId.set(String(nuevoId), Object.assign({}, it, {id: nuevoId}));
+    remapa[prefijo + clave] = prefijo + nuevoId;
+  }
+  return [...porId.values()];
+}
+
+function sincFusionar(loc, rem){
+  loc = loc || {}; rem = rem || {};
+  const contador = {n: Math.max(loc.seq || 0, rem.seq || 0)};
+  const remapa = {}; // «q12» → «q48», etc., cuando un ítem del otro dispositivo se renumeró
+  const userQ = fusUnirPropios("q", loc.userQ, rem.userQ, contador, remapa);
+  const userC = fusUnirPropios("c", loc.userC, rem.userC, contador, remapa);
+  const userH = fusUnirPropios("h", loc.userH, rem.userH, contador, remapa);
+
+  const remHidden = fusRenombrarClaves(rem.hidden, remapa);
+  const remOver = fusRenombrarClaves(rem.over, remapa);
+  const remSrs = fusRenombrarClaves(rem.srs, remapa);
+
+  // S.srs: por clave, se queda con el lado que tiene más repasos hechos (n crece en cada repaso, nunca baja).
+  const srs = {};
+  for (const k of new Set([...Object.keys(loc.srs || {}), ...Object.keys(remSrs)])){
+    const x = (loc.srs || {})[k], y = remSrs[k];
+    srs[k] = !x ? y : !y ? x : (y.n || 0) > (x.n || 0) ? y : x;
+  }
+
+  // S.log: por día, se suman los contadores (y los de cada especialidad dentro del día).
+  const log = {};
+  for (const k of new Set([...Object.keys(loc.log || {}), ...Object.keys(rem.log || {})])){
+    const x = (loc.log || {})[k], y = (rem.log || {})[k];
+    if (!x) { log[k] = y; continue; } if (!y) { log[k] = x; continue; }
+    const esp = {};
+    for (const e of new Set([...Object.keys(x.esp || {}), ...Object.keys(y.esp || {})])){
+      const ex = (x.esp || {})[e] || [0, 0], ey = (y.esp || {})[e] || [0, 0];
+      esp[e] = [ex[0] + ey[0], ex[1] + ey[1]];
+    }
+    log[k] = {sec: (x.sec || 0) + (y.sec || 0), q: (x.q || 0) + (y.q || 0), ok: (x.ok || 0) + (y.ok || 0), c: (x.c || 0) + (y.c || 0), esp};
+  }
+
+  // S.diag (diagnóstico inicial, en 3 pasos): se queda con el lado que llegó más lejos.
+  const avanceDiag = d => (d && d.p1 && d.p1.fin ? 1 : 0) + (d && d.p2 && d.p2.fin ? 1 : 0) + (d && d.p3 && d.p3.fin ? 1 : 0);
+  const diag = avanceDiag(rem.diag) > avanceDiag(loc.diag) ? rem.diag : loc.diag;
+
+  const estudioSes = fusConcatSinDup((loc.estudio || {}).ses, (rem.estudio || {}).ses).sort((a, b) => (a.ini || 0) - (b.ini || 0)).slice(-300);
+  const estudioInformes = fusConcatSinDup((loc.estudio || {}).informes, (rem.estudio || {}).informes).sort((a, b) => (a.at || 0) - (b.at || 0)).slice(-20);
+
+  return {
+    // Progreso: se combina.
+    srs, log, diag,
+    sims: fusConcatSinDup(loc.sims, rem.sims),
+    resp: fusConcatSinDup(loc.resp, rem.resp),
+    recons: fusConcatSinDup(loc.recons, rem.recons),
+    aiSpend: (() => { const out = {}; for (const k of new Set([...Object.keys(loc.aiSpend || {}), ...Object.keys(rem.aiSpend || {})])) out[k] = ((loc.aiSpend || {})[k] || 0) + ((rem.aiSpend || {})[k] || 0); return out; })(),
+    refuerzo: fusMaxPorClave(loc.refuerzo, rem.refuerzo),
+    perlas: {vista: fusMaxPorClave((loc.perlas || {}).vista, (rem.perlas || {}).vista), sabe: fusMaxPorClave((loc.perlas || {}).sabe, (rem.perlas || {}).sabe), hoy: (loc.perlas || {}).hoy},
+    estudio: {cfg: (loc.estudio || {}).cfg, ses: estudioSes, informes: estudioInformes, actual: (loc.estudio || {}).actual},
+
+    // Creado o subido por el usuario: se une por id (y, para los ítems propios, se reconcilia el contador).
+    userQ, userC, userH, seq: contador.n,
+    hidden: fusMaxPorClave(loc.hidden, remHidden),
+    over: fusGanaMasReciente(loc.over, remOver, "upd"),
+    check: fusGanaMasReciente(loc.check, rem.check, "at"),
+    notes: fusUnirPorId(loc.notes, rem.notes, "at"),
+    reports: fusUnirPorId(loc.reports, rem.reports, "at"),
+    sources: fusUnirPorId(loc.sources, rem.sources, "added"),
+    apuntes: fusUnirPorId(loc.apuntes, rem.apuntes, "upd"),
+    tpls: fusUnirPorNombre(loc.tpls, rem.tpls, "name"),
+    especialidades: fusUnirPorNombre(loc.especialidades, rem.especialidades, "nombre"),
+
+    // Preferencias y estado propio de este dispositivo: se quedan como están aquí.
+    theme: loc.theme, palette: loc.palette, exam: loc.exam, focus: loc.focus, hints: loc.hints, metaPdf: loc.metaPdf,
+    prac: loc.prac, metaMin: loc.metaMin, aiLevel: loc.aiLevel, aiProv: loc.aiProv,
+    lastBackup: loc.lastBackup, backupSnooze: loc.backupSnooze, iosWarnOk: loc.iosWarnOk
+  };
+}
