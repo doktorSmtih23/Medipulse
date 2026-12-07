@@ -53,7 +53,7 @@ const safeCss = s => s.replace(/<\/style/gi, "<\\/style");
 // se cuelgan con archivos grandes, así que sin --completo cada especialidad básica lleva una muestra que cabe
 // en su parte del presupuesto: primero los casos completos (análisis de cada opción y cita) y, entre ellos,
 // los más recientes. El banco completo sigue en la app web.
-const PRESUPUESTO_CASOS = 500 * 1024, N_BASICAS = 4;
+const PRESUPUESTO_CASOS = 480 * 1024, N_BASICAS = 4;
 // Recorte de prosa SOLO para el archivo único: no toca porOpcion ni cita (lo que prueban los tests de
 // contenido), así que nunca cambia si una pregunta es correcta. El banco fuente (data/contenido/*.js) queda
 // intacto; la app web siempre muestra whyCorrect/pearl/trap completos. Esto evita tener que acortar a mano
