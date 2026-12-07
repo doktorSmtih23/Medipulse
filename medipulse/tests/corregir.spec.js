@@ -19,6 +19,19 @@ test.describe("ya guardadas", () => {
     expect(await page.evaluate(() => srcLine(qById(2)))).toContain("corregido por ti");
   });
 
+  test("al corregir desde la sesión, lo corregido se ve de inmediato en la misma pregunta", async ({ page }) => {
+    await page.evaluate(() => startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "q", id: 2}]}]}));
+    await page.click("#opts .opt >> nth=0");
+    await page.click("#fixBtn");
+    await page.fill("#fixBox [data-qo='1']", "Opción corregida");
+    await page.fill("#fixBox [data-qe='whyCorrect']", "Explicación corregida");
+    await page.fill("#fixBox [data-qe='pearl']", "Perla corregida");
+    await page.click("#fixBox [data-corr-save]");
+    await expect(page.locator("#opts .opt >> nth=1")).toContainText("Opción corregida");
+    await expect(page.locator("#fbBox")).toContainText("Explicación corregida");
+    await expect(page.locator("#fbBox")).toContainText("Perla corregida");
+  });
+
   test("el resaltado del enunciado se conserva al corregir", async ({ page }) => {
     await page.evaluate(() => { const b = document.createElement("div"); b.id = "tbox"; document.body.appendChild(b); openCorregir("q", qById(2), b); });
     const texto = await page.inputValue("#tbox [data-qe='vignette']");
