@@ -1112,6 +1112,156 @@ MP_CONTENIDO.agregar({
         "No: 42 a 71 % recupera su nivel previo de actividades a los 6 meses.",
         "Correcta: la mediana de mortalidad al año es de 22 %, cerca de 1 de cada 5."
       ]
+    },
+    {
+      "id": "ort-c32",
+      "topic": "Traumatología · Lesión de nervio periférico: clasificación de Seddon",
+      "difficulty": "residencia",
+      "src": "jcot_nervio19",
+      "vignette": "Tras un trauma cerrado en el brazo, un paciente presenta debilidad motora transitoria distal a la lesión, <span class='hy'>sin pérdida de la continuidad anatómica del nervio</span>. ¿Qué tipo de lesión según la clasificación de Seddon es más consistente con este hallazgo?",
+      "options": [
+        "Neurapraxia: pérdida funcional transitoria sin pérdida de la continuidad del nervio",
+        "Axonotmesis: disrupción del axón y la mielina, con preservación del perineuro y el epineuro",
+        "Neurotmesis: pérdida funcional completa por desconexión total del nervio",
+        "Lesión de cuarto grado de Sunderland: disrupción del axón, el endoneuro y el perineuro"
+      ],
+      "correct": 0,
+      "whyCorrect": "La neurapraxia es la lesión nerviosa más leve: produce pérdida funcional transitoria sin que se pierda la continuidad anatómica del nervio, a diferencia de la axonotmesis y la neurotmesis, que sí implican disrupción estructural.",
+      "pearl": "Neurapraxia = déficit funcional transitorio, nervio anatómicamente íntegro; es el único grado sin ninguna disrupción estructural.",
+      "trap": "Confundir cualquier debilidad transitoria con axonotmesis, sin verificar que en la neurapraxia no hay disrupción del axón ni de sus cubiertas.",
+      "cita": [
+        {
+          "donde": "Management of peripheral nerve injury (Bhandari PS), J Clin Orthop Trauma 2019, Sección 1.1",
+          "texto": "In neurapraxia, transient functional loss is observed without affecting loss of nerve continuity."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la neurapraxia es pérdida funcional transitoria sin pérdida de la continuidad del nervio.",
+        "No: la axonotmesis sí implica disrupción del axón y la mielina, a diferencia del caso descrito.",
+        "No: la neurotmesis implica desconexión completa del nervio, no una debilidad transitoria.",
+        "No: el cuarto grado de Sunderland implica disrupción estructural, que no está presente aquí."
+      ]
+    },
+    {
+      "id": "ort-c33",
+      "topic": "Traumatología · Lesión de nervio periférico: axonotmesis vs. neurotmesis",
+      "difficulty": "residencia",
+      "src": "jcot_nervio19",
+      "vignette": "Un paciente tiene una lesión nerviosa con disrupción del axón y la mielina, pero con <span class='hy'>preservación del perineuro y el epineuro</span>. ¿Qué implica esto respecto a la necesidad de cirugía?",
+      "options": [
+        "La axonotmesis puede recuperarse espontáneamente, sin necesidad de reparación quirúrgica, a diferencia de la neurotmesis",
+        "La axonotmesis requiere reparación quirúrgica inmediata en cualquier caso, igual que la neurotmesis, por el mismo mecanismo de lesión",
+        "La axonotmesis equivale clínicamente a la neurapraxia y no amerita ningún seguimiento electrofisiológico",
+        "La axonotmesis descarta por completo cualquier grado de degeneración walleriana distal a la lesión"
+      ],
+      "correct": 0,
+      "whyCorrect": "Al preservarse el perineuro y el epineuro en la axonotmesis, los axones regenerantes tienen una vía estructural para alcanzar su destino, por lo que se espera recuperación espontánea completa, a diferencia de la neurotmesis, que no se recupera sin cirugía.",
+      "pearl": "Se espera recuperación completa en neurapraxia y en axonotmesis; solo la neurotmesis requiere cirugía para recuperarse.",
+      "trap": "Tratar la axonotmesis como si necesitara cirugía igual que la neurotmesis, por tener disrupción axonal, sin considerar que sus cubiertas de sostén están intactas.",
+      "cita": [
+        {
+          "donde": "Management of peripheral nerve injury (Bhandari PS), J Clin Orthop Trauma 2019, Sección 1.1 y 1.4",
+          "texto": "along with preservation of perineurium and epineurium is observed in axonotmesis... While complete recovery is expected in neuropraxia and axonotmesis, neurotmesis will not recover without surgical intervention."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la axonotmesis se recupera espontáneamente, sin cirugía, a diferencia de la neurotmesis.",
+        "No: la axonotmesis no requiere reparación quirúrgica inmediata; se espera recuperación espontánea.",
+        "No: la axonotmesis sí tiene disrupción axonal y amerita seguimiento electrofisiológico, a diferencia de la neurapraxia.",
+        "No: en la axonotmesis sí ocurre degeneración walleriana distal a la lesión, tras la disrupción axonal."
+      ]
+    },
+    {
+      "id": "ort-c34",
+      "topic": "Traumatología · Lesión de nervio periférico: momento del EMG",
+      "difficulty": "residencia",
+      "src": "jcot_nervio19",
+      "vignette": "Un paciente con sospecha de lesión nerviosa periférica reciente es llevado a electromiografía <span class='hy'>al tercer día tras la lesión</span>, y el estudio no muestra cambios de denervación. ¿Cómo interpretas este hallazgo?",
+      "options": [
+        "Puede esperarse hasta 2-3 semanas tras la lesión, pues antes de ese plazo el músculo puede no mostrar cambios de denervación en el EMG",
+        "El EMG debe realizarse en las primeras 24 horas, porque los cambios de denervación aparecen de inmediato tras la lesión, sin ningún retraso",
+        "El EMG no aporta información útil en la evaluación de una lesión nerviosa periférica reciente",
+        "Un EMG normal en cualquier momento tras la lesión descarta de forma definitiva una lesión axonal"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los cambios de denervación en el EMG (potenciales de fibrilación) tardan en aparecer; se recomienda esperar 2-3 semanas tras la lesión antes de considerar el estudio como verdaderamente normal.",
+      "pearl": "Un EMG hecho muy temprano (días) puede ser falsamente normal; hay que esperar 2-3 semanas para que aparezcan los cambios de denervación.",
+      "trap": "Descartar una lesión axonal por un EMG normal realizado demasiado pronto, antes de que puedan aparecer los cambios de denervación esperados.",
+      "cita": [
+        {
+          "donde": "Management of peripheral nerve injury (Bhandari PS), J Clin Orthop Trauma 2019, Sección 1.5",
+          "texto": "EMG studies should be done after 2–3 weeks of injury for the muscle to show denervation changes."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: hay que esperar 2-3 semanas para que el músculo muestre cambios de denervación en el EMG.",
+        "No: los cambios de denervación no aparecen de inmediato; requieren 2-3 semanas para manifestarse.",
+        "No: el EMG sí es útil, pero su interpretación depende del momento en que se realice tras la lesión.",
+        "No: un EMG normal hecho demasiado pronto no descarta una lesión axonal, por el retraso en los cambios de denervación."
+      ]
+    },
+    {
+      "id": "ort-c35",
+      "topic": "Traumatología · Lesión de nervio periférico: trauma penetrante vs. contuso",
+      "difficulty": "residencia",
+      "src": "jcot_nervio19",
+      "vignette": "Dos pacientes tienen déficit neurológico distal en una extremidad: el paciente A por una herida penetrante, el paciente B por un <span class='hy'>trauma contuso cerrado</span>, sin herida. ¿Cuál es la combinación correcta de conducta inicial para cada uno?",
+      "options": [
+        "Paciente A: exploración y reparación inmediata del nervio. Paciente B: examen seriado, permitiendo recuperación espontánea",
+        "Paciente A: examen seriado. Paciente B: exploración y reparación inmediata del nervio, invirtiendo la conducta de cada caso",
+        "Ambos pacientes deben manejarse con exploración quirúrgica inmediata, sin importar el mecanismo de la lesión nerviosa",
+        "Ambos pacientes deben manejarse con examen seriado, sin indicación de exploración quirúrgica en ningún escenario"
+      ],
+      "correct": 0,
+      "whyCorrect": "En el trauma penetrante con déficit neurológico está indicada la exploración y reparación inmediata del nervio, por la alta probabilidad de sección; en el trauma contuso se recomienda el examen seriado, permitiendo la recuperación espontánea antes de considerar una reparación diferida.",
+      "pearl": "Trauma penetrante + déficit = exploración y reparación inmediata; trauma contuso = examen seriado y recuperación espontánea esperada.",
+      "trap": "Invertir las conductas: aplicar observación expectante a una herida penetrante, o exploración inmediata innecesaria a un trauma contuso que aún puede recuperarse solo.",
+      "cita": [
+        {
+          "donde": "Management of peripheral nerve injury (Bhandari PS), J Clin Orthop Trauma 2019, Sección 1.7",
+          "texto": "If the nerve injury is due to penetrating trauma with neurological deficit, immediate exploration and repair of nerve is indicated... if the mechanism is due to blunt trauma the serial examination is necessary for allowing spontaneous recovery to occur."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: penetrante → exploración y reparación inmediata; contuso → examen seriado y recuperación espontánea.",
+        "No: esta combinación invierte la conducta correcta para cada mecanismo de lesión.",
+        "No: el trauma contuso no exige exploración inmediata; se espera recuperación espontánea con examen seriado.",
+        "No: el trauma penetrante con déficit sí tiene indicación de exploración y reparación inmediata del nervio."
+      ]
+    },
+    {
+      "id": "ort-c37",
+      "topic": "Traumatología · Lesión de nervio periférico: brecha nerviosa y tipo de reparación",
+      "difficulty": "residencia",
+      "src": "jcot_nervio19",
+      "vignette": "Tras la sección de un nervio periférico, la brecha entre los cabos nerviosos es de <span class='hy'>3 cm</span>, y no es posible aproximarlos sin tensión. ¿Cuál es la conducta quirúrgica recomendada?",
+      "options": [
+        "Se prefiere un injerto de nervio, pues la reparación directa sin tensión ya no es posible con una brecha de ese tamaño",
+        "Debe intentarse en cualquier caso la reparación directa con una sola sutura 8-0, sin importar la tensión resultante en los cabos nerviosos",
+        "Una brecha mayor de 2 cm no cambia en nada la conducta quirúrgica frente a una brecha menor a ese tamaño",
+        "El injerto de nervio está contraindicado cuando la brecha supera los 2 cm entre los cabos nerviosos"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cuando la brecha nerviosa supera los 2 cm y la reparación directa quedaría bajo tensión, está indicado el injerto de nervio en lugar de forzar una sutura directa tensionada.",
+      "pearl": "Brecha >2 cm con tensión en la reparación directa → injerto de nervio, no sutura directa forzada.",
+      "trap": "Forzar una reparación directa bajo tensión en una brecha de 3 cm, en vez de optar por un injerto de nervio como indica la evidencia.",
+      "cita": [
+        {
+          "donde": "Management of peripheral nerve injury (Bhandari PS), J Clin Orthop Trauma 2019, Sección 1.10 y 1.11",
+          "texto": "A direct repair is recommended if two nerve ends can be held without tension by a single 8-0 suture... When nerve gap exceeds 2 cms and direct nerve repair is under tension nerve grafts are indicated."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: con una brecha de 3 cm y tensión en la reparación directa, está indicado el injerto de nervio.",
+        "No: la reparación directa solo se recomienda cuando los cabos pueden aproximarse sin tensión.",
+        "No: una brecha mayor de 2 cm sí cambia la conducta, favoreciendo el injerto sobre la reparación directa.",
+        "No: el injerto de nervio es precisamente la conducta indicada cuando la brecha supera los 2 cm bajo tensión."
+      ]
     }
   ],
   "fichas": [

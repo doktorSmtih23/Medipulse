@@ -1279,6 +1279,104 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+      "id": "mi-c177",
+      "topic": "Neurología · Demencia: evaluación inicial de causas reversibles",
+      "difficulty": "residencia",
+      "src": "jama_dem",
+      "vignette": "Mujer de 74 años con deterioro cognitivo lentamente progresivo de varios meses, confirmado por su hija, que afecta sus actividades diarias. El examen neurológico es normal, sin signos focales. Dentro de la evaluación de laboratorio inicial, ¿qué dos pruebas se recomiendan específicamente para buscar causas reversibles del deterioro cognitivo?",
+      "options": [
+        "Función tiroidea y nivel de vitamina B12",
+        "Genotipo de APOE y biomarcadores de amiloide en LCR",
+        "PET con amiloide y PET con tau",
+        "Pruebas genéticas para mutaciones de presenilina"
+      ],
+      "correct": 0,
+      "whyCorrect": "Dentro de la evaluación inicial de la demencia, se recomienda la medición de la función tiroidea y el nivel de vitamina B12 como pruebas de laboratorio para identificar causas reversibles del deterioro cognitivo; las pruebas genéticas y los biomarcadores avanzados se reservan para presentaciones atípicas o cuando la certeza diagnóstica es baja.",
+      "pearl": "Evaluación inicial de la demencia: historia con corroboración de un familiar, examen mental, y en laboratorio, función tiroidea y B12.",
+      "trap": "Solicitar biomarcadores avanzados (LCR, PET, genética) como primer paso en una presentación típica, sin antes descartar causas reversibles con pruebas básicas.",
+      "cita": [
+        {
+          "donde": "Evaluación diagnóstica, pruebas de laboratorio",
+          "texto": "Laboratory testing • Thyroid function and vitamin B12 level • Other tests as indicated, such as for metabolic, infectious, autoimmune, and other etiologies"
+        },
+        {
+          "donde": "Evaluación diagnóstica",
+          "texto": "medical workup, such as for cardiac, metabolic, and other etiologies, may be considered to evaluate for reversible causes of cognitive impairment such as psychiatric disorders (depression) and thyroid dysfunction"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: función tiroidea y vitamina B12 son las pruebas de laboratorio de la evaluación inicial para causas reversibles.",
+        "No: el genotipo de APOE y los biomarcadores de amiloide en LCR no son parte de la evaluación inicial de rutina.",
+        "No: la PET con amiloide o con tau se reserva para presentaciones atípicas, no para la evaluación inicial.",
+        "No: las pruebas genéticas se reservan para sospecha de demencia de inicio joven o antecedente familiar, no para la evaluación inicial de rutina."
+      ]
+    },
+    {
+      "id": "mi-c178",
+      "topic": "Neurología · Demencia: neuroimagen estructural en la evaluación inicial",
+      "difficulty": "residencia",
+      "src": "aan_dem01",
+      "vignette": "Hombre de 70 años con deterioro cognitivo progresivo de varios meses, confirmado por su esposa. El examen neurológico no muestra signos focales. Según la guía de la Academia Americana de Neurología para el diagnóstico de la demencia, ¿cuál estudio de imagen corresponde en la evaluación inicial de rutina?",
+      "options": [
+        "Tomografía por emisión de positrones (PET), por su mayor sensibilidad",
+        "SPECT, dado que tiene mejor rendimiento que los criterios clínicos",
+        "Tomografía computarizada sin contraste o resonancia magnética",
+        "Ningún estudio de imagen, salvo que aparezcan signos neurológicos focales"
+      ],
+      "correct": 2,
+      "whyCorrect": "La neuroimagen estructural, con tomografía computarizada sin contraste o con resonancia magnética, es apropiada en la evaluación inicial de rutina de todo paciente con demencia, y no se limita a quienes presentan signos neurológicos focales. El PET y el SPECT no se recomiendan para uso de rutina en la evaluación diagnóstica de la demencia.",
+      "pearl": "TC sin contraste o RM: parte de la evaluación inicial de rutina de la demencia, no solo ante signos focales.",
+      "trap": "Reservar la neuroimagen solo para pacientes con signos neurológicos focales, en vez de incluirla en la evaluación inicial de rutina de toda demencia.",
+      "cita": [
+        {
+          "donde": "Practice recommendations",
+          "texto": "Structural neuroimaging with either a noncontrast CT or MR scan in the routine initial evaluation of patients with dementia is appropriate (Guideline)."
+        },
+        {
+          "donde": "Practice recommendations",
+          "texto": "For patients with suspected dementia, SPECT cannot be recommended for routine use in either initial or differential diagnosis as it has not demonstrated superiority to clinical criteria (Guideline). PET imaging is not recommended for routine use in the diagnostic evaluation of dementia at this time (Guideline)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el PET no se recomienda para uso de rutina en la evaluación diagnóstica de la demencia.",
+        "No: el SPECT no ha demostrado superioridad sobre los criterios clínicos y no se recomienda de rutina.",
+        "Correcta: la TC sin contraste o la RM son apropiadas en la evaluación inicial de rutina de todo paciente con demencia.",
+        "No: la neuroimagen estructural es apropiada en la evaluación inicial de rutina, sin limitarse a quienes tienen signos focales."
+      ]
+    },
+    {
+      "id": "mi-c179",
+      "topic": "Neurología · Demencia por cuerpos de Lewy",
+      "difficulty": "residencia",
+      "src": "cto_demencias",
+      "vignette": "Hombre de 76 años con deterioro cognitivo fluctuante y <span class='hy'>alucinaciones visuales recurrentes</span>. Tras iniciarle un neuroléptico clásico para la agitación, presenta un notable empeoramiento motor y cognitivo. ¿Qué diagnóstico queda prácticamente confirmado con esta evolución?",
+      "options": [
+        "Enfermedad de Alzheimer típica",
+        "Demencia vascular multiinfarto",
+        "Demencia por cuerpos de Lewy",
+        "Demencia frontotemporal conductual"
+      ],
+      "correct": 2,
+      "whyCorrect": "La presencia de alucinaciones visuales en el contexto de un deterioro cognitivo es muy sugestiva de demencia por cuerpos de Lewy, y su empeoramiento marcado con neurolépticos clásicos prácticamente confirma el diagnóstico; para el control de la agitación en estos pacientes se prefieren antipsicóticos atípicos como la quetiapina.",
+      "pearl": "Alucinaciones visuales + deterioro cognitivo fluctuante + empeoramiento con neurolépticos clásicos: demencia por cuerpos de Lewy.",
+      "trap": "Usar un neuroléptico clásico para la agitación en un paciente con sospecha de demencia por cuerpos de Lewy, en vez de un antipsicótico atípico como la quetiapina.",
+      "cita": [
+        {
+          "donde": "3.5. Demencia por cuerpos de Lewy",
+          "texto": "La presencia de alucinaciones visuales en el contexto de un deterioro cognitivo es muy sugestivo de demencia de cuerpos de Lewy. Su empeoramiento con el tratamiento con neurolépticos clásicos prácticamente lo confirma."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el Alzheimer típico predomina el deterioro de memoria episódica, sin alucinaciones visuales ni esta sensibilidad a neurolépticos.",
+        "No: la demencia vascular se caracteriza por inicio brusco y focalidad neurológica, no por este patrón de alucinaciones y sensibilidad a neurolépticos.",
+        "Correcta: alucinaciones visuales con deterioro cognitivo, confirmadas por el empeoramiento con neurolépticos clásicos, son típicas de la demencia por cuerpos de Lewy.",
+        "No: la demencia frontotemporal variante conductual se presenta con cambios de conducta y personalidad, no con este patrón de alucinaciones visuales."
+      ]
+    },
+    {
       "id": "mi-c24",
       "topic": "Neurología · Dolor neuropático: graduación",
       "difficulty": "residencia",
@@ -5366,6 +5464,1002 @@ MP_CONTENIDO.agregar({
         "No: la edad y la dificultad de acceso IV no forman parte de los criterios de la Regla Universal.",
         "No: trasladar con RCP en curso compromete la calidad de las compresiones; se prioriza reanimar en la escena.",
         "No: un valor aislado de ETCO2 a los 5 minutos no sustituye los criterios validados de la Regla Universal."
+      ]
+    },
+    {
+      "id": "mi-c143",
+      "topic": "Endocrinología · Diabetes mellitus: criterios diagnósticos",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un hombre de 52 años, asintomático, tiene una glucemia en ayunas de <span class='hy'>128 mg/dL</span>, repetida en una segunda muestra con el mismo resultado. ¿Cuál de los siguientes es, por sí solo, un criterio diagnóstico de diabetes mellitus?",
+      "options": [
+        "Glucemia en ayunas ≥126 mg/dL en dos ocasiones",
+        "HbA1c ≥6.0%, confirmada en una sola determinación",
+        "Glucemia a las 2 horas de una PTOG ≥140 mg/dL",
+        "Glucemia casual ≥140 mg/dL, sin síntomas de hiperglucemia"
+      ],
+      "correct": 0,
+      "whyCorrect": "Una glucemia en ayunas (sin ingesta calórica ≥8 h) ≥126 mg/dL, confirmada en una segunda muestra, es uno de los 4 criterios diagnósticos equivalentes de diabetes.",
+      "pearl": "Los 4 criterios diagnósticos son equivalentes: A1C ≥6.5%, glucemia en ayunas ≥126 mg/dL, PTOG a las 2 h ≥200 mg/dL, o glucemia casual ≥200 mg/dL con síntomas clásicos o crisis hiperglucémica.",
+      "trap": "Confundir los umbrales diagnósticos con los de prediabetes (A1C 5.7-6.4%, ayunas 100-125 mg/dL, PTOG 140-199 mg/dL) o con una glucemia casual sin síntomas.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 2: Diagnosis and Classification of Diabetes, Table 2.1",
+          "texto": "A1C ≥6.5% (≥48 mmol/mol)... OR FPG ≥126 mg/dL (≥7.0 mmol/L)... OR 2-h PG ≥200 mg/dL (≥11.1 mmol/L) during OGTT... OR In an individual with classic symptoms of hyperglycemia or hyperglycemic crisis, a random plasma glucose ≥200 mg/dL (≥11.1 mmol/L)"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la glucemia en ayunas ≥126 mg/dL, confirmada en una segunda muestra, es diagnóstica por sí sola.",
+        "No: el umbral diagnóstico de A1C es ≥6.5%, no ≥6.0%; 6.0% cae en el rango de prediabetes.",
+        "No: el umbral diagnóstico en la PTOG a las 2 h es ≥200 mg/dL, no ≥140 mg/dL.",
+        "No: una glucemia casual diagnostica diabetes solo si es ≥200 mg/dL y hay síntomas clásicos de hiperglucemia."
+      ]
+    },
+    {
+      "id": "mi-c144",
+      "topic": "Endocrinología · Diabetes mellitus: clasificación de la hipoglucemia",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un paciente con diabetes tipo 1, en tratamiento intensivo con insulina, presenta un episodio de alteración del estado mental <span class='hy'>que requiere la asistencia de un familiar</span> para resolverlo; en ese momento no se logra documentar la glucemia. ¿Cómo se clasifica este episodio?",
+      "options": [
+        "Hipoglucemia de nivel 1: glucemia entre 54 y 70 mg/dL, con síntomas adrenérgicos",
+        "Hipoglucemia de nivel 2: glucemia menor de 54 mg/dL, sin alteración de conciencia",
+        "Hipoglucemia de nivel 3: evento grave que requiere asistencia de un tercero, sin importar la glucemia",
+        "No puede clasificarse como hipoglucemia sin una cifra de glucemia registrada en ese momento del episodio"
+      ],
+      "correct": 2,
+      "whyCorrect": "El nivel 3 de hipoglucemia se define como un evento grave con alteración del estado mental o físico que requiere la asistencia de un tercero para su tratamiento, independientemente del valor de glucemia.",
+      "pearl": "El nivel 3 es la única categoría de hipoglucemia que se define clínicamente, no por una cifra de glucemia: basta la necesidad de asistencia de un tercero por alteración del estado mental o físico.",
+      "trap": "Pensar que, sin una glucemia documentada, el episodio no puede clasificarse, cuando el nivel 3 es precisamente una definición clínica independiente del valor glucémico.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Table 6.4",
+          "texto": "Level 1 Glucose <70 mg/dL (<3.9 mmol/L) and ≥54 mg/dL (≥3.0 mmol/L) ... Level 2 Glucose <54 mg/dL (<3.0 mmol/L) ... Level 3 A severe event characterized by altered mental and/or physical status requiring assistance for treatment of hypoglycemia, irrespective of glucose level"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el nivel 1 se define por una glucemia entre 54 y 70 mg/dL, no por la necesidad de asistencia de un tercero.",
+        "No: el nivel 2 se define por una glucemia <54 mg/dL, pero este episodio tiene alteración del estado mental, lo que lo hace nivel 3.",
+        "Correcta: el nivel 3 se define por la necesidad de asistencia de un tercero por alteración del estado mental o físico, sin importar la glucemia.",
+        "No: el nivel 3 se define clínicamente de forma independiente de la cifra de glucemia; por eso sí puede clasificarse aunque no se documente."
+      ]
+    },
+    {
+      "id": "mi-c145",
+      "topic": "Endocrinología · Diabetes mellitus: manejo de la hipoglucemia",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un paciente con diabetes tipo 1 refiere temblor y sudoración; su glucómetro marca <span class='hy'>62 mg/dL</span>. Está alerta y es capaz de tragar sin dificultad. ¿Cuál es el manejo inicial recomendado?",
+      "options": [
+        "Administrar 15 g de carbohidratos de acción rápida por vía oral y repetir la glucemia a los 15 minutos",
+        "Administrar glucagón por vía intramuscular de inmediato, antes de intentar la vía oral",
+        "No intervenir y repetir la medición de la glucemia en una hora",
+        "Administrar 50 g de carbohidratos de absorción lenta, como pan integral, en lugar de glucosa de acción rápida"
+      ],
+      "correct": 0,
+      "whyCorrect": "En una persona alerta que puede tragar, el tratamiento inicial de la hipoglucemia es administrar 15 g de carbohidratos de acción rápida por vía oral y recomprobar la glucemia a los 15 minutos.",
+      "pearl": "«Regla de los 15»: 15 g de glucosa de acción rápida por vía oral y reevaluar la glucemia a los 15 minutos; repetir si persiste la hipoglucemia.",
+      "trap": "Usar glucagón de primera línea en un paciente alerta que puede tragar: el glucagón se reserva para quienes no pueden o no quieren ingerir carbohidratos por vía oral.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hypoglycemia Treatment",
+          "texto": "Health care professionals should counsel individuals with diabetes to treat hypoglycemia with fast-acting carbohydrates at the hypoglycemia alert value of 70 mg/dL (3.9 mmol/L) or less... Individuals should be counseled to recheck their glucose 15 min after ingesting carbohydrates... For most individuals, 15 g carbohydrates should be ingested."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Glucagon",
+          "texto": "The use of glucagon is indicated for the treatment of hypoglycemia in people unable or unwilling to consume carbohydrates by mouth."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: 15 g de carbohidratos de acción rápida por vía oral, con reevaluación de la glucemia a los 15 minutos, es el manejo inicial en un paciente alerta.",
+        "No: el glucagón está indicado cuando la persona no puede o no quiere ingerir carbohidratos por vía oral, no en un paciente alerta que puede tragar.",
+        "No: la hipoglucemia sintomática requiere tratamiento inmediato, no observación durante una hora.",
+        "No: se prefiere la glucosa de acción rápida sobre carbohidratos de absorción lenta como tratamiento inicial."
+      ]
+    },
+    {
+      "id": "mi-c146",
+      "topic": "Endocrinología · Diabetes mellitus: cetoacidosis diabética en el embarazo",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Una mujer de 29 años con diabetes mellitus tipo 1 pregestacional, en la semana 10 de embarazo, consulta por vómito persistente; la glucemia es de <span class='hy'>180 mg/dL</span>. ¿Cuál de las siguientes afirmaciones sobre el riesgo de cetoacidosis diabética (CAD) en este caso es correcta?",
+      "options": [
+        "Una glucemia menor de 200 mg/dL descarta la cetoacidosis diabética durante el embarazo",
+        "Las personas embarazadas pueden presentar cetoacidosis diabética euglucémica, con glucemia menor de 200 mg/dL",
+        "La cetoacidosis diabética en el embarazo solo ocurre con glucemias mayores de 250 mg/dL",
+        "El vómito persistente durante el embarazo descarta la posibilidad de cetoacidosis diabética, al tratarse de un síntoma inespecífico"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el embarazo, la CAD puede presentarse de forma euglucémica (glucemia <200 mg/dL), por lo que una cifra de glucemia no muy elevada no excluye el diagnóstico, sobre todo con vómito e hiperemesis.",
+      "pearl": "CAD euglucémica en el embarazo: glucemia <200 mg/dL que no descarta la cetoacidosis; el diagnóstico puede retrasarse por trastornos acidobásicos mixtos asociados a la hiperemesis.",
+      "trap": "Asumir que una glucemia moderada excluye la CAD, ignorando la presentación euglucémica propia del embarazo.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hyperglycemic Crises",
+          "texto": "Pregnant individuals may present with euglycemic DKA (glucose <200 mg/dL [11.1 mmol/L]), and the diagnosis of DKA may be hindered by the presence of mixed acid-based disturbances, particularly in the setting of hyperemesis. Due to significant risk of fetomaternal harm, pregnant individuals at risk for DKA should be counseled on the signs and symptoms suggestive of DKA and seek immediate medical attention."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el embarazo, la CAD puede ser euglucémica, con glucemia <200 mg/dL, por lo que esta cifra no la descarta.",
+        "Correcta: las personas embarazadas pueden presentar CAD euglucémica, con glucemia <200 mg/dL, especialmente con hiperemesis.",
+        "No: no existe ese umbral; precisamente la CAD en el embarazo puede ocurrir con glucemias bajas o moderadas.",
+        "No: el vómito persistente es un signo de alarma que debe hacer sospechar CAD en el embarazo, no un hallazgo que la descarte."
+      ]
+    },
+    {
+      "id": "mi-c147",
+      "topic": "Endocrinología · Diabetes mellitus tipo 2: elección del tratamiento farmacológico inicial",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un hombre de 48 años con diabetes mellitus tipo 2 de diagnóstico reciente inicia tratamiento farmacológico. <span class='hy'>No tiene enfermedad aterosclerótica, insuficiencia cardíaca ni enfermedad renal crónica establecidas</span>. ¿Cuál de las siguientes opciones describe mejor el abordaje inicial recomendado?",
+      "options": [
+        "Metformina, por ser eficaz, segura, económica y ampliamente disponible",
+        "Un iSGLT2 o un GLP-1RA de entrada, independientemente del control glucémico, por su beneficio cardiorrenal",
+        "Insulina basal desde el diagnóstico, reservando los antidiabéticos orales para una segunda línea",
+        "Una sulfonilurea de primera línea, por su rapidez para alcanzar la meta de HbA1c, a pesar del riesgo de hipoglucemia"
+      ],
+      "correct": 0,
+      "whyCorrect": "En ausencia de ASCVD, insuficiencia cardíaca o ERC establecidas, la metformina sigue siendo el fármaco históricamente usado como primera línea: es eficaz, segura, económica y ampliamente disponible.",
+      "pearl": "Sin comorbilidad cardiorrenal establecida, la elección inicial se guía por decisión compartida, costo y riesgo de hipoglucemia; la metformina conserva ese papel histórico por su perfil de eficacia y seguridad.",
+      "trap": "Indicar un iSGLT2 o GLP-1RA «independientemente del control glucémico» en todo paciente con diabetes tipo 2: esa indicación aplica cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este caso.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Choice of Glucose-Lowering Therapy",
+          "texto": "...metformin is a commonly used medication that historically has been the first-line treatment for type 2 diabetes... is effective and safe, is inexpensive and widely available."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.6",
+          "texto": "Consider combination therapy in adults with type 2 diabetes for initial treatment to shorten time to attainment of individualized glycemic goals."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: sin comorbilidad cardiorrenal establecida, la metformina conserva su papel histórico por ser eficaz, segura, económica y disponible.",
+        "No: el uso de iSGLT2/GLP-1RA independiente del control glucémico se recomienda cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este paciente.",
+        "No: la insulina basal no es el tratamiento inicial habitual en este escenario; se reserva para otras indicaciones.",
+        "No: las sulfonilureas no son la opción inicial preferida, precisamente por su mayor riesgo de hipoglucemia."
+      ]
+    },
+    {
+      "id": "mi-c148",
+      "topic": "Endocrinología · Diabetes mellitus tipo 2: tratamiento en enfermedad renal crónica",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Una mujer de 63 años con diabetes mellitus tipo 2 tiene una tasa de filtración glomerular estimada de 45 mL/min/1.73 m² y albuminuria. <span class='hy'>Su HbA1c actual está dentro de la meta individualizada</span>. ¿Cuál es la conducta recomendada sobre el tratamiento farmacológico para la glucosa?",
+      "options": [
+        "Debe incluirse un iSGLT2 o un GLP-1RA con beneficio demostrado, sin importar la cifra de HbA1c",
+        "No requiere ajuste del tratamiento mientras la HbA1c esté en la meta individualizada",
+        "Debe suspenderse cualquier antidiabético y tratarse únicamente con medidas no farmacológicas",
+        "Debe iniciarse una sulfonilurea para reforzar el control glucémico antes de valorar otras opciones farmacológicas"
+      ],
+      "correct": 0,
+      "whyCorrect": "En personas con ERC (TFGe 20-60 mL/min/1.73 m² y/o albuminuria), debe usarse un iSGLT2 o un GLP-1RA con beneficio demostrado en esta población, tanto para el control glucémico como para enlentecer la progresión de la ERC y reducir eventos cardiovasculares, independientemente de la cifra de HbA1c.",
+      "pearl": "En la ERC, el iSGLT2 o el GLP-1RA se indican por su beneficio cardiorrenal, no solo por el control glucémico: se mantienen aunque la HbA1c ya esté en la meta.",
+      "trap": "Pensar que una HbA1c en meta significa que no hace falta ajustar el tratamiento: el beneficio cardiorrenal de estos fármacos en la ERC es independiente del control glucémico.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.10",
+          "texto": "...an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit in this population should be used... for both glycemic management and for slowing progression of CKD and reduction in cardiovascular events."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Glucose-Lowering Therapy for People With Cardiovascular Disease or Risk Factors",
+          "texto": "an SGLT2 inhibitor and/or GLP-1 RA with demonstrated cardiovascular benefit... is recommended independent of A1C, with or without metformin use."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en la ERC, el iSGLT2 o el GLP-1RA con beneficio demostrado se usan independientemente de la cifra de HbA1c, por su beneficio cardiorrenal.",
+        "No: el beneficio cardiorrenal de estos fármacos en la ERC es independiente de que la HbA1c ya esté en la meta.",
+        "No: suspender el tratamiento farmacológico no es la conducta recomendada en la ERC con diabetes.",
+        "No: las sulfonilureas no son la opción preferida en la ERC; los preferidos son el iSGLT2 y el GLP-1RA."
+      ]
+    },
+    {
+      "id": "mi-c149",
+      "topic": "Cardiología · Electrocardiograma: criterios de elevación del ST",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Un hombre de 55 años con dolor torácico tiene una elevación del segmento ST de 1.5 mm en DII, sin cambios en DIII ni en aVF. <span class='hy'>La elevación solo está presente en esa derivación</span>. ¿Cumple este trazado el criterio electrocardiográfico de elevación del ST?",
+      "options": [
+        "No: el criterio exige elevación del ST en al menos 2 derivaciones contiguas, no en una sola",
+        "Sí: supera el umbral de 1 mm exigido en la mayoría de las derivaciones",
+        "Sí: DII, DIII y aVF se cuentan como un único territorio inferior, así se afecte solo una de ellas",
+        "No: el umbral mínimo en cualquier derivación es de 2 mm"
+      ],
+      "correct": 0,
+      "whyCorrect": "El criterio de nueva elevación del ST en el punto J exige que esté presente en al menos 2 derivaciones contiguas; una elevación aislada en una sola derivación, aunque supere 1 mm, no cumple el criterio.",
+      "pearl": "Elevación del ST = ≥1 mm en el punto J en 2 derivaciones contiguas (salvo V2-V3); el requisito de «2 derivaciones» es tan importante como el umbral en milímetros.",
+      "trap": "Pensar que basta con que una sola derivación supere el umbral de 1 mm, sin exigir el compromiso de una segunda derivación contigua.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "New ST-elevation at the J-point in 2 contiguous leads with the cut-point: ≥1 mm in all leads other than leads V2-V3"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: se exige el compromiso de al menos 2 derivaciones contiguas, no de una sola.",
+        "No: superar 1 mm en una sola derivación no sustituye el requisito de 2 derivaciones contiguas.",
+        "No: DII, DIII y aVF forman el territorio inferior, pero el criterio exige que al menos 2 de ellas muestren el cambio, no que se cuenten como una sola unidad.",
+        "No: el umbral de 2 mm no aplica a esta derivación; en DII el umbral general es de 1 mm."
+      ]
+    },
+    {
+      "id": "mi-c150",
+      "topic": "Cardiología · Electrocardiograma: umbral de elevación del ST en V2-V3 según sexo y edad",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Dos pacientes con dolor torácico tienen elevación del ST en V2 y V3: un hombre de 35 años con 2 mm, y una mujer de 60 años con 1.5 mm. <span class='hy'>El umbral diagnóstico en V2-V3 no es el mismo para los dos</span>. ¿Cuál de las siguientes combinaciones de umbrales en V2-V3 es la correcta?",
+      "options": [
+        "≥1.5 mm en hombres de 40 años o más; ≥2 mm en hombres menores de 40 años; ≥2.5 mm en mujeres; sin excepciones",
+        "≥2 mm en hombres de 40 años o más; ≥2.5 mm en hombres menores de 40 años; ≥1.5 mm en mujeres",
+        "≥2 mm para cualquier paciente con dolor torácico, sin distinción de edad ni de sexo biológico",
+        "≥2.5 mm en hombres de cualquier edad; ≥2 mm en mujeres de cualquier edad, sin otras excepciones"
+      ],
+      "correct": 1,
+      "whyCorrect": "En V2-V3 el umbral depende del sexo y, en hombres, de la edad: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, y ≥1.5 mm en mujeres de cualquier edad. Por eso, el hombre de 35 años (2 mm) todavía no cumple el criterio, mientras que la mujer de 60 años (1.5 mm) sí lo cumple.",
+      "pearl": "V2-V3: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, ≥1.5 mm en mujeres de cualquier edad; el umbral femenino es el más bajo de los tres.",
+      "trap": "Aplicar un único umbral (por ejemplo, 2 mm) a todos los pacientes en V2-V3, sin ajustar por sexo y, en los hombres, por edad.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "where the following cut-points apply: ≥2 mm in men ≥40 years; ≥2.5 mm in men <40 years"
+        },
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "or ≥1.5 mm in women regardless of age"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: invierte los valores; el umbral más bajo corresponde a las mujeres, no a los hombres de 40 años o más.",
+        "Correcta: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, y ≥1.5 mm en mujeres de cualquier edad.",
+        "No: el umbral en V2-V3 sí depende del sexo y, en los hombres, también de la edad.",
+        "No: el umbral en hombres <40 años es 2.5 mm, y en mujeres es 1.5 mm, no 2 mm; además, en hombres sí hay distinción por edad."
+      ]
+    },
+    {
+      "id": "mi-c152",
+      "topic": "Cardiología · Electrocardiograma: isquemia sin elevación del ST",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Un paciente con dolor torácico tiene en el electrocardiograma un <span class='hy'>descenso horizontal del ST de 0.8 mm en V4 y V5</span>, sin elevación del ST en ninguna derivación. ¿Qué patrón electrocardiográfico de isquemia aguda describe mejor este hallazgo?",
+      "options": [
+        "Descenso del ST ≥0.5 mm en 2 derivaciones contiguas, horizontal o descendente, isquemia sin elevación",
+        "No es un hallazgo isquémico; solo la elevación del ST se considera manifestación de isquemia aguda en este trazado",
+        "Es diagnóstico de infarto con elevación del ST, aunque no haya elevación documentada en el trazado",
+        "Solo es significativo si el descenso del ST supera los 2 mm en al menos una derivación del trazado"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un descenso horizontal o descendente del ST ≥0.5 mm en 2 derivaciones contiguas es, por sí mismo, un criterio electrocardiográfico de isquemia aguda, distinto del patrón de elevación del ST.",
+      "pearl": "La isquemia aguda también tiene criterios propios sin elevación del ST: descenso horizontal o descendente ≥0.5 mm en 2 derivaciones contiguas, y/o inversión de la onda T >1 mm en derivaciones con onda R prominente.",
+      "trap": "Creer que solo la elevación del ST representa isquemia aguda en el electrocardiograma, ignorando los criterios propios del descenso del ST y la inversión de la onda T.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "New horizontal or downsloping ST-depression ≥0.5 mm in 2 contiguous leads"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: el descenso horizontal o descendente del ST ≥0.5 mm en 2 derivaciones contiguas es un criterio de isquemia aguda por sí mismo.",
+        "No: existen criterios electrocardiográficos de isquemia aguda sin elevación del ST, como el descenso del ST y la inversión de la onda T.",
+        "No: no hay elevación del ST documentada en este trazado; el patrón descrito corresponde a isquemia sin elevación.",
+        "No: el umbral de significancia para el descenso horizontal o descendente del ST es de 0.5 mm, no de 2 mm."
+      ]
+    },
+    {
+      "id": "mi-c153",
+      "topic": "Cardiología · RCV y dislipidemia: intensidad de las estatinas",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Un paciente inicia tratamiento con una estatina cuya reducción esperada del LDL-C es <span class='hy'>del 35%</span>. ¿Cómo se clasifica la intensidad de esta estatina?",
+      "options": [
+        "Intensidad moderada, pues reduce el LDL-C entre 30% y 49%",
+        "Intensidad alta, pues reduce el LDL-C en 50% o más",
+        "Intensidad baja, pues reduce el LDL-C en menos de 30%",
+        "No puede clasificarse sin conocer el riesgo cardiovascular del paciente"
+      ],
+      "correct": 0,
+      "whyCorrect": "La intensidad de una estatina se clasifica por la reducción esperada del LDL-C: alta ≥50%, moderada 30-49%, y baja <30%. Una reducción del 35% corresponde a intensidad moderada.",
+      "pearl": "Intensidad de estatina = % de reducción del LDL-C esperado: alta ≥50%, moderada 30-49%, baja <30%.",
+      "trap": "Pensar que la intensidad de la estatina depende del riesgo cardiovascular del paciente, cuando en realidad es una propiedad del fármaco y la dosis, definida por el % de reducción del LDL-C.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Sección 3.1.1",
+          "texto": "High-intensity statin therapy typically lowers LDL-C levels by ≥50%, moderate-intensity statin therapy by 30% to 49%, and low-intensity statin therapy by <30%"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: una reducción del LDL-C del 35% cae en el rango de intensidad moderada (30-49%).",
+        "No: la intensidad alta exige una reducción esperada de 50% o más, mayor que el 35% de este caso.",
+        "No: la intensidad baja exige una reducción esperada menor de 30%; 35% supera ese umbral.",
+        "No: la intensidad de la estatina es una propiedad del fármaco y la dosis, no del riesgo cardiovascular del paciente."
+      ]
+    },
+    {
+      "id": "mi-c154",
+      "topic": "Cardiología · RCV y dislipidemia: factores que potencian el riesgo",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Una mujer de 45 años, sin diabetes, tiene un riesgo de ASCVD a 10 años del 6% (riesgo «borderline»). <span class='hy'>Tiene antecedente de preeclampsia</span>. ¿Qué papel tiene este antecedente en la decisión de iniciar una estatina?",
+      "options": [
+        "Es un factor que potencia el riesgo y puede favorecer el inicio de una estatina en riesgo borderline",
+        "No tiene ningún papel en la decisión clínica, porque solo cuenta el valor del riesgo calculado a 10 años",
+        "Por sí solo, obliga a iniciar una estatina de alta intensidad sin calcular el riesgo",
+        "Solo es relevante si la paciente también tiene diabetes mellitus"
+      ],
+      "correct": 0,
+      "whyCorrect": "El antecedente de preeclampsia es un factor que potencia el riesgo («risk-enhancing factor»); en riesgo borderline (5-7.5%), estos factores pueden favorecer el inicio de una estatina.",
+      "pearl": "Los factores que potencian el riesgo (preeclampsia, menopausia prematura, enfermedad renal crónica, síndrome metabólico, antecedente familiar de ASCVD prematura, entre otros) inclinan la decisión hacia la estatina en riesgo borderline o intermedio.",
+      "trap": "Ignorar los factores que potencian el riesgo y basar la decisión solo en el porcentaje del riesgo calculado a 10 años.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
+          "texto": "Risk-enhancing factors include family history of premature ASCVD... history of preeclampsia or premature menopause (age <40 years)..."
+        },
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
+          "texto": "Risk-enhancing factors may favor statin therapy in patients at 10-year risk of 5% to 7.5% (borderline risk)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la preeclampsia es un factor que potencia el riesgo y puede favorecer la estatina en riesgo borderline.",
+        "No: los factores que potencian el riesgo sí influyen en la decisión, especialmente en riesgo borderline o intermedio.",
+        "No: un solo factor que potencia el riesgo no obliga por sí mismo a una estatina de alta intensidad sin calcular el riesgo.",
+        "No: los factores que potencian el riesgo se consideran también en pacientes sin diabetes mellitus."
+      ]
+    },
+    {
+      "id": "mi-c155",
+      "topic": "Cardiología · RCV y dislipidemia: umbrales que activan la estatina sin calcular el riesgo",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Dos personas necesitan decidir sobre iniciar una estatina sin pasar primero por el cálculo del riesgo de ASCVD a 10 años: un hombre de 50 años sin diabetes con LDL-C de 210 mg/dL, y una mujer de 45 años con diabetes mellitus y LDL-C de 95 mg/dL. <span class='hy'>Cada uno activa el tratamiento por un umbral distinto</span>. ¿Cuál de las siguientes combinaciones de conducta es correcta?",
+      "options": [
+        "Hombre: estatina de alta intensidad (LDL-C ≥190 mg/dL); mujer: estatina de intensidad moderada (diabetes, LDL-C ≥70 mg/dL)",
+        "Hombre: estatina de intensidad moderada; mujer: estatina de alta intensidad, en ambos casos sin calcular el riesgo antes de iniciar",
+        "Ambos deben iniciar estatina de alta intensidad, por tener alguna anomalía del LDL-C o de la glucosa en sangre",
+        "Ninguno de los dos debe iniciar estatina sin calcular antes el riesgo de ASCVD a 10 años en la consulta"
+      ],
+      "correct": 0,
+      "whyCorrect": "Con LDL-C ≥190 mg/dL (hipercolesterolemia severa), se inicia estatina de alta intensidad de entrada. En diabetes mellitus con LDL-C ≥70 mg/dL, se inicia estatina de intensidad moderada de entrada. Ninguno de los dos escenarios requiere calcular antes el riesgo de ASCVD a 10 años.",
+      "pearl": "Dos atajos sin calculadora de riesgo: LDL-C ≥190 mg/dL → alta intensidad; diabetes + LDL-C ≥70 mg/dL → intensidad moderada (salvo mayor riesgo dentro de ese grupo, donde se escala a alta intensidad).",
+      "trap": "Pensar que cualquier decisión sobre estatinas exige primero calcular el riesgo de ASCVD a 10 años; estos dos escenarios activan el tratamiento sin pasar por ese paso.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 4",
+          "texto": "In patients with severe primary hypercholesterolemia (LDL-C level ≥190 mg/dL [=4.9 mmol/L]), without calculating 10-year ASCVD risk, begin high-intensity statin therapy."
+        },
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
+          "texto": "In patients 40 to 75 years of age with diabetes mellitus and LDL-C ≥70 mg/dL (≥1.8 mmol/L), start moderate-intensity statin therapy without calculating 10-year ASCVD risk."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: hombre con LDL-C ≥190 mg/dL → alta intensidad; mujer con diabetes y LDL-C ≥70 mg/dL → intensidad moderada; ninguno requiere calcular el riesgo antes.",
+        "No: invierte las intensidades correctas para cada escenario.",
+        "No: el umbral de 190 mg/dL es para hipercolesterolemia severa, y el de diabetes es ≥70 mg/dL; no cualquier anomalía basta por sí sola.",
+        "No: estos dos escenarios son precisamente los que activan el tratamiento sin necesidad de calcular antes el riesgo de ASCVD."
+      ]
+    },
+    {
+      "id": "mi-c157",
+      "topic": "Cardiología · RCV y dislipidemia: escalamiento a estatina de alta intensidad en diabetes",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Una mujer de 52 años con diabetes mellitus tiene <span class='hy'>múltiples factores de riesgo cardiovascular adicionales</span>. ¿Qué intensidad de estatina es razonable en este caso?",
+      "options": [
+        "Una estatina de alta intensidad, con el objetivo de reducir el LDL-C en 50% o más",
+        "Una estatina de intensidad moderada, igual que en cualquier paciente con diabetes sin otros factores",
+        "No se debe iniciar estatina hasta que el LDL-C supere 190 mg/dL",
+        "Una estatina de baja intensidad, para minimizar el riesgo de efectos adversos"
+      ],
+      "correct": 0,
+      "whyCorrect": "En pacientes con diabetes mellitus de mayor riesgo, en especial con múltiples factores de riesgo adicionales, es razonable usar una estatina de alta intensidad para reducir el LDL-C en 50% o más.",
+      "pearl": "Diabetes mellitus + múltiples factores de riesgo adicionales (o edad 50-75 años) escala de estatina moderada a alta intensidad, con meta de reducción del LDL-C ≥50%.",
+      "trap": "Mantener la intensidad moderada «por defecto» en diabetes mellitus, sin escalar a alta intensidad cuando hay múltiples factores de riesgo adicionales.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
+          "texto": "In patients with diabetes mellitus at higher risk, especially those with multiple risk factors or those 50 to 75 years of age, it is reasonable to use a high-intensity statin to reduce the LDL-C level by ≥50%."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: con diabetes y múltiples factores de riesgo adicionales, es razonable escalar a estatina de alta intensidad con meta de reducción ≥50%.",
+        "No: la intensidad moderada es la conducta de entrada sin otros factores; con múltiples factores adicionales se escala a alta intensidad.",
+        "No: el umbral de LDL-C ≥190 mg/dL no es el criterio para escalar la intensidad en diabetes mellitus con factores adicionales.",
+        "No: la baja intensidad no es la opción recomendada en diabetes mellitus con mayor riesgo cardiovascular."
+      ]
+    },
+    {
+      "id": "mi-c158",
+      "topic": "Cardiología · RCV y dislipidemia: puntaje de calcio coronario en la decisión de estatina",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Un paciente de riesgo intermedio para ASCVD, en quien la decisión de iniciar una estatina es incierta, se somete a un puntaje de calcio coronario (CAC) que resulta en <span class='hy'>0 (cero)</span>. ¿Qué implica este resultado?",
+      "options": [
+        "El tratamiento con estatina puede diferirse o suspenderse, salvo en ciertos grupos de mayor riesgo",
+        "Un CAC de 0 descarta por completo la necesidad de iniciar cualquier estatina, en cualquier paciente, sin excepción alguna",
+        "Un CAC de 0 obliga a iniciar una estatina de alta intensidad de inmediato",
+        "El resultado del CAC no influye en la decisión de iniciar o no una estatina"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cuando la decisión de iniciar una estatina es incierta, puede medirse el CAC; un resultado de 0 permite diferir o suspender el tratamiento con estatina, salvo en ciertos grupos de mayor riesgo (p. ej., diabetes mellitus, tabaquismo activo o antecedente familiar fuerte).",
+      "pearl": "CAC = 0 → la estatina puede diferirse o suspenderse en la mayoría de los pacientes de riesgo incierto, pero no en todos; hay grupos de excepción.",
+      "trap": "Tratar un CAC de 0 como una regla absoluta que descarta la estatina en cualquier paciente, sin considerar los grupos de excepción que sí la requieren.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 9",
+          "texto": "if a decision about statin therapy is uncertain, consider measuring CAC... If CAC is zero, treatment with statin therapy may be withheld or delayed, except in certain groups."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un CAC de 0 permite diferir o suspender la estatina, salvo en ciertos grupos de mayor riesgo.",
+        "No: el CAC de 0 no es una regla absoluta; existen grupos de excepción en los que sí se recomienda la estatina.",
+        "No: un CAC de 0 va en la dirección contraria: permite diferir o suspender la estatina, no iniciarla de inmediato.",
+        "No: el CAC sí influye en la decisión cuando el riesgo calculado deja la conducta incierta."
+      ]
+    },
+    {
+      "id": "mi-c159",
+      "topic": "Hepatología · Hepatitis B crónica: fases de la infección",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente con hepatitis B crónica, HBeAg positivo, tiene ALT normal y una carga viral de HBV DNA de <span class='hy'>5 millones de UI/mL</span>. ¿En qué fase de la infección se encuentra?",
+      "options": [
+        "Fase inmunotolerante: ALT normal, HBV DNA muy elevada (típicamente >1 millón de UI/mL), HBeAg positivo",
+        "Fase de portador inactivo (HBeAg negativo): ALT normal, HBV DNA baja o indetectable, por debajo de 2,000 UI/mL",
+        "Fase inmunoactiva HBeAg positivo: ALT elevada, HBV DNA ≥20,000 UI/mL, HBeAg positivo",
+        "Fase de reactivación inmune HBeAg negativo: ALT elevada, HBV DNA ≥2,000 UI/mL, HBeAg negativo"
+      ],
+      "correct": 0,
+      "whyCorrect": "La combinación de ALT normal con una carga viral muy elevada y HBeAg positivo define la fase inmunotolerante de la hepatitis B crónica, distinta de las fases en que el sistema inmune ya ataca a los hepatocitos infectados.",
+      "pearl": "ALT normal + HBV DNA muy alta + HBeAg positivo = inmunotolerante, no portador inactivo; el portador inactivo tiene HBV DNA baja.",
+      "trap": "Asumir que ALT normal siempre equivale a 'portador inactivo' sin fijarse en el nivel de HBV DNA, que es lo que distingue ambas fases.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, Table 1 (Phases of chronic HBV infection)",
+          "texto": "Immune tolerant: HBeAg positive, normal ALT, high HBV DNA level (typically >1 million IU/mL)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: ALT normal con HBV DNA muy elevada y HBeAg positivo define la fase inmunotolerante.",
+        "No: el portador inactivo tiene HBV DNA baja o indetectable, no millones de UI/mL.",
+        "No: la fase inmunoactiva HBeAg positivo tiene ALT elevada, no normal.",
+        "No: esta fase es HBeAg negativo, pero el caso describe un paciente HBeAg positivo."
+      ]
+    },
+    {
+      "id": "mi-c160",
+      "topic": "Hepatología · Hepatitis B crónica: umbral de enfermedad inmunoactiva HBeAg negativo",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica, HBeAg negativo, tiene ALT 2.5 veces el límite superior normal y HBV DNA de <span class='hy'>3,500 UI/mL</span>. ¿Cumple los criterios de enfermedad inmunoactiva que justifican tratamiento antiviral?",
+      "options": [
+        "Sí: ALT >2 veces el LSN y HBV DNA >2,000 UI/mL en HBeAg negativo cumplen el criterio de enfermedad inmunoactiva",
+        "No: en HBeAg negativo se requiere un HBV DNA bastante mayor, de al menos 20,000 UI/mL, igual que en HBeAg positivo",
+        "No: el umbral de ALT para iniciar tratamiento es de 5 veces el LSN, sin importar el estado HBeAg",
+        "Sí, pero solo si además tiene cirrosis demostrada por biopsia o elastografía hepática"
+      ],
+      "correct": 0,
+      "whyCorrect": "En la hepatitis B crónica HBeAg negativo, el umbral de HBV DNA que define enfermedad inmunoactiva (2,000 UI/mL) es menor que en HBeAg positivo (20,000 UI/mL); junto con ALT >2 veces el LSN, este paciente cumple el criterio.",
+      "pearl": "El umbral de HBV DNA para enfermedad inmunoactiva es 10 veces menor en HBeAg negativo que en HBeAg positivo (2,000 vs 20,000 UI/mL).",
+      "trap": "Aplicar el umbral de HBV DNA de HBeAg positivo (20,000 UI/mL) a un paciente HBeAg negativo, subestimando así la actividad de la enfermedad.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (HBeAg-negative chronic hepatitis B)",
+          "texto": "HBeAg-negative chronic hepatitis: HBsAg positive, HBeAg negative... HBV DNA >2,000 IU/mL, ALT persistently or intermittently elevated."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en HBeAg negativo, HBV DNA >2,000 UI/mL junto con ALT elevada cumple el criterio de enfermedad inmunoactiva.",
+        "No: ese umbral de 20,000 UI/mL aplica a HBeAg positivo, no a HBeAg negativo.",
+        "No: el umbral habitual de ALT es >2 veces el LSN, no 5 veces, para considerar tratamiento.",
+        "No: la cirrosis no es un requisito para cumplir el criterio de enfermedad inmunoactiva."
+      ]
+    },
+    {
+      "id": "mi-c161",
+      "topic": "Hepatología · Hepatitis B crónica: antivirales preferidos de primera línea",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica inmunoactiva, sin tratamiento antiviral previo, inicia terapia. <span class='hy'>No tiene antecedente de resistencia a lamivudina</span>. ¿Cuáles son las opciones preferidas de primera línea?",
+      "options": [
+        "Peg-interferón, entecavir o tenofovir",
+        "Lamivudina, adefovir o telbivudina, por ser los antivirales más usados históricamente",
+        "Solo tenofovir alafenamida, reservando los demás antivirales para la segunda línea",
+        "Cualquier antiviral oral disponible, pues todos tienen una barrera de resistencia similar"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los antivirales preferidos para el tratamiento inicial de la hepatitis B crónica son el peginterferón y los agentes orales con alta barrera de resistencia (entecavir y tenofovir); lamivudina, adefovir y telbivudina tienen baja barrera de resistencia y no son preferidos.",
+      "pearl": "Primera línea preferida: Peg-IFN, entecavir o tenofovir; lamivudina/adefovir/telbivudina no son preferidos por su baja barrera de resistencia.",
+      "trap": "Elegir lamivudina por ser históricamente el antiviral más conocido, ignorando su alta tasa de resistencia a largo plazo.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Recommendation 1B",
+          "texto": "we suggest pegylated interferon, entecavir, or tenofovir rather than other antiviral medications"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: peginterferón, entecavir y tenofovir son los agentes preferidos de primera línea.",
+        "No: lamivudina, adefovir y telbivudina no son preferidos por su baja barrera de resistencia.",
+        "No: tenofovir alafenamida no es la única opción; entecavir y Peg-IFN también son de primera línea.",
+        "No: los antivirales orales difieren notablemente en su barrera de resistencia, no son equivalentes."
+      ]
+    },
+    {
+      "id": "mi-c162",
+      "topic": "Hepatología · Hepatitis B crónica: escalamiento tras resistencia a lamivudina",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica tiene <span class='hy'>antecedente de resistencia a lamivudina</span> y requiere iniciar un nuevo antiviral. ¿Cuál es la conducta recomendada respecto al entecavir?",
+      "options": [
+        "El entecavir no es preferido en este contexto, por el riesgo de resistencia cruzada; se prefiere tenofovir",
+        "El entecavir sigue siendo de primera elección en este caso, pues la resistencia a lamivudina no afecta su eficacia",
+        "Debe duplicarse la dosis habitual de entecavir para superar la resistencia previa a lamivudina",
+        "La resistencia a lamivudina solo importa si el paciente también es HBeAg positivo en este momento"
+      ],
+      "correct": 0,
+      "whyCorrect": "El antecedente de resistencia a lamivudina predispone a resistencia cruzada con entecavir, por lo que este no es preferido en ese contexto; se prefiere tenofovir, que mantiene actividad frente a cepas resistentes a lamivudina.",
+      "pearl": "Resistencia previa a lamivudina → evitar entecavir (resistencia cruzada) y preferir tenofovir.",
+      "trap": "Pensar que todos los análogos de nucleós(t)idos son intercambiables tras una falla con lamivudina, sin considerar la resistencia cruzada con entecavir.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (factors favoring tenofovir over entecavir)",
+          "texto": "Previous history of lamivudine resistance (entecavir is not preferred in this setting)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: tras resistencia a lamivudina, el entecavir no es preferido por riesgo de resistencia cruzada; se prefiere tenofovir.",
+        "No: la resistencia previa a lamivudina sí reduce la eficacia esperada del entecavir por resistencia cruzada.",
+        "No: no existe una recomendación de duplicar la dosis de entecavir en este contexto.",
+        "No: la preferencia por tenofovir sobre entecavir aplica independientemente del estado HBeAg."
+      ]
+    },
+    {
+      "id": "mi-c163",
+      "topic": "Hepatología · Hepatitis B crónica: riesgo de reactivación en infección 'resuelta'",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente con serología de hepatitis B resuelta (HBsAg negativo, anti-HBc positivo, anti-HBs positivo) va a iniciar quimioterapia. <span class='hy'>No tiene hepatitis B activa según su serología actual</span>. ¿Qué conducta es la recomendada antes de iniciar la inmunosupresión?",
+      "options": [
+        "Debe considerarse en riesgo de reactivación del HBV y vigilarse durante la inmunosupresión",
+        "No requiere ninguna conducta adicional, porque la ausencia de HBsAg descarta cualquier riesgo de reactivación",
+        "Debe recibir la vacuna contra la hepatitis B antes de iniciar la quimioterapia programada",
+        "Solo está en riesgo si además es HBeAg positivo, lo cual no aplica en la hepatitis B resuelta"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un paciente con anti-HBc positivo, aunque HBsAg sea negativo (infección 'resuelta'), debe considerarse potencialmente en riesgo de reactivación del HBV al recibir quimioterapia o inmunosupresión, y requiere vigilancia durante ese periodo.",
+      "pearl": "Anti-HBc positivo + HBsAg negativo no elimina el riesgo de reactivación bajo inmunosupresión o quimioterapia; requiere vigilancia.",
+      "trap": "Confiar en que HBsAg negativo por sí solo descarta todo riesgo de reactivación, ignorando el estado de anti-HBc positivo.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, Table 4 (serologic categories and HBV reactivation risk)",
+          "texto": "HBsAg negative, anti-HBc positive, anti-HBs positive... should be considered potentially at risk for HBV reactivation in this setting [chemotherapy or immunosuppressive therapy]."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: anti-HBc positivo implica riesgo potencial de reactivación bajo inmunosupresión, aun con HBsAg negativo.",
+        "No: la ausencia de HBsAg no descarta el riesgo cuando el anti-HBc es positivo.",
+        "No: no está indicada la vacunación en quien ya tiene anti-HBs positivo por infección resuelta.",
+        "No: el riesgo de reactivación en infección resuelta no depende del estado HBeAg, que ya no aplica aquí."
+      ]
+    },
+    {
+      "id": "mi-c164",
+      "topic": "Hepatología · Hepatitis B crónica: umbral de respuesta virológica según el antiviral",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente en tratamiento con tenofovir disoproxil fumarato para hepatitis B crónica alcanza una carga viral de HBV DNA <span class='hy'>indetectable, por debajo de 60 UI/mL</span>. ¿Qué representa este resultado?",
+      "options": [
+        "Una respuesta virológica adecuada, acorde con el umbral de indetectabilidad esperado para tenofovir",
+        "Una respuesta virológica insuficiente, porque el umbral esperado con tenofovir es <29 UI/mL, no <60",
+        "Una falla virológica, porque cualquier HBV DNA detectable por técnicas ultrasensibles indica resistencia",
+        "Un resultado que solo tiene valor si el paciente es HBeAg negativo en el momento de la medición"
+      ],
+      "correct": 0,
+      "whyCorrect": "El umbral de indetectabilidad considerado adecuado difiere según el antiviral: <60 UI/mL para entecavir y tenofovir disoproxil fumarato, y <29 UI/mL específicamente para tenofovir alafenamida; por lo tanto, este resultado es una respuesta virológica adecuada para el fármaco que recibe.",
+      "pearl": "El umbral de 'indetectable' no es universal: <60 UI/mL para entecavir/TDF, pero <29 UI/mL para tenofovir alafenamida.",
+      "trap": "Aplicar el umbral más estricto de tenofovir alafenamida (<29 UI/mL) a un paciente que recibe tenofovir disoproxil fumarato, calificando como insuficiente una respuesta que en realidad es adecuada.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, nota de la Table 2 sobre umbrales de respuesta virológica",
+          "texto": "undetectable HBV DNA, <60 IU/mL for entecavir and tenofovir disoproxil fumarate; <29 IU/mL for tenofovir alafenamide"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: <60 UI/mL es el umbral de indetectabilidad adecuado para tenofovir disoproxil fumarato.",
+        "No: el umbral de <29 UI/mL corresponde a tenofovir alafenamida, no al disoproxil fumarato de este caso.",
+        "No: la técnica ultrasensible no cambia el umbral de respuesta adecuada definido para cada antiviral.",
+        "No: el umbral de respuesta virológica no depende del estado HBeAg del paciente."
+      ]
+    },
+    {
+      "id": "mi-c165",
+      "topic": "Neurología · Trauma craneoencefálico: clasificación por severidad y transferencia",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico que llega a un centro sin neurocirugía ni neuroimagen avanzada, con Glasgow de <span class='hy'>10/15</span> tras la reanimación inicial. ¿Cuál es la conducta indicada según la clasificación de severidad?",
+      "options": [
+        "Observación en el centro actual, ya que el Glasgow es mayor de 8",
+        "Manejo ambulatorio con control por consulta externa en 48 horas",
+        "Transferencia inmediata a un hospital de alto nivel con acceso a neuroimagen y neurocirugía",
+        "Solo requiere transferencia si aparece deterioro neurológico adicional durante la observación en urgencias"
+      ],
+      "correct": 2,
+      "whyCorrect": "Un Glasgow de 10 corresponde a un trauma craneoencefálico moderado (GCS 3-12 incluye moderado y severo); se recomienda que estos pacientes sean trasladados de inmediato a hospitales de alto nivel con acceso a neuroimagen y neurocirugía, sin esperar deterioro adicional.",
+      "pearl": "TEC moderado a severo (GCS 3-12): transferencia inmediata a centro con neuroimagen y neurocirugía disponibles.",
+      "trap": "Esperar a que el paciente se deteriore más, o asumir que un Glasgow mayor de 8 permite manejo local sin neuroimagen ni neurocirugía.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 2",
+          "texto": "It is recommended that patients with moderate to severe TBI (GCS 3-12) should be transferred immediately to high-level care hospitals with access to neuroimaging and neurosurgery."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: un Glasgow de 10 corresponde a TEC moderado (GCS 3-12), que requiere transferencia inmediata, no observación local.",
+        "No: el manejo ambulatorio no es apropiado para un trauma craneoencefálico moderado.",
+        "Correcta: el TEC moderado a severo (GCS 3-12) se transfiere de inmediato a un centro con neuroimagen y neurocirugía.",
+        "No: la transferencia se recomienda de inmediato por la severidad actual, no solo si aparece deterioro adicional."
+      ]
+    },
+    {
+      "id": "mi-c166",
+      "topic": "Neurología · Trauma craneoencefálico leve: criterios de transferencia",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente de 65 años, anticoagulado con warfarina, que sufre una caída y consulta con Glasgow 15/15, sin déficit neurológico focal ni vómito. <span class='hy'>¿Amerita evaluación en un centro con acceso a neuroimagen y neurocirugía</span>, a pesar del Glasgow normal?",
+      "options": [
+        "No, porque un Glasgow de 15 sin déficit neurológico focal descarta por completo la necesidad de evaluación con neuroimagen",
+        "No, salvo que aparezcan cefalea intensa o vómito en las próximas horas",
+        "Sí, pero solo si además presenta amnesia retrógrada mayor de 30 minutos",
+        "Sí, porque la edad mayor de 60 años y el uso de anticoagulantes son criterios de referencia en el TEC leve"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el trauma craneoencefálico leve (GCS 13-15), la edad mayor de 60 años y el uso de anticoagulantes, antiagregantes o coagulopatías conocidas son, cada uno por separado, criterios suficientes para referir al paciente a una institución con acceso a neuroimagen y neurocirugía, aunque el Glasgow sea normal y no haya déficit focal.",
+      "pearl": "TEC leve (GCS 13-15) con edad >60 años O uso de anticoagulantes: cada criterio, por sí solo, obliga a referir para neuroimagen, aunque el Glasgow sea 15.",
+      "trap": "Asumir que un Glasgow de 15 sin déficit focal descarta la necesidad de evaluación con neuroimagen, ignorando otros criterios de riesgo independientes como la edad o la anticoagulación.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 2",
+          "texto": "It is recommended that patients with mild TBI (GCS 13-15) who present one or more of the following criteria be referred for evaluation at an institution that has access to neuroimaging and neurosurgery: ... Age >60 years ... Use of anticoagulants, antiplatelet drugs or known coagulopathies"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: un Glasgow de 15 sin déficit focal no descarta la necesidad de referencia; la edad y la anticoagulación son criterios independientes y suficientes.",
+        "No: la referencia no depende de esperar la aparición de síntomas adicionales; los criterios de edad y anticoagulación ya están presentes.",
+        "No: la amnesia retrógrada mayor de 30 minutos es otro criterio independiente, no un requisito adicional para que la edad o la anticoagulación ameriten referencia.",
+        "Correcta: la edad mayor de 60 años y el uso de anticoagulantes son, cada uno, criterios suficientes para referir a este paciente con TEC leve."
+      ]
+    },
+    {
+      "id": "mi-c167",
+      "topic": "Neurología · Trauma craneoencefálico severo: metas de PIC y presión de perfusión cerebral",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico severo, con monitoreo invasivo de presión intracraneana (PIC) en la unidad de cuidados intensivos. <span class='hy'>¿Cuáles son las metas neuroprotectoras de PIC y de presión de perfusión cerebral (PPC)</span> recomendadas?",
+      "options": [
+        "PIC menor de 15 mmHg; PPC mayor de 90 mmHg en todos los pacientes",
+        "PIC menor de 30 mmHg; PPC entre 40 y 50 mmHg",
+        "PIC menor de 22 mmHg; PPC entre 60 y 70 mmHg, ajustada según el estado de autorregulación",
+        "PIC sin un umbral definido; solo se sigue la PPC, que debe mantenerse sobre 100 mmHg en todo momento"
+      ],
+      "correct": 2,
+      "whyCorrect": "Las metas neuroprotectoras recomendadas son mantener la PIC por debajo de 22 mmHg (o reducirla aún más si hay un patrón de onda de PIC anormal) y una PPC entre 60 y 70 mmHg, que varía según el estado de autorregulación del paciente.",
+      "pearl": "Metas neuroprotectoras en TEC severo: PIC <22 mmHg; PPC 60-70 mmHg según el estado de autorregulación.",
+      "trap": "Fijar un umbral de PIC o PPC distinto de 22 mmHg y 60-70 mmHg, o pensar que la PPC no depende del estado de autorregulación del paciente.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 12 (metas neuroprotectoras)",
+          "texto": "ICP should be maintained at <22 mmHg, or further reduced if abnormal ICP waveform patterns are observed ... CPP between 60 and 70 mmHg and varies according to autoregulatory status"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: ni el umbral de PIC ni el de PPC mencionados corresponden a las metas recomendadas.",
+        "No: estos umbrales de PIC y PPC no corresponden a las metas neuroprotectoras recomendadas.",
+        "Correcta: la meta es PIC menor de 22 mmHg y PPC entre 60 y 70 mmHg, ajustada según el estado de autorregulación.",
+        "No: sí existe un umbral definido de PIC (menor de 22 mmHg), y la meta de PPC es 60-70 mmHg, no mayor de 100 mmHg."
+      ]
+    },
+    {
+      "id": "mi-c168",
+      "topic": "Neurología · Trauma craneoencefálico: osmoterapia con solución salina hipertónica",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico e hipertensión endocraneana en quien se decide iniciar osmoterapia con solución salina hipertónica al 3%. <span class='hy'>¿Qué dosis corresponde</span>?",
+      "options": [
+        "0.5-1 mL/kg",
+        "2 mL/kg",
+        "4-5 mL/kg",
+        "10-15 mL/kg"
+      ],
+      "correct": 2,
+      "whyCorrect": "Para la solución salina hipertónica al 3%, la dosis recomendada es de 4-5 mL/kg; a mayor concentración, la dosis por kilogramo es menor (3-4 mL/kg para el 5% y 2 mL/kg para el 7.5%).",
+      "pearl": "Solución salina hipertónica: 3% → 4-5 mL/kg; 5% → 3-4 mL/kg; 7.5% → 2 mL/kg (a mayor concentración, menor volumen por kilogramo).",
+      "trap": "Aplicar la dosis de una concentración distinta de solución salina hipertónica (por ejemplo, la del 7.5%) al preparar la del 3%.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 8",
+          "texto": "Recommended HTS Preparations ... Concentration 3% ... Dose 4-5 mL/kg"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esa dosis es insuficiente para lograr el efecto osmótico esperado con la solución al 3%.",
+        "No: 2 mL/kg corresponde a la concentración del 7.5%, no a la del 3%.",
+        "Correcta: la dosis de solución salina hipertónica al 3% es de 4-5 mL/kg.",
+        "No: esa dosis excede ampliamente la recomendada para cualquier concentración de solución salina hipertónica."
+      ]
+    },
+    {
+      "id": "mi-c169",
+      "topic": "Neurología · Trauma craneoencefálico: profilaxis anticonvulsiva temprana",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico severo que ingresa a la unidad de cuidados intensivos sin crisis convulsivas hasta el momento. <span class='hy'>¿Está indicada la profilaxis anticonvulsiva temprana</span> y, de ser así, por cuánto tiempo?",
+      "options": [
+        "No está indicada, ya que no ha presentado ninguna crisis convulsiva",
+        "Sí, pero solo con fenitoína, mantenida de forma indefinida",
+        "Sí, con levetiracetam en monoterapia, mantenida durante 6 meses",
+        "Sí, con levetiracetam o fenitoína, mantenida durante 7 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "El trauma craneoencefálico severo es, por sí solo, un criterio para iniciar profilaxis anticonvulsiva temprana (sin necesidad de que haya ocurrido una crisis previa), con levetiracetam o fenitoína, y esta profilaxis se mantiene durante 7 días.",
+      "pearl": "TEC severo: profilaxis anticonvulsiva temprana con levetiracetam o fenitoína, mantenida 7 días.",
+      "trap": "Esperar a que ocurra una primera crisis convulsiva antes de iniciar la profilaxis en el trauma craneoencefálico severo, o prolongarla más allá de los 7 días indicados.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 9",
+          "texto": "Criteria for Initiating Early Anticonvulsant Prophylaxis. Prophylaxis should be maintained for 7 days. Severe TBI ... Levetiracetam: 1 g every 12 h."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el trauma craneoencefálico severo es, por sí solo, criterio para iniciar la profilaxis, sin necesidad de una crisis previa.",
+        "No: tanto levetiracetam como fenitoína son opciones válidas, y la profilaxis no se mantiene de forma indefinida.",
+        "No: la duración recomendada de la profilaxis es de 7 días, no de 6 meses.",
+        "Correcta: en el TEC severo se inicia profilaxis con levetiracetam o fenitoína, mantenida durante 7 días."
+      ]
+    },
+    {
+      "id": "mi-c170",
+      "topic": "Neurología · Trauma craneoencefálico: ventana para el ácido tranexámico",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico que ingresa a urgencias <span class='hy'>5 horas después del trauma</span>, sin haber recibido ácido tranexámico hasta el momento. ¿Es apropiado iniciarlo ahora?",
+      "options": [
+        "Sí, con el mismo esquema de bolo y mantenimiento, sin importar el tiempo transcurrido",
+        "Sí, pero solo con la dosis de mantenimiento, omitiendo el bolo inicial",
+        "No, porque el ácido tranexámico no tiene ninguna indicación aprobada en el trauma craneoencefálico, ni dentro ni fuera de cualquier ventana",
+        "No, porque el ácido tranexámico solo se recomienda dentro de las primeras 3 horas tras el trauma, y ya pasaron 5"
+      ],
+      "correct": 3,
+      "whyCorrect": "La administración de ácido tranexámico en el trauma craneoencefálico solo se recomienda dentro de las primeras 3 horas tras el trauma; a las 5 horas, fuera de esa ventana, ya no está indicado iniciarlo.",
+      "pearl": "Ácido tranexámico en TEC: solo dentro de las primeras 3 horas tras el trauma; bolo de 1 g IV seguido de infusión de mantenimiento de 1 g IV en 8 horas.",
+      "trap": "Administrar ácido tranexámico fuera de la ventana de 3 horas, o asumir que nunca está indicado en el trauma craneoencefálico cuando en realidad sí lo está dentro de esa ventana.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 6",
+          "texto": "Tranexamic Acid Protocol. Administration is only recommended within 3 h following trauma."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la ventana de administración está limitada a las primeras 3 horas; no se recomienda sin importar el tiempo transcurrido.",
+        "No: fuera de la ventana de 3 horas no se recomienda iniciar el protocolo, con o sin el bolo inicial.",
+        "No: el ácido tranexámico sí está indicado en el trauma craneoencefálico, siempre que se administre dentro de las primeras 3 horas.",
+        "Correcta: la administración de ácido tranexámico solo se recomienda dentro de las primeras 3 horas tras el trauma; a las 5 horas ya no está indicado iniciarlo."
+      ]
+    },
+    {
+      "id": "mi-c171",
+      "topic": "Neurología · Epilepsia: clasificación de crisis focal vs. generalizada",
+      "difficulty": "residencia",
+      "src": "ilae_clas25",
+      "vignette": "Paciente con episodios recurrentes de mirada fija y automatismos orales que, según los testigos, inician con desviación cefálica hacia la izquierda y progresan a rigidez y luego a clonías en las cuatro extremidades, con pérdida completa de la consciencia. El <span class='hy'>EEG intercrítico muestra descargas restringidas al lóbulo temporal derecho</span>. ¿Cómo se clasifica este tipo de crisis?",
+      "options": [
+        "Crisis generalizada tónico-clónica de inicio primario, sin ningún componente de inicio focal identificable",
+        "Crisis de ausencia atípica con automatismos orales prolongados",
+        "Crisis focal con alteración de la consciencia que evoluciona a tónico-clónica bilateral",
+        "Crisis de origen desconocido, no clasificable con la información disponible"
+      ],
+      "correct": 2,
+      "whyCorrect": "El inicio focal (automatismos orales, desviación cefálica lateralizada, foco temporal derecho en el EEG) que luego se propaga y evoluciona a actividad tónica y clónica bilateral corresponde, por definición, a una crisis focal a tónico-clónica bilateral, no a una crisis generalizada primaria.",
+      "pearl": "Las crisis focales a tónico-clónicas bilaterales son crisis focales en las que la actividad ictal se propaga a ambos hemisferios: la semiología evoluciona desde alteración de la consciencia hasta la activación tónica y luego clónica bilateral.",
+      "trap": "Confundir una crisis focal que se generaliza secundariamente con una crisis generalizada tónico-clónica primaria, lo que cambia el enfoque diagnóstico (EEG, neuroimagen) y terapéutico.",
+      "cita": [
+        {
+          "donde": "ILAE, Clasificación actualizada de las crisis epilépticas (documento de posición, traducción oficial al español)",
+          "texto": "Las crisis focales a tónico–clónicas bilaterales son crisis focales en las que la actividad ictal se propaga a ambos hemisferios; la semiología evoluciona mientras tanto hacia una alteración y finalmente a una pérdida completa de la consciencia; se acompañada de la activación muscular tónica bilateral, seguida de una fase clónica con disminución progresiva de la frecuencia"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el inicio con automatismos y desviación cefálica lateralizada, más el foco temporal en el EEG, indica un origen focal, no generalizado desde el inicio.",
+        "No: la ausencia atípica no se acompaña de automatismos prolongados ni de evolución a rigidez y clonías bilaterales con pérdida completa de consciencia.",
+        "Correcta: el inicio focal (automatismos, desviación cefálica, foco temporal en el EEG) que evoluciona a actividad tónica y clónica bilateral corresponde a una crisis focal a tónico-clónica bilateral.",
+        "No: hay información suficiente (semiología de inicio y EEG) para clasificar la crisis como focal, por lo que no corresponde a una crisis de origen desconocido."
+      ]
+    },
+    {
+      "id": "mi-c172",
+      "topic": "Neurología · Epilepsia: antiepiléptico de primera línea según el tipo de crisis",
+      "difficulty": "residencia",
+      "src": "annals_epilepsy25",
+      "vignette": "Paciente de 35 años con episodios recurrentes de sensación olfatoria desagradable seguida de automatismos orales y desconexión del medio, sin pérdida completa de consciencia en la mayoría de los episodios. La <span class='hy'>resonancia magnética cerebral es normal y el EEG muestra un foco epileptiforme temporal</span>, por lo que se diagnostica epilepsia focal de inicio reciente. ¿Cuál es el fármaco antiepiléptico más apropiado para iniciar como primera línea?",
+      "options": [
+        "Ácido valproico, por ser el fármaco con mejor desempeño global descrito para el control de crisis epilépticas",
+        "Carbamazepina, considerada de elección histórica en crisis de origen focal",
+        "Fenitoína, por su utilidad para el control agudo de crisis y del estatus epiléptico",
+        "Levetiracetam, considerado de primera línea en pacientes con epilepsia focal de inicio nuevo"
+      ],
+      "correct": 3,
+      "whyCorrect": "La revisión sistemática que sustenta la guía de actualización de la AAN/American Epilepsy Society no encontró evidencia de alta calidad que respalde a la carbamazepina, la fenitoína ni a otros FAE en epilepsia focal de inicio nuevo, y concluyó que lamotrigina, levetiracetam y zonisamida pueden considerarse de primera línea para esta indicación.",
+      "pearl": "En crisis focales de inicio nuevo: lamotrigina, levetiracetam y zonisamida son de primera línea. El ácido valproico se reserva como primera línea para crisis generalizadas, no focales.",
+      "trap": "Elegir ácido valproico por su reputación de ser el FAE 'más eficaz en general', sin reconocer que esa superioridad se describe específicamente para epilepsias generalizadas y no para crisis de origen focal.",
+      "cita": [
+        {
+          "donde": "Epilepsy (In the Clinic), Annals of Internal Medicine",
+          "texto": "lamotrigine, levetiracetam, and zonisamide may be considered first-line ASMs for \"patients with new-onset focal epilepsy or unclassified generalized tonic-clonic seizures\""
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el ácido valproico es de primera línea para epilepsias generalizadas, pero no es el FAE recomendado como primera línea en crisis focales de inicio nuevo.",
+        "No: la revisión que sustenta la guía no encontró evidencia de alta calidad que respalde la carbamazepina como FAE de primera línea en epilepsia focal de inicio nuevo.",
+        "No: la fenitoína se reserva para el manejo agudo de crisis o del estatus epiléptico, no como FAE de mantenimiento de primera línea en epilepsia focal de inicio nuevo.",
+        "Correcta: lamotrigina, levetiracetam y zonisamida se consideran FAE de primera línea en pacientes con epilepsia focal de inicio nuevo."
+      ]
+    },
+    {
+      "id": "mi-c173",
+      "topic": "Neurología · Epilepsia: ácido valproico y teratogenicidad",
+      "difficulty": "residencia",
+      "src": "sanad2_val21",
+      "vignette": "Mujer de 24 años sin método anticonceptivo activo es diagnosticada con epilepsia generalizada de inicio reciente. El ácido valproico es, en términos de eficacia clínica, el fármaco con mejor desempeño descrito para este tipo de epilepsia, pero la paciente es <span class='hy'>una mujer en edad fértil sin anticoncepción</span>. ¿Cuál es la conducta más apropiada respecto al uso de ácido valproico en este caso?",
+      "options": [
+        "Iniciarlo de inmediato sin restricciones adicionales, dado que es más eficaz que otros fármacos para el control de crisis generalizadas en la población general",
+        "Iniciarlo, condicionado únicamente a que la paciente acepte usar un método anticonceptivo de barrera",
+        "Reservarlo para después de un primer embarazo, si este llegara a presentarse durante el seguimiento",
+        "Evitarlo como primera opción y discutir alternativas terapéuticas, dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual"
+      ],
+      "correct": 3,
+      "whyCorrect": "Aunque el ácido valproico es clínicamente más efectivo que otros FAE para epilepsias generalizadas, en mujeres en edad fértil se asocia a cerca de un 10% de malformaciones mayores y a una reducción significativa del coeficiente intelectual en aproximadamente un tercio de los niños expuestos in utero, por lo que debe evitarse como primera opción y discutirse alternativas.",
+      "pearl": "Ácido valproico y teratogenicidad: ~10% de malformaciones mayores y reducción significativa del CI en aproximadamente un tercio de los niños expuestos in utero; en mujeres en edad fértil se prefieren alternativas, a pesar de su mayor eficacia global en epilepsias generalizadas.",
+      "trap": "Priorizar la eficacia global del ácido valproico sobre el riesgo teratogénico en una mujer en edad fértil sin anticoncepción activa.",
+      "cita": [
+        {
+          "donde": "SANAD II, The Lancet (2021), resumen",
+          "texto": "Valproate is a first-line treatment for patients with newly diagnosed idiopathic generalised or difficult to classify epilepsy, but not for women of child-bearing potential because of teratogenicity."
+        },
+        {
+          "donde": "SANAD II, The Lancet (2021), implicaciones de la evidencia disponible",
+          "texto": "Valproate had also been identified as teratogenic and is associated with around a 10% major malformations rate and with around a third of children exposed to valproate in utero having a significant reduction in IQ."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: aunque el ácido valproico es más eficaz para el control de crisis en epilepsias generalizadas, esa eficacia no debe primar sobre el riesgo teratogénico en una mujer en edad fértil sin anticoncepción.",
+        "No: la anticoncepción de barrera por sí sola no sustituye la recomendación de evitar el ácido valproico como primera opción en mujeres en edad fértil; la decisión debe incluir discutir alternativas terapéuticas.",
+        "No: no existe un umbral de 'después de un primer embarazo' que haga segura la indicación del ácido valproico como primera opción en una mujer en edad fértil.",
+        "Correcta: dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual asociado al ácido valproico, debe evitarse como primera opción en mujeres en edad fértil y discutirse alternativas terapéuticas."
+      ]
+    },
+    {
+      "id": "mi-c174",
+      "topic": "Medicina del Deporte · Conmoción cerebral: retorno gradual al deporte",
+      "difficulty": "residencia",
+      "src": "freund_rts25",
+      "vignette": "Deportista con conmoción cerebral relacionada con el deporte, ya asintomático en reposo, inicia el protocolo de retorno gradual al deporte (RTS). <span class='hy'>Durante el paso 3 (ejercicios específicos del deporte) presenta nuevamente síntomas relacionados con la conmoción</span>. ¿Cuál es la conducta correcta según este protocolo?",
+      "options": [
+        "Continuar en el paso 3 al día siguiente, sin retroceder a un paso previo",
+        "Avanzar directamente al paso 4, ya que los síntomas en el paso 3 no limitan la progresión",
+        "Retornar al paso 3 y repetirlo una vez haya resolución completa de los síntomas",
+        "Suspender el protocolo de forma indefinida ante cualquier recurrencia de síntomas en cualquier paso"
+      ],
+      "correct": 2,
+      "whyCorrect": "El protocolo de retorno gradual al deporte exige la resolución completa de los síntomas, de los hallazgos clínicos relacionados con la conmoción y de las alteraciones de la función cognitiva antes de avanzar al paso 4; si aparecen síntomas durante los pasos 4 a 6 se debe retornar al paso 3, y un mínimo de 24 horas debe transcurrir entre cada paso.",
+      "pearl": "RTS tras conmoción: 6 pasos, mínimo 24 horas entre cada uno. Para progresar más allá del paso 3 el deportista debe estar asintomático, con función cognitiva restaurada y sin otros hallazgos clínicos relacionados con la conmoción actual.",
+      "trap": "Avanzar al siguiente paso del protocolo pese a la recurrencia de síntomas, o suspender el protocolo de forma indefinida en vez de retornar al paso previo tras la resolución completa.",
+      "cita": [
+        {
+          "donde": "Elite Figure Skaters Return to Sport Strategy Following Sports-Related Concussion (Freund B, Mohney G)",
+          "texto": "The RTS framework outlined by the CISG is a graduated stepwise strategy that involves six steps, and a minimum of 24 hours must occur between each step. [...] There should be a full resolution of symptoms, concussion-related clinical findings, and abnormalities in cognitive function, both at rest and with activity, before progressing to Step 4. If concussion-related symptoms arise during Steps 4-6, they should return to Step 3."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: ante síntomas en el paso 3, el protocolo exige resolución completa antes de repetirlo, no continuar sin cambios al día siguiente.",
+        "No: los síntomas en el paso 3 sí limitan la progresión; no se puede avanzar al paso 4 sin resolución completa.",
+        "Correcta: se retorna al paso 3 y se repite una vez haya resolución completa de los síntomas, los hallazgos clínicos y la función cognitiva.",
+        "No: el protocolo no exige una suspensión indefinida; exige resolución completa de los síntomas antes de repetir el paso correspondiente."
+      ]
+    },
+    {
+      "id": "mi-c175",
+      "topic": "Medicina del Deporte · Golpe de calor por ejercicio: tratamiento de primera línea",
+      "difficulty": "residencia",
+      "src": "hosokawa_ehs21",
+      "vignette": "Corredor que colapsa durante una competencia en un día de alta temperatura ambiental. En la carpa médica se documenta <span class='hy'>temperatura rectal de 41 °C con confusión y comportamiento irracional</span>. ¿Cuál es el tratamiento de primera línea mientras se organiza el traslado hospitalario?",
+      "options": [
+        "Administrar antipiréticos por vía oral y trasladar de inmediato al hospital, sin realizar ninguna otra intervención adicional en el sitio",
+        "Colocar compresas frías solo en el cuello, las axilas y la ingle, sin inmersión corporal completa en el sitio",
+        "Observación en la carpa médica sin ningún enfriamiento activo hasta que llegue el traslado hospitalario correspondiente",
+        "Enfriamiento corporal total mediante inmersión en agua fría en el sitio, hasta que la temperatura rectal descienda por debajo de 39 °C"
+      ],
+      "correct": 3,
+      "whyCorrect": "El golpe de calor por ejercicio se define por hipertermia inducida por el ejercicio (generalmente ≥40,5 °C de temperatura central) con disfunción del sistema nervioso central; el tratamiento de primera línea es el enfriamiento corporal total mediante inmersión en agua fría en el sitio, continuado hasta que la temperatura rectal esté por debajo de 39 °C, antes del traslado hospitalario.",
+      "pearl": "Golpe de calor por ejercicio: temperatura central ≥40,5 °C + disfunción del SNC. Tratamiento de primera línea: inmersión corporal total en agua fría in situ, hasta temperatura rectal <39 °C.",
+      "trap": "Retrasar el enfriamiento activo in situ a la espera del traslado hospitalario, o usar solo compresas frías localizadas en vez de la inmersión corporal completa.",
+      "cita": [
+        {
+          "donde": "Prehospital management of exertional heat stroke at sports competitions (Hosokawa Y, Racinais S, Akama T, et al.)",
+          "texto": "Exertional heat stroke (EHS) is an emergency condition that is defined by exercise-induced hyperthermia (generally ≥40.5°C core body temperature) associated with central nervous system (CNS) dysfunction (eg, disorientation, confusion, aggressiveness, hysteria, delirium, altered consciousness and irrational behaviour)."
+        },
+        {
+          "donde": "Prehospital management of exertional heat stroke at sports competitions (Hosokawa Y, Racinais S, Akama T, et al.)",
+          "texto": "After EHS is diagnosed, the athlete must be cooled on-site until the rectal temperature is below 39°C."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: los antipiréticos orales no son el tratamiento de primera línea del golpe de calor; se requiere enfriamiento corporal activo e inmediato.",
+        "No: el enfriamiento localizado no sustituye la inmersión corporal total, que es el método recomendado en el sitio.",
+        "No: la observación sin enfriamiento activo retrasa un tratamiento que debe iniciarse de inmediato en el sitio.",
+        "Correcta: la inmersión corporal total en agua fría en el sitio, hasta temperatura rectal menor de 39 °C, es el tratamiento de primera línea."
+      ]
+    },
+    {
+      "id": "mi-c176",
+      "topic": "Medicina del Deporte · Hiponatremia asociada al ejercicio",
+      "difficulty": "residencia",
+      "src": "khodaee_eah13",
+      "vignette": "Ciclista de montaña de ultradistancia consulta por sed intensa al terminar una carrera de 100 millas. Los laboratorios muestran <span class='hy'>sodio sérico de 116 mEq/L</span>, con confusión leve y ansiedad, sin convulsiones. ¿Cuál es el tratamiento de elección para esta hiponatremia aguda?",
+      "options": [
+        "Restricción hídrica estricta, sin ninguna reposición de sodio por vía intravenosa en este momento",
+        "Solución salina isotónica (0,9%) exclusivamente, evitando por completo cualquier solución hipertónica en este caso",
+        "Furosemida intravenosa para favorecer la excreción renal de agua libre de forma aislada",
+        "Solución salina hipertónica (3%), sin el riesgo de desmielinización osmótica propio de la hiponatremia crónica"
+      ],
+      "correct": 3,
+      "whyCorrect": "El factor etiológico principal de la hiponatremia asociada al ejercicio es el consumo de líquidos en exceso respecto a las pérdidas durante el esfuerzo prolongado; el tratamiento de elección de esta forma dilucional es la administración pronta de solución salina hipertónica (no isotónica), sin el riesgo de desmielinización osmótica, porque se trata de una hiponatremia aguda.",
+      "pearl": "Hiponatremia asociada al ejercicio: por sobrehidratación en esfuerzo prolongado. Al ser aguda, se trata con solución salina hipertónica al 3%, sin el riesgo de desmielinización osmótica que sí aplica a la hiponatremia crónica.",
+      "trap": "Tratarla como una hiponatremia crónica (corrección lenta por riesgo de desmielinización osmótica) o con restricción hídrica aislada, en vez de la solución salina hipertónica pronta que corresponde a esta hiponatremia aguda.",
+      "cita": [
+        {
+          "donde": "Exercise-Associated Hyponatremia in an Ultra-Endurance Mountain Biker (Khodaee M, Luyten D, Hew-Butler T)",
+          "texto": "The primary etiologic factor in EAH is fluid consumption in excess of fluid losses in prolonged exertion."
+        },
+        {
+          "donde": "Exercise-Associated Hyponatremia in an Ultra-Endurance Mountain Biker (Khodaee M, Luyten D, Hew-Butler T)",
+          "texto": "The treatment of choice for dilutional EAH is prompt administration of hypertonic—not isotonic—saline without risk of osmotic demyelination because EAH is an acute hyponatremia."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la restricción hídrica aislada no es el tratamiento de elección de esta hiponatremia aguda sintomática.",
+        "No: la solución hipertónica, no la isotónica, es el tratamiento de elección de la hiponatremia dilucional aguda por ejercicio.",
+        "No: la furosemida no es el tratamiento descrito para esta hiponatremia dilucional aguda asociada al ejercicio.",
+        "Correcta: la solución salina hipertónica al 3% es el tratamiento de elección, sin el riesgo de desmielinización osmótica propio de la corrección de una hiponatremia crónica."
       ]
     }
   ],

@@ -1236,6 +1236,100 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+      "id": "ped-c141",
+      "topic": "Neonatología · Cardiopatías congénitas: cianóticas vs. acianóticas",
+      "difficulty": "residencia",
+      "src": "cto_cardio_cong",
+      "vignette": "Recién nacido con cianosis generalizada desde las primeras horas de vida. <span class='hy'>La cianosis no mejora con oxígeno suplementario al 100 %</span> y no hay un soplo significativo al examen. ¿Cuál es el mecanismo fisiopatológico que mejor explica esta cianosis?",
+      "options": [
+        "Hiperaflujo pulmonar por cortocircuito de izquierda a derecha, sin ningún paso de sangre desoxigenada a la circulación sistémica en este momento",
+        "Hipertensión pulmonar aguda reactiva al frío ambiental, sin ningún cortocircuito intracardíaco",
+        "Cortocircuito de derecha a izquierda, con paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar el lecho capilar pulmonar",
+        "Vasoconstricción pulmonar periférica aislada, sin ningún cortocircuito intracardíaco"
+      ],
+      "correct": 2,
+      "whyCorrect": "La cianosis de las cardiopatías congénitas se debe al paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar el lecho capilar pulmonar, es decir, a un cortocircuito de derecha a izquierda; por este mecanismo, a diferencia de la cianosis de causa respiratoria, no responde a la oxigenoterapia.",
+      "pearl": "Cianótica = cortocircuito D-I (no responde a oxígeno al 100 %). Acianótica = cortocircuito I-D, con hiperaflujo o plétora pulmonar, sin cianosis (salvo evolución tardía a fisiología de Eisenmenger).",
+      "trap": "Atribuir la cianosis que no mejora con oxígeno a una causa pulmonar aislada, sin considerar un cortocircuito cardíaco de derecha a izquierda.",
+      "cita": [
+        {
+          "donde": "Manual CTO, Cardiopatías congénitas (cap. 8)",
+          "texto": "La cianosis (coloración azulada de la piel y las mucosas) es secundaria a una hipoxemia mantenida de la sangre arterial que llega a los tejidos. En las cardiopatías congénitas se debe al paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar por el lecho capilar pulmonar, es decir, a un cortocircuito de derecha a izquierda (D-I), por lo que no responde a oxigenoterapia"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cortocircuito de izquierda a derecha produce hiperaflujo pulmonar, no cianosis, salvo que evolucione tardíamente a fisiología de Eisenmenger.",
+        "No: no existe tal entidad como causa de cianosis neonatal persistente que no mejora con oxígeno; hay que buscar un cortocircuito cardíaco.",
+        "Correcta: el cortocircuito de derecha a izquierda hace que sangre desoxigenada llegue a la circulación sistémica sin pasar por el pulmón, por lo que la cianosis no responde a oxígeno.",
+        "No: una vasoconstricción pulmonar aislada no explica una cianosis que no responde a oxígeno al 100 % sin otro hallazgo respiratorio."
+      ]
+    },
+    {
+      "id": "ped-c142",
+      "topic": "Neonatología · Cardiopatías congénitas ductus-dependientes",
+      "difficulty": "residencia",
+      "src": "cto_cardio_cong",
+      "vignette": "Recién nacido de 2 días, previamente rosado, que presenta <span class='hy'>cianosis intensa de inicio súbito</span> coincidiendo con el cierre progresivo del conducto arterioso. El ecocardiograma muestra d-transposición de grandes arterias. ¿Cuál es la conducta inicial más apropiada mientras se define el manejo quirúrgico definitivo?",
+      "options": [
+        "Suspender todo soporte farmacológico y esperar el cierre completo del conducto arterioso",
+        "Iniciar diuréticos de asa para disminuir la precarga del ventrículo derecho",
+        "Iniciar un betabloqueador para disminuir la frecuencia cardíaca y el consumo de oxígeno",
+        "Iniciar prostaglandina E1 para mantener el conducto arterioso permeable"
+      ],
+      "correct": 3,
+      "whyCorrect": "En la transposición de grandes arterias existen dos circulaciones en paralelo que requieren comunicación entre ambas (foramen oval, CIA, ductus o CIV) para que haya mezcla de sangre oxigenada y venosa. La cianosis aumenta al cerrarse el foramen oval y el ductus, por lo que se emplea prostaglandina E1 para mantenerlo permeable mientras se define la corrección definitiva.",
+      "pearl": "Lesiones ductus-dependientes clásicas: d-transposición de grandes arterias, coartación aórtica preductal, atresia tricúspide y síndrome de ventrículo izquierdo hipoplásico. Todas requieren prostaglandina E1 para mantener el ductus permeable.",
+      "trap": "Dejar que el conducto arterioso se cierre espontáneamente en una cardiopatía ductus-dependiente, lo que agrava la cianosis o el compromiso hemodinámico.",
+      "cita": [
+        {
+          "donde": "Manual CTO, Cardiopatías congénitas (cap. 8)",
+          "texto": "Este proceso provoca la existencia de dos circulaciones en paralelo, por lo que es necesaria la existencia de comunicación entre ambas (foramen oval permeable, CIA, DAP y/o CIV) con mezcla de sangre oxigenada y venosa para que sea posible la supervivencia tras el parto. Estos neonatos presentan cianosis intensa desde el nacimiento, que aumenta al cerrarse el foramen oval y el ductus (para conseguir que permanezca permeable se emplea prostaglandina E1)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: suspender el soporte y permitir el cierre del conducto empeora la cianosis en una cardiopatía ductus-dependiente.",
+        "No: el objetivo inmediato es mantener el ductus permeable, no disminuir la precarga con diuréticos.",
+        "No: un betabloqueador no mantiene permeable el conducto arterioso ni corrige la mezcla de sangre insuficiente.",
+        "Correcta: la prostaglandina E1 mantiene permeable el conducto arterioso mientras se define la corrección quirúrgica definitiva."
+      ]
+    },
+    {
+      "id": "ped-c143",
+      "topic": "Neonatología · Prostaglandina E1: efecto adverso a vigilar",
+      "difficulty": "residencia",
+      "src": "gordon_pge1_24",
+      "vignette": "Recién nacido con cardiopatía congénita ductus-dependiente que recibe infusión de prostaglandina E1 (alprostadil) para mantener el conducto arterioso permeable. <span class='hy'>A las pocas horas presenta episodios de cese de la respiración con desaturación</span>. ¿Cuál es la explicación más probable?",
+      "options": [
+        "Progresión natural de la cardiopatía congénita, sin relación con el medicamento administrado",
+        "Sobrecarga de volumen por la infusión del medicamento, independiente de su efecto farmacológico conocido",
+        "Una infección respiratoria intercurrente no relacionada con la infusión de prostaglandina E1",
+        "Apnea asociada a la infusión de prostaglandina E1, un efecto adverso reconocido de este medicamento"
+      ],
+      "correct": 3,
+      "whyCorrect": "La apnea es uno de los efectos adversos reconocidos de las dosis estándar de alprostadil (prostaglandina E1), junto con rubicundez, bradicardia, hipotensión, taquicardia, edema, fiebre y convulsiones, entre otros; su frecuencia tiende a aumentar con dosis más altas del medicamento.",
+      "pearl": "Prostaglandina E1 (alprostadil): mantiene permeable el ductus en cardiopatías ductus-dependientes; vigilar apnea, fiebre e hipotensión como efectos adversos frecuentes, con mayor riesgo a dosis más altas.",
+      "trap": "Atribuir la apnea solo a la cardiopatía de base o a una infección, sin considerar que es un efecto adverso reconocido de la prostaglandina E1 que exige vigilancia respiratoria.",
+      "cita": [
+        {
+          "donde": "Effectiveness of Alprostadil for Ductal Patency (Gordon CM, Tan JT, Carr RR)",
+          "texto": "Standard doses of alprostadil have been associated with flushing, bradycardia, hypotension, tachycardia, edema, cardiac arrest, pyrexia, seizures, apnea, diarrhea, intravascular coagulation, and hypokalemia."
+        },
+        {
+          "donde": "Effectiveness of Alprostadil for Ductal Patency (Gordon CM, Tan JT, Carr RR)",
+          "texto": "Adverse drug events were common, and apnea and pyrexia occurred more frequently as doses increased"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la cardiopatía de base no explica por sí sola episodios de apnea que coinciden con el inicio de la infusión de un medicamento con ese efecto adverso reconocido.",
+        "No: la apnea asociada a la prostaglandina E1 no se describe como un efecto de sobrecarga de volumen, sino como un efecto adverso reconocido del medicamento.",
+        "No: no hay datos de infección en este caso; la apnea que acompaña el inicio de la infusión de prostaglandina E1 es, ante todo, un efecto adverso conocido del medicamento.",
+        "Correcta: la apnea es un efecto adverso reconocido de las dosis estándar de prostaglandina E1, y su frecuencia aumenta con dosis más altas."
+      ]
+    },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
@@ -1591,6 +1685,198 @@ MP_CONTENIDO.agregar({
         "Correcta: antibiótico parenteral con paso temprano a la vía oral tras la mejoría.",
         "No: se completa el tratamiento por vía oral.",
         "No: se completa el tratamiento por vía oral."
+      ]
+    },
+    {
+      "id": "ped-c117",
+      "topic": "Nefrología · IVU: cuándo evaluar",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "vignette": "Niña de 14 meses, sin foco infeccioso evidente, con fiebre de 38.5 °C que inició hace 30 horas. Está activa, hidratada y en buen estado general. La madre pregunta si deben esperar más días antes de hacerle un examen de orina.",
+      "options": [
+        "Esperar 5 días de observación antes de evaluar",
+        "Evaluar para infección urinaria dentro de las 72 horas del inicio de la fiebre",
+        "Evaluar solo si la fiebre persiste más de una semana",
+        "No es necesario evaluar salvo que aparezcan síntomas urinarios"
+      ],
+      "correct": 1,
+      "whyCorrect": "La AAP 2026 sugiere evaluar para infección urinaria dentro de las 72 horas del inicio de los síntomas, en lugar de un período más largo de observación, en niños médicamente no complejos de 2 a 24 meses con fiebre sin foco y en los de 2 a 5 años con síntomas sugestivos de IVU.",
+      "pearl": "La evaluación debe adelantarse en niños de mayor riesgo: anomalía estructural urinaria conocida, IVU febril previa o síntomas de pielonefritis como dolor en flanco.",
+      "trap": "Prolongar la observación más de 72 horas asumiendo que es solo un cuadro viral.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 1: In medically noncomplex children ages 2 months to 24 months with fever without an identified source, and in children ages 2 to 5 years with symptoms suggestive of urinary tract infection (UTI [eg, dysuria, new-onset urinary urgency or frequency]), the AAP Guideline Panel suggests medical evaluation for UTI within 72 hours of symptom onset rather than a longer period of observation (conditional recommendation, low certainty of evidence)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: una observación tan larga retrasa el diagnóstico y tratamiento de una IVU.",
+        "Correcta: evaluar dentro de las 72 horas del inicio de la fiebre o los síntomas.",
+        "No: no se recomienda esperar tanto tiempo antes de evaluar.",
+        "No: la evaluación se basa en el tiempo de síntomas, no en que aparezcan síntomas urinarios adicionales."
+      ]
+    },
+    {
+      "id": "ped-c118",
+      "topic": "Nefrología · IVU: ecografía renal y de vías urinarias",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "vignette": "Niño de 3 años con su <span class='hy'>primera infección urinaria febril</span>, ya resuelta con antibiótico oral. Los padres preguntan si necesita algún estudio de imagen.",
+      "options": [
+        "No se necesita ningún estudio de imagen",
+        "Ecografía renal y de vías urinarias",
+        "Gammagrafía renal con DMSA, como estudio inicial",
+        "Cistouretrografía miccional, como estudio inicial"
+      ],
+      "correct": 1,
+      "whyCorrect": "La AAP 2026 recomienda realizar ecografía renal y de vías urinarias, en lugar de no realizarla, en menores de 5 años con una primera IVU febril, para detectar anomalías estructurales o hallazgos asociados a reflujo vesicoureteral, no para detectar el reflujo en sí.",
+      "pearl": "La cistouretrografía miccional no es de rutina si la ecografía es normal (ver estudio escalonado tras la primera IVU febril).",
+      "trap": "Omitir todo estudio de imagen, o saltar directo a cistouretrografía o gammagrafía sin pasar primero por la ecografía.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 4: In children younger than 5 years in whom a first febrile UTI is diagnosed, the AAP Guideline Panel recommends performing renal and bladder ultrasound (RBUS), rather than not performing RBUS, to detect structural abnormalities or findings associated with VUR, not to detect VUR itself (strong recommendation, low certainty of evidence of the clinical impact of the detected abnormalities on RBUS, low certainty of evidence for ultrasound detection of VUR)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: se recomienda ecografía renal y de vías urinarias tras la primera IVU febril.",
+        "Correcta: ecografía renal y de vías urinarias, para detectar anomalías estructurales.",
+        "No: no es el estudio inicial indicado.",
+        "No: no es el estudio inicial indicado."
+      ]
+    },
+    {
+      "id": "ped-c119",
+      "topic": "Nefrología · IVU: reflujo vesicoureteral",
+      "difficulty": "dificil",
+      "src": "aap_ivu26",
+      "vignette": "Niña de 2 años con IVU febril recurrente. La cistouretrografía miccional muestra <span class='hy'>reflujo vesicoureteral grado II, sin disfunción intestinal ni vesical</span>. Los padres preguntan por la profilaxis antibiótica continua.",
+      "options": [
+        "Profilaxis antibiótica continua de rutina, porque todo reflujo la requiere",
+        "Profilaxis antibiótica continua, por tratarse de reflujo de bajo riesgo",
+        "No usar profilaxis antibiótica continua de rutina, por ser reflujo de bajo riesgo",
+        "Reimplante ureteral quirúrgico de entrada"
+      ],
+      "correct": 2,
+      "whyCorrect": "La AAP 2026 sugiere no usar profilaxis antibiótica continua de rutina en el reflujo vesicoureteral de bajo riesgo (grado I-II sin disfunción intestinal o vesical). En reflujo de alto riesgo (grado IV-V, reflujo intrarrenal, cicatriz renal demostrada, anomalías estructurales, pielonefritis recurrente, bacteriemia con ingreso a UCI o disfunción intestinal/vesical) la profilaxis sí es una opción, según decisión compartida con la familia.",
+      "pearl": "El grado III de reflujo es una categoría de riesgo poco clara, donde la profilaxis es razonable según decisión compartida.",
+      "trap": "Asumir que todo reflujo vesicoureteral, sin importar el grado, requiere profilaxis antibiótica continua de rutina.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 6: In children with low-risk VUR, the AAP Guideline Panel suggests against using routine CAP (conditional recommendation, low certainty of evidence)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el reflujo de bajo riesgo se sugiere no usar profilaxis de rutina.",
+        "No: el grado II sin disfunción intestinal/vesical es bajo riesgo, no indicación de profilaxis.",
+        "Correcta: no usar profilaxis antibiótica continua de rutina en reflujo de bajo riesgo.",
+        "No: no es el manejo inicial de un reflujo grado II."
+      ]
+    },
+    {
+      "id": "ped-c120",
+      "topic": "Infectología · NAC pediátrica: tratamiento ambulatorio",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niña de 4 años previamente sana con neumonía adquirida en la comunidad no complicada, diagnosticada por clínica, sin signos de dificultad respiratoria ni criterios de hospitalización. Se decide manejo ambulatorio.",
+      "options": [
+        "Amoxicilina oral en altas dosis (80-90 mg/kg/día) por 3 a 5 días",
+        "Amoxicilina-clavulanato oral por 10 días",
+        "Azitromicina oral, sin tener en cuenta la sospecha de germen atípico",
+        "Cefuroxima oral por 14 días"
+      ],
+      "correct": 0,
+      "whyCorrect": "La amoxicilina oral en monoterapia es el antibiótico empírico de primera línea para la neumonía no complicada en manejo ambulatorio, con buena actividad contra S. pneumoniae a dosis altas. En pacientes que mejoran clínicamente, un curso de 3 a 5 días no es inferior a un esquema de 10 días en respuesta clínica, falla terapéutica o reingresos, y reduce la exposición a antibióticos.",
+      "pearl": "La azitromicina se reserva para sospecha de atípicos (Mycoplasma), según sospecha clínica, en niños en edad escolar o en falla terapéutica.",
+      "trap": "Usar un antibiótico de amplio espectro o un curso prolongado por defecto en una neumonía ambulatoria no complicada.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 6, Terapia empírica ambulatoria",
+          "texto": "Outpatient. Presumed bacterial first line: Amoxicillin, oral. Dose: 80-90 mg/kg/day divided twice daily or 35-50 mg/kg/day divided 3 times daily if S pneumoniae resistance rate is low. Duration: 3 to 5 d."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Summary",
+          "texto": "Narrow-spectrum oral therapy with amoxicillin is favored as the first line empirical outpatient treatment of mild CAP; similarly, ampicillin is recommended as first line inpatient treatment of presumed bacterial pneumonia. Treatment for suspected atypical pneumonia should be considered based on clinical suspicion, in school-aged children, and treatment failures (Level of evidence: strong)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: amoxicilina oral en altas dosis, curso corto de 3 a 5 días.",
+        "No: no es el antibiótico de primera línea ni el curso recomendado para una neumonía ambulatoria no complicada.",
+        "No: se reserva para sospecha de atípicos según el cuadro clínico, no como primera línea de entrada.",
+        "No: no es primera línea ni se recomienda ese curso prolongado."
+      ]
+    },
+    {
+      "id": "ped-c121",
+      "topic": "Infectología · NAC pediátrica: tratamiento hospitalario",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 5 años, con esquema de vacunación completo, hospitalizado por neumonía con <span class='hy'>consolidación en lóbulo medio derecho y un pequeño derrame paraneumónico</span>, sin criterios de sepsis. Se decide iniciar antibiótico parenteral empírico en altas dosis.",
+      "options": [
+        "Ampicilina parenteral en altas dosis",
+        "Ceftriaxona a dosis estándar para neumonía",
+        "Vancomicina sola, sin ampicilina",
+        "Clindamicina sola, sin ampicilina"
+      ],
+      "correct": 0,
+      "whyCorrect": "La ampicilina parenteral en altas dosis (300-400 mg/kg/día) es el antibiótico de primera línea para la neumonía bacteriana presunta en el paciente hospitalizado, porque alcanza niveles séricos suficientes para superar la resistencia neumocócica. Las cefalosporinas de tercera generación como la ceftriaxona se reservan para pacientes con sepsis, inmunización parcial o ausente, o menores de 6 meses.",
+      "pearl": "Vancomicina o clindamicina se añaden solo si se busca cobertura para Staphylococcus aureus (incluido SARM).",
+      "trap": "Elegir ceftriaxona de entrada en un paciente completamente inmunizado y sin sepsis, en lugar de ampicilina.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 6, Terapia empírica hospitalaria",
+          "texto": "Inpatient. Presumed bacterial first line: Ampicillin, parenteral. Dose: 300-400 mg/kg/day divided 4 times daily. Duration: 1 to 3 d followed by 3 d of oral therapy."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Management",
+          "texto": "Parenteral high-dose ampicillin (300-400mg/kg/d) monotherapy has been the agent of choice for most patients as ampicillin can reach higher serum levels and overcome pneumococcal resistance, although clinical studies with lower doses of ampicillin are lacking. [...] Additionally, third-generation cephalosporins should be considered empirical treatment in patients who present with sepsis, are partially immunized, unvaccinated, or children younger than 6 months of age."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: ampicilina parenteral en altas dosis es la primera línea hospitalaria en este paciente.",
+        "No: se reserva para sepsis, inmunización parcial/ausente o menores de 6 meses.",
+        "No: se añade cuando se busca cobertura para S. aureus, no como primera línea.",
+        "No: se añade cuando se busca cobertura para S. aureus, no como primera línea."
+      ]
+    },
+    {
+      "id": "ped-c122",
+      "topic": "Infectología · NAC pediátrica: falla terapéutica y complicaciones",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "vignette": "Niño de 6 años hospitalizado por neumonía, en antibiótico parenteral apropiado. Al <span class='hy'>tercer día sigue febril</span>, con dolor torácico derecho y disminución del murmullo vesicular en la base derecha.",
+      "options": [
+        "Cambiar empíricamente a un antibiótico de mayor espectro, sin estudios adicionales",
+        "Solicitar radiografía de tórax o ecografía torácica para descartar una complicación",
+        "Repetir hemocultivo, PCR y procalcitonina seriados antes de cualquier imagen",
+        "Esperar 48 horas más, porque la falla terapéutica se define a las 72 horas"
+      ],
+      "correct": 1,
+      "whyCorrect": "La falla terapéutica se define por falta de mejoría clínica o de laboratorio, o empeoramiento de síntomas, tras 48 horas de antibiótico apropiado (no 72). Ante falla terapéutica debe sospecharse una complicación en todo niño con neumonía, y la radiografía de tórax o la ecografía torácica son los pasos iniciales recomendados en la evaluación.",
+      "pearl": "Hemograma, PCR, procalcitonina y hemocultivo no aportan beneficio adicional para identificar complicaciones, aunque pueden servir para monitorizar la evolución.",
+      "trap": "Escalar el antibiótico a ciegas sin imágenes, o esperar más de 48 horas pensando que la falla terapéutica se define a las 72 horas.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Management",
+          "texto": "Treatment failure is considered when there is a lack of clinical or laboratory improvement, or when symptoms worsen despite receiving 48 hours of appropriate antibiotic administration."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "However, it is paramount to suspect complications in all children with CAP presenting with treatment failure. In such instances, CXRs or ultrasonography are recommended as initial steps in evaluation. Laboratory testing with CBC, CRP, PCT, and blood culture do not provide additional benefit in identifying complications, but may be useful for monitoring disease progression."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: antes de escalar el antibiótico se debe descartar una complicación con imágenes.",
+        "Correcta: ante falla terapéutica, la radiografía de tórax o la ecografía son los pasos iniciales.",
+        "No: los estudios de laboratorio no aportan beneficio adicional para identificar complicaciones.",
+        "No: la falla terapéutica se define a las 48 horas, no a las 72."
       ]
     },
     {
@@ -3941,6 +4227,546 @@ MP_CONTENIDO.agregar({
         "No: la PCT no es un marcador exclusivamente viral; una PCT alta tampoco descarta causa bacteriana.",
         "Correcta: la PCT alta se asocia a peores desenlaces y mayor estancia, pero no confirma por sí sola una causa bacteriana.",
         "No: la PCT sí aporta información pronóstica (desenlaces, estancia), aunque no diagnostique la etiología."
+      ]
+    },
+    {
+      "id": "ped-c123",
+      "topic": "Infectología · Fiebre reumática aguda: criterio mayor de carditis",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un niño con sospecha de fiebre reumática aguda tiene una regurgitación mitral nueva, confirmada por ecocardiografía Doppler, <span class='hy'>sin hallazgos claros al examen físico que la hicieran sospechar</span>. ¿Este hallazgo cuenta como criterio mayor de Jones?",
+      "options": [
+        "Sí: la carditis cuenta como criterio mayor tanto si es clínica como si solo se detecta por ecocardiografía Doppler",
+        "No: la carditis solo cuenta como criterio mayor si hay hallazgos clínicos claramente evidentes al examen físico directo",
+        "No: un hallazgo ecocardiográfico aislado, sin soplo audible, no se considera manifestación de fiebre reumática",
+        "Sí, pero solo en la población de bajo riesgo; en riesgo moderado-alto se requiere en todo caso un hallazgo clínico"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los criterios de Jones de 2015 aceptan la carditis como criterio mayor tanto si es clínica como si se detecta solo por ecocardiografía Doppler, en ambas poblaciones de riesgo; la enfermedad temprana suele detectarse así, antes de ser audible.",
+      "pearl": "Carditis = criterio mayor, sea clínica o solo ecocardiográfica (Doppler); no se exige hallazgo clínico.",
+      "trap": "Descartar la carditis como criterio mayor por no haber soplo audible, ignorando que el hallazgo ecocardiográfico aislado también cuenta.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Carditis (clinical or on Doppler echocardiography)... early disease commonly detectable via echocardiography"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la carditis cuenta como criterio mayor sea clínica o detectada solo por ecocardiografía Doppler.",
+        "No: no se exige un hallazgo clínico evidente; el hallazgo ecocardiográfico aislado también es criterio mayor.",
+        "No: un hallazgo ecocardiográfico aislado sí cuenta como carditis, criterio mayor de Jones.",
+        "No: esta aceptación del hallazgo ecocardiográfico aplica a ambas poblaciones de riesgo, no solo a la de bajo riesgo."
+      ]
+    },
+    {
+      "id": "ped-c124",
+      "topic": "Infectología · Fiebre reumática aguda: artritis según el riesgo poblacional",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente de una zona de riesgo moderado a alto para fiebre reumática presenta <span class='hy'>monoartritis migratoria de rodilla</span>, sin compromiso de otras articulaciones. ¿Esto cuenta como criterio mayor de Jones en su población de riesgo?",
+      "options": [
+        "Sí: en población de riesgo moderado-alto, la monoartritis cuenta como criterio mayor, a diferencia del bajo riesgo",
+        "No: la monoartritis no cuenta como criterio mayor, solo la poliartritis franca lo hace en cualquier población de riesgo",
+        "No: en riesgo moderado-alto se exige en todo caso poliartritis migratoria clásica para contar como criterio mayor",
+        "Sí, pero solo si además hay fiebre documentada por encima de 38.5°C registrada en el mismo episodio agudo"
+      ],
+      "correct": 0,
+      "whyCorrect": "A diferencia de la población de bajo riesgo, donde el criterio mayor articular exige poliartritis, en la población de riesgo moderado-alto la poliartritis, la poliartralgia y la monoartritis cuentan como criterio mayor, pues estas formas son más frecuentes en zonas de alto riesgo.",
+      "pearl": "Riesgo moderado-alto: poliartritis, poliartralgia o monoartritis cuentan como criterio mayor; bajo riesgo: solo poliartritis.",
+      "trap": "Aplicar el criterio articular estricto de la población de bajo riesgo (solo poliartritis) a un paciente de riesgo moderado-alto, donde la monoartritis también es criterio mayor.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Polyarthritis only [low risk]... Polyarthritis, polyarthralgia, monoarthritis [moderate and high risk]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en riesgo moderado-alto, la monoartritis cuenta como criterio mayor, a diferencia del bajo riesgo.",
+        "No: la monoartritis sí cuenta como criterio mayor en la población de riesgo moderado-alto.",
+        "No: en riesgo moderado-alto no se exige poliartritis clásica; la monoartritis también cuenta como criterio mayor.",
+        "No: la monoartritis cuenta como criterio mayor por sí sola, sin que se exija fiebre documentada adicional."
+      ]
+    },
+    {
+      "id": "ped-c125",
+      "topic": "Infectología · Fiebre reumática aguda: umbrales de fiebre y reactantes según el riesgo",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente de bajo riesgo para fiebre reumática tiene fiebre de <span class='hy'>38.2°C</span> y una VSG de 45 mm/h. ¿Estos valores cumplen los criterios menores de fiebre y de reactantes de fase aguda para su población de riesgo?",
+      "options": [
+        "Sí: en bajo riesgo, el umbral de fiebre es ≥38.0°C y el de VSG es ≥30 mm/h, ambos cumplidos en este caso",
+        "No: en bajo riesgo, el umbral de fiebre es el mismo que en riesgo moderado-alto, ≥38.5°C, no alcanzado aquí",
+        "No: el umbral de VSG en bajo riesgo es ≥60 mm/h, igual que en riesgo moderado-alto, no alcanzado en este caso",
+        "Sí, pero solo cuenta como un único criterio menor combinado, no como fiebre y reactantes por separado"
+      ],
+      "correct": 0,
+      "whyCorrect": "En la población de bajo riesgo, los umbrales menores de fiebre (≥38.0°C) y de VSG (≥30 mm/h) son más bajos que en riesgo moderado-alto (≥38.5°C y ≥60 mm/h, respectivamente); ambos umbrales se cumplen en este paciente y se cuentan como criterios menores independientes.",
+      "pearl": "Bajo riesgo: fiebre ≥38.0°C, VSG ≥30 mm/h; riesgo moderado-alto: fiebre ≥38.5°C, VSG ≥60 mm/h. Son criterios menores distintos.",
+      "trap": "Aplicar los umbrales más altos de la población de riesgo moderado-alto a un paciente de bajo riesgo, subestimando así los criterios menores que sí se cumplen.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Fever (≥38.5°C) [moderate and high risk], Fever (≥38.0°C) [low risk]... ESR ≥60 mm/h and/or CRP ≥30 mg/l [moderate and high risk], ESR ≥30 mm/h and/or CRP ≥30 mg/l [low risk]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en bajo riesgo, los umbrales de fiebre (≥38.0°C) y VSG (≥30 mm/h) sí se cumplen en este caso.",
+        "No: el umbral de fiebre en bajo riesgo es ≥38.0°C, menor que en riesgo moderado-alto, y sí se cumple aquí.",
+        "No: el umbral de VSG en bajo riesgo es ≥30 mm/h, menor que en riesgo moderado-alto, y sí se cumple aquí.",
+        "No: la fiebre y los reactantes de fase aguda se cuentan como criterios menores independientes, no combinados."
+      ]
+    },
+    {
+      "id": "ped-c126",
+      "topic": "Infectología · Fiebre reumática aguda: erradicación del estreptococo",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente con fiebre reumática aguda confirmada requiere erradicar la infección estreptocócica subyacente. <span class='hy'>Aún no se ha iniciado ningún antibiótico</span>. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Penicilina V oral por 10 días, o una dosis única de penicilina benzatínica intramuscular, que es la preferida",
+        "Un curso corto de penicilina oral de solo 3 días es suficiente para erradicar la infección estreptocócica",
+        "Los antiinflamatorios no esteroideos son el tratamiento de elección para erradicar la infección estreptocócica",
+        "La erradicación de la infección estreptocócica no es necesaria una vez establecido el diagnóstico de fiebre reumática"
+      ],
+      "correct": 0,
+      "whyCorrect": "Para erradicar el estreptococo del grupo A, se recomienda penicilina V oral por 10 días, o una dosis única de penicilina benzatínica intramuscular, siendo esta última la opción preferida por su mejor adherencia.",
+      "pearl": "Erradicación del estreptococo: penicilina V oral 10 días, o dosis única de penicilina benzatínica IM (preferida).",
+      "trap": "Creer que, una vez hecho el diagnóstico de fiebre reumática, ya no es necesario erradicar el estreptococo con antibiótico.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Box 3 (Management of ARF)",
+          "texto": "Eradication of group A Streptococcus. Oral penicillin V potassium (penicillin VK) for 10 days or single dose of intramuscular benzathine penicillin G (preferred)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: penicilina V oral 10 días, o dosis única de penicilina benzatínica IM, que es la opción preferida.",
+        "No: el curso recomendado de penicilina oral es de 10 días, no de 3 días.",
+        "No: los AINE se usan para el tratamiento sintomático de la artritis, no para erradicar el estreptococo.",
+        "No: la erradicación del estreptococo sigue siendo necesaria aun con el diagnóstico ya establecido."
+      ]
+    },
+    {
+      "id": "ped-c127",
+      "topic": "Infectología · Fiebre reumática aguda: cirugía en la insuficiencia cardiaca intratable",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente con carditis reumática aguda y regurgitación mitral severa recibe reposo, restricción de líquidos y medicamentos para la insuficiencia cardiaca. <span class='hy'>La insuficiencia cardiaca se vuelve intratable con el manejo médico</span>. ¿Cuál es la conducta recomendada respecto a la cirugía?",
+      "options": [
+        "Está indicada la cirugía para la insuficiencia cardiaca intratable, aunque se prefiere diferirla hasta que resuelva la actividad reumática aguda",
+        "La cirugía está contraindicada mientras persista cualquier grado de actividad reumática aguda, sin ninguna excepción posible en ningún escenario clínico",
+        "Debe realizarse cirugía de reemplazo valvular de inmediato en toda carditis reumática aguda, sin esperar la respuesta al tratamiento médico",
+        "El único tratamiento posible en la insuficiencia cardiaca intratable por carditis aguda es el trasplante cardiaco urgente"
+      ],
+      "correct": 0,
+      "whyCorrect": "La cirugía está indicada para la insuficiencia cardiaca intratable asociada a regurgitación mitral o aórtica severa por carditis reumática aguda, pero en general se prefiere diferirla hasta que la actividad reumática aguda haya resuelto, salvo que la intratabilidad lo impida.",
+      "pearl": "Insuficiencia cardiaca intratable por carditis aguda = indicación de cirugía, pero preferiblemente diferida hasta resolver la actividad aguda.",
+      "trap": "Asumir que toda actividad reumática aguda contraindica la cirugía de forma absoluta, incluso cuando la insuficiencia cardiaca se vuelve intratable con el tratamiento médico.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Box 3 (Management of ARF)",
+          "texto": "surgery for intractable heart failure associated with severe mitral or aortic regurgitation; preferable to defer surgery until acute rheumatic activity has resolved."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la cirugía está indicada en la insuficiencia cardiaca intratable, aunque se prefiere diferirla si es posible.",
+        "No: la cirugía sí está indicada cuando la insuficiencia cardiaca se vuelve intratable, pese a la actividad aguda.",
+        "No: se prefiere diferir la cirugía hasta resolver la actividad aguda, no realizarla de inmediato en todos los casos.",
+        "No: el trasplante cardiaco no es el único tratamiento posible; la cirugía valvular está indicada en este contexto."
+      ]
+    },
+    {
+      "id": "ped-c128",
+      "topic": "Infectología · Fiebre reumática aguda: corea aislada",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Una paciente presenta movimientos involuntarios coreicos de inicio reciente, <span class='hy'>sin fiebre, artritis ni otros hallazgos</span> de fiebre reumática. ¿Esta ausencia de otras manifestaciones descarta el diagnóstico de fiebre reumática aguda?",
+      "options": [
+        "No: la corea de Sydenham puede presentarse sola, sin otras manifestaciones de la enfermedad",
+        "Sí: todo paciente con fiebre reumática aguda debe tener al menos dos criterios mayores presentes de forma simultánea",
+        "Sí: la corea aislada corresponde en todo caso a otra causa y no se asocia con la fiebre reumática aguda",
+        "No, pero solo se acepta como manifestación aislada en la población de bajo riesgo para fiebre reumática"
+      ],
+      "correct": 0,
+      "whyCorrect": "La corea de Sydenham es una excepción entre los criterios mayores de Jones: puede presentarse sola, sin que se cumplan otros criterios mayores o menores, y sigue siendo diagnóstica de fiebre reumática aguda por sí misma.",
+      "pearl": "Corea de Sydenham: única manifestación mayor que puede presentarse sola y seguir siendo diagnóstica de fiebre reumática.",
+      "trap": "Descartar fiebre reumática aguda por falta de otros criterios, sin considerar que la corea aislada es una excepción reconocida.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Chorea (Sydenham's)... Involuntary movements, neuropsychiatric signs; can occur alone without other criteria"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la corea de Sydenham puede presentarse sola, sin otras manifestaciones, y sigue siendo diagnóstica.",
+        "No: la corea aislada es precisamente la excepción a la necesidad de otros criterios mayores simultáneos.",
+        "No: la corea aislada sí puede corresponder a fiebre reumática aguda, sin que otra causa deba asumirse primero.",
+        "No: esta excepción de la corea aislada no está limitada a la población de bajo riesgo."
+      ]
+    },
+    {
+      "id": "ped-c129",
+      "topic": "Infectología · Exantemáticas: enantema del sarampión",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 4 años, no vacunado, con fiebre alta, tos, rinorrea y conjuntivitis de 3 días, que además presenta en la mucosa bucal <span class='hy'>pápulas gris-blanquecinas agrupadas</span>, dos días antes de que aparezca el exantema cutáneo. ¿Qué hallazgo describe?",
+      "options": [
+        "Manchas de Koplik, enantema patognomónico del sarampión que precede al exantema cutáneo",
+        "Herpangina, hallazgo típico de la infección por enterovirus Coxsackie con vesículas en el paladar blando",
+        "Candidiasis oral, hallazgo esperable solo si hay inmunosupresión concomitante",
+        "Estomatitis aftosa recurrente, sin relación con el cuadro febril descrito"
+      ],
+      "correct": 0,
+      "whyCorrect": "Las manchas de Koplik son el enantema patognomónico del sarampión: pápulas gris-blanquecinas agrupadas en la mucosa bucal cuyo inicio precede al exantema cutáneo por 48 horas y que duran solo 12 a 72 horas, por lo que pueden haber desaparecido ya al momento de la evaluación.",
+      "pearl": "Manchas de Koplik: enantema patognomónico de sarampión, aparece 48 h antes del exantema y dura 12-72 h.",
+      "trap": "Esperar a que aparezca el exantema cutáneo para sospechar sarampión, perdiendo la ventana del enantema de Koplik, más específico y que precede al exantema.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "The pathognomonic enanthem, Koplik spots, consists of clustered gray-white to pink papules located on the buccal mucosa... Koplik spots may be absent at the time of dermatologic evaluation because their onset precedes the exanthem by 48 hours and only lasts 12 to 72 hours."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: las manchas de Koplik son el enantema patognomónico del sarampión y preceden al exantema cutáneo.",
+        "No: la herpangina es típica de enterovirus Coxsackie, con vesículas en paladar blando y pilares, no pápulas gris-blanquecinas bucales.",
+        "No: la candidiasis oral no es un hallazgo esperado sin otro dato de inmunosupresión en este paciente.",
+        "No: la estomatitis aftosa recurrente no se relaciona con el cuadro febril exantemático descrito."
+      ]
+    },
+    {
+      "id": "ped-c130",
+      "topic": "Infectología · Exantemáticas: fiebre manchada de las Montañas Rocosas",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 7 años en zona con garrapatas, con fiebre y cefalea de 2 días, y un exantema macular que <span class='hy'>comenzó en muñecas y tobillos</span>, sin petequias ni púrpura visibles. ¿La ausencia de petequias descarta la fiebre manchada de las Montañas Rocosas (FMMR)?",
+      "options": [
+        "Sí: la FMMR requiere la presencia de petequias o púrpura para poder diagnosticarla clínicamente",
+        "No: hasta un tercio de los niños con FMMR no desarrolla el componente petequial en todo el curso de la enfermedad",
+        "Sí: sin petequias, el exantema de inicio acral corresponde en todo caso a otra entidad infecciosa distinta y no a FMMR",
+        "No, pero solo se acepta la ausencia de petequias en los primeros 2 días de evolución del exantema"
+      ],
+      "correct": 1,
+      "whyCorrect": "No se debe anclar el diagnóstico de FMMR al hallazgo de petequias: en una serie de 92 niños, un tercio nunca desarrolló componente petequial, por lo que un exantema macular de inicio acral sin petequias sigue siendo compatible con el diagnóstico.",
+      "pearl": "FMMR: hasta un tercio de los niños no presenta petequias; no esperar este hallazgo para sospechar el diagnóstico.",
+      "trap": "Descartar FMMR por ausencia de petequias, ignorando que hasta un tercio de los casos pediátricos no las desarrolla.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "it is crucial not to anchor the diagnosis on the finding of petechiae. In a case series of 92 children, 32% never developed a petechial component."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el diagnóstico clínico de FMMR no exige la presencia de petequias o púrpura.",
+        "Correcta: hasta un tercio de los niños con FMMR no desarrolla petequias, por lo que su ausencia no descarta el diagnóstico.",
+        "No: el exantema de inicio acral sin petequias sigue siendo compatible con FMMR.",
+        "No: esta excepción no está limitada a los primeros días de evolución del exantema."
+      ]
+    },
+    {
+      "id": "ped-c131",
+      "topic": "Infectología · Exantemáticas: DRESS vs. exantema simple por fármacos",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño con exantema morbiliforme confluente, fiebre y edema facial, que inició <span class='hy'>3 semanas después de empezar un anticonvulsivante</span>, con eosinofilia periférica de 1200/µL. ¿Qué diagnóstico es más probable frente a un simple exantema por fármacos?",
+      "options": [
+        "Exantema simple por fármacos, porque este inicia típicamente entre 4 y 14 días tras la exposición",
+        "Urticaria por hipersensibilidad inmediata, dado que la eosinofilia periférica es un hallazgo constante en ella",
+        "DRESS, por el intervalo de 2 a 6 semanas tras la exposición, el edema facial y la eosinofilia marcada",
+        "Reacción fototóxica por el anticonvulsivante, ya que el edema facial es su manifestación característica"
+      ],
+      "correct": 2,
+      "whyCorrect": "El DRESS se desarrolla más tarde tras la exposición al fármaco causante, típicamente 2 a 6 semanas (frente a 4-14 días del exantema simple por fármacos); el edema facial, presente en cerca de la mitad de los pacientes, y la eosinofilia periférica mayor a 700/µL son datos que orientan a DRESS.",
+      "pearl": "DRESS: inicio 2-6 semanas tras el fármaco (vs. 4-14 días en el exantema simple), edema facial y eosinofilia >700/µL.",
+      "trap": "Confundir DRESS con un exantema simple por fármacos por la morfología similar, sin atender al intervalo de exposición más largo, el edema facial y la eosinofilia marcada.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022, Table 3",
+          "texto": "DRESS syndrome usually develops later after exposure to culprit medication, typically 2 to 6 weeks... Facial edema serves as an important clue to the diagnosis, seen in around half of patients... peripheral eosinophilia (>700/μL) is the hallmark laboratory abnormality in DRESS"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el exantema simple por fármacos inicia entre 4 y 14 días, no 3 semanas, tras la exposición.",
+        "No: la eosinofilia marcada no es un hallazgo típico de la urticaria por hipersensibilidad inmediata.",
+        "Correcta: el intervalo de 2 a 6 semanas, el edema facial y la eosinofilia marcada orientan a DRESS.",
+        "No: el edema facial descrito en este cuadro corresponde a DRESS, no a una reacción fototóxica."
+      ]
+    },
+    {
+      "id": "ped-c132",
+      "topic": "Infectología · Exantemáticas: tratamiento de la fiebre manchada de las Montañas Rocosas",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 3 años con fiebre, cefalea y exantema petequial sugestivo de fiebre manchada de las Montañas Rocosas. Los resultados serológicos confirmatorios <span class='hy'>aún no están disponibles</span>. ¿Cuál es la conducta terapéutica indicada en este momento?",
+      "options": [
+        "Esperar el resultado de la prueba de inmunofluorescencia indirecta antes de iniciar cualquier antibiótico empírico",
+        "Evitar la doxiciclina en este paciente por su edad y usar cloranfenicol como primera línea de tratamiento",
+        "Iniciar doxiciclina de inmediato, sin esperar la confirmación serológica ni limitarla por la edad del paciente",
+        "Iniciar un betalactámico de amplio espectro mientras se descarta una causa bacteriana diferente al cuadro"
+      ],
+      "correct": 2,
+      "whyCorrect": "Como la FMMR puede ser mortal si el tratamiento se retrasa más allá de los primeros 5 días de enfermedad, debe iniciarse en cuanto se considere el diagnóstico; la doxiciclina es de primera línea independientemente de la edad del paciente.",
+      "pearl": "FMMR: doxiciclina de primera línea sin importar la edad, iniciada ante la sola sospecha clínica, sin esperar confirmación serológica.",
+      "trap": "Retrasar el inicio de doxiciclina en un niño pequeño por temor relacionado con la edad, o esperar la confirmación serológica antes de tratar.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "Because RMSF can be fatal if treatment is delayed beyond the first 5 days of illness, treatment should be started as soon as the diagnosis is entertained... Doxycycline is the first-line treatment irrespective of a child's age, as advised by both the Centers for Disease Control and Prevention and the American Academy of Pediatrics."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esperar la confirmación serológica retrasa un tratamiento que puede ser mortal si se demora más de 5 días.",
+        "No: la edad no es una razón para evitar la doxiciclina en la FMMR; no se recomienda el cloranfenicol como primera línea.",
+        "Correcta: la doxiciclina es de primera línea en cualquier edad y debe iniciarse ante la sola sospecha clínica, sin esperar confirmación.",
+        "No: un betalactámico de amplio espectro no cubre Rickettsia rickettsii, el agente causal de la FMMR."
+      ]
+    },
+    {
+      "id": "ped-c133",
+      "topic": "Infectología · Exantemáticas: manejo escalonado del DRESS",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño con DRESS confirmado por exposición a un anticonvulsivante aromático presenta <span class='hy'>compromiso hepático progresivo</span> a pesar de la suspensión del medicamento. ¿Cuál es el siguiente paso en el manejo de un caso grave como este?",
+      "options": [
+        "Reiniciar el anticonvulsivante aromático a dosis más baja para evaluar tolerancia real",
+        "Indicar plasmaféresis como tratamiento de primera línea para todo caso grave de DRESS",
+        "Suspender el seguimiento clínico una vez retirado el medicamento causante, sin tratamiento adicional",
+        "Iniciar esteroides sistémicos, con reducción gradual de la dosis durante 2 a 6 meses"
+      ],
+      "correct": 3,
+      "whyCorrect": "La retirada del medicamento causante es el pilar del manejo del DRESS, pero en los casos graves se recomienda además iniciar esteroides sistémicos, con una reducción gradual de la dosis durante 2 a 6 meses.",
+      "pearl": "DRESS grave: además de retirar el fármaco causante, esteroides sistémicos con reducción gradual durante 2-6 meses.",
+      "trap": "Asumir que basta con retirar el medicamento causante en un caso grave con compromiso de órgano, sin escalar a esteroides sistémicos prolongados.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "The prompt removal of the offending medication is the gold-standard management of DRESS, and systemic steroids typically tapered over 2 to 6 months are recommended for severe cases."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: reintroducir el fármaco causante expone al paciente a una reacción grave recurrente.",
+        "No: la plasmaféresis no es el tratamiento de primera línea recomendado para el DRESS grave.",
+        "No: el compromiso hepático progresivo en un caso grave requiere tratamiento adicional, no solo retirar el fármaco.",
+        "Correcta: en casos graves de DRESS, se recomiendan esteroides sistémicos con reducción gradual durante 2 a 6 meses."
+      ]
+    },
+    {
+      "id": "ped-c134",
+      "topic": "Infectología · Exantemáticas: MIS-C vs. enfermedad de Kawasaki",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niña de 9 años con fiebre de 4 días, dolor abdominal intenso, vómito, labios fisurados y lengua en fresa, que además presenta <span class='hy'>disfunción miocárdica con troponina elevada y choque</span> que requiere soporte vasoactivo. ¿Qué hallazgo orienta más a síndrome inflamatorio multisistémico (MIS-C) frente a la enfermedad de Kawasaki típica?",
+      "options": [
+        "La presencia de labios fisurados y lengua en fresa, hallazgos exclusivos del MIS-C",
+        "La fiebre de más de 3 días de duración, criterio que distingue al MIS-C de Kawasaki",
+        "La edad de la paciente, ya que la enfermedad de Kawasaki solo se presenta en menores de 5 años",
+        "La combinación de síntomas gastrointestinales prominentes, disfunción miocárdica y choque"
+      ],
+      "correct": 3,
+      "whyCorrect": "Frente a Kawasaki típica, los niños con MIS-C tienden a ser mayores y a presentar con más frecuencia compromiso gastrointestinal, disfunción miocárdica, choque y citopenias; los hallazgos mucocutáneos (labios fisurados, lengua en fresa) se superponen entre ambas entidades.",
+      "pearl": "MIS-C vs. Kawasaki: MIS-C → niños mayores, más síntomas GI, disfunción miocárdica, choque y citopenias; los hallazgos mucocutáneos se superponen.",
+      "trap": "Atribuir los hallazgos mucocutáneos exclusivamente a una de las dos entidades, cuando en realidad se superponen, y la clave diferencial está en el compromiso sistémico.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "children with MIS-C tend to be older, more likely to have gastrointestinal involvement, myocardial dysfunction, shock, higher inflammatory markers (D-dimer, ferritin, CRP), and tendency toward cytopenia (lymphopenia and thrombocytopenia)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: los labios fisurados y la lengua en fresa también se observan en la enfermedad de Kawasaki, no son exclusivos del MIS-C.",
+        "No: la duración de la fiebre por sí sola no es el criterio diferencial principal entre ambas entidades.",
+        "No: la enfermedad de Kawasaki también puede presentarse en niños mayores de 5 años.",
+        "Correcta: la combinación de síntomas gastrointestinales prominentes, disfunción miocárdica y choque orienta más a MIS-C que a Kawasaki típica."
+      ]
+    },
+    {
+      "id": "ped-c135",
+      "topic": "Nutrición · Desnutrición aguda: clasificación por peso para la talla",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niña de 14 meses con peso para la talla de <span class='hy'>-3.4 desviaciones estándar</span>, sin edema. ¿Cómo se clasifica su estado nutricional según el indicador peso para la talla?",
+      "options": [
+        "Desnutrición aguda severa, por un puntaje Z de peso para la talla menor de -3 DE",
+        "Desnutrición aguda moderada, por un puntaje Z de peso para la talla entre -2 y -3 DE",
+        "Riesgo de desnutrición aguda, por un puntaje Z de peso para la talla entre -1 y -2 DE",
+        "Peso adecuado para la talla, dado que el puntaje Z no corresponde a ninguna categoría de desnutrición"
+      ],
+      "correct": 0,
+      "whyCorrect": "Según la clasificación de desnutrición aguda por peso para la talla, un puntaje Z menor de -3 desviaciones estándar corresponde a desnutrición aguda severa, mientras que entre -2 y -3 DE se clasifica como moderada y entre -1 y -2 DE como riesgo de desnutrición aguda.",
+      "pearl": "P/T menor de -3 DE = desnutrición aguda severa; entre -2 y -3 DE = moderada; entre -1 y -2 DE = riesgo.",
+      "trap": "Confundir el punto de corte de -3 DE (severa) con el de -2 DE (moderada), subestimando la gravedad de la desnutrición.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa en niños y niñas de 0 a 59 meses de edad, Tabla 5",
+          "texto": "Peso para la Talla (P/T-L)... < -3... Desnutrición Aguda Severa"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un puntaje Z de peso para la talla menor de -3 DE clasifica como desnutrición aguda severa.",
+        "No: la desnutrición aguda moderada corresponde a un puntaje Z entre -2 y -3 DE, no menor de -3 DE.",
+        "No: el riesgo de desnutrición aguda corresponde a un puntaje Z entre -1 y -2 DE.",
+        "No: un puntaje Z de -3.4 DE sí corresponde a una categoría de desnutrición, la más severa."
+      ]
+    },
+    {
+      "id": "ped-c136",
+      "topic": "Nutrición · Desnutrición aguda: marasmo vs. kwashiorkor",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 20 meses con pérdida marcada de peso, atrofia del panículo adiposo y <span class='hy'>edema bilateral en pies y manos</span>, sin alteraciones del cabello ni de la piel. ¿Qué fenotipo de desnutrición aguda severa corresponde?",
+      "options": [
+        "Marasmo, ya que la pérdida de peso marcada es el hallazgo que define este fenotipo",
+        "Kwashiorkor, porque la presencia de edema nutricional, leve, moderado o severo, es constante en este fenotipo",
+        "Marasmo-kwashiorkor mixto, que exige además la presencia de alteraciones del cabello y la piel para su diagnóstico",
+        "Ninguno de los dos, porque el edema bilateral descarta cualquier fenotipo de desnutrición aguda severa"
+      ],
+      "correct": 1,
+      "whyCorrect": "El kwashiorkor se caracteriza por la presencia constante de edema nutricional, leve, moderado o severo, incluso sin otros hallazgos como alteraciones del cabello o la piel; además, en este fenotipo el peso no es un indicador confiable por la presencia del edema.",
+      "pearl": "Kwashiorkor: edema nutricional (leve, moderado o severo) siempre presente; marasmo: sin edema.",
+      "trap": "Centrarse solo en la pérdida de peso marcada, típica del marasmo, sin reconocer que el edema bilateral define el fenotipo kwashiorkor incluso sin otros hallazgos cutáneos o del cabello.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 6",
+          "texto": "Edema... Sin edema [Marasmo]... Siempre hay presencia de edema nutricional, sea leve, moderado o severo [Kwashiorkor]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la pérdida de peso marcada sin edema es el patrón típico del marasmo, no del cuadro descrito.",
+        "Correcta: el edema nutricional, leve, moderado o severo, está presente en el kwashiorkor, incluso sin otros hallazgos.",
+        "No: el diagnóstico de kwashiorkor no exige alteraciones del cabello o la piel; el edema basta para definirlo.",
+        "No: el edema bilateral es precisamente el hallazgo que define el fenotipo kwashiorkor."
+      ]
+    },
+    {
+      "id": "ped-c137",
+      "topic": "Nutrición · Desnutrición aguda: perímetro braquial como predictor de muerte",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 18 meses con perímetro braquial (PB) de <span class='hy'>10.8 cm</span>, sin otras mediciones antropométricas disponibles en este momento. ¿Qué implica este hallazgo?",
+      "options": [
+        "El PB no tiene valor pronóstico independiente; solo sirve como medida complementaria sin relación con la mortalidad",
+        "El PB reemplaza la toma de peso y talla para la clasificación antropométrica nutricional completa",
+        "Un PB menor de 11.5 cm es un predictor de riesgo de muerte por desnutrición en niños de 6 a 59 meses",
+        "El PB solo es válido en niños menores de 6 meses de edad, por lo que este resultado no aplica aquí"
+      ],
+      "correct": 2,
+      "whyCorrect": "El perímetro braquial es un indicador complementario a los indicadores antropométricos; en niños de 6 a 59 meses de edad, un valor menor de 11.5 cm se considera predictor de riesgo de muerte por desnutrición, aunque no reemplaza la toma de peso y talla.",
+      "pearl": "PB menor de 11.5 cm en niños de 6-59 meses: predictor de riesgo de muerte por desnutrición.",
+      "trap": "Subestimar el valor pronóstico del PB o asumir que puede reemplazar el peso y la talla, cuando en realidad es una medida complementaria con valor predictivo propio.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa...",
+          "texto": "El perímetro del brazo es un indicador complementario a los indicadores antropométricos, utilizado en niños de 6 a 59 meses de edad, si el valor obtenido es menor de 11,5 centímetros, se considera predictor de riesgo de muerte por desnutrición... la medición del perímetro del brazo no reemplaza la toma de peso y talla"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el PB menor de 11.5 cm sí es predictor de riesgo de muerte por desnutrición en este grupo de edad.",
+        "No: el PB es un indicador complementario; no reemplaza la toma de peso y talla.",
+        "Correcta: un PB menor de 11.5 cm predice riesgo de muerte por desnutrición en niños de 6 a 59 meses.",
+        "No: el PB se usa en niños de 6 a 59 meses de edad, rango que incluye a este paciente de 18 meses."
+      ]
+    },
+    {
+      "id": "ped-c138",
+      "topic": "Nutrición · Desnutrición aguda: fórmula terapéutica F-75",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño con desnutrición aguda severa inicia fase de estabilización con fórmula terapéutica F-75 por vía oral. Un familiar pregunta por qué <span class='hy'>no se usa una fórmula más concentrada en calorías</span> desde el inicio. ¿Qué característica de la F-75 responde a esta pregunta?",
+      "options": [
+        "La F-75 aporta 130 kcal en 100 ml, una concentración calórica similar a la de las fórmulas de recuperación",
+        "La F-75 no tiene una concentración energética estandarizada; varía según el grado de desnutrición del niño",
+        "La F-75 aporta 75 kcal en 100 ml, una concentración menor pensada para la fase de estabilización inicial",
+        "La F-75 se reserva únicamente para niños mayores de 6 meses con desnutrición aguda moderada"
+      ],
+      "correct": 2,
+      "whyCorrect": "La fórmula terapéutica F-75 aporta 75 kcal en 100 ml, una concentración calórica menor diseñada para la fase de estabilización inicial, antes de escalar a fórmulas más concentradas una vez superado el riesgo de síndrome de realimentación.",
+      "pearl": "F-75: 75 kcal/100 mL, fórmula de la fase de estabilización, antes de escalar a una fórmula más concentrada.",
+      "trap": "Asumir que se debe iniciar con una fórmula de mayor densidad calórica para acelerar la recuperación, sin considerar el riesgo de síndrome de realimentación en la fase inicial.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 4",
+          "texto": "La fórmula terapéutica F-75 está indicada para el manejo hospitalario de niños entre 0 y 59 meses de edad con desnutrición aguda, cumple con los estándares establecidos por la OMS para el manejo de la desnutrición aguda y aporta 75 kcal en 100 ml."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la F-75 aporta 75 kcal en 100 ml, no 130 kcal; esa concentración mayor corresponde a fórmulas posteriores.",
+        "No: la F-75 tiene una composición estandarizada fija, con 75 kcal en 100 ml.",
+        "Correcta: la F-75 aporta 75 kcal en 100 ml, una concentración menor adecuada para la fase de estabilización.",
+        "No: la F-75 está indicada entre 0 y 59 meses de edad, no solo en mayores de 6 meses."
+      ]
+    },
+    {
+      "id": "ped-c139",
+      "topic": "Nutrición · Desnutrición aguda: antibiótico empírico",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 10 meses con desnutrición aguda severa, afebril, sin signos evidentes de infección al examen físico, pero con <span class='hy'>anorexia marcada</span>. ¿Cuál es la conducta recomendada respecto al uso de antibióticos?",
+      "options": [
+        "Esperar la aparición de fiebre u otros signos clásicos de infección antes de iniciar cualquier esquema antibiótico de tipo empírico",
+        "Reservar los antibióticos para cuando se confirme un foco infeccioso específico por cultivos",
+        "No iniciar antibióticos, ya que la anorexia aislada no se considera un signo relevante de infección en este contexto clínico",
+        "Iniciar antibioticoterapia empírica, porque se considera que los niños con desnutrición aguda moderada o severa están infectados"
+      ],
+      "correct": 3,
+      "whyCorrect": "Se considera que los niños con desnutrición aguda moderada y severa están infectados, por lo que deben recibir antibioticoterapia empírica; la anorexia es el signo más sensible de infección en ellos, ya que la fiebre y otros signos clásicos aparecen de forma tardía o están ausentes.",
+      "pearl": "En desnutrición aguda moderada o severa: antibiótico empírico para todos, sin esperar fiebre; la anorexia es el signo más sensible de infección.",
+      "trap": "Esperar fiebre u otros signos clásicos de infección antes de tratar, sin saber que estos aparecen tarde o están ausentes en la desnutrición aguda severa.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa...",
+          "texto": "los niños con desnutrición aguda moderada y severa se encuentran infectados, en consecuencia, deberán recibir antibiótico terapia empírica... La anorexia es el signo más sensible de infección, los signos clínicos observados tempranamente en niños eutróficos, como fiebre o inflamación, aparecen de forma tardía o se encuentran ausentes en niños con desnutrición aguda severa."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la fiebre y otros signos clásicos de infección aparecen tarde o están ausentes en la desnutrición aguda severa.",
+        "No: no se debe esperar la confirmación de un foco específico para iniciar el antibiótico empírico.",
+        "No: la anorexia es el signo más sensible de infección en estos niños, no un hallazgo irrelevante.",
+        "Correcta: todo niño con desnutrición aguda moderada o severa debe recibir antibiótico empírico, sin esperar fiebre."
+      ]
+    },
+    {
+      "id": "ped-c140",
+      "topic": "Nutrición · Desnutrición aguda: síndrome de realimentación",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño con desnutrición aguda severa inicia soporte nutricional y al cuarto día presenta <span class='hy'>debilidad muscular, arritmia y alteración del estado de conciencia</span>, con hipofosfatemia e hipocalemia en los laboratorios. ¿Qué complicación se debe sospechar?",
+      "options": [
+        "Sepsis de origen nosocomial, sin relación alguna con el momento de inicio del soporte nutricional que recibe el paciente",
+        "Toxicidad por sobredosis de micronutrientes contenidos en la fórmula terapéutica administrada por vía oral",
+        "Deshidratación hipernatrémica secundaria a un aporte insuficiente de líquidos durante la hospitalización",
+        "Síndrome de realimentación, que debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo nutricional"
+      ],
+      "correct": 3,
+      "whyCorrect": "El síndrome de realimentación debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo nutricional en la desnutrición aguda severa; se caracteriza por hipofosfatemia, hipocalemia y agotamiento rápido de tiamina, que puede llevar a encefalopatía o miocardiopatía.",
+      "pearl": "Síndrome de realimentación: sospecharlo en los primeros 5-7 días de iniciado el soporte nutricional; hipofosfatemia, hipocalemia y déficit de tiamina son claves.",
+      "trap": "Atribuir los hallazgos a sepsis, deshidratación o toxicidad por micronutrientes, sin reconocer el patrón característico del síndrome de realimentación en los primeros días del soporte nutricional.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 2 e Ilustración 2",
+          "texto": "La presencia del síndrome de realimentación debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo del niño con desnutrición aguda severa... Entre los hallazgos del síndrome de realimentación se incluyen (55): Retención de sodio y agua... Hipocalemia... Hipofosfatemia... Agotamiento rápido de tiamina, cofactor de la glucólisis, que lleva a encefalopatía o miocardiopatía."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cuadro descrito con hipofosfatemia e hipocalemia no corresponde al patrón esperado de una sepsis nosocomial aislada.",
+        "No: no se trata de toxicidad por micronutrientes, sino de depleción electrolítica por reactivación súbita del anabolismo.",
+        "No: los hallazgos descritos no corresponden al patrón de una deshidratación hipernatrémica.",
+        "Correcta: el síndrome de realimentación debe sospecharse en los primeros 5 a 7 días del soporte nutricional, con hipofosfatemia e hipocalemia."
       ]
     }
   ],

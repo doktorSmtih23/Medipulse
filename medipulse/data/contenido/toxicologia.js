@@ -571,6 +571,284 @@ MP_CONTENIDO.agregar({
         "Correcta: QRS mayor de 100 ms: bolos de bicarbonato hipertónico hasta un QRS menor de 100 ms.",
         "No: para las convulsiones se usan benzodiacepinas y se evita la fenitoína."
       ]
+    },
+    {
+      "id": "tox-c17",
+      "topic": "Anestésicos locales · Toxicidad sistémica: cociente CC:CNS",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Durante un bloqueo nervioso periférico con bupivacaína, un paciente presenta colapso cardiovascular súbito, <span class='hy'>sin síntomas neurológicos previos de alerta</span> como parestesias periorales o tinnitus. ¿Qué explica mejor esta presentación?",
+      "options": [
+        "Un cociente CC:CNS bajo implica en todo caso que los síntomas neurológicos aparecerán antes y con un mayor margen de seguridad frente a la toxicidad cardiaca esperada",
+        "La bupivacaína tiene un cociente cardiovascular:SNC (CC:CNS) bajo, por lo que el colapso cardiovascular puede preceder o coincidir con los síntomas neurológicos",
+        "La ausencia de síntomas neurológicos previos descarta por completo la toxicidad sistémica por anestésico local en este paciente específico",
+        "Todos los anestésicos locales de tipo amida tienen exactamente el mismo cociente CC:CNS, sin diferencias en el riesgo cardiotóxico entre ellos"
+      ],
+      "correct": 1,
+      "whyCorrect": "El cociente CC:CNS compara la dosis necesaria para producir colapso cardiovascular frente a la necesaria para producir convulsiones; los anestésicos con cociente bajo, como la bupivacaína, tienen mayor cardiotoxicidad relativa y pueden progresar rápidamente a colapso cardiovascular sin un aviso neurológico claro.",
+      "pearl": "Cociente CC:CNS bajo (bupivacaína, ropivacaína) = mayor riesgo de colapso cardiovascular, a veces sin aviso neurológico previo.",
+      "trap": "Esperar siempre síntomas neurológicos de alerta antes del colapso cardiovascular, ignorando que un cociente CC:CNS bajo invierte ese margen de seguridad.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "texto": "Those with higher CC:CNS ratios tend to have greater margins of safety, as there is an earlier presentation of CNS symptoms before the onset of cardiac toxicity; conversely, a low CC:CNS ratio is seen in local anesthetics with greater cardiac toxicity at lower tissue concentrations... Bupivacaine and ropivacaine are more likely to cause cardiac dysrhythmias"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: un cociente CC:CNS bajo reduce el margen de seguridad neurológico, no lo aumenta.",
+        "Correcta: un cociente CC:CNS bajo, como el de la bupivacaína, permite que el colapso cardiovascular preceda o coincida con los síntomas neurológicos.",
+        "No: la toxicidad sistémica por anestésico local puede presentarse como colapso cardiovascular sin síntomas neurológicos previos.",
+        "No: los anestésicos locales amida difieren en su cociente CC:CNS; bupivacaína y ropivacaína son más cardiotóxicas."
+      ]
+    },
+    {
+      "id": "tox-c18",
+      "topic": "Anestésicos locales · Toxicidad sistémica: indicación de emulsión lipídica",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Un paciente tiene parestesias periorales y mareo leve tras la inyección de un anestésico local, <span class='hy'>sin arritmias, hipotensión ni convulsiones</span>. ¿Está indicada la emulsión lipídica al 20% en este momento?",
+      "options": [
+        "No: los síntomas leves de toxicidad del SNC no requieren habitualmente emulsión lipídica, pero sí vigilancia estrecha de la progresión",
+        "Sí: la emulsión lipídica al 20% está indicada ante cualquier síntoma de toxicidad por anestésico local, sin importar la gravedad del cuadro",
+        "No: la emulsión lipídica al 20% solo se usa si hay paro cardiaco ya establecido, no antes de ese punto",
+        "Sí, pero solo si el paciente además tiene antecedente de enfermedad hepática o renal conocida"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los síntomas leves de toxicidad del SNC (parestesias periorales, cambios visuales o auditivos, mareo, disartria, fasciculaciones) no requieren habitualmente tratamiento con emulsión lipídica al 20%, pero sí vigilancia estrecha ante la posibilidad de progresión a toxicidad grave.",
+      "pearl": "Toxicidad leve del SNC: vigilancia estrecha, no emulsión lipídica de entrada; convulsiones o cardiotoxicidad grave: sí amerita emulsión lipídica.",
+      "trap": "Dar emulsión lipídica al 20% a cualquier síntoma leve, o esperar hasta el paro cardiaco para iniciarla, sin reconocer el punto intermedio (convulsiones, arritmias, hipotensión) en que ya está indicada.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "texto": "Patients with mild CNS toxicity (e.g., perioral paresthesias, changes in vision/hearing, dizziness, dysarthria, dysgeusia, muscle twitching) do not typically require treatment with lipid emulsion 20%, but they should receive supportive care and be closely monitored for symptom progression."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la toxicidad leve del SNC no requiere habitualmente emulsión lipídica, pero sí vigilancia estrecha.",
+        "No: los síntomas leves de toxicidad del SNC no requieren habitualmente emulsión lipídica al 20%.",
+        "No: la emulsión lipídica también está indicada en convulsiones o cardiotoxicidad grave, antes del paro cardiaco.",
+        "No: la indicación de emulsión lipídica depende de la gravedad del cuadro, no de comorbilidades hepáticas o renales."
+      ]
+    },
+    {
+      "id": "tox-c19",
+      "topic": "Anestésicos locales · Toxicidad sistémica: dosis de emulsión lipídica según el peso",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Un paciente de <span class='hy'>85 kg</span> con toxicidad sistémica grave por anestésico local requiere emulsión lipídica al 20%. Según las recomendaciones de la ASRA, ¿cuál es la dosis inicial de bolo recomendada para este peso?",
+      "options": [
+        "Bolo de 1.5 mL/kg en 2-3 minutos, seguido de infusión de 0.25 mL/kg/min, igual que en pacientes de menor peso",
+        "Bolo único de 20 mL IV, sin necesidad de infusión posterior en ningún paciente de este peso",
+        "Bolo de 100 mL IV en 2-3 minutos, seguido de infusión de 200-250 mL en 15-20 minutos",
+        "La dosis de emulsión lipídica no depende del peso del paciente, sino únicamente de la gravedad de los síntomas"
+      ],
+      "correct": 2,
+      "whyCorrect": "Para pacientes mayores de 70 kg, la ASRA recomienda un bolo fijo de 100 mL IV en 2-3 minutos, seguido de una infusión de 200-250 mL en 15-20 minutos; la dosificación por mL/kg se reserva para pacientes de 70 kg o menos.",
+      "pearl": ">70 kg: bolo fijo de 100 mL + infusión de 200-250 mL; ≤70 kg: bolo de 1.5 mL/kg + infusión de 0.25 mL/kg/min.",
+      "trap": "Aplicar la dosificación por mL/kg de los pacientes de menor peso a un paciente mayor de 70 kg, en vez de la dosis fija recomendada para ese grupo.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022, Tabla 5",
+          "texto": "> 70 kg: bolus dose 100 mL IV over 2–3 min with infusion of 200–250 mL IV over 15–20 min... ≤ 70 kg: bolus dose 1.5 mL/kg IV over 2–3 min with infusion of 0.25 mL/kg/min IV infusion"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la dosificación por mL/kg se usa en pacientes de 70 kg o menos, no en este paciente de 85 kg.",
+        "No: el bolo recomendado para este peso es de 100 mL, y sí requiere infusión posterior.",
+        "Correcta: en pacientes >70 kg, el bolo recomendado es fijo (100 mL), seguido de una infusión de 200-250 mL.",
+        "No: la dosis de emulsión lipídica sí se ajusta según el peso del paciente, no solo según la gravedad."
+      ]
+    },
+    {
+      "id": "tox-c20",
+      "topic": "Anestésicos locales · Toxicidad sistémica: primer paso ante convulsiones",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Un paciente presenta convulsiones durante la inyección de un anestésico local para un bloqueo nervioso. <span class='hy'>Aún se está administrando el anestésico local en el momento de la convulsión</span>. ¿Cuál es el primer paso en el manejo?",
+      "options": [
+        "Suspender de inmediato la inyección del anestésico local y administrar benzodiacepinas para controlar la convulsión",
+        "Continuar la inyección planeada hasta completar la dosis prevista y solo después evaluar la necesidad de benzodiacepinas",
+        "Administrar propofol en dosis estándar como primera opción para controlar la convulsión en este paciente",
+        "Iniciar de inmediato la emulsión lipídica al 20%, sin necesidad de controlar primero la convulsión activa"
+      ],
+      "correct": 0,
+      "whyCorrect": "El primer paso ante la sospecha de toxicidad sistémica por anestésico local es suspender la inyección; si el paciente está convulsionando, se administran benzodiacepinas como tratamiento de primera línea para la convulsión.",
+      "pearl": "Primer paso: suspender la inyección del anestésico local; convulsión activa: benzodiacepinas de primera línea.",
+      "trap": "Continuar administrando el anestésico local mientras se maneja la convulsión, retrasando el paso más simple y urgente del manejo.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "texto": "If LAST is suspected, the injection should be discontinued... If the patient is actively seizing, benzodiazepines should be administered"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: suspender de inmediato la inyección y administrar benzodiacepinas para la convulsión activa.",
+        "No: la inyección debe suspenderse de inmediato ante la sospecha de toxicidad, no continuarse.",
+        "No: el propofol en dosis estándar no es la primera opción para la convulsión; se prefieren las benzodiacepinas.",
+        "No: la convulsión se controla primero; la emulsión lipídica se reserva según la gravedad del cuadro."
+      ]
+    },
+    {
+      "id": "tox-c21",
+      "topic": "Anestésicos locales · Toxicidad sistémica: paro cardiaco y epinefrina",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Un paciente en paro cardiaco por toxicidad sistémica de anestésico local requiere soporte vital avanzado. ¿Qué modificación del manejo estándar de paro cardiaco está recomendada en este contexto?",
+      "options": [
+        "Usar la dosis estándar de epinefrina en bolo (1 mg IV), igual que en cualquier otro paro cardiaco sin esta causa",
+        "La vasopresina es el vasopresor de elección en el paro cardiaco asociado a toxicidad por anestésico local",
+        "El manejo del paro cardiaco por toxicidad de anestésico local es idéntico al protocolo estándar de SVCA, sin ningún cambio necesario",
+        "Reducir la dosis de epinefrina a menos de 1 microgramo/kg y evitar vasopresina, calcioantagonistas y betabloqueadores"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el paro cardiaco asociado a toxicidad sistémica por anestésico local, se recomienda reducir la dosis de epinefrina a menos de 1 microgramo/kg, pues las dosis estándar en bolo pueden empeorar las arritmias; además, se evitan la vasopresina, los calcioantagonistas y los betabloqueadores, que pueden agravar la hipotensión.",
+      "pearl": "Paro cardiaco por LAST: epinefrina a dosis bajas (<1 mcg/kg); evitar vasopresina, calcioantagonistas y betabloqueadores.",
+      "trap": "Aplicar el protocolo estándar de SVCA sin modificaciones, usando dosis estándar de epinefrina o vasopresina, que pueden empeorar el cuadro en esta causa específica de paro.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "texto": "epinephrine dosing should be reduced to <1 μg/kg, as full-bolus doses (i.e., epinephrine [1:10,000] 1 mg IV) can increase the risk of worsened arrhythmic conditions... vasopressin, calcium channel blockers, and beta blockers should be avoided, as they can worsen hypotension"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la dosis estándar en bolo de epinefrina puede empeorar las arritmias en este contexto específico.",
+        "No: la vasopresina debe evitarse en este contexto, no es el vasopresor de elección.",
+        "No: el manejo del paro cardiaco por esta causa sí requiere modificaciones específicas al protocolo estándar.",
+        "Correcta: epinefrina a dosis reducida (<1 mcg/kg) y evitar vasopresina, calcioantagonistas y betabloqueadores."
+      ]
+    },
+    {
+      "id": "tox-c22",
+      "topic": "Anestésicos locales · Toxicidad sistémica: propofol no sustituye la emulsión lipídica",
+      "difficulty": "residencia",
+      "src": "ajem_last22",
+      "vignette": "Un residente propone usar propofol en dosis estándar como sustituto de la emulsión lipídica al 20% en un paciente con toxicidad sistémica grave por anestésico local, <span class='hy'>\"ya que ambos son emulsiones lipídicas\"</span>. ¿Qué le corriges?",
+      "options": [
+        "El propofol no es un sustituto adecuado: está preparado en emulsión lipídica al 10%, no al 20%, y puede producir depresión cardiovascular",
+        "Nada: el propofol en dosis estándar es intercambiable con la emulsión lipídica al 20% en este contexto clínico específico",
+        "El propofol es preferible a la emulsión lipídica al 20%, porque tiene mucho menor riesgo de depresión cardiovascular grave en este caso concreto",
+        "La emulsión lipídica al 20% y el propofol deben administrarse en conjunto de rutina para potenciar su efecto terapéutico"
+      ],
+      "correct": 0,
+      "whyCorrect": "El propofol está preparado en una emulsión lipídica al 10%, no al 20%, y a dosis estándar puede producir depresión cardiovascular, por lo que no es un sustituto adecuado de la emulsión lipídica al 20% en el tratamiento de la toxicidad sistémica por anestésico local.",
+      "pearl": "Propofol ≠ emulsión lipídica al 20%: es emulsión al 10% y puede empeorar la depresión cardiovascular en la toxicidad grave.",
+      "trap": "Confundir el propofol con la emulsión lipídica al 20% por compartir el vehículo lipídico, sin notar la diferencia de concentración ni el riesgo cardiovascular.",
+      "cita": [
+        {
+          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "texto": "propofol is not a suitable replacement for lipid emulsion 20%, as propofol is prepared in lipid emulsion 10% and can result in cardiovascular depression"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: el propofol es emulsión lipídica al 10% y puede producir depresión cardiovascular; no sustituye a la emulsión al 20%.",
+        "No: el propofol no es intercambiable con la emulsión lipídica al 20% en este contexto.",
+        "No: el propofol no es preferible; puede empeorar la depresión cardiovascular en la toxicidad grave.",
+        "No: no hay indicación de administrar propofol y emulsión lipídica juntos de forma sistemática."
+      ]
+    },
+    {
+      "id": "tox-c23",
+      "topic": "Toxidrome simpaticomimético · Manejo de la agitación",
+      "difficulty": "residencia",
+      "src": "hoffman_tox25",
+      "vignette": "Hombre de 24 años consume cocaína en una fiesta. Llega a urgencias con <span class='hy'>agitación psicomotora, taquicardia, hipertensión arterial y diaforesis profusa</span>, sin alteración del nivel de consciencia. ¿Cuál es el tratamiento de primera línea para la agitación de este toxidrome?",
+      "options": [
+        "Haloperidol en dosis altas, como manejo de primera línea de cualquier agitación de origen tóxico",
+        "Benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario",
+        "Betabloqueadores no selectivos, como único manejo de la taquicardia y la hipertensión",
+        "Flumazenil, para revertir el efecto estimulante sobre el sistema nervioso central"
+      ],
+      "correct": 1,
+      "whyCorrect": "El toxidrome simpaticomimético se caracteriza por taquicardia, hipertensión, diaforesis y midriasis, con agitación psicomotora de origen central; su tratamiento incluye benzodiacepinas para la agitación y, si es necesario, un antihipertensivo adicional para controlar la frecuencia cardíaca y la presión arterial.",
+      "pearl": "Toxidrome simpaticomimético (cocaína, anfetaminas): taquicardia, hipertensión, midriasis, diaforesis, agitación. Tratamiento de la agitación: benzodiacepinas; antihipertensivo adicional si es necesario.",
+      "trap": "Usar haloperidol como manejo de primera línea en vez de las benzodiacepinas descritas para la agitación del toxidrome simpaticomimético.",
+      "cita": [
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A)",
+          "texto": "Their clinical effects include autonomic hyperactivity including tachycardia, hypertension, diaphoresis and pupillary dilation... psychomotor agitation, and sometimes psychosis. Treatment of the sympathomimetic toxidrome may include benzodiazepines for psychomotor agitation, and if needed antihypertensive medication to lower the heart rate and blood pressure."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la fuente describe las benzodiacepinas, no el haloperidol, como manejo de la agitación en este toxidrome.",
+        "Correcta: benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario para la taquicardia o la hipertensión.",
+        "No: el antihipertensivo se añade solo si es necesario, junto a las benzodiacepinas, no como único manejo aislado.",
+        "No: el flumazenil revierte benzodiacepinas; no tiene un papel en el manejo del toxidrome simpaticomimético."
+      ]
+    },
+    {
+      "id": "tox-c24",
+      "topic": "Síndrome serotoninérgico · Hallazgo neuromuscular característico",
+      "difficulty": "residencia",
+      "src": "volpi_ss13",
+      "vignette": "Mujer en tratamiento con un inhibidor selectivo de la recaptación de serotonina, a quien se le agrega tramadol para dolor. A las pocas horas presenta agitación, diaforesis y <span class='hy'>clonus e hiperreflexia marcados en las piernas</span>. ¿Qué hallazgo es característico del síndrome serotoninérgico y ayuda a orientar el diagnóstico?",
+      "options": [
+        "La hiperreflexia y el clonus predominan en las extremidades superiores, no en las inferiores",
+        "El cuadro clínico es idéntico en todos los pacientes, sin ningún espectro de gravedad entre leve y grave",
+        "La hiperreflexia, la rigidez y el clonus tienden a ser más prominentes en las extremidades inferiores",
+        "La fiebre está presente desde el inicio del cuadro, incluso en los casos de intensidad leve"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el síndrome serotoninérgico, los síntomas de hiperreflexia, rigidez y clonus tienden a ser más prominentes en las extremidades inferiores; los casos leves, además, suelen ser afebriles, por lo que la fiebre no es un hallazgo constante desde el inicio.",
+      "pearl": "Síndrome serotoninérgico: hiperreflexia, rigidez y clonus más prominentes en miembros inferiores. El espectro va de leve (generalmente afebril) a grave (hipertermia marcada, rigidez muscular).",
+      "trap": "Buscar hiperreflexia o clonus predominantemente en los miembros superiores, o esperar fiebre desde el inicio incluso en los casos leves.",
+      "cita": [
+        {
+          "donde": "Serotonin Syndrome (Volpi-Abadie J, Kaye AM, Kaye AD)",
+          "texto": "The symptoms of hyperreflexia, rigidity, and clonus tend to be more prominent in the lower extremities."
+        },
+        {
+          "donde": "Serotonin Syndrome (Volpi-Abadie J, Kaye AM, Kaye AD)",
+          "texto": "Patients with a mild syndrome are usually afebrile."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la hiperreflexia y el clonus predominan en las extremidades inferiores, no en las superiores.",
+        "No: el síndrome serotoninérgico tiene un espectro de gravedad, de leve a grave, no una presentación idéntica.",
+        "Correcta: la hiperreflexia, la rigidez y el clonus tienden a ser más prominentes en las extremidades inferiores.",
+        "No: los casos leves suelen ser afebriles; la fiebre no está presente desde el inicio en todos los casos."
+      ]
+    },
+    {
+      "id": "tox-c25",
+      "topic": "Toxidromes · Piel seca vs. piel húmeda como dato diferencial",
+      "difficulty": "residencia",
+      "src": "hoffman_tox25",
+      "vignette": "Un paciente ingresa con delirium, taquicardia y midriasis tras una posible intoxicación de causa no precisada. Al examen físico se encuentra <span class='hy'>piel seca y caliente, sin diaforesis</span>. ¿Qué hallazgo cutáneo permite diferenciar clínicamente el toxidrome anticolinérgico del simpaticomimético?",
+      "options": [
+        "Los dos toxidromes cursan de forma clínicamente idéntica con piel húmeda y diaforética, sin ninguna diferencia cutánea entre ellos",
+        "El toxidrome anticolinérgico cursa con piel seca, mientras que el simpaticomimético cursa con piel húmeda y diaforética",
+        "La piel seca es un hallazgo exclusivo del toxidrome colinérgico, no del anticolinérgico",
+        "La coloración roja o pálida de la piel es el único hallazgo cutáneo relevante para diferenciar estos dos toxidromes"
+      ],
+      "correct": 1,
+      "whyCorrect": "En la tabla comparativa de toxidromes, el hallazgo cutáneo del toxidrome anticolinérgico es piel seca y enrojecida (sin diaforesis), mientras que el simpaticomimético cursa con piel diaforética y enrojecida; esa presencia o ausencia de diaforesis es un dato clave para diferenciarlos clínicamente.",
+      "pearl": "Piel seca y caliente = anticolinérgico (sin diaforesis). Piel húmeda y diaforética = simpaticomimético (y también el colinérgico, que además cursa con miosis y DUMBELS).",
+      "trap": "Asumir que todos los toxidromes con agitación y midriasis cursan igual con la piel, sin usar la diaforesis (presente o ausente) como dato diferencial.",
+      "cita": [
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
+          "texto": "Skin: dry, flushed Misc: urinary retention, ↓ bowel sounds"
+        },
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
+          "texto": "Skin: diaphoretic, flushed"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el anticolinérgico cursa con piel seca, no húmeda; sí hay una diferencia cutánea clave entre ambos toxidromes.",
+        "Correcta: piel seca en el anticolinérgico frente a piel húmeda y diaforética en el simpaticomimético.",
+        "No: la piel seca (sin diaforesis) es el hallazgo del toxidrome anticolinérgico, no del colinérgico, que sí es diaforético.",
+        "No: la diaforesis (presente o ausente), no solo el color de la piel, es el dato diferencial clave entre estos toxidromes."
+      ]
     }
   ],
   "fichas": [],

@@ -1694,6 +1694,468 @@ MP_CONTENIDO.agregar({
         "Correcta: golpes en la espalda alternados con 5 compresiones torácicas.",
         "No: no puede toser ni hablar; es una obstrucción grave y hay que actuar de inmediato."
       ]
+    },
+    {
+      "id": "gin-c48",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: PEG vs. CIR",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Gestante con feto cuyo peso fetal estimado está en el <span class='hy'>percentil 6, con evaluación hemodinámica Doppler normal</span>, sin otras alteraciones. ¿Cómo se clasifica este feto?",
+      "options": [
+        "Pequeño para la edad gestacional (PEG) constitucional, dado que el percentil está entre 3 y 10 con Doppler normal",
+        "Crecimiento intrauterino restringido (CIR), porque todo percentil menor de 10 define esta entidad clínica independientemente del Doppler",
+        "Macrosomía fetal, ya que el percentil de peso descrito corresponde a esta categoría",
+        "Oligohidramnios, dado que el hallazgo principal descrito es la disminución del líquido amniótico"
+      ],
+      "correct": 0,
+      "whyCorrect": "El feto pequeño para la edad gestacional (PEG) se define como aquel con peso fetal estimado entre el percentil 3 y 10, con evaluación hemodinámica Doppler normal; la mayoría de estos fetos (hasta el 85%) tienen un origen constitucional y una curva de crecimiento normal, sin alteraciones asociadas.",
+      "pearl": "PEG constitucional: percentil 3-10 + Doppler normal (hasta 85% de los fetos pequeños); CIR: percentil menor de 10 con Doppler anómalo, o menor de percentil 3.",
+      "trap": "Clasificar como CIR a todo feto con percentil menor de 10, sin verificar si el estudio Doppler es normal o anómalo.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "Feto pequeño para edad gestacional (PEG). Peso fetal estimado por ecografía entre el percentil 3 y 10, con evaluación hemodinámica doppler normal. La mayoría de los fetos pequeños (hasta el 85%) tienen un origen constitucional, tendrán una curva de crecimiento normal, sin alteraciones asociadas."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un percentil entre 3 y 10 con Doppler normal corresponde a un PEG constitucional.",
+        "No: el CIR requiere, además del percentil bajo, una alteración del Doppler (o un percentil menor de 3).",
+        "No: el percentil descrito corresponde a un feto pequeño, no a macrosomía.",
+        "No: el oligohidramnios no es el hallazgo descrito en esta viñeta."
+      ]
+    },
+    {
+      "id": "gin-c49",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: secuencia hemodinámica",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR en seguimiento presenta progresivamente: primero alteración del Doppler de la arteria umbilical, y después <span class='hy'>disminución del índice de pulsatilidad de la arteria cerebral media</span>. ¿Qué representa este segundo hallazgo?",
+      "options": [
+        "Una falla primaria de la perfusión cerebral, que ocurre antes que la alteración de la arteria umbilical",
+        "Una redistribución del flujo sanguíneo fetal, con vasodilatación cerebral para proteger el cerebro",
+        "Un signo de normalización hemodinámica, que indica mejoría de la insuficiencia placentaria",
+        "Un hallazgo sin relación con la secuencia de deterioro hemodinámico típica del CIR"
+      ],
+      "correct": 1,
+      "whyCorrect": "En segundo lugar, tras la alteración de la arteria umbilical, se produce una alteración del Doppler de la arteria cerebral media o del índice cerebroplacentario, lo que refleja una redistribución del flujo sanguíneo fetal con vasodilatación cerebral para proteger el cerebro.",
+      "pearl": "Secuencia de deterioro en CIR: 1) Doppler de arteria umbilical, 2) ACM/ICP (redistribución cerebral), 3) Doppler venoso (ductus venoso).",
+      "trap": "Asumir que la alteración cerebral precede a la de la arteria umbilical, invirtiendo la secuencia real del deterioro hemodinámico del CIR.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "En primer lugar se produce una alteración del doppler de la AU, lo que refleja el aumento de las resistencias placentarias. En segundo lugar se produce una alteración del doppler de la ACM o del ICP, lo que refleja una redistribución del flujo sanguíneo fetal con vasodilatación cerebral para proteger el cerebro."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la alteración de la arteria umbilical es la primera en presentarse, no la cerebral.",
+        "Correcta: la disminución del IP de la ACM refleja la redistribución del flujo con vasodilatación cerebral protectora.",
+        "No: este hallazgo indica progresión del deterioro hemodinámico, no mejoría.",
+        "No: este hallazgo es el segundo paso esperado en la secuencia de deterioro del CIR."
+      ]
+    },
+    {
+      "id": "gin-c50",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio I",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con peso fetal estimado en <span class='hy'>percentil 10, índice cerebroplacentario menor del percentil 5</span>, sin otras alteraciones Doppler. ¿Qué estadio de CIR corresponde y cuál es la conducta de seguimiento?",
+      "options": [
+        "CIR tipo III, con seguimiento cada 24 a 48 horas y finalización de la gestación a partir de la semana 30 por cesárea electiva",
+        "CIR tipo IV, con seguimiento cada 12 a 48 horas y finalización de la gestación a partir de la semana 26",
+        "CIR tipo I, con seguimiento ecográfico cada 1 a 2 semanas y finalización de la gestación a partir de la semana 37",
+        "CIR tipo II, con seguimiento cada 2 a 4 días y finalización de la gestación a partir de la semana 34"
+      ],
+      "correct": 2,
+      "whyCorrect": "El CIR tipo I se diagnostica con peso fetal estimado menor del percentil 10 y un índice cerebroplacentario menor del percentil 5 (o hallazgos equivalentes); su seguimiento ecográfico es cada 1 a 2 semanas, no contraindica el parto vaginal, y permite continuar la gestación hasta la finalización a partir de la semana 37.",
+      "pearl": "CIR tipo I: PFE<p10 + ICP<p5 (o equivalentes); control cada 1-2 semanas; finalización desde la semana 37, parto vaginal no contraindicado.",
+      "trap": "Confundir el estadio I, el menos grave, con un estadio más avanzado (II, III o IV), que requiere un seguimiento mucho más estrecho y una finalización más temprana.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, Tabla 15.3",
+          "texto": "Tipo I: PFE < p10 + ICP < p5 o IP ACM < p5 o IP medio AAUU > p95... Seguimiento ecográfico: Cada 1-2 semanas... Finalización de la gestación: A partir de la semana 37. No contraindicado el parto vaginal"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el seguimiento cada 24-48 horas y la finalización desde la semana 30 corresponden al CIR tipo III, no al tipo I descrito.",
+        "No: el seguimiento cada 12-48 horas y la finalización desde la semana 26 corresponden al CIR tipo IV, el más grave.",
+        "Correcta: el CIR tipo I se sigue cada 1 a 2 semanas y permite continuar la gestación hasta la semana 37.",
+        "No: el seguimiento cada 2-4 días y la finalización desde la semana 34 corresponden al CIR tipo II."
+      ]
+    },
+    {
+      "id": "gin-c51",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: flujo reverso umbilical",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR presenta en el Doppler de la arteria umbilical <span class='hy'>flujo diastólico reverso</span> (presión negativa en el vaso). ¿Qué implica este hallazgo?",
+      "options": [
+        "Una fase inicial y leve de la insuficiencia placentaria, sin mayor riesgo de muerte fetal",
+        "Un hallazgo técnico sin relevancia clínica, que no modifica el seguimiento ni la conducta obstétrica",
+        "Una mejoría progresiva del flujo placentario tras la fase de ausencia de flujo diastólico",
+        "Una insuficiencia placentaria extrema, asociada a muerte fetal hasta en el 50% de los casos"
+      ],
+      "correct": 3,
+      "whyCorrect": "El flujo diastólico reverso en la arteria umbilical indica que el vaso no solo se colapsa, sino que llega a tener una presión negativa, lo que representa una insuficiencia placentaria extrema asociada a muerte fetal en el 50% de los casos.",
+      "pearl": "Flujo diastólico reverso en la arteria umbilical: insuficiencia placentaria extrema, con hasta 50% de muerte fetal.",
+      "trap": "Subestimar el flujo reverso diastólico como una variante leve, cuando en realidad representa el extremo más grave de la alteración del Doppler umbilical.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "También puede llegar a producirse flujo reverso diastólico, es decir, el vaso no solo se colapsa, sino que llega a tener una presión negativa. Esto indica una insuficiencia placentaria extrema y se asocia a muerte fetal en el 50% de los casos."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el flujo diastólico reverso representa la fase más grave, no una fase inicial y leve.",
+        "No: este hallazgo sí modifica de forma importante el seguimiento y la conducta obstétrica.",
+        "No: el flujo reverso diastólico es una progresión del deterioro, no una mejoría del flujo placentario.",
+        "Correcta: el flujo diastólico reverso en la arteria umbilical indica insuficiencia placentaria extrema, con riesgo de muerte fetal hasta en el 50% de los casos."
+      ]
+    },
+    {
+      "id": "gin-c52",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: corticoides",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Gestante con CIR en quien se prevé un parto pretérmino <span class='hy'>antes de la semana 35</span>. ¿Cuál es la única intervención que ha demostrado disminuir la morbimortalidad fetal en este contexto?",
+      "options": [
+        "La administración de sulfato de magnesio para neuroprotección fetal, independientemente de la edad gestacional",
+        "La administración de corticoides, cuando se prevé un parto pretérmino antes de la semana 35",
+        "La restricción estricta de la actividad física materna durante el resto de la gestación",
+        "El uso profiláctico de antibióticos de amplio espectro para prevenir una posible infección placentaria"
+      ],
+      "correct": 1,
+      "whyCorrect": "La única intervención que ha demostrado ser efectiva en la disminución de la morbimortalidad fetal en casos de CIR ha sido la administración de corticoides cuando se prevé un parto pretérmino por debajo de la semana 35.",
+      "pearl": "En CIR: la única intervención con eficacia demostrada en morbimortalidad fetal es la maduración pulmonar con corticoides, si se prevé parto pretérmino antes de la semana 35.",
+      "trap": "Asumir que el sulfato de magnesio, el reposo materno estricto o los antibióticos profilácticos tienen el mismo respaldo de evidencia que los corticoides en el manejo del CIR.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "La única intervención que ha demostrado ser efectiva en la disminución de la morbimortalidad fetal en casos de CIR, ha sido la administración de corticoides cuando se prevé un parto pretérmino por debajo de la semana 35."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el sulfato de magnesio no es la intervención con eficacia demostrada descrita para el CIR en este contexto.",
+        "Correcta: los corticoides, ante un parto pretérmino previsto antes de la semana 35, son la única intervención con eficacia demostrada en el CIR.",
+        "No: la restricción de la actividad física materna no es la intervención con eficacia demostrada en el CIR.",
+        "No: los antibióticos profilácticos no son la intervención con eficacia demostrada en el CIR."
+      ]
+    },
+    {
+      "id": "gin-c53",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio IV",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR presenta <span class='hy'>flujo diastólico reverso en el ductus venoso</span> y un registro cardiotocográfico patológico. ¿Qué estadio de CIR corresponde y cuál es la conducta?",
+      "options": [
+        "CIR tipo I, con seguimiento ecográfico cada 1 a 2 semanas sin contraindicación para el parto vaginal",
+        "CIR tipo II, con cesárea electiva a partir de la semana 34 y seguimiento cada 2 a 4 días",
+        "CIR tipo IV, con seguimiento cada 12 a 48 horas y finalización de la gestación mediante cesárea electiva a partir de la semana 26",
+        "CIR tipo III, con seguimiento cada 24 a 48 horas y finalización de la gestación a partir de la semana 30 mediante cesárea electiva programada"
+      ],
+      "correct": 2,
+      "whyCorrect": "El CIR tipo IV se define por peso fetal estimado menor del percentil 10 con flujo diastólico reverso en el ductus venoso o un registro cardiotocográfico patológico; requiere seguimiento cada 12 a 48 horas y finalización de la gestación mediante cesárea electiva a partir de la semana 26, el estadio más grave y de manejo más urgente.",
+      "pearl": "CIR tipo IV: flujo reverso en ductus venoso o RCTG patológico; el estadio más grave, con finalización desde la semana 26 por cesárea electiva.",
+      "trap": "Clasificar este hallazgo como un estadio menos grave (I, II o III), subestimando la urgencia de un CIR tipo IV.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, Tabla 15.3",
+          "texto": "Tipo IV: PFE < p10 +: Flujo diastólico reverso en el DV o RCTG patológico... Seguimiento: Cada 12-48 horas... Finalización de la gestación: A partir de la semana 26. Cesárea electiva"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el CIR tipo I es el estadio menos grave, con seguimiento cada 1-2 semanas, no compatible con este hallazgo.",
+        "No: el CIR tipo II no incluye flujo reverso en el ductus venoso ni RCTG patológico como criterio diagnóstico.",
+        "Correcta: el CIR tipo IV se define por flujo reverso en el ductus venoso o RCTG patológico, con finalización desde la semana 26 por cesárea electiva.",
+        "No: el CIR tipo III no alcanza la gravedad descrita por el RCTG patológico asociado al flujo reverso venoso."
+      ]
+    },
+    {
+      "id": "gin-c54",
+      "topic": "Obstetricia · Hipotiroidismo gestacional: rango de referencia de TSH",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 10 semanas en un centro de salud que no cuenta con un rango de referencia local de TSH específico para el embarazo. El laboratorio reporta TSH de <span class='hy'>4.6 mUI/L</span>. ¿Qué rango de referencia corresponde usar para interpretar este resultado en el primer y segundo trimestre?",
+      "options": [
+        "0.1 a 4.0 mUI/L, por lo que este resultado queda por encima del límite superior",
+        "0.3 a 3.0 mUI/L, el rango recomendado para quienes buscan el embarazo",
+        "0.4 a 4.5 mUI/L, el mismo rango usado en la población no gestante",
+        "2.5 a 10 mUI/L, un rango ampliado por el aumento fisiológico de TSH en el embarazo"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cuando no se dispone de un rango de referencia local específico por trimestre, se puede usar un rango de TSH de 0.1 a 4.0 mUI/L para el primer y segundo trimestre; un valor de 4.6 mUI/L queda por encima de ese límite superior y orienta a continuar la evaluación.",
+      "pearl": "Sin rango local trimestre-específico: TSH de referencia 0.1-4.0 mUI/L en el primer y segundo trimestre.",
+      "trap": "Usar el rango de referencia de la población no gestante (p. ej. 0.4-4.5 mUI/L) para interpretar la TSH en el embarazo, sin ajustar por la falta de un rango local.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+          "texto": "If a lab and trimester-specific reference interval for TSH is unavailable, a TSH reference interval of 0.1-4.0 mU/L can be used during the first and second trimesters."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: sin rango local trimestre-específico, se usa 0.1-4.0 mUI/L para el primer y segundo trimestre; 4.6 mUI/L está por encima de ese límite.",
+        "No: ese rango se usa como objetivo de tratamiento en quienes ya reciben levotiroxina y buscan el embarazo, no como referencia diagnóstica general.",
+        "No: ese es el rango de referencia de TSH para la población no gestante, no el recomendado para el embarazo sin rango local.",
+        "No: ese rango no corresponde al recomendado cuando falta un rango local; sobrestimaría el límite superior normal."
+      ]
+    },
+    {
+      "id": "gin-c55",
+      "topic": "Obstetricia · Hipotiroidismo subclínico diagnosticado después del primer trimestre",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 20 semanas, sin hipotiroidismo conocido. TSH 5.8 mUI/L con T4 libre normal, <span class='hy'>diagnosticada por primera vez después del primer trimestre</span>, asintomática. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Iniciar levotiroxina de inmediato, igual que si el diagnóstico se hubiera hecho en el primer trimestre",
+        "No ofrecer tratamiento con levotiroxina; repetir la TSH en 4 a 6 semanas",
+        "Remitir para interrupción del embarazo por el riesgo fetal del hipotiroidismo no tratado",
+        "Iniciar levotiroxina solo si aparecen síntomas clínicos de hipotiroidismo"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el hipotiroidismo subclínico leve diagnosticado después del primer trimestre no se debe ofrecer tratamiento con levotiroxina, y el seguimiento consiste en repetir la TSH en 4 a 6 semanas; esto difiere de un diagnóstico en el primer trimestre, donde el tratamiento puede considerarse.",
+      "pearl": "Hipotiroidismo subclínico leve diagnosticado después del primer trimestre: no se ofrece levotiroxina, se repite la TSH en 4-6 semanas.",
+      "trap": "Tratar todo hipotiroidismo subclínico con levotiroxina sin considerar en qué trimestre se hizo el diagnóstico.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 10",
+          "texto": "For mild maternal subclinical hypothyroidism diagnosed after the first trimester, levothyroxine treatment should not be offered and follow-up TSH testing can be performed after 4-6 weeks."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la recomendación de no tratar aplica cuando el diagnóstico se hace después del primer trimestre; no es igual que un diagnóstico más temprano.",
+        "Correcta: diagnosticado después del primer trimestre, no se ofrece levotiroxina; se repite la TSH en 4 a 6 semanas.",
+        "No: el hipotiroidismo subclínico leve no es indicación de interrupción del embarazo.",
+        "No: la conducta de seguimiento (repetir la TSH) no depende de la aparición de síntomas."
+      ]
+    },
+    {
+      "id": "gin-c56",
+      "topic": "Obstetricia · Hipotiroidismo franco de novo en el embarazo: umbral de TSH para tratar",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo franco de novo (TSH elevada, T4 libre baja) detectado en control prenatal, con TSH de <span class='hy'>6.4 mUI/L</span>. ¿Cuál es la conducta indicada según este valor?",
+      "options": [
+        "Iniciar tratamiento con levotiroxina, ya que la TSH es igual o mayor a 6 mUI/L",
+        "Repetir la prueba de confirmación en 3 semanas antes de decidir, como corresponde a toda TSH elevada",
+        "Esperar hasta el tercer trimestre para reevaluar, dado que es un hallazgo incidental",
+        "Suspender el seguimiento, ya que un valor menor de 10 mUI/L no amerita tratamiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "El hipotiroidismo franco de novo en el embarazo con TSH igual o mayor a 6 mUI/L, o que persiste tras repetir la prueba, debe tratarse con levotiroxina; solo con TSH menor de 6 mUI/L se puede optar por una prueba de confirmación antes de decidir el tratamiento.",
+      "pearl": "Hipotiroidismo franco de novo en el embarazo: TSH ≥6 mUI/L (o que persiste tras retest) → tratar con levotiroxina.",
+      "trap": "Aplicar la conducta de confirmación en 3 semanas, reservada para TSH menor de 6 mUI/L, a un valor que ya alcanza o supera ese umbral.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 9",
+          "texto": "New onset maternal overt hypothyroidism during pregnancy with a TSH equal or above 6 mU/L, or overt hypothyroidism that persists after retesting should be treated with levothyroxine."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: con TSH igual o mayor a 6 mUI/L, el hipotiroidismo franco de novo en el embarazo se trata con levotiroxina.",
+        "No: la confirmación en 3 semanas antes de decidir se reserva para TSH menor de 6 mUI/L, no para este valor.",
+        "No: el hipotiroidismo franco con TSH en este rango no se deja sin tratar hasta el tercer trimestre.",
+        "No: el umbral de 10 mUI/L corresponde al hipotiroidismo subclínico profundo, no al franco; aquí ya hay indicación de tratar."
+      ]
+    },
+    {
+      "id": "gin-c57",
+      "topic": "Obstetricia · Hipotiroidismo en el embarazo: elección del fármaco",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo de reciente diagnóstico que pregunta si puede usar la misma combinación de T3 y T4 que usaba antes del embarazo, o un extracto de tiroides desecado que le recomendaron. <span class='hy'>¿Cuál es el tratamiento farmacológico indicado</span> durante el embarazo?",
+      "options": [
+        "Liotironina (T3) sola, por su acción más rápida sobre los síntomas",
+        "La combinación de T3 y T4 que usaba antes del embarazo, ajustando solo la dosis total diaria",
+        "Extracto de tiroides desecado, ajustando la dosis según la TSH",
+        "Levotiroxina en monoterapia; no se deben usar T3 ni extracto de tiroides desecado"
+      ],
+      "correct": 3,
+      "whyCorrect": "El hipotiroidismo materno durante el embarazo debe tratarse con levotiroxina en monoterapia; otras preparaciones tiroideas como la liotironina (T3) o el extracto de tiroides desecado no deben usarse en el embarazo.",
+      "pearl": "Hipotiroidismo en el embarazo: levotiroxina en monoterapia; la T3 y el extracto de tiroides desecado quedan excluidos.",
+      "trap": "Continuar una combinación de T3 y T4, o un extracto de tiroides desecado, que la paciente ya usaba antes del embarazo.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 9",
+          "texto": "Maternal hypothyroidism during pregnancy should be treated with levothyroxine monotherapy. Other thyroid preparations such as LT3 or desiccated thyroid should not be used in pregnancy."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la liotironina (T3) sola no es el tratamiento indicado en el embarazo.",
+        "No: la combinación de T3 y T4 no debe mantenerse durante el embarazo; se recomienda monoterapia con levotiroxina.",
+        "No: el extracto de tiroides desecado no debe usarse en el embarazo, independientemente del ajuste de dosis.",
+        "Correcta: el tratamiento indicado es levotiroxina en monoterapia; ni la T3 ni el extracto de tiroides desecado deben usarse."
+      ]
+    },
+    {
+      "id": "gin-c58",
+      "topic": "Obstetricia · Hipotiroidismo en el embarazo: ajuste de dosis y seguimiento",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo franco preexistente, en tratamiento con levotiroxina desde antes del embarazo, ahora en <span class='hy'>semana 20 de gestación</span>, con buen control previo. ¿Qué cambio de dosis y frecuencia de control de TSH corresponde esperar en este punto del embarazo?",
+      "options": [
+        "Ningún cambio de dosis; continuar los controles con la misma frecuencia previa al embarazo",
+        "Reducir la dosis en 25%, por la mayor depuración de T4 en el embarazo, con control mensual",
+        "Incrementar la dosis en aproximadamente 50% frente a la dosis previa, con TSH cada 4 semanas hasta la mitad del embarazo",
+        "Incrementar la dosis en aproximadamente 50%, con un único control de TSH al final del embarazo, sin controles intermedios"
+      ],
+      "correct": 2,
+      "whyCorrect": "La mayoría de las mujeres con hipotiroidismo tratado requieren un incremento de la dosis de levotiroxina de aproximadamente 25% hacia la semana 12 y de 50% hacia la semana 20; el seguimiento habitual incluye TSH cada 4 semanas hasta la mitad del embarazo y al menos una vez cerca de la semana 30.",
+      "pearl": "Hipotiroidismo tratado en el embarazo: incremento esperado de dosis cercano a 25% en la semana 12 y 50% en la semana 20; TSH cada 4 semanas hasta la mitad del embarazo y al menos una vez cerca de la semana 30.",
+      "trap": "Asumir que la dosis de levotiroxina no cambia durante el embarazo, o que el control de TSH se reduce a una sola medición.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Box 3 (consideraciones gestacionales)",
+          "texto": "Most women will require a levothyroxine dose increase of approximately 25% by week 12 and 50% by week 20... A typical monitoring strategy in women with treated hypothyroidism would include thyroid function testing every 4 weeks until midgestation and at least once near 30 weeks gestation."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la mayoría de las mujeres con hipotiroidismo tratado requieren un incremento de dosis durante el embarazo, no mantenerla sin cambios.",
+        "No: el ajuste esperado es un incremento de dosis, no una reducción.",
+        "Correcta: hacia la semana 20 se espera un incremento de aproximadamente 50% frente a la dosis previa, con TSH cada 4 semanas hasta la mitad del embarazo.",
+        "No: aunque el incremento de dosis es correcto, el seguimiento no se reduce a un único control al final del embarazo."
+      ]
+    },
+    {
+      "id": "gin-c59",
+      "topic": "Obstetricia · Hipotiroidismo subclínico profundo en el embarazo",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 28 semanas, sin tratamiento previo, con TSH de <span class='hy'>11.2 mUI/L</span> y T4 libre normal. ¿Cuál es la conducta indicada, a pesar del trimestre avanzado del embarazo?",
+      "options": [
+        "No ofrecer levotiroxina y repetir la TSH en 4 a 6 semanas, como en el subclínico leve tardío",
+        "Tratar con levotiroxina, dado que se trata de un hipotiroidismo subclínico profundo",
+        "Observar sin tratamiento hasta el parto, ya que la T4 libre es normal",
+        "Indicar únicamente suplementación con yodo, sin levotiroxina"
+      ],
+      "correct": 1,
+      "whyCorrect": "El hipotiroidismo subclínico profundo (TSH mayor de 10 mUI/L) durante el embarazo debe tratarse con levotiroxina, incluso cuando el diagnóstico se hace después del primer trimestre; esta es la excepción a la recomendación de no tratar el hipotiroidismo subclínico leve diagnosticado tardíamente.",
+      "pearl": "TSH mayor de 10 mUI/L en el embarazo (hipotiroidismo subclínico profundo): tratar con levotiroxina, sin importar el trimestre del diagnóstico.",
+      "trap": "Aplicar la conducta de no tratar, reservada para el hipotiroidismo subclínico leve diagnosticado después del primer trimestre, a un hipotiroidismo subclínico profundo con TSH mayor de 10 mUI/L.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 10",
+          "texto": "Profound maternal subclinical hypothyroidism (i.e. a TSH >10 mU/L) during pregnancy should be treated with levothyroxine."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esa conducta aplica al hipotiroidismo subclínico leve, no al profundo (TSH mayor de 10 mUI/L), que sí se trata.",
+        "Correcta: el hipotiroidismo subclínico profundo (TSH mayor de 10 mUI/L) se trata con levotiroxina, sin importar el trimestre.",
+        "No: una T4 libre normal no descarta la indicación de tratar cuando la TSH supera 10 mUI/L.",
+        "No: la suplementación con yodo no sustituye el tratamiento con levotiroxina indicado aquí."
+      ]
+    },
+    {
+      "id": "gin-c60",
+      "topic": "Obstetricia · Enfermedad trofoblástica gestacional",
+      "difficulty": "residencia",
+      "src": "udea_gtd_garcia",
+      "vignette": "Mujer de 26 años con atraso menstrual que hasta ahora cursaba como un embarazo normal. A las 14 semanas presenta <span class='hy'>sangrado vaginal, altura uterina mayor que la esperada para la edad gestacional y ausencia de frecuencia cardíaca fetal</span>, junto con hiperémesis gravídica y una β-hCG muy por encima de lo esperado. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Amenaza de aborto incompleto con feto viable",
+        "Embarazo gemelar bicorial no diagnosticado antes de esta consulta",
+        "Enfermedad trofoblástica gestacional (mola hidatidiforme)",
+        "Placenta previa oclusiva total con sangrado activo"
+      ],
+      "correct": 2,
+      "whyCorrect": "La combinación de sangrado vaginal, altura uterina mayor que la esperada, ausencia de frecuencia cardíaca fetal, hiperémesis gravídica y β-hCG anormalmente alta corresponde a las manifestaciones clínicas típicas de la enfermedad trofoblástica gestacional (mola hidatidiforme), no a una amenaza de aborto ni a un embarazo gemelar.",
+      "pearl": "Altura uterina mayor que la esperada + ausencia de FCF + β-hCG muy alta: pensar en enfermedad trofoblástica gestacional antes que en aborto o gemelar.",
+      "trap": "Atribuir la ausencia de frecuencia cardíaca fetal y la altura uterina aumentada solo a un aborto en curso, sin considerar la mola hidatidiforme.",
+      "cita": [
+        {
+          "donde": "Enfermedad Trofoblástica Gestacional, Manifestaciones clínicas",
+          "texto": "Las pacientes con enfermedad del trofoblasto refieren atraso menstrual y cursaban con un embarazo normal."
+        },
+        {
+          "donde": "Enfermedad Trofoblástica Gestacional, Manifestaciones clínicas",
+          "texto": "Sangrado vaginal, altura uterina mayor que la esperada para la edad gestacional, ausencia de frecuencia cardíaca fetal, hiperémesis gravídica, crecimiento quístico de los ovarios, niveles anormalmente alto de Beta HCG, preeclampsia de inicio precoz."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: una amenaza de aborto no explica la altura uterina mayor que la esperada ni la β-hCG anormalmente alta.",
+        "No: un embarazo gemelar no explica la ausencia de frecuencia cardíaca fetal ni la β-hCG tan elevada.",
+        "Correcta: sangrado, altura uterina mayor que la esperada, ausencia de FCF, hiperémesis y β-hCG muy alta son las manifestaciones típicas de la enfermedad trofoblástica gestacional.",
+        "No: la placenta previa oclusiva no se diagnostica a las 14 semanas por este cuadro clínico."
+      ]
+    },
+    {
+      "id": "gin-c61",
+      "topic": "Obstetricia · Insuficiencia cervical",
+      "difficulty": "residencia",
+      "src": "acog_cerclaje142",
+      "vignette": "Mujer de 29 años cuyo embarazo anterior terminó a las 20 semanas con <span class='hy'>dilatación cervical indolora y expulsión del embarazo, sin contracciones, sangrado ni ruptura de membranas</span>. En el embarazo actual, a las 20 semanas, la ecografía transvaginal muestra una longitud cervical de 22 mm, sin otros hallazgos. ¿Cuál enunciado es correcto respecto al diagnóstico de insuficiencia cervical?",
+      "options": [
+        "El hallazgo ecográfico aislado de cuello corto en el segundo trimestre es suficiente por sí mismo para diagnosticar la insuficiencia cervical, sin ningún antecedente obstétrico adicional",
+        "El diagnóstico se basa en el antecedente de dilatación cervical indolora con expulsión del embarazo en el segundo trimestre, sin contracciones ni trabajo de parto",
+        "El diagnóstico requiere confirmar la ruptura prematura de membranas ocurrida durante el episodio índice de pérdida del embarazo",
+        "El diagnóstico exige documentar contracciones uterinas regulares y progresivas antes de la expulsión fetal ocurrida en el episodio previo"
+      ],
+      "correct": 1,
+      "whyCorrect": "La insuficiencia cervical se define por la incapacidad del cuello para retener el embarazo en el segundo trimestre, en ausencia de contracciones o trabajo de parto. Su diagnóstico es clínico y se basa en el antecedente de dilatación cervical indolora con expulsión del embarazo en el segundo trimestre (típicamente antes de las 24 semanas), sin contracciones ni trabajo de parto y sin otra causa evidente; el cuello corto por ecografía en el segundo trimestre no es, por sí solo, suficiente para el diagnóstico.",
+      "pearl": "Cuello corto por ecografía en el segundo trimestre: se asocia a mayor riesgo de parto pretérmino, pero no basta por sí solo para diagnosticar insuficiencia cervical.",
+      "trap": "Diagnosticar insuficiencia cervical solo por el hallazgo ecográfico de cuello corto, sin el antecedente clínico de dilatación indolora con expulsión del embarazo.",
+      "cita": [
+        {
+          "donde": "Background, Definition",
+          "texto": "The term cervical insufficiency is used to describe the inability of the uterine cervix to retain a pregnancy in the absence of the signs and symptoms of clinical contractions, or labor, or both in the second trimester."
+        },
+        {
+          "donde": "Background, Diagnosis",
+          "texto": "Diagnosis is based on a history of painless cervical dilation after the first trimester with subsequent expulsion of the pregnancy in the second trimester, typically before 24 weeks of gestation, without contractions or labor and in the absence of other clear pathology (eg, bleeding, infection, ruptured membranes)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cuello corto aislado por ecografía no es suficiente para el diagnóstico de insuficiencia cervical.",
+        "Correcta: el diagnóstico es clínico, con el antecedente de dilatación indolora y expulsión del embarazo en el segundo trimestre, sin contracciones ni trabajo de parto y sin otra causa evidente.",
+        "No: la definición exige, al contrario, la ausencia de otra causa clara como la ruptura de membranas.",
+        "No: la insuficiencia cervical se define precisamente por la ausencia de contracciones o trabajo de parto."
+      ]
+    },
+    {
+      "id": "gin-c62",
+      "topic": "Obstetricia · Espectro de acretismo placentario",
+      "difficulty": "residencia",
+      "src": "rcog_pp",
+      "vignette": "Gestante de 24 semanas con antecedente de una cesárea previa. En la ecografía morfológica de rutina del segundo trimestre se encuentra <span class='hy'>placenta de localización anterior baja</span>. ¿Cuál es la conducta indicada según el RCOG?",
+      "options": [
+        "Repetir la ecografía solo si en adelante aparece sangrado vaginal",
+        "Realizar tamizaje específico para espectro de acretismo placentario, dado el antecedente de cesárea y el hallazgo placentario",
+        "Diferir cualquier estudio adicional hasta el tercer trimestre tardío",
+        "Indicar resonancia magnética de rutina en lugar de la ecografía para toda paciente con antecedente de cesárea, por ser más sensible para el diagnóstico"
+      ],
+      "correct": 1,
+      "whyCorrect": "Toda mujer con antecedente de cesárea previa en quien la ecografía morfológica del segundo trimestre muestra una placenta de localización anterior baja o placenta previa debe ser específicamente tamizada para espectro de acretismo placentario, sin esperar a que aparezcan síntomas ni diferir el estudio al tercer trimestre.",
+      "pearl": "Cesárea previa + placenta anterior baja o previa en la ecografía del segundo trimestre: tamizaje específico para acretismo placentario, no una conducta expectante.",
+      "trap": "Posponer el tamizaje de acretismo placentario hasta que aparezca sangrado o hasta el tercer trimestre, en vez de iniciarlo desde el hallazgo en la ecografía morfológica.",
+      "cita": [
+        {
+          "donde": "Screening and diagnosis of placenta accreta spectrum",
+          "texto": "Women with a history of previous caesarean section seen to have an anterior low-lying placenta or placenta praevia at the routine fetal anomaly scan should be specifically screened for placenta accreta spectrum."
+        },
+        {
+          "donde": "Screening and diagnosis of placenta accreta spectrum",
+          "texto": "Clinicians should be aware that the diagnostic value of MRI and ultrasound imaging in detecting placenta accreta spectrum is similar when performed by experts."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el tamizaje se inicia con el hallazgo ecográfico y el antecedente de cesárea, sin esperar al sangrado.",
+        "Correcta: cesárea previa con placenta anterior baja o previa en la ecografía del segundo trimestre obliga a un tamizaje específico de acretismo placentario.",
+        "No: el tamizaje no se difiere al tercer trimestre tardío; se inicia desde el hallazgo en la ecografía morfológica.",
+        "No: la resonancia y la ecografía tienen un valor diagnóstico similar cuando las realizan expertos; no se indica la resonancia de rutina en lugar de la ecografía."
+      ]
     }
   ],
   "fichas": [
