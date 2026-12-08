@@ -5,7 +5,7 @@ function renderProg(){
   // Antes del diagnóstico el análisis por área y tipo no dice mucho: se abre al terminarlo.
   const hecho = diagHecho();
   $("#progDiag").innerHTML = (hecho ? "" : `<div class="card">${diagCandadoHTML("El análisis por área y por tipo de pregunta")}</div>`)
-    + (modoPrueba() ? `<p class="xs" style="margin:0;color:var(--warn)">🧪 Modo de prueba activo en este dispositivo (sin candados del diagnóstico). <button class="linkbtn" id="progPruebaOff">Apagarlo</button></p>` : "");
+    + (modoPrueba() ? `<div class="warnbox small">🧪 Modo de prueba activo en este dispositivo (sin candados del diagnóstico). <button class="linkbtn" id="progPruebaOff">Apagarlo</button></div>` : "");
   document.querySelectorAll("#v-prog .progdet").forEach(e => e.hidden = !hecho);
   $("#progPruebaOff") && ($("#progPruebaOff").onclick = () => { setModoPrueba(false); toast("Modo de prueba apagado"); renderProg(); });
   const days=Object.values(S.log), tot=days.reduce((a,l)=>a+l.sec,0), q=days.reduce((a,l)=>a+l.q,0), ok=days.reduce((a,l)=>a+l.ok,0);
@@ -28,12 +28,12 @@ function renderProg(){
     domEspCard.innerHTML = `<h3 style="font-size:16px">Dominio por especialidad</h3><p class="muted xs" style="margin:4px 0 0">% de aciertos en casos clínicos. Gris = aún sin datos. Toca un área para practicarla.</p><div class="bars" id="bars"></div>`;
     $("#bars").innerHTML = ESPS().filter(s => esBasica(s) || (st[s] && st[s].n)).map(s=>{ const x=st[s], p=x.n?Math.round(x.ok/x.n*100):null;
       const col = p==null?"var(--border)":p>=70?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";
-      return `<button class="bar barbtn" data-bspec="${s}"><span>${s}</span><div class="track"><i style="width:${p??100}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
+      return `<button class="bar barbtn" data-bspec="${s}"><span>${s}</span><div class="track"><i style="width:${p??0}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
     document.querySelectorAll("[data-bspec]").forEach(b=>b.onclick=()=>{ const sp = b.dataset.bspec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });
   }
   const ts = tipoStats();
   $("#tipoBars").innerHTML = FOCUS.slice(1).map(f=>{ const x = ts[f.k], p = pct(x), col = p==null?"var(--border)":p>=70?"var(--ok)":p>=50?"var(--warn)":"var(--bad)";
-    return `<button class="bar barbtn" data-btipo="${f.k}"><span>${esc(f.t)}${focusOf().k===f.k?" 🎯":""}</span><div class="track"><i style="width:${p??100}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
+    return `<button class="bar barbtn" data-btipo="${f.k}"><span>${esc(f.t)}${focusOf().k===f.k?" 🎯":""}</span><div class="track"><i style="width:${p??0}%;background:${col}"></i></div><b style="text-align:right">${p==null?"—":p+"%"}</b></button>`; }).join("");
   document.querySelectorAll("[data-btipo]").forEach(b=>b.onclick=()=>{ elegirEnfoque(b.dataset.btipo); save(); toast("Enfoque: " + focusOf().t); renderProg(); });
   const cells=[]; const now=new Date();
   for(let i=34;i>=0;i--){ const d=new Date(now.getTime()-i*DAY), m=(S.log[todayKey(d)]?.sec||0)/60;
