@@ -5491,6 +5491,74 @@ MP_CONTENIDO.agregar({
         "No: no existe ese umbral; precisamente la CAD en el embarazo puede ocurrir con glucemias bajas o moderadas.",
         "No: el vómito persistente es un signo de alarma que debe hacer sospechar CAD en el embarazo, no un hallazgo que la descarte."
       ]
+    },
+    {
+      "id": "mi-c147",
+      "topic": "Endocrinología · Diabetes mellitus tipo 2: elección del tratamiento farmacológico inicial",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un hombre de 48 años con diabetes mellitus tipo 2 de diagnóstico reciente inicia tratamiento farmacológico. <span class='hy'>No tiene enfermedad aterosclerótica, insuficiencia cardíaca ni enfermedad renal crónica establecidas</span>. ¿Cuál de las siguientes opciones describe mejor el abordaje inicial recomendado?",
+      "options": [
+        "Metformina, por ser eficaz, segura, económica y ampliamente disponible",
+        "Un iSGLT2 o un GLP-1RA de entrada, independientemente del control glucémico, por su beneficio cardiorrenal",
+        "Insulina basal desde el diagnóstico, reservando los antidiabéticos orales para una segunda línea",
+        "Una sulfonilurea de primera línea, por su rapidez para alcanzar la meta de HbA1c, a pesar del riesgo de hipoglucemia"
+      ],
+      "correct": 0,
+      "whyCorrect": "En ausencia de ASCVD, insuficiencia cardíaca o ERC establecidas, la metformina sigue siendo el fármaco históricamente usado como primera línea: es eficaz, segura, económica y ampliamente disponible.",
+      "pearl": "Sin comorbilidad cardiorrenal establecida, la elección inicial se guía por decisión compartida, costo y riesgo de hipoglucemia; la metformina conserva ese papel histórico por su perfil de eficacia y seguridad.",
+      "trap": "Indicar un iSGLT2 o GLP-1RA «independientemente del control glucémico» en todo paciente con diabetes tipo 2: esa indicación aplica cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este caso.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Choice of Glucose-Lowering Therapy",
+          "texto": "...metformin is a commonly used medication that historically has been the first-line treatment for type 2 diabetes... is effective and safe, is inexpensive and widely available."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.6",
+          "texto": "Consider combination therapy in adults with type 2 diabetes for initial treatment to shorten time to attainment of individualized glycemic goals."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: sin comorbilidad cardiorrenal establecida, la metformina conserva su papel histórico por ser eficaz, segura, económica y disponible.",
+        "No: el uso de iSGLT2/GLP-1RA independiente del control glucémico se recomienda cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este paciente.",
+        "No: la insulina basal no es el tratamiento inicial habitual en este escenario; se reserva para otras indicaciones.",
+        "No: las sulfonilureas no son la opción inicial preferida, precisamente por su mayor riesgo de hipoglucemia."
+      ]
+    },
+    {
+      "id": "mi-c148",
+      "topic": "Endocrinología · Diabetes mellitus tipo 2: tratamiento en enfermedad renal crónica",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Una mujer de 63 años con diabetes mellitus tipo 2 tiene una tasa de filtración glomerular estimada de 45 mL/min/1.73 m² y albuminuria. <span class='hy'>Su HbA1c actual está dentro de la meta individualizada</span>. ¿Cuál es la conducta recomendada sobre el tratamiento farmacológico para la glucosa?",
+      "options": [
+        "Debe incluirse un iSGLT2 o un GLP-1RA con beneficio demostrado, sin importar la cifra de HbA1c",
+        "No requiere ajuste del tratamiento mientras la HbA1c esté en la meta individualizada",
+        "Debe suspenderse cualquier antidiabético y tratarse únicamente con medidas no farmacológicas",
+        "Debe iniciarse una sulfonilurea para reforzar el control glucémico antes de valorar otras opciones farmacológicas"
+      ],
+      "correct": 0,
+      "whyCorrect": "En personas con ERC (TFGe 20-60 mL/min/1.73 m² y/o albuminuria), debe usarse un iSGLT2 o un GLP-1RA con beneficio demostrado en esta población, tanto para el control glucémico como para enlentecer la progresión de la ERC y reducir eventos cardiovasculares, independientemente de la cifra de HbA1c.",
+      "pearl": "En la ERC, el iSGLT2 o el GLP-1RA se indican por su beneficio cardiorrenal, no solo por el control glucémico: se mantienen aunque la HbA1c ya esté en la meta.",
+      "trap": "Pensar que una HbA1c en meta significa que no hace falta ajustar el tratamiento: el beneficio cardiorrenal de estos fármacos en la ERC es independiente del control glucémico.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.10",
+          "texto": "...an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit in this population should be used... for both glycemic management and for slowing progression of CKD and reduction in cardiovascular events."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Glucose-Lowering Therapy for People With Cardiovascular Disease or Risk Factors",
+          "texto": "an SGLT2 inhibitor and/or GLP-1 RA with demonstrated cardiovascular benefit... is recommended independent of A1C, with or without metformin use."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en la ERC, el iSGLT2 o el GLP-1RA con beneficio demostrado se usan independientemente de la cifra de HbA1c, por su beneficio cardiorrenal.",
+        "No: el beneficio cardiorrenal de estos fármacos en la ERC es independiente de que la HbA1c ya esté en la meta.",
+        "No: suspender el tratamiento farmacológico no es la conducta recomendada en la ERC con diabetes.",
+        "No: las sulfonilureas no son la opción preferida en la ERC; los preferidos son el iSGLT2 y el GLP-1RA."
+      ]
     }
   ],
   "fichas": [
