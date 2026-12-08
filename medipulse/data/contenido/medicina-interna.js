@@ -6265,6 +6265,104 @@ MP_CONTENIDO.agregar({
         "No: no existe un umbral de 'después de un primer embarazo' que haga segura la indicación del ácido valproico como primera opción en una mujer en edad fértil.",
         "Correcta: dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual asociado al ácido valproico, debe evitarse como primera opción en mujeres en edad fértil y discutirse alternativas terapéuticas."
       ]
+    },
+    {
+      "id": "mi-c174",
+      "topic": "Medicina del Deporte · Conmoción cerebral: retorno gradual al deporte",
+      "difficulty": "residencia",
+      "src": "freund_rts25",
+      "vignette": "Deportista con conmoción cerebral relacionada con el deporte, ya asintomático en reposo, inicia el protocolo de retorno gradual al deporte (RTS). <span class='hy'>Durante el paso 3 (ejercicios específicos del deporte) presenta nuevamente síntomas relacionados con la conmoción</span>. ¿Cuál es la conducta correcta según este protocolo?",
+      "options": [
+        "Continuar en el paso 3 al día siguiente, sin retroceder a un paso previo",
+        "Avanzar directamente al paso 4, ya que los síntomas en el paso 3 no limitan la progresión",
+        "Retornar al paso 3 y repetirlo una vez haya resolución completa de los síntomas",
+        "Suspender el protocolo de forma indefinida ante cualquier recurrencia de síntomas en cualquier paso"
+      ],
+      "correct": 2,
+      "whyCorrect": "El protocolo de retorno gradual al deporte exige la resolución completa de los síntomas, de los hallazgos clínicos relacionados con la conmoción y de las alteraciones de la función cognitiva antes de avanzar al paso 4; si aparecen síntomas durante los pasos 4 a 6 se debe retornar al paso 3, y un mínimo de 24 horas debe transcurrir entre cada paso.",
+      "pearl": "RTS tras conmoción: 6 pasos, mínimo 24 horas entre cada uno. Para progresar más allá del paso 3 el deportista debe estar asintomático, con función cognitiva restaurada y sin otros hallazgos clínicos relacionados con la conmoción actual.",
+      "trap": "Avanzar al siguiente paso del protocolo pese a la recurrencia de síntomas, o suspender el protocolo de forma indefinida en vez de retornar al paso previo tras la resolución completa.",
+      "cita": [
+        {
+          "donde": "Elite Figure Skaters Return to Sport Strategy Following Sports-Related Concussion (Freund B, Mohney G)",
+          "texto": "The RTS framework outlined by the CISG is a graduated stepwise strategy that involves six steps, and a minimum of 24 hours must occur between each step. [...] There should be a full resolution of symptoms, concussion-related clinical findings, and abnormalities in cognitive function, both at rest and with activity, before progressing to Step 4. If concussion-related symptoms arise during Steps 4-6, they should return to Step 3."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: ante síntomas en el paso 3, el protocolo exige resolución completa antes de repetirlo, no continuar sin cambios al día siguiente.",
+        "No: los síntomas en el paso 3 sí limitan la progresión; no se puede avanzar al paso 4 sin resolución completa.",
+        "Correcta: se retorna al paso 3 y se repite una vez haya resolución completa de los síntomas, los hallazgos clínicos y la función cognitiva.",
+        "No: el protocolo no exige una suspensión indefinida; exige resolución completa de los síntomas antes de repetir el paso correspondiente."
+      ]
+    },
+    {
+      "id": "mi-c175",
+      "topic": "Medicina del Deporte · Golpe de calor por ejercicio: tratamiento de primera línea",
+      "difficulty": "residencia",
+      "src": "hosokawa_ehs21",
+      "vignette": "Corredor que colapsa durante una competencia en un día de alta temperatura ambiental. En la carpa médica se documenta <span class='hy'>temperatura rectal de 41 °C con confusión y comportamiento irracional</span>. ¿Cuál es el tratamiento de primera línea mientras se organiza el traslado hospitalario?",
+      "options": [
+        "Administrar antipiréticos por vía oral y trasladar de inmediato al hospital, sin realizar ninguna otra intervención adicional en el sitio",
+        "Colocar compresas frías solo en el cuello, las axilas y la ingle, sin inmersión corporal completa en el sitio",
+        "Observación en la carpa médica sin ningún enfriamiento activo hasta que llegue el traslado hospitalario correspondiente",
+        "Enfriamiento corporal total mediante inmersión en agua fría en el sitio, hasta que la temperatura rectal descienda por debajo de 39 °C"
+      ],
+      "correct": 3,
+      "whyCorrect": "El golpe de calor por ejercicio se define por hipertermia inducida por el ejercicio (generalmente ≥40,5 °C de temperatura central) con disfunción del sistema nervioso central; el tratamiento de primera línea es el enfriamiento corporal total mediante inmersión en agua fría en el sitio, continuado hasta que la temperatura rectal esté por debajo de 39 °C, antes del traslado hospitalario.",
+      "pearl": "Golpe de calor por ejercicio: temperatura central ≥40,5 °C + disfunción del SNC. Tratamiento de primera línea: inmersión corporal total en agua fría in situ, hasta temperatura rectal <39 °C.",
+      "trap": "Retrasar el enfriamiento activo in situ a la espera del traslado hospitalario, o usar solo compresas frías localizadas en vez de la inmersión corporal completa.",
+      "cita": [
+        {
+          "donde": "Prehospital management of exertional heat stroke at sports competitions (Hosokawa Y, Racinais S, Akama T, et al.)",
+          "texto": "Exertional heat stroke (EHS) is an emergency condition that is defined by exercise-induced hyperthermia (generally ≥40.5°C core body temperature) associated with central nervous system (CNS) dysfunction (eg, disorientation, confusion, aggressiveness, hysteria, delirium, altered consciousness and irrational behaviour)."
+        },
+        {
+          "donde": "Prehospital management of exertional heat stroke at sports competitions (Hosokawa Y, Racinais S, Akama T, et al.)",
+          "texto": "After EHS is diagnosed, the athlete must be cooled on-site until the rectal temperature is below 39°C."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: los antipiréticos orales no son el tratamiento de primera línea del golpe de calor; se requiere enfriamiento corporal activo e inmediato.",
+        "No: el enfriamiento localizado no sustituye la inmersión corporal total, que es el método recomendado en el sitio.",
+        "No: la observación sin enfriamiento activo retrasa un tratamiento que debe iniciarse de inmediato en el sitio.",
+        "Correcta: la inmersión corporal total en agua fría en el sitio, hasta temperatura rectal menor de 39 °C, es el tratamiento de primera línea."
+      ]
+    },
+    {
+      "id": "mi-c176",
+      "topic": "Medicina del Deporte · Hiponatremia asociada al ejercicio",
+      "difficulty": "residencia",
+      "src": "khodaee_eah13",
+      "vignette": "Ciclista de montaña de ultradistancia consulta por sed intensa al terminar una carrera de 100 millas. Los laboratorios muestran <span class='hy'>sodio sérico de 116 mEq/L</span>, con confusión leve y ansiedad, sin convulsiones. ¿Cuál es el tratamiento de elección para esta hiponatremia aguda?",
+      "options": [
+        "Restricción hídrica estricta, sin ninguna reposición de sodio por vía intravenosa en este momento",
+        "Solución salina isotónica (0,9%) exclusivamente, evitando por completo cualquier solución hipertónica en este caso",
+        "Furosemida intravenosa para favorecer la excreción renal de agua libre de forma aislada",
+        "Solución salina hipertónica (3%), sin el riesgo de desmielinización osmótica propio de la hiponatremia crónica"
+      ],
+      "correct": 3,
+      "whyCorrect": "El factor etiológico principal de la hiponatremia asociada al ejercicio es el consumo de líquidos en exceso respecto a las pérdidas durante el esfuerzo prolongado; el tratamiento de elección de esta forma dilucional es la administración pronta de solución salina hipertónica (no isotónica), sin el riesgo de desmielinización osmótica, porque se trata de una hiponatremia aguda.",
+      "pearl": "Hiponatremia asociada al ejercicio: por sobrehidratación en esfuerzo prolongado. Al ser aguda, se trata con solución salina hipertónica al 3%, sin el riesgo de desmielinización osmótica que sí aplica a la hiponatremia crónica.",
+      "trap": "Tratarla como una hiponatremia crónica (corrección lenta por riesgo de desmielinización osmótica) o con restricción hídrica aislada, en vez de la solución salina hipertónica pronta que corresponde a esta hiponatremia aguda.",
+      "cita": [
+        {
+          "donde": "Exercise-Associated Hyponatremia in an Ultra-Endurance Mountain Biker (Khodaee M, Luyten D, Hew-Butler T)",
+          "texto": "The primary etiologic factor in EAH is fluid consumption in excess of fluid losses in prolonged exertion."
+        },
+        {
+          "donde": "Exercise-Associated Hyponatremia in an Ultra-Endurance Mountain Biker (Khodaee M, Luyten D, Hew-Butler T)",
+          "texto": "The treatment of choice for dilutional EAH is prompt administration of hypertonic—not isotonic—saline without risk of osmotic demyelination because EAH is an acute hyponatremia."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la restricción hídrica aislada no es el tratamiento de elección de esta hiponatremia aguda sintomática.",
+        "No: la solución hipertónica, no la isotónica, es el tratamiento de elección de la hiponatremia dilucional aguda por ejercicio.",
+        "No: la furosemida no es el tratamiento descrito para esta hiponatremia dilucional aguda asociada al ejercicio.",
+        "Correcta: la solución salina hipertónica al 3% es el tratamiento de elección, sin el riesgo de desmielinización osmótica propio de la corrección de una hiponatremia crónica."
+      ]
     }
   ],
   "fichas": [
