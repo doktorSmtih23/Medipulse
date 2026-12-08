@@ -5991,6 +5991,186 @@ MP_CONTENIDO.agregar({
         "No: la técnica ultrasensible no cambia el umbral de respuesta adecuada definido para cada antiviral.",
         "No: el umbral de respuesta virológica no depende del estado HBeAg del paciente."
       ]
+    },
+    {
+      "id": "mi-c165",
+      "topic": "Neurología · Trauma craneoencefálico: clasificación por severidad y transferencia",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico que llega a un centro sin neurocirugía ni neuroimagen avanzada, con Glasgow de <span class='hy'>10/15</span> tras la reanimación inicial. ¿Cuál es la conducta indicada según la clasificación de severidad?",
+      "options": [
+        "Observación en el centro actual, ya que el Glasgow es mayor de 8",
+        "Manejo ambulatorio con control por consulta externa en 48 horas",
+        "Transferencia inmediata a un hospital de alto nivel con acceso a neuroimagen y neurocirugía",
+        "Solo requiere transferencia si aparece deterioro neurológico adicional durante la observación en urgencias"
+      ],
+      "correct": 2,
+      "whyCorrect": "Un Glasgow de 10 corresponde a un trauma craneoencefálico moderado (GCS 3-12 incluye moderado y severo); se recomienda que estos pacientes sean trasladados de inmediato a hospitales de alto nivel con acceso a neuroimagen y neurocirugía, sin esperar deterioro adicional.",
+      "pearl": "TEC moderado a severo (GCS 3-12): transferencia inmediata a centro con neuroimagen y neurocirugía disponibles.",
+      "trap": "Esperar a que el paciente se deteriore más, o asumir que un Glasgow mayor de 8 permite manejo local sin neuroimagen ni neurocirugía.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 2",
+          "texto": "It is recommended that patients with moderate to severe TBI (GCS 3-12) should be transferred immediately to high-level care hospitals with access to neuroimaging and neurosurgery."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: un Glasgow de 10 corresponde a TEC moderado (GCS 3-12), que requiere transferencia inmediata, no observación local.",
+        "No: el manejo ambulatorio no es apropiado para un trauma craneoencefálico moderado.",
+        "Correcta: el TEC moderado a severo (GCS 3-12) se transfiere de inmediato a un centro con neuroimagen y neurocirugía.",
+        "No: la transferencia se recomienda de inmediato por la severidad actual, no solo si aparece deterioro adicional."
+      ]
+    },
+    {
+      "id": "mi-c166",
+      "topic": "Neurología · Trauma craneoencefálico leve: criterios de transferencia",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente de 65 años, anticoagulado con warfarina, que sufre una caída y consulta con Glasgow 15/15, sin déficit neurológico focal ni vómito. <span class='hy'>¿Amerita evaluación en un centro con acceso a neuroimagen y neurocirugía</span>, a pesar del Glasgow normal?",
+      "options": [
+        "No, porque un Glasgow de 15 sin déficit neurológico focal descarta por completo la necesidad de evaluación con neuroimagen",
+        "No, salvo que aparezcan cefalea intensa o vómito en las próximas horas",
+        "Sí, pero solo si además presenta amnesia retrógrada mayor de 30 minutos",
+        "Sí, porque la edad mayor de 60 años y el uso de anticoagulantes son criterios de referencia en el TEC leve"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el trauma craneoencefálico leve (GCS 13-15), la edad mayor de 60 años y el uso de anticoagulantes, antiagregantes o coagulopatías conocidas son, cada uno por separado, criterios suficientes para referir al paciente a una institución con acceso a neuroimagen y neurocirugía, aunque el Glasgow sea normal y no haya déficit focal.",
+      "pearl": "TEC leve (GCS 13-15) con edad >60 años O uso de anticoagulantes: cada criterio, por sí solo, obliga a referir para neuroimagen, aunque el Glasgow sea 15.",
+      "trap": "Asumir que un Glasgow de 15 sin déficit focal descarta la necesidad de evaluación con neuroimagen, ignorando otros criterios de riesgo independientes como la edad o la anticoagulación.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 2",
+          "texto": "It is recommended that patients with mild TBI (GCS 13-15) who present one or more of the following criteria be referred for evaluation at an institution that has access to neuroimaging and neurosurgery: ... Age >60 years ... Use of anticoagulants, antiplatelet drugs or known coagulopathies"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: un Glasgow de 15 sin déficit focal no descarta la necesidad de referencia; la edad y la anticoagulación son criterios independientes y suficientes.",
+        "No: la referencia no depende de esperar la aparición de síntomas adicionales; los criterios de edad y anticoagulación ya están presentes.",
+        "No: la amnesia retrógrada mayor de 30 minutos es otro criterio independiente, no un requisito adicional para que la edad o la anticoagulación ameriten referencia.",
+        "Correcta: la edad mayor de 60 años y el uso de anticoagulantes son, cada uno, criterios suficientes para referir a este paciente con TEC leve."
+      ]
+    },
+    {
+      "id": "mi-c167",
+      "topic": "Neurología · Trauma craneoencefálico severo: metas de PIC y presión de perfusión cerebral",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico severo, con monitoreo invasivo de presión intracraneana (PIC) en la unidad de cuidados intensivos. <span class='hy'>¿Cuáles son las metas neuroprotectoras de PIC y de presión de perfusión cerebral (PPC)</span> recomendadas?",
+      "options": [
+        "PIC menor de 15 mmHg; PPC mayor de 90 mmHg en todos los pacientes",
+        "PIC menor de 30 mmHg; PPC entre 40 y 50 mmHg",
+        "PIC menor de 22 mmHg; PPC entre 60 y 70 mmHg, ajustada según el estado de autorregulación",
+        "PIC sin un umbral definido; solo se sigue la PPC, que debe mantenerse sobre 100 mmHg en todo momento"
+      ],
+      "correct": 2,
+      "whyCorrect": "Las metas neuroprotectoras recomendadas son mantener la PIC por debajo de 22 mmHg (o reducirla aún más si hay un patrón de onda de PIC anormal) y una PPC entre 60 y 70 mmHg, que varía según el estado de autorregulación del paciente.",
+      "pearl": "Metas neuroprotectoras en TEC severo: PIC <22 mmHg; PPC 60-70 mmHg según el estado de autorregulación.",
+      "trap": "Fijar un umbral de PIC o PPC distinto de 22 mmHg y 60-70 mmHg, o pensar que la PPC no depende del estado de autorregulación del paciente.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 12 (metas neuroprotectoras)",
+          "texto": "ICP should be maintained at <22 mmHg, or further reduced if abnormal ICP waveform patterns are observed ... CPP between 60 and 70 mmHg and varies according to autoregulatory status"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: ni el umbral de PIC ni el de PPC mencionados corresponden a las metas recomendadas.",
+        "No: estos umbrales de PIC y PPC no corresponden a las metas neuroprotectoras recomendadas.",
+        "Correcta: la meta es PIC menor de 22 mmHg y PPC entre 60 y 70 mmHg, ajustada según el estado de autorregulación.",
+        "No: sí existe un umbral definido de PIC (menor de 22 mmHg), y la meta de PPC es 60-70 mmHg, no mayor de 100 mmHg."
+      ]
+    },
+    {
+      "id": "mi-c168",
+      "topic": "Neurología · Trauma craneoencefálico: osmoterapia con solución salina hipertónica",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico e hipertensión endocraneana en quien se decide iniciar osmoterapia con solución salina hipertónica al 3%. <span class='hy'>¿Qué dosis corresponde</span>?",
+      "options": [
+        "0.5-1 mL/kg",
+        "2 mL/kg",
+        "4-5 mL/kg",
+        "10-15 mL/kg"
+      ],
+      "correct": 2,
+      "whyCorrect": "Para la solución salina hipertónica al 3%, la dosis recomendada es de 4-5 mL/kg; a mayor concentración, la dosis por kilogramo es menor (3-4 mL/kg para el 5% y 2 mL/kg para el 7.5%).",
+      "pearl": "Solución salina hipertónica: 3% → 4-5 mL/kg; 5% → 3-4 mL/kg; 7.5% → 2 mL/kg (a mayor concentración, menor volumen por kilogramo).",
+      "trap": "Aplicar la dosis de una concentración distinta de solución salina hipertónica (por ejemplo, la del 7.5%) al preparar la del 3%.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 8",
+          "texto": "Recommended HTS Preparations ... Concentration 3% ... Dose 4-5 mL/kg"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esa dosis es insuficiente para lograr el efecto osmótico esperado con la solución al 3%.",
+        "No: 2 mL/kg corresponde a la concentración del 7.5%, no a la del 3%.",
+        "Correcta: la dosis de solución salina hipertónica al 3% es de 4-5 mL/kg.",
+        "No: esa dosis excede ampliamente la recomendada para cualquier concentración de solución salina hipertónica."
+      ]
+    },
+    {
+      "id": "mi-c169",
+      "topic": "Neurología · Trauma craneoencefálico: profilaxis anticonvulsiva temprana",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico severo que ingresa a la unidad de cuidados intensivos sin crisis convulsivas hasta el momento. <span class='hy'>¿Está indicada la profilaxis anticonvulsiva temprana</span> y, de ser así, por cuánto tiempo?",
+      "options": [
+        "No está indicada, ya que no ha presentado ninguna crisis convulsiva",
+        "Sí, pero solo con fenitoína, mantenida de forma indefinida",
+        "Sí, con levetiracetam en monoterapia, mantenida durante 6 meses",
+        "Sí, con levetiracetam o fenitoína, mantenida durante 7 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "El trauma craneoencefálico severo es, por sí solo, un criterio para iniciar profilaxis anticonvulsiva temprana (sin necesidad de que haya ocurrido una crisis previa), con levetiracetam o fenitoína, y esta profilaxis se mantiene durante 7 días.",
+      "pearl": "TEC severo: profilaxis anticonvulsiva temprana con levetiracetam o fenitoína, mantenida 7 días.",
+      "trap": "Esperar a que ocurra una primera crisis convulsiva antes de iniciar la profilaxis en el trauma craneoencefálico severo, o prolongarla más allá de los 7 días indicados.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 9",
+          "texto": "Criteria for Initiating Early Anticonvulsant Prophylaxis. Prophylaxis should be maintained for 7 days. Severe TBI ... Levetiracetam: 1 g every 12 h."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el trauma craneoencefálico severo es, por sí solo, criterio para iniciar la profilaxis, sin necesidad de una crisis previa.",
+        "No: tanto levetiracetam como fenitoína son opciones válidas, y la profilaxis no se mantiene de forma indefinida.",
+        "No: la duración recomendada de la profilaxis es de 7 días, no de 6 meses.",
+        "Correcta: en el TEC severo se inicia profilaxis con levetiracetam o fenitoína, mantenida durante 7 días."
+      ]
+    },
+    {
+      "id": "mi-c170",
+      "topic": "Neurología · Trauma craneoencefálico: ventana para el ácido tranexámico",
+      "difficulty": "residencia",
+      "src": "rubiano_tec26",
+      "vignette": "Paciente con trauma craneoencefálico que ingresa a urgencias <span class='hy'>5 horas después del trauma</span>, sin haber recibido ácido tranexámico hasta el momento. ¿Es apropiado iniciarlo ahora?",
+      "options": [
+        "Sí, con el mismo esquema de bolo y mantenimiento, sin importar el tiempo transcurrido",
+        "Sí, pero solo con la dosis de mantenimiento, omitiendo el bolo inicial",
+        "No, porque el ácido tranexámico no tiene ninguna indicación aprobada en el trauma craneoencefálico, ni dentro ni fuera de cualquier ventana",
+        "No, porque el ácido tranexámico solo se recomienda dentro de las primeras 3 horas tras el trauma, y ya pasaron 5"
+      ],
+      "correct": 3,
+      "whyCorrect": "La administración de ácido tranexámico en el trauma craneoencefálico solo se recomienda dentro de las primeras 3 horas tras el trauma; a las 5 horas, fuera de esa ventana, ya no está indicado iniciarlo.",
+      "pearl": "Ácido tranexámico en TEC: solo dentro de las primeras 3 horas tras el trauma; bolo de 1 g IV seguido de infusión de mantenimiento de 1 g IV en 8 horas.",
+      "trap": "Administrar ácido tranexámico fuera de la ventana de 3 horas, o asumir que nunca está indicado en el trauma craneoencefálico cuando en realidad sí lo está dentro de esa ventana.",
+      "cita": [
+        {
+          "donde": "Consenso Colombiano de Trauma Craneoencefálico (BOOTStraP, 2ª edición), Tabla 6",
+          "texto": "Tranexamic Acid Protocol. Administration is only recommended within 3 h following trauma."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la ventana de administración está limitada a las primeras 3 horas; no se recomienda sin importar el tiempo transcurrido.",
+        "No: fuera de la ventana de 3 horas no se recomienda iniciar el protocolo, con o sin el bolo inicial.",
+        "No: el ácido tranexámico sí está indicado en el trauma craneoencefálico, siempre que se administre dentro de las primeras 3 horas.",
+        "Correcta: la administración de ácido tranexámico solo se recomienda dentro de las primeras 3 horas tras el trauma; a las 5 horas ya no está indicado iniciarlo."
+      ]
     }
   ],
   "fichas": [
