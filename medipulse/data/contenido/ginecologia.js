@@ -2054,6 +2054,108 @@ MP_CONTENIDO.agregar({
         "No: una T4 libre normal no descarta la indicación de tratar cuando la TSH supera 10 mUI/L.",
         "No: la suplementación con yodo no sustituye el tratamiento con levotiroxina indicado aquí."
       ]
+    },
+    {
+      "id": "gin-c60",
+      "topic": "Obstetricia · Enfermedad trofoblástica gestacional",
+      "difficulty": "residencia",
+      "src": "udea_gtd_garcia",
+      "vignette": "Mujer de 26 años con atraso menstrual que hasta ahora cursaba como un embarazo normal. A las 14 semanas presenta <span class='hy'>sangrado vaginal, altura uterina mayor que la esperada para la edad gestacional y ausencia de frecuencia cardíaca fetal</span>, junto con hiperémesis gravídica y una β-hCG muy por encima de lo esperado. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Amenaza de aborto incompleto con feto viable",
+        "Embarazo gemelar bicorial no diagnosticado antes de esta consulta",
+        "Enfermedad trofoblástica gestacional (mola hidatidiforme)",
+        "Placenta previa oclusiva total con sangrado activo"
+      ],
+      "correct": 2,
+      "whyCorrect": "La combinación de sangrado vaginal, altura uterina mayor que la esperada, ausencia de frecuencia cardíaca fetal, hiperémesis gravídica y β-hCG anormalmente alta corresponde a las manifestaciones clínicas típicas de la enfermedad trofoblástica gestacional (mola hidatidiforme), no a una amenaza de aborto ni a un embarazo gemelar.",
+      "pearl": "Altura uterina mayor que la esperada + ausencia de FCF + β-hCG muy alta: pensar en enfermedad trofoblástica gestacional antes que en aborto o gemelar.",
+      "trap": "Atribuir la ausencia de frecuencia cardíaca fetal y la altura uterina aumentada solo a un aborto en curso, sin considerar la mola hidatidiforme.",
+      "cita": [
+        {
+          "donde": "Enfermedad Trofoblástica Gestacional, Manifestaciones clínicas",
+          "texto": "Las pacientes con enfermedad del trofoblasto refieren atraso menstrual y cursaban con un embarazo normal."
+        },
+        {
+          "donde": "Enfermedad Trofoblástica Gestacional, Manifestaciones clínicas",
+          "texto": "Sangrado vaginal, altura uterina mayor que la esperada para la edad gestacional, ausencia de frecuencia cardíaca fetal, hiperémesis gravídica, crecimiento quístico de los ovarios, niveles anormalmente alto de Beta HCG, preeclampsia de inicio precoz."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: una amenaza de aborto no explica la altura uterina mayor que la esperada ni la β-hCG anormalmente alta.",
+        "No: un embarazo gemelar no explica la ausencia de frecuencia cardíaca fetal ni la β-hCG tan elevada.",
+        "Correcta: sangrado, altura uterina mayor que la esperada, ausencia de FCF, hiperémesis y β-hCG muy alta son las manifestaciones típicas de la enfermedad trofoblástica gestacional.",
+        "No: la placenta previa oclusiva no se diagnostica a las 14 semanas por este cuadro clínico."
+      ]
+    },
+    {
+      "id": "gin-c61",
+      "topic": "Obstetricia · Insuficiencia cervical",
+      "difficulty": "residencia",
+      "src": "acog_cerclaje142",
+      "vignette": "Mujer de 29 años cuyo embarazo anterior terminó a las 20 semanas con <span class='hy'>dilatación cervical indolora y expulsión del embarazo, sin contracciones, sangrado ni ruptura de membranas</span>. En el embarazo actual, a las 20 semanas, la ecografía transvaginal muestra una longitud cervical de 22 mm, sin otros hallazgos. ¿Cuál enunciado es correcto respecto al diagnóstico de insuficiencia cervical?",
+      "options": [
+        "El hallazgo ecográfico aislado de cuello corto en el segundo trimestre es suficiente por sí mismo para diagnosticar la insuficiencia cervical, sin ningún antecedente obstétrico adicional",
+        "El diagnóstico se basa en el antecedente de dilatación cervical indolora con expulsión del embarazo en el segundo trimestre, sin contracciones ni trabajo de parto",
+        "El diagnóstico requiere confirmar la ruptura prematura de membranas ocurrida durante el episodio índice de pérdida del embarazo",
+        "El diagnóstico exige documentar contracciones uterinas regulares y progresivas antes de la expulsión fetal ocurrida en el episodio previo"
+      ],
+      "correct": 1,
+      "whyCorrect": "La insuficiencia cervical se define por la incapacidad del cuello para retener el embarazo en el segundo trimestre, en ausencia de contracciones o trabajo de parto. Su diagnóstico es clínico y se basa en el antecedente de dilatación cervical indolora con expulsión del embarazo en el segundo trimestre (típicamente antes de las 24 semanas), sin contracciones ni trabajo de parto y sin otra causa evidente; el cuello corto por ecografía en el segundo trimestre no es, por sí solo, suficiente para el diagnóstico.",
+      "pearl": "Cuello corto por ecografía en el segundo trimestre: se asocia a mayor riesgo de parto pretérmino, pero no basta por sí solo para diagnosticar insuficiencia cervical.",
+      "trap": "Diagnosticar insuficiencia cervical solo por el hallazgo ecográfico de cuello corto, sin el antecedente clínico de dilatación indolora con expulsión del embarazo.",
+      "cita": [
+        {
+          "donde": "Background, Definition",
+          "texto": "The term cervical insufficiency is used to describe the inability of the uterine cervix to retain a pregnancy in the absence of the signs and symptoms of clinical contractions, or labor, or both in the second trimester."
+        },
+        {
+          "donde": "Background, Diagnosis",
+          "texto": "Diagnosis is based on a history of painless cervical dilation after the first trimester with subsequent expulsion of the pregnancy in the second trimester, typically before 24 weeks of gestation, without contractions or labor and in the absence of other clear pathology (eg, bleeding, infection, ruptured membranes)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cuello corto aislado por ecografía no es suficiente para el diagnóstico de insuficiencia cervical.",
+        "Correcta: el diagnóstico es clínico, con el antecedente de dilatación indolora y expulsión del embarazo en el segundo trimestre, sin contracciones ni trabajo de parto y sin otra causa evidente.",
+        "No: la definición exige, al contrario, la ausencia de otra causa clara como la ruptura de membranas.",
+        "No: la insuficiencia cervical se define precisamente por la ausencia de contracciones o trabajo de parto."
+      ]
+    },
+    {
+      "id": "gin-c62",
+      "topic": "Obstetricia · Espectro de acretismo placentario",
+      "difficulty": "residencia",
+      "src": "rcog_pp",
+      "vignette": "Gestante de 24 semanas con antecedente de una cesárea previa. En la ecografía morfológica de rutina del segundo trimestre se encuentra <span class='hy'>placenta de localización anterior baja</span>. ¿Cuál es la conducta indicada según el RCOG?",
+      "options": [
+        "Repetir la ecografía solo si en adelante aparece sangrado vaginal",
+        "Realizar tamizaje específico para espectro de acretismo placentario, dado el antecedente de cesárea y el hallazgo placentario",
+        "Diferir cualquier estudio adicional hasta el tercer trimestre tardío",
+        "Indicar resonancia magnética de rutina en lugar de la ecografía para toda paciente con antecedente de cesárea, por ser más sensible para el diagnóstico"
+      ],
+      "correct": 1,
+      "whyCorrect": "Toda mujer con antecedente de cesárea previa en quien la ecografía morfológica del segundo trimestre muestra una placenta de localización anterior baja o placenta previa debe ser específicamente tamizada para espectro de acretismo placentario, sin esperar a que aparezcan síntomas ni diferir el estudio al tercer trimestre.",
+      "pearl": "Cesárea previa + placenta anterior baja o previa en la ecografía del segundo trimestre: tamizaje específico para acretismo placentario, no una conducta expectante.",
+      "trap": "Posponer el tamizaje de acretismo placentario hasta que aparezca sangrado o hasta el tercer trimestre, en vez de iniciarlo desde el hallazgo en la ecografía morfológica.",
+      "cita": [
+        {
+          "donde": "Screening and diagnosis of placenta accreta spectrum",
+          "texto": "Women with a history of previous caesarean section seen to have an anterior low-lying placenta or placenta praevia at the routine fetal anomaly scan should be specifically screened for placenta accreta spectrum."
+        },
+        {
+          "donde": "Screening and diagnosis of placenta accreta spectrum",
+          "texto": "Clinicians should be aware that the diagnostic value of MRI and ultrasound imaging in detecting placenta accreta spectrum is similar when performed by experts."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el tamizaje se inicia con el hallazgo ecográfico y el antecedente de cesárea, sin esperar al sangrado.",
+        "Correcta: cesárea previa con placenta anterior baja o previa en la ecografía del segundo trimestre obliga a un tamizaje específico de acretismo placentario.",
+        "No: el tamizaje no se difiere al tercer trimestre tardío; se inicia desde el hallazgo en la ecografía morfológica.",
+        "No: la resonancia y la ecografía tienen un valor diagnóstico similar cuando las realizan expertos; no se indica la resonancia de rutina en lugar de la ecografía."
+      ]
     }
   ],
   "fichas": [
