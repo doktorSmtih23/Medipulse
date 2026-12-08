@@ -75,7 +75,7 @@ function estPlanHTML(s, items){
     <p class="xs muted" style="margin:0">Son ${h - d + 1} páginas. Estudiar unas ${EST_PAG_SES} páginas por sesión, con descanso entre ellas y repasando al empezar la siguiente, se recuerda más que leerlo todo de una vez. ${items.length ? "Los cortes van donde empieza un tema, para no partirlos." : "Este documento no tiene índice: el corte automático es por páginas; la IA puede cortarlo por temas."}${estNuevo.planIA && estNuevo.planIA.clave === `${s.id}:${d}:${h}` ? " Cortes propuestos por la IA." : ""}</p>
     <div class="chips" id="estNSes">${opts.map(x => `<button class="chip2${x === n ? " on" : ""}" data-nses="${x}">${x} sesiones</button>`).join("")}</div>
     <ol class="small" style="margin:0;padding-left:18px" id="estPlanLista">${plan.map(x => `<li>págs. ${x.desde}–${x.hasta}${x.titulo ? ` · ${esc(x.titulo)}` : ""}</li>`).join("")}</ol>
-    <div class="row" style="gap:6px;flex-wrap:wrap">${clave ? `<button class="btn sm ghost" id="estPlanIA">🤖 Que la IA proponga los cortes (${aiEstimateLine(Math.min(40000, (h - d + 1) * 220), {outTokens: 400})})</button>` : ""}<button class="btn sm ghost" id="estUna">Mejor todo de una vez</button></div>
+    <div class="row" style="gap:6px;flex-wrap:wrap">${clave ? `<button class="btn sm ghost" id="estPlanIA">${ICONO_IA}Que la IA proponga los cortes (${aiEstimateLine(Math.min(40000, (h - d + 1) * 220), {outTokens: 400})})</button>` : ""}<button class="btn sm ghost" id="estUna">Mejor todo de una vez</button></div>
     <div id="estPlanMsg" class="xs"></div></div>`;
 }
 function estBindPlan(box, s, items){
@@ -85,7 +85,7 @@ function estBindPlan(box, s, items){
   $("#estPlanIA") && ($("#estPlanIA").onclick = async () => {
     const bt = $("#estPlanIA"), [d, h] = estRangoNuevo(s, items); bt.disabled = true; bt.innerHTML = `<span class="spin"></span> Leyendo el documento…`;
     try { const rangos = await estPlanIA(s, d, h); estNuevo.planIA = {clave: `${s.id}:${d}:${h}`, rangos}; estNuevo.nSes = rangos.length; renderEstudio(); }
-    catch(e) { $("#estPlanMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Que la IA proponga los cortes"; }
+    catch(e) { $("#estPlanMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Que la IA proponga los cortes`; }
   });
 }
 
@@ -137,7 +137,7 @@ async function estGenPretest(a){
     const doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS), textoPag = nums.map(p => info.pages[p - 1]).join("\n");
     const r = await callForTool({light: true, label: "Pre-test de la sesión", tools: [T_PRETEST], system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Diseñas el PRE-TEST de una sesión de estudio: preguntas que el médico responde ANTES de leer, para activar lo que ya sabe y mostrarle qué buscar. Un error aquí no es grave; la pregunta fallada se aprende mejor después.
 Reglas:
-- Hasta ${EST_PRE_MAX} preguntas (menos si el texto no da para tantas), de opción múltiple con exactamente 4 opciones y una sola correcta, repartidas entre los distintos temas de estas páginas (una por tema principal cuando se pueda, sin repetir el mismo tema), sobre lo FUNDAMENTAL de cada uno: lo que cambia una conducta, un diagnóstico, un umbral o una dosis. Material: ${estTipo(a.tipo).n.replace(/^\S+\s/, "").toLowerCase()}; pregunta por ${estTipo(a.tipo).foco}.
+- Hasta ${EST_PRE_MAX} preguntas (menos si el texto no da para tantas), de opción múltiple con exactamente 4 opciones y una sola correcta, repartidas entre los distintos temas de estas páginas (una por tema principal cuando se pueda, sin repetir el mismo tema), sobre lo FUNDAMENTAL de cada uno: lo que cambia una conducta, un diagnóstico, un umbral o una dosis. Material: ${estTipo(a.tipo).n.toLowerCase()}; pregunta por ${estTipo(a.tipo).foco}.
 - Formato examen: un caso clínico breve («Mujer de 45 años con…») o una pregunta directa. Los distractores deben ser plausibles (diagnósticos o conductas vecinas), nunca absurdos.
 - NO preguntes características basales, número de pacientes ni detalles que no cambian la conclusión.
 - La respuesta correcta debe poder comprobarse SOLO con el documento: "cita" es una frase COPIADA TAL CUAL del documento que la respalda y "page" su página según las marcas [pág. N]. Si no puedes citarla, no hagas la pregunta.

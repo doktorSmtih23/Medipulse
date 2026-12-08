@@ -58,7 +58,7 @@ function renderNew(){
   const MODOS = [
     ["e", "✏️ Editar un caso", "Hazlo más difícil o a tu estilo"],
     ["h", "💎 Ficha high-yield", "Datos clave, bandera roja y trampa"],
-    ["g", "🤖 Generar desde tu PDF", "La IA de MediPulse crea casos y fichas"],
+    ["g", `${ICONO_IA}Generar desde tu PDF`, "La IA de MediPulse crea casos y fichas"],
     ["i", "📥 Pegar de otra IA", "Gemini, ChatGPT u otro banco"]];
   const activo = k => newType === k || (k === "e" && newType === "q");   // «q» (caso en blanco) vive dentro de «Editar»
   $("#newSeg").innerHTML = MODOS.map(([k, t, d]) => `<button data-nt="${k}" class="${activo(k) ? "on" : ""}"><b>${t}</b><span>${d}</span></button>`).join("");
@@ -175,7 +175,7 @@ function renderGenerarPdf(box){
   const docs = S.sources.filter(s => s.kind !== "pack").slice().sort((a, b) => (b.added || 0) - (a.added || 0));
   const clave = !!getKey();
   box.innerHTML = `<div class="stack">
-    <div><b>🤖 Casos y fichas con la IA de MediPulse</b><p class="xs muted" style="margin:4px 0 0">Elige el documento: la IA lee solo ese texto, crea casos tipo examen y fichas con la página de donde sale cada dato, y comprueba que las citas estén en el PDF. Tú revisas todo antes de guardar.</p></div>
+    <div><b>${ICONO_IA}Casos y fichas con la IA de MediPulse</b><p class="xs muted" style="margin:4px 0 0">Elige el documento: la IA lee solo ese texto, crea casos tipo examen y fichas con la página de donde sale cada dato, y comprueba que las citas estén en el PDF. Tú revisas todo antes de guardar.</p></div>
     ${clave ? "" : `<div class="note"><b>Necesitas tu clave de API de Claude</b> (se paga aparte, unos centavos de dólar por documento). <div class="row" style="gap:6px;margin-top:8px"><button class="btn sm primary" data-go="guide">Cómo conseguirla</button><button class="btn sm" data-nt2="i">📥 Sin clave: usa tu propia IA</button></div></div>`}
     ${docs.length ? `<div class="stack" style="gap:6px">${docs.map(s => docGenerarHTML(s, clave)).join("")}</div>`
       : `<p class="small muted" style="margin:0">Aún no tienes documentos. Sube un PDF (una guía, una revisión, un capítulo) y la IA arma casos y fichas a partir de él.</p>`}

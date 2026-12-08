@@ -100,11 +100,11 @@ function renderEditor(box){
       ${ED_IDEAS.filter(i => edBase.ideas.includes(i.k)).map(i => `<div class="guia small"><b>${esc(i.t)}</b><div>${esc(i.guia)}</div><button class="linkbtn xs" data-ir="${i.k}">Ir al campo →</button></div>`).join("")}
       <div class="aibox stack" style="margin-top:8px">
         <label class="fld">Instrucciones para la IA (opcional)<textarea id="edInstr" rows="2" placeholder="p. ej. «que el paciente tenga insuficiencia renal», «que parezca TEP pero sea otra cosa»">${esc(edBase.instr)}</textarea></label>
-        <button class="btn primary block" id="edIA" ${clave ? "" : "disabled"}>🤖 Hazla más difícil</button>
+        <button class="btn primary block" id="edIA" ${clave ? "" : "disabled"}>${ICONO_IA}Hazla más difícil</button>
         ${clave ? `<p class="xs muted" style="margin:0">La IA reescribe el caso con la misma respuesta correcta. Revisa lo que cambie antes de guardar.</p>` : `<p class="xs muted" style="margin:0">Requiere tu clave de API de Claude. <button class="linkbtn" data-go="guide">Cómo conseguirla</button></p>`}
         <div id="edIAMsg" class="small"></div>
       </div>
-      ${edBase.cambios ? `<div class="note pearl" style="margin-top:8px"><b>🤖 Lo que cambió la IA:</b><ul class="small" style="margin:4px 0 0;padding-left:18px">${edBase.cambios.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>` : ""}</div>
+      ${edBase.cambios ? `<div class="note pearl" style="margin-top:8px"><b>${ICONO_IA}Lo que cambió la IA:</b><ul class="small" style="margin:4px 0 0;padding-left:18px">${edBase.cambios.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>` : ""}</div>
     <div class="grid2">${specSelHTML('id="edfSpec"', v.specialty)}
       <label class="fld">Tipo de pregunta<select id="edfTipo">${FOCUS.slice(1).map(f => `<option value="${f.k}" ${v.tipo === f.k ? "selected" : ""}>${esc(f.t)}</option>`).join("")}</select></label></div>
     <label class="fld">Tema<input type="text" id="edfTopic" value="${esc(v.topic)}"></label>
@@ -116,7 +116,7 @@ function renderEditor(box){
     <div class="grid2"><label class="fld">💎 Perla<textarea id="edfPearl" rows="2">${esc(v.pearl)}</textarea></label><label class="fld">⚠️ Trampa<textarea id="edfTrap" rows="2">${esc(v.trap)}</textarea></label></div>
     ${edBase.revision ? revisionHTML(edBase.revision) : ""}
     ${edBase.confirmar ? confirmarHTML(edBase.confirmar) : `
-    <div class="row" style="gap:6px"><button class="btn primary" id="edSave">Ver mis cambios y guardar →</button><button class="btn" id="edProbar">▶ Probar mi versión</button>${clave ? `<button class="btn" id="edRev">🤖 Revisar mi versión</button>` : ""}<button class="btn ghost" id="edCancel">Cancelar</button></div>`}
+    <div class="row" style="gap:6px"><button class="btn primary" id="edSave">Ver mis cambios y guardar →</button><button class="btn" id="edProbar">▶ Probar mi versión</button>${clave ? `<button class="btn" id="edRev">${ICONO_IA}Revisar mi versión</button>` : ""}<button class="btn ghost" id="edCancel">Cancelar</button></div>`}
     <p class="small" style="margin:0;color:var(--bad)" id="edErr" role="alert"></p></div>`;
   $("#edVolver").onclick = () => { edBase = null; renderEditarCaso(box); };
   $("#edCancel") && ($("#edCancel").onclick = () => { edBase = null; renderEditarCaso(box); });
@@ -218,7 +218,7 @@ function revisarCambios(box){
 }
 function revisionHTML(r){
   const ic = {error: "🚨", ambigua: "⚖️", pista: "🙈", estilo: "✍️"};
-  return `<div class="note ${r.veredicto === "bien" ? "" : "trap"}" style="margin:0"><b>🤖 Revisión de la IA: ${r.veredicto === "bien" ? "se ve bien" : "revisa esto"}</b>
+  return `<div class="note ${r.veredicto === "bien" ? "" : "trap"}" style="margin:0"><b>${ICONO_IA}Revisión de la IA: ${r.veredicto === "bien" ? "se ve bien" : "revisa esto"}</b>
     ${r.observaciones.length ? `<ul class="small" style="margin:4px 0 0;padding-left:18px">${r.observaciones.map(o => `<li>${ic[o.tipo] || "•"} ${esc(o.texto)}</li>`).join("")}</ul>` : ""}
     <p class="xs muted" style="margin:6px 0 0">La IA puede equivocarse: verifica en la fuente lo que marque como error.</p></div>`;
 }
@@ -297,7 +297,7 @@ Español neutro, sin markdown.${focusLine()}`,
     if (edBase.ideas.includes("conducta")) edBase.v.tipo = "conducta";
     edBase.cambios = (r.cambios || []).filter(Boolean).slice(0, 5); edBase.ia = true; edBase.revision = null; edBase.confirmar = null;
     renderEditor(box); toast("La IA reescribió el caso: revísalo antes de guardar.");
-  } catch(e) { msg.innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Hazla más difícil"; }
+  } catch(e) { msg.innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Hazla más difícil`; }
 }
 async function revisarVersion(box){
   const v = edLeer(box), bt = $("#edRev");
@@ -313,5 +313,5 @@ Si no hay problemas, "veredicto" es "bien" y la lista puede quedar vacía. Máxi
       tools: [T_REVISION], label: "Revisar pregunta", user: preguntaTexto(v)}, "report_revision");
     edBase.revision = {veredicto: r.veredicto === "bien" ? "bien" : "revisar", observaciones: (r.observaciones || []).filter(o => o && o.texto).slice(0, 6)};
     renderEditor(box);
-  } catch(e) { toast(e.userMsg || e.message); bt.disabled = false; bt.textContent = "🤖 Revisar mi versión"; }
+  } catch(e) { toast(e.userMsg || e.message); bt.disabled = false; bt.innerHTML = `${ICONO_IA}Revisar mi versión`; }
 }

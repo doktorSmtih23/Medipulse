@@ -61,12 +61,12 @@ Español neutro, sin markdown.${focusLine()}`;
 
 function estRevisionMemHTML(a, b){
   const rev = b.rev, escritos = estEscritos(a, b);
-  if (!rev) return estPuedeRevisar(a, b) ? `<div class="guiabox stack" id="estRevBox"><b class="small">🤖 ¿Cómo estás entendiendo el tema?</b>
+  if (!rev) return estPuedeRevisar(a, b) ? `<div class="guiabox stack" id="estRevBox"><b class="small">${ICONO_IA}¿Cómo estás entendiendo el tema?</b>
     <p class="xs muted" style="margin:0">La IA lee lo que escribiste (tus ${escritos.length} punto${escritos.length === 1 ? "" : "s"} y respuestas) y te dice qué está bien, qué quedó a medias y qué corregir${a.src ? ", citando el documento" : ""}.</p>
-    <button class="btn sm" id="estRevMem">🤖 Revisar lo que escribí (${aiEstimateLine(a.src ? 20000 : 1500, {outTokens: 1500})})</button><div id="estRevMsg" class="small"></div></div>` : "";
+    <button class="btn sm" id="estRevMem">${ICONO_IA}Revisar lo que escribí (${aiEstimateLine(a.src ? 20000 : 1500, {outTokens: 1500})})</button><div id="estRevMsg" class="small"></div></div>` : "";
   const por = Object.fromEntries(escritos.map(x => [x.ref, x])), cuenta = k => rev.items.filter(x => x.veredicto === k).length, lis = xs => `<ul class="small" style="margin:2px 0 0;padding-left:18px">${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
   const src = a.src && S.sources.find(x => x.id === a.src), pdf = !!src && (src.kind === "pdf" || !src.kind);
-  return `<div class="guiabox stack" id="estRevBox"><b class="small">🤖 Cómo estás entendiendo el tema</b>
+  return `<div class="guiabox stack" id="estRevBox"><b class="small">${ICONO_IA}Cómo estás entendiendo el tema</b>
     <div class="xs muted">${cuenta("correcto")} correcto${cuenta("correcto") === 1 ? "" : "s"} · ${cuenta("parcial")} a medias · ${cuenta("incorrecto")} por corregir</div>
     ${rev.resumen.bien.length ? `<div><b class="small">Lo que dominas</b>${lis(rev.resumen.bien)}</div>` : ""}
     ${rev.resumen.confusiones.length ? `<div><b class="small">Confusiones</b>${lis(rev.resumen.confusiones)}</div>` : ""}
@@ -83,7 +83,7 @@ function estBindRevMem(a, b){
   $("#estRevMem") && ($("#estRevMem").onclick = async () => {
     const bt = $("#estRevMem"); bt.disabled = true; bt.innerHTML = `<span class="spin"></span> Leyendo lo que escribiste…`;
     try { await estRevMemoria(a, b); save(); if (estAct() === a && currentView === "estudio") renderEstudio(); }
-    catch(e) { $("#estRevMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Revisar lo que escribí"; }
+    catch(e) { $("#estRevMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Revisar lo que escribí`; }
   });
   document.querySelectorAll("[data-expl]").forEach(t => t.oninput = () => { const x = b.rev && b.rev.items.find(i => i.ref === t.dataset.expl); if (x) { x.expl = t.value; save(); } });
   document.querySelectorAll("[data-revpag]").forEach(x => x.onclick = e => { e.preventDefault(); openPdf(a.src, +x.dataset.revpag); });

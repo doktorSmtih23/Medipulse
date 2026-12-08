@@ -41,7 +41,7 @@ function renderHoy(){
   $("#diagBtn").hidden = s.id === "doDiag";
   $(".atajos").classList.toggle("dos", s.id === "doDiag");
   if (nuevo && !$("#bienvenida")) bienvenida();
-  $("#suggestCard").innerHTML = `<p class="sig-k">💡 Tu siguiente paso</p>
+  $("#suggestCard").innerHTML = `<p class="sig-k"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Tu siguiente paso</p>
     <button class="seguir" id="${s.id}"><span class="sig-ico" aria-hidden="true">${s.ico || "▶"}</span><span class="sig-txt"><b>${s.t}</b><small>${s.sub}</small></span><span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
     <p class="sig-por small">${s.por}</p>${s.mas ? `<div class="row" style="margin-top:8px">${s.mas}</div>` : ""}${resto}`;
   $("#doDue") && ($("#doDue").onclick = startDue);

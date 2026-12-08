@@ -430,7 +430,7 @@ function renderSrcBanner(){
   let html = "";
   const stale = [["q",S.userQ],["c",S.userC],["h",S.userH]].reduce((a,[k,arr])=>a + arr.filter(o=>o.src===s.id && o.stale && !S.hidden[k+o.id]).length, 0);
   if (stale) html += `<div class="card stack" style="border-color:var(--warn)">
-      <p class="small" style="margin:0"><b>⚠ ${stale} ítem${stale===1?"":"s"} son de la versión anterior de este PDF.</b> ${claveWeb() ? `Claude puede compararlos con las págs. ${gen.from}–${gen.to} de la versión nueva (cambia el rango en la pestaña 🤖 del taller) y proponer correcciones.` : "Revísalos, o archívalos y genera preguntas nuevas."}</p>
+      <p class="small" style="margin:0"><b>⚠ ${stale} ítem${stale===1?"":"s"} son de la versión anterior de este PDF.</b> ${claveWeb() ? `Claude puede compararlos con las págs. ${gen.from}–${gen.to} de la versión nueva (cambia el rango en la pestaña del taller) y proponer correcciones.` : "Revísalos, o archívalos y genera preguntas nuevas."}</p>
       <div class="row" style="gap:6px">${claveWeb() ? `<button class="btn primary sm" id="stRev">Revisar con IA</button>` : ""}<button class="btn sm" id="stKeep">Mantener todos</button><button class="btn ghost sm" id="stArch" style="color:var(--bad)">Archivar todos</button></div></div>`;
   if (s.replaces && SRC_BY_ID[s.replaces]) {
     const old = SRC_BY_ID[s.replaces], n = countItems(s.replaces);
