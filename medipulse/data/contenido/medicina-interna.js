@@ -5559,6 +5559,100 @@ MP_CONTENIDO.agregar({
         "No: suspender el tratamiento farmacológico no es la conducta recomendada en la ERC con diabetes.",
         "No: las sulfonilureas no son la opción preferida en la ERC; los preferidos son el iSGLT2 y el GLP-1RA."
       ]
+    },
+    {
+      "id": "mi-c149",
+      "topic": "Cardiología · Electrocardiograma: criterios de elevación del ST",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Un hombre de 55 años con dolor torácico tiene una elevación del segmento ST de 1.5 mm en DII, sin cambios en DIII ni en aVF. <span class='hy'>La elevación solo está presente en esa derivación</span>. ¿Cumple este trazado el criterio electrocardiográfico de elevación del ST?",
+      "options": [
+        "No: el criterio exige elevación del ST en al menos 2 derivaciones contiguas, no en una sola",
+        "Sí: supera el umbral de 1 mm exigido en la mayoría de las derivaciones",
+        "Sí: DII, DIII y aVF se cuentan como un único territorio inferior, así se afecte solo una de ellas",
+        "No: el umbral mínimo en cualquier derivación es de 2 mm"
+      ],
+      "correct": 0,
+      "whyCorrect": "El criterio de nueva elevación del ST en el punto J exige que esté presente en al menos 2 derivaciones contiguas; una elevación aislada en una sola derivación, aunque supere 1 mm, no cumple el criterio.",
+      "pearl": "Elevación del ST = ≥1 mm en el punto J en 2 derivaciones contiguas (salvo V2-V3); el requisito de «2 derivaciones» es tan importante como el umbral en milímetros.",
+      "trap": "Pensar que basta con que una sola derivación supere el umbral de 1 mm, sin exigir el compromiso de una segunda derivación contigua.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "New ST-elevation at the J-point in 2 contiguous leads with the cut-point: ≥1 mm in all leads other than leads V2-V3"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: se exige el compromiso de al menos 2 derivaciones contiguas, no de una sola.",
+        "No: superar 1 mm en una sola derivación no sustituye el requisito de 2 derivaciones contiguas.",
+        "No: DII, DIII y aVF forman el territorio inferior, pero el criterio exige que al menos 2 de ellas muestren el cambio, no que se cuenten como una sola unidad.",
+        "No: el umbral de 2 mm no aplica a esta derivación; en DII el umbral general es de 1 mm."
+      ]
+    },
+    {
+      "id": "mi-c150",
+      "topic": "Cardiología · Electrocardiograma: umbral de elevación del ST en V2-V3 según sexo y edad",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Dos pacientes con dolor torácico tienen elevación del ST en V2 y V3: un hombre de 35 años con 2 mm, y una mujer de 60 años con 1.5 mm. <span class='hy'>El umbral diagnóstico en V2-V3 no es el mismo para los dos</span>. ¿Cuál de las siguientes combinaciones de umbrales en V2-V3 es la correcta?",
+      "options": [
+        "≥1.5 mm en hombres de 40 años o más; ≥2 mm en hombres menores de 40 años; ≥2.5 mm en mujeres; sin excepciones",
+        "≥2 mm en hombres de 40 años o más; ≥2.5 mm en hombres menores de 40 años; ≥1.5 mm en mujeres",
+        "≥2 mm para cualquier paciente con dolor torácico, sin distinción de edad ni de sexo biológico",
+        "≥2.5 mm en hombres de cualquier edad; ≥2 mm en mujeres de cualquier edad, sin otras excepciones"
+      ],
+      "correct": 1,
+      "whyCorrect": "En V2-V3 el umbral depende del sexo y, en hombres, de la edad: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, y ≥1.5 mm en mujeres de cualquier edad. Por eso, el hombre de 35 años (2 mm) todavía no cumple el criterio, mientras que la mujer de 60 años (1.5 mm) sí lo cumple.",
+      "pearl": "V2-V3: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, ≥1.5 mm en mujeres de cualquier edad; el umbral femenino es el más bajo de los tres.",
+      "trap": "Aplicar un único umbral (por ejemplo, 2 mm) a todos los pacientes en V2-V3, sin ajustar por sexo y, en los hombres, por edad.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "where the following cut-points apply: ≥2 mm in men ≥40 years; ≥2.5 mm in men <40 years"
+        },
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "or ≥1.5 mm in women regardless of age"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: invierte los valores; el umbral más bajo corresponde a las mujeres, no a los hombres de 40 años o más.",
+        "Correcta: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, y ≥1.5 mm en mujeres de cualquier edad.",
+        "No: el umbral en V2-V3 sí depende del sexo y, en los hombres, también de la edad.",
+        "No: el umbral en hombres <40 años es 2.5 mm, y en mujeres es 1.5 mm, no 2 mm; además, en hombres sí hay distinción por edad."
+      ]
+    },
+    {
+      "id": "mi-c152",
+      "topic": "Cardiología · Electrocardiograma: isquemia sin elevación del ST",
+      "difficulty": "residencia",
+      "src": "ecg_isq21",
+      "vignette": "Un paciente con dolor torácico tiene en el electrocardiograma un <span class='hy'>descenso horizontal del ST de 0.8 mm en V4 y V5</span>, sin elevación del ST en ninguna derivación. ¿Qué patrón electrocardiográfico de isquemia aguda describe mejor este hallazgo?",
+      "options": [
+        "Descenso del ST ≥0.5 mm en 2 derivaciones contiguas, horizontal o descendente, isquemia sin elevación",
+        "No es un hallazgo isquémico; solo la elevación del ST se considera manifestación de isquemia aguda en este trazado",
+        "Es diagnóstico de infarto con elevación del ST, aunque no haya elevación documentada en el trazado",
+        "Solo es significativo si el descenso del ST supera los 2 mm en al menos una derivación del trazado"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un descenso horizontal o descendente del ST ≥0.5 mm en 2 derivaciones contiguas es, por sí mismo, un criterio electrocardiográfico de isquemia aguda, distinto del patrón de elevación del ST.",
+      "pearl": "La isquemia aguda también tiene criterios propios sin elevación del ST: descenso horizontal o descendente ≥0.5 mm en 2 derivaciones contiguas, y/o inversión de la onda T >1 mm en derivaciones con onda R prominente.",
+      "trap": "Creer que solo la elevación del ST representa isquemia aguda en el electrocardiograma, ignorando los criterios propios del descenso del ST y la inversión de la onda T.",
+      "cita": [
+        {
+          "donde": "Zègre-Hemsey et al., J Electrocardiol 2021;69(Suppl):23-28, Tabla 1 (adaptada de Thygesen et al., Fourth Universal Definition of Myocardial Infarction)",
+          "texto": "New horizontal or downsloping ST-depression ≥0.5 mm in 2 contiguous leads"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: el descenso horizontal o descendente del ST ≥0.5 mm en 2 derivaciones contiguas es un criterio de isquemia aguda por sí mismo.",
+        "No: existen criterios electrocardiográficos de isquemia aguda sin elevación del ST, como el descenso del ST y la inversión de la onda T.",
+        "No: no hay elevación del ST documentada en este trazado; el patrón descrito corresponde a isquemia sin elevación.",
+        "No: el umbral de significancia para el descenso horizontal o descendente del ST es de 0.5 mm, no de 2 mm."
+      ]
     }
   ],
   "fichas": [
