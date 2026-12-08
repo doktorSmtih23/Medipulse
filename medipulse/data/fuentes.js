@@ -170,5 +170,6 @@ const SOURCES = [
   {id:"afp_mig26", t:"Acute Migraine Treatment: Guidelines From the International Headache Society (resumen de Arnold MJ)", r:"American Family Physician, 2026;113(2):196–198", y:2026, k:"article"},
   {id:"detc_morbiliforme22", t:"Morbilliform Eruptions in the Hospitalized Child (Haber JS, Cipriano SD, Oza VS)", r:"Dermatologic Clinics, 2022;40(2):191-202", y:2022, k:"article"},
   {id:"minsalud_dnt", t:"Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa en niños y niñas de 0 a 59 meses de edad (Resolución N.º 2350 de 2020)", r:"Ministerio de Salud y Protección Social de Colombia, 2020", y:2020, k:"guideline"},
+  {id:"ata_tiroides26", t:"American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum (Korevaar TIM, Leung AM, Alexander EK, et al.)", r:"ATA, 2026", y:2026, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));

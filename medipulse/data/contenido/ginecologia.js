@@ -1874,6 +1874,186 @@ MP_CONTENIDO.agregar({
         "Correcta: el CIR tipo IV se define por flujo reverso en el ductus venoso o RCTG patológico, con finalización desde la semana 26 por cesárea electiva.",
         "No: el CIR tipo III no alcanza la gravedad descrita por el RCTG patológico asociado al flujo reverso venoso."
       ]
+    },
+    {
+      "id": "gin-c54",
+      "topic": "Obstetricia · Hipotiroidismo gestacional: rango de referencia de TSH",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 10 semanas en un centro de salud que no cuenta con un rango de referencia local de TSH específico para el embarazo. El laboratorio reporta TSH de <span class='hy'>4.6 mUI/L</span>. ¿Qué rango de referencia corresponde usar para interpretar este resultado en el primer y segundo trimestre?",
+      "options": [
+        "0.1 a 4.0 mUI/L, por lo que este resultado queda por encima del límite superior",
+        "0.3 a 3.0 mUI/L, el rango recomendado para quienes buscan el embarazo",
+        "0.4 a 4.5 mUI/L, el mismo rango usado en la población no gestante",
+        "2.5 a 10 mUI/L, un rango ampliado por el aumento fisiológico de TSH en el embarazo"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cuando no se dispone de un rango de referencia local específico por trimestre, se puede usar un rango de TSH de 0.1 a 4.0 mUI/L para el primer y segundo trimestre; un valor de 4.6 mUI/L queda por encima de ese límite superior y orienta a continuar la evaluación.",
+      "pearl": "Sin rango local trimestre-específico: TSH de referencia 0.1-4.0 mUI/L en el primer y segundo trimestre.",
+      "trap": "Usar el rango de referencia de la población no gestante (p. ej. 0.4-4.5 mUI/L) para interpretar la TSH en el embarazo, sin ajustar por la falta de un rango local.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+          "texto": "If a lab and trimester-specific reference interval for TSH is unavailable, a TSH reference interval of 0.1-4.0 mU/L can be used during the first and second trimesters."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: sin rango local trimestre-específico, se usa 0.1-4.0 mUI/L para el primer y segundo trimestre; 4.6 mUI/L está por encima de ese límite.",
+        "No: ese rango se usa como objetivo de tratamiento en quienes ya reciben levotiroxina y buscan el embarazo, no como referencia diagnóstica general.",
+        "No: ese es el rango de referencia de TSH para la población no gestante, no el recomendado para el embarazo sin rango local.",
+        "No: ese rango no corresponde al recomendado cuando falta un rango local; sobrestimaría el límite superior normal."
+      ]
+    },
+    {
+      "id": "gin-c55",
+      "topic": "Obstetricia · Hipotiroidismo subclínico diagnosticado después del primer trimestre",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 20 semanas, sin hipotiroidismo conocido. TSH 5.8 mUI/L con T4 libre normal, <span class='hy'>diagnosticada por primera vez después del primer trimestre</span>, asintomática. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Iniciar levotiroxina de inmediato, igual que si el diagnóstico se hubiera hecho en el primer trimestre",
+        "No ofrecer tratamiento con levotiroxina; repetir la TSH en 4 a 6 semanas",
+        "Remitir para interrupción del embarazo por el riesgo fetal del hipotiroidismo no tratado",
+        "Iniciar levotiroxina solo si aparecen síntomas clínicos de hipotiroidismo"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el hipotiroidismo subclínico leve diagnosticado después del primer trimestre no se debe ofrecer tratamiento con levotiroxina, y el seguimiento consiste en repetir la TSH en 4 a 6 semanas; esto difiere de un diagnóstico en el primer trimestre, donde el tratamiento puede considerarse.",
+      "pearl": "Hipotiroidismo subclínico leve diagnosticado después del primer trimestre: no se ofrece levotiroxina, se repite la TSH en 4-6 semanas.",
+      "trap": "Tratar todo hipotiroidismo subclínico con levotiroxina sin considerar en qué trimestre se hizo el diagnóstico.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 10",
+          "texto": "For mild maternal subclinical hypothyroidism diagnosed after the first trimester, levothyroxine treatment should not be offered and follow-up TSH testing can be performed after 4-6 weeks."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la recomendación de no tratar aplica cuando el diagnóstico se hace después del primer trimestre; no es igual que un diagnóstico más temprano.",
+        "Correcta: diagnosticado después del primer trimestre, no se ofrece levotiroxina; se repite la TSH en 4 a 6 semanas.",
+        "No: el hipotiroidismo subclínico leve no es indicación de interrupción del embarazo.",
+        "No: la conducta de seguimiento (repetir la TSH) no depende de la aparición de síntomas."
+      ]
+    },
+    {
+      "id": "gin-c56",
+      "topic": "Obstetricia · Hipotiroidismo franco de novo en el embarazo: umbral de TSH para tratar",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo franco de novo (TSH elevada, T4 libre baja) detectado en control prenatal, con TSH de <span class='hy'>6.4 mUI/L</span>. ¿Cuál es la conducta indicada según este valor?",
+      "options": [
+        "Iniciar tratamiento con levotiroxina, ya que la TSH es igual o mayor a 6 mUI/L",
+        "Repetir la prueba de confirmación en 3 semanas antes de decidir, como corresponde a toda TSH elevada",
+        "Esperar hasta el tercer trimestre para reevaluar, dado que es un hallazgo incidental",
+        "Suspender el seguimiento, ya que un valor menor de 10 mUI/L no amerita tratamiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "El hipotiroidismo franco de novo en el embarazo con TSH igual o mayor a 6 mUI/L, o que persiste tras repetir la prueba, debe tratarse con levotiroxina; solo con TSH menor de 6 mUI/L se puede optar por una prueba de confirmación antes de decidir el tratamiento.",
+      "pearl": "Hipotiroidismo franco de novo en el embarazo: TSH ≥6 mUI/L (o que persiste tras retest) → tratar con levotiroxina.",
+      "trap": "Aplicar la conducta de confirmación en 3 semanas, reservada para TSH menor de 6 mUI/L, a un valor que ya alcanza o supera ese umbral.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 9",
+          "texto": "New onset maternal overt hypothyroidism during pregnancy with a TSH equal or above 6 mU/L, or overt hypothyroidism that persists after retesting should be treated with levothyroxine."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: con TSH igual o mayor a 6 mUI/L, el hipotiroidismo franco de novo en el embarazo se trata con levotiroxina.",
+        "No: la confirmación en 3 semanas antes de decidir se reserva para TSH menor de 6 mUI/L, no para este valor.",
+        "No: el hipotiroidismo franco con TSH en este rango no se deja sin tratar hasta el tercer trimestre.",
+        "No: el umbral de 10 mUI/L corresponde al hipotiroidismo subclínico profundo, no al franco; aquí ya hay indicación de tratar."
+      ]
+    },
+    {
+      "id": "gin-c57",
+      "topic": "Obstetricia · Hipotiroidismo en el embarazo: elección del fármaco",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo de reciente diagnóstico que pregunta si puede usar la misma combinación de T3 y T4 que usaba antes del embarazo, o un extracto de tiroides desecado que le recomendaron. <span class='hy'>¿Cuál es el tratamiento farmacológico indicado</span> durante el embarazo?",
+      "options": [
+        "Liotironina (T3) sola, por su acción más rápida sobre los síntomas",
+        "La combinación de T3 y T4 que usaba antes del embarazo, ajustando solo la dosis total diaria",
+        "Extracto de tiroides desecado, ajustando la dosis según la TSH",
+        "Levotiroxina en monoterapia; no se deben usar T3 ni extracto de tiroides desecado"
+      ],
+      "correct": 3,
+      "whyCorrect": "El hipotiroidismo materno durante el embarazo debe tratarse con levotiroxina en monoterapia; otras preparaciones tiroideas como la liotironina (T3) o el extracto de tiroides desecado no deben usarse en el embarazo.",
+      "pearl": "Hipotiroidismo en el embarazo: levotiroxina en monoterapia; la T3 y el extracto de tiroides desecado quedan excluidos.",
+      "trap": "Continuar una combinación de T3 y T4, o un extracto de tiroides desecado, que la paciente ya usaba antes del embarazo.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 9",
+          "texto": "Maternal hypothyroidism during pregnancy should be treated with levothyroxine monotherapy. Other thyroid preparations such as LT3 or desiccated thyroid should not be used in pregnancy."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la liotironina (T3) sola no es el tratamiento indicado en el embarazo.",
+        "No: la combinación de T3 y T4 no debe mantenerse durante el embarazo; se recomienda monoterapia con levotiroxina.",
+        "No: el extracto de tiroides desecado no debe usarse en el embarazo, independientemente del ajuste de dosis.",
+        "Correcta: el tratamiento indicado es levotiroxina en monoterapia; ni la T3 ni el extracto de tiroides desecado deben usarse."
+      ]
+    },
+    {
+      "id": "gin-c58",
+      "topic": "Obstetricia · Hipotiroidismo en el embarazo: ajuste de dosis y seguimiento",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante con hipotiroidismo franco preexistente, en tratamiento con levotiroxina desde antes del embarazo, ahora en <span class='hy'>semana 20 de gestación</span>, con buen control previo. ¿Qué cambio de dosis y frecuencia de control de TSH corresponde esperar en este punto del embarazo?",
+      "options": [
+        "Ningún cambio de dosis; continuar los controles con la misma frecuencia previa al embarazo",
+        "Reducir la dosis en 25%, por la mayor depuración de T4 en el embarazo, con control mensual",
+        "Incrementar la dosis en aproximadamente 50% frente a la dosis previa, con TSH cada 4 semanas hasta la mitad del embarazo",
+        "Incrementar la dosis en aproximadamente 50%, con un único control de TSH al final del embarazo, sin controles intermedios"
+      ],
+      "correct": 2,
+      "whyCorrect": "La mayoría de las mujeres con hipotiroidismo tratado requieren un incremento de la dosis de levotiroxina de aproximadamente 25% hacia la semana 12 y de 50% hacia la semana 20; el seguimiento habitual incluye TSH cada 4 semanas hasta la mitad del embarazo y al menos una vez cerca de la semana 30.",
+      "pearl": "Hipotiroidismo tratado en el embarazo: incremento esperado de dosis cercano a 25% en la semana 12 y 50% en la semana 20; TSH cada 4 semanas hasta la mitad del embarazo y al menos una vez cerca de la semana 30.",
+      "trap": "Asumir que la dosis de levotiroxina no cambia durante el embarazo, o que el control de TSH se reduce a una sola medición.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Box 3 (consideraciones gestacionales)",
+          "texto": "Most women will require a levothyroxine dose increase of approximately 25% by week 12 and 50% by week 20... A typical monitoring strategy in women with treated hypothyroidism would include thyroid function testing every 4 weeks until midgestation and at least once near 30 weeks gestation."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la mayoría de las mujeres con hipotiroidismo tratado requieren un incremento de dosis durante el embarazo, no mantenerla sin cambios.",
+        "No: el ajuste esperado es un incremento de dosis, no una reducción.",
+        "Correcta: hacia la semana 20 se espera un incremento de aproximadamente 50% frente a la dosis previa, con TSH cada 4 semanas hasta la mitad del embarazo.",
+        "No: aunque el incremento de dosis es correcto, el seguimiento no se reduce a un único control al final del embarazo."
+      ]
+    },
+    {
+      "id": "gin-c59",
+      "topic": "Obstetricia · Hipotiroidismo subclínico profundo en el embarazo",
+      "difficulty": "residencia",
+      "src": "ata_tiroides26",
+      "vignette": "Gestante de 28 semanas, sin tratamiento previo, con TSH de <span class='hy'>11.2 mUI/L</span> y T4 libre normal. ¿Cuál es la conducta indicada, a pesar del trimestre avanzado del embarazo?",
+      "options": [
+        "No ofrecer levotiroxina y repetir la TSH en 4 a 6 semanas, como en el subclínico leve tardío",
+        "Tratar con levotiroxina, dado que se trata de un hipotiroidismo subclínico profundo",
+        "Observar sin tratamiento hasta el parto, ya que la T4 libre es normal",
+        "Indicar únicamente suplementación con yodo, sin levotiroxina"
+      ],
+      "correct": 1,
+      "whyCorrect": "El hipotiroidismo subclínico profundo (TSH mayor de 10 mUI/L) durante el embarazo debe tratarse con levotiroxina, incluso cuando el diagnóstico se hace después del primer trimestre; esta es la excepción a la recomendación de no tratar el hipotiroidismo subclínico leve diagnosticado tardíamente.",
+      "pearl": "TSH mayor de 10 mUI/L en el embarazo (hipotiroidismo subclínico profundo): tratar con levotiroxina, sin importar el trimestre del diagnóstico.",
+      "trap": "Aplicar la conducta de no tratar, reservada para el hipotiroidismo subclínico leve diagnosticado después del primer trimestre, a un hipotiroidismo subclínico profundo con TSH mayor de 10 mUI/L.",
+      "cita": [
+        {
+          "donde": "American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum, Recommendations Table 10",
+          "texto": "Profound maternal subclinical hypothyroidism (i.e. a TSH >10 mU/L) during pregnancy should be treated with levothyroxine."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esa conducta aplica al hipotiroidismo subclínico leve, no al profundo (TSH mayor de 10 mUI/L), que sí se trata.",
+        "Correcta: el hipotiroidismo subclínico profundo (TSH mayor de 10 mUI/L) se trata con levotiroxina, sin importar el trimestre.",
+        "No: una T4 libre normal no descarta la indicación de tratar cuando la TSH supera 10 mUI/L.",
+        "No: la suplementación con yodo no sustituye el tratamiento con levotiroxina indicado aquí."
+      ]
     }
   ],
   "fichas": [
