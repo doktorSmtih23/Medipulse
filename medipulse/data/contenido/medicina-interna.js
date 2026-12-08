@@ -5367,6 +5367,130 @@ MP_CONTENIDO.agregar({
         "No: trasladar con RCP en curso compromete la calidad de las compresiones; se prioriza reanimar en la escena.",
         "No: un valor aislado de ETCO2 a los 5 minutos no sustituye los criterios validados de la Regla Universal."
       ]
+    },
+    {
+      "id": "mi-c143",
+      "topic": "Endocrinología · Diabetes mellitus: criterios diagnósticos",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un hombre de 52 años, asintomático, tiene una glucemia en ayunas de <span class='hy'>128 mg/dL</span>, repetida en una segunda muestra con el mismo resultado. ¿Cuál de los siguientes es, por sí solo, un criterio diagnóstico de diabetes mellitus?",
+      "options": [
+        "Glucemia en ayunas ≥126 mg/dL en dos ocasiones",
+        "HbA1c ≥6.0%, confirmada en una sola determinación",
+        "Glucemia a las 2 horas de una PTOG ≥140 mg/dL",
+        "Glucemia casual ≥140 mg/dL, sin síntomas de hiperglucemia"
+      ],
+      "correct": 0,
+      "whyCorrect": "Una glucemia en ayunas (sin ingesta calórica ≥8 h) ≥126 mg/dL, confirmada en una segunda muestra, es uno de los 4 criterios diagnósticos equivalentes de diabetes.",
+      "pearl": "Los 4 criterios diagnósticos son equivalentes: A1C ≥6.5%, glucemia en ayunas ≥126 mg/dL, PTOG a las 2 h ≥200 mg/dL, o glucemia casual ≥200 mg/dL con síntomas clásicos o crisis hiperglucémica.",
+      "trap": "Confundir los umbrales diagnósticos con los de prediabetes (A1C 5.7-6.4%, ayunas 100-125 mg/dL, PTOG 140-199 mg/dL) o con una glucemia casual sin síntomas.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 2: Diagnosis and Classification of Diabetes, Table 2.1",
+          "texto": "A1C ≥6.5% (≥48 mmol/mol)... OR FPG ≥126 mg/dL (≥7.0 mmol/L)... OR 2-h PG ≥200 mg/dL (≥11.1 mmol/L) during OGTT... OR In an individual with classic symptoms of hyperglycemia or hyperglycemic crisis, a random plasma glucose ≥200 mg/dL (≥11.1 mmol/L)"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la glucemia en ayunas ≥126 mg/dL, confirmada en una segunda muestra, es diagnóstica por sí sola.",
+        "No: el umbral diagnóstico de A1C es ≥6.5%, no ≥6.0%; 6.0% cae en el rango de prediabetes.",
+        "No: el umbral diagnóstico en la PTOG a las 2 h es ≥200 mg/dL, no ≥140 mg/dL.",
+        "No: una glucemia casual diagnostica diabetes solo si es ≥200 mg/dL y hay síntomas clásicos de hiperglucemia."
+      ]
+    },
+    {
+      "id": "mi-c144",
+      "topic": "Endocrinología · Diabetes mellitus: clasificación de la hipoglucemia",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un paciente con diabetes tipo 1, en tratamiento intensivo con insulina, presenta un episodio de alteración del estado mental <span class='hy'>que requiere la asistencia de un familiar</span> para resolverlo; en ese momento no se logra documentar la glucemia. ¿Cómo se clasifica este episodio?",
+      "options": [
+        "Hipoglucemia de nivel 1: glucemia entre 54 y 70 mg/dL, con síntomas adrenérgicos",
+        "Hipoglucemia de nivel 2: glucemia menor de 54 mg/dL, sin alteración de conciencia",
+        "Hipoglucemia de nivel 3: evento grave que requiere asistencia de un tercero, sin importar la glucemia",
+        "No puede clasificarse como hipoglucemia sin una cifra de glucemia registrada en ese momento del episodio"
+      ],
+      "correct": 2,
+      "whyCorrect": "El nivel 3 de hipoglucemia se define como un evento grave con alteración del estado mental o físico que requiere la asistencia de un tercero para su tratamiento, independientemente del valor de glucemia.",
+      "pearl": "El nivel 3 es la única categoría de hipoglucemia que se define clínicamente, no por una cifra de glucemia: basta la necesidad de asistencia de un tercero por alteración del estado mental o físico.",
+      "trap": "Pensar que, sin una glucemia documentada, el episodio no puede clasificarse, cuando el nivel 3 es precisamente una definición clínica independiente del valor glucémico.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Table 6.4",
+          "texto": "Level 1 Glucose <70 mg/dL (<3.9 mmol/L) and ≥54 mg/dL (≥3.0 mmol/L) ... Level 2 Glucose <54 mg/dL (<3.0 mmol/L) ... Level 3 A severe event characterized by altered mental and/or physical status requiring assistance for treatment of hypoglycemia, irrespective of glucose level"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el nivel 1 se define por una glucemia entre 54 y 70 mg/dL, no por la necesidad de asistencia de un tercero.",
+        "No: el nivel 2 se define por una glucemia <54 mg/dL, pero este episodio tiene alteración del estado mental, lo que lo hace nivel 3.",
+        "Correcta: el nivel 3 se define por la necesidad de asistencia de un tercero por alteración del estado mental o físico, sin importar la glucemia.",
+        "No: el nivel 3 se define clínicamente de forma independiente de la cifra de glucemia; por eso sí puede clasificarse aunque no se documente."
+      ]
+    },
+    {
+      "id": "mi-c145",
+      "topic": "Endocrinología · Diabetes mellitus: manejo de la hipoglucemia",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Un paciente con diabetes tipo 1 refiere temblor y sudoración; su glucómetro marca <span class='hy'>62 mg/dL</span>. Está alerta y es capaz de tragar sin dificultad. ¿Cuál es el manejo inicial recomendado?",
+      "options": [
+        "Administrar 15 g de carbohidratos de acción rápida por vía oral y repetir la glucemia a los 15 minutos",
+        "Administrar glucagón por vía intramuscular de inmediato, antes de intentar la vía oral",
+        "No intervenir y repetir la medición de la glucemia en una hora",
+        "Administrar 50 g de carbohidratos de absorción lenta, como pan integral, en lugar de glucosa de acción rápida"
+      ],
+      "correct": 0,
+      "whyCorrect": "En una persona alerta que puede tragar, el tratamiento inicial de la hipoglucemia es administrar 15 g de carbohidratos de acción rápida por vía oral y recomprobar la glucemia a los 15 minutos.",
+      "pearl": "«Regla de los 15»: 15 g de glucosa de acción rápida por vía oral y reevaluar la glucemia a los 15 minutos; repetir si persiste la hipoglucemia.",
+      "trap": "Usar glucagón de primera línea en un paciente alerta que puede tragar: el glucagón se reserva para quienes no pueden o no quieren ingerir carbohidratos por vía oral.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hypoglycemia Treatment",
+          "texto": "Health care professionals should counsel individuals with diabetes to treat hypoglycemia with fast-acting carbohydrates at the hypoglycemia alert value of 70 mg/dL (3.9 mmol/L) or less... Individuals should be counseled to recheck their glucose 15 min after ingesting carbohydrates... For most individuals, 15 g carbohydrates should be ingested."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Glucagon",
+          "texto": "The use of glucagon is indicated for the treatment of hypoglycemia in people unable or unwilling to consume carbohydrates by mouth."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: 15 g de carbohidratos de acción rápida por vía oral, con reevaluación de la glucemia a los 15 minutos, es el manejo inicial en un paciente alerta.",
+        "No: el glucagón está indicado cuando la persona no puede o no quiere ingerir carbohidratos por vía oral, no en un paciente alerta que puede tragar.",
+        "No: la hipoglucemia sintomática requiere tratamiento inmediato, no observación durante una hora.",
+        "No: se prefiere la glucosa de acción rápida sobre carbohidratos de absorción lenta como tratamiento inicial."
+      ]
+    },
+    {
+      "id": "mi-c146",
+      "topic": "Endocrinología · Diabetes mellitus: cetoacidosis diabética en el embarazo",
+      "difficulty": "residencia",
+      "src": "ada_soc",
+      "vignette": "Una mujer de 29 años con diabetes mellitus tipo 1 pregestacional, en la semana 10 de embarazo, consulta por vómito persistente; la glucemia es de <span class='hy'>180 mg/dL</span>. ¿Cuál de las siguientes afirmaciones sobre el riesgo de cetoacidosis diabética (CAD) en este caso es correcta?",
+      "options": [
+        "Una glucemia menor de 200 mg/dL descarta la cetoacidosis diabética durante el embarazo",
+        "Las personas embarazadas pueden presentar cetoacidosis diabética euglucémica, con glucemia menor de 200 mg/dL",
+        "La cetoacidosis diabética en el embarazo solo ocurre con glucemias mayores de 250 mg/dL",
+        "El vómito persistente durante el embarazo descarta la posibilidad de cetoacidosis diabética, al tratarse de un síntoma inespecífico"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el embarazo, la CAD puede presentarse de forma euglucémica (glucemia <200 mg/dL), por lo que una cifra de glucemia no muy elevada no excluye el diagnóstico, sobre todo con vómito e hiperemesis.",
+      "pearl": "CAD euglucémica en el embarazo: glucemia <200 mg/dL que no descarta la cetoacidosis; el diagnóstico puede retrasarse por trastornos acidobásicos mixtos asociados a la hiperemesis.",
+      "trap": "Asumir que una glucemia moderada excluye la CAD, ignorando la presentación euglucémica propia del embarazo.",
+      "cita": [
+        {
+          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hyperglycemic Crises",
+          "texto": "Pregnant individuals may present with euglycemic DKA (glucose <200 mg/dL [11.1 mmol/L]), and the diagnosis of DKA may be hindered by the presence of mixed acid-based disturbances, particularly in the setting of hyperemesis. Due to significant risk of fetomaternal harm, pregnant individuals at risk for DKA should be counseled on the signs and symptoms suggestive of DKA and seek immediate medical attention."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el embarazo, la CAD puede ser euglucémica, con glucemia <200 mg/dL, por lo que esta cifra no la descarta.",
+        "Correcta: las personas embarazadas pueden presentar CAD euglucémica, con glucemia <200 mg/dL, especialmente con hiperemesis.",
+        "No: no existe ese umbral; precisamente la CAD en el embarazo puede ocurrir con glucemias bajas o moderadas.",
+        "No: el vómito persistente es un signo de alarma que debe hacer sospechar CAD en el embarazo, no un hallazgo que la descarte."
+      ]
     }
   ],
   "fichas": [
