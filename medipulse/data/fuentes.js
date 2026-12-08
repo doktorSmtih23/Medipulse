@@ -168,5 +168,6 @@ const SOURCES = [
   {id:"udea_hte", t:"Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (Ramírez Ríos R, Gómez Serna CM), capítulo 6 de memorias de neurocirugía", r:"Universidad de Antioquia, s. f.", y:2020, k:"book", v:"El documento no indica el año; su bibliografía llega hasta 2020."},
   {id:"aha_hsa23", t:"2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA, Hoh BL et al.)", r:"Stroke, 2023;54:e314–e370", y:2023, k:"guideline"},
   {id:"afp_mig26", t:"Acute Migraine Treatment: Guidelines From the International Headache Society (resumen de Arnold MJ)", r:"American Family Physician, 2026;113(2):196–198", y:2026, k:"article"},
+  {id:"detc_morbiliforme22", t:"Morbilliform Eruptions in the Hospitalized Child (Haber JS, Cipriano SD, Oza VS)", r:"Dermatologic Clinics, 2022;40(2):191-202", y:2022, k:"article"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));

@@ -4314,6 +4314,186 @@ MP_CONTENIDO.agregar({
         "No: la corea aislada sí puede corresponder a fiebre reumática aguda, sin que otra causa deba asumirse primero.",
         "No: esta excepción de la corea aislada no está limitada a la población de bajo riesgo."
       ]
+    },
+    {
+      "id": "ped-c129",
+      "topic": "Infectología · Exantemáticas: enantema del sarampión",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 4 años, no vacunado, con fiebre alta, tos, rinorrea y conjuntivitis de 3 días, que además presenta en la mucosa bucal <span class='hy'>pápulas gris-blanquecinas agrupadas</span>, dos días antes de que aparezca el exantema cutáneo. ¿Qué hallazgo describe?",
+      "options": [
+        "Manchas de Koplik, enantema patognomónico del sarampión que precede al exantema cutáneo",
+        "Herpangina, hallazgo típico de la infección por enterovirus Coxsackie con vesículas en el paladar blando",
+        "Candidiasis oral, hallazgo esperable solo si hay inmunosupresión concomitante",
+        "Estomatitis aftosa recurrente, sin relación con el cuadro febril descrito"
+      ],
+      "correct": 0,
+      "whyCorrect": "Las manchas de Koplik son el enantema patognomónico del sarampión: pápulas gris-blanquecinas agrupadas en la mucosa bucal cuyo inicio precede al exantema cutáneo por 48 horas y que duran solo 12 a 72 horas, por lo que pueden haber desaparecido ya al momento de la evaluación.",
+      "pearl": "Manchas de Koplik: enantema patognomónico de sarampión, aparece 48 h antes del exantema y dura 12-72 h.",
+      "trap": "Esperar a que aparezca el exantema cutáneo para sospechar sarampión, perdiendo la ventana del enantema de Koplik, más específico y que precede al exantema.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "The pathognomonic enanthem, Koplik spots, consists of clustered gray-white to pink papules located on the buccal mucosa... Koplik spots may be absent at the time of dermatologic evaluation because their onset precedes the exanthem by 48 hours and only lasts 12 to 72 hours."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: las manchas de Koplik son el enantema patognomónico del sarampión y preceden al exantema cutáneo.",
+        "No: la herpangina es típica de enterovirus Coxsackie, con vesículas en paladar blando y pilares, no pápulas gris-blanquecinas bucales.",
+        "No: la candidiasis oral no es un hallazgo esperado sin otro dato de inmunosupresión en este paciente.",
+        "No: la estomatitis aftosa recurrente no se relaciona con el cuadro febril exantemático descrito."
+      ]
+    },
+    {
+      "id": "ped-c130",
+      "topic": "Infectología · Exantemáticas: fiebre manchada de las Montañas Rocosas",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 7 años en zona con garrapatas, con fiebre y cefalea de 2 días, y un exantema macular que <span class='hy'>comenzó en muñecas y tobillos</span>, sin petequias ni púrpura visibles. ¿La ausencia de petequias descarta la fiebre manchada de las Montañas Rocosas (FMMR)?",
+      "options": [
+        "Sí: la FMMR requiere la presencia de petequias o púrpura para poder diagnosticarla clínicamente",
+        "No: hasta un tercio de los niños con FMMR no desarrolla el componente petequial en todo el curso de la enfermedad",
+        "Sí: sin petequias, el exantema de inicio acral corresponde en todo caso a otra entidad infecciosa distinta y no a FMMR",
+        "No, pero solo se acepta la ausencia de petequias en los primeros 2 días de evolución del exantema"
+      ],
+      "correct": 1,
+      "whyCorrect": "No se debe anclar el diagnóstico de FMMR al hallazgo de petequias: en una serie de 92 niños, un tercio nunca desarrolló componente petequial, por lo que un exantema macular de inicio acral sin petequias sigue siendo compatible con el diagnóstico.",
+      "pearl": "FMMR: hasta un tercio de los niños no presenta petequias; no esperar este hallazgo para sospechar el diagnóstico.",
+      "trap": "Descartar FMMR por ausencia de petequias, ignorando que hasta un tercio de los casos pediátricos no las desarrolla.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "it is crucial not to anchor the diagnosis on the finding of petechiae. In a case series of 92 children, 32% never developed a petechial component."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el diagnóstico clínico de FMMR no exige la presencia de petequias o púrpura.",
+        "Correcta: hasta un tercio de los niños con FMMR no desarrolla petequias, por lo que su ausencia no descarta el diagnóstico.",
+        "No: el exantema de inicio acral sin petequias sigue siendo compatible con FMMR.",
+        "No: esta excepción no está limitada a los primeros días de evolución del exantema."
+      ]
+    },
+    {
+      "id": "ped-c131",
+      "topic": "Infectología · Exantemáticas: DRESS vs. exantema simple por fármacos",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño con exantema morbiliforme confluente, fiebre y edema facial, que inició <span class='hy'>3 semanas después de empezar un anticonvulsivante</span>, con eosinofilia periférica de 1200/µL. ¿Qué diagnóstico es más probable frente a un simple exantema por fármacos?",
+      "options": [
+        "Exantema simple por fármacos, porque este inicia típicamente entre 4 y 14 días tras la exposición",
+        "Urticaria por hipersensibilidad inmediata, dado que la eosinofilia periférica es un hallazgo constante en ella",
+        "DRESS, por el intervalo de 2 a 6 semanas tras la exposición, el edema facial y la eosinofilia marcada",
+        "Reacción fototóxica por el anticonvulsivante, ya que el edema facial es su manifestación característica"
+      ],
+      "correct": 2,
+      "whyCorrect": "El DRESS se desarrolla más tarde tras la exposición al fármaco causante, típicamente 2 a 6 semanas (frente a 4-14 días del exantema simple por fármacos); el edema facial, presente en cerca de la mitad de los pacientes, y la eosinofilia periférica mayor a 700/µL son datos que orientan a DRESS.",
+      "pearl": "DRESS: inicio 2-6 semanas tras el fármaco (vs. 4-14 días en el exantema simple), edema facial y eosinofilia >700/µL.",
+      "trap": "Confundir DRESS con un exantema simple por fármacos por la morfología similar, sin atender al intervalo de exposición más largo, el edema facial y la eosinofilia marcada.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022, Table 3",
+          "texto": "DRESS syndrome usually develops later after exposure to culprit medication, typically 2 to 6 weeks... Facial edema serves as an important clue to the diagnosis, seen in around half of patients... peripheral eosinophilia (>700/μL) is the hallmark laboratory abnormality in DRESS"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el exantema simple por fármacos inicia entre 4 y 14 días, no 3 semanas, tras la exposición.",
+        "No: la eosinofilia marcada no es un hallazgo típico de la urticaria por hipersensibilidad inmediata.",
+        "Correcta: el intervalo de 2 a 6 semanas, el edema facial y la eosinofilia marcada orientan a DRESS.",
+        "No: el edema facial descrito en este cuadro corresponde a DRESS, no a una reacción fototóxica."
+      ]
+    },
+    {
+      "id": "ped-c132",
+      "topic": "Infectología · Exantemáticas: tratamiento de la fiebre manchada de las Montañas Rocosas",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño de 3 años con fiebre, cefalea y exantema petequial sugestivo de fiebre manchada de las Montañas Rocosas. Los resultados serológicos confirmatorios <span class='hy'>aún no están disponibles</span>. ¿Cuál es la conducta terapéutica indicada en este momento?",
+      "options": [
+        "Esperar el resultado de la prueba de inmunofluorescencia indirecta antes de iniciar cualquier antibiótico empírico",
+        "Evitar la doxiciclina en este paciente por su edad y usar cloranfenicol como primera línea de tratamiento",
+        "Iniciar doxiciclina de inmediato, sin esperar la confirmación serológica ni limitarla por la edad del paciente",
+        "Iniciar un betalactámico de amplio espectro mientras se descarta una causa bacteriana diferente al cuadro"
+      ],
+      "correct": 2,
+      "whyCorrect": "Como la FMMR puede ser mortal si el tratamiento se retrasa más allá de los primeros 5 días de enfermedad, debe iniciarse en cuanto se considere el diagnóstico; la doxiciclina es de primera línea independientemente de la edad del paciente.",
+      "pearl": "FMMR: doxiciclina de primera línea sin importar la edad, iniciada ante la sola sospecha clínica, sin esperar confirmación serológica.",
+      "trap": "Retrasar el inicio de doxiciclina en un niño pequeño por temor relacionado con la edad, o esperar la confirmación serológica antes de tratar.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "Because RMSF can be fatal if treatment is delayed beyond the first 5 days of illness, treatment should be started as soon as the diagnosis is entertained... Doxycycline is the first-line treatment irrespective of a child's age, as advised by both the Centers for Disease Control and Prevention and the American Academy of Pediatrics."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: esperar la confirmación serológica retrasa un tratamiento que puede ser mortal si se demora más de 5 días.",
+        "No: la edad no es una razón para evitar la doxiciclina en la FMMR; no se recomienda el cloranfenicol como primera línea.",
+        "Correcta: la doxiciclina es de primera línea en cualquier edad y debe iniciarse ante la sola sospecha clínica, sin esperar confirmación.",
+        "No: un betalactámico de amplio espectro no cubre Rickettsia rickettsii, el agente causal de la FMMR."
+      ]
+    },
+    {
+      "id": "ped-c133",
+      "topic": "Infectología · Exantemáticas: manejo escalonado del DRESS",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niño con DRESS confirmado por exposición a un anticonvulsivante aromático presenta <span class='hy'>compromiso hepático progresivo</span> a pesar de la suspensión del medicamento. ¿Cuál es el siguiente paso en el manejo de un caso grave como este?",
+      "options": [
+        "Reiniciar el anticonvulsivante aromático a dosis más baja para evaluar tolerancia real",
+        "Indicar plasmaféresis como tratamiento de primera línea para todo caso grave de DRESS",
+        "Suspender el seguimiento clínico una vez retirado el medicamento causante, sin tratamiento adicional",
+        "Iniciar esteroides sistémicos, con reducción gradual de la dosis durante 2 a 6 meses"
+      ],
+      "correct": 3,
+      "whyCorrect": "La retirada del medicamento causante es el pilar del manejo del DRESS, pero en los casos graves se recomienda además iniciar esteroides sistémicos, con una reducción gradual de la dosis durante 2 a 6 meses.",
+      "pearl": "DRESS grave: además de retirar el fármaco causante, esteroides sistémicos con reducción gradual durante 2-6 meses.",
+      "trap": "Asumir que basta con retirar el medicamento causante en un caso grave con compromiso de órgano, sin escalar a esteroides sistémicos prolongados.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "The prompt removal of the offending medication is the gold-standard management of DRESS, and systemic steroids typically tapered over 2 to 6 months are recommended for severe cases."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: reintroducir el fármaco causante expone al paciente a una reacción grave recurrente.",
+        "No: la plasmaféresis no es el tratamiento de primera línea recomendado para el DRESS grave.",
+        "No: el compromiso hepático progresivo en un caso grave requiere tratamiento adicional, no solo retirar el fármaco.",
+        "Correcta: en casos graves de DRESS, se recomiendan esteroides sistémicos con reducción gradual durante 2 a 6 meses."
+      ]
+    },
+    {
+      "id": "ped-c134",
+      "topic": "Infectología · Exantemáticas: MIS-C vs. enfermedad de Kawasaki",
+      "difficulty": "residencia",
+      "src": "detc_morbiliforme22",
+      "vignette": "Niña de 9 años con fiebre de 4 días, dolor abdominal intenso, vómito, labios fisurados y lengua en fresa, que además presenta <span class='hy'>disfunción miocárdica con troponina elevada y choque</span> que requiere soporte vasoactivo. ¿Qué hallazgo orienta más a síndrome inflamatorio multisistémico (MIS-C) frente a la enfermedad de Kawasaki típica?",
+      "options": [
+        "La presencia de labios fisurados y lengua en fresa, hallazgos exclusivos del MIS-C",
+        "La fiebre de más de 3 días de duración, criterio que distingue al MIS-C de Kawasaki",
+        "La edad de la paciente, ya que la enfermedad de Kawasaki solo se presenta en menores de 5 años",
+        "La combinación de síntomas gastrointestinales prominentes, disfunción miocárdica y choque"
+      ],
+      "correct": 3,
+      "whyCorrect": "Frente a Kawasaki típica, los niños con MIS-C tienden a ser mayores y a presentar con más frecuencia compromiso gastrointestinal, disfunción miocárdica, choque y citopenias; los hallazgos mucocutáneos (labios fisurados, lengua en fresa) se superponen entre ambas entidades.",
+      "pearl": "MIS-C vs. Kawasaki: MIS-C → niños mayores, más síntomas GI, disfunción miocárdica, choque y citopenias; los hallazgos mucocutáneos se superponen.",
+      "trap": "Atribuir los hallazgos mucocutáneos exclusivamente a una de las dos entidades, cuando en realidad se superponen, y la clave diferencial está en el compromiso sistémico.",
+      "cita": [
+        {
+          "donde": "Morbilliform Eruptions in the Hospitalized Child, Dermatologic Clinics 2022",
+          "texto": "children with MIS-C tend to be older, more likely to have gastrointestinal involvement, myocardial dysfunction, shock, higher inflammatory markers (D-dimer, ferritin, CRP), and tendency toward cytopenia (lymphopenia and thrombocytopenia)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: los labios fisurados y la lengua en fresa también se observan en la enfermedad de Kawasaki, no son exclusivos del MIS-C.",
+        "No: la duración de la fiebre por sí sola no es el criterio diferencial principal entre ambas entidades.",
+        "No: la enfermedad de Kawasaki también puede presentarse en niños mayores de 5 años.",
+        "Correcta: la combinación de síntomas gastrointestinales prominentes, disfunción miocárdica y choque orienta más a MIS-C que a Kawasaki típica."
+      ]
     }
   ],
   "fichas": [
