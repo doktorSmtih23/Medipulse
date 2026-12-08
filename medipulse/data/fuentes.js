@@ -175,5 +175,8 @@ const SOURCES = [
   {id:"engstrom_rsi23", t:"Pharmacotherapy optimization for rapid sequence intubation in the emergency department (Engstrom K, Brown CS, Mattson AE, et al.)", r:"American Journal of Emergency Medicine, 2023;70:19-29", y:2023, k:"article"},
   {id:"lacy_viaaerea26", t:"Emergency medicine updates: The physiologically difficult airway (Lacy AJ, Long B, Gottlieb M, et al.)", r:"American Journal of Emergency Medicine, 2026;108:180-191", y:2026, k:"article"},
   {id:"rubiano_tec26", t:"Second edition of the recommendations from the Colombian consensus committee for the management of traumatic brain injury (BOOTStraP) (Rubiano AM et al.)", r:"Brain and Spine, 2026;6:106046", y:2026, k:"guideline"},
+  {id:"ilae_clas25", t:"Clasificación actualizada de las crisis epilépticas: documento de posición de la ILAE (Beniczky S, Trinka E, Wirrell E, et al.)", r:"Epilepsia, 2025 (traducción oficial ILAE)", y:2025, k:"guideline"},
+  {id:"annals_epilepsy25", t:"Epilepsy (In the Clinic) (Krishnamurthy KB)", r:"Annals of Internal Medicine, 2025;178(4):ITC49-ITC64", y:2025, k:"article"},
+  {id:"sanad2_val21", t:"The SANAD II study of the effectiveness and cost-effectiveness of levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy / valproate versus levetiracetam for generalised and unclassifiable epilepsy (Marson A, Burnside G, Appleton R, et al.)", r:"The Lancet, 2021;397:1363-1374 y 1375-1386", y:2021, k:"article"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));

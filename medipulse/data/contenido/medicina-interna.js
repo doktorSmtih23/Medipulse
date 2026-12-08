@@ -6171,6 +6171,100 @@ MP_CONTENIDO.agregar({
         "No: el ácido tranexámico sí está indicado en el trauma craneoencefálico, siempre que se administre dentro de las primeras 3 horas.",
         "Correcta: la administración de ácido tranexámico solo se recomienda dentro de las primeras 3 horas tras el trauma; a las 5 horas ya no está indicado iniciarlo."
       ]
+    },
+    {
+      "id": "mi-c171",
+      "topic": "Neurología · Epilepsia: clasificación de crisis focal vs. generalizada",
+      "difficulty": "residencia",
+      "src": "ilae_clas25",
+      "vignette": "Paciente con episodios recurrentes de mirada fija y automatismos orales que, según los testigos, inician con desviación cefálica hacia la izquierda y progresan a rigidez y luego a clonías en las cuatro extremidades, con pérdida completa de la consciencia. El <span class='hy'>EEG intercrítico muestra descargas restringidas al lóbulo temporal derecho</span>. ¿Cómo se clasifica este tipo de crisis?",
+      "options": [
+        "Crisis generalizada tónico-clónica de inicio primario, sin ningún componente de inicio focal identificable",
+        "Crisis de ausencia atípica con automatismos orales prolongados",
+        "Crisis focal con alteración de la consciencia que evoluciona a tónico-clónica bilateral",
+        "Crisis de origen desconocido, no clasificable con la información disponible"
+      ],
+      "correct": 2,
+      "whyCorrect": "El inicio focal (automatismos orales, desviación cefálica lateralizada, foco temporal derecho en el EEG) que luego se propaga y evoluciona a actividad tónica y clónica bilateral corresponde, por definición, a una crisis focal a tónico-clónica bilateral, no a una crisis generalizada primaria.",
+      "pearl": "Las crisis focales a tónico-clónicas bilaterales son crisis focales en las que la actividad ictal se propaga a ambos hemisferios: la semiología evoluciona desde alteración de la consciencia hasta la activación tónica y luego clónica bilateral.",
+      "trap": "Confundir una crisis focal que se generaliza secundariamente con una crisis generalizada tónico-clónica primaria, lo que cambia el enfoque diagnóstico (EEG, neuroimagen) y terapéutico.",
+      "cita": [
+        {
+          "donde": "ILAE, Clasificación actualizada de las crisis epilépticas (documento de posición, traducción oficial al español)",
+          "texto": "Las crisis focales a tónico–clónicas bilaterales son crisis focales en las que la actividad ictal se propaga a ambos hemisferios; la semiología evoluciona mientras tanto hacia una alteración y finalmente a una pérdida completa de la consciencia; se acompañada de la activación muscular tónica bilateral, seguida de una fase clónica con disminución progresiva de la frecuencia"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el inicio con automatismos y desviación cefálica lateralizada, más el foco temporal en el EEG, indica un origen focal, no generalizado desde el inicio.",
+        "No: la ausencia atípica no se acompaña de automatismos prolongados ni de evolución a rigidez y clonías bilaterales con pérdida completa de consciencia.",
+        "Correcta: el inicio focal (automatismos, desviación cefálica, foco temporal en el EEG) que evoluciona a actividad tónica y clónica bilateral corresponde a una crisis focal a tónico-clónica bilateral.",
+        "No: hay información suficiente (semiología de inicio y EEG) para clasificar la crisis como focal, por lo que no corresponde a una crisis de origen desconocido."
+      ]
+    },
+    {
+      "id": "mi-c172",
+      "topic": "Neurología · Epilepsia: antiepiléptico de primera línea según el tipo de crisis",
+      "difficulty": "residencia",
+      "src": "annals_epilepsy25",
+      "vignette": "Paciente de 35 años con episodios recurrentes de sensación olfatoria desagradable seguida de automatismos orales y desconexión del medio, sin pérdida completa de consciencia en la mayoría de los episodios. La <span class='hy'>resonancia magnética cerebral es normal y el EEG muestra un foco epileptiforme temporal</span>, por lo que se diagnostica epilepsia focal de inicio reciente. ¿Cuál es el fármaco antiepiléptico más apropiado para iniciar como primera línea?",
+      "options": [
+        "Ácido valproico, por ser el fármaco con mejor desempeño global descrito para el control de crisis epilépticas",
+        "Carbamazepina, considerada de elección histórica en crisis de origen focal",
+        "Fenitoína, por su utilidad para el control agudo de crisis y del estatus epiléptico",
+        "Levetiracetam, considerado de primera línea en pacientes con epilepsia focal de inicio nuevo"
+      ],
+      "correct": 3,
+      "whyCorrect": "La revisión sistemática que sustenta la guía de actualización de la AAN/American Epilepsy Society no encontró evidencia de alta calidad que respalde a la carbamazepina, la fenitoína ni a otros FAE en epilepsia focal de inicio nuevo, y concluyó que lamotrigina, levetiracetam y zonisamida pueden considerarse de primera línea para esta indicación.",
+      "pearl": "En crisis focales de inicio nuevo: lamotrigina, levetiracetam y zonisamida son de primera línea. El ácido valproico se reserva como primera línea para crisis generalizadas, no focales.",
+      "trap": "Elegir ácido valproico por su reputación de ser el FAE 'más eficaz en general', sin reconocer que esa superioridad se describe específicamente para epilepsias generalizadas y no para crisis de origen focal.",
+      "cita": [
+        {
+          "donde": "Epilepsy (In the Clinic), Annals of Internal Medicine",
+          "texto": "lamotrigine, levetiracetam, and zonisamide may be considered first-line ASMs for \"patients with new-onset focal epilepsy or unclassified generalized tonic-clonic seizures\""
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el ácido valproico es de primera línea para epilepsias generalizadas, pero no es el FAE recomendado como primera línea en crisis focales de inicio nuevo.",
+        "No: la revisión que sustenta la guía no encontró evidencia de alta calidad que respalde la carbamazepina como FAE de primera línea en epilepsia focal de inicio nuevo.",
+        "No: la fenitoína se reserva para el manejo agudo de crisis o del estatus epiléptico, no como FAE de mantenimiento de primera línea en epilepsia focal de inicio nuevo.",
+        "Correcta: lamotrigina, levetiracetam y zonisamida se consideran FAE de primera línea en pacientes con epilepsia focal de inicio nuevo."
+      ]
+    },
+    {
+      "id": "mi-c173",
+      "topic": "Neurología · Epilepsia: ácido valproico y teratogenicidad",
+      "difficulty": "residencia",
+      "src": "sanad2_val21",
+      "vignette": "Mujer de 24 años sin método anticonceptivo activo es diagnosticada con epilepsia generalizada de inicio reciente. El ácido valproico es, en términos de eficacia clínica, el fármaco con mejor desempeño descrito para este tipo de epilepsia, pero la paciente es <span class='hy'>una mujer en edad fértil sin anticoncepción</span>. ¿Cuál es la conducta más apropiada respecto al uso de ácido valproico en este caso?",
+      "options": [
+        "Iniciarlo de inmediato sin restricciones adicionales, dado que es más eficaz que otros fármacos para el control de crisis generalizadas en la población general",
+        "Iniciarlo, condicionado únicamente a que la paciente acepte usar un método anticonceptivo de barrera",
+        "Reservarlo para después de un primer embarazo, si este llegara a presentarse durante el seguimiento",
+        "Evitarlo como primera opción y discutir alternativas terapéuticas, dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual"
+      ],
+      "correct": 3,
+      "whyCorrect": "Aunque el ácido valproico es clínicamente más efectivo que otros FAE para epilepsias generalizadas, en mujeres en edad fértil se asocia a cerca de un 10% de malformaciones mayores y a una reducción significativa del coeficiente intelectual en aproximadamente un tercio de los niños expuestos in utero, por lo que debe evitarse como primera opción y discutirse alternativas.",
+      "pearl": "Ácido valproico y teratogenicidad: ~10% de malformaciones mayores y reducción significativa del CI en aproximadamente un tercio de los niños expuestos in utero; en mujeres en edad fértil se prefieren alternativas, a pesar de su mayor eficacia global en epilepsias generalizadas.",
+      "trap": "Priorizar la eficacia global del ácido valproico sobre el riesgo teratogénico en una mujer en edad fértil sin anticoncepción activa.",
+      "cita": [
+        {
+          "donde": "SANAD II, The Lancet (2021), resumen",
+          "texto": "Valproate is a first-line treatment for patients with newly diagnosed idiopathic generalised or difficult to classify epilepsy, but not for women of child-bearing potential because of teratogenicity."
+        },
+        {
+          "donde": "SANAD II, The Lancet (2021), implicaciones de la evidencia disponible",
+          "texto": "Valproate had also been identified as teratogenic and is associated with around a 10% major malformations rate and with around a third of children exposed to valproate in utero having a significant reduction in IQ."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: aunque el ácido valproico es más eficaz para el control de crisis en epilepsias generalizadas, esa eficacia no debe primar sobre el riesgo teratogénico en una mujer en edad fértil sin anticoncepción.",
+        "No: la anticoncepción de barrera por sí sola no sustituye la recomendación de evitar el ácido valproico como primera opción en mujeres en edad fértil; la decisión debe incluir discutir alternativas terapéuticas.",
+        "No: no existe un umbral de 'después de un primer embarazo' que haga segura la indicación del ácido valproico como primera opción en una mujer en edad fértil.",
+        "Correcta: dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual asociado al ácido valproico, debe evitarse como primera opción en mujeres en edad fértil y discutirse alternativas terapéuticas."
+      ]
     }
   ],
   "fichas": [
