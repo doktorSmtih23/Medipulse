@@ -4494,6 +4494,186 @@ MP_CONTENIDO.agregar({
         "No: la enfermedad de Kawasaki también puede presentarse en niños mayores de 5 años.",
         "Correcta: la combinación de síntomas gastrointestinales prominentes, disfunción miocárdica y choque orienta más a MIS-C que a Kawasaki típica."
       ]
+    },
+    {
+      "id": "ped-c135",
+      "topic": "Nutrición · Desnutrición aguda: clasificación por peso para la talla",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niña de 14 meses con peso para la talla de <span class='hy'>-3.4 desviaciones estándar</span>, sin edema. ¿Cómo se clasifica su estado nutricional según el indicador peso para la talla?",
+      "options": [
+        "Desnutrición aguda severa, por un puntaje Z de peso para la talla menor de -3 DE",
+        "Desnutrición aguda moderada, por un puntaje Z de peso para la talla entre -2 y -3 DE",
+        "Riesgo de desnutrición aguda, por un puntaje Z de peso para la talla entre -1 y -2 DE",
+        "Peso adecuado para la talla, dado que el puntaje Z no corresponde a ninguna categoría de desnutrición"
+      ],
+      "correct": 0,
+      "whyCorrect": "Según la clasificación de desnutrición aguda por peso para la talla, un puntaje Z menor de -3 desviaciones estándar corresponde a desnutrición aguda severa, mientras que entre -2 y -3 DE se clasifica como moderada y entre -1 y -2 DE como riesgo de desnutrición aguda.",
+      "pearl": "P/T menor de -3 DE = desnutrición aguda severa; entre -2 y -3 DE = moderada; entre -1 y -2 DE = riesgo.",
+      "trap": "Confundir el punto de corte de -3 DE (severa) con el de -2 DE (moderada), subestimando la gravedad de la desnutrición.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa en niños y niñas de 0 a 59 meses de edad, Tabla 5",
+          "texto": "Peso para la Talla (P/T-L)... < -3... Desnutrición Aguda Severa"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un puntaje Z de peso para la talla menor de -3 DE clasifica como desnutrición aguda severa.",
+        "No: la desnutrición aguda moderada corresponde a un puntaje Z entre -2 y -3 DE, no menor de -3 DE.",
+        "No: el riesgo de desnutrición aguda corresponde a un puntaje Z entre -1 y -2 DE.",
+        "No: un puntaje Z de -3.4 DE sí corresponde a una categoría de desnutrición, la más severa."
+      ]
+    },
+    {
+      "id": "ped-c136",
+      "topic": "Nutrición · Desnutrición aguda: marasmo vs. kwashiorkor",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 20 meses con pérdida marcada de peso, atrofia del panículo adiposo y <span class='hy'>edema bilateral en pies y manos</span>, sin alteraciones del cabello ni de la piel. ¿Qué fenotipo de desnutrición aguda severa corresponde?",
+      "options": [
+        "Marasmo, ya que la pérdida de peso marcada es el hallazgo que define este fenotipo",
+        "Kwashiorkor, porque la presencia de edema nutricional, leve, moderado o severo, es constante en este fenotipo",
+        "Marasmo-kwashiorkor mixto, que exige además la presencia de alteraciones del cabello y la piel para su diagnóstico",
+        "Ninguno de los dos, porque el edema bilateral descarta cualquier fenotipo de desnutrición aguda severa"
+      ],
+      "correct": 1,
+      "whyCorrect": "El kwashiorkor se caracteriza por la presencia constante de edema nutricional, leve, moderado o severo, incluso sin otros hallazgos como alteraciones del cabello o la piel; además, en este fenotipo el peso no es un indicador confiable por la presencia del edema.",
+      "pearl": "Kwashiorkor: edema nutricional (leve, moderado o severo) siempre presente; marasmo: sin edema.",
+      "trap": "Centrarse solo en la pérdida de peso marcada, típica del marasmo, sin reconocer que el edema bilateral define el fenotipo kwashiorkor incluso sin otros hallazgos cutáneos o del cabello.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 6",
+          "texto": "Edema... Sin edema [Marasmo]... Siempre hay presencia de edema nutricional, sea leve, moderado o severo [Kwashiorkor]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la pérdida de peso marcada sin edema es el patrón típico del marasmo, no del cuadro descrito.",
+        "Correcta: el edema nutricional, leve, moderado o severo, está presente en el kwashiorkor, incluso sin otros hallazgos.",
+        "No: el diagnóstico de kwashiorkor no exige alteraciones del cabello o la piel; el edema basta para definirlo.",
+        "No: el edema bilateral es precisamente el hallazgo que define el fenotipo kwashiorkor."
+      ]
+    },
+    {
+      "id": "ped-c137",
+      "topic": "Nutrición · Desnutrición aguda: perímetro braquial como predictor de muerte",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 18 meses con perímetro braquial (PB) de <span class='hy'>10.8 cm</span>, sin otras mediciones antropométricas disponibles en este momento. ¿Qué implica este hallazgo?",
+      "options": [
+        "El PB no tiene valor pronóstico independiente; solo sirve como medida complementaria sin relación con la mortalidad",
+        "El PB reemplaza la toma de peso y talla para la clasificación antropométrica nutricional completa",
+        "Un PB menor de 11.5 cm es un predictor de riesgo de muerte por desnutrición en niños de 6 a 59 meses",
+        "El PB solo es válido en niños menores de 6 meses de edad, por lo que este resultado no aplica aquí"
+      ],
+      "correct": 2,
+      "whyCorrect": "El perímetro braquial es un indicador complementario a los indicadores antropométricos; en niños de 6 a 59 meses de edad, un valor menor de 11.5 cm se considera predictor de riesgo de muerte por desnutrición, aunque no reemplaza la toma de peso y talla.",
+      "pearl": "PB menor de 11.5 cm en niños de 6-59 meses: predictor de riesgo de muerte por desnutrición.",
+      "trap": "Subestimar el valor pronóstico del PB o asumir que puede reemplazar el peso y la talla, cuando en realidad es una medida complementaria con valor predictivo propio.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa...",
+          "texto": "El perímetro del brazo es un indicador complementario a los indicadores antropométricos, utilizado en niños de 6 a 59 meses de edad, si el valor obtenido es menor de 11,5 centímetros, se considera predictor de riesgo de muerte por desnutrición... la medición del perímetro del brazo no reemplaza la toma de peso y talla"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el PB menor de 11.5 cm sí es predictor de riesgo de muerte por desnutrición en este grupo de edad.",
+        "No: el PB es un indicador complementario; no reemplaza la toma de peso y talla.",
+        "Correcta: un PB menor de 11.5 cm predice riesgo de muerte por desnutrición en niños de 6 a 59 meses.",
+        "No: el PB se usa en niños de 6 a 59 meses de edad, rango que incluye a este paciente de 18 meses."
+      ]
+    },
+    {
+      "id": "ped-c138",
+      "topic": "Nutrición · Desnutrición aguda: fórmula terapéutica F-75",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño con desnutrición aguda severa inicia fase de estabilización con fórmula terapéutica F-75 por vía oral. Un familiar pregunta por qué <span class='hy'>no se usa una fórmula más concentrada en calorías</span> desde el inicio. ¿Qué característica de la F-75 responde a esta pregunta?",
+      "options": [
+        "La F-75 aporta 130 kcal en 100 ml, una concentración calórica similar a la de las fórmulas de recuperación",
+        "La F-75 no tiene una concentración energética estandarizada; varía según el grado de desnutrición del niño",
+        "La F-75 aporta 75 kcal en 100 ml, una concentración menor pensada para la fase de estabilización inicial",
+        "La F-75 se reserva únicamente para niños mayores de 6 meses con desnutrición aguda moderada"
+      ],
+      "correct": 2,
+      "whyCorrect": "La fórmula terapéutica F-75 aporta 75 kcal en 100 ml, una concentración calórica menor diseñada para la fase de estabilización inicial, antes de escalar a fórmulas más concentradas una vez superado el riesgo de síndrome de realimentación.",
+      "pearl": "F-75: 75 kcal/100 mL, fórmula de la fase de estabilización, antes de escalar a una fórmula más concentrada.",
+      "trap": "Asumir que se debe iniciar con una fórmula de mayor densidad calórica para acelerar la recuperación, sin considerar el riesgo de síndrome de realimentación en la fase inicial.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 4",
+          "texto": "La fórmula terapéutica F-75 está indicada para el manejo hospitalario de niños entre 0 y 59 meses de edad con desnutrición aguda, cumple con los estándares establecidos por la OMS para el manejo de la desnutrición aguda y aporta 75 kcal en 100 ml."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la F-75 aporta 75 kcal en 100 ml, no 130 kcal; esa concentración mayor corresponde a fórmulas posteriores.",
+        "No: la F-75 tiene una composición estandarizada fija, con 75 kcal en 100 ml.",
+        "Correcta: la F-75 aporta 75 kcal en 100 ml, una concentración menor adecuada para la fase de estabilización.",
+        "No: la F-75 está indicada entre 0 y 59 meses de edad, no solo en mayores de 6 meses."
+      ]
+    },
+    {
+      "id": "ped-c139",
+      "topic": "Nutrición · Desnutrición aguda: antibiótico empírico",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño de 10 meses con desnutrición aguda severa, afebril, sin signos evidentes de infección al examen físico, pero con <span class='hy'>anorexia marcada</span>. ¿Cuál es la conducta recomendada respecto al uso de antibióticos?",
+      "options": [
+        "Esperar la aparición de fiebre u otros signos clásicos de infección antes de iniciar cualquier esquema antibiótico de tipo empírico",
+        "Reservar los antibióticos para cuando se confirme un foco infeccioso específico por cultivos",
+        "No iniciar antibióticos, ya que la anorexia aislada no se considera un signo relevante de infección en este contexto clínico",
+        "Iniciar antibioticoterapia empírica, porque se considera que los niños con desnutrición aguda moderada o severa están infectados"
+      ],
+      "correct": 3,
+      "whyCorrect": "Se considera que los niños con desnutrición aguda moderada y severa están infectados, por lo que deben recibir antibioticoterapia empírica; la anorexia es el signo más sensible de infección en ellos, ya que la fiebre y otros signos clásicos aparecen de forma tardía o están ausentes.",
+      "pearl": "En desnutrición aguda moderada o severa: antibiótico empírico para todos, sin esperar fiebre; la anorexia es el signo más sensible de infección.",
+      "trap": "Esperar fiebre u otros signos clásicos de infección antes de tratar, sin saber que estos aparecen tarde o están ausentes en la desnutrición aguda severa.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa...",
+          "texto": "los niños con desnutrición aguda moderada y severa se encuentran infectados, en consecuencia, deberán recibir antibiótico terapia empírica... La anorexia es el signo más sensible de infección, los signos clínicos observados tempranamente en niños eutróficos, como fiebre o inflamación, aparecen de forma tardía o se encuentran ausentes en niños con desnutrición aguda severa."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la fiebre y otros signos clásicos de infección aparecen tarde o están ausentes en la desnutrición aguda severa.",
+        "No: no se debe esperar la confirmación de un foco específico para iniciar el antibiótico empírico.",
+        "No: la anorexia es el signo más sensible de infección en estos niños, no un hallazgo irrelevante.",
+        "Correcta: todo niño con desnutrición aguda moderada o severa debe recibir antibiótico empírico, sin esperar fiebre."
+      ]
+    },
+    {
+      "id": "ped-c140",
+      "topic": "Nutrición · Desnutrición aguda: síndrome de realimentación",
+      "difficulty": "residencia",
+      "src": "minsalud_dnt",
+      "vignette": "Niño con desnutrición aguda severa inicia soporte nutricional y al cuarto día presenta <span class='hy'>debilidad muscular, arritmia y alteración del estado de conciencia</span>, con hipofosfatemia e hipocalemia en los laboratorios. ¿Qué complicación se debe sospechar?",
+      "options": [
+        "Sepsis de origen nosocomial, sin relación alguna con el momento de inicio del soporte nutricional que recibe el paciente",
+        "Toxicidad por sobredosis de micronutrientes contenidos en la fórmula terapéutica administrada por vía oral",
+        "Deshidratación hipernatrémica secundaria a un aporte insuficiente de líquidos durante la hospitalización",
+        "Síndrome de realimentación, que debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo nutricional"
+      ],
+      "correct": 3,
+      "whyCorrect": "El síndrome de realimentación debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo nutricional en la desnutrición aguda severa; se caracteriza por hipofosfatemia, hipocalemia y agotamiento rápido de tiamina, que puede llevar a encefalopatía o miocardiopatía.",
+      "pearl": "Síndrome de realimentación: sospecharlo en los primeros 5-7 días de iniciado el soporte nutricional; hipofosfatemia, hipocalemia y déficit de tiamina son claves.",
+      "trap": "Atribuir los hallazgos a sepsis, deshidratación o toxicidad por micronutrientes, sin reconocer el patrón característico del síndrome de realimentación en los primeros días del soporte nutricional.",
+      "cita": [
+        {
+          "donde": "Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa..., Tabla 2 e Ilustración 2",
+          "texto": "La presencia del síndrome de realimentación debe contemplarse dentro de los primeros 5 a 7 días del inicio del manejo del niño con desnutrición aguda severa... Entre los hallazgos del síndrome de realimentación se incluyen (55): Retención de sodio y agua... Hipocalemia... Hipofosfatemia... Agotamiento rápido de tiamina, cofactor de la glucólisis, que lleva a encefalopatía o miocardiopatía."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cuadro descrito con hipofosfatemia e hipocalemia no corresponde al patrón esperado de una sepsis nosocomial aislada.",
+        "No: no se trata de toxicidad por micronutrientes, sino de depleción electrolítica por reactivación súbita del anabolismo.",
+        "No: los hallazgos descritos no corresponden al patrón de una deshidratación hipernatrémica.",
+        "Correcta: el síndrome de realimentación debe sospecharse en los primeros 5 a 7 días del soporte nutricional, con hipofosfatemia e hipocalemia."
+      ]
     }
   ],
   "fichas": [

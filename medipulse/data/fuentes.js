@@ -169,5 +169,6 @@ const SOURCES = [
   {id:"aha_hsa23", t:"2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA, Hoh BL et al.)", r:"Stroke, 2023;54:e314–e370", y:2023, k:"guideline"},
   {id:"afp_mig26", t:"Acute Migraine Treatment: Guidelines From the International Headache Society (resumen de Arnold MJ)", r:"American Family Physician, 2026;113(2):196–198", y:2026, k:"article"},
   {id:"detc_morbiliforme22", t:"Morbilliform Eruptions in the Hospitalized Child (Haber JS, Cipriano SD, Oza VS)", r:"Dermatologic Clinics, 2022;40(2):191-202", y:2022, k:"article"},
+  {id:"minsalud_dnt", t:"Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa en niños y niñas de 0 a 59 meses de edad (Resolución N.º 2350 de 2020)", r:"Ministerio de Salud y Protección Social de Colombia, 2020", y:2020, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
