@@ -5811,6 +5811,186 @@ MP_CONTENIDO.agregar({
         "No: un CAC de 0 va en la dirección contraria: permite diferir o suspender la estatina, no iniciarla de inmediato.",
         "No: el CAC sí influye en la decisión cuando el riesgo calculado deja la conducta incierta."
       ]
+    },
+    {
+      "id": "mi-c159",
+      "topic": "Hepatología · Hepatitis B crónica: fases de la infección",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente con hepatitis B crónica, HBeAg positivo, tiene ALT normal y una carga viral de HBV DNA de <span class='hy'>5 millones de UI/mL</span>. ¿En qué fase de la infección se encuentra?",
+      "options": [
+        "Fase inmunotolerante: ALT normal, HBV DNA muy elevada (típicamente >1 millón de UI/mL), HBeAg positivo",
+        "Fase de portador inactivo (HBeAg negativo): ALT normal, HBV DNA baja o indetectable, por debajo de 2,000 UI/mL",
+        "Fase inmunoactiva HBeAg positivo: ALT elevada, HBV DNA ≥20,000 UI/mL, HBeAg positivo",
+        "Fase de reactivación inmune HBeAg negativo: ALT elevada, HBV DNA ≥2,000 UI/mL, HBeAg negativo"
+      ],
+      "correct": 0,
+      "whyCorrect": "La combinación de ALT normal con una carga viral muy elevada y HBeAg positivo define la fase inmunotolerante de la hepatitis B crónica, distinta de las fases en que el sistema inmune ya ataca a los hepatocitos infectados.",
+      "pearl": "ALT normal + HBV DNA muy alta + HBeAg positivo = inmunotolerante, no portador inactivo; el portador inactivo tiene HBV DNA baja.",
+      "trap": "Asumir que ALT normal siempre equivale a 'portador inactivo' sin fijarse en el nivel de HBV DNA, que es lo que distingue ambas fases.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, Table 1 (Phases of chronic HBV infection)",
+          "texto": "Immune tolerant: HBeAg positive, normal ALT, high HBV DNA level (typically >1 million IU/mL)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: ALT normal con HBV DNA muy elevada y HBeAg positivo define la fase inmunotolerante.",
+        "No: el portador inactivo tiene HBV DNA baja o indetectable, no millones de UI/mL.",
+        "No: la fase inmunoactiva HBeAg positivo tiene ALT elevada, no normal.",
+        "No: esta fase es HBeAg negativo, pero el caso describe un paciente HBeAg positivo."
+      ]
+    },
+    {
+      "id": "mi-c160",
+      "topic": "Hepatología · Hepatitis B crónica: umbral de enfermedad inmunoactiva HBeAg negativo",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica, HBeAg negativo, tiene ALT 2.5 veces el límite superior normal y HBV DNA de <span class='hy'>3,500 UI/mL</span>. ¿Cumple los criterios de enfermedad inmunoactiva que justifican tratamiento antiviral?",
+      "options": [
+        "Sí: ALT >2 veces el LSN y HBV DNA >2,000 UI/mL en HBeAg negativo cumplen el criterio de enfermedad inmunoactiva",
+        "No: en HBeAg negativo se requiere un HBV DNA bastante mayor, de al menos 20,000 UI/mL, igual que en HBeAg positivo",
+        "No: el umbral de ALT para iniciar tratamiento es de 5 veces el LSN, sin importar el estado HBeAg",
+        "Sí, pero solo si además tiene cirrosis demostrada por biopsia o elastografía hepática"
+      ],
+      "correct": 0,
+      "whyCorrect": "En la hepatitis B crónica HBeAg negativo, el umbral de HBV DNA que define enfermedad inmunoactiva (2,000 UI/mL) es menor que en HBeAg positivo (20,000 UI/mL); junto con ALT >2 veces el LSN, este paciente cumple el criterio.",
+      "pearl": "El umbral de HBV DNA para enfermedad inmunoactiva es 10 veces menor en HBeAg negativo que en HBeAg positivo (2,000 vs 20,000 UI/mL).",
+      "trap": "Aplicar el umbral de HBV DNA de HBeAg positivo (20,000 UI/mL) a un paciente HBeAg negativo, subestimando así la actividad de la enfermedad.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (HBeAg-negative chronic hepatitis B)",
+          "texto": "HBeAg-negative chronic hepatitis: HBsAg positive, HBeAg negative... HBV DNA >2,000 IU/mL, ALT persistently or intermittently elevated."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en HBeAg negativo, HBV DNA >2,000 UI/mL junto con ALT elevada cumple el criterio de enfermedad inmunoactiva.",
+        "No: ese umbral de 20,000 UI/mL aplica a HBeAg positivo, no a HBeAg negativo.",
+        "No: el umbral habitual de ALT es >2 veces el LSN, no 5 veces, para considerar tratamiento.",
+        "No: la cirrosis no es un requisito para cumplir el criterio de enfermedad inmunoactiva."
+      ]
+    },
+    {
+      "id": "mi-c161",
+      "topic": "Hepatología · Hepatitis B crónica: antivirales preferidos de primera línea",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica inmunoactiva, sin tratamiento antiviral previo, inicia terapia. <span class='hy'>No tiene antecedente de resistencia a lamivudina</span>. ¿Cuáles son las opciones preferidas de primera línea?",
+      "options": [
+        "Peg-interferón, entecavir o tenofovir",
+        "Lamivudina, adefovir o telbivudina, por ser los antivirales más usados históricamente",
+        "Solo tenofovir alafenamida, reservando los demás antivirales para la segunda línea",
+        "Cualquier antiviral oral disponible, pues todos tienen una barrera de resistencia similar"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los antivirales preferidos para el tratamiento inicial de la hepatitis B crónica son el peginterferón y los agentes orales con alta barrera de resistencia (entecavir y tenofovir); lamivudina, adefovir y telbivudina tienen baja barrera de resistencia y no son preferidos.",
+      "pearl": "Primera línea preferida: Peg-IFN, entecavir o tenofovir; lamivudina/adefovir/telbivudina no son preferidos por su baja barrera de resistencia.",
+      "trap": "Elegir lamivudina por ser históricamente el antiviral más conocido, ignorando su alta tasa de resistencia a largo plazo.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Recommendation 1B",
+          "texto": "we suggest pegylated interferon, entecavir, or tenofovir rather than other antiviral medications"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: peginterferón, entecavir y tenofovir son los agentes preferidos de primera línea.",
+        "No: lamivudina, adefovir y telbivudina no son preferidos por su baja barrera de resistencia.",
+        "No: tenofovir alafenamida no es la única opción; entecavir y Peg-IFN también son de primera línea.",
+        "No: los antivirales orales difieren notablemente en su barrera de resistencia, no son equivalentes."
+      ]
+    },
+    {
+      "id": "mi-c162",
+      "topic": "Hepatología · Hepatitis B crónica: escalamiento tras resistencia a lamivudina",
+      "difficulty": "residencia",
+      "src": "aasld_hbv16",
+      "vignette": "Un paciente con hepatitis B crónica tiene <span class='hy'>antecedente de resistencia a lamivudina</span> y requiere iniciar un nuevo antiviral. ¿Cuál es la conducta recomendada respecto al entecavir?",
+      "options": [
+        "El entecavir no es preferido en este contexto, por el riesgo de resistencia cruzada; se prefiere tenofovir",
+        "El entecavir sigue siendo de primera elección en este caso, pues la resistencia a lamivudina no afecta su eficacia",
+        "Debe duplicarse la dosis habitual de entecavir para superar la resistencia previa a lamivudina",
+        "La resistencia a lamivudina solo importa si el paciente también es HBeAg positivo en este momento"
+      ],
+      "correct": 0,
+      "whyCorrect": "El antecedente de resistencia a lamivudina predispone a resistencia cruzada con entecavir, por lo que este no es preferido en ese contexto; se prefiere tenofovir, que mantiene actividad frente a cepas resistentes a lamivudina.",
+      "pearl": "Resistencia previa a lamivudina → evitar entecavir (resistencia cruzada) y preferir tenofovir.",
+      "trap": "Pensar que todos los análogos de nucleós(t)idos son intercambiables tras una falla con lamivudina, sin considerar la resistencia cruzada con entecavir.",
+      "cita": [
+        {
+          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (factors favoring tenofovir over entecavir)",
+          "texto": "Previous history of lamivudine resistance (entecavir is not preferred in this setting)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: tras resistencia a lamivudina, el entecavir no es preferido por riesgo de resistencia cruzada; se prefiere tenofovir.",
+        "No: la resistencia previa a lamivudina sí reduce la eficacia esperada del entecavir por resistencia cruzada.",
+        "No: no existe una recomendación de duplicar la dosis de entecavir en este contexto.",
+        "No: la preferencia por tenofovir sobre entecavir aplica independientemente del estado HBeAg."
+      ]
+    },
+    {
+      "id": "mi-c163",
+      "topic": "Hepatología · Hepatitis B crónica: riesgo de reactivación en infección 'resuelta'",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente con serología de hepatitis B resuelta (HBsAg negativo, anti-HBc positivo, anti-HBs positivo) va a iniciar quimioterapia. <span class='hy'>No tiene hepatitis B activa según su serología actual</span>. ¿Qué conducta es la recomendada antes de iniciar la inmunosupresión?",
+      "options": [
+        "Debe considerarse en riesgo de reactivación del HBV y vigilarse durante la inmunosupresión",
+        "No requiere ninguna conducta adicional, porque la ausencia de HBsAg descarta cualquier riesgo de reactivación",
+        "Debe recibir la vacuna contra la hepatitis B antes de iniciar la quimioterapia programada",
+        "Solo está en riesgo si además es HBeAg positivo, lo cual no aplica en la hepatitis B resuelta"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un paciente con anti-HBc positivo, aunque HBsAg sea negativo (infección 'resuelta'), debe considerarse potencialmente en riesgo de reactivación del HBV al recibir quimioterapia o inmunosupresión, y requiere vigilancia durante ese periodo.",
+      "pearl": "Anti-HBc positivo + HBsAg negativo no elimina el riesgo de reactivación bajo inmunosupresión o quimioterapia; requiere vigilancia.",
+      "trap": "Confiar en que HBsAg negativo por sí solo descarta todo riesgo de reactivación, ignorando el estado de anti-HBc positivo.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, Table 4 (serologic categories and HBV reactivation risk)",
+          "texto": "HBsAg negative, anti-HBc positive, anti-HBs positive... should be considered potentially at risk for HBV reactivation in this setting [chemotherapy or immunosuppressive therapy]."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: anti-HBc positivo implica riesgo potencial de reactivación bajo inmunosupresión, aun con HBsAg negativo.",
+        "No: la ausencia de HBsAg no descarta el riesgo cuando el anti-HBc es positivo.",
+        "No: no está indicada la vacunación en quien ya tiene anti-HBs positivo por infección resuelta.",
+        "No: el riesgo de reactivación en infección resuelta no depende del estado HBeAg, que ya no aplica aquí."
+      ]
+    },
+    {
+      "id": "mi-c164",
+      "topic": "Hepatología · Hepatitis B crónica: umbral de respuesta virológica según el antiviral",
+      "difficulty": "residencia",
+      "src": "aasld_hbv18",
+      "vignette": "Un paciente en tratamiento con tenofovir disoproxil fumarato para hepatitis B crónica alcanza una carga viral de HBV DNA <span class='hy'>indetectable, por debajo de 60 UI/mL</span>. ¿Qué representa este resultado?",
+      "options": [
+        "Una respuesta virológica adecuada, acorde con el umbral de indetectabilidad esperado para tenofovir",
+        "Una respuesta virológica insuficiente, porque el umbral esperado con tenofovir es <29 UI/mL, no <60",
+        "Una falla virológica, porque cualquier HBV DNA detectable por técnicas ultrasensibles indica resistencia",
+        "Un resultado que solo tiene valor si el paciente es HBeAg negativo en el momento de la medición"
+      ],
+      "correct": 0,
+      "whyCorrect": "El umbral de indetectabilidad considerado adecuado difiere según el antiviral: <60 UI/mL para entecavir y tenofovir disoproxil fumarato, y <29 UI/mL específicamente para tenofovir alafenamida; por lo tanto, este resultado es una respuesta virológica adecuada para el fármaco que recibe.",
+      "pearl": "El umbral de 'indetectable' no es universal: <60 UI/mL para entecavir/TDF, pero <29 UI/mL para tenofovir alafenamida.",
+      "trap": "Aplicar el umbral más estricto de tenofovir alafenamida (<29 UI/mL) a un paciente que recibe tenofovir disoproxil fumarato, calificando como insuficiente una respuesta que en realidad es adecuada.",
+      "cita": [
+        {
+          "donde": "AASLD 2018 Hepatitis B Guidance, nota de la Table 2 sobre umbrales de respuesta virológica",
+          "texto": "undetectable HBV DNA, <60 IU/mL for entecavir and tenofovir disoproxil fumarate; <29 IU/mL for tenofovir alafenamide"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: <60 UI/mL es el umbral de indetectabilidad adecuado para tenofovir disoproxil fumarato.",
+        "No: el umbral de <29 UI/mL corresponde a tenofovir alafenamida, no al disoproxil fumarato de este caso.",
+        "No: la técnica ultrasensible no cambia el umbral de respuesta adecuada definido para cada antiviral.",
+        "No: el umbral de respuesta virológica no depende del estado HBeAg del paciente."
+      ]
     }
   ],
   "fichas": [

@@ -7,6 +7,8 @@ const SOURCES = [
   {id:"acc_acs",  t:"2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes", r:"Circulation / JACC, 2025", y:2025, k:"guideline"},
   {id:"ecg_isq21",t:"Prehospital ECG With ST-depression and T-wave Inversion Are Associated With New Onset Heart Failure (incluye Tabla 1: criterios ECG de isquemia aguda, adaptados de Thygesen et al., Fourth Universal Definition of MI)", r:"J Electrocardiol, 2021", y:2021, k:"article"},
   {id:"aha_chol18",t:"2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol", r:"Circulation, 2018", y:2018, k:"guideline"},
+  {id:"aasld_hbv16",t:"AASLD Guidelines for Treatment of Chronic Hepatitis B", r:"Hepatology, 2016;63(1):261-283", y:2016, k:"guideline"},
+  {id:"aasld_hbv18",t:"Update on Prevention, Diagnosis, and Treatment of Chronic Hepatitis B: AASLD 2018 Hepatitis B Guidance", r:"Hepatology, 2018;67(4):1560-1599", y:2018, k:"guideline"},
   {id:"ssc26",    t:"Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026", r:"Critical Care Medicine, 2026", y:2026, k:"guideline"},
   {id:"ada_cri",  t:"Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS)", r:"Diabetes Care, 2024", y:2024, k:"guideline"},
   {id:"ada_soc",  t:"ADA Standards of Care in Diabetes—2026", r:"Diabetes Care, 2026", y:2026, k:"guideline"},
