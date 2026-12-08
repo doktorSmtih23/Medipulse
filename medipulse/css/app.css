@@ -58,6 +58,10 @@ header.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
 main{padding:20px 0 24px}
 .view{display:none}.view.on{display:block}
 .card{background:var(--panel);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:18px}
+/* Tarjeta secundaria: info o ajustes que no compiten con la tarjeta principal de la pantalla (menos
+   sombra, fondo recedido). Antes todo usaba .card por igual («card soup»): nada se veía más importante
+   que lo demás. */
+.card.card-sec{background:var(--subtle);box-shadow:none}
 .stack>*+*{margin-top:14px}
 .muted{color:var(--muted)}
 .small{font-size:14px}.xs{font-size:12.5px}
@@ -79,6 +83,7 @@ main{padding:20px 0 24px}
 .card.vacio{background:none;border:1px dashed var(--border);box-shadow:none;text-align:center;padding:22px 18px}
 .icono-chip{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-1px;margin-right:1px}
 .ico-in{width:15px;height:15px;stroke:none;vertical-align:-3px;margin-right:4px}
+.ico-ln{width:15px;height:15px;vertical-align:-3px;margin-right:4px;flex-shrink:0}
 .sess-head{display:flex;flex-direction:column;align-items:center;gap:10px}
 .sess-head h3{margin:0}
 .sess-badge{width:84px;height:84px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}

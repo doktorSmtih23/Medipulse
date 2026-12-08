@@ -114,7 +114,7 @@ async function renderEstInicio(box, turno){
       <label class="fld">¿Qué vas a estudiar?<select id="estDoc"><option value="">Solo un tema (sin documento)</option>${docs.map(d => `<option value="${esc(d.id)}" ${estNuevo.src === d.id ? "selected" : ""}>${esc(d.title)}</option>`).join("")}</select></label>
       <label class="fld">Tema<input type="text" id="estTema" value="${esc(estNuevo.tema)}" placeholder="${esc(T.ej)}"></label>
       ${paper ? "" : `<div class="xs muted">Tipo de material <span class="muted">· cambia la plantilla de lectura y las preguntas</span></div>
-      <div class="chips" id="estTipos">${Object.entries(EST_TIPOS).map(([k, x]) => `<button class="chip2${k === tipo ? " on" : ""}" data-esttipo="${k}">${x.n}</button>`).join("")}</div>`}
+      <div class="chips" id="estTipos">${Object.entries(EST_TIPOS).map(([k, x]) => `<button class="chip2${k === tipo ? " on" : ""}" data-esttipo="${k}">${x.ico}${x.n}</button>`).join("")}</div>`}
       ${estEsPaper(s) ? `<div class="dupaviso repetida" role="note" id="estNotaPaper">🔬 Es un <b>estudio original</b> (${esc(DESIGNS[estDiseno(s)].replace(/^\S+\s/, ""))}). Los estudios se analizan en el <button class="linkbtn" data-go="mbe">laboratorio MBE</button>; aquí puedes leerlo con el reloj y tus propias preguntas, pero <b>sin IA</b>, para no gastar en algo que MBE hace mejor. <button class="linkbtn" id="estNoPaper">¿Es una revisión?</button></div>` : ""}
       ${items.length ? `<label class="fld">Subtema <span class="xs muted">(opcional)</span><select id="estInd"><option value="-1">Todo el documento</option>${items.map((x, i) => `<option value="${i}" ${estNuevo.indice === i ? "selected" : ""}>${esc(x.title)} (${x.from === x.to ? `pág. ${x.from}` : `págs. ${x.from}–${x.to}`})</option>`).join("")}</select></label>` : ""}
       ${!estEsPaper(s) && estNuevo.indice >= 0 && items[estNuevo.indice] && estSoloMetodos(items[estNuevo.indice].title) ? `<div class="dupaviso repetida" role="note" id="estNotaMet">⚠️ Elegiste solo <b>${esc(items[estNuevo.indice].title)}</b>: ahí no están los resultados y las preguntas saldrían de detalles sin valor. Mejor elige <b>Todo el documento</b> o los resultados.</div>` : ""}
@@ -126,11 +126,11 @@ async function renderEstInicio(box, turno){
       <p class="xs" style="margin:0;color:var(--bad)" id="estErr"></p>
       ${plegable("estopc", `<b class="small">⚙️ Opciones de la sesión</b> <span class="xs muted">ritmo ${r.k}, preguntas y plantilla</span>`, `<div class="stack" style="margin-top:8px">${opciones}</div>`)}
     </div>
-    ${paper ? "" : `<div class="card">${plegable("estguia", `<b>📘 Cómo estudiar ${T.como}</b>`, estGuiaHTML(tipo))}</div>`}
+    ${paper ? "" : `<div class="card card-sec">${plegable("estguia", `<b>📘 Cómo estudiar ${T.como}</b>`, estGuiaHTML(tipo))}</div>`}
     ${estEnCursoHTML()}
-    <div class="card">${plegable("esttab", `<b>🧭 Tus destrezas</b>`, `<div style="margin-top:8px">${estTableroHTML()}</div>`)}</div>
+    <div class="card card-sec">${plegable("esttab", `<b>🧭 Tus destrezas</b>`, `<div style="margin-top:8px">${estTableroHTML()}</div>`)}</div>
     <div class="card stack" id="estAnalisis">${estAnalisisHTML()}</div>
-    ${ses.length ? `<div class="card">${plegable("estses", `<b>Tus sesiones</b> <span class="xs muted">${ses.length}</span>`, ses.slice().reverse().slice(0, 30).map(x => `<div class="qrow"><div style="flex:1;min-width:0"><b class="small" style="overflow-wrap:anywhere">${esc(x.tema)}</b>
+    ${ses.length ? `<div class="card card-sec">${plegable("estses", `<b>Tus sesiones</b> <span class="xs muted">${ses.length}</span>`, ses.slice().reverse().slice(0, 30).map(x => `<div class="qrow"><div style="flex:1;min-width:0"><b class="small" style="overflow-wrap:anywhere">${esc(x.tema)}</b>
       <div class="xs muted">${fmtDate(x.ini)} · ${x.min} min · ${x.completos}/${x.bloques} bloques · ${x.puntos} puntos${x.pre && x.post ? ` · pre ${x.pre.ok}/${x.pre.n} → post ${x.post.ok}/${x.post.n}` : ""}</div></div></div>`).join(""))}</div>` : ""}`;
   $("#estDoc").onchange = e => { estNuevo.src = e.target.value; estNuevo.indice = -1; estNuevo.nSes = 0; estNuevo.planIA = null; estNuevo.dividir = true; const d = S.sources.find(x => x.id === estNuevo.src); estNuevo.tipo = null; if (d && (!estNuevo.tema || estNuevo.tema === estNuevo.temaDoc)) { estNuevo.tema = estTemaCorto(d.title); estNuevo.temaDoc = estNuevo.tema; } renderEstudio(); };
   box.querySelectorAll("[data-esttipo]").forEach(b => b.onclick = () => { estNuevo.tipo = b.dataset.esttipo; renderEstudio(); });
@@ -553,7 +553,7 @@ async function estGenGuia(a){
       doc = nums.map(p => `[pág. ${p}]\n${info.pages[p - 1]}`).join("\n\n").slice(0, AN_MAX_CHARS);
     }
     const r = await callForTool({system: `Eres un profesor de medicina que prepara a médicos para el examen de residencia. Antes de que el médico lea, le planteas hacia dónde va su estudio y lo retas a razonar, no solo a recordar un dato suelto.
-El material es ${T.n.replace(/^\S+\s/, "").toLowerCase()}, dividido en estos bloques: ${T.pl.map(([k, t]) => `"${k}" (${t.replace(/^\S+\s/, "")})`).join(", ")}.
+El material es ${T.n.toLowerCase()}, dividido en estos bloques: ${T.pl.map(([k, t]) => `"${k}" (${t.replace(/^\S+\s/, "")})`).join(", ")}.
 Reglas:
 - "objetivos": de 3 a 5 objetivos de aprendizaje concretos y verificables para esta sesión (qué debe poder hacer el médico al terminar: distinguir, decidir, reconocer, calcular…), no "estudiar ${a.tema}" en genérico. Cada uno apunta a uno de los bloques.
 - "preguntas": UN reto por cada bloque de la lista (ni más ni menos; si un bloque de verdad no aplica al tema, omítelo). "bloque" es la clave exacta del bloque («${T.pl[0][0]}», «${T.pl[1] ? T.pl[1][0] : T.pl[0][0]}», …).

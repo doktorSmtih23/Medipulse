@@ -82,9 +82,6 @@ function go(v){
 // dentro de un grupo con varias pantallas, una fila de sub-pestañas arriba lleva de una a otra.
 const GRUPO_DE = {banco: "banco", tarjetas: "banco", new: "banco", estudio: "estudio", mbe: "estudio",
   lib: "lib", src: "lib", check: "lib", guide: "lib", rep: "lib", apuntes: "lib", ahorro: "lib", prog: "prog", instalar: "prog"};
-const SUBPESTANAS = {banco: [["banco", "🩺 Casos"], ["tarjetas", "💎 Fichas"]],
-  estudio: [["estudio", "⏱️ Sesión de estudio"], ["mbe", "🔬 Lectura crítica"]],
-  lib: [["lib", "📚 Fuentes"], ["apuntes", "📓 Mis apuntes"]]};
 function subPestanas(v){
   const g = SUBPESTANAS[GRUPO_DE[v]], sec = $("#v-" + v);
   if (!sec) return;
@@ -101,6 +98,33 @@ const ICONO_RACHA = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="tr
 const ICONO_REPASO = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>`;
 // Ícono de «esto usa IA»: una chispa, en vez del 🤖 genérico (y el robot ya significa «Android» en instalar.js).
 const ICONO_IA = `<svg viewBox="0 0 24 24" class="ico-in" aria-hidden="true" fill="currentColor"><path d="M12 2c.8 4.6 1.6 7.1 4.2 9.6-2.6.8-3.4 3.3-4.2 9.4-.8-6.1-1.6-8.6-4.2-9.4C10.4 9.1 11.2 6.6 12 2Z"/><path d="M19 14c.3 1.7.8 2.2 2.2 2.6-1.4.4-1.9.9-2.2 2.6-.3-1.7-.8-2.2-2.2-2.6 1.4-.4 1.9-.9 2.2-2.6Z"/></svg>`;
+// Set de íconos lineales para reemplazar emoji usados como marca de control seleccionable (pills de
+// «tipo de material», «cómo elegir los casos», etc.), con el mismo trazo que el resto de la UI.
+const SVG_LINE = p => `<svg viewBox="0 0 24 24" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const ICONO_DADO = SVG_LINE(`<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor" stroke="none"/>`);
+const ICONO_DIANA = SVG_LINE(`<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>`);
+const ICONO_FILTRO = SVG_LINE(`<path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="10" cy="17" r="1.6" fill="currentColor" stroke="none"/>`);
+const ICONO_MICROBIO = SVG_LINE(`<circle cx="12" cy="12" r="5"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4l1.4-1.4M17 7l1.4-1.4"/>`);
+const ICONO_GUIA_CLINICA = SVG_LINE(`<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/><path d="M9 12l2 2 4-4"/>`);
+const ICONO_PASTILLA = SVG_LINE(`<rect x="2" y="9" width="20" height="6" rx="3"/><line x1="12" y1="9" x2="12" y2="15"/>`);
+const ICONO_LLAVE = SVG_LINE(`<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2-2 2.8-2.8Z"/>`);
+const ICONO_LIBRO = SVG_LINE(`<path d="M12 6c-1.5-1.3-3.5-2-6-2-1 0-2 .15-3 .4v13.6c1-.25 2-.4 3-.4 2.5 0 4.5.7 6 2 1.5-1.3 3.5-2 6-2 1 0 2 .15 3 .4V4.4c-1-.25-2-.4-3-.4-2.5 0-4.5.7-6 2Z"/><path d="M12 6v14"/>`);
+const ICONO_PAQUETE = SVG_LINE(`<path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/>`);
+const ICONO_ETIQUETA = SVG_LINE(`<path d="M20.5 12.8 12.7 20.6a2 2 0 0 1-2.8 0l-6.5-6.5a2 2 0 0 1 0-2.8L11.2 3.5 20.5 3v9.8Z"/><circle cx="16.5" cy="7.5" r="1.5" fill="currentColor" stroke="none"/>`);
+const ICONO_RELOJ = SVG_LINE(`<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>`);
+const ICONO_BIRRETE = SVG_LINE(`<path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M21 9v6"/>`);
+const ICONO_DOCUMENTO = SVG_LINE(`<path d="M6 3.5h9l3 3V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M15 3.5v3h3"/><path d="M8 12h8M8 15.5h8M8 8.5h5"/>`);
+const ICONO_CARPETA = SVG_LINE(`<path d="M3 6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6Z"/>`);
+const ICONO_LAPIZ = SVG_LINE(`<path d="M4 20l1-4L16 5l3 3L8 19l-4 1Z"/><path d="M14 7l3 3"/>`);
+const ICONO_ESTETOSCOPIO = SVG_LINE(`<path d="M6 3v6a5 5 0 0 0 10 0V3"/><path d="M4.5 3H7.5M14.5 3h3"/><path d="M11 14v2.5a4.5 4.5 0 0 0 9 0V14"/><circle cx="20" cy="12" r="2"/>`);
+const ICONO_DIAMANTE = SVG_LINE(`<path d="M12 2 21 12 12 22 3 12Z"/><path d="M8 12h8"/>`);
+const ICONO_SESION_ESTUDIO = SVG_LINE(`<path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5c-3.5-.5-6.5 0-8.5 1.5Z"/><path d="M12 6.5V19.5"/>`);
+const ICONO_LUPA = SVG_LINE(`<circle cx="10" cy="10" r="6"/><path d="m20 20-5.5-5.5"/>`);
+const ICONO_PILA_LIBROS = SVG_LINE(`<path d="M4 4.5h5v15H4z"/><path d="M9 6.5h4.5v13H9z"/><path d="m14.5 6.2 3.8-1 3.3 13.3-3.8 1z"/>`);
+const ICONO_BANDERA = SVG_LINE(`<path d="M5 21V4"/><path d="M5 4h13l-3 4 3 4H5"/>`);
+const SUBPESTANAS = {banco: [["banco", `${ICONO_ESTETOSCOPIO}Casos`], ["tarjetas", `${ICONO_DIAMANTE}Fichas`]],
+  estudio: [["estudio", `${ICONO_SESION_ESTUDIO}Sesión de estudio`], ["mbe", `${ICONO_LUPA}Lectura crítica`]],
+  lib: [["lib", `${ICONO_PILA_LIBROS}Fuentes`], ["apuntes", `${ICONO_DOCUMENTO}Mis apuntes`]]};
 function refreshChips(){
   const st = streak(), due = dueKeys().length;
   $("#streakChip").innerHTML = `<b>${ICONO_RACHA} ${st}</b><small>${st === 1 ? "día" : "días"}</small>`;

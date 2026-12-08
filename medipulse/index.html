@@ -100,8 +100,8 @@
       <div><h2>Banco de casos</h2><p class="muted small" style="margin:4px 0 0">Arma tu práctica y descubre dónde fallas y por qué. Lo que falles vuelve solo en tus repasos.</p></div>
       <div class="note" id="soloBasicas" hidden></div>
       <div class="card" id="qInfo"></div>
-      <div class="card" id="qRecons"></div>
-      <div class="card" id="qList"></div>
+      <div class="card card-sec" id="qRecons"></div>
+      <div class="card card-sec" id="qList"></div>
     </div>
   </section>
 
@@ -137,21 +137,21 @@
       <div><h2>Biblioteca de fuentes</h2><p class="muted small" style="margin:4px 0 0">Sube tus PDF (guías, resúmenes, libros) y conviértelos en fichas high-yield y casos que entran a tu repaso espaciado. Cada pregunta indica de qué fuente y de qué página sale.</p></div>
       <div class="card stack">
         <label class="btn primary block center" style="display:block">➕ Agregar PDF<input type="file" id="pdfIn" accept="application/pdf" multiple hidden></label>
-        <div class="row" style="gap:8px"><button class="btn sm" data-go="apuntes">📓 Mis apuntes</button><button class="btn sm" id="pasteBtn">📋 Pegar texto</button><label class="btn sm">📥 Importar pack<input type="file" id="packIn" accept="application/json,.json" hidden></label></div>
-        <p class="xs muted" style="margin:0">¿Notas a mano (cuaderno, GoodNotes, Notability)? La app no lee escritura a mano: escríbelas en <button class="linkbtn" data-go="apuntes">📓 Mis apuntes</button> o pega el texto.</p>
+        <div class="row" style="gap:8px"><button class="btn sm" data-go="apuntes"><svg viewBox="0 0 24 24" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h9l3 3V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M15 3.5v3h3"/><path d="M8 12h8M8 15.5h8M8 8.5h5"/></svg>Mis apuntes</button><button class="btn sm" id="pasteBtn"><svg viewBox="0 0 24 24" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/></svg>Pegar texto</button><label class="btn sm"><svg viewBox="0 0 24 24" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/><path d="M8 10l4 4 4-4"/><path d="M12 14V3"/></svg>Importar pack<input type="file" id="packIn" accept="application/json,.json" hidden></label></div>
+        <p class="xs muted" style="margin:0">¿Notas a mano (cuaderno, GoodNotes, Notability)? La app no lee escritura a mano: escríbelas en <button class="linkbtn" data-go="apuntes">Mis apuntes</button> o pega el texto.</p>
         <div id="pasteBox"></div>
         <div id="pdfProgress" class="small muted"></div>
         <div id="myDocs"></div>
         <div id="cmpBox"></div>
       </div>
-      <div class="card" id="espCard"></div>
+      <div class="card card-sec" id="espCard"></div>
       <div class="card" id="vigCard"></div>
-      <div class="card" id="repCard"></div>
-      <div class="card">
+      <div class="card card-sec" id="repCard"></div>
+      <div class="card card-sec">
         <details class="pleg" data-pleg="aibox" id="aiDet"><summary><b style="font-size:16px"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" style="vertical-align:-3px;margin-right:4px" aria-hidden="true"><path d="M12 2c.8 4.6 1.6 7.1 4.2 9.6-2.6.8-3.4 3.3-4.2 9.4-.8-6.1-1.6-8.6-4.2-9.4C10.4 9.1 11.2 6.6 12 2Z"/><path d="M19 14c.3 1.7.8 2.2 2.2 2.6-1.4.4-1.9.9-2.2 2.6-.3-1.7-.8-2.2-2.2-2.6 1.4-.4 1.9-.9 2.2-2.6Z"/></svg>Generación con IA (opcional)</b> <span class="xs muted" id="aiEstado"></span></summary>
         <div id="aiBox" style="margin-top:8px"></div></details>
       </div>
-      <div class="card">
+      <div class="card card-sec">
         <details><summary style="cursor:pointer"><b style="font-size:16px">Referencias del contenido incluido</b> <span class="xs muted" id="bsCount"></span></summary>
         <p class="muted xs" style="margin:8px 0 0">Guías y textos en los que se basan los casos y las fichas de la app, ordenados del más reciente al más antiguo. Vigencia revisada en <span id="bsChecked"></span>. Compara siempre con la normativa de tu país.</p>
         <div id="builtinSrc" style="margin-top:6px"></div></details>
@@ -370,7 +370,7 @@
       <div class="card progdet" id="domEspCard"></div>
       <div class="card progdet"><h3 style="font-size:16px">Por tipo de pregunta</h3><p class="muted xs" style="margin:4px 0 0">% de aciertos según cómo pregunta el examen. 🎯 = tu enfoque. Toca uno para elegirlo como enfoque.</p><div class="bars" id="tipoBars"></div></div>
       <div class="card"><h3 style="font-size:16px">Últimas 5 semanas</h3><p class="muted xs" style="margin:4px 0 10px">Minutos de estudio por día.</p><div class="heat" id="heat"></div></div>
-      <div class="card stack">
+      <div class="card card-sec stack">
         <h3 style="font-size:16px">Tus datos</h3>
         <p class="muted small" id="datosPriv" style="margin:0">Todo se guarda solo en este dispositivo. La copia incluye tu progreso, tus fichas y preguntas (con sus imágenes), pero no los PDF ni tu clave de API. Guárdala fuera del dispositivo (correo o Drive).</p>
         <p class="small" id="bkInfo" style="margin:0"></p>

@@ -262,7 +262,7 @@ test.describe("Hoy rediseñado", () => {
     await page.goto("/");
     await expect(page.locator("nav.bottom button svg")).toHaveCount(5);
     await page.click('nav.bottom [data-go="banco"]');
-    await expect(page.locator('.grupotabs [data-go="tarjetas"]')).toHaveText("💎 Fichas");
+    await expect(page.locator('.grupotabs [data-go="tarjetas"]')).toHaveText("Fichas");
     const alturas = await page.locator("nav.bottom button").evaluateAll(bs => bs.map(b => b.getBoundingClientRect().height));
     expect(Math.max(...alturas) - Math.min(...alturas)).toBeLessThan(1);   // ninguna etiqueta en dos renglones
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -309,7 +309,7 @@ test("barra de 5 grupos; dentro de cada grupo, sub-pestañas llevan a sus pantal
   await page.goto("/");
   await expect(page.locator("nav.bottom button")).toHaveText(["Hoy", "Practicar", "Estudiar", "Biblioteca", "Progreso"]);
   await page.click("nav [data-go=banco]");
-  await expect(page.locator("#v-banco .grupotabs button")).toHaveText(["🩺 Casos", "💎 Fichas"]);
+  await expect(page.locator("#v-banco .grupotabs button")).toHaveText(["Casos", "Fichas"]);
   await page.click(".grupotabs [data-go=tarjetas]");
   await expect(page.locator("#v-tarjetas")).toBeVisible();
   await expect(page.locator("nav [data-go=banco]")).toHaveClass(/on/);

@@ -43,8 +43,8 @@ const itemByKey = k => k[0]==="q" ? qById(k.slice(1)) : k[0]==="h" ? hyById(k.sl
 const itemLabel = (k, x) => !x ? "(ítem archivado o eliminado)" : k[0]==="q" ? "🩺 " + (x.topic || "Caso clínico") : k[0]==="h" ? "💎 " + x.title : "🃏 " + x.front;
 function renderRepCard(){
   const open = S.reports.filter(r=>r.status==="open").length;
-  $("#repCard").innerHTML = `<div class="row"><h3 style="font-size:16px">🚩 Reportes de preguntas</h3><div class="spacer"></div><button class="btn sm" data-go="rep">Ver</button></div>
-    <p class="small muted" style="margin:6px 0 0">${S.reports.length ? `${open} abierto${open===1?"":"s"} de ${S.reports.length}.` : "Cuando una pregunta tenga un error o un dato viejo, repórtala desde la explicación con 🚩."}</p>`;
+  $("#repCard").innerHTML = `<div class="row"><h3 style="font-size:16px">${ICONO_BANDERA}Reportes de preguntas</h3><div class="spacer"></div><button class="btn sm" data-go="rep">Ver</button></div>
+    <p class="small muted" style="margin:6px 0 0">${S.reports.length ? `${open} abierto${open===1?"":"s"} de ${S.reports.length}.` : `Cuando una pregunta tenga un error o un dato viejo, repórtala desde la explicación con ${ICONO_BANDERA}.`}</p>`;
 }
 const REVIEW_SYSTEM_REPORT = `Eres un revisor de contenido médico para un banco de preguntas del examen de residencia. Un estudiante reportó un posible error en un ítem.
 Verifica el reporte con la búsqueda web en fuentes oficiales y actuales (guías vigentes, revistas, PubMed). Si el reporte tiene razón, corrige el ítem; si no, mantenlo y explica en "reason" por qué sigue siendo correcto.

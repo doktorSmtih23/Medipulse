@@ -37,9 +37,9 @@ function cambiarEspecialidad(q, spec){
 const opt = (v, l, sel) => `<option value="${esc(v)}" ${sel ? "selected" : ""}>${esc(l)}</option>`;
 // Cómo se eligen los casos de la práctica.
 const MODOS_PRAC = [
-  {k: "azar", t: "🎲 Al azar", d: "La app mezcla las especialidades y pone primero lo que no has visto y lo que toca repasar."},
-  {k: "vuln", t: "🎯 Mis vulnerabilidades", d: "Lo que más te cuesta según tu rendimiento: tipo de pregunta, especialidad y casos que fallas."},
-  {k: "filtros", t: "🔧 Con mis filtros", d: "Tú eliges las fuentes, los tipos de pregunta, el tema y el estado."}
+  {k: "azar", t: `${ICONO_DADO}Al azar`, d: "La app mezcla las especialidades y pone primero lo que no has visto y lo que toca repasar."},
+  {k: "vuln", t: `${ICONO_DIANA}Mis vulnerabilidades`, d: "Lo que más te cuesta según tu rendimiento: tipo de pregunta, especialidad y casos que fallas."},
+  {k: "filtros", t: `${ICONO_FILTRO}Con mis filtros`, d: "Tú eliges las fuentes, los tipos de pregunta, el tema y el estado."}
 ];
 const PRAC_MAX = 100;
 const prac = () => { const P = S.prac || (S.prac = {specs: [], modo: "azar", n: 20, examen: false}); P.tipos = P.tipos || []; P.fuentes = P.fuentes || []; P.niveles = P.niveles || []; return P; };
@@ -48,8 +48,8 @@ const prac = () => { const P = S.prac || (S.prac = {specs: [], modo: "azar", n: 
 // Cada caso tiene su fuente («src»): una del contenido incluido (data/fuentes.js), un documento del usuario
 // (S.sources) o ninguna (creado o importado a mano). La categoría agrupa las fuentes para elegir rápido.
 const FUENTE_PROPIAS = "__propias";
-const CATS_FUENTE = [["udea", "🎓 Memorias UdeA"], ["guideline", "📜 Guías de práctica clínica"], ["article", "📄 Artículos y revisiones"],
-  ["book", "📚 Libros de texto"], ["tuyas", "📂 Tus documentos"], ["propias", "✍️ Creadas por ti o importadas"]];
+const CATS_FUENTE = [["udea", `${ICONO_BIRRETE}Memorias UdeA`], ["guideline", `${ICONO_GUIA_CLINICA}Guías de práctica clínica`], ["article", `${ICONO_DOCUMENTO}Artículos y revisiones`],
+  ["book", `${ICONO_LIBRO}Libros de texto`], ["tuyas", `${ICONO_CARPETA}Tus documentos`], ["propias", `${ICONO_LAPIZ}Creadas por ti o importadas`]];
 function fuenteDe(q){
   if (q.src && SRC_BY_ID[q.src]) { const f = SRC_BY_ID[q.src]; return {id: q.src, cat: /^udea_/.test(q.src) ? "udea" : f.k || "article", nombre: nombreFuente(f)}; }
   const d = q.src && S.sources.find(x => x.id === q.src);
@@ -93,7 +93,7 @@ function empezarPractica(pool, n, modo, examen, rd){
   else qs = mezclarPorTipo(shuffle(pool), prac().tipos).slice(0, n);
   if (!qs.length) return toast("No hay casos con esa selección.");
   const sp = specsSel(), donde = sp.length && sp.length < ESPS().length ? sp.join(" · ") : "Todas las especialidades";
-  const nombre = (modo === "vuln" ? "🎯 Mis vulnerabilidades" : modo === "azar" ? "🎲 Al azar" : "🔧 Con mis filtros") + " · " + donde;
+  const nombre = (modo === "vuln" ? "Mis vulnerabilidades" : modo === "azar" ? "Al azar" : "Con mis filtros") + " · " + donde;
   const items = qs.map(q => ({t: "q", id: q.id}));
   if (examen) startSession({label: "Simulacro", tag: "fire", stages: [{name: nombre, items, exam: true, limit: items.length * 72}]});
   else startSession({label: modo === "vuln" ? "Vulnerabilidades" : "Práctica", tag: "norm", stages: [{name: nombre, items}]});
@@ -145,8 +145,8 @@ function renderBanco(){
       <div class="chips" id="qNs">${[10, 20, 60, 100].filter(x => x < max).map(x => `<button class="chip2${n === x ? " on" : ""}" data-n="${x}">${x}</button>`).join("")}<button class="chip2${n === max ? " on" : ""}" data-n="${max}">${max === PRAC_MAX ? "100 (máximo)" : `Todos (${max})`}</button></div></div>
     <p class="xs muted" style="margin:4px 0 0" id="qDisp">${fuente.length} caso${fuente.length === 1 ? "" : "s"} ${P.modo === "vuln" ? `de tus vulnerabilidades` : `disponible${fuente.length === 1 ? "" : "s"} con esta selección`} · máximo ${PRAC_MAX} por práctica.</p>
     ${hecho ? "" : `<p class="xs muted" style="margin:8px 0 0" id="qLibres">${libres ? `Antes del diagnóstico tienes <b>${libres} caso${libres === 1 ? "" : "s"} libre${libres === 1 ? "" : "s"}</b> hoy.` : ""} 🔒 El modo examen (simulacro) se abre con tu diagnóstico.</p>${libres ? "" : `<div style="margin-top:8px" id="qCand">${diagCandadoHTML("Seguir practicando hoy")}</div>`}`}
-    <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${hecho ? "" : "hidden"}><input type="checkbox" id="qExam" ${P.examen ? "checked" : ""}><span class="small"><b>⏱️ Modo examen</b><br><span class="xs muted">Con tiempo (~72 s por caso) y sin explicaciones hasta el final. Al elegir cada respuesta marcas si la respondiste seguro, dudando o al azar, sin saber si acertaste.${n >= 40 ? " Con " + n + " casos ya es un simulacro." : ""}</span></span></label>
-    <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${P.examen && hecho ? "hidden" : ""}><input type="checkbox" id="qConf" ${confPractica() ? "checked" : ""}><span class="small"><b>🎯 Marcar mi confianza</b><br><span class="xs muted">Antes de ver la respuesta: seguro, dudé, al azar o no lo sabía. Lo que aciertes sin seguridad vuelve mañana a tu repaso, con lo que fallaste.</span></span></label>
+    <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${hecho ? "" : "hidden"}><input type="checkbox" id="qExam" ${P.examen ? "checked" : ""}><span class="small"><b>${ICONO_RELOJ}Modo examen</b><br><span class="xs muted">Con tiempo (~72 s por caso) y sin explicaciones hasta el final. Al elegir cada respuesta marcas si la respondiste seguro, dudando o al azar, sin saber si acertaste.${n >= 40 ? " Con " + n + " casos ya es un simulacro." : ""}</span></span></label>
+    <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${P.examen && hecho ? "hidden" : ""}><input type="checkbox" id="qConf" ${confPractica() ? "checked" : ""}><span class="small"><b>${ICONO_DIANA}Marcar mi confianza</b><br><span class="xs muted">Antes de ver la respuesta: seguro, dudé, al azar o no lo sabía. Lo que aciertes sin seguridad vuelve mañana a tu repaso, con lo que fallaste.</span></span></label>
     <button class="btn primary block" id="pr10" style="margin-top:12px" ${fuente.length ? "" : "disabled"}>${P.examen ? "⏱️ Empezar simulacro" : P.modo === "vuln" ? "🎯 Practicar mis vulnerabilidades" : "Empezar"} · ${n} caso${n === 1 ? "" : "s"}${P.examen ? ` · ${fmt(n * 72)}` : ""}</button>
     <div class="grid3" style="margin-top:12px">
       <div class="kpi"><b>${deSpecs.length}</b><span>casos</span></div>
@@ -206,11 +206,11 @@ function renderBanco(){
   const grupos = ESPS().map(s => [s, lista.filter(q => q.specialty === s)]).filter(([, qs]) => qs.length);
   const abierto = busca;   // plegadas salvo que se esté buscando
   if (busca) PLEG.bqlista = true;
-  $("#qList").innerHTML = plegable("bqlista", `<b>Ver los casos</b> <span class="xs muted">${lista.length}${P.modo === "filtros" ? " con tus filtros" : P.modo === "vuln" ? " de tus vulnerabilidades" : ""}</span>`, lista.length ? `<p class="xs muted" style="margin:0 0 6px">Sin el tema ni la fuente, para no darte pistas: los ves al responder. Si un caso quedó en la especialidad equivocada, corrígelo con 🏷️.</p>` + grupos.map(([s, qs]) => `
+  $("#qList").innerHTML = plegable("bqlista", `<b>Ver los casos</b> <span class="xs muted">${lista.length}${P.modo === "filtros" ? " con tus filtros" : P.modo === "vuln" ? " de tus vulnerabilidades" : ""}</span>`, lista.length ? `<p class="xs muted" style="margin:0 0 6px">Sin el tema ni la fuente, para no darte pistas: los ves al responder. Si un caso quedó en la especialidad equivocada, corrígelo con ${ICONO_ETIQUETA}.</p>` + grupos.map(([s, qs]) => `
     <details class="qgrupo" data-pleg="bq_${esc(s)}" ${abierto || PLEG["bq_" + s] ? "open" : ""}><summary><span class="dot" style="background:${SPEC_COLOR[s]}"></span> <b>${esc(s)}</b> <span class="xs muted">${qs.length}</span></summary>
       <div style="margin-top:4px">${qs.map((q, i) => { const e = qEstado(q), id = esc(String(q.id)); return `<div class="qrow">
         <div style="flex:1;min-width:0" class="row" ><b class="small">Caso ${i + 1}</b>${tipoChip(q)}${origenChip(q)}<span class="xs est ${e.k}">${e.t}</span></div>
-        <button class="iconbtn" data-qe="${id}" aria-label="Cambiar la especialidad del caso ${i + 1}" title="Cambiar especialidad">🏷️</button>
+        <button class="iconbtn" data-qe="${id}" aria-label="Cambiar la especialidad del caso ${i + 1}" title="Cambiar especialidad">${ICONO_ETIQUETA}</button>
         <button class="btn sm" data-q1="${id}">Estudiar</button></div>
         ${qEspOpen === String(q.id) ? `<div class="qesp row"><span class="xs">Mover a</span><select data-qesel="${id}">${ESPS().map(x => opt(x, x, x === q.specialty)).join("")}</select></div>` : ""}`; }).join("")}
       ${qs.length > 1 ? `<button class="btn ghost sm" data-qg="${esc(s)}" style="margin-top:6px">Estudiar los ${qs.length} de ${esc(s)}</button>` : ""}</div></details>`).join("")

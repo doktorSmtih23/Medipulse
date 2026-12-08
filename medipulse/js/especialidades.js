@@ -62,7 +62,7 @@ const espCuantos = n => QUESTIONS.filter(q => q.specialty === n).length + HYS.fi
 function renderEspCard(){
   const box = $("#espCard"); if (!box) return;
   const props = espPropias();
-  box.innerHTML = plegable("misesp", `<b>🏷️ Mis especialidades</b> <span class="xs muted">${SPECS.length + SPECS_MODULOS.length} incluidas${props.length ? ` + ${props.length} tuya${props.length === 1 ? "" : "s"}` : ""}</span>`, `
+  box.innerHTML = plegable("misesp", `<b>${ICONO_ETIQUETA}Mis especialidades</b> <span class="xs muted">${SPECS.length + SPECS_MODULOS.length} incluidas${props.length ? ` + ${props.length} tuya${props.length === 1 ? "" : "s"}` : ""}</span>`, `
     <p class="xs muted" style="margin:6px 0">Para tus fuentes de otras áreas (Neurología, Psiquiatría…). Aparecen en Casos, Fichas, Crear y Progreso. El diagnóstico sigue con las ${SPECS.length} básicas.</p>
     ${props.map(e => `<div class="srcitem"><span class="dot" style="background:${e.color}"></span><div style="flex:1;min-width:0"><b class="small">${esc(e.nombre)}</b><div class="xs muted">${espCuantos(e.nombre)} casos y fichas</div></div>
       <button class="btn ghost sm" data-esren="${esc(e.nombre)}">✏️ Renombrar</button><button class="btn ghost sm" data-esdel="${esc(e.nombre)}" style="color:var(--bad)">Eliminar</button></div>`).join("")}
@@ -111,7 +111,7 @@ function espSugeridasHTML(cands){
   const por = {};
   cands.forEach(c => { const a = String(c.area || "").trim(); if (a.length >= 3 && !espExistente(a)) (por[norm(a)] = por[norm(a)] || {a, n: 0}).n++; });
   const lista = Object.values(por); if (!lista.length) return "";
-  return `<div class="note" style="margin:8px 0" id="espSug"><b class="small">🏷️ Áreas que no están en tus especialidades</b>
+  return `<div class="note" style="margin:8px 0" id="espSug"><b class="small">${ICONO_ETIQUETA}Áreas que no están en tus especialidades</b>
     <div class="row" style="gap:6px;margin-top:6px">${lista.map(x => `<button class="btn sm" data-espsug="${esc(x.a)}">➕ Crear «${esc(x.a)}» (${x.n} ítem${x.n === 1 ? "" : "s"})</button>`).join("")}</div>
     <p class="xs muted" style="margin:6px 0 0">Si no la creas, esos ítems quedan en la especialidad básica que ves en cada uno.</p></div>`;
 }
