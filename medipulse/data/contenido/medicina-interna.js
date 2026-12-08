@@ -1279,6 +1279,104 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+      "id": "mi-c177",
+      "topic": "Neurología · Demencia: evaluación inicial de causas reversibles",
+      "difficulty": "residencia",
+      "src": "jama_dem",
+      "vignette": "Mujer de 74 años con deterioro cognitivo lentamente progresivo de varios meses, confirmado por su hija, que afecta sus actividades diarias. El examen neurológico es normal, sin signos focales. Dentro de la evaluación de laboratorio inicial, ¿qué dos pruebas se recomiendan específicamente para buscar causas reversibles del deterioro cognitivo?",
+      "options": [
+        "Función tiroidea y nivel de vitamina B12",
+        "Genotipo de APOE y biomarcadores de amiloide en LCR",
+        "PET con amiloide y PET con tau",
+        "Pruebas genéticas para mutaciones de presenilina"
+      ],
+      "correct": 0,
+      "whyCorrect": "Dentro de la evaluación inicial de la demencia, se recomienda la medición de la función tiroidea y el nivel de vitamina B12 como pruebas de laboratorio para identificar causas reversibles del deterioro cognitivo; las pruebas genéticas y los biomarcadores avanzados se reservan para presentaciones atípicas o cuando la certeza diagnóstica es baja.",
+      "pearl": "Evaluación inicial de la demencia: historia con corroboración de un familiar, examen mental, y en laboratorio, función tiroidea y B12.",
+      "trap": "Solicitar biomarcadores avanzados (LCR, PET, genética) como primer paso en una presentación típica, sin antes descartar causas reversibles con pruebas básicas.",
+      "cita": [
+        {
+          "donde": "Evaluación diagnóstica, pruebas de laboratorio",
+          "texto": "Laboratory testing • Thyroid function and vitamin B12 level • Other tests as indicated, such as for metabolic, infectious, autoimmune, and other etiologies"
+        },
+        {
+          "donde": "Evaluación diagnóstica",
+          "texto": "medical workup, such as for cardiac, metabolic, and other etiologies, may be considered to evaluate for reversible causes of cognitive impairment such as psychiatric disorders (depression) and thyroid dysfunction"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: función tiroidea y vitamina B12 son las pruebas de laboratorio de la evaluación inicial para causas reversibles.",
+        "No: el genotipo de APOE y los biomarcadores de amiloide en LCR no son parte de la evaluación inicial de rutina.",
+        "No: la PET con amiloide o con tau se reserva para presentaciones atípicas, no para la evaluación inicial.",
+        "No: las pruebas genéticas se reservan para sospecha de demencia de inicio joven o antecedente familiar, no para la evaluación inicial de rutina."
+      ]
+    },
+    {
+      "id": "mi-c178",
+      "topic": "Neurología · Demencia: neuroimagen estructural en la evaluación inicial",
+      "difficulty": "residencia",
+      "src": "aan_dem01",
+      "vignette": "Hombre de 70 años con deterioro cognitivo progresivo de varios meses, confirmado por su esposa. El examen neurológico no muestra signos focales. Según la guía de la Academia Americana de Neurología para el diagnóstico de la demencia, ¿cuál estudio de imagen corresponde en la evaluación inicial de rutina?",
+      "options": [
+        "Tomografía por emisión de positrones (PET), por su mayor sensibilidad",
+        "SPECT, dado que tiene mejor rendimiento que los criterios clínicos",
+        "Tomografía computarizada sin contraste o resonancia magnética",
+        "Ningún estudio de imagen, salvo que aparezcan signos neurológicos focales"
+      ],
+      "correct": 2,
+      "whyCorrect": "La neuroimagen estructural, con tomografía computarizada sin contraste o con resonancia magnética, es apropiada en la evaluación inicial de rutina de todo paciente con demencia, y no se limita a quienes presentan signos neurológicos focales. El PET y el SPECT no se recomiendan para uso de rutina en la evaluación diagnóstica de la demencia.",
+      "pearl": "TC sin contraste o RM: parte de la evaluación inicial de rutina de la demencia, no solo ante signos focales.",
+      "trap": "Reservar la neuroimagen solo para pacientes con signos neurológicos focales, en vez de incluirla en la evaluación inicial de rutina de toda demencia.",
+      "cita": [
+        {
+          "donde": "Practice recommendations",
+          "texto": "Structural neuroimaging with either a noncontrast CT or MR scan in the routine initial evaluation of patients with dementia is appropriate (Guideline)."
+        },
+        {
+          "donde": "Practice recommendations",
+          "texto": "For patients with suspected dementia, SPECT cannot be recommended for routine use in either initial or differential diagnosis as it has not demonstrated superiority to clinical criteria (Guideline). PET imaging is not recommended for routine use in the diagnostic evaluation of dementia at this time (Guideline)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el PET no se recomienda para uso de rutina en la evaluación diagnóstica de la demencia.",
+        "No: el SPECT no ha demostrado superioridad sobre los criterios clínicos y no se recomienda de rutina.",
+        "Correcta: la TC sin contraste o la RM son apropiadas en la evaluación inicial de rutina de todo paciente con demencia.",
+        "No: la neuroimagen estructural es apropiada en la evaluación inicial de rutina, sin limitarse a quienes tienen signos focales."
+      ]
+    },
+    {
+      "id": "mi-c179",
+      "topic": "Neurología · Demencia por cuerpos de Lewy",
+      "difficulty": "residencia",
+      "src": "cto_demencias",
+      "vignette": "Hombre de 76 años con deterioro cognitivo fluctuante y <span class='hy'>alucinaciones visuales recurrentes</span>. Tras iniciarle un neuroléptico clásico para la agitación, presenta un notable empeoramiento motor y cognitivo. ¿Qué diagnóstico queda prácticamente confirmado con esta evolución?",
+      "options": [
+        "Enfermedad de Alzheimer típica",
+        "Demencia vascular multiinfarto",
+        "Demencia por cuerpos de Lewy",
+        "Demencia frontotemporal conductual"
+      ],
+      "correct": 2,
+      "whyCorrect": "La presencia de alucinaciones visuales en el contexto de un deterioro cognitivo es muy sugestiva de demencia por cuerpos de Lewy, y su empeoramiento marcado con neurolépticos clásicos prácticamente confirma el diagnóstico; para el control de la agitación en estos pacientes se prefieren antipsicóticos atípicos como la quetiapina.",
+      "pearl": "Alucinaciones visuales + deterioro cognitivo fluctuante + empeoramiento con neurolépticos clásicos: demencia por cuerpos de Lewy.",
+      "trap": "Usar un neuroléptico clásico para la agitación en un paciente con sospecha de demencia por cuerpos de Lewy, en vez de un antipsicótico atípico como la quetiapina.",
+      "cita": [
+        {
+          "donde": "3.5. Demencia por cuerpos de Lewy",
+          "texto": "La presencia de alucinaciones visuales en el contexto de un deterioro cognitivo es muy sugestivo de demencia de cuerpos de Lewy. Su empeoramiento con el tratamiento con neurolépticos clásicos prácticamente lo confirma."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el Alzheimer típico predomina el deterioro de memoria episódica, sin alucinaciones visuales ni esta sensibilidad a neurolépticos.",
+        "No: la demencia vascular se caracteriza por inicio brusco y focalidad neurológica, no por este patrón de alucinaciones y sensibilidad a neurolépticos.",
+        "Correcta: alucinaciones visuales con deterioro cognitivo, confirmadas por el empeoramiento con neurolépticos clásicos, son típicas de la demencia por cuerpos de Lewy.",
+        "No: la demencia frontotemporal variante conductual se presenta con cambios de conducta y personalidad, no con este patrón de alucinaciones visuales."
+      ]
+    },
+    {
       "id": "mi-c24",
       "topic": "Neurología · Dolor neuropático: graduación",
       "difficulty": "residencia",
