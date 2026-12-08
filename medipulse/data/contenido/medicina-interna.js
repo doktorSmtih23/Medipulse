@@ -5653,6 +5653,164 @@ MP_CONTENIDO.agregar({
         "No: no hay elevación del ST documentada en este trazado; el patrón descrito corresponde a isquemia sin elevación.",
         "No: el umbral de significancia para el descenso horizontal o descendente del ST es de 0.5 mm, no de 2 mm."
       ]
+    },
+    {
+      "id": "mi-c153",
+      "topic": "Cardiología · RCV y dislipidemia: intensidad de las estatinas",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Un paciente inicia tratamiento con una estatina cuya reducción esperada del LDL-C es <span class='hy'>del 35%</span>. ¿Cómo se clasifica la intensidad de esta estatina?",
+      "options": [
+        "Intensidad moderada, pues reduce el LDL-C entre 30% y 49%",
+        "Intensidad alta, pues reduce el LDL-C en 50% o más",
+        "Intensidad baja, pues reduce el LDL-C en menos de 30%",
+        "No puede clasificarse sin conocer el riesgo cardiovascular del paciente"
+      ],
+      "correct": 0,
+      "whyCorrect": "La intensidad de una estatina se clasifica por la reducción esperada del LDL-C: alta ≥50%, moderada 30-49%, y baja <30%. Una reducción del 35% corresponde a intensidad moderada.",
+      "pearl": "Intensidad de estatina = % de reducción del LDL-C esperado: alta ≥50%, moderada 30-49%, baja <30%.",
+      "trap": "Pensar que la intensidad de la estatina depende del riesgo cardiovascular del paciente, cuando en realidad es una propiedad del fármaco y la dosis, definida por el % de reducción del LDL-C.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Sección 3.1.1",
+          "texto": "High-intensity statin therapy typically lowers LDL-C levels by ≥50%, moderate-intensity statin therapy by 30% to 49%, and low-intensity statin therapy by <30%"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: una reducción del LDL-C del 35% cae en el rango de intensidad moderada (30-49%).",
+        "No: la intensidad alta exige una reducción esperada de 50% o más, mayor que el 35% de este caso.",
+        "No: la intensidad baja exige una reducción esperada menor de 30%; 35% supera ese umbral.",
+        "No: la intensidad de la estatina es una propiedad del fármaco y la dosis, no del riesgo cardiovascular del paciente."
+      ]
+    },
+    {
+      "id": "mi-c154",
+      "topic": "Cardiología · RCV y dislipidemia: factores que potencian el riesgo",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Una mujer de 45 años, sin diabetes, tiene un riesgo de ASCVD a 10 años del 6% (riesgo «borderline»). <span class='hy'>Tiene antecedente de preeclampsia</span>. ¿Qué papel tiene este antecedente en la decisión de iniciar una estatina?",
+      "options": [
+        "Es un factor que potencia el riesgo y puede favorecer el inicio de una estatina en riesgo borderline",
+        "No tiene ningún papel en la decisión clínica, porque solo cuenta el valor del riesgo calculado a 10 años",
+        "Por sí solo, obliga a iniciar una estatina de alta intensidad sin calcular el riesgo",
+        "Solo es relevante si la paciente también tiene diabetes mellitus"
+      ],
+      "correct": 0,
+      "whyCorrect": "El antecedente de preeclampsia es un factor que potencia el riesgo («risk-enhancing factor»); en riesgo borderline (5-7.5%), estos factores pueden favorecer el inicio de una estatina.",
+      "pearl": "Los factores que potencian el riesgo (preeclampsia, menopausia prematura, enfermedad renal crónica, síndrome metabólico, antecedente familiar de ASCVD prematura, entre otros) inclinan la decisión hacia la estatina en riesgo borderline o intermedio.",
+      "trap": "Ignorar los factores que potencian el riesgo y basar la decisión solo en el porcentaje del riesgo calculado a 10 años.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
+          "texto": "Risk-enhancing factors include family history of premature ASCVD... history of preeclampsia or premature menopause (age <40 years)..."
+        },
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
+          "texto": "Risk-enhancing factors may favor statin therapy in patients at 10-year risk of 5% to 7.5% (borderline risk)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la preeclampsia es un factor que potencia el riesgo y puede favorecer la estatina en riesgo borderline.",
+        "No: los factores que potencian el riesgo sí influyen en la decisión, especialmente en riesgo borderline o intermedio.",
+        "No: un solo factor que potencia el riesgo no obliga por sí mismo a una estatina de alta intensidad sin calcular el riesgo.",
+        "No: los factores que potencian el riesgo se consideran también en pacientes sin diabetes mellitus."
+      ]
+    },
+    {
+      "id": "mi-c155",
+      "topic": "Cardiología · RCV y dislipidemia: umbrales que activan la estatina sin calcular el riesgo",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Dos personas necesitan decidir sobre iniciar una estatina sin pasar primero por el cálculo del riesgo de ASCVD a 10 años: un hombre de 50 años sin diabetes con LDL-C de 210 mg/dL, y una mujer de 45 años con diabetes mellitus y LDL-C de 95 mg/dL. <span class='hy'>Cada uno activa el tratamiento por un umbral distinto</span>. ¿Cuál de las siguientes combinaciones de conducta es correcta?",
+      "options": [
+        "Hombre: estatina de alta intensidad (LDL-C ≥190 mg/dL); mujer: estatina de intensidad moderada (diabetes, LDL-C ≥70 mg/dL)",
+        "Hombre: estatina de intensidad moderada; mujer: estatina de alta intensidad, en ambos casos sin calcular el riesgo antes de iniciar",
+        "Ambos deben iniciar estatina de alta intensidad, por tener alguna anomalía del LDL-C o de la glucosa en sangre",
+        "Ninguno de los dos debe iniciar estatina sin calcular antes el riesgo de ASCVD a 10 años en la consulta"
+      ],
+      "correct": 0,
+      "whyCorrect": "Con LDL-C ≥190 mg/dL (hipercolesterolemia severa), se inicia estatina de alta intensidad de entrada. En diabetes mellitus con LDL-C ≥70 mg/dL, se inicia estatina de intensidad moderada de entrada. Ninguno de los dos escenarios requiere calcular antes el riesgo de ASCVD a 10 años.",
+      "pearl": "Dos atajos sin calculadora de riesgo: LDL-C ≥190 mg/dL → alta intensidad; diabetes + LDL-C ≥70 mg/dL → intensidad moderada (salvo mayor riesgo dentro de ese grupo, donde se escala a alta intensidad).",
+      "trap": "Pensar que cualquier decisión sobre estatinas exige primero calcular el riesgo de ASCVD a 10 años; estos dos escenarios activan el tratamiento sin pasar por ese paso.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 4",
+          "texto": "In patients with severe primary hypercholesterolemia (LDL-C level ≥190 mg/dL [=4.9 mmol/L]), without calculating 10-year ASCVD risk, begin high-intensity statin therapy."
+        },
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
+          "texto": "In patients 40 to 75 years of age with diabetes mellitus and LDL-C ≥70 mg/dL (≥1.8 mmol/L), start moderate-intensity statin therapy without calculating 10-year ASCVD risk."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: hombre con LDL-C ≥190 mg/dL → alta intensidad; mujer con diabetes y LDL-C ≥70 mg/dL → intensidad moderada; ninguno requiere calcular el riesgo antes.",
+        "No: invierte las intensidades correctas para cada escenario.",
+        "No: el umbral de 190 mg/dL es para hipercolesterolemia severa, y el de diabetes es ≥70 mg/dL; no cualquier anomalía basta por sí sola.",
+        "No: estos dos escenarios son precisamente los que activan el tratamiento sin necesidad de calcular antes el riesgo de ASCVD."
+      ]
+    },
+    {
+      "id": "mi-c157",
+      "topic": "Cardiología · RCV y dislipidemia: escalamiento a estatina de alta intensidad en diabetes",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Una mujer de 52 años con diabetes mellitus tiene <span class='hy'>múltiples factores de riesgo cardiovascular adicionales</span>. ¿Qué intensidad de estatina es razonable en este caso?",
+      "options": [
+        "Una estatina de alta intensidad, con el objetivo de reducir el LDL-C en 50% o más",
+        "Una estatina de intensidad moderada, igual que en cualquier paciente con diabetes sin otros factores",
+        "No se debe iniciar estatina hasta que el LDL-C supere 190 mg/dL",
+        "Una estatina de baja intensidad, para minimizar el riesgo de efectos adversos"
+      ],
+      "correct": 0,
+      "whyCorrect": "En pacientes con diabetes mellitus de mayor riesgo, en especial con múltiples factores de riesgo adicionales, es razonable usar una estatina de alta intensidad para reducir el LDL-C en 50% o más.",
+      "pearl": "Diabetes mellitus + múltiples factores de riesgo adicionales (o edad 50-75 años) escala de estatina moderada a alta intensidad, con meta de reducción del LDL-C ≥50%.",
+      "trap": "Mantener la intensidad moderada «por defecto» en diabetes mellitus, sin escalar a alta intensidad cuando hay múltiples factores de riesgo adicionales.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
+          "texto": "In patients with diabetes mellitus at higher risk, especially those with multiple risk factors or those 50 to 75 years of age, it is reasonable to use a high-intensity statin to reduce the LDL-C level by ≥50%."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: con diabetes y múltiples factores de riesgo adicionales, es razonable escalar a estatina de alta intensidad con meta de reducción ≥50%.",
+        "No: la intensidad moderada es la conducta de entrada sin otros factores; con múltiples factores adicionales se escala a alta intensidad.",
+        "No: el umbral de LDL-C ≥190 mg/dL no es el criterio para escalar la intensidad en diabetes mellitus con factores adicionales.",
+        "No: la baja intensidad no es la opción recomendada en diabetes mellitus con mayor riesgo cardiovascular."
+      ]
+    },
+    {
+      "id": "mi-c158",
+      "topic": "Cardiología · RCV y dislipidemia: puntaje de calcio coronario en la decisión de estatina",
+      "difficulty": "residencia",
+      "src": "aha_chol18",
+      "vignette": "Un paciente de riesgo intermedio para ASCVD, en quien la decisión de iniciar una estatina es incierta, se somete a un puntaje de calcio coronario (CAC) que resulta en <span class='hy'>0 (cero)</span>. ¿Qué implica este resultado?",
+      "options": [
+        "El tratamiento con estatina puede diferirse o suspenderse, salvo en ciertos grupos de mayor riesgo",
+        "Un CAC de 0 descarta por completo la necesidad de iniciar cualquier estatina, en cualquier paciente, sin excepción alguna",
+        "Un CAC de 0 obliga a iniciar una estatina de alta intensidad de inmediato",
+        "El resultado del CAC no influye en la decisión de iniciar o no una estatina"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cuando la decisión de iniciar una estatina es incierta, puede medirse el CAC; un resultado de 0 permite diferir o suspender el tratamiento con estatina, salvo en ciertos grupos de mayor riesgo (p. ej., diabetes mellitus, tabaquismo activo o antecedente familiar fuerte).",
+      "pearl": "CAC = 0 → la estatina puede diferirse o suspenderse en la mayoría de los pacientes de riesgo incierto, pero no en todos; hay grupos de excepción.",
+      "trap": "Tratar un CAC de 0 como una regla absoluta que descarta la estatina en cualquier paciente, sin considerar los grupos de excepción que sí la requieren.",
+      "cita": [
+        {
+          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 9",
+          "texto": "if a decision about statin therapy is uncertain, consider measuring CAC... If CAC is zero, treatment with statin therapy may be withheld or delayed, except in certain groups."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un CAC de 0 permite diferir o suspender la estatina, salvo en ciertos grupos de mayor riesgo.",
+        "No: el CAC de 0 no es una regla absoluta; existen grupos de excepción en los que sí se recomienda la estatina.",
+        "No: un CAC de 0 va en la dirección contraria: permite diferir o suspender la estatina, no iniciarla de inmediato.",
+        "No: el CAC sí influye en la decisión cuando el riesgo calculado deja la conducta incierta."
+      ]
     }
   ],
   "fichas": [
