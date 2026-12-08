@@ -467,7 +467,7 @@ function estInformeHTML(inf){
   return `<div class="informe stack">
     <div class="xs muted">Informe del ${fmtDate(inf.at)}</div>
     <p class="small" style="margin:0"><b>${esc(d.resumen)}</b></p>
-    ${(d.patrones || []).length ? `<div class="stack" style="gap:6px"><b class="small">🔍 Lo que descubrí en tus datos</b>${d.patrones.map(x => `<div class="note" style="margin:0"><b class="small">${esc(x.hallazgo)}</b><div class="xs muted" style="margin-top:2px">${esc(x.evidencia)}</div></div>`).join("")}</div>` : ""}
+    ${(d.patrones || []).length ? `<div class="stack" style="gap:6px"><b class="small">🔍 Lo que descubrí en tus datos</b>${d.patrones.map(x => `<div class="note" style="margin-top:6px"><b class="small">${esc(x.hallazgo)}</b><div class="xs muted" style="margin-top:2px">${esc(x.evidencia)}</div></div>`).join("")}</div>` : ""}
     ${d.fortalezas.length ? `<div><b class="small">✅ Lo que está funcionando</b><ul class="small">${d.fortalezas.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${d.problemas.length ? `<div><b class="small">⚠️ Lo que te está frenando</b><ul class="small">${d.problemas.map(x => `<li><b>${esc(x.titulo)}</b> — ${esc(x.evidencia)}</li>`).join("")}</ul></div>` : ""}
     ${d.recomendaciones.length ? `<div class="stack" style="gap:6px"><b class="small">🛠️ Qué hacer</b>${d.recomendaciones.map(x => { const h = EST_HERRAMIENTAS[x.herramienta] || EST_HERRAMIENTAS.ninguna;

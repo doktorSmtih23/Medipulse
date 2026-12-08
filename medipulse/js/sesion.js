@@ -339,8 +339,8 @@ function endSession(showSummary){
     ${recuerdoResumenHTML(s.results)}
     ${rec.length ? `<button class="btn block" id="recBtn">✍️ Recuerdo libre de lo que fallaste (${rec.length})</button>` : ""}
     ${fichasFallosHTML(ff)}
-    ${ref ? `<div class="note trap" style="text-align:left;margin:0"><b>🧱 Bloque de refuerzo: ${esc(refuerzoTitulo(ref))}</b><div class="xs" style="margin-top:4px">${refuerzoPor(ref)}</div><button class="btn sm" id="refBtn" style="margin-top:8px">Hacer el bloque · ${ref.items.length} casos</button></div>` : ""}
-    <div class="note" style="text-align:left;margin:0"><b>🔥 Racha: ${streak()} día${streak()===1?"":"s"}</b><div class="xs muted" style="margin-top:4px">${s.lazy?"Lo difícil era empezar. ¿Y si haces otros 5 minutos ahora que ya entraste en ritmo?":"Lo que fallaste vuelve en tu repaso en el momento justo."}</div></div>
+    ${ref ? `<div class="note trap" style="text-align:left"><b>🧱 Bloque de refuerzo: ${esc(refuerzoTitulo(ref))}</b><div class="xs" style="margin-top:4px">${refuerzoPor(ref)}</div><button class="btn sm" id="refBtn" style="margin-top:8px">Hacer el bloque · ${ref.items.length} casos</button></div>` : ""}
+    <div class="note" style="text-align:left"><b>🔥 Racha: ${streak()} día${streak()===1?"":"s"}</b><div class="xs muted" style="margin-top:4px">${s.lazy?"Lo difícil era empezar. ¿Y si haces otros 5 minutos ahora que ya entraste en ritmo?":"Lo que fallaste vuelve en tu repaso en el momento justo."}</div></div>
     ${s.lazy?'<button class="btn primary block" id="moreBtn">Otros 5 minutos 💪</button>':""}
     <button class="btn ${s.lazy?"ghost":"primary"} block" data-go="hoy">Volver a Hoy</button></div>`;
   $("#diagGo") && ($("#diagGo").onclick = ()=>{ const sp = $("#diagGo").dataset.spec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });
