@@ -95,6 +95,10 @@ main{padding:20px 0 24px}
 .btn.block{width:100%}
 .btn.sm{padding:6px 10px;font-size:13px;border-radius:10px}
 a.btn{text-decoration:none;display:inline-block}
+/* Fila de botones cortos que se reparten el ancho por igual y centran ícono+texto (en vez de quedar
+   pegados a la izquierda con espacio muerto a la derecha). */
+.row.parejo>.btn{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center}
+.row.parejo>.btn svg{margin-right:0}
 .btn:disabled{opacity:.5;cursor:default}
 .mode{display:block;text-align:left;border:2px solid var(--border);background:var(--panel);border-radius:16px;padding:16px;width:100%;transition:transform .12s,border-color .12s}
 .mode:hover{transform:translateY(-2px)}
