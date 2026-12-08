@@ -1236,6 +1236,100 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+      "id": "ped-c141",
+      "topic": "Neonatología · Cardiopatías congénitas: cianóticas vs. acianóticas",
+      "difficulty": "residencia",
+      "src": "cto_cardio_cong",
+      "vignette": "Recién nacido con cianosis generalizada desde las primeras horas de vida. <span class='hy'>La cianosis no mejora con oxígeno suplementario al 100 %</span> y no hay un soplo significativo al examen. ¿Cuál es el mecanismo fisiopatológico que mejor explica esta cianosis?",
+      "options": [
+        "Hiperaflujo pulmonar por cortocircuito de izquierda a derecha, sin ningún paso de sangre desoxigenada a la circulación sistémica en este momento",
+        "Hipertensión pulmonar aguda reactiva al frío ambiental, sin ningún cortocircuito intracardíaco",
+        "Cortocircuito de derecha a izquierda, con paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar el lecho capilar pulmonar",
+        "Vasoconstricción pulmonar periférica aislada, sin ningún cortocircuito intracardíaco"
+      ],
+      "correct": 2,
+      "whyCorrect": "La cianosis de las cardiopatías congénitas se debe al paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar el lecho capilar pulmonar, es decir, a un cortocircuito de derecha a izquierda; por este mecanismo, a diferencia de la cianosis de causa respiratoria, no responde a la oxigenoterapia.",
+      "pearl": "Cianótica = cortocircuito D-I (no responde a oxígeno al 100 %). Acianótica = cortocircuito I-D, con hiperaflujo o plétora pulmonar, sin cianosis (salvo evolución tardía a fisiología de Eisenmenger).",
+      "trap": "Atribuir la cianosis que no mejora con oxígeno a una causa pulmonar aislada, sin considerar un cortocircuito cardíaco de derecha a izquierda.",
+      "cita": [
+        {
+          "donde": "Manual CTO, Cardiopatías congénitas (cap. 8)",
+          "texto": "La cianosis (coloración azulada de la piel y las mucosas) es secundaria a una hipoxemia mantenida de la sangre arterial que llega a los tejidos. En las cardiopatías congénitas se debe al paso de sangre venosa desoxigenada a la circulación sistémica sin atravesar por el lecho capilar pulmonar, es decir, a un cortocircuito de derecha a izquierda (D-I), por lo que no responde a oxigenoterapia"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el cortocircuito de izquierda a derecha produce hiperaflujo pulmonar, no cianosis, salvo que evolucione tardíamente a fisiología de Eisenmenger.",
+        "No: no existe tal entidad como causa de cianosis neonatal persistente que no mejora con oxígeno; hay que buscar un cortocircuito cardíaco.",
+        "Correcta: el cortocircuito de derecha a izquierda hace que sangre desoxigenada llegue a la circulación sistémica sin pasar por el pulmón, por lo que la cianosis no responde a oxígeno.",
+        "No: una vasoconstricción pulmonar aislada no explica una cianosis que no responde a oxígeno al 100 % sin otro hallazgo respiratorio."
+      ]
+    },
+    {
+      "id": "ped-c142",
+      "topic": "Neonatología · Cardiopatías congénitas ductus-dependientes",
+      "difficulty": "residencia",
+      "src": "cto_cardio_cong",
+      "vignette": "Recién nacido de 2 días, previamente rosado, que presenta <span class='hy'>cianosis intensa de inicio súbito</span> coincidiendo con el cierre progresivo del conducto arterioso. El ecocardiograma muestra d-transposición de grandes arterias. ¿Cuál es la conducta inicial más apropiada mientras se define el manejo quirúrgico definitivo?",
+      "options": [
+        "Suspender todo soporte farmacológico y esperar el cierre completo del conducto arterioso",
+        "Iniciar diuréticos de asa para disminuir la precarga del ventrículo derecho",
+        "Iniciar un betabloqueador para disminuir la frecuencia cardíaca y el consumo de oxígeno",
+        "Iniciar prostaglandina E1 para mantener el conducto arterioso permeable"
+      ],
+      "correct": 3,
+      "whyCorrect": "En la transposición de grandes arterias existen dos circulaciones en paralelo que requieren comunicación entre ambas (foramen oval, CIA, ductus o CIV) para que haya mezcla de sangre oxigenada y venosa. La cianosis aumenta al cerrarse el foramen oval y el ductus, por lo que se emplea prostaglandina E1 para mantenerlo permeable mientras se define la corrección definitiva.",
+      "pearl": "Lesiones ductus-dependientes clásicas: d-transposición de grandes arterias, coartación aórtica preductal, atresia tricúspide y síndrome de ventrículo izquierdo hipoplásico. Todas requieren prostaglandina E1 para mantener el ductus permeable.",
+      "trap": "Dejar que el conducto arterioso se cierre espontáneamente en una cardiopatía ductus-dependiente, lo que agrava la cianosis o el compromiso hemodinámico.",
+      "cita": [
+        {
+          "donde": "Manual CTO, Cardiopatías congénitas (cap. 8)",
+          "texto": "Este proceso provoca la existencia de dos circulaciones en paralelo, por lo que es necesaria la existencia de comunicación entre ambas (foramen oval permeable, CIA, DAP y/o CIV) con mezcla de sangre oxigenada y venosa para que sea posible la supervivencia tras el parto. Estos neonatos presentan cianosis intensa desde el nacimiento, que aumenta al cerrarse el foramen oval y el ductus (para conseguir que permanezca permeable se emplea prostaglandina E1)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: suspender el soporte y permitir el cierre del conducto empeora la cianosis en una cardiopatía ductus-dependiente.",
+        "No: el objetivo inmediato es mantener el ductus permeable, no disminuir la precarga con diuréticos.",
+        "No: un betabloqueador no mantiene permeable el conducto arterioso ni corrige la mezcla de sangre insuficiente.",
+        "Correcta: la prostaglandina E1 mantiene permeable el conducto arterioso mientras se define la corrección quirúrgica definitiva."
+      ]
+    },
+    {
+      "id": "ped-c143",
+      "topic": "Neonatología · Prostaglandina E1: efecto adverso a vigilar",
+      "difficulty": "residencia",
+      "src": "gordon_pge1_24",
+      "vignette": "Recién nacido con cardiopatía congénita ductus-dependiente que recibe infusión de prostaglandina E1 (alprostadil) para mantener el conducto arterioso permeable. <span class='hy'>A las pocas horas presenta episodios de cese de la respiración con desaturación</span>. ¿Cuál es la explicación más probable?",
+      "options": [
+        "Progresión natural de la cardiopatía congénita, sin relación con el medicamento administrado",
+        "Sobrecarga de volumen por la infusión del medicamento, independiente de su efecto farmacológico conocido",
+        "Una infección respiratoria intercurrente no relacionada con la infusión de prostaglandina E1",
+        "Apnea asociada a la infusión de prostaglandina E1, un efecto adverso reconocido de este medicamento"
+      ],
+      "correct": 3,
+      "whyCorrect": "La apnea es uno de los efectos adversos reconocidos de las dosis estándar de alprostadil (prostaglandina E1), junto con rubicundez, bradicardia, hipotensión, taquicardia, edema, fiebre y convulsiones, entre otros; su frecuencia tiende a aumentar con dosis más altas del medicamento.",
+      "pearl": "Prostaglandina E1 (alprostadil): mantiene permeable el ductus en cardiopatías ductus-dependientes; vigilar apnea, fiebre e hipotensión como efectos adversos frecuentes, con mayor riesgo a dosis más altas.",
+      "trap": "Atribuir la apnea solo a la cardiopatía de base o a una infección, sin considerar que es un efecto adverso reconocido de la prostaglandina E1 que exige vigilancia respiratoria.",
+      "cita": [
+        {
+          "donde": "Effectiveness of Alprostadil for Ductal Patency (Gordon CM, Tan JT, Carr RR)",
+          "texto": "Standard doses of alprostadil have been associated with flushing, bradycardia, hypotension, tachycardia, edema, cardiac arrest, pyrexia, seizures, apnea, diarrhea, intravascular coagulation, and hypokalemia."
+        },
+        {
+          "donde": "Effectiveness of Alprostadil for Ductal Patency (Gordon CM, Tan JT, Carr RR)",
+          "texto": "Adverse drug events were common, and apnea and pyrexia occurred more frequently as doses increased"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la cardiopatía de base no explica por sí sola episodios de apnea que coinciden con el inicio de la infusión de un medicamento con ese efecto adverso reconocido.",
+        "No: la apnea asociada a la prostaglandina E1 no se describe como un efecto de sobrecarga de volumen, sino como un efecto adverso reconocido del medicamento.",
+        "No: no hay datos de infección en este caso; la apnea que acompaña el inicio de la infusión de prostaglandina E1 es, ante todo, un efecto adverso conocido del medicamento.",
+        "Correcta: la apnea es un efecto adverso reconocido de las dosis estándar de prostaglandina E1, y su frecuencia aumenta con dosis más altas."
+      ]
+    },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",

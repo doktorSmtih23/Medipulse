@@ -178,5 +178,10 @@ const SOURCES = [
   {id:"ilae_clas25", t:"Clasificación actualizada de las crisis epilépticas: documento de posición de la ILAE (Beniczky S, Trinka E, Wirrell E, et al.)", r:"Epilepsia, 2025 (traducción oficial ILAE)", y:2025, k:"guideline"},
   {id:"annals_epilepsy25", t:"Epilepsy (In the Clinic) (Krishnamurthy KB)", r:"Annals of Internal Medicine, 2025;178(4):ITC49-ITC64", y:2025, k:"article"},
   {id:"sanad2_val21", t:"The SANAD II study of the effectiveness and cost-effectiveness of levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy / valproate versus levetiracetam for generalised and unclassifiable epilepsy (Marson A, Burnside G, Appleton R, et al.)", r:"The Lancet, 2021;397:1363-1374 y 1375-1386", y:2021, k:"article"},
+  {id:"cto_cardio_cong", t:"Manual CTO de Medicina y Cirugía, 14.ª edición: Cardiopatías congénitas (cap. 8)", r:"CTO Editorial, 2024", y:2024, k:"book"},
+  {id:"gordon_pge1_24", t:"Effectiveness of Alprostadil for Ductal Patency (Gordon CM, Tan JT, Carr RR)", r:"The Journal of Pediatric Pharmacology and Therapeutics, 2024;29(1):37-44", y:2024, k:"article"},
+  {id:"rodriguez_cuello_toc", t:"AbstracTOC Trauma de cuello (Rodríguez Cano SC, residente de Cirugía General, Universidad de Antioquia)", r:"Cursos TOC SAS, actualización dic. 2024", y:2024, k:"book"},
+  {id:"botero_cuello_slides", t:"Trauma de cuello (Botero Mora LM, residente de Cirugía General)", r:"Material docente de Cirugía General", y:2022, k:"book", v:"El documento no indica el año de publicación; su bibliografía interna llega hasta 2012 (British Journal of Surgery)."},
+  {id:"volpi_ss13", t:"Serotonin Syndrome (Volpi-Abadie J, Kaye AM, Kaye AD)", r:"The Ochsner Journal, 2013;13(4):533-540", y:2013, k:"article"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
