@@ -1594,6 +1594,198 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+      "id": "ped-c117",
+      "topic": "Nefrología · IVU: cuándo evaluar",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "vignette": "Niña de 14 meses, sin foco infeccioso evidente, con fiebre de 38.5 °C que inició hace 30 horas. Está activa, hidratada y en buen estado general. La madre pregunta si deben esperar más días antes de hacerle un examen de orina.",
+      "options": [
+        "Esperar 5 días de observación antes de evaluar",
+        "Evaluar para infección urinaria dentro de las 72 horas del inicio de la fiebre",
+        "Evaluar solo si la fiebre persiste más de una semana",
+        "No es necesario evaluar salvo que aparezcan síntomas urinarios"
+      ],
+      "correct": 1,
+      "whyCorrect": "La AAP 2026 sugiere evaluar para infección urinaria dentro de las 72 horas del inicio de los síntomas, en lugar de un período más largo de observación, en niños médicamente no complejos de 2 a 24 meses con fiebre sin foco y en los de 2 a 5 años con síntomas sugestivos de IVU.",
+      "pearl": "La evaluación debe adelantarse en niños de mayor riesgo: anomalía estructural urinaria conocida, IVU febril previa o síntomas de pielonefritis como dolor en flanco.",
+      "trap": "Prolongar la observación más de 72 horas asumiendo que es solo un cuadro viral.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 1: In medically noncomplex children ages 2 months to 24 months with fever without an identified source, and in children ages 2 to 5 years with symptoms suggestive of urinary tract infection (UTI [eg, dysuria, new-onset urinary urgency or frequency]), the AAP Guideline Panel suggests medical evaluation for UTI within 72 hours of symptom onset rather than a longer period of observation (conditional recommendation, low certainty of evidence)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: una observación tan larga retrasa el diagnóstico y tratamiento de una IVU.",
+        "Correcta: evaluar dentro de las 72 horas del inicio de la fiebre o los síntomas.",
+        "No: no se recomienda esperar tanto tiempo antes de evaluar.",
+        "No: la evaluación se basa en el tiempo de síntomas, no en que aparezcan síntomas urinarios adicionales."
+      ]
+    },
+    {
+      "id": "ped-c118",
+      "topic": "Nefrología · IVU: ecografía renal y de vías urinarias",
+      "difficulty": "residencia",
+      "src": "aap_ivu26",
+      "vignette": "Niño de 3 años con su <span class='hy'>primera infección urinaria febril</span>, ya resuelta con antibiótico oral. Los padres preguntan si necesita algún estudio de imagen.",
+      "options": [
+        "Ningún estudio de imagen tras la primera IVU febril",
+        "Ecografía renal y de vías urinarias, para buscar anomalías estructurales",
+        "Gammagrafía DMSA como primer estudio",
+        "Cistouretrografía miccional de entrada"
+      ],
+      "correct": 1,
+      "whyCorrect": "La AAP 2026 recomienda realizar ecografía renal y de vías urinarias, en lugar de no realizarla, en menores de 5 años con una primera IVU febril, para detectar anomalías estructurales o hallazgos asociados a reflujo vesicoureteral, no para detectar el reflujo en sí.",
+      "pearl": "La cistouretrografía miccional no es de rutina si la ecografía es normal (ver estudio escalonado tras la primera IVU febril).",
+      "trap": "Omitir todo estudio de imagen, o saltar directo a cistouretrografía o gammagrafía sin pasar primero por la ecografía.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 4: In children younger than 5 years in whom a first febrile UTI is diagnosed, the AAP Guideline Panel recommends performing renal and bladder ultrasound (RBUS), rather than not performing RBUS, to detect structural abnormalities or findings associated with VUR, not to detect VUR itself (strong recommendation, low certainty of evidence of the clinical impact of the detected abnormalities on RBUS, low certainty of evidence for ultrasound detection of VUR)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: se recomienda ecografía renal y de vías urinarias tras la primera IVU febril.",
+        "Correcta: ecografía renal y de vías urinarias, para detectar anomalías estructurales.",
+        "No: no es el primer estudio indicado.",
+        "No: no se indica de entrada."
+      ]
+    },
+    {
+      "id": "ped-c119",
+      "topic": "Nefrología · IVU: reflujo vesicoureteral",
+      "difficulty": "dificil",
+      "src": "aap_ivu26",
+      "vignette": "Niña de 2 años con IVU febril recurrente. La cistouretrografía miccional muestra <span class='hy'>reflujo vesicoureteral grado II, sin disfunción intestinal ni vesical</span>. Los padres preguntan por la profilaxis antibiótica continua.",
+      "options": [
+        "Profilaxis antibiótica continua de rutina, porque todo reflujo la requiere",
+        "Profilaxis antibiótica continua, por tratarse de reflujo de bajo riesgo",
+        "No usar profilaxis antibiótica continua de rutina, por ser reflujo de bajo riesgo",
+        "Reimplante ureteral quirúrgico de entrada"
+      ],
+      "correct": 2,
+      "whyCorrect": "La AAP 2026 sugiere no usar profilaxis antibiótica continua de rutina en el reflujo vesicoureteral de bajo riesgo (grado I-II sin disfunción intestinal o vesical). En reflujo de alto riesgo (grado IV-V, reflujo intrarrenal, cicatriz renal demostrada, anomalías estructurales, pielonefritis recurrente, bacteriemia con ingreso a UCI o disfunción intestinal/vesical) la profilaxis sí es una opción, según decisión compartida con la familia.",
+      "pearl": "El grado III de reflujo es una categoría de riesgo poco clara, donde la profilaxis es razonable según decisión compartida.",
+      "trap": "Asumir que todo reflujo vesicoureteral, sin importar el grado, requiere profilaxis antibiótica continua de rutina.",
+      "cita": [
+        {
+          "donde": "AAP 2026, guía de infección urinaria (8 días a 5 años)",
+          "texto": "Key Action Statement 6: In children with low-risk VUR, the AAP Guideline Panel suggests against using routine CAP (conditional recommendation, low certainty of evidence)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: en el reflujo de bajo riesgo se sugiere no usar profilaxis de rutina.",
+        "No: el grado II sin disfunción intestinal/vesical es bajo riesgo, no indicación de profilaxis.",
+        "Correcta: no usar profilaxis antibiótica continua de rutina en reflujo de bajo riesgo.",
+        "No: no es el manejo inicial de un reflujo grado II."
+      ]
+    },
+    {
+      "id": "ped-c120",
+      "topic": "Infectología · NAC pediátrica: tratamiento ambulatorio",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niña de 4 años previamente sana con neumonía adquirida en la comunidad no complicada, diagnosticada por clínica, sin signos de dificultad respiratoria ni criterios de hospitalización. Se decide manejo ambulatorio.",
+      "options": [
+        "Amoxicilina oral en altas dosis (80-90 mg/kg/día) por 3 a 5 días",
+        "Amoxicilina-clavulanato oral por 10 días",
+        "Azitromicina oral como primera línea en todos los casos",
+        "Cefuroxima oral por 14 días"
+      ],
+      "correct": 0,
+      "whyCorrect": "La amoxicilina oral en monoterapia es el antibiótico empírico de primera línea para la neumonía no complicada en manejo ambulatorio, con buena actividad contra S. pneumoniae a dosis altas. En pacientes que mejoran clínicamente, un curso de 3 a 5 días no es inferior a un esquema de 10 días en respuesta clínica, falla terapéutica o reingresos, y reduce la exposición a antibióticos.",
+      "pearl": "La azitromicina se reserva para sospecha de atípicos (Mycoplasma), según sospecha clínica, en niños en edad escolar o en falla terapéutica.",
+      "trap": "Usar un antibiótico de amplio espectro o un curso prolongado por defecto en una neumonía ambulatoria no complicada.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 6, Terapia empírica ambulatoria",
+          "texto": "Outpatient. Presumed bacterial first line: Amoxicillin, oral. Dose: 80-90 mg/kg/day divided twice daily or 35-50 mg/kg/day divided 3 times daily if S pneumoniae resistance rate is low. Duration: 3 to 5 d."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Summary",
+          "texto": "Narrow-spectrum oral therapy with amoxicillin is favored as the first line empirical outpatient treatment of mild CAP; similarly, ampicillin is recommended as first line inpatient treatment of presumed bacterial pneumonia. Treatment for suspected atypical pneumonia should be considered based on clinical suspicion, in school-aged children, and treatment failures (Level of evidence: strong)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: amoxicilina oral en altas dosis, curso corto de 3 a 5 días.",
+        "No: no es el antibiótico de primera línea ni el curso recomendado para una neumonía ambulatoria no complicada.",
+        "No: se reserva para sospecha de atípicos según el cuadro clínico, no para todos los casos.",
+        "No: no es primera línea ni se recomienda ese curso prolongado."
+      ]
+    },
+    {
+      "id": "ped-c121",
+      "topic": "Infectología · NAC pediátrica: tratamiento hospitalario",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 5 años, con esquema de vacunación completo, hospitalizado por neumonía con <span class='hy'>consolidación en lóbulo medio derecho y un pequeño derrame paraneumónico</span>, sin criterios de sepsis. Se decide iniciar antibiótico parenteral empírico en altas dosis.",
+      "options": [
+        "Ampicilina parenteral en altas dosis",
+        "Ceftriaxona",
+        "Vancomicina",
+        "Clindamicina"
+      ],
+      "correct": 0,
+      "whyCorrect": "La ampicilina parenteral en altas dosis (300-400 mg/kg/día) es el antibiótico de primera línea para la neumonía bacteriana presunta en el paciente hospitalizado, porque alcanza niveles séricos suficientes para superar la resistencia neumocócica. Las cefalosporinas de tercera generación como la ceftriaxona se reservan para pacientes con sepsis, inmunización parcial o ausente, o menores de 6 meses.",
+      "pearl": "Vancomicina o clindamicina se añaden solo si se busca cobertura para Staphylococcus aureus (incluido SARM).",
+      "trap": "Elegir ceftriaxona de entrada en un paciente completamente inmunizado y sin sepsis, en lugar de ampicilina.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Tabla 6, Terapia empírica hospitalaria",
+          "texto": "Inpatient. Presumed bacterial first line: Ampicillin, parenteral. Dose: 300-400 mg/kg/day divided 4 times daily. Duration: 1 to 3 d followed by 3 d of oral therapy."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Management",
+          "texto": "Parenteral high-dose ampicillin (300-400mg/kg/d) monotherapy has been the agent of choice for most patients as ampicillin can reach higher serum levels and overcome pneumococcal resistance, although clinical studies with lower doses of ampicillin are lacking. [...] Additionally, third-generation cephalosporins should be considered empirical treatment in patients who present with sepsis, are partially immunized, unvaccinated, or children younger than 6 months of age."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: ampicilina parenteral en altas dosis es la primera línea hospitalaria en este paciente.",
+        "No: la ceftriaxona se reserva para sepsis, inmunización parcial/ausente o menores de 6 meses.",
+        "No: se usa cuando se busca cobertura para S. aureus, no como primera línea.",
+        "No: se usa cuando se busca cobertura para S. aureus, no como primera línea."
+      ]
+    },
+    {
+      "id": "ped-c122",
+      "topic": "Infectología · NAC pediátrica: falla terapéutica y complicaciones",
+      "difficulty": "dificil",
+      "src": "pir_nac26",
+      "vignette": "Niño de 6 años hospitalizado por neumonía, en antibiótico parenteral apropiado. Al <span class='hy'>tercer día sigue febril</span>, con dolor torácico derecho y disminución del murmullo vesicular en la base derecha.",
+      "options": [
+        "Cambiar empíricamente a un antibiótico de mayor espectro, sin estudios adicionales",
+        "Solicitar radiografía de tórax o ecografía torácica para descartar una complicación",
+        "Repetir hemocultivo, PCR y procalcitonina seriados antes de cualquier imagen",
+        "Esperar 48 horas más, porque la falla terapéutica se define a las 72 horas"
+      ],
+      "correct": 1,
+      "whyCorrect": "La falla terapéutica se define por falta de mejoría clínica o de laboratorio, o empeoramiento de síntomas, tras 48 horas de antibiótico apropiado (no 72). Ante falla terapéutica debe sospecharse una complicación en todo niño con neumonía, y la radiografía de tórax o la ecografía torácica son los pasos iniciales recomendados en la evaluación.",
+      "pearl": "Hemograma, PCR, procalcitonina y hemocultivo no aportan beneficio adicional para identificar complicaciones, aunque pueden servir para monitorizar la evolución.",
+      "trap": "Escalar el antibiótico a ciegas sin imágenes, o esperar más de 48 horas pensando que la falla terapéutica se define a las 72 horas.",
+      "cita": [
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Management",
+          "texto": "Treatment failure is considered when there is a lack of clinical or laboratory improvement, or when symptoms worsen despite receiving 48 hours of appropriate antibiotic administration."
+        },
+        {
+          "donde": "Pediatrics in Review 2026, Pneumonia · Complications and Sequelae",
+          "texto": "However, it is paramount to suspect complications in all children with CAP presenting with treatment failure. In such instances, CXRs or ultrasonography are recommended as initial steps in evaluation. Laboratory testing with CBC, CRP, PCT, and blood culture do not provide additional benefit in identifying complications, but may be useful for monitoring disease progression."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: antes de escalar el antibiótico se debe descartar una complicación con imágenes.",
+        "Correcta: ante falla terapéutica, la radiografía de tórax o la ecografía son los pasos iniciales.",
+        "No: los estudios de laboratorio no aportan beneficio adicional para identificar complicaciones.",
+        "No: la falla terapéutica se define a las 48 horas, no a las 72."
+      ]
+    },
+    {
       "id": "ped-c42",
       "topic": "Ortopedia · Fracturas fisarias (Salter-Harris)",
       "difficulty": "residencia",
