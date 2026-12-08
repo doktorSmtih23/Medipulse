@@ -2955,6 +2955,104 @@ MP_CONTENIDO.agregar({
         "No: la ventana de seguridad de la succinilcolina en el paciente quemado se define por el tiempo transcurrido (24 horas), no por el porcentaje de superficie corporal afectada.",
         "No: la ventana de seguridad se define por el tiempo transcurrido desde la lesión, no por el grado de la quemadura."
       ]
+    },
+    {
+      "id": "cir-c89",
+      "topic": "Trauma · Cuello: zona I y estudios asociados",
+      "difficulty": "residencia",
+      "src": "rodriguez_cuello_toc",
+      "vignette": "Hombre de 24 años con herida por arma blanca en la base del cuello, <span class='hy'>por debajo del cartílago cricoides, limitada superiormente por este</span>, hemodinámicamente estable, sin hematoma expansivo, sin soplo ni déficit neurológico. ¿Qué estudio adicional es indispensable, dada la localización de la herida?",
+      "options": [
+        "Ecografía abdominal, porque la zona I compromete estructuras intraabdominales",
+        "Radiografía de tórax, por el riesgo de lesión torácica asociada en la zona I",
+        "Resonancia magnética cervical simple, sin contraste, como único estudio solicitado",
+        "Ninguno adicional: basta con el examen físico seriado durante la observación"
+      ],
+      "correct": 1,
+      "whyCorrect": "La zona I del cuello va desde el borde superior de las clavículas y la horquilla esternal hasta el cartílago cricoides, y comparte estructuras con el tórax; por eso, ante una herida penetrante en esta zona se debe descartar compromiso pulmonar, lo que hace indispensable la radiografía de tórax.",
+      "pearl": "Zona I: horquilla esternal/clavículas hasta el cricoides (comparte estructuras con el tórax). Zona II: cricoides hasta el ángulo de la mandíbula (la más lesionada, ~47%). Zona III: ángulo de la mandíbula hasta la base del cráneo.",
+      "trap": "Evaluar toda herida de cuello igual, sin considerar que la zona I comparte estructuras con el tórax y exige descartar compromiso pulmonar.",
+      "cita": [
+        {
+          "donde": "AbstracTOC Trauma de cuello (Rodríguez Cano SC), Tabla 1",
+          "texto": "I. Límite inferior: borde superior de las clavículas y la horquilla esternal. Límite superior: Cartílago cricoides."
+        },
+        {
+          "donde": "AbstracTOC Trauma de cuello (Rodríguez Cano SC)",
+          "texto": "Las heridas penetrantes en zona 1, se debe descartar compromiso pulmonar."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la zona I no incluye estructuras intraabdominales; su límite superior es el cartílago cricoides.",
+        "Correcta: la zona I comparte estructuras con el tórax (vértice pulmonar, grandes vasos), por lo que debe descartarse compromiso pulmonar con radiografía de tórax.",
+        "No: la resonancia magnética simple no es el estudio indicado para descartar compromiso torácico asociado a una herida de zona I.",
+        "No: la localización en zona I exige descartar compromiso pulmonar con un estudio adicional, no solo el examen físico seriado."
+      ]
+    },
+    {
+      "id": "cir-c90",
+      "topic": "Trauma · Cuello: signos duros vs. signos blandos",
+      "difficulty": "residencia",
+      "src": "rodriguez_cuello_toc",
+      "vignette": "Mujer de 30 años con herida por arma blanca en zona II del cuello. Está hemodinámicamente estable; al examen tiene <span class='hy'>un hematoma cervical estable, no expansivo, sin soplo ni déficit neurológico</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+        "Exploración quirúrgica inmediata del cuello, por tratarse de zona II",
+        "Angiotomografía de cuello y observación, dado que solo presenta un signo blando de lesión vascular",
+        "Ligadura profiláctica de la carótida ipsilateral",
+        "Alta con manejo ambulatorio, sin ningún estudio adicional, por estar hemodinámicamente estable en este momento"
+      ],
+      "correct": 1,
+      "whyCorrect": "Un hematoma cervical estable (no expansivo), sin soplo, frémito ni déficit neurológico, es un signo blando de lesión vascular. En un paciente hemodinámicamente estable, los signos blandos permiten estudio diagnóstico (angiotomografía) con observación, reservando la exploración quirúrgica inmediata para los signos duros.",
+      "pearl": "Signos duros de lesión vascular cervical (hemorragia pulsátil, hematoma expansivo, soplo/frémito, choque refractario, ausencia de pulsos) → manejo quirúrgico. Signos blandos (hematoma estable, disminución de pulsos, trayecto vascular de la herida) → angiotomografía y observación si el paciente está estable.",
+      "trap": "Decidir la cirugía inmediata solo por la zona anatómica (II), sin considerar que el paciente está estable y únicamente presenta un signo blando.",
+      "cita": [
+        {
+          "donde": "AbstracTOC Trauma de cuello (Rodríguez Cano SC), Tabla 3",
+          "texto": "Lesión vascular. Signos duros (certeza): Hemorragia pulsátil, hematoma expansivo, soplo, frémito o choque refractario, ausencia de pulsos. Signos blandos (sugestivos): Historia de sangrado, hematoma estable, trayecto vascular, disminución de pulsos, HPAF."
+        },
+        {
+          "donde": "AbstracTOC Trauma de cuello (Rodríguez Cano SC)",
+          "texto": "Signos duros = manejo quirúrgico. Signos leves = estudios adicionales."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la zona II no define por sí sola la conducta; un hematoma estable es un signo blando, no un signo duro.",
+        "Correcta: un hematoma estable sin otros signos duros es un signo blando; en un paciente estable, esto permite angiotomografía y observación.",
+        "No: no hay indicación de ligadura profiláctica; el signo blando permite estudio diagnóstico, no una intervención vascular directa.",
+        "No: la herida penetrante de cuello con un signo blando exige estudio adicional (angiotomografía), no solo alta con manejo ambulatorio."
+      ]
+    },
+    {
+      "id": "cir-c91",
+      "topic": "Trauma · Cuello: abandono de la exploración quirúrgica obligatoria por zonas",
+      "difficulty": "residencia",
+      "src": "botero_cuello_slides",
+      "vignette": "Un residente sugiere explorar quirúrgicamente de inmediato toda herida penetrante en zona II del cuello, sin importar los signos clínicos, siguiendo el abordaje clásico por zonas. <span class='hy'>¿Por qué el enfoque actual ha abandonado la exploración quirúrgica obligatoria para toda herida de zona II?</span>",
+      "options": [
+        "Porque la exploración quirúrgica obligatoria de la zona II se asociaba a más del 25% de cervicotomías no terapéuticas",
+        "Porque las heridas de zona II se manejan únicamente con angiografía, sin ninguna posibilidad de manejo quirúrgico posterior",
+        "Porque la zona II no contiene estructuras vasculares relevantes para el trauma penetrante",
+        "Porque el abordaje por zonas fue reemplazado por un protocolo que solo tiene en cuenta la zona III del cuello"
+      ],
+      "correct": 0,
+      "whyCorrect": "La exploración quirúrgica obligatoria de toda herida de zona II se abandonó porque se asociaba a una alta tasa de cervicotomías no terapéuticas (más del 25%), lo que impulsó el abordaje actual basado en los signos clínicos (duros/blandos) y la estabilidad hemodinámica, más que en la zona anatómica por sí sola.",
+      "pearl": "El abordaje 'sin zonas' no elimina la utilidad de las zonas para orientar qué estructuras buscar, pero reemplaza la cirugía obligatoria por zona con una decisión basada en signos clínicos y estabilidad hemodinámica.",
+      "trap": "Pensar que abandonar la exploración obligatoria por zonas significa que la zona ya no aporta ninguna información útil para el manejo.",
+      "cita": [
+        {
+          "donde": "Trauma de cuello (Botero Mora LM)",
+          "texto": "Exploración quirúrgica mandatoria. Abordaje selectivo por zonas. Zona II > 25% cervicotomías no terapéuticas. Abordaje sin zonas. British Journal of Surgery 2012; 99(Suppl 1): 149–154"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la exploración obligatoria de zona II se asociaba a más del 25% de cervicotomías no terapéuticas, lo que llevó al abordaje actual basado en signos clínicos.",
+        "No: la zona II sí puede requerir manejo quirúrgico cuando hay signos duros; la angiografía no sustituye la cirugía en esos casos.",
+        "No: la zona II contiene estructuras vasculares relevantes (carótidas, vertebrales); el abandono del abordaje por zonas no se debe a su irrelevancia vascular.",
+        "No: el abordaje actual no se limita a la zona III; tiene en cuenta los signos clínicos y la estabilidad hemodinámica en cualquier zona."
+      ]
     }
   ],
   "fichas": [
