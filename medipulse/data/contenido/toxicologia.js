@@ -751,6 +751,104 @@ MP_CONTENIDO.agregar({
         "No: el propofol no es preferible; puede empeorar la depresión cardiovascular en la toxicidad grave.",
         "No: no hay indicación de administrar propofol y emulsión lipídica juntos de forma sistemática."
       ]
+    },
+    {
+      "id": "tox-c23",
+      "topic": "Toxidrome simpaticomimético · Manejo de la agitación",
+      "difficulty": "residencia",
+      "src": "hoffman_tox25",
+      "vignette": "Hombre de 24 años consume cocaína en una fiesta. Llega a urgencias con <span class='hy'>agitación psicomotora, taquicardia, hipertensión arterial y diaforesis profusa</span>, sin alteración del nivel de consciencia. ¿Cuál es el tratamiento de primera línea para la agitación de este toxidrome?",
+      "options": [
+        "Haloperidol en dosis altas, como manejo de primera línea de cualquier agitación de origen tóxico",
+        "Benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario",
+        "Betabloqueadores no selectivos, como único manejo de la taquicardia y la hipertensión",
+        "Flumazenil, para revertir el efecto estimulante sobre el sistema nervioso central"
+      ],
+      "correct": 1,
+      "whyCorrect": "El toxidrome simpaticomimético se caracteriza por taquicardia, hipertensión, diaforesis y midriasis, con agitación psicomotora de origen central; su tratamiento incluye benzodiacepinas para la agitación y, si es necesario, un antihipertensivo adicional para controlar la frecuencia cardíaca y la presión arterial.",
+      "pearl": "Toxidrome simpaticomimético (cocaína, anfetaminas): taquicardia, hipertensión, midriasis, diaforesis, agitación. Tratamiento de la agitación: benzodiacepinas; antihipertensivo adicional si es necesario.",
+      "trap": "Usar haloperidol como manejo de primera línea en vez de las benzodiacepinas descritas para la agitación del toxidrome simpaticomimético.",
+      "cita": [
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A)",
+          "texto": "Their clinical effects include autonomic hyperactivity including tachycardia, hypertension, diaphoresis and pupillary dilation... psychomotor agitation, and sometimes psychosis. Treatment of the sympathomimetic toxidrome may include benzodiazepines for psychomotor agitation, and if needed antihypertensive medication to lower the heart rate and blood pressure."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la fuente describe las benzodiacepinas, no el haloperidol, como manejo de la agitación en este toxidrome.",
+        "Correcta: benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario para la taquicardia o la hipertensión.",
+        "No: el antihipertensivo se añade solo si es necesario, junto a las benzodiacepinas, no como único manejo aislado.",
+        "No: el flumazenil revierte benzodiacepinas; no tiene un papel en el manejo del toxidrome simpaticomimético."
+      ]
+    },
+    {
+      "id": "tox-c24",
+      "topic": "Síndrome serotoninérgico · Hallazgo neuromuscular característico",
+      "difficulty": "residencia",
+      "src": "volpi_ss13",
+      "vignette": "Mujer en tratamiento con un inhibidor selectivo de la recaptación de serotonina, a quien se le agrega tramadol para dolor. A las pocas horas presenta agitación, diaforesis y <span class='hy'>clonus e hiperreflexia marcados en las piernas</span>. ¿Qué hallazgo es característico del síndrome serotoninérgico y ayuda a orientar el diagnóstico?",
+      "options": [
+        "La hiperreflexia y el clonus predominan en las extremidades superiores, no en las inferiores",
+        "El cuadro clínico es idéntico en todos los pacientes, sin ningún espectro de gravedad entre leve y grave",
+        "La hiperreflexia, la rigidez y el clonus tienden a ser más prominentes en las extremidades inferiores",
+        "La fiebre está presente desde el inicio del cuadro, incluso en los casos de intensidad leve"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el síndrome serotoninérgico, los síntomas de hiperreflexia, rigidez y clonus tienden a ser más prominentes en las extremidades inferiores; los casos leves, además, suelen ser afebriles, por lo que la fiebre no es un hallazgo constante desde el inicio.",
+      "pearl": "Síndrome serotoninérgico: hiperreflexia, rigidez y clonus más prominentes en miembros inferiores. El espectro va de leve (generalmente afebril) a grave (hipertermia marcada, rigidez muscular).",
+      "trap": "Buscar hiperreflexia o clonus predominantemente en los miembros superiores, o esperar fiebre desde el inicio incluso en los casos leves.",
+      "cita": [
+        {
+          "donde": "Serotonin Syndrome (Volpi-Abadie J, Kaye AM, Kaye AD)",
+          "texto": "The symptoms of hyperreflexia, rigidity, and clonus tend to be more prominent in the lower extremities."
+        },
+        {
+          "donde": "Serotonin Syndrome (Volpi-Abadie J, Kaye AM, Kaye AD)",
+          "texto": "Patients with a mild syndrome are usually afebrile."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la hiperreflexia y el clonus predominan en las extremidades inferiores, no en las superiores.",
+        "No: el síndrome serotoninérgico tiene un espectro de gravedad, de leve a grave, no una presentación idéntica.",
+        "Correcta: la hiperreflexia, la rigidez y el clonus tienden a ser más prominentes en las extremidades inferiores.",
+        "No: los casos leves suelen ser afebriles; la fiebre no está presente desde el inicio en todos los casos."
+      ]
+    },
+    {
+      "id": "tox-c25",
+      "topic": "Toxidromes · Piel seca vs. piel húmeda como dato diferencial",
+      "difficulty": "residencia",
+      "src": "hoffman_tox25",
+      "vignette": "Un paciente ingresa con delirium, taquicardia y midriasis tras una posible intoxicación de causa no precisada. Al examen físico se encuentra <span class='hy'>piel seca y caliente, sin diaforesis</span>. ¿Qué hallazgo cutáneo permite diferenciar clínicamente el toxidrome anticolinérgico del simpaticomimético?",
+      "options": [
+        "Los dos toxidromes cursan de forma clínicamente idéntica con piel húmeda y diaforética, sin ninguna diferencia cutánea entre ellos",
+        "El toxidrome anticolinérgico cursa con piel seca, mientras que el simpaticomimético cursa con piel húmeda y diaforética",
+        "La piel seca es un hallazgo exclusivo del toxidrome colinérgico, no del anticolinérgico",
+        "La coloración roja o pálida de la piel es el único hallazgo cutáneo relevante para diferenciar estos dos toxidromes"
+      ],
+      "correct": 1,
+      "whyCorrect": "En la tabla comparativa de toxidromes, el hallazgo cutáneo del toxidrome anticolinérgico es piel seca y enrojecida (sin diaforesis), mientras que el simpaticomimético cursa con piel diaforética y enrojecida; esa presencia o ausencia de diaforesis es un dato clave para diferenciarlos clínicamente.",
+      "pearl": "Piel seca y caliente = anticolinérgico (sin diaforesis). Piel húmeda y diaforética = simpaticomimético (y también el colinérgico, que además cursa con miosis y DUMBELS).",
+      "trap": "Asumir que todos los toxidromes con agitación y midriasis cursan igual con la piel, sin usar la diaforesis (presente o ausente) como dato diferencial.",
+      "cita": [
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
+          "texto": "Skin: dry, flushed Misc: urinary retention, ↓ bowel sounds"
+        },
+        {
+          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
+          "texto": "Skin: diaphoretic, flushed"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el anticolinérgico cursa con piel seca, no húmeda; sí hay una diferencia cutánea clave entre ambos toxidromes.",
+        "Correcta: piel seca en el anticolinérgico frente a piel húmeda y diaforética en el simpaticomimético.",
+        "No: la piel seca (sin diaforesis) es el hallazgo del toxidrome anticolinérgico, no del colinérgico, que sí es diaforético.",
+        "No: la diaforesis (presente o ausente), no solo el color de la piel, es el dato diferencial clave entre estos toxidromes."
+      ]
     }
   ],
   "fichas": [],
