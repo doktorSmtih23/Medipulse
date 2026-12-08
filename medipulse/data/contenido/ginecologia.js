@@ -1694,6 +1694,186 @@ MP_CONTENIDO.agregar({
         "Correcta: golpes en la espalda alternados con 5 compresiones torácicas.",
         "No: no puede toser ni hablar; es una obstrucción grave y hay que actuar de inmediato."
       ]
+    },
+    {
+      "id": "gin-c48",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: PEG vs. CIR",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Gestante con feto cuyo peso fetal estimado está en el <span class='hy'>percentil 6, con evaluación hemodinámica Doppler normal</span>, sin otras alteraciones. ¿Cómo se clasifica este feto?",
+      "options": [
+        "Pequeño para la edad gestacional (PEG) constitucional, dado que el percentil está entre 3 y 10 con Doppler normal",
+        "Crecimiento intrauterino restringido (CIR), porque todo percentil menor de 10 define esta entidad clínica independientemente del Doppler",
+        "Macrosomía fetal, ya que el percentil de peso descrito corresponde a esta categoría",
+        "Oligohidramnios, dado que el hallazgo principal descrito es la disminución del líquido amniótico"
+      ],
+      "correct": 0,
+      "whyCorrect": "El feto pequeño para la edad gestacional (PEG) se define como aquel con peso fetal estimado entre el percentil 3 y 10, con evaluación hemodinámica Doppler normal; la mayoría de estos fetos (hasta el 85%) tienen un origen constitucional y una curva de crecimiento normal, sin alteraciones asociadas.",
+      "pearl": "PEG constitucional: percentil 3-10 + Doppler normal (hasta 85% de los fetos pequeños); CIR: percentil menor de 10 con Doppler anómalo, o menor de percentil 3.",
+      "trap": "Clasificar como CIR a todo feto con percentil menor de 10, sin verificar si el estudio Doppler es normal o anómalo.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "Feto pequeño para edad gestacional (PEG). Peso fetal estimado por ecografía entre el percentil 3 y 10, con evaluación hemodinámica doppler normal. La mayoría de los fetos pequeños (hasta el 85%) tienen un origen constitucional, tendrán una curva de crecimiento normal, sin alteraciones asociadas."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: un percentil entre 3 y 10 con Doppler normal corresponde a un PEG constitucional.",
+        "No: el CIR requiere, además del percentil bajo, una alteración del Doppler (o un percentil menor de 3).",
+        "No: el percentil descrito corresponde a un feto pequeño, no a macrosomía.",
+        "No: el oligohidramnios no es el hallazgo descrito en esta viñeta."
+      ]
+    },
+    {
+      "id": "gin-c49",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: secuencia hemodinámica",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR en seguimiento presenta progresivamente: primero alteración del Doppler de la arteria umbilical, y después <span class='hy'>disminución del índice de pulsatilidad de la arteria cerebral media</span>. ¿Qué representa este segundo hallazgo?",
+      "options": [
+        "Una falla primaria de la perfusión cerebral, que ocurre antes que la alteración de la arteria umbilical",
+        "Una redistribución del flujo sanguíneo fetal, con vasodilatación cerebral para proteger el cerebro",
+        "Un signo de normalización hemodinámica, que indica mejoría de la insuficiencia placentaria",
+        "Un hallazgo sin relación con la secuencia de deterioro hemodinámico típica del CIR"
+      ],
+      "correct": 1,
+      "whyCorrect": "En segundo lugar, tras la alteración de la arteria umbilical, se produce una alteración del Doppler de la arteria cerebral media o del índice cerebroplacentario, lo que refleja una redistribución del flujo sanguíneo fetal con vasodilatación cerebral para proteger el cerebro.",
+      "pearl": "Secuencia de deterioro en CIR: 1) Doppler de arteria umbilical, 2) ACM/ICP (redistribución cerebral), 3) Doppler venoso (ductus venoso).",
+      "trap": "Asumir que la alteración cerebral precede a la de la arteria umbilical, invirtiendo la secuencia real del deterioro hemodinámico del CIR.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "En primer lugar se produce una alteración del doppler de la AU, lo que refleja el aumento de las resistencias placentarias. En segundo lugar se produce una alteración del doppler de la ACM o del ICP, lo que refleja una redistribución del flujo sanguíneo fetal con vasodilatación cerebral para proteger el cerebro."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: la alteración de la arteria umbilical es la primera en presentarse, no la cerebral.",
+        "Correcta: la disminución del IP de la ACM refleja la redistribución del flujo con vasodilatación cerebral protectora.",
+        "No: este hallazgo indica progresión del deterioro hemodinámico, no mejoría.",
+        "No: este hallazgo es el segundo paso esperado en la secuencia de deterioro del CIR."
+      ]
+    },
+    {
+      "id": "gin-c50",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio I",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con peso fetal estimado en <span class='hy'>percentil 10, índice cerebroplacentario menor del percentil 5</span>, sin otras alteraciones Doppler. ¿Qué estadio de CIR corresponde y cuál es la conducta de seguimiento?",
+      "options": [
+        "CIR tipo III, con seguimiento cada 24 a 48 horas y finalización de la gestación a partir de la semana 30 por cesárea electiva",
+        "CIR tipo IV, con seguimiento cada 12 a 48 horas y finalización de la gestación a partir de la semana 26",
+        "CIR tipo I, con seguimiento ecográfico cada 1 a 2 semanas y finalización de la gestación a partir de la semana 37",
+        "CIR tipo II, con seguimiento cada 2 a 4 días y finalización de la gestación a partir de la semana 34"
+      ],
+      "correct": 2,
+      "whyCorrect": "El CIR tipo I se diagnostica con peso fetal estimado menor del percentil 10 y un índice cerebroplacentario menor del percentil 5 (o hallazgos equivalentes); su seguimiento ecográfico es cada 1 a 2 semanas, no contraindica el parto vaginal, y permite continuar la gestación hasta la finalización a partir de la semana 37.",
+      "pearl": "CIR tipo I: PFE<p10 + ICP<p5 (o equivalentes); control cada 1-2 semanas; finalización desde la semana 37, parto vaginal no contraindicado.",
+      "trap": "Confundir el estadio I, el menos grave, con un estadio más avanzado (II, III o IV), que requiere un seguimiento mucho más estrecho y una finalización más temprana.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, Tabla 15.3",
+          "texto": "Tipo I: PFE < p10 + ICP < p5 o IP ACM < p5 o IP medio AAUU > p95... Seguimiento ecográfico: Cada 1-2 semanas... Finalización de la gestación: A partir de la semana 37. No contraindicado el parto vaginal"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el seguimiento cada 24-48 horas y la finalización desde la semana 30 corresponden al CIR tipo III, no al tipo I descrito.",
+        "No: el seguimiento cada 12-48 horas y la finalización desde la semana 26 corresponden al CIR tipo IV, el más grave.",
+        "Correcta: el CIR tipo I se sigue cada 1 a 2 semanas y permite continuar la gestación hasta la semana 37.",
+        "No: el seguimiento cada 2-4 días y la finalización desde la semana 34 corresponden al CIR tipo II."
+      ]
+    },
+    {
+      "id": "gin-c51",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: flujo reverso umbilical",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR presenta en el Doppler de la arteria umbilical <span class='hy'>flujo diastólico reverso</span> (presión negativa en el vaso). ¿Qué implica este hallazgo?",
+      "options": [
+        "Una fase inicial y leve de la insuficiencia placentaria, sin mayor riesgo de muerte fetal",
+        "Un hallazgo técnico sin relevancia clínica, que no modifica el seguimiento ni la conducta obstétrica",
+        "Una mejoría progresiva del flujo placentario tras la fase de ausencia de flujo diastólico",
+        "Una insuficiencia placentaria extrema, asociada a muerte fetal hasta en el 50% de los casos"
+      ],
+      "correct": 3,
+      "whyCorrect": "El flujo diastólico reverso en la arteria umbilical indica que el vaso no solo se colapsa, sino que llega a tener una presión negativa, lo que representa una insuficiencia placentaria extrema asociada a muerte fetal en el 50% de los casos.",
+      "pearl": "Flujo diastólico reverso en la arteria umbilical: insuficiencia placentaria extrema, con hasta 50% de muerte fetal.",
+      "trap": "Subestimar el flujo reverso diastólico como una variante leve, cuando en realidad representa el extremo más grave de la alteración del Doppler umbilical.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "También puede llegar a producirse flujo reverso diastólico, es decir, el vaso no solo se colapsa, sino que llega a tener una presión negativa. Esto indica una insuficiencia placentaria extrema y se asocia a muerte fetal en el 50% de los casos."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el flujo diastólico reverso representa la fase más grave, no una fase inicial y leve.",
+        "No: este hallazgo sí modifica de forma importante el seguimiento y la conducta obstétrica.",
+        "No: el flujo reverso diastólico es una progresión del deterioro, no una mejoría del flujo placentario.",
+        "Correcta: el flujo diastólico reverso en la arteria umbilical indica insuficiencia placentaria extrema, con riesgo de muerte fetal hasta en el 50% de los casos."
+      ]
+    },
+    {
+      "id": "gin-c52",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: corticoides",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Gestante con CIR en quien se prevé un parto pretérmino <span class='hy'>antes de la semana 35</span>. ¿Cuál es la única intervención que ha demostrado disminuir la morbimortalidad fetal en este contexto?",
+      "options": [
+        "La administración de sulfato de magnesio para neuroprotección fetal, independientemente de la edad gestacional",
+        "La administración de corticoides, cuando se prevé un parto pretérmino antes de la semana 35",
+        "La restricción estricta de la actividad física materna durante el resto de la gestación",
+        "El uso profiláctico de antibióticos de amplio espectro para prevenir una posible infección placentaria"
+      ],
+      "correct": 1,
+      "whyCorrect": "La única intervención que ha demostrado ser efectiva en la disminución de la morbimortalidad fetal en casos de CIR ha sido la administración de corticoides cuando se prevé un parto pretérmino por debajo de la semana 35.",
+      "pearl": "En CIR: la única intervención con eficacia demostrada en morbimortalidad fetal es la maduración pulmonar con corticoides, si se prevé parto pretérmino antes de la semana 35.",
+      "trap": "Asumir que el sulfato de magnesio, el reposo materno estricto o los antibióticos profilácticos tienen el mismo respaldo de evidencia que los corticoides en el manejo del CIR.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, capítulo 15.4",
+          "texto": "La única intervención que ha demostrado ser efectiva en la disminución de la morbimortalidad fetal en casos de CIR, ha sido la administración de corticoides cuando se prevé un parto pretérmino por debajo de la semana 35."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el sulfato de magnesio no es la intervención con eficacia demostrada descrita para el CIR en este contexto.",
+        "Correcta: los corticoides, ante un parto pretérmino previsto antes de la semana 35, son la única intervención con eficacia demostrada en el CIR.",
+        "No: la restricción de la actividad física materna no es la intervención con eficacia demostrada en el CIR.",
+        "No: los antibióticos profilácticos no son la intervención con eficacia demostrada en el CIR."
+      ]
+    },
+    {
+      "id": "gin-c53",
+      "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio IV",
+      "difficulty": "residencia",
+      "src": "cto_gc",
+      "vignette": "Feto con CIR presenta <span class='hy'>flujo diastólico reverso en el ductus venoso</span> y un registro cardiotocográfico patológico. ¿Qué estadio de CIR corresponde y cuál es la conducta?",
+      "options": [
+        "CIR tipo I, con seguimiento ecográfico cada 1 a 2 semanas sin contraindicación para el parto vaginal",
+        "CIR tipo II, con cesárea electiva a partir de la semana 34 y seguimiento cada 2 a 4 días",
+        "CIR tipo IV, con seguimiento cada 12 a 48 horas y finalización de la gestación mediante cesárea electiva a partir de la semana 26",
+        "CIR tipo III, con seguimiento cada 24 a 48 horas y finalización de la gestación a partir de la semana 30 mediante cesárea electiva programada"
+      ],
+      "correct": 2,
+      "whyCorrect": "El CIR tipo IV se define por peso fetal estimado menor del percentil 10 con flujo diastólico reverso en el ductus venoso o un registro cardiotocográfico patológico; requiere seguimiento cada 12 a 48 horas y finalización de la gestación mediante cesárea electiva a partir de la semana 26, el estadio más grave y de manejo más urgente.",
+      "pearl": "CIR tipo IV: flujo reverso en ductus venoso o RCTG patológico; el estadio más grave, con finalización desde la semana 26 por cesárea electiva.",
+      "trap": "Clasificar este hallazgo como un estadio menos grave (I, II o III), subestimando la urgencia de un CIR tipo IV.",
+      "cita": [
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, Ginecología y Obstetricia, Tabla 15.3",
+          "texto": "Tipo IV: PFE < p10 +: Flujo diastólico reverso en el DV o RCTG patológico... Seguimiento: Cada 12-48 horas... Finalización de la gestación: A partir de la semana 26. Cesárea electiva"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "No: el CIR tipo I es el estadio menos grave, con seguimiento cada 1-2 semanas, no compatible con este hallazgo.",
+        "No: el CIR tipo II no incluye flujo reverso en el ductus venoso ni RCTG patológico como criterio diagnóstico.",
+        "Correcta: el CIR tipo IV se define por flujo reverso en el ductus venoso o RCTG patológico, con finalización desde la semana 26 por cesárea electiva.",
+        "No: el CIR tipo III no alcanza la gravedad descrita por el RCTG patológico asociado al flujo reverso venoso."
+      ]
     }
   ],
   "fichas": [
