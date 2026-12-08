@@ -165,7 +165,7 @@ function renderDiagP2(box){
     const R = diagP2Resultado();
     box.innerHTML = `<div class="card stack"><h3 style="font-size:16px">📋 Cómo estudias</h3>
       <p class="small" style="margin:0">Tus hábitos suman <b>${R.pct} %</b> de lo que la evidencia recomienda.</p>
-      ${R.cambiar.length ? `<b class="small">Lo que más te conviene cambiar</b>${R.cambiar.slice(0, 3).map(q => `<div class="note" style="margin:0"><b class="small">${esc(q.n)}: ${esc(q.o[R.r[q.k]].toLowerCase())}</b> → <span class="small">${esc(q.tip)}</span>${q.h ? ` <span class="xs muted">· en la app: ${esc(q.h)}</span>` : ""}</div>`).join("")}` : ""}
+      ${R.cambiar.length ? `<b class="small">Lo que más te conviene cambiar</b>${R.cambiar.slice(0, 3).map(q => `<div class="note"><b class="small">${esc(q.n)}: ${esc(q.o[R.r[q.k]].toLowerCase())}</b> → <span class="small">${esc(q.tip)}</span>${q.h ? ` <span class="xs muted">· en la app: ${esc(q.h)}</span>` : ""}</div>`).join("")}` : ""}
       ${R.suman.length ? `<p class="xs muted" style="margin:0">✓ Ya haces bien: ${R.suman.map(q => `${esc(q.n)} (${esc(q.o[R.r[q.k]].toLowerCase())})`).slice(0, 4).join(" · ")}.</p>` : ""}
       <div class="row" style="gap:6px"><button class="btn primary" id="p2Volver">Volver al diagnóstico</button><button class="btn ghost sm" id="p2Rehacer">Responder de nuevo</button></div></div>`;
     $("#p2Volver").onclick = () => { D.vista = null; save(); renderDiag(); };
