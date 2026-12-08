@@ -171,5 +171,8 @@ const SOURCES = [
   {id:"detc_morbiliforme22", t:"Morbilliform Eruptions in the Hospitalized Child (Haber JS, Cipriano SD, Oza VS)", r:"Dermatologic Clinics, 2022;40(2):191-202", y:2022, k:"article"},
   {id:"minsalud_dnt", t:"Lineamiento para el manejo integrado de la desnutrición aguda moderada y severa en niños y niñas de 0 a 59 meses de edad (Resolución N.º 2350 de 2020)", r:"Ministerio de Salud y Protección Social de Colombia, 2020", y:2020, k:"guideline"},
   {id:"ata_tiroides26", t:"American Thyroid Association Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum (Korevaar TIM, Leung AM, Alexander EK, et al.)", r:"ATA, 2026", y:2026, k:"guideline"},
+  {id:"udea_sri_intox", t:"Secuencia de intubación rápida en el paciente intoxicado (Jaramillo Cardona AF), capítulo 23 del Curso de actualización en Medicina de Urgencias", r:"Universidad de Antioquia, Facultad de Medicina, s. f.", y:2022, k:"book", v:"El documento no indica el año de publicación; su texto cita datos hasta 2022."},
+  {id:"engstrom_rsi23", t:"Pharmacotherapy optimization for rapid sequence intubation in the emergency department (Engstrom K, Brown CS, Mattson AE, et al.)", r:"American Journal of Emergency Medicine, 2023;70:19-29", y:2023, k:"article"},
+  {id:"lacy_viaaerea26", t:"Emergency medicine updates: The physiologically difficult airway (Lacy AJ, Long B, Gottlieb M, et al.)", r:"American Journal of Emergency Medicine, 2026;108:180-191", y:2026, k:"article"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
