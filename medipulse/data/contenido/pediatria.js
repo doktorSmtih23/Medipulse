@@ -4134,6 +4134,186 @@ MP_CONTENIDO.agregar({
         "Correcta: la PCT alta se asocia a peores desenlaces y mayor estancia, pero no confirma por sí sola una causa bacteriana.",
         "No: la PCT sí aporta información pronóstica (desenlaces, estancia), aunque no diagnostique la etiología."
       ]
+    },
+    {
+      "id": "ped-c123",
+      "topic": "Infectología · Fiebre reumática aguda: criterio mayor de carditis",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un niño con sospecha de fiebre reumática aguda tiene una regurgitación mitral nueva, confirmada por ecocardiografía Doppler, <span class='hy'>sin hallazgos claros al examen físico que la hicieran sospechar</span>. ¿Este hallazgo cuenta como criterio mayor de Jones?",
+      "options": [
+        "Sí: la carditis cuenta como criterio mayor tanto si es clínica como si solo se detecta por ecocardiografía Doppler",
+        "No: la carditis solo cuenta como criterio mayor si hay hallazgos clínicos claramente evidentes al examen físico directo",
+        "No: un hallazgo ecocardiográfico aislado, sin soplo audible, no se considera manifestación de fiebre reumática",
+        "Sí, pero solo en la población de bajo riesgo; en riesgo moderado-alto se requiere en todo caso un hallazgo clínico"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los criterios de Jones de 2015 aceptan la carditis como criterio mayor tanto si es clínica como si se detecta solo por ecocardiografía Doppler, en ambas poblaciones de riesgo; la enfermedad temprana suele detectarse así, antes de ser audible.",
+      "pearl": "Carditis = criterio mayor, sea clínica o solo ecocardiográfica (Doppler); no se exige hallazgo clínico.",
+      "trap": "Descartar la carditis como criterio mayor por no haber soplo audible, ignorando que el hallazgo ecocardiográfico aislado también cuenta.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Carditis (clinical or on Doppler echocardiography)... early disease commonly detectable via echocardiography"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la carditis cuenta como criterio mayor sea clínica o detectada solo por ecocardiografía Doppler.",
+        "No: no se exige un hallazgo clínico evidente; el hallazgo ecocardiográfico aislado también es criterio mayor.",
+        "No: un hallazgo ecocardiográfico aislado sí cuenta como carditis, criterio mayor de Jones.",
+        "No: esta aceptación del hallazgo ecocardiográfico aplica a ambas poblaciones de riesgo, no solo a la de bajo riesgo."
+      ]
+    },
+    {
+      "id": "ped-c124",
+      "topic": "Infectología · Fiebre reumática aguda: artritis según el riesgo poblacional",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente de una zona de riesgo moderado a alto para fiebre reumática presenta <span class='hy'>monoartritis migratoria de rodilla</span>, sin compromiso de otras articulaciones. ¿Esto cuenta como criterio mayor de Jones en su población de riesgo?",
+      "options": [
+        "Sí: en población de riesgo moderado-alto, la monoartritis cuenta como criterio mayor, a diferencia del bajo riesgo",
+        "No: la monoartritis no cuenta como criterio mayor, solo la poliartritis franca lo hace en cualquier población de riesgo",
+        "No: en riesgo moderado-alto se exige en todo caso poliartritis migratoria clásica para contar como criterio mayor",
+        "Sí, pero solo si además hay fiebre documentada por encima de 38.5°C registrada en el mismo episodio agudo"
+      ],
+      "correct": 0,
+      "whyCorrect": "A diferencia de la población de bajo riesgo, donde el criterio mayor articular exige poliartritis, en la población de riesgo moderado-alto la poliartritis, la poliartralgia y la monoartritis cuentan como criterio mayor, pues estas formas son más frecuentes en zonas de alto riesgo.",
+      "pearl": "Riesgo moderado-alto: poliartritis, poliartralgia o monoartritis cuentan como criterio mayor; bajo riesgo: solo poliartritis.",
+      "trap": "Aplicar el criterio articular estricto de la población de bajo riesgo (solo poliartritis) a un paciente de riesgo moderado-alto, donde la monoartritis también es criterio mayor.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Polyarthritis only [low risk]... Polyarthritis, polyarthralgia, monoarthritis [moderate and high risk]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en riesgo moderado-alto, la monoartritis cuenta como criterio mayor, a diferencia del bajo riesgo.",
+        "No: la monoartritis sí cuenta como criterio mayor en la población de riesgo moderado-alto.",
+        "No: en riesgo moderado-alto no se exige poliartritis clásica; la monoartritis también cuenta como criterio mayor.",
+        "No: la monoartritis cuenta como criterio mayor por sí sola, sin que se exija fiebre documentada adicional."
+      ]
+    },
+    {
+      "id": "ped-c125",
+      "topic": "Infectología · Fiebre reumática aguda: umbrales de fiebre y reactantes según el riesgo",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente de bajo riesgo para fiebre reumática tiene fiebre de <span class='hy'>38.2°C</span> y una VSG de 45 mm/h. ¿Estos valores cumplen los criterios menores de fiebre y de reactantes de fase aguda para su población de riesgo?",
+      "options": [
+        "Sí: en bajo riesgo, el umbral de fiebre es ≥38.0°C y el de VSG es ≥30 mm/h, ambos cumplidos en este caso",
+        "No: en bajo riesgo, el umbral de fiebre es el mismo que en riesgo moderado-alto, ≥38.5°C, no alcanzado aquí",
+        "No: el umbral de VSG en bajo riesgo es ≥60 mm/h, igual que en riesgo moderado-alto, no alcanzado en este caso",
+        "Sí, pero solo cuenta como un único criterio menor combinado, no como fiebre y reactantes por separado"
+      ],
+      "correct": 0,
+      "whyCorrect": "En la población de bajo riesgo, los umbrales menores de fiebre (≥38.0°C) y de VSG (≥30 mm/h) son más bajos que en riesgo moderado-alto (≥38.5°C y ≥60 mm/h, respectivamente); ambos umbrales se cumplen en este paciente y se cuentan como criterios menores independientes.",
+      "pearl": "Bajo riesgo: fiebre ≥38.0°C, VSG ≥30 mm/h; riesgo moderado-alto: fiebre ≥38.5°C, VSG ≥60 mm/h. Son criterios menores distintos.",
+      "trap": "Aplicar los umbrales más altos de la población de riesgo moderado-alto a un paciente de bajo riesgo, subestimando así los criterios menores que sí se cumplen.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Fever (≥38.5°C) [moderate and high risk], Fever (≥38.0°C) [low risk]... ESR ≥60 mm/h and/or CRP ≥30 mg/l [moderate and high risk], ESR ≥30 mm/h and/or CRP ≥30 mg/l [low risk]"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: en bajo riesgo, los umbrales de fiebre (≥38.0°C) y VSG (≥30 mm/h) sí se cumplen en este caso.",
+        "No: el umbral de fiebre en bajo riesgo es ≥38.0°C, menor que en riesgo moderado-alto, y sí se cumple aquí.",
+        "No: el umbral de VSG en bajo riesgo es ≥30 mm/h, menor que en riesgo moderado-alto, y sí se cumple aquí.",
+        "No: la fiebre y los reactantes de fase aguda se cuentan como criterios menores independientes, no combinados."
+      ]
+    },
+    {
+      "id": "ped-c126",
+      "topic": "Infectología · Fiebre reumática aguda: erradicación del estreptococo",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente con fiebre reumática aguda confirmada requiere erradicar la infección estreptocócica subyacente. <span class='hy'>Aún no se ha iniciado ningún antibiótico</span>. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Penicilina V oral por 10 días, o una dosis única de penicilina benzatínica intramuscular, que es la preferida",
+        "Un curso corto de penicilina oral de solo 3 días es suficiente para erradicar la infección estreptocócica",
+        "Los antiinflamatorios no esteroideos son el tratamiento de elección para erradicar la infección estreptocócica",
+        "La erradicación de la infección estreptocócica no es necesaria una vez establecido el diagnóstico de fiebre reumática"
+      ],
+      "correct": 0,
+      "whyCorrect": "Para erradicar el estreptococo del grupo A, se recomienda penicilina V oral por 10 días, o una dosis única de penicilina benzatínica intramuscular, siendo esta última la opción preferida por su mejor adherencia.",
+      "pearl": "Erradicación del estreptococo: penicilina V oral 10 días, o dosis única de penicilina benzatínica IM (preferida).",
+      "trap": "Creer que, una vez hecho el diagnóstico de fiebre reumática, ya no es necesario erradicar el estreptococo con antibiótico.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Box 3 (Management of ARF)",
+          "texto": "Eradication of group A Streptococcus. Oral penicillin V potassium (penicillin VK) for 10 days or single dose of intramuscular benzathine penicillin G (preferred)."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: penicilina V oral 10 días, o dosis única de penicilina benzatínica IM, que es la opción preferida.",
+        "No: el curso recomendado de penicilina oral es de 10 días, no de 3 días.",
+        "No: los AINE se usan para el tratamiento sintomático de la artritis, no para erradicar el estreptococo.",
+        "No: la erradicación del estreptococo sigue siendo necesaria aun con el diagnóstico ya establecido."
+      ]
+    },
+    {
+      "id": "ped-c127",
+      "topic": "Infectología · Fiebre reumática aguda: cirugía en la insuficiencia cardiaca intratable",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Un paciente con carditis reumática aguda y regurgitación mitral severa recibe reposo, restricción de líquidos y medicamentos para la insuficiencia cardiaca. <span class='hy'>La insuficiencia cardiaca se vuelve intratable con el manejo médico</span>. ¿Cuál es la conducta recomendada respecto a la cirugía?",
+      "options": [
+        "Está indicada la cirugía para la insuficiencia cardiaca intratable, aunque se prefiere diferirla hasta que resuelva la actividad reumática aguda",
+        "La cirugía está contraindicada mientras persista cualquier grado de actividad reumática aguda, sin ninguna excepción posible en ningún escenario clínico",
+        "Debe realizarse cirugía de reemplazo valvular de inmediato en toda carditis reumática aguda, sin esperar la respuesta al tratamiento médico",
+        "El único tratamiento posible en la insuficiencia cardiaca intratable por carditis aguda es el trasplante cardiaco urgente"
+      ],
+      "correct": 0,
+      "whyCorrect": "La cirugía está indicada para la insuficiencia cardiaca intratable asociada a regurgitación mitral o aórtica severa por carditis reumática aguda, pero en general se prefiere diferirla hasta que la actividad reumática aguda haya resuelto, salvo que la intratabilidad lo impida.",
+      "pearl": "Insuficiencia cardiaca intratable por carditis aguda = indicación de cirugía, pero preferiblemente diferida hasta resolver la actividad aguda.",
+      "trap": "Asumir que toda actividad reumática aguda contraindica la cirugía de forma absoluta, incluso cuando la insuficiencia cardiaca se vuelve intratable con el tratamiento médico.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Box 3 (Management of ARF)",
+          "texto": "surgery for intractable heart failure associated with severe mitral or aortic regurgitation; preferable to defer surgery until acute rheumatic activity has resolved."
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la cirugía está indicada en la insuficiencia cardiaca intratable, aunque se prefiere diferirla si es posible.",
+        "No: la cirugía sí está indicada cuando la insuficiencia cardiaca se vuelve intratable, pese a la actividad aguda.",
+        "No: se prefiere diferir la cirugía hasta resolver la actividad aguda, no realizarla de inmediato en todos los casos.",
+        "No: el trasplante cardiaco no es el único tratamiento posible; la cirugía valvular está indicada en este contexto."
+      ]
+    },
+    {
+      "id": "ped-c128",
+      "topic": "Infectología · Fiebre reumática aguda: corea aislada",
+      "difficulty": "residencia",
+      "src": "nrdp_fr26",
+      "vignette": "Una paciente presenta movimientos involuntarios coreicos de inicio reciente, <span class='hy'>sin fiebre, artritis ni otros hallazgos</span> de fiebre reumática. ¿Esta ausencia de otras manifestaciones descarta el diagnóstico de fiebre reumática aguda?",
+      "options": [
+        "No: la corea de Sydenham puede presentarse sola, sin otras manifestaciones de la enfermedad",
+        "Sí: todo paciente con fiebre reumática aguda debe tener al menos dos criterios mayores presentes de forma simultánea",
+        "Sí: la corea aislada corresponde en todo caso a otra causa y no se asocia con la fiebre reumática aguda",
+        "No, pero solo se acepta como manifestación aislada en la población de bajo riesgo para fiebre reumática"
+      ],
+      "correct": 0,
+      "whyCorrect": "La corea de Sydenham es una excepción entre los criterios mayores de Jones: puede presentarse sola, sin que se cumplan otros criterios mayores o menores, y sigue siendo diagnóstica de fiebre reumática aguda por sí misma.",
+      "pearl": "Corea de Sydenham: única manifestación mayor que puede presentarse sola y seguir siendo diagnóstica de fiebre reumática.",
+      "trap": "Descartar fiebre reumática aguda por falta de otros criterios, sin considerar que la corea aislada es una excepción reconocida.",
+      "cita": [
+        {
+          "donde": "Acute rheumatic fever and rheumatic heart disease, Nature Reviews Disease Primers 2026, Table 1",
+          "texto": "Chorea (Sydenham's)... Involuntary movements, neuropsychiatric signs; can occur alone without other criteria"
+        }
+      ],
+      "verificado": "2026-12-08",
+      "porOpcion": [
+        "Correcta: la corea de Sydenham puede presentarse sola, sin otras manifestaciones, y sigue siendo diagnóstica.",
+        "No: la corea aislada es precisamente la excepción a la necesidad de otros criterios mayores simultáneos.",
+        "No: la corea aislada sí puede corresponder a fiebre reumática aguda, sin que otra causa deba asumirse primero.",
+        "No: esta excepción de la corea aislada no está limitada a la población de bajo riesgo."
+      ]
     }
   ],
   "fichas": [
