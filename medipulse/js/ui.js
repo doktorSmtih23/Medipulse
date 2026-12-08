@@ -97,10 +97,12 @@ document.addEventListener("click", e=>{ const g=e.target.closest("[data-go]"); i
 const ICONO_RACHA = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`;
 const ICONO_REPASO = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>`;
 // Ícono de «esto usa IA»: una chispa, en vez del 🤖 genérico (y el robot ya significa «Android» en instalar.js).
-const ICONO_IA = `<svg viewBox="0 0 24 24" class="ico-in" aria-hidden="true" fill="currentColor"><path d="M12 2c.8 4.6 1.6 7.1 4.2 9.6-2.6.8-3.4 3.3-4.2 9.4-.8-6.1-1.6-8.6-4.2-9.4C10.4 9.1 11.2 6.6 12 2Z"/><path d="M19 14c.3 1.7.8 2.2 2.2 2.6-1.4.4-1.9.9-2.2 2.6-.3-1.7-.8-2.2-2.2-2.6 1.4-.4 1.9-.9 2.2-2.6Z"/></svg>`;
+const ICONO_IA = `<svg viewBox="0 0 24 24" width="15" height="15" class="ico-in" aria-hidden="true" fill="currentColor"><path d="M12 2c.8 4.6 1.6 7.1 4.2 9.6-2.6.8-3.4 3.3-4.2 9.4-.8-6.1-1.6-8.6-4.2-9.4C10.4 9.1 11.2 6.6 12 2Z"/><path d="M19 14c.3 1.7.8 2.2 2.2 2.6-1.4.4-1.9.9-2.2 2.6-.3-1.7-.8-2.2-2.2-2.6 1.4-.4 1.9-.9 2.2-2.6Z"/></svg>`;
 // Set de íconos lineales para reemplazar emoji usados como marca de control seleccionable (pills de
 // «tipo de material», «cómo elegir los casos», etc.), con el mismo trazo que el resto de la UI.
-const SVG_LINE = p => `<svg viewBox="0 0 24 24" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+// width/height van como atributo, no solo en .ico-ln: un SVG sin tamaño propio cae al tamaño por
+// defecto del navegador (se vio gigante en un caso real) si la clase no llega a aplicarse a tiempo.
+const SVG_LINE = p => `<svg viewBox="0 0 24 24" width="15" height="15" class="ico-ln" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const ICONO_DADO = SVG_LINE(`<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor" stroke="none"/>`);
 const ICONO_DIANA = SVG_LINE(`<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>`);
 const ICONO_FILTRO = SVG_LINE(`<path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="10" cy="17" r="1.6" fill="currentColor" stroke="none"/>`);
