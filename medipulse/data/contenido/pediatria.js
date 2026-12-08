@@ -1630,10 +1630,10 @@ MP_CONTENIDO.agregar({
       "src": "aap_ivu26",
       "vignette": "Niño de 3 años con su <span class='hy'>primera infección urinaria febril</span>, ya resuelta con antibiótico oral. Los padres preguntan si necesita algún estudio de imagen.",
       "options": [
-        "Ningún estudio de imagen tras la primera IVU febril",
-        "Ecografía renal y de vías urinarias, para buscar anomalías estructurales",
-        "Gammagrafía DMSA como primer estudio",
-        "Cistouretrografía miccional de entrada"
+        "No se necesita ningún estudio de imagen",
+        "Ecografía renal y de vías urinarias",
+        "Gammagrafía renal con DMSA, como estudio inicial",
+        "Cistouretrografía miccional, como estudio inicial"
       ],
       "correct": 1,
       "whyCorrect": "La AAP 2026 recomienda realizar ecografía renal y de vías urinarias, en lugar de no realizarla, en menores de 5 años con una primera IVU febril, para detectar anomalías estructurales o hallazgos asociados a reflujo vesicoureteral, no para detectar el reflujo en sí.",
@@ -1649,8 +1649,8 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "No: se recomienda ecografía renal y de vías urinarias tras la primera IVU febril.",
         "Correcta: ecografía renal y de vías urinarias, para detectar anomalías estructurales.",
-        "No: no es el primer estudio indicado.",
-        "No: no se indica de entrada."
+        "No: no es el estudio inicial indicado.",
+        "No: no es el estudio inicial indicado."
       ]
     },
     {
@@ -1692,7 +1692,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Amoxicilina oral en altas dosis (80-90 mg/kg/día) por 3 a 5 días",
         "Amoxicilina-clavulanato oral por 10 días",
-        "Azitromicina oral como primera línea en todos los casos",
+        "Azitromicina oral, sin tener en cuenta la sospecha de germen atípico",
         "Cefuroxima oral por 14 días"
       ],
       "correct": 0,
@@ -1713,7 +1713,7 @@ MP_CONTENIDO.agregar({
       "porOpcion": [
         "Correcta: amoxicilina oral en altas dosis, curso corto de 3 a 5 días.",
         "No: no es el antibiótico de primera línea ni el curso recomendado para una neumonía ambulatoria no complicada.",
-        "No: se reserva para sospecha de atípicos según el cuadro clínico, no para todos los casos.",
+        "No: se reserva para sospecha de atípicos según el cuadro clínico, no como primera línea de entrada.",
         "No: no es primera línea ni se recomienda ese curso prolongado."
       ]
     },
@@ -1725,9 +1725,9 @@ MP_CONTENIDO.agregar({
       "vignette": "Niño de 5 años, con esquema de vacunación completo, hospitalizado por neumonía con <span class='hy'>consolidación en lóbulo medio derecho y un pequeño derrame paraneumónico</span>, sin criterios de sepsis. Se decide iniciar antibiótico parenteral empírico en altas dosis.",
       "options": [
         "Ampicilina parenteral en altas dosis",
-        "Ceftriaxona",
-        "Vancomicina",
-        "Clindamicina"
+        "Ceftriaxona a dosis estándar para neumonía",
+        "Vancomicina sola, sin ampicilina",
+        "Clindamicina sola, sin ampicilina"
       ],
       "correct": 0,
       "whyCorrect": "La ampicilina parenteral en altas dosis (300-400 mg/kg/día) es el antibiótico de primera línea para la neumonía bacteriana presunta en el paciente hospitalizado, porque alcanza niveles séricos suficientes para superar la resistencia neumocócica. Las cefalosporinas de tercera generación como la ceftriaxona se reservan para pacientes con sepsis, inmunización parcial o ausente, o menores de 6 meses.",
@@ -1746,9 +1746,9 @@ MP_CONTENIDO.agregar({
       "verificado": "2026-12-08",
       "porOpcion": [
         "Correcta: ampicilina parenteral en altas dosis es la primera línea hospitalaria en este paciente.",
-        "No: la ceftriaxona se reserva para sepsis, inmunización parcial/ausente o menores de 6 meses.",
-        "No: se usa cuando se busca cobertura para S. aureus, no como primera línea.",
-        "No: se usa cuando se busca cobertura para S. aureus, no como primera línea."
+        "No: se reserva para sepsis, inmunización parcial/ausente o menores de 6 meses.",
+        "No: se añade cuando se busca cobertura para S. aureus, no como primera línea.",
+        "No: se añade cuando se busca cobertura para S. aureus, no como primera línea."
       ]
     },
     {
