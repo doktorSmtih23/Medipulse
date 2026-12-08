@@ -24,7 +24,7 @@ function renderAhorro(){
       ${regla(3, "Haz las acciones seguidas, en menos de 5 minutos", "El documento queda guardado unos minutos en la memoria de la IA y la segunda lectura cuesta unas 10 veces menos. Sirve al repetir la misma acción sobre el mismo texto.")}
       ${regla(4, "Corrige a mano en vez de volver a generar", "Si a una pregunta le falta algo, edítala (✏️) al revisar o después. Regenerar vuelve a leer todo el documento.")}
       ${regla(5, "Usa el nivel según la tarea", "Equilibrado sirve para el día a día y cuesta la mitad que Calidad máxima. Calidad máxima, para documentos difíciles o cuando la calidad no te convence. Económico cuesta unas 40 veces menos, pero se equivoca más: revisa con más cuidado.")}
-      ${regla(6, "Lo que no lee el documento cuesta centavos", "«🤖 Hazla más difícil», «Revisar mi versión» y «Revisar mi ficha» solo envían la pregunta o la ficha, no el PDF.")}
+      ${regla(6, "Lo que no lee el documento cuesta centavos", "«Hazla más difícil», «Revisar mi versión» y «Revisar mi ficha» solo envían la pregunta o la ficha, no el PDF.")}
       ${regla(7, "Aprovecha lo gratis", "Estudiar, repasar, el banco, tus vulnerabilidades, «📖 Leer y crear», las Recomendaciones sin IA y editar a mano no usan la API. Y si ya pagas Gemini, ChatGPT o Claude, «📥 Pegar de otra IA» te deja traer preguntas hechas allá sin gastar de tu clave.")}
     </div>
     <div class="card stack">

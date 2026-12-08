@@ -81,7 +81,7 @@ function hyEditor(box, o){
     ${o.showSrc ? `<div class="hysec"><span class="hynum">4</span><b>De dónde sale</b></div><div class="grid2"><label class="fld">Fuente<select class="eSrc">${srcOptions(o.src||"")}</select></label><label class="fld">Página (opcional)<input type="number" class="ePage" min="1" value="${o.page||""}"></label></div>` : ""}
     <details class="hyprevbox"><summary class="small">👁️ Así la verás al repasar</summary><div class="hyprev-in"></div></details>
     <div class="eRevBox"></div>
-    <div class="row"><button class="btn primary sm eSave">💎 Guardar ficha</button>${getKey() ? `<button class="btn sm eRev">🤖 Revisar mi ficha</button>` : ""}<button class="btn ghost sm eCancel">Cancelar</button></div></div>`;
+    <div class="row"><button class="btn primary sm eSave">💎 Guardar ficha</button>${getKey() ? `<button class="btn sm eRev">${ICONO_IA}Revisar mi ficha</button>` : ""}<button class="btn ghost sm eCancel">Cancelar</button></div></div>`;
   const rowsBox = box.querySelector(".eRows");
   const addRow = (label, val) => {
     const r = document.createElement("div"); r.className = "erow";
@@ -126,7 +126,7 @@ No propongas datos nuevos que la ficha no tenga. Si no hay problemas, "veredicto
         user: `Título: ${title}\nDatos:\n${rows.map(x=>`- ${x.label} → ${x.val}`).join("\n")}\nBandera roja: ${box.querySelector(".eRed").value.trim()}\nTrampa: ${box.querySelector(".eTrap").value.trim()}`}, "report_revision");
       box.querySelector(".eRevBox").innerHTML = revisionHTML({veredicto: r.veredicto === "bien" ? "bien" : "revisar", observaciones: (r.observaciones || []).filter(o => o && o.texto).slice(0, 6)});
     } catch(e) { toast(e.userMsg || e.message); }
-    bt.disabled = false; bt.textContent = "🤖 Revisar mi ficha";
+    bt.disabled = false; bt.innerHTML = `${ICONO_IA}Revisar mi ficha`;
   });
   box.querySelector(".eCancel").onclick = ()=>{ box.innerHTML = ""; box._addRow = null; o.onCancel && o.onCancel(); };
   box.querySelector(".eSave").onclick = ()=>{

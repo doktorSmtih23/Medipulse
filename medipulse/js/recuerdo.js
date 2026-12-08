@@ -71,7 +71,7 @@ function mostrarRecuerdo(q, cifras){
   $("#recTxt").readOnly = true; $("#recVer").remove();
   if (cifras.length) document.querySelector("#sessBody .rc-perla").innerHTML = recuerdoPerlaHTML(q.pearl, cifras, true)
     + `<div class="xs muted" style="margin-top:4px">Cifras: ${bien} de ${cifras.length}${bien < cifras.length ? ` (escribiste ${sess.recCifras.map(v => esc(v || "—")).join(", ")})` : ""}.</div>`;
-  const ia = getKey() ? `<div class="row" style="gap:8px;margin-top:8px;align-items:center"><button class="btn sm" id="recIA" ${sess.recTxt ? "" : "disabled"}>🤖 Que la IA corrija lo que escribí</button><span class="xs muted">${esc(aiEstimateLine(1500 + sess.recTxt.length, {light: true, outTokens: 400}))}</span></div><div id="recIABox"></div>` : "";
+  const ia = getKey() ? `<div class="row" style="gap:8px;margin-top:8px;align-items:center"><button class="btn sm" id="recIA" ${sess.recTxt ? "" : "disabled"}>${ICONO_IA}Que la IA corrija lo que escribí</button><span class="xs muted">${esc(aiEstimateLine(1500 + sess.recTxt.length, {light: true, outTokens: 400}))}</span></div><div id="recIABox"></div>` : "";
   $("#recFb").innerHTML = `<div class="stack" style="margin-top:12px">
       <div class="fb ok"><h4>Respuesta: ${esc(q.options[q.correct])}</h4>${esc(q.whyCorrect)}</div>
       ${porOpcionHTML(q, -1)}
@@ -102,7 +102,7 @@ async function corregirRecuerdoIA(q){
     const t = {completa: "✓ Completa", parcial: "~ Parcial", incorrecta: "✗ Incorrecta"}[r.nota] || "Revisada";
     $("#recIABox").innerHTML = `<div class="note small" style="margin-top:8px"><b>${t}</b>${r.bien ? `<div style="margin-top:4px">✓ ${esc(r.bien)}</div>` : ""}${r.falta ? `<div style="margin-top:4px">➕ Te faltó: ${esc(r.falta)}</div>` : ""}${r.error ? `<div style="margin-top:4px;color:var(--bad)">✗ ${esc(r.error)}</div>` : ""}</div>`;
     bt.remove();
-  } catch(e) { toast(e.userMsg || e.message); bt.disabled = false; bt.textContent = "🤖 Que la IA corrija lo que escribí"; }
+  } catch(e) { toast(e.userMsg || e.message); bt.disabled = false; bt.innerHTML = `${ICONO_IA}Que la IA corrija lo que escribí`; }
 }
 // En el resumen de la sesión.
 function recuerdoResumenHTML(results){

@@ -75,7 +75,7 @@ function estPlanHTML(s, items){
     <p class="xs muted" style="margin:0">Son ${h - d + 1} páginas. Estudiar unas ${EST_PAG_SES} páginas por sesión, con descanso entre ellas y repasando al empezar la siguiente, se recuerda más que leerlo todo de una vez. ${items.length ? "Los cortes van donde empieza un tema, para no partirlos." : "Este documento no tiene índice: el corte automático es por páginas; la IA puede cortarlo por temas."}${estNuevo.planIA && estNuevo.planIA.clave === `${s.id}:${d}:${h}` ? " Cortes propuestos por la IA." : ""}</p>
     <div class="chips" id="estNSes">${opts.map(x => `<button class="chip2${x === n ? " on" : ""}" data-nses="${x}">${x} sesiones</button>`).join("")}</div>
     <ol class="small" style="margin:0;padding-left:18px" id="estPlanLista">${plan.map(x => `<li>págs. ${x.desde}–${x.hasta}${x.titulo ? ` · ${esc(x.titulo)}` : ""}</li>`).join("")}</ol>
-    <div class="row" style="gap:6px;flex-wrap:wrap">${clave ? `<button class="btn sm ghost" id="estPlanIA">🤖 Que la IA proponga los cortes (${aiEstimateLine(Math.min(40000, (h - d + 1) * 220), {outTokens: 400})})</button>` : ""}<button class="btn sm ghost" id="estUna">Mejor todo de una vez</button></div>
+    <div class="row" style="gap:6px;flex-wrap:wrap">${clave ? `<button class="btn sm ghost" id="estPlanIA">${ICONO_IA}Que la IA proponga los cortes (${aiEstimateLine(Math.min(40000, (h - d + 1) * 220), {outTokens: 400})})</button>` : ""}<button class="btn sm ghost" id="estUna">Mejor todo de una vez</button></div>
     <div id="estPlanMsg" class="xs"></div></div>`;
 }
 function estBindPlan(box, s, items){
@@ -85,7 +85,7 @@ function estBindPlan(box, s, items){
   $("#estPlanIA") && ($("#estPlanIA").onclick = async () => {
     const bt = $("#estPlanIA"), [d, h] = estRangoNuevo(s, items); bt.disabled = true; bt.innerHTML = `<span class="spin"></span> Leyendo el documento…`;
     try { const rangos = await estPlanIA(s, d, h); estNuevo.planIA = {clave: `${s.id}:${d}:${h}`, rangos}; estNuevo.nSes = rangos.length; renderEstudio(); }
-    catch(e) { $("#estPlanMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Que la IA proponga los cortes"; }
+    catch(e) { $("#estPlanMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Que la IA proponga los cortes`; }
   });
 }
 

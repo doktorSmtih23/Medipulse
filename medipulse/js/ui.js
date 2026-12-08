@@ -99,6 +99,8 @@ document.addEventListener("click", e=>{ const g=e.target.closest("[data-go]"); i
 // Contadores de la cabecera con su nombre visible (en el celular no hay texto emergente).
 const ICONO_RACHA = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`;
 const ICONO_REPASO = `<svg viewBox="0 0 24 24" class="icono-chip" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>`;
+// Ícono de «esto usa IA»: una chispa, en vez del 🤖 genérico (y el robot ya significa «Android» en instalar.js).
+const ICONO_IA = `<svg viewBox="0 0 24 24" class="ico-in" aria-hidden="true" fill="currentColor"><path d="M12 2c.8 4.6 1.6 7.1 4.2 9.6-2.6.8-3.4 3.3-4.2 9.4-.8-6.1-1.6-8.6-4.2-9.4C10.4 9.1 11.2 6.6 12 2Z"/><path d="M19 14c.3 1.7.8 2.2 2.2 2.6-1.4.4-1.9.9-2.2 2.6-.3-1.7-.8-2.2-2.2-2.6 1.4-.4 1.9-.9 2.2-2.6Z"/></svg>`;
 function refreshChips(){
   const st = streak(), due = dueKeys().length;
   $("#streakChip").innerHTML = `<b>${ICONO_RACHA} ${st}</b><small>${st === 1 ? "día" : "días"}</small>`;

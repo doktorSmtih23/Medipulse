@@ -105,7 +105,7 @@ async function renderEstInicio(box, turno){
       </div>
       ${paper ? "" : `<div class="guiabox stack" id="estPlBox"><b class="small">📝 Análisis profundo por bloque</b>
         <p class="xs muted" style="margin:0">Bloques de esta sesión: ${T.pl.map(x => x[1].replace(/^\S+\s/, "").toLowerCase()).join(", ")}.</p>
-        ${getKey() ? `<div class="chips"><button class="chip2${plIAEfectivo ? "" : " on"}" data-estpl="yo">✍️ La lleno yo</button><button class="chip2${plIAEfectivo ? " on" : ""}" data-estpl="ia">🤖 Que la IA la llene</button></div>
+        ${getKey() ? `<div class="chips"><button class="chip2${plIAEfectivo ? "" : " on"}" data-estpl="yo">✍️ La lleno yo</button><button class="chip2${plIAEfectivo ? " on" : ""}" data-estpl="ia">${ICONO_IA}Que la IA la llene</button></div>
         <p class="xs muted" style="margin:0" id="estPlNota">${plIAEfectivo ? `La IA analiza cada bloque en profundidad ${s ? "desde tu documento, con la página de cada dato" : "con el conocimiento médico vigente"} (${aiEstimateLine(s ? 30000 : 500, {outTokens: 2000})}). Tú estudias ese análisis bloque por bloque y al terminar cada uno lo escribes de memoria.` : "Llenarla tú fija más lo que lees. Si no tienes tiempo, la IA puede llenarla."}</p>`
           : `<p class="xs muted" style="margin:0">Con tu clave de API, la IA puede hacer el análisis por ti.</p>`}</div>`}`;
   box.innerHTML = `
@@ -244,7 +244,7 @@ function estRecordar(box, a){
       <div class="xs muted">¿Cuánto recordaste del bloque?</div>
       <div class="chips">${EST_AUTO.map(([k, t]) => `<button class="chip2${b.auto === k ? " on" : ""}" data-auto="${k}">${t}</button>`).join("")}</div>
       ${estRevisionMemHTML(a, b)}
-      ${a.ia ? plegable("estia", `<b>🤖 Revisión de la IA para comparar</b>`, estIaHTML(a.ia)) : clave && src && !estEsPaper(src) && estTipo(a.tipo) === EST_TIPOS.enf ? `<button class="btn sm ghost" id="estIA">🤖 Comparar con una revisión de la IA (${aiEstimateLine(4000, {outTokens: 2500})})</button>` : ""}
+      ${a.ia ? plegable("estia", `<b>${ICONO_IA}Revisión de la IA para comparar</b>`, estIaHTML(a.ia)) : clave && src && !estEsPaper(src) && estTipo(a.tipo) === EST_TIPOS.enf ? `<button class="btn sm ghost" id="estIA">${ICONO_IA}Comparar con una revisión de la IA (${aiEstimateLine(4000, {outTokens: 2500})})</button>` : ""}
       <div class="row" style="gap:6px"><button class="btn primary" id="estDesc">☕ Descanso</button><button class="btn" id="estOtro">Otro bloque sin descanso</button><button class="btn ghost" id="estCerrar">Terminar la sesión</button></div>`
       : `<button class="btn primary block" id="estComp">Listo: comparar con el documento</button>`}
     <div id="estIAMsg" class="small"></div></div>`;
@@ -272,7 +272,7 @@ async function estRevisionIA(a){
       user: [{type: "text", text: `<documento titulo="${s.title.replace(/"/g, "'")}">\n${texto}\n</documento>`, cache_control: {type: "ephemeral"}},
              {type: "text", text: `Tarea: ${AN_KINDS.tema.name}. Analiza: ${a.tema}. Entrega el resultado llamando a la herramienta ${AN_TOOLS.tema.name}.`}]}, AN_TOOLS.tema.name);
     a.ia = anClean("tema", r); PLEG.estia = true; save(); renderEstudio();
-  } catch(e) { $("#estIAMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Comparar con una revisión de la IA"; }
+  } catch(e) { $("#estIAMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Comparar con una revisión de la IA`; }
 }
 function estIaHTML(d){
   const li = x => `<li>${esc(x.text)}${x.page ? ` <span class="xs muted">(pág. ${x.page})</span>` : ""}</li>`;
@@ -454,9 +454,9 @@ function estAnalisisHTML(){
     <div class="grid3"><div class="kpi"><b>${m.sesiones7}</b><span>sesiones esta semana</span></div><div class="kpi"><b>${m.bloquesCompletosPct == null ? "—" : m.bloquesCompletosPct + "%"}</b><span>bloques completos</span></div><div class="kpi"><b>${m.mejoraPrePostPuntos == null ? "—" : (m.mejoraPrePostPuntos > 0 ? "+" : "") + m.mejoraPrePostPuntos}</b><span>mejora pre→post</span></div></div>
     ${cons.length ? `<div class="stack" style="gap:6px">${cons.slice(0, 4).map(([t, a]) => `<div class="consejo small"><span>${esc(t)}</span>${a ? estBoton(a, a.startsWith("ritmo") ? "Usar " + a.split(":")[1] : a === "hoy" ? "Ir a Hoy" : "Ir al banco") : ""}</div>`).join("")}</div>` : ""}
     <div class="aibox stack">
-      <b class="small">🤖 Análisis detallado con IA</b>
+      <b class="small">${ICONO_IA}Análisis detallado con IA</b>
       <p class="xs muted" style="margin:0">La IA compara tus sesiones (ritmo, hora del día, tema), tu pre y post-test, lo que estudias frente a lo que fallas en Casos y tu diagnóstico, y te dice qué patrones encuentra y qué hacer esta semana. Solo se envían cifras y nombres de temas: ni tus apuntes ni tus documentos.</p>
-      <button class="btn primary" id="estInforme" ${clave && datos >= 3 ? "" : "disabled"}>🤖 Analizar cómo estudio</button>
+      <button class="btn primary" id="estInforme" ${clave && datos >= 3 ? "" : "disabled"}>${ICONO_IA}Analizar cómo estudio</button>
       ${!clave ? `<p class="xs muted" style="margin:0">Requiere tu clave de API de Claude. <button class="linkbtn" data-go="guide">Cómo conseguirla</button></p>` : datos < 3 ? `<p class="xs muted" style="margin:0">Haz al menos una sesión o responde unos casos para tener qué analizar.</p>` : `<p class="xs muted" style="margin:0">Costo aprox. ${aiEstimateLine(6000, {outTokens: 2500})}.</p>`}
       <div id="estInfMsg" class="small"></div>
     </div>
@@ -513,7 +513,7 @@ Español neutro, sin markdown.${focusLine()}`,
       recomendaciones: (r.recomendaciones || []).filter(x => x && x.accion).slice(0, 5), plan: (r.plan || []).filter(x => x && x.tarea).slice(0, 7)};
     const D = estD(); D.informes = D.informes || []; D.informes.push({at: Date.now(), data: limpio}); if (D.informes.length > 20) D.informes.shift();
     save(); renderEstudio();
-  } catch(e) { $("#estInfMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.textContent = "🤖 Analizar cómo estudio"; }
+  } catch(e) { $("#estInfMsg").innerHTML = `<span style="color:var(--bad)">${esc(e.userMsg || e.message)}</span>`; bt.disabled = false; bt.innerHTML = `${ICONO_IA}Analizar cómo estudio`; }
 }
 
 // ---------- 🔎 preguntas de búsqueda activa ----------
