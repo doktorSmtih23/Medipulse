@@ -457,7 +457,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 .energia{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .energia button{border:1px solid var(--border);border-radius:14px;padding:10px 6px;background:var(--panel);text-align:center;cursor:pointer;color:var(--text)}
 .energia button .em{font-size:22px;display:block}.energia button b{display:block;font-size:13.5px;margin-top:2px}.energia button small{color:var(--muted);font-size:11.5px}
-.energia .lazy{background:var(--lazy-soft)}.energia .norm{background:var(--accent-soft)}.energia .fire{background:var(--fire-soft)}
+.energia .lazy{background:var(--bad-soft)}.energia .norm{background:var(--lazy-soft)}.energia .fire{background:var(--ok-soft)}
 .atajos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .atajos button{border:1px solid var(--border);border-radius:14px;padding:10px 4px;background:var(--panel);color:var(--text);font-size:12.5px;cursor:pointer}
 .atajos button span{display:block;font-size:22px;margin-bottom:2px}
