@@ -56,6 +56,22 @@ test.describe("ya guardadas", () => {
     expect(await page.evaluate(() => hyById("hy1").thresholds[0].val)).toBe("≥ 30 mL/kg en 3 h");
   });
 
+  test("corregir una ficha ya vista, desde la pregunta de opción múltiple", async ({ page }) => {
+    await page.evaluate(() => {
+      // Se agregan como S.userH (no se empuja directo a HYS): «Corregir» llama rebuild() al guardar,
+      // que recalcula HYS desde HY_CARDS + S.userH — algo empujado solo a HYS se perdería ahí.
+      S.userH.push({id: "cq1", specialty: "Medicina Interna", title: "Con repaso", thresholds: [{label: "Umbral W", val: "1"}]},
+        {id: "cq2", specialty: "Medicina Interna", title: "Otra", thresholds: [{label: "Umbral W", val: "2"}, {label: "Umbral W", val: "3"}, {label: "Umbral W", val: "4"}]});
+      S.srs.hcq1 = {b: 1, due: 0, n: 1, ok: 1}; rebuild(); save();
+      startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "cq1"}]}]});
+    });
+    await page.click("#opts .opt >> nth=0");
+    await page.click("#fixBtnH");
+    await page.fill("#fixBoxH [data-hv='0']", "Valor corregido");
+    await page.click("#fixBoxH [data-corr-save]");
+    expect(await page.evaluate(() => hyById("cq1").thresholds[0].val)).toBe("Valor corregido");
+  });
+
   test("un ítem con signo por verificar lo avisa al estudiarlo", async ({ page }) => {
     const aviso = await page.evaluate(() => srcLine({src: "ssc26", whyCorrect: "PAM 65 (verificar el signo en el PDF)"}));
     expect(aviso).toContain("signo por verificar");

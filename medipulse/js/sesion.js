@@ -39,7 +39,7 @@ function renderItem(){
   const it=st.items[sess.i];
   if (it.t==="q") renderQ(qById(it.id), st.exam);
   else if (it.t==="c") renderC(cById(it.id));
-  else if (it.t==="h") renderHNueva(hyById(it.id));
+  else if (it.t==="h") { const h = hyById(it.id); S.srs["h"+h.id] ? renderHQuiz(h) : renderHNueva(h); }
   else if (it.t==="o") renderO(qById(it.id));
 }
 
@@ -356,5 +356,7 @@ document.addEventListener("keydown", e=>{
     else if (/^[1-3]$/.test(e.key) && sess.state==="flip"){ gradeC(cById(it.id), +e.key-1); }
   } else if (it.t==="h"){
     if (sess.state==="read" && (e.key===" "||e.key==="Enter")){ e.preventDefault(); $("#entendidoBtn")?.click(); }
+    else if (/^[1-4]$/.test(e.key) && sess.state==="ask"){ document.querySelectorAll("#opts .opt")[+e.key-1]?.click(); }
+    else if (e.key==="Enter" && sess.state==="fb"){ e.preventDefault(); $("#nextBtn")?.click(); }
   } else if (e.key==="Enter") $("#nextBtn")?.click();
 });

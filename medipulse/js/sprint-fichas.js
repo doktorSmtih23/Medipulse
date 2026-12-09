@@ -49,3 +49,37 @@ function confirmarEntendido(h){
   sess.results.push({t:"h", id:h.id, ok:true});
   sess.i++; renderItem();
 }
+
+// Pregunta de opción múltiple: un dato que ya tiene repaso se examina sobre uno de sus umbrales,
+// con 3 distractores reales de otras fichas. Si no se puede armar (hyPreguntaSprint devuelve null),
+// cae a la tarjeta de enseñanza en vez de reventar.
+function renderHQuiz(h){
+  const preg = hyPreguntaSprint(h); if (!preg) return renderHNueva(h);
+  sess.state = "ask";
+  const objetivo = h.thresholds[preg.idx], opciones = shuffle([objetivo.val, ...preg.distractores]);
+  sess.hyQuiz = {h, opciones, correcto: opciones.indexOf(objetivo.val)};
+  $("#sessBody").innerHTML = `<div class="card hycard" style="border-top-color:${hyAccent(h)}">
+      <div class="row"><span class="tag">${esc(h.badge || "Ficha HY")}</span><span class="xs muted">${esc(h.specialty)}</span></div>
+      <h3 style="margin-top:8px;font-size:18px">${esc(h.title)}</h3>${imgTag(h.img)}
+      <p class="small" style="margin:8px 0 0"><b>${esc(objetivo.label)}</b></p>
+      <div id="opts">${opciones.map((v,i)=>`<div class="optrow"><button class="opt" data-o="${i}"><span class="l">${"ABCD"[i]}</span><span>${esc(v)}</span></button></div>`).join("")}</div></div>
+    <p class="xs muted center kbhint" style="margin-top:10px">Atajos: <kbd>1</kbd>–<kbd>4</kbd> elegir</p>`;
+  document.querySelectorAll("#opts .opt").forEach(b=>b.onclick=()=>answerHQuiz(+b.dataset.o));
+}
+function answerHQuiz(o){
+  if (sess.state!=="ask") return; sess.state="fb"; addTime();
+  const {h, opciones, correcto} = sess.hyQuiz, ok = o===correcto;
+  grade("h"+h.id, ok?2:0); logToday().c++; save();
+  sess.results.push({t:"h", id:h.id, ok});
+  document.querySelectorAll("#opts .opt").forEach((b,i)=>{ b.disabled=true;
+    if (i===correcto) b.classList.add("right"); else if (i===o) b.classList.add("wrong"); });
+  $("#sessBody").insertAdjacentHTML("beforeend", `<div class="stack" style="margin-top:14px">
+      <div class="fb ${ok?"ok":"bad"}"><h4>${ok?"✓ Correcto":"✗ Incorrecto"}</h4><div>${esc(opciones[correcto])}</div></div>
+      ${h.redFlag ? `<div class="note" style="border-color:var(--bad)"><b>🚩 Bandera roja:</b> ${esc(h.redFlag)}</div>` : ""}
+      ${h.trap ? `<div class="note trap" style="border-color:var(--warn)"><b>⚠️ Trampa:</b> ${esc(h.trap)}</div>` : ""}${srcLine(h)}
+      <div style="font-size:13px"><button class="linkbtn" id="repBtnH">🚩 Reportar</button> · <button class="linkbtn" id="fixBtnH">✏️ Corregir</button><div id="repBoxH"></div><div id="fixBoxH"></div></div>
+      <button class="btn primary block" id="nextBtn">Siguiente →</button></div>`);
+  $("#repBtnH").onclick = ()=>openReportForm("h"+h.id, $("#repBoxH"));
+  $("#fixBtnH").onclick = ()=>openCorregir("h", h, $("#fixBoxH"));
+  $("#nextBtn").onclick = ()=>{ sess.i++; renderItem(); };
+}
