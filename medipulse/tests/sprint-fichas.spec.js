@@ -40,3 +40,12 @@ test("ficha con un solo umbral: igual genera pregunta sobre ese umbral", async (
   expect(r.idx).toBe(0);
   expect(r.distractores.sort()).toEqual(["10", "8", "9"]);
 });
+
+test("ficha nueva: tarjeta de enseñanza con bandera roja y trampa, sin autocalificación", async ({ page }) => {
+  await page.evaluate(() => startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "hy1"}]}]}));
+  await expect(page.locator("#flipBtn")).toHaveCount(0);
+  await expect(page.locator("#sessBody")).toContainText(await page.evaluate(() => hyById("hy1").title));
+  await page.click("#entendidoBtn");
+  expect(await page.evaluate(() => !!S.srs["hhy1"])).toBe(true);
+  expect(await page.evaluate(() => S.srs["hhy1"].n)).toBe(0);   // "Entendido" no cuenta como acierto
+});

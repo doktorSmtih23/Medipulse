@@ -24,38 +24,6 @@ function hyCardHTML(c){
     ${c.redFlag ? `<div class="note" style="border-color:var(--bad)"><b>🚩 Bandera roja:</b> ${esc(c.redFlag)}</div>` : ""}
     ${c.trap ? `<div class="note trap" style="margin-top:8px;border-color:var(--warn)"><b>⚠️ Trampa:</b> ${esc(c.trap)}</div>` : ""}${srcLine(c)}</div>`;
 }
-// Estudio: se muestran los rótulos y se ocultan los valores hasta que intentas recordarlos
-function renderH(h){
-  $("#sessBody").innerHTML = `<div class="card hycard" style="border-top-color:${hyAccent(h)}">
-      <div class="row"><span class="tag">${esc(h.badge || "Ficha HY")}</span><span class="xs muted">${esc(h.specialty)}</span></div>
-      <h3 style="margin-top:8px;font-size:18px">${esc(h.title)}</h3>${imgTag(h.img)}
-      <p class="xs muted" style="margin:6px 0 0">Intenta recordar cada dato antes de mostrar la ficha.</p>
-      <div class="th">${h.thresholds.map(t=>`<div><span class="muted">${esc(t.label)}</span><b class="hidev">?</b></div>`).join("")}</div>
-      <div id="hBack"></div></div>
-    <div id="cBtns" style="margin-top:12px"><button class="btn primary block" id="flipBtn">Mostrar la ficha <kbd>espacio</kbd></button></div>`;
-  $("#flipBtn").onclick = ()=>flipH(h);
-}
-function flipH(h){
-  if (sess.state !== "ask") return; sess.state = "flip";
-  document.querySelectorAll("#sessBody .hidev").forEach((b,i)=>{ b.textContent = h.thresholds[i].val; b.classList.remove("hidev"); });
-  $("#hBack").innerHTML = `${h.why ? `<div class="note pearl" style="margin-bottom:8px"><b>💡 Por qué es high-yield:</b> ${esc(h.why)}</div>` : ""}${h.redFlag ? `<div class="note" style="border-color:var(--bad)"><b>🚩 Bandera roja:</b> ${esc(h.redFlag)}</div>` : ""}
-    ${h.trap ? `<div class="note trap" style="margin-top:8px;border-color:var(--warn)"><b>⚠️ Trampa:</b> ${esc(h.trap)}</div>` : ""}
-    ${h.ctx && h.ctx.length >= 40 ? `<div class="ctx">“${esc(h.ctx.length > 300 ? h.ctx.slice(0,300) + "…" : h.ctx)}”</div>` : ""}${srcLine(h)}
-    <div style="font-size:13px;margin-top:8px"><button class="linkbtn" id="repBtnH">🚩 Reportar</button> · <button class="linkbtn" id="fixBtnH">✏️ Corregir</button><div id="repBoxH"></div><div id="fixBoxH"></div></div>`;
-  $("#repBtnH").onclick = ()=>openReportForm("h"+h.id, $("#repBoxH"));
-  $("#fixBtnH").onclick = ()=>openCorregir("h", h, $("#fixBoxH"));
-  $("#cBtns").innerHTML = `<div class="grid3">
-    <button class="btn" data-g="0" style="border-color:var(--bad)">✗ No la sabía <kbd>1</kbd></button>
-    <button class="btn" data-g="1" style="border-color:var(--warn)">~ Dudé <kbd>2</kbd></button>
-    <button class="btn" data-g="2" style="border-color:var(--ok)">✓ La sabía <kbd>3</kbd></button></div>`;
-  document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>gradeH(h, +b.dataset.g));
-}
-function gradeH(h, g){
-  if (sess.state !== "flip") return; sess.state = "done"; addTime();
-  grade("h"+h.id, g); logToday().c++; save();
-  sess.results.push({t:"h", id:h.id, ok:g===2});
-  sess.i++; renderItem();
-}
 
 // Editor de fichas (lector, datos clave, creación manual y revisión)
 // Ejemplo que guía el editor: un mismo tema en todos los campos (criterios de Light, estables desde 1972).

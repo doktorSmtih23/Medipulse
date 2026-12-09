@@ -24,3 +24,28 @@ function hyPreguntaSprint(h){
   }
   return null;
 }
+
+// Tarjeta de enseñanza: un dato nuevo (o uno que no se pudo convertir en pregunta) se muestra entero,
+// sin pedir autocalificación. "Entendido" agenda el repaso para el día siguiente.
+function renderHNueva(h){
+  sess.state = "read";
+  $("#sessBody").innerHTML = `<div class="card hycard" style="border-top-color:${hyAccent(h)}">
+      <div class="row"><span class="tag">🆕 Nueva</span><span class="xs muted">${esc(h.specialty)}</span></div>
+      <h3 style="margin-top:8px;font-size:18px">${esc(h.title)}</h3>${imgTag(h.img)}
+      <div class="th">${h.thresholds.map(t=>`<div><span class="muted">${esc(t.label)}</span><b>${esc(t.val)}</b></div>`).join("")}</div>
+      ${h.redFlag ? `<div class="note" style="border-color:var(--bad)"><b>🚩 Bandera roja:</b> ${esc(h.redFlag)}</div>` : ""}
+      ${h.trap ? `<div class="note trap" style="margin-top:8px;border-color:var(--warn)"><b>⚠️ Trampa:</b> ${esc(h.trap)}</div>` : ""}
+      ${h.ctx && h.ctx.length >= 40 ? `<div class="ctx">"${esc(h.ctx.length > 300 ? h.ctx.slice(0,300) + "…" : h.ctx)}"</div>` : ""}${srcLine(h)}
+      <div style="font-size:13px;margin-top:8px"><button class="linkbtn" id="repBtnH">🚩 Reportar</button> · <button class="linkbtn" id="fixBtnH">✏️ Corregir</button><div id="repBoxH"></div><div id="fixBoxH"></div></div></div>
+    <p class="xs muted" style="margin:8px 0 0;text-align:center">${S.srs["h"+h.id] ? "Repasemos esta ficha otra vez." : "Es la primera vez que ves esta ficha — léela. Las próximas veces te la preguntaremos."}</p>
+    <button class="btn primary block" id="entendidoBtn" style="margin-top:8px">Entendido, seguir ➜</button>`;
+  $("#repBtnH").onclick = ()=>openReportForm("h"+h.id, $("#repBoxH"));
+  $("#fixBtnH").onclick = ()=>openCorregir("h", h, $("#fixBoxH"));
+  $("#entendidoBtn").onclick = ()=>confirmarEntendido(h);
+}
+function confirmarEntendido(h){
+  if (sess.state!=="read") return; sess.state="done"; addTime();
+  repasoDe("h"+h.id).due = Date.now() + DAY; logToday().c++; save();
+  sess.results.push({t:"h", id:h.id, ok:true});
+  sess.i++; renderItem();
+}

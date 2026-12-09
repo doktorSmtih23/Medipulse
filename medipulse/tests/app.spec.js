@@ -31,7 +31,7 @@ test.describe("Estudio", () => {
   });
   test("modo sin ganas: 5 fichas rápidas", async ({ page }) => {
     await page.click("[data-mode=lazy]"); await page.click("[data-lazy=fichas]");
-    for (let i = 0; i < 3; i++) { await page.click("#flipBtn"); await page.click('[data-g="2"]'); }
+    for (let i = 0; i < 3; i++) await page.click("#entendidoBtn");
     expect(await page.evaluate(() => Object.keys(S.srs).filter(k => k[0] === "h").length)).toBe(3);
   });
   test("caso clínico con pistas, tachar y explicación", async ({ page }) => {

@@ -101,7 +101,7 @@ document.querySelectorAll("[data-lazy]").forEach(b=>b.onclick=()=>{
   const m=b.dataset.lazy;
   if (m==="fichas") startSession({label:"Sin ganas",tag:"lazy",lazy:true,stages:[{name:"5 fichas rápidas",items:pickHY(5)}]});
   if (m==="one") startSession({label:"Sin ganas",tag:"lazy",lazy:true,stages:[{name:"Un caso",items:pickQuestions(1)}]});
-  if (m==="read") { const hy=HYS[Math.random()*HYS.length|0]; startSession({label:"Sin ganas",tag:"lazy",lazy:true,stages:[{name:"Una ficha",items:[{t:"hy",id:hy.id}]}]}); }
+  if (m==="read") { const hy=HYS[Math.random()*HYS.length|0]; startSession({label:"Sin ganas",tag:"lazy",lazy:true,stages:[{name:"Una ficha",items:[{t:"h",id:hy.id}]}]}); }
 });
 function startDue(){
   const items = dueKeys().slice(0,20).map(k=>({t:k[0],id:k.slice(1)}));

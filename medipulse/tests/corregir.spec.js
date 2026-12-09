@@ -50,7 +50,6 @@ test.describe("ya guardadas", () => {
 
   test("corregir una ficha incluida mientras se estudia", async ({ page }) => {
     await page.evaluate(() => startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "hy1"}]}]}));
-    await page.keyboard.press("Space");
     await page.click("#fixBtnH");
     await page.fill("#fixBoxH [data-hv='0']", "≥ 30 mL/kg en 3 h");
     await page.click("#fixBoxH [data-corr-save]");
