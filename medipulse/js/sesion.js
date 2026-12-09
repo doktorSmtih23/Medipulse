@@ -1,7 +1,7 @@
 // ===================================================================
 // MOTOR DE SESIÓN
 // ===================================================================
-let sess = null, tick = null;
+let sess = null, tick = null, hyUltimaTecla = 0;
 function confirmLeave(){ if(!sess) return true; if(confirm("¿Salir de la sesión? Lo que ya respondiste queda guardado.")){ endSession(false); return true; } return false; }
 $("#quitBtn").onclick = ()=>{ if (sess && sess.prueba) return terminarPrueba(); if(confirmLeave()) go("hoy"); };
 // Probar una versión editada: sin calificar ni registrar nada; al terminar se vuelve al editor tal como estaba.
@@ -39,9 +39,8 @@ function renderItem(){
   const it=st.items[sess.i];
   if (it.t==="q") renderQ(qById(it.id), st.exam);
   else if (it.t==="c") renderC(cById(it.id));
-  else if (it.t==="h") renderH(hyById(it.id));
+  else if (it.t==="h") { const h = hyById(it.id); S.srs["h"+h.id] ? renderHQuiz(h) : renderHNueva(h); }
   else if (it.t==="o") renderO(qById(it.id));
-  else renderHYItem(hyById(it.id));
 }
 
 function renderQ(q, exam){
@@ -210,12 +209,6 @@ function gradeC(c,g){
   sess.results.push({t:"c",id:c.id,ok:g===2});
   sess.i++; renderItem();
 }
-function renderHYItem(h){
-  sess.state="read";
-  $("#sessBody").innerHTML = hyCardHTML(h) + `<button class="btn primary block" id="nextBtn" style="margin-top:12px">Listo, la leí ✓</button>`;
-  $("#nextBtn").onclick=()=>{ addTime(); logToday().c++; save(); sess.results.push({t:"hy",ok:true}); sess.i++; renderItem(); };
-}
-
 function nextStage(){
   addTime();
   if (sess.si+1 < sess.stages.length){
@@ -362,7 +355,12 @@ document.addEventListener("keydown", e=>{
     if ((e.key===" "||e.key==="Enter") && sess.state==="ask"){ e.preventDefault(); flipC(cById(it.id)); }
     else if (/^[1-3]$/.test(e.key) && sess.state==="flip"){ gradeC(cById(it.id), +e.key-1); }
   } else if (it.t==="h"){
-    if ((e.key===" "||e.key==="Enter") && sess.state==="ask"){ e.preventDefault(); flipH(hyById(it.id)); }
-    else if (/^[1-3]$/.test(e.key) && sess.state==="flip"){ gradeH(hyById(it.id), +e.key-1); }
+    // Tecla sostenida (e.repeat) o Enter repetido muy rápido no debe avanzar dos fichas (misma razón
+    // por la que un doble clic se ignora en sprint-fichas.js: el redibujo síncrono deja el mismo atajo
+    // apuntando a la SIGUIENTE ficha antes de que llegue el segundo evento de teclado).
+    if (e.repeat || (hyUltimaTecla && Date.now() - hyUltimaTecla < 250)) return;
+    if (sess.state==="read" && (e.key===" "||e.key==="Enter")){ e.preventDefault(); hyUltimaTecla = Date.now(); $("#entendidoBtn")?.click(); }
+    else if (/^[1-4]$/.test(e.key) && sess.state==="ask"){ hyUltimaTecla = Date.now(); document.querySelectorAll("#opts .opt")[+e.key-1]?.click(); }
+    else if (e.key==="Enter" && sess.state==="fb"){ e.preventDefault(); hyUltimaTecla = Date.now(); $("#nextBtn")?.click(); }
   } else if (e.key==="Enter") $("#nextBtn")?.click();
 });

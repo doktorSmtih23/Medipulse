@@ -169,7 +169,7 @@ function renderVigCard(){
 
 // ---------- vista de revisión ----------
 let chkSel = null, chkBusy = false, irev = null, pendingNewFor = null;
-function renderCheck(){ renderChkTop(); renderChkList(); renderItemReview(); renderAuditBanco(); }
+function renderCheck(){ renderChkTop(); renderChkList(); renderItemReview(); renderAuditBanco(); renderAuditFichas(); }
 function renderChkTop(){
   const all = allSources();
   if (!chkSel) chkSel = new Set(all.filter(s=>needsCheck(s.id)).map(s=>s.id));
