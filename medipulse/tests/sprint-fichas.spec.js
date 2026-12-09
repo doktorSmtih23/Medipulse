@@ -41,6 +41,20 @@ test("ficha con un solo umbral: igual genera pregunta sobre ese umbral", async (
   expect(r.distractores.sort()).toEqual(["10", "8", "9"]);
 });
 
+test("prioriza umbrales de la misma ficha (comparables) sobre fichas no relacionadas de la misma especialidad", async ({ page }) => {
+  const r = await page.evaluate(() => {
+    HYS = [
+      {id: "sp8", specialty: "Medicina Interna", title: "Multiumbral", thresholds: [
+        {label: "Alfa", val: "100"}, {label: "Beta", val: "200"}, {label: "Gamma", val: "300"}, {label: "Delta", val: "400"}]},
+      {id: "sp9", specialty: "Medicina Interna", title: "No relacionada", thresholds: [
+        {label: "Otro1", val: "900"}, {label: "Otro2", val: "901"}, {label: "Otro3", val: "902"}]}
+    ];
+    const r = hyPreguntaSprint(HYS[0]);
+    return {distractores: r.distractores, objetivo: HYS[0].thresholds[r.idx].val};
+  });
+  expect(new Set([...r.distractores, r.objetivo])).toEqual(new Set(["100", "200", "300", "400"]));
+});
+
 test("ficha nueva: tarjeta de enseñanza con bandera roja y trampa, sin autocalificación", async ({ page }) => {
   await page.evaluate(() => startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "hy1"}]}]}));
   await expect(page.locator("#flipBtn")).toHaveCount(0);
@@ -63,6 +77,48 @@ test("ficha ya vista: pregunta de opción múltiple sobre uno de sus umbrales", 
   await expect(page.locator(".fb")).toBeVisible();
   const n = await page.evaluate(() => S.srs.hsq1.n);
   expect(n).toBe(5);
+});
+
+test("doble clic rápido en Entendido no avanza dos fichas ni marca la segunda sin verla", async ({ page }) => {
+  await page.evaluate(() => {
+    HYS.push({id: "dc1", specialty: "Medicina Interna", title: "Uno", thresholds: [{label: "L", val: "1"}]},
+      {id: "dc2", specialty: "Medicina Interna", title: "Dos", thresholds: [{label: "L", val: "2"}]});
+    startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "dc1"}, {t: "h", id: "dc2"}]}]});
+  });
+  await page.dblclick("#entendidoBtn");
+  const r = await page.evaluate(() => ({i: sess.i, dc1: !!S.srs.hdc1, dc2: !!S.srs.hdc2}));
+  expect(r.i).toBe(1);
+  expect(r.dc1).toBe(true);
+  expect(r.dc2).toBe(false);
+});
+
+test("tecla sostenida (auto-repeat) en Entendido no avanza dos fichas", async ({ page }) => {
+  await page.evaluate(() => {
+    HYS.push({id: "kr1", specialty: "Medicina Interna", title: "Uno", thresholds: [{label: "L", val: "1"}]},
+      {id: "kr2", specialty: "Medicina Interna", title: "Dos", thresholds: [{label: "L", val: "2"}]});
+    startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "kr1"}, {t: "h", id: "kr2"}]}]});
+  });
+  await page.evaluate(() => {
+    document.dispatchEvent(new KeyboardEvent("keydown", {key: "Enter", repeat: false}));
+    document.dispatchEvent(new KeyboardEvent("keydown", {key: "Enter", repeat: true}));
+  });
+  const r = await page.evaluate(() => ({i: sess.i, kr1: !!S.srs.hkr1, kr2: !!S.srs.hkr2}));
+  expect(r.i).toBe(1);
+  expect(r.kr1).toBe(true);
+  expect(r.kr2).toBe(false);
+});
+
+test("ficha propia (S.userH) sin repaso todavía: mismo flujo de tarjeta de enseñanza, sin trato especial", async ({ page }) => {
+  await page.evaluate(() => {
+    S.userH.push({id: "um1", specialty: "Medicina Interna", title: "Mía", thresholds: [{label: "L", val: "1"}]});
+    rebuild(); save();
+    startSession({label: "Prueba", tag: "norm", stages: [{name: "Uno", items: [{t: "h", id: "um1"}]}]});
+  });
+  await expect(page.locator("#entendidoBtn")).toBeVisible();
+  await expect(page.locator("#opts .opt")).toHaveCount(0);
+  await page.click("#entendidoBtn");
+  const r = await page.evaluate(() => S.srs.hum1);
+  expect(r.n).toBe(0);
 });
 
 test("ficha ya vista sin distractores reales suficientes: cae a la tarjeta en vez de reventar", async ({ page }) => {

@@ -8,13 +8,28 @@
 function hyTodosUmbrales(excluirId){
   return HYS.filter(h => String(h.id) !== String(excluirId)).flatMap(h => (h.thresholds || []).map(t => ({h, t})));
 }
+// "Tipo de dato" aproximado de un valor (p. ej. "mmHg" vs texto libre), para no mezclar umbrales
+// numéricos con unidades distintas o con texto no comparable (regla de "mismo tipo de dato" del spec).
+function hyTipoDato(val){
+  const m = String(val).match(/-?\d+(?:[.,]\d+)?\s*([a-zA-Zµ%\/°]+)/);
+  return m ? "num:" + norm(m[1]) : "txt";
+}
 // 3 valores reales distintos del de la ficha, o null si no hay suficientes candidatos comparables.
+// Orden: misma etiqueta en otra ficha > otros umbrales de la MISMA ficha (siempre sobre el mismo
+// tema) > misma especialidad con el mismo tipo de dato > todo el banco con el mismo tipo de dato.
+// Nunca se usa un umbral de otra ficha sin relación ni del mismo tipo de dato como último recurso:
+// si no hay suficientes candidatos comparables, cae a la tarjeta de enseñanza (hyPreguntaSprint).
 function hyDistractores(h, idx){
   const objetivo = h.thresholds[idx], todos = hyTodosUmbrales(h.id), vUsados = new Set([norm(objetivo.val)]);
   const distinto = c => { const v = norm(c.t.val); if (vUsados.has(v)) return false; vUsados.add(v); return true; };
   const probar = pool => { vUsados.clear(); vUsados.add(norm(objetivo.val)); const r = pool.filter(distinto); return r.length >= 3 ? r : null; };
+  const tipoObjetivo = hyTipoDato(objetivo.val);
+  const comparable = c => hyTipoDato(c.t.val) === tipoObjetivo;
+  const propios = h.thresholds.filter((_, i) => i !== idx).map(t => ({h, t}));
   const pool = probar(todos.filter(c => norm(c.t.label) === norm(objetivo.label)))
-    || probar(todos.filter(c => c.h.specialty === h.specialty)) || probar(todos);
+    || probar(propios)
+    || probar(todos.filter(c => c.h.specialty === h.specialty && comparable(c)))
+    || probar(todos.filter(comparable));
   return pool ? shuffle(pool).slice(0, 3).map(c => c.t.val) : null;
 }
 // Elige qué umbral de la ficha preguntar (si tiene varios) y sus distractores; null si ninguno alcanza.
@@ -41,10 +56,15 @@ function renderHNueva(h){
     <button class="btn primary block" id="entendidoBtn" style="margin-top:8px">Entendido, seguir ➜</button>`;
   $("#repBtnH").onclick = ()=>openReportForm("h"+h.id, $("#repBoxH"));
   $("#fixBtnH").onclick = ()=>openCorregir("h", h, $("#fixBoxH"));
-  $("#entendidoBtn").onclick = ()=>confirmarEntendido(h);
+  $("#entendidoBtn").onclick = (e)=>confirmarEntendido(h, e);
 }
-function confirmarEntendido(h){
-  if (sess.state!=="read") return; sess.state="done"; addTime();
+// Un doble clic (o doble toque) cae, por posición en pantalla, sobre el botón ya redibujado de la
+// SIGUIENTE ficha (el primer clic la reemplaza de forma síncrona antes de que llegue el segundo).
+// `event.detail` del navegador cuenta los clics de una misma secuencia rápida sin importar qué
+// elemento haya debajo en cada uno, así que un detail > 1 identifica el segundo clic y se ignora.
+function hyClicValido(e){ return !e || !e.detail || e.detail <= 1; }
+function confirmarEntendido(h, e){
+  if (sess.state!=="read" || !hyClicValido(e)) return; sess.state="done"; addTime();
   repasoDe("h"+h.id).due = Date.now() + DAY; logToday().c++; save();
   sess.results.push({t:"h", id:h.id, ok:true});
   sess.i++; renderItem();
@@ -64,10 +84,10 @@ function renderHQuiz(h){
       <p class="small" style="margin:8px 0 0"><b>${esc(objetivo.label)}</b></p>
       <div id="opts">${opciones.map((v,i)=>`<div class="optrow"><button class="opt" data-o="${i}"><span class="l">${"ABCD"[i]}</span><span>${esc(v)}</span></button></div>`).join("")}</div></div>
     <p class="xs muted center kbhint" style="margin-top:10px">Atajos: <kbd>1</kbd>–<kbd>4</kbd> elegir</p>`;
-  document.querySelectorAll("#opts .opt").forEach(b=>b.onclick=()=>answerHQuiz(+b.dataset.o));
+  document.querySelectorAll("#opts .opt").forEach(b=>b.onclick=(e)=>answerHQuiz(+b.dataset.o, e));
 }
-function answerHQuiz(o){
-  if (sess.state!=="ask") return; sess.state="fb"; addTime();
+function answerHQuiz(o, e){
+  if (sess.state!=="ask" || !hyClicValido(e)) return; sess.state="fb"; addTime();
   const {h, opciones, correcto} = sess.hyQuiz, ok = o===correcto;
   grade("h"+h.id, ok?2:0); logToday().c++; save();
   sess.results.push({t:"h", id:h.id, ok});
@@ -81,5 +101,5 @@ function answerHQuiz(o){
       <button class="btn primary block" id="nextBtn">Siguiente →</button></div>`);
   $("#repBtnH").onclick = ()=>openReportForm("h"+h.id, $("#repBoxH"));
   $("#fixBtnH").onclick = ()=>openCorregir("h", h, $("#fixBoxH"));
-  $("#nextBtn").onclick = ()=>{ sess.i++; renderItem(); };
+  $("#nextBtn").onclick = (e)=>{ if (!hyClicValido(e)) return; sess.i++; renderItem(); };
 }

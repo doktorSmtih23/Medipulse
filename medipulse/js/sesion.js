@@ -1,7 +1,7 @@
 // ===================================================================
 // MOTOR DE SESIÓN
 // ===================================================================
-let sess = null, tick = null;
+let sess = null, tick = null, hyUltimaTecla = 0;
 function confirmLeave(){ if(!sess) return true; if(confirm("¿Salir de la sesión? Lo que ya respondiste queda guardado.")){ endSession(false); return true; } return false; }
 $("#quitBtn").onclick = ()=>{ if (sess && sess.prueba) return terminarPrueba(); if(confirmLeave()) go("hoy"); };
 // Probar una versión editada: sin calificar ni registrar nada; al terminar se vuelve al editor tal como estaba.
@@ -355,8 +355,12 @@ document.addEventListener("keydown", e=>{
     if ((e.key===" "||e.key==="Enter") && sess.state==="ask"){ e.preventDefault(); flipC(cById(it.id)); }
     else if (/^[1-3]$/.test(e.key) && sess.state==="flip"){ gradeC(cById(it.id), +e.key-1); }
   } else if (it.t==="h"){
-    if (sess.state==="read" && (e.key===" "||e.key==="Enter")){ e.preventDefault(); $("#entendidoBtn")?.click(); }
-    else if (/^[1-4]$/.test(e.key) && sess.state==="ask"){ document.querySelectorAll("#opts .opt")[+e.key-1]?.click(); }
-    else if (e.key==="Enter" && sess.state==="fb"){ e.preventDefault(); $("#nextBtn")?.click(); }
+    // Tecla sostenida (e.repeat) o Enter repetido muy rápido no debe avanzar dos fichas (misma razón
+    // por la que un doble clic se ignora en sprint-fichas.js: el redibujo síncrono deja el mismo atajo
+    // apuntando a la SIGUIENTE ficha antes de que llegue el segundo evento de teclado).
+    if (e.repeat || (hyUltimaTecla && Date.now() - hyUltimaTecla < 250)) return;
+    if (sess.state==="read" && (e.key===" "||e.key==="Enter")){ e.preventDefault(); hyUltimaTecla = Date.now(); $("#entendidoBtn")?.click(); }
+    else if (/^[1-4]$/.test(e.key) && sess.state==="ask"){ hyUltimaTecla = Date.now(); document.querySelectorAll("#opts .opt")[+e.key-1]?.click(); }
+    else if (e.key==="Enter" && sess.state==="fb"){ e.preventDefault(); hyUltimaTecla = Date.now(); $("#nextBtn")?.click(); }
   } else if (e.key==="Enter") $("#nextBtn")?.click();
 });
