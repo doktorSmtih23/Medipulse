@@ -1,6 +1,6 @@
 // Caché sin conexión: sirve la app aunque no haya internet y la actualiza en segundo plano.
 // Sube la versión de CACHE cada vez que cambies algún archivo.
-const CACHE = "medipulse-v229";
+const CACHE = "medipulse-v230";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "css/app.css",
   "data/especialidades.js","data/fuentes.js","data/servidor.js","data/contenido/registro.js","data/contenido/medicina-interna.js","data/contenido/cirugia.js","data/contenido/pediatria.js","data/contenido/ginecologia.js","data/contenido/salud-publica.js","data/contenido/ortopedia.js","data/contenido/urologia.js","data/contenido/mastologia.js","data/contenido/psiquiatria.js","data/contenido/toxicologia.js","data/contenido/armar.js","data/expedientes.js",
   "js/estado.js",
@@ -11,6 +11,7 @@ const FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192
   "js/banco.js",
   "js/vulnerabilidades.js","js/recuerdo.js",
   "js/fichas-hy.js",
+  "js/sprint-fichas.js",
   "js/progreso.js",
   "js/gemini.js","js/fuentes.js",
   "js/compromiso.js",
