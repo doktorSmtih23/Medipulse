@@ -140,7 +140,8 @@ function renderHY(){
   const areas = [...new Set(HYS.filter(h => !hySpec || h.specialty === hySpec).map(h => h.area).filter(Boolean))].sort();
   if (hyArea && !areas.includes(hyArea)) hyArea = "";
   const cnt = f => base.filter(f).length;
-  $("#hyTop").innerHTML = `<button class="btn primary" id="hyStudy" ${list.length ? "" : "disabled"}>💎 Repasar ${Math.min(10, list.length)} fichas${due ? ` (${due} pendientes)` : ""}</button><button class="btn" data-go="new" id="hyNew">➕ Crear ficha</button>`;
+  const nuevas = base.filter(h => !S.srs["h"+h.id]).length;
+  $("#hyTop").innerHTML = `<button class="btn primary" id="hyStudy" ${list.length ? "" : "disabled"}>⚡ Sprint · ${nuevas} nuevas${due ? ` · ${due} pendientes` : ""}</button><button class="btn" data-go="new" id="hyNew">➕ Crear ficha</button>`;
   $("#hyNew").onclick = ()=>{ newType = "h"; };
   $("#hyStudy").onclick = ()=>startSession({label:"High Yield", tag:"norm", stages:[{name:"Fichas high-yield", items:ordenHY(list).slice(0, 10)}]});
   // Filtros como chips: se abren con «Filtrar» y, ya aplicados, se ven y se quitan con un toque.
