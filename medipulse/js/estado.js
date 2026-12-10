@@ -7,7 +7,7 @@ const BOX_DAYS = [0, 1, 3, 7, 16, 35];
 // En algunos visores (por ejemplo, la vista previa de un solo archivo) el navegador bloquea el
 // almacenamiento. La app funciona igual, en memoria, y avisa que nada se guarda al cerrar.
 const CAN_STORE = (()=>{ try { localStorage.setItem("medipulse_t", "1"); localStorage.removeItem("medipulse_t"); return true; } catch(e) { return false; } })();
-const BLANK = () => ({srs:{}, log:{}, sims:[], theme:null, palette:"bosque", userQ:[], userC:[], sources:[], seq:0, check:{}, over:{}, hidden:{}, notes:[], reports:[], exam:"", focus:"mixto", hints:false, tpls:[], userH:[], apuntes:[], resp:[], prac:{specs:[], modo:"azar", n:20, examen:false}, estudio:{cfg:{ritmo:"25/5"}, ses:[], informes:[], actual:null}, metaPdf:null, perlas:{vista:{}, sabe:{}, hoy:null}, especialidades:[]});
+const BLANK = () => ({srs:{}, log:{}, sims:[], theme:null, palette:"bosque", userQ:[], userC:[], sources:[], seq:0, check:{}, over:{}, hidden:{}, notes:[], reports:[], exam:"", focus:"mixto", hints:false, tpls:[], userH:[], apuntes:[], resp:[], prac:{specs:[], modo:"azar", n:20, examen:false}, estudio:{cfg:{ritmo:"25/5"}, ses:[], informes:[], actual:null}, metaPdf:null, perlas:{vista:{}, sabe:{}, hoy:null}, especialidades:[], nucleo:null});
 let S = BLANK();
 try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e) {}
 // "Urgencias" dejó de ser un área aparte (una urgencia va en la especialidad del paciente):
@@ -47,6 +47,14 @@ function save(){
 }
 
 const todayKey = (d=new Date()) => new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+// Semana ISO 8601 (lunes a domingo; la semana 1 es la que contiene el primer jueves del año).
+const isoWeekKey = (d=new Date()) => {
+  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  t.setUTCDate(t.getUTCDate() + 3 - (t.getUTCDay() + 6) % 7);
+  const first = new Date(Date.UTC(t.getUTCFullYear(), 0, 4));
+  const semana = 1 + Math.round(((t - first) / DAY - 3 + (first.getUTCDay() + 6) % 7) / 7);
+  return `${t.getUTCFullYear()}-W${String(semana).padStart(2, "0")}`;
+};
 function logToday(){ const k = todayKey(); return S.log[k] || (S.log[k] = {sec:0,q:0,ok:0,c:0}); }
 // Cuenta un caso respondido en el registro de hoy: el total y por especialidad ([respondidos, acertados]),
 // para las flechas de «Tu examen completo» en Hoy (últimos 7 días contra los 7 anteriores).

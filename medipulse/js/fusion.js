@@ -155,7 +155,7 @@ function sincFusionar(loc, rem){
 
     // Preferencias y estado propio de este dispositivo: se quedan como están aquí.
     theme: loc.theme, palette: loc.palette, exam: loc.exam, focus: loc.focus, hints: loc.hints, metaPdf: loc.metaPdf,
-    prac: loc.prac, metaMin: loc.metaMin, aiLevel: loc.aiLevel, aiProv: loc.aiProv,
+    prac: loc.prac, metaMin: loc.metaMin, aiLevel: loc.aiLevel, aiProv: loc.aiProv, nucleo: loc.nucleo,
     lastBackup: loc.lastBackup, backupSnooze: loc.backupSnooze, iosWarnOk: loc.iosWarnOk
   };
 }

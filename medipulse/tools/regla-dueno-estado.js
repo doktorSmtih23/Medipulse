@@ -26,6 +26,7 @@ const DUENOS = {
   lastBackup: "datos", backupSnooze: "datos", iosWarnOk: "datos",
   aiSpend: "ia-costo", aiLevel: "ia-costo", aiProv: "gemini",
   especialidades: "especialidades",
+  nucleo: "nucleo",
   recons: "reconstrucciones",
   exam: "estado"
 };
