@@ -56,18 +56,56 @@ test.describe("Especialidades núcleo: lógica", () => {
     expect(specs.every(s => ["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"].includes(s))).toBe(true);
   });
 
-  test("nucleoItems no revienta con un pool chico (especialidades poco comunes)", async ({ page }) => {
-    const n = await page.evaluate(() => { fijarNucleo(["Urología", "Mastología", "Psiquiatría", "Toxicología"]); return nucleoItems(5).length; });
-    expect(n).toBeGreaterThan(0);
+  test("nucleoItems con un pool más chico que lo pedido: devuelve todo el pool, sin repetir", async ({ page }) => {
+    const r = await page.evaluate(() => {
+      fijarNucleo(["Urología", "Mastología", "Psiquiatría", "Toxicología"]);
+      const pool = QUESTIONS.filter(q => S.nucleo.specs.includes(q.specialty));
+      const items = nucleoItems(10000);
+      return { pedidos: pool.length, devueltos: items.length, unicos: new Set(items.map(i => i.id)).size };
+    });
+    expect(r.devueltos).toBe(r.pedidos);
+    expect(r.unicos).toBe(r.pedidos);
   });
 
-  test("practicarNucleo arma una sesión y lo que falles entra al SRS", async ({ page }) => {
+  test("fallar una pregunta de núcleo la deja en caja 0, lista para repasar pronto (no acertada)", async ({ page }) => {
     await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); practicarNucleo(); });
     const idsAntes = await page.evaluate(() => sess.stages[0].items.map(i => i.id));
     expect(idsAntes.length).toBeGreaterThan(0);
-    await page.click("#opts .opt >> nth=0");
     const key = await page.evaluate(() => "q" + sess.stages[0].items[0].id);
+    const correctIdx = await page.evaluate(k => qById(k.slice(1)).correct, key);
+    const malaIdx = (correctIdx + 1) % 4;
+    await page.click(`#opts .opt >> nth=${malaIdx}`);
+    const r = await page.evaluate(k => ({ b: S.srs[k].b, last: S.srs[k].last, due: S.srs[k].due }), key);
+    expect(r.b).toBe(0);
+    expect(r.last).toBeFalsy();
+    expect(r.due).toBeGreaterThan(Date.now());
+  });
+
+  test("practicarNucleo arma una sesión y lo que acierte entra al SRS igual", async ({ page }) => {
+    await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); practicarNucleo(); });
+    const key = await page.evaluate(() => "q" + sess.stages[0].items[0].id);
+    const correctIdx = await page.evaluate(k => qById(k.slice(1)).correct, key);
+    await page.click(`#opts .opt >> nth=${correctIdx}`);
     expect(await page.evaluate(k => !!S.srs[k], key)).toBe(true);
+  });
+});
+
+test.describe("Especialidades núcleo: sincronización y borrado de progreso", () => {
+  test("sincFusionar conserva S.nucleo (no lo borra al fusionar con otro dispositivo)", async ({ page }) => {
+    const r = await page.evaluate(() => {
+      const loc = Object.assign({}, S, {nucleo: {specs: ["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"], semana: isoWeekKey()}});
+      const rem = Object.assign({}, S, {nucleo: null});
+      return sincFusionar(loc, rem).nucleo;
+    });
+    expect(r).not.toBeNull();
+    expect(r.specs).toEqual(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]);
+  });
+
+  test('"Borrar progreso" conserva las especialidades núcleo', async ({ page }) => {
+    await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); save(); });
+    await page.click("nav [data-go=prog]");
+    await page.click("#resetBtn");
+    expect(await page.evaluate(() => S.nucleo && S.nucleo.specs)).toEqual(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]);
   });
 });
 
