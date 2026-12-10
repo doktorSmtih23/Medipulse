@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-10",
   "casos": [
     {
       "id": 1,
@@ -130,7 +130,6 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "Está dentro de la ventana terapéutica (< 4,5 horas), con TAC sin sangrado y PA < 185/110 mmHg, y sin contraindicaciones: trombólisis IV de inmediato. Con NIHSS de 12 y afasia hay que sospechar una oclusión de gran vaso: se hace angio-TC sin retrasar la trombólisis, para decidir la trombectomía mecánica.",
       "pearl": "Meta de PA ANTES de la trombólisis: < 185/110 mmHg (luego < 180/105). Déficit importante (NIHSS alto, afasia, desviación de la mirada) → buscar oclusión de gran vaso para trombectomía.",
       "trap": "Dar aspirina o bajar demasiado la PA antes de decidir trombólisis compromete la penumbra isquémica.",
-      "estado": "pendiente",
       "cita": [
         {
           "donde": "AHA/ASA 2026, manejo temprano del ACV isquémico",
@@ -243,8 +242,7 @@ MP_CONTENIDO.agregar({
           "texto": "Repeat IM adrenaline after 5 minutes if Airway/Breathing/Circulation problems persist."
         }
       ],
-      "verificado": "2026-11-15",
-      "estado": "pendiente"
+      "verificado": "2026-11-15"
     },
     {
       "id": 16,
@@ -272,8 +270,7 @@ MP_CONTENIDO.agregar({
           "texto": "In patients with acute PE in AHA/ACC Categories C1-E1 who require parenteral anticoagulant therapy initially, LMWH is recommended over UFH to reduce recurrent VTE and major bleeding."
         }
       ],
-      "verificado": "2026-11-15",
-      "estado": "pendiente"
+      "verificado": "2026-11-15"
     },
     {
       "id": 21,
@@ -291,7 +288,13 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "Toda taquiarritmia con inestabilidad hemodinámica (hipotensión, alteración de conciencia, dolor torácico isquémico o insuficiencia cardíaca aguda) se trata con cardioversión eléctrica sincronizada inmediata, sin importar el tiempo de evolución.",
       "pearl": "Inestable = electricidad. Estable = fármacos (control de frecuencia o de ritmo).",
       "trap": "Dar betabloqueador IV a una paciente hipotensa: empeora el choque.",
-      "estado": "pendiente"
+      "cita": [
+        {
+          "donde": "Sección 8.2, Cardioversión eléctrica",
+          "texto": "Electrical cardioversion, given rapidity and efficacy, is the treatment of choice for patients with hemodynamic instability attributable to AF."
+        }
+      ],
+      "verificado": "2026-12-10"
     },
     {
       "id": 23,
