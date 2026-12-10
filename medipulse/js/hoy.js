@@ -5,6 +5,7 @@ function renderHoy(){
   const h = new Date().getHours();
   $("#greet").textContent = h<12 ? "Buenos días ☀️" : h<19 ? "Buenas tardes 👋" : "Buenas noches 🌙";
   renderFocusSel();
+  renderNucleoBox();
   renderPdfHoy();
   const tope = document.querySelector('[data-mode="beast"] small'); if (tope) tope.textContent = diagHecho() ? "90 min" : "🔒 diagnóstico";
   if (typeof renderDataWarn === "function") renderDataWarn();

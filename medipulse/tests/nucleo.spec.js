@@ -70,3 +70,47 @@ test.describe("Especialidades núcleo: lógica", () => {
     expect(await page.evaluate(k => !!S.srs[k], key)).toBe(true);
   });
 });
+
+test.describe("Especialidades núcleo: tarjeta en Hoy", () => {
+  test("sin núcleo fijado, Hoy muestra el selector con las especialidades disponibles", async ({ page }) => {
+    await expect(page.locator("#nucleoBox")).toContainText("Especialidades núcleo");
+    const n = await page.locator("#nucleoBox [data-nuc]").count();
+    expect(n).toBeGreaterThanOrEqual(10); // SPECS + SPECS_MODULOS
+    await expect(page.locator("#nucleoConfirma")).toBeDisabled();
+  });
+
+  test("elegir 4 habilita Confirmar; una 5ª no se agrega; Confirmar guarda y oculta el selector", async ({ page }) => {
+    for (const nombre of ["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]) {
+      await page.click(`#nucleoBox [data-nuc="${nombre}"]`);
+    }
+    await expect(page.locator("#nucleoConfirma")).toBeEnabled();
+    await page.click(`#nucleoBox [data-nuc="Ortopedia y Traumatología"]`);
+    expect(await page.evaluate(() => document.querySelectorAll("#nucleoBox [data-nuc].on").length)).toBe(4);
+    await page.click("#nucleoConfirma");
+    expect(await page.evaluate(() => S.nucleo.specs.slice().sort())).toEqual(["Cirugía", "Ginecología", "Medicina Interna", "Pediatría"].sort());
+    await expect(page.locator("#nucleoBox")).not.toContainText("Elige 4");
+  });
+
+  test("con el núcleo fijado y la misma semana, se ve la tarjeta de practicar, no el aviso", async ({ page }) => {
+    await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); save(); renderHoy(); });
+    await expect(page.locator("#nucleoBox")).toContainText("Practicar núcleo");
+    await page.click("#nucGo");
+    expect(await page.evaluate(() => sess.stages[0].items.length)).toBeGreaterThan(0);
+  });
+
+  test("al cambiar la semana guardada, Hoy avisa y deja mantener o cambiar", async ({ page }) => {
+    await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); S.nucleo.semana = "2000-W01"; save(); renderHoy(); });
+    await expect(page.locator("#nucleoBox")).toContainText("Nueva semana");
+    await expect(page.locator("#nucleoBox")).toContainText("Medicina Interna");
+    await page.click("#nucleoSeguir");
+    expect(await page.evaluate(() => S.nucleo.semana === isoWeekKey() && S.nucleo.specs.length)).toBe(4);
+    await expect(page.locator("#nucleoBox")).toContainText("Practicar núcleo");
+  });
+
+  test("Cambiar especialidades a mitad de semana vuelve al selector", async ({ page }) => {
+    await page.evaluate(() => { fijarNucleo(["Medicina Interna", "Cirugía", "Pediatría", "Ginecología"]); save(); renderHoy(); });
+    await page.click("#nucleoEditar");
+    await expect(page.locator("#nucleoBox")).toContainText("Especialidades núcleo");
+    expect(await page.evaluate(() => S.nucleo)).toBeNull();
+  });
+});

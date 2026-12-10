@@ -18,3 +18,41 @@ function nucleoItems(n){
   return shuffle(out).map(q => ({t:"q", id:q.id}));
 }
 function practicarNucleo(){ startSession({label:"Núcleo", tag:"norm", stages:[{name:"Núcleo", items: nucleoItems(5)}]}); }
+// La tarjeta de núcleo en Hoy: tres estados posibles (elegir, aviso semanal, practicar).
+function renderNucleoBox(){
+  const box = $("#nucleoBox"); if (!box) return;
+  if (!nucleoVigente()) return renderNucleoSelector(box);
+  if (nucleoAvisoPendiente()) return renderNucleoAviso(box);
+  renderNucleoCard(box);
+}
+function renderNucleoSelector(box, sel){
+  sel = sel || (S.nucleo && S.nucleo.specs) || [];
+  box.innerHTML = `<b class="small">Especialidades núcleo</b>
+    <p class="xs muted">Elige 4: se practican cada semana aunque no sean tu debilidad.</p>
+    <div class="chips" id="nucleoChips">${NUCLEO_OPCIONES().map(o=>`<button class="chip2${sel.includes(o)?" on":""}" data-nuc="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+    <button class="btn sm" id="nucleoConfirma" ${sel.length===4?"":"disabled"}>Confirmar</button>`;
+  box.querySelectorAll("[data-nuc]").forEach(b => b.onclick = () => {
+    const v = b.dataset.nuc;
+    const next = sel.includes(v) ? sel.filter(x=>x!==v) : (sel.length < 4 ? [...sel, v] : sel);
+    renderNucleoSelector(box, next);
+  });
+  $("#nucleoConfirma").onclick = () => { fijarNucleo(sel); save(); renderHoy(); };
+}
+function renderNucleoAviso(box){
+  const specs = S.nucleo.specs;
+  box.innerHTML = `<b class="small">Nueva semana</b>
+    <p class="xs muted">¿Sigues con ${specs.map(esc).join(", ")}, o cambias?</p>
+    <button class="btn sm" id="nucleoSeguir">Seguir igual</button>
+    <button class="linkbtn xs" id="nucleoEditar">Cambiar</button>`;
+  $("#nucleoSeguir").onclick = () => { confirmarSemanaNucleo(); save(); renderHoy(); };
+  $("#nucleoEditar").onclick = () => { S.nucleo = null; save(); renderHoy(); };
+}
+function renderNucleoCard(box){
+  const specs = S.nucleo.specs;
+  box.innerHTML = `<b class="small">🧩 Núcleo</b>
+    <p class="xs muted">${specs.map(esc).join(", ")}</p>
+    <button class="btn sm" id="nucGo">Practicar núcleo</button>
+    <button class="linkbtn xs" id="nucleoEditar">Cambiar</button>`;
+  $("#nucGo").onclick = practicarNucleo;
+  $("#nucleoEditar").onclick = () => { S.nucleo = null; save(); renderHoy(); };
+}
