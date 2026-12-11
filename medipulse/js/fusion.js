@@ -91,7 +91,33 @@ function fusUnirPropios(prefijo, a, b, contador, remapa){
   return [...porId.values()];
 }
 
-function sincFusionar(loc, rem){
+// Fusión de un día de S.log cuando se conoce `base`: el último S que este dispositivo sabía igual al
+// servidor (lo que guardó sincMarcaGuardar en el último sync). Se parte del total del servidor (rem, la
+// verdad compartida con lo que hayan subido otros dispositivos) y se le suma solo lo que loc tiene de más
+// desde ese punto en común — así cada caso cuenta una sola vez, sin importar en qué dispositivo se hizo.
+function fusDiaConBase(x, y, z){
+  const delta = campo => Math.max(0, (x[campo] || 0) - (z[campo] || 0));
+  const esp = {};
+  for (const e of new Set([...Object.keys(x.esp || {}), ...Object.keys(y.esp || {}), ...Object.keys(z.esp || {})])){
+    const ex = (x.esp || {})[e] || [0, 0], ey = (y.esp || {})[e] || [0, 0], ez = (z.esp || {})[e] || [0, 0];
+    esp[e] = [(ey[0] || 0) + Math.max(0, ex[0] - ez[0]), (ey[1] || 0) + Math.max(0, ex[1] - ez[1])];
+  }
+  return {sec: (y.sec || 0) + delta("sec"), q: (y.q || 0) + delta("q"), ok: (y.ok || 0) + delta("ok"), c: (y.c || 0) + delta("c"), esp};
+}
+// Sin `base` conocido: el mayor de los dos lados. Nunca duplica, aunque puede quedarse corto si hubo
+// actividad real el mismo día en dos dispositivos distintos — más seguro que sumar a ciegas.
+function fusDiaSinBase(x, y){
+  const esp = {};
+  for (const e of new Set([...Object.keys(x.esp || {}), ...Object.keys(y.esp || {})])){
+    const ex = (x.esp || {})[e] || [0, 0], ey = (y.esp || {})[e] || [0, 0];
+    esp[e] = [Math.max(ex[0], ey[0]), Math.max(ex[1], ey[1])];
+  }
+  return {sec: Math.max(x.sec || 0, y.sec || 0), q: Math.max(x.q || 0, y.q || 0), ok: Math.max(x.ok || 0, y.ok || 0), c: Math.max(x.c || 0, y.c || 0), esp};
+}
+// `base`: el S que sync.js sabe que coincidía con el servidor antes de este choque (o {} si este
+// dispositivo nunca sincronizó, es decir, todo lo de aquí es nuevo). Sin `base` (p. ej. una llamada que no
+// lo pasa) se usa el respaldo seguro de fusDiaSinBase.
+function sincFusionar(loc, rem, base){
   loc = loc || {}; rem = rem || {};
   const contador = {n: Math.max(loc.seq || 0, rem.seq || 0)};
   const remapa = {}; // «q12» → «q48», etc., cuando un ítem del otro dispositivo se renumeró
@@ -110,20 +136,13 @@ function sincFusionar(loc, rem){
     srs[k] = !x ? y : !y ? x : (y.n || 0) > (x.n || 0) ? y : x;
   }
 
-  // S.log: por día, el mayor de los dos lados en cada contador (igual que S.srs: nunca baja). Sumar en vez
-  // de esto duplica lo ya fusionado: cada dispositivo guarda un acumulado completo, no solo lo nuevo desde
-  // la última sincronización, así que el mismo día ya fusionado antes se volvería a sumar en cada choque
-  // siguiente, inflando minutos y casos cada vez que los dos dispositivos sincronizan en la semana.
+  // S.log: ver fusDiaConBase / fusDiaSinBase arriba.
+  const baseLog = base && base.log;
   const log = {};
   for (const k of new Set([...Object.keys(loc.log || {}), ...Object.keys(rem.log || {})])){
     const x = (loc.log || {})[k], y = (rem.log || {})[k];
     if (!x) { log[k] = y; continue; } if (!y) { log[k] = x; continue; }
-    const esp = {};
-    for (const e of new Set([...Object.keys(x.esp || {}), ...Object.keys(y.esp || {})])){
-      const ex = (x.esp || {})[e] || [0, 0], ey = (y.esp || {})[e] || [0, 0];
-      esp[e] = [Math.max(ex[0], ey[0]), Math.max(ex[1], ey[1])];
-    }
-    log[k] = {sec: Math.max(x.sec || 0, y.sec || 0), q: Math.max(x.q || 0, y.q || 0), ok: Math.max(x.ok || 0, y.ok || 0), c: Math.max(x.c || 0, y.c || 0), esp};
+    log[k] = baseLog ? fusDiaConBase(x, y, baseLog[k] || {}) : fusDiaSinBase(x, y);
   }
 
   // S.diag (diagnóstico inicial, en 3 pasos): se queda con el lado que llegó más lejos.

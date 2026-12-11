@@ -57,7 +57,11 @@ async function sincronizar(){
       // Lo del servidor no se ha traído aquí todavía. Solo hace falta combinar si aquí también hay datos
       // propios sin subir; si aquí no hay nada en juego, se trae sin más.
       if (hayDatos && cambioLocal){
-        await aplicarRespaldo(sincFusionar(S, remoto.datos), {avisar: false});
+        // El último S que este dispositivo sabía igual al servidor: lo que hay de más desde ahí es lo
+        // único que debe sumarse (ver fusDiaConBase en fusion.js). Sin marca (primer sync de este
+        // dispositivo) no hay nada en común todavía: {} dice que todo lo de aquí es nuevo.
+        const base = marca ? JSON.parse(marca.local) : {};
+        await aplicarRespaldo(sincFusionar(S, remoto.datos, base), {avisar: false});
         await sincEmpujar();
         toast("Progreso combinado con tu otro dispositivo ✓");
       } else { await aplicarRespaldo(Object.assign({}, remoto.datos), {avisar: false}); sincMarcaGuardar(remoto.actualizado); }

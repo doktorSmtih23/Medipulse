@@ -2,36 +2,65 @@ const { test, expect } = require("@playwright/test");
 
 // sincFusionar (js/fusion.js) combina S entre dos dispositivos cada vez que hay un conflicto de
 // sincronización. S.log (minutos, casos, aciertos por día) no debe duplicarse si el mismo estado ya
-// fusionado antes vuelve a fusionarse: eso es justo lo que pasa cuando dos dispositivos sincronizan
-// varias veces en la semana sin generar actividad nueva real entre medio.
-test.describe("Fusión entre dispositivos: S.log no se infla", () => {
-  test("fusionar el mismo log consigo mismo no duplica minutos ni casos (idempotencia)", async ({ page }) => {
+// fusionado antes vuelve a fusionarse (varios sync en la semana sin actividad nueva), pero tampoco debe
+// perder casos reales hechos el mismo día en dispositivos distintos (p. ej. 20 en el celular y 20 en el
+// iPad). Por eso sync.js pasa un tercer argumento, `base`: el último S que este dispositivo sabía igual
+// al servidor (lo que guardó sincMarcaGuardar la última vez). Con `base`, se suma solo lo nuevo desde ahí.
+test.describe("Fusión entre dispositivos: S.log no se infla ni se pierde actividad real", () => {
+  test("sin actividad nueva desde el último sync, fusionar otra vez no duplica (idempotencia)", async ({ page }) => {
     await page.goto("/");
     const r = await page.evaluate(() => {
       const k = todayKey();
-      const merged = Object.assign({}, S, {log: {[k]: {sec: 600, q: 8, ok: 6, c: 1, esp: {"Cirugía": [8, 6]}}}});
-      // Como si ambos lados llegaran ya con el mismo estado fusionado antes (sin actividad nueva real).
-      return sincFusionar(merged, merged).log[k];
+      const estado = {log: {[k]: {sec: 600, q: 8, ok: 6, c: 1, esp: {"Cirugía": [8, 6]}}}};
+      // loc y rem ya coinciden con lo último que este dispositivo supo del servidor (`base`): no hay nada
+      // nuevo que sumar, aunque haya un choque de sincronización.
+      return sincFusionar(estado, estado, estado).log[k];
     });
-    expect(r.q).toBe(8);
-    expect(r.sec).toBe(600);
-    expect(r.ok).toBe(6);
-    expect(r.c).toBe(1);
-    expect(r.esp["Cirugía"]).toEqual([8, 6]);
+    expect(r).toEqual({sec: 600, q: 8, ok: 6, c: 1, esp: {"Cirugía": [8, 6]}});
   });
 
-  test("un día con actividad real distinta en cada lado se combina sin perder lo más alto", async ({ page }) => {
+  test("actividad nueva real en dos dispositivos el mismo día se suma, no se pierde", async ({ page }) => {
     await page.goto("/");
     const r = await page.evaluate(() => {
       const k = todayKey();
-      const loc = Object.assign({}, S, {log: {[k]: {sec: 300, q: 5, ok: 4, c: 0, esp: {"Pediatría": [5, 4]}}}});
-      const rem = Object.assign({}, S, {log: {[k]: {sec: 700, q: 3, ok: 1, c: 2, esp: {"Pediatría": [3, 1]}}}});
+      const base = {log: {}};   // ninguno de los dos había sincronizado nada de este día todavía
+      const loc = {log: {[k]: {sec: 300, q: 5, ok: 4, c: 0, esp: {"Pediatría": [5, 4]}}}};
+      const rem = {log: {[k]: {sec: 700, q: 3, ok: 1, c: 2, esp: {"Pediatría": [3, 1]}}}};
+      return sincFusionar(loc, rem, base).log[k];
+    });
+    expect(r).toEqual({sec: 1000, q: 8, ok: 5, c: 2, esp: {"Pediatría": [8, 5]}});
+  });
+
+  test("20 casos en el trabajo, 20 en el celular y 20 en el iPad el mismo día: 60 en total, sin duplicar en syncs sin novedades", async ({ page }) => {
+    await page.goto("/");
+    const r = await page.evaluate(() => {
+      const k = todayKey();
+      const caso = n => ({sec: n * 30, q: n, ok: n, c: 0, esp: {}});
+      // PC: primero en sincronizar, el servidor todavía no tiene nada de hoy.
+      let servidor = {log: {[k]: caso(20)}};
+      // Celular: hizo sus 20 casos sin haber sincronizado hoy (base vacía), el servidor ya trae los 20 del PC.
+      servidor = {log: {[k]: sincFusionar({log: {[k]: caso(20)}}, servidor, {log: {}}).log[k]}};
+      const trasCelular = servidor.log[k].q;
+      // iPad: lo mismo, sin sincronizar hoy.
+      servidor = {log: {[k]: sincFusionar({log: {[k]: caso(20)}}, servidor, {log: {}}).log[k]}};
+      const trasIpad = servidor.log[k].q;
+      // El PC vuelve a sincronizar sin haber hecho nada nuevo: su base ya es la de sus 20 propios.
+      servidor = {log: {[k]: sincFusionar({log: {[k]: caso(20)}}, servidor, {log: {[k]: caso(20)}}).log[k]}};
+      return {trasCelular, trasIpad, trasPcOtraVez: servidor.log[k].q};
+    });
+    expect(r.trasCelular).toBe(40);
+    expect(r.trasIpad).toBe(60);
+    expect(r.trasPcOtraVez).toBe(60);   // no vuelve a subir: el PC no aportó nada nuevo esta vez
+  });
+
+  test("sin base (llamada que no la pasa), nunca duplica: se queda con el mayor de los dos lados", async ({ page }) => {
+    await page.goto("/");
+    const r = await page.evaluate(() => {
+      const k = todayKey();
+      const loc = {log: {[k]: {sec: 300, q: 5, ok: 4, c: 0, esp: {}}}};
+      const rem = {log: {[k]: {sec: 700, q: 3, ok: 1, c: 2, esp: {}}}};
       return sincFusionar(loc, rem).log[k];
     });
-    expect(r.sec).toBe(700);
-    expect(r.q).toBe(5);
-    expect(r.ok).toBe(4);
-    expect(r.c).toBe(2);
-    expect(r.esp["Pediatría"]).toEqual([5, 4]);
+    expect(r).toEqual({sec: 700, q: 5, ok: 4, c: 2, esp: {}});
   });
 });
