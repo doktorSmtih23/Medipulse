@@ -88,3 +88,29 @@ test.describe("Fusión entre dispositivos: varias rondas en el mismo día", () =
     expect(total).toBe(120);
   });
 });
+
+test.describe("Fusión entre dispositivos: S.srs (repaso espaciado) no se infla al fusionar repetido", () => {
+  test("fusionar el mismo estado varias veces no suma repasos de más", async ({ page }) => {
+    await page.goto("/");
+    const n = await page.evaluate(() => {
+      // Un ítem con 3 repasos hechos (n=3), fusionado contra sí mismo 3 veces seguidas, como
+      // pasaría si dos dispositivos sincronizan de ida y vuelta sin hacer repasos nuevos.
+      let estado = {srs: {q1: {b: 2, due: 1000, n: 3, ok: 2}}};
+      for (let i = 0; i < 3; i++) estado = sincFusionar(estado, estado);
+      return estado.srs.q1.n;
+    });
+    expect(n).toBe(3);
+  });
+
+  test("repaso real hecho en un dispositivo mientras el otro no repasó nada: no se pierde", async ({ page }) => {
+    await page.goto("/");
+    const r = await page.evaluate(() => {
+      // El servidor y el teléfono coinciden en n=2; el PC hace un repaso más (n=3) sin
+      // haber sincronizado antes. Al fusionar, debe quedar el repaso nuevo del PC.
+      const servidor = {srs: {q1: {b: 1, due: 1000, n: 2, ok: 1}}};
+      const pc = {srs: {q1: {b: 2, due: 2000, n: 3, ok: 2}}};
+      return sincFusionar(pc, servidor).srs.q1;
+    });
+    expect(r).toEqual({b: 2, due: 2000, n: 3, ok: 2});
+  });
+});
