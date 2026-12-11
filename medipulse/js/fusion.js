@@ -110,7 +110,10 @@ function sincFusionar(loc, rem){
     srs[k] = !x ? y : !y ? x : (y.n || 0) > (x.n || 0) ? y : x;
   }
 
-  // S.log: por día, se suman los contadores (y los de cada especialidad dentro del día).
+  // S.log: por día, el mayor de los dos lados en cada contador (igual que S.srs: nunca baja). Sumar en vez
+  // de esto duplica lo ya fusionado: cada dispositivo guarda un acumulado completo, no solo lo nuevo desde
+  // la última sincronización, así que el mismo día ya fusionado antes se volvería a sumar en cada choque
+  // siguiente, inflando minutos y casos cada vez que los dos dispositivos sincronizan en la semana.
   const log = {};
   for (const k of new Set([...Object.keys(loc.log || {}), ...Object.keys(rem.log || {})])){
     const x = (loc.log || {})[k], y = (rem.log || {})[k];
@@ -118,9 +121,9 @@ function sincFusionar(loc, rem){
     const esp = {};
     for (const e of new Set([...Object.keys(x.esp || {}), ...Object.keys(y.esp || {})])){
       const ex = (x.esp || {})[e] || [0, 0], ey = (y.esp || {})[e] || [0, 0];
-      esp[e] = [ex[0] + ey[0], ex[1] + ey[1]];
+      esp[e] = [Math.max(ex[0], ey[0]), Math.max(ex[1], ey[1])];
     }
-    log[k] = {sec: (x.sec || 0) + (y.sec || 0), q: (x.q || 0) + (y.q || 0), ok: (x.ok || 0) + (y.ok || 0), c: (x.c || 0) + (y.c || 0), esp};
+    log[k] = {sec: Math.max(x.sec || 0, y.sec || 0), q: Math.max(x.q || 0, y.q || 0), ok: Math.max(x.ok || 0, y.ok || 0), c: Math.max(x.c || 0, y.c || 0), esp};
   }
 
   // S.diag (diagnóstico inicial, en 3 pasos): se queda con el lado que llegó más lejos.
