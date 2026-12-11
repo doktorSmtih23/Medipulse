@@ -114,6 +114,22 @@ function fusDiaSinBase(x, y){
   }
   return {sec: Math.max(x.sec || 0, y.sec || 0), q: Math.max(x.q || 0, y.q || 0), ok: Math.max(x.ok || 0, y.ok || 0), c: Math.max(x.c || 0, y.c || 0), esp};
 }
+// Fusión de un mapa clave→número (como S.aiSpend, gasto de IA por mes) cuando se conoce `base`: se parte
+// del valor del servidor (rem) y se le suma solo lo nuevo de este dispositivo desde el último punto en
+// común, igual que fusDiaConBase pero para un número simple en vez de un objeto por día.
+function fusMapaConBase(a, b, base){
+  a = a || {}; b = b || {}; base = base || {};
+  const out = {};
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b), ...Object.keys(base)])) out[k] = (b[k] || 0) + Math.max(0, (a[k] || 0) - (base[k] || 0));
+  return out;
+}
+// Sin `base` conocido: el mayor de los dos lados por clave, igual que fusDiaSinBase.
+function fusMapaSinBase(a, b){
+  a = a || {}; b = b || {};
+  const out = {};
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) out[k] = Math.max(a[k] || 0, b[k] || 0);
+  return out;
+}
 // `base`: el S que sync.js sabe que coincidía con el servidor antes de este choque (o {} si este
 // dispositivo nunca sincronizó, es decir, todo lo de aquí es nuevo). Sin `base` (p. ej. una llamada que no
 // lo pasa) se usa el respaldo seguro de fusDiaSinBase.
@@ -158,7 +174,7 @@ function sincFusionar(loc, rem, base){
     sims: fusConcatSinDup(loc.sims, rem.sims),
     resp: fusConcatSinDup(loc.resp, rem.resp),
     recons: fusConcatSinDup(loc.recons, rem.recons),
-    aiSpend: (() => { const out = {}; for (const k of new Set([...Object.keys(loc.aiSpend || {}), ...Object.keys(rem.aiSpend || {})])) out[k] = ((loc.aiSpend || {})[k] || 0) + ((rem.aiSpend || {})[k] || 0); return out; })(),
+    aiSpend: baseLog ? fusMapaConBase(loc.aiSpend, rem.aiSpend, base.aiSpend) : fusMapaSinBase(loc.aiSpend, rem.aiSpend),
     refuerzo: fusMaxPorClave(loc.refuerzo, rem.refuerzo),
     perlas: {vista: fusMaxPorClave((loc.perlas || {}).vista, (rem.perlas || {}).vista), sabe: fusMaxPorClave((loc.perlas || {}).sabe, (rem.perlas || {}).sabe), hoy: (loc.perlas || {}).hoy},
     estudio: {cfg: (loc.estudio || {}).cfg, ses: estudioSes, informes: estudioInformes, actual: (loc.estudio || {}).actual},
