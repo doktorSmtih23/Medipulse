@@ -137,7 +137,7 @@ function sincFusionar(loc, rem, base){
   }
 
   // S.log: ver fusDiaConBase / fusDiaSinBase arriba.
-  const baseLog = base && base.log;
+  const baseLog = base ? (base.log || {}) : null;   // base={} (primer sync) también cuenta como «se sabe que no hay nada en común todavía», no como «se desconoce»
   const log = {};
   for (const k of new Set([...Object.keys(loc.log || {}), ...Object.keys(rem.log || {})])){
     const x = (loc.log || {})[k], y = (rem.log || {})[k];
