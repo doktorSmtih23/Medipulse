@@ -89,6 +89,28 @@ test.describe("Fusión entre dispositivos: varias rondas en el mismo día", () =
   });
 });
 
+test.describe("Fusión entre dispositivos: S.aiSpend (gasto de IA por mes) no se infla al fusionar repetido", () => {
+  test("sin gasto nuevo desde el último sync, fusionar otra vez no duplica (idempotencia)", async ({ page }) => {
+    await page.goto("/");
+    const r = await page.evaluate(() => {
+      const estado = {aiSpend: {"2026-12": 0.5}};
+      return sincFusionar(estado, estado, estado).aiSpend;
+    });
+    expect(r).toEqual({"2026-12": 0.5});
+  });
+
+  test("gasto nuevo real en dos dispositivos el mismo mes se suma, no se pierde", async ({ page }) => {
+    await page.goto("/");
+    const r = await page.evaluate(() => {
+      const base = {aiSpend: {"2026-12": 0.2}};
+      const loc = {aiSpend: {"2026-12": 0.2 + 0.3}}; // este dispositivo gastó 0.3 más desde la última base
+      const rem = {aiSpend: {"2026-12": 0.2 + 0.4}}; // el servidor ya tiene 0.4 más de otro dispositivo
+      return sincFusionar(loc, rem, base).aiSpend["2026-12"];
+    });
+    expect(r).toBeCloseTo(0.9, 10); // 0.2 base + 0.3 + 0.4, ninguno perdido ni duplicado
+  });
+});
+
 test.describe("Fusión entre dispositivos: S.srs (repaso espaciado) no se infla al fusionar repetido", () => {
   test("fusionar el mismo estado varias veces no suma repasos de más", async ({ page }) => {
     await page.goto("/");
