@@ -64,3 +64,27 @@ test.describe("Fusión entre dispositivos: S.log no se infla ni se pierde activi
     expect(r).toEqual({sec: 700, q: 5, ok: 4, c: 2, esp: {}});
   });
 });
+
+test.describe("Fusión entre dispositivos: varias rondas en el mismo día", () => {
+  test("mañana 20 y tarde otros 20 en cada uno de 3 dispositivos: 120 en total, no se pierde nada entre rondas", async ({ page }) => {
+    await page.goto("/");
+    const total = await page.evaluate(() => {
+      const k = todayKey();
+      const caso = n => ({sec: n * 30, q: n, ok: n, c: 0, esp: {}});
+      const sync = (localQ, servidor, baseQ) => sincFusionar({log: {[k]: caso(localQ)}}, servidor, {log: {[k]: caso(baseQ)}}).log[k];
+
+      let servidor = {log: {[k]: caso(0)}};
+      // Mañana: cada uno sincroniza sus 20 casos, sin haber sincronizado nada hoy (base 0).
+      let pc = sync(20, servidor, 0); servidor = {log: {[k]: pc}};
+      let cel = sync(20, servidor, 0); servidor = {log: {[k]: cel}};
+      let ipad = sync(20, servidor, 0); servidor = {log: {[k]: ipad}};
+      // Tarde: cada uno hizo 20 más sobre lo que ya tenía localmente, y sincroniza con su propia base
+      // (lo que le quedó la última vez que sincronizó esta mañana).
+      pc = sync(pc.q + 20, servidor, pc.q); servidor = {log: {[k]: pc}};
+      cel = sync(cel.q + 20, servidor, cel.q); servidor = {log: {[k]: cel}};
+      ipad = sync(ipad.q + 20, servidor, ipad.q); servidor = {log: {[k]: ipad}};
+      return servidor.log[k].q;
+    });
+    expect(total).toBe(120);
+  });
+});
