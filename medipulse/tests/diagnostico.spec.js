@@ -213,3 +213,11 @@ test("la selección del diagnóstico varía los temas: ningún tema ocupa más d
     return Object.entries(por).filter(([, n]) => n > 2); });
   expect(r).toEqual([]);
 });
+
+test('"Borrar progreso" conserva el diagnóstico hecho (para poder borrar el progreso y comprobar que los contadores quedan bien, sin tener que repetir el diagnóstico)', async ({ page }) => {
+  await page.evaluate(() => { const p1 = diagP1(); p1.hechos = p1.ids.slice(); p1.fin = Date.now(); save(); });
+  expect(await page.evaluate(() => diagHecho())).toBe(true);
+  await page.click("nav [data-go=prog]");
+  await page.click("#resetBtn");
+  expect(await page.evaluate(() => diagHecho())).toBe(true);
+});
