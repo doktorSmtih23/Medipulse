@@ -36,7 +36,11 @@ async function sincHttp(metodo, ruta, cuerpo, extra){
 async function sincEmpujar(){
   const filas = await sincHttp("POST", "progreso?on_conflict=user_id", [{datos: await datosConImagenes()}], {Prefer: "resolution=merge-duplicates,return=representation"});
   const fila = filas && filas[0];
-  if (fila) sincMarcaGuardar(fila.actualizado);
+  // Si el POST no lanzó error, lo de aquí ya quedó en el servidor, aunque la respuesta no traiga la fila
+  // (puede pasar). Guardar la marca siempre, con srv=null cuando no se sabe su hora exacta: el próximo
+  // sync no verá "cambios sin subir" en este dispositivo y, si el servidor sí tiene algo más nuevo de
+  // otro lado, se trae sin preguntar — nunca se vuelve a sumar lo que ya se subió aquí.
+  sincMarcaGuardar(fila ? fila.actualizado : null);
 }
 
 // El ciclo completo: trae el estado del servidor y decide. Se puede llamar todas las veces que haga

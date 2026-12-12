@@ -79,6 +79,30 @@ test("importar un respaldo no deja la marca de sincronización vieja: el próxim
   expect(q).toBe(20);   // no 40: el respaldo importado no debe sumarse como si fuera actividad nueva
 });
 
+test("si el servidor responde 200 sin la fila (POST sin return=representation útil), la marca no se queda vieja: el siguiente sync no vuelve a sumar lo mismo", async ({ page }) => {
+  // Esto puede pasar de verdad: PostgREST/Supabase puede devolver 200 con cuerpo vacío o sin filas
+  // aunque el dato sí haya quedado escrito (p. ej. bajo ciertas combinaciones de cabeceras o una
+  // resolución de conflicto concurrente). sincEmpujar() antes solo guardaba la marca "if (fila)": si la
+  // respuesta no traía la fila, la marca se quedaba con la de ANTES de este push, y el próximo sync creía
+  // que todo lo de aquí seguía sin subir y lo sumaba de nuevo encima de lo que el servidor ya tenía.
+  await conServidor(page, () => [200, SESION("ana@ejemplo.com")], {restResponder: (metodo) => metodo === "POST" ? [200, null] : [204, null]});
+  await entrar(page);
+  const r = await page.evaluate(async () => {
+    const k = todayKey();
+    S.log[k] = {sec: 300, q: 7, ok: 7, c: 0, esp: {}}; S.srs.q1 = {b: 1, due: Date.now(), n: 1, ok: 1, last: Date.now()}; save();
+    await sincEmpujar();   // el servidor "guarda" los 7 casos pero responde 200 sin fila
+    const marca = sincMarcaLeer();
+    // El otro lado de la sincronización confirma que el push SÍ llegó: el servidor ya tiene estos 7 casos.
+    const remoto = {datos: JSON.parse(JSON.stringify(S)), actualizado: "srv-1"};
+    const cambioLocal = sincLocalCambio();
+    const remotoNuevo = !!remoto && (!marca || marca.srv !== remoto.actualizado);
+    const base = marca ? JSON.parse(marca.local) : {};
+    return {marca, cambioLocal, remotoNuevo, fusionQ: sincFusionar(S, remoto.datos, base).log[k].q};
+  });
+  expect(r.cambioLocal).toBe(false);   // la marca ya refleja lo que de verdad se subió: no hay "cambio sin subir"
+  expect(r.fusionQ).toBe(7);           // y si de todos modos se fusionara, no debe duplicar los 7 casos
+});
+
 test("si falla la conexión, no se pierde nada local ni se rompe la pantalla", async ({ page }) => {
   errores = vigilarErrores(page, {ignorar: [/status of 500/]});
   await conServidor(page, () => [200, SESION("ana@ejemplo.com")], {restResponder: () => [500, {}]});
