@@ -309,8 +309,15 @@ function endSession(showSummary){
   if(!sess) return; if (!sess.prueba) addTime(); clearInterval(tick);
   const s=sess; sess=null; refreshChips(); document.body.classList.remove("en-sesion");
   if (!showSummary) return;
-  const q=s.results.filter(r=>r.t==="q"), c=s.results.filter(r=>r.t!=="q" && r.t!=="o"), rec = s.prueba ? [] : recuerdoDeSesion(s.results);
-  const ff = s.prueba ? {n: 0} : fichasDeFallos(s.results), ref = s.prueba ? null : refuerzoPendiente();
+  // Recuerdo libre, fichas de fallos y bloque de refuerzo son 3 sugerencias independientes del resumen:
+  // elegir una no debe hacer perder las otras. Si esta sesión era justo una de esas 3 (el usuario venía
+  // de elegir una), seguirA trae las que quedaban pendientes del resumen ANTERIOR; sin eso, esta sesión
+  // apenas generó resultados de su propio tipo (p. ej. "o" de recuerdo) y recuerdoDeSesion/fichasDeFallos
+  // (que miran s.results, solo de "q") darían 0 de las otras dos, perdiéndolas para siempre.
+  const q=s.results.filter(r=>r.t==="q"), c=s.results.filter(r=>r.t!=="q" && r.t!=="o");
+  const rec = s.prueba ? [] : (s.seguirA && s.seguirA.rec !== undefined ? s.seguirA.rec : recuerdoDeSesion(s.results));
+  const ff = s.prueba ? {n: 0} : (s.seguirA && s.seguirA.ff !== undefined ? s.seguirA.ff : fichasDeFallos(s.results));
+  const ref = s.prueba ? null : (s.seguirA && s.seguirA.ref !== undefined ? s.seguirA.ref : refuerzoPendiente());
   const qok=q.filter(r=>r.ok).length, mins=Math.max(1,Math.round((Date.now()-s.start)/6e4));
   currentView="sess"; document.body.classList.remove("en-sesion");   // en el resumen vuelve la barra
   $("#sessBar").style.width="100%";
@@ -337,9 +344,9 @@ function endSession(showSummary){
     ${s.lazy?'<button class="btn primary block" id="moreBtn">Otros 5 minutos 💪</button>':""}
     <button class="btn ${s.lazy?"ghost":"primary"} block" data-go="hoy">Volver a Hoy</button></div>`;
   $("#diagGo") && ($("#diagGo").onclick = ()=>{ const sp = $("#diagGo").dataset.spec; startSession({label:sp, tag:"norm", stages:[{name:sp, items:pickQuestions(5,{spec:sp})}]}); });
-  $("#fichasFallo") && ($("#fichasFallo").onclick = ()=>startSession({label:"Fichas de lo que fallaste", tag:"norm", stages:[{name:"Umbrales, dosis y algoritmos", items:ff.fichas.map(h=>({t:"h", id:h.id}))}]}));
-  $("#refBtn") && ($("#refBtn").onclick = ()=>empezarRefuerzo(ref));
-  $("#recBtn") && ($("#recBtn").onclick = ()=>empezarRecuerdo(rec, "Lo que fallaste"));
+  $("#fichasFallo") && ($("#fichasFallo").onclick = ()=>startSession({label:"Fichas de lo que fallaste", tag:"norm", stages:[{name:"Umbrales, dosis y algoritmos", items:ff.fichas.map(h=>({t:"h", id:h.id}))}], seguirA:{rec, ref}}));
+  $("#refBtn") && ($("#refBtn").onclick = ()=>empezarRefuerzo(ref, {seguirA:{rec, ff}}));
+  $("#recBtn") && ($("#recBtn").onclick = ()=>empezarRecuerdo(rec, "Lo que fallaste", {seguirA:{ff, ref}}));
   $("#moreBtn") && ($("#moreBtn").onclick=()=>startSession({label:"Sin ganas (+5)",tag:"lazy",lazy:true,stages:[{name:"5 casos rápidos",items:pickQuestions(3)},{name:"Fichas",items:pickHY(3)}]}));
 }
 

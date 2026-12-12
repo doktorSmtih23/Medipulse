@@ -114,6 +114,30 @@ test("al terminar: las fichas de umbrales y dosis de lo que fallaste", async ({ 
   expect(await page.evaluate(() => sess.stages[0].items)).toEqual([{t: "h", id: "u900"}]);
 });
 
+test("al fallar un caso con recuerdo libre Y ficha de umbral a la vez, hacer uno no hace perder el otro", async ({ page }) => {
+  const q = await page.evaluate(() => {
+    const q = QUESTIONS.find(x => /[a-zñ]{6,}/i.test(norm(x.topic || "")));
+    const w = norm(q.topic).split(/[^a-z0-9ñ]+/).find(x => x.length >= 6 && !FICHA_VACIAS.has(x));
+    S.userH.push({id: "u900", specialty: q.specialty, title: "Umbrales de " + w, thresholds: [{label: "Dosis", val: "10 mg/kg"}]}); rebuild(); save();
+    startSession({label: "x", tag: "norm", stages: [{name: "x", items: [{t: "q", id: q.id}]}]});
+    return {id: q.id, mal: (q.correct + 1) % q.options.length};
+  });
+  await page.click(`#opts .opt >> nth=${q.mal}`);
+  await page.click('[data-confp="dude"]');
+  await page.click("#nextBtn");
+  // Las dos opciones aparecen juntas: recuerdo libre del caso fallado y la ficha de umbral del mismo tema.
+  await expect(page.locator("#recBtn")).toHaveText("✍️ Recuerdo libre de lo que fallaste (1)");
+  await expect(page.locator("#fichasFallo")).toHaveText("📌 Fichas de umbrales y dosis de lo que fallaste (1)");
+  // Se hace el recuerdo libre primero…
+  await page.click("#recBtn");
+  await page.click("#recVer");
+  await page.click('[data-rg="2"]');
+  // …y la ficha de umbral, que no se tocó, sigue disponible: no se pierde por haber elegido la otra.
+  await expect(page.locator("#fichasFallo")).toHaveText("📌 Fichas de umbrales y dosis de lo que fallaste (1)");
+  await page.click("#fichasFallo");
+  expect(await page.evaluate(() => sess.stages[0].items)).toEqual([{t: "h", id: "u900"}]);
+});
+
 test("si no hay fichas del tema fallado, se dice cuál y dónde crearlas", async ({ page }) => {
   await page.evaluate(() => { HYS = []; });
   const [q] = await abrir(page);

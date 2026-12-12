@@ -45,9 +45,9 @@ function recuerdoVulnerables(){
   (S.resp || []).forEach(r => { if (!r.ok && r.m === "umbral") suma(r.id, 2); });
   return Object.entries(puntos).sort((a, b) => b[1] - a[1]).slice(0, RECUERDO_N).map(([id]) => id);
 }
-function empezarRecuerdo(ids, nombre){
+function empezarRecuerdo(ids, nombre, extra){
   if (!ids.length) return toast("Todavía no hay fallos para el recuerdo libre.");
-  startSession({label: "Recuerdo libre", tag: "norm", stages: [{name: "✍️ " + nombre, items: ids.map(id => ({t: "o", id}))}]});
+  startSession(Object.assign({label: "Recuerdo libre", tag: "norm", stages: [{name: "✍️ " + nombre, items: ids.map(id => ({t: "o", id}))}]}, extra));
 }
 
 function renderO(q){
