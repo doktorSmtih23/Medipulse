@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-12",
   "casos": [
     {
       "id": 1,
@@ -6463,6 +6463,100 @@ MP_CONTENIDO.agregar({
         "No: la solución hipertónica, no la isotónica, es el tratamiento de elección de la hiponatremia dilucional aguda por ejercicio.",
         "No: la furosemida no es el tratamiento descrito para esta hiponatremia dilucional aguda asociada al ejercicio.",
         "Correcta: la solución salina hipertónica al 3% es el tratamiento de elección, sin el riesgo de desmielinización osmótica propio de la corrección de una hiponatremia crónica."
+      ]
+    },
+    {
+      "id": "mi-c180",
+      "topic": "Endocrinología · Orbitopatía tiroidea: clasificación de severidad",
+      "difficulty": "residencia",
+      "src": "eugogo21",
+      "vignette": "Mujer de 38 años con enfermedad de Graves consulta por molestias oculares progresivas. Al examen se documenta retracción palpebral de 3 mm, edema periorbitario moderado y <span class='hy'>exoftalmos 4 mm por encima del límite normal</span> para su raza y sexo, con diplopía intermitente. No hay edema de disco óptico ni disminución de la agudeza visual. Según los criterios de clasificación de severidad de la orbitopatía de Graves, ¿cómo se clasifica este cuadro?",
+      "options": [
+        "Orbitopatía leve, porque la diplopía es solo intermitente y no hay afectación visual",
+        "Orbitopatía moderada a grave, por reunir dos o más criterios de este grupo de severidad",
+        "Orbitopatía con riesgo vital para la visión, por el grado de exoftalmos presentado",
+        "No se puede clasificar la severidad sin conocer primero la puntuación de actividad clínica (CAS)"
+      ],
+      "correct": 1,
+      "whyCorrect": "La clasificación de severidad exige dos o más de: retracción palpebral ≥2 mm, afectación moderada o grave de tejidos blandos, exoftalmos ≥3 mm sobre lo normal para raza y sexo, o diplopía inconstante o constante. Esta paciente reúne tres (retracción de 3 mm, exoftalmos de 4 mm, diplopía intermitente), lo que la ubica en orbitopatía moderada a grave; no es leve (eso exige retracción <2 mm y exoftalmos <3 mm) ni con riesgo vital (exige neuropatía óptica distiroidea o ulceración corneal, ausentes aquí).",
+      "pearl": "Orbitopatía de Graves moderada a grave: ≥2 de estos 4: retracción palpebral ≥2 mm, tejidos blandos moderados/graves, exoftalmos ≥3 mm sobre lo normal, diplopía inconstante o constante.",
+      "trap": "Confundir la puntuación de actividad clínica (CAS), que mide si la orbitopatía está activa, con la clasificación de severidad, que es un eje distinto; o descartar «leve» solo por la diplopía intermitente sin revisar los demás criterios.",
+      "cita": [
+        {
+          "donde": "Table 3, Classification of severity of Graves' orbitopathy (GO)",
+          "texto": "Moderate-to-severe GO | Patients without sight-threatening GO whose eye disease has sufficient impact on daily life to justify the risks of immunosuppression (if active) or surgical intervention (if inactive). They usually have two or more of the following: lid retraction ≥ 2 mm; moderate or severe soft-tissue involvement; exophthalmos ≥ 3 mm above normal for race and gender; inconstant or constant diplopia."
+        }
+      ],
+      "verificado": "2026-12-12",
+      "porOpcion": [
+        "No: la diplopía intermitente por sí sola no basta; además hay exoftalmos ≥3 mm y retracción palpebral ≥2 mm, criterios de un grupo más grave.",
+        "Correcta: reúne retracción palpebral ≥2 mm, exoftalmos ≥3 mm sobre lo normal y diplopía inconstante — dos o más criterios del grupo moderado a grave.",
+        "No: sin neuropatía óptica distiroidea ni ulceración corneal no hay riesgo vital para la visión.",
+        "No: la puntuación de actividad clínica mide si la orbitopatía está activa, no su severidad; son dos ejes distintos de clasificación."
+      ]
+    },
+    {
+      "id": "mi-c181",
+      "topic": "Endocrinología · Orbitopatía tiroidea: tratamiento de primera línea",
+      "difficulty": "residencia",
+      "src": "eugogo21",
+      "vignette": "Hombre de 45 años con enfermedad de Graves y orbitopatía moderada a grave, con puntuación de actividad clínica de <span class='hy'>4/7</span> (dolor retrobulbar espontáneo, eritema palpebral, edema de carúncula y quemosis), sin diplopía constante ni exoftalmos mayor a 25 mm. Función hepática, presión arterial y glucemia normales, sin hepatitis viral. ¿Cuál es el tratamiento de primera línea indicado para su orbitopatía?",
+      "options": [
+        "Rituximab en monoterapia, por su buen perfil de eficacia y seguridad para iniciar el tratamiento",
+        "Metilprednisolona oral en dosis altas, evitando la vía intravenosa al no haber diplopía constante",
+        "Metilprednisolona intravenosa combinada con micofenolato sódico oral",
+        "Metilprednisolona intravenosa en monoterapia, a la dosis acumulada más alta de este régimen"
+      ],
+      "correct": 2,
+      "whyCorrect": "Para la orbitopatía de Graves moderada a grave y activa, la combinación de metilprednisolona intravenosa y micofenolato sódico oral es el tratamiento de primera línea recomendado, con una dosis acumulada óptima de 4,5 g en 12 infusiones semanales. La monoterapia a la dosis acumulada más alta (7,5 g) se reserva para las formas más graves del espectro (diplopía constante o inconstante, exoftalmos >25 mm), que este paciente no tiene; los glucocorticoides orales son menos eficaces y peor tolerados que los intravenosos; el rituximab es de segunda línea.",
+      "pearl": "Primera línea en orbitopatía de Graves moderada a grave activa: metilprednisolona intravenosa + micofenolato sódico oral (dosis acumulada óptima: 4,5 g en 12 semanas).",
+      "trap": "Elegir la monoterapia a la dosis acumulada más alta, reservada para las formas más graves del espectro (diplopía constante o exoftalmos >25 mm), en vez de la combinación estándar que corresponde a este caso sin esos hallazgos.",
+      "cita": [
+        {
+          "donde": "Recommendation #22",
+          "texto": "Intravenous methylprednisolone in combination with oral mycophenolate sodium (or mofetil) represents the first-line treatment for moderate-to-severe and active GO."
+        },
+        {
+          "donde": "Abstract",
+          "texto": "A cumulative dose of 4.5 g of i.v. methylprednisolone in 12 weekly infusions is the optimal regimen."
+        }
+      ],
+      "verificado": "2026-12-12",
+      "porOpcion": [
+        "No: el rituximab es una opción de segunda línea, no de primera línea, para la orbitopatía moderada a grave activa.",
+        "No: los glucocorticoides intravenosos son más eficaces y mejor tolerados que los orales en este nivel de severidad.",
+        "Correcta: la combinación de metilprednisolona intravenosa y micofenolato sódico oral es el tratamiento de primera línea recomendado.",
+        "No: la monoterapia a la dosis acumulada más alta se reserva para las formas más graves del espectro (diplopía constante, exoftalmos >25 mm), que este caso no tiene."
+      ]
+    },
+    {
+      "id": "mi-c182",
+      "topic": "Endocrinología · Orbitopatía tiroidea: manejo de la neuropatía óptica distiroidea",
+      "difficulty": "residencia",
+      "src": "eugogo21",
+      "vignette": "Mujer de 52 años con enfermedad de Graves consulta por disminución progresiva de la agudeza visual en los últimos 10 días. Al fondo de ojo se documenta <span class='hy'>defecto pupilar aferente relativo y edema del disco óptico</span>, además de exoftalmos marcado. Se diagnostica neuropatía óptica distiroidea. ¿Cuál es la conducta inicial más apropiada?",
+      "options": [
+        "Suplementación con selenio durante 6 meses, mientras se reevalúa la agudeza visual",
+        "Dosis diaria alta de metilprednisolona intravenosa, con descompresión orbitaria urgente si la respuesta es escasa en 1 a 2 semanas",
+        "El mismo ciclo semanal de metilprednisolona intravenosa usado en la orbitopatía moderada a grave activa, sin descompresión programada",
+        "Descompresión orbitaria quirúrgica inmediata, sin ensayo previo de glucocorticoides intravenosos"
+      ],
+      "correct": 1,
+      "whyCorrect": "La neuropatía óptica distiroidea es orbitopatía con riesgo vital para la visión y se trata de inmediato con dosis únicas diarias altas de metilprednisolona intravenosa (0,5 a 1 g al día, 3 días consecutivos o preferiblemente día por medio); si la respuesta es ausente o escasa en 1 a 2 semanas, se realiza descompresión orbitaria urgente. El selenio es para la orbitopatía leve activa; el ciclo semanal estándar es el de la orbitopatía moderada a grave activa, no el de esta emergencia; la cirugía inmediata sin ensayo de glucocorticoides es excesiva como primer paso.",
+      "pearl": "Neuropatía óptica distiroidea: metilprednisolona intravenosa en dosis altas diarias de inmediato; descompresión orbitaria urgente si la respuesta es ausente o escasa en 1-2 semanas.",
+      "trap": "Usar el esquema semanal estándar de la orbitopatía moderada a grave activa, o saltar directo a la cirugía sin dar antes la oportunidad a los glucocorticoides intravenosos en dosis altas.",
+      "cita": [
+        {
+          "donde": "Recommendation #26",
+          "texto": "Optic neuropathy should be treated immediately with high single doses of i.v. methylprednisolone (0.5–1 g of methylprednisolone daily for either three consecutive days or more preferably on every second day), and urgent orbital decompression should be performed if response is absent or poor within 1–2 weeks."
+        }
+      ],
+      "verificado": "2026-12-12",
+      "porOpcion": [
+        "No: la suplementación con selenio es para la orbitopatía leve y activa, no para esta emergencia con neuropatía óptica.",
+        "Correcta: la neuropatía óptica distiroidea se trata de inmediato con dosis diarias altas de metilprednisolona intravenosa, con descompresión urgente si la respuesta es escasa en 1 a 2 semanas.",
+        "No: ese esquema semanal es para la orbitopatía moderada a grave activa, no para la emergencia de la neuropatía óptica distiroidea.",
+        "No: la descompresión urgente se reserva para cuando la respuesta a los glucocorticoides intravenosos es ausente o escasa, no como primera medida."
       ]
     }
   ],

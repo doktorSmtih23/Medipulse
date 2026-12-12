@@ -190,5 +190,6 @@ const SOURCES = [
   {id:"acog_cerclaje142", t:"Practice Bulletin No. 142: Cerclage for the Management of Cervical Insufficiency (ACOG)", r:"Obstetrics & Gynecology, febrero de 2014", y:2014, k:"guideline"},
   {id:"aan_dem01", t:"Practice Parameter: Diagnosis of Dementia (an evidence-based review), Report of the Quality Standards Subcommittee of the AAN (Knopman DS, DeKosky ST, Cummings JL, et al.)", r:"Neurology, 2001;56:1143-1153", y:2001, k:"guideline", v:"Guía de 2001; sigue siendo la referencia de la AAN sobre neuroimagen estructural en la evaluación inicial de la demencia."},
   {id:"cto_demencias", t:"Manual CTO de Medicina y Cirugía, 14.ª edición: Demencias (cap. 3)", r:"CTO Editorial, 2024", y:2024, k:"book"},
+  {id:"eugogo21", t:"The 2021 European Group on Graves' Orbitopathy (EUGOGO) Clinical Practice Guidelines for the Medical Management of Graves' Orbitopathy (Bartalena L, Kahaly GJ, Baldeschi L, et al.)", r:"European Journal of Endocrinology, 2021;185(4):G43-G67", y:2021, k:"guideline", v:"Sigue siendo la guía EUGOGO vigente; no hay una revisión más reciente publicada."},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
