@@ -46,6 +46,12 @@ async function aplicarRespaldo(d, {avisar = true} = {}){
   const imagenes = d._imagenes && typeof d._imagenes === "object" ? d._imagenes : {}; delete d._imagenes;
   for (const [k, v] of Object.entries(imagenes)) if (/^img:/.test(k) && /^data:image\//.test(v)) await imgSet(k, v);
   S = Object.assign(BLANK(), d); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn(); renderProg();
+  // La marca de sincronización (js/sync.js) quedaba apuntando al estado de ANTES de este reemplazo: el
+  // próximo sync la usaba como «base» y sumaba todo lo de aquí (srs/log/aiSpend) como si fuera actividad
+  // nueva encima de lo que ya hay en el servidor, aunque este respaldo ya viniera con ese progreso contado
+  // (duplicación). Al marcar este mismo S como la nueva base, el próximo sync no suma nada de más: si el
+  // servidor ya tiene algo más avanzado, gana él; lo de aquí solo cuenta desde ahora en adelante.
+  if (typeof sincMarcaGuardar === "function") sincMarcaGuardar(null);
   if (avisar) toast("Copia importada ✓");
 }
 function importBackup(file){
@@ -63,6 +69,9 @@ function undoImport(){
   if (!prev) return toast("No hay datos anteriores guardados.");
   if (!confirm("¿Volver a los datos que tenías antes de importar la copia?")) return;
   S = Object.assign(BLANK(), prev); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn();
+  // Mismo motivo que en aplicarRespaldo(): sin esto, el próximo sync usaría una marca vieja (de la copia
+  // que se acaba de deshacer) como base y volvería a sumar este S de más.
+  if (typeof sincMarcaGuardar === "function") sincMarcaGuardar(null);
   try { localStorage.removeItem(KEY_ANTES); } catch(e) {}
   renderProg(); toast("Datos anteriores restaurados ✓");
 }

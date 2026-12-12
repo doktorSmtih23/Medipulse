@@ -62,6 +62,23 @@ test("cambios en los dos dispositivos sin combinar: se fusionan, sin preguntar n
   await expect.poll(() => subido && Object.keys(subido.srs).sort()).toEqual(["q2", "q9"]);
 });
 
+test("importar un respaldo no deja la marca de sincronización vieja: el próximo sync no lo suma como si fuera actividad nueva", async ({ page }) => {
+  await page.goto("/");
+  const q = await page.evaluate(async () => {
+    const k = todayKey();
+    // Este dispositivo ya había sincronizado antes (tiene una marca de un estado previo, de antes de importar nada).
+    S.log[k] = {sec: 100, q: 2, ok: 2, c: 0, esp: {}}; save(); sincMarcaGuardar("srv-1");
+    // El usuario importa un respaldo viejo con 20 casos de ese mismo día.
+    await aplicarRespaldo({srs: {}, log: {[k]: {sec: 600, q: 20, ok: 18, c: 0, esp: {}}}, userQ: [], notes: []}, {avisar: false});
+    // El servidor, mientras tanto, ya tiene sus propios 20 casos de hoy (de otro dispositivo real).
+    const marca = JSON.parse(localStorage.getItem("medipulse_sync_marca"));
+    const base = JSON.parse(marca.local);
+    const remoto = {log: {[k]: {sec: 600, q: 20, ok: 18, c: 0, esp: {}}}};
+    return sincFusionar(S, remoto, base).log[k].q;
+  });
+  expect(q).toBe(20);   // no 40: el respaldo importado no debe sumarse como si fuera actividad nueva
+});
+
 test("si falla la conexión, no se pierde nada local ni se rompe la pantalla", async ({ page }) => {
   errores = vigilarErrores(page, {ignorar: [/status of 500/]});
   await conServidor(page, () => [200, SESION("ana@ejemplo.com")], {restResponder: () => [500, {}]});
