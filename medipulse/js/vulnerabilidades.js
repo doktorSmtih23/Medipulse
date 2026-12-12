@@ -197,9 +197,9 @@ function refuerzoPendiente(){
 const tipoNombre = k => QMETODO[k].t.replace(/^[^\p{L}]+/u, "");
 const refuerzoTitulo = ref => `${tipoNombre(ref.tipo)} en ${ref.spec}`;
 const refuerzoPor = ref => `Fallaste ${ref.fallos} preguntas de ${tipoNombre(ref.tipo).toLowerCase()} en ${esc(ref.spec)} en los últimos ${REF_DIAS} días. ${ref.nuevos ? `Van primero ${ref.nuevos === ref.items.length ? "preguntas" : ref.nuevos} que no has visto` : "Ya viste todas las de esta celda: van primero las que no fallaste"}, para practicar el razonamiento y no la memoria del caso.`;
-function empezarRefuerzo(ref){
+function empezarRefuerzo(ref, extra){
   S.refuerzo = Object.assign({}, S.refuerzo, {[ref.k]: Date.now()}); save();
-  startSession({label: "Bloque de refuerzo", tag: "norm", stages: [{name: "🧱 " + refuerzoTitulo(ref), items: ref.items}]});
+  startSession(Object.assign({label: "Bloque de refuerzo", tag: "norm", stages: [{name: "🧱 " + refuerzoTitulo(ref), items: ref.items}]}, extra));
 }
 
 // ---------- Fichas de lo que fallaste ----------
