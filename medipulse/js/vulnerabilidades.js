@@ -204,15 +204,27 @@ function empezarRefuerzo(ref, extra){
 
 // ---------- Fichas de lo que fallaste ----------
 // Al final de la sesión: las fichas high-yield (umbrales, dosis y algoritmos) de la misma especialidad
-// cuyo título comparte una palabra del tema de un caso fallado.
+// cuyo título (su núcleo, antes de ":" o "(") aparece dentro del tema completo de un caso fallado.
+// La dirección es ficha→caso (no al revés): no basta con compartir una palabra suelta cualquiera.
 const FICHA_VACIAS = new Set(["paciente", "manejo", "conducta", "tratamiento", "diagnostico", "inicial", "clinico", "clinica", "sindrome", "enfermedad", "aguda", "agudo", "cronica", "cronico", "severa", "severo", "grave", "embarazo", "adulto", "nino", "ninos"]);
+const FICHA_CORTAS = new Set(["del", "las", "los", "con", "por", "sin", "una", "que", "para", "tras", "como", "segun"]);
+const raiz = w => (w.length >= 5 && w.endsWith("s")) ? w.slice(0, -1) : w;
+const fichaTokens = t => norm(t || "").split(/[^a-z0-9]+/).filter(w => w.length >= 3).map(raiz);
+const palabrasDelCaso = topic => new Set(fichaTokens(topic));
+const claveDeFicha = title => String(title || "").split(/[:(]/)[0]
+  .split(/\s+y\s+/i)
+  .map(parte => fichaTokens(parte).filter(w => !FICHA_VACIAS.has(w) && !FICHA_CORTAS.has(w)).slice(0, 2))
+  .filter(alt => alt.length > 0);
+function fichaDelCaso(h, q){
+  if (h.specialty !== q.specialty) return false;
+  const ws = palabrasDelCaso(q.topic);
+  return claveDeFicha(h.title).some(alt => alt.every(w => ws.has(w)));
+}
 function fichasDeFallos(results){
   const fallados = results.filter(r => r.t === "q" && !r.ok).map(r => qById(r.id)).filter(Boolean);
-  const palabras = t => norm(t || "").split(/[^a-z0-9ñ]+/).filter(w => w.length >= 5 && !FICHA_VACIAS.has(w));
   const fichas = [], sin = [];
   fallados.forEach(q => {
-    const ws = palabras(q.topic);
-    const hs = HYS.filter(h => h.specialty === q.specialty && palabras(h.title).some(w => ws.includes(w)));
+    const hs = HYS.filter(h => fichaDelCaso(h, q));
     hs.forEach(h => { if (!fichas.includes(h)) fichas.push(h); });
     if (!hs.length && q.topic && !sin.includes(q.topic)) sin.push(q.topic);
   });

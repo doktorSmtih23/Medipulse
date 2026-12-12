@@ -99,9 +99,11 @@ test("3 fallos en 14 días en un tipo de pregunta de una especialidad: bloque de
 
 test("al terminar: las fichas de umbrales y dosis de lo que fallaste", async ({ page }) => {
   const q = await page.evaluate(() => {
-    const q = QUESTIONS.find(x => /[a-zñ]{6,}/i.test(norm(x.topic || "")));
-    const w = norm(q.topic).split(/[^a-z0-9ñ]+/).find(x => x.length >= 6 && !FICHA_VACIAS.has(x));
-    S.userH.push({id: "u900", specialty: q.specialty, title: "Umbrales de " + w, thresholds: [{label: "Dosis", val: "10 mg/kg"}]}); rebuild(); save();
+    // El tema concreto del caso (lo que va después de "·" y antes de ":"), no el nombre del área.
+    const temaDelCaso = topic => (topic || "").split("·")[1].split(":")[0].trim();
+    const q = QUESTIONS.find(x => /·/.test(x.topic || "") && temaDelCaso(x.topic).length >= 3);
+    const tema = temaDelCaso(q.topic);
+    S.userH.push({id: "u900", specialty: q.specialty, title: tema, thresholds: [{label: "Dosis", val: "10 mg/kg"}]}); rebuild(); save();
     startSession({label: "x", tag: "norm", stages: [{name: "x", items: [{t: "q", id: q.id}]}]});
     return {id: q.id, mal: (q.correct + 1) % q.options.length};
   });
@@ -116,9 +118,11 @@ test("al terminar: las fichas de umbrales y dosis de lo que fallaste", async ({ 
 
 test("al fallar un caso con recuerdo libre Y ficha de umbral a la vez, hacer uno no hace perder el otro", async ({ page }) => {
   const q = await page.evaluate(() => {
-    const q = QUESTIONS.find(x => /[a-zñ]{6,}/i.test(norm(x.topic || "")));
-    const w = norm(q.topic).split(/[^a-z0-9ñ]+/).find(x => x.length >= 6 && !FICHA_VACIAS.has(x));
-    S.userH.push({id: "u900", specialty: q.specialty, title: "Umbrales de " + w, thresholds: [{label: "Dosis", val: "10 mg/kg"}]}); rebuild(); save();
+    // El tema concreto del caso (lo que va después de "·" y antes de ":"), no el nombre del área.
+    const temaDelCaso = topic => (topic || "").split("·")[1].split(":")[0].trim();
+    const q = QUESTIONS.find(x => /·/.test(x.topic || "") && temaDelCaso(x.topic).length >= 3);
+    const tema = temaDelCaso(q.topic);
+    S.userH.push({id: "u900", specialty: q.specialty, title: tema, thresholds: [{label: "Dosis", val: "10 mg/kg"}]}); rebuild(); save();
     startSession({label: "x", tag: "norm", stages: [{name: "x", items: [{t: "q", id: q.id}]}]});
     return {id: q.id, mal: (q.correct + 1) % q.options.length};
   });
@@ -136,6 +140,44 @@ test("al fallar un caso con recuerdo libre Y ficha de umbral a la vez, hacer uno
   await expect(page.locator("#fichasFallo")).toHaveText("📌 Fichas de umbrales y dosis de lo que fallaste (1)");
   await page.click("#fichasFallo");
   expect(await page.evaluate(() => sess.stages[0].items)).toEqual([{t: "h", id: "u900"}]);
+});
+
+test("fichas de lo fallado: el núcleo del título de la ficha debe estar en el topic del caso, no cualquier palabra suelta compartida", async ({ page }) => {
+  const r = await page.evaluate(() => {
+    const porId = id => QUESTIONS.find(q => q.id === id);
+    const c161 = porId("mi-c161"), c163 = porId("mi-c163");
+    // Dos casos reales de Hepatitis B que antes "encontraban" fichas ajenas solo por compartir
+    // "primera"/"línea" o "riesgo": con el núcleo del título, ninguna ficha de Medicina Interna
+    // empieza con "Hepatitis", así que no debe sugerirse nada.
+    const faltan = sinFicha => fichasDeFallos([{t: "q", id: sinFicha.id, ok: false}]);
+    const fNeg1 = faltan(c161), fNeg2 = faltan(c163);
+
+    const c25 = porId("mi-c25"), c146 = porId("mi-c146"), sepsis = porId(2);
+    const tina = QUESTIONS.find(q => /Tiña crural vs candidiasis/.test(q.topic || ""));
+    const confq = porId("mi-c09");
+    const resultsPos = [c25, c146, sepsis, tina, confq].map(q => ({t: "q", id: q.id, ok: false}));
+    const fPos = fichasDeFallos(resultsPos);
+    const tieneTitulo = pre => fPos.fichas.some(h => h.title.startsWith(pre));
+
+    return {
+      hepB1SinFicha: fNeg1.fichas.length === 0 && fNeg1.sin.includes(c161.topic),
+      hepB2SinFicha: fNeg2.fichas.length === 0 && fNeg2.sin.includes(c163.topic),
+      tieneDolorNeuropatico: tieneTitulo("Dolor neuropático"),
+      tieneCetoacidosis: tieneTitulo("Cetoacidosis diabética"),
+      tieneSepsis: tieneTitulo("Sepsis y choque"),
+      tieneTinas: tieneTitulo("Tiñas"),
+      tieneConfidence: tieneTitulo("CONFIDENCE"),
+    };
+  });
+  expect(r).toEqual({
+    hepB1SinFicha: true,
+    hepB2SinFicha: true,
+    tieneDolorNeuropatico: true,
+    tieneCetoacidosis: true,
+    tieneSepsis: true,
+    tieneTinas: true,
+    tieneConfidence: true,
+  });
 });
 
 test("si no hay fichas del tema fallado, se dice cuál y dónde crearlas", async ({ page }) => {
