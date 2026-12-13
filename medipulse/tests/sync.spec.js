@@ -72,7 +72,7 @@ test("importar un respaldo no deja la marca de sincronización vieja: el próxim
     await aplicarRespaldo({srs: {}, log: {[k]: {sec: 600, q: 20, ok: 18, c: 0, esp: {}}}, userQ: [], notes: []}, {avisar: false});
     // El servidor, mientras tanto, ya tiene sus propios 20 casos de hoy (de otro dispositivo real).
     const marca = JSON.parse(localStorage.getItem("medipulse_sync_marca"));
-    const base = JSON.parse(marca.local);
+    const base = marca.base;
     const remoto = {log: {[k]: {sec: 600, q: 20, ok: 18, c: 0, esp: {}}}};
     return sincFusionar(S, remoto, base).log[k].q;
   });
@@ -96,11 +96,36 @@ test("si el servidor responde 200 sin la fila (POST sin return=representation ú
     const remoto = {datos: JSON.parse(JSON.stringify(S)), actualizado: "srv-1"};
     const cambioLocal = sincLocalCambio();
     const remotoNuevo = !!remoto && (!marca || marca.srv !== remoto.actualizado);
-    const base = marca ? JSON.parse(marca.local) : {};
+    const base = marca ? marca.base : {};
     return {marca, cambioLocal, remotoNuevo, fusionQ: sincFusionar(S, remoto.datos, base).log[k].q};
   });
   expect(r.cambioLocal).toBe(false);   // la marca ya refleja lo que de verdad se subió: no hay "cambio sin subir"
   expect(r.fusionQ).toBe(7);           // y si de todos modos se fusionara, no debe duplicar los 7 casos
+});
+
+test("con mucho contenido propio en el dispositivo, la marca de sync no duplica todo S: si el cupo de almacenamiento está justo, igual se guarda", async ({ page }) => {
+  // Antes, sincMarcaGuardar() guardaba una SEGUNDA copia completa de S (local: JSON.stringify(S)) además
+  // de la que ya guarda save(). En un dispositivo con mucho contenido propio (preguntas o fichas de IA con
+  // textos largos), eso puede superar el cupo de localStorage; el intento queda en un try/catch silencioso
+  // y la marca nunca se actualiza. El siguiente sync cree que no hay marca (o una vieja) y vuelve a sumar
+  // como "nuevo" lo que el dispositivo ya había subido antes: así se duplican los casos.
+  await page.goto("/");
+  const r = await page.evaluate(() => {
+    const CUPO = 50000;   // cupo reducido a propósito, para la prueba
+    const original = localStorage.setItem.bind(localStorage);
+    localStorage.setItem = (k, v) => { if (String(v).length > CUPO) throw new DOMException("cupo lleno", "QuotaExceededError"); return original(k, v); };
+    try {
+      S.userC = [...Array(2000)].map((_, i) => ({id: "x" + i, front: "x".repeat(60), back: "y".repeat(60)}));
+      save();
+      const k = todayKey();
+      S.log[k] = {sec: 100, q: 2, ok: 2, c: 0, esp: {}};
+      sincMarcaGuardar("srv-1");
+    } finally { localStorage.setItem = original; }
+    const marca = sincMarcaLeer();
+    return {guardoMarca: !!marca, tieneBaseLog: !!(marca && marca.base && marca.base.log)};
+  });
+  expect(r.guardoMarca).toBe(true);
+  expect(r.tieneBaseLog).toBe(true);
 });
 
 test("si falla la conexión, no se pierde nada local ni se rompe la pantalla", async ({ page }) => {

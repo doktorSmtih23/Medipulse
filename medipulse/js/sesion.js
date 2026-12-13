@@ -108,8 +108,8 @@ function answerQ(q, o, exam, c){
   const ok = o===q.correct, prueba = !!sess.prueba;
   let ri = null;
   const cl = c ? clasifConfianza(ok, c) : null;
-  if (!prueba) { addTime(); grade("q"+q.id, ok?2:0); if (ok) ajustarPorConfianza("q"+q.id, c);
-    contarCaso(q.specialty, ok);
+  if (!prueba) { addTime(); grade("q"+q.id, ok?2:0); const esNuevo = S.srs["q"+q.id].n === 1; if (ok) ajustarPorConfianza("q"+q.id, c);
+    contarCaso(q.specialty, ok, esNuevo);
     ri = registrarRespuesta(q, o, ok, false, c); save(); }
   sess.results.push({t:"q",id:q.id,ok,ri,c:c||undefined});
   // Pinta la tarjeta con lo que haya en q en ese momento: se vuelve a llamar tras una corrección,
@@ -235,7 +235,7 @@ function finishExam(timeUp){
   const st=stage(); let ok=0;
   const rs = st.items.map((it,i)=>{
     const q=qById(it.id), a=sess.answers[sess.si+":"+i], good=a===q.correct; if(good) ok++;
-    grade("q"+q.id, good?2:0); contarCaso(q.specialty, good);
+    grade("q"+q.id, good?2:0); contarCaso(q.specialty, good, S.srs["q"+q.id].n === 1);
     const ri = registrarRespuesta(q, a, good, true);
     sess.results.push({t:"q",id:q.id,ok:good,ri});
     return {q, a, good, ri, i};

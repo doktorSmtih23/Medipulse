@@ -1,7 +1,25 @@
 // ===================================================================
 // PROGRESO
 // ===================================================================
+// Meta de preparación: casos clínicos nuevos (no repasos) respondidos desde que existe esta meta.
+// No es retroactivo: S.casosNuevos solo sube con contarCaso(…, esNuevo), nunca se recalcula del historial viejo.
+const META_PREP_BUENA = 3500, META_PREP_OPTIMA = 7000;
+function renderMetaPrep(){
+  const n = S.casosNuevos || 0;
+  const pct = Math.min(100, Math.round(n / META_PREP_OPTIMA * 100));
+  const tickPct = Math.round(META_PREP_BUENA / META_PREP_OPTIMA * 100);
+  const estado = n >= META_PREP_OPTIMA ? "Preparación óptima. 🎉"
+    : n >= META_PREP_BUENA ? `Preparación buena. Van ${META_PREP_OPTIMA - n} casos nuevos para la óptima.`
+    : `Van ${META_PREP_BUENA - n} casos nuevos para una preparación buena.`;
+  $("#metaPrepCard").innerHTML = `
+    <h3 style="font-size:16px">Meta de preparación</h3>
+    <p class="muted xs" style="margin:4px 0 10px">Casos clínicos distintos respondidos por primera vez desde que activaste esta meta (no cuenta repasos ni fichas).</p>
+    <div class="track metaprep-track"><i style="width:${pct}%"></i><b class="metaprep-tick" style="left:${tickPct}%"></b></div>
+    <div class="xs muted metaprep-labels"><span>0</span><span>${META_PREP_BUENA} buena</span><span>${META_PREP_OPTIMA} óptima</span></div>
+    <p class="small" style="margin-top:10px"><b>${n}</b> caso${n === 1 ? "" : "s"} nuevo${n === 1 ? "" : "s"}. ${estado}</p>`;
+}
 function renderProg(){
+  renderMetaPrep();
   // Antes del diagnóstico el análisis por área y tipo no dice mucho: se abre al terminarlo.
   const hecho = diagHecho();
   $("#progDiag").innerHTML = (hecho ? "" : `<div class="card">${diagCandadoHTML("El análisis por área y por tipo de pregunta")}</div>`)
