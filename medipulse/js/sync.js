@@ -17,13 +17,25 @@
 //     en cualquier otra app con varios dispositivos.
 //   - aquí hay cambios y el servidor no tiene nada más nuevo → se sube.
 // ===================================================================
-const KEY_SYNC = "medipulse_sync_marca";   // {srv: hora del servidor ya aplicada, local: S en ese momento}
+const KEY_SYNC = "medipulse_sync_marca";   // {srv: hora del servidor ya aplicada, hash: de S en ese momento, base: {log, aiSpend} de S en ese momento}
 let sincEnCurso = false, sincPendiente = false, sincTimer = null, sincEstado = "";
 
 function sincActiva(){ return typeof cuentaActiva === "function" && cuentaActiva() && !!leerSesion(); }
 function sincMarcaLeer(){ try { return JSON.parse(localStorage.getItem(KEY_SYNC) || "null"); } catch(e) { return null; } }
-function sincMarcaGuardar(srv){ try { localStorage.setItem(KEY_SYNC, JSON.stringify({srv, local: JSON.stringify(S)})); } catch(e) {} }
-function sincLocalCambio(){ const m = sincMarcaLeer(); return !m || m.local !== JSON.stringify(S); }
+// Hash simple (no criptográfico) para detectar si S cambió desde la última marca, sin tener que guardar
+// una segunda copia completa de S (ver sincMarcaGuardar).
+function sincHash(txt){ let h = 0; for (let i = 0; i < txt.length; i++) h = (Math.imul(31, h) + txt.charCodeAt(i)) | 0; return h; }
+// Guardar aquí una copia completa de S (como se hacía antes, local: JSON.stringify(S)) duplica todo lo que
+// save() ya guarda bajo KEY: en un dispositivo con mucho contenido propio (preguntas o fichas de IA con
+// textos largos) eso puede superar el cupo de localStorage. El intento entonces falla dentro de este mismo
+// try/catch, en silencio, y la marca se queda vieja o nunca llega a existir — el próximo sync la trata
+// como si este dispositivo nunca hubiera sincronizado y vuelve a sumar como "nuevo" lo que ya se había
+// subido, duplicando los casos. Por eso aquí solo se guarda lo que sincFusionar() de verdad necesita como
+// `base` (S.log y S.aiSpend) más un hash de todo S, mucho más chico que una segunda copia completa.
+function sincMarcaGuardar(srv){
+  try { localStorage.setItem(KEY_SYNC, JSON.stringify({srv, hash: sincHash(JSON.stringify(S)), base: {log: S.log, aiSpend: S.aiSpend}})); } catch(e) {}
+}
+function sincLocalCambio(){ const m = sincMarcaLeer(); return !m || m.hash !== sincHash(JSON.stringify(S)); }
 
 async function sincHttp(metodo, ruta, cuerpo, extra){
   const s = leerSesion();
@@ -64,7 +76,7 @@ async function sincronizar(){
         // El último S que este dispositivo sabía igual al servidor: lo que hay de más desde ahí es lo
         // único que debe sumarse (ver fusDiaConBase en fusion.js). Sin marca (primer sync de este
         // dispositivo) no hay nada en común todavía: {} dice que todo lo de aquí es nuevo.
-        const base = marca ? JSON.parse(marca.local) : {};
+        const base = marca ? marca.base : {};
         await aplicarRespaldo(sincFusionar(S, remoto.datos, base), {avisar: false});
         await sincEmpujar();
         toast("Progreso combinado con tu otro dispositivo ✓");
