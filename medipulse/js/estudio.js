@@ -198,7 +198,7 @@ function estQuiz(box, a, cual){
   estBindCab(box, a); estBindConf(box, a, cual, q);
   box.querySelectorAll("[data-eo]").forEach(b => b.onclick = () => {
     resp[q.id] = +b.dataset.eo;
-    if (cual === "post" && !q.ia) { const ok = +b.dataset.eo === q.correct; grade("q" + q.id, ok ? 2 : 0); contarCaso(q.specialty, ok, S.srs["q" + q.id].n === 1); registrarRespuesta(q, +b.dataset.eo, ok, false); }
+    if (cual === "post" && !q.ia) { const ok = +b.dataset.eo === q.correct; grade("q" + q.id, ok ? 2 : 0); contarCaso(q.specialty, ok, S.srs["q" + q.id].n === 1 ? "q" + q.id : null); registrarRespuesta(q, +b.dataset.eo, ok, false); }
     save(); renderEstudio(); });
   $("#estSaltar") && ($("#estSaltar").onclick = () => { a.pre = {ids: [], resp: {}}; save(); renderEstudio(); });   // sin pre-test no hay post-test
 }

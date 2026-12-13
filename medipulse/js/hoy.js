@@ -217,7 +217,7 @@ function renderRelampago(){
     ${hecho ? `<p class="small rel-fb ${ok ? "ok" : "bad"}"><b>${ok ? "✓ Correcto." : `✗ Era la ${"ABCDE"[q.correct]}. Vuelve en tu repaso.`}</b> ${esc(q.whyCorrect || "")}</p>` : `<p class="xs muted" style="margin:8px 0 0">Responde con un toque: cuenta como cualquier caso.</p>`}`;
   box.querySelectorAll("[data-rel]").forEach(b => b.onclick = () => {
     const e = +b.dataset.rel, bien = e === q.correct;
-    grade("q" + q.id, bien ? 2 : 0); contarCaso(q.specialty, bien, S.srs["q" + q.id].n === 1); registrarRespuesta(q, e, bien, false); relHoy.o = e; save(); renderHoy();
+    grade("q" + q.id, bien ? 2 : 0); contarCaso(q.specialty, bien, S.srs["q" + q.id].n === 1 ? "q" + q.id : null); registrarRespuesta(q, e, bien, false); relHoy.o = e; save(); renderHoy();
   });
 }
 // Suma del registro entre «desde» y «hasta» días atrás (0 = hoy).
