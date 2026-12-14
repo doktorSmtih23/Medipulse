@@ -470,6 +470,66 @@ MP_CONTENIDO.agregar({
         "No: el umbral real son 2 síntomas, no 4.",
         "No: el criterio no exige un tiempo mínimo de 72 horas; los síntomas se desarrollan en horas a pocos días."
       ]
+    },
+    {
+      "id": "psq-c15",
+      "topic": "Riesgo suicida · Uso inapropiado de escalas de estratificación",
+      "difficulty": "residencia",
+      "src": "nice_ng225",
+      "vignette": "Paciente que consulta a urgencias tras un episodio de autolesión. El equipo que lo atiende aplica una escala estructurada de estratificación de riesgo y, al obtener un puntaje de <span class='hy'>\"riesgo bajo\"</span>, decide dar de alta sin una evaluación clínica adicional. ¿Qué es lo incorrecto en esta conducta?",
+      "options": [
+        "Nada: las escalas de riesgo son la herramienta recomendada para decidir el alta",
+        "Usar la escala para decidir el alta, en vez de una evaluación clínica individualizada",
+        "El error fue no usar una escala distinta, más validada que la empleada",
+        "El error fue no repetir la misma escala dos veces para confirmar el resultado"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las guías actuales son explícitas: no se deben usar herramientas ni escalas de evaluación de riesgo para predecir el suicidio futuro o la repetición de la autolesión, ni para decidir quién recibe tratamiento o quién es dado de alta, ni para clasificar a la persona en 'riesgo bajo/medio/alto' con ese fin. El error no es la escala elegida, sino usar cualquier escala con ese propósito.",
+      "pearl": "Ninguna escala de estratificación (ni SAD PERSONS ni otra) debe decidir el alta o el tratamiento: la decisión es clínica e individualizada, no un puntaje.",
+      "trap": "Pensar que el problema fue la escala específica o la falta de repetirla, cuando el problema de fondo es usar cualquier escala de este tipo para esa decisión.",
+      "cita": [
+        {
+          "donde": "NICE NG225 Self-harm: assessment, management and preventing recurrence (2022), recomendaciones 1.6.1-1.6.2",
+          "texto": "Do not use risk assessment tools and scales to predict future suicide or repetition of self-harm. Do not use risk assessment tools and scales to determine who should and should not be offered treatment or who should be discharged."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: las guías actuales desaconsejan explícitamente usar escalas de riesgo para decidir el alta.",
+        "Correcta: el error es usar la escala para esa decisión, no cuál escala se usó.",
+        "No: el problema no es la escala específica; es usar cualquier escala con ese propósito.",
+        "No: repetir la escala no corrige el problema de fondo, que es depender de un puntaje para decidir el alta."
+      ]
+    },
+    {
+      "id": "psq-c16",
+      "topic": "Síndrome neuroléptico maligno · Diferenciación del síndrome serotoninérgico",
+      "difficulty": "dificil",
+      "src": "ijtr_ss19",
+      "vignette": "Paciente en tratamiento con un antipsicótico desde hace <span class='hy'>4 días</span> desarrolla, de forma progresiva, rigidez muscular, hipertermia y alteración del estado de conciencia. Al examen: hiporreflexia y rigidez tipo 'en tubo de plomo', sin clonus ni mioclonías. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Síndrome serotoninérgico, por la hipertermia y la rigidez muscular",
+        "Hipertermia maligna, desencadenada por un anestésico inhalado o succinilcolina",
+        "Toxicidad anticolinérgica, por la alteración del estado de conciencia",
+        "Síndrome neuroléptico maligno, por el curso en días y la rigidez en tubo de plomo"
+      ],
+      "correct": 3,
+      "whyCorrect": "El síndrome neuroléptico maligno (SNM) típicamente se instaura en días (no horas) tras el uso de un antagonista dopaminérgico, con disminución de la actividad neuromuscular (hipocinesia y rigidez 'en tubo de plomo'); la hiperreflexia y el clonus son raros en el SNM. El síndrome serotoninérgico, en cambio, suele instaurarse más rápido (usualmente en menos de 24 horas) y se caracteriza por hiperactividad neuromuscular (hiperreflexia, clonus, mioclonías).",
+      "pearl": "SNM: días, hipocinesia, rigidez en tubo de plomo, hiporreflexia, sin clonus. Síndrome serotoninérgico: más rápido, hiperreflexia con clonus y mioclonías.",
+      "trap": "Diagnosticar síndrome serotoninérgico solo por la hipertermia y la rigidez, sin notar que la ausencia de clonus/hiperreflexia y el curso en días apuntan a SNM.",
+      "cita": [
+        {
+          "donde": "Scotton WJ, Hill LJ, Williams AC, Barnes NM, Serotonin Syndrome: Pathophysiology, Clinical Features, Management, and Potential Future Directions",
+          "texto": "While SS is characterised by neuromuscular hyperactivity (hyperreflexia with clonus, myoclonus, and tremor), in NMS, there is usually decreased neuromuscular activity with extrapyramidal features (hypokinesia and lead-pipe rigidity). Importantly in NMS, hyperreflexia and clonus are rarely feature[d]. ... Established orthodoxy is that NMS develops over days to weeks while SS develops more rapidly (usually within 24 h)."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el síndrome serotoninérgico cursa con hiperreflexia y clonus, no con hiporreflexia.",
+        "No: no hay exposición a anestésicos inhalados ni succinilcolina en este caso.",
+        "No: la toxicidad anticolinérgica cursa con tono y reflejos normales, no con rigidez en tubo de plomo.",
+        "Correcta: curso en días, hipocinesia, rigidez en tubo de plomo e hiporreflexia son el cuadro típico de SNM."
+      ]
     }
   ],
   "fichas": [],

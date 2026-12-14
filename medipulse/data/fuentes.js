@@ -197,5 +197,7 @@ const SOURCES = [
   {id:"jaip_anaf26", t:"Anaphylaxis Clinical Care Pathway: Incorporating Intranasal Epinephrine (Adrenaline) (Dribin TE, Sobolewski B, Campbell RL, et al.)", r:"The Journal of Allergy and Clinical Immunology: In Practice, 2026", y:2026, k:"guideline"},
   {id:"ecp_rosacea25", t:"Treatment Management for Rosacea: Current Pharmacological and Non-Pharmacological Options (Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL)", r:"Expert Review of Clinical Pharmacology, 2025;18(8):589-605", y:2025, k:"article"},
   {id:"dsm5tr", t:"Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)", r:"American Psychiatric Association, 2022", y:2022, k:"guideline", v:"El DSM-5-TR es una obra con derechos de autor; cada cita literal de este banco se verificó contra una fuente secundaria confiable que reproduce el criterio textual (StatPearls/NCBI Bookshelf, Merck Manual Professional, o la guía ASAM), citada en el campo 'donde' de cada caso."},
+  {id:"nice_ng225", t:"Self-Harm: Assessment, Management and Preventing Recurrence (NICE NG225)", r:"National Institute for Health and Care Excellence, 2022", y:2022, k:"guideline"},
+  {id:"ijtr_ss19", t:"Serotonin Syndrome: Pathophysiology, Clinical Features, Management, and Potential Future Directions (Scotton WJ, Hill LJ, Williams AC, Barnes NM)", r:"International Journal of Tryptophan Research, 2019;12:1178646919873925", y:2019, k:"article"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
