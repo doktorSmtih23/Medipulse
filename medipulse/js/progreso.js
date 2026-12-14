@@ -2,10 +2,12 @@
 // PROGRESO
 // ===================================================================
 // Meta de preparación: casos clínicos nuevos (no repasos) respondidos desde que existe esta meta.
-// No es retroactivo: S.casosNuevos solo sube con contarCaso(…, esNuevo), nunca se recalcula del historial viejo.
+// No es retroactivo: S.casosMeta solo suma claves con contarCaso(…, claveNueva), nunca se recalcula del
+// historial viejo. Se guarda por clave (no un número suelto) para que sincFusionar (js/fusion.js) pueda
+// combinar lo de varios dispositivos por unión, sin perder progreso ni contar el mismo caso dos veces.
 const META_PREP_BUENA = 3500, META_PREP_OPTIMA = 7000;
 function renderMetaPrep(){
-  const n = S.casosNuevos || 0;
+  const n = Object.keys(S.casosMeta || {}).length;
   const pct = Math.min(100, Math.round(n / META_PREP_OPTIMA * 100));
   const tickPct = Math.round(META_PREP_BUENA / META_PREP_OPTIMA * 100);
   const estado = n >= META_PREP_OPTIMA ? "Preparación óptima. 🎉"

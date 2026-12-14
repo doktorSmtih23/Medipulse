@@ -6558,6 +6558,186 @@ MP_CONTENIDO.agregar({
         "No: ese esquema semanal es para la orbitopatía moderada a grave activa, no para la emergencia de la neuropatía óptica distiroidea.",
         "No: la descompresión urgente se reserva para cuando la respuesta a los glucocorticoides intravenosos es ausente o escasa, no como primera medida."
       ]
+    },
+    {
+      "id": "mi-c183",
+      "topic": "Alergología · Rinitis alérgica persistente: elección de monoterapia inicial",
+      "difficulty": "residencia",
+      "src": "aaaai_rhin20",
+      "vignette": "Mujer de 28 años consulta por congestión nasal, rinorrea hialina y estornudos en salvas desde hace más de 3 meses, con empeoramiento diario. Niega fiebre o dolor facial. La rinoscopia muestra <span class='hy'>cornetes pálidos y edematosos</span>, sin pólipos ni secreción purulenta. Se confirma rinitis alérgica persistente moderada a grave. Si se decide iniciar monoterapia, ¿cuál es la opción preferida?",
+      "options": [
+        "Antihistamínico oral de segunda generación como monoterapia",
+        "Corticoide intranasal como monoterapia",
+        "Antagonista de receptores de leucotrienos por vía oral como monoterapia",
+        "Descongestionante oral como monoterapia, reservando el corticoide intranasal para los casos que no respondan"
+      ],
+      "correct": 1,
+      "whyCorrect": "En la rinitis alérgica persistente, cuando se opta por monoterapia, el corticoide intranasal es la opción preferida frente al antihistamínico oral, porque controla mejor la congestión, la rinorrea y los estornudos de forma sostenida. El antihistamínico oral de segunda generación es una alternativa razonable pero no la preferida; el antagonista de leucotrienos y el descongestionante oral no son monoterapias de primera elección para este cuadro.",
+      "pearl": "Rinitis alérgica persistente: si se elige monoterapia, el corticoide intranasal es la opción preferida sobre el antihistamínico oral.",
+      "trap": "Elegir el antihistamínico oral solo porque es más cómodo o de inicio de acción más rápido, sin considerar que el corticoide intranasal controla mejor los síntomas persistentes.",
+      "cita": [
+        {
+          "donde": "Recommendation 14",
+          "texto": "We recommend that when choosing monotherapy for persistent AR, INCS be the preferred medication."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el antihistamínico oral es una alternativa razonable, pero no la monoterapia preferida en la rinitis alérgica persistente.",
+        "Correcta: cuando se elige monoterapia para la rinitis alérgica persistente, el corticoide intranasal es la opción preferida.",
+        "No: el antagonista de leucotrienos no es la monoterapia de elección para la rinitis alérgica persistente.",
+        "No: el descongestionante oral no sustituye al corticoide intranasal como monoterapia preferida; además, su uso prolongado no es la conducta recomendada."
+      ]
+    },
+    {
+      "id": "mi-c184",
+      "topic": "Hematología · Leucemia linfocítica crónica: criterio diagnóstico de linfocitosis clonal",
+      "difficulty": "residencia",
+      "src": "nejm_cll08",
+      "vignette": "Hombre de 68 años, asintomático, es remitido por un hemograma de control que muestra linfocitosis absoluta sostenida en los últimos meses. El frotis de sangre periférica muestra linfocitos maduros de aspecto homogéneo y <span class='hy'>manchas de Gumprecht (smudge cells)</span>. La citometría de flujo confirma una población clonal de linfocitos B con el inmunofenotipo característico, con un recuento absoluto de 7.200 células por mm³. ¿Cuál es el diagnóstico más apropiado?",
+      "options": [
+        "Linfocitosis B monoclonal, porque el recuento aún no alcanza el umbral diagnóstico de leucemia",
+        "Leucemia linfocítica crónica, porque el recuento de linfocitos B clonales supera las 5.000 células por mm³ de forma sostenida",
+        "Linfoma no Hodgkin de células B, y se debe solicitar biopsia de ganglio linfático para confirmar antes de clasificar",
+        "Reacción leucemoide, dado que el frotis con manchas de Gumprecht sugiere un proceso reactivo más que neoplásico"
+      ],
+      "correct": 1,
+      "whyCorrect": "El diagnóstico de leucemia linfocítica crónica se establece cuando el recuento absoluto de linfocitos B clonales con el fenotipo característico (confirmado por citometría de flujo) supera las 5.000 células por mm³ de forma sostenida, como ocurre en este paciente con 7.200/mm³. Por debajo de ese umbral, con el mismo fenotipo clonal, se clasifica como linfocitosis B monoclonal, no como leucemia. El linfoma no Hodgkin requeriría otro contexto clínico (adenopatías, compromiso extramedular) y la reacción leucemoide no explica una población monoclonal confirmada por citometría.",
+      "pearl": "LLC: recuento de linfocitos B clonales (por citometría de flujo) mayor a 5.000/mm³ sostenido; por debajo de ese umbral, con el mismo fenotipo, es linfocitosis B monoclonal.",
+      "trap": "Pedir una biopsia de ganglio o pensar en reacción leucemoide cuando la citometría de flujo ya confirmó una población B clonal con fenotipo característico y un recuento por encima del umbral diagnóstico.",
+      "cita": [
+        {
+          "donde": "Rawstron AC, Bennett FL, O'Connor SJ, et al.",
+          "texto": "the diagnosis of CLL requires a count of over 5000 circulating CLL-phenotype cells per cubic millimeter"
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el recuento de 7.200/mm³ ya supera el umbral de 5.000/mm³, por lo que no corresponde a linfocitosis B monoclonal sino a leucemia.",
+        "Correcta: con fenotipo clonal confirmado por citometría y recuento sostenido mayor a 5.000/mm³, el diagnóstico es leucemia linfocítica crónica.",
+        "No: no hay datos clínicos (adenopatías, compromiso extraganglionar) que sugieran linfoma no Hodgkin, y la citometría de flujo en sangre periférica ya es suficiente para clasificar este cuadro.",
+        "No: la población es monoclonal por citometría de flujo, lo que descarta una reacción leucemoide reactiva."
+      ]
+    },
+    {
+      "id": "mi-c185",
+      "topic": "Neurología · Radiculopatía lumbar: hallazgo más específico en el examen físico",
+      "difficulty": "residencia",
+      "src": "nass_lde12",
+      "vignette": "Hombre de 35 años consulta por dolor lumbar irradiado a la pierna izquierda con trayecto posterior hasta el tobillo, de 2 semanas de evolución. Al examen, la elevación de la pierna izquierda extendida reproduce el dolor irradiado. Al elevar la pierna derecha (la pierna sana, sin dolor), <span class='hy'>también se reproduce el dolor irradiado hacia la pierna izquierda</span>. ¿Qué hallazgo semiológico representa este último signo y qué característica tiene frente a la elevación de la pierna sintomática?",
+      "options": [
+        "Signo de Lasègue ipsilateral; es más sensible pero menos específico para hernia discal lumbar con radiculopatía",
+        "Signo de Lasègue cruzado; es menos sensible pero más específico para hernia discal lumbar con radiculopatía",
+        "Signo de Kernig; indica irritación meníngea y no orienta hacia patología discal lumbar",
+        "Maniobra de Valsalva positiva; solo confirma aumento de la presión intraabdominal, sin valor localizador"
+      ],
+      "correct": 1,
+      "whyCorrect": "Que la elevación de la pierna sana reproduzca el dolor irradiado hacia la pierna sintomática es el signo de Lasègue cruzado (straight leg raise cruzado), recomendado por la guía para el diagnóstico de hernia discal lumbar con radiculopatía. A diferencia del Lasègue ipsilateral (sensible pero poco específico), el cruzado es mucho más específico, aunque menos sensible. El signo de Kernig es de irritación meníngea y la maniobra de Valsalva no es la que se describe en el caso.",
+      "pearl": "Lasègue cruzado (dolor irradiado a la pierna afectada al elevar la pierna sana): menos sensible pero más específico que el Lasègue ipsilateral para hernia discal lumbar con radiculopatía.",
+      "trap": "Confundir el Lasègue cruzado con el ipsilateral, o pensar que cualquier signo de elevación de la pierna extendida tiene el mismo valor diagnóstico independientemente de cuál pierna se eleve.",
+      "cita": [
+        {
+          "donde": "NASS, recomendación Grado A",
+          "texto": "Manual muscle testing, sensory testing, supine straight leg raise, Lasegue's sign and crossed Lasegue's sign are recommended for use in diagnosing lumbar disc herniation with radiculopathy."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el Lasègue ipsilateral es el que se obtiene al elevar la pierna sintomática, no la sana; además es sensible pero poco específico, lo contrario de lo que describe el caso.",
+        "Correcta: el dolor irradiado a la pierna sintomática al elevar la pierna sana es el Lasègue cruzado, menos sensible pero más específico para hernia discal lumbar con radiculopatía.",
+        "No: el signo de Kernig evalúa irritación meníngea (resistencia a la extensión de la rodilla con cadera flexionada), no radiculopatía lumbar.",
+        "No: la maniobra descrita es la elevación de la pierna extendida contralateral, no una maniobra de Valsalva."
+      ]
+    },
+    {
+      "id": "mi-c186",
+      "topic": "Sepsis · Antibiótico en sepsis sin choque",
+      "difficulty": "residencia",
+      "src": "ssc26",
+      "vignette": "Hombre de 58 años consulta por fiebre de 38.9°C, taquicardia y disuria de 1 día de evolución. Cumple criterios de sepsis probable por infección urinaria, pero <span class='hy'>la presión arterial es normal y no requiere vasopresores</span>. El residente a cargo plantea completar primero los cultivos antes de iniciar el antibiótico, para no administrarlo \"a ciegas\". ¿Cuál es la conducta recomendada sobre el momento de iniciar el antibiótico?",
+      "options": [
+        "Esperar hasta 3 horas desde el reconocimiento, mientras se completa una evaluación rápida de la causa, como en la sepsis sin choque",
+        "Iniciarlo de inmediato, idealmente dentro de la primera hora del reconocimiento, igual que en el choque séptico",
+        "Diferirlo hasta tener el resultado del urocultivo, para dirigir el antibiótico según el antibiograma",
+        "No hay un tiempo límite definido mientras el paciente se mantenga hemodinámicamente estable"
+      ],
+      "correct": 1,
+      "whyCorrect": "La guía vigente ya no reserva la ventana de 1 hora solo para el choque séptico: en la sepsis probable o definitiva sin choque también se recomienda administrar el antimicrobiano de inmediato, idealmente dentro de la primera hora del reconocimiento. Esperar 3 horas corresponde a la recomendación de una edición anterior de la guía, ya revisada; diferirlo hasta el cultivo o dejarlo sin límite de tiempo retrasa innecesariamente el tratamiento.",
+      "pearl": "SSC vigente: antimicrobiano inmediato, idealmente dentro de la primera hora del reconocimiento, tanto en choque séptico como en sepsis probable o definitiva sin choque.",
+      "trap": "Creer que la ventana de 3 horas (de una edición anterior de la guía) sigue aplicando a la sepsis sin choque, y que solo el choque séptico exige la hora de oro.",
+      "cita": [
+        {
+          "donde": "Recomendación 17 (fuerte, certeza muy baja)",
+          "texto": "For adults with probable or definite sepsis without shock, we “recommend” administering antimicrobial therapy immediately, ideally within 1 hr of recognition."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: esa ventana de 3 horas corresponde a una edición anterior de la guía; la vigente recomienda el antimicrobiano inmediato también en la sepsis sin choque.",
+        "Correcta: tanto en el choque séptico como en la sepsis probable o definitiva sin choque, se recomienda el antimicrobiano de inmediato, idealmente dentro de la primera hora.",
+        "No: esperar el urocultivo retrasa un tratamiento que debe iniciarse de inmediato; el antibiótico empírico no depende del antibiograma para arrancar.",
+        "No: sí existe un tiempo límite recomendado (idealmente la primera hora), independientemente de la estabilidad hemodinámica actual."
+      ]
+    },
+    {
+      "id": "mi-c187",
+      "topic": "Sepsis · Lactato seriado para guiar la reanimación",
+      "difficulty": "residencia",
+      "src": "ssc26",
+      "vignette": "Mujer de 64 años con choque séptico de foco abdominal inicia reanimación con cristaloides y noradrenalina. El lactato sérico inicial es 5.2 mmol/L. Tras alcanzar la meta de presión arterial media, el equipo discute si <span class='hy'>repetir el lactato</span> aporta algo más allá de la primera medición. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Medir el lactato una sola vez al ingreso; repetirlo no cambia la conducta una vez alcanzada la meta de presión arterial media",
+        "Usar mediciones seriadas de lactato para guiar la reanimación continua mientras persista elevado",
+        "Suspender las mediciones de lactato apenas se inicia el vasopresor, porque deja de reflejar la perfusión tisular",
+        "Reemplazar el lactato por el llenado capilar como única medida de perfusión, sin necesidad de repetir el lactato"
+      ],
+      "correct": 1,
+      "whyCorrect": "En pacientes con choque séptico o sepsis con lactato elevado, se sugiere usar mediciones seriadas de lactato para guiar la reanimación en curso, no solo una medición inicial. Alcanzar la meta de presión arterial media no sustituye el seguimiento del lactato; el llenado capilar es un complemento, no un reemplazo, de las mediciones seriadas de lactato.",
+      "pearl": "Lactato elevado o choque séptico: mediciones seriadas de lactato para guiar la reanimación en curso, no solo la medición inicial.",
+      "trap": "Pensar que alcanzar la meta de presión arterial media ya es suficiente y que el lactato seriado no aporta más información, o que el llenado capilar reemplaza por completo al lactato.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre reanimación guiada por lactato (condicional, certeza baja)",
+          "texto": "For adults with sepsis and elevated lactate or septic shock, we “suggest” using serial lactate measurements to guide resuscitation."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: la guía sugiere mediciones seriadas, no una sola medición al ingreso, para guiar la reanimación en curso.",
+        "Correcta: con lactato elevado o choque séptico, se sugiere repetir el lactato de forma seriada para guiar la reanimación continua.",
+        "No: el lactato sigue aportando información incluso con el vasopresor en marcha; no hay indicación de suspenderlo en ese momento.",
+        "No: el llenado capilar se usa como complemento de otras medidas de perfusión, no como reemplazo de las mediciones seriadas de lactato."
+      ]
+    },
+    {
+      "id": "mi-c188",
+      "topic": "Anafilaxia · Repetición de la epinefrina intramuscular",
+      "difficulty": "residencia",
+      "src": "jaip_anaf26",
+      "vignette": "Niño de 9 años con anafilaxia por alimentos recibe epinefrina intramuscular en cara anterolateral del muslo. A los 6 minutos persiste el estridor y la hipotensión. <span class='hy'>No hay mejoría clínica desde la primera dosis</span>. ¿Cuál es la conducta más apropiada en este momento?",
+      "options": [
+        "Repetir la epinefrina intramuscular ahora; puede repetirse cada 5 a 15 minutos si los síntomas persisten o recurren",
+        "Esperar al menos 20 minutos desde la primera dosis antes de repetir la epinefrina, para evitar arritmias",
+        "Pasar directamente a difenhidramina intravenosa como siguiente paso, sin repetir la epinefrina",
+        "Iniciar de una vez infusión intravenosa continua de epinefrina, sin haber repetido antes la dosis intramuscular"
+      ],
+      "correct": 0,
+      "whyCorrect": "Ante síntomas persistentes o recurrentes de anafilaxia, la epinefrina intramuscular se repite cada 5 a 15 minutos; a los 6 minutos sin mejoría ya es apropiado administrar una segunda dosis. No hay que esperar 20 minutos, los antihistamínicos no sustituyen a la epinefrina como tratamiento de la anafilaxia, y la infusión intravenosa continua se reserva para cuando la vía intramuscular repetida no es suficiente, no como reemplazo de la segunda dosis intramuscular.",
+      "pearl": "Anafilaxia con síntomas persistentes o recurrentes: repetir la epinefrina intramuscular cada 5 a 15 minutos.",
+      "trap": "Esperar más de 15 minutos para repetir la epinefrina, o saltar a antihistamínicos o a infusión intravenosa continua sin haber repetido antes la dosis intramuscular.",
+      "cita": [
+        {
+          "donde": "Dribin TE, Sobolewski B, Campbell RL, et al.",
+          "texto": "IM/IN epinephrine should be administered immediately and repeated every 5 to 15 minutes for persistent or recurrent symptoms."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "Correcta: con síntomas persistentes a los 6 minutos, corresponde repetir la epinefrina intramuscular; puede repetirse cada 5 a 15 minutos.",
+        "No: no es necesario esperar 20 minutos; la epinefrina intramuscular puede repetirse ya desde los 5 minutos si persisten los síntomas.",
+        "No: el antihistamínico no reemplaza a la epinefrina como tratamiento de la anafilaxia que no mejora con la primera dosis.",
+        "No: la infusión intravenosa continua se considera cuando la vía intramuscular repetida no controla el cuadro, no en lugar de repetir la dosis intramuscular."
+      ]
     }
   ],
   "fichas": [

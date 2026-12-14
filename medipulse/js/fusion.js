@@ -176,6 +176,9 @@ function sincFusionar(loc, rem, base){
     recons: fusConcatSinDup(loc.recons, rem.recons),
     aiSpend: baseLog ? fusMapaConBase(loc.aiSpend, rem.aiSpend, base.aiSpend) : fusMapaSinBase(loc.aiSpend, rem.aiSpend),
     refuerzo: fusMaxPorClave(loc.refuerzo, rem.refuerzo),
+    // Meta de preparación (Progreso): claves de casos nuevos por unión, nunca se pierden ni se duplican
+    // aunque dos dispositivos marquen el mismo caso como nuevo antes de sincronizar entre sí.
+    casosMeta: fusMaxPorClave(loc.casosMeta, rem.casosMeta),
     perlas: {vista: fusMaxPorClave((loc.perlas || {}).vista, (rem.perlas || {}).vista), sabe: fusMaxPorClave((loc.perlas || {}).sabe, (rem.perlas || {}).sabe), hoy: (loc.perlas || {}).hoy},
     estudio: {cfg: (loc.estudio || {}).cfg, ses: estudioSes, informes: estudioInformes, actual: (loc.estudio || {}).actual},
 
