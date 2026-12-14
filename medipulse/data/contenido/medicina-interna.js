@@ -6738,6 +6738,36 @@ MP_CONTENIDO.agregar({
         "No: el antihistamínico no reemplaza a la epinefrina como tratamiento de la anafilaxia que no mejora con la primera dosis.",
         "No: la infusión intravenosa continua se considera cuando la vía intramuscular repetida no controla el cuadro, no en lugar de repetir la dosis intramuscular."
       ]
+    },
+    {
+      "id": "mi-c189",
+      "topic": "Dermatología · Rosácea papulopustular: elección de la terapia inicial",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Mujer de 38 años consulta por enrojecimiento facial persistente con <span class='hy'>pápulas y pústulas inflamatorias leves a moderadas en mejillas y mentón</span>, sin placas extensas ni lesiones resistentes a tratamiento previo. No hay cambios fimatosos ni compromiso ocular. ¿Cuál es la conducta inicial más apropiada?",
+      "options": [
+        "Terapia tópica (metronidazol, ácido azelaico o ivermectina), que es la primera línea en este fenotipo",
+        "Doxiciclina oral en dosis subantimicrobiana desde el inicio, reservando los tópicos para si no responde",
+        "Isotretinoína oral en dosis bajas como primera opción",
+        "Luz pulsada intensa como primera línea, dejando los tópicos para después del procedimiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "En pápulas y pústulas inflamatorias leves a moderadas, la terapia tópica (metronidazol, ácido azelaico, ivermectina o peróxido de benzoílo encapsulado) es la primera línea. Los antibióticos orales tipo tetraciclina se reservan para cuando las lesiones son extensas o resistentes a la terapia tópica, y se usan en combinación con esta, no en lugar de ella desde el inicio. La isotretinoína oral y la luz pulsada intensa no son la primera línea en este fenotipo leve a moderado.",
+      "pearl": "Pápulas y pústulas leves a moderadas de rosácea: terapia tópica primero (metronidazol, ácido azelaico o ivermectina); el antibiótico oral se reserva para enfermedad extensa o resistente, en combinación con el tópico.",
+      "trap": "Saltar directo al antibiótico oral o a un procedimiento (láser) en una rosácea papulopustular leve a moderada, sin haber probado antes la terapia tópica.",
+      "cita": [
+        {
+          "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+          "texto": "For mild inflammatory papules and pustule phenotypes, topical medications – such as metronidazole, azelaic acid, ivermectin, or encapsulated benzoyl peroxide – are considered the first-line of rosacea treatment. When inflammatory lesions are widespread or resistant to topical treatment, oral tetracycline-class antibiotics like doxycycline or minocycline are often used in combination with topicals."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "Correcta: en este fenotipo leve a moderado, la terapia tópica es la primera línea de tratamiento.",
+        "No: el antibiótico oral se reserva para lesiones extensas o resistentes a la terapia tópica, y se combina con esta, no la reemplaza desde el inicio.",
+        "No: la isotretinoína oral no es la primera línea para pápulas y pústulas leves a moderadas de rosácea.",
+        "No: los procedimientos con láser no son la primera línea en este fenotipo; además, no reemplazan a la terapia tópica inicial."
+      ]
     }
   ],
   "fichas": [
