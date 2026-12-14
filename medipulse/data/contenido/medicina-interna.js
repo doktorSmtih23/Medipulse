@@ -6558,6 +6558,96 @@ MP_CONTENIDO.agregar({
         "No: ese esquema semanal es para la orbitopatía moderada a grave activa, no para la emergencia de la neuropatía óptica distiroidea.",
         "No: la descompresión urgente se reserva para cuando la respuesta a los glucocorticoides intravenosos es ausente o escasa, no como primera medida."
       ]
+    },
+    {
+      "id": "mi-c183",
+      "topic": "Alergología · Rinitis alérgica persistente: elección de monoterapia inicial",
+      "difficulty": "residencia",
+      "src": "aaaai_rhin20",
+      "vignette": "Mujer de 28 años consulta por congestión nasal, rinorrea hialina y estornudos en salvas desde hace más de 3 meses, con empeoramiento diario. Niega fiebre o dolor facial. La rinoscopia muestra <span class='hy'>cornetes pálidos y edematosos</span>, sin pólipos ni secreción purulenta. Se confirma rinitis alérgica persistente moderada a grave. Si se decide iniciar monoterapia, ¿cuál es la opción preferida?",
+      "options": [
+        "Antihistamínico oral de segunda generación como monoterapia",
+        "Corticoide intranasal como monoterapia",
+        "Antagonista de receptores de leucotrienos por vía oral como monoterapia",
+        "Descongestionante oral como monoterapia, reservando el corticoide intranasal para los casos que no respondan"
+      ],
+      "correct": 1,
+      "whyCorrect": "En la rinitis alérgica persistente, cuando se opta por monoterapia, el corticoide intranasal es la opción preferida frente al antihistamínico oral, porque controla mejor la congestión, la rinorrea y los estornudos de forma sostenida. El antihistamínico oral de segunda generación es una alternativa razonable pero no la preferida; el antagonista de leucotrienos y el descongestionante oral no son monoterapias de primera elección para este cuadro.",
+      "pearl": "Rinitis alérgica persistente: si se elige monoterapia, el corticoide intranasal es la opción preferida sobre el antihistamínico oral.",
+      "trap": "Elegir el antihistamínico oral solo porque es más cómodo o de inicio de acción más rápido, sin considerar que el corticoide intranasal controla mejor los síntomas persistentes.",
+      "cita": [
+        {
+          "donde": "Recommendation 14",
+          "texto": "We recommend that when choosing monotherapy for persistent AR, INCS be the preferred medication."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el antihistamínico oral es una alternativa razonable, pero no la monoterapia preferida en la rinitis alérgica persistente.",
+        "Correcta: cuando se elige monoterapia para la rinitis alérgica persistente, el corticoide intranasal es la opción preferida.",
+        "No: el antagonista de leucotrienos no es la monoterapia de elección para la rinitis alérgica persistente.",
+        "No: el descongestionante oral no sustituye al corticoide intranasal como monoterapia preferida; además, su uso prolongado no es la conducta recomendada."
+      ]
+    },
+    {
+      "id": "mi-c184",
+      "topic": "Hematología · Leucemia linfocítica crónica: criterio diagnóstico de linfocitosis clonal",
+      "difficulty": "residencia",
+      "src": "nejm_cll08",
+      "vignette": "Hombre de 68 años, asintomático, es remitido por un hemograma de control que muestra linfocitosis absoluta sostenida en los últimos meses. El frotis de sangre periférica muestra linfocitos maduros de aspecto homogéneo y <span class='hy'>manchas de Gumprecht (smudge cells)</span>. La citometría de flujo confirma una población clonal de linfocitos B con el inmunofenotipo característico, con un recuento absoluto de 7.200 células por mm³. ¿Cuál es el diagnóstico más apropiado?",
+      "options": [
+        "Linfocitosis B monoclonal, porque el recuento aún no alcanza el umbral diagnóstico de leucemia",
+        "Leucemia linfocítica crónica, porque el recuento de linfocitos B clonales supera las 5.000 células por mm³ de forma sostenida",
+        "Linfoma no Hodgkin de células B, y se debe solicitar biopsia de ganglio linfático para confirmar antes de clasificar",
+        "Reacción leucemoide, dado que el frotis con manchas de Gumprecht sugiere un proceso reactivo más que neoplásico"
+      ],
+      "correct": 1,
+      "whyCorrect": "El diagnóstico de leucemia linfocítica crónica se establece cuando el recuento absoluto de linfocitos B clonales con el fenotipo característico (confirmado por citometría de flujo) supera las 5.000 células por mm³ de forma sostenida, como ocurre en este paciente con 7.200/mm³. Por debajo de ese umbral, con el mismo fenotipo clonal, se clasifica como linfocitosis B monoclonal, no como leucemia. El linfoma no Hodgkin requeriría otro contexto clínico (adenopatías, compromiso extramedular) y la reacción leucemoide no explica una población monoclonal confirmada por citometría.",
+      "pearl": "LLC: recuento de linfocitos B clonales (por citometría de flujo) mayor a 5.000/mm³ sostenido; por debajo de ese umbral, con el mismo fenotipo, es linfocitosis B monoclonal.",
+      "trap": "Pedir una biopsia de ganglio o pensar en reacción leucemoide cuando la citometría de flujo ya confirmó una población B clonal con fenotipo característico y un recuento por encima del umbral diagnóstico.",
+      "cita": [
+        {
+          "donde": "Rawstron AC, Bennett FL, O'Connor SJ, et al.",
+          "texto": "the diagnosis of CLL requires a count of over 5000 circulating CLL-phenotype cells per cubic millimeter"
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el recuento de 7.200/mm³ ya supera el umbral de 5.000/mm³, por lo que no corresponde a linfocitosis B monoclonal sino a leucemia.",
+        "Correcta: con fenotipo clonal confirmado por citometría y recuento sostenido mayor a 5.000/mm³, el diagnóstico es leucemia linfocítica crónica.",
+        "No: no hay datos clínicos (adenopatías, compromiso extraganglionar) que sugieran linfoma no Hodgkin, y la citometría de flujo en sangre periférica ya es suficiente para clasificar este cuadro.",
+        "No: la población es monoclonal por citometría de flujo, lo que descarta una reacción leucemoide reactiva."
+      ]
+    },
+    {
+      "id": "mi-c185",
+      "topic": "Neurología · Radiculopatía lumbar: hallazgo más específico en el examen físico",
+      "difficulty": "residencia",
+      "src": "nass_lde12",
+      "vignette": "Hombre de 35 años consulta por dolor lumbar irradiado a la pierna izquierda con trayecto posterior hasta el tobillo, de 2 semanas de evolución. Al examen, la elevación de la pierna izquierda extendida reproduce el dolor irradiado. Al elevar la pierna derecha (la pierna sana, sin dolor), <span class='hy'>también se reproduce el dolor irradiado hacia la pierna izquierda</span>. ¿Qué hallazgo semiológico representa este último signo y qué característica tiene frente a la elevación de la pierna sintomática?",
+      "options": [
+        "Signo de Lasègue ipsilateral; es más sensible pero menos específico para hernia discal lumbar con radiculopatía",
+        "Signo de Lasègue cruzado; es menos sensible pero más específico para hernia discal lumbar con radiculopatía",
+        "Signo de Kernig; indica irritación meníngea y no orienta hacia patología discal lumbar",
+        "Maniobra de Valsalva positiva; solo confirma aumento de la presión intraabdominal, sin valor localizador"
+      ],
+      "correct": 1,
+      "whyCorrect": "Que la elevación de la pierna sana reproduzca el dolor irradiado hacia la pierna sintomática es el signo de Lasègue cruzado (straight leg raise cruzado), recomendado por la guía para el diagnóstico de hernia discal lumbar con radiculopatía. A diferencia del Lasègue ipsilateral (sensible pero poco específico), el cruzado es mucho más específico, aunque menos sensible. El signo de Kernig es de irritación meníngea y la maniobra de Valsalva no es la que se describe en el caso.",
+      "pearl": "Lasègue cruzado (dolor irradiado a la pierna afectada al elevar la pierna sana): menos sensible pero más específico que el Lasègue ipsilateral para hernia discal lumbar con radiculopatía.",
+      "trap": "Confundir el Lasègue cruzado con el ipsilateral, o pensar que cualquier signo de elevación de la pierna extendida tiene el mismo valor diagnóstico independientemente de cuál pierna se eleve.",
+      "cita": [
+        {
+          "donde": "NASS, recomendación Grado A",
+          "texto": "Manual muscle testing, sensory testing, supine straight leg raise, Lasegue's sign and crossed Lasegue's sign are recommended for use in diagnosing lumbar disc herniation with radiculopathy."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el Lasègue ipsilateral es el que se obtiene al elevar la pierna sintomática, no la sana; además es sensible pero poco específico, lo contrario de lo que describe el caso.",
+        "Correcta: el dolor irradiado a la pierna sintomática al elevar la pierna sana es el Lasègue cruzado, menos sensible pero más específico para hernia discal lumbar con radiculopatía.",
+        "No: el signo de Kernig evalúa irritación meníngea (resistencia a la extensión de la rodilla con cadera flexionada), no radiculopatía lumbar.",
+        "No: la maniobra descrita es la elevación de la pierna extendida contralateral, no una maniobra de Valsalva."
+      ]
     }
   ],
   "fichas": [

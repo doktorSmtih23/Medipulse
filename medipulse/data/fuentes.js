@@ -191,5 +191,8 @@ const SOURCES = [
   {id:"aan_dem01", t:"Practice Parameter: Diagnosis of Dementia (an evidence-based review), Report of the Quality Standards Subcommittee of the AAN (Knopman DS, DeKosky ST, Cummings JL, et al.)", r:"Neurology, 2001;56:1143-1153", y:2001, k:"guideline", v:"Guía de 2001; sigue siendo la referencia de la AAN sobre neuroimagen estructural en la evaluación inicial de la demencia."},
   {id:"cto_demencias", t:"Manual CTO de Medicina y Cirugía, 14.ª edición: Demencias (cap. 3)", r:"CTO Editorial, 2024", y:2024, k:"book"},
   {id:"eugogo21", t:"The 2021 European Group on Graves' Orbitopathy (EUGOGO) Clinical Practice Guidelines for the Medical Management of Graves' Orbitopathy (Bartalena L, Kahaly GJ, Baldeschi L, et al.)", r:"European Journal of Endocrinology, 2021;185(4):G43-G67", y:2021, k:"guideline", v:"Sigue siendo la guía EUGOGO vigente; no hay una revisión más reciente publicada."},
+  {id:"aaaai_rhin20", t:"Rhinitis 2020: A Practice Parameter Update (Dykewicz MS, Wallace DV, Amrol DJ, et al.)", r:"Journal of Allergy and Clinical Immunology, 2020;146(4):721-767", y:2020, k:"guideline"},
+  {id:"nejm_cll08", t:"Monoclonal B-Cell Lymphocytosis and Chronic Lymphocytic Leukemia (Rawstron AC, Bennett FL, O'Connor SJ, et al.)", r:"The New England Journal of Medicine, 2008;359(6):575-583", y:2008, k:"article"},
+  {id:"nass_lde12", t:"Evidence-Based Clinical Guidelines for Multidisciplinary Spine Care: Diagnosis and Treatment of Lumbar Disc Herniation with Radiculopathy (Kreiner DS, Hwang SW, Easa JE, et al., North American Spine Society)", r:"NASS Clinical Guidelines, 2012", y:2012, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
