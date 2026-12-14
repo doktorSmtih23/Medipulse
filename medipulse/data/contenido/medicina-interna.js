@@ -6768,6 +6768,40 @@ MP_CONTENIDO.agregar({
         "No: la isotretinoína oral no es la primera línea para pápulas y pústulas leves a moderadas de rosácea.",
         "No: los procedimientos con láser no son la primera línea en este fenotipo; además, no reemplazan a la terapia tópica inicial."
       ]
+    },
+    {
+      "id": "mi-c190",
+      "topic": "Reumatología · Autoanticuerpos: interpretación del título de ANA",
+      "difficulty": "residencia",
+      "src": "acr_eular_sle19",
+      "vignette": "Mujer de 26 años consulta por fatiga y artralgias inespecíficas de 2 meses de evolución, sin rash, serositis, alteraciones hematológicas ni otros hallazgos clínicos sugestivos. Se solicitó un ANA que resultó positivo con <span class='hy'>título de 1:40</span>, sin otros autoanticuerpos ni alteraciones de complemento. ¿Cuál es la interpretación más apropiada de este resultado?",
+      "options": [
+        "Es diagnóstico de lupus eritematoso sistémico y debe iniciarse tratamiento",
+        "Un ANA positivo a cualquier título descarta por completo el lupus",
+        "No alcanza el umbral de entrada (≥1:80) y es frecuente en población sana",
+        "Debe iniciarse hidroxicloroquina empírica mientras se completa el estudio"
+      ],
+      "correct": 2,
+      "whyCorrect": "Los criterios de clasificación ACR/EULAR 2019 para lupus usan el ANA como criterio de entrada, exigiendo un título de al menos 1:80 en células HEp-2 (o una prueba equivalente); por debajo de ese umbral no se aplican los criterios aditivos. Además, un título de 1:40 es frecuente en personas sanas, lo que limita aún más su valor diagnóstico aislado.",
+      "pearl": "El ANA es muy sensible pero poco específico: un título de 1:40 es común en población sana y no alcanza el umbral de entrada (≥1:80) de los criterios ACR/EULAR 2019.",
+      "trap": "Tratar cualquier ANA positivo como diagnóstico de lupus (sobreinterpretación), o en el extremo opuesto, asumir que un ANA positivo a cualquier título descarta la enfermedad si es negativo.",
+      "cita": [
+        {
+          "donde": "Aringer M, Costenbader K, Daikh D, et al., 2019 EULAR/ACR Classification Criteria for Systemic Lupus Erythematosus",
+          "texto": "Entry criterion: Antinuclear antibodies (ANA) at a titer of ≥1:80 on HEp-2 cells or an equivalent positive test (ever). If absent, do not classify as SLE. If present, apply additive criteria."
+        },
+        {
+          "donde": "Abbott A, Gilbert AL (UNC Division of Rheumatology, Allergy and Immunology), Decoding the ANA: A Guide to ANA Testing",
+          "texto": "Up to 30% of healthy individuals have a positive ANA of 1:40 or greater."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: un ANA de 1:40 no alcanza el criterio de entrada de los criterios ACR/EULAR 2019.",
+        "No: un ANA positivo a mayor título que 1:40 sí puede ser relevante; no todo título descarta lupus.",
+        "Correcta: 1:40 no alcanza el umbral de entrada y es frecuente en población sana.",
+        "No: no hay indicación de tratar sin cumplir siquiera el criterio de entrada diagnóstico."
+      ]
     }
   ],
   "fichas": [
