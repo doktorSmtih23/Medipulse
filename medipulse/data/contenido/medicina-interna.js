@@ -6648,6 +6648,96 @@ MP_CONTENIDO.agregar({
         "No: el signo de Kernig evalúa irritación meníngea (resistencia a la extensión de la rodilla con cadera flexionada), no radiculopatía lumbar.",
         "No: la maniobra descrita es la elevación de la pierna extendida contralateral, no una maniobra de Valsalva."
       ]
+    },
+    {
+      "id": "mi-c186",
+      "topic": "Sepsis · Antibiótico en sepsis sin choque",
+      "difficulty": "residencia",
+      "src": "ssc26",
+      "vignette": "Hombre de 58 años consulta por fiebre de 38.9°C, taquicardia y disuria de 1 día de evolución. Cumple criterios de sepsis probable por infección urinaria, pero <span class='hy'>la presión arterial es normal y no requiere vasopresores</span>. El residente a cargo plantea completar primero los cultivos antes de iniciar el antibiótico, para no administrarlo \"a ciegas\". ¿Cuál es la conducta recomendada sobre el momento de iniciar el antibiótico?",
+      "options": [
+        "Esperar hasta 3 horas desde el reconocimiento, mientras se completa una evaluación rápida de la causa, como en la sepsis sin choque",
+        "Iniciarlo de inmediato, idealmente dentro de la primera hora del reconocimiento, igual que en el choque séptico",
+        "Diferirlo hasta tener el resultado del urocultivo, para dirigir el antibiótico según el antibiograma",
+        "No hay un tiempo límite definido mientras el paciente se mantenga hemodinámicamente estable"
+      ],
+      "correct": 1,
+      "whyCorrect": "La guía vigente ya no reserva la ventana de 1 hora solo para el choque séptico: en la sepsis probable o definitiva sin choque también se recomienda administrar el antimicrobiano de inmediato, idealmente dentro de la primera hora del reconocimiento. Esperar 3 horas corresponde a la recomendación de una edición anterior de la guía, ya revisada; diferirlo hasta el cultivo o dejarlo sin límite de tiempo retrasa innecesariamente el tratamiento.",
+      "pearl": "SSC vigente: antimicrobiano inmediato, idealmente dentro de la primera hora del reconocimiento, tanto en choque séptico como en sepsis probable o definitiva sin choque.",
+      "trap": "Creer que la ventana de 3 horas (de una edición anterior de la guía) sigue aplicando a la sepsis sin choque, y que solo el choque séptico exige la hora de oro.",
+      "cita": [
+        {
+          "donde": "Recomendación 17 (fuerte, certeza muy baja)",
+          "texto": "For adults with probable or definite sepsis without shock, we “recommend” administering antimicrobial therapy immediately, ideally within 1 hr of recognition."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: esa ventana de 3 horas corresponde a una edición anterior de la guía; la vigente recomienda el antimicrobiano inmediato también en la sepsis sin choque.",
+        "Correcta: tanto en el choque séptico como en la sepsis probable o definitiva sin choque, se recomienda el antimicrobiano de inmediato, idealmente dentro de la primera hora.",
+        "No: esperar el urocultivo retrasa un tratamiento que debe iniciarse de inmediato; el antibiótico empírico no depende del antibiograma para arrancar.",
+        "No: sí existe un tiempo límite recomendado (idealmente la primera hora), independientemente de la estabilidad hemodinámica actual."
+      ]
+    },
+    {
+      "id": "mi-c187",
+      "topic": "Sepsis · Lactato seriado para guiar la reanimación",
+      "difficulty": "residencia",
+      "src": "ssc26",
+      "vignette": "Mujer de 64 años con choque séptico de foco abdominal inicia reanimación con cristaloides y noradrenalina. El lactato sérico inicial es 5.2 mmol/L. Tras alcanzar la meta de presión arterial media, el equipo discute si <span class='hy'>repetir el lactato</span> aporta algo más allá de la primera medición. ¿Cuál es la conducta recomendada?",
+      "options": [
+        "Medir el lactato una sola vez al ingreso; repetirlo no cambia la conducta una vez alcanzada la meta de presión arterial media",
+        "Usar mediciones seriadas de lactato para guiar la reanimación continua mientras persista elevado",
+        "Suspender las mediciones de lactato apenas se inicia el vasopresor, porque deja de reflejar la perfusión tisular",
+        "Reemplazar el lactato por el llenado capilar como única medida de perfusión, sin necesidad de repetir el lactato"
+      ],
+      "correct": 1,
+      "whyCorrect": "En pacientes con choque séptico o sepsis con lactato elevado, se sugiere usar mediciones seriadas de lactato para guiar la reanimación en curso, no solo una medición inicial. Alcanzar la meta de presión arterial media no sustituye el seguimiento del lactato; el llenado capilar es un complemento, no un reemplazo, de las mediciones seriadas de lactato.",
+      "pearl": "Lactato elevado o choque séptico: mediciones seriadas de lactato para guiar la reanimación en curso, no solo la medición inicial.",
+      "trap": "Pensar que alcanzar la meta de presión arterial media ya es suficiente y que el lactato seriado no aporta más información, o que el llenado capilar reemplaza por completo al lactato.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre reanimación guiada por lactato (condicional, certeza baja)",
+          "texto": "For adults with sepsis and elevated lactate or septic shock, we “suggest” using serial lactate measurements to guide resuscitation."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: la guía sugiere mediciones seriadas, no una sola medición al ingreso, para guiar la reanimación en curso.",
+        "Correcta: con lactato elevado o choque séptico, se sugiere repetir el lactato de forma seriada para guiar la reanimación continua.",
+        "No: el lactato sigue aportando información incluso con el vasopresor en marcha; no hay indicación de suspenderlo en ese momento.",
+        "No: el llenado capilar se usa como complemento de otras medidas de perfusión, no como reemplazo de las mediciones seriadas de lactato."
+      ]
+    },
+    {
+      "id": "mi-c188",
+      "topic": "Anafilaxia · Repetición de la epinefrina intramuscular",
+      "difficulty": "residencia",
+      "src": "jaip_anaf26",
+      "vignette": "Niño de 9 años con anafilaxia por alimentos recibe epinefrina intramuscular en cara anterolateral del muslo. A los 6 minutos persiste el estridor y la hipotensión. <span class='hy'>No hay mejoría clínica desde la primera dosis</span>. ¿Cuál es la conducta más apropiada en este momento?",
+      "options": [
+        "Repetir la epinefrina intramuscular ahora; puede repetirse cada 5 a 15 minutos si los síntomas persisten o recurren",
+        "Esperar al menos 20 minutos desde la primera dosis antes de repetir la epinefrina, para evitar arritmias",
+        "Pasar directamente a difenhidramina intravenosa como siguiente paso, sin repetir la epinefrina",
+        "Iniciar de una vez infusión intravenosa continua de epinefrina, sin haber repetido antes la dosis intramuscular"
+      ],
+      "correct": 0,
+      "whyCorrect": "Ante síntomas persistentes o recurrentes de anafilaxia, la epinefrina intramuscular se repite cada 5 a 15 minutos; a los 6 minutos sin mejoría ya es apropiado administrar una segunda dosis. No hay que esperar 20 minutos, los antihistamínicos no sustituyen a la epinefrina como tratamiento de la anafilaxia, y la infusión intravenosa continua se reserva para cuando la vía intramuscular repetida no es suficiente, no como reemplazo de la segunda dosis intramuscular.",
+      "pearl": "Anafilaxia con síntomas persistentes o recurrentes: repetir la epinefrina intramuscular cada 5 a 15 minutos.",
+      "trap": "Esperar más de 15 minutos para repetir la epinefrina, o saltar a antihistamínicos o a infusión intravenosa continua sin haber repetido antes la dosis intramuscular.",
+      "cita": [
+        {
+          "donde": "Dribin TE, Sobolewski B, Campbell RL, et al.",
+          "texto": "IM/IN epinephrine should be administered immediately and repeated every 5 to 15 minutes for persistent or recurrent symptoms."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "Correcta: con síntomas persistentes a los 6 minutos, corresponde repetir la epinefrina intramuscular; puede repetirse cada 5 a 15 minutos.",
+        "No: no es necesario esperar 20 minutos; la epinefrina intramuscular puede repetirse ya desde los 5 minutos si persisten los síntomas.",
+        "No: el antihistamínico no reemplaza a la epinefrina como tratamiento de la anafilaxia que no mejora con la primera dosis.",
+        "No: la infusión intravenosa continua se considera cuando la vía intramuscular repetida no controla el cuadro, no en lugar de repetir la dosis intramuscular."
+      ]
     }
   ],
   "fichas": [

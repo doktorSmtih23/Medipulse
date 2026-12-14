@@ -194,5 +194,6 @@ const SOURCES = [
   {id:"aaaai_rhin20", t:"Rhinitis 2020: A Practice Parameter Update (Dykewicz MS, Wallace DV, Amrol DJ, et al.)", r:"Journal of Allergy and Clinical Immunology, 2020;146(4):721-767", y:2020, k:"guideline"},
   {id:"nejm_cll08", t:"Monoclonal B-Cell Lymphocytosis and Chronic Lymphocytic Leukemia (Rawstron AC, Bennett FL, O'Connor SJ, et al.)", r:"The New England Journal of Medicine, 2008;359(6):575-583", y:2008, k:"article"},
   {id:"nass_lde12", t:"Evidence-Based Clinical Guidelines for Multidisciplinary Spine Care: Diagnosis and Treatment of Lumbar Disc Herniation with Radiculopathy (Kreiner DS, Hwang SW, Easa JE, et al., North American Spine Society)", r:"NASS Clinical Guidelines, 2012", y:2012, k:"guideline"},
+  {id:"jaip_anaf26", t:"Anaphylaxis Clinical Care Pathway: Incorporating Intranasal Epinephrine (Adrenaline) (Dribin TE, Sobolewski B, Campbell RL, et al.)", r:"The Journal of Allergy and Clinical Immunology: In Practice, 2026", y:2026, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));

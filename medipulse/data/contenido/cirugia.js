@@ -530,7 +530,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c11",
-      "topic": "Abdomen agudo · Apendicitis no complicada",
+      "topic": "Abdomen Agudo · Apendicitis no complicada",
       "difficulty": "basica",
       "src": "udea_cir25",
       "vignette": "Mujer de 25 años operada por apendicitis aguda. En la apendicectomía laparoscópica se encuentra un <span class='hy'>apéndice inflamado sin perforación ni peritonitis</span>. Recibió la profilaxis antes de la cirugía. ¿Qué antibiótico indicas después?",
