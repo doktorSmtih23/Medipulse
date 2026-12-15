@@ -39,7 +39,8 @@ const opt = (v, l, sel) => `<option value="${esc(v)}" ${sel ? "selected" : ""}>$
 const MODOS_PRAC = [
   {k: "azar", t: `${ICONO_DADO}Al azar`, d: "La app mezcla las especialidades y pone primero lo que no has visto y lo que toca repasar."},
   {k: "vuln", t: `${ICONO_DIANA}Mis vulnerabilidades`, d: "Lo que más te cuesta según tu rendimiento: tipo de pregunta, especialidad y casos que fallas."},
-  {k: "filtros", t: `${ICONO_FILTRO}Con mis filtros`, d: "Tú eliges las fuentes, los tipos de pregunta, el tema y el estado."}
+  {k: "filtros", t: `${ICONO_FILTRO}Con mis filtros`, d: "Tú eliges las fuentes, los tipos de pregunta, el tema y el estado."},
+  {k: "propias", t: `${ICONO_LAPIZ}Mis preguntas propias`, d: "Solo las que creaste o importaste tú, con el mismo repaso espaciado que el resto del banco."}
 ];
 const PRAC_MAX = 100;
 const prac = () => { const P = S.prac || (S.prac = {specs: [], modo: "azar", n: 20, examen: false}); P.tipos = P.tipos || []; P.fuentes = P.fuentes || []; P.niveles = P.niveles || []; return P; };
@@ -89,11 +90,11 @@ const specsSel = () => prac().specs.filter(s => ESPS().includes(s));
 function empezarPractica(pool, n, modo, examen, rd){
   let qs;
   if (modo === "vuln") qs = elegirVulnerables(pool, n, rd);
-  else if (modo === "azar") qs = elegirAlAzar(pool, n);
+  else if (modo === "azar" || modo === "propias") qs = elegirAlAzar(pool, n);
   else qs = mezclarPorTipo(shuffle(pool), prac().tipos).slice(0, n);
   if (!qs.length) return toast("No hay casos con esa selección.");
   const sp = specsSel(), donde = sp.length && sp.length < ESPS().length ? sp.join(" · ") : "Todas las especialidades";
-  const nombre = (modo === "vuln" ? "Mis vulnerabilidades" : modo === "azar" ? "Al azar" : "Con mis filtros") + " · " + donde;
+  const nombre = (modo === "vuln" ? "Mis vulnerabilidades" : modo === "azar" ? "Al azar" : modo === "propias" ? "Mis preguntas propias" : "Con mis filtros") + " · " + donde;
   const items = qs.map(q => ({t: "q", id: q.id}));
   if (examen) startSession({label: "Simulacro", tag: "fire", stages: [{name: nombre, items, exam: true, limit: items.length * 72}]});
   else startSession({label: modo === "vuln" ? "Vulnerabilidades" : "Práctica", tag: "norm", stages: [{name: nombre, items}]});
@@ -104,14 +105,15 @@ function renderBanco(){
   const enSpec = q => !sp.length || sp.includes(q.specialty), enTipo = q => !tipos.length || tipos.includes(qKind(q));
   const enFuente = q => !fuentes.length || fuentes.includes(fuenteDe(q).id), enNivel = q => !niveles.length || niveles.includes(nivelCaso(q));
   const enEst = q => qSt === "fail" ? isFail(q) : qSt === "new" ? !S.srs["q"+q.id] : qSt === "due" ? isDue("q"+q.id) : true;
-  const base = QUESTIONS.filter(q => enSpec(q) && enTipo(q) && enFuente(q) && enNivel(q) && qCoincide(q, txt));
+  const base = QUESTIONS_BANCO.filter(q => enSpec(q) && enTipo(q) && enFuente(q) && enNivel(q) && qCoincide(q, txt));
   const nFail = base.filter(isFail).length, nNew = base.filter(q => !S.srs["q"+q.id]).length, nDue = base.filter(q => isDue("q"+q.id)).length;
   if (qSt === "due" && !nDue) qSt = "all";
   const pool = base.filter(enEst);
-  const deSpecs = QUESTIONS.filter(enSpec);
+  const deSpecs = QUESTIONS_BANCO.filter(enSpec);
+  const propiasPool = QUESTIONS.filter(q => esPropia(q) && enSpec(q));
   const rd = rendimiento(sp);
   const vpool = P.modo === "vuln" ? vulnPool(deSpecs, rd) : [];
-  const fuente = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : deSpecs;
+  const fuente = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : P.modo === "propias" ? propiasPool : deSpecs;
   // Antes del diagnóstico: 10 casos libres al día, sin simulacro ni vulnerabilidades (diagnostico.js).
   const hecho = diagHecho(), libres = hecho ? PRAC_MAX : Math.max(0, DIAG_LIBRES_DIA - diagLibresHoy());
   if (!hecho) P.examen = false;
@@ -125,7 +127,8 @@ function renderBanco(){
     <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
       return `<button class="chip2${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" ${c ? "" : "disabled"}>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
-    <div class="seg seg3" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
+    <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
+    ${P.modo === "propias" && !propiasPool.length ? `<p class="xs muted" style="margin-top:8px">Aún no has creado ni importado preguntas propias. Puedes hacerlo desde «Explorar el banco» o el Taller.</p>` : ""}
     ${P.modo === "vuln" ? (hecho ? `<div class="vulnbox stack" id="qVuln">${vulnHTML(sp)}</div>` : `<div style="margin-top:10px" id="qVulnCand">${diagCandadoHTML("«Mis vulnerabilidades»")}</div>`) : ""}
     ${P.modo === "filtros" ? `<div class="filtrosbox stack">
       <input type="search" id="qQuery" placeholder="Tema: TEP, Kawasaki, NNT…" aria-label="Buscar casos por tema">
@@ -143,11 +146,11 @@ function renderBanco(){
     <div class="row" style="margin-top:12px;gap:8px;align-items:flex-end">
       <label class="fld cantidad"><span>Cantidad de casos</span><input type="number" id="qN" min="1" max="${max}" value="${n}" inputmode="numeric"></label>
       <div class="chips" id="qNs">${[10, 20, 60, 100].filter(x => x < max).map(x => `<button class="chip2${n === x ? " on" : ""}" data-n="${x}">${x}</button>`).join("")}<button class="chip2${n === max ? " on" : ""}" data-n="${max}">${max === PRAC_MAX ? "100 (máximo)" : `Todos (${max})`}</button></div></div>
-    <p class="xs muted" style="margin:4px 0 0" id="qDisp">${fuente.length} caso${fuente.length === 1 ? "" : "s"} ${P.modo === "vuln" ? `de tus vulnerabilidades` : `disponible${fuente.length === 1 ? "" : "s"} con esta selección`} · máximo ${PRAC_MAX} por práctica.</p>
+    <p class="xs muted" style="margin:4px 0 0" id="qDisp">${fuente.length} caso${fuente.length === 1 ? "" : "s"} ${P.modo === "vuln" ? `de tus vulnerabilidades` : P.modo === "propias" ? `creado${fuente.length === 1 ? "" : "s"} o importado${fuente.length === 1 ? "" : "s"} por ti` : `disponible${fuente.length === 1 ? "" : "s"} con esta selección`} · máximo ${PRAC_MAX} por práctica.</p>
     ${hecho ? "" : `<p class="xs muted" style="margin:8px 0 0" id="qLibres">${libres ? `Antes del diagnóstico tienes <b>${libres} caso${libres === 1 ? "" : "s"} libre${libres === 1 ? "" : "s"}</b> hoy.` : ""} 🔒 El modo examen (simulacro) se abre con tu diagnóstico.</p>${libres ? "" : `<div style="margin-top:8px" id="qCand">${diagCandadoHTML("Seguir practicando hoy")}</div>`}`}
     <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${hecho ? "" : "hidden"}><input type="checkbox" id="qExam" ${P.examen ? "checked" : ""}><span class="small"><b>${ICONO_RELOJ}Modo examen</b><br><span class="xs muted">Con tiempo (~72 s por caso) y sin explicaciones hasta el final. Al elegir cada respuesta marcas si la respondiste seguro, dudando o al azar, sin saber si acertaste.${n >= 40 ? " Con " + n + " casos ya es un simulacro." : ""}</span></span></label>
     <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${P.examen && hecho ? "hidden" : ""}><input type="checkbox" id="qConf" ${confPractica() ? "checked" : ""}><span class="small"><b>${ICONO_DIANA}Marcar mi confianza</b><br><span class="xs muted">Antes de ver la respuesta: seguro, dudé, al azar o no lo sabía. Lo que aciertes sin seguridad vuelve mañana a tu repaso, con lo que fallaste.</span></span></label>
-    <button class="btn primary block" id="pr10" style="margin-top:12px" ${fuente.length ? "" : "disabled"}>${P.examen ? "⏱️ Empezar simulacro" : P.modo === "vuln" ? "🎯 Practicar mis vulnerabilidades" : "Empezar"} · ${n} caso${n === 1 ? "" : "s"}${P.examen ? ` · ${fmt(n * 72)}` : ""}</button>
+    <button class="btn primary block" id="pr10" style="margin-top:12px" ${fuente.length ? "" : "disabled"}>${P.examen ? "⏱️ Empezar simulacro" : P.modo === "vuln" ? "🎯 Practicar mis vulnerabilidades" : P.modo === "propias" ? "📝 Practicar mis preguntas" : "Empezar"} · ${n} caso${n === 1 ? "" : "s"}${P.examen ? ` · ${fmt(n * 72)}` : ""}</button>
     <div class="grid3" style="margin-top:12px">
       <div class="kpi"><b>${deSpecs.length}</b><span>casos</span></div>
       <div class="kpi"><b>${seen}</b><span>vistos</span></div>
@@ -202,7 +205,7 @@ function renderBanco(){
 
   // Lista por especialidad: sin tema ni fuente, para no dar pistas antes de responder.
   // La lista sigue lo elegido arriba: con «Con mis filtros», solo esos casos; si no, los de las especialidades.
-  const lista = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : deSpecs, busca = P.modo === "filtros" && !!txt;
+  const lista = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : P.modo === "propias" ? propiasPool : deSpecs, busca = P.modo === "filtros" && !!txt;
   const grupos = ESPS().map(s => [s, lista.filter(q => q.specialty === s)]).filter(([, qs]) => qs.length);
   const abierto = busca;   // plegadas salvo que se esté buscando
   if (busca) PLEG.bqlista = true;

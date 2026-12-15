@@ -343,7 +343,7 @@ function rcArmar(perfiles, n, sug){
   sug.sin.forEach(s => delete areas[s]);
   sug.tipos.forEach(k => tipos[k] = (tipos[k] || 1) * 2);
   // Solo áreas que tienen casos en tu banco; lo demás se reparte entre las que sí.
-  const sinCasos = Object.keys(areas).filter(a => !QUESTIONS.some(q => q.specialty === a));
+  const sinCasos = Object.keys(areas).filter(a => !QUESTIONS_BANCO.some(q => q.specialty === a));
   if (sinCasos.length) notas.push(`Tu banco no tiene casos de ${sinCasos.join(", ")}: esa parte se repartió entre las demás áreas.`);
   sinCasos.forEach(a => delete areas[a]);
   const cupo = rcRepartir(areas, n), cupoT = rcRepartir(tipos, n), quiereCaso = sug.casos ? 1 : tot ? casos / tot : .5;
@@ -354,10 +354,10 @@ function rcArmar(perfiles, n, sug){
   const tomar = (pool, k) => pool.filter(q => !usados.has(q.id)).map(q => [puntos(q), q]).sort((a, b) => b[0] - a[0]).slice(0, k).forEach(([, q]) => {
     usados.add(q.id); items.push(q); cupoT[qKind(q)] = (cupoT[qKind(q)] || 0) - 1; });
   Object.entries(cupo).sort((a, b) => b[1] - a[1]).forEach(([a, k]) => {
-    const pool = QUESTIONS.filter(q => q.specialty === a), antes = items.length; tomar(pool, k);
+    const pool = QUESTIONS_BANCO.filter(q => q.specialty === a), antes = items.length; tomar(pool, k);
     if (items.length - antes < k) notas.push(`De ${a} tu banco solo tenía ${items.length - antes} de ${k}: completé con otras áreas.`); });
-  if (items.length < n) tomar(QUESTIONS.filter(q => Object.keys(areas).includes(q.specialty)), n - items.length);
-  if (items.length < n) tomar(QUESTIONS, n - items.length);
+  if (items.length < n) tomar(QUESTIONS_BANCO.filter(q => Object.keys(areas).includes(q.specialty)), n - items.length);
+  if (items.length < n) tomar(QUESTIONS_BANCO, n - items.length);
   return {items: shuffle(items), notas};
 }
 
@@ -398,7 +398,7 @@ function rcRepetidos(univ){
   return {anios: anios.sort(), temas};
 }
 // Casos del banco de esos temas.
-const rcCasosDeTema = k => { const re = (RC_TEMAS.find(x => x[0] === k) || [])[1]; return re ? QUESTIONS.filter(q => re.test(rcNorm(rcTextoCaso(q)))) : []; };
+const rcCasosDeTema = k => { const re = (RC_TEMAS.find(x => x[0] === k) || [])[1]; return re ? QUESTIONS_BANCO.filter(q => re.test(rcNorm(rcTextoCaso(q)))) : []; };
 function rcCasosDeTemas(temas, n){
   const ids = new Set(); temas.forEach(([k]) => rcCasosDeTema(k).forEach(q => ids.add(q)));
   return shuffle([...ids]).slice(0, n);

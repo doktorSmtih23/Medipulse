@@ -24,9 +24,18 @@ try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.
   if (S.prac && Array.isArray(S.prac.specs)) S.prac.specs = S.prac.specs.map(c); }
 // Aplica las correcciones (S.over) a los ítems incluidos y quita los archivados (S.hidden).
 let HYS = [];
+// QUESTIONS_BANCO: solo el banco oficial, sin lo creado o importado por el usuario (S.userQ). Lo que la
+// app PROPONE sola (Hoy, Núcleo, Practicar al azar/filtros/vulnerabilidades, simulacro, diagnóstico,
+// reconstrucciones, Sesión de estudio) arma su pool desde aquí; lo que el usuario GESTIONA (Explorar el
+// banco, Editar un caso, Fuentes, Progreso) sigue usando QUESTIONS completo.
+let QUESTIONS_BANCO = [];
+let PROPIAS_IDS = new Set();
+const esPropia = q => PROPIAS_IDS.has(String(q.id));
 function rebuild(){
   const ov = (k,x) => S.over[k+x.id] ? Object.assign({}, x, S.over[k+x.id], {updated: S.over[k+x.id].upd}) : x;
   QUESTIONS = [...BUILTIN_Q.map(q=>ov("q",q)), ...S.userQ].filter(q=>!S.hidden["q"+q.id]);
+  PROPIAS_IDS = new Set(S.userQ.map(q=>String(q.id)));
+  QUESTIONS_BANCO = QUESTIONS.filter(q=>!esPropia(q));
   FLASH = [...BUILTIN_F.map(c=>ov("c",c)), ...S.userC].filter(c=>!S.hidden["c"+c.id]);
   HYS = [...HY_CARDS.map(h=>ov("h",h)), ...(S.userH || [])].filter(h=>!S.hidden["h"+h.id]);
 }
@@ -144,7 +153,7 @@ const cById = id => FLASH.find(c=>String(c.id)===String(id));
 
 // Arma una cola: primero lo vencido, luego lo no visto (priorizando un tema), luego lo más débil.
 function pickQuestions(n, {spec=null, preferSpec=null}={}){
-  let pool = QUESTIONS.filter(q=>!spec || q.specialty===spec);
+  let pool = QUESTIONS_BANCO.filter(q=>!spec || q.specialty===spec);
   const due = pool.filter(q=>isDue("q"+q.id));
   const unseen = shuffle(pool.filter(q=>!S.srs["q"+q.id]));
   const fk = focusOf().k, fit = q => fk !== "mixto" && qKind(q) === fk;

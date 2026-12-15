@@ -32,7 +32,7 @@ function diagSeleccion(){
     // Temas variados: primero un caso de cada tema y solo después los repetidos, para que un tema con
     // muchos casos (p. ej. Kawasaki) no llene el área.
     const tema = diagTema;
-    const vistos = {}, pool = shuffle(QUESTIONS.filter(q => q.specialty === sp && !S.hidden["q" + q.id]))
+    const vistos = {}, pool = shuffle(QUESTIONS_BANCO.filter(q => q.specialty === sp && !S.hidden["q" + q.id]))
       .map(q => ({q, n: vistos[tema(q)] = (vistos[tema(q)] || 0) + 1})).sort((x, y) => x.n - y.n).map(x => x.q);
     const elegidos = [], usados = new Set();
     // Toma «n» casos que cumplan «ok», prefiriendo temas que aún no están en el área.
@@ -306,7 +306,7 @@ function diagFaltan(){
 function diagFocoHoy(){
   const P = diagPerfil(); if (!P || !(S.diag.p1 && S.diag.p1.fin) || !P.areas.length) return null;
   const area = P.areas[0], tipo = P.tipos[0] || "conducta";
-  const pool = QUESTIONS.filter(q => q.specialty === area && !S.hidden["q" + q.id]);
+  const pool = QUESTIONS_BANCO.filter(q => q.specialty === area && !S.hidden["q" + q.id]);
   const delTipo = pool.filter(q => qKind(q) === tipo);
   const orden = qs => qs.slice().sort((a, b) => (isDue("q" + a.id) ? -2 : !S.srs["q" + a.id] ? -1 : isFail(a) ? 0 : 1) - (isDue("q" + b.id) ? -2 : !S.srs["q" + b.id] ? -1 : isFail(b) ? 0 : 1));
   const qs = orden(delTipo).concat(orden(pool.filter(q => !delTipo.includes(q)))).slice(0, 10);

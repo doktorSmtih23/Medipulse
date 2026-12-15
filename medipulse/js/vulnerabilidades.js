@@ -188,7 +188,7 @@ function refuerzoPendiente(){
     if (r.ok || r.d < desde || (r.ex && diag.has(r.id))) return; const q = qById(r.id); if (!q) return;
     const k = q.specialty + "|" + qKind(q); if (r.d > (hecho[k] || 0)) fallos[k] = (fallos[k] || 0) + 1; });
   const top = Object.entries(fallos).filter(([, n]) => n >= REF_FALLOS).sort((a, b) => b[1] - a[1])[0]; if (!top) return null;
-  const [spec, tipo] = top[0].split("|"), pool = QUESTIONS.filter(q => q.specialty === spec && qKind(q) === tipo);
+  const [spec, tipo] = top[0].split("|"), pool = QUESTIONS_BANCO.filter(q => q.specialty === spec && qKind(q) === tipo);
   const visto = q => !!S.srs["q" + q.id];
   const qs = [...shuffle(pool.filter(q => !visto(q))), ...shuffle(pool.filter(q => visto(q) && !isFail(q))), ...shuffle(pool.filter(isFail))].slice(0, REF_N);
   if (!qs.length) return null;

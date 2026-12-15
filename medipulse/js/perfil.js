@@ -47,7 +47,7 @@ const pct = x => x.n >= 3 ? Math.round(x.ok / x.n * 100) : null;
 // Ítems para practicar el enfoque: primero lo vencido y lo no visto. «Datos duros» practica con fichas HY.
 function focusItems(n){
   const k = focusOf().k; if (k === "mixto") return [];
-  const qs = shuffle(QUESTIONS.filter(q => qKind(q) === k)).sort((a, b) => (isDue("q"+b.id) - isDue("q"+a.id)) || (!S.srs["q"+b.id]) - (!S.srs["q"+a.id]));
+  const qs = shuffle(QUESTIONS_BANCO.filter(q => qKind(q) === k)).sort((a, b) => (isDue("q"+b.id) - isDue("q"+a.id)) || (!S.srs["q"+b.id]) - (!S.srs["q"+a.id]));
   if (k === "datos") return [...qs.slice(0, 2).map(q => ({t: "q", id: q.id})), ...pickHY(n)];
   return qs.slice(0, n).map(q => ({t: "q", id: q.id}));
 }

@@ -109,7 +109,8 @@ test("lo importado lleva el rótulo «Importada por el usuario» en la pregunta 
   await expect(page.locator("#sessBody .origen")).toContainText("Importada por el usuario");
   await page.click("#quitBtn"); await page.click("nav [data-go=banco]");
   await page.evaluate(() => { PLEG.bqlista = true; PLEG["bq_Pediatría"] = true; });
-  await page.click('#qSpecs [data-sp="Pediatría"]');
+  // Por defecto («Al azar») lo importado no entra: hay que elegir «Mis preguntas propias» para verlo.
+  await page.click('#qModo [data-modo="propias"]');
   await expect(page.locator("#qList .origen").first()).toContainText("Importada por el usuario");
 });
 

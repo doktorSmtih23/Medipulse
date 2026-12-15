@@ -118,12 +118,11 @@ const perlaEst = () => S.perlas || (S.perlas = {vista: {}, sabe: {}, hoy: null})
 function perlaMotivo(q){
   const k = "q" + q.id, r = S.srs[k];
   if (r && (r.last === 0 || isDue(k))) return {n: 0, t: r.last === 0 ? "De un caso que fallaste" : "De un caso que toca repasar"};
-  if (S.userQ.some(x => String(x.id) === String(q.id))) return {n: 1, t: "De tu propio contenido"};
-  return {n: 2, t: ""};
+  return {n: 1, t: ""};
 }
 function elegirPerla(){
   const E = perlaEst(), ahora = Date.now(), dia = todayKey();
-  const pool = QUESTIONS.filter(q => q.pearl && !S.hidden["q" + q.id]);
+  const pool = QUESTIONS_BANCO.filter(q => q.pearl && !S.hidden["q" + q.id]);
   if (!pool.length) return null;
   if (E.hoy && E.hoy.dia === dia) { const q = pool.find(x => String(x.id) === String(E.hoy.id)); if (q) return q; }
   const libre = q => !(ahora - (E.vista[q.id] || 0) < PERLA_VISTA) && !(ahora - (E.sabe[q.id] || 0) < PERLA_SABE);
@@ -202,7 +201,7 @@ function relPregunta(){
   const dia = todayKey();
   if (relHoy && relHoy.dia === dia) { const q = qById(relHoy.id); if (q) return q; }
   const corta = q => !S.hidden["q" + q.id] && q.vignette && q.vignette.length < 420 && q.options.every(o => o.length < 90);
-  const pool = QUESTIONS.filter(corta), nuevos = pool.filter(q => !S.srs["q" + q.id]), base = nuevos.length ? nuevos : pool;
+  const pool = QUESTIONS_BANCO.filter(corta), nuevos = pool.filter(q => !S.srs["q" + q.id]), base = nuevos.length ? nuevos : pool;
   if (!base.length) return null;
   const q = base[[...dia].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 1e9, 7) % base.length];
   relHoy = {dia, id: String(q.id), o: null};

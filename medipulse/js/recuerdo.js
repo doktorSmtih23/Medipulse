@@ -26,8 +26,12 @@ function recuerdoPerlaHTML(perla, cifras, abierta){
   let html = "", k = 0;
   cifras.forEach((c, j) => {
     html += esc(perla.slice(k, c.i));
-    html += abierta ? `<b class="rc-cifra ${recuerdoNum(sess.recCifras && sess.recCifras[j]) === recuerdoNum(c.v) ? "ok" : "mal"}">${esc(c.v)}</b>`
-      : `<input class="rc-hueco" data-hueco="${j}" inputmode="decimal" aria-label="Cifra ${j + 1}" size="${Math.max(2, c.v.length)}">`;
+    if (abierta) {
+      const tuya = sess.recCifras && sess.recCifras[j], bien = recuerdoNum(tuya) === recuerdoNum(c.v);
+      // Lo rojo es siempre lo QUE ESCRIBISTE (tachado); la correcta va siempre en verde, para no confundirlas.
+      html += bien ? `<b class="rc-cifra ok">${esc(c.v)}</b>`
+        : `<s class="rc-cifra mal">${esc(tuya || "—")}</s> <b class="rc-cifra ok">${esc(c.v)}</b>`;
+    } else html += `<input class="rc-hueco" data-hueco="${j}" inputmode="decimal" aria-label="Cifra ${j + 1}" size="${Math.max(2, c.v.length)}">`;
     k = c.i + c.v.length;
   });
   return html + esc(perla.slice(k));
@@ -70,7 +74,7 @@ function mostrarRecuerdo(q, cifras){
   const bien = cifras.filter((c, j) => recuerdoNum(sess.recCifras[j]) === recuerdoNum(c.v)).length;
   $("#recTxt").readOnly = true; $("#recVer").remove();
   if (cifras.length) document.querySelector("#sessBody .rc-perla").innerHTML = recuerdoPerlaHTML(q.pearl, cifras, true)
-    + `<div class="xs muted" style="margin-top:4px">Cifras: ${bien} de ${cifras.length}${bien < cifras.length ? ` (escribiste ${sess.recCifras.map(v => esc(v || "—")).join(", ")})` : ""}.</div>`;
+    + `<div class="xs muted" style="margin-top:4px">Cifras: ${bien} de ${cifras.length}${bien < cifras.length ? ` · tachado lo que escribiste, en verde la correcta` : ""}.</div>`;
   const ia = getKey() ? `<div class="row" style="gap:8px;margin-top:8px;align-items:center"><button class="btn sm" id="recIA" ${sess.recTxt ? "" : "disabled"}>${ICONO_IA}Que la IA corrija lo que escribí</button><span class="xs muted">${esc(aiEstimateLine(1500 + sess.recTxt.length, {light: true, outTokens: 400}))}</span></div><div id="recIABox"></div>` : "";
   $("#recFb").innerHTML = `<div class="stack" style="margin-top:12px">
       <div class="fb ok"><h4>Respuesta: ${esc(q.options[q.correct])}</h4>${esc(q.whyCorrect)}</div>
