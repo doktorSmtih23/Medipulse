@@ -857,7 +857,7 @@ MP_CONTENIDO.agregar({
       "src": "minsalud_tox_ofidico",
       "vignette": "Hombre de 32 años, con peso corporal elevado, es mordido en el pie por una serpiente del género Bothrops. A las pocas horas presenta edema progresivo del miembro con hemorragia local y <span class='hy'>tiempos de coagulación aumentados en un 50%</span> (envenenamiento sistémico moderado). Un interno propone calcular la dosis de suero antiofídico en mg/kg, como con cualquier otro fármaco. ¿Es correcta esta conducta?",
       "options": [
-        "Sí, la dosis de antiveneno siempre se calcula por mg/kg según el peso del paciente",
+        "Sí, la dosis de antiveneno se calcula por mg/kg según el peso del paciente",
         "No, primero debe administrarse la dosis máxima sin importar la gravedad del cuadro",
         "No: la dosis se determina según la gravedad del envenenamiento, no según el peso",
         "Sí, pero solo si el paciente pesa más de 80 kg"
