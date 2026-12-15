@@ -124,8 +124,8 @@ function renderBanco(){
   // ---- Arma tu práctica ----
   $("#qInfo").innerHTML = `<h3 style="font-size:16px">Arma tu práctica</h3>
     <div class="xs muted" style="margin:4px 0 6px">Especialidades (elige una o varias)</div>
-    <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
-      return `<button class="chip2${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" ${c ? "" : "disabled"}>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
+    <div class="chips chips-scroll" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
+      return `<button class="chip2${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" ${c ? "" : "disabled"}><span class="dot" style="background:${SPEC_COLOR[s]}"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
     <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
     ${P.modo === "propias" && !propiasPool.length ? `<p class="xs muted" style="margin-top:8px">Aún no has creado ni importado preguntas propias. Puedes hacerlo desde «Explorar el banco» o el Taller.</p>` : ""}
@@ -150,11 +150,12 @@ function renderBanco(){
     ${hecho ? "" : `<p class="xs muted" style="margin:8px 0 0" id="qLibres">${libres ? `Antes del diagnóstico tienes <b>${libres} caso${libres === 1 ? "" : "s"} libre${libres === 1 ? "" : "s"}</b> hoy.` : ""} 🔒 El modo examen (simulacro) se abre con tu diagnóstico.</p>${libres ? "" : `<div style="margin-top:8px" id="qCand">${diagCandadoHTML("Seguir practicando hoy")}</div>`}`}
     <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${hecho ? "" : "hidden"}><input type="checkbox" id="qExam" ${P.examen ? "checked" : ""}><span class="small"><b>${ICONO_RELOJ}Modo examen</b><br><span class="xs muted">Con tiempo (~72 s por caso) y sin explicaciones hasta el final. Al elegir cada respuesta marcas si la respondiste seguro, dudando o al azar, sin saber si acertaste.${n >= 40 ? " Con " + n + " casos ya es un simulacro." : ""}</span></span></label>
     <label class="row check" style="margin-top:10px;gap:8px;align-items:flex-start" ${P.examen && hecho ? "hidden" : ""}><input type="checkbox" id="qConf" ${confPractica() ? "checked" : ""}><span class="small"><b>${ICONO_DIANA}Marcar mi confianza</b><br><span class="xs muted">Antes de ver la respuesta: seguro, dudé, al azar o no lo sabía. Lo que aciertes sin seguridad vuelve mañana a tu repaso, con lo que fallaste.</span></span></label>
-    <button class="btn primary block" id="pr10" style="margin-top:12px" ${fuente.length ? "" : "disabled"}>${P.examen ? "⏱️ Empezar simulacro" : P.modo === "vuln" ? "🎯 Practicar mis vulnerabilidades" : P.modo === "propias" ? "📝 Practicar mis preguntas" : "Empezar"} · ${n} caso${n === 1 ? "" : "s"}${P.examen ? ` · ${fmt(n * 72)}` : ""}</button>
-    <div class="grid3" style="margin-top:12px">
-      <div class="kpi"><b>${deSpecs.length}</b><span>casos</span></div>
-      <div class="kpi"><b>${seen}</b><span>vistos</span></div>
-      <div class="kpi"><b>${rd.general.n ? Math.round(rd.general.ok / rd.general.n * 100) + "%" : "—"}</b><span>aciertos</span></div></div>
+    <div class="pracbar" style="margin-top:12px">
+      <div class="pracstats">
+        <span><b>${deSpecs.length}</b>casos</span>
+        <span><b>${seen}</b>vistos</span>
+        <span><b>${rd.general.n ? Math.round(rd.general.ok / rd.general.n * 100) + "%" : "—"}</b>aciertos</span></div>
+      <button class="btn primary block" id="pr10" ${fuente.length ? "" : "disabled"}>${P.examen ? "⏱️ Empezar simulacro" : P.modo === "vuln" ? "🎯 Practicar mis vulnerabilidades" : P.modo === "propias" ? "📝 Practicar mis preguntas" : "Empezar"} · ${n} caso${n === 1 ? "" : "s"}${P.examen ? ` · ${fmt(n * 72)}` : ""}</button></div>
     ${S.sims.length ? plegable("simhist", `<b>⏱️ Tus simulacros</b> <span class="xs muted">${S.sims.length}</span>`, S.sims.slice(-15).reverse().map(x => { const p = Math.round(x.ok / x.n * 100);
       return `<div class="row small" style="margin-top:8px"><span class="muted">${new Date(x.d).toLocaleDateString("es", {day: "numeric", month: "short"})}</span><div class="spacer"></div><span>${x.ok}/${x.n}</span><b style="width:48px;text-align:right;color:${p >= 70 ? "var(--ok)" : p >= 50 ? "var(--warn)" : "var(--bad)"}">${p}%</b></div>`; }).join("")) : ""}
     <button class="btn ghost block" data-go="new" style="margin-top:10px">➕ Crear pregunta o ficha high-yield</button>`;
