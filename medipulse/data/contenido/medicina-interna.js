@@ -7222,6 +7222,126 @@ MP_CONTENIDO.agregar({
             "Correcta: se prefiere la eritromicina en lugar de las tetraciclinas en niños menores de 8 años.",
             "No: ninguna tetraciclina es apropiada en este niño; la contraindicación es por la edad, no por la dosis."
       ]
+    },
+    {
+      "id": "mi-c205",
+      "topic": "Dermatología · Rosácea fulminans (pioderma facial)",
+      "difficulty": "residencia",
+      "src": "git_rosfulm16",
+      "vignette": "Mujer joven consulta por aparición súbita, en pocos días, de nódulos faciales grandes y confluentes con pústulas, sin comedones ni signos sistémicos. <span class='hy'>El cuadro inició hace pocos días, sin antecedente de acné previo</span>. ¿Cuál es el manejo recomendado?",
+      "options": [
+            "Isotretinoína oral asociada a un curso corto de corticoide sistémico y tópico",
+            "Doxiciclina oral como monoterapia prolongada",
+            "Corticoide tópico de alta potencia en monoterapia",
+            "Observación expectante, ya que remite espontáneamente sin tratamiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "La rosácea fulminans (antes llamada pioderma facial) es una forma aguda y dramática de rosácea, de inicio súbito en mujeres jóvenes, sin comedones y sin síntomas sistémicos. El tratamiento recomendado es isotretinoína oral asociada a un curso corto de corticoide sistémico y tópico.",
+      "pearl": "Rosácea fulminans: nódulos faciales súbitos sin comedones en mujer joven → isotretinoína oral + curso corto de corticoide sistémico y tópico.",
+      "trap": "Pensar que, por tratarse de una erupción pustulosa aguda, un corticoide tópico solo o la doxiciclina en monoterapia bastan, sin la isotretinoína que es la base del manejo recomendado.",
+      "cita": [
+            {
+                  "donde": "Mantovani L, Zauli S, Virgili A, Bettoli V.",
+                  "texto": "Oral isotretinoin associated with a short course of systemic and topical corticosteroids represent the recommended treatment."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: la isotretinoína oral con un curso corto de corticoide sistémico y tópico es el manejo recomendado en rosácea fulminans.",
+            "No: la doxiciclina en monoterapia prolongada no es el manejo recomendado para este cuadro agudo.",
+            "No: el corticoide tópico solo, sin isotretinoína, no es el manejo recomendado.",
+            "No: la rosácea fulminans requiere tratamiento activo; la observación expectante no es la conducta recomendada."
+      ]
+    },
+    {
+      "id": "mi-c206",
+      "topic": "Dermatología · Rosácea en el embarazo",
+      "difficulty": "residencia",
+      "src": "doj_rosembz21",
+      "vignette": "Gestante con rosácea papulopustular leve-moderada requiere tratamiento tópico. <span class='hy'>Está embarazada actualmente</span>. Entre ivermectina tópica y metronidazol tópico, ¿cuál es la opción más apropiada?",
+      "options": [
+            "Ivermectina tópica, por ser más eficaz que el metronidazol tópico",
+            "Ninguna de las dos, ya que ambas están formalmente contraindicadas en el embarazo",
+            "Isotretinoína oral en dosis bajas, por su perfil de seguridad",
+            "Metronidazol tópico, dado el perfil de seguridad más favorable en el embarazo"
+      ],
+      "correct": 3,
+      "whyCorrect": "Aunque la ivermectina tópica es más eficaz que el metronidazol tópico para la rosácea, tiene una categoría de embarazo más preocupante. El metronidazol tópico tiene un perfil de seguridad más favorable para su uso durante la gestación.",
+      "pearl": "Rosácea en el embarazo: entre ivermectina y metronidazol tópicos, se prefiere el metronidazol por su categoría de embarazo más favorable, aunque sea menos eficaz.",
+      "trap": "Asumir que la opción tópica más eficaz en general (ivermectina) es también la más apropiada en el embarazo, ignorando su categoría de embarazo más preocupante.",
+      "cita": [
+            {
+                  "donde": "Gomolin T, Cline A, Pereira F.",
+                  "texto": "Topical ivermectin was more effective than metronidazole, but has a more concerning pregnancy category."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: la ivermectina tópica, pese a ser más eficaz, tiene una categoría de embarazo más preocupante.",
+            "No: el metronidazol tópico sí es una opción con perfil de seguridad más favorable en el embarazo.",
+            "No: la isotretinoína oral está contraindicada en el embarazo por teratogenicidad.",
+            "Correcta: el metronidazol tópico tiene un perfil de seguridad más favorable que la ivermectina tópica durante la gestación."
+      ]
+    },
+    {
+      "id": "mi-c207",
+      "topic": "Dermatología · Eritema de rebote con brimonidina tópica",
+      "difficulty": "residencia",
+      "src": "doj_rosbrim15",
+      "vignette": "Mujer con rosácea eritematotelangiectásica inicia brimonidina tópica con buena respuesta inicial, pero refiere que, varias horas después de cada aplicación, el eritema facial empeora progresivamente respecto a su estado basal, mejorando solo con una nueva aplicación. <span class='hy'>El empeoramiento ocurre horas después de cada aplicación, no con la primera dosis</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+            "Reconocer un eritema de rebote asociado a la brimonidina y suspenderla",
+            "Aumentar la frecuencia de aplicación de la brimonidina para sostener el efecto",
+            "Duplicar la concentración de la brimonidina tópica",
+            "Interpretar el empeoramiento como progresión natural de la rosácea, sin relación con el fármaco"
+      ],
+      "correct": 0,
+      "whyCorrect": "El patrón descrito —empeoramiento progresivo del eritema basal horas después de cada aplicación, que mejora solo con una nueva dosis— corresponde a un eritema de rebote asociado al uso tópico de brimonidina, un efecto adverso reportado y potencialmente angustiante para el paciente. La conducta apropiada es reconocerlo y suspender el medicamento.",
+      "pearl": "Brimonidina tópica: un eritema que empeora horas después de cada aplicación y mejora con una nueva dosis sugiere eritema de rebote, no progresión de la rosácea.",
+      "trap": "Atribuir el empeoramiento a la evolución natural de la rosácea o intentar sostener el efecto aumentando la dosis o la frecuencia, en lugar de reconocer el patrón de rebote y suspender el fármaco.",
+      "cita": [
+            {
+                  "donde": "Werner K, Kobayashi TT.",
+                  "texto": "Rebound erythema secondary to use of topical brimonidine in the setting of rosacea is an important, possibly significantly distressing potential side effect."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: el patrón descrito corresponde a eritema de rebote por brimonidina tópica; la conducta apropiada es suspenderla.",
+            "No: aumentar la frecuencia de aplicación perpetúa el ciclo de rebote en lugar de resolverlo.",
+            "No: duplicar la concentración no está descrito como manejo y no resuelve el rebote.",
+            "No: el patrón horario descrito, ligado a cada aplicación, no corresponde a progresión espontánea de la enfermedad."
+      ]
+    },
+    {
+      "id": "mi-c208",
+      "topic": "Dermatología · Rosácea inducida por corticoide refractaria",
+      "difficulty": "residencia",
+      "src": "ccid_rostofa22",
+      "vignette": "Paciente con rosácea inducida por el uso prolongado de corticoide tópico facial no mejora pese al tratamiento convencional tras suspender el corticoide. <span class='hy'>No ha respondido al tratamiento convencional</span>. ¿Cuál de las siguientes opciones ha mostrado buena respuesta clínica en este escenario?",
+      "options": [
+            "Reiniciar el mismo corticoide tópico a menor potencia",
+            "Un inhibidor de JAK como el tofacitinib",
+            "Retinoide tópico en altas concentraciones",
+            "Benzoilperóxido tópico en monoterapia"
+      ],
+      "correct": 1,
+      "whyCorrect": "En un caso de rosácea inducida por corticoide refractaria al tratamiento convencional, el inhibidor de JAK tofacitinib ha mostrado buena eficacia clínica, por lo que se plantea como una alternativa prometedora para pacientes que no responden a la terapia convencional.",
+      "pearl": "Rosácea inducida por corticoide refractaria al manejo convencional: el tofacitinib (inhibidor de JAK) es una alternativa con buena respuesta descrita.",
+      "trap": "Reiniciar el corticoide tópico que causó el cuadro, aunque sea a menor potencia, perpetúa la rosácea inducida por esteroide en lugar de tratarla.",
+      "cita": [
+            {
+                  "donde": "Li T, Wang H, Wang C, Hao P.",
+                  "texto": "JAK inhibitor tofacitinib may be a promising agent for the treatment with steroid-induced rosacea, especially for patients who have failed to conventional therapy."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: reiniciar el corticoide tópico, aunque a menor potencia, perpetúa la causa del cuadro.",
+            "Correcta: el tofacitinib, un inhibidor de JAK, ha mostrado buena respuesta en rosácea inducida por corticoide refractaria.",
+            "No: el retinoide tópico en altas concentraciones no está descrito como manejo de este escenario refractario.",
+            "No: el benzoilperóxido en monoterapia no está descrito como manejo de este escenario refractario."
+      ]
     }
   ],
   "fichas": [
