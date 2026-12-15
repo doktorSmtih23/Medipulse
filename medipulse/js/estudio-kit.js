@@ -16,7 +16,7 @@ function estKitCasos(tema, src){
   if (!T.size) return [];
   const score = q => { const Q = dupTokens([q.topic, String(q.vignette).replace(/<[^>]+>/g, " ")].join(" ")); let c = 0; T.forEach(w => { if (Q.has(w)) c++; }); return c / T.size + (src && q.src === src ? 0.5 : 0); };
   const umbral = T.size <= 2 ? 1 : 0.66;
-  return QUESTIONS.map(q => [score(q), q]).filter(([s]) => s >= umbral)
+  return QUESTIONS_BANCO.map(q => [score(q), q]).filter(([s]) => s >= umbral)
     .sort((x, y) => (EST_DIF_ORDEN[x[1].difficulty] || 0) - (EST_DIF_ORDEN[y[1].difficulty] || 0) || y[0] - x[0])
     .slice(0, 10).map(([, q]) => q);
 }

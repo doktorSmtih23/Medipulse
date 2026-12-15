@@ -29,8 +29,9 @@ test("tras fallar, el resumen ofrece el recuerdo libre: sin opciones, cifras de 
   await page.fill('[data-hueco="0"]', "135"); await page.fill('[data-hueco="1"]', "80");
   await page.click("#recVer");
   await expect(page.locator("#recFb")).toContainText("Respuesta: Sulfato de magnesio");
-  await expect(page.locator("#sessBody")).toContainText("Cifras: 1 de 2 (escribiste 135, 80)");
-  await expect(page.locator(".rc-cifra.mal")).toHaveText("85");
+  await expect(page.locator("#sessBody")).toContainText("Cifras: 1 de 2 · tachado lo que escribiste, en verde la correcta");
+  await expect(page.locator("s.rc-cifra.mal")).toHaveText("80");   // lo que escribiste, tachado
+  await expect(page.locator("b.rc-cifra.ok").last()).toHaveText("85");   // la correcta, en verde
   await page.click('[data-rg="0"]');
   // No la tenía: vuelve mañana desde el principio, sin sumar respuestas a las estadísticas
   const r = await page.evaluate(() => ({n: S.srs.q4.n, ok: S.srs.q4.ok, b: S.srs.q4.b, dias: Math.round((S.srs.q4.due - Date.now()) / 864e5)}));

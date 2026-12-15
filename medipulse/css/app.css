@@ -379,6 +379,8 @@ pre.prompt{white-space:pre-wrap;font-size:12px;background:var(--subtle);border-r
 /* Banco: arma tu práctica y vulnerabilidades */
 .seg.seg3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:640px){.seg.seg3{grid-template-columns:1fr}}
+.seg.seg4{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.seg.seg4{grid-template-columns:1fr}}
 .chip2 .cnt{font-size:11.5px;opacity:.75;font-weight:500}
 .chip2:disabled{opacity:.45}
 .foco{border-left:3px solid var(--bad);padding:4px 0 4px 10px}

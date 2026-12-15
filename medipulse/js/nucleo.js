@@ -10,7 +10,7 @@ const confirmarSemanaNucleo = () => { if (S.nucleo) S.nucleo.semana = isoWeekKey
 // Igual orden que pickQuestions: vencidas, luego no vistas, luego el resto por caja; sin duplicados.
 function nucleoItems(n){
   const specs = (S.nucleo && S.nucleo.specs) || [];
-  const pool = QUESTIONS.filter(q => specs.includes(q.specialty));
+  const pool = QUESTIONS_BANCO.filter(q => specs.includes(q.specialty));
   const due = pool.filter(q => isDue("q"+q.id));
   const unseen = shuffle(pool.filter(q => !S.srs["q"+q.id]));
   const rest = pool.filter(q => S.srs["q"+q.id] && !isDue("q"+q.id)).sort((a,b)=>S.srs["q"+a.id].b - S.srs["q"+b.id].b || S.srs["q"+a.id].due - S.srs["q"+b.id].due);
