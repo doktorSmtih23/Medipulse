@@ -20,6 +20,7 @@ const SOURCES = [
   {id:"who_men",  t:"WHO guidelines on meningitis diagnosis, treatment and care", r:"OMS, 2025", y:2025, k:"guideline"},
   {id:"atls11",   t:"ATLS: Advanced Trauma Life Support, 11ª edición", r:"American College of Surgeons, 2025", y:2025, k:"book"},
   {id:"who_dia",  t:"Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (y manual OMS de planes A/B/C de hidratación)", r:"OMS, 2024", y:2024, k:"guideline"},
+  {id:"flor_eda20", t:"Acute Infectious Diarrhea and Gastroenteritis in Children (Florez ID, Niño-Serna LF, Beltrán-Arroyave CP)", r:"Current Infectious Disease Reports, 2020;22:4", y:2020, k:"article"},
   {id:"who_hpp",  t:"WHO/FIGO/ICM consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage", r:"OMS, 2025", y:2025, k:"guideline"},
   {id:"ukka_k",   t:"UKKA Clinical Practice Guideline: Management of Hyperkalaemia in Adults", r:"UK Kidney Association, 2023 · actualizada en julio de 2026", y:2026, k:"guideline"},
   {id:"ga2len",   t:"Anaphylaxis definition, overview, and clinical support tool: 2024 consensus report (GA²LEN)", r:"Journal of Allergy and Clinical Immunology, 2025", y:2025, k:"guideline"},

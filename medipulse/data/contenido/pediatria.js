@@ -1330,6 +1330,186 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+        "id": "ped-c144",
+        "topic": "Gastroenterología · EDA: rehidratación IV según edad (Plan C)",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 7 meses con deshidratación grave por enfermedad diarreica aguda, sin signos de choque, requiere hidratación intravenosa rápida (Plan C). <span class='hy'>Tiene 7 meses de edad</span>. ¿En cuántas horas se completa este esquema de rehidratación IV rápida?",
+        "options": [
+          "En 3 horas, igual que en los niños mayores",
+          "En 12 horas, de forma estándar",
+          "En 6 horas, por ser menor de 1 año",
+          "En 24 horas, de forma estándar"
+        ],
+        "correct": 2,
+        "whyCorrect": "En la rehidratación intravenosa rápida (Plan C) para deshidratación grave, los lactantes (menores de 1 año) se rehidratan en 6 horas, mientras que los niños mayores lo hacen en 3 horas.",
+        "pearl": "Plan C (rehidratación IV rápida): lactantes < 1 año, 6 horas; niños ≥ 1 año, 3 horas.",
+        "trap": "Aplicar a un lactante el esquema de 3 horas reservado para niños mayores, o usar esquemas de 12-24 horas en lugar del esquema rápido recomendado.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "This plan requires a rapid intravenous rehydration (6 h for infants and 3 h for older children) [4]."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el esquema de 3 horas es para niños mayores de 1 año, no para lactantes.",
+          "No: 12 horas no corresponde al esquema de rehidratación rápida indicado para Plan C.",
+          "Correcta: en lactantes menores de 1 año, la rehidratación IV rápida (Plan C) se completa en 6 horas.",
+          "No: 24 horas corresponde a un esquema estándar/lento, no al esquema rápido recomendado para Plan C."
+        ]
+      },
+      {
+        "id": "ped-c145",
+        "topic": "Gastroenterología · EDA: laboratorios de rutina",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 3 años con diarrea acuosa de 24 horas, alerta, sin signos de deshidratación y tolerando bien la vía oral. Los padres solicitan electrolitos séricos y gases arteriales «para estar seguros». <span class='hy'>No hay deshidratación grave ni sospecha de alteración electrolítica</span>. ¿Cuál es la conducta respecto a estos laboratorios?",
+        "options": [
+          "Solicitarlos de rutina a todo niño con diarrea aguda, sin importar su estado clínico",
+          "Reservarlos para la deshidratación grave o la sospecha de un trastorno electrolítico",
+          "Solicitarlos solo si la diarrea lleva menos de 24 horas de evolución",
+          "Solicitarlos únicamente si el niño presenta fiebre, sin valorar su hidratación"
+        ],
+        "correct": 1,
+        "whyCorrect": "Los electrolitos séricos, la función renal y el estado ácido-base no se solicitan de rutina en la diarrea aguda; solo aportan cuando están marcadamente alterados, por lo que se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico (por ejemplo, convulsiones o arritmias).",
+        "pearl": "EDA: electrolitos, función renal y gases no son de rutina; solo ante deshidratación grave o sospecha de disnatremia (convulsiones, arritmias).",
+        "trap": "Pedir laboratorios «para estar seguros» en un niño sin deshidratación grave ni datos que sugieran un trastorno electrolítico.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Laboratory studies are not routinely required. Serum electrolytes, renal function, and acid-base status (bicarbonate levels) are only helpful when markedly abnormal, therefore, should only be ordered in cases of severe dehydration or when there is a strong suspicion of electrolytes imbalance (e.g., seizures, or arrhythmias) [24, 26, 31]."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: estos laboratorios no se solicitan de rutina a todo niño con diarrea, independiente de su estado clínico.",
+          "Correcta: se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico.",
+          "No: la indicación no depende de la duración de la diarrea sino de la gravedad de la deshidratación o la sospecha de disnatremia.",
+          "No: la fiebre aislada, sin deshidratación grave ni sospecha de disnatremia, no justifica estos laboratorios."
+        ]
+      },
+      {
+        "id": "ped-c146",
+        "topic": "Gastroenterología · EDA: antibióticos empíricos y riesgo de SUH",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 4 años con diarrea acuosa de etiología no precisada, sin criterios de disentería ni datos de sepsis. El padre pide «un antibiótico para cortarla rápido». <span class='hy'>No hay disentería ni sospecha de bacteriemia o sepsis</span>. ¿Por qué se evita el antibiótico empírico en este escenario?",
+        "options": [
+          "Porque los antibióticos no tienen ningún efecto conocido sobre la flora intestinal",
+          "Porque en Colombia no existen presentaciones orales de antibióticos para niños",
+          "Porque la indicación depende únicamente de si el niño tiene fiebre en ese momento",
+          "Porque su uso no rutinario se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente"
+        ],
+        "correct": 3,
+        "whyCorrect": "Los antimicrobianos no se recomiendan de rutina en la diarrea aguda; su uso se ha asociado al síndrome hemolítico urémico, a recaídas y a diarrea persistente. Solo se indican cuando hay riesgo de enfermedad invasiva grave o complicaciones y evidencia de que el tratamiento mejorará el desenlace.",
+        "pearl": "Antibióticos en EDA: no de rutina; su uso indiscriminado se asocia a SUH, recaídas y diarrea persistente.",
+        "trap": "Acceder a dar un antibiótico «para cortar la diarrea» sin criterios de enfermedad invasiva grave.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Antimicrobials are not routinely recommended. Their use is associated with the hemolytic-uremic syndrome, relapses, and persistent diarrhea [87, 88]. They are only indicated when there is a risk of serious invasive disease or complications, and there is evidence that the treatment will improve clinical outcomes."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: subestima el papel real de los antibióticos sobre la flora intestinal.",
+          "No: en Colombia sí hay antibióticos orales pediátricos; esa no es la razón para evitarlos aquí.",
+          "No: la indicación no depende únicamente de la presencia de fiebre en ese momento.",
+          "Correcta: el uso no rutinario de antibióticos en EDA se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente."
+        ]
+      },
+      {
+        "id": "ped-c147",
+        "topic": "Gastroenterología · EDA: antibiótico en Salmonella no tifoidea",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 2 años, previamente sano e inmunocompetente, con gastroenteritis por Salmonella no tifoidea confirmada por coprocultivo. Está afebril y en buen estado general. <span class='hy'>Tiene 2 años, es inmunocompetente y está en buen estado general</span>. ¿Cuál es la conducta respecto al antibiótico?",
+        "options": [
+          "Dar antibiótico de rutina a todo niño con Salmonella no tifoidea aislada en coprocultivo",
+          "Dar antibiótico solo si la diarrea lleva menos de 24 horas de evolución",
+          "No dar antibiótico de rutina; reservarlo para menores de 3 meses o niños inmunocomprometidos",
+          "Dar antibiótico únicamente si el niño presenta fiebre, sin importar la edad o el estado inmune"
+        ],
+        "correct": 2,
+        "whyCorrect": "El antibiótico en infecciones por Salmonella no tifoidea se indica en casos seleccionados: menores de 3 meses de edad o niños inmunocomprometidos. En un niño de 2 años, sano e inmunocompetente, no está indicado de rutina.",
+        "pearl": "Salmonella no tifoidea: antibiótico solo en <3 meses o inmunocomprometidos; no de rutina en el resto.",
+        "trap": "Tratar con antibiótico solo por tener un coprocultivo positivo para Salmonella, sin considerar la edad ni el estado inmune del paciente.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Thus, antibiotics are always indicated in infections by Shigella and V. cholerae, and in selected cases of infections by non-typhoidal Salmonella (younger than 3 months of age or immunocompromised children)."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el antibiótico no se da de rutina a todo niño con Salmonella no tifoidea aislada.",
+          "No: la indicación no depende del tiempo de evolución de la diarrea.",
+          "Correcta: en Salmonella no tifoidea, el antibiótico se reserva para menores de 3 meses o niños inmunocomprometidos.",
+          "No: la fiebre aislada no es el criterio que define la indicación de antibiótico en este escenario."
+        ]
+      },
+      {
+        "id": "ped-c148",
+        "topic": "Gastroenterología · EDA: loperamida en menores de 2 años",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 14 meses con diarrea aguda. Un familiar solicita loperamida «para cortar la diarrea». <span class='hy'>Tiene 14 meses de edad</span>. ¿Por qué está contraindicada la loperamida en este paciente?",
+        "options": [
+          "Porque en menores de 2 años se han descrito reacciones graves, incluida la muerte",
+          "Porque produce únicamente estreñimiento leve y transitorio, sin otro riesgo relevante",
+          "Porque solo está contraindicada si el niño tiene fiebre en el momento de la consulta",
+          "Porque inactiva químicamente las sales de rehidratación oral administradas junto con ella"
+        ],
+        "correct": 0,
+        "whyCorrect": "Con el uso de loperamida en niños se han descrito casos de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte; por esto está contraindicada en menores de 2 años, como este lactante de 14 meses.",
+        "pearl": "Loperamida: contraindicada en menores de 2 años por riesgo de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte.",
+        "trap": "Subestimar el riesgo de la loperamida pensando que solo causa estreñimiento leve, o condicionar la contraindicación a la presencia de fiebre.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "However, there are serious concerns on its use in children. Several cases of severe abdominal distension, respiratory depression, serious cardiac adverse reactions, and deaths have been described with the use of loperamide in children. Loperamide is contraindicated in children younger than 2 years old."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: en menores de 2 años se han descrito reacciones graves con loperamida, incluida la muerte.",
+          "No: subestima riesgos graves descritos con el uso de loperamida en niños.",
+          "No: la contraindicación por edad no depende de la presencia de fiebre.",
+          "No: no se trata de una interacción química con las sales de rehidratación oral."
+        ]
+      },
+      {
+        "id": "ped-c149",
+        "topic": "Gastroenterología · EDA: fórmula sin lactosa no rutinaria",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 8 meses con diarrea aguda viral de 3 días, sin deshidratación, alimentado con fórmula láctea habitual. La madre pregunta si debe cambiar a fórmula sin lactosa «para que mejore más rápido». <span class='hy'>La diarrea lleva 3 días, sin criterios de persistencia</span>. ¿Cuál es la indicación respecto a la alimentación láctea?",
+        "options": [
+          "Mantener la fórmula habitual; la fórmula sin lactosa no es de rutina en la diarrea aguda",
+          "Cambiar de rutina a fórmula sin lactosa en todo lactante con diarrea aguda viral",
+          "Diluir la fórmula habitual a la mitad mientras persista la diarrea del lactante",
+          "Suspender toda alimentación láctea y ofrecer únicamente líquidos claros al lactante"
+        ],
+        "correct": 0,
+        "whyCorrect": "No hay evidencia suficiente para indicar fórmula sin lactosa de rutina en la diarrea aguda, y diluir la leche no solo es ineficaz sino que puede ser perjudicial. Se mantiene la alimentación habitual del lactante.",
+        "pearl": "EDA aguda: fórmula sin lactosa NO es de rutina; diluir la leche no ayuda y puede ser dañino.",
+        "trap": "Cambiar a fórmula sin lactosa o diluir la leche «para ayudar», cuando la evidencia no respalda ninguna de las dos prácticas de rutina.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "there is no evidence to routinely give lactose-free milk of formula, and there is enough evidence to avoid the use of diluted milk."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: no hay evidencia suficiente para la fórmula sin lactosa de rutina; se mantiene la alimentación habitual.",
+          "No: no hay evidencia para indicar fórmula sin lactosa de rutina en la diarrea aguda.",
+          "No: diluir la leche no es eficaz y hay evidencia de que puede ser perjudicial.",
+          "No: la lactancia o fórmula habitual no se suspende de rutina en la diarrea aguda sin deshidratación grave."
+        ]
+      },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
