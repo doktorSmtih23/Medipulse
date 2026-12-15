@@ -1510,6 +1510,190 @@ MP_CONTENIDO.agregar({
         ]
       },
     {
+        "id": "ped-c150",
+        "topic": "Gastroenterología · EDA: ondansetrón oral, dosis por peso",
+        "difficulty": "residencia",
+        "src": "ond_dehyd19",
+        "vignette": "Lactante de 10 kg con vómito persistente por enfermedad diarreica aguda, manejo ambulatorio, al que se decide dar una dosis de ondansetrón oral antes de iniciar el plan de hidratación. <span class='hy'>Pesa 10 kg</span>. ¿Cuál es la dosis correcta de ondansetrón oral para este peso?",
+        "options": [
+          "1 mg",
+          "2 mg",
+          "4 mg",
+          "8 mg"
+        ],
+        "correct": 1,
+        "whyCorrect": "En el esquema de dosificación por peso de ondansetrón oral, los niños entre 8 y 15 kg reciben 2 mg en dosis única; los mayores de 15 kg reciben 4 mg.",
+        "pearl": "Ondansetrón oral en EDA pediátrica: 8-15 kg → 2 mg; >15 kg → 4 mg.",
+        "trap": "Usar un esquema de tres cortes de dosis (agregando una dosis de 8 mg para mayor peso) que no corresponde al esquema de dos cortes de este ensayo.",
+        "cita": [
+          {
+            "donde": "Freedman SB, Hall M, Shah SS, et al.",
+            "texto": "Participants received a single weight-based dose of oral ondansetron (8-15 kg: 2 mg; >15 kg: 4 mg) or identical placebo."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: 1 mg es menor que la dosis indicada para este rango de peso.",
+          "Correcta: para 8-15 kg, la dosis de ondansetrón oral es 2 mg.",
+          "No: 4 mg corresponde al corte de peso mayor de 15 kg, no a este paciente.",
+          "No: 8 mg no corresponde al esquema de dos cortes usado en este ensayo."
+        ]
+      },
+      {
+        "id": "ped-c151",
+        "topic": "Gastroenterología · EDA: diarrea sanguinolenta afebril y riesgo de SUH (STEC)",
+        "difficulty": "residencia",
+        "src": "nejm_stec00",
+        "vignette": "Niño de 5 años con diarrea sanguinolenta afebril de 2 días de evolución, tras consumir carne de hamburguesa poco cocida en una reunión familiar. Está hemodinámicamente estable. <span class='hy'>Afebril, con antecedente de ingesta de carne poco cocida</span>. ¿Cuál es la conducta respecto a antibióticos y antidiarreicos mientras se confirma la etiología?",
+        "options": [
+          "Iniciar antibiótico empírico de amplio espectro de inmediato, sin esperar cultivos",
+          "Dar loperamida para control sintomático mientras se esperan los cultivos",
+          "Evitar antibióticos y antimotílicos; vigilar la función renal y la hidratación",
+          "Indicar un antiparasitario empírico dirigido a Entamoeba histolytica de entrada"
+        ],
+        "correct": 2,
+        "whyCorrect": "Ante sospecha de infección por E. coli productor de toxina Shiga (STEC/O157:H7) —diarrea sanguinolenta afebril con antecedente de carne mal cocida—, tanto los antibióticos como los antimotílicos (como la loperamida) se han asociado a mayor riesgo de síndrome hemolítico urémico, por lo que deben evitarse y vigilarse la función renal e hidratación.",
+        "pearl": "Diarrea sanguinolenta afebril + carne mal cocida → sospechar STEC/E. coli O157:H7: evitar antibióticos y antimotílicos por riesgo de SUH.",
+        "trap": "Tratar empíricamente con antibiótico o dar loperamida pensando que «corta» la diarrea, sin considerar el riesgo de precipitar un síndrome hemolítico urémico.",
+        "cita": [
+          {
+            "donde": "Wong CS, Jelacic S, Habeeb RL, Watkins SL, Tarr PI.",
+            "texto": "Antibiotic treatment of children with E. coli O157:H7 infection increases the risk of the hemolytic-uremic syndrome."
+          },
+          {
+            "donde": "Bell BP, Goldoft M, Griffin PM, et al.",
+            "texto": "HUS risk was associated with... use of antimotility agents (odds ratio = 2.9...). These data argue against the use of antimotility agents in acute childhood diarrhea."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el antibiótico empírico en esta sospecha aumenta el riesgo de síndrome hemolítico urémico.",
+          "No: los antimotílicos como la loperamida se asocian a mayor riesgo de síndrome hemolítico urémico en este contexto.",
+          "Correcta: se evitan antibióticos y antimotílicos, y se vigila la función renal y la hidratación.",
+          "No: no hay datos que sugieran amebiasis en este cuadro agudo con ese antecedente alimentario."
+        ]
+      },
+      {
+        "id": "ped-c152",
+        "topic": "Nefrología pediátrica · Hiponatremia sintomática grave: corrección inicial",
+        "difficulty": "residencia",
+        "src": "crit_hypona91",
+        "vignette": "Niña de 3 años con enfermedad diarreica aguda que presenta una convulsión secundaria a hiponatremia grave (sodio sérico de 119 mEq/L). <span class='hy'>Presenta convulsión activa por hiponatremia</span>. ¿Cuál es el manejo inicial de la natremia?",
+        "options": [
+          "Bolo de solución salina hipertónica al 3%, 4 a 6 mL/kg IV",
+          "Restricción hídrica estricta, sin aporte adicional de sodio",
+          "Solución salina al 0,9% solo a dosis de mantenimiento, sin bolo",
+          "Corrección completa hasta sodio normal durante la primera hora"
+        ],
+        "correct": 0,
+        "whyCorrect": "En la hiponatremia sintomática grave con convulsión, se administra un bolo de solución salina hipertónica al 3% de 4 a 6 mL/kg, que eleva la natremia de forma rápida, segura y eficaz para yugular el síntoma agudo.",
+        "pearl": "Hiponatremia sintomática (convulsión): bolo de NaCl al 3%, 4-6 mL/kg IV.",
+        "trap": "Restringir agua sin tratar activamente la hiponatremia sintomática aguda, o intentar corregir todo el déficit de una sola vez.",
+        "cita": [
+          {
+            "donde": "Sarnaik AP, Meert K, Hackbarth R, Fleischmann L.",
+            "texto": "Twenty-five of 41 seizure patients received an iv bolus of 4 to 6 mL/kg body weight of 3% saline... A rapid increase in the serum sodium concentration by 3 to 5 mmol/L with the use of hypertonic saline is safe and efficacious in managing acute symptomatic hyponatremia."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: el bolo de NaCl al 3% de 4-6 mL/kg es seguro y eficaz para la hiponatremia sintomática grave.",
+          "No: la sola restricción hídrica no trata la emergencia de una convulsión por hiponatremia.",
+          "No: una solución a dosis de mantenimiento, sin bolo hipertónico, no corrige la emergencia aguda.",
+          "No: corregir todo el déficit en una hora expone a riesgo de complicaciones por corrección demasiado rápida."
+        ]
+      },
+      {
+        "id": "ped-c153",
+        "topic": "Nefrología pediátrica · Hipernatremia: velocidad máxima de corrección",
+        "difficulty": "residencia",
+        "src": "cjasn_hyperna23",
+        "vignette": "Lactante de 6 meses con enfermedad diarreica aguda y deshidratación hipernatrémica (sodio sérico de 162 mEq/L). <span class='hy'>Natremia de 162 mEq/L</span>. ¿Cuál es la velocidad máxima recomendada para corregir el sodio sérico?",
+        "options": [
+          "Corregir todo el déficit de sodio en las primeras 4 horas",
+          "Reducir el sodio sérico en 2 mmol/L por hora",
+          "No hay límite de velocidad si el paciente está asintomático",
+          "Reducir el sodio sérico en no más de 0,5 mmol/L por hora"
+        ],
+        "correct": 3,
+        "whyCorrect": "Las guías clínicas vigentes recomiendan corregir la hipernatremia de forma lenta, a una velocidad de 0,5 mmol/L por hora o menos, para evitar el edema cerebral asociado a una corrección demasiado rápida.",
+        "pearl": "Hipernatremia: corregir ≤0,5 mmol/L/hora (≈10-12 mEq/L/24h) para evitar edema cerebral.",
+        "trap": "Corregir rápido pensando que así mejora antes al paciente, sin considerar el riesgo de edema cerebral por un descenso brusco del sodio.",
+        "cita": [
+          {
+            "donde": "Correcting Hypernatremia in Children.",
+            "texto": "current clinical guidelines recommend a reduction in serum sodium of 0.5 mmol/L per hour or less to avoid complications of cerebral edema."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: corregir todo el déficit en 4 horas es una velocidad excesiva para la hipernatremia.",
+          "No: 2 mmol/L por hora supera ampliamente la velocidad máxima recomendada.",
+          "No: incluso asintomático, el paciente está en riesgo de edema cerebral si se corrige demasiado rápido.",
+          "Correcta: la velocidad máxima recomendada es de 0,5 mmol/L por hora o menos."
+        ]
+      },
+      {
+        "id": "ped-c154",
+        "topic": "Cirugía pediátrica · Invaginación intestinal: diagnóstico y manejo",
+        "difficulty": "residencia",
+        "src": "smj_intus02",
+        "vignette": "Lactante de 10 meses con llanto paroxístico, letargia entre episodios y deposiciones descritas como «jalea de grosella». <span class='hy'>Deposiciones en jalea de grosella</span>. ¿Cuál es el estudio inicial y el manejo de elección?",
+        "options": [
+          "Radiografía simple de abdomen únicamente, sin otro estudio adicional",
+          "Ecografía abdominal (signo de la diana) y enema de reducción",
+          "Tomografía abdominal contrastada como estudio inicial de elección",
+          "Laparotomía exploratoria inmediata, sin estudio de imagen previo"
+        ],
+        "correct": 1,
+        "whyCorrect": "El diagnóstico de invaginación intestinal se confirma con ecografía abdominal (signo de la diana), y el manejo de elección es la reducción no quirúrgica con enema de aire, un procedimiento seguro, rápido y con alta tasa de éxito.",
+        "pearl": "Invaginación intestinal: ecografía (signo de la diana) + enema de aire como manejo de primera línea, antes de cirugía.",
+        "trap": "Ir directo a cirugía o a tomografía sin intentar primero la ecografía diagnóstica y la reducción con enema.",
+        "cita": [
+          {
+            "donde": "Kim MC, et al.",
+            "texto": "diagnosed to have the target sign on ultrasonography... For treatment, air enema is usually preferred to barium enema. Air enema is a safe, rapid, and clean procedure that has been shown to achieve a high reduction rate."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: la radiografía simple no confirma el diagnóstico con la precisión de la ecografía.",
+          "Correcta: la ecografía (signo de la diana) y el enema de reducción son el estudio y manejo de elección.",
+          "No: la tomografía no es el estudio inicial de elección frente a la ecografía.",
+          "No: la cirugía inmediata sin intentar primero el enema no es el manejo de primera línea."
+        ]
+      },
+      {
+        "id": "ped-c155",
+        "topic": "Vacunación · Rotavirus: invaginación intestinal previa como contraindicación",
+        "difficulty": "residencia",
+        "src": "mmwr_rotaintus11",
+        "vignette": "Lactante de 4 meses con antecedente de invaginación intestinal resuelta con enema hace 1 mes, programado para la segunda dosis de vacuna de rotavirus. <span class='hy'>Tiene antecedente de invaginación intestinal</span>. ¿Cuál es la conducta respecto a la vacuna de rotavirus?",
+        "options": [
+          "Aplicarla sin restricción, ya que la invaginación se resolvió por completo",
+          "Aplicarla solo si se repite la ecografía abdominal antes de vacunar",
+          "No aplicarla: el antecedente de invaginación intestinal es una contraindicación",
+          "Aplicarla con una dosis reducida a la mitad"
+        ],
+        "correct": 2,
+        "whyCorrect": "El antecedente de invaginación intestinal es una contraindicación para la vacuna de rotavirus, independientemente de que el episodio se haya resuelto.",
+        "pearl": "Rotavirus: antecedente de invaginación intestinal = contraindicación absoluta para la vacuna.",
+        "trap": "Pensar que, como la invaginación ya se resolvió, se puede vacunar sin ningún problema.",
+        "cita": [
+          {
+            "donde": "CDC.",
+            "texto": "FDA has approved revised prescribing information... to include history of intussusception as a contraindication."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: la resolución del episodio no elimina la contraindicación para la vacuna.",
+          "No: la contraindicación no depende de repetir la ecografía, sino del antecedente mismo.",
+          "Correcta: el antecedente de invaginación intestinal es una contraindicación para la vacuna de rotavirus.",
+          "No: no existe un esquema de dosis reducida para sortear esta contraindicación."
+        ]
+      },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
