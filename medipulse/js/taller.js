@@ -151,11 +151,19 @@ function renderSrcItems(){
     <p class="small" style="margin:6px 0 0">${partes}</p><p class="xs muted" style="margin:2px 0 0">${estados}</p>
     <details class="srclista" ${abierta ? "open" : ""}><summary class="small">Ver la lista (${rows.length})</summary>
     <div style="margin-top:8px">${rows.map(x=>`
-      <div class="srcitem"><div style="flex:1;min-width:0" class="small">${esc(x.t)}<div class="xs muted">${x.p ? "pág. " + x.p + " · " : ""}${status(x.k)}${x.o.stale?' · <span style="color:var(--warn)">versión anterior</span>':""}${x.o.updated?" · actualizado":""}</div></div><button class="btn ghost xs" data-del="${x.k}" aria-label="Eliminar" style="color:var(--bad)">✕</button></div>`).join("")}</div></details>`;
+      <div data-row="${esc(x.k)}"><div class="srcitem"><div style="flex:1;min-width:0" class="small">${esc(x.t)}<div class="xs muted">${x.p ? "pág. " + x.p + " · " : ""}${status(x.k)}${x.o.stale?' · <span style="color:var(--warn)">versión anterior</span>':""}${x.o.updated?" · actualizado":""}</div></div>
+        <div class="row" style="gap:4px">${x.k[0] !== "c" ? `<button class="btn ghost xs" data-prev="${esc(x.k)}" aria-label="Revisar">👁 Revisar</button>` : ""}<button class="btn ghost xs" data-del="${x.k}" aria-label="Eliminar" style="color:var(--bad)">✕</button></div></div>
+      <div data-pv="${esc(x.k)}"></div></div>`).join("")}</div></details>`;
   $("#srcStudy").onclick = ()=>studySource(s.id);
   box.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{
     const k = b.dataset.del;
     quitarPropio(k); rebuild(); save(); renderSrcItems(); refreshChips();
+  });
+  box.querySelectorAll("[data-prev]").forEach(b=>b.onclick=()=>{
+    const k = b.dataset.prev, kind = k[0], id = k.slice(1);
+    const item = kind === "q" ? qById(id) : hyById(id);
+    if (!item) return;
+    openCorregir(kind, item, box.querySelector(`[data-pv="${CSS.escape(k)}"]`), ()=>renderSrcItems());
   });
 }
 
