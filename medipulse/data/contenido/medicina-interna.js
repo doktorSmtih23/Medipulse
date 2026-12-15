@@ -6802,6 +6802,546 @@ MP_CONTENIDO.agregar({
         "Correcta: 1:40 no alcanza el umbral de entrada y es frecuente en población sana.",
         "No: no hay indicación de tratar sin cumplir siquiera el criterio de entrada diagnóstico."
       ]
+    },
+    {
+      "id": "mi-c191",
+      "topic": "Dermatología · Rosácea: eritema persistente sin lesiones inflamatorias",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Mujer de 44 años con rosácea de larga data consulta por enrojecimiento centrofacial persistente, sin pápulas ni pústulas. Ya evita los gatillos conocidos (sol, alcohol, bebidas calientes) y usa fotoprotector de amplio espectro, pero <span class='hy'>el eritema persiste y afecta su vida social</span>. ¿Cuál es el siguiente paso más apropiado?",
+      "options": [
+            "Doxiciclina oral en dosis antiinflamatoria",
+            "Un vasoconstrictor tópico como brimonidina u oximetazolina",
+            "Isotretinoína oral en dosis bajas",
+            "Láser de colorante pulsado como primera opción, antes de probar algo tópico"
+      ],
+      "correct": 1,
+      "whyCorrect": "Cuando las medidas no farmacológicas (evitar gatillos, fotoprotección, cuidado suave de la piel) no son suficientes para el eritema facial persistente, el siguiente paso es un vasoconstrictor tópico (brimonidina u oximetazolina), que produce alivio temporal del enrojecimiento. Los antibióticos orales y la isotretinoína se reservan para casos más severos, y el láser no es el primer paso tras fallar solo las medidas generales.",
+      "pearl": "Eritema persistente que no mejora con medidas generales: el siguiente escalón es un vasoconstrictor tópico (brimonidina u oximetazolina), no un antibiótico oral ni el láser de entrada.",
+      "trap": "Saltar directo a tratamiento oral o a un procedimiento con láser sin haber probado antes un vasoconstrictor tópico.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "For persistent facial erythema and flushing, management typically begins with non-pharmacologic measures such as trigger avoidance, gentle skin care, and daily use of broad-spectrum sun protection. For moderate to severe patients, topical vasoconstrictors such as brimonidine or oxymetazoline may provide temporary relief."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: los antibióticos orales se reservan para casos más severos, no es el siguiente paso tras solo medidas generales.",
+            "Correcta: el vasoconstrictor tópico es el siguiente escalón tras agotar las medidas no farmacológicas.",
+            "No: la isotretinoína oral se reserva para casos refractarios a otros tratamientos, no es el segundo paso.",
+            "No: el láser se usa para telangiectasias establecidas o casos más avanzados, no reemplaza probar antes un tópico."
+      ]
+    },
+    {
+      "id": "mi-c192",
+      "topic": "Dermatología · Rosácea: flushing refractorio al manejo tópico",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Hombre de 50 años con rosácea eritematotelangiectásica continúa con episodios frecuentes de flushing facial a pesar de evitar gatillos y usar un vasoconstrictor tópico de forma adecuada. <span class='hy'>No tiene antecedentes de asma, bradicardia sinusal ni fenómeno de Raynaud</span>. ¿Cuál es una alternativa sistémica razonable para el flushing en este punto?",
+      "options": [
+            "Propranolol o carvedilol oral en dosis bajas",
+            "Prednisolona oral en curso corto",
+            "Doxiciclina 100 mg dos veces al día de forma indefinida",
+            "Isotretinoína oral en dosis altas"
+      ],
+      "correct": 0,
+      "whyCorrect": "Los betabloqueadores no selectivos (propranolol, el más usado, o carvedilol) se emplean como tratamiento fuera de etiqueta para el flushing y el eritema de la rosácea cuando las medidas tópicas no son suficientes. Los corticoides sistémicos no son tratamiento de la rosácea fuera de contextos excepcionales, el antibiótico oral indefinido no es la conducta estándar, y la isotretinoína en dosis altas no es la indicada para el flushing aislado.",
+      "pearl": "Betabloqueadores no selectivos (propranolol es el más usado; también carvedilol) son una opción sistémica fuera de etiqueta para el flushing/eritema de rosácea refractario al tópico.",
+      "trap": "Pensar que cualquier flushing refractario necesita escalar directo a un antibiótico oral o a isotretinoína, cuando los betabloqueadores son una alternativa específica para este síntoma.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "Beta blockers are used as off-label rosacea treatment. The most commonly prescribed beta-blockers for rosacea are propranolol (10–40 mg once or twice daily), carvedilol (3.125–6.25 mg once or twice daily), and nadolol (20–40 mg once daily), with propranolol being the most frequently used."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: los betabloqueadores no selectivos son una opción fuera de etiqueta reconocida para el flushing/eritema refractario.",
+            "No: los corticoides sistémicos no son tratamiento estándar de la rosácea fuera de contextos excepcionales y pueden empeorarla.",
+            "No: el antibiótico oral indefinido no es la conducta estándar ni la alternativa específica para el flushing.",
+            "No: la isotretinoína en dosis altas no es la indicada para el flushing aislado sin otras lesiones."
+      ]
+    },
+    {
+      "id": "mi-c193",
+      "topic": "Dermatología · Rosácea: telangiectasias ya establecidas",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Mujer de 58 años con rosácea eritematotelangiectásica de larga evolución tiene <span class='hy'>telangiectasias gruesas y bien establecidas en mejillas</span> que no han cambiado pese a meses de vasoconstrictor tópico y fotoprotección estricta. ¿Cuál es la terapia principal para reducir estas lesiones vasculares ya formadas?",
+      "options": [
+            "Aumentar la dosis del vasoconstrictor tópico",
+            "Láser vascular (colorante pulsado) o luz pulsada intensa",
+            "Doxiciclina oral en dosis antiinflamatoria",
+            "Ácido azelaico tópico al 15%"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las telangiectasias ya establecidas no se resuelven con ningún tratamiento tópico u oral disponible; la terapia principal para reducirlas es la destrucción de los vasos dilatados con láser (colorante pulsado) o luz pulsada intensa, cuya energía lumínica es absorbida por la hemoglobina. Los vasoconstrictores, antibióticos y el ácido azelaico tratan el eritema o las lesiones inflamatorias, no las telangiectasias ya formadas.",
+      "pearl": "Telangiectasias ya establecidas: ningún tópico ni oral las revierte. La terapia principal es el láser vascular o la luz pulsada intensa.",
+      "trap": "Insistir en escalar el tratamiento tópico u oral para telangiectasias ya formadas, en vez de reconocer que necesitan terapia física con láser o luz pulsada.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "La disminución de las telangiectasias no se espera con ninguno de los tratamientos tópicos disponibles... La destrucción de los vasos dilatados con láser o luz pulsada intensa es la terapia principal para reducir las telangiectasias ya que la energía lumínica es absorbida por la hemoglobina."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: ningún tratamiento tópico disponible reduce las telangiectasias ya establecidas, por más que se aumente la dosis.",
+            "Correcta: el láser vascular o la luz pulsada intensa son la terapia principal para las telangiectasias ya formadas.",
+            "No: el antibiótico oral trata lesiones inflamatorias, no telangiectasias ya establecidas.",
+            "No: el ácido azelaico actúa sobre el componente inflamatorio, no revierte telangiectasias ya formadas."
+      ]
+    },
+    {
+      "id": "mi-c194",
+      "topic": "Dermatología · Rosácea papulopustular moderada-severa: escalar a sistémico",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Hombre de 41 años con rosácea papulopustular tiene <span class='hy'>más de 20 pápulas y pústulas confluentes</span> en mejillas y frente, con pobre respuesta a 8 semanas de monoterapia tópica con ivermectina. ¿Cuál es la conducta sistémica más apropiada en este punto?",
+      "options": [
+            "Isotretinoína oral en dosis altas como primera opción sistémica",
+            "Prednisolona oral en curso corto",
+            "Suspender todo tratamiento tópico y usar solo luz pulsada intensa",
+            "Doxiciclina oral de liberación modificada 40 mg/día, combinada con el tópico"
+      ],
+      "correct": 3,
+      "whyCorrect": "En rosácea papulopustular moderada-severa con pobre respuesta al tópico aislado, la combinación de doxiciclina oral de liberación modificada 40 mg/día con un tópico (ácido azelaico 15% o metronidazol 1%) es segura, eficaz y bien tolerada. La isotretinoína en dosis altas y los corticoides sistémicos no son la primera opción sistémica, y suspender el tópico en vez de combinarlo no está respaldado.",
+      "pearl": "Papulopustular moderada-severa refractaria al tópico solo: doxiciclina 40 mg/día de liberación modificada + tópico, no suspenderlo.",
+      "trap": "Pensar que escalar a sistémico significa reemplazar el tópico, cuando la evidencia respalda combinarlos, no suspenderlo.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "La combinación de doxiciclina oral de liberación modificada de 40 mg una vez al día y ácido azelaico al 15% o metronidazol al 1% en gel también es segura, eficaz y bien tolerada para la rosácea papulopustulosa."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: la isotretinoína en dosis altas no es la primera opción sistémica para este escenario.",
+            "No: los corticoides sistémicos no son tratamiento estándar de la rosácea papulopustular.",
+            "No: la evidencia respalda combinar el oral con el tópico, no suspender este último.",
+            "Correcta: doxiciclina 40 mg/día de liberación modificada combinada con el tópico es segura y eficaz en este escenario."
+      ]
+    },
+    {
+      "id": "mi-c195",
+      "topic": "Dermatología · Rosácea refractaria a doxiciclina más tópico",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Paciente de 44 años con rosácea papulopustular severa completó un curso adecuado de doxiciclina oral combinada con tópico, con <span class='hy'>mejoría mínima de las lesiones</span> y sin contraindicaciones para retinoides. ¿Cuál es la siguiente opción sistémica razonable?",
+      "options": [
+            "Repetir el mismo curso de doxiciclina por más tiempo",
+            "Isotretinoína oral en dosis bajas",
+            "Prednisolona oral en curso corto",
+            "Suspender todo tratamiento y reevaluar en 6 meses"
+      ],
+      "correct": 1,
+      "whyCorrect": "La isotretinoína oral se ha usado de forma efectiva en rosácea refractaria a otros tratamientos; en un ensayo clínico, pacientes tratados con isotretinoína 0,3 mg/kg tuvieron una reducción del 90% en el conteo de lesiones a las 12 semanas. Repetir el mismo antibiótico sin cambios, usar corticoides sistémicos o suspender todo no están respaldados en este escenario de falla terapéutica.",
+      "pearl": "Rosácea papulopustular refractaria a doxiciclina + tópico: la isotretinoína oral en dosis bajas (en torno a 0,3 mg/kg) es una opción con buena respuesta documentada.",
+      "trap": "Insistir en repetir el mismo esquema que ya falló, en vez de reconocer que hay una opción sistémica de segunda línea con evidencia a favor.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "Patients treated with isotretinoin 0.3 mg/kg had 90% reduction in lesion count, declining from a median of 20 to 2 at the end of the 12-week period."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: repetir el mismo esquema que ya falló no es la conducta ante una rosácea refractaria.",
+            "Correcta: la isotretinoína oral en dosis bajas tiene evidencia de buena respuesta en este escenario.",
+            "No: los corticoides sistémicos no son tratamiento estándar de la rosácea refractaria.",
+            "No: suspender todo tratamiento sin ofrecer una alternativa no está respaldado ante lesiones activas."
+      ]
+    },
+    {
+      "id": "mi-c196",
+      "topic": "Dermatología · Rosácea: interacción entre tetraciclinas e isotretinoína",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Un paciente con rosácea papulopustular refractaria va a iniciar isotretinoína oral. Actualmente continúa tomando doxiciclina que le formuló otro médico. <span class='hy'>Antes de iniciar la isotretinoína</span>, ¿cuál es la conducta correcta respecto al antibiótico?",
+      "options": [
+            "Suspender la doxiciclina antes de iniciar la isotretinoína",
+            "Continuar ambos medicamentos juntos sin problema",
+            "Aumentar la dosis de doxiciclina para potenciar el efecto antiinflamatorio",
+            "Solo reducir la dosis de doxiciclina a la mitad mientras se mantiene la isotretinoína"
+      ],
+      "correct": 0,
+      "whyCorrect": "La isotretinoína está contraindicada en pacientes que toman antibióticos de la familia de las tetraciclinas (como la doxiciclina) por el riesgo aumentado de hipertensión intracraneal idiopática (pseudotumor cerebri). Por eso, antes de iniciar isotretinoína siempre debe suspenderse la tetraciclina, nunca combinarlas ni solo reducir la dosis.",
+      "pearl": "Isotretinoína + tetraciclina (doxiciclina/minociclina) = contraindicado por riesgo de pseudotumor cerebri. Siempre suspender la tetraciclina antes de iniciar isotretinoína.",
+      "trap": "Asumir que combinar o solo bajar la dosis del antibiótico es seguro, cuando la combinación con isotretinoína está contraindicada por el riesgo de hipertensión intracraneal.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "This medication is contraindicated in patients taking tetracycline antibiotics due to increased risk of pseudotumor cerebri."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: la combinación está contraindicada por riesgo de pseudotumor cerebri; se debe suspender la tetraciclina antes.",
+            "No: combinar ambos aumenta el riesgo de hipertensión intracraneal, no es seguro.",
+            "No: aumentar la dosis del antibiótico no resuelve la contraindicación con la isotretinoína.",
+            "No: solo reducir la dosis no elimina el riesgo descrito de esta combinación; debe suspenderse."
+      ]
+    },
+    {
+      "id": "mi-c197",
+      "topic": "Dermatología · Rosácea papulopustular: mantenimiento tras la inducción",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Paciente con rosácea papulopustular de moderada a grave completó 12 semanas de doxiciclina oral combinada con ácido azelaico tópico al 15%, con excelente respuesta. <span class='hy'>¿Cuál es la conducta de mantenimiento a largo plazo</span> más adecuada a partir de ahora?",
+      "options": [
+            "Continuar la doxiciclina oral de forma indefinida junto con el ácido azelaico",
+            "Suspender todo tratamiento, ya que la mejoría indica remisión definitiva",
+            "Aumentar la dosis de doxiciclina para prevenir recaídas",
+            "Suspender la doxiciclina oral y continuar solo con ácido azelaico tópico, al menos otras 24 semanas"
+      ],
+      "correct": 3,
+      "whyCorrect": "Tras una inducción exitosa con doxiciclina oral combinada con ácido azelaico tópico, se ha observado buen resultado a largo plazo suspendiendo el antibiótico oral y continuando solo con el ácido azelaico tópico como mantenimiento durante un periodo prolongado. La rosácea es crónica y recae con frecuencia, por lo que mantener el antibiótico de forma indefinida o suspender todo tratamiento no son las conductas respaldadas.",
+      "pearl": "Tras inducir la remisión con oral + tópico, el mantenimiento a largo plazo se hace con el tópico solo (no con el antibiótico oral indefinido, ni suspendiendo todo).",
+      "trap": "Pensar que una buena respuesta inicial significa remisión definitiva que permite suspender todo, o que hay que mantener el antibiótico oral para siempre.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "Se han observado excelentes resultados a largo plazo para rosácea papulopustular de moderada a grave después del tratamiento con doxiciclina dos veces al día (100 mg/día) en combinación con gel de ácido azelaico al 15% administrado durante 12 semanas, seguido de la terapia de mantenimiento con gel de ácido azelaico durante otras 24 semanas."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: mantener el antibiótico oral de forma indefinida no es la conducta de mantenimiento respaldada.",
+            "No: la rosácea es crónica y recae con frecuencia; suspender todo no está respaldado tras una buena respuesta inicial.",
+            "No: aumentar la dosis del antibiótico no es la conducta de mantenimiento tras lograr la remisión.",
+            "Correcta: el mantenimiento a largo plazo se hace suspendiendo el oral y continuando el tópico por un periodo prolongado."
+      ]
+    },
+    {
+      "id": "mi-c198",
+      "topic": "Dermatología · Rinofima incipiente vs. fibroso maduro",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Hombre de 52 años con rosácea de larga data nota engrosamiento progresivo de la punta nasal con <span class='hy'>poros dilatados e hipertrofia de glándulas sebáceas, sin fibrosis establecida aún</span>. ¿Cuál es el manejo más apropiado en esta etapa?",
+      "options": [
+            "Manejo quirúrgico inmediato (escisión tangencial)",
+            "Higiene palpebral y lágrimas artificiales",
+            "Isotretinoína oral en dosis bajas",
+            "Luz pulsada intensa como único tratamiento"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el rinofima leve o incipiente (hipertrofia sebácea sin fibrosis establecida), la isotretinoína oral puede responder porque disminuye el tamaño de las glándulas sebáceas; el manejo quirúrgico se reserva para los casos más severos y fibróticos. La higiene palpebral no corresponde a esta condición (es para rosácea ocular) y la luz pulsada no es el tratamiento principal del rinofima.",
+      "pearl": "Rinofima leve/incipiente, sin fibrosis todavía: puede responder a isotretinoína oral (reduce el tamaño de las glándulas sebáceas); la cirugía se reserva para casos más severos.",
+      "trap": "Saltar directo a cirugía en un rinofima todavía incipiente, cuando en esa etapa puede responder a tratamiento médico.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "El rinofima leve puede responder a la terapia sistémica con isotretinoína ya que disminuye el tamaño de las glándulas sebáceas, para casos más severos se requiere manejo quirúrgico."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: la cirugía se reserva para los casos más severos y fibróticos, no para el rinofima todavía incipiente.",
+            "No: la higiene palpebral corresponde al manejo de la rosácea ocular, no del rinofima.",
+            "Correcta: en el rinofima leve sin fibrosis, la isotretinoína oral puede responder al reducir el tamaño de las glándulas sebáceas.",
+            "No: la luz pulsada intensa no es el tratamiento principal del rinofima."
+      ]
+    },
+    {
+      "id": "mi-c199",
+      "topic": "Dermatología · Rinofima fibroso avanzado",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Hombre de 66 años consulta por deformidad nasal de varios años de evolución: nariz bulbosa con <span class='hy'>tejido firme y fibroso, poros muy dilatados</span>, que no ha cambiado con ningún tratamiento tópico ni oral que le han formulado. ¿Cuál es el manejo más apropiado en este punto?",
+      "options": [
+            "Isotretinoína oral en dosis altas, ya que a mayor dosis se espera mayor reducción del volumen glandular",
+            "Doxiciclina oral de forma indefinida",
+            "Manejo quirúrgico, como escisión tangencial con bisturí",
+            "Vasoconstrictor tópico (brimonidina) para reducir el volumen nasal"
+      ],
+      "correct": 2,
+      "whyCorrect": "El rinofima fibroso ya establecido no responde a tratamiento médico (tópico ni oral), porque el cambio es estructural. El manejo apropiado es quirúrgico, como la escisión tangencial con bisturí bajo anestesia local o general, que ha dado resultados satisfactorios. La isotretinoína, la doxiciclina indefinida y el vasoconstrictor tópico no revierten la fibrosis ya establecida.",
+      "pearl": "Rinofima fibroso avanzado: no responde a fármacos. El manejo es quirúrgico (escisión tangencial u otras técnicas ablativas).",
+      "trap": "Insistir en tratamiento médico prolongado para un rinofima ya fibroso y establecido, en vez de reconocer que necesita manejo quirúrgico.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "Para casos más severos se requiere manejo quirúrgico. Normalmente se realizan escisiones tangenciales con bisturí bajo anestesia local o general, las cuales han dado resultados satisfactorios."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: el rinofima fibroso ya establecido no responde a tratamiento médico, por más que se aumente la dosis.",
+            "No: la doxiciclina indefinida no revierte la fibrosis ya establecida del rinofima.",
+            "Correcta: el manejo del rinofima fibroso avanzado es quirúrgico, como la escisión tangencial.",
+            "No: el vasoconstrictor tópico actúa sobre el eritema, no sobre el tejido fibroso ya formado."
+      ]
+    },
+    {
+      "id": "mi-c200",
+      "topic": "Dermatología · Rosácea ocular leve",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Mujer de 47 años con rosácea facial refiere sensación de ojo seco, ardor leve y costras matutinas en la base de las pestañas, <span class='hy'>sin dolor ocular ni disminución de la agudeza visual</span>. ¿Cuál es el manejo inicial más apropiado?",
+      "options": [
+            "Higiene palpebral (compresas tibias) y lágrimas artificiales sin preservantes",
+            "Doxiciclina oral sistémica de entrada",
+            "Remisión urgente a oftalmología por sospecha de compromiso corneal",
+            "Corticoide tópico ocular de baja potencia"
+      ],
+      "correct": 0,
+      "whyCorrect": "En la rosácea ocular con síntomas leves (ojo seco, ardor, costras), el manejo inicial es la higiene palpebral y las lágrimas artificiales sin preservantes; no hay datos de alarma que justifiquen un sistémico de entrada, una remisión urgente o un corticoide tópico ocular, que no es de primera línea en este contexto.",
+      "pearl": "Rosácea ocular con síntomas leves (ojo seco, ardor, costras, sin dolor ni baja de visión): higiene palpebral + lágrimas sin preservantes, antes de pensar en sistémico.",
+      "trap": "Escalar de entrada a tratamiento sistémico o a remisión urgente en un cuadro ocular leve sin datos de alarma.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "Ocular rosacea has symptoms of red, dry, gritty, or burning eyes, and initial management includes eyelid hygiene measures and preservative-free artificial tears."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: el manejo inicial de la rosácea ocular leve es la higiene palpebral y las lágrimas sin preservantes.",
+            "No: no hay datos de alarma que justifiquen iniciar un sistémico de entrada en un cuadro ocular leve.",
+            "No: no hay datos de compromiso corneal en este cuadro (sin dolor ni baja de agudeza visual) que justifiquen remisión urgente.",
+            "No: el corticoide tópico ocular no es de primera línea para la rosácea ocular leve."
+      ]
+    },
+    {
+      "id": "mi-c201",
+      "topic": "Dermatología · Rosácea ocular moderada-severa o refractaria",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Hombre de 52 años con rosácea ocular lleva semanas con higiene palpebral estricta y lágrimas sin preservantes, pero <span class='hy'>persiste con inflamación ocular significativa</span>. ¿Cuál es la conducta más apropiada en este punto?",
+      "options": [
+            "Continuar solo con medidas locales, ampliando la frecuencia de la higiene palpebral",
+            "Tetraciclina sistémica y valoración por oftalmología",
+            "Corticoide tópico ocular de alta potencia de forma prolongada",
+            "Suspender toda medida y reevaluar en 6 meses"
+      ],
+      "correct": 1,
+      "whyCorrect": "Cuando los síntomas oculares son más severos o persistentes pese a las medidas locales, los antibióticos tópicos o las tetraciclinas sistémicas suelen ser beneficiosos, y la referencia a oftalmología es aconsejable cuando los síntomas son significativos o empeoran, porque el compromiso ocular puede afectar la visión. Continuar solo con medidas locales, el corticoide tópico prolongado o suspender todo no son conductas respaldadas ante inflamación persistente.",
+      "pearl": "Rosácea ocular que no mejora con medidas locales: tetraciclina sistémica + valoración por oftalmología, porque el compromiso ocular puede afectar la visión.",
+      "trap": "Insistir solo en medidas locales cuando la inflamación ocular ya es persistente o significativa, retrasando el sistémico y la valoración oftalmológica.",
+      "cita": [
+            {
+                  "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+                  "texto": "For more severe symptoms or persistent inflammation, topical antibiotics or systemic tetracyclines are often beneficial. Because ocular involvement can affect vision and lead to complications, referral to an ophthalmologist is advisable when symptoms are significant or worsening."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: las medidas locales no son suficientes cuando la inflamación ocular ya es persistente o significativa.",
+            "Correcta: ante síntomas oculares persistentes o significativos, se recomienda tetraciclina sistémica y valoración por oftalmología.",
+            "No: el corticoide tópico ocular prolongado no es la conducta recomendada para la rosácea ocular.",
+            "No: suspender todo seguimiento no está respaldado cuando hay inflamación ocular persistente, que puede afectar la visión."
+      ]
+    },
+    {
+      "id": "mi-c202",
+      "topic": "Dermatología · Rosácea ocular: banderas rojas de compromiso corneal",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Paciente con rosácea ocular conocida consulta a urgencias por <span class='hy'>dolor ocular intenso, fotofobia marcada y disminución súbita de la agudeza visual</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+            "Iniciar lágrimas artificiales y citar a control ambulatorio en una semana",
+            "Iniciar doxiciclina oral y reevaluar en el servicio de dermatología",
+            "Aumentar la frecuencia de la higiene palpebral en casa",
+            "Remisión urgente a oftalmología"
+      ],
+      "correct": 3,
+      "whyCorrect": "El dolor ocular intenso, la fotofobia marcada y la disminución súbita de la agudeza visual son datos de alarma de posible compromiso corneal en la rosácea ocular, que si no se trata adecuadamente puede llegar a causar ceguera. Ante estos signos, la conducta es la remisión urgente a oftalmología, no un manejo ambulatorio diferido ni medidas puramente locales.",
+      "pearl": "Dolor ocular intenso + fotofobia + baja súbita de visión en rosácea ocular: remisión urgente a oftalmología, porque sin tratamiento adecuado puede llegar a causar ceguera.",
+      "trap": "Manejar como un brote ocular leve más (solo lágrimas o higiene palpebral) un cuadro con signos de alarma que exige evaluación oftalmológica urgente.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "Si no se trata adecuadamente, la rosácea ocular puede llegar a causar ceguera."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: un manejo ambulatorio diferido no es apropiado ante signos de alarma de posible compromiso corneal.",
+            "No: la doxiciclina oral sola, sin remisión urgente, no es suficiente ante estos signos de alarma.",
+            "No: la higiene palpebral por sí sola no es suficiente ante signos de alarma de compromiso corneal.",
+            "Correcta: los signos de alarma obligan a la remisión urgente a oftalmología, por el riesgo de ceguera."
+      ]
+    },
+    {
+      "id": "mi-c203",
+      "topic": "Dermatología · Rosácea papulopustular vs. acné vulgar",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Mujer de 37 años consulta por lesiones faciales inflamatorias que le han manejado como «acné del adulto» sin mejoría. Al examen hay pápulas y pústulas en mejillas, <span class='hy'>sin ningún comedón</span>, y no hay lesiones en el tronco. ¿Cuál de los siguientes hallazgos distingue mejor esta presentación del acné vulgar?",
+      "options": [
+            "La edad de inicio en la adultez, más tardía que la del acné",
+            "La presencia de dolor facial intenso",
+            "La localización exclusiva en el mentón",
+            "La ausencia de respuesta a cualquier tratamiento tópico"
+      ],
+      "correct": 0,
+      "whyCorrect": "El acné vulgar típicamente empieza a una edad más temprana, tiene comedones y suele afectar también el tronco; la ausencia de comedones y el inicio en la edad adulta, como en este caso, orientan hacia rosácea papulopustular en lugar de acné vulgar. El dolor facial intenso y la localización exclusiva en el mentón no son los hallazgos distintivos entre ambas entidades, y la falta de respuesta a cualquier tópico tampoco es un criterio diferencial.",
+      "pearl": "Rosácea papulopustular vs. acné vulgar: el acné empieza a una edad más temprana, tiene comedones y afecta el tronco; la rosácea no tiene comedones y aparece más tarde.",
+      "trap": "Buscar un hallazgo llamativo (dolor, localización) como diferencial, cuando lo clásico es la edad de inicio y la ausencia de comedones.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R. — Tabla 4, diagnóstico diferencial de rosácea papulopustulosa",
+                  "texto": "Acné vulgar • Empieza a una edad más temprana • Hay comedones • Afecta el tronco"
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: el acné vulgar empieza a una edad más temprana que la rosácea papulopustular, que suele aparecer en la edad adulta.",
+            "No: el dolor facial intenso no es el hallazgo distintivo clásico entre rosácea papulopustular y acné vulgar.",
+            "No: la localización exclusiva en el mentón no es el criterio diferencial descrito entre ambas entidades.",
+            "No: la falta de respuesta a cualquier tópico no es un criterio diferencial entre rosácea y acné."
+      ]
+    },
+    {
+      "id": "mi-c204",
+      "topic": "Dermatología · Rosácea pediátrica: elección del antibiótico sistémico",
+      "difficulty": "residencia",
+      "src": "cmq_rosacea24",
+      "vignette": "Niño de 6 años con rosácea facial moderada que no ha respondido a higiene y tratamiento tópico requiere un antibiótico oral. <span class='hy'>Tiene 6 años de edad</span>. ¿Cuál es la elección más apropiada?",
+      "options": [
+            "Doxiciclina oral en dosis bajas",
+            "Minociclina oral",
+            "Eritromicina oral, en lugar de una tetraciclina",
+            "Cualquier tetraciclina, ajustando solo la dosis por peso"
+      ],
+      "correct": 2,
+      "whyCorrect": "El tratamiento de la rosácea en niños es similar al de los adultos, pero se prefiere la eritromicina en lugar de las tetraciclinas (doxiciclina, minociclina), ya que estas últimas están contraindicadas en niños menores de ocho años. Por eso, en este niño de 6 años, ni la doxiciclina, ni la minociclina, ni ninguna tetraciclina ajustada por peso son apropiadas.",
+      "pearl": "Rosácea en menores de 8 años: evitar tetraciclinas (doxiciclina, minociclina); se prefiere la eritromicina oral.",
+      "trap": "Pensar que basta con ajustar la dosis de una tetraciclina por peso para usarla en un niño pequeño, cuando está contraindicada por la edad, no por la dosis.",
+      "cita": [
+            {
+                  "donde": "Medina Vicent NA, Vega Memije ME, Arenas Guzmán R.",
+                  "texto": "El tratamiento para la rosácea en los niños es similar al de los adultos, pero se prefiere la eritromicina en lugar de las tetraciclinas, ya que estas últimas están contraindicadas en niños menores de ocho años."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: la doxiciclina es una tetraciclina, contraindicada en menores de 8 años.",
+            "No: la minociclina también es una tetraciclina, contraindicada en menores de 8 años.",
+            "Correcta: se prefiere la eritromicina en lugar de las tetraciclinas en niños menores de 8 años.",
+            "No: ninguna tetraciclina es apropiada en este niño; la contraindicación es por la edad, no por la dosis."
+      ]
+    },
+    {
+      "id": "mi-c205",
+      "topic": "Dermatología · Rosácea fulminans (pioderma facial)",
+      "difficulty": "residencia",
+      "src": "git_rosfulm16",
+      "vignette": "Mujer joven consulta por aparición súbita, en pocos días, de nódulos faciales grandes y confluentes con pústulas, sin comedones ni signos sistémicos. <span class='hy'>El cuadro inició hace pocos días, sin antecedente de acné previo</span>. ¿Cuál es el manejo recomendado?",
+      "options": [
+            "Isotretinoína oral asociada a un curso corto de corticoide sistémico y tópico",
+            "Doxiciclina oral como monoterapia prolongada",
+            "Corticoide tópico de alta potencia en monoterapia",
+            "Observación expectante, ya que remite espontáneamente sin tratamiento"
+      ],
+      "correct": 0,
+      "whyCorrect": "La rosácea fulminans (antes llamada pioderma facial) es una forma aguda y dramática de rosácea, de inicio súbito en mujeres jóvenes, sin comedones y sin síntomas sistémicos. El tratamiento recomendado es isotretinoína oral asociada a un curso corto de corticoide sistémico y tópico.",
+      "pearl": "Rosácea fulminans: nódulos faciales súbitos sin comedones en mujer joven → isotretinoína oral + curso corto de corticoide sistémico y tópico.",
+      "trap": "Pensar que, por tratarse de una erupción pustulosa aguda, un corticoide tópico solo o la doxiciclina en monoterapia bastan, sin la isotretinoína que es la base del manejo recomendado.",
+      "cita": [
+            {
+                  "donde": "Mantovani L, Zauli S, Virgili A, Bettoli V.",
+                  "texto": "Oral isotretinoin associated with a short course of systemic and topical corticosteroids represent the recommended treatment."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: la isotretinoína oral con un curso corto de corticoide sistémico y tópico es el manejo recomendado en rosácea fulminans.",
+            "No: la doxiciclina en monoterapia prolongada no es el manejo recomendado para este cuadro agudo.",
+            "No: el corticoide tópico solo, sin isotretinoína, no es el manejo recomendado.",
+            "No: la rosácea fulminans requiere tratamiento activo; la observación expectante no es la conducta recomendada."
+      ]
+    },
+    {
+      "id": "mi-c206",
+      "topic": "Dermatología · Rosácea en el embarazo",
+      "difficulty": "residencia",
+      "src": "doj_rosembz21",
+      "vignette": "Gestante con rosácea papulopustular leve-moderada requiere tratamiento tópico. <span class='hy'>Está embarazada actualmente</span>. Entre ivermectina tópica y metronidazol tópico, ¿cuál es la opción más apropiada?",
+      "options": [
+            "Ivermectina tópica, por ser más eficaz que el metronidazol tópico",
+            "Ninguna de las dos, ya que ambas están formalmente contraindicadas en el embarazo",
+            "Isotretinoína oral en dosis bajas, por su perfil de seguridad",
+            "Metronidazol tópico, dado el perfil de seguridad más favorable en el embarazo"
+      ],
+      "correct": 3,
+      "whyCorrect": "Aunque la ivermectina tópica es más eficaz que el metronidazol tópico para la rosácea, tiene una categoría de embarazo más preocupante. El metronidazol tópico tiene un perfil de seguridad más favorable para su uso durante la gestación.",
+      "pearl": "Rosácea en el embarazo: entre ivermectina y metronidazol tópicos, se prefiere el metronidazol por su categoría de embarazo más favorable, aunque sea menos eficaz.",
+      "trap": "Asumir que la opción tópica más eficaz en general (ivermectina) es también la más apropiada en el embarazo, ignorando su categoría de embarazo más preocupante.",
+      "cita": [
+            {
+                  "donde": "Gomolin T, Cline A, Pereira F.",
+                  "texto": "Topical ivermectin was more effective than metronidazole, but has a more concerning pregnancy category."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: la ivermectina tópica, pese a ser más eficaz, tiene una categoría de embarazo más preocupante.",
+            "No: el metronidazol tópico sí es una opción con perfil de seguridad más favorable en el embarazo.",
+            "No: la isotretinoína oral está contraindicada en el embarazo por teratogenicidad.",
+            "Correcta: el metronidazol tópico tiene un perfil de seguridad más favorable que la ivermectina tópica durante la gestación."
+      ]
+    },
+    {
+      "id": "mi-c207",
+      "topic": "Dermatología · Eritema de rebote con brimonidina tópica",
+      "difficulty": "residencia",
+      "src": "doj_rosbrim15",
+      "vignette": "Mujer con rosácea eritematotelangiectásica inicia brimonidina tópica con buena respuesta inicial, pero refiere que, varias horas después de cada aplicación, el eritema facial empeora progresivamente respecto a su estado basal, mejorando solo con una nueva aplicación. <span class='hy'>El empeoramiento ocurre horas después de cada aplicación, no con la primera dosis</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+            "Reconocer un eritema de rebote asociado a la brimonidina y suspenderla",
+            "Aumentar la frecuencia de aplicación de la brimonidina para sostener el efecto",
+            "Duplicar la concentración de la brimonidina tópica",
+            "Interpretar el empeoramiento como progresión natural de la rosácea, sin relación con el fármaco"
+      ],
+      "correct": 0,
+      "whyCorrect": "El patrón descrito —empeoramiento progresivo del eritema basal horas después de cada aplicación, que mejora solo con una nueva dosis— corresponde a un eritema de rebote asociado al uso tópico de brimonidina, un efecto adverso reportado y potencialmente angustiante para el paciente. La conducta apropiada es reconocerlo y suspender el medicamento.",
+      "pearl": "Brimonidina tópica: un eritema que empeora horas después de cada aplicación y mejora con una nueva dosis sugiere eritema de rebote, no progresión de la rosácea.",
+      "trap": "Atribuir el empeoramiento a la evolución natural de la rosácea o intentar sostener el efecto aumentando la dosis o la frecuencia, en lugar de reconocer el patrón de rebote y suspender el fármaco.",
+      "cita": [
+            {
+                  "donde": "Werner K, Kobayashi TT.",
+                  "texto": "Rebound erythema secondary to use of topical brimonidine in the setting of rosacea is an important, possibly significantly distressing potential side effect."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "Correcta: el patrón descrito corresponde a eritema de rebote por brimonidina tópica; la conducta apropiada es suspenderla.",
+            "No: aumentar la frecuencia de aplicación perpetúa el ciclo de rebote en lugar de resolverlo.",
+            "No: duplicar la concentración no está descrito como manejo y no resuelve el rebote.",
+            "No: el patrón horario descrito, ligado a cada aplicación, no corresponde a progresión espontánea de la enfermedad."
+      ]
+    },
+    {
+      "id": "mi-c208",
+      "topic": "Dermatología · Rosácea inducida por corticoide refractaria",
+      "difficulty": "residencia",
+      "src": "ccid_rostofa22",
+      "vignette": "Paciente con rosácea inducida por el uso prolongado de corticoide tópico facial no mejora pese al tratamiento convencional tras suspender el corticoide. <span class='hy'>No ha respondido al tratamiento convencional</span>. ¿Cuál de las siguientes opciones ha mostrado buena respuesta clínica en este escenario?",
+      "options": [
+            "Reiniciar el mismo corticoide tópico a menor potencia",
+            "Un inhibidor de JAK como el tofacitinib",
+            "Retinoide tópico en altas concentraciones",
+            "Benzoilperóxido tópico en monoterapia"
+      ],
+      "correct": 1,
+      "whyCorrect": "En un caso de rosácea inducida por corticoide refractaria al tratamiento convencional, el inhibidor de JAK tofacitinib ha mostrado buena eficacia clínica, por lo que se plantea como una alternativa prometedora para pacientes que no responden a la terapia convencional.",
+      "pearl": "Rosácea inducida por corticoide refractaria al manejo convencional: el tofacitinib (inhibidor de JAK) es una alternativa con buena respuesta descrita.",
+      "trap": "Reiniciar el corticoide tópico que causó el cuadro, aunque sea a menor potencia, perpetúa la rosácea inducida por esteroide en lugar de tratarla.",
+      "cita": [
+            {
+                  "donde": "Li T, Wang H, Wang C, Hao P.",
+                  "texto": "JAK inhibitor tofacitinib may be a promising agent for the treatment with steroid-induced rosacea, especially for patients who have failed to conventional therapy."
+            }
+      ],
+      "verificado": "2026-12-15",
+      "porOpcion": [
+            "No: reiniciar el corticoide tópico, aunque a menor potencia, perpetúa la causa del cuadro.",
+            "Correcta: el tofacitinib, un inhibidor de JAK, ha mostrado buena respuesta en rosácea inducida por corticoide refractaria.",
+            "No: el retinoide tópico en altas concentraciones no está descrito como manejo de este escenario refractario.",
+            "No: el benzoilperóxido en monoterapia no está descrito como manejo de este escenario refractario."
+      ]
     }
   ],
   "fichas": [
