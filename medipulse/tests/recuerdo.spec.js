@@ -14,6 +14,17 @@ test("las cifras de la perla se completan de memoria; los años no se ocultan", 
   expect(r).toEqual([["10", "1", "135"], {caso: "Mujer de 30 años. Dato.", preg: "¿Qué haces ahora?"}]);
 });
 
+test("recuerdoNum: una cifra con coma de miles vale igual que sin ella", async ({ page }) => {
+  await page.goto("/");
+  const r = await page.evaluate(() => [
+    recuerdoNum("2,000") === recuerdoNum("2000"),
+    recuerdoNum("20,000") === recuerdoNum("20000"),
+    recuerdoNum("4,5") === recuerdoNum("4.5"),   // coma decimal (no de miles) sigue funcionando
+    recuerdoNum("4,5") === recuerdoNum("45"),
+  ]);
+  expect(r).toEqual([true, true, true, false]);
+});
+
 test("tras fallar, el resumen ofrece el recuerdo libre: sin opciones, cifras de memoria y autocalificación", async ({ page }) => {
   await page.goto("/");
   await page.evaluate(() => startSession({label: "x", tag: "norm", stages: [{name: "x", items: [{t: "q", id: 4}]}]}));
