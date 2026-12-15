@@ -21,7 +21,8 @@ function recuerdoCifras(perla){
   }
   return out;
 }
-const recuerdoNum = s => String(s || "").trim().replace(",", ".").replace(/^0+(?=\d)/, "");
+// Una coma seguida de exactamente 3 dígitos es de miles (se quita); si no, es coma decimal (pasa a punto).
+const recuerdoNum = s => String(s || "").trim().replace(/,(\d{3})(?!\d)/g, "$1").replace(",", ".").replace(/^0+(?=\d)/, "");
 function recuerdoPerlaHTML(perla, cifras, abierta){
   let html = "", k = 0;
   cifras.forEach((c, j) => {

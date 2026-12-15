@@ -94,13 +94,13 @@ test("preguntas con IA de un punto: envía solo ese punto y abre la revisión", 
 test("el área de la libreta es libre y se edita; las fichas la llevan como etiqueta", async ({ page }) => {
   await page.goto("/"); await conLibreta(page);
   await page.click("#apRen");
-  await page.fill("#apRenA", "Otorrinolaringología");
+  await page.fill("#apRenA", "Dermatología");
   await page.click("#apRenOk");
-  await expect(page.locator("#apBox")).toContainText("Otorrinolaringología");
+  await expect(page.locator("#apBox")).toContainText("Dermatología");
   await page.click(".appt >> nth=0 >> [data-apf]");
-  await expect(page.locator(".eBadge")).toHaveValue("Otorrinolaringología");
+  await expect(page.locator(".eBadge")).toHaveValue("Dermatología");
   await page.click(".eSave");
-  expect(await page.evaluate(() => [S.userH[0].specialty, S.userH[0].badge])).toEqual(["Medicina Interna", "Otorrinolaringología"]);
+  expect(await page.evaluate(() => [S.userH[0].specialty, S.userH[0].badge])).toEqual(["Medicina Interna", "Dermatología"]);
 });
 
 test("escribir en el buscador y quedarse sin libretas antes de que termine la espera no deja un error de JavaScript", async ({ page }) => {
