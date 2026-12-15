@@ -290,6 +290,246 @@ MP_CONTENIDO.agregar({
         "Correcta: con deterioro grave, ISRS más TCC con exposición y prevención de respuesta.",
         "No: con deterioro grave se requiere TCC intensiva con exposición."
       ]
+    },
+    {
+      "id": "psq-c09",
+      "topic": "Depresión mayor · Umbral diagnóstico frente a otros diagnósticos similares",
+      "difficulty": "residencia",
+      "src": "dsm5tr",
+      "vignette": "Mujer de 31 años consulta por ánimo triste y anhedonia presentes casi todos los días durante <span class='hy'>las últimas 2 semanas</span>, junto con insomnio, fatiga y disminución del apetito, sin un desencadenante identificable. No hay antecedente de duelo reciente ni de un estresor psicosocial claro. ¿Cuál es el diagnóstico más apropiado?",
+      "options": [
+        "Trastorno depresivo mayor",
+        "Trastorno de adaptación con ánimo deprimido",
+        "Trastorno depresivo persistente (distimia)",
+        "Duelo no complicado"
+      ],
+      "correct": 0,
+      "whyCorrect": "Cumple el umbral del DSM-5-TR para un episodio depresivo mayor: al menos 5 síntomas presentes casi todos los días durante el mismo período de 2 semanas, siendo uno de ellos el ánimo deprimido o la anhedonia (aquí tiene ambos, más insomnio, fatiga y cambio de apetito = 5 síntomas).",
+      "pearl": "El umbral son 5 síntomas en 2 semanas, y al menos uno debe ser ánimo deprimido o anhedonia; no basta con cualquier combinación de síntomas inespecíficos.",
+      "trap": "Confundir con trastorno de adaptación (requiere un estresor identificable y no siempre alcanza el umbral de síntomas) o con distimia (requiere síntomas de menor intensidad durante al menos 2 años, no 2 semanas).",
+      "cita": [
+        {
+          "donde": "StatPearls (Bains N, et al.), Major Depressive Disorder, NCBI Bookshelf NBK559078",
+          "texto": "Per the Diagnostic and Statistical Manual of Mental Disorders, 5th Edition (DSM-5), an individual must have five of the above-mentioned symptoms, of which one must be a depressed mood or anhedonia causing social or occupational impairment, to be diagnosed with MDD."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "Correcta: cumple el umbral de 5 síntomas en 2 semanas, incluyendo ánimo deprimido y anhedonia.",
+        "No: el trastorno de adaptación requiere un estresor psicosocial identificable, que aquí no está presente.",
+        "No: la distimia requiere síntomas de menor intensidad durante al menos 2 años, no un cuadro de 2 semanas con 5 síntomas.",
+        "No: el duelo no complicado no cursa con el cuadro sintomático completo de un episodio depresivo mayor ni se presenta sin pérdida reciente."
+      ]
+    },
+    {
+      "id": "psq-c10",
+      "topic": "Trastorno bipolar · Manía frente a hipomanía: criterio de duración",
+      "difficulty": "dificil",
+      "src": "dsm5tr",
+      "vignette": "Hombre de 27 años con antecedente de trastorno bipolar es llevado a urgencias por su familia. Lleva <span class='hy'>4 días</span> con ánimo eufórico-irritable, disminución de la necesidad de dormir, grandiosidad y lenguaje acelerado; durante el episodio intentó saltar desde un puente convencido de que podía volar, por lo que requiere hospitalización involuntaria. ¿Cómo se clasifica este episodio según los criterios diagnósticos?",
+      "options": [
+        "Episodio hipomaníaco, por la duración de apenas 4 días",
+        "Episodio mixto, por combinar euforia e irritabilidad",
+        "Ciclotimia, por el antecedente previo de trastorno bipolar",
+        "Episodio maníaco: la hospitalización sustituye el requisito de duración"
+      ],
+      "correct": 3,
+      "whyCorrect": "El episodio maníaco se define como un período de ánimo anormal y persistentemente elevado, expansivo o irritable con aumento de la actividad o energía, que dura al menos 1 semana y la mayor parte del día, casi todos los días, o de cualquier duración si es necesaria la hospitalización. Aquí la hospitalización por riesgo de daño hace que el criterio se cumpla aunque solo lleve 4 días.",
+      "pearl": "La hipomanía (≥4 días) nunca requiere hospitalización ni causa deterioro funcional marcado; si hay hospitalización, psicosis o deterioro grave, el episodio es maníaco sin importar la duración.",
+      "trap": "Mirar solo el número de días (4, que parecería hipomanía) sin considerar que la hospitalización por sí sola satisface el criterio de duración para manía.",
+      "cita": [
+        {
+          "donde": "StatPearls, Bipolar Disorder, NCBI Bookshelf NBK558998",
+          "texto": "A manic episode is defined as a distinct period of abnormally and persistently elevated, expansive, or irritable mood and abnormally increased goal-directed activity or energy, lasting at least 1 week and present most of the day, nearly every day, or of any duration if hospitalization is necessary."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: la duración en días por sí sola no decide la clasificación cuando hay hospitalización.",
+        "No: 'episodio mixto' no es una categoría diagnóstica separada en el DSM-5-TR; se usa el especificador 'con características mixtas'.",
+        "No: la ciclotimia no se aplica a un episodio agudo como este, sino a un patrón crónico de síntomas leves.",
+        "Correcta: la hospitalización necesaria por el episodio hace que se clasifique como manía, aunque lleve solo 4 días."
+      ]
+    },
+    {
+      "id": "psq-c11",
+      "topic": "Delirium · Diferenciación de la demencia por inicio y curso",
+      "difficulty": "residencia",
+      "src": "dsm5tr",
+      "vignette": "Hombre de 78 años, sin diagnóstico previo de deterioro cognitivo, es hospitalizado por una infección urinaria. En <span class='hy'>las últimas 24 horas</span> presenta desorientación, dificultad marcada para mantener la atención en la conversación, y los familiares notan que está lúcido por momentos y confuso minutos después, empeorando durante la noche. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Delirium",
+        "Demencia de inicio agudo",
+        "Trastorno psicótico breve",
+        "Depresión con síntomas cognitivos (pseudodemencia)"
+      ],
+      "correct": 0,
+      "whyCorrect": "El delirium se caracteriza por alteración de la atención y la conciencia que se desarrolla en un período corto (horas a días) y tiende a fluctuar durante el día, típicamente secundario a una causa médica identificable (aquí, la infección urinaria). La demencia, en contraste, tiene un inicio insidioso y un curso estable, no fluctuante.",
+      "pearl": "Inicio agudo + curso fluctuante + falla de atención = delirium hasta demostrar lo contrario; buscar y tratar la causa subyacente es el paso prioritario, no solo sedar o esperar.",
+      "trap": "Llamarlo 'demencia de inicio agudo': la demencia, por definición, no tiene un inicio agudo ni un curso fluctuante en horas.",
+      "cita": [
+        {
+          "donde": "Merck Manual Professional Edition, Delirium (Diagnosis of Delirium)",
+          "texto": "Disturbance in attention (eg, difficulty focusing or following what is said) and awareness (ie, reduced orientation to the environment) ... The disturbance develops over a short period of time (over hours to days) and tends to fluctuate during the day."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "Correcta: inicio agudo, curso fluctuante y falla de atención con causa médica identificable son el cuadro típico de delirium.",
+        "No: la demencia no tiene un inicio agudo en horas; es un diagnóstico de exclusión aquí.",
+        "No: no hay síntomas psicóticos predominantes descritos, y el curso fluctuante apunta a delirium.",
+        "No: la pseudodemencia depresiva tiene un curso más insidioso y no fluctúa en horas como aquí."
+      ]
+    },
+    {
+      "id": "psq-c12",
+      "topic": "TDAH en adultos · Umbral de síntomas distinto al de la infancia",
+      "difficulty": "residencia",
+      "src": "dsm5tr",
+      "vignette": "Mujer de 24 años consulta por dificultad para concentrarse en el trabajo. Refiere 5 síntomas de inatención (falla en prestar atención a detalles, dificultad para mantener la atención, parece no escuchar, no sigue instrucciones hasta el final, evita tareas que requieren esfuerzo mental sostenido) presentes en los últimos 6 meses, tanto en el trabajo como en su vida social. Al indagar, refiere que varios de estos síntomas ya estaban presentes <span class='hy'>desde antes de los 12 años</span>, aunque nunca fue evaluada en ese momento. ¿Cumple los criterios diagnósticos de TDAH?",
+      "options": [
+        "No, el umbral en adultos también es de 6 síntomas de inatención",
+        "No, el TDAH no puede diagnosticarse por primera vez en la edad adulta",
+        "Sí, en adultos basta con 5 síntomas y hay síntomas desde antes de los 12 años",
+        "Sí, pero solo si los síntomas aparecieron después de los 12 años"
+      ],
+      "correct": 2,
+      "whyCorrect": "El DSM-5-TR reduce el umbral de síntomas para adolescentes mayores y adultos (17 años o más): se requieren al menos 5 síntomas (no 6, que aplica a niños menores) de inatención o de hiperactividad-impulsividad, además de evidencia de que varios síntomas ya estaban presentes antes de los 12 años, aunque el diagnóstico formal se haga en la adultez.",
+      "pearl": "En ≥17 años el umbral baja a 5 síntomas por dominio; lo que no cambia es la exigencia de que el patrón haya comenzado antes de los 12 años.",
+      "trap": "Aplicar el umbral de 6 síntomas (el de los niños) a un adulto, o rechazar el diagnóstico solo porque se evalúa por primera vez en la adultez.",
+      "cita": [
+        {
+          "donde": "DSM-5-TR, criterios diagnósticos de TDAH (reproducidos en wvadhd.org, DSM-5-TR Criteria for Attention-Deficit/Hyperactivity Disorder)",
+          "texto": "For older adolescents and adults (age 17 and older), at least five symptoms are required. ... Several inattentive or hyperactive-impulsive symptoms were present prior to age 12."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el umbral de 6 síntomas es para niños; en adultos (≥17 años) basta con 5.",
+        "No: el diagnóstico sí puede formalizarse en la adultez, siempre que haya evidencia de síntomas desde antes de los 12 años.",
+        "Correcta: cumple el umbral de 5 síntomas para adultos, y hay evidencia retrospectiva de síntomas antes de los 12 años.",
+        "No: el criterio exige evidencia de síntomas antes de los 12 años, no después; esta opción invierte el criterio."
+      ]
+    },
+    {
+      "id": "psq-c13",
+      "topic": "Trastorno de pánico · Ataque de pánico aislado frente al trastorno",
+      "difficulty": "residencia",
+      "src": "dsm5tr",
+      "vignette": "Hombre de 33 años tuvo un episodio único de taquicardia, disnea, sudoración y miedo intenso a morir que alcanzó su punto máximo en pocos minutos, hace <span class='hy'>2 semanas</span>, y se resolvió espontáneamente. Desde entonces no ha tenido más episodios, no le preocupa tener otro y no ha cambiado ninguna de sus actividades habituales. ¿Cumple los criterios diagnósticos de trastorno de pánico?",
+      "options": [
+        "Sí, un ataque de pánico ya es por sí solo diagnóstico de trastorno de pánico",
+        "Sí, porque tuvo taquicardia, disnea y miedo intenso, que son suficientes",
+        "No, falta el mes de preocupación persistente o el cambio de conducta tras el ataque",
+        "No, porque los ataques de pánico no pueden ser episodios aislados"
+      ],
+      "correct": 2,
+      "whyCorrect": "El ataque de pánico es una especificación de síntomas, no un diagnóstico por sí mismo. El trastorno de pánico requiere, además de ataques recurrentes e inesperados, que al menos uno sea seguido de 1 mes o más de preocupación persistente por tener más ataques, por sus consecuencias, o de un cambio de conducta desadaptativo relacionado (como evitación). Este paciente no cumple ese segundo criterio.",
+      "pearl": "Un ataque de pánico aislado y sin secuelas conductuales/cognitivas no es trastorno de pánico; lo que define el trastorno es lo que pasa en el mes después del ataque.",
+      "trap": "Diagnosticar trastorno de pánico solo por la presencia de un ataque de pánico, sin verificar el mes de preocupación persistente o cambio conductual que exige el criterio.",
+      "cita": [
+        {
+          "donde": "StatPearls, Panic Disorder, NCBI Bookshelf NBK430973",
+          "texto": "According to DSM 5 (Fifth Edition) criteria, at least one panic attack must be followed by one month or more of persistent concern over having more attacks, worry about the consequences of the attacks or maladaptive behavior such as avoidance of work or school activities."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: un ataque de pánico es un especificador de síntomas, no un diagnóstico por sí solo.",
+        "No: los síntomas del ataque en sí no bastan; lo que falta es la secuela de al menos 1 mes.",
+        "Correcta: falta el mes de preocupación persistente o cambio de conducta exigido tras el ataque.",
+        "No: sí pueden ocurrir como episodios aislados; lo que determina el trastorno es lo que ocurre después."
+      ]
+    },
+    {
+      "id": "psq-c14",
+      "topic": "Abstinencia alcohólica · Umbral diagnóstico de síntomas",
+      "difficulty": "basica",
+      "src": "dsm5tr",
+      "vignette": "Hombre de 45 años con consumo crónico y abundante de alcohol suspendió el consumo hace <span class='hy'>18 horas</span>. Presenta temblor de manos, insomnio, náuseas y ansiedad, sin alucinaciones ni convulsiones. ¿Cumple los criterios diagnósticos de síndrome de abstinencia alcohólica?",
+      "options": [
+        "No, las alucinaciones o las convulsiones son obligatorias para el diagnóstico",
+        "Sí, cumple el cese de consumo abundante más al menos 2 síntomas del criterio (tiene 4)",
+        "No, se requieren al menos 4 síntomas, no 2, para el diagnóstico",
+        "Sí, pero solo si los síntomas aparecen después de 72 horas de abstinencia"
+      ],
+      "correct": 1,
+      "whyCorrect": "El criterio diagnóstico exige el cese o la reducción de un consumo de alcohol abundante y prolongado, más 2 o más de un listado de síntomas (autonómicos, temblor, insomnio, náuseas o vómito, alucinaciones transitorias, agitación psicomotora, ansiedad, o convulsiones) que se desarrollan en horas a pocos días tras el cese. Este paciente cumple ambos criterios con margen (4 síntomas, no solo 2).",
+      "pearl": "Ni las alucinaciones ni las convulsiones son obligatorias: son síntomas posibles dentro de la lista, y basta con 2 cualesquiera de los 8 listados.",
+      "trap": "Pensar que se necesitan los síntomas más graves (alucinaciones, convulsiones) para diagnosticar abstinencia, cuando el umbral real es solo 2 síntomas de una lista de 8, que pueden ser leves.",
+      "cita": [
+        {
+          "donde": "DSM-5, criterios diagnósticos de abstinencia alcohólica (reproducidos en wikidoc.org, Alcohol withdrawal diagnostic criteria)",
+          "texto": "A. Cessation of (or reduction in) alcohol use that has been heavy and prolonged. ... B. Two (or more) of the following, developing within several hours to a few days after the cessation of (or reduction in) alcohol use described in Criterion A: 1. Autonomic hyperactivity ... 2. Increased hand tremor. 3. Insomnia. 4. Nausea or vomiting. 5. Transient visual, tactile, or auditory hallucinations or illusions. 6. Psychomotor agitation. 7. Anxiety. 8. Generalized tonic-clonic seizures."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: las alucinaciones y convulsiones son solo 2 de los 8 síntomas posibles, no son obligatorias.",
+        "Correcta: cumple el cese de consumo abundante más al menos 2 síntomas del listado (tiene 4).",
+        "No: el umbral real son 2 síntomas, no 4.",
+        "No: el criterio no exige un tiempo mínimo de 72 horas; los síntomas se desarrollan en horas a pocos días."
+      ]
+    },
+    {
+      "id": "psq-c15",
+      "topic": "Riesgo suicida · Uso inapropiado de escalas de estratificación",
+      "difficulty": "residencia",
+      "src": "nice_ng225",
+      "vignette": "Paciente que consulta a urgencias tras un episodio de autolesión. El equipo que lo atiende aplica una escala estructurada de estratificación de riesgo y, al obtener un puntaje de <span class='hy'>\"riesgo bajo\"</span>, decide dar de alta sin una evaluación clínica adicional. ¿Qué es lo incorrecto en esta conducta?",
+      "options": [
+        "Nada: las escalas de riesgo son la herramienta recomendada para decidir el alta",
+        "Usar la escala para decidir el alta, en vez de una evaluación clínica individualizada",
+        "El error fue no usar una escala distinta, más validada que la empleada",
+        "El error fue no repetir la misma escala dos veces para confirmar el resultado"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las guías actuales son explícitas: no se deben usar herramientas ni escalas de evaluación de riesgo para predecir el suicidio futuro o la repetición de la autolesión, ni para decidir quién recibe tratamiento o quién es dado de alta, ni para clasificar a la persona en 'riesgo bajo/medio/alto' con ese fin. El error no es la escala elegida, sino usar cualquier escala con ese propósito.",
+      "pearl": "Ninguna escala de estratificación (ni SAD PERSONS ni otra) debe decidir el alta o el tratamiento: la decisión es clínica e individualizada, no un puntaje.",
+      "trap": "Pensar que el problema fue la escala específica o la falta de repetirla, cuando el problema de fondo es usar cualquier escala de este tipo para esa decisión.",
+      "cita": [
+        {
+          "donde": "NICE NG225 Self-harm: assessment, management and preventing recurrence (2022), recomendaciones 1.6.1-1.6.2",
+          "texto": "Do not use risk assessment tools and scales to predict future suicide or repetition of self-harm. Do not use risk assessment tools and scales to determine who should and should not be offered treatment or who should be discharged."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: las guías actuales desaconsejan explícitamente usar escalas de riesgo para decidir el alta.",
+        "Correcta: el error es usar la escala para esa decisión, no cuál escala se usó.",
+        "No: el problema no es la escala específica; es usar cualquier escala con ese propósito.",
+        "No: repetir la escala no corrige el problema de fondo, que es depender de un puntaje para decidir el alta."
+      ]
+    },
+    {
+      "id": "psq-c16",
+      "topic": "Síndrome neuroléptico maligno · Diferenciación del síndrome serotoninérgico",
+      "difficulty": "dificil",
+      "src": "ijtr_ss19",
+      "vignette": "Paciente en tratamiento con un antipsicótico desde hace <span class='hy'>4 días</span> desarrolla, de forma progresiva, rigidez muscular, hipertermia y alteración del estado de conciencia. Al examen: hiporreflexia y rigidez tipo 'en tubo de plomo', sin clonus ni mioclonías. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Síndrome serotoninérgico, por la hipertermia y la rigidez muscular",
+        "Hipertermia maligna, desencadenada por un anestésico inhalado o succinilcolina",
+        "Toxicidad anticolinérgica, por la alteración del estado de conciencia",
+        "Síndrome neuroléptico maligno, por el curso en días y la rigidez en tubo de plomo"
+      ],
+      "correct": 3,
+      "whyCorrect": "El síndrome neuroléptico maligno (SNM) típicamente se instaura en días (no horas) tras el uso de un antagonista dopaminérgico, con disminución de la actividad neuromuscular (hipocinesia y rigidez 'en tubo de plomo'); la hiperreflexia y el clonus son raros en el SNM. El síndrome serotoninérgico, en cambio, suele instaurarse más rápido (usualmente en menos de 24 horas) y se caracteriza por hiperactividad neuromuscular (hiperreflexia, clonus, mioclonías).",
+      "pearl": "SNM: días, hipocinesia, rigidez en tubo de plomo, hiporreflexia, sin clonus. Síndrome serotoninérgico: más rápido, hiperreflexia con clonus y mioclonías.",
+      "trap": "Diagnosticar síndrome serotoninérgico solo por la hipertermia y la rigidez, sin notar que la ausencia de clonus/hiperreflexia y el curso en días apuntan a SNM.",
+      "cita": [
+        {
+          "donde": "Scotton WJ, Hill LJ, Williams AC, Barnes NM, Serotonin Syndrome: Pathophysiology, Clinical Features, Management, and Potential Future Directions",
+          "texto": "While SS is characterised by neuromuscular hyperactivity (hyperreflexia with clonus, myoclonus, and tremor), in NMS, there is usually decreased neuromuscular activity with extrapyramidal features (hypokinesia and lead-pipe rigidity). Importantly in NMS, hyperreflexia and clonus are rarely feature[d]. ... Established orthodoxy is that NMS develops over days to weeks while SS develops more rapidly (usually within 24 h)."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: el síndrome serotoninérgico cursa con hiperreflexia y clonus, no con hiporreflexia.",
+        "No: no hay exposición a anestésicos inhalados ni succinilcolina en este caso.",
+        "No: la toxicidad anticolinérgica cursa con tono y reflejos normales, no con rigidez en tubo de plomo.",
+        "Correcta: curso en días, hipocinesia, rigidez en tubo de plomo e hiporreflexia son el cuadro típico de SNM."
+      ]
     }
   ],
   "fichas": [],

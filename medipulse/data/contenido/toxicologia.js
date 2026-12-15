@@ -849,6 +849,40 @@ MP_CONTENIDO.agregar({
         "No: la piel seca (sin diaforesis) es el hallazgo del toxidrome anticolinérgico, no del colinérgico, que sí es diaforético.",
         "No: la diaforesis (presente o ausente), no solo el color de la piel, es el dato diferencial clave entre estos toxidromes."
       ]
+    },
+    {
+      "id": "tox-c26",
+      "topic": "Serpientes y alacranes · Accidente ofídico Bothrópico: dosis del antiveneno según gravedad",
+      "difficulty": "residencia",
+      "src": "minsalud_tox_ofidico",
+      "vignette": "Hombre de 32 años, con peso corporal elevado, es mordido en el pie por una serpiente del género Bothrops. A las pocas horas presenta edema progresivo del miembro con hemorragia local y <span class='hy'>tiempos de coagulación aumentados en un 50%</span> (envenenamiento sistémico moderado). Un interno propone calcular la dosis de suero antiofídico en mg/kg, como con cualquier otro fármaco. ¿Es correcta esta conducta?",
+      "options": [
+        "Sí, la dosis de antiveneno se calcula por mg/kg según el peso del paciente",
+        "No, primero debe administrarse la dosis máxima sin importar la gravedad del cuadro",
+        "No: la dosis se determina según la gravedad del envenenamiento, no según el peso",
+        "Sí, pero solo si el paciente pesa más de 80 kg"
+      ],
+      "correct": 2,
+      "whyCorrect": "La dosis de suero antiofídico neutraliza una cantidad de veneno ya inoculado, no se ajusta al peso corporal del paciente. La guía clasifica la gravedad del envenenamiento (ausente, leve, moderado, severo según el edema, la hemorragia y el grado de alteración de los tiempos de coagulación) y fija la dosis mínima necesaria de viales según esa gravedad: para un cuadro sistémico moderado, de 7 a 12 viales por vía endovenosa.",
+      "pearl": "La dosis de antiveneno se define por la gravedad del envenenamiento (según la tabla de viales), no por el peso ni la edad del paciente: un niño y un adulto con el mismo grado de envenenamiento reciben la misma dosis.",
+      "trap": "Calcular la dosis de antiveneno en mg/kg como si fuera un fármaco convencional, cuando la dosis real depende de la gravedad clínica del envenenamiento, no del peso corporal.",
+      "cita": [
+        {
+          "donde": "Ayerbe S., Guías para el Manejo de Urgencias Toxicológicas, cap. Accidente Ofídico Bothrópico",
+          "texto": "Dosis inicial: dependiente de la severidad del caso y el tipo de antiveneno disponible."
+        },
+        {
+          "donde": "Ayerbe S., Guías para el Manejo de Urgencias Toxicológicas, Tabla 56. Dosis mínima necesaria de SAO Monovalente Bothrópico o Polivalente Bothrópico-Crotálico según severidad del cuadro tóxico en el Accidente Bothrópico",
+          "texto": "Sistémico Leve: 4 a 6 Viales por vía endovenosa. Sistémico Moderado: 7 a 12 viales por vía endovenosa. Sistémico Severo: 13 a 20 viales por vía endovenosa."
+        }
+      ],
+      "verificado": "2026-12-14",
+      "porOpcion": [
+        "No: la dosis no se calcula en mg/kg; depende de la gravedad del envenenamiento.",
+        "No: la dosis inicial corresponde a la gravedad del caso, no siempre a la dosis máxima.",
+        "Correcta: para envenenamiento sistémico moderado, la dosis es de 7 a 12 viales.",
+        "No: el peso corporal del paciente no modifica la dosis de antiveneno según esta guía."
+      ]
     }
   ],
   "fichas": [],
