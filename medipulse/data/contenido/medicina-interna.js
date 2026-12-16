@@ -7538,6 +7538,130 @@ MP_CONTENIDO.agregar({
         "No: la vacuna VSR está indicada desde los 60 años, no antes; y la influenza se recomienda anualmente en todos los adultos, no se omite.",
         "No: la guía no limita la vacunación a una sola presentación (PPSV23) repetida cada 5 años de forma indefinida."
       ]
+    },
+    {
+      "id": "mi-c215",
+      "topic": "Dermatología · Rosácea: tratamiento dirigido por fenotipo clínico",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Mujer de 40 años con rosácea presenta a la vez eritema centrofacial persistente con telangiectasias y, en otra zona de la cara, pápulas y pústulas inflamatorias activas: <span class='hy'>cumple rasgos de más de un fenotipo a la vez</span>. ¿Cuál es el enfoque de tratamiento más apropiado?",
+      "options": [
+        "Individualizar el tratamiento combinando terapias dirigidas a cada fenotipo presente",
+        "Clasificarla en un único subtipo fijo y tratarla solo según ese subtipo de por vida",
+        "Iniciar isotretinoína sistémica de entrada solo por presentar más de un fenotipo",
+        "No iniciar ningún tratamiento hasta definir un solo fenotipo predominante en ella"
+      ],
+      "correct": 0,
+      "whyCorrect": "La rosácea se maneja de forma más efectiva cuando el tratamiento se individualiza según los fenotipos presentes (eritematotelangiectásico, papulopustular, fimatoso, ocular), que pueden coexistir y recibir terapias dirigidas combinadas, en lugar de forzar un único subtipo fijo o esperar a que se defina uno solo antes de tratar.",
+      "pearl": "La rosácea no es un diagnóstico de subtipo único: el tratamiento se dirige a los fenotipos presentes, que pueden combinarse en el mismo paciente.",
+      "trap": "Forzar la clasificación en un solo subtipo fijo, o escalar directo a isotretinoína, cuando en realidad coexisten varios fenotipos y cada uno admite terapia dirigida.",
+      "cita": [
+        {
+          "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL. Expert opinion.",
+          "texto": "Rosacea management is most effective when treatment is individualized based on phenotype."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: el manejo más efectivo individualiza el tratamiento según los fenotipos presentes, que pueden combinarse.",
+        "No: la rosácea no exige forzar un único subtipo fijo cuando coexisten varios fenotipos.",
+        "No: la isotretinoína de entrada no es el manejo inicial recomendado solo por presentar más de un fenotipo.",
+        "No: no es necesario esperar a definir un solo fenotipo predominante antes de tratar; se individualiza según lo presente."
+      ]
+    },
+    {
+      "id": "mi-c216",
+      "topic": "Dermatología · Rosácea papulopustular: terapia oral combinada tras falla tópica",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Hombre de 45 años con rosácea papulopustular moderada lleva <span class='hy'>8 semanas con metronidazol tópico al 1%</span> sin respuesta adecuada; persisten pápulas y pústulas inflamatorias centrofaciales. ¿Cuál es el siguiente paso más apropiado?",
+      "options": [
+        "Suspender todo tratamiento tópico y continuar solo con protector solar",
+        "Iniciar corticoide tópico de alta potencia para un control más rápido",
+        "Agregar doxiciclina oral en dosis antiinflamatoria (40 mg/día) junto con la terapia tópica",
+        "Iniciar isotretinoína en dosis estándar de acné (0.5-1 mg/kg/día) de entrada"
+      ],
+      "correct": 2,
+      "whyCorrect": "Los medicamentos orales, incluida la doxiciclina en dosis antiinflamatoria, son eficaces en formas leves a moderadas de rosácea y pueden prescribirse en combinación con la terapia tópica, en lugar de suspender el tópico, usar corticoide tópico (que empeora la rosácea) o escalar directo a isotretinoína en dosis de acné.",
+      "pearl": "Doxiciclina oral en dosis antiinflamatoria (40 mg/día) se puede combinar con la terapia tópica cuando esta sola no controla la rosácea papulopustular.",
+      "trap": "Usar un corticoide tópico de alta potencia para «controlar rápido» la rosácea, cuando en realidad puede empeorarla.",
+      "cita": [
+        {
+          "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL. Expert opinion.",
+          "texto": "Oral medications, including doxycycline and minocycline, are efficacious in treating mild to moderate forms of rosacea. Oral medications can be prescribed in combination with topical therapy."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: suspender el tópico no está respaldado; puede combinarse con terapia oral.",
+        "No: el corticoide tópico de alta potencia puede empeorar la rosácea, no es el siguiente paso recomendado.",
+        "Correcta: la doxiciclina oral en dosis antiinflamatoria puede combinarse con la terapia tópica en rosácea leve a moderada que no responde al tópico solo.",
+        "No: la isotretinoína en dosis de acné no es el siguiente paso tras una sola falla a 8 semanas de tópico; se reserva para casos refractarios al oral combinado."
+      ]
+    },
+    {
+      "id": "mi-c217",
+      "topic": "Dermatología · Rosácea ocular: fotofobia persistente como criterio de referencia",
+      "difficulty": "residencia",
+      "src": "ecp_rosacea25",
+      "vignette": "Mujer de 38 años con rosácea ocular, en manejo con higiene palpebral y lágrimas artificiales, consulta porque desde hace 3 semanas presenta <span class='hy'>fotofobia marcada y persistente</span> que le impide trabajar frente a pantallas, sin dolor ocular intenso ni cambios en la agudeza visual. ¿Cuál es la conducta más apropiada?",
+      "options": [
+        "Esperar a que aparezca dolor ocular intenso o pérdida de visión antes de remitir a oftalmología",
+        "Tetraciclina sistémica y valoración por oftalmología, dado que el síntoma es significativo y persistente",
+        "Aumentar solo la frecuencia de las lágrimas artificiales sin otros cambios",
+        "Iniciar corticoide tópico ocular de alta potencia sin remisión a oftalmología"
+      ],
+      "correct": 1,
+      "whyCorrect": "La referencia a oftalmología es aconsejable cuando los síntomas oculares son significativos o empeoran, sin que haga falta esperar a que aparezcan dolor intenso o pérdida de visión; una fotofobia marcada y persistente que limita la actividad diaria ya cumple ese umbral y amerita tetraciclina sistémica más valoración oftalmológica.",
+      "pearl": "El umbral para remitir a oftalmología en rosácea ocular es «síntomas significativos o que empeoran», no solo dolor intenso o pérdida de visión.",
+      "trap": "Esperar a que aparezcan signos más dramáticos (dolor intenso, pérdida de visión) antes de remitir, cuando la fotofobia marcada y persistente ya es suficiente para hacerlo.",
+      "cita": [
+        {
+          "donde": "Volk K, Ulfers A, Yi RC, Feldman S, Taylor SL.",
+          "texto": "For more severe symptoms or persistent inflammation, topical antibiotics or systemic tetracyclines are often beneficial. Because ocular involvement can affect vision and lead to complications, referral to an ophthalmologist is advisable when symptoms are significant or worsening."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: no es necesario esperar a dolor intenso o pérdida de visión; el umbral de referencia es «síntomas significativos o que empeoran».",
+        "Correcta: la fotofobia marcada y persistente ya es un síntoma significativo que justifica tetraciclina sistémica y valoración oftalmológica.",
+        "No: aumentar solo las lágrimas artificiales no es suficiente ante un síntoma significativo y persistente.",
+        "No: el corticoide tópico ocular de alta potencia sin remisión no es la conducta recomendada."
+      ]
+    },
+    {
+      "id": "mi-c218",
+      "topic": "Neumología · NAC e influenza: riesgo de SAMR por coinfección",
+      "difficulty": "residencia",
+      "src": "acin_nac26",
+      "vignette": "Hombre de 45 años sin comorbilidades, sin hospitalizaciones ni antibióticos recientes, hospitalizado por NAC moderada. Tiene antecedente de <span class='hy'>infección por influenza hace 10 días</span> y ahora presenta nuevos infiltrados con esputo purulento. ¿Cuál es la conducta más apropiada respecto a cobertura antimicrobiana y corticosteroides?",
+      "options": [
+        "Tratamiento estándar sin cobertura anti-SAMR y agregar corticosteroides por la etiología viral de base",
+        "Cobertura empírica anti-Pseudomonas en lugar de anti-SAMR, y corticosteroides sistémicos a dosis altas por la etiología viral",
+        "Manejo ambulatorio con amoxicilina y sin pruebas adicionales",
+        "Cobertura empírica anti-SAMR (vancomicina o linezolid) por el antecedente de infección reciente por influenza, sin corticosteroides"
+      ],
+      "correct": 3,
+      "whyCorrect": "La infección reciente por influenza es un factor de riesgo identificado para SAMR, por lo que corresponde cobertura empírica anti-SAMR (vancomicina o linezolid); además, en la NAC asociada a influenza la guía sugiere no utilizar corticosteroides, a diferencia de la NAC grave sin esa etiología.",
+      "pearl": "La infección reciente por influenza es un factor de riesgo reconocido para SAMR en NAC, y en la NAC por influenza no se sugieren corticosteroides.",
+      "trap": "Agregar corticosteroides por tratarse de una etiología viral de base: en la NAC por influenza la guía sugiere justamente no usarlos.",
+      "cita": [
+        {
+          "donde": "Factores de riesgo para SAMR (Recomendación 14.1)",
+          "texto": "Los factores de riesgo identificados para desarrollar infección respiratoria por SAMR: hospitalización en los últimos 90 días, uso reciente de antimicrobianos, alimentación por sonda, enfermedad renal crónica en diálisis, infección reciente por influenza, uso de drogas inyectables, empiema o absceso."
+        },
+        {
+          "donde": "Recomendación 18.4 (débil, baja calidad)",
+          "texto": "Sugerimos la no utilización de corticosteroides en pacientes adultos con diagnóstico de NAC por influenza."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: la etiología viral de base no justifica corticosteroides; en la NAC por influenza se sugiere justamente no usarlos.",
+        "No: el factor de riesgo presente es la infección reciente por influenza (ligada a SAMR), no a Pseudomonas; y los corticosteroides a dosis altas tampoco están indicados.",
+        "No: el cuadro requiere manejo hospitalario, no ambulatorio, dado que ya está hospitalizado con nuevos infiltrados y esputo purulento.",
+        "Correcta: la infección reciente por influenza es factor de riesgo para SAMR (cobertura con vancomicina o linezolid) y no se sugieren corticosteroides en la NAC por influenza."
+      ]
     }
   ],
   "fichas": [

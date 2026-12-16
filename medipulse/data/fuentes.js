@@ -100,6 +100,7 @@ const SOURCES = [
   {id:"ilcor26", t:"2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations (resumen de BLS, ALS, PLS, NLS, EIT y primeros auxilios)", r:"Resuscitation, 2026 (Bray JE y cols.)", y:2026, k:"guideline"},
   {id:"idsa_nacped26", t:"2026 Clinical Practice Guideline by IDSA and PIDS: 2026 Guideline Update on the Management of Community-Acquired Pneumonia in Infants and Children Older than 3 Months (derrame paraneumónico y empiema)", r:"Clinical Infectious Diseases, 2026 (St. Peter SD y cols.)", y:2026, k:"guideline"},
   {id:"afp_nacped21", t:"Community-Acquired Pneumonia in Children: Rapid Evidence Review", r:"American Family Physician, 2021;104(6):618–625 (Smith DK, Kuckel DP, Recidoro AM)", y:2021, k:"article"},
+  {id:"lancet_ccap20", t:"Complicated pneumonia in children (de Benedictis FM, Kerem E, Chang AB, Colin AA, Zar HJ, Bush A)", r:"Lancet, 2020;396:786-98", y:2020, k:"article"},
   {id:"acc_ejercicio26", t:"Exercise Prescriptions for Cardiovascular Health in Adults: 2026 ACC Scientific Statement (Myers J et al.)", r:"JACC, 2026", y:2026, k:"guideline"},
   {id:"goldf",    t:"Goldfrank's Toxicologic Emergencies, 12ª edición", r:"McGraw-Hill", y:2024, k:"book"},
   {id:"acin_nac26", t:"Guía de práctica clínica para el diagnóstico y tratamiento de la neumonía adquirida en la comunidad (Asociación Colombiana de Infectología)", r:"Infectio, 2026", y:2026, k:"guideline"},

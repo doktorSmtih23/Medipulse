@@ -5256,6 +5256,160 @@ MP_CONTENIDO.agregar({
         "No: ≤85% corresponde al rango de 3000-3500 msnm, no al de 2001-2500 msnm.",
         "No: la definición de hipoxemia por oximetría no exige cianosis visible asociada."
       ]
+    },
+    {
+      "id": "ped-c160",
+      "topic": "Gastroenterología · EDA: clasificar el estado de hidratación por signos",
+      "difficulty": "residencia",
+      "src": "aiepi_libro",
+      "vignette": "Niño de 20 meses con diarrea de 24 horas de evolución. Al examinarlo está letárgico, bebe con dificultad y <span class='hy'>el pliegue cutáneo se recupera muy lentamente (≥2 segundos)</span>; los ojos no están hundidos. ¿Cómo clasifica su estado de hidratación?",
+      "options": [
+        "Diarrea sin deshidratación",
+        "Diarrea con algún grado de deshidratación",
+        "Diarrea con deshidratación grave",
+        "Diarrea con alto riesgo de deshidratación"
+      ],
+      "correct": 2,
+      "whyCorrect": "La clasificación de deshidratación grave exige dos de los siguientes signos: letárgico o inconsciente, ojos hundidos, no puede beber o bebe con dificultad, y pliegue cutáneo que se recupera muy lentamente. Este niño tiene letargia, dificultad para beber y pliegue muy lento: tres signos de esa fila, aunque no tenga ojos hundidos, lo que ya clasifica como deshidratación grave.",
+      "pearl": "Deshidratación grave: dos de letárgico/inconsciente, ojos hundidos, no puede beber o bebe con dificultad, pliegue muy lento (≥2 s). No se necesitan los cuatro signos, solo dos.",
+      "trap": "Exigir que estén presentes todos los signos (incluyendo ojos hundidos) para clasificar deshidratación grave, cuando basta con dos cualquiera de la fila roja.",
+      "cita": [
+        {
+          "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+          "texto": "Dos de los siguientes signos: Letárgico o inconsciente. Ojos hundidos. No puede beber o bebe con dificultad. El pliegue cutáneo se recupera muy lentamente (dos o más segundos): DIARREA CON DESHIDRATACIÓN GRAVE."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: tener tres signos de la fila roja (letargia, dificultad para beber, pliegue muy lento) descarta «sin deshidratación».",
+        "No: «algún grado» corresponde a signos distintos (intranquilo/irritable, bebe ávidamente, pliegue lento <2 s), no a letargia ni pliegue ≥2 s.",
+        "Correcta: con dos o más signos de la fila roja (aquí, tres) se clasifica como deshidratación grave, sin necesitar los cuatro signos.",
+        "No: «alto riesgo» se reserva para vómito persistente, diarrea de alto gasto o rechazo a la vía oral sin cumplir los signos de deshidratación establecida."
+      ]
+    },
+    {
+      "id": "ped-c161",
+      "topic": "Gastroenterología · EDA: disentería con signos de sepsis, antibiótico empírico",
+      "difficulty": "residencia",
+      "src": "flor_eda20",
+      "vignette": "Niño de 3 años con diarrea con sangre y moco de 2 días de evolución y fiebre de 39.5 °C, que ahora está <span class='hy'>letárgico, con llenado capilar de 4 segundos y taquicardia marcada</span>, compatible con sepsis, y no tolera la vía oral. ¿Cuál es el tratamiento antibiótico empírico más apropiado?",
+      "options": [
+        "Ceftriaxona parenteral, por la sospecha de bacteriemia o sepsis asociada a la disentería",
+        "Metronidazol oral, cubriendo una posible amebiasis como causa de la disentería",
+        "Ciprofloxacina oral de manejo ambulatorio, sin necesidad de ingreso hospitalario",
+        "Loperamida más hidratación oral, sin iniciar ningún antibiótico en este momento"
+      ],
+      "correct": 0,
+      "whyCorrect": "Aunque en disentería no complicada las quinolonas o macrólidos suelen preferirse, el tratamiento empírico de los casos con bacteriemia o sepsis incluye cefalosporinas de tercera generación (ceftriaxona) hasta tener resultados de cultivos; este niño con signos de sepsis y que no tolera la vía oral requiere manejo parenteral, no antibiótico oral ni manejo ambulatorio sin antibiótico.",
+      "pearl": "En disentería con bacteriemia o sepsis, el empírico es ceftriaxona parenteral; en disentería no complicada, quinolonas o macrólidos suelen ser la mejor opción según el perfil local de resistencia.",
+      "trap": "Tratar un cuadro con signos de sepsis como una disentería ambulatoria no complicada, usando antibiótico oral o ningún antibiótico.",
+      "cita": [
+        {
+          "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+          "texto": "Empirical treatment for cases of bacteremia or sepsis includes third-generation cephalosporins (i.e., ceftriaxone) until cultures' results are obtained."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: ante sospecha de bacteriemia o sepsis, el empírico incluye cefalosporinas de tercera generación como la ceftriaxona.",
+        "No: el metronidazol cubre amebiasis, una causa poco frecuente de disentería en niños; no cubre la sospecha de bacteriemia/sepsis de este caso.",
+        "No: este paciente con signos de sepsis y que no tolera la vía oral no es candidato a manejo ambulatorio con antibiótico oral.",
+        "No: ante signos de sepsis sí está indicado el antibiótico parenteral, no solo hidratación sin antibiótico."
+      ]
+    },
+    {
+      "id": "ped-c162",
+      "topic": "Gastroenterología · EDA: Plan A, zinc y SRO combinados según edad",
+      "difficulty": "residencia",
+      "src": "aiepi_libro",
+      "vignette": "Lactante de 5 meses con diarrea aguda sin signos de deshidratación, manejado de forma ambulatoria con Plan A. <span class='hy'>Tiene 5 meses de edad</span>. ¿Qué dosis diaria de zinc y qué volumen de SRO después de cada deposición son correctos para este paciente?",
+      "options": [
+        "Zinc 20 mg/día y SRO 100-200 mL por deposición",
+        "Zinc 20 mg/día y SRO 50-100 mL por deposición",
+        "Zinc 10 mg/día y SRO 50-100 mL por deposición",
+        "Zinc 10 mg/día y SRO 100-200 mL por deposición"
+      ],
+      "correct": 2,
+      "whyCorrect": "Los menores de seis meses deben recibir 10 mg de zinc elemental al día (los mayores de seis meses, 20 mg), y como guía de SRO tras cada deposición, los menores de dos años reciben 50-100 mL (los de dos a diez años, 100-200 mL). Este lactante de 5 meses cae en ambos cortes bajos: zinc 10 mg y SRO 50-100 mL.",
+      "pearl": "Zinc: 10 mg/día si <6 meses, 20 mg/día si ≥6 meses, por 10-14 días. SRO tras cada deposición: 50-100 mL si <2 años, 100-200 mL si 2-10 años.",
+      "trap": "Aplicar a un lactante de 5 meses las dosis más altas (zinc 20 mg, SRO 100-200 mL) que corresponden a los mayores de 6 meses o de 2 años, respectivamente.",
+      "cita": [
+        {
+          "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+          "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
+        },
+        {
+          "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+          "texto": "Como una guía, después de cada deposición, dar: A los menores de dos años: 50-100 ml... A los niños de dos a diez años: 100-200 ml."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: 20 mg de zinc y 100-200 mL de SRO corresponden a niños mayores de 6 meses y de 2 años, respectivamente; este lactante tiene 5 meses.",
+        "No: 20 mg de zinc corresponde a mayores de 6 meses; este lactante de 5 meses debe recibir 10 mg.",
+        "Correcta: a los 5 meses corresponden 10 mg de zinc al día y 50-100 mL de SRO por deposición.",
+        "No: 100-200 mL de SRO corresponde a niños de 2 a 10 años; este lactante de 5 meses debe recibir 50-100 mL."
+      ]
+    },
+    {
+      "id": "ped-c163",
+      "topic": "Neumología · Neumonía pediátrica: por qué no sumar clavulanato de rutina",
+      "difficulty": "residencia",
+      "src": "pir_nac26",
+      "vignette": "Niño de 4 años con NAC no complicada por neumococo recibe ampicilina parenteral en el hospital. Un familiar insiste en pasar a amoxicilina-clavulanato en lugar de amoxicilina sola «para cubrir mejor la resistencia». <span class='hy'>La resistencia neumocócica a la penicilina no se produce por betalactamasa</span>. ¿Por qué, en principio, no hace falta agregar el clavulanato?",
+      "options": [
+        "Porque el clavulanato está formalmente contraindicado en todo niño menor de 5 años de edad",
+        "Porque la resistencia neumocócica no es por betalactamasa; el clavulanato solo cubre otros gérmenes",
+        "Porque la amoxicilina sola no alcanza niveles séricos terapéuticos adecuados para este fin",
+        "Porque el clavulanato solo existe en presentación intravenosa, sin forma oral disponible"
+      ],
+      "correct": 1,
+      "whyCorrect": "La amoxicilina/ampicilina en dosis alta ha sido el agente de elección porque alcanza niveles séricos suficientes para superar la resistencia neumocócica (mediada por cambios en las proteínas fijadoras de penicilina, no por betalactamasa); el amoxicilina-clavulanato (o ampicilina-sulbactam) solo aporta cobertura adicional para productores de betalactamasa como H. influenzae o M. catarrhalis, sin beneficio adicional demostrado frente a la amoxicilina sola contra el neumococo.",
+      "pearl": "La resistencia neumocócica a la penicilina no es por betalactamasa: agregar clavulanato/sulbactam no aporta beneficio adicional comprobado contra el neumococo, solo cubre productores de betalactamasa.",
+      "trap": "Asumir que «cubrir mejor la resistencia» siempre significa agregar un inhibidor de betalactamasa, sin considerar el mecanismo real de la resistencia neumocócica.",
+      "cita": [
+        {
+          "donde": "Sanguineti GG, San Martin S, Behnam-Terneus M, Cunill-De Sautu B.",
+          "texto": "Parenteral high-dose ampicillin (300–400mg/kg/d) monotherapy has been the agent of choice for most patients as ampicillin can reach higher serum levels and overcome pneumococcal resistance... Ampicillin-sulbactam is an option to cover β-lactamase-producing bacteria; however, large observational studies do not show additional benefit when compared to ampicillin alone."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: el clavulanato no está contraindicado por edad en niños de 4 años.",
+        "Correcta: la resistencia neumocócica no es por betalactamasa, y el clavulanato solo cubre otros gérmenes (H. influenzae, M. catarrhalis), sin beneficio adicional contra el neumococo.",
+        "No: la amoxicilina/ampicilina en dosis alta sí alcanza niveles séricos suficientes para superar la resistencia neumocócica.",
+        "No: la amoxicilina-clavulanato sí existe en presentación oral, no solo intravenosa."
+      ]
+    },
+    {
+      "id": "ped-c164",
+      "topic": "Neumología · Neumonía complicada: manejo del derrame pleural loculado",
+      "difficulty": "dificil",
+      "src": "lancet_ccap20",
+      "vignette": "Niño de 6 años con NAC complicada con derrame pleural loculado de tamaño moderado, con empeoramiento clínico pese a antibiótico adecuado por 72 horas. Una ecografía de tórax confirma loculaciones. <span class='hy'>Empeora pese a 72 horas de antibiótico adecuado</span>. ¿Cuál es la conducta más apropiada respecto al espacio pleural?",
+      "options": [
+        "Tomar la decisión sobre drenaje y posible fibrinólisis intrapleural guiada por la imagen y el drenaje del espacio pleural",
+        "Continuar solo con antibiótico intravenoso, sin ninguna intervención sobre el derrame, sin importar la evolución",
+        "Indicar toracotomía con decorticación de entrada, sin intentar antes un drenaje menos invasivo",
+        "Suspender los antibióticos, porque la presencia de derrame descarta causa bacteriana"
+      ],
+      "correct": 0,
+      "whyCorrect": "Ante una neumonía complicada con derrame no resuelto por antibiótico, la información de la imagen y el drenaje del espacio pleural debe guiar la decisión sobre fibrinólisis intrapleural; la mayoría de los pacientes se tratan con drenaje y rara vez se necesita cirugía más extensa, por lo que ir directo a toracotomía, no intervenir el derrame, o suspender antibióticos no son conductas respaldadas.",
+      "pearl": "En el derrame paraneumónico complicado, la imagen y el drenaje pleural guían si se usa fibrinólisis intrapleural; la cirugía extensa rara vez es necesaria.",
+      "trap": "Saltar directo a cirugía extensa (toracotomía con decorticación) sin antes guiar la decisión con la imagen y el drenaje del espacio pleural.",
+      "cita": [
+        {
+          "donde": "de Benedictis FM, Kerem E, Chang AB, Colin AA, Zar HJ, Bush A.",
+          "texto": "Information from pleural space imaging and drainage should guide the decision on whether to administer intrapleural fibrinolytics. Most patients are treated by drainage and more extensive surgery is rarely needed."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: la imagen y el drenaje del espacio pleural guían la decisión sobre fibrinólisis intrapleural ante un derrame complicado.",
+        "No: no intervenir el derrame no está respaldado cuando hay empeoramiento clínico pese a antibiótico adecuado por 72 horas.",
+        "No: la cirugía extensa rara vez es necesaria; la mayoría se tratan con drenaje, no con toracotomía de entrada.",
+        "No: la presencia de un derrame paraneumónico complicado no descarta causa bacteriana ni justifica suspender antibióticos."
+      ]
     }
   ],
   "fichas": [
