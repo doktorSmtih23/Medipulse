@@ -1330,6 +1330,464 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
+        "id": "ped-c144",
+        "topic": "Gastroenterología · EDA: rehidratación IV según edad (Plan C)",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 7 meses con deshidratación grave por enfermedad diarreica aguda, sin signos de choque, requiere hidratación intravenosa rápida (Plan C). <span class='hy'>Tiene 7 meses de edad</span>. ¿En cuántas horas se completa este esquema de rehidratación IV rápida?",
+        "options": [
+          "En 3 horas, igual que en los niños mayores",
+          "En 12 horas, de forma estándar",
+          "En 6 horas, por ser menor de 1 año",
+          "En 24 horas, de forma estándar"
+        ],
+        "correct": 2,
+        "whyCorrect": "En la rehidratación intravenosa rápida (Plan C) para deshidratación grave, los lactantes (menores de 1 año) se rehidratan en 6 horas, mientras que los niños mayores lo hacen en 3 horas.",
+        "pearl": "Plan C (rehidratación IV rápida): lactantes < 1 año, 6 horas; niños ≥ 1 año, 3 horas.",
+        "trap": "Aplicar a un lactante el esquema de 3 horas reservado para niños mayores, o usar esquemas de 12-24 horas en lugar del esquema rápido recomendado.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "This plan requires a rapid intravenous rehydration (6 h for infants and 3 h for older children) [4]."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el esquema de 3 horas es para niños mayores de 1 año, no para lactantes.",
+          "No: 12 horas no corresponde al esquema de rehidratación rápida indicado para Plan C.",
+          "Correcta: en lactantes menores de 1 año, la rehidratación IV rápida (Plan C) se completa en 6 horas.",
+          "No: 24 horas corresponde a un esquema estándar/lento, no al esquema rápido recomendado para Plan C."
+        ]
+      },
+      {
+        "id": "ped-c145",
+        "topic": "Gastroenterología · EDA: laboratorios de rutina",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 3 años con diarrea acuosa de 24 horas, alerta, sin signos de deshidratación y tolerando bien la vía oral. Los padres solicitan electrolitos séricos y gases arteriales «para estar seguros». <span class='hy'>No hay deshidratación grave ni sospecha de alteración electrolítica</span>. ¿Cuál es la conducta respecto a estos laboratorios?",
+        "options": [
+          "Solicitarlos de rutina a todo niño con diarrea aguda, sin importar su estado clínico",
+          "Reservarlos para la deshidratación grave o la sospecha de un trastorno electrolítico",
+          "Solicitarlos solo si la diarrea lleva menos de 24 horas de evolución",
+          "Solicitarlos únicamente si el niño presenta fiebre, sin valorar su hidratación"
+        ],
+        "correct": 1,
+        "whyCorrect": "Los electrolitos séricos, la función renal y el estado ácido-base no se solicitan de rutina en la diarrea aguda; solo aportan cuando están marcadamente alterados, por lo que se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico (por ejemplo, convulsiones o arritmias).",
+        "pearl": "EDA: electrolitos, función renal y gases no son de rutina; solo ante deshidratación grave o sospecha de disnatremia (convulsiones, arritmias).",
+        "trap": "Pedir laboratorios «para estar seguros» en un niño sin deshidratación grave ni datos que sugieran un trastorno electrolítico.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Laboratory studies are not routinely required. Serum electrolytes, renal function, and acid-base status (bicarbonate levels) are only helpful when markedly abnormal, therefore, should only be ordered in cases of severe dehydration or when there is a strong suspicion of electrolytes imbalance (e.g., seizures, or arrhythmias) [24, 26, 31]."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: estos laboratorios no se solicitan de rutina a todo niño con diarrea, independiente de su estado clínico.",
+          "Correcta: se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico.",
+          "No: la indicación no depende de la duración de la diarrea sino de la gravedad de la deshidratación o la sospecha de disnatremia.",
+          "No: la fiebre aislada, sin deshidratación grave ni sospecha de disnatremia, no justifica estos laboratorios."
+        ]
+      },
+      {
+        "id": "ped-c146",
+        "topic": "Gastroenterología · EDA: antibióticos empíricos y riesgo de SUH",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 4 años con diarrea acuosa de etiología no precisada, sin criterios de disentería ni datos de sepsis. El padre pide «un antibiótico para cortarla rápido». <span class='hy'>No hay disentería ni sospecha de bacteriemia o sepsis</span>. ¿Por qué se evita el antibiótico empírico en este escenario?",
+        "options": [
+          "Porque los antibióticos no tienen ningún efecto conocido sobre la flora intestinal",
+          "Porque en Colombia no existen presentaciones orales de antibióticos para niños",
+          "Porque la indicación depende únicamente de si el niño tiene fiebre en ese momento",
+          "Porque su uso no rutinario se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente"
+        ],
+        "correct": 3,
+        "whyCorrect": "Los antimicrobianos no se recomiendan de rutina en la diarrea aguda; su uso se ha asociado al síndrome hemolítico urémico, a recaídas y a diarrea persistente. Solo se indican cuando hay riesgo de enfermedad invasiva grave o complicaciones y evidencia de que el tratamiento mejorará el desenlace.",
+        "pearl": "Antibióticos en EDA: no de rutina; su uso indiscriminado se asocia a SUH, recaídas y diarrea persistente.",
+        "trap": "Acceder a dar un antibiótico «para cortar la diarrea» sin criterios de enfermedad invasiva grave.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Antimicrobials are not routinely recommended. Their use is associated with the hemolytic-uremic syndrome, relapses, and persistent diarrhea [87, 88]. They are only indicated when there is a risk of serious invasive disease or complications, and there is evidence that the treatment will improve clinical outcomes."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: subestima el papel real de los antibióticos sobre la flora intestinal.",
+          "No: en Colombia sí hay antibióticos orales pediátricos; esa no es la razón para evitarlos aquí.",
+          "No: la indicación no depende únicamente de la presencia de fiebre en ese momento.",
+          "Correcta: el uso no rutinario de antibióticos en EDA se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente."
+        ]
+      },
+      {
+        "id": "ped-c147",
+        "topic": "Gastroenterología · EDA: antibiótico en Salmonella no tifoidea",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Niño de 2 años, previamente sano e inmunocompetente, con gastroenteritis por Salmonella no tifoidea confirmada por coprocultivo. Está afebril y en buen estado general. <span class='hy'>Tiene 2 años, es inmunocompetente y está en buen estado general</span>. ¿Cuál es la conducta respecto al antibiótico?",
+        "options": [
+          "Dar antibiótico de rutina a todo niño con Salmonella no tifoidea aislada en coprocultivo",
+          "Dar antibiótico solo si la diarrea lleva menos de 24 horas de evolución",
+          "No dar antibiótico de rutina; reservarlo para menores de 3 meses o niños inmunocomprometidos",
+          "Dar antibiótico únicamente si el niño presenta fiebre, sin importar la edad o el estado inmune"
+        ],
+        "correct": 2,
+        "whyCorrect": "El antibiótico en infecciones por Salmonella no tifoidea se indica en casos seleccionados: menores de 3 meses de edad o niños inmunocomprometidos. En un niño de 2 años, sano e inmunocompetente, no está indicado de rutina.",
+        "pearl": "Salmonella no tifoidea: antibiótico solo en <3 meses o inmunocomprometidos; no de rutina en el resto.",
+        "trap": "Tratar con antibiótico solo por tener un coprocultivo positivo para Salmonella, sin considerar la edad ni el estado inmune del paciente.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "Thus, antibiotics are always indicated in infections by Shigella and V. cholerae, and in selected cases of infections by non-typhoidal Salmonella (younger than 3 months of age or immunocompromised children)."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el antibiótico no se da de rutina a todo niño con Salmonella no tifoidea aislada.",
+          "No: la indicación no depende del tiempo de evolución de la diarrea.",
+          "Correcta: en Salmonella no tifoidea, el antibiótico se reserva para menores de 3 meses o niños inmunocomprometidos.",
+          "No: la fiebre aislada no es el criterio que define la indicación de antibiótico en este escenario."
+        ]
+      },
+      {
+        "id": "ped-c148",
+        "topic": "Gastroenterología · EDA: loperamida en menores de 2 años",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 14 meses con diarrea aguda. Un familiar solicita loperamida «para cortar la diarrea». <span class='hy'>Tiene 14 meses de edad</span>. ¿Por qué está contraindicada la loperamida en este paciente?",
+        "options": [
+          "Porque en menores de 2 años se han descrito reacciones graves, incluida la muerte",
+          "Porque produce únicamente estreñimiento leve y transitorio, sin otro riesgo relevante",
+          "Porque solo está contraindicada si el niño tiene fiebre en el momento de la consulta",
+          "Porque inactiva químicamente las sales de rehidratación oral administradas junto con ella"
+        ],
+        "correct": 0,
+        "whyCorrect": "Con el uso de loperamida en niños se han descrito casos de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte; por esto está contraindicada en menores de 2 años, como este lactante de 14 meses.",
+        "pearl": "Loperamida: contraindicada en menores de 2 años por riesgo de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte.",
+        "trap": "Subestimar el riesgo de la loperamida pensando que solo causa estreñimiento leve, o condicionar la contraindicación a la presencia de fiebre.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "However, there are serious concerns on its use in children. Several cases of severe abdominal distension, respiratory depression, serious cardiac adverse reactions, and deaths have been described with the use of loperamide in children. Loperamide is contraindicated in children younger than 2 years old."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: en menores de 2 años se han descrito reacciones graves con loperamida, incluida la muerte.",
+          "No: subestima riesgos graves descritos con el uso de loperamida en niños.",
+          "No: la contraindicación por edad no depende de la presencia de fiebre.",
+          "No: no se trata de una interacción química con las sales de rehidratación oral."
+        ]
+      },
+      {
+        "id": "ped-c149",
+        "topic": "Gastroenterología · EDA: fórmula sin lactosa no rutinaria",
+        "difficulty": "residencia",
+        "src": "flor_eda20",
+        "vignette": "Lactante de 8 meses con diarrea aguda viral de 3 días, sin deshidratación, alimentado con fórmula láctea habitual. La madre pregunta si debe cambiar a fórmula sin lactosa «para que mejore más rápido». <span class='hy'>La diarrea lleva 3 días, sin criterios de persistencia</span>. ¿Cuál es la indicación respecto a la alimentación láctea?",
+        "options": [
+          "Mantener la fórmula habitual; la fórmula sin lactosa no es de rutina en la diarrea aguda",
+          "Cambiar de rutina a fórmula sin lactosa en todo lactante con diarrea aguda viral",
+          "Diluir la fórmula habitual a la mitad mientras persista la diarrea del lactante",
+          "Suspender toda alimentación láctea y ofrecer únicamente líquidos claros al lactante"
+        ],
+        "correct": 0,
+        "whyCorrect": "No hay evidencia suficiente para indicar fórmula sin lactosa de rutina en la diarrea aguda, y diluir la leche no solo es ineficaz sino que puede ser perjudicial. Se mantiene la alimentación habitual del lactante.",
+        "pearl": "EDA aguda: fórmula sin lactosa NO es de rutina; diluir la leche no ayuda y puede ser dañino.",
+        "trap": "Cambiar a fórmula sin lactosa o diluir la leche «para ayudar», cuando la evidencia no respalda ninguna de las dos prácticas de rutina.",
+        "cita": [
+          {
+            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
+            "texto": "there is no evidence to routinely give lactose-free milk of formula, and there is enough evidence to avoid the use of diluted milk."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: no hay evidencia suficiente para la fórmula sin lactosa de rutina; se mantiene la alimentación habitual.",
+          "No: no hay evidencia para indicar fórmula sin lactosa de rutina en la diarrea aguda.",
+          "No: diluir la leche no es eficaz y hay evidencia de que puede ser perjudicial.",
+          "No: la lactancia o fórmula habitual no se suspende de rutina en la diarrea aguda sin deshidratación grave."
+        ]
+      },
+    {
+        "id": "ped-c150",
+        "topic": "Gastroenterología · EDA: ondansetrón oral, dosis por peso",
+        "difficulty": "residencia",
+        "src": "ond_dehyd19",
+        "vignette": "Lactante de 10 kg con vómito persistente por enfermedad diarreica aguda, manejo ambulatorio, al que se decide dar una dosis de ondansetrón oral antes de iniciar el plan de hidratación. <span class='hy'>Pesa 10 kg</span>. ¿Cuál es la dosis correcta de ondansetrón oral para este peso?",
+        "options": [
+          "1 mg",
+          "2 mg",
+          "4 mg",
+          "8 mg"
+        ],
+        "correct": 1,
+        "whyCorrect": "En el esquema de dosificación por peso de ondansetrón oral, los niños entre 8 y 15 kg reciben 2 mg en dosis única; los mayores de 15 kg reciben 4 mg.",
+        "pearl": "Ondansetrón oral en EDA pediátrica: 8-15 kg → 2 mg; >15 kg → 4 mg.",
+        "trap": "Usar un esquema de tres cortes de dosis (agregando una dosis de 8 mg para mayor peso) que no corresponde al esquema de dos cortes de este ensayo.",
+        "cita": [
+          {
+            "donde": "Freedman SB, Hall M, Shah SS, et al.",
+            "texto": "Participants received a single weight-based dose of oral ondansetron (8-15 kg: 2 mg; >15 kg: 4 mg) or identical placebo."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: 1 mg es menor que la dosis indicada para este rango de peso.",
+          "Correcta: para 8-15 kg, la dosis de ondansetrón oral es 2 mg.",
+          "No: 4 mg corresponde al corte de peso mayor de 15 kg, no a este paciente.",
+          "No: 8 mg no corresponde al esquema de dos cortes usado en este ensayo."
+        ]
+      },
+      {
+        "id": "ped-c151",
+        "topic": "Gastroenterología · EDA: diarrea sanguinolenta afebril y riesgo de SUH (STEC)",
+        "difficulty": "residencia",
+        "src": "nejm_stec00",
+        "vignette": "Niño de 5 años con diarrea sanguinolenta afebril de 2 días de evolución, tras consumir carne de hamburguesa poco cocida en una reunión familiar. Está hemodinámicamente estable. <span class='hy'>Afebril, con antecedente de ingesta de carne poco cocida</span>. ¿Cuál es la conducta respecto a antibióticos y antidiarreicos mientras se confirma la etiología?",
+        "options": [
+          "Iniciar antibiótico empírico de amplio espectro de inmediato, sin esperar cultivos",
+          "Dar loperamida para control sintomático mientras se esperan los cultivos",
+          "Evitar antibióticos y antimotílicos; vigilar la función renal y la hidratación",
+          "Indicar un antiparasitario empírico dirigido a Entamoeba histolytica de entrada"
+        ],
+        "correct": 2,
+        "whyCorrect": "Ante sospecha de infección por E. coli productor de toxina Shiga (STEC/O157:H7) —diarrea sanguinolenta afebril con antecedente de carne mal cocida—, tanto los antibióticos como los antimotílicos (como la loperamida) se han asociado a mayor riesgo de síndrome hemolítico urémico, por lo que deben evitarse y vigilarse la función renal e hidratación.",
+        "pearl": "Diarrea sanguinolenta afebril + carne mal cocida → sospechar STEC/E. coli O157:H7: evitar antibióticos y antimotílicos por riesgo de SUH.",
+        "trap": "Tratar empíricamente con antibiótico o dar loperamida pensando que «corta» la diarrea, sin considerar el riesgo de precipitar un síndrome hemolítico urémico.",
+        "cita": [
+          {
+            "donde": "Wong CS, Jelacic S, Habeeb RL, Watkins SL, Tarr PI.",
+            "texto": "Antibiotic treatment of children with E. coli O157:H7 infection increases the risk of the hemolytic-uremic syndrome."
+          },
+          {
+            "donde": "Bell BP, Goldoft M, Griffin PM, et al.",
+            "texto": "HUS risk was associated with... use of antimotility agents (odds ratio = 2.9...). These data argue against the use of antimotility agents in acute childhood diarrhea."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: el antibiótico empírico en esta sospecha aumenta el riesgo de síndrome hemolítico urémico.",
+          "No: los antimotílicos como la loperamida se asocian a mayor riesgo de síndrome hemolítico urémico en este contexto.",
+          "Correcta: se evitan antibióticos y antimotílicos, y se vigila la función renal y la hidratación.",
+          "No: no hay datos que sugieran amebiasis en este cuadro agudo con ese antecedente alimentario."
+        ]
+      },
+      {
+        "id": "ped-c152",
+        "topic": "Nefrología pediátrica · Hiponatremia sintomática grave: corrección inicial",
+        "difficulty": "residencia",
+        "src": "crit_hypona91",
+        "vignette": "Niña de 3 años con enfermedad diarreica aguda que presenta una convulsión secundaria a hiponatremia grave (sodio sérico de 119 mEq/L). <span class='hy'>Presenta convulsión activa por hiponatremia</span>. ¿Cuál es el manejo inicial de la natremia?",
+        "options": [
+          "Bolo de solución salina hipertónica al 3%, 4 a 6 mL/kg IV",
+          "Restricción hídrica estricta, sin aporte adicional de sodio",
+          "Solución salina al 0,9% solo a dosis de mantenimiento, sin bolo",
+          "Corrección completa hasta sodio normal durante la primera hora"
+        ],
+        "correct": 0,
+        "whyCorrect": "En la hiponatremia sintomática grave con convulsión, se administra un bolo de solución salina hipertónica al 3% de 4 a 6 mL/kg, que eleva la natremia de forma rápida, segura y eficaz para yugular el síntoma agudo.",
+        "pearl": "Hiponatremia sintomática (convulsión): bolo de NaCl al 3%, 4-6 mL/kg IV.",
+        "trap": "Restringir agua sin tratar activamente la hiponatremia sintomática aguda, o intentar corregir todo el déficit de una sola vez.",
+        "cita": [
+          {
+            "donde": "Sarnaik AP, Meert K, Hackbarth R, Fleischmann L.",
+            "texto": "Twenty-five of 41 seizure patients received an iv bolus of 4 to 6 mL/kg body weight of 3% saline... A rapid increase in the serum sodium concentration by 3 to 5 mmol/L with the use of hypertonic saline is safe and efficacious in managing acute symptomatic hyponatremia."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "Correcta: el bolo de NaCl al 3% de 4-6 mL/kg es seguro y eficaz para la hiponatremia sintomática grave.",
+          "No: la sola restricción hídrica no trata la emergencia de una convulsión por hiponatremia.",
+          "No: una solución a dosis de mantenimiento, sin bolo hipertónico, no corrige la emergencia aguda.",
+          "No: corregir todo el déficit en una hora expone a riesgo de complicaciones por corrección demasiado rápida."
+        ]
+      },
+      {
+        "id": "ped-c153",
+        "topic": "Nefrología pediátrica · Hipernatremia: velocidad máxima de corrección",
+        "difficulty": "residencia",
+        "src": "cjasn_hyperna23",
+        "vignette": "Lactante de 6 meses con enfermedad diarreica aguda y deshidratación hipernatrémica (sodio sérico de 162 mEq/L). <span class='hy'>Natremia de 162 mEq/L</span>. ¿Cuál es la velocidad máxima recomendada para corregir el sodio sérico?",
+        "options": [
+          "Corregir todo el déficit de sodio en las primeras 4 horas",
+          "Reducir el sodio sérico en 2 mmol/L por hora",
+          "No hay límite de velocidad si el paciente está asintomático",
+          "Reducir el sodio sérico en no más de 0,5 mmol/L por hora"
+        ],
+        "correct": 3,
+        "whyCorrect": "Las guías clínicas vigentes recomiendan corregir la hipernatremia de forma lenta, a una velocidad de 0,5 mmol/L por hora o menos, para evitar el edema cerebral asociado a una corrección demasiado rápida.",
+        "pearl": "Hipernatremia: corregir ≤0,5 mmol/L/hora (≈10-12 mEq/L/24h) para evitar edema cerebral.",
+        "trap": "Corregir rápido pensando que así mejora antes al paciente, sin considerar el riesgo de edema cerebral por un descenso brusco del sodio.",
+        "cita": [
+          {
+            "donde": "Correcting Hypernatremia in Children.",
+            "texto": "current clinical guidelines recommend a reduction in serum sodium of 0.5 mmol/L per hour or less to avoid complications of cerebral edema."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: corregir todo el déficit en 4 horas es una velocidad excesiva para la hipernatremia.",
+          "No: 2 mmol/L por hora supera ampliamente la velocidad máxima recomendada.",
+          "No: incluso asintomático, el paciente está en riesgo de edema cerebral si se corrige demasiado rápido.",
+          "Correcta: la velocidad máxima recomendada es de 0,5 mmol/L por hora o menos."
+        ]
+      },
+      {
+        "id": "ped-c154",
+        "topic": "Cirugía pediátrica · Invaginación intestinal: diagnóstico y manejo",
+        "difficulty": "residencia",
+        "src": "smj_intus02",
+        "vignette": "Lactante de 10 meses con llanto paroxístico, letargia entre episodios y deposiciones descritas como «jalea de grosella». <span class='hy'>Deposiciones en jalea de grosella</span>. ¿Cuál es el estudio inicial y el manejo de elección?",
+        "options": [
+          "Radiografía simple de abdomen únicamente, sin otro estudio adicional",
+          "Ecografía abdominal (signo de la diana) y enema de reducción",
+          "Tomografía abdominal contrastada como estudio inicial de elección",
+          "Laparotomía exploratoria inmediata, sin estudio de imagen previo"
+        ],
+        "correct": 1,
+        "whyCorrect": "El diagnóstico de invaginación intestinal se confirma con ecografía abdominal (signo de la diana), y el manejo de elección es la reducción no quirúrgica con enema de aire, un procedimiento seguro, rápido y con alta tasa de éxito.",
+        "pearl": "Invaginación intestinal: ecografía (signo de la diana) + enema de aire como manejo de primera línea, antes de cirugía.",
+        "trap": "Ir directo a cirugía o a tomografía sin intentar primero la ecografía diagnóstica y la reducción con enema.",
+        "cita": [
+          {
+            "donde": "Kim MC, et al.",
+            "texto": "diagnosed to have the target sign on ultrasonography... For treatment, air enema is usually preferred to barium enema. Air enema is a safe, rapid, and clean procedure that has been shown to achieve a high reduction rate."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: la radiografía simple no confirma el diagnóstico con la precisión de la ecografía.",
+          "Correcta: la ecografía (signo de la diana) y el enema de reducción son el estudio y manejo de elección.",
+          "No: la tomografía no es el estudio inicial de elección frente a la ecografía.",
+          "No: la cirugía inmediata sin intentar primero el enema no es el manejo de primera línea."
+        ]
+      },
+      {
+        "id": "ped-c155",
+        "topic": "Vacunación · Rotavirus: invaginación intestinal previa como contraindicación",
+        "difficulty": "residencia",
+        "src": "mmwr_rotaintus11",
+        "vignette": "Lactante de 4 meses con antecedente de invaginación intestinal resuelta con enema hace 1 mes, programado para la segunda dosis de vacuna de rotavirus. <span class='hy'>Tiene antecedente de invaginación intestinal</span>. ¿Cuál es la conducta respecto a la vacuna de rotavirus?",
+        "options": [
+          "Aplicarla sin restricción, ya que la invaginación se resolvió por completo",
+          "Aplicarla solo si se repite la ecografía abdominal antes de vacunar",
+          "No aplicarla: el antecedente de invaginación intestinal es una contraindicación",
+          "Aplicarla con una dosis reducida a la mitad"
+        ],
+        "correct": 2,
+        "whyCorrect": "El antecedente de invaginación intestinal es una contraindicación para la vacuna de rotavirus, independientemente de que el episodio se haya resuelto.",
+        "pearl": "Rotavirus: antecedente de invaginación intestinal = contraindicación absoluta para la vacuna.",
+        "trap": "Pensar que, como la invaginación ya se resolvió, se puede vacunar sin ningún problema.",
+        "cita": [
+          {
+            "donde": "CDC.",
+            "texto": "FDA has approved revised prescribing information... to include history of intussusception as a contraindication."
+          }
+        ],
+        "verificado": "2026-12-15",
+        "porOpcion": [
+          "No: la resolución del episodio no elimina la contraindicación para la vacuna.",
+          "No: la contraindicación no depende de repetir la ecografía, sino del antecedente mismo.",
+          "Correcta: el antecedente de invaginación intestinal es una contraindicación para la vacuna de rotavirus.",
+          "No: no existe un esquema de dosis reducida para sortear esta contraindicación."
+        ]
+      },
+    {
+        "id": "ped-c156",
+        "topic": "Gastroenterología · EDA: Plan A, líquido tras cada deposición por edad",
+        "difficulty": "basica",
+        "src": "aiepi_libro",
+        "vignette": "Niño de 4 años con diarrea acuosa sin signos de deshidratación, que se maneja en casa con Plan A. <span class='hy'>Tiene 4 años de edad</span>. ¿Cuánto líquido adicional se recomienda dar tras cada deposición?",
+        "options": [
+          "50-100 mL",
+          "100-200 mL",
+          "200-400 mL",
+          "Sin límite definido, cualquier cantidad"
+        ],
+        "correct": 1,
+        "whyCorrect": "Según el Plan A, en niños de dos a diez años se da de 100 a 200 mL de líquido adicional tras cada deposición; en los menores de dos años la cantidad es de 50 a 100 mL.",
+        "pearl": "Plan A, tras cada deposición: menores de 2 años, 50-100 mL; de 2 a 10 años, 100-200 mL.",
+        "trap": "Aplicar a un niño de 4 años la cantidad indicada para menores de 2 años, o asumir que no hay una cantidad orientadora definida.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Como una guía, después de cada deposición, dar: A los menores de dos años: 50-100 ml. (un cuarto a media taza) de líquido. A los niños de dos a diez años: 100-200 ml (de media a una taza)."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: 50-100 mL corresponde a los menores de 2 años, no a este niño de 4 años.",
+          "Correcta: para niños de 2 a 10 años, el Plan A indica 100-200 mL tras cada deposición.",
+          "No: 200-400 mL excede la cantidad orientadora del Plan A para este grupo de edad.",
+          "No: el Plan A sí da una cantidad orientadora según la edad, no es libre."
+        ]
+      },
+      {
+        "id": "ped-c157",
+        "topic": "Gastroenterología · EDA: zinc, dosis exacta por edad",
+        "difficulty": "residencia",
+        "src": "aiepi_libro",
+        "vignette": "Lactante de 4 meses con enfermedad diarreica aguda sin deshidratación, en quien se inicia Plan A con suplementación de zinc. <span class='hy'>Tiene 4 meses de edad</span>. ¿Cuál es la dosis diaria de zinc elemental y por cuántos días se administra?",
+        "options": [
+          "10 mg/día, por 30 días",
+          "10 mg/día, por 10 a 14 días",
+          "20 mg/día, por 10 a 14 días",
+          "40 mg/día, por 10 a 14 días"
+        ],
+        "correct": 1,
+        "whyCorrect": "Los niños menores de seis meses deben recibir 10 mg de zinc elemental al día (los mayores de seis meses, 20 mg), administrados todos los días durante 10 a 14 días.",
+        "pearl": "Zinc en EDA: menores de 6 meses, 10 mg/día; mayores de 6 meses, 20 mg/día; ambos por 10-14 días.",
+        "trap": "Usar la dosis de los mayores de 6 meses (20 mg) en un lactante menor de 6 meses, o prolongar la duración más allá de lo indicado.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
+          },
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "TERCERA REGLA: Administrar zinc al niño todos los días durante 14 días... También se le debe explicar cómo le va a dar los suplementos de zinc durante 10 a 14 dias."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: la duración recomendada es de 10 a 14 días, no 30 días.",
+          "Correcta: en menores de 6 meses, la dosis de zinc elemental es 10 mg/día, por 10 a 14 días.",
+          "No: 20 mg/día corresponde a los mayores de 6 meses, no a este lactante de 4 meses.",
+          "No: 40 mg/día no corresponde a ninguna de las dosis recomendadas por edad."
+        ]
+      },
+      {
+        "id": "ped-c158",
+        "topic": "Gastroenterología · EDA: Plan C, distribución del volumen IV por edad",
+        "difficulty": "dificil",
+        "src": "aiepi_libro",
+        "vignette": "Lactante de 8 meses con deshidratación grave por enfermedad diarreica aguda, en quien se inicia Plan C con lactato de Ringer a 100 mL/kg. <span class='hy'>Tiene 8 meses de edad</span>. ¿Cómo se distribuye ese volumen total en este paciente?",
+        "options": [
+          "30 mL/kg en 30 minutos + 70 mL/kg en 2 horas",
+          "30 mL/kg en 1 hora + 70 mL/kg en 5 horas",
+          "50 mL/kg en 1 hora + 50 mL/kg en 5 horas",
+          "100 mL/kg en una sola hora"
+        ],
+        "correct": 1,
+        "whyCorrect": "En lactantes menores de 12 meses, el Plan C indica administrar primero 30 mL/kg en 1 hora y luego 70 mL/kg en las siguientes 5 horas (total 6 horas); en mayores de 12 meses el esquema es 30 mL/kg en 30 minutos y 70 mL/kg en 2 horas (total 3 horas).",
+        "pearl": "Plan C: <12 meses, 30 mL/kg en 1h + 70 mL/kg en 5h; ≥12 meses, 30 mL/kg en 30min + 70 mL/kg en 2h.",
+        "trap": "Aplicar a un lactante menor de 12 meses el esquema más rápido (30 min + 2 horas) reservado para los niños mayores.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Administrar 100 ml/Kg. de lactato de Ringer repartidos de la siguiente manera: Lactantes menor de 12 meses: PRIMERO ADMINISTRAR 30 ml/kg en 1 hora, LUEGO ADMINISTRAR 70 ml/kg en 5 horas. Niños de más de 12 meses: 30 minutos, luego 2 horas."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: ese esquema más rápido corresponde a los mayores de 12 meses, no a este lactante de 8 meses.",
+          "Correcta: en menores de 12 meses, el esquema es 30 mL/kg en 1 hora más 70 mL/kg en 5 horas.",
+          "No: la distribución correcta es 30/70 mL/kg, no 50/50.",
+          "No: administrar todo el volumen en una hora no corresponde al esquema de Plan C para lactantes."
+        ]
+      },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
