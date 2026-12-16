@@ -215,5 +215,6 @@ const SOURCES = [
   {id:"acr_eular_sle19", t:"2019 European League Against Rheumatism/American College of Rheumatology Classification Criteria for Systemic Lupus Erythematosus (Aringer M, Costenbader K, Daikh D, et al.)", r:"Arthritis & Rheumatology, 2019;71(9):1400-1412", y:2019, k:"guideline"},
   {id:"unc_ana_guide", t:"Decoding the ANA: A Guide to ANA Testing (Abbott A, Gilbert AL, UNC Division of Rheumatology, Allergy and Immunology)", r:"UNC School of Medicine, actualizado 2024", y:2024, k:"reference"},
   {id:"minsalud_tox_ofidico", norma:true, t:"Guías para el Manejo de Urgencias Toxicológicas, capítulo Accidente Ofídico Bothrópico (Ayerbe S.)", r:"Ministerio de Salud y Protección Social de Colombia", y:2008, k:"guideline", v:"El documento no trae colofón de edición claro en la copia publicada; se referencia como la guía vigente del Ministerio sobre manejo de accidente ofídico."},
+  {id:"minsalud_gpc42", t:"Guía de práctica clínica para la evaluación del riesgo y manejo inicial de la neumonía en niños y niñas menores de 5 años y bronquiolitis en niños y niñas menores de 2 años (Guía No. 42)", r:"Ministerio de Salud y Protección Social / Universidad de Antioquia, Colombia, 2014", y:2014, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
