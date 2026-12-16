@@ -5226,6 +5226,36 @@ MP_CONTENIDO.agregar({
         "No: los hallazgos descritos no corresponden al patrón de una deshidratación hipernatrémica.",
         "Correcta: el síndrome de realimentación debe sospecharse en los primeros 5 a 7 días del soporte nutricional, con hipofosfatemia e hipocalemia."
       ]
+    },
+    {
+      "id": "ped-c159",
+      "topic": "Neumología · Neumonía: corte de hipoxemia según altitud",
+      "difficulty": "residencia",
+      "src": "minsalud_gpc42",
+      "vignette": "Lactante de 10 meses es evaluado en un municipio situado a <span class='hy'>2300 msnm</span>, con tos, taquipnea y tiraje subcostal compatibles con neumonía. La saturación de oxígeno al aire ambiente es de 91%. ¿Cómo interpretas esta cifra?",
+      "options": [
+        "Es hipoxemia para esa altitud: el corte en ese rango es ≤90%",
+        "No es hipoxemia, porque el corte universal es ≤94% sin importar la altitud",
+        "No es hipoxemia: a esa altitud el corte es ≤85%",
+        "Es hipoxemia solo si además hay cianosis visible"
+      ],
+      "correct": 0,
+      "whyCorrect": "La guía ajusta el punto de corte de hipoxemia según la altitud sobre el nivel del mar: entre 2001 y 2500 msnm se considera hipoxemia una SaO2 ≤90%. Una saturación de 91% en ese rango cae por debajo de lo normal, aunque no cumpliría el corte plano de 94% que se usa a nivel del mar.",
+      "pearl": "El corte de hipoxemia baja a medida que aumenta la altitud: ≤94% (0-1500 msnm), ≤92% (1501-2000), ≤90% (2001-2500), ≤88% (2501-3000), ≤85% (3000-3500), ≤83% (3500-4000).",
+      "trap": "Aplicar el corte de ≤94% de nivel del mar sin ajustar por la altitud del lugar de atención.",
+      "cita": [
+        {
+          "donde": "Guía 42, recomendación 4 (Oximetría)",
+          "texto": "Se recomienda que todo niño o niña con diagnóstico de bronquiolitis o neumonía con cualquiera de los signos que definen un caso de neumonía más una saturación de oxígeno ≤94% (de 0 a 1500 msnm) debe hospitalizarse o remitirse para hospitalizar. La cifra de SaO2 podrá variar de acuerdo a la altitud sobre el nivel del mar en la que se atiende al menor, en sitios 1501-2000 msnm considerar hipoxemia una cifra de SaO2 ≤92%, de 2001-2500 msnm ≤90%, 2501-3000 mnsm ≤88%, 3000-3500 msnm ≤85%, 3500-4000 msnm ≤83."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: entre 2001-2500 msnm el corte de hipoxemia es ≤90%, y 91% cae por debajo de lo esperado para esa altitud.",
+        "No: el corte de 94% solo aplica entre 0 y 1500 msnm; a mayor altitud el corte es más bajo.",
+        "No: ≤85% corresponde al rango de 3000-3500 msnm, no al de 2001-2500 msnm.",
+        "No: la definición de hipoxemia por oximetría no exige cianosis visible asociada."
+      ]
     }
   ],
   "fichas": [
