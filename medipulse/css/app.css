@@ -241,8 +241,12 @@ code{font:13px ui-monospace,monospace;background:var(--subtle);border-radius:5px
 .tabs3 b{font-size:14px}.tabs3 span{font-size:12px;color:var(--muted)}
 @media (max-width:560px){.tabs3{grid-template-columns:1fr}}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip2{border:1px solid var(--border);background:var(--panel);border-radius:999px;padding:11px 14px;line-height:20px;min-height:44px;font-size:13px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip2{border:1px solid var(--border);background:var(--panel);border-radius:999px;padding:11px 14px;line-height:20px;min-height:44px;font-size:13px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:transform .12s ease,background-color .15s ease,border-color .15s ease,box-shadow .15s ease}
 .chip2.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip2:active:not(:disabled){transform:scale(.95)}
+.chip2.esp{border-color:color-mix(in srgb,var(--c) 35%,var(--border))}
+.chip2.esp .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px;background:var(--c);vertical-align:middle}
+.chip2.esp.on{background:color-mix(in srgb,var(--c) 16%,var(--panel));border-color:var(--c);color:var(--c);box-shadow:0 1px 6px color-mix(in srgb,var(--c) 30%,transparent)}
 .pracbar{background:var(--subtle);border-radius:14px;padding:12px}
 .pracstats{display:flex;justify-content:space-around;gap:8px;margin-bottom:10px}
 .pracstats span{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12.5px;color:var(--muted)}
@@ -557,7 +561,7 @@ label.fld.cantidad{display:flex;flex-direction:column;align-items:flex-start;gap
 .area-n{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .areas-mas{display:block;margin:8px auto 0;font-weight:700}
 @media (max-width:360px){.areas-lista{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.ecg-clip,.ecg-pto{animation:none}.seguir,.rota-dots button,.rota-pista{transition:none}}
+@media (prefers-reduced-motion:reduce){.ecg-clip,.ecg-pto{animation:none}.seguir,.rota-dots button,.rota-pista,.chip2{transition:none}}
 
 /* Opciones después de responder un caso: cuatro botones ordenados en dos columnas */
 .acciones-caso{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}
