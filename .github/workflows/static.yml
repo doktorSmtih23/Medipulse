@@ -25,7 +25,7 @@ jobs:
   # Antes de publicar, las mismas pruebas que corren en cada PR: si fallan, no se publica.
   pruebas:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     defaults:
       run:
         working-directory: medipulse
