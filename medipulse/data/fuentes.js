@@ -21,6 +21,7 @@ const SOURCES = [
   {id:"atls11",   t:"ATLS: Advanced Trauma Life Support, 11ª edición", r:"American College of Surgeons, 2025", y:2025, k:"book"},
   {id:"who_dia",  t:"Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (y manual OMS de planes A/B/C de hidratación)", r:"OMS, 2024", y:2024, k:"guideline"},
   {id:"flor_eda20", t:"Acute Infectious Diarrhea and Gastroenteritis in Children (Florez ID, Niño-Serna LF, Beltrán-Arroyave CP)", r:"Current Infectious Disease Reports, 2020;22:4", y:2020, k:"article"},
+  {id:"aiepi_libro", t:"AIEPI - Libro Clínico, capítulo Diarrea", r:"OMS/OPS", y:2024, k:"guideline", v:"Edición no fechada en el ejemplar consultado; cifras de zinc y Planes A/B/C consistentes con la referencia técnica vigente de AIEPI"},
   {id:"ond_dehyd19", t:"Oral Ondansetron Administration to Dehydrated Children in Pakistan: A Randomized Clinical Trial (Freedman SB et al.)", r:"Pediatrics, 2019;144(6)", y:2019, k:"article"},
   {id:"nejm_stec00", t:"The Risk of the Hemolytic-Uremic Syndrome after Antibiotic Treatment of Escherichia coli O157:H7 Infections (Wong CS, Jelacic S, Habeeb RL, Watkins SL, Tarr PI)", r:"New England Journal of Medicine, 2000;342(26):1930-1936", y:2000, k:"article"},
   {id:"crit_hypona91", t:"Management of hyponatremic seizures in children with hypertonic saline: a safe and effective strategy (Sarnaik AP, Meert K, Hackbarth R, Fleischmann L)", r:"Critical Care Medicine, 1991;19(6):758-762", y:1991, k:"article"},

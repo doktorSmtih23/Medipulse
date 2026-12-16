@@ -1694,6 +1694,100 @@ MP_CONTENIDO.agregar({
         ]
       },
     {
+        "id": "ped-c156",
+        "topic": "Gastroenterología · EDA: Plan A, líquido tras cada deposición por edad",
+        "difficulty": "basica",
+        "src": "aiepi_libro",
+        "vignette": "Niño de 4 años con diarrea acuosa sin signos de deshidratación, que se maneja en casa con Plan A. <span class='hy'>Tiene 4 años de edad</span>. ¿Cuánto líquido adicional se recomienda dar tras cada deposición?",
+        "options": [
+          "50-100 mL",
+          "100-200 mL",
+          "200-400 mL",
+          "Sin límite definido, cualquier cantidad"
+        ],
+        "correct": 1,
+        "whyCorrect": "Según el Plan A, en niños de dos a diez años se da de 100 a 200 mL de líquido adicional tras cada deposición; en los menores de dos años la cantidad es de 50 a 100 mL.",
+        "pearl": "Plan A, tras cada deposición: menores de 2 años, 50-100 mL; de 2 a 10 años, 100-200 mL.",
+        "trap": "Aplicar a un niño de 4 años la cantidad indicada para menores de 2 años, o asumir que no hay una cantidad orientadora definida.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Como una guía, después de cada deposición, dar: A los menores de dos años: 50-100 ml. (un cuarto a media taza) de líquido. A los niños de dos a diez años: 100-200 ml (de media a una taza)."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: 50-100 mL corresponde a los menores de 2 años, no a este niño de 4 años.",
+          "Correcta: para niños de 2 a 10 años, el Plan A indica 100-200 mL tras cada deposición.",
+          "No: 200-400 mL excede la cantidad orientadora del Plan A para este grupo de edad.",
+          "No: el Plan A sí da una cantidad orientadora según la edad, no es libre."
+        ]
+      },
+      {
+        "id": "ped-c157",
+        "topic": "Gastroenterología · EDA: zinc, dosis exacta por edad",
+        "difficulty": "residencia",
+        "src": "aiepi_libro",
+        "vignette": "Lactante de 4 meses con enfermedad diarreica aguda sin deshidratación, en quien se inicia Plan A con suplementación de zinc. <span class='hy'>Tiene 4 meses de edad</span>. ¿Cuál es la dosis diaria de zinc elemental y por cuántos días se administra?",
+        "options": [
+          "10 mg/día, por 30 días",
+          "10 mg/día, por 10 a 14 días",
+          "20 mg/día, por 10 a 14 días",
+          "40 mg/día, por 10 a 14 días"
+        ],
+        "correct": 1,
+        "whyCorrect": "Los niños menores de seis meses deben recibir 10 mg de zinc elemental al día (los mayores de seis meses, 20 mg), administrados todos los días durante 10 a 14 días.",
+        "pearl": "Zinc en EDA: menores de 6 meses, 10 mg/día; mayores de 6 meses, 20 mg/día; ambos por 10-14 días.",
+        "trap": "Usar la dosis de los mayores de 6 meses (20 mg) en un lactante menor de 6 meses, o prolongar la duración más allá de lo indicado.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
+          },
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "TERCERA REGLA: Administrar zinc al niño todos los días durante 14 días... También se le debe explicar cómo le va a dar los suplementos de zinc durante 10 a 14 dias."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: la duración recomendada es de 10 a 14 días, no 30 días.",
+          "Correcta: en menores de 6 meses, la dosis de zinc elemental es 10 mg/día, por 10 a 14 días.",
+          "No: 20 mg/día corresponde a los mayores de 6 meses, no a este lactante de 4 meses.",
+          "No: 40 mg/día no corresponde a ninguna de las dosis recomendadas por edad."
+        ]
+      },
+      {
+        "id": "ped-c158",
+        "topic": "Gastroenterología · EDA: Plan C, distribución del volumen IV por edad",
+        "difficulty": "dificil",
+        "src": "aiepi_libro",
+        "vignette": "Lactante de 8 meses con deshidratación grave por enfermedad diarreica aguda, en quien se inicia Plan C con lactato de Ringer a 100 mL/kg. <span class='hy'>Tiene 8 meses de edad</span>. ¿Cómo se distribuye ese volumen total en este paciente?",
+        "options": [
+          "30 mL/kg en 30 minutos + 70 mL/kg en 2 horas",
+          "30 mL/kg en 1 hora + 70 mL/kg en 5 horas",
+          "50 mL/kg en 1 hora + 50 mL/kg en 5 horas",
+          "100 mL/kg en una sola hora"
+        ],
+        "correct": 1,
+        "whyCorrect": "En lactantes menores de 12 meses, el Plan C indica administrar primero 30 mL/kg en 1 hora y luego 70 mL/kg en las siguientes 5 horas (total 6 horas); en mayores de 12 meses el esquema es 30 mL/kg en 30 minutos y 70 mL/kg en 2 horas (total 3 horas).",
+        "pearl": "Plan C: <12 meses, 30 mL/kg en 1h + 70 mL/kg en 5h; ≥12 meses, 30 mL/kg en 30min + 70 mL/kg en 2h.",
+        "trap": "Aplicar a un lactante menor de 12 meses el esquema más rápido (30 min + 2 horas) reservado para los niños mayores.",
+        "cita": [
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
+            "texto": "Administrar 100 ml/Kg. de lactato de Ringer repartidos de la siguiente manera: Lactantes menor de 12 meses: PRIMERO ADMINISTRAR 30 ml/kg en 1 hora, LUEGO ADMINISTRAR 70 ml/kg en 5 horas. Niños de más de 12 meses: 30 minutos, luego 2 horas."
+          }
+        ],
+        "verificado": "2026-12-16",
+        "porOpcion": [
+          "No: ese esquema más rápido corresponde a los mayores de 12 meses, no a este lactante de 8 meses.",
+          "Correcta: en menores de 12 meses, el esquema es 30 mL/kg en 1 hora más 70 mL/kg en 5 horas.",
+          "No: la distribución correcta es 30/70 mL/kg, no 50/50.",
+          "No: administrar todo el volumen en una hora no corresponde al esquema de Plan C para lactantes."
+        ]
+      },
+    {
       "id": "ped-c31",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
