@@ -7342,6 +7342,202 @@ MP_CONTENIDO.agregar({
             "No: el retinoide tópico en altas concentraciones no está descrito como manejo de este escenario refractario.",
             "No: el benzoilperóxido en monoterapia no está descrito como manejo de este escenario refractario."
       ]
+    },
+    {
+      "id": "mi-c209",
+      "topic": "Neumología · NAC: factores de riesgo para Pseudomonas y SAMR",
+      "difficulty": "dificil",
+      "src": "acin_nac26",
+      "vignette": "Hombre de 68 años con EPOC grave y <span class='hy'>bronquiectasias bilaterales</span>, quien recibió antibiótico intravenoso en una hospitalización hace <span class='hy'>6 semanas</span>, ingresa por fiebre, esputo purulento en aumento e infiltrado nuevo en lóbulo medio. CURB-65: 2, SpO2 86 %, sin criterios de UCI ni cavitaciones. ¿Conducta empírica y seguimiento a las 48-72 horas?",
+      "options": [
+        "Piperacilina-tazobactam o cefepime con cultivo/PCR y desescalamiento a 48-72 h si son negativos",
+        "Ceftriaxona sola, por no estar en UCI, escalando únicamente si hay deterioro clínico franco",
+        "Vancomicina más metronidazol intravenosos solo por la hospitalización reciente, sin otro factor de riesgo",
+        "Ertapenem más linezolid de entrada para cubrir Pseudomonas y SAMR simultáneamente"
+      ],
+      "correct": 0,
+      "whyCorrect": "Las bronquiectasias, la enfermedad pulmonar estructural grave y la hospitalización con antibiótico intravenoso en los últimos 90 días son factores de riesgo reconocidos para Pseudomonas aeruginosa. La guía recomienda cobertura empírica con cefepime o piperacilina-tazobactam, tomar cultivo o PCR y desescalar si son negativos a las 48-72 horas.",
+      "pearl": "No dar cobertura empírica para SAMR o Pseudomonas sin factores de riesgo: el sobretratamiento se asocia a más daño renal y mayor mortalidad ajustada.",
+      "trap": "Elegir vancomicina o un carbapenémico «por la hospitalización reciente» sin revisar los factores de riesgo específicos para cada germen.",
+      "cita": [
+        {
+          "donde": "Recomendación 14.3-14.4",
+          "texto": "Recomendamos iniciar cobertura empírica para P. aeruginosa en pacientes adultos con diagnóstico de NAC moderada o grave que presenten: Aislamiento respiratorio previo de P. aeruginosa. Factores de riesgo clínicos. Recomendamos iniciar tratamiento con cefepime o piperacilina-tazobactam, según disponibilidad y perfil clínico, realizar cultivo o PCR para confirmar o descartar la necesidad de continuar la terapia."
+        },
+        {
+          "donde": "Factores de riesgo identificados para Pseudomonas aeruginosa",
+          "texto": "Hospitalización en los últimos 90 días. Uso reciente de antimicrobianos. Alimentación por sonda. Enfermedades pulmonares estructurales (enfermedad pulmonar obstructiva crónica grave, bronquiectasias). Antecedente de infección por el microorganismo. Empiema."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: cefepime o piperacilina-tazobactam cubren Pseudomonas; cultivo/PCR permiten desescalar a las 48-72 h si son negativos.",
+        "No: no cubre Pseudomonas pese a los factores de riesgo presentes (bronquiectasias, EPOC grave, antibiótico IV reciente).",
+        "No: vancomicina más metronidazol no cubre Pseudomonas y agrega cobertura anaerobia innecesaria.",
+        "No: sobretratamiento; cubre Pseudomonas y SAMR a la vez sin evidencia de SAMR en este caso."
+      ]
+    },
+    {
+      "id": "mi-c210",
+      "topic": "Neumología · NAC por aspiración: cobertura anaerobia",
+      "difficulty": "residencia",
+      "src": "acin_nac26",
+      "vignette": "Hombre de 79 años con secuelas de ACV y disfagia orofaríngea presenta broncoaspiración presenciada; 36 horas después tiene fiebre y consolidación en el segmento posterior del lóbulo superior derecho, <span class='hy'>sin derrame, niveles hidroaéreos ni cavitaciones</span>. CURB-65: 2, estable. ¿Debe añadirse cobertura anaerobia?",
+      "options": [
+        "Sí: agregar metronidazol o clindamicina de rutina a todo paciente con sospecha de aspiración, incluso sin cavitación ni absceso",
+        "No de rutina; esquema estándar de NAC hospitalizada, reservando cobertura anaerobia dirigida solo si hay absceso, neumonía necrosante cavitada o empiema",
+        "Sí, pero solo con moxifloxacino más metronidazol durante 14 días por el riesgo de absceso pulmonar tardío",
+        "No dar ningún antibiótico durante 72 horas, asumiendo que se trata únicamente de neumonitis química por aspiración"
+      ],
+      "correct": 1,
+      "whyCorrect": "La guía recomienda no añadir cobertura anaerobia de forma rutinaria ante sospecha de aspiración; se reserva exclusivamente para absceso pulmonar, neumonía necrosante/cavitada o empiema, que este paciente no tiene.",
+      "pearl": "Los betalactámicos usuales de la NAC ya tienen actividad parcial frente a anaerobios; añadir metronidazol o clindamicina sin absceso o empiema no mejora desenlaces y sube el riesgo de C. difficile.",
+      "trap": "Agregar cobertura anaerobia «por la macroaspiración» sin esperar signos de absceso, cavitación o empiema.",
+      "cita": [
+        {
+          "donde": "Recomendación 15",
+          "texto": "Sugerimos no adicionar cobertura anaerobia de forma rutinaria en neumonía por aspiración, excepto en los pacientes con sospecha de absceso pulmonar o empiema."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: añadir cobertura anaerobia sin absceso, cavitación o empiema no mejora desenlaces y aumenta el riesgo de C. difficile.",
+        "Correcta: sin absceso, neumonía necrosante ni empiema, el esquema estándar ya basta; la cobertura anaerobia dirigida se reserva para esos escenarios.",
+        "No: el moxifloxacino más metronidazol por 14 días no es la conducta recomendada de rutina ante aspiración sin complicación.",
+        "No: retrasar el antibiótico 72 h no está indicado; hay fiebre y consolidación radiológica compatibles con NAC."
+      ]
+    },
+    {
+      "id": "mi-c211",
+      "topic": "Neumología · NAC hospitalizada: criterios de estabilidad y switch oral",
+      "difficulty": "residencia",
+      "src": "acin_nac26",
+      "vignette": "Mujer de 58 años hospitalizada por NAC moderada, con ceftriaxona 1 g IV/día durante 48 horas. Al tercer día: T 37,4 °C, FC 88 lpm, FR 20 rpm, PA 118/74 mmHg, <span class='hy'>SpO2 93 % al aire ambiente</span> (sin oxígeno en las últimas 12 horas), estado mental basal y tolerancia oral adecuada. ¿Conducta?",
+      "options": [
+        "Mantener ceftriaxona intravenosa hasta completar 7 días intrahospitalarios",
+        "Pasar a vía oral y dejarla hospitalizada 24 horas adicionales de observación obligatoria",
+        "Switch a amoxicilina 1 g VO c/8 h para completar 5 días totales y dar egreso el mismo día",
+        "Pedir procalcitonina y radiografía de control antes de decidir el paso a vía oral"
+      ],
+      "correct": 2,
+      "whyCorrect": "Cumple los criterios prácticos de estabilidad clínica (temperatura, frecuencia cardiaca y respiratoria, presión arterial, saturación sin aumento de oxígeno, estado mental basal y tolerancia oral), por lo que la guía indica el switch a vía oral para completar 5 días totales y el alta el mismo día, sin observación adicional obligatoria.",
+      "pearl": "La mayoría de los pacientes hospitalizados por NAC alcanzan estabilidad clínica alrededor del tercer día; si no la alcanzan hacia el quinto, hay que reconsiderar patógenos resistentes o focos complicados.",
+      "trap": "Exigir 24 horas de observación extra o estudios adicionales (procalcitonina, radiografía) para un switch oral que la estabilidad clínica ya justifica.",
+      "cita": [
+        {
+          "donde": "Criterios prácticos de estabilidad clínica para el switch a vía oral",
+          "texto": "Los criterios prácticos de estabilidad para considerar el paso incluyen, temperatura ≤38 °C, FC ≤100/min, FR ≤24/min, PAS mayor a 90 mmHg sin vasopresores, saturación mayor a 90 % o PaO2 >60 mmHg con requerimiento de oxígeno suplementario estable (sin incremento en las últimas 48 horas), estado mental basal, tolerancia oral y mejoría clínica como disminución de la tos o la disnea, sin empeoramiento radiológico o hemodinámico."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: prolongar la vía IV pese a cumplir criterios de estabilidad clínica no aporta beneficio y retrasa el alta.",
+        "No: la estabilidad clínica ya justifica el alta el mismo día; exigir 24 h de observación adicional no está indicado.",
+        "Correcta: cumple los criterios prácticos de estabilidad clínica; el switch oral y el alta el mismo día son la conducta indicada.",
+        "No: la procalcitonina o una radiografía de control no son necesarias para decidir el switch oral cuando ya hay estabilidad clínica."
+      ]
+    },
+    {
+      "id": "mi-c212",
+      "topic": "Neumología · NAC: calidad del esputo (Murray-Washington) y procalcitonina",
+      "difficulty": "residencia",
+      "src": "acin_nac26",
+      "vignette": "El laboratorio reporta en el Gram de esputo expectorado de un adulto hospitalizado por NAC: <span class='hy'>32 leucocitos y 6 células epiteliales escamosas por campo (100x)</span>, con diplococos grampositivos lanceolados. El residente pregunta si debe usarse la procalcitonina para decidir si inicia el antibiótico.",
+      "options": [
+        "Rechazar la muestra por tener más de 25 leucocitos epiteliales y usar procalcitonina sola para decidir el inicio del antibiótico",
+        "Usar pruebas cromatográficas rápidas de influenza y antígeno urinario de Legionella en todo paciente, ambulatorio incluido",
+        "La procalcitonina elevada reemplaza por completo la radiografía de tórax y los hemocultivos para el diagnóstico inicial",
+        "La muestra es aceptable según Murray-Washington; la procalcitonina no debe usarse sola para iniciar antibióticos, pero sí junto con la evolución clínica"
+      ],
+      "correct": 3,
+      "whyCorrect": "Con >25 leucocitos y <10 células epiteliales escamosas por campo, la muestra cae en los grupos 4-5 de Murray-Washington, aceptables. La guía recomienda no usar procalcitonina sérica sola para decidir el inicio de antibióticos, pero sí junto con la evolución clínica para reducir la duración del tratamiento.",
+      "pearl": "Grupos 1-2-3 de Murray-Washington (pocos leucocitos o muchas células epiteliales) son muestras inaceptables por contaminación orofaríngea; solo se procesan los grupos 4 y 5.",
+      "trap": "Rechazar una muestra con buena celularidad inflamatoria solo por tener muchos leucocitos, o dejar que la procalcitonina sola decida si se inicia el antibiótico.",
+      "cita": [
+        {
+          "donde": "Tabla 1. Criterios de Murray-Washington",
+          "texto": "Número de células por campo 100X. Leucocitos / Células epiteliales escamosas: Grupo 1 <10 / >25. Grupo 2 10-25 / >25. Grupo 3 >25 / >25. Grupo 4 >25 / 10-25. Grupo 5 >25 / <10. Muestras aceptables grupos 4-5, inaceptables grupos 1-2-3."
+        },
+        {
+          "donde": "Recomendación 9.1 y 9.2",
+          "texto": "Recomendamos no usar procalcitonina sérica como criterio aislado para decidir el inicio de antibióticos en pacientes adultos con diagnóstico de NAC. Sugerimos usar procalcitonina y la evolución clínica para reducir la duración del tratamiento antibiótico en pacientes adultos con diagnóstico de NAC."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: con >25 leucocitos y pocas células epiteliales (grupos 4-5) la muestra es aceptable, no se rechaza; además la guía no recomienda procalcitonina sola para iniciar antibiótico.",
+        "No: las pruebas rápidas de influenza y el antígeno urinario de Legionella no se piden de rutina a todo paciente ambulatorio.",
+        "No: la procalcitonina no reemplaza la radiografía de tórax ni los hemocultivos para el diagnóstico.",
+        "Correcta: la muestra cae en los grupos 4-5 de Murray-Washington (aceptables); la procalcitonina se usa junto con la evolución clínica para acortar la duración del tratamiento, no sola para decidir su inicio."
+      ]
+    },
+    {
+      "id": "mi-c213",
+      "topic": "Neumología · NAC con derrame: criterios de complicación y drenaje",
+      "difficulty": "dificil",
+      "src": "acin_nac26",
+      "vignette": "Hombre de 49 años hospitalizado por NAC izquierda tiene en la ecografía un derrame libre de 22 mm. La toracocentesis diagnóstica muestra líquido turbio con <span class='hy'>pH 7,12, glucosa 32 mg/dL y LDH 1.480 UI/L</span>, con cocos grampositivos en parejas en el Gram. ¿Cómo se clasifica el derrame y qué conducta corresponde?",
+      "options": [
+        "Derrame complicado/empiema (pH bajo, glucosa baja, LDH alta y Gram positivo); indicar drenaje pleural oportuno",
+        "Derrame no complicado; continuar el antibiótico en monoterapia sin drenar ni repetir estudios",
+        "Trasudado secundario a sepsis; indicar albúmina y diurético en vez de drenaje",
+        "Repetir la toracocentesis diagnóstica en 48 horas antes de decidir si se drena"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un pH ≤7,20, Gram/cultivo positivo, glucosa baja y LDH alta son criterios de complicación del derrame paraneumónico; ante estos hallazgos corresponde clasificarlo como complicado/empiema y proceder al drenaje pleural oportuno en lugar de observar o repetir la punción.",
+      "pearl": "La toracocentesis diagnóstica temprana se indica con cualquier derrame moderado o grande (≥10 mm en imagen), precisamente para no perder esta ventana de clasificación.",
+      "trap": "Esperar una segunda punción o tratar de resolver con antibiótico solo un derrame que ya cumple criterios bioquímicos y microbiológicos de complicación.",
+      "cita": [
+        {
+          "donde": "Criterios de complicación del derrame paraneumónico",
+          "texto": "Se consideran criterios de complicación la presencia de pus, pH pleural ≤ 7.20, Gram/cultivo positivo, glucosa baja, LDH alta o presencia de loculaciones."
+        },
+        {
+          "donde": "Recomendación 8",
+          "texto": "Sugerimos realizar toracocentesis diagnostica temprana en pacientes adultos con diagnóstico de NAC con derrame moderado/grande ≥10 mm en imágenes con el fin de clasificar el derrame en no complicado vs. complicado/empiema y decidir drenaje oportuno."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "Correcta: pH ≤7,20, Gram positivo, glucosa baja y LDH alta son criterios de complicación; corresponde clasificarlo como complicado/empiema y drenar.",
+        "No: los hallazgos bioquímicos y microbiológicos ya cumplen criterios de complicación; no es un derrame no complicado que se maneje solo con antibiótico.",
+        "No: no es un trasudado; es un exudado con hallazgos infecciosos, no cardiogénico ni relacionado con hipoalbuminemia.",
+        "No: repetir la punción retrasa el drenaje de un derrame que ya cumple criterios bioquímicos y microbiológicos de complicación."
+      ]
+    },
+    {
+      "id": "mi-c214",
+      "topic": "Neumología · NAC: vacunación actualizada en adultos",
+      "difficulty": "basica",
+      "src": "acin_nac26",
+      "vignette": "Mujer de 54 años con diabetes bien controlada; nunca ha recibido vacuna contra neumococo ni contra el virus sincitial respiratorio (VSR), y recibió influenza hace 14 meses. ¿Qué esquema de vacunación corresponde según la guía colombiana de NAC?",
+      "options": [
+        "Esperar a los 65 años para neumococo, aplicar VSR ahora mismo y repetir influenza cada 2 años",
+        "Vacuna neumocócica ahora por comorbilidad y edad mayor de 50 años, influenza anual, diferir VSR a los 60",
+        "Aplicar VSR y neumococo hoy mismo y omitir la vacuna de influenza hasta los 60 años",
+        "Aplicar solo PPSV23 y repetirla cada 5 años de forma indefinida"
+      ],
+      "correct": 1,
+      "whyCorrect": "La guía recomienda vacunación neumocócica en mayores de 50 años o con comorbilidades de riesgo (como esta paciente, que ya cumple ambos criterios), influenza anual en todos los adultos sin contraindicación, y VSR en dosis única solo a partir de los 60 años.",
+      "pearl": "La vacunación contra VSR en adultos es de una única dosis a partir de los 60 años; no se repite por ahora de forma rutinaria.",
+      "trap": "Aplicar VSR antes de los 60 años o esperar hasta los 65 para vacunar contra neumococo en una paciente que ya tiene una comorbilidad de riesgo a los 54.",
+      "cita": [
+        {
+          "donde": "Recomendación 24.3 y 24.4",
+          "texto": "Recomendamos la vacunación con una única dosis contra VSR en adultos mayores de 60 años. Recomendamos la vacunación neumocócica en adultos mayores de 50 años, pacientes con comorbilidades especialmente respiratorias o cardiovasculares, o alto riesgo de enfermedad por Streptococcus pneumoniae."
+        },
+        {
+          "donde": "Recomendación 24.1",
+          "texto": "Recomendamos la vacunación anual contra influenza en todos los adultos sin contraindicaciones."
+        }
+      ],
+      "verificado": "2026-12-16",
+      "porOpcion": [
+        "No: no hay que esperar a los 65 años para neumococo (ya cumple criterio a los 50 con comorbilidad), ni aplicar VSR antes de los 60, ni espaciar la influenza cada 2 años.",
+        "Correcta: cumple criterio de neumococo (>50 años y comorbilidad), influenza anual en todo adulto sin contraindicación, y VSR en dosis única solo desde los 60 años.",
+        "No: la vacuna VSR está indicada desde los 60 años, no antes; y la influenza se recomienda anualmente en todos los adultos, no se omite.",
+        "No: la guía no limita la vacunación a una sola presentación (PPSV23) repetida cada 5 años de forma indefinida."
+      ]
     }
   ],
   "fichas": [

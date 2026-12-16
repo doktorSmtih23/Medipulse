@@ -122,10 +122,11 @@ function renderBanco(){
   const cuentaF = f => deSpecs.filter(q => f(q) && qCoincide(q, txt)).length;
 
   // ---- Arma tu práctica ----
+  const specsTotal = ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).length;
   $("#qInfo").innerHTML = `<h3 style="font-size:16px">Arma tu práctica</h3>
-    <div class="xs muted" style="margin:4px 0 6px">Especialidades (elige una o varias)</div>
+    <div class="xs muted" style="margin:4px 0 6px">Especialidades <span id="qSpecsSel">${sp.length ? `(${sp.length} de ${specsTotal} elegidas)` : "(elige una o varias)"}</span></div>
     <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
-      return `<button class="chip2${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" ${c ? "" : "disabled"}>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
+      return `<button class="chip2 esp${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" style="--c:${SPEC_COLOR[s]}" ${c ? "" : "disabled"}><span class="dot"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
     <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
     ${P.modo === "propias" && !propiasPool.length ? `<p class="xs muted" style="margin-top:8px">Aún no has creado ni importado preguntas propias. Puedes hacerlo desde «Explorar el banco» o el Taller.</p>` : ""}
