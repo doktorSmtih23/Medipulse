@@ -217,5 +217,9 @@ const SOURCES = [
   {id:"unc_ana_guide", t:"Decoding the ANA: A Guide to ANA Testing (Abbott A, Gilbert AL, UNC Division of Rheumatology, Allergy and Immunology)", r:"UNC School of Medicine, actualizado 2024", y:2024, k:"reference"},
   {id:"minsalud_tox_ofidico", norma:true, t:"Guías para el Manejo de Urgencias Toxicológicas, capítulo Accidente Ofídico Bothrópico (Ayerbe S.)", r:"Ministerio de Salud y Protección Social de Colombia", y:2008, k:"guideline", v:"El documento no trae colofón de edición claro en la copia publicada; se referencia como la guía vigente del Ministerio sobre manejo de accidente ofídico."},
   {id:"minsalud_gpc42", t:"Guía de práctica clínica para la evaluación del riesgo y manejo inicial de la neumonía en niños y niñas menores de 5 años y bronquiolitis en niños y niñas menores de 2 años (Guía No. 42)", r:"Ministerio de Salud y Protección Social / Universidad de Antioquia, Colombia, 2014", y:2014, k:"guideline"},
+  {id:"nejm_sincope26", t:"Syncope (Kenny RA)", r:"New England Journal of Medicine, 2026;395(6):582-591", y:2026, k:"article"},
+  {id:"nejm_aspired26", t:"Immediate Ambulatory Electrocardiographic Monitoring in Syncope (Reed MJ et al., ASPIRED Investigators)", r:"New England Journal of Medicine, 2026;395:1691-1702", y:2026, k:"article"},
+  {id:"udea_sincope_mi20", t:"Enfoque del paciente con síncope en urgencias: Puntos de Buena Práctica Clínica (Zapata Cárdenas A), capítulo 2 de memorias", r:"XX Curso de actualización en Medicina Interna, Universidad de Antioquia, Facultad de Medicina, 2020", y:2020, k:"book"},
+  {id:"udea_sincope_ped25", t:"Abordaje del síncope en el paciente pediátrico (Salamanca Caballero ES, Soto Osorio LJ, Arteaga A), capítulo de memorias", r:"XLI Curso de actualización en Pediatría, Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
