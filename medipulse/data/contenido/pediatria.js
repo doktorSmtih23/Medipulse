@@ -5564,6 +5564,142 @@ MP_CONTENIDO.agregar({
         "Correcta: un aumento de FC > 30 lpm en los primeros 10 minutos de pie cumple el criterio de POTS; el manejo inicial es conservador.",
         "No: el criterio es disyuntivo (> 30 lpm o > 120 lpm), por lo que un alza de 38 lpm ya lo cumple."
       ]
+    },
+    {
+      "id": "ped-c170",
+      "topic": "Síncope pediátrico · Taquicardia postural ortostática en adolescentes: el umbral más exigente de 40 lpm",
+      "difficulty": "dificil",
+      "src": "udea_sincope_gandara",
+      "vignette": "Una adolescente de 16 años consulta por mareo crónico, palpitaciones, «niebla mental» y fatiga marcados al ponerse de pie. En la prueba de ortostatismo activa de 10 minutos, su PA pasa de 112/70 mmHg en supino a 108/68 mmHg de pie, y su frecuencia cardíaca sube de 78 a <span class='hy'>122 lpm de forma sostenida</span>. ¿Cuál interpretación corresponde específicamente a su grupo de edad?",
+      "options": [
+        "Descarta taquicardia postural ortostática porque su frecuencia cardíaca en bipedestación no alcanzó un valor absoluto de 140 lpm sostenido durante toda la prueba",
+        "Cumple criterio de hipotensión ortostática clásica con respuesta refleja, dado el cuadro de mareo crónico y palpitaciones al ponerse de pie que relata la paciente",
+        "Cumple criterio de taquicardia postural ortostática en adolescentes (12–19 años): aumento sostenido de la FC ≥ 40 lpm en los primeros 10 minutos de pie, sin hipotensión ortostática concomitante",
+        "No cumple criterio de taquicardia postural ortostática porque en el rango de edad de esta adolescente el umbral exigido es un aumento mínimo de ≥ 20 lpm sostenido"
+      ],
+      "correct": 2,
+      "whyCorrect": "La frecuencia cardíaca aumentó 44 lpm (de 78 a 122 lpm) de forma sostenida en los primeros 10 minutos, sin caída tensional ortostática (solo −4/−2 mmHg). Para personas de 12 a 19 años, el corte diagnóstico de taquicardia postural ortostática es un incremento sostenido ≥ 40 lpm, más exigente que el umbral general de otras fuentes que no distinguen por edad.",
+      "pearl": "En adolescentes de 12 a 19 años, el corte específico para taquicardia postural ortostática es ≥ 40 lpm sostenido en 10 minutos (no el umbral genérico de ≥ 30 lpm que usan fuentes que no diferencian por edad).",
+      "trap": "Aplicar siempre el umbral genérico (≥ 30 lpm o > 120 lpm) sin reconocer que algunas fuentes exigen ≥ 40 lpm específicamente en el rango de 12 a 19 años.",
+      "cita": [
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Tabla 1, p. 386.",
+          "texto": "Aumento sostenido de la frecuencia cardíaca de 30 lpm, dentro de los 10 minutos posteriores, a pasar de una posición decúbito supino a una posición de pie. (40 lpm en individuos de 12 a 19 años de edad), sin criterio de hipotensión ortostática concomitante."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el umbral no exige 140 lpm; basta el incremento sostenido ≥ 40 lpm en 12-19 años, sin necesidad de superar esa cifra absoluta.",
+        "No: con una variación de solo −4/−2 mmHg no hay hipotensión ortostática clásica, que exige ≥ 20/10 mmHg.",
+        "Correcta: en 12-19 años el corte es ≥ 40 lpm sostenido en 10 minutos sin hipotensión ortostática concomitante, y aquí el alza fue de 44 lpm.",
+        "No: invierte y reduce el umbral; en adolescentes el criterio es más alto (≥ 40 lpm), no ≥ 20 lpm."
+      ]
+    },
+    {
+      "id": "ped-c171",
+      "topic": "Síncope pediátrico · Síncope durante el esfuerzo frente a posejercicio: una bandera roja cardíaca diferente al mecanismo benigno",
+      "difficulty": "residencia",
+      "src": "udea_sincope_ped25",
+      "vignette": "Durante un partido de fútbol, un adolescente de 15 años pierde súbitamente la conciencia mientras corría a máxima velocidad en pleno segundo tiempo, sin náuseas ni diaforesis previas. Recupera la conciencia en 25 segundos. ¿Cuál es la distinción clínica fundamental entre el síncope <span class='hy'>durante el esfuerzo</span> y el síncope posejercicio?",
+      "options": [
+        "Ambos son benignos por hiperactividad vagal debida a la pérdida del bombeo muscular venoso; basta con hidratación y retorno al deporte",
+        "El síncope a mitad del esfuerzo sugiere fuertemente etiología cardíaca, mientras que el posejercicio comparte el mismo mecanismo que el síncope vasovagal",
+        "El síncope posejercicio indica miocardiopatía hipertrófica subyacente, mientras que el intraesfuerzo corresponde más bien a hipotensión ortostática inicial benigna",
+        "Debe ordenarse primero una mesa basculante, por estar plenamente validada en pediatría para descartar cardiopatía antes del ECG"
+      ],
+      "correct": 1,
+      "whyCorrect": "La relación temporal con el ejercicio es un discriminador clínico mayor: el síncope durante el esfuerzo pico sugiere fuertemente una etiología cardíaca (incapacidad de aumentar el gasto cardíaco o arritmia), mientras que el síncope inmediatamente posejercicio comparte el mismo mecanismo que el síncope vasovagal, por la pérdida súbita del bombeo muscular con un ventrículo relativamente vacío.",
+      "pearl": "Síncope a mitad del esfuerzo = bandera roja cardíaca; síncope posejercicio = comparte mecanismo con el síncope vasovagal.",
+      "trap": "Tratar como benigno cualquier síncope relacionado con el ejercicio sin distinguir si ocurrió durante el esfuerzo pico o después de este.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Perlas para diagnósticos diferenciales», p. 10-11.",
+          "texto": "Actividad: El síncope a mitad del esfuerzo o ejercicio sugiere etiología cardíaca. El que sucede postejercicio comparte el mismo mecanismo que el síncope vasovagal."
+        },
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Diagnóstico y evaluación inicial», p. 11.",
+          "texto": "no es una prueba totalmente validada en la población pediátrica, por lo que la Asociación Canadiense de Cardiología Pediátrica ha limitado su utilidad."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: ese mecanismo benigno aplica al síncope posejercicio, no al que ocurre a mitad del esfuerzo.",
+        "Correcta: el síncope intraesfuerzo es bandera roja cardíaca; el posejercicio comparte mecanismo con el síncope vasovagal.",
+        "No: invierte por completo la semiología entre esfuerzo y posesfuerzo.",
+        "No: la mesa basculante no está plenamente validada en pediatría y el ECG de 12 derivaciones es obligatorio desde la evaluación inicial."
+      ]
+    },
+    {
+      "id": "ped-c172",
+      "topic": "Síncope pediátrico · EGSYS y desencadenantes inusuales como ruidos fuertes: bandera roja de canalopatía",
+      "difficulty": "dificil",
+      "src": "udea_sincope_ped25",
+      "vignette": "Un niño de 11 años es llevado tras un síncope súbito ocurrido al sonar la alarma de incendios del colegio, sin pródromos autonómicos ni ambiente caluroso. La madre refiere palpitaciones previas (+4 en EGSYS) y ECG anormal (+3). ¿Qué implica este puntaje EGSYS y el tipo de desencadenante?",
+      "options": [
+        "Su puntaje EGSYS es ≤ 3 puntos, porque el desencadenante de ruidos fuertes resta 1 punto adicional al tratarse de un precipitante vasovagal típico y benigno",
+        "El Modified Calgary Syncope Score fue diseñado específicamente para predecir muerte súbita en lactantes con cardiopatía congénita estructural ya conocida",
+        "En pediatría, los síncopes provocados por ruidos fuertes o sustos repentinos deben interpretarse como un síncope vasovagal de tipo emocional y benigno, sin que se requiera ningún estudio adicional",
+        "Supera el punto de corte (> 3 puntos en EGSYS, con palpitaciones +4 y ECG anormal +3), y los desencadenantes inusuales como ruidos fuertes son una característica de alto riesgo pediátrica que obliga a descartar canalopatías"
+      ],
+      "correct": 3,
+      "whyCorrect": "EGSYS asigna: palpitaciones (+4), ECG anormal (+3), síncope de esfuerzo (+3), posición supina (+2), síntomas prodrómicos (−1) y factores precipitantes (−1); un puntaje mayor de 3 sugiere origen cardiovascular. Además, los desencadenantes inusuales como ruidos fuertes, miedo o estrés emocional intenso figuran explícitamente entre las características de alto riesgo del síncope pediátrico, distintas del Modified Calgary Syncope Score (que diferencia convulsiones de síncope, no predice muerte súbita).",
+      "pearl": "EGSYS pediátrico: palpitaciones (+4), ECG anormal (+3), esfuerzo (+3), supino (+2), pródromo (−1), precipitante (−1); corte > 3 = origen cardiovascular. Ruidos fuertes/susto son característica de alto riesgo, no un precipitante reflejo benigno.",
+      "trap": "Asumir que un síncope desencadenado por un susto o ruido fuerte en un niño es siempre vasovagal benigno, sin considerar la posibilidad de una canalopatía.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Puntajes (scores)», p. 13.",
+          "texto": "Los ítems evaluados son: palpitaciones (+4), ECG anormal (+3), síncope de esfuerzo (+3), sincope en posición supina (+2), síntomas prodrómicos (-1), y factores precipitantes (-1). El puntaje de corte es más de 3 puntos, lo que sugiere un origen cardiovascular del síncope."
+        },
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Tabla 2 (Característica de alto riesgo del síncope), p. 13.",
+          "texto": "Desencadenantes inusuales: ruidos fuertes, miedo, estrés emocional"
+        },
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Puntajes (scores)», p. 13.",
+          "texto": "Modified Calgary Syncope Score: consiste en un cuestionario de 7 preguntas diagnosticas relacionadas con la historia médica ... Se ha diseñado para diferenciar entre convulsiones y síncope en niños."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el ruido fuerte súbito no resta puntos como precipitante reflejo; es, al contrario, una característica de alto riesgo.",
+        "No: el Modified Calgary Syncope Score diferencia convulsiones de síncope en niños, no predice muerte súbita en lactantes.",
+        "No: tratarlo como reflejo benigno sin descartar canalopatía es una trampa potencialmente letal en pediatría.",
+        "Correcta: EGSYS > 3 sugiere origen cardiovascular, y los desencadenantes inusuales como ruidos fuertes son bandera roja pediátrica."
+      ]
+    },
+    {
+      "id": "ped-c173",
+      "topic": "Síncope pediátrico · Seguridad al prescribir: detectar una dosis de betabloqueador claramente errónea",
+      "difficulty": "avanzada",
+      "src": "udea_sincope_ped25",
+      "vignette": "Al revisar un capítulo de actualización pediátrica para considerar manejo farmacológico de segunda línea en una adolescente con síncopes vasovagales muy frecuentes refractarios a medidas conservadoras, encuentras literalmente la frase <span class='hy'>«atenolol 12 mg/kg/día»</span> junto a «Metoprolol 1-2 mg/kg/Día». ¿Qué conducta clínica segura corresponde ante este hallazgo?",
+      "options": [
+        "No prescribir 12 mg/kg/día de atenolol: es una probable errata tipográfica (omisión de guion en «1-2 mg/kg/día», análoga a metoprolol); la 1.ª línea sigue siendo las medidas no farmacológicas y toda dosis pediátrica debe verificarse en fuentes farmacológicas validadas",
+        "Administrar atenolol 12 mg/kg/día fraccionado cada 12 horas tal cual figura impreso en el texto, asumiendo que esta adolescente tiene un mayor metabolismo hepático propio de su grupo etario y que por eso tolera dosis más altas",
+        "Reemplazarlo de rutina por el agonista alfa-adrenérgico listado en el mismo capítulo, a dosis de 10 mg cada 6 horas, en todo niño que presente un único episodio aislado de síncope vasovagal",
+        "Solicitar un tilt test antes y después de iniciar cualquier medicación, porque en población pediátrica su resultado predice de forma fiable la probabilidad de recurrencia del síncope"
+      ],
+      "correct": 0,
+      "whyCorrect": "Una dosis de atenolol de 12 mg/kg/día representa una sobredosis potencialmente grave (bradicardia severa, hipotensión, bloqueo AV). Su cercanía textual a «Metoprolol 1-2 mg/kg/Día» sugiere una omisión de guion (1-2 → 12). Además, el mismo capítulo señala que ni el tilt test ni la terapia farmacológica preventiva se han relacionado con la probabilidad de recurrencia del síncope en estudios pediátricos.",
+      "pearl": "Ninguna dosis pediátrica debe memorizarse o prescribirse de un solo texto sin verificarla en una fuente farmacológica validada, sobre todo si luce desproporcionada frente a un fármaco análogo en la misma lista.",
+      "trap": "Transcribir ciegamente una dosis de un documento de estudio sin contrastarla, asumiendo que todo lo impreso en una memoria de curso es seguro para prescribir.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Tratamiento», p. 14.",
+          "texto": "Betabloqueadores: atenolol 12 mg/kg/día, Metoprolol 1-2 mg/kg/Día, propanolol 0,4-4 mg/kg/día"
+        },
+        {
+          "donde": "Salamanca Caballero ES et al. Abordaje del síncope en el paciente pediátrico. Sección «Pronóstico», p. 14.",
+          "texto": "En los estudios no se ha demostrado relación entre los resultados de la prueba de mesa basculante o el uso de terapia farmacológica preventiva con la probabilidad de recurrencia del síncope."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: es una probable errata tipográfica; nunca prescribir 12 mg/kg/día de atenolol sin verificar en fuentes farmacológicas validadas.",
+        "No: transcribir ciegamente una dosis potencialmente tóxica es un error crítico de seguridad.",
+        "No: el agonista alfa-adrenérgico listado se dosifica cada 12 horas, no cada 6, y no se indica tras un único episodio.",
+        "No: el mismo capítulo señala que el resultado del tilt test no se relaciona con la probabilidad de recurrencia."
+      ]
     }
   ],
   "fichas": [
