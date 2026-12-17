@@ -5410,6 +5410,160 @@ MP_CONTENIDO.agregar({
         "No: la cirugía extensa rara vez es necesaria; la mayoría se tratan con drenaje, no con toracotomía de entrada.",
         "No: la presencia de un derrame paraneumónico complicado no descarta causa bacteriana ni justifica suspender antibióticos."
       ]
+    },
+    {
+      "id": "ped-c165",
+      "topic": "Síncope pediátrico · Mioclonías breves y bloqueo incompleto de rama derecha: hallazgos normales, no epilepsia",
+      "difficulty": "residencia",
+      "src": "udea_sincope_ped25",
+      "vignette": "Adolescente de 14 años sin antecedentes acude a urgencias tras desmayarse mientras le hacían un tatuaje sentada, con palidez y diaforesis previas. Según su amiga, <span class='hy'>sus brazos y piernas se movieron de forma espasmódica por unos segundos</span> tras caer, recuperando el alerta en medio minuto. El ECG muestra bloqueo incompleto de rama derecha; examen físico y neurológico normales. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar ácido valproico profiláctico y solicitar resonancia cerebral urgente, porque las sacudidas confirman una crisis generalizada",
+        "Hospitalizar en cuidados intermedios pediátricos para ecocardiograma y Holter inmediato por el bloqueo incompleto de rama derecha",
+        "Diagnosticar síncope vasovagal, tranquilizar y enseñar maniobras de contrapresión",
+        "Solicitar prueba de mesa basculante de forma obligatoria antes del alta, por ser la única prueba validada en pediatría"
+      ],
+      "correct": 2,
+      "whyCorrect": "Es un cuadro típico de síncope vasovagal desencadenado por dolor o estrés emocional, con pródromo autonómico y recuperación inmediata. Aproximadamente en el 10 % de los niños y adolescentes con síncope pueden observarse sacudidas musculares breves sin que ello implique un trastorno convulsivo, y el bloqueo incompleto de rama derecha es un hallazgo normal en jóvenes.",
+      "pearl": "Hasta en el 10 % de los síncopes pediátricos pueden verse movimientos musculares breves tras la caída, sin que eso signifique epilepsia.",
+      "trap": "Interpretar cualquier sacudida muscular durante la pérdida de consciencia como prueba de una crisis convulsiva.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Sección «Síncope por mediación neural», p. 10.",
+          "texto": "durante la pérdida de conciencia, el niño o adolescente, permanece inmóvil, pero aproximadamente en el 10 % de los casos, se pueden observar movimientos musculares y no significar un trastorno convulsivo."
+        },
+        {
+          "donde": "Salamanca Caballero ES et al. Viñeta clínica (desenlace), p. 14.",
+          "texto": "Los hallazgos del ECG para la paciente de un bloqueo incompleto de la rama derecha del haz de His son hallazgos normales en adultos jóvenes y no suelen asociarse con síncope en reposo."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: las mioclonías breves posteriores a la caída, con recuperación inmediata, son típicas de síncope convulsivo benigno, no de epilepsia.",
+        "No: el bloqueo incompleto de rama derecha aislado es un hallazgo normal en jóvenes y no exige ecocardiograma ni Holter urgentes.",
+        "Correcta: el cuadro es un síncope vasovagal típico; corresponde tranquilizar, educar y enseñar maniobras de contrapresión.",
+        "No: el tilt-test no está totalmente validado en pediatría y no es obligatorio cuando la historia ya es típica de vasovagal."
+      ]
+    },
+    {
+      "id": "ped-c166",
+      "topic": "Síncope pediátrico · Mordedura de lengua: punta (síncope) frente a borde lateral (epilepsia)",
+      "difficulty": "residencia",
+      "src": "udea_sincope_ped25",
+      "vignette": "Escolar de 11 años pierde la consciencia brevemente en el colegio; sus padres temen epilepsia porque se mordió la lengua al caer. El docente refiere que el niño palideció, cayó flácido y <span class='hy'>respondió orientado a los 20 segundos</span>. ¿Qué patrón de la lesión lingual y la fase posterior al evento apoya con más precisión el diagnóstico de síncope?",
+      "options": [
+        "Mordedura en el borde lateral de la lengua, con incontinencia urinaria y confusión de 3 minutos",
+        "Mordedura en la punta de la lengua, con caída flácida y recuperación completa en menos de 30 segundos",
+        "Ausencia de mordedura lingual, con actividad motora iniciada antes de la caída y caída tónica rígida",
+        "Incontinencia urinaria aislada, cuya ausencia descartaría por completo una crisis epiléptica generalizada"
+      ],
+      "correct": 1,
+      "whyCorrect": "La lesión lingual es un buen predictor de crisis epiléptica, pero también puede ocurrir en síncope; en este caso se ubica en la punta de la lengua (por el golpe al caer) y no en el borde lateral, como ocurre típicamente en las crisis epilépticas. La caída flácida y la recuperación completa en menos de 30 segundos también favorecen el síncope.",
+      "pearl": "En síncope la mordedura de lengua, si ocurre, suele ser en la punta; en epilepsia suele ser lateral, con recuperación más lenta.",
+      "trap": "Asumir que toda mordedura de lengua, o su ausencia, discrimina por sí sola entre síncope y epilepsia sin mirar su ubicación.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Sección «Perlas para diagnósticos diferenciales», p. 11.",
+          "texto": "La lesión en la lengua es un buen predictor de crisis epilépticas, sin embargo, en sincope también se puede presentar, pero es menos frecuente y se ubica en la punta de la lengua y no en la parte lateral como en las crisis convulsivas de origen epiléptico."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la mordedura lateral y la confusión mayor de 30 segundos orientan a crisis epiléptica, no a síncope.",
+        "Correcta: la mordedura en la punta de la lengua, la caída flácida y la recuperación rápida y completa favorecen el síncope.",
+        "No: la caída tónica rígida y la actividad motora previa a la caída sugieren origen epiléptico.",
+        "No: la incontinencia urinaria puede ocurrir en ambos cuadros e incluso ser más frecuente en síncope, por lo que no diferencia entre ellos."
+      ]
+    },
+    {
+      "id": "ped-c167",
+      "topic": "Síncope pediátrico · Escala EGSYS: ponderación de ítems y punto de corte cardiovascular",
+      "difficulty": "dificil",
+      "src": "udea_sincope_ped25",
+      "vignette": "Adolescente de 15 años sufre un síncope súbito sin pródromos mientras corría en un entrenamiento, precedido de palpitaciones intensas; su ECG muestra <span class='hy'>QTc prolongado</span>. Al aplicar la escala EGSYS adaptada a pediatría (palpitaciones, ECG anormal y síncope de esfuerzo presentes), ¿qué puntuación obtiene y qué implica?",
+      "options": [
+        "6 puntos (palpitaciones +2, ECG anormal +2, esfuerzo +2), por debajo de un umbral de alto riesgo de 8 puntos",
+        "7 puntos (palpitaciones +3, ECG anormal +2, esfuerzo +2), que indica manejo ambulatorio con mesa basculante",
+        "8 puntos (palpitaciones +4, ECG anormal +2, esfuerzo +2), sugestivo de origen vasovagal atípico por el ejercicio",
+        "10 puntos (palpitaciones +4, ECG anormal +3, esfuerzo +3), por encima del punto de corte de 3, que obliga a remisión a cardiología pediátrica"
+      ],
+      "correct": 3,
+      "whyCorrect": "En la escala EGSYS, palpitaciones suman +4, ECG anormal +3 y síncope de esfuerzo +3 (además de síncope en supino +2, y restas de -1 por pródromos o factores precipitantes). Con estos tres ítems presentes el puntaje es 10, muy por encima del punto de corte de más de 3 puntos, que sugiere origen cardiovascular y obliga a remisión temprana a cardiología pediátrica.",
+      "pearl": "EGSYS: palpitaciones +4, ECG anormal +3, síncope de esfuerzo +3, supino +2, pródromos -1, factores precipitantes -1; corte > 3 puntos = origen cardiovascular.",
+      "trap": "Usar ponderaciones o un punto de corte distintos a los definidos por la escala (+4/+3/+3 y corte > 3).",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Sección «Puntajes (scores)», p. 13.",
+          "texto": "Los ítems evaluados son: palpitaciones (+4), ECG anormal (+3), síncope de esfuerzo (+3), sincope en posición supina (+2), síntomas prodrómicos (-1), y factores precipitantes (-1). El puntaje de corte es más de 3 puntos, lo que sugiere un origen cardiovascular del síncope."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: las ponderaciones (+2/+2/+2) y el punto de corte de 8 no corresponden a la escala EGSYS.",
+        "No: ECG anormal y esfuerzo valen +3 cada uno, no +2, y el punto de corte no es 7.",
+        "No: ECG anormal y esfuerzo valen +3, no +2, y el síncope durante el esfuerzo sugiere causa cardíaca, no vasovagal.",
+        "Correcta: con palpitaciones +4, ECG anormal +3 y esfuerzo +3 el total es 10, muy por encima del corte de 3, que obliga a remisión cardiológica."
+      ]
+    },
+    {
+      "id": "ped-c168",
+      "topic": "Síncope pediátrico · El factor que mejor predice la recurrencia del síncope vasovagal",
+      "difficulty": "residencia",
+      "src": "udea_sincope_ped25",
+      "vignette": "Niña de 10 años ha tenido 4 episodios de síncope vasovagal típico en el último año, con pródromos de calor y visión borrosa, examen físico y ECG normales. Sus padres preguntan qué tan probable es que recurra y si <span class='hy'>la prueba de mesa basculante ayudaría a predecirlo</span>. ¿Cuál es la respuesta basada en la evidencia disponible?",
+      "options": [
+        "El factor más predictivo de recurrencia es el número de eventos referidos al momento de la consulta, no los resultados de la mesa basculante",
+        "El grado de bradicardia documentado en la mesa basculante es el principal predictor de recurrencia, por lo que debería indicarse de rutina en todo niño con síncope vasovagal recurrente",
+        "El uso temprano de betabloqueadores orales reduce de forma definitiva la recurrencia en todos los escolares con episodios frecuentes, según los estudios disponibles",
+        "Los pródromos prolongados y el sexo femenino predicen por sí solos un mal pronóstico vital, con evolución a arritmia ventricular maligna en la adolescencia"
+      ],
+      "correct": 0,
+      "whyCorrect": "El pronóstico del síncope vasovagal pediátrico es en general bueno, aunque la recurrencia puede llegar hasta el 46 %. Los estudios no muestran relación entre los resultados de la mesa basculante o la farmacoterapia preventiva y la probabilidad de recurrencia; el factor más predictivo demostrado es el número de eventos referidos al momento de la consulta.",
+      "pearl": "En síncope vasovagal pediátrico, ni la mesa basculante ni la farmacoterapia preventiva predicen la recurrencia; el mejor predictor es el número de eventos previos referidos.",
+      "trap": "Asumir que la mesa basculante o los betabloqueadores permiten predecir o reducir de forma consistente la recurrencia en pediatría.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Sección «Pronóstico», p. 14.",
+          "texto": "En los estudios no se ha demostrado relación entre los resultados de la prueba de mesa basculante o el uso de terapia farmacológica preventiva con la probabilidad de recurrencia del síncope. Se ha demostrado como el factor más predictivo de la recurrencia en pacientes pediátricos, el número de eventos referidos al momento de la consulta."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: el número de eventos referidos al momento de la consulta es el factor más predictivo de recurrencia; mesa basculante y farmacoterapia no la predicen.",
+        "No: los resultados de la mesa basculante no se han relacionado con la probabilidad de recurrencia.",
+        "No: no hay evidencia de que los betabloqueadores reduzcan de forma definitiva la recurrencia en todos los casos.",
+        "No: los pródromos y el sexo femenino no predicen evolución a arritmia ventricular maligna."
+      ]
+    },
+    {
+      "id": "ped-c169",
+      "topic": "Síncope pediátrico · Criterios de taquicardia postural ortostática y su manejo inicial",
+      "difficulty": "dificil",
+      "src": "udea_sincope_ped25",
+      "vignette": "Adolescente de 16 años presenta mareo, cefalea, palpitaciones y presíncope a los 5 minutos de estar de pie en clase. ECG y examen físico normales; sin caída tensional en los primeros 15 segundos, pero su frecuencia cardíaca sube de 72 a 110 lpm (<span class='hy'>+38 lpm</span>) en los primeros 10 minutos de pie. ¿Cuál es la interpretación y el manejo inicial correctos?",
+      "options": [
+        "Es hipotensión ortostática inicial por un desajuste fisiológico transitorio; requiere iniciar midodrina desde la primera consulta",
+        "Es hipotensión ortostática retardada por disfunción autonómica avanzada; requiere hospitalización y estudio neuroautonómico invasivo",
+        "Cumple criterio de taquicardia postural ortostática; el manejo inicial es educación, líquidos, sal y maniobras de contrapresión",
+        "Descarta cualquier trastorno ortostático, porque la frecuencia cardíaca de pie no llegó a superar los 120 latidos por minuto"
+      ],
+      "correct": 2,
+      "whyCorrect": "Los criterios de taquicardia postural ortostática incluyen un aumento de la frecuencia cardíaca mayor de 30 lpm (o una frecuencia mayor de 120 lpm) dentro de los primeros 10 minutos de bipedestación. El criterio es disyuntivo, así que un alza de 38 lpm ya lo cumple. La mayoría de los pacientes no requiere medicación; el manejo inicial es educación, hidratación, sal y maniobras de contrapresión.",
+      "pearl": "POTS: aumento de FC > 30 lpm (o FC > 120 lpm) en los primeros 10 minutos de pie; la mayoría no necesita medicación.",
+      "trap": "Exigir que la frecuencia cardíaca supere los 120 lpm, ignorando que el criterio también se cumple con un alza mayor de 30 lpm.",
+      "cita": [
+        {
+          "donde": "Salamanca Caballero ES et al. Secciones «Síncope por hipotensión ortostática» y «Tratamiento», p. 10 y 13.",
+          "texto": "Los criterios diagnósticos son un aumento de la frecuencia cardíaca de más de 30 lpm durante una prueba de mesa basculante o una frecuencia cardíaca superior a 120 lpm dentro de los 10 minutos posteriores a la rotación de la mesa de la posición horizontal a la vertical... La mayoría no necesita medicación."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la hipotensión ortostática inicial ocurre en los primeros 15 segundos, y la midodrina no es manejo de primera línea.",
+        "No: la hipotensión retardada ocurre después de 3 minutos de pie; aquí el hallazgo es un alza de FC, no una caída tensional tardía.",
+        "Correcta: un aumento de FC > 30 lpm en los primeros 10 minutos de pie cumple el criterio de POTS; el manejo inicial es conservador.",
+        "No: el criterio es disyuntivo (> 30 lpm o > 120 lpm), por lo que un alza de 38 lpm ya lo cumple."
+      ]
     }
   ],
   "fichas": [

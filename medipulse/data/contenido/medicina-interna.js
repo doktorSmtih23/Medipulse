@@ -7662,6 +7662,464 @@ MP_CONTENIDO.agregar({
         "No: el cuadro requiere manejo hospitalario, no ambulatorio, dado que ya está hospitalizado con nuevos infiltrados y esputo purulento.",
         "Correcta: la infección reciente por influenza es factor de riesgo para SAMR (cobertura con vancomicina o linezolid) y no se sugieren corticosteroides en la NAC por influenza."
       ]
+    },
+    {
+      "id": "mi-c219",
+      "topic": "Síncope · Caída inexplicada en el adulto mayor: la incontinencia urinaria no distingue síncope de epilepsia",
+      "difficulty": "residencia",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 74 años que vive solo es llevado a urgencias por una fractura facial tras una caída mientras caminaba con su perro. No hubo testigos, no recuerda el episodio y <span class='hy'>presentó incontinencia urinaria</span> durante la caída. Está alerta, sin focalización neurológica, y el ECG de 12 derivaciones es normal. ¿Cuál es la interpretación más adecuada de este hallazgo?",
+      "options": [
+        "La incontinencia urinaria orienta de forma específica a una crisis epiléptica no presenciada y debe iniciarse estudio neurológico antes que cardiovascular",
+        "La incontinencia urinaria no distingue entre síncope y epilepsia, por lo que debe tratarse la lesión y estudiar causas cardiovasculares y ortostáticas en observación",
+        "La falta de testigos y de recuerdo del episodio excluye por completo el síncope reflejo o cardíaco como causa de la caída",
+        "La amnesia del evento junto con el trauma facial permite clasificar el caso como bajo riesgo y dar alta sin más estudio"
+      ],
+      "correct": 1,
+      "whyCorrect": "La incontinencia urinaria puede ocurrir en 10 a 20 % de los episodios sincopales, en especial en adultos mayores, por lo que no diferencia síncope de epilepsia. Ante una caída inexplicada con trauma en un adulto mayor corresponde manejar la lesión y estudiar causas cardiovasculares y ortostáticas en observación, sin asumir una causa neurológica solo por ese signo.",
+      "pearl": "La incontinencia urinaria durante la pérdida de consciencia no distingue síncope de epilepsia: ocurre en 10-20 % de los síncopes, sobre todo en adultos mayores.",
+      "trap": "Asumir que la incontinencia urinaria confirma una crisis epiléptica y retrasar la evaluación cardiovascular ante una caída inexplicada del adulto mayor.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Syncope Mimics», p. 584.",
+          "texto": "urinary incontinence does not distinguish between syncope and epilepsy and may occur in 10 to 20% of syncopal events, particularly in older adults."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la incontinencia urinaria no es específica de epilepsia; también ocurre en 10-20 % de los síncopes.",
+        "Correcta: la incontinencia urinaria no diferencia síncope de epilepsia; la caída inexplicada en el adulto mayor debe estudiarse en observación por causas cardiovasculares y ortostáticas.",
+        "No: la ausencia de testigos y la amnesia del episodio son frecuentes en el síncope mismo y no lo excluyen.",
+        "No: una caída con trauma mayor en un adulto mayor sin causa clara no es, por definición, de bajo riesgo."
+      ]
+    },
+    {
+      "id": "mi-c220",
+      "topic": "Síncope · Hipotensión ortostática clásica: el umbral cambia si hay hipertensión supina",
+      "difficulty": "dificil",
+      "src": "nejm_sincope26",
+      "vignette": "Mujer de 68 años con hipertensión arterial consulta por mareo intenso y un síncope al incorporarse de la cama. En la prueba de ortostatismo, su presión en decúbito es <span class='hy'>164/92 mmHg</span> y a los 2 minutos de pie es 140/84 mmHg (descenso de 24/8 mmHg). ¿Cómo se interpreta mejor este resultado?",
+      "options": [
+        "Confirma hipotensión ortostática clásica porque supera el umbral general de 20 mmHg de descenso sistólico dentro de los primeros 3 minutos",
+        "Confirma hipotensión ortostática inicial, porque la caída ocurrió antes de completar los 3 minutos de bipedestación",
+        "Descarta cualquier forma de hipotensión ortostática, porque el criterio exige caída simultánea de sistólica ≥ 20 y diastólica ≥ 10 mmHg",
+        "No cumple el criterio de hipotensión ortostática clásica, porque con hipertensión en decúbito se exige un descenso sistólico ≥ 30 mmHg en los primeros 3 minutos"
+      ],
+      "correct": 3,
+      "whyCorrect": "El criterio general de hipotensión ortostática clásica es un descenso sostenido de PAS ≥ 20 mmHg o PAD ≥ 10 mmHg dentro de los 3 minutos de bipedestación, pero en pacientes con hipertensión en decúbito supino el umbral exigido para la PAS asciende a ≥ 30 mmHg, precisamente para evitar sobrediagnóstico por la variabilidad basal elevada. Esta paciente solo cayó 24 mmHg, por lo que no cumple ese umbral ajustado.",
+      "pearl": "Con hipertensión en decúbito supino, el umbral de hipotensión ortostática clásica sube de 20 a 30 mmHg de caída sistólica.",
+      "trap": "Aplicar siempre el umbral genérico de 20 mmHg sin ajustar por la presión basal en decúbito del paciente.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Evaluation», p. 584.",
+          "texto": "Classic orthostatic hypotension is defined by a sustained decrease in the systolic blood pressure of at least 20 mm Hg (or of ≥30 mm Hg with supine hypertension) or in the diastolic blood pressure of least 10 mm Hg within 3 minutes after standing."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: 20 mmHg es el umbral estándar, pero no aplica sin ajuste cuando hay hipertensión en decúbito.",
+        "No: la hipotensión ortostática inicial se mide latido a latido en los primeros 15 segundos, no a los 2 minutos.",
+        "No: el criterio es disyuntivo («o»), no exige caída simultánea de sistólica y diastólica.",
+        "Correcta: con hipertensión en decúbito el umbral de PAS sube a ≥ 30 mmHg, y esta paciente solo cayó 24 mmHg."
+      ]
+    },
+    {
+      "id": "mi-c221",
+      "topic": "Síncope · Hipotensión posprandial: umbral y mecanismo del secuestro esplácnico",
+      "difficulty": "residencia",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 76 años con enfermedad de Parkinson y diabetes presenta dos episodios de pérdida transitoria de consciencia, ocurridos <span class='hy'>unos 75 minutos después del almuerzo</span>. El ECG de 12 derivaciones es normal y la medición ortostática en ayunas no mostró caída tensional. ¿Qué hallazgo confirmaría el mecanismo más probable?",
+      "options": [
+        "Un descenso de la presión sistólica de al menos 20 mmHg dentro de las 2 horas posteriores a la comida",
+        "Un descenso de la presión sistólica de al menos 30 mmHg en los primeros 15 minutos tras comer, con bradicardia sinusal menor de 40 lpm",
+        "Un aumento sostenido de la frecuencia cardíaca mayor de 30 lpm tras 10 minutos de bipedestación posprandial",
+        "Un descenso de la presión diastólica de al menos 15 mmHg a las 4 horas de la ingesta"
+      ],
+      "correct": 0,
+      "whyCorrect": "La hipotensión posprandial es una causa frecuente de síncope en adultos mayores y en pacientes con disfunción autonómica (Parkinson, diabetes). Se define por una caída de la PAS ≥ 20 mmHg dentro de las 2 horas posteriores a una comida, por fallo en la compensación cardiovascular ante el secuestro de sangre esplácnico durante la digestión.",
+      "pearl": "Hipotensión posprandial: caída de PAS ≥ 20 mmHg dentro de las 2 horas tras comer, por secuestro esplácnico de sangre durante la digestión.",
+      "trap": "Confundir la hipotensión posprandial con la taquicardia postural ortostática o con la hipoglucemia reactiva, que tienen otros criterios y ventanas de tiempo.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Evaluation», p. 584.",
+          "texto": "Postprandial hypotension can also cause syncope and is defined by a decrease in the systolic blood pressure of at least 20 mm Hg within 2 hours after a meal owing to impaired cardiovascular compensation for splanchnic blood pooling during digestion; it often co-occurs with orthostatic hypotension."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: hipotensión posprandial = caída de PAS ≥ 20 mmHg dentro de las 2 horas tras comer, por secuestro esplácnico.",
+        "No: el umbral y la ventana temporal son incorrectos, y la atribuye a bradicardia refleja en lugar del mecanismo descrito.",
+        "No: describe el criterio de taquicardia postural ortostática, no de hipotensión posprandial.",
+        "No: umbral y ventana temporal erróneos; se confunde con un cuadro de hipoglucemia reactiva."
+      ]
+    },
+    {
+      "id": "mi-c222",
+      "topic": "Síncope · Rendimiento diagnóstico de los estudios de rutina frente a la prueba de ortostatismo",
+      "difficulty": "basica",
+      "src": "udea_sincope_mi20",
+      "vignette": "Hombre de 54 años acude a urgencias de primer nivel tras un episodio de pérdida de consciencia de 25 segundos, de pie en una fila calurosa, precedido de náuseas y diaforesis, con recuperación inmediata y sin trauma. El examen neurológico, la prueba de ortostatismo y el ECG de 12 derivaciones son normales. ¿Cuál es la conducta diagnóstica más apropiada?",
+      "options": [
+        "Solicitar tomografía simple de cráneo y electroencefalograma, para descartar de entrada causas neurológicas silentes aunque no haya trauma ni focalización",
+        "Solicitar troponina ultrasensible, dímero D y ecocardiograma transtorácico de rutina, sin que haya sospecha clínica de síndrome coronario ni de tromboembolismo",
+        "Evitar los estudios neurológicos y los biomarcadores de rutina, y enfocar el manejo en educación sobre síncope reflejo",
+        "Solicitar Doppler carotídeo bilateral y prueba de mesa basculante prioritarios, antes de dar cualquier recomendación al paciente"
+      ],
+      "correct": 2,
+      "whyCorrect": "Con una historia típica de síncope reflejo, examen físico y neurológico normales y ECG normal, pedir de forma indiscriminada TC de cráneo, EEG, Doppler carotídeo o enzimas cardíacas aporta al diagnóstico en menos del 1 % de los casos, frente al 20 % de la prueba de ortostatismo, y solo aumenta costos y estancias sin beneficio.",
+      "pearl": "En síncope reflejo típico con ECG normal, los estudios de rutina (enzimas, EEG, TC de cráneo, Doppler carotídeo) aportan al diagnóstico en menos del 1 % de los casos, frente al 20 % de la prueba de ortostatismo.",
+      "trap": "Pedir TC de cráneo, EEG, Doppler carotídeo o enzimas cardíacas «por protocolo» sin que la historia o el examen lo sugieran.",
+      "cita": [
+        {
+          "donde": "Zapata Cárdenas A. Sección «Ayudas diagnósticas», p. 22.",
+          "texto": "En un gran estudio observacional con pacientes adultos, la realización de enzimas cardiacas, electroencefalograma (EEG), tomografía de cráneo y la ecografía carotídea, ayudaron a determinar la causa del síncope en menos del 1 % de los casos; en comparación con la prueba de ortostatismo que pudo contribuir al diagnóstico en el 20 %."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la TC y el EEG de rutina, sin trauma craneal ni sospecha firme, aportan al diagnóstico en menos del 1 % de los casos.",
+        "No: pedir troponina y dímero D de rutina sin sospecha clínica de SCA o TEP no mejora el rendimiento diagnóstico.",
+        "Correcta: los estudios de rutina aportan menos del 1 % frente al 20 % de la prueba de ortostatismo; en historia típica basta educación sobre síncope reflejo.",
+        "No: el Doppler carotídeo casi nunca diagnostica síncope y el tilt-test se desestimula cuando la historia ya es típica."
+      ]
+    },
+    {
+      "id": "mi-c223",
+      "topic": "Síncope · Semiología que orienta a causa cardíaca: pródromo breve, cianosis y recuperación rápida",
+      "difficulty": "residencia",
+      "src": "udea_sincope_mi20",
+      "vignette": "Hombre de 61 años sin síncopes previos pierde el conocimiento mientras está sentado en su oficina, con palpitaciones de apenas unos segundos antes de caer. Un compañero relata <span class='hy'>cianosis breve durante el episodio</span> y recuperación rápida y completa al minuto. ¿Qué combinación de hallazgos orienta con más fuerza a una causa cardíaca?",
+      "options": [
+        "Duración menor de 5 minutos, palpitaciones aisladas y ausencia de relajación de esfínteres",
+        "Primer episodio después de los 35 años, pródromo menor de 5 segundos, aparición en reposo, cianosis durante el evento y recuperación rápida y completa",
+        "Ocurrencia en posición sentada prolongada, palidez con diaforesis y recuperación progresiva con fatiga residual",
+        "Primer episodio en edad adulta, pródromo autonómico mayor de 10 segundos y recuperación lenta con confusión transitoria"
+      ],
+      "correct": 1,
+      "whyCorrect": "La semiología clásica que orienta a causa cardíaca incluye: edad del primer episodio ≥ 35 años, pródromo ausente o menor de 5 segundos, aparición en reposo o supino, cianosis durante la inconsciencia y recuperación rápida y completa. Las demás combinaciones describen hallazgos propios del síncope reflejo o no discriminan entre ambos.",
+      "pearl": "Pródromo < 5 segundos, aparición en reposo, cianosis y recuperación rápida y completa orientan a síncope cardíaco; pródromo > 5 segundos, palidez/diaforesis y recuperación lenta orientan a reflejo.",
+      "trap": "Asumir que la sola duración breve o la ausencia de incontinencia ya discriminan síncope cardíaco de reflejo.",
+      "cita": [
+        {
+          "donde": "Zapata Cárdenas A. Sección «Interrogatorio», p. 21.",
+          "texto": "Pródromos: síntomas como náuseas, dolor abdominal, malestar general, palpitaciones, alteraciones visuales, etc. Si están presentes y duran más de 5 segundos sugieren un síncope reflejo; pero si están ausentes o duran menos de 5 segundos sugieren un síncope cardiaco."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la duración breve y la ausencia de incontinencia no discriminan síncope cardíaco de reflejo.",
+        "Correcta: edad ≥ 35 años, pródromo < 5 s, reposo, cianosis y recuperación rápida y completa orientan a síncope cardíaco.",
+        "No: palidez, diaforesis y recuperación lenta en posición sentada prolongada orientan a síncope reflejo, no cardíaco.",
+        "No: un pródromo > 5 s sugiere síncope reflejo y la confusión prolongada sugiere más bien crisis epiléptica."
+      ]
+    },
+    {
+      "id": "mi-c224",
+      "topic": "Síncope · Observación estructurada de 6 a 12 horas en riesgo intermedio",
+      "difficulty": "residencia",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 65 años con hipertensión controlada consulta por un síncope sin causa clara tras historia clínica, examen físico y ECG de 12 derivaciones, sin inestabilidad hemodinámica ni hallazgos de alto riesgo, por lo que se clasifica en <span class='hy'>riesgo intermedio</span>. ¿Cuál es la estrategia más costo-efectiva en urgencias?",
+      "options": [
+        "Ingresar a un protocolo estructurado de observación en urgencias con 6 a 12 horas de monitorización cardíaca",
+        "Hospitalizar de rutina en sala general con telemetría durante al menos 72 horas",
+        "Dar de alta inmediata desde el triage con Holter ambulatorio de 24 horas en 4 semanas",
+        "Solicitar coronariografía por tomografía y estudio electrofisiológico invasivo antes de definir el egreso"
+      ],
+      "correct": 0,
+      "whyCorrect": "En pacientes de riesgo intermedio con síncope de causa incierta, un protocolo estructurado de observación en urgencias con 6 a 12 horas de monitorización cardíaca reduce las hospitalizaciones, con desenlaces similares a 30 días y 6 meses frente a la hospitalización rutinaria.",
+      "pearl": "En síncope de riesgo intermedio, la observación estructurada en urgencias de 6-12 horas reduce ingresos con desenlaces equivalentes a la hospitalización rutinaria.",
+      "trap": "Hospitalizar de rutina a todo paciente de riesgo intermedio, o darlo de alta sin ninguna observación ni monitorización.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Management and Treatment», p. 586.",
+          "texto": "In patients at intermediate risk with an unclear cause of syncope, the use of a structured emergency-department observation protocol with 6 to 12 hours of cardiac monitoring is effective in reducing the incidence of hospital admission."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: la observación estructurada de 6-12 h reduce hospitalizaciones con desenlaces equivalentes.",
+        "No: la hospitalización rutinaria es para alto riesgo; en riesgo intermedio no mejora desenlaces frente a la observación y eleva costos.",
+        "No: en riesgo intermedio no debe darse alta directa sin observación estructurada.",
+        "No: son estudios invasivos o avanzados sin indicación inicial sin sospecha de cardiopatía estructural."
+      ]
+    },
+    {
+      "id": "mi-c225",
+      "topic": "Síncope · Contraindicaciones del masaje del seno carotídeo",
+      "difficulty": "residencia",
+      "src": "udea_sincope_mi20",
+      "vignette": "Hombre de 72 años con dos síncopes al girar la cabeza mientras se afeitaba tiene antecedente de un <span class='hy'>ataque isquémico transitorio hace 6 semanas</span> y un soplo carotídeo derecho sin Doppler de cuello aún disponible. ¿Cuál es la conducta correcta respecto al masaje del seno carotídeo?",
+      "options": [
+        "Realizarlo de inmediato de forma bilateral simultánea durante 10 segundos en decúbito supino",
+        "Realizarlo solo en el lado izquierdo durante 5 segundos en bipedestación, para evitar manipular la carótida con soplo",
+        "Realizarlo bajo monitorización continua tras una dosis de carga de ácido acetilsalicílico",
+        "Evitar el masaje del seno carotídeo por el AIT reciente y el soplo carotídeo sin estenosis descartada por imagen"
+      ],
+      "correct": 3,
+      "whyCorrect": "El masaje del seno carotídeo está contraindicado en pacientes con AIT o ACV en los últimos 3 meses y en quienes presentan soplos carotídeos mientras no se haya excluido una estenosis significativa por imagen, por el riesgo de complicaciones neurológicas isquémicas.",
+      "pearl": "El masaje del seno carotídeo se evita si hay AIT/ACV en los últimos 3 meses o soplo carotídeo sin estenosis descartada por imagen.",
+      "trap": "Pensar que aplicar el masaje solo del lado sin soplo, o cubrirlo con antiagregación, elimina la contraindicación por el AIT reciente.",
+      "cita": [
+        {
+          "donde": "Zapata Cárdenas A. Sección «Examen Físico», p. 22.",
+          "texto": "Cabe destacar que la recomendación establece que el masaje del seno carotídeo debe ser evitado en pacientes con ataque isquémico transitorio (AIT) previo, accidente cerebrovascular en los últimos 3 meses, o en aquellos con soplos carotídeos (a menos que se haya excluido una estenosis significativa por imagen)."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el masaje nunca se realiza bilateral simultáneo, y aquí además está contraindicado por el AIT reciente y el soplo.",
+        "No: el AIT en los últimos 3 meses contraindica la maniobra, sin importar el lado elegido.",
+        "No: la antiagregación no elimina la contraindicación por AIT reciente ni por soplo carotídeo no estudiado.",
+        "Correcta: el AIT reciente (< 3 meses) y el soplo carotídeo sin estenosis descartada por imagen contraindican el masaje del seno carotídeo."
+      ]
+    },
+    {
+      "id": "mi-c226",
+      "topic": "Síncope · Masaje del seno carotídeo: por qué repetirlo en bipedestación",
+      "difficulty": "residencia",
+      "src": "udea_sincope_mi20",
+      "vignette": "Mujer de 66 años con síncope recurrente al usar collares ajustados, sin AIT/ACV y con auscultación carotídea normal, recibe masaje secuencial del seno carotídeo en decúbito supino bajo monitorización continua, <span class='hy'>sin reproducir pausas ni hipotensión</span>. ¿Cuál es el paso siguiente más adecuado?",
+      "options": [
+        "Descartar de forma definitiva el síndrome del seno carotídeo e iniciar estudio de epilepsia del lóbulo temporal",
+        "Prolongar el masaje a 30 segundos continuos en decúbito supino, tras suspender la medicación antihipertensiva",
+        "Repetir el masaje del seno carotídeo en posición vertical bajo monitorización continua de FC y PA",
+        "Solicitar de inmediato implante de marcapasos bicameral empírico por la alta sospecha clínica"
+      ],
+      "correct": 2,
+      "whyCorrect": "El masaje del seno carotídeo debe realizarse tanto en decúbito supino como en bipedestación con monitorización continua de frecuencia cardíaca y presión arterial, porque hasta el 30 % de los pacientes solo expresan el reflejo anormal en posición vertical.",
+      "pearl": "El masaje del seno carotídeo negativo en decúbito debe repetirse en bipedestación: hasta el 30 % de las respuestas anormales solo aparecen de pie.",
+      "trap": "Descartar el síndrome del seno carotídeo tras un masaje negativo en decúbito, sin completar la fase en bipedestación.",
+      "cita": [
+        {
+          "donde": "Zapata Cárdenas A. Sección «Examen Físico», p. 22.",
+          "texto": "Realizar esto en la posición vertical es importante porque el 30 % de los pacientes tienen el reflejo anormal solo en posición vertical."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: descartar el diagnóstico sin la fase en bipedestación genera falsos negativos en hasta el 30 % de los casos.",
+        "No: prolongar el masaje a 30 segundos no es el protocolo estándar (10 segundos por lado) y añade riesgo.",
+        "Correcta: hasta el 30 % de los pacientes solo expresan el reflejo anormal en posición vertical, por lo que debe repetirse de pie.",
+        "No: no se implanta marcapasos sin documentar antes la pausa o la caída tensional diagnóstica durante el masaje."
+      ]
+    },
+    {
+      "id": "mi-c227",
+      "topic": "Síncope · Ensayo ASPIRED: monitorización ambulatoria inmediata de 14 días",
+      "difficulty": "avanzada",
+      "src": "nejm_aspired26",
+      "vignette": "Hombre de 59 años ingresa por un síncope que permanece inexplicado tras la evaluación inicial en urgencias. El equipo discute colocar un parche de monitorización ECG ambulatoria inmediata de 14 días frente al manejo estándar, <span class='hy'>según el ensayo aleatorizado ASPIRED</span>. ¿Cuál es la conclusión más rigurosa de esta evidencia?",
+      "options": [
+        "Redujo de forma estadísticamente significativa el número de episodios de síncope reportados a 1 año",
+        "No redujo significativamente los episodios de síncope reportados a 1 año (desenlace primario), pero incrementó la detección de arritmias clínicamente relevantes",
+        "Resultó inferior al cuidado estándar en la detección de arritmias graves y obligó a implantar más registradores de eventos implantables",
+        "Demostró que la mortalidad por todas las causas, desenlace primario del estudio, se redujo a la mitad"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el ensayo ASPIRED (2234 pacientes), la monitorización ambulatoria inmediata de 14 días no redujo significativamente el desenlace primario (episodios de síncope reportados a 1 año: razón de tasas de incidencia 0,89; IC95 % 0,68-1,18; P = 0,43), pero en los desenlaces secundarios detectó más arritmias clínicamente relevantes (22,0 % frente a 9,0 %; odds ratio 2,95) y se asoció con menor mortalidad, un hallazgo secundario a interpretar con cautela.",
+      "pearl": "ASPIRED: la monitorización inmediata de 14 días no cambió el número de síncopes reportados a 1 año, pero casi triplicó la detección de arritmias clínicamente relevantes.",
+      "trap": "Confundir un desenlace secundario favorable (más arritmias detectadas, menor mortalidad) con el resultado del desenlace primario, que fue neutro.",
+      "cita": [
+        {
+          "donde": "Reed MJ et al. (ASPIRED). Abstract y Tabla 3.",
+          "texto": "Among patients with unexplained syncope after an ED evaluation, initiating 14-day ambulatory cardiac monitoring did not reduce the number of self-reported syncope episodes at one year."
+        },
+        {
+          "donde": "Reed MJ et al. (ASPIRED). Resultados, Tabla 3.",
+          "texto": "Clinically relevant cardiac arrhythmia at 1 year (Serious or symptomatic) — no./total no. (%): 98/1085 (9.0) Standard Care vs 241/1095 (22.0) Intervention; Odds Ratio (95% CI) 2.95 (2.28 to 3.81)."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el desenlace primario (episodios de síncope a 1 año) no mostró diferencia significativa.",
+        "Correcta: el desenlace primario fue neutro, pero la detección de arritmias clínicamente relevantes casi se triplicó con el parche.",
+        "No: la detección de arritmias fue muy superior con el parche, y la tasa de uso de registrador implantable fue similar entre grupos.",
+        "No: la mortalidad fue un desenlace secundario, no el primario, y debe interpretarse con cautela."
+      ]
+    },
+    {
+      "id": "mi-c228",
+      "topic": "Síncope · ASPIRED: por qué extender la monitorización a los 14 días completos",
+      "difficulty": "avanzada",
+      "src": "nejm_aspired26",
+      "vignette": "A un paciente con síncope inexplicado se le indica un parche de monitorización ECG ambulatoria por 14 días. Al día 7 pregunta si puede retirarlo porque <span class='hy'>ya lleva una semana sin síntomas</span> y cree que eso equivale a un monitoreo completo. Según los datos del ensayo ASPIRED, ¿cuál es la orientación más precisa?",
+      "options": [
+        "Puede retirarlo al día 7, porque más del 98 % de las arritmias relevantes se detectan en las primeras 72 horas, antes de completar la primera semana",
+        "Debe retirarlo al día 7 si tiene buena adherencia, ya que extender el registro a la segunda semana solo aumenta falsos positivos sin ningún beneficio diagnóstico",
+        "Debe cambiarlo de inmediato por un Holter convencional de 24 horas, porque el parche pierde toda capacidad de análisis después de la primera semana",
+        "Conviene completar los 14 días: aunque la mayoría se detecta en 7 días, la segunda semana aporta un 28 % más"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el ensayo ASPIRED, el 72 % de las arritmias clínicamente relevantes se detectaron en los primeros 7 días, pero un 28 % adicional se identificó durante la segunda semana de monitorización, con un número necesario a monitorizar de aproximadamente 7 para detectar una arritmia relevante, por lo que retirar el dispositivo al día 7 dejaría sin diagnosticar a una proporción considerable de pacientes.",
+      "pearl": "En ASPIRED, el 72 % de las arritmias relevantes se detectaron en la primera semana, pero el 28 % restante solo apareció en la segunda: por eso conviene completar los 14 días.",
+      "trap": "Suponer que «una semana sin síntomas» equivale a un monitoreo completo, cuando casi un tercio de las arritmias relevantes solo se detectan en la segunda semana.",
+      "cita": [
+        {
+          "donde": "Reed MJ et al. (ASPIRED). Sección «Patient-Reported Outcomes».",
+          "texto": "The majority of clinically relevant cardiac arrhythmias (131 of 183 [72%]) were detected within 7 days, with a further 52 (28%) identified during the second week of device monitoring."
+        },
+        {
+          "donde": "Reed MJ et al. (ASPIRED). Discusión.",
+          "texto": "Around one in five monitored participants had a clinically relevant arrhythmia, with a number needed to monitor of approximately seven."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: la mayoría se detecta en la primera semana, pero no el 98 % en 72 horas; además, el 28 % restante se identifica en la segunda semana.",
+        "No: la segunda semana aporta un 28 % adicional de arritmias clínicamente relevantes, no solo falsos positivos.",
+        "No: el parche sigue siendo analizable más allá de la primera semana; no existe indicación de cambiarlo por Holter de 24 h.",
+        "Correcta: el 72 % de las arritmias relevantes se detecta en 7 días, pero el 28 % restante solo en la segunda semana, con NNM de aproximadamente 7."
+      ]
+    },
+    {
+      "id": "mi-c229",
+      "topic": "Síncope · ECG de alto riesgo: bloqueo bifascicular y bradicardia sinusal inapropiada",
+      "difficulty": "residencia",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 58 años consulta tras un síncope súbito sin pródromos. Está asintomático y estable, pero su ECG muestra <span class='hy'>bloqueo completo de rama derecha con hemibloqueo anterosuperior izquierdo</span> y frecuencia sinusal de 44 lpm, sin tomar fármacos cronotrópicos negativos. ¿Cómo debe interpretarse y manejarse este ECG?",
+      "options": [
+        "Son hallazgos sugestivos de síncope arrítmico (bloqueo bifascicular y bradicardia sinusal inapropiada sin fármacos) que justifican hospitalización y estudio cardiológico",
+        "Corresponden a variantes crónicas benignas de la conducción en mayores de 55 años, con control ambulatorio por medicina general",
+        "La bradicardia sinusal entre 40 y 50 lpm descarta causa arrítmica mientras no haya bloqueo AV completo o pausa mayor de 5 segundos",
+        "El bloqueo bifascicular solo sugiere síncope arrítmico si se acompaña de elevación del ST o QTc mayor de 500 ms"
+      ],
+      "correct": 0,
+      "whyCorrect": "Tanto el bloqueo bifascicular (bloqueo de rama derecha o izquierda combinado con hemibloqueo anterior o posterior izquierdo) como la bradicardia sinusal inapropiada asintomática de 40-50 lpm sin fármacos cronotrópicos negativos son hallazgos del ECG que sugieren síncope arrítmico de alto riesgo y justifican ingreso para evaluación y monitorización.",
+      "pearl": "Bloqueo bifascicular y bradicardia sinusal 40-50 lpm sin fármacos son, cada uno por separado, hallazgos de ECG que sugieren síncope arrítmico de alto riesgo.",
+      "trap": "Minimizar el bloqueo bifascicular o la bradicardia leve como hallazgos benignos aislados en el adulto mayor, sin ingresarlo a estudio.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Tabla 1 «Clinical Features That Can Suggest a Diagnosis on Initial Evaluation», p. 586.",
+          "texto": "ECG findings suggesting arrhythmic syncope: Bifascicular block (defined as either left or right bundle-branch block combined with left anterior or left posterior fascicular block)... Asymptomatic mild inappropriate sinus bradycardia (40–50 beats/min) or slow atrial fibrillation (40–50 beats/min) in the absence of negatively chronotropic medications."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: bloqueo bifascicular y bradicardia sinusal inapropiada 40-50 lpm sin fármacos sugieren síncope arrítmico de alto riesgo.",
+        "No: el bloqueo bifascicular en un paciente con síncope es un marcador clásico de alto riesgo arrítmico, no una variante benigna.",
+        "No: la bradicardia sinusal 40-50 lpm sin fármacos ya sugiere por sí sola síncope arrítmico, sin necesidad de bloqueo AV completo.",
+        "No: el bloqueo bifascicular es un criterio de alto riesgo independiente, no condicionado a otros hallazgos de ECG."
+      ]
+    },
+    {
+      "id": "mi-c230",
+      "topic": "Síncope · Síndrome del seno carotídeo traumático confirmado: marcapasos y desprescripción",
+      "difficulty": "avanzada",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 75 años con hipertensión (en tratamiento con antihipertensivos y un antidepresivo) tuvo dos síncopes con trauma craneofacial. Con ECG y ecocardiograma basales normales, el masaje del seno carotídeo en bipedestación reproduce pérdida de consciencia con <span class='hy'>una pausa cardíaca de 4,0 segundos</span>. ¿Cuál es la conducta terapéutica más adecuada?",
+      "options": [
+        "Iniciar fludrocortisona y midodrina como monoterapia y diferir cualquier dispositivo hasta completar 2 años de registro con monitor implantable",
+        "Implantar un desfibrilador automático por el trauma mayor, manteniendo sin cambios los antihipertensivos y el antidepresivo",
+        "Implantar un marcapasos bicameral por síndrome del seno carotídeo cardioinhibitorio traumático, junto con ajuste de los fármacos que favorecen hipotensión",
+        "Realizar ablación de venas pulmonares y añadir un betabloqueador oral para el reflejo vasovagal residual"
+      ],
+      "correct": 2,
+      "whyCorrect": "Con el mecanismo ya confirmado (pausa ≥ 3 segundos con pérdida de consciencia durante el masaje en bipedestación), lo razonable es proceder al implante de un marcapasos bicameral, junto con la modificación de los posibles fármacos culpables (antihipertensivos y antidepresivos) para manejar también el componente ortostático, dado que el síncope complejo con múltiples mecanismos coexistentes es frecuente en adultos mayores.",
+      "pearl": "Ante síndrome del seno carotídeo cardioinhibitorio confirmado y traumático, el marcapasos se acompaña siempre de revisar y ajustar los fármacos que favorecen hipotensión.",
+      "trap": "Colocar el marcapasos sin desprescribir los fármacos hipotensores, dejando sin tratar el componente ortostático coexistente.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Conclusion», p. 589.",
+          "texto": "Such a diagnosis would be established with a cardiac pause of at least 3 seconds during upright carotid sinus massage during which the patient would lose consciousness... given the patient's age and injuries, it would be reasonable to proceed directly to implantation of a dual-chamber cardiac pacemaker for syncope attributed to carotid sinus syndrome, coupled with modification of possible culprit medications (antihypertensive and antidepressant medications) to manage orthostatic hypotension."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el mecanismo ya está confirmado; diferir el marcapasos solo expone a nuevos traumas graves.",
+        "No: el desfibrilador se indica para arritmias ventriculares o alto riesgo de muerte súbita, no para bradicardia por seno carotídeo.",
+        "Correcta: con el mecanismo confirmado, se procede al marcapasos bicameral junto con la desprescripción de los fármacos hipotensores.",
+        "No: la ablación de venas pulmonares es para fibrilación auricular, y el betabloqueador empeoraría la bradicardia y la hipotensión."
+      ]
+    },
+    {
+      "id": "mi-c231",
+      "topic": "Síncope · Qué antihipertensivos tienen menor riesgo de eventos hipotensores en el adulto mayor",
+      "difficulty": "residencia",
+      "src": "nejm_sincope26",
+      "vignette": "Mujer de 79 años con hipertensión y dos síncopes ortostáticos recientes toma hidroclorotiazida, prazosina y amitriptilina. Se decide suspender el diurético y el antidepresivo tricíclico, pero <span class='hy'>necesita mantener control antihipertensivo con el menor riesgo de hipotensión</span>. ¿Qué clases farmacológicas tienen el menor riesgo de eventos hipotensores?",
+      "options": [
+        "Diuréticos tiazídicos en dosis bajas y antagonistas alfa-adrenérgicos de liberación prolongada",
+        "Betabloqueadores cardioselectivos y vasodilatadores arteriales directos",
+        "Antagonistas de los receptores de mineralocorticoides combinados con nitratos de acción prolongada",
+        "Inhibidores de la enzima convertidora de angiotensina y bloqueadores de los canales de calcio"
+      ],
+      "correct": 3,
+      "whyCorrect": "Una revisión sistemática de 78 estudios en adultos mayores mostró que, de todos los antihipertensivos, los inhibidores de la enzima convertidora de angiotensina (OR 0,85) y los bloqueadores de los canales de calcio (OR 0,81) tienen el menor riesgo de eventos hipotensores, mientras que diuréticos, alfa-bloqueadores, betabloqueadores, vasodilatadores y nitratos están entre los fármacos culpables frecuentes.",
+      "pearl": "En adultos mayores con síncope, los IECA y los calcioantagonistas son los antihipertensivos con menor riesgo de eventos hipotensores.",
+      "trap": "Elegir diuréticos, alfa-bloqueadores, betabloqueadores o nitratos como «antihipertensivo seguro» en un paciente con síncope ortostático reciente.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Management and Treatment», p. 587.",
+          "texto": "A large systematic review of 78 studies involving older adults showed that of all antihypertensive agents, the lowest risks of hypotensive events were associated with angiotensin-converting–enzyme inhibitors (odds ratio, 0.85; 95% CI, 0.81 to 0.89) and calcium-channel blockers (odds ratio, 0.81; 95% CI, 0.74 to 0.90)."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: los diuréticos y los alfa-bloqueadores están entre los principales culpables de hipotensión ortostática.",
+        "No: los vasodilatadores y, con frecuencia, los betabloqueadores se asocian a hipotensión y bradicardia en el adulto mayor.",
+        "No: los nitratos figuran entre los fármacos culpables de síncope y caídas en el adulto mayor.",
+        "Correcta: los IECA (OR 0,85) y los calcioantagonistas (OR 0,81) tienen el menor riesgo de eventos hipotensores entre los antihipertensivos."
+      ]
+    },
+    {
+      "id": "mi-c232",
+      "topic": "Síncope · Tratamiento farmacológico de la hipotensión ortostática persistente",
+      "difficulty": "avanzada",
+      "src": "nejm_sincope26",
+      "vignette": "Hombre de 70 años con disfunción autonómica e hipotensión ortostática sintomática persiste limitado pese a hidratación, sal y desprescripción de vasodilatadores. Se evalúa iniciar <span class='hy'>terapia farmacológica dirigida a los síntomas ortostáticos</span>. ¿Qué perfil de eficacia corresponde a los principales agentes disponibles?",
+      "options": [
+        "Fludrocortisona y piridostigmina son los únicos con evidencia definitiva de reducción consistente de síntomas, mientras midodrina carece de eficacia demostrada",
+        "Droxidopa y midodrina redujeron consistentemente los síntomas ortostáticos, mientras atomoxetina y fludrocortisona mostraron eficacia moderada",
+        "Octreótida en monoterapia es el agente de primera línea por su evidencia sólida en ensayos aleatorizados",
+        "Los betabloqueadores y los diuréticos ahorradores de potasio son la terapia más consistente al modular el tono venoso esplácnico"
+      ],
+      "correct": 1,
+      "whyCorrect": "En la revisión de estudios sobre hipotensión ortostática, droxidopa y midodrina redujeron de forma consistente los síntomas ortostáticos; atomoxetina y fludrocortisona mostraron eficacia moderada, sin evidencia definitiva para esta última; y piridostigmina con octreótida mostraron solo potencial en casos refractarios, sin evidencia robusta.",
+      "pearl": "Droxidopa y midodrina son los fármacos con reducción más consistente de síntomas ortostáticos; piridostigmina + octreótida solo tienen potencial en refractarios, sin evidencia robusta.",
+      "trap": "Invertir la jerarquía de evidencia, subestimando midodrina y sobreestimando piridostigmina u octreótida como primera línea.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Secciones «Management and Treatment» y «Areas of Uncertainty», p. 587-589.",
+          "texto": "droxidopa and midodrine therapy each consistently reduced orthostatic symptoms; atomoxetine and fludrocortisone each showed moderate efficacy; and pyridostigmine and octreotide, as combination therapy, showed potential for the treatment of refractory orthostatic hypotension, but robust evidence for use was lacking."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: invierte la jerarquía de evidencia al subestimar midodrina y sobreestimar fludrocortisona/piridostigmina.",
+        "Correcta: droxidopa y midodrina reducen consistentemente los síntomas; atomoxetina y fludrocortisona tienen eficacia moderada.",
+        "No: octreótida carece de evidencia robusta y no es de primera línea en monoterapia.",
+        "No: los betabloqueadores y diuréticos empeoran la hipotensión ortostática en lugar de tratarla."
+      ]
+    },
+    {
+      "id": "mi-c233",
+      "topic": "Síncope · MAPA de 24 horas: el hallazgo con mayor especificidad para síncope reflejo",
+      "difficulty": "avanzada",
+      "src": "nejm_sincope26",
+      "vignette": "Mujer de 51 años con episodios recurrentes de sospecha de síncope reflejo, examen y ECG normales, sin cardiopatía estructural, se somete a un monitoreo ambulatorio de presión arterial de 24 horas. ¿Qué hallazgo del MAPA tiene una <span class='hy'>especificidad del 91 %</span> para apoyar el diagnóstico de síncope reflejo?",
+      "options": [
+        "Uno o más descensos diurnos de la presión sistólica por debajo de 90 mmHg",
+        "Un patrón «dipper» nocturno fisiológico, con caída del 10 % de la presión arterial media durante el sueño",
+        "Un aumento de la presión diastólica mayor de 20 mmHg durante las primeras horas de la mañana",
+        "Una variabilidad de la presión sistólica menor de 5 mmHg durante las 24 horas, sin episodios sintomáticos"
+      ],
+      "correct": 0,
+      "whyCorrect": "En un estudio transversal con pacientes con síncope reflejo establecido, presentar uno o más descensos diurnos de la PAS por debajo de 90 mmHg mostró una especificidad del 91 % (y sensibilidad del 32 %) para el diagnóstico de síncope reflejo.",
+      "pearl": "Uno o más descensos diurnos de PAS < 90 mmHg en el MAPA tienen 91 % de especificidad para síncope reflejo (sensibilidad 32 %).",
+      "trap": "Confundir el patrón «dipper» nocturno fisiológico, o la variabilidad tensional baja, con un hallazgo diagnóstico de síncope reflejo.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Risk Stratification», p. 585.",
+          "texto": "In one cross-sectional diagnosis study involving patients with established reflex syncope, one or more daytime decreases in the systolic blood pressure to less than 90 mm Hg carried a 91% specificity and 32% sensitivity for the diagnosis of reflex syncope."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: uno o más descensos diurnos de PAS < 90 mmHg tienen 91 % de especificidad para síncope reflejo.",
+        "No: el patrón dipper nocturno (caída del 10 %) es fisiológico y no diagnostica síncope reflejo.",
+        "No: el ascenso diastólico matutino no identifica el fenotipo hipotensivo reflejo.",
+        "No: una baja variabilidad de 24 horas no caracteriza el síncope reflejo hipotensivo."
+      ]
     }
   ],
   "fichas": [
