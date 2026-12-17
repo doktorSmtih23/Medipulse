@@ -8120,6 +8120,292 @@ MP_CONTENIDO.agregar({
         "No: el ascenso diastólico matutino no identifica el fenotipo hipotensivo reflejo.",
         "No: una baja variabilidad de 24 horas no caracteriza el síncope reflejo hipotensivo."
       ]
+    },
+    {
+      "id": "mi-c234",
+      "topic": "Síncope · Alto riesgo sin unidad de síncope disponible: por qué se prefiere la hospitalización general en nuestro medio",
+      "difficulty": "dificil",
+      "src": "udea_sincope_gandara",
+      "vignette": "Hombre de 62 años consulta a urgencias tras un síncope de 1 minuto mientras estaba sentado, con un pródromo de apenas <span class='hy'>6 segundos</span>. Tiene infarto de miocardio hace 2 años con FEVI 38 %, PA actual 118/74 mmHg y tacto rectal sin sangrado. El ECG muestra ritmo sinusal sin isquemia aguda, QTc 430 ms y QRS 100 ms. La institución no cuenta con unidad de síncope. ¿Cuál es la conducta más apropiada?",
+      "options": [
+        "Riesgo bajo porque el ECG actual no muestra isquemia aguda, la PAS es > 90 mmHg y el tacto rectal es normal; esto basta para dar de alta con educación y control ambulatorio diferido por consulta externa, sin importar los antecedentes cardiológicos previos",
+        "Alto riesgo por criterio mayor (cardiopatía estructural/infarto previo con FEVI baja), reforzado por criterios menores (síncope en sedestación y pródromo < 10 s); ante la falta habitual de unidades de síncope en nuestro medio, corresponde hospitalización general para monitorización y estudio",
+        "Alto riesgo exclusivamente por el QTc de 430 ms, lo que por sí solo indica implante directo de cardiodesfibrilador sin necesidad de estudio electrofisiológico previo ni valoración por cardiología especializada",
+        "Riesgo intermedio elegible para alta directa si una escala de riesgo (como la de San Francisco) arroja un puntaje bajo, ya que estas escalas reemplazan por completo al juicio clínico individualizado del médico tratante"
+      ],
+      "correct": 1,
+      "whyCorrect": "La cardiopatía estructural con FEVI baja e infarto previo es un criterio mayor de alto riesgo, y se suma a criterios menores como el síncope en sedestación y el pródromo corto (< 10 s). La ausencia habitual de unidades de síncope en los centros de nuestro medio hace que la conducta más probable sea el cuidado hospitalario general para la mayoría de estos pacientes, en lugar de un protocolo de observación corta especializada.",
+      "pearl": "Ante alto riesgo sin unidad de síncope disponible (lo habitual en Colombia), la conducta más probable es la hospitalización general, no solo la observación corta.",
+      "trap": "Pasar por alto el antecedente mayor de cardiopatía estructural y dar de alta solo porque el ECG actual, la PAS y el tacto rectal son normales en el momento de la evaluación.",
+      "cita": [
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Sección «Enfoque inicial en Urgencias», p. 395.",
+          "texto": "la no disponibilidad de unidades de síncope en la gran mayoría de centros en nuestro medio, por lo tanto lo más probable es el cuidado hospitalario general para la gran mayoría de pacientes."
+        },
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Figura 2, p. 395-396.",
+          "texto": "Menor (solo de alto riesgo si se asocia con cardiopatía estructural o ECG anormal): • Sin síntomas previos o con pródromos cortos (< 10 s) • Historia familiar de muerte súbita cardiaca prematura • Síncope en sedestación"
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: ignora el antecedente mayor de infarto previo con FEVI baja y los criterios menores presentes.",
+        "Correcta: criterio mayor (cardiopatía estructural) más criterios menores, en un medio sin unidades de síncope, orientan a hospitalización general.",
+        "No: un QTc de 430 ms no cumple el corte mayor de QT largo (> 460 ms) ni indica CDI directo.",
+        "No: las escalas de riesgo no sustituyen el juicio clínico ante criterios mayores de alto riesgo."
+      ]
+    },
+    {
+      "id": "mi-c235",
+      "topic": "Síncope · Pseudosíncope psicógeno: duración prolongada, ojos cerrados y signos vitales normales o altos",
+      "difficulty": "residencia",
+      "src": "udea_sincope_neuro_cap23",
+      "vignette": "Mujer de 26 años consulta por «desmayos» diarios frente a familiares que duran entre 8 y 12 minutos. Durante un episodio presenciado en sala de observación, mantiene <span class='hy'>los ojos firmemente cerrados</span>, no responde al llamado verbal, pero conserva PA de 126/80 mmHg y FC de 94 lpm, sin palidez, diaforesis ni cianosis, y sin pródromos autonómicos típicos. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Síncope vasovagal prolongado por respuesta vaso-depresora severa con conservación compensatoria del gasto cardíaco",
+        "Cataplexia secundaria a narcolepsia, definida por aparente inconsciencia prolongada con estabilidad hemodinámica",
+        "Ataque isquémico transitorio vertebrobasilar, que causa pérdida prolongada de la conciencia aislada sin signos focales",
+        "Pseudosíncope psicógeno (trastorno funcional): se distingue por larga duración, ojos cerrados durante el evento y signos vitales normales o elevados"
+      ],
+      "correct": 3,
+      "whyCorrect": "El pseudosíncope psicógeno simula una pérdida de conciencia sin hipoperfusión cerebral global real. Sus rasgos característicos incluyen duración prolongada (varios minutos), ojos cerrados durante el episodio, ausencia de pródromos autonómicos típicos y presión arterial y frecuencia cardíaca normales o incluso elevadas.",
+      "pearl": "En el trastorno funcional (pseudosíncope), los ojos suelen permanecer cerrados y los signos vitales son normales o altos; en el síncope verdadero los ojos suelen abrirse y hay hipotensión y/o bradicardia.",
+      "trap": "Catalogar como síncope vasovagal prolongado un episodio de minutos de duración con signos vitales normales y ojos cerrados.",
+      "cita": [
+        {
+          "donde": "Cartagena Agudelo Y, Silva Ríos J. Síncope (Capítulo 23). Sección «Otros diagnósticos diferenciales neurológicos — Trastorno funcional», p. 374.",
+          "texto": "Trastorno funcional: hay una aparente pérdida de conciencia. Sus características distintivas son: los ojos permanecen cerrados durante el evento, la duración es prolongada (varios minutos), no hay cambios hemodinámicos significativos (la presión arterial y la frecuencia cardíaca son normales o elevadas) y no hay pródromos autonómicos típicos."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el síncope vasovagal es breve y cursa con hipotensión y/o bradicardia, no con signos vitales normales o altos.",
+        "No: la cataplexia se desencadena por emociones fuertes y no cursa con episodios diarios de minutos de duración sin desencadenante emocional.",
+        "No: un AIT vertebrobasilar casi nunca causa pérdida global de conciencia aislada sin déficits focales de tronco.",
+        "Correcta: duración prolongada, ojos cerrados y signos vitales normales o elevados definen el trastorno funcional (pseudosíncope)."
+      ]
+    },
+    {
+      "id": "mi-c236",
+      "topic": "Síncope · Cataplexia frente a síncope situacional por risa: conciencia preservada sin amnesia",
+      "difficulty": "residencia",
+      "src": "udea_sincope_gandara",
+      "vignette": "Un hombre de 41 años relata caídas súbitas al reír intensamente, durante las cuales pierde por completo el tono muscular y no puede responder por unos segundos; sin embargo, al recuperarse <span class='hy'>recuerda exactamente toda la conversación</span> ocurrida alrededor, sin ningún grado de amnesia ni confusión. ¿Cuál es la entidad que explica mejor este cuadro?",
+      "options": [
+        "Síndrome de robo de la subclavia, caracterizado por pérdida flácida provocada por la risa sin signos neurológicos focales",
+        "Síncope situacional por risa, puesto que la conservación de la conciencia y la ausencia de amnesia definen el síncope reflejo",
+        "Cataplexia: pérdida súbita del tono muscular desencadenada por emociones fuertes, con conciencia preservada y sin amnesia posterior",
+        "Ataque isquémico transitorio carotídeo, que produce de manera característica caídas aisladas por hipoperfusión global"
+      ],
+      "correct": 2,
+      "whyCorrect": "La cataplexia produce una caída súbita con pérdida del tono muscular desencadenada por emociones intensas (especialmente la risa), pero la persona conserva la conciencia y no presenta amnesia posterior, lo que la separa de una verdadera pérdida transitoria de la conciencia.",
+      "pearl": "En la cataplexia la conciencia está preservada y no hay amnesia del evento; en el síncope situacional por risa sí hay pérdida real de la conciencia con amnesia del período.",
+      "trap": "Llamar «síncope situacional» a un cuadro sin pérdida real de la conciencia ni amnesia, solo porque el desencadenante es emocional.",
+      "cita": [
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Tabla 2, p. 391.",
+          "texto": "Cataplexia | Caídas con parálisis flácida y sin respuesta, pero sin amnesia posterior."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el robo de la subclavia cursa con signos neurológicos focales, no con un desencadenante emocional puro sin amnesia.",
+        "No: el síncope situacional sí implica pérdida real de la conciencia y amnesia del período de inconsciencia.",
+        "Correcta: la cataplexia conserva la conciencia y no deja amnesia posterior, a diferencia del síncope verdadero.",
+        "No: un AIT carotídeo casi nunca causa pérdida de conciencia y se presenta con signos neurológicos focales acusados."
+      ]
+    },
+    {
+      "id": "mi-c237",
+      "topic": "Síncope · Midodrina frente a fludrocortisona en hipotensión ortostática neurogénica persistente",
+      "difficulty": "avanzada",
+      "src": "udea_sincope_neuro_cap23",
+      "vignette": "Un hombre de 67 años con falla autonómica por enfermedad de Parkinson persiste con síncopes ortostáticos diarios pese a hidratación, sal, medias de compresión y elevación de la cabecera. ¿Qué fármaco ofrece el perfil de seguridad más adecuado para iniciar, y qué advertencia práctica debe darse al prescribirlo?",
+      "options": [
+        "Midodrina (agonista α₁, aprobada por la FDA desde 1996): es la estrategia más segura por su duración de acción corta (3–3,5 h); debe evitarse dentro de las 3 a 4 horas previas a acostarse por riesgo de hipertensión supina",
+        "Fludrocortisona de forma crónica: aprobada por la FDA como 1.ª línea en hipotensión ortostática neurogénica, sin riesgo de hipokalemia, hipertrofia ventricular ni nefrotoxicidad a largo plazo",
+        "Droxidopa, disponible ampliamente en nuestro medio: es la primera opción farmacológica por su efecto mineralocorticoide sostenido de 12 horas y su perfil de seguridad renal",
+        "Metoprolol de liberación prolongada, fármaco de elección para producir vasoconstricción periférica sostenida y corregir la hipotensión ortostática en este tipo de pacientes"
+      ],
+      "correct": 0,
+      "whyCorrect": "Tras agotar medidas no farmacológicas, la midodrina es la opción disponible más segura en nuestro medio, por su acción corta (3–3,5 h) que permite usarla en las horas de mayor actividad y evitarla antes de dormir. La fludrocortisona no está aprobada por la FDA para hipotensión ortostática por su riesgo de fibrosis cardíaca y renal, nefrotoxicidad, hipertensión supina e hipokalemia.",
+      "pearl": "Midodrina (3–3,5 h de acción): no debe tomarse 3-4 horas antes de dormir por riesgo de hipertensión supina. Fludrocortisona: sin aprobación FDA para HO, con riesgo renal, cardíaco e hipokalemia.",
+      "trap": "Asumir que la fludrocortisona es de primera línea aprobada para hipotensión ortostática, o que la droxidopa ya está disponible en nuestro medio.",
+      "cita": [
+        {
+          "donde": "Cartagena Agudelo Y, Silva Ríos J. Síncope (Capítulo 23). Sección «Manejo del síncope por ortostatismo», p. 376-377.",
+          "texto": "Midodrina: agonista selectivo de los receptores adrenérgicos α1, aumenta la presión arterial de 10 mm Hg a 30 mm Hg 1 hora después, aprobado por la FDA desde 1996. ... Duración de la acción: 3–3.5 horas. ... Efectos adversos: hipertensión arterial (HTA) supina (no deben tomarlo dentro de las 3 a 4 horas antes de acostarse) ... Fludrocortisona: ... No está aprobada por la FDA para el manejo de hipotensión ortostática por el perfil de efectos adversos, principalmente porque produce inflamación y fibrosis cardiaca y renal, además de un efecto nefrotóxico directo."
+        },
+        {
+          "donde": "Cartagena Agudelo Y, Silva Ríos J. Síncope (Capítulo 23). Sección «Manejo del síncope por ortostatismo», p. 377.",
+          "texto": "Existe una tercera estrategia farmacológica que aún no está en nuestro medio, la droxidopa, un aminoácido sintético oral que se convierte en norepinefrina, con tiempo de vida media corto."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "Correcta: la midodrina es la estrategia disponible más segura, pero no debe tomarse 3-4 h antes de acostarse por hipertensión supina.",
+        "No: la fludrocortisona carece de aprobación FDA para HO y conlleva riesgo de hipertrofia ventricular, hipokalemia y nefrotoxicidad.",
+        "No: la droxidopa aún no está disponible en nuestro medio y es un profármaco de norepinefrina, no un mineralocorticoide.",
+        "No: los betabloqueadores pueden empeorar la hipotensión y la bradicardia en hipotensión ortostática."
+      ]
+    },
+    {
+      "id": "mi-c238",
+      "topic": "Síncope · Utilidad real de la mesa basculante: no sirve para vigilar la respuesta al tratamiento",
+      "difficulty": "dificil",
+      "src": "udea_sincope_gandara",
+      "vignette": "Una mujer de 32 años con síncope vasovagal típico recibe educación y maniobras de contrapresión. En control pide repetir una mesa basculante (tilt test) <span class='hy'>«para comprobar si ya se curó»</span> y pregunta por qué no le ordenaron un electroencefalograma. ¿Cuál es la respuesta correcta?",
+      "options": [
+        "El tilt test es el método estándar para vigilar la respuesta al tratamiento y un resultado negativo descarta definitivamente el síncope reflejo en cualquier paciente",
+        "El EEG debe pedirse en todo síncope vasovagal, como parte obligatoria de la evaluación rutinaria inicial, independientemente de la sospecha clínica de crisis epiléptica",
+        "El tilt test carece por completo de utilidad para evaluar la hipotensión ortostática retardada o para diferenciar el pseudosíncope psicógeno de las crisis convulsivas en cualquier escenario",
+        "El tilt test tiene un rendimiento muy pobre para valorar la respuesta al tratamiento (no se aconseja para ello) y un resultado negativo no descarta el síncope reflejo; el EEG solo se solicita ante alta sospecha de crisis epiléptica"
+      ],
+      "correct": 3,
+      "whyCorrect": "La mesa basculante se reserva para valorar fallo autonómico (hipotensión ortostática retardada, POTS) o diferenciar el pseudosíncope psicógeno y las crisis epilépticas cuando persisten dudas tras la evaluación inicial, pero su rendimiento para vigilar la eficacia terapéutica es muy pobre y no se aconseja para ese fin; además, la ausencia de síncope durante la prueba no descarta un mecanismo neuralmente mediado. El EEG no forma parte de la evaluación rutinaria del síncope.",
+      "pearl": "El tilt test sirve para evaluar hipotensión ortostática retardada, POTS y diferenciar pseudosíncope/convulsiones — pero NO para vigilar respuesta al tratamiento ni para «confirmar la curación».",
+      "trap": "Pedir un tilt test de control para verificar si el paciente «ya se curó», o solicitar un EEG de rutina sin sospecha clínica de epilepsia.",
+      "cita": [
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Sección «Mesa basculante o tilt test», p. 399-400.",
+          "texto": "la ausencia de síncope durante la misma no descarta mecanismos neuralmente mediados. ... Su rendimiento es muy pobre para valorar la respuesta al tratamiento, por lo cual no se aconseja para este fin."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: un tilt test negativo no descarta síncope reflejo, y su rendimiento para seguir la respuesta terapéutica es muy pobre.",
+        "No: el EEG no forma parte de la evaluación rutinaria del síncope; solo se pide ante alta sospecha de crisis epiléptica.",
+        "No: justamente la HO retardada, el POTS y la diferenciación con pseudosíncope/convulsiones son los usos útiles del tilt test.",
+        "Correcta: el tilt test no sirve para vigilar la respuesta al tratamiento y un resultado negativo no excluye el síncope reflejo."
+      ]
+    },
+    {
+      "id": "mi-c239",
+      "topic": "Síncope · Patrón de Brugada tipo 1 y otras banderas rojas electrocardiográficas de síncope arrítmico",
+      "difficulty": "avanzada",
+      "src": "nejm_sincope26",
+      "vignette": "Un hombre de 38 años acude tras un síncope súbito en reposo sin pródromos. En el ECG de 12 derivaciones se observa ritmo sinusal, FC 66 lpm y <span class='hy'>elevación del segmento ST con morfología tipo 1 en V1–V3</span>, sin dolor torácico. ¿Cómo se interpreta este trazado y qué otros hallazgos electrocardiográficos obligan a descartar síncope arrítmico grave?",
+      "options": [
+        "Variante normal en adultos jóvenes sin significado patológico, salvo que coexista además con un bloqueo incompleto de rama derecha visible en V1",
+        "Patrón de Brugada tipo 1 (bandera roja mayor arrítmica); otras banderas incluyen bloqueo AV Mobitz II o completo, pausa sinusal > 3 s, QRS preexcitado, QTc < 340 ms o > 460 ms y ondas épsilon",
+        "Hallazgo típico de estenosis aórtica moderada, que en ausencia de síntomas permite egreso ambulatorio directo con Holter de 24 horas y cita de control",
+        "Trazado clásico de pericarditis aguda difusa, que solo requiere manejo con AINE y colchicina, sin necesidad de monitorización electrocardiográfica intrahospitalaria"
+      ],
+      "correct": 1,
+      "whyCorrect": "La elevación del ST con morfología tipo 1 en V1–V3 corresponde al patrón de Brugada tipo 1, predictor mayor de síncope arrítmico y muerte súbita. Otros hallazgos electrocardiográficos de alto riesgo incluyen bloqueo AV Mobitz II o de tercer grado, pausas sinusales > 3 s, QRS preexcitado, QTc corto (< 340 ms) o largo (> 460 ms), taquicardia ventricular y ondas épsilon.",
+      "pearl": "Brugada tipo 1 (ST elevado en V1-V3) es una bandera roja mayor de síncope arrítmico; se agrupa con Mobitz II/BAV completo, pausas > 3 s, QRS preexcitado, QTc extremo y ondas épsilon.",
+      "trap": "Confundir el patrón de Brugada tipo 1 con una variante normal o con hallazgos de pericarditis o estenosis aórtica.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Table 1 (ECG findings suggesting arrhythmic syncope), p. 586.",
+          "texto": "ST-segment elevation with type 1 morphology in leads V1, V2, and V3 (Brugada syndrome) / Negative T waves in right precordial leads, epsilon waves suggestive of arrhythmogenic right ventricular cardiomyopathy"
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el patrón de Brugada tipo 1 no es una variante normal, independientemente del bloqueo de rama.",
+        "Correcta: es un patrón de Brugada tipo 1, bandera roja mayor que se agrupa con otros hallazgos arrítmicos de alto riesgo.",
+        "No: esta morfología en V1-V3 no corresponde a estenosis aórtica ni permite egreso ambulatorio diferido.",
+        "No: la pericarditis cursa con elevación cóncava difusa y descenso del PR, no con este patrón tras síncope en reposo."
+      ]
+    },
+    {
+      "id": "mi-c240",
+      "topic": "Síncope · Tratamiento del síncope reflejo: maniobras de contrapresión, betabloqueadores poco efectivos y cardioneuroablación emergente",
+      "difficulty": "dificil",
+      "src": "udea_sincope_neuro_cap23",
+      "vignette": "Una mujer de 29 años presenta síncopes vasovagales recurrentes pese a evitar desencadenantes e hidratarse bien, con pródromos claros de náuseas y visión en túnel durante ~20 segundos antes de caer. ¿Cuál es la intervención inicial correcta al aparecer los pródromos, y qué papel tienen los betabloqueadores y la cardioneuroablación?",
+      "options": [
+        "Iniciar betabloqueadores como 1.ª línea farmacológica obligatoria en esta paciente, por ser considerados la terapia más eficaz disponible en el síncope reflejo puro",
+        "Indicar marcapasos bicameral de forma inmediata, antes incluso de intentar las medidas físicas conservadoras, porque previene también la hipotensión vasodepresora pura en la mayoría de los casos descritos",
+        "Realizar maniobras de contrapresión física (cruce de piernas, agarre de manos o cuclillas) al inicio de los pródromos; los betabloqueadores han demostrado ser poco efectivos y no se recomiendan, y la cardioneuroablación es una terapia emergente aún en evaluación",
+        "Indicar restricción estricta de sal y líquidos en todos los pacientes normotensos con síncope reflejo, como medida preventiva principal para reducir la recurrencia de los episodios"
+      ],
+      "correct": 2,
+      "whyCorrect": "La primera línea en síncope reflejo consiste en educación, hidratación, sal (si no hay hipertensión) y maniobras físicas de contrapresión al notar los pródromos. Los betabloqueadores han demostrado ser poco efectivos y no se recomiendan. La cardioneuroablación de los plexos ganglionares epicárdicos es una intervención prometedora para el síncope reflejo cardioinhibitorio, pero sus ensayos aleatorizados controlados aún están en curso.",
+      "pearl": "En síncope reflejo: maniobras de contrapresión al inicio del pródromo sí funcionan; los betabloqueadores NO se recomiendan; la cardioneuroablación es prometedora pero aún en evaluación.",
+      "trap": "Indicar betabloqueadores como primera línea farmacológica del síncope reflejo, o marcapasos antes de agotar las medidas físicas y educativas.",
+      "cita": [
+        {
+          "donde": "Cartagena Agudelo Y, Silva Ríos J. Síncope (Capítulo 23). Sección «Manejo del síncope reflejo», p. 374-376.",
+          "texto": "Maniobras de contrapresión: son maniobras físicas que el paciente puede realizar ante la aparición de los pródromos para aumentar el gasto cardíaco y la presión arterial, abortando así el episodio. ... Los betabloqueadores han demostrado ser poco efectivos y no se recomiendan."
+        },
+        {
+          "donde": "Kenny RA. Syncope. Sección «Management and Treatment», p. 588.",
+          "texto": "Cardioneural ablation is a newer intervention for vagally mediated syncope in which ablation of the epicardial ganglionated plexuses reduces vagal activity; this procedure may be a promising tool for the treatment of bradycardia reflex syncope. Randomized, controlled trials of cardioneural ablation are ongoing"
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: los betabloqueadores han demostrado ser poco efectivos en síncope reflejo y no se recomiendan.",
+        "No: el marcapasos se reserva para bradicardia documentada y no corrige la vasodilatación independiente de la frecuencia cardíaca; las medidas físicas van primero.",
+        "Correcta: maniobras de contrapresión al inicio del pródromo, sin betabloqueadores, con cardioneuroablación aún en evaluación.",
+        "No: la medida correcta en pacientes no hipertensos es aumentar, no restringir, la ingesta de líquidos y sal."
+      ]
+    },
+    {
+      "id": "mi-c241",
+      "topic": "Síncope · Bloqueo bifascicular con síncope inexplicado: por qué un Holter de 24 h no basta y las escalas no reemplazan el juicio clínico",
+      "difficulty": "avanzada",
+      "src": "udea_sincope_gandara",
+      "vignette": "Un hombre de 71 años presenta un síncope inexplicado sin trauma grave. Su ECG muestra bloqueo de rama derecha con hemibloqueo anterosuperior izquierdo (<span class='hy'>bloqueo bifascicular</span>) y FEVI preservada en el ecocardiograma. Un residente propone dar de alta con Holter de 24 horas, apoyado únicamente en un puntaje bajo de la escala de San Francisco. ¿Cuál es el enfoque más consistente?",
+      "options": [
+        "Dar alta inmediata con Holter de 24 horas de uso ambulatorio y control por consulta externa, porque un puntaje bajo de la escala de San Francisco autoriza a ignorar por completo el hallazgo del bloqueo bifascicular en el ECG inicial",
+        "Solicitar únicamente una mesa basculante para definir si el bloqueo bifascicular obedece a un reflejo vasovagal benigno, antes de considerar cualquier otro estudio adicional",
+        "No egresar solo con Holter de 24 h: el bloqueo bifascicular con síncope inexplicado es una bandera roja que suele requerir estudio adicional de la conducción (estudio electrofisiológico o registrador implantable) según el riesgo del paciente; ninguna escala clínica reemplaza al juicio médico",
+        "Implantar obligatoriamente un cardiodesfibrilador implantable en todo paciente con bloqueo bifascicular, aunque la FEVI sea preservada y no exista taquicardia ventricular documentada previamente"
+      ],
+      "correct": 2,
+      "whyCorrect": "El bloqueo bifascicular es una alteración significativa de la conducción intraventricular y una bandera roja electrocardiográfica de síncope cardíaco. Un Holter de 24 h suele ser insuficiente para descartar progresión a bloqueo AV paroxístico, por lo que se evalúa estudio adicional dirigido al sistema de conducción según el perfil de riesgo. Las guías de síncope desaconsejan emplear escalas clínicas como única herramienta de estratificación, por encima del juicio clínico individualizado.",
+      "pearl": "El bloqueo bifascicular con síncope inexplicado es una alteración significativa de la conducción intraventricular (bandera roja); ninguna escala de riesgo sustituye el juicio clínico para decidir el estudio adicional.",
+      "trap": "Confiar en un puntaje bajo de una escala de riesgo para dar de alta a un paciente con una alteración significativa de la conducción cardíaca.",
+      "cita": [
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Sección «Enfoque inicial en Urgencias», p. 394.",
+          "texto": "las guías más recientes de sincope desaconsejan el empleo de las escalas de riesgo como única herramienta para la estratificación de los pacientes en el servicio de emergencias y proponen métodos clínicos basados en la historia clínica, la exploración física y los hallazgos electrocardiográficos"
+        },
+        {
+          "donde": "Gándara Ricardo JA. Síncope: abordaje diagnóstico. Sección «Enfoque inicial en Urgencias», p. 393-394.",
+          "texto": "alteraciones de la conducción intraventricular, significativa por alternancia en el bloqueo de las ramas del haz de His."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: ninguna escala clínica es superior al juicio médico ante una alteración significativa de la conducción como el bloqueo bifascicular.",
+        "No: el tilt test no evalúa la progresión a bloqueo AV completo en un paciente de 71 años con bloqueo bifascicular.",
+        "Correcta: el bloqueo bifascicular es bandera roja; se evalúa estudio adicional del sistema de conducción, y ninguna escala reemplaza el juicio clínico.",
+        "No: el CDI no se indica de forma indiscriminada por bloqueo bifascicular aislado con FEVI preservada sin arritmia ventricular documentada."
+      ]
+    },
+    {
+      "id": "mi-c242",
+      "topic": "Síncope · Selección del monitoreo cardíaco ambulatorio según la frecuencia de los episodios",
+      "difficulty": "avanzada",
+      "src": "nejm_sincope26",
+      "vignette": "Un paciente de 55 años presenta síncopes inexplicados muy esporádicos (<span class='hy'>~1 episodio cada 6 meses</span>) sin causa clara tras la evaluación inicial y sin criterios inmediatos de hospitalización. ¿Qué estrategia de monitoreo ambulatorio se ajusta mejor a la frecuencia de sus síntomas?",
+      "options": [
+        "Repetir un Holter de 24 horas de forma mensual, porque garantiza un alto rendimiento diagnóstico incluso en eventos tan espaciados en el tiempo como estos",
+        "Considerar un registrador cardíaco implantable (ILR), dado que los monitores externos de 1 a 4 semanas se ajustan mejor a episodios semanales o de 1-2 veces al mes y no a eventos semestrales",
+        "Descartar cualquier estrategia de monitoreo prolongado y exigir en su lugar 72 horas continuas de observación hospitalaria para correlacionar los síntomas",
+        "Solicitar Doppler carotídeo y electroencefalograma seriados cada 6 meses, por considerarse las pruebas con mayor correlación síntoma-ritmo en este contexto"
+      ],
+      "correct": 1,
+      "whyCorrect": "La selección del monitor depende de la frecuencia de los eventos: para episodios diarios o semanales se prefiere Holter o parche externo; para 1-2 eventos al mes, monitoreo externo prolongado de hasta 4 semanas; y para eventos muy infrecuentes (como cada 6 meses), un monitor cardíaco implantable (ILR), que puede tener una batería de hasta 4 años.",
+      "pearl": "Frecuencia de eventos guía el monitor: diario/semanal → Holter o parche; 1-2/mes → externo hasta 4 semanas; muy infrecuente (p. ej. semestral) → ILR (batería hasta 4 años).",
+      "trap": "Repetir Holter de 24 horas en un paciente con eventos muy espaciados, en quien el rendimiento de ese estudio es bajo por la escasa periodicidad de los síntomas.",
+      "cita": [
+        {
+          "donde": "Kenny RA. Syncope. Sección «Diagnostic Testing», p. 587.",
+          "texto": "Given a battery life of up to 4 years in these devices, less-frequent events can be tracked."
+        }
+      ],
+      "verificado": "2026-12-17",
+      "porOpcion": [
+        "No: el Holter de 24 h tiene rendimiento bajo en eventos esporádicos como este.",
+        "Correcta: para eventos muy infrecuentes (p. ej. semestrales) el ILR, con batería de hasta 4 años, es la estrategia más ajustada.",
+        "No: la observación hospitalaria de 72 h no está indicada ni es práctica para eventos que ocurren cada 6 meses.",
+        "No: ni el Doppler carotídeo ni el EEG seriados son herramientas de correlación síntoma-ritmo en síncope inexplicado."
+      ]
     }
   ],
   "fichas": [
