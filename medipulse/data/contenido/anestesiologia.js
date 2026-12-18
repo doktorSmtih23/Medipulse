@@ -380,6 +380,126 @@ MP_CONTENIDO.agregar({
         "No: la ventana de seguridad de la succinilcolina en el paciente quemado se define por el tiempo transcurrido (24 horas), no por el porcentaje de superficie corporal afectada.",
         "No: la ventana de seguridad se define por el tiempo transcurrido desde la lesión, no por el grado de la quemadura."
       ]
+    },
+    {
+      "id": "anes-c01",
+      "topic": "Anestesia · Hipertermia maligna: espasmo de masetero tras succinilcolina",
+      "difficulty": "residencia",
+      "src": "aoa_mh20",
+      "vignette": "Durante la inducción con succinilcolina en un paciente sin antecedentes conocidos de enfermedad muscular, notas <span class='hy'>rigidez mandibular intensa y prolongada</span> que dificulta la laringoscopia. ¿Qué significa este hallazgo?",
+      "options": [
+        "Es una respuesta esperada a la succinilcolina en cualquier paciente y no amerita vigilancia adicional",
+        "Puede ser un signo temprano de susceptibilidad a hipertermia maligna, con riesgo de rabdomiólisis asociado",
+        "Indica anestesia insuficiente y se resuelve profundizando la anestesia, sin otra medida",
+        "Es un hallazgo exclusivo de pacientes pediátricos, sin relevancia en la población adulta"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el paciente susceptible a hipertermia maligna, la rigidez de los músculos de la mandíbula puede estar exagerada en grado e intensidad (espasmo de masetero) y también puede aparecer rigidez en otros grupos musculares; la succinilcolina además produce rabdomiólisis en este tipo de paciente, por lo que este hallazgo obliga a vigilancia estrecha, no a continuar sin más.",
+      "pearl": "Espasmo de masetero prolongado tras succinilcolina: posible signo temprano de susceptibilidad a hipertermia maligna, con riesgo de rabdomiólisis.",
+      "trap": "Atribuir la rigidez mandibular solo a anestesia insuficiente o considerarla una respuesta normal a la succinilcolina, sin pensar en hipertermia maligna.",
+      "cita": [
+        {
+          "donde": "Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists, Anaesthesia 2021;76(5):655-664",
+          "texto": "In the MH-susceptible patient, jaw muscle rigidity may be exaggerated in terms of the degree of increased muscle tone and its duration (masseter muscle spasm) and rigidity may also be apparent in other muscle groups, notably the limbs. Suxamethonium also produces rhabdomyolysis in the MH-susceptible patient."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: en el paciente susceptible, la succinilcolina puede producir una rigidez mandibular exagerada, no una respuesta esperada e irrelevante.",
+        "Correcta: el espasmo de masetero puede ser un signo temprano de susceptibilidad a hipertermia maligna, con riesgo de rabdomiólisis.",
+        "No: profundizar la anestesia no es la conducta descrita ante este hallazgo; lo que corresponde es la vigilancia por hipertermia maligna.",
+        "No: el espasmo de masetero como signo de susceptibilidad a hipertermia maligna también es relevante en adultos."
+      ]
+    },
+    {
+      "id": "anes-c02",
+      "topic": "Anestesia · Hipertermia maligna: las tres medidas iniciales simultáneas",
+      "difficulty": "residencia",
+      "src": "aoa_mh20",
+      "vignette": "Se confirma una reacción de hipertermia maligna durante una cirugía. <span class='hy'>¿Qué medidas se deben iniciar de inmediato y de forma simultánea</span>?",
+      "options": [
+        "Suspender el agente desencadenante únicamente; el dantroleno y el enfriamiento se consideran después, según la evolución",
+        "Iniciar primero el enfriamiento corporal activo, reservando el dantroleno para cuando el enfriamiento por sí solo falle",
+        "Eliminar el agente desencadenante, administrar dantroleno intravenoso e iniciar enfriamiento corporal activo, las tres a la vez",
+        "Administrar dantroleno intravenoso únicamente, sin suspender el agente desencadenante ni iniciar enfriamiento"
+      ],
+      "correct": 2,
+      "whyCorrect": "Los tres enfoques para revertir el proceso de hipertermia maligna deben aplicarse juntos: eliminar el agente desencadenante, dar dantroleno intravenoso e iniciar enfriamiento corporal activo; no es una secuencia escalonada en la que una medida espera a que fallen las otras.",
+      "pearl": "Hipertermia maligna: eliminar el desencadenante + dantroleno IV + enfriamiento activo, las tres medidas juntas, no en secuencia.",
+      "trap": "Tratar las tres medidas como una escalera en la que una se reserva para cuando fallan las otras, en vez de aplicarlas simultáneamente.",
+      "cita": [
+        {
+          "donde": "Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists, Anaesthesia 2021;76(5):655-664",
+          "texto": "three approaches to reversing the malignant hyperthermia process should be applied together: eliminate the trigger agent; give intravenous (i.v.) dantrolene; and start active body cooling."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: el dantroleno y el enfriamiento no se difieren; se inician junto con la suspensión del desencadenante.",
+        "No: el dantroleno no se reserva para cuando falle el enfriamiento; ambos se inician a la vez.",
+        "Correcta: las tres medidas (eliminar el desencadenante, dantroleno IV, enfriamiento activo) se aplican juntas desde el inicio.",
+        "No: el dantroleno solo, sin suspender el desencadenante ni enfriar, no corresponde al manejo inicial recomendado."
+      ]
+    },
+    {
+      "id": "anes-c03",
+      "topic": "Anestesia · Hipertermia maligna: dosis de dantroleno y punto final del tratamiento",
+      "difficulty": "residencia",
+      "src": "aoa_mh20",
+      "vignette": "En el tratamiento de una hipertermia maligna ya se dio la dosis inicial de dantroleno intravenoso y persisten signos de hipermetabolismo. <span class='hy'>¿Cómo se continúa dosificando el dantroleno y cuál es la meta de tratamiento</span>?",
+      "options": [
+        "Repetir la dosis inicial completa de 2 a 3 mg/kg cada 5 minutos, hasta un máximo acumulado de 10 mg/kg",
+        "Dar 1 mg/kg adicional cada 5 minutos hasta ETCO2 menor a 6 kPa y temperatura central menor a 38,5 °C",
+        "Suspender el dantroleno tras la dosis inicial y esperar la resolución espontánea del hipermetabolismo",
+        "Dar 1 mg/kg adicional cada 15 minutos, guiándose únicamente por la frecuencia cardiaca del paciente"
+      ],
+      "correct": 1,
+      "whyCorrect": "Tras la dosis inicial de dantroleno (2-3 mg/kg), se continúa con 1 mg/kg adicional cada 5 minutos hasta alcanzar las metas de tratamiento: CO2 espirado menor a 6 kPa con ventilación minuto normal y temperatura central menor a 38,5 °C; no se repite la dosis inicial completa ni se suspende antes de alcanzar esas metas.",
+      "pearl": "Dantroleno en hipertermia maligna: dosis inicial 2-3 mg/kg, luego 1 mg/kg cada 5 min hasta ETCO2 <6 kPa (con ventilación minuto normal) y temperatura central <38,5 °C.",
+      "trap": "Repetir la dosis inicial completa en vez de la dosis de mantenimiento más baja, o guiar la dosificación solo por la frecuencia cardiaca en vez de las metas de CO2 espirado y temperatura.",
+      "cita": [
+        {
+          "donde": "Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists, Anaesthesia 2021;76(5):655-664",
+          "texto": "The initial dose of dantrolene is 2–3 mg.kg−1 with a further 1 mg.kg−1 every 5 min until treatment goals are reached. Dantrolene should be given until the ETCO2 is < 6 kPa with normal minute ventilation and the core temperature is < 38.5°C."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: la dosis de mantenimiento es de 1 mg/kg cada 5 minutos, no la dosis inicial completa repetida.",
+        "Correcta: 1 mg/kg adicional cada 5 minutos, hasta ETCO2 <6 kPa con ventilación minuto normal y temperatura central <38,5 °C.",
+        "No: el dantroleno se continúa dando hasta alcanzar las metas de tratamiento, no se suspende tras la dosis inicial.",
+        "No: la dosificación se guía por el CO2 espirado y la temperatura central, no únicamente por la frecuencia cardiaca."
+      ]
+    },
+    {
+      "id": "anes-c04",
+      "topic": "Anestesia · Hipertermia maligna: manejo de la hiperpotasemia",
+      "difficulty": "residencia",
+      "src": "aoa_mh20",
+      "vignette": "Durante el manejo de una hipertermia maligna se documenta <span class='hy'>hiperpotasemia significativa</span> con cambios electrocardiográficos. ¿Cuál es el tratamiento de primera línea y cuándo se reserva el calcio intravenoso?",
+      "options": [
+        "Calcio intravenoso como primera línea en toda hiperpotasemia asociada a hipertermia maligna",
+        "Furosemida intravenosa como primera línea, sin necesidad de bicarbonato ni de glucosa con insulina",
+        "Diálisis de urgencia como primera medida, antes de cualquier tratamiento médico de la hiperpotasemia",
+        "Bicarbonato de sodio y/o glucosa con insulina como primera línea; el calcio intravenoso se reserva para situaciones extremas"
+      ],
+      "correct": 3,
+      "whyCorrect": "El tratamiento de la hiperpotasemia en la hipertermia maligna es con bicarbonato de sodio o glucosa (50 ml al 50%) con insulina (10 unidades); el calcio intravenoso solo debe usarse en situaciones extremas, no como primera línea.",
+      "pearl": "Hiperpotasemia en hipertermia maligna: bicarbonato y/o glucosa-insulina de primera línea; calcio intravenoso solo en extremis.",
+      "trap": "Usar el calcio intravenoso como primera línea, en vez de reservarlo para las situaciones extremas tras el bicarbonato o la glucosa con insulina.",
+      "cita": [
+        {
+          "donde": "Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists, Anaesthesia 2021;76(5):655-664",
+          "texto": "Treatment of hyperkalaemia should be with sodium bicarbonate and/or glucose (50 ml 50%) with insulin (10 units). Intravenous calcium 0.1 mmol.kg−1 should only be used in extremis."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: el calcio intravenoso no es la primera línea; se reserva para situaciones extremas.",
+        "No: la furosemida no corresponde al tratamiento de primera línea descrito para esta hiperpotasemia.",
+        "No: la diálisis de urgencia no es la primera medida; se inicia con bicarbonato o glucosa con insulina.",
+        "Correcta: bicarbonato de sodio y/o glucosa con insulina de primera línea; calcio intravenoso solo en extremis."
+      ]
     }
   ],
   "fichas": [],
