@@ -8406,6 +8406,366 @@ MP_CONTENIDO.agregar({
         "No: la observación hospitalaria de 72 h no está indicada ni es práctica para eventos que ocurren cada 6 meses.",
         "No: ni el Doppler carotídeo ni el EEG seriados son herramientas de correlación síntoma-ritmo en síncope inexplicado."
       ]
+    },
+    {
+          "id": "mi-c243",
+          "topic": "Osteoporosis · Discrepancia regulatoria FDA vs. INVIMA sobre romosozumab y riesgo cardiovascular",
+          "difficulty": "residencia",
+          "src": "udea_roman_osteo",
+          "vignette": "Mujer de 73 años con fractura vertebral T12 reciente y antecedente de infarto agudo de miocardio con stent hace 4 años, actualmente asintomática. DXA con T-score lumbar <span class='hy'>-3,4</span> y cuello femoral -2,9. Se plantea iniciar romosozumab. ¿Qué consideración regulatoria es correcta en el contexto colombiano?",
+          "options": [
+                  "La FDA y el INVIMA comparten exactamente el mismo criterio de restricción: solo el año previo al evento cardiovascular.",
+                  "El INVIMA es más permisivo que la FDA y permite romosozumab sin ninguna restricción en todo paciente con enfermedad cardiovascular estable y controlada, incluso con eventos recientes.",
+                  "La FDA solo \"sugiere\" una posible asociación (restricción ligada al año previo), pero en Colombia el INVIMA es más restrictivo frente al antecedente cardiovascular: preferir un osteoformador alternativo como teriparatida.",
+                  "Ambas agencias retiraron por completo la advertencia cardiovascular de romosozumab tras los estudios FRAME y ARCH, sin ninguna diferencia regulatoria vigente."
+          ],
+          "correct": 2,
+          "whyCorrect": "El capítulo de Román González (UdeA) describe que la FDA \"sugiere\" que romosozumab \"puede\" asociarse a más eventos cardiovasculares y contraindica su uso ante eventos cardiovasculares en el año previo, mientras que en el medio colombiano el INVIMA adopta una postura más restrictiva frente al antecedente cardiovascular. Ante esa diferencia regulatoria, en pacientes con antecedente cardiovascular (como esta paciente, con IAM con stent) conviene preferir una alternativa como teriparatida, que además es de elección en fractura vertebral aguda dolorosa.",
+          "pearl": "FDA vs. INVIMA en romosozumab: la FDA limita su restricción a eventos cardiovasculares en el año previo; en Colombia, el INVIMA es más restrictivo frente al antecedente cardiovascular. Ante esa discrepancia, prefiera un osteoformador alternativo como teriparatida.",
+          "trap": "Asumir que basta con que el evento cardiovascular haya ocurrido hace más de 1 año (criterio FDA) para iniciar romosozumab sin considerar la postura más restrictiva del INVIMA en Colombia.",
+          "cita": [
+                {
+                      "donde": "Román González A. Manejo médico de la osteoporosis. Cap. 2, XXXII Curso de Actualización en Ginecología y Obstetricia, UdeA, 2024.",
+                      "texto": "la FDA \"sugiere\" que Romosozumab \"puede\" asociarse a más eventos cardiovasculares y contraindica su uso en pacientes con eventos cardiovasculares en el año previo. En nuestro medio, INVIMA indica que no debe usarse en pacientes con..."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: las dos agencias no comparten el mismo criterio; el texto describe una postura más restrictiva del INVIMA frente al antecedente cardiovascular.",
+                "No: es al contrario, el INVIMA adopta la postura más restrictiva frente al antecedente cardiovascular.",
+                "Correcta: existe una diferencia regulatoria real entre FDA (restricción ligada al año previo) e INVIMA (postura más restrictiva ante el antecedente cardiovascular), que debe orientar a preferir otro osteoformador en este tipo de pacientes.",
+                "No: ninguna de las dos agencias retiró la señal de advertencia cardiovascular de romosozumab."
+          ]
+    },
+    {
+          "id": "mi-c244",
+          "topic": "Osteoporosis · Switch bisfosfonato oral → terapia anabólica sin periodo de lavado",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Mujer de 71 años en alendronato semanal desde hace 4 años con adherencia comprobada, que sufre dos fracturas por fragilidad pese al tratamiento (falla terapéutica confirmada). Se decide iniciar una terapia anabólica. ¿Qué evidencia respalda la conducta sobre el periodo de lavado y la elección entre romosozumab y teriparatida en este escenario?",
+          "options": [
+                  "Debe suspenderse el alendronato 6-12 meses de lavado antes de iniciar cualquier anabólico, para no atenuar la respuesta ósea posterior al cambio.",
+                  "El bisfosfonato oral previo atenúa ~1/3 la ganancia de DMO con romosozumab o teriparatida en el primer año, pero la DMO final de columna y cadera es menor con teriparatida que con romosozumab; no requiere lavado.",
+                  "La respuesta anabólica es idéntica para ambos fármacos tras un bisfosfonato oral, así que la elección debe basarse solo en el costo, la disponibilidad local y la preferencia del paciente, sin otro criterio.",
+                  "El pretratamiento con bisfosfonato oral potencia la respuesta anabólica de teriparatida muy por encima de la de romosozumab en este escenario clínico."
+          ],
+          "correct": 1,
+          "whyCorrect": "Según el Seminar de The Lancet (2025), un ensayo aleatorizado mostró que el pretratamiento con bisfosfonato oral por 3 años atenúa en cerca de un tercio la ganancia de DMO de columna y cadera tanto con romosozumab como con teriparatida durante los primeros 12 meses, pero la DMO resultante en columna y cadera fue menor con teriparatida que con romosozumab. El cambio se hace sin periodo de lavado.",
+          "pearl": "Bisfosfonato oral previo atenúa ~1/3 la respuesta anabólica a romosozumab o teriparatida en el primer año, pero entre ambos, romosozumab logra mayor DMO de columna y cadera que teriparatida; no se requiere lavado para el switch.",
+          "trap": "Indicar un periodo de lavado de varios meses antes de iniciar el anabólico tras bisfosfonato oral: la evidencia no lo respalda.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "pretreatment with an oral bisphosphonate for 3 years attenuated spine and hip BMD treatment to both romosozumab and teriparatide by about one-third over 12 months, but BMD at the spine and hip were lower for teriparatide"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: el texto no respalda un periodo de lavado previo al cambio.",
+                "Correcta: hay atenuación compartida de ~1/3 en el primer año, pero la DMO final de columna y cadera es menor con teriparatida que con romosozumab.",
+                "No: la respuesta no es idéntica; la DMO resultante difiere entre ambos fármacos.",
+                "No: el pretratamiento atenúa la respuesta a ambos; la DMO final favorece a romosozumab, no a teriparatida."
+          ]
+    },
+    {
+          "id": "mi-c245",
+          "topic": "Osteoporosis · Switch denosumab → teriparatida en monoterapia (DATA-SWITCH)",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Mujer de 74 años en denosumab cada 6 meses durante 3 años, con nueva fractura vertebral. Un médico propone suspender denosumab e iniciar teriparatida en monoterapia. ¿Qué describe la evidencia sobre esta secuencia?",
+          "options": [
+                  "El pretratamiento con denosumab seguido de teriparatida en monoterapia produce disminución transitoria de DMO en los primeros 12 meses con recuperación parcial a los 24 meses (DATA-SWITCH): secuencia no ideal.",
+                  "La secuencia denosumab → teriparatida en monoterapia está formalmente contraindicada por riesgo inmediato de fractura atípica de fémur en el primer mes.",
+                  "Teriparatida pierde por completo su biodisponibilidad subcutánea si el paciente recibió un anticuerpo monoclonal como denosumab en los meses previos.",
+                  "El estudio DATA-SWITCH demostró que esta secuencia es equivalente en eficacia densitométrica a mantener denosumab de forma indefinida, sin diferencias relevantes en DMO de cadera o columna."
+          ],
+          "correct": 0,
+          "whyCorrect": "El Seminar de The Lancet describe que, en un ensayo aleatorizado, el pretratamiento con denosumab seguido de teriparatida resultó en disminuciones transitorias de la DMO de columna y cadera durante los primeros 12 meses, con recuperación parcial hacia los 24 meses — un efecto atribuido al retiro de denosumab sumado al estímulo inicial de resorción de la teriparatida (DATA-SWITCH). Por eso la secuencia inversa (antirresortivo primero, anabólico después) es considerada menos ideal, aunque es más frecuente en la práctica clínica.",
+          "pearl": "Denosumab → teriparatida en monoterapia: pérdida transitoria de DMO en los primeros 12 meses con recuperación parcial a los 24 meses (DATA-SWITCH). No es la secuencia preferida.",
+          "trap": "Describir el efecto como una contraindicación absoluta o como pérdida ósea irreversible: el estudio describe un efecto transitorio con recuperación parcial, no una catástrofe permanente.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "pretreatment with denosumab followed by teriparatide resulted in transient decreases in spine and hip BMD over 12 months with partial recovery by 24 months"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "Correcta: el efecto descrito es una disminución transitoria de DMO con recuperación parcial a los 24 meses, lo que hace preferible otra secuencia.",
+                "No: no se describe como contraindicación por fractura atípica de fémur.",
+                "No: no hay alteración de biodisponibilidad subcutánea descrita; el fenómeno es óseo (recambio), no farmacocinético.",
+                "No: DATA-SWITCH mostró un efecto transitorio desfavorable frente a otras secuencias, no equivalencia con mantener denosumab."
+          ]
+    },
+    {
+          "id": "mi-c246",
+          "topic": "Osteoporosis · Criterios para finalizar vacaciones terapéuticas y reiniciar tratamiento",
+          "difficulty": "residencia",
+          "src": "cor2026_osteo",
+          "vignette": "Mujer de 68 años que completó 5 años de alendronato e inició vacaciones terapéuticas hace 2 años. Ahora requiere prednisona 10 mg/día por más de 6 meses y su DXA muestra una caída de DMO en cadera total mayor que el cambio mínimo significativo del equipo, con retorno del T-score a <span class='hy'>≤ -2,5</span>. ¿Qué indica reiniciar el tratamiento antifractura?",
+          "options": [
+                  "Solo una nueva fractura por fragilidad justifica reiniciar tratamiento; los demás hallazgos densitométricos o clínicos intermedios deben esperar a que se cumplan 3 años fijos de vacaciones, sin excepción.",
+                  "Los criterios para finalizar una vacación de bisfosfonatos incluyen: nueva fractura por fragilidad, caída de DMO que supere el cambio mínimo significativo, o aumento del riesgo clínico (glucocorticoides); esta paciente cumple dos de ellos.",
+                  "Las vacaciones terapéuticas deben mantenerse un mínimo de 5 años continuos antes de reevaluarse, sin importar los hallazgos clínicos o densitométricos intermedios que aparezcan.",
+                  "El uso de glucocorticoides prolongados no es un criterio reconocido para finalizar una vacación terapéutica de bisfosfonatos según estas guías."
+          ],
+          "correct": 1,
+          "whyCorrect": "Las guías norteamericanas comparadas (AACE 2020, BHOF 2022, OCCPG 2023) coinciden en que terminar una vacación de bisfosfonatos y reiniciar tratamiento está indicado ante una nueva fractura por fragilidad, una disminución de DMO que supere el cambio mínimo significativo, o un aumento del riesgo clínico de fractura como el inicio de glucocorticoides. Esta paciente cumple el criterio de DMO (caída > CMS con retorno a T-score ≤ -2,5) y el de riesgo clínico (glucocorticoides prolongados).",
+          "pearl": "Criterios para terminar vacaciones y reiniciar: 1) nueva fractura por fragilidad, 2) caída de DMO > cambio mínimo significativo, 3) aumento del riesgo clínico (p. ej. glucocorticoides). No es necesario esperar un tiempo fijo si ya hay un criterio presente.",
+          "trap": "Exigir que se cumplan 3 o 5 años fijos de vacaciones antes de reevaluar, ignorando que los criterios clínicos/densitométricos pueden adelantar el reinicio.",
+          "cita": [
+                {
+                      "donde": "Rae GM, Walisser K, Towheed T, Adachi JD. Similarities and Differences Between Three North American Treatment Guidelines for the Management of Osteoporosis. Current Osteoporosis Reports, 2026;24:30.",
+                      "texto": "Criteria to end a bisphosphonate holiday and restart therapy include a new fragility fracture, a significant decrease in BMD exceeding the least significant change, or an increase in clinical fracture risk such as glucocorticoid initiation."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: una disminución de DMO > CMS o un aumento del riesgo clínico también son criterios reconocidos, no solo la fractura.",
+                "Correcta: la paciente cumple el criterio de DMO y el de riesgo clínico; no es necesario esperar un tiempo fijo.",
+                "No: no existe ese requisito mínimo fijo de 5 años continuos en las guías comparadas.",
+                "No: el inicio de glucocorticoides sí se reconoce como un aumento del riesgo clínico que justifica reiniciar tratamiento."
+          ]
+    },
+    {
+          "id": "mi-c247",
+          "topic": "Osteoporosis · Adherencia real, falla terapéutica y fractura por fragilidad típica vs. atípica",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Mujer de 65 años con 4 meses de alendronato semanal que confiesa tomarlo solo 2 veces al mes, por epigastralgia. Sufre una fractura de radio distal tras caída desde su altura. ¿Cuál es la conducta correcta respecto a la continuidad del bisfosfonato y la clasificación de falla terapéutica?",
+          "options": [
+                  "Los bisfosfonatos deben suspenderse ante cualquier fractura por fragilidad, típica o atípica, para no retardar la consolidación ósea en curso.",
+                  "Debe declararse falla terapéutica confirmada a bisfosfonatos tras esta fractura y escalarse de inmediato a un fármaco anabólico diario, sin reevaluar primero la adherencia real ni el tiempo de uso.",
+                  "Los bisfosfonatos no afectan la consolidación de fracturas por fragilidad típicas (solo se suspenden ante fractura atípica de fémur); la falla terapéutica real exige ≥6-12 meses de uso con adherencia ≥70-80 %, que esta paciente no cumple.",
+                  "Debe duplicarse la dosis semanal de alendronato para compensar la baja adherencia referida por la paciente durante estos 4 meses."
+          ],
+          "correct": 2,
+          "whyCorrect": "El Seminar de The Lancet señala explícitamente que los bisfosfonatos no necesitan suspenderse por una consolidación de fractura saludable, excepto en el contexto de fractura atípica de fémur. Para hablar de falla terapéutica real a bisfosfonatos orales se requieren al menos 6-12 meses de tratamiento con adherencia adecuada (≥70-80 %), lo que esta paciente —con 4 meses de uso irregular— no cumple.",
+          "pearl": "Bisfosfonatos: no se suspenden por una fractura por fragilidad típica (solo por fractura atípica de fémur). Falla terapéutica real = ≥6-12 meses de uso con adherencia ≥70-80 %.",
+          "trap": "Confundir cualquier fractura durante el tratamiento con \"falla terapéutica\", sin considerar el tiempo de uso ni la adherencia real.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "Bisphosphonates do not need to be withdrawn for healthy fracture healing except in the atypical femur fracture setting."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: los bisfosfonatos no retardan la consolidación de fracturas por fragilidad típicas.",
+                "No: con solo 4 meses de uso irregular no se cumplen los criterios de falla terapéutica real.",
+                "Correcta: solo la fractura atípica de fémur obliga a suspender el bisfosfonato; la falla terapéutica exige ≥6-12 meses con adherencia ≥70-80 %.",
+                "No: duplicar la dosis no está respaldado y no resuelve el problema de adherencia ni la intolerancia gastrointestinal."
+          ]
+    },
+    {
+          "id": "mi-c248",
+          "topic": "Osteoporosis · Enfermedad renal crónica 4-5D y enfermedad ósea adinámica antes de iniciar antirresortivo",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Mujer de 66 años con enfermedad renal crónica estadio 5D en hemodiálisis, hospitalizada por fractura de cadera. PTH intacta 42 pg/mL (<span class='hy'>menor a 1,6 veces el límite superior normal</span>) y fosfatasa alcalina ósea en el límite inferior. Se plantea iniciar denosumab. ¿Cuál es la conducta prioritaria antes de iniciar un antirresortivo?",
+          "options": [
+                  "Iniciar denosumab de inmediato en hospitalización, ya que la enfermedad renal crónica estadio 5D no modifica el riesgo de hipocalcemia asociado a este fármaco.",
+                  "Descartar enfermedad ósea adinámica (poco probable solo si PTH >1,6 × LSN o fosfatasa alcalina ósea elevada, ausentes aquí) y corregir vitamina D/calcitriol antes de iniciar el antirresortivo.",
+                  "Indicar directamente ácido zoledrónico IV en dosis plena sin ajuste, pues los bisfosfonatos no requieren ninguna precaución especial en ERC avanzada.",
+                  "Omitir cualquier evaluación adicional del metabolismo óseo-mineral, pues en diálisis crónica el riesgo de hipocalcemia inducida por fármacos es prácticamente nulo."
+          ],
+          "correct": 1,
+          "whyCorrect": "Antes de iniciar un antirresortivo en ERC estadios 4-5D debe descartarse enfermedad ósea adinámica, la cual es poco probable solo si la PTH es mayor a 1,6 veces el límite superior normal o la fosfatasa alcalina ósea está elevada; en esta paciente ambos marcadores son bajos, lo que hace probable la adinamia. Debe corregirse primero la deficiencia de vitamina D/calcitriol antes de considerar el antirresortivo, dado el alto riesgo de hipocalcemia en ERC avanzada.",
+          "pearl": "ERC 4-5D antes de antirresortivo: descartar hueso adinámico (poco probable solo si PTH > 1,6 × LSN o FA ósea elevada); corregir vitamina D/calcitriol antes de iniciar denosumab por riesgo de hipocalcemia.",
+          "trap": "Iniciar denosumab de inmediato en ERC 5D sin descartar primero enfermedad ósea adinámica ni corregir la vitamina D, exponiendo a hipocalcemia severa.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "use of an antiresorptive drug in CKD stages 4-5D, adynamic bone disease should be excluded (ie, adynamic bone disease is unlikely if serum parathyroid hormone >1.6 × upper limit of normal or bone-specific alkaline phosphatase in the upper third of normal range or above)"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: en ERC 5D el riesgo de hipocalcemia con denosumab es alto, no irrelevante.",
+                "Correcta: debe descartarse hueso adinámico (poco probable solo con PTH alta o FA ósea elevada, ausentes aquí) y corregir vitamina D/calcitriol antes del antirresortivo.",
+                "No: los bisfosfonatos sí requieren precaución/ajuste en ERC avanzada.",
+                "No: el riesgo de hipocalcemia en diálisis con antirresortivos es real y debe evaluarse, no omitirse."
+          ]
+    },
+    {
+          "id": "mi-c249",
+          "topic": "Osteoporosis en hombres · La trampa de la testosterona (TRAVERSE)",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Hombre de 72 años con fractura vertebral previa y disminución leve de libido, testosterona total 260 ng/dL. Solicita iniciar gel de testosterona como tratamiento único para proteger sus huesos. ¿Cuál es la conducta basada en evidencia?",
+          "options": [
+                  "Iniciar testosterona transdérmica en monoterapia, ya que redujo de forma significativa las fracturas clínicas en el ensayo pivotal de hipogonadismo masculino.",
+                  "Diferir cualquier fármaco antifractura en este paciente, pues los hombres tienen menor mortalidad que las mujeres tras sufrir una fractura de cadera.",
+                  "En el ensayo pivotal de testosterona el riesgo de fracturas clínicas aumentó (HR 1,43); la testosterona no sustituye a un antifractura probado: iniciar tratamiento estándar (p. ej. ácido zoledrónico).",
+                  "Indicar testosterona combinada con raloxifeno oral como esquema de primera línea formalmente aprobado para el tratamiento de la osteoporosis masculina."
+          ],
+          "correct": 2,
+          "whyCorrect": "Los hombres representan hasta el 40 % de las fracturas por fragilidad y tienen mayor mortalidad posfractura de cadera que las mujeres. En el ensayo pivotal de testosterona en hipogonadismo, la terapia aumentó paradójicamente el riesgo de fracturas clínicas (HR 1,43; IC95% 1,04-1,97), por lo que no reemplaza a un fármaco antifractura probado.",
+          "pearl": "Testosterona en hipogonadismo: aumentó el riesgo de fracturas clínicas en el ensayo pivotal (HR 1,43). No sustituye a un antifractura probado en el hombre con osteoporosis.",
+          "trap": "Asumir que corregir la testosterona basta para proteger el hueso: el ensayo pivotal mostró el efecto opuesto sobre el riesgo de fractura.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "Men account for up to 40% of fragility fractures and have higher post-hip fracture mortality... a landmark randomised controlled trial of testosterone... was an increase in fracture risk in the testosterone arm (hazard ratio 1·43, 95% CI 1·04-1·97)"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: el ensayo pivotal mostró un aumento, no una reducción, del riesgo de fracturas con testosterona.",
+                "No: los hombres tienen mayor, no menor, mortalidad posfractura de cadera.",
+                "Correcta: el ensayo pivotal mostró HR 1,43 de fracturas con testosterona; debe usarse un antifractura probado en su lugar.",
+                "No: no existe tal esquema aprobado de primera línea; raloxifeno no está indicado en hombres."
+          ]
+    },
+    {
+          "id": "mi-c250",
+          "topic": "Osteoporosis · FRAX paradójico en mayores de 85 años y tiempo al beneficio del tratamiento",
+          "difficulty": "residencia",
+          "src": "lancet_osteo25",
+          "vignette": "Mujer de 88 años, independiente, con expectativa de vida estimada mayor a 3 años, T-score de cuello femoral -2,9. Al recalcular el FRAX a 10 años, su puntaje bajó respecto al que tenía a los 78 años. ¿Cómo debe interpretarse y manejarse este hallazgo?",
+          "options": [
+                  "El descenso del FRAX en esta paciente demuestra una reducción biológica real del riesgo de fractura, por lo que puede diferirse con seguridad cualquier tratamiento.",
+                  "El FRAX a 10 años puede bajar paradójicamente por mortalidad competitiva en >85 años: usar QFracture/Garvan y tratar si la expectativa de vida supera 6-12 meses (tiempo al beneficio ~12,4 y ~20,3 meses).",
+                  "Diferir cualquier fármaco antifractura en mayores de 85 años porque el tiempo mínimo al beneficio del tratamiento supera los 5 años de exposición continua.",
+                  "Indicar únicamente vitamina D en dosis altas como monoterapia, por ser la intervención con mayor evidencia de reducción de fracturas en este grupo etario."
+          ],
+          "correct": 1,
+          "whyCorrect": "En adultos mayores de 85 años, las probabilidades de FRAX a 10 años pueden disminuir paradójicamente por el efecto de la mortalidad competitiva; en este grupo son útiles herramientas con horizontes de predicción más cortos como QFracture o Garvan. El tiempo mínimo de tratamiento para prevenir una fractura no vertebral es de 12,4 meses (IC95% 6,3-18,4) y para evitar una fractura de cadera es de 20,3 meses (IC95% 11,0-29,7), por lo que debe tratarse si la expectativa de vida supera los 6-12 meses.",
+          "pearl": "FRAX a 10 años puede bajar paradójicamente en >85 años por mortalidad competitiva (usar QFracture/Garvan). Tiempo al beneficio: ~12,4 meses (no vertebral) y ~20,3 meses (cadera); tratar si la expectativa de vida supera 6-12 meses.",
+          "trap": "Interpretar la caída del FRAX en el muy anciano como una mejoría biológica real del riesgo óseo, en vez de un artefacto estadístico por mortalidad competitiva.",
+          "cita": [
+                {
+                      "donde": "Ye C, Ebeling PR, Kline GA. Osteoporosis (Seminar). The Lancet, 2025;406(10514):2003-2016.",
+                      "texto": "12·4 months (95% CI 6·3-18·4) of therapy was the minimum required to prevent one non-vertebral fracture in 100 treated women and 20·3 months (11·0-29·7) of therapy was the minimum required to avoid one hip fracture"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: el descenso del FRAX en el muy anciano es un artefacto por mortalidad competitiva, no una mejoría biológica real.",
+                "Correcta: usar herramientas de horizonte corto (QFracture/Garvan) y tratar si la expectativa de vida supera 6-12 meses, dado el tiempo al beneficio descrito.",
+                "No: el tiempo al beneficio es mucho menor (12,4 y 20,3 meses), no 5 años.",
+                "No: la vitamina D en monoterapia no reemplaza el tratamiento farmacológico antifractura en esta paciente de alto riesgo."
+          ]
+    },
+    {
+          "id": "mi-c251",
+          "topic": "Osteoporosis · Cirugía bariátrica, inhibidores de bomba de protones y elección de sal de calcio",
+          "difficulty": "residencia",
+          "src": "udea_roman_osteo",
+          "vignette": "Mujer de 61 años con bypass gástrico en Y de Roux hace 5 años y uso crónico de omeprazol, con osteoporosis confirmada por DXA. ¿Cuál es la conducta más apropiada respecto a la vía de administración del tratamiento antirresortivo?",
+          "options": [
+                  "Alendronato oral semanal, ya que el antecedente de cirugía bariátrica no modifica en nada la indicación habitual de bisfosfonatos orales en esta paciente.",
+                  "Los bisfosfonatos orales no se recomiendan tras cirugía bariátrica (ni en trastornos esofágicos); ante intolerancia gastrointestinal se prefiere la vía intravenosa.",
+                  "Ibandronato oral mensual, por tener supuestamente mejor perfil de absorción intestinal que otros bisfosfonatos tras la cirugía bariátrica de esta paciente.",
+                  "Risedronato oral semanal, siempre que se administre junto con las comidas para mejorar artificialmente su absorción gástrica en este contexto."
+          ],
+          "correct": 1,
+          "whyCorrect": "El capítulo de Román González (UdeA) señala explícitamente que los bisfosfonatos orales no se recomiendan en pacientes con trastornos esofágicos o con antecedente personal de cirugía bariátrica, y que ante intolerancia gastrointestinal puede pasarse a la presentación intravenosa.",
+          "pearl": "Cirugía bariátrica u trastorno esofágico → evitar bisfosfonato oral; preferir vía intravenosa (ácido zoledrónico) ante intolerancia gastrointestinal.",
+          "trap": "Mantener un bisfosfonato oral en un paciente con antecedente de cirugía bariátrica asumiendo que la vía oral es intercambiable con la parenteral.",
+          "cita": [
+                {
+                      "donde": "Román González A. Manejo médico de la osteoporosis. Cap. 2, XXXII Curso de Actualización en Ginecología y Obstetricia, UdeA, 2024.",
+                      "texto": "Los bisfosfonatos orales no se recomiendan en pacientes con trastornos esofágicos o con antecedentes personales de cirugía bariátrica. Si hay intolerancia gastrointestinal, se puede pasar a la presentación intravenosa."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: la cirugía bariátrica sí modifica la indicación; el bisfosfonato oral no se recomienda en este contexto.",
+                "Correcta: ante cirugía bariátrica (o trastorno esofágico) se evita el bisfosfonato oral y se prefiere la vía intravenosa si hay intolerancia GI.",
+                "No: ibandronato es también oral y comparte la misma limitación tras cirugía bariátrica.",
+                "No: risedronato oral también comparte la misma limitación; administrarlo con las comidas no la resuelve."
+          ]
+    },
+    {
+          "id": "mi-c252",
+          "topic": "Osteoporosis · La fractura de radio distal como \"el llanto del hueso\"",
+          "difficulty": "residencia",
+          "src": "udea_roman_osteo",
+          "vignette": "Mujer de 58 años sufre una fractura de radio distal tras una caída de su propia altura. No se le solicita densitometría ni se investiga osteoporosis. ¿Qué concepto clínico describe mejor la importancia de este tipo de fractura entre los 50 y 65 años?",
+          "options": [
+                  "Es una fractura de bajo impacto clínico en este rango de edad que no amerita ningún estudio adicional de fragilidad ósea subyacente, pues el mecanismo de caída fue de baja energía habitual.",
+                  "Entre los 50 y 65 años, la fractura de radio distal es \"el llanto del hueso\": con frecuencia no se estudia ni se asume como osteoporosis, por lo que debe investigarse y manejarse como tal.",
+                  "Solo las fracturas de cadera o de columna justifican iniciar estudio de osteoporosis en mujeres de este rango de edad específico.",
+                  "La fractura de radio distal en este contexto solo orienta hacia un mecanismo traumático de alta energía y descarta fragilidad ósea de base."
+          ],
+          "correct": 1,
+          "whyCorrect": "El capítulo de Román González (UdeA) describe que la fractura de radio ocurre típicamente entre los 50 y 65 años y es \"el llanto del hueso\" con osteoporosis, pero lamentablemente con frecuencia no se captura, no se estudia con densitometría y no se asume como osteoporosis; el autor recomienda estudiar y manejar estos casos como osteoporosis.",
+          "pearl": "Fractura de radio distal entre 50-65 años = \"el llanto del hueso\": señal centinela de fragilidad ósea con frecuencia subestudiada; debe investigarse y manejarse como osteoporosis.",
+          "trap": "Descartar la fractura de radio distal como un evento traumático aislado sin relevancia para el riesgo óseo, sobre todo en la década de los 50-65 años.",
+          "cita": [
+                {
+                      "donde": "Román González A. Manejo médico de la osteoporosis. Cap. 2, XXXII Curso de Actualización en Ginecología y Obstetricia, UdeA, 2024.",
+                      "texto": "Fractura de radio: Esta fractura ocurre típicamente entre los 50 y 65 años y es el llanto del hueso con osteoporosis. Desafortunadamente, no se captura, no se hace densitometría y no se asume como osteoporosis. Estos casos siempre los estudio y manejo como osteoporosis"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: es precisamente en este rango de edad donde esta fractura suele subestudiarse pese a ser una señal centinela de fragilidad ósea.",
+                "Correcta: la fractura de radio distal 50-65 años es \"el llanto del hueso\"; debe estudiarse y manejarse como osteoporosis aunque suele pasarse por alto.",
+                "No: la fractura de radio distal en este rango de edad también debe motivar estudio de osteoporosis.",
+                "No: en mujeres posmenopáusicas de 50-65 años una caída de su propia altura es justamente el mecanismo típico de fractura por fragilidad, no de alta energía."
+          ]
+    },
+    {
+          "id": "mi-c253",
+          "topic": "Osteoporosis · Osteopenia en mayores de 65 años: vitamina D en monoterapia (VITAL/D-Health) vs. ácido zoledrónico",
+          "difficulty": "residencia",
+          "src": "udea_roman_osteo",
+          "vignette": "Mujer de 68 años sana, sin fracturas previas, con DXA de osteopenia (columna lumbar -1,7, cuello femoral -1,6) y 25-OH-vitamina D normal. Pregunta si tomar vitamina D en altas dosis reducirá sus fracturas o si existe una alternativa farmacológica para su osteopenia. ¿Cuál es la respuesta basada en evidencia?",
+          "options": [
+                  "La vitamina D en monoterapia reduce de forma sustancial las fracturas en adultos sanos, por lo que resulta innecesaria cualquier otra medida farmacológica.",
+                  "La vitamina D aislada no redujo fracturas en grandes ensayos (VITAL, D-Health) en adultos sanos; en osteopenia >65 años se describe el uso de ácido zoledrónico c/18 meses (NNT 15).",
+                  "Debe iniciarse romosozumab mensual en esta paciente, por tratarse de un caso de osteopenia considerada de alto riesgo inminente de fractura.",
+                  "Debe iniciarse denosumab y suspenderse sin ninguna terapia puente apenas el cuello femoral supere el umbral de -1,5 DE en esta paciente."
+          ],
+          "correct": 1,
+          "whyCorrect": "La vitamina D en monoterapia no ha demostrado reducir el riesgo de fracturas en adultos sanos (confirmado en grandes ensayos aleatorizados como VITAL y D-Health). En mujeres mayores de 65 años con osteopenia, el Dr. Román (UdeA) describe su enfoque de usar ácido zoledrónico cada 18 meses, basado en el estudio \"Fracture Prevention with Zoledronate in Older Women with Osteopenia\", con un NNT de 15 en este escenario.",
+          "pearl": "Vitamina D en monoterapia no reduce fracturas en adultos sanos. Osteopenia >65 años: ácido zoledrónico cada 18 meses (NNT 15) es una alternativa descrita en la literatura UdeA.",
+          "trap": "Asumir que la vitamina D en dosis altas por sí sola previene fracturas, ignorando la evidencia negativa de los grandes ensayos aleatorizados.",
+          "cita": [
+                {
+                      "donde": "Román González A. Manejo médico de la osteoporosis. Cap. 2, XXXII Curso de Actualización en Ginecología y Obstetricia, UdeA, 2024.",
+                      "texto": "Si tiene más de 65 años recomiendo zoledronico cada 18 meses basado en el estudio \"Fracture Prevention with Zoledronate in Older Women with Osteopenia\" El NNT en este escenario es de 15."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: los grandes ensayos aleatorizados no mostraron reducción de fracturas con vitamina D aislada en adultos sanos.",
+                "Correcta: vitamina D aislada sin beneficio antifractura demostrado; en osteopenia >65 años, zoledrónico c/18 meses (NNT 15) es la alternativa descrita.",
+                "No: romosozumab se reserva para riesgo muy alto/inminente, no para osteopenia sin fracturas.",
+                "No: denosumab no debe suspenderse sin terapia puente antirresortiva por riesgo de rebote."
+          ]
+    },
+    {
+          "id": "mi-c254",
+          "topic": "Osteoporosis · Terapia hormonal en la ventana segura y discrepancia de monitoreo OCCPG vs. AACE",
+          "difficulty": "residencia",
+          "src": "cor2026_osteo",
+          "vignette": "Mujer de 56 años, menopausia hace 2 años, con bochornos severos y osteoporosis densitométrica, que desarrolló esofagitis erosiva con alendronato. Se decide iniciar terapia hormonal con estradiol transdérmico. ¿Qué discrepancia existe entre guías norteamericanas respecto al monitoreo de esta paciente en tratamiento antirresortivo/hormonal?",
+          "options": [
+                  "Todas las guías norteamericanas coinciden exactamente en repetir la DXA cada 3 años y en evitar por completo cualquier uso de marcadores de recambio óseo (BTM) para el seguimiento.",
+                  "El OCCPG recomienda DXA tras 3 años sin BTM de rutina; el AACE recomienda DXA cada 1-2 años y apoya el uso de BTM para evaluar adherencia y respuesta al tratamiento.",
+                  "El AACE desaconseja por completo cualquier uso de la densitometría de seguimiento en pacientes ya tratados, independientemente del riesgo basal.",
+                  "El OCCPG exige mediciones trimestrales obligatorias de marcadores de recambio óseo en toda paciente que reciba terapia hormonal de reemplazo."
+          ],
+          "correct": 1,
+          "whyCorrect": "La comparación de guías norteamericanas (AACE 2020, BHOF 2022, OCCPG 2023) muestra que el OCCPG recomienda repetir la DXA después de 3 años de terapia (incluyendo tras vacaciones terapéuticas) y desaconseja el uso rutinario de marcadores de recambio óseo (BTM) y de herramientas de riesgo de fractura para el monitoreo, mientras que el AACE recomienda repetir la DXA cada 1-2 años y apoya el uso de BTM para evaluar adherencia y respuesta al tratamiento.",
+          "pearl": "Discrepancia de monitoreo: OCCPG → DXA cada 3 años, sin BTM de rutina. AACE → DXA cada 1-2 años, con apoyo al uso de BTM para adherencia/respuesta.",
+          "trap": "Asumir que todas las guías norteamericanas coinciden en la frecuencia de DXA y en el rol de los BTM: existe una discrepancia real entre OCCPG y AACE.",
+          "cita": [
+                {
+                      "donde": "Rae GM, Walisser K, Towheed T, Adachi JD. Similarities and Differences Between Three North American Treatment Guidelines for the Management of Osteoporosis. Current Osteoporosis Reports, 2026;24:30.",
+                      "texto": "Repeat BMD every 1-2 years; ... supports use of BTMs to assess adherence and response ... Repeat BMD after 3 years of therapy and ... discourages routine use of BTMs and fracture-risk tools for monitoring"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: existe una discrepancia real de frecuencia y de rol de los BTM entre guías.",
+                "Correcta: OCCPG (DXA c/3 años, sin BTM rutinarios) difiere del AACE (DXA c/1-2 años, con apoyo al uso de BTM).",
+                "No: el AACE sí recomienda DXA de seguimiento, cada 1-2 años.",
+                "No: no existe tal exigencia trimestral obligatoria de marcadores en las guías comparadas."
+          ]
     }
   ],
   "fichas": [
