@@ -8856,6 +8856,126 @@ MP_CONTENIDO.agregar({
                 "No: la respuesta de rebote no contraindica reiniciar el antirresortivo; al contrario, reiniciarlo controla el recambio óseo elevado.",
                 "No: el reposo sin tratamiento antirresortivo deja sin controlar el recambio óseo elevado causante del rebote."
           ]
+    },
+    {
+          "id": "mi-c258",
+          "topic": "Endocrinología · Orbitopatía tiroidea: cese de tabaquismo como medida universal",
+          "difficulty": "residencia",
+          "src": "eugogo21",
+          "vignette": "Mujer de 34 años fumadora de 10 cigarrillos al día es diagnosticada con enfermedad de Graves; al examen oftalmológico no se encuentra retracción palpebral, exoftalmos ni signos inflamatorios oculares. ¿Qué recomendación respecto al tabaquismo corresponde dar a esta paciente?",
+          "options": [
+                  "No es necesario abordar el tabaquismo en este momento, porque al no tener signos de orbitopatía el riesgo ocular es irrelevante.",
+                  "Instarla a dejar de fumar, independientemente de si tiene o no orbitopatía manifiesta en este momento.",
+                  "Posponer la conversación sobre tabaquismo hasta que aparezcan los primeros signos de orbitopatía activa.",
+                  "Recomendar solo reducir el consumo de cigarrillos, ya que la suspensión completa no aporta beneficio adicional sobre la reducción parcial."
+          ],
+          "correct": 1,
+          "whyCorrect": "La EUGOGO recomienda, con el grado más alto de evidencia (1, ØØØØ), instar a todo paciente con enfermedad de Graves a dejar de fumar, sin importar si tiene o no orbitopatía manifiesta en el momento de la consulta. El tabaquismo aumenta el riesgo de desarrollar orbitopatía, se asocia a formas más graves, a mayor riesgo tras yodo radiactivo y a peor respuesta a la inmunosupresión.",
+          "pearl": "Cese de tabaquismo: recomendación de grado más alto en EUGOGO, para todo paciente con enfermedad de Graves, tenga o no orbitopatía manifiesta.",
+          "trap": "Pensar que la ausencia actual de signos oculares exime de abordar el tabaquismo, cuando la recomendación aplica de forma universal, irrespectiva de la presencia de orbitopatía.",
+          "cita": [
+                {
+                      "donde": "Recommendation #3",
+                      "texto": "Physicians should urge all patients with Graves' hyperthyroidism, irrespective of the presence/absence of GO, to refrain from smoking"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: la recomendación de cesar tabaquismo aplica a todo paciente con enfermedad de Graves, tenga o no orbitopatía en ese momento.",
+                "Correcta: EUGOGO insta a dejar de fumar a todo paciente con Graves, con la evidencia de mayor calidad, sin importar si hay orbitopatía manifiesta.",
+                "No: la recomendación no se pospone a la aparición de signos oculares; aplica desde el diagnóstico de la enfermedad de Graves.",
+                "No: la guía recomienda refrenar el tabaquismo por completo, no una reducción parcial del consumo."
+          ]
+    },
+    {
+          "id": "mi-c259",
+          "topic": "Endocrinología · Orbitopatía tiroidea: profilaxis con glucocorticoides antes de yodo radiactivo",
+          "difficulty": "residencia",
+          "src": "eugogo21",
+          "vignette": "Hombre de 41 años, fumador activo, con enfermedad de Graves e hipertiroidismo severo e inestable, sin orbitopatía manifiesta al examen ocular. Se decide tratamiento con yodo radiactivo para su hipertiroidismo. ¿Qué conducta respecto a la orbitopatía corresponde en este caso?",
+          "options": [
+                  "No requiere ninguna profilaxis, ya que al no tener orbitopatía manifiesta el yodo radiactivo no representa riesgo ocular adicional.",
+                  "Administrar profilaxis con prednisona oral en dosis bajas, por reunir factores de riesgo para desarrollar orbitopatía tras el yodo radiactivo.",
+                  "Diferir el yodo radiactivo de forma indefinida hasta que el paciente deje de fumar por completo.",
+                  "Indicar directamente metilprednisolona intravenosa en el esquema semanal estándar, como si ya tuviera orbitopatía moderada a grave activa."
+          ],
+          "correct": 1,
+          "whyCorrect": "La EUGOGO recomienda profilaxis con prednisona/prednisolona oral en pacientes tratados con yodo radiactivo que tienen riesgo de progresión o desarrollo de novo de orbitopatía (fumadores, hipertiroidismo severo/inestable, TSHR-Ab séricos altos), aunque no tengan orbitopatía manifiesta al momento del tratamiento. El régimen de alto riesgo es 0,3-0,5 mg/kg/peso como dosis inicial, con reducción progresiva y suspensión a los 3 meses.",
+          "pearl": "Profilaxis con prednisona oral antes de yodo radiactivo: indicada si hay factores de riesgo (tabaquismo, hipertiroidismo inestable, TSHR-Ab alto), aunque no haya orbitopatía manifiesta todavía.",
+          "trap": "Asumir que la ausencia actual de orbitopatía manifiesta descarta la necesidad de profilaxis, cuando la indicación depende de los factores de riesgo para desarrollarla de novo tras el yodo radiactivo, no de tenerla ya presente.",
+          "cita": [
+                {
+                      "donde": "Recommendation #5",
+                      "texto": "Oral prednisone/prednisolone prophylaxis should be given to radioactive iodine (RAI)-treated patients at risk of progression or de novo development of GO (smokers, severe/unstable hyperthyroidism, high serum TSHR-Ab). Regimen: high risk: 0.3-0.5 mg/kg/bodyweight as starting dose, tapered, and withdrawn after 3 months"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: los factores de riesgo presentes (tabaquismo, hipertiroidismo inestable) obligan a dar profilaxis aunque no haya orbitopatía manifiesta todavía.",
+                "Correcta: profilaxis con prednisona oral en dosis bajas, por reunir factores de riesgo para desarrollar orbitopatía de novo tras el yodo radiactivo.",
+                "No: la guía no exige diferir el yodo radiactivo; propone cubrir el riesgo con profilaxis glucocorticoidea concomitante.",
+                "No: el esquema intravenoso semanal es para orbitopatía moderada a grave ya activa, no para profilaxis en quien aún no la tiene."
+          ]
+    },
+    {
+          "id": "mi-c260",
+          "topic": "Endocrinología · Orbitopatía tiroidea: selenio oral en enfermedad leve y activa",
+          "difficulty": "residencia",
+          "src": "eugogo21",
+          "vignette": "Mujer de 46 años con enfermedad de Graves de inicio reciente presenta orbitopatía leve y activa, con mínima retracción palpebral y molestias oculares leves, sin compromiso de la agudeza visual ni diplopía. ¿Cuál es la conducta recomendada además de las medidas locales y el control de factores de riesgo?",
+          "options": [
+                  "Iniciar de inmediato metilprednisolona intravenosa en el esquema semanal estándar, igual que en la orbitopatía moderada a grave activa.",
+                  "Dar suplementación oral con selenio durante 6 meses, dado que mejora las manifestaciones oculares y la calidad de vida, y suele prevenir la progresión a formas más graves.",
+                  "No ofrecer ningún tratamiento adicional, ya que la orbitopatía leve y activa no se beneficia de ninguna intervención más allá de la observación.",
+                  "Indicar rituximab como primera línea, reservando los glucocorticoides para si progresa a una forma más grave."
+          ],
+          "correct": 1,
+          "whyCorrect": "En la orbitopatía leve y activa de inicio reciente, la EUGOGO recomienda suplementación oral con selenio durante 6 meses, ya que mejora las manifestaciones oculares y la calidad de vida y usualmente previene la progresión a formas más graves de orbitopatía. La metilprednisolona intravenosa semanal y el rituximab corresponden a la orbitopatía moderada a grave activa, no a la leve.",
+          "pearl": "Orbitopatía leve y activa de inicio reciente: selenio oral 6 meses, mejora manifestaciones oculares/calidad de vida y suele prevenir progresión.",
+          "trap": "Escalar directamente a inmunosupresión intravenosa o biológicos reservados para la orbitopatía moderada a grave, cuando la leve y activa de inicio reciente tiene su propia intervención específica (selenio), distinta de la observación sola.",
+          "cita": [
+                {
+                      "donde": "Recommendation #7",
+                      "texto": "Mild GO should be treated with local treatments and general measures to control risk factors; a 6-month selenium supplementation should be given to patients with mild and active GO of recent onset, because it improves eye manifestations and QoL and usually prevents GO progression to more severe forms"
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: el esquema intravenoso semanal estándar corresponde a la orbitopatía moderada a grave activa, no a la leve.",
+                "Correcta: selenio oral durante 6 meses en la orbitopatía leve y activa de inicio reciente, que mejora manifestaciones oculares/calidad de vida y suele prevenir la progresión.",
+                "No: la orbitopatía leve y activa de inicio reciente sí tiene una intervención específica recomendada (selenio), más allá de solo observar.",
+                "No: el rituximab es una opción de segunda línea para la orbitopatía moderada a grave activa, no la primera línea de la forma leve."
+          ]
+    },
+    {
+          "id": "mi-c261",
+          "topic": "Endocrinología · Orbitopatía tiroidea: puntuación de actividad clínica (CAS) y su punto de corte",
+          "difficulty": "residencia",
+          "src": "eugogo21",
+          "vignette": "Paciente con enfermedad de Graves es evaluado con la puntuación de actividad clínica (CAS) de 7 ítems para decidir si su orbitopatía está activa o inactiva, antes de definir el tipo de tratamiento. ¿Qué valor de corte en esta escala define que la orbitopatía se considera activa?",
+          "options": [
+                  "Una puntuación de CAS igual o mayor a 3 de 7 define orbitopatía activa.",
+                  "Una puntuación de CAS igual o mayor a 5 de 7 define orbitopatía activa.",
+                  "Cualquier puntuación de CAS mayor a 0 ya define orbitopatía activa, sin un punto de corte intermedio.",
+                  "El CAS de 7 ítems no tiene un punto de corte validado; solo el CAS de 10 ítems lo define."
+          ],
+          "correct": 0,
+          "whyCorrect": "El CAS, compuesto por siete ítems, es el sistema de puntuación mejor validado para evaluar la actividad de la orbitopatía de Graves; se define como orbitopatía activa cuando el CAS es igual o mayor a 3 de 7. El CAS de diez ítems es una herramienta distinta, útil para evaluar progresión reciente, no el punto de corte de actividad del CAS de siete ítems.",
+          "pearl": "CAS de 7 ítems: orbitopatía activa si CAS ≥3/7. El CAS de 10 ítems es una herramienta distinta, para evaluar progresión reciente.",
+          "trap": "Confundir el punto de corte de actividad (≥3/7) con un umbral más alto o con la ausencia de un punto de corte validado, o mezclarlo con el CAS de 10 ítems que tiene un propósito diferente.",
+          "cita": [
+                {
+                      "donde": "Classification of GO · Activity",
+                      "texto": "CAS is composed of seven items: GO is defined as active if CAS is ≥ 3/7 (Table 2)."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "Correcta: CAS ≥3/7 define orbitopatía activa, el punto de corte validado para el CAS de siete ítems.",
+                "No: el punto de corte validado es ≥3/7, no ≥5/7.",
+                "No: existe un punto de corte intermedio validado (≥3/7), no basta con cualquier puntuación mayor a 0.",
+                "No: el CAS de siete ítems sí tiene su propio punto de corte validado (≥3/7); el de diez ítems es una herramienta distinta para progresión."
+          ]
     }
   ],
   "fichas": [
