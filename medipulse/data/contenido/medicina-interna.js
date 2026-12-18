@@ -8766,6 +8766,96 @@ MP_CONTENIDO.agregar({
                 "No: el AACE sí recomienda DXA de seguimiento, cada 1-2 años.",
                 "No: no existe tal exigencia trimestral obligatoria de marcadores en las guías comparadas."
           ]
+    },
+    {
+          "id": "mi-c255",
+          "topic": "Osteoporosis · Suspensión de denosumab y transición a antirresortivo oral/IV a los 6 meses",
+          "difficulty": "residencia",
+          "src": "ects_denosumab21",
+          "vignette": "Mujer de 68 años completó 2 años de denosumab subcutáneo cada 6 meses por osteoporosis y decide suspenderlo. No se dispone de marcadores de recambio óseo (CTX/PINP) en su institución. ¿Cuál es la conducta recomendada para evitar la pérdida acelerada de masa ósea y el riesgo de fracturas por rebote?",
+          "options": [
+                  "Suspender denosumab sin ningún tratamiento antirresortivo posterior, dado que su efecto antirresortivo persiste de forma indefinida tras la última dosis.",
+                  "Iniciar un tratamiento antirresortivo alternativo (p. ej. zoledronato IV) aproximadamente 6 meses después de la última inyección de denosumab.",
+                  "Esperar al menos 18 meses tras la última dosis antes de iniciar cualquier antirresortivo, para permitir que el efecto de denosumab se disipe completamente.",
+                  "Iniciar el antirresortivo alternativo solo si aparecen síntomas clínicos de fractura, sin necesidad de anticipar la transición."
+          ],
+          "correct": 1,
+          "whyCorrect": "La posición de la ECTS (2021) establece que, ante la suspensión de denosumab, debe iniciarse tratamiento antirresortivo alternativo 6 meses después de la última inyección, para prevenir el aumento rápido del recambio óseo y la pérdida acelerada de masa ósea que ocurre tras perder el efecto de denosumab.",
+          "pearl": "Denosumab no tiene efecto residual prolongado como los bisfosfonatos: su suspensión sin terapia de transición provoca rebote rápido de recambio óseo. Transición recomendada: ~6 meses tras la última dosis.",
+          "trap": "Asumir que denosumab, por ser un fármaco inyectable de acción prolongada, deja un efecto protector óseo duradero tras su suspensión — es justo lo opuesto: el rebote es rápido y requiere terapia puente.",
+          "cita": [
+                {
+                      "donde": "Tsourdi E, Zillikens MC, Meier C, et al. Fracture Risk and Management of Discontinuation of Denosumab Therapy: A Systematic Review and Position Statement by ECTS. J Clin Endocrinol Metab. 2021;106(1):264-281.",
+                      "texto": "In case of denosumab discontinuation, alternative antiresorptive treatment should be initiated 6 months after the final denosumab injection."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: el efecto de denosumab no es indefinido; su suspensión sin terapia posterior conlleva rebote de recambio óseo.",
+                "Correcta: la ECTS recomienda iniciar el antirresortivo alternativo 6 meses después de la última inyección.",
+                "No: esperar 18 meses expone a una ventana prolongada de pérdida ósea acelerada sin protección.",
+                "No: la transición debe anticiparse de forma programada, no reactiva a la aparición de fracturas."
+          ]
+    },
+    {
+          "id": "mi-c256",
+          "topic": "Osteoporosis · Decisión de repetir infusión de zoledronato según disponibilidad de marcadores",
+          "difficulty": "residencia",
+          "src": "ects_denosumab21",
+          "vignette": "Un servicio de endocrinología redacta un protocolo institucional para decidir cuándo repetir la infusión de zoledronato en pacientes que la recibieron como primera dosis de transición tras denosumab. Algunos centros de la red cuentan con laboratorio para CTX/PINP y otros no. ¿Qué regla cumple con ambos escenarios según la evidencia?",
+          "options": [
+                  "Donde haya laboratorio, usar CTX/PINP a los 3-6 meses (umbral: CTX <280 ng/L, PINP <35 µg/L); sin laboratorio, repetir la infusión a los 6 meses como medida empírica.",
+                  "En cualquier centro, solicitar una densitometría ósea a los 6 meses como único criterio para decidir si se repite la infusión, sin necesidad de laboratorio.",
+                  "Repetir la infusión de zoledronato cada 3 meses de forma fija en todos los centros, haya o no laboratorio disponible.",
+                  "Donde no haya laboratorio, suspender el seguimiento activo hasta que el centro adquiera capacidad de medir CTX y PINP."
+          ],
+          "correct": 0,
+          "whyCorrect": "La ECTS propone un enfoque dual: donde hay disponibilidad, guiar la decisión con marcadores de recambio óseo (BTM) medidos a los 3 y 6 meses de la infusión, considerando una respuesta adecuada cuando CTX está por debajo de 280 ng/L y PINP por debajo de 35 µg/L; donde no hay BTM disponibles, el enfoque pragmático es administrar una segunda infusión de zoledronato 6 meses después de la primera, sin esperar a disponer de laboratorio.",
+          "pearl": "Con BTM: CTX <280 ng/L y PINP <35 µg/L a los 3-6 meses definen respuesta adecuada. Sin BTM: segunda infusión empírica a los 6 meses.",
+          "trap": "Exigir el mismo criterio (laboratorio o calendario fijo) para todo centro, ignorando que la guía da una ruta específica para cuando no hay marcadores disponibles.",
+          "cita": [
+                {
+                      "donde": "Tsourdi E, Zillikens MC, Meier C, et al. Fracture Risk and Management of Discontinuation of Denosumab Therapy: A Systematic Review and Position Statement by ECTS. J Clin Endocrinol Metab. 2021;106(1):264-281.",
+                      "texto": "monitor the effect with BTMs, for example, 3 and 6 months after the zoledronate infusion; in case of increased BTMs ... repeated infusion of zoledronate should be considered ... the CTX concentration should be below 280 ng/L and the PINP concentration below 35 µg/L ... In case BTMs are not available for monitoring the patients, a pragmatic approach could be administrating a second infusion of zoledronate 6 months after the first infusion."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "Correcta: BTM a 3-6 meses con umbrales CTX/PINP donde hay laboratorio; segunda infusión empírica a los 6 meses donde no lo hay.",
+                "No: la densitometría no es el criterio de seguimiento a corto plazo propuesto por la guía para esta decisión.",
+                "No: un calendario fijo cada 3 meses no corresponde al esquema de la guía (3-6 meses tras la primera infusión).",
+                "No: la ausencia de laboratorio no justifica suspender el seguimiento; existe una alternativa empírica recomendada."
+          ]
+    },
+    {
+          "id": "mi-c257",
+          "topic": "Osteoporosis · Fracturas vertebrales de rebote post-denosumab: evitar vertebroplastia y reiniciar tratamiento",
+          "difficulty": "residencia",
+          "src": "ects_denosumab21",
+          "vignette": "Paciente que suspendió denosumab sin terapia de transición adecuada presenta múltiples fracturas vertebrales por compresión con dolor intenso, documentadas como fracturas de rebote asociadas a la suspensión. ¿Cuál es la conducta más apropiada respecto al manejo intervencionista y farmacológico?",
+          "options": [
+                  "Realizar vertebroplastia de forma preferente como primera línea, ya que reduce el riesgo de nuevas fracturas vertebrales adyacentes en este contexto.",
+                  "Evitar la vertebroplastia por su asociación con nuevas fracturas vertebrales adyacentes, y reiniciar denosumab o zoledronato IV junto con analgesia.",
+                  "Suspender todo tratamiento antirresortivo de forma definitiva, ya que la paciente ya demostró una respuesta inadecuada a denosumab.",
+                  "Indicar reposo absoluto prolongado sin reiniciar ningún antirresortivo, hasta resolución espontánea del dolor."
+          ],
+          "correct": 1,
+          "whyCorrect": "En series de casos de pacientes que suspendieron denosumab, la vertebroplastia se ha identificado como un posible factor precipitante de nuevas fracturas vertebrales en el período inmediato posterior al procedimiento, hallazgo confirmado en reportes posteriores. El reinicio del tratamiento antirresortivo (denosumab o zoledronato IV) permite el descenso rápido de CTX y el control del recambio óseo elevado, por lo que debe reiniciarse junto con analgesia.",
+          "pearl": "Fracturas vertebrales de rebote post-denosumab: evitar vertebroplastia (riesgo de nuevas fracturas adyacentes); reiniciar antirresortivo (denosumab o zoledronato IV) + analgesia.",
+          "trap": "Suponer que la vertebroplastia es una opción segura o de primera línea ante fracturas vertebrales agudas en este contexto específico, o que una respuesta de rebote contraindica reiniciar el tratamiento antirresortivo.",
+          "cita": [
+                {
+                      "donde": "Tsourdi E, Zillikens MC, Meier C, et al. Fracture Risk and Management of Discontinuation of Denosumab Therapy: A Systematic Review and Position Statement by ECTS. J Clin Endocrinol Metab. 2021;106(1):264-281.",
+                      "texto": "Anastasilakis et al identified vertebroplasty as a possible precipitating factor for further VFx during the immediate time following the procedure in a large case series of patients discontinuing denosumab. Subsequently, this finding was confirmed in other reports. ... Usually, CTX rapidly decreases on reinitiation of treatment."
+                }
+          ],
+          "verificado": "2026-12-18",
+          "porOpcion": [
+                "No: la vertebroplastia se ha asociado a nuevas fracturas vertebrales adyacentes en este contexto, no es la conducta preferente.",
+                "Correcta: evitar vertebroplastia y reiniciar denosumab o zoledronato IV junto con analgesia, dado que el CTX desciende rápidamente al reiniciar tratamiento.",
+                "No: la respuesta de rebote no contraindica reiniciar el antirresortivo; al contrario, reiniciarlo controla el recambio óseo elevado.",
+                "No: el reposo sin tratamiento antirresortivo deja sin controlar el recambio óseo elevado causante del rebote."
+          ]
     }
   ],
   "fichas": [
