@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-18",
   "casos": [
     {
       "id": 4,
@@ -2155,6 +2155,138 @@ MP_CONTENIDO.agregar({
         "Correcta: cesárea previa con placenta anterior baja o previa en la ecografía del segundo trimestre obliga a un tamizaje específico de acretismo placentario.",
         "No: el tamizaje no se difiere al tercer trimestre tardío; se inicia desde el hallazgo en la ecografía morfológica.",
         "No: la resonancia y la ecografía tienen un valor diagnóstico similar cuando las realizan expertos; no se indica la resonancia de rutina en lugar de la ecografía."
+      ]
+    },
+    {
+      "id": "gin-c63",
+      "topic": "Ginecología · Masa anexial",
+      "difficulty": "residencia",
+      "src": "udea_gin26",
+      "vignette": "Mujer de 28 años, asintomática, con hallazgo incidental en ecografía transvaginal de rutina: <span class='hy'>quiste anexial unilateral de 4 cm, de pared delgada, contenido anecoico, sin septos ni componente sólido</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+        "CA-125 sérico único y alta sin seguimiento",
+        "Control ecográfico cada 4 a 8 semanas buscando una tendencia regresiva de la lesión",
+        "Biopsia percutánea guiada por ecografía para descartar malignidad",
+        "Laparoscopia para resección inmediata del quiste"
+      ],
+      "correct": 1,
+      "whyCorrect": "Un quiste simple pequeño, de paredes delgadas, sin componente sólido ni septos, indica casi invariablemente benignidad. Estas pacientes se pueden dejar en observación con controles ecográficos cada 4 a 8 semanas buscando una tendencia regresiva; si no ocurre, se indicaría cirugía.",
+      "pearl": "Un quiste anexial puramente líquido, de pared delgada, sin septos ni componente sólido, indica casi invariablemente benignidad, incluso en mujeres posmenopáusicas.",
+      "trap": "Biopsiar percutáneamente la lesión o llevarla a cirugía de inmediato sin dar tiempo a la observación ecográfica seriada.",
+      "cita": [
+        {
+          "donde": "Toma de decisiones",
+          "texto": "Aquellas pacientes con quistes simples pequeños de menos de 10 cm o masas con imágenes sugestivas de benignidad como quistes hemorrágicos o hidrosalpinx asintomáticos o poco sintomáticos, se pueden dejar en observación con controles ecográficos cada 4 – 8 semanas, en las cuales se debe observar una tendencia regresiva de la lesión; que en caso de no ocurrir indicaría cirugía."
+        },
+        {
+          "donde": "Toma de decisiones",
+          "texto": "Es importante tener en cuenta que en pacientes con tumores de ovarios NO están indicadas biopsias percutáneas para estudio histológico de la lesión; cuando se requiere descartar malignidad, la muestra para estudio debe ser tomada a través de cirugía."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: un único CA-125 sin seguimiento no basta; la conducta en un quiste simple pequeño es la observación ecográfica seriada.",
+        "Correcta: un quiste simple pequeño, de pared delgada y sin componente sólido, se observa con ecografía cada 4 a 8 semanas.",
+        "No: en tumores de ovario no están indicadas las biopsias percutáneas; la muestra se toma por cirugía solo si hay sospecha de malignidad.",
+        "No: una imagen sugestiva de benignidad no requiere cirugía inmediata; primero se observa su evolución."
+      ]
+    },
+    {
+      "id": "gin-c64",
+      "topic": "Ginecología · Masa anexial",
+      "difficulty": "residencia",
+      "src": "udea_gin26",
+      "vignette": "Mujer de 32 años con masa anexial y <span class='hy'>CA-125 de 230 U/ml</span>, sin ascitis, sin evidencia de metástasis y sin historia familiar de cáncer de mama u ovario. ¿Qué conducta indican los criterios de referencia a ginecología oncológica?",
+      "options": [
+        "Observación con ecografía en 4 a 8 semanas, dado que no hay ascitis ni historia familiar",
+        "Repetir el CA-125 en 6 semanas antes de decidir la conducta",
+        "Remitir a ginecología oncológica para manejo en un nivel terciario",
+        "Manejo quirúrgico por ginecología general, sin necesidad de remisión"
+      ],
+      "correct": 2,
+      "whyCorrect": "En mujeres premenopáusicas, un CA-125 mayor de 200 U/ml es, por sí solo, criterio de referencia a ginecología oncológica, sin necesidad de que coexistan ascitis, metástasis o historia familiar.",
+      "pearl": "En premenopáusicas el punto de corte de CA-125 para remitir es mayor de 200 U/ml; en posmenopáusicas, basta cualquier elevación mayor de 35 U/ml.",
+      "trap": "Suponer que en premenopáusicas aplica el mismo punto de corte que en posmenopáusicas, o exigir que se cumplan varios criterios a la vez para remitir.",
+      "cita": [
+        {
+          "donde": "¿Cuándo debería remitirse para cirugía por ginecología oncológica?",
+          "texto": "La sociedad americana de ginecología oncológica sugiere referir a un nivel terciario de atención a pacientes con masas anexiales si son: • Premenopáusicas con: - CA-125 >200 U/ml. - Ascitis. - Evidencia de metástasis abdominales o a distancia. - Historia familiar de primer grado de cáncer de mama u ovario."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: el CA-125 mayor de 200 U/ml en premenopáusica ya es criterio suficiente de referencia, sin necesitar ascitis ni historia familiar.",
+        "No: el criterio de referencia no exige repetir el CA-125 antes de remitir.",
+        "Correcta: CA-125 mayor de 200 U/ml en una mujer premenopáusica es, por sí solo, criterio de referencia a ginecología oncológica.",
+        "No: al cumplir criterio de referencia, el manejo corresponde a ginecología oncológica, no a ginecología general."
+      ]
+    },
+    {
+      "id": "gin-c65",
+      "topic": "Ginecología · Masa anexial",
+      "difficulty": "residencia",
+      "src": "udea_gin26",
+      "vignette": "Mujer de 24 años consulta por <span class='hy'>dolor pélvico intenso de inicio súbito, con náuseas y vómitos</span>, y se palpa una masa anexial al examen físico. ¿Cuál es la conducta inicial más apropiada?",
+      "options": [
+        "Observación con ecografía de control en 4 a 8 semanas",
+        "Biopsia percutánea para definir el diagnóstico antes de decidir",
+        "Analgesia ambulatoria y control en consulta externa en una semana",
+        "Manejo quirúrgico urgente por sospecha de torsión ovárica"
+      ],
+      "correct": 3,
+      "whyCorrect": "El dolor pélvico súbito e intenso asociado a náuseas y vómitos en una paciente con masa anexial es sugestivo de torsión ovárica con isquemia o ruptura con hemorragia: un abdomen agudo de origen ginecológico que es indicación de cirugía urgente.",
+      "pearl": "Dolor súbito e intenso con náuseas y vómitos en una masa anexial sugiere torsión ovárica: un abdomen agudo ginecológico que no se maneja con observación.",
+      "trap": "Dejar en observación o pedir estudios adicionales (biopsia, ecografía diferida) en vez de llevar a cirugía de urgencia ante un cuadro de abdomen agudo.",
+      "cita": [
+        {
+          "donde": "Hallazgos clínicos",
+          "texto": "La aparición repentina de dolor severo, asociado con náuseas y vómitos, es sugestiva de torsión ovárica con isquemia secundaria o ruptura con hemorragia que podría indicar una cirugía urgente por abdomen agudo de origen ginecológico."
+        },
+        {
+          "donde": "Toma de decisiones",
+          "texto": "Por ello se consideran como indicaciones de cirugía: ... Paciente con masa anexial con sospecha de ruptura o torsión (abdomen agudo)."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "No: un cuadro de abdomen agudo por sospecha de torsión no se maneja con observación diferida.",
+        "No: en tumores de ovario no están indicadas las biopsias percutáneas.",
+        "No: un abdomen agudo ginecológico no se maneja ambulatoriamente ni se difiere el control a una semana.",
+        "Correcta: dolor súbito intenso con náuseas y vómitos en una masa anexial es sugestivo de torsión ovárica; indica cirugía urgente."
+      ]
+    },
+    {
+      "id": "gin-c66",
+      "topic": "Ginecología · Masa anexial y embarazo",
+      "difficulty": "residencia",
+      "src": "udea_gin26",
+      "vignette": "Gestante de 14 semanas, asintomática, con hallazgo ecográfico incidental de <span class='hy'>masa anexial de 5 cm, sin ascitis ni características sugestivas de malignidad</span>. ¿Cuál es la conducta más apropiada?",
+      "options": [
+        "Observación, por tratarse de masas generalmente benignas y de resolución espontánea",
+        "Cirugía inmediata para evitar complicaciones del embarazo",
+        "Tomografía abdominal para caracterizar mejor la lesión",
+        "Interrumpir el seguimiento obstétrico hasta definir el origen de la masa"
+      ],
+      "correct": 0,
+      "whyCorrect": "La mayoría de las masas anexiales incidentales en gestantes asintomáticas son benignas y se deben observar; solo las masas altamente sospechosas de malignidad, mayores de 10 cm, con ascitis asociada o con abdomen agudo por torsión o ruptura se llevan a cirugía de inmediato.",
+      "pearl": "Si se requiere cirugía electiva por una masa anexial del embarazo, se posterga hasta el segundo trimestre para reducir el riesgo de pérdida del embarazo.",
+      "trap": "Pedir tomografía de rutina (radiación) o llevar a cirugía inmediata una masa pequeña, asintomática y sin signos de malignidad.",
+      "cita": [
+        {
+          "donde": "Masas anexiales y embarazo",
+          "texto": "Debido a que la mayoría de estas masas son encontradas incidentalmente en mujeres embarazadas asintomáticas, estas se deben observar; sin embargo, en pacientes con masas anexiales altamente sospechosas de malignidad, >10 cm, con ascitis asociada o con abdomen agudo por torsión o ruptura deben ser llevadas a cirugía de inmediato."
+        },
+        {
+          "donde": "Masas anexiales y embarazo",
+          "texto": "La evaluación inicial de estas mujeres es con ultrasonido o en su defecto resonancia, dado el riesgo asociado a la radiación de la tomografía."
+        }
+      ],
+      "verificado": "2026-12-18",
+      "porOpcion": [
+        "Correcta: masa incidental, asintomática y sin signos de malignidad en el embarazo se observa.",
+        "No: sin ascitis, sin más de 10 cm ni signos de malignidad no hay indicación de cirugía inmediata.",
+        "No: en el embarazo se prefiere el ultrasonido o la resonancia; la tomografía se evita por la radiación.",
+        "No: este hallazgo no justifica interrumpir el seguimiento obstétrico."
       ]
     }
   ],
