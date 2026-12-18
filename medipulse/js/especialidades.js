@@ -11,12 +11,28 @@ const espPropias = () => S.especialidades || (S.especialidades = []);
 // Todas las especialidades: las 6 incluidas y las del usuario.
 const ESPS = () => [...SPECS, ...SPECS_MODULOS, ...espPropias().map(e => e.nombre)];
 const esBasica = n => SPECS.includes(n) || SPECS_MODULOS.includes(n);
-// Si ya existe con otra escritura («neurologia» y «Neurología»), devuelve la que existe.
-const espExistente = n => ESPS().find(x => norm(x) === norm(String(n || "").trim()));
+// Si ya existe con otra escritura («neurologia» y «Neurología»), o es sinónimo de una incluida
+// («Otorrino» de «Otorrinolaringología», vía specCanon), devuelve la que existe.
+const espExistente = n => {
+  const s = String(n || "").trim(), c = specCanon(s);
+  if (c !== s && esBasica(c)) return c;
+  return ESPS().find(x => norm(x) === norm(s));
+};
 // Los colores de las propias se suman a los de las básicas.
-// Si el usuario ya había creado una que ahora viene incluida (p. ej. «Urología»), queda solo la incluida: sus
-// casos y fichas siguen ahí porque se guardan con el nombre de la especialidad. Corre al cargar y al importar.
+// Si el usuario ya había creado una que ahora viene incluida (p. ej. «Urología»), o que es sinónimo de una
+// incluida (p. ej. «Otorrino» de «Otorrinolaringología», vía specCanon), se fusiona con esa: sus ítems pasan
+// a la incluida (espReasignar) y la propia desaparece. Corre al cargar y al importar.
 function espColores(){
+  espPropias().slice().forEach(e => {
+    const c = specCanon(e.nombre);
+    if (c !== e.nombre && esBasica(c)) { espReasignar(e.nombre, c); S.especialidades = espPropias().filter(x => x.nombre !== e.nombre); delete SPEC_COLOR[e.nombre]; }
+  });
+  // Fusión puntual de un caso ya visto: quien tiene ambas «Cardiología» y «Cardiología/Emergencias» como
+  // propias, se queda solo con «Cardiología» (si no tiene ambas, no se toca: puede ser una elección suya).
+  if (espPropias().some(e => e.nombre === "Cardiología/Emergencias") && espPropias().some(e => e.nombre === "Cardiología")) {
+    espReasignar("Cardiología/Emergencias", "Cardiología");
+    S.especialidades = espPropias().filter(e => e.nombre !== "Cardiología/Emergencias");
+  }
   if (espPropias().some(e => esBasica(e.nombre))) S.especialidades = espPropias().filter(e => !esBasica(e.nombre));
   espPropias().forEach(e => { SPEC_COLOR[e.nombre] = e.color; });
 }
@@ -34,12 +50,14 @@ function crearEspecialidad(nombre){
   return nombreBonito;
 }
 // Cambia la especialidad de todo lo que la usa: ítems propios, correcciones, documentos, libretas y la práctica.
+// prac() (js/banco.js) puede no estar cargada aún si esto corre desde espColores() al iniciar: se omite ese
+// paso en ese caso (la práctica filtrada por una especialidad que se fusiona se corrige sola al usarla).
 function espReasignar(de, a){
   [...(S.userQ || []), ...(S.userH || []), ...(S.userC || [])].forEach(x => { if (x.specialty === de) x.specialty = a; });
   Object.values(S.over || {}).forEach(o => { if (o && o.specialty === de) o.specialty = a; });
   (S.sources || []).forEach(s => { if (s.spec === de) s.spec = a; });
   (S.apuntes || []).forEach(l => { if (l.spec === de) l.spec = a; });
-  const P = prac(); P.specs = [...new Set(P.specs.map(s => s === de ? a : s))];
+  if (typeof prac === "function") { const P = prac(); P.specs = [...new Set(P.specs.map(s => s === de ? a : s))]; }
 }
 function renombrarEspecialidad(viejo, nuevo){
   const e = espPropias().find(x => x.nombre === viejo), n = String(nuevo || "").trim().replace(/\s+/g, " ");
