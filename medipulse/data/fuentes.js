@@ -230,5 +230,6 @@ const SOURCES = [
   {id:"cor2026_osteo", t:"Similarities and Differences Between Three North American Treatment Guidelines for the Management of Osteoporosis (Rae GM, Walisser K, Towheed T, Adachi JD)", r:"Current Osteoporosis Reports, 2026;24:30", y:2026, k:"article"},
   {id:"udea_roman_osteo", t:"Manejo médico de la osteoporosis (Román González A.), capítulo 2 de memorias", r:"XXXII Curso de actualización en Ginecología y Obstetricia, Universidad de Antioquia, Facultad de Medicina", y:2024, k:"book"},
   {id:"ects_denosumab21", t:"Fracture Risk and Management of Discontinuation of Denosumab Therapy: A Systematic Review and Position Statement by ECTS (Tsourdi E, Zillikens MC, Meier C, et al.)", r:"The Journal of Clinical Endocrinology & Metabolism, 2021;106(1):264-281", y:2021, k:"guideline"},
+  {id:"aoa_mh20", t:"Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists (Hopkins PM, Girard T, Dalay S, et al.)", r:"Anaesthesia, 2021;76(5):655-664", y:2021, k:"guideline"},
 ];
 const SRC_BY_ID = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
