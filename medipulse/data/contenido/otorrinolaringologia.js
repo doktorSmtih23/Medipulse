@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Otorrinolaringología",
   "prefijo": "orl",
   "paquete": "otorrinolaringologia",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-20",
   "casos": [
     {
       "id": "cir-c79",
@@ -116,12 +116,12 @@ MP_CONTENIDO.agregar({
       "src": "aaohns_bppv17",
       "vignette": "Hombre de 55 años con vértigo posicional paroxístico benigno del canal posterior confirmado por Dix-Hallpike. Se realiza la maniobra de reposición canalicular con resolución del nistagmo. Al terminar, pregunta si debe <span class='hy'>evitar acostarse del lado afectado</span> y dormir con la cabeza elevada los próximos días. ¿Qué le respondes según la evidencia?",
       "options": [
-        "No hay indicación de restricciones posturales después del procedimiento",
         "Debe evitar el lado afectado y dormir con la cabeza elevada al menos una semana",
         "Debe repetir la maniobra de reposición tres veces al día durante una semana",
-        "Debe hacerse una radiografía de columna cervical antes de retomar su actividad física"
+        "Debe hacerse una radiografía de columna cervical antes de retomar su actividad física",
+        "No hay indicación de restricciones posturales después del procedimiento"
       ],
-      "correct": 0,
+      "correct": 3,
       "whyCorrect": "Tras una maniobra de reposición canalicular exitosa para el canal posterior, la guía hace una recomendación fuerte en contra de las restricciones posturales postprocedimiento (evitar el lado afectado, dormir con la cabeza elevada): no aportan beneficio demostrado y solo limitan innecesariamente la actividad del paciente.",
       "pearl": "Tras la maniobra de reposición exitosa en VPPB: sin restricciones posturales postprocedimiento.",
       "trap": "Indicar restricciones posturales «por precaución» después de una maniobra de reposición exitosa: la evidencia muestra que no aportan beneficio.",
@@ -133,10 +133,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2026-12-18",
       "porOpcion": [
-        "Correcta: no hay beneficio demostrado de las restricciones posturales tras el procedimiento exitoso.",
         "No: la guía recomienda en contra de estas restricciones postprocedimiento.",
         "No: no se recomienda repetir la maniobra de rutina si ya se resolvió el nistagmo.",
-        "No: no hay indicación de imagen de columna cervical en este contexto."
+        "No: no hay indicación de imagen de columna cervical en este contexto.",
+        "Correcta: no hay beneficio demostrado de las restricciones posturales tras el procedimiento exitoso."
       ]
     },
     {
@@ -205,6 +205,138 @@ MP_CONTENIDO.agregar({
         "No: la guía recomienda en contra del antiviral oral en monoterapia, sin corticoide.",
         "No: el electrodiagnóstico de rutina no está indicado antes de decidir el tratamiento inicial.",
         "No: la guía no hace ninguna recomendación a favor de la descompresión quirúrgica temprana."
+      ]
+    },
+    {
+      "id": "orl-c05",
+      "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: criterios clínicos de diagnóstico",
+      "difficulty": "residencia",
+      "src": "idsa_abrs12",
+      "vignette": "Mujer de 29 años con un cuadro catarral típico que mejoraba de forma franca hacia el quinto día. En ese momento <span class='hy'>reaparece la fiebre, aparece cefalea y aumenta la secreción nasal, que se vuelve purulenta</span>. ¿Cuál es el patrón clínico que identifica un origen bacteriano según la guía?",
+      "options": [
+        "Congestión nasal clara y tos leve, sin fiebre, que ya lleva 4 días",
+        "Dolor facial y secreción purulenta durante 6 días consecutivos, sin haber mejorado en ningún momento desde el inicio",
+        "Empeoramiento (nueva fiebre, cefalea o aumento de la secreción nasal) tras la mejoría franca de una infección viral típica que duró 5 a 6 días",
+        "Fiebre de 38 °C durante un solo día, sin otros síntomas acompañantes"
+      ],
+      "correct": 2,
+      "whyCorrect": "La guía reconoce 3 patrones clínicos para distinguir rinosinusitis bacteriana de viral: síntomas persistentes ≥10 días sin mejoría, síntomas graves (fiebre ≥39 °C y secreción purulenta o dolor facial) durante al menos 3 a 4 días consecutivos al inicio, o empeoramiento tras la mejoría de una infección viral típica de 5 a 6 días («doble enfermedad»). Este caso es el tercer patrón.",
+      "pearl": "Rinosinusitis bacteriana: «doble enfermedad» (empeora después de mejorar) es uno de los 3 patrones que distinguen origen bacteriano de viral.",
+      "trap": "Confundir un catarro viral que aún no cumple 10 días, o una fiebre leve y de un solo día, con rinosinusitis bacteriana.",
+      "cita": [
+        {
+          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
+          "texto": "The following clinical presentations (any of 3) are recommended for identifying patients with acute bacterial vs viral rhinosinusitis"
+        },
+        {
+          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
+          "texto": "Onset with worsening symptoms or signs characterized by the new onset of fever, headache, or increase in nasal discharge following a typical viral upper respiratory infection (URI) that lasted 5–6 days and were initially improving (“double-sickening”)"
+        }
+      ],
+      "verificado": "2026-12-20",
+      "porOpcion": [
+        "No: congestión clara y tos leve sin fiebre son rasgos típicamente virales, no bacterianos.",
+        "No: la persistencia debe durar al menos 10 días sin mejoría; a los 6 días aún no se cumple ese criterio.",
+        "Correcta: el empeoramiento tras la mejoría de un catarro de 5 a 6 días («doble enfermedad») es uno de los 3 patrones que identifican origen bacteriano.",
+        "No: la fiebre alta debe durar al menos 3 a 4 días consecutivos, no solo un día."
+      ]
+    },
+    {
+      "id": "orl-c06",
+      "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: antibiótico empírico inicial y duración en el adulto",
+      "difficulty": "dificil",
+      "src": "idsa_abrs12",
+      "vignette": "Hombre de 40 años cumple los criterios clínicos de rinosinusitis bacteriana aguda. No tiene alergia a la penicilina, no asiste a guardería ni ha estado hospitalizado, no ha tomado antibióticos en el último mes y no es inmunosuprimido. ¿Cuál es el <span class='hy'>antibiótico empírico y la duración</span> recomendados?",
+      "options": [
+        "Amoxicilina sola, 10 a 14 días",
+        "Un macrólido (claritromicina o azitromicina), 5 días",
+        "Amoxicilina-clavulanato a «dosis alta», 10 a 14 días",
+        "Amoxicilina-clavulanato a dosis estándar, 5 a 7 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "En adultos se recomienda amoxicilina-clavulanato antes que amoxicilina sola, por 5 a 7 días en la rinosinusitis bacteriana no complicada. La dosis alta y la duración de 10 a 14 días se reservan para quienes tienen factores de riesgo de resistencia (zonas de alta prevalencia de neumococo no susceptible, infección grave, guardería, edad <2 o >65 años, hospitalización reciente, antibiótico en el último mes o inmunosupresión) o para niños, factores que este paciente no tiene.",
+      "pearl": "Rinosinusitis bacteriana en adulto sin factores de riesgo: amoxicilina-clavulanato a dosis estándar, 5 a 7 días.",
+      "trap": "Usar la dosis alta o la duración de 10 a 14 días (reservadas para factores de riesgo de resistencia o para niños) en un adulto que no los tiene.",
+      "cita": [
+        {
+          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
+          "texto": "Amoxicillin-clavulanate rather than amoxicillin alone is recommended as empiric antimicrobial therapy for ABRS in adults (weak, low)."
+        },
+        {
+          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
+          "texto": "The recommended duration of therapy for uncomplicated ABRS in adults is 5–7 days (weak, low-moderate)."
+        }
+      ],
+      "verificado": "2026-12-20",
+      "porOpcion": [
+        "No: se prefiere amoxicilina-clavulanato sobre amoxicilina sola; además 10 a 14 días es la duración recomendada en niños, no en este adulto.",
+        "No: los macrólidos no se recomiendan de rutina por la alta resistencia de S. pneumoniae (cerca del 30 %).",
+        "No: la dosis alta y los 10 a 14 días se reservan para factores de riesgo de resistencia que este paciente no tiene.",
+        "Correcta: amoxicilina-clavulanato a dosis estándar, 5 a 7 días, en el adulto sin factores de riesgo de resistencia."
+      ]
+    },
+    {
+      "id": "orl-c07",
+      "topic": "Otorrinolaringología · Faringoamigdalitis: cuándo no buscar estreptococo del grupo A",
+      "difficulty": "residencia",
+      "src": "idsa_gasfar12",
+      "vignette": "Adolescente con dolor de garganta de 2 días, acompañado de <span class='hy'>rinorrea, tos y ronquera</span>. ¿Cuál es la conducta recomendada respecto a buscar estreptococo del grupo A?",
+      "options": [
+        "Hacer la prueba rápida de antígeno (RADT) y, si es negativa, respaldarla con cultivo de garganta",
+        "No está indicado buscar estreptococo del grupo A, porque el cuadro sugiere fuertemente un origen viral",
+        "Hacer cultivo de garganta directamente, sin RADT, por ser más sensible",
+        "Iniciar penicilina de forma empírica, sin ninguna prueba, por el dolor de garganta"
+      ],
+      "correct": 1,
+      "whyCorrect": "La guía no recomienda de rutina buscar estreptococo del grupo A cuando hay rasgos clínicos y epidemiológicos que sugieren fuertemente un origen viral, como tos, rinorrea, ronquera o úlceras orales; este paciente tiene varios de esos rasgos.",
+      "pearl": "Tos, rinorrea, ronquera o úlceras orales con dolor de garganta: cuadro viral, no se busca estreptococo del grupo A de rutina.",
+      "trap": "Pedir RADT, cultivo o dar antibiótico empírico cuando el cuadro clínico ya sugiere fuertemente un origen viral.",
+      "cita": [
+        {
+          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
+          "texto": "Testing for GAS pharyngitis usually is not recommended for children or adults with acute pharyngitis with clinical and epidemiological features that strongly suggest a viral etiology (eg, cough, rhinorrhea, hoarseness, and oral ulcers; strong, high)."
+        }
+      ],
+      "verificado": "2026-12-20",
+      "porOpcion": [
+        "No: con rasgos virales francos no está indicado buscar estreptococo del grupo A.",
+        "Correcta: la tos, la rinorrea y la ronquera sugieren fuertemente un origen viral; no se recomienda la búsqueda de rutina.",
+        "No: igual que la RADT, el cultivo tampoco está indicado cuando el cuadro sugiere fuertemente un origen viral.",
+        "No: tratar sin prueba y pese a rasgos virales francos no sigue la recomendación de la guía."
+      ]
+    },
+    {
+      "id": "orl-c08",
+      "topic": "Otorrinolaringología · Faringoamigdalitis estreptocócica: prueba rápida de antígeno negativa",
+      "difficulty": "basica",
+      "src": "idsa_gasfar12",
+      "vignette": "Niño de 7 años con dolor de garganta, sin tos, rinorrea, ronquera ni úlceras orales. Se le realiza una prueba rápida de antígeno (RADT) para estreptococo del grupo A, que resulta <span class='hy'>negativa</span>. ¿Cuál es el siguiente paso?",
+      "options": [
+        "No hacer nada más: una RADT negativa descarta la infección, igual que en los adultos",
+        "Respaldar la RADT negativa con un cultivo de garganta",
+        "Repetir la RADT una segunda vez antes de decidir cualquier otra prueba",
+        "Medir anticuerpos antiestreptocócicos para confirmar o descartar el diagnóstico"
+      ],
+      "correct": 1,
+      "whyCorrect": "En niños y adolescentes, una RADT negativa debe respaldarse con un cultivo de garganta, porque su sensibilidad es menor que en adultos. Los anticuerpos antiestreptocócicos no sirven para el diagnóstico agudo porque reflejan una infección pasada, no la actual.",
+      "pearl": "RADT negativa en niños y adolescentes: respaldar siempre con cultivo de garganta.",
+      "trap": "Dar por descartada la infección con una sola RADT negativa en un niño, o confirmarla con anticuerpos antiestreptocócicos, que miden infección pasada, no actual.",
+      "cita": [
+        {
+          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
+          "texto": "In children and adolescents, negative RADT tests should be backed up by a throat culture (strong, high)."
+        },
+        {
+          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
+          "texto": "Anti-streptococcal antibody titers are not recommended in the routine diagnosis of acute pharyngitis as they reflect past but not current events"
+        }
+      ],
+      "verificado": "2026-12-20",
+      "porOpcion": [
+        "No: en niños y adolescentes, una RADT negativa debe respaldarse con cultivo de garganta.",
+        "Correcta: la RADT negativa en un niño se respalda con cultivo de garganta.",
+        "No: la guía indica respaldar con cultivo, no repetir la misma prueba.",
+        "No: los anticuerpos antiestreptocócicos reflejan una infección pasada, no la actual; no sirven para el diagnóstico agudo."
       ]
     }
   ],
