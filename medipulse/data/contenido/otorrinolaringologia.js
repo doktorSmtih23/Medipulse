@@ -211,132 +211,132 @@ MP_CONTENIDO.agregar({
       "id": "orl-c05",
       "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: criterios clínicos de diagnóstico",
       "difficulty": "residencia",
-      "src": "idsa_abrs12",
+      "src": "aaohnsf_sinusitis25",
       "vignette": "Mujer de 29 años con un cuadro catarral típico que mejoraba de forma franca hacia el quinto día. En ese momento <span class='hy'>reaparece la fiebre, aparece cefalea y aumenta la secreción nasal, que se vuelve purulenta</span>. ¿Cuál es el patrón clínico que identifica un origen bacteriano según la guía?",
       "options": [
         "Congestión nasal clara y tos leve, sin fiebre, que ya lleva 4 días",
-        "Dolor facial y secreción purulenta durante 6 días consecutivos, sin haber mejorado en ningún momento desde el inicio",
-        "Empeoramiento (nueva fiebre, cefalea o aumento de la secreción nasal) tras la mejoría franca de una infección viral típica que duró 5 a 6 días",
-        "Fiebre de 38 °C durante un solo día, sin otros síntomas acompañantes"
+        "Persistencia sin mejoría durante 6 días consecutivos desde el inicio del cuadro",
+        "Empeoramiento (nueva fiebre o más secreción) tras la mejoría franca de un catarro viral que duró 5 a 6 días",
+        "Fiebre de 39 °C y secreción purulenta durante 3 a 4 días consecutivos al inicio del cuadro"
       ],
       "correct": 2,
-      "whyCorrect": "La guía reconoce 3 patrones clínicos para distinguir rinosinusitis bacteriana de viral: síntomas persistentes ≥10 días sin mejoría, síntomas graves (fiebre ≥39 °C y secreción purulenta o dolor facial) durante al menos 3 a 4 días consecutivos al inicio, o empeoramiento tras la mejoría de una infección viral típica de 5 a 6 días («doble enfermedad»). Este caso es el tercer patrón.",
-      "pearl": "Rinosinusitis bacteriana: «doble enfermedad» (empeora después de mejorar) es uno de los 3 patrones que distinguen origen bacteriano de viral.",
-      "trap": "Confundir un catarro viral que aún no cumple 10 días, o una fiebre leve y de un solo día, con rinosinusitis bacteriana.",
+      "whyCorrect": "La guía define la rinosinusitis bacteriana aguda (ABRS) con solo 2 patrones clínicos: (a) síntomas persistentes sin mejoría durante al menos 10 días desde el inicio, o (b) empeoramiento de los síntomas dentro de los 10 días tras una mejoría inicial («doble empeoramiento»), como en este caso. La actualización ya no incluye la fiebre alta con secreción purulenta durante 3 a 4 días consecutivos al inicio («inicio grave») como un patrón diagnóstico formal: la evidencia mostró que la fiebre, aislada, tiene solo cerca del 50 % de sensibilidad y especificidad para distinguir origen bacteriano de viral.",
+      "pearl": "ABRS: solo 2 patrones diagnósticos (≥10 días sin mejoría, o «doble empeoramiento» dentro de los 10 días). La fiebre alta aislada ya no es un criterio formal.",
+      "trap": "Tomar la fiebre alta con secreción purulenta de pocos días («inicio grave») como un patrón diagnóstico formal: la actualización ya no la incluye como tal.",
       "cita": [
         {
-          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
-          "texto": "The following clinical presentations (any of 3) are recommended for identifying patients with acute bacterial vs viral rhinosinusitis"
+          "donde": "Payne SC, McKenna M, Buckley J, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025;173(Suppl 1):S1-S56.",
+          "texto": "A clinician should diagnose ABRS when (a) symptoms or signs of acute rhinosinusitis (purulent nasal drainage accompanied by nasal obstruction, facial pain-pressure-fullness, or both) persist without evidence of improvement for at least 10 days beyond the onset of upper respiratory symptoms, or (b) symptoms or signs of acute rhinosinusitis worsen within 10 days after an initial improvement (double worsening)."
         },
         {
-          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
-          "texto": "Onset with worsening symptoms or signs characterized by the new onset of fever, headache, or increase in nasal discharge following a typical viral upper respiratory infection (URI) that lasted 5–6 days and were initially improving (“double-sickening”)"
+          "donde": "Payne SC, McKenna M, Buckley J, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025;173(Suppl 1):S1-S56.",
+          "texto": "Fever has a sensitivity and specificity of only about 50% for ABRS ... For this reason, we did not include fever as a cardinal sign/symptom in diagnosing ABRS."
         }
       ],
-      "verificado": "2026-12-20",
+      "verificado": "2026-12-21",
       "porOpcion": [
-        "No: congestión clara y tos leve sin fiebre son rasgos típicamente virales, no bacterianos.",
+        "No: congestión clara y tos leve sin fiebre, de pocos días, son rasgos típicamente virales.",
         "No: la persistencia debe durar al menos 10 días sin mejoría; a los 6 días aún no se cumple ese criterio.",
-        "Correcta: el empeoramiento tras la mejoría de un catarro de 5 a 6 días («doble enfermedad») es uno de los 3 patrones que identifican origen bacteriano.",
-        "No: la fiebre alta debe durar al menos 3 a 4 días consecutivos, no solo un día."
+        "Correcta: el empeoramiento tras la mejoría de un catarro de 5 a 6 días («doble empeoramiento») es uno de los 2 patrones que definen la ABRS.",
+        "No: la actualización ya no reconoce la fiebre alta de inicio, aislada, como un patrón diagnóstico formal de ABRS."
       ]
     },
     {
       "id": "orl-c06",
-      "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: antibiótico empírico inicial y duración en el adulto",
+      "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: antibiótico empírico en el adulto sano sin factores de riesgo",
       "difficulty": "dificil",
-      "src": "idsa_abrs12",
-      "vignette": "Hombre de 40 años cumple los criterios clínicos de rinosinusitis bacteriana aguda. No tiene alergia a la penicilina, no asiste a guardería ni ha estado hospitalizado, no ha tomado antibióticos en el último mes y no es inmunosuprimido. ¿Cuál es el <span class='hy'>antibiótico empírico y la duración</span> recomendados?",
+      "src": "aaohnsf_sinusitis25",
+      "vignette": "Hombre de 40 años, previamente sano, cumple los criterios clínicos de rinosinusitis bacteriana aguda no complicada y opta por tratamiento antibiótico. No ha tomado antibióticos en el último mes, no tiene contacto con guardería ni con ambientes de salud, no fuma y no vive en una zona de alta prevalencia de resistencia bacteriana. ¿Cuál es el <span class='hy'>antibiótico empírico de primera línea</span> recomendado para él?",
       "options": [
-        "Amoxicilina sola, 10 a 14 días",
-        "Un macrólido (claritromicina o azitromicina), 5 días",
-        "Amoxicilina-clavulanato a «dosis alta», 10 a 14 días",
-        "Amoxicilina-clavulanato a dosis estándar, 5 a 7 días"
+        "Amoxicilina-clavulanato a dosis estándar",
+        "Amoxicilina sola",
+        "Un macrólido (claritromicina o azitromicina)",
+        "Trimetoprim-sulfametoxazol"
       ],
-      "correct": 3,
-      "whyCorrect": "En adultos se recomienda amoxicilina-clavulanato antes que amoxicilina sola, por 5 a 7 días en la rinosinusitis bacteriana no complicada. La dosis alta y la duración de 10 a 14 días se reservan para quienes tienen factores de riesgo de resistencia (zonas de alta prevalencia de neumococo no susceptible, infección grave, guardería, edad <2 o >65 años, hospitalización reciente, antibiótico en el último mes o inmunosupresión) o para niños, factores que este paciente no tiene.",
-      "pearl": "Rinosinusitis bacteriana en adulto sin factores de riesgo: amoxicilina-clavulanato a dosis estándar, 5 a 7 días.",
-      "trap": "Usar la dosis alta o la duración de 10 a 14 días (reservadas para factores de riesgo de resistencia o para niños) en un adulto que no los tiene.",
+      "correct": 1,
+      "whyCorrect": "Para adultos previamente sanos con ABRS no complicada y sin factores de riesgo de resistencia, se recomienda amoxicilina sola en vez de amoxicilina-clavulanato, porque los estudios comparativos no muestran mayor eficacia con amoxicilina-clavulanato, pero sí más eventos adversos. La amoxicilina-clavulanato se reserva para quienes tienen factores de riesgo de un organismo resistente (antibiótico en el último mes, contacto con ambiente de salud, fracaso de tratamiento previo, contacto con guardería, tabaquismo o alta prevalencia comunitaria de resistencia), que este paciente no tiene. Los macrólidos y el trimetoprim-sulfametoxazol no se recomiendan para la terapia inicial por la alta tasa de resistencia de S. pneumoniae.",
+      "pearl": "ABRS en adulto sano sin factores de riesgo de resistencia: amoxicilina sola, no amoxicilina-clavulanato.",
+      "trap": "Dar amoxicilina-clavulanato de entrada a un adulto sin factores de riesgo de resistencia: la actualización prefiere amoxicilina sola en ese caso.",
       "cita": [
         {
-          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
-          "texto": "Amoxicillin-clavulanate rather than amoxicillin alone is recommended as empiric antimicrobial therapy for ABRS in adults (weak, low)."
+          "donde": "Payne SC, McKenna M, Buckley J, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025;173(Suppl 1):S1-S56.",
+          "texto": "For adults with uncomplicated ABRS who are previously healthy and present with mild to moderate symptoms, we recommend amoxicillin ... rather than amoxicillin-clavulanate ..., since comparative studies have not demonstrated superior efficacy but more frequent adverse events with amoxicillin-clavulanate."
         },
         {
-          "donde": "Chow AW, Benninger MS, Brook I, et al. IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults. Clin Infect Dis. 2012;54(8):e72-e112.",
-          "texto": "The recommended duration of therapy for uncomplicated ABRS in adults is 5–7 days (weak, low-moderate)."
+          "donde": "Payne SC, McKenna M, Buckley J, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025;173(Suppl 1):S1-S56.",
+          "texto": "Macrolide antibiotics (including azithromycin and clarithromycin) and trimethoprim-sulfamethoxazole are not recommended for initial therapy of ABRS."
         }
       ],
-      "verificado": "2026-12-20",
+      "verificado": "2026-12-21",
       "porOpcion": [
-        "No: se prefiere amoxicilina-clavulanato sobre amoxicilina sola; además 10 a 14 días es la duración recomendada en niños, no en este adulto.",
-        "No: los macrólidos no se recomiendan de rutina por la alta resistencia de S. pneumoniae (cerca del 30 %).",
-        "No: la dosis alta y los 10 a 14 días se reservan para factores de riesgo de resistencia que este paciente no tiene.",
-        "Correcta: amoxicilina-clavulanato a dosis estándar, 5 a 7 días, en el adulto sin factores de riesgo de resistencia."
+        "No: la amoxicilina-clavulanato se reserva para quienes tienen factores de riesgo de resistencia, que este paciente no tiene.",
+        "Correcta: en el adulto sano sin factores de riesgo de resistencia, se prefiere amoxicilina sola.",
+        "No: los macrólidos no se recomiendan para la terapia inicial de la ABRS.",
+        "No: el trimetoprim-sulfametoxazol tampoco se recomienda para la terapia inicial de la ABRS."
       ]
     },
     {
       "id": "orl-c07",
-      "topic": "Otorrinolaringología · Faringoamigdalitis: cuándo no buscar estreptococo del grupo A",
+      "topic": "Otorrinolaringología · Faringoamigdalitis: sistema de puntuación clínica para decidir a quién hacer la prueba",
       "difficulty": "residencia",
-      "src": "idsa_gasfar12",
-      "vignette": "Adolescente con dolor de garganta de 2 días, acompañado de <span class='hy'>rinorrea, tos y ronquera</span>. ¿Cuál es la conducta recomendada respecto a buscar estreptococo del grupo A?",
+      "src": "idsa_gasfar25",
+      "vignette": "Adulto con dolor de garganta. En la evaluación con un sistema de puntuación clínica (exudado amigdalino, adenopatía cervical anterior dolorosa, temperatura oral mayor de 38,3 °C y ausencia de tos) cumple exactamente <span class='hy'>1 de los 4 criterios</span>. ¿Qué recomienda la guía sobre el uso de estos sistemas de puntuación, y qué indica aproximadamente el puntaje de este paciente?",
       "options": [
-        "Hacer la prueba rápida de antígeno (RADT) y, si es negativa, respaldarla con cultivo de garganta",
-        "No está indicado buscar estreptococo del grupo A, porque el cuadro sugiere fuertemente un origen viral",
-        "Hacer cultivo de garganta directamente, sin RADT, por ser más sensible",
-        "Iniciar penicilina de forma empírica, sin ninguna prueba, por el dolor de garganta"
+        "La guía recomienda en contra de cualquier sistema de puntuación por falta de evidencia; debe guiarse solo por juicio clínico",
+        "Se sugiere usar un sistema de puntuación clínica para decidir a quién testear; con 1 criterio, la probabilidad de cultivo positivo es de alrededor del 6,5 %",
+        "El puntaje ya es diagnóstico con 1 criterio; debe iniciarse antibiótico empírico sin hacer ninguna prueba",
+        "Los sistemas de puntuación solo sirven en niños; en adultos no hay evidencia que los respalde"
       ],
       "correct": 1,
-      "whyCorrect": "La guía no recomienda de rutina buscar estreptococo del grupo A cuando hay rasgos clínicos y epidemiológicos que sugieren fuertemente un origen viral, como tos, rinorrea, ronquera o úlceras orales; este paciente tiene varios de esos rasgos.",
-      "pearl": "Tos, rinorrea, ronquera o úlceras orales con dolor de garganta: cuadro viral, no se busca estreptococo del grupo A de rutina.",
-      "trap": "Pedir RADT, cultivo o dar antibiótico empírico cuando el cuadro clínico ya sugiere fuertemente un origen viral.",
+      "whyCorrect": "La guía sugiere (recomendación condicional, certeza muy baja de la evidencia) usar un sistema de puntuación clínica para decidir a quién hacer la prueba de estreptococo del grupo A, porque ayuda sobre todo a identificar a los pacientes con baja probabilidad, en quienes la prueba diagnóstica probablemente no aporte. En el estudio en adultos que cita la guía, la probabilidad de un cultivo de garganta positivo fue de 2,5 % sin ningún criterio, 6,5 % con 1 criterio, 15 % con 2, 32 % con 3 y 55,7 % con los 4.",
+      "pearl": "Faringoamigdalitis: se sugiere un sistema de puntuación clínica para decidir a quién testear. Con 1 de 4 criterios, la probabilidad de cultivo positivo es de ~6,5 %.",
+      "trap": "Tratar el puntaje bajo como diagnóstico y dar antibiótico sin prueba, o descartar de entrada el uso de sistemas de puntuación en adultos.",
       "cita": [
         {
-          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
-          "texto": "Testing for GAS pharyngitis usually is not recommended for children or adults with acute pharyngitis with clinical and epidemiological features that strongly suggest a viral etiology (eg, cough, rhinorrhea, hoarseness, and oral ulcers; strong, high)."
+          "donde": "Linder JA, Watson ME, Wessels MR, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.",
+          "texto": "In children and adults with sore throat, we suggest using a clinical scoring system to determine who should be tested for GAS (conditional recommendation, very low certainty of evidence)."
+        },
+        {
+          "donde": "Linder JA, Watson ME, Wessels MR, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.",
+          "texto": "The probability of GAS was 2.5% with no criteria present, 6.5% with 1 criterion, 15% with 2 criteria, 32% with 3 criteria, and 55.7% with 4 criteria."
         }
       ],
-      "verificado": "2026-12-20",
+      "verificado": "2026-12-21",
       "porOpcion": [
-        "No: con rasgos virales francos no está indicado buscar estreptococo del grupo A.",
-        "Correcta: la tos, la rinorrea y la ronquera sugieren fuertemente un origen viral; no se recomienda la búsqueda de rutina.",
-        "No: igual que la RADT, el cultivo tampoco está indicado cuando el cuadro sugiere fuertemente un origen viral.",
-        "No: tratar sin prueba y pese a rasgos virales francos no sigue la recomendación de la guía."
+        "No: la guía sugiere usar un sistema de puntuación clínica; no recomienda en contra de ellos.",
+        "Correcta: la guía sugiere usar un sistema de puntuación; con 1 criterio, la probabilidad de cultivo positivo es de ~6,5 %.",
+        "No: 1 criterio corresponde a baja probabilidad (~6,5 %); no es diagnóstico ni amerita antibiótico sin prueba.",
+        "No: la recomendación de usar un sistema de puntuación aplica tanto a niños como a adultos."
       ]
     },
     {
       "id": "orl-c08",
-      "topic": "Otorrinolaringología · Faringoamigdalitis estreptocócica: prueba rápida de antígeno negativa",
+      "topic": "Otorrinolaringología · Faringoamigdalitis: cuándo igual probar aunque el puntaje clínico sea bajo",
       "difficulty": "basica",
-      "src": "idsa_gasfar12",
-      "vignette": "Niño de 7 años con dolor de garganta, sin tos, rinorrea, ronquera ni úlceras orales. Se le realiza una prueba rápida de antígeno (RADT) para estreptococo del grupo A, que resulta <span class='hy'>negativa</span>. ¿Cuál es el siguiente paso?",
+      "src": "idsa_gasfar25",
+      "vignette": "Adolescente con dolor de garganta y un puntaje clínico bajo (solo 1 de 4 criterios). Convive con una persona a la que <span class='hy'>le diagnosticaron infección por estreptococo del grupo A esta semana</span>. ¿Qué recomienda la guía para este paciente?",
       "options": [
-        "No hacer nada más: una RADT negativa descarta la infección, igual que en los adultos",
-        "Respaldar la RADT negativa con un cultivo de garganta",
-        "Repetir la RADT una segunda vez antes de decidir cualquier otra prueba",
-        "Medir anticuerpos antiestreptocócicos para confirmar o descartar el diagnóstico"
+        "No probar: el puntaje clínico bajo no tiene excepciones en esta guía",
+        "Probar solo si en los próximos días el paciente desarrolla fiebre",
+        "Dar antibiótico empírico sin hacer ninguna prueba, por el contacto reciente",
+        "Considerar fuertemente probar de todas formas: es un paciente de alto riesgo"
       ],
-      "correct": 1,
-      "whyCorrect": "En niños y adolescentes, una RADT negativa debe respaldarse con un cultivo de garganta, porque su sensibilidad es menor que en adultos. Los anticuerpos antiestreptocócicos no sirven para el diagnóstico agudo porque reflejan una infección pasada, no la actual.",
-      "pearl": "RADT negativa en niños y adolescentes: respaldar siempre con cultivo de garganta.",
-      "trap": "Dar por descartada la infección con una sola RADT negativa en un niño, o confirmarla con anticuerpos antiestreptocócicos, que miden infección pasada, no actual.",
+      "correct": 3,
+      "whyCorrect": "La guía señala que los pacientes de alto riesgo deben ser considerados fuertemente para la prueba aunque su puntaje clínico sea bajo. Entre los ejemplos de alto riesgo están la exposición domiciliaria reciente a estreptococo del grupo A (como vivir con alguien recién diagnosticado), un antecedente de fiebre reumática, o signos de una complicación local o sistémica (absceso periamigdalino o retrofaríngeo, escarlatina, síndrome de choque tóxico).",
+      "pearl": "Puntaje clínico bajo no es excusa para no testear en pacientes de alto riesgo: exposición domiciliaria reciente, fiebre reumática previa, o signos de complicación.",
+      "trap": "Aplicar la regla del puntaje bajo de forma rígida, sin considerar la exposición domiciliaria reciente como motivo para igual hacer la prueba.",
       "cita": [
         {
-          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
-          "texto": "In children and adolescents, negative RADT tests should be backed up by a throat culture (strong, high)."
-        },
-        {
-          "donde": "Shulman ST, Bisno AL, Clegg HW, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.",
-          "texto": "Anti-streptococcal antibody titers are not recommended in the routine diagnosis of acute pharyngitis as they reflect past but not current events"
+          "donde": "Linder JA, Watson ME, Wessels MR, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.",
+          "texto": "High-risk individuals should be strongly considered for testing even if their clinical scores are low. Examples of high-risk individuals include those presenting with sore throat who have had household exposure to GAS (eg, living or sleeping in the same indoor shared space as a person diagnosed with GAS infection), a history of a previous rheumatic fever diagnosis, or symptoms or signs suggestive of complicated local or systemic GAS infection (eg, peritonsillar or retropharyngeal abscess, scarlet fever, and/or toxic shock syndrome)."
         }
       ],
-      "verificado": "2026-12-20",
+      "verificado": "2026-12-21",
       "porOpcion": [
-        "No: en niños y adolescentes, una RADT negativa debe respaldarse con cultivo de garganta.",
-        "Correcta: la RADT negativa en un niño se respalda con cultivo de garganta.",
-        "No: la guía indica respaldar con cultivo, no repetir la misma prueba.",
-        "No: los anticuerpos antiestreptocócicos reflejan una infección pasada, no la actual; no sirven para el diagnóstico agudo."
+        "No: la guía señala excepciones de alto riesgo en las que igual se debe considerar fuertemente la prueba.",
+        "No: la indicación de probar en un paciente de alto riesgo no depende de que aparezca fiebre después.",
+        "No: el contacto reciente es motivo para probar, no para tratar sin ninguna prueba.",
+        "Correcta: la exposición domiciliaria reciente a estreptococo del grupo A es un ejemplo de alto riesgo que amerita probar aunque el puntaje sea bajo."
       ]
     }
   ],
