@@ -3460,6 +3460,250 @@ MP_CONTENIDO.agregar({
         "No: destruye el tejido y no permite confirmar curación.",
         "Correcta: cura y permite estudiar la pieza completa."
       ]
+    },
+    {
+      "id": "cir-c118",
+      "topic": "Perioperatorio · Prueba de esfuerzo preoperatoria",
+      "difficulty": "residencia",
+      "src": "aha_periop24",
+      "vignette": "Mujer de 63 años, hipertensa controlada, programada para colecistectomía electiva. No tiene síntomas cardiacos y <span class='hy'>sube tres pisos sin detenerse</span>. El electrocardiograma no muestra cambios nuevos. ¿Qué conducta es la adecuada antes de la cirugía?",
+      "options": [
+        "Solicitar una prueba de esfuerzo con imagen",
+        "Operar sin solicitar pruebas de esfuerzo",
+        "Solicitar coronariografía por la hipertensión",
+        "Aplazar la cirugía tres meses y reevaluar"
+      ],
+      "correct": 1,
+      "whyCorrect": "Con capacidad funcional adecuada no debe hacerse prueba de esfuerzo de rutina antes de la cirugía, porque el beneficio de revascularizar antes de operar es limitado.",
+      "pearl": "Pregunte primero por la capacidad funcional: si es adecuada, no pida estrés de rutina.",
+      "trap": "Pedir estudios cardiacos a todo paciente mayor con hipertensión.",
+      "cita": [
+        {
+          "donde": "Recomendaciones sobre pruebas de esfuerzo",
+          "texto": "routine preoperative stress testing should not be performed in patients with adequate functional capacity"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: no cambiaría la conducta en una paciente con buena capacidad funcional.",
+        "Correcta: su capacidad funcional es adecuada.",
+        "No: no hay síntomas ni indicación coronaria.",
+        "No: retrasa la cirugía sin beneficio."
+      ]
+    },
+    {
+      "id": "cir-c119",
+      "topic": "Perioperatorio · Cirugía electiva después de un stent",
+      "difficulty": "residencia",
+      "src": "aha_periop24",
+      "vignette": "Hombre de 58 años que consulta para hernioplastia inguinal electiva, sin signos de encarcelación. Hace <span class='hy'>5 meses tuvo un síndrome coronario agudo tratado con stent medicado</span> y recibe doble antiagregación. ¿Cuándo programar la cirugía?",
+      "options": [
+        "Programarla ya, suspendiendo ambos antiagregantes",
+        "Programarla al completar 30 días sin aspirina",
+        "Aplazarla hasta completar al menos 12 meses",
+        "Operar ahora y suspender el inhibidor de P2Y12"
+      ],
+      "correct": 2,
+      "whyCorrect": "Tras una angioplastia con stent medicado hecha por síndrome coronario agudo, la cirugía no cardiaca electiva debe aplazarse al menos 12 meses.",
+      "pearl": "Stent medicado por síndrome coronario agudo: lo electivo espera 12 meses.",
+      "trap": "Operar lo electivo suspendiendo antiagregantes antes de tiempo.",
+      "cita": [
+        {
+          "donde": "Recomendaciones sobre momento de la cirugía tras angioplastia",
+          "texto": "In patients with DES-PCI performed for ACS, elective NCS should be delayed ≥12 months after PCI"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: expone a trombosis del stent.",
+        "No: 30 días es el mínimo absoluto, no el plazo tras un síndrome coronario agudo.",
+        "Correcta: la hernia puede esperar y el riesgo trombótico no.",
+        "No: interrumpe antes de tiempo la doble antiagregación."
+      ]
+    },
+    {
+      "id": "cir-c120",
+      "topic": "Perioperatorio · Fiebre posoperatoria temprana",
+      "difficulty": "residencia",
+      "src": "sp_fiebre26",
+      "vignette": "Mujer de 45 años en el <span class='hy'>primer día posoperatorio</span> de una hernioplastia limpia electiva. Tiene 38,1 °C, frecuencia cardiaca de 84, presión normal, herida sin cambios y sin otros síntomas. ¿Qué conducta es la más adecuada?",
+      "options": [
+        "Hemocultivos, radiografía y urocultivo de inmediato",
+        "Antibiótico de amplio espectro de forma empírica",
+        "Tomografía abdominal para descartar un absceso",
+        "Vigilancia clínica, sin estudios extensos por ahora"
+      ],
+      "correct": 3,
+      "whyCorrect": "En los primeros 2 días la fiebre suele esperarse y por lo general no requiere estudios extensos, pero hay que vigilar la aparición de signos clínicos.",
+      "pearl": "Fiebre en las primeras 48 horas y paciente estable: examine y vigile.",
+      "trap": "Pedir un paquete completo de estudios ante cualquier fiebre temprana.",
+      "cita": [
+        {
+          "donde": "Etiología, según el momento de aparición",
+          "texto": "During the first 2 postoperative days, this response is generally anticipated and typically does not require extensive diagnostic evaluation, although patients should be monitored carefully for evolving clinical signs"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: bajo rendimiento en este momento y sin foco.",
+        "No: no hay infección sospechada.",
+        "No: no hubo apertura de cavidad ni hay síntomas.",
+        "Correcta: respuesta inflamatoria esperable y sin signos de alarma."
+      ]
+    },
+    {
+      "id": "cir-c121",
+      "topic": "Perioperatorio · Fiebre posoperatoria tardía",
+      "difficulty": "residencia",
+      "src": "sp_fiebre26",
+      "vignette": "Hombre de 67 años, <span class='hy'>sexto día posoperatorio</span> de una laparotomía. Estuvo afebril hasta hoy, cuando presenta 38,6 °C. ¿Cómo debe interpretarse esta fiebre?",
+      "options": [
+        "Probable infección: buscar el foco",
+        "Respuesta inflamatoria normal al trauma",
+        "Reacción esperable a la anestesia general",
+        "Atelectasia propia de las primeras horas"
+      ],
+      "correct": 0,
+      "whyCorrect": "A medida que pasan los días del posoperatorio aumenta la probabilidad de causas infecciosas: infección del sitio operatorio, neumonía, infección urinaria, abscesos e infección asociada a catéter. También hay causas no infecciosas, como trombosis y embolia pulmonar.",
+      "pearl": "El día en que aparece la fiebre ordena el diagnóstico diferencial.",
+      "trap": "Atribuir a la inflamación una fiebre que aparece tarde.",
+      "cita": [
+        {
+          "donde": "Etiología, según el momento de aparición",
+          "texto": "As the postoperative interval increases, the likelihood of infectious causes rises"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "Correcta: es una fiebre tardía y nueva.",
+        "No: eso explica la fiebre de las primeras 48 horas.",
+        "No: no aparece varios días después.",
+        "No: la atelectasia se asocia a los primeros días."
+      ]
+    },
+    {
+      "id": "cir-c122",
+      "topic": "Perioperatorio · Sospecha de fuga anastomótica",
+      "difficulty": "residencia",
+      "src": "hernandez_fuga21",
+      "vignette": "Hombre de 70 años, quinto día tras una hemicolectomía derecha con anastomosis. Presenta <span class='hy'>dolor abdominal creciente, taquicardia, fiebre e íleo</span>. Está hemodinámicamente estable. ¿Cuál es el estudio de elección?",
+      "options": [
+        "Radiografía simple de abdomen de pie y acostado",
+        "Tomografía de abdomen y pelvis con contraste",
+        "Colonoscopia para revisar la anastomosis",
+        "Ecografía abdominal a la cabecera"
+      ],
+      "correct": 1,
+      "whyCorrect": "La tomografía de abdomen y pelvis es la modalidad de elección ante la sospecha de fuga en el posoperatorio inmediato. El aire y las colecciones alrededor de la anastomosis deben alertar; la extravasación de contraste es el signo más específico.",
+      "pearl": "Dolor, taquicardia, fiebre e íleo tras una anastomosis: piense en fuga y pida tomografía.",
+      "trap": "Atribuir el cuadro a íleo y esperar.",
+      "cita": [
+        {
+          "donde": "Diagnóstico radiológico",
+          "texto": "CT of the abdomen and pelvis has become the imaging modality of choice for suspected leaks in the immediate postoperative period"
+        },
+        {
+          "donde": "Diagnóstico clínico",
+          "texto": "increasing abdominal pain, tachycardia, fever, tachypnea, and ileus"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: no detecta colecciones ni el sitio de la fuga.",
+        "Correcta: muestra colecciones, gas y extravasación, y permite guiar un drenaje.",
+        "No: la insuflación puede agravar el defecto y no ve colecciones.",
+        "No: el gas intestinal limita mucho la evaluación."
+      ]
+    },
+    {
+      "id": "cir-c123",
+      "topic": "Perioperatorio · Proteína C reactiva y fuga anastomótica",
+      "difficulty": "residencia",
+      "src": "hernandez_fuga21",
+      "vignette": "Mujer de 61 años, cuarto día tras una colectomía electiva. Está sin dolor, tolera la vía oral y quiere irse a casa. El equipo mide proteína C reactiva y procalcitonina. <span class='hy'>¿Para qué sirven sobre todo</span> en este momento?",
+      "options": [
+        "Para confirmar por sí solas que hay una fuga",
+        "Para localizar el sitio de la anastomosis afectada",
+        "Para descartar una fuga con alta certeza",
+        "Para decidir reoperar sin necesidad de imagen"
+      ],
+      "correct": 2,
+      "whyCorrect": "Su principal valor es descartar la fuga anastomótica con alta certeza en los primeros 5 días, sobre todo si se usan juntas. Si están elevadas apoyan el diagnóstico, pero no bastan sin el cuadro clínico.",
+      "pearl": "PCR y procalcitonina bajas apoyan el alta; altas obligan a mirar al paciente y a la imagen.",
+      "trap": "Tratar un biomarcador elevado como diagnóstico.",
+      "cita": [
+        {
+          "donde": "Biomarcadores en el diagnóstico de fuga",
+          "texto": "the value of these tests lies in their ability to rule out AL with a high degree of certainty within the first 5 PODs"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: se elevan con cualquier inflamación o infección.",
+        "No: un marcador en sangre no localiza nada.",
+        "Correcta: tienen buen rendimiento para descartar.",
+        "No: la decisión exige clínica e imagen."
+      ]
+    },
+    {
+      "id": "cir-c124",
+      "topic": "Perioperatorio · Evisceración",
+      "difficulty": "residencia",
+      "src": "sp_dehisc26",
+      "vignette": "Hombre de 72 años, séptimo día tras una laparotomía de urgencia. Después de toser sale líquido abundante y se observan <span class='hy'>asas intestinales por la herida</span>. ¿Cuál es la conducta inmediata?",
+      "options": [
+        "Reintroducir las asas y suturar la piel en la cama",
+        "Colocar faja abdominal y observar en la sala",
+        "Pedir tomografía antes de decidir la conducta",
+        "Cubrir con gasas salinas tibias y llevar a cirugía"
+      ],
+      "correct": 3,
+      "whyCorrect": "Ante una evisceración se cubre el intestino con gasas humedecidas en solución salina tibia y se prepara la exploración abdominal urgente para reintroducir las asas y cerrar.",
+      "pearl": "Evisceración: cubrir, hidratar y quirófano.",
+      "trap": "Intentar resolverla en la cama o retrasar con imágenes.",
+      "cita": [
+        {
+          "donde": "Tratamiento",
+          "texto": "the bowel should be wrapped in gauze moistened with warm saline to prevent fluid losses, and the patient should be prepared for emergent abdominal exploration"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: no corrige la falla de la fascia y puede lesionar las asas.",
+        "No: es una urgencia quirúrgica.",
+        "No: el diagnóstico ya es visible.",
+        "Correcta: protege el intestino y repara la causa."
+      ]
+    },
+    {
+      "id": "cir-c125",
+      "topic": "Perioperatorio · Cierre de la laparotomía mediana",
+      "difficulty": "residencia",
+      "src": "ehs_ahs22",
+      "vignette": "Al terminar una colectomía electiva por laparotomía mediana, el cirujano quiere <span class='hy'>reducir el riesgo de hernia incisional</span>. ¿Qué técnica de cierre de la fascia se sugiere?",
+      "options": [
+        "Sutura continua de puntadas pequeñas y absorción lenta",
+        "Sutura continua de puntadas grandes y absorción rápida",
+        "Puntos separados con seda, en un solo plano total",
+        "Puntos de retención en masa sin cierre de fascia"
+      ],
+      "correct": 0,
+      "whyCorrect": "Para el cierre electivo de la línea media se sugiere sutura continua con puntadas pequeñas y material de absorción lenta. Es una recomendación débil.",
+      "pearl": "Línea media electiva: continua, puntadas pequeñas, absorción lenta.",
+      "trap": "Creer que puntadas grandes dan un cierre más fuerte.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre técnica de cierre",
+          "texto": "A continuous small-bites suturing technique with a slowly absorbable suture is suggested for closure of elective midline incisions"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "Correcta: es la técnica sugerida.",
+        "No: ni las puntadas grandes ni la absorción rápida son lo sugerido.",
+        "No: material no absorbible y técnica que no se recomienda para este cierre.",
+        "No: la fascia es la capa que evita la hernia."
+      ]
     }
   ],
   "fichas": [
