@@ -130,7 +130,7 @@ MP_CONTENIDO.agregar({
       "id": 25,
       "topic": "Hemorragia del 3er trimestre",
       "difficulty": "residencia",
-      "src": "rcog_pp",
+      "src": "sp_previa",
       "vignette": "Gestante de 32 semanas con <span class='hy'>sangrado vaginal rojo rutilante, indoloro</span>, que empezó en reposo. Útero blando, sin contracciones, FCF 145 lpm. Signos vitales normales. ¿Qué NO debe hacerse hasta tener el diagnóstico por imagen?",
       "options": [
         "Tacto vaginal",
@@ -142,7 +142,27 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "Un sangrado indoloro, rojo brillante y con útero relajado sugiere placenta previa. El tacto vaginal puede desencadenar una hemorragia masiva y está contraindicado hasta descartarla por ecografía.",
       "pearl": "Placenta previa: indolora, útero blando. DPPNI: dolorosa, útero hipertónico, sufrimiento fetal, a menudo con HTA o trauma.",
       "trap": "Hacer tacto vaginal de rutina ante cualquier sangrado del tercer trimestre.",
-      "estado": "pendiente"
+      "cita": [
+        {
+          "donde": "StatPearls, Placenta Previa (NBK539818)",
+          "texto": "Digital cervical examination should be avoided until placenta previa has been excluded by ultrasonography because cervical manipulation may precipitate severe hemorrhage."
+        },
+        {
+          "donde": "StatPearls, Placenta Previa (NBK539818)",
+          "texto": "Transvaginal ultrasonography is the diagnostic gold standard and is safe in patients with suspected placenta previa."
+        },
+        {
+          "donde": "StatPearls, Placenta Previa (NBK539818), History and Physical",
+          "texto": "The classic presentation is a sudden episode of bright red vaginal bleeding, often referred to as a \"sentinel bleed\", occurring without preceding pain or contractions."
+        }
+      ],
+      "porOpcion": [
+        "Correcta: la manipulación del cérvix puede desencadenar una hemorragia grave si hay placenta previa.",
+        "No: la ecografía es justamente lo que permite ubicar la placenta y no está contraindicada.",
+        "No: vigilar la frecuencia fetal es parte del manejo de cualquier sangrado del tercer trimestre.",
+        "No: asegurar un acceso venoso y medir el hemograma prepara ante una hemorragia mayor."
+      ],
+      "verificado": "2026-12-23"
     },
     {
       "id": "gin-c01",
@@ -2675,10 +2695,20 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 40,
-      "src": "rcog_pp",
+      "src": "sp_previa",
       "front": "Placenta previa vs DPPNI",
       "back": "Previa: indolora, útero blando · DPPNI: dolor + hipertonía",
-      "estado": "pendiente"
+      "cita": [
+        {
+          "donde": "StatPearls, Placenta Previa (NBK539818), Differential Diagnosis",
+          "texto": "Placenta previa classically presents with painless, bright red vaginal bleeding, whereas placental abruption more commonly presents with vaginal bleeding accompanied by abdominal pain, contractions, uterine tenderness, uterine hypertonicity, and nonreassuring fetal heart rate patterns."
+        },
+        {
+          "donde": "StatPearls, Placental Abruption (NBK482335), Differential Diagnosis",
+          "texto": "The uterine tone is firm and board-like in placental abruption and soft and relaxed in placenta previa."
+        }
+      ],
+      "verificado": "2026-12-23"
     },
     {
       "id": 41,
