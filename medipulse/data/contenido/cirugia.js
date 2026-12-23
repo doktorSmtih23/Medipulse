@@ -2635,7 +2635,7 @@ MP_CONTENIDO.agregar({
           "texto": "We suggest using risk stratification scores based on clinical and laboratory findings (AIR score, AAS, and PAS) to identify patients at low probability for acute appendicitis and to guide the need for further imaging or observation."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: con probabilidad baja operar sin estudio aumenta las apendicectomías negativas.",
         "Correcta: la escala identifica baja probabilidad y guía observación o imagen.",
@@ -2665,7 +2665,7 @@ MP_CONTENIDO.agregar({
           "texto": "We suggest using a short course of postoperative antibiotics (2-3 days) instead of a longer course (5-7 days) after adequate source control in adult patients with complicated acute appendicitis submitted to laparoscopic appendectomy."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: suspender de entrada es la conducta de la apendicitis no complicada.",
         "No: un esquema tan prolongado no aporta con el foco controlado.",
@@ -2695,7 +2695,7 @@ MP_CONTENIDO.agregar({
           "texto": "We suggest the use of antibiotics as an alternative to appendectomy for the treatment of uncomplicated appendicitis in adult patients, provided there is appropriate clinical monitoring and shared decision-making."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: hay alternativa en casos seleccionados con apendicitis no complicada.",
         "No: el manejo no operatorio se basa en antibiótico, no solo en analgesia.",
@@ -2725,7 +2725,7 @@ MP_CONTENIDO.agregar({
           "texto": "follow-up strategies are essential after nonoperative management of complicated appendicitis with abscess to detect neoplasms."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: la mejoría clínica no descarta un tumor del apéndice o del ciego.",
         "No: repetir antibióticos sin indicación no previene ni estudia nada.",
@@ -2759,7 +2759,7 @@ MP_CONTENIDO.agregar({
           "texto": "Patients with generalized peritonitis, signs of strangulation or with other evidence of clinical deterioration due to SBO should undergo timely surgical exploration"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: estable y sin signos de alarma, se empieza sin cirugía.",
         "No: el grado de obstrucción por sí solo no obliga a operar.",
@@ -2793,7 +2793,7 @@ MP_CONTENIDO.agregar({
           "texto": "If no progression of contrast in ~3-5 days despite clinical stability, then proceed to surgery"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: la dieta se avanza cuando el contraste llega al colon.",
         "No: nada indica que se haya resuelto la obstrucción.",
@@ -2827,7 +2827,7 @@ MP_CONTENIDO.agregar({
           "texto": "Immediate surgery is indicated for those that develop peritonitis, signs of bowel ischemia or clinical deterioration"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: esperar varios días permite que progrese la necrosis.",
         "No: el contraste se usa cuando no hay indicación de cirugía.",
@@ -2861,7 +2861,7 @@ MP_CONTENIDO.agregar({
           "texto": "CT findings of moderate small bowel distension, should not be seen as strict contraindications for a laparoscopic approach"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: estable, banda única y distensión moderada.",
         "No: la inestabilidad y la sepsis grave desaconsejan la laparoscopia.",
@@ -2895,7 +2895,7 @@ MP_CONTENIDO.agregar({
           "texto": "With a positive upright x-ray and enough clinical suspicion, a CT scan is not always necessary"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: es el estudio más preciso cuando la radiografía no aclara.",
         "No: tiene menor rendimiento para aire libre y sitio de perforación.",
@@ -2929,7 +2929,7 @@ MP_CONTENIDO.agregar({
           "texto": "the use of vagotomy has become exceptionally limited"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: deja la perforación abierta.",
         "No: la resección no es necesaria en una perforación pequeña.",
@@ -2963,7 +2963,7 @@ MP_CONTENIDO.agregar({
           "texto": "Other modalities such as triple tube drainage may be the safest and most appropriate operation for these patients"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: es un procedimiento largo y de alto riesgo en este contexto.",
         "No: un cierre a tensión sobre tejido friable se fuga.",
@@ -2993,7 +2993,7 @@ MP_CONTENIDO.agregar({
           "texto": "Initial management will always consist of fluid resuscitation, nasogastric decompression, acid suppression, and empiric antibiotic therapy to cover foregut enteric flora"
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: completa el manejo inicial.",
         "No: el antifúngico solo no cubre la flora bacteriana.",
@@ -3023,7 +3023,7 @@ MP_CONTENIDO.agregar({
           "texto": "A single measurement of a biomarker such as lactate or D dimer to confirm or rule out the diagnosis in patients with a clinical suspicion of acute mesenteric ischaemia is not recommended."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: un valor normal aislado no excluye el diagnóstico.",
         "Correcta: la sospecha clínica obliga a continuar el estudio.",
@@ -3053,7 +3053,7 @@ MP_CONTENIDO.agregar({
           "texto": "is recommended in patients suspected of acute mesenteric ischaemia, regardless of renal function."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: el retraso aumenta la necrosis intestinal.",
         "No: sin contraste no se evalúan los vasos mesentéricos.",
@@ -3087,7 +3087,7 @@ MP_CONTENIDO.agregar({
           "texto": "Revascularisation first before bowel resection should be considered in patients with acute mesenteric ischaemia."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: anticoagular sin revascularizar deja el intestino isquémico.",
         "No: el orden preferido es revascularizar antes de resecar.",
@@ -3117,7 +3117,7 @@ MP_CONTENIDO.agregar({
           "texto": "Resection without primary reconstruction and second look laparotomy for definitive treatment should be considered in patients undergoing acute mesenteric revascularisation who need bowel resection."
         }
       ],
-      "verificado": "2026-12-24",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: la anastomosis en intestino dudoso tiene riesgo de fuga.",
         "Correcta: resección sin reconstrucción y segunda mirada.",
