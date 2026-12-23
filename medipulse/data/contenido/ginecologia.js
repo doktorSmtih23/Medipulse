@@ -2141,20 +2141,20 @@ MP_CONTENIDO.agregar({
       "trap": "Posponer el tamizaje de acretismo placentario hasta que aparezca sangrado o hasta el tercer trimestre, en vez de iniciarlo desde el hallazgo en la ecografía morfológica.",
       "cita": [
         {
-          "donde": "Screening and diagnosis of placenta accreta spectrum",
-          "texto": "Women with a history of previous caesarean section seen to have an anterior low-lying placenta or placenta praevia at the routine fetal anomaly scan should be specifically screened for placenta accreta spectrum."
+          "donde": "RCOG Green-top Guideline 27a, 5.ª edición: resumen sobre acretismo",
+          "texto": "Women at high risk of placenta accreta spectrum (PAS) at birth (previous history of caesarean birth presenting with an anterior low-lying placenta or placenta praevia) should be identified at the first antenatal appointment and provided with a care plan including screening for ultrasound signs associated with PAS at the 18+0–20+6 weeks FAS ultrasound examination."
         },
         {
-          "donde": "Screening and diagnosis of placenta accreta spectrum",
-          "texto": "Clinicians should be aware that the diagnostic value of MRI and ultrasound imaging in detecting placenta accreta spectrum is similar when performed by experts."
+          "donde": "RCOG Green-top Guideline 27a, 5.ª edición: resumen sobre acretismo",
+          "texto": "Where ultrasound imaging expertise, including transvaginal scan, is available, routine MRI is not recommended in the evaluation of women with a high probability of PAS at birth."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "No: el tamizaje se inicia con el hallazgo ecográfico y el antecedente de cesárea, sin esperar al sangrado.",
-        "Correcta: cesárea previa con placenta anterior baja o previa en la ecografía del segundo trimestre obliga a un tamizaje específico de acretismo placentario.",
-        "No: el tamizaje no se difiere al tercer trimestre tardío; se inicia desde el hallazgo en la ecografía morfológica.",
-        "No: la resonancia y la ecografía tienen un valor diagnóstico similar cuando las realizan expertos; no se indica la resonancia de rutina en lugar de la ecografía."
+        "Correcta: cesárea previa con placenta anterior baja o previa obliga a buscar signos de acretismo en la ecografía morfológica.",
+        "No: el tamizaje no se difiere al tercer trimestre tardío.",
+        "No: con ecografía experta disponible no se recomienda la resonancia de rutina."
       ]
     },
     {
