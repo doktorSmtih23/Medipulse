@@ -3124,6 +3124,342 @@ MP_CONTENIDO.agregar({
         "No: resecar de más puede causar intestino corto.",
         "No: el tejido necrótico debe retirarse."
       ]
+    },
+    {
+      "id": "cir-c108",
+      "topic": "Colon · Cáncer T1 resecado por endoscopia",
+      "difficulty": "residencia",
+      "src": "jsccr_colon24",
+      "vignette": "Hombre de 62 años a quien se resecó en bloque por colonoscopia un pólipo de colon sigmoide. La patología informa adenocarcinoma que invade la submucosa 1.800 µm, con márgenes libres, pero con <span class='hy'>invasión linfovascular</span>. Tiene buen estado funcional. ¿Qué conducta es la más adecuada?",
+      "options": [
+        "Vigilancia con colonoscopia, porque los márgenes están libres",
+        "Repetir la resección endoscópica sobre la cicatriz",
+        "Resección intestinal adicional con disección ganglionar",
+        "Quimioterapia adyuvante con oxaliplatino sin cirugía"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el carcinoma T1 la invasión linfovascular es un factor de riesgo de metástasis ganglionar, igual que la invasión submucosa profunda, la histología poco diferenciada y la gemación tumoral. El margen libre no informa sobre los ganglios.",
+      "pearl": "T1 resecado: mire profundidad, grado, gemación y linfovascular, no solo el margen.",
+      "trap": "Darse por satisfecho con márgenes libres.",
+      "cita": [
+        {
+          "donde": "Pregunta clínica sobre tratamiento adicional tras resección endoscópica",
+          "texto": "Risk factors for regional lymph-node metastasis in pT1 cancer include the depth of submucosal invasion"
+        },
+        {
+          "donde": "Pregunta clínica sobre tratamiento adicional tras resección endoscópica",
+          "texto": "additional bowel resection should be considered when submucosal invasion is 2,000 μm or greater, even if other risk factors for lymph-node metastasis are negative"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: el margen libre no descarta metástasis en ganglios.",
+        "No: la endoscopia no trata los ganglios.",
+        "Correcta: con factores de riesgo ganglionar se completa la cirugía.",
+        "No: la quimioterapia no reemplaza la resección ganglionar."
+      ]
+    },
+    {
+      "id": "cir-c109",
+      "topic": "Colon · Extensión de la linfadenectomía en T1",
+      "difficulty": "residencia",
+      "src": "jsccr_colon24",
+      "vignette": "Mujer de 58 años con un cáncer de colon <span class='hy'>clínicamente T1 con invasión profunda</span>, sin adenopatías ni metástasis, que no es candidata a resección endoscópica. ¿Qué disección ganglionar es necesaria?",
+      "options": [
+        "Sin disección ganglionar (D0)",
+        "Disección D2",
+        "Solo ganglios pericólicos (D1)",
+        "Disección D3 extendida a ganglios paraaórticos"
+      ],
+      "correct": 1,
+      "whyCorrect": "Para el cáncer pT1 es necesaria la disección D2, porque cerca del 10 % tiene metástasis ganglionar y alrededor del 2 % compromete ganglios intermedios.",
+      "pearl": "pTis: D0 posible. pT1: D2. cT2: al menos D2.",
+      "trap": "Creer que un tumor temprano no necesita linfadenectomía.",
+      "cita": [
+        {
+          "donde": "Estrategia quirúrgica, estadios 0 a III",
+          "texto": "D2 dissection is necessary for pT1 cancer, because the incidence of lymph-node metastasis is approximately 10%"
+        },
+        {
+          "donde": "Estrategia quirúrgica, estadios 0 a III",
+          "texto": "Lymph-node dissection is unnecessary for pTis cancer (D0)"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: D0 es para el carcinoma in situ (pTis).",
+        "Correcta: cubre ganglios pericólicos e intermedios.",
+        "No: deja sin tratar los ganglios intermedios.",
+        "No: los paraaórticos no hacen parte de la disección estándar."
+      ]
+    },
+    {
+      "id": "cir-c110",
+      "topic": "Colon · Márgenes de la resección",
+      "difficulty": "residencia",
+      "src": "jsccr_colon24",
+      "vignette": "Se programa colectomía por un adenocarcinoma de colon ascendente sin metástasis. Un residente pregunta hasta dónde suele extenderse la metástasis en <span class='hy'>ganglios pericólicos</span> desde el borde del tumor. ¿Cuál respuesta es la correcta?",
+      "options": [
+        "Es rara a más de 2 cm del borde del tumor",
+        "Es frecuente hasta 20 cm, en ambas direcciones",
+        "Depende sobre todo de cuál sea la arteria nutricia",
+        "Es rara a más de 10 cm del borde del tumor"
+      ],
+      "correct": 3,
+      "whyCorrect": "En una cohorte prospectiva de 2.996 resecciones de colon en estadios I a III, solo 4 casos (0,1 %) tenían metástasis pericólicas a más de 10 cm del tumor.",
+      "pearl": "Colon: la regla de los 10 cm. El margen distal corto es propio del recto.",
+      "trap": "Trasladar al colon los márgenes distales del recto.",
+      "cita": [
+        {
+          "donde": "Márgenes de resección",
+          "texto": "metastasis of the pericolic lymph nodes more than 10 cm away from the tumor edge is rare"
+        },
+        {
+          "donde": "Márgenes de resección",
+          "texto": "only four cases (0.1%) had metastasis to pericolic lymph nodes located more than 10 cm away from the tumor edge"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: distancias tan cortas se manejan en el margen distal del recto.",
+        "No: a esa distancia casi no se encuentran metástasis.",
+        "No: el estudio no halló diferencias según la arteria nutricia.",
+        "Correcta: más allá de 10 cm es excepcional."
+      ]
+    },
+    {
+      "id": "cir-c111",
+      "topic": "Colon · Adyuvancia en estadio III",
+      "difficulty": "residencia",
+      "src": "jsccr_colon24",
+      "vignette": "Hombre de 55 años operado de cáncer de colon, con márgenes libres. La patología es <span class='hy'>pT3 N1 M0</span>. Se recuperó sin complicaciones y tiene buen estado funcional. ¿Qué sigue?",
+      "options": [
+        "Quimioterapia adyuvante con oxaliplatino y una fluoropirimidina",
+        "Vigilancia con antígeno carcinoembrionario, sin más tratamiento",
+        "Radioterapia adyuvante sobre el lecho quirúrgico",
+        "Colectomía total para prevenir un segundo tumor"
+      ],
+      "correct": 0,
+      "whyCorrect": "En el colon estadio III, la combinación con oxaliplatino (CAPOX o FOLFOX) reduce cerca del 20 % el riesgo de recurrencia o muerte frente a 5-fluorouracilo con leucovorina.",
+      "pearl": "Ganglios positivos en colon: adyuvancia con CAPOX o FOLFOX.",
+      "trap": "Quedarse en vigilancia porque la resección fue completa.",
+      "cita": [
+        {
+          "donde": "Pregunta clínica sobre adyuvancia en estadio III",
+          "texto": "a 6-month course of oxaliplatin (OX)-based combination therapy (CAPOX or FOLFOX) reduced the relative risk of recurrence or death by approximately 20%"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "Correcta: estadio III tiene indicación de adyuvancia.",
+        "No: la vigilancia sola deja sin tratar la enfermedad microscópica.",
+        "No: la radioterapia no es la adyuvancia del cáncer de colon.",
+        "No: no hay indicación de resecar más colon."
+      ]
+    },
+    {
+      "id": "cir-c112",
+      "topic": "Recto · Estadificación local",
+      "difficulty": "residencia",
+      "src": "esmo_recto25",
+      "vignette": "Mujer de 64 años con adenocarcinoma de recto medio confirmado por biopsia. Ya tiene colonoscopia completa. ¿Qué estudio es <span class='hy'>obligatorio para definir el tratamiento según el riesgo</span>?",
+      "options": [
+        "Ecografía endorrectal como único estudio local",
+        "Tomografía por emisión de positrones de cuerpo entero",
+        "Resonancia magnética de pelvis",
+        "Radiografía de colon con doble contraste"
+      ],
+      "correct": 2,
+      "whyCorrect": "La resonancia es obligatoria en la estadificación para estratificar el tratamiento según el riesgo: profundidad, ganglios, fascia mesorrectal e invasión vascular extramural. La ecografía endorrectal sirve para distinguir T1 de T2.",
+      "pearl": "Recto: resonancia de pelvis más tomografía de tórax y abdomen.",
+      "trap": "Estadificar el recto igual que el colon, solo con tomografía.",
+      "cita": [
+        {
+          "donde": "Recomendaciones de estadificación",
+          "texto": "MRI is mandatory as part of the staging work-up to stratify for risk-adapted treatment"
+        },
+        {
+          "donde": "Recomendaciones de estadificación",
+          "texto": "ERUS is recommended for T staging of localised tumours (cT1 versus cT2)"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: es útil en tumores muy tempranos, no como único estudio.",
+        "No: no evalúa la fascia mesorrectal.",
+        "Correcta: define las categorías de riesgo.",
+        "No: no estadifica el tumor."
+      ]
+    },
+    {
+      "id": "cir-c113",
+      "topic": "Recto · Respuesta clínica completa",
+      "difficulty": "residencia",
+      "src": "esmo_recto25",
+      "vignette": "Hombre de 59 años con cáncer de recto bajo que recibió tratamiento neoadyuvante total buscando preservar el órgano. La reevaluación muestra <span class='hy'>respuesta clínica completa</span> y desea evitar la cirugía si es seguro hacerlo. ¿Qué conducta se recomienda?",
+      "options": [
+        "Resección abdominoperineal en las siguientes semanas",
+        "Excisión local del sitio donde estaba el tumor",
+        "Biopsias de la cicatriz antes de decidir",
+        "Observar y esperar con controles estrictos"
+      ],
+      "correct": 3,
+      "whyCorrect": "Con respuesta clínica completa y deseo de preservar el órgano se recomienda observar y esperar, con resonancia, endoscopia y tacto rectal cada 3 meses durante los primeros 2 años. Las biopsias no se recomiendan para decidirlo.",
+      "pearl": "Respuesta completa: observar y esperar; si hay recrecimiento, resección de rescate.",
+      "trap": "Operar un tumor que desapareció, o exigir una biopsia negativa.",
+      "cita": [
+        {
+          "donde": "Recomendaciones de observar y esperar",
+          "texto": "For lower or middle third tumours, a watch-and-wait strategy is recommended in patients with cCR when organ preservation is intended"
+        },
+        {
+          "donde": "Recomendaciones de reevaluación",
+          "texto": "In case of a cCR, biopsies cannot be recommended to determine a watch-and-wait approach"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: asume la morbilidad de una cirugía que puede evitarse.",
+        "No: no hay lesión que resecar.",
+        "No: su valor en este escenario no está claro.",
+        "Correcta: preserva la función con vigilancia estrecha."
+      ]
+    },
+    {
+      "id": "cir-c114",
+      "topic": "Recto · Tumor con deficiencia de reparación",
+      "difficulty": "residencia",
+      "src": "esmo_recto25",
+      "vignette": "Mujer de 47 años con adenocarcinoma de recto localmente avanzado. La biopsia muestra <span class='hy'>pérdida de las proteínas de reparación del ADN (dMMR)</span> y no hay metástasis. ¿Cuál es el tratamiento inicial recomendado?",
+      "options": [
+        "Quimiorradioterapia con capecitabina",
+        "Inmunoterapia anti-PD-1 con dostarlimab",
+        "Quimioterapia neoadyuvante con FOLFOX",
+        "Resección del mesorrecto sin tratamiento previo"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el recto localmente avanzado dMMR o con inestabilidad microsatelital alta se recomienda dostarlimab durante 6 meses; la quimioterapia neoadyuvante no se recomienda en estos tumores. La guía aclara que ese uso no está aprobado por la EMA ni la FDA.",
+      "pearl": "Pida estado MMR en la biopsia: cambia el tratamiento del recto.",
+      "trap": "Aplicar el esquema habitual sin mirar el estado MMR.",
+      "cita": [
+        {
+          "donde": "Recomendaciones para tumores dMMR o MSI-H",
+          "texto": "Patients with locally advanced dMMR or MSI-H tumours in the upper, middle or lower third of the rectum should receive dostarlimab for a planned treatment duration of 6 months"
+        },
+        {
+          "donde": "Recomendaciones de quimioterapia neoadyuvante",
+          "texto": "Neoadjuvant ChT cannot be recommended for dMMR and MSI-H tumours"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: es el esquema de los tumores con reparación conservada.",
+        "Correcta: estos tumores responden a la inmunoterapia.",
+        "No: no se recomienda en tumores dMMR.",
+        "No: se opera si el tumor persiste o recurre."
+      ]
+    },
+    {
+      "id": "cir-c115",
+      "topic": "Gástrico · Laparoscopia de estadificación",
+      "difficulty": "residencia",
+      "src": "esmo_gastrico26",
+      "vignette": "Hombre de 66 años con adenocarcinoma gástrico resecable, candidato a quimioterapia perioperatoria. La tomografía de tórax, abdomen y pelvis <span class='hy'>no muestra metástasis</span>. ¿Qué puede añadirse a la estadificación antes de iniciar el tratamiento?",
+      "options": [
+        "Laparoscopia diagnóstica, con o sin lavado peritoneal",
+        "Tomografía por emisión de positrones de forma rutinaria",
+        "Resonancia de cerebro en busca de metástasis",
+        "Biopsia ganglionar abierta por laparotomía"
+      ],
+      "correct": 0,
+      "whyCorrect": "En el cáncer gástrico resecable candidato a quimioterapia perioperatoria puede recomendarse la laparoscopia, con o sin lavado para citología. La tomografía por emisión de positrones no se recomienda de rutina en estómago.",
+      "pearl": "La tomografía puede no ver la siembra peritoneal: mírela con laparoscopia.",
+      "trap": "Pedir PET por inercia, como en el esófago.",
+      "cita": [
+        {
+          "donde": "Recomendaciones de estadificación",
+          "texto": "Diagnostic laparoscopy, with or without peritoneal washings for cytology, can be recommended in patients with resectable gastric cancer who are candidates for perioperative ChT"
+        },
+        {
+          "donde": "Recomendaciones de estadificación",
+          "texto": "is not routinely recommended for gastric cancer"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "Correcta: detecta enfermedad peritoneal oculta.",
+        "No: no se recomienda de rutina en cáncer gástrico.",
+        "No: no hay síntomas que la justifiquen.",
+        "No: es invasiva y no es la vía indicada."
+      ]
+    },
+    {
+      "id": "cir-c116",
+      "topic": "Gástrico · Enfermedad localmente avanzada",
+      "difficulty": "residencia",
+      "src": "esmo_gastrico26",
+      "vignette": "Mujer de 61 años con adenocarcinoma gástrico <span class='hy'>cT3 N1 M0</span>, en buen estado general y apta para quimioterapia intensiva. ¿Cuál es la estrategia estándar?",
+      "options": [
+        "Gastrectomía inicial y quimioterapia solo si recurre",
+        "Quimiorradioterapia definitiva sin cirugía",
+        "FLOT perioperatorio con cirugía radical",
+        "Quimioterapia paliativa hasta la progresión"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el adenocarcinoma gástrico localmente avanzado (cT2 o más, o con ganglios, sin metástasis) el estándar es FLOT perioperatorio con cirugía radical; si está disponible, añadir durvalumab es la opción preferida. La cirugía radical incluye gastrectomía D2 en centros de alto volumen.",
+      "pearl": "cT2 o N+ sin metástasis: quimioterapia antes y después, con gastrectomía D2.",
+      "trap": "Llevar primero a cirugía un tumor localmente avanzado.",
+      "cita": [
+        {
+          "donde": "Recomendaciones para enfermedad localizada",
+          "texto": "For locally advanced (≥cT2 or cN+, M0) GOAC, perioperative FLOT"
+        },
+        {
+          "donde": "Recomendaciones para enfermedad localizada",
+          "texto": "D2 gastrectomy at high-volume centres is recommended for radical gastric cancer surgery"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: se pierde el beneficio del tratamiento preoperatorio.",
+        "No: se reserva para irresecables o no aptos para cirugía.",
+        "Correcta: es el estándar con intención curativa.",
+        "No: la enfermedad es potencialmente curable."
+      ]
+    },
+    {
+      "id": "cir-c117",
+      "topic": "Gástrico · Cáncer temprano y resección endoscópica",
+      "difficulty": "residencia",
+      "src": "esmo_gastrico26",
+      "vignette": "Hombre de 70 años con adenocarcinoma gástrico <span class='hy'>limitado a la mucosa (T1a), bien diferenciado, de 18 mm, sin úlcera</span> ni sospecha de ganglios. ¿Qué tratamiento es el preferido?",
+      "options": [
+        "Gastrectomía subtotal con linfadenectomía D2",
+        "Quimioterapia perioperatoria y luego gastrectomía",
+        "Ablación endoscópica con argón del área afectada",
+        "Disección endoscópica submucosa en bloque"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el estómago la disección submucosa es la técnica preferida para lograr resección en bloque; una resección R0 de un pT1 bien diferenciado sin invasión linfovascular es curativa si la lesión no está ulcerada.",
+      "pearl": "Temprano, diferenciado, sin úlcera: disección submucosa y revisar la patología.",
+      "trap": "Hacer gastrectomía a una lesión curable por endoscopia, o destruirla sin pieza para patología.",
+      "cita": [
+        {
+          "donde": "Resección endoscópica",
+          "texto": "For gastric AC, ESD is the preferred technique in the stomach to enable"
+        },
+        {
+          "donde": "Resección endoscópica",
+          "texto": "R0 resection is curative for pT1 well-differentiated lesions without LVI, regardless of size, if non-ulcerated or ≤3 cm if ulcerated"
+        }
+      ],
+      "verificado": "2026-12-23",
+      "porOpcion": [
+        "No: es sobretratamiento para esta lesión.",
+        "No: la quimioterapia es para enfermedad localmente avanzada.",
+        "No: destruye el tejido y no permite confirmar curación.",
+        "Correcta: cura y permite estudiar la pieza completa."
+      ]
     }
   ],
   "fichas": [
