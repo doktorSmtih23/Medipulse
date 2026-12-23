@@ -75,6 +75,7 @@ const SOURCES = [
   {id:"esc_fa",   t:"Guías ESC 2024 para el manejo de la fibrilación auricular (ESC/EACTS)", r:"European Heart Journal, 2024", y:2024, k:"guideline"},
   {id:"aha_kaw",  t:"Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the AHA", r:"Circulation, 2024", y:2024, k:"guideline"},
   {id:"rcog_pp",  t:"RCOG Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta Spectrum (5.ª edición)", r:"BJOG, 2026;133(10):e93-e128", y:2026, k:"guideline"},
+  {id:"sp_previa",t:"Placenta Previa (StatPearls, NCBI Bookshelf NBK539818)", r:"StatPearls Publishing, actualizado en noviembre de 2026", y:2026, k:"book"},
   {id:"eu_hna",   t:"Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERA-EDTA)", r:"European Journal of Endocrinology, 2014", y:2014, k:"guideline", v:"Antigua, pero sigue siendo la guía europea de referencia"},
   {id:"aha_hta25", t:"2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults (Jones DW et al.)", r:"Circulation, 2025;152:e114–e218", y:2025, k:"guideline"},
   {id:"aha_rcp",  t:"2025 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care", r:"Circulation, 2025", y:2025, k:"guideline"},
