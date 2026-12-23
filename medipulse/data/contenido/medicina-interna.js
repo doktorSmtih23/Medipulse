@@ -5759,7 +5759,7 @@ MP_CONTENIDO.agregar({
       "id": "mi-c153",
       "topic": "Cardiología · RCV y dislipidemia: intensidad de las estatinas",
       "difficulty": "residencia",
-      "src": "aha_chol18",
+      "src": "aha_lip26",
       "vignette": "Un paciente inicia tratamiento con una estatina cuya reducción esperada del LDL-C es <span class='hy'>del 35%</span>. ¿Cómo se clasifica la intensidad de esta estatina?",
       "options": [
         "Intensidad moderada, pues reduce el LDL-C entre 30% y 49%",
@@ -5773,11 +5773,11 @@ MP_CONTENIDO.agregar({
       "trap": "Pensar que la intensidad de la estatina depende del riesgo cardiovascular del paciente, cuando en realidad es una propiedad del fármaco y la dosis, definida por el % de reducción del LDL-C.",
       "cita": [
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Sección 3.1.1",
-          "texto": "High-intensity statin therapy typically lowers LDL-C levels by ≥50%, moderate-intensity statin therapy by 30% to 49%, and low-intensity statin therapy by <30%"
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, estatinas: intensidad",
+          "texto": "High-intensity statin therapy is expected to lower LDL-C levels by ≥50%, moderate-intensity statin therapy by ≥30% to 49%, and low-intensity statin therapy by <30%"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: una reducción del LDL-C del 35% cae en el rango de intensidad moderada (30-49%).",
         "No: la intensidad alta exige una reducción esperada de 50% o más, mayor que el 35% de este caso.",
@@ -5789,75 +5789,75 @@ MP_CONTENIDO.agregar({
       "id": "mi-c154",
       "topic": "Cardiología · RCV y dislipidemia: factores que potencian el riesgo",
       "difficulty": "residencia",
-      "src": "aha_chol18",
-      "vignette": "Una mujer de 45 años, sin diabetes, tiene un riesgo de ASCVD a 10 años del 6% (riesgo «borderline»). <span class='hy'>Tiene antecedente de preeclampsia</span>. ¿Qué papel tiene este antecedente en la decisión de iniciar una estatina?",
+      "src": "aha_lip26",
+      "vignette": "Una mujer de 45 años, sin diabetes ni enfermedad cardiovascular, tiene un riesgo de ASCVD a 10 años del 4% según las ecuaciones PREVENT (riesgo limítrofe). <span class='hy'>Tiene antecedente de preeclampsia</span>. ¿Qué papel tiene este antecedente en la decisión de iniciar una estatina?",
       "options": [
-        "Es un factor que potencia el riesgo y puede favorecer el inicio de una estatina en riesgo borderline",
-        "No tiene ningún papel en la decisión clínica, porque solo cuenta el valor del riesgo calculado a 10 años",
-        "Por sí solo, obliga a iniciar una estatina de alta intensidad sin calcular el riesgo",
-        "Solo es relevante si la paciente también tiene diabetes mellitus"
+        "Permite personalizar el riesgo y puede favorecer el inicio de una estatina",
+        "No tiene ningún papel, porque solo cuenta el riesgo calculado a 10 años",
+        "Por sí solo obliga a iniciar una estatina de alta intensidad de por vida",
+        "Solo es relevante si la paciente desarrolla además diabetes mellitus"
       ],
       "correct": 0,
-      "whyCorrect": "El antecedente de preeclampsia es un factor que potencia el riesgo («risk-enhancing factor»); en riesgo borderline (5-7.5%), estos factores pueden favorecer el inicio de una estatina.",
-      "pearl": "Los factores que potencian el riesgo (preeclampsia, menopausia prematura, enfermedad renal crónica, síndrome metabólico, antecedente familiar de ASCVD prematura, entre otros) inclinan la decisión hacia la estatina en riesgo borderline o intermedio.",
-      "trap": "Ignorar los factores que potencian el riesgo y basar la decisión solo en el porcentaje del riesgo calculado a 10 años.",
+      "whyCorrect": "La preeclampsia es un marcador reproductivo de riesgo. En adultos sin ASCVD es razonable considerarlo para personalizar la estimación del riesgo al decidir si se inicia tratamiento hipolipemiante, además de los cambios en el estilo de vida. El riesgo limítrofe con PREVENT es de 3% a menos de 5%.",
+      "pearl": "Con las ecuaciones PREVENT: bajo <3%, limítrofe 3-<5%, intermedio 5-<10%, alto ≥10%. En riesgo limítrofe, los factores potenciadores y los marcadores reproductivos inclinan la decisión.",
+      "trap": "Usar los cortes de las ecuaciones antiguas (limítrofe 5-7,5%) o ignorar los antecedentes obstétricos.",
       "cita": [
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
-          "texto": "Risk-enhancing factors include family history of premature ASCVD... history of preeclampsia or premature menopause (age <40 years)..."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.3.4 (marcadores reproductivos de riesgo)",
+          "texto": "In adults without ASCVD, consideration of reproductive risk markers, such as early menopause (<45 y old) and history of adverse pregnancy outcomes (gestational hypertension, preeclampsia, gestational diabetes, preterm delivery) is reasonable to personalize ASCVD risk assessment"
         },
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 8",
-          "texto": "Risk-enhancing factors may favor statin therapy in patients at 10-year risk of 5% to 7.5% (borderline risk)."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.3.2 (ecuaciones PREVENT)",
+          "texto": "with categorization as having low (<3%), borderline (3% to <5%), intermediate (5% to <10%), or high (≥10%) risk."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: la preeclampsia es un factor que potencia el riesgo y puede favorecer la estatina en riesgo borderline.",
-        "No: los factores que potencian el riesgo sí influyen en la decisión, especialmente en riesgo borderline o intermedio.",
-        "No: un solo factor que potencia el riesgo no obliga por sí mismo a una estatina de alta intensidad sin calcular el riesgo.",
-        "No: los factores que potencian el riesgo se consideran también en pacientes sin diabetes mellitus."
+        "Correcta: la preeclampsia personaliza la estimación del riesgo y puede favorecer la estatina.",
+        "No: los marcadores reproductivos influyen en la decisión además del porcentaje calculado.",
+        "No: un antecedente aislado no obliga a una estatina de alta intensidad.",
+        "No: la preeclampsia cuenta aunque la paciente no tenga diabetes."
       ]
     },
     {
       "id": "mi-c155",
       "topic": "Cardiología · RCV y dislipidemia: umbrales que activan la estatina sin calcular el riesgo",
       "difficulty": "residencia",
-      "src": "aha_chol18",
+      "src": "aha_lip26",
       "vignette": "Dos personas necesitan decidir sobre iniciar una estatina sin pasar primero por el cálculo del riesgo de ASCVD a 10 años: un hombre de 50 años sin diabetes con LDL-C de 210 mg/dL, y una mujer de 45 años con diabetes mellitus y LDL-C de 95 mg/dL. <span class='hy'>Cada uno activa el tratamiento por un umbral distinto</span>. ¿Cuál de las siguientes combinaciones de conducta es correcta?",
       "options": [
-        "Hombre: estatina de alta intensidad (LDL-C ≥190 mg/dL); mujer: estatina de intensidad moderada (diabetes, LDL-C ≥70 mg/dL)",
-        "Hombre: estatina de intensidad moderada; mujer: estatina de alta intensidad, en ambos casos sin calcular el riesgo antes de iniciar",
-        "Ambos deben iniciar estatina de alta intensidad, por tener alguna anomalía del LDL-C o de la glucosa en sangre",
-        "Ninguno de los dos debe iniciar estatina sin calcular antes el riesgo de ASCVD a 10 años en la consulta"
+        "Hombre: estatina a la máxima intensidad tolerada; mujer: estatina de intensidad moderada",
+        "Hombre: estatina de intensidad moderada; mujer: estatina de alta intensidad con meta estricta",
+        "Ambos: estatina de baja intensidad y ajuste posterior según la tolerancia clínica",
+        "Ninguno: primero debe calcularse en ambos el riesgo de ASCVD a 10 años en consulta"
       ],
       "correct": 0,
-      "whyCorrect": "Con LDL-C ≥190 mg/dL (hipercolesterolemia severa), se inicia estatina de alta intensidad de entrada. En diabetes mellitus con LDL-C ≥70 mg/dL, se inicia estatina de intensidad moderada de entrada. Ninguno de los dos escenarios requiere calcular antes el riesgo de ASCVD a 10 años.",
-      "pearl": "Dos atajos sin calculadora de riesgo: LDL-C ≥190 mg/dL → alta intensidad; diabetes + LDL-C ≥70 mg/dL → intensidad moderada (salvo mayor riesgo dentro de ese grupo, donde se escala a alta intensidad).",
-      "trap": "Pensar que cualquier decisión sobre estatinas exige primero calcular el riesgo de ASCVD a 10 años; estos dos escenarios activan el tratamiento sin pasar por ese paso.",
+      "whyCorrect": "Con LDL-C ≥190 mg/dL (hipercolesterolemia severa) se indica la estatina a la máxima intensidad tolerada. Entre los 40 y 75 años con diabetes y sin ASCVD se indica una estatina de intensidad moderada sin importar el riesgo estimado. En ninguno de los dos casos la decisión depende del cálculo de riesgo.",
+      "pearl": "Sin calculadora: LDL-C ≥190 mg/dL → máxima intensidad tolerada; diabetes entre 40 y 75 años → al menos intensidad moderada (alta si hay múltiples factores de riesgo).",
+      "trap": "Creer que toda decisión sobre estatinas exige calcular primero el riesgo a 10 años.",
       "cita": [
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 4",
-          "texto": "In patients with severe primary hypercholesterolemia (LDL-C level ≥190 mg/dL [=4.9 mmol/L]), without calculating 10-year ASCVD risk, begin high-intensity statin therapy."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.4 (hipercolesterolemia severa)",
+          "texto": "As high-intensity statins provide greater ASCVD risk reduction compared to moderate intensity statins,18 maximally tolerated statin therapy is recommended for such patients."
         },
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
-          "texto": "In patients 40 to 75 years of age with diabetes mellitus and LDL-C ≥70 mg/dL (≥1.8 mmol/L), start moderate-intensity statin therapy without calculating 10-year ASCVD risk."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.5 (diabetes sin ASCVD)",
+          "texto": "In adults 40 to 75 y of age with diabetes and without clinical ASCVD, moderate-intensity statin therapy is indicated to achieve ≥30% to 49% reduction in LDL-C"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: hombre con LDL-C ≥190 mg/dL → alta intensidad; mujer con diabetes y LDL-C ≥70 mg/dL → intensidad moderada; ninguno requiere calcular el riesgo antes.",
-        "No: invierte las intensidades correctas para cada escenario.",
-        "No: el umbral de 190 mg/dL es para hipercolesterolemia severa, y el de diabetes es ≥70 mg/dL; no cualquier anomalía basta por sí sola.",
-        "No: estos dos escenarios son precisamente los que activan el tratamiento sin necesidad de calcular antes el riesgo de ASCVD."
+        "Correcta: LDL-C ≥190 mg/dL pide la máxima intensidad tolerada; diabetes entre 40 y 75 años, al menos intensidad moderada.",
+        "No: invierte las intensidades de los dos escenarios.",
+        "No: la baja intensidad no es el punto de partida en ninguno de los dos.",
+        "No: ambos escenarios indican tratamiento sin depender del cálculo de riesgo."
       ]
     },
     {
       "id": "mi-c157",
       "topic": "Cardiología · RCV y dislipidemia: escalamiento a estatina de alta intensidad en diabetes",
       "difficulty": "residencia",
-      "src": "aha_chol18",
+      "src": "aha_lip26",
       "vignette": "Una mujer de 52 años con diabetes mellitus tiene <span class='hy'>múltiples factores de riesgo cardiovascular adicionales</span>. ¿Qué intensidad de estatina es razonable en este caso?",
       "options": [
         "Una estatina de alta intensidad, con el objetivo de reducir el LDL-C en 50% o más",
@@ -5866,16 +5866,16 @@ MP_CONTENIDO.agregar({
         "Una estatina de baja intensidad, para minimizar el riesgo de efectos adversos"
       ],
       "correct": 0,
-      "whyCorrect": "En pacientes con diabetes mellitus de mayor riesgo, en especial con múltiples factores de riesgo adicionales, es razonable usar una estatina de alta intensidad para reducir el LDL-C en 50% o más.",
-      "pearl": "Diabetes mellitus + múltiples factores de riesgo adicionales (o edad 50-75 años) escala de estatina moderada a alta intensidad, con meta de reducción del LDL-C ≥50%.",
+      "whyCorrect": "En adultos de 40 a 75 años con diabetes y múltiples factores de riesgo de ASCVD es razonable una estatina de alta intensidad para reducir el LDL-C en 50% o más, con meta de LDL-C <70 mg/dL y no-HDL <100 mg/dL.",
+      "pearl": "Diabetes + múltiples factores de riesgo → estatina de alta intensidad, reducción del LDL-C ≥50% y meta <70 mg/dL.",
       "trap": "Mantener la intensidad moderada «por defecto» en diabetes mellitus, sin escalar a alta intensidad cuando hay múltiples factores de riesgo adicionales.",
       "cita": [
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 5",
-          "texto": "In patients with diabetes mellitus at higher risk, especially those with multiple risk factors or those 50 to 75 years of age, it is reasonable to use a high-intensity statin to reduce the LDL-C level by ≥50%."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.5 (diabetes sin ASCVD)",
+          "texto": "In adults 40 to 75 y of age with diabetes who have multiple ASCVD risk factors, it is reasonable to prescribe high-intensity statin therapy to achieve ≥50% reduction in LDL-C and a goal of LDL-C <70 mg/dL"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: con diabetes y múltiples factores de riesgo adicionales, es razonable escalar a estatina de alta intensidad con meta de reducción ≥50%.",
         "No: la intensidad moderada es la conducta de entrada sin otros factores; con múltiples factores adicionales se escala a alta intensidad.",
@@ -5887,157 +5887,161 @@ MP_CONTENIDO.agregar({
       "id": "mi-c158",
       "topic": "Cardiología · RCV y dislipidemia: puntaje de calcio coronario en la decisión de estatina",
       "difficulty": "residencia",
-      "src": "aha_chol18",
+      "src": "aha_lip26",
       "vignette": "Un paciente de riesgo intermedio para ASCVD, en quien la decisión de iniciar una estatina es incierta, se somete a un puntaje de calcio coronario (CAC) que resulta en <span class='hy'>0 (cero)</span>. ¿Qué implica este resultado?",
       "options": [
-        "El tratamiento con estatina puede diferirse o suspenderse, salvo en ciertos grupos de mayor riesgo",
-        "Un CAC de 0 descarta por completo la necesidad de iniciar cualquier estatina, en cualquier paciente, sin excepción alguna",
-        "Un CAC de 0 obliga a iniciar una estatina de alta intensidad de inmediato",
-        "El resultado del CAC no influye en la decisión de iniciar o no una estatina"
+        "Puede diferirse la estatina y repetir el puntaje en unos años si no hay condiciones de mayor riesgo",
+        "Descarta de forma definitiva la estatina en cualquier paciente, sin necesidad de reevaluación",
+        "Obliga a iniciar de inmediato una estatina de alta intensidad y a suspender el seguimiento",
+        "No modifica en nada la decisión, que depende solo del riesgo calculado por las ecuaciones"
       ],
       "correct": 0,
-      "whyCorrect": "Cuando la decisión de iniciar una estatina es incierta, puede medirse el CAC; un resultado de 0 permite diferir o suspender el tratamiento con estatina, salvo en ciertos grupos de mayor riesgo (p. ej., diabetes mellitus, tabaquismo activo o antecedente familiar fuerte).",
-      "pearl": "CAC = 0 → la estatina puede diferirse o suspenderse en la mayoría de los pacientes de riesgo incierto, pero no en todos; hay grupos de excepción.",
-      "trap": "Tratar un CAC de 0 como una regla absoluta que descarta la estatina en cualquier paciente, sin considerar los grupos de excepción que sí la requieren.",
+      "whyCorrect": "En riesgo intermedio (o limítrofe seleccionado), con CAC de 0, preferencia por evitar el fármaco y sin condiciones de mayor riesgo (hipercolesterolemia familiar o LDL-C ≥190 mg/dL, diabetes en mayores de 40 años, tabaquismo activo o fuerte antecedente familiar de ASCVD prematura), es razonable diferir la estatina y repetir el CAC en 3 a 7 años.",
+      "pearl": "CAC = 0 → se puede diferir la estatina y repetir el CAC en 3-7 años, salvo LDL-C ≥190, diabetes, tabaquismo o fuerte historia familiar.",
+      "trap": "Tomar un CAC de 0 como descarte permanente, sin mirar las excepciones ni reevaluar.",
       "cita": [
         {
-          "donde": "2018 AHA/ACC Guideline on the Management of Blood Cholesterol: Executive Summary, Top 10 Take-Home Messages, No. 9",
-          "texto": "if a decision about statin therapy is uncertain, consider measuring CAC... If CAC is zero, treatment with statin therapy may be withheld or delayed, except in certain groups."
+          "donde": "2026 ACC/AHA Guideline on the Management of Dyslipidemia, sección 4.2.3.6 (imagen de aterosclerosis subclínica)",
+          "texto": "if the CAC score is 0 AU and there is preference to avoid LLT and focus on lifestyle management and no higher risk conditions (FH or severe hypercholesterolemia ≥190 mg/dL, diabetes and age >40 y, current cigarette smoking, strong family history of premature ASCVD) are present, it is reasonable to defer therapy and reassess with repeat CAC testing in 3 to 7 y"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: un CAC de 0 permite diferir o suspender la estatina, salvo en ciertos grupos de mayor riesgo.",
-        "No: el CAC de 0 no es una regla absoluta; existen grupos de excepción en los que sí se recomienda la estatina.",
-        "No: un CAC de 0 va en la dirección contraria: permite diferir o suspender la estatina, no iniciarla de inmediato.",
-        "No: el CAC sí influye en la decisión cuando el riesgo calculado deja la conducta incierta."
+        "Correcta: con CAC de 0 y sin condiciones de mayor riesgo se puede diferir y reevaluar.",
+        "No: el descarte no es definitivo ni aplica a todos; hay excepciones y se repite el CAC.",
+        "No: un CAC de 0 no obliga a tratar ni justifica suspender el seguimiento.",
+        "No: el CAC sí modifica la decisión cuando es incierta."
       ]
     },
     {
       "id": "mi-c159",
       "topic": "Hepatología · Hepatitis B crónica: fases de la infección",
       "difficulty": "residencia",
-      "src": "aasld_hbv18",
-      "vignette": "Un paciente con hepatitis B crónica, HBeAg positivo, tiene ALT normal y una carga viral de HBV DNA de <span class='hy'>5 millones de UI/mL</span>. ¿En qué fase de la infección se encuentra?",
+      "src": "aasld_hbv25",
+      "vignette": "Un hombre de 28 años con hepatitis B crónica, HBeAg positivo, tiene ALT persistentemente normal y HBV DNA de <span class='hy'>5 millones de UI/mL</span>. ¿En qué fase de la infección se encuentra?",
       "options": [
-        "Fase inmunotolerante: ALT normal, HBV DNA muy elevada (típicamente >1 millón de UI/mL), HBeAg positivo",
-        "Fase de portador inactivo (HBeAg negativo): ALT normal, HBV DNA baja o indetectable, por debajo de 2,000 UI/mL",
-        "Fase inmunoactiva HBeAg positivo: ALT elevada, HBV DNA ≥20,000 UI/mL, HBeAg positivo",
-        "Fase de reactivación inmune HBeAg negativo: ALT elevada, HBV DNA ≥2,000 UI/mL, HBeAg negativo"
+        "Fase indeterminada o «zona gris»",
+        "Fase inmunotolerante",
+        "Portador inactivo",
+        "Fase inmunoactiva HBeAg positivo"
       ],
       "correct": 0,
-      "whyCorrect": "La combinación de ALT normal con una carga viral muy elevada y HBeAg positivo define la fase inmunotolerante de la hepatitis B crónica, distinta de las fases en que el sistema inmune ya ataca a los hepatocitos infectados.",
-      "pearl": "ALT normal + HBV DNA muy alta + HBeAg positivo = inmunotolerante, no portador inactivo; el portador inactivo tiene HBV DNA baja.",
-      "trap": "Asumir que ALT normal siempre equivale a 'portador inactivo' sin fijarse en el nivel de HBV DNA, que es lo que distingue ambas fases.",
+      "whyCorrect": "La fase inmunotolerante exige HBeAg positivo, ALT normal y HBV DNA de 10 millones de UI/mL o más. Con 5 millones no alcanza ese umbral y tampoco es inmunoactiva (ALT normal), así que es indeterminada.",
+      "pearl": "Inmunotolerante: HBV DNA ≥10⁷ UI/mL con ALT normal. Por debajo, con HBeAg positivo y ALT normal, es fase indeterminada.",
+      "trap": "Usar el umbral antiguo de más de 1 millón de UI/mL para llamar inmunotolerante a este paciente.",
       "cita": [
         {
-          "donde": "AASLD 2018 Hepatitis B Guidance, Table 1 (Phases of chronic HBV infection)",
-          "texto": "Immune tolerant: HBeAg positive, normal ALT, high HBV DNA level (typically >1 million IU/mL)."
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, Table 1 (definiciones)",
+          "texto": "Immune-tolerant CHB: HBeAg-positive, HBV DNA ≥10,000,000 IU/mL and normal ALT (<25 IU/mL in women, <35 IU/mL in men)"
+        },
+        {
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, Table 1 (definiciones)",
+          "texto": "Indeterminate CHB: HBeAg-positive or negative with HBV DNA level and/or ALT level outside those with immune-tolerant, immune active or inactive CHB"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: ALT normal con HBV DNA muy elevada y HBeAg positivo define la fase inmunotolerante.",
-        "No: el portador inactivo tiene HBV DNA baja o indetectable, no millones de UI/mL.",
-        "No: la fase inmunoactiva HBeAg positivo tiene ALT elevada, no normal.",
-        "No: esta fase es HBeAg negativo, pero el caso describe un paciente HBeAg positivo."
+        "Correcta: ALT normal con HBV DNA menor de 10 millones en HBeAg positivo no encaja en ninguna fase definida.",
+        "No: la inmunotolerancia exige HBV DNA de 10 millones de UI/mL o más.",
+        "No: el portador inactivo es HBeAg negativo y con HBV DNA menor de 2.000 UI/mL.",
+        "No: la fase inmunoactiva exige ALT de al menos 2 veces el límite superior."
       ]
     },
     {
       "id": "mi-c160",
       "topic": "Hepatología · Hepatitis B crónica: umbral de enfermedad inmunoactiva HBeAg negativo",
       "difficulty": "residencia",
-      "src": "aasld_hbv16",
+      "src": "aasld_hbv25",
       "vignette": "Un paciente con hepatitis B crónica, HBeAg negativo, tiene ALT 2.5 veces el límite superior normal y HBV DNA de <span class='hy'>3,500 UI/mL</span>. ¿Cumple los criterios de enfermedad inmunoactiva que justifican tratamiento antiviral?",
       "options": [
-        "Sí: ALT >2 veces el LSN y HBV DNA >2,000 UI/mL en HBeAg negativo cumplen el criterio de enfermedad inmunoactiva",
-        "No: en HBeAg negativo se requiere un HBV DNA bastante mayor, de al menos 20,000 UI/mL, igual que en HBeAg positivo",
-        "No: el umbral de ALT para iniciar tratamiento es de 5 veces el LSN, sin importar el estado HBeAg",
-        "Sí, pero solo si además tiene cirrosis demostrada por biopsia o elastografía hepática"
+        "Sí: ALT ≥2 veces el LSN y HBV DNA ≥2.000 UI/mL en HBeAg negativo cumplen el criterio",
+        "No: en HBeAg negativo se requiere un HBV DNA de al menos 20.000 UI/mL, igual que en HBeAg positivo",
+        "No: el umbral de ALT para iniciar tratamiento es de 5 veces el LSN, sin importar el HBeAg",
+        "Sí, pero solo si además tiene cirrosis demostrada por biopsia o por elastografía hepática"
       ],
       "correct": 0,
-      "whyCorrect": "En la hepatitis B crónica HBeAg negativo, el umbral de HBV DNA que define enfermedad inmunoactiva (2,000 UI/mL) es menor que en HBeAg positivo (20,000 UI/mL); junto con ALT >2 veces el LSN, este paciente cumple el criterio.",
+      "whyCorrect": "La fase inmunoactiva HBeAg negativo se define por ALT ≥2 veces el LSN y HBV DNA ≥2.000 UI/mL; en HBeAg positivo el umbral de HBV DNA es 20.000 UI/mL. Este paciente cumple el criterio de tratamiento.",
       "pearl": "El umbral de HBV DNA para enfermedad inmunoactiva es 10 veces menor en HBeAg negativo que en HBeAg positivo (2,000 vs 20,000 UI/mL).",
       "trap": "Aplicar el umbral de HBV DNA de HBeAg positivo (20,000 UI/mL) a un paciente HBeAg negativo, subestimando así la actividad de la enfermedad.",
       "cita": [
         {
-          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (HBeAg-negative chronic hepatitis B)",
-          "texto": "HBeAg-negative chronic hepatitis: HBsAg positive, HBeAg negative... HBV DNA >2,000 IU/mL, ALT persistently or intermittently elevated."
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, Table 1 (definiciones)",
+          "texto": "HBeAg-negative and ALT ≥2xULN and HBV DNA ≥2000 IU/mL"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: en HBeAg negativo, HBV DNA >2,000 UI/mL junto con ALT elevada cumple el criterio de enfermedad inmunoactiva.",
-        "No: ese umbral de 20,000 UI/mL aplica a HBeAg positivo, no a HBeAg negativo.",
-        "No: el umbral habitual de ALT es >2 veces el LSN, no 5 veces, para considerar tratamiento.",
-        "No: la cirrosis no es un requisito para cumplir el criterio de enfermedad inmunoactiva."
+        "Correcta: ALT de 2,5 veces el LSN y 3.500 UI/mL superan ambos umbrales.",
+        "No: 20.000 UI/mL es el umbral de HBeAg positivo.",
+        "No: el umbral de ALT es de 2 veces el LSN.",
+        "No: la cirrosis no es requisito; si existe, se trata sin importar ALT ni HBV DNA."
       ]
     },
     {
       "id": "mi-c161",
       "topic": "Hepatología · Hepatitis B crónica: antivirales preferidos de primera línea",
       "difficulty": "residencia",
-      "src": "aasld_hbv16",
-      "vignette": "Un paciente con hepatitis B crónica inmunoactiva, sin tratamiento antiviral previo, inicia terapia. <span class='hy'>No tiene antecedente de resistencia a lamivudina</span>. ¿Cuáles son las opciones preferidas de primera línea?",
+      "src": "aasld_hbv25",
+      "vignette": "Un paciente con hepatitis B crónica inmunoactiva, sin tratamiento antiviral previo ni comorbilidades, va a iniciar terapia. <span class='hy'>Se busca un análogo de nucleós(t)ido de primera línea</span>. ¿Cuáles son las opciones preferidas?",
       "options": [
-        "Peg-interferón, entecavir o tenofovir",
-        "Lamivudina, adefovir o telbivudina, por ser los antivirales más usados históricamente",
-        "Solo tenofovir alafenamida, reservando los demás antivirales para la segunda línea",
-        "Cualquier antiviral oral disponible, pues todos tienen una barrera de resistencia similar"
+        "Entecavir, tenofovir disoproxil o tenofovir alafenamida",
+        "Lamivudina, adefovir o telbivudina, por su amplio uso",
+        "Solo tenofovir alafenamida; los demás son de segunda línea",
+        "Cualquier análogo oral, pues su resistencia es similar"
       ],
       "correct": 0,
-      "whyCorrect": "Los antivirales preferidos para el tratamiento inicial de la hepatitis B crónica son el peginterferón y los agentes orales con alta barrera de resistencia (entecavir y tenofovir); lamivudina, adefovir y telbivudina tienen baja barrera de resistencia y no son preferidos.",
-      "pearl": "Primera línea preferida: Peg-IFN, entecavir o tenofovir; lamivudina/adefovir/telbivudina no son preferidos por su baja barrera de resistencia.",
-      "trap": "Elegir lamivudina por ser históricamente el antiviral más conocido, ignorando su alta tasa de resistencia a largo plazo.",
+      "whyCorrect": "Los tres análogos preferidos son entecavir, tenofovir disoproxil fumarato y tenofovir alafenamida: suprimen bien el HBV DNA y tienen baja tasa de resistencia. El peginterferón se usa poco por aplicabilidad, seguridad y tolerancia.",
+      "pearl": "Análogos preferidos: entecavir, TDF y TAF. Se elige según riñón y hueso (evitar TDF), embarazo (evitar ETV) y exposición previa a lamivudina (evitar ETV).",
+      "trap": "Elegir un análogo antiguo con baja barrera de resistencia, como lamivudina.",
       "cita": [
         {
-          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Recommendation 1B",
-          "texto": "we suggest pegylated interferon, entecavir, or tenofovir rather than other antiviral medications"
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, tratamiento",
+          "texto": "There are three NAs that are preferred for treatment of CHB: entecavir (ETV), tenofovir disoproxil fumarate (TDF), and tenofovir alafenamide (TAF)."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: peginterferón, entecavir y tenofovir son los agentes preferidos de primera línea.",
-        "No: lamivudina, adefovir y telbivudina no son preferidos por su baja barrera de resistencia.",
-        "No: tenofovir alafenamida no es la única opción; entecavir y Peg-IFN también son de primera línea.",
-        "No: los antivirales orales difieren notablemente en su barrera de resistencia, no son equivalentes."
+        "Correcta: son los tres análogos preferidos.",
+        "No: tienen baja barrera de resistencia y no son preferidos.",
+        "No: entecavir y TDF también son de primera línea.",
+        "No: las barreras de resistencia difieren mucho entre análogos."
       ]
     },
     {
       "id": "mi-c162",
       "topic": "Hepatología · Hepatitis B crónica: escalamiento tras resistencia a lamivudina",
       "difficulty": "residencia",
-      "src": "aasld_hbv16",
-      "vignette": "Un paciente con hepatitis B crónica tiene <span class='hy'>antecedente de resistencia a lamivudina</span> y requiere iniciar un nuevo antiviral. ¿Cuál es la conducta recomendada respecto al entecavir?",
+      "src": "aasld_hbv25",
+      "vignette": "Un paciente con hepatitis B crónica <span class='hy'>recibió lamivudina en el pasado</span> y requiere iniciar un nuevo antiviral. ¿Cuál es la conducta recomendada respecto al entecavir?",
       "options": [
-        "El entecavir no es preferido en este contexto, por el riesgo de resistencia cruzada; se prefiere tenofovir",
-        "El entecavir sigue siendo de primera elección en este caso, pues la resistencia a lamivudina no afecta su eficacia",
-        "Debe duplicarse la dosis habitual de entecavir para superar la resistencia previa a lamivudina",
-        "La resistencia a lamivudina solo importa si el paciente también es HBeAg positivo en este momento"
+        "Evitar el entecavir y preferir un tenofovir",
+        "Usarlo como primera elección, sin reparos",
+        "Usarlo duplicando la dosis habitual",
+        "Evitarlo solo si ahora es HBeAg positivo"
       ],
       "correct": 0,
-      "whyCorrect": "El antecedente de resistencia a lamivudina predispone a resistencia cruzada con entecavir, por lo que este no es preferido en ese contexto; se prefiere tenofovir, que mantiene actividad frente a cepas resistentes a lamivudina.",
-      "pearl": "Resistencia previa a lamivudina → evitar entecavir (resistencia cruzada) y preferir tenofovir.",
+      "whyCorrect": "La exposición previa a lamivudina favorece la resistencia cruzada, por lo que se evita el entecavir y se prefiere tenofovir (disoproxil o alafenamida).",
+      "pearl": "Exposición previa a lamivudina → evitar entecavir y preferir tenofovir.",
       "trap": "Pensar que todos los análogos de nucleós(t)idos son intercambiables tras una falla con lamivudina, sin considerar la resistencia cruzada con entecavir.",
       "cita": [
         {
-          "donde": "AASLD Guidelines for Treatment of Chronic Hepatitis B, 2016, Table (factors favoring tenofovir over entecavir)",
-          "texto": "Previous history of lamivudine resistance (entecavir is not preferred in this setting)."
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, selección del antiviral",
+          "texto": "prior treatment history (avoid ETV if prior lamivudine exposure)"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: tras resistencia a lamivudina, el entecavir no es preferido por riesgo de resistencia cruzada; se prefiere tenofovir.",
-        "No: la resistencia previa a lamivudina sí reduce la eficacia esperada del entecavir por resistencia cruzada.",
-        "No: no existe una recomendación de duplicar la dosis de entecavir en este contexto.",
-        "No: la preferencia por tenofovir sobre entecavir aplica independientemente del estado HBeAg."
+        "Correcta: tras exposición a lamivudina se evita entecavir y se usa tenofovir.",
+        "No: la exposición previa a lamivudina compromete al entecavir.",
+        "No: duplicar la dosis no es la estrategia recomendada.",
+        "No: la precaución no depende del estado HBeAg."
       ]
     },
     {
       "id": "mi-c163",
       "topic": "Hepatología · Hepatitis B crónica: riesgo de reactivación en infección 'resuelta'",
       "difficulty": "residencia",
-      "src": "aasld_hbv18",
+      "src": "aasld_hbv25",
       "vignette": "Un paciente con serología de hepatitis B resuelta (HBsAg negativo, anti-HBc positivo, anti-HBs positivo) va a iniciar quimioterapia. <span class='hy'>No tiene hepatitis B activa según su serología actual</span>. ¿Qué conducta es la recomendada antes de iniciar la inmunosupresión?",
       "options": [
         "Debe considerarse en riesgo de reactivación del HBV y vigilarse durante la inmunosupresión",
@@ -6046,16 +6050,16 @@ MP_CONTENIDO.agregar({
         "Solo está en riesgo si además es HBeAg positivo, lo cual no aplica en la hepatitis B resuelta"
       ],
       "correct": 0,
-      "whyCorrect": "Un paciente con anti-HBc positivo, aunque HBsAg sea negativo (infección 'resuelta'), debe considerarse potencialmente en riesgo de reactivación del HBV al recibir quimioterapia o inmunosupresión, y requiere vigilancia durante ese periodo.",
-      "pearl": "Anti-HBc positivo + HBsAg negativo no elimina el riesgo de reactivación bajo inmunosupresión o quimioterapia; requiere vigilancia.",
+      "whyCorrect": "Un paciente anti-HBc positivo, aun con HBsAg negativo, está en riesgo de reactivación con quimioterapia o inmunosupresión: debe vigilarse y puede requerir profilaxis antiviral, según el esquema que vaya a recibir.",
+      "pearl": "Anti-HBc positivo + HBsAg negativo no elimina el riesgo de reactivación: vigilar y valorar profilaxis según la inmunosupresión.",
       "trap": "Confiar en que HBsAg negativo por sí solo descarta todo riesgo de reactivación, ignorando el estado de anti-HBc positivo.",
       "cita": [
         {
-          "donde": "AASLD 2018 Hepatitis B Guidance, Table 4 (serologic categories and HBV reactivation risk)",
-          "texto": "HBsAg negative, anti-HBc positive, anti-HBs positive... should be considered potentially at risk for HBV reactivation in this setting [chemotherapy or immunosuppressive therapy]."
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, integración con la guía previa (tamizaje)",
+          "texto": "Persons positive for anti-HBc ± HBsAg may require antiviral prophylaxis in the setting of immunosuppression."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
         "Correcta: anti-HBc positivo implica riesgo potencial de reactivación bajo inmunosupresión, aun con HBsAg negativo.",
         "No: la ausencia de HBsAg no descarta el riesgo cuando el anti-HBc es positivo.",
@@ -6065,32 +6069,32 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c164",
-      "topic": "Hepatología · Hepatitis B crónica: umbral de respuesta virológica según el antiviral",
+      "topic": "Hepatología · Hepatitis B crónica: suspensión del análogo",
       "difficulty": "residencia",
-      "src": "aasld_hbv18",
-      "vignette": "Un paciente en tratamiento con tenofovir disoproxil fumarato para hepatitis B crónica alcanza una carga viral de HBV DNA <span class='hy'>indetectable, por debajo de 60 UI/mL</span>. ¿Qué representa este resultado?",
+      "src": "aasld_hbv25",
+      "vignette": "Un paciente con hepatitis B crónica HBeAg negativo, sin cirrosis, lleva 4 años con tenofovir, con HBV DNA indetectable de forma sostenida y <span class='hy'>HBsAg todavía positivo</span>. Pregunta si puede suspender el tratamiento. ¿Qué conducta se sugiere?",
       "options": [
-        "Una respuesta virológica adecuada, acorde con el umbral de indetectabilidad esperado para tenofovir",
-        "Una respuesta virológica insuficiente, porque el umbral esperado con tenofovir es <29 UI/mL, no <60",
-        "Una falla virológica, porque cualquier HBV DNA detectable por técnicas ultrasensibles indica resistencia",
-        "Un resultado que solo tiene valor si el paciente es HBeAg negativo en el momento de la medición"
+        "Continuar el análogo hasta que se pierda el HBsAg",
+        "Suspenderlo ya, por llevar más de 3 años suprimido",
+        "Suspenderlo y reiniciarlo solo si aparece cirrosis",
+        "Cambiar a lamivudina como mantenimiento a largo plazo"
       ],
       "correct": 0,
-      "whyCorrect": "El umbral de indetectabilidad considerado adecuado difiere según el antiviral: <60 UI/mL para entecavir y tenofovir disoproxil fumarato, y <29 UI/mL específicamente para tenofovir alafenamida; por lo tanto, este resultado es una respuesta virológica adecuada para el fármaco que recibe.",
-      "pearl": "El umbral de 'indetectable' no es universal: <60 UI/mL para entecavir/TDF, pero <29 UI/mL para tenofovir alafenamida.",
-      "trap": "Aplicar el umbral más estricto de tenofovir alafenamida (<29 UI/mL) a un paciente que recibe tenofovir disoproxil fumarato, calificando como insuficiente una respuesta que en realidad es adecuada.",
+      "whyCorrect": "En HBeAg negativo sin cirrosis y con HBV DNA indetectable sostenido se sugiere no retirar el análogo hasta la pérdida del HBsAg.",
+      "pearl": "HBeAg negativo en análogos: no suspender mientras el HBsAg siga positivo.",
+      "trap": "Creer que varios años de carga viral indetectable bastan para suspender.",
       "cita": [
         {
-          "donde": "AASLD 2018 Hepatitis B Guidance, nota de la Table 2 sobre umbrales de respuesta virológica",
-          "texto": "undetectable HBV DNA, <60 IU/mL for entecavir and tenofovir disoproxil fumarate; <29 IU/mL for tenofovir alafenamide"
+          "donde": "AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B, pregunta PICO 5",
+          "texto": "AASLD suggests not withdrawing nucleos(t)ide analogue therapy until HBsAg loss."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-23",
       "porOpcion": [
-        "Correcta: <60 UI/mL es el umbral de indetectabilidad adecuado para tenofovir disoproxil fumarato.",
-        "No: el umbral de <29 UI/mL corresponde a tenofovir alafenamida, no al disoproxil fumarato de este caso.",
-        "No: la técnica ultrasensible no cambia el umbral de respuesta adecuada definido para cada antiviral.",
-        "No: el umbral de respuesta virológica no depende del estado HBeAg del paciente."
+        "Correcta: se sugiere mantener el análogo hasta la pérdida del HBsAg.",
+        "No: la supresión prolongada no basta si persiste el HBsAg.",
+        "No: esperar a la cirrosis expone al paciente a daño evitable.",
+        "No: la lamivudina tiene baja barrera de resistencia y no es preferida."
       ]
     },
     {
