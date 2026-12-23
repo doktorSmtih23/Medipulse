@@ -2612,6 +2612,518 @@ MP_CONTENIDO.agregar({
         "No: la zona II contiene estructuras vasculares relevantes (carótidas, vertebrales); el abandono del abordaje por zonas no se debe a su irrelevancia vascular.",
         "No: el abordaje actual no se limita a la zona III; tiene en cuenta los signos clínicos y la estabilidad hemodinámica en cualquier zona."
       ]
+    },
+    {
+      "id": "cir-c92",
+      "topic": "Abdomen Agudo · Apendicitis: probabilidad baja en las escalas",
+      "difficulty": "residencia",
+      "src": "wses_app",
+      "vignette": "Mujer de 24 años con dolor leve en fosa ilíaca derecha desde hace 6 horas, sin fiebre, sin signos de irritación peritoneal, con leucocitos normales y prueba de embarazo negativa. Su puntaje en una escala clínica de apendicitis es <span class='hy'>de probabilidad baja</span>. ¿Qué conducta es la más adecuada?",
+      "options": [
+        "Llevar a apendicectomía diagnóstica sin estudios adicionales",
+        "Usar el puntaje para guiar observación o imagen antes de decidir",
+        "Iniciar antibiótico intravenoso y programar cirugía electiva",
+        "Solicitar tomografía con contraste antes de cualquier otra cosa"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las escalas de riesgo (AIR, AAS, PAS) sirven para identificar pacientes con probabilidad baja de apendicitis y para guiar si se necesita imagen u observación.",
+      "pearl": "Escala de riesgo primero: la probabilidad orienta si basta observar o si hace falta imagen.",
+      "trap": "Saltar a cirugía o a tomografía sin estratificar la probabilidad.",
+      "cita": [
+        {
+          "donde": "Recomendación 2 (condicional, certeza baja)",
+          "texto": "We suggest using risk stratification scores based on clinical and laboratory findings (AIR score, AAS, and PAS) to identify patients at low probability for acute appendicitis and to guide the need for further imaging or observation."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: con probabilidad baja operar sin estudio aumenta las apendicectomías negativas.",
+        "Correcta: la escala identifica baja probabilidad y guía observación o imagen.",
+        "No: no hay diagnóstico que justifique antibiótico ni cirugía electiva.",
+        "No: la tomografía no es el primer paso obligado en una probabilidad baja."
+      ]
+    },
+    {
+      "id": "cir-c93",
+      "topic": "Abdomen Agudo · Apendicitis complicada: duración del antibiótico",
+      "difficulty": "residencia",
+      "src": "wses_app",
+      "vignette": "Hombre de 35 años operado por laparoscopia de una apendicitis <span class='hy'>perforada con peritonitis localizada</span>. Se logró un control adecuado del foco y evoluciona afebril y tolerando la vía oral. ¿Cuánto tiempo de antibiótico posoperatorio se sugiere?",
+      "options": [
+        "Ninguna dosis después de la cirugía",
+        "Un curso de 10 a 14 días completos",
+        "Un curso de 5 a 7 días completos",
+        "Un curso corto de 2 a 3 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "En apendicitis complicada con control adecuado del foco se sugiere un curso corto de 2 a 3 días en lugar de 5 a 7 días.",
+      "pearl": "Complicada con buen control del foco: 2-3 días. No complicada: sin antibiótico posoperatorio.",
+      "trap": "Prolongar el antibiótico solo porque hubo perforación.",
+      "cita": [
+        {
+          "donde": "Recomendación 19.1 (condicional, certeza moderada)",
+          "texto": "We suggest using a short course of postoperative antibiotics (2-3 days) instead of a longer course (5-7 days) after adequate source control in adult patients with complicated acute appendicitis submitted to laparoscopic appendectomy."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: suspender de entrada es la conducta de la apendicitis no complicada.",
+        "No: un esquema tan prolongado no aporta con el foco controlado.",
+        "No: 5 a 7 días es el esquema largo que no se prefiere.",
+        "Correcta: 2 a 3 días tras un control adecuado del foco."
+      ]
+    },
+    {
+      "id": "cir-c94",
+      "topic": "Abdomen Agudo · Apendicitis no complicada: manejo sin cirugía",
+      "difficulty": "residencia",
+      "src": "wses_app",
+      "vignette": "Mujer de 29 años con apendicitis aguda <span class='hy'>no complicada confirmada por imagen</span>, hemodinámicamente estable. Pregunta si hay una alternativa a operarse. ¿Qué le respondes?",
+      "options": [
+        "No existe: toda apendicitis confirmada requiere cirugía inmediata",
+        "Sí: analgesia y control ambulatorio, sin necesidad de antibiótico",
+        "Sí: antibiótico, con seguimiento clínico y decisión compartida",
+        "Sí: drenaje percutáneo guiado y cirugía diferida en 6 semanas"
+      ],
+      "correct": 2,
+      "whyCorrect": "El antibiótico es una alternativa a la apendicectomía en la apendicitis no complicada del adulto, con monitorización clínica adecuada y decisión compartida.",
+      "pearl": "No complicada: antibiótico es opción si hay seguimiento y el paciente decide informado.",
+      "trap": "Creer que la única conducta aceptable es operar de inmediato.",
+      "cita": [
+        {
+          "donde": "Recomendación 5.1 (condicional, certeza moderada)",
+          "texto": "We suggest the use of antibiotics as an alternative to appendectomy for the treatment of uncomplicated appendicitis in adult patients, provided there is appropriate clinical monitoring and shared decision-making."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: hay alternativa en casos seleccionados con apendicitis no complicada.",
+        "No: el manejo no operatorio se basa en antibiótico, no solo en analgesia.",
+        "Correcta: antibiótico con monitorización y decisión compartida.",
+        "No: no hay colección que drenar en una apendicitis no complicada."
+      ]
+    },
+    {
+      "id": "cir-c95",
+      "topic": "Abdomen Agudo · Absceso apendicular: seguimiento",
+      "difficulty": "residencia",
+      "src": "wses_app",
+      "vignette": "Hombre de 52 años manejado sin cirugía por una apendicitis complicada con <span class='hy'>absceso periapendicular</span>, con antibiótico y drenaje. Un mes después está asintomático. ¿Cuál es el paso que no debe omitirse?",
+      "options": [
+        "Dar el alta definitiva, pues la resolución clínica es suficiente",
+        "Repetir ciclos mensuales de antibiótico para evitar recurrencia",
+        "Hacer seguimiento dirigido a descartar una neoplasia subyacente",
+        "Medir reactantes de fase aguda cada mes durante dos años"
+      ],
+      "correct": 2,
+      "whyCorrect": "Tras el manejo no operatorio de una apendicitis complicada con absceso, el seguimiento es esencial para detectar neoplasias.",
+      "pearl": "Absceso apendicular tratado sin cirugía: seguimiento para descartar neoplasia, sobre todo en adultos mayores.",
+      "trap": "Asumir que si los síntomas desaparecen no hay nada más que estudiar.",
+      "cita": [
+        {
+          "donde": "Resumen de hallazgos (seguimiento)",
+          "texto": "follow-up strategies are essential after nonoperative management of complicated appendicitis with abscess to detect neoplasms."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la mejoría clínica no descarta un tumor del apéndice o del ciego.",
+        "No: repetir antibióticos sin indicación no previene ni estudia nada.",
+        "Correcta: el seguimiento busca detectar neoplasias.",
+        "No: los reactantes no sirven para descartar una neoplasia."
+      ]
+    },
+    {
+      "id": "cir-c96",
+      "topic": "Obstrucción intestinal · Adherencias sin signos de alarma",
+      "difficulty": "residencia",
+      "src": "ormc_sbo25",
+      "vignette": "Hombre de 60 años con antecedente de laparotomía, con dolor cólico, vómito y distensión. Está estable, <span class='hy'>sin peritonitis ni signos de estrangulación</span> y la tomografía sugiere obstrucción de alto grado por adherencias. ¿Cuál es el manejo inicial?",
+      "options": [
+        "Manejo no operatorio con descompresión y vigilancia estrecha",
+        "Laparotomía urgente, por tratarse de un alto grado de obstrucción",
+        "Laparoscopia inmediata para evitar una segunda obstrucción",
+        "Procinéticos por vía oral y alta con control en una semana"
+      ],
+      "correct": 0,
+      "whyCorrect": "En el paciente estable es aceptable empezar con manejo no operatorio sin importar el grado de obstrucción; la exploración se reserva para peritonitis, estrangulación o deterioro clínico.",
+      "pearl": "Estable y sin peritonitis ni estrangulación: nada por boca, líquidos, sonda si hay vómito o distensión, y contraste hidrosoluble temprano.",
+      "trap": "Operar de entrada porque la obstrucción es de alto grado.",
+      "cita": [
+        {
+          "donde": "Recomendaciones, nivel 1",
+          "texto": "Non-operative management is acceptable as initial management in stable patients, despite the grade of obstruction"
+        },
+        {
+          "donde": "Recomendaciones, nivel 1",
+          "texto": "Patients with generalized peritonitis, signs of strangulation or with other evidence of clinical deterioration due to SBO should undergo timely surgical exploration"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: estable y sin signos de alarma, se empieza sin cirugía.",
+        "No: el grado de obstrucción por sí solo no obliga a operar.",
+        "No: operar no se justifica solo para prevenir recurrencias.",
+        "No: requiere hospitalización, ayuno y descompresión, no alta."
+      ]
+    },
+    {
+      "id": "cir-c97",
+      "topic": "Obstrucción intestinal · Contraste hidrosoluble",
+      "difficulty": "residencia",
+      "src": "ormc_sbo25",
+      "vignette": "Mujer de 55 años con obstrucción por adherencias en manejo no operatorio, estable. Recibió contraste hidrosoluble y a las 24 horas <span class='hy'>el contraste no ha llegado al colon</span>. ¿Qué conducta es la más adecuada?",
+      "options": [
+        "Iniciar líquidos por vía oral y planear el alta en el día",
+        "Administrar procinéticos y retirar la sonda nasogástrica",
+        "Suspender la vigilancia radiológica y reevaluar en una semana",
+        "Considerar cirugía, o seguir en vigilancia estrecha si continúa estable"
+      ],
+      "correct": 3,
+      "whyCorrect": "Sin contraste en el colon a las 24 horas se considera la intervención o continuar observando si está estable, con radiografías de seguimiento y umbral bajo para operar.",
+      "pearl": "Contraste en colon: iniciar líquidos. Sin contraste a las 24 h: pensar en cirugía; si no progresa en 3 a 5 días, operar.",
+      "trap": "Actuar como si la obstrucción se hubiera resuelto.",
+      "cita": [
+        {
+          "donde": "Algoritmo propuesto",
+          "texto": "If no contrast in colon at 24 hours, consider operative intervention vs. continued observation if stable"
+        },
+        {
+          "donde": "Algoritmo propuesto",
+          "texto": "If no progression of contrast in ~3-5 days despite clinical stability, then proceed to surgery"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la dieta se avanza cuando el contraste llega al colon.",
+        "No: nada indica que se haya resuelto la obstrucción.",
+        "No: la observación debe incluir control radiológico seguido.",
+        "Correcta: considerar cirugía o seguir observando si está estable."
+      ]
+    },
+    {
+      "id": "cir-c98",
+      "topic": "Obstrucción intestinal · Signos tomográficos de isquemia",
+      "difficulty": "residencia",
+      "src": "ormc_sbo25",
+      "vignette": "Hombre de 68 años con obstrucción intestinal. La tomografía muestra <span class='hy'>realce disminuido de la pared, edema mesentérico y ascitis</span> y el dolor ha empeorado. ¿Qué conducta corresponde?",
+      "options": [
+        "Sonda nasogástrica y reevaluación clínica en 3 a 5 días",
+        "Contraste hidrosoluble y radiografía de control en 24 horas",
+        "Exploración quirúrgica sin demorar con un ensayo conservador",
+        "Antibiótico y nueva tomografía al día siguiente"
+      ],
+      "correct": 2,
+      "whyCorrect": "El realce anormal de la pared, el edema mesentérico y la ascitis sugieren isquemia; con deterioro clínico se indica cirugía.",
+      "pearl": "Sospecha de isquemia en tomografía: umbral muy bajo para operar.",
+      "trap": "Aplicar el ensayo conservador a un paciente con signos de isquemia.",
+      "cita": [
+        {
+          "donde": "Recomendaciones, nivel 2",
+          "texto": "CT findings suggestive of ischemia should prompt a low threshold to operate"
+        },
+        {
+          "donde": "Manejo quirúrgico",
+          "texto": "Immediate surgery is indicated for those that develop peritonitis, signs of bowel ischemia or clinical deterioration"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: esperar varios días permite que progrese la necrosis.",
+        "No: el contraste se usa cuando no hay indicación de cirugía.",
+        "Correcta: signos de isquemia y deterioro obligan a explorar.",
+        "No: esperar otra imagen aumenta el riesgo de necrosis."
+      ]
+    },
+    {
+      "id": "cir-c99",
+      "topic": "Obstrucción intestinal · Selección para laparoscopia",
+      "difficulty": "residencia",
+      "src": "wses_cesena23",
+      "vignette": "Se va a operar un paciente con obstrucción por adherencias que no resolvió con manejo conservador. ¿Cuál de estos escenarios es <span class='hy'>el más favorable para el abordaje laparoscópico</span>?",
+      "options": [
+        "Estable, con banda única probable y distensión moderada",
+        "Inestable, con sepsis abdominal grave por peritonitis",
+        "Con distensión intestinal severa que ocupa toda la cavidad",
+        "Con falla cardiopulmonar que contraindica el neumoperitoneo"
+      ],
+      "correct": 0,
+      "whyCorrect": "La banda única o las adherencias limitadas son el escenario ideal. La inestabilidad, la sepsis grave, la distensión severa y la falla cardiopulmonar lo desaconsejan; la distensión moderada no es contraindicación estricta.",
+      "pearl": "Laparoscopia en obstrucción: estable, banda única, sin distensión severa. Una laparotomía media previa no la contraindica por sí sola.",
+      "trap": "Ofrecer laparoscopia a cualquier paciente sin valorar estabilidad ni distensión.",
+      "cita": [
+        {
+          "donde": "Abordaje laparoscópico en obstrucción por adherencias",
+          "texto": "one of the eligibility criteria for the laparoscopic approach would be the presence of either a single band or a limited extent of adhesions"
+        },
+        {
+          "donde": "Abordaje laparoscópico en obstrucción por adherencias",
+          "texto": "CT findings of moderate small bowel distension, should not be seen as strict contraindications for a laparoscopic approach"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: estable, banda única y distensión moderada.",
+        "No: la inestabilidad y la sepsis grave desaconsejan la laparoscopia.",
+        "No: la distensión severa limita el espacio y aumenta el riesgo.",
+        "No: la contraindicación del neumoperitoneo la descarta."
+      ]
+    },
+    {
+      "id": "cir-c100",
+      "topic": "Úlcera péptica perforada · Imagen",
+      "difficulty": "residencia",
+      "src": "stettler_ppu25",
+      "vignette": "Hombre de 58 años, usuario crónico de AINE, con dolor epigástrico súbito. Está estable y la <span class='hy'>radiografía de tórax de pie no muestra aire libre</span>, pero la sospecha clínica persiste. ¿Cuál es el siguiente estudio?",
+      "options": [
+        "Tomografía computarizada de abdomen",
+        "Ecografía abdominal completa en la cabecera",
+        "Endoscopia digestiva alta diagnóstica urgente",
+        "Repetir la radiografía en 24 horas"
+      ],
+      "correct": 0,
+      "whyCorrect": "La tomografía tiene una precisión diagnóstica cercana al 98 % y muestra neumoperitoneo, líquido en la transcavidad y, a veces, la solución de continuidad duodenal.",
+      "pearl": "Radiografía negativa no descarta perforación: pida tomografía.",
+      "trap": "Descartar la perforación porque no hay aire libre en la radiografía.",
+      "cita": [
+        {
+          "donde": "Clinical Features and Diagnosis",
+          "texto": "The diagnostic accuracy of CT imaging to diagnose PUD approaches 98%"
+        },
+        {
+          "donde": "Clinical Features and Diagnosis",
+          "texto": "With a positive upright x-ray and enough clinical suspicion, a CT scan is not always necessary"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: es el estudio más preciso cuando la radiografía no aclara.",
+        "No: tiene menor rendimiento para aire libre y sitio de perforación.",
+        "No: insuflar con sospecha de perforación puede agravar la fuga.",
+        "No: retrasar el diagnóstico aumenta la mortalidad."
+      ]
+    },
+    {
+      "id": "cir-c101",
+      "topic": "Úlcera péptica perforada · Reparo",
+      "difficulty": "residencia",
+      "src": "stettler_ppu25",
+      "vignette": "Mujer de 45 años, estable, con úlcera duodenal perforada de 8 mm y menos de 12 horas de evolución. El equipo tiene experiencia en laparoscopia. ¿Qué procedimiento es el indicado?",
+      "options": [
+        "Drenaje percutáneo guiado, sin cerrar la perforación",
+        "Antrectomía con reconstrucción, por vía abierta",
+        "Vagotomía troncal asociada a piloroplastia, por vía abierta",
+        "Cierre primario con parche de epiplón, por laparoscopia"
+      ],
+      "correct": 3,
+      "whyCorrect": "En la perforación pequeña el procedimiento de elección es la reparación quirúrgica, abierta o laparoscópica: cierre simple o cierre con parche de epiplón. La resección y la vagotomía no son rutinarias.",
+      "pearl": "Úlcera pequeña: cerrar y cubrir con epiplón; la vía depende de la experiencia.",
+      "trap": "Agregar una cirugía antiácida definitiva de forma rutinaria.",
+      "cita": [
+        {
+          "donde": "Repair of Perforated Gastroduodenal Ulcers",
+          "texto": "Surgical repair is the procedure of choice to treat small PPU and can be accomplished through the traditional open route utilizing a midline laparotomy incision or laparoscopic techniques"
+        },
+        {
+          "donde": "Future of Surgical Management",
+          "texto": "the use of vagotomy has become exceptionally limited"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: deja la perforación abierta.",
+        "No: la resección no es necesaria en una perforación pequeña.",
+        "No: la vagotomía hoy es excepcional.",
+        "Correcta: reparo simple con parche, por la vía que domina el equipo."
+      ]
+    },
+    {
+      "id": "cir-c102",
+      "topic": "Úlcera péptica perforada · Úlcera gigante periampular",
+      "difficulty": "residencia",
+      "src": "stettler_ppu25",
+      "vignette": "Hombre de 72 años con peritonitis. En cirugía se halla una <span class='hy'>perforación duodenal de 3,5 cm muy cercana a la ampolla de Vater</span>, con tejidos friables. ¿Cuál opción es la más segura?",
+      "options": [
+        "Pancreatoduodenectomía en el mismo tiempo quirúrgico",
+        "Cierre primario a tensión de los bordes, sin drenajes",
+        "Derivación y control con triple sonda de drenaje",
+        "Vagotomía altamente selectiva sin tratar el defecto"
+      ],
+      "correct": 2,
+      "whyCorrect": "Cerca de la ampolla no se recomienda la resección anatómica con pancreatoduodenectomía: el paciente con peritonitis tolera mal un procedimiento largo. El drenaje con triple sonda puede ser lo más seguro.",
+      "pearl": "Úlcera gigante y periampular en paciente séptico: control de daños antes que resección compleja.",
+      "trap": "Hacer una resección mayor en un paciente con peritonitis.",
+      "cita": [
+        {
+          "donde": "Repair of Complex or Giant Perforated Gastroduodenal Ulcers",
+          "texto": "An anatomic resection for ulcers near the ampulla of vater (via pancreaticoduodenectomy) is generally not recommended"
+        },
+        {
+          "donde": "Repair of Complex or Giant Perforated Gastroduodenal Ulcers",
+          "texto": "Other modalities such as triple tube drainage may be the safest and most appropriate operation for these patients"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: es un procedimiento largo y de alto riesgo en este contexto.",
+        "No: un cierre a tensión sobre tejido friable se fuga.",
+        "Correcta: controla la fuga con menor agresión.",
+        "No: deja la perforación sin control."
+      ]
+    },
+    {
+      "id": "cir-c103",
+      "topic": "Úlcera péptica perforada · Manejo inicial",
+      "difficulty": "residencia",
+      "src": "stettler_ppu25",
+      "vignette": "Hombre de 66 años con úlcera perforada confirmada por tomografía, en espera de quirófano. Además de líquidos y sonda nasogástrica, ¿qué debe recibir?",
+      "options": [
+        "Supresión ácida y antibiótico empírico",
+        "Antifúngico sistémico como monoterapia inicial",
+        "Antiácidos orales y dieta líquida fraccionada",
+        "Corticoide sistémico para limitar la peritonitis química"
+      ],
+      "correct": 0,
+      "whyCorrect": "El manejo inicial incluye reanimación con líquidos, descompresión nasogástrica, supresión ácida y antibiótico empírico que cubra la flora del intestino anterior.",
+      "pearl": "Perforación: líquidos, sonda, inhibidor de bomba y antibiótico, sin retrasar la cirugía.",
+      "trap": "Esperar el hallazgo operatorio para iniciar antibiótico.",
+      "cita": [
+        {
+          "donde": "Future of Surgical Management",
+          "texto": "Initial management will always consist of fluid resuscitation, nasogastric decompression, acid suppression, and empiric antibiotic therapy to cover foregut enteric flora"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: completa el manejo inicial.",
+        "No: el antifúngico solo no cubre la flora bacteriana.",
+        "No: el paciente debe quedar sin vía oral.",
+        "No: los corticoides no son parte del manejo y favorecen complicaciones."
+      ]
+    },
+    {
+      "id": "cir-c104",
+      "topic": "Isquemia mesentérica · Valor de los biomarcadores",
+      "difficulty": "residencia",
+      "src": "esvs_mesent25",
+      "vignette": "Mujer de 78 años con fibrilación auricular y dolor abdominal intenso, desproporcionado al examen físico. El <span class='hy'>lactato y el dímero D son normales</span>. ¿Cómo interpretas estos resultados?",
+      "options": [
+        "Descartan la isquemia mesentérica y orientan a otra causa",
+        "No bastan para descartarla; hay que seguir el estudio",
+        "Indican que la isquemia es venosa y no arterial",
+        "Permiten observar 24 horas y repetirlos antes de imagen"
+      ],
+      "correct": 1,
+      "whyCorrect": "No se recomienda una medición aislada de lactato o dímero D para confirmar ni descartar isquemia mesentérica aguda.",
+      "pearl": "Dolor desproporcionado + fibrilación auricular: angiotomografía, con lactato normal o no.",
+      "trap": "Tranquilizarse con un lactato normal.",
+      "cita": [
+        {
+          "donde": "Recomendación 31 (clase III, nivel C)",
+          "texto": "A single measurement of a biomarker such as lactate or D dimer to confirm or rule out the diagnosis in patients with a clinical suspicion of acute mesenteric ischaemia is not recommended."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: un valor normal aislado no excluye el diagnóstico.",
+        "Correcta: la sospecha clínica obliga a continuar el estudio.",
+        "No: los biomarcadores no distinguen el mecanismo.",
+        "No: esperar retrasa la revascularización."
+      ]
+    },
+    {
+      "id": "cir-c105",
+      "topic": "Isquemia mesentérica · Imagen con falla renal",
+      "difficulty": "residencia",
+      "src": "esvs_mesent25",
+      "vignette": "Hombre de 74 años con sospecha de isquemia mesentérica aguda y <span class='hy'>creatinina de 2,4 mg/dL</span>. ¿Qué estudio debes solicitar?",
+      "options": [
+        "Resonancia programada después de hidratar 24 horas",
+        "Tomografía sin contraste para proteger la función renal",
+        "Ecografía Doppler y esperar a que mejore la creatinina",
+        "Angiotomografía urgente con contraste, pese a la función renal"
+      ],
+      "correct": 3,
+      "whyCorrect": "Se recomienda angiotomografía urgente con fases arterial y venosa en pacientes con sospecha de isquemia mesentérica aguda, sin importar la función renal.",
+      "pearl": "La isquemia intestinal mata antes que la nefropatía por contraste: angiotomografía ya.",
+      "trap": "Omitir el contraste por la creatinina.",
+      "cita": [
+        {
+          "donde": "Recomendación 33 (clase I)",
+          "texto": "is recommended in patients suspected of acute mesenteric ischaemia, regardless of renal function."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: el retraso aumenta la necrosis intestinal.",
+        "No: sin contraste no se evalúan los vasos mesentéricos.",
+        "No: el Doppler no reemplaza la angiotomografía urgente.",
+        "Correcta: el contraste no se omite por la función renal."
+      ]
+    },
+    {
+      "id": "cir-c106",
+      "topic": "Isquemia mesentérica · Revascularización de primera línea",
+      "difficulty": "residencia",
+      "src": "esvs_mesent25",
+      "vignette": "Mujer de 70 años con <span class='hy'>oclusión embólica de la arteria mesentérica superior</span>, estable y sin peritonitis, en un centro con cirugía abierta y endovascular disponibles. ¿Cuál es la primera línea?",
+      "options": [
+        "Anticoagulación sola y observación por 48 horas",
+        "Resección del intestino y revascularización después",
+        "Revascularización endovascular",
+        "Infusión de vasodilatadores como único tratamiento"
+      ],
+      "correct": 2,
+      "whyCorrect": "La revascularización endovascular debe considerarse primera línea en la oclusión trombótica o embólica de la arteria mesentérica superior; además se prefiere revascularizar antes de resecar.",
+      "pearl": "Oclusión de la mesentérica superior: endovascular primero; revascularizar antes de resecar.",
+      "trap": "Resecar intestino antes de restaurar el flujo.",
+      "cita": [
+        {
+          "donde": "Recomendación 37",
+          "texto": "Endovascular revascularisation should be considered as first line therapy in patients with acute mesenteric ischaemia due to thrombotic or embolic superior mesenteric artery occlusion."
+        },
+        {
+          "donde": "Recomendación 35",
+          "texto": "Revascularisation first before bowel resection should be considered in patients with acute mesenteric ischaemia."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: anticoagular sin revascularizar deja el intestino isquémico.",
+        "No: el orden preferido es revascularizar antes de resecar.",
+        "Correcta: es la primera línea en oclusión trombótica o embólica.",
+        "No: los vasodilatadores se consideran en la isquemia no oclusiva."
+      ]
+    },
+    {
+      "id": "cir-c107",
+      "topic": "Isquemia mesentérica · Intestino tras revascularizar",
+      "difficulty": "residencia",
+      "src": "esvs_mesent25",
+      "vignette": "Paciente operado por isquemia mesentérica aguda. Tras revascularizar, hay que <span class='hy'>resecar un segmento necrótico</span> y el resto del intestino tiene viabilidad dudosa. ¿Qué estrategia es la más adecuada?",
+      "options": [
+        "Anastomosis primaria y cierre definitivo del abdomen",
+        "Resecar sin reconstruir y programar una segunda mirada",
+        "Resección amplia de todo el intestino de aspecto dudoso",
+        "Cerrar sin resecar y observar con lactatos seriados"
+      ],
+      "correct": 1,
+      "whyCorrect": "En quienes requieren resección durante la revascularización aguda debe considerarse resecar sin reconstrucción primaria y hacer una laparotomía de segunda mirada.",
+      "pearl": "Cirugía de control de daños: reseca lo muerto, no anastomoses, vuelve a mirar.",
+      "trap": "Anastomosar un intestino que aún puede progresar a necrosis.",
+      "cita": [
+        {
+          "donde": "Recomendación 40",
+          "texto": "Resection without primary reconstruction and second look laparotomy for definitive treatment should be considered in patients undergoing acute mesenteric revascularisation who need bowel resection."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la anastomosis en intestino dudoso tiene riesgo de fuga.",
+        "Correcta: resección sin reconstrucción y segunda mirada.",
+        "No: resecar de más puede causar intestino corto.",
+        "No: el tejido necrótico debe retirarse."
+      ]
     }
   ],
   "fichas": [
