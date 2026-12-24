@@ -2500,6 +2500,200 @@ MP_CONTENIDO.agregar({
         "No: la BHCG sola no basta; se requieren los cinco marcadores en este grupo etario.",
         "No: los marcadores tumorales sí orientan el diagnóstico antes de la cirugía en este grupo etario."
       ]
+    },
+    {
+      "id": "gin-c73",
+      "topic": "Endocrinología ginecológica · SOP: cuándo no se necesita ecografía ni AMH",
+      "difficulty": "residencia",
+      "src": "sop_int23",
+      "vignette": "Mujer de 26 años con ciclos cada 45 a 60 días desde hace 3 años e <span class='hy'>hirsutismo</span> (Ferriman-Gallwey modificado de 9). Se descartaron otras causas. ¿Qué se necesita para confirmar el síndrome de ovario poliquístico?",
+      "options": [
+        "Ninguna prueba adicional para cumplir los criterios",
+        "Ecografía transvaginal con recuento folicular",
+        "Hormona antimülleriana sérica",
+        "Testosterona total y libre"
+      ],
+      "correct": 0,
+      "whyCorrect": "Tiene ciclos irregulares y hiperandrogenismo clínico. Con esas dos características el diagnóstico está hecho: no se requieren ecografía ni hormona antimülleriana.",
+      "pearl": "Ciclos irregulares + hiperandrogenismo, excluidas otras causas, bastan.",
+      "trap": "Pedir ecografía o AMH por rutina cuando ya hay dos criterios.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.5.2",
+          "texto": "in patients with irregular menstrual cycles and hyperandrogenism, an AMH level is not necessary for PCOS diagnosis"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "Correcta: ciclos irregulares y hirsutismo ya cumplen el diagnóstico.",
+        "No: la morfología ovárica no hace falta si ya hay los otros dos criterios.",
+        "No: con ciclos irregulares e hiperandrogenismo no es necesaria.",
+        "No: el hiperandrogenismo ya es evidente en la clínica."
+      ]
+    },
+    {
+      "id": "gin-c74",
+      "topic": "Endocrinología ginecológica · SOP: adolescente que no completa criterios",
+      "difficulty": "dificil",
+      "src": "sop_int23",
+      "vignette": "Adolescente de 16 años, con menarquia hace 3 años, consulta por ciclos cada 50 días. No tiene hirsutismo, acné grave ni androgenos elevados. Trae una ecografía con <span class='hy'>25 folículos en un ovario</span>. ¿Cuál es la conducta diagnóstica correcta?",
+      "options": [
+        "Diagnosticar síndrome de ovario poliquístico",
+        "Pedir hormona antimülleriana para confirmar",
+        "Repetir la ecografía por vía transvaginal",
+        "No diagnosticar aún y reevaluar más adelante"
+      ],
+      "correct": 3,
+      "whyCorrect": "En adolescentes no se recomienda la ecografía ni la hormona antimülleriana para el diagnóstico. Solo tiene ciclos irregulares, así que no cumple criterios; se puede considerar de riesgo aumentado y reevaluar.",
+      "pearl": "En adolescentes el diagnóstico descansa en ciclos irregulares más hiperandrogenismo.",
+      "trap": "Aplicar el umbral de folículos de la adulta a una adolescente.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.4.6",
+          "texto": "There are no definitive criteria to define polycystic ovary morphology (PCOM) on ultrasound in adolescents; hence, it is not recommended in adolescents."
+        },
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.1.4",
+          "texto": "For adolescents who have features of PCOS, but do not meet diagnostic criteria, an “increased risk” could be considered and reassessment is advised at or before full reproductive maturity, 8 years post menarche."
+        },
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.5.4",
+          "texto": "Serum AMH should not yet be used in adolescents."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: sin hiperandrogenismo no cumple, y la ecografía no cuenta a esta edad.",
+        "No: la AMH aún no se usa en adolescentes.",
+        "No: en adolescentes no se define morfología poliquística por ecografía.",
+        "Correcta: se considera riesgo aumentado y se reevalúa hacia los 8 años posmenarquia."
+      ]
+    },
+    {
+      "id": "gin-c75",
+      "topic": "Endocrinología ginecológica · SOP: andrógenos con anticonceptivo oral",
+      "difficulty": "dificil",
+      "src": "sop_int23",
+      "vignette": "Mujer de 24 años que toma <span class='hy'>anticonceptivo oral combinado</span> desde hace 4 años. No tiene hirsutismo evidente y es indispensable medir andrógenos para aclarar si tiene ovario poliquístico. ¿Cuál es el paso correcto?",
+      "options": [
+        "Medir testosterona libre calculada sin suspenderlo",
+        "Suspenderlo mínimo 3 meses con otra anticoncepción y medir",
+        "Suspenderlo 2 semanas y medir en la fase folicular",
+        "Medir DHEAS y androstenediona sin suspenderlo"
+      ],
+      "correct": 1,
+      "whyCorrect": "La píldora sube la globulina transportadora de hormonas sexuales y baja la producción de andrógenos, por lo que la medición no es confiable. Si es imprescindible, se suspende al menos 3 meses y se usa otra anticoncepción.",
+      "pearl": "Con anticonceptivo oral combinado no se puede valorar bien el hiperandrogenismo bioquímico.",
+      "trap": "Confiar en la testosterona libre calculada mientras toma la píldora.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.2.6",
+          "texto": "It is very difficult to reliably assess for biochemical hyperandrogenism in women on the combined oral contraceptive pill (COCP) as the pill increases sex hormone-binding globulin and reduces gonadotrophin-dependent androgen production. If already on the COCP and assessment of biochemical androgens is imperative, the pill should be withdrawn for a minimum of 3 months and contraception should be managed otherwise during this time."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: la píldora altera la globulina y la producción de andrógenos.",
+        "Correcta: es el plazo mínimo, cubriendo la anticoncepción por otro medio.",
+        "No: 2 semanas no alcanzan; el mínimo son 3 meses.",
+        "No: la píldora reduce la producción de andrógenos dependiente de gonadotropinas."
+      ]
+    },
+    {
+      "id": "gin-c76",
+      "topic": "Endocrinología ginecológica · SOP: umbral de folículos en la ecografía",
+      "difficulty": "basica",
+      "src": "sop_int23",
+      "vignette": "Mujer adulta con hirsutismo y ciclos regulares. Se le hace ecografía transvaginal con un equipo moderno para definir morfología de ovario poliquístico. ¿Cuál es el <span class='hy'>umbral de folículos por ovario</span> en al menos un ovario?",
+      "options": [
+        "≥ 10",
+        "≥ 12",
+        "≥ 20",
+        "≥ 25"
+      ],
+      "correct": 2,
+      "whyCorrect": "El umbral en adultas es de 20 o más folículos por ovario. El de 10 es para folículos por corte cuando el equipo o la imagen no permiten contar todo el ovario.",
+      "pearl": "FNPO ≥ 20; si la imagen no basta, volumen ≥ 10 mL o ≥ 10 folículos por corte.",
+      "trap": "Usar el corte por sección (10) como si fuera el del ovario completo.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.4.4",
+          "texto": "Follicle number per ovary (FNPO) ≥ 20 in at least 1 ovary should be considered the threshold for PCOM in adults."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: 10 es el corte por sección, no por ovario completo.",
+        "No: el umbral vigente es mayor.",
+        "Correcta: 20 o más en al menos un ovario.",
+        "No: el umbral es 20."
+      ]
+    },
+    {
+      "id": "gin-c77",
+      "topic": "Endocrinología ginecológica · SOP: criterio ecográfico con imagen limitada",
+      "difficulty": "residencia",
+      "src": "sop_int23",
+      "vignette": "Mujer adulta en estudio por ovario poliquístico. La ecografía transabdominal tiene <span class='hy'>mala calidad y no permite contar los folículos</span> de todo el ovario. ¿Qué medida sirve para definir morfología poliquística?",
+      "options": [
+        "Volumen ovárico ≥ 7 mL",
+        "Volumen ovárico ≥ 10 mL",
+        "Volumen ovárico ≥ 15 mL",
+        "Relación entre estroma y área ovárica"
+      ],
+      "correct": 1,
+      "whyCorrect": "Cuando el equipo o la imagen no permiten un recuento confiable, se usa volumen ovárico de 10 mL o más, o 10 o más folículos por corte, en al menos un ovario.",
+      "pearl": "El volumen ovárico es el respaldo cuando no se pueden contar folículos.",
+      "trap": "Usar un corte de volumen distinto de 10 mL.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.4.5",
+          "texto": "Ovarian volume (OV) ≥ 10 mL or follicle number per section (FNPS) ≥ 10 in at least 1 ovary in adults should be considered the threshold for PCOM if using older technology or image quality is insufficient"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: el corte es mayor.",
+        "Correcta: 10 mL o más en al menos un ovario.",
+        "No: el corte es 10 mL.",
+        "No: el criterio se basa en volumen o número de folículos."
+      ]
+    },
+    {
+      "id": "gin-c78",
+      "topic": "Endocrinología ginecológica · SOP: definición de ciclo irregular",
+      "difficulty": "residencia",
+      "src": "sop_int23",
+      "vignette": "Mujer de 28 años, con menarquia a los 12, consulta por sus ciclos. ¿Cuál de estos patrones cumple la definición de <span class='hy'>ciclo irregular</span> para su etapa?",
+      "options": [
+        "Ciclos cada 34 días, unas 10 menstruaciones al año",
+        "Ciclos cada 22 días, sin cambios desde hace años",
+        "Ciclos cada 33 días con sangrado de 7 días",
+        "Ciclos cada 38 días, unas 9 menstruaciones al año"
+      ],
+      "correct": 3,
+      "whyCorrect": "Desde 3 años después de la menarquia hasta la perimenopausia, es irregular un ciclo menor de 21 o mayor de 35 días, o menos de 8 ciclos al año. Ciclos de 38 días superan los 35.",
+      "pearl": "Adulta: menos de 21 días, más de 35 o menos de 8 ciclos al año.",
+      "trap": "Usar el límite de 45 días, que es el de 1 a menos de 3 años posmenarquia.",
+      "cita": [
+        {
+          "donde": "Guía internacional de SOP 2023, recomendación 1.1.1",
+          "texto": "3 years post menarche to perimenopause: <21 or >35 days or <8 cycles per year."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: 34 días está dentro del límite y supera 8 ciclos.",
+        "No: 22 días no es menor de 21.",
+        "No: 33 días está dentro del rango.",
+        "Correcta: 38 días supera el límite de 35."
+      ]
     }
   ],
   "fichas": [
