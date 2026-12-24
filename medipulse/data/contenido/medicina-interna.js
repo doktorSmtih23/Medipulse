@@ -9392,6 +9392,177 @@ MP_CONTENIDO.agregar({
         "Correcta: monoterapia con ticagrelor.",
         "No: desescalar es otra opción, pero con ticagrelor bien tolerado se recomienda dejarlo solo."
       ]
+    },
+    {
+      "id": "mi-c272",
+      "topic": "Neumología · SDRA: paciente sin intubar en cánula de alto flujo",
+      "difficulty": "dificil",
+      "src": "sdra_global24",
+      "vignette": "Hombre de 58 años con neumonía de 3 días de evolución. Recibe <span class='hy'>cánula nasal de alto flujo a 40 L/min</span> con FiO2 0,60 y tiene SpO2 92 %. La radiografía muestra opacidades bilaterales que no se explican por derrame ni atelectasia, y el ecocardiograma no sugiere edema cardiogénico. ¿Cuál es la interpretación correcta?",
+      "options": [
+        "Cumple criterios de SDRA sin intubación",
+        "Falta intubación con PEEP de 5 cm H2O para definirlo",
+        "Falta una gasometría arterial para definirlo",
+        "Es SDRA leve con la definición de entornos de bajos recursos"
+      ],
+      "correct": 0,
+      "whyCorrect": "La SpO2/FiO2 es 92/0,60 = 153, menor o igual a 315 con SpO2 de 97 % o menos. Con cánula de alto flujo de al menos 30 L/min, opacidades bilaterales y un factor de riesgo agudo, cumple SDRA en la categoría de no intubado.",
+      "pearl": "En el no intubado bastan cánula de alto flujo de al menos 30 L/min (o VNI/CPAP con 5 cm H2O) y PaO2/FiO2 ≤ 300 o SpO2/FiO2 ≤ 315.",
+      "trap": "Creer que sin ventilador no se puede diagnosticar SDRA: eso era la definición de Berlín.",
+      "cita": [
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (no intubado)",
+          "texto": "SpO2:FiO2 ⩽ 315 (if SpO2 ⩽ 97%) on HFNO with flow of ⩾30 L/min or NIV/CPAP with at least 5 cm H2O end-expiratory pressure"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "Correcta: alto flujo de 40 L/min y SpO2/FiO2 de 153 cumplen el criterio de no intubado.",
+        "No: el alto flujo de al menos 30 L/min basta sin intubar.",
+        "No: la SpO2/FiO2 sirve si la SpO2 es de 97 % o menos.",
+        "No: esa categoría es para cuando no hay alto flujo, VNI ni ventilación disponibles de rutina."
+      ]
+    },
+    {
+      "id": "mi-c273",
+      "topic": "Neumología · SDRA: diagnóstico en un hospital de pocos recursos",
+      "difficulty": "dificil",
+      "src": "sdra_global24",
+      "vignette": "En un hospital sin gasometría, alto flujo, ventilación ni radiografía, una mujer de 35 años con sepsis urinaria desde hace 2 días tiene SpO2 88 % con oxígeno por cánula a 3 L/min. La ecografía pulmonar, hecha por un operador entrenado, muestra <span class='hy'>líneas B bilaterales</span> sin signos de falla cardíaca. ¿Qué concluyes?",
+      "options": [
+        "No puede definirse sin radiografía de tórax",
+        "No puede definirse sin un flujo de al menos 30 L/min",
+        "Cumple criterios de SDRA en entorno de bajos recursos",
+        "Aún no alcanza el corte de hipoxemia para definirlo"
+      ],
+      "correct": 2,
+      "whyCorrect": "Con 3 L/min la FiO2 estimada es 0,21 + 0,03 × 3 = 0,30 y la SpO2/FiO2 es 88/0,30 = 293, por debajo de 315. La ecografía es válida como imagen y en entornos de bajos recursos no se exige PEEP, flujo mínimo ni dispositivo específico.",
+      "pearl": "FiO2 estimada = 0,21 + 0,03 × litros de oxígeno por minuto.",
+      "trap": "Exigir radiografía, gasometría o alto flujo donde la definición no los pide.",
+      "cita": [
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (bajos recursos)",
+          "texto": "SpO2:FiO2 ⩽ 315 (if SpO2 ⩽ 97%)†. Neither positive end-expiratory pressure nor a minimum flow rate of oxygen is required for diagnosis in resource-limited settings."
+        },
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (imagen)",
+          "texto": "Bilateral opacities on chest radiography and computed tomography or bilateral B lines and/or consolidations on ultrasound"
+        },
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (nota)",
+          "texto": "Estimated FiO2 = ambient FiO2 (e.g., 0.21) + 0.03 × O2 flow rate (L/min)."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: la ecografía con líneas B bilaterales sirve como imagen.",
+        "No: en bajos recursos no se exige flujo mínimo.",
+        "Correcta: SpO2/FiO2 de 293, líneas B bilaterales y sepsis como factor de riesgo.",
+        "No: su SpO2/FiO2 de 293 ya está por debajo de 315."
+      ]
+    },
+    {
+      "id": "mi-c274",
+      "topic": "Neumología · SDRA: gravedad del paciente intubado",
+      "difficulty": "residencia",
+      "src": "sdra_global24",
+      "vignette": "Paciente intubado con SDRA por pancreatitis, ventilado con PEEP de 10 cm H2O. La gasometría muestra <span class='hy'>PaO2 90 mm Hg con FiO2 0,60</span>. ¿Cómo se clasifica su gravedad?",
+      "options": [
+        "Leve",
+        "Moderado",
+        "Grave",
+        "No clasificable sin PEEP de 15 cm H2O"
+      ],
+      "correct": 1,
+      "whyCorrect": "PaO2/FiO2 = 90/0,60 = 150. En el intubado, moderado es mayor de 100 y hasta 200.",
+      "pearl": "Intubado: leve 200–300, moderado 100–200, grave ≤ 100 (con PEEP de al menos 5 cm H2O).",
+      "trap": "Usar 150 como límite de gravedad: es un criterio de inclusión de ensayos, no una categoría.",
+      "cita": [
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (intubado)",
+          "texto": "Moderate: 100 < PaO2:FiO2 ⩽ 200 mm Hg"
+        },
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (nota)",
+          "texto": "For all severity categories of intubated ARDS, a minimum PEEP of 5 cm H2O is required."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: leve exige más de 200.",
+        "Correcta: la relación es 150, entre 100 y 200.",
+        "No: grave es 100 o menos.",
+        "No: el mínimo exigido es PEEP de 5 cm H2O."
+      ]
+    },
+    {
+      "id": "mi-c275",
+      "topic": "Neumología · SDRA: oximetría cuando no hay gasometría",
+      "difficulty": "dificil",
+      "src": "sdra_global24",
+      "vignette": "Paciente intubada por SDRA, con PEEP de 8 cm H2O y sin gasometría disponible. Con FiO2 0,50 tiene <span class='hy'>SpO2 90 %</span>. Según la relación SpO2/FiO2, ¿cuál es la gravedad?",
+      "options": [
+        "Leve",
+        "Grave",
+        "No aplicable porque la SpO2 es menor de 97 %",
+        "Moderado"
+      ],
+      "correct": 3,
+      "whyCorrect": "SpO2/FiO2 = 90/0,50 = 180. Moderado es mayor de 148 y hasta 235. La relación solo es válida con SpO2 de 97 % o menos, que aquí se cumple.",
+      "pearl": "Cortes de SpO2/FiO2 en intubados: leve 235–315, moderado 148–235, grave ≤ 148.",
+      "trap": "Aplicar los cortes de PaO2/FiO2 (100, 200, 300) a la SpO2/FiO2.",
+      "cita": [
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (intubado)",
+          "texto": "Moderate: 100 < PaO2:FiO2 ⩽ 200 mm Hg or 148 < SpO2:FiO2 ⩽ 235 (if SpO2 ⩽ 97%)"
+        },
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (nota)",
+          "texto": "SpO2:FiO2 is not valid above saturation values of 97%."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: leve exige una relación mayor de 235.",
+        "No: grave es 148 o menos.",
+        "No: la relación es inválida por encima de 97 %, no por debajo.",
+        "Correcta: 180 está entre 148 y 235."
+      ]
+    },
+    {
+      "id": "mi-c276",
+      "topic": "Neumología · SDRA: ventana de tiempo para el diagnóstico",
+      "difficulty": "residencia",
+      "src": "sdra_global24",
+      "vignette": "Ante una hipoxemia aguda con opacidades bilaterales después de una broncoaspiración, ¿cuál es el <span class='hy'>plazo máximo</span> desde el inicio del factor de riesgo para atribuirla a SDRA?",
+      "options": [
+        "2 días",
+        "3 días",
+        "7 días",
+        "14 días"
+      ],
+      "correct": 2,
+      "whyCorrect": "La hipoxemia debe iniciar o empeorar dentro de la semana siguiente al factor de riesgo o a los síntomas respiratorios nuevos. La definición global conservó ese plazo.",
+      "pearl": "El plazo de 1 semana no cambió entre Berlín y la definición global.",
+      "trap": "Acortarlo a 2 o 3 días, o ampliarlo por los casos de evolución lenta como COVID-19.",
+      "cita": [
+        {
+          "donde": "Matthay MA et al. Am J Respir Crit Care Med 2024;209:37, Tabla 1 (tiempo)",
+          "texto": "Acute onset or worsening of hypoxemic respiratory failure within 1 week of the estimated onset of the predisposing risk factor or new or worsening respiratory symptoms."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: el plazo es más amplio.",
+        "No: el plazo es más amplio.",
+        "Correcta: 7 días (1 semana) desde el factor de riesgo o los síntomas.",
+        "No: la definición global conservó el plazo de 1 semana."
+      ]
     }
   ],
   "fichas": [

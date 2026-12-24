@@ -7,7 +7,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 6,
@@ -4011,6 +4011,216 @@ MP_CONTENIDO.agregar({
         "Correcta: controla el sangrado venoso y óseo de inmediato.",
         "No: la cirugía definitiva no se hace en el paciente inestable.",
         "No: un paciente inestable no debe retrasarse en el tomógrafo."
+      ]
+    },
+    {
+      "id": "cir-c136",
+      "topic": "Proctología · Absceso anorrectal: qué buscar además del absceso",
+      "difficulty": "residencia",
+      "src": "wses_anorrectal21",
+      "vignette": "Hombre de 45 años, sin antecedentes conocidos, con absceso perianal de 3 días confirmado al tacto rectal. Está afebril y hemodinámicamente estable. Además de planear el drenaje, ¿qué <span class='hy'>estudio de rutina</span> sugiere la guía?",
+      "options": [
+        "Glucemia, hemoglobina glucosilada y cetonas urinarias",
+        "Hemograma, creatinina, PCR, procalcitonina y lactato",
+        "Resonancia magnética de pelvis",
+        "Ecografía endoanal para buscar trayecto fistuloso"
+      ],
+      "correct": 0,
+      "whyCorrect": "Se sugiere medir glucemia, HbA1c y cetonas en orina para detectar una diabetes no diagnosticada. El panel inflamatorio se reserva para signos de infección sistémica y las imágenes para presentaciones atípicas o complejas.",
+      "pearl": "Todo absceso anorrectal es oportunidad de detectar diabetes.",
+      "trap": "Pedir imágenes o panel de sepsis en un absceso típico sin signos sistémicos.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, absceso: laboratorio",
+          "texto": "In patients with suspected anorectal abscess, we suggest to check serum glucose, hemoglobin a1c, and urine ketones in order to identify an undetected diabetes mellitus"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, absceso: signos sistémicos",
+          "texto": "In patients with suspected anorectal abscess and signs of systemic infection or sepsis, we suggest to request a complete blood count, serum creatinine, and inflammatory markers"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, absceso: imágenes",
+          "texto": "we suggest the use of imaging investigations in case of atypical presentation and in case of suspicion of occult supralevator abscesses, complex anal fistula, or perianal Crohn’s disease"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "Correcta: busca diabetes no diagnosticada.",
+        "No: ese panel es para signos de infección sistémica o sepsis.",
+        "No: la imagen se reserva para presentación atípica o enfermedad compleja.",
+        "No: no hay presentación atípica ni sospecha de fístula compleja."
+      ]
+    },
+    {
+      "id": "cir-c137",
+      "topic": "Proctología · Absceso anorrectal: cuándo pedir imagen",
+      "difficulty": "residencia",
+      "src": "wses_anorrectal21",
+      "vignette": "Mujer de 33 años con dolor anorrectal profundo y fiebre. La región perianal se ve normal y el dolor no permite un tacto completo. Tiene <span class='hy'>enfermedad de Crohn</span>. ¿Cuál es el paso diagnóstico indicado?",
+      "options": [
+        "Manejo analgésico y nueva valoración en 48 horas",
+        "Exploración con estilete en consultorio",
+        "Resonancia, tomografía o endosonografía",
+        "Antibiótico y observación sin imágenes"
+      ],
+      "correct": 2,
+      "whyCorrect": "La presentación es atípica y hay sospecha de absceso oculto o enfermedad de Crohn perianal: se sugiere imagen (resonancia, tomografía o endosonografía según recursos).",
+      "pearl": "Imagen en absceso anorrectal: presentación atípica, supraelevador oculto, fístula compleja o Crohn.",
+      "trap": "Descartar absceso porque la piel perianal se ve normal.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, absceso: sondeo",
+          "texto": "we suggest against probing to search for a possible fistula, to avoid iatrogenic complications"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, absceso: imágenes",
+          "texto": "In patients with suspected anorectal abscess, we suggest the use of imaging investigations in case of atypical presentation and in case of suspicion of occult supralevator abscesses, complex anal fistula, or perianal Crohn’s disease. Suggested techniques are MRI, CT scan, or endosonography"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: retrasa el diagnóstico de un posible absceso oculto.",
+        "No: se sugiere no sondear, para evitar daño iatrogénico.",
+        "Correcta: presentación atípica con Crohn.",
+        "No: falta definir si hay un absceso oculto."
+      ]
+    },
+    {
+      "id": "cir-c138",
+      "topic": "Proctología · Gangrena de Fournier: imagen y momento de operar",
+      "difficulty": "dificil",
+      "src": "wses_anorrectal21",
+      "vignette": "Hombre de 62 años diabético con gangrena de Fournier. Tras reanimación adecuada persiste con <span class='hy'>PA 80/45 mm Hg</span>. ¿Qué haces respecto a la tomografía?",
+      "options": [
+        "Pedirla con contraste para definir la extensión",
+        "No pedirla y proceder a la cirugía",
+        "Pedirla sin contraste por riesgo renal",
+        "Sustituirla por resonancia para mayor detalle"
+      ],
+      "correct": 1,
+      "whyCorrect": "Con inestabilidad hemodinámica persistente se sugiere no hacer tomografía, y en todo caso la imagen no debe retrasar la cirugía.",
+      "pearl": "Fournier: tomografía solo en el estable; nunca a costa del desbridamiento.",
+      "trap": "Querer delimitar la extensión antes de operar a un paciente inestable.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, Fournier: imágenes",
+          "texto": "In patients with Fournier’s gangrene, we recommend that imaging should not delay surgical intervention"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, Fournier: inestable",
+          "texto": "In patients with Fournier’s gangrene and hemodynamic instability persisting after proper resuscitation, we suggest against CT imaging"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: la inestabilidad persistente la contraindica en la práctica.",
+        "Correcta: sin tomografía y sin retrasar la cirugía.",
+        "No: el problema es el retraso, no el contraste.",
+        "No: la resonancia tampoco debe retrasar la cirugía."
+      ]
+    },
+    {
+      "id": "cir-c139",
+      "topic": "Proctología · Cuerpo extraño rectal: estudio inicial",
+      "difficulty": "residencia",
+      "src": "wses_anorrectal21",
+      "vignette": "Hombre de 38 años, estable, refiere un <span class='hy'>objeto de vidrio retenido en el recto</span> desde hace 6 horas. No hay signos de peritonitis. ¿Qué haces primero?",
+      "options": [
+        "Tacto rectal para definir la altura del objeto",
+        "Tomografía de abdomen con contraste",
+        "Radiografías de tórax, abdomen y pelvis en dos proyecciones",
+        "Extracción inmediata bajo sedación"
+      ],
+      "correct": 2,
+      "whyCorrect": "Se recomiendan radiografías anteroposterior y lateral para definir posición, forma, tamaño y neumoperitoneo. El tacto rectal se sugiere hacerlo después de la radiografía para evitar lesiones al examinador.",
+      "pearl": "Primero radiografía, después tacto rectal.",
+      "trap": "Empezar por el tacto ante un objeto que puede ser cortante.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, cuerpo extraño: radiografía",
+          "texto": "we recommend lateral and anteroposterior plain X-ray film of the chest, abdomen, and pelvis to identify the foreign body position"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, cuerpo extraño: tacto",
+          "texto": "we suggest to perform digital rectal examination after the acquisition of an abdomen X-ray, whenever possible, to prevent accidental injury to the surgeon from sharp objects"
+        },
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, cuerpo extraño: tomografía",
+          "texto": "In hemodynamically stable patients with suspected retained anorectal foreign body and a suspected perforation, we recommend a contrast enhanced CT scan of the abdomen"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: se hace después de la radiografía.",
+        "No: la tomografía es para el estable con sospecha de perforación.",
+        "Correcta: ubica el objeto y busca neumoperitoneo.",
+        "No: antes hay que definir forma, posición y perforación."
+      ]
+    },
+    {
+      "id": "cir-c140",
+      "topic": "Proctología · Várices anorrectales sangrantes: meta de hemoglobina",
+      "difficulty": "residencia",
+      "src": "wses_anorrectal21",
+      "vignette": "Paciente cirrótico con sangrado grave por várices anorrectales, en reanimación. ¿Qué <span class='hy'>metas de hemoglobina y presión arterial media</span> se recomiendan?",
+      "options": [
+        "Hemoglobina > 9 g/dL y PAM > 65 mm Hg",
+        "Hemoglobina > 7 g/dL y PAM > 65 mm Hg",
+        "Hemoglobina > 7 g/dL y PAM > 85 mm Hg",
+        "Hemoglobina > 10 g/dL y PAM > 75 mm Hg"
+      ],
+      "correct": 1,
+      "whyCorrect": "Se recomienda mantener hemoglobina por encima de 7 g/dL y presión arterial media mayor de 65 mm Hg, evitando la sobrecarga de líquidos.",
+      "pearl": "En sangrado variceal la transfusión es restrictiva.",
+      "trap": "Transfundir hasta metas altas, con más presión portal.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, várices: reanimación",
+          "texto": "In patients with anorectal varices and severe bleeding, we recommend to maintain an Hb level of at least > 7 g/dl (4.5 mmol/l) during the resuscitation phase and a mean arterial pressure > 65 mmhg, but avoiding fluid overload"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: la meta de hemoglobina es 7 g/dL.",
+        "Correcta: estrategia restrictiva y sin sobrecarga.",
+        "No: la PAM meta es 65 mm Hg.",
+        "No: ambas metas son más altas de lo recomendado."
+      ]
+    },
+    {
+      "id": "cir-c141",
+      "topic": "Proctología · Várices anorrectales: momento de la colonoscopia urgente",
+      "difficulty": "dificil",
+      "src": "wses_anorrectal21",
+      "vignette": "Paciente con hipertensión portal y sangrado rectal que <span class='hy'>continúa activo</span>, con sospecha de várices anorrectales. ¿En qué plazo se sugiere la colonoscopia urgente con endoscopia alta?",
+      "options": [
+        "Dentro de 6 horas",
+        "Dentro de 12 horas",
+        "Dentro de 48 horas",
+        "Dentro de 24 horas"
+      ],
+      "correct": 3,
+      "whyCorrect": "Ante signos de alto riesgo o sangrado activo se sugiere colonoscopia urgente, con endoscopia alta, dentro de las 24 horas de la presentación.",
+      "pearl": "Primera línea: anoproctoscopia o sigmoidoscopia flexible; si hay alto riesgo, colonoscopia en 24 horas.",
+      "trap": "Aplazar la colonoscopia pese a que el sangrado sigue activo.",
+      "cita": [
+        {
+          "donde": "Guía WSES-AAST de urgencias anorrectales 2021, várices: endoscopia",
+          "texto": "In patients with suspected bleeding anorectal varices and high-risk features or evidence of ongoing bleeding, we suggest to perform an urgent colonoscopy (plus upper endoscopy) within 24 hours of presentation"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: el plazo sugerido es de 24 horas.",
+        "No: el plazo sugerido es de 24 horas.",
+        "No: con sangrado activo no se espera tanto.",
+        "Correcta: dentro de las 24 horas."
       ]
     }
   ],

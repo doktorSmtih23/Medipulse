@@ -5708,6 +5708,103 @@ MP_CONTENIDO.agregar({
         "No: el agonista alfa-adrenérgico listado se dosifica cada 12 horas, no cada 6, y no se indica tras un único episodio.",
         "No: el mismo capítulo señala que el resultado del tilt test no se relaciona con la probabilidad de recurrencia."
       ]
+    },
+    {
+      "id": "ped-c174",
+      "topic": "Infectología pediátrica · Sepsis: clasificación con el puntaje de Phoenix",
+      "difficulty": "residencia",
+      "src": "phoenix24",
+      "vignette": "Niña de 4 años con neumonía. Su puntaje de Phoenix es de 3: 2 puntos respiratorios y 1 de coagulación, con <span class='hy'>0 puntos cardiovasculares</span>. ¿Cómo se clasifica?",
+      "options": [
+        "Choque séptico",
+        "Sepsis grave",
+        "Sepsis",
+        "Infección con respuesta inflamatoria sistémica"
+      ],
+      "correct": 2,
+      "whyCorrect": "Con infección sospechada y 2 puntos o más es sepsis. El choque séptico exige al menos 1 punto cardiovascular. El término sepsis grave se considera redundante.",
+      "pearl": "Sepsis: Phoenix ≥ 2. Choque: sepsis más ≥ 1 punto cardiovascular.",
+      "trap": "Seguir usando SIRS y sepsis grave en pediatría.",
+      "cita": [
+        {
+          "donde": "Schlapbach LJ et al. JAMA 2024;331:665, resumen",
+          "texto": "Pediatric sepsis in children (<18 years) with suspected infection was identified by at least 2 points in the novel Phoenix Sepsis Score, including dysfunction of the respiratory, cardiovascular, coagulation, and/or neurological systems; and septic shock as sepsis with at least 1 cardiovascular point in the Phoenix Sepsis Score."
+        },
+        {
+          "donde": "Schlapbach LJ et al. JAMA 2024;331:665, resumen",
+          "texto": "prior pediatric sepsis criteria that used systemic inflammatory response syndrome (SIRS) criteria, which have poor predictive properties, and included the redundant term, severe sepsis"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: no tiene puntos cardiovasculares.",
+        "No: ese término se considera redundante.",
+        "Correcta: 3 puntos sin componente cardiovascular.",
+        "No: los criterios de SIRS predicen mal y fueron reemplazados."
+      ]
+    },
+    {
+      "id": "ped-c175",
+      "topic": "Infectología pediátrica · Sepsis: puntaje mínimo para definirla",
+      "difficulty": "basica",
+      "src": "phoenix24",
+      "vignette": "Niño de 6 años con infección sospechada en urgencias. ¿Cuál es el <span class='hy'>puntaje mínimo de Phoenix</span> que define sepsis?",
+      "options": [
+        "1 punto",
+        "2 puntos",
+        "3 puntos",
+        "4 puntos"
+      ],
+      "correct": 1,
+      "whyCorrect": "Sepsis es infección sospechada con 2 puntos o más en el puntaje de Phoenix.",
+      "pearl": "Phoenix evalúa respiratorio, cardiovascular, coagulación y neurológico.",
+      "trap": "Creer que un solo punto de cualquier sistema basta.",
+      "cita": [
+        {
+          "donde": "Schlapbach LJ et al. JAMA 2024;331:665, resumen",
+          "texto": "Pediatric sepsis in children (<18 years) with suspected infection was identified by at least 2 points in the novel Phoenix Sepsis Score, including dysfunction of the respiratory, cardiovascular, coagulation, and/or neurological systems; and septic shock as sepsis with at least 1 cardiovascular point in the Phoenix Sepsis Score."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: se requieren al menos 2.",
+        "Correcta: 2 puntos o más.",
+        "No: el umbral es menor.",
+        "No: el umbral es menor."
+      ]
+    },
+    {
+      "id": "ped-c176",
+      "topic": "Infectología pediátrica · Sepsis: lactato que suma punto cardiovascular",
+      "difficulty": "dificil",
+      "src": "phoenix24",
+      "vignette": "Niño con sepsis, sin hipotensión grave para la edad ni vasoactivos. ¿A partir de qué <span class='hy'>lactato</span> hay componente cardiovascular que lo define como choque séptico?",
+      "options": [
+        "Mayor de 2 mmol/L",
+        "Mayor de 3 mmol/L",
+        "Mayor de 4 mmol/L",
+        "Mayor de 5 mmol/L"
+      ],
+      "correct": 3,
+      "whyCorrect": "El componente cardiovascular incluye hipotensión grave para la edad, lactato mayor de 5 mmol/L o necesidad de vasoactivos.",
+      "pearl": "En pediatría, el corte del resumen de Phoenix es lactato > 5 mmol/L.",
+      "trap": "Extrapolar el corte de 2 mmol/L de la definición de choque del adulto.",
+      "cita": [
+        {
+          "donde": "Schlapbach LJ et al. JAMA 2024;331:665, resumen",
+          "texto": "Septic shock was defined as children with sepsis who had cardiovascular dysfunction, indicated by at least 1 cardiovascular point in the Phoenix Sepsis Score, which included severe hypotension for age, blood lactate exceeding 5 mmol/L, or need for vasoactive medication."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: es el corte del adulto, no el de esta definición.",
+        "No: el corte es mayor de 5.",
+        "No: el corte es mayor de 5.",
+        "Correcta: más de 5 mmol/L."
+      ]
     }
   ],
   "fichas": [
