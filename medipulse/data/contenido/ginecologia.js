@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 4,
@@ -1655,7 +1655,7 @@ MP_CONTENIDO.agregar({
       "id": "gin-c46",
       "topic": "Infecciones en el embarazo · Dengue en la gestante",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Gestante de <span class='hy'>28 semanas</span> con dengue en el día 3, sin signos de alarma. Tolera la vía oral, orina bien y está estable. ¿Qué haces?",
       "options": [
         "Hospitalizar",
@@ -1669,11 +1669,11 @@ MP_CONTENIDO.agregar({
       "trap": "Manejar a la gestante como cualquier dengue sin signos de alarma en casa.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Criterios de hospitalización",
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Criterios de hospitalización",
           "texto": "Se sugiere hospitalizar aquellos pacientes que presenten dengue más cualquiera de lo siguiente: • Dengue con signos de alarma • Dengue grave • Intolerancia a la vía oral • Dificultad respiratoria • Acortamiento de la presión de pulso • Prolongación de llenado capilar (mayor de 2 segundos) • Hipotensión arterial • Insuficiencia renal aguda • Embarazo • Coagulopatía"
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "Correcta: el embarazo es criterio de hospitalización en dengue, aunque no haya signos de alarma.",
         "No: la gestante con dengue se hospitaliza aunque esté estable.",
