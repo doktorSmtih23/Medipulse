@@ -5,11 +5,12 @@ MP_CONTENIDO.agregar({
   "especialidad": "Toxicología",
   "prefijo": "tox",
   "paquete": "toxicologia",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "revision": "verificada",
   "casos": [
     {
       "id": "tox-c01",
+      "tipo": "conducta",
       "topic": "Acetaminofén · Nivel sobre la línea de tratamiento",
       "difficulty": "residencia",
       "src": "dart_apap23",
@@ -44,6 +45,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c02",
+      "tipo": "conducta",
       "topic": "Acetaminofén · Hora de ingesta desconocida",
       "difficulty": "dificil",
       "src": "dart_apap23",
@@ -82,6 +84,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c03",
+      "tipo": "conducta",
       "topic": "Acetaminofén · Ingesta supraterapéutica repetida",
       "difficulty": "residencia",
       "src": "dart_apap23",
@@ -116,6 +119,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c04",
+      "tipo": "conducta",
       "topic": "Acetaminofén · Criterios para suspender la acetilcisteína",
       "difficulty": "avanzada",
       "src": "dart_apap23",
@@ -154,6 +158,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c05",
+      "tipo": "conducta",
       "topic": "Acetaminofén · Hemodiálisis",
       "difficulty": "avanzada",
       "src": "dart_apap23",
@@ -188,6 +193,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c06",
+      "tipo": "conducta",
       "topic": "Opioides · Depresión respiratoria con pulso",
       "difficulty": "basica",
       "src": "aha_rcp",
@@ -226,6 +232,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c07",
+      "tipo": "conducta",
       "topic": "Opioides · Paro cardiaco",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -260,6 +267,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c08",
+      "tipo": "conducta",
       "topic": "Opioides · Observación tras la naloxona",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -298,6 +306,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c09",
+      "tipo": "datos",
       "topic": "Organofosforados · Atropina sin respuesta",
       "difficulty": "residencia",
       "src": "eddleston_op04",
@@ -328,6 +337,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c10",
+      "tipo": "conducta",
       "topic": "Organofosforados · Metas de atropinización",
       "difficulty": "dificil",
       "src": "eddleston_op04",
@@ -366,6 +376,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c11",
+      "tipo": "conducta",
       "topic": "Organofosforados · Toxicidad por atropina",
       "difficulty": "dificil",
       "src": "eddleston_op04",
@@ -400,6 +411,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c12",
+      "tipo": "conducta",
       "topic": "Organofosforados · Síndrome intermedio",
       "difficulty": "avanzada",
       "src": "eddleston_op04",
@@ -434,6 +446,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c13",
+      "tipo": "conducta",
       "topic": "Carbamatos · Uso de oximas",
       "difficulty": "residencia",
       "src": "eddleston_op04",
@@ -468,6 +481,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c14",
+      "tipo": "conducta",
       "topic": "Anticolinérgicos · Antes de la fisostigmina",
       "difficulty": "dificil",
       "src": "hoffman_tox25",
@@ -502,6 +516,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c15",
+      "tipo": "conducta",
       "topic": "Benzodiacepinas · Uso de flumazenil",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
@@ -536,6 +551,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c16",
+      "tipo": "conducta",
       "topic": "Tricíclicos · QRS ancho",
       "difficulty": "residencia",
       "src": "vega_afp24",
@@ -574,6 +590,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c17",
+      "tipo": "conducta",
       "topic": "Anestésicos locales · Toxicidad sistémica: cociente CC:CNS",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -604,6 +621,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c18",
+      "tipo": "conducta",
       "topic": "Anestésicos locales · Toxicidad sistémica: indicación de emulsión lipídica",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -634,6 +652,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c19",
+      "tipo": "datos",
       "topic": "Anestésicos locales · Toxicidad sistémica: dosis de emulsión lipídica según el peso",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -664,6 +683,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c20",
+      "tipo": "conducta",
       "topic": "Anestésicos locales · Toxicidad sistémica: primer paso ante convulsiones",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -694,6 +714,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c21",
+      "tipo": "conducta",
       "topic": "Anestésicos locales · Toxicidad sistémica: paro cardiaco y epinefrina",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -724,6 +745,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c22",
+      "tipo": "conducta",
       "topic": "Anestésicos locales · Toxicidad sistémica: propofol no sustituye la emulsión lipídica",
       "difficulty": "residencia",
       "src": "ajem_last22",
@@ -754,6 +776,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c23",
+      "tipo": "conducta",
       "topic": "Toxidrome simpaticomimético · Manejo de la agitación",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
@@ -784,6 +807,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c24",
+      "tipo": "diagnostico",
       "topic": "Síndrome serotoninérgico · Hallazgo neuromuscular característico",
       "difficulty": "residencia",
       "src": "volpi_ss13",
@@ -818,6 +842,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c25",
+      "tipo": "diagnostico",
       "topic": "Toxidromes · Piel seca vs. piel húmeda como dato diferencial",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
@@ -852,6 +877,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "tox-c26",
+      "tipo": "conducta",
       "topic": "Serpientes y alacranes · Accidente ofídico Bothrópico: dosis del antiveneno según gravedad",
       "difficulty": "residencia",
       "src": "minsalud_tox_ofidico",

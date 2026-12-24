@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "ort-c01",
+      "tipo": "conducta",
       "topic": "Ortopedia infantil · Artritis séptica de cadera",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -39,6 +40,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c02",
+      "tipo": "conducta",
       "topic": "Ortopedia infantil · Sinovitis transitoria de cadera",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -73,6 +75,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c03",
+      "tipo": "diagnostico",
       "topic": "Ortopedia infantil · Perthes",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -107,6 +110,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c04",
+      "tipo": "conducta",
       "topic": "Ortopedia infantil · Epifisiólisis femoral proximal",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -141,6 +145,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c05",
+      "tipo": "conducta",
       "topic": "Ortopedia infantil · Pie zambo",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -171,6 +176,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c06",
+      "tipo": "diagnostico",
       "topic": "Ortopedia infantil · Osgood-Schlatter",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -201,6 +207,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c07",
+      "tipo": "conducta",
       "topic": "Traumatología · Fractura del cuello femoral",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -231,6 +238,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c08",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Luxación anterior de hombro",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -261,6 +269,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c09",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Fractura de diáfisis humeral",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -291,6 +300,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c10",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Embolia grasa",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -325,6 +335,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c11",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Rotura del tendón de Aquiles",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -355,6 +366,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c12",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Ligamento cruzado anterior",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -385,6 +397,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c13",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Osteoma osteoide",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -415,6 +428,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c14",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Osteosarcoma: diagnóstico",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -449,6 +463,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c15",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Osteosarcoma: tratamiento",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -483,6 +498,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c16",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Ewing",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -521,6 +537,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c17",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Tumor de células gigantes",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -555,6 +572,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c18",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Osteocondroma",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -589,6 +607,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c19",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Quiste óseo esencial",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -619,6 +638,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c20",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Condrosarcoma",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -653,6 +673,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c21",
+      "tipo": "diagnostico",
       "topic": "Tumores óseos · Metástasis óseas: origen",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -683,6 +704,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c22",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Metástasis óseas: fractura inminente",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -713,6 +735,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c23",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Biopsia de un tumor óseo",
       "difficulty": "dificil",
       "src": "cto_tm",
@@ -743,6 +766,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c24",
+      "tipo": "conducta",
       "topic": "Tumores óseos · Encondroma",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -773,6 +797,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c27",
+      "tipo": "conducta",
       "topic": "Traumatología · Síndrome compartimental",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -803,6 +828,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c28",
+      "tipo": "conducta",
       "topic": "Traumatología · Fractura de escafoides",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -833,6 +859,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c29",
+      "tipo": "conducta",
       "topic": "Traumatología · Luxación traumática de cadera",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -863,6 +890,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c30",
+      "tipo": "conducta",
       "topic": "Traumatología · Fractura abierta",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -893,6 +921,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c25",
+      "tipo": "conducta",
       "topic": "Traumatología · Luxación de rodilla con índice tobillo-brazo bajo",
       "difficulty": "residencia",
       "src": "ocna_rodilla25",
@@ -927,6 +956,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c26",
+      "tipo": "conducta",
       "topic": "Traumatología · Luxación de rodilla con índice tobillo-brazo normal",
       "difficulty": "residencia",
       "src": "ocna_rodilla25",
@@ -961,6 +991,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c27",
+      "tipo": "conducta",
       "topic": "Traumatología · Luxación abierta de rodilla",
       "difficulty": "residencia",
       "src": "ocna_rodilla25",
@@ -991,6 +1022,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c28",
+      "tipo": "conducta",
       "topic": "Traumatología · Lesión del nervio peroneo en la luxación de rodilla",
       "difficulty": "dificil",
       "src": "ocna_rodilla25",
@@ -1025,6 +1057,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c29",
+      "tipo": "conducta",
       "topic": "Traumatología · Prevención secundaria tras fractura de cadera",
       "difficulty": "basica",
       "src": "jama_cadera26",
@@ -1055,6 +1088,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c30",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Clasificación de la fractura de cadera",
       "difficulty": "basica",
       "src": "jama_cadera26",
@@ -1085,6 +1119,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c31",
+      "tipo": "datos",
       "topic": "Traumatología · Pronóstico de la fractura de cadera",
       "difficulty": "residencia",
       "src": "jama_cadera26",
@@ -1115,6 +1150,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c32",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Lesión de nervio periférico: clasificación de Seddon",
       "difficulty": "residencia",
       "src": "jcot_nervio19",
@@ -1145,6 +1181,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c33",
+      "tipo": "conducta",
       "topic": "Traumatología · Lesión de nervio periférico: axonotmesis vs. neurotmesis",
       "difficulty": "residencia",
       "src": "jcot_nervio19",
@@ -1175,6 +1212,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c34",
+      "tipo": "diagnostico",
       "topic": "Traumatología · Lesión de nervio periférico: momento del EMG",
       "difficulty": "residencia",
       "src": "jcot_nervio19",
@@ -1205,6 +1243,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c35",
+      "tipo": "conducta",
       "topic": "Traumatología · Lesión de nervio periférico: trauma penetrante vs. contuso",
       "difficulty": "residencia",
       "src": "jcot_nervio19",
@@ -1235,6 +1274,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ort-c37",
+      "tipo": "conducta",
       "topic": "Traumatología · Lesión de nervio periférico: brecha nerviosa y tipo de reparación",
       "difficulty": "residencia",
       "src": "jcot_nervio19",

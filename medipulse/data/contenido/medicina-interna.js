@@ -10,6 +10,7 @@ MP_CONTENIDO.agregar({
   "casos": [
     {
       "id": 1,
+      "tipo": "conducta",
       "topic": "Cardiología · SCA",
       "difficulty": "dificil",
       "src": "acc_acs",
@@ -44,6 +45,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 2,
+      "tipo": "conducta",
       "topic": "Sepsis · Reanimación",
       "difficulty": "dificil",
       "src": "ssc26",
@@ -82,6 +84,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 3,
+      "tipo": "conducta",
       "topic": "Endocrinología · Crisis Hiperglucémica",
       "difficulty": "dificil",
       "src": "ada_cri",
@@ -116,6 +119,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 7,
+      "tipo": "conducta",
       "topic": "Neurología · ACV Isquémico",
       "difficulty": "dificil",
       "src": "aha_acv",
@@ -180,6 +184,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 13,
+      "tipo": "conducta",
       "topic": "Nefrología · Hiperkalemia",
       "difficulty": "dificil",
       "src": "ukka_k",
@@ -218,6 +223,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 14,
+      "tipo": "conducta",
       "topic": "Anafilaxia · Vía Aérea",
       "difficulty": "residencia",
       "src": "rcuk_ana",
@@ -246,6 +252,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 16,
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP",
       "difficulty": "dificil",
       "src": "aha_tep",
@@ -274,6 +281,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 21,
+      "tipo": "conducta",
       "topic": "Cardiología · Arritmias",
       "difficulty": "residencia",
       "src": "acc_fa",
@@ -334,6 +342,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c01",
+      "tipo": "diagnostico",
       "topic": "Cardiología · Insuficiencia cardíaca",
       "difficulty": "residencia",
       "src": "esc_ic26",
@@ -368,6 +377,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c02",
+      "tipo": "datos",
       "topic": "Neumología · Neumonía adquirida en la comunidad",
       "difficulty": "residencia",
       "src": "nice_nm",
@@ -410,6 +420,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c03",
+      "tipo": "conducta",
       "topic": "Neumología · NAC ambulatoria",
       "difficulty": "basica",
       "src": "acin_nac26",
@@ -456,6 +467,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c04",
+      "tipo": "conducta",
       "topic": "Neumología · NAC hospitalizada",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -498,6 +510,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c05",
+      "tipo": "conducta",
       "topic": "Neumología · NAC grave",
       "difficulty": "dificil",
       "src": "acin_nac26",
@@ -552,6 +565,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c06",
+      "tipo": "conducta",
       "topic": "Neumología · NAC e influenza",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -590,6 +604,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c07",
+      "tipo": "datos",
       "qtype": "directa",
       "topic": "Neumología · NAC: duración del antibiótico",
       "difficulty": "basica",
@@ -625,6 +640,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c08",
+      "tipo": "datos",
       "qtype": "directa",
       "topic": "Neumología · NAC con derrame",
       "difficulty": "residencia",
@@ -664,6 +680,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c09",
+      "tipo": "critica",
       "qtype": "critica",
       "topic": "Nefrología · Lectura crítica: CONFIDENCE",
       "difficulty": "dificil",
@@ -711,6 +728,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c10",
+      "tipo": "critica",
       "qtype": "critica",
       "topic": "Nefrología · Lectura crítica: interpretar el resultado",
       "difficulty": "dificil",
@@ -746,6 +764,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c11",
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP: dímero D ajustado por edad",
       "difficulty": "residencia",
       "src": "tep26",
@@ -788,6 +807,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c12",
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP: algoritmo YEARS",
       "difficulty": "residencia",
       "src": "tep26",
@@ -822,6 +842,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c13",
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP: alta probabilidad",
       "difficulty": "basica",
       "src": "tep26",
@@ -868,6 +889,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c14",
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP sin angioTC posible",
       "difficulty": "residencia",
       "src": "tep26",
@@ -910,6 +932,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c15",
+      "tipo": "diagnostico",
       "topic": "Neumología · TEP en el embarazo",
       "difficulty": "dificil",
       "src": "tep26",
@@ -948,6 +971,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c16",
+      "tipo": "datos",
       "qtype": "directa",
       "topic": "Cardiología · PRECISE-DAPT",
       "difficulty": "residencia",
@@ -987,6 +1011,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c17",
+      "tipo": "conducta",
       "topic": "Cardiología · Prasugrel: a quién no",
       "difficulty": "residencia",
       "src": "triton",
@@ -1017,6 +1042,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c18",
+      "tipo": "critica",
       "qtype": "critica",
       "topic": "Cardiología · Lectura crítica: TRITON-TIMI 38",
       "difficulty": "dificil",
@@ -1060,6 +1086,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c19",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA con anticoagulación oral",
       "difficulty": "dificil",
       "src": "acc_antiag26",
@@ -1090,6 +1117,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c20",
+      "tipo": "diagnostico",
       "topic": "Neurología · Hidrocefalia de presión normal",
       "difficulty": "residencia",
       "src": "jama_inph",
@@ -1148,6 +1176,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c21",
+      "tipo": "diagnostico",
       "topic": "Neurología · HPN vs Parkinson vs Alzheimer",
       "difficulty": "residencia",
       "src": "jama_inph",
@@ -1202,6 +1231,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c22",
+      "tipo": "diagnostico",
       "topic": "Neurología · Demencia atípica",
       "difficulty": "dificil",
       "src": "jama_dem",
@@ -1244,6 +1274,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c23",
+      "tipo": "datos",
       "qtype": "directa",
       "topic": "Neurología · Tamizaje cognitivo (MoCA)",
       "difficulty": "basica",
@@ -1283,6 +1314,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c177",
+      "tipo": "diagnostico",
       "topic": "Neurología · Demencia: evaluación inicial de causas reversibles",
       "difficulty": "residencia",
       "src": "jama_dem",
@@ -1317,6 +1349,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c178",
+      "tipo": "diagnostico",
       "topic": "Neurología · Demencia: neuroimagen estructural en la evaluación inicial",
       "difficulty": "residencia",
       "src": "aan_dem01",
@@ -1351,6 +1384,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c179",
+      "tipo": "diagnostico",
       "topic": "Neurología · Demencia por cuerpos de Lewy",
       "difficulty": "residencia",
       "src": "cto_demencias",
@@ -1381,6 +1415,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c24",
+      "tipo": "diagnostico",
       "topic": "Neurología · Dolor neuropático: graduación",
       "difficulty": "residencia",
       "src": "nrdp_np",
@@ -1423,6 +1458,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c25",
+      "tipo": "conducta",
       "topic": "Neurología · Dolor neuropático: tratamiento",
       "difficulty": "basica",
       "src": "nrdp_np",
@@ -1461,6 +1497,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c26",
+      "tipo": "diagnostico",
       "topic": "Dermatología · Onicomicosis",
       "difficulty": "basica",
       "src": "afp_tinea",
@@ -1503,6 +1540,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c27",
+      "tipo": "diagnostico",
       "topic": "Dermatología · Tiña crural vs candidiasis",
       "difficulty": "residencia",
       "src": "afp_tinea",
@@ -1545,6 +1583,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c28",
+      "tipo": "diagnostico",
       "topic": "Cardiología · Troponina de alta sensibilidad",
       "difficulty": "dificil",
       "src": "udea_mi26",
@@ -1579,6 +1618,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c29",
+      "tipo": "diagnostico",
       "topic": "Endocrinología · Hiperaldosteronismo primario",
       "difficulty": "residencia",
       "src": "udea_mi26",
@@ -1613,6 +1653,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c30",
+      "tipo": "conducta",
       "topic": "Infectología · Profilaxis de endocarditis",
       "difficulty": "basica",
       "src": "udea_mi26",
@@ -1647,6 +1688,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c31",
+      "tipo": "conducta",
       "topic": "Neurología · Encefalitis herpética",
       "difficulty": "residencia",
       "src": "udea_neuro26",
@@ -1685,6 +1727,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c32",
+      "tipo": "conducta",
       "topic": "Neurología · Síndrome de Guillain-Barré",
       "difficulty": "residencia",
       "src": "udea_neuro26",
@@ -1719,6 +1762,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c33",
+      "tipo": "diagnostico",
       "topic": "Neurología · Síndrome vestibular agudo",
       "difficulty": "dificil",
       "src": "udea_neuro26",
@@ -1757,6 +1801,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c34",
+      "tipo": "conducta",
       "topic": "Toxicología · Encefalopatía de Wernicke",
       "difficulty": "basica",
       "src": "udea_psiq26",
@@ -1795,6 +1840,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c35",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue con signos de alarma",
       "difficulty": "residencia",
       "src": "lancet_dengue",
@@ -1825,6 +1871,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c36",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: fase crítica",
       "difficulty": "residencia",
       "src": "lancet_dengue",
@@ -1855,6 +1902,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c37",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: plaquetas bajas",
       "difficulty": "residencia",
       "src": "lancet_dengue",
@@ -1885,6 +1933,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c38",
+      "tipo": "diagnostico",
       "topic": "Infectología · Dengue: diagnóstico",
       "difficulty": "residencia",
       "src": "lancet_dengue",
@@ -1919,6 +1968,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c39",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: vacuna",
       "difficulty": "dificil",
       "src": "lancet_dengue",
@@ -1953,6 +2003,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c40",
+      "tipo": "conducta",
       "topic": "Neumología · Asma leve: AIR",
       "difficulty": "residencia",
       "src": "gina26",
@@ -1987,6 +2038,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c41",
+      "tipo": "conducta",
       "topic": "Neumología · Asma: rescate con ICS-formoterol",
       "difficulty": "dificil",
       "src": "gina26",
@@ -2017,6 +2069,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c42",
+      "tipo": "diagnostico",
       "topic": "Gastroenterología · Peritonitis bacteriana espontánea",
       "difficulty": "residencia",
       "src": "jama_cirrosis",
@@ -2047,6 +2100,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c43",
+      "tipo": "conducta",
       "topic": "Gastroenterología · Encefalopatía hepática",
       "difficulty": "residencia",
       "src": "jama_cirrosis",
@@ -2077,6 +2131,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c44",
+      "tipo": "conducta",
       "topic": "Gastroenterología · Hemorragia digestiva alta no variceal",
       "difficulty": "residencia",
       "src": "bmj_hda25",
@@ -2107,6 +2162,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c45",
+      "tipo": "conducta",
       "topic": "Gastroenterología · Sangrado variceal",
       "difficulty": "dificil",
       "src": "bmj_hda25",
@@ -2141,6 +2197,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c46",
+      "tipo": "conducta",
       "topic": "Infectología · Sífilis latente tardía",
       "difficulty": "residencia",
       "src": "jama_sifilis25",
@@ -2171,6 +2228,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c47",
+      "tipo": "conducta",
       "topic": "Infectología · Reacción de Jarisch-Herxheimer",
       "difficulty": "residencia",
       "src": "jama_sifilis25",
@@ -2201,6 +2259,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c48",
+      "tipo": "conducta",
       "topic": "Infectología · Malaria grave",
       "difficulty": "residencia",
       "src": "malj_malaria22",
@@ -2231,6 +2290,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c49",
+      "tipo": "conducta",
       "topic": "Infectología · Posexposición al VIH: profilaxis",
       "difficulty": "residencia",
       "src": "gpc_vih_ad",
@@ -2265,6 +2325,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c50",
+      "tipo": "conducta",
       "topic": "Infectología · Inicio de la terapia antirretroviral",
       "difficulty": "basica",
       "src": "gpc_vih_ad",
@@ -2295,6 +2356,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c51",
+      "tipo": "conducta",
       "topic": "Infectología · Esquema antirretroviral inicial",
       "difficulty": "dificil",
       "src": "gpc_vih_ad",
@@ -2333,6 +2395,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c52",
+      "tipo": "conducta",
       "topic": "Infectología · Pneumocystis: profilaxis en VIH",
       "difficulty": "dificil",
       "src": "gpc_vih_ad",
@@ -2367,6 +2430,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c53",
+      "tipo": "conducta",
       "topic": "Infectología · Criptococo: profilaxis en VIH",
       "difficulty": "residencia",
       "src": "gpc_vih_ad",
@@ -2397,6 +2461,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c54",
+      "tipo": "conducta",
       "topic": "Infectología · Prevención del VIH: PrEP",
       "difficulty": "residencia",
       "src": "gpc_vih_ad",
@@ -2435,6 +2500,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c55",
+      "tipo": "conducta",
       "topic": "Hematología · PTT inmune",
       "difficulty": "residencia",
       "src": "jama_ttp25",
@@ -2473,6 +2539,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c56",
+      "tipo": "diagnostico",
       "topic": "Gastroenterología · Intestino irritable",
       "difficulty": "basica",
       "src": "nrdp_ibs26",
@@ -2511,6 +2578,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c57",
+      "tipo": "datos",
       "topic": "Infectología · Dengue con signos de alarma en el adulto mayor",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -2545,6 +2613,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c58",
+      "tipo": "diagnostico",
       "topic": "Infectología · Dengue grave: choque que no mejora",
       "difficulty": "dificil",
       "src": "jim_dengue24",
@@ -2579,6 +2648,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c59",
+      "tipo": "diagnostico",
       "topic": "Neumología · EPOC: diagnóstico con espirometría",
       "difficulty": "basica",
       "src": "gold27",
@@ -2613,6 +2683,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c60",
+      "tipo": "diagnostico",
       "topic": "Neumología · EPOC: espirometría prebroncodilatador normal",
       "difficulty": "residencia",
       "src": "gold27",
@@ -2647,6 +2718,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c61",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: escalar con una exacerbación moderada (GOLD 2026)",
       "difficulty": "dificil",
       "src": "gold26_cambios",
@@ -2681,6 +2753,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c62",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: tamizaje de cáncer de pulmón",
       "difficulty": "residencia",
       "src": "gold27",
@@ -2711,6 +2784,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c63",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: cigarrillo electrónico para dejar de fumar",
       "difficulty": "basica",
       "src": "gold27",
@@ -2745,6 +2819,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c64",
+      "tipo": "diagnostico",
       "topic": "Neumología · EPOC: definición de exacerbación",
       "difficulty": "residencia",
       "src": "gold27",
@@ -2779,6 +2854,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c65",
+      "tipo": "conducta",
       "topic": "Urgencias · Atragantamiento en el adulto (AHA 2025)",
       "difficulty": "basica",
       "src": "aha_rcp",
@@ -2813,6 +2889,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c66",
+      "tipo": "conducta",
       "topic": "Urgencias · Atragantamiento: pierde la conciencia",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -2847,6 +2924,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c67",
+      "tipo": "conducta",
       "topic": "Reanimación · Adrenalina en ritmo no desfibrilable",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -2881,6 +2959,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c68",
+      "tipo": "conducta",
       "topic": "Reanimación · Adrenalina en fibrilación ventricular",
       "difficulty": "dificil",
       "src": "aha_rcp",
@@ -2915,6 +2994,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c69",
+      "tipo": "conducta",
       "topic": "Reanimación · Acceso vascular en el paro",
       "difficulty": "basica",
       "src": "aha_rcp",
@@ -2949,6 +3029,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c70",
+      "tipo": "conducta",
       "topic": "Reanimación · RCP en el adulto con obesidad",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -2991,6 +3072,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c71",
+      "tipo": "conducta",
       "topic": "Prescripción de ejercicio · Adulto sedentario asintomático",
       "difficulty": "basica",
       "src": "acc_ejercicio26",
@@ -3029,6 +3111,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c72",
+      "tipo": "conducta",
       "topic": "Prescripción de ejercicio · Claudicación intermitente",
       "difficulty": "residencia",
       "src": "acc_ejercicio26",
@@ -3067,6 +3150,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c73",
+      "tipo": "conducta",
       "topic": "Prescripción de ejercicio · Presión arterial antes de entrenar",
       "difficulty": "residencia",
       "src": "acc_ejercicio26",
@@ -3105,6 +3189,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c74",
+      "tipo": "conducta",
       "topic": "Prescripción de ejercicio · Adulto mayor frágil",
       "difficulty": "residencia",
       "src": "acc_ejercicio26",
@@ -3143,6 +3228,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c75",
+      "tipo": "conducta",
       "topic": "Prescripción de ejercicio · Angina estable",
       "difficulty": "residencia",
       "src": "acc_ejercicio26",
@@ -3181,6 +3267,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c76",
+      "tipo": "conducta",
       "topic": "Cardiología · Hipertensión grave sin daño agudo a órgano",
       "difficulty": "residencia",
       "src": "aha_hta25",
@@ -3215,6 +3302,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c77",
+      "tipo": "conducta",
       "topic": "Cardiología · Hipertensión: cómo iniciar el tratamiento",
       "difficulty": "basica",
       "src": "aha_hta25",
@@ -3253,6 +3341,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c78",
+      "tipo": "conducta",
       "topic": "Cardiología · Hipertensión resistente: antes del cuarto fármaco",
       "difficulty": "dificil",
       "src": "aha_hta25",
@@ -3295,6 +3384,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c79",
+      "tipo": "conducta",
       "topic": "Neurología · Presión arterial en el ACV isquémico",
       "difficulty": "residencia",
       "src": "aha_hta25",
@@ -3333,6 +3423,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c80",
+      "tipo": "conducta",
       "topic": "Cardiología · Medición correcta de la presión arterial",
       "difficulty": "basica",
       "src": "aha_hta25",
@@ -3375,6 +3466,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c81",
+      "tipo": "conducta",
       "topic": "Cardiología · Presión alta en el paciente hospitalizado",
       "difficulty": "residencia",
       "src": "aha_hta25",
@@ -3413,6 +3505,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c82",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: grupo ABE y tratamiento inicial",
       "difficulty": "residencia",
       "src": "gold27",
@@ -3447,6 +3540,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c83",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: primer inhalador del grupo E",
       "difficulty": "residencia",
       "src": "gold27",
@@ -3485,6 +3579,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c84",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: escalar sin corticoide inhalado",
       "difficulty": "dificil",
       "src": "gold27",
@@ -3519,6 +3614,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c85",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: terapia biológica",
       "difficulty": "dificil",
       "src": "gold27",
@@ -3557,6 +3653,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c86",
+      "tipo": "conducta",
       "topic": "Neumología · EPOC: disnea persistente",
       "difficulty": "residencia",
       "src": "gold27",
@@ -3587,6 +3684,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c87",
+      "tipo": "datos",
       "topic": "Reanimación · Profundidad de las compresiones (ILCOR 2026)",
       "difficulty": "basica",
       "src": "ilcor26",
@@ -3625,6 +3723,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c88",
+      "tipo": "datos",
       "topic": "Reanimación · Ventilación con vía aérea avanzada (ILCOR 2026)",
       "difficulty": "residencia",
       "src": "ilcor26",
@@ -3663,6 +3762,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c89",
+      "tipo": "conducta",
       "topic": "Reanimación · Trombolíticos durante la RCP (ILCOR 2026)",
       "difficulty": "residencia",
       "src": "ilcor26",
@@ -3701,6 +3801,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c90",
+      "tipo": "conducta",
       "topic": "Reanimación · Ahogamiento: qué hace el rescatista lego (ILCOR 2026)",
       "difficulty": "residencia",
       "src": "ilcor26",
@@ -3739,6 +3840,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c91",
+      "tipo": "conducta",
       "topic": "Reumatología · Arteritis de células gigantes: qué hacer primero",
       "difficulty": "residencia",
       "src": "nejm_gca26",
@@ -3777,6 +3879,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c92",
+      "tipo": "conducta",
       "topic": "Reumatología · Arteritis de células gigantes con amaurosis",
       "difficulty": "dificil",
       "src": "nejm_gca26",
@@ -3807,6 +3910,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c93",
+      "tipo": "diagnostico",
       "topic": "Reumatología · Ecografía después de iniciar glucocorticoides",
       "difficulty": "dificil",
       "src": "nejm_gca26",
@@ -3841,6 +3945,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c94",
+      "tipo": "conducta",
       "topic": "Reumatología · Arteritis de células gigantes: ahorrar glucocorticoides",
       "difficulty": "residencia",
       "src": "nejm_gca26",
@@ -3875,6 +3980,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c95",
+      "tipo": "diagnostico",
       "topic": "Endocrinología · Tamizaje del pie diabético",
       "difficulty": "basica",
       "src": "nrdp_pie26",
@@ -3909,6 +4015,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c96",
+      "tipo": "conducta",
       "topic": "Cardiología · Calcio coronario en cero",
       "difficulty": "residencia",
       "src": "acc_lip26",
@@ -3943,6 +4050,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c97",
+      "tipo": "datos",
       "topic": "Cardiología · Calcio coronario de 100 a 299",
       "difficulty": "residencia",
       "src": "acc_lip26",
@@ -3977,6 +4085,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c98",
+      "tipo": "diagnostico",
       "topic": "Neurología · Esclerosis múltiple: criterios de McDonald 2024",
       "difficulty": "dificil",
       "src": "cont_emdx26",
@@ -4015,6 +4124,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c99",
+      "tipo": "diagnostico",
       "topic": "Neurología · Esclerosis múltiple en mayores de 50 años",
       "difficulty": "dificil",
       "src": "cont_emdx26",
@@ -4049,6 +4159,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c100",
+      "tipo": "diagnostico",
       "topic": "Neurología · Esclerosis múltiple: seudobrote",
       "difficulty": "residencia",
       "src": "cont_emtx26",
@@ -4087,6 +4198,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c101",
+      "tipo": "conducta",
       "topic": "Neurología · Esclerosis múltiple: corticoides en el brote",
       "difficulty": "residencia",
       "src": "cont_emtx26",
@@ -4121,6 +4233,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c102",
+      "tipo": "conducta",
       "topic": "Neurología · Tamizaje de aneurismas intracraneales",
       "difficulty": "residencia",
       "src": "cont_aneu26",
@@ -4155,6 +4268,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c103",
+      "tipo": "conducta",
       "topic": "Neurología · Malformación arteriovenosa no rota",
       "difficulty": "dificil",
       "src": "cont_aneu26",
@@ -4189,6 +4303,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c104",
+      "tipo": "conducta",
       "topic": "Neurología · Estenosis carotídea sintomática",
       "difficulty": "dificil",
       "src": "cont_laa26",
@@ -4223,6 +4338,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c105",
+      "tipo": "conducta",
       "topic": "Neurología · Estenosis intracraneal",
       "difficulty": "dificil",
       "src": "cont_laa26",
@@ -4257,6 +4373,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c106",
+      "tipo": "conducta",
       "topic": "Neurología · Hemorragia lobar y fibrilación auricular",
       "difficulty": "dificil",
       "src": "cont_hic26",
@@ -4291,6 +4408,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c107",
+      "tipo": "conducta",
       "topic": "Neurología · Antiagregante tras una hemorragia intracerebral",
       "difficulty": "dificil",
       "src": "cont_hic26",
@@ -4325,6 +4443,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c108",
+      "tipo": "diagnostico",
       "topic": "Neurología · Guillain-Barré temprano con estudios normales",
       "difficulty": "residencia",
       "src": "cont_gbs26",
@@ -4359,6 +4478,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c109",
+      "tipo": "diagnostico",
       "topic": "Neurología · Síndrome de Miller Fisher",
       "difficulty": "residencia",
       "src": "cont_gbs26",
@@ -4389,6 +4509,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c110",
+      "tipo": "diagnostico",
       "topic": "Neurología · Estudio de la neuropatía diabética típica",
       "difficulty": "residencia",
       "src": "cont_ndiab26",
@@ -4423,6 +4544,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c111",
+      "tipo": "diagnostico",
       "topic": "Endocrinología · Neuropatía autonómica cardiaca",
       "difficulty": "residencia",
       "src": "cont_ndiab26",
@@ -4457,6 +4579,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c112",
+      "tipo": "diagnostico",
       "topic": "Neurología · Hallazgos de la edad en el examen",
       "difficulty": "residencia",
       "src": "cont_nap26",
@@ -4487,6 +4610,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c113",
+      "tipo": "diagnostico",
       "topic": "Infectología · Diagnóstico de tuberculosis pulmonar",
       "difficulty": "residencia",
       "src": "who_tbdx",
@@ -4521,6 +4645,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c114",
+      "tipo": "diagnostico",
       "topic": "Infectología · Tuberculosis en VIH avanzado",
       "difficulty": "dificil",
       "src": "who_tbdx",
@@ -4551,6 +4676,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c115",
+      "tipo": "conducta",
       "topic": "Neurología · Estatus epiléptico refractario",
       "difficulty": "residencia",
       "src": "ics_se25",
@@ -4585,6 +4711,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c116",
+      "tipo": "diagnostico",
       "topic": "Neurología · Coma tras el estatus convulsivo",
       "difficulty": "dificil",
       "src": "ics_se25",
@@ -4619,6 +4746,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c117",
+      "tipo": "conducta",
       "topic": "Neurología · Segunda línea en el estatus",
       "difficulty": "residencia",
       "src": "ics_se25",
@@ -4653,6 +4781,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c118",
+      "tipo": "conducta",
       "topic": "Neurología · Estatus en epiléptico conocido",
       "difficulty": "residencia",
       "src": "ics_se25",
@@ -4687,6 +4816,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c119",
+      "tipo": "conducta",
       "topic": "Neurología · Estatus refractario de inicio nuevo (NORSE)",
       "difficulty": "avanzada",
       "src": "ics_se25",
@@ -4717,6 +4847,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c120",
+      "tipo": "conducta",
       "topic": "Neurología · Herniación uncal",
       "difficulty": "residencia",
       "src": "udea_hte",
@@ -4751,6 +4882,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c121",
+      "tipo": "conducta",
       "topic": "Neurología · Hiperventilación en hipertensión endocraneana",
       "difficulty": "dificil",
       "src": "udea_hte",
@@ -4785,6 +4917,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c122",
+      "tipo": "conducta",
       "topic": "Neurología · Corticoides en el edema cerebral",
       "difficulty": "residencia",
       "src": "udea_hte",
@@ -4819,6 +4952,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c123",
+      "tipo": "conducta",
       "topic": "Neurología · Monitor de presión intracraneal en el TEC",
       "difficulty": "avanzada",
       "src": "udea_hte",
@@ -4853,6 +4987,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c124",
+      "tipo": "conducta",
       "topic": "Neurología · Terapia hiperosmolar en choque",
       "difficulty": "dificil",
       "src": "udea_hte",
@@ -4887,6 +5022,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c125",
+      "tipo": "diagnostico",
       "topic": "Neurología · Hemorragia subaracnoidea con TAC negativa",
       "difficulty": "residencia",
       "src": "aha_hsa23",
@@ -4921,6 +5057,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c126",
+      "tipo": "conducta",
       "topic": "Neurología · Nimodipino en la hemorragia subaracnoidea",
       "difficulty": "basica",
       "src": "aha_hsa23",
@@ -4959,6 +5096,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c127",
+      "tipo": "conducta",
       "topic": "Neurología · Momento de tratar el aneurisma roto",
       "difficulty": "residencia",
       "src": "aha_hsa23",
@@ -4993,6 +5131,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c128",
+      "tipo": "conducta",
       "topic": "Neurología · Anticonvulsivantes en la hemorragia subaracnoidea",
       "difficulty": "dificil",
       "src": "aha_hsa23",
@@ -5027,6 +5166,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c129",
+      "tipo": "conducta",
       "topic": "Neurología · Migraña en el embarazo",
       "difficulty": "basica",
       "src": "afp_mig26",
@@ -5061,6 +5201,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c130",
+      "tipo": "conducta",
       "topic": "Neurología · Cuándo cambiar de triptán",
       "difficulty": "residencia",
       "src": "afp_mig26",
@@ -5095,6 +5236,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c131",
+      "tipo": "conducta",
       "topic": "Urgencias · Atragantamiento en el embarazo avanzado (AHA 2025)",
       "difficulty": "basica",
       "src": "aha_rcp",
@@ -5125,6 +5267,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c132",
+      "tipo": "conducta",
       "topic": "Reanimación · Estabilización inicial tras el RCE (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5155,6 +5298,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c133",
+      "tipo": "conducta",
       "topic": "Reanimación · Posparo: coma persistente pese a suspender sedación (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5189,6 +5333,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c134",
+      "tipo": "conducta",
       "topic": "Reanimación · Posparo: buen despertar neurológico temprano (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5219,6 +5364,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c135",
+      "tipo": "datos",
       "topic": "Reanimación · Posparo: criterios para intervención cardíaca de emergencia (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5249,6 +5395,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c136",
+      "tipo": "conducta",
       "topic": "Reanimación · Paro en el paciente con DAVI: primer paso (AHA 2025)",
       "difficulty": "dificil",
       "src": "aha_rcp",
@@ -5279,6 +5426,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c137",
+      "tipo": "conducta",
       "topic": "Reanimación · DAVI sin pulso palpable pero bien perfundido (AHA 2025)",
       "difficulty": "dificil",
       "src": "aha_rcp",
@@ -5313,6 +5461,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c138",
+      "tipo": "conducta",
       "topic": "Reanimación · DAVI con hipoperfusión franca: cuándo comprimir (AHA 2025)",
       "difficulty": "dificil",
       "src": "aha_rcp",
@@ -5347,6 +5496,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c139",
+      "tipo": "conducta",
       "topic": "Reanimación · Taquicardia de complejo ancho estable refractaria (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5377,6 +5527,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c140",
+      "tipo": "conducta",
       "topic": "Reanimación · Bradicardia inestable refractaria al tratamiento médico (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5407,6 +5558,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c141",
+      "tipo": "conducta",
       "topic": "Reanimación · Vía aérea en trauma craneal y cervical (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5441,6 +5593,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c142",
+      "tipo": "datos",
       "topic": "Reanimación · Regla universal de terminación de la reanimación (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -5475,6 +5628,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c143",
+      "tipo": "datos",
       "topic": "Endocrinología · Diabetes mellitus: criterios diagnósticos",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5505,6 +5659,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c144",
+      "tipo": "diagnostico",
       "topic": "Endocrinología · Diabetes mellitus: clasificación de la hipoglucemia",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5535,6 +5690,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c145",
+      "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus: manejo de la hipoglucemia",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5569,6 +5725,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c146",
+      "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus: cetoacidosis diabética en el embarazo",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5599,6 +5756,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c147",
+      "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus tipo 2: elección del tratamiento farmacológico inicial",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5633,6 +5791,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c148",
+      "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus tipo 2: tratamiento en enfermedad renal crónica",
       "difficulty": "residencia",
       "src": "ada_soc",
@@ -5667,6 +5826,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c149",
+      "tipo": "diagnostico",
       "topic": "Cardiología · Electrocardiograma: criterios de elevación del ST",
       "difficulty": "residencia",
       "src": "ecg_isq21",
@@ -5697,6 +5857,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c150",
+      "tipo": "datos",
       "topic": "Cardiología · Electrocardiograma: umbral de elevación del ST en V2-V3 según sexo y edad",
       "difficulty": "residencia",
       "src": "ecg_isq21",
@@ -5731,6 +5892,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c152",
+      "tipo": "diagnostico",
       "topic": "Cardiología · Electrocardiograma: isquemia sin elevación del ST",
       "difficulty": "residencia",
       "src": "ecg_isq21",
@@ -5761,6 +5923,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c153",
+      "tipo": "datos",
       "topic": "Cardiología · RCV y dislipidemia: intensidad de las estatinas",
       "difficulty": "residencia",
       "src": "aha_lip26",
@@ -5791,6 +5954,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c154",
+      "tipo": "conducta",
       "topic": "Cardiología · RCV y dislipidemia: factores que potencian el riesgo",
       "difficulty": "residencia",
       "src": "aha_lip26",
@@ -5825,6 +5989,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c155",
+      "tipo": "conducta",
       "topic": "Cardiología · RCV y dislipidemia: umbrales que activan la estatina sin calcular el riesgo",
       "difficulty": "residencia",
       "src": "aha_lip26",
@@ -5859,6 +6024,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c157",
+      "tipo": "conducta",
       "topic": "Cardiología · RCV y dislipidemia: escalamiento a estatina de alta intensidad en diabetes",
       "difficulty": "residencia",
       "src": "aha_lip26",
@@ -5889,6 +6055,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c158",
+      "tipo": "conducta",
       "topic": "Cardiología · RCV y dislipidemia: puntaje de calcio coronario en la decisión de estatina",
       "difficulty": "residencia",
       "src": "aha_lip26",
@@ -5919,6 +6086,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c159",
+      "tipo": "diagnostico",
       "topic": "Hepatología · Hepatitis B crónica: fases de la infección",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -5953,6 +6121,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c160",
+      "tipo": "diagnostico",
       "topic": "Hepatología · Hepatitis B crónica: umbral de enfermedad inmunoactiva HBeAg negativo",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -5983,6 +6152,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c161",
+      "tipo": "conducta",
       "topic": "Hepatología · Hepatitis B crónica: antivirales preferidos de primera línea",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -6013,6 +6183,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c162",
+      "tipo": "conducta",
       "topic": "Hepatología · Hepatitis B crónica: escalamiento tras resistencia a lamivudina",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -6043,6 +6214,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c163",
+      "tipo": "conducta",
       "topic": "Hepatología · Hepatitis B crónica: riesgo de reactivación en infección 'resuelta'",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -6073,6 +6245,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c164",
+      "tipo": "conducta",
       "topic": "Hepatología · Hepatitis B crónica: suspensión del análogo",
       "difficulty": "residencia",
       "src": "aasld_hbv25",
@@ -6103,6 +6276,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c165",
+      "tipo": "conducta",
       "topic": "Neurología · Trauma craneoencefálico: clasificación por severidad y transferencia",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6133,6 +6307,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c166",
+      "tipo": "conducta",
       "topic": "Neurología · Trauma craneoencefálico leve: criterios de transferencia",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6163,6 +6338,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c167",
+      "tipo": "datos",
       "topic": "Neurología · Trauma craneoencefálico severo: metas de PIC y presión de perfusión cerebral",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6193,6 +6369,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c168",
+      "tipo": "datos",
       "topic": "Neurología · Trauma craneoencefálico: osmoterapia con solución salina hipertónica",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6223,6 +6400,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c169",
+      "tipo": "conducta",
       "topic": "Neurología · Trauma craneoencefálico: profilaxis anticonvulsiva temprana",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6253,6 +6431,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c170",
+      "tipo": "conducta",
       "topic": "Neurología · Trauma craneoencefálico: ventana para el ácido tranexámico",
       "difficulty": "residencia",
       "src": "rubiano_tec26",
@@ -6283,6 +6462,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c171",
+      "tipo": "diagnostico",
       "topic": "Neurología · Epilepsia: clasificación de crisis focal vs. generalizada",
       "difficulty": "residencia",
       "src": "ilae_clas25",
@@ -6313,6 +6493,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c172",
+      "tipo": "conducta",
       "topic": "Neurología · Epilepsia: antiepiléptico de primera línea según el tipo de crisis",
       "difficulty": "residencia",
       "src": "annals_epilepsy25",
@@ -6343,6 +6524,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c173",
+      "tipo": "conducta",
       "topic": "Neurología · Epilepsia: ácido valproico y teratogenicidad",
       "difficulty": "residencia",
       "src": "sanad2_val21",
@@ -6377,6 +6559,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c174",
+      "tipo": "conducta",
       "topic": "Medicina del Deporte · Conmoción cerebral: retorno gradual al deporte",
       "difficulty": "residencia",
       "src": "freund_rts25",
@@ -6407,6 +6590,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c175",
+      "tipo": "conducta",
       "topic": "Medicina del Deporte · Golpe de calor por ejercicio: tratamiento de primera línea",
       "difficulty": "residencia",
       "src": "hosokawa_ehs21",
@@ -6441,6 +6625,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c176",
+      "tipo": "conducta",
       "topic": "Medicina del Deporte · Hiponatremia asociada al ejercicio",
       "difficulty": "residencia",
       "src": "khodaee_eah13",
@@ -6475,6 +6660,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c180",
+      "tipo": "diagnostico",
       "topic": "Endocrinología · Orbitopatía tiroidea: clasificación de severidad",
       "difficulty": "residencia",
       "src": "eugogo21",
@@ -6505,6 +6691,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c181",
+      "tipo": "conducta",
       "topic": "Endocrinología · Orbitopatía tiroidea: tratamiento de primera línea",
       "difficulty": "residencia",
       "src": "eugogo21",
@@ -6539,6 +6726,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c182",
+      "tipo": "conducta",
       "topic": "Endocrinología · Orbitopatía tiroidea: manejo de la neuropatía óptica distiroidea",
       "difficulty": "residencia",
       "src": "eugogo21",
@@ -6569,6 +6757,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c183",
+      "tipo": "conducta",
       "topic": "Alergología · Rinitis alérgica persistente: elección de monoterapia inicial",
       "difficulty": "residencia",
       "src": "aaaai_rhin20",
@@ -6599,6 +6788,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c184",
+      "tipo": "diagnostico",
       "topic": "Hematología · Leucemia linfocítica crónica: criterio diagnóstico de linfocitosis clonal",
       "difficulty": "residencia",
       "src": "nejm_cll08",
@@ -6629,6 +6819,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c185",
+      "tipo": "diagnostico",
       "topic": "Neurología · Radiculopatía lumbar: hallazgo más específico en el examen físico",
       "difficulty": "residencia",
       "src": "nass_lde12",
@@ -6659,6 +6850,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c186",
+      "tipo": "conducta",
       "topic": "Sepsis · Antibiótico en sepsis sin choque",
       "difficulty": "residencia",
       "src": "ssc26",
@@ -6689,6 +6881,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c187",
+      "tipo": "conducta",
       "topic": "Sepsis · Lactato seriado para guiar la reanimación",
       "difficulty": "residencia",
       "src": "ssc26",
@@ -6719,6 +6912,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c188",
+      "tipo": "conducta",
       "topic": "Anafilaxia · Repetición de la epinefrina intramuscular",
       "difficulty": "residencia",
       "src": "jaip_anaf26",
@@ -6749,6 +6943,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c189",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea papulopustular: elección de la terapia inicial",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -6779,6 +6974,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c190",
+      "tipo": "diagnostico",
       "topic": "Reumatología · Autoanticuerpos: interpretación del título de ANA",
       "difficulty": "residencia",
       "src": "acr_eular_sle19",
@@ -6813,6 +7009,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c191",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea: eritema persistente sin lesiones inflamatorias",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -6843,6 +7040,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c192",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea: flushing refractorio al manejo tópico",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -6873,6 +7071,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c193",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea: telangiectasias ya establecidas",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -6903,6 +7102,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c194",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea papulopustular moderada-severa: escalar a sistémico",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -6933,6 +7133,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c195",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea refractaria a doxiciclina más tópico",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -6963,6 +7164,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c196",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea: interacción entre tetraciclinas e isotretinoína",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -6993,6 +7195,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c197",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea papulopustular: mantenimiento tras la inducción",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7023,6 +7226,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c198",
+      "tipo": "conducta",
       "topic": "Dermatología · Rinofima incipiente vs. fibroso maduro",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7053,6 +7257,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c199",
+      "tipo": "conducta",
       "topic": "Dermatología · Rinofima fibroso avanzado",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7083,6 +7288,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c200",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea ocular leve",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -7113,6 +7319,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c201",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea ocular moderada-severa o refractaria",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -7143,6 +7350,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c202",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea ocular: banderas rojas de compromiso corneal",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7173,6 +7381,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c203",
+      "tipo": "diagnostico",
       "topic": "Dermatología · Rosácea papulopustular vs. acné vulgar",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7203,6 +7412,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c204",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea pediátrica: elección del antibiótico sistémico",
       "difficulty": "residencia",
       "src": "cmq_rosacea24",
@@ -7233,6 +7443,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c205",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea fulminans (pioderma facial)",
       "difficulty": "residencia",
       "src": "git_rosfulm16",
@@ -7263,6 +7474,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c206",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea en el embarazo",
       "difficulty": "residencia",
       "src": "doj_rosembz21",
@@ -7293,6 +7505,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c207",
+      "tipo": "conducta",
       "topic": "Dermatología · Eritema de rebote con brimonidina tópica",
       "difficulty": "residencia",
       "src": "doj_rosbrim15",
@@ -7323,6 +7536,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c208",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea inducida por corticoide refractaria",
       "difficulty": "residencia",
       "src": "ccid_rostofa22",
@@ -7353,6 +7567,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c209",
+      "tipo": "conducta",
       "topic": "Neumología · NAC: factores de riesgo para Pseudomonas y SAMR",
       "difficulty": "dificil",
       "src": "acin_nac26",
@@ -7387,6 +7602,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c210",
+      "tipo": "conducta",
       "topic": "Neumología · NAC por aspiración: cobertura anaerobia",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -7417,6 +7633,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c211",
+      "tipo": "conducta",
       "topic": "Neumología · NAC hospitalizada: criterios de estabilidad y switch oral",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -7447,6 +7664,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c212",
+      "tipo": "conducta",
       "topic": "Neumología · NAC: calidad del esputo (Murray-Washington) y procalcitonina",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -7481,6 +7699,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c213",
+      "tipo": "diagnostico",
       "topic": "Neumología · NAC con derrame: criterios de complicación y drenaje",
       "difficulty": "dificil",
       "src": "acin_nac26",
@@ -7515,6 +7734,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c214",
+      "tipo": "conducta",
       "topic": "Neumología · NAC: vacunación actualizada en adultos",
       "difficulty": "basica",
       "src": "acin_nac26",
@@ -7549,6 +7769,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c215",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea: tratamiento dirigido por fenotipo clínico",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -7579,6 +7800,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c216",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea papulopustular: terapia oral combinada tras falla tópica",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -7609,6 +7831,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c217",
+      "tipo": "conducta",
       "topic": "Dermatología · Rosácea ocular: fotofobia persistente como criterio de referencia",
       "difficulty": "residencia",
       "src": "ecp_rosacea25",
@@ -7639,6 +7862,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c218",
+      "tipo": "conducta",
       "topic": "Neumología · NAC e influenza: riesgo de SAMR por coinfección",
       "difficulty": "residencia",
       "src": "acin_nac26",
@@ -7673,6 +7897,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c219",
+      "tipo": "diagnostico",
       "topic": "Síncope · Caída inexplicada en el adulto mayor: la incontinencia urinaria no distingue síncope de epilepsia",
       "difficulty": "residencia",
       "src": "nejm_sincope26",
@@ -7703,6 +7928,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c220",
+      "tipo": "diagnostico",
       "topic": "Síncope · Hipotensión ortostática clásica: el umbral cambia si hay hipertensión supina",
       "difficulty": "dificil",
       "src": "nejm_sincope26",
@@ -7733,6 +7959,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c221",
+      "tipo": "diagnostico",
       "topic": "Síncope · Hipotensión posprandial: umbral y mecanismo del secuestro esplácnico",
       "difficulty": "residencia",
       "src": "nejm_sincope26",
@@ -7763,6 +7990,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c222",
+      "tipo": "diagnostico",
       "topic": "Síncope · Rendimiento diagnóstico de los estudios de rutina frente a la prueba de ortostatismo",
       "difficulty": "basica",
       "src": "udea_sincope_mi20",
@@ -7793,6 +8021,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c223",
+      "tipo": "diagnostico",
       "topic": "Síncope · Semiología que orienta a causa cardíaca: pródromo breve, cianosis y recuperación rápida",
       "difficulty": "residencia",
       "src": "udea_sincope_mi20",
@@ -7823,6 +8052,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c224",
+      "tipo": "conducta",
       "topic": "Síncope · Observación estructurada de 6 a 12 horas en riesgo intermedio",
       "difficulty": "residencia",
       "src": "nejm_sincope26",
@@ -7853,6 +8083,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c225",
+      "tipo": "conducta",
       "topic": "Síncope · Contraindicaciones del masaje del seno carotídeo",
       "difficulty": "residencia",
       "src": "udea_sincope_mi20",
@@ -7883,6 +8114,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c226",
+      "tipo": "diagnostico",
       "topic": "Síncope · Masaje del seno carotídeo: por qué repetirlo en bipedestación",
       "difficulty": "residencia",
       "src": "udea_sincope_mi20",
@@ -7913,6 +8145,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c227",
+      "tipo": "critica",
       "topic": "Síncope · Ensayo ASPIRED: monitorización ambulatoria inmediata de 14 días",
       "difficulty": "avanzada",
       "src": "nejm_aspired26",
@@ -7947,6 +8180,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c228",
+      "tipo": "critica",
       "topic": "Síncope · ASPIRED: por qué extender la monitorización a los 14 días completos",
       "difficulty": "avanzada",
       "src": "nejm_aspired26",
@@ -7981,6 +8215,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c229",
+      "tipo": "diagnostico",
       "topic": "Síncope · ECG de alto riesgo: bloqueo bifascicular y bradicardia sinusal inapropiada",
       "difficulty": "residencia",
       "src": "nejm_sincope26",
@@ -8011,6 +8246,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c230",
+      "tipo": "conducta",
       "topic": "Síncope · Síndrome del seno carotídeo traumático confirmado: marcapasos y desprescripción",
       "difficulty": "avanzada",
       "src": "nejm_sincope26",
@@ -8041,6 +8277,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c231",
+      "tipo": "conducta",
       "topic": "Síncope · Qué antihipertensivos tienen menor riesgo de eventos hipotensores en el adulto mayor",
       "difficulty": "residencia",
       "src": "nejm_sincope26",
@@ -8071,6 +8308,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c232",
+      "tipo": "conducta",
       "topic": "Síncope · Tratamiento farmacológico de la hipotensión ortostática persistente",
       "difficulty": "avanzada",
       "src": "nejm_sincope26",
@@ -8101,6 +8339,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c233",
+      "tipo": "diagnostico",
       "topic": "Síncope · MAPA de 24 horas: el hallazgo con mayor especificidad para síncope reflejo",
       "difficulty": "avanzada",
       "src": "nejm_sincope26",
@@ -8131,6 +8370,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c234",
+      "tipo": "conducta",
       "topic": "Síncope · Alto riesgo sin unidad de síncope disponible: por qué se prefiere la hospitalización general en nuestro medio",
       "difficulty": "dificil",
       "src": "udea_sincope_gandara",
@@ -8165,6 +8405,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c235",
+      "tipo": "diagnostico",
       "topic": "Síncope · Pseudosíncope psicógeno: duración prolongada, ojos cerrados y signos vitales normales o altos",
       "difficulty": "residencia",
       "src": "udea_sincope_neuro_cap23",
@@ -8195,6 +8436,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c236",
+      "tipo": "diagnostico",
       "topic": "Síncope · Cataplexia frente a síncope situacional por risa: conciencia preservada sin amnesia",
       "difficulty": "residencia",
       "src": "udea_sincope_gandara",
@@ -8225,6 +8467,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c237",
+      "tipo": "conducta",
       "topic": "Síncope · Midodrina frente a fludrocortisona en hipotensión ortostática neurogénica persistente",
       "difficulty": "avanzada",
       "src": "udea_sincope_neuro_cap23",
@@ -8259,6 +8502,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c238",
+      "tipo": "diagnostico",
       "topic": "Síncope · Utilidad real de la mesa basculante: no sirve para vigilar la respuesta al tratamiento",
       "difficulty": "dificil",
       "src": "udea_sincope_gandara",
@@ -8289,6 +8533,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c239",
+      "tipo": "diagnostico",
       "topic": "Síncope · Patrón de Brugada tipo 1 y otras banderas rojas electrocardiográficas de síncope arrítmico",
       "difficulty": "avanzada",
       "src": "nejm_sincope26",
@@ -8319,6 +8564,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c240",
+      "tipo": "conducta",
       "topic": "Síncope · Tratamiento del síncope reflejo: maniobras de contrapresión, betabloqueadores poco efectivos y cardioneuroablación emergente",
       "difficulty": "dificil",
       "src": "udea_sincope_neuro_cap23",
@@ -8353,6 +8599,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c241",
+      "tipo": "conducta",
       "topic": "Síncope · Bloqueo bifascicular con síncope inexplicado: por qué un Holter de 24 h no basta y las escalas no reemplazan el juicio clínico",
       "difficulty": "avanzada",
       "src": "udea_sincope_gandara",
@@ -8387,6 +8634,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c242",
+      "tipo": "diagnostico",
       "topic": "Síncope · Selección del monitoreo cardíaco ambulatorio según la frecuencia de los episodios",
       "difficulty": "avanzada",
       "src": "nejm_sincope26",
@@ -8417,6 +8665,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c243",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Discrepancia regulatoria FDA vs. INVIMA sobre romosozumab y riesgo cardiovascular",
           "difficulty": "residencia",
           "src": "udea_roman_osteo",
@@ -8447,6 +8696,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c244",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Switch bisfosfonato oral → terapia anabólica sin periodo de lavado",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8477,6 +8727,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c245",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Switch denosumab → teriparatida en monoterapia (DATA-SWITCH)",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8507,6 +8758,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c246",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Criterios para finalizar vacaciones terapéuticas y reiniciar tratamiento",
           "difficulty": "residencia",
           "src": "cor2026_osteo",
@@ -8537,6 +8789,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c247",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Adherencia real, falla terapéutica y fractura por fragilidad típica vs. atípica",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8567,6 +8820,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c248",
+          "tipo": "diagnostico",
           "topic": "Osteoporosis · Enfermedad renal crónica 4-5D y enfermedad ósea adinámica antes de iniciar antirresortivo",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8597,6 +8851,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c249",
+          "tipo": "conducta",
           "topic": "Osteoporosis en hombres · La trampa de la testosterona (TRAVERSE)",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8627,6 +8882,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c250",
+          "tipo": "diagnostico",
           "topic": "Osteoporosis · FRAX paradójico en mayores de 85 años y tiempo al beneficio del tratamiento",
           "difficulty": "residencia",
           "src": "lancet_osteo25",
@@ -8657,6 +8913,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c251",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Cirugía bariátrica, inhibidores de bomba de protones y elección de sal de calcio",
           "difficulty": "residencia",
           "src": "udea_roman_osteo",
@@ -8687,6 +8944,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c252",
+          "tipo": "conducta",
           "topic": "Osteoporosis · La fractura de radio distal como \"el llanto del hueso\"",
           "difficulty": "residencia",
           "src": "udea_roman_osteo",
@@ -8717,6 +8975,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c253",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Osteopenia en mayores de 65 años: vitamina D en monoterapia (VITAL/D-Health) vs. ácido zoledrónico",
           "difficulty": "residencia",
           "src": "udea_roman_osteo",
@@ -8747,6 +9006,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c254",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Terapia hormonal en la ventana segura y discrepancia de monitoreo OCCPG vs. AACE",
           "difficulty": "residencia",
           "src": "cor2026_osteo",
@@ -8777,6 +9037,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c255",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Suspensión de denosumab y transición a antirresortivo oral/IV a los 6 meses",
           "difficulty": "residencia",
           "src": "ects_denosumab21",
@@ -8807,6 +9068,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c256",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Decisión de repetir infusión de zoledronato según disponibilidad de marcadores",
           "difficulty": "residencia",
           "src": "ects_denosumab21",
@@ -8837,6 +9099,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c257",
+          "tipo": "conducta",
           "topic": "Osteoporosis · Fracturas vertebrales de rebote post-denosumab: evitar vertebroplastia y reiniciar tratamiento",
           "difficulty": "residencia",
           "src": "ects_denosumab21",
@@ -8867,6 +9130,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c258",
+          "tipo": "conducta",
           "topic": "Endocrinología · Orbitopatía tiroidea: cese de tabaquismo como medida universal",
           "difficulty": "residencia",
           "src": "eugogo21",
@@ -8897,6 +9161,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c259",
+          "tipo": "conducta",
           "topic": "Endocrinología · Orbitopatía tiroidea: profilaxis con glucocorticoides antes de yodo radiactivo",
           "difficulty": "residencia",
           "src": "eugogo21",
@@ -8927,6 +9192,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c260",
+          "tipo": "conducta",
           "topic": "Endocrinología · Orbitopatía tiroidea: selenio oral en enfermedad leve y activa",
           "difficulty": "residencia",
           "src": "eugogo21",
@@ -8957,6 +9223,7 @@ MP_CONTENIDO.agregar({
     },
     {
           "id": "mi-c261",
+          "tipo": "datos",
           "topic": "Endocrinología · Orbitopatía tiroidea: puntuación de actividad clínica (CAS) y su punto de corte",
           "difficulty": "residencia",
           "src": "eugogo21",
@@ -8987,6 +9254,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c262",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: IAMSEST inestable y momento de la angiografía",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9029,6 +9297,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c263",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: fibrinólisis cuando no se llega a tiempo a hemodinamia",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9067,6 +9336,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c264",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: falla de la fibrinólisis y angioplastia de rescate",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9109,6 +9379,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c265",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: elección del inhibidor P2Y12 con ACV previo",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9155,6 +9426,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c266",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: fondaparinux y angioplastia",
       "difficulty": "dificil",
       "src": "acc_acs",
@@ -9193,6 +9465,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c267",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: choque cardiogénico con enfermedad multivaso",
       "difficulty": "dificil",
       "src": "acc_acs",
@@ -9227,6 +9500,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c268",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: revascularización completa en IAMCEST estable",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9265,6 +9539,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c269",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: soplo nuevo y choque tres días después del infarto",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9311,6 +9586,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c270",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: LDL fuera de meta con estatina máxima",
       "difficulty": "residencia",
       "src": "acc_acs",
@@ -9353,6 +9629,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c271",
+      "tipo": "conducta",
       "topic": "Cardiología · SCA: monoterapia con ticagrelor tras angioplastia",
       "difficulty": "dificil",
       "src": "acc_acs",

@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "uro-c01",
+      "tipo": "diagnostico",
       "topic": "Litiasis urinaria · Diagnóstico por imagen",
       "difficulty": "basica",
       "src": "nrdp_litiasis26",
@@ -43,6 +44,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c02",
+      "tipo": "diagnostico",
       "topic": "Litiasis urinaria · Cólico renal en el embarazo",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -73,6 +75,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c03",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Tratamiento según el tamaño",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -103,6 +106,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c04",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Prevención: calcio en la dieta",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -137,6 +141,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c05",
+      "tipo": "datos",
       "topic": "Litiasis urinaria · Prevención: líquidos",
       "difficulty": "basica",
       "src": "nrdp_litiasis26",
@@ -171,6 +176,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c06",
+      "tipo": "diagnostico",
       "topic": "Litiasis urinaria · Cálculo de estruvita",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -205,6 +211,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c07",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Hipercalciuria",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -239,6 +246,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c08",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Cálculo de ácido úrico",
       "difficulty": "residencia",
       "src": "nrdp_litiasis26",
@@ -273,6 +281,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c09",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Hipocitraturia",
       "difficulty": "basica",
       "src": "nrdp_litiasis26",
@@ -307,6 +316,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c10",
+      "tipo": "conducta",
       "topic": "Litiasis urinaria · Catéter doble J tras ureteroscopia",
       "difficulty": "dificil",
       "src": "nrdp_litiasis26",
@@ -337,6 +347,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c11",
+      "tipo": "conducta",
       "topic": "Infección urinaria · Prostatitis bacteriana aguda",
       "difficulty": "residencia",
       "src": "jama_prostatitis25",
@@ -371,6 +382,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c12",
+      "tipo": "conducta",
       "topic": "Infección urinaria · Prostatitis bacteriana crónica",
       "difficulty": "residencia",
       "src": "jama_prostatitis25",
@@ -405,6 +417,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c13",
+      "tipo": "conducta",
       "topic": "Dolor pélvico · Prostatitis crónica / dolor pélvico crónico",
       "difficulty": "residencia",
       "src": "jama_prostatitis25",
@@ -439,6 +452,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c14",
+      "tipo": "diagnostico",
       "topic": "Infección urinaria · Infección urinaria recurrente en la mujer",
       "difficulty": "basica",
       "src": "afp_itu26",
@@ -473,6 +487,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c15",
+      "tipo": "conducta",
       "topic": "Infección urinaria · Bacteriuria asintomática",
       "difficulty": "basica",
       "src": "afp_itu26",
@@ -503,6 +518,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c16",
+      "tipo": "conducta",
       "topic": "Infección urinaria · Duración del tratamiento y seguimiento",
       "difficulty": "residencia",
       "src": "afp_itu26",
@@ -537,6 +553,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "uro-c17",
+      "tipo": "critica",
       "topic": "Cáncer de próstata · Tamizaje con PSA y resonancia",
       "difficulty": "dificil",
       "src": "nejm_goteborg24",

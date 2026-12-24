@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Mastología",
   "prefijo": "mas",
   "paquete": "mastologia",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "mas-c01",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Hiperplasia ductal atípica",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -43,6 +44,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c02",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Carcinoma lobulillar in situ clásico",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -77,6 +79,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c03",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · CLIS pleomórfico",
       "difficulty": "dificil",
       "src": "asbrs_atipia26",
@@ -111,6 +114,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c04",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Atipia epitelial plana",
       "difficulty": "basica",
       "src": "asbrs_atipia26",
@@ -145,6 +149,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c05",
+      "tipo": "diagnostico",
       "topic": "Lesiones con atipia · Segunda lectura de patología",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -175,6 +180,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c06",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Atipia en el margen de resección",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -205,6 +211,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c07",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Resonancia tras hiperplasia ductal atípica",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -235,6 +242,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c08",
+      "tipo": "critica",
       "topic": "Lesiones con atipia · Cálculo del riesgo",
       "difficulty": "dificil",
       "src": "asbrs_atipia26",
@@ -265,6 +273,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c09",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Seguimiento de la HDA observada",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -295,6 +304,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c10",
+      "tipo": "conducta",
       "topic": "Lesiones con atipia · Quimioprevención en el CLIS pleomórfico",
       "difficulty": "residencia",
       "src": "asbrs_atipia26",
@@ -325,6 +335,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c11",
+      "tipo": "critica",
       "topic": "Tamizaje · Sobrediagnóstico",
       "difficulty": "residencia",
       "src": "rcna_sobrediag21",
@@ -359,6 +370,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c12",
+      "tipo": "critica",
       "topic": "Tamizaje · Magnitud del sobrediagnóstico",
       "difficulty": "dificil",
       "src": "rcna_sobrediag21",
@@ -389,6 +401,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mas-c13",
+      "tipo": "critica",
       "topic": "Tamizaje · Riesgos de la mamografía",
       "difficulty": "basica",
       "src": "rcna_sobrediag21",

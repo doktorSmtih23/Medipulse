@@ -10,6 +10,7 @@ MP_CONTENIDO.agregar({
   "casos": [
     {
       "id": 4,
+      "tipo": "conducta",
       "topic": "Obstetricia · Trastornos Hipertensivos",
       "difficulty": "dificil",
       "src": "nice_hta",
@@ -56,6 +57,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 12,
+      "tipo": "diagnostico",
       "topic": "Hemorragia posparto · Atonía uterina",
       "difficulty": "dificil",
       "src": "nice_ip",
@@ -94,6 +96,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 18,
+      "tipo": "conducta",
       "topic": "Ginecología · Embarazo Ectópico",
       "difficulty": "dificil",
       "src": "nice_ect",
@@ -128,6 +131,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 25,
+      "tipo": "conducta",
       "topic": "Hemorragia del 3er trimestre",
       "difficulty": "residencia",
       "src": "sp_previa",
@@ -166,6 +170,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c01",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hemorragia de la segunda mitad",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -239,6 +244,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c03",
+      "tipo": "diagnostico",
       "topic": "Ginecología · Hiperprolactinemia",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -273,6 +279,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c04",
+      "tipo": "conducta",
       "topic": "Obstetricia · Pérdida gestacional recurrente",
       "difficulty": "dificil",
       "src": "udea_gin26",
@@ -307,6 +314,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c05",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Hipertensión posparto",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -345,6 +353,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c06",
+      "tipo": "conducta",
       "topic": "Obstetricia · Infección intraamniótica",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -379,6 +388,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c07",
+      "tipo": "conducta",
       "topic": "Ginecología · Endometriosis",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -413,6 +423,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c08",
+      "tipo": "conducta",
       "topic": "Salud mental perinatal · Depresión posparto",
       "difficulty": "residencia",
       "src": "udea_psiq26",
@@ -447,6 +458,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c09",
+      "tipo": "conducta",
       "topic": "Obstetricia · Chagas en el embarazo",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -485,6 +497,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c10",
+      "tipo": "conducta",
       "topic": "Ginecología · Preservación de la fertilidad",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -523,6 +536,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c11",
+      "tipo": "conducta",
       "topic": "Cardio-obstetricia · Vía del parto",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -557,6 +571,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c12",
+      "tipo": "conducta",
       "topic": "Cardio-obstetricia · Válvula mecánica",
       "difficulty": "dificil",
       "src": "udea_gin26",
@@ -591,6 +606,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c13",
+      "tipo": "conducta",
       "topic": "Cardio-obstetricia · Anticoncepción",
       "difficulty": "basica",
       "src": "udea_gin26",
@@ -621,6 +637,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c14",
+      "tipo": "conducta",
       "topic": "Cardio-obstetricia · Lactancia",
       "difficulty": "basica",
       "src": "udea_gin26",
@@ -651,6 +668,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c15",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Ecografía intraparto",
       "difficulty": "dificil",
       "src": "udea_gin26",
@@ -685,6 +703,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c16",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Cardiopatías fetales",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -715,6 +734,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c17",
+      "tipo": "conducta",
       "topic": "Ginecología · Mola hidatiforme",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -749,6 +769,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c18",
+      "tipo": "diagnostico",
       "topic": "Ginecología · Neoplasia trofoblástica posmolar",
       "difficulty": "dificil",
       "src": "udea_gin26",
@@ -779,6 +800,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c19",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Hemorragia posparto: definición",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -809,6 +831,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c20",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hemorragia grave: fibrinógeno",
       "difficulty": "dificil",
       "src": "udea_gin26",
@@ -839,6 +862,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c21",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -873,6 +897,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c22",
+      "tipo": "datos",
       "topic": "Anticoncepción · Lactancia y acetato de medroxiprogesterona",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -903,6 +928,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c23",
+      "tipo": "conducta",
       "topic": "Anticoncepción · Migraña con aura",
       "difficulty": "basica",
       "src": "udea_gin26",
@@ -933,6 +959,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c24",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Lesiones ocultas del suelo pélvico",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -967,6 +994,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c25",
+      "tipo": "datos",
       "topic": "Ginecología · Tamización de mama en alto riesgo",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -997,6 +1025,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c26",
+      "tipo": "datos",
       "topic": "Obstetricia · Anticoagulación periparto",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -1027,6 +1056,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c27",
+      "tipo": "diagnostico",
       "topic": "Ginecología · Terapia hormonal masculinizante",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -1057,6 +1087,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c28",
+      "tipo": "diagnostico",
       "topic": "Control prenatal · Diabetes gestacional",
       "difficulty": "basica",
       "src": "res3280",
@@ -1087,6 +1118,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c29",
+      "tipo": "datos",
       "topic": "Control prenatal · Aspirina para preeclampsia",
       "difficulty": "residencia",
       "src": "res3280",
@@ -1121,6 +1153,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c30",
+      "tipo": "datos",
       "topic": "Control prenatal · Ácido fólico",
       "difficulty": "basica",
       "src": "res3280",
@@ -1155,6 +1188,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c31",
+      "tipo": "conducta",
       "topic": "Tamizaje · Cáncer de cuello uterino",
       "difficulty": "basica",
       "src": "res3280",
@@ -1189,6 +1223,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c32",
+      "tipo": "conducta",
       "topic": "Obstetricia · Estreptococo del grupo B",
       "difficulty": "basica",
       "src": "nejm_gbs26",
@@ -1223,6 +1258,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c33",
+      "tipo": "datos",
       "topic": "Obstetricia · Sífilis en el embarazo",
       "difficulty": "residencia",
       "src": "jama_sifilis25",
@@ -1253,6 +1289,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c34",
+      "tipo": "conducta",
       "topic": "Obstetricia · Ruptura prematura de membranas pretérmino",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1287,6 +1324,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c35",
+      "tipo": "conducta",
       "topic": "Obstetricia · Neuroprotección fetal",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1321,6 +1359,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c36",
+      "tipo": "conducta",
       "topic": "Ginecología · Trichomonas vaginalis",
       "difficulty": "basica",
       "src": "cto_gc",
@@ -1351,6 +1390,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c37",
+      "tipo": "conducta",
       "topic": "Ginecología · Vaginosis bacteriana asintomática",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1381,6 +1421,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c38",
+      "tipo": "conducta",
       "topic": "Ginecología · Sangrado posmenopáusico con tamoxifeno",
       "difficulty": "dificil",
       "src": "cto_gc",
@@ -1411,6 +1452,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c39",
+      "tipo": "diagnostico",
       "topic": "Ginecología · Sangrado uterino anormal en la perimenopausia",
       "difficulty": "basica",
       "src": "maturitas_sua24",
@@ -1445,6 +1487,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c40",
+      "tipo": "conducta",
       "topic": "Obstetricia · VIH en el embarazo: inicio del tratamiento",
       "difficulty": "basica",
       "src": "gpc_vih_ad",
@@ -1479,6 +1522,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c41",
+      "tipo": "conducta",
       "topic": "Obstetricia · VIH en el embarazo: esquema",
       "difficulty": "dificil",
       "src": "gpc_vih_ad",
@@ -1517,6 +1561,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c42",
+      "tipo": "datos",
       "topic": "Control prenatal · Vacuna contra el VSR",
       "difficulty": "basica",
       "src": "pai_esquema26",
@@ -1547,6 +1592,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c43",
+      "tipo": "conducta",
       "topic": "Control prenatal · Tdap en cada embarazo",
       "difficulty": "residencia",
       "src": "pai_jornada26",
@@ -1581,6 +1627,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c44",
+      "tipo": "conducta",
       "topic": "Ginecología · Terapia hormonal de la menopausia",
       "difficulty": "residencia",
       "src": "nrc_menop24",
@@ -1615,6 +1662,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c45",
+      "tipo": "conducta",
       "topic": "Obstetricia · Dermatitis atópica en el embarazo",
       "difficulty": "dificil",
       "src": "euroguiderm_ae25",
@@ -1653,6 +1701,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c46",
+      "tipo": "conducta",
       "topic": "Infecciones en el embarazo · Dengue en la gestante",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -1683,6 +1732,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c47",
+      "tipo": "conducta",
       "topic": "Obstetricia · Atragantamiento en el embarazo avanzado",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -1717,6 +1767,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c48",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: PEG vs. CIR",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1747,6 +1798,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c49",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: secuencia hemodinámica",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1777,6 +1829,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c50",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio I",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1807,6 +1860,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c51",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: flujo reverso umbilical",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1837,6 +1891,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c52",
+      "tipo": "conducta",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: corticoides",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1867,6 +1922,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c53",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Restricción del crecimiento intrauterino: estadio IV",
       "difficulty": "residencia",
       "src": "cto_gc",
@@ -1897,6 +1953,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c54",
+      "tipo": "datos",
       "topic": "Obstetricia · Hipotiroidismo gestacional: rango de referencia de TSH",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -1927,6 +1984,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c55",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hipotiroidismo subclínico diagnosticado después del primer trimestre",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -1957,6 +2015,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c56",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hipotiroidismo franco de novo en el embarazo: umbral de TSH para tratar",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -1987,6 +2046,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c57",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hipotiroidismo en el embarazo: elección del fármaco",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -2017,6 +2077,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c58",
+      "tipo": "datos",
       "topic": "Obstetricia · Hipotiroidismo en el embarazo: ajuste de dosis y seguimiento",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -2047,6 +2108,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c59",
+      "tipo": "conducta",
       "topic": "Obstetricia · Hipotiroidismo subclínico profundo en el embarazo",
       "difficulty": "residencia",
       "src": "ata_tiroides26",
@@ -2077,6 +2139,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c60",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Enfermedad trofoblástica gestacional",
       "difficulty": "residencia",
       "src": "udea_gtd_garcia",
@@ -2111,6 +2174,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c61",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Insuficiencia cervical",
       "difficulty": "residencia",
       "src": "acog_cerclaje142",
@@ -2145,6 +2209,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c62",
+      "tipo": "diagnostico",
       "topic": "Obstetricia · Espectro de acretismo placentario",
       "difficulty": "residencia",
       "src": "rcog_pp",
@@ -2179,6 +2244,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c63",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2213,6 +2279,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c64",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2243,6 +2310,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c65",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2277,6 +2345,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c66",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial y embarazo",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2311,6 +2380,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c67",
+      "tipo": "conducta",
       "topic": "Ginecología · Quiste anexial simple en posmenopausia",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2341,6 +2411,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c68",
+      "tipo": "conducta",
       "topic": "Ginecología · Umbral de CA-125 en posmenopausia",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2371,6 +2442,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c69",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2405,6 +2477,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c70",
+      "tipo": "conducta",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2435,6 +2508,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c71",
+      "tipo": "datos",
       "topic": "Ginecología · Masa anexial",
       "difficulty": "residencia",
       "src": "udea_gin26",
@@ -2469,6 +2543,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "gin-c72",
+      "tipo": "diagnostico",
       "topic": "Ginecología · Marcadores de células germinales",
       "difficulty": "residencia",
       "src": "udea_gin26",

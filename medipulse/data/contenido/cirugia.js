@@ -11,6 +11,7 @@ MP_CONTENIDO.agregar({
   "casos": [
     {
       "id": 6,
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Vesícula",
       "difficulty": "dificil",
       "src": "tg18",
@@ -49,6 +50,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 10,
+      "tipo": "conducta",
       "topic": "Trauma · Tórax",
       "difficulty": "dificil",
       "src": "nice_tr",
@@ -87,6 +89,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 15,
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Apendicitis",
       "difficulty": "residencia",
       "src": "wses_app",
@@ -129,6 +132,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 24,
+      "tipo": "conducta",
       "topic": "Vía biliar · Colangitis",
       "difficulty": "dificil",
       "src": "tg18",
@@ -171,6 +175,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c01",
+      "tipo": "conducta",
       "topic": "Páncreas · Pancreatitis aguda",
       "difficulty": "residencia",
       "src": "nice_pan",
@@ -213,6 +218,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c02",
+      "tipo": "conducta",
       "topic": "Vía biliar · Coledocolitiasis",
       "difficulty": "dificil",
       "src": "udea_cir25",
@@ -247,6 +253,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c03",
+      "tipo": "conducta",
       "topic": "Trauma · Recto",
       "difficulty": "dificil",
       "src": "udea_cir25",
@@ -281,6 +288,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c04",
+      "tipo": "datos",
       "topic": "Infecciones · Gangrena de Fournier",
       "difficulty": "dificil",
       "src": "udea_cir25",
@@ -315,6 +323,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c05",
+      "tipo": "conducta",
       "topic": "Tórax · Nódulo pulmonar solitario",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -349,6 +358,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c06",
+      "tipo": "diagnostico",
       "topic": "Infecciones · Sitio operatorio",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -387,6 +397,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c07",
+      "tipo": "conducta",
       "topic": "Vascular · Disección aguda de aorta",
       "difficulty": "residencia",
       "src": "udea_urg26",
@@ -425,6 +436,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c08",
+      "tipo": "conducta",
       "topic": "Vascular · Isquemia aguda de extremidades",
       "difficulty": "residencia",
       "src": "udea_urg26",
@@ -463,6 +475,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c09",
+      "tipo": "datos",
       "topic": "Esófago · Barrett con displasia de bajo grado",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -497,6 +510,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c10",
+      "tipo": "conducta",
       "topic": "Cirugía pediátrica · Invaginación intestinal",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -531,6 +545,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c11",
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Apendicitis no complicada",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -565,6 +580,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c12",
+      "tipo": "conducta",
       "topic": "Cirugía pediátrica · Cuerpo extraño",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -595,6 +611,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c13",
+      "tipo": "conducta",
       "topic": "Coloproctología · Absceso anorrectal",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -629,6 +646,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c14",
+      "tipo": "diagnostico",
       "topic": "Cabeza y cuello · Nódulo tiroideo",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -663,6 +681,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c15",
+      "tipo": "conducta",
       "topic": "Colon · Diverticulitis no complicada",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -693,6 +712,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c16",
+      "tipo": "conducta",
       "topic": "Cirugía pediátrica · Criptorquidia",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -727,6 +747,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c17",
+      "tipo": "conducta",
       "topic": "Coloproctología · Fisura anal aguda",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -761,6 +782,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c18",
+      "tipo": "conducta",
       "topic": "Trauma · Toracostomía de pequeño calibre",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -791,6 +813,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c19",
+      "tipo": "conducta",
       "topic": "Trauma · Hígado de alto grado",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -821,6 +844,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c20",
+      "tipo": "datos",
       "topic": "Trauma · REBOA",
       "difficulty": "dificil",
       "src": "udea_cir25",
@@ -855,6 +879,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c21",
+      "tipo": "conducta",
       "topic": "Trauma · Carótida penetrante",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -885,6 +910,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c22",
+      "tipo": "conducta",
       "topic": "Trauma · Vena cava inferior",
       "difficulty": "dificil",
       "src": "udea_cir25",
@@ -919,6 +945,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c23",
+      "tipo": "conducta",
       "topic": "Trauma · Isquemia aguda de extremidad",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -953,6 +980,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c24",
+      "tipo": "diagnostico",
       "topic": "Esófago · Síndrome de Boerhaave",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -987,6 +1015,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c25",
+      "tipo": "diagnostico",
       "topic": "Esófago · Hernia hiatal paraesofágica",
       "difficulty": "basica",
       "src": "udea_cir25",
@@ -1017,6 +1046,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c26",
+      "tipo": "conducta",
       "topic": "Perioperatorio · Analgesia multimodal",
       "difficulty": "residencia",
       "src": "udea_cir25",
@@ -1047,6 +1077,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c31",
+      "tipo": "conducta",
       "topic": "Pared abdominal · Hernia inguinal en la mujer",
       "difficulty": "residencia",
       "src": "nrdp_hernia25",
@@ -1077,6 +1108,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c32",
+      "tipo": "conducta",
       "topic": "Pared abdominal · Espera vigilante en la hernia inguinal",
       "difficulty": "residencia",
       "src": "nrdp_hernia25",
@@ -1111,6 +1143,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c33",
+      "tipo": "conducta",
       "topic": "Pared abdominal · Técnica de reparación abierta",
       "difficulty": "basica",
       "src": "nrdp_hernia25",
@@ -1141,6 +1174,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c34",
+      "tipo": "conducta",
       "topic": "Cirugía pediátrica · Hernia inguinal del prematuro",
       "difficulty": "residencia",
       "src": "nrdp_hernia25",
@@ -1171,6 +1205,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c35",
+      "tipo": "diagnostico",
       "topic": "Pared abdominal · Diagnóstico de la hernia inguinal",
       "difficulty": "basica",
       "src": "nrdp_hernia25",
@@ -1201,6 +1236,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c36",
+      "tipo": "conducta",
       "topic": "Colon · Diverticulitis perforada con peritonitis purulenta",
       "difficulty": "dificil",
       "src": "suc_divert24",
@@ -1235,6 +1271,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c37",
+      "tipo": "conducta",
       "topic": "Colon · Colonoscopia después de la diverticulitis complicada",
       "difficulty": "residencia",
       "src": "suc_divert24",
@@ -1269,6 +1306,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c38",
+      "tipo": "conducta",
       "topic": "Trauma · Hemotórax masivo",
       "difficulty": "residencia",
       "src": "wses_torax25",
@@ -1299,6 +1337,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c39",
+      "tipo": "conducta",
       "topic": "Trauma · Neumotórax abierto",
       "difficulty": "basica",
       "src": "wses_torax25",
@@ -1329,6 +1368,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c40",
+      "tipo": "conducta",
       "topic": "Trauma · Tórax inestable",
       "difficulty": "residencia",
       "src": "wses_torax25",
@@ -1359,6 +1399,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c41",
+      "tipo": "conducta",
       "topic": "Trauma · Neumotórax oculto",
       "difficulty": "residencia",
       "src": "wses_torax25",
@@ -1389,6 +1430,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c42",
+      "tipo": "conducta",
       "topic": "Trauma · Lesión de colon",
       "difficulty": "residencia",
       "src": "wses_colon26",
@@ -1423,6 +1465,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c43",
+      "tipo": "datos",
       "topic": "Trauma · Antibiótico tras lesión intestinal",
       "difficulty": "basica",
       "src": "wses_colon26",
@@ -1457,6 +1500,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c44",
+      "tipo": "conducta",
       "topic": "Trauma · Lesión destructiva del recto",
       "difficulty": "dificil",
       "src": "wses_colon26",
@@ -1491,6 +1535,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c45",
+      "tipo": "conducta",
       "topic": "Trauma · Reanimación de control de daños",
       "difficulty": "residencia",
       "src": "sangre_total26",
@@ -1525,6 +1570,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c46",
+      "tipo": "conducta",
       "topic": "Quemaduras · Escisión temprana",
       "difficulty": "residencia",
       "src": "burn_sepsis26",
@@ -1559,6 +1605,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c47",
+      "tipo": "conducta",
       "topic": "Quemaduras · Sospecha de sepsis en el gran quemado",
       "difficulty": "dificil",
       "src": "burn_sepsis26",
@@ -1593,6 +1640,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c48",
+      "tipo": "critica",
       "topic": "Perioperatorio · Presión negativa en la incisión",
       "difficulty": "dificil",
       "src": "inpwt_ssi26",
@@ -1627,6 +1675,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c49",
+      "tipo": "diagnostico",
       "topic": "Trauma · Herida toracoabdominal izquierda en paciente estable",
       "difficulty": "residencia",
       "src": "udea_toracoab22",
@@ -1661,6 +1710,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c50",
+      "tipo": "diagnostico",
       "topic": "Trauma · Límites del área toracoabdominal",
       "difficulty": "basica",
       "src": "udea_toracoab22",
@@ -1691,6 +1741,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c51",
+      "tipo": "conducta",
       "topic": "Trauma · Herida diafragmática aislada",
       "difficulty": "residencia",
       "src": "udea_toracoab22",
@@ -1721,6 +1772,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c52",
+      "tipo": "datos",
       "topic": "Trauma · Hernia diafragmática traumática tardía",
       "difficulty": "dificil",
       "src": "udea_toracoab22",
@@ -1755,6 +1807,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c53",
+      "tipo": "critica",
       "topic": "Perioperatorio · Náusea y vómito posoperatorios",
       "difficulty": "dificil",
       "src": "teas_nvpo26",
@@ -1789,6 +1842,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c54",
+      "tipo": "diagnostico",
       "topic": "Vía biliar · Gravedad de la colecistitis aguda",
       "difficulty": "residencia",
       "src": "tg18_dx",
@@ -1819,6 +1873,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c55",
+      "tipo": "diagnostico",
       "topic": "Vía biliar · Sospecha frente a diagnóstico definitivo",
       "difficulty": "basica",
       "src": "tg18_dx",
@@ -1853,6 +1908,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c56",
+      "tipo": "conducta",
       "topic": "Vía biliar · Colecistitis grado II con alto riesgo quirúrgico",
       "difficulty": "residencia",
       "src": "tg18_flow",
@@ -1883,6 +1939,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c57",
+      "tipo": "conducta",
       "topic": "Vía biliar · Colecistitis grado III con factores predictivos negativos",
       "difficulty": "dificil",
       "src": "tg18_flow",
@@ -1917,6 +1974,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c58",
+      "tipo": "diagnostico",
       "topic": "Páncreas · Diagnóstico de pancreatitis aguda",
       "difficulty": "basica",
       "src": "iap25",
@@ -1947,6 +2005,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c59",
+      "tipo": "conducta",
       "topic": "Páncreas · Cuándo pedir tomografía en pancreatitis",
       "difficulty": "residencia",
       "src": "iap25",
@@ -1981,6 +2040,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c60",
+      "tipo": "conducta",
       "topic": "Páncreas · Líquidos en pancreatitis aguda",
       "difficulty": "residencia",
       "src": "iap25",
@@ -2019,6 +2079,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c61",
+      "tipo": "conducta",
       "topic": "Páncreas · Cuándo reiniciar la vía oral",
       "difficulty": "basica",
       "src": "iap25",
@@ -2053,6 +2114,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c62",
+      "tipo": "conducta",
       "topic": "Páncreas · Necrosis infectada",
       "difficulty": "dificil",
       "src": "iap25",
@@ -2087,6 +2149,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c63",
+      "tipo": "conducta",
       "topic": "Páncreas · Pancreatitis por hipercalcemia",
       "difficulty": "dificil",
       "src": "iap25",
@@ -2121,6 +2184,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c64",
+      "tipo": "conducta",
       "topic": "Páncreas · Pancreatitis por hipertrigliceridemia",
       "difficulty": "residencia",
       "src": "iap25",
@@ -2159,6 +2223,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c65",
+      "tipo": "conducta",
       "topic": "Páncreas · CPRE en pancreatitis biliar",
       "difficulty": "residencia",
       "src": "iap25",
@@ -2193,6 +2258,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c66",
+      "tipo": "conducta",
       "topic": "Vía biliar · Coledocolitiasis de riesgo alto",
       "difficulty": "residencia",
       "src": "asge19",
@@ -2223,6 +2289,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c67",
+      "tipo": "diagnostico",
       "topic": "Vía biliar · Coledocolitiasis de riesgo intermedio",
       "difficulty": "residencia",
       "src": "asge19",
@@ -2257,6 +2324,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c68",
+      "tipo": "conducta",
       "topic": "Vía biliar · Colelitiasis sintomática de riesgo bajo",
       "difficulty": "basica",
       "src": "asge19",
@@ -2287,6 +2355,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c69",
+      "tipo": "conducta",
       "topic": "Páncreas · Colecistectomía tras pancreatitis biliar leve",
       "difficulty": "basica",
       "src": "iap25",
@@ -2321,6 +2390,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c70",
+      "tipo": "conducta",
       "topic": "Páncreas · Colecistectomía tras pancreatitis necrosante",
       "difficulty": "residencia",
       "src": "iap25",
@@ -2351,6 +2421,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c76",
+      "tipo": "conducta",
       "topic": "Quemaduras · Primeros auxilios (ILCOR 2026)",
       "difficulty": "basica",
       "src": "ilcor26",
@@ -2385,6 +2456,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c77",
+      "tipo": "conducta",
       "topic": "Pie diabético · Úlcera plantar neuropática: descarga",
       "difficulty": "residencia",
       "src": "nrdp_pie26",
@@ -2419,6 +2491,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c78",
+      "tipo": "diagnostico",
       "topic": "Pie diabético · Perfusión con arterias calcificadas",
       "difficulty": "dificil",
       "src": "nrdp_pie26",
@@ -2453,6 +2526,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c81",
+      "tipo": "conducta",
       "topic": "Trauma · Mordedura de perro",
       "difficulty": "residencia",
       "src": "aast_abx24",
@@ -2487,6 +2561,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c82",
+      "tipo": "conducta",
       "topic": "Trauma · Quemaduras: antibiótico profiláctico",
       "difficulty": "basica",
       "src": "aast_abx24",
@@ -2517,6 +2592,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c89",
+      "tipo": "diagnostico",
       "topic": "Trauma · Cuello: zona I y estudios asociados",
       "difficulty": "residencia",
       "src": "rodriguez_cuello_toc",
@@ -2551,6 +2627,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c90",
+      "tipo": "conducta",
       "topic": "Trauma · Cuello: signos duros vs. signos blandos",
       "difficulty": "residencia",
       "src": "rodriguez_cuello_toc",
@@ -2585,6 +2662,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c91",
+      "tipo": "conducta",
       "topic": "Trauma · Cuello: abandono de la exploración quirúrgica obligatoria por zonas",
       "difficulty": "residencia",
       "src": "botero_cuello_slides",
@@ -2615,6 +2693,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c92",
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Apendicitis: probabilidad baja en las escalas",
       "difficulty": "residencia",
       "src": "wses_app",
@@ -2645,6 +2724,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c93",
+      "tipo": "datos",
       "topic": "Abdomen Agudo · Apendicitis complicada: duración del antibiótico",
       "difficulty": "residencia",
       "src": "wses_app",
@@ -2675,6 +2755,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c94",
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Apendicitis no complicada: manejo sin cirugía",
       "difficulty": "residencia",
       "src": "wses_app",
@@ -2705,6 +2786,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c95",
+      "tipo": "conducta",
       "topic": "Abdomen Agudo · Absceso apendicular: seguimiento",
       "difficulty": "residencia",
       "src": "wses_app",
@@ -2735,6 +2817,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c96",
+      "tipo": "conducta",
       "topic": "Obstrucción intestinal · Adherencias sin signos de alarma",
       "difficulty": "residencia",
       "src": "ormc_sbo25",
@@ -2769,6 +2852,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c97",
+      "tipo": "conducta",
       "topic": "Obstrucción intestinal · Contraste hidrosoluble",
       "difficulty": "residencia",
       "src": "ormc_sbo25",
@@ -2803,6 +2887,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c98",
+      "tipo": "conducta",
       "topic": "Obstrucción intestinal · Signos tomográficos de isquemia",
       "difficulty": "residencia",
       "src": "ormc_sbo25",
@@ -2837,6 +2922,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c99",
+      "tipo": "conducta",
       "topic": "Obstrucción intestinal · Selección para laparoscopia",
       "difficulty": "residencia",
       "src": "wses_cesena23",
@@ -2871,6 +2957,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c100",
+      "tipo": "diagnostico",
       "topic": "Úlcera péptica perforada · Imagen",
       "difficulty": "residencia",
       "src": "stettler_ppu25",
@@ -2905,6 +2992,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c101",
+      "tipo": "conducta",
       "topic": "Úlcera péptica perforada · Reparo",
       "difficulty": "residencia",
       "src": "stettler_ppu25",
@@ -2939,6 +3027,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c102",
+      "tipo": "conducta",
       "topic": "Úlcera péptica perforada · Úlcera gigante periampular",
       "difficulty": "residencia",
       "src": "stettler_ppu25",
@@ -2973,6 +3062,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c103",
+      "tipo": "conducta",
       "topic": "Úlcera péptica perforada · Manejo inicial",
       "difficulty": "residencia",
       "src": "stettler_ppu25",
@@ -3003,6 +3093,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c104",
+      "tipo": "diagnostico",
       "topic": "Isquemia mesentérica · Valor de los biomarcadores",
       "difficulty": "residencia",
       "src": "esvs_mesent25",
@@ -3033,6 +3124,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c105",
+      "tipo": "diagnostico",
       "topic": "Isquemia mesentérica · Imagen con falla renal",
       "difficulty": "residencia",
       "src": "esvs_mesent25",
@@ -3063,6 +3155,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c106",
+      "tipo": "conducta",
       "topic": "Isquemia mesentérica · Revascularización de primera línea",
       "difficulty": "residencia",
       "src": "esvs_mesent25",
@@ -3097,6 +3190,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c107",
+      "tipo": "conducta",
       "topic": "Isquemia mesentérica · Intestino tras revascularizar",
       "difficulty": "residencia",
       "src": "esvs_mesent25",
@@ -3127,6 +3221,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c108",
+      "tipo": "conducta",
       "topic": "Colon · Cáncer T1 resecado por endoscopia",
       "difficulty": "residencia",
       "src": "jsccr_colon24",
@@ -3161,6 +3256,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c109",
+      "tipo": "conducta",
       "topic": "Colon · Extensión de la linfadenectomía en T1",
       "difficulty": "residencia",
       "src": "jsccr_colon24",
@@ -3195,6 +3291,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c110",
+      "tipo": "datos",
       "topic": "Colon · Márgenes de la resección",
       "difficulty": "residencia",
       "src": "jsccr_colon24",
@@ -3229,6 +3326,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c111",
+      "tipo": "conducta",
       "topic": "Colon · Adyuvancia en estadio III",
       "difficulty": "residencia",
       "src": "jsccr_colon24",
@@ -3259,6 +3357,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c112",
+      "tipo": "diagnostico",
       "topic": "Recto · Estadificación local",
       "difficulty": "residencia",
       "src": "esmo_recto25",
@@ -3293,6 +3392,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c113",
+      "tipo": "conducta",
       "topic": "Recto · Respuesta clínica completa",
       "difficulty": "residencia",
       "src": "esmo_recto25",
@@ -3327,6 +3427,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c114",
+      "tipo": "conducta",
       "topic": "Recto · Tumor con deficiencia de reparación",
       "difficulty": "residencia",
       "src": "esmo_recto25",
@@ -3361,6 +3462,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c115",
+      "tipo": "diagnostico",
       "topic": "Gástrico · Laparoscopia de estadificación",
       "difficulty": "residencia",
       "src": "esmo_gastrico26",
@@ -3395,6 +3497,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c116",
+      "tipo": "conducta",
       "topic": "Gástrico · Enfermedad localmente avanzada",
       "difficulty": "residencia",
       "src": "esmo_gastrico26",
@@ -3429,6 +3532,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c117",
+      "tipo": "conducta",
       "topic": "Gástrico · Cáncer temprano y resección endoscópica",
       "difficulty": "residencia",
       "src": "esmo_gastrico26",
@@ -3463,6 +3567,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c118",
+      "tipo": "conducta",
       "topic": "Perioperatorio · Prueba de esfuerzo preoperatoria",
       "difficulty": "residencia",
       "src": "aha_periop24",
@@ -3493,6 +3598,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c119",
+      "tipo": "datos",
       "topic": "Perioperatorio · Cirugía electiva después de un stent",
       "difficulty": "residencia",
       "src": "aha_periop24",
@@ -3523,6 +3629,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c120",
+      "tipo": "conducta",
       "topic": "Perioperatorio · Fiebre posoperatoria temprana",
       "difficulty": "residencia",
       "src": "sp_fiebre26",
@@ -3553,6 +3660,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c121",
+      "tipo": "diagnostico",
       "topic": "Perioperatorio · Fiebre posoperatoria tardía",
       "difficulty": "residencia",
       "src": "sp_fiebre26",
@@ -3583,6 +3691,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c122",
+      "tipo": "diagnostico",
       "topic": "Perioperatorio · Sospecha de fuga anastomótica",
       "difficulty": "residencia",
       "src": "hernandez_fuga21",
@@ -3617,6 +3726,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c123",
+      "tipo": "diagnostico",
       "topic": "Perioperatorio · Proteína C reactiva y fuga anastomótica",
       "difficulty": "residencia",
       "src": "hernandez_fuga21",
@@ -3647,6 +3757,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c124",
+      "tipo": "conducta",
       "topic": "Perioperatorio · Evisceración",
       "difficulty": "residencia",
       "src": "sp_dehisc26",
@@ -3677,6 +3788,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c125",
+      "tipo": "conducta",
       "topic": "Perioperatorio · Cierre de la laparotomía mediana",
       "difficulty": "residencia",
       "src": "ehs_ahs22",
@@ -3707,6 +3819,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c126",
+      "tipo": "conducta",
       "topic": "Coloproctología · Sangrado rectal con hemorroides",
       "difficulty": "residencia",
       "src": "ascrs_hemo24",
@@ -3741,6 +3854,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c127",
+      "tipo": "conducta",
       "topic": "Coloproctología · Hemorroides internas sin respuesta a medidas conservadoras",
       "difficulty": "residencia",
       "src": "ascrs_hemo24",
@@ -3771,6 +3885,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c128",
+      "tipo": "conducta",
       "topic": "Coloproctología · Fístula transesfinteriana",
       "difficulty": "residencia",
       "src": "ascrs_fist22",
@@ -3801,6 +3916,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c129",
+      "tipo": "conducta",
       "topic": "Coloproctología · Fístula anal simple",
       "difficulty": "residencia",
       "src": "ascrs_fist22",
@@ -3835,6 +3951,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c130",
+      "tipo": "conducta",
       "topic": "Vascular · Aneurisma de aorta abdominal asintomático",
       "difficulty": "residencia",
       "src": "esvs_aaa24",
@@ -3865,6 +3982,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c131",
+      "tipo": "conducta",
       "topic": "Vascular · Aneurisma roto: reanimación inicial",
       "difficulty": "residencia",
       "src": "esvs_aaa24",
@@ -3895,6 +4013,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c132",
+      "tipo": "conducta",
       "topic": "Trauma · Lesión esplénica con extravasación arterial",
       "difficulty": "residencia",
       "src": "wses_bazo22",
@@ -3925,6 +4044,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c133",
+      "tipo": "datos",
       "topic": "Trauma · Tromboprofilaxis en el manejo no operatorio del bazo",
       "difficulty": "residencia",
       "src": "wses_bazo22",
@@ -3955,6 +4075,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c134",
+      "tipo": "conducta",
       "topic": "Trauma · Fractura de pelvis: medida prehospitalaria",
       "difficulty": "residencia",
       "src": "eu_trauma23",
@@ -3985,6 +4106,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c135",
+      "tipo": "conducta",
       "topic": "Trauma · Fractura de pelvis con sangrado persistente",
       "difficulty": "residencia",
       "src": "eu_trauma23",
