@@ -3704,6 +3704,314 @@ MP_CONTENIDO.agregar({
         "No: material no absorbible y técnica que no se recomienda para este cierre.",
         "No: la fascia es la capa que evita la hernia."
       ]
+    },
+    {
+      "id": "cir-c126",
+      "topic": "Coloproctología · Sangrado rectal con hemorroides",
+      "difficulty": "residencia",
+      "src": "ascrs_hemo24",
+      "vignette": "Hombre de 57 años con hemorroides internas conocidas que consulta por sangre roja con la deposición. Refiere <span class='hy'>cambio reciente del hábito intestinal</span> y nunca se ha estudiado el colon. ¿Qué conducta es la adecuada?",
+      "options": [
+        "Ligar las hemorroides y controlar en tres meses",
+        "Indicar fibra y atribuir el sangrado a las hemorroides",
+        "Estudiar todo el colon por vía endoscópica",
+        "Solicitar sangre oculta en materia fecal"
+      ],
+      "correct": 2,
+      "whyCorrect": "El sangrado rectal no debe atribuirse de entrada a las hemorroides. En pacientes seleccionados con hemorroides y sangrado está indicada la evaluación endoscópica completa del colon.",
+      "pearl": "Hemorroides visibles no descartan otra causa de sangrado.",
+      "trap": "Tratar las hemorroides y dejar sin estudiar el colon.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre evaluación endoscópica",
+          "texto": "Complete endoscopic evaluation of the colon is indicated in select patients with symptomatic hemorrhoids and rectal bleeding"
+        },
+        {
+          "donde": "Evaluación del paciente",
+          "texto": "Rectal bleeding should not automatically be attributed to hemorrhoids"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: trata antes de saber de dónde sangra.",
+        "No: puede retrasar el diagnóstico de un cáncer.",
+        "Correcta: la edad y el cambio de hábito obligan a descartar neoplasia.",
+        "No: ya hay sangrado visible; la prueba no aporta."
+      ]
+    },
+    {
+      "id": "cir-c127",
+      "topic": "Coloproctología · Hemorroides internas sin respuesta a medidas conservadoras",
+      "difficulty": "residencia",
+      "src": "ascrs_hemo24",
+      "vignette": "Mujer de 41 años con hemorroides internas <span class='hy'>grado II</span> que siguen sangrando después de dos meses de fibra, líquidos y cambios de hábitos. La colonoscopia fue normal. ¿Qué sigue?",
+      "options": [
+        "Ligadura con banda elástica en el consultorio",
+        "Hemorroidectomía escisional en quirófano",
+        "Hemorroidopexia con grapadora circular",
+        "Esfinterotomía lateral interna parcial"
+      ],
+      "correct": 0,
+      "whyCorrect": "La mayoría de las hemorroides grado I o II sintomáticas, y algunas grado III que no responden al manejo conservador, se tratan con procedimientos de consultorio; la ligadura es la opción más efectiva de ese grupo.",
+      "pearl": "Grado II refractario: ligadura antes que cirugía.",
+      "trap": "Saltar del manejo dietario a la hemorroidectomía.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre procedimientos de consultorio",
+          "texto": "Hemorrhoid banding is considered the most effective office-based treatment"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: efectiva y de baja morbilidad.",
+        "No: se reserva para grados III y IV o fracaso de lo anterior.",
+        "No: no se recomienda de rutina como primera línea.",
+        "No: es un tratamiento de la fisura anal."
+      ]
+    },
+    {
+      "id": "cir-c128",
+      "topic": "Coloproctología · Fístula transesfinteriana",
+      "difficulty": "residencia",
+      "src": "ascrs_fist22",
+      "vignette": "Hombre de 46 años con supuración perianal persistente. La resonancia muestra una <span class='hy'>fístula transesfinteriana</span> sin colección. No tiene enfermedad inflamatoria intestinal y le preocupa perder continencia. ¿Qué técnica es apropiada?",
+      "options": [
+        "Fistulotomía abierta de todo el trayecto",
+        "Ligadura del trayecto interesfintérico (LIFT)",
+        "Sello del trayecto con pegamento de fibrina",
+        "Esfinterotomía lateral interna"
+      ],
+      "correct": 1,
+      "whyCorrect": "Las fístulas transesfinterianas pueden tratarse con ligadura del trayecto interesfintérico, que no secciona el esfínter. La fistulotomía abierta se reserva para fístulas simples con función esfinteriana normal.",
+      "pearl": "Si la fístula atraviesa el esfínter externo, piense en técnicas que lo conserven: LIFT o colgajo de avance.",
+      "trap": "Abrir todo el trayecto y lesionar el esfínter.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre fístulas transesfinterianas",
+          "texto": "Transsphincteric fistulas may be treated with ligation of the intersphincteric fistula tract (LIFT) procedure"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: secciona fibras del esfínter y arriesga la continencia.",
+        "Correcta: trata el trayecto conservando el esfínter.",
+        "No: es relativamente ineficaz.",
+        "No: es un tratamiento de la fisura anal."
+      ]
+    },
+    {
+      "id": "cir-c129",
+      "topic": "Coloproctología · Fístula anal simple",
+      "difficulty": "residencia",
+      "src": "ascrs_fist22",
+      "vignette": "Mujer de 38 años con supuración perianal crónica. Se confirma una <span class='hy'>fístula simple y baja</span>, sin enfermedad inflamatoria intestinal y con función normal del esfínter. ¿Qué tratamiento es el indicado?",
+      "options": [
+        "Tapón de fístula o sello de fibrina",
+        "Antibiótico prolongado y vigilancia",
+        "Colostomía de derivación transitoria",
+        "Fistulotomía dejando abierto el trayecto"
+      ],
+      "correct": 3,
+      "whyCorrect": "Los pacientes con fístula simple y esfínter normal pueden tratarse con fistulotomía. El tapón y el pegamento de fibrina son relativamente ineficaces.",
+      "pearl": "Fístula simple con buen esfínter: fistulotomía.",
+      "trap": "Elegir un tapón por parecer menos invasivo.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre fístula simple",
+          "texto": "Patients with a simple fistula-in-ano and normal anal sphincter function may be treated with lay-open fistulotomy"
+        },
+        {
+          "donde": "Recomendación sobre tapón y fibrina",
+          "texto": "The anal fistula plug and fibrin glue are relatively ineffective treatments for fistula-in-ano"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: son relativamente ineficaces.",
+        "No: no cierran el trayecto.",
+        "No: es desproporcionada para una fístula simple.",
+        "Correcta: alta curación con bajo riesgo en este caso."
+      ]
+    },
+    {
+      "id": "cir-c130",
+      "topic": "Vascular · Aneurisma de aorta abdominal asintomático",
+      "difficulty": "residencia",
+      "src": "esvs_aaa24",
+      "vignette": "Hombre de 70 años a quien una ecografía le encuentra un aneurisma de aorta abdominal de <span class='hy'>46 mm</span>, sin dolor ni otros síntomas. Pide que lo operen. ¿Qué conducta es la indicada?",
+      "options": [
+        "Reparación endovascular programada en las próximas semanas",
+        "Reparación abierta mientras el riesgo quirúrgico sea bajo",
+        "Vigilancia con imagen y control de riesgo cardiovascular",
+        "Alta sin seguimiento por ser un hallazgo de poca importancia"
+      ],
+      "correct": 2,
+      "whyCorrect": "En hombres con aneurisma asintomático menor de 55 mm no se recomienda la reparación electiva; se sigue con imagen y se controlan los factores de riesgo.",
+      "pearl": "Hombre asintomático: umbral de 55 mm; en mujeres se considera desde 50 mm.",
+      "trap": "Operar un aneurisma pequeño por la ansiedad que genera.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre umbral de reparación",
+          "texto": "Men with an asymptomatic abdominal aortic aneurysm < 55 mm are not recommended for elective repair"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: está por debajo del umbral.",
+        "No: el bajo riesgo quirúrgico no cambia el umbral.",
+        "Correcta: el riesgo de ruptura no justifica operar.",
+        "No: puede crecer y necesita seguimiento."
+      ]
+    },
+    {
+      "id": "cir-c131",
+      "topic": "Vascular · Aneurisma roto: reanimación inicial",
+      "difficulty": "residencia",
+      "src": "esvs_aaa24",
+      "vignette": "Hombre de 76 años con dolor lumbar súbito, masa abdominal pulsátil y ecografía con aneurisma de aorta. Está consciente, con <span class='hy'>presión sistólica de 85 mm Hg</span>, y el equipo vascular va en camino. ¿Cómo debe reanimarse?",
+      "options": [
+        "Con cristaloides hasta lograr una sistólica de 120 mm Hg",
+        "Con hipotensión permisiva mientras se controla el sangrado",
+        "Con vasopresor en dosis altas para normalizar la presión",
+        "Con dos litros de coloide antes de cualquier imagen"
+      ],
+      "correct": 1,
+      "whyCorrect": "En el aneurisma roto se recomienda una política de hipotensión permisiva: la reanimación agresiva puede aumentar el sangrado.",
+      "pearl": "Aneurisma roto y consciente: no persiga una presión normal.",
+      "trap": "Infundir grandes volúmenes para corregir la cifra.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre manejo del aneurisma roto",
+          "texto": "For patients with a ruptured abdominal aortic aneurysm, a policy of permissive hypotension is recommended"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: puede deshacer el coágulo y diluir factores.",
+        "Correcta: limita el sangrado hasta el control quirúrgico.",
+        "No: eleva la presión sobre la ruptura.",
+        "No: el volumen masivo agrava la coagulopatía."
+      ]
+    },
+    {
+      "id": "cir-c132",
+      "topic": "Trauma · Lesión esplénica con extravasación arterial",
+      "difficulty": "residencia",
+      "src": "wses_bazo22",
+      "vignette": "Mujer de 29 años tras un choque, con lesión esplénica en la tomografía y <span class='hy'>extravasación arterial de contraste</span>. Se mantiene hemodinámicamente estable. No hay otras lesiones que requieran cirugía. ¿Qué conducta es la indicada?",
+      "options": [
+        "Esplenectomía por laparotomía urgente",
+        "Observación con hemoglobina seriada",
+        "Repetir la tomografía en 48 horas",
+        "Embolización de la arteria esplénica"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el paciente hemodinámicamente estable con extravasación arterial en la tomografía se sugiere la embolización como primera intervención, sin importar el grado de la lesión.",
+      "pearl": "Estable con extravasación: embolizar. Inestable: cirugía.",
+      "trap": "Operar a un paciente estable, o solo observar un sangrado activo.",
+      "cita": [
+        {
+          "donde": "Resultados del consenso",
+          "texto": "splenic artery embolization (SAE) as the first-line intervention in patients with hemodynamic stability and arterial blush on CT scan, irrespective of injury grade"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: se reserva para inestabilidad o fracaso.",
+        "No: hay sangrado activo que debe tratarse.",
+        "No: esperar permite que siga sangrando.",
+        "Correcta: detiene el sangrado y conserva el bazo."
+      ]
+    },
+    {
+      "id": "cir-c133",
+      "topic": "Trauma · Tromboprofilaxis en el manejo no operatorio del bazo",
+      "difficulty": "residencia",
+      "src": "wses_bazo22",
+      "vignette": "Hombre de 45 años con lesión esplénica de <span class='hy'>alto grado (AAST IV)</span> en manejo no operatorio, estable 36 horas después del ingreso, con hemoglobina sin cambios. ¿Qué indica sobre la tromboprofilaxis?",
+      "options": [
+        "Iniciar heparina de bajo peso entre 48 y 72 horas",
+        "Contraindicarla durante toda la hospitalización",
+        "Iniciarla a las dos semanas, ya dado de alta",
+        "Usar solo medias de compresión por un mes"
+      ],
+      "correct": 0,
+      "whyCorrect": "Sin complicaciones específicas, se sugiere iniciar heparina de bajo peso molecular dentro de las 48 a 72 horas del ingreso en las lesiones de alto grado (dentro de las primeras 24 horas en las de bajo grado).",
+      "pearl": "El bazo en manejo conservador no contraindica la profilaxis: solo se ajusta el momento.",
+      "trap": "Suspender indefinidamente la profilaxis por miedo al sangrado.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre tromboprofilaxis",
+          "texto": "within 48–72 h for those with WSES Class II–III (AAST Grade III–V) splenic injuries"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: previene trombosis con un momento seguro.",
+        "No: el trauma aumenta el riesgo de trombosis.",
+        "No: deja sin protección el periodo de mayor riesgo.",
+        "No: es insuficiente si ya puede usarse heparina."
+      ]
+    },
+    {
+      "id": "cir-c134",
+      "topic": "Trauma · Fractura de pelvis: medida prehospitalaria",
+      "difficulty": "residencia",
+      "src": "eu_trauma23",
+      "vignette": "Motociclista de 33 años, hipotenso en la escena, con dolor pélvico y <span class='hy'>sospecha de fractura de pelvis</span>. No hay sangrado externo. ¿Qué medida debe añadirse antes del traslado?",
+      "options": [
+        "Comprobar la estabilidad con maniobras repetidas",
+        "Aplicar torniquetes en ambos muslos",
+        "Colocar un cinturón o faja pélvica",
+        "Aplicar pantalón antichoque neumático"
+      ],
+      "correct": 2,
+      "whyCorrect": "Ante sospecha de fractura pélvica se recomienda el cinturón pélvico en el ámbito prehospitalario para limitar el sangrado que amenaza la vida.",
+      "pearl": "Sospecha de pelvis rota: cinturón a nivel de los trocánteres y traslado.",
+      "trap": "Explorar una y otra vez una pelvis que puede sangrar.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre el anillo pélvico",
+          "texto": "We recommend the adjunct use of a pelvic binder in the pre-hospital setting to limit life-threatening bleeding in the presence of a suspected pelvic fracture"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: puede romper coágulos y aumentar la hemorragia.",
+        "No: no controlan el sangrado pélvico.",
+        "Correcta: cierra el anillo y reduce el sangrado.",
+        "No: no es la medida recomendada."
+      ]
+    },
+    {
+      "id": "cir-c135",
+      "topic": "Trauma · Fractura de pelvis con sangrado persistente",
+      "difficulty": "residencia",
+      "src": "eu_trauma23",
+      "vignette": "Hombre de 50 años con disrupción del anillo pélvico. Ya tiene cinturón pélvico y transfusión, pero <span class='hy'>sigue hipotenso</span> y la angioembolización tardará más de dos horas. ¿Qué procedimiento está indicado?",
+      "options": [
+        "Esperar la angioembolización transfundiendo",
+        "Empaquetamiento extraperitoneal de la pelvis",
+        "Osteosíntesis interna definitiva de la pelvis",
+        "Tomografía corporal total antes de decidir"
+      ],
+      "correct": 1,
+      "whyCorrect": "Se recomienda el empaquetamiento extraperitoneal temporal cuando el sangrado persiste o la angioembolización no puede lograrse a tiempo.",
+      "pearl": "Pelvis que sigue sangrando y sin angiografía a tiempo: empaquetar.",
+      "trap": "Esperar un recurso que no llegará a tiempo.",
+      "cita": [
+        {
+          "donde": "Recomendación sobre empaquetamiento",
+          "texto": "We recommend temporary extra-peritoneal packing when bleeding is ongoing and/or when angioembolisation cannot be achieved in a timely manner"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la demora cuesta vidas.",
+        "Correcta: controla el sangrado venoso y óseo de inmediato.",
+        "No: la cirugía definitiva no se hace en el paciente inestable.",
+        "No: un paciente inestable no debe retrasarse en el tomógrafo."
+      ]
     }
   ],
   "fichas": [
