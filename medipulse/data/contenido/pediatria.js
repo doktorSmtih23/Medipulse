@@ -3156,13 +3156,17 @@ MP_CONTENIDO.agregar({
         "Pasar un bolo de 20 mL/kg"
       ],
       "correct": 2,
-      "whyCorrect": "Con mejoría clínica después de la primera carga se reduce el goteo a 5–7 mL/kg/h por 2–4 horas, con monitoreo horario. Si sigue mejorando, se baja a 3–5 y luego a 2 mL/kg/h mientras dure la extravasación (24 a 48 horas). La carga se repite solo si no mejora.",
+      "whyCorrect": "Con mejoría clínica después de la primera carga se reduce el goteo a 5–7 mL/kg/h por 2–4 horas, con monitoreo horario. Si sigue mejorando, se baja a 3–5 y luego a 2–4 mL/kg/h por 24–48 horas (la OPS indica 2). La carga se repite solo si no mejora.",
       "pearl": "La mejoría se ve en la desaparición de los signos de alarma, signos vitales estables, diuresis normal o aumentada y hematocrito que baja en un paciente estable.",
       "trap": "Cortar los líquidos de golpe en plena fase crítica.",
       "cita": [
         {
           "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en dengue con signos de alarma (grupo B2)",
           "texto": "Reducir goteo a 5 a 7 ml/kg/h y continúe por 2-4 h."
+        },
+        {
+          "donde": "Abordaje inicial del paciente con dengue en el servicio de urgencias, Iatreia 2025;38(4):717-728, Figura 1",
+          "texto": "Goteo a 5-7 ml/kg/h por 2-4 horas; después a 3-5 ml/kg/h por 2-4 horas; después 2-4 ml/kg/h por 24-48 horas."
         }
       ],
       "verificado": "2026-12-24",
@@ -3245,7 +3249,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c74",
       "topic": "Infectología · Dengue: criterios de alta",
       "difficulty": "residencia",
-      "src": "ops_dengue24",
+      "src": "cdc_dengue24",
       "vignette": "Niño de 11 años hospitalizado por dengue con signos de alarma, en el día 7. <span class='hy'>Lleva 24 horas sin fiebre, pero con acetaminofén</span>; come bien y orina normal. Plaquetas de 60.000 a 85.000 en 24 h; ya no recibe líquidos IV y el hematocrito está estable. ¿Le das el alta?",
       "options": [
         "Sí: plaquetas en ascenso y hematocrito estable sin LEV",
@@ -3259,16 +3263,16 @@ MP_CONTENIDO.agregar({
       "trap": "Contar como «sin fiebre» la que está controlada con antipiréticos.",
       "cita": [
         {
-          "donde": "Anesthesia and perioperative care management in patients with Dengue Fever, Braz J Anesthesiol 2024;74(4):844511, discharge criteria",
-          "texto": "no fever for the past 48 hours without antipyretics use and improvement in clinical status"
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Ausencia de fiebre por 48 horas sin administrar antipiréticos"
         },
         {
-          "donde": "Anesthesia and perioperative care management in patients with Dengue Fever, Braz J Anesthesiol 2024;74(4):844511, discharge criteria",
-          "texto": "increasing trend in platelet count and stable hematocrit without the need for intravenous fluids"
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Tendencia al aumento en el recuento de plaquetas"
         },
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Criterios de alta",
-          "texto": "Ausencia de fiebre por 48 horas sin administración de antipiréticos."
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Hematocrito estable sin administrar líquidos intravenosos"
         }
       ],
       "verificado": "2026-12-24",
