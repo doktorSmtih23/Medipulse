@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Anestesiología",
   "prefijo": "anes",
   "paquete": "anestesiologia",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "cir-c71",
+      "tipo": "conducta",
       "topic": "Anestesia · Intubación fallida: regla 3+1",
       "difficulty": "residencia",
       "src": "das25",
@@ -47,6 +48,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c72",
+      "tipo": "conducta",
       "topic": "Anestesia · Plan B: dispositivo supraglótico",
       "difficulty": "residencia",
       "src": "das25",
@@ -85,6 +87,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c73",
+      "tipo": "conducta",
       "topic": "Anestesia · No intubo, no oxigeno (CICO)",
       "difficulty": "dificil",
       "src": "das25",
@@ -127,6 +130,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c74",
+      "tipo": "conducta",
       "topic": "Anestesia · Videolaringoscopio de primera línea",
       "difficulty": "basica",
       "src": "das25",
@@ -165,6 +169,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c75",
+      "tipo": "conducta",
       "topic": "Anestesia · Presión cricoidea en la laringoscopia difícil",
       "difficulty": "dificil",
       "src": "das25",
@@ -203,6 +208,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c83",
+      "tipo": "conducta",
       "topic": "Anestesia · Secuencia de intubación rápida: pasos clásicos",
       "difficulty": "residencia",
       "src": "udea_sri_intox",
@@ -233,6 +239,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c84",
+      "tipo": "conducta",
       "topic": "Anestesia · Secuencia de intubación rápida: elección de inductor en el paciente hipotenso",
       "difficulty": "residencia",
       "src": "lacy_viaaerea26",
@@ -263,6 +270,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c85",
+      "tipo": "datos",
       "topic": "Anestesia · Secuencia de intubación rápida: dosis de bloqueadores neuromusculares",
       "difficulty": "residencia",
       "src": "engstrom_rsi23",
@@ -293,6 +301,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c86",
+      "tipo": "conducta",
       "topic": "Anestesia · Secuencia de intubación rápida: elección de inductor en broncoespasmo",
       "difficulty": "residencia",
       "src": "engstrom_rsi23",
@@ -323,6 +332,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c87",
+      "tipo": "conducta",
       "topic": "Anestesia · Secuencia de intubación rápida: manejo de la hipotensión periintubación",
       "difficulty": "residencia",
       "src": "lacy_viaaerea26",
@@ -353,6 +363,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c88",
+      "tipo": "conducta",
       "topic": "Anestesia · Secuencia de intubación rápida: succinilcolina en el paciente quemado",
       "difficulty": "residencia",
       "src": "engstrom_rsi23",
@@ -383,6 +394,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "anes-c01",
+      "tipo": "diagnostico",
       "topic": "Anestesia · Hipertermia maligna: espasmo de masetero tras succinilcolina",
       "difficulty": "residencia",
       "src": "aoa_mh20",
@@ -413,6 +425,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "anes-c02",
+      "tipo": "conducta",
       "topic": "Anestesia · Hipertermia maligna: las tres medidas iniciales simultáneas",
       "difficulty": "residencia",
       "src": "aoa_mh20",
@@ -443,6 +456,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "anes-c03",
+      "tipo": "datos",
       "topic": "Anestesia · Hipertermia maligna: dosis de dantroleno y punto final del tratamiento",
       "difficulty": "residencia",
       "src": "aoa_mh20",
@@ -473,6 +487,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "anes-c04",
+      "tipo": "conducta",
       "topic": "Anestesia · Hipertermia maligna: manejo de la hiperpotasemia",
       "difficulty": "residencia",
       "src": "aoa_mh20",

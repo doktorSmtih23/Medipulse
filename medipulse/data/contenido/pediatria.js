@@ -10,6 +10,7 @@ MP_CONTENIDO.agregar({
   "casos": [
     {
       "id": 5,
+      "tipo": "conducta",
       "topic": "Vía Aérea · Laringotraqueítis",
       "difficulty": "residencia",
       "src": "afp_croup",
@@ -48,6 +49,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 11,
+      "tipo": "conducta",
       "topic": "Deshidratación · Gastroenteritis",
       "difficulty": "residencia",
       "src": "nice_ge",
@@ -86,6 +88,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 17,
+      "tipo": "conducta",
       "topic": "Neumología · Bronquiolitis",
       "difficulty": "residencia",
       "src": "nice_bq",
@@ -124,6 +127,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 22,
+      "tipo": "conducta",
       "topic": "Vasculitis · Kawasaki",
       "difficulty": "residencia",
       "src": "aha_kaw",
@@ -166,6 +170,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c01",
+      "tipo": "conducta",
       "topic": "Vasculitis · Kawasaki de alto riesgo",
       "difficulty": "dificil",
       "src": "aha_kaw",
@@ -212,6 +217,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c02",
+      "tipo": "diagnostico",
       "topic": "Vasculitis · Kawasaki resistente a IGIV",
       "difficulty": "residencia",
       "src": "aha_kaw",
@@ -254,6 +260,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c03",
+      "tipo": "diagnostico",
       "topic": "Vasculitis · Kawasaki vs MIS-C",
       "difficulty": "residencia",
       "src": "aha_kaw",
@@ -292,6 +299,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c04",
+      "tipo": "datos",
       "qtype": "directa",
       "topic": "Vasculitis · Kawasaki: vacunas tras IGIV",
       "difficulty": "basica",
@@ -323,6 +331,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c05",
+      "tipo": "conducta",
       "topic": "Vasculitis · Kawasaki con aneurisma gigante",
       "difficulty": "dificil",
       "src": "aha_kaw",
@@ -369,6 +378,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c06",
+      "tipo": "diagnostico",
       "topic": "Neurología · Síndrome de Tourette",
       "difficulty": "basica",
       "src": "nrdp_ts",
@@ -415,6 +425,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c07",
+      "tipo": "diagnostico",
       "topic": "Neurología · Tics de menos de 1 año",
       "difficulty": "residencia",
       "src": "nrdp_ts",
@@ -449,6 +460,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c08",
+      "tipo": "conducta",
       "topic": "Neurología · Tourette: tratamiento",
       "difficulty": "residencia",
       "src": "nrdp_ts",
@@ -491,6 +503,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c09",
+      "tipo": "conducta",
       "topic": "Dermatología · Tiña de la cabeza",
       "difficulty": "basica",
       "src": "afp_tinea",
@@ -541,6 +554,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c10",
+      "tipo": "conducta",
       "topic": "Endocrinología · Hipotiroidismo subclínico",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -575,6 +589,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c11",
+      "tipo": "conducta",
       "topic": "Maltrato infantil · Equimosis en el lactante",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -609,6 +624,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c12",
+      "tipo": "conducta",
       "topic": "Cuidado crítico · Choque séptico",
       "difficulty": "dificil",
       "src": "udea_ped26",
@@ -678,6 +694,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c14",
+      "tipo": "conducta",
       "topic": "Neurología · Síndrome de West",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -712,6 +729,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c15",
+      "tipo": "diagnostico",
       "topic": "Hematología · Anemia de células falciformes",
       "difficulty": "dificil",
       "src": "udea_ped26",
@@ -746,6 +764,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c16",
+      "tipo": "conducta",
       "topic": "Nutrición · Alimentación complementaria",
       "difficulty": "basica",
       "src": "udea_ped26",
@@ -780,6 +799,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c17",
+      "tipo": "diagnostico",
       "topic": "Infecciones perinatales · Citomegalovirus congénito",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -849,6 +869,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c19",
+      "tipo": "conducta",
       "topic": "Cardiología · El atleta pediátrico",
       "difficulty": "basica",
       "src": "udea_ped26",
@@ -883,6 +904,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c20",
+      "tipo": "diagnostico",
       "topic": "Neurología · Convulsión febril simple",
       "difficulty": "basica",
       "src": "udea_neuro26",
@@ -917,6 +939,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c21",
+      "tipo": "diagnostico",
       "topic": "Neurología · Perímetro cefálico",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -947,6 +970,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c22",
+      "tipo": "conducta",
       "topic": "Dolor · Analgesia en dolor intenso",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -981,6 +1005,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c23",
+      "tipo": "diagnostico",
       "topic": "Trauma · Choque hipovolémico en niños",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -1011,6 +1036,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c24",
+      "tipo": "datos",
       "topic": "Trauma · Ácido tranexámico en niños",
       "difficulty": "dificil",
       "src": "udea_ped26",
@@ -1041,6 +1067,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c25",
+      "tipo": "conducta",
       "topic": "Cuidado crítico · Delirium",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -1075,6 +1102,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c26",
+      "tipo": "conducta",
       "topic": "Hematología · Anemia ferropénica",
       "difficulty": "basica",
       "src": "udea_ped26",
@@ -1109,6 +1137,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c27",
+      "tipo": "conducta",
       "topic": "Dermatología · Acné",
       "difficulty": "basica",
       "src": "udea_ped26",
@@ -1143,6 +1172,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c28",
+      "tipo": "conducta",
       "topic": "Neumología · Lesión pulmonar por vapeo",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -1173,6 +1203,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c29",
+      "tipo": "conducta",
       "topic": "Cardiología · Falla cardíaca aguda",
       "difficulty": "dificil",
       "src": "udea_ped26",
@@ -1203,6 +1234,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c30",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Cardiopatía congénita: tamizaje con pulsooximetría",
       "difficulty": "dificil",
       "src": "res117_26",
@@ -1237,6 +1269,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c141",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Cardiopatías congénitas: cianóticas vs. acianóticas",
       "difficulty": "residencia",
       "src": "cto_cardio_cong",
@@ -1267,6 +1300,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c142",
+      "tipo": "conducta",
       "topic": "Neonatología · Cardiopatías congénitas ductus-dependientes",
       "difficulty": "residencia",
       "src": "cto_cardio_cong",
@@ -1297,6 +1331,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c143",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Prostaglandina E1: efecto adverso a vigilar",
       "difficulty": "residencia",
       "src": "gordon_pge1_24",
@@ -1331,6 +1366,7 @@ MP_CONTENIDO.agregar({
     },
     {
         "id": "ped-c144",
+        "tipo": "datos",
         "topic": "Gastroenterología · EDA: rehidratación IV según edad (Plan C)",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1361,6 +1397,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c145",
+        "tipo": "diagnostico",
         "topic": "Gastroenterología · EDA: laboratorios de rutina",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1391,6 +1428,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c146",
+        "tipo": "conducta",
         "topic": "Gastroenterología · EDA: antibióticos empíricos y riesgo de SUH",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1421,6 +1459,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c147",
+        "tipo": "conducta",
         "topic": "Gastroenterología · EDA: antibiótico en Salmonella no tifoidea",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1451,6 +1490,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c148",
+        "tipo": "conducta",
         "topic": "Gastroenterología · EDA: loperamida en menores de 2 años",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1481,6 +1521,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c149",
+        "tipo": "conducta",
         "topic": "Gastroenterología · EDA: fórmula sin lactosa no rutinaria",
         "difficulty": "residencia",
         "src": "flor_eda20",
@@ -1511,6 +1552,7 @@ MP_CONTENIDO.agregar({
       },
     {
         "id": "ped-c150",
+        "tipo": "datos",
         "topic": "Gastroenterología · EDA: ondansetrón oral, dosis por peso",
         "difficulty": "residencia",
         "src": "ond_dehyd19",
@@ -1541,6 +1583,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c151",
+        "tipo": "conducta",
         "topic": "Gastroenterología · EDA: diarrea sanguinolenta afebril y riesgo de SUH (STEC)",
         "difficulty": "residencia",
         "src": "nejm_stec00",
@@ -1575,6 +1618,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c152",
+        "tipo": "conducta",
         "topic": "Nefrología pediátrica · Hiponatremia sintomática grave: corrección inicial",
         "difficulty": "residencia",
         "src": "crit_hypona91",
@@ -1605,6 +1649,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c153",
+        "tipo": "datos",
         "topic": "Nefrología pediátrica · Hipernatremia: velocidad máxima de corrección",
         "difficulty": "residencia",
         "src": "cjasn_hyperna23",
@@ -1635,6 +1680,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c154",
+        "tipo": "diagnostico",
         "topic": "Cirugía pediátrica · Invaginación intestinal: diagnóstico y manejo",
         "difficulty": "residencia",
         "src": "smj_intus02",
@@ -1665,6 +1711,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c155",
+        "tipo": "conducta",
         "topic": "Vacunación · Rotavirus: invaginación intestinal previa como contraindicación",
         "difficulty": "residencia",
         "src": "mmwr_rotaintus11",
@@ -1695,6 +1742,7 @@ MP_CONTENIDO.agregar({
       },
     {
         "id": "ped-c156",
+        "tipo": "datos",
         "topic": "Gastroenterología · EDA: Plan A, líquido tras cada deposición por edad",
         "difficulty": "basica",
         "src": "aiepi_libro",
@@ -1725,6 +1773,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c157",
+        "tipo": "datos",
         "topic": "Gastroenterología · EDA: zinc, dosis exacta por edad",
         "difficulty": "residencia",
         "src": "aiepi_libro",
@@ -1759,6 +1808,7 @@ MP_CONTENIDO.agregar({
       },
       {
         "id": "ped-c158",
+        "tipo": "datos",
         "topic": "Gastroenterología · EDA: Plan C, distribución del volumen IV por edad",
         "difficulty": "dificil",
         "src": "aiepi_libro",
@@ -1789,6 +1839,7 @@ MP_CONTENIDO.agregar({
       },
     {
       "id": "ped-c31",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Hipotiroidismo congénito",
       "difficulty": "residencia",
       "src": "res117_26",
@@ -1823,6 +1874,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c32",
+      "tipo": "datos",
       "topic": "Neonatología · Fenilcetonuria: plazo del tamizaje de talón",
       "difficulty": "basica",
       "src": "res117_26",
@@ -1857,6 +1909,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c33",
+      "tipo": "conducta",
       "topic": "Neumología · Neumonía: tratamiento ambulatorio",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -1891,6 +1944,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c34",
+      "tipo": "conducta",
       "topic": "Neumología · Neumonía atípica",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -1921,6 +1975,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c35",
+      "tipo": "conducta",
       "topic": "Neumología · Neumonía: estudios",
       "difficulty": "basica",
       "src": "pir_nac26",
@@ -1955,6 +2010,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c36",
+      "tipo": "conducta",
       "topic": "Neumología · Asma: salbutamol solo",
       "difficulty": "residencia",
       "src": "gina26",
@@ -1989,6 +2045,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c37",
+      "tipo": "conducta",
       "topic": "Neonatología · Sepsis neonatal temprana",
       "difficulty": "residencia",
       "src": "nrdp_sepsisneo26",
@@ -2023,6 +2080,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c38",
+      "tipo": "conducta",
       "topic": "Neonatología · Sepsis: punción lumbar",
       "difficulty": "dificil",
       "src": "nrdp_sepsisneo26",
@@ -2053,6 +2111,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c39",
+      "tipo": "conducta",
       "topic": "Nefrología · Infección urinaria febril",
       "difficulty": "residencia",
       "src": "aap_ivu26",
@@ -2087,6 +2146,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c40",
+      "tipo": "conducta",
       "topic": "Nefrología · IVU: imágenes",
       "difficulty": "residencia",
       "src": "aap_ivu26",
@@ -2117,6 +2177,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c41",
+      "tipo": "conducta",
       "topic": "Nefrología · IVU en el neonato",
       "difficulty": "dificil",
       "src": "aap_ivu26",
@@ -2147,6 +2208,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c117",
+      "tipo": "diagnostico",
       "topic": "Nefrología · IVU: cuándo evaluar",
       "difficulty": "residencia",
       "src": "aap_ivu26",
@@ -2177,6 +2239,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c118",
+      "tipo": "diagnostico",
       "topic": "Nefrología · IVU: ecografía renal y de vías urinarias",
       "difficulty": "residencia",
       "src": "aap_ivu26",
@@ -2207,6 +2270,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c119",
+      "tipo": "conducta",
       "topic": "Nefrología · IVU: reflujo vesicoureteral",
       "difficulty": "dificil",
       "src": "aap_ivu26",
@@ -2237,6 +2301,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c120",
+      "tipo": "conducta",
       "topic": "Infectología · NAC pediátrica: tratamiento ambulatorio",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -2271,6 +2336,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c121",
+      "tipo": "conducta",
       "topic": "Infectología · NAC pediátrica: tratamiento hospitalario",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -2305,6 +2371,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c122",
+      "tipo": "diagnostico",
       "topic": "Infectología · NAC pediátrica: falla terapéutica y complicaciones",
       "difficulty": "dificil",
       "src": "pir_nac26",
@@ -2339,6 +2406,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c42",
+      "tipo": "conducta",
       "topic": "Ortopedia · Fracturas fisarias (Salter-Harris)",
       "difficulty": "residencia",
       "src": "cto_tm",
@@ -2369,6 +2437,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c43",
+      "tipo": "diagnostico",
       "topic": "Ortopedia · Displasia de cadera",
       "difficulty": "basica",
       "src": "cto_tm",
@@ -2399,6 +2468,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c44",
+      "tipo": "conducta",
       "topic": "Infectología · Malaria grave en niños",
       "difficulty": "dificil",
       "src": "malj_malaria22",
@@ -2429,6 +2499,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c45",
+      "tipo": "conducta",
       "topic": "Infectología · Contacto de tuberculosis",
       "difficulty": "residencia",
       "src": "lancet_tbninos20",
@@ -2463,6 +2534,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c46",
+      "tipo": "conducta",
       "topic": "Infectología · Profilaxis neonatal del VIH: alto riesgo",
       "difficulty": "dificil",
       "src": "gpc_vih_ped",
@@ -2501,6 +2573,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c47",
+      "tipo": "conducta",
       "topic": "Infectología · Profilaxis neonatal del VIH: bajo riesgo",
       "difficulty": "residencia",
       "src": "gpc_vih_ped",
@@ -2535,6 +2608,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c48",
+      "tipo": "diagnostico",
       "topic": "Infectología · Diagnóstico del VIH en el lactante expuesto",
       "difficulty": "dificil",
       "src": "gpc_vih_ped",
@@ -2569,6 +2643,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c49",
+      "tipo": "conducta",
       "topic": "Infectología · Alimentación del hijo de madre con VIH",
       "difficulty": "basica",
       "src": "gpc_vih_ped",
@@ -2603,6 +2678,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c50",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Ictericia antes de las 24 horas",
       "difficulty": "basica",
       "src": "aap_bili",
@@ -2637,6 +2713,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c51",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Bilirrubina transcutánea cerca del umbral",
       "difficulty": "residencia",
       "src": "aap_bili",
@@ -2671,6 +2748,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c52",
+      "tipo": "diagnostico",
       "topic": "Neonatología · Colestasis: ictericia prolongada",
       "difficulty": "residencia",
       "src": "aap_bili",
@@ -2701,6 +2779,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c53",
+      "tipo": "conducta",
       "topic": "Neonatología · Encefalopatía bilirrubínica aguda",
       "difficulty": "dificil",
       "src": "aap_bili",
@@ -2731,6 +2810,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c54",
+      "tipo": "datos",
       "topic": "Vacunación · Rotavirus: edad máxima",
       "difficulty": "residencia",
       "src": "pai_esquema26",
@@ -2761,6 +2841,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c55",
+      "tipo": "datos",
       "topic": "Vacunación · Influenza: primovacunación",
       "difficulty": "residencia",
       "src": "pai_esquema26",
@@ -2791,6 +2872,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c56",
+      "tipo": "conducta",
       "topic": "Vacunación · Triple viral: esquema atrasado",
       "difficulty": "basica",
       "src": "pai_jornada26",
@@ -2825,6 +2907,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c57",
+      "tipo": "datos",
       "topic": "Vacunación · VPH en inmunosuprimidos",
       "difficulty": "dificil",
       "src": "pai_jornada26",
@@ -2859,6 +2942,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c58",
+      "tipo": "conducta",
       "topic": "Vacunación · Pentavalente: esquema acortado por tosferina",
       "difficulty": "residencia",
       "src": "pai_jornada26",
@@ -2889,6 +2973,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c59",
+      "tipo": "datos",
       "topic": "Vacunación · Pentavalente: refuerzos en el esquema acortado",
       "difficulty": "dificil",
       "src": "pai_jornada26",
@@ -2919,6 +3004,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c60",
+      "tipo": "conducta",
       "topic": "Vacunación · Hexavalente en menores de 1.500 g",
       "difficulty": "dificil",
       "src": "pai_jornada26",
@@ -2949,6 +3035,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c65",
+      "tipo": "datos",
       "topic": "Dermatología · Acné: antibiótico oral",
       "difficulty": "residencia",
       "src": "euroguiderm_acne26",
@@ -2983,6 +3070,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c66",
+      "tipo": "conducta",
       "topic": "Dermatología · Dermatitis atópica: corticoide sistémico",
       "difficulty": "residencia",
       "src": "euroguiderm_ae25",
@@ -3017,6 +3105,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c67",
+      "tipo": "diagnostico",
       "topic": "Infectología · Dengue: caso sospechoso en niños",
       "difficulty": "basica",
       "src": "ops_dengue24",
@@ -3047,6 +3136,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c68",
+      "tipo": "diagnostico",
       "topic": "Infectología · Dengue en el lactante",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -3081,6 +3171,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c69",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: fiebre en casa",
       "difficulty": "basica",
       "src": "ops_dengue24",
@@ -3115,6 +3206,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c70",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue con signos de alarma en niños",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -3145,6 +3237,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c71",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: después de la primera carga",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -3179,6 +3272,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c72",
+      "tipo": "conducta",
       "topic": "Infectología · Choque por dengue en niños",
       "difficulty": "residencia",
       "src": "ops_dengue24",
@@ -3213,6 +3307,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c73",
+      "tipo": "datos",
       "topic": "Infectología · Signos de alarma del dengue",
       "difficulty": "basica",
       "src": "ops_dengue24",
@@ -3247,6 +3342,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c74",
+      "tipo": "conducta",
       "topic": "Infectología · Dengue: criterios de alta",
       "difficulty": "residencia",
       "src": "cdc_dengue24",
@@ -3285,6 +3381,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c75",
+      "tipo": "conducta",
       "topic": "Urgencias pediátricas · Atragantamiento en el lactante (AHA 2025)",
       "difficulty": "dificil",
       "src": "aha_rcp",
@@ -3323,6 +3420,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c76",
+      "tipo": "datos",
       "topic": "Reanimación pediátrica · Compresiones en el lactante (ILCOR 2026)",
       "difficulty": "basica",
       "src": "ilcor26",
@@ -3357,6 +3455,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c77",
+      "tipo": "datos",
       "topic": "Reanimación pediátrica · Temperatura tras el retorno de la circulación (ILCOR 2026)",
       "difficulty": "residencia",
       "src": "ilcor26",
@@ -3395,6 +3494,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c78",
+      "tipo": "conducta",
       "topic": "Neonatología · Acceso vascular en la sala de partos (ILCOR 2026)",
       "difficulty": "residencia",
       "src": "ilcor26",
@@ -3429,6 +3529,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c79",
+      "tipo": "conducta",
       "topic": "Neumología pediátrica · Derrame paraneumónico pequeño (IDSA 2026)",
       "difficulty": "residencia",
       "src": "idsa_nacped26",
@@ -3467,6 +3568,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c80",
+      "tipo": "conducta",
       "topic": "Neumología pediátrica · Empiema: tubo o toracoscopia (IDSA 2026)",
       "difficulty": "dificil",
       "src": "idsa_nacped26",
@@ -3501,6 +3603,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c81",
+      "tipo": "diagnostico",
       "topic": "Neumología pediátrica · Imagen del derrame (IDSA 2026)",
       "difficulty": "residencia",
       "src": "idsa_nacped26",
@@ -3535,6 +3638,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c82",
+      "tipo": "conducta",
       "topic": "Neumología pediátrica · Tubo y fibrinolítico en el empiema (IDSA 2026)",
       "difficulty": "dificil",
       "src": "idsa_nacped26",
@@ -3573,6 +3677,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c83",
+      "tipo": "conducta",
       "topic": "Neumología pediátrica · NAC ambulatoria: radiografía y antibiótico",
       "difficulty": "basica",
       "src": "afp_nacped21",
@@ -3607,6 +3712,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c84",
+      "tipo": "diagnostico",
       "topic": "Infectología pediátrica · Muestras en el niño con sospecha de TB",
       "difficulty": "dificil",
       "src": "who_tbdx",
@@ -3637,6 +3743,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c85",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Fracturas costales posteriores",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3675,6 +3782,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c86",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Trauma abdominal oculto",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3709,6 +3817,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c87",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Serie esquelética de control",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3739,6 +3848,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c88",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Trauma craneal abusivo",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3781,6 +3891,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c89",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Quemadura con patrón",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3819,6 +3930,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c90",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Mordedura humana",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -3857,6 +3969,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c91",
+      "tipo": "conducta",
       "topic": "Neumología · NAC hospitalizada: antibiótico de primera línea",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -3899,6 +4012,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c92",
+      "tipo": "diagnostico",
       "topic": "Neumología · Neumonía necrotizante vs. absceso",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -3945,6 +4059,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c93",
+      "tipo": "conducta",
       "topic": "Neonatología · Algoritmo de reanimación neonatal: primer paso (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -3975,6 +4090,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c94",
+      "tipo": "conducta",
       "topic": "Neonatología · Algoritmo de reanimación neonatal: dificultad respiratoria persistente (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -4005,6 +4121,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c95",
+      "tipo": "conducta",
       "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <100/min tras ventilación (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -4035,6 +4152,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c96",
+      "tipo": "conducta",
       "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <60/min (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -4065,6 +4183,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c97",
+      "tipo": "conducta",
       "topic": "Neonatología · Algoritmo de reanimación neonatal: adrenalina y causas reversibles (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -4095,6 +4214,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c98",
+      "tipo": "datos",
       "topic": "Neonatología · Tabla de objetivo de SpO2 en la reanimación (AHA 2025)",
       "difficulty": "residencia",
       "src": "aha_rcp",
@@ -4125,6 +4245,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c99",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Fracturas de clavícula, manos y pies",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -4159,6 +4280,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c100",
+      "tipo": "diagnostico",
       "topic": "Maltrato infantil · Diagnósticos diferenciales",
       "difficulty": "residencia",
       "src": "udea_ped26",
@@ -4697,6 +4819,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c123",
+      "tipo": "diagnostico",
       "topic": "Infectología · Fiebre reumática aguda: criterio mayor de carditis",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4727,6 +4850,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c124",
+      "tipo": "diagnostico",
       "topic": "Infectología · Fiebre reumática aguda: artritis según el riesgo poblacional",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4757,6 +4881,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c125",
+      "tipo": "datos",
       "topic": "Infectología · Fiebre reumática aguda: umbrales de fiebre y reactantes según el riesgo",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4787,6 +4912,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c126",
+      "tipo": "conducta",
       "topic": "Infectología · Fiebre reumática aguda: erradicación del estreptococo",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4817,6 +4943,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c127",
+      "tipo": "conducta",
       "topic": "Infectología · Fiebre reumática aguda: cirugía en la insuficiencia cardiaca intratable",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4847,6 +4974,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c128",
+      "tipo": "diagnostico",
       "topic": "Infectología · Fiebre reumática aguda: corea aislada",
       "difficulty": "residencia",
       "src": "nrdp_fr26",
@@ -4877,6 +5005,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c129",
+      "tipo": "diagnostico",
       "topic": "Infectología · Exantemáticas: enantema del sarampión",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -4907,6 +5036,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c130",
+      "tipo": "diagnostico",
       "topic": "Infectología · Exantemáticas: fiebre manchada de las Montañas Rocosas",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -4937,6 +5067,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c131",
+      "tipo": "diagnostico",
       "topic": "Infectología · Exantemáticas: DRESS vs. exantema simple por fármacos",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -4967,6 +5098,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c132",
+      "tipo": "conducta",
       "topic": "Infectología · Exantemáticas: tratamiento de la fiebre manchada de las Montañas Rocosas",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -4997,6 +5129,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c133",
+      "tipo": "conducta",
       "topic": "Infectología · Exantemáticas: manejo escalonado del DRESS",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -5027,6 +5160,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c134",
+      "tipo": "diagnostico",
       "topic": "Infectología · Exantemáticas: MIS-C vs. enfermedad de Kawasaki",
       "difficulty": "residencia",
       "src": "detc_morbiliforme22",
@@ -5057,6 +5191,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c135",
+      "tipo": "diagnostico",
       "topic": "Nutrición · Desnutrición aguda: clasificación por peso para la talla",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5087,6 +5222,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c136",
+      "tipo": "diagnostico",
       "topic": "Nutrición · Desnutrición aguda: marasmo vs. kwashiorkor",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5117,6 +5253,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c137",
+      "tipo": "datos",
       "topic": "Nutrición · Desnutrición aguda: perímetro braquial como predictor de muerte",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5147,6 +5284,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c138",
+      "tipo": "datos",
       "topic": "Nutrición · Desnutrición aguda: fórmula terapéutica F-75",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5177,6 +5315,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c139",
+      "tipo": "conducta",
       "topic": "Nutrición · Desnutrición aguda: antibiótico empírico",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5207,6 +5346,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c140",
+      "tipo": "diagnostico",
       "topic": "Nutrición · Desnutrición aguda: síndrome de realimentación",
       "difficulty": "residencia",
       "src": "minsalud_dnt",
@@ -5237,6 +5377,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c159",
+      "tipo": "datos",
       "topic": "Neumología · Neumonía: corte de hipoxemia según altitud",
       "difficulty": "residencia",
       "src": "minsalud_gpc42",
@@ -5267,6 +5408,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c160",
+      "tipo": "diagnostico",
       "topic": "Gastroenterología · EDA: clasificar el estado de hidratación por signos",
       "difficulty": "residencia",
       "src": "aiepi_libro",
@@ -5297,6 +5439,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c161",
+      "tipo": "conducta",
       "topic": "Gastroenterología · EDA: disentería con signos de sepsis, antibiótico empírico",
       "difficulty": "residencia",
       "src": "flor_eda20",
@@ -5327,6 +5470,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c162",
+      "tipo": "datos",
       "topic": "Gastroenterología · EDA: Plan A, zinc y SRO combinados según edad",
       "difficulty": "residencia",
       "src": "aiepi_libro",
@@ -5361,6 +5505,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c163",
+      "tipo": "conducta",
       "topic": "Neumología · Neumonía pediátrica: por qué no sumar clavulanato de rutina",
       "difficulty": "residencia",
       "src": "pir_nac26",
@@ -5391,6 +5536,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c164",
+      "tipo": "conducta",
       "topic": "Neumología · Neumonía complicada: manejo del derrame pleural loculado",
       "difficulty": "dificil",
       "src": "lancet_ccap20",
@@ -5421,6 +5567,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c165",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · Mioclonías breves y bloqueo incompleto de rama derecha: hallazgos normales, no epilepsia",
       "difficulty": "residencia",
       "src": "udea_sincope_ped25",
@@ -5455,6 +5602,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c166",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · Mordedura de lengua: punta (síncope) frente a borde lateral (epilepsia)",
       "difficulty": "residencia",
       "src": "udea_sincope_ped25",
@@ -5485,6 +5633,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c167",
+      "tipo": "datos",
       "topic": "Síncope pediátrico · Escala EGSYS: ponderación de ítems y punto de corte cardiovascular",
       "difficulty": "dificil",
       "src": "udea_sincope_ped25",
@@ -5515,6 +5664,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c168",
+      "tipo": "datos",
       "topic": "Síncope pediátrico · El factor que mejor predice la recurrencia del síncope vasovagal",
       "difficulty": "residencia",
       "src": "udea_sincope_ped25",
@@ -5545,6 +5695,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c169",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · Criterios de taquicardia postural ortostática y su manejo inicial",
       "difficulty": "dificil",
       "src": "udea_sincope_ped25",
@@ -5575,6 +5726,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c170",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · Taquicardia postural ortostática en adolescentes: el umbral más exigente de 40 lpm",
       "difficulty": "dificil",
       "src": "udea_sincope_gandara",
@@ -5605,6 +5757,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c171",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · Síncope durante el esfuerzo frente a posejercicio: una bandera roja cardíaca diferente al mecanismo benigno",
       "difficulty": "residencia",
       "src": "udea_sincope_ped25",
@@ -5639,6 +5792,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c172",
+      "tipo": "diagnostico",
       "topic": "Síncope pediátrico · EGSYS y desencadenantes inusuales como ruidos fuertes: bandera roja de canalopatía",
       "difficulty": "dificil",
       "src": "udea_sincope_ped25",
@@ -5677,6 +5831,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "ped-c173",
+      "tipo": "conducta",
       "topic": "Síncope pediátrico · Seguridad al prescribir: detectar una dosis de betabloqueador claramente errónea",
       "difficulty": "avanzada",
       "src": "udea_sincope_ped25",

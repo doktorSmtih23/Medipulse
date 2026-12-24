@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Otorrinolaringología",
   "prefijo": "orl",
   "paquete": "otorrinolaringologia",
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "cir-c79",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Epistaxis: primera medida",
       "difficulty": "basica",
       "src": "nejm_epist21",
@@ -43,6 +44,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "cir-c80",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Epistaxis: cauterización",
       "difficulty": "residencia",
       "src": "nejm_epist21",
@@ -77,6 +79,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c01",
+      "tipo": "diagnostico",
       "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: diagnóstico y manejo sintomático",
       "difficulty": "residencia",
       "src": "aaohns_bppv17",
@@ -111,6 +114,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c02",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: tras la maniobra de reposición",
       "difficulty": "basica",
       "src": "aaohns_bppv17",
@@ -141,6 +145,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c03",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: evaluación inicial",
       "difficulty": "residencia",
       "src": "aaohns_shl19",
@@ -175,6 +180,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c04",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Parálisis de Bell: tratamiento en la ventana temprana",
       "difficulty": "residencia",
       "src": "aaohns_bell13",
@@ -209,6 +215,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c05",
+      "tipo": "diagnostico",
       "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: criterios clínicos de diagnóstico",
       "difficulty": "residencia",
       "src": "aaohnsf_sinusitis25",
@@ -243,6 +250,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c06",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Rinosinusitis bacteriana aguda: antibiótico empírico en el adulto sano sin factores de riesgo",
       "difficulty": "dificil",
       "src": "aaohnsf_sinusitis25",
@@ -277,6 +285,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c07",
+      "tipo": "diagnostico",
       "topic": "Otorrinolaringología · Faringoamigdalitis: sistema de puntuación clínica para decidir a quién hacer la prueba",
       "difficulty": "residencia",
       "src": "idsa_gasfar25",
@@ -311,6 +320,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "orl-c08",
+      "tipo": "conducta",
       "topic": "Otorrinolaringología · Faringoamigdalitis: cuándo igual probar aunque el puntaje clínico sea bajo",
       "difficulty": "basica",
       "src": "idsa_gasfar25",

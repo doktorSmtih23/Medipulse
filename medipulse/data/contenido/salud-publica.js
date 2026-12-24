@@ -6,10 +6,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Epidemiología y Estadística",
   "prefijo": "sp",
   "paquete": "salud-publica",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 19,
+      "tipo": "critica",
       "topic": "Epidemiología · Pruebas diagnósticas",
       "difficulty": "residencia",
       "src": "cto_ep",
@@ -44,6 +45,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 20,
+      "tipo": "critica",
       "topic": "Epidemiología · Diseño de estudios",
       "difficulty": "residencia",
       "src": "cto_ep",
@@ -74,6 +76,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c01",
+      "tipo": "critica",
       "topic": "Lectura crítica · NNT",
       "difficulty": "residencia",
       "src": "cto_ep",
@@ -104,6 +107,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c02",
+      "tipo": "critica",
       "topic": "Lectura crítica · Intención de tratar",
       "difficulty": "dificil",
       "src": "cto_ep",
@@ -134,6 +138,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c03",
+      "tipo": "critica",
       "topic": "Epidemiología · Valores predictivos",
       "difficulty": "dificil",
       "src": "cto_ep",
@@ -164,6 +169,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c04",
+      "tipo": "critica",
       "topic": "Lectura crítica · Sesgos en tamizaje",
       "difficulty": "dificil",
       "src": "cto_ep",
@@ -194,6 +200,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c05",
+      "tipo": "critica",
       "topic": "Lectura crítica · Confusión",
       "difficulty": "residencia",
       "src": "cto_ep",
@@ -224,6 +231,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c06",
+      "tipo": "critica",
       "topic": "Epidemiología · Estudio de brote",
       "difficulty": "residencia",
       "src": "cto_ep",
@@ -254,6 +262,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c07",
+      "tipo": "critica",
       "topic": "Epidemiología · Incidencia y prevalencia",
       "difficulty": "residencia",
       "src": "gordis",
@@ -288,6 +297,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c08",
+      "tipo": "critica",
       "topic": "Lectura crítica · Error tipo II",
       "difficulty": "dificil",
       "src": "cto_ep",
@@ -318,6 +328,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c09",
+      "tipo": "critica",
       "area": "Ensayos clínicos y lectura crítica",
       "topic": "Lectura crítica · Guías de reporte",
       "difficulty": "residencia",
@@ -353,6 +364,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c10",
+      "tipo": "diagnostico",
       "topic": "Pruebas diagnósticas · Dímero D ajustado por edad",
       "difficulty": "residencia",
       "src": "adjust_pe",
@@ -387,6 +399,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c11",
+      "tipo": "critica",
       "topic": "Lectura crítica · Estudio de manejo diagnóstico",
       "difficulty": "dificil",
       "src": "adjust_pe",
@@ -421,6 +434,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c12",
+      "tipo": "critica",
       "topic": "Lectura crítica · Intervalo de confianza y seguridad",
       "difficulty": "dificil",
       "src": "adjust_pe",
@@ -455,6 +469,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c13",
+      "tipo": "critica",
       "topic": "Epidemiología · Diferencia absoluta y relativa",
       "difficulty": "residencia",
       "src": "adjust_pe",
@@ -485,6 +500,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c14",
+      "tipo": "critica",
       "topic": "Lectura crítica · Validación de un puntaje",
       "difficulty": "dificil",
       "src": "precise_dapt",
@@ -515,6 +531,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c15",
+      "tipo": "critica",
       "topic": "Lectura crítica · Número necesario para dañar",
       "difficulty": "residencia",
       "src": "precise_dapt",
@@ -545,6 +562,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c16",
+      "tipo": "critica",
       "topic": "Lectura crítica · Interacción entre subgrupos",
       "difficulty": "dificil",
       "src": "precise_dapt",
@@ -575,6 +593,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c17",
+      "tipo": "critica",
       "topic": "Lectura crítica · Desenlace compuesto",
       "difficulty": "dificil",
       "src": "triton",
@@ -609,6 +628,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c18",
+      "tipo": "conducta",
       "topic": "Salud pública · Mama: tamizaje de cáncer",
       "difficulty": "basica",
       "src": "res3280",
@@ -639,6 +659,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c19",
+      "tipo": "conducta",
       "topic": "Salud pública · Colon: tamizaje de cáncer colorrectal",
       "difficulty": "basica",
       "src": "res3280",
@@ -669,6 +690,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c20",
+      "tipo": "conducta",
       "topic": "Salud pública · Próstata: tamizaje de cáncer",
       "difficulty": "residencia",
       "src": "res3280",
@@ -699,6 +721,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c21",
+      "tipo": "critica",
       "topic": "Lectura crítica · Trombólisis por catéter en el TEP",
       "difficulty": "dificil",
       "src": "nejm_cdt26",
@@ -733,6 +756,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c22",
+      "tipo": "critica",
       "topic": "Lectura crítica · Diseño factorial (PITSTOP)",
       "difficulty": "residencia",
       "src": "jama_pitstop_ab26",
@@ -767,6 +791,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c23",
+      "tipo": "critica",
       "topic": "Lectura crítica · Antibiótico en la ambulancia (PITSTOP)",
       "difficulty": "dificil",
       "src": "jama_pitstop_ab26",
@@ -805,6 +830,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c24",
+      "tipo": "critica",
       "topic": "Lectura crítica · Presión arterial tras la trombectomía",
       "difficulty": "dificil",
       "src": "jamaneuro_hope26",
@@ -839,6 +865,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "sp-c25",
+      "tipo": "critica",
       "topic": "Lectura crítica · Efecto relativo y absoluto según el riesgo",
       "difficulty": "dificil",
       "src": "nejm_bplttc26",

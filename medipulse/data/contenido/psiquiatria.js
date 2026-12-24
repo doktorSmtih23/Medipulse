@@ -5,10 +5,11 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": "psq-c01",
+      "tipo": "conducta",
       "topic": "Estrés postraumático · Tratamiento de primera línea",
       "difficulty": "basica",
       "src": "nice_tept",
@@ -43,6 +44,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c02",
+      "tipo": "conducta",
       "topic": "Estrés postraumático · Debriefing tras un desastre",
       "difficulty": "residencia",
       "src": "nice_tept",
@@ -81,6 +83,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c03",
+      "tipo": "conducta",
       "topic": "Estrés postraumático · Si prefiere fármacos",
       "difficulty": "residencia",
       "src": "nice_tept",
@@ -115,6 +118,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c04",
+      "tipo": "conducta",
       "topic": "Psicosis · Primer episodio",
       "difficulty": "residencia",
       "src": "nice_psicosis",
@@ -153,6 +157,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c05",
+      "tipo": "conducta",
       "topic": "Psicosis · Antes de iniciar el antipsicótico",
       "difficulty": "dificil",
       "src": "nice_psicosis",
@@ -191,6 +196,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c06",
+      "tipo": "conducta",
       "topic": "Esquizofrenia · Resistente al tratamiento",
       "difficulty": "residencia",
       "src": "nice_psicosis",
@@ -229,6 +235,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c07",
+      "tipo": "conducta",
       "topic": "TOC · Deterioro moderado",
       "difficulty": "residencia",
       "src": "nice_toc",
@@ -259,6 +266,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c08",
+      "tipo": "conducta",
       "topic": "TOC · Deterioro grave",
       "difficulty": "dificil",
       "src": "nice_toc",
@@ -293,6 +301,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c09",
+      "tipo": "diagnostico",
       "topic": "Depresión mayor · Umbral diagnóstico frente a otros diagnósticos similares",
       "difficulty": "residencia",
       "src": "dsm5tr",
@@ -323,6 +332,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c10",
+      "tipo": "diagnostico",
       "topic": "Trastorno bipolar · Manía frente a hipomanía: criterio de duración",
       "difficulty": "dificil",
       "src": "dsm5tr",
@@ -353,6 +363,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c11",
+      "tipo": "diagnostico",
       "topic": "Delirium · Diferenciación de la demencia por inicio y curso",
       "difficulty": "residencia",
       "src": "dsm5tr",
@@ -383,6 +394,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c12",
+      "tipo": "diagnostico",
       "topic": "TDAH en adultos · Umbral de síntomas distinto al de la infancia",
       "difficulty": "residencia",
       "src": "dsm5tr",
@@ -413,6 +425,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c13",
+      "tipo": "diagnostico",
       "topic": "Trastorno de pánico · Ataque de pánico aislado frente al trastorno",
       "difficulty": "residencia",
       "src": "dsm5tr",
@@ -443,6 +456,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c14",
+      "tipo": "diagnostico",
       "topic": "Abstinencia alcohólica · Umbral diagnóstico de síntomas",
       "difficulty": "basica",
       "src": "dsm5tr",
@@ -473,6 +487,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c15",
+      "tipo": "conducta",
       "topic": "Riesgo suicida · Uso inapropiado de escalas de estratificación",
       "difficulty": "residencia",
       "src": "nice_ng225",
@@ -503,6 +518,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "psq-c16",
+      "tipo": "diagnostico",
       "topic": "Síndrome neuroléptico maligno · Diferenciación del síndrome serotoninérgico",
       "difficulty": "dificil",
       "src": "ijtr_ss19",
