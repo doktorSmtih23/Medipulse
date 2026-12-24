@@ -52,38 +52,42 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Deshidratación · Gastroenteritis",
       "difficulty": "residencia",
-      "src": "nice_ge",
+      "src": "who_bolsillo22",
       "vignette": "Lactante de 10 meses (peso 9 kg) con diarrea acuosa abundante. Está <span class='hy'>irritable, con ojos hundidos, boca seca, bebe con avidez</span> y el pliegue cutáneo vuelve lentamente (&lt; 2 s). Tolera vía oral. ¿Cómo se rehidrata?",
       "options": [
-        "SRO de baja osmolaridad 50 mL/kg en 4 horas, más mantenimiento",
+        "SRO de baja osmolaridad, 75 mL/kg en 4 horas, y reevaluar",
         "Líquidos caseros a libre demanda, sin sales de rehidratación oral",
-        "Bolo rápido de solución salina 0.9 % IV a 20 mL/kg y reevaluar",
+        "Bolo rápido de solución salina 0,9 % IV a 20 mL/kg y reevaluar",
         "Suspender la lactancia materna y dar loperamida para frenar la diarrea"
       ],
       "correct": 0,
-      "whyCorrect": "Tiene signos de deshidratación clínica, sin choque, y tolera la vía oral. NICE indica SRO de baja osmolaridad: 50 mL/kg en 4 horas para reponer el déficit, más los líquidos de mantenimiento, en tomas pequeñas y frecuentes. La vía IV se reserva para el choque, el deterioro pese a la SRO o el vómito persistente de la SRO.",
-      "pearl": "Choque: bolo rápido de 10 mL/kg de solución salina 0.9 %. Durante la rehidratación se continúa la lactancia materna. No dar antibióticos de rutina.",
+      "whyCorrect": "Tiene signos de algún grado de deshidratación, sin choque, y tolera la vía oral: corresponde el Plan B. Se dan sales de rehidratación oral de baja osmolaridad durante 4 horas, calculando el volumen como el peso en kilogramos por 75 (en 9 kg, unos 675 mL), y se reevalúa.",
+      "pearl": "Plan B: peso en kg × 75 mL de SRO en 4 horas y reevaluar. La lactancia materna se continúa durante todo el episodio.",
       "trap": "Pasar a líquidos IV a un niño que bebe y tolera la vía oral, o suspender la lactancia materna.",
       "cita": [
         {
-          "donde": "Recomendación 1.3.2.2",
-          "texto": "In children with clinical dehydration, including hypernatraemic dehydration: use low-osmolarity ORS solution (240–250 mOsm/l) for oral rehydration therapy … give 50 ml/kg for fluid deficit replacement over 4 hours as well as maintenance fluid · give the ORS solution frequently and in small amounts"
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1B",
+          "texto": "The approximate amount of ORS required (in mL) can also be calculated by multiplying the child’s weight (in kg) by 75."
         },
         {
-          "donde": "Recomendación 1.3.3.1",
-          "texto": "Use intravenous fluid therapy for clinical dehydration if: shock is suspected or confirmed · a child with red flag symptoms or signs shows clinical evidence of deterioration despite oral rehydration therapy · a child persistently vomits the ORS solution, given orally or via a nasogastric tube."
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1B",
+          "texto": "Breastfed children should continue to breastfeed frequently throughout the episode of diarrhoea."
         },
         {
-          "donde": "Manejo nutricional",
-          "texto": "During rehydration therapy: continue breastfeeding"
+          "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+          "texto": "WHO recommends the use of low-osmolarity oral rehydration solution"
+        },
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 271",
+          "texto": "DO NOT routinely give “antidiarrhoeal” drugs or anti-emetics"
         }
       ],
-      "verificado": "2026-11-15",
+      "verificado": "2026-12-24",
       "porOpcion": [
-        "Correcta: deshidratación sin choque que tolera la vía oral: SRO de baja osmolaridad 50 mL/kg en 4 horas, más mantenimiento.",
-        "No: NICE indica SRO de baja osmolaridad, no líquidos caseros, para reponer el déficit.",
-        "No: el bolo IV es para el choque. Este niño bebe y tolera la vía oral.",
-        "No: durante la rehidratación se continúa la lactancia materna."
+        "Correcta: deshidratación sin choque que tolera la vía oral: SRO de baja osmolaridad, 75 mL/kg en 4 horas, y reevaluar.",
+        "No: el déficit se repone con sales de rehidratación oral de baja osmolaridad.",
+        "No: la vía IV se usa en la deshidratación grave; este niño bebe y tolera la vía oral.",
+        "No: la lactancia se continúa y los antidiarreicos no se dan de rutina."
       ]
     },
     {
@@ -1365,65 +1369,73 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
-        "id": "ped-c144",
-        "tipo": "datos",
-        "topic": "Gastroenterología · EDA: rehidratación IV según edad (Plan C)",
-        "difficulty": "residencia",
-        "src": "flor_eda20",
-        "vignette": "Lactante de 7 meses con deshidratación grave por enfermedad diarreica aguda, sin signos de choque, requiere hidratación intravenosa rápida (Plan C). <span class='hy'>Tiene 7 meses de edad</span>. ¿En cuántas horas se completa este esquema de rehidratación IV rápida?",
-        "options": [
-          "En 3 horas, igual que en los niños mayores",
-          "En 12 horas, de forma estándar",
-          "En 6 horas, por ser menor de 1 año",
-          "En 24 horas, de forma estándar"
-        ],
-        "correct": 2,
-        "whyCorrect": "En la rehidratación intravenosa rápida (Plan C) para deshidratación grave, los lactantes (menores de 1 año) se rehidratan en 6 horas, mientras que los niños mayores lo hacen en 3 horas.",
-        "pearl": "Plan C (rehidratación IV rápida): lactantes < 1 año, 6 horas; niños ≥ 1 año, 3 horas.",
-        "trap": "Aplicar a un lactante el esquema de 3 horas reservado para niños mayores, o usar esquemas de 12-24 horas en lugar del esquema rápido recomendado.",
-        "cita": [
-          {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "This plan requires a rapid intravenous rehydration (6 h for infants and 3 h for older children) [4]."
-          }
-        ],
-        "verificado": "2026-12-15",
-        "porOpcion": [
-          "No: el esquema de 3 horas es para niños mayores de 1 año, no para lactantes.",
-          "No: 12 horas no corresponde al esquema de rehidratación rápida indicado para Plan C.",
-          "Correcta: en lactantes menores de 1 año, la rehidratación IV rápida (Plan C) se completa en 6 horas.",
-          "No: 24 horas corresponde a un esquema estándar/lento, no al esquema rápido recomendado para Plan C."
-        ]
-      },
+      "id": "ped-c144",
+      "tipo": "datos",
+      "topic": "Gastroenterología · EDA: rehidratación IV según edad (Plan C)",
+      "difficulty": "residencia",
+      "src": "who_bolsillo22",
+      "vignette": "Lactante de 7 meses con deshidratación grave por enfermedad diarreica aguda, sin signos de choque, requiere hidratación intravenosa rápida (Plan C). <span class='hy'>Tiene 7 meses de edad</span>. ¿En cuántas horas se completa este esquema de rehidratación IV rápida?",
+      "options": [
+        "En 3 horas, igual que en los niños mayores",
+        "En 12 horas, de forma estándar",
+        "En 6 horas, por ser menor de 1 año",
+        "En 24 horas, de forma estándar"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el Plan C se administran 100 mL/kg de lactato de Ringer (o solución salina): en los menores de 12 meses, 30 mL/kg en 1 hora y 70 mL/kg en 5 horas, para un total de 6 horas. Desde los 12 meses el total es de 3 horas.",
+      "pearl": "Plan C: menores de 12 meses, 6 horas; de 12 meses a 5 años, 3 horas.",
+      "trap": "Aplicar a un lactante el esquema de 3 horas reservado para niños mayores, o usar esquemas de 12-24 horas en lugar del esquema rápido recomendado.",
+      "cita": [
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1C",
+          "texto": "Give 100 ml/kg Ringer’s lactate solution (or, if not available, normal saline), divided as follows"
+        },
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1C",
+          "texto": "Reassess an infant after 6 h and a child after 3 h."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: el esquema de 3 horas es para niños mayores de 1 año, no para lactantes.",
+        "No: 12 horas no corresponde al esquema de rehidratación rápida indicado para Plan C.",
+        "Correcta: en lactantes menores de 1 año, la rehidratación IV rápida (Plan C) se completa en 6 horas.",
+        "No: 24 horas corresponde a un esquema estándar/lento, no al esquema rápido recomendado para Plan C."
+      ]
+    },
       {
         "id": "ped-c145",
         "tipo": "diagnostico",
         "topic": "Gastroenterología · EDA: laboratorios de rutina",
         "difficulty": "residencia",
-        "src": "flor_eda20",
-        "vignette": "Niño de 3 años con diarrea acuosa de 24 horas, alerta, sin signos de deshidratación y tolerando bien la vía oral. Los padres solicitan electrolitos séricos y gases arteriales «para estar seguros». <span class='hy'>No hay deshidratación grave ni sospecha de alteración electrolítica</span>. ¿Cuál es la conducta respecto a estos laboratorios?",
+        "src": "jordan_age22",
+        "vignette": "Niño de 3 años, previamente sano, con diarrea acuosa de 24 horas, alerta, sin signos de deshidratación y tolerando la vía oral. Los padres piden exámenes de sangre y de materia fecal «para estar seguros». <span class='hy'>Cuadro corto, sin gravedad ni factores de riesgo</span>. ¿Cuál de estos datos, si apareciera, justificaría pedir estudios?",
         "options": [
-          "Solicitarlos de rutina a todo niño con diarrea aguda, sin importar su estado clínico",
-          "Reservarlos para la deshidratación grave o la sospecha de un trastorno electrolítico",
-          "Solicitarlos solo si la diarrea lleva menos de 24 horas de evolución",
-          "Solicitarlos únicamente si el niño presenta fiebre, sin valorar su hidratación"
+          "Que la diarrea complete 8 días de evolución",
+          "Que la diarrea complete 4 días de evolución",
+          "Que haya vomitado durante el primer día",
+          "Que tenga completa la vacuna contra rotavirus"
         ],
-        "correct": 1,
-        "whyCorrect": "Los electrolitos séricos, la función renal y el estado ácido-base no se solicitan de rutina en la diarrea aguda; solo aportan cuando están marcadamente alterados, por lo que se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico (por ejemplo, convulsiones o arritmias).",
-        "pearl": "EDA: electrolitos, función renal y gases no son de rutina; solo ante deshidratación grave o sospecha de disnatremia (convulsiones, arritmias).",
-        "trap": "Pedir laboratorios «para estar seguros» en un niño sin deshidratación grave ni datos que sugieran un trastorno electrolítico.",
+        "correct": 0,
+        "whyCorrect": "La mayoría de los niños con gastroenteritis aguda no necesita estudios. Las excepciones incluyen síntomas por más de 7 días, un cuadro muy grave como la sepsis, viaje a zonas de alto riesgo o brotes y enfermedades crónicas de base; además se consideran en menores de 6 meses.",
+        "pearl": "Gastroenteritis aguda: estudios si dura más de 7 días, hay gravedad extrema, viaje o brote, enfermedad crónica de base o edad de 6 meses o menos.",
+        "trap": "Pedir exámenes para tranquilizar a la familia en un cuadro corto y sin gravedad.",
         "cita": [
           {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "Laboratory studies are not routinely required. Serum electrolytes, renal function, and acid-base status (bicarbonate levels) are only helpful when markedly abnormal, therefore, should only be ordered in cases of severe dehydration or when there is a strong suspicion of electrolytes imbalance (e.g., seizures, or arrhythmias) [24, 26, 31]."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Diagnostic Workup",
+            "texto": "symptoms persisting for more than 7 days, extremely severe clinical presentation (e.g., sepsis), travel to high-risk areas or during disease outbreaks"
+          },
+          {
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Diagnostic Workup",
+            "texto": "Diagnostic investigations should therefore be strongly considered in children aged 6 months or younger"
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
-          "No: estos laboratorios no se solicitan de rutina a todo niño con diarrea, independiente de su estado clínico.",
-          "Correcta: se reservan para la deshidratación grave o la sospecha fuerte de un trastorno electrolítico.",
-          "No: la indicación no depende de la duración de la diarrea sino de la gravedad de la deshidratación o la sospecha de disnatremia.",
-          "No: la fiebre aislada, sin deshidratación grave ni sospecha de disnatremia, no justifica estos laboratorios."
+          "Correcta: los síntomas por más de 7 días son una de las excepciones que justifican estudios.",
+          "No: 4 días no alcanza el plazo de más de 7 días.",
+          "No: el vómito inicial no figura entre las excepciones.",
+          "No: la vacunación contra rotavirus no es una indicación de estudios."
         ]
       },
       {
@@ -1431,30 +1443,38 @@ MP_CONTENIDO.agregar({
         "tipo": "conducta",
         "topic": "Gastroenterología · EDA: antibióticos empíricos y riesgo de SUH",
         "difficulty": "residencia",
-        "src": "flor_eda20",
-        "vignette": "Niño de 4 años con diarrea acuosa de etiología no precisada, sin criterios de disentería ni datos de sepsis. El padre pide «un antibiótico para cortarla rápido». <span class='hy'>No hay disentería ni sospecha de bacteriemia o sepsis</span>. ¿Por qué se evita el antibiótico empírico en este escenario?",
+        "src": "who_bolsillo22",
+        "vignette": "Niño de 4 años con diarrea acuosa de 2 días, alerta y sin sangre en las heces ni datos de sepsis. El padre pide «un antibiótico para cortarla rápido». <span class='hy'>Diarrea acuosa, sin disentería ni sepsis</span>. ¿Cuál es la conducta respecto al antibiótico?",
         "options": [
-          "Porque los antibióticos no tienen ningún efecto conocido sobre la flora intestinal",
-          "Porque en Colombia no existen presentaciones orales de antibióticos para niños",
-          "Porque la indicación depende únicamente de si el niño tiene fiebre en ese momento",
-          "Porque su uso no rutinario se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente"
+          "No dar antibiótico y manejar con hidratación y alimentación",
+          "Dar azitromicina por 3 días, por la posibilidad de una causa bacteriana",
+          "Dar metronidazol, por la posibilidad de una causa parasitaria del cuadro",
+          "Dar antibiótico solo si el cuadro cumple 72 horas sin mejorar en casa"
         ],
-        "correct": 3,
-        "whyCorrect": "Los antimicrobianos no se recomiendan de rutina en la diarrea aguda; su uso se ha asociado al síndrome hemolítico urémico, a recaídas y a diarrea persistente. Solo se indican cuando hay riesgo de enfermedad invasiva grave o complicaciones y evidencia de que el tratamiento mejorará el desenlace.",
-        "pearl": "Antibióticos en EDA: no de rutina; su uso indiscriminado se asocia a SUH, recaídas y diarrea persistente.",
-        "trap": "Acceder a dar un antibiótico «para cortar la diarrea» sin criterios de enfermedad invasiva grave.",
+        "correct": 0,
+        "whyCorrect": "La diarrea acuosa no se trata con antibiótico. Lo esencial es la rehidratación y mantener la alimentación; el antibiótico empírico se reserva para situaciones específicas, como sospecha bacteriana en lactantes muy pequeños, enfermedad de base o signos de sepsis.",
+        "pearl": "Diarrea acuosa: sin antibiótico. Con sangre o con signos de sepsis, la conducta cambia.",
+        "trap": "Recetar un antibiótico para acortar una diarrea acuosa sin ninguna señal de alarma.",
         "cita": [
           {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "Antimicrobials are not routinely recommended. Their use is associated with the hemolytic-uremic syndrome, relapses, and persistent diarrhea [87, 88]. They are only indicated when there is a risk of serious invasive disease or complications, and there is evidence that the treatment will improve clinical outcomes."
+            "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 271",
+            "texto": "DO NOT give antibiotics to children with watery diarrhoea."
+          },
+          {
+            "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 271",
+            "texto": "Rehydration therapy and counselling for continued feeding are essential"
+          },
+          {
+            "donde": "Consenso SEIP/AEPap/SEPEAP/SEGHNP/SEUP, An Pediatr 2025 (resumen)",
+            "texto": "empirical antibiotherapy should not be initiated for management of AGE except in specific situations: infants aged less than 3-6 months with suspected bacterial AGE, patients with underlying disease, signs of sepsis"
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
-          "No: subestima el papel real de los antibióticos sobre la flora intestinal.",
-          "No: en Colombia sí hay antibióticos orales pediátricos; esa no es la razón para evitarlos aquí.",
-          "No: la indicación no depende únicamente de la presencia de fiebre en ese momento.",
-          "Correcta: el uso no rutinario de antibióticos en EDA se asocia a síndrome hemolítico urémico, recaídas y diarrea persistente."
+          "Correcta: en la diarrea acuosa no se dan antibióticos.",
+          "No: la posibilidad de una bacteria no basta para dar antibiótico empírico.",
+          "No: no hay datos de parásitos que justifiquen metronidazol.",
+          "No: el número de horas no convierte una diarrea acuosa en indicación de antibiótico."
         ]
       },
       {
@@ -1462,7 +1482,7 @@ MP_CONTENIDO.agregar({
         "tipo": "conducta",
         "topic": "Gastroenterología · EDA: antibiótico en Salmonella no tifoidea",
         "difficulty": "residencia",
-        "src": "flor_eda20",
+        "src": "jordan_age22",
         "vignette": "Niño de 2 años, previamente sano e inmunocompetente, con gastroenteritis por Salmonella no tifoidea confirmada por coprocultivo. Está afebril y en buen estado general. <span class='hy'>Tiene 2 años, es inmunocompetente y está en buen estado general</span>. ¿Cuál es la conducta respecto al antibiótico?",
         "options": [
           "Dar antibiótico de rutina a todo niño con Salmonella no tifoidea aislada en coprocultivo",
@@ -1471,16 +1491,24 @@ MP_CONTENIDO.agregar({
           "Dar antibiótico únicamente si el niño presenta fiebre, sin importar la edad o el estado inmune"
         ],
         "correct": 2,
-        "whyCorrect": "El antibiótico en infecciones por Salmonella no tifoidea se indica en casos seleccionados: menores de 3 meses de edad o niños inmunocomprometidos. En un niño de 2 años, sano e inmunocompetente, no está indicado de rutina.",
-        "pearl": "Salmonella no tifoidea: antibiótico solo en <3 meses o inmunocomprometidos; no de rutina en el resto.",
+        "whyCorrect": "En la infección por Salmonella no tifoidea el antibiótico se indica solo en niños de alto riesgo, como los menores de 3 meses o quienes tienen una enfermedad crónica o grave de base, para reducir bacteriemia y focos fuera del intestino. Este niño de 2 años, sano, no lo necesita.",
+        "pearl": "Salmonella no tifoidea: antibiótico solo en alto riesgo (menor de 3 meses, enfermedad de base o inmunocompromiso) o con infección sistémica.",
         "trap": "Tratar con antibiótico solo por tener un coprocultivo positivo para Salmonella, sin considerar la edad ni el estado inmune del paciente.",
         "cita": [
           {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "Thus, antibiotics are always indicated in infections by Shigella and V. cholerae, and in selected cases of infections by non-typhoidal Salmonella (younger than 3 months of age or immunocompromised children)."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Table 2",
+            "texto": "Antibiotic therapy is indicated only in high-risk children to reduce the risk of bacteraemia and extraintestinal focal infections"
+          },
+          {
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Table 3",
+            "texto": "Age below 3 months (ii) Chronic/serious underlying conditions"
+          },
+          {
+            "donde": "Consenso SEIP/AEPap/SEPEAP/SEGHNP/SEUP, An Pediatr 2025 (resumen)",
+            "texto": "targeted antibiotherapy is restricted to patients at risk of systemic infection or with prolonged diarrhea"
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
           "No: el antibiótico no se da de rutina a todo niño con Salmonella no tifoidea aislada.",
           "No: la indicación no depende del tiempo de evolución de la diarrea.",
@@ -1493,30 +1521,38 @@ MP_CONTENIDO.agregar({
         "tipo": "conducta",
         "topic": "Gastroenterología · EDA: loperamida en menores de 2 años",
         "difficulty": "residencia",
-        "src": "flor_eda20",
-        "vignette": "Lactante de 14 meses con diarrea aguda. Un familiar solicita loperamida «para cortar la diarrea». <span class='hy'>Tiene 14 meses de edad</span>. ¿Por qué está contraindicada la loperamida en este paciente?",
+        "src": "jordan_age22",
+        "vignette": "Lactante de 14 meses con diarrea aguda. Un familiar solicita loperamida «para cortar la diarrea». <span class='hy'>Tiene 14 meses de edad</span>. ¿Qué le responde?",
         "options": [
-          "Porque en menores de 2 años se han descrito reacciones graves, incluida la muerte",
-          "Porque produce únicamente estreñimiento leve y transitorio, sin otro riesgo relevante",
-          "Porque solo está contraindicada si el niño tiene fiebre en el momento de la consulta",
-          "Porque inactiva químicamente las sales de rehidratación oral administradas junto con ella"
+          "No usarla: los antimotílicos no se recomiendan y pueden causar daño grave",
+          "Usarla en dosis baja si las heces no tienen sangre y no hay fiebre asociada",
+          "Usarla por máximo 48 horas, junto con las sales de rehidratación oral",
+          "Usarla solo si hubo más de seis deposiciones en las últimas 24 horas"
         ],
         "correct": 0,
-        "whyCorrect": "Con el uso de loperamida en niños se han descrito casos de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte; por esto está contraindicada en menores de 2 años, como este lactante de 14 meses.",
-        "pearl": "Loperamida: contraindicada en menores de 2 años por riesgo de distensión abdominal grave, depresión respiratoria, reacciones cardiacas graves y muerte.",
-        "trap": "Subestimar el riesgo de la loperamida pensando que solo causa estreñimiento leve, o condicionar la contraindicación a la presencia de fiebre.",
+        "whyCorrect": "La loperamida no está aprobada en niños de 12 años o menos y los inhibidores de la motilidad no se recomiendan en la gastroenteritis aguda: los antidiarreicos no previenen la deshidratación y algunos tienen efectos adversos peligrosos y a veces mortales.",
+        "pearl": "En la diarrea aguda del niño no se usan antidiarreicos: el tratamiento es la hidratación.",
+        "trap": "Aceptar una dosis baja o por pocos días como si eso la volviera segura.",
         "cita": [
           {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "However, there are serious concerns on its use in children. Several cases of severe abdominal distension, respiratory depression, serious cardiac adverse reactions, and deaths have been described with the use of loperamide in children. Loperamide is contraindicated in children younger than 2 years old."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Motility Inhibitors",
+            "texto": "Loperamide is not approved for use in children aged 12 years or below."
+          },
+          {
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Motility Inhibitors",
+            "texto": "motility inhibitors are not recommended for active AGE treatment"
+          },
+          {
+            "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 271",
+            "texto": "they do not prevent dehydration or improve nutritional status, and some have dangerous and occasionally fatal side-effects."
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
-          "Correcta: en menores de 2 años se han descrito reacciones graves con loperamida, incluida la muerte.",
-          "No: subestima riesgos graves descritos con el uso de loperamida en niños.",
-          "No: la contraindicación por edad no depende de la presencia de fiebre.",
-          "No: no se trata de una interacción química con las sales de rehidratación oral."
+          "Correcta: los antimotílicos no se recomiendan y algunos antidiarreicos causan daño grave.",
+          "No: la dosis baja no la autoriza; no está aprobada a esta edad.",
+          "No: limitar los días no cambia que no esté recomendada.",
+          "No: el número de deposiciones no es una indicación."
         ]
       },
       {
@@ -1524,7 +1560,7 @@ MP_CONTENIDO.agregar({
         "tipo": "conducta",
         "topic": "Gastroenterología · EDA: fórmula sin lactosa no rutinaria",
         "difficulty": "residencia",
-        "src": "flor_eda20",
+        "src": "jordan_age22",
         "vignette": "Lactante de 8 meses con diarrea aguda viral de 3 días, sin deshidratación, alimentado con fórmula láctea habitual. La madre pregunta si debe cambiar a fórmula sin lactosa «para que mejore más rápido». <span class='hy'>La diarrea lleva 3 días, sin criterios de persistencia</span>. ¿Cuál es la indicación respecto a la alimentación láctea?",
         "options": [
           "Mantener la fórmula habitual; la fórmula sin lactosa no es de rutina en la diarrea aguda",
@@ -1533,60 +1569,68 @@ MP_CONTENIDO.agregar({
           "Suspender toda alimentación láctea y ofrecer únicamente líquidos claros al lactante"
         ],
         "correct": 0,
-        "whyCorrect": "No hay evidencia suficiente para indicar fórmula sin lactosa de rutina en la diarrea aguda, y diluir la leche no solo es ineficaz sino que puede ser perjudicial. Se mantiene la alimentación habitual del lactante.",
-        "pearl": "EDA aguda: fórmula sin lactosa NO es de rutina; diluir la leche no ayuda y puede ser dañino.",
-        "trap": "Cambiar a fórmula sin lactosa o diluir la leche «para ayudar», cuando la evidencia no respalda ninguna de las dos prácticas de rutina.",
+        "whyCorrect": "En general no se recomienda pasar a una dieta sin lactosa en la gastroenteritis aguda; se reserva para la diarrea persistente y para lactantes de fórmula hospitalizados. Tampoco se debe diluir la fórmula. Se mantiene la alimentación habitual.",
+        "pearl": "Diarrea aguda: no cambiar de rutina a fórmula sin lactosa ni diluir la leche.",
+        "trap": "Cambiar a fórmula sin lactosa o diluir la leche «para ayudar».",
         "cita": [
           {
-            "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-            "texto": "there is no evidence to routinely give lactose-free milk of formula, and there is enough evidence to avoid the use of diluted milk."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Nutritional Management",
+            "texto": "Switching to a lactose-free diet is generally not recommended"
+          },
+          {
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Nutritional Management",
+            "texto": "lactose-free diets should be reserved for persistent AGE and hospitalised formula-fed children."
+          },
+          {
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Nutritional Management",
+            "texto": "should be warned against the use of traditional home remedies such as liquids with high sugar content (i.e., juices), diluted formulas, and carbonated drinks."
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
-          "Correcta: no hay evidencia suficiente para la fórmula sin lactosa de rutina; se mantiene la alimentación habitual.",
-          "No: no hay evidencia para indicar fórmula sin lactosa de rutina en la diarrea aguda.",
-          "No: diluir la leche no es eficaz y hay evidencia de que puede ser perjudicial.",
-          "No: la lactancia o fórmula habitual no se suspende de rutina en la diarrea aguda sin deshidratación grave."
+          "Correcta: se mantiene la fórmula habitual; la dieta sin lactosa no es de rutina.",
+          "No: en general no se recomienda pasar a fórmula sin lactosa en la diarrea aguda.",
+          "No: las fórmulas diluidas se deben evitar.",
+          "No: no se recomienda suspender la alimentación."
         ]
       },
     {
-        "id": "ped-c150",
-        "tipo": "datos",
-        "topic": "Gastroenterología · EDA: ondansetrón oral, dosis por peso",
-        "difficulty": "residencia",
-        "src": "ond_dehyd19",
-        "vignette": "Lactante de 10 kg con vómito persistente por enfermedad diarreica aguda, manejo ambulatorio, al que se decide dar una dosis de ondansetrón oral antes de iniciar el plan de hidratación. <span class='hy'>Pesa 10 kg</span>. ¿Cuál es la dosis correcta de ondansetrón oral para este peso?",
-        "options": [
-          "1 mg",
-          "2 mg",
-          "4 mg",
-          "8 mg"
-        ],
-        "correct": 1,
-        "whyCorrect": "En el esquema de dosificación por peso de ondansetrón oral, los niños entre 8 y 15 kg reciben 2 mg en dosis única; los mayores de 15 kg reciben 4 mg.",
-        "pearl": "Ondansetrón oral en EDA pediátrica: 8-15 kg → 2 mg; >15 kg → 4 mg.",
-        "trap": "Usar un esquema de tres cortes de dosis (agregando una dosis de 8 mg para mayor peso) que no corresponde al esquema de dos cortes de este ensayo.",
-        "cita": [
-          {
-            "donde": "Freedman SB, Hall M, Shah SS, et al.",
-            "texto": "Participants received a single weight-based dose of oral ondansetron (8-15 kg: 2 mg; >15 kg: 4 mg) or identical placebo."
-          }
-        ],
-        "verificado": "2026-12-15",
-        "porOpcion": [
-          "No: 1 mg es menor que la dosis indicada para este rango de peso.",
-          "Correcta: para 8-15 kg, la dosis de ondansetrón oral es 2 mg.",
-          "No: 4 mg corresponde al corte de peso mayor de 15 kg, no a este paciente.",
-          "No: 8 mg no corresponde al esquema de dos cortes usado en este ensayo."
-        ]
-      },
+      "id": "ped-c150",
+      "tipo": "datos",
+      "topic": "Gastroenterología · EDA: ondansetrón oral, dosis por peso",
+      "difficulty": "residencia",
+      "src": "who_bolsillo22",
+      "vignette": "Lactante de 11 meses y 10 kg con vómito persistente por enfermedad diarreica aguda que impide completar la rehidratación oral. Se decide dar una dosis única de ondansetrón. <span class='hy'>Pesa 10 kg</span>. ¿Qué dosis corresponde?",
+      "options": [
+        "0,5 mg",
+        "1,5 mg",
+        "4 mg",
+        "8 mg"
+      ],
+      "correct": 1,
+      "whyCorrect": "En mayores de 6 meses con vómito persistente que interrumpe la rehidratación oral se puede dar una dosis única de ondansetrón de 0,15 mg/kg, oral o IV. Para 10 kg son 1,5 mg.",
+      "pearl": "Ondansetrón en gastroenteritis: mayor de 6 meses, 0,15 mg/kg en dosis única. Cuidado con el QT y los trastornos electrolíticos graves.",
+      "trap": "Dar una dosis fija alta sin calcularla por peso.",
+      "cita": [
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 282",
+          "texto": "In children > 6 months with persistent vomiting that disrupts the oral rehydration plan and feeding, consider giving a single dose oral or IV ondansetron 0.15 mg/kg."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: 0,5 mg es menor que 0,15 mg/kg.",
+        "Correcta: 0,15 mg/kg en 10 kg son 1,5 mg.",
+        "No: 4 mg supera la dosis calculada por peso.",
+        "No: 8 mg supera la dosis calculada por peso."
+      ]
+    },
       {
         "id": "ped-c151",
         "tipo": "conducta",
         "topic": "Gastroenterología · EDA: diarrea sanguinolenta afebril y riesgo de SUH (STEC)",
         "difficulty": "residencia",
-        "src": "nejm_stec00",
+        "src": "jordan_age22",
         "vignette": "Niño de 5 años con diarrea sanguinolenta afebril de 2 días de evolución, tras consumir carne de hamburguesa poco cocida en una reunión familiar. Está hemodinámicamente estable. <span class='hy'>Afebril, con antecedente de ingesta de carne poco cocida</span>. ¿Cuál es la conducta respecto a antibióticos y antidiarreicos mientras se confirma la etiología?",
         "options": [
           "Iniciar antibiótico empírico de amplio espectro de inmediato, sin esperar cultivos",
@@ -1595,25 +1639,29 @@ MP_CONTENIDO.agregar({
           "Indicar un antiparasitario empírico dirigido a Entamoeba histolytica de entrada"
         ],
         "correct": 2,
-        "whyCorrect": "Ante sospecha de infección por E. coli productor de toxina Shiga (STEC/O157:H7) —diarrea sanguinolenta afebril con antecedente de carne mal cocida—, tanto los antibióticos como los antimotílicos (como la loperamida) se han asociado a mayor riesgo de síndrome hemolítico urémico, por lo que deben evitarse y vigilarse la función renal e hidratación.",
-        "pearl": "Diarrea sanguinolenta afebril + carne mal cocida → sospechar STEC/E. coli O157:H7: evitar antibióticos y antimotílicos por riesgo de SUH.",
-        "trap": "Tratar empíricamente con antibiótico o dar loperamida pensando que «corta» la diarrea, sin considerar el riesgo de precipitar un síndrome hemolítico urémico.",
+        "whyCorrect": "Diarrea con sangre sin fiebre tras carne poco cocida obliga a sospechar E. coli productora de toxina Shiga. En ese caso no se recomienda antibiótico, se evitan de forma especial los antimotílicos y se vigila la aparición de compromiso renal. La OMS sí recomienda antibiótico en la diarrea con sangre en general, pensando en la disentería por Shigella: la sospecha de este germen es lo que cambia la conducta.",
+        "pearl": "Diarrea con sangre, afebril y con carne mal cocida: sospechar E. coli productora de toxina Shiga; sin antibiótico ni antimotílicos y vigilar el riñón.",
+        "trap": "Tratar toda diarrea con sangre como disentería por Shigella.",
         "cita": [
           {
-            "donde": "Wong CS, Jelacic S, Habeeb RL, Watkins SL, Tarr PI.",
-            "texto": "Antibiotic treatment of children with E. coli O157:H7 infection increases the risk of the hemolytic-uremic syndrome."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Table 2",
+            "texto": "Shiga toxin-producing Escherichia coli Antibiotic therapy is not recommended"
           },
           {
-            "donde": "Bell BP, Goldoft M, Griffin PM, et al.",
-            "texto": "HUS risk was associated with... use of antimotility agents (odds ratio = 2.9...). These data argue against the use of antimotility agents in acute childhood diarrhea."
+            "donde": "Consenso de la Sociedad Jordana de Pediatría, 2022, Motility Inhibitors",
+            "texto": "Loperamide should be especially avoided for serious cases of AGE (i.e., associated with infection and/or bloody diarrhoea)"
+          },
+          {
+            "donde": "Liu Y et al., Toxins 2022",
+            "texto": "fecal stx screening and hemoglobinuria monitoring in patients with bloody diarrhea can be used for the early detection of renal complications"
           }
         ],
-        "verificado": "2026-12-15",
+        "verificado": "2026-12-24",
         "porOpcion": [
-          "No: el antibiótico empírico en esta sospecha aumenta el riesgo de síndrome hemolítico urémico.",
-          "No: los antimotílicos como la loperamida se asocian a mayor riesgo de síndrome hemolítico urémico en este contexto.",
-          "Correcta: se evitan antibióticos y antimotílicos, y se vigila la función renal y la hidratación.",
-          "No: no hay datos que sugieran amebiasis en este cuadro agudo con ese antecedente alimentario."
+          "No: ante la sospecha de este germen no se recomienda antibiótico.",
+          "No: los antimotílicos se evitan sobre todo en la diarrea con sangre.",
+          "Correcta: sin antibióticos ni antimotílicos, con vigilancia de la función renal y la hidratación.",
+          "No: el antecedente orienta a E. coli productora de toxina Shiga, no a amebiasis."
         ]
       },
       {
@@ -5442,7 +5490,7 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Gastroenterología · EDA: disentería con signos de sepsis, antibiótico empírico",
       "difficulty": "residencia",
-      "src": "flor_eda20",
+      "src": "who_diar24",
       "vignette": "Niño de 3 años con diarrea con sangre y moco de 2 días de evolución y fiebre de 39.5 °C, que ahora está <span class='hy'>letárgico, con llenado capilar de 4 segundos y taquicardia marcada</span>, compatible con sepsis, y no tolera la vía oral. ¿Cuál es el tratamiento antibiótico empírico más apropiado?",
       "options": [
         "Ceftriaxona parenteral, por la sospecha de bacteriemia o sepsis asociada a la disentería",
@@ -5451,21 +5499,29 @@ MP_CONTENIDO.agregar({
         "Loperamida más hidratación oral, sin iniciar ningún antibiótico en este momento"
       ],
       "correct": 0,
-      "whyCorrect": "Aunque en disentería no complicada las quinolonas o macrólidos suelen preferirse, el tratamiento empírico de los casos con bacteriemia o sepsis incluye cefalosporinas de tercera generación (ceftriaxona) hasta tener resultados de cultivos; este niño con signos de sepsis y que no tolera la vía oral requiere manejo parenteral, no antibiótico oral ni manejo ambulatorio sin antibiótico.",
-      "pearl": "En disentería con bacteriemia o sepsis, el empírico es ceftriaxona parenteral; en disentería no complicada, quinolonas o macrólidos suelen ser la mejor opción según el perfil local de resistencia.",
+      "whyCorrect": "La diarrea con sangre se trata con antibiótico. Este niño además está grave (letargo, fiebre alta, mala perfusión) y no tolera la vía oral: requiere hospitalización y antibiótico parenteral, y la ceftriaxona es la opción.",
+      "pearl": "Disentería en un niño grave: hospitalizar y ceftriaxona parenteral (50 a 80 mg/kg al día). Ajustar según la resistencia local.",
       "trap": "Tratar un cuadro con signos de sepsis como una disentería ambulatoria no complicada, usando antibiótico oral o ningún antibiótico.",
       "cita": [
         {
-          "donde": "Florez ID, Niño-Serna LF, Beltrán-Arroyave CP.",
-          "texto": "Empirical treatment for cases of bacteremia or sepsis includes third-generation cephalosporins (i.e., ceftriaxone) until cultures' results are obtained."
+          "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+          "texto": "WHO recommends treatment with antibiotics rather than no antibiotics"
+        },
+        {
+          "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+          "texto": "second line: Ceftriaxone: 50–80 mg/kg daily for three days"
+        },
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, p. 286",
+          "texto": "Severely ill children: high fever (> 39 °C), lethargic, abdominal distension"
         }
       ],
-      "verificado": "2026-12-16",
+      "verificado": "2026-12-24",
       "porOpcion": [
-        "Correcta: ante sospecha de bacteriemia o sepsis, el empírico incluye cefalosporinas de tercera generación como la ceftriaxona.",
-        "No: el metronidazol cubre amebiasis, una causa poco frecuente de disentería en niños; no cubre la sospecha de bacteriemia/sepsis de este caso.",
-        "No: este paciente con signos de sepsis y que no tolera la vía oral no es candidato a manejo ambulatorio con antibiótico oral.",
-        "No: ante signos de sepsis sí está indicado el antibiótico parenteral, no solo hidratación sin antibiótico."
+        "Correcta: niño grave con disentería y sin vía oral: ceftriaxona parenteral.",
+        "No: el metronidazol se reserva para amebiasis diagnosticada.",
+        "No: está grave y debe hospitalizarse; no es candidato a manejo ambulatorio oral.",
+        "No: la diarrea con sangre requiere antibiótico y la loperamida no se usa."
       ]
     },
     {
