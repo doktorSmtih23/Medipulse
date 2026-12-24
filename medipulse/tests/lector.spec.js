@@ -79,3 +79,11 @@ test("sin clave de IA el botón de la IA también aparece y lleva a guardar la c
   await expect(page.locator("#keyIn")).toBeVisible();
   expect(peticiones.length).toBe(0);
 });
+
+test("cerrar el editor de ficha enseguida no deja un error al poner el cursor", async ({ page }) => {
+  await page.evaluate(async () => {
+    const box = document.createElement("div"); document.body.appendChild(box);
+    hyEditor(box, {}); box.innerHTML = "";   // como al guardar o cancelar antes de 50 ms
+    await new Promise(r => setTimeout(r, 120));
+  });
+});

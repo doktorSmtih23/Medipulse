@@ -112,7 +112,8 @@ No propongas datos nuevos que la ficha no tenga. Si no hay problemas, "veredicto
   };
   // Pone el cursor en el primer campo, salvo que el usuario ya esté escribiendo en el editor
   // (en un celular lento, mover el cursor tarde le cambiaba de campo lo que estaba escribiendo).
-  setTimeout(()=>{ if (!box.contains(document.activeElement)) box.querySelector(o.title ? ".eL" : ".eTitle").focus({preventScroll:true}); }, 50);
+  // «?.»: el editor puede haberse cerrado (guardar o cancelar) antes de que corra.
+  setTimeout(()=>{ if (!box.contains(document.activeElement)) box.querySelector(o.title ? ".eL" : ".eTitle")?.focus({preventScroll:true}); }, 50);
   box.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
 
