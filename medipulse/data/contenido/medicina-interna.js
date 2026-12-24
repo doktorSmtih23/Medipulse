@@ -9434,7 +9434,7 @@ MP_CONTENIDO.agregar({
         "No puede definirse sin radiografía de tórax",
         "No puede definirse sin un flujo de al menos 30 L/min",
         "Cumple criterios de SDRA en entorno de bajos recursos",
-        "Debe clasificarse como SDRA grave del paciente intubado"
+        "Aún no alcanza el corte de hipoxemia para definirlo"
       ],
       "correct": 2,
       "whyCorrect": "Con 3 L/min la FiO2 estimada es 0,21 + 0,03 × 3 = 0,30 y la SpO2/FiO2 es 88/0,30 = 293, por debajo de 315. La ecografía es válida como imagen y en entornos de bajos recursos no se exige PEEP, flujo mínimo ni dispositivo específico.",
@@ -9460,7 +9460,7 @@ MP_CONTENIDO.agregar({
         "No: la ecografía con líneas B bilaterales sirve como imagen.",
         "No: en bajos recursos no se exige flujo mínimo.",
         "Correcta: SpO2/FiO2 de 293, líneas B bilaterales y sepsis como factor de riesgo.",
-        "No: no está intubada y esa gradación es para pacientes intubados."
+        "No: su SpO2/FiO2 de 293 ya está por debajo de 315."
       ]
     },
     {
