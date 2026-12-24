@@ -29,9 +29,12 @@ function espColores(){
   });
   // Fusión puntual de un caso ya visto: quien tiene ambas «Cardiología» y «Cardiología/Emergencias» como
   // propias, se queda solo con «Cardiología» (si no tiene ambas, no se toca: puede ser una elección suya).
-  if (espPropias().some(e => e.nombre === "Cardiología/Emergencias") && espPropias().some(e => e.nombre === "Cardiología")) {
-    espReasignar("Cardiología/Emergencias", "Cardiología");
-    S.especialidades = espPropias().filter(e => e.nombre !== "Cardiología/Emergencias");
+  // Vale con o sin espacios alrededor de la barra («Cardiología / Emergencias»).
+  const doble = espPropias().find(e => /^Cardiología *\/ *Emergencias$/.test(e.nombre));
+  if (doble && espPropias().some(e => e.nombre === "Cardiología")) {
+    espReasignar(doble.nombre, "Cardiología");
+    S.especialidades = espPropias().filter(e => e !== doble);
+    delete SPEC_COLOR[doble.nombre];
   }
   if (espPropias().some(e => esBasica(e.nombre))) S.especialidades = espPropias().filter(e => !esBasica(e.nombre));
   espPropias().forEach(e => { SPEC_COLOR[e.nombre] = e.color; });
