@@ -2513,7 +2513,7 @@ MP_CONTENIDO.agregar({
       "id": "mi-c57",
       "topic": "Infectología · Dengue con signos de alarma en el adulto mayor",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Paciente de <span class='hy'>72 años</span> con hipertensión y diabetes, que pesa 70 kg. Cursa el quinto día de dengue y desde la mañana <span class='hy'>vomita todo lo que recibe y se queja de epigastralgia intensa</span>. Presión 118/76. ¿Qué volumen de carga eliges?",
       "options": [
         "10 mL/kg durante la primera hora",
@@ -2522,19 +2522,23 @@ MP_CONTENIDO.agregar({
         "Ninguno: tolerancia oral forzada"
       ],
       "correct": 1,
-      "whyCorrect": "Con signos de alarma y comorbilidad o edad avanzada, la OPS usa cargas más pequeñas: cristaloide 5 mL/kg en 1 hora y reevaluar. Si mejora, baja a 4 mL/kg/h; si no, repite la carga de 5 mL/kg hasta 3 veces antes de manejarlo como dengue grave.",
-      "pearl": "Sin comorbilidad, la carga inicial es de 10 mL/kg en 1 hora.",
+      "whyCorrect": "Con signos de alarma y más de 65 años, la OPS usa cargas más pequeñas: cristaloide 5 mL/kg en 1 hora y reevaluar. Si mejora, baja a 4 mL/kg/h; si no, repite la carga de 5 mL/kg hasta 3 veces antes de manejarlo como dengue grave.",
+      "pearl": "En el menor de 65 años sin comorbilidad ni riesgo social, la carga inicial es de 10 mL/kg en 1 hora.",
       "trap": "Usar en el adulto mayor la misma carga que en el joven sano.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Líquidos en dengue con signos de alarma, comorbilidad o adulto mayor",
-          "texto": "Solución cristaloide (Hartman o SSN 0.9%) 5 ml/kg en 1 h."
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en dengue con signos de alarma y condición especial (grupo B2)",
+          "texto": "Administrar una carga de solución cristaloide (Hartman o SSN 0.9%) 5 ml/kg en 1 h."
+        },
+        {
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en dengue con signos de alarma y condición especial (grupo B2)",
+          "texto": "Condición especial: • Insuficiencia renal • Insuficiencia cardíaca • Mayores de 65 años"
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
-        "No: 10 mL/kg es la carga para quien no tiene comorbilidad.",
-        "Correcta: con comorbilidad o edad avanzada, cristaloide 5 mL/kg en 1 hora y reevaluar.",
+        "No: 10 mL/kg es la carga para quien no tiene comorbilidad ni condición especial, como ser mayor de 65 años.",
+        "Correcta: mayor de 65 años: cristaloide 5 mL/kg en 1 hora y reevaluar.",
         "No: tiene signos de alarma sin choque; la carga es de 5 mL/kg en 1 hora.",
         "No: vomita todo; con signos de alarma necesita cristaloide intravenoso."
       ]

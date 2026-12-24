@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 5,
@@ -3019,8 +3019,8 @@ MP_CONTENIDO.agregar({
       "id": "ped-c67",
       "topic": "Infectología · Dengue: caso sospechoso en niños",
       "difficulty": "basica",
-      "src": "ops_dengue20",
-      "vignette": "Niño de 6 años que vive en Villavicencio, con <span class='hy'>fiebre de 3 días sin foco aparente</span>. No tiene exantema, vómito ni dolor retroorbitario. El examen físico es normal. ¿Cómo lo clasificas?",
+      "src": "ops_dengue24",
+      "vignette": "Niño de 3 años que vive en Villavicencio, con <span class='hy'>fiebre de 3 días sin foco aparente</span>. No tiene exantema, vómito ni dolor retroorbitario. El examen físico es normal. ¿Cómo lo clasificas?",
       "options": [
         "Fiebre sin foco: hemocultivo y antibiótico",
         "No es dengue: le faltan dos manifestaciones",
@@ -3028,28 +3028,28 @@ MP_CONTENIDO.agregar({
         "Hay que esperar el exantema para sospecharlo"
       ],
       "correct": 2,
-      "whyCorrect": "En el adulto, el caso sospechoso exige fiebre de 2 a 7 días y dos o más manifestaciones (náusea o vómito, exantema, cefalea o dolor retroorbitario, mialgias, petequias o torniquete positivo, leucopenia). En el niño que vive o viajó a zona de transmisión basta la fiebre aguda sin foco aparente.",
+      "whyCorrect": "En general, el caso sospechoso exige fiebre aguda, habitualmente de 2 a 7 días, y dos o más manifestaciones (náusea o vómito, exantema, cefalea o dolor retroorbitario, mialgia o artralgia, petequias o torniquete positivo, leucopenia). En el menor de 5 años que vive o viajó a zona de transmisión basta la fiebre aguda sin foco aparente.",
       "pearl": "Ser caso sospechoso obliga a clasificar la gravedad y el grupo de manejo, aunque todavía no haya confirmación por laboratorio.",
-      "trap": "Aplicar al niño la definición del adulto y descartar el dengue por falta de síntomas.",
+      "trap": "Aplicar al menor de 5 años la definición general y descartar el dengue por falta de síntomas.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Definición de caso sospechoso",
-          "texto": "También se considera caso sospechoso a todo niño que reside o haya viajado en los últimos 14 días a una zona con transmisión de dengue que presenta cuadro febril agudo, por lo general, de 2 a 7 días de evolución, sin foco aparente."
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Definición de caso sospechoso",
+          "texto": "También se considera caso sospechoso a todo niño menor de 5 años que reside o haya viajado en los últimos 14 días a una zona con transmisión de dengue que presenta cuadro febril agudo o historia de fiebre, por lo general, de 2 a 7 días de evolución, sin foco aparente."
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
-        "No: en zona de dengue, la fiebre aguda sin foco en un niño ya es caso sospechoso.",
-        "No: las dos manifestaciones se exigen en el adulto; en el niño basta la fiebre sin foco.",
-        "Correcta: niño de zona de transmisión con fiebre aguda sin foco aparente: caso sospechoso.",
-        "No: en el niño no hace falta exantema; basta la fiebre aguda sin foco."
+        "No: en zona de dengue, la fiebre aguda sin foco en un menor de 5 años ya es caso sospechoso.",
+        "No: a los 3 años no se exigen las dos manifestaciones; basta la fiebre sin foco.",
+        "Correcta: menor de 5 años de zona de transmisión con fiebre aguda sin foco aparente: caso sospechoso.",
+        "No: no hace falta exantema; basta la fiebre aguda sin foco."
       ]
     },
     {
       "id": "ped-c68",
       "topic": "Infectología · Dengue en el lactante",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Lactante de <span class='hy'>9 meses</span> con dengue en el día 3, sin signos de alarma. Recibe bien el seno y orina cada 4 horas. La madre puede volver al hospital. ¿En qué grupo de manejo está?",
       "options": [
         "Grupo A: manejo en casa con control diario",
@@ -3058,20 +3058,20 @@ MP_CONTENIDO.agregar({
         "Grupo C: cuidado intensivo"
       ],
       "correct": 1,
-      "whyCorrect": "Aunque tolera la vía oral y orina, tener 1 año o menos es una condición asociada que lo saca del grupo A. Pasa al grupo B1: remisión a una unidad de dengue u hospital para observación. Las otras condiciones de B1 incluyen embarazo, 65 años o más, comorbilidades y riesgo social.",
+      "whyCorrect": "Aunque tolera la vía oral y orina, tener 1 año o menos es una condición asociada que lo saca del grupo A. Pasa al grupo B1: posible remisión a un hospital o unidad de dengue. Las otras condiciones de B1 incluyen embarazo, 65 años o más, comorbilidades y riesgo social.",
       "pearl": "B2 es para el dengue con signos de alarma (líquidos IV) y C para el dengue grave.",
       "trap": "Mandarlo a casa porque está hidratado: la edad sola lo hace de riesgo.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Grupos de intervención",
-          "texto": "Presentan enfermedad o condiciones asociadas: ▪ Embarazo ▪ ≤ 1 año ▪ ≥ 65 años"
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Grupo B1",
+          "texto": "Clasificados como dengue sin signos de alarma, pero presentan una enfermedad o condición asociada: • Embarazo • ≤ 1 año • ≥ 65 años"
         },
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Algoritmo para la atención de casos sospechosos",
-          "texto": "Grupo B1: Posible remisión a unidad de dengue para observación y atención de su infección y afecciones asociadas"
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Grupo B1",
+          "texto": "Posible remisión a hospital (o unidades de dengue) para manejo del dengue y de la afección asociada."
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: tener 1 año o menos es una condición asociada que lo saca del grupo A.",
         "Correcta: tener 1 año o menos lo pasa al grupo B1: remisión para observación.",
@@ -3083,7 +3083,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c69",
       "topic": "Infectología · Dengue: fiebre en casa",
       "difficulty": "basica",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Niña de 8 años, 25 kg, con dengue sin signos de alarma en manejo en casa (grupo A). La madre pregunta qué le da para la fiebre. ¿Qué indicas?",
       "options": [
         "Ibuprofeno 10 mg/kg cada 8 h",
@@ -3097,7 +3097,7 @@ MP_CONTENIDO.agregar({
       "trap": "Dar ibuprofeno porque «baja mejor la fiebre».",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Manejo de dengue sin signos de alarma (grupos A y B1)",
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Grupo A",
           "texto": "Niños: acetaminofén V.O 10mg/kg cada 6 h."
         },
         {
@@ -3105,7 +3105,7 @@ MP_CONTENIDO.agregar({
           "texto": "because of the risk of bleeding and thrombocytopenia, aspirin and nonsteroidal anti-inflammatory drugs are not recommended."
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: los antiinflamatorios no esteroideos no se recomiendan por el riesgo de sangrado.",
         "No: la aspirina no se recomienda por el riesgo de sangrado y la trombocitopenia.",
@@ -3117,7 +3117,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c70",
       "topic": "Infectología · Dengue con signos de alarma en niños",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Niño de 10 años, 30 kg, previamente sano, en el día 5 de dengue. La fiebre cedió ayer y ahora tiene <span class='hy'>dolor abdominal intenso y vómito persistente</span>. PA 100/65 mmHg, llenado capilar de 2 s. ¿Cómo inicias los líquidos según la OPS?",
       "options": [
         "Cristaloide 10 mL/kg en 1 hora y reevaluar",
@@ -3131,11 +3131,11 @@ MP_CONTENIDO.agregar({
       "trap": "Pasar 20 mL/kg en 15 minutos a un paciente sin choque: ese bolo es para el grupo C.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Líquidos en dengue con signos de alarma (grupo B2)",
-          "texto": "Solución cristaloide (Hartman o solución salina normal 0.9%) 10ml/kg en 1 h."
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en dengue con signos de alarma (grupo B2)",
+          "texto": "Administrar una carga de solución cristaloide (Hartman o solución salina normal 0.9%) 10ml/kg en 1 h."
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "Correcta: grupo B2: cristaloide 10 mL/kg en 1 hora y reevaluar.",
         "No: el bolo de 20 mL/kg en 15 minutos es para el choque (grupo C).",
@@ -3147,7 +3147,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c71",
       "topic": "Infectología · Dengue: después de la primera carga",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Niña de 12 años con dengue con signos de alarma recibió cristaloide 10 mL/kg en 1 hora. <span class='hy'>El dolor abdominal cedió, orina bien y los signos vitales se estabilizaron</span>. ¿Qué sigue?",
       "options": [
         "Repetir la carga de 10 mL/kg",
@@ -3156,16 +3156,20 @@ MP_CONTENIDO.agregar({
         "Pasar un bolo de 20 mL/kg"
       ],
       "correct": 2,
-      "whyCorrect": "Con mejoría clínica después de la primera carga se reduce el goteo a 5–7 mL/kg/h por 2–4 horas, con monitoreo horario. Si sigue mejorando, se baja a 3–5 y luego a 2–4 mL/kg/h por 24–48 horas. La carga se repite solo si no mejora.",
+      "whyCorrect": "Con mejoría clínica después de la primera carga se reduce el goteo a 5–7 mL/kg/h por 2–4 horas, con monitoreo horario. Si sigue mejorando, se baja a 3–5 y luego a 2–4 mL/kg/h por 24–48 horas (la OPS indica 2). La carga se repite solo si no mejora.",
       "pearl": "La mejoría se ve en la desaparición de los signos de alarma, signos vitales estables, diuresis normal o aumentada y hematocrito que baja en un paciente estable.",
       "trap": "Cortar los líquidos de golpe en plena fase crítica.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Líquidos en dengue con signos de alarma (grupo B2)",
-          "texto": "Reevaluar: Hay mejoría clínica Reducir goteo a 5 a 7 ml/kg/h y continúe por 2-4 h + monitoreo horario al paciente."
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en dengue con signos de alarma (grupo B2)",
+          "texto": "Reducir goteo a 5 a 7 ml/kg/h y continúe por 2-4 h."
+        },
+        {
+          "donde": "Abordaje inicial del paciente con dengue en el servicio de urgencias, Iatreia 2025;38(4):717-728, Figura 1",
+          "texto": "Goteo a 5-7 ml/kg/h por 2-4 horas; después a 3-5 ml/kg/h por 2-4 horas; después 2-4 ml/kg/h por 24-48 horas."
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: la carga se repite solo si no mejora.",
         "No: no se cortan los líquidos de golpe en plena fase crítica.",
@@ -3177,7 +3181,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c72",
       "topic": "Infectología · Choque por dengue en niños",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Niño de 7 años, 22 kg, en el día 5 de dengue. Está frío, con <span class='hy'>PA 90/74 mmHg, FC 140 y llenado capilar de 4 s</span>. ¿Qué haces primero?",
       "options": [
         "Cristaloide 10 mL/kg en 1 hora",
@@ -3191,15 +3195,15 @@ MP_CONTENIDO.agregar({
       "trap": "Esperar la hipotensión para tratar el choque.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Líquidos en choque por dengue grave (grupo C)",
-          "texto": "Solución cristaloide (Hartman o solución salina normal 0.9%) 20ml/kg en 15-30 min"
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Líquidos en choque por dengue grave (grupo C)",
+          "texto": "Administrar solución cristaloide (Hartman o solución salina normal 0.9%) 20ml/kg en 15-30 min."
         },
         {
           "donde": "Severe dengue in the intensive care unit, J Intensive Med 2024;4:16-33, Clinical manifestations",
           "texto": "shock – defined as tachycardia, narrowing of the pulse pressure (a difference in systolic and diastolic pressure less than 20 mmHg), delayed capillary filling, and hypotension"
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: tiene choque; 10 mL/kg en 1 hora es para el dengue con signos de alarma sin choque.",
         "No: el choque es por extravasación de plasma; se trata con cristaloide.",
@@ -3211,7 +3215,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c73",
       "topic": "Infectología · Signos de alarma del dengue",
       "difficulty": "basica",
-      "src": "ops_dengue20",
+      "src": "ops_dengue24",
       "vignette": "Niña de 9 años en el día 4 de dengue. ¿Cuál de estos hallazgos <span class='hy'>NO</span> es un signo de alarma?",
       "options": [
         "Hepatomegalia de 3 cm bajo el reborde costal",
@@ -3225,15 +3229,15 @@ MP_CONTENIDO.agregar({
       "trap": "Tomar las petequias como signo de alarma y hospitalizar por eso solo.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Clasificación de gravedad",
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Clasificación de gravedad",
           "texto": "Petequias o prueba del torniquete (+)"
         },
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Clasificación de gravedad (signos de alarma)",
-          "texto": "7. Hepatomegalia >2 cm 8. Aumento progresivo del hematocrito"
+          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2024, Clasificación de gravedad (signos de alarma)",
+          "texto": "7.Hepatomegalia >2 cm 8.Aumento progresivo del hematocrito"
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: la hepatomegalia mayor de 2 cm es signo de alarma.",
         "Correcta: no es signo de alarma; es parte del dengue sin signos de alarma.",
@@ -3245,7 +3249,7 @@ MP_CONTENIDO.agregar({
       "id": "ped-c74",
       "topic": "Infectología · Dengue: criterios de alta",
       "difficulty": "residencia",
-      "src": "ops_dengue20",
+      "src": "cdc_dengue24",
       "vignette": "Niño de 11 años hospitalizado por dengue con signos de alarma, en el día 7. <span class='hy'>Lleva 24 horas sin fiebre, pero con acetaminofén</span>; come bien y orina normal. Plaquetas de 60.000 a 85.000 en 24 h; ya no recibe líquidos IV y el hematocrito está estable. ¿Le das el alta?",
       "options": [
         "Sí: plaquetas en ascenso y hematocrito estable sin LEV",
@@ -3259,15 +3263,19 @@ MP_CONTENIDO.agregar({
       "trap": "Contar como «sin fiebre» la que está controlada con antipiréticos.",
       "cita": [
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Criterios de alta",
-          "texto": "Ausencia de fiebre por 48 horas sin administración de antipiréticos"
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Ausencia de fiebre por 48 horas sin administrar antipiréticos"
         },
         {
-          "donde": "OPS, Algoritmos para el manejo clínico de los casos de dengue, 2020, Criterios de alta",
-          "texto": "Tendencia ascendente del recuento de plaquetas"
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Tendencia al aumento en el recuento de plaquetas"
+        },
+        {
+          "donde": "CDC, Manejo de casos de dengue (guía de bolsillo), 2024, Criterios para el alta de grupos B1, B2 y C",
+          "texto": "Hematocrito estable sin administrar líquidos intravenosos"
         }
       ],
-      "verificado": "2026-11-26",
+      "verificado": "2026-12-24",
       "porOpcion": [
         "No: cumple el laboratorio, pero faltan 48 horas sin fiebre y sin antipiréticos.",
         "No: comer y orinar bien no basta; faltan 48 horas sin fiebre y sin antipiréticos.",
