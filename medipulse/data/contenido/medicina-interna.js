@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 1,
@@ -8980,6 +8980,414 @@ MP_CONTENIDO.agregar({
                 "No: existe un punto de corte intermedio validado (≥3/7), no basta con cualquier puntuación mayor a 0.",
                 "No: el CAS de siete ítems sí tiene su propio punto de corte validado (≥3/7); el de diez ítems es una herramienta distinta para progresión."
           ]
+    },
+    {
+      "id": "mi-c262",
+      "topic": "Cardiología · SCA: IAMSEST inestable y momento de la angiografía",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Mujer de 68 años con dolor torácico en reposo, depresión del ST en V4-V6 y troponina elevada. Recibe aspirina y anticoagulación. Dos horas después <span class='hy'>el dolor persiste a pesar del tratamiento médico</span> y aparecen <span class='hy'>crepitantes bibasales</span> con PA 96/60 mmHg. Está en un hospital con sala de hemodinamia. ¿Cuál es la conducta?",
+      "options": [
+        "Angiografía en las primeras 24 horas, por el alto riesgo del cuadro",
+        "Angiografía inmediata, en menos de 2 horas, para revascularizar",
+        "Infusión de tirofibán y angiografía dentro de las 24 horas",
+        "Angiografía en 48 a 72 horas, tras compensar la congestión"
+      ],
+      "correct": 1,
+      "whyCorrect": "La angina refractaria con signos de falla cardíaca define un SCA sin elevación del ST inestable: está indicada la estrategia invasiva inmediata (menos de 2 horas) con intención de revascularizar.",
+      "pearl": "IAMSEST con angina refractaria, inestabilidad hemodinámica o eléctrica, edema pulmonar o insuficiencia mitral que empeora: angiografía en < 2 horas.",
+      "trap": "Tratarlo como un IAMSEST estable porque no hay elevación del ST.",
+      "cita": [
+        {
+          "donde": "6.1 Momento de la estrategia invasiva, texto de apoyo",
+          "texto": "these patients are at heightened risk of adverse outcomes, and an immediate invasive strategy (<2 hours from hospital admission) with intention to perform revascularization is recommended."
+        },
+        {
+          "donde": "6.1, inestabilidad",
+          "texto": "Patients with NSTE-ACS who are unstable (eg, refractory or recurrent angina"
+        },
+        {
+          "donde": "6.1, riesgo intermedio o bajo",
+          "texto": "a delayed invasive strategy within 48 to 72 hours does not appear to increase future risk of MACE."
+        },
+        {
+          "donde": "6.1, criterios de inestabilidad",
+          "texto": "refractory or recurrent angina [despite optimal medical therapy, hemodynamic or electrical instability, acute pulmonary edema or HF, worsening mitral regurgitation]"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: el riesgo alto sin inestabilidad admite horas; la angina refractaria con congestión no.",
+        "Correcta: angina refractaria con falla cardíaca pide angiografía en menos de 2 horas.",
+        "No: intensificar la antiagregación no reemplaza la angiografía inmediata.",
+        "No: diferir 48 a 72 horas es para riesgo intermedio o bajo, sin inestabilidad."
+      ]
+    },
+    {
+      "id": "mi-c263",
+      "topic": "Cardiología · SCA: fibrinólisis cuando no se llega a tiempo a hemodinamia",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Hombre de 55 años consulta a un hospital sin sala de hemodinamia por dolor torácico de 2 horas. ECG con elevación del ST en II, III y aVF. No tiene contraindicaciones para fibrinólisis. El centro con intervención coronaria más cercano informa que <span class='hy'>el tiempo hasta el dispositivo sería de unos 180 minutos</span>. ¿Cuál es la mejor estrategia?",
+      "options": [
+        "Trasladar para angioplastia primaria, con antiagregación y heparina",
+        "Administrar fibrinolítico y trasladar solo si no hay reperfusión",
+        "Administrar fibrinolítico y trasladar para angiografía aunque reperfunda",
+        "Administrar fibrinolítico y decidir angiografía según prueba de isquemia"
+      ],
+      "correct": 2,
+      "whyCorrect": "Si el traslado para angioplastia primaria tardaría más de 120 minutos, se indica fibrinólisis y, una vez iniciada, el paciente se traslada a un centro con hemodinamia para angiografía coronaria de rutina.",
+      "pearl": "Traslado > 120 min: fibrinolizar y después remitir a todos, no solo a los que fallan.",
+      "trap": "Creer que tras una fibrinólisis exitosa ya no hace falta trasladar.",
+      "cita": [
+        {
+          "donde": "5.3.1 Fibrinólisis, texto de apoyo",
+          "texto": "Patients should be transferred to a PCI-capable hospital after initiation of fibrinolytic therapy for routine coronary angiography"
+        },
+        {
+          "donde": "5.3 Umbral de traslado",
+          "texto": "PPCI is superior to fibrinolytic therapy, which is used when the patient is in a non–PCI-capable hospital and transfer time to a PCI-capable hospital is anticipated to be >120 minutes."
+        },
+        {
+          "donde": "5.3.2 Angiografía de rutina",
+          "texto": "Routine early angiography with the intent to perform PCI after fibrinolysis reduces MACE in comparison to usual care (delayed coronary angiography and/or an ischemia-guided strategy of revascularization)"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: con 180 minutos se supera el límite de 120 para preferir la angioplastia primaria.",
+        "No: el traslado tras la fibrinólisis no depende de que falle.",
+        "Correcta: fibrinólisis y traslado para angiografía de rutina, aunque reperfunda.",
+        "No: tras fibrinólisis se hace angiografía de rutina, sin esperar pruebas de isquemia."
+      ]
+    },
+    {
+      "id": "mi-c264",
+      "topic": "Cardiología · SCA: falla de la fibrinólisis y angioplastia de rescate",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Hombre de 63 años con IAMCEST anterior recibió tenecteplasa en un hospital sin hemodinamia. A los 90 minutos <span class='hy'>persiste el dolor</span> y el <span class='hy'>ST se ha reducido menos del 20%</span>. PA 110/70 mmHg. ¿Cuál es la conducta?",
+      "options": [
+        "Segunda dosis de tenecteplasa y traslado si el ST no desciende",
+        "Traslado para angiografía de rutina, sin carácter urgente",
+        "Infusión de tirofibán y nuevo electrocardiograma en 90 minutos",
+        "Traslado inmediato para angioplastia coronaria de rescate"
+      ],
+      "correct": 3,
+      "whyCorrect": "El dolor persistente con escasa resolución del ST indica que la reperfusión falló: está indicada la angioplastia de rescate, asociada a menos reinfarto y falla cardíaca.",
+      "pearl": "Fibrinólisis fallida (dolor, ST que no baja, inestabilidad): angioplastia de rescate, no un segundo fibrinolítico.",
+      "trap": "Repetir la fibrinólisis porque el hospital no tiene hemodinamia.",
+      "cita": [
+        {
+          "donde": "5.3.2 Angiografía tras fibrinólisis, texto de apoyo",
+          "texto": "Rescue PCI is associated with improved outcomes in patients with clinical signs of failed reperfusion after fibrinolytic therapy."
+        },
+        {
+          "donde": "5.3.2 Signos de falla",
+          "texto": "persistent ST-segment elevation (<50% resolution of ST-segment elevation in the anterior leads"
+        },
+        {
+          "donde": "5.3.2 Conducta",
+          "texto": "When there are signs of failed reperfusion, patients should undergo immediate coronary angiography and rescue PCI."
+        },
+        {
+          "donde": "5.3.2 Comparación con repetir fibrinólisis",
+          "texto": "Rescue PCI significantly reduced the composite primary endpoint of death, reinfarction, stroke, or severe HF"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: ante la falla se rescata con angioplastia, no con otro fibrinolítico.",
+        "No: la angiografía de rutina es para quien sí reperfundió.",
+        "No: esperar otros 90 minutos prolonga la oclusión.",
+        "Correcta: dolor y ST sin resolver indican reperfusión fallida."
+      ]
+    },
+    {
+      "id": "mi-c265",
+      "topic": "Cardiología · SCA: elección del inhibidor P2Y12 con ACV previo",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Mujer de 66 años con IAMSEST va a angioplastia. Pesa 70 kg, no tiene alto riesgo de sangrado y no usa anticoagulantes. Entre sus antecedentes está un <span class='hy'>ataque isquémico transitorio hace un año</span>. Ya recibió aspirina. ¿Qué inhibidor P2Y12 es preferible?",
+      "options": [
+        "Ticagrelor, carga de 180 mg y luego 90 mg cada 12 horas",
+        "Prasugrel, carga de 60 mg y luego 10 mg al día",
+        "Prasugrel, carga de 60 mg y luego 5 mg al día",
+        "Clopidogrel, carga de 600 mg y luego 75 mg al día"
+      ],
+      "correct": 0,
+      "whyCorrect": "En el SCA con angioplastia se prefieren ticagrelor o prasugrel sobre clopidogrel, pero el prasugrel produjo daño neto en quienes tenían ACV o ataque isquémico transitorio previo. Queda el ticagrelor.",
+      "pearl": "ACV o AIT previo: evitar prasugrel. Ticagrelor sigue siendo preferible a clopidogrel.",
+      "trap": "Elegir clopidogrel «por seguridad» y renunciar a la mayor protección del ticagrelor.",
+      "cita": [
+        {
+          "donde": "4.3.2 Inhibidores P2Y12 orales, texto de apoyo",
+          "texto": "subgroup analyses using an outcome of net clinical benefit (MACE events plus bleeding) demonstrated net harm with prasugrel versus clopidogrel among patients with previous transient ischemic attack or stroke."
+        },
+        {
+          "donde": "Mensajes principales, punto 1",
+          "texto": "Ticagrelor or prasugrel is recommended in preference to clopidogrel in patients with ACS who are undergoing percutaneous coronary intervention (PCI)."
+        },
+        {
+          "donde": "Tabla 7, prasugrel",
+          "texto": "Maintenance dose 5 mg orally daily if body weight <60 kg or age ≥75 y (use caution)"
+        },
+        {
+          "donde": "Tabla 7, ticagrelor",
+          "texto": "Loading dose 180 mg orally"
+        },
+        {
+          "donde": "4.3.2 Clopidogrel",
+          "texto": "Clopidogrel is an effective alternative P2Y12 inhibitor for use in patients with high bleeding risk or contraindications to prasugrel or ticagrelor."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: potente y sin la restricción por evento cerebrovascular previo.",
+        "No: peso y edad permitirían 10 mg, pero el ataque isquémico transitorio previo lo descarta.",
+        "No: reducir la dosis es para menos de 60 kg o 75 años o más, y no resuelve el antecedente.",
+        "No: es la alternativa si hay alto riesgo de sangrado o contraindicación a los otros."
+      ]
+    },
+    {
+      "id": "mi-c266",
+      "topic": "Cardiología · SCA: fondaparinux y angioplastia",
+      "difficulty": "dificil",
+      "src": "acc_acs",
+      "vignette": "Hombre de 70 años con IAMSEST recibe <span class='hy'>fondaparinux</span> 2,5 mg subcutáneos al día desde el ingreso. Al día siguiente pasa a angioplastia. ¿Qué se debe hacer con la anticoagulación durante el procedimiento?",
+      "options": [
+        "Administrar un bolo intravenoso adicional de fondaparinux",
+        "Agregar heparina no fraccionada durante el procedimiento",
+        "Administrar enoxaparina 0,3 mg/kg intravenosa antes de entrar",
+        "Mantener fondaparinux y añadir un inhibidor de la GP IIb/IIIa"
+      ],
+      "correct": 1,
+      "whyCorrect": "El fondaparinux no debe usarse como único anticoagulante para una angioplastia por el riesgo de trombosis del catéter: se requiere un anticoagulante adicional, como heparina no fraccionada.",
+      "pearl": "Fondaparinux: útil en manejo médico (menos sangrado), pero nunca solo en la sala de hemodinamia.",
+      "trap": "Creer que la anticoagulación que ya trae basta para el procedimiento.",
+      "cita": [
+        {
+          "donde": "4.4 Anticoagulación parenteral, texto de apoyo",
+          "texto": "Fondaparinux should not be used as the sole anticoagulant to support PCI because of the risk of catheter thrombosis."
+        },
+        {
+          "donde": "Tabla 10, heparina no fraccionada",
+          "texto": "additional UFH as needed to achieve an ACT 250-300 s."
+        },
+        {
+          "donde": "Tabla 10, enoxaparina",
+          "texto": "For previous treatment with enoxaparin, if the last subcutaneous dose was administered 8-12 h earlier or if only 1 subcutaneous dose of enoxaparin has been administered, an IV dose of 0.3 mg/kg of enoxaparin should be given."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: más fondaparinux no evita la trombosis del catéter.",
+        "Correcta: se añade un anticoagulante para el procedimiento.",
+        "No: el refuerzo de 0,3 mg/kg es para quien venía recibiendo enoxaparina.",
+        "No: un antiagregante no sustituye al anticoagulante que falta."
+      ]
+    },
+    {
+      "id": "mi-c267",
+      "topic": "Cardiología · SCA: choque cardiogénico con enfermedad multivaso",
+      "difficulty": "dificil",
+      "src": "acc_acs",
+      "vignette": "Hombre de 72 años con IAMCEST anterior llega con PA 78/50 mmHg, piel fría y lactato de 4,5 mmol/L. La angiografía muestra oclusión de la descendente anterior y <span class='hy'>lesiones del 80% en circunfleja y coronaria derecha</span>. ¿Cuál es la estrategia de revascularización inicial?",
+      "options": [
+        "Angioplastia de las tres arterias en el mismo procedimiento",
+        "Angioplastia de la culpable y de la derecha en el mismo acto",
+        "Angioplastia solo de la arteria culpable, difiriendo las demás",
+        "Balón de contrapulsación y angioplastia de las tres arterias"
+      ],
+      "correct": 2,
+      "whyCorrect": "En choque cardiogénico se revasculariza de urgencia la arteria culpable; hacer de rutina angioplastia de las no culpables en el mismo tiempo aumenta la muerte o la necesidad de terapia de reemplazo renal.",
+      "pearl": "Choque: solo la culpable. Paciente estable: revascularización completa.",
+      "trap": "Extrapolar la revascularización completa del paciente estable al paciente en choque.",
+      "cita": [
+        {
+          "donde": "8.1 Revascularización en choque cardiogénico, texto de apoyo",
+          "texto": "At 30 days and 1 year, the rates of death or need for renal replacement therapy were significantly higher in the group of patients randomized to multivessel PCI."
+        },
+        {
+          "donde": "Mensajes principales, punto 6",
+          "texto": "In patients with ACS and cardiogenic shock, emergency revascularization of the culprit vessel is indicated; however, routine PCI of non–infarct-related arteries at the time of PCI is not recommended."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la angioplastia multivaso de entrada empeora los desenlaces en choque.",
+        "No: tratar una no culpable en el mismo acto sigue siendo intervención multivaso.",
+        "Correcta: culpable de urgencia; el resto se valora después.",
+        "No: el balón no cambia que las no culpables se deban diferir."
+      ]
+    },
+    {
+      "id": "mi-c268",
+      "topic": "Cardiología · SCA: revascularización completa en IAMCEST estable",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Mujer de 59 años con IAMCEST inferior recibe angioplastia exitosa de la coronaria derecha. Queda <span class='hy'>hemodinámicamente estable</span> y la angiografía muestra además una <span class='hy'>estenosis del 80% en la descendente anterior media</span>, de anatomía sencilla. No es diabética. ¿Cuál es la mejor conducta sobre esa segunda lesión?",
+      "options": [
+        "Tratarla solo si una prueba de esfuerzo posterior muestra isquemia",
+        "Dar tratamiento médico y dilatarla solo si reaparece la angina",
+        "Programar cirugía de puentes por afectar la descendente anterior",
+        "Completar con angioplastia, en el mismo acto o en uno programado"
+      ],
+      "correct": 3,
+      "whyCorrect": "En el IAMCEST estable con enfermedad multivaso de anatomía no compleja, la revascularización completa reduce eventos cardiovasculares mayores, sea en el mismo procedimiento o por etapas. La cirugía se reserva para anatomía compleja o diabetes con afectación de la descendente anterior.",
+      "pearl": "IAMCEST estable multivaso: revascularizar también las lesiones no culpables significativas.",
+      "trap": "Tratar solo la culpable y esperar síntomas.",
+      "cita": [
+        {
+          "donde": "7.4.1 Enfermedad multivaso en IAMCEST, texto de apoyo",
+          "texto": "These studies have demonstrated benefits to complete revascularization either at the time of PPCI"
+        },
+        {
+          "donde": "Mensajes principales, punto 6",
+          "texto": "PCI of significant nonculprit stenoses for patients with ST-segment elevation myocardial infarction can be performed in a single procedure or staged"
+        },
+        {
+          "donde": "7.4.1 Cuándo pensar en cirugía",
+          "texto": "in patients with diabetes who have MVD involving the left anterior descending artery, CABG surgery is associated with improved event-free survival when compared with PCI."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: la revascularización completa no se condiciona a esperar isquemia tardía.",
+        "No: la estrategia de solo culpable deja más eventos a futuro.",
+        "No: la cirugía se prefiere en anatomía compleja o diabetes; aquí no hay ninguna.",
+        "Correcta: revascularización completa."
+      ]
+    },
+    {
+      "id": "mi-c269",
+      "topic": "Cardiología · SCA: soplo nuevo y choque tres días después del infarto",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Hombre de 74 años que consultó tarde por un IAMCEST inferior está en el tercer día. De forma súbita presenta disnea, hipotensión y un <span class='hy'>soplo sistólico nuevo</span> en el ápex, con edema pulmonar. ¿Cuál es la conducta prioritaria?",
+      "options": [
+        "Ecocardiograma urgente y valoración por cirugía cardíaca",
+        "Coronariografía urgente para tratar un probable reinfarto",
+        "Balón de contrapulsación y cirugía diferida varias semanas",
+        "Noradrenalina, diurético y nuevo ecocardiograma en 24 horas"
+      ],
+      "correct": 0,
+      "whyCorrect": "Un soplo nuevo con falla cardíaca desproporcionada o choque sugiere una complicación mecánica, aquí rotura del músculo papilar. Se confirma con ecocardiograma y el tratamiento de elección es quirúrgico.",
+      "pearl": "Soplo nuevo + choque tras un infarto = complicación mecánica hasta demostrar lo contrario: eco y cirugía.",
+      "trap": "Manejarlo como reinfarto sin auscultar.",
+      "cita": [
+        {
+          "donde": "9.1 Complicaciones mecánicas, texto de apoyo",
+          "texto": "mechanical complications commonly present with recurrent or refractory chest pain or a new murmur accompanied by disproportionate HF, cardiogenic shock, or sudden cardiac death"
+        },
+        {
+          "donde": "Ecocardiografía urgente",
+          "texto": "Urgent echocardiography, which may include an initial point-of-care ultrasound by trained clinicians, is indicated for patients with cardiogenic shock, hemodynamic instability, or for suspected mechanical complications."
+        },
+        {
+          "donde": "9.1 Cirugía",
+          "texto": "it remains the treatment strategy of choice. Hemodynamic deterioration is unpredictable and can be precipitous in previously stable subjects."
+        },
+        {
+          "donde": "9.1 Soporte como puente",
+          "texto": "MCS devices can be considered as a bridge to surgery for patients with mechanical complications of AMI"
+        },
+        {
+          "donde": "9.1 Tipos de complicación mecánica",
+          "texto": "mitral valve insufficiency due to papillary muscle infarction or rupture"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "Correcta: confirmar y preparar la reparación.",
+        "No: el soplo nuevo orienta a una lesión mecánica, no solo a oclusión coronaria.",
+        "No: el balón puede servir de puente, pero no justifica aplazar semanas la cirugía.",
+        "No: el deterioro puede ser súbito; esperar 24 horas lo expone."
+      ]
+    },
+    {
+      "id": "mi-c270",
+      "topic": "Cardiología · SCA: LDL fuera de meta con estatina máxima",
+      "difficulty": "residencia",
+      "src": "acc_acs",
+      "vignette": "Hombre de 61 años ingresa por un nuevo SCA. Toma <span class='hy'>atorvastatina 80 mg</span> con buena adherencia y su <span class='hy'>LDL es 82 mg/dL</span>. ¿Cuál es la mejor conducta sobre los lípidos?",
+      "options": [
+        "Cambiar a rosuvastatina 40 mg y repetir el perfil en 4 a 8 semanas",
+        "Seguir igual, reforzar dieta y repetir el perfil en 4 a 8 semanas",
+        "Agregar ezetimiba y repetir el perfil en 4 a 8 semanas",
+        "Seguir igual y agregar un no estatínico si el LDL pasa de 100"
+      ],
+      "correct": 2,
+      "whyCorrect": "En el SCA con estatina en dosis máxima tolerada y LDL de 70 mg/dL o más se recomienda añadir un fármaco no estatínico (ezetimiba, anticuerpos anti-PCSK9, inclisirán o ácido bempedoico).",
+      "pearl": "LDL ≥ 70 con estatina máxima tras un SCA: añadir no estatina. Entre 55 y 69 también es razonable.",
+      "trap": "Dar por suficiente la estatina máxima sin mirar el LDL.",
+      "cita": [
+        {
+          "donde": "Mensajes principales, punto 3",
+          "texto": "A nonstatin lipid-lowering agent (eg, ezetimibe, evolocumab, alirocumab, inclisiran, bempedoic acid) is recommended for patients already on maximally tolerated statin who have a low-density lipoprotein cholesterol level of ≥70 mg/dL (1.8 mmol/L)."
+        },
+        {
+          "donde": "Mensajes principales, punto 9",
+          "texto": "A fasting lipid panel is recommended 4 to 8 weeks after initiating or adjusting the dose of lipid-lowering therapy."
+        },
+        {
+          "donde": "Estatina de alta intensidad",
+          "texto": "Atorvastatin 40-80 mg"
+        },
+        {
+          "donde": "Mensajes principales, punto 3",
+          "texto": "It is reasonable in this high-risk population to further intensify lipid-lowering therapy if the low-density lipoprotein cholesterol level is 55 to <70 mg/dL"
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: ya recibe una estatina de alta intensidad.",
+        "No: con LDL de 70 o más no basta con esperar.",
+        "Correcta: se añade un no estatínico y se controla a las 4 a 8 semanas.",
+        "No: el umbral para añadirlo es 70 mg/dL."
+      ]
+    },
+    {
+      "id": "mi-c271",
+      "topic": "Cardiología · SCA: monoterapia con ticagrelor tras angioplastia",
+      "difficulty": "dificil",
+      "src": "acc_acs",
+      "vignette": "Mujer de 64 años tuvo un SCA tratado con stent hace 2 meses. Toma aspirina y ticagrelor, <span class='hy'>los ha tolerado bien</span>, no requiere anticoagulante y tiene <span class='hy'>antecedente de sangrado digestivo</span>. ¿Cuál es la mejor conducta antiagregante?",
+      "options": [
+        "Mantener aspirina y ticagrelor hasta completar 12 meses",
+        "Suspender el ticagrelor y continuar con aspirina sola",
+        "Suspender la aspirina y continuar con ticagrelor solo",
+        "Cambiar ticagrelor por clopidogrel y mantener la aspirina"
+      ],
+      "correct": 2,
+      "whyCorrect": "En quienes toleran la doble antiagregación con ticagrelor, pasar a ticagrelor en monoterapia a partir de 1 mes de la angioplastia reduce el sangrado sin un exceso claro de eventos isquémicos.",
+      "pearl": "Tras ≥ 1 mes de doble antiagregación con ticagrelor bien tolerada: quitar la aspirina, no el ticagrelor. Con riesgo digestivo, además inhibidor de bomba.",
+      "trap": "Quitar el P2Y12 y dejar la aspirina, por costumbre.",
+      "cita": [
+        {
+          "donde": "Mensajes principales, punto 2",
+          "texto": "in patients who have tolerated dual antiplatelet therapy with ticagrelor, transition to ticagrelor monotherapy is recommended ≥1 month after PCI"
+        },
+        {
+          "donde": "Mensajes principales, punto 2",
+          "texto": "Dual antiplatelet therapy with aspirin and an oral P2Y12 inhibitor is indicated for at least 12 months as the default strategy in patients with ACS who are not at high bleeding risk."
+        },
+        {
+          "donde": "Mensajes principales, punto 2, riesgo digestivo",
+          "texto": "in patients at risk for gastrointestinal bleeding, a proton pump inhibitor is recommended"
+        },
+        {
+          "donde": "11.1 Desescalada",
+          "texto": "the safety of these strategies in terms of their effects on risk of MACE is less firmly established."
+        }
+      ],
+      "verificado": "2026-12-24",
+      "porOpcion": [
+        "No: es la estrategia habitual sin riesgo de sangrado; aquí ya puede retirarse la aspirina.",
+        "No: a los 2 meses el fármaco a conservar es el ticagrelor.",
+        "Correcta: monoterapia con ticagrelor.",
+        "No: desescalar es otra opción, pero con ticagrelor bien tolerado se recomienda dejarlo solo."
+      ]
     }
   ],
   "fichas": [
