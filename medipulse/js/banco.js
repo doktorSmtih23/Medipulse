@@ -129,6 +129,8 @@ function renderBanco(){
       return `<button class="chip2 esp${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" style="--c:${SPEC_COLOR[s]}" ${c ? "" : "disabled"}><span class="dot"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
     <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
+    ${P.modo !== "propias" && sp.length && !deSpecs.length && propiasPool.length ? `<div class="note" style="margin-top:8px" id="qSoloPropias">En lo elegido solo hay ${propiasPool.length === 1 ? "1 pregunta tuya" : `${propiasPool.length} preguntas tuyas`}. Este modo usa el banco incluido; las tuyas se practican en «Mis preguntas propias».
+      <div style="margin-top:8px"><button class="btn sm primary" id="qIrPropias">Usar Mis preguntas propias</button></div></div>` : ""}
     ${P.modo === "propias" && !propiasPool.length ? `<p class="xs muted" style="margin-top:8px">Aún no has creado ni importado preguntas propias. Puedes hacerlo desde «Explorar el banco» o el Taller.</p>` : ""}
     ${P.modo === "vuln" ? (hecho ? `<div class="vulnbox stack" id="qVuln">${vulnHTML(sp)}</div>` : `<div style="margin-top:10px" id="qVulnCand">${diagCandadoHTML("«Mis vulnerabilidades»")}</div>`) : ""}
     ${P.modo === "filtros" ? `<div class="filtrosbox stack">
@@ -169,6 +171,7 @@ function renderBanco(){
     const s = b.dataset.sp; P.specs = !s ? [] : sp.includes(s) ? sp.filter(x => x !== s) : [...sp, s];
     if (P.specs.length === ESPS().length) P.specs = [];
     save(); renderBanco(); });
+  $("#qIrPropias") && ($("#qIrPropias").onclick = () => { P.modo = "propias"; save(); renderBanco(); });
   document.querySelectorAll("#qModo [data-modo]").forEach(b => b.onclick = () => { P.modo = b.dataset.modo; save(); renderBanco(); });
   if (P.modo === "filtros") {
     const q0 = $("#qQuery"); q0.value = qQuery;

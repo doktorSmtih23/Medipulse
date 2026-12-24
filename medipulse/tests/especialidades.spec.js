@@ -76,3 +76,30 @@ test("Urología y Mastología vienen incluidas: salen en Casos con sus casos, no
   await expect(page.locator('#qSpecs [data-sp="Urología"]')).toContainText("Urología");
   await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología 13");
 });
+
+test("«Cardiología / Emergencias» (con espacios) se une a «Cardiología» si el usuario tiene las dos", async ({ page }) => {
+  errores = vigilarErrores(page); await page.goto("/");
+  const r = await page.evaluate(() => {
+    S.especialidades = [{nombre: "Cardiología", color: "#9333ea"}, {nombre: "Cardiología / Emergencias", color: "#4d7c0f"}];
+    S.userQ.push({id: nuevoIdPropio(), specialty: "Cardiología / Emergencias", topic: "t", vignette: "V", options: ["a", "b", "c", "d"], correct: 0, whyCorrect: "w"});
+    espColores();
+    return [S.especialidades.map(e => e.nombre), S.userQ[0].specialty];
+  });
+  expect(r).toEqual([["Cardiología"], "Cardiología"]);
+});
+
+test("si las especialidades elegidas solo tienen preguntas propias, Practicar lo dice y lleva a ellas", async ({ page }) => {
+  errores = vigilarErrores(page); await page.goto("/");
+  await page.evaluate(() => {
+    crearEspecialidad("Neurología");
+    agregarPropio("q", {id: nuevoIdPropio(), specialty: "Neurología", topic: "Cefalea", vignette: "V", options: ["a", "b", "c", "d"], correct: 0, whyCorrect: "w", manual: true});
+    rebuild(); save();
+  });
+  await page.click("nav [data-go=banco]");
+  await page.click('#qSpecs [data-sp="Neurología"]');
+  await page.click('#qModo [data-modo="filtros"]');
+  await expect(page.locator("#qSoloPropias")).toContainText("1 pregunta tuya");
+  await page.click("#qIrPropias");
+  await expect(page.locator("#qDisp")).toContainText("1 caso");
+  await expect(page.locator("#qSoloPropias")).toHaveCount(0);
+});
