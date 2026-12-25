@@ -32,8 +32,29 @@ function sincHash(txt){ let h = 0; for (let i = 0; i < txt.length; i++) h = (Mat
 // como si este dispositivo nunca hubiera sincronizado y vuelve a sumar como "nuevo" lo que ya se había
 // subido, duplicando los casos. Por eso aquí solo se guarda lo que sincFusionar() de verdad necesita como
 // `base` (S.log y S.aiSpend) más un hash de todo S, mucho más chico que una segunda copia completa.
-function sincMarcaGuardar(srv){
-  try { localStorage.setItem(KEY_SYNC, JSON.stringify({srv, hash: sincHash(JSON.stringify(S)), base: {log: S.log, aiSpend: S.aiSpend}})); } catch(e) {}
+// `estado` es lo que se sabe que coincide con el servidor (por defecto S). Con conIds=false (una copia
+// importada a mano) no se guardan huellas: nada de ahí se puede dar por borrado en el servidor.
+function sincMarcaGuardar(srv, estado = S, conIds = true){
+  try { localStorage.setItem(KEY_SYNC, JSON.stringify({srv, hash: sincHash(JSON.stringify(estado)), base: {log: estado.log, aiSpend: estado.aiSpend, ids: conIds ? fusHuellas(estado) : undefined}})); } catch(e) {}
+}
+
+// Los datos de este dispositivo son de una cuenta: con otra no se suben ni se mezclan.
+const KEY_DUENO = "medipulse_sync_dueno";
+const sincCorreo = () => ((leerSesion() || {}).email || "").toLowerCase();
+function sincDueno(){ try { return localStorage.getItem(KEY_DUENO) || ""; } catch(e) { return ""; } }
+function sincAdoptar(correo){ try { correo ? localStorage.setItem(KEY_DUENO, correo) : localStorage.removeItem(KEY_DUENO); } catch(e) {} }
+function sincDeOtraCuenta(){
+  const dueno = sincDueno(), yo = sincCorreo();
+  if (!yo) return false;
+  if (dueno && dueno !== yo && hasData()) return true;
+  if (dueno && dueno !== yo) try { localStorage.removeItem(KEY_SYNC); } catch(e) {}
+  sincAdoptar(yo); return false;
+}
+async function sincEmpezarLimpio(){
+  if (!confirm("Se borran de este dispositivo el progreso y el contenido de la otra cuenta. Lo que no se haya sincronizado se pierde: si hace falta, descarga antes la copia de seguridad. ¿Continuar?")) return;
+  try { localStorage.removeItem(KEY_SYNC); localStorage.removeItem(KEY_ANTES); } catch(e) {}
+  S = BLANK(); sincAdoptar(sincCorreo()); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn(); renderProg();
+  await sincronizar();
 }
 function sincLocalCambio(){ const m = sincMarcaLeer(); return !m || m.hash !== sincHash(JSON.stringify(S)); }
 
@@ -46,13 +67,16 @@ async function sincHttp(metodo, ruta, cuerpo, extra){
   const t = await r.text(); return t ? JSON.parse(t) : null;
 }
 async function sincEmpujar(){
-  const filas = await sincHttp("POST", "progreso?on_conflict=user_id", [{datos: await datosConImagenes()}], {Prefer: "resolution=merge-duplicates,return=representation"});
+  // Copia de lo que se manda: lo que cambie mientras sube queda pendiente para el próximo sync.
+  const enviado = JSON.parse(JSON.stringify(await datosConImagenes()));
+  const filas = await sincHttp("POST", "progreso?on_conflict=user_id", [{datos: enviado}], {Prefer: "resolution=merge-duplicates,return=representation"});
+  delete enviado._imagenes;
   const fila = filas && filas[0];
   // Si el POST no lanzó error, lo de aquí ya quedó en el servidor, aunque la respuesta no traiga la fila
   // (puede pasar). Guardar la marca siempre, con srv=null cuando no se sabe su hora exacta: el próximo
   // sync no verá "cambios sin subir" en este dispositivo y, si el servidor sí tiene algo más nuevo de
   // otro lado, se trae sin preguntar — nunca se vuelve a sumar lo que ya se subió aquí.
-  sincMarcaGuardar(fila ? fila.actualizado : null);
+  sincMarcaGuardar(fila ? fila.actualizado : null, enviado);
 }
 
 // El ciclo completo: trae el estado del servidor y decide. Se puede llamar todas las veces que haga
@@ -60,6 +84,7 @@ async function sincEmpujar(){
 // en curso, se encola y se repite al terminar.
 async function sincronizar(){
   if (!sincActiva()) return;
+  if (sincDeOtraCuenta()) { sincEstado = "otra-cuenta"; sincPintar(); return; }
   if (sincEnCurso) { sincPendiente = true; return; }
   sincEnCurso = true; sincEstado = "sincronizando"; sincPintar();
   try {
@@ -77,10 +102,13 @@ async function sincronizar(){
         // único que debe sumarse (ver fusDiaConBase en fusion.js). Sin marca (primer sync de este
         // dispositivo) no hay nada en común todavía: {} dice que todo lo de aquí es nuevo.
         const base = marca ? marca.base : {};
-        await aplicarRespaldo(sincFusionar(S, remoto.datos, base), {avisar: false});
+        // La marca queda en lo que tiene el servidor: si la subida falla, lo de aquí sigue pendiente.
+        const enServidor = JSON.parse(JSON.stringify(remoto.datos)); delete enServidor._imagenes;
+        await aplicarRespaldo(sincFusionar(S, remoto.datos, base), {avisar: false, sync: true});
+        sincMarcaGuardar(remoto.actualizado, enServidor);
         await sincEmpujar();
         toast("Progreso combinado con tu otro dispositivo ✓");
-      } else { await aplicarRespaldo(Object.assign({}, remoto.datos), {avisar: false}); sincMarcaGuardar(remoto.actualizado); }
+      } else { await aplicarRespaldo(Object.assign({}, remoto.datos), {avisar: false, sync: true}); sincMarcaGuardar(remoto.actualizado); }
     } else if (cambioLocal) await sincEmpujar();
     sincEstado = "sincronizado";
     if (sincTimer) { clearTimeout(sincTimer); sincTimer = null; }
@@ -96,6 +124,7 @@ function sincPintar(){ if (typeof renderCuentaInfo === "function") renderCuentaI
 
 function sincEstadoHTML(){
   if (!sincActiva()) return "";
+  if (sincEstado === "otra-cuenta") return `<p class="xs muted" style="margin:4px 0">⚠️ En este dispositivo hay datos de otra cuenta (${esc(sincDueno())}): la sincronización está en pausa para no mezclarlos.</p><button class="btn sm" id="otraCuentaBtn">Borrarlos de aquí y usar mi cuenta</button>`;
   const txt = {sincronizando: "🔄 Sincronizando…", sincronizado: "✓ Sincronizado con tu cuenta", error: "⚠️ No se pudo sincronizar. Se reintentará.", "sin-conexion": "📴 Sin conexión: se sincronizará cuando haya internet."}[sincEstado];
   return txt ? `<p class="xs muted" style="margin:4px 0 0">${esc(txt)}</p>` : "";
 }

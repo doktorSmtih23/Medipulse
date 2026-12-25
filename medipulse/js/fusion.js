@@ -14,11 +14,41 @@
 // una nueva, que sync.js aplica con aplicarRespaldo() y vuelve a subir.
 // ===================================================================
 
-function fusJSONigual(a, b){ return JSON.stringify(a) === JSON.stringify(b); }
+// El servidor (jsonb) devuelve los campos en otro orden: para comparar se ordenan siempre igual.
+const fusClave = v => JSON.stringify(v, (k, x) => x && typeof x === "object" && !Array.isArray(x) ? Object.fromEntries(Object.entries(x).sort()) : x);
+function fusJSONigual(a, b){ return fusClave(a) === fusClave(b); }
+
+// ---------- borrados ----------
+// Sin saber qué había antes, «no está aquí» no distingue un borrado de algo nuevo del otro lado. Por eso
+// sync.js guarda en `base.ids` la huella de cada cosa que ya estaba en el servidor (fusHuellas): lo que
+// estaba, falta en un lado y no cambió en el otro, se borró.
+const FUS_LISTAS = {userQ: "id", userC: "id", userH: "id", notes: "id", reports: "id", sources: "id", apuntes: "id", tpls: "name", especialidades: "nombre"};
+const FUS_MAPAS = ["srs", "hidden", "over"];
+const fusHuella = v => sincHash(fusClave(v));
+function fusHuellas(estado){
+  const out = {};
+  for (const [k, campo] of Object.entries(FUS_LISTAS)) out[k] = Object.fromEntries((estado[k] || []).map(x => [String(x[campo]), fusHuella(x)]));
+  for (const k of FUS_MAPAS) out[k] = Object.fromEntries(Object.entries(estado[k] || {}).map(([c, v]) => [c, fusHuella(v)]));
+  return out;
+}
+function fusQuitarBorrados(loc, rem, ids){
+  const a = Object.assign({}, loc), b = Object.assign({}, rem);
+  const tiene = (o, c) => Object.prototype.hasOwnProperty.call(o, c);
+  for (const [k, campo] of [...Object.entries(FUS_LISTAS), ...FUS_MAPAS.map(k => [k, null])]){
+    const antes = (ids || {})[k];
+    if (!antes || !loc[k] || !rem[k]) continue;
+    const dic = lista => campo ? Object.fromEntries(lista.map(x => [String(x[campo]), x])) : lista;
+    const l = dic(loc[k]), r = dic(rem[k]);
+    const borrado = c => tiene(antes, c) && ((!tiene(l, c) && fusHuella(r[c]) === antes[c]) || (!tiene(r, c) && fusHuella(l[c]) === antes[c]));
+    for (const o of [a, b]) o[k] = campo ? o[k].filter(x => !borrado(String(x[campo])))
+      : Object.fromEntries(Object.entries(o[k]).filter(([c]) => !borrado(c)));
+  }
+  return [a, b];
+}
 function fusConcatSinDup(a, b){
   a = a || []; b = b || [];
-  const vistos = new Set(a.map(x => JSON.stringify(x))), out = a.slice();
-  for (const x of b) { const s = JSON.stringify(x); if (!vistos.has(s)) { vistos.add(s); out.push(x); } }
+  const vistos = new Set(a.map(fusClave)), out = a.slice();
+  for (const x of b) { const s = fusClave(x); if (!vistos.has(s)) { vistos.add(s); out.push(x); } }
   return out;
 }
 // Objeto plano clave→número (p. ej. perlas.vista, S.refuerzo): por clave, el mayor de los dos lados.
@@ -71,17 +101,21 @@ function fusUnirPorNombre(a, b, campo){
 // número para cosas distintas: se detecta (mismo id, contenido distinto, sin que sea una edición) y el del
 // otro dispositivo recibe un id nuevo. Devuelve el arreglo combinado y, en `fuera`, los cambios de id
 // (clave «tipo+idViejo» → «tipo+idNuevo») para trasladar S.srs/S.hidden/S.over de esos ítems.
-function fusUnirPropios(prefijo, a, b, contador, remapa){
+function fusUnirPropios(prefijo, a, b, contador, remapa, antes){
   const porId = new Map((a || []).map(it => [String(it.id), it]));
   for (const it of (b || [])){
     const clave = String(it.id), actual = porId.get(clave);
     if (!actual) { porId.set(clave, it); continue; }
     if (fusJSONigual(actual, it)) continue;
-    // Si cualquiera de los dos tiene `updated` (vigencia.js edita en el sitio y lo marca), es una edición
-    // real del mismo ítem: gana la más reciente, no un choque de numeración.
-    if (actual.updated || it.updated){
-      if ((it.updated || 0) > (actual.updated || 0)) porId.set(clave, it);
-      continue;
+    // ¿Es el mismo ítem editado, o dos distintos que tomaron el mismo número? Si ya estaba en el servidor, es
+    // el mismo; si se sabe que no estaba, son dos. Sin saberlo, solo cuenta como edición si alguno tiene
+    // `updated` (vigencia.js) y comparten enunciado: ante la duda se conservan los dos.
+    const titulo = x => x.vignette || x.q || x.front || x.title;
+    const mismo = antes ? clave in antes : !!(actual.updated || it.updated) && titulo(actual) === titulo(it);
+    if (mismo){
+      const x = actual.updated || 0, y = it.updated || 0;
+      if (y > x || (y === x && antes && fusHuella(actual) === antes[clave])) { porId.set(clave, it); continue; }
+      if (x > y || (antes && fusHuella(it) === antes[clave])) continue;
     }
     contador.n++;
     const nuevoId = contador.n;
@@ -134,12 +168,13 @@ function fusMapaSinBase(a, b){
 // dispositivo nunca sincronizó, es decir, todo lo de aquí es nuevo). Sin `base` (p. ej. una llamada que no
 // lo pasa) se usa el respaldo seguro de fusDiaSinBase.
 function sincFusionar(loc, rem, base){
-  loc = loc || {}; rem = rem || {};
+  const ids = base && base.ids;
+  [loc, rem] = fusQuitarBorrados(loc || {}, rem || {}, ids);
   const contador = {n: Math.max(loc.seq || 0, rem.seq || 0)};
   const remapa = {}; // «q12» → «q48», etc., cuando un ítem del otro dispositivo se renumeró
-  const userQ = fusUnirPropios("q", loc.userQ, rem.userQ, contador, remapa);
-  const userC = fusUnirPropios("c", loc.userC, rem.userC, contador, remapa);
-  const userH = fusUnirPropios("h", loc.userH, rem.userH, contador, remapa);
+  const userQ = fusUnirPropios("q", loc.userQ, rem.userQ, contador, remapa, ids && ids.userQ);
+  const userC = fusUnirPropios("c", loc.userC, rem.userC, contador, remapa, ids && ids.userC);
+  const userH = fusUnirPropios("h", loc.userH, rem.userH, contador, remapa, ids && ids.userH);
 
   const remHidden = fusRenombrarClaves(rem.hidden, remapa);
   const remOver = fusRenombrarClaves(rem.over, remapa);

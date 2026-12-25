@@ -134,6 +134,7 @@ async function cerrarSesion(){
   if (!confirm("¿Cerrar sesión en este dispositivo? Tu progreso, tus fichas y tus apuntes se quedan guardados aquí.")) return;
   const s = leerSesion();
   if (s) authApi("logout", {token: s.access}).catch(() => {});
+  if (s && s.email && typeof sincAdoptar === "function" && !sincDueno()) sincAdoptar(s.email.toLowerCase());
   guardarSesion(null); lgCorreo = "";
   mostrarLogin("Cerraste sesión. Tus datos siguen en este dispositivo.");
 }
@@ -143,5 +144,6 @@ function renderCuentaInfo(){
   const s = cuentaActiva() && leerSesion();
   el.innerHTML = s ? `<div class="row" style="gap:8px"><span class="small">👤 Sesión de la beta: <b>${esc(s.email || "activa")}</b></span><div class="spacer"></div><button class="btn ghost sm" id="logoutBtn">Cerrar sesión</button></div>${typeof sincEstadoHTML === "function" ? sincEstadoHTML() : ""}` : "";
   $("#logoutBtn") && ($("#logoutBtn").onclick = cerrarSesion);
+  $("#otraCuentaBtn") && ($("#otraCuentaBtn").onclick = () => sincEmpezarLimpio());
 }
 iniciarCuenta();
