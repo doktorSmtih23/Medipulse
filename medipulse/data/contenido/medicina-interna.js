@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "casos": [
     {
       "id": 1,
@@ -162,7 +162,8 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "La intoxicación por acetaminofén es inicialmente asintomática (Fase I, 0-24 h). En ingesta < 4 horas se considera carbón activado y se toma nivel sérico a las 4 horas post-ingesta para ubicarlo en el nomograma de Rumack-Matthew e iniciar N-acetilcisteína.",
       "pearl": "El nomograma de Rumack-Matthew solo vale desde las 4 horas de una ingesta aguda única. Si el nivel no estará disponible antes de las 8 horas, se inicia la N-acetilcisteína sin esperarlo: su eficacia es máxima en las primeras 8 horas.",
       "trap": "Medir el nivel antes de las 4 horas y tranquilizarse con un valor bajo, o confiarse porque el paciente está asintomático: la necrosis hepática aparece entre las 24 y 72 horas.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "tipo": "conducta"
     },
     {
       "id": 9,
@@ -180,7 +181,8 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "Ante sospecha de meningitis bacteriana aguda sin indicación de TAC previa (no inmunosuprimido, sin focalización, sin convulsiones recientes ni papiledema), nunca se deben retrasar los antibióticos ni la dexametasona; se toman hemocultivos y se inicia terapia empírica + dexametasona de inmediato.",
       "pearl": "Dexametasona se administra ANTES o CON la primera dosis de antibiótico para reducir inflamación meníngea y secuelas neurológicas (sobre todo S. pneumoniae).",
       "trap": "Esperar a tener una TAC o el citoquímico del LCR antes de dar antibióticos aumenta exponencialmente la mortalidad.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "tipo": "conducta"
     },
     {
       "id": 13,
@@ -320,7 +322,8 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "El cuadro colinérgico (muscarínico + nicotínico) es típico de los organofosforados. La atropina revierte los efectos muscarínicos; su meta es secar las secreciones bronquiales, no la midriasis. La pralidoxima es un complemento para los efectos nicotínicos.",
       "pearl": "DUMBELS: Diarrea, Urination, Miosis, Bradicardia/Broncorrea, Emesis, Lagrimeo, Salivación.",
       "trap": "Usar la midriasis o la FC como meta de atropinización: el objetivo es secar los pulmones.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "tipo": "conducta"
     },
     {
       "id": 26,
@@ -338,7 +341,8 @@ MP_CONTENIDO.agregar({
       "whyCorrect": "En la hiponatremia crónica (> 48 h), la corrección rápida causa el síndrome de desmielinización osmótica (mielinólisis pontina). El límite es de 8–10 mEq/L en 24 h; en pacientes de alto riesgo, 8 mEq/L.",
       "pearl": "Síntomas graves (convulsiones, coma): bolo de NaCl 3% para subir 4–6 mEq/L rápido, sin pasar el límite diario.",
       "trap": "Normalizar el sodio en un día porque la paciente se ve bien.",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "tipo": "conducta"
     },
     {
       "id": "mi-c01",
