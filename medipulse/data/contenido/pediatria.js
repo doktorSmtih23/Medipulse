@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "casos": [
     {
       "id": 5,
@@ -1824,34 +1824,38 @@ MP_CONTENIDO.agregar({
         "tipo": "datos",
         "topic": "Gastroenterología · EDA: zinc, dosis exacta por edad",
         "difficulty": "residencia",
-        "src": "aiepi_libro",
-        "vignette": "Lactante de 4 meses con enfermedad diarreica aguda sin deshidratación, en quien se inicia Plan A con suplementación de zinc. <span class='hy'>Tiene 4 meses de edad</span>. ¿Cuál es la dosis diaria de zinc elemental y por cuántos días se administra?",
+        "src": "who_diar24",
+        "vignette": "Lactante de 4 meses con enfermedad diarreica aguda sin deshidratación, en quien se inicia Plan A con suplementación de zinc. <span class='hy'>Tiene 4 meses de edad</span>. Según la recomendación vigente de la OMS, ¿cuál es la dosis diaria de zinc elemental y por cuántos días se administra?",
         "options": [
-          "10 mg/día, por 30 días",
+          "5 mg/día, por 10 a 14 días",
+          "5 mg/día, por 30 días",
           "10 mg/día, por 10 a 14 días",
-          "20 mg/día, por 10 a 14 días",
-          "40 mg/día, por 10 a 14 días"
+          "20 mg/día, por 10 a 14 días"
         ],
-        "correct": 1,
-        "whyCorrect": "Los niños menores de seis meses deben recibir 10 mg de zinc elemental al día (los mayores de seis meses, 20 mg), administrados todos los días durante 10 a 14 días.",
-        "pearl": "Zinc en EDA: menores de 6 meses, 10 mg/día; mayores de 6 meses, 20 mg/día; ambos por 10-14 días.",
-        "trap": "Usar la dosis de los mayores de 6 meses (20 mg) en un lactante menor de 6 meses, o prolongar la duración más allá de lo indicado.",
+        "correct": 0,
+        "whyCorrect": "La OMS sugiere 5 mg de zinc al día en los niños de hasta 10 años con diarrea acuosa aguda o persistente, durante 10 a 14 días; la dosis más baja provoca menos vómito sin perder eficacia. AIEPI dice: 10 mg en menores de 6 meses y 20 mg en los mayores.",
+        "pearl": "Zinc en diarrea: OMS, 5 mg al día por 10 a 14 días. AIEPI: 10 mg en menores de 6 meses y 20 mg en mayores.",
+        "trap": "Responder con las dosis de AIEPI cuando se pregunta por la recomendación vigente de la OMS.",
         "cita": [
           {
-            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
-            "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
+            "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+            "texto": "WHO suggests a 5 mg daily dose of oral zinc for up to 14 days"
           },
           {
-            "donde": "AIEPI - Libro Clínico (OMS/OPS).",
-            "texto": "TERCERA REGLA: Administrar zinc al niño todos los días durante 14 días... También se le debe explicar cómo le va a dar los suplementos de zinc durante 10 a 14 dias."
+            "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+            "texto": "For the duration of treatment, refer to existing recommendations (10–14 days)."
+          },
+          {
+            "donde": "AIEPI - Libro Clínico (OMS/OPS), referencia anterior",
+            "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
           }
         ],
-        "verificado": "2026-12-16",
+        "verificado": "2026-12-25",
         "porOpcion": [
-          "No: la duración recomendada es de 10 a 14 días, no 30 días.",
-          "Correcta: en menores de 6 meses, la dosis de zinc elemental es 10 mg/día, por 10 a 14 días.",
-          "No: 20 mg/día corresponde a los mayores de 6 meses, no a este lactante de 4 meses.",
-          "No: 40 mg/día no corresponde a ninguna de las dosis recomendadas por edad."
+          "Correcta: la OMS sugiere 5 mg al día, por 10 a 14 días.",
+          "No: la duración es de 10 a 14 días, no de 30.",
+          "No: 10 mg es la dosis de AIEPI para menores de 6 meses, no la de la OMS.",
+          "No: 20 mg es la dosis de AIEPI para mayores de 6 meses."
         ]
       },
       {
@@ -5529,34 +5533,42 @@ MP_CONTENIDO.agregar({
       "tipo": "datos",
       "topic": "Gastroenterología · EDA: Plan A, zinc y SRO combinados según edad",
       "difficulty": "residencia",
-      "src": "aiepi_libro",
-      "vignette": "Lactante de 5 meses con diarrea aguda sin signos de deshidratación, manejado de forma ambulatoria con Plan A. <span class='hy'>Tiene 5 meses de edad</span>. ¿Qué dosis diaria de zinc y qué volumen de SRO después de cada deposición son correctos para este paciente?",
+      "src": "who_diar24",
+      "vignette": "Antes del alta de urgencias, la madre de una niña de <span class='hy'>3 años</span> pide que le anoten las indicaciones para la casa: la niña tiene gastroenteritis, está hidratada y come bien. Con el manejo que sugiere hoy la OMS, ¿qué debe quedar escrito sobre el suplemento y el suero?",
       "options": [
-        "Zinc 20 mg/día y SRO 100-200 mL por deposición",
-        "Zinc 20 mg/día y SRO 50-100 mL por deposición",
-        "Zinc 10 mg/día y SRO 50-100 mL por deposición",
-        "Zinc 10 mg/día y SRO 100-200 mL por deposición"
+        "Zinc 20 mg al día y 100-200 mL de suero tras cada evacuación",
+        "Zinc 20 mg al día y 50-100 mL de suero tras cada evacuación",
+        "Zinc 5 mg al día y 100-200 mL de suero tras cada evacuación",
+        "Zinc 5 mg al día y 50-100 mL de suero tras cada evacuación"
       ],
       "correct": 2,
-      "whyCorrect": "Los menores de seis meses deben recibir 10 mg de zinc elemental al día (los mayores de seis meses, 20 mg), y como guía de SRO tras cada deposición, los menores de dos años reciben 50-100 mL (los de dos a diez años, 100-200 mL). Este lactante de 5 meses cae en ambos cortes bajos: zinc 10 mg y SRO 50-100 mL.",
-      "pearl": "Zinc: 10 mg/día si <6 meses, 20 mg/día si ≥6 meses, por 10-14 días. SRO tras cada deposición: 50-100 mL si <2 años, 100-200 mL si 2-10 años.",
-      "trap": "Aplicar a un lactante de 5 meses las dosis más altas (zinc 20 mg, SRO 100-200 mL) que corresponden a los mayores de 6 meses o de 2 años, respectivamente.",
+      "whyCorrect": "La OMS sugiere 5 mg de zinc al día en los niños de hasta 10 años, y en el Plan A desde los 2 años se dan 100 a 200 mL de SRO después de cada deposición. AIEPI dice: 10 mg de zinc en menores de 6 meses y 20 mg en los mayores.",
+      "pearl": "Plan A: zinc 5 mg al día (OMS) y SRO tras cada deposición, 50-100 mL en menores de 2 años y 100-200 mL desde los 2 años. AIEPI: zinc 10 o 20 mg según la edad.",
+      "trap": "Anotar la dosis alta de zinc o el volumen de suero de los menores de 2 años.",
       "cita": [
         {
-          "donde": "AIEPI - Libro Clínico (OMS/OPS).",
-          "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
+          "donde": "OMS, Guideline on management of pneumonia and diarrhoea, 2024",
+          "texto": "WHO suggests a 5 mg daily dose of oral zinc for up to 14 days"
         },
         {
-          "donde": "AIEPI - Libro Clínico (OMS/OPS).",
-          "texto": "Como una guía, después de cada deposición, dar: A los menores de dos años: 50-100 ml... A los niños de dos a diez años: 100-200 ml."
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1A",
+          "texto": "50–100 mL if the child is < 2 years"
+        },
+        {
+          "donde": "OMS Europa, Pocket book of primary health care for children, 2022, Chart 1A",
+          "texto": "100–200 mL if the child is 2 years or older."
+        },
+        {
+          "donde": "AIEPI - Libro Clínico (OMS/OPS), referencia anterior",
+          "texto": "Los niños menores de seis meses deben recibir 10 mg. de zinc elemental y los mayores de seis meses, 20 mg."
         }
       ],
-      "verificado": "2026-12-16",
+      "verificado": "2026-12-25",
       "porOpcion": [
-        "No: 20 mg de zinc y 100-200 mL de SRO corresponden a niños mayores de 6 meses y de 2 años, respectivamente; este lactante tiene 5 meses.",
-        "No: 20 mg de zinc corresponde a mayores de 6 meses; este lactante de 5 meses debe recibir 10 mg.",
-        "Correcta: a los 5 meses corresponden 10 mg de zinc al día y 50-100 mL de SRO por deposición.",
-        "No: 100-200 mL de SRO corresponde a niños de 2 a 10 años; este lactante de 5 meses debe recibir 50-100 mL."
+        "No: el volumen es correcto, pero la OMS sugiere 5 mg de zinc, no 20.",
+        "No: 20 mg supera lo que sugiere la OMS y 50-100 mL es el volumen de los menores de 2 años.",
+        "Correcta: 5 mg de zinc al día y 100-200 mL de suero por deposición a partir de los 2 años.",
+        "No: 50-100 mL es el volumen para menores de 2 años."
       ]
     },
     {
