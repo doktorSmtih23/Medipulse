@@ -16,12 +16,30 @@ function qEstado(q){
 }
 // Busca también en la explicación, la perla, la trampa y las opciones: lo que uno recuerda de un caso
 // suele ser el dato de la explicación, no una palabra textual del enunciado.
+// Siglas y nombres que significan lo mismo: buscar uno encuentra los otros.
+const SINONIMOS = [["iam", "infarto", "iamcest", "iamsest"], ["tep", "tromboembolismo pulmonar", "embolia pulmonar"],
+  ["acv", "ictus", "accidente cerebrovascular"], ["hta", "hipertension arterial"], ["epoc", "enfermedad pulmonar obstructiva"],
+  ["tec", "trauma craneoencefalico"], ["itu", "ivu", "infeccion urinaria", "infeccion de vias urinarias"], ["nac", "neumonia adquirida"],
+  ["sca", "sindrome coronario"], ["ecg", "ekg", "electrocardiograma"], ["dm", "diabetes"], ["eda", "diarrea", "gastroenteritis"],
+  ["rcp", "reanimacion cardiopulmonar"], ["vih", "hiv"], ["tb", "tuberculosis"], ["fa", "fibrilacion auricular"],
+  ["erc", "enfermedad renal cronica"], ["hsa", "hemorragia subaracnoidea"]];
+// Índice de cada caso (su texto sin tildes), para no armarlo en cada tecla.
+const INDICE_Q = new WeakMap();
+function qTexto(q){
+  const clave = [q.specialty, q.topic, q.vignette, q.updated].join("|"), ya = INDICE_Q.get(q);
+  if (ya && ya.clave === clave) return ya.h;
+  const s = srcInfo(q.src) || {};
+  const h = norm([q.topic, q.specialty, subespDe(q), String(q.vignette).replace(/<[^>]+>/g, ""), s.t || "", s.r || "",
+    q.whyCorrect || "", q.pearl || "", q.trap || "", (q.options || []).join(" ")].join(" "));
+  INDICE_Q.set(q, {clave, h}); return h;
+}
+// Las siglas cortas solo como palabra entera («tep» no está en «step»); de 4 letras, al comienzo de una.
+const contiene = (h, w) => w.length > 4 ? h.includes(w)
+  : new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (w.length < 4 ? "($|[^a-z0-9])" : "")).test(h);
 function qCoincide(q, txt){
   if (!txt) return true;
-  const s = srcInfo(q.src) || {};
-  const h = norm([q.topic, q.specialty, String(q.vignette).replace(/<[^>]+>/g, ""), s.t || "", s.r || "",
-    q.whyCorrect || "", q.pearl || "", q.trap || "", (q.options || []).join(" ")].join(" "));
-  return txt.split(/\s+/).every(w => h.includes(w));
+  const h = qTexto(q);
+  return norm(txt).split(/\s+/).filter(Boolean).every(w => (SINONIMOS.find(g => g.includes(w)) || [w]).some(x => contiene(h, x)));
 }
 function estudiarCasos(qs, label){
   if (!qs.length) return toast("No hay casos con esos filtros.");
@@ -43,7 +61,7 @@ const MODOS_PRAC = [
   {k: "propias", t: `${ICONO_LAPIZ}Mis preguntas propias`, d: "Solo las que creaste o importaste tú, con el mismo repaso espaciado que el resto del banco."}
 ];
 const PRAC_MAX = 100;
-const prac = () => { const P = S.prac || (S.prac = {specs: [], modo: "azar", n: 20, examen: false}); P.tipos = P.tipos || []; P.fuentes = P.fuentes || []; P.niveles = P.niveles || []; return P; };
+const prac = () => { const P = S.prac || (S.prac = {specs: [], modo: "azar", n: 20, examen: false}); P.tipos = P.tipos || []; P.fuentes = P.fuentes || []; P.niveles = P.niveles || []; P.subs = P.subs || []; return P; };
 
 // ---- Fuentes por categoría (para «Con mis filtros») ----
 // Cada caso tiene su fuente («src»): una del contenido incluido (data/fuentes.js), un documento del usuario
@@ -93,7 +111,8 @@ function empezarPractica(pool, n, modo, examen, rd){
   else if (modo === "azar" || modo === "propias") qs = elegirAlAzar(pool, n);
   else qs = mezclarPorTipo(shuffle(pool), prac().tipos).slice(0, n);
   if (!qs.length) return toast("No hay casos con esa selección.");
-  const sp = specsSel(), donde = sp.length && sp.length < ESPS().length ? sp.join(" · ") : "Todas las especialidades";
+  const sp = specsSel(), subs = sp.includes("Medicina Interna") ? prac().subs : [];
+  const donde = sp.length && sp.length < ESPS().length ? sp.map(s => s === "Medicina Interna" && subs.length ? subs.join(" · ") : s).join(" · ") : "Todas las especialidades";
   const nombre = (modo === "vuln" ? "Mis vulnerabilidades" : modo === "azar" ? "Al azar" : modo === "propias" ? "Mis preguntas propias" : "Con mis filtros") + " · " + donde;
   const items = qs.map(q => ({t: "q", id: q.id}));
   if (examen) startSession({label: "Simulacro", tag: "fire", stages: [{name: nombre, items, exam: true, limit: items.length * 72}]});
@@ -102,15 +121,18 @@ function empezarPractica(pool, n, modo, examen, rd){
 function renderBanco(){
   const P = prac(), sp = specsSel(), txt = norm(qQuery.trim());
   const tipos = P.tipos, fuentes = P.fuentes, niveles = P.niveles;
-  const enSpec = q => !sp.length || sp.includes(q.specialty), enTipo = q => !tipos.length || tipos.includes(qKind(q));
+  const subs = sp.includes("Medicina Interna") ? P.subs : [];
+  const enSpec = q => (!sp.length || sp.includes(q.specialty)) && (!subs.length || q.specialty !== "Medicina Interna" || subs.includes(subespDe(q))), enTipo = q => !tipos.length || tipos.includes(qKind(q));
   const enFuente = q => !fuentes.length || fuentes.includes(fuenteDe(q).id), enNivel = q => !niveles.length || niveles.includes(nivelCaso(q));
   const enEst = q => qSt === "fail" ? isFail(q) : qSt === "new" ? !S.srs["q"+q.id] : qSt === "due" ? isDue("q"+q.id) : true;
   const base = QUESTIONS_BANCO.filter(q => enSpec(q) && enTipo(q) && enFuente(q) && enNivel(q) && qCoincide(q, txt));
   const nFail = base.filter(isFail).length, nNew = base.filter(q => !S.srs["q"+q.id]).length, nDue = base.filter(q => isDue("q"+q.id)).length;
   if (qSt === "due" && !nDue) qSt = "all";
   const pool = base.filter(enEst);
-  const deSpecs = QUESTIONS_BANCO.filter(enSpec);
-  const propiasPool = QUESTIONS.filter(q => esPropia(q) && enSpec(q));
+  const deSpecs = QUESTIONS_BANCO.filter(q => enSpec(q) && qCoincide(q, txt));
+  const propiasPool = QUESTIONS.filter(q => esPropia(q) && enSpec(q) && qCoincide(q, txt));
+  const mi = QUESTIONS.filter(q => q.specialty === "Medicina Interna");
+  const subsHay = [...Object.keys(SUBESPECIALIDADES), "Otros"].map(s => [s, mi.filter(q => subespDe(q) === s).length]).filter(x => x[1]);
   const rd = rendimiento(sp);
   const vpool = P.modo === "vuln" ? vulnPool(deSpecs, rd) : [];
   const fuente = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : P.modo === "propias" ? propiasPool : deSpecs;
@@ -127,6 +149,9 @@ function renderBanco(){
     <div class="xs muted" style="margin:4px 0 6px">Especialidades <span id="qSpecsSel">${sp.length ? `(${sp.length} de ${specsTotal} elegidas)` : "(elige una o varias)"}</span></div>
     <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
       return `<button class="chip2 esp${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" style="--c:${SPEC_COLOR[s]}" ${c ? "" : "disabled"}><span class="dot"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
+    ${sp.includes("Medicina Interna") ? `<div class="xs muted" style="margin:10px 0 6px">Subespecialidades de Medicina Interna (${subs.length ? `${subs.length} elegida${subs.length === 1 ? "" : "s"}` : "todas"})</div>
+    <div class="chips" id="qSubs"><button class="chip2${subs.length ? "" : " on"}" data-sub="">Todas <span class="cnt">${mi.length}</span></button>${subsHay.map(([s, c]) => `<button class="chip2${subs.includes(s) ? " on" : ""}" data-sub="${esc(s)}">${esc(s)} <span class="cnt">${c}</span></button>`).join("")}</div>` : ""}
+    <input type="search" id="qQuery" placeholder="Buscar: infarto, TEP, rosácea…" aria-label="Buscar casos por tema" style="margin-top:10px">
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
     <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
     ${P.modo !== "propias" && sp.length && !deSpecs.length && propiasPool.length ? `<div class="note" style="margin-top:8px" id="qSoloPropias">En lo elegido solo hay ${propiasPool.length === 1 ? "1 pregunta tuya" : `${propiasPool.length} preguntas tuyas`}. Este modo usa el banco incluido; las tuyas se practican en «Mis preguntas propias».
@@ -134,7 +159,6 @@ function renderBanco(){
     ${P.modo === "propias" && !propiasPool.length ? `<p class="xs muted" style="margin-top:8px">Aún no has creado ni importado preguntas propias. Puedes hacerlo desde «Explorar el banco» o el Taller.</p>` : ""}
     ${P.modo === "vuln" ? (hecho ? `<div class="vulnbox stack" id="qVuln">${vulnHTML(sp)}</div>` : `<div style="margin-top:10px" id="qVulnCand">${diagCandadoHTML("«Mis vulnerabilidades»")}</div>`) : ""}
     ${P.modo === "filtros" ? `<div class="filtrosbox stack">
-      <input type="search" id="qQuery" placeholder="Tema: TEP, Kawasaki, NNT…" aria-label="Buscar casos por tema">
       <div><div class="xs muted" style="margin-bottom:6px">Tipos de pregunta <span>(elige uno o varios; se mezclan como en el examen)</span></div>
         <div class="chips" id="qTipos"><button class="chip2${tipos.length ? "" : " on"}" data-qtipo="">Todos</button>${FOCUS.slice(1).map(f => { const c = cuentaF(q => qKind(q) === f.k && enFuente(q) && enNivel(q));
           return `<button class="chip2${tipos.includes(f.k) ? " on" : ""}" data-qtipo="${f.k}" ${c ? "" : "disabled"}>${f.t} <span class="cnt">${c}</span></button>`; }).join("")}</div></div>
@@ -164,19 +188,22 @@ function renderBanco(){
     <button class="btn ghost block" data-go="new" style="margin-top:10px">➕ Crear pregunta o ficha high-yield</button>`;
   // El banco incluido es una demostración: cuando se acaba, se dice y se sugiere qué hacer.
   const nNewSp = deSpecs.filter(q => !S.srs["q"+q.id]).length, nFailSp = deSpecs.filter(isFail).length;
-  if (deSpecs.length && !nNewSp) $("#qInfo").insertAdjacentHTML("beforeend", `<div class="note" style="margin-top:12px" id="qDone"><b>Ya respondiste los ${deSpecs.length} casos${sp.length === 1 ? ` de ${esc(sp[0])}` : ""}.</b> Lo incluido en MediPulse es una muestra del método; para seguir:
+  if (!txt && deSpecs.length && !nNewSp) $("#qInfo").insertAdjacentHTML("beforeend", `<div class="note" style="margin-top:12px" id="qDone"><b>Ya respondiste los ${deSpecs.length} casos${sp.length === 1 ? ` de ${esc(sp[0])}` : ""}.</b> Lo incluido en MediPulse es una muestra del método; para seguir:
     <div class="row" style="margin-top:8px;gap:6px">${nFailSp ? `<button class="btn sm primary" data-qs2="fail">❌ Repasar mis fallos (${nFailSp})</button>` : ""}<button class="btn sm" data-go="lib">📚 Crear desde tus PDF</button><button class="btn sm" data-go="apuntes">📓 Desde tus apuntes</button></div></div>`);
   document.querySelectorAll("[data-qs2]").forEach(b => b.onclick = () => estudiarCasos(shuffle(deSpecs.filter(isFail)).slice(0, PRAC_MAX), "Mis fallos"));
   document.querySelectorAll("#qSpecs [data-sp]").forEach(b => b.onclick = () => {
     const s = b.dataset.sp; P.specs = !s ? [] : sp.includes(s) ? sp.filter(x => x !== s) : [...sp, s];
     if (P.specs.length === ESPS().length) P.specs = [];
+    if (!P.specs.includes("Medicina Interna")) P.subs = [];
     save(); renderBanco(); });
+  document.querySelectorAll("#qSubs [data-sub]").forEach(b => b.onclick = () => { const s = b.dataset.sub;
+    P.subs = !s ? [] : subs.includes(s) ? subs.filter(x => x !== s) : [...subs, s]; save(); renderBanco(); });
+  const q0 = $("#qQuery"); q0.value = qQuery;
+  if (renderBanco._foco) { q0.focus(); q0.setSelectionRange(q0.value.length, q0.value.length); renderBanco._foco = false; }
+  q0.oninput = () => { qQuery = q0.value; clearTimeout(renderBanco._t); renderBanco._t = setTimeout(() => { renderBanco._foco = document.activeElement === $("#qQuery"); renderBanco(); }, 250); };
   $("#qIrPropias") && ($("#qIrPropias").onclick = () => { P.modo = "propias"; save(); renderBanco(); });
   document.querySelectorAll("#qModo [data-modo]").forEach(b => b.onclick = () => { P.modo = b.dataset.modo; save(); renderBanco(); });
   if (P.modo === "filtros") {
-    const q0 = $("#qQuery"); q0.value = qQuery;
-    if (renderBanco._foco) { q0.focus(); q0.setSelectionRange(q0.value.length, q0.value.length); renderBanco._foco = false; }
-    q0.oninput = () => { qQuery = q0.value; clearTimeout(renderBanco._t); renderBanco._t = setTimeout(() => { renderBanco._foco = document.activeElement === $("#qQuery"); renderBanco(); }, 250); };
     document.querySelectorAll("#qTipos [data-qtipo]").forEach(b => b.onclick = () => { const k = b.dataset.qtipo;
       P.tipos = !k ? [] : tipos.includes(k) ? tipos.filter(x => x !== k) : [...tipos, k]; if (P.tipos.length === FOCUS.length - 1) P.tipos = []; save(); renderBanco(); });
     document.querySelectorAll("#qNiveles [data-qnivel]").forEach(b => b.onclick = () => { const k = b.dataset.qnivel;
@@ -210,7 +237,7 @@ function renderBanco(){
 
   // Lista por especialidad: sin tema ni fuente, para no dar pistas antes de responder.
   // La lista sigue lo elegido arriba: con «Con mis filtros», solo esos casos; si no, los de las especialidades.
-  const lista = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : P.modo === "propias" ? propiasPool : deSpecs, busca = P.modo === "filtros" && !!txt;
+  const lista = P.modo === "filtros" ? pool : P.modo === "vuln" ? vpool : P.modo === "propias" ? propiasPool : deSpecs, busca = !!txt;
   const grupos = ESPS().map(s => [s, lista.filter(q => q.specialty === s)]).filter(([, qs]) => qs.length);
   const abierto = busca;   // plegadas salvo que se esté buscando
   if (busca) PLEG.bqlista = true;

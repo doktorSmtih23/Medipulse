@@ -30,3 +30,26 @@ function specCanon(x){
   if (/^otorrinolaringolog|^otorrino$/.test(t.trim())) return "Otorrinolaringología";
   return SPECS.find(s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() === t.trim()) || x;
 }
+
+// Subespecialidades de Medicina Interna: se sacan del área del tema («Síncope · …» es Cardiología), sin
+// cambiar la especialidad del caso, que sigue contando en el diagnóstico y el plan. La clave es el nombre que
+// se muestra y el valor, las áreas que agrupa. Un área nueva de un caso incluido hay que sumarla aquí.
+const SUBESPECIALIDADES = {
+  "Cardiología": ["Cardiología", "Síncope"],
+  "Neurología": ["Neurología"],
+  "Neumología": ["Neumología"],
+  "Endocrinología y hueso": ["Endocrinología", "Osteoporosis", "Osteoporosis en hombres"],
+  "Dermatología": ["Dermatología"],
+  "Reanimación y urgencias": ["Reanimación", "Urgencias"],
+  "Infectología": ["Infectología", "Sepsis"],
+  "Gastroenterología y hepatología": ["Gastroenterología", "Hepatología"],
+  "Deporte y ejercicio": ["Medicina del Deporte", "Prescripción de ejercicio"],
+  "Reumatología": ["Reumatología"],
+  "Alergia y anafilaxia": ["Alergología", "Anafilaxia"],
+  "Nefrología": ["Nefrología"],
+  "Hematología": ["Hematología"],
+  "Toxicología": ["Toxicología"]
+};
+const SUB_POR_AREA = Object.fromEntries(Object.entries(SUBESPECIALIDADES).flatMap(([s, areas]) => areas.map(a => [a, s])));
+// La subespecialidad de un caso de Medicina Interna («Otros» si su tema no dice el área); "" en lo demás.
+const subespDe = q => q.specialty !== "Medicina Interna" ? "" : SUB_POR_AREA[String(q.topic || "").split("·")[0].trim()] || "Otros";
