@@ -41,8 +41,9 @@ async function exportBackup(){
 
 // Reemplaza S por los datos de una copia (de un archivo o del servidor de sincronización) y refresca la
 // pantalla. Guarda antes lo que había, para poder volver con undoImport().
-async function aplicarRespaldo(d, {avisar = true} = {}){
-  try { localStorage.setItem(KEY_ANTES, JSON.stringify(S)); } catch(e) {}
+// Con sync=true (lo trae sync.js) no se toca la copia para deshacer una importación ni la marca de sync.
+async function aplicarRespaldo(d, {avisar = true, sync = false} = {}){
+  if (!sync) try { localStorage.setItem(KEY_ANTES, JSON.stringify(S)); } catch(e) {}
   const imagenes = d._imagenes && typeof d._imagenes === "object" ? d._imagenes : {}; delete d._imagenes;
   for (const [k, v] of Object.entries(imagenes)) if (/^img:/.test(k) && /^data:image\//.test(v)) await imgSet(k, v);
   S = Object.assign(BLANK(), d); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn(); renderProg();
@@ -51,7 +52,7 @@ async function aplicarRespaldo(d, {avisar = true} = {}){
   // nueva encima de lo que ya hay en el servidor, aunque este respaldo ya viniera con ese progreso contado
   // (duplicación). Al marcar este mismo S como la nueva base, el próximo sync no suma nada de más: si el
   // servidor ya tiene algo más avanzado, gana él; lo de aquí solo cuenta desde ahora en adelante.
-  if (typeof sincMarcaGuardar === "function") sincMarcaGuardar(null);
+  if (!sync && typeof sincMarcaGuardar === "function") sincMarcaGuardar(null, S, false);
   if (avisar) toast("Copia importada ✓");
 }
 function importBackup(file){
@@ -71,7 +72,7 @@ function undoImport(){
   S = Object.assign(BLANK(), prev); espColores(); rebuild(); save(); applyTheme(); refreshChips(); renderDataWarn();
   // Mismo motivo que en aplicarRespaldo(): sin esto, el próximo sync usaría una marca vieja (de la copia
   // que se acaba de deshacer) como base y volvería a sumar este S de más.
-  if (typeof sincMarcaGuardar === "function") sincMarcaGuardar(null);
+  if (typeof sincMarcaGuardar === "function") sincMarcaGuardar(null, S, false);
   try { localStorage.removeItem(KEY_ANTES); } catch(e) {}
   renderProg(); toast("Datos anteriores restaurados ✓");
 }
