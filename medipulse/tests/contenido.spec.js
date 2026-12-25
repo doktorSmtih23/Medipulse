@@ -180,6 +180,11 @@ test("una norma colombiana (resolución) no ofrece «buscar en PubMed»; un art�
   expect(r[1]).toContain("PubMed");
 });
 
+test("todo caso está clasificado por tipo", () => {
+  const sin = todos("casos").filter(q => !["conducta", "diagnostico", "datos", "critica"].includes(q.tipo)).map(donde);
+  expect(sin).toEqual([]);
+});
+
 test("el análisis de cada opción (porOpcion), si está, trae una frase por opción y solo la correcta empieza con «Correcta»", () => {
   const malos = todos("casos").filter(q => q.porOpcion).filter(q => !Array.isArray(q.porOpcion) || q.porOpcion.length !== q.options.length
     || q.porOpcion.some(t => typeof t !== "string" || t.trim().length < 15)
