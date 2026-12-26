@@ -12951,6 +12951,518 @@ MP_CONTENIDO.agregar({
   "No: la meta es más alta: 0,50.",
   "Correcta: ambos factores, al menos 3 días."
  ]
+},
+{
+ "id": "mi-c370",
+ "tipo": "conducta",
+ "topic": "Oncología · Hipercalcemia maligna: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 66 años con carcinoma escamocelular de pulmón. Está somnoliento, estreñido y <span class='hy'>deshidratado</span>. Calcio corregido 15,1 mg/dL y creatinina 1,9 mg/dL. No tiene falla cardíaca. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Furosemida IV y restricción de calcio",
+  "Hidrocortisona IV y calcitonina",
+  "Hemodiálisis urgente",
+  "Solución salina IV y ácido zoledrónico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hipercalcemia grave se trata con hidratación vigorosa inmediata y un bifosfonato IV temprano. La calcitonina puede ayudar en las primeras 48 horas, mientras actúa el bifosfonato.",
+ "pearl": "Si no responde al bifosfonato, la alternativa es el denosumab.",
+ "trap": "Dar un diurético de asa a un paciente deshidratado: empeora el calcio y el riñón.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "Immediate aggressive intravenous hydration with normal saline"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "Early intravenous bisphosphonate administration (most commonly zolendronic acid)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diurético empeora la deshidratación y la lesión renal.",
+  "No: la calcitonina es un complemento y falta hidratar.",
+  "No: antes se hidrata y se inhibe la resorción ósea.",
+  "Correcta: corrige el volumen y frena la salida de calcio del hueso."
+ ]
+},
+{
+ "id": "mi-c371",
+ "tipo": "datos",
+ "topic": "Oncología · Hipercalcemia maligna: corrección por albúmina",
+ "difficulty": "basica",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 59 años con cáncer de mama metastásico, confusa. <span class='hy'>Calcio total 12,6 mg/dL y albúmina 2,0 g/dL</span>. No hay calcio iónico disponible. ¿Cuál es su calcio corregido?",
+ "options": [
+  "11,0 mg/dL",
+  "12,6 mg/dL",
+  "14,2 mg/dL",
+  "15,8 mg/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se suma 0,8 por cada g/dL que le falta a la albúmina para llegar a 4: 12,6 + 0,8 × (4 − 2) = 14,2 mg/dL. Es una hipercalcemia grave, porque llega a 14 o más.",
+ "pearl": "Leve: 10,5 a 11,9. Moderada: 12 a 13,9. Grave: 14 o más.",
+ "trap": "Clasificar la gravedad con el calcio total sin corregirlo.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "In patients with hypoalbuminemia, observed serum calcium must be further increased by 0.8*(4.0 – serum albumin) mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la corrección se suma, no se resta.",
+  "No: es el valor sin corregir.",
+  "Correcta: 12,6 más 1,6.",
+  "No: suma el doble de lo debido."
+ ]
+},
+{
+ "id": "mi-c372",
+ "tipo": "conducta",
+ "topic": "Oncología · Compresión medular: imagen de elección",
+ "difficulty": "residencia",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 71 años con cáncer de próstata y metástasis óseas. Tiene dolor dorsal progresivo de 3 semanas y <span class='hy'>debilidad de ambas piernas</span> desde ayer. Reflejos aumentados. No tiene contraindicación para resonancia. ¿Qué imagen pides?",
+ "options": [
+  "Radiografía de columna dorsal",
+  "Resonancia de columna dorsal",
+  "Resonancia de toda la columna",
+  "Tomografía de columna dorsolumbar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ante la sospecha de compresión medular maligna, tras el examen neurológico se hace resonancia de toda la columna.",
+ "pearl": "La tomografía es la alternativa si no tolera la resonancia, pero rinde menos. La retención urinaria y la anestesia perineal son signos tardíos.",
+ "trap": "Limitar la imagen a la zona donde duele.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Comprehensive neurologic examination followed by total spine MRI is the gold standard"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no muestra la médula ni el espacio epidural.",
+  "No: puede dejar lesiones en otros niveles sin ver.",
+  "Correcta: es el estudio de elección.",
+  "No: es para quien no puede hacerse la resonancia."
+ ]
+},
+{
+ "id": "mi-c373",
+ "tipo": "conducta",
+ "topic": "Oncología · Compresión medular: tratamiento inmediato",
+ "difficulty": "residencia",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 58 años con cáncer de mama. La resonancia muestra una <span class='hy'>metástasis en T8 que comprime la médula</span>. Camina con dificultad desde hace 24 horas y el dolor es intenso. Además del analgésico opioide, ¿qué haces ahora?",
+ "options": [
+  "Quimioterapia y control en 1 semana",
+  "Dexametasona IV y valoración urgente para cirugía o radioterapia",
+  "Radioterapia programada, sin corticosteroide, para no alterar la imagen",
+  "Ácido zoledrónico y corsé"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se inicia dexametasona, 10 mg IV y luego 4 mg cada 6 horas. Al mismo tiempo se consulta de urgencia a neurocirugía y a radioterapia.",
+ "pearl": "Si no es candidata a cirugía, se ofrece radioterapia estereotáctica paliativa.",
+ "trap": "Esperar al déficit completo: la lesión vascular de la médula puede ser irreversible.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Opiate pain control and dexamethasone 10 mg IV loading dose followed by 4 mg every 6 h are initiated along with urgent neurosurgical and radiation oncology consultation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no descomprime a tiempo.",
+  "Correcta: reduce el edema y define la descompresión.",
+  "No: omitir la dexametasona deja el edema sin tratar.",
+  "No: no resuelve la compresión."
+ ]
+},
+{
+ "id": "mi-c374",
+ "tipo": "conducta",
+ "topic": "Oncología · Síndrome de vena cava superior con estridor",
+ "difficulty": "dificil",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 62 años con masa mediastinal. Tiene edema de cara y cuello, venas dilatadas en el tórax y, desde hoy, <span class='hy'>estridor y confusión</span>. La tomografía muestra obstrucción casi completa de la vena cava superior por compresión. Ya tiene la cabecera elevada y la vía aérea vigilada. ¿Qué lo alivia más rápido?",
+ "options": [
+  "Furosemida IV en dosis altas",
+  "Radioterapia fraccionada",
+  "Biopsia y quimioterapia al tener el resultado",
+  "Stent venoso urgente"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estridor, la alteración mental o el compromiso hemodinámico obligan a restablecer el flujo de urgencia, con stent, trombólisis o trombectomía.",
+ "pearl": "El tratamiento definitivo es reducir el tumor, por lo que oncología clínica y radioterapia deben valorarlo pronto.",
+ "trap": "Usar diuréticos como tratamiento principal: su uso debe ser mínimo.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Urgent thrombolysis, thrombectomy, or placement of a venous stent may alleviate stridor, altered mental status, and hemody- namic compromise"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el uso de diuréticos debe ser mínimo.",
+  "No: ayuda a reducir el tumor, pero tarda en aliviar.",
+  "No: es necesaria, pero no resuelve la urgencia.",
+  "Correcta: restablece el flujo de inmediato."
+ ]
+},
+{
+ "id": "mi-c375",
+ "tipo": "conducta",
+ "topic": "Oncología · Masa cerebral y sospecha de linfoma",
+ "difficulty": "avanzada",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 64 años con cefalea leve y cambios de conducta de 3 semanas. La resonancia muestra una masa periventricular homogénea que <span class='hy'>sugiere linfoma primario</span>. Está alerta, sin signos de herniación ni desviación de la línea media. ¿Qué conducta evita perder el diagnóstico?",
+ "options": [
+  "Iniciar dexametasona y programar la biopsia",
+  "Hacer punción lumbar antes de cualquier imagen",
+  "No dar dexametasona hasta tomar la biopsia",
+  "Iniciar radioterapia sin biopsia"
+ ],
+ "correct": 2,
+ "whyCorrect": "El corticosteroide puede reducir el linfoma y dejar una biopsia sin valor diagnóstico. En una paciente estable se espera a tomar la muestra.",
+ "pearl": "En otros tumores con edema cerebral, la dexametasona sí es parte del manejo inicial.",
+ "trap": "Dar dexametasona por reflejo a toda masa cerebral.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Dexamethasone dosing as above is recommended except when lymphoma is suspected because this can compromise the diagnostic biopsy by shrinking the mass"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede reducir la masa y alterar la biopsia.",
+  "No: con hipertensión intracraneal hay riesgo de herniación.",
+  "Correcta: está estable y se protege la muestra.",
+  "No: falta la confirmación del tejido."
+ ]
+},
+{
+ "id": "mi-c376",
+ "tipo": "conducta",
+ "topic": "Oncología · Embolia pulmonar masiva con alto riesgo de sangrado",
+ "difficulty": "dificil",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 60 años con glioblastoma y <span class='hy'>hemorragia intracraneal hace 10 días</span>. Presenta disnea súbita, PA 74/40 mmHg y saturación de 84 %. La angiotomografía muestra embolia en ambas arterias pulmonares principales. El centro tiene hemodinamia disponible. ¿Qué tratamiento de reperfusión eliges?",
+ "options": [
+  "Alteplasa IV en dosis plena",
+  "Trombectomía por catéter",
+  "Apixabán en dosis de carga",
+  "Filtro de vena cava como única medida"
+ ],
+ "correct": 1,
+ "whyCorrect": "La embolia masiva con inestabilidad exige reperfusión. Con alto riesgo de sangrado, se prefiere la trombectomía por catéter a la trombólisis sistémica.",
+ "pearl": "El dímero D no ayuda en el paciente con cáncer, porque suele estar alto.",
+ "trap": "Dar trombólisis por la inestabilidad sin revisar el riesgo de sangrado.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Systemic thrombolysis is indicated for massive PE with hemo- dynamic compromise except in patients with a high risk of bleeding for whom catheter- assisted thrombectomy is indicated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el sangrado intracraneal reciente la contraindica.",
+  "Correcta: reperfunde sin trombólisis sistémica.",
+  "No: no reperfunde a tiempo a un paciente en choque.",
+  "No: no trata la obstrucción que causa el choque."
+ ]
+},
+{
+ "id": "mi-c377",
+ "tipo": "conducta",
+ "topic": "Oncología · Inmunoterapia: diarrea por colitis",
+ "difficulty": "residencia",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 55 años con melanoma tratada con ipilimumab y nivolumab, última dosis hace 2 semanas. Tiene <span class='hy'>9 deposiciones líquidas al día</span> con moco y dolor abdominal. Coprocultivo y prueba de C. difficile negativos; la colonoscopia muestra colitis difusa. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Loperamida y seguir la inmunoterapia",
+  "Vancomicina oral por 10 días",
+  "Mesalazina oral",
+  "Prednisolona, 1 a 2 mg/kg al día"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es una colitis inmunomediada. La primera línea de casi todos los efectos inmunomediados es un glucocorticoide en dosis alta, 1 a 2 mg/kg al día.",
+ "pearl": "Estos efectos son más frecuentes entre las semanas 12 y 16, pero pueden aparecer con la primera dosis o meses después de terminar.",
+ "trap": "Tratarla como la diarrea habitual de la quimioterapia.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "First-line therapy for all irAEs is high-dose glucocorticoids (1-2 mg/kg), either oral or parenteral as clinically indicated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: enmascara el cuadro y deja activa la causa.",
+  "No: la prueba de C. difficile es negativa.",
+  "No: no es la primera línea en la colitis inmunomediada.",
+  "Correcta: frena la respuesta inmune."
+ ]
+},
+{
+ "id": "mi-c378",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Inmunoterapia: cefalea, fatiga e hipotensión",
+ "difficulty": "dificil",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 63 años con melanoma, 10 semanas después de iniciar ipilimumab. Tiene cefalea, fatiga intensa y PA 86/50 mmHg. Sodio 126 mEq/L, potasio 4,3 mEq/L, <span class='hy'>TSH 0,1 mUI/L con T4 libre baja</span>, cortisol matutino muy bajo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Hipofisitis inmunomediada",
+  "Tiroiditis en fase de tirotoxicosis",
+  "Insuficiencia suprarrenal primaria",
+  "Hipotiroidismo primario"
+ ],
+ "correct": 0,
+ "whyCorrect": "La TSH baja con T4 baja indica una falla central. Junto con el cortisol bajo y la cefalea, corresponde a hipofisitis por el inhibidor de punto de control.",
+ "pearl": "La crisis suprarrenal, con hipotensión e hiponatremia, necesita tratamiento de inmediato.",
+ "trap": "Atribuir la fatiga y la cefalea al cáncer.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Subtherapeutic TSH levels with concomitant low thyroid func- tion tests in the absence of supplementation can corroborate the diagnosis"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Adrenal crisis- driven hypotension and hyponatremia require emer- gent intervention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay falla de los ejes tiroideo y suprarrenal.",
+  "No: la T4 libre estaría alta.",
+  "No: no explica la falla tiroidea central y el potasio suele subir.",
+  "No: la TSH estaría alta."
+ ]
+},
+{
+ "id": "mi-c379",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Inmunoterapia: bloqueo auriculoventricular",
+ "difficulty": "avanzada",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 68 años con cáncer de pulmón, 4 semanas después de la segunda dosis de pembrolizumab. Tiene disnea y síncope. El ECG muestra <span class='hy'>bloqueo auriculoventricular completo</span> y la troponina está muy elevada. Las coronarias son normales y no ha recibido antraciclinas ni radioterapia. ¿Cuál es la causa más probable?",
+ "options": [
+  "Miocardiopatía por quimioterapia",
+  "Metástasis pericárdica con taponamiento",
+  "Miocarditis por inhibidor de punto de control",
+  "Infarto por embolia coronaria"
+ ],
+ "correct": 2,
+ "whyCorrect": "La miocarditis inmunomediada ocurre en menos del 1 %, pero puede causar falla cardíaca, taquicardia ventricular o bloqueo completo. Se inicia glucocorticoide en dosis alta de inmediato.",
+ "pearl": "La miositis puede cursar también con troponina elevada: mide creatina-cinasa.",
+ "trap": "Descartar la inmunoterapia porque la paciente solo recibió dos dosis.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Occurs in <1% but can present with decompensated heart failure or with highly morbid arrhythmias, including ventricular tachycardia or complete atrioventricular block"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no recibió antraciclinas ni radioterapia.",
+  "No: no explica el bloqueo completo con troponina tan alta.",
+  "Correcta: es rara y potencialmente mortal.",
+  "No: las coronarias son normales."
+ ]
+},
+{
+ "id": "mi-c380",
+ "tipo": "conducta",
+ "topic": "Oncología · Terapia CAR-T: confusión y afasia",
+ "difficulty": "avanzada",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 57 años con linfoma, 9 días después de recibir células CAR-T. Está <span class='hy'>somnoliento, con afasia y temblor</span>, y acaba de convulsionar. No tiene fiebre ni hipotensión. Tomografía, glucemia y electrolitos normales. Ya se controló la convulsión. ¿Qué tratamiento dirigido indicas?",
+ "options": [
+  "Tocilizumab",
+  "Dexametasona IV",
+  "Inmunoglobulina IV",
+  "Rituximab"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es el síndrome de neurotoxicidad asociado a células inmunitarias. Los casos graves se tratan con corticosteroide IV en dosis alta.",
+ "pearl": "Puede aparecer hasta 12 semanas después de la infusión, por lo que la primera consulta puede ser en urgencias.",
+ "trap": "Usar tocilizumab: no sirve para prevenir ni tratar la neurotoxicidad.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "high- dose IV corticosteroids are given for severe ICANS"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Tocilizumab is not effective in preventing or managing neurotoxicity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata la liberación de citocinas, no la neurotoxicidad.",
+  "Correcta: es el tratamiento de la forma grave.",
+  "No: no es el tratamiento de esta complicación.",
+  "No: no es el tratamiento de esta complicación."
+ ]
+},
+{
+ "id": "mi-c381",
+ "tipo": "conducta",
+ "topic": "Oncología · Terapia CAR-T: fiebre e hipotensión",
+ "difficulty": "avanzada",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 49 años, 2 días después de recibir células CAR-T. T 39,6 °C, PA 80/44 mmHg <span class='hy'>pese a líquidos, oxígeno y vasopresor</span>. Ferritina y proteína C reactiva muy altas. Está orientada. Ya recibe antibiótico empírico y los cultivos son negativos. ¿Qué agregas primero?",
+ "options": [
+  "Infliximab",
+  "Micofenolato",
+  "Globulina antitimocítica",
+  "Tocilizumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es un síndrome de liberación de citocinas que no cede con soporte. Se indica tocilizumab, que bloquea la interleucina 6, y luego corticosteroide si se necesita.",
+ "pearl": "Se parece a la sepsis: se cubre con antibiótico mientras se descarta.",
+ "trap": "Seguir solo con soporte cuando ya fracasó.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "If supportive care measures are insufficient, patients first receive to- cilizumab, then corticosteroids, concurrently or sequentially"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
+  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
+  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
+  "Correcta: bloquea la vía principal del síndrome."
+ ]
+},
+{
+ "id": "mi-c382",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Encefalopatía durante terapia antiangiogénica",
+ "difficulty": "dificil",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 61 años con cáncer de colon tratada con <span class='hy'>bevacizumab</span>. Presenta cefalea, visión borrosa, confusión y una convulsión. PA 208/118 mmHg. La tomografía no muestra hemorragia. La resonancia muestra <span class='hy'>edema parietooccipital bilateral</span> en T2. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Encefalopatía posterior reversible",
+  "Metástasis cerebrales múltiples",
+  "Trombosis de senos venosos",
+  "Encefalitis herpética"
+ ],
+ "correct": 0,
+ "whyCorrect": "El edema vasogénico parietooccipital bilateral en una paciente con antiangiogénico e hipertensión es típico del síndrome de encefalopatía posterior reversible.",
+ "pearl": "No tiene un tratamiento específico: el manejo es de soporte, con control de la presión.",
+ "trap": "Quedarse con la tomografía normal y no pedir la resonancia.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "an MRI should be obtained to evaluate for vasogenic edema in the parieto- occipital region bilaterally on T2- weighted images, which is diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el fármaco, la presión y la imagen coinciden.",
+  "No: se verían lesiones focales, no edema bilateral simétrico.",
+  "No: suele causar infartos o hemorragias de distribución venosa.",
+  "No: afecta sobre todo los lóbulos temporales."
+ ]
+},
+{
+ "id": "mi-c383",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Disnea después de radioterapia torácica",
+ "difficulty": "residencia",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 67 años que <span class='hy'>terminó radioterapia por cáncer de pulmón hace 7 semanas</span>. Tiene tos seca, disnea y T 37,8 °C. No recibió inmunoterapia. Cultivos y panel viral negativos; la angiotomografía descarta embolia y muestra <span class='hy'>opacidades limitadas al campo irradiado</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Neumonía bacteriana",
+  "Linfangitis carcinomatosa",
+  "Edema pulmonar cardiogénico",
+  "Neumonitis por radiación"
+ ],
+ "correct": 3,
+ "whyCorrect": "Aparece entre 3 y 12 semanas después de terminar la radioterapia, con tos seca, disnea y febrícula. Es un diagnóstico de exclusión.",
+ "pearl": "Se trata con corticosteroide en descenso lento y oxígeno si lo necesita.",
+ "trap": "Formular varios antibióticos sin mirar la fecha ni el campo de la radioterapia.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 4",
+   "texto": "Radiation pneumonitis is a diagnosis of exclusion that typically presents 3- 12 wks after completion of radiotherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los estudios son negativos y el patrón sigue el campo irradiado.",
+  "No: no se limita al campo de radiación.",
+  "No: no respeta los bordes del campo irradiado.",
+  "Correcta: coinciden el tiempo, la clínica y la imagen."
+ ]
+},
+{
+ "id": "mi-c384",
+ "tipo": "datos",
+ "topic": "Oncología · Dolor por cáncer: dosis de rescate",
+ "difficulty": "avanzada",
+ "src": "ca_urgonco22",
+ "vignette": "Hombre de 52 años con cáncer de páncreas que toma <span class='hy'>morfina oral, 120 mg al día</span>. Consulta por una crisis de dolor intenso. Función renal normal. Equivalencia: 10 mg IV de morfina equivalen a 30 mg orales. ¿Cuál es la dosis inicial de rescate de morfina IV?",
+ "options": [
+  "1 mg",
+  "4 mg",
+  "12 mg",
+  "40 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los 120 mg orales equivalen a 40 mg IV al día. El rescate inicial es el 10 % de la dosis diaria total: 4 mg IV.",
+ "pearl": "En el adulto mayor se usa el 5 %. Si el dolor sigue, la dosis IV se puede repetir a los 15 minutos.",
+ "trap": "Calcular el 10 % sobre la dosis oral y darlo por vía IV: serían 12 mg, el triple.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, manejo del dolor",
+   "texto": "Optimal initial breakthrough dosing for adults is 10% of the total daily opiate dose (5% in the elderly)"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 6",
+   "texto": "Morphine 10 mg 30 mg"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una dosis insuficiente.",
+  "Correcta: es el 10 % de 40 mg IV.",
+  "No: olvida convertir de oral a IV.",
+  "No: es la dosis equivalente de todo el día."
+ ]
+},
+{
+ "id": "mi-c385",
+ "tipo": "conducta",
+ "topic": "Oncología · Dolor por cáncer: depresión respiratoria por opioide",
+ "difficulty": "dificil",
+ "src": "ca_urgonco22",
+ "vignette": "Mujer de 70 años con metástasis óseas y uso crónico de morfina. Tras un aumento de dosis está somnolienta, <span class='hy'>con FR 6 rpm</span> y saturación de 87 %, con pulso firme. Ya recibe oxígeno y ventilación asistida. ¿Cómo administras la naloxona?",
+ "options": [
+  "2 mg IV en bolo, repetidos cada 2 minutos",
+  "0,4 mg IV en bolo único",
+  "0,04 mg IV cada 5 minutos, hasta que respire bien",
+  "No darla, por el riesgo de dolor"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se diluyen 0,4 mg en 10 mL de solución salina y se da 1 mL, es decir 0,04 mg, cada 5 minutos. La meta es recuperar la respiración sin quitar toda la analgesia.",
+ "pearl": "Revisa la función renal: la morfina se evita en la lesión renal aguda.",
+ "trap": "Revertir por completo el opioide y provocar una crisis de dolor incontrolable.",
+ "cita": [
+  {
+   "donde": "Oncologic emergencies and urgencies, manejo del dolor",
+   "texto": "1 mL of low- dose nalox- one (0.4 mg naloxone in 10 mL normal saline) is admin- istered every 5 minutes until a satisfactory respiratory rate is restored"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede provocar un dolor grave e incontrolable.",
+  "No: es diez veces la dosis inicial recomendada en este contexto.",
+  "Correcta: es la titulación con dosis bajas.",
+  "No: la depresión respiratoria amenaza la vida."
+ ]
 }
 ],
   "fichas": [

@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ca_urgonco22", t:"Oncologic emergencies and urgencies: A comprehensive review", r:"CA Cancer J Clin, 2022;72(6):570-593", y:2022, k:"review", u:"https://doi.org/10.3322/caac.21727"},
   {id:"ajog_iso26", t:"Surgical site infections after cesarean delivery", r:"Am J Obstet Gynecol, enero de 2026:S524", y:2026, k:"review", u:"https://doi.org/10.1016/j.ajog.2025.08.008"},
   {id:"rcog_sepsis25", t:"Identification and Management of Maternal Sepsis During and Following Pregnancy (RCOG Green-top Guideline No. 64)", r:"BJOG, 2025;132:e61-e85", y:2025, k:"guideline", u:"https://doi.org/10.1111/1471-0528.18009"},
   {id:"udea_gin24", t:"Memorias del XXXII Curso de actualización en Ginecología y Obstetricia 2024", r:"Universidad de Antioquia, Facultad de Medicina, 2024", y:2024, k:"book"},
