@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"udea_mi25", t:"Memorias del XXV Curso de actualización en Medicina Interna 2025", r:"Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},
   {id:"udea_gin25", t:"Memorias del XXXIII Curso de actualización en Ginecología y Obstetricia 2025", r:"Universidad de Antioquia, Facultad de Medicina, 2025 (ISSN 2981-7234)", y:2025, k:"book"},
   {id:"ca_urgonco22", t:"Oncologic emergencies and urgencies: A comprehensive review", r:"CA Cancer J Clin, 2022;72(6):570-593", y:2022, k:"review", u:"https://doi.org/10.3322/caac.21727"},
   {id:"ajog_iso26", t:"Surgical site infections after cesarean delivery", r:"Am J Obstet Gynecol, enero de 2026:S524", y:2026, k:"review", u:"https://doi.org/10.1016/j.ajog.2025.08.008"},

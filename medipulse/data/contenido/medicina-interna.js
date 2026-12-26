@@ -13463,6 +13463,1479 @@ MP_CONTENIDO.agregar({
   "Correcta: es la titulación con dosis bajas.",
   "No: la depresión respiratoria amenaza la vida."
  ]
+},
+{
+ "id": "mi-c386",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome hepatorrenal: tratamiento de elección",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 58 años con cirrosis y ascitis. La creatinina pasó de 0,9 a 2,4 mg/dL en cinco días. Se suspendió el diurético y recibió albúmina por 48 horas, <span class='hy'>sin mejoría</span>. El sedimento urinario y la ecografía renal son normales. No tiene edema pulmonar ni isquemia. ¿Qué tratamiento eliges?",
+ "options": [
+  "Terlipresina más albúmina",
+  "Midodrina más octreotide",
+  "Furosemida en infusión",
+  "Cristaloides por 48 horas más"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es un síndrome hepatorrenal: no respondió a la expansión de volumen y no hay daño estructural. Se trata con un vasoconstrictor más albúmina, y la terlipresina es la primera línea.",
+ "pearl": "La norepinefrina es la alternativa, pero requiere cuidado intensivo.",
+ "trap": "Seguir dando volumen después de 48 horas sin respuesta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "La terlipresina, un análogo de la vasopresina, se considera como primera línea de tratamiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera línea.",
+  "No: su efecto es débil y revierte menos casos.",
+  "No: empeora la perfusión renal.",
+  "No: ya hubo expansión suficiente sin respuesta."
+ ]
+},
+{
+ "id": "mi-c387",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome hepatorrenal: disnea durante el tratamiento",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 61 años con cirrosis y síndrome hepatorrenal, en su tercer día de terlipresina con albúmina. Desde anoche tiene <span class='hy'>disnea, crépitos en ambos pulmones y saturación de 84 %</span>. No tiene fiebre. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Embolia pulmonar",
+  "Hemorragia alveolar",
+  "Neumonía por aspiración",
+  "Edema pulmonar por sobrecarga"
+ ],
+ "correct": 3,
+ "whyCorrect": "La terlipresina junto con albúmina aumenta el riesgo de insuficiencia respiratoria por edema pulmonar. Por eso se vigila de cerca la sobrecarga de volumen.",
+ "pearl": "Hay que usarla con precaución en quien ya está sobrecargado.",
+ "trap": "Seguir con albúmina a la misma dosis sin reevaluar el volumen.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "usado de forma concomitante con albúmina ha mostrado una mayor incidencia de insuficiencia respiratoria secundaria a edema pulmonar"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica los crépitos bilaterales.",
+  "No: no hay hemoptisis ni causa que la sugiera.",
+  "No: no hay fiebre ni un evento de aspiración.",
+  "Correcta: es una complicación conocida de esta combinación."
+ ]
+},
+{
+ "id": "mi-c388",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Síndrome hepatorrenal: cilindros granulosos",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 63 años con cirrosis descompensada, que estuvo en choque séptico hace tres días. La creatinina sigue subiendo a pesar de reponer volumen. El sedimento muestra <span class='hy'>cilindros granulosos y células epiteliales tubulares</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Azoemia prerrenal",
+  "Necrosis tubular aguda",
+  "Síndrome hepatorrenal",
+  "Glomerulonefritis aguda"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los cilindros granulosos y las células tubulares sugieren necrosis tubular. El antecedente de choque y la falta de respuesta al volumen lo apoyan.",
+ "pearl": "En el síndrome hepatorrenal no hay daño estructural evidente en el riñón.",
+ "trap": "Llamar hepatorrenal a toda falla renal en cirrosis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "la presencia de cilindros granulosos y células epiteliales tubulares son altamente sugestivos de NTA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: debía mejorar con volumen y el sedimento sería blando.",
+  "Correcta: el sedimento muestra daño tubular.",
+  "No: exige descartar daño estructural.",
+  "No: daría eritrocitos dismórficos o cilindros hemáticos."
+ ]
+},
+{
+ "id": "mi-c389",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome hepatorrenal: sodio urinario",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Un paciente con cirrosis y ascitis tiene lesión renal aguda. La fracción excretada de sodio es de 0,6 %. ¿Por qué ese valor <span class='hy'>no basta para descartar necrosis tubular</span>?",
+ "options": [
+  "El lactato altera la medición del sodio",
+  "La bilirrubina eleva el sodio urinario",
+  "La cirrosis aumenta la avidez por sodio",
+  "La sarcopenia reduce el sodio filtrado"
+ ],
+ "correct": 2,
+ "whyCorrect": "La activación neurohumoral de la cirrosis hace que el riñón retenga mucho sodio. Por eso el corte de 1 % es poco confiable y se propone uno menor de 0,1 %.",
+ "pearl": "El valor se interpreta siempre junto con el contexto clínico y el sedimento.",
+ "trap": "Aplicar el corte de 1 % a un paciente con ascitis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "tienen una mayor avidez por sodio derivado de la activación neurohumoral, lo que hace poco confiable este punto de corte"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la limitación descrita.",
+  "No: la bilirrubina interfiere con la creatinina.",
+  "Correcta: baja la excreción aun con daño tubular.",
+  "No: la sarcopenia reduce la creatinina."
+ ]
+},
+{
+ "id": "mi-c390",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome hepatorrenal: cuándo suspender el vasoconstrictor",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 55 años con síndrome hepatorrenal que recibe terlipresina más albúmina. Lleva <span class='hy'>72 horas con la dosis máxima tolerada</span> y la creatinina sigue en 3,6 mg/dL, sin ningún descenso. ¿Qué haces con el vasoconstrictor?",
+ "options": [
+  "Suspenderlo",
+  "Continuarlo hasta el día 14",
+  "Bajar la dosis a la mitad",
+  "Continuarlo hasta el día 21"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la creatinina no mejora tras 48 a 72 horas con la dosis máxima tolerada, el tratamiento se suspende. Seguir solo expone a isquemia y edema pulmonar.",
+ "pearl": "Aun con respuesta, la duración total es de hasta 14 días.",
+ "trap": "Completar 14 días en alguien que no respondió.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "No mejoría en la creatinina sérica después de 48 h -72 h a dosis máxima tolerada."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple el criterio de suspensión.",
+  "No: ese es el máximo para quien responde.",
+  "No: no hay beneficio que mantener.",
+  "No: supera incluso la duración máxima."
+ ]
+},
+{
+ "id": "mi-c391",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome hepatorrenal: creatinina engañosa",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 66 años con cirrosis avanzada y <span class='hy'>pérdida marcada de masa muscular</span>. La creatinina es de 0,8 mg/dL. Quieres estimar mejor su filtración glomerular. ¿Qué marcador es más confiable en él?",
+ "options": [
+  "Nitrógeno ureico",
+  "Sodio urinario",
+  "Relación urea y creatinina",
+  "Cistatina C"
+ ],
+ "correct": 3,
+ "whyCorrect": "La sarcopenia y la menor síntesis de creatina bajan la creatinina y hacen parecer mejor la función renal. La cistatina C no depende de la función hepática de base.",
+ "pearl": "El nitrógeno ureico también es bajo en la hepatopatía, porque el hígado produce menos urea.",
+ "trap": "Tomar una creatinina normal como prueba de un riñón sano.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
+   "texto": "ha surgido como un marcador más confiable para estimar la tasa de filtración glomerular"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hígado enfermo produce menos urea.",
+  "No: no estima la filtración glomerular.",
+  "No: ambos valores están alterados en cirrosis.",
+  "Correcta: no depende de la función hepática."
+ ]
+},
+{
+ "id": "mi-c392",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leptospirosis: forma grave",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Un trabajador de matadero de 34 años lleva 8 días con fiebre y <span class='hy'>dolor intenso en las pantorrillas</span>. Tiene ojos rojos sin secreción e ictericia. Bilirrubina total 28 mg/dL, ALT 110 U/L, creatinina 3,8 mg/dL, potasio 3,0 mEq/L y CPK elevada. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Hepatitis A fulminante",
+  "Leptospirosis",
+  "Fiebre amarilla",
+  "Dengue grave"
+ ],
+ "correct": 1,
+ "whyCorrect": "La exposición a animales, el dolor de pantorrillas y la inyección conjuntival orientan a leptospirosis. La bilirrubina muy alta con transaminasas poco elevadas y la falla renal con potasio bajo son propias de su forma grave.",
+ "pearl": "La forma con ictericia y falla renal se llama síndrome de Weil.",
+ "trap": "Atribuir la ictericia a hepatitis viral sin mirar que las transaminasas casi no suben.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "elevación exagerada de las bilirrubinas (40- 80 mg/dl) y lesión renal aguda no oligúrica, hipocalémica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: daría transaminasas muy altas.",
+  "Correcta: reúne exposición, clínica y laboratorio típicos.",
+  "No: las transaminasas suelen subir de forma progresiva.",
+  "No: no explica el potasio bajo ni esta bilirrubina."
+ ]
+},
+{
+ "id": "mi-c393",
+ "tipo": "conducta",
+ "topic": "Infectología · Leptospirosis: tratamiento de la forma grave",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer agricultora de 41 años con sospecha de leptospirosis. Tiene <span class='hy'>ictericia, creatinina de 3,1 mg/dL</span> y confusión leve. No es alérgica a medicamentos. ¿Qué antibiótico inicias?",
+ "options": [
+  "Azitromicina oral por 3 días",
+  "Amoxicilina oral por 7 días",
+  "Ceftriaxona intravenosa por 7 días",
+  "Doxiciclina oral por 10 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "La enfermedad grave se trata por vía intravenosa durante 7 días con penicilina G, ampicilina, ceftriaxona o cefotaxima, junto con soporte.",
+ "pearl": "Los esquemas orales se reservan para los casos leves.",
+ "trap": "Usar un esquema oral de caso leve en alguien con falla de órganos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "ceftriaxona o cefotaxime (1 gramo al día) IV por 7 días"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una opción para casos leves.",
+  "No: es una opción para casos leves.",
+  "Correcta: es una opción intravenosa para la forma grave.",
+  "No: es una opción para casos leves."
+ ]
+},
+{
+ "id": "mi-c394",
+ "tipo": "conducta",
+ "topic": "Infectología · Leptospirosis: serología temprana negativa",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 29 años que limpió un sótano inundado con ratas. Consulta en el <span class='hy'>tercer día de fiebre</span>, con mialgias en pantorrillas e inyección conjuntival. La serología para leptospira es negativa. ¿Cómo procedes?",
+ "options": [
+  "Tratar y repetir la serología",
+  "Descartar leptospirosis por el resultado",
+  "Esperar el cultivo para tratar",
+  "Repetir la serología y tratar si es positiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la primera semana la serología suele ser negativa porque aún no hay anticuerpos. La sospecha clínica basta para iniciar el antibiótico, y la prueba se repite entre 7 y 14 días desde el inicio.",
+ "pearl": "En esa primera semana sirve más la PCR en sangre.",
+ "trap": "Descartar la enfermedad con una serología tomada demasiado pronto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "la sospecha clínica por sí sola puede ser suficiente para el inicio del tratamiento antibiótico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "la mayoría de las pruebas serológicas no son útiles para diagnosticar la infección en la primera semana"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la sospecha es alta y la prueba fue temprana.",
+  "No: un resultado temprano no la descarta.",
+  "No: el cultivo puede tardar hasta 3 meses.",
+  "No: retrasa el tratamiento sin necesidad."
+ ]
+},
+{
+ "id": "mi-c395",
+ "tipo": "datos",
+ "topic": "Infectología · Leptospirosis: criterio serológico",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Un paciente con sospecha de leptospirosis tiene una prueba de aglutinación microscópica con <span class='hy'>título de 1:200 en la fase aguda</span>. ¿Qué resultado en la muestra de dos semanas después confirma el diagnóstico?",
+ "options": [
+  "1:200",
+  "1:300",
+  "1:400",
+  "1:800"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico exige que el título aumente 4 veces entre la fase aguda y la convaleciente. También confirma un solo título de 1:800 o más.",
+ "pearl": "Un título aislado de 1:200 sugiere la infección, pero no la confirma.",
+ "trap": "Dar por confirmado el caso con un título bajo aislado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "aumento de 4 veces los títulos entre la fase aguda y convaleciente o con un solo resultado con títulos mayores o iguales a 1:800"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el título no cambió.",
+  "No: aumentó menos de 4 veces.",
+  "No: solo se duplicó.",
+  "Correcta: aumentó 4 veces."
+ ]
+},
+{
+ "id": "mi-c396",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leptospirosis: hemoptisis",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 38 años con leptospirosis confirmada por serología. Al sexto día tiene tos con sangre, saturación de 82 % y <span class='hy'>consolidaciones alveolares en ambos pulmones</span>. La hemoglobina bajó de 13,8 a 10,9 g/dL. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Neumonía bacteriana agregada",
+  "Tromboembolia pulmonar",
+  "Hemorragia pulmonar grave",
+  "Edema por miocarditis"
+ ],
+ "correct": 2,
+ "whyCorrect": "La leptospirosis puede causar hemorragia alveolar, con o sin ictericia. Se diagnostica por hemoptisis, hipoxemia, caída de hemoglobina o consolidaciones sin otra explicación.",
+ "pearl": "Su mortalidad puede llegar a 70 %, así que requiere soporte temprano.",
+ "trap": "Tratarla como una neumonía común y no notar la caída de la hemoglobina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "hemoptisis, hipoxemia arterial, caída de la hemoglobina (por lo menos 10 % en relación con el valor previo) o consolidaciones alveolares"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la caída de la hemoglobina.",
+  "No: no da consolidaciones bilaterales difusas.",
+  "Correcta: reúne todos los criterios.",
+  "No: no explica el sangrado ni la anemia."
+ ]
+},
+{
+ "id": "mi-c397",
+ "tipo": "conducta",
+ "topic": "Infectología · Rickettsiosis: sospecha clínica",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 26 años que trabaja en una finca de Urabá, donde lo picó una garrapata. Lleva 5 días con fiebre y cefalea. Hoy aparecieron <span class='hy'>manchas y petequias en muñecas y tobillos</span>. Las plaquetas están en 88.000/µL. ¿Qué haces?",
+ "options": [
+  "Pedir serología y tratar si es positiva",
+  "Iniciar doxiciclina de inmediato",
+  "Iniciar ceftriaxona y observar",
+  "Dar soporte y repetir plaquetas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Fiebre, cefalea y erupción que empieza en muñecas y tobillos tras una picadura de garrapata indican rickettsiosis. La doxiciclina se inicia por sospecha, porque el retraso aumenta la mortalidad.",
+ "pearl": "Se da 100 mg cada 12 horas hasta 3 días después de ceder la fiebre, con un mínimo de 5 a 7 días.",
+ "trap": "Esperar la confirmación serológica para empezar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "ante la sospecha clínica se debe iniciar tratamiento empírico oportunamente, incluso sin esperar confirmación serológica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esperar aumenta la mortalidad.",
+  "Correcta: es el tratamiento de elección y es urgente.",
+  "No: no es el tratamiento de elección.",
+  "No: deja sin tratar una infección letal."
+ ]
+},
+{
+ "id": "mi-c398",
+ "tipo": "datos",
+ "topic": "Infectología · Rickettsiosis: evolución de la erupción",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Atiendes a una paciente con fiebre, cefalea y sospecha de <span class='hy'>fiebre manchada por rickettsia</span>. ¿Cuál es la evolución más típica de la erupción?",
+ "options": [
+  "Tronco, luego extremidades",
+  "Cara, luego tronco y pies",
+  "Palmas y plantas, luego cara",
+  "Muñecas y tobillos, luego tronco"
+ ],
+ "correct": 3,
+ "whyCorrect": "La erupción suele aparecer entre el tercer y el quinto día. Empieza en muñecas y tobillos, se extiende al tronco y puede volverse petequial.",
+ "pearl": "El compromiso de palmas y plantas es típico de una fase más avanzada.",
+ "trap": "Descartar la enfermedad porque las palmas todavía están sanas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "usualmente inician a nivel de tobillos y muñecas y se extienden al tronco"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la extensión es la contraria.",
+  "No: no es el patrón descrito.",
+  "No: palmas y plantas se afectan más tarde.",
+  "Correcta: es el patrón centrípeto clásico."
+ ]
+},
+{
+ "id": "mi-c399",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre amarilla: periodo de intoxicación",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 24 años, no vacunado, que volvió de una zona selvática del Putumayo. Tuvo 3 días de fiebre y mialgias, <span class='hy'>mejoró un día y recayó</span> con ictericia, hematemesis y oliguria. La frecuencia cardíaca es de 62 lpm con 39,2 °C. La AST es mayor que la ALT. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Fiebre amarilla",
+  "Leptospirosis",
+  "Malaria por P. vivax",
+  "Hepatitis A"
+ ],
+ "correct": 0,
+ "whyCorrect": "El curso en tres etapas, con mejoría breve y recaída con ictericia y sangrado, es típico. También orientan la bradicardia relativa y la AST mayor que la ALT.",
+ "pearl": "Se confirma con RT-PCR en suero u orina en los primeros 10 días.",
+ "trap": "Tomar la mejoría inicial como curación.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "el paciente puede entrar en periodo de remisión hasta 48 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "bradicardia relativa (signo de Faget)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne exposición, curso bifásico y signo de Faget.",
+  "No: suele dar transaminasas poco elevadas.",
+  "No: no explica este curso ni el sangrado.",
+  "No: no da remisión con recaída hemorrágica."
+ ]
+},
+{
+ "id": "mi-c400",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre amarilla: confirmación en la primera semana",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 31 años con sospecha de fiebre amarilla. Consulta en el <span class='hy'>cuarto día de síntomas</span>. ¿Qué prueba tiene más valor para confirmarla hoy?",
+ "options": [
+  "IgM por ELISA",
+  "IgG en muestras pareadas",
+  "RT-PCR en suero",
+  "Cultivo de orina"
+ ],
+ "correct": 2,
+ "whyCorrect": "El virus se detecta por RT-PCR en suero u orina durante los primeros 10 días. La IgM se mide después del sexto día de síntomas.",
+ "pearl": "El tratamiento es de soporte: no hay antiviral específico.",
+ "trap": "Pedir solo IgM en los primeros días y confiar en un resultado negativo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "prueba molecular RT-PCR en suero o en orina, en los primeros 10 días de infección"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se mide después del sexto día.",
+  "No: no sirve para el diagnóstico de hoy.",
+  "Correcta: detecta el virus en la fase temprana.",
+  "No: busca bacterias, no este virus."
+ ]
+},
+{
+ "id": "mi-c401",
+ "tipo": "datos",
+ "topic": "Infectología · Malaria: recaída por vivax",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Un paciente recibió solo cloroquina por malaria por <span class='hy'>Plasmodium vivax</span> y se curó. Dos meses después, sin volver a la zona, tiene otra vez fiebre y gota gruesa positiva para vivax. ¿Qué explica la recaída?",
+ "options": [
+  "Resistencia a la cloroquina",
+  "Hipnozoítos en el hígado",
+  "Secuestro en la microcirculación",
+  "Reinfección no reconocida"
+ ],
+ "correct": 1,
+ "whyCorrect": "P. vivax y P. ovale dejan formas latentes en el hígado, los hipnozoítos. Por eso al esquema se le agrega primaquina durante 14 días.",
+ "pearl": "El secuestro en la microcirculación es propio de P. falciparum.",
+ "trap": "Tratar vivax solo con cloroquina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "permanecen latentes en el hígado como hipnozoitos y causan recaídas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "primaquina 0.25 mg/kg día por 14 días"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la fiebre habría vuelto pronto, no a los dos meses.",
+  "Correcta: la primaquina previene esta recaída.",
+  "No: explica la gravedad de falciparum.",
+  "No: no volvió a la zona de transmisión."
+ ]
+},
+{
+ "id": "mi-c402",
+ "tipo": "conducta",
+ "topic": "Infectología · Malaria: gota gruesa negativa",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 36 años que llegó hace 9 días de una mina en el Chocó, con fiebre y escalofríos. La primera <span class='hy'>gota gruesa es negativa</span>. Está estable y la sospecha sigue siendo alta. ¿Qué haces?",
+ "options": [
+  "Descartar malaria y buscar otra causa",
+  "Dar artesunato intravenoso",
+  "Repetirla a los 7 días",
+  "Repetirla en 12 a 24 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con sospecha alta, una gota gruesa negativa no descarta malaria. Se repite cada 12 a 24 horas o durante los escalofríos, cuando el rendimiento es mayor.",
+ "pearl": "La gota gruesa identifica la especie y cuantifica la parasitemia.",
+ "trap": "Descartar malaria con una sola lámina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
+   "texto": "un resultado negativo podría repetirse en intervalos de 12-24 horas o durante el episodio de escalofríos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: una sola lámina no la descarta.",
+  "No: no tiene signos de gravedad ni diagnóstico.",
+  "No: es demasiado tarde si es falciparum.",
+  "Correcta: aumenta el rendimiento de la prueba."
+ ]
+},
+{
+ "id": "mi-c403",
+ "tipo": "conducta",
+ "topic": "Neumología · Hemoptisis: primera imagen en el paciente estable",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 62 años, exfumador, con esputo con sangre desde hace una semana, unos 20 mL al día. <span class='hy'>Está estable y satura 95 %</span>. La radiografía muestra una opacidad en el lóbulo superior derecho. ¿Qué estudio pides primero?",
+ "options": [
+  "Tomografía con contraste",
+  "Broncoscopia flexible",
+  "Arteriografía bronquial",
+  "Broncoscopia rígida"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el paciente estable, la tomografía con contraste es la imagen inicial. Identifica la causa en 77 % de los casos, frente a 8 % con la broncoscopia.",
+ "pearl": "La broncoscopia la complementa, por ejemplo para tomar muestras.",
+ "trap": "Empezar por la broncoscopia cuando no hay inestabilidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis",
+   "texto": "la tomografía logra la identificación de la etiología en un 77 % de los casos, mientras que la broncoscopia en un 8 %"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es superior para hallar la causa.",
+  "No: localiza, pero rara vez muestra la causa.",
+  "No: se reserva para embolizar.",
+  "No: es para el sangrado que amenaza la vía aérea."
+ ]
+},
+{
+ "id": "mi-c404",
+ "tipo": "conducta",
+ "topic": "Neumología · Hemoptisis: sangrado que amenaza la vida",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 48 años con bronquiectasias en el pulmón derecho. Expectora 300 mL de sangre en una hora, está somnolienta y satura 78 %. La tomografía previa muestra <span class='hy'>sangrado del lado derecho</span>. ¿Cómo aseguras la vía aérea?",
+ "options": [
+  "Intubar el bronquio derecho",
+  "Ventilación no invasiva",
+  "Intubar el bronquio izquierdo",
+  "Cánula nasal de alto flujo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se protege el pulmón sano con intubación selectiva del bronquio contralateral al sangrado. El tubo debe ser de 8,5 o más para que pase el broncoscopio.",
+ "pearl": "En la hemoptisis masiva el riesgo principal es la asfixia, antes que la pérdida de sangre.",
+ "trap": "Dejar que la sangre pase al pulmón que todavía ventila.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis",
+   "texto": "se debe aislar el pulmón sangrante mediante la intubación selectiva del bronquio contralateral al sangrado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ventila el pulmón que sangra.",
+  "No: no protege la vía aérea y favorece la aspiración.",
+  "Correcta: aísla y ventila el pulmón sano.",
+  "No: no protege la vía aérea en alguien somnoliento."
+ ]
+},
+{
+ "id": "mi-c405",
+ "tipo": "conducta",
+ "topic": "Neumología · Hemoptisis: control definitivo",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 54 años con secuelas de tuberculosis y hemoptisis recurrente. Ya fue estabilizado, y la angiotomografía muestra una <span class='hy'>arteria bronquial hipertrofiada</span> que explica el sangrado. ¿Cuál es el tratamiento de primera línea?",
+ "options": [
+  "Lobectomía de urgencia",
+  "Ácido tranexámico por 3 meses",
+  "Radioterapia local",
+  "Embolización de la arteria bronquial"
+ ],
+ "correct": 3,
+ "whyCorrect": "La embolización bronquial es la primera línea para el control definitivo, después de estabilizar y localizar el sangrado. Tiene éxito en 70 a 99 % de los casos.",
+ "pearl": "Cerca de 90 % de las hemoptisis nacen de las arterias bronquiales.",
+ "trap": "Operar de entrada: la cirugía de urgencia tiene mortalidad alta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis",
+   "texto": "en la actualidad, la primera línea es la embolización de la arteria bronquial"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para cuando fallan otras medidas.",
+  "No: es un apoyo, no un control definitivo.",
+  "No: no trata una arteria hipertrofiada.",
+  "Correcta: controla el vaso que sangra."
+ ]
+},
+{
+ "id": "mi-c406",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Hemoptisis: complicación de la embolización",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Seis horas después de una embolización de arterias bronquiales, un hombre de 60 años nota <span class='hy'>debilidad en ambas piernas</span> y no puede orinar. Conserva la sensibilidad a la vibración. ¿Cuál es la causa más probable?",
+ "options": [
+  "Embolia cerebral bilateral",
+  "Isquemia de la médula espinal",
+  "Neuropatía por el contraste",
+  "Síndrome postembolización"
+ ],
+ "correct": 1,
+ "whyCorrect": "La arteria espinal anterior puede nacer de los mismos pedículos que las bronquiales. Si se ocluye, hay isquemia medular: es la complicación más temida.",
+ "pearl": "El síndrome postembolización da fiebre, leucocitosis y dolor, sin déficit motor.",
+ "trap": "Atribuir la debilidad al reposo o a la sedación.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis",
+   "texto": "la isquemia de la médula espinal debido a embolismo de la arteria espinal anterior"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la paraparesia con retención urinaria.",
+  "Correcta: se ocluyó la arteria espinal anterior.",
+  "No: no produce este cuadro agudo.",
+  "No: da fiebre y dolor, sin debilidad."
+ ]
+},
+{
+ "id": "mi-c407",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Hemoptisis: seudohemoptisis",
+ "difficulty": "basica",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 51 años que toma ibuprofeno a diario. Dice que «escupió sangre». La muestra es <span class='hy'>oscura, con restos de comida y pH ácido</span>. Tiene epigastralgia y no tiene tos. ¿De dónde viene el sangrado?",
+ "options": [
+  "Tracto digestivo superior",
+  "Árbol bronquial",
+  "Capilares alveolares",
+  "Arteria pulmonar"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sangre oscura, con comida y pH ácido, viene del estómago. La hemoptisis verdadera es roja, espumosa, de pH alcalino y suele acompañarse de tos.",
+ "pearl": "También hay que mirar nariz y boca antes de aceptar un origen pulmonar.",
+ "trap": "Pedir una tomografía de tórax sin haber confirmado el origen.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis",
+   "texto": "siendo alcalino el de la verdadera hemoptisis y acídico el de la hematemesis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una hematemesis.",
+  "No: daría sangre roja, espumosa y alcalina.",
+  "No: da hipoxemia y opacidades difusas.",
+  "No: daría un sangrado rojo con tos."
+ ]
+},
+{
+ "id": "mi-c408",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Incidentaloma adrenal: estudio hormonal obligado",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 58 años, <span class='hy'>normotensa y con potasio normal</span>. Una tomografía por litiasis mostró un nódulo suprarrenal de 2 cm, homogéneo, de 4 UH. No tiene signos de Cushing ni síntomas. ¿Qué prueba hormonal necesita?",
+ "options": [
+  "Metanefrinas en plasma",
+  "Relación aldosterona y renina",
+  "Supresión con 1 mg de dexametasona",
+  "Cortisol libre en orina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda lesión adrenal se estudia con supresión con dexametasona, porque la secreción autónoma leve de cortisol es la alteración más frecuente y no da signos visibles.",
+ "pearl": "La aldosterona se busca si hay hipertensión o potasio bajo.",
+ "trap": "Pedir el perfil hormonal completo en todos los casos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "todos los pacientes con una lesión adrenal tengan una prueba de supresión con dosis bajas de dexametasona"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con menos de 10 UH el feocromocitoma es muy improbable.",
+  "No: es normotensa y su potasio es normal.",
+  "Correcta: se hace en toda lesión adrenal.",
+  "No: suele ser normal en la secreción leve."
+ ]
+},
+{
+ "id": "mi-c409",
+ "tipo": "datos",
+ "topic": "Endocrinología · Incidentaloma adrenal: cuándo omitir metanefrinas",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Vas a estudiar cuatro nódulos suprarrenales incidentales en pacientes <span class='hy'>sin síntomas y sin cirugía planeada</span>. ¿En cuál se pueden omitir las metanefrinas?",
+ "options": [
+  "Nódulo de 3 cm con 8 UH",
+  "Nódulo de 3 cm con 28 UH",
+  "Nódulo de 5 cm con 35 UH",
+  "Nódulo de 4,5 cm con 22 UH"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con menos de 4 cm y menos de 10 UH, la probabilidad de feocromocitoma es cercana a cero. En los demás se descarta, sobre todo antes de operar.",
+ "pearl": "Diez UH o menos indica alto contenido de grasa, propio de un adenoma.",
+ "trap": "Pedir metanefrinas a todos: aumenta los falsos positivos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "claramente benignas (lesión TC <4 cm, <10 UH) es cercana a cero"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es pequeño y rico en grasa.",
+  "No: su densidad no es concluyente.",
+  "No: es grande y denso.",
+  "No: es grande y denso."
+ ]
+},
+{
+ "id": "mi-c410",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Incidentaloma adrenal: antes de la biopsia",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 64 años con cáncer de pulmón y un nódulo suprarrenal de 3,5 cm y 32 UH. La junta decide que <span class='hy'>confirmar una metástasis cambiaría el tratamiento</span> y pide una biopsia. ¿Qué debes hacer antes?",
+ "options": [
+  "Repetir la tomografía en 6 meses",
+  "Cateterizar las venas adrenales",
+  "Dar dexametasona por 2 días",
+  "Descartar exceso de catecolaminas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia adrenal casi nunca está indicada, salvo que se sospeche metástasis y cambie la conducta. Antes hay que descartar un feocromocitoma.",
+ "pearl": "Si la masa es un carcinoma adrenocortical, la biopsia puede diseminarlo.",
+ "trap": "Puncionar la lesión sin haber medido metanefrinas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "biopsia, deberá excluir primero la hiperproducción de catecolaminas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa una decisión oncológica.",
+  "No: sirve para lateralizar la producción hormonal.",
+  "No: no hace segura la biopsia.",
+  "Correcta: puncionar un feocromocitoma es peligroso."
+ ]
+},
+{
+ "id": "mi-c411",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Incidentaloma adrenal: adenoma típico no funcionante",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 60 años con nódulo suprarrenal de <span class='hy'>2 cm, homogéneo, de 5 UH</span>. El cortisol tras dexametasona es de 1,1 µg/dL. No tiene hipertensión, diabetes ni potasio bajo. ¿Qué seguimiento necesita?",
+ "options": [
+  "Tomografía cada año por 5 años",
+  "No necesita más imágenes",
+  "Tomografía a los 6 meses",
+  "Resonancia a los 12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si la lesión no produce hormonas y tiene aspecto claro de adenoma, no se repiten imágenes. La transformación maligna es menor de 0,1 %.",
+ "pearl": "Si después aparece hipertensión o diabetes, se repite la supresión con dexametasona.",
+ "trap": "Someterla a tomografías repetidas por costumbre.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "las guías actuales recomiendan no realizar nuevas imágenes de seguimiento posterior al diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone a radiación sin beneficio.",
+  "Correcta: es benigna y no funcionante.",
+  "No: es para lesiones de naturaleza dudosa.",
+  "No: no aporta en un adenoma típico."
+ ]
+},
+{
+ "id": "mi-c412",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Incidentaloma adrenal: secreción leve de cortisol con comorbilidades",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 56 años con adenoma suprarrenal izquierdo de 3 cm. No tiene estrías ni debilidad. El cortisol tras 1 mg de dexametasona es de 4,2 µg/dL, con ACTH baja. Tiene <span class='hy'>diabetes, hipertensión y una fractura vertebral</span>, y su riesgo quirúrgico es bajo. ¿Qué le propones?",
+ "options": [
+  "Vigilancia anual sin tratamiento",
+  "Ketoconazol de forma indefinida",
+  "Adrenalectomía unilateral",
+  "Adrenalectomía bilateral"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tiene secreción autónoma leve de cortisol con comorbilidades atribuibles. En ese caso se recomienda la adrenalectomía unilateral.",
+ "pearl": "Hasta 50 % puede tener insuficiencia adrenal después de la cirugía.",
+ "trap": "Descartar el problema porque no se ve como un síndrome de Cushing.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "la adrenalectomía unilateral en pacientes con MACS confirmada y comorbilidades cardiometabólicas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una opción si no hay comorbilidades.",
+  "No: se reserva para malos candidatos a cirugía.",
+  "Correcta: trata la fuente y mejora las comorbilidades.",
+  "No: la lesión es de un solo lado."
+ ]
+},
+{
+ "id": "mi-c413",
+ "tipo": "datos",
+ "topic": "Endocrinología · Incidentaloma adrenal: tamaño y riesgo de cáncer",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Un hombre de 47 años tiene una masa suprarrenal incidental de <span class='hy'>7 cm, heterogénea y con bordes irregulares</span>. ¿Cuál es el riesgo aproximado de carcinoma adrenocortical según su tamaño?",
+ "options": [
+  "Menos de 2 %",
+  "Cerca de 6 %",
+  "Cerca de 12 %",
+  "25 % o más"
+ ],
+ "correct": 3,
+ "whyCorrect": "El riesgo es menor de 2 % por debajo de 4 cm, cerca de 6 % entre 4 y 6 cm, y de 25 % o más por encima de 6 cm.",
+ "pearl": "En menores de 40 años, una lesión pequeña también puede ser maligna.",
+ "trap": "Vigilar una masa grande como si fuera un adenoma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
+   "texto": "mayor o igual al 25 % en aquellos tumores mayores de 6 cm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: corresponde a menos de 4 cm.",
+  "No: corresponde a entre 4 y 6 cm.",
+  "No: no corresponde a ningún rango descrito.",
+  "Correcta: corresponde a más de 6 cm."
+ ]
+},
+{
+ "id": "mi-c414",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Helicobacter pylori: confirmar la erradicación",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 45 años con úlcera duodenal que terminó el tratamiento para H. pylori <span class='hy'>hace 5 semanas</span>. Sigue tomando omeprazol a diario. ¿Cómo confirmas la erradicación?",
+ "options": [
+  "Prueba de aliento sin suspender nada",
+  "Prueba de aliento tras 14 días sin omeprazol",
+  "Anticuerpos IgG en sangre",
+  "No se confirma si está asintomático"
+ ],
+ "correct": 1,
+ "whyCorrect": "Todos los pacientes deben confirmar la erradicación, al menos 4 semanas después del tratamiento. El inhibidor de bomba se suspende 14 días antes para evitar un falso negativo.",
+ "pearl": "Los anticuerpos persisten por mucho tiempo y no distinguen una infección activa.",
+ "trap": "Hacer la prueba mientras toma el inhibidor de bomba.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "Se recomienda suspender el uso de IBP 14 días antes de la prueba."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el omeprazol puede dar un falso negativo.",
+  "Correcta: cumple el tiempo y evita el falso negativo.",
+  "No: siguen positivos después de la cura.",
+  "No: se confirma en todos los pacientes."
+ ]
+},
+{
+ "id": "mi-c415",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Helicobacter pylori: esquema de primera línea",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 50 años con dispepsia y biopsia positiva para H. pylori. <span class='hy'>Nunca ha recibido tratamiento</span> y no es alérgica a medicamentos. Se consiguen todos los fármacos. ¿Qué esquema prefieres?",
+ "options": [
+  "Bismuto, metronidazol, tetraciclina e IBP",
+  "Claritromicina, amoxicilina e IBP",
+  "Levofloxacina, amoxicilina e IBP",
+  "Metronidazol, amoxicilina e IBP"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terapia cuádruple con bismuto por 10 a 14 días es la primera línea, con éxito cercano a 90 %. La triple con claritromicina dejó de serlo por la resistencia.",
+ "pearl": "Cambiar tetraciclina por doxiciclina o acortar los días reduce la erradicación.",
+ "trap": "Seguir usando la triple con claritromicina por costumbre.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "siendo la triple cuádruple con bismuto la primera línea, como una recomendación fuerte"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "se retira el uso de claritromicina como primera línea, por las altas tasas de resistencia general"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la de mayor éxito como primera línea.",
+  "No: la resistencia a claritromicina la desplazó.",
+  "No: favorece resistencia y se cuida para tuberculosis.",
+  "No: tiene menor tasa de erradicación."
+ ]
+},
+{
+ "id": "mi-c416",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Helicobacter pylori: hallazgo incidental",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 48 años, <span class='hy'>sin síntomas digestivos</span>. Una biopsia tomada durante una endoscopia de tamización informa H. pylori con gastritis leve. ¿Qué le recomiendas?",
+ "options": [
+  "No tratar porque es un colonizante",
+  "Repetir la endoscopia en un año",
+  "Solo inhibidor de bomba por 8 semanas",
+  "Tratamiento de erradicación"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el paciente asintomático con hallazgo incidental se prefiere tratar. La erradicación reduce el riesgo de cáncer gástrico cerca de 34 %.",
+ "pearl": "H. pylori está clasificado como carcinógeno tipo 1 por la OMS.",
+ "trap": "Dejarlo sin tratar porque no tiene molestias.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "en pacientes asintomáticos con hallazgo incidental de Helicobacter pylori, se recomienda favorecer el tratamiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un carcinógeno y se prefiere tratar.",
+  "No: deja activa la infección.",
+  "No: no elimina la bacteria.",
+  "Correcta: reduce el riesgo de cáncer gástrico."
+ ]
+},
+{
+ "id": "mi-c417",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Helicobacter pylori: indicación fuera del estómago",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 39 años con <span class='hy'>anemia ferropénica sin causa aparente</span>. La endoscopia, la colonoscopia y la serología para celiaquía son normales, y sus menstruaciones son escasas. El hierro oral no la corrige. ¿Qué estudio pides ahora?",
+ "options": [
+  "Biopsia de médula ósea",
+  "Electroforesis de hemoglobina",
+  "Prueba de H. pylori",
+  "Anticuerpos antinucleares"
+ ],
+ "correct": 2,
+ "whyCorrect": "La anemia ferropénica sin explicación es una indicación para buscar y tratar H. pylori. La infección también se asocia con deficiencia de B12 y trombocitopenia inmune.",
+ "pearl": "Otras indicaciones son la úlcera péptica, el linfoma MALT y la dispepsia funcional.",
+ "trap": "Pensar en H. pylori solo cuando hay dispepsia o úlcera.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "La anemia ferropénica inexplicada, la deficiencia de vitamina B12 y algunos casos de púrpura trombocitopénica pueden estar relacionados con la infección por H. pylori"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es invasiva y la causa aún se puede buscar.",
+  "No: la ferropenia ya explica la anemia.",
+  "Correcta: es una causa tratable de ferropenia.",
+  "No: no hay datos de autoinmunidad."
+ ]
+},
+{
+ "id": "mi-c418",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Helicobacter pylori: heces negras durante el tratamiento",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Al cuarto día de terapia cuádruple, una mujer de 52 años consulta por <span class='hy'>lengua y heces oscuras</span>. No tiene mareo ni dolor. El pulso, la presión y la hemoglobina son iguales a los de antes. ¿Cuál es la causa más probable?",
+ "options": [
+  "Efecto del bismuto",
+  "Úlcera sangrante",
+  "Efecto del metronidazol",
+  "Candidiasis oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las sales de bismuto oscurecen la lengua y las heces de forma temporal. La estabilidad y la hemoglobina sin cambios alejan un sangrado.",
+ "pearl": "Avisarlo antes evita que la persona abandone el tratamiento.",
+ "trap": "Suspender el esquema por creer que hay melenas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "Un efecto característico de las sales de bismuto es el oscurecimiento de la lengua y las heces."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es esperable y temporal.",
+  "No: la hemoglobina y los signos vitales no cambiaron.",
+  "No: altera el gusto, no oscurece las heces.",
+  "No: no explica las heces oscuras."
+ ]
+},
+{
+ "id": "mi-c419",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Helicobacter pylori: causa modificable de fracaso",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Un paciente sigue con H. pylori después del primer esquema. Tomaba 14 tabletas al día y <span class='hy'>dejó varias dosis por náuseas</span>. ¿Cuál es el factor de fracaso más común que se puede corregir?",
+ "options": [
+  "La edad avanzada",
+  "La falta de adherencia",
+  "La reinfección en casa",
+  "El genotipo CYP2C19"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falta de adherencia es un factor común y modificable. Influyen el número de tabletas, los efectos adversos y la poca explicación al paciente.",
+ "pearl": "Entre 30 y 70 % de los pacientes tiene efectos adversos leves o moderados.",
+ "trap": "Atribuir todo fracaso a resistencia sin preguntar cómo tomó el tratamiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori",
+   "texto": "La falta de adherencia al tratamiento es un factor de riesgo común y modificable para el fracaso en la erradicación."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es modificable.",
+  "Correcta: es común y se puede corregir.",
+  "No: es poco frecuente a corto plazo.",
+  "No: influye, pero no es modificable."
+ ]
+},
+{
+ "id": "mi-c420",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fenómeno de Raynaud: señales de causa secundaria",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Cuatro personas tienen dedos que cambian a blanco y azul con el frío. ¿En cuál es <span class='hy'>más probable una causa secundaria</span>?",
+ "options": [
+  "Mujer de 19, simétrico y sin dolor",
+  "Mujer de 24, con madre afectada",
+  "Mujer de 22, respeta los pulgares",
+  "Mujer de 46, afecta los pulgares"
+ ],
+ "correct": 3,
+ "whyCorrect": "El inicio después de los 40 años y el compromiso del pulgar sugieren una causa secundaria. También la asimetría, el dolor y las úlceras.",
+ "pearl": "El Raynaud primario suele empezar antes de los 30, ser simétrico y respetar el pulgar.",
+ "trap": "Dar por primario un Raynaud que empieza en la edad madura.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "La presencia de cambios en dicho artejo probablemente refleja daños estructurales en la microcirculación y, consecuentemente, una causa secundaria."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el perfil típico del primario.",
+  "No: hasta la mitad de los primarios tiene familiares afectados.",
+  "No: respetar el pulgar apoya el primario.",
+  "Correcta: la edad y el pulgar sugieren causa secundaria."
+ ]
+},
+{
+ "id": "mi-c421",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fenómeno de Raynaud: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 27 años con Raynaud primario. Evita el frío y usa guantes, pero <span class='hy'>sigue con varios episodios al día</span>. La presión es de 124/78 mmHg. ¿Qué medicamento inicias?",
+ "options": [
+  "Propranolol",
+  "Sildenafil",
+  "Amlodipino",
+  "Iloprost"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si las medidas generales no bastan, la primera línea son los calcioantagonistas dihidropiridínicos, como amlodipino o nifedipino.",
+ "pearl": "Los betabloqueadores pueden desencadenar o empeorar el Raynaud.",
+ "trap": "Empezar por fármacos que se reservan para casos refractarios.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "El manejo de primera línea farmacológico son los calcioantagonistas dihidropiridínicos."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la vasoconstricción.",
+  "No: se deja para cuando falla la primera línea.",
+  "Correcta: es de la primera línea.",
+  "No: es intravenoso y para casos graves."
+ ]
+},
+{
+ "id": "mi-c422",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fenómeno de Raynaud: dedos hinchados y ANA positivos",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 43 años con Raynaud desde hace un año. Tiene los <span class='hy'>dedos hinchados</span>, sin piel dura, y ANA de 1:640. No tiene disnea ni reflujo. ¿Qué estudio sigue?",
+ "options": [
+  "Capilaroscopia y anticuerpos",
+  "Biopsia de piel de los dedos",
+  "Repetir los ANA en un año",
+  "Arteriografía de las manos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Raynaud con dedos hinchados o ANA positivos son banderas rojas de esclerosis sistémica muy temprana. Se piden anticuerpos específicos y videocapilaroscopia.",
+ "pearl": "Si alguno sale alterado, siguen tomografía de alta resolución, función pulmonar y manometría, aunque no haya síntomas.",
+ "trap": "Esperar a que la piel se endurezca para pensar en esclerosis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "requieren la realización de anticuerpos específicos para esclerosis sistémica (anticentrómero, antitopoisomerasa I/SCL-70 y anti-RNA polimerasa III) y una videocapilaroscopia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite un diagnóstico muy temprano.",
+  "No: no es necesaria en esta etapa.",
+  "No: pierde la oportunidad de un diagnóstico temprano.",
+  "No: no hay sospecha de oclusión de grandes vasos."
+ ]
+},
+{
+ "id": "mi-c423",
+ "tipo": "datos",
+ "topic": "Reumatología · Fenómeno de Raynaud: hallazgo de capilaroscopia",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Haces una videocapilaroscopia a una mujer con Raynaud. ¿Qué hallazgo tiene <span class='hy'>más peso para un patrón de esclerosis</span>?",
+ "options": [
+  "Asas en forma de horquilla",
+  "Megacapilares",
+  "Un cruce entre capilares",
+  "Nueve capilares por milímetro"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los megacapilares y la pérdida de densidad, con menos de 7 capilares por milímetro, son los marcadores de más peso.",
+ "pearl": "Un capilar normal tiene forma de horquilla y mide menos de 20 micrómetros.",
+ "trap": "Llamar esclerodérmico a un patrón con cambios leves inespecíficos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "megacapilares (distancia apical >50 ugm) y la pérdida de la densidad (<7 capilares por milímetro lineal)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la forma normal.",
+  "Correcta: es un marcador de esclerosis.",
+  "No: hasta dos cruces es normal.",
+  "No: lo normal es de 7 a 20."
+ ]
+},
+{
+ "id": "mi-c424",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fenómeno de Raynaud: cianosis persistente",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 18 años con índice de masa corporal de 16 kg/m². Tiene las manos <span class='hy'>azules de forma permanente</span>, simétricas y sin dolor. No hay fases de palidez ni enrojecimiento, ni úlceras. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Fenómeno de Raynaud primario",
+  "Eritromelalgia",
+  "Enfermedad de Buerger",
+  "Acrocianosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La acrocianosis es persistente, simétrica e indolora, típica de mujeres jóvenes con bajo peso. El Raynaud es episódico y cambia de color por fases.",
+ "pearl": "La anorexia nerviosa es una de sus causas secundarias.",
+ "trap": "Llamar Raynaud a todo dedo azul.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "la decoloración cianótica de los dedos. La presentación clásica es en una mujer joven con bajo índice de masa corporal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es episódico y tiene fases de color.",
+  "No: da enrojecimiento que empeora con el calor.",
+  "No: da dolor, isquemia y úlceras en fumadores.",
+  "Correcta: es persistente, simétrica e indolora."
+ ]
+},
+{
+ "id": "mi-c425",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fenómeno de Raynaud: enrojecimiento que mejora con frío",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 58 años con trombocitosis. Tiene episodios de <span class='hy'>dedos rojos, calientes y dolorosos</span> que empeoran con el calor y mejoran al meterlos en agua fría. No hay palidez ni cianosis. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Fenómeno de Raynaud secundario",
+  "Perniosis",
+  "Eritromelalgia",
+  "Livedo reticularis"
+ ],
+ "correct": 2,
+ "whyCorrect": "La eritromelalgia da enrojecimiento distal que empeora con el calor y mejora con el frío. Es lo contrario del Raynaud, y no tiene cambios secuenciales de color.",
+ "pearl": "Suele asociarse a hiperviscosidad o paraproteinemias.",
+ "trap": "Dar un vasodilatador creyendo que es Raynaud.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
+   "texto": "en la eritromelalgia no hay diferentes coloraciones secuenciales, empeora con el calor y mejora con el frío"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: empeora con el frío.",
+  "No: la desencadenan el frío y la humedad.",
+  "Correcta: el frío alivia y el calor empeora.",
+  "No: es una red violácea, sin dolor ni calor."
+ ]
+},
+{
+ "id": "mi-c426",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis: trazas en persona con VIH",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 34 años con VIH y CD4 de 90, nunca tratada para tuberculosis. Tiene tos, fiebre y pérdida de peso. El Xpert Ultra en esputo informa <span class='hy'>trazas, resistencia a rifampicina indeterminada</span>. ¿Cómo procedes?",
+ "options": [
+  "Tomarlo como confirmación y tratar",
+  "Repetir la prueba en un mes",
+  "Esperar el cultivo para tratar",
+  "Considerarlo un falso positivo"
+ ],
+ "correct": 0,
+ "whyCorrect": "En personas con VIH, la OMS acepta las trazas como confirmación microbiológica. Lo mismo ocurre en niños y en la enfermedad extrapulmonar.",
+ "pearl": "Se envía cultivo con sensibilidad, porque la resistencia queda sin definir.",
+ "trap": "Tomar las trazas como un resultado sin valor.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
+   "texto": "recomienda considerar las trazas como confirmación microbiológica de tuberculosis en los siguientes casos (5): ● Pacientes que viven con VIH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: con VIH y síntomas, las trazas confirman.",
+  "No: retrasa el tratamiento de una infección grave.",
+  "No: el cultivo tarda semanas.",
+  "No: tiene síntomas y nunca había sido tratada."
+ ]
+},
+{
+ "id": "mi-c427",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Tuberculosis: trazas después de un tratamiento reciente",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 52 años, sin VIH, que <span class='hy'>terminó tratamiento para tuberculosis pulmonar hace 14 meses</span>. Tiene tos leve desde hace 2 semanas, sin fiebre, y la radiografía es igual a la previa. El Xpert Ultra informa trazas. ¿Qué explicación hay que considerar primero?",
+ "options": [
+  "Resistencia a la rifampicina",
+  "ADN de bacilos no viables",
+  "Micobacteria no tuberculosa",
+  "Baja calidad de la muestra"
+ ],
+ "correct": 1,
+ "whyCorrect": "En los primeros 5 años después del tratamiento, la prueba puede amplificar ADN de bacilos muertos. Se decide con cultivo, clínica e imágenes.",
+ "pearl": "La prueba sigue siendo útil en estos pacientes, pero no basta por sí sola.",
+ "trap": "Reiniciar el tratamiento solo por el resultado de trazas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
+   "texto": "falsos positivos (amplificación de material genético de bacilos no viables), y resulta mayor en aquellos con tratamiento menor a 5 años"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las trazas no permiten evaluarla.",
+  "Correcta: fue tratado hace poco y está casi asintomático.",
+  "No: la prueba busca genes de M. tuberculosis.",
+  "No: daría un resultado inválido o negativo."
+ ]
+},
+{
+ "id": "mi-c428",
+ "tipo": "datos",
+ "topic": "Infectología · Tuberculosis: por qué no se informa la resistencia",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Un informe de Xpert Ultra dice «trazas, <span class='hy'>resistencia a rifampicina indeterminada</span>». ¿Por qué no se pudo definir la resistencia?",
+ "options": [
+  "La muestra tenía sangre",
+  "El bacilo es resistente",
+  "Hay dos cepas mezcladas",
+  "No se amplificó el gen rpoB"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las trazas se detectan por los genes multicopia IS6110 e IS1081. La cantidad de ADN no alcanza para amplificar rpoB, que es el que informa la resistencia.",
+ "pearl": "Hace falta un cultivo con pruebas de sensibilidad.",
+ "trap": "Leer «indeterminada» como si fuera «resistente».",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
+   "texto": "no se reporta la sensibilidad a la rifampicina debido a que no existe amplificación de las sondas del gen rpoB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la razón de este resultado.",
+  "No: indeterminada no significa resistente.",
+  "No: no es lo que indica este informe.",
+  "Correcta: hay muy poco ADN para ese gen."
+ ]
+},
+{
+ "id": "mi-c429",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Monitoreo ambulatorio de presión: hipertensión enmascarada",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 49 años, fumador, sin tratamiento. En consulta tiene 132/84 mmHg. El ecocardiograma muestra hipertrofia del ventrículo izquierdo. El monitoreo de 24 horas da un <span class='hy'>promedio de 142/88 mmHg</span>. ¿Cómo lo clasificas?",
+ "options": [
+  "Hipertensión de bata blanca",
+  "Normotenso",
+  "Hipertensión enmascarada",
+  "Hipertensión resistente"
+ ],
+ "correct": 2,
+ "whyCorrect": "La presión en consulta no llega al rango de hipertensión, pero la ambulatoria sí. Su riesgo se parece al de una hipertensión confirmada no controlada.",
+ "pearl": "Hay que sospecharla si la presión en consulta es limítrofe y ya hay daño de órgano.",
+ "trap": "Quedarse tranquilo con la presión del consultorio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
+   "texto": "corresponde a aquellos pacientes que por PAMC serían catalogados como no hipertensos, pero que de manera ambulatoria realmente están hipertensos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es alta en consulta y normal fuera.",
+  "No: el promedio de 24 horas está elevado.",
+  "Correcta: normal en consulta y alta fuera.",
+  "No: no recibe tratamiento."
+ ]
+},
+{
+ "id": "mi-c430",
+ "tipo": "conducta",
+ "topic": "Cardiología · Monitoreo ambulatorio de presión: falsa resistencia",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 63 años que toma bien tres antihipertensivos, uno de ellos diurético. En consulta tiene 156/92 mmHg. En la casa registra <span class='hy'>cerca de 126/76 mmHg</span> y a veces se marea. No tiene daño de órgano. ¿Qué haces?",
+ "options": [
+  "Pedir monitoreo de 24 horas",
+  "Agregar espironolactona",
+  "Aumentar las tres dosis",
+  "Buscar estenosis renal"
+ ],
+ "correct": 0,
+ "whyCorrect": "El fenómeno de bata blanca explica hasta 40 % de las hipertensiones llamadas resistentes. Antes de intensificar hay que comprobar la presión fuera del consultorio.",
+ "pearl": "Los mareos con presión normal en casa sugieren exceso de tratamiento.",
+ "trap": "Agregar un cuarto fármaco con base en la presión del consultorio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
+   "texto": "es el responsable de hasta el 40 % de las HT que son catalogadas como resistentes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: confirma o descarta la resistencia.",
+  "No: aún no se confirma que sea resistente.",
+  "No: puede causar hipotensión.",
+  "No: primero se confirma la resistencia."
+ ]
+},
+{
+ "id": "mi-c431",
+ "tipo": "datos",
+ "topic": "Cardiología · Monitoreo ambulatorio de presión: patrón nocturno",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "En un monitoreo de 24 horas, la presión sistólica media es de 140 mmHg de día y <span class='hy'>134 mmHg durante el sueño</span>. ¿Cómo se llama este patrón?",
+ "options": [
+  "Descenso normal",
+  "Sin descenso nocturno",
+  "Descenso extremo",
+  "Elevador nocturno"
+ ],
+ "correct": 1,
+ "whyCorrect": "La presión debe bajar entre 10 y 20 % al dormir. Aquí bajó cerca de 4 %, así que no hay descenso fisiológico.",
+ "pearl": "Este patrón, llamado también non-dipper, se asocia con más enfermedad cardiovascular y con hipertensión secundaria.",
+ "trap": "Informar el patrón como definitivo: puede cambiar de una noche a otra.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
+   "texto": "ausencia del descenso fisiológico de la PA (0 %-9.9 %) se denomina non dipping"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige una caída de 10 a 20 %.",
+  "Correcta: la caída es menor de 10 %.",
+  "No: exige una caída mayor de 20 %.",
+  "No: exige que la presión suba al dormir."
+ ]
+},
+{
+ "id": "mi-c432",
+ "tipo": "datos",
+ "topic": "Cardiología · Monitoreo ambulatorio de presión: validez del estudio",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Revisas cuatro monitoreos de 24 horas <span class='hy'>antes de interpretar los promedios</span>. ¿Cuál se puede considerar satisfactorio?",
+ "options": [
+  "60 % de tomas válidas y 24 diurnas",
+  "75 % de tomas válidas y 3 horas vacías",
+  "78 % de tomas válidas y 9 nocturnas",
+  "82 % de tomas válidas y 4 nocturnas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se exige al menos 70 % de mediciones válidas, 20 diurnas y 7 nocturnas, sin dos horas seguidas sin registro.",
+ "pearl": "El periodo de sueño debe durar entre 6 y 12 horas.",
+ "trap": "Leer los promedios sin comprobar la calidad del registro.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
+   "texto": "Deben haberse obtenido al menos 70 % de las mediciones programadas. • Mínimas mediciones diurnas: 20. • Mínimas mediciones nocturnas: 7."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no llega a 70 % de tomas válidas.",
+  "No: no debe haber dos horas seguidas sin registro.",
+  "Correcta: cumple el porcentaje y las tomas nocturnas.",
+  "No: necesita al menos 7 tomas nocturnas."
+ ]
 }
 ],
   "fichas": [
