@@ -9172,6 +9172,223 @@ MP_CONTENIDO.agregar({
   "No: no sangra y no aclara la causa.",
   "Correcta: el curso ya no es el de un HELLP."
  ]
+},
+{
+ "id": "gin-c280",
+ "tipo": "datos",
+ "topic": "Salud mental perinatal · Depresión posparto: escala de tamizaje",
+ "difficulty": "basica",
+ "src": "jcm_dpp25",
+ "vignette": "En el control posparto quieres <span class='hy'>tamizar depresión</span> con el instrumento considerado de referencia en esta etapa. ¿Cuál aplicas?",
+ "options": [
+  "Inventario de Beck",
+  "Escala DASS-21",
+  "Escala de Edimburgo",
+  "Inventario PDPI-R"
+ ],
+ "correct": 2,
+ "whyCorrect": "La escala de Edimburgo es la referencia para el tamizaje. Es corta, gratuita y está validada en el embarazo y el posparto.",
+ "pearl": "Un puntaje mayor de 10 sugiere depresión y obliga a evaluar más.",
+ "trap": "Tomar el puntaje como diagnóstico definitivo.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 5",
+   "texto": "the Edinburgh Postnatal Depression Scale is considered the gold standard in screening for PPD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su exactitud en el posparto es discutida.",
+  "No: mide gravedad y es una alternativa.",
+  "Correcta: es la referencia.",
+  "No: evalúa factores de riesgo."
+ ]
+},
+{
+ "id": "gin-c281",
+ "tipo": "diagnostico",
+ "topic": "Salud mental perinatal · Depresión posparto: cuadro clínico",
+ "difficulty": "residencia",
+ "src": "jcm_dpp25",
+ "vignette": "Mujer de 29 años, 7 semanas después del parto. Lleva <span class='hy'>3 semanas con tristeza, pérdida de interés, culpa y poca concentración</span>. No logra cuidar la casa ni al bebé. No tiene delirios ni antecedentes de manía. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Tristeza posparto",
+  "Psicosis posparto",
+  "Trastorno bipolar",
+  "Depresión posparto"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cumple más de dos semanas de ánimo bajo y anhedonia, con cambio del funcionamiento previo.",
+ "pearl": "La tristeza posparto es pasajera y menos grave.",
+ "trap": "Atribuir el cuadro al cansancio normal de la crianza.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 5",
+   "texto": "which are present during the same two-week period and are a change from previous functioning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es transitoria y no deteriora así.",
+  "No: no hay delirios ni alucinaciones.",
+  "No: no hay episodios de manía o hipomanía.",
+  "Correcta: cumple tiempo, síntomas y deterioro."
+ ]
+},
+{
+ "id": "gin-c282",
+ "tipo": "conducta",
+ "topic": "Salud mental perinatal · Depresión posparto: cuadro leve",
+ "difficulty": "residencia",
+ "src": "jcm_dpp25",
+ "vignette": "Mujer de 31 años, 2 meses después del parto, con <span class='hy'>depresión posparto leve</span>. Cuida bien a su bebé, tiene apoyo familiar y no hay ideas de muerte. ¿Qué indicas primero?",
+ "options": [
+  "Terapia cognitivo-conductual",
+  "Fluoxetina",
+  "Terapia electroconvulsiva",
+  "Sertralina más psicoterapia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La psicoterapia es con frecuencia la primera línea en la depresión posparto leve a moderada.",
+ "pearl": "La terapia interpersonal es otra opción.",
+ "trap": "Formular un antidepresivo de entrada en un cuadro leve.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 7",
+   "texto": "Psychotherapy is often the first-line treatment, especially for mild to moderate PPD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera línea en este grado.",
+  "No: se usa en cuadros moderados a graves.",
+  "No: se reserva para casos graves o refractarios.",
+  "No: la combinación es para cuadros más graves."
+ ]
+},
+{
+ "id": "gin-c283",
+ "tipo": "conducta",
+ "topic": "Salud mental perinatal · Depresión posparto: antidepresivo y lactancia",
+ "difficulty": "dificil",
+ "src": "jcm_dpp25",
+ "vignette": "Mujer de 26 años, 10 semanas después del parto, con <span class='hy'>depresión grave sin psicosis</span>. Ya recibe psicoterapia. Da lactancia exclusiva y quiere seguir. ¿Qué propones?",
+ "options": [
+  "Esperar al destete para dar el fármaco",
+  "Sertralina y seguir la lactancia",
+  "Sertralina y suspender la lactancia",
+  "Seguir solo con la psicoterapia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los cuadros moderados a graves suelen necesitar fármaco. La mayoría de los inhibidores de la recaptación de serotonina pasan poco a la leche.",
+ "pearl": "La mejoría puede tardar de 2 a 4 semanas.",
+ "trap": "Quitar la lactancia o retrasar el tratamiento sin necesidad.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 7",
+   "texto": "they are generally considered safe for breastfeeding mothers, with minimal infant exposure through breast milk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja sin tratar un cuadro grave.",
+  "Correcta: trata a la madre y conserva la lactancia.",
+  "No: la exposición del bebé es mínima.",
+  "No: el cuadro grave suele requerir fármaco."
+ ]
+},
+{
+ "id": "gin-c284",
+ "tipo": "conducta",
+ "topic": "Salud mental perinatal · Depresión posparto: cuadro grave con psicosis",
+ "difficulty": "dificil",
+ "src": "jcm_dpp25",
+ "vignette": "Mujer de 34 años hospitalizada por depresión posparto con <span class='hy'>delirios de culpa</span>. No mejoró con antidepresivo más antipsicótico. Rechaza la comida. ¿Qué tratamiento consideras?",
+ "options": [
+  "Terapia interpersonal",
+  "Zuranolona oral",
+  "Terapia electroconvulsiva",
+  "Grupo de apoyo entre pares"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terapia electroconvulsiva se considera en casos graves, sobre todo con psicosis o si fallaron otros tratamientos. Alivia con rapidez.",
+ "pearl": "La tasa de respuesta es mayor en el posparto que en la depresión de otra época.",
+ "trap": "Seguir rotando fármacos en una paciente que no come.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 7",
+   "texto": "especially those with psychotic features or where other treatments have failed, ECT may be considered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sirve en cuadros leves a moderados.",
+  "No: la fuente no la propone para psicosis refractaria.",
+  "Correcta: hay psicosis y falla del tratamiento.",
+  "No: es apoyo para casos leves a moderados."
+ ]
+},
+{
+ "id": "gin-c285",
+ "tipo": "datos",
+ "topic": "Salud mental perinatal · Depresión posparto: fármaco neuroesteroide",
+ "difficulty": "avanzada",
+ "src": "jcm_dpp25",
+ "vignette": "Lees sobre los <span class='hy'>moduladores del receptor GABA</span> para la depresión posparto. ¿Cuál fue el primero por vía oral aprobado por la FDA para esta indicación?",
+ "options": [
+  "Brexanolona",
+  "Zuranolona",
+  "Escitalopram",
+  "Olanzapina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La zuranolona fue aprobada en agosto de 2023 como primer fármaco oral específico para la depresión posparto.",
+ "pearl": "La brexanolona se da en infusión intravenosa de 60 horas en el hospital.",
+ "trap": "Confundir los dos neuroesteroides por la vía de administración.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 7",
+   "texto": "approved zuranolone as the first oral medication specifically for PPD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es intravenosa.",
+  "Correcta: es la opción oral.",
+  "No: es un inhibidor de la recaptación de serotonina.",
+  "No: es un antipsicótico."
+ ]
+},
+{
+ "id": "gin-c286",
+ "tipo": "datos",
+ "topic": "Salud mental perinatal · Depresión posparto: consejo para otro embarazo",
+ "difficulty": "avanzada",
+ "src": "jcm_dpp25",
+ "vignette": "Mujer de 33 años que se recuperó de una depresión posparto. Desea otro embarazo y pregunta por el <span class='hy'>riesgo de que se repita</span>. ¿Qué cifra aproximada le das?",
+ "options": [
+  "5 %",
+  "10 %",
+  "20 %",
+  "40 %"
+ ],
+ "correct": 3,
+ "whyCorrect": "El riesgo de recurrencia es de cerca de 40 %, en otro posparto o fuera de él.",
+ "pearl": "Conviene planear tamizaje durante el embarazo y el posparto.",
+ "trap": "Tranquilizar a la paciente porque el primer episodio ya se resolvió.",
+ "cita": [
+  {
+   "donde": "J Clin Med 2025, Postpartum Depression, sección 3",
+   "texto": "the risk of PPD recurrence in the postpartum period of subsequent pregnancies or non-postpartum depression episodes is approximately 40%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subestima el riesgo.",
+  "No: subestima el riesgo.",
+  "No: es la mitad del valor informado.",
+  "Correcta: es la cifra informada."
+ ]
 }
 ],
   "fichas": [
