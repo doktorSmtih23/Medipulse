@@ -3538,6 +3538,1053 @@ MP_CONTENIDO.agregar({
   "No: suele evolucionar lento, con hirsutismo y ciclos irregulares desde joven.",
   "No: la prolactina alta no produce virilización."
  ]
+},
+{
+ "id": "gin-c102",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: dolor con ecografía normal",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 34 años con 33 semanas e hipertensión gestacional. Tiene dolor abdominal súbito y persistente con sangrado <span class='hy'>oscuro y escaso</span>. El <span class='hy'>útero está rígido</span> y hay desaceleraciones fetales. La ecografía muestra placenta fúndica, sin hematoma. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Trabajo de parto pretérmino con sangrado",
+  "Vasa previa",
+  "Rotura uterina",
+  "Desprendimiento prematuro de placenta"
+ ],
+ "correct": 3,
+ "whyCorrect": "Dolor persistente, útero hipertónico, sangrado oscuro y compromiso fetal indican desprendimiento de placenta. El diagnóstico es clínico: la ecografía es poco sensible en la fase aguda.",
+ "pearl": "El sangrado puede ser escaso o faltar hasta en el 20 % de los casos, porque queda atrapado detrás de la placenta.",
+ "trap": "Descartar el desprendimiento porque la ecografía no muestra un hematoma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "El diagnóstico es fundamentalmente clínico. La ecografía presenta una sensibilidad limitada, especialmente en la fase aguda, por lo que un resultado negativo no excluye el diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el útero rígido de forma sostenida ni el sangrado oscuro.",
+  "No: el sangrado es indoloro y coincide con la rotura de membranas.",
+  "No: el útero pierde el tono y las contracciones, no se pone rígido.",
+  "Correcta: dolor, hipertonía y sangrado oscuro, aun con ecografía normal."
+ ]
+},
+{
+ "id": "gin-c103",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: desprendimiento con muerte fetal",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 29 años con 35 semanas y desprendimiento de placenta. La ecografía confirma <span class='hy'>muerte fetal</span>. PA 118/74 mmHg, FC 88 lpm, sangrado escaso, fibrinógeno y plaquetas normales, cuello en 5 cm. ¿Cuál es la conducta?",
+ "options": [
+  "Cesárea inmediata",
+  "Cesárea tras reservar hemoderivados",
+  "Parto vaginal con vigilancia materna",
+  "Manejo expectante hasta las 37 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con el feto muerto, la vía del parto busca reducir la morbilidad de la madre. Si está estable, se prefiere el parto vaginal.",
+ "pearl": "La cesárea se reserva para el deterioro materno que exige controlar rápido la hemorragia.",
+ "trap": "Indicar cesárea a todo desprendimiento, sin mirar la vitalidad fetal ni la estabilidad de la madre.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "El parto vaginal es preferible cuando la paciente se encuentra estable, reservándose la cesárea para situaciones en las que existe deterioro materno"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone a la madre a una cirugía sin beneficio fetal.",
+  "No: reservar hemoderivados es prudente, pero no cambia la vía preferida.",
+  "Correcta: madre estable y feto muerto.",
+  "No: el embarazo debe terminar y prolongarlo aumenta el riesgo de coagulopatía."
+ ]
+},
+{
+ "id": "gin-c104",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: sospecha de desprendimiento a las 36 semanas",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 27 años con <span class='hy'>36 semanas y 3 días</span>. Tiene dolor abdominal y sangrado leve de 2 horas, con útero hipertónico. Está estable y la monitoría fetal es reactiva. Sospechas desprendimiento de placenta. ¿Cuál es la conducta?",
+ "options": [
+  "Finalizar el embarazo",
+  "Corticosteroides y espera hasta las 37 semanas",
+  "Tocólisis por 48 horas y repetir ecografía",
+  "Alta con control de bienestar fetal en 72 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Desde las 36 semanas, la sospecha de desprendimiento basta para terminar el embarazo. El riesgo de que progrese supera el de la prematuridad.",
+ "pearl": "El manejo expectante se reserva sobre todo para menos de 34 semanas, con sangrado limitado y madre y feto estables.",
+ "trap": "Esperar porque la monitoría es normal: el desprendimiento puede progresar de forma súbita.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "A partir de las 36 semanas de gestación, se recomienda la finalización del embarazo ante la sospecha de desprendimiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: a esta edad gestacional ya no se justifica esperar.",
+  "No: la espera con corticosteroides aplica antes de las 34 semanas.",
+  "No: retrasa el parto sin beneficio a esta edad gestacional.",
+  "No: el desprendimiento puede agravarse de forma súbita."
+ ]
+},
+{
+ "id": "gin-c105",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: desprendimiento estable a las 31 semanas",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con <span class='hy'>31 semanas</span> y desprendimiento de placenta. El <span class='hy'>sangrado es escaso y no aumenta</span>, está hemodinámicamente estable, la coagulación es normal y el estado fetal es tranquilizador. ¿Cuál es la conducta?",
+ "options": [
+  "Cesárea de urgencia",
+  "Inducción del parto en las próximas 24 horas",
+  "Manejo ambulatorio con ecografía semanal",
+  "Hospitalizar, vigilar y dar corticosteroides"
+ ],
+ "correct": 3,
+ "whyCorrect": "Antes de las 34 semanas, con madre estable, sangrado limitado y feto tranquilizador, se puede esperar en el hospital y madurar el pulmón fetal.",
+ "pearl": "Si no hay recurrencia ni deterioro, el parto se planea entre las 37 y 38 semanas.",
+ "trap": "Creer que todo desprendimiento exige parto inmediato, o manejarlo en casa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "puede considerarse un manejo expectante con hospitalización, vigilancia materno-fetal estrecha y administración de corticosteroides antenatales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para compromiso materno o fetal.",
+  "No: agrega prematuridad sin una indicación actual.",
+  "No: la progresión puede ser súbita y exige hospitalización.",
+  "Correcta: menos de 34 semanas y estabilidad materna y fetal."
+ ]
+},
+{
+ "id": "gin-c106",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: placenta a 7 mm del orificio",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 32 años con 36 semanas, asintomática. La ecografía transvaginal muestra el borde de la placenta <span class='hy'>a 7 mm del orificio cervical interno, sin cubrirlo</span>. No hay signos de acretismo. ¿Qué plan de parto propones?",
+ "options": [
+  "Cesárea electiva entre las 36 y 37 + 6 semanas",
+  "Cesárea electiva alrededor de las 39 semanas",
+  "Prueba de parto vaginal al iniciar contracciones",
+  "Inducción del parto a las 37 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con 10 mm o menos, el riesgo de hemorragia intraparto supera el 50 %. Se recomienda considerar cesárea electiva cerca de las 39 semanas.",
+ "pearl": "Entre 11 y 20 mm se puede intentar el parto vaginal donde haya cesárea urgente disponible. La fecha de 36 a 37 + 6 semanas es para la placenta que cubre el orificio.",
+ "trap": "Usar para la placenta de inserción baja la misma fecha de cesárea de la placenta previa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "una distancia igual o menor a 10 mm se asocia con un riesgo elevado de hemorragia intraparto, superior al 50 %"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "considerar la programación de una cesárea electiva alrededor de las 39 semanas de gestación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la fecha para la placenta que cubre el orificio.",
+  "Correcta: borde a 10 mm o menos, sin cubrir el orificio.",
+  "No: se considera cuando la distancia es de 11 a 20 mm.",
+  "No: el riesgo de hemorragia intraparto es alto con esta distancia."
+ ]
+},
+{
+ "id": "gin-c107",
+ "tipo": "datos",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: clasificación de la placenta",
+ "difficulty": "basica",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 33 semanas, asintomática. En la ecografía transvaginal el borde de la placenta está <span class='hy'>a 14 mm del orificio cervical interno, sin cubrirlo</span>. ¿Cómo se clasifica con la terminología actual?",
+ "options": [
+  "Placenta previa marginal",
+  "Placenta previa parcial",
+  "Placenta de inserción baja",
+  "Placenta de localización normal"
+ ],
+ "correct": 2,
+ "whyCorrect": "La inserción es baja si el borde queda a menos de 20 mm del orificio sin cubrirlo. El término previa se reserva para la placenta que lo cubre.",
+ "pearl": "Con más de 20 mm la localización es normal. Los términos parcial y marginal se abandonaron.",
+ "trap": "Seguir usando la clasificación antigua, que confunde la vía del parto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "Placenta Previa: El término debe utilizarse exclusivamente cuando la placenta cubre directamente el OCI."
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "Placenta Normal: Cuando el borde placentario se localiza a más de 20 mm del OCI."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un término en desuso.",
+  "No: es un término en desuso y aquí la placenta no cubre el orificio.",
+  "Correcta: a menos de 20 mm, sin cubrirlo.",
+  "No: exige más de 20 mm de distancia."
+ ]
+},
+{
+ "id": "gin-c108",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: seguimiento de la placenta previa",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 28 años con 20 semanas. En la ecografía de detalle la <span class='hy'>placenta cubre el orificio cervical interno</span>. Nunca ha sangrado ni tiene cesáreas previas. ¿Cuál es el seguimiento?",
+ "options": [
+  "Reposo absoluto en cama hasta el parto",
+  "Hospitalización desde la semana 28",
+  "Programar ya la cesárea para la semana 36",
+  "Repetir la ecografía a las 32 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando se diagnostica cerca de la semana 20 y no hay síntomas, se reevalúa a las 32 semanas. Si persiste, se repite a las 36.",
+ "pearl": "Más del 90 % de las inserciones bajas o previas del segundo trimestre se resuelven antes del parto.",
+ "trap": "Tratar como definitivo un hallazgo del segundo trimestre.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad",
+   "texto": "se aconseja una ecografía de reevaluación a las 32 semanas y, si la condición persiste, un nuevo control a las 36 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el reposo absoluto no ha demostrado beneficio.",
+  "No: la hospitalización es para quien sangra.",
+  "No: la mayoría se resuelve; se decide si persiste al final.",
+  "Correcta: es el control recomendado en la paciente asintomática."
+ ]
+},
+{
+ "id": "gin-c109",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: sangrado al romper membranas",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Primigestante con 38 semanas en trabajo de parto, embarazo por fecundación in vitro. Al <span class='hy'>romperse las membranas</span> sale líquido con sangre y la frecuencia fetal cae de inmediato a 70 lpm. No tiene dolor continuo, el útero está blando y la <span class='hy'>madre está estable</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Desprendimiento prematuro de placenta",
+  "Vasa previa",
+  "Rotura uterina",
+  "Placenta previa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sangrado indoloro que coincide con la rotura de membranas, bradicardia fetal súbita y madre poco afectada: es vasa previa. La sangre es del feto.",
+ "pearl": "La reproducción asistida, la inserción velamentosa del cordón, los lóbulos accesorios y la placenta baja aumentan el riesgo.",
+ "trap": "Calcular la gravedad por el volumen del sangrado: el feto se desangra con poca pérdida visible.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad, vasa previa",
+   "texto": "La importancia clínica de esta condición radica en el riesgo elevado de exanguinación fetal aguda ante la rotura de membranas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa dolor persistente y útero hipertónico.",
+  "Correcta: rotura de membranas, sangrado indoloro y bradicardia fetal.",
+  "No: cursa con dolor intenso y compromiso de la madre.",
+  "No: el sangrado es rojo brillante y al inicio no compromete al feto."
+ ]
+},
+{
+ "id": "gin-c110",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: vasa previa diagnosticada en el control",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 33 años con 30 semanas y <span class='hy'>vasa previa confirmada con Doppler</span>. Está asintomática, con cuello de longitud normal y sin partos pretérmino. ¿Qué plan de parto le propones?",
+ "options": [
+  "Cesárea entre las 34 y 37 semanas, antes del trabajo de parto",
+  "Cesárea a las 39 semanas, si no hay sangrado antes",
+  "Parto vaginal con monitoría fetal continua",
+  "Inducción a las 37 semanas con amniotomía controlada"
+ ],
+ "correct": 0,
+ "whyCorrect": "El objetivo es que el parto ocurra antes de que se rompan las membranas. Las guías recomiendan cesárea planeada antes del trabajo de parto, con fechas que van de las 34 a las 37 semanas.",
+ "pearl": "Con sangrado, rotura de membranas o trabajo de parto, la cesárea es de emergencia a cualquier edad gestacional.",
+ "trap": "Esperar al término completo: el riesgo aparece con el inicio espontáneo del parto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad, vasa previa",
+   "texto": "recomendar la cesárea planificada antes del inicio del trabajo de parto, aunque difieren ligeramente en la edad gestacional óptima"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita la rotura espontánea de las membranas.",
+  "No: deja semanas de riesgo de rotura espontánea.",
+  "No: la rotura de membranas puede desangrar al feto.",
+  "No: la amniotomía puede romper los vasos fetales."
+ ]
+},
+{
+ "id": "gin-c111",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia de la segunda mitad: parto vaginal después de cesárea",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 36 años con una cesárea previa, en trabajo de parto a término. De repente tiene <span class='hy'>dolor abdominal intenso y continuo</span>, la frecuencia fetal cae a 75 lpm y no se recupera, y la <span class='hy'>presentación, antes en +1, ya no se palpa en la pelvis</span>. PA 88/50 mmHg. Además de reanimarla, ¿qué haces?",
+ "options": [
+  "Ecografía para confirmar el diagnóstico",
+  "Suspender la oxitocina y observar 30 minutos",
+  "Parto instrumentado con espátulas",
+  "Cesárea de emergencia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Dolor súbito, bradicardia fetal y pérdida de la estación indican rotura uterina. El diagnóstico es clínico y no se retrasa la cirugía.",
+ "pearl": "La alteración de la frecuencia cardíaca fetal es el signo más frecuente y temprano.",
+ "trap": "Perder tiempo en imágenes: la demora aumenta la muerte y las secuelas neurológicas del recién nacido.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hemorragias de la segunda mitad, rotura uterina",
+   "texto": "El diagnóstico es fundamentalmente clínico y debe establecerse ante la sospecha, sin retrasar la intervención quirúrgica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa la cirugía y no suele usarse en la fase aguda.",
+  "No: hay choque y bradicardia sostenida; observar es peligroso.",
+  "No: la presentación salió de la pelvis.",
+  "Correcta: rescata al feto y controla la hemorragia."
+ ]
+},
+{
+ "id": "gin-c112",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Pérdida gestacional recurrente: estudio inicial",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 31 años con <span class='hy'>dos pérdidas</span> confirmadas a las 7 y 8 semanas. No tiene antecedentes personales ni familiares de trombosis, y sus ciclos son regulares, sin galactorrea. ¿Qué estudios pides?",
+ "options": [
+  "Factor V Leiden, gen de protrombina y proteínas C y S",
+  "Células NK, citoquinas y tipificación HLA",
+  "Antifosfolípidos, TSH con anti-TPO y ecografía 3D",
+  "Insulina, andrógenos, LH y reserva ovárica"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estudio se inicia desde dos pérdidas y se centra en las tres causas tratables: síndrome antifosfolipídico, trastorno tiroideo y anomalía uterina.",
+ "pearl": "La prolactina solo se mide si hay oligomenorrea, amenorrea o galactorrea.",
+ "trap": "Pedir trombofilias hereditarias de rutina: su asociación con las pérdidas es débil o nula.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, pérdida gestacional recurrente",
+   "texto": "La evaluación inicial debe centrarse en las tres causas con tratamiento demostrado: Síndrome Antifosfolipídico, trastornos tiroideos y anomalías uterinas."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin otros factores de riesgo de trombosis no se recomiendan.",
+  "No: no predicen el desenlace ni llevan a un tratamiento eficaz.",
+  "Correcta: busca las tres causas con tratamiento.",
+  "No: no se recomiendan como estudio de rutina."
+ ]
+},
+{
+ "id": "gin-c113",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Pérdida gestacional recurrente: causa no identificada",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 33 años con cuatro pérdidas tempranas. Antifosfolípidos, tiroides, cavidad uterina y cariotipos son <span class='hy'>normales</span>. No tiene antecedente de trombosis ni está embarazada, y pide que le formulen algo para evitar otra pérdida. ¿Qué ofreces?",
+ "options": [
+  "Aspirina en dosis baja desde ahora",
+  "Heparina profiláctica al confirmar el embarazo",
+  "Aspirina y heparina hasta la semana 12",
+  "Acompañamiento y control temprano, sin antitrombóticos"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la pérdida recurrente sin causa, la aspirina, la heparina o su combinación no aumentan los nacidos vivos y no deben ofrecerse. El acompañamiento estructurado es el centro del manejo.",
+ "pearl": "El pronóstico suele ser favorable, incluso sin causa identificada: hay que decírselo a la pareja.",
+ "trap": "Extender a todas las pacientes el tratamiento del síndrome antifosfolipídico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, pérdida gestacional recurrente",
+   "texto": "el uso de aspirina, heparina o su combinación no mejora las tasas de nacidos vivos en mujeres con PGR inexplicada y no debe ser ofrecido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mejora la tasa de nacidos vivos en este grupo.",
+  "No: no mejora la tasa de nacidos vivos en este grupo.",
+  "No: es el esquema para el síndrome antifosfolipídico.",
+  "Correcta: es lo que tiene respaldo cuando no hay causa."
+ ]
+},
+{
+ "id": "gin-c114",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Pérdida gestacional recurrente: sangrado en un nuevo embarazo",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 35 años con <span class='hy'>tres pérdidas previas sin causa identificada</span>. Está en la semana 7, con embrión vivo en la ecografía, y consulta por <span class='hy'>sangrado vaginal escaso</span>. ¿Qué intervención puede aumentar la probabilidad de un nacido vivo?",
+ "options": [
+  "Progesterona vaginal",
+  "Heparina de bajo peso molecular",
+  "Prednisolona oral",
+  "Inmunoglobulina intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La progesterona vaginal aumentó los nacidos vivos en mujeres con pérdidas recurrentes que sangran en el embarazo actual.",
+ "pearl": "Sin sangrado, dar progesterona de forma profiláctica no ha mostrado un beneficio claro.",
+ "trap": "Formularla a toda mujer con pérdidas recurrentes, sangre o no.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, pérdida gestacional recurrente",
+   "texto": "mujeres con historia de pérdidas recurrentes que presentan sangrado en el embarazo actual"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el subgrupo que se benefició.",
+  "No: no aumenta los nacidos vivos en la pérdida inexplicada.",
+  "No: no se recomienda, por falta de eficacia y efectos adversos.",
+  "No: no se recomienda, por falta de eficacia y alto costo."
+ ]
+},
+{
+ "id": "gin-c115",
+ "tipo": "datos",
+ "topic": "Obstetricia · Pérdida gestacional recurrente: translocación balanceada",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Pareja con tres pérdidas gestacionales. El cariotipo muestra una <span class='hy'>translocación balanceada</span> en uno de los dos. Preguntan qué lograrían con fecundación in vitro y diagnóstico genético preimplantacional frente a la concepción natural. ¿Qué respondes?",
+ "options": [
+  "Aumenta la tasa acumulada de nacidos vivos",
+  "Evita por completo nuevas pérdidas",
+  "Reduce los abortos, no aumenta los nacidos vivos acumulados",
+  "No cambia los abortos ni el tiempo hasta el nacido vivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico preimplantacional puede reducir los abortos y el tiempo hasta un nacido vivo. No necesariamente aumenta la tasa acumulada de nacidos vivos.",
+ "pearl": "Aun con una anomalía cromosómica en los padres, el pronóstico acumulado de nacido vivo suele ser favorable.",
+ "trap": "Presentarlo como la única forma de tener un hijo sano.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, pérdida gestacional recurrente",
+   "texto": "El PGT-SR puede reducir el tiempo hasta lograr un nacido vivo y disminuir la tasa de abortos, pero no necesariamente aumenta la tasa acumulada de nacidos vivos en comparación con la concepción natural"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la tasa acumulada es similar a la de la concepción natural.",
+  "No: disminuye las pérdidas, no las elimina.",
+  "Correcta: menos abortos y menos tiempo, sin más nacidos vivos en total.",
+  "No: puede reducir ambos."
+ ]
+},
+{
+ "id": "gin-c116",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hipertensión posparto: cifra en rango severo",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 31 años en el día 5 después de una cesárea. En un control de la herida su PA es <span class='hy'>168/112 mmHg y se repite igual a los 15 minutos</span>. No tiene síntomas. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Nifedipino de liberación prolongada y control en 1 semana",
+  "Alfametildopa oral y control en 48 horas",
+  "Furosemida oral por 5 días",
+  "Nifedipino oral de acción rápida en menos de 60 minutos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una PA mayor de 160/110 mmHg es una emergencia aunque no haya síntomas. Se trata en 30 a 60 minutos con labetalol IV, hidralazina IV o nifedipino oral de acción rápida.",
+ "pearl": "La mayoría de las muertes maternas relacionadas con hipertensión ocurren en el posparto.",
+ "trap": "Esperar síntomas o dar el alta con un fármaco de acción lenta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, trastorno hipertensivo del posparto",
+   "texto": "requieren tratamiento en 30-60 minutos con labetalol IV, hidralazina IV o nifedipino oral de acción rápida"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sirve para el control posterior, no para la crisis.",
+  "No: es lenta y se desaconseja en el posparto.",
+  "No: ayuda con el volumen, pero no controla la crisis.",
+  "Correcta: es una de las tres opciones de acción rápida."
+ ]
+},
+{
+ "id": "gin-c117",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hipertensión posparto: metildopa después del parto",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 28 años, día 3 posparto, con hipertensión gestacional. Viene tomando <span class='hy'>alfametildopa desde el embarazo</span>. PA 148/94 mmHg, sin síntomas y con exámenes normales. Está decaída y somnolienta. ¿Qué haces con el antihipertensivo?",
+ "options": [
+  "Cambiarla por nifedipino de liberación prolongada",
+  "Aumentar la dosis de alfametildopa",
+  "Agregar furosemida y mantener la alfametildopa",
+  "Suspenderla y vigilar sin medicamento"
+ ],
+ "correct": 0,
+ "whyCorrect": "La metildopa es segura en el embarazo, pero se desaconseja después del parto porque causa sedación y debilidad y aumenta el riesgo de depresión. El nifedipino de liberación prolongada es una buena alternativa.",
+ "pearl": "Si la presión se mantiene por debajo de 110/80 mmHg, se reduce o se suspende el tratamiento.",
+ "trap": "Mantener por inercia el medicamento del embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, trastorno hipertensivo del posparto",
+   "texto": "su uso en el posparto se desaconseja debido a efectos secundarios maternos como sedación, debilidad y un riesgo incrementado de depresión"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, trastorno hipertensivo del posparto",
+   "texto": "se prefiere el nifedipino de liberación prolongada por respaldo en estudios de seguridad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla la presión y evita la sedación y el riesgo de depresión.",
+  "No: empeora la sedación.",
+  "No: deja el medicamento que se desaconseja.",
+  "No: la presión sigue alta y puede subir más en los próximos días."
+ ]
+},
+{
+ "id": "gin-c118",
+ "tipo": "datos",
+ "topic": "Obstetricia · Hipertensión posparto: momento del pico de presión",
+ "difficulty": "basica",
+ "src": "udea_gin26",
+ "vignette": "Vas a dar de alta a una mujer con hipertensión gestacional, en el día 2 posparto. Quieres citarla cuando sea más probable detectar el <span class='hy'>pico de presión arterial</span>. ¿En qué periodo ocurre?",
+ "options": [
+  "En las primeras 24 horas",
+  "Entre los días 5 y 10",
+  "En la tercera semana",
+  "En la sexta semana"
+ ],
+ "correct": 1,
+ "whyCorrect": "El pico ocurre entre el quinto y el décimo día, por la redistribución de líquidos. Por eso el control debe ser temprano.",
+ "pearl": "Se aconseja medir la presión en casa dos veces al día y un control semanal hasta la semana 6.",
+ "trap": "Citarla solo a las 6 semanas: el mayor riesgo ya pasó.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, trastorno hipertensivo del posparto",
+   "texto": "el pico hipertensivo ocurre entre el 5º y 10º día, por la redistribución del flujo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la presión sigue subiendo en los días siguientes.",
+  "Correcta: coincide con la redistribución de líquidos.",
+  "No: el pico es anterior.",
+  "No: para entonces la mayoría ya se resolvió."
+ ]
+},
+{
+ "id": "gin-c119",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Hipertensión posparto: presión alta que persiste",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 35 años que tuvo hipertensión gestacional. En el control de las <span class='hy'>14 semanas posparto</span>, la PA es 146/92 mmHg y se confirma con mediciones en casa. Asintomática, exámenes normales. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Hipertensión gestacional persistente",
+  "Preeclampsia posparto tardía",
+  "Hipertensión de novo posparto",
+  "Hipertensión arterial crónica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si la presión sigue alta después de las 12 semanas, el cuadro se reclasifica como hipertensión crónica.",
+ "pearl": "Estas mujeres tienen de 2 a 5 veces más riesgo cardiovascular y necesitan una evaluación anual.",
+ "trap": "Seguir atribuyéndola al embarazo y no iniciar el estudio de una hipertensión crónica.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, trastorno hipertensivo del posparto",
+   "texto": "Si las cifras tensionales persisten elevadas después de las 12 semanas, la condición se reclasifica como hipertensión crónica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hipertensión gestacional se resuelve antes de las 12 semanas.",
+  "No: aparece hasta las 6 semanas y con compromiso sistémico.",
+  "No: aparece entre las 48 horas y las 6 semanas, sin hipertensión previa.",
+  "Correcta: persiste más de 12 semanas después del parto."
+ ]
+},
+{
+ "id": "gin-c120",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Hiperprolactinemia: tumor grande con prolactina poco elevada",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 44 años con amenorrea y cefalea. La resonancia muestra una <span class='hy'>masa selar de 3,2 cm</span> que comprime el tallo. <span class='hy'>Prolactina 62 µg/L</span>, sin cambio al medirla en la muestra diluida. TSH y creatinina normales; no toma medicamentos. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Macroprolactinoma con efecto gancho",
+  "Tumor no productor con efecto de tallo",
+  "Prolactinoma gigante",
+  "Macroprolactinemia"
+ ],
+ "correct": 1,
+ "whyCorrect": "La prolactina de un prolactinoma sube con el tamaño del tumor. Una masa grande con menos de 100 µg/L indica que la compresión del tallo bloquea la dopamina: es el efecto de tallo.",
+ "pearl": "También lo causan el quiste de Rathke, el craneofaringioma, el meningioma y las metástasis.",
+ "trap": "Tratarlo como prolactinoma solo porque la prolactina está alta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hiperprolactinemia",
+   "texto": "valores de prolactina ligeramente elevados, pero típicamente por debajo de 100 µg/L en el contexto de un macroadenoma indican efecto de tallo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: al diluir la muestra, el valor habría subido mucho.",
+  "Correcta: hay discordancia entre el tamaño y la prolactina.",
+  "No: mide más de 4 cm y la prolactina sería mucho mayor.",
+  "No: suele ser asintomática y no explica la masa ni la amenorrea."
+ ]
+},
+{
+ "id": "gin-c121",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hiperprolactinemia: hallazgo sin síntomas",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 32 años a quien le midieron la prolactina en un chequeo: 74 µg/L, confirmada en 71. Tiene <span class='hy'>ciclos regulares, sin galactorrea ni cefalea</span>. No toma medicamentos; TSH, creatinina y prueba de embarazo son normales. ¿Qué estudio sigue?",
+ "options": [
+  "Resonancia de silla turca",
+  "Prueba de estímulo con TRH intravenosa",
+  "Precipitación con polietilenglicol",
+  "Campos visuales"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una prolactina alta sin síntomas sugiere macroprolactina: agregados grandes que alteran la prueba pero no tienen actividad biológica. Se confirma precipitándolos con polietilenglicol.",
+ "pearl": "La prolactina solo debería medirse si hay síntomas o signos que la justifiquen.",
+ "trap": "Pedir primero la resonancia: los incidentalomas hipofisarios son frecuentes y llevan a tratamientos innecesarios.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hiperprolactinemia",
+   "texto": "la mayoría de pacientes con macroprolactinemia son asintomáticos, y esto debe confirmarse mediante una prueba de precipitación con polietilenglicol"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: primero se descarta una causa no tumoral.",
+  "No: no identifica la macroprolactina.",
+  "Correcta: separa la macroprolactina, que es inactiva.",
+  "No: no hay tumor conocido ni síntomas visuales."
+ ]
+},
+{
+ "id": "gin-c122",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hiperprolactinemia: tratamiento del macroprolactinoma",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con amenorrea y galactorrea. Prolactina 640 µg/L y <span class='hy'>adenoma hipofisario de 1,8 cm</span>. Los campos visuales son normales, no hay apoplejía ni salida de líquido cefalorraquídeo, y desea embarazo más adelante. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Cabergolina",
+  "Resección transesfenoidal",
+  "Radioterapia hipofisaria",
+  "Anticonceptivo combinado y resonancia anual"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los agonistas dopaminérgicos son la primera línea, incluso en tumores grandes. La cabergolina normaliza la prolactina en el 83 % de los macroprolactinomas y también reduce el tumor.",
+ "pearl": "La cirugía se reserva para intolerancia o resistencia, apoplejía sintomática o fístula de líquido cefalorraquídeo.",
+ "trap": "Operar por el tamaño, como en otros adenomas hipofisarios.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hiperprolactinemia",
+   "texto": "La cabergolina logra normalización de la prolactina en 90 % de los microadenomas y en 83 % de los macroprolactinomas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: normaliza la prolactina, reduce el tumor y recupera la fertilidad.",
+  "No: se indica si falla o no se tolera el agonista, o si hay apoplejía o fístula.",
+  "No: se reserva para tumores resistentes o recurrentes.",
+  "No: no trata el tumor ni recupera la ovulación."
+ ]
+},
+{
+ "id": "gin-c123",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hiperprolactinemia: embarazo con microprolactinoma",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 29 años con <span class='hy'>microprolactinoma de 6 mm</span> en tratamiento con cabergolina. Consulta con 5 semanas de embarazo. No tiene cefalea ni síntomas visuales. ¿Qué haces?",
+ "options": [
+  "Mantener la cabergolina en la misma dosis",
+  "Reducir la cabergolina a la mitad",
+  "Programar cirugía en el segundo trimestre",
+  "Suspender la cabergolina y vigilar síntomas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al confirmar el embarazo se suspende la cabergolina en el microadenoma: el riesgo de que crezca es de solo 2 a 4 %.",
+ "pearl": "En los macroadenomas el riesgo llega al 21 %, así que el tratamiento se puede mantener.",
+ "trap": "Aplicar la misma conducta al micro y al macroadenoma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, hiperprolactinemia",
+   "texto": "para los microadenomas se suele suspender el tratamiento durante la gestación, pero en los macroadenomas este se puede mantener para disminuir el riesgo de progresión tumoral"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se puede mantener en el macroadenoma, no en el microadenoma.",
+  "No: exponer al feto con media dosis no tiene respaldo.",
+  "No: el tumor es pequeño y no da síntomas.",
+  "Correcta: el riesgo de crecimiento es bajo."
+ ]
+},
+{
+ "id": "gin-c124",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Oligohidramnios: índice y bolsillo discordantes",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Remiten a una gestante sana de 38 semanas para inducción por «líquido disminuido». El informe suma <span class='hy'>4,6 cm en los cuatro cuadrantes</span>. Tú mides la <span class='hy'>columna vertical más profunda: 2,8 cm</span>. No hay salida de líquido, el feto creció bien y su frecuencia cardíaca es normal. ¿Qué haces?",
+ "options": [
+  "Inducir el parto por oligohidramnios",
+  "Programar cesárea por oligohidramnios",
+  "Guiarse por el bolsillo vertical y seguir el control",
+  "Amnioinfusión y repetir el índice en 24 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El bolsillo vertical máximo es la medida de elección. El índice sobrediagnostica el oligohidramnios y aumenta inducciones y cesáreas sin mejorar los resultados del recién nacido. Con 2,8 cm, el líquido es normal.",
+ "pearl": "Los cortes de oligohidramnios son menos de 2 cm para el bolsillo y menos de 5 cm para el índice.",
+ "trap": "Intervenir por un índice bajo aislado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, oligohidramnios en embarazo único",
+   "texto": "el uso del BVM es la estrategia de elección porque reduce las intervenciones innecesarias sin aumentar los riesgos perinatales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: por el bolsillo vertical no hay oligohidramnios.",
+  "No: ni siquiera el oligohidramnios confirmado indica cesárea por sí solo.",
+  "Correcta: es más específico y evita intervenciones innecesarias.",
+  "No: el líquido es normal y esta terapia no está indicada."
+ ]
+},
+{
+ "id": "gin-c125",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Oligohidramnios: causa farmacológica",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 31 años con 29 semanas que toma <span class='hy'>ibuprofeno a diario desde hace 2 semanas</span> por lumbalgia. El bolsillo vertical máximo mide 1,6 cm. Los riñones y el crecimiento fetal son normales y no hay salida de líquido. ¿Cuál es la conducta?",
+ "options": [
+  "Suspender el ibuprofeno y hacer seguimiento ecográfico",
+  "Cambiar el ibuprofeno por naproxeno",
+  "Finalizar el embarazo tras corticosteroides",
+  "Iniciar sildenafil oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antiinflamatorios no esteroideos causan oligohidramnios. Se suspenden de inmediato y se sigue de cerca con ecografía y pruebas de bienestar fetal.",
+ "pearl": "Los inhibidores de la enzima convertidora de angiotensina también lo causan: pregunta siempre por medicamentos.",
+ "trap": "Buscar causas complejas sin revisar lo que toma la paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, oligohidramnios en embarazo único",
+   "texto": "ante el uso de AINES o IECAs, se debe proceder a la suspensión inmediata del medicamento, e iniciar un seguimiento estricto mediante ecografía y pruebas de bienestar fetal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: retira la causa y vigila la respuesta.",
+  "No: es de la misma clase y mantiene el problema.",
+  "No: la causa se puede corregir y el feto es muy prematuro.",
+  "No: debe evitarse, por el aumento de mortalidad en recién nacidos."
+ ]
+},
+{
+ "id": "gin-c126",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Oligohidramnios: forma grave después de las 34 semanas",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con <span class='hy'>35 semanas</span>. El bolsillo vertical máximo mide <span class='hy'>0,7 cm</span>, confirmado en una segunda medición. Las membranas están íntegras y el crecimiento fetal es normal. ¿Cuál es la conducta?",
+ "options": [
+  "Hidratación oral y ecografía en 2 semanas",
+  "Pruebas de bienestar semanales hasta las 39 semanas",
+  "Amnioinfusiones seriadas hasta el término",
+  "Monitoría intensiva y planear el parto de inmediato"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un bolsillo menor de 1 cm es oligohidramnios grave. Después de las 34 semanas, el riesgo de asfixia o muerte fetal justifica planear el parto de inmediato.",
+ "pearl": "El oligohidramnios no contraindica el parto vaginal, pero exige monitoría continua por la compresión del cordón.",
+ "trap": "Manejar igual una forma leve y una grave.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, oligohidramnios en embarazo único",
+   "texto": "Se debe considerar el monitoreo fetal intensivo y la planificación inmediata del parto debido al elevado riesgo de asfixia o muerte fetal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hidratación ayuda en formas leves y aisladas.",
+  "No: la forma es grave y esperar aumenta el riesgo fetal.",
+  "No: siguen en investigación, para la falta de líquido por falla renal fetal.",
+  "Correcta: forma grave después de las 34 semanas."
+ ]
+},
+{
+ "id": "gin-c127",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas en el embarazo: pruebas discordantes",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 14 semanas que nació en una zona endémica de Santander. La ELISA de antígenos totales es <span class='hy'>positiva</span> y la ELISA recombinante es <span class='hy'>negativa</span>. Está asintomática. ¿Cuál es el paso a seguir?",
+ "options": [
+  "Confirmar Chagas crónico con la primera prueba",
+  "Hacer una tercera prueba",
+  "Descartar la infección y seguir el control usual",
+  "Pedir gota gruesa para definir el diagnóstico"
+ ],
+ "correct": 1,
+ "whyCorrect": "El diagnóstico exige que la prueba de tamizaje y la complementaria sean positivas. Si no coinciden, una tercera prueba define el caso.",
+ "pearl": "El caso se notifica al Sivigila desde que la prueba de tamizaje es positiva, como probable.",
+ "trap": "Confirmar o descartar la enfermedad con una sola prueba.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, enfermedad de Chagas",
+   "texto": "Cuando hay discordancia entre los resultados se requiere una tercera prueba."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se necesitan dos pruebas positivas.",
+  "Correcta: resuelve la discordancia.",
+  "No: una prueba negativa no anula la primera.",
+  "No: los métodos directos sirven en la fase aguda y en la infección congénita."
+ ]
+},
+{
+ "id": "gin-c128",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas en el embarazo: recién nacido expuesto",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Lactante de 2 meses, hijo de una mujer con Chagas crónico. El examen parasitológico al nacer fue negativo, pero <span class='hy'>al repetirlo hoy es positivo</span>. Está asintomático y crece bien. ¿Cuál es la conducta?",
+ "options": [
+  "Esperar la serología a los 10 meses",
+  "Tratar solo si aparecen síntomas",
+  "Iniciar tratamiento con benznidazol",
+  "Suspender la lactancia y repetir el examen"
+ ],
+ "correct": 2,
+ "whyCorrect": "El parásito confirma Chagas congénito, que se comporta como infección aguda y se trata aunque no haya síntomas. El tratamiento temprano es seguro y muy efectivo.",
+ "pearl": "Después se sigue con serología hasta tener al menos dos resultados negativos consecutivos.",
+ "trap": "Tranquilizarse porque el niño está asintomático o porque el primer examen fue negativo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, enfermedad de Chagas",
+   "texto": "La ausencia de síntomas al nacer no implica ausencia de enfermedad"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, enfermedad de Chagas",
+   "texto": "ese tratamiento cuando es precoz es seguro y 100 % efectivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el parásito ya confirma la infección.",
+  "No: la mayoría no tiene síntomas al inicio y puede enfermar años después.",
+  "Correcta: toda infección congénita temprana se trata.",
+  "No: la leche materna no transmite el parásito, salvo grietas con sangre."
+ ]
+},
+{
+ "id": "gin-c129",
+ "tipo": "conducta",
+ "topic": "Ginecología · Menopausia: resequedad vaginal",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 63 años, <span class='hy'>con útero</span>, sin bochornos. Tiene resequedad, ardor y dolor con las relaciones, sin mejoría tras 3 meses de lubricantes e hidratantes. La mucosa vaginal está pálida y delgada. No tiene contraindicación para hormonas. ¿Qué le ofreces?",
+ "options": [
+  "Estrógeno oral más progestágeno",
+  "Estrógeno vaginal más progestágeno oral",
+  "Testosterona transdérmica",
+  "Estrógeno vaginal en dosis baja, solo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es el síndrome urogenital de la menopausia. El estrógeno vaginal en dosis baja casi no se absorbe, así que no necesita progestágeno, aunque la mujer tenga útero.",
+ "pearl": "En los casos leves se empieza con lubricantes e hidratantes vaginales.",
+ "trap": "Agregar progestágeno por reflejo a toda mujer con útero que recibe estrógeno.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "la dosis es baja, no ocurre absorción hormonal sistémica significativa y por tanto no se requiere el uso concomitante de progestágenos en mujeres con útero"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía sistémica es para los síntomas vasomotores.",
+  "No: con dosis vaginal baja el progestágeno sobra.",
+  "No: se considera para el deseo sexual hipoactivo.",
+  "Correcta: trata la atrofia sin absorción sistémica significativa."
+ ]
+},
+{
+ "id": "gin-c130",
+ "tipo": "conducta",
+ "topic": "Ginecología · Menopausia: bochornos y riesgo cardiovascular intermedio",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 54 años con útero, última menstruación hace 3 años y bochornos que no la dejan dormir. Es hipertensa controlada. No ha tenido trombosis, cáncer ni eventos cardiovasculares. Su <span class='hy'>riesgo cardiovascular a 10 años es del 7 %</span>. ¿Qué opción es la más adecuada?",
+ "options": [
+  "Terapia hormonal por vía oral",
+  "Terapia hormonal por vía transdérmica",
+  "Evitar toda terapia hormonal por su riesgo",
+  "Estrógeno vaginal para los bochornos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tiene menos de 60 años y menos de 10 de menopausia. Con riesgo de 5 a 10 % se puede considerar terapia hormonal por vía transdérmica.",
+ "pearl": "No se recomienda si el riesgo supera el 10 %, si tiene 60 años o más, o si pasaron más de 10 años desde la menopausia.",
+ "trap": "Negar la terapia por cualquier factor de riesgo, o dar la vía oral sin calcularlo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia, figura 1",
+   "texto": "Puede considerar terapia hormonal vía transdérmica"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "La terapia hormonal es apropiada para el tratamiento de los síntomas vasomotores en mujeres sanas al momento de la menopausia, dentro de 10 años de ésta y que sean menores de 60 años"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para riesgo menor de 5 % y máximo un factor de riesgo.",
+  "Correcta: es la vía sugerida con riesgo de 5 a 10 %.",
+  "No: se desaconseja cuando el riesgo supera el 10 %.",
+  "No: no se absorbe lo suficiente para tratar los bochornos."
+ ]
+},
+{
+ "id": "gin-c131",
+ "tipo": "datos",
+ "topic": "Ginecología · Menopausia: etapas del envejecimiento reproductivo",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 49 años. En el último año sus <span class='hy'>menstruaciones se separaron hasta 70 días</span>; la última fue hace 2 meses. La FSH, tomada en fase folicular temprana, es de 32 UI/L. No usa hormonas. ¿En qué etapa está?",
+ "options": [
+  "Etapa reproductiva tardía",
+  "Transición menopáusica temprana",
+  "Transición menopáusica tardía",
+  "Posmenopausia temprana"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los intervalos de 60 días o más, con FSH mayor de 25 UI/L, corresponden a la transición menopáusica tardía.",
+ "pearl": "La menopausia se define en retrospectiva, tras 12 meses seguidos sin menstruar.",
+ "trap": "Diagnosticar menopausia por la FSH alta: en esta etapa es variable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "Durante la transición menopáusica tardía hay mayor variabilidad de los ciclos, siendo infrecuentes (≥60 días)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los ciclos se acortan y no hay pausas largas.",
+  "No: los ciclos varían 7 días o más, sin llegar a 60 de separación.",
+  "Correcta: intervalos de 60 días o más y FSH mayor de 25 UI/L.",
+  "No: exige 12 meses sin menstruar."
+ ]
+},
+{
+ "id": "gin-c132",
+ "tipo": "conducta",
+ "topic": "Cardio-obstetricia · Consulta preconcepcional",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 28 años con miocardiopatía dilatada que desea embarazarse. Está en tratamiento completo y su <span class='hy'>fracción de eyección es del 26 %</span>. ¿Qué le recomiendas?",
+ "options": [
+  "Evitar el embarazo y usar un método de larga duración",
+  "Embarazarse y hacer control cardiológico trimestral",
+  "Embarazarse tras suspender el tratamiento cardíaco",
+  "Embarazarse y programar cesárea a las 34 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una fracción de eyección menor de 30 % es categoría IV de la OMS modificada. El riesgo de muerte materna es muy alto y se aconseja con firmeza evitar el embarazo.",
+ "pearl": "La mayoría de las mujeres con cardiopatía sí pueden tener un embarazo exitoso, si antes se estratifica el riesgo. La hipertensión pulmonar grave también es categoría IV.",
+ "trap": "Prohibir el embarazo a todas las mujeres con cardiopatía, o autorizarlo sin clasificar el riesgo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, cardiopatía y embarazo",
+   "texto": "deben recibir un consejo firme para evitar el embarazo debido al riesgo prohibitivamente alto de muerte materna"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: categoría IV y método sin estrógenos de larga duración.",
+  "No: el riesgo es prohibitivo aun con seguimiento.",
+  "No: además del riesgo, quedaría sin tratamiento.",
+  "No: el riesgo materno está en todo el embarazo y el posparto."
+ ]
+},
+{
+ "id": "gin-c133",
+ "tipo": "conducta",
+ "topic": "Cardio-obstetricia · Válvula mecánica y heparina",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con válvula mitral mecánica y 7 semanas de embarazo. Necesita <span class='hy'>8 mg diarios de warfarina</span> y prefiere cambiarla por enoxaparina durante el primer trimestre. ¿Cuál es la condición para hacerlo de forma segura?",
+ "options": [
+  "Usar una dosis fija según el peso inicial",
+  "Usar dosis profiláctica más aspirina",
+  "Ajustar la dosis cada semana según anti-Xa",
+  "Controlar la dosis con TTPa cada mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "La enoxaparina exige medir anti-Xa (meta 0,8 a 1,2 U/mL) y ajustar la dosis cada semana. Sin esos niveles está contraindicada, porque la dosis fija se asocia con trombosis de la válvula.",
+ "pearl": "Con menos de 5 mg diarios de warfarina, el riesgo de embriopatía es bajo y se puede continuar.",
+ "trap": "Pasar a enoxaparina por peso y no volver a controlarla.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, cardiopatía y embarazo",
+   "texto": "requieren un monitoreo estricto de niveles de anti-Xa (0,8 a 1,2 U/ml) y dosis ajustadas semanalmente"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, cardiopatía y embarazo",
+   "texto": "se contraindica el uso de HBPM si no se dispone de dichos niveles"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dosis fija sin control se asocia con trombosis valvular.",
+  "No: la dosis profiláctica no protege una válvula mecánica.",
+  "Correcta: anti-Xa y ajuste semanal.",
+  "No: el control recomendado es con anti-Xa, no con TTPa."
+ ]
+},
+{
+ "id": "gin-c134",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: confirmación diagnóstica",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con dismenorrea incapacitante desde la adolescencia, dolor profundo con las relaciones y dolor al defecar durante la menstruación. Al examen hay un <span class='hy'>nódulo doloroso en el ligamento uterosacro</span>. ¿Qué estudio pides para confirmar la sospecha?",
+ "options": [
+  "CA-125 sérico",
+  "Ecografía de mapeo para endometriosis",
+  "Laparoscopia diagnóstica como primer paso",
+  "Medición de microARN en sangre"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hoy el diagnóstico se hace con imágenes: ecografía de mapeo (sensibilidad 93 % y especificidad 96 %) o resonancia magnética.",
+ "pearl": "El tratamiento hormonal continuo es la primera línea si hay dolor y no busca embarazo. La cirugía queda para fallas, contraindicaciones o daño de órganos.",
+ "trap": "Exigir una laparoscopia para el diagnóstico y retrasar el tratamiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2026, qué hay de nuevo en endometriosis",
+   "texto": "Con ecografía de mapeo para endometriosis (sensibilidad de 93 % y especificidad del 96 %) o con resonancia magnética"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no figura entre los estudios para confirmarla.",
+  "Correcta: es muy precisa y no invasiva.",
+  "No: la cirugía ya no es necesaria como primer paso diagnóstico.",
+  "No: los biomarcadores aún no tienen aplicación clínica definitiva."
+ ]
 }
 ],
   "fichas": [

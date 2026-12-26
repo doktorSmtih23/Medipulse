@@ -433,8 +433,70 @@ MP_CONTENIDO.agregar({
         "No: es una biopsia falsa positiva: el resultado fue benigno.",
         "No: no hubo cáncer que tratar; es una biopsia falsa positiva."
       ]
-    }
-  ],
+    },
+{
+ "id": "mas-c14",
+ "tipo": "conducta",
+ "topic": "Mastalgia · Estudio inicial",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 28 años con dolor en ambas mamas <span class='hy'>la semana previa a la menstruación</span>, desde hace 6 meses. El examen de mamas y axilas es <span class='hy'>normal</span> y no tiene factores de riesgo de cáncer. Teme tener cáncer. ¿Cuál es la conducta?",
+ "options": [
+  "Ecografía mamaria bilateral",
+  "Mamografía y ecografía",
+  "Medir prolactina y estradiol",
+  "Tranquilizarla y ajustar el sostén"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es una mastalgia cíclica. Con menos de 40 años, examen normal y sin factores de riesgo, no se necesitan imágenes. Explicarle que no hay signos de cáncer y usar un sostén adecuado suele bastar.",
+ "pearl": "El cáncer rara vez se presenta solo con dolor: la asociación va de 0,4 a 0,6 %.",
+ "trap": "Pedir imágenes para calmar la ansiedad: generan hallazgos sin importancia y más preocupación.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Las mujeres menores de 40 años, con examen físico negativo y sin los factores de riesgo ya mencionados, no requieren estudio imaginológico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pide si hay una anomalía palpable o factores de riesgo.",
+  "No: no se justifica a esta edad con examen normal.",
+  "No: no se ha demostrado una causa hormonal que guíe el manejo.",
+  "Correcta: es suficiente en la gran mayoría de los casos."
+ ]
+},
+{
+ "id": "mas-c15",
+ "tipo": "conducta",
+ "topic": "Mastalgia · Primer medicamento",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 36 años con mastalgia cíclica, examen normal y sin signos de cáncer. Tras 4 meses de <span class='hy'>sostén deportivo ajustado y frío local</span>, el dolor aún interfiere con su trabajo. ¿Cuál es el primer medicamento que indicas?",
+ "options": [
+  "Danazol oral",
+  "Diclofenaco tópico",
+  "Tamoxifeno oral",
+  "Furosemida en fase lútea"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si las medidas locales fallan y el dolor limita la vida diaria, la primera línea es un antiinflamatorio tópico, 2 a 3 veces al día. El diclofenaco y el piroxicam son los más efectivos.",
+ "pearl": "El danazol y el tamoxifeno se dejan para casos graves que no respondieron, formulados por especialista.",
+ "trap": "Usar diuréticos: no se ha demostrado que la retención de líquidos cause el dolor.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Los antiinflamatorios tópicos constituyen la primera línea de tratamiento farmacológico."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para casos graves y tiene efectos adversos en cerca del 30 %.",
+  "Correcta: es eficaz y evita los efectos sistémicos.",
+  "No: se reserva para casos graves, por especialista.",
+  "No: los diuréticos no tienen lugar en este manejo."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": [],
   "revision": "verificada"

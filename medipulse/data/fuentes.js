@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"udea_gin24", t:"Memorias del XXXII Curso de actualización en Ginecología y Obstetricia 2024", r:"Universidad de Antioquia, Facultad de Medicina, 2024", y:2024, k:"book"},
   {id:"ijerph_riesgo21", t:"Foundational Statistical Principles in Medical Research: A Tutorial on Odds Ratios, Relative Risk, Absolute Risk, and Number Needed to Treat", r:"Int J Environ Res Public Health, 2021;18(11):5669", y:2021, k:"review", u:"https://doi.org/10.3390/ijerph18115669"},
   {id:"svs_varices23", t:"Clinical practice guidelines for the management of varicose veins of the lower extremities, Part II (SVS/AVF/AVLS)", r:"J Vasc Surg Venous Lymphat Disord, 2024;12(1):101670", y:2023, k:"guideline", u:"https://doi.org/10.1016/j.jvsv.2023.08.011"},
   {id:"ash_vwtx21", t:"ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease", r:"Blood Advances, 2021", y:2021, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2020003264"},
