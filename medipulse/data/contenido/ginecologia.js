@@ -2963,6 +2963,177 @@ MP_CONTENIDO.agregar({
   "No: el riesgo persiste de por vida.",
   "No: se omite la evaluación posparto."
  ]
+},
+{
+ "id": "gin-c85",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología ginecológica · SOP: tamizaje de la glucemia",
+ "difficulty": "residencia",
+ "src": "sop_int23",
+ "vignette": "Mujer de 25 años con diagnóstico reciente de síndrome de ovario poliquístico. <span class='hy'>IMC de 22 kg/m²</span>, sin diabetes conocida. ¿Cuál es la prueba más exacta para evaluar su estado glucémico?",
+ "options": [
+  "Hemoglobina glucosilada",
+  "Glucemia en ayunas",
+  "Curva de tolerancia con 75 g de glucosa",
+  "Insulina en ayunas con índice HOMA"
+ ],
+ "correct": 2,
+ "whyCorrect": "La prueba de tolerancia oral con 75 g es la más exacta para evaluar la glucemia en SOP, sin importar el IMC. La glucemia en ayunas o la HbA1c se consideran si no puede hacerse, con una exactitud bastante menor.",
+ "pearl": "SOP: curva con 75 g aunque la paciente sea delgada.",
+ "trap": "Omitir la curva porque el IMC es normal.",
+ "cita": [
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.9.9",
+   "texto": "Healthcare professionals and women with PCOS should recommend the 75-g oral glucose tolerance test (OGTT) as the most accurate test to assess glycaemic status in PCOS, regardless of BMI."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.9.10",
+   "texto": "If an OGTT cannot be performed, fasting plasma glucose and/or glycated haemoglobin (HbA1c) could be considered, noting significantly reduced accuracy."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
+  "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
+  "Correcta: la más exacta, con cualquier IMC.",
+  "No: no es la prueba recomendada para el estado glucémico."
+ ]
+},
+{
+ "id": "gin-c86",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · SOP: hirsutismo y ciclos irregulares",
+ "difficulty": "basica",
+ "src": "sop_int23",
+ "vignette": "Mujer de 23 años con síndrome de ovario poliquístico, IMC de 24 kg/m² y glucemia normal. Le molestan el <span class='hy'>hirsutismo y los ciclos irregulares</span>. No desea embarazo y no tiene contraindicación para estrógenos. ¿Qué fármaco es preferible para empezar?",
+ "options": [
+  "Metformina sola",
+  "Espironolactona sola",
+  "Letrozol en ciclos",
+  "Anticonceptivo combinado"
+ ],
+ "correct": 3,
+ "whyCorrect": "Para el hirsutismo y los ciclos irregulares se prefiere el anticonceptivo oral combinado sobre la metformina. La metformina se prefiere cuando la indicación es metabólica.",
+ "pearl": "SOP: anticonceptivo para vello y ciclos; metformina para lo metabólico.",
+ "trap": "Dar metformina a toda paciente con SOP sin mirar el motivo de consulta.",
+ "cita": [
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 4.4.1",
+   "texto": "COCP could be used over metformin for management of hirsutism in irregular menstrual cycles in PCOS."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 4.4.2",
+   "texto": "Metformin could be used over COCP for metabolic indications in PCOS."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se prefiere para indicaciones metabólicas.",
+  "No: el antiandrógeno se reserva para la respuesta insuficiente y exige anticoncepción eficaz.",
+  "No: es para inducir la ovulación cuando se busca embarazo.",
+  "Correcta: cubre el hirsutismo y los ciclos irregulares."
+ ]
+},
+{
+ "id": "gin-c87",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · SOP: infertilidad anovulatoria",
+ "difficulty": "residencia",
+ "src": "sop_int23",
+ "vignette": "Mujer de 29 años con síndrome de ovario poliquístico, <span class='hy'>anovulatoria</span>, con deseo de embarazo desde hace 14 meses. Las trompas son permeables y el espermograma es normal. Prueba de embarazo negativa. ¿Cuál es el tratamiento farmacológico de primera línea?",
+ "options": [
+  "Citrato de clomifeno",
+  "Metformina",
+  "Gonadotropinas",
+  "Letrozol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El letrozol es la primera línea para inducir la ovulación en mujeres infértiles anovulatorias con SOP y sin otro factor de infertilidad. En muchos países su uso está fuera de indicación, lo que se debe informar a la paciente.",
+ "pearl": "SOP con infertilidad anovulatoria: letrozol primero.",
+ "trap": "Seguir usando clomifeno como primera opción por costumbre.",
+ "cita": [
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.3.1",
+   "texto": "Letrozole should be the first-line pharmacological treatment for ovulation induction in infertile anovulatory women with PCOS, with no other infertility factors."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.3.2",
+   "texto": "The use of letrozole is still off-label in many countries."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una alternativa; la primera línea es el letrozol.",
+  "No: puede usarse, pero hay inductores más eficaces.",
+  "No: no son la primera línea.",
+  "Correcta: primera línea si no hay otro factor de infertilidad."
+ ]
+},
+{
+ "id": "gin-c88",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · SOP: antiandrógeno e hirsutismo persistente",
+ "difficulty": "dificil",
+ "src": "sop_int23",
+ "vignette": "Mujer de 26 años con síndrome de ovario poliquístico. Tras <span class='hy'>8 meses de anticonceptivo oral combinado</span> y depilación, el hirsutismo sigue siendo importante. Tolera bien el anticonceptivo y es sexualmente activa. ¿Qué ajuste es el más adecuado?",
+ "options": [
+  "Cambiar el anticonceptivo por espironolactona",
+  "Cambiar el anticonceptivo por metformina",
+  "Añadir espironolactona sin suspenderlo",
+  "Mantener igual hasta completar dos años"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la respuesta es insuficiente tras al menos 6 meses de anticonceptivo o medidas cosméticas, puede añadirse un antiandrógeno junto con anticoncepción eficaz, por el riesgo de subvirilización de un feto masculino.",
+ "pearl": "Antiandrógeno: tras 6 meses sin respuesta y con anticoncepción eficaz.",
+ "trap": "Reemplazar el anticonceptivo por el antiandrógeno y dejarla sin protección.",
+ "cita": [
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 4.6.1",
+   "texto": "In combination with effective contraception, anti-androgens could be considered to treat hirsutism in women with PCOS, if there is a suboptimal response after a minimum of 6 months of COCP and/or cosmetic therapy."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 4.6.3",
+   "texto": "the risks of incomplete development of external genital structures of male foetuses (undervirilization) when anti-androgens are used"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: quedaría expuesta al antiandrógeno sin anticoncepción eficaz.",
+  "No: para el hirsutismo se prefiere el anticonceptivo sobre la metformina.",
+  "Correcta: antiandrógeno añadido, con anticoncepción eficaz.",
+  "No: ya pasaron los 6 meses mínimos para valorar la respuesta."
+ ]
+},
+{
+ "id": "gin-c89",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · SOP: riesgo de cáncer de endometrio",
+ "difficulty": "residencia",
+ "src": "sop_int23",
+ "vignette": "Mujer de 31 años con síndrome de ovario poliquístico, <span class='hy'>ciclos regulares con tratamiento</span> y sin sangrado anormal. Leyó que tiene más riesgo de cáncer de endometrio y pide tamizaje. ¿Qué le indicas?",
+ "options": [
+  "Ecografía transvaginal anual para medir endometrio",
+  "Biopsia de endometrio al diagnóstico y cada 3 años",
+  "Informar del riesgo, sin tamizaje de rutina",
+  "Histeroscopia diagnóstica antes de los 35 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "El SOP aumenta de forma marcada el riesgo de hiperplasia y cáncer de endometrio antes de la menopausia, pero la probabilidad absoluta es baja. Se informa a la paciente y no se recomienda el tamizaje de rutina.",
+ "pearl": "SOP: riesgo relativo alto, riesgo absoluto bajo; sin tamizaje endometrial de rutina.",
+ "trap": "Convertir un riesgo relativo alto en indicación de tamizaje para todas.",
+ "cita": [
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.11.2",
+   "texto": "Women with PCOS should be informed about the increased risk of endometrial hyperplasia and endometrial cancer, acknowledging that the overall chance of developing endometrial cancer is low; therefore, routine screening is not recommended."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda tamizaje de rutina.",
+  "No: la biopsia se considera si se detecta un endometrio engrosado en exceso.",
+  "Correcta: informar, sin tamizaje de rutina.",
+  "No: no hay indicación en una paciente sin síntomas."
+ ]
 }
 ],
   "fichas": [
