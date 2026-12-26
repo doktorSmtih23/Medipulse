@@ -7913,6 +7913,657 @@ MP_CONTENIDO.agregar({
   "Correcta: 2 + 2 + 2 + 2 + 1.",
   "No: el consuelo suma 1 punto."
  ]
+},
+{
+ "id": "ped-c236",
+ "tipo": "conducta",
+ "topic": "Neurología · Perímetro cefálico: caída de percentiles",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 6 meses. Su perímetro cefálico estaba en el <span class='hy'>percentil 50 a los 2 meses y hoy está en el 10</span>. La medición se repitió y es correcta. ¿Qué haces?",
+ "options": [
+  "Control en 3 meses: sigue sobre el percentil 3",
+  "Tranquilizar si los padres tienen cabeza pequeña",
+  "Iniciar el estudio con resonancia cerebral",
+  "Aumentar el aporte calórico y medir en 2 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "La caída acelerada indica que el cerebro crece menos de lo esperado, aunque el valor aún sea normal. Se estudia con resonancia cerebral, electroencefalograma y evaluación metabólica básica.",
+ "pearl": "La tendencia de la curva pesa más que una medición aislada.",
+ "trap": "Esperar a que baje del percentil 3 para estudiar.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica",
+   "texto": "El protocolo diagnóstico inicial debe incluir neuroimagen (resonancia magnética cerebral), electroencefalograma y evaluación metabólica básica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la alarma es la caída, no el valor aislado.",
+  "No: la forma familiar sigue una curva estable.",
+  "Correcta: busca la causa de una microcefalia progresiva.",
+  "No: retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "ped-c237",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Perímetro cefálico: macrocefalia familiar",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 9 meses con perímetro cefálico en el percentil 98 desde el nacimiento, <span class='hy'>con curva paralela y desarrollo normal</span>. La fontanela es blanda y su padre tiene la cabeza grande. ¿Qué es más probable?",
+ "options": [
+  "Hidrocefalia",
+  "Macrocefalia familiar benigna",
+  "Hematoma subdural crónico",
+  "Enfermedad por depósito"
+ ],
+ "correct": 1,
+ "whyCorrect": "La curva estable y paralela, el desarrollo normal y el antecedente familiar apoyan la forma benigna. Es la causa más frecuente de macrocefalia.",
+ "pearl": "Cruzar percentiles, la fontanela tensa o el vómito obligan a pedir neuroimagen.",
+ "trap": "Pedir tomografía a todo niño con cabeza grande.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica",
+   "texto": "Se caracteriza por una curva de crecimiento estable y paralela en percentiles altos, con desarrollo neurológico normal y antecedentes familiares positivos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la curva cruzaría percentiles.",
+  "Correcta: es una variante no patológica.",
+  "No: habría aceleración de la curva o síntomas.",
+  "No: suele haber retraso o regresión."
+ ]
+},
+{
+ "id": "ped-c238",
+ "tipo": "datos",
+ "topic": "Nutrición · Alimentación complementaria: momento de inicio",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante sano, a término, con <span class='hy'>lactancia materna exclusiva</span> y buen crecimiento. ¿A qué edad recomiendas iniciar la alimentación complementaria?",
+ "options": [
+  "A los 3 meses",
+  "A los 4 meses",
+  "A los 6 meses",
+  "A los 9 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el lactante sano con lactancia materna exclusiva se inicia a los 6 meses. Con fórmula, total o parcial, puede iniciarse desde los 4 meses.",
+ "pearl": "Antes de los 4 meses aumentan las infecciones; después de los 9 meses, la deficiencia de hierro.",
+ "trap": "Aplicar la misma edad a quienes reciben fórmula y a quienes reciben leche materna.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
+   "texto": "Para lactantes sanos alimentados exclusivamente con leche materna, se recomienda el inicio de la alimentación complementaria a los 6 meses de edad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de atragantamiento e infecciones.",
+  "No: es posible si recibe fórmula.",
+  "Correcta: es la edad con lactancia exclusiva.",
+  "No: aumenta el riesgo de anemia."
+ ]
+},
+{
+ "id": "ped-c239",
+ "tipo": "conducta",
+ "topic": "Nutrición · Alimentación complementaria: alimento que se evita",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Una madre quiere usar un producto natural para la tos de su hija de <span class='hy'>8 meses</span>. ¿Cuál debe evitar por el riesgo de botulismo?",
+ "options": [
+  "Miel de abeja",
+  "Huevo cocido",
+  "Puré de zanahoria",
+  "Yogur natural"
+ ],
+ "correct": 0,
+ "whyCorrect": "La miel puede contener esporas de Clostridium botulinum, que germinan en el intestino inmaduro. Las memorias aconsejan evitarla en los primeros 2 años.",
+ "pearl": "El botulismo del lactante se manifiesta con estreñimiento, llanto débil e hipotonía.",
+ "trap": "Creer que un producto natural es seguro a cualquier edad.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
+   "texto": "Miel de abeja Potencial contaminación con esporas de Clostridioides botulinum"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: puede llevar esporas.",
+  "No: su introducción temprana favorece la tolerancia.",
+  "No: no se asocia con botulismo por esporas.",
+  "No: no se asocia con botulismo por esporas."
+ ]
+},
+{
+ "id": "ped-c240",
+ "tipo": "conducta",
+ "topic": "Nutrición · Alimentación complementaria: rechazo de un alimento",
+ "difficulty": "basica",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 8 meses que <span class='hy'>rechazó la ahuyama tres veces</span>. Crece bien y acepta otros alimentos. ¿Qué le aconsejas a la madre?",
+ "options": [
+  "Suspenderla hasta el año",
+  "Mezclarla con azúcar",
+  "Ofrecerla de nuevo, sin forzar",
+  "Darla cuando tenga mucha hambre"
+ ],
+ "correct": 2,
+ "whyCorrect": "El rechazo a lo nuevo es habitual. Se necesitan entre 6 y 15 exposiciones para que el niño acepte un alimento.",
+ "pearl": "El cuidador debe responder a las señales de hambre y saciedad.",
+ "trap": "Concluir que el alimento no le gusta tras pocos intentos.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
+   "texto": "se requieren entre 6 y 15 exposiciones al alimento para favorecer la aceptación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reduce la variedad de la dieta.",
+  "No: el azúcar se evita en los primeros 2 años.",
+  "Correcta: la exposición repetida mejora la aceptación.",
+  "No: ignora las señales del niño."
+ ]
+},
+{
+ "id": "ped-c241",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Tamizaje neonatal: hiperplasia suprarrenal",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido de 12 días con vómito, deshidratación y mala ganancia de peso. <span class='hy'>Sodio 118 mEq/L y potasio 7,1 mEq/L</span>. ¿Qué prueba confirma la sospecha?",
+ "options": [
+  "Cloro en sudor",
+  "17-hidroxiprogesterona",
+  "Fenilalanina plasmática",
+  "Actividad de biotinidasa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es una crisis perdedora de sal por hiperplasia suprarrenal congénita. La 17-hidroxiprogesterona está elevada por el déficit de 21-hidroxilasa.",
+ "pearl": "Se trata con hidrocortisona, sodio y fludrocortisona, sin esperar el resultado si hay crisis.",
+ "trap": "Atribuir el cuadro a estenosis pilórica, que cursa con potasio bajo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
+   "texto": "Deshidratación, emesis, hiponatremia, hiperkalemia, crisis perdedora de sal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evalúa fibrosis quística.",
+  "Correcta: se acumula por el bloqueo enzimático.",
+  "No: evalúa fenilcetonuria.",
+  "No: evalúa déficit de biotinidasa."
+ ]
+},
+{
+ "id": "ped-c242",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Tamizaje neonatal: galactosemia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Recién nacida de 7 días, alimentada con leche materna, con vómito, ictericia, hepatomegalia y letargia. Tiene <span class='hy'>cataratas y sepsis por E. coli</span>. ¿Qué enfermedad sospechas?",
+ "options": [
+  "Galactosemia",
+  "Fenilcetonuria",
+  "Fibrosis quística",
+  "Hipotiroidismo congénito"
+ ],
+ "correct": 0,
+ "whyCorrect": "El déficit de galactosa-1-fosfato uridiltransferasa causa toxicidad hepática, renal y cerebral al iniciar la leche. Se asocia con cataratas y sepsis por E. coli.",
+ "pearl": "Se suspenden la leche materna y las fórmulas con lactosa.",
+ "trap": "Tratar la sepsis sin buscar la enfermedad de base.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
+   "texto": "ictericia, emesis, letargia, hepatomegalia e insuficiencia hepática, sepsis por E.coli"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: aparece al recibir lactosa.",
+  "No: no causa falla hepática neonatal.",
+  "No: se manifiesta con íleo meconial y síntomas respiratorios.",
+  "No: no causa cataratas ni sepsis por E. coli."
+ ]
+},
+{
+ "id": "ped-c243",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: fibrosis quística",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 4 semanas con <span class='hy'>tripsinógeno inmunorreactivo elevado</span> en el tamizaje. Está asintomático. ¿Qué prueba confirma el diagnóstico?",
+ "options": [
+  "Cloro en sudor",
+  "Radiografía de tórax",
+  "Elastasa fecal",
+  "Cultivo de secreciones"
+ ],
+ "correct": 0,
+ "whyCorrect": "El tripsinógeno inmunorreactivo es una prueba de tamizaje. El diagnóstico se confirma con cloro en sudor de 60 mmol/L o más en dos muestras, y se completa con estudio del gen CFTR.",
+ "pearl": "El íleo meconial en un recién nacido obliga a buscar esta enfermedad.",
+ "trap": "Diagnosticar solo con el resultado del tamizaje.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
+   "texto": "Test del sudor (cloro ≥60 mmol/L en 2 muestras), panel genético CFTR"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la prueba confirmatoria.",
+  "No: puede ser normal al inicio.",
+  "No: evalúa la función del páncreas, no confirma la causa.",
+  "No: identifica gérmenes, no confirma la enfermedad."
+ ]
+},
+{
+ "id": "ped-c244",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: negativa de la familia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Los padres de un recién nacido <span class='hy'>no autorizan la muestra de talón</span>, aun después de explicarles sus beneficios. Según las memorias de la UdeA sobre el tamizaje en Colombia, ¿qué prima?",
+ "options": [
+  "La autonomía de los padres",
+  "La decisión de la aseguradora",
+  "El interés superior del niño",
+  "La ausencia de síntomas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tamizaje es un derecho del recién nacido. El capítulo señala que, si el tutor legal niega el consentimiento, prima el interés superior del niño y se debería proceder.",
+ "pearl": "La Ley 1980 de 2019 regula y amplía el tamizaje neonatal.",
+ "trap": "Tratar el tamizaje como un examen opcional.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
+   "texto": "prima el interés superior del niño y el personal de salud debería proceder con su realización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene límites frente a un derecho del niño.",
+  "No: la aseguradora debe garantizar la prueba.",
+  "Correcta: protege al niño de un daño evitable.",
+  "No: el tamizaje busca enfermedad antes de los síntomas."
+ ]
+},
+{
+ "id": "ped-c245",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Falla cardíaca: signos en el lactante",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 3 meses que <span class='hy'>suda y se cansa al comer, con mala ganancia de peso</span>. Tiene taquipnea, soplo holosistólico y hepatomegalia. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Bronquiolitis",
+  "Reflujo gastroesofágico",
+  "Alergia a la proteína de la leche",
+  "Falla cardíaca"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los lactantes la falla cardíaca se manifiesta con dificultad para alimentarse, sudoración y falla en el crecimiento. El soplo y la hepatomegalia apoyan un cortocircuito de izquierda a derecha.",
+ "pearl": "En niños mayores predominan la disnea de esfuerzo y el dolor abdominal.",
+ "trap": "Atribuir la mala ganancia de peso a un problema digestivo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "texto": "en lactantes predominan la dificultad para alimentarse, la diaforesis y fallo en el medro"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es aguda, con sibilancias o crépitos.",
+  "No: no explica el soplo ni la hepatomegalia.",
+  "No: no explica el soplo ni la hepatomegalia.",
+  "Correcta: es la forma típica a esa edad."
+ ]
+},
+{
+ "id": "ped-c246",
+ "tipo": "conducta",
+ "topic": "Cardiología · Falla cardíaca: bajo gasto",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 8 años con miocarditis y FEVI de 25 %. Tiene edema pulmonar, <span class='hy'>extremidades frías, oliguria y lactato elevado</span>. PA en el límite inferior normal. Ya recibe furosemida. ¿Qué agregas?",
+ "options": [
+  "Bolo de cristaloides de 20 mL/kg",
+  "Un inotrópico como dobutamina",
+  "Propranolol",
+  "Digoxina oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "Está congestivo y con mala perfusión. En el bajo gasto con compromiso de órganos, la dobutamina o la milrinona son la primera línea.",
+ "pearl": "La epinefrina se agrega si hay hipotensión o hipoperfusión refractaria.",
+ "trap": "Dar líquidos por la oliguria en un paciente congestionado.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "texto": "Indicados ante bajo gasto con compromiso de órgano blanco o choque cardiogénico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: empeora la congestión.",
+  "Correcta: mejora la contractilidad y la perfusión.",
+  "No: reduce la contractilidad en fase aguda.",
+  "No: no estabiliza el bajo gasto agudo."
+ ]
+},
+{
+ "id": "ped-c247",
+ "tipo": "conducta",
+ "topic": "Cardiología · Deporte en niños: fiebre y competencia",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Futbolista de 14 años con <span class='hy'>fiebre de 38,6 °C y mialgias</span> desde ayer. Tiene una final hoy y quiere jugar. ¿Qué indicas?",
+ "options": [
+  "Jugar si baja con acetaminofén",
+  "Jugar solo medio tiempo",
+  "No jugar hasta recuperarse",
+  "Jugar si el ECG es normal"
+ ],
+ "correct": 2,
+ "whyCorrect": "La fiebre puede ser manifestación de una miocarditis y aumenta el riesgo de golpe de calor. Se excluye del deporte hasta la recuperación.",
+ "pearl": "Dolor torácico, palpitaciones o disnea después de una infección viral obligan a estudiar miocarditis.",
+ "trap": "Autorizar el juego porque el antipirético bajó la temperatura.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
+   "texto": "Los niños y adolescentes con fiebre deben ser excluidos de la participación deportiva hasta su recuperación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo persiste aunque baje la fiebre.",
+  "No: el riesgo existe con cualquier esfuerzo intenso.",
+  "Correcta: previene complicaciones graves.",
+  "No: un ECG normal no descarta miocarditis."
+ ]
+},
+{
+ "id": "ped-c248",
+ "tipo": "conducta",
+ "topic": "Cardiología · Deporte en niños: patrón de preexcitación",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Nadadora de 13 años, asintomática. El ECG de tamizaje muestra <span class='hy'>PR corto y onda delta</span>. ¿Cuál es el abordaje de primera línea para definir su riesgo?",
+ "options": [
+  "Prueba de esfuerzo anual",
+  "Estudio electrofisiológico",
+  "Holter de 24 horas",
+  "Autorizar si sigue asintomática"
+ ],
+ "correct": 1,
+ "whyCorrect": "En atletas pediátricos con patrón de Wolff-Parkinson-White, las pruebas no invasivas tienen sensibilidad limitada para excluir vías de alto riesgo. El estudio electrofisiológico, con o sin ablación, es la primera línea.",
+ "pearl": "El riesgo de paro súbito es relativamente mayor en atletas jóvenes.",
+ "trap": "Creer que la ausencia de síntomas excluye el riesgo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
+   "texto": "Los estudios electrofisiológicos, con o sin ablación, deben ser la primera línea en el abordaje clínico en estos casos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede no detectar una vía de alto riesgo.",
+  "Correcta: define el riesgo y permite tratar.",
+  "No: puede no detectar una vía de alto riesgo.",
+  "No: el paro puede ser la primera manifestación."
+ ]
+},
+{
+ "id": "ped-c249",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Deporte en niños: soplo dinámico",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Basquetbolista de 15 años con un síncope durante el ejercicio. Tiene un soplo sistólico que <span class='hy'>aumenta con la maniobra de Valsalva</span>. ¿Qué diagnóstico orienta?",
+ "options": [
+  "Estenosis aórtica valvular",
+  "Soplo inocente",
+  "Comunicación interauricular",
+  "Miocardiopatía hipertrófica"
+ ],
+ "correct": 3,
+ "whyCorrect": "La maniobra de Valsalva reduce el volumen del ventrículo izquierdo y aumenta la obstrucción dinámica. El síncope de esfuerzo es un síntoma de alarma.",
+ "pearl": "Se suspende el deporte y se pide ecocardiograma.",
+ "trap": "Llamar inocente a un soplo con síncope de esfuerzo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
+   "texto": "La intensidad de los soplos asociados con la miocardiopatía hipertrófica puede aumentar con la maniobra de Valsalva"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el soplo disminuye con Valsalva.",
+  "No: no causa síncope de esfuerzo.",
+  "No: el soplo no aumenta con Valsalva.",
+  "Correcta: la obstrucción es dinámica."
+ ]
+},
+{
+ "id": "ped-c250",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Acné: inicio en edad inusual",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de <span class='hy'>5 años con comedones y pápulas en la cara</span>, olor axilar y crecimiento acelerado. ¿Qué haces?",
+ "options": [
+  "Adapaleno y control en 3 meses",
+  "Estudio de exceso de andrógenos",
+  "Cambio de dieta y observación",
+  "Doxiciclina oral por 8 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "El acné antes de los 7 años sugiere una causa endocrina, como hiperplasia suprarrenal o pubertad precoz. Los otros signos apoyan un exceso de andrógenos.",
+ "pearl": "El estudio incluye testosterona, DHEA-S y edad ósea.",
+ "trap": "Tratar la piel y pasar por alto la causa hormonal.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría",
+   "texto": "el acné antes de los 7 años sugiere causas endocrinas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata la piel, pero omite la causa.",
+  "Correcta: busca una enfermedad endocrina.",
+  "No: hay signos de androgenización.",
+  "No: puede dañar los dientes a esa edad y omite la causa."
+ ]
+},
+{
+ "id": "ped-c251",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: isotretinoína",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Mujer de 17 años con <span class='hy'>acné noduloquístico y cicatrices</span>, sin respuesta a doxiciclina más adapaleno y peróxido de benzoilo. Vas a iniciar isotretinoína. ¿Qué es indispensable antes?",
+ "options": [
+  "Biopsia de piel",
+  "Perfil androgénico",
+  "Prueba de embarazo negativa",
+  "Cultivo de las lesiones"
+ ],
+ "correct": 2,
+ "whyCorrect": "La isotretinoína es teratogénica y está contraindicada en el embarazo. Se exige prueba negativa antes y durante el tratamiento, con anticoncepción eficaz.",
+ "pearl": "También se vigilan triglicéridos y enzimas hepáticas.",
+ "trap": "Limitarse a pedir el perfil lipídico.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría",
+   "texto": "pruebas de embarazo antes y durante el tratamiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diagnóstico es clínico.",
+  "No: se pide si hay signos de hiperandrogenismo.",
+  "Correcta: el fármaco es teratogénico.",
+  "No: no cambia el tratamiento."
+ ]
+},
+{
+ "id": "ped-c252",
+ "tipo": "diagnostico",
+ "topic": "Cuidado crítico · Delirium: forma hipoactiva",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de 6 años, sexto día en UCI por sepsis. Desde ayer está <span class='hy'>quieta, no mira a sus padres ni toma sus juguetes; por momentos vuelve a responder</span>. Glucemia, electrolitos y tomografía normales. ¿Qué sospechas?",
+ "options": [
+  "Depresión mayor",
+  "Delirium hipoactivo",
+  "Reacción normal a la hospitalización",
+  "Estado vegetativo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El inicio agudo y la fluctuación de la atención y la conciencia definen el delirium. La forma hipoactiva se manifiesta con apatía y poco interés por el entorno.",
+ "pearl": "Se confunde con sueño, tristeza o buena sedación.",
+ "trap": "Buscar delirium solo en el niño agitado.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría",
+   "texto": "Niño que luce apático y con poco interés por su entorno"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no fluctúa ni inicia en un día.",
+  "Correcta: es agudo, fluctuante y con apatía.",
+  "No: no altera la conciencia.",
+  "No: hay períodos de respuesta."
+ ]
+},
+{
+ "id": "ped-c253",
+ "tipo": "conducta",
+ "topic": "Cuidado crítico · Delirium: sedante de elección",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 5 años en ventilación mecánica que tuvo delirium con midazolam. El dolor está controlado, pero <span class='hy'>aún necesita sedación</span>. ¿Qué sedante prefieres?",
+ "options": [
+  "Lorazepam",
+  "Diazepam",
+  "Midazolam en dosis más alta",
+  "Dexmedetomidina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dexmedetomidina puede ayudar a prevenir y manejar el delirium en comparación con las benzodiacepinas, que lo favorecen.",
+ "pearl": "Puede causar bradicardia e hipotensión.",
+ "trap": "Cambiar una benzodiacepina por otra.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría",
+   "texto": "en caso de requerir sedación, se realice en primer lugar con dexmedetomidina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una benzodiacepina.",
+  "No: es una benzodiacepina.",
+  "No: puede empeorar el delirium.",
+  "Correcta: se asocia con menos delirium."
+ ]
+},
+{
+ "id": "ped-c254",
+ "tipo": "datos",
+ "topic": "Dolor · Opioides en niños: dosis en el lactante pequeño",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Lactante de <span class='hy'>3 meses</span> con dolor intenso posoperatorio. Vas a iniciar morfina intravenosa con monitorización. ¿Qué parte de la dosis calculada das al inicio?",
+ "options": [
+  "Del 5 al 10 %",
+  "Del 25 al 50 %",
+  "Del 75 al 90 %",
+  "El 100 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de 6 meses los opioides tienen mayor vida media. La dosis inicial es de 25 a 50 % de la calculada y luego se titula.",
+ "pearl": "Se debe tener naloxona y equipo de reanimación disponibles.",
+ "trap": "No tratar el dolor por temor a la depresión respiratoria.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
+   "texto": "en los menores de 6 meses los opioides tienen mayor vida media por lo que la dosis inicial debe ser del 25 al 50 % de la calculada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja el dolor sin control.",
+  "Correcta: compensa la eliminación lenta.",
+  "No: aumenta el riesgo de depresión respiratoria.",
+  "No: aumenta el riesgo de depresión respiratoria."
+ ]
+},
+{
+ "id": "ped-c255",
+ "tipo": "conducta",
+ "topic": "Bioética · Donación de órganos: consentimiento en menores",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 10 años con muerte encefálica confirmada por trauma. En vida no expresó ninguna opinión sobre donar. En Colombia, ¿qué se necesita para <span class='hy'>donar sus órganos</span>?",
+ "options": [
+  "Nada más: aplica la presunción legal",
+  "Autorización de los padres",
+  "Autorización del comité de ética",
+  "Orden de un juez"
+ ],
+ "correct": 1,
+ "whyCorrect": "La Ley 1805 de 2016 amplió la presunción legal de donación. En menores de edad se necesita el consentimiento de los padres o representantes legales.",
+ "pearl": "El equipo que diagnostica la muerte encefálica no puede formar parte del programa de trasplantes.",
+ "trap": "Aplicar a los niños la presunción legal de los adultos.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "necesidad de consentimiento por parte de sus padres o representantes legales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la presunción no reemplaza el permiso en menores.",
+  "Correcta: es el requisito en población pediátrica.",
+  "No: no reemplaza a los padres.",
+  "No: no es el requisito habitual."
+ ]
+},
+{
+ "id": "ped-c256",
+ "tipo": "conducta",
+ "topic": "Neurología · Muerte encefálica: prerrequisitos",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Adolescente de 14 años en coma y sin reflejos del tallo tras un ahogamiento. Está hemodinámicamente estable. <span class='hy'>Temperatura central 30,5 °C</span>. ¿Qué haces antes de evaluar la muerte encefálica?",
+ "options": [
+  "Hacer la prueba de apnea ahora",
+  "Recalentar y luego evaluar",
+  "Declararla: no hay reflejos",
+  "Pedir solo electroencefalograma"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hipotermia puede simular la muerte encefálica. En Colombia se exige temperatura central mayor de 32 °C, estabilidad, y excluir sedantes, relajantes y trastornos metabólicos.",
+ "pearl": "La prueba de apnea es positiva si no respira con una PaCO₂ de 60 mmHg o un aumento de 20 mmHg.",
+ "trap": "Declarar la muerte con un factor reversible presente.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "Temperatura corporal central >32 °C"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hipotermia invalida la evaluación.",
+  "Correcta: corrige un factor que la simula.",
+  "No: el coma puede ser reversible.",
+  "No: también se altera con la hipotermia."
+ ]
 }
 ],
   "fichas": [
