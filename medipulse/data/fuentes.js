@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_diseccionb25", t:"Management of Acute Type B Aortic Dissection", r:"New England Journal of Medicine, 2025;393:895-905", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2405257"},
+  {id:"nejm_tiroides26", t:"Management of Differentiated Thyroid Cancer", r:"New England Journal of Medicine, 2026;394:2340-2355", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2416814"},
+  {id:"nejm_pmr26", t:"Polymyalgia Rheumatica", r:"New England Journal of Medicine, 2026;394:1097-1109", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2506817"},
+  {id:"nejm_qt25", t:"Long QT Syndrome", r:"New England Journal of Medicine, 2025;393:2023-2034", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2400853"},
   {id:"nejm_aij25", t:"Juvenile Idiopathic Arthritis", r:"New England Journal of Medicine, 2025;393(2):162-174", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2402073"},
   {id:"nrn_potasio26", t:"Potassium and the kidney", r:"Nature Reviews Nephrology, 2026;22:347-362", y:2026, k:"review", u:"https://doi.org/10.1038/s41581-026-01053-5"},
   {id:"nrdp_gbs24", t:"Guillain-Barré syndrome", r:"Nature Reviews Disease Primers, 2024;10:97", y:2024, k:"review", u:"https://doi.org/10.1038/s41572-024-00580-4"},

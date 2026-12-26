@@ -24351,6 +24351,657 @@ MP_CONTENIDO.agregar({
   "No: no mejora el pronóstico de esta falla cardíaca.",
   "No: aumenta el potasio."
  ]
+},
+{
+ "id": "mi-c734",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndrome de QT largo: síncope al nadar",
+ "difficulty": "dificil",
+ "src": "nejm_qt25",
+ "vignette": "Niña de 11 años que perdió el conocimiento <span class='hy'>mientras nadaba</span>. Un primo murió de forma súbita a los 15 años. El QTc es de 495 ms. Electrolitos normales y sin medicamentos. ¿Qué genotipo de QT largo es más probable?",
+ "options": [
+  "Tipo 1",
+  "Tipo 2",
+  "Tipo 3",
+  "Síndrome de Timothy"
+ ],
+ "correct": 0,
+ "whyCorrect": "El tipo 1 da arritmias con el ejercicio y la emoción, sobre todo al nadar.",
+ "pearl": "El tipo 2 se dispara con ruidos súbitos y el tipo 3 en reposo o durante el sueño.",
+ "trap": "Tomar el episodio como un casi ahogamiento y no pedir electrocardiograma.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Presentación clínica",
+   "texto": "as during emotional or physical stresses, especially swimming"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el ejercicio y la natación son sus desencadenantes típicos.",
+  "No: se dispara con ruidos súbitos y con potasio bajo.",
+  "No: ocurre en reposo o durante el sueño.",
+  "No: cursa con alteraciones óseas y del neurodesarrollo."
+ ]
+},
+{
+ "id": "mi-c735",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome de QT largo: elección del betabloqueador",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Mujer de 19 años con <span class='hy'>síndrome de QT largo congénito</span> y un síncope con el ejercicio. No tiene asma. ¿Qué fármaco prefieres?",
+ "options": [
+  "Metoprolol",
+  "Nadolol",
+  "Amiodarona",
+  "Verapamilo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Solo propranolol y nadolol tienen eficacia confirmada en este síndrome. El metoprolol no debe usarse.",
+ "pearl": "La mayoría de las fallas graves se deben a no tomar el fármaco o a usar medicamentos que alargan el QT.",
+ "trap": "Pensar que todos los betabloqueadores protegen igual.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Betabloqueadores",
+   "texto": "The only two beta-blockers that have been confirmed to be effective in the syndrome are propranolol"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es betabloqueador, pero no protege bien en este síndrome.",
+  "Correcta: tiene eficacia confirmada, igual que propranolol.",
+  "No: alarga el QT.",
+  "No: no es un tratamiento de este síndrome."
+ ]
+},
+{
+ "id": "mi-c736",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome de QT largo: síncope pese al tratamiento",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Joven de 17 años con QT largo tipo 1. Toma <span class='hy'>nadolol en dosis plena, con buena adherencia, y presenta otro síncope</span>. No ha tenido paro cardíaco. ¿Qué opción se debe ofrecer?",
+ "options": [
+  "Cambiar nadolol por metoprolol en dosis alta",
+  "Agregar sotalol",
+  "Denervación simpática cardíaca izquierda",
+  "Ablación del nodo auriculoventricular"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si el síncope se repite con betabloqueador en dosis plena, se considera la denervación simpática cardíaca izquierda.",
+ "pearl": "El desfibrilador se recomienda tras un paro con tratamiento adecuado, o si hay síncope pese al betabloqueador y la denervación.",
+ "trap": "Implantar un desfibrilador sin explicar antes la opción de la denervación.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Denervación simpática",
+   "texto": "left cardiac sympathetic denervation should be considered and implemented without hesita"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene eficacia confirmada.",
+  "No: alarga el QT.",
+  "Correcta: reduce los eventos cuando falla el betabloqueador.",
+  "No: no trata el mecanismo de esta arritmia."
+ ]
+},
+{
+ "id": "mi-c737",
+ "tipo": "datos",
+ "topic": "Cardiología · Síndrome de QT largo: límite del QTc en la mujer",
+ "difficulty": "residencia",
+ "src": "nejm_qt25",
+ "vignette": "Mujer de 24 años, asintomática. Te piden interpretar su electrocardiograma. ¿Hasta qué valor de <span class='hy'>QTc por la fórmula de Bazett</span> se considera normal en mujeres?",
+ "options": [
+  "420 ms",
+  "440 ms",
+  "460 ms",
+  "500 ms"
+ ],
+ "correct": 2,
+ "whyCorrect": "El límite superior es 460 ms en mujeres y 440 ms en hombres.",
+ "pearl": "Un QTc mayor de 500 ms separa el riesgo moderado del alto.",
+ "trap": "Usar el límite del hombre para diagnosticar QT largo en una mujer.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Diagnóstico",
+   "texto": "and 460 msec for men and women, respectively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un valor normal en ambos sexos.",
+  "No: es el límite en hombres.",
+  "Correcta: es el límite superior en mujeres.",
+  "No: es un valor de alto riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c738",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndrome de QT largo: prueba útil en el caso dudoso",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Hombre de 22 años con <span class='hy'>QTc de 452 ms</span>, sin síntomas. Su hermana tiene QT largo confirmado. ¿Qué hallazgo apoya más el diagnóstico?",
+ "options": [
+  "QTc que baja con la infusión de epinefrina",
+  "Acortamiento progresivo del QTc en la recuperación del ejercicio",
+  "QTc menor de 440 ms en el Holter nocturno",
+  "QTc de 490 ms al minuto 4 de recuperación del ejercicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prolongación marcada del QTc en el minuto 4 de la recuperación es muy específica de este síndrome.",
+ "pearl": "La prueba con epinefrina no se recomienda. Puede causar arritmias y dar falsos positivos.",
+ "trap": "Descartar el síndrome por un QTc casi normal en reposo.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Pruebas diagnósticas",
+   "texto": "prolongation at the 4th minute of recovery is highly specific for long QT syndrome"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esta prueba no se recomienda para el diagnóstico.",
+  "No: es la respuesta normal al terminar el ejercicio.",
+  "No: es un valor normal.",
+  "Correcta: es muy específico y suma puntos en la escala."
+ ]
+},
+{
+ "id": "mi-c739",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Polimialgia reumática: cuadro típico",
+ "difficulty": "residencia",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 72 años con <span class='hy'>dolor en ambos hombros y caderas desde hace 4 semanas</span>. La rigidez dura 90 minutos en la mañana. Fuerza normal. Sin sinovitis en manos. VSG de 68 mm/h, creatina cinasa y TSH normales. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Fibromialgia",
+  "Polimiositis",
+  "Polimialgia reumática",
+  "Artrosis de ambos hombros"
+ ],
+ "correct": 2,
+ "whyCorrect": "Mayor de 50 años, dolor en ambos hombros, rigidez matutina de más de 45 minutos y reactantes altos apoyan el diagnóstico. No hay una prueba específica.",
+ "pearl": "Si la VSG y la proteína C reactiva son normales, el diagnóstico es poco probable.",
+ "trap": "Confundir la limitación por dolor con debilidad muscular.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Evaluación",
+   "texto": "normal values for these acute-phase re- actants render the diagnosis unlikely"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los reactantes son normales y es rara después de los 50 años.",
+  "No: causa debilidad con creatina cinasa alta.",
+  "Correcta: la edad, los sitios de dolor y la VSG la apoyan.",
+  "No: el dolor es mecánico y la VSG es normal."
+ ]
+},
+{
+ "id": "mi-c740",
+ "tipo": "conducta",
+ "topic": "Reumatología · Polimialgia reumática: dosis inicial",
+ "difficulty": "dificil",
+ "src": "nejm_pmr26",
+ "vignette": "Hombre de 70 años con polimialgia reumática, <span class='hy'>sin cefalea, claudicación mandibular ni síntomas visuales</span>. No tiene diabetes. ¿Con qué dosis diaria de prednisona inicias?",
+ "options": [
+  "5 mg",
+  "15 mg",
+  "40 mg",
+  "60 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis inicial va de 12,5 a 25 mg al día, en una toma por la mañana.",
+ "pearl": "La meta es bajar a 10 mg entre las semanas 4 y 8 y suspender dentro del primer año si no hay recaída.",
+ "trap": "Usar las dosis altas de la arteritis de células gigantes.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Tratamiento inicial",
+   "texto": "prednisone equivalent at a starting dose be- tween 12.5 mg and 25 mg, administered once in the morning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente para controlar el cuadro inicial.",
+  "Correcta: está dentro del rango recomendado.",
+  "No: es una dosis para arteritis de células gigantes.",
+  "No: es una dosis para arteritis de células gigantes."
+ ]
+},
+{
+ "id": "mi-c741",
+ "tipo": "conducta",
+ "topic": "Reumatología · Polimialgia reumática: reactantes altos sin síntomas",
+ "difficulty": "avanzada",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 75 años con polimialgia reumática en descenso de prednisona, ahora con 7,5 mg. <span class='hy'>No tiene dolor ni rigidez</span>. La VSG subió de 18 a 38 mm/h. No hay infección ni signos de arteritis. ¿Qué haces?",
+ "options": [
+  "Subir la prednisona a 15 mg",
+  "Agregar metotrexato",
+  "Iniciar tocilizumab",
+  "Vigilar sin subir la dosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La elevación aislada de VSG o proteína C reactiva no basta para diagnosticar una recaída ni debe llevar a subir el corticoide.",
+ "pearl": "La recaída requiere que vuelvan los síntomas. Casi siempre hay reactantes altos.",
+ "trap": "Tratar el resultado de laboratorio y no al paciente.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Recaídas",
+   "texto": "An isolated elevation of ESR or CRP level is in- sufficient to diagnose a relapse"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la toxicidad sin una recaída clínica.",
+  "No: se reserva para recaídas o alto riesgo de toxicidad.",
+  "No: se reserva para recaídas o alto riesgo de toxicidad.",
+  "Correcta: sin síntomas no hay recaída."
+ ]
+},
+{
+ "id": "mi-c742",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Polimialgia reumática: señal de otra enfermedad",
+ "difficulty": "dificil",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 76 años con polimialgia reumática en tratamiento. Consulta por <span class='hy'>dolor al masticar y pérdida breve de visión en un ojo</span>. ¿Qué enfermedad debes descartar de inmediato?",
+ "options": [
+  "Arteritis de células gigantes",
+  "Neuralgia del trigémino",
+  "Glaucoma agudo de ángulo cerrado",
+  "Artritis reumatoide de inicio tardío"
+ ],
+ "correct": 0,
+ "whyCorrect": "La claudicación mandibular y la amaurosis fugaz son típicas de esta arteritis, que puede causar ceguera. El tratamiento no se retrasa.",
+ "pearl": "Entre 3 y 10% de quienes reciben diagnóstico de polimialgia terminan con diagnóstico de arteritis.",
+ "trap": "Atribuir los síntomas a una recaída de la polimialgia.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, tabla 1",
+   "texto": "New-onset headache, jaw claudication, and visual symptoms (e.g., amaurosis fugax)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: amenaza la visión y se asocia a polimialgia.",
+  "No: causa dolor eléctrico breve, sin pérdida visual.",
+  "No: causa ojo rojo y dolor intenso.",
+  "No: afecta articulaciones pequeñas y no la visión."
+ ]
+},
+{
+ "id": "mi-c743",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: microcarcinoma papilar",
+ "difficulty": "dificil",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 58 años con carcinoma papilar de tiroides de <span class='hy'>7 mm, confinado a la glándula, lejos de la tráquea</span> y sin ganglios sospechosos. Prefiere evitar cirugía y puede asistir a controles. ¿Qué opción es válida?",
+ "options": [
+  "Vigilancia activa con ecografía cada 6 a 12 meses",
+  "Tiroidectomía total seguida de yodo radiactivo en dosis alta",
+  "Yodo radiactivo sin cirugía",
+  "Radioterapia externa del cuello en 6 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La vigilancia activa es una alternativa a la cirugía inmediata en carcinomas papilares de 1 cm o menos bien seleccionados.",
+ "pearl": "Si el tumor crece y se opera después, el resultado es igual de bueno que con cirugía inicial.",
+ "trap": "Creer que toda citología maligna obliga a operar de inmediato.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Vigilancia activa",
+   "texto": "cytologically confirmed papillary thyroid cancer nodules with a maximum dimension of 1 cm or less"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple los criterios y la paciente la prefiere.",
+  "No: es un tratamiento excesivo para este riesgo.",
+  "No: requiere retirar antes la glándula.",
+  "No: se reserva para enfermedad avanzada no resecable."
+ ]
+},
+{
+ "id": "mi-c744",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: meta de TSH",
+ "difficulty": "avanzada",
+ "src": "nejm_tiroides26",
+ "vignette": "Hombre de 50 años, 2 años después de tiroidectomía por cáncer papilar de riesgo bajo. Tiene <span class='hy'>respuesta excelente, sin evidencia de enfermedad</span>. Toma levotiroxina. ¿Qué meta de TSH eliges?",
+ "options": [
+  "TSH menor de 0,1 mUI/l",
+  "TSH entre 0,1 y 0,4 mUI/l",
+  "TSH dentro del rango normal",
+  "TSH entre 8 y 10 mUI/l"
+ ],
+ "correct": 2,
+ "whyCorrect": "En riesgo bajo o intermedio sin enfermedad persistente, la meta es una TSH dentro del rango normal.",
+ "pearl": "La supresión prolongada se asocia a fibrilación auricular y osteoporosis.",
+ "trap": "Suprimir la TSH de por vida a todos los pacientes.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Manejo adaptado al riesgo",
+   "texto": "current guidelines recommend a thyrotropin level within the normal reference range as a goal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de arritmia y pérdida ósea.",
+  "No: una TSH baja se reserva para enfermedad persistente.",
+  "Correcta: no hay enfermedad que justifique suprimirla.",
+  "No: indica hipotiroidismo."
+ ]
+},
+{
+ "id": "mi-c745",
+ "tipo": "datos",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: comportamiento del tipo folicular",
+ "difficulty": "avanzada",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 61 años con <span class='hy'>carcinoma folicular de tiroides con invasión vascular</span>. ¿Cómo suele diseminarse este tumor?",
+ "options": [
+  "Por ganglios del cuello, visibles en ecografía",
+  "Por vía sanguínea, a sitios distantes",
+  "Por extensión directa a la piel del cuello",
+  "Por siembra en la pleura y el peritoneo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El carcinoma folicular tiende a dar metástasis a distancia por invasión de los vasos. La ecografía de cuello no las detecta.",
+ "pearl": "El carcinoma papilar, en cambio, se disemina con más frecuencia a los ganglios del cuello.",
+ "trap": "Dar por descartada la diseminación con una ecografía de cuello normal.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Vigilancia activa",
+   "texto": "have a propensity for dis- tant metastasis through angioinvasion, which cannot be detected on ultrasonography"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el patrón del carcinoma papilar.",
+  "Correcta: se explica por la invasión de los vasos.",
+  "No: es un patrón raro de tumores muy agresivos.",
+  "No: no es el patrón de este tumor."
+ ]
+},
+{
+ "id": "mi-c746",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: extensión de la cirugía",
+ "difficulty": "dificil",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 34 años con carcinoma papilar de <span class='hy'>1,8 cm en el lóbulo derecho</span>. No hay extensión fuera de la glándula ni ganglios afectados. El lóbulo izquierdo es normal. ¿Qué tratamiento definitivo es suficiente?",
+ "options": [
+  "Tiroidectomía total con vaciamiento central",
+  "Lobectomía derecha",
+  "Lobectomía derecha y yodo radiactivo",
+  "Quimioterapia sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La lobectomía puede ser el tratamiento inicial definitivo del cáncer de tiroides de riesgo bajo.",
+ "pearl": "Evita el hipoparatiroidismo permanente y reduce la necesidad de levotiroxina.",
+ "trap": "Hacer tiroidectomía total a todos los pacientes con cáncer papilar.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Opciones menos invasivas",
+   "texto": "thyroid lobectomy can be considered to be a definitive initial therapeutic option for low- risk papillary"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrega riesgos sin beneficio en este caso.",
+  "Correcta: es suficiente en riesgo bajo.",
+  "No: el yodo no actúa bien si queda tejido tiroideo sano.",
+  "No: se reserva para enfermedad avanzada."
+ ]
+},
+{
+ "id": "mi-c747",
+ "tipo": "conducta",
+ "topic": "Cardiología · Disección aórtica tipo B: manejo inicial sin complicaciones",
+ "difficulty": "residencia",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 69 años con dolor torácico y dorsal intenso. PA 188/104 mmHg y FC 98. La angiotomografía muestra <span class='hy'>disección que empieza después de la subclavia izquierda, sin rotura ni isquemia de órganos</span>. ¿Qué haces primero?",
+ "options": [
+  "Cirugía abierta urgente",
+  "Endoprótesis torácica en las primeras 24 horas del ingreso",
+  "Betabloqueador intravenoso y analgesia en cuidado intensivo",
+  "Hidralazina intravenosa sola y control en sala general"
+ ],
+ "correct": 2,
+ "whyCorrect": "La disección tipo B sin complicaciones se trata con control de la presión y la frecuencia. El betabloqueador intravenoso es la primera línea.",
+ "pearl": "Las metas son presión sistólica de 100 a 120 mmHg y frecuencia de 60 a 80 por minuto.",
+ "trap": "Llevar a cirugía toda disección, como si fuera tipo A.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, Conclusiones",
+   "texto": "strict control of blood pressure and heart rate with antihypertensive therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para complicaciones sin opción endovascular.",
+  "No: tan temprano aumenta el riesgo de disección retrógrada.",
+  "Correcta: controla presión, frecuencia y dolor.",
+  "No: sola causa taquicardia y aumenta la tensión en la pared."
+ ]
+},
+{
+ "id": "mi-c748",
+ "tipo": "conducta",
+ "topic": "Cardiología · Disección aórtica tipo B: dolor abdominal nuevo",
+ "difficulty": "dificil",
+ "src": "nejm_diseccionb25",
+ "vignette": "Mujer de 71 años con disección tipo B en tratamiento médico. Al día 2 tiene <span class='hy'>dolor abdominal intenso y lactato en aumento</span>. La angiotomografía muestra la arteria mesentérica superior comprimida por la disección. ¿Qué tratamiento eliges?",
+ "options": [
+  "Reparación endovascular torácica",
+  "Bajar la presión sistólica a menos de 90 mmHg",
+  "Anticoagulación con heparina y observación",
+  "Laparotomía sin intervenir la aorta"
+ ],
+ "correct": 0,
+ "whyCorrect": "La isquemia de órganos o la rotura definen la disección complicada. El tratamiento de elección es la reparación endovascular.",
+ "pearl": "El riñón es el órgano que más se afecta, pero puede comprometer médula, intestino y piernas.",
+ "trap": "Continuar solo con tratamiento médico cuando aparece isquemia.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 2",
+   "texto": "who have rupture or malperfusion are generally treated with thoracic endovascular aortic repair (TEVAR)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cierra la entrada y restablece el flujo.",
+  "No: empeora la isquemia.",
+  "No: no corrige la obstrucción y aumenta el sangrado.",
+  "No: no corrige la causa de la isquemia."
+ ]
+},
+{
+ "id": "mi-c749",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Disección aórtica tipo B: clasificación por sitio",
+ "difficulty": "residencia",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 66 años con disección que <span class='hy'>compromete el arco aórtico y la aorta descendente. La aorta ascendente está sana</span>. ¿Cómo se clasifica y se trata?",
+ "options": [
+  "Stanford A, con cirugía abierta urgente",
+  "Stanford B, con control de presión",
+  "DeBakey I, con cirugía urgente",
+  "DeBakey II, con endoprótesis"
+ ],
+ "correct": 1,
+ "whyCorrect": "Lo que define el tipo A es el compromiso de la aorta ascendente. Si solo afecta el arco y la descendente, se clasifica y trata como tipo B.",
+ "pearl": "El límite de la aorta ascendente es el origen de la arteria innominada.",
+ "trap": "Llamar tipo A a toda disección que toca el arco.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 1",
+   "texto": "If the aortic arch is involved but not the ascending aorta, the dissection is classified as type B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la aorta ascendente está sana.",
+  "Correcta: no hay compromiso de la aorta ascendente.",
+  "No: la tipo I nace en la aorta ascendente.",
+  "No: la tipo II se limita a la aorta ascendente."
+ ]
+},
+{
+ "id": "mi-c750",
+ "tipo": "datos",
+ "topic": "Cardiología · Disección aórtica tipo B: umbral de reparación en el seguimiento",
+ "difficulty": "avanzada",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 64 años con disección tipo B tratada con medicamentos hace 2 años. Está asintomático. ¿Desde qué <span class='hy'>diámetro aórtico total</span> se recomienda intervenir en el seguimiento?",
+ "options": [
+  "35 mm",
+  "45 mm",
+  "55 mm",
+  "70 mm"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda intervenir si el diámetro llega a 55 mm o si crece 5 mm en 6 meses o 10 mm en 1 año.",
+ "pearl": "Las imágenes se repiten a 1, 6 y 12 meses y luego cada año, de por vida.",
+ "trap": "Suspender las imágenes cuando el paciente lleva años estable.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 2",
+   "texto": "Aortic diameter ≥55 mm Increase in aortic diameter"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está cerca de lo normal en la aorta torácica.",
+  "No: requiere seguimiento, no reparación.",
+  "Correcta: es el umbral recomendado.",
+  "No: esperar tanto aumenta el riesgo de rotura."
+ ]
+},
+{
+ "id": "mi-c751",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: ptosis con midriasis",
+ "difficulty": "dificil",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 52 años con párpado derecho caído y visión doble desde ayer. Le dijeron que era miastenia ocular. El ojo derecho está desviado hacia afuera y su <span class='hy'>pupila mide 7 mm y no reacciona a la luz</span>. No tiene debilidad en las extremidades. ¿Qué conducta es la más adecuada?",
+ "options": [
+  "Iniciar piridostigmina y citar a control en un mes",
+  "Hacer la prueba del hielo y tratar si el párpado mejora",
+  "Pedir una angiotomografía cerebral urgente",
+  "Pedir anticuerpos contra el receptor de acetilcolina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La miastenia no afecta la pupila. Ptosis, oftalmoplejía y midriasis de un solo lado obligan a buscar compresión del tercer par, por ejemplo por un aneurisma.",
+ "pearl": "En la miastenia, la ptosis y la diplopía cambian durante el día y la pupila reacciona normal.",
+ "trap": "Atribuir la ptosis y la diplopía a miastenia sin examinar las pupilas.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Regla pupilar",
+   "texto": "La presencia de midriasis obliga a considerar diagnósticos alternativos, como lesiones compresivas o aneurismas intracraneales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de una causa peligrosa.",
+  "No: orienta a miastenia, que no explica la midriasis.",
+  "Correcta: busca un aneurisma u otra lesión que comprima el nervio.",
+  "No: el resultado tarda y no explica la pupila."
+ ]
+},
+{
+ "id": "mi-c752",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: imagen obligatoria",
+ "difficulty": "residencia",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 33 años con miastenia gravis generalizada y <span class='hy'>anticuerpos contra el receptor de acetilcolina positivos</span>. ¿Qué estudio debes pedir?",
+ "options": [
+  "Resonancia cerebral con contraste",
+  "Tomografía de tórax",
+  "Punción lumbar",
+  "Biopsia muscular"
+ ],
+ "correct": 1,
+ "whyCorrect": "La tomografía de tórax busca un timoma. Es obligatoria en miastenia con estos anticuerpos y también en la seronegativa.",
+ "pearl": "La timectomía también se recomienda sin timoma si es generalizada, con estos anticuerpos y de inicio antes de los 50 años.",
+ "trap": "Conformarse con una radiografía de tórax normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Imagen",
+   "texto": "La tomografía computarizada de tórax es obligatoria para descartar timoma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no estudia el timo.",
+  "Correcta: descarta timoma.",
+  "No: no aporta con el diagnóstico confirmado.",
+  "No: no es necesaria para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c753",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: crisis y corticoide",
+ "difficulty": "avanzada",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 48 años con miastenia y neumonía. Tiene voz nasal, no maneja las secreciones y su capacidad vital cae. <span class='hy'>Aún no está intubada</span>. ¿Qué conducta es correcta?",
+ "options": [
+  "Asegurar la vía aérea e iniciar inmunoglobulina",
+  "Metilprednisolona 1 g intravenoso y observar en sala",
+  "Duplicar la piridostigmina y dar de alta",
+  "Iniciar azatioprina y controlar en 1 semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es una crisis miasténica. Se protege la vía aérea y se usa inmunoglobulina o plasmaféresis, que tienen eficacia similar.",
+ "pearl": "La infección es el precipitante más frecuente. El antibiótico no debe ser macrólido, quinolona ni aminoglucósido.",
+ "trap": "Dar corticoide en dosis alta sin vía aérea asegurada: puede empeorar la debilidad en los primeros 5 a 7 días.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Crisis miasténica",
+   "texto": "No deben iniciarse dosis altas de corticosteroides intravenosos en un paciente en crisis sin vía aérea asegurada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: protege la respiración y trata la crisis.",
+  "No: puede empeorar la debilidad y la respiración.",
+  "No: aumenta las secreciones y no trata la crisis.",
+  "No: tarda meses en hacer efecto."
+ ]
+},
+{
+ "id": "mi-c754",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: anticuerpos anti-MuSK",
+ "difficulty": "avanzada",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 29 años con miastenia generalizada, debilidad para tragar y atrofia facial. Tiene <span class='hy'>anticuerpos anti-MuSK</span>. Mejora poco con piridostigmina y prednisona. ¿Qué tratamiento temprano prefieres?",
+ "options": [
+  "Timectomía",
+  "Eculizumab",
+  "Dosis más altas de piridostigmina",
+  "Rituximab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El rituximab es la terapia de elección temprana en la miastenia con anticuerpos anti-MuSK.",
+ "pearl": "Son anticuerpos IgG4 que no activan el complemento. Por eso bloquearlo no ayuda.",
+ "trap": "Tratarla igual que la miastenia con anticuerpos contra el receptor de acetilcolina.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Inmunosupresión",
+   "texto": "Terapia de elección temprana en pacientes con MG anti-MuSK positiva"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda con anticuerpos contra el receptor.",
+  "No: actúa sobre el complemento, que aquí no participa.",
+  "No: la respuesta a este fármaco es limitada en este grupo.",
+  "Correcta: es la opción preferida en este subtipo."
+ ]
 }
 ],
   "fichas": [
