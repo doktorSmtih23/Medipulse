@@ -4,6 +4,11 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ckj_igan25", t:"The 2025 KDIGO IgA nephropathy guideline update: an ERA Immunonephrology Working Group perspective (Stamellou E, Bruchfeld A, Caravaca-Fontan F, et al.)", r:"Clinical Kidney Journal, 2025;18(11):sfaf324", y:2025, k:"review", u:"https://doi.org/10.1093/ckj/sfaf324"},
+  {id:"wjn_apsgn22", t:"Management and outcomes of acute post-streptococcal glomerulonephritis in children (Ong LT)", r:"World Journal of Nephrology, 2022;11(5):139-145", y:2022, k:"review", u:"https://doi.org/10.5527/wjn.v11.i5.139"},
+  {id:"kdigo_ln24", t:"KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis", r:"Kidney International, 2024;105(1S):S1-S69", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.kint.2023.09.002"},
+  {id:"kdigo_glom21", t:"KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases", r:"Kidney International, 2021;100(4S):S1-S276", y:2021, k:"guideline", u:"https://doi.org/10.1016/j.kint.2021.05.021"},
+  {id:"kdigo_nefroped25", t:"KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children", r:"Kidney International, 2025;107(5S):S241-S289", y:2025, k:"guideline", u:"https://doi.org/10.1016/j.kint.2024.11.007"},
   {id:"idsa_amr26", t:"Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (Tamma PD, Bonomo RA, Heil EL, et al.)", r:"Clinical Infectious Diseases, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1093/cid/ciag481"},
   {id:"aaaai_farm22", t:"Drug allergy: A 2022 practice parameter update (Khan DA, Banerji A, Blumenthal KG, et al.)", r:"J Allergy Clin Immunol, 2022;150(6):1333-1393", y:2022, k:"guideline", u:"https://doi.org/10.1016/j.jaci.2022.08.028"},
   {id:"isth_hemo24", t:"International Society on Thrombosis and Haemostasis clinical practice guideline for treatment of congenital hemophilia A and B (Rezende SM, Neumann I, Angchaisuksiri P, et al.)", r:"J Thromb Haemost, 2024;22:2629-2652", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.jtha.2024.05.026"},

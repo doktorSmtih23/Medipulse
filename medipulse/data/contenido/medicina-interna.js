@@ -19219,6 +19219,638 @@ MP_CONTENIDO.agregar({
   "No: es una alternativa y se usa en combinación.",
   "Correcta: es el esquema de elección."
  ]
+},
+{
+ "id": "mi-c570",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Nefropatía membranosa: anticuerpo positivo",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 48 años con síndrome nefrótico, filtración de 95 mL/min y sin enfermedad sistémica. El <span class='hy'>anticuerpo anti-PLA2R es positivo</span>. ¿Qué necesitas para confirmar el diagnóstico?",
+ "options": [
+  "Biopsia renal con inmunofluorescencia",
+  "Microscopía electrónica",
+  "Prueba con prednisona por 8 semanas",
+  "Nada más: el anticuerpo es suficiente"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un paciente con síndrome nefrótico, el anti-PLA2R positivo permite diagnosticar nefropatía membranosa sin biopsia.",
+ "pearl": "La biopsia sigue siendo útil si la filtración baja sin explicación o el curso es atípico.",
+ "trap": "Exigir biopsia en todo adulto con síndrome nefrótico.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 3.1.1",
+   "texto": "A kidney biopsy is not required to confirm the diagnosis of membranous nephropathy (MN) in patients with nephrotic syndrome and a positive anti-PLA2R antibody test"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el anticuerpo la hace innecesaria en este contexto.",
+  "No: requiere una biopsia que no se necesita.",
+  "No: la respuesta al corticoide no hace el diagnóstico.",
+  "Correcta: basta con el cuadro y el anticuerpo."
+ ]
+},
+{
+ "id": "mi-c571",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefropatía membranosa: causas asociadas",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 58 años con nefropatía membranosa y <span class='hy'>anti-PLA2R positivo</span>. Su colega propone no buscar causas asociadas porque el anticuerpo indica forma primaria. ¿Qué haces?",
+ "options": [
+  "Buscar causas asociadas de todas formas",
+  "Buscarlas solo si el anticuerpo desaparece",
+  "Buscarlas solo si no responde al tratamiento",
+  "Omitirlas porque el anticuerpo las descarta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se estudian enfermedades asociadas haya o no anticuerpos: hepatitis B y C, VIH, antiinflamatorios y cáncer según la edad.",
+ "pearl": "En cáncer basta el tamizaje propio de la edad, más una imagen de tórax en muchos centros.",
+ "trap": "Creer que el anticuerpo descarta una causa secundaria.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 3.1.2",
+   "texto": "Patients with MN should be evaluated for associated conditions, regardless of whether anti-PLA2R antibodies and/or anti-THSD7A antibodies are present or absent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el anticuerpo no las descarta.",
+  "No: retrasa el estudio.",
+  "No: retrasa el estudio.",
+  "No: pueden coexistir."
+ ]
+},
+{
+ "id": "mi-c572",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefropatía membranosa: bajo riesgo",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 40 años con nefropatía membranosa primaria. <span class='hy'>Proteinuria de 2,1 g/día</span>, albúmina de 3,6 g/dL y filtración de 98 mL/min. Ya recibe losartán. ¿Qué agregas?",
+ "options": [
+  "Rituximab",
+  "Ciclofosfamida con corticoide",
+  "Ningún inmunosupresor",
+  "Tacrolimus"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con proteinuria menor de 3,5 g/día, albúmina mayor de 3 g/dL y filtración mayor de 60, no se necesita inmunosupresión. Se mantiene el soporte.",
+ "pearl": "La inmunosupresión se reserva para quien tiene riesgo de perder función renal.",
+ "trap": "Tratar el diagnóstico y no el riesgo.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 3.3.2",
+   "texto": "Immunosuppressive therapy is not required in patients with MN, proteinuria <3.5 g/d"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para riesgo de progresión.",
+  "No: es para riesgo alto.",
+  "Correcta: el riesgo es bajo.",
+  "No: es para riesgo de progresión."
+ ]
+},
+{
+ "id": "mi-c573",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Nefropatía membranosa: dolor lumbar súbito",
+ "difficulty": "residencia",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 45 años con nefropatía membranosa y albúmina de 1,9 g/dL. Consulta por <span class='hy'>dolor súbito en el flanco izquierdo y hematuria</span>. No tiene fiebre ni antecedente de cálculos. La creatinina subió. ¿Qué sospechas?",
+ "options": [
+  "Pielonefritis aguda",
+  "Trombosis de la vena renal",
+  "Nefritis intersticial",
+  "Rotura de un quiste renal"
+ ],
+ "correct": 1,
+ "whyCorrect": "El síndrome nefrótico favorece la trombosis, sobre todo en la nefropatía membranosa. La vena renal es uno de los sitios más frecuentes.",
+ "pearl": "El riesgo aumenta cuanto más baja está la albúmina.",
+ "trap": "Atribuir el dolor a un cólico renal sin pensar en trombosis.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, capítulo 1",
+   "texto": "Deep venous thrombosis (DVT) and renal vein thrombosis (RVT) are the most common"
+  },
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, capítulo 1",
+   "texto": "Thrombotic events are most common in MN"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay fiebre ni síntomas urinarios.",
+  "Correcta: une el dolor, la hematuria y el riesgo trombótico.",
+  "No: no suele causar dolor súbito de un flanco.",
+  "No: no hay enfermedad quística conocida."
+ ]
+},
+{
+ "id": "mi-c574",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Enfermedad por anticuerpos antimembrana basal: diagnóstico",
+ "difficulty": "residencia",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 26 años, fumador, con hemoptisis y creatinina que pasó de 1 a 4,5 mg/dL en dos semanas. La biopsia renal muestra semilunas y <span class='hy'>depósito lineal de IgG</span> en la membrana basal. ¿Qué diagnóstico haces?",
+ "options": [
+  "Nefritis lúpica proliferativa",
+  "Granulomatosis con poliangeítis",
+  "Nefropatía por IgA con semilunas",
+  "Enfermedad antimembrana basal"
+ ],
+ "correct": 3,
+ "whyCorrect": "El depósito lineal de IgG identifica los anticuerpos contra la membrana basal. Con hemorragia pulmonar forma el síndrome de Goodpasture.",
+ "pearl": "El anticuerpo en sangre puede ser negativo hasta en el 10 % de los casos.",
+ "trap": "Descartarla por una serología negativa.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, capítulo 11",
+   "texto": "diagnosis may be established only by kidney biopsy demonstrating linear IgG deposition along the GBM"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los depósitos son granulares.",
+  "No: casi no hay depósitos inmunes.",
+  "No: los depósitos son de IgA en el mesangio.",
+  "Correcta: el patrón lineal es característico."
+ ]
+},
+{
+ "id": "mi-c575",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad por anticuerpos antimembrana basal: inicio del tratamiento",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 30 años con glomerulonefritis rápidamente progresiva y hemorragia alveolar. <span class='hy'>El anti-membrana basal demora 48 horas</span> y la sospecha es alta. No hay infección. ¿Qué haces?",
+ "options": [
+  "Esperar el anticuerpo antes de tratar",
+  "Dar solo metilprednisolona y esperar",
+  "Iniciar recambio, ciclofosfamida y corticoide",
+  "Iniciar rituximab como único agente"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la sospecha es alta, el tratamiento empieza antes de confirmar. Incluye recambio plasmático, ciclofosfamida y corticoide.",
+ "pearl": "Con hemorragia alveolar el recambio se hace con plasma fresco congelado.",
+ "trap": "Perder función renal mientras llega el resultado.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 11.2.1",
+   "texto": "Treatment for anti-GBM disease should start without delay if this diagnosis is suspected, even before the diagnosis is confirmed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la demora empeora el pronóstico.",
+  "No: no retira el anticuerpo.",
+  "Correcta: retira el anticuerpo y frena su producción.",
+  "No: se reserva para la enfermedad refractaria."
+ ]
+},
+{
+ "id": "mi-c576",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad por anticuerpos antimembrana basal: sin hemorragia y en diálisis",
+ "difficulty": "avanzada",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 60 años con enfermedad antimembrana basal. Llegó en anuria y <span class='hy'>depende de diálisis</span>. La biopsia muestra semilunas en el 100 % de los glomérulos. No hay hemorragia pulmonar. ¿Qué decides?",
+ "options": [
+  "Recambio y ciclofosfamida por 3 meses",
+  "Diálisis sin esquema inmunosupresor",
+  "Rituximab con corticoide a dosis alta",
+  "Micofenolato con corticoide oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "El riñón ya no es recuperable y no hay hemorragia pulmonar que tratar. La inmunosupresión solo agregaría riesgo.",
+ "pearl": "Si aparece hemorragia pulmonar, el tratamiento se indica aunque el riñón esté perdido.",
+ "trap": "Dar el esquema completo a todos los pacientes con este diagnóstico.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, recomendación 11.2.1",
+   "texto": "except those who are treated with dialysis at presentation, have 100% crescents or >50% global glomerulosclerosis in an adequate biopsy sample, and do not have pulmonary hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: añade toxicidad sin recuperar el riñón.",
+  "Correcta: el daño es irreversible y no hay hemorragia.",
+  "No: añade toxicidad sin beneficio renal.",
+  "No: añade toxicidad sin beneficio renal."
+ ]
+},
+{
+ "id": "mi-c577",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad por anticuerpos antimembrana basal: mantenimiento",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 34 años tratada por enfermedad antimembrana basal. Terminó 3 meses de ciclofosfamida y 6 de corticoide. Los anticuerpos son indetectables y los <span class='hy'>ANCA son negativos</span>. ¿Qué mantenimiento indicas?",
+ "options": [
+  "Azatioprina por 18 meses",
+  "Rituximab cada 6 meses",
+  "Prednisona en dosis baja indefinida",
+  "Ninguno, con seguimiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "Esta enfermedad recae poco y no requiere mantenimiento. La excepción es quien también tiene ANCA, que se maneja como una vasculitis.",
+ "pearl": "Dejar de fumar reduce el riesgo de recaída.",
+ "trap": "Aplicar el mantenimiento de las vasculitis por ANCA.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 11.2.4",
+   "texto": "No maintenance therapy of anti-GBM disease is necessary"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa si además hay ANCA.",
+  "No: se usa si además hay ANCA.",
+  "No: no previene recaídas aquí.",
+  "Correcta: las recaídas son raras."
+ ]
+},
+{
+ "id": "mi-c578",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefropatía por IgA: cuándo biopsiar",
+ "difficulty": "dificil",
+ "src": "ckj_igan25",
+ "vignette": "Hombre de 27 años con hematuria microscópica persistente y episodios de orina oscura con las faringitis. Complemento y filtración normales. <span class='hy'>Proteinuria de 0,8 g/día</span> en dos muestras. ¿Qué haces?",
+ "options": [
+  "Biopsia renal",
+  "IgA sérica para confirmar",
+  "Control anual de orina",
+  "Cistoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cuadro sugiere nefropatía por IgA y la proteinuria pasa de 0,5 g/día. Con ese umbral se indica la biopsia, que es la que hace el diagnóstico.",
+ "pearl": "La hematuria aislada con proteinuria menor de 0,5 g/día y filtración normal no suele requerirla.",
+ "trap": "Esperar a 1 g/día para biopsiar.",
+ "cita": [
+  {
+   "donde": "Grupo de Inmunonefrología de la ERA 2025, biopsia",
+   "texto": "a kidney biopsy is recommended when there is a clinical constellation consistent with possible IgAN, evidence of proteinuria >0.5 g/day"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: supera el umbral y confirma el diagnóstico.",
+  "No: no sirve para confirmar.",
+  "No: la proteinuria indica riesgo de progresión.",
+  "No: el origen es glomerular."
+ ]
+},
+{
+ "id": "mi-c579",
+ "tipo": "datos",
+ "topic": "Nefrología · Nefropatía por IgA: meta de proteinuria",
+ "difficulty": "dificil",
+ "src": "ckj_igan25",
+ "vignette": "Mujer de 32 años con nefropatía por IgA confirmada. Recibe losartán a dosis máxima y la proteinuria bajó de 2 a 0,9 g/día. ¿<span class='hy'>Por debajo de qué valor</span> debes llevarla como mínimo?",
+ "options": [
+  "0,5 g/día",
+  "1 g/día",
+  "1,5 g/día",
+  "2 g/día"
+ ],
+ "correct": 0,
+ "whyCorrect": "La meta actual es menos de 0,5 g/día e idealmente menos de 0,3. Aun entre 0,3 y 0,5 hay riesgo de perder función renal.",
+ "pearl": "El valor de 1 g/día se consideraba seguro antes y ya no lo es.",
+ "trap": "Dar por controlada a una paciente con 0,9 g/día.",
+ "cita": [
+  {
+   "donde": "Grupo de Inmunonefrología de la ERA 2025, progresión",
+   "texto": "recommendation to reduce proteinuria to <0.5 g/day, ideally <0.3 g/day"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la meta mínima vigente.",
+  "No: era la meta anterior.",
+  "No: implica riesgo alto.",
+  "No: implica riesgo alto."
+ ]
+},
+{
+ "id": "mi-c580",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefropatía por IgA: riesgo de progresión",
+ "difficulty": "avanzada",
+ "src": "ckj_igan25",
+ "vignette": "Hombre de 35 años con nefropatía por IgA y proteinuria de 1,6 g/día pese a soporte óptimo. La <span class='hy'>budesonida de liberación dirigida no está disponible</span>. Filtración de 70 mL/min. ¿Qué alternativa eliges?",
+ "options": [
+  "Azatioprina con prednisona a dosis alta",
+  "Metilprednisolona a dosis reducida con profilaxis",
+  "Ciclofosfamida intravenosa mensual por seis meses",
+  "Amigdalectomía sin otro tratamiento inmunosupresor"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no hay budesonida dirigida, se usa un curso de corticoide sistémico a dosis reducida. Se agrega profilaxis contra las complicaciones, incluida la neumonía por Pneumocystis.",
+ "pearl": "Las dosis altas de corticoide causaron infecciones graves en los ensayos.",
+ "trap": "Usar el esquema de corticoide a dosis alta.",
+ "cita": [
+  {
+   "donde": "Grupo de Inmunonefrología de la ERA 2025, tabla 1",
+   "texto": "If Nefecon unavailable, use reduced-dose methylprednisolone regimen"
+  },
+  {
+   "donde": "Grupo de Inmunonefrología de la ERA 2025, corticoides",
+   "texto": "including against Pneumocystis jirovecii pneumonia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dosis alta aumenta las infecciones.",
+  "Correcta: conserva el efecto con menos toxicidad.",
+  "No: se reserva para la forma con semilunas y pérdida rápida de función.",
+  "No: no reemplaza el tratamiento en este paciente."
+ ]
+},
+{
+ "id": "mi-c581",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome nefrótico del adulto: límite del corticoide en lesión mínima",
+ "difficulty": "avanzada",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 38 años con enfermedad de cambios mínimos. Recibe prednisona a dosis alta y todavía no remite. ¿<span class='hy'>Hasta cuántas semanas</span> puedes mantener esa dosis antes de cambiar de estrategia?",
+ "options": [
+  "4 semanas",
+  "8 semanas",
+  "16 semanas",
+  "32 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El adulto responde más lento que el niño. La dosis alta se mantiene como máximo 16 semanas; después se considera resistencia.",
+ "pearl": "Si remite antes, el descenso empieza dos semanas después de la remisión.",
+ "trap": "Declarar resistencia a las 4 semanas, como en los niños.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 5.3.2",
+   "texto": "High-dose glucocorticoid treatment for MCD should be given for no longer than 16 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el plazo que se usa en niños.",
+  "No: muchos adultos responden después.",
+  "Correcta: es el máximo recomendado.",
+  "No: la toxicidad supera el beneficio."
+ ]
+},
+{
+ "id": "mi-c582",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico del adulto: esclerosis focal sin síndrome nefrótico",
+ "difficulty": "avanzada",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 44 años con índice de masa corporal de 41. Proteinuria de 1,9 g/día, <span class='hy'>albúmina de 4,1 g/dL y sin edema</span>. La biopsia muestra glomeruloesclerosis focal y segmentaria. ¿Qué haces?",
+ "options": [
+  "Prednisona a dosis alta por 16 semanas",
+  "Buscar y tratar una causa secundaria",
+  "Tacrolimus durante al menos 6 meses",
+  "Rituximab en dos dosis quincenales"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no hay síndrome nefrótico, la lesión suele ser secundaria. Aquí la obesidad es una causa probable y la inmunosupresión no está indicada.",
+ "pearl": "El manejo incluye bajar de peso y bloquear el sistema renina-angiotensina.",
+ "trap": "Dar corticoide por el nombre de la lesión en la biopsia.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 6.1.1.1",
+   "texto": "Adults with FSGS who do not have nephrotic syndrome should be evaluated for a secondary cause"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para la forma primaria con síndrome nefrótico.",
+  "Correcta: la albúmina normal orienta a forma secundaria.",
+  "No: es para la forma primaria.",
+  "No: es para la forma primaria."
+ ]
+},
+{
+ "id": "mi-c583",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico del adulto: profilaxis durante la inmunosupresión",
+ "difficulty": "residencia",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 50 años con síndrome nefrótico que inicia <span class='hy'>prednisona a dosis alta y ciclofosfamida</span>. No es alérgica a medicamentos. ¿Qué profilaxis infecciosa consideras?",
+ "options": [
+  "Fluconazol semanal",
+  "Azitromicina semanal",
+  "Trimetoprim-sulfametoxazol",
+  "Amoxicilina diaria"
+ ],
+ "correct": 2,
+ "whyCorrect": "La prednisona a dosis alta, la ciclofosfamida y el rituximab aumentan el riesgo de neumonía por Pneumocystis. Se considera trimetoprim-sulfametoxazol.",
+ "pearl": "También hay que revisar hepatitis B, tuberculosis y vacunas antes de empezar.",
+ "trap": "Limitar la profilaxis a los pacientes con VIH.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 1.8.4",
+   "texto": "Prophylactic trimethoprim–sulfamethoxazole (TMP-SMX) should be considered in patients receiving high-dose prednisone or other immunosuppressive agents"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cubre Pneumocystis.",
+  "No: no es la profilaxis indicada.",
+  "Correcta: previene la neumonía por Pneumocystis.",
+  "No: no cubre Pneumocystis."
+ ]
+},
+{
+ "id": "mi-c584",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Síndrome nefrótico del adulto: eosinofilia antes del corticoide",
+ "difficulty": "avanzada",
+ "src": "kdigo_glom21",
+ "vignette": "Agricultor de 55 años, criado en zona rural tropical, que va a recibir prednisona a dosis alta por síndrome nefrótico. Tiene <span class='hy'>eosinófilos de 1.800/µL e IgE elevada</span>. ¿Qué infección debes descartar primero?",
+ "options": [
+  "Giardiasis",
+  "Estrongiloidiasis",
+  "Toxoplasmosis",
+  "Leishmaniasis visceral"
+ ],
+ "correct": 1,
+ "whyCorrect": "Strongyloides persiste durante años sin síntomas. Con inmunosupresión puede diseminarse y ser mortal.",
+ "pearl": "La pista es la eosinofilia en alguien que vivió en zona endémica.",
+ "trap": "Atribuir la eosinofilia a una alergia y empezar el corticoide.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 1.8.3",
+   "texto": "Strongyloides superinfection should be considered in patients receiving immunosuppression who once resided in endemic tropical environments"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no suele elevar los eosinófilos.",
+  "Correcta: puede diseminarse con el corticoide.",
+  "No: no suele elevar los eosinófilos.",
+  "No: no suele elevar los eosinófilos."
+ ]
+},
+{
+ "id": "mi-c585",
+ "tipo": "conducta",
+ "topic": "Nefrología · Glomerulopatía por virus: VIH",
+ "difficulty": "residencia",
+ "src": "kdigo_glom21",
+ "vignette": "Hombre de 36 años con VIH recién diagnosticado y <span class='hy'>CD4 de 620/µL</span>. Tiene proteinuria de 5 g/día y creatinina de 2,3 mg/dL. La biopsia confirma nefropatía asociada al VIH. ¿Qué tratamiento es prioritario?",
+ "options": [
+  "Antirretrovirales ya, ajustados a la función renal",
+  "Antirretrovirales cuando los CD4 bajen de 350",
+  "Corticoide y luego antirretrovirales",
+  "Ciclofosfamida con losartán"
+ ],
+ "correct": 0,
+ "whyCorrect": "La nefropatía asociada al VIH es indicación de antirretrovirales sin importar los CD4. La dosis se ajusta a la filtración.",
+ "pearl": "La enfermedad renal no contraindica los antirretrovirales.",
+ "trap": "Esperar por tener los CD4 altos.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, recomendación 7.2.3.3.1",
+   "texto": "especially biopsy-proven HIV-associated nephropathy (HIVAN), regardless of CD4 count, adjusted to the degree of kidney function"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: trata la causa.",
+  "No: el inicio no depende de los CD4.",
+  "No: retrasa el tratamiento de la causa.",
+  "No: no controla el virus."
+ ]
+},
+{
+ "id": "mi-c586",
+ "tipo": "conducta",
+ "topic": "Nefrología · Glomerulopatía por virus: hepatitis B",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Mujer de 42 años con nefropatía membranosa y hepatitis B crónica sin tratar. El <span class='hy'>ADN viral es de 85.000 UI/mL</span>. ¿Con qué inicias?",
+ "options": [
+  "Rituximab",
+  "Ciclofosfamida",
+  "Interferón pegilado",
+  "Entecavir"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con replicación viral, mayor de 2.000 UI/mL, y glomerulonefritis se inicia un análogo de nucleósido o nucleótido.",
+ "pearl": "El interferón pegilado no se usa cuando hay glomerulonefritis por hepatitis B.",
+ "trap": "Dar inmunosupresión antes de controlar el virus.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, punto de práctica 7.2.2.3.2",
+   "texto": "Immunosuppressive agents, such as cyclophosphamide or rituximab, may accelerate HBV replication and should be avoided in patients with untreated replicative HBV infection and GN"
+  },
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, recomendación 7.2.2.3.1",
+   "texto": "receive treatment with nucleos(t)ide analogues"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede acelerar la replicación viral.",
+  "No: puede acelerar la replicación viral.",
+  "No: no se recomienda con glomerulonefritis.",
+  "Correcta: controla la replicación viral."
+ ]
+},
+{
+ "id": "mi-c587",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: tratamiento de base en remisión",
+ "difficulty": "residencia",
+ "src": "kdigo_ln24",
+ "vignette": "Mujer de 29 años con nefritis lúpica en remisión completa desde hace 2 años. Tolera bien sus medicamentos y el control oftalmológico es normal. Quiere <span class='hy'>suspender la hidroxicloroquina</span>. ¿Qué le recomiendas?",
+ "options": [
+  "Suspenderla por la remisión",
+  "Mantenerla",
+  "Reemplazarla por prednisona",
+  "Alternarla cada seis meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hidroxicloroquina se recomienda en todo paciente con lupus, con o sin nefritis, salvo contraindicación. Reduce los brotes y el daño renal.",
+ "pearl": "Se vigila la retina, más temprano si la filtración es menor de 60 o la dosis supera 5 mg/kg.",
+ "trap": "Retirarla primero por considerarla el fármaco menos importante.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de nefritis lúpica 2024, recomendación 10.2.1.1",
+   "texto": "patients with SLE, including those with lupus nephritis (LN), be treated with hydroxychloroquine or an equivalent antimalarial unless contraindicated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de brote.",
+  "Correcta: es tratamiento de base permanente.",
+  "No: tiene más toxicidad y no la reemplaza.",
+  "No: la interrupción aumenta el riesgo de brote."
+ ]
+},
+{
+ "id": "mi-c588",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: prevención en el embarazo",
+ "difficulty": "dificil",
+ "src": "kdigo_ln24",
+ "vignette": "Mujer de 31 años con nefritis lúpica inactiva, en la <span class='hy'>semana 10 de embarazo</span>. Toma hidroxicloroquina y azatioprina. No tiene alergias. ¿Qué agregas para reducir complicaciones?",
+ "options": [
+  "Prednisona a dosis alta",
+  "Heparina a dosis plena",
+  "Aspirina a dosis baja",
+  "Micofenolato a dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "La aspirina a dosis baja se inicia antes de la semana 16 y se mantiene la hidroxicloroquina. Así se reduce el riesgo de complicaciones, como la preeclampsia.",
+ "pearl": "Hidroxicloroquina, azatioprina, tacrolimus y ciclosporina se pueden usar en el embarazo.",
+ "trap": "Dejar pasar la semana 16 sin iniciarla.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de nefritis lúpica 2024, punto de práctica 10.3.2.2",
+   "texto": "low-dose aspirin should be started before 16 weeks of gestation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enfermedad está inactiva.",
+  "No: no hay trombosis que tratar.",
+  "Correcta: previene complicaciones si se inicia temprano.",
+  "No: es teratogénico."
+ ]
+},
+{
+ "id": "mi-c589",
+ "tipo": "datos",
+ "topic": "Nefrología · Nefritis lúpica: duración de la inmunosupresión",
+ "difficulty": "avanzada",
+ "src": "kdigo_ln24",
+ "vignette": "Mujer de 27 años con nefritis lúpica clase IV. Respondió por completo a los 8 meses de micofenolato con prednisona. ¿<span class='hy'>Cuánto debe sumar como mínimo</span> toda la inmunosupresión, entre inicio y mantenimiento?",
+ "options": [
+  "12 meses",
+  "18 meses",
+  "24 meses",
+  "36 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la forma proliferativa, el tratamiento inicial más el mantenimiento debe durar al menos 36 meses. Suspender antes aumenta las recaídas.",
+ "pearl": "El corticoide sí se puede reducir antes si la respuesta se mantiene.",
+ "trap": "Contar los 36 meses solo desde la respuesta completa.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de nefritis lúpica 2024, punto de práctica 10.2.3.2.4",
+   "texto": "The total duration of initial immunosuppression plus combination maintenance immunosuppression for proliferative LN should be ≥36 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy corto y favorece la recaída.",
+  "No: es muy corto y favorece la recaída.",
+  "No: no alcanza el mínimo.",
+  "Correcta: es el mínimo recomendado."
+ ]
 }
 ],
   "fichas": [

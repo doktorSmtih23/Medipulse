@@ -8564,6 +8564,541 @@ MP_CONTENIDO.agregar({
   "No: el coma puede ser reversible.",
   "No: también se altera con la hipotermia."
  ]
+},
+{
+ "id": "ped-c257",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: conducta inicial",
+ "difficulty": "residencia",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niño de 4 años con edema palpebral y de piernas desde hace una semana. Presión arterial, creatinina y C3 normales, sin hematuria. Albúmina 1,8 g/dL y <span class='hy'>proteína/creatinina en orina de 3,5 g/g</span>. ¿Qué haces?",
+ "options": [
+  "Biopsia renal y luego decidir",
+  "Tacrolimus como primera línea",
+  "Prednisolona oral sin biopsia",
+  "Enalapril y control en un mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un síndrome nefrótico sin datos atípicos. La respuesta a los corticoides predice el pronóstico mejor que la biopsia, así que se trata primero.",
+ "pearl": "La biopsia al inicio se reserva para hematuria macroscópica, C3 bajo, hipertensión sostenida o falla renal no explicada por hipovolemia.",
+ "trap": "Pedir biopsia a todo niño con síndrome nefrótico.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, punto de práctica 1.2.1",
+   "texto": "a kidney biopsy is not usually needed at initial presentation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene datos atípicos que la justifiquen.",
+  "No: es para la enfermedad resistente a corticoides.",
+  "Correcta: es el tratamiento inicial.",
+  "No: no induce la remisión y retrasa el tratamiento."
+ ]
+},
+{
+ "id": "ped-c258",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome nefrótico: dosis de prednisolona",
+ "difficulty": "residencia",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niña de 3 años con primer episodio de síndrome nefrótico. <span class='hy'>Pesa 15 kg</span>. Vas a iniciar prednisolona diaria. ¿Qué dosis formulas?",
+ "options": [
+  "7,5 mg al día",
+  "15 mg al día",
+  "30 mg al día",
+  "60 mg al día"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis inicial es de 2 mg/kg al día, o 60 mg/m², con un máximo de 60 mg. Para 15 kg son 30 mg.",
+ "pearl": "Después de la fase diaria se pasa a 1,5 mg/kg en días alternos.",
+ "trap": "Formular el tope de 60 mg sin calcularlo por el peso.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, punto de práctica 1.3.1.1",
+   "texto": "prednisone/prednisolone 60 mg/m2 per day or 2 mg/kg per day (maximum 60 mg/d) for 4 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: equivale a 0,5 mg/kg.",
+  "No: equivale a 1 mg/kg.",
+  "Correcta: equivale a 2 mg/kg.",
+  "No: es el máximo diario, no la dosis para 15 kg."
+ ]
+},
+{
+ "id": "ped-c259",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome nefrótico: duración del tratamiento inicial",
+ "difficulty": "dificil",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niño de 5 años con primer episodio de síndrome nefrótico. <span class='hy'>Remitió en la segunda semana</span> de prednisolona diaria. ¿Cuánto debe durar en total el corticoide si eliges el esquema más corto recomendado?",
+ "options": [
+  "2 semanas",
+  "4 semanas",
+  "8 semanas",
+  "24 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El esquema corto suma 4 semanas diarias y 4 semanas en días alternos. La otra opción es de 12 semanas: 6 diarias y 6 alternas.",
+ "pearl": "Lograr la remisión temprano no acorta el esquema.",
+ "trap": "Suspender el corticoide apenas se negativiza la proteinuria.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, punto de práctica 1.3.1.1",
+   "texto": "followed by alternate-day prednisone/prednisolone 40 mg/m2 or 1.5 mg/kg (maximum 40 mg) for another 4 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el momento de la remisión, no el final.",
+  "No: solo cubre la fase diaria.",
+  "Correcta: son 4 diarias y 4 alternas.",
+  "No: es más largo que los esquemas recomendados."
+ ]
+},
+{
+ "id": "ped-c260",
+ "tipo": "datos",
+ "topic": "Nefrología · Síndrome nefrótico: definición de remisión",
+ "difficulty": "basica",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niña de 6 años en la segunda semana de prednisolona por síndrome nefrótico. La madre registra la tirilla de orina cada mañana. ¿Con qué registro <span class='hy'>declaras remisión completa</span>?",
+ "options": [
+  "Tirilla con trazas o menos por 3 días",
+  "Tirilla con 1+ por 7 días seguidos",
+  "Una sola tirilla negativa con edema menor",
+  "Tirilla con 2+ y albúmina de 3 g/dL"
+ ],
+ "correct": 0,
+ "whyCorrect": "La remisión completa exige proteínas negativas o en trazas en la primera orina de la mañana durante tres días seguidos o más.",
+ "pearl": "Equivale a una relación proteína/creatinina de 200 mg/g o menos.",
+ "trap": "Guiarse solo por la desaparición del edema.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 1",
+   "texto": "negative or trace dipstick"
+  },
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 1",
+   "texto": "on three or more consecutive days"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple el nivel y el tiempo.",
+  "No: 1+ todavía indica proteinuria.",
+  "No: faltan dos días consecutivos.",
+  "No: eso corresponde como mucho a remisión parcial."
+ ]
+},
+{
+ "id": "ped-c261",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Síndrome nefrótico: falta de respuesta",
+ "difficulty": "residencia",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niño de 4 años con síndrome nefrótico. Completó <span class='hy'>4 semanas de prednisolona diaria</span> a dosis plena, con buena adherencia. La proteína/creatinina sigue en 3,2 g/g. ¿Cómo lo clasificas?",
+ "options": [
+  "Dependiente de corticoides",
+  "Recaedor frecuente",
+  "Resistente a corticoides",
+  "Recaedor infrecuente"
+ ],
+ "correct": 2,
+ "whyCorrect": "No lograr la remisión completa en 4 semanas de corticoide diario a dosis estándar define la resistencia.",
+ "pearl": "Entre las semanas 4 y 6 se confirma la respuesta en quien solo tuvo remisión parcial.",
+ "trap": "Llamarlo dependiente cuando nunca ha remitido.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 1",
+   "texto": "Lack of complete remission within 4 weeks of therapy with daily prednisone or prednisolone at standard dose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige haber remitido y recaer al bajar la dosis.",
+  "No: exige haber remitido antes.",
+  "Correcta: no remitió en 4 semanas.",
+  "No: exige haber remitido antes."
+ ]
+},
+{
+ "id": "ped-c262",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: resistencia a corticoides",
+ "difficulty": "dificil",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niña de 5 años con síndrome nefrótico <span class='hy'>resistente a corticoides</span>. La biopsia muestra lesión mínima y el estudio genético es negativo. La filtración es normal. ¿Qué agregas como segunda línea?",
+ "options": [
+  "Ciclofosfamida",
+  "Tacrolimus",
+  "Micofenolato",
+  "Levamisol"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad resistente la segunda línea es un inhibidor de la calcineurina: ciclosporina o tacrolimus.",
+ "pearl": "El tratamiento necesita vigilar la función renal, porque estos fármacos son nefrotóxicos.",
+ "trap": "Usar los ahorradores de la enfermedad sensible en la enfermedad resistente.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, recomendación 1.4.1.1",
+   "texto": "We recommend using cyclosporine or tacrolimus as initial second-line therapy for children with steroid-resistant nephrotic syndrome"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en la enfermedad sensible con recaídas.",
+  "Correcta: es la segunda línea recomendada.",
+  "No: no es la segunda línea inicial.",
+  "No: se usa en la enfermedad sensible con recaídas."
+ ]
+},
+{
+ "id": "ped-c263",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Síndrome nefrótico: recaídas durante el descenso",
+ "difficulty": "residencia",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niño de 6 años con síndrome nefrótico que remite con prednisolona. Ha recaído dos veces seguidas: una <span class='hy'>durante el descenso</span> y otra a los 10 días de suspenderla. ¿Cómo lo clasificas?",
+ "options": [
+  "Resistente a corticoides",
+  "Dependiente de corticoides",
+  "Recaedor infrecuente",
+  "Respondedor tardío"
+ ],
+ "correct": 1,
+ "whyCorrect": "Recaer durante el corticoide o en los 14 días siguientes a suspenderlo define la dependencia.",
+ "pearl": "Todo niño dependiente tiene indicación de un ahorrador de corticoides.",
+ "trap": "Confundir dependencia con resistencia: este niño sí remite.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 1",
+   "texto": "within 14 days of prednisone or prednisolone discontinuation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sí logra la remisión.",
+  "Correcta: recae al bajar o suspender la dosis.",
+  "No: recae apenas se reduce el corticoide.",
+  "No: ese término describe la primera respuesta entre 4 y 6 semanas."
+ ]
+},
+{
+ "id": "ped-c264",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: dependencia de corticoides",
+ "difficulty": "dificil",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niña de 7 años con síndrome nefrótico <span class='hy'>dependiente de corticoides</span>. Está en remisión con prednisolona en días alternos y aún no tiene efectos adversos graves. ¿Qué propones?",
+ "options": [
+  "Mantener solo prednisolona",
+  "Retirar todo y vigilar",
+  "Repetir 12 semanas diarias",
+  "Agregar un ahorrador"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ahorrador se recomienda en todos los niños dependientes, aunque no tengan toxicidad. En los recaedores frecuentes se indica cuando hay efectos adversos graves.",
+ "pearl": "Las opciones son levamisol, ciclofosfamida, micofenolato, rituximab o un inhibidor de la calcineurina.",
+ "trap": "Esperar la toxicidad para proponer el ahorrador.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, recomendación 1.3.3.1",
+   "texto": "for all children with steroid-dependent nephrotic syndrome, we recommend that glucocorticoid-sparing agents be prescribed to prevent relapses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: acumula toxicidad por corticoide.",
+  "No: recaerá, porque es dependiente.",
+  "No: repite la exposición sin prevenir recaídas.",
+  "Correcta: se recomienda en toda dependencia."
+ ]
+},
+{
+ "id": "ped-c265",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: infección respiratoria",
+ "difficulty": "avanzada",
+ "src": "kdigo_nefroped25",
+ "vignette": "Niño de 5 años, recaedor frecuente, en remisión y <span class='hy'>sin corticoides desde hace 3 meses</span>. Consulta por rinorrea y tos de un día. La tirilla de orina es negativa. ¿Qué haces con el corticoide?",
+ "options": [
+  "Prednisolona diaria por 5 a 7 días",
+  "Prednisolona a dosis de recaída",
+  "No darlo de rutina y vigilar la orina",
+  "Prednisolona en días alternos por un mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda dar corticoide diario de rutina durante las infecciones respiratorias para prevenir recaídas. El ensayo con placebo no mostró beneficio.",
+ "pearl": "Un curso corto se puede considerar en quien ya lo toma en días alternos y ha recaído repetidamente con infecciones.",
+ "trap": "Aplicar la conducta anterior, que sí daba corticoide diario en cada infección.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, recomendación 1.3.2.1",
+   "texto": "daily glucocorticoids not be routinely given during episodes of upper respiratory tract and other infections to reduce the risk of relapse"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya no se recomienda de rutina.",
+  "No: no hay recaída.",
+  "Correcta: basta con vigilar la proteinuria.",
+  "No: lo expone sin beneficio demostrado."
+ ]
+},
+{
+ "id": "ped-c266",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: debut en la adolescencia",
+ "difficulty": "dificil",
+ "src": "kdigo_nefroped25",
+ "vignette": "Adolescente de <span class='hy'>14 años</span> con primer episodio de síndrome nefrótico. Presión arterial, creatinina y complemento normales; no hay hematuria. ¿Qué haces en la evaluación inicial?",
+ "options": [
+  "Biopsia renal",
+  "Ecografía Doppler renal",
+  "Cistouretrografía miccional",
+  "Gammagrafía renal con DMSA"
+ ],
+ "correct": 0,
+ "whyCorrect": "Debutar a los 12 años o más es indicación de biopsia, aunque no haya otros datos atípicos. A esa edad la lesión mínima es menos probable.",
+ "pearl": "Las otras indicaciones son la resistencia a corticoides y los signos de una causa secundaria.",
+ "trap": "Aplicar al adolescente la conducta del preescolar.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 5",
+   "texto": "Children presenting with nephrotic syndrome ≥ 12 years of age"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la edad la justifica.",
+  "No: no define la lesión glomerular.",
+  "No: estudia reflujo.",
+  "No: estudia cicatrices renales."
+ ]
+},
+{
+ "id": "ped-c267",
+ "tipo": "conducta",
+ "topic": "Nefrología · Síndrome nefrótico: inicio en el lactante",
+ "difficulty": "dificil",
+ "src": "kdigo_nefroped25",
+ "vignette": "Lactante de <span class='hy'>5 meses</span> con edema generalizado, albúmina 1,2 g/dL y proteinuria masiva. Las serologías de infección congénita son negativas. ¿Qué estudio es prioritario?",
+ "options": [
+  "Prueba con prednisolona",
+  "Estudio genético",
+  "Anticuerpos anti-PLA2R",
+  "Antiestreptolisinas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las formas congénitas y del lactante suelen tener causa genética y no responden a corticoides. Por eso se pide el estudio genético.",
+ "pearl": "Todo menor de un año con síndrome nefrótico debe ir a nefrología pediátrica.",
+ "trap": "Iniciar corticoide empírico como en el preescolar.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de síndrome nefrótico en niños 2025, figura 5",
+   "texto": "Congenital and infantile forms of nephrotic syndrome"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la causa genética no responde al corticoide.",
+  "Correcta: define la causa y el manejo.",
+  "No: orienta a nefropatía membranosa, rara a esta edad.",
+  "No: orienta a una causa posestreptocócica."
+ ]
+},
+{
+ "id": "ped-c268",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: complemento",
+ "difficulty": "residencia",
+ "src": "wjn_apsgn22",
+ "vignette": "Niño de 7 años con orina oscura, edema palpebral y presión de 135/90 mmHg. Tuvo impétigo hace 3 semanas. <span class='hy'>C3 bajo y C4 normal</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Nefropatía por IgA",
+  "Síndrome nefrótico de lesión mínima",
+  "Síndrome de Alport",
+  "Glomerulonefritis posestreptocócica"
+ ],
+ "correct": 3,
+ "whyCorrect": "El síndrome nefrítico semanas después de una infección estreptocócica, con C3 bajo, es típico. El C3 cae por activación de la vía alterna.",
+ "pearl": "El C3 bajo aparece en cerca del 90 % de los niños con esta enfermedad.",
+ "trap": "Pensar en nefropatía por IgA por la hematuria, aunque el C3 sea bajo.",
+ "cita": [
+  {
+   "donde": "Ong 2022, pronóstico",
+   "texto": "Decreased serum in C3 levels are found in 90% of children with APSGN"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cursa con complemento normal.",
+  "No: no produce hematuria oscura ni hipertensión.",
+  "No: cursa con complemento normal.",
+  "Correcta: une la infección previa y el C3 bajo."
+ ]
+},
+{
+ "id": "ped-c269",
+ "tipo": "conducta",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: edema e hipertensión",
+ "difficulty": "dificil",
+ "src": "wjn_apsgn22",
+ "vignette": "Niña de 8 años con glomerulonefritis posestreptocócica, edema importante y presión de 140/95 mmHg. La <span class='hy'>filtración es de 25 mL/min/1,73 m²</span>. Además de restringir sodio y líquidos, ¿qué medicamento prefieres?",
+ "options": [
+  "Hidroclorotiazida",
+  "Enalapril",
+  "Furosemida",
+  "Espironolactona"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipertensión se debe a retención de sodio y agua. Con filtración menor de 30 y edema importante se prefiere un diurético de asa.",
+ "pearl": "Si la presión no se controla, se agrega un calcioantagonista.",
+ "trap": "Dar enalapril en la fase aguda: puede bajar más la filtración y elevar el potasio.",
+ "cita": [
+  {
+   "donde": "Ong 2022, antihipertensivos",
+   "texto": "loop diuretics may be considered in patients with renal impairment"
+  },
+  {
+   "donde": "Ong 2022, antihipertensivos",
+   "texto": "ACE inhibitors or angiotensin receptor blockers are usually avoided in the acute phase"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se prefiere con mejor función renal.",
+  "No: arriesga hiperkalemia y menor filtración.",
+  "Correcta: trata la hipervolemia con filtración baja.",
+  "No: arriesga hiperkalemia."
+ ]
+},
+{
+ "id": "ped-c270",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: convulsión",
+ "difficulty": "residencia",
+ "src": "wjn_apsgn22",
+ "vignette": "Niño de 9 años con glomerulonefritis posestreptocócica. Presenta cefalea, visión borrosa y una <span class='hy'>convulsión generalizada con presión de 170/115 mmHg</span>. Sodio 137 mEq/L y sin fiebre. ¿Cuál es la causa más probable?",
+ "options": [
+  "Encefalopatía hipertensiva",
+  "Encefalopatía urémica",
+  "Meningitis bacteriana",
+  "Hiponatremia dilucional"
+ ],
+ "correct": 0,
+ "whyCorrect": "La hipervolemia puede elevar la presión hasta causar encefalopatía. La cefalea, los síntomas visuales y la convulsión la sugieren.",
+ "pearl": "Se trata como una emergencia hipertensiva.",
+ "trap": "Atribuir la convulsión al sodio sin mirar la presión.",
+ "cita": [
+  {
+   "donde": "Ong 2022, complicaciones",
+   "texto": "Children with severe hypertension may present with abnormal neurological symptoms such as generalized seizures"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay presión muy alta y síntomas neurológicos.",
+  "No: la presión explica mejor un inicio brusco.",
+  "No: no hay fiebre ni signos meníngeos.",
+  "No: el sodio es normal."
+ ]
+},
+{
+ "id": "ped-c271",
+ "tipo": "conducta",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: complemento bajo persistente",
+ "difficulty": "dificil",
+ "src": "kdigo_glom21",
+ "vignette": "Niña de 8 años con diagnóstico de glomerulonefritis posestreptocócica hace 4 meses. Persisten la hematuria y la proteinuria. El <span class='hy'>C3 sigue bajo</span>. ¿Qué haces?",
+ "options": [
+  "Repetir el curso de penicilina",
+  "Dar prednisolona por 8 semanas",
+  "Esperar hasta completar un año",
+  "Hacer biopsia renal"
+ ],
+ "correct": 3,
+ "whyCorrect": "El C3 suele normalizarse antes de 12 semanas. Si sigue bajo, la biopsia ayuda a descartar una glomerulopatía por C3.",
+ "pearl": "Conviene programar el control del C3 desde el diagnóstico.",
+ "trap": "Atribuir al estreptococo un complemento que no se recupera.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, capítulo 7, figura 57",
+   "texto": "Persistently low C3 beyond 12 weeks may be an indication for kidney biopsy to exclude C3GN"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el antibiótico no cambia el curso renal.",
+  "No: falta aclarar el diagnóstico.",
+  "No: retrasa el diagnóstico de otra glomerulopatía.",
+  "Correcta: busca una glomerulopatía por C3."
+ ]
+},
+{
+ "id": "ped-c272",
+ "tipo": "datos",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: para qué sirve el antibiótico",
+ "difficulty": "residencia",
+ "src": "kdigo_glom21",
+ "vignette": "Niño de 6 años con glomerulonefritis posestreptocócica. El cultivo de garganta <span class='hy'>aún es positivo para Streptococcus pyogenes</span>. Le formulas penicilina. ¿Qué beneficio principal esperas?",
+ "options": [
+  "Acortar la hematuria",
+  "Evitar la enfermedad renal crónica",
+  "Reducir el contagio en la comunidad",
+  "Normalizar antes el complemento"
+ ],
+ "correct": 2,
+ "whyCorrect": "El antibiótico no cambia el curso de la glomerulonefritis ya instalada. Se da cuando el germen sigue presente, para que no se propague.",
+ "pearl": "Si no hay infección activa, no hace falta profilaxis prolongada.",
+ "trap": "Prometer a la familia que el antibiótico curará el riñón.",
+ "cita": [
+  {
+   "donde": "Guía KDIGO de enfermedades glomerulares 2021, capítulo 7, figura 57",
+   "texto": "This is primarily done to prevent the spread of infection within community sites"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no modifica el curso renal.",
+  "No: no modifica el curso renal.",
+  "Correcta: es el objetivo principal.",
+  "No: el C3 se recupera con el tiempo."
+ ]
+},
+{
+ "id": "ped-c273",
+ "tipo": "datos",
+ "topic": "Nefrología · Glomerulonefritis posestreptocócica: pronóstico",
+ "difficulty": "basica",
+ "src": "wjn_apsgn22",
+ "vignette": "Los padres de una niña de 7 años con glomerulonefritis posestreptocócica sin complicaciones preguntan por el futuro. ¿Qué proporción de los niños <span class='hy'>llega a falla renal terminal</span>?",
+ "options": [
+  "Menos del 1 %",
+  "Cerca del 10 %",
+  "Cerca del 25 %",
+  "Cerca del 40 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "El pronóstico es favorable: menos del 1 % de los niños progresa a enfermedad renal terminal.",
+ "pearl": "Puede quedar hematuria o proteinuria leve por meses, por lo que se hace seguimiento.",
+ "trap": "Transmitir el pronóstico del adulto mayor, que es peor.",
+ "cita": [
+  {
+   "donde": "Ong 2022, pronóstico",
+   "texto": "APSGN generally has a favorable prognosis with less than 1% of children progressing to end-stage renal failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la evolución suele ser buena.",
+  "No: sobrestima el riesgo.",
+  "No: sobrestima el riesgo.",
+  "No: sobrestima el riesgo."
+ ]
 }
 ],
   "fichas": [
