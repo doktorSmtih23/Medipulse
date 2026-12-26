@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ijn_mieloma25", t:"Recent Updates in the Diagnosis and Management of Kidney Diseases in Multiple Myeloma", r:"Indian Journal of Nephrology, 2025;35(1):8-20", y:2025, k:"review", u:"https://doi.org/10.25259/ijn_491_23"},
+  {id:"ajh_mieloma24", t:"Multiple myeloma: 2024 update on diagnosis, risk-stratification, and management", r:"American Journal of Hematology, 2024", y:2024, k:"review", u:"https://doi.org/10.1002/ajh.27422"},
+  {id:"jama_pv25", t:"Diagnosis and Treatment of Polycythemia Vera: A Review", r:"JAMA, 2025;333(2):153-160", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2024.20377"},
+  {id:"ash_pti26", t:"American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and second-line therapy for adults with primary ITP", r:"Blood Advances, 2026;10(20):7076-7097", y:2026, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2026021269"},
   {id:"md_delirium26", t:"Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: a systematic review and meta-analysis", r:"Medicine (Baltimore), 2026;105(4):e47296", y:2026, k:"review", u:"https://doi.org/10.1097/MD.0000000000047296"},
   {id:"esaic_delirium24", t:"Updated ESAIC guidelines on postoperative delirium in adults", r:"Die Anaesthesiologie, 2024;73(6):376-378", y:2024, k:"review", u:"https://doi.org/10.1007/s00101-024-01404-6"},
   {id:"anrp_cefalea26", t:"Can pillow use prevent postdural puncture headache? A critical review", r:"Anesthesiology Research and Practice, 2026", y:2026, k:"review", u:"https://doi.org/10.1155/anrp/3820438"},

@@ -22153,6 +22153,537 @@ MP_CONTENIDO.agregar({
   "No: también es una terapia específica para la apnea.",
   "No: se reserva para quien no tolera otras opciones."
  ]
+},
+{
+ "id": "mi-c664",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitopenia inmune: cuándo observar",
+ "difficulty": "dificil",
+ "src": "ash_pti26",
+ "vignette": "Mujer de 32 años, sana, con trombocitopenia inmune recién diagnosticada. Tiene <span class='hy'>plaquetas de 48.000</span> y unos pocos morados. No toma medicamentos ni tiene cirugías pendientes. ¿Qué haces?",
+ "options": [
+  "Observación y control del hemograma",
+  "Prednisona 1 mg/kg al día",
+  "Dexametasona 40 mg por 4 días",
+  "Inmunoglobulina intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con plaquetas de 30.000 o más y sangrado menor o ausente se prefiere observar.",
+ "pearl": "El umbral cambia si hay anticoagulantes, comorbilidades, cirugía próxima o más de 60 años.",
+ "trap": "Tratar el número y no a la paciente.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Tabla 1",
+   "texto": "a platelet count of ≥30 × 10^9^/L who are asymptomatic or have minor mucocutaneous bleeding, the ASH guideline panel recommends against corticosteroids and in favor of management with observation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene más de 30.000 y sangrado menor.",
+  "No: expone a efectos adversos sin necesidad.",
+  "No: expone a efectos adversos sin necesidad.",
+  "No: se reserva para subir las plaquetas con rapidez."
+ ]
+},
+{
+ "id": "mi-c665",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitopenia inmune: dónde manejarla",
+ "difficulty": "avanzada",
+ "src": "ash_pti26",
+ "vignette": "Hombre de 40 años con petequias en piernas. <span class='hy'>Hoy se le diagnostica</span> trombocitopenia inmune, con plaquetas de 14.000. No tiene sangrado de mucosas. ¿Dónde lo manejas?",
+ "options": [
+  "Ambulatorio, control en 1 semana",
+  "Ambulatorio, control en 1 mes",
+  "Hospitalización",
+  "Cuidado intensivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el diagnóstico nuevo con plaquetas menores de 20.000 se sugiere hospitalizar, aunque el sangrado sea leve.",
+ "pearl": "Si el diagnóstico ya se conocía, con el mismo conteo se sugiere manejo ambulatorio.",
+ "trap": "Aplicar la misma conducta al paciente nuevo y al ya conocido.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Tabla 1",
+   "texto": "a platelet count of <20 × 10^9^/L who are asymptomatic or have minor mucocutaneous bleeding, the ASH guideline panel suggests admission to the hospital"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se sugiere si el diagnóstico ya era conocido.",
+  "No: el control sería muy tardío.",
+  "Correcta: es un caso nuevo con menos de 20.000.",
+  "No: no tiene sangrado grave."
+ ]
+},
+{
+ "id": "mi-c666",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitopenia inmune: tratamiento inicial",
+ "difficulty": "avanzada",
+ "src": "ash_pti26",
+ "vignette": "Mujer de 45 años con trombocitopenia inmune primaria, plaquetas de 12.000 y gingivorragia leve. Las plaquetas subieron con un corticoide corto, lo que apoya el diagnóstico. <span class='hy'>Todos los fármacos están disponibles</span>. ¿Qué esquema inicial prefieres?",
+ "options": [
+  "Corticoide solo durante 3 meses",
+  "Corticoide más agente trombopoyético",
+  "Corticoide más micofenolato",
+  "Corticoide más azatioprina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere combinar el corticoide con un agente trombopoyético o con rituximab. Así hay más respuestas que se sostienen sin tratamiento.",
+ "pearl": "Si ninguno de los dos está disponible, se usa corticoide solo.",
+ "trap": "Quedarse con el corticoide solo cuando hay otras opciones.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Recomendación 1",
+   "texto": "suggests either rituximab plus corticosteroids (with or without IV immunoglobulin [IVIG]) or a thrombopoietic agent plus corticosteroids"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos eficaz y demasiado largo.",
+  "Correcta: es una de las dos combinaciones preferidas.",
+  "No: el panel prefiere otras combinaciones.",
+  "No: no hace parte de los esquemas iniciales sugeridos."
+ ]
+},
+{
+ "id": "mi-c667",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitopenia inmune: duración del corticoide",
+ "difficulty": "dificil",
+ "src": "ash_pti26",
+ "vignette": "Hombre de 36 años con trombocitopenia inmune que respondió a prednisona. Pregunta <span class='hy'>cuánto tiempo la tomará</span>, contando el descenso de la dosis. ¿Cuál es el límite aconsejado?",
+ "options": [
+  "2 semanas",
+  "6 semanas",
+  "12 semanas",
+  "24 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticoide se limita a 6 semanas o menos para reducir su toxicidad.",
+ "pearl": "Con dexametasona, el esquema más estudiado es 40 mg al día por 4 días.",
+ "trap": "Mantener la prednisona por meses porque las plaquetas están bien.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Recomendación 1",
+   "texto": "it is advisable to limit their administration to ≤6 weeks to minimize toxicity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el límite de la prueba corta para apoyar el diagnóstico.",
+  "Correcta: incluye el descenso de la dosis.",
+  "No: aumenta la toxicidad.",
+  "No: aumenta la toxicidad."
+ ]
+},
+{
+ "id": "mi-c668",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitopenia inmune: falla del corticoide",
+ "difficulty": "avanzada",
+ "src": "ash_pti26",
+ "vignette": "Mujer de 50 años con trombocitopenia inmune desde hace 4 meses. <span class='hy'>Recibió solo prednisona</span> y recayó al suspenderla: plaquetas de 16.000 y epistaxis leve. Sin trombosis previas. ¿Qué tratamiento tiene la recomendación más fuerte?",
+ "options": [
+  "Esplenectomía laparoscópica",
+  "Micofenolato",
+  "Agente trombopoyético",
+  "Azatioprina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras fallar el corticoide, el agente trombopoyético tiene recomendación fuerte. El rituximab tiene recomendación condicional.",
+ "pearl": "El rituximab puede preferirse si la persona quiere evitar un medicamento crónico.",
+ "trap": "Pasar a esplenectomía en los primeros meses.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Recomendación 2a",
+   "texto": "recommends a thrombopoietic agent (strong recommendation based on moderate certainty in the evidence of effects"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: conviene esperar al menos 1 año.",
+  "No: es para quien no puede o no quiere las primeras opciones.",
+  "Correcta: es la recomendación fuerte.",
+  "No: su balance de beneficio y daño es menos favorable."
+ ]
+},
+{
+ "id": "mi-c669",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitopenia inmune: momento de la esplenectomía",
+ "difficulty": "dificil",
+ "src": "ash_pti26",
+ "vignette": "Hombre de 38 años con trombocitopenia inmune de 5 meses. Desea <span class='hy'>esplenectomía</span>. Está estable y sin sangrado. ¿Cuánto tiempo desde el diagnóstico conviene esperar, si es posible?",
+ "options": [
+  "3 meses",
+  "6 meses",
+  "9 meses",
+  "12 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se espera al menos 1 año porque puede haber remisión.",
+ "pearl": "Las vacunas se aplican 2 semanas o más antes de la cirugía.",
+ "trap": "Operar pronto porque falló el primer tratamiento.",
+ "cita": [
+  {
+   "donde": "Guía ASH 2026 de trombocitopenia inmune, Buenas prácticas, esplenectomía",
+   "texto": "splenectomy should be delayed for ≥1 year after diagnosis because of the potential for remission"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún puede haber remisión.",
+  "No: aún puede haber remisión.",
+  "No: aún puede haber remisión.",
+  "Correcta: es el plazo mínimo aconsejado."
+ ]
+},
+{
+ "id": "mi-c670",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Policitemia vera: prueba que orienta",
+ "difficulty": "residencia",
+ "src": "jama_pv25",
+ "vignette": "Hombre de 62 años con <span class='hy'>prurito después del baño</span> y cara roja. Hemoglobina de 19 g/dl, leucocitos de 14.000, plaquetas de 620.000 y bazo palpable. Saturación 96%. ¿Qué estudio pides para confirmar la sospecha?",
+ "options": [
+  "Variante JAK2 y eritropoyetina",
+  "Gen BCR-ABL y fosfatasa alcalina",
+  "Hierro y saturación de transferrina",
+  "Polisomnografía y gases arteriales"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cuadro sugiere policitemia vera. Más de 95% de los pacientes tiene una variante de JAK2 y la eritropoyetina suele estar baja.",
+ "pearl": "La eritrocitosis secundaria no se acompaña de prurito, leucocitosis ni trombocitosis.",
+ "trap": "Atribuir la hemoglobina alta al tabaco sin ver las otras líneas.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, policitemia vera, Diagnóstico",
+   "texto": "Patients with erythrocytosis and a low erythropoietin level"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: distingue la forma primaria de la secundaria.",
+  "No: estudia leucemia mieloide crónica.",
+  "No: estudia sobrecarga de hierro.",
+  "No: la saturación es normal y hay tres líneas elevadas."
+ ]
+},
+{
+ "id": "mi-c671",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Policitemia vera: causa secundaria",
+ "difficulty": "dificil",
+ "src": "jama_pv25",
+ "vignette": "Hombre de 55 años con obesidad y ronquido. Hemoglobina de 18 g/dl, leucocitos y plaquetas normales, <span class='hy'>eritropoyetina alta</span>. JAK2 negativo. ¿Cuál es la causa más probable?",
+ "options": [
+  "Policitemia vera",
+  "Apnea del sueño",
+  "Trombocitemia esencial",
+  "Contracción del volumen plasmático"
+ ],
+ "correct": 1,
+ "whyCorrect": "La eritropoyetina alta indica una causa secundaria. La hipoxia por apnea del sueño es una de ellas.",
+ "pearl": "También la elevan el tabaco, la altura, las cardiopatías cianóticas y el carcinoma renal.",
+ "trap": "Hacer flebotomías sin buscar la causa.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, policitemia vera, Diagnóstico",
+   "texto": "result in elevated levels of erythropoietin such as cyanotic heart disease, tobacco smoking, obstructive sleep apnea, high altitude residence"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele tener eritropoyetina baja y JAK2 positivo.",
+  "Correcta: eleva la eritropoyetina por hipoxia.",
+  "No: las plaquetas son normales.",
+  "No: no eleva de forma sostenida la eritropoyetina."
+ ]
+},
+{
+ "id": "mi-c672",
+ "tipo": "datos",
+ "topic": "Hematología · Policitemia vera: meta de hematocrito",
+ "difficulty": "residencia",
+ "src": "jama_pv25",
+ "vignette": "Mujer de 58 años con policitemia vera en <span class='hy'>flebotomías</span> y aspirina en dosis baja. ¿Por debajo de qué hematocrito la mantienes?",
+ "options": [
+  "40%",
+  "45%",
+  "50%",
+  "55%"
+ ],
+ "correct": 1,
+ "whyCorrect": "La meta es menos de 45%. En el ensayo CYTO-PV hubo menos trombosis mayor y muerte cardiovascular que con 45 a 50%.",
+ "pearl": "La aspirina en dosis baja acompaña a la flebotomía si no hay contraindicación.",
+ "trap": "Conformarse con un hematocrito de 48% porque no hay síntomas.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, policitemia vera, Tratamiento",
+   "texto": "All patients with PV should undergo therapeutic phlebotomy to maintain hematocrit <45%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más estricto que la meta probada.",
+  "Correcta: es la meta que redujo eventos.",
+  "No: tuvo más eventos cardiovasculares.",
+  "No: es un valor frecuente al diagnóstico, no una meta."
+ ]
+},
+{
+ "id": "mi-c673",
+ "tipo": "conducta",
+ "topic": "Hematología · Policitemia vera: riesgo alto",
+ "difficulty": "dificil",
+ "src": "jama_pv25",
+ "vignette": "Hombre de 67 años con policitemia vera. <span class='hy'>Tuvo un ictus isquémico hace 1 año</span>. Recibe aspirina y flebotomías, con hematocrito de 43%. ¿Qué agregas?",
+ "options": [
+  "Hidroxiurea",
+  "Ruxolitinib",
+  "Clopidogrel",
+  "Nada, si mantiene el hematocrito"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tener 60 años o más, o trombosis previa, indica alto riesgo. Se agrega citorreducción con hidroxiurea o interferón.",
+ "pearl": "Se mantienen la aspirina y las flebotomías con la misma meta.",
+ "trap": "Creer que un hematocrito en meta basta en alto riesgo.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, policitemia vera, Tratamiento citorreductor",
+   "texto": "is indicated for patients at high thrombotic risk (such as those aged 60 years or older or those with prior arterial or venous thrombosis)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una de las dos opciones iniciales.",
+  "No: se usa cuando falla o no se tolera la hidroxiurea.",
+  "No: no hay estudios que lo apoyen en este uso.",
+  "No: por edad e ictus es de alto riesgo."
+ ]
+},
+{
+ "id": "mi-c674",
+ "tipo": "conducta",
+ "topic": "Hematología · Policitemia vera: deseo de embarazo",
+ "difficulty": "avanzada",
+ "src": "jama_pv25",
+ "vignette": "Mujer de 34 años con policitemia vera y trombosis portal previa. Necesita citorreducción y <span class='hy'>quiere quedar embarazada</span>. No tiene depresión ni enfermedad autoinmune. ¿Qué fármaco eliges?",
+ "options": [
+  "Hidroxiurea",
+  "Ruxolitinib",
+  "Interferón pegilado",
+  "Hidroxiurea con ácido fólico"
+ ],
+ "correct": 2,
+ "whyCorrect": "El interferón pegilado alfa-2a ha mostrado seguridad en el embarazo y en quienes buscan concebir.",
+ "pearl": "El interferón se evita con depresión, ansiedad o enfermedad autoinmune grave.",
+ "trap": "Dar hidroxiurea sin preguntar por el deseo de embarazo.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, policitemia vera, Interferones",
+   "texto": "For patients with PV who are pregnant or attempting to conceive, pegylated interferon alfa-2a has demonstrated safety"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es teratogénica en modelos animales.",
+  "No: es teratogénico en modelos animales.",
+  "Correcta: es la opción con seguridad descrita.",
+  "No: el ácido fólico no quita el riesgo de la hidroxiurea."
+ ]
+},
+{
+ "id": "mi-c675",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: estudio inicial",
+ "difficulty": "dificil",
+ "src": "ajh_mieloma24",
+ "vignette": "Hombre de 68 años con lumbalgia de 3 meses, hemoglobina de 9,2 g/dl, creatinina de 2,1 mg/dl y calcio de 11,8 mg/dl. <span class='hy'>Sospechas mieloma</span>. ¿Qué combinación pides en sangre para buscar la proteína monoclonal?",
+ "options": [
+  "Solo electroforesis de proteínas",
+  "Electroforesis, inmunofijación y cadenas ligeras libres",
+  "Inmunoglobulinas totales y beta-2 microglobulina",
+  "Proteínas totales, albúmina y VSG"
+ ],
+ "correct": 1,
+ "whyCorrect": "La combinación de electroforesis, inmunofijación y cadenas ligeras libres detecta los casos que la electroforesis sola pierde.",
+ "pearl": "Cerca de 2% de los mielomas no secretan proteína monoclonal detectable.",
+ "trap": "Descartar mieloma por una electroforesis normal.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Diagnóstico",
+   "texto": "should include a serum protein electrophoresis (SPEP), serum immunofixation (SIFE), and the serum FLC assay"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede no detectar el mieloma de cadenas ligeras.",
+  "Correcta: es la combinación recomendada.",
+  "No: no demuestran que la proteína sea monoclonal.",
+  "No: orientan, pero no demuestran la proteína monoclonal."
+ ]
+},
+{
+ "id": "mi-c676",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Mieloma múltiple: gammapatía de significado incierto",
+ "difficulty": "dificil",
+ "src": "ajh_mieloma24",
+ "vignette": "Mujer de 64 años sin síntomas. Tiene una <span class='hy'>proteína monoclonal IgG de 1,2 g/dl</span> y 5% de células plasmáticas en la médula. Hemoglobina, calcio, creatinina e imágenes normales. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Mieloma quiescente",
+  "Mieloma múltiple activo",
+  "Gammapatía de significado incierto",
+  "Macroglobulinemia de Waldenström"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tiene menos de 3 g/dl de proteína, menos de 10% de células plasmáticas y ningún daño de órgano.",
+ "pearl": "Progresa a mieloma u otra neoplasia relacionada cerca de 1% por año. Se vigila.",
+ "trap": "Llamar mieloma a toda proteína monoclonal.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Tabla 1",
+   "texto": "Serum monoclonal protein (non-IgM type) <3gm/dL"
+  },
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Tabla 1",
+   "texto": "Clonal bone marrow plasma cells <10%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige 3 g/dl o más, o 10 a 60% de células plasmáticas.",
+  "No: no hay evento que defina mieloma.",
+  "Correcta: cumple los tres criterios.",
+  "No: la proteína sería IgM."
+ ]
+},
+{
+ "id": "mi-c677",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Mieloma múltiple: sin daño de órgano",
+ "difficulty": "avanzada",
+ "src": "ajh_mieloma24",
+ "vignette": "Hombre de 59 años sin síntomas. Hemoglobina, calcio, creatinina y tomografía de cuerpo entero normales. La médula tiene <span class='hy'>70% de células plasmáticas clonales</span>. ¿Cómo lo clasificas?",
+ "options": [
+  "Mieloma quiescente, vigilancia",
+  "Gammapatía de significado incierto",
+  "Leucemia de células plasmáticas",
+  "Mieloma múltiple, requiere tratamiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un 60% o más de células plasmáticas clonales define mieloma aunque no haya daño de órgano.",
+ "pearl": "También lo definen una razón de cadenas ligeras de 100 o más y más de una lesión focal en resonancia.",
+ "trap": "Esperar anemia o lesiones óseas para tratar.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Diagnóstico",
+   "texto": "3 specific biomarkers: clonal bone marrow plasma cells ≥60%, serum free light chain (FLC) ratio ≥100"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: llega hasta 60% y sin eventos definitorios.",
+  "No: exige menos de 10%.",
+  "No: se define por células plasmáticas en sangre.",
+  "Correcta: el 60% ya es un evento definitorio."
+ ]
+},
+{
+ "id": "mi-c678",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: imagen ósea",
+ "difficulty": "dificil",
+ "src": "ajh_mieloma24",
+ "vignette": "Mujer de 70 años con mieloma recién diagnosticado y dolor costal. Creatinina de 1,9 mg/dl. El hospital tiene todos los equipos. ¿Con qué imagen evalúas mejor la <span class='hy'>extensión de la enfermedad ósea</span>?",
+ "options": [
+  "Serie ósea convencional",
+  "Tomografía de cuerpo entero de baja dosis",
+  "Gammagrafía ósea con tecnecio",
+  "Radiografía de los sitios con dolor"
+ ],
+ "correct": 1,
+ "whyCorrect": "La tomografía de cuerpo entero de baja dosis o la PET-CT evalúan mejor la enfermedad ósea.",
+ "pearl": "La serie ósea convencional queda para cuando no hay imágenes avanzadas.",
+ "trap": "Pedir gammagrafía: las lesiones líticas del mieloma no forman hueso nuevo.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Diagnóstico",
+   "texto": "The extent of bone disease is best assessed by low-dose WB-CT or PET/CT imaging"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos sensible.",
+  "Correcta: es una de las dos imágenes preferidas.",
+  "No: detecta mal lesiones sin formación de hueso.",
+  "No: no evalúa toda la extensión."
+ ]
+},
+{
+ "id": "mi-c679",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: prevención de trombosis",
+ "difficulty": "dificil",
+ "src": "ajh_mieloma24",
+ "vignette": "Hombre de 61 años con mieloma que inicia un esquema con <span class='hy'>lenalidomida</span> y dexametasona. No tiene trombosis previa ni otros factores de riesgo alto. ¿Qué profilaxis das?",
+ "options": [
+  "Ninguna, si camina",
+  "Aspirina",
+  "Clopidogrel",
+  "Filtro de vena cava"
+ ],
+ "correct": 1,
+ "whyCorrect": "Todo paciente con lenalidomida necesita profilaxis de trombosis. La aspirina basta en la mayoría.",
+ "pearl": "Con mayor riesgo se usa heparina de bajo peso, warfarina, apixabán o rivaroxabán.",
+ "trap": "Omitir la profilaxis porque el tratamiento es ambulatorio.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2024, mieloma múltiple, Tratamiento inicial",
+   "texto": "All patients treated with lenalidomide require anti-thrombosis prophylaxis. Aspirin is adequate for most patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la profilaxis es para todos.",
+  "Correcta: es suficiente en riesgo habitual.",
+  "No: no es la profilaxis descrita.",
+  "No: no es una medida de prevención primaria aquí."
+ ]
+},
+{
+ "id": "mi-c680",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: lesión renal aguda",
+ "difficulty": "avanzada",
+ "src": "ijn_mieloma25",
+ "vignette": "Mujer de 66 años con mieloma nuevo y <span class='hy'>nefropatía por cilindros</span>. Creatinina de 4,2 mg/dl y diuresis conservada. Además de hidratar, ¿qué fármaco es la base del tratamiento y no requiere ajuste renal?",
+ "options": [
+  "Lenalidomida",
+  "Carfilzomib",
+  "Bortezomib",
+  "Ácido zoledrónico"
+ ],
+ "correct": 2,
+ "whyCorrect": "El bortezomib con dexametasona se usa con cualquier grado de lesión renal y no requiere ajuste.",
+ "pearl": "Reducir pronto las cadenas ligeras libres favorece la recuperación del riñón.",
+ "trap": "Retrasar el tratamiento del mieloma hasta que mejore la creatinina.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Nephrology 2025, riñón en mieloma, Nefropatía por cilindros",
+   "texto": "the resolution of AKI with bortezomib (needs no kidney dose modification)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere ajuste según la función renal.",
+  "No: se asocia a nefrotoxicidad y no se prefiere al inicio.",
+  "Correcta: se usa en cualquier grado de lesión renal.",
+  "No: trata el hueso, no la causa del daño renal."
+ ]
 }
 ],
   "fichas": [
