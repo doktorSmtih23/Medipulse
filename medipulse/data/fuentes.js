@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ijp_toc26", t:"Clinical practice guidelines for obsessive-compulsive disorder: 2025 update", r:"Indian Journal of Psychiatry, 2026;68(1):44-67", y:2026, k:"guideline", u:"https://doi.org/10.4103/indianjpsychiatry_1259_25"},
+  {id:"cmaj_oh23", t:"Canadian guideline for the clinical management of high-risk drinking and alcohol use disorder", r:"Canadian Medical Association Journal, 2023;195(40):E1364-E1379", y:2023, k:"guideline", u:"https://doi.org/10.1503/cmaj.230715"},
   {id:"ghrp_oms25", t:"The World Health Organization guideline for non-surgical management of chronic primary low back pain in adults: implications for equitable care and strengthening health systems globally", r:"Global Health Research and Policy, 2025;10(1):26", y:2025, k:"review", u:"https://doi.org/10.1186/s41256-025-00426-w"},
   {id:"kngf_lumb24", t:"Management of low back pain and lumbosacral radicular syndrome: the Guideline of the Royal Dutch Society for Physical Therapy (KNGF)", r:"European Journal of Physical and Rehabilitation Medicine, 2024;60(2):292-318", y:2024, k:"guideline", u:"https://doi.org/10.23736/S1973-9087.24.08352-7"},
   {id:"apm_rnm26", t:"Current recommendations for preventing residual neuromuscular blockade (Lee JE, Jung H)", r:"Anesthesia and Pain Medicine, 2026;21(2):162-170", y:2026, k:"review", u:"https://doi.org/10.17085/apm.26556"},
