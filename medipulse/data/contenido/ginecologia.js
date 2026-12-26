@@ -6036,6 +6036,758 @@ MP_CONTENIDO.agregar({
   "No: no trata un embarazo fuera del útero.",
   "Correcta: cumple todos los criterios."
  ]
+},
+{
+ "id": "gin-c180",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Colestasis del embarazo: diagnóstico clínico",
+ "difficulty": "basica",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 31 semanas con <span class='hy'>prurito en palmas y plantas</span> que empeora de noche y no la deja dormir. Solo tiene marcas de rascado, sin otras lesiones en la piel. PA 112/70 mmHg. ALT 96 U/L, plaquetas normales. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Erupción polimorfa del embarazo",
+  "Penfigoide gestacional",
+  "Escabiosis",
+  "Colestasis intrahepática"
+ ],
+ "correct": 3,
+ "whyCorrect": "El prurito nocturno que empieza en palmas y plantas, sin brote, orienta a colestasis intrahepática. Se confirma con ácidos biliares elevados.",
+ "pearl": "Las transaminasas pueden subir, pero no son necesarias para el diagnóstico.",
+ "trap": "Confundir las marcas de rascado con una dermatosis primaria.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "una de las características más relevantes es que es un prurito sin exantema, aunque pueden presentarse escoriaciones por rascado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: produce pápulas, sobre todo encima de las estrías.",
+  "No: produce placas y ampollas tensas.",
+  "No: suele dar pápulas y surcos en los pliegues.",
+  "Correcta: hay prurito palmoplantar sin brote."
+ ]
+},
+{
+ "id": "gin-c181",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Colestasis del embarazo: examen que confirma",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 33 semanas con prurito intenso en palmas y plantas, sin brote. ALT, bilirrubina y ecografía hepatobiliar son <span class='hy'>normales</span>. No toma medicamentos. ¿Qué examen pides para confirmar la sospecha?",
+ "options": [
+  "Ácidos biliares totales",
+  "Fosfatasa alcalina",
+  "Biopsia de piel",
+  "Anticuerpos antimitocondriales"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico se apoya en los ácidos biliares totales. Unas transaminasas normales no lo descartan.",
+ "pearl": "Un valor de 19 micromol/L o más apoya el diagnóstico.",
+ "trap": "Descartar colestasis porque la ALT es normal.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "El aumento en los niveles de transaminasas se puede observar en la CIG, sin embargo, su elevación no es necesaria para el diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: son la prueba que apoya el diagnóstico.",
+  "No: la placenta también la eleva durante el embarazo.",
+  "No: es inespecífica en esta enfermedad.",
+  "No: estudia la colangitis biliar primaria."
+ ]
+},
+{
+ "id": "gin-c182",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Colestasis del embarazo: parto con ácidos biliares muy altos",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 34 semanas con colestasis intrahepática. <span class='hy'>Ácidos biliares 128 µmol/L</span>. El prurito mejoró con ácido ursodesoxicólico, la función hepática está estable y el monitoreo fetal es normal. No tiene antecedente de muerte fetal. ¿Cuándo programas el parto?",
+ "options": [
+  "Ahora, a las 34 semanas",
+  "A las 36 semanas",
+  "A las 38 semanas",
+  "A las 39 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con ácidos biliares de 100 µmol/L o más, el parto se programa a las 36 semanas, porque desde esa edad aumenta el riesgo de muerte fetal.",
+ "pearl": "Entre las semanas 34 y 36 solo se considera con prurito intratable, muerte fetal previa por colestasis o empeoramiento hepático.",
+ "trap": "Confiar en el monitoreo normal: la muerte fetal suele ser súbita.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Se recomienda la finalización de la gestación a las 36 semanas si los niveles totales de ácidos biliares son de 100"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene criterios para adelantarlo tanto.",
+  "Correcta: es la edad indicada para ese valor.",
+  "No: prolonga el riesgo de muerte fetal.",
+  "No: prolonga el riesgo de muerte fetal."
+ ]
+},
+{
+ "id": "gin-c183",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Colestasis del embarazo: sospecha sin confirmación",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 35 semanas con prurito palmoplantar y ALT normal. Los <span class='hy'>ácidos biliares están pendientes</span>. El prurito cede en parte con emolientes y el bienestar fetal es normal. Un colega propone inducir el parto a las 36 semanas. ¿Qué haces?",
+ "options": [
+  "Inducir a las 36 semanas sin esperar",
+  "Hacer cesárea a las 36 semanas",
+  "Esperar el resultado antes de decidir la fecha",
+  "Dar corticosteroide e inducir en 48 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si el diagnóstico es solo clínico, no se termina el embarazo antes de las 37 semanas. La fecha depende del valor de los ácidos biliares.",
+ "pearl": "El resultado puede tardar de 4 a 14 días: hay que pedirlo temprano.",
+ "trap": "Causar un parto prematuro por una sospecha sin confirmar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "gestación en pacientes con diagnóstico clínico de CIG sin confirmación por laboratorio de niveles elevados de ácidos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: añade prematuridad sin un diagnóstico confirmado.",
+  "No: la colestasis no obliga a hacer cesárea.",
+  "Correcta: el nivel define el momento del parto.",
+  "No: no hay indicación de parto inmediato."
+ ]
+},
+{
+ "id": "gin-c184",
+ "tipo": "datos",
+ "topic": "Obstetricia · Colestasis del embarazo: qué ofrece el ácido ursodesoxicólico",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Le formulas ácido ursodesoxicólico a una gestante de 32 semanas con colestasis y <span class='hy'>ácidos biliares de 46 µmol/L</span>. Ella pregunta qué puede esperar del tratamiento. ¿Qué beneficio es el más realista?",
+ "options": [
+  "Menor riesgo de muerte fetal",
+  "Menor riesgo de parto prematuro",
+  "Curación antes del parto",
+  "Alivio leve del prurito"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede aliviar un poco el prurito. En los ensayos no redujo los desenlaces perinatales adversos frente al placebo.",
+ "pearl": "La dosis es de 10 a 15 mg/kg al día, repartida en 2 o 3 tomas.",
+ "trap": "Aplazar el parto indicado porque la paciente ya recibe tratamiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Puede que el ácido ursodesoxicólico genere una leve disminución del prurito"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "no se observa reducción en resultados perinatales adversos en mujeres que reciben prescripción de ácido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se ha demostrado ese efecto.",
+  "No: no se ha demostrado ese efecto.",
+  "No: la enfermedad se resuelve después del parto.",
+  "Correcta: su objetivo es el síntoma materno."
+ ]
+},
+{
+ "id": "gin-c185",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Dermatosis del embarazo: brote sobre las estrías",
+ "difficulty": "basica",
+ "src": "udea_gin24",
+ "vignette": "Primigestante de 37 semanas con brote muy pruriginoso. Tiene <span class='hy'>pápulas y placas urticariformes sobre las estrías del abdomen</span>, que respetan el ombligo. No hay ampollas. ALT y ácidos biliares normales. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Erupción polimorfa del embarazo",
+  "Penfigoide gestacional",
+  "Colestasis intrahepática",
+  "Impétigo herpetiforme"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las pápulas pruriginosas sobre las estrías, en una primigestante del último trimestre, son típicas de la erupción polimorfa. No afecta el pronóstico materno ni fetal.",
+ "pearl": "Se trata con corticosteroide tópico, emolientes y antihistamínico.",
+ "trap": "Alarmarse por el bienestar fetal o adelantar el parto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "Son pápulas, en ocasiones vesículas o lesiones en diana, muy pruriginosas, localizadas especialmente sobre las estrías"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: coincide la distribución y el momento.",
+  "No: suele empezar alrededor del ombligo y forma ampollas.",
+  "No: no produce lesiones primarias en la piel.",
+  "No: forma placas con borde pustuloso en los pliegues."
+ ]
+},
+{
+ "id": "gin-c186",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Dermatosis del embarazo: ampollas periumbilicales",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 28 semanas con <span class='hy'>placas urticariformes y ampollas tensas que empezaron alrededor del ombligo</span>. La cara está respetada. La inmunofluorescencia directa muestra depósito lineal de C3 en la membrana basal. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Erupción polimorfa del embarazo",
+  "Pénfigo vulgar",
+  "Penfigoide gestacional",
+  "Impétigo herpetiforme"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es una enfermedad ampollosa autoinmune. El inicio periumbilical y el depósito de C3 en la membrana basal la identifican.",
+ "pearl": "Se asocia a enfermedad de Graves y reaparece en casi todos los embarazos siguientes.",
+ "trap": "Llamarla erupción polimorfa sin pedir inmunofluorescencia cuando hay ampollas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "que inicia en la zona periumbilical y posteriormente se extiende a todo el cuerpo, casi nunca afecta la cara"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su inmunofluorescencia es negativa.",
+  "No: da ampollas flácidas y depósito entre los queratinocitos.",
+  "Correcta: coinciden la clínica y la inmunofluorescencia.",
+  "No: produce pústulas, no ampollas tensas."
+ ]
+},
+{
+ "id": "gin-c187",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Dermatosis del embarazo: tratamiento del penfigoide gestacional",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 27 semanas con <span class='hy'>penfigoide gestacional extenso</span> en tronco y extremidades, con ampollas nuevas cada día. No hay infección ni signos de enfermedad trofoblástica. ¿Qué tratamiento inicias?",
+ "options": [
+  "Metotrexato oral",
+  "Prednisolona oral",
+  "Antihistamínico y emoliente",
+  "Colestiramina oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticosteroide oral es el tratamiento de elección. Se inicia con 0,5 mg/kg al día y luego se reduce a la dosis mínima eficaz.",
+ "pearl": "Puede empeorar en el parto o en el posparto inmediato.",
+ "trap": "Tratar una enfermedad ampollosa extensa solo como alergia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "El tratamiento de elección son los corticosteroides orales inicialmente 0,5 mg/kg/día"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es tóxico para el feto; se reserva para casos asociados a coriocarcinoma.",
+  "Correcta: controla la enfermedad extensa.",
+  "No: es insuficiente para una enfermedad extensa.",
+  "No: se usa en la colestasis."
+ ]
+},
+{
+ "id": "gin-c188",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Citomegalovirus en el embarazo: avidez alta en el primer trimestre",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 10 semanas, asintomática. Le pidieron serología para citomegalovirus: <span class='hy'>IgG e IgM positivas, con avidez de IgG alta</span>. La ecografía es normal. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Infección primaria en este embarazo",
+  "Infección anterior al embarazo",
+  "Infección fetal confirmada",
+  "Reactivación confirmada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La avidez alta indica una infección de más de 12 semanas. A las 10 semanas de gestación, eso la ubica antes del embarazo.",
+ "pearl": "La IgM puede seguir positiva por más de 12 meses.",
+ "trap": "Diagnosticar una infección reciente solo por la IgM positiva.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "ya que una avidez elevada permite descartar una infección durante el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "Avidez elevada: infección de > 12 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se esperaría una avidez baja.",
+  "Correcta: la avidez alta la descarta en este embarazo.",
+  "No: la serología materna no diagnostica infección fetal.",
+  "No: estos resultados no permiten confirmarla."
+ ]
+},
+{
+ "id": "gin-c189",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Citomegalovirus en el embarazo: momento de la amniocentesis",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante con <span class='hy'>infección primaria por citomegalovirus a las 13 semanas</span>, confirmada por seroconversión. Hoy tiene 16 semanas y la ecografía es normal. Quiere saber si el feto está infectado. ¿Cuándo haces la amniocentesis para PCR?",
+ "options": [
+  "Hoy, a las 16 semanas",
+  "A las 18 semanas",
+  "Después de las 21 semanas",
+  "Después de las 30 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se hace después de las 21 semanas y al menos 6 a 7 semanas después de la infección materna. Antes, el feto elimina poco virus por la orina y la PCR puede ser falsamente negativa.",
+ "pearl": "Un resultado negativo no es perfecto: hay hasta 8 % de falsos negativos y se mantiene el control ecográfico.",
+ "trap": "Hacer el examen apenas se confirma la infección materna.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "La amniocentesis debe realizarse como mínimo 6-7 semanas después de la infección materna y siempre después de las 21 semanas de gestación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: han pasado solo 3 semanas desde la infección.",
+  "No: han pasado solo 5 semanas desde la infección.",
+  "Correcta: cumple el intervalo y la edad gestacional.",
+  "No: retrasa el diagnóstico sin necesidad."
+ ]
+},
+{
+ "id": "gin-c190",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Citomegalovirus en el embarazo: infección fetal con lesiones leves",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 24 semanas con PCR para citomegalovirus <span class='hy'>positiva en líquido amniótico</span>. La neurosonografía muestra solo calcificaciones aisladas, sin microcefalia. Función renal normal. ¿Qué tratamiento propones?",
+ "options": [
+  "Ganciclovir IV",
+  "Inmunoglobulina hiperinmune IV",
+  "Valganciclovir oral",
+  "Valaciclovir oral en dosis alta"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con infección fetal confirmada y lesiones ausentes o leves se propone valaciclovir, 8 g al día hasta el final del embarazo. Los estudios muestran menos recién nacidos sintomáticos.",
+ "pearl": "Se controlan hemograma, función renal y hepática cada 1 a 2 semanas.",
+ "trap": "Usar en el embarazo los antivirales que se dan al recién nacido.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "En ausencia de lesiones ecográficas o en presencia de lesiones leves proponer tratamiento con valaciclovir 8 g / 24 h hasta el final de la gestación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicado en el embarazo.",
+  "No: solo se usa en investigación.",
+  "No: está contraindicado en el embarazo.",
+  "Correcta: es la opción con respaldo en este caso."
+ ]
+},
+{
+ "id": "gin-c191",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Citomegalovirus en el embarazo: prevención en casa",
+ "difficulty": "basica",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 8 semanas, <span class='hy'>IgG negativa para citomegalovirus</span>. Trabaja en un jardín infantil y tiene un hijo de 2 años. ¿Qué medida le recomiendas para evitar la infección?",
+ "options": [
+  "Vacuna contra citomegalovirus",
+  "Valaciclovir profiláctico",
+  "Lavarse las manos tras cambiar pañales",
+  "Serología mensual y aislamiento del hijo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los niños pequeños eliminan el virus por la saliva y la orina durante mucho tiempo. Lavarse las manos y no compartir cubiertos ni besos en la boca son las medidas más efectivas.",
+ "pearl": "Estas medidas también sirven para la gestante con IgG positiva, porque puede reinfectarse.",
+ "trap": "Pensar que solo se contagia por contacto con personas enfermas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "Recomendar a las mamás el lavado frecuente de las manos con agua y jabón después del contacto con saliva y orina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay una vacuna comercializada.",
+  "No: no se usa sin infección.",
+  "Correcta: corta la principal vía de contagio.",
+  "No: aislar al hijo no es necesario ni realista."
+ ]
+},
+{
+ "id": "gin-c192",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección urinaria en el embarazo: antibiótico cerca del término",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Gestante de <span class='hy'>38 semanas</span> con disuria y polaquiuria. Sin fiebre ni dolor lumbar. Uroanálisis con piuria y nitritos. No tiene alergias. ¿Qué antibiótico oral eliges?",
+ "options": [
+  "Nitrofurantoína por 5 días",
+  "Ciprofloxacina por 3 días",
+  "Trimetoprim-sulfametoxazol por 3 días",
+  "Cefalexina por 5 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "La cefalexina es una opción segura. La nitrofurantoína se evita desde las 37 semanas porque puede causar anemia hemolítica en el recién nacido.",
+ "pearl": "La fosfomicina, 3 g en dosis única, también es una alternativa.",
+ "trap": "Formular nitrofurantoína sin revisar la edad gestacional.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "no lo podemos utilizar después de empezar la semana 37 debido a que puede producirse anemia hemolítica en el recién nacido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se evita desde las 37 semanas.",
+  "No: las quinolonas se evitan en el embarazo.",
+  "No: se evita cerca del término por riesgo de kernícterus.",
+  "Correcta: es eficaz y segura a esta edad."
+ ]
+},
+{
+ "id": "gin-c193",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección urinaria en el embarazo: dolor lumbar con orina normal",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 26 semanas con dolor lumbar derecho de 3 días que <span class='hy'>empeora al levantarse y al girar el tronco</span>. Sin fiebre ni síntomas urinarios. Puño percusión dudosa. El uroanálisis y el Gram de orina son <span class='hy'>normales</span>. ¿Qué haces?",
+ "options": [
+  "Ceftriaxona IV y hospitalización",
+  "Buscar causa musculoesquelética, sin antibiótico",
+  "Cefalexina oral y control en 48 horas",
+  "Nitrofurantoína hasta tener el urocultivo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un uroanálisis normal hace muy poco probable la pielonefritis. Hay que buscar una causa osteomuscular o digestiva y no dar antibiótico empírico.",
+ "pearl": "La pielonefritis suele cursar con síntomas urinarios, malestar general y alteraciones en la orina.",
+ "trap": "Diagnosticar pielonefritis en toda gestante con dolor lumbar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "la orientación diagnóstica debe estar derivada al sistema osteo muscular o al sistema gastrointestinal, por lo tanto, en estos casos no es aconsejable empezar antibióticos empíricos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro no apoya una pielonefritis.",
+  "Correcta: la clínica y la orina apuntan a otra causa.",
+  "No: no hay evidencia de infección.",
+  "No: además no trata una infección renal."
+ ]
+},
+{
+ "id": "gin-c194",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección urinaria en el embarazo: pielonefritis con parto pretérmino",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 30 semanas con <span class='hy'>pielonefritis y trabajo de parto pretérmino</span>. FC 118 lpm, PA 108/66 mmHg, cérvix de 3 cm. Ya recibe ceftriaxona, líquidos, corticosteroide y sulfato de magnesio como neuroprotector. ¿Qué tocolítico eliges si decides frenar las contracciones?",
+ "options": [
+  "Nifedipino",
+  "Terbutalina",
+  "Ritodrina",
+  "Salbutamol"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se prefiere un calcioantagonista. Los betamiméticos causan más taquicardia cuando hay inflamación y ocultan la evolución de la infección.",
+ "pearl": "La tocólisis busca dar tiempo a la maduración fetal antes de las 34 semanas.",
+ "trap": "Usar un betamimético en una paciente infectada y taquicárdica.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "La úteroinhibición se puede realizar con calcio antagonistas tipo nifedipina, los betamiméticos no son una buena alternativa"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita la taquicardia del betamimético.",
+  "No: aumenta la taquicardia.",
+  "No: aumenta la taquicardia.",
+  "No: aumenta la taquicardia."
+ ]
+},
+{
+ "id": "gin-c195",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Monitoreo fetal intraparto: tipo de desaceleración",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer en trabajo de parto, 7 cm. El trazado muestra descensos de la frecuencia fetal de <span class='hy'>caída y recuperación abruptas</span>, que cambian de forma y aparecen en momentos distintos respecto a cada contracción. ¿Cómo se clasifican?",
+ "options": [
+  "Desaceleraciones tempranas",
+  "Desaceleraciones variables",
+  "Desaceleraciones tardías",
+  "Patrón sinusoidal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las variables caen y se recuperan de forma abrupta, sin una relación fija con la contracción.",
+ "pearl": "Las tempranas son un espejo de la contracción y rara vez indican hipoxia.",
+ "trap": "Llamar tardía a toda caída que aparece después de la contracción.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 129",
+   "texto": "su inicio tiene una caída abrupta y el ascenso a la línea de base también lo hace rápidamente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: son graduales y coinciden con la contracción.",
+  "Correcta: son abruptas y de relación cambiante.",
+  "No: son graduales y empiezan después de la contracción.",
+  "No: es una oscilación regular, no una caída."
+ ]
+},
+{
+ "id": "gin-c196",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Monitoreo fetal intraparto: categoría III",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 39 semanas en trabajo de parto. El trazado muestra línea de base de 150 lpm, <span class='hy'>variabilidad ausente y desaceleraciones tardías recurrentes</span>. ¿Cómo lo clasificas?",
+ "options": [
+  "Categoría I",
+  "Categoría II",
+  "Categoría III",
+  "No clasificable"
+ ],
+ "correct": 2,
+ "whyCorrect": "La variabilidad ausente con desaceleraciones tardías o variables recurrentes corresponde a la categoría III. Indica alto riesgo de acidemia.",
+ "pearl": "El patrón sinusoidal también es categoría III.",
+ "trap": "Tranquilizarse porque la línea de base es normal.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 130",
+   "texto": "El monitoreo fetal categoría 3 habitualmente posee una variabilidad disminuida o ausente y puede tener desaceleraciones variables o tardías recurrentes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige variabilidad normal y sin desaceleraciones recurrentes.",
+  "No: la variabilidad ausente con tardías recurrentes la supera.",
+  "Correcta: combina los dos hallazgos.",
+  "No: el trazado cumple criterios definidos."
+ ]
+},
+{
+ "id": "gin-c197",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Monitoreo fetal intraparto: reanimación intrauterina",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer sana de 40 semanas, 6 cm, con <span class='hy'>infusión de oxitocina</span>. Aparecen desaceleraciones tardías recurrentes con variabilidad normal. Está en decúbito supino. PA 116/72 mmHg, SpO₂ 98 %. ¿Qué haces primero?",
+ "options": [
+  "Cesárea inmediata",
+  "Oxígeno por máscara y continuar igual",
+  "Amniotomía y electrodo fetal",
+  "Suspender oxitocina y decúbito lateral"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es un trazado categoría II. La reanimación intrauterina empieza por suspender la oxitocina, ponerla en decúbito lateral y dar líquidos.",
+ "pearl": "El oxígeno de rutina es discutido: se reserva para la hipoxemia materna o por pocos minutos.",
+ "trap": "Pasar a cesárea sin corregir antes las causas reversibles.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 132",
+   "texto": "la suspensión del goteo de oxitocina, en caso de que se esté usando, más la ubicación en decúbito lateral izquierdo o derecho de la paciente junto con una buena hidratación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: primero se intenta la reanimación.",
+  "No: deja actuando la oxitocina y no es de rutina.",
+  "No: no corrige la causa.",
+  "Correcta: corrige lo reversible."
+ ]
+},
+{
+ "id": "gin-c198",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Monitoreo fetal intraparto: falta de recuperación",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Trazado categoría III a 7 cm de dilatación. Suspendiste la oxitocina, la ubicaste en decúbito lateral y diste líquidos. Han pasado <span class='hy'>9 minutos sin recuperación</span>. El equipo y el quirófano están listos. ¿Qué haces?",
+ "options": [
+  "Cesárea ahora",
+  "Reanimación otros 30 minutos",
+  "Reiniciar la oxitocina a dosis baja",
+  "Repetir el trazado en 1 hora"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no hay recuperación a los 9 minutos, el nacimiento debe ocurrir cerca del minuto 12 a 15. Con 7 cm no es posible un parto instrumentado, así que va a cesárea.",
+ "pearl": "La regla de los 3 minutos reparte el tiempo: reanimar, avisar al equipo y decidir.",
+ "trap": "Repetir medidas que ya fallaron.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 132",
+   "texto": "el nacimiento de un bebé expuesto a un estado fetal no tranquilizador que no mejora en los primeros 9 minutos debe estar ocurriendo al minuto número 12"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la vía más rápida con esa dilatación.",
+  "No: prolonga la hipoxia.",
+  "No: puede empeorar la hipoxia.",
+  "No: prolonga la hipoxia."
+ ]
+},
+{
+ "id": "gin-c199",
+ "tipo": "datos",
+ "topic": "Obstetricia · Monitoreo fetal intraparto: líquidos en la gestante hipertensa",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 38 semanas con <span class='hy'>preeclampsia</span> en trabajo de parto. Presenta desaceleraciones variables recurrentes. Ya está en decúbito lateral y sin oxitocina. No hay signos de congestión. ¿Qué volumen de cristaloide indicas para la reanimación intrauterina?",
+ "options": [
+  "Ninguno",
+  "500 mL",
+  "1000 mL",
+  "2000 mL"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la gestante con hipertensión, la reanimación intrauterina se hace solo con 500 mL. En quien no tiene hipertensión se usa 1 litro.",
+ "pearl": "El volumen de más aumenta el riesgo de edema pulmonar en la preeclampsia.",
+ "trap": "Dar el mismo bolo de 1 litro a todas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 132",
+   "texto": "en las pacientes con hipertensión arterial solamente con 500 cm³"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los líquidos hacen parte de la reanimación.",
+  "Correcta: limita el riesgo de edema pulmonar.",
+  "No: es el volumen para quien no tiene hipertensión.",
+  "No: es excesivo y peligroso."
+ ]
+},
+{
+ "id": "gin-c200",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Trabajo de parto: consulta en fase latente",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Primigestante sana de 39 semanas con contracciones irregulares desde hace 5 horas. <span class='hy'>Cérvix de 3 cm</span>, membranas íntegras, feto en cefálica y monitoreo normal. Vive a 10 minutos del hospital y tiene quien la acompañe. ¿Qué haces?",
+ "options": [
+  "Hospitalizar e iniciar oxitocina",
+  "Hospitalizar y romper las membranas",
+  "Cesárea por falta de progreso",
+  "Volver a casa con signos de alarma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Está en fase latente. Si todo está bien, se evita hospitalizar antes de los 6 cm, porque el ingreso temprano aumenta las intervenciones innecesarias.",
+ "pearl": "Se hospitaliza antes si hay una enfermedad por vigilar, un riesgo social o una inducción.",
+ "trap": "Diagnosticar un parto detenido durante la fase latente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 218",
+   "texto": "se debe evitar la admisión hospitalaria antes de que la mujer se encuentre en la fase activa, dilatación igual o mayor a 6 cm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: interviene un proceso normal.",
+  "No: interviene un proceso normal.",
+  "No: en fase latente no hay detención del parto.",
+  "Correcta: es de bajo riesgo y tiene fácil acceso."
+ ]
+},
+{
+ "id": "gin-c201",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Trabajo de parto: dilatación detenida con contracciones irregulares",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Segundigestante con bolsa rota espontáneamente al ingreso. En dos tactos separados por <span class='hy'>4 horas</span> el cuello sigue en 7 cm. La actividad uterina es de <span class='hy'>2 contracciones débiles cada 10 minutos</span>. Trazado fetal categoría I. ¿Qué haces?",
+ "options": [
+  "Oxitocina IV",
+  "Cesárea",
+  "Parto con espátulas",
+  "Observar 4 horas más"
+ ],
+ "correct": 0,
+ "whyCorrect": "No avanzó al menos 1 cm en 4 horas y la actividad uterina es insuficiente. Se inicia oxitocina y se reevalúa en 2 horas.",
+ "pearl": "Si las membranas están íntegras, también se rompen.",
+ "trap": "Llevar a cesárea sin corregir antes la actividad uterina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1",
+   "texto": "Evaluar dinámica uterina si es irregular iniciar uso de oxitocina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: corrige la causa dinámica.",
+  "No: aún se puede corregir la dinámica.",
+  "No: exige dilatación completa.",
+  "No: ya cumple criterios para intervenir."
+ ]
+},
+{
+ "id": "gin-c202",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Trabajo de parto: dilatación detenida pese a la oxitocina",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 41 semanas en parto activo. A las 8:00 tenía 6 cm y le rompieron la bolsa. Desde entonces recibe oxitocina con aumentos progresivos, sin lograr una dinámica regular. <span class='hy'>A las 14:00 sigue en 6 cm</span>. La frecuencia fetal es tranquilizadora. ¿Qué le propones?",
+ "options": [
+  "Suspender y reiniciar mañana",
+  "Vacuum obstétrico",
+  "Cesárea",
+  "Misoprostol vaginal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin progreso de 1 cm en 6 horas, con oxitocina y membranas rotas, se diagnostica detención de la fase activa y se propone cesárea.",
+ "pearl": "Antes de este diagnóstico hay que haber usado oxitocina y roto las membranas.",
+ "trap": "Aplicar este criterio antes de los 6 cm.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1",
+   "texto": "No progresión al menos de 1 cm de dilatación en un periodo de 6 horas con dinámica uterina irregular, uso de oxitocina y membranas ovulares rotas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: prolonga el parto con membranas rotas.",
+  "No: exige dilatación completa.",
+  "Correcta: cumple criterios de detención.",
+  "No: no se usa en fase activa con oxitocina."
+ ]
+},
+{
+ "id": "gin-c203",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Trabajo de parto: expulsivo con analgesia epidural",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Primípara con <span class='hy'>analgesia epidural</span> que lleva <span class='hy'>3 horas y 10 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien y quiere seguir pujando. ¿Qué haces?",
+ "options": [
+  "Cesárea por expulsivo prolongado",
+  "Continuar el pujo y reevaluar",
+  "Fórceps en este momento",
+  "Suspender la analgesia epidural"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la primípara el límite es de 3 horas y se agrega 1 hora si tiene analgesia epidural. Aún no es un expulsivo prolongado y hay descenso.",
+ "pearl": "En la multípara el límite es de 2 horas, o 3 con analgesia.",
+ "trap": "Aplicar el límite de 3 horas sin tener en cuenta la analgesia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1",
+   "texto": "se le debe adicionar 1 hora, si la mujer se encuentra bajo analgesia obstétrica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: todavía no cumple el tiempo.",
+  "Correcta: hay descenso, bienestar y tiempo disponible.",
+  "No: se necesita estación +2 o mayor y una indicación.",
+  "No: quitarla no acorta el expulsivo y causa dolor."
+ ]
 }
 ],
   "fichas": [
