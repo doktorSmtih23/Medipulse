@@ -10325,6 +10325,173 @@ MP_CONTENIDO.agregar({
   "No: el sotalol se excluye como betabloqueador de control de frecuencia.",
   "No: es un fármaco de control del ritmo."
  ]
+},
+{
+ "id": "mi-c292",
+ "topic": "Infectología · Rabia: mordedura en la mano por perro no observable",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Hombre de 28 años consulta dos horas después de que un <span class='hy'>perro callejero</span> lo mordiera en la mano; la herida atraviesa solo la piel y el animal huyó. Nunca ha recibido vacuna antirrábica. Además del lavado de la herida, ¿cuál es la conducta?",
+ "options": [
+  "Vacuna antirrábica junto con inmunoglobulina",
+  "Vacuna antirrábica sin inmunoglobulina",
+  "Observar al paciente y vacunar si hay síntomas",
+  "Inmunoglobulina antirrábica sin vacuna"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mordedura en manos por un perro no observable es exposición grave, sin importar su profundidad: requiere vacuna e inmunoglobulina.",
+ "pearl": "Cabeza, cara, cuello, dedos, manos, pies o genitales con animal no observable: exposición grave.",
+ "trap": "Clasificarla como leve porque la herida es superficial.",
+ "cita": [
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, exposición grave",
+   "texto": "Mordedura independiente de su extensión o profundidad en áreas altamente inervadas o cercanas a sistema nervioso central (cabeza, cara, cuello, dedos, manos, pies o genitales) causada por un animal perro o gato NO OBSERVABLE (desconocido, callejero o muerto)."
+  },
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, conducta en exposición grave",
+   "texto": "Iniciar esquema de vacunación e inmunoglobulina antirrábica."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: exposición grave.",
+  "No: en la mano falta la inmunoglobulina.",
+  "No: con síntomas ya no hay prevención eficaz.",
+  "No: la inmunoglobulina no reemplaza la vacuna."
+ ]
+},
+{
+ "id": "mi-c293",
+ "topic": "Infectología · Rabia: perro observable y sano",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Niña de 9 años mordida en la pantorrilla por el perro de un vecino. El animal <span class='hy'>está vivo, localizable y sin signos de rabia</span>, y su dueño acepta que sea observado. La herida es superficial. Además de lavar y notificar, ¿qué corresponde?",
+ "options": [
+  "Vigilar al perro 10 días sin vacunar todavía",
+  "Vacunar ya y suspender si el perro sigue sano",
+  "Vacunar y aplicar inmunoglobulina de inmediato",
+  "Vacunar solo si el perro carece de carné"
+ ],
+ "correct": 0,
+ "whyCorrect": "La agresión por perro o gato observable, vivo y sin signos compatibles con rabia se clasifica como no exposición, sin importar el estado de vacunación del animal. Se observa 10 días y se reclasifica si enferma, muere o se pierde.",
+ "pearl": "Perro observable y sano: observación de 10 días, sin vacuna.",
+ "trap": "Decidir según el carné de vacunación del perro.",
+ "cita": [
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, no exposición",
+   "texto": "que sean ocasionados por perro o gato Indistintamente de su estado de vacunación, OBSERVABLE*, VIVO y sin signos compatibles con rabia al momento de la agresión."
+  },
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, conducta en no exposición",
+   "texto": "en caso de pérdida, muerte o presencia de signos de rabia reclasificar exposición."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: no exposición con vigilancia.",
+  "No: no hay indicación de iniciar con el animal observable.",
+  "No: corresponde a exposición grave.",
+  "No: la clasificación no depende del carné del animal."
+ ]
+},
+{
+ "id": "mi-c294",
+ "topic": "Infectología · Rabia: clasificación de la exposición",
+ "difficulty": "basica",
+ "src": "msps_rabia22",
+ "vignette": "Mujer de 35 años, sana, con una <span class='hy'>única mordedura superficial en el muslo</span> causada por un perro desconocido que no se pudo localizar. ¿Cómo se clasifica la exposición y qué requiere?",
+ "options": [
+  "Leve: vacuna antirrábica",
+  "Grave: vacuna e inmunoglobulina",
+  "No exposición: solo lavado",
+  "Leve: inmunoglobulina sola"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una mordedura superficial única en tronco o extremidades (sin manos ni pies) por perro o gato no observable es exposición leve: lavado y esquema de vacunación, días 0, 3, 7 y 14.",
+ "pearl": "Leve: única, superficial, fuera de zonas muy inervadas. Se vacuna sin inmunoglobulina.",
+ "trap": "Tratar como grave toda mordedura de perro desconocido.",
+ "cita": [
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, exposición leve",
+   "texto": "en miembros inferiores (muslo o pierna) o miembros superiores (hombro, brazo o antebrazo), lamedura de piel lesionada, arañazo o abrasión en piel expuesta sin sangrado, ocasionada por un perro o gato NO OBSERVABLE (perdido, desconocido, callejero)."
+  },
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), esquema de vacunación post exposición",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "diagnostico",
+ "porOpcion": [
+  "Correcta: leve, se vacuna.",
+  "No: no es múltiple, profunda ni en zona muy inervada.",
+  "No: el animal no es observable.",
+  "No: la leve se maneja con vacuna."
+ ]
+},
+{
+ "id": "mi-c295",
+ "topic": "Infectología · Rabia: dosis de inmunoglobulina humana",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Un adulto de <span class='hy'>70 kg</span> tiene una exposición grave por mordedura de murciélago en el antebrazo. Se usará inmunoglobulina antirrábica humana. ¿Qué dosis total le corresponde?",
+ "options": [
+  "700 UI",
+  "1400 UI",
+  "2800 UI",
+  "3500 UI"
+ ],
+ "correct": 1,
+ "whyCorrect": "La inmunoglobulina humana se aplica a 20 UI/kg (70 × 20 = 1400 UI), dentro y alrededor de la herida. La equina purificada se dosifica a 40 UI/kg.",
+ "pearl": "Humana 20 UI/kg; equina 40 UI/kg.",
+ "trap": "Usar la dosis de la inmunoglobulina equina (2800 UI).",
+ "cita": [
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), uso de inmunoglobulina",
+   "texto": "La inmunoglobulina antirrábica humana que actualmente es la disponible en el país, no requiere prueba de sensibilidad y se aplica a dosis de 20 UI/kg de peso, dentro y alrededor de la herida."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "No: corresponde a 10 UI/kg.",
+  "Correcta: 20 UI/kg.",
+  "No: es la dosis de la equina (40 UI/kg).",
+  "No: corresponde a 50 UI/kg."
+ ]
+},
+{
+ "id": "mi-c296",
+ "topic": "Infectología · Rabia: reexposición tras un esquema completo",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Hombre de 40 años, inmunocompetente, sufre una nueva mordedura de un perro no observable. Hace <span class='hy'>8 meses completó las 4 dosis</span> posexposición, registradas en su carné. Además del lavado, ¿qué esquema de vacuna corresponde?",
+ "options": [
+  "Dos dosis, los días 0 y 3",
+  "Cuatro dosis, los días 0, 3, 7 y 14",
+  "Ninguna dosis por estar protegido",
+  "Una sola dosis de refuerzo el día 0"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si pasaron más de 3 meses desde que terminó el esquema posexposición, se aplican dos dosis intramusculares, días 0 y 3, con vacunación documentada. Antes de 3 meses bastaría el lavado.",
+ "pearl": "Reexposición: antes de 3 meses, lavado; después, dosis los días 0 y 3.",
+ "trap": "Repetir el esquema completo o confiar en que no necesita nada.",
+ "cita": [
+  {
+   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), re-exposición",
+   "texto": "pero si han transcurrido más de 3 meses se deben aplicar dos (2) dosis intramusculares de vacuna correspondientes a los días 0 y 3"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: dos dosis.",
+  "No: no se reinicia el esquema completo.",
+  "No: eso aplica si pasaron menos de 3 meses.",
+  "No: el esquema es de dos dosis."
+ ]
 }
 ],
   "fichas": [
