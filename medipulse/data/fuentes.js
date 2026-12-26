@@ -4,12 +4,14 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nrdp_crohn26", t:"Crohn’s disease (Primer, Honap S et al.)", r:"Nature Reviews Disease Primers, 2026;12:88", y:2026, k:"article", u:"https://doi.org/10.1038/s41572-026-00762-2"},
+  {id:"nrdp_nl25", t:"Lupus nephritis (Primer, Parodis I et al.)", r:"Nature Reviews Disease Primers, 2025;11:69", y:2025, k:"article", u:"https://doi.org/10.1038/s41572-025-00653-y"},
   {id:"ins_ofid25", t:"Bothropic snakebite in preterm pregnancy: Antivenom and clinical outcome in mother and newborn in Cúcuta, Colombia (Pava DM et al., Instituto Nacional de Salud)", r:"Biomédica, 2025;45(3):350-358", y:2025, k:"article", u:"https://doi.org/10.7705/biomedica.7595"},
   {id:"aria26n", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I, Intranasal Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70131"},
   {id:"aria26o", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II, Oral and Ocular Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70305"},
   {id:"oms_mhgap23", t:"Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders", r:"Organización Mundial de la Salud, 2023", y:2023, k:"guideline", u:"https://www.who.int/publications/i/item/9789240084278"},
   {id:"msps_rabia22", t:"Lineamiento de atención clínica integral para exposición rábica y rabia", r:"Ministerio de Salud y Protección Social de Colombia, 2022", y:2022, k:"guideline", u:"https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf"},
-  {id:"ada_soc27", t:"ADA Standards of Care in Diabetes—2027 (presentación oficial con todas las recomendaciones)", r:"American Diabetes Association, 2026", y:2027, k:"guideline"},
+  {id:"ada_soc27", t:"ADA Standards of Care in Diabetes—2027", r:"Diabetes Care, 2027;50(Suppl 1)", y:2027, k:"guideline", u:"https://doi.org/10.2337/dc27-S002"},
   {id:"eta_nod23", t:"2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management (Durante C, Hegedüs L et al.)", r:"European Thyroid Journal, 2023;12(5):e230067", y:2023, k:"guideline", u:"https://doi.org/10.1530/ETJ-23-0067"},
   {id:"pir_tb25", t:"Short Stature for the General Pediatrician (Diaz A et al.)", r:"Pediatrics in Review 2025;46(6):304-316", y:2025, k:"article", u:"https://doi.org/10.1542/pir.2024-006538"},
   {id:"cdc_cchd26", t:"Clinical Screening and Diagnosis for Critical Congenital Heart Defects", r:"Centers for Disease Control and Prevention · actualizada 2026", y:2026, k:"guideline", u:"https://www.cdc.gov/heart-defects/hcp/screening/index.html"},
@@ -22,7 +24,6 @@ const SOURCES = [
   {id:"aasld_hbv25",t:"AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B", r:"Hepatology, 2026;83(4):974-997", y:2026, k:"guideline"},
   {id:"ssc26",    t:"Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026", r:"Critical Care Medicine, 2026", y:2026, k:"guideline"},
   {id:"ada_cri",  t:"Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS)", r:"Diabetes Care, 2024", y:2024, k:"guideline"},
-  {id:"ada_soc",  t:"ADA Standards of Care in Diabetes—2026", r:"Diabetes Care, 2026", y:2026, k:"guideline"},
   {id:"acog_htn", t:"ACOG Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia", r:"Obstetrics & Gynecology, 2020", y:2020, k:"guideline", v:"Sigue vigente (reafirmado); complementado por la actualización de ACOG 2024 sobre biomarcadores"},
   {id:"cps_croup",t:"Acute management of croup in the emergency department (Canadian Paediatric Society, practice point)", r:"CPS, 2017 · actualizado en 2026", y:2026, k:"guideline"},
   {id:"tg18",     t:"Tokyo Guidelines 2018 (TG18): colecistitis y colangitis agudas", r:"J Hepatobiliary Pancreat Sci, 2018", y:2018, k:"guideline", v:"Es la edición más reciente de las guías de Tokio"},
