@@ -1042,6 +1042,510 @@ MP_CONTENIDO.agregar({
   "Correcta: la medición define si necesita reversor.",
   "No: la dosis depende de la profundidad medida."
  ]
+},
+{
+ "id": "anes-c22",
+ "tipo": "conducta",
+ "topic": "Anestesia · Vía aérea en obesidad: posición para preoxigenar",
+ "difficulty": "residencia",
+ "src": "soba_obesidad25",
+ "vignette": "Mujer de 39 años con <span class='hy'>índice de masa corporal de 46</span>, programada para colecistectomía. Vas a preoxigenar. ¿En qué posición la pones?",
+ "options": [
+  "Supina a 0°",
+  "Cabeza abajo a 15°",
+  "Lateral izquierda a 15°",
+  "En rampa, cabeza arriba a 30°"
+ ],
+ "correct": 3,
+ "whyCorrect": "La rampa con al menos 30° mejora la reserva de oxígeno y alarga la apnea segura.",
+ "pearl": "La desaturación es rápida porque hay menos capacidad residual funcional y mayor consumo de oxígeno.",
+ "trap": "Preoxigenar en posición supina y corregir después.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Recomendaciones",
+   "texto": "Patients should be pre‐oxygenated in a ramped, ≥ 30° head‐up position"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reduce la capacidad residual funcional.",
+  "No: empuja el diafragma y empeora la reserva.",
+  "No: no es la posición recomendada.",
+  "Correcta: prolonga el tiempo de apnea segura."
+ ]
+},
+{
+ "id": "anes-c23",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Vía aérea en obesidad: qué se dificulta más",
+ "difficulty": "avanzada",
+ "src": "soba_obesidad25",
+ "vignette": "Hombre de 50 años con índice de masa corporal de 42. Abre bien la boca, Mallampati II y buena movilidad cervical. <span class='hy'>Según su peso</span>, ¿qué dificultad anticipas primero?",
+ "options": [
+  "Ventilación con máscara",
+  "Laringoscopia directa",
+  "Paso del tubo por la glotis",
+  "Fijación del tubo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La obesidad se asocia de forma clara con ventilación difícil con máscara. La relación con intubación difícil es discutida.",
+ "pearl": "Ayudan las cánulas, la técnica a dos manos y el dispositivo supraglótico.",
+ "trap": "Pensar solo en la laringoscopia al evaluar al paciente.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Preoxigenación",
+   "texto": "A BMI > 30 kg.m^‐2^ is an independent risk factor for difficult facemask ventilation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el peso es un factor de riesgo independiente.",
+  "No: su asociación con el peso es discutida.",
+  "No: su asociación con el peso es discutida.",
+  "No: no es el problema principal descrito."
+ ]
+},
+{
+ "id": "anes-c24",
+ "tipo": "conducta",
+ "topic": "Anestesia · Vía aérea en obesidad: primera técnica de intubación",
+ "difficulty": "dificil",
+ "src": "soba_obesidad25",
+ "vignette": "Mujer de 44 años con índice de masa corporal de 48. Sin otros predictores de vía aérea difícil. Hay todos los equipos y personal entrenado. ¿Con qué <span class='hy'>intentas primero la intubación</span>?",
+ "options": [
+  "Laringoscopio directo Macintosh",
+  "Fibrobroncoscopio con paciente despierto",
+  "Videolaringoscopio",
+  "Máscara laríngea de intubación"
+ ],
+ "correct": 2,
+ "whyCorrect": "El videolaringoscopio es la primera técnica recomendada en obesidad.",
+ "pearl": "La hoja hiperangulada es preferible si el operador está entrenado.",
+ "trap": "Guardar el videolaringoscopio para cuando falle el directo.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Intubación",
+   "texto": "A videolaryngoscope should be used as a first‐line technique (Grade A, strong recommendation)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene menos ventajas que el video.",
+  "No: la obesidad sola rara vez obliga a hacerlo despierto.",
+  "Correcta: tiene la mejor evidencia.",
+  "No: sirve de rescate o puente."
+ ]
+},
+{
+ "id": "anes-c25",
+ "tipo": "datos",
+ "topic": "Anestesia · Vía aérea en obesidad: dosis del relajante",
+ "difficulty": "avanzada",
+ "src": "soba_obesidad25",
+ "vignette": "Hombre de 47 años con índice de masa corporal de 45. Vas a calcular <span class='hy'>rocuronio</span> para intubarlo. ¿Qué peso usas?",
+ "options": [
+  "Peso total",
+  "Peso magro",
+  "Peso ideal más 40%",
+  "Peso máximo de la mesa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los relajantes no despolarizantes se calculan con peso magro. La succinilcolina se calcula con peso total.",
+ "pearl": "El monitor cuantitativo confirma que la relajación es suficiente.",
+ "trap": "Usar el mismo peso para todos los fármacos.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Intubación",
+   "texto": "for non‐depolarising muscle relaxants use lean body weight; for depolarising muscle relaxants use total body weight"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el peso para succinilcolina.",
+  "Correcta: es el peso para los no despolarizantes.",
+  "No: se ha propuesto para sugammadex.",
+  "No: es un límite del equipo, no una dosis."
+ ]
+},
+{
+ "id": "anes-c26",
+ "tipo": "conducta",
+ "topic": "Anestesia · Vía aérea en obesidad: máscara laríngea como plan principal",
+ "difficulty": "avanzada",
+ "src": "soba_obesidad25",
+ "vignette": "Mujer de 35 años con índice de masa corporal de 41, para una cirugía de mano de 20 minutos. Se planea <span class='hy'>dispositivo supraglótico</span>. ¿Cómo lo usas?",
+ "options": [
+  "Primera generación, supina",
+  "Primera generación, ventilación espontánea",
+  "Segunda generación, supina",
+  "Segunda generación, cabeza arriba"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se usa uno de segunda generación, con la cabeza arriba y un plan listo para intubar.",
+ "pearl": "Con índice mayor de 40 la conversión a intubación es cerca de 4 veces más probable.",
+ "trap": "Relajar las precauciones porque la cirugía es corta.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Dispositivos supraglóticos",
+   "texto": "a second‐generation device should be used, ensuring head‐up positioning of the patient throughout and a plan for tracheal intubation should complications arise"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falla el tipo de dispositivo y la posición.",
+  "No: la ventilación espontánea favorece atelectasias.",
+  "No: debe mantenerse la cabeza arriba.",
+  "Correcta: cumple el tipo y la posición."
+ ]
+},
+{
+ "id": "anes-c27",
+ "tipo": "conducta",
+ "topic": "Anestesia · Vía aérea en obesidad: riesgo de no poder oxigenar",
+ "difficulty": "avanzada",
+ "src": "soba_obesidad25",
+ "vignette": "Hombre de 58 años con índice de masa corporal de 55, cuello corto y radioterapia cervical previa. Prevés que <span class='hy'>podrías terminar en un acceso frontal del cuello</span>. ¿Qué estrategia consideras antes de inducir?",
+ "options": [
+  "Inducción rápida y dos laringoscopias",
+  "Intubación despierto o anestesia regional",
+  "Inducción inhalatoria sin otro plan",
+  "Máscara facial durante toda la cirugía"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si la estrategia puede terminar en un acceso frontal, se consideran la intubación despierto o la anestesia regional.",
+ "pearl": "El acceso frontal es más difícil en obesidad. La ecografía ayuda a marcar la membrana cricotiroidea.",
+ "trap": "Confiar en que el rescate por el cuello será fácil.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Planeación",
+   "texto": "alternative techniques including awake tracheal intubation and regional anaesthesia must be considered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: quita la respiración antes de asegurar la vía aérea.",
+  "Correcta: evita quedar sin forma de oxigenar.",
+  "No: falta un plan de rescate.",
+  "No: la máscara es difícil en este paciente."
+ ]
+},
+{
+ "id": "anes-c28",
+ "tipo": "conducta",
+ "topic": "Anestesia · Vía aérea en obesidad: extubación",
+ "difficulty": "dificil",
+ "src": "soba_obesidad25",
+ "vignette": "Hombre de 52 años con índice de masa corporal de 47 y apnea del sueño con CPAP en casa. Termina la cirugía, <span class='hy'>está despierto y con relajación revertida</span>. Lo consideras de alto riesgo de desaturar. ¿Cómo lo extubas?",
+ "options": [
+  "Supino a mascarilla simple",
+  "Supino a aire ambiente",
+  "Cabeza arriba a cánula de 2 litros",
+  "Cabeza arriba directo a CPAP"
+ ],
+ "correct": 3,
+ "whyCorrect": "Extubar directo a CPAP u oxígeno nasal de alto flujo reduce el colapso de las bases.",
+ "pearl": "La reversión se confirma con monitor cuantitativo antes de extubar.",
+ "trap": "Esperar a que desature para iniciar el soporte.",
+ "cita": [
+  {
+   "donde": "Anaesthesia 2025, vía aérea en obesidad (SOBA), Extubación",
+   "texto": "Consider tracheal extubation directly onto HFNO/CPAP in patients who are deemed at increased risk of desaturation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ni la posición ni el soporte son adecuados.",
+  "No: queda sin soporte.",
+  "No: el soporte es insuficiente para su riesgo.",
+  "Correcta: mantiene abiertas las vías aéreas."
+ ]
+},
+{
+ "id": "anes-c29",
+ "tipo": "conducta",
+ "topic": "Anestesia · Ayuno en niños: jugo antes de la cirugía",
+ "difficulty": "dificil",
+ "src": "pan_ayuno23",
+ "vignette": "Niña de 5 años sana, para corrección de hernia. La madre cuenta que <span class='hy'>le dio jugo sin pulpa hace 70 minutos</span>. No come sólidos desde anoche. El hospital sigue la guía europea. ¿Qué haces?",
+ "options": [
+  "Cancelar y reprogramar",
+  "Esperar 6 horas desde el jugo",
+  "Seguir con la inducción",
+  "Vaciar el estómago con sonda"
+ ],
+ "correct": 2,
+ "whyCorrect": "La guía europea permite líquidos claros hasta 1 hora antes de la inducción en niños sanos. El jugo sin pulpa es un líquido claro.",
+ "pearl": "La sociedad americana mantiene 2 horas. Conviene seguir el protocolo del hospital.",
+ "trap": "Tratar cualquier bebida como si fuera comida.",
+ "cita": [
+  {
+   "donde": "Pediatric Anesthesia 2023, ayuno en niños, Introducción",
+   "texto": "encouragement of clear fluids up to 1 h pre‐induction for healthy children having elective surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cumple el tiempo de ayuno.",
+  "No: es el tiempo de los sólidos.",
+  "Correcta: pasó más de 1 hora.",
+  "No: no hace falta y es molesto."
+ ]
+},
+{
+ "id": "anes-c30",
+ "tipo": "datos",
+ "topic": "Anestesia · Ayuno en niños: leche materna",
+ "difficulty": "dificil",
+ "src": "pan_ayuno23",
+ "vignette": "Lactante de 4 meses, sano, para cirugía programada. Solo recibe leche materna. En el hospital siguen la <span class='hy'>guía europea</span>. ¿Cuántas horas antes debe ser la última toma?",
+ "options": [
+  "1 hora",
+  "3 horas",
+  "6 horas",
+  "8 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La guía europea pide 3 horas para leche materna y 4 para fórmula en lactantes.",
+ "pearl": "Otras sociedades piden 4 horas para leche materna.",
+ "trap": "Tratar la leche materna como si fuera un líquido claro.",
+ "cita": [
+  {
+   "donde": "Pediatric Anesthesia 2023, ayuno en niños, Tabla 1, columnas",
+   "texto": "Clear fluids\tBreast milk\tNonhuman milk including formula"
+  },
+  {
+   "donde": "Pediatric Anesthesia 2023, ayuno en niños, Tabla 1, fila de la guía europea",
+   "texto": "Infants\t1 h\t3 h\t4 h\t–\t–\t2022"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el tiempo de los líquidos claros.",
+  "Correcta: es el tiempo para leche materna.",
+  "No: es el tiempo de los sólidos.",
+  "No: prolonga el ayuno sin beneficio."
+ ]
+},
+{
+ "id": "anes-c31",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Ayuno en niños: efectos del ayuno largo",
+ "difficulty": "dificil",
+ "src": "pan_ayuno23",
+ "vignette": "Niña de 2 años para cirugía programada que se atrasó. Lleva <span class='hy'>14 horas sin comer ni beber</span>. Está irritable, glucosa de 72 mg/dl. ¿Qué alteración metabólica esperas?",
+ "options": [
+  "Alcalosis metabólica",
+  "Aumento de cetonas",
+  "Hiperpotasemia",
+  "Hipernatremia grave"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ayuno prolongado en niños pequeños sube las cetonas y baja el exceso de base, aun sin hipoglucemia.",
+ "pearl": "También favorece hipotensión en la inducción.",
+ "trap": "Creer que una glucosa normal descarta el daño del ayuno.",
+ "cita": [
+  {
+   "donde": "Pediatric Anesthesia 2023, ayuno en niños, Tabla 3",
+   "texto": "resulted in a significant increase in ketone bodies and a lowered base excess"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el exceso de base baja, no sube.",
+  "Correcta: puede ocurrir con glucosa normal.",
+  "No: no es el efecto descrito.",
+  "No: no es el efecto descrito."
+ ]
+},
+{
+ "id": "anes-c32",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Ayuno en niños: niño con trauma",
+ "difficulty": "avanzada",
+ "src": "pan_ayuno23",
+ "vignette": "Niño de 7 años con fractura de antebrazo. Comió 1 hora antes de caerse y <span class='hy'>lleva 8 horas de ayuno</span>. Va a cirugía. ¿Cómo interpretas su estómago?",
+ "options": [
+  "Vacío: superó las 6 horas",
+  "Vacío: el trauma acelera el vaciado",
+  "Vacío solo si no tiene náuseas",
+  "Puede seguir con contenido"
+ ],
+ "correct": 3,
+ "whyCorrect": "El trauma retrasa el vaciado. En un estudio, 49% aún tenía contenido después de más de 8 horas de ayuno.",
+ "pearl": "Los tiempos usuales de ayuno son para niños sanos y cirugía programada.",
+ "trap": "Confiar solo en el reloj en un niño con trauma.",
+ "cita": [
+  {
+   "donde": "Pediatric Anesthesia 2023, ayuno en niños, sección 2",
+   "texto": "gastric volume aspirates remained >0.4 mL/kg in 49% of children who had fasted for more than 8 h"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese tiempo no garantiza vaciado en trauma.",
+  "No: el trauma lo retrasa.",
+  "No: la ausencia de náuseas no lo confirma.",
+  "Correcta: el vaciado es impredecible tras el trauma."
+ ]
+},
+{
+ "id": "anes-c33",
+ "tipo": "conducta",
+ "topic": "Anestesia · Cefalea pospunción: almohada y reposo",
+ "difficulty": "dificil",
+ "src": "anrp_cefalea26",
+ "vignette": "Mujer de 28 años, 2 horas después de una cesárea con <span class='hy'>anestesia raquídea</span>. No tiene dolor de cabeza. Le prohibieron la almohada y levantarse por 24 horas. ¿Qué indicas para prevenir la cefalea?",
+ "options": [
+  "Mantener reposo plano 24 horas",
+  "Mantener reposo plano 8 horas",
+  "Permitir almohada y movilizar según tolerancia",
+  "Permitir almohada con reposo por 24 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ni el reposo ni quitar la almohada previenen la cefalea. Sí aumentan el dolor cervical y lumbar.",
+ "pearl": "Acostarse alivia de forma pasajera una cefalea ya presente, pero no la previene.",
+ "trap": "Confundir una medida de alivio con una de prevención.",
+ "cita": [
+  {
+   "donde": "Anesthesiology Research and Practice 2026, cefalea pospunción, sección 6",
+   "texto": "bed rest should not be routinely prescribed as a preventive strategy against PDPH"
+  },
+  {
+   "donde": "Anesthesiology Research and Practice 2026, cefalea pospunción, sección 6",
+   "texto": "enhances comfort and does not increase the risk of PDPH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no previene y causa molestias.",
+  "No: no previene, aunque sea más corto.",
+  "Correcta: es cómodo y no aumenta el riesgo.",
+  "No: el reposo prolongado no aporta beneficio."
+ ]
+},
+{
+ "id": "anes-c34",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Cefalea pospunción: diagnóstico",
+ "difficulty": "residencia",
+ "src": "anrp_cefalea26",
+ "vignette": "Mujer de 30 años, 2 días después de un parto con analgesia epidural. Tiene <span class='hy'>cefalea que empeora al sentarse y mejora al acostarse</span>, rigidez de cuello y tinnitus. Sin fiebre, presión 115/70. ¿Cuál es la causa más probable?",
+ "options": [
+  "Meningitis bacteriana",
+  "Cefalea pospunción dural",
+  "Preeclampsia posparto",
+  "Trombosis venosa cerebral"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cefalea postural en los primeros 5 días de una punción dural, con rigidez de cuello y síntomas auditivos, es típica.",
+ "pearl": "Un cambio en el patrón postural obliga a buscar hematoma subdural o trombosis venosa.",
+ "trap": "Pensar en meningitis solo por la rigidez de cuello.",
+ "cita": [
+  {
+   "donde": "Anesthesiology Research and Practice 2026, cefalea pospunción, Introducción",
+   "texto": "characteristically worsens within minutes of assuming an upright posture while improving on lying flat"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay fiebre y el dolor es postural.",
+  "Correcta: tiempo, postura y síntomas coinciden.",
+  "No: la presión es normal.",
+  "No: no suele mejorar de forma clara al acostarse."
+ ]
+},
+{
+ "id": "anes-c35",
+ "tipo": "conducta",
+ "topic": "Anestesia · Delirium posoperatorio: prevención",
+ "difficulty": "dificil",
+ "src": "esaic_delirium24",
+ "vignette": "Mujer de 82 años con deterioro cognitivo leve, programada para cirugía de cadera. <span class='hy'>Quieres reducir el riesgo de delirium</span>. ¿Qué medida tiene la recomendación más fuerte?",
+ "options": [
+  "Haloperidol profiláctico nocturno",
+  "Lorazepam en dosis baja",
+  "Medidas no farmacológicas combinadas",
+  "Quetiapina desde el ingreso"
+ ],
+ "correct": 2,
+ "whyCorrect": "La guía recomienda con fuerza una intervención no farmacológica de varios componentes en pacientes con riesgo.",
+ "pearl": "Incluye orientar, movilizar temprano, cuidar el sueño y devolver gafas y audífonos.",
+ "trap": "Buscar un fármaco antes de organizar los cuidados.",
+ "cita": [
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
+   "texto": "the implementation of a non-pharmacological multicomponent intervention in patients at risk of POD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se menciona como tratamiento cuando fallan otras medidas.",
+  "No: las benzodiacepinas no se recomiendan.",
+  "Correcta: es una de las recomendaciones fuertes.",
+  "No: no es la medida recomendada para prevenir."
+ ]
+},
+{
+ "id": "anes-c36",
+ "tipo": "conducta",
+ "topic": "Anestesia · Delirium posoperatorio: agitación que persiste",
+ "difficulty": "avanzada",
+ "src": "esaic_delirium24",
+ "vignette": "Hombre de 79 años, segundo día tras colectomía, con delirium agitado. Ya trataron dolor, retención e hipoxemia, y <span class='hy'>las medidas no farmacológicas fallaron</span>. QTc de 410 ms, sin parkinsonismo ni consumo de alcohol. ¿Qué fármaco das?",
+ "options": [
+  "Lorazepam",
+  "Midazolam",
+  "Difenhidramina",
+  "Haloperidol"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si las medidas no farmacológicas fallan, la guía indica haloperidol y desaconseja las benzodiacepinas.",
+ "pearl": "Antes de darlo se revisa el QTc y se descarta parkinsonismo.",
+ "trap": "Sedar con una benzodiacepina a un anciano con delirium.",
+ "cita": [
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
+   "texto": "If non-pharmacological measures fail, POD should be treated with haloperidol. In contrast, the use of benzodiazepines is not recommended."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una benzodiacepina, no recomendada.",
+  "No: es una benzodiacepina, no recomendada.",
+  "No: su efecto anticolinérgico puede empeorar el cuadro.",
+  "Correcta: es el fármaco indicado en este punto."
+ ]
+},
+{
+ "id": "anes-c37",
+ "tipo": "datos",
+ "topic": "Anestesia · Delirium posoperatorio: antecedente de mayor riesgo",
+ "difficulty": "dificil",
+ "src": "md_delirium26",
+ "vignette": "Mujer de 84 años con fractura de cadera, hipertensión y diabetes. Tuvo <span class='hy'>delirium en una hospitalización anterior</span>. ¿Qué dato de su historia se asocia con más fuerza a un nuevo episodio?",
+ "options": [
+  "La diabetes",
+  "La edad mayor de 80 años",
+  "La hipertensión",
+  "El delirium previo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El delirium previo tuvo la asociación más fuerte, con una razón de probabilidades de 6,44.",
+ "pearl": "Cerca de 23% de los adultos mayores con fractura de cadera presentan delirium posoperatorio.",
+ "trap": "Fijarse solo en la edad.",
+ "cita": [
+  {
+   "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
+   "texto": "prior history of delirium (OR = 6.44, 95% CI [2.95-14.06])"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su asociación es menor, de 1,66.",
+  "No: su asociación es menor, de 1,14.",
+  "No: su asociación es menor, de 1,57.",
+  "Correcta: es la asociación más alta del grupo."
+ ]
 }
 ],
   "fichas": [],

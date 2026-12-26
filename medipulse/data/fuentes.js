@@ -4,6 +4,14 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"md_delirium26", t:"Prevalence and risk factors for postoperative delirium after hip fracture in the elderly: a systematic review and meta-analysis", r:"Medicine (Baltimore), 2026;105(4):e47296", y:2026, k:"review", u:"https://doi.org/10.1097/MD.0000000000047296"},
+  {id:"esaic_delirium24", t:"Updated ESAIC guidelines on postoperative delirium in adults", r:"Die Anaesthesiologie, 2024;73(6):376-378", y:2024, k:"review", u:"https://doi.org/10.1007/s00101-024-01404-6"},
+  {id:"anrp_cefalea26", t:"Can pillow use prevent postdural puncture headache? A critical review", r:"Anesthesiology Research and Practice, 2026", y:2026, k:"review", u:"https://doi.org/10.1155/anrp/3820438"},
+  {id:"rms_periamig25", t:"Diagnosis and management of peritonsillar abscess", r:"Revue Médicale Suisse, 2025;21(933):1725-1728", y:2025, k:"review", u:"https://doi.org/10.53738/REVMED.2025.21.933.47742"},
+  {id:"bjao_epiglotis24", t:"Airway management of adult epiglottitis: a systematic review and meta-analysis", r:"BJA Open, 2024;9:100250", y:2024, k:"review", u:"https://doi.org/10.1016/j.bjao.2023.100250"},
+  {id:"jmcr_epiglotis25", t:"Acute epiglottitis in an older patient: a case report and review of the literature", r:"Journal of Medical Case Reports, 2025", y:2025, k:"review", u:"https://doi.org/10.1186/s13256-025-05363-3"},
+  {id:"pan_ayuno23", t:"A review of pediatric fasting guidelines and strategies to help children manage preoperative fasting", r:"Pediatric Anesthesia, 2023", y:2023, k:"review", u:"https://doi.org/10.1111/pan.14738"},
+  {id:"soba_obesidad25", t:"Airway management in patients living with obesity: best practice recommendations from the Society for Obesity and Bariatric Anaesthesia", r:"Anaesthesia, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1111/anae.16647"},
   {id:"psi_detorsion26", t:"Manual detorsion and orchiectomy risk in testicular torsion: an updated systematic review and attempt-based meta-analysis", r:"Pediatric Surgery International, 2026;42(1)", y:2026, k:"review", u:"https://doi.org/10.1007/s00383-026-06602-4"},
   {id:"lakar_escroto24", t:"Acute scrotum in children", r:"Läkartidningen, 2024;121", y:2024, k:"review", u:"https://pubmed.ncbi.nlm.nih.gov/39228225/"},
   {id:"afu_retencion25", t:"Management of acute urinary retention in men with benign prostatic hyperplasia: literature review and guidelines from the French Urological Association", r:"The French Journal of Urology, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1016/j.fjurol.2025.102953"},
