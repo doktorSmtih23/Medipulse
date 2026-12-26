@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jao_shl24", t:"Contemporary Review of Idiopathic Sudden Sensorineural Hearing Loss: Management and Prognosis", r:"Journal of Audiology and Otology, 2024", y:2024, k:"review", u:"https://doi.org/10.7874/jao.2024.00024"},
+  {id:"cdc_hitos22", t:"Evidence-Informed Milestones for Developmental Surveillance Tools (CDC / AAP)", r:"Pediatrics, 2022", y:2022, k:"article", u:"https://doi.org/10.1542/peds.2021-052138"},
+  {id:"afp_ameno26", t:"Amenorrhea: A Practical Approach to Diagnosis and Management", r:"American Family Physician, 2026;114(1):72-85", y:2026, k:"review", u:"https://pubmed.ncbi.nlm.nih.gov/42607239/"},
+  {id:"asrm_ameno24", t:"Current evaluation of amenorrhea: a committee opinion (ASRM)", r:"Fertility and Sterility, 2024;122:52-61", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.fertnstert.2024.02.001"},
   {id:"jcm_cu24", t:"Future of Acute Severe Ulcerative Colitis: A Narrative Review", r:"Journal of Clinical Medicine, 2024;13:7723", y:2024, k:"review", u:"https://doi.org/10.3390/jcm13247723"},
   {id:"aga_cu24", t:"AGA Living Clinical Practice Guideline on Pharmacological Management of Moderate-to-Severe Ulcerative Colitis", r:"Gastroenterology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1053/j.gastro.2024.10.001"},
   {id:"eci_mio26", t:"Acute Myocarditis: From Pathophysiology to Risk-Stratified Management. A Clinical Review", r:"European Journal of Clinical Investigation, 2026", y:2026, k:"review", u:"https://doi.org/10.1111/eci.70247"},

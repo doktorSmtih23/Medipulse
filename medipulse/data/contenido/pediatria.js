@@ -6331,6 +6331,220 @@ MP_CONTENIDO.agregar({
   "Correcta: diferencia de 4% en dos tomas.",
   "No: el examen normal no reemplaza el criterio."
  ]
+},
+{
+ "id": "ped-c186",
+ "tipo": "conducta",
+ "topic": "Pediatría · Neurodesarrollo: marcha a los 18 meses",
+ "difficulty": "residencia",
+ "src": "cdc_hitos22",
+ "vignette": "Niño de 18 meses, nacido a término, en control de crecimiento. Se para solo y camina agarrado de los muebles, pero <span class='hy'>no camina sin apoyo</span>. El lenguaje y el juego son adecuados. Los padres no están preocupados. ¿Qué haces?",
+ "options": [
+  "Citar a los 24 meses, porque es una variante normal",
+  "Indicar estimulación en casa y revisar en 6 meses",
+  "Pedir resonancia cerebral antes de cualquier otra prueba",
+  "Evaluarlo ahora con un instrumento validado de tamizaje"
+ ],
+ "correct": 3,
+ "whyCorrect": "Caminar sin apoyo se espera a los 18 meses en la mayoría de los niños (75 % o más). Si no lo logra, se explora y se tamiza ahora, sin esperar.",
+ "pearl": "A los 15 meses se espera que dé algunos pasos solo. A los 12 meses, que camine agarrado de los muebles.",
+ "trap": "Tranquilizar a la familia con la idea de que cada niño va a su ritmo.",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos motores, 18 meses",
+   "texto": "Walks without holding onto anyone or anything"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Discusión",
+   "texto": "SMEs agreed that a child not meeting a milestone should be considered for screening similar to children demonstrating warning signs."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la mayoría ya camina sola a esta edad.",
+  "No: esperar retrasa la detección y la intervención.",
+  "No: la imagen depende de los hallazgos del examen y del tamizaje.",
+  "Correcta: un hito ausente justifica el tamizaje."
+ ]
+},
+{
+ "id": "ped-c187",
+ "tipo": "diagnostico",
+ "topic": "Pediatría · Neurodesarrollo: desarrollo esperado a los 6 meses",
+ "difficulty": "dificil",
+ "src": "cdc_hitos22",
+ "vignette": "Lactante de 6 meses. Rueda de boca abajo a boca arriba, <span class='hy'>se sienta apoyándose en las manos</span>, alcanza los juguetes, se ríe y conoce a su familia. <span class='hy'>No pasa objetos de una mano a otra ni se sienta sin apoyo</span>. ¿Cómo interpretas su desarrollo?",
+ "options": [
+  "Retraso motor grueso",
+  "Retraso motor fino",
+  "Retraso motor grueso y fino",
+  "Desarrollo esperado para la edad"
+ ],
+ "correct": 3,
+ "whyCorrect": "A los 6 meses se espera que se siente apoyado en las manos. Sentarse sin apoyo y pasar objetos de una mano a otra se esperan a los 9 meses.",
+ "pearl": "Antes, «empieza a pasar objetos de una mano a otra» estaba en la lista de los 6 meses. La versión revisada lo movió a los 9.",
+ "trap": "Exigir a los 6 meses la sedestación sin apoyo o la transferencia de objetos.",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos motores, 6 meses",
+   "texto": "Leans on hands to support himself when sitting"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Resultados",
+   "texto": "was removed from the list of milestones at age 6 months and was included as “Moves things from one hand to her other hand” at age 9 months."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sentarse sin apoyo se espera a los 9 meses.",
+  "No: la transferencia de objetos se espera a los 9 meses.",
+  "No: ambas destrezas se esperan a los 9 meses.",
+  "Correcta: cumple los hitos de los 6 meses."
+ ]
+},
+{
+ "id": "ped-c188",
+ "tipo": "conducta",
+ "topic": "Pediatría · Neurodesarrollo: lenguaje a los 24 meses",
+ "difficulty": "residencia",
+ "src": "cdc_hitos22",
+ "vignette": "Niña de 24 meses. Dice unas 20 palabras sueltas, pero <span class='hy'>no une dos palabras</span>. Señala partes del cuerpo, corre y come con cuchara. La audición no se ha evaluado desde el nacimiento. ¿Cuál es la conducta?",
+ "options": [
+  "Tranquilizar, porque las frases se esperan a los 36 meses",
+  "Tamizar el desarrollo y evaluar la audición ahora",
+  "Reducir las pantallas y citar en 6 meses",
+  "Remitir a psiquiatría infantil por sospecha de autismo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Unir al menos dos palabras se espera a los 24 meses. Su ausencia justifica tamizar el desarrollo ahora. En todo retraso del lenguaje conviene evaluar también la audición.",
+ "pearl": "A los 30 meses se esperan unas 50 palabras y frases de dos palabras con un verbo.",
+ "trap": "Esperar a los 3 años porque la niña ya dice palabras sueltas.",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos de lenguaje, 24 meses",
+   "texto": "Says at least 2 words together, like “More milk.”"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Discusión",
+   "texto": "SMEs agreed that a child not meeting a milestone should be considered for screening similar to children demonstrating warning signs."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: dos palabras juntas se esperan a los 24 meses.",
+  "Correcta: hito ausente; se tamiza y se revisa la audición.",
+  "No: esperar 6 meses retrasa la detección.",
+  "No: el juego social y los gestos no sugieren autismo por ahora."
+ ]
+},
+{
+ "id": "ped-c189",
+ "tipo": "conducta",
+ "topic": "Pediatría · Neurodesarrollo: señales sociales a los 18 meses",
+ "difficulty": "dificil",
+ "src": "cdc_hitos22",
+ "vignette": "Niño de 18 meses que camina y dice cuatro palabras. <span class='hy'>No mira cuando lo llaman por su nombre y nunca señala para mostrar algo que le interesa</span>. La audiometría es normal. ¿Qué sigue?",
+ "options": [
+  "Aplicar ahora un tamizaje de autismo, como el M-CHAT-R",
+  "Repetir la audiometría en 3 meses y luego decidir",
+  "Iniciar terapia de lenguaje y revisar a los 24 meses",
+  "Esperar a los 3 años, cuando el diagnóstico es confiable"
+ ],
+ "correct": 0,
+ "whyCorrect": "Mirar cuando lo llaman se espera a los 9 meses, y señalar para mostrar algo interesante, a los 18. Ambas ausencias afectan la comunicación social y justifican el tamizaje de autismo ahora.",
+ "pearl": "Señalar para pedir se espera a los 15 meses. Señalar para compartir el interés se espera a los 18.",
+ "trap": "Descartar el autismo porque el niño ya dice algunas palabras.",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos socioemocionales, 18 meses",
+   "texto": "Points to show you something interesting"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos socioemocionales, 9 meses",
+   "texto": "Looks when you call his name"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Discusión",
+   "texto": "Surveillance of social-emotional and cognitive milestones supports early identification of children with intellectual and social-emotional disorders, including autism spectrum disorder."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: faltan dos hitos de comunicación social.",
+  "No: la audición ya se evaluó y es normal.",
+  "No: la terapia no reemplaza el tamizaje y se perderían 6 meses.",
+  "No: el tamizaje y la intervención no esperan hasta los 3 años."
+ ]
+},
+{
+ "id": "ped-c190",
+ "tipo": "datos",
+ "topic": "Pediatría · Neurodesarrollo: edad según los hitos",
+ "difficulty": "dificil",
+ "src": "cdc_hitos22",
+ "vignette": "En una brigada llega un lactante sin documentos. <span class='hy'>Se para agarrándose, camina sujeto a los muebles, coge migas con pulgar e índice y dice «mamá»</span>. No da pasos solo ni apila bloques. ¿A qué edad corresponde este desarrollo?",
+ "options": [
+  "6 meses",
+  "9 meses",
+  "12 meses",
+  "18 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Pararse agarrado, caminar sujeto a los muebles, hacer pinza y llamar a un padre por su nombre se esperan a los 12 meses.",
+ "pearl": "A los 9 meses se sienta sin apoyo y rastrilla la comida con los dedos. A los 15 da algunos pasos y apila dos objetos.",
+ "trap": "Confundir el rastrillado con los dedos (9 meses) con la pinza (12 meses).",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos motores, 12 meses",
+   "texto": "Picks things up between thumb and pointer finger, like small bits of food"
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Hitos motores, 12 meses",
+   "texto": "Walks, holding onto furniture"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: a los 6 meses apenas se sienta apoyado en las manos.",
+  "No: a los 9 meses rastrilla la comida y aún no camina agarrado.",
+  "Correcta: pinza, marcha con apoyo y «mamá».",
+  "No: a los 18 meses camina sin apoyo."
+ ]
+},
+{
+ "id": "ped-c191",
+ "tipo": "datos",
+ "topic": "Pediatría · Neurodesarrollo: significado de una lista de hitos",
+ "difficulty": "avanzada",
+ "src": "cdc_hitos22",
+ "vignette": "Una lista de vigilancia ubica cada hito en la edad en que <span class='hy'>lo logra el 75 % o más de los niños</span>. Una madre pregunta qué significa que a su hija le falte un hito de su edad. ¿Qué le respondes?",
+ "options": [
+  "Que tiene un trastorno del desarrollo confirmado",
+  "Que va como la mitad de los niños de su edad",
+  "Que conviene tamizarla ahora con una prueba validada",
+  "Que solo importa si le faltan hitos de dos áreas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con el criterio del 75 %, la mayoría ya debería lograr el hito. Si falta, se considera el tamizaje con una prueba validada. La lista orienta: no diagnostica ni reemplaza el tamizaje.",
+ "pearl": "Las listas basadas en la edad promedio (percentil 50) favorecían esperar, porque la mitad de los niños aún no lograba el hito.",
+ "trap": "Usar la lista de hitos como prueba diagnóstica.",
+ "cita": [
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Discusión",
+   "texto": "The CDC checklists should not replace universal developmental screening, provide a risk categorization, or diagnose DDs."
+  },
+  {
+   "donde": "Evidence-Informed Milestones, Pediatrics 2022, Discusión",
+   "texto": "SMEs agreed that a child not meeting a milestone should be considered for screening similar to children demonstrating warning signs."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la lista de vigilancia no hace diagnósticos.",
+  "No: eso describe una lista basada en el percentil 50.",
+  "Correcta: un hito ausente lleva a tamizaje.",
+  "No: basta un hito ausente para considerar el tamizaje."
+ ]
 }
 ],
   "fichas": [

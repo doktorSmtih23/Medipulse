@@ -3134,6 +3134,410 @@ MP_CONTENIDO.agregar({
   "Correcta: informar, sin tamizaje de rutina.",
   "No: no hay indicación en una paciente sin síntomas."
  ]
+},
+{
+ "id": "gin-c90",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: cuándo estudiar la primaria",
+ "difficulty": "residencia",
+ "src": "asrm_ameno24",
+ "vignette": "Niña de 13 años y 6 meses, sana. La madre consulta porque <span class='hy'>no ha empezado el desarrollo mamario</span> ni ha tenido menarquia. Peso y talla en percentil 40. ¿Qué haces?",
+ "options": [
+  "Tranquilizar y citar a los 15 años si no hay menarquia",
+  "Iniciar el estudio ahora por ausencia de telarquia",
+  "Tranquilizar y citar a los 14 años si no hay telarquia",
+  "Dar estrógeno en dosis baja y revisar en 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "La ausencia de telarquia a los 13 años ya obliga a estudiar. La edad de 15 años aplica cuando los caracteres sexuales secundarios son normales y solo falta la menarquia.",
+ "pearl": "Si la telarquia ocurrió antes de los 10 años, se estudia cuando pasan 5 años sin menarquia.",
+ "trap": "Aplicar el límite de los 15 años a una niña sin desarrollo mamario.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, introducción",
+   "texto": "Failure to initiate breast development by the age of 13 (2 standard deviations above the mean of 10 years) also requires investigation"
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, introducción",
+   "texto": "when there has been a failure to menstruate by the age of 15 in the presence of normal secondary sexual development"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los 15 años aplican si el desarrollo sexual es normal.",
+  "Correcta: sin telarquia a los 13 años se estudia.",
+  "No: el límite para la telarquia es 13 años y ya se cumplió.",
+  "No: primero se define la causa del hipogonadismo."
+ ]
+},
+{
+ "id": "gin-c91",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología ginecológica · Amenorrea: ausencia de útero",
+ "difficulty": "dificil",
+ "src": "asrm_ameno24",
+ "vignette": "Joven de 17 años sin menarquia. Mamas y <span class='hy'>vello púbico en Tanner 5</span>. La vagina es corta y la ecografía <span class='hy'>no muestra útero, pero sí ovarios</span>. La <span class='hy'>testosterona está en rango femenino</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Agenesia mülleriana",
+  "Insensibilidad completa a andrógenos",
+  "Tabique vaginal transverso",
+  "Disgenesia gonadal XY"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ausencia de útero con caracteres femeninos normales sugiere agenesia mülleriana. La testosterona en rango femenino la separa de la insensibilidad completa a andrógenos, que cursa con testosterona en rango masculino.",
+ "pearl": "Se asocia con malformaciones urinarias, como agenesia renal unilateral o riñón pélvico: conviene buscarlas.",
+ "trap": "Diagnosticar insensibilidad a andrógenos solo por la vagina corta y la ausencia de útero.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Defectos anatómicos",
+   "texto": "When all or part of the uterus and vagina are absent in the presence of otherwise normal female sexual characteristics, the diagnosis is usually Müllerian agenesis"
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Defectos anatómicos",
+   "texto": "The simplest means of distinguishing between Müllerian agenesis and complete androgen insensitivity is by measuring serum testosterone, which is in the normal male range or higher in the latter condition"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sin útero, con vello normal y testosterona femenina.",
+  "No: tendría testosterona en rango masculino y poco vello púbico.",
+  "No: en el tabique vaginal el útero está presente y suele haber dolor cíclico.",
+  "No: en la disgenesia XY hay útero y falta el desarrollo mamario."
+ ]
+},
+{
+ "id": "gin-c92",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: insensibilidad completa a andrógenos",
+ "difficulty": "avanzada",
+ "src": "asrm_ameno24",
+ "vignette": "Joven de 16 años con amenorrea primaria. Mamas en Tanner 4, <span class='hy'>casi sin vello púbico</span> y sin útero. La <span class='hy'>testosterona está en rango masculino</span> y el cariotipo es 46,XY. Aún está creciendo. ¿Qué propones sobre las gónadas?",
+ "options": [
+  "Extirparlas de inmediato por el riesgo de tumor",
+  "Extirparlas ahora e iniciar estrógeno en dosis plena",
+  "Dejarlas y ofrecer su extirpación al completar mamas y talla",
+  "Dejarlas, porque el riesgo de tumor es nulo"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la insensibilidad completa a andrógenos la extirpación de las gónadas se ofrece después de completar el desarrollo mamario y la talla adulta. El cáncer es raro antes de los 20 años.",
+ "pearl": "En la disgenesia gonadal con cromosoma Y las gónadas no producen hormonas y se extirpan al diagnóstico.",
+ "trap": "Aplicar a la insensibilidad a andrógenos la conducta de la disgenesia gonadal XY.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Defectos anatómicos",
+   "texto": "Removal of the gonads should be offered through a patient-centered process after breast development and the attainment of adult stature."
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Disgenesia gonadal",
+   "texto": "Unlike complete androgen insensitivity, these gonads do not secrete hormones and should be removed at the time of diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esa es la conducta en la disgenesia gonadal XY.",
+  "No: sus gónadas aún sostienen el desarrollo mamario y el crecimiento.",
+  "Correcta: se ofrece tras completar mamas y talla.",
+  "No: la incidencia de tumor gonadal es de 14 a 22 %."
+ ]
+},
+{
+ "id": "gin-c93",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología ginecológica · Amenorrea: anosmia y gonadotropinas bajas",
+ "difficulty": "residencia",
+ "src": "asrm_ameno24",
+ "vignette": "Mujer de 18 años sin menarquia ni desarrollo mamario. Refiere que <span class='hy'>nunca ha percibido los olores</span>. La ecografía muestra útero pequeño. <span class='hy'>FSH y LH bajas</span>, estradiol bajo, prolactina y TSH normales. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Síndrome de Turner",
+  "Insuficiencia ovárica primaria",
+  "Agenesia mülleriana",
+  "Síndrome de Kallmann"
+ ],
+ "correct": 3,
+ "whyCorrect": "Hipogonadismo hipogonadotrópico con anosmia es el síndrome de Kallmann: falta GnRH por un defecto ligado al desarrollo del bulbo olfatorio.",
+ "pearl": "El retraso constitucional de la pubertad también cursa con gonadotropinas bajas, pero es un diagnóstico de exclusión.",
+ "trap": "No preguntar por el olfato en una adolescente con gonadotropinas bajas.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Hipogonadismo hipogonadotrópico",
+   "texto": "This is most often because of Kallmann syndrome, which is associated with defects in olfactory bulb development"
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Hipogonadismo hipogonadotrópico",
+   "texto": "these women may have anosmia as well as amenorrhea and low gonadotropins because of GnRH deficiency"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el Turner cursa con FSH alta.",
+  "No: la insuficiencia ovárica cursa con FSH alta.",
+  "No: en la agenesia mülleriana falta el útero y las mamas se desarrollan.",
+  "Correcta: gonadotropinas bajas más anosmia."
+ ]
+},
+{
+ "id": "gin-c94",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: pruebas iniciales",
+ "difficulty": "basica",
+ "src": "afp_ameno26",
+ "vignette": "Mujer de 26 años con ciclos antes regulares. Lleva <span class='hy'>4 meses sin menstruar</span>, sin medicamentos, hirsutismo ni galactorrea. El examen físico es normal. ¿Cuál es el estudio inicial?",
+ "options": [
+  "Prueba de embarazo, FSH, LH, estradiol, prolactina y TSH",
+  "Prueba de embarazo, cariotipo, andrógenos y resonancia de hipófisis",
+  "Prueba de progestina y, si no sangra, FSH, LH y estradiol",
+  "Ecografía pélvica, hormona antimülleriana y testosterona libre"
+ ],
+ "correct": 0,
+ "whyCorrect": "A todas se les pide prueba de embarazo, estradiol, FSH, LH, prolactina y TSH. Los andrógenos, el cariotipo y las imágenes se individualizan según la clínica.",
+ "pearl": "Hay que estudiar tras 3 meses sin menstruar si los ciclos eran regulares, o 6 meses si eran irregulares.",
+ "trap": "Empezar por la prueba de progestina: su resultado es inespecífico y no se indica de rutina.",
+ "cita": [
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, resumen",
+   "texto": "Routine laboratory testing includes pregnancy testing and serum estradiol, follicle-stimulating hormone, luteinizing hormone, prolactin, and thyroid-stimulating hormone (thyrotropin) levels."
+  },
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, Prueba de progestina",
+   "texto": "the result is nonspecific, a progestin withdrawal test is not routinely indicated."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el panel básico para toda amenorrea.",
+  "No: el cariotipo y la resonancia dependen de los primeros resultados.",
+  "No: la prueba de progestina es inespecífica y no es de rutina.",
+  "No: omite la prueba de embarazo, la prolactina y la TSH."
+ ]
+},
+{
+ "id": "gin-c95",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología ginecológica · Amenorrea: causa hipotalámica funcional",
+ "difficulty": "residencia",
+ "src": "asrm_ameno24",
+ "vignette": "Corredora de 23 años que lleva 7 meses sin menstruar desde que <span class='hy'>duplicó el entrenamiento y restringió la dieta</span>. IMC 18,4. Embarazo descartado. <span class='hy'>FSH 3 y LH 1 mUI/mL, estradiol 18 pg/mL</span>, prolactina y TSH normales. ¿Cuál es la causa más probable?",
+ "options": [
+  "Síndrome de ovario poliquístico",
+  "Insuficiencia ovárica prematura",
+  "Adherencias intrauterinas",
+  "Amenorrea hipotalámica funcional"
+ ],
+ "correct": 3,
+ "whyCorrect": "Baja disponibilidad de energía con estradiol bajo y gonadotropinas bajas indica amenorrea hipotalámica funcional. La LH suele bajar más que la FSH.",
+ "pearl": "Es un diagnóstico de exclusión. En el ovario poliquístico es frecuente lo contrario: LH alta en relación con la FSH.",
+ "trap": "Atribuir la amenorrea al ovario poliquístico por ser la causa más frecuente.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, FSH, LH y estradiol",
+   "texto": "This contrasts with FHA, where circulating E2 is more in the menopausal range (<30 pg/mL), whereas levels of gonadotropins are in the normal to low normal range; LH levels are often disproportionately lower than FSH in cases of FHA."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estradiol no estaría tan bajo y la LH suele estar alta respecto a la FSH.",
+  "No: la FSH estaría alta.",
+  "No: el estradiol y las gonadotropinas serían normales.",
+  "Correcta: déficit de energía con LH, FSH y estradiol bajos."
+ ]
+},
+{
+ "id": "gin-c96",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: tratamiento de la causa hipotalámica",
+ "difficulty": "avanzada",
+ "src": "afp_ameno26",
+ "vignette": "Mujer de 24 años con <span class='hy'>amenorrea hipotalámica funcional</span>. Tras un año de recuperación nutricional, menos ejercicio y psicoterapia <span class='hy'>sigue sin menstruar</span>. La densidad mineral ósea está baja. No tiene vida sexual activa. ¿Qué tratamiento agregas para el hueso?",
+ "options": [
+  "Anticonceptivo oral combinado continuo",
+  "Estradiol transdérmico más progestina cíclica",
+  "Alendronato semanal más calcio",
+  "Progestina oral cíclica sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si la amenorrea persiste a pesar del tratamiento no farmacológico, se puede dar por corto plazo estradiol transdérmico con progestina oral cíclica. El anticonceptivo combinado no ha demostrado mejorar la densidad ósea.",
+ "pearl": "El anticonceptivo produce sangrado y oculta si el eje se recuperó. Aun así, se ofrece anticoncepción si hay riesgo de embarazo, porque puede ovular.",
+ "trap": "Formular el anticonceptivo oral para proteger el hueso.",
+ "cita": [
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, Amenorrea hipotalámica funcional",
+   "texto": "Combined hormonal contraceptives have not been shown to improve bone density but may induce menses, masking resolution of underlying pathology."
+  },
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, Amenorrea hipotalámica funcional",
+   "texto": "clinicians may recommend short-term transdermal 17-beta estradiol (eg, 100 mcg patch, if postpubertal) and cyclic oral progestin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no ha demostrado mejorar la densidad ósea y oculta la recuperación.",
+  "Correcta: es la opción hormonal que puede mejorar el hueso.",
+  "No: los bisfosfonatos no se recomiendan de rutina, por falta de datos y posible teratogenicidad.",
+  "No: no corrige el déficit de estrógeno."
+ ]
+},
+{
+ "id": "gin-c97",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: insuficiencia ovárica prematura, estudio",
+ "difficulty": "dificil",
+ "src": "afp_ameno26",
+ "vignette": "Mujer de 33 años con 6 meses de amenorrea y sofocos. No ha recibido quimioterapia ni cirugía ovárica. <span class='hy'>FSH de 52 mUI/mL y estradiol bajo</span>, embarazo descartado. ¿Qué estudio etiológico ofreces?",
+ "options": [
+  "Resonancia de hipófisis y prolactina seriada",
+  "Laparoscopia con biopsia de ovario",
+  "Andrógenos, 17-hidroxiprogesterona y cortisol",
+  "Cariotipo, FMR1 y anticuerpos anti-21-hidroxilasa"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la insuficiencia ovárica prematura no iatrogénica se ofrecen cariotipo, estudio de la premutación de FMR1, anticuerpos contra 21-hidroxilasa y TSH.",
+ "pearl": "La premutación de FMR1 importa también para la descendencia, por el riesgo de síndrome de X frágil.",
+ "trap": "Pedir resonancia de hipófisis: la FSH alta indica que la falla está en el ovario.",
+ "cita": [
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, Insuficiencia ovárica prematura",
+   "texto": "If noniatrogenic, patients should be offered karyotyping and testing for thyroid-stimulating hormone, 21-hydroxylase autoantibodies, and FMR1 gene premutation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con FSH alta la falla es ovárica, no hipofisaria.",
+  "No: la biopsia de ovario no forma parte del estudio recomendado.",
+  "No: esas pruebas estudian el hiperandrogenismo, que ella no tiene.",
+  "Correcta: busca causa cromosómica, genética y autoinmune."
+ ]
+},
+{
+ "id": "gin-c98",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: insuficiencia ovárica prematura, tratamiento",
+ "difficulty": "dificil",
+ "src": "afp_ameno26",
+ "vignette": "Mujer de 36 años con <span class='hy'>insuficiencia ovárica prematura idiopática</span>, sofocos y útero presente. No tiene contraindicación para hormonas y pregunta <span class='hy'>hasta cuándo debe tomarlas</span>. ¿Qué le recomiendas?",
+ "options": [
+  "Hasta que desaparezcan los sofocos",
+  "Durante un máximo de 5 años",
+  "Hasta los 50 o 51 años, por lo menos",
+  "Hasta los 60 años, por lo menos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terapia hormonal se mantiene al menos hasta la edad promedio de la menopausia natural. Además de aliviar los sofocos, reduce la osteoporosis y las fracturas y favorece la salud cardiovascular.",
+ "pearl": "El límite corto que se discute en la menopausia natural no aplica aquí: se repone una hormona que debería estar presente.",
+ "trap": "Suspender la terapia cuando ceden los sofocos.",
+ "cita": [
+  {
+   "donde": "Klein, Am Fam Physician 2026;114:72-85, Terapia de reemplazo hormonal",
+   "texto": "it should be continued until at least the average age of natural menopause (eg, 50-51 years)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el objetivo también es proteger el hueso y el sistema cardiovascular.",
+  "No: ese límite la dejaría sin estrógeno desde los 41 años.",
+  "Correcta: hasta la edad promedio de la menopausia natural.",
+  "No: supera la edad de referencia recomendada como mínimo."
+ ]
+},
+{
+ "id": "gin-c99",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: prolactina levemente alta",
+ "difficulty": "dificil",
+ "src": "asrm_ameno24",
+ "vignette": "Mujer de 29 años con ciclos cada 50 días, sin medicamentos, galactorrea, cefalea ni alteración visual. TSH normal. La <span class='hy'>primera prolactina es de 31 ng/mL</span> (normal hasta 20). ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la prolactina para confirmarla",
+  "Pedir resonancia de hipófisis de inmediato",
+  "Iniciar cabergolina y controlar en 3 meses",
+  "Descartar prolactinoma, porque no hay galactorrea"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una prolactina levemente elevada, de 20 a 40 ng/mL, se repite antes de diagnosticar hiperprolactinemia. El sueño, el ejercicio, la comida y la estimulación mamaria la suben de forma transitoria.",
+ "pearl": "Si persiste leve y no hay síntomas, se busca macroprolactina antes de la resonancia. Si la elevación es persistente, se pide resonancia.",
+ "trap": "Descartar hiperprolactinemia por falta de galactorrea: solo un tercio la presenta.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Prolactina elevada",
+   "texto": "Prolactin levels that are mildly elevated (20–40 ng/mL) should be repeated and confirmed before the diagnosis of hyperprolactinemia is made."
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Prolactina elevada",
+   "texto": "only approximately 1/3 of women with hyperprolactinemia will have galactorrhea."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: primero se confirma con una segunda medición.",
+  "No: la resonancia se pide si la elevación es persistente.",
+  "No: no se trata un valor leve sin confirmar.",
+  "No: la ausencia de galactorrea no la descarta."
+ ]
+},
+{
+ "id": "gin-c100",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: después de un legrado",
+ "difficulty": "residencia",
+ "src": "asrm_ameno24",
+ "vignette": "Mujer de 31 años con 5 meses de amenorrea <span class='hy'>desde un legrado por restos placentarios</span>. Embarazo descartado. <span class='hy'>FSH, estradiol, prolactina y TSH normales</span>. La ecografía muestra un endometrio delgado e hiperecogénico. ¿Qué estudio sigue?",
+ "options": [
+  "Resonancia de hipófisis",
+  "Cariotipo y premutación de FMR1",
+  "Histeroscopia diagnóstica",
+  "Biopsia de endometrio a ciegas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Amenorrea tras un procedimiento uterino con hormonas normales sugiere adherencias intrauterinas (síndrome de Asherman). Se confirma con histeroscopia diagnóstica o sonohisterografía.",
+ "pearl": "La histeroscopia es el estándar de referencia para evaluar la cavidad endometrial.",
+ "trap": "Seguir pidiendo hormonas cuando la historia apunta al útero.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Historia clínica",
+   "texto": "Anatomical causes for secondary amenorrhea must be considered when cessation of menses follows instrumentation of the uterine cavity"
+  },
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Ecografía pélvica",
+   "texto": "this impression must prompt further investigation either by saline infusion sonography or diagnostic hysteroscopy."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la prolactina y las gonadotropinas son normales.",
+  "No: la FSH normal no sugiere insuficiencia ovárica.",
+  "Correcta: confirma las adherencias intrauterinas.",
+  "No: no permite ver ni delimitar las adherencias."
+ ]
+},
+{
+ "id": "gin-c101",
+ "tipo": "conducta",
+ "topic": "Endocrinología ginecológica · Amenorrea: virilización rápida",
+ "difficulty": "dificil",
+ "src": "asrm_ameno24",
+ "vignette": "Mujer de 37 años con ciclos antes regulares. En <span class='hy'>4 meses</span> presenta amenorrea, <span class='hy'>voz grave, clitoromegalia</span> y caída del cabello en las sienes. No usa andrógenos. ¿Qué debes descartar primero?",
+ "options": [
+  "Ovario poliquístico de inicio tardío",
+  "Tumor de ovario o suprarrenal productor de andrógenos",
+  "Hiperplasia suprarrenal congénita de inicio tardío",
+  "Hiperprolactinemia por prolactinoma"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hiperandrogenismo de pocos meses, con progresión rápida y virilización, obliga a descartar un tumor productor de andrógenos de ovario o suprarrenal.",
+ "pearl": "La testosterona orienta al ovario y la DHEAS a la suprarrenal. El ovario poliquístico evoluciona en años y no suele virilizar.",
+ "trap": "Rotular como ovario poliquístico toda amenorrea con andrógenos altos.",
+ "cita": [
+  {
+   "donde": "ASRM, Fertil Steril 2024;122:52-61, Historia clínica",
+   "texto": "When the duration of symptoms and signs of hyperandrogenism is short (a few months) and the pace of symptomatic deterioration rapid (months), androgen-secreting tumors (ovarian or adrenal) must be ruled out."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su evolución es lenta y no explica la virilización.",
+  "Correcta: inicio corto, progresión rápida y virilización.",
+  "No: suele evolucionar lento, con hirsutismo y ciclos irregulares desde joven.",
+  "No: la prolactina alta no produce virilización."
+ ]
 }
 ],
   "fichas": [

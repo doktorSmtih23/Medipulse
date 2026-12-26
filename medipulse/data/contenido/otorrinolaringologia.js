@@ -484,6 +484,107 @@ MP_CONTENIDO.agregar({
   "No: es inferior al antihistamínico.",
   "No: no se recomienda su uso regular."
  ]
+},
+{
+ "id": "orl-c13",
+ "tipo": "datos",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: definición",
+ "difficulty": "residencia",
+ "src": "jao_shl24",
+ "vignette": "Cuatro pacientes consultan por disminución de la audición de un oído, con otoscopia normal y vía ósea igual a la aérea. ¿Cuál cumple la <span class='hy'>definición de hipoacusia súbita neurosensorial</span>?",
+ "options": [
+  "Caída de 20 dB en tres frecuencias seguidas, en 2 días",
+  "Caída de 35 dB en tres frecuencias seguidas, en 2 días",
+  "Caída de 35 dB en una sola frecuencia, en 2 días",
+  "Caída de 35 dB en tres frecuencias seguidas, en 3 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La definición exige una pérdida neurosensorial de 30 dB o más, en tres frecuencias consecutivas, instaurada en 3 días o menos.",
+ "pearl": "Suele acompañarse de tinnitus, plenitud ótica o vértigo. El vértigo empeora el pronóstico.",
+ "trap": "Fijarse solo en los decibeles y olvidar las frecuencias y el tiempo.",
+ "cita": [
+  {
+   "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Introducción",
+   "texto": "It is defined by the occurrence of sensorineural hearing loss of 30 dB or more in three consecutive frequencies within three days"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la caída es menor de 30 dB.",
+  "Correcta: cumple intensidad, frecuencias y tiempo.",
+  "No: se necesitan tres frecuencias consecutivas.",
+  "No: se instauró en más de 3 días."
+ ]
+},
+{
+ "id": "orl-c14",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "jao_shl24",
+ "vignette": "Hombre de 47 años con hipoacusia neurosensorial súbita izquierda <span class='hy'>de 5 días, confirmada por audiometría</span>. No tiene signos neurológicos, diabetes ni contraindicación para corticoides. Quiere recibir tratamiento. ¿Qué le ofreces?",
+ "options": [
+  "Aciclovir oral por 10 días",
+  "Pentoxifilina intravenosa por 10 días",
+  "Prednisona 20 mg al día por 5 días",
+  "Prednisona 60 mg al día y descenso gradual"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide sistémico es el tratamiento inicial más usado: prednisona 1 mg/kg/día, máximo 60 mg, con descenso gradual en 10 a 14 días. El mayor efecto se logra si se inicia en las primeras 2 semanas.",
+ "pearl": "Es una opción que se ofrece, no una obligación: entre un 32 y un 65 % se recupera sin tratamiento y la evidencia es discutida.",
+ "trap": "Agregar antivirales o vasodilatadores: no se recomiendan.",
+ "cita": [
+  {
+   "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Corticosteroides sistémicos",
+   "texto": "a commonly recommended protocol involves initiating treatment with a single dose of up to 60 mg per day (1 mg/kg/day)"
+  },
+  {
+   "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Otros tratamientos",
+   "texto": "does not recommend the use of pharmacological treatments other than steroids, including antiviral agents, thrombolytics, vasodilators, or vasoactive substances"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los antivirales no se recomiendan.",
+  "No: los vasoactivos no se recomiendan.",
+  "No: la dosis y la duración son insuficientes.",
+  "Correcta: dosis plena, dentro de las primeras 2 semanas."
+ ]
+},
+{
+ "id": "orl-c15",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: falla al corticoide oral",
+ "difficulty": "dificil",
+ "src": "jao_shl24",
+ "vignette": "Mujer de 52 años con hipoacusia súbita neurosensorial idiopática. Completó <span class='hy'>14 días de prednisona en dosis plena sin mejoría</span> en la audiometría. Han pasado 3 semanas desde el inicio. ¿Qué tratamiento le ofreces como rescate?",
+ "options": [
+  "Otro ciclo igual de prednisona oral",
+  "Valaciclovir más vitamina C",
+  "Dexametasona intratimpánica",
+  "Trombólisis sistémica"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si no hay mejoría con el corticoide sistémico, se ofrece corticoide intratimpánico como rescate. Logra una concentración local alta con menos efectos sistémicos.",
+ "pearl": "Para el rescate se prefiere dexametasona sobre metilprednisolona. El oxígeno hiperbárico se puede combinar con corticoide dentro del primer mes.",
+ "trap": "Repetir el mismo corticoide oral que ya falló.",
+ "cita": [
+  {
+   "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Corticosteroides intratimpánicos",
+   "texto": "It can be utilized when there is no improvement following systemic steroid use (salvage therapy)"
+  },
+  {
+   "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Tabla 1",
+   "texto": "dexamethasone is recommended over methylprednisolone as salvage therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya falló y suma toxicidad sistémica.",
+  "No: los antivirales no se recomiendan.",
+  "Correcta: es el rescate tras falla del corticoide sistémico.",
+  "No: los trombolíticos no se recomiendan."
+ ]
 }
 ],
   "fichas": [],
