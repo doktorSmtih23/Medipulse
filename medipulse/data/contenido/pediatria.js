@@ -9099,6 +9099,347 @@ MP_CONTENIDO.agregar({
   "No: sobrestima el riesgo.",
   "No: sobrestima el riesgo."
  ]
+},
+{
+ "id": "ped-c274",
+ "tipo": "diagnostico",
+ "topic": "Otitis media · signo que define la forma aguda",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "Niña de 14 meses con 4 días de rinorrea y un día de irritabilidad. Está afebril. El tímpano derecho está <span class='hy'>opaco y abombado</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Otitis media con efusión",
+  "Otitis externa aguda",
+  "Otitis media aguda",
+  "Miringitis viral aislada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hay líquido en el oído medio y abombamiento del tímpano. Con esos dos hallazgos se diagnostica otitis media aguda, aunque no haya fiebre.",
+ "pearl": "La irritabilidad, la fiebre y halarse la oreja también aparecen en un resfriado sin otitis.",
+ "trap": "Descartar la otitis aguda porque no hay fiebre.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Diagnosis",
+   "texto": "any bulging of the tympanic membrane is observed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en ese caso el tímpano no está abombado.",
+  "No: afecta el conducto y no abomba el tímpano.",
+  "Correcta: hay efusión con abombamiento.",
+  "No: el virus solo explica cerca de 6 a 7 % de los casos."
+ ]
+},
+{
+ "id": "ped-c275",
+ "tipo": "conducta",
+ "topic": "Otitis media · líquido sin abombamiento",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 20 meses que tuvo un resfriado hace 2 semanas. Está activo y sin dolor. Ves un <span class='hy'>nivel hidroaéreo con tímpano en posición neutra</span>. ¿Qué haces?",
+ "options": [
+  "Observar y volver a controlar",
+  "Amoxicilina por 10 días",
+  "Loratadina por 2 semanas",
+  "Tubos de timpanostomía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es una otitis media con efusión. En la mayoría de los niños se resuelve sola en pocos meses.",
+ "pearl": "Puede seguir a una otitis aguda o a un resfriado.",
+ "trap": "Dar antibiótico por ver líquido detrás del tímpano.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Diagnosis",
+   "texto": "otitis media with effusion resolves without intervention within a few months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: suele resolverse sin tratamiento.",
+  "No: no hay abombamiento que indique infección aguda.",
+  "No: los antihistamínicos pueden prolongar la efusión.",
+  "No: es prematuro en un primer control."
+ ]
+},
+{
+ "id": "ped-c276",
+ "tipo": "conducta",
+ "topic": "Otitis media · primera línea",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 11 meses con otitis media aguda y dolor intenso. No es alérgico, <span class='hy'>no ha recibido antibióticos y no tiene conjuntivitis ni otorrea</span>. ¿Qué formulas?",
+ "options": [
+  "Amoxicilina, 40 a 45 mg/kg/día",
+  "Cefalexina, 50 a 100 mg/kg/día",
+  "Azitromicina, 10 mg/kg/día",
+  "Amoxicilina, 80 a 90 mg/kg/día"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dosis alta supera la resistencia del neumococo, que se debe a cambios en las proteínas fijadoras de penicilina.",
+ "pearl": "Se divide en dos tomas al día.",
+ "trap": "Usar la dosis baja o una cefalosporina oral de entrada.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Selection of First- and Second-Line Antimicrobial Therapy",
+   "texto": "the use of high-dose amoxicillin (80 to 90 mg per kilogram of body weight per day, administered in two divided doses) as first-line therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no alcanza para el neumococo menos sensible.",
+  "No: las cefalosporinas orales erradican menos ese neumococo.",
+  "No: no es la primera línea sin alergia.",
+  "Correcta: es la dosis de primera línea."
+ ]
+},
+{
+ "id": "ped-c277",
+ "tipo": "conducta",
+ "topic": "Otitis media · con conjuntivitis",
+ "difficulty": "dificil",
+ "src": "nejm_oma25",
+ "vignette": "Niña de 16 meses con otitis media aguda del oído izquierdo y <span class='hy'>secreción purulenta en ambos ojos</span>. No es alérgica ni ha tomado antibióticos. ¿Qué formulas?",
+ "options": [
+  "Amoxicilina en dosis alta",
+  "Amoxicilina con clavulanato",
+  "Cefalexina oral",
+  "Gotas óticas de ofloxacina"
+ ],
+ "correct": 1,
+ "whyCorrect": "El síndrome de otitis con conjuntivitis hace pensar en Haemophilus influenzae. Cerca de la mitad de las cepas produce betalactamasa.",
+ "pearl": "También se prefiere si hubo antibióticos en los últimos 30 días o ruptura espontánea del tímpano.",
+ "trap": "Tratar los ojos aparte y dejar amoxicilina sola.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, Puntos clínicos clave",
+   "texto": "have conjunctivitis–otitis syndrome, or have spontaneous rupture of the tympanic membrane"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falla si el germen produce betalactamasa.",
+  "Correcta: el clavulanato inhibe la betalactamasa.",
+  "No: las cefalosporinas orales deben evitarse en general.",
+  "No: la vía tópica no trata el oído medio con tímpano íntegro."
+ ]
+},
+{
+ "id": "ped-c278",
+ "tipo": "datos",
+ "topic": "Otitis media · duración en menores de 2 años",
+ "difficulty": "dificil",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 15 meses con otitis media aguda que inicia amoxicilina. ¿Por <span class='hy'>cuántos días</span> la formulas?",
+ "options": [
+  "3 días",
+  "5 días",
+  "10 días",
+  "21 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "En menores de 24 meses la falla fue casi el doble con 5 días que con 10 días: 34 % frente a 16 %.",
+ "pearl": "El curso corto tampoco redujo los efectos adversos de forma importante.",
+ "trap": "Acortar el tratamiento pensando que así habrá menos diarrea.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Additional Treatment Issues",
+   "texto": "a 5-day course of antibiotic treatment does not appear to be effective"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es todavía más corto que el curso que falló.",
+  "No: duplicó las fallas en esta edad.",
+  "Correcta: tuvo menos fallas.",
+  "No: es más largo que el curso estudiado."
+ ]
+},
+{
+ "id": "ped-c279",
+ "tipo": "conducta",
+ "topic": "Otitis media · cuadro leve",
+ "difficulty": "dificil",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 3 años con otitis media aguda. Tiene <span class='hy'>dolor leve que cede con acetaminofén</span>, duerme bien y sus padres pueden volver a control. ¿Qué opción es aceptable?",
+ "options": [
+  "Ceftriaxona intramuscular por 3 días",
+  "Observar sin antibiótico inmediato",
+  "Descongestionante oral por 5 días",
+  "Timpanocentesis diagnóstica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si el cuadro no es grave se puede observar. Los síntomas ceden pronto y las complicaciones supurativas son raras.",
+ "pearl": "El antibiótico alivia más niños, pero causa diarrea en cerca de 1 de cada 8 con amoxicilina.",
+ "trap": "Creer que toda otitis aguda exige antibiótico el mismo día.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Management",
+   "texto": "a reasonable strategy in nonsevere cases is expectant observation without immediate antibiotic treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en casos refractarios.",
+  "Correcta: es una opción en cuadros leves.",
+  "No: no es eficaz y causa efectos adversos.",
+  "No: se reserva para fallas repetidas."
+ ]
+},
+{
+ "id": "ped-c280",
+ "tipo": "conducta",
+ "topic": "Otitis media · otorrea con tubo",
+ "difficulty": "dificil",
+ "src": "nejm_oma25",
+ "vignette": "Niña de 2 años con <span class='hy'>tubos de timpanostomía</span>. Hace un día le sale líquido purulento por el oído derecho. No tiene fiebre y se ve bien. ¿Qué indicas?",
+ "options": [
+  "Amoxicilina en dosis alta",
+  "Ceftriaxona intramuscular",
+  "Retirar el tubo",
+  "Antibiótico tópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la otorrea con tubo se prefiere el tratamiento tópico. El tubo permite que las gotas lleguen al oído medio.",
+ "pearl": "Si el tímpano se rompió solo y no hay tubo, se prefiere el antibiótico sistémico.",
+ "trap": "Formular antibiótico oral como si el tímpano estuviera cerrado.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Additional Treatment Issues",
+   "texto": "Topical therapy is preferred for otorrhea in children with tympanostomy tubes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía oral no es la preferida con tubo.",
+  "No: se usa en otitis refractaria.",
+  "No: el tubo ayuda a drenar y a tratar.",
+  "Correcta: llega directo al sitio de la infección."
+ ]
+},
+{
+ "id": "ped-c281",
+ "tipo": "conducta",
+ "topic": "Otitis media · falla de varios antibióticos",
+ "difficulty": "avanzada",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 18 meses con otitis media aguda que sigue con <span class='hy'>dolor y tímpano abombado después de tres antibióticos orales</span> bien tomados. No hay signos de mastoiditis. ¿Qué procedimiento está indicado?",
+ "options": [
+  "Timpanocentesis",
+  "Adenoidectomía",
+  "Mastoidectomía",
+  "Resonancia de oído"
+ ],
+ "correct": 0,
+ "whyCorrect": "La timpanocentesis alivia la presión e identifica el germen. Está indicada cuando fallan varios ciclos de antibiótico.",
+ "pearl": "También se puede tratar con ceftriaxona intramuscular por 3 días.",
+ "trap": "Seguir rotando antibióticos orales sin buscar el germen.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, Puntos clínicos clave",
+   "texto": "Tympanocentesis is indicated in children with acute otitis media who have had treatment failure with multiple rounds of antibiotic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: drena y permite el cultivo.",
+  "No: no resuelve la infección actual.",
+  "No: no hay mastoiditis.",
+  "No: no identifica el germen."
+ ]
+},
+{
+ "id": "ped-c282",
+ "tipo": "datos",
+ "topic": "Otitis media · definición de recurrente",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "Lactante con varios episodios de otitis media aguda bien documentados. ¿Desde <span class='hy'>cuántos episodios en 6 meses</span> se considera recurrente?",
+ "options": [
+  "2",
+  "3",
+  "5",
+  "6"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se define como 3 o más episodios en 6 meses, o 4 o más en 12 meses.",
+ "pearl": "En un ensayo grande, los tubos no redujeron los episodios a 2 años frente al tratamiento de cada episodio.",
+ "trap": "Contar como nuevos episodios los controles de una misma otitis.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Recurrent Acute Otitis Media",
+   "texto": "three or more episodes occurring within 6 months or as four or more episodes occurring within 12 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: todavía no cumple.",
+  "Correcta: es el umbral en 6 meses.",
+  "No: supera el umbral.",
+  "No: supera el umbral."
+ ]
+},
+{
+ "id": "ped-c283",
+ "tipo": "diagnostico",
+ "topic": "Otitis media · complicación más común",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "Niño de 2 años con otitis media aguda hace 6 días. Ahora tiene fiebre, <span class='hy'>edema y dolor detrás de la oreja, con el pabellón desplazado</span> hacia adelante. ¿Qué complicación tiene?",
+ "options": [
+  "Laberintitis",
+  "Otitis media crónica supurativa",
+  "Mastoiditis aguda",
+  "Parálisis facial"
+ ],
+ "correct": 2,
+ "whyCorrect": "La infección pasó del oído medio a las celdas mastoideas. Es la complicación supurativa más frecuente.",
+ "pearl": "Ocurre en cerca de 2 de cada 10 000 niños tratados y 4 de cada 10 000 sin antibiótico.",
+ "trap": "Atribuir el edema a un ganglio y seguir igual.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Complications and Sequelae",
+   "texto": "Acute mastoiditis, the most common suppurative complication of acute otitis media"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: daría vértigo e hipoacusia.",
+  "No: es otorrea crónica sin dolor.",
+  "Correcta: explica los signos retroauriculares.",
+  "No: se vería debilidad de la cara."
+ ]
+},
+{
+ "id": "ped-c284",
+ "tipo": "conducta",
+ "topic": "Otitis media · fármacos sin beneficio",
+ "difficulty": "residencia",
+ "src": "nejm_oma25",
+ "vignette": "La madre de un niño de 13 meses con otitis media aguda pide <span class='hy'>algo más, aparte del antibiótico</span>. El niño llora por dolor. ¿Qué agregas?",
+ "options": [
+  "Acetaminofén",
+  "Loratadina",
+  "Pseudoefedrina",
+  "Prednisolona"
+ ],
+ "correct": 0,
+ "whyCorrect": "El analgésico oral es parte importante del tratamiento. Los antihistamínicos y descongestionantes no son eficaces en la otitis aguda.",
+ "pearl": "El antibiótico no cambia los síntomas en las primeras 24 horas.",
+ "trap": "Agregar un antigripal que da sueño y prolonga la efusión.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Otitis Media in Young Children, sección Additional Treatment Issues",
+   "texto": "Antihistamines and decongestants are not effective in the treatment of acute otitis media"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: alivia el dolor desde el inicio.",
+  "No: no es eficaz y puede prolongar la efusión.",
+  "No: no es eficaz y tiene efectos adversos.",
+  "No: no figura en el tratamiento de esta fuente."
+ ]
 }
 ],
   "fichas": [
