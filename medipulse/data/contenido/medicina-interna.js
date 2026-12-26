@@ -10492,6 +10492,138 @@ MP_CONTENIDO.agregar({
   "No: eso aplica si pasaron menos de 3 meses.",
   "No: el esquema es de dos dosis."
  ]
+},
+{
+ "id": "mi-c297",
+ "topic": "Cardiología · Antihipertensivos: fármacos de primera línea",
+ "difficulty": "basica",
+ "src": "aha_hta25",
+ "vignette": "Hombre de 52 años con hipertensión estadio 1 confirmada, <span class='hy'>sin enfermedad coronaria, falla cardíaca ni otra indicación especial</span>, requiere tratamiento farmacológico. ¿Cuál NO es una opción de primera línea?",
+ "options": [
+  "Atenolol",
+  "Clortalidona",
+  "Amlodipino",
+  "Losartán"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las clases de primera línea son diuréticos tipo tiazida, calcioantagonistas dihidropiridínicos de acción prolongada e IECA o ARA II. Los betabloqueadores se reservan para indicaciones específicas.",
+ "pearl": "Primera línea: tiazida, dihidropiridina, IECA o ARA II.",
+ "trap": "Tratar el betabloqueador como un antihipertensivo más de inicio.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, sección 5.2, recomendación de tratamiento inicial",
+   "texto": "thiazide-type diuretics, long-acting dihydropyridine CCB, and ACEi or ARB are recommended as first- line therapy to prevent CVD."
+  },
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, tabla de fármacos",
+   "texto": "Beta blockers are not recommended as first-line agents"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "Correcta: no es de primera línea.",
+  "No: es un diurético tipo tiazida, de primera línea.",
+  "No: es una dihidropiridina, de primera línea.",
+  "No: es un ARA II, de primera línea."
+ ]
+},
+{
+ "id": "mi-c298",
+ "topic": "Cardiología · Antihipertensivos: combinación de bloqueadores del sistema renina",
+ "difficulty": "residencia",
+ "src": "aha_hta25",
+ "vignette": "Mujer de 61 años con hipertensión y albuminuria recibe <span class='hy'>enalapril a dosis máxima</span> y mantiene 146/90 mm Hg con buena adherencia. ¿Cuál de estos ajustes es inadecuado?",
+ "options": [
+  "Añadir losartán",
+  "Añadir amlodipino",
+  "Añadir clortalidona",
+  "Añadir indapamida"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se recomienda usar a la vez IECA, ARA II o inhibidor de renina por el riesgo de daño (mayor riesgo renal, cardiovascular e hiperkalemia). Se añade un fármaco de otra clase.",
+ "pearl": "Nunca se suman dos bloqueadores del sistema renina.",
+ "trap": "Creer que el doble bloqueo protege más el riñón con albuminuria.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, sección 5.2, recomendación de tratamiento inicial",
+   "texto": "simultaneous use of an ACEi, ARB, and/or renin inhibitor in combination is not recommended due to the potential for harm."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: combinar IECA con ARA II hace daño.",
+  "No: otra clase, combinación adecuada.",
+  "No: otra clase, combinación adecuada.",
+  "No: otra clase, combinación adecuada."
+ ]
+},
+{
+ "id": "mi-c299",
+ "topic": "Cardiología · Antihipertensivos: planeación de embarazo",
+ "difficulty": "residencia",
+ "src": "aha_hta25",
+ "vignette": "Mujer de 31 años con hipertensión crónica controlada con losartán comenta que <span class='hy'>planea embarazarse</span> en los próximos meses. ¿Cuál es el cambio más apropiado?",
+ "options": [
+  "Cambiar a nifedipino de liberación prolongada",
+  "Mantener losartán hasta confirmar el embarazo",
+  "Cambiar a enalapril a la mitad de la dosis",
+  "Cambiar a atenolol y suspender el losartán"
+ ],
+ "correct": 0,
+ "whyCorrect": "Quien planea un embarazo no debe recibir atenolol, IECA, ARA II, inhibidores de renina, nitroprusiato ni antagonistas mineralocorticoides. Labetalol y nifedipino de liberación prolongada son los preferidos.",
+ "pearl": "Antes del embarazo: cambiar a labetalol o nifedipino de liberación prolongada.",
+ "trap": "Esperar el test positivo para suspender el ARA II.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, sección de embarazo, recomendación 3: Harm",
+   "texto": "Individuals with hypertension who are planning a pregnancy or who become pregnant should not be treated with atenolol, ACEi, ARB, direct renin inhibitors, nitroprusside, or MRA to avoid fetal harm."
+  },
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, texto de apoyo de embarazo",
+   "texto": "labetalol and extended-release nifedipine are the pre- ferred first-line agents."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: fármaco preferido.",
+  "No: debe cambiarse al planear el embarazo.",
+  "No: los IECA también están contraindicados.",
+  "No: el atenolol también se evita."
+ ]
+},
+{
+ "id": "mi-c300",
+ "topic": "Cardiología · Antihipertensivos: suspensión perioperatoria",
+ "difficulty": "residencia",
+ "src": "aha_hta25",
+ "vignette": "Hombre de 58 años que toma clonidina y metoprolol desde hace años está programado para una <span class='hy'>cirugía abdominal electiva</span> con presión controlada. ¿Qué indicación es correcta?",
+ "options": [
+  "Mantenerlos sin interrupción brusca",
+  "Suspender ambos la noche anterior",
+  "Suspender la clonidina 24 horas antes",
+  "Suspender el metoprolol el mismo día"
+ ],
+ "correct": 0,
+ "whyCorrect": "La suspensión preoperatoria brusca de betabloqueadores o clonidina puede causar hipertensión de rebote y es potencialmente dañina.",
+ "pearl": "Betabloqueador y clonidina: no suspender de golpe antes de cirugía.",
+ "trap": "Suspender todo el tratamiento antihipertensivo por el ayuno.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de presión arterial alta, sección perioperatoria, recomendación 3: Harm",
+   "texto": "abrupt preoperative discontinuation of BB or clonidine may result in rebound hypertension and is potentially harmful."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: sin suspensión brusca.",
+  "No: riesgo de rebote.",
+  "No: riesgo de rebote con clonidina.",
+  "No: riesgo de rebote con betabloqueador."
+ ]
 }
 ],
   "fichas": [
