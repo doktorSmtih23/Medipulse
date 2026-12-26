@@ -918,6 +918,630 @@ MP_CONTENIDO.agregar({
   "No: agrava la inmovilidad.",
   "No: no se da sin infección."
  ]
+},
+{
+ "id": "psq-c29",
+ "tipo": "conducta",
+ "topic": "Insomnio · tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "aasm_ins26",
+ "vignette": "Mujer de 43 años con dificultad para conciliar el sueño desde hace 8 meses y <span class='hy'>cansancio marcado en el día</span>. No toma fármacos ni tiene otra enfermedad. Puede asistir a terapia. ¿Qué ofreces primero?",
+ "options": [
+  "Zolpidem cada noche",
+  "Terapia cognitivo-conductual más zolpidem",
+  "Educación en higiene del sueño",
+  "Terapia cognitivo-conductual sola"
+ ],
+ "correct": 3,
+ "whyCorrect": "La terapia cognitivo-conductual para insomnio sola va antes que la combinación. Agregar un fármaco no mejora de forma relevante la gravedad ni los síntomas del día.",
+ "pearl": "El orden es: terapia sola, luego combinación, luego fármaco solo.",
+ "trap": "Pensar que combinar desde el inicio rinde más.",
+ "cita": [
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, Recomendación 2",
+   "texto": "the AASM suggests against the use of combination treatment of CBT-I plus insomnia medication over CBT-I alone"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el fármaco solo es la última de las tres opciones.",
+  "No: no supera a la terapia sola.",
+  "No: no se aconseja como tratamiento único.",
+  "Correcta: es la opción preferida."
+ ]
+},
+{
+ "id": "psq-c30",
+ "tipo": "conducta",
+ "topic": "Insomnio · paciente que ya toma un hipnótico",
+ "difficulty": "dificil",
+ "src": "aasm_ins26",
+ "vignette": "Hombre de 55 años con insomnio crónico. Toma <span class='hy'>zolpidem hace 4 meses y sigue con despertares</span>. No ronca ni tiene depresión. ¿Qué ajuste haces?",
+ "options": [
+  "Agregar terapia cognitivo-conductual",
+  "Agregar trazodona",
+  "Cambiar a difenhidramina",
+  "Cambiar a melatonina nocturna"
+ ],
+ "correct": 0,
+ "whyCorrect": "La combinación supera al fármaco solo en gravedad del insomnio y continuidad del sueño. De ahí se infiere que sumar la terapia ayuda a quien ya toma un hipnótico.",
+ "pearl": "La recomendación es condicional y con baja certeza de la evidencia.",
+ "trap": "Sumar o cambiar fármacos sin ofrecer terapia.",
+ "cita": [
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, sección Discussion",
+   "texto": "adding CBT-I to existing pharmacotherapy would be beneficial in such cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mejora lo que el fármaco no resolvió.",
+  "No: hay recomendación condicional en contra.",
+  "No: hay recomendación condicional en contra.",
+  "No: hay recomendación condicional en contra."
+ ]
+},
+{
+ "id": "psq-c31",
+ "tipo": "conducta",
+ "topic": "Insomnio · cuándo pedir estudio del sueño",
+ "difficulty": "residencia",
+ "src": "aasm_ins26",
+ "vignette": "Cuatro adultos consultan por insomnio de más de 3 meses. ¿En cuál <span class='hy'>pides un estudio objetivo del sueño</span>?",
+ "options": [
+  "Mujer de 30 años que tarda 2 horas en dormirse",
+  "Hombre de 51 años que ronca y hace pausas",
+  "Mujer de 45 años con ansiedad y despertares",
+  "Hombre de 62 años que despierta a las 4 a. m."
+ ],
+ "correct": 1,
+ "whyCorrect": "El insomnio crónico se diagnostica con la historia clínica. El estudio se pide si se sospecha otro trastorno, como la apnea del sueño.",
+ "pearl": "El ronquido con pausas orienta a un trastorno respiratorio del sueño.",
+ "trap": "Pedir polisomnografía a todo paciente con insomnio.",
+ "cita": [
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, sección Introduction",
+   "texto": "best practice recommends objective sleep testing in patients with high suspicion of another sleep disorder"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insomnio de conciliación y basta la historia.",
+  "Correcta: sugiere apnea del sueño.",
+  "No: la ansiedad se evalúa en la consulta.",
+  "No: es despertar precoz y basta la historia."
+ ]
+},
+{
+ "id": "psq-c32",
+ "tipo": "conducta",
+ "topic": "Insomnio · cuándo combinar desde el inicio",
+ "difficulty": "avanzada",
+ "src": "aasm_ins26",
+ "vignette": "Operador de grúa de 38 años con insomnio crónico. Tiene pocos síntomas en el día, pero <span class='hy'>necesita aumentar pronto las horas de sueño</span> por su trabajo. Acepta la terapia. ¿Qué opción es razonable?",
+ "options": [
+  "Terapia de relajación sola",
+  "Higiene del sueño más valeriana",
+  "Terapia cognitivo-conductual más hipnótico",
+  "Hipnótico solo por tiempo indefinido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La combinación es razonable si se valora más aumentar temprano el tiempo total de sueño y menos la mejoría de los síntomas del día.",
+ "pearl": "Los oficios con riesgo de accidente son un ejemplo que da la guía.",
+ "trap": "Aplicar la preferencia por la terapia sola sin mirar lo que el paciente necesita.",
+ "cita": [
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, Recomendación 2, comentario",
+   "texto": "Patients who place higher value on increasing total sleep time early in the course of treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no busca aumentar pronto el sueño total.",
+  "No: ninguna de las dos se aconseja sola.",
+  "Correcta: responde a esa prioridad.",
+  "No: la combinación supera al fármaco solo."
+ ]
+},
+{
+ "id": "psq-c33",
+ "tipo": "conducta",
+ "topic": "Insomnio · terapia de un solo componente",
+ "difficulty": "dificil",
+ "src": "aasm_ins26",
+ "vignette": "Mujer de 49 años con insomnio crónico. En su municipio <span class='hy'>no hay terapia cognitivo-conductual completa</span> y no desea hipnóticos. ¿Qué intervención única tiene recomendación a favor?",
+ "options": [
+  "Control de estímulos",
+  "Higiene del sueño",
+  "Difenhidramina",
+  "Valeriana"
+ ],
+ "correct": 0,
+ "whyCorrect": "El control de estímulos, la restricción del sueño y la relajación tienen recomendación condicional a favor como terapia única.",
+ "pearl": "La higiene del sueño como único tratamiento tiene recomendación condicional en contra.",
+ "trap": "Entregar una hoja de higiene del sueño y dar por tratado el insomnio.",
+ "cita": [
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, sección Introduction",
+   "texto": "the single-component therapies stimulus control, sleep restriction therapy, and relaxation therapy"
+  },
+  {
+   "donde": "Guía AASM 2026 de tratamiento combinado del insomnio, sección Introduction",
+   "texto": "received a conditional recommendation against its use as a single-component treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sirve como componente único.",
+  "No: sola no se aconseja.",
+  "No: hay recomendación condicional en contra.",
+  "No: hay recomendación condicional en contra."
+ ]
+},
+{
+ "id": "psq-c34",
+ "tipo": "diagnostico",
+ "topic": "Personalidad límite · reconocimiento",
+ "difficulty": "residencia",
+ "src": "cns_tlp23",
+ "vignette": "Mujer de 23 años con <span class='hy'>cambios de ánimo que duran horas</span> tras peleas con su pareja. Tiene relaciones inestables, atracones, cortes repetidos en los brazos y dudas sobre quién es. Así ha sido desde la adolescencia. ¿Qué diagnóstico explica el cuadro?",
+ "options": [
+  "Trastorno bipolar tipo II",
+  "Trastorno límite de la personalidad",
+  "Trastorno depresivo mayor",
+  "Trastorno histriónico de la personalidad"
+ ],
+ "correct": 1,
+ "whyCorrect": "Reúne desregulación emocional, impulsividad e inestabilidad de la identidad y de las relaciones.",
+ "pearl": "Los cambios duran horas y dependen de lo que pasa con otras personas.",
+ "trap": "Llamar bipolaridad a cambios de ánimo de pocas horas.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, sección Introduction",
+   "texto": "emotion dysregulation (intense, rapidly changing emotions), impulsivity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hipomanía dura días, no horas.",
+  "Correcta: explica todo el patrón.",
+  "No: no explica la impulsividad ni la identidad inestable.",
+  "No: predomina la búsqueda de atención, no la autolesión."
+ ]
+},
+{
+ "id": "psq-c35",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · tratamiento de base",
+ "difficulty": "residencia",
+ "src": "cns_tlp23",
+ "vignette": "Hombre de 27 años con trastorno límite de la personalidad, <span class='hy'>sin otro trastorno mental</span>. Tiene impulsividad y peleas frecuentes. ¿Cuál es el tratamiento de base?",
+ "options": [
+  "Terapia dialéctica conductual",
+  "Quetiapina en dosis baja",
+  "Lamotrigina",
+  "Fluoxetina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La base es una psicoterapia específica. Ningún psicofármaco tiene aprobación para este trastorno.",
+ "pearl": "La terapia basada en la mentalización es otra opción con evidencia.",
+ "trap": "Formular un fármaco para cada síntoma y terminar en polifarmacia.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, Resumen",
+   "texto": "The prescription of medications should be considered only as an adjunct to BPD-specific psychotherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una psicoterapia con evidencia.",
+  "No: a lo sumo es un complemento.",
+  "No: un ensayo grande no mostró beneficio.",
+  "No: se usa mucho, pero con poca evidencia."
+ ]
+},
+{
+ "id": "psq-c36",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · tristeza de pocos días",
+ "difficulty": "dificil",
+ "src": "cns_tlp23",
+ "vignette": "Mujer de 25 años con trastorno límite de la personalidad en psicoterapia. Lleva <span class='hy'>2 días muy triste desde que discutió con su hermana</span> y se hizo cortes superficiales. No tiene plan suicida. ¿Qué haces?",
+ "options": [
+  "Iniciar sertralina",
+  "Iniciar valproato",
+  "Intervención psicoterapéutica de crisis",
+  "Agregar olanzapina a la terapia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es una microdepresión: breve, ligada a un conflicto y con autolesión. Suele responder a la intervención psicoterapéutica de crisis y poco a los antidepresivos.",
+ "pearl": "La duración ayuda a separarla de la depresión mayor.",
+ "trap": "Diagnosticar depresión mayor con dos días de síntomas.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, Tabla 1",
+   "texto": "Often respond to psychotherapeutic crisis interventions, but limited clinical response to antidepressants"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respuesta a antidepresivos es limitada.",
+  "No: no trata una crisis breve.",
+  "Correcta: es lo que suele resolverla.",
+  "No: suma un fármaco sin indicación."
+ ]
+},
+{
+ "id": "psq-c37",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · con depresión leve a moderada",
+ "difficulty": "dificil",
+ "src": "cns_tlp23",
+ "vignette": "Mujer de 30 años con trastorno límite de la personalidad. Presenta un <span class='hy'>episodio depresivo mayor moderado</span> de 4 semanas, sin riesgo suicida inminente. No recibe tratamiento. ¿Qué indicas primero?",
+ "options": [
+  "Venlafaxina en dosis crecientes",
+  "Escitalopram más quetiapina",
+  "Escitalopram en dosis usual",
+  "Psicoterapia específica del trastorno"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un episodio leve a moderado la primera línea es la psicoterapia específica. El antidepresivo se considera si el episodio es grave o no mejora.",
+ "pearl": "Tratar el trastorno de personalidad también favorece la remisión de la depresión.",
+ "trap": "Empezar por el fármaco en todo episodio depresivo.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, sección Comorbid Mood Disorders",
+   "texto": "the recommended first-line treatment for a patient with BPD with a mild–moderate MDD episode is BPD-specific psychotherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es segunda línea entre los antidepresivos.",
+  "No: es polifarmacia desde el inicio.",
+  "No: se deja para episodio grave o sin respuesta.",
+  "Correcta: es la primera línea en este grado."
+ ]
+},
+{
+ "id": "psq-c38",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · elección del antidepresivo",
+ "difficulty": "dificil",
+ "src": "cns_tlp23",
+ "vignette": "Hombre de 32 años con trastorno límite de la personalidad y depresión mayor grave. Ya está en psicoterapia y tuvo <span class='hy'>dos intoxicaciones voluntarias con fármacos</span>. ¿Qué antidepresivo eliges?",
+ "options": [
+  "Amitriptilina",
+  "Clomipramina",
+  "Sertralina",
+  "Tranilcipromina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se evita un fármaco peligroso en sobredosis. Los inhibidores de la recaptación de serotonina son la primera línea.",
+ "pearl": "Conviene suspender lo que no funcione y no acumular antidepresivos.",
+ "trap": "Formular un tricíclico a quien tiene riesgo de intoxicarse.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, sección Comorbid Mood Disorders",
+   "texto": "are not recommended due to the risk of overdose, lower tolerability profiles, and potential adverse reactions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un tricíclico, riesgoso en sobredosis.",
+  "No: es un tricíclico, riesgoso en sobredosis.",
+  "Correcta: es de primera línea y más segura.",
+  "No: es un inhibidor de la monoaminooxidasa."
+ ]
+},
+{
+ "id": "psq-c39",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · con ansiedad",
+ "difficulty": "dificil",
+ "src": "cns_tlp23",
+ "vignette": "Mujer de 28 años con trastorno límite de la personalidad y ansiedad generalizada que <span class='hy'>no cede con la psicoterapia</span>. Pide un fármaco. ¿Qué formulas junto con la terapia?",
+ "options": [
+  "Alprazolam",
+  "Venlafaxina",
+  "Clonazepam",
+  "Imipramina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los inhibidores de la recaptación de serotonina, o de serotonina y noradrenalina, son la primera línea farmacológica para la ansiedad.",
+ "pearl": "Las benzodiacepinas pueden causar adicción, desinhibición y más conducta suicida.",
+ "trap": "Formular una benzodiacepina porque alivia rápido.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, sección Comorbid Anxiety Disorders",
+   "texto": "All clinical guidelines advise against the use of benzodiazepines due to their addictive potential"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una benzodiacepina.",
+  "Correcta: tiene el grado más alto de recomendación.",
+  "No: es una benzodiacepina.",
+  "No: es un tricíclico, con más efectos adversos."
+ ]
+},
+{
+ "id": "psq-c40",
+ "tipo": "conducta",
+ "topic": "Personalidad límite · con trastorno por consumo de alcohol",
+ "difficulty": "avanzada",
+ "src": "cns_tlp23",
+ "vignette": "Hombre de 35 años con trastorno límite de la personalidad y trastorno por consumo de alcohol. Terminó la desintoxicación y está en psicoterapia. ¿Qué haces para <span class='hy'>prevenir recaídas</span>?",
+ "options": [
+  "Ofrecer naltrexona",
+  "Esperar a que remita el trastorno límite",
+  "Dar diazepam de mantenimiento",
+  "Dar quetiapina como primera opción"
+ ],
+ "correct": 0,
+ "whyCorrect": "Estos pacientes se benefician de los fármacos para el alcohol igual que quienes no tienen el trastorno límite. Se deben ofrecer.",
+ "pearl": "El acamprosato y el disulfiram son otras opciones.",
+ "trap": "Negar el tratamiento por el diagnóstico de personalidad.",
+ "cita": [
+  {
+   "donde": "CNS Drugs 2023, Borderline Personality Disorder, sección Comorbid Substance Use Disorders",
+   "texto": "which include disulfiram, naltrexone, and acamprosate for relapse prevention, should always be offered to these patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene el mismo beneficio que en otros pacientes.",
+  "No: retrasa un tratamiento útil.",
+  "No: conviene limitar los sedantes.",
+  "No: es un uso no aprobado, para considerar después."
+ ]
+},
+{
+ "id": "psq-c41",
+ "tipo": "diagnostico",
+ "topic": "Anorexia nerviosa · peso todavía normal",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 16 años que bajó del percentil 95 al 50 de peso en 7 meses. Ayuna, <span class='hy'>teme engordar y se ve gorda</span> pese a tener un peso normal para la edad. No tiene atracones ni purgas. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Bulimia nerviosa",
+  "Anorexia nerviosa atípica",
+  "Trastorno por atracón",
+  "Dieta sin trastorno"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cumple los criterios de anorexia, salvo el bajo peso. El riesgo por desnutrición es similar.",
+ "pearl": "La pérdida de peso en quien tenía obesidad suele felicitarse y no estudiarse.",
+ "trap": "Descartar un trastorno alimentario porque el índice de masa corporal es normal.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Definitions",
+   "texto": "loses a considerable amount of weight but nonetheless remains in a range considered healthy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan atracones y conductas para compensarlos.",
+  "Correcta: la pérdida es grande y el peso sigue en rango normal.",
+  "No: no hay atracones.",
+  "No: hay miedo a engordar y distorsión de la imagen."
+ ]
+},
+{
+ "id": "psq-c42",
+ "tipo": "diagnostico",
+ "topic": "Anorexia nerviosa · subtipo",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "Mujer de 17 años con bajo peso, miedo a engordar y distorsión de su imagen. En los últimos 3 meses <span class='hy'>se provoca el vómito cuatro veces por semana</span>. ¿Cómo la clasificas?",
+ "options": [
+  "Anorexia nerviosa restrictiva",
+  "Bulimia nerviosa",
+  "Anorexia nerviosa atípica",
+  "Anorexia nerviosa con purgas"
+ ],
+ "correct": 3,
+ "whyCorrect": "El subtipo se define por lo que hizo en los últimos 3 meses. El bajo peso separa este cuadro de la bulimia.",
+ "pearl": "Los callos en los nudillos y las glándulas salivales grandes orientan a purga grave.",
+ "trap": "Diagnosticar bulimia por el vómito sin mirar el peso.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, Recuadro 1",
+   "texto": "Binge-eating and purging type—during the past 3 mo has regularly engaged in binge eating or purging"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese subtipo no tiene purgas regulares.",
+  "No: en la bulimia no hay peso bajo.",
+  "No: en la atípica el peso está en rango normal.",
+  "Correcta: hay bajo peso y purgas regulares."
+ ]
+},
+{
+ "id": "psq-c43",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · criterio de hospitalización",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Cuatro adolescentes con anorexia nerviosa consultan el mismo día. Todas están alertas y tienen electrolitos normales. ¿A cuál <span class='hy'>hospitalizas</span>?",
+ "options": [
+  "Peso en 85 % de la meta",
+  "Presión arterial de 100/65 mm Hg",
+  "Frecuencia de 44 por minuto en el día",
+  "Temperatura de 36,2 °C"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una frecuencia menor de 50 por minuto en el día es indicación de hospitalizar.",
+ "pearl": "También lo son menos de 75 % del peso meta, presión menor de 90/60 mm Hg y temperatura menor de 35,6 °C.",
+ "trap": "Atribuir la bradicardia a que hace mucho ejercicio.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, Recuadro 2",
+   "texto": "Heart rate <50 BPM in the daytime or <45 BPM overnight"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el corte es menos de 75 %.",
+  "No: el corte es menos de 90/60 mm Hg.",
+  "Correcta: está por debajo de 50 en el día.",
+  "No: el corte es menos de 35,6 °C."
+ ]
+},
+{
+ "id": "psq-c44",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · tratamiento ambulatorio",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "Niña de 14 años con anorexia nerviosa, estable y <span class='hy'>sin criterios de hospitalización</span>. Vive con sus padres, que quieren ayudar. ¿Qué tratamiento propones?",
+ "options": [
+  "Terapia basada en la familia con renutrición",
+  "Fluoxetina con control mensual",
+  "Olanzapina como único tratamiento",
+  "Psicoterapia individual sin los padres"
+ ],
+ "correct": 0,
+ "whyCorrect": "La renutrición y la psicoterapia son la base. En adolescentes la terapia basada en la familia es la más eficaz.",
+ "pearl": "Al inicio los cuidadores supervisan 3 comidas y 3 refrigerios al día.",
+ "trap": "Dejar que la paciente maneje sola su alimentación desde el comienzo.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Outpatient treatment overview",
+   "texto": "The core components of treatment are renourishment and psychotherapy, with family-based therapy being the most effective treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: une las dos bases del tratamiento.",
+  "No: el antidepresivo ayuda poco con desnutrición.",
+  "No: es un complemento con evidencia en desarrollo.",
+  "No: deja por fuera a los cuidadores."
+ ]
+},
+{
+ "id": "psq-c45",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · antidepresivo",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 15 años con anorexia nerviosa y peso en 78 % de la meta. Desde que perdió peso está <span class='hy'>triste y ansiosa</span>. No tiene ideas suicidas y no tenía síntomas antes. ¿Qué haces con el ánimo?",
+ "options": [
+  "Iniciar fluoxetina ya",
+  "Renutrir y volver a evaluar",
+  "Iniciar bupropión ya",
+  "Iniciar alprazolam"
+ ],
+ "correct": 1,
+ "whyCorrect": "La desnutrición causa ansiedad, tristeza e irritabilidad. El antidepresivo da poco beneficio hasta que el cerebro se renutre.",
+ "pearl": "Se considera si hay una comorbilidad clara y el peso ya se acerca a la meta.",
+ "trap": "Formular un antidepresivo en la primera consulta.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Pharmacotherapy",
+   "texto": "Antidepressants confer limited benefit until the brain has been renourished"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: rinde poco con este peso.",
+  "Correcta: los síntomas pueden mejorar al recuperar peso.",
+  "No: es un antidepresivo y rinde poco con este peso.",
+  "No: no trata la causa."
+ ]
+},
+{
+ "id": "psq-c46",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · meta de peso",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 15 años con anorexia nerviosa. Creció por el <span class='hy'>percentil 75 de peso hasta los 13 años</span> y hoy está en el 20. ¿Cómo fijas la meta de peso?",
+ "options": [
+  "Percentil 50 para la edad",
+  "Peso que ella acepte",
+  "Su curva previa de crecimiento",
+  "Peso mínimo sin bradicardia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se proyecta el peso que tendría si hubiera seguido en su propia curva.",
+ "pearl": "El regreso de la menstruación también indica que se acerca a la meta.",
+ "trap": "Usar el percentil 50 como meta para todas las pacientes.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Initial assessment",
+   "texto": "using a patient’s prior growth curve to project weight as if they had continued to grow along their curve without weight loss"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: queda por debajo de lo que le corresponde.",
+  "No: la enfermedad distorsiona esa decisión.",
+  "Correcta: es la referencia propia de la paciente.",
+  "No: la estabilidad no equivale a recuperación."
+ ]
+},
+{
+ "id": "psq-c47",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · riesgo al renutrir",
+ "difficulty": "avanzada",
+ "src": "cfp_an23",
+ "vignette": "Niña de 13 años con anorexia nerviosa y peso en <span class='hy'>70 % de la meta</span>. Frecuencia de 58 por minuto, presión de 96/62 mm Hg y electrolitos normales. ¿Dónde inicias la renutrición?",
+ "options": [
+  "En casa con control semanal",
+  "En casa con control cada 2 semanas",
+  "En hospital de día sin laboratorio",
+  "Hospitalizada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con menos de 75 % del peso meta hay riesgo de síndrome de realimentación. Se renutre en el hospital.",
+ "pearl": "En el manejo ambulatorio los exámenes se repiten al menos cada mes al comienzo.",
+ "trap": "Tranquilizarse porque los electrolitos están normales antes de alimentar.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Monitoring",
+   "texto": "generally those with a higher degree of malnutrition at presentation (ie, <75% TGW), should be admitted for renourishment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo exige vigilancia en el hospital.",
+  "No: es un control muy espaciado para este riesgo.",
+  "No: se deben vigilar los electrolitos.",
+  "Correcta: está por debajo de 75 % de la meta."
+ ]
+},
+{
+ "id": "psq-c48",
+ "tipo": "datos",
+ "topic": "Anorexia nerviosa · tamizaje",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "En una consulta de adolescentes quieres aplicar un <span class='hy'>cuestionario corto de 5 preguntas</span> para detectar anorexia nerviosa. ¿Cuál usas?",
+ "options": [
+  "SCOFF",
+  "CRAFFT",
+  "PHQ-9",
+  "GAD-7"
+ ],
+ "correct": 0,
+ "whyCorrect": "El SCOFF tiene 5 preguntas y alta sensibilidad para anorexia nerviosa.",
+ "pearl": "Un resultado positivo obliga a preguntar por ingesta, peso, imagen corporal y purgas.",
+ "trap": "Usar una escala de ánimo para buscar un trastorno alimentario.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Screening for EDs in adolescents",
+   "texto": "The British 5-item SCOFF questionnaire is a commonly used screening tool with high sensitivity for AN"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el cuestionario para este fin.",
+  "No: detecta consumo de sustancias.",
+  "No: detecta depresión.",
+  "No: detecta ansiedad."
+ ]
 }
 ],
   "fichas": [],

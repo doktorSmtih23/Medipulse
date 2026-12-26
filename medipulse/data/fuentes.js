@@ -4,6 +4,14 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aa_vppb25", t:"Best practice assessment and management of benign paroxysmal positional vertigo in older adults (Cox H, Frith J)", r:"Age and Ageing, 2025;54(8):afaf225", y:2025, k:"guideline", u:"https://doi.org/10.1093/ageing/afaf225"},
+  {id:"cfp_an23", t:"Approach to anorexia nervosa and atypical anorexia nervosa in adolescents", r:"Canadian Family Physician, 2023;69(6):387-391", y:2023, k:"review", u:"https://doi.org/10.46747/cfp.6906387"},
+  {id:"annals_saos26", t:"In the Clinic: Obstructive Sleep Apnea (Donovan LM)", r:"Annals of Internal Medicine, 14 de julio de 2026", y:2026, k:"review", u:"https://doi.org/10.7326/ANNALS-26-02124"},
+  {id:"nejm_oma25", t:"Otitis Media in Young Children (Shaikh N)", r:"New England Journal of Medicine, 2025;392:1418-1426", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMcp2400531"},
+  {id:"cns_tlp23", t:"Pharmacological Management of Borderline Personality Disorder and Common Comorbidities", r:"CNS Drugs, 2023;37(6):489-497", y:2023, k:"review", u:"https://doi.org/10.1007/s40263-023-01015-6"},
+  {id:"jcm_dpp25", t:"Postpartum Depression Epidemiology, Risk Factors, Diagnosis, and Management", r:"Journal of Clinical Medicine, 2025;14(7):2418", y:2025, k:"review", u:"https://doi.org/10.3390/jcm14072418"},
+  {id:"aasm_ins26", t:"Combination treatment for chronic insomnia disorder in adults: an AASM clinical practice guideline", r:"Journal of Clinical Sleep Medicine, 2026;22(1)", y:2026, k:"guideline", u:"https://doi.org/10.1007/s44470-025-00038-8"},
+  {id:"ajg_lpr26", t:"The San Diego Consensus for Laryngopharyngeal Symptoms and Laryngopharyngeal Reflux Disease (Yadlapati R, et al.)", r:"American Journal of Gastroenterology, 2026;121(2):322-336", y:2026, k:"guideline", u:"https://doi.org/10.14309/ajg.0000000000003482"},
   {id:"dtsch_rfs23", t:"Refeeding Syndrome: Diagnostic Challenges (Heuft L, et al.)", r:"Deutsches Ärzteblatt International, 2023;120(7):107-114", y:2023, k:"review", u:"https://doi.org/10.3238/arztebl.m2022.0381"},
   {id:"esaic_ayuno26", t:"Preoperative fasting guidelines: a narrative review (De Meyer M, et al.)", r:"European Journal of Anaesthesiology and Intensive Care, 2026;5(4):e0120", y:2026, k:"review", u:"https://doi.org/10.1097/EA9.0000000000000120"},
   {id:"bap_cat23", t:"The diagnosis and treatment of catatonia: resumen de la guía de la British Association for Psychopharmacology", r:"Clinical Medicine, 2023;23(3):242-245", y:2023, k:"guideline", u:"https://doi.org/10.7861/clinmed.2023-0113"},

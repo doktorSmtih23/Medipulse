@@ -21812,6 +21812,347 @@ MP_CONTENIDO.agregar({
   "Correcta: la caída es del 40 %.",
   "No: moderado llega hasta el 30 %."
  ]
+},
+{
+ "id": "mi-c653",
+ "tipo": "datos",
+ "topic": "Neumología · Apnea obstructiva del sueño: puntaje STOP-BANG",
+ "difficulty": "residencia",
+ "src": "annals_saos26",
+ "vignette": "Hombre de 58 años en valoración preanestésica. Ronca fuerte y toma losartán. <span class='hy'>No tiene sueño en el día ni le han visto pausas</span>. IMC 31 kg/m², cuello de 38 cm. ¿Cuál es su puntaje STOP-BANG?",
+ "options": [
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "correct": 2,
+ "whyCorrect": "Suma ronquido, presión alta, edad mayor de 50 años y sexo masculino: 4 puntos. Desde 3 puntos hay riesgo alto.",
+ "pearl": "El IMC suma si pasa de 35 kg/m² y el cuello si pasa de 40 cm.",
+ "trap": "Sumar un punto por un IMC de 31 kg/m².",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, recuadro STOP and STOP-BANG",
+   "texto": "≥3 out of 8 questions in STOP-BANG indicates high risk for an apnea–hypopnea index >5 events/h"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan dos criterios por contar.",
+  "No: falta un criterio por contar.",
+  "Correcta: ronquido, presión, edad y sexo.",
+  "No: ni el IMC ni el cuello suman."
+ ]
+},
+{
+ "id": "mi-c654",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: estudio en un caso sin complicaciones",
+ "difficulty": "residencia",
+ "src": "annals_saos26",
+ "vignette": "Mujer de 49 años con obesidad, ronquido fuerte y sueño en el día. <span class='hy'>No tiene enfermedad cardiaca, pulmonar ni neuromuscular</span> y no toma opioides. ¿Qué estudio pides?",
+ "options": [
+  "Polisomnografía de noche completa",
+  "Prueba de apnea del sueño en casa",
+  "Oximetría nocturna sola",
+  "Prueba de latencias múltiples"
+ ],
+ "correct": 1,
+ "whyCorrect": "En casos sin complicaciones se prefiere la prueba en casa. Da resultados similares, cuesta menos y permite tratar antes.",
+ "pearl": "La puede pedir el médico general sin pasar por el especialista.",
+ "trap": "Remitir a todos al laboratorio de sueño y retrasar el tratamiento.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección Diagnosis, conclusión",
+   "texto": "HSAT is now the preferred diagnostic method for most patients with clinical suspicion of OSA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la referencia, pero aquí no hace falta.",
+  "Correcta: es el método preferido en este caso.",
+  "No: no mide el flujo de aire.",
+  "No: estudia narcolepsia."
+ ]
+},
+{
+ "id": "mi-c655",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: cuándo ir al laboratorio de sueño",
+ "difficulty": "dificil",
+ "src": "annals_saos26",
+ "vignette": "Hombre de 66 años con <span class='hy'>falla cardiaca y metadona por dolor crónico</span>. Su esposa nota pausas al dormir. Sospechas apnea central. ¿Qué estudio prefieres?",
+ "options": [
+  "Polisomnografía en laboratorio",
+  "Prueba de apnea del sueño en casa",
+  "Cuestionario de Berlín",
+  "Escala de Epworth"
+ ],
+ "correct": 0,
+ "whyCorrect": "La falla cardiaca y la alta probabilidad de apnea central son contraindicaciones relativas de la prueba en casa.",
+ "pearl": "Los opioides por largo tiempo pueden causar apnea central.",
+ "trap": "Pedir la prueba en casa a cualquier paciente que ronca.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección What is the role of in-laboratory sleep studies",
+   "texto": "high likelihood of central sleep apnea, are all relative contraindications for HSAT"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el estudio adecuado en este contexto.",
+  "No: hay poca evidencia en estas condiciones.",
+  "No: es de tamizaje y no diagnostica.",
+  "No: mide somnolencia y no diagnostica."
+ ]
+},
+{
+ "id": "mi-c656",
+ "tipo": "datos",
+ "topic": "Neumología · Apnea obstructiva del sueño: gravedad",
+ "difficulty": "residencia",
+ "src": "annals_saos26",
+ "vignette": "Mujer de 53 años con ronquido y somnolencia. El estudio informa un <span class='hy'>índice de apnea-hipopnea de 22 eventos por hora</span>. ¿Cómo clasificas la apnea?",
+ "options": [
+  "Índice normal",
+  "Apnea leve",
+  "Apnea grave",
+  "Apnea moderada"
+ ],
+ "correct": 3,
+ "whyCorrect": "El rango moderado va de 15 a 29,9 eventos por hora.",
+ "pearl": "Leve es de 5 a 14,9 y exige síntomas. Grave es desde 30.",
+ "trap": "Guiarse por la intensidad del ronquido.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección How is OSA diagnosed",
+   "texto": "ranges of 5 to 14.9, 15 to 29.9, and 30 or more events/h correspond to ratings of mild, moderate, and severe"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: normal es menos de 5.",
+  "No: leve llega hasta 14,9.",
+  "No: grave empieza en 30.",
+  "Correcta: 22 está entre 15 y 29,9."
+ ]
+},
+{
+ "id": "mi-c657",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: primera línea",
+ "difficulty": "residencia",
+ "src": "annals_saos26",
+ "vignette": "Conductor de bus de 47 años con apnea <span class='hy'>grave</span>. Casi se choca por quedarse dormido. IMC 33 kg/m². ¿Con qué inicias el tratamiento?",
+ "options": [
+  "Dispositivo de avance mandibular",
+  "Uvulopalatofaringoplastia",
+  "Presión positiva continua",
+  "Terapia posicional"
+ ],
+ "correct": 2,
+ "whyCorrect": "La presión positiva es la primera línea en la apnea moderada a grave y en conductores de alto riesgo. Actúa desde que se usa.",
+ "pearl": "El dispositivo mandibular tarda semanas a meses en ajustarse.",
+ "trap": "Empezar por una opción lenta en quien se duerme al volante.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección What is the role of continuous positive airway pressure therapy",
+   "texto": "PAP is considered the first-line treatment option for moderateto-severe OSA and OSA in highrisk drivers"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tarda en ajustarse y rinde menos en casos graves.",
+  "No: se reserva para quien no tolera lo anterior.",
+  "Correcta: es la primera línea y actúa pronto.",
+  "No: su beneficio sobre la somnolencia es modesto."
+ ]
+},
+{
+ "id": "mi-c658",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: no tolera la presión positiva",
+ "difficulty": "dificil",
+ "src": "annals_saos26",
+ "vignette": "Hombre de 44 años con apnea <span class='hy'>moderada</span>. Probó tres mascarillas y desensibilización, pero no tolera la presión positiva. Tiene buena dentadura y no tiene dolor mandibular. ¿Qué ofreces?",
+ "options": [
+  "Oxígeno nocturno por cánula",
+  "Dispositivo de avance mandibular",
+  "Traqueostomía",
+  "Modafinilo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dispositivo mandibular se considera en quien rechaza o no tolera la presión positiva. Requiere buena dentadura.",
+ "pearl": "Puede empeorar una enfermedad de la articulación temporomandibular.",
+ "trap": "Dar oxígeno para corregir la saturación y dejar la obstrucción igual.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección What is the role of mandibular advancement devices",
+   "texto": "MADs should be considered in patients who decline or cannot tolerate CPAP"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: corrige la saturación, no la obstrucción.",
+  "Correcta: es la alternativa indicada.",
+  "No: es para casos graves muy seleccionados.",
+  "No: es complemento si persiste el sueño con tratamiento."
+ ]
+},
+{
+ "id": "mi-c659",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: oxígeno",
+ "difficulty": "dificil",
+ "src": "annals_saos26",
+ "vignette": "Mujer de 60 años con apnea moderada y desaturaciones nocturnas hasta 82 %. No tiene enfermedad pulmonar. Un familiar propone <span class='hy'>solo oxígeno por cánula</span> al dormir. ¿Qué respondes?",
+ "options": [
+  "No se recomienda para tratar la apnea",
+  "Sirve si la saturación sube a más de 90 %",
+  "Es la primera línea si hay desaturación",
+  "Equivale a la presión positiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "El oxígeno corrige la desaturación, pero hay poca evidencia de que mejore síntomas, presión arterial o riesgo cardiovascular.",
+ "pearl": "Las benzodiacepinas y los opioides pueden empeorar la apnea.",
+ "trap": "Tratar el número de la saturación y no la vía aérea.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección What should patients know about the effects of medications and supplemental oxygen",
+   "texto": "supplemental oxygen should not be used to treat OSA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no trata la obstrucción.",
+  "No: subir la saturación no trata la apnea.",
+  "No: la primera línea es la presión positiva.",
+  "No: no mejora los síntomas de la misma forma."
+ ]
+},
+{
+ "id": "mi-c660",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: fármaco para el peso",
+ "difficulty": "avanzada",
+ "src": "annals_saos26",
+ "vignette": "Hombre de 50 años con apnea moderada e <span class='hy'>IMC 36 kg/m²</span>. Usa bien la presión positiva y hace dieta y ejercicio, sin bajar más de peso. ¿Qué fármaco para la obesidad tiene indicación aprobada por la FDA para la apnea?",
+ "options": [
+  "Orlistat",
+  "Liraglutida",
+  "Naltrexona con bupropión",
+  "Tirzepatida"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los ensayos la tirzepatida redujo el índice de apnea-hipopnea en 20 a 24 eventos por hora frente al placebo.",
+ "pearl": "Los fármacos para la obesidad se consideran desde un IMC de 27 kg/m² en estos pacientes.",
+ "trap": "Suponer que todos los fármacos para el peso tienen la misma evidencia en apnea.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección Antiobesity medications",
+   "texto": "Only tirzepatide has an FDA indication for OSA based on compelling RCT evidence"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene esa indicación.",
+  "No: mejoró menos y no tiene esa indicación.",
+  "No: no tiene esa indicación.",
+  "Correcta: es la única con esa indicación."
+ ]
+},
+{
+ "id": "mi-c661",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: sueño pese a buen tratamiento",
+ "difficulty": "avanzada",
+ "src": "annals_saos26",
+ "vignette": "Mujer de 52 años con apnea que usa la presión positiva 7 horas cada noche. Los datos del equipo muestran <span class='hy'>control adecuado y sin fugas</span>, pero sigue con somnolencia. Duerme suficiente y no toma sedantes. ¿Qué consideras?",
+ "options": [
+  "Subir la presión del equipo",
+  "Cambiar a presión binivel",
+  "Agregar modafinilo",
+  "Agregar oxígeno nocturno"
+ ],
+ "correct": 2,
+ "whyCorrect": "Entre 6 y 18 % sigue con somnolencia pese a buen tratamiento. Se descartan otras causas y se considera un fármaco que promueve la vigilia.",
+ "pearl": "El solriamfetol y el pitolisant son otras opciones.",
+ "trap": "Cambiar el equipo cuando los datos muestran que funciona.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección Persistent sleepiness",
+   "texto": "consider adjunctive treatment with a wake-promoting agent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la apnea ya está controlada.",
+  "No: de rutina no mejora los resultados.",
+  "Correcta: ya se descartaron otras causas.",
+  "No: el oxígeno no trata los síntomas."
+ ]
+},
+{
+ "id": "mi-c662",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: paciente hospitalizado",
+ "difficulty": "dificil",
+ "src": "annals_saos26",
+ "vignette": "Hombre de 63 años hospitalizado por celulitis. Usa <span class='hy'>presión positiva en casa por apnea grave</span>. Está alerta, sin vómito ni trauma facial. ¿Qué haces con el equipo?",
+ "options": [
+  "Suspenderlo durante la hospitalización",
+  "Mantener su uso en el hospital",
+  "Cambiarlo por cánula nasal",
+  "Repetir antes la polisomnografía"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere seguir con el tratamiento de la casa durante la hospitalización si no hay contraindicación.",
+ "pearl": "El riesgo de aspiración, el trauma facial y el neumoencéfalo son contraindicaciones.",
+ "trap": "Olvidar el equipo en casa y dar sedantes en la noche.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección How should OSA be treated when a patient is hospitalized",
+   "texto": "should use their home treatment (for example, CPAP or MAD) while hospitalized"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: lo deja sin tratamiento.",
+  "Correcta: no tiene contraindicaciones.",
+  "No: el oxígeno no reemplaza el equipo.",
+  "No: el diagnóstico ya está hecho."
+ ]
+},
+{
+ "id": "mi-c663",
+ "tipo": "conducta",
+ "topic": "Neumología · Apnea obstructiva del sueño: paciente sin síntomas",
+ "difficulty": "avanzada",
+ "src": "annals_saos26",
+ "vignette": "Mujer de 57 años con <span class='hy'>índice de apnea-hipopnea de 17 eventos por hora</span> en un estudio pedido por otra razón. No ronca, no tiene somnolencia ni hipertensión y no conduce. IMC 29 kg/m². ¿Qué propones?",
+ "options": [
+  "Diferir el equipo y manejar el peso",
+  "Iniciar presión positiva automática",
+  "Ordenar avance mandibular",
+  "Remitir a cirugía de vía aérea"
+ ],
+ "correct": 0,
+ "whyCorrect": "Falta evidencia sólida de que tratar la apnea sin síntomas mejore los resultados. Es razonable diferir la terapia específica y tratar el exceso de peso.",
+ "pearl": "La hipertensión refractaria es una excepción en la que sí puede haber beneficio.",
+ "trap": "Tratar el índice y no a la persona.",
+ "cita": [
+  {
+   "donde": "Annals of Internal Medicine 2026, Obstructive Sleep Apnea, sección What is the overall approach to managing OSA",
+   "texto": "it is reasonable to defer OSA-specific therapies among those without symptoms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el peso tiene beneficios propios.",
+  "No: se dirige a personas con síntomas.",
+  "No: también es una terapia específica para la apnea.",
+  "No: se reserva para quien no tolera otras opciones."
+ ]
 }
 ],
   "fichas": [

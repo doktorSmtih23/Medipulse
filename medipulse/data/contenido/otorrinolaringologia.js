@@ -833,6 +833,479 @@ MP_CONTENIDO.agregar({
   "Correcta: reduce la humedad.",
   "No: no hay indicación de profilaxis oral."
  ]
+},
+{
+ "id": "orl-c24",
+ "tipo": "datos",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: duración de los síntomas",
+ "difficulty": "residencia",
+ "src": "ajg_lpr26",
+ "vignette": "Mujer de 39 años con carraspeo y flema en la garganta tres veces por semana. Quieres saber si son <span class='hy'>síntomas laringofaríngeos crónicos</span>. ¿Desde qué duración lo son?",
+ "options": [
+  "2 semanas",
+  "4 semanas",
+  "8 semanas",
+  "24 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se consideran crónicos si llevan 8 semanas o más. También deben ser frecuentes: al menos dos veces por semana.",
+ "pearl": "Tos, cambio de voz, carraspeo, flema y dolor de garganta forman el grupo de síntomas.",
+ "trap": "Estudiar reflujo en un cuadro de pocos días.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Chronic refers to symptoms present for 8 weeks or more"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un cuadro agudo.",
+  "No: todavía no cumple la duración.",
+  "Correcta: es el umbral del consenso.",
+  "No: exige más tiempo del necesario."
+ ]
+},
+{
+ "id": "orl-c25",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: hallazgos en la laringoscopia",
+ "difficulty": "dificil",
+ "src": "ajg_lpr26",
+ "vignette": "Hombre de 44 años con carraspeo de 4 meses, sin pirosis. La laringoscopia muestra <span class='hy'>eritema y engrosamiento interaritenoideo</span>, sin masas. ¿Cómo interpretas el hallazgo?",
+ "options": [
+  "Confirma la enfermedad por reflujo",
+  "Es inespecífico y no la confirma",
+  "Descarta un origen por reflujo",
+  "Indica una lesión premaligna"
+ ],
+ "correct": 1,
+ "whyCorrect": "Estos cambios aparecen con otras causas de inflamación y también en personas sanas. Falta una prueba objetiva de reflujo.",
+ "pearl": "La laringoscopia sirve sobre todo para descartar otras causas, como el cáncer.",
+ "trap": "Diagnosticar reflujo porque la laringe está roja.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "LPRD cannot be diagnosed based on laryngoscopy findings alone"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hallazgo no es específico.",
+  "Correcta: exige evidencia objetiva de reflujo.",
+  "No: tampoco sirve para descartarlo.",
+  "No: es un cambio inflamatorio."
+ ]
+},
+{
+ "id": "orl-c26",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: ronquera sin lesión visible",
+ "difficulty": "dificil",
+ "src": "ajg_lpr26",
+ "vignette": "Profesora de 36 años con ronquera de 3 meses. La <span class='hy'>laringoscopia con luz blanca es normal</span>. No tiene pirosis. ¿Qué haces antes de atribuirla al reflujo?",
+ "options": [
+  "Omeprazol por 3 meses",
+  "Tomografía de cuello",
+  "pH-metría orofaríngea",
+  "Videoestroboscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si la luz blanca no explica la ronquera, la videoestroboscopia busca otras causas del cambio de voz.",
+ "pearl": "Evalúa la onda mucosa, la simetría y el cierre glótico.",
+ "trap": "Formular un inhibidor de bomba de protones sin buscar una lesión de la cuerda.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "When white-light laryngoscopy is unrevealing in patients with hoarseness, videostroboscopy should be performed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata sin haber buscado otra causa.",
+  "No: no evalúa la vibración de las cuerdas.",
+  "No: tiene poca especificidad.",
+  "Correcta: es el siguiente estudio."
+ ]
+},
+{
+ "id": "orl-c27",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: con pirosis",
+ "difficulty": "residencia",
+ "src": "ajg_lpr26",
+ "vignette": "Mujer de 47 años con tos y carraspeo de 5 meses, además de <span class='hy'>pirosis y regurgitación</span>. La laringoscopia no muestra otra causa. ¿Qué indicas?",
+ "options": [
+  "Omeprazol dos veces al día por 3 meses",
+  "Omeprazol una vez al día por 2 semanas",
+  "Funduplicatura laparoscópica",
+  "Gabapentina por 3 meses"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con síntomas esofágicos típicos se acepta una prueba terapéutica: inhibidor dos veces al día por 3 meses, más cambios de estilo de vida.",
+ "pearl": "Se puede agregar un alginato después de las comidas y al acostarse.",
+ "trap": "Usar una dosis o un tiempo insuficientes y declarar que no hubo respuesta.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "twice daily therapy for 3 months is sufficient to determine if there is a symptomatic response"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la prueba considerada suficiente.",
+  "No: es corta y con dosis baja para estos síntomas.",
+  "No: exige antes un diagnóstico objetivo.",
+  "No: se reserva para hipersensibilidad laríngea."
+ ]
+},
+{
+ "id": "orl-c28",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: síntomas aislados",
+ "difficulty": "dificil",
+ "src": "ajg_lpr26",
+ "vignette": "Hombre de 52 años con carraspeo y flema de 6 meses. <span class='hy'>No tiene pirosis, regurgitación ni dolor torácico</span>. La laringoscopia no muestra otra causa. ¿Qué sigue?",
+ "options": [
+  "Esomeprazol dos veces al día",
+  "Alginato cuatro veces al día",
+  "Estudio objetivo de reflujo",
+  "Repetir la laringoscopia"
+ ],
+ "correct": 2,
+ "whyCorrect": "En síntomas aislados la probabilidad de reflujo es baja. Se prefiere medirlo antes de dar tratamiento empírico.",
+ "pearl": "Las opciones son la pH-impedanciometría de 24 horas y el pH inalámbrico de 96 horas.",
+ "trap": "Dar meses de supresión ácida sin haber demostrado reflujo.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, sección Symptom Characterization",
+   "texto": "In patients with isolated LPS, esophageal evaluation is recommended instead of empiric medical trials"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la primera línea sin evidencia de reflujo.",
+  "No: también sería tratar sin diagnóstico.",
+  "Correcta: permite personalizar el manejo.",
+  "No: no demuestra reflujo."
+ ]
+},
+{
+ "id": "orl-c29",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: preparación del estudio",
+ "difficulty": "dificil",
+ "src": "ajg_lpr26",
+ "vignette": "Mujer de 50 años que toma omeprazol por carraspeo. <span class='hy'>Nunca se le ha demostrado reflujo</span>. Le pides pH inalámbrico de 96 horas. ¿Qué haces con el omeprazol?",
+ "options": [
+  "Doblar la dosis durante el estudio",
+  "Mantener la misma dosis",
+  "Cambiarlo por famotidina",
+  "Suspenderlo para el estudio"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si la enfermedad por reflujo no está demostrada, el monitoreo se hace sin supresión ácida.",
+ "pearl": "Así se mide la exposición ácida real del esófago.",
+ "trap": "Medir con el tratamiento puesto y dar por normal un resultado alterado por el fármaco.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "in patients with unproven GERD should be performed off acid suppression therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ocultaría la exposición ácida.",
+  "No: el fármaco altera el resultado.",
+  "No: también suprime el ácido.",
+  "Correcta: es la condición del estudio."
+ ]
+},
+{
+ "id": "orl-c30",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: monitoreo normal",
+ "difficulty": "avanzada",
+ "src": "ajg_lpr26",
+ "vignette": "Hombre de 41 años con carraspeo de un año, sin mejoría con supresión ácida. El pH inalámbrico muestra <span class='hy'>exposición ácida menor de 4 % en los 4 días</span>. No hay otra enfermedad laríngea. ¿Qué propones?",
+ "options": [
+  "Terapia de recalibración laríngea",
+  "Cambiar a otro inhibidor de bomba",
+  "Funduplicatura endoscópica",
+  "Agregar famotidina nocturna"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ese resultado predice poca respuesta a la supresión ácida. Se considera un trastorno de la interacción cerebro-laringe y se trata con terapia de voz especializada.",
+ "pearl": "Los neuromoduladores ayudan si los síntomas siguen después de la terapia.",
+ "trap": "Escalar el tratamiento antirreflujo cuando el estudio es normal.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Acid exposure time less than 4.0% on all four days of 96-hour wireless pH monitoring predicts low likelihood of symptom response"
+  },
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "should be considered for a disorder of brain-larynx interaction"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre la hipersensibilidad laríngea.",
+  "No: la exposición ácida es normal.",
+  "No: exige reflujo demostrado.",
+  "No: agrega otra supresión ácida sin beneficio esperado."
+ ]
+},
+{
+ "id": "orl-c31",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Reflujo laringofaríngeo: antes de la cirugía",
+ "difficulty": "avanzada",
+ "src": "ajg_lpr26",
+ "vignette": "Mujer de 45 años con tos y pirosis que mejoran a medias con omeprazol. <span class='hy'>Pide una funduplicatura</span>. La endoscopia muestra una hernia hiatal pequeña, sin esofagitis. ¿Qué requisito falta?",
+ "options": [
+  "Una laringoscopia con eritema",
+  "Un puntaje de síntomas alto",
+  "Una prueba de reflujo anormal",
+  "Una pH-metría orofaríngea"
+ ],
+ "correct": 2,
+ "whyCorrect": "Antes de un tratamiento invasivo hay que demostrar el reflujo. La hernia hiatal apoya el diagnóstico, pero no lo prueba.",
+ "pearl": "Una exposición ácida mayor de 6 % demuestra la enfermedad por reflujo.",
+ "trap": "Operar con base en los síntomas y en una hernia pequeña.",
+ "cita": [
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "LPRD diagnosis is required prior to invasive anti-reflux management"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese hallazgo es inespecífico.",
+  "No: los cuestionarios no son diagnósticos.",
+  "Correcta: confirma la exposición patológica.",
+  "No: tiene poca especificidad."
+ ]
+},
+{
+ "id": "orl-c32",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: caídas sin vértigo",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión de pie y la glucemia son normales. ¿Qué agregas a la evaluación?",
+ "options": [
+  "Tomografía de cráneo anual",
+  "Maniobras para vértigo posicional",
+  "Betahistina de prueba",
+  "Audiometría de control"
+ ],
+ "correct": 1,
+ "whyCorrect": "En adultos mayores el vértigo posicional puede verse solo como inestabilidad o caídas. Se recomienda buscarlo aunque no haya mareo.",
+ "pearl": "En clínicas de caídas se encontró en 39 %, y una cuarta parte no refería mareo.",
+ "trap": "Descartarlo porque la paciente no siente que todo gira.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 1",
+   "texto": "expert recommendation is BPPV assessment should occur for all older adults with history of falls"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el cuadro con examen normal.",
+  "Correcta: puede ser la causa sin vértigo típico.",
+  "No: no mejora esta enfermedad.",
+  "No: no evalúa los canales semicirculares."
+ ]
+},
+{
+ "id": "orl-c33",
+ "tipo": "datos",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: canal afectado",
+ "difficulty": "residencia",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 55 años con vértigo breve al acostarse. La maniobra de Dix-Hallpike es positiva. ¿Qué <span class='hy'>canal semicircular</span> se afecta con más frecuencia en esta enfermedad?",
+ "options": [
+  "Horizontal",
+  "Anterior",
+  "Varios a la vez",
+  "Posterior"
+ ],
+ "correct": 3,
+ "whyCorrect": "El canal posterior explica entre 80 y 90 % de los casos.",
+ "pearl": "El canal horizontal se busca con la prueba de giro en supino.",
+ "trap": "Buscar solo el canal posterior y perder los demás.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
+   "texto": "This is the most common form of BPPV, accounting for 80%–90% of cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el segundo en frecuencia.",
+  "No: es 1 a 2 % de los casos.",
+  "No: es 5 a 20 % de los casos.",
+  "Correcta: es el más frecuente."
+ ]
+},
+{
+ "id": "orl-c34",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: Dix-Hallpike negativo",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 61 años con vértigo de segundos al <span class='hy'>girarse en la cama hacia ambos lados</span>. Dix-Hallpike negativo a derecha e izquierda. No tiene signos neurológicos. ¿Qué maniobra haces?",
+ "options": [
+  "Prueba de giro en supino",
+  "Maniobra de Epley",
+  "Ejercicios de Brandt-Daroff",
+  "Maniobra de Semont"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prueba de giro en supino evalúa el canal horizontal. Se recomienda probar los dos canales en cada evaluación.",
+ "pearl": "El nistagmo horizontal puede ser geotrópico o apogeotrópico.",
+ "trap": "Descartar la enfermedad con un solo Dix-Hallpike negativo.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
+   "texto": "is typically assessed using the supine roll test"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: busca compromiso del canal horizontal.",
+  "No: es tratamiento para el canal posterior.",
+  "No: no diagnostican y tienen efecto limitado.",
+  "No: es tratamiento para el canal posterior."
+ ]
+},
+{
+ "id": "orl-c35",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: medicamentos",
+ "difficulty": "residencia",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 70 años con vértigo posicional del canal posterior confirmado. Le <span class='hy'>formularon betahistina y sigue igual</span> a las 3 semanas. No tiene limitación del cuello. ¿Qué haces?",
+ "options": [
+  "Doblar la dosis de betahistina",
+  "Cambiarla por cinarizina",
+  "Cambiarla por maniobra de Epley",
+  "Agregarle proclorperazina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ningún medicamento es eficaz para el vértigo posicional. El tratamiento es la maniobra de reposición.",
+ "pearl": "Los fármacos además aumentan el riesgo de efectos adversos.",
+ "trap": "Rotar supresores vestibulares sin hacer la maniobra.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
+   "texto": "There are no effective medications to treat BPPV"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: más dosis no la hace eficaz.",
+  "No: tampoco mejora los síntomas.",
+  "Correcta: mueve los cristales fuera del canal.",
+  "No: tampoco mejora los síntomas."
+ ]
+},
+{
+ "id": "orl-c36",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: después de la maniobra",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 74 años a quien acabas de hacer la maniobra de Epley. ¿Qué indicas <span class='hy'>justo después</span>?",
+ "options": [
+  "Usar collar cervical 48 horas",
+  "Sostenerla sentada 60 segundos",
+  "Dormir sentada 2 noches",
+  "Evitar giros del cuello 7 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hasta en 10 % de las maniobras aparece una sensación súbita de caída. Sostener a la paciente en el borde de la camilla evita que se caiga.",
+ "pearl": "Restringir los movimientos no mejora el resultado ni evita recurrencias.",
+ "trap": "Dejarla levantarse sola apenas termina la maniobra.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "the clinician(s) should support the patient on the bedside for 60 seconds following the manoeuvre"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "Head movement restrictions post-manoeuvre are not indicated as they do not improve treatment success"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la restricción no mejora el resultado.",
+  "Correcta: previene la caída por la crisis otolítica.",
+  "No: la restricción no mejora el resultado.",
+  "No: la restricción no mejora el resultado."
+ ]
+},
+{
+ "id": "orl-c37",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: falla repetida",
+ "difficulty": "avanzada",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 68 años con vértigo posicional. Ya recibió <span class='hy'>tres maniobras de reposición bien hechas</span> en varias semanas y sigue con síntomas. ¿Qué haces?",
+ "options": [
+  "Remitir a un especialista en vértigo",
+  "Ordenar ejercicios de Brandt-Daroff",
+  "Dar cinarizina por 3 meses",
+  "Esperar a que se resuelva solo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la tercera maniobra no funciona, hay que buscar variantes raras o una causa central.",
+ "pearl": "La reevaluación se hace dentro de las 4 semanas del tratamiento.",
+ "trap": "Repetir la misma maniobra sin dudar del diagnóstico.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 10",
+   "texto": "If a third repeat repositioning manoeuvre is not effective, refer to a specialist in BPPV management"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite buscar otra variante u otra causa.",
+  "No: tienen efecto limitado y no se aconsejan.",
+  "No: no hay fármacos eficaces.",
+  "No: retrasa el diagnóstico de otra causa."
+ ]
+},
+{
+ "id": "orl-c38",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: paciente con cifosis",
+ "difficulty": "avanzada",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 82 años con vértigo posicional. Tiene <span class='hy'>cifosis marcada y se ahoga al acostarse boca arriba</span>. ¿Qué prueba prefieres para el canal posterior?",
+ "options": [
+  "Dix-Hallpike habitual",
+  "Prueba de giro en supino",
+  "Prueba de cabeza colgante profunda",
+  "Prueba de decúbito lateral"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prueba de decúbito lateral no exige extender el cuello ni la espalda y es sensible para el canal posterior.",
+ "pearl": "Si es positiva, la maniobra de Semont es una alternativa a la de Epley.",
+ "trap": "Renunciar al diagnóstico porque no tolera el Dix-Hallpike.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 6",
+   "texto": "The side lying test avoids these difficulties and has been found to be a sensitive test for anterior and posterior canals"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige extensión del cuello y posición supina.",
+  "No: evalúa el canal horizontal y es en supino.",
+  "No: exige más extensión del cuello.",
+  "Correcta: evita la extensión y el decúbito supino."
+ ]
 }
 ],
   "fichas": [],
