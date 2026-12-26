@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aaos_iso22", t:"Prevention of Surgical Site Infections After Major Extremity Trauma: Evidence-Based Clinical Practice Guideline", r:"American Academy of Orthopaedic Surgeons (AAOS)", y:2022, k:"guideline", u:"https://www.aaos.org/SSItraumacpg"},
   {id:"nejm_tls25", t:"Tumor Lysis Syndrome (Bociek RG, Lunning M)", r:"New England Journal of Medicine, 2025;393:1104-1116", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2300923"},
   {id:"jama_hodgkin26", t:"Classic Hodgkin Lymphoma: A Review (Patel KK, Moskowitz AJ)", r:"JAMA, publicado en línea el 3 de agosto de 2026", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.13402"},
   {id:"nrdp_cushing25", t:"Cushing syndrome (Primer, Nieman LK et al.)", r:"Nature Reviews Disease Primers, 2025;11:4", y:2025, k:"article", u:"https://doi.org/10.1038/s41572-024-00588-w"},

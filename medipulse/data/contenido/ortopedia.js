@@ -1302,8 +1302,284 @@ MP_CONTENIDO.agregar({
         "No: una brecha mayor de 2 cm sí cambia la conducta, favoreciendo el injerto sobre la reparación directa.",
         "No: el injerto de nervio es precisamente la conducta indicada cuando la brecha supera los 2 cm bajo tensión."
       ]
-    }
-  ],
+    },
+{
+ "id": "ort-c38",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: irrigación",
+ "difficulty": "residencia",
+ "src": "aaos_iso22",
+ "vignette": "Hombre de 31 años con <span class='hy'>fractura abierta de tibia</span> tras caer de una moto; la herida mide 4 cm y tiene tierra. Ya recibió antibiótico IV y toxoide tetánico. En quirófano, ¿con qué solución irrigas la herida?",
+ "options": [
+  "Solución salina con jabón de Castilla",
+  "Solución salina con bacitracina",
+  "Solución salina sin aditivos",
+  "Solución salina con yodopovidona"
+ ],
+ "correct": 2,
+ "whyCorrect": "La irrigación se hace con solución salina sin aditivos. Los aditivos como el jabón y los antibióticos ayudan poco y pueden hacer daño.",
+ "pearl": "La presión de irrigación (muy baja, baja o alta) no cambia los desenlaces; la muy baja además cuesta menos.",
+ "trap": "Agregar jabón o antibiótico porque la herida está sucia.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Initial Wound Management – Irrigation",
+   "texto": "Irrigation with saline (without additives) is recommended for management of open wounds in major extremity trauma."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Irrigation and Fixation, Rationale",
+   "texto": "there is little help and potential harm to additives such as soap and antibiotics. Saline alone is sufficient for initial irrigation of these wounds."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el jabón aporta poco y puede hacer daño.",
+  "No: agregar antibiótico a la solución aporta poco y puede hacer daño.",
+  "Correcta: la solución salina sola es suficiente.",
+  "No: se recomienda solución salina sin ningún aditivo."
+ ]
+},
+{
+ "id": "ort-c39",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: antibiótico en Gustilo III",
+ "difficulty": "dificil",
+ "src": "aaos_iso22",
+ "vignette": "Mujer de 35 años atropellada, con fractura abierta de tibia, <span class='hy'>herida de 14 cm y daño extenso de tejidos blandos (Gustilo IIIA)</span>. No tiene alergias. ¿Qué profilaxis antibiótica sistémica prefieres?",
+ "options": [
+  "Cefazolina sola",
+  "Cefazolina más vancomicina",
+  "Clindamicina sola",
+  "Piperacilina-tazobactam"
+ ],
+ "correct": 3,
+ "whyCorrect": "La cefazolina o la clindamicina sirven en la mayoría de los traumas mayores de extremidades. En la Gustilo III, y quizá en la II, se prefiere agregar cubrimiento para gramnegativos, y la guía señala piperacilina-tazobactam.",
+ "pearl": "Agregar vancomicina o gentamicina a la cefazolina no parece ayudar.",
+ "trap": "Dar la misma cefazolina sola de una fractura Gustilo I.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Perioperative and Postoperative Antibiotics – Systemic",
+   "texto": "antibiotic prophylaxis with systemic cefazolin or clindamycin be administered, except for Type III (and possibly Type II) open fractures, for which additional Gram-negative coverage is preferred."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Antibiotics – Systemic and Local, Rationale",
+   "texto": "for Type III fractures, piperacillin-tazobactam is preferred. The addition of gentamicin or vancomycin to cefazolin does not appear to be helpful."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en la Gustilo III se prefiere cubrir también gramnegativos.",
+  "No: agregar vancomicina a la cefazolina no parece ayudar y no cubre gramnegativos.",
+  "No: la clindamicina no cubre gramnegativos aerobios.",
+  "Correcta: en la Gustilo III se prefiere por su cubrimiento de gramnegativos."
+ ]
+},
+{
+ "id": "ort-c40",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: duración de la profilaxis",
+ "difficulty": "residencia",
+ "src": "aaos_iso22",
+ "vignette": "Hombre de 24 años con <span class='hy'>fractura abierta de radio Gustilo I</span>, herida de 0,5 cm. Se hizo desbridamiento, fijación y cierre sin complicaciones. Recibe cefazolina. ¿Cuánto tiempo la mantienes?",
+ "options": [
+  "Hasta retirar los puntos de la herida",
+  "Cinco días por vía intravenosa",
+  "Un día y luego se suspende",
+  "Un día y luego cefalexina oral una semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "En las fracturas cerradas y en las abiertas de bajo grado no hace falta prolongar la profilaxis más de un día. La excepción es la Gustilo III y quizá la II.",
+ "pearl": "En fracturas abiertas, dar 2 a 3, 4 a 5 o más de 5 días de antibiótico no bajó el riesgo de infección frente a un solo día.",
+ "trap": "Prolongar el antibiótico hasta que la herida cicatrice.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Antibiotics – Systemic and Local, Rationale",
+   "texto": "In closed and open fractures (except Type III and possibly Type II open fractures), there is no need to continue antibiotic prophylaxis longer than a day."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mantenerlo hasta retirar puntos no reduce la infección.",
+  "No: más de un día no aporta en una fractura Gustilo I.",
+  "Correcta: en la Gustilo I basta con un día de profilaxis.",
+  "No: completar con antibiótico oral no es necesario."
+ ]
+},
+{
+ "id": "ort-c41",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: momento del desbridamiento",
+ "difficulty": "dificil",
+ "src": "aaos_iso22",
+ "vignette": "Hombre de 40 años atendido en un hospital rural sin ortopedista, <span class='hy'>7 horas después</span> de una fractura abierta de tibia Gustilo II. Ya recibió antibiótico IV y tétanos; los pulsos y la sensibilidad son normales. El hospital de referencia está a 3 horas. ¿Qué haces con el desbridamiento?",
+ "options": [
+  "Hacerlo ya en urgencias, porque pasó el límite de 6 horas",
+  "Remitirlo para desbridarlo en quirófano antes de 24 horas",
+  "Remitirlo y programarlo a las 72 horas, al bajar el edema",
+  "Remitirlo y desbridar solo si aparecen signos de infección"
+ ],
+ "correct": 1,
+ "whyCorrect": "El desbridamiento se hace en quirófano tan pronto como sea razonable e idealmente antes de 24 horas del trauma. La regla de las 6 horas no tiene respaldo firme: unas horas más pueden servir para operar con equipo y recursos adecuados.",
+ "pearl": "Lo que no se puede demorar es el antibiótico: la entrega temprana baja el riesgo de infección profunda.",
+ "trap": "Desbridar sin condiciones adecuadas por cumplir la regla de las 6 horas.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Surgery Timing",
+   "texto": "It is suggested that patients with open fractures are brought to the OR for debridement and irrigation as soon as reasonable, and ideally before 24 hours post injury."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Initial Antibiotics",
+   "texto": "Early delivery of antibiotics is suggested to lower the risk of deep infection in the setting of open fracture in major extremity trauma."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la regla de las 6 horas no tiene respaldo firme y el desbridamiento se hace en quirófano.",
+  "Correcta: tan pronto como sea razonable, idealmente antes de 24 horas.",
+  "No: 72 horas supera el límite ideal de 24 horas.",
+  "No: toda fractura abierta se desbrida; no se espera a que se infecte."
+ ]
+},
+{
+ "id": "ort-c42",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: cobertura de la herida",
+ "difficulty": "dificil",
+ "src": "aaos_iso22",
+ "vignette": "Mujer de 29 años con <span class='hy'>fractura abierta de tibia Gustilo IIIB</span>, desbridada y con fijador externo. El hueso está expuesto y necesita un colgajo. Está estable y la herida se ve limpia. ¿Cuándo programas la cobertura definitiva?",
+ "options": [
+  "A las 3 semanas, tras terapia de presión negativa",
+  "Cuando el injerto óseo ya esté consolidado",
+  "Antes de 7 días desde el trauma",
+  "Entre los días 10 y 14, si el cultivo es negativo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se sugiere cubrir la herida antes de 7 días desde el trauma. La cobertura temprana muy probablemente reduce la infección profunda, la estancia y el número de cirugías.",
+ "pearl": "Esos días sirven para estabilizar al paciente, remitirlo y planear el colgajo con cirugía plástica.",
+ "trap": "Prolongar la presión negativa y retrasar el colgajo.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Wound Coverage",
+   "texto": "Wound coverage fewer than 7 days from injury date is suggested."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Wound Coverage, Acceptability",
+   "texto": "Early wound coverage is preferable, and within 7 days appears to strike a reasonable balance between clinical urgency and practicality."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esperar 3 semanas deja el hueso expuesto y aumenta el riesgo de infección.",
+  "No: la cobertura es temprana y no espera la consolidación.",
+  "Correcta: la cobertura se sugiere antes de 7 días.",
+  "No: supera el límite de 7 días sugerido."
+ ]
+},
+{
+ "id": "ort-c43",
+ "tipo": "datos",
+ "topic": "Traumatología · Fractura abierta: presión negativa",
+ "difficulty": "avanzada",
+ "src": "aaos_iso22",
+ "vignette": "En el servicio discuten si usar <span class='hy'>terapia de presión negativa en las fracturas abiertas ya fijadas</span>, en lugar de apósitos sellados. ¿Qué muestra la evidencia de mejor calidad sobre ese uso?",
+ "options": [
+  "Reduce la infección profunda, pero no las amputaciones",
+  "Reduce las amputaciones, pero no la infección profunda",
+  "Mejora la discapacidad a los 12 meses",
+  "No reduce complicaciones de la herida ni amputaciones"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras fijar una fractura abierta, la presión negativa no ofrece ventaja frente a los apósitos sellados: no disminuye las complicaciones de la herida ni las amputaciones, y cuesta más.",
+ "pearl": "En fracturas cerradas ya fijadas sí puede reducir las reintervenciones y la infección, sobre todo en incisiones de alto riesgo como pilón, platillo tibial o calcáneo.",
+ "trap": "Extrapolar a la fractura abierta el beneficio visto en incisiones cerradas de alto riesgo.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Negative Pressure Wound Therapy – Open and Closed Fractures",
+   "texto": "after open fracture fixation, negative pressure wound therapy does not appear to offer an advantage when compared to sealed dressings as it does not decrease wound complications or amputations."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Negative Pressure Wound Therapy, Rationale",
+   "texto": "The use of NPWT did not improve patient self-rated disability at 12 months, and rates of deep infection were not reduced with NPWT compared to standard dressings."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los ensayos grandes no mostraron menos infección profunda.",
+  "No: tampoco disminuye las amputaciones.",
+  "No: no mejoró la discapacidad a los 12 meses.",
+  "Correcta: no ofrece ventaja frente a los apósitos sellados."
+ ]
+},
+{
+ "id": "ort-c44",
+ "tipo": "conducta",
+ "topic": "Traumatología · Fractura abierta: cierre primario",
+ "difficulty": "dificil",
+ "src": "aaos_iso22",
+ "vignette": "Hombre de 27 años con fractura abierta de tibia Gustilo II. Tras un <span class='hy'>desbridamiento completo en quirófano</span>, la herida de 5 cm queda <span class='hy'>limpia, con bordes viables y sin tensión</span>. La fractura quedó fijada. ¿Qué haces con la herida?",
+ "options": [
+  "Dejarla abierta y cerrarla a los 5 días",
+  "Dejarla abierta hasta tener el cultivo",
+  "Cubrirla con un injerto de piel al tercer día",
+  "Cerrarla en esa misma cirugía"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si es posible cerrar y no hay contaminación evidente, se recomienda cerrar la herida abierta. Tras un desbridamiento completo por un cirujano con experiencia, el cierre primario es seguro y se asocia con menos infección profunda.",
+ "pearl": "En una cohorte de fracturas Gustilo I a IIIA, el cierre primario diferido tuvo más de 4 veces la infección del cierre inmediato.",
+ "trap": "Dejar abierta por norma toda fractura abierta, aunque la herida haya quedado limpia.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Open Wound Closure",
+   "texto": "Closing an open wound when it is feasible, without any gross contamination is recommended."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Open Wound Closure, Rationale",
+   "texto": "the rate of infection was more than four times higher in those managed with delayed primary closure compared to those closed immediately."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cierre diferido se asoció con más infección que el inmediato.",
+  "No: el cierre depende de que la herida esté limpia tras desbridar, no del cultivo.",
+  "No: los bordes cierran sin tensión; no requiere injerto.",
+  "Correcta: herida limpia y sin tensión tras desbridar: se cierra."
+ ]
+},
+{
+ "id": "ort-c45",
+ "tipo": "datos",
+ "topic": "Traumatología · Vancomicina local en fractura de platillo tibial",
+ "difficulty": "avanzada",
+ "src": "aaos_iso22",
+ "vignette": "Hombre de 45 años que será operado de una <span class='hy'>fractura de platillo tibial</span> de alto riesgo de infección. El cirujano piensa aplicar <span class='hy'>vancomicina en polvo en la herida</span> antes de cerrar. ¿Qué efecto demostró esa medida?",
+ "options": [
+  "Menos infección profunda por gramnegativos",
+  "Menos infección profunda por grampositivos",
+  "Menos infección por ambos grupos de gérmenes",
+  "Menos infección superficial, pero no profunda"
+ ],
+ "correct": 1,
+ "whyCorrect": "En un ensayo clínico en fracturas de platillo tibial o pilón, la vancomicina en polvo bajó la probabilidad de infección profunda. El efecto se debió a los grampositivos, no a los gramnegativos.",
+ "pearl": "Los antibióticos locales (vancomicina en polvo, perlas con tobramicina, clavos con gentamicina) pueden ser útiles, pero no reemplazan la profilaxis sistémica.",
+ "trap": "Suponer que la vancomicina local también protege de los gramnegativos.",
+ "cita": [
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Antibiotics – Systemic and Local, Rationale",
+   "texto": "The probability of deep infection was lower in the vancomycin powder than the control group with the effect of vancomycin powder attributed to its reduction against Gram-positive but not Gram-negative infections."
+  },
+  {
+   "donde": "AAOS, Prevention of Surgical Site Infections After Major Extremity Trauma, Perioperative and Postoperative Antibiotics – Local",
+   "texto": "local antibiotic prophylactic strategies, such as vancomycin powder, tobramycin- impregnated beads, or gentamicin-covered nails, may be beneficial."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hubo efecto sobre los gramnegativos.",
+  "Correcta: el beneficio se debió a los grampositivos.",
+  "No: el efecto fue solo sobre los grampositivos.",
+  "No: lo que disminuyó fue la infección profunda."
+ ]
+}
+],
   "fichas": [
     {
       "id": "ort-f01",
