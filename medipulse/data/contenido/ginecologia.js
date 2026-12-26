@@ -5179,6 +5179,863 @@ MP_CONTENIDO.agregar({
   "No: no es el esquema dirigido para este germen.",
   "Correcta: cubre el germen y frena la toxina."
  ]
+},
+{
+ "id": "gin-c153",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: antihipertensivo en asma",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 35 semanas con preeclampsia grave y <span class='hy'>asma persistente</span>. PA 172/114 mmHg confirmada a los 15 minutos, FC 88 lpm. Tolera la vía oral. Ya recibe sulfato de magnesio. ¿Qué antihipertensivo eliges para la crisis?",
+ "options": [
+  "Labetalol IV",
+  "Alfametildopa oral",
+  "Nifedipino oral",
+  "Nitroprusiato IV"
+ ],
+ "correct": 2,
+ "whyCorrect": "Labetalol, hidralazina y nifedipino son la primera línea en la crisis hipertensiva del embarazo. El asma contraindica el labetalol, por lo que el nifedipino oral es una buena opción.",
+ "pearl": "El nifedipino no se da por vía sublingual: puede causar hipotensión grave.",
+ "trap": "Usar labetalol por costumbre sin preguntar por asma, bradicardia o falla cardíaca.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 12",
+   "texto": "Los antihipertensivos que más se usan como primera línea de atención son el labetalol, la hidralazina y la nifedipina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3",
+   "texto": "insuﬁciencia cardíaca congestiva, bradicardia materna <60 latidos/minuto y asma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicado en asma.",
+  "No: no es de primera línea para la crisis aguda.",
+  "Correcta: es de primera línea y no tiene ese riesgo.",
+  "No: es el último recurso, porque puede ser tóxico para el feto."
+ ]
+},
+{
+ "id": "gin-c154",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: convulsión durante la infusión de magnesio",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 32 semanas con eclampsia. Recibió 4 g de sulfato de magnesio y sigue con 1 g/hora. A los 40 minutos <span class='hy'>convulsiona otra vez</span>. Ya está en decúbito lateral y con oxígeno. Reflejos presentes, creatinina normal. ¿Qué administras?",
+ "options": [
+  "Sulfato de magnesio, 2 g IV en 5 minutos",
+  "Sulfato de magnesio, 6 g IV en 20 minutos",
+  "Fenitoína IV en dosis de carga",
+  "Diazepam IV"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la convulsión reaparece en una paciente que ya recibe magnesio, se da un bolo adicional de 2 g en 5 minutos.",
+ "pearl": "Si convulsiona después de un segundo bolo de 2 g, se maneja como estado convulsivo.",
+ "trap": "Cambiar a una benzodiacepina o a fenitoína: son menos eficaces en la eclampsia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, figura 3",
+   "texto": "Si ya recibe sulfato de magnesio, administre bolo: 2 g IV (pasar en 5 minutos)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la dosis para la recurrencia.",
+  "No: es la carga de quien aún no ha recibido magnesio.",
+  "No: es menos eficaz que el magnesio en la eclampsia.",
+  "No: es menos eficaz que el magnesio en la eclampsia."
+ ]
+},
+{
+ "id": "gin-c155",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: intoxicación por magnesio",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Puérpera de 12 horas con preeclampsia grave e infusión de sulfato de magnesio a 2 g/hora. Está somnolienta, <span class='hy'>sin reflejo patelar, FR 9 rpm</span> y con diuresis escasa. Ya le das soporte con oxígeno. ¿Qué haces?",
+ "options": [
+  "Medir magnesio y esperar el resultado",
+  "Suspender la infusión y dar gluconato de calcio IV",
+  "Bajar la infusión a 1 g/hora y dar furosemida",
+  "Suspender la infusión y dar naloxona IV"
+ ],
+ "correct": 1,
+ "whyCorrect": "La pérdida del reflejo patelar, la depresión respiratoria y la oliguria indican toxicidad. Se suspende el magnesio y se da una ampolla de gluconato de calcio al 10 % en 3 a 10 minutos.",
+ "pearl": "El orden habitual es: arreflexia, depresión respiratoria y paro cardíaco.",
+ "trap": "Esperar el nivel de magnesio cuando la clínica ya es clara.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 12",
+   "texto": "además de suspender la infusión se debe aplicar una ampolla de gluconato de calcio al 10 % en 3-10 minutos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diagnóstico es clínico y no da espera.",
+  "Correcta: retira el magnesio y antagoniza su efecto.",
+  "No: hay que suspender la infusión.",
+  "No: no hay exposición a opioides y no revierte el magnesio."
+ ]
+},
+{
+ "id": "gin-c156",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: magnesio con creatinina elevada",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 33 semanas con preeclampsia grave. <span class='hy'>Creatinina 1,7 mg/dL</span>, diuresis de 40 mL/hora y reflejos normales. No ha recibido magnesio. La dosis habitual de tu hospital es 4 g de carga y 2 g/hora de mantenimiento. ¿Cómo la ajustas?",
+ "options": [
+  "Carga de 2 g y mantenimiento de 2 g/hora",
+  "Carga de 2 g y mantenimiento de 1 g/hora",
+  "Carga de 4 g y mantenimiento de 1 g/hora",
+  "Carga de 4 g y mantenimiento de 2 g/hora"
+ ],
+ "correct": 2,
+ "whyCorrect": "La falla renal no contraindica la carga completa. Si la creatinina pasa de 1,3 mg/dL, la infusión se reduce a la mitad.",
+ "pearl": "Si hay anuria, no se continúa la infusión.",
+ "trap": "Reducir la carga: retrasa el nivel terapéutico sin evitar la acumulación.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 12",
+   "texto": "Si la creatinina se encuentra por encima de 1,3 mg/dL, la dosis de infusión se debe disminuir a la mitad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reduce la carga y deja alta la infusión.",
+  "No: la carga no se reduce.",
+  "Correcta: carga completa y mitad de la infusión.",
+  "No: con esa creatinina el magnesio se acumula."
+ ]
+},
+{
+ "id": "gin-c157",
+ "tipo": "datos",
+ "topic": "Obstetricia · Preeclampsia: meta de presión en la crisis",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 36 semanas con <span class='hy'>PA 178/116 mmHg</span> y cefalea. Inicias labetalol IV. Quieres bajar la presión sin afectar la autorregulación cerebral. ¿Qué meta de presión buscas?",
+ "options": [
+  "110 a 120 / 70 a 75 mmHg",
+  "120 a 130 / 75 a 80 mmHg",
+  "135 a 140 / 85 a 90 mmHg",
+  "150 a 160 / 95 a 105 mmHg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta es una sistólica de 135 a 140 y una diastólica de 85 a 90 mmHg. El antihipertensivo se inicia en los primeros 15 minutos.",
+ "pearl": "La sistólica mayor de 160 mmHg es un factor de riesgo mayor de accidente cerebrovascular.",
+ "trap": "Buscar una presión normal lo antes posible.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 12",
+   "texto": "en busca de metas de presión sistólica entre 135 a 140 y diastólicas entre 85 a 90 mmHg"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un descenso excesivo.",
+  "No: queda por debajo de la meta.",
+  "Correcta: protege el cerebro sin bajar demasiado.",
+  "No: sigue siendo muy alta."
+ ]
+},
+{
+ "id": "gin-c158",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: crisis con edema pulmonar",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 34 semanas con PA 186/118 mmHg, <span class='hy'>disnea súbita, estertores en ambos campos y SpO₂ 86 %</span>. Está alerta, sin cefalea ni alteraciones visuales. Ya recibe oxígeno y magnesio. ¿Qué vasodilatador IV se ajusta mejor a este cuadro?",
+ "options": [
+  "Labetalol",
+  "Hidralazina",
+  "Nitroprusiato",
+  "Nitroglicerina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La nitroglicerina es una buena opción cuando la hipertensión se acompaña de edema pulmonar. Se inicia a 5 mcg/min y se titula.",
+ "pearl": "Está contraindicada en la encefalopatía hipertensiva, porque puede aumentar la presión intracraneal.",
+ "trap": "Usar labetalol cuando puede haber falla cardíaca.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 3",
+   "texto": "Es una buena opción de tratamiento para la hipertensión asociada a edema pulmonar"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicado en la falla cardíaca congestiva.",
+  "No: causa taquicardia y se evita en la cardiopatía.",
+  "No: se reserva para cuando fracasan los demás.",
+  "Correcta: baja la presión y alivia la congestión."
+ ]
+},
+{
+ "id": "gin-c159",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Preeclampsia: finalización a término",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Gestante de <span class='hy'>37 semanas y 2 días</span> con preeclampsia sin criterios de gravedad. PA 146/92 mmHg, asintomática, exámenes normales y monitoreo fetal tranquilizador. El feto está en cefálica. ¿Qué conducta tomas?",
+ "options": [
+  "Control en 1 semana y parto a las 39 semanas",
+  "Terminar el embarazo ahora",
+  "Labetalol oral y parto a las 40 semanas",
+  "Corticosteroide y parto en 48 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Desde las 37 semanas se termina el embarazo, aunque no haya complicaciones. Así baja el riesgo materno sin aumentar el del recién nacido.",
+ "pearl": "La preeclampsia por sí sola no obliga a hacer cesárea: la vía depende de las condiciones obstétricas.",
+ "trap": "Seguir esperando porque la paciente está asintomática.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 17",
+   "texto": "a término (≥37 semanas), incluso en ausencia de complicaciones, para minimizar el riesgo de madre sin aumentar el riesgo para el recién nacido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esperar solo aumenta el riesgo materno.",
+  "Correcta: ya está a término.",
+  "No: controlar la presión no detiene la enfermedad.",
+  "No: a esta edad no se retrasa el parto para madurar el pulmón."
+ ]
+},
+{
+ "id": "gin-c160",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Abdomen agudo en la gestante: apendicitis con ecografía no concluyente",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 24 semanas con dolor en el flanco derecho, vómito y fiebre de 20 horas. Sospechas apendicitis. La <span class='hy'>ecografía no logra ver el apéndice</span> y el hospital no tiene resonancia. Está estable y el feto tiene buena vitalidad. ¿Qué sigue?",
+ "options": [
+  "Repetir la ecografía en 24 horas",
+  "Antibiótico IV y observación por 48 horas",
+  "Tomografía de abdomen y pelvis",
+  "Remitirla para resonancia mañana"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ecografía es el primer estudio y la resonancia, el segundo. Si no hay resonancia, la tomografía es segura y suficiente. Retrasar el diagnóstico es más peligroso que la radiación.",
+ "pearl": "La apendicitis perforada aumenta el riesgo de parto prematuro, infección intraamniótica y muerte fetal.",
+ "trap": "Negar la tomografía solo porque está embarazada.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 25",
+   "texto": "la TAC es una opción segura, ampliamente disponible, no operador dependiente, que nos brindaría información relevante y suficiente para el diagnóstico de esta entidad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la demora favorece la perforación.",
+  "No: el manejo solo con antibiótico tiene más complicaciones.",
+  "Correcta: aclara el diagnóstico sin demora.",
+  "No: hay un estudio adecuado disponible ahora."
+ ]
+},
+{
+ "id": "gin-c161",
+ "tipo": "datos",
+ "topic": "Obstetricia · Abdomen agudo en la gestante: radiación de una tomografía",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "A una gestante de 12 semanas le hicieron una <span class='hy'>tomografía de abdomen y pelvis</span> por trauma. La dosis fetal estimada fue de 25 mGy. Pregunta por el riesgo de daño para su bebé. ¿Qué le explicas?",
+ "options": [
+  "La dosis está por debajo de la asociada a daño fetal",
+  "La dosis basta para causar microcefalia",
+  "La dosis suele causar restricción del crecimiento",
+  "La dosis obliga a considerar la interrupción"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los efectos sobre el sistema nervioso entre las semanas 8 y 15 se describen con dosis estimadas desde 60 mGy. Una tomografía de abdomen y pelvis aporta cerca de 25 mGy.",
+ "pearl": "Una tomografía de tórax aporta al feto solo unos 0,2 mGy.",
+ "trap": "Pensar que cualquier exposición a radiación daña al feto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 24",
+   "texto": "debajo de las dosis estimadas para producir efectos nocivos en el feto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 2",
+   "texto": "Abdomen 4 Abdomen y pelvis 25"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: 25 mGy no alcanza los umbrales descritos.",
+  "No: se describe con dosis cercanas a 200 mGy.",
+  "No: se describe con dosis de 200 a 250 mGy.",
+  "No: esa exposición no lo justifica."
+ ]
+},
+{
+ "id": "gin-c162",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Abdomen agudo en la gestante: colecistitis aguda",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 20 semanas con dolor en hipocondrio derecho, fiebre y Murphy positivo. La ecografía muestra <span class='hy'>cálculos y pared vesicular engrosada</span>, con vía biliar normal. Es su segundo episodio. Ya recibe líquidos, analgesia y antibiótico. ¿Qué tratamiento definitivo propones?",
+ "options": [
+  "Colecistectomía laparoscópica temprana",
+  "Colecistectomía abierta en el tercer trimestre",
+  "Antibiótico y colecistectomía después del parto",
+  "Colecistostomía percutánea hasta el parto"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se prefiere la colecistectomía laparoscópica temprana, porque con el manejo conservador hay más recurrencias y complicaciones. Es segura en todos los trimestres.",
+ "pearl": "La progesterona reduce el vaciamiento de la vesícula y favorece los cálculos.",
+ "trap": "Aplazar la cirugía hasta después del parto por el solo hecho del embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 26",
+   "texto": "la evidencia actual favorece la intervención quirúrgica temprana, específicamente la colecistectomía laparoscópica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita recurrencias y complicaciones.",
+  "No: retrasa el tratamiento y usa una vía menos favorable.",
+  "No: deja a la paciente expuesta a nuevas crisis.",
+  "No: ella está estable y puede operarse."
+ ]
+},
+{
+ "id": "gin-c163",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Abdomen agudo en la gestante: cálculo ureteral con infección",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 27 semanas con cólico renal izquierdo, <span class='hy'>T 39 °C y piuria</span>. La ecografía muestra hidronefrosis por un <span class='hy'>cálculo ureteral obstructivo</span>. Ya recibe líquidos y antibiótico IV. ¿Qué más necesita?",
+ "options": [
+  "Tamsulosina y esperar la expulsión",
+  "Derivación urinaria urgente",
+  "Litotricia extracorpórea",
+  "Nefrolitotomía percutánea"
+ ],
+ "correct": 1,
+ "whyCorrect": "La infección con obstrucción urinaria exige derivar la vía urinaria. El manejo conservador se reserva para pacientes sin infección ni enfermedad grave.",
+ "pearl": "Primero se descomprime y se controla la infección; el cálculo se trata después.",
+ "trap": "Confiar solo en el antibiótico con la vía urinaria obstruida.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 26",
+   "texto": "Cuando ya nos encontramos ante una infección urinaria asociada a la obstrucción, se requerirá una intervención derivativa"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 26",
+   "texto": "la litotricia extracorpórea por ondas de choque y la nefrolitotomía percutánea están contraindicados durante el embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para el cálculo sin infección.",
+  "Correcta: drena la orina infectada.",
+  "No: está contraindicada en el embarazo.",
+  "No: está contraindicada en el embarazo."
+ ]
+},
+{
+ "id": "gin-c164",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Abdomen agudo en la gestante: torsión anexial",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 9 semanas con dolor súbito e intenso en la fosa ilíaca derecha y vómito. La ecografía muestra embrión vivo intrauterino y <span class='hy'>ovario derecho de 8 cm con flujo disminuido</span>. Está estable. ¿Qué haces?",
+ "options": [
+  "Analgesia y ecografía en 48 horas",
+  "Laparoscopia urgente para destorcer el anexo",
+  "Punción del quiste guiada por ecografía",
+  "Ooforectomía por laparotomía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La torsión se opera de urgencia para destorcer el anexo y conservar el ovario. La laparoscopia es la vía preferida.",
+ "pearl": "La torsión puede ocurrir en cualquier trimestre, pero es más frecuente en el primero.",
+ "trap": "Retirar el ovario de entrada: se reserva para la necrosis establecida.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 27",
+   "texto": "requiere intervención quirúrgica urgente para destorcer el anexo y preservar la función ovárica. La laparoscopia es el método preferido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la demora lleva a necrosis.",
+  "Correcta: restablece el flujo y conserva el ovario.",
+  "No: no corrige la torsión.",
+  "No: primero se intenta conservar el ovario."
+ ]
+},
+{
+ "id": "gin-c165",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Anemia en el embarazo: ferritina baja con hemoglobina normal",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 10 semanas, asintomática. Hb 12,1 g/dL, VCM 86 fL y <span class='hy'>ferritina 14 ng/mL</span>. Proteína C reactiva normal. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Anemia ferropénica leve",
+  "Hemodilución normal del embarazo",
+  "Rasgo talasémico",
+  "Deficiencia de hierro sin anemia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hemoglobina es normal, pero una ferritina menor de 30 ng/mL indica que faltan reservas de hierro.",
+ "pearl": "La deficiencia de hierro aparece antes que la anemia.",
+ "trap": "Tranquilizarse con la hemoglobina normal y pasar por alto la ferritina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 40",
+   "texto": "La deficiencia de hierro sin anemia se define como una Hb en limites normales, con ferritina <30 ng/mL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hemoglobina no está por debajo de 11 g/dL.",
+  "No: la hemodilución no agota la ferritina.",
+  "No: suele cursar con VCM bajo y ferritina normal.",
+  "Correcta: hay reservas bajas con hemoglobina normal."
+ ]
+},
+{
+ "id": "gin-c166",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Anemia en el embarazo: ferritina con inflamación",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 22 semanas con <span class='hy'>artritis reumatoide activa</span>. Hb 9,2 g/dL, <span class='hy'>ferritina 64 ng/mL, saturación de transferrina 11 %</span> y proteína C reactiva muy alta. Vitamina B12, folato y creatinina normales. ¿Cómo interpretas el estudio?",
+ "options": [
+  "Tiene deficiencia absoluta de hierro",
+  "Tiene reservas de hierro suficientes",
+  "Tiene anemia solo por inflamación",
+  "Tiene anemia dilucional del embarazo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ferritina sube con la inflamación. En ese contexto, un valor menor de 100 ng/mL ya indica deficiencia absoluta de hierro, y la saturación baja lo apoya.",
+ "pearl": "Sin inflamación, el corte de ferritina es 30 ng/mL.",
+ "trap": "Aplicar el corte de 30 ng/mL a una paciente con inflamación activa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 43",
+   "texto": "<100 ug/L en presencia de inflamación (indican una deficiencia absoluta de hierro)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: 64 ng/mL es bajo si hay inflamación.",
+  "No: la inflamación eleva la ferritina y oculta el déficit.",
+  "No: la ferritina menor de 100 muestra que también falta hierro.",
+  "No: la dilución no explica esa saturación."
+ ]
+},
+{
+ "id": "gin-c167",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anemia en el embarazo: tratamiento en el primer trimestre",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de <span class='hy'>9 semanas</span> con Hb 9,6 g/dL y ferritina 8 ng/mL. Asintomática, sin enfermedad intestinal ni sangrado. ¿Qué tratamiento inicias?",
+ "options": [
+  "Carboximaltosa férrica IV",
+  "Sulfato ferroso oral",
+  "Eritropoyetina y hierro IV",
+  "Transfusión de glóbulos rojos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hierro oral es la primera línea en la anemia leve a moderada y la única vía aprobada en el primer trimestre.",
+ "pearl": "Darlo una vez al día o en días alternos mejora la absorción: las dosis altas o repetidas elevan la hepcidina.",
+ "trap": "Usar hierro IV en el primer trimestre para acelerar la respuesta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 44",
+   "texto": "El hierro oral representa la única opción aprobada para la suplementación durante el primer trimestre del embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hierro IV se restringe al segundo y tercer trimestre.",
+  "Correcta: es eficaz y adecuado para esta edad gestacional.",
+  "No: no está indicado en una ferropenia simple.",
+  "No: está estable y la anemia no es grave."
+ ]
+},
+{
+ "id": "gin-c168",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anemia en el embarazo: falta de respuesta al hierro oral",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de <span class='hy'>34 semanas</span> con anemia ferropénica. Ha tomado bien el hierro oral durante 4 semanas, pero la <span class='hy'>Hb pasó de 8,3 a 8,5 g/dL</span>. Ferritina 9 ng/mL, B12 y folato normales. Está estable y sin sangrado. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis de hierro oral",
+  "Cambiar a otra sal de hierro oral",
+  "Dar hierro IV",
+  "Transfundir 2 unidades de glóbulos rojos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La falta de respuesta al hierro oral y el embarazo avanzado son indicaciones de hierro IV, que recupera más rápido la hemoglobina y las reservas.",
+ "pearl": "Se considera falta de respuesta un aumento menor de 1 g/dL en 14 días.",
+ "trap": "Insistir con hierro oral cuando el parto está cerca.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 45",
+   "texto": "intolerancia o falta de respuesta al hierro vía oral (niveles de Hb que aumentan a menos de 10 g/L en 14 días)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: más dosis eleva la hepcidina y no mejora la absorción.",
+  "No: retrasa la corrección a pocas semanas del parto.",
+  "Correcta: es la opción rápida y eficaz.",
+  "No: está estable y hay una alternativa menos riesgosa."
+ ]
+},
+{
+ "id": "gin-c169",
+ "tipo": "datos",
+ "topic": "Obstetricia · Anemia en el embarazo: cálculo del déficit de hierro",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 28 semanas con anemia ferropénica e intolerancia al hierro oral. <span class='hy'>Peso ideal pregestacional 60 kg, Hb 8 g/dL y Hb objetivo 11 g/dL</span>. Para las reservas usarás 500 mg. Según la fórmula de Ganzoni, ¿cuál es el déficit total?",
+ "options": [
+  "432 mg",
+  "680 mg",
+  "932 mg",
+  "1432 mg"
+ ],
+ "correct": 2,
+ "whyCorrect": "Déficit = peso × (Hb objetivo − Hb real) × 2,4 + reservas. Es decir, 60 × 3 × 2,4 + 500 = 932 mg.",
+ "pearl": "La carboximaltosa férrica no debe pasar de 20 mg/kg ni de 1.000 mg por infusión.",
+ "trap": "Olvidar sumar el hierro de las reservas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 46",
+   "texto": "x (Hb objetivo – Hb real en g/dL) x 2,4 + hierro reservas (500 a 1.000 mg ó 10-15 mg/kg)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta sumar las reservas.",
+  "No: omite el factor 2,4.",
+  "Correcta: suma 432 mg y 500 mg de reservas.",
+  "No: suma 1.000 mg de reservas en vez de 500."
+ ]
+},
+{
+ "id": "gin-c170",
+ "tipo": "datos",
+ "topic": "Obstetricia · Anemia en el embarazo: duración del hierro oral",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer tratada con hierro oral por anemia ferropénica del embarazo. En el control, la <span class='hy'>Hb ya es normal</span>, pero la ferritina es de 18 ng/mL. Tolera bien el tratamiento y pregunta cuándo suspenderlo. ¿Cuánto debe continuar, como mínimo?",
+ "options": [
+  "Nada: suspenderlo ya",
+  "2 semanas",
+  "1 mes",
+  "4 a 6 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al normalizarse la hemoglobina, el hierro oral se mantiene al menos 4 a 6 meses para llenar las reservas.",
+ "pearl": "La meta aproximada es una ferritina de 50 ng/mL y una saturación de transferrina de 30 %.",
+ "trap": "Suspender el hierro apenas se corrige la hemoglobina.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 45",
+   "texto": "el hierro oral debe continuarse durante al menos 4 a 6 meses hasta que se alcance un nivel objetivo de ferritina de aproximadamente 50 μg/L"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las reservas siguen vacías.",
+  "No: no alcanza para llenar las reservas.",
+  "No: no alcanza para llenar las reservas.",
+  "Correcta: es el tiempo mínimo recomendado."
+ ]
+},
+{
+ "id": "gin-c171",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: embarazo de localización desconocida",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer con 5 semanas de amenorrea y sangrado escaso. Está estable y sin dolor. <span class='hy'>β-hCG 940 mUI/mL</span>. La ecografía transvaginal no muestra embarazo dentro ni fuera del útero, ni líquido libre. ¿Qué haces?",
+ "options": [
+  "Metotrexato IM en dosis única",
+  "Repetir la β-hCG en 48 horas",
+  "Misoprostol vaginal",
+  "Laparoscopia diagnóstica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es un embarazo de localización desconocida. Con una β-hCG por debajo de la zona discriminatoria, el útero vacío no descarta un embarazo viable. Se repite la hormona a las 48 horas.",
+ "pearl": "La zona discriminatoria está entre 1.500 y 3.500 mUI/mL.",
+ "trap": "Tratar como ectópico sin haber descartado un embarazo intrauterino temprano.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 55",
+   "texto": "Es necesario medir los niveles de β-hCG al inicio y a las 48 horas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: podría dañar un embarazo viable.",
+  "Correcta: la tendencia orienta el diagnóstico.",
+  "No: no se ha demostrado que el embarazo sea inviable.",
+  "No: está estable y sin signos de rotura."
+ ]
+},
+{
+ "id": "gin-c172",
+ "tipo": "datos",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: ascenso lento de la β-hCG",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer con 6 semanas de amenorrea, estable, con dolor pélvico leve. La β-hCG pasó de <span class='hy'>1.100 a 1.310 mUI/mL en 48 horas</span>. La ecografía transvaginal sigue sin mostrar la localización. ¿Qué indica este cambio?",
+ "options": [
+  "Embarazo ectópico confirmado",
+  "Embarazo intrauterino viable muy probable",
+  "Ascenso insuficiente: ectópico o pérdida gestacional",
+  "Enfermedad trofoblástica gestacional"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con un valor inicial menor de 1.500 se espera un ascenso de al menos 49 % en 48 horas. Subió solo 19 %, lo que sugiere ectópico o pérdida, sin decir dónde está el embarazo.",
+ "pearl": "El ascenso mínimo esperado baja a medida que el valor inicial es más alto.",
+ "trap": "Tomar la curva de β-hCG como prueba de la localización.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 54",
+   "texto": "Un aumento menor al esperado de la β-hCG sugiere embarazo ectópico o pérdida gestacional, aunque no indica la localización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la curva no demuestra la localización.",
+  "No: el ascenso es menor del esperado.",
+  "Correcta: hay que seguir el estudio.",
+  "No: suele cursar con valores muy altos."
+ ]
+},
+{
+ "id": "gin-c173",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: saco gestacional sin embrión",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer con 6 semanas de amenorrea y manchado escaso. La ecografía transvaginal muestra un <span class='hy'>saco intrauterino de 17 mm sin vesícula vitelina ni embrión</span>. Es su primera ecografía. Está estable y desea el embarazo. ¿Qué conducta tomas?",
+ "options": [
+  "Repetir la ecografía en 2 semanas",
+  "Aspiración manual endouterina",
+  "Mifepristona y misoprostol",
+  "Metotrexato IM"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un saco menor de 25 mm sin embrión no confirma la pérdida: es un embarazo de viabilidad incierta. Se confirma si dos semanas después sigue sin haber embrión con actividad cardíaca.",
+ "pearl": "Con vesícula vitelina en la primera ecografía, el plazo es de 11 días.",
+ "trap": "Diagnosticar embarazo anembrionado con un saco de menos de 25 mm.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 2",
+   "texto": "Ausencia de embrión con actividad cardiaca después de 2 semanas de haber realizado ecografía que evidenció saco gestacional sin vesicula vitelina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: todavía no hay criterios de pérdida.",
+  "No: podría interrumpir un embarazo viable.",
+  "No: podría interrumpir un embarazo viable.",
+  "No: el embarazo es intrauterino."
+ ]
+},
+{
+ "id": "gin-c174",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: embrión sin actividad cardíaca",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer con 9 semanas de amenorrea y sangrado escaso. Cérvix cerrado. La ecografía transvaginal muestra un <span class='hy'>embrión de 11 mm sin actividad cardíaca</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Amenaza de aborto",
+  "Viabilidad incierta",
+  "Muerte embrionaria",
+  "Aborto incompleto"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un embrión de 7 mm o más sin actividad cardíaca confirma la pérdida. No hace falta repetir la ecografía.",
+ "pearl": "En la amenaza de aborto hay actividad cardíaca y el cérvix está cerrado.",
+ "trap": "Aplazar el diagnóstico cuando ya se cumple el criterio ecográfico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 2",
+   "texto": "Longitud cráneo caudal 7 mm sin actividad cardiaca"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige actividad cardíaca presente.",
+  "No: el tamaño del embrión ya define el diagnóstico.",
+  "Correcta: supera el corte de 7 mm.",
+  "No: no ha expulsado tejido."
+ ]
+},
+{
+ "id": "gin-c175",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: amenaza de aborto",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Primigestante de 8 semanas con sangrado escaso. Embrión con <span class='hy'>actividad cardíaca y pequeño hematoma subcoriónico</span>. Cérvix cerrado, grupo O positivo, sin pérdidas previas. ¿Qué recomiendas?",
+ "options": [
+  "Progesterona vaginal hasta la semana 16",
+  "Reposo absoluto en cama por 2 semanas",
+  "Ácido tranexámico y reposo en casa",
+  "Manejo expectante y signos de alarma"
+ ],
+ "correct": 3,
+ "whyCorrect": "La amenaza de aborto se maneja de forma expectante. La progesterona no mostró diferencias significativas frente al placebo, y el reposo absoluto no ha demostrado beneficio.",
+ "pearl": "El hematoma subcoriónico con sangrado activo aumenta el riesgo de pérdida.",
+ "trap": "Ordenar reposo absoluto: no ayuda y puede afectar el ánimo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 59",
+   "texto": "El manejo es expectante; la progesterona no muestra diferencias significativas frente al placebo, y el reposo absoluto carece de evidencia de efectividad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mostró beneficio frente al placebo en este contexto.",
+  "No: carece de evidencia de efectividad.",
+  "No: no es el manejo recomendado.",
+  "Correcta: es la conducta indicada."
+ ]
+},
+{
+ "id": "gin-c176",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Hemorragia del primer trimestre: pérdida en paciente Rh negativa",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer <span class='hy'>O negativo</span>, sin anticuerpos anti-D, con aborto completo de 10 semanas hace 24 horas. El padre es A positivo. Está estable y con sangrado mínimo. ¿Qué debes hacer antes de darle el alta?",
+ "options": [
+  "Aplicar inmunoglobulina anti-D",
+  "Repetir los anticuerpos en 6 semanas y decidir",
+  "Aplicar anti-D en el próximo embarazo",
+  "Medir la β-hCG cada 48 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La paciente Rh negativa con aborto o embarazo ectópico recibe inmunoglobulina anti-D en las primeras 72 horas para prevenir la isoinmunización.",
+ "pearl": "Por eso el factor Rh se pide en toda hemorragia del primer trimestre.",
+ "trap": "Pensar que la anti-D solo se necesita después de un parto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 54",
+   "texto": "En casos de aborto o embarazo ectópico en pacientes Rh negativas, administre inmunoglobulina anti-D dentro de 72 horas para prevenir la isoimunización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: está dentro de las 72 horas.",
+  "No: se pierde la ventana de prevención.",
+  "No: la sensibilización ya podría haber ocurrido.",
+  "No: no se necesita de rutina tras un aborto completo."
+ ]
+},
+{
+ "id": "gin-c177",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo ectópico: control tras el metotrexato",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer con embarazo tubárico tratada con <span class='hy'>metotrexato en dosis única</span>. La β-hCG fue de 2.650 mUI/mL el día 4 y de <span class='hy'>2.480 mUI/mL el día 7</span>. Está estable, con dolor leve y sin líquido libre. ¿Qué haces?",
+ "options": [
+  "Control semanal de la β-hCG",
+  "Segunda dosis de metotrexato",
+  "Ácido folínico y alta",
+  "Salpingectomía laparoscópica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Entre los días 4 y 7 la β-hCG debe bajar más de 15 %. Bajó solo 6 %, así que se aplica una segunda dosis.",
+ "pearl": "Si después de 2 dosis no baja más de 15 %, es una falla del tratamiento.",
+ "trap": "Pasar a cirugía con el primer descenso insuficiente en una paciente estable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 4",
+   "texto": "Descenso <15 % aplicar segunda dosis MTX. β-hCG control"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 4",
+   "texto": "No descenso >15 % de β-hCG después de 2 dosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo si el descenso supera 15 %.",
+  "Correcta: el descenso fue insuficiente y está estable.",
+  "No: deja un trofoblasto activo sin tratar.",
+  "No: aún no hay falla ni signos de rotura."
+ ]
+},
+{
+ "id": "gin-c178",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo ectópico: actividad cardíaca en la trompa",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 30 años, estable, con dolor pélvico leve. La ecografía muestra un embarazo tubárico de <span class='hy'>4,6 cm con actividad cardíaca</span>. β-hCG 9.800 mUI/mL. Hemograma, función renal y hepática normales. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Laparoscopia",
+  "Metotrexato en dosis única",
+  "Manejo expectante",
+  "Laparotomía"
+ ],
+ "correct": 0,
+ "whyCorrect": "La actividad cardíaca, una masa mayor de 4 cm y una β-hCG mayor de 5.000 son contraindicaciones relativas del metotrexato. Con las tres presentes se prefiere la cirugía, por laparoscopia si está estable.",
+ "pearl": "La salpingostomía conserva la trompa, pero puede dejar trofoblasto residual.",
+ "trap": "Dar metotrexato solo porque la paciente está estable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 3",
+   "texto": "β-hCG inicial >5.000 mUI/mL"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 56",
+   "texto": "La laparoscopia es la aproximación quirúrgica preferida en pacientes estables hemodinámicamente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el metotrexato tiene alta probabilidad de fallar.",
+  "No: tiene tres contraindicaciones relativas.",
+  "No: la β-hCG es alta y hay actividad cardíaca.",
+  "No: está estable y puede operarse por laparoscopia."
+ ]
+},
+{
+ "id": "gin-c179",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo ectópico: candidata a manejo expectante",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer asintomática y estable con masa anexial de 1,8 cm, sin actividad cardíaca ni líquido libre. La β-hCG <span class='hy'>bajó de 720 a 510 mUI/mL en 48 horas</span>. Vive cerca del hospital y puede asistir a controles. ¿Qué opción evita un tratamiento innecesario?",
+ "options": [
+  "Metotrexato en dosis única",
+  "Salpingostomía laparoscópica",
+  "Misoprostol sublingual",
+  "Seguimiento con β-hCG seriada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cumple los criterios de manejo expectante: asintomática, β-hCG menor de 1.000 y en descenso, masa menor de 3 cm, sin actividad cardíaca y con acceso a control.",
+ "pearl": "Si aparece dolor o la β-hCG deja de bajar, se cambia la conducta.",
+ "trap": "Tratar todo embarazo ectópico con metotrexato o cirugía.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, p. 59",
+   "texto": "El manejo expectante se considera en pacientes con niveles de β-hCG <1.000 mUI/mL y en descenso, masa anexial menor a 3 cm o no detectada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el embarazo ya se está resolviendo.",
+  "No: no hay rotura ni progresión.",
+  "No: no trata un embarazo fuera del útero.",
+  "Correcta: cumple todos los criterios."
+ ]
 }
 ],
   "fichas": [
