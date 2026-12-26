@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_parkinson24", t:"Parkinson's Disease", r:"New England Journal of Medicine, 2024;391(5):442-452", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2401857"},
+  {id:"jama_melanoma25", t:"Cutaneous Melanoma: A Review", r:"JAMA, 2025 (en línea, 25 ago 2025)", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.13074"},
+  {id:"nre_hipopara25", t:"Hypoparathyroidism: diagnosis, management and emerging therapies", r:"Nature Reviews Endocrinology, 2025;21:360-374", y:2025, k:"review", u:"https://doi.org/10.1038/s41574-024-01075-8"},
+  {id:"ese_ia24", t:"European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency", r:"Journal of Clinical Endocrinology & Metabolism, 2024;109(7):1657-1683", y:2024, k:"guideline", u:"https://doi.org/10.1210/clinem/dgae250"},
   {id:"nejm_leish26", t:"Leishmaniasis", r:"New England Journal of Medicine, 2026;394:2026-2039", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2403309"},
   {id:"nrdp_psoriasis25", t:"Psoriasis", r:"Nature Reviews Disease Primers, 2025;11:45", y:2025, k:"review", u:"https://doi.org/10.1038/s41572-025-00630-5"},
   {id:"jama_celiaca26", t:"Diagnosis of Celiac Disease", r:"JAMA, 2026 (en línea, 12 ago 2026)", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.11304"},

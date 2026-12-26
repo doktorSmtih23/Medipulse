@@ -23347,6 +23347,634 @@ MP_CONTENIDO.agregar({
   "No: está contraindicado en el embarazo.",
   "No: está contraindicada en el embarazo."
  ]
+},
+{
+ "id": "mi-c702",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: curso corto",
+ "difficulty": "residencia",
+ "src": "ese_ia24",
+ "vignette": "Hombre de 45 años que recibió prednisona 40 mg al día por <span class='hy'>10 días</span> por una crisis de asma. Está sin síntomas y no usó corticoides orales en el último año. ¿Cómo suspendes la prednisona?",
+ "options": [
+  "Reducción gradual durante 4 semanas",
+  "Suspensión directa, sin pruebas",
+  "Cortisol de la mañana antes de suspender",
+  "Cambio a hidrocortisona por 2 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con menos de 3 a 4 semanas de uso, la supresión del eje es poco probable. Se puede suspender sin reducción gradual y sin pruebas, con cualquier dosis.",
+ "pearl": "Lo que más pesa aquí es la duración del curso, no la dosis.",
+ "trap": "Hacer reducción gradual a todo paciente que recibió corticoide.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.1",
+   "texto": "In these cases, glucocorticoids can be stopped without testing due to low concern for HPA axis suppression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no aporta en cursos menores de 3 a 4 semanas.",
+  "Correcta: el riesgo de supresión es bajo.",
+  "No: no se requiere en un curso corto.",
+  "No: prolonga la exposición sin necesidad."
+ ]
+},
+{
+ "id": "mi-c703",
+ "tipo": "datos",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: cortisol de la mañana",
+ "difficulty": "dificil",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 60 años con polimialgia reumática controlada. Tomó prednisona por 14 meses y ahora recibe 4 mg al día. El <span class='hy'>cortisol de las 8 a. m. es de 7 μg/dl</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Eje recuperado, se puede suspender",
+  "Insuficiencia primaria, requiere fludrocortisona",
+  "Resultado no interpretable por la edad",
+  "Recuperación incompleta, se repite luego"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre 5 y 10 μg/dl la recuperación es incierta. Se mantiene la dosis fisiológica y se repite el cortisol en semanas o meses.",
+ "pearl": "Más de 10 μg/dl indica recuperación. Menos de 5 μg/dl obliga a seguir y repetir en unos meses.",
+ "trap": "Suspender porque el cortisol aparece dentro del rango del laboratorio.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.7",
+   "texto": "the physiologic glucocorticoid dose should be continued, and the morning cortisol repeated after an appropriate time period"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso requiere un valor mayor de 10 μg/dl.",
+  "No: el daño es central y el mineralocorticoide se conserva.",
+  "No: la edad no impide interpretarlo.",
+  "Correcta: es la zona intermedia."
+ ]
+},
+{
+ "id": "mi-c704",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: crisis suprarrenal",
+ "difficulty": "dificil",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 52 años con lupus que toma prednisona 7,5 mg al día desde hace 2 años. Lleva 2 días con <span class='hy'>vómito y no retiene la pastilla</span>. Presión 78/45 mm Hg, sodio 128 mEq/l. ¿Qué haces primero?",
+ "options": [
+  "Hidrocortisona 100 mg IV y líquidos",
+  "Prednisona 15 mg por vía oral",
+  "Prueba con cosintropina y esperar el resultado",
+  "Fludrocortisona 0,1 mg por vía oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso prolongado de prednisona, el vómito y la hipotensión indican crisis suprarrenal. Se trata de inmediato con corticoide parenteral y líquidos.",
+ "pearl": "Después del bolo se da hidrocortisona 200 mg en 24 horas, en infusión o en dosis cada 6 horas.",
+ "trap": "Esperar la confirmación por laboratorio antes de tratar.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 3.2",
+   "texto": "patients with suspected adrenal crisis should be treated with parenteral glucocorticoids and fluid resuscitation"
+  },
+  {
+   "donde": "ESE y Endocrine Society 2024, tabla 8",
+   "texto": "Hydrocortisone 100 mg I.V. bolus or I.M. injection immediately"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: repone el corticoide y el volumen sin demora.",
+  "No: no la retiene y está hipotensa.",
+  "No: retrasa un tratamiento que salva la vida.",
+  "No: no corrige la falta de cortisol."
+ ]
+},
+{
+ "id": "mi-c705",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: enfermedad febril leve",
+ "difficulty": "avanzada",
+ "src": "ese_ia24",
+ "vignette": "Hombre de 58 años con insuficiencia suprarrenal por corticoides. Toma <span class='hy'>hidrocortisona 20 mg al día</span>. Tiene fiebre y una faringitis que requiere antibiótico. Tolera la vía oral y la presión es normal. ¿Qué indicas con la hidrocortisona?",
+ "options": [
+  "Mantener 20 mg al día",
+  "Suspender mientras dure la infección",
+  "Subir a 40 mg al día por vía oral",
+  "Bolo de 100 mg IV y hospitalizar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La fiebre con infección es un estrés menor. Si no hay vómito ni inestabilidad, se cubre con dosis de estrés por vía oral.",
+ "pearl": "Quien ya toma 10 mg o más de prednisona al día por lo general no necesita aumento.",
+ "trap": "Usar la vía intravenosa en una enfermedad leve que tolera la vía oral.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 3.1A",
+   "texto": "Oral glucocorticoids should be used in case of minor stress and when there are no signs of hemodynamic instability or prolonged vomiting or diarrhea"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cubre la mayor demanda por la fiebre.",
+  "No: puede desencadenar una crisis.",
+  "Correcta: es la dosis de estrés menor.",
+  "No: se reserva para inestabilidad, vómito o estrés mayor."
+ ]
+},
+{
+ "id": "mi-c706",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: síndrome de retiro",
+ "difficulty": "avanzada",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 47 años en reducción de prednisona por vasculitis, ya controlada. Al bajar <span class='hy'>de 20 a 15 mg al día</span> aparecen dolor muscular, cansancio y ánimo bajo. Presión, sodio y marcadores inflamatorios normales. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Crisis suprarrenal",
+  "Síndrome de retiro de corticoides",
+  "Insuficiencia suprarrenal primaria autoinmune",
+  "Recaída de la vasculitis"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis actual todavía supera la fisiológica, así que no hay falta de cortisol. Los síntomas aparecen por la dependencia de dosis altas.",
+ "pearl": "Si es intenso, se vuelve a la última dosis tolerada y se reduce más lento.",
+ "trap": "Pedir pruebas del eje mientras la dosis sigue por encima de la fisiológica.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.3",
+   "texto": "glucocorticoid dose can be temporarily increased to the most recent one that was tolerated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la presión y el sodio son normales y la dosis es alta.",
+  "Correcta: aparece al reducir dosis que aún son altas.",
+  "No: con 15 mg de prednisona no faltaría corticoide.",
+  "No: los marcadores inflamatorios son normales."
+ ]
+},
+{
+ "id": "mi-c707",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: riesgo tras tiroidectomía",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 39 años operada ayer de <span class='hy'>tiroidectomía total</span>. Quieres estimar el riesgo de hipoparatiroidismo permanente. ¿Qué examen lo predice mejor?",
+ "options": [
+  "Calcio total a las 6 horas",
+  "Fósforo a las 24 horas",
+  "Calcio en orina de 24 horas",
+  "PTH entre 12 y 24 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La PTH medida entre 12 y 24 horas después de la cirugía predice mejor que el calcio.",
+ "pearl": "Una PTH mayor de 10 pg/ml casi descarta la forma permanente. Una menor obliga a vigilar, aunque el riesgo sigue por debajo de 50%.",
+ "trap": "Confiar en un calcio normal en las primeras horas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Diagnóstico",
+   "texto": "Measuring serum levels of PTH 12–24 h after total thyroidectomy provides higher sensitivity and specificity thanuring serum levels of calcium in predicting permanent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: predice menos que la PTH.",
+  "No: no es el examen validado para predecirlo.",
+  "No: sirve en el seguimiento, no para predecir.",
+  "Correcta: tiene mejor sensibilidad y especificidad."
+ ]
+},
+{
+ "id": "mi-c708",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipoparatiroidismo: patrón de laboratorio",
+ "difficulty": "residencia",
+ "src": "nre_hipopara25",
+ "vignette": "Hombre de 34 años con hormigueo peribucal y calambres. <span class='hy'>Calcio bajo, fósforo alto y PTH baja</span>. Creatinina y magnesio normales. Tiene insuficiencia suprarrenal y candidiasis oral repetida desde niño. ¿Qué causa sospechas?",
+ "options": [
+  "Síndrome poliendocrino autoinmune tipo 1",
+  "Déficit grave de vitamina D",
+  "Resistencia a la PTH (seudohipoparatiroidismo)",
+  "Enfermedad renal crónica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Hipoparatiroidismo, insuficiencia suprarrenal y candidiasis mucocutánea forman la tríada de este síndrome, causado por variantes del gen AIRE.",
+ "pearl": "Sin cirugía de cuello previa, la causa autoinmune es la más común.",
+ "trap": "Tratar solo el calcio y no buscar otras fallas endocrinas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Causas autoinmunes",
+   "texto": "The cardinal features of APS1 include adrenal insufficiency, hypopar- athyroidism and mucocutaneous candidiasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne los tres rasgos principales.",
+  "No: la PTH estaría alta y el fósforo bajo o normal.",
+  "No: la PTH estaría alta por resistencia.",
+  "No: la PTH estaría alta y la creatinina también."
+ ]
+},
+{
+ "id": "mi-c709",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipoparatiroidismo: magnesio bajo",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 68 años con calambres. Toma <span class='hy'>omeprazol desde hace 8 años</span>. Calcio 7,4 mg/dl, albúmina normal, PTH baja, creatinina normal. No tiene cirugía de cuello. ¿Qué examen puede revelar una causa corregible?",
+ "options": [
+  "Calcitonina",
+  "Magnesio sérico",
+  "Gammagrafía de paratiroides",
+  "Anticuerpos antitiroideos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El uso prolongado de inhibidores de la bomba de protones reduce la absorción de magnesio. El magnesio bajo altera la secreción y la acción de la PTH.",
+ "pearl": "El exceso de magnesio también puede frenar la PTH.",
+ "trap": "Reponer calcio varias veces sin medir el magnesio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Magnesio",
+   "texto": "use of long-term proton pump inhibitors, which can lead to inhibition of magnesium absorption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el calcio bajo con PTH baja.",
+  "Correcta: es una causa funcional y corregible.",
+  "No: busca adenomas, que producen PTH alta.",
+  "No: no explican este trastorno."
+ ]
+},
+{
+ "id": "mi-c710",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: meta de calcio",
+ "difficulty": "avanzada",
+ "src": "nre_hipopara25",
+ "vignette": "Hombre de 50 años con hipoparatiroidismo crónico en tratamiento con <span class='hy'>calcio oral y calcitriol</span>. No tiene síntomas. ¿Qué nivel de calcio sérico buscas?",
+ "options": [
+  "Mitad del rango normal",
+  "Tercio superior del rango normal",
+  "Apenas bajo el rango o normal bajo",
+  "Al menos 2 mg/dl por debajo del rango"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta es un calcio apenas por debajo del rango o en la parte baja normal. Así se evitan síntomas y se reduce la pérdida de calcio en orina.",
+ "pearl": "Subir más el calcio aumenta el riesgo de cálculos y de daño renal.",
+ "trap": "Ajustar la dosis hasta normalizar por completo el calcio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Tratamiento convencional",
+   "texto": "serum level of calcium just below the normal reference range or in the low–normal reference range"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la pérdida de calcio en orina.",
+  "No: aumenta el riesgo de cálculos y daño renal.",
+  "Correcta: equilibra síntomas y complicaciones.",
+  "No: deja síntomas y riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c711",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: cuándo es crónico",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 44 años que requiere calcio y calcitriol desde una tiroidectomía total. Pregunta cuándo se considera <span class='hy'>permanente</span>. ¿A partir de qué tiempo se define como crónico?",
+ "options": [
+  "Más de 1 mes",
+  "Más de 3 meses",
+  "Más de 6 meses",
+  "Más de 12 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se considera crónico si persiste más de 12 meses después de la cirugía.",
+ "pearl": "Después del año todavía se recupera entre 10 y 15%.",
+ "trap": "Dejar tratamiento de por vida sin intentar reducirlo en el primer año.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Diagnóstico",
+   "texto": "ents are considered to have chronic hypoparathyroidism if their diagnosis persists beyond 12 months after surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: a este tiempo suele ser transitorio.",
+  "No: todavía puede recuperarse.",
+  "No: era un corte usado antes, pero se amplió.",
+  "Correcta: es la definición actual."
+ ]
+},
+{
+ "id": "mi-c712",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: lesión sospechosa",
+ "difficulty": "residencia",
+ "src": "jama_melanoma25",
+ "vignette": "Mujer de 48 años con un lunar en la pierna que <span class='hy'>cambió de forma y color</span> en 4 meses. Mide 8 mm, es asimétrico y de bordes irregulares. No hay ganglios palpables. ¿Qué haces?",
+ "options": [
+  "Biopsia que retire toda la lesión",
+  "Crioterapia y control clínico en 3 meses",
+  "Fotografía y control en 6 meses",
+  "Biopsia del ganglio centinela"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión cumple criterios de sospecha de melanoma. Se retira completa para medir el grosor, que define la estadificación y el manejo.",
+ "pearl": "La lesión que se ve distinta a los demás lunares también se estudia.",
+ "trap": "Destruir la lesión sin estudio de patología.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Diagnóstico",
+   "texto": "to remove the entire lesion for pathologic assessment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite el diagnóstico y medir el grosor.",
+  "No: destruye el tejido y retrasa el diagnóstico.",
+  "No: ya hay un cambio documentado.",
+  "No: se decide después de conocer el grosor."
+ ]
+},
+{
+ "id": "mi-c713",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: ganglio centinela",
+ "difficulty": "dificil",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 55 años con melanoma en la espalda. La patología informa <span class='hy'>grosor de 0,6 mm con ulceración</span>. No hay ganglios palpables. Además de ampliar los márgenes, ¿qué recomiendas?",
+ "options": [
+  "Vaciamiento axilar bilateral",
+  "Ningún estudio, por medir menos de 0,8 mm",
+  "Biopsia de ganglio centinela",
+  "Inmunoterapia antes de la cirugía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La biopsia del ganglio centinela se recomienda si hay ulceración o si el grosor es de 0,8 mm o más.",
+ "pearl": "La ulceración pesa en la decisión aunque el tumor sea delgado.",
+ "trap": "Mirar solo el grosor y pasar por alto la ulceración.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Resumen",
+   "texto": "Sentinel lymph node biopsy is recommended for cutaneous melanoma that is ulcerated or 0.8 mm or more thick"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se hace sin ganglio comprometido.",
+  "No: la ulceración ya es una indicación.",
+  "Correcta: la ulceración la indica.",
+  "No: no corresponde a un tumor delgado localizado."
+ ]
+},
+{
+ "id": "mi-c714",
+ "tipo": "datos",
+ "topic": "Dermatología · Melanoma: márgenes",
+ "difficulty": "dificil",
+ "src": "jama_melanoma25",
+ "vignette": "Mujer de 62 años con melanoma en el muslo. La biopsia informa <span class='hy'>grosor de 3 mm</span> sin ulceración. ¿Qué margen de piel sana se busca en la ampliación?",
+ "options": [
+  "0,5 cm",
+  "1 cm",
+  "2 cm",
+  "5 cm"
+ ],
+ "correct": 2,
+ "whyCorrect": "El margen depende del grosor. Con 2 mm o más se usan hasta 2 cm.",
+ "pearl": "El melanoma in situ requiere 5 mm.",
+ "trap": "Creer que un margen mayor de 2 cm mejora el resultado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Tratamiento",
+   "texto": "ranging from 5-mm margins for melanoma in situ up to 2-cm"
+  },
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Tratamiento",
+   "texto": "margins for melanoma 2 mm or more thick"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: corresponde al melanoma in situ.",
+  "No: es insuficiente para este grosor.",
+  "Correcta: corresponde a un grosor de 2 mm o más.",
+  "No: supera el margen recomendado."
+ ]
+},
+{
+ "id": "mi-c715",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Melanoma: lesión sin pigmento",
+ "difficulty": "avanzada",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 70 años con un nódulo <span class='hy'>rosado, sin pigmento y de superficie brillante</span> en la planta. Crece desde hace 5 meses y no mejora con tratamiento para verruga. ¿Qué diagnóstico grave debes descartar?",
+ "options": [
+  "Queratosis seborreica",
+  "Dermatofibroma",
+  "Granuloma anular",
+  "Melanoma amelanótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre 10 y 20% de los melanomas tienen poco o ningún pigmento. Se ven como una lesión elevada, cambiante y brillante.",
+ "pearl": "Los melanomas nodulares y los de palmas y plantas pierden el pigmento con más frecuencia.",
+ "trap": "Descartar melanoma porque la lesión no es oscura.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Presentación clínica",
+   "texto": "surface and partial or absent pigmentation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es benigna, de aspecto verrugoso y pigmentada.",
+  "No: es firme, pequeño y estable.",
+  "No: forma un anillo de pápulas y no crece así.",
+  "Correcta: el crecimiento y la zona obligan a biopsia."
+ ]
+},
+{
+ "id": "mi-c716",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: enfermedad metastásica",
+ "difficulty": "avanzada",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 59 años con melanoma y metástasis en pulmón e hígado, no resecables. <span class='hy'>Buen estado general</span> y sin enfermedad autoinmune. ¿Cuál es la primera línea de tratamiento?",
+ "options": [
+  "Dacarbazina",
+  "Ipilimumab con nivolumab",
+  "Interferón alfa",
+  "Radioterapia de las metástasis"
+ ],
+ "correct": 1,
+ "whyCorrect": "La combinación de ipilimumab y nivolumab es la primera línea en melanoma metastásico o no resecable.",
+ "pearl": "Bloquea CTLA-4 y PD-1. Hay que vigilar efectos autoinmunes como colitis, hepatitis e hipofisitis.",
+ "trap": "Iniciar quimioterapia como en otros tumores sólidos.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Resumen",
+   "texto": "First-line treatment for distant metastatic or unresectable melanoma is dual checkpoint blockade with ipilimumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la inmunoterapia doble la reemplazó como primera línea.",
+  "Correcta: es el doble bloqueo recomendado.",
+  "No: no es primera línea en enfermedad metastásica.",
+  "No: es local y no controla la enfermedad extensa."
+ ]
+},
+{
+ "id": "mi-c717",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: síntomas previos",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 66 años con temblor de reposo y lentitud en la mano derecha. La esposa cuenta que desde hace 9 años él <span class='hy'>grita y da golpes dormido</span>. ¿Qué trastorno del sueño precede a esta enfermedad?",
+ "options": [
+  "Trastorno de conducta del sueño REM",
+  "Síndrome de piernas inquietas",
+  "Apnea obstructiva del sueño",
+  "Terrores nocturnos"
+ ],
+ "correct": 0,
+ "whyCorrect": "En este trastorno se pierde la atonía normal del sueño REM y la persona actúa sus sueños. Puede aparecer años antes de los síntomas motores.",
+ "pearl": "La pérdida del olfato y el estreñimiento también suelen aparecer antes.",
+ "trap": "Tomar los síntomas no motores como algo ajeno a la enfermedad.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Definición",
+   "texto": "often predate the onset of motor symptoms by many years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una manifestación previa característica.",
+  "No: causa necesidad de mover las piernas al reposar.",
+  "No: causa ronquido y pausas, no conductas de sueños.",
+  "No: son propios de la infancia y del sueño no REM."
+ ]
+},
+{
+ "id": "mi-c718",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: temblor dudoso",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 71 años con temblor de manos. El examen no permite distinguir entre <span class='hy'>temblor esencial y enfermedad de Parkinson</span>. ¿Qué estudio ayuda a diferenciarlos?",
+ "options": [
+  "Resonancia cerebral simple y contrastada",
+  "Electroencefalograma",
+  "SPECT del transportador de dopamina",
+  "Electromiografía de las manos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El SPECT con ioflupano muestra el sistema de dopamina del estriado. Está alterado en Parkinson y normal en el temblor esencial.",
+ "pearl": "La resonancia es útil para buscar otros parkinsonismos, como la parálisis supranuclear progresiva.",
+ "trap": "Pedir imagen a todos: el diagnóstico es clínico en la mayoría.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Diagnóstico",
+   "texto": "The sensitivity and specificity of 123I-io flu-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser normal en ambos.",
+  "No: no evalúa la vía de la dopamina.",
+  "Correcta: evalúa la vía nigroestriada.",
+  "No: mide el temblor, pero no la vía de la dopamina."
+ ]
+},
+{
+ "id": "mi-c719",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: psicosis",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 74 años con Parkinson avanzado y <span class='hy'>alucinaciones visuales que lo asustan</span>. No hay infección ni otros fármacos responsables, y no tolera bajar la levodopa. ¿Qué antipsicótico eliges?",
+ "options": [
+  "Haloperidol",
+  "Risperidona",
+  "Olanzapina",
+  "Quetiapina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antipsicóticos que bloquean el receptor D2 empeoran el parkinsonismo. Se usan quetiapina, clozapina o pimavanserina.",
+ "pearl": "La clozapina exige control de neutrófilos.",
+ "trap": "Dar haloperidol por ser el fármaco habitual en urgencias.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
+   "texto": "pimavanserin49 or with atypical antipsychotic med- ications (clozapine or quetiapine)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: bloquea D2 y empeora la rigidez.",
+  "No: bloquea D2 y empeora los síntomas motores.",
+  "No: empeora los síntomas motores.",
+  "Correcta: es una de las opciones aceptadas."
+ ]
+},
+{
+ "id": "mi-c720",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: fluctuaciones motoras",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 61 años con Parkinson de 9 años. Responde bien a levodopa, pero tiene <span class='hy'>periodos «off» y discinesias</span> pese a varios ajustes. No tiene deterioro cognitivo ni caídas. ¿Qué opción mejora más las fluctuaciones?",
+ "options": [
+  "Trihexifenidilo",
+  "Estimulación cerebral profunda",
+  "Suspender la levodopa por 2 semanas",
+  "Rivastigmina en parche"
+ ],
+ "correct": 1,
+ "whyCorrect": "La estimulación cerebral profunda está indicada si las fluctuaciones no se controlan con fármacos. Aumenta el tiempo «on» entre 3 y 4 horas al día.",
+ "pearl": "No suele mejorar el equilibrio, la marcha congelada ni la cognición.",
+ "trap": "Ofrecerla para tratar demencia o caídas.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Tratamiento quirúrgico",
+   "texto": "motor fluctuations that are poorly controlled by medication"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa para temblor y puede afectar la cognición.",
+  "Correcta: reduce las fluctuaciones y las discinesias.",
+  "No: empeora los síntomas motores y es riesgoso.",
+  "No: se usa en la demencia por Parkinson."
+ ]
+},
+{
+ "id": "mi-c721",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: demencia asociada",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 76 años con Parkinson desde hace 11 años y <span class='hy'>deterioro cognitivo que ya limita sus actividades</span>. Se descartaron causas reversibles. ¿Qué fármaco tiene mejor respaldo?",
+ "options": [
+  "Rivastigmina",
+  "Trihexifenidilo",
+  "Memantina",
+  "Selegilina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La rivastigmina es la única clasificada como clínicamente útil para la demencia de esta enfermedad.",
+ "pearl": "El beneficio es modesto. También conviene retirar los anticolinérgicos.",
+ "trap": "Mantener anticolinérgicos para el temblor en una persona con demencia.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
+   "texto": "only rivastigmine is classified as clinically useful"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la de mejor respaldo.",
+  "No: es anticolinérgico y empeora la cognición.",
+  "No: su evidencia es menor en esta demencia.",
+  "No: se usa para síntomas motores."
+ ]
 }
 ],
   "fichas": [
