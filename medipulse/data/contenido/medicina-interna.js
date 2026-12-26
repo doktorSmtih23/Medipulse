@@ -20975,6 +20975,657 @@ MP_CONTENIDO.agregar({
   "No: es un inotrópico negativo.",
   "Correcta: el umbral aquí es de 50 %."
  ]
+},
+{
+ "id": "mi-c626",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: primera prueba",
+ "difficulty": "residencia",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 47 años con sudoración excesiva. <span class='hy'>El anillo ya no le entra y calza dos números más</span> que hace 6 años. Ronca y tiene hipertensión. ¿Qué examen pides primero?",
+ "options": [
+  "Hormona de crecimiento al azar",
+  "IGF-I ajustado por edad",
+  "Resonancia de hipófisis",
+  "Prolactina sérica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El IGF-I tiene vida media larga y refleja la secreción de hormona de crecimiento. Es el examen inicial ante la sospecha.",
+ "pearl": "La hormona de crecimiento se secreta en pulsos, por eso una muestra al azar no sirve para el diagnóstico.",
+ "trap": "Pedir la imagen antes de confirmar el exceso hormonal.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Biochemical Abnormalities",
+   "texto": "The simplest approach is to measure IGF-I when there is a clinical suspicion of acromegaly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su secreción es pulsátil.",
+  "Correcta: refleja la secreción sostenida.",
+  "No: se pide tras el estudio hormonal.",
+  "No: no confirma la acromegalia."
+ ]
+},
+{
+ "id": "mi-c627",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Acromegalia: hormona de crecimiento normal",
+ "difficulty": "dificil",
+ "src": "nejm_acro25",
+ "vignette": "Mujer de 51 años con prognatismo, macroglosia y túnel del carpo bilateral. Trae una <span class='hy'>hormona de crecimiento al azar «normal»</span> y le dijeron que no tenía nada. ¿Cómo interpretas ese resultado?",
+ "options": [
+  "Descarta la acromegalia",
+  "Confirma un tumor no funcionante",
+  "Indica deficiencia hormonal",
+  "No la descarta; falta el IGF-I"
+ ],
+ "correct": 3,
+ "whyCorrect": "La secreción es pulsátil y los valores se superponen con los de personas sanas. Una medición al azar no descarta la enfermedad.",
+ "pearl": "Los rangos «normales» de algunos laboratorios son demasiado amplios.",
+ "trap": "Cerrar el estudio por un valor aislado en rango.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Biochemical Abnormalities",
+   "texto": "are diagnostically unreliable because of the pulsatile nature of growth hormone secretion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: un valor al azar no es confiable.",
+  "No: ese examen no define el tipo de tumor.",
+  "No: el cuadro clínico sugiere exceso.",
+  "Correcta: el IGF-I es el examen adecuado."
+ ]
+},
+{
+ "id": "mi-c628",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: después de un IGF-I alto",
+ "difficulty": "residencia",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 44 años con rasgos de acromegalia, sin diabetes. El <span class='hy'>IGF-I está elevado para su edad</span>. ¿Qué completa el diagnóstico?",
+ "options": [
+  "Hormona de crecimiento tras glucosa y resonancia de hipófisis",
+  "Prueba de supresión con dexametasona y tomografía de abdomen",
+  "Cortisol en saliva nocturna y gammagrafía ósea de cuerpo entero",
+  "Repetir el IGF-I en 12 meses y ecografía de tiroides y cuello"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se mide la hormona de crecimiento tras una carga de glucosa, se evalúan los demás ejes hipofisarios y se hace resonancia con gadolinio.",
+ "pearl": "La carga oral de glucosa no se usa en quien ya tiene diabetes.",
+ "trap": "Remitir a cirugía sin estudiar los otros ejes.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Biochemical Abnormalities",
+   "texto": "Measurement of growth hormone levels after a glucose load, global pituitary function tests, and pituitary MRI imaging with gadolinium should then be carried out"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: confirma el exceso y localiza el tumor.",
+  "No: estudia el síndrome de Cushing.",
+  "No: estudia otras enfermedades.",
+  "No: retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c629",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Acromegalia: IGF-I poco confiable",
+ "difficulty": "avanzada",
+ "src": "nejm_acro25",
+ "vignette": "Mujer de 28 años con cefalea y manos grandes. El IGF-I sale en el límite normal. ¿Cuál dato de su historia <span class='hy'>puede alterar ese resultado</span>?",
+ "options": [
+  "Toma loratadina",
+  "Toma levotiroxina desde hace años",
+  "Toma un anticonceptivo oral combinado",
+  "Toma hierro"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticonceptivos orales combinados pueden dar resultados engañosos. También la diabetes sin control, la enfermedad hepática grave y la desnutrición.",
+ "pearl": "El hígado produce el IGF-I, por eso su enfermedad cambia el valor.",
+ "trap": "Descartar la enfermedad sin revisar los fármacos.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Biochemical Abnormalities",
+   "texto": "spurious results in patients taking combined oral contraceptives and those with uncontrolled diabetes, severe liver disease, or malnutrition"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no está entre las causas descritas.",
+  "No: no está entre las causas descritas.",
+  "Correcta: puede dar un resultado engañoso.",
+  "No: no está entre las causas descritas."
+ ]
+},
+{
+ "id": "mi-c630",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Acromegalia: consulta por otra especialidad",
+ "difficulty": "dificil",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 36 años operado de <span class='hy'>túnel del carpo bilateral que recayó</span>. Tiene hipertensión reciente, apnea del sueño con IMC de 24 y separación de los dientes. ¿Qué enfermedad une los hallazgos?",
+ "options": [
+  "Hipotiroidismo primario",
+  "Acromegalia",
+  "Amiloidosis sistémica",
+  "Artritis reumatoide"
+ ],
+ "correct": 1,
+ "whyCorrect": "El túnel del carpo y la hipertensión pueden aparecer años antes del diagnóstico. La apnea sin obesidad y el diastema apuntan a acromegalia.",
+ "pearl": "El retraso en el diagnóstico supera los 5 años en promedio.",
+ "trap": "Tratar cada síntoma por separado.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Effects of Diagnostic Delay",
+   "texto": "The earliest systemic manifestations before diagnosis are hypertension"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no separa los dientes.",
+  "Correcta: explica todos los hallazgos.",
+  "No: no separa los dientes.",
+  "No: no explica la apnea ni el diastema."
+ ]
+},
+{
+ "id": "mi-c631",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "nejm_acro25",
+ "vignette": "Mujer de 42 años con acromegalia confirmada. La resonancia muestra un <span class='hy'>adenoma de 8 mm, intraselar, sin invasión del seno cavernoso</span>. Hay un neurocirujano con experiencia. ¿Cuál es la primera línea?",
+ "options": [
+  "Cabergolina",
+  "Radiocirugía estereotáctica",
+  "Pegvisomant",
+  "Cirugía hipofisaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "La cirugía es la primera línea si hay un cirujano experto. En microadenomas controla la enfermedad en más del 75 % de los casos.",
+ "pearl": "En macroadenomas la cifra baja a cerca de la mitad.",
+ "trap": "Aplicar el manejo del prolactinoma, que empieza con fármacos.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Surgery",
+   "texto": "Pituitary surgery is the first-line treatment option for most people with acromegaly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sirve en enfermedad leve tras falla quirúrgica.",
+  "No: suele ser la tercera línea.",
+  "No: es para falla o intolerancia a otros fármacos.",
+  "Correcta: ofrece la mayor opción de curación."
+ ]
+},
+{
+ "id": "mi-c632",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: invasión del seno cavernoso",
+ "difficulty": "avanzada",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 55 años con acromegalia y un <span class='hy'>macroadenoma que invade ambos senos cavernosos</span>. El campo visual y la agudeza son normales y el tumor no comprime el quiasma. ¿Qué inicias?",
+ "options": [
+  "Octreotida de liberación prolongada",
+  "Craneotomía urgente",
+  "Bromocriptina en dosis bajas",
+  "Radioterapia como primera medida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con invasión del seno cavernoso, la cirugía rara vez es completa y no es la primera línea si no hay estructuras en riesgo. Se usa un análogo de somatostatina.",
+ "pearl": "Extirpar al menos el 75 % del tumor puede mejorar la respuesta al fármaco.",
+ "trap": "Operar primero a todo paciente con acromegalia.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Surgery",
+   "texto": "surgery is not recommended as first-line therapy unless vital structures are endangered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla la hormona y puede reducir el tumor.",
+  "No: no hay estructuras en riesgo.",
+  "No: tiene poca eficacia en acromegalia.",
+  "No: suele ser la tercera línea."
+ ]
+},
+{
+ "id": "mi-c633",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Acromegalia: hiperglucemia por el tratamiento",
+ "difficulty": "avanzada",
+ "src": "nejm_acro25",
+ "vignette": "Mujer de 49 años con acromegalia y prediabetes. Cambió de lanreotida a <span class='hy'>otro análogo de somatostatina</span> por falta de control. A los 2 meses tiene IGF-I normal y HbA1c de 8,9 %. ¿Qué fármaco lo explica?",
+ "options": [
+  "Pegvisomant",
+  "Cabergolina",
+  "Pasireotida",
+  "Octreotida"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pasireotida reduce la secreción de insulina e incretinas. Causa hiperglucemia en más de la mitad de los pacientes.",
+ "pearl": "Un agonista del receptor de GLP-1 puede controlar esta hiperglucemia.",
+ "trap": "Atribuir la diabetes nueva solo a la acromegalia, que ya está controlada.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Parenteral Somatostatin Receptor Ligands",
+   "texto": "pasireotide can frequently cause hyperglycemia or diabetes because of decreases in both insulin and incretin secretion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mejora la glucosa y no es un análogo de somatostatina.",
+  "No: es un agonista de dopamina.",
+  "Correcta: es su efecto adverso frecuente.",
+  "No: afecta poco la glucosa."
+ ]
+},
+{
+ "id": "mi-c634",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: diabetes sin riesgo por el tumor",
+ "difficulty": "avanzada",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 50 años con acromegalia operada. El <span class='hy'>IGF-I sigue alto con octreotida en dosis máxima</span>. Tiene diabetes de difícil control y un residuo tumoral mínimo y estable. ¿Qué fármaco conviene más?",
+ "options": [
+  "Pegvisomant",
+  "Pasireotida",
+  "Bromocriptina",
+  "Análogo de GnRH"
+ ],
+ "correct": 0,
+ "whyCorrect": "El pegvisomant bloquea el receptor de la hormona de crecimiento y mejora la glucosa. Se elige cuando preocupa la hiperglucemia y no la masa tumoral.",
+ "pearl": "No reduce el tumor, por eso se vigila con resonancia.",
+ "trap": "Elegir pasireotida en un paciente con diabetes sin control.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Growth Hormone Antagonists",
+   "texto": "hyperglycemia (but not adenoma mass) is a relevant clinical issue"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla el IGF-I y mejora la glucosa.",
+  "No: puede agravar la diabetes.",
+  "No: tiene poca eficacia aquí.",
+  "No: no trata la acromegalia."
+ ]
+},
+{
+ "id": "mi-c635",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Acromegalia: tamizaje de cáncer",
+ "difficulty": "dificil",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 46 años con acromegalia recién diagnosticada, sin síntomas digestivos ni antecedentes familiares. ¿Qué estudio pides por el <span class='hy'>riesgo de neoplasia asociado</span>?",
+ "options": [
+  "Endoscopia digestiva alta",
+  "Tomografía de tórax",
+  "Antígeno carcinoembrionario",
+  "Colonoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los pólipos múltiples, los adenomas avanzados y el cáncer colorrectal son más frecuentes en la acromegalia.",
+ "pearl": "Los pólipos suelen ser múltiples o del colon izquierdo.",
+ "trap": "Esperar a que aparezcan síntomas digestivos.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Important Issues for the Nonspecialist",
+   "texto": "advanced adenomas and colorectal carcinomas, are more common in patients with acromegaly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo descrito es de colon.",
+  "No: no es el tamizaje asociado.",
+  "No: no sirve como tamizaje.",
+  "Correcta: detecta pólipos y cáncer temprano."
+ ]
+},
+{
+ "id": "mi-c636",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Acromegalia: fractura con densitometría normal",
+ "difficulty": "avanzada",
+ "src": "nejm_acro25",
+ "vignette": "Hombre de 52 años con acromegalia controlada y dolor dorsal. La <span class='hy'>densitometría de columna tiene un puntaje T de −0,9</span>. ¿Qué concluyes sobre el riesgo de fractura vertebral?",
+ "options": [
+  "Es bajo por el puntaje T",
+  "No se descarta; pide radiografía",
+  "Es bajo porque está controlado",
+  "Solo existe en mujeres"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la acromegalia hay fracturas vertebrales con densidad normal o poco reducida. La radiografía de columna las detecta.",
+ "pearl": "Cerca del 30 % de los pacientes ya tiene fracturas vertebrales al diagnóstico.",
+ "trap": "Descartar una fractura por una densitometría normal.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, Acromegaly, sección Important Issues for the Nonspecialist",
+   "texto": "vertebral fractures with normal or slightly reduced bone mineral density"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la densitometría puede ser engañosa.",
+  "Correcta: la fractura ocurre con densidad normal.",
+  "No: puede haber fracturas pese al control.",
+  "No: también ocurre en hombres."
+ ]
+},
+{
+ "id": "mi-c637",
+ "tipo": "diagnostico",
+ "topic": "Sepsis · definición de choque séptico",
+ "difficulty": "residencia",
+ "src": "nejm_sepsis24",
+ "vignette": "Mujer de 59 años con neumonía. Recibió líquidos adecuados y <span class='hy'>necesita norepinefrina para una PAM de 65 mmHg</span>. ¿Qué otro dato se requiere para llamarlo choque séptico según la definición vigente en adultos?",
+ "options": [
+  "Lactato de 2 mmol/L o más",
+  "Hemocultivo positivo",
+  "Procalcitonina elevada",
+  "Dos criterios de SIRS"
+ ],
+ "correct": 0,
+ "whyCorrect": "La definición combina el vasopresor para mantener la PAM en 65 mmHg y el lactato elevado, tras una reanimación adecuada con líquidos.",
+ "pearl": "Los criterios de SIRS ya no hacen parte de la definición de sepsis.",
+ "trap": "Exigir un cultivo positivo para el diagnóstico.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, tabla 1",
+   "texto": "hypotension requiring vasopressor support to maintain MAP ≥65 mm Hg and serum lactate level ≥2.0 mmol/liter after adequate fluid resuscitation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: completa la definición.",
+  "No: hasta un tercio de los casos no tiene germen.",
+  "No: no hace parte de la definición.",
+  "No: salieron de la definición."
+ ]
+},
+{
+ "id": "mi-c638",
+ "tipo": "diagnostico",
+ "topic": "Sepsis · sospecha sin fiebre",
+ "difficulty": "dificil",
+ "src": "nejm_sepsis24",
+ "vignette": "Hombre de 74 años con cirrosis, traído por <span class='hy'>confusión nueva</span>. T° de 36,2 °C, PA de 92/54 mmHg, FR de 26 rpm. Recibe propranolol. Glucosa normal. ¿Qué conducta diagnóstica es la correcta?",
+ "options": [
+  "Descartar sepsis por falta de fiebre",
+  "Tratar solo como encefalopatía",
+  "Buscar infección y daño de órganos",
+  "Esperar el recuento de leucocitos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La confusión, la hipotensión y la taquipnea sugieren sepsis aunque no haya fiebre. También la descompensación de una enfermedad crónica, como la cirrosis.",
+ "pearl": "Los betabloqueadores pueden ocultar la taquicardia y los antipiréticos la fiebre.",
+ "trap": "Exigir fiebre para pensar en sepsis.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Clinical Presentation",
+   "texto": "Even in the absence of fever or localizing signs of infection, sepsis should be considered in patients with altered mentation, hypotension, dyspnea"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la fiebre puede faltar.",
+  "No: deja sin buscar la causa desencadenante.",
+  "Correcta: el cuadro obliga a buscar sepsis.",
+  "No: el resultado no debe retrasar la evaluación."
+ ]
+},
+{
+ "id": "mi-c639",
+ "tipo": "conducta",
+ "topic": "Sepsis · elección del cristaloide",
+ "difficulty": "residencia",
+ "src": "nejm_sepsis24",
+ "vignette": "Mujer de 48 años con sepsis de foco urinario y PA de 84/50 mmHg. Pesa 60 kg, sin hiperkalemia ni trauma craneal. ¿Con qué <span class='hy'>líquido inicias la reanimación</span>?",
+ "options": [
+  "Solución salina al 0,9 %",
+  "Lactato de Ringer",
+  "Albúmina al 5 %",
+  "Dextrosa al 5 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se prefieren las soluciones balanceadas sobre la salina, sobre todo si se usan desde el comienzo.",
+ "pearl": "El volumen inicial razonable en la mayoría es de 30 mL/kg, en bolos seriados.",
+ "trap": "Usar salina por costumbre durante toda la reanimación.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Restoration of Adequate Perfusion",
+   "texto": "are preferred over 0.9% normal saline in patients with sepsis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a peores desenlaces.",
+  "Correcta: es una solución balanceada.",
+  "No: no es la primera línea.",
+  "No: no expande el volumen intravascular."
+ ]
+},
+{
+ "id": "mi-c640",
+ "tipo": "conducta",
+ "topic": "Sepsis · más líquidos después del bolo",
+ "difficulty": "avanzada",
+ "src": "nejm_sepsis24",
+ "vignette": "Hombre de 63 años con choque séptico que recibió 30 mL/kg. Sigue con PAM de 58 mmHg y norepinefrina en dosis baja. Dudas si <span class='hy'>responderá a más volumen</span>. ¿Cómo lo evalúas?",
+ "options": [
+  "Presión venosa central aislada",
+  "Radiografía de tórax portátil",
+  "Diuresis de las próximas 6 horas",
+  "Elevación pasiva de las piernas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La elevación de las piernas aumenta el retorno venoso de forma reversible. Si sube el volumen sistólico, el paciente responde a líquidos.",
+ "pearl": "Tanto la falta como el exceso de líquidos se asocian con daño.",
+ "trap": "Seguir con bolos sin medir la respuesta.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Restoration of Adequate Perfusion",
+   "texto": "causes an “auto-bolus” by increasing blood return to the right ventricle"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es una prueba dinámica.",
+  "No: no predice la respuesta a volumen.",
+  "No: es tardía para decidir ahora.",
+  "Correcta: prueba la respuesta sin dar líquido."
+ ]
+},
+{
+ "id": "mi-c641",
+ "tipo": "datos",
+ "topic": "Sepsis · llenado capilar como meta",
+ "difficulty": "avanzada",
+ "src": "nejm_sepsis24",
+ "vignette": "En un ensayo con hospitales de Colombia y otros países de la región, pacientes con choque séptico se reanimaron según el <span class='hy'>llenado capilar o según el lactato</span>. La mortalidad a 28 días fue de 34,9 % y 43,4 % (P = 0,06). ¿Qué concluyes?",
+ "options": [
+  "El lactato es superior",
+  "El llenado capilar demostró menor mortalidad",
+  "El llenado capilar es una guía válida",
+  "Ninguno sirve para guiar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La diferencia favoreció al llenado capilar, pero no alcanzó significancia estadística. En la práctica se pueden usar ambos.",
+ "pearl": "El llenado capilar no cuesta y se mide junto a la cama.",
+ "trap": "Leer una diferencia numérica con P de 0,06 como superioridad demostrada.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, tabla 2",
+   "texto": "In practice, both methods can be used"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los resultados no lo favorecen.",
+  "No: P de 0,06 no lo demuestra.",
+  "Correcta: orienta la reanimación junto a la cama.",
+  "No: ambos orientan la reanimación."
+ ]
+},
+{
+ "id": "mi-c642",
+ "tipo": "conducta",
+ "topic": "Sepsis · dosis de norepinefrina en aumento",
+ "difficulty": "avanzada",
+ "src": "nejm_sepsis24",
+ "vignette": "Mujer de 66 años con choque séptico, foco drenado y volumen adecuado. Función cardíaca normal en la ecografía. <span class='hy'>La dosis de norepinefrina sube cada hora</span>. ¿Qué vasopresor agregas?",
+ "options": [
+  "Dopamina",
+  "Vasopresina",
+  "Fenilefrina",
+  "Dobutamina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La vasopresina no es una catecolamina. Agregarla reduce la exposición a dosis altas de norepinefrina.",
+ "pearl": "No está definida la dosis exacta de norepinefrina para agregarla.",
+ "trap": "Sumar otra catecolamina con más riesgo de arritmias.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Restoration of Adequate Perfusion",
+   "texto": "is recommended to spare catechol"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es otra catecolamina y causa arritmias.",
+  "Correcta: ahorra catecolaminas.",
+  "No: no es el segundo agente recomendado.",
+  "No: la función cardíaca es normal."
+ ]
+},
+{
+ "id": "mi-c643",
+ "tipo": "conducta",
+ "topic": "Sepsis · corticoide en choque persistente",
+ "difficulty": "dificil",
+ "src": "nejm_sepsis24",
+ "vignette": "Hombre de 57 años con choque séptico. Tiene antibiótico correcto y foco controlado, pero <span class='hy'>sigue con norepinefrina y vasopresina</span>. ¿Qué esquema de corticoide consideras?",
+ "options": [
+  "Hidrocortisona 200 mg al día",
+  "Metilprednisolona 1 g al día",
+  "Dexametasona 20 mg al día",
+  "Ninguno, aumentan la mortalidad"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con vasopresor persistente se considera hidrocortisona, 200 mg al día, con o sin fludrocortisona. Acorta el choque, la ventilación y la estancia en UCI.",
+ "pearl": "El efecto sobre la mortalidad varía entre los estudios.",
+ "trap": "Usar dosis altas en pulsos.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Restoration of Adequate Perfusion",
+   "texto": "hydrocortisone at a dose of 200 mg per day with or without fludrocortisone"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la dosis de estrés.",
+  "No: los pulsos no se recomiendan.",
+  "No: no es el esquema recomendado.",
+  "No: los estudios no muestran ese efecto."
+ ]
+},
+{
+ "id": "mi-c644",
+ "tipo": "conducta",
+ "topic": "Sepsis · deterioro pese al tratamiento",
+ "difficulty": "dificil",
+ "src": "nejm_sepsis24",
+ "vignette": "Mujer de 61 años con sepsis urinaria tratada con ceftriaxona y líquidos. A las 12 horas necesita más vasopresor. La ecografía muestra <span class='hy'>hidronefrosis con un cálculo ureteral</span>. ¿Qué es prioritario?",
+ "options": [
+  "Drenar la vía urinaria",
+  "Litotricia extracorpórea",
+  "Tamsulosina y control",
+  "Inmunoglobulina intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una obstrucción infectada requiere control del foco. El antibiótico no basta y el retraso aumenta la mortalidad, sobre todo en choque.",
+ "pearl": "La extracción del cálculo se deja para cuando ceda la infección.",
+ "trap": "Limitarse a cambiar el antibiótico.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Infection Control",
+   "texto": "relief of anatomical blockage proximal to the site of infection (e.g., biliary or genitourinary strictures)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla el foco.",
+  "No: se difiere hasta resolver la infección.",
+  "No: no descomprime a tiempo.",
+  "No: no controla el foco."
+ ]
+},
+{
+ "id": "mi-c645",
+ "tipo": "datos",
+ "topic": "Sepsis · meta de presión en el adulto mayor",
+ "difficulty": "avanzada",
+ "src": "nejm_sepsis24",
+ "vignette": "Hombre de 78 años con choque séptico. Con norepinefrina en dosis baja mantiene <span class='hy'>PAM de 62 mmHg</span>, llenado capilar normal y diuresis adecuada. ¿Qué apoya la evidencia en mayores de 65 años?",
+ "options": [
+  "Subir la PAM a 75 mmHg",
+  "Subir la PAM a 85 mmHg",
+  "Aceptar una PAM de 60 a 65 mmHg",
+  "Aceptar una PAM de 45 a 50 mmHg"
+ ],
+ "correct": 2,
+ "whyCorrect": "En un ensayo con 2600 pacientes de 65 años o más, la meta de 60 a 65 mmHg redujo el uso de vasopresores sin aumentar la mortalidad.",
+ "pearl": "La meta inicial general es de 65 mmHg y se ajusta según la perfusión.",
+ "trap": "Subir el vasopresor solo por la cifra, con buena perfusión.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Restoration of Adequate Perfusion",
+   "texto": "a lower target of 60 to 65 mm Hg may be safe in some patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrega vasopresor sin beneficio.",
+  "No: agrega vasopresor sin beneficio.",
+  "Correcta: fue segura en ese grupo.",
+  "No: es una presión insuficiente."
+ ]
+},
+{
+ "id": "mi-c646",
+ "tipo": "datos",
+ "topic": "Sepsis · después del alta",
+ "difficulty": "dificil",
+ "src": "nejm_sepsis24",
+ "vignette": "Mujer de 70 años, antes independiente, <span class='hy'>egresa tras una sepsis grave</span>. La familia pregunta qué puede pasar en los meses siguientes. ¿Qué es correcto?",
+ "options": [
+  "No hay secuelas si sale caminando",
+  "Solo quedan secuelas en niños",
+  "El riesgo termina al completar el antibiótico",
+  "Puede haber deterioro cognitivo y reingresos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras la sepsis aumentan el deterioro cognitivo y funcional, los reingresos y la muerte durante meses o años.",
+ "pearl": "El seguimiento temprano en atención primaria se ha asociado con mejor supervivencia.",
+ "trap": "Dar el alta sin plan de seguimiento.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, Sepsis and Septic Shock, sección Recovery and Long-Term Outcomes",
+   "texto": "further health deterioration,hospital readmission, and death in the months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las secuelas pueden aparecer después.",
+  "No: también ocurren en adultos.",
+  "No: el riesgo persiste por meses o años.",
+  "Correcta: son complicaciones frecuentes."
+ ]
 }
 ],
   "fichas": [

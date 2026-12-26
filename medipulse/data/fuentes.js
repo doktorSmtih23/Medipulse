@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_sepsis24", t:"Sepsis and Septic Shock (Meyer NJ, Prescott HC)", r:"New England Journal of Medicine, 2024;391:2133-2146", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2403213"},
+  {id:"nejm_acro25", t:"Acromegaly (Giustina A, Colao A)", r:"New England Journal of Medicine, 2025;393:1926-1939", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2409076"},
   {id:"aha_hcm26", t:"2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy", r:"Circulation, 2026;154", y:2026, k:"guideline", u:"https://doi.org/10.1161/CIR.0000000000001499"},
   {id:"toxins_esc22", t:"French Scorpionism (Mainland and Oversea Territories): Narrative Review of Scorpion Species, Scorpion Venom, and Envenoming Management (Vaucel JA et al.)", r:"Toxins, 2022;14(10):719", y:2022, k:"review", u:"https://doi.org/10.3390/toxins14100719"},
   {id:"toxins_esc21", t:"Comparison of the Scorpionism Caused by Centruroides margaritatus, Tityus pachyurus and Tityus n. sp. aff. metuendus Scorpion Venoms in Colombia (Mendoza-Tobar LL et al.)", r:"Toxins, 2021;13(11):757", y:2021, k:"article", u:"https://doi.org/10.3390/toxins13110757"},
