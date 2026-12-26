@@ -6788,6 +6788,956 @@ MP_CONTENIDO.agregar({
   "No: se necesita estación +2 o mayor y una indicación.",
   "No: quitarla no acorta el expulsivo y causa dolor."
  ]
+},
+{
+ "id": "gin-c204",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Diabetes con retinopatía",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 30 años con diabetes tipo 1 desde los 7 años y <span class='hy'>retinopatía</span>. PA 118/74 mmHg. No quiere embarazo por ahora y pide revisar las opciones contigo. ¿Cuál de estos métodos descartas?",
+ "options": [
+  "Implante subdérmico",
+  "Dispositivo intrauterino de cobre",
+  "Píldora de solo progestágeno",
+  "Inyectable mensual"
+ ],
+ "correct": 3,
+ "whyCorrect": "El inyectable mensual contiene estrógeno. Los métodos combinados se contraindican si la diabetes lleva más de 20 años o tiene complicaciones vasculares, renales o retinianas.",
+ "pearl": "La mayoría de las mujeres con diabetes puede usar casi cualquier método.",
+ "trap": "Pensar que el inyectable mensual es de solo progestágeno, como el trimestral.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "los métodos hormonales combinados están contraindicados, particularmente cuando la enfermedad tiene una duración mayor de 20 años o cuando se asocia a complicaciones vasculares, nefropatía o retinopatía"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es de solo progestágeno y puede usarlo.",
+  "No: no contiene hormonas y puede usarlo.",
+  "No: no contiene estrógeno y puede usarla.",
+  "Correcta: es un método combinado y aquí está contraindicado."
+ ]
+},
+{
+ "id": "gin-c205",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Trombosis en anticoagulación",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 34 años con <span class='hy'>trombosis venosa profunda hace 3 meses</span>, mientras tomaba anticonceptivos orales combinados. Recibe apixabán. Quiere un método eficaz y no acepta dispositivos intrauterinos. ¿Cuál le ofreces?",
+ "options": [
+  "Inyectable trimestral",
+  "Anillo vaginal",
+  "Parche transdérmico",
+  "Inyectable mensual"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con antecedente de trombosis y anticoagulación, los métodos de solo progestágeno son categoría 2. Los combinados son categoría 4 por cualquier vía.",
+ "pearl": "El inyectable trimestral suprime la ovulación y puede disminuir los quistes hemorrágicos en la mujer anticoagulada.",
+ "trap": "Creer que el anillo o el parche evitan el riesgo de trombosis por no ser orales.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "los métodos anticonceptivos de solo progestágeno se clasifican como categoría 2, dado que sus beneficios superan generalmente los riesgos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es de solo progestágeno, categoría 2.",
+  "No: contiene estrógeno, categoría 4.",
+  "No: contiene estrógeno, categoría 4.",
+  "No: contiene estrógeno, categoría 4."
+ ]
+},
+{
+ "id": "gin-c206",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Hipertensión no controlada",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 43 años con hipertensión crónica que usa <span class='hy'>medroxiprogesterona trimestral</span> desde hace 4 años, sin molestias. Toma el losartán de forma irregular. Hoy tiene PA 166/104 mmHg, sin síntomas. Además de ajustar el antihipertensivo, ¿qué haces con el método?",
+ "options": [
+  "Continuarlo sin cambios",
+  "Pasar al inyectable mensual",
+  "Pasar a un dispositivo de cobre",
+  "Pasar a la píldora combinada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con PA de 160/100 mmHg o más, la medroxiprogesterona de depósito es categoría 3. Conviene un método con mejor perfil cardiovascular, como el dispositivo de cobre.",
+ "pearl": "El cambio va junto con educación para mejorar la adherencia al antihipertensivo.",
+ "trap": "Dejar el método porque lo ha tolerado bien durante años.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "definida por cifras iguales o superiores a 160/100 mmHg, el acetato de medroxiprogesterona de depósito se clasifica como categoría 3"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con esas cifras los riesgos superan los beneficios.",
+  "No: el estrógeno aumenta el riesgo cardiovascular.",
+  "Correcta: no tiene hormonas ni efecto cardiovascular.",
+  "No: el estrógeno aumenta el riesgo cardiovascular."
+ ]
+},
+{
+ "id": "gin-c207",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Dispositivo intrauterino en el puerperio",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 25 años, <span class='hy'>12 días después</span> de un parto vaginal sin complicaciones. Lacta y pide el dispositivo intrauterino de cobre. El útero involuciona bien y no hay signos de infección. Según los criterios de la OMS, ¿cuándo se lo insertas?",
+ "options": [
+  "Hoy mismo, en esta consulta",
+  "Desde las 4 semanas del parto",
+  "Desde los 6 meses del parto",
+  "Al terminar la lactancia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Entre las 48 horas y las 4 semanas del parto, los dispositivos intrauterinos son categoría 3, sobre todo por el riesgo de expulsión. Después de las 4 semanas son categoría 1.",
+ "pearl": "En las primeras 48 horas, el de cobre es categoría 1 y el de levonorgestrel, categoría 2.",
+ "trap": "Aplicar el criterio de los CDC, que ponen este intervalo en categoría 2.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "Entre las 48 horas y las 4 semanas posparto, ambos dispositivos permanecen clasificados como categoría 3"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está en el intervalo con más riesgo de expulsión.",
+  "Correcta: desde entonces no hay restricción.",
+  "No: retrasa el método sin beneficio.",
+  "No: la lactancia no impide usarlo."
+ ]
+},
+{
+ "id": "gin-c208",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Emergencia repetida en el mismo ciclo",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 22 años que tomó <span class='hy'>levonorgestrel de emergencia hace 8 días</span>. Anoche se rompió el preservativo y consulta a las 14 horas. No quiere un dispositivo intrauterino. La prueba de embarazo es negativa. ¿Qué haces?",
+ "options": [
+  "Esperar la próxima menstruación",
+  "Negarla: ya la usó en este ciclo",
+  "Formular media dosis esta vez",
+  "Dar de nuevo la dosis habitual"
+ ],
+ "correct": 3,
+ "whyCorrect": "La anticoncepción oral de emergencia puede repetirse en el mismo ciclo sin restricción: es categoría 1.",
+ "pearl": "Aprovecha la consulta para ofrecer un método regular.",
+ "trap": "Negar la segunda dosis por miedo a un daño que no está demostrado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "el uso repetido de la anticoncepción oral de emergencia dentro de un mismo ciclo menstrual"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "las recomendaciones actuales establecen que puede utilizarse sin restricciones (categoría 1)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: pierde la ventana para evitar el embarazo.",
+  "No: repetirla no está restringido.",
+  "No: la dosis no se reduce al repetirla.",
+  "Correcta: puede usarse otra vez en el mismo ciclo."
+ ]
+},
+{
+ "id": "gin-c209",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · VIH avanzado",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Mujer de 29 años con <span class='hy'>VIH en estadio 4 de la OMS</span> que inició terapia antirretroviral hace 3 semanas. No ha usado anticoncepción. Quiere un método de larga duración, además del preservativo. ¿Cuál puede iniciar sin restricción?",
+ "options": [
+  "Implante subdérmico",
+  "Dispositivo de cobre",
+  "Dispositivo de levonorgestrel",
+  "Diafragma con espermicida"
+ ],
+ "correct": 0,
+ "whyCorrect": "El implante es categoría 1 en mujeres con terapia antirretroviral. En los estadios 3 y 4 no se recomienda iniciar dispositivos intrauterinos (categoría 3).",
+ "pearl": "Si ya tenía el dispositivo cuando la enfermedad avanzó, puede continuarlo: es categoría 2.",
+ "trap": "Aplicar al VIH avanzado la recomendación de la infección asintomática.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "Las mujeres en tratamiento con TAR pueden utilizar métodos hormonales combinados, píldora de solo progestágeno e implante subdérmico sin restricciones (categoría 1)"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Criterios de elegibilidad OMS",
+   "texto": "no se recomienda iniciar el sistema intrauterino liberador de levonorgestrel (categoría 3)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es categoría 1 con cualquier esquema antirretroviral.",
+  "No: iniciarlo en estadio 4 es categoría 3.",
+  "No: iniciarlo en estadio 4 es categoría 3.",
+  "No: es poco eficaz y no es de larga duración."
+ ]
+},
+{
+ "id": "gin-c210",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Disnea en el embarazo: gases arteriales normales",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 32 semanas, sin síntomas respiratorios. Antes de una cirugía menor le toman gases arteriales: <span class='hy'>pH 7,44, PaCO₂ 30 mmHg, HCO₃ 20 mmol/L y PaO₂ 104 mmHg</span>. ¿Cómo los interpretas?",
+ "options": [
+  "Acidosis metabólica compensada",
+  "Alcalosis respiratoria del embarazo",
+  "Hiperventilación por embolia",
+  "Alcalosis metabólica compensada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La progesterona estimula la ventilación. Baja la PaCO₂ y el riñón compensa eliminando bicarbonato.",
+ "pearl": "En el embarazo son normales una PaCO₂ de 28 a 32 mmHg y un bicarbonato de 18 a 21 mmol/L.",
+ "trap": "Tomar el bicarbonato bajo como una acidosis metabólica sin mirar el pH.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "alcanza niveles plasmáticos de 28-32 mmHg, y el bicarbonato disminuye a 18-21 mmol/L"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el pH está en el límite alto, no bajo.",
+  "Correcta: son los valores esperados en la gestación.",
+  "No: no tiene síntomas y la PaO₂ es normal.",
+  "No: el bicarbonato está bajo, no alto."
+ ]
+},
+{
+ "id": "gin-c211",
+ "tipo": "datos",
+ "topic": "Obstetricia · Disnea en el embarazo: PaCO₂ en la crisis asmática",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 29 semanas con crisis asmática. Tras una hora de tratamiento está somnolienta y tiene FR 32/min y SpO₂ 92 % con oxígeno. Los gases muestran <span class='hy'>PaCO₂ 41 mmHg</span>. Un colega dice que ese valor es normal. ¿Qué le respondes?",
+ "options": [
+  "Es normal: puede ir a sala general",
+  "Es bajo: indica hiperventilación",
+  "Es alto: indica fallo ventilatorio",
+  "Es esperable en el tercer trimestre"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la gestante la PaCO₂ normal es de 28 a 32 mmHg. Un valor de 41 con taquipnea y somnolencia indica que se está agotando.",
+ "pearl": "El valor «normal» de la mujer no gestante es una alarma en el embarazo.",
+ "trap": "Leer los gases con los rangos de la mujer no gestante.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "alcanza niveles plasmáticos de 28-32 mmHg"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "niveles elevados implican dificultad para la eliminación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es alto para una gestante y está empeorando.",
+  "No: la hiperventilación bajaría la PaCO₂.",
+  "Correcta: no logra eliminar el CO₂.",
+  "No: lo esperable es de 28 a 32 mmHg."
+ ]
+},
+{
+ "id": "gin-c212",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Disnea en el embarazo: síntomas nocturnos en el puerperio",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Mujer de 36 años, <span class='hy'>3 semanas después del parto</span>. Desde hace 5 días se despierta ahogada y duerme con tres almohadas. PA 118/76 mmHg, FC 112/min, SpO₂ 94 %, edema de piernas y estertores en las bases. ¿Qué estudio orienta mejor la causa?",
+ "options": [
+  "Espirometría con broncodilatador",
+  "Ferritina y hemoglobina",
+  "Ecografía Doppler de piernas",
+  "Ecocardiograma transtorácico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ortopnea y la disnea paroxística nocturna obligan a buscar con urgencia edema pulmonar y causa cardíaca, como la cardiomiopatía periparto.",
+ "pearl": "Un NT-proBNP menor de 300 pg/mL hace improbable la insuficiencia cardíaca aguda.",
+ "trap": "Atribuir los síntomas al cansancio normal del puerperio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "despertarse en la noche con disnea o necesitar dormir apoyada en almohadas. Estos síntomas ameritan una investigación urgente para el edema pulmonar y las causas cardíacas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro es de congestión, no de broncoespasmo.",
+  "No: la anemia no explica los estertores.",
+  "No: el cuadro orienta a congestión, no a embolia.",
+  "Correcta: evalúa la función del ventrículo izquierdo."
+ ]
+},
+{
+ "id": "gin-c213",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Disnea en el embarazo: radiografía de tórax",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 14 semanas con fiebre, tos y dolor pleurítico de 3 días. SpO₂ 93 % y crepitantes en la base derecha. <span class='hy'>Teme que los rayos X dañen al bebé</span>. ¿Qué haces?",
+ "options": [
+  "Radiografía de tórax ahora",
+  "Radiografía después de la semana 20",
+  "Tomografía de tórax con contraste",
+  "Antibiótico sin hacer ninguna imagen"
+ ],
+ "correct": 0,
+ "whyCorrect": "La dosis fetal de una radiografía de tórax es mínima, cercana a 0,002 mGy. El beneficio de encontrar la causa supera ese riesgo.",
+ "pearl": "La radiografía de tórax debe hacerse en la valoración inicial de toda gestante con disnea.",
+ "trap": "Retrasar el diagnóstico de la madre por un riesgo fetal insignificante.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "es mínima (aproximadamente 0.002 mGy), y se ve superada por la posibilidad de diagnosticar la causa de la disnea materna"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la dosis fetal es mínima y el beneficio es claro.",
+  "No: retrasa el diagnóstico de una neumonía.",
+  "No: irradia más y no es el estudio inicial.",
+  "No: la hipoxemia exige confirmar la causa."
+ ]
+},
+{
+ "id": "gin-c214",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Disnea en el embarazo: cuándo es fisiológica",
+ "difficulty": "basica",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 17 semanas con <span class='hy'>falta de aire leve y gradual</span> desde hace un mes. Sube las escaleras de su casa sin detenerse y duerme acostada. FC 86/min, FR 18/min, SpO₂ 98 %. Hemoglobina 12,3 g/dL y auscultación normal. ¿Cuál es la causa más probable?",
+ "options": [
+  "Compresión del diafragma por el útero",
+  "Embolia pulmonar pequeña",
+  "Aumento normal de la ventilación",
+  "Cardiomiopatía del embarazo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es fisiológica: apareció temprano y poco a poco, no la limita y el examen es normal. Se debe a la mayor ventilación, no al tamaño del útero.",
+ "pearl": "Una gestante debería poder subir una escalera sin parar. Si no puede, hay que estudiarla.",
+ "trap": "Culpar al útero, que a las 20 semanas apenas llega al ombligo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "La dificultad respiratoria debida a cambios fisiológicos generalmente ocurre de manera gradual y puede presentarse temprano en el embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: a esta edad el útero no llega al ombligo.",
+  "No: suele ser súbita, con taquicardia o hipoxemia.",
+  "Correcta: es gradual, temprana y sin signos de alarma.",
+  "No: daría ortopnea o signos de congestión."
+ ]
+},
+{
+ "id": "gin-c215",
+ "tipo": "datos",
+ "topic": "Obstetricia · Disnea en el embarazo: desaturación rápida en la apnea",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 38 semanas que requiere anestesia general urgente. Durante la intubación, la SpO₂ <span class='hy'>cae mucho más rápido</span> que en una paciente no gestante. Además del mayor consumo de oxígeno, ¿qué cambio pulmonar lo explica?",
+ "options": [
+  "Menor volumen corriente",
+  "Menor capacidad vital",
+  "Menor ventilación por minuto",
+  "Menor capacidad residual funcional"
+ ],
+ "correct": 3,
+ "whyCorrect": "La capacidad residual funcional baja cerca de 20 % al término. Queda menos reserva de oxígeno para tolerar la apnea.",
+ "pearl": "La capacidad vital casi no cambia y el volumen corriente aumenta de 30 a 35 %.",
+ "trap": "Pensar que todos los volúmenes pulmonares bajan en el embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "las mujeres tienden a estar más cerca del límite de su reserva respiratoria en el embarazo tardío y pueden desaturarse rápidamente si se vuelven apnéicas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta durante el embarazo.",
+  "No: se mantiene casi igual.",
+  "No: aumenta de 20 a 40 %.",
+  "Correcta: es la reserva de oxígeno durante la apnea."
+ ]
+},
+{
+ "id": "gin-c216",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Desgarro del esfínter anal: clasificación",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Tras un parto con fórceps hay un desgarro perineal. Al explorarlo ves roto cerca del <span class='hy'>70 % del grosor del esfínter anal externo</span>. El esfínter interno y la mucosa anal están íntegros. ¿Qué grado es?",
+ "options": [
+  "Segundo grado",
+  "Tercer grado 3A",
+  "Tercer grado 3B",
+  "Tercer grado 3C"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es 3B porque compromete más del 50 % del esfínter externo sin lesionar el interno.",
+ "pearl": "Si dudas entre dos subtipos, clasifícalo en el grado mayor.",
+ "trap": "Llamarlo 3C sin que el esfínter interno esté lesionado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1",
+   "texto": "3B Más del 50 % del grosor del esfínter anal externo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el segundo grado respeta el esfínter anal.",
+  "No: es menos del 50 % del esfínter externo.",
+  "Correcta: más del 50 % con el interno íntegro.",
+  "No: exige lesión del esfínter interno."
+ ]
+},
+{
+ "id": "gin-c217",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Desgarro del esfínter anal: periné íntegro",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Primípara que acaba de tener un parto con vacuum. El <span class='hy'>periné se ve íntegro</span> y hay un desgarro vaginal posterior pequeño que no sangra. Con su consentimiento, ¿qué no puedes omitir antes de terminar la atención?",
+ "options": [
+  "Ecografía endoanal",
+  "Tacto rectal",
+  "Manometría anal",
+  "Anoscopia"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tacto rectal se hace en todas, aunque el periné esté íntegro. Es la forma de detectar en ese momento un ojal rectovaginal o una lesión oculta del esfínter.",
+ "pearl": "En el ojal se rompen la vagina y la mucosa anal, con los esfínteres íntegros.",
+ "trap": "Dar por sano el esfínter porque la piel perineal está intacta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "es de vital importancia que el examen sistemático siempre incluya la maniobra de pill-rolling o el tacto rectal, ya que es la única manera de realizar el diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hace parte de la revisión inmediata.",
+  "Correcta: detecta lesiones ocultas y ojales rectovaginales.",
+  "No: estudia la función, no la lesión inmediata.",
+  "No: el tacto es la maniobra recomendada."
+ ]
+},
+{
+ "id": "gin-c218",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Desgarro del esfínter anal: reparación diferida",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Son las 2 a. m. y una puérpera tiene un desgarro que compromete ambos esfínteres. <span class='hy'>No sangra y está estable</span>. El ginecólogo con experiencia y el quirófano estarán disponibles en 7 horas. ¿Qué haces?",
+ "options": [
+  "Repararlo ya en la sala de partos",
+  "Suturar solo la piel y dar de alta",
+  "Dejarlo cicatrizar y operar en 3 meses",
+  "Esperar y repararlo en quirófano"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si no hay recursos, la reparación puede retrasarse hasta 12 horas sin peores resultados. Es mejor hacerla en quirófano y con personal capacitado.",
+ "pearl": "En un ensayo, reparar a las 8 a 12 horas dio la misma continencia al año.",
+ "trap": "Reparar de prisa, con mala luz y sin relajación muscular.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "se puede retrasar su reparación hasta 12 horas sin efectos negativos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan exposición, anestesia y experiencia.",
+  "No: deja los esfínteres sin reparar.",
+  "No: la reparación debe ser temprana.",
+  "Correcta: está dentro de las 12 horas y es más segura."
+ ]
+},
+{
+ "id": "gin-c219",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Desgarro del esfínter anal: profilaxis antibiótica",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Vas a reparar en quirófano un desgarro perineal de <span class='hy'>cuarto grado</span>. La paciente pesa 68 kg, no tiene alergias y no recibió antibióticos durante el parto. ¿Qué profilaxis eliges?",
+ "options": [
+  "Cefazolina más metronidazol",
+  "Ampicilina más gentamicina",
+  "Cefazolina como único agente",
+  "Ninguna si se lava bien la herida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los desgarros de tercer y cuarto grado se tratan como heridas contaminadas. La profilaxis debe cubrir anaerobios.",
+ "pearl": "Otra opción es una cefalosporina de segunda generación, como la cefoxitina.",
+ "trap": "Usar solo cefazolina, como en una cesárea, sin cubrir anaerobios.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "tratar los desgarros grado III y IV como lesiones contaminadas por lo que se deberían administrar profilaxis antibiótica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cubre la flora de la piel y los anaerobios.",
+  "No: no es el esquema recomendado y cubre mal anaerobios.",
+  "No: no cubre los anaerobios del recto.",
+  "No: es una herida contaminada y requiere profilaxis."
+ ]
+},
+{
+ "id": "gin-c220",
+ "tipo": "datos",
+ "topic": "Obstetricia · Desgarro del esfínter anal: ángulo de la episiotomía",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Vas a atender un parto con vacuum en una primípara y decides hacer una <span class='hy'>episiotomía mediolateral</span>. ¿Qué ángulo desde la línea media ayuda a proteger el esfínter anal?",
+ "options": [
+  "15°",
+  "30°",
+  "45°",
+  "60°"
+ ],
+ "correct": 3,
+ "whyCorrect": "La episiotomía mediolateral se hace a 60° de la línea media, desde la horquilla posterior. La medial va directo hacia el esfínter.",
+ "pearl": "La episiotomía se reserva para casos seleccionados: no se hace de rutina.",
+ "trap": "Hacer un corte muy cerrado, que se comporta como una episiotomía medial.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "son realizadas en un ángulo lateral de 60° desde la línea media de la horquilla posterior"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: queda casi en la línea media.",
+  "No: pasa muy cerca del esfínter.",
+  "No: es menor que el ángulo recomendado.",
+  "Correcta: aleja el corte del esfínter anal."
+ ]
+},
+{
+ "id": "gin-c221",
+ "tipo": "datos",
+ "topic": "Obstetricia · Desgarro del esfínter anal: prevención en el expulsivo",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Una gestante de 39 semanas pregunta qué medida tiene <span class='hy'>evidencia para disminuir los desgarros del esfínter</span> durante el parto vaginal. ¿Cuál le recomiendas?",
+ "options": [
+  "Masaje perineal desde la semana 35",
+  "Compresas calientes en el expulsivo",
+  "Episiotomía de rutina",
+  "Cesárea programada"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las compresas calientes en el periné durante la segunda etapa redujeron las lesiones del esfínter a cerca de la mitad (RR 0,48).",
+ "pearl": "El masaje prenatal reduce los desgarros que necesitan sutura, pero no los de tercer y cuarto grado.",
+ "trap": "Atribuir al masaje perineal una protección del esfínter que no se demostró.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "Se ha encontrado una disminución significativa con un RR = 0,48 (IC = 0,28-0,84)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS",
+   "texto": "los masajes perineales no logran la prevención de las lesiones obstétricas del esfínter anal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no redujo las lesiones del esfínter.",
+  "Correcta: redujeron las lesiones del esfínter.",
+  "No: la recomendación es restringirla.",
+  "No: no se recomienda de rutina para esto."
+ ]
+},
+{
+ "id": "gin-c222",
+ "tipo": "conducta",
+ "topic": "Ginecología · Incontinencia de urgencia: elección del fármaco",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 66 años con incontinencia de urgencia. No mejoró tras 4 meses de entrenamiento vesical y ejercicios del piso pélvico. Tiene <span class='hy'>glaucoma de ángulo cerrado y estreñimiento</span>. PA 122/76 mmHg y residuo posmiccional normal. ¿Qué fármaco eliges?",
+ "options": [
+  "Oxibutinina",
+  "Solifenacina",
+  "Tolterodina",
+  "Mirabegrón"
+ ],
+ "correct": 3,
+ "whyCorrect": "El mirabegrón relaja el detrusor por los receptores beta-3, con eficacia similar y menos sequedad y estreñimiento. Los antimuscarínicos están contraindicados en su glaucoma.",
+ "pearl": "El mirabegrón puede subir la presión arterial: hay que controlarla.",
+ "trap": "Creer que un antimuscarínico selectivo M3 es seguro en el glaucoma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incontinencia de urgencia",
+   "texto": "Los metaanálisis han demostrado que el mirabegrón tiene una eficacia comparable a la de los anticolinérgicos disponibles, pero con una incidencia significativamente menor de sequedad bucal y estreñimiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es antimuscarínico, contraindicado en su glaucoma.",
+  "No: es antimuscarínico, contraindicado en su glaucoma.",
+  "No: es antimuscarínico, contraindicado en su glaucoma.",
+  "Correcta: actúa en receptores beta-3, no en los muscarínicos."
+ ]
+},
+{
+ "id": "gin-c223",
+ "tipo": "conducta",
+ "topic": "Ginecología · Incontinencia de urgencia: presión arterial sin control",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 59 años que pierde orina antes de alcanzar el baño, pese a 3 meses de terapia conductual. No tiene glaucoma ni retención. Su PA sigue en <span class='hy'>178/108 mmHg</span> y están ajustando el tratamiento. ¿Qué medicamento para la vejiga puede empezar?",
+ "options": [
+  "Solifenacina",
+  "Mirabegrón",
+  "Duloxetina",
+  "Estrógeno oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "La hipertensión no controlada contraindica el mirabegrón. Sin glaucoma ni retención, un antimuscarínico es adecuado.",
+ "pearl": "Se prefieren las formulaciones de liberación prolongada o los antimuscarínicos selectivos, por su mejor tolerancia.",
+ "trap": "Formular mirabegrón a todas por sus menos efectos anticolinérgicos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1",
+   "texto": "Hipersensibilidad a mirabegron, retención urinaria signiﬁcativa, hipertensión no controlada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no tiene contraindicaciones para usarla.",
+  "No: está contraindicado si la hipertensión no está controlada.",
+  "No: se ha usado en la de esfuerzo y puede subir la PA.",
+  "No: la terapia sistémica empeora la incontinencia."
+ ]
+},
+{
+ "id": "gin-c224",
+ "tipo": "conducta",
+ "topic": "Ginecología · Incontinencia de urgencia: deterioro cognitivo",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 84 años con <span class='hy'>demencia moderada</span> que vive con su hija. Moja el pañal porque avisa tarde cuando siente ganas. El uroanálisis es normal y no tiene retención. ¿Qué medida inicial es la más apropiada?",
+ "options": [
+  "Oxibutinina oral",
+  "Sonda vesical permanente",
+  "Micción inducida por la cuidadora",
+  "Diario miccional y autocontrol"
+ ],
+ "correct": 2,
+ "whyCorrect": "En pacientes con deterioro cognitivo se recomienda la micción inducida: la cuidadora le propone ir al baño a intervalos regulares.",
+ "pearl": "El entrenamiento vesical exige colaborar y aplazar el deseo, algo difícil en la demencia.",
+ "trap": "Empezar un anticolinérgico, que puede causarle más confusión.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incontinencia de urgencia",
+   "texto": "la micción inducida en pacientes con deterioro cognitivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede aumentar la confusión.",
+  "No: aumenta el riesgo de infección y no está indicada.",
+  "Correcta: es la terapia conductual para este caso.",
+  "No: requiere una colaboración que ella no puede dar."
+ ]
+},
+{
+ "id": "gin-c225",
+ "tipo": "datos",
+ "topic": "Ginecología · Incontinencia de urgencia: toxina botulínica",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 52 años con urgencia e incontinencia que no cedieron con terapia física, un antimuscarínico ni mirabegrón. Escoge la <span class='hy'>toxina botulínica en el detrusor</span>. ¿De qué complicación debes advertirle porque puede requerir cateterismo?",
+ "options": [
+  "Fístula vesicovaginal",
+  "Estenosis uretral",
+  "Retención urinaria",
+  "Perforación vesical"
+ ],
+ "correct": 2,
+ "whyCorrect": "La toxina inhibe la liberación de acetilcolina y puede causar retención en 4 a 10 % de las pacientes. Algunas necesitan cateterismo intermitente.",
+ "pearl": "El efecto dura de 6 a 12 meses y se puede repetir la inyección.",
+ "trap": "Ofrecerla sin preguntar si aceptaría cateterismo intermitente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incontinencia de urgencia",
+   "texto": "con tasas de retención del 4 % al 10 %, y requerimiento en algunos casos de cateterismo intermitente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es una complicación descrita como habitual.",
+  "No: la aplicación no produce este efecto esperado.",
+  "Correcta: ocurre en 4 a 10 % de los casos.",
+  "No: no es la complicación frecuente que obliga a sondar."
+ ]
+},
+{
+ "id": "gin-c226",
+ "tipo": "conducta",
+ "topic": "Ginecología · Incontinencia de urgencia: estudio inicial",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 47 años que hace 6 meses siente ganas súbitas de orinar y a veces no alcanza a llegar. <span class='hy'>No tiene síntomas neurológicos</span>, dolor ni hematuria. El examen pélvico es normal. ¿Con qué empiezas el estudio?",
+ "options": [
+  "Urodinamia multicanal",
+  "Cistoscopia ambulatoria",
+  "Resonancia de columna lumbar",
+  "Uroanálisis y diario miccional"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico. Primero se descarta infección y se registra el patrón con un diario de 2 a 3 días.",
+ "pearl": "La urodinamia se reserva para dudas, síntomas mixtos, falla del tratamiento o enfermedad neurológica.",
+ "trap": "Pedir urodinamia a toda paciente con incontinencia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Incontinencia de urgencia",
+   "texto": "El análisis de orina es una parte esencial del diagnóstico inicial para descartar infecciones del tracto urinario"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incontinencia de urgencia",
+   "texto": "Un diario miccional de 2 a 3 días puede proporcionar información valiosa"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para casos seleccionados.",
+  "No: no hay hematuria ni datos que la justifiquen.",
+  "No: no tiene síntomas neurológicos.",
+  "Correcta: es suficiente para la evaluación inicial."
+ ]
+},
+{
+ "id": "gin-c227",
+ "tipo": "conducta",
+ "topic": "Ginecología · Menopausia: diagnóstico del síndrome genitourinario",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 56 años, última menstruación a los 51. Consulta por ardor vulvar, dispareunia y disuria. Los urocultivos son negativos. La <span class='hy'>vagina se ve pálida y sin rugosidades</span>, sin flujo ni lesiones. ¿Qué necesitas para diagnosticar el síndrome genitourinario?",
+ "options": [
+  "FSH mayor de 40 mUI/mL",
+  "Estradiol sérico bajo",
+  "Índice de maduración vaginal",
+  "Nada más: es clínico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico se hace con síntomas molestos, signos compatibles y exclusión de otras causas. Las hormonas en sangre no lo confirman ni lo descartan.",
+ "pearl": "El pH vaginal mayor de 5 y el índice de maduración se usan en estudios, pero no son esenciales en la consulta.",
+ "trap": "Pedir FSH y estradiol antes de tratar a la paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome genitourinario",
+   "texto": "Los exámenes en sangre de los niveles de hormonas sexuales no confirman ni excluyen el diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no confirma ni descarta el síndrome.",
+  "No: no hay un nivel que defina el síndrome.",
+  "No: es útil en estudios, no en la práctica diaria.",
+  "Correcta: tiene síntomas, signos y otras causas descartadas."
+ ]
+},
+{
+ "id": "gin-c228",
+ "tipo": "conducta",
+ "topic": "Ginecología · Menopausia: cáncer de mama y síntomas leves",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 53 años en tratamiento con <span class='hy'>anastrozol por cáncer de mama</span>. Tiene resequedad vaginal leve y molestia ocasional en las relaciones. No ha usado ningún tratamiento. ¿Qué le ofreces primero?",
+ "options": [
+  "Humectante vaginal y lubricante",
+  "Estriol en crema vaginal",
+  "Terapia hormonal combinada",
+  "Láser vaginal fraccionado"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los humectantes y lubricantes son la primera línea si los síntomas son leves o los estrógenos están contraindicados.",
+ "pearl": "El humectante se usa 2 o 3 veces por semana; el lubricante, durante las relaciones.",
+ "trap": "Empezar estrógeno vaginal sin probar antes lo no hormonal ni consultar con oncología.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome genitourinario",
+   "texto": "son la primera línea para aquellas con síntomas leves, y son la opción más escogida por aquellas con contraindicación para estrógenos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es eficaz en síntomas leves y no tiene hormonas.",
+  "No: se reserva para fallas y de acuerdo con oncología.",
+  "No: está contraindicada por el cáncer de mama.",
+  "No: varias sociedades advierten contra su uso para esto."
+ ]
+},
+{
+ "id": "gin-c229",
+ "tipo": "conducta",
+ "topic": "Ginecología · Menopausia: infecciones urinarias recurrentes",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 67 años con <span class='hy'>4 infecciones urinarias en el último año</span>, todas confirmadas con cultivo. Tiene urgencia, resequedad y mucosa vaginal delgada. La ecografía renal es normal y no ha tenido cáncer. ¿Qué tratamiento actúa sobre la causa de fondo?",
+ "options": [
+  "Estrógeno oral diario",
+  "Progesterona micronizada",
+  "Estrógeno vaginal",
+  "Oxibutinina"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estrógeno vaginal recupera el epitelio y los lactobacilos y baja el pH. Así disminuyen las infecciones recurrentes y los síntomas urinarios.",
+ "pearl": "Como la dosis es baja, no necesita progestágeno aunque tenga útero.",
+ "trap": "Repetir ciclos de antibiótico sin tratar la falta de estrógeno local.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndrome genitourinario",
+   "texto": "además disminuye las infecciones urinarias recurrentes y los síntomas urinarios bajos (frecuencia, urgencia, disuria)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía sistémica no se indica solo por esto.",
+  "No: no corrige el epitelio vaginal.",
+  "Correcta: restaura la mucosa y la flora protectora.",
+  "No: alivia la urgencia, pero no previene infecciones."
+ ]
+},
+{
+ "id": "gin-c230",
+ "tipo": "conducta",
+ "topic": "Ginecología · Infertilidad: cuándo empezar el estudio",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer de <span class='hy'>37 años que busca embarazo desde hace 7 meses</span>, con relaciones frecuentes y sin anticoncepción. Sus ciclos son regulares y no tiene antecedentes de importancia. ¿Qué le recomiendas?",
+ "options": [
+  "Esperar a completar 12 meses",
+  "Estudiar a la pareja ahora",
+  "Esperar a completar 24 meses",
+  "Remitir directo a fertilización in vitro"
+ ],
+ "correct": 1,
+ "whyCorrect": "Desde los 35 años, la infertilidad se define tras 6 meses sin embarazo. Se estudia a los dos a la vez.",
+ "pearl": "Antes de los 35 años el plazo es de 12 meses, salvo que haya factores de riesgo.",
+ "trap": "Aplicar a todas el plazo de 12 meses.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad",
+   "texto": "o después de 6 meses si la mujer tiene 35 años o más"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese plazo es para menores de 35 años.",
+  "Correcta: ya cumple el criterio por su edad.",
+  "No: retrasa el estudio sin justificación.",
+  "No: primero hay que buscar la causa."
+ ]
+},
+{
+ "id": "gin-c231",
+ "tipo": "datos",
+ "topic": "Ginecología · Infertilidad: progesterona lútea",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 28 años en estudio por infertilidad. Sus ciclos duran <span class='hy'>35 días, con poca variación</span>. Quieres medir la progesterona para confirmar la ovulación. ¿Qué día del ciclo la programas?",
+ "options": [
+  "Día 3",
+  "Día 14",
+  "Día 21",
+  "Día 28"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se mide cerca de una semana antes de la menstruación esperada. En un ciclo de 35 días corresponde al día 28.",
+ "pearl": "Un valor de 3 ng/mL o más es evidencia de ovulación.",
+ "trap": "Pedirla el día 21 en todas: solo sirve si el ciclo es de 28 días.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad",
+   "texto": "la medición de progesterona lútea (aproximadamente 1 semana antes del inicio esperado de la menstruación) se puede utilizar como evidencia de ovulación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la fase folicular, útil para la FSH.",
+  "No: en este ciclo aún no ha ovulado.",
+  "No: en este ciclo coincide con la ovulación.",
+  "Correcta: es una semana antes de la menstruación esperada."
+ ]
+},
+{
+ "id": "gin-c232",
+ "tipo": "conducta",
+ "topic": "Ginecología · Infertilidad: espermograma alterado",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Pareja con 14 meses de infertilidad. La evaluación de ella es normal. El primer espermograma de él, tomado con 3 días de abstinencia, muestra <span class='hy'>9 millones de espermatozoides/mL</span>. Él no tiene antecedentes de importancia. ¿Qué sigue?",
+ "options": [
+  "Repetirlo al cabo de un mes",
+  "Biopsia testicular",
+  "Formular testosterona",
+  "Diagnosticar infertilidad inexplicada"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una concentración menor de 15 millones/mL indica oligozoospermia, pero el resultado se confirma con otra muestra un mes después.",
+ "pearl": "El factor masculino participa hasta en la mitad de los casos.",
+ "trap": "Definir un factor masculino con una sola muestra.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad",
+   "texto": "van a requerir una segunda evaluación después de un mes de la primera muestra, antes de tomar la decisión"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay que confirmar la alteración.",
+  "No: es invasiva y prematura.",
+  "No: la testosterona externa inhibe la espermatogénesis.",
+  "No: exige que los estudios básicos sean normales."
+ ]
+},
+{
+ "id": "gin-c233",
+ "tipo": "conducta",
+ "topic": "Ginecología · Infertilidad: histerosalpingografía",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 31 años con infertilidad y sin antecedentes pélvicos. La histerosalpingografía informa <span class='hy'>obstrucción tubárica proximal bilateral</span>. En este contexto, el valor predictivo positivo del examen es 38 % y el negativo, 94 %. ¿Cómo procedes?",
+ "options": [
+  "Diagnosticar factor tubárico definitivo",
+  "Programar salpingectomía bilateral",
+  "Confirmar con otro estudio",
+  "Repetirla solo si hay dolor pélvico"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con un valor predictivo positivo de 38 %, la mayoría de las obstrucciones informadas no son reales. Se confirma con otro estudio antes de tratar.",
+ "pearl": "En cambio, un resultado normal es confiable: el valor predictivo negativo es 94 %.",
+ "trap": "Tomar como definitiva una obstrucción vista en un solo examen.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad",
+   "texto": "su valor predictivo positivo de 38 % y negativo de 94 %, obliga a utilizar estudios adicionales cuando se detecta una obstrucción tubárica por este medio"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más probable un falso positivo.",
+  "No: sería irreversible y sin confirmación.",
+  "Correcta: el resultado positivo es poco confiable.",
+  "No: el dolor no define la necesidad de confirmar."
+ ]
 }
 ],
   "fichas": [
