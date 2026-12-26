@@ -546,8 +546,132 @@ MP_CONTENIDO.agregar({
         "No: la toxicidad anticolinérgica cursa con tono y reflejos normales, no con rigidez en tubo de plomo.",
         "Correcta: curso en días, hipocinesia, rigidez en tubo de plomo e hiporreflexia son el cuadro típico de SNM."
       ]
-    }
-  ],
+    },
+{
+ "id": "psq-c17",
+ "topic": "Trastorno bipolar · manía en mujer en edad fértil",
+ "difficulty": "residencia",
+ "src": "oms_mhgap23",
+ "vignette": "Mujer de 26 años, sin método anticonceptivo, con trastorno bipolar y <span class='hy'>episodio maníaco actual</span>. No está embarazada y requiere iniciar tratamiento farmacológico. ¿Cuál es la opción que debe evitarse?",
+ "options": [
+  "Valproato",
+  "Quetiapina",
+  "Aripiprazol",
+  "Olanzapina"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la manía del adulto pueden ofrecerse antipsicóticos orales o estabilizadores, pero el ácido valproico no debe usarse en mujeres y niñas en edad fértil por el alto riesgo de defectos congénitos y trastornos del neurodesarrollo.",
+ "pearl": "Mujer en edad fértil: sin valproato.",
+ "trap": "Elegirlo por su eficacia antimaníaca sin mirar el potencial reproductivo.",
+ "cita": [
+  {
+   "donde": "OMS, mhGAP guideline for mental, neurological and substance use disorders (2023), recomendación PSY7.2",
+   "texto": "Valproic acid (sodium valproate) should not be used in women and girls of childbearing potential, owing to the high risk of birth defects and neurodevelopmental disorders in babies in utero."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: está contraindicado en edad fértil.",
+  "No: es un antipsicótico oral recomendado en manía.",
+  "No: es un antipsicótico oral recomendado en manía.",
+  "No: es un antipsicótico oral recomendado en manía."
+ ]
+},
+{
+ "id": "psq-c18",
+ "topic": "Trastorno bipolar · depresión bipolar y antidepresivos",
+ "difficulty": "dificil",
+ "src": "oms_mhgap23",
+ "vignette": "Hombre de 34 años con trastorno bipolar, sin medicación, consulta por un <span class='hy'>episodio depresivo</span> moderado a grave. El tratante considera usar fluoxetina. ¿Cómo debe indicarse?",
+ "options": [
+  "Junto con un estabilizador del ánimo",
+  "Sola, a la dosis usual antidepresiva",
+  "Sola, a la mitad de la dosis habitual",
+  "Alternada cada mes con venlafaxina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se elige fluoxetina o venlafaxina para la depresión bipolar, deben coadministrarse con un estabilizador del ánimo (quetiapina, olanzapina, carbamazepina, valproato o litio).",
+ "pearl": "Antidepresivo en depresión bipolar: nunca sin estabilizador.",
+ "trap": "Tratarla como una depresión unipolar.",
+ "cita": [
+  {
+   "donde": "OMS, mhGAP guideline for mental, neurological and substance use disorders (2023), recomendación PSY9",
+   "texto": "If fluoxetine or venlafaxine are chosen, they should be co-administered with a mood stabilizer (namely quetiapine, olanzapine, carbamazepine, valproic acid [sodium valproate], lithium)."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: con estabilizador.",
+  "No: la monoterapia antidepresiva no es lo recomendado.",
+  "No: bajar la dosis no reemplaza al estabilizador.",
+  "No: ambas requieren estabilizador."
+ ]
+},
+{
+ "id": "psq-c19",
+ "topic": "Trastorno bipolar · uso de litio sin laboratorio disponible",
+ "difficulty": "residencia",
+ "src": "oms_mhgap23",
+ "vignette": "En un municipio apartado, un adulto con trastorno bipolar en remisión necesita tratamiento de mantenimiento. <span class='hy'>No es posible medir exámenes de laboratorio</span> en la región. ¿Qué es lo más apropiado respecto al litio?",
+ "options": [
+  "Evitarlo y usar otro estabilizador o antipsicótico",
+  "Iniciarlo a dosis baja y vigilar solo por clínica",
+  "Iniciarlo y controlar los niveles una vez al año",
+  "Indicarlo en días alternos para reducir toxicidad"
+ ],
+ "correct": 0,
+ "whyCorrect": "El litio es primera línea solo si hay monitorización clínica y de laboratorio; si los exámenes no están disponibles debe evitarse y considerar otros estabilizadores o antipsicóticos.",
+ "pearl": "Sin laboratorio no hay litio.",
+ "trap": "Sustituir la monitorización de laboratorio por vigilancia clínica.",
+ "cita": [
+  {
+   "donde": "OMS, mhGAP guideline for mental, neurological and substance use disorders (2023), observaciones de PSY8",
+   "texto": "If laboratory examinations are not available or feasible, lithium should be avoided and other mood stabilizers or antipsychotics should be considered."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: evitar el litio.",
+  "No: la dosis baja no permite omitir el laboratorio.",
+  "No: sin laboratorio no hay control posible.",
+  "No: no corrige la falta de monitorización."
+ ]
+},
+{
+ "id": "psq-c20",
+ "topic": "Trastorno bipolar · duración mínima del mantenimiento",
+ "difficulty": "basica",
+ "src": "oms_mhgap23",
+ "vignette": "Adulto con trastorno bipolar que logró la <span class='hy'>remisión</span> de un episodio maníaco y tolera bien su estabilizador del ánimo. Pregunta por cuánto tiempo, como mínimo, debería considerarse el mantenimiento.",
+ "options": [
+  "1 mes",
+  "3 meses",
+  "6 meses",
+  "24 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terapia de mantenimiento con estabilizadores o antipsicóticos debe considerarse por al menos seis meses en adultos con trastorno bipolar en remisión.",
+ "pearl": "Mantenimiento: mínimo seis meses, individualizando.",
+ "trap": "Suspender al desaparecer los síntomas.",
+ "cita": [
+  {
+   "donde": "OMS, mhGAP guideline for mental, neurological and substance use disorders (2023), recomendación PSY3",
+   "texto": "Maintenance therapy with mood stabilizers or antipsychotic medicines should be considered for at least six months for adults with bipolar disorder in remission"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "No: es menor que el mínimo.",
+  "Correcta: al menos seis meses.",
+  "No: puede ser necesario, pero no es el mínimo señalado."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": [],
   "revision": "verificada"
