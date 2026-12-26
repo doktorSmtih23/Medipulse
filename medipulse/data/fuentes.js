@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"toxins_esc22", t:"French Scorpionism (Mainland and Oversea Territories): Narrative Review of Scorpion Species, Scorpion Venom, and Envenoming Management (Vaucel JA et al.)", r:"Toxins, 2022;14(10):719", y:2022, k:"review", u:"https://doi.org/10.3390/toxins14100719"},
+  {id:"toxins_esc21", t:"Comparison of the Scorpionism Caused by Centruroides margaritatus, Tityus pachyurus and Tityus n. sp. aff. metuendus Scorpion Venoms in Colombia (Mendoza-Tobar LL et al.)", r:"Toxins, 2021;13(11):757", y:2021, k:"article", u:"https://doi.org/10.3390/toxins13110757"},
+  {id:"fneur_on25", t:"Optic neuritis: a comprehensive review of current therapies and emerging treatment strategies (Chaitanuwong P et al.)", r:"Frontiers in Neurology, 2025;16:1605075", y:2025, k:"review", u:"https://doi.org/10.3389/fneur.2025.1605075"},
+  {id:"sir_iih25", t:"Idiopathic Intracranial Hypertension (Cuellar H, Shah R)", r:"Seminars in Interventional Radiology, 2025;42(6):596-604", y:2025, k:"review", u:"https://doi.org/10.1055/s-0045-1812508"},
   {id:"ckj_igan25", t:"The 2025 KDIGO IgA nephropathy guideline update: an ERA Immunonephrology Working Group perspective (Stamellou E, Bruchfeld A, Caravaca-Fontan F, et al.)", r:"Clinical Kidney Journal, 2025;18(11):sfaf324", y:2025, k:"review", u:"https://doi.org/10.1093/ckj/sfaf324"},
   {id:"wjn_apsgn22", t:"Management and outcomes of acute post-streptococcal glomerulonephritis in children (Ong LT)", r:"World Journal of Nephrology, 2022;11(5):139-145", y:2022, k:"review", u:"https://doi.org/10.5527/wjn.v11.i5.139"},
   {id:"kdigo_ln24", t:"KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis", r:"Kidney International, 2024;105(1S):S1-S69", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.kint.2023.09.002"},
