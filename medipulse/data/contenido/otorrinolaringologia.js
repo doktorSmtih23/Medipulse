@@ -1306,6 +1306,165 @@ MP_CONTENIDO.agregar({
   "No: exige más extensión del cuello.",
   "Correcta: evita la extensión y el decúbito supino."
  ]
+},
+{
+ "id": "orl-c39",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Epiglotitis: cómo confirmarla en el adulto",
+ "difficulty": "dificil",
+ "src": "jmcr_epiglotis25",
+ "vignette": "Hombre de 48 años con diabetes. Hace 1 día tiene dolor de garganta intenso, sialorrea y voz apagada. <span class='hy'>La orofaringe se ve casi normal</span>. Saturación 97%, sin estridor. ¿Cómo confirmas el diagnóstico?",
+ "options": [
+  "Laringoscopia flexible",
+  "Cultivo del exudado faríngeo",
+  "Prueba rápida de estreptococo",
+  "Ecografía de cuello"
+ ],
+ "correct": 0,
+ "whyCorrect": "El dolor desproporcionado con orofaringe casi normal sugiere epiglotitis. La laringoscopia flexible la confirma.",
+ "pearl": "En adultos suele empezar con disfagia y pocos signos de alarma.",
+ "trap": "Diagnosticar faringitis porque la garganta se ve bien.",
+ "cita": [
+  {
+   "donde": "Journal of Medical Case Reports 2025, epiglotitis en el adulto (revisión), Discusión",
+   "texto": "Flexible laryngoscopy, if available, can be used to confirm the diagnosis with certainty"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: muestra la epiglotis inflamada.",
+  "No: manipular la zona puede cerrar la vía aérea.",
+  "No: no explica la sialorrea ni la voz apagada.",
+  "No: no es la prueba que da certeza."
+ ]
+},
+{
+ "id": "orl-c40",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Epiglotitis: tratamiento inicial",
+ "difficulty": "dificil",
+ "src": "jmcr_epiglotis25",
+ "vignette": "Mujer de 60 años con epiglotitis confirmada. Saturación 96%, <span class='hy'>sin estridor ni dificultad respiratoria</span>. ¿Qué manejo inicias?",
+ "options": [
+  "Amoxicilina oral y control en 48 horas",
+  "Azitromicina oral y nebulización en casa",
+  "Ceftriaxona, corticoide y vigilancia hospitalaria",
+  "Traqueostomía inmediata en el quirófano"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se hospitaliza con antibiótico y corticoide intravenosos y vigilancia estrecha. La vía aérea puede cerrarse con poco aviso.",
+ "pearl": "Disnea, estridor, edad avanzada, diabetes e índice de masa corporal mayor de 25 señalan mayor riesgo.",
+ "trap": "Dar manejo ambulatorio porque la saturación es normal.",
+ "cita": [
+  {
+   "donde": "Journal of Medical Case Reports 2025, epiglotitis en el adulto (revisión), Discusión",
+   "texto": "Combined intravenous corticosteroids and antibiotics are mandatory"
+  },
+  {
+   "donde": "Journal of Medical Case Reports 2025, epiglotitis en el adulto (revisión), Discusión",
+   "texto": "significant airway obstruction with minimal warning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: necesita hospitalización y tratamiento intravenoso.",
+  "No: necesita hospitalización y tratamiento intravenoso.",
+  "Correcta: trata la infección y vigila la vía aérea.",
+  "No: no tiene obstrucción que la justifique."
+ ]
+},
+{
+ "id": "orl-c41",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Epiglotitis: técnica de intubación",
+ "difficulty": "avanzada",
+ "src": "bjao_epiglotis24",
+ "vignette": "Hombre de 55 años con epiglotitis y disnea que progresa. Está alerta, satura 95% y hay equipo experto en el quirófano. <span class='hy'>Deciden intubarlo</span>. ¿Qué técnica es la más razonable de entrada?",
+ "options": [
+  "Laringoscopia directa despierto",
+  "Fibroscopio flexible despierto",
+  "Intubación nasal a ciegas",
+  "Máscara laríngea y traslado"
+ ],
+ "correct": 1,
+ "whyCorrect": "La intubación despierto con fibroscopio tuvo el mejor resultado en los casos publicados, aunque se usó en casos menos graves.",
+ "pearl": "El equipo debe estar listo para una vía aérea quirúrgica: falla cerca de 1 de cada 25 intubaciones.",
+ "trap": "Intubar sin tener preparado el rescate por el cuello.",
+ "cita": [
+  {
+   "donde": "BJA Open 2024, vía aérea en epiglotitis del adulto, Discusión",
+   "texto": "Awake fibreoptic intubation reported the best success rate (100%) and appears to be a logical first-line technique"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tuvo el peor resultado, cerca de 52%.",
+  "Correcta: conserva la respiración y permite ver la glotis.",
+  "No: el trauma puede cerrar la vía aérea.",
+  "No: no asegura la vía aérea bajo el edema."
+ ]
+},
+{
+ "id": "orl-c42",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Absceso periamigdalino: reconocimiento",
+ "difficulty": "residencia",
+ "src": "rms_periamig25",
+ "vignette": "Hombre de 24 años con dolor de garganta <span class='hy'>del lado derecho</span> hace 4 días, fiebre, trismo y voz de «papa caliente». La úvula está desviada a la izquierda. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Mononucleosis infecciosa",
+  "Amigdalitis estreptocócica",
+  "Epiglotitis aguda",
+  "Absceso periamigdalino"
+ ],
+ "correct": 3,
+ "whyCorrect": "Dolor de un solo lado, trismo, voz apagada y desviación de la úvula apuntan a un absceso periamigdalino.",
+ "pearl": "Es una infección frecuente en adultos jóvenes.",
+ "trap": "Tratarlo como amigdalitis simple sin revisar la úvula.",
+ "cita": [
+  {
+   "donde": "Revue Médicale Suisse 2025, absceso periamigdalino, Resumen",
+   "texto": "unilateral swelling with uvular deviation, asymmetric palatal contraction, and trismus"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser bilateral y sin desviar la úvula.",
+  "No: no explica el trismo ni la desviación.",
+  "No: no desvía la úvula.",
+  "Correcta: reúne los signos típicos."
+ ]
+},
+{
+ "id": "orl-c43",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Absceso periamigdalino: signos de extensión",
+ "difficulty": "avanzada",
+ "src": "rms_periamig25",
+ "vignette": "Mujer de 30 años con absceso periamigdalino drenado hace 2 días y antibiótico. Ahora tiene <span class='hy'>fiebre, dolor cervical y dolor torácico</span>. Satura 95%. ¿Qué haces?",
+ "options": [
+  "Tomografía de cuello y tórax",
+  "Cambiar a otro antibiótico oral",
+  "Repetir la punción y dar de alta",
+  "Amigdalectomía programada"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cuadro sugiere extensión a los espacios profundos del cuello o al mediastino. Hay que reconocerla rápido.",
+ "pearl": "La tomografía tiene excelente especificidad y define la extensión.",
+ "trap": "Atribuir el dolor torácico al procedimiento.",
+ "cita": [
+  {
+   "donde": "Revue Médicale Suisse 2025, absceso periamigdalino, Resumen",
+   "texto": "Complications include infections of the deep neck spaces and mediastinitis, which require prompt recognition due to their severity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: busca absceso profundo y mediastinitis.",
+  "No: retrasa el estudio de una complicación grave.",
+  "No: no evalúa la extensión.",
+  "No: no resuelve la urgencia actual."
+ ]
 }
 ],
   "fichas": [],

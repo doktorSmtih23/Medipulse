@@ -6569,6 +6569,227 @@ MP_CONTENIDO.agregar({
   "No: libera el taponamiento sin necesidad.",
   "No: no hay choque que lo justifique."
  ]
+},
+{
+ "id": "cir-c213",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Dolor posoperatorio: morfina intratecal",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 45 años que recibió <span class='hy'>morfina intratecal</span> a las 8:00 para una histerectomía. A las 14:00 está despierta y sin dolor. Piden pasarla a un cuarto sin vigilancia. ¿Qué indicas?",
+ "options": [
+  "Trasladarla: ya pasaron 6 horas",
+  "Vigilarla hasta completar 12 horas",
+  "Vigilarla hasta completar 24 horas",
+  "Dar naloxona preventiva y trasladarla"
+ ],
+ "correct": 2,
+ "whyCorrect": "La morfina sube por el líquido cefalorraquídeo y puede causar depresión respiratoria tardía. La vigilancia dura 24 horas.",
+ "pearl": "Su efecto analgésico también dura hasta 24 horas.",
+ "trap": "Confiarse porque está despierta en las primeras horas.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, morfina intratecal",
+   "texto": "deben permanecer bajo vigilancia clínica durante 24 horas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la depresión respiratoria puede ser tardía.",
+  "No: el riesgo continúa después de 12 horas.",
+  "Correcta: cubre el periodo de riesgo.",
+  "No: se vigila; la naloxona trata la depresión respiratoria."
+ ]
+},
+{
+ "id": "cir-c214",
+ "tipo": "datos",
+ "topic": "Perioperatorio · Dolor posoperatorio: cuándo evitar la epidural",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 63 años programado para cirugía abdominal mayor. Se quiere poner un catéter epidural. ¿Qué hallazgo <span class='hy'>contraindica la técnica</span>?",
+ "options": [
+  "Creatinina de 1,8 mg/dl",
+  "Hemoglobina de 9,5 g/dl",
+  "Leucocitos de 12.000",
+  "Plaquetas de 42.000"
+ ],
+ "correct": 3,
+ "whyCorrect": "La analgesia neuraxial está contraindicada con plaquetas menores de 50.000 o tiempos de coagulación mayores de 1,5 veces el control.",
+ "pearl": "También la contraindican la infección en el sitio y el rechazo del paciente.",
+ "trap": "Revisar el hemograma y pasar por alto las plaquetas.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, analgesia neuraxial",
+   "texto": "conteo plaquetario <50.000"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es una contraindicación de la técnica.",
+  "No: no es una contraindicación de la técnica.",
+  "No: por sí solo no la contraindica.",
+  "Correcta: sube el riesgo de hematoma epidural."
+ ]
+},
+{
+ "id": "cir-c215",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Dolor posoperatorio: alternativa a la epidural",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 58 años, va a colectomía abierta. Tiene <span class='hy'>infección de piel en el sitio de punción</span> epidural. Sin arritmias ni enfermedad hepática. ¿Qué infusión ofrece una analgesia comparable?",
+ "options": [
+  "Lidocaína intravenosa",
+  "Dexmedetomidina intravenosa",
+  "Magnesio intravenoso",
+  "Midazolam intravenoso"
+ ],
+ "correct": 0,
+ "whyCorrect": "La infusión de lidocaína no fue inferior a la epidural en cirugía abdominal abierta.",
+ "pearl": "La epidural puede fallar hasta en 32% de los casos.",
+ "trap": "Poner la epidural a pesar de la infección local.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, infusiones analgésicas",
+   "texto": "no inferioridad en comparación con el uso de la analgesia"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, infusiones analgésicas",
+   "texto": "una alternativa altamente efectiva en pacientes sometidos\na cirugía abdominal mayor"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la alternativa descrita para este caso.",
+  "No: no es la alternativa que respalda el texto.",
+  "No: no es la alternativa que respalda el texto.",
+  "No: seda, pero no da analgesia."
+ ]
+},
+{
+ "id": "cir-c216",
+ "tipo": "datos",
+ "topic": "Perioperatorio · Dolor posoperatorio: acetaminofén en hepatopatía",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 60 años con cirrosis compensada, en posoperatorio de herniorrafia. ¿Cuál es la <span class='hy'>dosis máxima diaria de acetaminofén</span> que indicas?",
+ "options": [
+  "1 g",
+  "2 g",
+  "3 g",
+  "4 g"
+ ],
+ "correct": 1,
+ "whyCorrect": "En hepatopatía se reduce a la mitad: 2 g al día.",
+ "pearl": "La desnutrición y el consumo de sustancias también aumentan el riesgo hepático.",
+ "trap": "Usar la dosis habitual porque la cirrosis está compensada.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, acetaminofén",
+   "texto": "la disminución de la dosis\ndiaria total a 2 g/día es una estrategia prudente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menor de lo recomendado y puede dejar dolor.",
+  "Correcta: es la mitad de la dosis habitual.",
+  "No: supera el límite para hepatopatía.",
+  "No: es la dosis máxima sin enfermedad hepática."
+ ]
+},
+{
+ "id": "cir-c217",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Dolor posoperatorio: antiinflamatorio y anastomosis",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 66 años operado de urgencia por cáncer de colon obstructivo, con anastomosis primaria. <span class='hy'>Albúmina de 2,4 g/dl</span>. Creatinina normal. ¿Qué analgésico evitas?",
+ "options": [
+  "Acetaminofén",
+  "Bloqueo del plano transverso",
+  "Diclofenaco",
+  "Morfina titulada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los antiinflamatorios se asocian a fuga de la anastomosis en hombres con cirugía colorrectal urgente y albúmina baja.",
+ "pearl": "En fracturas, el uso corto no aumentó la falta de unión.",
+ "trap": "Pensar solo en el riñón al formular un antiinflamatorio.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, AINE",
+   "texto": "está asociado al uso de AINES en\npacientes masculinos sometidos a cirugía colorrectal urgente,\ncon albúmina sérica baja"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es parte de la base analgésica.",
+  "No: reduce el dolor y el uso de opioides.",
+  "Correcta: este paciente reúne los factores de riesgo.",
+  "No: se puede usar si el dolor es intenso."
+ ]
+},
+{
+ "id": "cir-c218",
+ "tipo": "diagnostico",
+ "topic": "Perioperatorio · Dolor posoperatorio: dolor de rebote",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 34 años operada de la muñeca con bloqueo del plexo braquial. Se fue a casa sin dolor y sin analgésicos. A las 14 horas <span class='hy'>recupera la movilidad y aparece dolor intenso</span>. Los dedos están rosados y el estiramiento pasivo no duele. ¿Qué ocurrió?",
+ "options": [
+  "Síndrome compartimental",
+  "Lesión del plexo braquial",
+  "Toxicidad del anestésico local",
+  "Dolor de rebote"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dolor de rebote aparece cuando el bloqueo deja de hacer efecto.",
+ "pearl": "Se previene con educación y analgésicos iniciados antes de que pase el bloqueo.",
+ "trap": "Dar de alta sin analgésicos porque no hay dolor.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, dolor de rebote",
+   "texto": "consiste en la exacerbación aguda\ndel dolor en el momento en el que el bloqueo deja de hacer\nefecto"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estiramiento pasivo no duele y la perfusión es buena.",
+  "No: recuperó la movilidad.",
+  "No: se presenta con síntomas neurológicos o cardiacos.",
+  "Correcta: coincide con el fin del bloqueo."
+ ]
+},
+{
+ "id": "cir-c219",
+ "tipo": "diagnostico",
+ "topic": "Perioperatorio · Dolor posoperatorio: dolor crónico",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 41 años con ansiedad. <span class='hy'>Hace 5 meses</span> la operaron de mastectomía y sigue con ardor en la pared torácica. La herida está sana y las imágenes no muestran recaída. ¿Cómo clasificas el dolor?",
+ "options": [
+  "Dolor crónico posoperatorio",
+  "Dolor agudo posoperatorio",
+  "Dolor referido cervical",
+  "Dolor somatomorfo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se llama crónico posoperatorio cuando persiste o reaparece después de 3 meses de la cirugía.",
+ "pearl": "Mastectomía, toracotomía, herniorrafia y amputación son cirugías de riesgo.",
+ "trap": "Atribuirlo a la ansiedad sin reconocer el cuadro.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, introducción",
+   "texto": "dolor que persiste o\nque recurre luego de 3 meses de la intervención quirúrgica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: pasó de 3 meses y no hay otra causa.",
+  "No: ya superó los 3 meses.",
+  "No: el dolor está en el sitio operado.",
+  "No: la ansiedad es un factor de riesgo, no el diagnóstico."
+ ]
 }
 ],
   "fichas": [

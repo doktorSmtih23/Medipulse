@@ -3,7 +3,7 @@
 const { test, expect } = require("@playwright/test");
 const { vigilarErrores, simularIA, abrirConClave, subirPdf } = require("./ayudas");
 
-let errores;
+let errores = [];
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
 
 test("detecta el año de la guía, las coletillas y la correcta larga; una pregunta limpia no tiene pistas", async ({ page }) => {
