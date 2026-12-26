@@ -14936,6 +14936,1704 @@ MP_CONTENIDO.agregar({
   "Correcta: cumple el porcentaje y las tomas nocturnas.",
   "No: necesita al menos 7 tomas nocturnas."
  ]
+},
+{
+ "id": "mi-c433",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndromes pericárdicos: corticoide en la forma tuberculosa",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 44 años con pericarditis tuberculosa confirmada que inicia el tratamiento de primera línea. La prueba de <span class='hy'>VIH es negativa</span>. ¿Qué tratamiento adyuvante agregas?",
+ "options": [
+  "Anakinra por 6 meses",
+  "Prednisolona por 6 semanas",
+  "Colchicina por 3 meses",
+  "Azatioprina por 12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes sin VIH se agrega prednisolona durante 6 semanas. El objetivo es reducir la pericarditis constrictiva, que aparece en cerca de 40 % de los casos.",
+ "pearl": "Si la pericarditis tuberculosa está asociada al VIH, el corticoide se evita por el riesgo de malignidad.",
+ "trap": "Dar el corticoide sin conocer antes el estado de VIH.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "en pacientes VIH negativo, se da manejo adyuvante con prednisolona durante 6 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para la forma recurrente resistente.",
+  "Correcta: es el adyuvante cuando no hay VIH.",
+  "No: es el manejo de la forma viral o idiopática.",
+  "No: es una opción de tercera línea en la recurrente."
+ ]
+},
+{
+ "id": "mi-c434",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndromes pericárdicos: antiinflamatorio contraindicado",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 57 años con pericarditis aguda no infecciosa. Tiene una <span class='hy'>lesión renal aguda con creatinina de 2,9 mg/dL</span>. ¿Qué antiinflamatorio eliges?",
+ "options": [
+  "Ibuprofeno a dosis media",
+  "Indometacina a dosis baja",
+  "Prednisona a dosis alta",
+  "Prednisona a dosis baja"
+ ],
+ "correct": 3,
+ "whyCorrect": "La lesión renal contraindica los antiinflamatorios no esteroideos. En ese caso el corticoide pasa a ser de primera línea, a dosis baja o moderada: 0,2 a 0,5 mg/kg al día.",
+ "pearl": "El desmonte es lento, de 1 a 2,5 mg cada 2 a 6 semanas, cuando no hay síntomas y la PCR es normal.",
+ "trap": "Usar dosis altas de corticoide, que no son las recomendadas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "en casos que contraindiquen el uso de AINE, como las alergias, la lesión renal y el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "Se recomiendan dosis bajas a moderadas de prednisona (0.2 a 0.5 mg/kg/día)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la lesión renal.",
+  "No: también es un antiinflamatorio no esteroideo.",
+  "No: la dosis recomendada es baja o moderada.",
+  "Correcta: es la opción si no se puede dar un AINE."
+ ]
+},
+{
+ "id": "mi-c435",
+ "tipo": "datos",
+ "topic": "Cardiología · Síndromes pericárdicos: regreso al deporte",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Ciclista <span class='hy'>profesional</span> de 24 años con pericarditis aguda sin compromiso del miocardio. A las 2 semanas ya no tiene dolor y quiere volver a competir. ¿Cuánto debe durar, como mínimo, la restricción de la actividad física?",
+ "options": [
+  "1 mes",
+  "3 meses",
+  "9 meses",
+  "12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En deportistas de alto rendimiento se restringe la actividad física al menos por 3 meses, aunque los síntomas desaparezcan antes.",
+ "pearl": "Si hay miopericarditis, la restricción se puede extender hasta 6 meses.",
+ "trap": "Autorizar la competencia solo porque ya no hay dolor.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "la actividad física se debe restringir al menos durante 3 meses, especialmente en los deportistas de alto rendimiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos del mínimo recomendado.",
+  "Correcta: es el mínimo en deportistas de alto rendimiento.",
+  "No: supera incluso lo indicado en miopericarditis.",
+  "No: no se recomienda una restricción tan larga."
+ ]
+},
+{
+ "id": "mi-c436",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndromes pericárdicos: taponamiento sin inflamación",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 64 años con disnea progresiva, hipotensión, distensión yugular y pulso paradójico. No tiene fiebre, dolor torácico ni frote, y la <span class='hy'>PCR es normal</span>. La ecografía confirma taponamiento. ¿Qué causa se vuelve más probable por la falta de inflamación?",
+ "options": [
+  "Viral",
+  "Purulenta",
+  "Neoplásica",
+  "Autoinmune"
+ ],
+ "correct": 2,
+ "whyCorrect": "El taponamiento sin signos inflamatorios se asocia con mayor riesgo de causa neoplásica (razón de verosimilitud de 2,9). Hay que buscar un tumor en el interrogatorio, el examen y el líquido.",
+ "pearl": "Un derrame grande sin taponamiento ni inflamación apunta más a una causa idiopática crónica.",
+ "trap": "Asumir causa viral en todo derrame pericárdico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "taponamiento cardíaco en ausencia de signos inflamatorios se asocia con un mayor riesgo de etiología neoplásica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele acompañarse de dolor e inflamación.",
+  "No: cursa con fiebre y reactantes muy altos.",
+  "Correcta: es la asociación descrita.",
+  "No: suele haber inflamación sistémica."
+ ]
+},
+{
+ "id": "mi-c437",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndromes pericárdicos: estudio de la causa",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 27 años con pericarditis aguda de 2 días, tras un resfriado. Está <span class='hy'>afebril, estable, sin derrame y con troponina normal</span>. No vive en zona de alta tuberculosis. ¿Qué haces?",
+ "options": [
+  "Hospitalizar y buscar la causa",
+  "Tratar y seguir en forma ambulatoria",
+  "Solicitar pericardiocentesis diagnóstica",
+  "Solicitar serologías virales y seguir"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin predictores de mal pronóstico ni sospecha de una causa específica, se da una prueba terapéutica con AINE y colchicina. Si mejora, se detienen los estudios y se sigue de forma ambulatoria.",
+ "pearl": "Quien no responde a la prueba terapéutica se hospitaliza para continuar el estudio.",
+ "trap": "Pedir un estudio etiológico amplio a todo paciente con pericarditis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "sin predictores de mal pronóstico ni sospecha de etiología específica, el siguiente paso es dar una prueba terapéutica con AINE y colchicina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene predictores de mal pronóstico.",
+  "Correcta: es un paciente de bajo riesgo.",
+  "No: no hay derrame ni sospecha específica.",
+  "No: su rendimiento es bajo y no cambia la conducta."
+ ]
+},
+{
+ "id": "mi-c438",
+ "tipo": "datos",
+ "topic": "Cardiología · Síndromes pericárdicos: análisis del líquido",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "En el informe de un líquido pericárdico lees «exudado según los criterios de Light» porque tiene <span class='hy'>proteínas y LDH altas</span>. ¿Cuál es el problema de esa conclusión?",
+ "options": [
+  "Los criterios exigen medir también la ADA",
+  "El anticoagulante del tubo eleva la LDH",
+  "Las proteínas bajan si hay inflamación",
+  "El líquido normal ya tiene valores altos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los criterios de Light no están validados en el pericardio. El líquido pericárdico tiene de por sí mucha proteína y LDH, y por eso muchos derrames se clasifican mal como exudados.",
+ "pearl": "Tampoco se recomiendan los marcadores tumorales en este líquido; la citología sí puede ayudar.",
+ "trap": "Trasladar al pericardio los puntos de corte del líquido pleural.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "el líquido pericárdico tiene un alto contenido en proteínas y lactato deshidrogenasa, por lo que una gran proporción se clasifican en exudado y esto es incorrecto"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la ADA no forma parte de los criterios de Light.",
+  "No: esa no es la limitación descrita.",
+  "No: no explica el error de clasificación.",
+  "Correcta: por eso se clasifican mal."
+ ]
+},
+{
+ "id": "mi-c439",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndromes pericárdicos: edema y ascitis tardíos",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 49 años que tuvo pericarditis bacteriana hace un año. Consulta por <span class='hy'>edema de piernas, ascitis y hepatomegalia dolorosa</span>. La fracción de eyección es normal y la radiografía lateral muestra calcificaciones alrededor del corazón. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Pericarditis constrictiva",
+  "Taponamiento cardíaco",
+  "Miocardiopatía dilatada",
+  "Pericarditis recurrente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El pericardio pierde elasticidad y limita el llenado ventricular, lo que da signos de falla cardíaca derecha. El antecedente de pericarditis bacteriana y la calcificación lo apoyan.",
+ "pearl": "La tomografía es el estudio más sensible para ver las calcificaciones y ayuda a planear la cirugía.",
+ "trap": "Atribuir la ascitis a cirrosis sin mirar las venas del cuello ni el pericardio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
+   "texto": "existe una alteración que restringe el llenado ventricular por pérdida de la elasticidad del pericardio"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne antecedente, clínica y calcificación.",
+  "No: es un cuadro agudo con compromiso hemodinámico.",
+  "No: la fracción de eyección es normal.",
+  "No: cursaría con dolor e inflamación."
+ ]
+},
+{
+ "id": "mi-c440",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia promielocítica aguda: sospecha inicial",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 29 años con dos semanas de equimosis y sangrado de encías. Hb 8,1 g/dL, plaquetas 22.000/µL, neutrófilos 900/µL, <span class='hy'>INR 1,9, fibrinógeno 98 mg/dL y dímero D muy alto</span>. El extendido muestra promielocitos con bastones de Auer. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Leucemia promielocítica aguda",
+  "Trombocitopenia inmune",
+  "Púrpura trombocitopénica trombótica",
+  "Anemia aplásica grave"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una leucemia mieloide aguda con coagulopatía de consumo es una leucemia promielocítica hasta demostrar lo contrario. Los promielocitos con bastones de Auer lo respaldan.",
+ "pearl": "La forma hipergranular, la más común, suele cursar con leucopenia y no con leucocitosis.",
+ "trap": "Iniciar dexametasona por trombocitopenia inmune sin mirar el extendido.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "sospecha de leucemia mieloide aguda + coagulopatía = sospecha de LPA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: une pancitopenia, coagulopatía y promielocitos.",
+  "No: solo bajan las plaquetas y la coagulación es normal.",
+  "No: la coagulación es normal y hay esquistocitos.",
+  "No: no da coagulopatía ni bastones de Auer."
+ ]
+},
+{
+ "id": "mi-c441",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia promielocítica aguda: cuándo iniciar el tratamiento",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 33 años con pancitopenia, coagulopatía de consumo y <span class='hy'>promielocitos con bastones de Auer</span>. El resultado de PML-RARA tarda tres días. ¿Qué haces con el ácido transretinoico?",
+ "options": [
+  "Esperar el resultado molecular",
+  "Esperar la biopsia de médula",
+  "Iniciarlo de inmediato",
+  "Iniciarlo al corregir el INR"
+ ],
+ "correct": 2,
+ "whyCorrect": "El ácido transretinoico se inicia apenas se sospecha la enfermedad. Demorarlo más de 24 horas aumenta la mortalidad temprana, que se debe sobre todo a hemorragias.",
+ "pearl": "Si después se descarta la enfermedad, se suspende sin problema.",
+ "trap": "Aplazarlo por falta de la confirmación genética.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "La administración del medicamento debe hacerse inmediatamente se identifique la sospecha diagnóstica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la confirmación no debe retrasar el inicio.",
+  "No: la biopsia no es requisito para empezar.",
+  "Correcta: se inicia con la sola sospecha.",
+  "No: el fármaco ayuda a controlar la coagulopatía."
+ ]
+},
+{
+ "id": "mi-c442",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia promielocítica aguda: fibrinógeno bajo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 41 años con leucemia promielocítica aguda en el primer día de ácido transretinoico. Plaquetas 62.000/µL, INR 1,3 y <span class='hy'>fibrinógeno 74 mg/dL</span>. ¿Qué hemocomponente indicas?",
+ "options": [
+  "Plaquetas",
+  "Crioprecipitado",
+  "Plasma fresco congelado",
+  "Glóbulos rojos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El crioprecipitado o el concentrado de fibrinógeno se indica cuando el fibrinógeno está por debajo de 100 a 150 mg/dL. Las plaquetas y el INR están en valores aceptables.",
+ "pearl": "Plaquetas, tiempos de coagulación y fibrinógeno se controlan cada 6 horas.",
+ "trap": "Dar plasma cuando el único valor alterado es el fibrinógeno.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "Crioprecipitado/concentrado de fibrinógeno Fibrinógeno <100-150 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: están por encima del umbral.",
+  "Correcta: corrige el valor alterado.",
+  "No: se indica con INR mayor de 1,5.",
+  "No: no corrigen el fibrinógeno."
+ ]
+},
+{
+ "id": "mi-c443",
+ "tipo": "datos",
+ "topic": "Hematología · Leucemia promielocítica aguda: umbral de plaquetas con sangrado",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 38 años con leucemia promielocítica aguda y <span class='hy'>sangrado activo de encías y nariz</span>. ¿Por debajo de qué recuento de plaquetas indicas transfusión?",
+ "options": [
+  "10.000/µL",
+  "20.000/µL",
+  "30.000/µL",
+  "50.000/µL"
+ ],
+ "correct": 3,
+ "whyCorrect": "En esta leucemia se transfunden plaquetas por debajo de 30.000/µL, y si hay sangrado el umbral sube a 50.000/µL.",
+ "pearl": "Es un umbral más alto que el de otras leucemias, por el riesgo de hemorragia intracraneal.",
+ "trap": "Usar el umbral de 10.000/µL de otras trombocitopenias por quimioterapia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "Conteo plaquetario <30 000/µL (o <50 000/µL con sangrado)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy bajo para esta coagulopatía.",
+  "No: queda por debajo de lo recomendado.",
+  "No: es el umbral cuando no hay sangrado.",
+  "Correcta: es el umbral cuando hay sangrado."
+ ]
+},
+{
+ "id": "mi-c444",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia promielocítica aguda: disnea al quinto día",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 36 años en su quinto día de ácido transretinoico. Presenta <span class='hy'>fiebre, disnea, hipotensión, infiltrados pulmonares y creatinina en ascenso</span>. Los leucocitos subieron a 24.000/µL. Mientras descartas infección, ¿qué tratamiento inicias?",
+ "options": [
+  "Heparina intravenosa",
+  "Furosemida intravenosa",
+  "Dexametasona intravenosa",
+  "Anfotericina intravenosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un síndrome de diferenciación, por maduración acelerada de las células leucémicas. Ante la sospecha se da dexametasona 10 mg cada 12 horas, al menos por tres días.",
+ "pearl": "El corticoide también se usa como profilaxis, sobre todo en la enfermedad de alto riesgo.",
+ "trap": "Esperar la confirmación: el cuadro se parece a una neumonía o a sobrecarga.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "La dexametasona 10 mg (cada 12 horas) debe administrarse para el tratamiento de un DS sospechado o manifiesto"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los anticoagulantes no se recomiendan aquí.",
+  "No: no trata la causa y hay hipotensión.",
+  "Correcta: se inicia con la sola sospecha.",
+  "No: no hay datos de infección por hongos."
+ ]
+},
+{
+ "id": "mi-c445",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia promielocítica aguda: antifibrinolítico",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 45 años en <span class='hy'>inducción por leucemia promielocítica aguda</span>. Tiene epistaxis leve. Un colega propone ácido tranexámico. ¿Qué respondes?",
+ "options": [
+  "Está contraindicado en la inducción",
+  "Se da solo si el INR pasa de 1,5",
+  "Se da si el fibrinógeno es bajo",
+  "Se da junto con heparina profiláctica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ácido tranexámico está contraindicado durante la inducción, por casos de tromboembolismo fatal. El sangrado se maneja con ácido transretinoico y hemocomponentes.",
+ "pearl": "Tampoco se recomienda la heparina profiláctica: no reduce las hemorragias.",
+ "trap": "Usarlo por la fibrinólisis aumentada, sin pensar en la trombosis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "Está contraindicado el uso de ácido tranexámico en la fase de inducción"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay riesgo de tromboembolismo fatal.",
+  "No: en ese caso se da plasma.",
+  "No: en ese caso se da crioprecipitado.",
+  "No: ninguno de los dos se recomienda."
+ ]
+},
+{
+ "id": "mi-c446",
+ "tipo": "datos",
+ "topic": "Hematología · Leucemia promielocítica aguda: confirmación genética",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Sospechas leucemia promielocítica aguda en un hombre de 40 años. ¿Qué <span class='hy'>alteración genética</span> confirma el diagnóstico?",
+ "options": [
+  "t(9;22) con BCR-ABL1",
+  "t(8;21) con RUNX1-RUNX1T1",
+  "t(15;17) con PML-RARA",
+  "inv(16) con CBFB-MYH11"
+ ],
+ "correct": 2,
+ "whyCorrect": "La translocación t(15;17) produce la proteína PML-RARA, que detiene la maduración en la etapa de promielocito.",
+ "pearl": "Por eso responde al ácido transretinoico, que se une al receptor alterado.",
+ "trap": "Esperar este resultado para empezar el tratamiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "caracterizada por la translocación cromosómica balanceada t(15;17) en precursores promielocíticos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es propia de la leucemia mieloide crónica.",
+  "No: corresponde a otra leucemia mieloide aguda.",
+  "Correcta: define la enfermedad.",
+  "No: corresponde a otra leucemia mieloide aguda."
+ ]
+},
+{
+ "id": "mi-c447",
+ "tipo": "datos",
+ "topic": "Hematología · Microangiopatía trombótica: puntaje PLASMIC",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 31 años con cefalea y confusión. Plaquetas 14.000/µL, hemólisis con esquistocitos, VCM 86 fL, creatinina 0,9 mg/dL e INR 1,0. <span class='hy'>No tiene cáncer ni trasplante</span>. ¿Cuántos puntos suma en la escala PLASMIC?",
+ "options": [
+  "4 puntos",
+  "5 puntos",
+  "6 puntos",
+  "7 puntos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Suma un punto por cada variable: plaquetas menores de 30.000, hemólisis, sin cáncer activo, sin trasplante, VCM menor de 90, creatinina menor de 2 e INR menor de 1,5. Con 6 o 7 puntos la probabilidad de deficiencia grave de ADAMTS13 es alta.",
+ "pearl": "Con probabilidad alta se inicia el recambio plasmático sin esperar la actividad de ADAMTS13.",
+ "trap": "Olvidar que la ausencia de cáncer y de trasplante también suma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "6-7 puntos: alta probabilidad de ADAMTS13 < 10 %"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cumple más variables; sería probabilidad baja.",
+  "No: cumple más variables; sería intermedia.",
+  "No: cumple las siete variables.",
+  "Correcta: cumple las siete variables."
+ ]
+},
+{
+ "id": "mi-c448",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: falla renal predominante",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 26 años con anemia hemolítica, esquistocitos y plaquetas de 74.000/µL. <span class='hy'>Creatinina 5,4 mg/dL y actividad de ADAMTS13 de 46 %</span>. Coagulación normal, Coombs negativo y toxina Shiga negativa. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Síndrome hemolítico urémico atípico",
+  "Púrpura trombocitopénica trombótica",
+  "Síndrome hemolítico urémico típico",
+  "Coagulación intravascular diseminada"
+ ],
+ "correct": 0,
+ "whyCorrect": "La falla renal marcada, las plaquetas por encima de 30.000 y una ADAMTS13 mayor de 10 % orientan al síndrome hemolítico urémico atípico. La toxina Shiga negativa descarta la forma típica.",
+ "pearl": "En la púrpura trombocitopénica trombótica la creatinina suele ser menor de 2,3 mg/dL.",
+ "trap": "Tratar toda microangiopatía como púrpura trombocitopénica trombótica.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología",
+   "texto": "la mayor elevación de creatinina (>2,3 mg/dl) y la presencia de lesión renal aguda fue más común en los SHU, SHUa y en las causas secundarias de MAT"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: compromiso renal con ADAMTS13 conservada.",
+  "No: exige una actividad menor de 10 %.",
+  "No: requiere toxina Shiga positiva.",
+  "No: alteraría los tiempos de coagulación."
+ ]
+},
+{
+ "id": "mi-c449",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: riesgo intermedio alto",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 52 años con embolia pulmonar bilateral. PA 112/70 mmHg y FC 108 lpm. La ecocardiografía muestra <span class='hy'>disfunción del ventrículo derecho y la troponina está elevada</span>. No tiene contraindicación para anticoagular. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Heparina y vigilancia monitorizada",
+  "Alteplasa sistémica y heparina",
+  "Apixabán oral y alta temprana",
+  "Trombectomía mecánica inmediata"
+ ],
+ "correct": 0,
+ "whyCorrect": "Está estable, con disfunción del ventrículo derecho y troponina alta: es riesgo intermedio alto. Se anticoagula con heparina y se vigila de forma continua. La trombólisis sistémica de rutina causa más sangrado mayor que beneficio.",
+ "pearl": "La reperfusión de rescate se considera si se deteriora o no mejora en 48 a 72 horas.",
+ "trap": "Dar trombólisis solo por la disfunción del ventrículo derecho.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP",
+   "texto": "no se recomienda su uso y queda únicamente estipulado para TEP de riesgo alto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP",
+   "texto": "es indispensable la vigilancia hemodinámica continua"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: anticoagular y vigilar de cerca.",
+  "No: se reserva para la inestabilidad hemodinámica.",
+  "No: el riesgo intermedio alto exige vigilancia.",
+  "No: es una opción de rescate, no la inicial."
+ ]
+},
+{
+ "id": "mi-c450",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: hallazgo subsegmentario único",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 47 años, activa y sin cáncer. Una tomografía muestra <span class='hy'>una sola embolia subsegmentaria</span>. Satura 98 %, tiene troponina normal y el Doppler de piernas no muestra trombosis. No tiene factores de riesgo de recurrencia. ¿Qué conducta es apropiada?",
+ "options": [
+  "Anticoagular por 6 meses",
+  "Implantar un filtro de vena cava",
+  "Vigilar sin anticoagular",
+  "Anticoagular en forma indefinida"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la embolia subsegmentaria aislada, sin trombosis venosa profunda y con bajo riesgo de recurrencia, la vigilancia clínica puede ser apropiada. La recurrencia y el sangrado son similares con o sin anticoagulación.",
+ "pearl": "Si hay cáncer, trombosis de las piernas o movilidad reducida, se prefiere anticoagular.",
+ "trap": "Anticoagular por reflejo, sin pesar el riesgo de sangrado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP",
+   "texto": "en pacientes con TEPss aislado y bajo riesgo de recurrencia, la vigilancia clínica puede ser apropiada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de recurrencia es bajo.",
+  "No: no hay trombosis ni contraindicación para anticoagular.",
+  "Correcta: es de bajo riesgo y sin trombosis en piernas.",
+  "No: no hay motivo para una terapia indefinida."
+ ]
+},
+{
+ "id": "mi-c451",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: ecocardiografía en bajo riesgo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 30 años con embolia pulmonar lobar. FC 98 lpm, PA 116/72 mmHg, saturación 95 %, sin cáncer ni enfermedad cardiopulmonar. Su <span class='hy'>puntaje sPESI es 0</span>. ¿Qué haces respecto a la ecocardiografía?",
+ "options": [
+  "Hacerla antes de anticoagular",
+  "Omitirla y tratar como bajo riesgo",
+  "Hacerla antes de dar el alta",
+  "Omitirla solo si la troponina es normal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes estables y con sPESI de 0 no hay evidencia de que la ecocardiografía de rutina mejore los resultados. Se asocia con más trombólisis, más ingresos a cuidado intensivo y mayor costo.",
+ "pearl": "Con un sPESI de 1 o más sí se evalúan el ventrículo derecho y la troponina.",
+ "trap": "Pedir el examen a todo paciente con embolia pulmonar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP",
+   "texto": "se debe tener un uso selectivo de la ecocardiografía, en lugar de rutina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el tratamiento y no cambia la conducta.",
+  "Correcta: el uso debe ser selectivo.",
+  "No: no es requisito para el alta temprana.",
+  "No: tampoco la troponina es de rutina en bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c452",
+ "tipo": "datos",
+ "topic": "Neumología · TEP: dosis de apixabán",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 39 años con embolia pulmonar después de una fractura de cadera operada. Ya está estable y pasas a <span class='hy'>apixabán</span>. ¿Cuál es el esquema correcto?",
+ "options": [
+  "5 mg cada 12 h desde el inicio",
+  "5 mg cada 12 h por 7 días y luego 2,5 mg",
+  "10 mg cada 12 h por 7 días y luego 5 mg",
+  "10 mg cada 12 h por 21 días y luego 5 mg"
+ ],
+ "correct": 2,
+ "whyCorrect": "El apixabán se inicia con 10 mg cada 12 horas durante 7 días y sigue con 5 mg cada 12 horas. Como hubo un factor provocador mayor y transitorio, se da por 3 meses.",
+ "pearl": "El periodo de 21 días corresponde al rivaroxabán.",
+ "trap": "Omitir la dosis inicial más alta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP",
+   "texto": "apixaban 10 mg cada 12 horas, por 7 días, y luego, 5 mg cada 12 horas, por 3 meses, por tratarse de un factor provocador transitorio mayor"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta la dosis inicial más alta.",
+  "No: es la mitad de la dosis que corresponde.",
+  "Correcta: es el esquema de tratamiento.",
+  "No: la fase inicial dura 7 días."
+ ]
+},
+{
+ "id": "mi-c453",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Enfermedad renal crónica: tipo de ferropenia",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 60 años en hemodiálisis con Hb 9,2 g/dL. <span class='hy'>Ferritina 410 ng/mL e índice de saturación de transferrina 13 %</span>. La PCR está elevada. ¿Cómo interpretas el perfil de hierro?",
+ "options": [
+  "Ferropenia absoluta",
+  "Ferropenia funcional",
+  "Sobrecarga de hierro",
+  "Reservas de hierro normales"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay hierro almacenado, pero no está disponible para formar glóbulos rojos. La inflamación eleva la hepcidina, que bloquea la absorción y la salida del hierro de los depósitos.",
+ "pearl": "La ferropenia absoluta en enfermedad renal se define con ferritina menor de 100 ng/mL e índice menor de 20 %.",
+ "trap": "Descartar la falta de hierro porque la ferritina es alta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "a pesar de depósitos adecuados de hierro (ferritina > 100), este no está disponible para la eritropoyesis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere ferritina menor de 100 ng/mL.",
+  "Correcta: ferritina adecuada con saturación baja.",
+  "No: la saturación estaría alta.",
+  "No: la saturación baja indica falta de hierro disponible."
+ ]
+},
+{
+ "id": "mi-c454",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal crónica: primer paso en la anemia",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 58 años con enfermedad renal crónica G4, sin diálisis, con fatiga leve. Hb 10,8 g/dL, <span class='hy'>ferritina 48 ng/mL e índice de saturación 11 %</span>. Vitamina B12 y folato normales. ¿Qué inicias?",
+ "options": [
+  "Eritropoyetina subcutánea",
+  "Transfusión de glóbulos rojos",
+  "Suplemento de hierro",
+  "Darbepoetina y ácido fólico"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tiene ferropenia absoluta, así que primero se repone el hierro. Los estimulantes de la eritropoyesis se consideran con Hb menor de 10 g/dL y con las causas tratables ya corregidas.",
+ "pearl": "En etapas 1 a 4 el hierro oral se puede dar cada 48 horas para evitar los picos de hepcidina.",
+ "trap": "Empezar eritropoyetina sin haber evaluado el hierro.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "se recomienda iniciar el hierro cuando la ferritina es <100 ng/mL e IST <40 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "en pacientes con hemoglobina inferior a 10 g/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la Hb es mayor de 10 g/dL y falta hierro.",
+  "No: se reserva para cuando otros tratamientos fallan.",
+  "Correcta: corrige la causa presente.",
+  "No: el folato es normal y falta hierro."
+ ]
+},
+{
+ "id": "mi-c455",
+ "tipo": "datos",
+ "topic": "Nefrología · Enfermedad renal crónica: límite de hemoglobina",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Un paciente con enfermedad renal crónica recibe <span class='hy'>eritropoyetina</span>. ¿Por debajo de qué valor se debe mantener la hemoglobina durante el tratamiento?",
+ "options": [
+  "9,5 g/dL",
+  "10,5 g/dL",
+  "11,5 g/dL",
+  "13,5 g/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "Durante el tratamiento de mantenimiento la hemoglobina debe quedar por debajo de 11,5 g/dL. Llevarla a valores normales aumenta el riesgo del tratamiento sin dar más beneficio.",
+ "pearl": "Si llega a 12 o 13 g/dL, el medicamento se debe suspender.",
+ "trap": "Buscar una hemoglobina normal, como en otras anemias.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "Se debe mantener la hemoglobina por debajo de 11.5 g/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más bajo que el límite recomendado.",
+  "No: es más bajo que el límite recomendado.",
+  "Correcta: es el límite de mantenimiento.",
+  "No: supera el valor en que se debe suspender."
+ ]
+},
+{
+ "id": "mi-c456",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal crónica: potasio alto con losartán",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 63 años con enfermedad renal crónica G3b, albuminuria grave y falla cardíaca, en losartán. En dos controles el <span class='hy'>potasio es de 5,7 mEq/L</span>; el ECG es normal y ya sigue la dieta. ¿Qué haces?",
+ "options": [
+  "Agregar un quelante y mantener losartán",
+  "Suspender losartán en forma definitiva",
+  "Cambiar losartán por enalapril",
+  "Iniciar diálisis de forma programada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la hipercalemia crónica se prefiere un quelante nuevo, como patiromer o ciclosilicato de zirconio, para poder mantener el bloqueo del sistema renina-angiotensina y su beneficio cardiovascular.",
+ "pearl": "El poliestireno se reserva para cuando no hay quelantes nuevos disponibles.",
+ "trap": "Quitar el losartán ante el primer potasio alto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "debe procurarse mantener la medicación mediante el uso de intercambiadores de potasio"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla el potasio y conserva el beneficio.",
+  "No: se pierde la protección cardiovascular.",
+  "No: también eleva el potasio.",
+  "No: es para casos refractarios o falla renal grave."
+ ]
+},
+{
+ "id": "mi-c457",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal crónica: hormona paratiroidea muy baja",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 66 años en hemodiálisis que recibe calcitriol y cinacalcet. La <span class='hy'>hormona paratiroidea bajó hasta el límite inferior del valor de referencia</span>. El calcio está en el límite alto. ¿Qué haces?",
+ "options": [
+  "Mantener ambos medicamentos",
+  "Subir el calcitriol",
+  "Subir el cinacalcet",
+  "Reducir la supresión"
+ ],
+ "correct": 3,
+ "whyCorrect": "En diálisis la hormona paratiroidea se mantiene entre 2 y 9 veces el valor de referencia. Un valor tan bajo indica sobresupresión, con riesgo de hueso adinámico.",
+ "pearl": "La biopsia ósea es el estándar de oro, pero la decisión suele tomarse con el laboratorio.",
+ "trap": "Buscar una hormona paratiroidea normal en un paciente en diálisis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "Mantener entre 2 y 9 veces el valor de referencia de la PTH en pacientes en diálisis. Siempre evitar su sobresupresión por riesgo de hueso adinámico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hormona ya está por debajo de la meta.",
+  "No: la suprime más y sube el calcio.",
+  "No: la suprime más.",
+  "Correcta: hay riesgo de hueso adinámico."
+ ]
+},
+{
+ "id": "mi-c458",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal crónica: resistencia al diurético",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 70 años con enfermedad renal crónica G4 y falla cardíaca, con edema importante y buena diuresis residual. Recibe <span class='hy'>furosemida a la dosis máxima tolerada</span> y sigue congestionado, con sodio urinario de 28 mEq/L. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Agregar una tiazida o acetazolamida",
+  "Cambiar a espironolactona sola",
+  "Iniciar ultrafiltración de urgencia",
+  "Agregar solución salina hipertónica"
+ ],
+ "correct": 0,
+ "whyCorrect": "No logra la euvolemia con la dosis máxima de un diurético de asa, es decir, tiene resistencia. Se combina con una tiazida o con acetazolamida para bloquear otro segmento de la nefrona.",
+ "pearl": "Un sodio urinario mayor de 50 mEq/L indica buena respuesta. La ultrafiltración queda para el caso refractario.",
+ "trap": "Pasar a ultrafiltración sin haber combinado diuréticos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "la terapia descongestiva usualmente se realiza combinando un diurético de asa con uno tiazídico o con acetazolamida"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el paso siguiente a la dosis máxima.",
+  "No: sola es insuficiente y eleva el potasio.",
+  "No: se reserva para el caso refractario.",
+  "No: no es la conducta descrita ante la resistencia."
+ ]
+},
+{
+ "id": "mi-c459",
+ "tipo": "datos",
+ "topic": "Nefrología · Enfermedad renal crónica: hierro oral en días alternos",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "A un paciente con enfermedad renal crónica G3 le indicas hierro oral <span class='hy'>cada 48 horas en lugar de cada día</span>. ¿Cuál es la razón?",
+ "options": [
+  "Reducir el riesgo de hipotensión",
+  "Evitar los picos de hepcidina",
+  "Prevenir la sobrecarga hepática",
+  "Retrasar el vaciamiento gástrico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cada dosis de hierro eleva la hepcidina, que bloquea la absorción intestinal de la siguiente. Al espaciar las dosis se evita ese pico.",
+ "pearl": "En hemodiálisis se prefiere el hierro intravenoso, porque se aprovecha mejor.",
+ "trap": "Aumentar la dosis diaria cuando no hay respuesta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
+   "texto": "se puede utilizar hierro oral en pulsos cada 48 horas, para evitar picos de hepcidina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hipotensión se asocia con el hierro intravenoso.",
+  "Correcta: la hepcidina limita la absorción.",
+  "No: no es el motivo del intervalo.",
+  "No: el hierro no se espacia por ese motivo."
+ ]
+},
+{
+ "id": "mi-c460",
+ "tipo": "conducta",
+ "topic": "Cardiología · Trombosis arterial: extremidad irreversible",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 74 años con pierna fría desde hace 3 días. Tiene <span class='hy'>anestesia profunda, parálisis completa y ausencia de señal Doppler arterial y venosa</span>. ¿Qué conducta corresponde?",
+ "options": [
+  "Trombólisis por catéter",
+  "Embolectomía abierta",
+  "Bypass quirúrgico urgente",
+  "Amputación de la extremidad"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es una isquemia categoría III de Rutherford: el daño es irreversible. Revascularizar no salva la extremidad y puede causar un síndrome de isquemia y reperfusión.",
+ "pearl": "La pérdida de la señal Doppler venosa separa la categoría III de la IIb.",
+ "trap": "Intentar abrir el vaso cuando el tejido ya no es viable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "Intentar revascularizar podría traer incluso problemas como síndrome de isquemia–reperfusión sin ningún beneficio clínico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el daño ya es irreversible.",
+  "No: el daño ya es irreversible.",
+  "No: expone a reperfusión sin beneficio.",
+  "Correcta: la extremidad no es viable."
+ ]
+},
+{
+ "id": "mi-c461",
+ "tipo": "conducta",
+ "topic": "Cardiología · Trombosis arterial: antes de la imagen",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 68 años con dolor súbito en la pierna izquierda, palidez, frialdad y sin pulsos. La <span class='hy'>angiotomografía demora dos horas</span>. No tiene contraindicación para anticoagular. ¿Qué haces mientras tanto?",
+ "options": [
+  "Esperar la imagen para decidir",
+  "Iniciar heparina no fraccionada",
+  "Iniciar aspirina y clopidogrel",
+  "Iniciar trombólisis sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La anticoagulación es el pilar del manejo y se puede iniciar antes de la imagen si la sospecha es alta. Se usa heparina no fraccionada en bolo y luego en infusión.",
+ "pearl": "El TTPa se lleva a 1,5 a 2,5 veces el valor control.",
+ "trap": "Aplazar la heparina hasta confirmar la oclusión.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "incluso se puede iniciar previo a realizar estudios imagenológicos diagnósticos que confirmen la sospecha"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el retraso aumenta el daño del tejido.",
+  "Correcta: limita la extensión del trombo.",
+  "No: la antiagregación no reemplaza la heparina.",
+  "No: la trombólisis usada aquí es por catéter."
+ ]
+},
+{
+ "id": "mi-c462",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Trombosis arterial: dedo doloroso con pulsos",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 69 años, con aterosclerosis extensa, a quien le hicieron un cateterismo hace 4 días. Tiene <span class='hy'>dolor, cianosis y frialdad en dos dedos del pie, con pulsos pedios palpables</span>. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Embolia de la arteria femoral",
+  "Trombosis venosa profunda",
+  "Microembolias de cristales de colesterol",
+  "Trombosis de la arteria poplítea"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es el síndrome del dedo azul: isquemia de los dedos con flujo conservado en las arterias proximales. Lo causan cristales de colesterol que se desprenden de una placa y ocluyen vasos pequeños.",
+ "pearl": "Manipular una arteria enferma durante un cateterismo puede desprender la placa.",
+ "trap": "Descartar una causa arterial porque los pulsos están presentes.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "Puede producirse microembolización de cristales de colesterol (ateroembolia), causando oclusiones de vasos pequeños"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltarían los pulsos distales.",
+  "No: daría edema de la pierna, no isquemia de dedos.",
+  "Correcta: ocluyen vasos pequeños y respetan los pulsos.",
+  "No: faltarían los pulsos distales."
+ ]
+},
+{
+ "id": "mi-c463",
+ "tipo": "conducta",
+ "topic": "Cardiología · Trombosis arterial: búsqueda del origen",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 61 años, ya revascularizada por una embolia en la arteria femoral. No tiene aterosclerosis, otros síntomas ni antecedentes. ¿Qué estudios haces <span class='hy'>primero para buscar el origen</span>?",
+ "options": [
+  "Factor V Leiden y proteína C",
+  "Homocisteína y antitrombina",
+  "Tomografía por emisión de positrones",
+  "Electrocardiograma y ecocardiograma"
+ ],
+ "correct": 3,
+ "whyCorrect": "El origen cardíaco es frecuente. El electrocardiograma busca fibrilación auricular y el ecocardiograma busca trombos, valvulopatía o defectos septales.",
+ "pearl": "Si la sospecha cardíaca persiste, siguen el Holter y el ecocardiograma transesofágico.",
+ "trap": "Pedir trombofilias hereditarias de rutina: no son un factor importante en la enfermedad arterial.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "Con estos dos estudios iniciales se puede evaluar y descartar un número importante de posibles etiologías"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "la evidencia actual no apoya la hipótesis de que alguna de las trombofilias hereditarias sean un factor de riesgo importante para la enfermedad arterial"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se piden de rutina en trombosis arterial.",
+  "No: no son los estudios iniciales.",
+  "No: se busca cáncer solo si hay síntomas que lo sugieran.",
+  "Correcta: buscan la causa cardíaca."
+ ]
+},
+{
+ "id": "mi-c464",
+ "tipo": "datos",
+ "topic": "Cardiología · Trombosis arterial: contraindicación de trombólisis",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Un paciente con isquemia aguda de la pierna, categoría IIa, es candidato a trombólisis por catéter. ¿Cuál antecedente es una <span class='hy'>contraindicación absoluta</span>?",
+ "options": [
+  "Accidente cerebrovascular hace 1 mes",
+  "Cirugía ocular reciente",
+  "Presión arterial de 184/106 mmHg",
+  "Reanimación hace 8 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un accidente cerebrovascular establecido en los últimos 2 meses es contraindicación absoluta. También lo son el sangrado activo, el sangrado digestivo en 10 días y la neurocirugía o el trauma intracraneal en 3 meses.",
+ "pearl": "El embarazo, la falla hepática y la endocarditis son contraindicaciones relativas menores.",
+ "trap": "Tratar todas las contraindicaciones como si pesaran igual.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
+   "texto": "Evento cerebrovascular establecido en los 2 meses previos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ocurrió dentro de los 2 meses.",
+  "No: es una contraindicación relativa.",
+  "No: es una contraindicación relativa.",
+  "No: es una contraindicación relativa."
+ ]
+},
+{
+ "id": "mi-c465",
+ "tipo": "conducta",
+ "topic": "Neumología · Neumonía que no resuelve: radiografía a las tres semanas",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 76 años con EPOC, tratado por neumonía hace 3 semanas. <span class='hy'>Está asintomático, afebril y come bien</span>. La radiografía de control aún muestra parte de la consolidación. ¿Qué haces?",
+ "options": [
+  "Repetir el antibiótico",
+  "Observar y repetir la imagen",
+  "Solicitar broncoscopia",
+  "Iniciar corticoide oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "La radiografía suele tardar entre 4 y 8 semanas en aclararse, y hasta 12 o más en personas mayores o con enfermedad pulmonar. Si el paciente mejoró, solo se necesita seguimiento.",
+ "pearl": "La mejoría clínica llega antes que la radiológica.",
+ "trap": "Tratar la radiografía y no al paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
+   "texto": "en pacientes con enfermedad pulmonar subyacente o de edad avanzada, este proceso puede extenderse hasta 12 semanas o más"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay signos de infección activa.",
+  "Correcta: está dentro del tiempo esperado.",
+  "No: es prematura si hay mejoría clínica.",
+  "No: no hay datos de neumonía en organización."
+ ]
+},
+{
+ "id": "mi-c466",
+ "tipo": "conducta",
+ "topic": "Neumología · Neumonía que no resuelve: recurrencia en el mismo lóbulo",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 67 años, fumador, con <span class='hy'>tercera neumonía del lóbulo medio en 5 meses</span>. Mejora con antibiótico, pero la imagen nunca se aclara y hay atelectasia parcial. ¿Qué estudio pides para llegar al diagnóstico?",
+ "options": [
+  "Galactomanano en suero",
+  "Biopsia quirúrgica de pulmón",
+  "Cultivo de esputo seriado",
+  "Broncoscopia con biopsia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La recurrencia en el mismo sitio en un fumador sugiere una lesión que obstruye el bronquio. La broncoscopia permite verla y tomar biopsia.",
+ "pearl": "Se encuentra un tumor endobronquial en 20 a 30 % de las neumonías que no resuelven, sobre todo en fumadores o mayores.",
+ "trap": "Seguir rotando antibióticos sin buscar una obstrucción.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
+   "texto": "La broncoscopia es el método diagnóstico de elección en estos casos, permite visualizar y biopsiar la lesión"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: busca aspergilosis en inmunosuprimidos.",
+  "No: es más invasiva y se deja para después.",
+  "No: no muestra la obstrucción.",
+  "Correcta: permite ver y biopsiar la lesión."
+ ]
+},
+{
+ "id": "mi-c467",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Neumonía que no resuelve: consolidaciones migratorias",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 55 años con tos y fiebre baja de 7 semanas, sin respuesta a dos antibióticos. Las tomografías muestran <span class='hy'>consolidaciones que cambian de sitio</span>, con vidrio esmerilado y patrón perilobulillar. Los cultivos son negativos. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Neumonía en organización",
+  "Tuberculosis pulmonar",
+  "Aspergilosis invasiva",
+  "Neumonía lipoidea"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las consolidaciones migratorias, el patrón perilobulillar y la falta de respuesta a los antibióticos son típicos de la neumonía en organización. Se confirma con biopsia.",
+ "pearl": "Se trata con corticoide sistémico y con el manejo de la causa, si la hay.",
+ "trap": "Llamar resistente a una enfermedad que no es infecciosa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
+   "texto": "suele presentarse con consolidaciones migratorias persistentes y respuesta parcial a antibióticos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el patrón migratorio es característico.",
+  "No: suele dar cavernas en los lóbulos superiores.",
+  "No: da nódulos con halo en inmunosuprimidos.",
+  "No: da opacidades de baja densidad tras aspirar aceites."
+ ]
+},
+{
+ "id": "mi-c468",
+ "tipo": "conducta",
+ "topic": "Neumología · Neumonía que no resuelve: dolor pleurítico tras inmovilización",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 48 años, inmovilizada hace 3 semanas por una fractura de tobillo. Lleva 4 días de antibiótico por una opacidad basal con <span class='hy'>fiebre baja, dolor pleurítico y taquicardia</span>. No mejora y la procalcitonina es normal. ¿Qué estudio pides?",
+ "options": [
+  "Broncoscopia con lavado",
+  "Angiotomografía de tórax",
+  "Radiografía de control",
+  "Antígenos urinarios"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una embolia pulmonar con infarto da fiebre, dolor pleurítico y una opacidad que parece neumonía. La inmovilización y la falta de respuesta obligan a buscarla.",
+ "pearl": "El tratamiento es completamente distinto: anticoagulación.",
+ "trap": "Ampliar el antibiótico sin replantear el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
+   "texto": "la falta de respuesta al tratamiento antibiótico debe llevar a buscar activamente tromboembolismo mediante angio-TC"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no muestra la circulación pulmonar.",
+  "Correcta: confirma o descarta la embolia.",
+  "No: no distingue infarto de neumonía.",
+  "No: no explican el cuadro ni el riesgo trombótico."
+ ]
+},
+{
+ "id": "mi-c469",
+ "tipo": "datos",
+ "topic": "Neumología · Neumonía que no resuelve: proteína C reactiva",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 59 años hospitalizado por neumonía. La PCR era de 280 mg/L al ingreso y es de <span class='hy'>220 mg/L al cuarto día</span>. ¿Qué sugiere este cambio?",
+ "options": [
+  "Una respuesta adecuada",
+  "Una causa viral",
+  "Un tratamiento inadecuado",
+  "Una causa autoinmune"
+ ],
+ "correct": 2,
+ "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Aquí bajó cerca de 21 %, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
+ "pearl": "Importa más el cambio en el tiempo que un valor aislado.",
+ "trap": "Conformarse con que el valor bajó un poco.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
+   "texto": "con disminución <50 %–60 % de su valor inicial, sugiere tratamiento inadecuado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el descenso esperado es mayor.",
+  "No: la PCR no define la causa.",
+  "Correcta: bajó menos de la mitad.",
+  "No: la PCR no define la causa."
+ ]
+},
+{
+ "id": "mi-c470",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de primario desconocido: adenopatía axilar",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 53 años con adenopatía axilar. La biopsia muestra <span class='hy'>adenocarcinoma con receptores de estrógeno positivos</span>. El examen de las mamas y la mamografía son normales. ¿Qué estudio sigue?",
+ "options": [
+  "PET-CT de cuerpo entero",
+  "Colonoscopia total",
+  "Resonancia de mama",
+  "Tomografía de tórax"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una metástasis axilar de adenocarcinoma en una mujer se considera de origen mamario hasta demostrar lo contrario. Si la mamografía es negativa, la resonancia puede mostrar un tumor oculto en cerca de 70 % de los casos.",
+ "pearl": "Se trata con intención curativa, como un cáncer de mama en estadio II.",
+ "trap": "Tratarla como enfermedad metastásica incurable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "Si la mamografía es negativa, se recomienda una resonancia magnética (RM) de mama"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es el estudio de elección en este caso.",
+  "No: la inmunohistoquímica no apunta al colon.",
+  "Correcta: busca un tumor de mama oculto.",
+  "No: no es sensible para un tumor de mama oculto."
+ ]
+},
+{
+ "id": "mi-c471",
+ "tipo": "datos",
+ "topic": "Oncología · Cáncer de primario desconocido: perfil CK7 y CK20",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Un paciente tiene metástasis hepáticas de adenocarcinoma sin primario conocido. La inmunohistoquímica es <span class='hy'>CK7 negativo, CK20 positivo y CDX2 positivo</span>. ¿Qué origen sugiere?",
+ "options": [
+  "Adenocarcinoma de pulmón",
+  "Adenocarcinoma de mama",
+  "Carcinoma de tiroides",
+  "Adenocarcinoma de colon"
+ ],
+ "correct": 3,
+ "whyCorrect": "El perfil CK7 negativo, CK20 positivo y CDX2 positivo es característico del cáncer colorrectal. Justifica una colonoscopia y, aunque sea normal, un tratamiento similar al colorrectal metastásico.",
+ "pearl": "El adenocarcinoma de pulmón suele ser TTF-1 positivo, CK7 positivo y CK20 negativo.",
+ "trap": "Hacer colonoscopia a todo primario desconocido: solo detecta 1,8 %.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "CK7 -, CK20 +, CDX2 +, característico de cáncer colorrectal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es TTF-1 y CK7 positivo, con CK20 negativo.",
+  "No: es CK7 positivo y CK20 negativo.",
+  "No: no expresa CDX2 ni CK20.",
+  "Correcta: es el perfil característico."
+ ]
+},
+{
+ "id": "mi-c472",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de primario desconocido: ganglio cervical escamocelular",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 62 años, fumador, con un ganglio cervical alto. La biopsia informa <span class='hy'>carcinoma escamocelular</span>. La resonancia de cabeza y cuello, la nasofibrolaringoscopia, la endoscopia alta y la broncoscopia no muestran el primario. ¿Qué estudio sigue?",
+ "options": [
+  "Colonoscopia total",
+  "Gammagrafía ósea",
+  "PET-CT con FDG",
+  "Marcadores tumorales"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la adenopatía cervical escamocelular el PET-CT sí es útil, con una detección muy alta. Se hace cuando los estudios de cabeza y cuello no encuentran el origen.",
+ "pearl": "Fuera del cuello el PET-CT no supera a la tomografía contrastada y no se recomienda de rutina.",
+ "trap": "Pedir PET-CT a todo paciente con primario desconocido.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "Su uso está limitado a pacientes con CUP en cabeza y cuello (adenopatía cervical con histología escamocelular)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "Si persiste la incertidumbre, proceder con PET-FDG"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el origen esperado está en cabeza y cuello.",
+  "No: no busca el tumor primario.",
+  "Correcta: es el paso siguiente en este escenario.",
+  "No: no localizan el tumor escamocelular."
+ ]
+},
+{
+ "id": "mi-c473",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de primario desconocido: hombre joven con masas centrales",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 24 años con disnea y dolor lumbar. Tiene <span class='hy'>masas en el mediastino y el retroperitoneo, con β-hCG y alfafetoproteína muy altas</span>. Los testículos son normales. La biopsia informa carcinoma pobremente diferenciado. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Linfoma de Hodgkin",
+  "Tumor germinal extragonadal",
+  "Carcinoma tímico",
+  "Sarcoma retroperitoneal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un hombre joven con un carcinoma pobremente diferenciado en la línea media y con β-hCG y alfafetoproteína altas tiene un tumor germinal extragonadal hasta demostrar lo contrario.",
+ "pearl": "Es candidato a quimioterapia con platinos y tiene buen pronóstico.",
+ "trap": "Tratarlo como un primario desconocido de mal pronóstico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "En hombres jóvenes, con carcinoma pobremente diferenciado con compromiso de adenopatías mediastinales y retroperitoneo, se debe sospechar tumor de células germinales extragonadal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no eleva estos dos marcadores.",
+  "Correcta: edad, línea media y marcadores coinciden.",
+  "No: no explica las masas retroperitoneales ni los marcadores.",
+  "No: no eleva estos dos marcadores."
+ ]
+},
+{
+ "id": "mi-c474",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de primario desconocido: metástasis óseas blásticas",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 71 años con dolor lumbar. La tomografía muestra <span class='hy'>varias lesiones óseas blásticas</span> y la biopsia informa adenocarcinoma. No hay un primario visible. ¿Qué examen pides primero?",
+ "options": [
+  "CA 19-9",
+  "Alfafetoproteína",
+  "Calcitonina",
+  "Antígeno prostático"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un hombre con adenocarcinoma y lesiones óseas blásticas siempre se mide el antígeno prostático específico, porque el cuadro equivale a un cáncer de próstata y se trata como tal.",
+ "pearl": "Puede haber falsos positivos por hiperplasia benigna, trauma o infección.",
+ "trap": "Pedir una batería de marcadores sin una sospecha concreta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "En pacientes con adenocarcinoma y lesiones blásticas óseas siempre se debe medir el antígeno específico de próstata"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a páncreas o vía digestiva.",
+  "No: orienta a hígado o tumor germinal.",
+  "No: orienta a carcinoma medular de tiroides.",
+  "Correcta: el patrón blástico sugiere próstata."
+ ]
+},
+{
+ "id": "mi-c475",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de primario desconocido: biopsia sin tumor",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 65 años con masa retroperitoneal de 9 cm y adenopatías inguinales de 3 cm. La biopsia de la masa informa <span class='hy'>solo tejido necrótico, sin células tumorales</span>. La sospecha de cáncer es alta. ¿Qué haces?",
+ "options": [
+  "Descartar cáncer y hacer control",
+  "Repetirla en una lesión accesible",
+  "Iniciar quimioterapia empírica",
+  "Pedir una secuenciación genética"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una biopsia con necrosis no descarta el cáncer: indica una muestra poco representativa. Se repite en la lesión más grande, accesible y sospechosa; aquí, un ganglio inguinal.",
+ "pearl": "Si dos biopsias fallan, ayuda la evaluación rápida por el patólogo durante el procedimiento.",
+ "trap": "Tomar una biopsia negativa como prueba de que no hay tumor.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
+   "texto": "se recomienda repetir la biopsia, eligiendo la lesión más grande, accesible y con características altamente sospechosas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la muestra no fue representativa.",
+  "Correcta: hay que obtener tejido viable.",
+  "No: falta la confirmación histológica.",
+  "No: no sirve sin tejido tumoral adecuado."
+ ]
+},
+{
+ "id": "mi-c476",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Debilidad: parálisis descendente",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 35 años que comió conservas caseras hace 2 días. Tiene visión doble, ptosis bilateral, disfagia y boca seca, y ahora <span class='hy'>debilidad de brazos que baja a las piernas</span>. Las pupilas están dilatadas y responden mal. Está alerta y afebril. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Síndrome de Guillain-Barré",
+  "Crisis miasténica",
+  "Botulismo",
+  "Tétanos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La parálisis flácida que desciende desde los pares craneales, con pupilas dilatadas y síntomas autonómicos, es típica del botulismo. La forma alimentaria es la más frecuente.",
+ "pearl": "El diagnóstico es clínico y se trata con antitoxina y soporte respiratorio.",
+ "trap": "Confundirlo con miastenia: las pupilas dilatadas la hacen poco probable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "siendo una clave diagnóstica la midriasis bilateral"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la debilidad suele ser ascendente.",
+  "No: no altera las pupilas.",
+  "Correcta: es descendente, con midriasis y boca seca.",
+  "No: da rigidez y espasmos, no flacidez."
+ ]
+},
+{
+ "id": "mi-c477",
+ "tipo": "conducta",
+ "topic": "Neurología · Debilidad: antibiótico en miastenia",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 42 años con miastenia gravis y neumonía. Para elegir el antibiótico, ¿cuál opción tiene <span class='hy'>menor riesgo de desencadenar una crisis miasténica</span>?",
+ "options": [
+  "Ceftriaxona",
+  "Levofloxacina",
+  "Claritromicina",
+  "Amikacina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las fluoroquinolonas, los macrólidos y los aminoglucósidos se asocian con crisis miasténica. La ceftriaxona no está en esos grupos.",
+ "pearl": "También la pueden desencadenar la infección misma, el magnesio, la succinilcolina y los betabloqueadores.",
+ "trap": "Elegir el esquema habitual de neumonía sin revisar la enfermedad de base.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "infecciones o el uso de medicamentos como el magnesio, succinilcolina, macrólidos, fluoroquinolonas, aminoglucósidos, betabloqueadores y otros"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no pertenece a los grupos de riesgo.",
+  "No: es una fluoroquinolona.",
+  "No: es un macrólido.",
+  "No: es un aminoglucósido."
+ ]
+},
+{
+ "id": "mi-c478",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Debilidad: dolor abdominal y debilidad",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 26 años con <span class='hy'>dolor abdominal intenso sin causa quirúrgica</span>, ansiedad y alucinaciones. Tiene sodio de 121 mEq/L, taquicardia persistente y debilidad proximal que progresa. ¿Qué examen confirma la sospecha?",
+ "options": [
+  "Anticuerpos antigangliósidos",
+  "Porfobilinógeno en orina",
+  "Cortisol de la mañana",
+  "Plomo en sangre"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor abdominal, la hiponatremia por secreción inadecuada, los síntomas psiquiátricos y la neuropatía con disautonomía sugieren porfiria aguda. Se confirma con porfobilinógeno y ácido delta-aminolevulínico en orina.",
+ "pearl": "La neuropatía clasifica la crisis como grave y puede comprometer el nervio frénico. Se trata con hemina.",
+ "trap": "Llevarla a cirugía por el dolor abdominal.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "El diagnóstico se realiza con medición en orina ocasional de porfobilinógeno y ácido delta- aminolevulínico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explican el dolor ni los síntomas psiquiátricos.",
+  "Correcta: confirma la porfiria aguda.",
+  "No: no explica la neuropatía con taquicardia persistente.",
+  "No: no es la primera sospecha con este conjunto."
+ ]
+},
+{
+ "id": "mi-c479",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Debilidad: mejora con el esfuerzo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 63 años, fumador, con debilidad proximal y boca seca. Los reflejos están disminuidos, pero <span class='hy'>aumentan después de contraer el músculo</span>, y la fuerza mejora al repetir el movimiento. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Síndrome de Lambert-Eaton",
+  "Miastenia gravis",
+  "Polimiositis",
+  "Esclerosis lateral amiotrófica"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el síndrome de Lambert-Eaton la fuerza mejora con la actividad repetida, y los reflejos están reducidos pero aumentan tras la contracción voluntaria.",
+ "pearl": "En la miastenia gravis los reflejos son normales y la fuerza empeora con el uso.",
+ "trap": "Diagnosticar miastenia en toda debilidad fluctuante.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "en Lambert Eaton están disminuidos o ausentes, pero pueden aumentar tras la contracción voluntaria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mejora con la actividad y facilita los reflejos.",
+  "No: empeora con el uso y los reflejos son normales.",
+  "No: no mejora con la repetición.",
+  "No: da atrofia y fasciculaciones progresivas."
+ ]
+},
+{
+ "id": "mi-c480",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Debilidad: neuropatía con visceromegalia",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 46 años con debilidad de las cuatro extremidades, arreflexia y pérdida de sensibilidad en guante y media. Tiene <span class='hy'>hepatoesplenomegalia, hipotiroidismo, piel oscurecida y un componente monoclonal</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Amiloidosis sistémica",
+  "Neuropatía diabética",
+  "Síndrome de Sjögren",
+  "Síndrome POEMS"
+ ],
+ "correct": 3,
+ "whyCorrect": "El conjunto de polineuropatía, organomegalia, endocrinopatía, componente monoclonal y cambios en la piel define el síndrome POEMS.",
+ "pearl": "La neuropatía es desmielinizante y se considera paraneoplásica.",
+ "trap": "Atribuir la neuropatía solo al hipotiroidismo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "las paraneoplásicas como el POEMS (polyneuropathy, organomegaly, endocrinopathy, monoclonal plasma cell disorder, skin changes)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la endocrinopatía ni los cambios en la piel.",
+  "No: no da visceromegalia ni componente monoclonal.",
+  "No: no reúne este conjunto.",
+  "Correcta: cumple los cinco componentes."
+ ]
+},
+{
+ "id": "mi-c481",
+ "tipo": "conducta",
+ "topic": "Neurología · Debilidad: escalera y peinado",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 50 años con dificultad para levantarse de la silla y peinarse desde hace 2 meses. La debilidad es <span class='hy'>proximal y simétrica, con sensibilidad normal</span>. No toma medicamentos. ¿Qué examen pides primero?",
+ "options": [
+  "Resonancia de columna cervical",
+  "Creatina quinasa sérica",
+  "Biopsia de nervio sural",
+  "Punción lumbar"
+ ],
+ "correct": 1,
+ "whyCorrect": "La debilidad proximal y simétrica con sensibilidad conservada sugiere una miopatía. El estudio inicial son las enzimas musculares: creatina quinasa, aminotransferasas y deshidrogenasa láctica.",
+ "pearl": "La aldolasa solo se pide si la sospecha persiste con las demás enzimas normales.",
+ "trap": "Empezar por una biopsia o por un panel de anticuerpos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
+   "texto": "En caso de sospechar un síndrome miopático se complementa con enzimas musculares: creatina quinasa, aminotransferasas y deshidrogenasa láctica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay signos de motoneurona superior.",
+  "Correcta: es el estudio inicial de una miopatía.",
+  "No: es invasiva y la sensibilidad es normal.",
+  "No: no hay sospecha de Guillain-Barré ni infección."
+ ]
+},
+{
+ "id": "mi-c482",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre en el inmunosuprimido: tiempo desde el trasplante",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Un paciente recibió un <span class='hy'>trasplante de riñón hace 3 meses</span> y consulta por fiebre. No ha tenido rechazo. ¿Qué grupo de infecciones tiene su mayor riesgo en este periodo?",
+ "options": [
+  "Infecciones del sitio quirúrgico",
+  "Infecciones oportunistas",
+  "Infecciones de la comunidad",
+  "Infecciones por catéter"
+ ],
+ "correct": 1,
+ "whyCorrect": "Entre el segundo y el sexto mes está el mayor riesgo de infecciones oportunistas por virus, bacterias, hongos y parásitos, porque la inmunosupresión es más intensa.",
+ "pearl": "Si hay rechazo y se intensifica el tratamiento, este periodo de riesgo se prolonga.",
+ "trap": "Aplicar la línea de tiempo sin preguntar por episodios de rechazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "entre el segundo y el sexto mes existe el mayor riesgo de infecciones oportunistas virales, bacterianas, fúngicas y parasitarias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: predominan en el primer mes.",
+  "Correcta: es el periodo de mayor riesgo.",
+  "No: predominan después del sexto mes.",
+  "No: predominan en el primer mes."
+ ]
+},
+{
+ "id": "mi-c483",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre en el inmunosuprimido: inhibidor del TNF",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 38 años con artritis reumatoide que empezó <span class='hy'>infliximab hace 8 semanas</span>. Tiene fiebre vespertina, sudores nocturnos y pérdida de 5 kg. No le hicieron tamizaje previo. ¿Qué infección buscas primero?",
+ "options": [
+  "Aspergilosis invasiva",
+  "Infección por Pseudomonas",
+  "Leucoencefalopatía por virus JC",
+  "Tuberculosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La tuberculosis es la complicación infecciosa más reconocida de estos medicamentos, por reactivación o como primoinfección. Suele aparecer en los primeros 90 días y el riesgo es mayor con infliximab.",
+ "pearl": "El bloqueo del TNF impide mantener los granulomas; también favorece la histoplasmosis.",
+ "trap": "Atribuir la fiebre a la actividad de la artritis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "La complicación infecciosa más reconocida de estos agentes es la tuberculosis, sea por reactivación o como primoinfección"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es propia de la neutropenia prolongada.",
+  "No: es propia de la neutropenia.",
+  "No: se asocia con el rituximab.",
+  "Correcta: es la más reconocida y el tiempo es típico."
+ ]
+},
+{
+ "id": "mi-c484",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre en el inmunosuprimido: VIH con curso subagudo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 34 años con VIH sin tratamiento y CD4 de 70 células/mm³. Lleva 5 semanas con fiebre y pérdida de peso. Está <span class='hy'>alerta, estable y sin dificultad respiratoria</span>. ¿Cuál es la prioridad?",
+ "options": [
+  "Tomar los estudios antes de tratar",
+  "Iniciar piperacilina tazobactam",
+  "Iniciar tratamiento antituberculoso",
+  "Iniciar antirretrovirales el mismo día"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mayoría de las infecciones oportunistas son subagudas o crónicas. Si el paciente está estable, primero se hacen los estudios adecuados y la terapia empírica puede esperar.",
+ "pearl": "Si hay un cuadro bacteriano agudo o inestabilidad, el tratamiento no se aplaza.",
+ "trap": "Dar antibióticos empíricos que oculten la causa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "la prioridad estará en solicitar estudios diagnósticos adecuados y la terapia empírica por lo general puede esperar si el paciente está clínicamente estable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: está estable y el curso es subagudo.",
+  "No: no hay neutropenia ni sepsis.",
+  "No: falta buscar la causa.",
+  "No: puede desenmascarar una infección no diagnosticada."
+ ]
+},
+{
+ "id": "mi-c485",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre en el inmunosuprimido: antirretrovirales recientes",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 31 años con VIH que <span class='hy'>inició antirretrovirales hace 4 semanas</span>. La carga viral bajó mucho y los CD4 subieron. Ahora tiene fiebre y ganglios cervicales inflamados que antes no se notaban. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Falla del tratamiento antirretroviral",
+  "Resistencia a los antirretrovirales",
+  "Reconstitución inmunológica",
+  "Avance de la inmunosupresión"
+ ],
+ "correct": 2,
+ "whyCorrect": "En quien empezó hace poco los antirretrovirales y tiene fiebre hay que pensar en el síndrome de reconstitución inmunológica o en una infección oportunista que se desenmascara.",
+ "pearl": "Se busca la infección de fondo; en nuestro medio, en primer lugar la tuberculosis.",
+ "trap": "Suspender los antirretrovirales por creer que fallaron.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "habrá que descartar el síndrome de reconstitución inmunológica o desenmascaramiento de enfermedades oportunistas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la carga viral bajó.",
+  "No: la carga viral bajó.",
+  "Correcta: la inmunidad mejora y aparece la inflamación.",
+  "No: los CD4 subieron."
+ ]
+},
+{
+ "id": "mi-c486",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre en el inmunosuprimido: transaminasas altas tras rituximab",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 58 años que terminó <span class='hy'>rituximab hace 5 meses</span>. Tiene fatiga, ictericia y ALT de 1.100 U/L. No bebe alcohol ni toma otros medicamentos. No se hizo tamizaje antes del tratamiento. ¿Qué causa buscas primero?",
+ "options": [
+  "Hepatitis E aguda",
+  "Reactivación de hepatitis B",
+  "Hepatitis por citomegalovirus",
+  "Candidiasis del hígado"
+ ],
+ "correct": 1,
+ "whyCorrect": "El rituximab elimina los linfocitos B durante 6 a 9 meses o más y facilita la reactivación de virus como el de la hepatitis B. Por eso el riesgo sigue después de la última dosis.",
+ "pearl": "También se asocia con infección por virus JC y con hipogammaglobulinemia.",
+ "trap": "Descartar el medicamento porque se suspendió hace meses.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "facilita infección o reactivación de infecciones virales por virus de la familia herpes, hepatitis B, hepatitis C"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fiebre en el paciente inmunosuprimido",
+   "texto": "Los defectos inmunológicos pueden persistir entre 6 y 9 meses o por más tiempo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos probable que la reactivación.",
+  "Correcta: es una complicación conocida del rituximab.",
+  "No: es menos frecuente y suele dar otros síntomas.",
+  "No: es propia de la neutropenia prolongada."
+ ]
 }
 ],
   "fichas": [
