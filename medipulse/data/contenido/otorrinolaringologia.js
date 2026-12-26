@@ -348,8 +348,144 @@ MP_CONTENIDO.agregar({
         "No: el contacto reciente es motivo para probar, no para tratar sin ninguna prueba.",
         "Correcta: la exposición domiciliaria reciente a estreptococo del grupo A es un ejemplo de alto riesgo que amerita probar aunque el puntaje sea bajo."
       ]
-    }
-  ],
+    },
+{
+ "id": "orl-c09",
+ "topic": "Alergología · Rinitis alérgica: síntomas persistentes con corticoide nasal",
+ "difficulty": "residencia",
+ "src": "aria26n",
+ "vignette": "Mujer de 29 años con rinitis alérgica usa correctamente <span class='hy'>mometasona nasal sola</span> hace un mes y persiste con obstrucción y rinorrea que afectan el sueño. ¿Qué cambio es preferible?",
+ "options": [
+  "Cambiar a antihistamínico nasal en monoterapia",
+  "Añadir un descongestionante nasal de uso diario",
+  "Combinar antihistamínico y corticoide nasales",
+  "Cambiar a montelukast oral en monoterapia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La guía sugiere la combinación fija de antihistamínico y corticoide intranasales por encima del corticoide solo, y también por encima del antihistamínico solo.",
+ "pearl": "Escalón: combinación fija antihistamínico + corticoide nasal.",
+ "trap": "Cambiar a un fármaco menos eficaz en vez de combinar.",
+ "cita": [
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
+   "texto": "In patients with AR, we suggest using a fixed combination of an INAH and INCS over an INCS alone."
+  },
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
+   "texto": "In patients with AR, we suggest using INCS over INAH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: el corticoide es preferible al antihistamínico nasal solo.",
+  "No: sumarlo no aumenta la eficacia y eleva el riesgo.",
+  "Correcta: combinación fija.",
+  "No: es inferior a las opciones nasales."
+ ]
+},
+{
+ "id": "orl-c10",
+ "topic": "Alergología · Rinitis alérgica: descongestionante nasal prolongado",
+ "difficulty": "basica",
+ "src": "aria26n",
+ "vignette": "Hombre de 40 años con rinitis alérgica usa <span class='hy'>oximetazolina nasal todos los días hace 3 semanas</span> y refiere que cada vez se le tapa más la nariz. ¿Cuál es la conducta?",
+ "options": [
+  "Mantenerla y añadir un antihistamínico",
+  "Aumentar la frecuencia de aplicación",
+  "Cambiarla por un descongestionante oral",
+  "Retirarla y usar un corticoide nasal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se sugiere no usar descongestionantes nasales a largo plazo (más de 5 días) por su efecto trivial y mayor riesgo de eventos adversos; el corticoide intranasal es el tratamiento de base.",
+ "pearl": "Descongestionante nasal: no más de 5 días.",
+ "trap": "Seguir escalando el descongestionante porque alivia de momento.",
+ "cita": [
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
+   "texto": "In patients with AR, we suggest against using intranasal decongestants in the long term (longer than 5 days) over no treatment."
+  },
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
+   "texto": "In patients with AR, we recommend using INCS over no treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: mantiene el uso prolongado.",
+  "No: empeora el problema.",
+  "No: los descongestionantes orales no se recomiendan de forma regular.",
+  "Correcta: suspender y tratar la inflamación."
+ ]
+},
+{
+ "id": "orl-c11",
+ "topic": "Alergología · Rinitis alérgica: antihistamínico oral en un conductor",
+ "difficulty": "basica",
+ "src": "aria26o",
+ "vignette": "Conductor de transporte público de 45 años con rinitis alérgica <span class='hy'>prefiere una tableta</span> y le preocupa la somnolencia. ¿Cuál es la mejor elección?",
+ "options": [
+  "Loratadina",
+  "Clorfeniramina",
+  "Difenhidramina",
+  "Hidroxicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomiendan los antihistamínicos orales de segunda generación por encima de los de primera, que sedan más.",
+ "pearl": "Antihistamínico oral: de segunda generación.",
+ "trap": "Elegir uno de primera generación por costumbre o precio.",
+ "cita": [
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte II, tratamientos orales y oculares",
+   "texto": "In patients with AR, we recommend using second‐generation OAH over first‐generation OAH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: segunda generación.",
+  "No: primera generación, sedante.",
+  "No: primera generación, sedante.",
+  "No: primera generación, sedante."
+ ]
+},
+{
+ "id": "orl-c12",
+ "topic": "Alergología · Rinitis alérgica: añadir un antileucotrieno",
+ "difficulty": "residencia",
+ "src": "aria26o",
+ "vignette": "Mujer de 33 años con rinitis alérgica <span class='hy'>sin asma</span> toma cetirizina con alivio parcial y pide añadir montelukast. No ha probado tratamientos nasales. ¿Qué es lo más apropiado?",
+ "options": [
+  "Añadir montelukast a la cetirizina",
+  "Indicar un corticoide intranasal",
+  "Cambiar cetirizina por montelukast",
+  "Añadir un descongestionante oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere el antihistamínico oral solo por encima de su combinación con antileucotrieno, y se recomienda el corticoide intranasal por encima del antihistamínico oral.",
+ "pearl": "Antes que sumar montelukast: corticoide nasal.",
+ "trap": "Acumular tabletas en lugar de usar la vía nasal, que es más eficaz.",
+ "cita": [
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte II, tratamientos orales y oculares",
+   "texto": "In patients with AR, we suggest using OAH alone over combinations of OAH and LTRA"
+  },
+  {
+   "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte II, tratamientos orales y oculares",
+   "texto": "In patients with AR, we recommend using INCS over OAH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: la combinación no se sugiere.",
+  "Correcta: opción más eficaz.",
+  "No: es inferior al antihistamínico.",
+  "No: no se recomienda su uso regular."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": [],
   "revision": "verificada"

@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aria26n", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I, Intranasal Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70131"},
+  {id:"aria26o", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II, Oral and Ocular Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70305"},
   {id:"oms_mhgap23", t:"Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders", r:"Organización Mundial de la Salud, 2023", y:2023, k:"guideline", u:"https://www.who.int/publications/i/item/9789240084278"},
   {id:"msps_rabia22", t:"Lineamiento de atención clínica integral para exposición rábica y rabia", r:"Ministerio de Salud y Protección Social de Colombia, 2022", y:2022, k:"guideline", u:"https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf"},
   {id:"ada_soc27", t:"ADA Standards of Care in Diabetes—2027 (presentación oficial con todas las recomendaciones)", r:"American Diabetes Association, 2026", y:2027, k:"guideline"},
