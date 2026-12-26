@@ -2104,6 +2104,258 @@ MP_CONTENIDO.agregar({
   "No: es segunda línea y se tolera peor.",
   "No: deja a la paciente sin tratamiento."
  ]
+},
+{
+ "id": "psq-c67",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · fármaco para ansiedad generalizada",
+ "difficulty": "residencia",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 36 años con <span class='hy'>ansiedad generalizada hace 8 meses</span>. No tiene acceso a psicoterapia y acepta tomar un fármaco. ¿Cuál inicias en primer nivel?",
+ "options": [
+  "Amitriptilina",
+  "Clonazepam",
+  "Sertralina",
+  "Propranolol"
+ ],
+ "correct": 2,
+ "whyCorrect": "La OMS recomienda un inhibidor de la recaptación de serotonina. Ninguno mostró ser mejor que otro del grupo.",
+ "pearl": "Los tricíclicos no tienen evidencia suficiente en ansiedad generalizada.",
+ "trap": "Iniciar una benzodiacepina como tratamiento de fondo.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "recommend the use of selective serotonin reuptake inhibitors (SSRIs) for GAD and PD"
+  },
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "There was insufficient evidence for the use of TCAs in a‐dults with GAD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta evidencia en ansiedad generalizada.",
+  "No: la OMS no lo recomienda como tratamiento.",
+  "Correcta: es del grupo recomendado.",
+  "No: no está entre los fármacos recomendados."
+ ]
+},
+{
+ "id": "psq-c68",
+ "tipo": "datos",
+ "topic": "Trastornos de ansiedad · uso de benzodiacepinas",
+ "difficulty": "dificil",
+ "src": "oms_ansiedad24",
+ "vignette": "Hombre de 42 años con trastorno de pánico y un episodio de <span class='hy'>ansiedad aguda grave</span>. Decides dar una benzodiacepina mientras inicia el tratamiento de fondo. ¿Por cuánto tiempo como máximo?",
+ "options": [
+  "7 días",
+  "14 días",
+  "30 días",
+  "90 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Solo se usan ante síntomas agudos graves y por 3 a 7 días.",
+ "pearl": "En primer nivel se formulan en exceso para la ansiedad.",
+ "trap": "Renovar la fórmula mes tras mes.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "only be used for severe, acute anxiety symptoms and only as a very short‐term measure (3‐7 days)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el límite recomendado.",
+  "No: supera el límite de 7 días.",
+  "No: supera el límite de 7 días.",
+  "No: supera el límite de 7 días."
+ ]
+},
+{
+ "id": "psq-c69",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · pánico sin acceso al fármaco de elección",
+ "difficulty": "avanzada",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 29 años con <span class='hy'>trastorno de pánico</span> en un hospital rural. No hay inhibidores de recaptación de serotonina ni psicoterapia. Electrocardiograma normal, sin riesgo suicida. ¿Qué opción farmacológica usas?",
+ "options": [
+  "Alprazolam diario",
+  "Imipramina",
+  "Haloperidol",
+  "Carbamazepina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los tricíclicos se recomiendan en el trastorno de pánico cuando no hay inhibidores de recaptación de serotonina.",
+ "pearl": "Esta alternativa vale para pánico, no para ansiedad generalizada.",
+ "trap": "Usar una benzodiacepina de forma continua porque es lo disponible.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "tricyclic antidepressants (TCAs) are recommended only for PD in cases where SSRIs are unavailable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda como tratamiento.",
+  "Correcta: es la alternativa si falta la primera línea.",
+  "No: un antipsicótico no trata el pánico.",
+  "No: no está entre los fármacos recomendados."
+ ]
+},
+{
+ "id": "psq-c70",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · psicoterapia a distancia",
+ "difficulty": "dificil",
+ "src": "oms_ansiedad24",
+ "vignette": "Hombre de 25 años con ansiedad generalizada. Prefiere psicoterapia, vive lejos y <span class='hy'>solo puede conectarse por internet</span>. ¿Qué le ofreces?",
+ "options": [
+  "Terapia cognitivo-conductual digital",
+  "Autoayuda sin ningún seguimiento",
+  "Esperar hasta tener cita presencial",
+  "Lorazepam hasta conseguir terapia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terapia digital y la presencial tienen resultados muy parecidos.",
+ "pearl": "La autoayuda guiada funciona mejor que la que no tiene guía.",
+ "trap": "Negar la terapia digital por creerla inferior.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "minimal to no differences between digital and face‐to‐face interventions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: rinde casi igual que la presencial.",
+  "No: la autoayuda guiada es más eficaz.",
+  "No: retrasa un tratamiento que ya es posible.",
+  "No: solo se usa por pocos días ante síntomas graves."
+ ]
+},
+{
+ "id": "psq-c71",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · medidas complementarias",
+ "difficulty": "residencia",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 48 años con ansiedad generalizada que ya recibe escitalopram y psicoterapia. Pregunta <span class='hy'>qué más puede hacer</span>. ¿Qué le recomiendas?",
+ "options": [
+  "Diazepam cada noche",
+  "Agregar imipramina",
+  "Agregar quetiapina",
+  "Ejercicio y relajación"
+ ],
+ "correct": 3,
+ "whyCorrect": "La OMS recomienda ejercicio estructurado y técnicas de manejo del estrés, como relajación o atención plena.",
+ "pearl": "Se adapta al trabajo y la rutina de la persona.",
+ "trap": "Sumar fármacos antes de ofrecer medidas no farmacológicas.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "Stress management techniques, including relaxation and/or mindfulness training, are also recommended for adults with GAD and/or PD, as is engagement in structured physical exercise"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda como tratamiento.",
+  "No: falta evidencia en ansiedad generalizada.",
+  "No: no hay motivo para un antipsicótico.",
+  "Correcta: ambas medidas están recomendadas."
+ ]
+},
+{
+ "id": "psq-c72",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · bulimia nerviosa",
+ "difficulty": "dificil",
+ "src": "abp_tca26",
+ "vignette": "Mujer de 22 años con índice de masa corporal de 23. Hace 6 meses tiene <span class='hy'>atracones y vómito provocado 4 veces por semana</span>. Potasio y electrocardiograma normales, sin riesgo suicida. ¿Qué manejo inicias?",
+ "options": [
+  "Hospitalizar y dar olanzapina",
+  "Hospitalizar y dar nutrición por sonda",
+  "Ambulatorio con terapia cognitivo-conductual",
+  "Ambulatorio solo con dieta hipocalórica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La bulimia estable se trata de forma ambulatoria, con nutrición estructurada y terapia cognitivo-conductual.",
+ "pearl": "El peso suele ser normal y puede retrasar el diagnóstico.",
+ "trap": "Hospitalizar a toda persona con bulimia.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "BN is typically managed in an outpatient setting, focusing on structured nutritional care and CBT-based treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está estable y ese fármaco no es el preferido.",
+  "No: está estable y puede comer.",
+  "Correcta: es el tratamiento de base.",
+  "No: restringir la comida favorece los atracones."
+ ]
+},
+{
+ "id": "psq-c73",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · fármaco en bulimia",
+ "difficulty": "dificil",
+ "src": "abp_tca26",
+ "vignette": "Mujer de 26 años con bulimia nerviosa. Sigue con atracones y purgas tras 3 meses de terapia bien realizada. <span class='hy'>Vas a agregar un fármaco</span>. ¿Cuál prefieres?",
+ "options": [
+  "Fluoxetina",
+  "Bupropión",
+  "Topiramato",
+  "Mirtazapina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El fármaco es complemento de la terapia y la fluoxetina es el preferido.",
+ "pearl": "No reemplaza el tratamiento nutricional ni psicológico.",
+ "trap": "Usar el fármaco como tratamiento único.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "with pharmacotherapy adjunctive, preferably fluoxetine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el fármaco preferido.",
+  "No: puede provocar convulsiones en bulimia.",
+  "No: no es el fármaco preferido.",
+  "No: no es el fármaco preferido."
+ ]
+},
+{
+ "id": "psq-c74",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · trastorno por atracón",
+ "difficulty": "avanzada",
+ "src": "abp_tca26",
+ "vignette": "Hombre de 34 años con atracones semanales <span class='hy'>sin vómito, laxantes ni ejercicio excesivo</span>. Mejoró poco con terapia cognitivo-conductual. No tiene enfermedad cardíaca ni consumo de sustancias. ¿Qué fármaco es el preferido?",
+ "options": [
+  "Olanzapina",
+  "Carbonato de litio",
+  "Mirtazapina",
+  "Lisdexanfetamina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es un trastorno por atracón. Si hace falta un fármaco, se prefiere la lisdexanfetamina.",
+ "pearl": "La ausencia de conductas compensatorias lo diferencia de la bulimia.",
+ "trap": "Tratarlo como si fuera bulimia.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "BED is treated in an outpatient setting with structured care and CBT, with lisdexamfetamine as the preferred pharmacotherapy when needed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el apetito y el peso.",
+  "No: no es tratamiento de este trastorno.",
+  "No: aumenta el apetito y el peso.",
+  "Correcta: es el fármaco preferido."
+ ]
 }
 ],
   "fichas": [],

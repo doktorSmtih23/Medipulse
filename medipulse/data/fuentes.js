@@ -4,6 +4,12 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"psi_detorsion26", t:"Manual detorsion and orchiectomy risk in testicular torsion: an updated systematic review and attempt-based meta-analysis", r:"Pediatric Surgery International, 2026;42(1)", y:2026, k:"review", u:"https://doi.org/10.1007/s00383-026-06602-4"},
+  {id:"lakar_escroto24", t:"Acute scrotum in children", r:"Läkartidningen, 2024;121", y:2024, k:"review", u:"https://pubmed.ncbi.nlm.nih.gov/39228225/"},
+  {id:"afu_retencion25", t:"Management of acute urinary retention in men with benign prostatic hyperplasia: literature review and guidelines from the French Urological Association", r:"The French Journal of Urology, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1016/j.fjurol.2025.102953"},
+  {id:"oms_ansiedad24", t:"Management of generalized anxiety disorder and panic disorder in general health care settings: new WHO recommendations", r:"World Psychiatry, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1002/wps.21172"},
+  {id:"abp_tca26", t:"Brazilian Psychiatric Association guidelines for the treatment of eating disorders", r:"Brazilian Journal of Psychiatry, 2026", y:2026, k:"guideline", u:"https://doi.org/10.47626/1516-4446-2026-5102"},
+  {id:"acs_prost26", t:"American Cancer Society guideline for the early detection of prostate cancer, 2026", r:"CA: A Cancer Journal for Clinicians, 2026;76(6):e70112", y:2026, k:"guideline", u:"https://doi.org/10.3322/caac.70112"},
   {id:"ijp_toc26", t:"Clinical practice guidelines for obsessive-compulsive disorder: 2025 update", r:"Indian Journal of Psychiatry, 2026;68(1):44-67", y:2026, k:"guideline", u:"https://doi.org/10.4103/indianjpsychiatry_1259_25"},
   {id:"cmaj_oh23", t:"Canadian guideline for the clinical management of high-risk drinking and alcohol use disorder", r:"Canadian Medical Association Journal, 2023;195(40):E1364-E1379", y:2023, k:"guideline", u:"https://doi.org/10.1503/cmaj.230715"},
   {id:"ghrp_oms25", t:"The World Health Organization guideline for non-surgical management of chronic primary low back pain in adults: implications for equitable care and strengthening health systems globally", r:"Global Health Research and Policy, 2025;10(1):26", y:2025, k:"review", u:"https://doi.org/10.1186/s41256-025-00426-w"},
