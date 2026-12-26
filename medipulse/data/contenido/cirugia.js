@@ -4437,6 +4437,111 @@ MP_CONTENIDO.agregar({
   "No: excede lo sugerido.",
   "No: excede con amplitud lo sugerido."
  ]
+},
+{
+ "id": "cir-c145",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: umbral de punción por ecografía",
+ "difficulty": "residencia",
+ "src": "eta_nod23",
+ "vignette": "Mujer de 41 años, eutiroidea, con un nódulo tiroideo único de <span class='hy'>12 mm clasificado EU-TIRADS 4</span>. No hay adenopatías sospechosas, radiación previa ni antecedente familiar. ¿Cuál es la conducta?",
+ "options": [
+  "Reevaluar el nódulo en un año",
+  "Hacer punción con aguja fina ya",
+  "Solicitar gammagrafía tiroidea",
+  "Ofrecer lobectomía tiroidea"
+ ],
+ "correct": 0,
+ "whyCorrect": "En EU-TIRADS 4 la punción se indica a partir de más de 15 mm; si mide menos, se reevalúa en un año.",
+ "pearl": "Cortes EU-TIRADS para punción: 5 más de 10 mm, 4 más de 15 mm, 3 más de 20 mm.",
+ "trap": "Puncionar todo nódulo de riesgo intermedio sin mirar el tamaño.",
+ "cita": [
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
+   "texto": "EU-TIRADS 4 (\\<15 mm): - Re-evaluate the nodule in 1 year"
+  },
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
+   "texto": "FNA indication should be based on the following size cut-offs: - EU-TIRADS 5: \\>10 mm - EU-TIRADS 4: \\>15 mm - EU-TIRADS 3: \\>20 mm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "Correcta: seguimiento en un año.",
+  "No: no alcanza el corte de 15 mm.",
+  "No: con TSH normal no aporta.",
+  "No: no hay diagnóstico que justifique cirugía."
+ ]
+},
+{
+ "id": "cir-c146",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: citología discordante",
+ "difficulty": "dificil",
+ "src": "eta_nod23",
+ "vignette": "Hombre de 48 años con un nódulo tiroideo de 18 mm <span class='hy'>EU-TIRADS 5</span>. La primera punción se informa como <span class='hy'>Bethesda II (benigno)</span>. TSH normal, sin adenopatías. ¿Cuál es la conducta?",
+ "options": [
+  "Repetir la punción con aguja fina",
+  "Reevaluar el nódulo en cinco años",
+  "Dar de alta por citología benigna",
+  "Iniciar levotiroxina supresora"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando la ecografía indica alto riesgo y la citología es benigna hay discordancia: en EU-TIRADS 5 mayor de 10 mm se repite la punción.",
+ "pearl": "Ecografía de alto riesgo manda repetir, aunque la primera citología sea benigna.",
+ "trap": "Quedarse solo con la citología.",
+ "cita": [
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
+   "texto": "EU-TIRADS 5 (\\>10 mm): repeat FNA"
+  },
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
+   "texto": "discrepancy between US risk score (i.e. high risk) and cytological findings (i.e. benign cytology)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: segunda punción.",
+  "No: ese intervalo es para EU-TIRADS 3 o 4 con citología benigna.",
+  "No: queda sin resolver la discordancia.",
+  "No: la hormona tiroidea no está indicada para reducir nódulos."
+ ]
+},
+{
+ "id": "cir-c147",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: Bethesda IV",
+ "difficulty": "residencia",
+ "src": "eta_nod23",
+ "vignette": "Mujer de 36 años con un nódulo tiroideo de 25 mm EU-TIRADS 3, eutiroidea. La punción se informa como <span class='hy'>Bethesda IV (neoplasia folicular)</span>. No hay pruebas moleculares disponibles. ¿Cuál es la conducta?",
+ "options": [
+  "Ofrecer cirugía diagnóstica",
+  "Repetir la punción en tres meses",
+  "Reevaluar el nódulo en cinco años",
+  "Administrar yodo radiactivo"
+ ],
+ "correct": 0,
+ "whyCorrect": "En Bethesda IV se ofrece cirugía sea cual sea la clase EU-TIRADS; las pruebas moleculares se consideran si existen. Si la enfermedad es de un solo lóbulo, lobectomía.",
+ "pearl": "La neoplasia folicular no se distingue en citología: se necesita la pieza.",
+ "trap": "Tratarla como citología benigna porque la ecografía es de bajo riesgo.",
+ "cita": [
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
+   "texto": "Bethesda IV - All nodules, regardless of EU-TIRADS class: offer surgery"
+  },
+  {
+   "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, cirugía",
+   "texto": "For diseases limited to one lobe, lobectomy/hemithyroidectomy is recommended."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: cirugía.",
+  "No: repetir no resuelve la neoplasia folicular.",
+  "No: ese control es para citología benigna.",
+  "No: es para nódulos funcionantes."
+ ]
 }
 ],
   "fichas": [
