@@ -16634,6 +16634,1192 @@ MP_CONTENIDO.agregar({
   "No: es menos frecuente y suele dar otros síntomas.",
   "No: es propia de la neutropenia prolongada."
  ]
+},
+{
+ "id": "mi-c487",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: signo temprano",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 33 años con dolor intenso en el muslo desde ayer, tras un golpe sin herida. La piel solo muestra un <span class='hy'>eritema leve, pero no tolera el roce de la sábana</span>. FC 124 lpm, está confuso. ¿Qué diagnóstico debes sospechar primero?",
+ "options": [
+  "Celulitis no complicada",
+  "Trombosis venosa profunda",
+  "Infección necrosante",
+  "Hematoma muscular"
+ ],
+ "correct": 2,
+ "whyCorrect": "El dolor desproporcionado es el signo más temprano y aparece antes que los cambios de la piel. Con toxicidad sistémica y alteración mental, se trata como infección necrosante hasta demostrar lo contrario.",
+ "pearl": "La infección por estreptococo del grupo A puede aparecer tras una contusión sin lesión de la piel.",
+ "trap": "Esperar bullas, necrosis o crepitación, que son hallazgos tardíos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "El signo clínico más temprano es el dolor desproporcionado a los hallazgos físicos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el dolor desproporcionado ni la confusión.",
+  "No: no suele causar toxicidad sistémica.",
+  "Correcta: dolor desproporcionado con toxicidad.",
+  "No: no explica la toxicidad sistémica."
+ ]
+},
+{
+ "id": "mi-c488",
+ "tipo": "conducta",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: paciente en choque",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 58 años con diabetes. Tiene <span class='hy'>bullas hemorrágicas y crepitación en la pierna</span>, PA 78/44 mmHg y lactato de 6 mmol/L. Ya recibe líquidos, vasopresor y antibióticos. ¿Cuándo debe ir a cirugía?",
+ "options": [
+  "De inmediato, sin esperar estabilidad",
+  "Al normalizar la presión arterial",
+  "Tras 24 horas de antibiótico",
+  "Después de la resonancia magnética"
+ ],
+ "correct": 0,
+ "whyCorrect": "El desbridamiento no se retrasa para lograr estabilidad: el choque no se controla mientras quede tejido necrótico. Operar en menos de 6 horas mejora los resultados.",
+ "pearl": "Se reevalúa cada 6 a 24 horas; en promedio se necesitan tres procedimientos.",
+ "trap": "Aplazar la cirugía por una imagen o por la inestabilidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "El desbridamiento quirúrgico precoz es crucial y nunca debe retrasarse para lograr una estabilización hemodinámica previa"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla la fuente del choque.",
+  "No: el choque persiste con tejido necrótico.",
+  "No: el retraso aumenta la mortalidad.",
+  "No: ninguna imagen debe retrasar la cirugía."
+ ]
+},
+{
+ "id": "mi-c489",
+ "tipo": "conducta",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: puntaje LRINEC bajo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 49 años con dolor intenso en el brazo, induración leñosa más allá del eritema y fiebre. El <span class='hy'>puntaje LRINEC es de 3</span>. ¿Cómo interpretas este resultado?",
+ "options": [
+  "Descarta la infección necrosante",
+  "Obliga a repetirlo en 24 horas",
+  "Indica solo antibiótico oral",
+  "No descarta la infección necrosante"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un puntaje alto refuerza la sospecha, pero uno bajo no descarta la enfermedad: puede pasar por alto hasta 20 % de los casos. Con estos signos hay que explorar en cirugía.",
+ "pearl": "El diagnóstico definitivo es quirúrgico.",
+ "trap": "Tranquilizarse por un puntaje de laboratorio bajo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "aunque un puntaje elevado refuerza la sospecha diagnóstica, un puntaje bajo no permite descartar la enfermedad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene sensibilidad suficiente.",
+  "No: esperar retrasa la cirugía.",
+  "No: el cuadro clínico es de alto riesgo.",
+  "Correcta: la clínica pesa más que el puntaje."
+ ]
+},
+{
+ "id": "mi-c490",
+ "tipo": "conducta",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: cirrosis y mariscos",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 60 años con <span class='hy'>cirrosis, que comió ostras crudas hace 2 días</span>. Tiene bullas hemorrágicas en las piernas y sepsis. Recibe piperacilina tazobactam, vancomicina y clindamicina y va a cirugía. ¿Qué antibiótico agregas?",
+ "options": [
+  "Metronidazol",
+  "Fluconazol",
+  "Doxiciclina",
+  "Rifampicina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La cirrosis y la ingesta de mariscos crudos son factores de riesgo para Vibrio vulnificus. En ese caso se agrega doxiciclina al esquema empírico.",
+ "pearl": "Las heridas en agua dulce hacen pensar en Aeromonas hydrophila.",
+ "trap": "Usar el esquema habitual sin preguntar por exposición al mar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Ingesta de comida de mar cruda Adicione doxiciclina al tratamiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los anaerobios ya están cubiertos.",
+  "No: no hay datos de infección por hongos.",
+  "Correcta: cubre Vibrio vulnificus.",
+  "No: no es el fármaco recomendado para Vibrio."
+ ]
+},
+{
+ "id": "mi-c491",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: germen sin puerta de entrada",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 28 años, sana, con fascitis necrosante del antebrazo después de un <span class='hy'>desgarro muscular, sin herida en la piel</span>. Tuvo diarrea y vómito al inicio y ahora está en choque. ¿Qué germen es más probable?",
+ "options": [
+  "Estreptococo del grupo A",
+  "Vibrio vulnificus",
+  "Clostridium septicum",
+  "Aeromonas hydrophila"
+ ],
+ "correct": 0,
+ "whyCorrect": "La infección tipo II por estreptococo del grupo A afecta a personas sanas y se asocia con traumas no penetrantes. Casi la mitad de los casos no tiene puerta de entrada.",
+ "pearl": "La diarrea y el vómito pueden ser manifestaciones tempranas del choque tóxico estreptocócico.",
+ "trap": "Descartar una infección grave porque no hay herida.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Las infecciones necrosantes por Streptococcus del grupo A (SGA) carecen de un foco de entrada en casi la mitad de los casos y pueden asociarse con contusiones sin lesión cutánea"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: persona sana con trauma cerrado.",
+  "No: se asocia con agua salada, mariscos y cirrosis.",
+  "No: se asocia con cáncer de colon y neutropenia.",
+  "No: se asocia con heridas en agua dulce."
+ ]
+},
+{
+ "id": "mi-c492",
+ "tipo": "datos",
+ "topic": "Infectología · Infección necrosante de tejidos blandos: toma de muestras",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "En una paciente con fascitis necrosante quieres identificar el germen. Además de los hemocultivos, ¿cuál es la <span class='hy'>muestra indicada</span>?",
+ "options": [
+  "Hisopo de la secreción superficial",
+  "Aspirado del borde del eritema",
+  "Tejido profundo tomado en cirugía",
+  "Líquido de una bulla intacta"
+ ],
+ "correct": 2,
+ "whyCorrect": "La biopsia de tejido profundo durante la exploración quirúrgica, para Gram y cultivo, es obligatoria y es positiva en 80 % de los casos.",
+ "pearl": "En inmunocomprometidos se agrega cultivo para hongos.",
+ "trap": "Cultivar secreciones superficiales, que suelen estar contaminadas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Es obligatorio obtener biopsia de los tejidos profundos durante la exploración quirúrgica para tinción de Gram y cultivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene alta probabilidad de contaminación.",
+  "No: no reemplaza la muestra profunda.",
+  "Correcta: es la muestra obligatoria.",
+  "No: no es la muestra recomendada."
+ ]
+},
+{
+ "id": "mi-c493",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: déficit focal",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 46 años con fiebre, cefalea y rigidez de nuca de 12 horas. Tiene <span class='hy'>hemiparesia derecha</span>. Ya tomaste hemocultivos. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Hacer la punción y luego tratar",
+  "Hacer la tomografía y luego tratar",
+  "Hacer una resonancia y luego tratar",
+  "Tratar y luego hacer la tomografía"
+ ],
+ "correct": 3,
+ "whyCorrect": "El déficit focal es indicación de neuroimagen antes de la punción lumbar. El tratamiento empírico no espera: se inicia en la primera hora, y después se hacen la tomografía y la punción.",
+ "pearl": "La dexametasona se da antes del antibiótico o junto con él.",
+ "trap": "Retrasar el antibiótico mientras se hace la imagen.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "El tratamiento debe iniciarse de forma empírica dentro de la primera hora tras la presentación clínica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Déficit neurológico focal Sí Sí Sí"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el déficit focal exige imagen antes de la punción.",
+  "No: retrasa el antibiótico.",
+  "No: retrasa el antibiótico y es más lenta.",
+  "Correcta: el tratamiento no espera a la imagen."
+ ]
+},
+{
+ "id": "mi-c494",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: riesgo de Listeria",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 72 años con alcoholismo. Tiene fiebre, confusión, <span class='hy'>ataxia y nistagmo</span> de 5 días. El líquido cefalorraquídeo tiene pleocitosis y glucosa normal. Inicias ceftriaxona y vancomicina. ¿Qué agregas?",
+ "options": [
+  "Aciclovir",
+  "Ampicilina",
+  "Metronidazol",
+  "Rifampicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La edad, el alcoholismo y el compromiso del tronco cerebral sugieren Listeria monocytogenes. Las cefalosporinas no la cubren, por lo que se agrega ampicilina o amoxicilina.",
+ "pearl": "Listeria puede tener un curso subagudo y glucosa normal en el líquido.",
+ "trap": "Confiar en que la ceftriaxona cubre todas las causas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Si sospecha de L. monocytogenes: agregar ampicilina o amoxicilina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro orienta más a una bacteria del tronco cerebral.",
+  "Correcta: cubre Listeria.",
+  "No: no cubre Listeria.",
+  "No: no es el tratamiento de elección para Listeria."
+ ]
+},
+{
+ "id": "mi-c495",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: derivación ventricular",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 39 años con <span class='hy'>derivación ventricular colocada hace 3 semanas</span>. Tiene fiebre, cefalea y somnolencia. ¿Cuál es el tratamiento empírico?",
+ "options": [
+  "Vancomicina y cefepima",
+  "Vancomicina y ceftriaxona",
+  "Ampicilina y ceftriaxona",
+  "Ampicilina y gentamicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las derivaciones y la neurocirugía aumentan el riesgo de Pseudomonas. Se usa cefepima en lugar de ceftriaxona, junto con vancomicina para los estafilococos.",
+ "pearl": "Staphylococcus aureus es más frecuente tras neurocirugía o trauma craneoencefálico.",
+ "trap": "Aplicar el esquema de la meningitis adquirida en la comunidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Si sospecha de Pseudomonas o AmpC (neutropenia, trauma, inmunosupresión, derivaciones ventriculares): cefepime en lugar de ceftriaxona"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cubre Pseudomonas y estafilococos.",
+  "No: la ceftriaxona no cubre Pseudomonas.",
+  "No: no cubre Pseudomonas ni estafilococo resistente.",
+  "No: no es el esquema recomendado."
+ ]
+},
+{
+ "id": "mi-c496",
+ "tipo": "datos",
+ "topic": "Infectología · Meningitis bacteriana: beneficio de la dexametasona",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Vas a dar dexametasona con la primera dosis de antibiótico en una meningitis bacteriana. ¿Qué <span class='hy'>beneficio demostrado</span> esperas?",
+ "options": [
+  "Menor mortalidad general",
+  "Menos pérdida auditiva",
+  "Menor duración del antibiótico",
+  "Menos hidrocefalia tardía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dexametasona reduce la pérdida auditiva y las secuelas neurológicas, pero no cambia la mortalidad. La dosis es de 0,15 mg/kg cada 6 horas.",
+ "pearl": "Se debe dar antes del antibiótico o al mismo tiempo.",
+ "trap": "Suponer que reduce la mortalidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "el uso de dexametasona reduce significativamente la pérdida auditiva y las secuelas neurológicas, aunque no impacta la mortalidad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se demostró ese efecto.",
+  "Correcta: es el beneficio demostrado.",
+  "No: no cambia la duración del antibiótico.",
+  "No: no es el beneficio descrito."
+ ]
+},
+{
+ "id": "mi-c497",
+ "tipo": "datos",
+ "topic": "Sepsis · Hemocultivos: número de muestras",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 64 años con choque séptico, sin catéter central. Vas a tomar <span class='hy'>hemocultivos antes del antibiótico</span>. ¿Qué indicas?",
+ "options": [
+  "Una venopunción con dos botellas",
+  "Un set, y otro en el pico febril",
+  "Dos sets espaciados cada 60 minutos",
+  "Dos sets de sitios distintos, simultáneos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se toman al menos dos sets, cada uno con botella para aerobios y para anaerobios y 10 mL de sangre en cada una. En el choque séptico se toman a la vez para no retrasar el antibiótico.",
+ "pearl": "Un solo hemocultivo puede omitir entre 10 y 40 % de las bacteriemias.",
+ "trap": "Esperar el pico febril: no mejora el rendimiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "Se deben recolectar al menos dos sets"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "En pacientes con choque séptico, se recomienda la recolección de muestras simultáneas para evitar retrasos en el tratamiento antimicrobiano"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un solo set y es insuficiente.",
+  "No: el pico febril no mejora el rendimiento.",
+  "No: retrasa el antibiótico en el choque.",
+  "Correcta: evita retrasos y mejora el rendimiento."
+ ]
+},
+{
+ "id": "mi-c498",
+ "tipo": "conducta",
+ "topic": "Sepsis · Hemocultivos: paciente con catéter central",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 50 años con <span class='hy'>catéter venoso central</span> desde hace 9 días. Tiene fiebre e hipotensión sin foco claro. ¿De dónde tomas los hemocultivos?",
+ "options": [
+  "Del catéter y de una vena periférica",
+  "De dos luces del catéter",
+  "De dos venas periféricas",
+  "De la punta del catéter retirado"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se toma al menos un hemocultivo periférico y otro por el acceso central. La comparación permite distinguir una bacteriemia primaria de una infección por el catéter.",
+ "pearl": "Tomarlos solo del catéter favorece la contaminación y confunde el foco.",
+ "trap": "Tomar todas las muestras del catéter por comodidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "recolección de al menos un hemocultivo periférico y otro a través de un acceso venoso central si el paciente cuenta con un catéter vascular"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite comparar ambos sitios.",
+  "No: hay riesgo de contaminación y error en el foco.",
+  "No: no evalúa la infección del catéter.",
+  "No: no reemplaza los hemocultivos pareados."
+ ]
+},
+{
+ "id": "mi-c499",
+ "tipo": "conducta",
+ "topic": "Sepsis · Combinación de antibióticos",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 55 años con choque séptico de foco abdominal, adquirido en la comunidad. <span class='hy'>No tiene neutropenia ni riesgo de Pseudomonas o de gérmenes multirresistentes</span>. Recibe piperacilina tazobactam. ¿Qué aporta agregar amikacina?",
+ "options": [
+  "Reduce la mortalidad",
+  "Acorta la estancia hospitalaria",
+  "Más riesgo de lesión renal",
+  "Previene la resistencia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sumar un aminoglucósido a un betalactámico no mejora los resultados y aumenta el riesgo de lesión renal. Se reserva para neutropenia febril o riesgo de Pseudomonas o de gérmenes multirresistentes.",
+ "pearl": "El esquema se ajusta según la exposición previa a antibióticos y los aislamientos anteriores.",
+ "trap": "Combinar antibióticos solo porque el paciente está grave.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en infectología",
+   "texto": "combinar el betalactámico con otros antibióticos como un aminoglucósido, solo aumenta riesgo de lesión renal, sin aportar a la mejoría del paciente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se demostró ese beneficio.",
+  "No: no se demostró ese beneficio.",
+  "Correcta: es el efecto demostrado.",
+  "No: no es un beneficio demostrado."
+ ]
+},
+{
+ "id": "mi-c500",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: paciente de muy bajo riesgo",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 27 años que vomitó dos veces una pequeña cantidad de sangre después de varias arcadas. PA 124/76 mmHg, FC 74 lpm, Hb 15,1 g/dL y BUN 12 mg/dL. No tiene melenas ni enfermedades. Su <span class='hy'>puntaje de Glasgow-Blatchford es 0</span>. ¿Qué conducta es adecuada?",
+ "options": [
+  "Endoscopia en las primeras 6 horas",
+  "Hospitalizar con omeprazol en infusión",
+  "Manejo ambulatorio sin endoscopia urgente",
+  "Hospitalizar y transfundir por reserva"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con un puntaje de 0, la probabilidad de necesitar transfusión, endoscopia o cirugía es de 0,3 a 0,5 %. Estos pacientes pueden no requerir el procedimiento.",
+ "pearl": "La escala usa BUN, hemoglobina, presión, pulso, melenas, síncope, enfermedad hepática y falla cardíaca.",
+ "trap": "Hospitalizar a todo paciente con hematemesis.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "los pacientes con puntuación de 0 tuvieron en entre 0.3 % y 0.5 % de probabilidad de necesitar una intervención"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay riesgo que la justifique.",
+  "No: su riesgo es muy bajo.",
+  "Correcta: el puntaje identifica muy bajo riesgo.",
+  "No: la hemoglobina es normal."
+ ]
+},
+{
+ "id": "mi-c501",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: ácido tranexámico",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 63 años con melenas por una <span class='hy'>probable úlcera, sin cirrosis</span>. Ya recibe líquidos y omeprazol intravenoso. Te proponen agregar ácido tranexámico. ¿Qué haces?",
+ "options": [
+  "Darlo en bolo e infusión",
+  "Darlo solo si hay choque",
+  "Darlo antes de la endoscopia",
+  "No darlo: no mejora los resultados"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la hemorragia digestiva alta no ha reducido la mortalidad, el resangrado, la cirugía ni las transfusiones, por lo que no se recomienda.",
+ "pearl": "En cirrosis avanzada un ensayo mostró menos falla para controlar el sangrado, sin cambio en la mortalidad; falta más evidencia.",
+ "trap": "Trasladar el beneficio en trauma a la hemorragia digestiva.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "no ha demostrado resultados positivos en cuanto a la mejoría de desenlaces como mortalidad, resangrado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mejora los resultados.",
+  "No: no hay beneficio demostrado en ese grupo.",
+  "No: no hay beneficio demostrado antes del procedimiento.",
+  "Correcta: no se recomienda de rutina."
+ ]
+},
+{
+ "id": "mi-c502",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: vaso visible en la úlcera",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "En la endoscopia de un hombre de 66 años con melenas encuentran una úlcera duodenal con <span class='hy'>vaso visible que no sangra</span>. ¿Qué conducta corresponde?",
+ "options": [
+  "Terapia endoscópica y omeprazol IV",
+  "Omeprazol oral y dieta corriente",
+  "Omeprazol oral y alta temprana",
+  "Omeprazol IV sin terapia endoscópica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es una lesión Forrest IIa, con cerca de 43 % de resangrado sin tratamiento. Necesita terapia endoscópica, inhibidor de bomba intravenoso y vigilancia.",
+ "pearl": "Las lesiones IIc y III tienen bajo riesgo: omeprazol oral y dieta corriente.",
+ "trap": "Dar de alta porque la lesión no sangra en ese momento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "IIa Vaso visible Si 43 IV Líquidos claros"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es un estigma de alto riesgo.",
+  "No: corresponde a las lesiones IIc y III.",
+  "No: el riesgo de resangrado es alto.",
+  "No: falta el tratamiento endoscópico."
+ ]
+},
+{
+ "id": "mi-c503",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: hematoquecia con choque",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 74 años con hematoquecia abundante. PA 82/48 mmHg y FC 126 lpm. Ya inició <span class='hy'>reanimación con líquidos y transfusión, pero sigue inestable</span>. ¿Qué estudio haces primero para ubicar el sangrado?",
+ "options": [
+  "Colonoscopia sin preparación",
+  "Endoscopia digestiva alta",
+  "Gammagrafía con hematíes",
+  "Angiotomografía de abdomen"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el paciente inestable se empieza con angiotomografía, que ubica el sangrado y permite el manejo por radiología intervencionista.",
+ "pearl": "Si no se halla la causa, sigue la endoscopia alta: hasta 15 % de los casos se originan arriba.",
+ "trap": "Preparar una colonoscopia en un paciente inestable.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "Inicialmente se debe realizar una angiotomografía de abdomen para evaluar un probable sitio de sangrado susceptible de manejo por radiología intervencionista"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es el primer estudio si está inestable.",
+  "No: es el segundo paso si la imagen no aclara.",
+  "No: es lenta para un paciente inestable.",
+  "Correcta: ubica el sitio y guía la embolización."
+ ]
+},
+{
+ "id": "mi-c504",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Hemorragia digestiva: puntaje de Oakland",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Una mujer de 38 años consulta por sangrado rectal leve. Usas la <span class='hy'>escala de Oakland</span> para decidir el alta temprana. ¿Por debajo de qué puntaje se considera de bajo riesgo?",
+ "options": [
+  "8 puntos",
+  "12 puntos",
+  "16 puntos",
+  "20 puntos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con menos de 8 puntos, la probabilidad de no resangrar ni requerir transfusión o cirugía es de 95 %, y se puede dar de alta temprano.",
+ "pearl": "Incluye edad, sexo, sangrado previo, tacto rectal, pulso, presión y hemoglobina.",
+ "trap": "Confundirla con la escala de Glasgow-Blatchford, que se usa en el sangrado alto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "Esta escala identifica con un puntaje menor de 8 a los pacientes de bajo riesgo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el punto de corte de bajo riesgo.",
+  "No: supera el punto de corte.",
+  "No: supera el punto de corte.",
+  "No: supera el punto de corte."
+ ]
+},
+{
+ "id": "mi-c505",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: aspirina en prevención secundaria",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 69 años con <span class='hy'>infarto hace 2 años, en aspirina</span>. Ingresa por hemorragia digestiva baja; está estable, con Hb de 11 g/dL. ¿Qué haces con la aspirina?",
+ "options": [
+  "Suspenderla en forma definitiva",
+  "Mantenerla sin interrupción",
+  "Suspenderla por 30 días",
+  "Cambiarla por clopidogrel"
+ ],
+ "correct": 1,
+ "whyCorrect": "La aspirina para prevención secundaria se continúa sin interrupción. Si se suspendió al ingreso, se reinicia cuando haya hemostasia, en 3 a 5 días.",
+ "pearl": "Si no hay una indicación clara, se suspende de forma permanente.",
+ "trap": "Tratar igual la prevención primaria y la secundaria.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Urgencias gastrointestinales",
+   "texto": "como profilaxis secundaria de enfermedad cardiovascular, continuarla sin interrupciones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene una indicación clara.",
+  "Correcta: protege de un nuevo evento.",
+  "No: aumenta el riesgo cardiovascular.",
+  "No: no reduce el sangrado ni está indicado."
+ ]
+},
+{
+ "id": "mi-c506",
+ "tipo": "conducta",
+ "topic": "Cardiología · Riesgo cardiovascular en Colombia: cuándo no calcularlo",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 56 años con diabetes tipo 2 desde hace 8 años y <span class='hy'>retinopatía diabética</span>. LDL 142 mg/dL, sin tratamiento. ¿Qué haces con su riesgo cardiovascular?",
+ "options": [
+  "Calcularlo y ajustar por sexo",
+  "Pedir calcio coronario para definirlo",
+  "Clasificarla en riesgo moderado",
+  "Clasificarla en riesgo muy alto"
+ ],
+ "correct": 3,
+ "whyCorrect": "La diabetes con daño de órgano blanco define por sí sola un riesgo muy alto. No se usa la calculadora y la meta de LDL es menor de 55 mg/dL.",
+ "pearl": "También es de riesgo muy alto la enfermedad cardiovascular ya establecida.",
+ "trap": "Usar la calculadora en quien ya tiene una condición que define el riesgo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación del riesgo cardiovascular en Colombia",
+   "texto": "tiene diabetes mellitus tipo 2, con compromiso de órgano blanco (retinopatía diabética), lo que lo categoriza automáticamente en riesgo cardiovascular muy alto"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la condición ya define el riesgo.",
+  "No: no cambia la clasificación.",
+  "No: la retinopatía eleva la categoría.",
+  "Correcta: tiene daño de órgano blanco."
+ ]
+},
+{
+ "id": "mi-c507",
+ "tipo": "datos",
+ "topic": "Cardiología · Riesgo cardiovascular en Colombia: factor de corrección en hombres",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 55 años, sin condiciones que definan un riesgo alto. La calculadora ASCVD da <span class='hy'>15 % a 10 años</span>. Según el consenso colombiano, ¿cuál es su riesgo ajustado aproximado?",
+ "options": [
+  "4 %",
+  "8 %",
+  "11 %",
+  "15 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "En Colombia el resultado se multiplica por 0,28 en hombres y por 0,54 en mujeres, porque la escala sobreestima el riesgo. Aquí, 15 × 0,28 = 4,2 %.",
+ "pearl": "Los factores vienen de la validación en la cohorte colombiana del estudio PURE.",
+ "trap": "Usar el factor de 0,75, que se propuso para la escala de Framingham.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación del riesgo cardiovascular en Colombia",
+   "texto": "se debe multiplicar por el factor de corrección (0.54 en mujeres y 0.28 en hombres)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: 15 por 0,28 da 4,2 %.",
+  "No: corresponde al factor de las mujeres.",
+  "No: corresponde al factor usado con Framingham.",
+  "No: falta aplicar la corrección."
+ ]
+},
+{
+ "id": "mi-c508",
+ "tipo": "datos",
+ "topic": "Cardiología · Riesgo cardiovascular en Colombia: control tras cambiar el tratamiento",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Le aumentas la dosis de estatina a un paciente que no está en meta de LDL. ¿Cuándo repites el <span class='hy'>perfil lipídico</span>?",
+ "options": [
+  "Entre 1 y 2 semanas",
+  "Entre 4 y 6 semanas",
+  "Entre 12 y 16 semanas",
+  "Entre 24 y 28 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "El perfil lipídico se repite entre 4 y 6 semanas después de iniciar o cambiar el tratamiento. Así se ajusta pronto si no se logró la meta.",
+ "pearl": "No hace falta esperar varios meses para intensificar.",
+ "trap": "Dejar el control para la cita semestral.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación del riesgo cardiovascular en Colombia",
+   "texto": "el control del perfil lipídico debe hacerse entre las 4 y las 6 semanas posteriores"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es demasiado pronto para ver el efecto completo.",
+  "Correcta: es el intervalo recomendado.",
+  "No: retrasa el ajuste.",
+  "No: retrasa el ajuste."
+ ]
+},
+{
+ "id": "mi-c509",
+ "tipo": "conducta",
+ "topic": "Cardiología · Riesgo cardiovascular en Colombia: después de un infarto",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 67 años con infarto hace 4 meses. Toma <span class='hy'>atorvastatina 20 mg al día y tiene LDL de 105 mg/dL</span>; antes del tratamiento era de 148. ¿Qué cambio haces?",
+ "options": [
+  "Mantener la dosis y reforzar la dieta",
+  "Agregar un fibrato",
+  "Cambiar a un inhibidor de PCSK9",
+  "Atorvastatina 80 mg y ezetimibe"
+ ],
+ "correct": 3,
+ "whyCorrect": "Su riesgo es muy alto y la meta es un LDL menor de 55 mg/dL. Recibe una estatina de intensidad moderada; pasar a alta intensidad difícilmente alcanza, por lo que se agrega ezetimibe.",
+ "pearl": "Los inhibidores de PCSK9 siguen si no se logra la meta con la combinación.",
+ "trap": "Conformarse con una reducción parcial del LDL.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación del riesgo cardiovascular en Colombia",
+   "texto": "es poco probable que con las dos medidas anteriores se consiga un LDL a <55 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dieta sola no permite llegar a la meta.",
+  "No: no es la elección para bajar el LDL.",
+  "No: se usa si falla la combinación oral.",
+  "Correcta: es la intensificación adecuada."
+ ]
+},
+{
+ "id": "mi-c510",
+ "tipo": "conducta",
+ "topic": "Cardiología · Riesgo cardiovascular en Colombia: eventos con LDL en meta",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 72 años con un tercer infarto. Toma rosuvastatina 40 mg y ezetimibe, con <span class='hy'>LDL de 48 mg/dL, pero apoB y lipoproteína (a) altas</span>. ¿Qué medicamento agregas para reducir ambas?",
+ "options": [
+  "Evolocumab",
+  "Fenofibrato",
+  "Niacina",
+  "Colestiramina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tiene riesgo residual a pesar del LDL en meta. Evolocumab, un inhibidor de PCSK9, reduce el colesterol no HDL, la apoB y la lipoproteína (a).",
+ "pearl": "Con triglicéridos altos también se puede agregar icosapento de etilo.",
+ "trap": "Dar por terminado el ajuste porque el LDL está en meta.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación del riesgo cardiovascular en Colombia",
+   "texto": "Iniciar un inhibidor de PCSK-9, ya que este reduce significativamente el colesterol no- HDL, apoB y Lp(a)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre las dos partículas.",
+  "No: actúa sobre todo en los triglicéridos.",
+  "No: no es la opción recomendada en este caso.",
+  "No: actúa sobre el LDL, que ya está en meta."
+ ]
+},
+{
+ "id": "mi-c511",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome coronario crónico: probabilidad muy baja",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 34 años, sin factores de riesgo, con punzadas en el tórax que no se relacionan con el esfuerzo. Electrocardiograma normal. La <span class='hy'>probabilidad de enfermedad coronaria es de 2 %</span>. ¿Qué haces?",
+ "options": [
+  "Solicitar una prueba de esfuerzo",
+  "Solicitar angiotomografía coronaria",
+  "Solicitar una gammagrafía de perfusión",
+  "Diferir las pruebas y buscar otra causa"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con una probabilidad menor de 5 % no se recomiendan más pruebas, salvo que los síntomas persistan y se hayan descartado causas no cardíacas.",
+ "pearl": "En estos pacientes el exceso de pruebas trae falsos positivos sin beneficio.",
+ "trap": "Pedir un examen solo para tranquilizar.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación no invasiva en síndromes coronarios crónicos",
+   "texto": "En los pacientes con PPT muy baja de EC obstructiva no se recomienda realizar más pruebas diagnósticas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta los falsos positivos.",
+  "No: expone a contraste y radiación sin beneficio.",
+  "No: expone a radiación sin beneficio.",
+  "Correcta: la probabilidad es muy baja."
+ ]
+},
+{
+ "id": "mi-c512",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome coronario crónico: bloqueo de rama y obesidad",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 66 años con dolor torácico de esfuerzo y probabilidad intermedia. Tiene <span class='hy'>bloqueo de rama izquierda, obesidad y puntaje de calcio de 620</span>. ¿Qué prueba no invasiva eliges?",
+ "options": [
+  "Prueba de esfuerzo convencional",
+  "Angiotomografía coronaria",
+  "Gammagrafía de perfusión",
+  "Repetir el puntaje de calcio"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gammagrafía de perfusión sirve en pacientes con bloqueo de rama, marcapasos u obesidad, en quienes el ecocardiograma de estrés no es interpretable. Los defectos mayores de 10 % son significativos.",
+ "pearl": "Un calcio coronario mayor de 400 reduce la confiabilidad de la angiotomografía.",
+ "trap": "Pedir una prueba de esfuerzo con bloqueo de rama izquierda.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación no invasiva en síndromes coronarios crónicos",
+   "texto": "se puede realizar en pacientes cuyo ecocardiograma estrés no es interpretable, en aquellos con bloqueos de rama de base, portadores de marcapasos u obesos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el bloqueo de rama impide interpretarla.",
+  "No: el calcio extenso limita la imagen.",
+  "Correcta: es útil con bloqueo de rama y obesidad.",
+  "No: no evalúa la isquemia."
+ ]
+},
+{
+ "id": "mi-c513",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome coronario crónico: preparación para la prueba",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Paciente programado para <span class='hy'>ecocardiograma de estrés con ejercicio</span>. Toma metoprolol y no tiene contraindicación para interrumpirlo. ¿Qué indicas?",
+ "options": [
+  "Suspenderlo 48 horas antes",
+  "Suspenderlo la mañana de la prueba",
+  "Tomarlo como de costumbre",
+  "Cambiarlo por diltiazem"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los medicamentos que bajan la frecuencia cardíaca se suspenden al menos 48 horas antes. La prueba es aceptable si se llega al 85 % de la frecuencia máxima teórica.",
+ "pearl": "La frecuencia máxima teórica es 220 menos la edad.",
+ "trap": "Interpretar como normal una prueba en la que no se alcanzó la frecuencia.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Estratificación no invasiva en síndromes coronarios crónicos",
+   "texto": "deben suspenderlos al menos 48 horas antes de la realización de la prueba"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite alcanzar la frecuencia necesaria.",
+  "No: el efecto aún persiste.",
+  "No: reduce el rendimiento de la prueba.",
+  "No: también baja la frecuencia cardíaca."
+ ]
+},
+{
+ "id": "mi-c514",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndrome coronario crónico: isquemia con coronarias sin obstrucción",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 59 años con angina de esfuerzo de 8 meses. El ecocardiograma de estrés muestra isquemia, pero la <span class='hy'>coronariografía no muestra lesiones obstructivas</span>. ¿Qué estudio confirma la causa?",
+ "options": [
+  "Repetir la coronariografía en 6 meses",
+  "Prueba de esfuerzo convencional",
+  "Angiotomografía coronaria",
+  "Evaluación funcional invasiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "La isquemia sin obstrucción sugiere disfunción microvascular o vasoespasmo. Se confirma con evaluación funcional invasiva: medición de presión y flujo, y prueba con acetilcolina.",
+ "pearl": "Es más frecuente en mujeres. El tratamiento se dirige al mecanismo encontrado.",
+ "trap": "Concluir que el dolor no es cardíaco porque las coronarias se ven normales.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Directrices ESC para síndromes coronarios crónicos",
+   "texto": "La presencia de isquemia miocárdica en imágenes funcionales sin enfermedad obstructiva debe hacer sospechar ANOCA/INOCA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no evalúa la microcirculación.",
+  "No: no define el mecanismo.",
+  "No: evalúa la anatomía, que ya se conoce.",
+  "Correcta: estudia la microcirculación y el vasoespasmo."
+ ]
+},
+{
+ "id": "mi-c515",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome coronario crónico: control tras un stent",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 60 años con stent coronario hace 12 meses. Está <span class='hy'>asintomático, hace ejercicio y cumple el tratamiento</span>. Pide una prueba de isquemia «de control». ¿Qué respondes?",
+ "options": [
+  "Hacer una gammagrafía cada año",
+  "No hacerla y mantener el control clínico",
+  "Hacer una coronariografía de control",
+  "Hacer un ecocardiograma de estrés ahora"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las pruebas funcionales de rutina no se recomiendan en pacientes asintomáticos después de una intervención coronaria: no mejoran los resultados a 2 años.",
+ "pearl": "El control anual incluye evaluación clínica, electrocardiograma, perfil lipídico, función renal, glucemia y hemograma.",
+ "trap": "Pedir pruebas de isquemia periódicas en ausencia de síntomas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Directrices ESC para síndromes coronarios crónicos",
+   "texto": "las pruebas funcionales sistemáticas no están recomendadas para pacientes asintomáticos tras la ICP"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mejora los resultados.",
+  "Correcta: basta el control clínico anual.",
+  "No: es invasiva y no hay indicación.",
+  "No: no hay síntomas que la justifiquen."
+ ]
+},
+{
+ "id": "mi-c516",
+ "tipo": "datos",
+ "topic": "Cardiología · Síndrome coronario crónico: elección del antianginoso",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Un colega afirma que los betabloqueadores son <span class='hy'>más eficaces que los demás antianginosos</span> en el síndrome coronario crónico. ¿Qué muestra la evidencia?",
+ "options": [
+  "Ningún grupo ha demostrado ser superior",
+  "Los calcioantagonistas son superiores",
+  "La ranolazina es superior",
+  "Los nitratos prolongados son superiores"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una revisión sistemática de 13 ensayos no encontró un grupo superior a los demás. La elección se basa en el perfil hemodinámico, las comorbilidades y el mecanismo de la enfermedad.",
+ "pearl": "Los de primera línea son los betabloqueadores y los antagonistas de canales de calcio.",
+ "trap": "Dar el mismo antianginoso a todos los pacientes.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Directrices ESC para síndromes coronarios crónicos",
+   "texto": "no encontraron que un medicamento o grupo farmacológico fuera superior a los demás en el manejo de los pacientes con síndrome coronario crónico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se individualiza la elección.",
+  "No: no se ha demostrado superioridad.",
+  "No: es de segunda línea y no es superior.",
+  "No: son de segunda línea y no son superiores."
+ ]
+},
+{
+ "id": "mi-c517",
+ "tipo": "datos",
+ "topic": "Cardiología · Presión alta en el hospitalizado: evidencia del tratamiento",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 71 años hospitalizado por neumonía, con <span class='hy'>PA de 168/92 mmHg, sin síntomas ni daño de órgano</span>. Le aumentan los antihipertensivos. ¿Qué resultado se ha asociado con esa conducta?",
+ "options": [
+  "Menos accidentes cerebrovasculares",
+  "Más lesión renal aguda",
+  "Menor mortalidad al año",
+  "Menos reingresos a 30 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes hospitalizados sin daño de órgano, intensificar el tratamiento se asocia con más lesión renal y miocárdica, y con más reingresos, sin beneficio cardiovascular.",
+ "pearl": "Primero se buscan dolor, retención urinaria, ansiedad y medicamentos no conciliados.",
+ "trap": "Tratar la cifra y no al paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hipertensión en el paciente hospitalizado",
+   "texto": "tratar la hipertensión asintomática en el contexto intrahospitalario no parece representar ningún beneficio significativo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se ha demostrado ese beneficio.",
+  "Correcta: es el daño más asociado.",
+  "No: no hubo diferencia en la mortalidad.",
+  "No: los reingresos aumentaron."
+ ]
+},
+{
+ "id": "mi-c518",
+ "tipo": "conducta",
+ "topic": "Cardiología · Presión alta en el hospitalizado: antes de una cirugía electiva",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 62 años que será operada mañana de una hernia inguinal. Tiene <span class='hy'>PA de 164/98 mmHg</span>, sin síntomas. ¿Qué haces con la cirugía?",
+ "options": [
+  "Aplazarla hasta lograr 130/80 mmHg",
+  "Aplazarla dos semanas",
+  "Realizarla según lo programado",
+  "Realizarla tras labetalol intravenoso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la presión es menor de 180/110 mmHg no es necesario aplazar la intervención.",
+ "pearl": "La ansiedad y la suspensión de los medicamentos elevan la presión el día antes de la cirugía.",
+ "trap": "Cancelar cirugías por cifras moderadamente altas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hipertensión en el paciente hospitalizado",
+   "texto": "mientras haya una PAS < 180 mmHg y una PAD < 110 mmHg no es necesario diferir la intervención"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se exige esa meta antes de operar.",
+  "No: no hay motivo para el aplazamiento.",
+  "Correcta: está por debajo del límite.",
+  "No: los intravenosos no están indicados sin emergencia."
+ ]
+},
+{
+ "id": "mi-c519",
+ "tipo": "datos",
+ "topic": "Cardiología · Presión alta en el hospitalizado: medición en el tobillo",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "A un paciente con fracturas en ambos brazos le toman la <span class='hy'>presión por encima del tobillo</span>: 162/84 mmHg. ¿Cómo interpretas la cifra respecto a la del brazo?",
+ "options": [
+  "Suele ser más baja que la del brazo",
+  "Es equivalente a la del brazo",
+  "Suele ser más alta que la del brazo",
+  "Se corrige restando 5 mmHg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La presión en el tobillo suele ser mayor que en el brazo, en promedio 17 mmHg. No hay una regla de corrección confiable, así que hay que considerar la sobreestimación antes de tratar.",
+ "pearl": "En la fibrilación auricular la medición automática es imprecisa y se confirma con auscultación.",
+ "trap": "Iniciar un antihipertensivo con base en esa cifra.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Hipertensión en el paciente hospitalizado",
+   "texto": "la medición de la PA por encima del tobillo generaba lecturas 17 mmHg mayores que en el brazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser más alta.",
+  "No: hay una diferencia importante.",
+  "Correcta: tiende a sobreestimar.",
+  "No: no existe una regla de corrección."
+ ]
+},
+{
+ "id": "mi-c520",
+ "tipo": "conducta",
+ "topic": "Neumología · Función pulmonar: capacidad vital baja",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 58 años con disnea. Espirometría de buena calidad: <span class='hy'>FEV1/CVF de 0,82 y CVF de 61 % del predicho</span>, sin respuesta al broncodilatador. ¿Qué prueba confirma la restricción?",
+ "options": [
+  "Prueba con metacolina",
+  "Volúmenes pulmonares",
+  "Óxido nítrico exhalado",
+  "Flujo espiratorio pico"
+ ],
+ "correct": 1,
+ "whyCorrect": "La CVF baja con relación normal solo sugiere restricción, porque también puede deberse a atrapamiento de aire. Los volúmenes pulmonares lo aclaran: en la restricción la capacidad pulmonar total está baja.",
+ "pearl": "El colapso de la vía aérea pequeña puede dar un patrón seudorrestrictivo.",
+ "trap": "Diagnosticar enfermedad restrictiva solo con la espirometría.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "Se debe solicitar prueba de volúmenes pulmonares para evaluar con seguridad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evalúa la hiperreactividad bronquial.",
+  "Correcta: mide la capacidad pulmonar total.",
+  "No: evalúa inflamación eosinofílica.",
+  "No: no mide volúmenes."
+ ]
+},
+{
+ "id": "mi-c521",
+ "tipo": "conducta",
+ "topic": "Neumología · Función pulmonar: espirometría normal y sospecha de asma",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 24 años con tos nocturna y sibilancias intermitentes. La <span class='hy'>espirometría antes y después del broncodilatador es normal</span>. ¿Qué prueba ayuda a demostrar el asma?",
+ "options": [
+  "Difusión de monóxido de carbono",
+  "Pletismografía corporal",
+  "Caminata de seis minutos",
+  "Broncoprovocación con metacolina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando la espirometría es normal y persiste la sospecha, se busca hiperreactividad bronquial. En adultos es positiva si el FEV1 cae 20 % o más con metacolina.",
+ "pearl": "Una respuesta negativa al broncodilatador no descarta asma.",
+ "trap": "Descartar asma por una espirometría normal.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "Se emplean cuando la espirometría pre y pos broncodilatador es normal y no permite un diagnóstico concluyente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evalúa el intercambio de gases.",
+  "No: mide volúmenes pulmonares.",
+  "No: evalúa la tolerancia al ejercicio.",
+  "Correcta: demuestra la hiperreactividad."
+ ]
+},
+{
+ "id": "mi-c522",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Función pulmonar: aplanamiento de la curva",
+ "difficulty": "dificil",
+ "src": "udea_mi25",
+ "vignette": "Mujer de 47 años con estridor meses después de una intubación prolongada. En la curva flujo-volumen hay <span class='hy'>aplanamiento de la fase inspiratoria y de la espiratoria</span>. ¿Qué indica?",
+ "options": [
+  "Obstrucción variable extratorácica",
+  "Obstrucción fija de la vía aérea superior",
+  "Obstrucción variable intratorácica",
+  "Obstrucción de la vía aérea periférica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El aplanamiento de ambas fases indica una obstrucción fija, como la estenosis traqueal. El flujo se limita igual al entrar que al salir.",
+ "pearl": "Si solo se aplana la inspiración, la obstrucción es variable y extratorácica; si solo la espiración, es variable e intratorácica.",
+ "trap": "Tratar el estridor como asma sin mirar la curva.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "se identifica una limitación del flujo con aplanamiento tanto en la fase inspiratoria como en la espiratoria de la curva flujo-volumen"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aplana solo la fase inspiratoria.",
+  "Correcta: aplana las dos fases.",
+  "No: aplana solo la fase espiratoria.",
+  "No: da una curva espiratoria cóncava."
+ ]
+},
+{
+ "id": "mi-c523",
+ "tipo": "datos",
+ "topic": "Neumología · Función pulmonar: difusión muy reducida",
+ "difficulty": "avanzada",
+ "src": "udea_mi25",
+ "vignette": "Hombre de 68 años con EPOC leve y disnea desproporcionada. Su <span class='hy'>capacidad de difusión de monóxido de carbono es de 34 % del predicho</span>. ¿Qué sugiere esta caída desproporcionada?",
+ "options": [
+  "Asma asociada",
+  "Bronquitis crónica",
+  "Hipertensión pulmonar",
+  "Obstrucción de la vía aérea superior"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una caída desproporcionada de la difusión sugiere hipertensión pulmonar o una enfermedad restrictiva asociada. También baja con la gravedad del enfisema.",
+ "pearl": "Se mide cuando la disnea no concuerda con el grado de obstrucción.",
+ "trap": "Atribuir toda la disnea al EPOC sin buscar otra causa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "Una disminución desproporcionada sugiere la presencia de enfermedad pulmonar restrictiva concomitante o hipertensión pulmonar"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en el asma suele estar normal o alta.",
+  "No: suele conservar la difusión.",
+  "Correcta: es una causa que hay que buscar.",
+  "No: no altera la difusión."
+ ]
+},
+{
+ "id": "mi-c524",
+ "tipo": "datos",
+ "topic": "Neumología · Función pulmonar: contraindicación para la prueba",
+ "difficulty": "residencia",
+ "src": "udea_mi25",
+ "vignette": "Cuatro pacientes tienen programada una espirometría. ¿Cuál tiene una <span class='hy'>contraindicación absoluta</span>?",
+ "options": [
+  "Hipertensión arterial no controlada",
+  "Infarto hace 4 días",
+  "Embarazo de 20 semanas",
+  "Cirugía abdominal hace 2 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "El infarto en la última semana es contraindicación absoluta. También lo son la hemoptisis aguda, la inestabilidad hemodinámica y la embolia pulmonar antes de anticoagular.",
+ "pearl": "La tuberculosis activa la contraindica por el riesgo de contagio al personal.",
+ "trap": "Aplazar el examen por contraindicaciones relativas sin valorar el beneficio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "Infarto de miocardio en la última semana"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una contraindicación relativa.",
+  "Correcta: es una contraindicación absoluta.",
+  "No: es una contraindicación relativa.",
+  "No: es relativa y depende de la cicatrización."
+ ]
 }
 ],
   "fichas": [
