@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "casos": [
     {
       "id": 5,
@@ -6027,6 +6027,107 @@ MP_CONTENIDO.agregar({
         "No: el corte es mayor de 5.",
         "No: el corte es mayor de 5.",
         "Correcta: más de 5 mmol/L."
+      ]
+    },
+    {
+      "id": "ped-c177",
+      "topic": "Neonatología · Sífilis congénita: manejo del recién nacido expuesto",
+      "difficulty": "dificil",
+      "src": "cdc_its21",
+      "vignette": "Recién nacido a término con examen normal y título no treponémico igual al materno (1:8). La madre recibió penicilina benzatínica <span class='hy'>3 semanas antes del parto</span>. El líquido cefalorraquídeo salió contaminado con sangre y no es interpretable. ¿Cuál es el tratamiento?",
+      "options": [
+        "Penicilina G benzatínica 50.000 U/kg en dosis única",
+        "Penicilina G cristalina IV durante 10 días",
+        "Ampicilina más gentamicina IV durante 7 días",
+        "Seguimiento con RPR cada 2 a 3 meses, sin tratar"
+      ],
+      "correct": 1,
+      "whyCorrect": "El tratamiento materno iniciado menos de 30 días antes del parto hace posible la sífilis congénita. La dosis única de benzatínica exige evaluación completa y normal; con un líquido no interpretable se requieren 10 días de penicilina G.",
+      "pearl": "Benzatínica en dosis única en el recién nacido solo con evaluación completa normal y seguimiento seguro.",
+      "trap": "Dar la dosis única porque el examen físico es normal y el título no está elevado.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Congenital Syphilis, Scenario 2",
+          "texto": "The mother received the recommended regimen but treatment was initiated <30 days before delivery."
+        },
+        {
+          "donde": "STI Treatment Guidelines, Congenital Syphilis, Scenario 2, Recommended Regimens",
+          "texto": "If any part of the neonate’s evaluation is abnormal or not performed, if the CSF analysis is uninterpretable because of contamination with blood, or if follow-up is uncertain, a 10-day course of penicillin G is required."
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "conducta",
+      "porOpcion": [
+        "No: la evaluación está incompleta.",
+        "Correcta: curso de 10 días.",
+        "No: la ampicilina no es tratamiento de la sífilis congénita.",
+        "No: es un caso de sífilis congénita posible y requiere tratamiento."
+      ]
+    },
+    {
+      "id": "ped-c178",
+      "topic": "Neonatología · Sífilis congénita: título neonatal diagnóstico",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Madre con RPR de <span class='hy'>1:8</span> en el parto. ¿A partir de qué título de RPR en el recién nacido, con la misma técnica, la serología por sí sola clasifica la sífilis congénita como confirmada o altamente probable?",
+      "options": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32"
+      ],
+      "correct": 3,
+      "whyCorrect": "Se requiere un título neonatal al menos cuatro veces mayor que el materno: con 1:8 materno, 1:32 o más (dos diluciones).",
+      "pearl": "Cuatro veces el título equivale a dos diluciones por encima de la madre.",
+      "trap": "Tomar 1:16 como cuádruple: es apenas el doble de 1:8.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Congenital Syphilis, Scenario 1",
+          "texto": "a serum quantitative nontreponemal serologic titer that is fourfold§ (or greater) higher than the mother’s titer at delivery (e.g., maternal titer = 1:2, neonatal titer ≥1:8 or maternal titer = 1:8, neonatal titer ≥1:32)¶"
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: es menor que el materno.",
+        "No: igual al materno puede ser paso de anticuerpos.",
+        "No: es solo el doble, una dilución.",
+        "Correcta: cuatro veces el materno."
+      ]
+    },
+    {
+      "id": "ped-c179",
+      "topic": "Neonatología · Sífilis congénita: clasificación del recién nacido",
+      "difficulty": "dificil",
+      "src": "cdc_its21",
+      "vignette": "Recién nacido con examen normal y RPR 1:2; el materno en el parto es 1:4. La madre recibió el esquema de penicilina adecuado a su estadio <span class='hy'>en el segundo trimestre</span>, sin datos de reinfección. ¿Cómo se clasifica?",
+      "options": [
+        "Sífilis congénita confirmada o altamente probable",
+        "Sífilis congénita posible",
+        "Sífilis congénita menos probable",
+        "Sífilis congénita improbable"
+      ],
+      "correct": 2,
+      "whyCorrect": "Examen normal, título no mayor de cuatro veces el materno y tratamiento adecuado durante el embarazo iniciado 30 días o más antes del parto, sin reinfección: congénita menos probable.",
+      "pearl": "Tratada durante el embarazo: menos probable. Tratada antes del embarazo y con título bajo estable: improbable.",
+      "trap": "Confundir menos probable con improbable: la diferencia es cuándo se trató la madre.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Congenital Syphilis, Scenario 3",
+          "texto": "The mother was treated during pregnancy, treatment was appropriate for the infection stage, and the treatment regimen was initiated ≥30 days before delivery."
+        },
+        {
+          "donde": "STI Treatment Guidelines, Congenital Syphilis, Scenario 3",
+          "texto": "The mother has no evidence of reinfection or relapse."
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: no hay hallazgos ni título cuatro veces mayor.",
+        "No: el tratamiento materno fue adecuado y a tiempo.",
+        "Correcta: menos probable.",
+        "No: exige tratamiento adecuado antes del embarazo."
       ]
     }
   ],

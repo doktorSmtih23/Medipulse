@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "casos": [
     {
       "id": 1,
@@ -9843,6 +9843,99 @@ MP_CONTENIDO.agregar({
         "No: el plazo es más amplio.",
         "Correcta: 7 días (1 semana) desde el factor de riesgo o los síntomas.",
         "No: la definición global conservó el plazo de 1 semana."
+      ]
+    },
+    {
+      "id": "mi-c277",
+      "topic": "Infectología · Úlcera genital: diagnóstico diferencial",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Hombre de 30 años, de regreso de una zona endémica, con dos <span class='hy'>úlceras genitales profundas y dolorosas</span> de 10 días y una adenopatía inguinal dolorosa que supura. La prueba de amplificación para herpes y la serología para sífilis, tomadas hoy, son negativas. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Linfogranuloma venéreo",
+        "Herpes genital primario",
+        "Chancroide",
+        "Sífilis primaria"
+      ],
+      "correct": 2,
+      "whyCorrect": "Úlceras profundas y dolorosas con adenopatía inguinal supurativa y dolorosa, con herpes y sífilis descartados, configuran el diagnóstico probable de chancroide.",
+      "pearl": "Úlcera dolorosa más bubón supurado: pensar en Haemophilus ducreyi después de descartar herpes y sífilis.",
+      "trap": "Elegir linfogranuloma por el bubón: allí la úlcera suele ser pequeña y pasajera, no profunda y dolorosa.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Chancroid, Diagnostic Considerations",
+          "texto": "The combination of one or more deep and painful genital ulcers and tender suppurative inguinal adenopathy indicates the chancroid diagnosis"
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "diagnostico",
+      "porOpcion": [
+        "No: no explica las úlceras profundas y dolorosas.",
+        "No: la prueba de amplificación es negativa y no suele supurar el ganglio.",
+        "Correcta: chancroide.",
+        "No: el chancro suele ser indoloro y la serología es negativa."
+      ]
+    },
+    {
+      "id": "mi-c278",
+      "topic": "Infectología · Úlcera genital: tratamiento presuntivo",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Hombre de 34 años que tiene <span class='hy'>sexo con hombres</span>, con úlcera genital indolora de una semana. Se toman serología para sífilis y prueba de amplificación para herpes; los resultados tardan 5 días. Niega alergias. ¿Cuál es la conducta en esta consulta?",
+      "options": [
+        "Esperar los resultados antes de dar cualquier antibiótico",
+        "Dar aciclovir empírico y decidir lo demás con la serología",
+        "Biopsiar la úlcera y tratar según la histología",
+        "Aplicar penicilina benzatínica hoy, sin esperar resultados"
+      ],
+      "correct": 3,
+      "whyCorrect": "La sífilis es tan frecuente en hombres que tienen sexo con hombres que toda úlcera genital se trata de forma presuntiva en la primera consulta, después de tomar las pruebas de sífilis y herpes.",
+      "pearl": "Ante sospecha de sífilis infecciosa se trata en la primera visita para cortar la transmisión.",
+      "trap": "Esperar la confirmación: se pierde la oportunidad de tratar y el paciente puede no volver.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Diseases Characterized by Genital, Anal, or Perianal Ulcers",
+          "texto": "any man who has sex with men presenting with a genital ulcer should be presumptively treated for syphilis at the initial visit after syphilis and HSV tests are performed."
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "conducta",
+      "porOpcion": [
+        "No: la conducta es tratar en la primera consulta.",
+        "No: el cuadro indoloro y el riesgo obligan a cubrir sífilis.",
+        "No: la biopsia se reserva para úlceras atípicas o que no responden.",
+        "Correcta: tratamiento presuntivo de sífilis."
+      ]
+    },
+    {
+      "id": "mi-c279",
+      "topic": "Infectología · Úlcera genital: linfogranuloma venéreo",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Hombre de 29 años con adenopatía inguinal dolorosa tras una úlcera genital pasajera. La prueba de amplificación para <span class='hy'>Chlamydia trachomatis</span> es positiva y se sospecha linfogranuloma venéreo. Se inicia doxiciclina 100 mg cada 12 horas. ¿Por cuántos días?",
+      "options": [
+        "7 días",
+        "10 días",
+        "14 días",
+        "21 días"
+      ],
+      "correct": 3,
+      "whyCorrect": "El esquema recomendado para linfogranuloma venéreo es doxiciclina 100 mg dos veces al día por 21 días.",
+      "pearl": "Linfogranuloma venéreo: tres semanas de doxiciclina, no una como en la clamidia genital no complicada.",
+      "trap": "Dar los 7 días de la infección por clamidia no invasiva.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Lymphogranuloma Venereum, Recommended Regimen",
+          "texto": "Doxycycline 100 mg orally 2 times/day for 21 days"
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: es la duración de la clamidia no complicada.",
+        "No: insuficiente.",
+        "No: 14 días se usa en la enfermedad pélvica inflamatoria.",
+        "Correcta: 21 días."
       ]
     }
   ],

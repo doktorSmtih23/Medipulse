@@ -186,6 +186,7 @@ const SOURCES = [
   {id:"sop_int23", t:"Recommendations From the 2023 International Evidence-based Guideline for PCOS (Teede HJ et al.)", r:"J Clin Endocrinol Metab, 2023;108(10):2447-2469", y:2023, k:"guideline", u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"},
   {id:"wses_anorrectal21", t:"Anorectal emergencies: WSES-AAST guidelines", r:"World J Emerg Surg, 2021;16:48", y:2021, k:"guideline", u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC8447593/"},
   {id:"phoenix24", t:"International Consensus Criteria for Pediatric Sepsis and Septic Shock (Schlapbach LJ et al.)", r:"JAMA, 2024;331(8):665-674", y:2024, k:"guideline", u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC10900966/"},
+  {id:"cdc_its21", t:"Sexually Transmitted Infections Treatment Guidelines, 2021", r:"Centers for Disease Control and Prevention · MMWR Recomm Rep 2021;70(4)", y:2021, k:"guideline", u:"https://www.cdc.gov/std/treatment-guidelines/default.htm"},
   {id:"cdc_dengue24", t:"Manejo de casos de dengue (guía de bolsillo)", r:"Centers for Disease Control and Prevention, 2024", y:2024, k:"guideline", u:"https://www.cdc.gov/dengue/hcp/pocketguide/index.html"},
   {id:"iatreia_dengue25", t:"Abordaje inicial del paciente con dengue en el servicio de urgencias (Duque-Barrera S et al.)", r:"Iatreia, Universidad de Antioquia, 2025;38(4):717-728", y:2025, k:"article", u:"https://doi.org/10.17533/udea.iatreia.325"},
   {id:"peds_dengue22", t:"Dengue: A Growing Problem With New Interventions (Wong JM et al.)", r:"Pediatrics, 2022;149(6):e2021055522", y:2022, k:"article"},
