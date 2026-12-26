@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"dtsch_rfs23", t:"Refeeding Syndrome: Diagnostic Challenges (Heuft L, et al.)", r:"Deutsches Ärzteblatt International, 2023;120(7):107-114", y:2023, k:"review", u:"https://doi.org/10.3238/arztebl.m2022.0381"},
+  {id:"esaic_ayuno26", t:"Preoperative fasting guidelines: a narrative review (De Meyer M, et al.)", r:"European Journal of Anaesthesiology and Intensive Care, 2026;5(4):e0120", y:2026, k:"review", u:"https://doi.org/10.1097/EA9.0000000000000120"},
+  {id:"bap_cat23", t:"The diagnosis and treatment of catatonia: resumen de la guía de la British Association for Psychopharmacology", r:"Clinical Medicine, 2023;23(3):242-245", y:2023, k:"guideline", u:"https://doi.org/10.7861/clinmed.2023-0113"},
+  {id:"cfp_otex24", t:"Approach to otitis externa (Ellis J, et al.)", r:"Canadian Family Physician, 2024;70(10):617-623", y:2024, k:"review", u:"https://doi.org/10.46747/cfp.7010617"},
   {id:"nejm_sepsis24", t:"Sepsis and Septic Shock (Meyer NJ, Prescott HC)", r:"New England Journal of Medicine, 2024;391:2133-2146", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2403213"},
   {id:"nejm_acro25", t:"Acromegaly (Giustina A, Colao A)", r:"New England Journal of Medicine, 2025;393:1926-1939", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2409076"},
   {id:"aha_hcm26", t:"2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy", r:"Circulation, 2026;154", y:2026, k:"guideline", u:"https://doi.org/10.1161/CIR.0000000000001499"},

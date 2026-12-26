@@ -585,6 +585,254 @@ MP_CONTENIDO.agregar({
   "Correcta: es el rescate tras falla del corticoide sistémico.",
   "No: los trombolíticos no se recomiendan."
  ]
+},
+{
+ "id": "orl-c16",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Otitis externa: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "cfp_otex24",
+ "vignette": "Mujer de 24 años, nadadora, sin enfermedades. Dolor de oído derecho de 2 días que <span class='hy'>aumenta al mover el pabellón</span>. El conducto está eritematoso, con edema leve. Tímpano íntegro, sin fiebre. ¿Qué indicas?",
+ "options": [
+  "Amoxicilina oral",
+  "Ciprofloxacina oral",
+  "Gotas óticas con antibiótico",
+  "Lavado ótico y control"
+ ],
+ "correct": 2,
+ "whyCorrect": "La otitis externa no complicada se trata con gotas. Llevan una concentración alta del fármaco al sitio de la infección.",
+ "pearl": "Los síntomas suelen mejorar en 72 horas.",
+ "trap": "Formular un antibiótico oral en un caso sin factores de riesgo.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Topical therapy",
+   "texto": "recommend topical antimicrobial or antiseptic therapies as first-line treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cubre Pseudomonas y se prefiere la vía tópica.",
+  "No: la vía sistémica se reserva para casos complicados.",
+  "Correcta: es la primera línea.",
+  "No: deja la infección sin tratar."
+ ]
+},
+{
+ "id": "orl-c17",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Otitis externa: tímpano perforado",
+ "difficulty": "dificil",
+ "src": "cfp_otex24",
+ "vignette": "Niño de 7 años con otitis externa aguda. En la otoscopia ves un <span class='hy'>tubo de timpanostomía en su sitio</span>. ¿Qué gotas formulas?",
+ "options": [
+  "Neomicina con polimixina B",
+  "Ofloxacina",
+  "Gentamicina",
+  "Ácido acético con hidrocortisona"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las quinolonas tópicas no son ototóxicas. Son las recomendadas si hay perforación o tubo de timpanostomía.",
+ "pearl": "Los tubos pueden permanecer en su sitio 3 años o más.",
+ "trap": "Formular aminoglucósidos sin ver el tímpano.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Topical therapy",
+   "texto": "Quinolone drops are non-ototoxic and recommended for patients with suspected or perforated tympanic membrane"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: contiene un aminoglucósido ototóxico.",
+  "Correcta: no es ototóxica.",
+  "No: es un aminoglucósido ototóxico.",
+  "No: figura como ototóxica si el tímpano está abierto."
+ ]
+},
+{
+ "id": "orl-c18",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Otitis externa: conducto cerrado por edema",
+ "difficulty": "dificil",
+ "src": "cfp_otex24",
+ "vignette": "Hombre de 33 años con otitis externa, sin comorbilidades. El <span class='hy'>edema cierra el conducto y las gotas se devuelven</span>. La infección no pasa del conducto. ¿Qué haces?",
+ "options": [
+  "Colocar una mecha y seguir con gotas",
+  "Hospitalizar para antibiótico intravenoso",
+  "Colocar una mota de algodón con gotas",
+  "Cambiar las gotas por ungüento con corticoide"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mecha de celulosa o gasa lleva el antibiótico a través del conducto cerrado. Se revisa a las 24 a 48 horas.",
+ "pearl": "El algodón se deshace y es difícil de retirar.",
+ "trap": "Pasar a la vía intravenosa por un problema de aplicación.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Medicated wick therapy",
+   "texto": "Patients with severely edematous ear canals that preclude use of ototopical drops may benefit from medicated wick therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite que el fármaco llegue.",
+  "No: la infección está limitada al conducto.",
+  "No: se deshace dentro del conducto.",
+  "No: el corticoide solo tiene poca evidencia."
+ ]
+},
+{
+ "id": "orl-c19",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Otitis externa: otalgia en paciente con diabetes",
+ "difficulty": "dificil",
+ "src": "cfp_otex24",
+ "vignette": "Hombre de 72 años con diabetes. Otalgia intensa de 4 semanas pese a gotas de ciprofloxacina. Hay <span class='hy'>tejido de granulación en el conducto y parálisis facial</span> del mismo lado. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Otomicosis",
+  "Síndrome de Ramsay Hunt",
+  "Otitis externa crónica",
+  "Otitis externa necrotizante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La diabetes, la edad, el tejido de granulación y la parálisis facial indican una infección invasiva con osteomielitis de la base del cráneo.",
+ "pearl": "Pseudomonas aeruginosa causa más del 90 % de los casos.",
+ "trap": "Cambiar de gotas y no buscar compromiso óseo.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Red flags",
+   "texto": "granulation tissue may be observed in the EAC. Patients with advanced infections may exhibit facial nerve palsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: muestra crecimiento algodonoso y no paraliza el nervio.",
+  "No: tendría vesículas y no granulación.",
+  "No: es poco dolorosa y con descamación.",
+  "Correcta: es la forma invasiva."
+ ]
+},
+{
+ "id": "orl-c20",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Otitis externa: síntomas tras el antibiótico",
+ "difficulty": "residencia",
+ "src": "cfp_otex24",
+ "vignette": "Mujer de 41 años que terminó gotas de antibiótico hace 5 días. Sigue con <span class='hy'>prurito intenso y secreción</span>. En el conducto ves un material blanco, como algodón, con puntos negros. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Otomicosis",
+  "Colesteatoma",
+  "Dermatitis de contacto",
+  "Otitis externa necrotizante"
+ ],
+ "correct": 0,
+ "whyCorrect": "La infección por hongos se sospecha si los síntomas siguen después del antibiótico. El aspecto algodonoso es característico.",
+ "pearl": "Candida albicans y Aspergillus son los agentes más comunes.",
+ "trap": "Repetir otro ciclo de antibiótico tópico.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Otomycosis",
+   "texto": "Fungal infections may be noted in patients who continue to have symptoms despite completion of antibiotic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: explica el aspecto y la evolución.",
+  "No: sería una masa de queratina en el tímpano.",
+  "No: no produce material algodonoso.",
+  "No: tendría dolor intenso y granulación."
+ ]
+},
+{
+ "id": "orl-c21",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Otitis externa: antibiótico sistémico",
+ "difficulty": "dificil",
+ "src": "cfp_otex24",
+ "vignette": "Cuatro pacientes tienen otitis externa aguda limitada al conducto y tímpano íntegro. ¿En cuál <span class='hy'>agregas antibiótico sistémico a las gotas</span> desde el inicio?",
+ "options": [
+  "Nadador de 19 años con otorrea",
+  "Mujer de 30 años con psoriasis",
+  "Hombre de 45 años con audífono",
+  "Mujer de 58 años con diabetes"
+ ],
+ "correct": 3,
+ "whyCorrect": "La diabetes y la inmunosupresión son indicaciones de tratamiento sistémico junto con el tópico.",
+ "pearl": "También lo son la extensión fuera del conducto y la falla del tratamiento tópico.",
+ "trap": "Dar antibiótico oral a todo paciente con otorrea.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Systemic antibiotics",
+   "texto": "Indications for systemic therapy alongside topical treatment include diabetes, immunosuppression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la otorrea sola no es indicación.",
+  "No: predispone, pero no exige vía sistémica.",
+  "No: predispone, pero no exige vía sistémica.",
+  "Correcta: la diabetes aumenta el riesgo de invasión."
+ ]
+},
+{
+ "id": "orl-c22",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Otitis externa: extensión ósea temprana",
+ "difficulty": "avanzada",
+ "src": "cfp_otex24",
+ "vignette": "Hombre de 69 años con diabetes y sospecha de otitis externa necrotizante de pocos días. ¿Qué estudio muestra mejor los <span class='hy'>cambios tempranos de los tejidos blandos</span>?",
+ "options": [
+  "Radiografía de mastoides",
+  "Resonancia magnética",
+  "Tomografía computarizada",
+  "Audiometría tonal"
+ ],
+ "correct": 1,
+ "whyCorrect": "La resonancia detecta mejor los cambios tempranos de tejidos blandos. La tomografía sirve para ver la erosión ósea, que es más tardía.",
+ "pearl": "La gammagrafía con tecnecio 99 es la más sensible para el compromiso óseo.",
+ "trap": "Descartar la enfermedad por una tomografía temprana normal.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Diagnosis",
+   "texto": "magnetic resonance imaging is best for detecting early head and neck soft tissue changes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene poca sensibilidad.",
+  "Correcta: detecta cambios tempranos.",
+  "No: muestra mejor la erosión ósea tardía.",
+  "No: no valora la extensión."
+ ]
+},
+{
+ "id": "orl-c23",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Otitis externa: prevención de recurrencias",
+ "difficulty": "residencia",
+ "src": "cfp_otex24",
+ "vignette": "Mujer de 38 años que nada a diario. Es su <span class='hy'>cuarto episodio de otitis externa</span> en un año. Ya está curada. ¿Qué le recomiendas para evitar otro?",
+ "options": [
+  "Limpiar el conducto con copitos",
+  "Usar gotas de antibiótico cada semana",
+  "Secar el oído con aire frío tras nadar",
+  "Tomar ciprofloxacina antes de nadar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se busca un conducto seco y sin trauma. Sirve el secador en aire frío y luego gotas acidificantes.",
+ "pearl": "El cerumen protege porque es ácido y frena los gérmenes.",
+ "trap": "Recomendar una limpieza que daña la barrera de cerumen.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Prevention",
+   "texto": "drying ears after water exposure with a hair dryer on the cool setting"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa trauma y es un factor desencadenante.",
+  "No: no es una medida preventiva recomendada.",
+  "Correcta: reduce la humedad.",
+  "No: no hay indicación de profilaxis oral."
+ ]
 }
 ],
   "fichas": [],
