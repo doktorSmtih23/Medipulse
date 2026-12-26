@@ -116,6 +116,8 @@ async function abrirOpciones(page){
   await expect(async () => {
     if (!(await page.locator('[data-pleg="estopc"]').evaluate(d => d.open))) await page.click('[data-pleg="estopc"] summary', {timeout: 2000});
     await expect(page.locator('[data-pleg="estopc"] .pleg-in').first()).toBeVisible({timeout: 1000});
+    // La app anota que quedó abierto en un evento posterior al clic; si se redibuja antes, el panel vuelve cerrado.
+    expect(await page.evaluate(() => PLEG.estopc)).toBe(true);
   }).toPass({timeout: 15000});
 }
 
