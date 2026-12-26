@@ -5635,7 +5635,7 @@ MP_CONTENIDO.agregar({
       "tipo": "datos",
       "topic": "Endocrinología · Diabetes mellitus: criterios diagnósticos",
       "difficulty": "residencia",
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "vignette": "Un hombre de 52 años, asintomático, tiene una glucemia en ayunas de <span class='hy'>128 mg/dL</span>, repetida en una segunda muestra con el mismo resultado. ¿Cuál de los siguientes es, por sí solo, un criterio diagnóstico de diabetes mellitus?",
       "options": [
         "Glucemia en ayunas ≥126 mg/dL en dos ocasiones",
@@ -5649,11 +5649,19 @@ MP_CONTENIDO.agregar({
       "trap": "Confundir los umbrales diagnósticos con los de prediabetes (A1C 5.7-6.4%, ayunas 100-125 mg/dL, PTOG 140-199 mg/dL) o con una glucemia casual sin síntomas.",
       "cita": [
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 2: Diagnosis and Classification of Diabetes, Table 2.1",
-          "texto": "A1C ≥6.5% (≥48 mmol/mol)... OR FPG ≥126 mg/dL (≥7.0 mmol/L)... OR 2-h PG ≥200 mg/dL (≥11.1 mmol/L) during OGTT... OR In an individual with classic symptoms of hyperglycemia or hyperglycemic crisis, a random plasma glucose ≥200 mg/dL (≥11.1 mmol/L)"
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 2, tabla 2.1",
+          "texto": "FPG ≥126 mg/dL (≥7.0 mmol/L). Fasting is defined as no caloric intake for at least 8 h."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 2, recomendación 2.1b",
+          "texto": "In the absence of unequivocal hyperglycemia (e.g., hyperglycemic crises), an initial abnormal test requires confirmatory testing to establish diagnosis"
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 2, tabla 2.1",
+          "texto": "In an individual with classic symptoms of hyperglycemia or hyperglycemic crisis, a random plasma glucose ≥200 mg/dL (≥11.1 mmol/L)."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-26",
       "porOpcion": [
         "Correcta: la glucemia en ayunas ≥126 mg/dL, confirmada en una segunda muestra, es diagnóstica por sí sola.",
         "No: el umbral diagnóstico de A1C es ≥6.5%, no ≥6.0%; 6.0% cae en el rango de prediabetes.",
@@ -5666,7 +5674,7 @@ MP_CONTENIDO.agregar({
       "tipo": "diagnostico",
       "topic": "Endocrinología · Diabetes mellitus: clasificación de la hipoglucemia",
       "difficulty": "residencia",
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "vignette": "Un paciente con diabetes tipo 1, en tratamiento intensivo con insulina, presenta un episodio de alteración del estado mental <span class='hy'>que requiere la asistencia de un familiar</span> para resolverlo; en ese momento no se logra documentar la glucemia. ¿Cómo se clasifica este episodio?",
       "options": [
         "Hipoglucemia de nivel 1: glucemia entre 54 y 70 mg/dL, con síntomas adrenérgicos",
@@ -5680,11 +5688,11 @@ MP_CONTENIDO.agregar({
       "trap": "Pensar que, sin una glucemia documentada, el episodio no puede clasificarse, cuando el nivel 3 es precisamente una definición clínica independiente del valor glucémico.",
       "cita": [
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Table 6.4",
-          "texto": "Level 1 Glucose <70 mg/dL (<3.9 mmol/L) and ≥54 mg/dL (≥3.0 mmol/L) ... Level 2 Glucose <54 mg/dL (<3.0 mmol/L) ... Level 3 A severe event characterized by altered mental and/or physical status requiring assistance for treatment of hypoglycemia, irrespective of glucose level"
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 6, tabla 6.4",
+          "texto": "A severe event characterized by altered mental or physical status requiring assistance for treatment of hypoglycemia, irrespective of glucose level"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-26",
       "porOpcion": [
         "No: el nivel 1 se define por una glucemia entre 54 y 70 mg/dL, no por la necesidad de asistencia de un tercero.",
         "No: el nivel 2 se define por una glucemia <54 mg/dL, pero este episodio tiene alteración del estado mental, lo que lo hace nivel 3.",
@@ -5697,7 +5705,7 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus: manejo de la hipoglucemia",
       "difficulty": "residencia",
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "vignette": "Un paciente con diabetes tipo 1 refiere temblor y sudoración; su glucómetro marca <span class='hy'>62 mg/dL</span>. Está alerta y es capaz de tragar sin dificultad. ¿Cuál es el manejo inicial recomendado?",
       "options": [
         "Administrar 15 g de carbohidratos de acción rápida por vía oral y repetir la glucemia a los 15 minutos",
@@ -5711,15 +5719,19 @@ MP_CONTENIDO.agregar({
       "trap": "Usar glucagón de primera línea en un paciente alerta que puede tragar: el glucagón se reserva para quienes no pueden o no quieren ingerir carbohidratos por vía oral.",
       "cita": [
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hypoglycemia Treatment",
-          "texto": "Health care professionals should counsel individuals with diabetes to treat hypoglycemia with fast-acting carbohydrates at the hypoglycemia alert value of 70 mg/dL (3.9 mmol/L) or less... Individuals should be counseled to recheck their glucose 15 min after ingesting carbohydrates... For most individuals, 15 g carbohydrates should be ingested."
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 6, tratamiento de la hipoglucemia",
+          "texto": "Individuals should be counseled to recheck their glucose 15 min after ingesting carbohydrates and to repeat carbohydrate ingestion and seek care for ongoing hypoglycemia."
         },
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Glucagon",
-          "texto": "The use of glucagon is indicated for the treatment of hypoglycemia in people unable or unwilling to consume carbohydrates by mouth."
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 6, tratamiento de la hipoglucemia",
+          "texto": "For most individuals, 15 g carbohydrates should be ingested."
+        },
+        {
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 6, glucagón",
+          "texto": "Glucagon is indicated for the treatment of hypoglycemia in people who are unable or unwilling to consume carbohydrates orally"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-26",
       "porOpcion": [
         "Correcta: 15 g de carbohidratos de acción rápida por vía oral, con reevaluación de la glucemia a los 15 minutos, es el manejo inicial en un paciente alerta.",
         "No: el glucagón está indicado cuando la persona no puede o no quiere ingerir carbohidratos por vía oral, no en un paciente alerta que puede tragar.",
@@ -5732,7 +5744,7 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus: cetoacidosis diabética en el embarazo",
       "difficulty": "residencia",
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "vignette": "Una mujer de 29 años con diabetes mellitus tipo 1 pregestacional, en la semana 10 de embarazo, consulta por vómito persistente; la glucemia es de <span class='hy'>180 mg/dL</span>. ¿Cuál de las siguientes afirmaciones sobre el riesgo de cetoacidosis diabética (CAD) en este caso es correcta?",
       "options": [
         "Una glucemia menor de 200 mg/dL descarta la cetoacidosis diabética durante el embarazo",
@@ -5746,11 +5758,11 @@ MP_CONTENIDO.agregar({
       "trap": "Asumir que una glucemia moderada excluye la CAD, ignorando la presentación euglucémica propia del embarazo.",
       "cita": [
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, Hyperglycemic Crises",
-          "texto": "Pregnant individuals may present with euglycemic DKA (glucose <200 mg/dL [11.1 mmol/L]), and the diagnosis of DKA may be hindered by the presence of mixed acid-based disturbances, particularly in the setting of hyperemesis. Due to significant risk of fetomaternal harm, pregnant individuals at risk for DKA should be counseled on the signs and symptoms suggestive of DKA and seek immediate medical attention."
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 6, crisis hiperglucémicas",
+          "texto": "Pregnant individuals may present with euglycemic DKA (glucose <200 mg/dL [<11.1 mmol/L]), and diagnosis may be complicated by mixed acid-base disorders, particularly in the setting of hyperemesis."
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-26",
       "porOpcion": [
         "No: en el embarazo, la CAD puede ser euglucémica, con glucemia <200 mg/dL, por lo que esta cifra no la descarta.",
         "Correcta: las personas embarazadas pueden presentar CAD euglucémica, con glucemia <200 mg/dL, especialmente con hiperemesis.",
@@ -5798,7 +5810,7 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Endocrinología · Diabetes mellitus tipo 2: tratamiento en enfermedad renal crónica",
       "difficulty": "residencia",
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "vignette": "Una mujer de 63 años con diabetes mellitus tipo 2 tiene una tasa de filtración glomerular estimada de 45 mL/min/1.73 m² y albuminuria. <span class='hy'>Su HbA1c actual está dentro de la meta individualizada</span>. ¿Cuál es la conducta recomendada sobre el tratamiento farmacológico para la glucosa?",
       "options": [
         "Debe incluirse un iSGLT2 o un GLP-1RA con beneficio demostrado, sin importar la cifra de HbA1c",
@@ -5812,15 +5824,11 @@ MP_CONTENIDO.agregar({
       "trap": "Pensar que una HbA1c en meta significa que no hace falta ajustar el tratamiento: el beneficio cardiorrenal de estos fármacos en la ERC es independiente del control glucémico.",
       "cita": [
         {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.10",
-          "texto": "...an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit in this population should be used... for both glycemic management and for slowing progression of CKD and reduction in cardiovascular events."
-        },
-        {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Glucose-Lowering Therapy for People With Cardiovascular Disease or Risk Factors",
-          "texto": "an SGLT2 inhibitor and/or GLP-1 RA with demonstrated cardiovascular benefit... is recommended independent of A1C, with or without metformin use."
+          "donde": "ADA Standards of Care in Diabetes—2027, sección 9, recomendación 9.10",
+          "texto": "an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit in this population should be used for both glycemic management and for slowing progression of CKD and reduction in cardiovascular events (irrespective of A1C)"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-26",
       "porOpcion": [
         "Correcta: en la ERC, el iSGLT2 o el GLP-1RA con beneficio demostrado se usan independientemente de la cifra de HbA1c, por su beneficio cardiorrenal.",
         "No: el beneficio cardiorrenal de estos fármacos en la ERC es independiente de que la HbA1c ya esté en la meta.",
@@ -10624,6 +10632,445 @@ MP_CONTENIDO.agregar({
   "No: riesgo de rebote con clonidina.",
   "No: riesgo de rebote con betabloqueador."
  ]
+},
+{
+ "id": "mi-c301",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Enfermedad de Crohn: biopsia sin granulomas",
+ "difficulty": "residencia",
+ "src": "nrdp_crohn26",
+ "vignette": "Hombre de 24 años con diarrea de 5 meses, dolor en fosa iliaca derecha y pérdida de 7 kg. La ileocolonoscopia muestra úlceras profundas en el íleon terminal y en el colon derecho, <span class='hy'>separadas por mucosa normal</span>. La biopsia informa inflamación crónica focal, <span class='hy'>sin granulomas</span>. El estudio de infecciones es negativo. ¿Cómo interpretas la biopsia?",
+ "options": [
+  "Descarta Crohn; orienta a colitis ulcerativa",
+  "Obliga a repetirla hasta hallar granulomas",
+  "No descarta Crohn; el conjunto lo apoya",
+  "Confirma una colitis microscópica"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los granulomas no caseificantes apoyan mucho el diagnóstico, pero aparecen en una minoría de los pacientes. Una histología no diagnóstica no excluye la enfermedad de Crohn: se integra con la clínica, la endoscopia y la imagen.",
+ "pearl": "Crohn sin granulomas es lo más frecuente, no la excepción.",
+ "trap": "Exigir granulomas para hacer el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, evaluación endoscópica e histológica",
+   "texto": "non-diagnostic histology does not exclude CD"
+  },
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, evaluación endoscópica e histológica",
+   "texto": "Non-caseating granulomas, although identified in only a minority of patients, are highly supportive of the diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la colitis ulcerativa da inflamación continua, no lesiones salteadas en íleon y colon derecho.",
+  "No: solo una minoría los tiene; el diagnóstico no depende de ellos.",
+  "Correcta: lesiones salteadas, compromiso ileal e inflamación focal apoyan Crohn.",
+  "No: en la colitis microscópica la mucosa se ve normal y no hay úlceras."
+ ]
+},
+{
+ "id": "mi-c302",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad de Crohn: cápsula endoscópica",
+ "difficulty": "dificil",
+ "src": "nrdp_crohn26",
+ "vignette": "Mujer de 31 años con enfermedad de Crohn recién diagnosticada. Se quiere evaluar el intestino delgado proximal con cápsula endoscópica. Refiere <span class='hy'>distensión y cólicos después de comer</span>, que hacen sospechar una estenosis. ¿Qué se hace antes de darle la cápsula?",
+ "options": [
+  "Preparación intestinal y dosis de procinético",
+  "Ciclo corto de esteroide para desinflamar",
+  "Radiografía simple de abdomen en ayunas",
+  "Prueba con cápsula de permeabilidad"
+ ],
+ "correct": 3,
+ "whyCorrect": "La cápsula endoscópica es muy sensible para la enfermedad del intestino delgado proximal, pero puede quedar retenida en una estenosis. Si se sospecha una, primero se evalúa la permeabilidad con la cápsula diseñada para eso.",
+ "pearl": "Sospecha de estenosis: cápsula de permeabilidad antes de la endoscópica.",
+ "trap": "Dar la cápsula endoscópica directamente en un paciente con síntomas obstructivos.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, evaluación endoscópica e histológica",
+   "texto": "Capsule endoscopy is particularly sensitive for proximal small bowel disease but should be preceded by patency capsule assessment when stenosis is suspected because of the risk of capsule retention."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no evita la retención en una estenosis.",
+  "No: no comprueba que la cápsula vaya a pasar.",
+  "No: una radiografía simple no descarta la estenosis.",
+  "Correcta: comprueba el paso antes de usar la cápsula endoscópica."
+ ]
+},
+{
+ "id": "mi-c303",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Enfermedad de Crohn: calprotectina fecal elevada",
+ "difficulty": "residencia",
+ "src": "nrdp_crohn26",
+ "vignette": "Mujer de 38 años con diarrea y dolor abdominal de 6 semanas. Toma <span class='hy'>naproxeno a diario</span> por lumbalgia. La <span class='hy'>calprotectina fecal está elevada</span>. ¿Cuál es la mejor interpretación de este resultado?",
+ "options": [
+  "Confirma enfermedad inflamatoria intestinal",
+  "Descarta que los antiinflamatorios sean la causa",
+  "Es propia del síndrome de intestino irritable",
+  "Indica inflamación intestinal, sin precisar la causa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La calprotectina es sensible para detectar inflamación intestinal, pero su especificidad es limitada. También sube con gastroenteritis infecciosa, enteropatía por antiinflamatorios, neoplasia colorrectal y enfermedad diverticular.",
+ "pearl": "Calprotectina alta dice «hay inflamación», no «es Crohn».",
+ "trap": "Diagnosticar enfermedad inflamatoria intestinal solo por la calprotectina.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, evaluación bioquímica",
+   "texto": "its specificity is limited, as elevated levels can also occur in other inflammatory conditions, including infectious gastroenteritis, NSAID-associated enteropathy, colorectal neoplasia and diverticular disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su especificidad es limitada; faltan ileocolonoscopia e histología.",
+  "No: la enteropatía por antiinflamatorios también la eleva.",
+  "No: en el intestino irritable suele ser normal; sirve para diferenciarlos.",
+  "Correcta: es sensible, pero poco específica."
+ ]
+},
+{
+ "id": "mi-c304",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad de Crohn: inducción en enfermedad ileal leve",
+ "difficulty": "residencia",
+ "src": "nrdp_crohn26",
+ "vignette": "Hombre de 29 años con enfermedad de Crohn <span class='hy'>limitada al íleon terminal, de actividad leve a moderada</span>, sin estenosis, fístulas ni compromiso perianal. ¿Qué opción es eficaz para inducir la remisión, con pocos efectos sistémicos?",
+ "options": [
+  "Mesalazina oral",
+  "Azatioprina sola",
+  "Budesonida oral",
+  "Metotrexato oral"
+ ],
+ "correct": 2,
+ "whyCorrect": "La budesonida es un esteroide de acción local, eficaz para inducir la remisión en la enfermedad ileal o del colon derecho de actividad leve a moderada. No se recomienda para mantenimiento.",
+ "pearl": "Crohn ileal leve a moderado: budesonida para inducir, no para mantener.",
+ "trap": "Usar mesalazina en Crohn por analogía con la colitis ulcerativa.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, corticosteroides e inmunomoduladores",
+   "texto": "is effective for induction in mildly to moderately active ileal or right-sided CD, and can achieve mucosal healing in a proportion of patients, with few systemic adverse effects, but is not recommended for maintenance of remission"
+  },
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, tratamiento farmacológico",
+   "texto": "5-Aminosalicylates are not recommended because they lack efficacy in CD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los aminosalicilatos no se recomiendan en Crohn por falta de eficacia.",
+  "No: las tiopurinas son lentas y sirven para mantener, no para inducir.",
+  "Correcta: acción local, con pocos efectos sistémicos.",
+  "No: por vía oral no ha mostrado una eficacia comparable a la parenteral."
+ ]
+},
+{
+ "id": "mi-c305",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad de Crohn: uso repetido de esteroides",
+ "difficulty": "residencia",
+ "src": "nrdp_crohn26",
+ "vignette": "Mujer de 34 años con enfermedad de Crohn ileocolónica. Responde a la prednisona, pero ha necesitado <span class='hy'>tres ciclos en un año</span> porque recae al suspenderla. No tiene infección ni complicaciones. ¿Qué conducta sigue?",
+ "options": [
+  "Prednisona a dosis baja de forma indefinida",
+  "Cuarto ciclo, con un descenso más lento",
+  "Cambiar la prednisona por mesalazina oral",
+  "Iniciar una terapia ahorradora de esteroides"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los esteroides inducen la remisión con rapidez, pero no sirven para mantenerla: no dan un beneficio sostenido y su toxicidad se acumula. Necesitarlos de forma repetida obliga a iniciar o escalar una terapia ahorradora.",
+ "pearl": "Esteroide repetido en Crohn = falta terapia de mantenimiento.",
+ "trap": "Alargar los esteroides porque la paciente responde a ellos.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, corticosteroides e inmunomoduladores",
+   "texto": "they are not appropriate for maintenance therapy owing to lack of sustained benefit and cumulative toxic effects"
+  },
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, corticosteroides e inmunomoduladores",
+   "texto": "Systemic corticosteroids should be limited to short courses, and recurrent use should prompt initiation or escalation of steroid-sparing therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mantienen la remisión y acumulan toxicidad.",
+  "No: repite la estrategia que ya falló tres veces.",
+  "No: los aminosalicilatos no son eficaces en Crohn.",
+  "Correcta: es lo indicado ante el uso recurrente."
+ ]
+},
+{
+ "id": "mi-c306",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Enfermedad de Crohn: factor modificable de mal curso",
+ "difficulty": "basica",
+ "src": "nrdp_crohn26",
+ "vignette": "Hombre de 27 años con enfermedad de Crohn. Fuma 10 cigarrillos al día, tiene inicio temprano de la enfermedad y compromiso ileal. Pregunta qué puede cambiar él para reducir <span class='hy'>recaídas, hospitalizaciones y cirugías</span>. ¿Cuál es el factor modificable mejor establecido?",
+ "options": [
+  "El consumo de lácteos",
+  "El tabaquismo",
+  "El ejercicio intenso",
+  "El consumo de café"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tabaquismo es el factor de riesgo modificable mejor establecido de un curso adverso. Dejar de fumar de forma sostenida se asocia con desenlaces cercanos a los de quienes no han fumado.",
+ "pearl": "Crohn y tabaco: dejar de fumar es parte del tratamiento.",
+ "trap": "Centrar la consejería en la dieta y dejar de lado el tabaco.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, estilo de vida",
+   "texto": "Smoking is the most consistently established modifiable risk factor for an adverse disease course and is associated with increased risks of relapse, hospitalization and surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es el factor modificable mejor establecido.",
+  "Correcta: se asocia con recaída, hospitalización y cirugía.",
+  "No: no es el factor modificable mejor establecido.",
+  "No: no es el factor modificable mejor establecido."
+ ]
+},
+{
+ "id": "mi-c307",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad de Crohn: absceso intraabdominal",
+ "difficulty": "residencia",
+ "src": "nrdp_crohn26",
+ "vignette": "Hombre de 36 años con enfermedad de Crohn ileal. Tiene fiebre y dolor en fosa iliaca derecha. La tomografía muestra un <span class='hy'>absceso de 5 cm accesible por vía percutánea</span>, sin perforación libre. Está hemodinámicamente estable. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Resección ileocecal urgente",
+  "Infliximab en dosis de inducción",
+  "Antibiótico y drenaje guiado por imagen",
+  "Esteroide intravenoso y reposo intestinal"
+ ],
+ "correct": 2,
+ "whyCorrect": "El absceso intraabdominal exige controlar pronto la sepsis con antibiótico y, si es posible, drenaje percutáneo guiado por imagen. Después se optimizan la nutrición y el tratamiento, y la resección, si hace falta, se programa.",
+ "pearl": "Absceso en Crohn: drenar primero; operar después y programado.",
+ "trap": "Aumentar la inmunosupresión con un absceso sin drenar.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, tratamiento quirúrgico",
+   "texto": "Intra-abdominal abscesses require prompt control of sepsis with antibiotics and, where feasible, image-guided percutaneous drainage"
+  },
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, tratamiento quirúrgico",
+   "texto": "persistent sepsis, failure of drainage or medically refractory disease should prompt surgical intervention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para sepsis persistente o falla del drenaje.",
+  "No: primero se controla la infección.",
+  "Correcta: controla la sepsis y permite diferir la cirugía.",
+  "No: el esteroide no trata el absceso y la infección sigue sin controlar."
+ ]
+},
+{
+ "id": "mi-c308",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Enfermedad de Crohn: control después de la resección",
+ "difficulty": "dificil",
+ "src": "nrdp_crohn26",
+ "vignette": "Mujer de 40 años, asintomática después de una <span class='hy'>resección ileocecal</span> por enfermedad de Crohn estenosante. ¿Aproximadamente a qué tiempo de la cirugía se programa la ileocolonoscopia para buscar recurrencia?",
+ "options": [
+  "1 mes",
+  "3 meses",
+  "6 meses",
+  "24 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "La recurrencia después de la resección ileocecal es frecuente si no hay profilaxis, y se vigila de cerca con ileocolonoscopia alrededor de los 6 meses, aunque no haya síntomas.",
+ "pearl": "Crohn operado: ileocolonoscopia cerca de los 6 meses.",
+ "trap": "Esperar a que aparezcan síntomas para buscar la recurrencia.",
+ "cita": [
+  {
+   "donde": "Honap S et al., Nat Rev Dis Primers 2026;12:88, recurrencia posoperatoria",
+   "texto": "recurrence following ileocaecal resection for CD is common and should be anticipated in long-term management via tight monitoring, including ileocolonoscopy at around 6 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es antes del momento recomendado.",
+  "No: es antes del momento recomendado.",
+  "Correcta: alrededor de los 6 meses.",
+  "No: es tarde; en series históricas la mayoría tenía recurrencia endoscópica en el primer año."
+ ]
+},
+{
+ "id": "mi-c309",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: cuándo biopsiar",
+ "difficulty": "residencia",
+ "src": "nrdp_nl25",
+ "vignette": "Mujer de 26 años con lupus eritematoso sistémico. Tiene proteinuria de <span class='hy'>0,9 g en 24 horas, confirmada en dos muestras</span>, y hematíes dismórficos en el sedimento. La creatinina y la presión arterial son normales. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir el uroanálisis en seis meses",
+  "Iniciar enalapril y observar un año",
+  "Ciclofosfamida empírica en dosis alta",
+  "Biopsia renal para definir la clase"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia se recomienda con proteinuria persistente, sobre todo si supera 0,5 g en 24 horas o hay sedimento activo. Confirma el diagnóstico, define la clase y guía el tratamiento. No hay que esperar a que suba la creatinina.",
+ "pearl": "Lupus con proteinuria persistente > 0,5 g/día: biopsia, aunque la creatinina sea normal.",
+ "trap": "Esperar a que se deteriore la función renal para biopsiar.",
+ "cita": [
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, biopsia renal",
+   "texto": "A kidney biopsy is recommended in patients with persistent proteinuria, especially when levels exceed 0.5 g/24 h and/or when accompanied by other elements of activity in the urinary sediment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya hay proteinuria persistente y sedimento activo.",
+  "No: puede acompañar, pero retrasa el diagnóstico de la clase.",
+  "No: el tratamiento se define con la histología.",
+  "Correcta: confirma, clasifica y guía el tratamiento."
+ ]
+},
+{
+ "id": "mi-c310",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Nefritis lúpica: clase según los depósitos",
+ "difficulty": "dificil",
+ "src": "nrdp_nl25",
+ "vignette": "Mujer de 32 años con lupus y edema. Proteinuria de 4 g en 24 horas, creatinina normal. La biopsia muestra <span class='hy'>depósitos inmunes subepiteliales granulares, continuos y globales</span>, sin proliferación endocapilar. ¿A qué clase corresponde?",
+ "options": [
+  "Clase II",
+  "Clase III",
+  "Clase IV",
+  "Clase V"
+ ],
+ "correct": 3,
+ "whyCorrect": "La clase V, o membranosa, se define por depósitos inmunes subepiteliales. Las clases III y IV tienen depósitos subendoteliales, con lesión focal o difusa; la II es mesangial.",
+ "pearl": "Subepitelial = V (membranosa). Subendotelial = III o IV (proliferativa).",
+ "trap": "Confundir depósito subepitelial con subendotelial.",
+ "cita": [
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, clasificación histológica",
+   "texto": "Class V is characterized by subepithelial immune deposits and can co-occur with class II, III or IV."
+  },
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, clasificación histológica",
+   "texto": "Class III or IV comprises focal or diffuse glomerulonephritis characterized by subendothelial immune deposits."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es mesangial: hipercelularidad o expansión de la matriz con depósitos mesangiales.",
+  "No: es focal, con depósitos subendoteliales.",
+  "No: es difusa, con depósitos subendoteliales.",
+  "Correcta: depósitos subepiteliales, patrón membranoso."
+ ]
+},
+{
+ "id": "mi-c311",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: tratamiento inicial de la clase IV",
+ "difficulty": "residencia",
+ "src": "nrdp_nl25",
+ "vignette": "Mujer de 28 años con lupus. La biopsia renal muestra <span class='hy'>glomerulonefritis difusa activa, clase IV</span>. Ya toma hidroxicloroquina, no está embarazada y no tiene infección. ¿Cuál de estos esquemas es adecuado como tratamiento inicial?",
+ "options": [
+  "Prednisona sola a dosis alta por seis meses",
+  "Enalapril y control de la presión, sin inmunosupresor",
+  "Glucocorticoide más micofenolato",
+  "Suspender la hidroxicloroquina e iniciar azatioprina"
+ ],
+ "correct": 2,
+ "whyCorrect": "En las clases III y IV, además del antimalárico, se combinan glucocorticoides con uno o dos inmunosupresores. La base es micofenolato o ciclofosfamida intravenosa; puede añadirse belimumab o un inhibidor de calcineurina.",
+ "pearl": "Clase III o IV: antimalárico + glucocorticoide + micofenolato o ciclofosfamida, con o sin un tercer agente.",
+ "trap": "Dejar el glucocorticoide como único inmunosupresor.",
+ "cita": [
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, tratamiento de las clases III y IV",
+   "texto": "To control autoimmunity and prevent recurrent LN episodes, one or two immunosuppressive agents are combined with glucocorticoids"
+  },
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, nuevos tratamientos",
+   "texto": "Belimumab, obinutuzumab or calcineurin inhibitors can be added to standard therapy with glucocorticoids and MMF/MPA or intravenous cyclophosphamide to increase the chance of achieving a complete kidney response"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta el inmunosupresor asociado, y hoy se buscan dosis menores de esteroide.",
+  "No: protege el riñón, pero no controla la inflamación activa.",
+  "Correcta: esquema de base, al que puede añadirse un tercer agente.",
+  "No: el antimalárico se mantiene."
+ ]
+},
+{
+ "id": "mi-c312",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: embarazo",
+ "difficulty": "dificil",
+ "src": "nrdp_nl25",
+ "vignette": "Mujer de 30 años con nefritis lúpica en remisión, tratada con <span class='hy'>micofenolato e hidroxicloroquina</span>. Consulta con embarazo de 6 semanas. No tiene síndrome antifosfolípido. ¿Qué ajuste corresponde?",
+ "options": [
+  "Suspender ambos y vigilar la proteinuria cada mes",
+  "Mantener micofenolato y suspender hidroxicloroquina",
+  "Cambiar micofenolato por azatioprina; seguir hidroxicloroquina",
+  "Cambiar micofenolato por metotrexato; seguir hidroxicloroquina"
+ ],
+ "correct": 2,
+ "whyCorrect": "El micofenolato, la ciclofosfamida, el metotrexato y la leflunomida se evitan en el embarazo. La azatioprina, el tacrolimus y la ciclosporina son compatibles. La hidroxicloroquina se continúa y se inicia ácido acetilsalicílico en dosis baja para ayudar a prevenir la preeclampsia.",
+ "pearl": "Embarazo con nefritis lúpica: fuera micofenolato, sigue hidroxicloroquina, más aspirina en dosis baja.",
+ "trap": "Suspender también la hidroxicloroquina por precaución.",
+ "cita": [
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, embarazo",
+   "texto": "pregnancy-compatible drugs, such as azathioprine, tacrolimus and ciclosporin, may be used"
+  },
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, embarazo",
+   "texto": "Cyclophosphamide, MMF/MPA, methotrexate and leflunomide should be avoided"
+  },
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, embarazo",
+   "texto": "is advised for all pregnancies in patients with LN and can help prevent preeclampsia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suspender la hidroxicloroquina quita un tratamiento que se aconseja continuar.",
+  "No: hace lo contrario: deja el teratógeno y quita el fármaco seguro.",
+  "Correcta: cambia a un fármaco compatible y conserva el antimalárico.",
+  "No: el metotrexato también se evita en el embarazo."
+ ]
+},
+{
+ "id": "mi-c313",
+ "tipo": "conducta",
+ "topic": "Nefrología · Nefritis lúpica: tamizaje en lupus sin síntomas renales",
+ "difficulty": "basica",
+ "src": "nrdp_nl25",
+ "vignette": "Mujer de 35 años con lupus de 9 años de evolución, <span class='hy'>en fase quiescente</span>. No tiene edema ni hipertensión, y su último uroanálisis fue normal. ¿Cómo se vigila el compromiso renal?",
+ "options": [
+  "Sin estudios mientras no tenga síntomas",
+  "Biopsia renal de protocolo cada dos años",
+  "Solo creatinina sérica una vez al año",
+  "Uroanálisis y presión arterial periódicos"
+ ],
+ "correct": 3,
+ "whyCorrect": "El compromiso renal suele ser asintomático y puede aparecer tarde. Por eso se hace tamizaje regular durante toda la enfermedad: presión arterial, uroanálisis y parámetros séricos, en general dos veces al año en fase quiescente y cada 1 a 3 meses si hay actividad.",
+ "pearl": "Lupus: orina periódica siempre, aunque la paciente se sienta bien.",
+ "trap": "Dejar de buscar nefritis porque ya pasaron los primeros años.",
+ "cita": [
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, diagnóstico",
+   "texto": "The frequently asymptomatic nature of kidney involvement in SLE justifies regular urine testing as a screening method for detecting urinary abnormalities throughout the entire disease course, as LN can also develop late during the course of SLE."
+  },
+  {
+   "donde": "Parodis I et al., Nat Rev Dis Primers 2025;11:69, tamizaje y prevención",
+   "texto": "typically conducted biannually during quiescent phases and every 1–3 months during active disease, includes evaluation of volume status, blood pressure, urinalysis and serum parameters"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la nefritis suele empezar sin síntomas.",
+  "No: la biopsia se indica por hallazgos, no como tamizaje en quien no tiene nefritis.",
+  "No: puede haber proteinuria con creatinina normal.",
+  "Correcta: es el tamizaje recomendado durante toda la enfermedad."
+ ]
 }
 ],
   "fichas": [
@@ -11429,14 +11876,14 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 3,
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "front": "Glucosa en ayunas diagnóstica de diabetes",
       "back": "≥ 126 mg/dL (confirmar en 2 ocasiones)",
       "estado": "pendiente"
     },
     {
       "id": 4,
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "front": "HbA1c diagnóstica de diabetes",
       "back": "≥ 6.5 %",
       "estado": "pendiente"
@@ -11508,7 +11955,7 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": 11,
-      "src": "ada_soc",
+      "src": "ada_soc27",
       "front": "Hipoglucemia en paciente consciente",
       "back": "15 g de carbohidrato oral, glucemia de control a los 15 min",
       "estado": "pendiente"
