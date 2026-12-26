@@ -897,8 +897,194 @@ MP_CONTENIDO.agregar({
         "No: el NNT mide beneficio (eventos evitados), no efectos adversos.",
         "Correcta: el mismo efecto relativo da menos beneficio absoluto cuando el riesgo basal es bajo."
       ]
-    }
-  ],
+    },
+{
+ "id": "sp-c26",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: riesgo relativo",
+ "difficulty": "basica",
+ "src": "ijerph_riesgo21",
+ "vignette": "Una cohorte sigue por 10 años a 200 trabajadores expuestos a sílice y a 300 no expuestos. Enferman <span class='hy'>30 expuestos y 15 no expuestos</span>. ¿Cuál es el riesgo relativo?",
+ "options": [
+  "0,33",
+  "2,0",
+  "3,0",
+  "3,4"
+ ],
+ "correct": 2,
+ "whyCorrect": "Riesgo en expuestos: 30/200 = 0,15. Riesgo en no expuestos: 15/300 = 0,05. Riesgo relativo: 0,15/0,05 = 3. Los expuestos tienen el triple de riesgo.",
+ "pearl": "El denominador del riesgo son todos los del grupo. En el odds son solo los que no enfermaron.",
+ "trap": "Dividir los casos (30/15 = 2) sin tener en cuenta el tamaño de cada grupo.",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 3.2",
+   "texto": "Relative risk and odds ratios are simply the risk or odds, respectively, of an outcome in one group divided by the risk or odds of the outcome in another other group"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: invierte la razón (no expuestos sobre expuestos).",
+  "No: divide los casos sin usar los denominadores.",
+  "Correcta: 0,15 dividido por 0,05.",
+  "No: es el odds ratio: (30/170) ÷ (15/285)."
+ ]
+},
+{
+ "id": "sp-c27",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: odds ratio en casos y controles",
+ "difficulty": "residencia",
+ "src": "ijerph_riesgo21",
+ "vignette": "En un estudio de casos y controles sobre cáncer de vejiga, <span class='hy'>60 de 100 casos y 60 de 200 controles</span> habían fumado. ¿Cuál es el odds ratio?",
+ "options": [
+  "0,3",
+  "1,0",
+  "2,0",
+  "3,5"
+ ],
+ "correct": 3,
+ "whyCorrect": "Odds de exposición en casos: 60/40 = 1,5. En controles: 60/140 = 0,43. Odds ratio: 1,5/0,43 = 3,5. También se obtiene con el producto cruzado: (60 × 140)/(60 × 40).",
+ "pearl": "En casos y controles no se calcula riesgo relativo, porque el investigador fija cuántos casos y controles hay.",
+ "trap": "Dividir las proporciones de expuestos (60 % ÷ 30 % = 2).",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 3.2",
+   "texto": "odds ratios can still be readily applied to case-control studies, and are used to denote the odds of exposure among cases versus controls"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: invierte la razón.",
+  "No: compara los números absolutos de expuestos (60 y 60).",
+  "No: divide proporciones, no odds.",
+  "Correcta: (60 × 140) ÷ (60 × 40)."
+ ]
+},
+{
+ "id": "sp-c28",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: odds ratio con desenlace frecuente",
+ "difficulty": "avanzada",
+ "src": "ijerph_riesgo21",
+ "vignette": "En un ensayo clínico mejora <span class='hy'>el 60 % con el fármaco y el 40 % con placebo</span>. El artículo informa un <span class='hy'>odds ratio de 2,25</span> y concluye que el fármaco «multiplica por 2,25 la probabilidad de mejorar». ¿Cuál es el error?",
+ "options": [
+  "El odds ratio no se puede calcular en un ensayo",
+  "El riesgo relativo real es mayor de 2,25",
+  "El odds ratio correcto es 1,5",
+  "El odds ratio exagera el efecto y el riesgo relativo es 1,5"
+ ],
+ "correct": 3,
+ "whyCorrect": "El riesgo relativo es 60/40 = 1,5. El odds ratio es (60/40) ÷ (40/60) = 2,25. Cuando el desenlace es frecuente, el odds ratio se aleja del riesgo relativo y exagera el efecto si se lee como riesgo.",
+ "pearl": "Si el desenlace es raro, ambos valores se parecen.",
+ "trap": "Leer el odds ratio como si fuera riesgo relativo.",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 4",
+   "texto": "Odds ratios will always ‘overstate’ the magnitude of an effect (i.e., odds ratios will be smaller than relative risk for risk ratios less than 1 and larger than relative risk for risk ratios greater than 1)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se puede calcular, aunque se prefiere el riesgo relativo.",
+  "No: el odds ratio queda más lejos de 1 que el riesgo relativo.",
+  "No: 1,5 es el riesgo relativo; el odds ratio está bien calculado.",
+  "Correcta: el desenlace es frecuente y las medidas divergen."
+ ]
+},
+{
+ "id": "sp-c29",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: incidencia acumulada",
+ "difficulty": "residencia",
+ "src": "ijerph_riesgo21",
+ "vignette": "Se examina a 1.000 personas y <span class='hy'>200 ya tienen hipertensión</span>. A los 5 años, sin pérdidas, aparecen <span class='hy'>40 casos nuevos</span>. ¿Cuál es la incidencia acumulada a 5 años?",
+ "options": [
+  "4 %",
+  "5 %",
+  "20 %",
+  "24 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "El denominador son las personas en riesgo al inicio: 1.000 − 200 = 800. La incidencia acumulada es 40/800 = 5 %.",
+ "pearl": "La prevalencia sí usa a toda la población: 20 % al inicio y 24 % al final, si nadie muere ni se cura.",
+ "trap": "Incluir en el denominador a quienes ya estaban enfermos.",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 4",
+   "texto": "the denominator for prevalence is equal to the total number of subjects in a study population, whereas the denominator for incidence includes only at-risk subjects"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: usa a los 1.000 e incluye a los ya enfermos.",
+  "Correcta: 40 casos nuevos entre 800 en riesgo.",
+  "No: es la prevalencia inicial.",
+  "No: es la prevalencia final."
+ ]
+},
+{
+ "id": "sp-c30",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: odds y riesgo",
+ "difficulty": "residencia",
+ "src": "ijerph_riesgo21",
+ "vignette": "Un informe dice que el <span class='hy'>odds de infección en una sala es de 0,25</span>. ¿Cuál es el riesgo de infección?",
+ "options": [
+  "0,20",
+  "0,25",
+  "0,75",
+  "0,80"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un odds de 0,25 significa 1 infectado por cada 4 no infectados. El riesgo es 1 de 5, es decir, 0,20. Fórmula: odds ÷ (1 + odds).",
+ "pearl": "El odds siempre es mayor que el riesgo correspondiente. La diferencia crece cuando el evento es frecuente.",
+ "trap": "Tratar odds y riesgo como sinónimos.",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 4",
+   "texto": "Risk is the probability that an outcome will occur, expressed as the number of positive outcomes divided by the total number of outcomes, and odds denotes the probability that an event will occur divided by the probability that an event will not occur"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: 0,25 ÷ 1,25.",
+  "No: toma el odds como si fuera riesgo.",
+  "No: es 1 menos el odds, que no tiene significado aquí.",
+  "No: es la probabilidad de no infectarse."
+ ]
+},
+{
+ "id": "sp-c31",
+ "tipo": "datos",
+ "topic": "Epidemiología · Medidas de asociación: interpretar un riesgo relativo mayor de 1",
+ "difficulty": "residencia",
+ "src": "ijerph_riesgo21",
+ "vignette": "Una cohorte informa un <span class='hy'>riesgo relativo de 2,4</span> de fractura con un medicamento frente a no usarlo. ¿Cuál frase lo interpreta bien?",
+ "options": [
+  "El riesgo aumenta un 240 %",
+  "El 24 % de los expuestos se fractura",
+  "El riesgo aumenta un 140 %",
+  "El riesgo absoluto aumenta 2,4 puntos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El aumento relativo es (2,4 − 1) × 100 = 140 %. Los expuestos tienen 2,4 veces el riesgo de los no expuestos.",
+ "pearl": "El riesgo relativo no dice cuántas personas se fracturan. Para eso hace falta el riesgo basal o la diferencia de riesgos.",
+ "trap": "Decir que aumenta un 240 %: eso correspondería a un riesgo relativo de 3,4.",
+ "cita": [
+  {
+   "donde": "Monaghan, IJERPH 2021;18:5669, sección 3.2",
+   "texto": "For scenarios where the relative risk is greater than 1, the percent relative effect, or relative risk increase, is equal to ((relative risk − 1) × 100)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: olvida restar 1.",
+  "No: el riesgo relativo no informa el riesgo de cada grupo.",
+  "Correcta: 2,4 menos 1, por 100.",
+  "No: es una medida relativa, no una diferencia absoluta."
+ ]
+}
+],
   "fichas": [
     {
       "id": "sp-f01",
