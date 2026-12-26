@@ -4,6 +4,11 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"rr_fpi25", t:"Diagnosis of early idiopathic pulmonary fibrosis: current status and future perspective", r:"Respiratory Research, 2025", y:2025, k:"review", u:"https://doi.org/10.1186/s12931-025-03270-1"},
+  {id:"acr_epi23", t:"2023 ACR/CHEST Guideline for the Treatment of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases", r:"Arthritis & Rheumatology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1002/art.42861"},
+  {id:"bsr_ssc24", t:"The 2024 British Society for Rheumatology guideline for management of systemic sclerosis", r:"Rheumatology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1093/rheumatology/keae394"},
+  {id:"nejm_fibro26", t:"Fibromyalgia", r:"New England Journal of Medicine, 2026", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2411656"},
+  {id:"nrdp_oa25", t:"Osteoarthritis", r:"Nature Reviews Disease Primers, 2025", y:2025, k:"review", u:"https://doi.org/10.1038/s41572-025-00594-6"},
   {id:"med_hipok22", t:"Hypokalemia in Diabetes Mellitus Setting", r:"Medicina (Kaunas), 2022", y:2022, k:"review", u:"https://doi.org/10.3390/medicina58030431"},
   {id:"lhiv_histo26", t:"Histoplasmosis: a missing piece in the global efforts to end HIV deaths", r:"The Lancet HIV, 2026", y:2026, k:"review", u:"https://doi.org/10.1016/S2352-3018(26)00006-8"},
   {id:"ijem_atr26", t:"Approach to Renal Tubular Acidosis – A Review", r:"Indian Journal of Endocrinology and Metabolism, 2026", y:2026, k:"review", u:"https://doi.org/10.4103/ijem.ijem_774_25"},

@@ -28757,6 +28757,688 @@ MP_CONTENIDO.agregar({
   "No: el bicarbonato simultáneo anula parte de la reposición.",
   "No: la alcalosis también baja el potasio."
  ]
+},
+{
+ "id": "mi-c876",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artrosis: dolor de rodilla mecánico",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 63 años con obesidad. Tiene dolor en la rodilla derecha al subir escaleras desde hace 2 años y <span class='hy'>rigidez matutina de 15 minutos</span>. Hay crépito y dolor en la línea articular, sin calor. ¿Qué necesitas para hacer el diagnóstico?",
+ "options": [
+  "Radiografía de rodilla con apoyo",
+  "Los datos clínicos que ya tienes",
+  "Resonancia magnética de la rodilla",
+  "Factor reumatoide y anti-CCP"
+ ],
+ "correct": 1,
+ "whyCorrect": "El diagnóstico de artrosis es clínico. La imagen se reserva para una presentación atípica o si se sospecha otra enfermedad.",
+ "pearl": "La rigidez de la artrosis de rodilla suele durar menos de 30 minutos; la de la artritis reumatoide, más.",
+ "trap": "Pedir una radiografía de rutina: los síntomas pueden aparecer años antes de los cambios.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Diagnóstico",
+   "texto": "the diagnosis can be made based on the clinical symptoms and signs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la imagen de elección cuando hay duda, que aquí no existe.",
+  "Correcta: el cuadro es típico y no hay signos de alarma.",
+  "No: es de segunda línea cuando persiste la incertidumbre.",
+  "No: no hay sinovitis ni rigidez prolongada."
+ ]
+},
+{
+ "id": "mi-c877",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artrosis: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Hombre de 66 años con artrosis de rodilla e índice de masa corporal de 33. Le molesta para caminar y <span class='hy'>aún no ha recibido ningún tratamiento</span>. ¿Con qué empiezas?",
+ "options": [
+  "Glucosamina con condroitina por 6 meses",
+  "Infiltración de corticoide",
+  "Acetaminofén en horario fijo",
+  "Ejercicio, educación y bajar de peso"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento central es educación, ejercicio y pérdida de peso. Los medicamentos se agregan si no bastan.",
+ "pearl": "Para que el ejercicio funcione se requieren unas 12 sesiones, dos por semana.",
+ "trap": "Limitarse a formular un analgésico.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Manejo",
+   "texto": "International consensus on first-line treatments for patients with knee and hip OA includes patient education, exercises and lifestyle changes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no ha mostrado beneficio clínico relevante.",
+  "No: es de segunda línea y de efecto corto.",
+  "No: su eficacia es limitada.",
+  "Correcta: es la primera línea en rodilla y cadera."
+ ]
+},
+{
+ "id": "mi-c878",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artrosis: analgesia con riesgo cardiovascular",
+ "difficulty": "dificil",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 72 años con artrosis de rodilla, hipertensión y <span class='hy'>antecedente de úlcera gástrica</span>. Hace ejercicio desde hace 4 meses y sigue con dolor. ¿Qué analgésico eliges?",
+ "options": [
+  "Antiinflamatorio tópico",
+  "Antiinflamatorio oral diario",
+  "Tramadol",
+  "Colchicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antiinflamatorio tópico alivia de forma similar al oral y es más seguro, lo que pesa en una persona mayor con úlcera e hipertensión.",
+ "pearl": "Si se usa la vía oral, se da la menor dosis por el menor tiempo.",
+ "trap": "Pasar directo al opioide por temor al antiinflamatorio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Intervenciones farmacológicas",
+   "texto": "of a similar magnitude to oral NSAIDs and had a better safety profile"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: igual alivio con menos efectos sistémicos.",
+  "No: aumenta el riesgo de sangrado y la presión.",
+  "No: solo tiene recomendación condicional y más efectos adversos.",
+  "No: no ha mostrado beneficio en artrosis."
+ ]
+},
+{
+ "id": "mi-c879",
+ "tipo": "datos",
+ "topic": "Reumatología · Artrosis: infiltración articular",
+ "difficulty": "avanzada",
+ "src": "nrdp_oa25",
+ "vignette": "Hombre de 69 años con artrosis de rodilla y dolor pese a ejercicio y antiinflamatorio. Le propones un <span class='hy'>corticoide intraarticular</span> y pregunta cuánto le va a durar. ¿Qué le dices?",
+ "options": [
+  "Hasta 6 días",
+  "Hasta 6 semanas",
+  "Hasta 6 meses",
+  "Hasta 2 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticoide intraarticular mejora el dolor y la función hasta por 6 semanas. Es útil para un brote, no como plan a largo plazo.",
+ "pearl": "Las infiltraciones cada 12 semanas por 2 años se asociaron a pérdida de volumen de cartílago.",
+ "trap": "Repetirlo de forma indefinida.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Intervenciones farmacológicas",
+   "texto": "caused functional improvement for up to 6 weeks compared with intra-articular saline"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el efecto dura más.",
+  "Correcta: es el beneficio demostrado frente a solución salina.",
+  "No: no se ha demostrado un efecto tan largo.",
+  "No: ese plazo se estudió para ver el cartílago."
+ ]
+},
+{
+ "id": "mi-c880",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artrosis: artrosis de manos",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 59 años con aumento de volumen <span class='hy'>duro en las interfalángicas distales</span> de varios dedos. La rigidez dura 10 minutos. No hay compromiso de muñecas ni de metacarpofalángicas. ¿Qué diagnóstico haces?",
+ "options": [
+  "Artritis reumatoide seronegativa",
+  "Artritis psoriásica",
+  "Artrosis nodal de manos",
+  "Gota tofácea"
+ ],
+ "correct": 2,
+ "whyCorrect": "El crecimiento óseo de las interfalángicas distales son los nódulos de Heberden. En las proximales se llaman nódulos de Bouchard.",
+ "pearl": "La artritis reumatoide respeta las interfalángicas distales.",
+ "trap": "Pedir un perfil reumatológico completo ante un cuadro típico.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Examen físico",
+   "texto": "observable as bony swellings at finger joints"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: compromete muñecas y metacarpofalángicas, con rigidez prolongada.",
+  "No: el aumento sería blando, con cambios en uñas o piel.",
+  "Correcta: los nódulos de Heberden son muy específicos.",
+  "No: los tofos no se limitan a este patrón."
+ ]
+},
+{
+ "id": "mi-c881",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fibromialgia: criterios diagnósticos",
+ "difficulty": "residencia",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 41 años con dolor en cuello, espalda, brazos y piernas desde hace 3 años. Duerme mal, está fatigada y olvida cosas. Examen sin sinovitis; <span class='hy'>PCR, TSH y hemograma normales</span>. ¿Qué diagnóstico haces?",
+ "options": [
+  "Polimialgia reumática",
+  "Fibromialgia",
+  "Miopatía inflamatoria",
+  "Espondiloartritis axial"
+ ],
+ "correct": 1,
+ "whyCorrect": "Dolor en al menos cuatro de cinco regiones, junto con fatiga, sueño no reparador y fallas cognitivas, define la fibromialgia.",
+ "pearl": "Los puntos dolorosos ya no se exigen.",
+ "trap": "Seguir pidiendo exámenes: los de tamizaje son PCR, VSG, TSH, hemograma y pruebas hepáticas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Criterios ACR",
+   "texto": "pain is indicated in at least four of five regions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aparece después de los 50 años y eleva los reactantes.",
+  "Correcta: dolor generalizado con síntomas centrales.",
+  "No: causa debilidad y eleva las enzimas musculares.",
+  "No: da dolor lumbar inflamatorio."
+ ]
+},
+{
+ "id": "mi-c882",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fibromialgia: con otra enfermedad reumática",
+ "difficulty": "dificil",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 52 años con artritis reumatoide en remisión. Sigue con dolor en todo el cuerpo, sueño no reparador y <span class='hy'>molestia con la luz y los olores</span>. No tiene articulaciones inflamadas. ¿Cómo interpretas el cuadro?",
+ "options": [
+  "Actividad subclínica: escalar el biológico",
+  "No puede ser fibromialgia si tiene artritis",
+  "Neuropatía de fibras finas: biopsia de piel",
+  "Fibromialgia asociada a la artritis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La fibromialgia no es un diagnóstico de exclusión: se diagnostica aunque exista otra enfermedad.",
+ "pearl": "El estímulo doloroso repetido sensibiliza el sistema nervioso central.",
+ "trap": "Escalar la inmunosupresión por un dolor que no es inflamatorio.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Diagnóstico",
+   "texto": "fibromyalgia is not a diagnosis of exclusion and should be diagnosed irrespective of other diagnoses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay signos de inflamación.",
+  "No: con frecuencia coexisten.",
+  "No: es un hallazgo inespecífico que no cambia el manejo.",
+  "Correcta: explica el dolor con sensibilidad a estímulos."
+ ]
+},
+{
+ "id": "mi-c883",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: primera línea de manejo",
+ "difficulty": "residencia",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 38 años con diagnóstico reciente de fibromialgia. Pregunta <span class='hy'>cuál es la medida más eficaz</span> para sentirse mejor. ¿Qué le recomiendas?",
+ "options": [
+  "Reposo en los días de dolor",
+  "Naproxeno dos veces al día",
+  "Actividad física gradual",
+  "Tramadol según el dolor"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las medidas no farmacológicas son las más eficaces. El ejercicio tuvo un efecto grande sobre el dolor.",
+ "pearl": "Se empieza con poca intensidad y se avanza despacio, porque el exceso empeora los síntomas.",
+ "trap": "Empezar por un medicamento y olvidar la educación y el ejercicio.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Puntos clave",
+   "texto": "are the most effective treatments"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el reposo prolongado perpetúa el dolor.",
+  "No: los antiinflamatorios no ayudan en la fibromialgia.",
+  "Correcta: se acompaña de educación y mejor sueño.",
+  "No: los opioides deben evitarse."
+ ]
+},
+{
+ "id": "mi-c884",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: medicamento con insomnio",
+ "difficulty": "dificil",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 45 años con fibromialgia. Hace yoga y terapia cognitivo-conductual, pero <span class='hy'>persisten el insomnio y el dolor</span>. No toma medicamentos. ¿Qué agregas primero?",
+ "options": [
+  "Amitriptilina en dosis baja de noche",
+  "Oxicodona de liberación prolongada",
+  "Prednisona en ciclo corto de dos semanas",
+  "Citalopram en la mañana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un tricíclico nocturno en dosis baja mejora el sueño y la fatiga. Se sube despacio según la respuesta.",
+ "pearl": "Alternativas: duloxetina, milnaciprán o pregabalina.",
+ "trap": "Usar un inhibidor selectivo de serotonina: su efecto en el dolor es menor que el de los duales.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Tratamiento farmacológico",
+   "texto": "Tricyclic drugs can be of benefit, especially if a single dose is given a few hours before bedtime"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: trata el sueño y el dolor.",
+  "No: los opioides pueden empeorar el dolor y aumentan la mortalidad.",
+  "No: no es una enfermedad inflamatoria.",
+  "No: es menos eficaz por su escasa acción noradrenérgica."
+ ]
+},
+{
+ "id": "mi-c885",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: solicitud de opioide",
+ "difficulty": "avanzada",
+ "src": "nejm_fibro26",
+ "vignette": "Hombre de 43 años con fibromialgia y lumbalgia crónica. La resonancia muestra una <span class='hy'>protrusión discal leve</span> y el examen neurológico es normal. Pide cirugía o un opioide. ¿Qué haces?",
+ "options": [
+  "Remitir a neurocirugía para discectomía",
+  "Iniciar oxicodona con control mensual",
+  "Infiltrar corticoide epidural",
+  "Iniciar tricíclico nocturno y ejercicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dolor es nociplástico. Ni la cirugía ni los opioides lo corrigen, y los opioides pueden aumentar la sensibilidad al dolor.",
+ "pearl": "El uso de opioides casi duplica la mortalidad por cualquier causa.",
+ "trap": "Operar una imagen que no explica los síntomas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Puntos clave",
+   "texto": "drugs and opioid agents are not useful, and opioids may be harmful"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay déficit y la imagen no explica el dolor generalizado.",
+  "No: aumenta el riesgo sin mejorar.",
+  "No: no actúa sobre el mecanismo del dolor.",
+  "Correcta: actúa sobre la sensibilización central."
+ ]
+},
+{
+ "id": "mi-c886",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Esclerosis sistémica: Raynaud que sugiere enfermedad",
+ "difficulty": "residencia",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 36 años con fenómeno de Raynaud desde hace un año, dedos hinchados y reflujo. Los <span class='hy'>anticuerpos antinucleares son positivos</span>. No hay engrosamiento de la piel. ¿Qué examen ayuda más a definir si hay esclerosis sistémica?",
+ "options": [
+  "Biopsia de piel",
+  "Capilaroscopia periungueal",
+  "Electromiografía",
+  "Ecografía Doppler arterial"
+ ],
+ "correct": 1,
+ "whyCorrect": "La capilaroscopia distingue el Raynaud primario del secundario y es central para el diagnóstico temprano.",
+ "pearl": "Señales tempranas: Raynaud, dedos hinchados, antinucleares, anticuerpo específico y capilaroscopia anormal.",
+ "trap": "Esperar a que aparezca el endurecimiento de la piel.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Diagnóstico",
+   "texto": "should be performed as part of initial SSc assessment and when a diagnosis of SSc is suspected"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se requiere para el diagnóstico.",
+  "Correcta: muestra el daño microvascular característico.",
+  "No: sirve si hay sospecha de miopatía.",
+  "No: evalúa vasos grandes."
+ ]
+},
+{
+ "id": "mi-c887",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: crisis renal",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 47 años con esclerosis sistémica difusa de un año y anti-ARN polimerasa III. Presenta cefalea, <span class='hy'>presión de 198/116 mm Hg y creatinina de 2,9 mg/dl</span>; antes era normal. ¿Qué inicias?",
+ "options": [
+  "Metilprednisolona en pulsos",
+  "Ciclofosfamida intravenosa",
+  "Captopril y subir la dosis",
+  "Recambio plasmático"
+ ],
+ "correct": 2,
+ "whyCorrect": "La crisis renal se trata de inmediato con un IECA, que se sube hasta la dosis máxima aunque la creatinina esté alta.",
+ "pearl": "Factores de riesgo: enfermedad difusa temprana, anti-ARN polimerasa III y corticoides en dosis altas.",
+ "trap": "Suspender o evitar el IECA por la elevación de la creatinina.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Crisis renal",
+   "texto": "ACEi should be initiated or continued in all cases of diagnosed SRC and up titrated to maximum therapeutic dose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los corticoides se asocian con esta complicación.",
+  "No: no controla la crisis hipertensiva.",
+  "Correcta: es la base del tratamiento agudo.",
+  "No: se usa en otras microangiopatías trombóticas."
+ ]
+},
+{
+ "id": "mi-c888",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: tamizaje pulmonar al diagnóstico",
+ "difficulty": "residencia",
+ "src": "bsr_ssc24",
+ "vignette": "Hombre de 50 años con esclerosis sistémica recién diagnosticada. <span class='hy'>No tiene tos ni disnea</span> y la radiografía de tórax es normal. ¿Cómo evalúas el pulmón?",
+ "options": [
+  "Repetir la radiografía cada año",
+  "Espirometría si aparece disnea",
+  "Lavado broncoalveolar inicial",
+  "Tomografía y función pulmonar"
+ ],
+ "correct": 3,
+ "whyCorrect": "A toda persona con esclerosis sistémica se le hace tomografía y pruebas de función pulmonar con difusión al diagnóstico, aunque no tenga síntomas.",
+ "pearl": "Si hay compromiso, las pruebas de función se repiten cada 3 a 6 meses en los primeros años.",
+ "trap": "Confiar en la radiografía: puede ser normal al inicio.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Enfermedad pulmonar intersticial",
+   "texto": "All SSc cases should be screened for ILD with baseline chest HRCT and PFTs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es poco sensible.",
+  "No: llega tarde al diagnóstico.",
+  "No: no se usa como tamizaje.",
+  "Correcta: es el tamizaje inicial para todos."
+ ]
+},
+{
+ "id": "mi-c889",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: hipertensión pulmonar",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 61 años con esclerosis sistémica limitada de 12 años. Está asintomática. <span class='hy'>¿Cada cuánto</span> se busca hipertensión arterial pulmonar?",
+ "options": [
+  "Cada 6 meses",
+  "Cada año",
+  "Cada 3 años",
+  "Cuando haya disnea"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tamizaje es anual con función pulmonar, ecocardiograma y NT-proBNP.",
+ "pearl": "El diagnóstico se confirma con cateterismo derecho.",
+ "trap": "Dejar de buscarla en la forma limitada, donde también aparece.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Hipertensión pulmonar",
+   "texto": "Screening for PAH should be undertaken in all people with SSc on an annual basis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda tan frecuente sin síntomas.",
+  "Correcta: se hace en todas las personas con la enfermedad.",
+  "No: aparece en 1 a 2% por año.",
+  "No: la disnea es un signo tardío."
+ ]
+},
+{
+ "id": "mi-c890",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: úlceras digitales",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 44 años con esclerosis sistémica y Raynaud tratado con nifedipino. Presenta <span class='hy'>dos úlceras en los pulpejos</span>, sin infección ni necrosis. ¿Qué agregas?",
+ "options": [
+  "Sildenafil",
+  "Bosentán",
+  "Warfarina",
+  "Prednisona"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sildenafil es la primera línea para cicatrizar las úlceras digitales y prevenir nuevas. El bosentán queda como segunda línea.",
+ "pearl": "La necrosis nueva o la isquemia crítica es una urgencia.",
+ "trap": "Mantener solo el calcioantagonista cuando ya hay úlceras.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Úlceras digitales",
+   "texto": "is recommended as first-line agent in DU healing and secondary prevention and bosentan as second-line treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: favorece la cicatrización y previene la recurrencia.",
+  "No: se usa si falla o no se tolera la primera línea.",
+  "No: no trata la vasculopatía digital.",
+  "No: aumenta el riesgo de crisis renal."
+ ]
+},
+{
+ "id": "mi-c891",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: paciente que ya dejó el gluten",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Hombre de 33 años que <span class='hy'>dejó el gluten hace 8 meses</span> y mejoró. Quiere saber si tiene enfermedad celíaca y no desea volver a consumirlo. La antitransglutaminasa es negativa. ¿Qué examen aporta más ahora?",
+ "options": [
+  "Repetir la antitransglutaminasa",
+  "Endoscopia con biopsia duodenal",
+  "Tipificación de HLA",
+  "Anticuerpos antiendomisio"
+ ],
+ "correct": 2,
+ "whyCorrect": "El HLA no cambia con la dieta. Si no tiene los haplotipos asociados, la enfermedad es muy improbable.",
+ "pearl": "Para confirmar el diagnóstico tendría que reintroducir el gluten antes de las pruebas.",
+ "trap": "Descartar la enfermedad con una serología tomada sin consumir gluten.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Prueba genética",
+   "texto": "is helpful to exclude celiac disease in patients already consuming a gluten-free diet"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: seguirá negativa mientras no coma gluten.",
+  "No: la mucosa puede haberse recuperado.",
+  "Correcta: su valor predictivo negativo se acerca a 100%.",
+  "No: también se negativizan con la dieta."
+ ]
+},
+{
+ "id": "mi-c892",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: niño con títulos muy altos",
+ "difficulty": "avanzada",
+ "src": "jama_celiaca26",
+ "vignette": "Niño de 7 años con diarrea y baja talla. IgA total normal y antitransglutaminasa IgA <span class='hy'>14 veces el límite superior</span>. No tiene otras enfermedades. Los padres prefieren evitar la endoscopia. ¿Qué haces?",
+ "options": [
+  "Iniciar la dieta y repetir la serología",
+  "Antiendomisio IgA en una segunda muestra",
+  "Biopsia duodenal antes de iniciar la dieta",
+  "Tipificar HLA para confirmar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de 18 años se puede diagnosticar sin biopsia si el título es de 10 veces el límite o más y el antiendomisio es positivo en otra muestra.",
+ "pearl": "No aplica si hay déficit de IgA ni en ciertas enfermedades autoinmunes o cromosómicas.",
+ "trap": "Retirar el gluten antes de completar la confirmación.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Diagnóstico serológico en niños",
+   "texto": "and a positive endomysial IgA is obtained on a second blood draw"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dieta altera la prueba confirmatoria.",
+  "Correcta: completa los criterios sin endoscopia.",
+  "No: con este título existe una vía sin biopsia.",
+  "No: tener el haplotipo no confirma la enfermedad."
+ ]
+},
+{
+ "id": "mi-c893",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: adulto con títulos altos",
+ "difficulty": "avanzada",
+ "src": "jama_celiaca26",
+ "vignette": "Un hombre de 57 años baja de peso y evacúa líquido cuatro veces al día. Su serología celíaca sale <span class='hy'>muy elevada, 12 veces lo normal</span>. Pregunta si puede empezar la dieta hoy mismo. ¿Qué le recomiendas?",
+ "options": [
+  "Dieta sin gluten y control en 6 meses",
+  "Repetir la serología en 3 meses",
+  "Antiendomisio y diagnóstico sin biopsia",
+  "Endoscopia con biopsias de duodeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por encima de los 45 años se recomienda la endoscopia, aunque el título sea alto, para confirmar y buscar otras causas como cáncer.",
+ "pearl": "La histología muestra linfocitos intraepiteliales aumentados y atrofia de vellosidades.",
+ "trap": "Extender a todas las edades la vía sin biopsia de los niños.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Biopsia o serología",
+   "texto": "For individuals older than 45 years, endoscopic evaluation is recommended to evaluate for other conditions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde la oportunidad de confirmar.",
+  "No: retrasa el estudio en alguien con pérdida de peso.",
+  "No: esa opción se plantea en adultos menores de 45 años.",
+  "Correcta: confirma y descarta malignidad."
+ ]
+},
+{
+ "id": "mi-c894",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Fibrosis pulmonar idiopática: disnea y crépitos en velcro",
+ "difficulty": "residencia",
+ "src": "rr_fpi25",
+ "vignette": "Hombre de 71 años, exfumador, con disnea progresiva y tos seca desde hace un año. Tiene <span class='hy'>crépitos finos basales en velcro</span> e hipocratismo digital. ¿Qué examen solicitas para orientar el diagnóstico?",
+ "options": [
+  "Tomografía de tórax de alta resolución",
+  "Ecocardiograma transesofágico",
+  "Espirometría con broncodilatador",
+  "Biopsia pulmonar por videotoracoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La tomografía de alta resolución busca el patrón de neumonía intersticial usual. Si está presente y se excluyen otras causas, no se necesita biopsia.",
+ "pearl": "Los crépitos en velcro se oyen antes de que aparezca el patrón completo en la imagen.",
+ "trap": "Atribuir la disnea a EPOC o falla cardíaca por el tabaquismo y la edad.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2025, fibrosis pulmonar idiopática, Criterios diagnósticos",
+   "texto": "HRCT imaging is the primary choice for IPF diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el examen que más orienta el diagnóstico.",
+  "No: no explica los crépitos en velcro con hipocratismo.",
+  "No: ayuda a seguir la función, pero no define el patrón.",
+  "No: tiene más riesgo y se reserva para casos dudosos."
+ ]
+},
+{
+ "id": "mi-c895",
+ "tipo": "conducta",
+ "topic": "Neumología · Fibrosis pulmonar idiopática: tratamiento de la fibrosis",
+ "difficulty": "dificil",
+ "src": "rr_fpi25",
+ "vignette": "Hombre de 68 años con fibrosis pulmonar idiopática confirmada en junta. La capacidad vital <span class='hy'>cayó de 82 a 74% en un año</span>. ¿Qué tratamiento inicias?",
+ "options": [
+  "Prednisona más azatioprina",
+  "Micofenolato",
+  "Nintedanib",
+  "Rituximab"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los antifibróticos nintedanib y pirfenidona hacen más lenta la caída de la función pulmonar. No revierten la fibrosis.",
+ "pearl": "Sin tratamiento, la supervivencia mediana es de 3 a 5 años.",
+ "trap": "Tratarla con inmunosupresores como si fuera una enfermedad autoinmune.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2025, fibrosis pulmonar idiopática, Introducción",
+   "texto": "has been shown to slow, rather than reverse, the decline in lung function and to prolong patients’ survival"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es una enfermedad inflamatoria.",
+  "No: se usa en la enfermedad intersticial autoinmune.",
+  "Correcta: es un antifibrótico eficaz.",
+  "No: se usa en la enfermedad intersticial autoinmune."
+ ]
+},
+{
+ "id": "mi-c896",
+ "tipo": "conducta",
+ "topic": "Neumología · Enfermedad pulmonar intersticial: corticoides en esclerosis sistémica",
+ "difficulty": "avanzada",
+ "src": "acr_epi23",
+ "vignette": "Mujer de 49 años con esclerosis sistémica y enfermedad pulmonar intersticial. La capacidad vital es de 68%. <span class='hy'>¿Cuál tratamiento debes evitar</span> como primera línea?",
+ "options": [
+  "Micofenolato",
+  "Tocilizumab",
+  "Nintedanib",
+  "Prednisona"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la esclerosis sistémica la recomendación en contra de los corticoides es fuerte, por el riesgo de crisis renal.",
+ "pearl": "El micofenolato es la opción preferida.",
+ "trap": "Usar prednisona porque sí se acepta en otras enfermedades autoinmunes con compromiso pulmonar.",
+ "cita": [
+  {
+   "donde": "Guía ACR/CHEST 2023, enfermedad pulmonar intersticial autoinmune, Primera línea",
+   "texto": "For people with SSc-ILD, we strongly recommend against glucocorticoids as first-line ILD treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la opción preferida de primera línea.",
+  "No: es una opción de primera línea.",
+  "No: es una opción de primera línea en esta enfermedad.",
+  "Correcta: hay recomendación fuerte en contra."
+ ]
+},
+{
+ "id": "mi-c897",
+ "tipo": "conducta",
+ "topic": "Neumología · Enfermedad pulmonar intersticial: artritis reumatoide con compromiso pulmonar",
+ "difficulty": "dificil",
+ "src": "acr_epi23",
+ "vignette": "Hombre de 60 años con artritis reumatoide en remisión, que desarrolla <span class='hy'>enfermedad pulmonar intersticial fibrosante</span> sintomática. ¿Qué fármaco es una opción de primera línea para el pulmón?",
+ "options": [
+  "Leflunomida",
+  "Micofenolato",
+  "Etanercept",
+  "Metotrexato"
+ ],
+ "correct": 1,
+ "whyCorrect": "Micofenolato, rituximab, ciclofosfamida y azatioprina son opciones de primera línea en la enfermedad pulmonar intersticial autoinmune.",
+ "pearl": "En la artritis reumatoide también se acepta un curso corto de corticoide.",
+ "trap": "Elegir el fármaco por su efecto articular: varios no sirven para el pulmón.",
+ "cita": [
+  {
+   "donde": "Guía ACR/CHEST 2023, enfermedad pulmonar intersticial autoinmune, Primera línea",
+   "texto": "we conditionally recommend against leflunomide, methotrexate, TNFi, and abatacept as first-line ILD treatment options"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda en contra para tratar el pulmón.",
+  "Correcta: es una de las opciones recomendadas.",
+  "No: los anti-TNF no se recomiendan para este fin.",
+  "No: controla la articulación, pero no es una opción para el pulmón."
+ ]
 }
 ],
   "fichas": [
