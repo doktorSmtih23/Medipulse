@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"pir_tb25", t:"Short Stature for the General Pediatrician (Diaz A et al.)", r:"Pediatrics in Review 2025;46(6):304-316", y:2025, k:"article", u:"https://doi.org/10.1542/pir.2024-006538"},
+  {id:"cdc_cchd26", t:"Clinical Screening and Diagnosis for Critical Congenital Heart Defects", r:"Centers for Disease Control and Prevention · actualizada 2026", y:2026, k:"guideline", u:"https://www.cdc.gov/heart-defects/hcp/screening/index.html"},
   {id:"nice_cg150", t:"Headaches in over 12s: diagnosis and management (CG150)", r:"National Institute for Health and Care Excellence · actualizada 2025", y:2025, k:"guideline", u:"https://www.nice.org.uk/guidance/cg150"},
   {id:"urtic_ryan22", t:"Clinical review: The suggested management pathway for urticaria in primary care (Ryan D et al.)", r:"Clinical and Translational Allergy 2022;12:e12195", y:2022, k:"review", u:"https://doi.org/10.1002/clt2.12195"},
   {id:"aospine24", t:"The 2023 AO Spine-Praxis Guidelines in Acute Spinal Cord Injury (Fehlings MG et al.)", r:"Global Spine Journal 2024;14(3 suppl):223S-230S", y:2024, k:"guideline", u:"https://doi.org/10.1177/21925682231196825"},

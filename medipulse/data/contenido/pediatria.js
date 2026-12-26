@@ -6129,8 +6129,210 @@ MP_CONTENIDO.agregar({
         "Correcta: menos probable.",
         "No: exige tratamiento adecuado antes del embarazo."
       ]
-    }
-  ],
+    },
+{
+ "id": "ped-c180",
+ "topic": "Pediatría · Talla baja: retraso constitucional",
+ "difficulty": "residencia",
+ "src": "pir_tb25",
+ "vignette": "Niño de 13 años remitido por talla baja. Ha crecido paralelo a su curva, con velocidad de crecimiento normal. Sin pubertad aún; el padre \"creció tarde\". Proporciones y examen normales. La <span class='hy'>edad ósea está atrasada 2 años</span> y la talla de los padres es promedio. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Talla baja familiar",
+  "Retraso constitucional del crecimiento",
+  "Déficit de hormona de crecimiento",
+  "Hipotiroidismo adquirido"
+ ],
+ "correct": 1,
+ "whyCorrect": "Velocidad de crecimiento normal, edad ósea atrasada, pubertad tardía y antecedente paterno configuran retraso constitucional, una de las dos causas más frecuentes de talla baja.",
+ "pearl": "Retraso constitucional: edad ósea atrasada. Talla baja familiar: edad ósea acorde y padres bajos.",
+ "trap": "Confundirlo con talla baja familiar sin mirar la edad ósea ni la talla de los padres.",
+ "cita": [
+  {
+   "donde": "Short Stature for the General Pediatrician (Diaz A et al.), resumen",
+   "texto": "Familial SS and constitutional delay of growth are the most common causes of short stature."
+  },
+  {
+   "donde": "Short Stature for the General Pediatrician (Diaz A et al.), resumen",
+   "texto": "and determining the bone age, will allow the clinician to have a clear understanding of the reason(s) why the child is short."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "diagnostico",
+ "porOpcion": [
+  "No: cursa con padres bajos y edad ósea acorde con la cronológica.",
+  "Correcta: retraso constitucional.",
+  "No: cursaría con velocidad de crecimiento disminuida.",
+  "No: frenaría la velocidad de crecimiento."
+ ]
+},
+{
+ "id": "ped-c181",
+ "topic": "Pediatría · Talla baja: pequeño para la edad gestacional sin recuperación",
+ "difficulty": "residencia",
+ "src": "pir_tb25",
+ "vignette": "Niña de 3 años, nacida <span class='hy'>pequeña para la edad gestacional</span>, que no alcanzó una talla normal a los 2 años. Tiene facies con rasgos dismórficos. Come bien y el examen de abdomen y tórax es normal. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Estudiar causas genéticas de talla baja",
+  "Controlar la talla de nuevo a los 6 años",
+  "Dar suplementos nutricionales hipercalóricos",
+  "Clasificarla como retraso constitucional"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los niños pequeños para la edad gestacional que no normalizan la talla a los 2 años y tienen dismorfias o proporciones anormales deben estudiarse por causas genéticas.",
+ "pearl": "Pequeño para la edad gestacional sin recuperación a los 2 años más dismorfias: pensar en causa genética.",
+ "trap": "Seguir esperando la recuperación del crecimiento después de los 2 años.",
+ "cita": [
+  {
+   "donde": "Short Stature for the General Pediatrician (Diaz A et al.), resumen",
+   "texto": "Children who are small for gestational age, whose height are not normal by age 2 years, and have dysmorphic features or abnormal body proportions should have an evaluation for genetic causes of SS."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: evaluación genética.",
+  "No: la ventana de recuperación ya pasó y hay dismorfias.",
+  "No: no hay datos de desnutrición.",
+  "No: el cuadro tiene datos de enfermedad, no de variante normal."
+ ]
+},
+{
+ "id": "ped-c182",
+ "topic": "Pediatría · Talla baja: velocidad de crecimiento anormal",
+ "difficulty": "basica",
+ "src": "pir_tb25",
+ "vignette": "Niño de 8 años que en los últimos 2 años pasó del percentil 40 al percentil 5 de talla. Refiere cansancio. Los padres tienen talla promedio. El examen físico no muestra dismorfias. ¿Cuál es la conducta?",
+ "options": [
+  "Tranquilizar y control anual de talla",
+  "Iniciar hormona de crecimiento",
+  "Estudiar causas endocrinas y sistémicas",
+  "Rotularlo como talla baja familiar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una velocidad de crecimiento anormal obliga a buscar endocrinopatías, enfermedad inflamatoria, malabsorción, factores ambientales o mosaicismo cromosómico.",
+ "pearl": "Cruzar percentiles hacia abajo nunca se explica como variante normal sin estudio.",
+ "trap": "Mirar solo la talla del día y no la trayectoria en la curva.",
+ "cita": [
+  {
+   "donde": "Short Stature for the General Pediatrician (Diaz A et al.), resumen",
+   "texto": "Children with abnormal growth velocity should be evaluated for endocrinopathies, inflammatory conditions, intestinal malabsorption, environmental factors, and/or chromosome mosaicism."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: la caída de percentiles exige estudio.",
+  "No: no se trata sin identificar la causa.",
+  "Correcta: estudio de la causa.",
+  "No: los padres tienen talla promedio y hubo desaceleración."
+ ]
+},
+{
+ "id": "ped-c183",
+ "topic": "Pediatría · Tamizaje neonatal de cardiopatías: repetir la medición",
+ "difficulty": "residencia",
+ "src": "cdc_cchd26",
+ "vignette": "Recién nacido a término de 30 horas, asintomático. Primera pulsoximetría: <span class='hy'>mano derecha 93% y pie 94%</span>. Examen físico normal. ¿Cuál es la conducta?",
+ "options": [
+  "Repetir la pulsoximetría en una hora",
+  "Dar el tamizaje por aprobado y egresar",
+  "Pedir ecocardiograma sin repetir",
+  "Iniciar prostaglandina y remitir"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con saturación menor de 95% pero no menor de 90%, se repite una vez al cabo de una hora; si persiste por debajo, el tamizaje es positivo.",
+ "pearl": "Menor de 90%: positivo de una vez. Entre 90 y 94%: repetir en una hora.",
+ "trap": "Aprobar porque el niño está bien, o usar un segundo reintento que el algoritmo actual no contempla.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Failed screens",
+   "texto": "O2 saturation is <95% in either the right hand or foot on 2 measures*"
+  },
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Failed screens",
+   "texto": "*Each separated by one hour"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: una sola repetición en una hora.",
+  "No: ambas mediciones están por debajo de 95%.",
+  "No: primero se confirma con la repetición.",
+  "No: no hay diagnóstico ni inestabilidad."
+ ]
+},
+{
+ "id": "ped-c184",
+ "topic": "Pediatría · Tamizaje neonatal de cardiopatías: saturación menor de 90%",
+ "difficulty": "basica",
+ "src": "cdc_cchd26",
+ "vignette": "Recién nacida de 26 horas, sin dificultad respiratoria aparente. Primera pulsoximetría: mano derecha 96% y <span class='hy'>pie 87%</span>, con buena onda de pulso. ¿Cuál es la conducta?",
+ "options": [
+  "Repetir la medición en una hora",
+  "Evaluar la hipoxemia, incluido ecocardiograma",
+  "Dar oxígeno y repetir en seis horas",
+  "Egresar con control en 48 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cualquier saturación menor de 90% en la mano derecha o el pie es tamizaje positivo sin repetición: se evalúa la causa de la hipoxemia, casi siempre con ecocardiograma.",
+ "pearl": "Una sola cifra menor de 90% basta.",
+ "trap": "Repetir la medición y perder tiempo ante una posible cardiopatía dependiente del ductus.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Failed screens",
+   "texto": "Any oxygen (O2) saturation measure is <90% in either the right hand or foot (initial screen/repeat screen)"
+  },
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Failed screens",
+   "texto": "Any infant who fails the screen should have an evaluation for causes of hypoxemia. In most cases this will include an echocardiogram."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: por debajo de 90% no se repite.",
+  "Correcta: evaluar de inmediato.",
+  "No: el oxígeno oculta el hallazgo y retrasa el diagnóstico.",
+  "No: es un tamizaje positivo."
+ ]
+},
+{
+ "id": "ped-c185",
+ "topic": "Pediatría · Tamizaje neonatal de cardiopatías: diferencia entre mano y pie",
+ "difficulty": "dificil",
+ "src": "cdc_cchd26",
+ "vignette": "Recién nacido de 36 horas, asintomático. Pulsoximetría: mano derecha 99% y pie 95%. Una hora después: mano derecha 100% y pie 96%. ¿Cómo se interpreta el resultado?",
+ "options": [
+  "Aprobado, porque ambas son de 95% o más",
+  "Indeterminado, requiere una tercera toma",
+  "Positivo por la diferencia entre mano y pie",
+  "Aprobado si la auscultación es normal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para aprobar se necesita 95% o más en mano derecha y pie y además una diferencia de 3% o menos. Una diferencia mayor de 3% en dos mediciones es tamizaje positivo.",
+ "pearl": "Revisar siempre dos cosas: el valor y la diferencia entre mano derecha y pie.",
+ "trap": "Mirar solo que ambas cifras superen 95%.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Failed screens",
+   "texto": "A >3% difference in O2 saturation between the right hand and foot on 2 measures*"
+  },
+  {
+   "donde": "CDC, Clinical Screening and Diagnosis for Critical Congenital Heart Defects, Passed screens",
+   "texto": "≤3% absolute difference between the right hand and foot"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "No: falta cumplir la diferencia de 3% o menos.",
+  "No: ya se hicieron las dos mediciones previstas.",
+  "Correcta: diferencia de 4% en dos tomas.",
+  "No: el examen normal no reemplaza el criterio."
+ ]
+}
+],
   "fichas": [
     {
       "id": "hy5",
