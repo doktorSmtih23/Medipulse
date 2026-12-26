@@ -4798,6 +4798,1029 @@ MP_CONTENIDO.agregar({
   "Correcta: controla la mayoría de estos sangrados.",
   "No: no trata la causa, que es la presión venosa."
  ]
+},
+{
+ "id": "cir-c156",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Vómito bilioso en el neonato",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Recién nacido a término de 5 días, antes sano, con <span class='hy'>vómito verde de inicio súbito</span>, irritabilidad y distensión abdominal. ¿Qué diagnóstico debes descartar primero?",
+ "options": [
+  "Reflujo gastroesofágico",
+  "Estenosis hipertrófica del píloro",
+  "Vólvulo del intestino medio",
+  "Alergia a la proteína de la leche"
+ ],
+ "correct": 2,
+ "whyCorrect": "El vómito bilioso súbito en un recién nacido sano se considera vólvulo por malrotación hasta demostrar lo contrario. El riesgo es la necrosis de todo el intestino medio.",
+ "pearl": "El 70 % de los vólvulos por malrotación ocurre en la primera semana de vida.",
+ "trap": "Atribuir el vómito verde a reflujo o a la técnica de alimentación.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "La aparición súbita de vómitos de aspecto bilioso es el síntoma cardinal, y en este contexto el vólvulo debe ser la principal sospecha diagnóstica hasta que se demuestre lo contrario"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el vómito no es bilioso.",
+  "No: el vómito no es bilioso y aparece después de las 2 semanas.",
+  "Correcta: es una emergencia quirúrgica.",
+  "No: no explica un inicio súbito con vómito verde."
+ ]
+},
+{
+ "id": "cir-c157",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Vólvulo con choque",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Neonato de 8 días con vómito bilioso, <span class='hy'>abdomen rígido, sangrado rectal y choque</span>. Sospechas un vólvulo del intestino medio. ¿Qué haces?",
+ "options": [
+  "Tránsito intestinal con contraste",
+  "Tomografía de abdomen contrastada",
+  "Sonda gástrica y observación 12 horas",
+  "Reanimación y cirugía urgente"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con signos de isquemia no se retrasa el tratamiento para obtener imágenes. Se reanima y se lleva a devolvulación quirúrgica.",
+ "pearl": "El tránsito intestinal es el estándar en el paciente estable, no en el vólvulo agudo.",
+ "trap": "Pedir el estudio de mayor precisión en un paciente inestable.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "cuando la presentación es de un vólvulo, la urgencia es la reanimación hídrica y la devolvulación quirúrgica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene papel en el vólvulo agudo.",
+  "No: retrasa la cirugía.",
+  "No: el intestino se está necrosando.",
+  "Correcta: la isquemia avanza con cada hora."
+ ]
+},
+{
+ "id": "cir-c158",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Sangrado rectal indoloro",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niño de 2 años, sano, con <span class='hy'>rectorragia abundante e indolora</span>. Hemoglobina de 7,5 g/dL. El abdomen es blando y no hay fisuras. ¿Qué estudio orienta el diagnóstico más probable?",
+ "options": [
+  "Gammagrafía con tecnecio 99",
+  "Coprocultivo",
+  "Colon por enema con bario",
+  "Manometría anorrectal"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cuadro es típico del divertículo de Meckel. El tecnecio 99 se capta en la mucosa gástrica ectópica, que produce ácido y ulcera el intestino vecino.",
+ "pearl": "Una gammagrafía negativa no lo descarta: puede no haber mucosa gástrica.",
+ "trap": "Atribuir a una fisura un sangrado que causa anemia.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "Utiliza un radio marcador con afinidad por la mucosa gástrica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta mucosa gástrica ectópica.",
+  "No: la colitis infecciosa cursa con diarrea y dolor.",
+  "No: no detecta el divertículo de forma confiable.",
+  "No: evalúa la enfermedad de Hirschsprung."
+ ]
+},
+{
+ "id": "cir-c159",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Apéndice normal en la cirugía",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niña de 6 años operada por sospecha de apendicitis. En la laparoscopia el <span class='hy'>apéndice es normal</span>. ¿Qué debes hacer antes de terminar?",
+ "options": [
+  "Tomar cultivo y cerrar",
+  "Revisar el íleon distal",
+  "Convertir a laparotomía mediana",
+  "Dejar un dren y observar"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un divertículo de Meckel inflamado simula una apendicitis. Si el apéndice es normal, se revisa el íleon distal para buscarlo.",
+ "pearl": "Se localiza en el borde antimesentérico, a unos 60 cm de la válvula ileocecal.",
+ "trap": "Terminar la cirugía sin explicar el dolor.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "siempre es mandatorio la búsqueda de un divertículo de Meckel cuando se hace un diagnóstico preoperatorio de apendicitis aguda y no se encuentra patología apendicular"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja sin buscar otra causa.",
+  "Correcta: allí se encuentra el divertículo de Meckel.",
+  "No: la revisión se puede hacer por laparoscopia.",
+  "No: no busca la causa."
+ ]
+},
+{
+ "id": "cir-c160",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Analgesia antes del cirujano",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Niño de 4 años con dolor intenso en fosa ilíaca derecha y sospecha de apendicitis. <span class='hy'>El cirujano llega en 2 horas</span>. ¿Qué haces con la analgesia?",
+ "options": [
+  "Darla ahora",
+  "Esperar la valoración del cirujano",
+  "Darla solo si la ecografía es negativa",
+  "Darla después de iniciar el antibiótico"
+ ],
+ "correct": 0,
+ "whyCorrect": "La analgesia no enmascara los signos ni causa errores diagnósticos. Permite examinar mejor al niño.",
+ "pearl": "También se suspende la vía oral y se inician líquidos.",
+ "trap": "Dejar al niño con dolor para «no tapar el cuadro».",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "la analgesia no enmascara los síntomas y que no lleva a fallas en el diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: alivia y facilita el examen.",
+  "No: prolonga el dolor sin beneficio.",
+  "No: la imagen no condiciona la analgesia.",
+  "No: no depende del antibiótico."
+ ]
+},
+{
+ "id": "cir-c161",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Apendicitis en el menor de 3 años",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Un lactante de 18 meses tiene apendicitis perforada con peritonitis generalizada. ¿Qué característica anatómica explica que a esa edad <span class='hy'>la infección no quede contenida</span>?",
+ "options": [
+  "Apéndice más largo",
+  "Ciego más móvil",
+  "Pared apendicular más gruesa",
+  "Epiplón poco desarrollado"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los niños pequeños el epiplón es inmaduro y no puede contener el material purulento. Por eso es más frecuente la peritonitis generalizada que el plastrón.",
+ "pearl": "La presentación atípica retrasa el diagnóstico y aumenta la perforación.",
+ "trap": "Esperar un plastrón palpable como en el niño mayor.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
+   "texto": "en niños pequeños el epiplón no está bien desarrollado, y es incapaz de contener el material purulento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la falta de contención.",
+  "No: no explica la falta de contención.",
+  "No: la pared es más delgada y se perfora antes.",
+  "Correcta: no logra formar un plastrón."
+ ]
+},
+{
+ "id": "cir-c162",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hernia umbilical",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Niña de 2 años, sana, con hernia umbilical <span class='hy'>reducible de 0,8 cm</span>, sin dolor. El defecto se ha reducido con el tiempo. ¿Qué indicas?",
+ "options": [
+  "Cirugía electiva este mes",
+  "Faja o moneda sobre el ombligo",
+  "Observar hasta los 5 años",
+  "Ecografía cada 3 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "La mayoría de los defectos se cierra de forma espontánea antes de los 4 años. Si es asintomática, no se opera antes de los 5 años.",
+ "pearl": "Se opera antes si se complica, si hay una condición predisponente o si es grande y no disminuye a los 2 años.",
+ "trap": "Aplicar la regla de la hernia inguinal, que se opera al diagnóstico.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
+   "texto": "Si el niño está asintomático y no presenta signos de complicaciones, no se recomienda realizar manejo quirúrgico antes de los 5 años"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es probable el cierre espontáneo.",
+  "No: no acelera el cierre y puede lesionar la piel.",
+  "Correcta: es probable que cierre sola.",
+  "No: el seguimiento es clínico."
+ ]
+},
+{
+ "id": "cir-c163",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hernia epigástrica",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Niño de 3 años con una masa pequeña y reducible en la línea media, <span class='hy'>entre el ombligo y el apéndice xifoides</span>. Duele a la palpación. ¿Cuál es la conducta?",
+ "options": [
+  "Observar hasta los 5 años",
+  "Programar la reparación",
+  "Observar si es menor de 1 cm",
+  "Drenar en consulta"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es una hernia epigástrica. A diferencia de la umbilical, no se resuelve sola, y la corrección se programa al confirmar el diagnóstico.",
+ "pearl": "El contenido suele ser grasa preperitoneal.",
+ "trap": "Tratarla como una hernia umbilical.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
+   "texto": "A diferencia de las hernias umbilicales, las hernias epigástricas no se resuelven espontáneamente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la conducta en la hernia umbilical.",
+  "Correcta: no cierra de forma espontánea.",
+  "No: el tamaño no predice su cierre.",
+  "No: no es un absceso."
+ ]
+},
+{
+ "id": "cir-c164",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hidrocele persistente",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niño de <span class='hy'>20 meses</span> con aumento del escroto derecho que transilumina, crece durante el día y disminuye al dormir. ¿Qué indicas?",
+ "options": [
+  "Punción y aspiración",
+  "Observar hasta los 5 años",
+  "Corticoide tópico",
+  "Remitir para cirugía"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cambio de tamaño durante el día indica un hidrocele comunicante. Si persiste después del primer año, se corrige con la ligadura del conducto peritoneovaginal.",
+ "pearl": "Antes del año se observa, porque suele resolverse.",
+ "trap": "Puncionar el hidrocele: recurre y puede infectarse.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
+   "texto": "Si no se resuelven después del primer año, lo más probable es que se trate de un hidrocele comunicante, en cuyo caso está indicada la corrección quirúrgica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la comunicación persiste y puede causar infección.",
+  "No: ya pasó la edad de cierre esperado.",
+  "No: se usa en la fimosis.",
+  "Correcta: persiste después del año."
+ ]
+},
+{
+ "id": "cir-c165",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Fimosis fisiológica",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niño de 2 años cuyo prepucio no se retrae. El <span class='hy'>orificio es flexible y sin cicatriz</span>. Orina bien y no ha tenido infecciones. ¿Qué le indicas a la madre?",
+ "options": [
+  "Higiene sin forzar la retracción",
+  "Retraer un poco en cada baño",
+  "Circuncisión electiva",
+  "Dilatación en consulta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es una fimosis fisiológica. Forzar el prepucio puede causar cicatrices, fimosis patológica o parafimosis.",
+ "pearl": "Si se requiere tratamiento, el corticoide tópico es la primera opción.",
+ "trap": "Recomendar ejercicios de retracción a esta edad.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
+   "texto": "no se debe retraer el prepucio antes de los 3 años de vida"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se resuelve con el crecimiento.",
+  "No: puede causar cicatrices.",
+  "No: no tiene una indicación.",
+  "No: causa dolor y cicatrices."
+ ]
+},
+{
+ "id": "cir-c166",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Criptorquidia con hipospadias",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Recién nacido con testículo izquierdo no palpable e <span class='hy'>hipospadias proximal</span>. ¿Qué debes hacer además de remitir a cirugía pediátrica?",
+ "options": [
+  "Esperar el descenso hasta los 6 meses",
+  "Estudio endocrino y genético",
+  "Resonancia de abdomen",
+  "Gonadotropina coriónica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La criptorquidia con hipospadias, o la ausencia bilateral de testículos palpables, sugiere una alteración de la diferenciación sexual. Requiere estudio endocrino y genético.",
+ "pearl": "Se debe descartar una hiperplasia suprarrenal congénita, que puede ser mortal.",
+ "trap": "Tratarlos como dos malformaciones aisladas.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
+   "texto": "criptorquidia unilateral asociada con hipospadias sugiere una alteración en la diferenciación sexual y requiere estudios endocrinos y genéticos adicionales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa un diagnóstico importante.",
+  "Correcta: busca una alteración de la diferenciación sexual.",
+  "No: no es el estudio prioritario.",
+  "No: no aclara la causa."
+ ]
+},
+{
+ "id": "cir-c167",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Pila de botón en el esófago",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niño de 2 años con sialorrea. La radiografía muestra un disco con <span class='hy'>doble halo en el esófago medio</span>. La ingesta fue hace 1 hora. ¿Qué haces?",
+ "options": [
+  "Repetir la radiografía en 12 horas",
+  "Inducir el vómito",
+  "Laxante y control en casa",
+  "Endoscopia urgente"
+ ],
+ "correct": 3,
+ "whyCorrect": "El doble halo identifica una pila de botón. En el esófago causa necrosis en pocas horas, por lo que se extrae de forma urgente.",
+ "pearl": "Las complicaciones incluyen perforación, estenosis y fístula traqueoesofágica.",
+ "trap": "Confundirla con una moneda y esperar su paso.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
+   "texto": "Intervención urgente Obstrucción esofágica Pila de botón en esófago"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la lesión progresa en horas.",
+  "No: aumenta el daño y el riesgo de aspiración.",
+  "No: solo se observa si pasó del esófago y no hay síntomas.",
+  "Correcta: evita la necrosis del esófago."
+ ]
+},
+{
+ "id": "cir-c168",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Ingesta de imanes",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Niña de 5 años que se tragó <span class='hy'>dos imanes de alta potencia</span> hace 2 horas. Está asintomática. La radiografía los muestra en el estómago. ¿Qué haces?",
+ "options": [
+  "Extracción endoscópica urgente",
+  "Observar porque está asintomática",
+  "Laxante y radiografía en 48 horas",
+  "Alta con signos de alarma"
+ ],
+ "correct": 0,
+ "whyCorrect": "Dos imanes pueden atraerse a través de las paredes intestinales y causar necrosis, perforación y fístulas. En el esófago o el estómago se extraen de inmediato.",
+ "pearl": "Un imán junto con un objeto metálico tiene el mismo riesgo.",
+ "trap": "Aplicar la conducta expectante de las monedas.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
+   "texto": "Los imanes en esófago o estómago requieren de extracción inmediata"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita que pasen al intestino.",
+  "No: los síntomas aparecen cuando ya hay daño.",
+  "No: permite que pasen al intestino.",
+  "No: tiene alto riesgo de perforación."
+ ]
+},
+{
+ "id": "cir-c169",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Aspiración con radiografía normal",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Niño de 2 años que <span class='hy'>se atragantó con maní</span> hace un día. Tiene tos y sibilancias solo en el hemitórax derecho. La radiografía de tórax es normal. ¿Qué sigue?",
+ "options": [
+  "Salbutamol y control en una semana",
+  "Antibiótico por neumonía",
+  "Broncoscopia",
+  "Alta: la radiografía lo descarta"
+ ],
+ "correct": 2,
+ "whyCorrect": "La mayoría de los cuerpos extraños aspirados son radiolúcidos. Una radiografía normal no los descarta cuando hay atragantamiento y hallazgos unilaterales.",
+ "pearl": "El período sin síntomas tras el atragantamiento no indica resolución.",
+ "trap": "Descartar la aspiración por una radiografía normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
+   "texto": "Las radiografías de tórax normales no son suficientes para descartar ACE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las sibilancias son focales y hay atragantamiento.",
+  "No: no hay datos de infección.",
+  "Correcta: confirma y permite extraerlo.",
+  "No: el maní no se ve en la radiografía."
+ ]
+},
+{
+ "id": "cir-c170",
+ "tipo": "conducta",
+ "topic": "Infecciones · Sitio operatorio: duración de la profilaxis",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 50 años a quien se le hizo una colecistectomía electiva. Recibió cefazolina antes de la incisión y la cirugía no tuvo complicaciones. ¿Qué indicas sobre el <span class='hy'>antibiótico profiláctico</span>?",
+ "options": [
+  "Continuarlo 24 horas",
+  "Suspenderlo al terminar la cirugía",
+  "Continuarlo hasta retirar los puntos",
+  "Cambiarlo a vía oral por 5 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "La profilaxis no se debe prolongar después de terminar la cirugía. Hacerlo no reduce la infección y favorece la resistencia.",
+ "pearl": "Lo que protege es el nivel del antibiótico en el tejido al momento de la incisión.",
+ "trap": "Dar «un día más» por seguridad.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
+   "texto": "No se debe prolongar la proﬁlaxis antibiótica luego de ﬁnalizado el acto quirúrgico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no agrega beneficio.",
+  "Correcta: no hay beneficio en prolongarla.",
+  "No: aumenta los efectos adversos.",
+  "No: no hay infección que tratar."
+ ]
+},
+{
+ "id": "cir-c171",
+ "tipo": "conducta",
+ "topic": "Infecciones · Sitio operatorio: manejo del vello",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Vas a operar a un hombre por hernia inguinal y el <span class='hy'>vello interfiere con el campo</span>. ¿Cómo lo retiras?",
+ "options": [
+  "Cuchilla la noche anterior",
+  "Cuchilla en el quirófano",
+  "Crema depilatoria una semana antes",
+  "Máquina eléctrica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se prefiere no retirar el vello. Si es necesario, se usa máquina eléctrica, porque la cuchilla causa microlesiones que favorecen la infección.",
+ "pearl": "La piel se prepara con clorhexidina en base alcohólica.",
+ "trap": "Rasurar de rutina la noche anterior.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
+   "texto": "De realizarse, se debe hacer con máquina eléctrica (clipper) y nunca rasurado con cuchilla"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las microlesiones se colonizan durante la noche.",
+  "No: la cuchilla lesiona la piel.",
+  "No: no es la recomendación de esta fuente.",
+  "Correcta: causa menos daño a la piel."
+ ]
+},
+{
+ "id": "cir-c172",
+ "tipo": "datos",
+ "topic": "Infecciones · Sitio operatorio: plazo con prótesis",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 60 años con hernioplastia con <span class='hy'>malla hace 70 días</span>. Presenta un absceso profundo en contacto con la malla. ¿Cómo lo clasificas según el tiempo?",
+ "options": [
+  "Infección del sitio operatorio",
+  "Infección no relacionada, por ser mayor de 30 días",
+  "Infección adquirida en la comunidad",
+  "Reacción a cuerpo extraño"
+ ],
+ "correct": 0,
+ "whyCorrect": "El plazo de vigilancia es de 30 días después de la cirugía, pero se extiende a 90 días si se implantó material protésico.",
+ "pearl": "La malla cuenta como material protésico.",
+ "trap": "Aplicar el límite de 30 días a todas las cirugías.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
+   "texto": "dentro de los primeros 30 días después de la cirugía o 90 días en caso de implantación de material protésico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: está dentro de los 90 días.",
+  "No: con prótesis el plazo es mayor.",
+  "No: compromete el sitio operado.",
+  "No: un absceso indica infección."
+ ]
+},
+{
+ "id": "cir-c173",
+ "tipo": "datos",
+ "topic": "Infecciones · Sitio operatorio: clase de herida",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 66 años operado por diverticulitis perforada con <span class='hy'>peritonitis fecal</span>. ¿Cómo clasificas la herida quirúrgica?",
+ "options": [
+  "Limpia",
+  "Limpia-contaminada",
+  "Contaminada",
+  "Sucia-infectada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una víscera perforada con infección establecida corresponde a una herida sucia-infectada. Su riesgo de infección supera el 40 %.",
+ "pearl": "La apendicitis no complicada se clasifica como contaminada.",
+ "trap": "Llamar contaminada a toda herida con contenido intestinal.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
+   "texto": "Heridas con tejido desvitalizado retenido y aquellas que involucran una infección clínica existente o vísceras perforadas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay infección y se ingresó al tracto digestivo.",
+  "No: exige un ingreso controlado y sin infección.",
+  "No: no incluye la infección establecida.",
+  "Correcta: hay perforación e infección."
+ ]
+},
+{
+ "id": "cir-c174",
+ "tipo": "diagnostico",
+ "topic": "Tórax · Nódulo pulmonar: calcificación en palomitas de maíz",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 48 años con un nódulo de 14 mm, de bordes lisos, con <span class='hy'>grasa y calcificación en palomitas de maíz</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Adenocarcinoma",
+  "Hamartoma",
+  "Metástasis",
+  "Tumor carcinoide"
+ ],
+ "correct": 1,
+ "whyCorrect": "La calcificación en palomitas de maíz es propia del hamartoma, y la grasa apoya que es benigno.",
+ "pearl": "La calcificación puntiforme o excéntrica sugiere malignidad.",
+ "trap": "Creer que toda calcificación indica benignidad.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
+   "texto": "calcificación en palomitas de maíz, que es patognomónica de los hamartomas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele tener bordes espiculados y no contiene grasa.",
+  "Correcta: tiene el patrón característico.",
+  "No: suele ser múltiple y sin grasa.",
+  "No: suele ser central y no contiene grasa."
+ ]
+},
+{
+ "id": "cir-c175",
+ "tipo": "datos",
+ "topic": "Tórax · Nódulo pulmonar: consistencia y riesgo",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Una tomografía muestra cuatro nódulos de tamaño similar en distintos pacientes. ¿Cuál <span class='hy'>consistencia</span> se asocia con mayor riesgo de malignidad?",
+ "options": [
+  "Sólido",
+  "Vidrio esmerilado puro",
+  "Parcialmente sólido",
+  "Sólido con calcificación central"
+ ],
+ "correct": 2,
+ "whyCorrect": "El nódulo parcialmente sólido tiene un riesgo de malignidad cercano al 50 %, mayor que el del vidrio esmerilado puro y el del sólido.",
+ "pearl": "El componente sólido suele corresponder a la parte invasora.",
+ "trap": "Suponer que el nódulo sólido es siempre el más peligroso.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
+   "texto": "entre los nódulos subsólidos, los parcialmente sólidos, tienen un riesgo de malignidad del 50 %"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su riesgo es menor.",
+  "No: su riesgo es cercano al 15 %.",
+  "Correcta: es el de mayor riesgo.",
+  "No: la calcificación central sugiere benignidad."
+ ]
+},
+{
+ "id": "cir-c176",
+ "tipo": "conducta",
+ "topic": "Tórax · Nódulo pulmonar: probabilidad alta",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 68 años, fumador de 50 paquetes-año, con buena función pulmonar. Tiene un nódulo sólido de <span class='hy'>22 mm, espiculado, en el lóbulo superior derecho</span>, sin adenopatías ni metástasis. La probabilidad de malignidad es mayor de 65 %. ¿Qué opción es adecuada?",
+ "options": [
+  "Tomografía de control en 3 meses",
+  "Tomografía de control en 12 meses",
+  "Antibiótico y nueva radiografía",
+  "Resección diagnóstica y terapéutica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con probabilidad alta de malignidad y paciente operable, se puede optar por cirugía, que confirma el diagnóstico y trata la lesión.",
+ "pearl": "El seguimiento con tomografía se reserva para los nódulos de baja probabilidad.",
+ "trap": "Vigilar un nódulo con alta sospecha.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
+   "texto": "En aquellos con PM alta se puede optar por cirugía diagnóstica y terapéutica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para la probabilidad baja.",
+  "No: retrasa el tratamiento.",
+  "No: no hay datos de infección.",
+  "Correcta: es operable y tiene probabilidad alta."
+ ]
+},
+{
+ "id": "cir-c177",
+ "tipo": "datos",
+ "topic": "Tórax · Toracostomía: sitio de disección",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Al colocar un tubo de tórax, ¿por dónde debe entrar la pinza a la pleura para <span class='hy'>no lesionar el paquete intercostal</span>?",
+ "options": [
+  "Borde inferior de la costilla superior",
+  "Borde superior de la costilla inferior",
+  "Centro del espacio, junto al esternón",
+  "Segundo espacio, línea paraesternal"
+ ],
+ "correct": 1,
+ "whyCorrect": "El paquete vasculonervioso va por el borde inferior de cada costilla. Se ingresa sobre el borde superior de la costilla inferior.",
+ "pearl": "El triángulo de seguridad se ubica a nivel del quinto espacio intercostal.",
+ "trap": "Confundir los bordes y lesionar la arteria intercostal.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
+   "texto": "reborde superior de la costilla inferior para evitar lesionar el paquete vasculonervioso intercostal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: por allí pasa el paquete.",
+  "Correcta: evita el paquete.",
+  "No: puede lesionar la arteria mamaria interna.",
+  "No: puede lesionar la arteria mamaria interna."
+ ]
+},
+{
+ "id": "cir-c178",
+ "tipo": "conducta",
+ "topic": "Tórax · Toracostomía: tubo desalojado",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre con tubo de tórax por neumotórax. Al día siguiente el tubo está <span class='hy'>parcialmente salido</span>, con un orificio fuera de la piel. El neumotórax persiste. ¿Qué haces?",
+ "options": [
+  "Reintroducirlo con técnica estéril",
+  "Fijarlo donde está y aumentar la succión",
+  "Cubrir el orificio con gasa",
+  "Retirarlo y colocar uno nuevo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un tubo desalojado no se reintroduce, porque lleva bacterias a la pleura. Se retira y se coloca otro si aún se necesita.",
+ "pearl": "El enfisema subcutáneo o la falta de drenaje obligan a revisar la posición.",
+ "trap": "Empujar el tubo para «salvarlo».",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
+   "texto": "Todos los tubos desalojados, se deben retirar, no reintroducir por el riesgo de complicaciones infecciosas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de empiema.",
+  "No: la fuga de aire continúa.",
+  "No: no asegura el drenaje.",
+  "Correcta: evita la infección y drena la pleura."
+ ]
+},
+{
+ "id": "cir-c179",
+ "tipo": "conducta",
+ "topic": "Tórax · Toracostomía: control tras el retiro",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 28 años a quien le retiraron el tubo de tórax hace 4 horas, con maniobra de Valsalva. Está <span class='hy'>asintomática y satura 97 %</span>. ¿Qué indicas?",
+ "options": [
+  "Radiografía de control de rutina",
+  "Tomografía de tórax",
+  "Vigilancia clínica sin radiografía",
+  "Radiografía cada 6 horas por un día"
+ ],
+ "correct": 2,
+ "whyCorrect": "La radiografía de rutina después del retiro no cambia la conducta ni los desenlaces. Se pide solo si aparecen síntomas.",
+ "pearl": "El retiro se puede hacer en inspiración o en espiración, con Valsalva.",
+ "trap": "Pedir imágenes por costumbre.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
+   "texto": "Se recomienda entonces no realizar radiografías de control rutinarias y solo en caso de presentar síntomas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cambia la conducta sin síntomas.",
+  "No: expone a radiación sin beneficio.",
+  "Correcta: solo se estudia si hay síntomas.",
+  "No: no cambia la conducta sin síntomas."
+ ]
+},
+{
+ "id": "cir-c180",
+ "tipo": "diagnostico",
+ "topic": "Esófago · Tríada de Borchardt",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 78 años con hernia hiatal gigante. Tiene dolor epigástrico súbito, <span class='hy'>arcadas sin vómito, y no es posible pasar la sonda nasogástrica</span>. ¿Qué complicación sospechas?",
+ "options": [
+  "Vólvulo gástrico agudo",
+  "Perforación esofágica",
+  "Pancreatitis aguda",
+  "Esofagitis grave"
+ ],
+ "correct": 0,
+ "whyCorrect": "Dolor epigástrico, arcadas no productivas e imposibilidad de pasar la sonda forman la tríada de Borchardt, propia del vólvulo gástrico agudo.",
+ "pearl": "Puede causar necrosis y perforación, por lo que es una urgencia.",
+ "trap": "Atribuir los síntomas al reflujo ya conocido.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
+   "texto": "imposibilidad para el paso de sonda nasogástrica) en pacientes con vólvulo gástrico agudo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene la tríada completa.",
+  "No: suele seguir a vómito o instrumentación.",
+  "No: no impide el paso de la sonda.",
+  "No: no impide el paso de la sonda."
+ ]
+},
+{
+ "id": "cir-c181",
+ "tipo": "diagnostico",
+ "topic": "Esófago · Hernia hiatal y anemia",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 72 años con anemia ferropénica. La colonoscopia es normal. La endoscopia muestra una hernia hiatal gigante con <span class='hy'>erosiones lineales en el pliegue gástrico, a la altura del diafragma</span>. ¿Qué explica la anemia?",
+ "options": [
+  "Lesión de Dieulafoy",
+  "Várices gástricas",
+  "Gastritis atrófica",
+  "Úlceras de Cameron"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las úlceras de Cameron se forman donde el diafragma comprime el estómago herniado. Causan un sangrado lento que puede ser la única manifestación.",
+ "pearl": "Se tratan con inhibidor de bomba y hierro; la reparación se valora según el caso.",
+ "trap": "Considerar la hernia un hallazgo sin relación con la anemia.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
+   "texto": "sangrado endoluminal lento y progresivo generado por úlceras de Cameron"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un vaso único que sangra de forma aguda.",
+  "No: no son erosiones lineales.",
+  "No: no se localiza a la altura del diafragma.",
+  "Correcta: son típicas de la hernia grande."
+ ]
+},
+{
+ "id": "cir-c182",
+ "tipo": "conducta",
+ "topic": "Esófago · Hernia hiatal por deslizamiento",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 55 años a quien se le hizo una endoscopia de tamizaje. Tiene una <span class='hy'>hernia hiatal tipo I de 2 cm</span>. No tiene síntomas ni esofagitis. ¿Qué indicas?",
+ "options": [
+  "Funduplicatura laparoscópica",
+  "Vigilancia clínica",
+  "Manometría esofágica",
+  "Reparación con malla"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hernia tipo I asintomática no requiere cirugía. La indicación quirúrgica depende del reflujo y de su respuesta al tratamiento.",
+ "pearl": "Las tipo II a IV sintomáticas sí tienen indicación de reparación.",
+ "trap": "Operar por el hallazgo endoscópico.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
+   "texto": "cuando son asintomáticas no requieren tratamiento quirúrgico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene reflujo que tratar.",
+  "Correcta: es asintomática.",
+  "No: no cambia la conducta sin síntomas.",
+  "No: no tiene indicación."
+ ]
+},
+{
+ "id": "cir-c183",
+ "tipo": "conducta",
+ "topic": "Esófago · Perforación durante una endoscopia",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Durante una dilatación endoscópica se ve una <span class='hy'>perforación de 8 mm en el esófago distal</span>. El paciente está estable y la contaminación es mínima. ¿Qué haces?",
+ "options": [
+  "Cierre con clips en el mismo procedimiento",
+  "Esofagectomía de urgencia",
+  "Terminar y pedir esofagograma en 24 horas",
+  "Exclusión esofágica con esofagostomía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las lesiones que se advierten durante la endoscopia se tratan por esa vía. Los clips son el método estándar en las perforaciones menores de 2 cm.",
+ "pearl": "Se agregan antibiótico de amplio espectro, ayuno e inhibidor de bomba.",
+ "trap": "Retrasar el cierre: la mortalidad se duplica después de 24 horas.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica",
+   "texto": "los clips endoscópicos son el método estándar para perforaciones pequeñas (<2 cm)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cierra la lesión sin retraso.",
+  "No: se reserva para lesiones extensas o esófago enfermo.",
+  "No: retrasa el tratamiento.",
+  "No: se reserva para casos graves."
+ ]
+},
+{
+ "id": "cir-c184",
+ "tipo": "datos",
+ "topic": "Esófago · Causa más frecuente de perforación",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "¿Cuál es la <span class='hy'>causa más frecuente</span> de perforación del esófago?",
+ "options": [
+  "Vómito intenso o repetido",
+  "Trauma penetrante",
+  "Ingesta de cuerpo extraño",
+  "Procedimiento endoscópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría son iatrogénicas, sobre todo por endoscopia terapéutica, como las dilataciones. La ruptura espontánea explica cerca del 15 %.",
+ "pearl": "El dolor después de una endoscopia obliga a descartar perforación.",
+ "trap": "Pensar primero en el síndrome de Boerhaave por ser el más descrito.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica",
+   "texto": "Perforaciones iatrogénicas: Es la causa más común, principalmente por procedimientos endoscópicos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: explica cerca del 15 %.",
+  "No: es poco frecuente.",
+  "No: es una causa rara.",
+  "Correcta: es la causa principal."
+ ]
+},
+{
+ "id": "cir-c185",
+ "tipo": "datos",
+ "topic": "Esófago · Clasificación de Praga",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "La endoscopia de un hombre con reflujo muestra mucosa de Barrett que rodea <span class='hy'>todo el esófago por 2 cm y una lengüeta que llega a 5 cm</span>. ¿Cómo se informa?",
+ "options": [
+  "C5M2",
+  "C2M3",
+  "C2M5",
+  "C2M7"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la clasificación de Praga, C es la extensión circunferencial y M la extensión máxima. Aquí son 2 y 5 cm.",
+ "pearl": "Un segmento de más de 3 cm se considera largo y progresa más a adenocarcinoma.",
+ "trap": "Informar en M solo la longitud de la lengüeta.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Esófago de Barrett desde el consultorio",
+   "texto": "En estos criterios se expresa la afectación circunferencial con la letra C y la extensión máxima con la letra M"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: invierte los valores.",
+  "No: M se mide desde la unión, no desde el borde circunferencial.",
+  "Correcta: 2 cm circunferenciales y 5 cm máximos.",
+  "No: M no es la suma de las dos medidas."
+ ]
+},
+{
+ "id": "cir-c186",
+ "tipo": "conducta",
+ "topic": "Trauma · Lesión rectal: localización",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 29 años, estable, con herida transpélvica por arma de fuego. La tomografía sugiere lesión rectal, pero <span class='hy'>no define si está por encima o por debajo del peritoneo</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Tacto rectal repetido",
+  "Proctoscopia rígida",
+  "Resonancia de pelvis",
+  "Colon por enema con bario"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tratamiento depende de si la lesión es intra o extraperitoneal. La proctoscopia rígida la localiza, y combinada con la tomografía alcanza una sensibilidad de 97 %.",
+ "pearl": "Un tacto rectal normal no descarta la lesión.",
+ "trap": "Decidir la derivación sin conocer la localización.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Trauma de recto abordaje inicial para el cirujano general",
+   "texto": "es fundamental complementar el diagnóstico con una proctoscopia rígida para precisar la localización de la lesión"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene muchos falsos negativos.",
+  "Correcta: define localización y tamaño.",
+  "No: retrasa el manejo en trauma.",
+  "No: el bario contamina si hay perforación."
+ ]
+},
+{
+ "id": "cir-c187",
+ "tipo": "conducta",
+ "topic": "Trauma · Signos duros de lesión vascular",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 25 años con herida por arma cortopunzante en el muslo. Hay un <span class='hy'>hematoma pulsátil en expansión</span> y no se palpan los pulsos del pie. ¿Qué haces?",
+ "options": [
+  "Angiotomografía",
+  "Índice tobillo-brazo",
+  "Observar con Doppler cada hora",
+  "Exploración quirúrgica inmediata"
+ ],
+ "correct": 3,
+ "whyCorrect": "El hematoma pulsátil en expansión y la ausencia de pulsos son signos duros. Confirman la lesión vascular y justifican la exploración sin más estudios.",
+ "pearl": "La angiotomografía se usa cuando hay signos blandos.",
+ "trap": "Retrasar el control del sangrado para obtener una imagen.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores",
+   "texto": "proporciona evidencia definitiva de lesión vascular y justifica la exploración quirúrgica inmediata"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para los signos blandos.",
+  "No: es poco confiable en trauma y retrasa el manejo.",
+  "No: hay una lesión confirmada.",
+  "Correcta: tiene signos duros."
+ ]
+},
+{
+ "id": "cir-c188",
+ "tipo": "conducta",
+ "topic": "Trauma · Fractura con pulso ausente",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 32 años con fractura desplazada de fémur distal. <span class='hy'>No se palpa el pulso pedio</span>. No hay sangrado ni hematoma en expansión. ¿Qué haces primero?",
+ "options": [
+  "Alinear la extremidad y reevaluar",
+  "Fasciotomía de los compartimentos",
+  "Heparina en infusión",
+  "Amputación por encima de la rodilla"
+ ],
+ "correct": 0,
+ "whyCorrect": "La deformidad puede comprimir o acodar la arteria. Se reduce la fractura y luego se vuelve a evaluar el flujo distal.",
+ "pearl": "Si el pulso no regresa, se estudia y trata la lesión vascular con urgencia.",
+ "trap": "Concluir que la arteria está lesionada antes de alinear.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores",
+   "texto": "requieren la reducción o realineación de las lesiones antes de evaluar el flujo distal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: puede recuperar el flujo.",
+  "No: no hay síndrome compartimental.",
+  "No: riesgosa en trauma y no corrige la causa.",
+  "No: la extremidad puede ser viable."
+ ]
 }
 ],
   "fichas": [
