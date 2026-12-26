@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_tls25", t:"Tumor Lysis Syndrome (Bociek RG, Lunning M)", r:"New England Journal of Medicine, 2025;393:1104-1116", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2300923"},
+  {id:"jama_hodgkin26", t:"Classic Hodgkin Lymphoma: A Review (Patel KK, Moskowitz AJ)", r:"JAMA, publicado en línea el 3 de agosto de 2026", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.13402"},
+  {id:"nrdp_cushing25", t:"Cushing syndrome (Primer, Nieman LK et al.)", r:"Nature Reviews Disease Primers, 2025;11:4", y:2025, k:"article", u:"https://doi.org/10.1038/s41572-024-00588-w"},
   {id:"nrdp_crohn26", t:"Crohn’s disease (Primer, Honap S et al.)", r:"Nature Reviews Disease Primers, 2026;12:88", y:2026, k:"article", u:"https://doi.org/10.1038/s41572-026-00762-2"},
   {id:"nrdp_nl25", t:"Lupus nephritis (Primer, Parodis I et al.)", r:"Nature Reviews Disease Primers, 2025;11:69", y:2025, k:"article", u:"https://doi.org/10.1038/s41572-025-00653-y"},
   {id:"ins_ofid25", t:"Bothropic snakebite in preterm pregnancy: Antivenom and clinical outcome in mother and newborn in Cúcuta, Colombia (Pava DM et al., Instituto Nacional de Salud)", r:"Biomédica, 2025;45(3):350-358", y:2025, k:"article", u:"https://doi.org/10.7705/biomedica.7595"},

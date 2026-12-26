@@ -11071,6 +11071,499 @@ MP_CONTENIDO.agregar({
   "No: puede haber proteinuria con creatinina normal.",
   "Correcta: es el tamizaje recomendado durante toda la enfermedad."
  ]
+},
+{
+ "id": "mi-c314",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: profilaxis en riesgo alto",
+ "difficulty": "residencia",
+ "src": "nejm_tls25",
+ "vignette": "Hombre de 22 años con linfoma de Burkitt abdominal voluminoso que iniciará quimioterapia mañana. <span class='hy'>Ácido úrico 9,8 mg/dL y creatinina 1,9 mg/dL</span> (previa 0,8). La actividad de G6PD es normal y ya recibe solución salina intravenosa. ¿Qué profilaxis de la hiperuricemia es la más adecuada?",
+ "options": [
+  "Alopurinol oral",
+  "Febuxostat oral",
+  "Rasburicasa intravenosa",
+  "Bicarbonato intravenoso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tumor muy proliferativo, ácido úrico mayor de 8 mg/dL y creatinina por encima de 1,5 veces la basal: es el perfil en el que se considera la rasburicasa. Baja el ácido úrico más rápido que los inhibidores de la xantina oxidasa, porque degrada el que ya se formó.",
+ "pearl": "Alopurinol frena la producción; rasburicasa elimina el ácido úrico ya formado.",
+ "trap": "Usar alopurinol por costumbre cuando el ácido úrico y la creatinina ya están elevados.",
+ "cita": [
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, profilaxis con rasburicasa",
+   "texto": "plus a baseline uric acid level that exceeds 8 mg per deciliter (476 μmol per liter) and a creatinine level higher than 1.5 times the baseline level or the upper limit of the normal range"
+  },
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, profilaxis con rasburicasa",
+   "texto": "Rasburicase is a recombinant urate oxidase that decreases uric acid levels more rapidly than xanthine oxidase inhibitors do"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evita formar más ácido úrico, pero no elimina el que ya hay; es la opción inicial en riesgo menor.",
+  "No: mismo mecanismo que el alopurinol; se reserva en general para hipersensibilidad a este.",
+  "Correcta: tumor muy proliferativo con hiperuricemia y daño renal de base.",
+  "No: la alcalinización ya no se recomienda."
+ ]
+},
+{
+ "id": "mi-c315",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: antes de la rasburicasa",
+ "difficulty": "residencia",
+ "src": "nejm_tls25",
+ "vignette": "Hombre <span class='hy'>afrodescendiente</span> de 34 años con leucemia linfoblástica aguda y 140.000 leucocitos por microlitro. Se planea administrar <span class='hy'>rasburicasa</span> antes de la inducción. No conoce antecedentes hematológicos en su familia. ¿Qué estudio se debe tener antes de aplicarla?",
+ "options": [
+  "Electroforesis de hemoglobina",
+  "Prueba de Coombs directa",
+  "Dosificación de haptoglobina",
+  "Actividad de G6PD"
+ ],
+ "correct": 3,
+ "whyCorrect": "La rasburicasa genera peróxido de hidrógeno. En personas con deficiencia de G6PD ese estrés oxidativo puede causar anemia hemolítica y metahemoglobinemia, por lo que está contraindicada. Quien tiene riesgo alto de la deficiencia se tamiza antes.",
+ "pearl": "Rasburicasa y deficiencia de G6PD no van juntas: hemólisis y metahemoglobinemia.",
+ "trap": "Medir la G6PD durante la hemólisis: el resultado puede salir falsamente bajo.",
+ "cita": [
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, profilaxis con rasburicasa",
+   "texto": "Rasburicase is therefore contraindicated in patients with known G6PD deficiency."
+  },
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, profilaxis con rasburicasa",
+   "texto": "Persons at high risk for G6PD deficiency (e.g., persons of Mediterranean or African ancestry) should be screened before administration."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: busca hemoglobinopatías; no predice la hemólisis por rasburicasa.",
+  "No: detecta hemólisis inmune, y aquí el mecanismo es oxidativo.",
+  "No: sirve para detectar hemólisis en curso, no para prever el riesgo.",
+  "Correcta: la deficiencia contraindica el fármaco."
+ ]
+},
+{
+ "id": "mi-c316",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: alcalinización de la orina",
+ "difficulty": "dificil",
+ "src": "nejm_tls25",
+ "vignette": "Mujer de 45 años con leucemia mieloide aguda en el segundo día de inducción. Recibe solución salina al 0,9 % y rasburicasa. <span class='hy'>Fósforo 7,4 mg/dL</span>, ácido úrico 2 mg/dL, diuresis adecuada. Se propone añadir bicarbonato para alcalinizar la orina. ¿Qué respondes?",
+ "options": [
+  "Añadirlo hasta un pH urinario de 7 o más",
+  "No añadirlo: favorece el depósito de fosfato cálcico",
+  "Añadirlo solo si el ácido úrico vuelve a subir",
+  "No añadirlo: reduce el efecto de la rasburicasa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un control eficaz del ácido úrico, la alcalinización ya no se recomienda. Inhibe la excreción de fósforo y puede empeorar la hiperfosfatemia, lo que aumenta la precipitación renal de fosfato cálcico y la hipocalcemia.",
+ "pearl": "En lisis tumoral se hidrata, no se alcaliniza.",
+ "trap": "Repetir la indicación antigua de bicarbonato para disolver el ácido úrico.",
+ "cita": [
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, manejo de líquidos",
+   "texto": "with effective management of hyperuricemia, alkalinization is no longer recommended. It inhibits phosphorus excretion and may exacerbate hyperphosphatemia, which increases the risk of renal calcium phosphate precipitation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esa meta corresponde a una práctica que ya no se recomienda.",
+  "Correcta: empeora la hiperfosfatemia, que es el problema de esta paciente.",
+  "No: si el ácido úrico sube, se trata con hipouricemiantes, no con bicarbonato.",
+  "No: el motivo no es una interacción, sino el efecto sobre el fósforo y el calcio."
+ ]
+},
+{
+ "id": "mi-c317",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome de lisis tumoral: potasio alto con leucocitosis extrema",
+ "difficulty": "dificil",
+ "src": "nejm_tls25",
+ "vignette": "Hombre de 70 años con leucemia linfocítica crónica y <span class='hy'>210.000 leucocitos por microlitro</span>, en su primera semana de tratamiento. Potasio 6,8 mmol/L. <span class='hy'>Fósforo, ácido úrico y creatinina son normales</span>, no tiene síntomas y el electrocardiograma es normal. La muestra se tomó con tubo al vacío. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Lisis tumoral en fase inicial",
+  "Insuficiencia suprarrenal primaria",
+  "Acidosis tubular renal tipo 4",
+  "Seudohiperpotasemia por la muestra"
+ ],
+ "correct": 3,
+ "whyCorrect": "En neoplasias linfoides con leucocitosis extrema, las células frágiles se rompen dentro del tubo y liberan potasio. La hiperpotasemia aislada, sin aumento del fósforo ni del ácido úrico, hace poco probable la lisis tumoral. Se repite la muestra sin vacío, en tubo con heparina y con análisis rápido.",
+ "pearl": "Potasio alto aislado + leucocitosis extrema + electrocardiograma normal: sospecha artefacto.",
+ "trap": "Tratar el número: bajar un potasio que en realidad es normal puede causar hipopotasemia.",
+ "cita": [
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, seudohiperpotasemia",
+   "texto": "In patients with lymphoid cancers and extreme leukocytosis (e.g., >100,000 leukocytes per microliter), the laboratory artifact of pseudohyperkalemia may be observed."
+  },
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, seudohiperpotasemia",
+   "texto": "Isolated hyperkalemia in the absence of hyperphosphatemia, hyperuricemia, or both after the initiation of therapy should provide reasonable reassurance that tumor lysis is not occurring"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se esperaría aumento del fósforo, del ácido úrico o de ambos.",
+  "No: nada en el cuadro la sugiere, y la leucocitosis ofrece una explicación más directa.",
+  "No: faltan datos de acidosis o de enfermedad renal que la apoyen.",
+  "Correcta: células frágiles que se lisan en el tubo."
+ ]
+},
+{
+ "id": "mi-c318",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome de lisis tumoral: causa de la lesión renal",
+ "difficulty": "dificil",
+ "src": "nejm_tls25",
+ "vignette": "Mujer de 39 años con linfoma de alto grado, 48 horas después de iniciar quimioterapia. Recibió rasburicasa. La creatinina subió de 0,9 a 2,4 mg/dL. <span class='hy'>Ácido úrico 1,2 mg/dL, fósforo 9,1 mg/dL y calcio 6,8 mg/dL</span>. No recibió contraste ni nefrotóxicos. ¿Qué mecanismo explica mejor la lesión renal?",
+ "options": [
+  "Cristales de ácido úrico en los túbulos",
+  "Cristales de xantina en los túbulos",
+  "Depósito de fosfato cálcico en los túbulos",
+  "Infiltración del riñón por el linfoma"
+ ],
+ "correct": 2,
+ "whyCorrect": "Desde que se usa rasburicasa, la hiperfosfatemia reemplazó a la hiperuricemia como causa principal de nefrotoxicidad en la lisis tumoral. El fósforo se une al calcio ionizado, causa hipocalcemia y se deposita como fosfato cálcico en los túbulos.",
+ "pearl": "Lisis tumoral con ácido úrico bajo y creatinina alta: mira el fósforo.",
+ "trap": "Atribuir toda lesión renal de la lisis tumoral al ácido úrico.",
+ "cita": [
+  {
+   "donde": "Bociek RG, Lunning M, N Engl J Med 2025;393:1104-16, puntos clave",
+   "texto": "With the availability of rasburicase, hyperphosphatemia has replaced hyperuricemia as the main cause of nephrotoxic effects in tumor lysis."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el ácido úrico está bajo después de la rasburicasa.",
+  "No: se relaciona con los inhibidores de la xantina oxidasa, que no recibió.",
+  "Correcta: fósforo alto con calcio bajo tras la lisis.",
+  "No: no explica el cambio brusco del fósforo y el calcio tras la quimioterapia."
+ ]
+},
+{
+ "id": "mi-c319",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma de Hodgkin: biopsia inicial",
+ "difficulty": "basica",
+ "src": "jama_hodgkin26",
+ "vignette": "Mujer de 27 años con una adenopatía supraclavicular de 3 cm, firme e indolora, de 2 meses de evolución. Tiene <span class='hy'>prurito generalizado sin lesiones primarias</span> y la radiografía muestra ensanchamiento mediastinal. ¿Cuál es el estudio preferido para confirmar el diagnóstico?",
+ "options": [
+  "Biopsia escisional del ganglio",
+  "Biopsia con aguja gruesa del ganglio",
+  "Aspiración con aguja fina del ganglio",
+  "Biopsia de médula ósea"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el linfoma de Hodgkin clásico las células de Reed-Sternberg son escasas y se necesita ver la arquitectura del ganglio. Por eso se prefiere la biopsia escisional sobre la aguja gruesa.",
+ "pearl": "Sospecha de Hodgkin: ganglio completo, no un fragmento.",
+ "trap": "Conformarse con una punción no diagnóstica y descartar el linfoma.",
+ "cita": [
+  {
+   "donde": "Patel KK, Moskowitz AJ, JAMA 2026, figura de diagnóstico y manejo",
+   "texto": "Lymph node biopsy to confirm cHL diagnosis (excisional preferred over core needle biopsy)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite ver la arquitectura y hallar células escasas.",
+  "No: es una alternativa, pero da menos tejido y la escisional se prefiere.",
+  "No: no conserva la arquitectura del ganglio.",
+  "No: no es el estudio que confirma el diagnóstico en una paciente con un ganglio accesible."
+ ]
+},
+{
+ "id": "mi-c320",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma de Hodgkin: estadificación",
+ "difficulty": "residencia",
+ "src": "jama_hodgkin26",
+ "vignette": "Hombre de 30 años con linfoma de Hodgkin clásico confirmado en un ganglio cervical. Sin fiebre ni pérdida de peso. <span class='hy'>El hemograma es normal</span>. ¿Cómo se completa la estadificación?",
+ "options": [
+  "Tomografía contrastada más biopsia de médula ósea",
+  "PET/CT, sin biopsia de médula ósea",
+  "PET/CT más biopsia de médula ósea",
+  "Resonancia corporal más gammagrafía ósea"
+ ],
+ "correct": 1,
+ "whyCorrect": "La estadificación se hace con PET/CT, más exacta que la tomografía sola y muy sensible para el compromiso óseo. La biopsia de médula se reserva para citopenias sin explicación, y este hemograma es normal.",
+ "pearl": "Hodgkin: PET/CT para todos; médula solo si hay citopenias sin explicación.",
+ "trap": "Pedir biopsia de médula de rutina.",
+ "cita": [
+  {
+   "donde": "Patel KK, Moskowitz AJ, JAMA 2026, figura de diagnóstico y manejo",
+   "texto": "Positron emission tomography (PET)/computed tomography (CT) Bone marrow biopsy for patients with unexplained cytopenias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la tomografía sola es menos exacta, y no hay citopenias que indiquen la biopsia.",
+  "Correcta: PET/CT, y la médula solo si hay citopenias sin explicación.",
+  "No: el PET/CT es correcto, pero la biopsia de médula no está indicada aquí.",
+  "No: no es la estrategia de estadificación recomendada."
+ ]
+},
+{
+ "id": "mi-c321",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Linfoma de Hodgkin: inmunohistoquímica",
+ "difficulty": "dificil",
+ "src": "jama_hodgkin26",
+ "vignette": "Biopsia de ganglio mediastinal en una mujer de 25 años: células grandes aisladas sobre un fondo inflamatorio mixto. La inmunohistoquímica de esas células muestra <span class='hy'>CD30 y CD15 positivos, PAX5 débil, CD20 y CD45 negativos</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Linfoma de Hodgkin clásico",
+  "Hodgkin con predominio linfocítico nodular",
+  "Linfoma mediastinal primario de células B",
+  "Linfoma anaplásico de células grandes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las células de Reed-Sternberg expresan CD30 y CD15, tienen PAX5 débil y carecen de los antígenos B clásicos (CD19, CD20 y CD79a) y de CD45. El fondo inflamatorio forma casi todo el tumor.",
+ "pearl": "Reed-Sternberg: CD30+, CD15+, PAX5 débil, CD20− y CD45−.",
+ "trap": "Descartar un origen B porque el CD20 es negativo.",
+ "cita": [
+  {
+   "donde": "Patel KK, Moskowitz AJ, JAMA 2026, diagnóstico",
+   "texto": "typically express CD30 and CD15, have weak expression of PAX5, and lack classic B-cell antigens (CD19, CD20, and CD79a) and the common leukocyte antigen (CD45)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el perfil típico de la célula de Reed-Sternberg.",
+  "No: sus células expresan CD20 y CD45, y no CD30 ni CD15.",
+  "No: expresa CD20 y CD45.",
+  "No: es de estirpe T, por lo que no expresa PAX5."
+ ]
+},
+{
+ "id": "mi-c322",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma de Hodgkin: seguimiento después de radioterapia",
+ "difficulty": "dificil",
+ "src": "jama_hodgkin26",
+ "vignette": "Mujer de 31 años, en remisión de un linfoma de Hodgkin tratado con quimioterapia y <span class='hy'>radioterapia mediastinal a los 20 años</span>. No tiene síntomas, el examen de mama es normal y no hay antecedentes familiares. ¿Qué tamizaje de cáncer de mama le corresponde?",
+ "options": [
+  "Mamografía cada dos años desde los 50 años",
+  "Mamografía anual desde los 40 años",
+  "Ecografía mamaria anual desde ahora",
+  "Mamografía y resonancia anuales desde ahora"
+ ],
+ "correct": 3,
+ "whyCorrect": "En mujeres que recibieron radioterapia en el mediastino o la axila entre los 10 y los 30 años se recomienda tamizaje anual con mamografía y resonancia desde los 25 años. El riesgo de segundas neoplasias puede seguir elevado más de 25 años.",
+ "pearl": "Radioterapia torácica entre los 10 y los 30 años: mamografía + resonancia cada año desde los 25.",
+ "trap": "Aplicarle el tamizaje de la población general.",
+ "cita": [
+  {
+   "donde": "Patel KK, Moskowitz AJ, JAMA 2026, supervivencia",
+   "texto": "axilla between ages 10 and 30 years, the NCCN recommends annual breast screening (both mammography and magnetic resonance imaging) starting at age 25 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese esquema es para riesgo promedio.",
+  "No: inicia tarde para su riesgo y omite la resonancia.",
+  "No: la ecografía sola no es el tamizaje recomendado.",
+  "Correcta: ya pasó los 25 años y tiene el antecedente de radioterapia."
+ ]
+},
+{
+ "id": "mi-c323",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: tamizaje en trabajo nocturno",
+ "difficulty": "residencia",
+ "src": "nrdp_cushing25",
+ "vignette": "Enfermera de 36 años con estrías violáceas anchas, debilidad proximal e hipertensión reciente. No toma medicamentos. <span class='hy'>Trabaja en turnos nocturnos rotativos</span>. Su función renal es normal. ¿Qué combinación de pruebas eliges para el tamizaje de hipercortisolismo?",
+ "options": [
+  "Dos cortisoles salivales nocturnos y supresión con 1 mg",
+  "Dos cortisoles salivales nocturnos y dos cortisoles libres en orina",
+  "Cortisol sérico de la mañana y ACTH plasmática",
+  "Cortisol libre en orina en dos muestras y supresión con 1 mg"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se eligen al menos dos pruebas según la persona. En quien trabaja por turnos se pierde el ritmo circadiano, así que el cortisol salival nocturno puede salir alto sin enfermedad y no debe usarse. Quedan el cortisol libre urinario y la supresión con dexametasona.",
+ "pearl": "Trabajo por turnos: el cortisol salival nocturno no sirve.",
+ "trap": "Usar la misma pareja de pruebas en todos los pacientes.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, tamizaje",
+   "texto": "at least two tests should be chosen based on individual patient characteristics"
+  },
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, tamizaje",
+   "texto": "shift workers tend to lose their diurnal rhythm; thus, a bedtime salivary cortisol measurement might be (appropriately) abnormal and should not be used"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: incluye el cortisol salival, que no es interpretable en ella.",
+  "No: también incluye el cortisol salival.",
+  "No: el cortisol matutino no es prueba de tamizaje, y la ACTH se mide después de confirmar.",
+  "Correcta: ninguna de las dos depende del ritmo circadiano conservado."
+ ]
+},
+{
+ "id": "mi-c324",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de Cushing: supresión alterada con anticonceptivo",
+ "difficulty": "dificil",
+ "src": "nrdp_cushing25",
+ "vignette": "Mujer de 29 años con aumento de peso. No tiene estrías ni debilidad. Toma <span class='hy'>un anticonceptivo oral con estrógeno</span>. El cortisol después de 1 mg de dexametasona no suprime, con nivel de dexametasona adecuado. <span class='hy'>Dos cortisoles libres urinarios son normales</span>. ¿Qué explica mejor la prueba alterada?",
+ "options": [
+  "Enfermedad de Cushing en fase temprana",
+  "Metabolismo rápido de la dexametasona",
+  "Aumento de la globulina fijadora de cortisol",
+  "Adenoma suprarrenal con secreción leve"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estrógeno oral aumenta la globulina fijadora de cortisol. El cortisol sérico total sube aunque el libre sea normal, y la prueba de supresión sale falsamente alterada. Se mide la globulina y, si está alta, se suspende el estrógeno de 4 a 6 semanas y se repite.",
+ "pearl": "Estrógeno oral: sube la globulina fijadora y da falsos positivos en la supresión con dexametasona.",
+ "trap": "Pasar a buscar la causa sin confirmar el hipercortisolismo.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, tabla 2, pruebas de tamizaje",
+   "texto": "Can be falsely abnormal in patients with elevated CBG (secondary to oral oestrogen) or in those with fast metabolism of dexamethasone"
+  },
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, tabla 2, pruebas de tamizaje",
+   "texto": "measure CBG (if high, discontinue oestrogen for 4–6 weeks)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin signos específicos y con cortisol urinario normal, primero se explica el falso positivo.",
+  "No: daría un nivel bajo de dexametasona, y el suyo es adecuado.",
+  "Correcta: sube el cortisol total medido, no el libre.",
+  "No: es menos probable que el efecto conocido del estrógeno, que hay que descartar primero."
+ ]
+},
+{
+ "id": "mi-c325",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: primer paso después de confirmar",
+ "difficulty": "basica",
+ "src": "nrdp_cushing25",
+ "vignette": "Hombre de 41 años con fracturas vertebrales, plétora facial y estrías violáceas. No usa glucocorticoides. <span class='hy'>El cortisol libre urinario y la supresión con 1 mg son claramente anormales, en dos ocasiones</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Resonancia de hipófisis con gadolinio",
+  "Tomografía de glándulas suprarrenales",
+  "Medición de ACTH en plasma",
+  "Cateterismo de senos petrosos inferiores"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con el hipercortisolismo confirmado, el primer paso para hallar la causa es la ACTH plasmática. Si está baja, el origen es suprarrenal; si es normal o alta, el origen es hipofisario o ectópico. La imagen se elige según ese resultado.",
+ "pearl": "Primero confirmar, después ACTH y por último la imagen.",
+ "trap": "Pedir la imagen primero: los nódulos incidentales de hipófisis y suprarrenal son frecuentes y confunden.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, diagnóstico diferencial",
+   "texto": "measurement of plasma ACTH is the first step to determine the aetiology of CS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo se justifica si la ACTH no está suprimida.",
+  "No: solo se justifica si la ACTH está baja.",
+  "Correcta: separa las causas dependientes e independientes de ACTH.",
+  "No: es invasivo y se usa cuando ya se sabe que depende de ACTH."
+ ]
+},
+{
+ "id": "mi-c326",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: ACTH suprimida",
+ "difficulty": "residencia",
+ "src": "nrdp_cushing25",
+ "vignette": "Mujer de 47 años con hipercortisolismo confirmado, sin uso de glucocorticoides. <span class='hy'>La ACTH plasmática es menor de 5 pg/mL en dos mediciones</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Resonancia de hipófisis",
+  "Supresión con 8 mg de dexametasona",
+  "Tomografía de tórax",
+  "Imagen de las glándulas suprarrenales"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una ACTH menor de 10 pg/mL indica que el cortisol no depende de ACTH: la fuente es suprarrenal. Se piden imágenes de las suprarrenales para distinguir una masa unilateral de una enfermedad bilateral.",
+ "pearl": "ACTH baja: mira las suprarrenales. ACTH de 20 o más: empieza por la hipófisis.",
+ "trap": "Pedir resonancia de hipófisis en todo síndrome de Cushing.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, diagnóstico diferencial",
+   "texto": "Patients with low plasma ACTH values should next undergo adrenal gland imaging to identify unilateral solitary masses (adenoma or carcinoma) or bilateral masses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el paso inicial cuando la ACTH es de 20 pg/mL o más.",
+  "No: ayuda a separar origen hipofisario de ectópico, ambos con ACTH no suprimida.",
+  "No: busca un tumor productor de ACTH, que no la tendría suprimida.",
+  "Correcta: la ACTH suprimida señala origen suprarrenal."
+ ]
+},
+{
+ "id": "mi-c327",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: lesión hipofisaria pequeña",
+ "difficulty": "avanzada",
+ "src": "nrdp_cushing25",
+ "vignette": "Mujer de 38 años con hipercortisolismo confirmado y <span class='hy'>ACTH de 58 pg/mL</span>. La resonancia de hipófisis muestra una <span class='hy'>lesión de 4 mm</span>. La tomografía de tórax es normal. Se dispone de todos los estudios. ¿Cuál tiene la mejor exactitud para definir el origen de la ACTH?",
+ "options": [
+  "Supresión con 8 mg de dexametasona",
+  "Estimulación con desmopresina",
+  "Muestreo de senos petrosos inferiores",
+  "Repetir la resonancia en 3 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una lesión menor de 6 mm no basta para diagnosticar enfermedad de Cushing: cerca del 10 % de las personas sanas tiene una lesión hipofisaria de hasta 6 mm. El muestreo bilateral de senos petrosos inferiores es el estudio con mejor exactitud para separar origen hipofisario de ectópico.",
+ "pearl": "ACTH alta con lesión hipofisaria pequeña o ausente: senos petrosos, si están disponibles.",
+ "trap": "Llevar a cirugía de hipófisis por un hallazgo que puede ser incidental.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, figura 5, diagnóstico diferencial",
+   "texto": "Of these, BIPSS has the best diagnostic accuracy, but is not always available."
+  },
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, diagnóstico diferencial",
+   "texto": "10% of healthy people have a pituitary lesion on MRI up to 6 mm in size, which could be mistaken for CD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una alternativa no invasiva, con menor exactitud.",
+  "No: también es alternativa, con menor exactitud.",
+  "Correcta: compara la ACTH de los senos petrosos con la periférica.",
+  "No: retrasa el diagnóstico y no aclara el origen."
+ ]
+},
+{
+ "id": "mi-c328",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de Cushing: suspensión de un producto con glucocorticoide",
+ "difficulty": "residencia",
+ "src": "nrdp_cushing25",
+ "vignette": "Mujer de 58 años que tomó durante 14 meses <span class='hy'>unas cápsulas «naturales» para la artrosis</span>, compradas por internet. Tiene cara redonda, equimosis y brazos delgados. Las suspendió hace una semana y presenta fatiga intensa, náuseas e hipotensión. <span class='hy'>Cortisol matutino y ACTH bajos</span>; sodio y potasio normales. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Insuficiencia suprarrenal primaria autoinmune",
+  "Adenoma suprarrenal productor de cortisol",
+  "Secreción ectópica de ACTH",
+  "Insuficiencia suprarrenal por glucocorticoide exógeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "Algunos tónicos y preparados herbales contienen glucocorticoides. El uso prolongado causa síndrome de Cushing exógeno y suprime el eje hipotálamo-hipófisis-suprarrenal. Al suspenderlos de golpe aparece insuficiencia suprarrenal, con cortisol y ACTH bajos.",
+ "pearl": "Aspecto cushingoide con cortisol bajo: busca un glucocorticoide exógeno.",
+ "trap": "Preguntar solo por medicamentos formulados y omitir productos naturales, cremas e inhaladores.",
+ "cita": [
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, recuadro 2, Cushing exógeno",
+   "texto": "by glucocorticoid-containing tonics or herbal preparations"
+  },
+  {
+   "donde": "Nieman LK et al., Nat Rev Dis Primers 2025;11:4, recuadro 2, Cushing exógeno",
+   "texto": "The associated suppression of the hypothalamic–pituitary–adrenal (HPA) axis confers a risk of adrenal insufficiency if glucocorticoids are discontinued or the dose becomes subphysiological"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tendría ACTH alta, y no explica el aspecto cushingoide.",
+  "No: la ACTH estaría baja, pero el cortisol no.",
+  "No: la ACTH y el cortisol estarían altos.",
+  "Correcta: eje suprimido por el producto y suspensión brusca."
+ ]
 }
 ],
   "fichas": [
