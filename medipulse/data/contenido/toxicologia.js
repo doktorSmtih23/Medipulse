@@ -1010,6 +1010,223 @@ MP_CONTENIDO.agregar({
   "No: la diferencia descrita está en la coagulación.",
   "No: la diferencia descrita está en la coagulación."
  ]
+},
+{
+ "id": "tox-c30",
+ "tipo": "diagnostico",
+ "topic": "Serpientes y alacranes · Escorpiones: clasificar la gravedad",
+ "difficulty": "dificil",
+ "src": "toxins_esc21",
+ "vignette": "Niño de 8 años picado por un escorpión en Tolima hace una hora. Está <span class='hy'>agitado, con distonía, priapismo</span> y diarrea. Presión y ritmo cardiaco normales; responde al llamado. ¿Cómo clasificas el cuadro en la escala colombiana?",
+ "options": [
+  "Manifestación local",
+  "Leve",
+  "Moderado",
+  "Grave"
+ ],
+ "correct": 2,
+ "whyCorrect": "La agitación, la distonía, el priapismo y la diarrea son manifestaciones sistémicas moderadas. No hay arritmia, choque, edema pulmonar, coma ni convulsiones.",
+ "pearl": "La pancreatitis también entra en el grupo moderado.",
+ "trap": "Llamarlo leve porque los signos vitales son normales.",
+ "cita": [
+  {
+   "donde": "Mendoza-Tobar 2021 (Colombia), introducción",
+   "texto": "Moderate systemic manifestations: confusion, psychomotor agitation; ataxia, diarrhea; dystonia, priapism, and pancreatitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay compromiso sistémico.",
+  "No: hay signos neurológicos y autonómicos.",
+  "Correcta: esos signos definen el grupo moderado.",
+  "No: no hay compromiso cardiovascular ni coma."
+ ]
+},
+{
+ "id": "tox-c31",
+ "tipo": "diagnostico",
+ "topic": "Serpientes y alacranes · Escorpiones: criterio de gravedad",
+ "difficulty": "residencia",
+ "src": "toxins_esc21",
+ "vignette": "Niña de 5 años picada por <span class='hy'>Tityus pachyurus</span>. ¿Cuál de estos hallazgos la clasifica como un caso grave?",
+ "options": [
+  "Sialorrea",
+  "Edema pulmonar",
+  "Vómito aislado",
+  "Hiperestesia"
+ ],
+ "correct": 1,
+ "whyCorrect": "El edema pulmonar, las arritmias, la hipotensión, el coma y el estado convulsivo definen el cuadro grave.",
+ "pearl": "El edema pulmonar se explica por la descarga de catecolaminas y el daño vascular.",
+ "trap": "Medir la gravedad por el dolor en el sitio de la picadura.",
+ "cita": [
+  {
+   "donde": "Mendoza-Tobar 2021 (Colombia), introducción",
+   "texto": "Severe systemic manifestations: ventricular arrhythmias, hypotension; bradycardia, cardiovascular collapse, pulmonary edema"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una manifestación leve.",
+  "Correcta: es compromiso cardiopulmonar.",
+  "No: por sí solo no la hace grave.",
+  "No: es una manifestación local."
+ ]
+},
+{
+ "id": "tox-c32",
+ "tipo": "datos",
+ "topic": "Serpientes y alacranes · Escorpiones: especie según la región",
+ "difficulty": "dificil",
+ "src": "toxins_esc21",
+ "vignette": "Llega un paciente picado por un escorpión en un bosque seco del <span class='hy'>valle medio del río Magdalena</span>. ¿Qué especie de importancia médica es la más probable?",
+ "options": [
+  "Centruroides margaritatus",
+  "Tityus serrulatus",
+  "Leiurus quinquestriatus",
+  "Tityus pachyurus"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tityus pachyurus vive en Tolima, Cundinamarca, Boyacá, Antioquia y Huila. Su veneno es de los más tóxicos del país.",
+ "pearl": "Centruroides margaritatus predomina en Valle del Cauca, Cauca y Nariño.",
+ "trap": "Atribuir todos los casos a Centruroides.",
+ "cita": [
+  {
+   "donde": "Mendoza-Tobar 2021 (Colombia), introducción",
+   "texto": "inhabits dry forests in the middle sector of the Magdalena River Valley (central Colombia)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: predomina en el suroccidente.",
+  "No: es una especie de Brasil.",
+  "No: es una especie del Viejo Mundo.",
+  "Correcta: habita esa región."
+ ]
+},
+{
+ "id": "tox-c33",
+ "tipo": "datos",
+ "topic": "Serpientes y alacranes · Escorpiones: quién tiene más riesgo",
+ "difficulty": "basica",
+ "src": "toxins_esc21",
+ "vignette": "En un puesto rural atienden a cuatro personas picadas por la misma especie de escorpión. Todas tienen solo dolor. ¿<span class='hy'>Quién tiene mayor riesgo</span> de un cuadro grave?",
+ "options": [
+  "Niño de 4 años",
+  "Adolescente de 16 años",
+  "Mujer de 30 años",
+  "Hombre de 45 años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los menores de 7 años y los ancianos tienen más riesgo de cuadros graves y muerte. En ellos la vigilancia debe ser más estricta.",
+ "pearl": "También pesan la especie, el tamaño del ejemplar y la demora en consultar.",
+ "trap": "Dar salida temprana al niño porque solo tiene dolor.",
+ "cita": [
+  {
+   "donde": "Mendoza-Tobar 2021 (Colombia), introducción",
+   "texto": "from severe to lethal on children under seven years of age; or elderly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es menor de 7 años.",
+  "No: está fuera de los grupos de mayor riesgo.",
+  "No: está fuera de los grupos de mayor riesgo.",
+  "No: está fuera de los grupos de mayor riesgo."
+ ]
+},
+{
+ "id": "tox-c34",
+ "tipo": "conducta",
+ "topic": "Serpientes y alacranes · Escorpiones: dolor local",
+ "difficulty": "residencia",
+ "src": "toxins_esc22",
+ "vignette": "Mujer de 35 años picada por un escorpión en la mano. Tiene <span class='hy'>dolor urente intenso sin signos sistémicos</span>. Ya lavaste la herida. ¿Qué analgesia prefieres al inicio?",
+ "options": [
+  "Hielo local",
+  "Acetaminofén oral",
+  "Lidocaína con prilocaína tópica",
+  "Dexametasona intramuscular"
+ ],
+ "correct": 2,
+ "whyCorrect": "El anestésico tópico controla el dolor local mejor que el acetaminofén y que el frío. Si el dolor es muy intenso, se puede necesitar un opioide.",
+ "pearl": "No hacen falta antibióticos profilácticos.",
+ "trap": "Dar corticoide: no ayuda y podría favorecer el edema pulmonar.",
+ "cita": [
+  {
+   "donde": "Vaucel 2022, sección 5.1",
+   "texto": "The effectiveness of this approach is superior to that of paracetamol or external cooling"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos eficaz.",
+  "No: es menos eficaz.",
+  "Correcta: es la opción local más eficaz.",
+  "No: no se recomienda."
+ ]
+},
+{
+ "id": "tox-c35",
+ "tipo": "conducta",
+ "topic": "Serpientes y alacranes · Escorpiones: hipertensión por catecolaminas",
+ "difficulty": "avanzada",
+ "src": "toxins_esc22",
+ "vignette": "Hombre de 28 años con envenenamiento grave por escorpión. Está sudoroso, con <span class='hy'>presión de 190/115 mmHg y taquicardia</span>. Ya recibe soporte y se gestiona el antiveneno. ¿Qué medicamento se dirige al mecanismo de la hipertensión?",
+ "options": [
+  "Enalapril",
+  "Prazosina",
+  "Losartán",
+  "Hidralazina"
+ ],
+ "correct": 1,
+ "whyCorrect": "El veneno provoca una descarga de catecolaminas. La prazosina bloquea los receptores alfa y se ha asociado con menor mortalidad y estancia.",
+ "pearl": "En el choque cardiogénico se usa dobutamina.",
+ "trap": "Dar un inhibidor de la enzima convertidora: empeora el pronóstico en la fase inicial.",
+ "cita": [
+  {
+   "donde": "Vaucel 2022, sección 5.2",
+   "texto": "It is prescribed for hypertension caused by catecholaminergic discharge induced by scorpion venom"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar el pronóstico.",
+  "Correcta: bloquea el efecto de las catecolaminas.",
+  "No: puede empeorar el pronóstico.",
+  "No: puede activar más el sistema simpático."
+ ]
+},
+{
+ "id": "tox-c36",
+ "tipo": "conducta",
+ "topic": "Serpientes y alacranes · Escorpiones: cuánto observar al asintomático",
+ "difficulty": "dificil",
+ "src": "toxins_esc22",
+ "vignette": "Niño de 10 años picado por un escorpión de especie peligrosa. Han pasado <span class='hy'>5 horas y sigue sin síntomas</span>. Signos vitales y glucometría normales. ¿Qué decides?",
+ "options": [
+  "Hospitalizar 24 horas",
+  "Trasladar a cuidado intensivo",
+  "Aplicar antiveneno preventivo",
+  "Dar salida con signos de alarma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Quien sigue asintomático 4 horas o más después de la picadura tiene buen pronóstico y no requiere más vigilancia médica.",
+ "pearl": "Si aparece cualquier signo, la observación se prolonga según la gravedad.",
+ "trap": "Aplicar antiveneno sin envenenamiento.",
+ "cita": [
+  {
+   "donde": "Vaucel 2022, sección 5.3",
+   "texto": "The absence of symptoms four hours or more after envenomation is associated with a good prognosis and patients no longer require medical monitoring"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: superó el periodo de observación.",
+  "No: no tiene signos de gravedad.",
+  "No: no hay envenenamiento que tratar.",
+  "Correcta: superó las 4 horas sin síntomas."
+ ]
 }
 ],
   "fichas": [],

@@ -19851,6 +19851,506 @@ MP_CONTENIDO.agregar({
   "No: no alcanza el mínimo.",
   "Correcta: es el mínimo recomendado."
  ]
+},
+{
+ "id": "mi-c590",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: diagnóstico",
+ "difficulty": "residencia",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 26 años, índice de masa corporal de 36. Cefalea diaria, tinnitus pulsátil y visión que se apaga por segundos al agacharse. Hay <span class='hy'>papiledema bilateral con resonancia y venografía normales</span>. LCR de composición normal con presión de 32 cm H₂O. ¿Qué diagnóstico haces?",
+ "options": [
+  "Migraña crónica",
+  "Hidrocefalia comunicante",
+  "Trombosis de senos venosos cerebrales",
+  "Hipertensión intracraneal idiopática"
+ ],
+ "correct": 3,
+ "whyCorrect": "Reúne papiledema, neuroimagen sin lesión, LCR normal y presión de apertura mayor de 25 cm H₂O. Es un diagnóstico de exclusión.",
+ "pearl": "El perfil típico es una mujer joven con obesidad.",
+ "trap": "Tratarla como migraña sin mirar el fondo de ojo.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, introducción",
+   "texto": "It is, first and foremost, a diagnosis of exclusion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no produce papiledema.",
+  "No: los ventrículos estarían dilatados.",
+  "No: la venografía es normal.",
+  "Correcta: cumple los criterios."
+ ]
+},
+{
+ "id": "mi-c591",
+ "tipo": "conducta",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: posición en la punción lumbar",
+ "difficulty": "dificil",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 30 años con papiledema y resonancia normal. Le harás una punción lumbar <span class='hy'>para medir la presión de apertura</span>. ¿En qué condiciones la mides?",
+ "options": [
+  "Sentada, con el tronco flexionado",
+  "Decúbito lateral, piernas extendidas",
+  "Decúbito lateral, rodillas al pecho",
+  "Sedación profunda en decúbito prono"
+ ],
+ "correct": 1,
+ "whyCorrect": "La medición válida se hace despierta, relajada, en decúbito lateral y con las piernas extendidas.",
+ "pearl": "La sedación puede causar hipercapnia y elevar la presión de forma falsa.",
+ "trap": "Diagnosticar por una presión tomada en posición sentada.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, punción lumbar",
+   "texto": "in lateral decubitus, with legs straight and the patient relaxed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la posición sentada eleva la presión.",
+  "Correcta: evita valores falsamente altos.",
+  "No: flexionar las rodillas eleva la presión.",
+  "No: la hipercapnia eleva la presión."
+ ]
+},
+{
+ "id": "mi-c592",
+ "tipo": "datos",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: presión de apertura",
+ "difficulty": "basica",
+ "src": "sir_iih25",
+ "vignette": "Hombre de 34 años, obeso, con papiledema, neuroimagen normal y LCR de composición normal. ¿<span class='hy'>A partir de qué presión de apertura</span> se cumple el criterio en el adulto?",
+ "options": [
+  "15 cm H₂O",
+  "20 cm H₂O",
+  "25 cm H₂O",
+  "35 cm H₂O"
+ ],
+ "correct": 2,
+ "whyCorrect": "El criterio en el adulto es una presión de 25 cm H₂O o más, medida en condiciones correctas.",
+ "pearl": "Entre 20 y 25 hay una zona gris que se interpreta con el cuadro clínico.",
+ "trap": "Descartar la enfermedad con una sola cifra limítrofe.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tabla 2",
+   "texto": "Elevated lumbar puncture (LP) opening pressure (≥250 mm CSF in adults"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una presión normal.",
+  "No: entra en la zona gris.",
+  "Correcta: es el umbral del adulto.",
+  "No: exigiría una presión mayor de la necesaria."
+ ]
+},
+{
+ "id": "mi-c593",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: causa farmacológica",
+ "difficulty": "residencia",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 19 años, delgada, con cefalea y papiledema desde hace 3 semanas. La resonancia y la venografía son normales. Toma <span class='hy'>minociclina para el acné</span>, omeprazol, loratadina y hierro. ¿Cuál explica el cuadro?",
+ "options": [
+  "Minociclina",
+  "Omeprazol",
+  "Loratadina",
+  "Hierro oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las tetraciclinas pueden causar hipertensión intracraneal secundaria. La vitamina A y la isotretinoína también, y suelen usarse en la misma población.",
+ "pearl": "Si hay una causa clara, no se le llama idiopática.",
+ "trap": "No preguntar por el tratamiento del acné.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tabla 1",
+   "texto": "Tetracycline, minocycline, doxycycline, nalidixic acid, sulfa drugs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una causa reconocida.",
+  "No: no se asocia a este cuadro.",
+  "No: no se asocia a este cuadro.",
+  "No: la anemia es la que se asocia, no el hierro."
+ ]
+},
+{
+ "id": "mi-c594",
+ "tipo": "conducta",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 28 años con hipertensión intracraneal idiopática, papiledema leve y <span class='hy'>agudeza y campos visuales conservados</span>. Ya empezó un plan para bajar de peso. ¿Qué medicamento inicias?",
+ "options": [
+  "Prednisona",
+  "Acetazolamida",
+  "Furosemida",
+  "Propranolol"
+ ],
+ "correct": 1,
+ "whyCorrect": "La acetazolamida es de primera línea: reduce la producción de LCR. Acompaña a la pérdida de peso, que es la medida de base.",
+ "pearl": "El topiramato es alternativa si predomina la cefalea o no se tolera la acetazolamida.",
+ "trap": "Usar corticoides de rutina: al retirarlos la presión puede volver a subir.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tratamiento médico",
+   "texto": "Carbonic anhydrase inhibitors like Acetazolamide or Theozolamide are first-line agents"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda de rutina.",
+  "Correcta: es la primera línea.",
+  "No: es de segunda línea.",
+  "No: no reduce la presión intracraneal."
+ ]
+},
+{
+ "id": "mi-c595",
+ "tipo": "conducta",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: medida con más efecto",
+ "difficulty": "basica",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 31 años con índice de masa corporal de 38 e hipertensión intracraneal idiopática sin amenaza visual. Pregunta <span class='hy'>qué puede hacer por su cuenta</span> para mejorar la enfermedad. ¿Qué le recomiendas primero?",
+ "options": [
+  "Suspender la cafeína",
+  "Dormir en posición semisentada",
+  "Bajar de peso de forma sostenida",
+  "Restringir los líquidos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Bajar de peso es el primer paso más eficaz. Puede mejorar los síntomas y resolver el papiledema.",
+ "pearl": "En un estudio, perder cerca de 15 % del peso redujo la presión unos 8 cm H₂O.",
+ "trap": "Limitar el tratamiento a los medicamentos.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tratamiento médico",
+   "texto": "Weight loss is the most effective and ideal first step in the management of IIH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no modifica la enfermedad.",
+  "No: no modifica la enfermedad.",
+  "Correcta: es la medida más eficaz.",
+  "No: no modifica la enfermedad."
+ ]
+},
+{
+ "id": "mi-c596",
+ "tipo": "conducta",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: forma fulminante",
+ "difficulty": "avanzada",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 24 años con hipertensión intracraneal idiopática. En 5 días <span class='hy'>perdió visión hasta contar dedos</span>, con papiledema grave pese a acetazolamida a dosis plena. ¿Qué haces?",
+ "options": [
+  "Agregar topiramato y control en 2 semanas",
+  "Cambiar a furosemida y control en 1 semana",
+  "Pasar a cirugía urgente para salvar la visión",
+  "Continuar igual y medir campos en un mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pérdida visual rápida exige un procedimiento urgente: derivación de LCR o descompresión de la vaina del nervio óptico.",
+ "pearl": "Las punciones evacuadoras y el corticoide intravenoso solo sirven de puente.",
+ "trap": "Ajustar medicamentos orales mientras se pierde la visión.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tratamiento",
+   "texto": "The latter is reserved for worsening papilledema and vision loss despite optimal medical management"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa la descompresión.",
+  "No: retrasa la descompresión.",
+  "Correcta: la visión está en riesgo inmediato.",
+  "No: permite una pérdida irreversible."
+ ]
+},
+{
+ "id": "mi-c597",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: visión doble",
+ "difficulty": "dificil",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 29 años con hipertensión intracraneal idiopática. Refiere <span class='hy'>visión doble horizontal que empeora al mirar lejos</span>. El ojo derecho no abduce por completo. ¿Qué par craneal está afectado?",
+ "options": [
+  "Tercero",
+  "Cuarto",
+  "Quinto",
+  "Sexto"
+ ],
+ "correct": 3,
+ "whyCorrect": "El sexto par inerva el recto lateral, que abduce el ojo. Se afecta por la presión intracraneal alta sin que haya una lesión focal.",
+ "pearl": "Sin papiledema, la parálisis del sexto par permite el diagnóstico si se cumplen los demás criterios.",
+ "trap": "Buscar una lesión del tronco porque hay un par craneal afectado.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, tabla 2",
+   "texto": "the patient has a unilateral or bilateral abducens nerve palsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causaría ptosis y falla de la aducción.",
+  "No: causaría visión doble vertical.",
+  "No: da la sensibilidad de la cara.",
+  "Correcta: mueve el recto lateral."
+ ]
+},
+{
+ "id": "mi-c598",
+ "tipo": "conducta",
+ "topic": "Neurología · Hipertensión intracraneal idiopática: cómo seguir la respuesta",
+ "difficulty": "dificil",
+ "src": "sir_iih25",
+ "vignette": "Mujer de 33 años con hipertensión intracraneal idiopática tratada por 3 meses. Dice que <span class='hy'>la cefalea sigue igual</span>. ¿Con qué evalúas si el tratamiento está funcionando?",
+ "options": [
+  "Intensidad de la cefalea",
+  "Fondo de ojo y campos visuales",
+  "Resonancia cerebral mensual",
+  "Punción lumbar mensual"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cefalea puede persistir aunque mejoren el papiledema y la visión. El seguimiento se hace con el examen oftalmológico y los campos visuales.",
+ "pearl": "El defecto del campo visual suele aparecer antes de que la persona lo note.",
+ "trap": "Escalar a cirugía solo por la cefalea.",
+ "cita": [
+  {
+   "donde": "Cuellar y Shah 2025, cefalea",
+   "texto": "making headache an unreliable indicator of treatment success"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un indicador poco fiable.",
+  "Correcta: miden lo que se quiere proteger.",
+  "No: no mide la respuesta visual.",
+  "No: no hace falta de rutina."
+ ]
+},
+{
+ "id": "mi-c599",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Neuritis óptica: forma típica",
+ "difficulty": "residencia",
+ "src": "fneur_on25",
+ "vignette": "Mujer de 27 años con pérdida visual moderada del ojo derecho en 4 días. Le duele al mover el ojo. El <span class='hy'>disco óptico se ve normal</span> y la resonancia muestra realce corto del nervio. ¿A qué enfermedad se asocia más este patrón?",
+ "options": [
+  "Esclerosis múltiple",
+  "Neuromielitis óptica",
+  "Enfermedad por anticuerpos anti-MOG",
+  "Arteritis de células gigantes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La forma típica es unilateral, leve a moderada, sin edema del disco y con realce corto. Es la relacionada con esclerosis múltiple o idiopática.",
+ "pearl": "La resonancia cerebral ayuda a estimar el riesgo de esclerosis múltiple.",
+ "trap": "Descartar neuritis óptica porque el disco se ve normal.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, tabla 1",
+   "texto": "Short optic nerve enhancement on MRI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el patrón típico.",
+  "No: suele ser grave y con realce largo posterior.",
+  "No: suele tener edema del disco y realce largo.",
+  "No: afecta a mayores de 50 años."
+ ]
+},
+{
+ "id": "mi-c600",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Neuritis óptica: forma grave bilateral",
+ "difficulty": "dificil",
+ "src": "fneur_on25",
+ "vignette": "Mujer de 41 años que perdió la visión de ambos ojos en 3 días. El disco es casi normal. La resonancia muestra <span class='hy'>realce largo posterior que llega al quiasma</span>. ¿Qué anticuerpo pides primero?",
+ "options": [
+  "Anti-MOG",
+  "Anti-receptor de acetilcolina",
+  "Anti-acuaporina 4",
+  "Anti-CRMP5"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pérdida grave, bilateral y con compromiso del quiasma orienta a neuromielitis óptica. Su marcador es el anticuerpo contra la acuaporina 4.",
+ "pearl": "Es la neuritis óptica de peor pronóstico visual y exige tratar pronto.",
+ "trap": "Tratarla como esclerosis múltiple sin pedir el anticuerpo.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, sección 2.2",
+   "texto": "NMOSD-associated ON is linked with AQP4-IgG and often involves the optic chiasm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a edema del disco y realce anterior.",
+  "No: corresponde a miastenia.",
+  "Correcta: es el marcador de neuromielitis óptica.",
+  "No: corresponde a una forma paraneoplásica rara."
+ ]
+},
+{
+ "id": "mi-c601",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Neuritis óptica: edema marcado del disco",
+ "difficulty": "dificil",
+ "src": "fneur_on25",
+ "vignette": "Niño de 9 años con pérdida visual bilateral y <span class='hy'>edema marcado de ambos discos</span>. La resonancia muestra realce anterior largo de los nervios y del tejido que los rodea. Mejora rápido con corticoide. ¿Qué causa es más probable?",
+ "options": [
+  "Esclerosis múltiple",
+  "Neuromielitis óptica con acuaporina 4",
+  "Neuropatía óptica de Leber",
+  "Enfermedad por anticuerpos anti-MOG"
+ ],
+ "correct": 3,
+ "whyCorrect": "La edad pediátrica, el edema del disco y el realce anterior con compromiso perineural son característicos. Suele responder bien al corticoide.",
+ "pearl": "Cerca de la mitad tiene un solo episodio.",
+ "trap": "Diagnosticar esclerosis múltiple en un niño con edema bilateral del disco.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, tabla 1",
+   "texto": "Long anterior optic nerve with perineural enhancement on MRI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser unilateral y sin edema.",
+  "No: el edema es leve y el realce posterior.",
+  "No: es hereditaria y no mejora con corticoide.",
+  "Correcta: reúne edad, edema y realce anterior."
+ ]
+},
+{
+ "id": "mi-c602",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuritis óptica: corticoide por vía oral",
+ "difficulty": "dificil",
+ "src": "fneur_on25",
+ "vignette": "Mujer de 25 años con neuritis óptica típica desde hace 3 días. Su colega propone <span class='hy'>prednisona oral a 1 mg/kg al día</span>. ¿Por qué evitas ese esquema?",
+ "options": [
+  "Retrasa la recuperación visual",
+  "Aumenta el riesgo de recaída",
+  "Causa atrofia óptica",
+  "Impide el diagnóstico por resonancia"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el ensayo principal, la prednisona oral en dosis baja se asoció con más recaídas en los dos primeros años. Por eso se usa corticoide en dosis alta.",
+ "pearl": "La vía oral en dosis alta puede ser equivalente a la intravenosa.",
+ "trap": "Pensar que el problema es la vía oral y no la dosis.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, sección 3.1",
+   "texto": "low-dose oral prednisone (1 mg/kg) was associated with increased risk of ON relapse within the initial 2 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no fue el problema observado.",
+  "Correcta: se asoció con más recaídas.",
+  "No: no se demostró ese efecto.",
+  "No: no impide el estudio."
+ ]
+},
+{
+ "id": "mi-c603",
+ "tipo": "datos",
+ "topic": "Neurología · Neuritis óptica: beneficio de la metilprednisolona",
+ "difficulty": "residencia",
+ "src": "fneur_on25",
+ "vignette": "Hombre de 29 años con neuritis óptica típica. Pregunta qué gana con <span class='hy'>metilprednisolona 1 g al día por 3 días</span>. ¿Qué le explicas?",
+ "options": [
+  "Mejora la visión final",
+  "Previene la esclerosis múltiple",
+  "Acelera la recuperación visual",
+  "Evita la atrofia del nervio"
+ ],
+ "correct": 2,
+ "whyCorrect": "La metilprednisolona acorta el tiempo de recuperación. No cambia la visión a largo plazo en la forma típica.",
+ "pearl": "Por eso, en casos leves se puede decidir con el paciente si se trata u observa.",
+ "trap": "Prometer mejor visión final.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, introducción",
+   "texto": "which has been shown to hasten the recovery of vision but not impact long-term visual outcome of MS and idiopathic forms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la visión final es similar.",
+  "No: no la previene.",
+  "Correcta: es el beneficio demostrado.",
+  "No: no se ha demostrado."
+ ]
+},
+{
+ "id": "mi-c604",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuritis óptica: falta de respuesta al corticoide",
+ "difficulty": "avanzada",
+ "src": "fneur_on25",
+ "vignette": "Mujer de 38 años con neuritis óptica y <span class='hy'>anti-acuaporina 4 positivo</span>. Lleva 3 días con metilprednisolona y la visión sigue en percepción de luz. ¿Qué agregas?",
+ "options": [
+  "Interferón beta",
+  "Recambio plasmático pronto",
+  "Natalizumab mensual",
+  "Prednisona oral y espera"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la neuromielitis óptica el corticoide solo puede ser insuficiente. El recambio plasmático temprano se asocia con mejor visión final.",
+ "pearl": "En series, la recuperación completa fue mucho más frecuente si se iniciaba en los primeros 2 días que después de 20.",
+ "trap": "Esperar semanas la respuesta al corticoide.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, sección 3.1",
+   "texto": "PLEX can be initiated in IVMP-refractory disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la enfermedad.",
+  "Correcta: es la terapia de rescate.",
+  "No: puede desencadenar ataques.",
+  "No: pierde la ventana útil del recambio."
+ ]
+},
+{
+ "id": "mi-c605",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuritis óptica: prevención en la neuromielitis",
+ "difficulty": "avanzada",
+ "src": "fneur_on25",
+ "vignette": "Mujer de 35 años con neuromielitis óptica y <span class='hy'>anti-acuaporina 4 positivo</span>, ya recuperada de un ataque. ¿Cuál de estos medicamentos eliges para prevenir recaídas?",
+ "options": [
+  "Rituximab",
+  "Fingolimod",
+  "Interferón beta",
+  "Natalizumab"
+ ],
+ "correct": 0,
+ "whyCorrect": "El rituximab se usa para prevenir ataques. Fingolimod, interferón y natalizumab sirven en la esclerosis múltiple, pero pueden desencadenar ataques graves aquí.",
+ "pearl": "Otras opciones son eculizumab, inebilizumab y satralizumab.",
+ "trap": "Tratar la neuromielitis óptica como esclerosis múltiple.",
+ "cita": [
+  {
+   "donde": "Chaitanuwong 2025, sección 3.2.2",
+   "texto": "have been reported to trigger severe NMOSD attacks"
+  },
+  {
+   "donde": "Chaitanuwong 2025, sección 3.2.2",
+   "texto": "azathioprine, mycophenolate mofetil, and rituximab, are also commonly used to treat NMOSD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce las recaídas.",
+  "No: puede desencadenar ataques.",
+  "No: puede desencadenar ataques.",
+  "No: puede desencadenar ataques."
+ ]
 }
 ],
   "fichas": [
