@@ -4,6 +4,14 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jcm_cu24", t:"Future of Acute Severe Ulcerative Colitis: A Narrative Review", r:"Journal of Clinical Medicine, 2024;13:7723", y:2024, k:"review", u:"https://doi.org/10.3390/jcm13247723"},
+  {id:"aga_cu24", t:"AGA Living Clinical Practice Guideline on Pharmacological Management of Moderate-to-Severe Ulcerative Colitis", r:"Gastroenterology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1053/j.gastro.2024.10.001"},
+  {id:"eci_mio26", t:"Acute Myocarditis: From Pathophysiology to Risk-Stratified Management. A Clinical Review", r:"European Journal of Clinical Investigation, 2026", y:2026, k:"review", u:"https://doi.org/10.1111/eci.70247"},
+  {id:"rcm_peri26", t:"Pericardial Diseases in Cardiovascular Medicine: Contemporary Diagnosis, Risk Stratification, Multimodality Imaging, and Targeted Anti-Inflammatory Therapy", r:"Reviews in Cardiovascular Medicine, 2026", y:2026, k:"review", u:"https://doi.org/10.31083/RCM50417"},
+  {id:"aabb_iam25", t:"Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines", r:"Annals of Internal Medicine, 2025;178:1469-1477", y:2025, k:"guideline", u:"https://doi.org/10.7326/ANNALS-25-00706"},
+  {id:"aabb_plt25", t:"Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines", r:"JAMA, 2025;334:606-617", y:2025, k:"guideline", u:"https://doi.org/10.1001/jama.2025.7529"},
+  {id:"aabb_gr23", t:"Red Blood Cell Transfusion: 2023 AABB International Guidelines", r:"JAMA, 2023;330:1892-1902", y:2023, k:"guideline", u:"https://doi.org/10.1001/jama.2023.12914"},
+  {id:"abhh_np24", t:"Management of febrile neutropenia: consensus of the Brazilian Association of Hematology, Blood Transfusion and Cell Therapy (ABHH)", r:"Hematology, Transfusion and Cell Therapy, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.htct.2024.11.119"},
   {id:"aaos_iso22", t:"Prevention of Surgical Site Infections After Major Extremity Trauma: Evidence-Based Clinical Practice Guideline", r:"American Academy of Orthopaedic Surgeons (AAOS)", y:2022, k:"guideline", u:"https://www.aaos.org/SSItraumacpg"},
   {id:"nejm_tls25", t:"Tumor Lysis Syndrome (Bociek RG, Lunning M)", r:"New England Journal of Medicine, 2025;393:1104-1116", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2300923"},
   {id:"jama_hodgkin26", t:"Classic Hodgkin Lymphoma: A Review (Patel KK, Moskowitz AJ)", r:"JAMA, publicado en línea el 3 de agosto de 2026", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.13402"},

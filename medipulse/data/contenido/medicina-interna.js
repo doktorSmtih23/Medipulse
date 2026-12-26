@@ -11564,6 +11564,780 @@ MP_CONTENIDO.agregar({
   "No: la ACTH y el cortisol estarían altos.",
   "Correcta: eje suprimido por el producto y suspensión brusca."
  ]
+},
+{
+ "id": "mi-c329",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: antibiótico inicial",
+ "difficulty": "residencia",
+ "src": "abhh_np24",
+ "vignette": "Hombre de 41 años con leucemia mieloide aguda, día 10 de inducción. Tiene 38,6 °C axilar, <span class='hy'>80 neutrófilos/µL y mucositis</span>. El hisopado de ingreso mostró <span class='hy'>colonización por SAMR</span>. PA 122/74 mmHg, sin otro foco. ¿Qué antibiótico empírico inicias?",
+ "options": [
+  "Cefepima más vancomicina",
+  "Meropenem más vancomicina",
+  "Cefepima sola",
+  "Meropenem solo"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la neutropenia febril estable se empieza con cefepima o piperacilina-tazobactam. No se agrega vancomicina de forma empírica, ni siquiera con mucositis, neumonía o colonización por SAMR.",
+ "pearl": "La elección entre cefepima y piperacilina-tazobactam depende de la epidemiología local y de la toxicidad de cada una.",
+ "trap": "Agregar vancomicina solo porque el paciente está colonizado por SAMR.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Antibiótico empírico, recomendación 1",
+   "texto": "The panel recommends cefepime or piperacillin-tazobactam as the empiric antibiotic therapy in febrile neutropenic patients"
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Vancomicina, recomendación 2",
+   "texto": "The panel recommends against the empiric use of vancomycin (or other anti-MRSA antibiotics) in febrile neutropenic patients who are colonized by MRSA."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Vancomicina, recomendación 3",
+   "texto": "The panel recommends against the empiric use of vancomycin (or other anti-MRSA antibiotics) in febrile neutropenic patients who have pneumonia or mucositis."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la colonización por SAMR y la mucositis no justifican vancomicina empírica.",
+  "No: está estable; ni el carbapenémico ni la vancomicina están indicados de entrada.",
+  "Correcta: betalactámico con cubrimiento de Pseudomonas, sin vancomicina.",
+  "No: no se recomienda el carbapenémico de rutina en el paciente estable."
+ ]
+},
+{
+ "id": "mi-c330",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: choque y antecedente de BLEE",
+ "difficulty": "dificil",
+ "src": "abhh_np24",
+ "vignette": "Mujer de 36 años con leucemia aguda y 40 neutrófilos/µL. Consulta con 39 °C y <span class='hy'>PA 82/46 mmHg</span>. En el ciclo anterior tuvo <span class='hy'>bacteriemia por Klebsiella productora de BLEE</span>. Además de reanimarla y tomar hemocultivos, ¿qué antibiótico eliges?",
+ "options": [
+  "Cefepima, y escalar según los hemocultivos",
+  "Cefepima más vancomicina",
+  "Meropenem, y ajustar según los hemocultivos",
+  "Piperacilina-tazobactam más metronidazol"
+ ],
+ "correct": 2,
+ "whyCorrect": "El carbapenémico no es de rutina, pero sí se recomienda si hay hipotensión o deterioro clínico y el paciente está colonizado por enterobacterias BLEE o ya tuvo una bacteriemia por ellas.",
+ "pearl": "Si los hemocultivos no muestran un gramnegativo resistente, se vuelve a cefepima o piperacilina-tazobactam.",
+ "trap": "Dar el esquema habitual sin mirar los aislamientos previos.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Antibiótico empírico, recomendación 3",
+   "texto": "The panel recommends the use of a carbapenem as empiric antibiotic therapy in febrile neutropenic patients who present with hypotension or clinical deterioration and are colonized by ESBL-producing enterobacteria or had a bacteremia caused by this agent in a previous episode of febrile neutropenia."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Antibiótico empírico, recomendación 4",
+   "texto": "The panel recommends the switch from a special antibiotic regimen to cefepime or piperacillin-tazobactam if blood cultures do not grow a resistant Gram-negative organism."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con hipotensión y BLEE previa no se espera el hemocultivo para dar carbapenémico.",
+  "No: no cubre de forma confiable la enterobacteria BLEE.",
+  "Correcta: hipotensión más bacteriemia previa por BLEE.",
+  "No: no es el esquema recomendado con choque y BLEE previa."
+ ]
+},
+{
+ "id": "mi-c331",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: fiebre persistente",
+ "difficulty": "dificil",
+ "src": "abhh_np24",
+ "vignette": "Hombre de 50 años en inducción por leucemia mieloide aguda, en profilaxis con fluconazol. Lleva <span class='hy'>5 días con cefepima y sigue febril</span>, con 30 neutrófilos/µL. Está estable, sin foco y con hemocultivos negativos. ¿Qué sigue?",
+ "options": [
+  "Agregar vancomicina y repetir los hemocultivos",
+  "Galactomanano y TC de tórax, sin antifúngico aún",
+  "Caspofungina empírica desde hoy",
+  "Cambiar cefepima por meropenem más vancomicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la fiebre persistente se prefiere la estrategia anticipada: galactomanano sérico y TC de tórax, y antifúngico si resultan sugestivos. No se recomienda el antifúngico empírico solo por fiebre tras 4 a 7 días.",
+ "pearl": "También se repiten los hemocultivos. La TC de tórax se pide aunque no haya síntomas respiratorios.",
+ "trap": "Iniciar un antifúngico solo porque la fiebre completa 5 días.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Antifúngico, recomendación 1",
+   "texto": "The panel recommends against the start of empiric antifungal therapy for neutropenic patients with persistent or recurrent fever after 4–7 days of antibiotic therapy."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Antifúngico, recomendación 2",
+   "texto": "The panel recommends a preemptive strategy of non-prophylactic antifungal therapy in neutropenic patients, using serum galactomannan and a chest CT scan."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Vancomicina en fiebre persistente",
+   "texto": "The panel recommends against the empiric use of vancomycin (or other anti-MRSA antibiotics) in patients with persistent or recurrent fever, even if the patient is colonized by MRSA."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se agrega vancomicina por fiebre persistente sin foco.",
+  "Correcta: estrategia anticipada con galactomanano y TC de tórax.",
+  "No: el antifúngico empírico solo por fiebre no se recomienda.",
+  "No: está estable y sin foco nuevo; la vancomicina tampoco está indicada."
+ ]
+},
+{
+ "id": "mi-c332",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: dolor abdominal",
+ "difficulty": "dificil",
+ "src": "abhh_np24",
+ "vignette": "Mujer de 29 años con leucemia linfoide aguda y 20 neutrófilos/µL, en tratamiento con cefepima por fiebre. Al tercer día aparece <span class='hy'>dolor en fosa ilíaca derecha, distensión y rebote</span>. PA 112/70 mmHg. ¿Qué haces?",
+ "options": [
+  "Agregar vancomicina y pedir ecografía abdominal",
+  "Agregar caspofungina y pedir colonoscopia",
+  "Mantener cefepima sola y pedir coprocultivo",
+  "Agregar metronidazol y pedir TC de abdomen"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cuadro sugiere tiflitis (enterocolitis neutropénica). Se agrega cubrimiento de anaerobios, que la cefepima no tiene, y se pide TC de abdomen.",
+ "pearl": "El dolor perianal en un paciente neutropénico también indica cubrir anaerobios.",
+ "trap": "Dejar la cefepima sola porque ya cubre Pseudomonas.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Cubrimiento de anaerobios",
+   "texto": "The panel recommends the start of an anti-anaerobe antibiotic in febrile neutropenic patients who present with clinical manifestations suspicious of typhlitis or with perianal pain."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Procedimientos, recomendación 5",
+   "texto": "The panel recommends that an abdominal CT scan should be obtained in febrile neutropenic patients who present with abdominal signs or symptoms."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vancomicina no cubre anaerobios como Bacteroides y la imagen recomendada es la TC.",
+  "No: el cuadro sugiere tiflitis; faltan el cubrimiento de anaerobios y la TC.",
+  "No: la cefepima no cubre anaerobios.",
+  "Correcta: cubrir anaerobios y confirmar con TC."
+ ]
+},
+{
+ "id": "mi-c333",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: suspensión del antibiótico",
+ "difficulty": "avanzada",
+ "src": "abhh_np24",
+ "vignette": "Hombre de 45 años tras quimioterapia, en el día 6 de piperacilina-tazobactam por neutropenia febril. Hoy tiene <span class='hy'>900 neutrófilos/µL</span> y <span class='hy'>38,1 °C</span>. Está en buen estado, con cultivos e imágenes negativos. ¿Qué haces con el antibiótico?",
+ "options": [
+  "Suspenderlo, aunque siga con fiebre",
+  "Continuarlo hasta 48 horas sin fiebre",
+  "Continuarlo hasta completar 14 días",
+  "Cambiarlo por levofloxacina oral 7 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la neutropenia se resuelve (más de 500/µL) y no se documentó infección, el antibiótico empírico se suspende aunque persista la fiebre.",
+ "pearl": "Si hubo infección documentada, se ajusta el antibiótico y se mantiene hasta resolverla. Si sigue neutropénico y febril, no se suspende.",
+ "trap": "Usar la fiebre, y no los neutrófilos y la documentación de infección, para decidir la suspensión.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Suspensión del antibiótico, recomendación 1",
+   "texto": "The panel recommends discontinuing the empiric antibiotic regimen if neutropenia resolves and there is no documentation of infection, even if the patient is still febrile."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Suspensión del antibiótico, recomendación 4",
+   "texto": "The panel recommends continuing the empiric antibiotic regimen in patients who persist neutropenic and febrile."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: neutropenia resuelta y sin infección documentada.",
+  "No: ya sin neutropenia ni infección documentada, la fiebre no obliga a continuar.",
+  "No: no hay infección documentada que justifique 14 días.",
+  "No: no hay infección documentada que tratar."
+ ]
+},
+{
+ "id": "mi-c334",
+ "tipo": "conducta",
+ "topic": "Hematología · Neutropenia febril: estudios iniciales",
+ "difficulty": "residencia",
+ "src": "abhh_np24",
+ "vignette": "Mujer de 58 años con trasplante autólogo reciente y catéter central tunelizado. Tiene 38,4 °C y 100 neutrófilos/µL, <span class='hy'>sin síntomas respiratorios, urinarios ni abdominales</span>. ¿Qué estudio microbiológico o de imagen pides antes del antibiótico?",
+ "options": [
+  "Hemocultivos, urocultivo y radiografía de tórax",
+  "Dos juegos de hemocultivos, periférico y del catéter",
+  "Un hemocultivo periférico y TC de tórax",
+  "Un hemocultivo del catéter y urocultivo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Antes del antibiótico se toman dos juegos de hemocultivos, de vena periférica y del catéter. Sin síntomas, el consenso no recomienda la radiografía de tórax ni el urocultivo de rutina.",
+ "pearl": "Con síntomas respiratorios se pide TC de tórax y no radiografía, por su baja sensibilidad en el neutropénico.",
+ "trap": "Pedir el mismo paquete de estudios de la sepsis a todo paciente neutropénico.",
+ "cita": [
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Procedimientos, recomendación 1",
+   "texto": "The panel recommends the collection of two sets of blood cultures from a peripheral vein and a catheter"
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Procedimientos, recomendación 2",
+   "texto": "The panel recommends against the performance of a chest x-ray as part of the routine procedures in febrile neutropenic patients."
+  },
+  {
+   "donde": "Consenso ABHH de neutropenia febril, Hematol Transfus Cell Ther 2024, Procedimientos, recomendación 3",
+   "texto": "The panel recommends against urine cultures as part of the routine procedures in febrile neutropenic patients."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin síntomas no se recomiendan radiografía ni urocultivo de rutina.",
+  "Correcta: dos juegos, uno periférico y otro del catéter.",
+  "No: son dos juegos, y la TC se pide si hay síntomas respiratorios o fiebre persistente.",
+  "No: falta el periférico, y el urocultivo no es de rutina."
+ ]
+},
+{
+ "id": "mi-c335",
+ "tipo": "conducta",
+ "topic": "Hematología · Transfusión de glóbulos rojos: paciente estable",
+ "difficulty": "basica",
+ "src": "aabb_gr23",
+ "vignette": "Hombre de 52 años hospitalizado por neumonía, sin enfermedad cardiovascular. Está estable y no sangra. La <span class='hy'>hemoglobina es de 7,6 g/dL</span>, con anemia crónica en estudio. ¿Qué haces?",
+ "options": [
+  "Transfundir una unidad hasta llegar a 8 g/dL",
+  "Transfundir dos unidades hasta llegar a 10 g/dL",
+  "No transfundir y reconsiderar si baja de 7 g/dL",
+  "No transfundir y reconsiderar si baja de 6 g/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el adulto hospitalizado y estable se usa una estrategia restrictiva: considerar la transfusión con hemoglobina menor de 7 g/dL.",
+ "pearl": "El umbral sube a 7,5 g/dL en cirugía cardíaca y a 8 g/dL en cirugía ortopédica o enfermedad cardiovascular previa.",
+ "trap": "Transfundir para normalizar la cifra en un paciente estable.",
+ "cita": [
+  {
+   "donde": "AABB, JAMA 2023;330:1892-1902, Resumen, recomendación 1",
+   "texto": "the international panel recommends a restrictive transfusion strategy considering transfusion when the hemoglobin concentration is less than 7 g/dL (strong recommendation, moderate certainty evidence)."
+  },
+  {
+   "donde": "AABB, JAMA 2023;330:1892-1902, Resumen",
+   "texto": "clinicians may choose a threshold of 7.5 g/dL for patients undergoing cardiac surgery and 8 g/dL for those undergoing orthopedic surgery or those with preexisting cardiovascular disease."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el umbral de 8 g/dL es para cirugía ortopédica o enfermedad cardiovascular previa.",
+  "No: la meta liberal de 10 g/dL no mejora los desenlaces en este paciente.",
+  "Correcta: estable y por encima de 7 g/dL.",
+  "No: el umbral recomendado es 7 g/dL, no 6."
+ ]
+},
+{
+ "id": "mi-c336",
+ "tipo": "conducta",
+ "topic": "Hematología · Transfusión de glóbulos rojos: infarto agudo de miocardio",
+ "difficulty": "dificil",
+ "src": "aabb_iam25",
+ "vignette": "Mujer de 69 años hospitalizada por <span class='hy'>infarto agudo de miocardio sin elevación del ST</span>, con <span class='hy'>hemoglobina de 8,7 g/dL</span>. Está estable, sin sangrado ni signos de sobrecarga de volumen. ¿Qué decides sobre la transfusión?",
+ "options": [
+  "No transfundir: el umbral es de 7 g/dL",
+  "No transfundir: el umbral es de 8 g/dL",
+  "Transfundir solo si aparece choque",
+  "Transfundir: el umbral es de 10 g/dL"
+ ],
+ "correct": 3,
+ "whyCorrect": "El infarto agudo es la excepción a la estrategia restrictiva. Se sugiere transfundir con hemoglobina menor de 10 g/dL, porque un umbral de 7 a 8 podría aumentar la mortalidad.",
+ "pearl": "Es una recomendación condicional: se vigila la sobrecarga de volumen y se decide con el contexto clínico, no solo con la cifra.",
+ "trap": "Aplicar al infarto agudo el umbral de 8 g/dL de la enfermedad cardiovascular previa.",
+ "cita": [
+  {
+   "donde": "AABB, Ann Intern Med 2025;178:1469-1477, Recomendación",
+   "texto": "For hospitalized patients with AMI, the panel suggests a liberal red cell transfusion strategy when the hemoglobin concentration is less than 10 g/dL (conditional recommendation, low-certainty evidence). A restrictive strategy of 7 to 8 g/dL may result in increased mortality in patients with AMI."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese umbral es para el adulto estable sin infarto agudo.",
+  "No: 8 g/dL aplica a enfermedad cardiovascular previa, no al infarto agudo.",
+  "No: en el infarto se sugiere transfundir sin esperar el choque.",
+  "Correcta: en el infarto agudo se sugiere la estrategia liberal."
+ ]
+},
+{
+ "id": "mi-c337",
+ "tipo": "conducta",
+ "topic": "Hematología · Transfusión de plaquetas: punción lumbar",
+ "difficulty": "avanzada",
+ "src": "aabb_plt25",
+ "vignette": "Hombre de 33 años con leucemia aguda que necesita una <span class='hy'>punción lumbar</span> diagnóstica. No sangra, los tiempos de coagulación son normales y tiene <span class='hy'>26.000 plaquetas/µL</span>. ¿Qué haces?",
+ "options": [
+  "Puncionar sin transfundir: el umbral es 20.000",
+  "Transfundir primero: el umbral es 30.000",
+  "Transfundir primero: el umbral es 40.000",
+  "Transfundir primero: el umbral es 50.000"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para la punción lumbar se recomienda transfundir plaquetas con recuento menor de 20.000/µL. La incidencia de hematoma espinal en pacientes con trombocitopenia es muy baja.",
+ "pearl": "El umbral de 50.000/µL es el de la cirugía mayor no neuroaxial y los procedimientos de radiología intervencionista de alto riesgo.",
+ "trap": "Exigir 50.000 plaquetas antes de toda punción lumbar.",
+ "cita": [
+  {
+   "donde": "AABB e ICTMG, JAMA 2025;334:606-617, Resumen, recomendaciones fuertes",
+   "texto": "In patients undergoing lumbar puncture, platelet transfusion is recommended when platelet count is less than 20 × 103/μL."
+  },
+  {
+   "donde": "AABB e ICTMG, JAMA 2025;334:606-617, Resumen",
+   "texto": "For adults undergoing major nonneuraxial surgery, platelet transfusion is recommended when platelet count is less than 50 × 103/μL."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: 26.000 supera el umbral de 20.000.",
+  "No: el umbral recomendado para la punción lumbar es 20.000.",
+  "No: el umbral recomendado para la punción lumbar es 20.000.",
+  "No: 50.000 es el umbral de la cirugía mayor no neuroaxial."
+ ]
+},
+{
+ "id": "mi-c338",
+ "tipo": "datos",
+ "topic": "Hematología · Transfusión de plaquetas: profilaxis",
+ "difficulty": "dificil",
+ "src": "aabb_plt25",
+ "vignette": "En la ronda revisan las solicitudes de plaquetas del día. <span class='hy'>Ninguno de los pacientes tiene sangrado mayor</span>, salvo el de la hemorragia intracerebral, que no se operará. ¿En cuál está recomendada la transfusión de plaquetas?",
+ "options": [
+  "Dengue con 15.000 plaquetas/µL",
+  "Hemorragia intracerebral en aspirina con 130.000/µL",
+  "Cirugía cardíaca con bomba y 160.000/µL",
+  "Leucemia en quimioterapia con 8.000/µL"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la trombocitopenia por quimioterapia sin sangrado se recomienda la transfusión profiláctica con menos de 10.000 plaquetas/µL. En los otros tres escenarios no se recomienda.",
+ "pearl": "En el trasplante autólogo y la anemia aplásica sin sangrado tampoco se recomienda la profilaxis.",
+ "trap": "Transfundir plaquetas en dengue solo por la cifra.",
+ "cita": [
+  {
+   "donde": "AABB e ICTMG, JAMA 2025;334:606-617, Resumen, recomendaciones fuertes",
+   "texto": "For hypoproliferative thrombocytopenia in nonbleeding patients receiving chemotherapy or undergoing allogeneic stem cell transplant, platelet transfusion is recommended when platelet count is less than 10 × 103/μL."
+  },
+  {
+   "donde": "AABB e ICTMG, JAMA 2025;334:606-617, Resumen, dengue",
+   "texto": "In patients with consumptive thrombocytopenia due to Dengue without major bleeding, platelet transfusion is not recommended."
+  },
+  {
+   "donde": "AABB e ICTMG, JAMA 2025;334:606-617, Resumen, hemorragia intracraneal",
+   "texto": "For nonoperative intracranial hemorrhage in adults with platelet count greater than 100 × 103/μL, including those receiving antiplatelet agents, platelet transfusion is not recommended."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en dengue sin sangrado mayor no se recomienda.",
+  "No: con más de 100.000 y sin cirugía no se recomienda, aunque tome aspirina.",
+  "No: sin trombocitopenia ni hemorragia mayor no se recomienda.",
+  "Correcta: el umbral en quimioterapia es menor de 10.000/µL."
+ ]
+},
+{
+ "id": "mi-c339",
+ "tipo": "conducta",
+ "topic": "Cardiología · Pericarditis: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "rcm_peri26",
+ "vignette": "Hombre de 34 años con <span class='hy'>dolor torácico que mejora al inclinarse hacia adelante</span> tras un cuadro viral. El ECG muestra <span class='hy'>elevación cóncava y difusa del ST con descenso del PR</span>. Troponina normal, sin derrame. PCR elevada. ¿Qué tratamiento inicias?",
+ "options": [
+  "Prednisona más colchicina",
+  "Ibuprofeno solo, por 5 días fijos",
+  "Prednisona sola, con descenso rápido",
+  "Ibuprofeno en dosis alta más colchicina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La primera línea en la pericarditis aguda es aspirina o AINE en dosis antiinflamatoria más colchicina. El corticoide temprano se asocia con más recurrencias y dependencia.",
+ "pearl": "La colchicina se da cerca de 3 meses. La duración del AINE la marcan los síntomas y la PCR, no un número fijo de días.",
+ "trap": "Usar corticoide porque alivia rápido el dolor.",
+ "cita": [
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Tratamiento de la pericarditis aguda",
+   "texto": "First-line therapy for acute pericarditis consists of high-dose aspirin or NSAIDs in combination with colchicine, provided there are no contraindications"
+  },
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Corticosteroides",
+   "texto": "their early use, particularly at high doses, has been consistently associated with higher recurrence rates, prolonged disease course, and corticosteroid dependence"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el corticoide no es primera línea y aumenta las recurrencias.",
+  "No: falta la colchicina, y el AINE no se da por días fijos.",
+  "No: el corticoide temprano se asocia con recurrencia y dependencia.",
+  "Correcta: AINE en dosis antiinflamatoria más colchicina."
+ ]
+},
+{
+ "id": "mi-c340",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Pericarditis: criterios diagnósticos",
+ "difficulty": "residencia",
+ "src": "rcm_peri26",
+ "vignette": "Mujer de 27 años con dos días de <span class='hy'>dolor torácico pleurítico que empeora al acostarse</span>. No hay frote, y el <span class='hy'>ECG y la troponina son normales</span>. La ecografía muestra un <span class='hy'>derrame pericárdico leve que no existía hace un mes</span>. ¿Qué concluyes?",
+ "options": [
+  "Se descarta pericarditis, porque el ECG es normal",
+  "Es pericarditis probable; falta el frote para confirmar",
+  "Cumple criterios de pericarditis aguda",
+  "Es un derrame inespecífico hasta tener resonancia"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico exige al menos 2 de 4 criterios: dolor típico, frote, cambios en el ECG y derrame nuevo o que empeora. Ella tiene dolor típico y derrame nuevo.",
+ "pearl": "La PCR y la resonancia apoyan el diagnóstico y el seguimiento, pero no son parte de los 4 criterios.",
+ "trap": "Descartar la pericarditis porque el ECG es normal.",
+ "cita": [
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Diagnóstico",
+   "texto": "Acute pericarditis is diagnosed based on the presence of at least two of four core criteria: typical pericarditic chest pain, pericardial friction rub, characteristic electrocardiographic changes, and new or worsening pericardial effusion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el ECG es solo uno de los 4 criterios.",
+  "No: bastan 2 de 4 criterios; el frote no es obligatorio.",
+  "Correcta: dolor típico más derrame nuevo.",
+  "No: la resonancia no es necesaria si ya cumple 2 criterios."
+ ]
+},
+{
+ "id": "mi-c341",
+ "tipo": "conducta",
+ "topic": "Cardiología · Pericarditis: después de un infarto",
+ "difficulty": "dificil",
+ "src": "rcm_peri26",
+ "vignette": "Hombre de 66 años en el <span class='hy'>tercer día de un infarto</span> tratado con angioplastia. Presenta dolor torácico nuevo que aumenta al inspirar y frote pericárdico, sin derrame ni nuevos cambios isquémicos. Junto con la colchicina, ¿qué antiinflamatorio prefieres?",
+ "options": [
+  "Ibuprofeno",
+  "Aspirina",
+  "Indometacina",
+  "Prednisona"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la pericarditis posterior a un infarto o con cardiopatía isquémica se prefiere la aspirina en dosis antiinflamatoria (750 a 1.000 mg cada 8 horas) sobre los otros AINE.",
+ "pearl": "Se agrega un inhibidor de la bomba de protones como gastroprotección.",
+ "trap": "Usar el mismo ibuprofeno de la pericarditis viral.",
+ "cita": [
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Tratamiento de la pericarditis aguda",
+   "texto": "Aspirin is preferred in patients with ischemic heart disease or post–myocardial infarction pericarditis"
+  },
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Dosis",
+   "texto": "750–1000 mg aspirin every 8 h"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tras un infarto se prefiere la aspirina.",
+  "Correcta: es el antiinflamatorio preferido en cardiopatía isquémica.",
+  "No: tras un infarto se prefiere la aspirina.",
+  "No: el corticoide se evita como primera línea."
+ ]
+},
+{
+ "id": "mi-c342",
+ "tipo": "conducta",
+ "topic": "Cardiología · Pericarditis: recurrente y dependiente de corticoide",
+ "difficulty": "avanzada",
+ "src": "rcm_peri26",
+ "vignette": "Mujer de 38 años con <span class='hy'>cuarta recurrencia de pericarditis idiopática</span>. Recae cada vez que baja la prednisona de 15 mg, a pesar de colchicina en dosis plena. <span class='hy'>PCR 68 mg/L</span>. No tiene infección activa. ¿Qué agregas?",
+ "options": [
+  "Prednisona en dosis alta por 6 meses",
+  "Pericardiectomía electiva",
+  "Una segunda dosis diaria de colchicina",
+  "Un inhibidor de la interleucina 1"
+ ],
+ "correct": 3,
+ "whyCorrect": "La pericarditis recurrente con inflamación objetiva, resistente a colchicina y dependiente de corticoide es la indicación de los inhibidores de IL-1, como anakinra o rilonacept. Permiten retirar el corticoide.",
+ "pearl": "Antes de iniciarlos se busca infección activa. Suspender anakinra de golpe puede causar recaída.",
+ "trap": "Responder a cada recaída subiendo la dosis de corticoide.",
+ "cita": [
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Inhibidores de IL-1, guías recientes",
+   "texto": "support the integration of IL-1 inhibitors into stepwise management algorithms for recurrent pericarditis, particularly in patients with objective evidence of inflammation, colchicine resistance, or corticosteroid dependence."
+  },
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Anakinra",
+   "texto": "anakinra is commonly used as a steroid-sparing strategy in patients with corticosteroid-dependent recurrent pericarditis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subir el corticoide perpetúa la dependencia y las recurrencias.",
+  "No: hay inflamación activa y queda un tratamiento médico eficaz.",
+  "No: ya recibe dosis plena y es resistente.",
+  "Correcta: PCR alta, resistencia a colchicina y dependencia de corticoide."
+ ]
+},
+{
+ "id": "mi-c343",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taponamiento cardíaco",
+ "difficulty": "dificil",
+ "src": "rcm_peri26",
+ "vignette": "Mujer de 55 años con cáncer de mama y disnea progresiva. <span class='hy'>PA 84/60 mmHg, FC 124, yugulares ingurgitadas</span> y pulmones limpios. La ecografía muestra un <span class='hy'>derrame pericárdico de tamaño moderado</span> con colapso de cavidades derechas. ¿Qué haces?",
+ "options": [
+  "Furosemida IV y control ecográfico en 24 horas",
+  "Ibuprofeno más colchicina en cuidado intensivo",
+  "Pericardiocentesis inmediata guiada por imagen",
+  "Dobutamina y ventana pericárdica programada"
+ ],
+ "correct": 2,
+ "whyCorrect": "El taponamiento se define por su efecto hemodinámico, no por el tamaño del derrame. La pericardiocentesis guiada por imagen es la medida para estabilizar de inmediato.",
+ "pearl": "La ventana quirúrgica se prefiere si el derrame maligno recurre, está tabicado o se necesita biopsia pericárdica.",
+ "trap": "Restarle importancia porque el derrame es solo moderado.",
+ "cita": [
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Taponamiento",
+   "texto": "tamponade is a functional diagnosis defined by hemodynamic effects rather than effusion size alone"
+  },
+  {
+   "donde": "Pericardial Diseases, Rev Cardiovasc Med 2026, Manejo intervencionista",
+   "texto": "Pericardiocentesis remains the gold standard for immediate hemodynamic stabilization and is typically performed under real-time echocardiographic or fluoroscopic guidance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diurético reduce el llenado y empeora el gasto cardíaco.",
+  "No: trata la inflamación, no el compromiso hemodinámico.",
+  "Correcta: hay taponamiento con hipotensión; se drena ya.",
+  "No: con choque no se difiere el drenaje."
+ ]
+},
+{
+ "id": "mi-c344",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocarditis: inhibidores de puntos de control",
+ "difficulty": "avanzada",
+ "src": "eci_mio26",
+ "vignette": "Hombre de 63 años con melanoma, tres semanas después de iniciar <span class='hy'>nivolumab e ipilimumab</span>. Tiene disnea, <span class='hy'>troponina muy elevada y bloqueo AV nuevo</span>. Las coronarias son normales. ¿Qué haces con el tratamiento?",
+ "options": [
+  "Suspender la inmunoterapia e iniciar ibuprofeno",
+  "Suspender la inmunoterapia e iniciar corticoide en dosis alta",
+  "Reducir la dosis de inmunoterapia y dar colchicina",
+  "Mantener la inmunoterapia e iniciar carvedilol"
+ ],
+ "correct": 1,
+ "whyCorrect": "La miocarditis por inhibidores de puntos de control se trata suspendiendo el inmunoterápico y dando corticoide en dosis alta.",
+ "pearl": "Abatacept se ha usado como rescate en casos graves y sigue en estudio.",
+ "trap": "Tratarla como una miocarditis viral no complicada, solo con soporte.",
+ "cita": [
+  {
+   "donde": "Acute Myocarditis, Eur J Clin Invest 2026, Inmunosupresión",
+   "texto": "acute myocarditis [60] is commonly treated by high‐dose corticosteroids and withdrawal of ICI therapy."
+  },
+  {
+   "donde": "Acute Myocarditis, Eur J Clin Invest 2026, AINE en miocarditis complicada",
+   "texto": "NSAIDs are generally not recommended in complicated myocarditis due to the potential risk of exacerbating heart failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los AINE no se recomiendan en la miocarditis complicada.",
+  "Correcta: retirar el fármaco y dar corticoide en dosis alta.",
+  "No: el inmunoterápico se suspende, no se reduce.",
+  "No: mantenerlo perpetúa el daño, y el betabloqueador es riesgoso con bloqueo AV."
+ ]
+},
+{
+ "id": "mi-c345",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocarditis: indicación de biopsia",
+ "difficulty": "dificil",
+ "src": "eci_mio26",
+ "vignette": "Mujer de 42 años con <span class='hy'>falla cardíaca de una semana de evolución</span>. Tiene FEVI de 20 %, <span class='hy'>choque cardiogénico, taquicardia ventricular y bloqueo AV de alto grado</span>. Las coronarias son normales. Además del soporte hemodinámico, ¿qué estudio define el tratamiento?",
+ "options": [
+  "Resonancia cardíaca cuando se estabilice",
+  "Serología viral pareada",
+  "PET con fluorodesoxiglucosa",
+  "Biopsia endomiocárdica"
+ ],
+ "correct": 3,
+ "whyCorrect": "La presentación fulminante, las arritmias ventriculares y el bloqueo AV de alto grado son indicación de biopsia endomiocárdica. El tipo histológico, como la miocarditis de células gigantes, cambia el tratamiento.",
+ "pearl": "En el paciente estable, la primera prueba no invasiva es la resonancia cardíaca con los criterios de Lake Louise.",
+ "trap": "Esperar la resonancia en un paciente con choque.",
+ "cita": [
+  {
+   "donde": "Acute Myocarditis, Eur J Clin Invest 2026, Diagnóstico por pasos",
+   "texto": "endomyocardial biopsy (EMB) reserved for fulminant presentations, new‐onset heart failure < 2 weeks with haemodynamic compromise, ventricular arrhythmias/high‐grade AV block"
+  },
+  {
+   "donde": "Acute Myocarditis, Eur J Clin Invest 2026, Miocarditis de células gigantes",
+   "texto": "In giant cell myocarditis, treatment requires aggressive immunosuppression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la primera prueba en el estable; aquí retrasa el diagnóstico histológico.",
+  "No: no define el tipo histológico ni el tratamiento inmunosupresor.",
+  "No: no reemplaza la histología en la forma fulminante.",
+  "Correcta: forma fulminante con arritmias y bloqueo AV."
+ ]
+},
+{
+ "id": "mi-c346",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocarditis: regreso al deporte",
+ "difficulty": "residencia",
+ "src": "eci_mio26",
+ "vignette": "Futbolista de 22 años con <span class='hy'>miocarditis aguda</span>. La resonancia muestra edema y realce tardío, y la FEVI es de 47 %. Ya no tiene dolor y pregunta cuándo puede <span class='hy'>volver a competir</span>. ¿Cuánto tiempo de restricción le indicas?",
+ "options": [
+  "De 1 a 2 semanas",
+  "De 4 a 6 semanas",
+  "De 3 a 6 meses",
+  "De 12 a 18 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda evitar el deporte competitivo y el ejercicio intenso por 3 a 6 meses. El regreso exige estar sin síntomas, con FEVI normal, sin inflamación en la resonancia y sin arritmias relevantes.",
+ "pearl": "Un regreso más temprano, desde 4 a 6 semanas, solo se considera de forma individual si la función es normal y la inflamación ya se resolvió en la resonancia.",
+ "trap": "Autorizar el deporte porque desapareció el dolor.",
+ "cita": [
+  {
+   "donde": "Acute Myocarditis, Eur J Clin Invest 2026, Seguimiento",
+   "texto": "Current guidelines recommend abstinence from competitive sports and strenuous physical activity for 3–6 months, with return to activity contingent on symptom resolution, normalization of LVEF, resolution of inflammation on CMR and absence of clinically relevant arrhythmias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un tiempo insuficiente con inflamación activa.",
+  "No: solo se considera si la FEVI es normal y no queda inflamación.",
+  "Correcta: 3 a 6 meses, con reevaluación antes de volver.",
+  "No: supera el tiempo recomendado."
+ ]
+},
+{
+ "id": "mi-c347",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Colitis ulcerativa: falla al corticoide en crisis grave",
+ "difficulty": "dificil",
+ "src": "jcm_cu24",
+ "vignette": "Hombre de 31 años hospitalizado por colitis ulcerativa aguda grave. En el <span class='hy'>tercer día de metilprednisolona IV</span> sigue con <span class='hy'>9 deposiciones diarias y PCR de 62 mg/L</span>. Se descartaron C. difficile y citomegalovirus. No hay megacolon. ¿Qué sigue?",
+ "options": [
+  "Completar 10 días de metilprednisolona IV",
+  "Duplicar la dosis de metilprednisolona IV",
+  "Iniciar infliximab o ciclosporina",
+  "Agregar mesalazina oral y rectal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Al tercer día, 8 o más deposiciones o PCR mayor de 45 mg/L predicen un 85 % de riesgo de colectomía. Se pasa a terapia de rescate con infliximab o ciclosporina, con cirugía informada.",
+ "pearl": "En el ensayo CONSTRUCT, infliximab y ciclosporina no mostraron diferencias significativas en la supervivencia ajustada por calidad.",
+ "trap": "Prolongar o subir el corticoide cuando ya hay criterios de falla.",
+ "cita": [
+  {
+   "donde": "Future of Acute Severe Ulcerative Colitis, J Clin Med 2024;13:7723, Criterios de Oxford",
+   "texto": "there is an 85% risk of progressing to colectomy"
+  },
+  {
+   "donde": "Future of Acute Severe Ulcerative Colitis, J Clin Med 2024;13:7723, Manejo",
+   "texto": "Patients who fail to respond to ICS then proceed to salvage therapies, which include options like infliximab or cyclosporine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya hay criterios de falla al tercer día; esperar retrasa el rescate.",
+  "No: dosis mayores de 60 mg al día de metilprednisolona no dan más beneficio.",
+  "Correcta: falla al corticoide, terapia de rescate.",
+  "No: la mesalazina no rescata una crisis grave refractaria."
+ ]
+},
+{
+ "id": "mi-c348",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Colitis ulcerativa: crisis aguda grave",
+ "difficulty": "residencia",
+ "src": "jcm_cu24",
+ "vignette": "Mujer de 26 años con colitis ulcerativa. Tiene <span class='hy'>8 deposiciones con sangre al día, 38,2 °C y FC 112</span>. Hb 9,8 g/dL. El abdomen está blando y la radiografía no muestra dilatación. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Mesalazina oral y rectal en dosis plena, con control en una semana",
+  "Hospitalizar, descartar C. difficile y dar corticoide IV",
+  "Hospitalizar y hacer colectomía subtotal en 24 horas",
+  "Prednisona oral ambulatoria y colonoscopia completa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Seis o más deposiciones con sangre al día más signos de toxicidad sistémica definen la colitis aguda grave. Se hospitaliza, se descarta infección y se da corticoide IV.",
+ "pearl": "El manejo es conjunto con cirugía desde el ingreso. Al tercer día se evalúa la respuesta.",
+ "trap": "Manejarla de forma ambulatoria porque el abdomen está blando.",
+ "cita": [
+  {
+   "donde": "Future of Acute Severe Ulcerative Colitis, J Clin Med 2024;13:7723, Criterios de Truelove y Witts",
+   "texto": "the presence of bloody stools occurring six or more times daily in conjunction with any signs of systemic toxicity."
+  },
+  {
+   "donde": "Future of Acute Severe Ulcerative Colitis, J Clin Med 2024;13:7723, Manejo",
+   "texto": "Intravenous corticosteroids (ICS) remain the cornerstone of ASUC treatment, following exclusion of secondary causes such as gastrointestinal infections like cytomegalovirus and clostridium difficile"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay toxicidad sistémica; no es una crisis leve.",
+  "Correcta: crisis grave, corticoide IV tras descartar infección.",
+  "No: sin megacolon, perforación ni falla médica no se opera de entrada.",
+  "No: la crisis grave se trata en el hospital con corticoide IV."
+ ]
+},
+{
+ "id": "mi-c349",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Colitis ulcerativa: deseo de embarazo",
+ "difficulty": "dificil",
+ "src": "aga_cu24",
+ "vignette": "Mujer de 28 años con <span class='hy'>colitis ulcerativa moderada a grave</span>, ambulatoria, sin respuesta a mesalazina. No ha recibido terapia avanzada y <span class='hy'>planea embarazarse este año</span>. ¿Qué medicamento eliges?",
+ "options": [
+  "Vedolizumab",
+  "Upadacitinib",
+  "Ozanimod",
+  "Tofacitinib"
+ ],
+ "correct": 0,
+ "whyCorrect": "En quien no ha recibido terapia avanzada se prefieren los fármacos de mayor eficacia, como vedolizumab o infliximab. Si planea un embarazo se evitan los inhibidores de JAK y los moduladores de S1P.",
+ "pearl": "Los anti-TNF y otros biológicos en el embarazo no se asocian con un aumento importante de desenlaces adversos.",
+ "trap": "Elegir por eficacia o comodidad de la vía oral sin preguntar por el embarazo.",
+ "cita": [
+  {
+   "donde": "Guía AGA, Gastroenterology 2024, Consideraciones de implementación",
+   "texto": "in women of childbearing age actively contemplating pregnancy, we recommend avoiding JAK inhibitors and S1P receptor modulators and selecting an alternate therapeutic option when possible."
+  },
+  {
+   "donde": "Guía AGA, Gastroenterology 2024, Recomendación 3",
+   "texto": "the AGA suggests using a HIGHER efficacy medication (infliximab, vedolizumab, ozanimod, etrasimod, upadacitinib*, risankizumab, guselkumab)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: biológico de mayor eficacia y compatible con el plan de embarazo.",
+  "No: es inhibidor de JAK; se evita si planea embarazo.",
+  "No: es modulador de S1P; se evita si planea embarazo.",
+  "No: es inhibidor de JAK; se evita si planea embarazo."
+ ]
+},
+{
+ "id": "mi-c350",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Colitis ulcerativa: remisión con terapia combinada",
+ "difficulty": "avanzada",
+ "src": "aga_cu24",
+ "vignette": "Hombre de 35 años con colitis ulcerativa que lleva <span class='hy'>10 meses en remisión sin corticoide con infliximab más azatioprina</span>. Quiere simplificar el tratamiento. ¿Qué le recomiendas?",
+ "options": [
+  "Suspender ambos y vigilar con calprotectina",
+  "Suspender infliximab y seguir con azatioprina",
+  "Suspender ambos y dejar mesalazina oral",
+  "Mantener infliximab y decidir juntos sobre la azatioprina"
+ ],
+ "correct": 3,
+ "whyCorrect": "En remisión sin corticoide por al menos 6 meses con anti-TNF e inmunomodulador, se sugiere no retirar el anti-TNF. Sobre retirar el inmunomodulador no hay recomendación a favor ni en contra, así que se decide con el paciente.",
+ "pearl": "Quien ya escaló a inmunomodulador o terapia avanzada tras fallar la mesalazina puede suspenderla.",
+ "trap": "Retirar el anti-TNF por ser el fármaco más costoso o más potente.",
+ "cita": [
+  {
+   "donde": "Guía AGA, Gastroenterology 2024, Recomendación 12",
+   "texto": "the AGA suggests AGAINST withdrawal of TNF antagonists."
+  },
+  {
+   "donde": "Guía AGA, Gastroenterology 2024, Retiro del inmunomodulador",
+   "texto": "the AGA makes no recommendation in favor of withdrawing immunomodulators or continuing combination therapy."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se sugiere no retirar el anti-TNF.",
+  "No: el fármaco que se sugiere mantener es el anti-TNF.",
+  "No: retirar el anti-TNF no se sugiere, y la mesalazina no lo reemplaza.",
+  "Correcta: el anti-TNF se mantiene; la azatioprina se individualiza."
+ ]
 }
 ],
   "fichas": [
