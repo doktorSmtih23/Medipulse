@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ajog_iso26", t:"Surgical site infections after cesarean delivery", r:"Am J Obstet Gynecol, enero de 2026:S524", y:2026, k:"review", u:"https://doi.org/10.1016/j.ajog.2025.08.008"},
+  {id:"rcog_sepsis25", t:"Identification and Management of Maternal Sepsis During and Following Pregnancy (RCOG Green-top Guideline No. 64)", r:"BJOG, 2025;132:e61-e85", y:2025, k:"guideline", u:"https://doi.org/10.1111/1471-0528.18009"},
   {id:"udea_gin24", t:"Memorias del XXXII Curso de actualización en Ginecología y Obstetricia 2024", r:"Universidad de Antioquia, Facultad de Medicina, 2024", y:2024, k:"book"},
   {id:"ijerph_riesgo21", t:"Foundational Statistical Principles in Medical Research: A Tutorial on Odds Ratios, Relative Risk, Absolute Risk, and Number Needed to Treat", r:"Int J Environ Res Public Health, 2021;18(11):5669", y:2021, k:"review", u:"https://doi.org/10.3390/ijerph18115669"},
   {id:"svs_varices23", t:"Clinical practice guidelines for the management of varicose veins of the lower extremities, Part II (SVS/AVF/AVLS)", r:"J Vasc Surg Venous Lymphat Disord, 2024;12(1):101670", y:2023, k:"guideline", u:"https://doi.org/10.1016/j.jvsv.2023.08.011"},

@@ -4585,6 +4585,600 @@ MP_CONTENIDO.agregar({
   "No: la cirugía ya no es necesaria como primer paso diagnóstico.",
   "No: los biomarcadores aún no tienen aplicación clínica definitiva."
  ]
+},
+{
+ "id": "gin-c135",
+ "tipo": "datos",
+ "topic": "Obstetricia · Sepsis materna: señales de alto riesgo",
+ "difficulty": "residencia",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 26 años, día 4 después de un parto vaginal, con loquios fétidos. T 38,6 °C, FC 118 lpm, <span class='hy'>FR 26 rpm</span>, PA 104/66 mmHg, SpO₂ 96 %, alerta. Sospechas sepsis. ¿Cuál de sus hallazgos basta para clasificarla como de alto riesgo?",
+ "options": [
+  "La temperatura",
+  "La frecuencia cardíaca",
+  "Los loquios fétidos",
+  "La frecuencia respiratoria"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una frecuencia respiratoria de 25 o más es una bandera roja. Los otros tres hallazgos indican riesgo moderado.",
+ "pearl": "Otras banderas rojas: alteración de la conciencia, saturación menor de 94 % al aire, frecuencia cardíaca mayor de 130 y presión sistólica menor de 90 mmHg.",
+ "trap": "Calcular la gravedad por la fiebre: puede faltar y no refleja qué tan grave es la sepsis.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, tabla 5",
+   "texto": "Respiratory rate ≥ 25 breaths/min"
+  },
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1",
+   "texto": "may not always be present in maternal sepsis and is not necessarily related to the severity of illness"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: una temperatura mayor de 38 °C es de riesgo moderado.",
+  "No: entre 100 y 130 lpm es de riesgo moderado.",
+  "No: el flujo fétido es de riesgo moderado.",
+  "Correcta: 25 rpm o más es de alto riesgo."
+ ]
+},
+{
+ "id": "gin-c136",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: primera hora",
+ "difficulty": "residencia",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 33 años, día 6 después de una cesárea. Está confusa, FR 28 rpm, FC 134 lpm, <span class='hy'>PA 82/46 mmHg</span>, <span class='hy'>lactato 4,8 mmol/L</span> y dolor pélvico. No tiene preeclampsia. Ya le tomaron hemocultivos. ¿Qué haces ahora?",
+ "options": [
+  "Antibiótico de amplio espectro y bolo de cristaloide, ya",
+  "Tomografía de pelvis y antibiótico según el foco",
+  "Bolo de cristaloide y antibiótico si no mejora en 3 horas",
+  "Vasopresor y antibiótico cuando salga el Gram"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con alto riesgo de sepsis, el antibiótico IV de amplio espectro se da en la primera hora. La hipotensión o un lactato mayor de 4 exigen además un bolo inmediato de 500 mL de cristaloide.",
+ "pearl": "Un lactato de 4 mmol/L o más obliga a escalar de inmediato y a considerar la unidad de cuidado crítico.",
+ "trap": "Retrasar el antibiótico por esperar una imagen o un cultivo.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, recomendaciones clave",
+   "texto": "Administration of intravenous broad- spectrum antibiotics is recommended within one hour in women at high risk of sepsis, with or without septic shock."
+  },
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1",
+   "texto": "starting with a fluid bolus of 500ml in women with hypotension or elevated lactate of more than 4mmol/L"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ambas medidas son de la primera hora.",
+  "No: la imagen busca el foco, pero no retrasa el antibiótico.",
+  "No: tres horas exceden el límite de una hora.",
+  "No: el tratamiento empírico no espera la microbiología."
+ ]
+},
+{
+ "id": "gin-c137",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Sepsis materna: fascitis necrosante",
+ "difficulty": "dificil",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 30 años, día 5 después de una cesárea. Tiene un dolor en la herida que <span class='hy'>ya no cede con opioides</span>. T 37,4 °C, FC 122 lpm. La herida está cerrada, con leve enrojecimiento y una <span class='hy'>zona equimótica nueva</span>, sin pus. ¿Qué diagnóstico debes descartar primero?",
+ "options": [
+  "Infección superficial de la herida",
+  "Hematoma de la pared abdominal",
+  "Fascitis necrosante",
+  "Endometritis posparto"
+ ],
+ "correct": 2,
+ "whyCorrect": "El dolor intenso, desproporcionado a lo que se ve, es el signo cardinal de la fascitis necrosante. Un morado nuevo en una paciente con posible sepsis sugiere necrosis profunda.",
+ "pearl": "Las ampollas y la necrosis franca son tardías. Necesitar analgésicos cada vez más fuertes es una señal de alarma.",
+ "trap": "Tranquilizarse porque la piel se ve casi normal y no hay fiebre.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1.2",
+   "texto": "namely very severe pain out of propor- tion to what can be seen"
+  },
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1.2",
+   "texto": "Bruising in the context of sepsis should raise suspicions of a deeper necrotising process"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica un dolor que supera a los opioides.",
+  "No: es posible, pero primero se descarta lo que amenaza la vida.",
+  "Correcta: dolor desproporcionado, equimosis y taquicardia.",
+  "No: causa dolor uterino y loquios anormales, no equimosis en la herida."
+ ]
+},
+{
+ "id": "gin-c138",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: falta de respuesta al antibiótico",
+ "difficulty": "avanzada",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 27 años, día 7 después de una cesárea, con fiebre persistente pese a 48 horas de piperacilina-tazobactam. Cultivos negativos, tomografía sin colecciones. <span class='hy'>ALT 1.480 U/L con bilirrubina normal</span>, PA normal, sin hemólisis. ¿Qué agregas mientras confirmas la causa?",
+ "options": [
+  "Vancomicina IV",
+  "Aciclovir IV",
+  "Fluconazol IV",
+  "Dexametasona IV"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una ALT muy elevada con bilirrubina normal y sin respuesta al antibiótico sugiere herpes simple diseminado. Se inicia aciclovir IV de inmediato y se pide PCR en sangre.",
+ "pearl": "Puede no haber lesiones en la piel. Se confunde con síndrome HELLP y con hígado graso agudo.",
+ "trap": "Cambiar un antibiótico por otro sin pensar en una causa viral.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 5.4",
+   "texto": "If LFTs show an anicteric pattern (i.e. markedly raised ALT with normal bilirubin) consider a diagnosis of herpetic hepatitis and treat appropriately"
+  },
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 5.1",
+   "texto": "HSV should be considered as a causative agent in women where there is a failure of first- line antibacterial medica- tion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cubre S. aureus resistente a meticilina, que no explica esta hepatitis.",
+  "Correcta: trata una hepatitis herpética potencialmente mortal.",
+  "No: no hay datos de infección por hongos.",
+  "No: no trata la causa y no está indicada aquí."
+ ]
+},
+{
+ "id": "gin-c139",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: restos ovulares infectados",
+ "difficulty": "residencia",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 24 años, 5 días después de un aborto espontáneo. T 39 °C, FC 124 lpm, FR 25 rpm, útero doloroso y sangrado fétido. La ecografía muestra <span class='hy'>restos ovulares</span>. Ya recibió líquidos y antibiótico IV. ¿Cuál es el paso a seguir?",
+ "options": [
+  "Evacuación uterina pronta",
+  "Evacuación tras 48 horas sin fiebre",
+  "Misoprostol y control ambulatorio",
+  "Antibiótico IV por 7 días y nueva ecografía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Controlar el foco es prioritario. Con restos infectados se da antibiótico y se evacúa el útero sin demora.",
+ "pearl": "El mismo principio aplica al pus: hay que drenarlo.",
+ "trap": "Esperar a que ceda la fiebre: mientras el foco siga ahí, la sepsis puede progresar.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1",
+   "texto": "Women suspected of having infected retained products of conception should be given antibi- otics and surgery to remove the infected products of conception should be performed promptly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: elimina el foco.",
+  "No: el foco mantiene la infección.",
+  "No: tiene datos de sepsis y no puede manejarse en casa.",
+  "No: el antibiótico solo no controla el foco."
+ ]
+},
+{
+ "id": "gin-c140",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: momento del parto",
+ "difficulty": "avanzada",
+ "src": "rcog_sepsis25",
+ "vignette": "Gestante de 31 semanas con choque séptico por <span class='hy'>pielonefritis</span>. Tras 1 litro de cristaloide sigue con PA 78/40 mmHg. Las membranas están íntegras, no hay signos de infección intrauterina ni trabajo de parto y la frecuencia fetal es de 165 lpm. ¿Cuál es la prioridad?",
+ "options": [
+  "Cesárea de urgencia para mejorar a la madre",
+  "Inducir el parto de inmediato",
+  "Estabilizar a la madre antes de decidir el parto",
+  "Muestra de sangre fetal para decidir la vía"
+ ],
+ "correct": 2,
+ "whyCorrect": "Intentar el parto con la madre inestable aumenta la mortalidad de ambos, salvo que el foco esté dentro del útero. Aquí el foco es urinario: primero reanimación, antibiótico y vasopresor si lo requiere.",
+ "pearl": "Si el foco es intrauterino, el parto sí forma parte del control de la infección.",
+ "trap": "Operar por la taquicardia fetal, que puede reflejar la enfermedad de la madre.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.2",
+   "texto": "Attempting birth in the setting of maternal instability increases maternal and fetal mortality rates, unless the source of infection is intrauterine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el foco no es intrauterino y la cirugía agrega riesgo.",
+  "No: el parto con inestabilidad materna aumenta la mortalidad.",
+  "Correcta: el foco está fuera del útero.",
+  "No: en sepsis el resultado puede dar una falsa tranquilidad."
+ ]
+},
+{
+ "id": "gin-c141",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: estreptococo del grupo A y recién nacido",
+ "difficulty": "dificil",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 29 años, día 2 posparto, con sepsis. El hemocultivo es positivo para <span class='hy'>estreptococo del grupo A</span>. Su hijo, nacido a término, está asintomático y alojado con ella. Además de tratar a la madre, ¿qué haces con el recién nacido?",
+ "options": [
+  "Observarlo y tratar si aparece fiebre",
+  "Darle antibiótico aunque esté asintomático",
+  "Tomar cultivo de piel y esperar el resultado",
+  "Suspender la lactancia como única medida"
+ ],
+ "correct": 1,
+ "whyCorrect": "El estreptococo del grupo A pone al bebé en alto riesgo de sepsis. Si la madre o el hijo tienen infección invasiva en el posparto, ambos reciben antibiótico.",
+ "pearl": "La madre se aísla con precauciones de contacto y mascarilla. A los convivientes se les advierte que consulten si tienen síntomas.",
+ "trap": "Aplicar la regla de solo observar porque el bebé se ve bien.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.3",
+   "texto": "If either the woman or the baby is infected with iGAS disease in the postpartum period, both should be treated with antibiotics."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo es alto y no se espera a los síntomas.",
+  "Correcta: se tratan los dos.",
+  "No: esperar el cultivo retrasa la protección.",
+  "No: no lo protege de una infección ya transmitida."
+ ]
+},
+{
+ "id": "gin-c142",
+ "tipo": "datos",
+ "topic": "Obstetricia · Sepsis materna: inmunoglobulina en el choque tóxico",
+ "difficulty": "avanzada",
+ "src": "rcog_sepsis25",
+ "vignette": "Mujer de 35 años con choque tóxico estreptocócico posparto que empeora pese a cirugía, antibióticos y vasopresores. El equipo considera <span class='hy'>inmunoglobulina intravenosa</span>. ¿Qué antecedente es su principal contraindicación?",
+ "options": [
+  "Alergia grave a la penicilina",
+  "Lactancia materna",
+  "Preeclampsia en este embarazo",
+  "Deficiencia congénita de IgA"
+ ],
+ "correct": 3,
+ "whyCorrect": "La inmunoglobulina neutraliza las exotoxinas y se reserva para las infecciones graves por grampositivos que no responden. Su principal contraindicación es la deficiencia congénita de inmunoglobulina A.",
+ "pearl": "No sirve en la sepsis por gramnegativos ni en la sepsis en general.",
+ "trap": "Usarla como tratamiento de rutina en toda sepsis materna.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1.4",
+   "texto": "The main contraindication to IVIG use is congenital immuno- globulin A deficiency"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: limita los betalactámicos, no la inmunoglobulina.",
+  "No: no figura como su contraindicación principal.",
+  "No: obliga a cuidar los líquidos, no es la contraindicación principal.",
+  "Correcta: es la contraindicación principal."
+ ]
+},
+{
+ "id": "gin-c143",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Sepsis materna: fiebre intraparto y alergia grave",
+ "difficulty": "dificil",
+ "src": "rcog_sepsis25",
+ "vignette": "Gestante de 39 semanas en trabajo de parto, <span class='hy'>colonizada por estreptococo del grupo B</span>. Tuvo <span class='hy'>anafilaxia con penicilina</span> y no se conoce la sensibilidad del aislamiento a clindamicina. ¿Qué antibiótico eliges para la profilaxis?",
+ "options": [
+  "Clindamicina",
+  "Cefazolina",
+  "Vancomicina",
+  "Gentamicina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca de un tercio de estos estreptococos es resistente a la clindamicina, así que solo se usa si se sabe que es sensible. Con alergia grave a la penicilina, la vancomicina es la opción recomendada.",
+ "pearl": "Con una alergia leve a la penicilina sí se puede usar una cefalosporina.",
+ "trap": "Dar clindamicina por costumbre, sin conocer la sensibilidad.",
+ "cita": [
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, sección 6.1",
+   "texto": "Do not use clindamycin for prophylaxis or treatment of GBS infection unless it is known to be sensitive."
+  },
+  {
+   "donde": "RCOG, guía 64 de sepsis materna, tabla 9",
+   "texto": "Recommended option in severe penicillin allergy for GBS prophylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo si se confirma que el germen es sensible.",
+  "No: se evita si hubo anafilaxia con penicilina.",
+  "Correcta: es la opción con alergia grave.",
+  "No: no cubre estreptococos."
+ ]
+},
+{
+ "id": "gin-c144",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: endometritis",
+ "difficulty": "basica",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 25 años, día 6 después de una cesárea en trabajo de parto. Tiene fiebre de 38,8 °C, <span class='hy'>útero doloroso y loquios purulentos</span>. La herida está sana. PA 112/70 mmHg, función renal normal, sin colonización conocida por estreptococo del grupo B. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Clindamicina y gentamicina IV",
+  "Cefalexina y metronidazol orales",
+  "Ceftriaxona IV sola",
+  "Vancomicina y meropenem IV"
+ ],
+ "correct": 0,
+ "whyCorrect": "La endometritis posparto suele ser polimicrobiana. La combinación de clindamicina y gentamicina IV es la primera línea.",
+ "pearl": "Con estreptococo del grupo B confirmado se agrega ampicilina, por la resistencia a la clindamicina.",
+ "trap": "Usar un esquema que no cubre anaerobios.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, tabla 6",
+   "texto": "First-line empiric treatment Clindamycin 900 mg every 8 h+gentamicin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cubre aerobios y anaerobios del tracto genital.",
+  "No: el tratamiento inicial es intravenoso.",
+  "No: sola no cubre bien los anaerobios.",
+  "No: un espectro tan amplio se deja para la paciente crítica."
+ ]
+},
+{
+ "id": "gin-c145",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: endometritis que no responde",
+ "difficulty": "dificil",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 32 años con endometritis poscesárea. Lleva <span class='hy'>76 horas</span> con clindamicina, gentamicina y ampicilina IV en dosis correctas, y sigue con fiebre de 38,9 °C. Está estable y la herida está sana. ¿Cuál es el paso a seguir?",
+ "options": [
+  "Seguir el mismo esquema hasta completar 7 días",
+  "Pasar a antibiótico oral y dar de alta",
+  "Agregar un antifúngico empírico",
+  "Buscar absceso o tromboflebitis con imágenes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si no hay respuesta a las 72 horas, se busca otro diagnóstico: absceso pélvico, tromboflebitis pélvica séptica, hematoma infectado, neumonía o pielonefritis.",
+ "pearl": "La ecografía o la tomografía ayudan a encontrar abscesos, restos placentarios y tromboflebitis.",
+ "trap": "Prolongar el mismo antibiótico sin preguntarse por qué falla.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, manejo de la infección de órgano-espacio",
+   "texto": "If the patient fails to respond within 72 hours, clinicians should consider alternative diagnoses such as pneu-monia, pyelonephritis, pelvic septic thrombophlebitis, infected hematomas, or pelvic abscesses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: a las 72 horas sin respuesta hay que replantear el diagnóstico.",
+  "No: sigue con fiebre y sin foco aclarado.",
+  "No: no hay datos que sugieran una infección por hongos.",
+  "Correcta: son causas frecuentes de falla del tratamiento."
+ ]
+},
+{
+ "id": "gin-c146",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: duración del antibiótico en endometritis",
+ "difficulty": "residencia",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 28 años con endometritis poscesárea no complicada, tratada con clindamicina y gentamicina IV. Lleva <span class='hy'>30 horas sin fiebre</span>, ya no tiene dolor uterino y tolera la vía oral. Los hemocultivos son negativos. ¿Qué haces con el antibiótico?",
+ "options": [
+  "Seguir IV hasta completar 7 días",
+  "Suspenderlo, sin antibiótico oral",
+  "Pasar a vía oral hasta completar 7 días",
+  "Pasar a vía oral hasta completar 14 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "El antibiótico IV se mantiene hasta completar al menos 24 horas sin fiebre. Continuar por vía oral no mejora los resultados.",
+ "pearl": "Esta conducta aplica al cuadro no complicado, con mejoría clínica.",
+ "trap": "Formular antibiótico oral al alta por costumbre.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, manejo de la infección de órgano-espacio",
+   "texto": "otics should be continued until the pa-tient has been afebrile for at least 24 hours"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya cumplió 24 horas sin fiebre y mejoró.",
+  "Correcta: ya cumplió el criterio para suspenderlo.",
+  "No: la vía oral posterior no aporta beneficio.",
+  "No: la vía oral posterior no aporta beneficio."
+ ]
+},
+{
+ "id": "gin-c147",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: infección superficial localizada",
+ "difficulty": "residencia",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 30 años, día 7 después de una cesárea. Sale pus por un extremo de la herida, con <span class='hy'>eritema de 2 cm</span>. T 37,2 °C, FC 84 lpm, leucocitos 9.800/mm³. Al explorarla, la fascia está íntegra. ¿Cuál es el tratamiento?",
+ "options": [
+  "Cefalexina oral sin abrir la herida",
+  "Drenaje más antibiótico IV por 48 horas",
+  "Abrir, drenar y curar, sin antibiótico",
+  "Drenaje percutáneo guiado por ecografía"
+ ],
+ "correct": 2,
+ "whyCorrect": "Lo principal es abrir y drenar. Con eritema menor de 5 cm y sin compromiso sistémico, el antibiótico no está indicado.",
+ "pearl": "Se agrega antibiótico si hay fiebre mayor de 38,5 °C, frecuencia cardíaca mayor de 110 lpm o eritema que se extiende más de 5 cm.",
+ "trap": "Tratar con antibiótico y dejar el pus adentro.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, manejo de la infección superficial y profunda",
+   "texto": "indicated when the infection is localized (area of erythema and induration <5 cm and minimal systemic involvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin drenar, el antibiótico no controla el foco.",
+  "No: no tiene signos sistémicos ni eritema extenso.",
+  "Correcta: la infección es localizada y la fascia está íntegra.",
+  "No: la herida se abre y explora directamente."
+ ]
+},
+{
+ "id": "gin-c148",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: profilaxis en cesárea intraparto",
+ "difficulty": "dificil",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 27 años, 72 kg, sin alergias. Va a cesárea por falta de progresión, <span class='hy'>tras 9 horas de trabajo de parto y membranas rotas hace 6 horas</span>. No tiene fiebre. ¿Cuál es la mejor profilaxis antibiótica?",
+ "options": [
+  "Cefazolina IV después de pinzar el cordón",
+  "Cefazolina IV y oral por 48 horas después",
+  "Clindamicina y gentamicina IV antes de la incisión",
+  "Cefazolina y azitromicina IV antes de la incisión"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la cesárea no electiva, agregar 500 mg de azitromicina IV a la profilaxis habitual reduce la infección de la herida. La cefazolina se da en los 60 minutos previos a la incisión.",
+ "pearl": "Esperar a pinzar el cordón aumenta la infección de la herida y la endometritis.",
+ "trap": "Retrasar el antibiótico para no exponer al recién nacido.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, profilaxis de espectro extendido",
+   "texto": "Adjunctive intravenous azithromycin (500 mg) is strongly recommended for patients undergoing nonelective"
+  },
+  {
+   "donde": "Surgical site infections after cesarean delivery, dosis y momento de la cefazolina",
+   "texto": "prior to skin incision is crucial"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: antes de la incisión protege más.",
+  "No: prolongarla de rutina no se recomienda.",
+  "No: es la alternativa si hay alergia grave a betalactámicos.",
+  "Correcta: es una cesárea con trabajo de parto y membranas rotas."
+ ]
+},
+{
+ "id": "gin-c149",
+ "tipo": "datos",
+ "topic": "Obstetricia · Infección poscesárea: dosis intraoperatoria adicional",
+ "difficulty": "dificil",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 34 años, 68 kg, en cesárea. Recibió 1 g de cefazolina 20 minutos antes de la incisión. A los 70 minutos de cirugía el <span class='hy'>sangrado llega a 1.800 mL</span> por atonía, ya controlada. ¿Qué haces con la profilaxis?",
+ "options": [
+  "Repetir la cefazolina durante la cirugía",
+  "Repetirla solo si la cirugía pasa de 4 horas",
+  "Cambiar a piperacilina-tazobactam",
+  "Continuar cefazolina por 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se aconseja otra dosis intraoperatoria si la pérdida supera 1.500 mL o si la cirugía dura más de dos vidas medias del fármaco, unas 4 horas para la cefazolina.",
+ "pearl": "Cualquiera de los dos criterios basta por sí solo.",
+ "trap": "Recordar el criterio del tiempo y olvidar el del sangrado.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, dosis y momento de la cefazolina",
+   "texto": "hours for cefazolin) or blood loss ex-ceeds 1500 mL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: perdió más de 1.500 mL.",
+  "No: el sangrado abundante también es criterio.",
+  "No: no hay infección establecida que tratar.",
+  "No: prolongarla de rutina no se recomienda."
+ ]
+},
+{
+ "id": "gin-c150",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: antecedente de alergia a penicilina",
+ "difficulty": "residencia",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 31 años programada para cesárea. Refiere que de niña tuvo un <span class='hy'>brote leve con amoxicilina</span>, sin dificultad respiratoria, angioedema ni hospitalización. Pesa 70 kg. ¿Qué profilaxis antibiótica eliges?",
+ "options": [
+  "Clindamicina y gentamicina",
+  "Cefazolina",
+  "Vancomicina y gentamicina",
+  "Azitromicina sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "La mayoría de las personas que refieren alergia a la penicilina puede recibir cefazolina sin problema. La alergia a ambas ocurre en el 0,7 %.",
+ "pearl": "Clindamicina con gentamicina se reserva para antecedentes graves, como anafilaxia o angioedema, y se asocia con más infección de la herida que la cefazolina.",
+ "trap": "Evitar la cefazolina por cualquier antecedente de alergia.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, manejo de la alergia a betalactámicos",
+   "texto": "gesting most patients with reported"
+  },
+  {
+   "donde": "Surgical site infections after cesarean delivery, manejo de la alergia a betalactámicos",
+   "texto": "penicillin allergy may still safely receive cefazolin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para alergia grave y protege menos.",
+  "Correcta: el antecedente fue leve.",
+  "No: no hay una indicación para vancomicina.",
+  "No: es un complemento de la cefazolina, no un reemplazo."
+ ]
+},
+{
+ "id": "gin-c151",
+ "tipo": "datos",
+ "topic": "Obstetricia · Infección poscesárea: infección en las primeras 48 horas",
+ "difficulty": "dificil",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 29 años con fiebre de 39,2 °C y dolor intenso en la herida, <span class='hy'>30 horas después de una cesárea</span>. La piel está indurada y sale un líquido turbio, sin pus. ¿Qué microorganismos explican una infección de la herida tan temprana?",
+ "options": [
+  "Staphylococcus epidermidis o Enterococcus",
+  "Escherichia coli o Proteus mirabilis",
+  "Estreptococo del grupo A o Clostridium",
+  "Ureaplasma o Mycoplasma"
+ ],
+ "correct": 2,
+ "whyCorrect": "La infección de la herida en las primeras 48 horas casi siempre se debe a estreptococo del grupo A o a clostridios. Exige intervención urgente.",
+ "pearl": "Las demás infecciones de la herida suelen aparecer entre los días 4 y 7.",
+ "trap": "Atribuir a la cirugía la fiebre y el dolor del primer día sin revisar la herida.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, presentación clínica",
+   "texto": "SSIs occurring within 48 hours after"
+  },
+  {
+   "donde": "Surgical site infections after cesarean delivery, presentación clínica",
+   "texto": "cesarean delivery are almost invariably caused by GAS or clostridium species and require prompt recognition and urgent intervention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causan infecciones más tardías.",
+  "No: suelen manifestarse después del cuarto día.",
+  "Correcta: producen infección muy temprana y agresiva.",
+  "No: no causan un cuadro tan rápido en la herida."
+ ]
+},
+{
+ "id": "gin-c152",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección poscesárea: fascitis por estreptococo del grupo A",
+ "difficulty": "avanzada",
+ "src": "ajog_iso26",
+ "vignette": "Mujer de 33 años con fascitis necrosante poscesárea. Ya tuvo el primer desbridamiento y sigue con vasopresor. El cultivo de tejido confirma <span class='hy'>estreptococo del grupo A</span>. No tiene alergias. ¿Cuál es el antibiótico dirigido?",
+ "options": [
+  "Penicilina G sola",
+  "Clindamicina sola",
+  "Vancomicina y metronidazol",
+  "Penicilina G y clindamicina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se combinan los dos: la clindamicina frena la producción de toxinas y la penicilina protege si el germen es resistente a la clindamicina.",
+ "pearl": "La herida se reexplora a las 24 a 36 horas y se desbrida hasta que no quede tejido necrótico.",
+ "trap": "Dejar solo la penicilina porque el germen es sensible: no frena la toxina.",
+ "cita": [
+  {
+   "donde": "Surgical site infections after cesarean delivery, tabla 6",
+   "texto": "Clindamycin 600—900 mg every 8 h+penicillin G 2—4 million units IV every 4—6 h"
+  },
+  {
+   "donde": "Surgical site infections after cesarean delivery, tratamiento de la infección necrosante",
+   "texto": "inhibits toxin and cytokine production"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no frena la producción de toxinas.",
+  "No: el germen puede ser resistente a la clindamicina.",
+  "No: no es el esquema dirigido para este germen.",
+  "Correcta: cubre el germen y frena la toxina."
+ ]
 }
 ],
   "fichas": [
