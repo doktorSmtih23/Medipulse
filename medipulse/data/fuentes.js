@@ -4,6 +4,12 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ijerph_riesgo21", t:"Foundational Statistical Principles in Medical Research: A Tutorial on Odds Ratios, Relative Risk, Absolute Risk, and Number Needed to Treat", r:"Int J Environ Res Public Health, 2021;18(11):5669", y:2021, k:"review", u:"https://doi.org/10.3390/ijerph18115669"},
+  {id:"svs_varices23", t:"Clinical practice guidelines for the management of varicose veins of the lower extremities, Part II (SVS/AVF/AVLS)", r:"J Vasc Surg Venous Lymphat Disord, 2024;12(1):101670", y:2023, k:"guideline", u:"https://doi.org/10.1016/j.jvsv.2023.08.011"},
+  {id:"ash_vwtx21", t:"ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease", r:"Blood Advances, 2021", y:2021, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2020003264"},
+  {id:"ash_vwdx21", t:"ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease", r:"Blood Advances, 2021", y:2021, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2020003265"},
+  {id:"ajh_ldcbg26", t:"2026 Update on the Management of Diffuse Large B-Cell Lymphoma", r:"American Journal of Hematology, 2026;101(4):832-863", y:2026, k:"review", u:"https://doi.org/10.1002/ajh.70229"},
+  {id:"jama_tumsnc23", t:"Glioblastoma and Other Primary Brain Malignancies in Adults: A Review", r:"JAMA, 2023;329(7):574-587", y:2023, k:"review", u:"https://doi.org/10.1001/jama.2023.0023"},
   {id:"jao_shl24", t:"Contemporary Review of Idiopathic Sudden Sensorineural Hearing Loss: Management and Prognosis", r:"Journal of Audiology and Otology, 2024", y:2024, k:"review", u:"https://doi.org/10.7874/jao.2024.00024"},
   {id:"cdc_hitos22", t:"Evidence-Informed Milestones for Developmental Surveillance Tools (CDC / AAP)", r:"Pediatrics, 2022", y:2022, k:"article", u:"https://doi.org/10.1542/peds.2021-052138"},
   {id:"afp_ameno26", t:"Amenorrhea: A Practical Approach to Diagnosis and Management", r:"American Family Physician, 2026;114(1):72-85", y:2026, k:"review", u:"https://pubmed.ncbi.nlm.nih.gov/42607239/"},

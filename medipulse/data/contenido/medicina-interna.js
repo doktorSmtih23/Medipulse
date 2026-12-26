@@ -12338,6 +12338,619 @@ MP_CONTENIDO.agregar({
   "No: retirar el anti-TNF no se sugiere, y la mesalazina no lo reemplaza.",
   "Correcta: el anti-TNF se mantiene; la azatioprina se individualiza."
  ]
+},
+{
+ "id": "mi-c351",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Tumor cerebral: imagen con centro necrótico",
+ "difficulty": "residencia",
+ "src": "jama_tumsnc23",
+ "vignette": "Hombre de 66 años con cefalea progresiva de 6 semanas y hemiparesia izquierda. Afebril. La resonancia muestra una lesión frontal única con <span class='hy'>realce en anillo, necrosis central, edema extenso y efecto de masa</span>. ¿Cuál es el tumor más probable?",
+ "options": [
+  "Meningioma",
+  "Linfoma primario del sistema nervioso",
+  "Astrocitoma de bajo grado",
+  "Glioblastoma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Realce con necrosis central, edema en T2/FLAIR y efecto de masa es el patrón típico del glioblastoma, el tumor cerebral primario maligno más frecuente del adulto.",
+ "pearl": "El diagnóstico definitivo exige tejido: la clasificación combina histología y marcadores moleculares como IDH.",
+ "trap": "Asumir el diagnóstico solo con la imagen y omitir la biopsia o la resección.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Diagnóstico",
+   "texto": "Glioblastomas typically show contrast-enhancement on T1-weighted sequence, central necrosis, T2-weighted/fluid-attenuated inversion recovery (T2/FLAIR) hyperintense cerebral edema, and signs of mass effect."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: realza de forma homogénea y engrosa la duramadre vecina.",
+  "No: suele realzar de forma homogénea y restringir la difusión.",
+  "No: suele ser hipointenso en T1, sin este patrón de necrosis.",
+  "Correcta: realce, necrosis central, edema y efecto de masa."
+ ]
+},
+{
+ "id": "mi-c352",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: sospecha de linfoma primario",
+ "difficulty": "avanzada",
+ "src": "jama_tumsnc23",
+ "vignette": "Mujer de 68 años con <span class='hy'>cambios de conducta y moscas volantes</span> desde hace 2 meses. La resonancia muestra lesiones profundas múltiples con <span class='hy'>realce homogéneo y restricción de la difusión</span>. ¿Qué evaluación agregas mientras se programa la biopsia cerebral?",
+ "options": [
+  "Panendoscopia y colonoscopia",
+  "Punción de médula ósea sin más estudios",
+  "Examen ocular con lámpara de hendidura",
+  "Angiografía cerebral por catéter"
+ ],
+ "correct": 2,
+ "whyCorrect": "El cuadro sugiere linfoma primario del sistema nervioso central. Cerca del 25 % compromete vítreo o retina, así que toda sospecha exige lámpara de hendidura. La biopsia vitreorretiniana puede dar el diagnóstico.",
+ "pearl": "También se busca linfoma fuera del sistema nervioso. El tratamiento de primera línea se basa en metotrexato en dosis altas.",
+ "trap": "Atribuir las moscas volantes a la edad y no examinar el ojo.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Presentación clínica",
+   "texto": "Slit lamp examination should be performed in all patients with suspected PCNSL and vitreoretinal biopsy may be diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no estudia la sospecha principal ni el síntoma visual.",
+  "No: el estudio sistémico es más amplio y no explica el síntoma visual.",
+  "Correcta: detecta el compromiso vitreorretiniano.",
+  "No: no hay sospecha de lesión vascular."
+ ]
+},
+{
+ "id": "mi-c353",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: profilaxis anticonvulsivante",
+ "difficulty": "residencia",
+ "src": "jama_tumsnc23",
+ "vignette": "Hombre de 58 años con un tumor cerebral recién diagnosticado, probable glioma. <span class='hy'>Nunca ha convulsionado</span>. La familia pide un medicamento para evitarlo. ¿Qué recomiendas?",
+ "options": [
+  "No dar anticonvulsivante de rutina",
+  "Levetiracetam de forma indefinida",
+  "Fenitoína hasta completar la radioterapia",
+  "Ácido valproico hasta la resección"
+ ],
+ "correct": 0,
+ "whyCorrect": "A quien nunca ha convulsionado no se le recomienda profilaxis anticonvulsivante de rutina. Si convulsiona, se trata y se prefieren fármacos que no inducen enzimas, como levetiracetam o lacosamida.",
+ "pearl": "Fenitoína, fenobarbital y carbamazepina inducen el citocromo P450 y alteran otros medicamentos del paciente.",
+ "trap": "Formular el anticonvulsivante por el solo hecho de tener un tumor.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Síntomas y complicaciones",
+   "texto": "For patients who never had a seizure, routine anti-convulsant prophylaxis is not recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sin convulsiones no hay indicación de rutina.",
+  "No: es de elección si convulsiona, no como profilaxis.",
+  "No: no hay indicación y además induce enzimas hepáticas.",
+  "No: la profilaxis de rutina no está recomendada."
+ ]
+},
+{
+ "id": "mi-c354",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: tratamiento tras la resección",
+ "difficulty": "residencia",
+ "src": "jama_tumsnc23",
+ "vignette": "Mujer de 54 años, independiente, a quien se le resecó todo el tumor visible hace 4 semanas. La patología informa <span class='hy'>glioblastoma IDH silvestre</span>. ¿Cuál es el tratamiento que sigue?",
+ "options": [
+  "Observación con resonancia cada 3 meses",
+  "Radioterapia con temozolomida concomitante",
+  "Bevacizumab como único tratamiento",
+  "Metotrexato intravenoso en dosis altas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Después de la resección máxima segura se da radioterapia (60 Gy en 6 semanas) con temozolomida, entre 3 y 6 semanas después de la cirugía. Luego siguen seis ciclos mensuales de temozolomida.",
+ "pearl": "La metilación del promotor de MGMT predice mejor respuesta a la temozolomida.",
+ "trap": "Creer que la resección completa evita el tratamiento posterior: la recurrencia es la regla.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Tratamiento del glioblastoma",
+   "texto": "Within 3–6 weeks after surgery, patients should receive radiation (60 Gy, typically given over six weeks in 30 fractions of 2 Gy) with concurrent administration of the oral alkylating agent temozolomide."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la recurrencia es inevitable y el tratamiento prolonga la vida.",
+  "Correcta: es la combinación que mejoró la supervivencia.",
+  "No: se usa en la recurrencia o para controlar el edema.",
+  "No: es el tratamiento del linfoma primario cerebral."
+ ]
+},
+{
+ "id": "mi-c355",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: meningioma incidental",
+ "difficulty": "dificil",
+ "src": "jama_tumsnc23",
+ "vignette": "Mujer de 61 años con una resonancia pedida por un trauma leve. Hay una lesión extraaxial de <span class='hy'>18 mm con realce homogéneo y cola dural, sin edema</span>. No tiene síntomas y el examen es normal. ¿Qué haces?",
+ "options": [
+  "Resección programada en las próximas semanas",
+  "Radiocirugía estereotáctica de entrada",
+  "Biopsia para definir el grado histológico",
+  "Resonancia de control en 3 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un meningioma menor de 3 cm, asintomático y sin edema se puede vigilar. El esquema usual es resonancia a los 3, 6 y 12 meses, y luego cada vez más espaciada.",
+ "pearl": "Después del primer año se repite cada 6 a 12 meses hasta los 5 años, y luego cada 1 a 3 años.",
+ "trap": "Operar un hallazgo incidental solo porque se ve el tumor.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Meningiomas",
+   "texto": "Meningiomas that are small (<3 cm), asymptomatic, and lack peritumoral edema can be monitored radiographically."
+  },
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Meningiomas",
+   "texto": "A typical surveillance schedule is repeat MRI at 3, 6, and 12 months after diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay síntomas, edema ni crecimiento demostrado.",
+  "No: se reserva para los que requieren intervención y no son operables.",
+  "No: la imagen es típica y la lesión se puede vigilar.",
+  "Correcta: pequeño, asintomático y sin edema se vigila."
+ ]
+},
+{
+ "id": "mi-c356",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: corticoide prolongado",
+ "difficulty": "dificil",
+ "src": "jama_tumsnc23",
+ "vignette": "Hombre de 60 años con glioblastoma. Lleva <span class='hy'>5 semanas con dexametasona 4 mg al día</span> y no se ha podido suspender por el edema. No tiene alergias. ¿Qué profilaxis debes agregar?",
+ "options": [
+  "Isoniazida con piridoxina",
+  "Aciclovir o valaciclovir",
+  "Trimetoprim-sulfametoxazol",
+  "Fluconazol semanal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Quien recibe el equivalente a 20 mg diarios de prednisona (unos 3 mg de dexametasona) por más de un mes debe recibir profilaxis contra Pneumocystis. La primera opción es trimetoprim-sulfametoxazol.",
+ "pearl": "El corticoide se mantiene en la dosis mínima que controle los síntomas y se desciende despacio.",
+ "trap": "Convertir mal la dosis: 4 mg de dexametasona parecen pocos, pero superan el umbral.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Síntomas y complicaciones",
+   "texto": "Patients receiving the equivalent of prednisone 20mg daily for more than a month (i.e., approximately dexamethasone 3mg daily) should receive prophylaxis for Pneumocystis pneumonia (PJP)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere evidencia de infección tuberculosa latente.",
+  "No: la dosis de corticoide no la indica por sí sola.",
+  "Correcta: supera la dosis y el tiempo que indican profilaxis.",
+  "No: no cubre Pneumocystis."
+ ]
+},
+{
+ "id": "mi-c357",
+ "tipo": "conducta",
+ "topic": "Neurología · Tumor cerebral: paciente frágil y MGMT",
+ "difficulty": "avanzada",
+ "src": "jama_tumsnc23",
+ "vignette": "Mujer de 79 años con glioblastoma IDH silvestre, <span class='hy'>frágil</span>, que no toleraría radioterapia y quimioterapia juntas. El promotor de <span class='hy'>MGMT está metilado</span>. ¿Qué tratamiento único le propones?",
+ "options": [
+  "Radioterapia corta sola",
+  "Bevacizumab solo",
+  "Lomustina sola",
+  "Temozolomida sola"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si no se tolera la combinación, el estado de MGMT orienta el tratamiento único: temozolomida si está metilado y radioterapia si no lo está.",
+ "pearl": "MGMT repara el daño que causa la temozolomida. Metilado significa silenciado, y por eso el tumor responde mejor.",
+ "trap": "Invertir la regla y dar radioterapia sola al tumor metilado.",
+ "cita": [
+  {
+   "donde": "Schaff, JAMA 2023;329:574-587, Tratamiento del glioblastoma",
+   "texto": "In patients unlikely to tolerate the combination of chemotherapy and radiation, treatment with either radiation alone (if MGMT unmethylated) or temozolomide alone (if MGMT methylated) should be considered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la opción si MGMT no está metilado.",
+  "No: se usa para el edema o la recurrencia.",
+  "No: las nitrosoureas se usan en la recurrencia.",
+  "Correcta: MGMT metilado predice respuesta."
+ ]
+},
+{
+ "id": "mi-c358",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Linfoma difuso de células B grandes: histología",
+ "difficulty": "residencia",
+ "src": "ajh_ldcbg26",
+ "vignette": "Hombre de 67 años con una masa cervical que <span class='hy'>creció rápido en 5 semanas</span>, fiebre y pérdida de peso. La biopsia muestra arquitectura borrada por <span class='hy'>células linfoides grandes con patrón difuso, CD20 y CD79a positivos</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Linfoma de Hodgkin clásico",
+  "Leucemia linfocítica crónica",
+  "Linfoma difuso de células B grandes",
+  "Linfoma anaplásico de células T"
+ ],
+ "correct": 2,
+ "whyCorrect": "Células grandes que borran la arquitectura con patrón difuso y expresan marcadores B (CD19, CD20, CD79a) definen el linfoma difuso de células B grandes, el linfoma no Hodgkin más frecuente en el adulto.",
+ "pearl": "Entre el 30 y el 40 % se presenta solo fuera de los ganglios. Es agresivo, pero curable en la mayoría.",
+ "trap": "Pensar en Hodgkin por los síntomas B y no leer la inmunohistoquímica.",
+ "cita": [
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Introducción",
+   "texto": "which shows partial or total effacement of normal tissue architecture by medium‐sized to large lymphoid cells with a diffuse or vaguely nodular growth pattern that express CD45 and pan B‐cell markers (CD19, CD20, CD22, CD79a, and/or PAX5)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene células de Reed-Sternberg aisladas en un fondo inflamatorio.",
+  "No: es de linfocitos pequeños y curso lento.",
+  "Correcta: células grandes, patrón difuso y marcadores B.",
+  "No: no expresa marcadores B como CD20 y CD79a."
+ ]
+},
+{
+ "id": "mi-c359",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma difuso de células B grandes: imagen para estadificar",
+ "difficulty": "residencia",
+ "src": "ajh_ldcbg26",
+ "vignette": "Mujer de 59 años con biopsia ganglionar que confirma <span class='hy'>linfoma difuso de células B grandes</span>. No tiene síntomas neurológicos. ¿Qué estudio de imagen prefieres para estadificar y luego medir la respuesta?",
+ "options": [
+  "Tomografía de cuello, tórax y abdomen",
+  "Resonancia de cuerpo entero",
+  "Gammagrafía con galio",
+  "Tomografía por emisión de positrones (PET/CT)"
+ ],
+ "correct": 3,
+ "whyCorrect": "PET/CT es la imagen preferida para la estadificación y para evaluar la respuesta. Tiene un valor predictivo negativo excelente.",
+ "pearl": "El valor predictivo positivo es menor: la infección, la inflamación y el trauma también captan. Una captación dudosa al final del tratamiento se debe interpretar con cautela.",
+ "trap": "Tomar todo PET positivo como enfermedad persistente.",
+ "cita": [
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, PET/CT",
+   "texto": "PET/CT is the current preferred imaging modality for DLBCL staging and response assessment"
+  },
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, PET/CT",
+   "texto": "Although PET/CT has an excellent negative predictive value, its positive predictive value is lower due to its propensity for false positives"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es útil, pero no es la modalidad preferida.",
+  "No: no es la modalidad recomendada para este linfoma.",
+  "No: la reemplazó el PET/CT.",
+  "Correcta: sirve para estadificar y evaluar la respuesta."
+ ]
+},
+{
+ "id": "mi-c360",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma difuso de células B grandes: estadio limitado de bajo riesgo",
+ "difficulty": "avanzada",
+ "src": "ajh_ldcbg26",
+ "vignette": "Hombre de 42 años con linfoma difuso de células B grandes en <span class='hy'>estadio I, sin masa voluminosa, LDH normal y buen estado funcional</span>. ¿Cuál esquema mantiene la eficacia con menos toxicidad?",
+ "options": [
+  "R-CHOP por 2 ciclos y radioterapia",
+  "Rituximab solo por 6 dosis",
+  "R-CHOP por 4 ciclos y rituximab por 2 dosis",
+  "R-CHOP por 8 ciclos y radioterapia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hasta los 60 años, con estadio I o II, sin masa voluminosa, LDH normal y buen estado funcional, cuatro ciclos de R-CHOP más dos dosis de rituximab no fueron inferiores a seis ciclos.",
+ "pearl": "No se agregó radioterapia de consolidación. La supervivencia libre de progresión a 3 años fue de 96 frente a 93 %.",
+ "trap": "Dar seis u ocho ciclos a todos, sin mirar el riesgo.",
+ "cita": [
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Estadio limitado",
+   "texto": "The investigators compared R‐CHOP × 6 versus R‐CHOP × 4 followed by two doses of rituximab without radiation consolidation."
+  },
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Estadio limitado",
+   "texto": "establishing 4 cycles of RCHOP as the standard of care for these low‐risk patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es un esquema respaldado para este linfoma.",
+  "No: omite la quimioterapia, que es la base de la curación.",
+  "Correcta: igual eficacia con menos ciclos.",
+  "No: más toxicidad sin beneficio en bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c361",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Linfoma difuso de células B grandes: doble hit",
+ "difficulty": "avanzada",
+ "src": "ajh_ldcbg26",
+ "vignette": "Mujer de 63 años con linfoma de células B grandes en estadio IV. El patólogo sospecha un linfoma <span class='hy'>«doble hit»</span>. ¿Qué resultado lo confirma?",
+ "options": [
+  "Expresión de MYC y BCL2 por inmunohistoquímica",
+  "Reordenamiento de MYC y BCL2 por FISH",
+  "Reordenamiento de MYC y BCL6 por FISH",
+  "Expresión de CD10 y BCL6 por inmunohistoquímica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El doble hit se define por el reordenamiento de los genes MYC y BCL2, que se detecta por FISH. La clasificación vigente de la OMS ya no incluye los casos con MYC y BCL6 sin BCL2.",
+ "pearl": "La sobreexpresión de las proteínas MYC y BCL2 por inmunohistoquímica es el «doble expresor»: otra entidad, también de peor pronóstico.",
+ "trap": "Confundir doble expresor (proteínas) con doble hit (genes).",
+ "cita": [
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Clasificación",
+   "texto": "High‐grade B‐cell lymphoma (HGBCL) with MYC and BCL2 and/or BCL6 rearrangements is now limited to either DLBCL or HGBCL with MYC & BCL2 rearrangements"
+  },
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Características moleculares",
+   "texto": "the 5th edition of the WHO classification excludes the cases with concomitant MYC and BCL6 rearrangements (without BCL2 rearrangement) from the DH entity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso define el doble expresor.",
+  "Correcta: dos reordenamientos génicos detectados por FISH.",
+  "No: la clasificación vigente lo excluye de esta entidad.",
+  "No: orienta al origen en el centro germinal."
+ ]
+},
+{
+ "id": "mi-c362",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma difuso de células B grandes: recaída temprana",
+ "difficulty": "avanzada",
+ "src": "ajh_ldcbg26",
+ "vignette": "Hombre de 56 años, en buen estado general, con linfoma difuso de células B grandes que <span class='hy'>recae 7 meses después</span> de terminar R-CHOP. La biopsia confirma la recaída, con CD19 positivo. ¿Cuál es el tratamiento con intención curativa que corresponde?",
+ "options": [
+  "Repetir R-CHOP por seis ciclos",
+  "Rescate con platino y trasplante autólogo",
+  "Rituximab de mantenimiento",
+  "Linfocitos T con receptor quimérico anti-CD19"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el paciente apto con enfermedad refractaria primaria o recaída antes de 12 meses, la terapia CAR-T anti-CD19 es el estándar de segunda línea.",
+ "pearl": "Si la recaída ocurre después de 12 meses y el linfoma responde al platino, el estándar es el trasplante autólogo.",
+ "trap": "Ofrecer trasplante autólogo sin mirar cuánto tardó la recaída.",
+ "cita": [
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Recaída, CAR-T",
+   "texto": "For fit patients with DLBCL that is primary refractory or relapsed within 12 months, anti‐CD19 CAR‐T remains the current standard of care"
+  },
+  {
+   "donde": "Chong, Am J Hematol 2026;101:832-863, Trasplante autólogo",
+   "texto": "For fit patients who have relapsed DLBCL after more than 12 months and are transplant eligible"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la recaída temprana indica resistencia a ese esquema.",
+  "No: es el estándar si recae después de 12 meses.",
+  "No: no tiene intención curativa en la recaída.",
+  "Correcta: recaída antes de 12 meses en paciente apto."
+ ]
+},
+{
+ "id": "mi-c363",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: tamizaje en atención primaria",
+ "difficulty": "residencia",
+ "src": "ash_vwdx21",
+ "vignette": "Mujer de 28 años consulta en atención primaria por <span class='hy'>menstruaciones abundantes</span> y moretones ocasionales. No tiene familiares con trastornos de la coagulación ni estudios previos. ¿Cuál es el primer paso para decidir si se estudia enfermedad de von Willebrand?",
+ "options": [
+  "Pedir antígeno y actividad del factor",
+  "Aplicar una escala validada de sangrado",
+  "Pedir multímeros del factor",
+  "Hacer prueba con desmopresina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando la probabilidad es baja, como en atención primaria, una escala validada de sangrado define quién necesita pruebas específicas.",
+ "pearl": "Si un familiar de primer grado está afectado, no se espera la escala: se piden antígeno, actividad dependiente de plaquetas y factor VIII.",
+ "trap": "Pedir pruebas especializadas a toda paciente con menstruación abundante.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, diagnóstico, Blood Adv 2021, recomendación 1",
+   "texto": "the panel recommends using a validated bleeding-assessment tool (BAT) as an initial screening test to determine who needs specific blood testing"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se piden si la escala resulta anormal.",
+  "Correcta: es el tamizaje cuando la probabilidad es baja.",
+  "No: sirven para clasificar el subtipo.",
+  "No: se usa con el diagnóstico ya hecho."
+ ]
+},
+{
+ "id": "mi-c364",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: familiar afectado",
+ "difficulty": "dificil",
+ "src": "ash_vwdx21",
+ "vignette": "Hombre de 19 años asintomático. A su <span class='hy'>madre le confirmaron enfermedad de von Willebrand tipo 1</span>. La escala de sangrado del joven es normal. ¿Qué haces?",
+ "options": [
+  "Descartar la enfermedad por la escala normal",
+  "Repetir la escala en un año",
+  "Pedir TPT y estudiar solo si está prolongado",
+  "Pedir antígeno, actividad del factor y factor VIII"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con un familiar de primer grado afectado la probabilidad es cercana al 50 %. No se usa la escala para decidir: se piden las pruebas específicas.",
+ "pearl": "Esto aplica también a hombres y niños, tengan o no síntomas de sangrado.",
+ "trap": "Descartar la enfermedad con una escala normal en una familia afectada.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, diagnóstico, Blood Adv 2021, recomendación 3",
+   "texto": "For patients with a high probability of VWD (eg, affected first-degree relative), the panel recommends against relying on a BAT to decide whether to order specific blood testing"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con alta probabilidad la escala no la descarta.",
+  "No: retrasa un estudio que ya está indicado.",
+  "No: el TPT puede ser normal en la enfermedad.",
+  "Correcta: son las pruebas específicas iniciales."
+ ]
+},
+{
+ "id": "mi-c365",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Enfermedad de von Willebrand: confirmación del tipo 1",
+ "difficulty": "dificil",
+ "src": "ash_vwdx21",
+ "vignette": "Mujer de 24 años con <span class='hy'>epistaxis frecuente y sangrado abundante tras una extracción dental</span>. En estado basal, el <span class='hy'>antígeno del factor es de 0,42 UI/mL y la actividad de 0,40 UI/mL</span>; el laboratorio usa 0,50 como límite inferior. ¿Cómo lo interpretas?",
+ "options": [
+  "Es un valor bajo sin enfermedad",
+  "Confirma enfermedad tipo 1",
+  "Sugiere enfermedad tipo 2A",
+  "Es normal si su grupo sanguíneo es O"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con sangrado anormal, un nivel menor de 0,50 UI/mL confirma el tipo 1. Si no hay sangrado, se exige un nivel menor de 0,30. La relación actividad/antígeno es 0,95 y descarta el tipo 2.",
+ "pearl": "No se necesitan rangos distintos según el grupo sanguíneo ABO.",
+ "trap": "Exigir menos de 0,30 a una paciente que sí sangra.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, diagnóstico, Blood Adv 2021, recomendación 6",
+   "texto": "The panel recommends a VWF level of <0.30 IU/mL regardless of bleeding, and for patients with abnormal bleeding, a VWF level of <0.50 IU/mL to confirm the diagnosis of type 1 VWD"
+  },
+  {
+   "donde": "ASH/ISTH/NHF/WFH, diagnóstico, Blood Adv 2021, recomendación 6",
+   "texto": "ABO-specific reference ranges are not required."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con sangrado, menos de 0,50 hace el diagnóstico.",
+  "Correcta: sangrado anormal y nivel menor de 0,50.",
+  "No: la relación actividad/antígeno sería menor de 0,7.",
+  "No: no se requieren rangos por grupo sanguíneo."
+ ]
+},
+{
+ "id": "mi-c366",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: cuándo tomar la muestra",
+ "difficulty": "residencia",
+ "src": "ash_vwdx21",
+ "vignette": "Mujer de 22 años con historia de sangrado mucoso. En urgencias, <span class='hy'>durante una hemorragia aguda por trauma</span>, el antígeno y la actividad del factor de von Willebrand salieron en 0,70 UI/mL. ¿Qué concluyes?",
+ "options": [
+  "El resultado descarta la enfermedad",
+  "El resultado confirma el tipo 2",
+  "Se debe repetir la prueba en estado basal",
+  "Se debe pedir estudio genético de inmediato"
+ ],
+ "correct": 2,
+ "whyCorrect": "El factor de von Willebrand es un reactante de fase aguda: sube con el sangrado, el trauma y el embarazo. Un valor normal en ese momento no descarta la enfermedad y se repite en estado basal.",
+ "pearl": "La edad y las enfermedades crónicas también elevan el nivel.",
+ "trap": "Descartar la enfermedad con una muestra tomada durante el evento agudo.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, diagnóstico, Blood Adv 2021, recomendación 6",
+   "texto": "VWF is an acute-phase reactant that increases in response to a variety of stimuli (eg, bleed, trauma, pregnancy). VWD diagnostic testing should be performed when patients are at a baseline state of health."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: pudo subir por el trauma y la hemorragia.",
+  "No: la relación actividad/antígeno es de 1.",
+  "Correcta: se necesita una muestra en estado basal.",
+  "No: primero se repiten las pruebas básicas."
+ ]
+},
+{
+ "id": "mi-c367",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: contraindicación de la desmopresina",
+ "difficulty": "dificil",
+ "src": "ash_vwtx21",
+ "vignette": "Hombre de 30 años con enfermedad de von Willebrand <span class='hy'>tipo 2B</span> que necesita una cirugía menor. El cirujano propone <span class='hy'>desmopresina</span>. ¿Por qué no debe recibirla?",
+ "options": [
+  "Porque puede causar trombocitopenia",
+  "Porque su efecto tarda más de una semana",
+  "Porque inhibe la síntesis del factor VIII",
+  "Porque destruye los multímeros grandes"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el tipo 2B el factor se une en exceso a las plaquetas. La desmopresina libera más de ese factor anormal y puede causar trombocitopenia. Se prefiere concentrado de factor.",
+ "pearl": "En el tipo 3 también está contraindicada, pero por falta de eficacia.",
+ "trap": "Tratar todos los tipos de enfermedad de von Willebrand con desmopresina.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, manejo, Blood Adv 2021, desmopresina",
+   "texto": "Desmopressin is contraindicated in type 3 VWD because of a lack of efficacy and in type 2B VWD because of increased platelet binding with subsequent thrombocytopenia."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: aumenta la unión a las plaquetas y las consume.",
+  "No: actúa en horas; el problema es la trombocitopenia.",
+  "No: eleva el factor VIII en plasma.",
+  "No: libera factor almacenado; no destruye multímeros."
+ ]
+},
+{
+ "id": "mi-c368",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: menstruación abundante y deseo de embarazo",
+ "difficulty": "dificil",
+ "src": "ash_vwtx21",
+ "vignette": "Mujer de 31 años con enfermedad de von Willebrand tipo 1 y <span class='hy'>menstruaciones abundantes</span>. La valoración ginecológica es normal. <span class='hy'>Quiere quedar embarazada este año</span>. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Desmopresina intranasal",
+  "Anticonceptivo oral combinado",
+  "Ácido tranexámico",
+  "Dispositivo con levonorgestrel"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si desea embarazo, se prefiere el ácido tranexámico sobre la desmopresina. Si no lo desea, se puede elegir entre terapia hormonal y ácido tranexámico.",
+ "pearl": "Además, se busca y se trata la deficiencia de hierro.",
+ "trap": "Formular un método hormonal sin preguntar por el deseo de embarazo.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, manejo, Blood Adv 2021, recomendación 6b",
+   "texto": "The panel suggests using tranexamic acid over desmopressin to treat women with VWD and heavy menstrual bleeding who wish to conceive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el panel prefiere el ácido tranexámico.",
+  "No: impide el embarazo que desea.",
+  "Correcta: controla el sangrado sin impedir la concepción.",
+  "No: impide el embarazo que desea."
+ ]
+},
+{
+ "id": "mi-c369",
+ "tipo": "conducta",
+ "topic": "Hematología · Enfermedad de von Willebrand: cirugía mayor",
+ "difficulty": "avanzada",
+ "src": "ash_vwtx21",
+ "vignette": "Hombre de 45 años con enfermedad de von Willebrand tipo 3, en el primer día de una <span class='hy'>cirugía mayor</span>, con concentrado de factor. ¿Qué meta de niveles mantienes en el posoperatorio?",
+ "options": [
+  "Solo factor VIII de 0,50 UI/mL o más por 3 días",
+  "Solo factor de von Willebrand de 0,50 UI/mL o más por 1 día",
+  "Factor VIII y von Willebrand de 0,30 UI/mL o más por 3 días",
+  "Factor VIII y von Willebrand de 0,50 UI/mL o más por 3 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras una cirugía mayor se busca mantener la actividad de ambos factores en 0,50 UI/mL o más, por al menos 3 días.",
+ "pearl": "La duración se ajusta al tipo de cirugía. En el tipo 3 la desmopresina no es eficaz: se usa concentrado.",
+ "trap": "Vigilar solo el factor VIII y olvidar el factor de von Willebrand.",
+ "cita": [
+  {
+   "donde": "ASH/ISTH/NHF/WFH, manejo, Blood Adv 2021, recomendación 4a",
+   "texto": "The panel suggests targeting both FVIII and VWF activity levels of ≥0.50 IU/mL for at least 3 days after surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el panel desaconseja usar solo el factor VIII como meta.",
+  "No: faltan el factor VIII y la duración mínima.",
+  "No: la meta es más alta: 0,50.",
+  "Correcta: ambos factores, al menos 3 días."
+ ]
 }
 ],
   "fichas": [

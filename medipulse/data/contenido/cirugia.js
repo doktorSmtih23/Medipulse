@@ -4542,6 +4542,262 @@ MP_CONTENIDO.agregar({
   "No: ese control es para citología benigna.",
   "No: es para nódulos funcionantes."
  ]
+},
+{
+ "id": "cir-c148",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: telangiectasias sin síntomas",
+ "difficulty": "residencia",
+ "src": "svs_varices23",
+ "vignette": "Mujer de 34 años que consulta por <span class='hy'>telangiectasias y venas reticulares en los muslos</span>. No tiene dolor, edema, sangrado ni cambios en la piel. Solo le preocupa la apariencia. ¿Pides eco-Doppler venoso?",
+ "options": [
+  "No, porque en este caso no se hace de rutina",
+  "Sí, para medir el diámetro de la safena",
+  "Sí, para descartar trombosis profunda",
+  "Sí, antes de cualquier escleroterapia"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la clase C1 asintomática no se recomienda el eco-Doppler de rutina, porque puede llevar a ablaciones innecesarias de la safena.",
+ "pearl": "Se puede pedir en C1 con sangrado o con dolor o ardor intensos.",
+ "trap": "Encontrar un reflujo sin importancia clínica y terminar tratándolo.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, afirmación 1.5.1",
+   "texto": "DUS evaluation of the lower extremity veins should not be routinely performed, since testing could result in unnecessary saphenous vein ablation procedures."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: C1 sin síntomas no lo requiere.",
+  "No: el diámetro no define la necesidad de tratar.",
+  "No: no hay edema ni dolor que la sugieran.",
+  "No: no es un requisito de rutina en C1 asintomática."
+ ]
+},
+{
+ "id": "cir-c149",
+ "tipo": "datos",
+ "topic": "Vascular · Várices: definición de reflujo",
+ "difficulty": "dificil",
+ "src": "svs_varices23",
+ "vignette": "En un eco-Doppler venoso de pie, el flujo retrógrado dura <span class='hy'>0,7 segundos en la safena mayor y 0,7 segundos en la vena femoral</span>. ¿Cómo lo interpretas?",
+ "options": [
+  "Reflujo patológico en ambas venas",
+  "Sin reflujo patológico en ninguna",
+  "Reflujo en la femoral, no en la safena",
+  "Reflujo en la safena, no en la femoral"
+ ],
+ "correct": 3,
+ "whyCorrect": "El umbral es distinto: más de 0,5 segundos en las venas superficiales, la tibial, la femoral profunda y las perforantes, y más de 1 segundo en la femoral común, la femoral y la poplítea.",
+ "pearl": "No se exige un diámetro mínimo para diagnosticar reflujo patológico.",
+ "trap": "Usar el mismo umbral para el sistema superficial y el femoropoplíteo.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, observación 1.3.1",
+   "texto": "Reflux is defined as a minimum value >500 ms of reversed flow in the superficial truncal veins"
+  },
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, observación 1.3.1",
+   "texto": "A minimum value of >1 second of reversed flow is diagnostic of reflux in the common femoral, femoral, and popliteal veins."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la femoral no supera 1 segundo.",
+  "No: la safena supera 0,5 segundos.",
+  "No: es al revés.",
+  "Correcta: 0,7 supera 0,5, pero no 1 segundo."
+ ]
+},
+{
+ "id": "cir-c150",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: tratamiento del reflujo de la safena",
+ "difficulty": "residencia",
+ "src": "svs_varices23",
+ "vignette": "Hombre de 48 años con várices y pesadez que limita su trabajo. El eco-Doppler muestra <span class='hy'>reflujo axial de la safena mayor</span>. Es candidato a intervención y <span class='hy'>desea operarse</span>. ¿Qué le ofreces?",
+ "options": [
+  "Compresión elástica por 3 meses y luego decidir",
+  "Compresión elástica como tratamiento definitivo",
+  "Ablación endovenosa de la safena",
+  "Ligadura alta y safenectomía"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el candidato que quiere tratarse, la ablación endovenosa se prefiere sobre la compresión a largo plazo y sobre la ligadura con safenectomía. No se recomienda exigir 3 meses de compresión antes.",
+ "pearl": "La cirugía abierta es la opción si no hay equipo o experiencia para la ablación, o si la anatomía no la permite.",
+ "trap": "Exigir un período de medias antes de intervenir.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, recomendación 4.1.1",
+   "texto": "we recommend treatment with endovenous ablation over HL&S of the GSV"
+  },
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, recomendación 2.1.4",
+   "texto": "we suggest against a 3-month trial of compression therapy before intervention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la guía sugiere no exigir esa prueba.",
+  "No: se reserva para quien no es candidato o la prefiere.",
+  "Correcta: es la intervención de elección.",
+  "No: es la alternativa si no hay ablación disponible."
+ ]
+},
+{
+ "id": "cir-c151",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: trombosis superficial de la safena",
+ "difficulty": "dificil",
+ "src": "svs_varices23",
+ "vignette": "Mujer de 55 años con cordón doloroso en el muslo. El eco-Doppler muestra <span class='hy'>trombosis de la safena mayor de 8 cm de longitud, a 10 cm de la unión safenofemoral</span>. No hay trombosis profunda. ¿Qué tratamiento indicas?",
+ "options": [
+  "Fondaparinux 2,5 mg al día por 45 días",
+  "Ibuprofeno y compresas por 14 días",
+  "Enoxaparina 40 mg al día por 10 días",
+  "Warfarina con INR de 2 a 3 por 6 meses"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la trombosis superficial está por encima de la rodilla, a más de 3 cm de la unión y mide más de 5 cm, se recomienda fondaparinux 2,5 mg subcutáneo diario por 45 días.",
+ "pearl": "La alternativa, si no puede inyectarse, es rivaroxabán 10 mg al día por 45 días.",
+ "trap": "Tratarla solo con antiinflamatorios: alivian el dolor, pero no previenen el tromboembolismo.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, recomendación 12.1.1",
+   "texto": "above the knee >3 cm from the SFJ and >5 cm in length, whether associated with varicose veins or not, we recommend fondaparinux 2.5 mg subcutaneously daily for 45 days"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple localización, distancia y longitud.",
+  "No: no previene el tromboembolismo venoso.",
+  "No: la guía desaconseja la heparina de bajo peso en este caso.",
+  "No: no es el esquema recomendado para esta lesión."
+ ]
+},
+{
+ "id": "cir-c152",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: trombosis cerca de la unión safenofemoral",
+ "difficulty": "dificil",
+ "src": "svs_varices23",
+ "vignette": "Hombre de 60 años con várices y dolor inguinal. El eco-Doppler muestra trombosis de la safena mayor cuyo extremo está <span class='hy'>a 2 cm de la unión safenofemoral</span>. La vena femoral está libre. ¿Cuál es la conducta?",
+ "options": [
+  "Fondaparinux 2,5 mg al día por 45 días",
+  "Eco-Doppler de control en 7 días sin anticoagular",
+  "Ligadura urgente de la unión safenofemoral",
+  "Anticoagulación plena por 6 semanas o más"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando el trombo está a 3 cm o menos de la unión safenofemoral, se trata con anticoagulación plena por un mínimo de 6 semanas.",
+ "pearl": "La distancia a la unión define la dosis: más de 3 cm, dosis profiláctica; 3 cm o menos, dosis plena.",
+ "trap": "Tratarla con dosis profiláctica como cualquier trombosis superficial.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, afirmación 12.1.2",
+   "texto": "For patients with SVT of the main saphenous trunks ≤3 cm from the SFJ, treatment with full anticoagulation for a minimum of 6 weeks should be continued."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese esquema aplica a más de 3 cm de la unión.",
+  "No: el riesgo de extensión exige anticoagular ya.",
+  "No: la conducta recomendada es anticoagular.",
+  "Correcta: está a 3 cm o menos de la unión."
+ ]
+},
+{
+ "id": "cir-c153",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: perforantes incompetentes",
+ "difficulty": "avanzada",
+ "src": "svs_varices23",
+ "vignette": "Mujer de 50 años con várices sintomáticas <span class='hy'>sin edema, cambios en la piel ni úlcera</span> (clase C2). Hay reflujo de la safena mayor y <span class='hy'>dos perforantes incompetentes</span>. Se le hará ablación de la safena. ¿Qué haces con las perforantes?",
+ "options": [
+  "Ablación en el mismo procedimiento",
+  "Ligadura quirúrgica una semana antes",
+  "Escleroterapia un mes antes",
+  "No tratarlas en este procedimiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la clase C2 con reflujo de la safena se recomienda no tratar las perforantes en la misma ablación inicial.",
+ "pearl": "Se pueden tratar después si quedan várices residuales o recurrentes causadas por esas perforantes.",
+ "trap": "Tratar todo reflujo que muestre el eco-Doppler.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, recomendación 10.1.1",
+   "texto": "we recommend against treatment of incompetent perforating veins concomitant with initial ablation of the saphenous veins"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la guía recomienda no hacerlo en C2.",
+  "No: no están indicadas antes de tratar la safena.",
+  "No: no están indicadas antes de tratar la safena.",
+  "Correcta: primero se trata la safena y se reevalúa."
+ ]
+},
+{
+ "id": "cir-c154",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: várices suprapúbicas",
+ "difficulty": "dificil",
+ "src": "svs_varices23",
+ "vignette": "Mujer de 39 años con várices en la pierna izquierda, <span class='hy'>várices suprapúbicas, edema del muslo y dolor al caminar que cede al elevar la pierna</span>. ¿Qué debes buscar antes de tratar las várices?",
+ "options": [
+  "Aneurisma de la safena mayor",
+  "Obstrucción venosa iliofemoral",
+  "Enfermedad arterial periférica",
+  "Insuficiencia de la safena menor"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las várices suprapúbicas o de la pared abdominal, el edema del muslo y la claudicación venosa sugieren obstrucción iliofemoral. Se estudia con eco-Doppler u otra imagen.",
+ "pearl": "Las várices suprapúbicas funcionan como colaterales que rodean la obstrucción.",
+ "trap": "Tratarlas como várices primarias y perder la vía colateral.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, afirmación 1.5.4",
+   "texto": "evaluation for iliofemoral venous obstruction with DUS or with other imaging studies should be performed if suprapubic or abdominal wall varicosities are present"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica las várices suprapúbicas.",
+  "Correcta: colaterales, edema del muslo y claudicación venosa.",
+  "No: el dolor arterial empeora al elevar la pierna.",
+  "No: no produce edema del muslo ni colaterales suprapúbicas."
+ ]
+},
+{
+ "id": "cir-c155",
+ "tipo": "conducta",
+ "topic": "Vascular · Várices: sangrado agudo",
+ "difficulty": "basica",
+ "src": "svs_varices23",
+ "vignette": "Hombre de 70 años llega con <span class='hy'>sangrado activo de una várice del tobillo</span> tras rascarse. Está hemodinámicamente estable. ¿Cuál es la primera medida?",
+ "options": [
+  "Torniquete proximal en el muslo",
+  "Sutura inmediata de la várice",
+  "Elevar la pierna y comprimir el sitio",
+  "Vitamina K intravenosa y observación"
+ ],
+ "correct": 2,
+ "whyCorrect": "La elevación de la pierna y la compresión directa, con escleroterapia si se requiere, se intentan antes de suturar. La presión venosa cae al elevar la pierna.",
+ "pearl": "Una vez controlado, se busca la incompetencia venosa y se trata para evitar que se repita.",
+ "trap": "Suturar o poner un torniquete antes de elevar y comprimir.",
+ "cita": [
+  {
+   "donde": "SVS/AVF/AVLS, várices parte II, 2023, afirmación 13.1",
+   "texto": "leg elevation, direct compression, and sclerotherapy should be attempted before suture ligation to control bleeding"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es innecesario y puede aumentar la congestión venosa.",
+  "No: se reserva para cuando fallan las medidas iniciales.",
+  "Correcta: controla la mayoría de estos sangrados.",
+  "No: no trata la causa, que es la presión venosa."
+ ]
 }
 ],
   "fichas": [
