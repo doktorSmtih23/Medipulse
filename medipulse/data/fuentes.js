@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ins_ofid25", t:"Bothropic snakebite in preterm pregnancy: Antivenom and clinical outcome in mother and newborn in Cúcuta, Colombia (Pava DM et al., Instituto Nacional de Salud)", r:"Biomédica, 2025;45(3):350-358", y:2025, k:"article", u:"https://doi.org/10.7705/biomedica.7595"},
   {id:"aria26n", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part I, Intranasal Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70131"},
   {id:"aria26o", t:"Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines 2024-2025 Revision: Part II, Oral and Ocular Treatments", r:"Allergy, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1111/all.70305"},
   {id:"oms_mhgap23", t:"Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders", r:"Organización Mundial de la Salud, 2023", y:2023, k:"guideline", u:"https://www.who.int/publications/i/item/9789240084278"},

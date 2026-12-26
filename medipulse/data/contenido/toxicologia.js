@@ -909,8 +909,109 @@ MP_CONTENIDO.agregar({
         "Correcta: para envenenamiento sistémico moderado, la dosis es de 7 a 12 viales.",
         "No: el peso corporal del paciente no modifica la dosis de antiveneno según esta guía."
       ]
-    }
-  ],
+    },
+{
+ "id": "tox-c27",
+ "tipo": "conducta",
+ "topic": "Serpientes y alacranes · Accidente ofídico: gestante",
+ "difficulty": "residencia",
+ "src": "ins_ofid25",
+ "vignette": "Gestante de 30 semanas, mordida en la mano por una serpiente <span class='hy'>Bothrops</span> hace una hora. Tiene edema hasta el antebrazo y <span class='hy'>tiempos de coagulación prolongados</span>. Está estable y la frecuencia cardiaca fetal es normal. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Cesárea urgente y antiveneno después del parto",
+  "Plasma fresco, y antiveneno solo si sangra",
+  "Observar y repetir las pruebas en seis horas",
+  "Antiveneno cuanto antes y vigilancia materno-fetal"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la gestante con envenenamiento, la primera recomendación es administrar el antiveneno lo antes posible. Es además un evento grave que exige remisión al mayor nivel de atención disponible y seguimiento estricto.",
+ "pearl": "Embarazo y envenenamiento ofídico: el antiveneno no se retrasa.",
+ "trap": "Aplazar el antiveneno por temor al efecto en el feto.",
+ "cita": [
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Conclusiones",
+   "texto": "In cases of envenomation in pregnant women, the first recommendation is to administer antivenom as soon as possible."
+  },
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Recomendaciones",
+   "texto": "Ophidian accidents in pregnant women are considered serious events that requires the articulation of emergency medical systems and referral of the mother-fetus binomial to the highest level of care available."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin compromiso fetal no hay indicación, y el antiveneno no espera al parto.",
+  "No: el envenenamiento ya está establecido; el antiveneno no se condiciona al sangrado.",
+  "No: ya hay signos locales y coagulopatía; esperar retrasa el tratamiento.",
+  "Correcta: antiveneno lo antes posible, con seguimiento de madre y feto."
+ ]
+},
+{
+ "id": "tox-c28",
+ "tipo": "diagnostico",
+ "topic": "Serpientes y alacranes · Accidente ofídico: límites de la prueba del todo o nada",
+ "difficulty": "residencia",
+ "src": "ins_ofid25",
+ "vignette": "Agricultor de 41 años, mordido en el pie por una <span class='hy'>Bothrops</span> hace 40 minutos. Tiene dolor y edema en el pie. En el centro de salud, la sangre en tubo seco <span class='hy'>formó coágulo</span>. ¿Qué indicas para evaluar la hemotoxicidad?",
+ "options": [
+  "Ninguna otra prueba: el coágulo la descarta",
+  "Recuento de plaquetas y hemoglobina aislados",
+  "Repetir solo la prueba del tubo seco mañana",
+  "Tiempos de coagulación, con seguimiento clínico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La sensibilidad y la especificidad de la prueba del todo o nada están en discusión, porque el envenenamiento es dinámico y la coagulación puede cambiar con las horas. Se piden tiempos de coagulación, que sirven para clasificar la gravedad y para el seguimiento.",
+ "pearl": "Una prueba del todo o nada normal al inicio no cierra el caso.",
+ "trap": "Descartar la hemotoxicidad con una sola prueba de tubo seco temprana.",
+ "cita": [
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Recomendaciones",
+   "texto": "Coagulation time is required in primary health care as part of the paraclinical tests to evaluate hemotoxicity, categorize the severity of snakebite envenomation, and serve as an indicator for clinical followup."
+  },
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Recomendaciones",
+   "texto": "However, its sensitivity and specificity are debated as envenomation is a dynamic event, which implies that clinical manifestations and coagulation disturbances may vary over time."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la prueba tiene sensibilidad discutida y el cuadro puede cambiar en horas.",
+  "No: no reemplazan los tiempos de coagulación para clasificar la gravedad.",
+  "No: es la misma prueba con sus límites, y además tarde.",
+  "Correcta: clasifican la gravedad y guían el seguimiento."
+ ]
+},
+{
+ "id": "tox-c29",
+ "tipo": "datos",
+ "topic": "Serpientes y alacranes · Accidente ofídico: ejemplar juvenil",
+ "difficulty": "dificil",
+ "src": "ins_ofid25",
+ "vignette": "Mujer de 27 años, mordida por una <span class='hy'>Bothrops juvenil</span> de 30 cm. El acompañante cree que, por ser pequeña, el riesgo es bajo. ¿Qué alteración se ha descrito como mayor con las serpientes jóvenes que con las adultas?",
+ "options": [
+  "La de los tiempos de coagulación",
+  "La de la transmisión neuromuscular",
+  "La de la conducción cardiaca",
+  "La de la función hepática"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el estudio de venenos de Bothrops por etapa de vida que cita el artículo, las serpientes jóvenes produjeron mayores alteraciones de los tiempos de coagulación que las adultas. El tamaño pequeño no descarta hemotoxicidad.",
+ "pearl": "Bothrops pequeña: vigilar la coagulación con el mismo cuidado.",
+ "trap": "Suponer que una serpiente pequeña causa un envenenamiento sin importancia.",
+ "cita": [
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
+   "texto": "They found that young snakes produce greater alterations in coagulation times than adult snakes."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la diferencia descrita entre jóvenes y adultas.",
+  "No: la neurotoxicidad es propia de las corales, no de la edad de una Bothrops.",
+  "No: la diferencia descrita está en la coagulación.",
+  "No: la diferencia descrita está en la coagulación."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": []
 });
