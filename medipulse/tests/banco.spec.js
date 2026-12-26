@@ -20,8 +20,9 @@ test("especialidades, tipo y estado; la lista no muestra el tema ni la fuente", 
   const texto = await page.textContent("#qList");
   expect(texto).not.toMatch(/Kawasaki|TEP|Tourette|Neumolog/);
   await page.click('#qTipos [data-qtipo=""]');
+  // la búsqueda también mira las opciones y la explicación (qCoincide en js/banco.js)
   await page.fill("#qQuery", "kawasaki");
-  await expect.poll(() => page.$$eval("#qList [data-q1]", bs => bs.length > 3 && bs.every(b => { const q = qById(b.dataset.q1); return /kawasaki/i.test(q.topic + q.vignette + (srcInfo(q.src) || {}).t); }))).toBe(true);
+  await expect.poll(() => page.$$eval("#qList [data-q1]", bs => bs.length > 3 && bs.every(b => { const q = qById(b.dataset.q1); return /kawasaki/i.test([q.topic, q.vignette, ...q.options, q.whyCorrect, q.pearl, q.trap, (srcInfo(q.src) || {}).t].join(" ")); }))).toBe(true);
   expect(await sinDesborde(page)).toBe(true);
 });
 

@@ -22684,6 +22684,3537 @@ MP_CONTENIDO.agregar({
   "Correcta: se usa en cualquier grado de lesión renal.",
   "No: trata el hueso, no la causa del daño renal."
  ]
+},
+{
+ "id": "mi-c681",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis reumatoide: articulaciones que orientan",
+ "difficulty": "residencia",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 58 años con dolor de manos desde hace 2 meses y rigidez matinal de 1 hora. Tiene <span class='hy'>edema blando en muñecas y metacarpofalángicas</span> de ambas manos. Las interfalángicas distales están sanas y no hay lesiones en piel. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Osteoartrosis de manos",
+  "Artritis psoriásica",
+  "Artritis reumatoide",
+  "Gota poliarticular"
+ ],
+ "correct": 2,
+ "whyCorrect": "La artritis reumatoide es simétrica, compromete muñecas y metacarpofalángicas y respeta las interfalángicas distales.",
+ "pearl": "La rigidez matinal de más de 30 minutos aparece en cerca de 75% de los pacientes.",
+ "trap": "Confundir el aumento óseo duro de la artrosis con sinovitis.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Cuadro 1",
+   "texto": "with sparing of the distal interphalangeal joints"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: produce aumento duro y suele afectar las distales.",
+  "No: suele afectar las distales y tener lesiones en piel o uñas.",
+  "Correcta: el patrón y la rigidez son típicos.",
+  "No: suele iniciar en una articulación del pie, con ataques."
+ ]
+},
+{
+ "id": "mi-c682",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "jama_ar26",
+ "vignette": "Hombre de 60 años con artritis reumatoide <span class='hy'>recién diagnosticada</span> y actividad alta. Hígado y riñón normales, no toma alcohol. ¿Con qué inicias, además de un corticoide en dosis baja por poco tiempo?",
+ "options": [
+  "Metotrexato",
+  "Hidroxicloroquina",
+  "Adalimumab",
+  "Naproxeno solo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El metotrexato es el fármaco de primera línea. Se inicia pronto para evitar daño articular.",
+ "pearl": "Se da una vez por semana y con ácido fólico para reducir efectos adversos.",
+ "trap": "Dejar solo antiinflamatorio: alivia, pero no frena el daño.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Cuadro 1",
+   "texto": "treatment is oral methotrexate (20-25 mg/wk)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera elección sin contraindicaciones.",
+  "No: no es la primera elección en actividad alta.",
+  "No: se agrega si falla el tratamiento inicial.",
+  "No: no modifica la enfermedad."
+ ]
+},
+{
+ "id": "mi-c683",
+ "tipo": "datos",
+ "topic": "Reumatología · Artritis reumatoide: meta a los 3 meses",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 52 años que inició metotrexato por artritis reumatoide. Vuelve a control a los <span class='hy'>3 meses</span>. ¿Qué mejoría mínima de la actividad esperas para seguir con el mismo plan?",
+ "options": [
+  "20%",
+  "30%",
+  "50%",
+  "85%"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta es mejorar al menos 50% a los 3 meses y lograr remisión o baja actividad a los 6 meses.",
+ "pearl": "Si no se cumple, el tratamiento se ajusta.",
+ "trap": "Esperar un año para decidir si el tratamiento sirve.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "at least 50% improvement in disease activity by 3 months and remission or low disease activity at 6 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una mejoría insuficiente.",
+  "No: es una mejoría insuficiente.",
+  "Correcta: es el mínimo esperado a los 3 meses.",
+  "No: define una respuesta mayor, no el mínimo."
+ ]
+},
+{
+ "id": "mi-c684",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: falla del metotrexato",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Hombre de 66 años con artritis reumatoide activa tras 6 meses de metotrexato en dosis plena. <span class='hy'>Fuma y tuvo un infarto</span>. ¿Qué agregas?",
+ "options": [
+  "Tofacitinib",
+  "Un inhibidor del TNF",
+  "Prednisona indefinida",
+  "Otro antiinflamatorio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si falla el metotrexato se agrega un biológico. Los inhibidores de JAK se reservan para quien no tiene riesgo alto cardiovascular, de trombosis o de cáncer.",
+ "pearl": "El biológico funciona mejor si se mantiene el metotrexato.",
+ "trap": "Elegir un inhibidor de JAK por ser oral, sin ver el riesgo cardiovascular.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "Patients who do not achieve remission with first-line DMARDs should be prescribed biological DMARDs"
+  },
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "in patients not at high risk of thromboembolism, cardiovascular disease, or malignancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el infarto y el tabaco indican alto riesgo.",
+  "Correcta: es un biológico y se suma al metotrexato.",
+  "No: el corticoide se usa por poco tiempo.",
+  "No: no modifica la enfermedad."
+ ]
+},
+{
+ "id": "mi-c685",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: antes del biológico",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 49 años con artritis reumatoide que va a iniciar <span class='hy'>adalimumab</span>. Está asintomática respiratoria y tiene las vacunas al día. ¿Qué estudio no puede faltar antes de la primera dosis?",
+ "options": [
+  "Prueba de tuberculosis latente",
+  "Colonoscopia con biopsias",
+  "Densitometría ósea central",
+  "Ecocardiograma transtorácico con doppler"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los inhibidores del TNF pueden reactivar la tuberculosis. Hay que buscar infección latente y tratarla antes.",
+ "pearl": "También se actualizan las vacunas antes de iniciar.",
+ "trap": "Omitir la prueba porque la persona no tiene tos.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Efectos adversos",
+   "texto": "can activate tuberculosis, testing for latent tuberculosis is mandatory before starting therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es obligatoria antes de iniciar.",
+  "No: no es un requisito para este fármaco.",
+  "No: puede ser útil por otras razones, pero no es requisito.",
+  "No: no es un requisito sin síntomas cardíacos."
+ ]
+},
+{
+ "id": "mi-c686",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Gota: confirmación",
+ "difficulty": "residencia",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 57 años con dolor y rubor en la <span class='hy'>primera metatarsofalángica</span> desde ayer, sin fiebre. Ácido úrico de 6,2 mg/dl. ¿Qué hallazgo confirma gota?",
+ "options": [
+  "Ácido úrico mayor de 7 mg/dl",
+  "Cristales de urato en el líquido articular",
+  "Erosión ósea en la radiografía",
+  "Mejoría del dolor a las 24 horas con colchicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los cristales de urato monosódico son la prueba de referencia. En el ataque el ácido úrico puede ser normal.",
+ "pearl": "Son cristales con birrefringencia negativa en luz polarizada.",
+ "trap": "Descartar gota por un ácido úrico normal durante el ataque.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Puntos clave",
+   "texto": "presence of monosodium urate crystals in aspirates obtained from joints, bursa, or tophi remains the reference standard"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: muchas personas con ácido úrico alto no tienen gota.",
+  "Correcta: es la prueba de referencia.",
+  "No: indica daño avanzado y suele faltar al inicio.",
+  "No: otras artritis también pueden mejorar."
+ ]
+},
+{
+ "id": "mi-c687",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: ataque con enfermedad renal",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 64 años con ataque de gota en el pie. Tiene <span class='hy'>diabetes mal controlada, hipertensión y filtración de 45 ml/min</span>. Se descartó infección articular. No toma otros fármacos que interactúen. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Naproxeno en dosis plena",
+  "Prednisona oral por 10 días",
+  "Colchicina en dosis baja",
+  "Alopurinol en dosis alta"
+ ],
+ "correct": 2,
+ "whyCorrect": "La colchicina en dosis baja evita el daño renal del antiinflamatorio y el alza de glucosa del corticoide sistémico.",
+ "pearl": "El corticoide dentro de la articulación es otra opción válida.",
+ "trap": "Dar antiinflamatorio porque sirvió en ataques previos.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Conclusiones",
+   "texto": "options would include low-dose colchicine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la función renal y la presión.",
+  "No: puede descompensar la diabetes.",
+  "Correcta: se puede usar con esta filtración.",
+  "No: no trata el dolor agudo y se inicia en dosis baja."
+ ]
+},
+{
+ "id": "mi-c688",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: cuándo bajar el ácido úrico",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Mujer de 61 años con <span class='hy'>tofos en los codos</span> y 3 ataques de gota en el último año. Hoy no tiene dolor. ¿Cómo inicias el tratamiento de fondo?",
+ "options": [
+  "Alopurinol 100 mg al día y colchicina preventiva",
+  "Alopurinol 600 mg al día, sin antiinflamatorio preventivo",
+  "Colchicina sola a largo plazo",
+  "Dieta baja en purinas y control en 1 año"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los tofos y los ataques repetidos indican alopurinol. Se inicia con 100 mg o menos y se cubre con un antiinflamatorio preventivo.",
+ "pearl": "La dosis se sube cada 3 a 6 semanas hasta llegar a la meta.",
+ "trap": "Iniciar con dosis alta: baja rápido el urato y desata ataques.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Tratamiento",
+   "texto": "Indications for urate-lowering therapy for the treatment of gout include recurrent flares (e.g., ≥2 per year), the presence of tophi"
+  },
+  {
+   "donde": "NEJM 2022, gota, Tabla 3",
+   "texto": "Initial dose of ≤100 mg administered orally"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: dosis baja, ascenso gradual y profilaxis.",
+  "No: el inicio con dosis alta favorece ataques y toxicidad.",
+  "No: no elimina los depósitos de urato.",
+  "No: la dieta sola suele ser insuficiente."
+ ]
+},
+{
+ "id": "mi-c689",
+ "tipo": "datos",
+ "topic": "Reumatología · Gota: meta de ácido úrico",
+ "difficulty": "residencia",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 55 años con gota en tratamiento con <span class='hy'>alopurinol</span>. No ha tenido más ataques. ¿Por debajo de qué valor mantienes el ácido úrico?",
+ "options": [
+  "5 mg/dl",
+  "6 mg/dl",
+  "7 mg/dl",
+  "8 mg/dl"
+ ],
+ "correct": 1,
+ "whyCorrect": "La meta es menos de 6 mg/dl. Así los cristales se disuelven y bajan los ataques.",
+ "pearl": "El urato se satura cerca de 6,8 mg/dl.",
+ "trap": "Guiarse por el rango normal del laboratorio, que puede ser más alto.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Puntos clave",
+   "texto": "establish and maintain serum urate concentrations below 6.0 mg per deciliter"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más estricto que la meta habitual.",
+  "Correcta: es la meta del tratamiento.",
+  "No: supera el punto de saturación.",
+  "No: permite que se sigan formando cristales."
+ ]
+},
+{
+ "id": "mi-c690",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: antihipertensivo que ayuda",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 59 años con gota e hipertensión. Toma <span class='hy'>hidroclorotiazida</span> y tiene la presión controlada. Quieres cambiarla por un fármaco que también baje el ácido úrico. ¿Cuál eliges?",
+ "options": [
+  "Metoprolol",
+  "Enalapril",
+  "Furosemida",
+  "Losartán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El losartán aumenta la eliminación de ácido úrico. Las tiazidas y los diuréticos de asa lo elevan.",
+ "pearl": "Los calcioantagonistas y los inhibidores SGLT2 también lo bajan.",
+ "trap": "Creer que todos los antagonistas de angiotensina tienen este efecto.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Comorbilidades",
+   "texto": "Conversely, losartan, calcium-channel blockers, fenofibrate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los betabloqueadores aumentan el riesgo de gota.",
+  "No: este grupo se asocia a mayor riesgo de gota.",
+  "No: los diuréticos elevan el ácido úrico.",
+  "Correcta: controla la presión y baja el ácido úrico."
+ ]
+},
+{
+ "id": "mi-c691",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: prueba inicial",
+ "difficulty": "residencia",
+ "src": "jama_celiaca26",
+ "vignette": "Mujer de 29 años con diarrea, distensión y anemia ferropénica. <span class='hy'>Come pan a diario</span>. Sospechas enfermedad celíaca. ¿Qué pides primero?",
+ "options": [
+  "Antitransglutaminasa IgA e IgA total",
+  "Antigliadina IgG sola",
+  "Tipificación HLA-DQ2 y DQ8",
+  "Prueba de hidrógeno en aliento con lactosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La antitransglutaminasa IgA es la prueba inicial. La IgA total evita un falso negativo por déficit de IgA.",
+ "pearl": "El déficit de IgA ocurre en cerca de 3% de los pacientes con enfermedad celíaca.",
+ "trap": "Pedir la serología sin la IgA total.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "Tissue transglutaminase IgA (tTG-IgA) testing is the first-line screening for celiac disease"
+  },
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "concurrently with tTG-IgA testing to prevent a false-negative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la pareja recomendada para iniciar.",
+  "No: no es la prueba inicial.",
+  "No: sirve para excluir, no para confirmar.",
+  "No: estudia intolerancia a la lactosa."
+ ]
+},
+{
+ "id": "mi-c692",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: dieta antes de la prueba",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Hombre de 34 años que <span class='hy'>dejó el gluten hace 5 meses</span> y se siente mejor. Pregunta si tiene enfermedad celíaca. La antitransglutaminasa es negativa y la IgA total es normal. ¿Qué haces?",
+ "options": [
+  "Descartar la enfermedad",
+  "Confirmarla por la mejoría con la dieta",
+  "Repetir la serología tras volver a consumir gluten",
+  "Repetir la serología en 6 meses con la misma dieta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin gluten, la serología pierde exactitud. Hay que reanudar el gluten antes de repetirla.",
+ "pearl": "La tipificación HLA no cambia con la dieta y, si es negativa, casi descarta la enfermedad.",
+ "trap": "Dar por buena una serología tomada con dieta sin gluten.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "Gluten reduction or removal from the diet impairs the diagnostic accuracy of screening"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la prueba pudo ser un falso negativo.",
+  "No: la mejoría con la dieta predice mal el diagnóstico.",
+  "Correcta: la prueba requiere consumo de gluten.",
+  "No: tendría el mismo problema."
+ ]
+},
+{
+ "id": "mi-c693",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: confirmación con títulos bajos",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Mujer de 41 años con diarrea crónica y antitransglutaminasa IgA de <span class='hy'>4 veces el límite superior</span>. La IgA total es normal y consume gluten. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Iniciar la dieta sin gluten",
+  "Repetir la prueba en 1 año",
+  "Colonoscopia con biopsias escalonadas",
+  "Endoscopia con biopsia duodenal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un título menor de 10 veces el límite requiere confirmación con endoscopia y biopsia.",
+ "pearl": "La biopsia muestra linfocitos intraepiteliales aumentados y atrofia de las vellosidades.",
+ "trap": "Quitar el gluten antes de la biopsia.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "All individuals with positive tTG-IgA less than 10 × ULN require endoscopic confirmation for diagnosis of celiac disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: alteraría la biopsia y dejaría dudas.",
+  "No: retrasa el diagnóstico en una persona con síntomas.",
+  "No: la lesión está en el duodeno.",
+  "Correcta: confirma el diagnóstico con títulos bajos."
+ ]
+},
+{
+ "id": "mi-c694",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: forma en gotas",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Joven de 17 años con <span class='hy'>faringoamigdalitis hace 2 semanas</span>. Desde hace 4 días tiene muchas lesiones rojas, descamativas, menores de 1 cm, en tronco y brazos. No hay placa inicial ni lesiones en palmas. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Pitiriasis rosada",
+  "Sífilis secundaria",
+  "Tiña del cuerpo",
+  "Psoriasis en gotas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La psoriasis en gotas aparece de forma súbita en niños y jóvenes, con frecuencia tras una infección por estreptococo.",
+ "pearl": "Puede resolverse sola o pasar a psoriasis crónica en placas.",
+ "trap": "Confundirla con pitiriasis rosada, que suele empezar con una placa heráldica.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Otras formas",
+   "texto": "Guttate psoriasis often appears suddenly, mainly in young adults or children"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele iniciar con una placa heráldica.",
+  "No: suele comprometer palmas y plantas.",
+  "No: forma placas anulares de borde activo.",
+  "Correcta: es típica por edad, inicio y lesión."
+ ]
+},
+{
+ "id": "mi-c695",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: forma de los pliegues",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 45 años con <span class='hy'>placas rojas, lisas y brillantes en axilas e ingles</span>, bien delimitadas y casi sin escama. El examen directo con KOH es negativo y no mejoró con antimicótico. Tiene hoyuelos en las uñas. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Psoriasis inversa",
+  "Candidiasis intertriginosa",
+  "Eritrasma",
+  "Dermatitis seborreica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La psoriasis inversa forma placas lisas y brillantes en los pliegues, con poca escama. Los hoyuelos en las uñas la apoyan.",
+ "pearl": "Se confunde con infecciones por hongos o bacterias.",
+ "trap": "Descartar psoriasis porque no hay escama gruesa.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Diagnóstico",
+   "texto": "smooth, shiny plaques with minimal or absent scaling"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el sitio, el aspecto y las uñas la apoyan.",
+  "No: el KOH es negativo y no hay lesiones satélite.",
+  "No: es parda y no explica los cambios de las uñas.",
+  "No: tiene escama grasa y no explica las uñas."
+ ]
+},
+{
+ "id": "mi-c696",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: enfermedad leve",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 38 años con placas de psoriasis en codos y rodillas, <span class='hy'>2% de la superficie corporal</span>. No tiene dolor articular ni compromiso de cara, genitales o uñas. ¿Con qué inicias?",
+ "options": [
+  "Metotrexato oral",
+  "Corticoide tópico y análogo de vitamina D",
+  "Prednisona oral en descenso por 2 semanas",
+  "Inhibidor de la interleucina 17"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad leve se inicia tratamiento tópico, con corticoide y análogos de vitamina D.",
+ "pearl": "La palma con los dedos equivale a cerca de 1% de la superficie corporal.",
+ "trap": "Dar corticoide oral para una mejoría rápida.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Resumen",
+   "texto": "For mild disease, topical therapies remain the first-line treatment, including corticosteroids, vitamin D analogues"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en enfermedad moderada a grave.",
+  "Correcta: es la primera línea en enfermedad leve.",
+  "No: puede causar rebote al suspenderla.",
+  "No: se usa en enfermedad moderada a grave."
+ ]
+},
+{
+ "id": "mi-c697",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: corticoide sistémico",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 50 años con psoriasis en placas extensa. En otra consulta recibió <span class='hy'>prednisona oral</span> y mejoró. Al suspenderla aparece eritema con descamación en casi toda la piel, escalofrío y taquicardia. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Alergia a la prednisona",
+  "Síndrome de Stevens-Johnson por prednisona",
+  "Pitiriasis rubra pilaris",
+  "Psoriasis eritrodérmica por rebote"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide sistémico puede causar rebote y desatar psoriasis eritrodérmica o pustulosa.",
+ "pearl": "La eritrodermia expone a infección y a pérdida de líquidos, y requiere manejo urgente.",
+ "trap": "Repetir la prednisona porque mejoró la primera vez.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Tratamiento oral",
+   "texto": "contraindicated due to a potential for rebound, and pustular, and erythrodermic psoriasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro inició al suspenderla.",
+  "No: produce necrosis de piel y lesiones de mucosas.",
+  "No: tiene islas de piel sana y no se relaciona con la suspensión.",
+  "Correcta: es un efecto conocido de la suspensión."
+ ]
+},
+{
+ "id": "mi-c698",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leishmaniasis: confirmación",
+ "difficulty": "residencia",
+ "src": "nejm_leish26",
+ "vignette": "Soldado de 24 años que vuelve de la selva con una <span class='hy'>úlcera indolora en el antebrazo</span>, de borde elevado, desde hace 6 semanas. No tiene fiebre. ¿Qué estudio pides primero para confirmar la sospecha?",
+ "options": [
+  "Serología para leishmania",
+  "Cultivo para bacterias comunes y micobacterias",
+  "Aspirado de médula ósea",
+  "Examen directo del borde de la lesión"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ver amastigotes en el borde de la lesión, con tinción de Giemsa, confirma leishmaniasis cutánea.",
+ "pearl": "La PCR del tejido es más sensible y ayuda a identificar la especie.",
+ "trap": "Pedir anticuerpos: aportan poco en la forma cutánea.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Diagnóstico",
+   "texto": "Antibody detection has limited value for the diagnosis of cutaneous leishmaniasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene valor limitado en la forma cutánea.",
+  "No: busca otras causas o coinfección, no el parásito.",
+  "No: se usa en la forma visceral.",
+  "Correcta: es específico y accesible."
+ ]
+},
+{
+ "id": "mi-c699",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leishmaniasis: forma mucosa",
+ "difficulty": "dificil",
+ "src": "nejm_leish26",
+ "vignette": "Hombre de 47 años de zona selvática con congestión nasal, epistaxis y <span class='hy'>perforación del tabique</span>. Tiene una cicatriz redonda en la pierna de una úlcera de hace 5 años. Niega consumo de cocaína. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Granulomatosis con poliangeítis",
+  "Rinoescleroma",
+  "Leishmaniasis mucosa",
+  "Lepra lepromatosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "La leishmaniasis mucosa puede aparecer años después de la cutánea y destruir el tabique nasal.",
+ "pearl": "La biopsia puede ser negativa porque hay pocos parásitos; se complementa con PCR.",
+ "trap": "Tratar como rinitis sin preguntar por úlceras previas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Presentación clínica",
+   "texto": "it develops during concurrent cutaneous leishmaniasis or several years after resolution of the cutaneous infection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele afectar riñón y pulmón, y no explica la cicatriz.",
+  "No: forma masas duras y no explica la cicatriz.",
+  "Correcta: la cicatriz y la zona la orientan.",
+  "No: tiene lesiones en piel y pérdida de sensibilidad."
+ ]
+},
+{
+ "id": "mi-c700",
+ "tipo": "conducta",
+ "topic": "Infectología · Leishmaniasis: forma cutánea compleja",
+ "difficulty": "avanzada",
+ "src": "nejm_leish26",
+ "vignette": "Hombre de 35 años con <span class='hy'>7 úlceras en cara y brazos</span> y nódulos en trayecto linfático. La PCR identifica L. braziliensis. Corazón, riñón e hígado normales. ¿Qué enfoque eliges?",
+ "options": [
+  "Observación, porque suele curar sola",
+  "Crioterapia de cada lesión",
+  "Tratamiento sistémico",
+  "Paromomicina en crema"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es una forma compleja por la especie, el número de lesiones, la cara y los nódulos linfáticos. Requiere tratamiento sistémico.",
+ "pearl": "Esta especie puede causar enfermedad mucosa, por lo que se vigila nariz y garganta después de tratar.",
+ "trap": "Usar solo tratamiento local porque las úlceras son pequeñas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Tratamiento",
+   "texto": "such as persistent ulcers or lesions, to limit scarring, and to prevent or manage metastatic infection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay riesgo de enfermedad mucosa y de cicatriz en cara.",
+  "No: el manejo local es para la forma simple.",
+  "Correcta: trata la diseminación y reduce el riesgo mucoso.",
+  "No: el manejo local es para la forma simple."
+ ]
+},
+{
+ "id": "mi-c701",
+ "tipo": "conducta",
+ "topic": "Infectología · Leishmaniasis: visceral en el embarazo",
+ "difficulty": "avanzada",
+ "src": "nejm_leish26",
+ "vignette": "Mujer de 26 años con <span class='hy'>18 semanas de embarazo</span>, fiebre de 1 mes, esplenomegalia y pancitopenia. El aspirado de médula muestra amastigotes. ¿Qué fármaco eliges?",
+ "options": [
+  "Miltefosina",
+  "Anfotericina B liposomal",
+  "Antimoniato de meglumina",
+  "Paromomicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La anfotericina B liposomal tiene resultados favorables en el embarazo. Las otras tres opciones están contraindicadas.",
+ "pearl": "Sin tratamiento, la forma visceral con síntomas mata a la mayoría de los pacientes.",
+ "trap": "Elegir miltefosina por ser oral.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Leishmaniasis visceral",
+   "texto": "Pentavalent antimonial agents, paromomycin, and miltefosine are contraindicated during pregnancy, but reported studies suggest favorable outcomes with liposomal amphotericin B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicada en el embarazo.",
+  "Correcta: es la opción con datos favorables.",
+  "No: está contraindicado en el embarazo.",
+  "No: está contraindicada en el embarazo."
+ ]
+},
+{
+ "id": "mi-c702",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: curso corto",
+ "difficulty": "residencia",
+ "src": "ese_ia24",
+ "vignette": "Hombre de 45 años que recibió prednisona 40 mg al día por <span class='hy'>10 días</span> por una crisis de asma. Está sin síntomas y no usó corticoides orales en el último año. ¿Cómo suspendes la prednisona?",
+ "options": [
+  "Reducción gradual durante 4 semanas",
+  "Suspensión directa, sin pruebas",
+  "Cortisol de la mañana antes de suspender",
+  "Cambio a hidrocortisona por 2 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con menos de 3 a 4 semanas de uso, la supresión del eje es poco probable. Se puede suspender sin reducción gradual y sin pruebas, con cualquier dosis.",
+ "pearl": "Lo que más pesa aquí es la duración del curso, no la dosis.",
+ "trap": "Hacer reducción gradual a todo paciente que recibió corticoide.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.1",
+   "texto": "In these cases, glucocorticoids can be stopped without testing due to low concern for HPA axis suppression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no aporta en cursos menores de 3 a 4 semanas.",
+  "Correcta: el riesgo de supresión es bajo.",
+  "No: no se requiere en un curso corto.",
+  "No: prolonga la exposición sin necesidad."
+ ]
+},
+{
+ "id": "mi-c703",
+ "tipo": "datos",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: cortisol de la mañana",
+ "difficulty": "dificil",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 60 años con polimialgia reumática controlada. Tomó prednisona por 14 meses y ahora recibe 4 mg al día. El <span class='hy'>cortisol de las 8 a. m. es de 7 μg/dl</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Eje recuperado, se puede suspender",
+  "Insuficiencia primaria, requiere fludrocortisona",
+  "Resultado no interpretable por la edad",
+  "Recuperación incompleta, se repite luego"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre 5 y 10 μg/dl la recuperación es incierta. Se mantiene la dosis fisiológica y se repite el cortisol en semanas o meses.",
+ "pearl": "Más de 10 μg/dl indica recuperación. Menos de 5 μg/dl obliga a seguir y repetir en unos meses.",
+ "trap": "Suspender porque el cortisol aparece dentro del rango del laboratorio.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.7",
+   "texto": "the physiologic glucocorticoid dose should be continued, and the morning cortisol repeated after an appropriate time period"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso requiere un valor mayor de 10 μg/dl.",
+  "No: el daño es central y el mineralocorticoide se conserva.",
+  "No: la edad no impide interpretarlo.",
+  "Correcta: es la zona intermedia."
+ ]
+},
+{
+ "id": "mi-c704",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: crisis suprarrenal",
+ "difficulty": "dificil",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 52 años con lupus que toma prednisona 7,5 mg al día desde hace 2 años. Lleva 2 días con <span class='hy'>vómito y no retiene la pastilla</span>. Presión 78/45 mm Hg, sodio 128 mEq/l. ¿Qué haces primero?",
+ "options": [
+  "Hidrocortisona 100 mg IV y líquidos",
+  "Prednisona 15 mg por vía oral",
+  "Prueba con cosintropina y esperar el resultado",
+  "Fludrocortisona 0,1 mg por vía oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso prolongado de prednisona, el vómito y la hipotensión indican crisis suprarrenal. Se trata de inmediato con corticoide parenteral y líquidos.",
+ "pearl": "Después del bolo se da hidrocortisona 200 mg en 24 horas, en infusión o en dosis cada 6 horas.",
+ "trap": "Esperar la confirmación por laboratorio antes de tratar.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 3.2",
+   "texto": "patients with suspected adrenal crisis should be treated with parenteral glucocorticoids and fluid resuscitation"
+  },
+  {
+   "donde": "ESE y Endocrine Society 2024, tabla 8",
+   "texto": "Hydrocortisone 100 mg I.V. bolus or I.M. injection immediately"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: repone el corticoide y el volumen sin demora.",
+  "No: no la retiene y está hipotensa.",
+  "No: retrasa un tratamiento que salva la vida.",
+  "No: no corrige la falta de cortisol."
+ ]
+},
+{
+ "id": "mi-c705",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: enfermedad febril leve",
+ "difficulty": "avanzada",
+ "src": "ese_ia24",
+ "vignette": "Hombre de 58 años con insuficiencia suprarrenal por corticoides. Toma <span class='hy'>hidrocortisona 20 mg al día</span>. Tiene fiebre y una faringitis que requiere antibiótico. Tolera la vía oral y la presión es normal. ¿Qué indicas con la hidrocortisona?",
+ "options": [
+  "Mantener 20 mg al día",
+  "Suspender mientras dure la infección",
+  "Subir a 40 mg al día por vía oral",
+  "Bolo de 100 mg IV y hospitalizar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La fiebre con infección es un estrés menor. Si no hay vómito ni inestabilidad, se cubre con dosis de estrés por vía oral.",
+ "pearl": "Quien ya toma 10 mg o más de prednisona al día por lo general no necesita aumento.",
+ "trap": "Usar la vía intravenosa en una enfermedad leve que tolera la vía oral.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 3.1A",
+   "texto": "Oral glucocorticoids should be used in case of minor stress and when there are no signs of hemodynamic instability or prolonged vomiting or diarrhea"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cubre la mayor demanda por la fiebre.",
+  "No: puede desencadenar una crisis.",
+  "Correcta: es la dosis de estrés menor.",
+  "No: se reserva para inestabilidad, vómito o estrés mayor."
+ ]
+},
+{
+ "id": "mi-c706",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Insuficiencia suprarrenal por corticoides: síndrome de retiro",
+ "difficulty": "avanzada",
+ "src": "ese_ia24",
+ "vignette": "Mujer de 47 años en reducción de prednisona por vasculitis, ya controlada. Al bajar <span class='hy'>de 20 a 15 mg al día</span> aparecen dolor muscular, cansancio y ánimo bajo. Presión, sodio y marcadores inflamatorios normales. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Crisis suprarrenal",
+  "Síndrome de retiro de corticoides",
+  "Insuficiencia suprarrenal primaria autoinmune",
+  "Recaída de la vasculitis"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis actual todavía supera la fisiológica, así que no hay falta de cortisol. Los síntomas aparecen por la dependencia de dosis altas.",
+ "pearl": "Si es intenso, se vuelve a la última dosis tolerada y se reduce más lento.",
+ "trap": "Pedir pruebas del eje mientras la dosis sigue por encima de la fisiológica.",
+ "cita": [
+  {
+   "donde": "ESE y Endocrine Society 2024, recomendación 2.3",
+   "texto": "glucocorticoid dose can be temporarily increased to the most recent one that was tolerated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la presión y el sodio son normales y la dosis es alta.",
+  "Correcta: aparece al reducir dosis que aún son altas.",
+  "No: con 15 mg de prednisona no faltaría corticoide.",
+  "No: los marcadores inflamatorios son normales."
+ ]
+},
+{
+ "id": "mi-c707",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: riesgo tras tiroidectomía",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 39 años operada ayer de <span class='hy'>tiroidectomía total</span>. Quieres estimar el riesgo de hipoparatiroidismo permanente. ¿Qué examen lo predice mejor?",
+ "options": [
+  "Calcio total a las 6 horas",
+  "Fósforo a las 24 horas",
+  "Calcio en orina de 24 horas",
+  "PTH entre 12 y 24 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La PTH medida entre 12 y 24 horas después de la cirugía predice mejor que el calcio.",
+ "pearl": "Una PTH mayor de 10 pg/ml casi descarta la forma permanente. Una menor obliga a vigilar, aunque el riesgo sigue por debajo de 50%.",
+ "trap": "Confiar en un calcio normal en las primeras horas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Diagnóstico",
+   "texto": "Measuring serum levels of PTH 12–24 h after total thyroidectomy provides higher sensitivity and specificity thanuring serum levels of calcium in predicting permanent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: predice menos que la PTH.",
+  "No: no es el examen validado para predecirlo.",
+  "No: sirve en el seguimiento, no para predecir.",
+  "Correcta: tiene mejor sensibilidad y especificidad."
+ ]
+},
+{
+ "id": "mi-c708",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipoparatiroidismo: patrón de laboratorio",
+ "difficulty": "residencia",
+ "src": "nre_hipopara25",
+ "vignette": "Hombre de 34 años con hormigueo peribucal y calambres. <span class='hy'>Calcio bajo, fósforo alto y PTH baja</span>. Creatinina y magnesio normales. Tiene insuficiencia suprarrenal y candidiasis oral repetida desde niño. ¿Qué causa sospechas?",
+ "options": [
+  "Síndrome poliendocrino autoinmune tipo 1",
+  "Déficit grave de vitamina D",
+  "Resistencia a la PTH (seudohipoparatiroidismo)",
+  "Enfermedad renal crónica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Hipoparatiroidismo, insuficiencia suprarrenal y candidiasis mucocutánea forman la tríada de este síndrome, causado por variantes del gen AIRE.",
+ "pearl": "Sin cirugía de cuello previa, la causa autoinmune es la más común.",
+ "trap": "Tratar solo el calcio y no buscar otras fallas endocrinas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Causas autoinmunes",
+   "texto": "The cardinal features of APS1 include adrenal insufficiency, hypopar- athyroidism and mucocutaneous candidiasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne los tres rasgos principales.",
+  "No: la PTH estaría alta y el fósforo bajo o normal.",
+  "No: la PTH estaría alta por resistencia.",
+  "No: la PTH estaría alta y la creatinina también."
+ ]
+},
+{
+ "id": "mi-c709",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipoparatiroidismo: magnesio bajo",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 68 años con calambres. Toma <span class='hy'>omeprazol desde hace 8 años</span>. Calcio 7,4 mg/dl, albúmina normal, PTH baja, creatinina normal. No tiene cirugía de cuello. ¿Qué examen puede revelar una causa corregible?",
+ "options": [
+  "Calcitonina",
+  "Magnesio sérico",
+  "Gammagrafía de paratiroides",
+  "Anticuerpos antitiroideos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El uso prolongado de inhibidores de la bomba de protones reduce la absorción de magnesio. El magnesio bajo altera la secreción y la acción de la PTH.",
+ "pearl": "El exceso de magnesio también puede frenar la PTH.",
+ "trap": "Reponer calcio varias veces sin medir el magnesio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Magnesio",
+   "texto": "use of long-term proton pump inhibitors, which can lead to inhibition of magnesium absorption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el calcio bajo con PTH baja.",
+  "Correcta: es una causa funcional y corregible.",
+  "No: busca adenomas, que producen PTH alta.",
+  "No: no explican este trastorno."
+ ]
+},
+{
+ "id": "mi-c710",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: meta de calcio",
+ "difficulty": "avanzada",
+ "src": "nre_hipopara25",
+ "vignette": "Hombre de 50 años con hipoparatiroidismo crónico en tratamiento con <span class='hy'>calcio oral y calcitriol</span>. No tiene síntomas. ¿Qué nivel de calcio sérico buscas?",
+ "options": [
+  "Mitad del rango normal",
+  "Tercio superior del rango normal",
+  "Apenas bajo el rango o normal bajo",
+  "Al menos 2 mg/dl por debajo del rango"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta es un calcio apenas por debajo del rango o en la parte baja normal. Así se evitan síntomas y se reduce la pérdida de calcio en orina.",
+ "pearl": "Subir más el calcio aumenta el riesgo de cálculos y de daño renal.",
+ "trap": "Ajustar la dosis hasta normalizar por completo el calcio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Tratamiento convencional",
+   "texto": "serum level of calcium just below the normal reference range or in the low–normal reference range"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la pérdida de calcio en orina.",
+  "No: aumenta el riesgo de cálculos y daño renal.",
+  "Correcta: equilibra síntomas y complicaciones.",
+  "No: deja síntomas y riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c711",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipoparatiroidismo: cuándo es crónico",
+ "difficulty": "dificil",
+ "src": "nre_hipopara25",
+ "vignette": "Mujer de 44 años que requiere calcio y calcitriol desde una tiroidectomía total. Pregunta cuándo se considera <span class='hy'>permanente</span>. ¿A partir de qué tiempo se define como crónico?",
+ "options": [
+  "Más de 1 mes",
+  "Más de 3 meses",
+  "Más de 6 meses",
+  "Más de 12 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se considera crónico si persiste más de 12 meses después de la cirugía.",
+ "pearl": "Después del año todavía se recupera entre 10 y 15%.",
+ "trap": "Dejar tratamiento de por vida sin intentar reducirlo en el primer año.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Endocrinology 2025, hipoparatiroidismo, Diagnóstico",
+   "texto": "ents are considered to have chronic hypoparathyroidism if their diagnosis persists beyond 12 months after surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: a este tiempo suele ser transitorio.",
+  "No: todavía puede recuperarse.",
+  "No: era un corte usado antes, pero se amplió.",
+  "Correcta: es la definición actual."
+ ]
+},
+{
+ "id": "mi-c712",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: lesión sospechosa",
+ "difficulty": "residencia",
+ "src": "jama_melanoma25",
+ "vignette": "Mujer de 48 años con un lunar en la pierna que <span class='hy'>cambió de forma y color</span> en 4 meses. Mide 8 mm, es asimétrico y de bordes irregulares. No hay ganglios palpables. ¿Qué haces?",
+ "options": [
+  "Biopsia que retire toda la lesión",
+  "Crioterapia y control clínico en 3 meses",
+  "Fotografía y control en 6 meses",
+  "Biopsia del ganglio centinela"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión cumple criterios de sospecha de melanoma. Se retira completa para medir el grosor, que define la estadificación y el manejo.",
+ "pearl": "La lesión que se ve distinta a los demás lunares también se estudia.",
+ "trap": "Destruir la lesión sin estudio de patología.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Diagnóstico",
+   "texto": "to remove the entire lesion for pathologic assessment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite el diagnóstico y medir el grosor.",
+  "No: destruye el tejido y retrasa el diagnóstico.",
+  "No: ya hay un cambio documentado.",
+  "No: se decide después de conocer el grosor."
+ ]
+},
+{
+ "id": "mi-c713",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: ganglio centinela",
+ "difficulty": "dificil",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 55 años con melanoma en la espalda. La patología informa <span class='hy'>grosor de 0,6 mm con ulceración</span>. No hay ganglios palpables. Además de ampliar los márgenes, ¿qué recomiendas?",
+ "options": [
+  "Vaciamiento axilar bilateral",
+  "Ningún estudio, por medir menos de 0,8 mm",
+  "Biopsia de ganglio centinela",
+  "Inmunoterapia antes de la cirugía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La biopsia del ganglio centinela se recomienda si hay ulceración o si el grosor es de 0,8 mm o más.",
+ "pearl": "La ulceración pesa en la decisión aunque el tumor sea delgado.",
+ "trap": "Mirar solo el grosor y pasar por alto la ulceración.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Resumen",
+   "texto": "Sentinel lymph node biopsy is recommended for cutaneous melanoma that is ulcerated or 0.8 mm or more thick"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se hace sin ganglio comprometido.",
+  "No: la ulceración ya es una indicación.",
+  "Correcta: la ulceración la indica.",
+  "No: no corresponde a un tumor delgado localizado."
+ ]
+},
+{
+ "id": "mi-c714",
+ "tipo": "datos",
+ "topic": "Dermatología · Melanoma: márgenes",
+ "difficulty": "dificil",
+ "src": "jama_melanoma25",
+ "vignette": "Mujer de 62 años con melanoma en el muslo. La biopsia informa <span class='hy'>grosor de 3 mm</span> sin ulceración. ¿Qué margen de piel sana se busca en la ampliación?",
+ "options": [
+  "0,5 cm",
+  "1 cm",
+  "2 cm",
+  "5 cm"
+ ],
+ "correct": 2,
+ "whyCorrect": "El margen depende del grosor. Con 2 mm o más se usan hasta 2 cm.",
+ "pearl": "El melanoma in situ requiere 5 mm.",
+ "trap": "Creer que un margen mayor de 2 cm mejora el resultado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Tratamiento",
+   "texto": "ranging from 5-mm margins for melanoma in situ up to 2-cm"
+  },
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Tratamiento",
+   "texto": "margins for melanoma 2 mm or more thick"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: corresponde al melanoma in situ.",
+  "No: es insuficiente para este grosor.",
+  "Correcta: corresponde a un grosor de 2 mm o más.",
+  "No: supera el margen recomendado."
+ ]
+},
+{
+ "id": "mi-c715",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Melanoma: lesión sin pigmento",
+ "difficulty": "avanzada",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 70 años con un nódulo <span class='hy'>rosado, sin pigmento y de superficie brillante</span> en la planta. Crece desde hace 5 meses y no mejora con tratamiento para verruga. ¿Qué diagnóstico grave debes descartar?",
+ "options": [
+  "Queratosis seborreica",
+  "Dermatofibroma",
+  "Granuloma anular",
+  "Melanoma amelanótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre 10 y 20% de los melanomas tienen poco o ningún pigmento. Se ven como una lesión elevada, cambiante y brillante.",
+ "pearl": "Los melanomas nodulares y los de palmas y plantas pierden el pigmento con más frecuencia.",
+ "trap": "Descartar melanoma porque la lesión no es oscura.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Presentación clínica",
+   "texto": "surface and partial or absent pigmentation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es benigna, de aspecto verrugoso y pigmentada.",
+  "No: es firme, pequeño y estable.",
+  "No: forma un anillo de pápulas y no crece así.",
+  "Correcta: el crecimiento y la zona obligan a biopsia."
+ ]
+},
+{
+ "id": "mi-c716",
+ "tipo": "conducta",
+ "topic": "Dermatología · Melanoma: enfermedad metastásica",
+ "difficulty": "avanzada",
+ "src": "jama_melanoma25",
+ "vignette": "Hombre de 59 años con melanoma y metástasis en pulmón e hígado, no resecables. <span class='hy'>Buen estado general</span> y sin enfermedad autoinmune. ¿Cuál es la primera línea de tratamiento?",
+ "options": [
+  "Dacarbazina",
+  "Ipilimumab con nivolumab",
+  "Interferón alfa",
+  "Radioterapia de las metástasis"
+ ],
+ "correct": 1,
+ "whyCorrect": "La combinación de ipilimumab y nivolumab es la primera línea en melanoma metastásico o no resecable.",
+ "pearl": "Bloquea CTLA-4 y PD-1. Hay que vigilar efectos autoinmunes como colitis, hepatitis e hipofisitis.",
+ "trap": "Iniciar quimioterapia como en otros tumores sólidos.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, melanoma cutáneo, Resumen",
+   "texto": "First-line treatment for distant metastatic or unresectable melanoma is dual checkpoint blockade with ipilimumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la inmunoterapia doble la reemplazó como primera línea.",
+  "Correcta: es el doble bloqueo recomendado.",
+  "No: no es primera línea en enfermedad metastásica.",
+  "No: es local y no controla la enfermedad extensa."
+ ]
+},
+{
+ "id": "mi-c717",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: síntomas previos",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 66 años con temblor de reposo y lentitud en la mano derecha. La esposa cuenta que desde hace 9 años él <span class='hy'>grita y da golpes dormido</span>. ¿Qué trastorno del sueño precede a esta enfermedad?",
+ "options": [
+  "Trastorno de conducta del sueño REM",
+  "Síndrome de piernas inquietas",
+  "Apnea obstructiva del sueño",
+  "Terrores nocturnos"
+ ],
+ "correct": 0,
+ "whyCorrect": "En este trastorno se pierde la atonía normal del sueño REM y la persona actúa sus sueños. Puede aparecer años antes de los síntomas motores.",
+ "pearl": "La pérdida del olfato y el estreñimiento también suelen aparecer antes.",
+ "trap": "Tomar los síntomas no motores como algo ajeno a la enfermedad.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Definición",
+   "texto": "often predate the onset of motor symptoms by many years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una manifestación previa característica.",
+  "No: causa necesidad de mover las piernas al reposar.",
+  "No: causa ronquido y pausas, no conductas de sueños.",
+  "No: son propios de la infancia y del sueño no REM."
+ ]
+},
+{
+ "id": "mi-c718",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: temblor dudoso",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 71 años con temblor de manos. El examen no permite distinguir entre <span class='hy'>temblor esencial y enfermedad de Parkinson</span>. ¿Qué estudio ayuda a diferenciarlos?",
+ "options": [
+  "Resonancia cerebral simple y contrastada",
+  "Electroencefalograma",
+  "SPECT del transportador de dopamina",
+  "Electromiografía de las manos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El SPECT con ioflupano muestra el sistema de dopamina del estriado. Está alterado en Parkinson y normal en el temblor esencial.",
+ "pearl": "La resonancia es útil para buscar otros parkinsonismos, como la parálisis supranuclear progresiva.",
+ "trap": "Pedir imagen a todos: el diagnóstico es clínico en la mayoría.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Diagnóstico",
+   "texto": "The sensitivity and specificity of 123I-io flu-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser normal en ambos.",
+  "No: no evalúa la vía de la dopamina.",
+  "Correcta: evalúa la vía nigroestriada.",
+  "No: mide el temblor, pero no la vía de la dopamina."
+ ]
+},
+{
+ "id": "mi-c719",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: psicosis",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 74 años con Parkinson avanzado y <span class='hy'>alucinaciones visuales que lo asustan</span>. No hay infección ni otros fármacos responsables, y no tolera bajar la levodopa. ¿Qué antipsicótico eliges?",
+ "options": [
+  "Haloperidol",
+  "Risperidona",
+  "Olanzapina",
+  "Quetiapina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antipsicóticos que bloquean el receptor D2 empeoran el parkinsonismo. Se usan quetiapina, clozapina o pimavanserina.",
+ "pearl": "La clozapina exige control de neutrófilos.",
+ "trap": "Dar haloperidol por ser el fármaco habitual en urgencias.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
+   "texto": "pimavanserin49 or with atypical antipsychotic med- ications (clozapine or quetiapine)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: bloquea D2 y empeora la rigidez.",
+  "No: bloquea D2 y empeora los síntomas motores.",
+  "No: empeora los síntomas motores.",
+  "Correcta: es una de las opciones aceptadas."
+ ]
+},
+{
+ "id": "mi-c720",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: fluctuaciones motoras",
+ "difficulty": "avanzada",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 61 años con Parkinson de 9 años. Responde bien a levodopa, pero tiene <span class='hy'>periodos «off» y discinesias</span> pese a varios ajustes. No tiene deterioro cognitivo ni caídas. ¿Qué opción mejora más las fluctuaciones?",
+ "options": [
+  "Trihexifenidilo",
+  "Estimulación cerebral profunda",
+  "Suspender la levodopa por 2 semanas",
+  "Rivastigmina en parche"
+ ],
+ "correct": 1,
+ "whyCorrect": "La estimulación cerebral profunda está indicada si las fluctuaciones no se controlan con fármacos. Aumenta el tiempo «on» entre 3 y 4 horas al día.",
+ "pearl": "No suele mejorar el equilibrio, la marcha congelada ni la cognición.",
+ "trap": "Ofrecerla para tratar demencia o caídas.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Tratamiento quirúrgico",
+   "texto": "motor fluctuations that are poorly controlled by medication"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa para temblor y puede afectar la cognición.",
+  "Correcta: reduce las fluctuaciones y las discinesias.",
+  "No: empeora los síntomas motores y es riesgoso.",
+  "No: se usa en la demencia por Parkinson."
+ ]
+},
+{
+ "id": "mi-c721",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: demencia asociada",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 76 años con Parkinson desde hace 11 años y <span class='hy'>deterioro cognitivo que ya limita sus actividades</span>. Se descartaron causas reversibles. ¿Qué fármaco tiene mejor respaldo?",
+ "options": [
+  "Rivastigmina",
+  "Trihexifenidilo",
+  "Memantina",
+  "Selegilina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La rivastigmina es la única clasificada como clínicamente útil para la demencia de esta enfermedad.",
+ "pearl": "El beneficio es modesto. También conviene retirar los anticolinérgicos.",
+ "trap": "Mantener anticolinérgicos para el temblor en una persona con demencia.",
+ "cita": [
+  {
+   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
+   "texto": "only rivastigmine is classified as clinically useful"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la de mejor respaldo.",
+  "No: es anticolinérgico y empeora la cognición.",
+  "No: su evidencia es menor en esta demencia.",
+  "No: se usa para síntomas motores."
+ ]
+},
+{
+ "id": "mi-c722",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: primer estudio",
+ "difficulty": "residencia",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 63 años con fiebre de 2 semanas y <span class='hy'>soplo mitral nuevo</span>. Está estable, sin falla cardíaca. No ha recibido antibióticos. ¿Qué haces antes de iniciar el tratamiento?",
+ "options": [
+  "Esperar el ecocardiograma transesofágico",
+  "Tomar al menos 2 grupos de hemocultivos",
+  "Pedir serología para Bartonella y Coxiella",
+  "Iniciar vancomicina y tomar cultivos al otro día"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hemocultivo positivo es la base del diagnóstico. Se toman al menos 2 grupos antes del antibiótico.",
+ "pearl": "En al menos 10% de los casos el cultivo no identifica el germen, muchas veces porque ya se había dado antibiótico.",
+ "trap": "Dar la primera dosis de antibiótico antes de tomar los cultivos.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Diagnóstico",
+   "texto": "At least two sets of blood cultures should be obtained before starting antibiotic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no reemplaza los cultivos.",
+  "Correcta: es el paso previo al antibiótico.",
+  "No: se pide si los cultivos son negativos.",
+  "No: el antibiótico previo puede negativizar el cultivo."
+ ]
+},
+{
+ "id": "mi-c723",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: ecocardiograma inicial negativo",
+ "difficulty": "dificil",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 58 años con bacteriemia por S. aureus, fiebre y hemorragias en astilla. El <span class='hy'>ecocardiograma transtorácico es normal</span>. ¿Qué sigue?",
+ "options": [
+  "Descartar endocarditis y tratar 7 días",
+  "Repetir el transtorácico en 1 mes",
+  "Ecocardiograma transesofágico",
+  "Cateterismo cardíaco"
+ ],
+ "correct": 2,
+ "whyCorrect": "El ecocardiograma transtorácico no detecta cerca de 40% de los casos. Si es negativo o dudoso, se hace transesofágico.",
+ "pearl": "En válvulas protésicas, el PET con FDG puede aportar más sensibilidad.",
+ "trap": "Descartar endocarditis con un ecocardiograma transtorácico normal.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Diagnóstico",
+   "texto": "it should be performed when transthoracic echocardiography is negative or equivocal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la sospecha sigue siendo alta.",
+  "No: retrasa el diagnóstico.",
+  "Correcta: tiene mayor sensibilidad.",
+  "No: no es el estudio para buscar vegetaciones."
+ ]
+},
+{
+ "id": "mi-c724",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: indicación de cirugía",
+ "difficulty": "dificil",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 49 años con endocarditis aórtica en tratamiento dirigido. Al día 3 presenta <span class='hy'>edema pulmonar por insuficiencia aórtica grave</span>. ¿Qué conducta tomas?",
+ "options": [
+  "Valoración urgente para cirugía valvular",
+  "Completar 6 semanas de antibiótico y revalorar",
+  "Cambiar el antibiótico y repetir cultivos en 5 días",
+  "Iniciar anticoagulación plena"
+ ],
+ "correct": 0,
+ "whyCorrect": "La falla cardíaca aguda por daño valvular es indicación de reemplazo valvular durante la fase aguda.",
+ "pearl": "También lo son la bacteriemia o fiebre mayor de 5 días con tratamiento adecuado, el absceso, el bloqueo y las embolias repetidas.",
+ "trap": "Esperar a terminar el antibiótico para operar.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "acute heart failure due to heart valve damage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay falla cardíaca por daño de la válvula.",
+  "No: la demora aumenta el riesgo de muerte.",
+  "No: el problema es mecánico.",
+  "No: no corrige el daño y aumenta el sangrado."
+ ]
+},
+{
+ "id": "mi-c725",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: ácido acetilsalicílico",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 55 años con endocarditis de <span class='hy'>válvula nativa</span> y vegetación de 6 mm. No tomaba antiagregantes. Un colega propone aspirina para prevenir embolias. ¿Qué respondes?",
+ "options": [
+  "Iniciar 100 mg al día",
+  "Iniciar 300 mg al día por 2 semanas",
+  "Iniciar junto con clopidogrel",
+  "No iniciarla"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda iniciar aspirina en endocarditis de válvula nativa. Aumenta el riesgo de sangrado intracraneal y no reduce el ictus.",
+ "pearl": "El tratamiento antibiótico temprano es lo que reduce las embolias.",
+ "trap": "Tratar la vegetación como si fuera un trombo común.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "Aspirin initiation increases the risk for intracranial bleeding without reducing future stroke risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el sangrado sin beneficio.",
+  "No: aumenta el sangrado sin beneficio.",
+  "No: suma aún más riesgo de sangrado.",
+  "Correcta: no reduce el riesgo de ictus."
+ ]
+},
+{
+ "id": "mi-c726",
+ "tipo": "datos",
+ "topic": "Infectología · Endocarditis infecciosa: duración por enterococo",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 72 años con endocarditis de válvula mitral nativa por <span class='hy'>Enterococcus faecalis</span> sensible. Recibe ampicilina y ceftriaxona. ¿Cuál es la duración mínima recomendada?",
+ "options": [
+  "2 semanas",
+  "4 semanas",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La endocarditis por Enterococcus se trata al menos 6 semanas, sin importar el tipo de válvula.",
+ "pearl": "Para otros gérmenes, el mínimo es de 4 semanas en válvula nativa y de 6 semanas en protésica.",
+ "trap": "Aplicar las 4 semanas de válvula nativa a todos los gérmenes.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "cases caused by Enterococcus should be treated for at least 6 weeks, regardless of valve type"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo aplica a algunos estreptococos sensibles.",
+  "No: es el mínimo para otros gérmenes en válvula nativa.",
+  "Correcta: aplica a válvula nativa y protésica.",
+  "No: supera el mínimo recomendado."
+ ]
+},
+{
+ "id": "mi-c727",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: paso a vía oral",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 60 años con endocarditis por estreptococo sensible. Lleva <span class='hy'>12 días de antibiótico intravenoso</span>, 4 días sin fiebre, ecocardiograma sin absceso y buena tolerancia oral. ¿Qué opción es válida?",
+ "options": [
+  "Suspender el antibiótico hoy",
+  "Completar el tratamiento por vía oral",
+  "Pasar a una dosis mensual de penicilina benzatínica",
+  "Cambiar a gentamicina sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se puede pasar a vía oral después de al menos 10 días intravenosos, con 48 horas sin fiebre, sin absceso y con buena absorción intestinal.",
+ "pearl": "Si hubo cirugía valvular, se exigen al menos 7 días intravenosos después del procedimiento.",
+ "trap": "Creer que todo el tratamiento debe ser intravenoso.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "Patients should receive intravenous antibiotics for at least 10 days (or 7 days after cardiac surgery) before switching to oral therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no completa la duración mínima.",
+  "Correcta: cumple todos los requisitos.",
+  "No: no es un esquema para endocarditis.",
+  "No: no se usa sola y tiene toxicidad renal."
+ ]
+},
+{
+ "id": "mi-c728",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: antes de una colonoscopia",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 68 años con <span class='hy'>válvula aórtica protésica</span>, programado para colonoscopia de tamizaje. No tiene infección activa. ¿Qué indicas para prevenir endocarditis?",
+ "options": [
+  "Amoxicilina 2 g por vía oral",
+  "Clindamicina 600 mg por vía oral",
+  "Ampicilina con gentamicina intravenosas",
+  "No dar antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda profilaxis de rutina antes de colonoscopia, endoscopia, cistoscopia ni ecocardiograma transesofágico, aun con alto riesgo.",
+ "pearl": "Este paciente sí la requiere antes de procedimientos dentales que manipulan la encía.",
+ "trap": "Extender la profilaxis dental a los procedimientos digestivos.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Prevención",
+   "texto": "antibiotic prophylaxis before transesophageal echocardiogra-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el esquema para procedimientos dentales.",
+  "No: ya no se recomienda, tampoco en odontología.",
+  "No: no hay beneficio demostrado en este procedimiento.",
+  "Correcta: no está indicada, aun con prótesis."
+ ]
+},
+{
+ "id": "mi-c729",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de Guillain-Barré: sin mejoría temprana",
+ "difficulty": "avanzada",
+ "src": "nrdp_gbs24",
+ "vignette": "Mujer de 65 años con Guillain-Barré grave. Terminó <span class='hy'>inmunoglobulina hace 7 días y no mejora</span>, pero tampoco empeora. ¿Qué haces?",
+ "options": [
+  "Segundo ciclo de inmunoglobulina",
+  "Plasmaféresis de rescate",
+  "Pulsos de metilprednisolona",
+  "Soporte y vigilancia, sin otro ciclo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un segundo ciclo en pacientes de mal pronóstico no mejora la recuperación y aumenta los eventos trombóticos.",
+ "pearl": "Es distinto si mejora y luego recae: esa fluctuación sí se vuelve a tratar.",
+ "trap": "Repetir el tratamiento por falta de respuesta en los primeros días.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, Tratamiento",
+   "texto": "has no beneficial effect on recovery but increases the risk of severe adverse effects, in particular thromboembolic events"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de trombosis sin beneficio.",
+  "No: no se recomienda después de inmunoglobulina.",
+  "No: no son eficaces en esta enfermedad.",
+  "Correcta: la mejoría puede tardar semanas."
+ ]
+},
+{
+ "id": "mi-c730",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Síndrome de Guillain-Barré: variante con oftalmoplejía",
+ "difficulty": "dificil",
+ "src": "nrdp_gbs24",
+ "vignette": "Hombre de 37 años con <span class='hy'>visión doble, marcha inestable y ausencia de reflejos</span> desde hace 4 días. La fuerza es normal. Tuvo una infección respiratoria hace 10 días. ¿Qué anticuerpo apoya el diagnóstico?",
+ "options": [
+  "Anti-GQ1b",
+  "Antirreceptor de acetilcolina",
+  "Antiacuaporina 4",
+  "Anti-Hu"
+ ],
+ "correct": 0,
+ "whyCorrect": "Oftalmoplejía, ataxia y arreflexia forman la tríada del síndrome de Miller Fisher, una variante de Guillain-Barré asociada a anti-GQ1b.",
+ "pearl": "El diagnóstico es clínico. No se espera el anticuerpo para actuar.",
+ "trap": "Pensar en miastenia, que conserva los reflejos y no causa ataxia.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, Presentación clínica",
+   "texto": "a triad of ophthalmoplegia, ataxia and areflexia"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, recuadro 2",
+   "texto": "Serum anti-GQ1b antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se asocia a esta variante.",
+  "No: apoya miastenia, que conserva los reflejos.",
+  "No: apoya neuromielitis óptica.",
+  "No: apoya un síndrome paraneoplásico."
+ ]
+},
+{
+ "id": "mi-c731",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Síndrome de Guillain-Barré: dato en contra",
+ "difficulty": "dificil",
+ "src": "nrdp_gbs24",
+ "vignette": "Mujer de 29 años con debilidad de ambas piernas de 3 días. Tiene <span class='hy'>nivel sensitivo en T8, reflejos vivos y Babinski bilateral</span>. ¿Qué estudio pides primero?",
+ "options": [
+  "Velocidades de conducción nerviosa",
+  "Resonancia de columna",
+  "Anticuerpos antigangliósidos",
+  "Creatina cinasa"
+ ],
+ "correct": 1,
+ "whyCorrect": "El nivel sensitivo y los signos de motoneurona superior indican lesión de la médula y no Guillain-Barré. Requieren resonancia urgente.",
+ "pearl": "La compresión medular y la mielitis transversa son las principales causas por descartar.",
+ "trap": "Diagnosticar Guillain-Barré ante toda debilidad aguda de las piernas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, tabla 2",
+   "texto": "Sensory level, brisk reflexes MRI spine: hyperintense lesion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evalúan el nervio periférico y retrasan el diagnóstico.",
+  "Correcta: evalúa la médula, que es el sitio de la lesión.",
+  "No: apoyan Guillain-Barré, que aquí es improbable.",
+  "No: evalúa músculo y no explica el nivel sensitivo."
+ ]
+},
+{
+ "id": "mi-c732",
+ "tipo": "conducta",
+ "topic": "Nefrología · Potasio: sal con potasio",
+ "difficulty": "dificil",
+ "src": "nrn_potasio26",
+ "vignette": "Mujer de 64 años con hipertensión, <span class='hy'>filtración de 28 ml/min</span> y losartán. Quiere usar sal de mesa enriquecida con potasio para bajar la presión. ¿Qué le recomiendas?",
+ "options": [
+  "Usarla en lugar de la sal común",
+  "Usarla junto con la sal común",
+  "Evitarla",
+  "Usarla solo si suspende el losartán"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías recomiendan estas sales en la población general, pero excluyen la enfermedad renal crónica por el riesgo de hiperpotasemia.",
+ "pearl": "El potasio de estas sales se absorbe más de 90%. El de las frutas y verduras crudas se absorbe menos.",
+ "trap": "Recomendar la sal con potasio sin revisar la función renal.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Nephrology 2026, potasio y riñón, Conclusiones",
+   "texto": "these guidelines exclude individuals with CKD owing to concerns about hyperkalaemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene riesgo alto de hiperpotasemia.",
+  "No: suma sodio y potasio.",
+  "Correcta: la enfermedad renal y el losartán elevan el riesgo.",
+  "No: perdería la protección renal del losartán."
+ ]
+},
+{
+ "id": "mi-c733",
+ "tipo": "conducta",
+ "topic": "Nefrología · Potasio: hiperpotasemia con protección cardíaca",
+ "difficulty": "avanzada",
+ "src": "nrn_potasio26",
+ "vignette": "Hombre de 66 años con falla cardíaca con fracción reducida y enfermedad renal. Toma sacubitrilo-valsartán y espironolactona. <span class='hy'>Potasio de 5,7 mmol/l en 2 controles</span>, sin cambios en el electrocardiograma. ¿Qué estrategia ayuda a conservar el tratamiento?",
+ "options": [
+  "Suspender ambos fármacos de forma definitiva",
+  "Agregar un quelante de potasio",
+  "Reemplazar ambos por amlodipino",
+  "Agregar cloruro de potasio en dosis baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los quelantes como patirómero o ciclosilicato de sodio y circonio permiten mantener los fármacos que mejoran el pronóstico.",
+ "pearl": "Los inhibidores de SGLT2 también reducen el riesgo de hiperpotasemia.",
+ "trap": "Suspender para siempre estos fármacos: se asocia a más muerte cardiovascular.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Nephrology 2026, potasio y riñón, Quelantes de potasio",
+   "texto": "have demonstrated efficacy in enabling continuation or re-initiation of RAAS inhibitor and MRA therapy among patients with hyperkalaemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a mayor mortalidad cardiovascular.",
+  "Correcta: permite continuar el tratamiento.",
+  "No: no mejora el pronóstico de esta falla cardíaca.",
+  "No: aumenta el potasio."
+ ]
+},
+{
+ "id": "mi-c734",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndrome de QT largo: síncope al nadar",
+ "difficulty": "dificil",
+ "src": "nejm_qt25",
+ "vignette": "Niña de 11 años que perdió el conocimiento <span class='hy'>mientras nadaba</span>. Un primo murió de forma súbita a los 15 años. El QTc es de 495 ms. Electrolitos normales y sin medicamentos. ¿Qué genotipo de QT largo es más probable?",
+ "options": [
+  "Tipo 1",
+  "Tipo 2",
+  "Tipo 3",
+  "Síndrome de Timothy"
+ ],
+ "correct": 0,
+ "whyCorrect": "El tipo 1 da arritmias con el ejercicio y la emoción, sobre todo al nadar.",
+ "pearl": "El tipo 2 se dispara con ruidos súbitos y el tipo 3 en reposo o durante el sueño.",
+ "trap": "Tomar el episodio como un casi ahogamiento y no pedir electrocardiograma.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Presentación clínica",
+   "texto": "as during emotional or physical stresses, especially swimming"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el ejercicio y la natación son sus desencadenantes típicos.",
+  "No: se dispara con ruidos súbitos y con potasio bajo.",
+  "No: ocurre en reposo o durante el sueño.",
+  "No: cursa con alteraciones óseas y del neurodesarrollo."
+ ]
+},
+{
+ "id": "mi-c735",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome de QT largo: elección del betabloqueador",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Mujer de 19 años con <span class='hy'>síndrome de QT largo congénito</span> y un síncope con el ejercicio. No tiene asma. ¿Qué fármaco prefieres?",
+ "options": [
+  "Metoprolol",
+  "Nadolol",
+  "Amiodarona",
+  "Verapamilo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Solo propranolol y nadolol tienen eficacia confirmada en este síndrome. El metoprolol no debe usarse.",
+ "pearl": "La mayoría de las fallas graves se deben a no tomar el fármaco o a usar medicamentos que alargan el QT.",
+ "trap": "Pensar que todos los betabloqueadores protegen igual.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Betabloqueadores",
+   "texto": "The only two beta-blockers that have been confirmed to be effective in the syndrome are propranolol"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es betabloqueador, pero no protege bien en este síndrome.",
+  "Correcta: tiene eficacia confirmada, igual que propranolol.",
+  "No: alarga el QT.",
+  "No: no es un tratamiento de este síndrome."
+ ]
+},
+{
+ "id": "mi-c736",
+ "tipo": "conducta",
+ "topic": "Cardiología · Síndrome de QT largo: síncope pese al tratamiento",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Joven de 17 años con QT largo tipo 1. Toma <span class='hy'>nadolol en dosis plena, con buena adherencia, y presenta otro síncope</span>. No ha tenido paro cardíaco. ¿Qué opción se debe ofrecer?",
+ "options": [
+  "Cambiar nadolol por metoprolol en dosis alta",
+  "Agregar sotalol",
+  "Denervación simpática cardíaca izquierda",
+  "Ablación del nodo auriculoventricular"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si el síncope se repite con betabloqueador en dosis plena, se considera la denervación simpática cardíaca izquierda.",
+ "pearl": "El desfibrilador se recomienda tras un paro con tratamiento adecuado, o si hay síncope pese al betabloqueador y la denervación.",
+ "trap": "Implantar un desfibrilador sin explicar antes la opción de la denervación.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Denervación simpática",
+   "texto": "left cardiac sympathetic denervation should be considered and implemented without hesita"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene eficacia confirmada.",
+  "No: alarga el QT.",
+  "Correcta: reduce los eventos cuando falla el betabloqueador.",
+  "No: no trata el mecanismo de esta arritmia."
+ ]
+},
+{
+ "id": "mi-c737",
+ "tipo": "datos",
+ "topic": "Cardiología · Síndrome de QT largo: límite del QTc en la mujer",
+ "difficulty": "residencia",
+ "src": "nejm_qt25",
+ "vignette": "Mujer de 24 años, asintomática. Te piden interpretar su electrocardiograma. ¿Hasta qué valor de <span class='hy'>QTc por la fórmula de Bazett</span> se considera normal en mujeres?",
+ "options": [
+  "420 ms",
+  "440 ms",
+  "460 ms",
+  "500 ms"
+ ],
+ "correct": 2,
+ "whyCorrect": "El límite superior es 460 ms en mujeres y 440 ms en hombres.",
+ "pearl": "Un QTc mayor de 500 ms separa el riesgo moderado del alto.",
+ "trap": "Usar el límite del hombre para diagnosticar QT largo en una mujer.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Diagnóstico",
+   "texto": "and 460 msec for men and women, respectively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un valor normal en ambos sexos.",
+  "No: es el límite en hombres.",
+  "Correcta: es el límite superior en mujeres.",
+  "No: es un valor de alto riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c738",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Síndrome de QT largo: prueba útil en el caso dudoso",
+ "difficulty": "avanzada",
+ "src": "nejm_qt25",
+ "vignette": "Hombre de 22 años con <span class='hy'>QTc de 452 ms</span>, sin síntomas. Su hermana tiene QT largo confirmado. ¿Qué hallazgo apoya más el diagnóstico?",
+ "options": [
+  "QTc que baja con la infusión de epinefrina",
+  "Acortamiento progresivo del QTc en la recuperación del ejercicio",
+  "QTc menor de 440 ms en el Holter nocturno",
+  "QTc de 490 ms al minuto 4 de recuperación del ejercicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prolongación marcada del QTc en el minuto 4 de la recuperación es muy específica de este síndrome.",
+ "pearl": "La prueba con epinefrina no se recomienda. Puede causar arritmias y dar falsos positivos.",
+ "trap": "Descartar el síndrome por un QTc casi normal en reposo.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, síndrome de QT largo, Pruebas diagnósticas",
+   "texto": "prolongation at the 4th minute of recovery is highly specific for long QT syndrome"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esta prueba no se recomienda para el diagnóstico.",
+  "No: es la respuesta normal al terminar el ejercicio.",
+  "No: es un valor normal.",
+  "Correcta: es muy específico y suma puntos en la escala."
+ ]
+},
+{
+ "id": "mi-c739",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Polimialgia reumática: cuadro típico",
+ "difficulty": "residencia",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 72 años con <span class='hy'>dolor en ambos hombros y caderas desde hace 4 semanas</span>. La rigidez dura 90 minutos en la mañana. Fuerza normal. Sin sinovitis en manos. VSG de 68 mm/h, creatina cinasa y TSH normales. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Fibromialgia",
+  "Polimiositis",
+  "Polimialgia reumática",
+  "Artrosis de ambos hombros"
+ ],
+ "correct": 2,
+ "whyCorrect": "Mayor de 50 años, dolor en ambos hombros, rigidez matutina de más de 45 minutos y reactantes altos apoyan el diagnóstico. No hay una prueba específica.",
+ "pearl": "Si la VSG y la proteína C reactiva son normales, el diagnóstico es poco probable.",
+ "trap": "Confundir la limitación por dolor con debilidad muscular.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Evaluación",
+   "texto": "normal values for these acute-phase re- actants render the diagnosis unlikely"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los reactantes son normales y es rara después de los 50 años.",
+  "No: causa debilidad con creatina cinasa alta.",
+  "Correcta: la edad, los sitios de dolor y la VSG la apoyan.",
+  "No: el dolor es mecánico y la VSG es normal."
+ ]
+},
+{
+ "id": "mi-c740",
+ "tipo": "conducta",
+ "topic": "Reumatología · Polimialgia reumática: dosis inicial",
+ "difficulty": "dificil",
+ "src": "nejm_pmr26",
+ "vignette": "Hombre de 70 años con polimialgia reumática, <span class='hy'>sin cefalea, claudicación mandibular ni síntomas visuales</span>. No tiene diabetes. ¿Con qué dosis diaria de prednisona inicias?",
+ "options": [
+  "5 mg",
+  "15 mg",
+  "40 mg",
+  "60 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis inicial va de 12,5 a 25 mg al día, en una toma por la mañana.",
+ "pearl": "La meta es bajar a 10 mg entre las semanas 4 y 8 y suspender dentro del primer año si no hay recaída.",
+ "trap": "Usar las dosis altas de la arteritis de células gigantes.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Tratamiento inicial",
+   "texto": "prednisone equivalent at a starting dose be- tween 12.5 mg and 25 mg, administered once in the morning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente para controlar el cuadro inicial.",
+  "Correcta: está dentro del rango recomendado.",
+  "No: es una dosis para arteritis de células gigantes.",
+  "No: es una dosis para arteritis de células gigantes."
+ ]
+},
+{
+ "id": "mi-c741",
+ "tipo": "conducta",
+ "topic": "Reumatología · Polimialgia reumática: reactantes altos sin síntomas",
+ "difficulty": "avanzada",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 75 años con polimialgia reumática en descenso de prednisona, ahora con 7,5 mg. <span class='hy'>No tiene dolor ni rigidez</span>. La VSG subió de 18 a 38 mm/h. No hay infección ni signos de arteritis. ¿Qué haces?",
+ "options": [
+  "Subir la prednisona a 15 mg",
+  "Agregar metotrexato",
+  "Iniciar tocilizumab",
+  "Vigilar sin subir la dosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La elevación aislada de VSG o proteína C reactiva no basta para diagnosticar una recaída ni debe llevar a subir el corticoide.",
+ "pearl": "La recaída requiere que vuelvan los síntomas. Casi siempre hay reactantes altos.",
+ "trap": "Tratar el resultado de laboratorio y no al paciente.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, Recaídas",
+   "texto": "An isolated elevation of ESR or CRP level is in- sufficient to diagnose a relapse"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la toxicidad sin una recaída clínica.",
+  "No: se reserva para recaídas o alto riesgo de toxicidad.",
+  "No: se reserva para recaídas o alto riesgo de toxicidad.",
+  "Correcta: sin síntomas no hay recaída."
+ ]
+},
+{
+ "id": "mi-c742",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Polimialgia reumática: señal de otra enfermedad",
+ "difficulty": "dificil",
+ "src": "nejm_pmr26",
+ "vignette": "Mujer de 76 años con polimialgia reumática en tratamiento. Consulta por <span class='hy'>dolor al masticar y pérdida breve de visión en un ojo</span>. ¿Qué enfermedad debes descartar de inmediato?",
+ "options": [
+  "Arteritis de células gigantes",
+  "Neuralgia del trigémino",
+  "Glaucoma agudo de ángulo cerrado",
+  "Artritis reumatoide de inicio tardío"
+ ],
+ "correct": 0,
+ "whyCorrect": "La claudicación mandibular y la amaurosis fugaz son típicas de esta arteritis, que puede causar ceguera. El tratamiento no se retrasa.",
+ "pearl": "Entre 3 y 10% de quienes reciben diagnóstico de polimialgia terminan con diagnóstico de arteritis.",
+ "trap": "Atribuir los síntomas a una recaída de la polimialgia.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, polimialgia reumática, tabla 1",
+   "texto": "New-onset headache, jaw claudication, and visual symptoms (e.g., amaurosis fugax)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: amenaza la visión y se asocia a polimialgia.",
+  "No: causa dolor eléctrico breve, sin pérdida visual.",
+  "No: causa ojo rojo y dolor intenso.",
+  "No: afecta articulaciones pequeñas y no la visión."
+ ]
+},
+{
+ "id": "mi-c743",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: microcarcinoma papilar",
+ "difficulty": "dificil",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 58 años con carcinoma papilar de tiroides de <span class='hy'>7 mm, confinado a la glándula, lejos de la tráquea</span> y sin ganglios sospechosos. Prefiere evitar cirugía y puede asistir a controles. ¿Qué opción es válida?",
+ "options": [
+  "Vigilancia activa con ecografía cada 6 a 12 meses",
+  "Tiroidectomía total seguida de yodo radiactivo en dosis alta",
+  "Yodo radiactivo sin cirugía",
+  "Radioterapia externa del cuello en 6 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La vigilancia activa es una alternativa a la cirugía inmediata en carcinomas papilares de 1 cm o menos bien seleccionados.",
+ "pearl": "Si el tumor crece y se opera después, el resultado es igual de bueno que con cirugía inicial.",
+ "trap": "Creer que toda citología maligna obliga a operar de inmediato.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Vigilancia activa",
+   "texto": "cytologically confirmed papillary thyroid cancer nodules with a maximum dimension of 1 cm or less"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple los criterios y la paciente la prefiere.",
+  "No: es un tratamiento excesivo para este riesgo.",
+  "No: requiere retirar antes la glándula.",
+  "No: se reserva para enfermedad avanzada no resecable."
+ ]
+},
+{
+ "id": "mi-c744",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: meta de TSH",
+ "difficulty": "avanzada",
+ "src": "nejm_tiroides26",
+ "vignette": "Hombre de 50 años, 2 años después de tiroidectomía por cáncer papilar de riesgo bajo. Tiene <span class='hy'>respuesta excelente, sin evidencia de enfermedad</span>. Toma levotiroxina. ¿Qué meta de TSH eliges?",
+ "options": [
+  "TSH menor de 0,1 mUI/l",
+  "TSH entre 0,1 y 0,4 mUI/l",
+  "TSH dentro del rango normal",
+  "TSH entre 8 y 10 mUI/l"
+ ],
+ "correct": 2,
+ "whyCorrect": "En riesgo bajo o intermedio sin enfermedad persistente, la meta es una TSH dentro del rango normal.",
+ "pearl": "La supresión prolongada se asocia a fibrilación auricular y osteoporosis.",
+ "trap": "Suprimir la TSH de por vida a todos los pacientes.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Manejo adaptado al riesgo",
+   "texto": "current guidelines recommend a thyrotropin level within the normal reference range as a goal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de arritmia y pérdida ósea.",
+  "No: una TSH baja se reserva para enfermedad persistente.",
+  "Correcta: no hay enfermedad que justifique suprimirla.",
+  "No: indica hipotiroidismo."
+ ]
+},
+{
+ "id": "mi-c745",
+ "tipo": "datos",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: comportamiento del tipo folicular",
+ "difficulty": "avanzada",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 61 años con <span class='hy'>carcinoma folicular de tiroides con invasión vascular</span>. ¿Cómo suele diseminarse este tumor?",
+ "options": [
+  "Por ganglios del cuello, visibles en ecografía",
+  "Por vía sanguínea, a sitios distantes",
+  "Por extensión directa a la piel del cuello",
+  "Por siembra en la pleura y el peritoneo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El carcinoma folicular tiende a dar metástasis a distancia por invasión de los vasos. La ecografía de cuello no las detecta.",
+ "pearl": "El carcinoma papilar, en cambio, se disemina con más frecuencia a los ganglios del cuello.",
+ "trap": "Dar por descartada la diseminación con una ecografía de cuello normal.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Vigilancia activa",
+   "texto": "have a propensity for dis- tant metastasis through angioinvasion, which cannot be detected on ultrasonography"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el patrón del carcinoma papilar.",
+  "Correcta: se explica por la invasión de los vasos.",
+  "No: es un patrón raro de tumores muy agresivos.",
+  "No: no es el patrón de este tumor."
+ ]
+},
+{
+ "id": "mi-c746",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Cáncer diferenciado de tiroides: extensión de la cirugía",
+ "difficulty": "dificil",
+ "src": "nejm_tiroides26",
+ "vignette": "Mujer de 34 años con carcinoma papilar de <span class='hy'>1,8 cm en el lóbulo derecho</span>. No hay extensión fuera de la glándula ni ganglios afectados. El lóbulo izquierdo es normal. ¿Qué tratamiento definitivo es suficiente?",
+ "options": [
+  "Tiroidectomía total con vaciamiento central",
+  "Lobectomía derecha",
+  "Lobectomía derecha y yodo radiactivo",
+  "Quimioterapia sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La lobectomía puede ser el tratamiento inicial definitivo del cáncer de tiroides de riesgo bajo.",
+ "pearl": "Evita el hipoparatiroidismo permanente y reduce la necesidad de levotiroxina.",
+ "trap": "Hacer tiroidectomía total a todos los pacientes con cáncer papilar.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, cáncer diferenciado de tiroides, Opciones menos invasivas",
+   "texto": "thyroid lobectomy can be considered to be a definitive initial therapeutic option for low- risk papillary"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrega riesgos sin beneficio en este caso.",
+  "Correcta: es suficiente en riesgo bajo.",
+  "No: el yodo no actúa bien si queda tejido tiroideo sano.",
+  "No: se reserva para enfermedad avanzada."
+ ]
+},
+{
+ "id": "mi-c747",
+ "tipo": "conducta",
+ "topic": "Cardiología · Disección aórtica tipo B: manejo inicial sin complicaciones",
+ "difficulty": "residencia",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 69 años con dolor torácico y dorsal intenso. PA 188/104 mmHg y FC 98. La angiotomografía muestra <span class='hy'>disección que empieza después de la subclavia izquierda, sin rotura ni isquemia de órganos</span>. ¿Qué haces primero?",
+ "options": [
+  "Cirugía abierta urgente",
+  "Endoprótesis torácica en las primeras 24 horas del ingreso",
+  "Betabloqueador intravenoso y analgesia en cuidado intensivo",
+  "Hidralazina intravenosa sola y control en sala general"
+ ],
+ "correct": 2,
+ "whyCorrect": "La disección tipo B sin complicaciones se trata con control de la presión y la frecuencia. El betabloqueador intravenoso es la primera línea.",
+ "pearl": "Las metas son presión sistólica de 100 a 120 mmHg y frecuencia de 60 a 80 por minuto.",
+ "trap": "Llevar a cirugía toda disección, como si fuera tipo A.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, Conclusiones",
+   "texto": "strict control of blood pressure and heart rate with antihypertensive therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para complicaciones sin opción endovascular.",
+  "No: tan temprano aumenta el riesgo de disección retrógrada.",
+  "Correcta: controla presión, frecuencia y dolor.",
+  "No: sola causa taquicardia y aumenta la tensión en la pared."
+ ]
+},
+{
+ "id": "mi-c748",
+ "tipo": "conducta",
+ "topic": "Cardiología · Disección aórtica tipo B: dolor abdominal nuevo",
+ "difficulty": "dificil",
+ "src": "nejm_diseccionb25",
+ "vignette": "Mujer de 71 años con disección tipo B en tratamiento médico. Al día 2 tiene <span class='hy'>dolor abdominal intenso y lactato en aumento</span>. La angiotomografía muestra la arteria mesentérica superior comprimida por la disección. ¿Qué tratamiento eliges?",
+ "options": [
+  "Reparación endovascular torácica",
+  "Bajar la presión sistólica a menos de 90 mmHg",
+  "Anticoagulación con heparina y observación",
+  "Laparotomía sin intervenir la aorta"
+ ],
+ "correct": 0,
+ "whyCorrect": "La isquemia de órganos o la rotura definen la disección complicada. El tratamiento de elección es la reparación endovascular.",
+ "pearl": "El riñón es el órgano que más se afecta, pero puede comprometer médula, intestino y piernas.",
+ "trap": "Continuar solo con tratamiento médico cuando aparece isquemia.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 2",
+   "texto": "who have rupture or malperfusion are generally treated with thoracic endovascular aortic repair (TEVAR)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cierra la entrada y restablece el flujo.",
+  "No: empeora la isquemia.",
+  "No: no corrige la obstrucción y aumenta el sangrado.",
+  "No: no corrige la causa de la isquemia."
+ ]
+},
+{
+ "id": "mi-c749",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Disección aórtica tipo B: clasificación por sitio",
+ "difficulty": "residencia",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 66 años con disección que <span class='hy'>compromete el arco aórtico y la aorta descendente. La aorta ascendente está sana</span>. ¿Cómo se clasifica y se trata?",
+ "options": [
+  "Stanford A, con cirugía abierta urgente",
+  "Stanford B, con control de presión",
+  "DeBakey I, con cirugía urgente",
+  "DeBakey II, con endoprótesis"
+ ],
+ "correct": 1,
+ "whyCorrect": "Lo que define el tipo A es el compromiso de la aorta ascendente. Si solo afecta el arco y la descendente, se clasifica y trata como tipo B.",
+ "pearl": "El límite de la aorta ascendente es el origen de la arteria innominada.",
+ "trap": "Llamar tipo A a toda disección que toca el arco.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 1",
+   "texto": "If the aortic arch is involved but not the ascending aorta, the dissection is classified as type B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la aorta ascendente está sana.",
+  "Correcta: no hay compromiso de la aorta ascendente.",
+  "No: la tipo I nace en la aorta ascendente.",
+  "No: la tipo II se limita a la aorta ascendente."
+ ]
+},
+{
+ "id": "mi-c750",
+ "tipo": "datos",
+ "topic": "Cardiología · Disección aórtica tipo B: umbral de reparación en el seguimiento",
+ "difficulty": "avanzada",
+ "src": "nejm_diseccionb25",
+ "vignette": "Hombre de 64 años con disección tipo B tratada con medicamentos hace 2 años. Está asintomático. ¿Desde qué <span class='hy'>diámetro aórtico total</span> se recomienda intervenir en el seguimiento?",
+ "options": [
+  "35 mm",
+  "45 mm",
+  "55 mm",
+  "70 mm"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda intervenir si el diámetro llega a 55 mm o si crece 5 mm en 6 meses o 10 mm en 1 año.",
+ "pearl": "Las imágenes se repiten a 1, 6 y 12 meses y luego cada año, de por vida.",
+ "trap": "Suspender las imágenes cuando el paciente lleva años estable.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, disección aórtica tipo B, figura 2",
+   "texto": "Aortic diameter ≥55 mm Increase in aortic diameter"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está cerca de lo normal en la aorta torácica.",
+  "No: requiere seguimiento, no reparación.",
+  "Correcta: es el umbral recomendado.",
+  "No: esperar tanto aumenta el riesgo de rotura."
+ ]
+},
+{
+ "id": "mi-c751",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: ptosis con midriasis",
+ "difficulty": "dificil",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 52 años con párpado derecho caído y visión doble desde ayer. Le dijeron que era miastenia ocular. El ojo derecho está desviado hacia afuera y su <span class='hy'>pupila mide 7 mm y no reacciona a la luz</span>. No tiene debilidad en las extremidades. ¿Qué conducta es la más adecuada?",
+ "options": [
+  "Iniciar piridostigmina y citar a control en un mes",
+  "Hacer la prueba del hielo y tratar si el párpado mejora",
+  "Pedir una angiotomografía cerebral urgente",
+  "Pedir anticuerpos contra el receptor de acetilcolina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La miastenia no afecta la pupila. Ptosis, oftalmoplejía y midriasis de un solo lado obligan a buscar compresión del tercer par, por ejemplo por un aneurisma.",
+ "pearl": "En la miastenia, la ptosis y la diplopía cambian durante el día y la pupila reacciona normal.",
+ "trap": "Atribuir la ptosis y la diplopía a miastenia sin examinar las pupilas.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Regla pupilar",
+   "texto": "La presencia de midriasis obliga a considerar diagnósticos alternativos, como lesiones compresivas o aneurismas intracraneales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de una causa peligrosa.",
+  "No: orienta a miastenia, que no explica la midriasis.",
+  "Correcta: busca un aneurisma u otra lesión que comprima el nervio.",
+  "No: el resultado tarda y no explica la pupila."
+ ]
+},
+{
+ "id": "mi-c752",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: imagen obligatoria",
+ "difficulty": "residencia",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 33 años con miastenia gravis generalizada y <span class='hy'>anticuerpos contra el receptor de acetilcolina positivos</span>. ¿Qué estudio debes pedir?",
+ "options": [
+  "Resonancia cerebral con contraste",
+  "Tomografía de tórax",
+  "Punción lumbar",
+  "Biopsia muscular"
+ ],
+ "correct": 1,
+ "whyCorrect": "La tomografía de tórax busca un timoma. Es obligatoria en miastenia con estos anticuerpos y también en la seronegativa.",
+ "pearl": "La timectomía también se recomienda sin timoma si es generalizada, con estos anticuerpos y de inicio antes de los 50 años.",
+ "trap": "Conformarse con una radiografía de tórax normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Imagen",
+   "texto": "La tomografía computarizada de tórax es obligatoria para descartar timoma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no estudia el timo.",
+  "Correcta: descarta timoma.",
+  "No: no aporta con el diagnóstico confirmado.",
+  "No: no es necesaria para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c753",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: crisis y corticoide",
+ "difficulty": "avanzada",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 48 años con miastenia y neumonía. Tiene voz nasal, no maneja las secreciones y su capacidad vital cae. <span class='hy'>Aún no está intubada</span>. ¿Qué conducta es correcta?",
+ "options": [
+  "Asegurar la vía aérea e iniciar inmunoglobulina",
+  "Metilprednisolona 1 g intravenoso y observar en sala",
+  "Duplicar la piridostigmina y dar de alta",
+  "Iniciar azatioprina y controlar en 1 semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es una crisis miasténica. Se protege la vía aérea y se usa inmunoglobulina o plasmaféresis, que tienen eficacia similar.",
+ "pearl": "La infección es el precipitante más frecuente. El antibiótico no debe ser macrólido, quinolona ni aminoglucósido.",
+ "trap": "Dar corticoide en dosis alta sin vía aérea asegurada: puede empeorar la debilidad en los primeros 5 a 7 días.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Crisis miasténica",
+   "texto": "No deben iniciarse dosis altas de corticosteroides intravenosos en un paciente en crisis sin vía aérea asegurada"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: protege la respiración y trata la crisis.",
+  "No: puede empeorar la debilidad y la respiración.",
+  "No: aumenta las secreciones y no trata la crisis.",
+  "No: tarda meses en hacer efecto."
+ ]
+},
+{
+ "id": "mi-c754",
+ "tipo": "conducta",
+ "topic": "Neurología · Miastenia gravis: anticuerpos anti-MuSK",
+ "difficulty": "avanzada",
+ "src": "udea_neuro26",
+ "vignette": "Mujer de 29 años con miastenia generalizada, debilidad para tragar y atrofia facial. Tiene <span class='hy'>anticuerpos anti-MuSK</span>. Mejora poco con piridostigmina y prednisona. ¿Qué tratamiento temprano prefieres?",
+ "options": [
+  "Timectomía",
+  "Eculizumab",
+  "Dosis más altas de piridostigmina",
+  "Rituximab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El rituximab es la terapia de elección temprana en la miastenia con anticuerpos anti-MuSK.",
+ "pearl": "Son anticuerpos IgG4 que no activan el complemento. Por eso bloquearlo no ayuda.",
+ "trap": "Tratarla igual que la miastenia con anticuerpos contra el receptor de acetilcolina.",
+ "cita": [
+  {
+   "donde": "Memorias de Neurología UdeA 2026, capítulo 15, Inmunosupresión",
+   "texto": "Terapia de elección temprana en pacientes con MG anti-MuSK positiva"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda con anticuerpos contra el receptor.",
+  "No: actúa sobre el complemento, que aquí no participa.",
+  "No: la respuesta a este fármaco es limitada en este grupo.",
+  "Correcta: es la opción preferida en este subtipo."
+ ]
+},
+{
+ "id": "mi-c755",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Cirrosis: primer examen en hígado graso",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 52 años con diabetes tipo 2 e hígado graso en la ecografía. No tiene ictericia ni ascitis. <span class='hy'>Quieres saber su riesgo de fibrosis avanzada</span>. ¿Qué haces primero?",
+ "options": [
+  "Biopsia hepática percutánea",
+  "Calcular el índice FIB-4",
+  "Medir la presión portal por cateterismo",
+  "Tomografía de abdomen con contraste"
+ ],
+ "correct": 1,
+ "whyCorrect": "El FIB-4 usa edad, AST, ALT y plaquetas. Si está elevado, sigue la elastografía.",
+ "pearl": "Un FIB-4 menor de 1,3 hace poco probable la fibrosis avanzada. En mayores de 65 años el límite es 2,0.",
+ "trap": "Pedir biopsia a todo paciente con sospecha de cirrosis.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, figura 2",
+   "texto": "Determine Fibrosis-4 Index (FIB-4) score"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se deja para casos dudosos o sin causa clara.",
+  "Correcta: es un cálculo simple para separar el riesgo.",
+  "No: es invasivo y se hace en centros especializados.",
+  "No: no mide la fibrosis."
+ ]
+},
+{
+ "id": "mi-c756",
+ "tipo": "datos",
+ "topic": "Hepatología · Cirrosis: elastografía e interpretación",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 60 años con hepatitis C. El FIB-4 es de 3,1. Se le hace elastografía transitoria. ¿Desde qué <span class='hy'>rigidez hepática</span> se puede confirmar la cirrosis en la mayoría de los casos?",
+ "options": [
+  "5 kPa",
+  "8 kPa",
+  "15 kPa",
+  "40 kPa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una rigidez de 15 kPa o más suele confirmar cirrosis.",
+ "pearl": "La inflamación hepática intensa y la congestión por falla cardíaca pueden dar un valor alto falso.",
+ "trap": "Confundir el corte de la elastografía transitoria con el de la resonancia, que es más bajo.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, resumen",
+   "texto": "can typically confirm cirrhosis at levels of 15 kPa or greater"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un valor normal en esta técnica.",
+  "No: puede indicar algo de fibrosis, pero no confirma cirrosis.",
+  "Correcta: es el umbral de confirmación.",
+  "No: es un valor muy superior al umbral."
+ ]
+},
+{
+ "id": "mi-c757",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: cuándo evitar la endoscopia",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 55 años con cirrosis compensada. La elastografía transitoria muestra <span class='hy'>16 kPa y las plaquetas son de 190.000/μl</span>. ¿Qué haces con la endoscopia para buscar várices?",
+ "options": [
+  "Hacerla en las próximas 24 horas",
+  "Hacerla ahora y repetirla cada 6 meses",
+  "Ligar várices de forma preventiva",
+  "Aplazarla y seguir sin endoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con rigidez menor de 20 kPa y plaquetas mayores de 150.000/μl, el riesgo de várices grandes es muy bajo.",
+ "pearl": "Con 25 kPa o más, la hipertensión portal es probable y se considera un betabloqueador no selectivo.",
+ "trap": "Hacer endoscopia a todos sin mirar plaquetas y rigidez.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Hipertensión portal",
+   "texto": "platelet count greater than 150 × 109/L provided a negative likelihood ratio of 0.09"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese plazo es para el sangrado agudo.",
+  "No: es una frecuencia excesiva.",
+  "No: no se ligan várices sin haberlas visto.",
+  "Correcta: ambos valores indican riesgo muy bajo."
+ ]
+},
+{
+ "id": "mi-c758",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: várices grandes sin sangrado",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 58 años con cirrosis. La endoscopia muestra <span class='hy'>várices esofágicas grandes que no han sangrado</span>. PA 124/76 mmHg y FC 78. No tiene asma. ¿Qué fármaco prefieres para prevenir el sangrado?",
+ "options": [
+  "Metoprolol",
+  "Carvedilol",
+  "Octreotida subcutánea",
+  "Omeprazol"
+ ],
+ "correct": 1,
+ "whyCorrect": "El carvedilol es el betabloqueador preferido. También reduce la resistencia dentro del hígado por su efecto alfa.",
+ "pearl": "La dosis óptima es 12,5 mg al día. El propranolol es la alternativa.",
+ "trap": "Usar un betabloqueador cardioselectivo, que no reduce bien el flujo esplácnico.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Várices",
+   "texto": "If large varices are encountered oncarvedilol (optimally dosed at 12.5 mg daily) is pre-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es selectivo y no baja bien la presión portal.",
+  "Correcta: es el preferido con várices grandes.",
+  "No: se usa por vía intravenosa en el sangrado activo.",
+  "No: no reduce la presión portal."
+ ]
+},
+{
+ "id": "mi-c759",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: ascitis de inicio reciente",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 61 años con cirrosis por alcohol y ascitis moderada nueva. Creatinina de 0,8 mg/dl, sodio de 137 y potasio de 4,1 mmol/l. <span class='hy'>La paracentesis descarta infección</span>. ¿Qué diuréticos inicias?",
+ "options": [
+  "Espironolactona y furosemida",
+  "Furosemida sola en dosis alta",
+  "Hidroclorotiazida sola",
+  "Acetazolamida y furosemida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La combinación de antagonista de aldosterona y diurético de asa resolvió la ascitis en más pacientes que el inicio secuencial, con menos hiperpotasemia.",
+ "pearl": "Se recomienda limitar el sodio a menos de 2 g al día, sin descuidar las calorías y la proteína.",
+ "trap": "Empezar solo con furosemida, como en la falla cardíaca.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, resumen",
+   "texto": "combination aldosterone antagonist and loop diuretics were more likely to resolve ascites"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es más eficaz y equilibra el potasio.",
+  "No: no actúa sobre la aldosterona, que está elevada.",
+  "No: no es un tratamiento de la ascitis.",
+  "No: no es la combinación recomendada."
+ ]
+},
+{
+ "id": "mi-c760",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: ascitis que obliga a paracentesis repetidas",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 56 años con cirrosis, sin encefalopatía. Necesita <span class='hy'>paracentesis cada 10 días a pesar de diuréticos en dosis óptimas</span>. La función cardíaca es normal. ¿Qué paso sigue?",
+ "options": [
+  "Duplicar la furosemida",
+  "Restringir líquidos a 500 ml al día",
+  "Remitir para evaluar una derivación TIPS",
+  "Antibiótico profiláctico y control en 6 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las paracentesis repetidas, a pesar de ajustar los diuréticos, deben llevar a evaluar una derivación portosistémica (TIPS).",
+ "pearl": "La TIPS reduce la recurrencia de la ascitis y la mortalidad a 2 años, pero aumenta la encefalopatía.",
+ "trap": "Seguir subiendo el diurético hasta causar daño renal.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Ascitis",
+   "texto": "should prompt referral for"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya recibe dosis óptimas y puede dañar el riñón.",
+  "No: la restricción se reserva para sodio menor de 125 mmol/l.",
+  "Correcta: reduce la ascitis recurrente.",
+  "No: no resuelve la ascitis refractaria."
+ ]
+},
+{
+ "id": "mi-c761",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: albúmina en peritonitis espontánea",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 63 años con cirrosis y peritonitis bacteriana espontánea adquirida en la comunidad. Ya inició ceftriaxona. ¿Qué <span class='hy'>tratamiento adicional reduce el daño renal y la mortalidad</span>?",
+ "options": [
+  "Furosemida intravenosa",
+  "Albúmina intravenosa",
+  "Dopamina en dosis baja",
+  "Solución salina hipertónica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se administra albúmina 1,5 g/kg el primer día. Redujo el daño renal y la mortalidad a 3 meses.",
+ "pearl": "Se vigila la aparición de edema pulmonar durante la infusión.",
+ "trap": "Dar solo el antibiótico y olvidar la protección renal.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 2",
+   "texto": "reduces 3-mo mortality in RCT of 126 patients from 41% to 22%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la función renal.",
+  "Correcta: reduce el daño renal y la mortalidad.",
+  "No: no ha demostrado proteger el riñón.",
+  "No: no tiene utilidad en este cuadro."
+ ]
+},
+{
+ "id": "mi-c762",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: recurrencia de encefalopatía",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 66 años con cirrosis. Ingresa por segundo episodio de encefalopatía. <span class='hy'>Toma lactulosa y hace 3 deposiciones blandas al día</span>. No hay infección, sangrado ni estreñimiento. ¿Qué agregas para prevenir otro episodio?",
+ "options": [
+  "Rifaximina",
+  "Dieta sin proteínas",
+  "Neomicina intravenosa",
+  "Lorazepam en la noche"
+ ],
+ "correct": 0,
+ "whyCorrect": "La rifaximina 550 mg cada 12 horas, sumada a lactulosa, redujo las hospitalizaciones por encefalopatía.",
+ "pearl": "La meta de la lactulosa es de 2 a 3 deposiciones blandas al día.",
+ "trap": "Restringir la proteína: el paciente necesita cerca de 1,25 g/kg al día.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 2",
+   "texto": "rifaximin reduced hospitalization for HE to 13.6% vs 22.6% with placebo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce los reingresos cuando la lactulosa no basta.",
+  "No: empeora la pérdida de músculo y el pronóstico.",
+  "No: es tóxica para el riñón y el oído.",
+  "No: los sedantes pueden precipitar encefalopatía."
+ ]
+},
+{
+ "id": "mi-c763",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: tamización de cáncer",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 59 años con cirrosis compensada por hepatitis C <span class='hy'>curada hace 2 años</span>. Pregunta si debe seguir en control por riesgo de cáncer de hígado. ¿Qué recomiendas?",
+ "options": [
+  "Suspender los controles",
+  "Tomografía de abdomen con contraste cada 5 años",
+  "Ecografía y alfafetoproteína cada 6 meses",
+  "Biopsia hepática anual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda persona con cirrosis requiere ecografía y alfafetoproteína cada 6 meses, sin importar la causa.",
+ "pearl": "Una masa mayor de 1 cm o alfafetoproteína mayor de 20 ng/ml requiere imagen con contraste en varias fases.",
+ "trap": "Suspender la tamización porque el virus ya se eliminó.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Tamización",
+   "texto": "biannual abdominal ultra- sound and serum α-fetoprotein is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo persiste mientras haya cirrosis.",
+  "No: es un intervalo muy largo.",
+  "Correcta: permite detectar tumores tempranos.",
+  "No: es invasiva y no sirve para tamización."
+ ]
+},
+{
+ "id": "mi-c764",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: hemocromatosis y meta de ferritina",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 50 años con cirrosis y <span class='hy'>dos copias de la variante C282Y del gen HFE</span>. La ferritina es de 1.900 μg/l y la hemoglobina de 15 g/dl. ¿Cuál es el tratamiento de primera línea?",
+ "options": [
+  "Ácido ursodesoxicólico",
+  "Prednisona y azatioprina",
+  "Penicilamina",
+  "Flebotomías periódicas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hemocromatosis se trata con flebotomías hasta una ferritina de 50 a 100 μg/l.",
+ "pearl": "Es una enfermedad autosómica recesiva. El tratamiento se asocia a mejor supervivencia.",
+ "trap": "Tratar solo las complicaciones de la cirrosis y no su causa.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 3",
+   "texto": "Iron depletion (phlebotomy) with a goal of 50-100 μg/L of ferritin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el tratamiento de la colangitis biliar primaria.",
+  "No: es el tratamiento de la hepatitis autoinmune.",
+  "No: es un quelante de cobre, útil en enfermedad de Wilson.",
+  "Correcta: retira el hierro acumulado."
+ ]
+},
+{
+ "id": "mi-c765",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: ajuste inicial del ventilador",
+ "difficulty": "residencia",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 45 años intubada por neumonía grave con SDRA. <span class='hy'>Pesa 92 kg y su peso predicho por talla es de 55 kg</span>. ¿Qué volumen corriente programas?",
+ "options": [
+  "220 ml",
+  "330 ml",
+  "550 ml",
+  "660 ml"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se usan 6 ml por kg de peso predicho: 6 × 55 = 330 ml. La presión meseta no debe pasar de 30 cm de agua.",
+ "pearl": "Esta estrategia redujo la mortalidad en 9 puntos porcentuales frente a 12 ml/kg.",
+ "trap": "Calcular con el peso real, lo que daría cerca de 550 ml.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Ventilación protectora",
+   "texto": "Ventilation with a tidal volume of 6 ml per kilogram of predicted body weight"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: equivale a 4 ml/kg, por debajo de la meta inicial.",
+  "Correcta: son 6 ml/kg de peso predicho.",
+  "No: resulta de usar el peso real.",
+  "No: equivale a 12 ml/kg y aumenta la mortalidad."
+ ]
+},
+{
+ "id": "mi-c766",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: hipoxemia que persiste",
+ "difficulty": "dificil",
+ "src": "nejm_sdra26",
+ "vignette": "Hombre de 50 años con SDRA, intubado con volumen corriente de 6 ml/kg y PEEP de 12. <span class='hy'>La PaO2/FiO2 es de 110 mmHg</span>. La presión arterial es estable. ¿Qué medida reduce la mortalidad?",
+ "options": [
+  "Óxido nítrico inhalado",
+  "Ventilación oscilatoria de alta frecuencia por 48 horas",
+  "Posición prona durante 16 horas o más al día",
+  "Subir el volumen corriente a 10 ml/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La posición prona temprana y prolongada redujo la mortalidad con PaO2/FiO2 menor de 150 mmHg.",
+ "pearl": "Distribuye mejor la ventilación y reduce la lesión causada por el ventilador.",
+ "trap": "Dejar la posición prona como último recurso.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Posición prona",
+   "texto": "prolonged prone-positioning sessions (≥16 hours per day) significantly reduced mortality"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para hipoxemia que amenaza la vida.",
+  "No: se debe evitar en estos pacientes.",
+  "Correcta: reduce la mortalidad en este rango.",
+  "No: aumenta la lesión pulmonar."
+ ]
+},
+{
+ "id": "mi-c767",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: líquidos después del choque",
+ "difficulty": "avanzada",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 62 años con SDRA por sepsis. <span class='hy'>Lleva 24 horas sin vasopresor</span>, con lactato normal y buena diuresis. El balance acumulado es de +6 litros. ¿Qué estrategia de líquidos sigues?",
+ "options": [
+  "Mantener 125 ml/h de cristaloide",
+  "Bolo de 30 ml/kg por la hipoxemia",
+  "Albúmina diaria sin diurético",
+  "Balance neutro o negativo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando el choque se resuelve, un balance neutro o negativo aumenta los días sin ventilador y acorta la estancia en cuidado intensivo.",
+ "pearl": "No redujo de forma significativa la mortalidad a 60 días, pero tampoco aumentó la falla renal.",
+ "trap": "Seguir con líquidos de mantenimiento por costumbre.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, figura 3",
+   "texto": "Neutral-to-negative fluid balance when shock resolved"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el edema pulmonar.",
+  "No: ese bolo es para la reanimación inicial de la sepsis.",
+  "No: aporta más volumen sin retirar el exceso.",
+  "Correcta: reduce el edema y el tiempo de ventilador."
+ ]
+},
+{
+ "id": "mi-c768",
+ "tipo": "diagnostico",
+ "topic": "Neumología · SDRA: descartar la causa cardíaca",
+ "difficulty": "dificil",
+ "src": "nejm_sdra26",
+ "vignette": "Hombre de 67 años con neumonía, hipoxemia aguda y opacidades bilaterales. <span class='hy'>Tiene antecedente de infarto y edema de piernas</span>. Antes de confirmar SDRA, ¿qué examen pides?",
+ "options": [
+  "Ecocardiograma",
+  "Biopsia pulmonar por toracoscopia",
+  "Espirometría con broncodilatador",
+  "Gammagrafía de ventilación y perfusión"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ecocardiograma busca una falla cardíaca que explique el edema pulmonar. Se recomienda en la mayoría de los casos.",
+ "pearl": "El edema cardíaco puede coexistir con SDRA, pero no debe ser la causa principal de la hipoxemia.",
+ "trap": "Diagnosticar SDRA solo por la radiografía.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Diagnóstico",
+   "texto": "Echocardiography should be under- taken in most cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evalúa si la causa es cardíaca.",
+  "No: tiene alto riesgo y casi no se usa.",
+  "No: no es útil en el paciente con hipoxemia aguda.",
+  "No: evalúa embolia, no la función cardíaca."
+ ]
+},
+{
+ "id": "mi-c769",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: hipoxemia refractaria",
+ "difficulty": "avanzada",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 34 años con SDRA por influenza. Está con ventilación protectora, relajante muscular y posición prona. <span class='hy'>La PaO2/FiO2 sigue en 55 mmHg y el pH es 7,18 por hipercapnia</span>. ¿Qué haces?",
+ "options": [
+  "Maniobras de reclutamiento con presión alta sostenida",
+  "Remitir para oxigenación extracorpórea venovenosa",
+  "Oxigenación extracorpórea venoarterial profiláctica",
+  "Extubar y usar ventilación no invasiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "La oxigenación extracorpórea venovenosa se reserva para hipoxemia refractaria o acidosis respiratoria grave a pesar del manejo óptimo.",
+ "pearl": "Debe hacerse en un centro con experiencia y recursos.",
+ "trap": "Remitir muy tarde, cuando ya hay falla de varios órganos.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Oxigenación extracorpórea",
+   "texto": "Venovenous ECMO is reserved for patients with refractory hypoxemia or severe respiratory acido- sis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se deben evitar en estos pacientes.",
+  "Correcta: ya falló el manejo convencional óptimo.",
+  "No: esa modalidad es para falla cardíaca.",
+  "No: es peligroso con hipoxemia tan grave."
+ ]
+},
+{
+ "id": "mi-c770",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Linfoma de Hodgkin: dolor con el alcohol",
+ "difficulty": "avanzada",
+ "src": "jama_hodgkin26",
+ "vignette": "Hombre de 29 años con prurito generalizado sin brote desde hace 4 meses. Tiene ganglios cervicales firmes, no dolorosos, que <span class='hy'>le duelen a los pocos minutos de tomar cerveza</span>. ¿Qué diagnóstico sugiere más este dato?",
+ "options": [
+  "Mononucleosis infecciosa",
+  "Linfoma de Hodgkin",
+  "Tuberculosis ganglionar",
+  "Sarcoidosis"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor en los ganglios después de tomar alcohol ocurre en menos de 10% de los casos, pero es muy específico del linfoma de Hodgkin.",
+ "pearl": "El prurito generalizado puede aparecer meses antes del diagnóstico.",
+ "trap": "Tratar el prurito como dermatitis y no palpar los ganglios.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, Presentación clínica",
+   "texto": "this phenomenon of alcohol-associated pain is highly specific for cHL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa ganglios dolorosos, fiebre y faringitis aguda.",
+  "Correcta: el dolor con alcohol es muy específico.",
+  "No: no se asocia a dolor con el alcohol.",
+  "No: causa ganglios, pero sin este síntoma."
+ ]
+},
+{
+ "id": "mi-c771",
+ "tipo": "datos",
+ "topic": "Hematología · Linfoma de Hodgkin: estadio por sitio de los ganglios",
+ "difficulty": "dificil",
+ "src": "jama_hodgkin26",
+ "vignette": "Mujer de 26 años con linfoma de Hodgkin clásico. La tomografía por emisión de positrones muestra <span class='hy'>ganglios cervicales, mediastinales e inguinales</span>. No hay compromiso de otros órganos. Tiene sudoración nocturna profusa. ¿Cuál es el estadio?",
+ "options": [
+  "II A",
+  "II B",
+  "III B",
+  "IV B"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hay ganglios a ambos lados del diafragma: estadio III. La letra B indica síntomas como fiebre, sudoración profusa o pérdida de más de 10% del peso.",
+ "pearl": "El estadio II se limita a un solo lado del diafragma.",
+ "trap": "Contar el número de ganglios y no mirar su relación con el diafragma.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, figura 1",
+   "texto": "Lymph node regions on both sides of the diaphragm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay compromiso a ambos lados y síntomas B.",
+  "No: hay compromiso a ambos lados del diafragma.",
+  "Correcta: ambos lados del diafragma y síntomas B.",
+  "No: requiere compromiso difuso de órganos no linfáticos."
+ ]
+},
+{
+ "id": "mi-c772",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma de Hodgkin: sospecha de recaída",
+ "difficulty": "avanzada",
+ "src": "jama_hodgkin26",
+ "vignette": "Hombre de 38 años en remisión de un linfoma de Hodgkin desde hace 14 meses. Tiene <span class='hy'>un ganglio supraclavicular nuevo de 2,5 cm que capta en la tomografía por emisión de positrones</span>. ¿Qué haces primero?",
+ "options": [
+  "Biopsia del ganglio",
+  "Quimioterapia de rescate",
+  "Trasplante autólogo de células madre",
+  "Radioterapia sobre el ganglio"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sospecha de recaída se confirma con biopsia antes de tratar.",
+ "pearl": "Si se confirma y el paciente es apto, sigue quimioterapia de rescate y trasplante autólogo.",
+ "trap": "Tratar solo por la imagen: la inflamación también puede captar.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, Recaída",
+   "texto": "should undergo a biopsy to confirm the ongoing presence of cHL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: confirma la recaída antes de un tratamiento intenso.",
+  "No: requiere confirmar antes la recaída.",
+  "No: sigue a la quimioterapia de rescate.",
+  "No: no se da sin confirmar el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c773",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Aldosteronismo primario: renina baja con antihipertensivos",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de 48 años con PA de 158/98 mmHg. Toma enalapril y clortalidona. Potasio 4,1 mEq/l, aldosterona 17 ng/dl y <span class='hy'>actividad de renina de 0,3 ng/ml/h</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Es un aldosteronismo secundario al diurético",
+  "Es probable un aldosteronismo primario",
+  "Es hipertensión esencial, porque el potasio es normal",
+  "No se puede interpretar mientras tome enalapril"
+ ],
+ "correct": 1,
+ "whyCorrect": "El enalapril y la clortalidona suben la renina. Si está baja a pesar de ellos, el aldosteronismo primario es probable.",
+ "pearl": "El potasio puede ser normal en el aldosteronismo primario.",
+ "trap": "Suspender los fármacos de rutina antes de la primera prueba.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, tabla",
+   "texto": "If renin is low despite these medications, patient likely has PA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en el secundario la renina está alta.",
+  "Correcta: la renina sigue suprimida pese a fármacos que la suben.",
+  "No: un potasio normal no lo descarta.",
+  "No: estos fármacos dan falsos negativos, y aquí la prueba es positiva."
+ ]
+},
+{
+ "id": "mi-c774",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: prueba con potasio bajo",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 44 años con hipertensión resistente. Potasio 2,8 mEq/l, renina suprimida y <span class='hy'>aldosterona de 8 ng/dl por inmunoensayo</span>. ¿Qué haces con el estudio de aldosteronismo primario?",
+ "options": [
+  "Descartarlo por la aldosterona menor de 10 ng/dl",
+  "Pasar directo a adrenalectomía",
+  "Pedir metanefrinas y cerrar el estudio",
+  "Corregir el potasio y repetir la prueba"
+ ],
+ "correct": 3,
+ "whyCorrect": "El potasio bajo inhibe la secreción de aldosterona y puede dar un falso negativo.",
+ "pearl": "El corte por inmunoensayo es una aldosterona de 10 ng/dl o más con la renina suprimida.",
+ "trap": "Descartar la enfermedad con una aldosterona medida durante hipopotasemia.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "a patient with hypokalemia may require repeat testing when normokalemic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el potasio bajo puede reducir la aldosterona.",
+  "No: falta confirmar el resultado y estudiar la lateralización.",
+  "No: estudian otra enfermedad y dejan esta duda abierta.",
+  "Correcta: la prueba se interpreta mejor con potasio normal."
+ ]
+},
+{
+ "id": "mi-c775",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: efecto del betabloqueador",
+ "difficulty": "avanzada",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de 51 años con hipertensión que toma solo metoprolol. Potasio 4,2 mEq/l, renina baja y <span class='hy'>aldosterona de 11 ng/dl por inmunoensayo</span>. Puede suspender el fármaco sin riesgo. ¿Qué haces?",
+ "options": [
+  "Suspender el metoprolol 2 semanas y repetir",
+  "Pedir muestreo de venas adrenales sin repetir",
+  "Iniciar espironolactona de por vida",
+  "Programar la adrenalectomía derecha"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los betabloqueadores bajan la renina y pueden dar un falso positivo. Se suspenden 2 semanas si es seguro.",
+ "pearl": "Con una aldosterona mayor de 15 ng/dl por inmunoensayo, es poco probable que el betabloqueador explique el resultado.",
+ "trap": "Creer que el betabloqueador sube la renina, como lo hacen los diuréticos.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, tabla",
+   "texto": "If renin is low, stop medication for 2 wk if safe to do so and retest"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: aclara si la renina baja se debe al fármaco.",
+  "No: se hace con una prueba claramente positiva.",
+  "No: se reserva para cuando no se puede suspender y la sospecha es alta.",
+  "No: no hay diagnóstico ni lateralización."
+ ]
+},
+{
+ "id": "mi-c776",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: tomografía normal",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 53 años con aldosteronismo primario y pruebas muy positivas. Quiere operarse si es posible. <span class='hy'>La tomografía muestra adrenales normales</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Descartar cirugía y dar solo tratamiento médico",
+  "Repetir la tomografía en 6 meses",
+  "Muestreo de venas adrenales",
+  "Adrenalectomía bilateral"
+ ],
+ "correct": 2,
+ "whyCorrect": "El muestreo define si la producción es de un solo lado. Se hace sin importar el resultado de la tomografía si se piensa en cirugía.",
+ "pearl": "La tomografía y el muestreo discrepan con frecuencia.",
+ "trap": "Creer que una tomografía normal descarta una causa unilateral.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "This should be undertaken regardless of CT findings"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber producción unilateral con imagen normal.",
+  "No: retrasa el estudio y no define el lado.",
+  "Correcta: define la lateralización antes de operar.",
+  "No: causa insuficiencia suprarrenal permanente."
+ ]
+},
+{
+ "id": "mi-c777",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: cirugía sin muestreo",
+ "difficulty": "avanzada",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de <span class='hy'>31 años</span> con PA de 170/104 mmHg, potasio de 2,7 mEq/l y pruebas de aldosteronismo muy positivas. La tomografía muestra un <span class='hy'>nódulo adrenal izquierdo de 1,8 cm</span>, de 4 unidades Hounsfield. La otra adrenal es normal. ¿Qué conducta es aceptable?",
+ "options": [
+  "Biopsia del nódulo antes de decidir la cirugía",
+  "Adrenalectomía izquierda sin muestreo venoso",
+  "Espironolactona y tomografía cada año",
+  "Muestreo venoso obligatorio antes de operar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de 35 años con lesión unilateral mayor de 1 cm y pruebas muy positivas, se puede operar sin muestreo.",
+ "pearl": "Una lesión mayor de 4 cm o con más de 10 unidades Hounsfield requiere valoración por endocrinología por riesgo de cáncer.",
+ "trap": "Exigir el muestreo a toda persona candidata a cirugía.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "without AVS for patients younger than 35 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la lesión no parece maligna y la biopsia no cambia la conducta.",
+  "Correcta: cumple edad, tamaño y pruebas muy positivas.",
+  "No: la cirugía da mejores resultados si la enfermedad es unilateral.",
+  "No: en este grupo se puede omitir."
+ ]
+},
+{
+ "id": "mi-c778",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: ginecomastia",
+ "difficulty": "residencia",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 57 años con aldosteronismo primario bilateral. Con espironolactona controló la presión y el potasio, pero <span class='hy'>desarrolló ginecomastia dolorosa</span>. ¿Qué cambio haces?",
+ "options": [
+  "Suspenderla y dejar solo amlodipino",
+  "Aumentar la dosis de espironolactona",
+  "Remitir para adrenalectomía bilateral",
+  "Cambiar a eplerenona dos veces al día"
+ ],
+ "correct": 3,
+ "whyCorrect": "La eplerenona bloquea el mismo receptor y tiene menos efectos hormonales. Es eficaz si se toma dos veces al día.",
+ "pearl": "Si no se tolera ningún bloqueador del receptor, se puede usar amilorida.",
+ "trap": "Dar la eplerenona una sola vez al día.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Manejo",
+   "texto": "Eplerenone has fewer adverse effects and is effective"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja de tratar el exceso de aldosterona.",
+  "No: el efecto depende de la dosis y empeoraría.",
+  "No: causa insuficiencia suprarrenal permanente.",
+  "Correcta: mantiene el bloqueo con menos efectos adversos."
+ ]
+},
+{
+ "id": "mi-c779",
+ "tipo": "conducta",
+ "topic": "Neurología · Aneurisma no roto: pequeño e incidental",
+ "difficulty": "dificil",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 58 años, fumadora e hipertensa. Una angiorresonancia por mareo muestra un <span class='hy'>aneurisma de 4 mm en la arteria cerebral media</span>, de forma regular. No tiene síntomas ni familiares afectados. ¿Qué conducta prefieres?",
+ "options": [
+  "Embolización con espirales esta semana",
+  "Clipaje quirúrgico programado",
+  "Dejar de fumar, controlar la PA y repetir la imagen",
+  "Dar de alta sin controles, por el tamaño pequeño del aneurisma"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los aneurismas menores de 7 mm sin síntomas tienen bajo riesgo de ruptura. Se controlan los factores de riesgo y se vigila su crecimiento.",
+ "pearl": "La imagen se repite cada 6 meses hasta que esté estable y luego cada año.",
+ "trap": "Tratar todo aneurisma pequeño por miedo a la ruptura.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Tratamiento conservador",
+   "texto": "incidental UIAs should be treated conservatively because of their low risk of rupture"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo del procedimiento supera el de ruptura.",
+  "No: tiene más déficits neurológicos y el riesgo de ruptura es bajo.",
+  "Correcta: es el manejo conservador recomendado.",
+  "No: el aneurisma puede crecer y necesita seguimiento."
+ ]
+},
+{
+ "id": "mi-c780",
+ "tipo": "datos",
+ "topic": "Neurología · Aneurisma no roto: escala PHASES",
+ "difficulty": "avanzada",
+ "src": "nejm_aneu25",
+ "vignette": "Hombre de 49 años con un aneurisma no roto de 6 mm. Calculas la escala PHASES para estimar el riesgo de ruptura. ¿Qué factor de riesgo conocido <span class='hy'>no incluye esta escala</span>?",
+ "options": [
+  "Hipertensión arterial",
+  "Tabaquismo",
+  "Edad",
+  "Hemorragia subaracnoidea previa"
+ ],
+ "correct": 1,
+ "whyCorrect": "PHASES usa población, hipertensión, edad, tamaño, hemorragia previa por otro aneurisma y localización. No incluye tabaquismo, historia familiar ni forma.",
+ "pearl": "Un puntaje de 12 o más indica un riesgo de ruptura de 17,8% a 5 años.",
+ "trap": "Confiar solo en el puntaje en una persona fumadora con historia familiar.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Evaluación del riesgo",
+   "texto": "the omission of known risk factors (e.g., smoking, familial history, and aneurysm shape)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la letra H de la escala.",
+  "Correcta: el tabaquismo no se tiene en cuenta.",
+  "No: suma un punto desde los 70 años.",
+  "No: suma un punto si fue por otro aneurisma."
+ ]
+},
+{
+ "id": "mi-c781",
+ "tipo": "datos",
+ "topic": "Neurología · Aneurisma no roto: clipaje o vía endovascular",
+ "difficulty": "avanzada",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 46 años con un aneurisma de 8 mm en la circulación anterior. Pregunta en qué se diferencian las dos opciones de tratamiento. ¿Qué <span class='hy'>ventaja mostró el clipaje</span> frente al manejo endovascular a un año?",
+ "options": [
+  "Menor estancia hospitalaria",
+  "Menos déficits neurológicos nuevos",
+  "Menor mortalidad operatoria",
+  "Menos fallas del tratamiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "El clipaje tuvo menos fallas (9% frente a 19%), pero más déficits neurológicos (22% frente a 12%) y más días de hospital.",
+ "pearl": "El clipaje suele preferirse en personas jóvenes con aneurismas menores de 10 mm en la circulación anterior.",
+ "trap": "Creer que el manejo endovascular es superior en todos los resultados.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Tratamiento endovascular",
+   "texto": "surgical clipping resulted in a lower incidence of treatment failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la estancia fue menor con el manejo endovascular.",
+  "No: hubo más déficits con el clipaje.",
+  "No: no fue la ventaja descrita en el ensayo.",
+  "Correcta: ocluye el aneurisma de forma más duradera."
+ ]
+},
+{
+ "id": "mi-c782",
+ "tipo": "conducta",
+ "topic": "Neurología · Aneurisma no roto: sospecha alta con imagen normal",
+ "difficulty": "dificil",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 50 años con cefalea nueva y diplopía. Su madre y su hermano tuvieron hemorragia subaracnoidea por aneurisma. <span class='hy'>La angiotomografía y la angiorresonancia son normales</span>. La sospecha de aneurisma sigue alta. ¿Qué estudio sigue?",
+ "options": [
+  "Angiografía por sustracción digital",
+  "Electroencefalograma con privación de sueño",
+  "Repetir la angiorresonancia en un año",
+  "Doppler de arterias carótidas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sustracción digital es el estudio de referencia. Detecta aneurismas muy pequeños que los otros métodos no muestran.",
+ "pearl": "Para el tamizaje de personas en riesgo se prefieren la angiotomografía y la angiorresonancia, que no son invasivas.",
+ "trap": "Detener el estudio por una angiotomografía normal cuando la sospecha es alta.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Imágenes diagnósticas",
+   "texto": "high clinical suspicion (e.g., suggestive symptoms and strong family history) of UIA despite normal CTA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el método de referencia ante sospecha alta.",
+  "No: no estudia los vasos.",
+  "No: retrasa el diagnóstico con síntomas activos.",
+  "No: no muestra los vasos intracraneales."
+ ]
+},
+{
+ "id": "mi-c783",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: PrEP con función renal baja",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 52 años que tiene sexo con hombres pide profilaxis preexposición. La prueba de VIH es negativa y la <span class='hy'>depuración de creatinina es de 45 ml/min</span>. Prefiere tabletas. ¿Qué esquema eliges?",
+ "options": [
+  "Tenofovir disoproxilo con emtricitabina a diario",
+  "Tenofovir disoproxilo con emtricitabina a demanda",
+  "Tenofovir alafenamida con emtricitabina a diario",
+  "Dolutegravir con lamivudina a diario"
+ ],
+ "correct": 2,
+ "whyCorrect": "La alafenamida es más segura para el riñón y el hueso. El disoproxilo se evita con depuración menor de 60 ml/min.",
+ "pearl": "El cabotegravir y el lenacapavir inyectables también son opciones con esta función renal.",
+ "trap": "Usar el esquema a demanda creyendo que protege el riñón: no hay evidencia sólida de eso.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, tabla 3",
+   "texto": "preferred with kidney impairment or bone density concerns"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se evita con depuración menor de 60 ml/min.",
+  "No: es el mismo fármaco y tiene la misma restricción renal.",
+  "Correcta: es la opción oral preferida en enfermedad renal.",
+  "No: es un tratamiento, no un esquema de PrEP."
+ ]
+},
+{
+ "id": "mi-c784",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: pareja con carga viral suprimida",
+ "difficulty": "residencia",
+ "src": "iasusa_prev26",
+ "vignette": "Mujer de 34 años con prueba de VIH negativa. Su única pareja vive con VIH, toma su tratamiento y tiene <span class='hy'>menos de 200 copias/ml desde hace 14 meses</span>. No tiene otros riesgos ni pide profilaxis. ¿Qué le indicas?",
+ "options": [
+  "Explicarle que por ahora puede no tomar PrEP",
+  "Iniciar PrEP inyectable cada 8 semanas",
+  "Dar profilaxis posexposición durante 28 días",
+  "Evitar todo contacto sexual sin condón"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con carga viral suprimida por más de 6 meses no hay riesgo de transmisión sexual del VIH. La PrEP se puede aplazar.",
+ "pearl": "Se ofrece si la persona la pide o si hay dudas sobre otras exposiciones.",
+ "trap": "Formular PrEP de forma automática porque la pareja vive con VIH.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Quién debe recibir PrEP",
+   "texto": "for more than 6 months, PrEP may generally be deferred given that this clinical scenario"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: en esta situación no hay riesgo de transmisión sexual.",
+  "No: no es necesaria en este caso si no la pide.",
+  "No: no está indicada con carga viral indetectable.",
+  "No: indetectable equivale a intransmisible."
+ ]
+},
+{
+ "id": "mi-c785",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: infección durante cabotegravir",
+ "difficulty": "avanzada",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 29 años que usa cabotegravir inyectable como PrEP. Se confirma <span class='hy'>infección por VIH durante su uso</span>. Ya se tomó la muestra para genotipo. ¿Qué tratamiento inicias mientras llega el resultado?",
+ "options": [
+  "Bictegravir con tenofovir alafenamida y emtricitabina",
+  "Darunavir con cobicistat y dos análogos de nucleósidos",
+  "Dolutegravir con lamivudina",
+  "Esperar el genotipo antes de tratar"
+ ],
+ "correct": 1,
+ "whyCorrect": "El cabotegravir puede seleccionar resistencia a los inhibidores de integrasa. Por eso se inicia con un inhibidor de proteasa potenciado.",
+ "pearl": "Si la infección ocurre con PrEP oral o lenacapavir, sí se inicia un inhibidor de integrasa.",
+ "trap": "Usar el esquema habitual con bictegravir sin preguntar qué PrEP recibía.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 3",
+   "texto": "cobicistat-boosted darunavir plus 2 NRTIs is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber resistencia a los inhibidores de integrasa.",
+  "Correcta: evita la clase con posible resistencia.",
+  "No: depende de un inhibidor de integrasa.",
+  "No: el tratamiento se inicia de inmediato."
+ ]
+},
+{
+ "id": "mi-c786",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: antiácidos y posexposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Enfermera de 38 años que inicia profilaxis posexposición con dolutegravir, tenofovir y emtricitabina por un pinchazo. <span class='hy'>Toma un antiácido con magnesio y aluminio</span>. ¿Qué le aconsejas?",
+ "options": [
+  "Tomarlos juntos con el desayuno",
+  "Duplicar la dosis de tenofovir",
+  "Suspender el dolutegravir a los 14 días",
+  "Separar el dolutegravir del antiácido"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los cationes reducen la absorción de los inhibidores de integrasa. La profilaxis no se toma en las 2 horas previas ni hasta 6 horas después del antiácido.",
+ "pearl": "El calcio y los multivitamínicos tienen el mismo efecto.",
+ "trap": "Preguntar solo por medicamentos formulados y no por los de venta libre.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Interacciones de la profilaxis posexposición",
+   "texto": "before or up to 6 hours after polyvalent cation supplements"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el antiácido reduce la concentración del dolutegravir.",
+  "No: la interacción es con el dolutegravir.",
+  "No: la profilaxis dura 28 días.",
+  "Correcta: así se conserva la absorción."
+ ]
+},
+{
+ "id": "mi-c787",
+ "tipo": "datos",
+ "topic": "Infectología · Prevención del VIH y las ITS: controles tras la exposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 26 años que recibió profilaxis posexposición completa después de una relación sexual de riesgo. La prueba inicial fue negativa. ¿Cuándo se repite la <span class='hy'>prueba de VIH de antígeno y anticuerpo</span>?",
+ "options": [
+  "A las 2 semanas y otra vez a los 6 meses",
+  "A las 4 a 6 semanas y a las 12 semanas",
+  "A los 6 meses y a los 12 meses",
+  "Cada semana durante el primer mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La prueba de antígeno y anticuerpo se repite a las 4 a 6 semanas y a las 12 semanas.",
+ "pearl": "La hepatitis B y la C se controlan a los 6 meses, porque tardan más en ser detectables.",
+ "trap": "Pedir carga viral de rutina: puede dar falsos positivos.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Laboratorio de la profilaxis posexposición",
+   "texto": "4 to 6 weeks and again at 12 weeks. Routine quantitative HIV nucleic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: 2 semanas es muy pronto y 6 meses corresponde a las hepatitis.",
+  "Correcta: son los dos controles recomendados.",
+  "No: retrasa el diagnóstico.",
+  "No: esa frecuencia no aporta."
+ ]
+},
+{
+ "id": "mi-c788",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: doxiciclina posexposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 31 años que tiene sexo con hombres. Tuvo <span class='hy'>sífilis y clamidia en el último año</span> y ayer tuvo una relación sin condón. Usa PrEP. Pregunta cómo prevenir otras infecciones bacterianas. ¿Qué le ofreces?",
+ "options": [
+  "Doxiciclina 100 mg al día de forma continua por un año",
+  "Azitromicina 1 g cada semana",
+  "Doxiciclina 200 mg en dosis única por exposición",
+  "Penicilina benzatínica cada mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis es de 200 mg, mejor en las primeras 24 horas y hasta 72 horas después de la relación.",
+ "pearl": "Protege bien contra sífilis y clamidia, y menos contra gonorrea.",
+ "trap": "Usar la doxiciclina a diario: esa forma no se recomienda.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 5",
+   "texto": "Recommended dosing is 200 mg of doxycycline monohydrate"
+  },
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 5",
+   "texto": "taken within up to 72 hours after condomless sex, preferably"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el uso diario no se recomienda para prevenir ITS.",
+  "No: no es la estrategia recomendada.",
+  "Correcta: se toma en las primeras 72 horas.",
+  "No: no cubre clamidia ni es la medida recomendada."
+ ]
+},
+{
+ "id": "mi-c789",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: biopsia sin depósito de IgA",
+ "difficulty": "avanzada",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 46 años con púrpura palpable en las piernas, artralgias, dolor abdominal y hematuria. La biopsia de una <span class='hy'>lesión de piel de 6 días</span> muestra vasculitis leucocitoclástica sin IgA. ANCA y crioglobulinas negativos. ¿Qué concluyes sobre la vasculitis por IgA?",
+ "options": [
+  "Queda descartada por la falta de IgA",
+  "Solo se diagnostica si aparece fiebre",
+  "Se cambia el diagnóstico a una poliarteritis nodosa cutánea",
+  "Sigue siendo posible y la biopsia renal puede ayudar"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ausencia de IgA no excluye el diagnóstico, porque se degrada en lesiones viejas. La biopsia renal es más sensible.",
+ "pearl": "Conviene tomar dos muestras de una lesión temprana, una de ellas para inmunofluorescencia.",
+ "trap": "Tomar la biopsia de la lesión más antigua y descartar la enfermedad por el resultado.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 1",
+   "texto": "the absence of IgA deposits does not exclude the diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hasta 20% de los adultos no tiene IgA en la piel.",
+  "No: la fiebre no es un criterio.",
+  "No: esta no afecta vasos pequeños ni causa glomerulonefritis.",
+  "Correcta: el cuadro es compatible y el riñón puede mostrar IgA."
+ ]
+},
+{
+ "id": "mi-c790",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: cuándo biopsiar el riñón",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Mujer de 39 años con vasculitis por IgA confirmada en piel. La creatinina es normal, pero la <span class='hy'>proteinuria es de 0,9 g/g desde hace 4 semanas</span>, sin mejoría. ¿Qué conducta sigue?",
+ "options": [
+  "Biopsia renal",
+  "Control de orina en 6 meses",
+  "Ciclofosfamida intravenosa",
+  "Plasmaféresis"
+ ],
+ "correct": 0,
+ "whyCorrect": "La biopsia está indicada si la proteinuria mayor de 0,5 g/g persiste de 2 a 4 semanas.",
+ "pearl": "También se indica si la filtración cae más de 30% en 1 a 2 semanas.",
+ "trap": "Esperar a que suba la creatinina para estudiar el riñón.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 6",
+   "texto": "g/g for 2–4 weeks on or off any treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la proteinuria persistente cumple la indicación.",
+  "No: retrasa el estudio de un daño activo.",
+  "No: no se da sin conocer la lesión renal.",
+  "No: se discute en glomerulonefritis rápidamente progresiva."
+ ]
+},
+{
+ "id": "mi-c791",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: búsqueda de causa en el mayor",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 68 años, exfumador, con vasculitis por IgA de inicio reciente y <span class='hy'>púrpura necrótica</span>. No ha tenido infecciones ni fármacos nuevos. ¿Qué estudio agregas a la evaluación inicial?",
+ "options": [
+  "Genotipo HLA-B27",
+  "Tamizaje de cáncer según edad y sexo",
+  "Anticuerpos contra la transglutaminasa",
+  "Prueba de parche cutáneo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el adulto se buscan tumores sólidos y hematológicos, infecciones crónicas y enfermedad hepática.",
+ "pearl": "El cáncer de pulmón fue el tumor sólido más descrito, seguido de los genitourinarios y los digestivos.",
+ "trap": "Aplicar al adulto la conducta del niño, donde no se busca cáncer.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 3",
+   "texto": "Age-appropriate and sex-appropriate screening for solid and haematological malignancies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: estudia espondiloartritis.",
+  "Correcta: el cáncer es un desencadenante posible en el adulto mayor.",
+  "No: no hay datos de enfermedad celíaca.",
+  "No: estudia dermatitis de contacto."
+ ]
+},
+{
+ "id": "mi-c792",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: dolor abdominal leve",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Mujer de 33 años con vasculitis por IgA y dolor abdominal cólico leve. No hay sangrado. <span class='hy'>La tomografía de abdomen es normal</span>, y también la orina. ¿Qué tratamiento indicas para el dolor?",
+ "options": [
+  "Pulsos de metilprednisolona y luego prednisona oral",
+  "Ciclofosfamida oral",
+  "Analgesia, dieta liviana y vigilancia estrecha",
+  "Laparoscopia exploratoria"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si el compromiso digestivo es leve, basta el manejo de síntomas con vigilancia.",
+ "pearl": "Los corticoides se consideran en casos moderados o graves, por 2 a 4 semanas si no hay otro compromiso grave.",
+ "trap": "Dar corticoide para prevenir el daño renal: no lo evita.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 9",
+   "texto": "symptomatic treatment, a light diet and close monitoring should be advised"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usan en compromiso moderado a grave.",
+  "No: se considera solo en casos refractarios.",
+  "Correcta: el dolor es aislado y la imagen es normal.",
+  "No: no hay signos de complicación quirúrgica."
+ ]
+},
+{
+ "id": "mi-c793",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: recaída solo en piel",
+ "difficulty": "avanzada",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 41 años con vasculitis por IgA. Tiene la tercera <span class='hy'>recaída limitada a la piel</span>, con púrpura no necrótica en las piernas. Orina y función renal normales. ¿Qué fármaco puedes considerar?",
+ "options": [
+  "Colchicina",
+  "Rituximab",
+  "Micofenolato",
+  "Ciclofosfamida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La colchicina o la dapsona son opciones para recaídas que solo afectan la piel. Las medias de compresión también ayudan.",
+ "pearl": "Los corticoides en curso corto se reservan para la púrpura ampollosa hemorrágica o necrótica.",
+ "trap": "Dar inmunosupresores potentes a una enfermedad limitada a la piel.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 8",
+   "texto": "Colchicine or dapsone may be considered for relapses limited to the skin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una opción de bajo riesgo para la piel.",
+  "No: se considera en enfermedad sistémica recurrente o refractaria.",
+  "No: no es la opción para enfermedad cutánea aislada.",
+  "No: su toxicidad no se justifica."
+ ]
 }
 ],
   "fichas": [
