@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"rheumint_axspa24", t:"Diagnosis, monitoring, and management of axial spondyloarthritis", r:"Rheumatology International, 2024", y:2024, k:"review", u:"https://doi.org/10.1007/s00296-024-05615-3"},
+  {id:"jes_feo26", t:"Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025", r:"Endocrine Journal, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1507/endocrj.EJ25-0165"},
+  {id:"chest_bronq26", t:"Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline", r:"CHEST, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.chest.2026.06.057"},
+  {id:"jama_poliq25", t:"Autosomal Dominant Polycystic Kidney Disease: A Review", r:"JAMA, 2025", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.0310"},
   {id:"euvas_iga26", t:"Evidence-based guidelines for the diagnosis and management of adult-onset IgA vasculitis", r:"Nature Reviews Rheumatology, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1038/s41584-026-01420-3"},
   {id:"iasusa_prev26", t:"Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society–USA Panel", r:"JAMA, publicado en línea el 1 de diciembre de 2026", y:2026, k:"guideline", u:"https://doi.org/10.1001/jama.2026.19750"},
   {id:"nejm_aneu25", t:"Unruptured Intracranial Aneurysms", r:"New England Journal of Medicine, 2025;392:2357-2366", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMcp2409371"},

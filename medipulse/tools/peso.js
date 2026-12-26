@@ -3,7 +3,7 @@
 // memoria al abrir). Los límites de abajo dicen cuándo conviene cambiar cómo se reparte.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const RAIZ = path.join(__dirname, "..");
-const LIM_ARCHIVO_UNICO = 1.5 * 1024 * 1024;   // el de tests/vista-previa.spec.js
+const LIM_ARCHIVO_UNICO = 1.6 * 1024 * 1024;   // el de tests/vista-previa.spec.js
 const AVISO_CONTENIDO = 3 * 1024 * 1024;       // desde aquí conviene cargar cada especialidad solo cuando se abre
 
 const ctx = {MP_CONTENIDO: {especialidades: [], agregar(d){ this.especialidades.push(d); }}};

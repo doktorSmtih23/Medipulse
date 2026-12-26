@@ -26215,6 +26215,626 @@ MP_CONTENIDO.agregar({
   "No: no es la opción para enfermedad cutánea aislada.",
   "No: su toxicidad no se justifica."
  ]
+},
+{
+ "id": "mi-c794",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Enfermedad renal poliquística: imagen en el familiar joven",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de <span class='hy'>24 años</span> sin síntomas. Su padre tiene enfermedad renal poliquística autosómica dominante. Quiere saber si la tiene. PA y creatinina normales. ¿Qué imagen prefieres?",
+ "options": [
+  "Ecografía renal",
+  "Resonancia magnética de abdomen",
+  "Tomografía de abdomen sin contraste",
+  "Gammagrafía renal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En personas de 30 años o menos con historia familiar se prefiere la resonancia, porque detecta quistes más pequeños.",
+ "pearl": "Entre los 16 y los 40 años, 10 quistes o más en la resonancia confirman la enfermedad, y 5 o menos prácticamente la descartan.",
+ "trap": "Descartar la enfermedad con una ecografía normal a esta edad.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Diagnóstico",
+   "texto": "magnetic resonance imaging (MRI) is preferred over ultrasound due to its superior resolution for detecting smaller cysts"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede pasar por alto quistes pequeños a esta edad.",
+  "Correcta: es más sensible en personas jóvenes.",
+  "No: irradia y detecta menos los quistes pequeños.",
+  "No: mide función, no quistes."
+ ]
+},
+{
+ "id": "mi-c795",
+ "tipo": "datos",
+ "topic": "Nefrología · Enfermedad renal poliquística: meta de presión",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Hombre de <span class='hy'>36 años</span> con enfermedad renal poliquística, riñones muy grandes y <span class='hy'>filtración de 88 ml/min/1,73 m²</span>. La PA es de 134/86 mmHg y tolera bien el losartán. ¿Qué meta de PA buscas?",
+ "options": [
+  "Hasta 110/75 mmHg",
+  "Hasta 130/80 mmHg",
+  "Hasta 140/90 mmHg",
+  "Hasta 150/90 mmHg"
+ ],
+ "correct": 0,
+ "whyCorrect": "En menores de 50 años con filtración mayor de 60 se busca una PA de 110/75 mmHg o menos. Reduce el crecimiento renal y la albuminuria.",
+ "pearl": "En mayores de 50 años o con filtración menor de 60, la meta sistólica es menor de 120 mmHg.",
+ "trap": "Aplicar la meta general de hipertensión a una persona joven con esta enfermedad.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tratamiento de la hipertensión",
+   "texto": "The recommendation of a BP goal of ≤ 110/75 for patients with ADPKD younger than aged 50 years with eGFR >60 ml/min"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la meta para su edad y función renal.",
+  "No: es menos estricta que la recomendada en este grupo.",
+  "No: permite mayor crecimiento renal.",
+  "No: es una meta insuficiente."
+ ]
+},
+{
+ "id": "mi-c796",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: fármaco que frena la progresión",
+ "difficulty": "avanzada",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de 39 años con enfermedad renal poliquística, clase <span class='hy'>1D en la clasificación de Mayo</span> y filtración de 62 ml/min/1,73 m². Su PA está controlada con enalapril. ¿Qué fármaco puede frenar la pérdida de función renal?",
+ "options": [
+  "Octreotida de larga acción",
+  "Hidroclorotiazida",
+  "Sirolimus",
+  "Tolvaptán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tolvaptán bloquea el receptor V2 de vasopresina y reduce el crecimiento de los quistes. Se indica en clases 1C a 1E.",
+ "pearl": "Causa sed y poliuria. Se evitan los diuréticos durante su uso.",
+ "trap": "Dar tolvaptán a todo paciente, incluso con bajo riesgo de progresión.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tolvaptán",
+   "texto": "Patients at high risk for rapid eGFR decline (MIC 1C, 1D, 1E or PROPKD score > 6) may benefit from tolvaptan"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reduce el volumen del hígado, pero no la caída de la filtración.",
+  "No: no frena la enfermedad.",
+  "No: no es un tratamiento recomendado para esto.",
+  "Correcta: es la opción en riesgo alto de progresión rápida."
+ ]
+},
+{
+ "id": "mi-c797",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: control durante tolvaptán",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Hombre de 41 años con enfermedad renal poliquística que <span class='hy'>inicia tolvaptán</span>. Está bien hidratado y no toma otros fármacos. ¿Qué examen debes vigilar de forma periódica por seguridad?",
+ "options": [
+  "Hemograma con plaquetas",
+  "Hormona estimulante de tiroides",
+  "Pruebas de función hepática",
+  "Creatina cinasa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca de 5% presenta alteración de las pruebas hepáticas. Se miden antes, a las 2 y 4 semanas, cada mes por 18 meses y luego cada 3 meses.",
+ "pearl": "La vigilancia mantiene bajo el riesgo de lesión hepática grave (0,9%).",
+ "trap": "Controlar solo el sodio por el efecto sobre la vasopresina.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tolvaptán",
+   "texto": "about 5% of patients treated with tolvaptan develop liver function test abnormalities"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es su toxicidad característica.",
+  "No: no afecta la tiroides.",
+  "Correcta: detecta a tiempo la lesión hepática.",
+  "No: no causa miopatía."
+ ]
+},
+{
+ "id": "mi-c798",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: estrógenos e hígado poliquístico",
+ "difficulty": "avanzada",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de 52 años con enfermedad renal poliquística y <span class='hy'>hígado muy aumentado por quistes</span>, con saciedad temprana. Tiene sofocos y pide tratamiento hormonal. ¿Qué le recomiendas?",
+ "options": [
+  "Estrógeno oral en dosis baja",
+  "Evitar el estrógeno y usar otra opción",
+  "Estrógeno transdérmico con progesterona",
+  "Anticonceptivo oral combinado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los estrógenos pueden aumentar el crecimiento de los quistes hepáticos. Se evitan si hay hepatomegalia o riesgo alto de tenerla.",
+ "pearl": "El hígado poliquístico grave es más frecuente en mujeres.",
+ "trap": "Pensar solo en el riesgo de trombosis y no en el hígado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Quistes hepáticos",
+   "texto": "hormone replacement therapy should be avoided in women at high risk of developing symptomatic hepatomegaly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estrógeno puede hacer crecer los quistes.",
+  "Correcta: evita el crecimiento del hígado.",
+  "No: también aporta estrógeno.",
+  "No: también contiene estrógeno."
+ ]
+},
+{
+ "id": "mi-c799",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Bronquiectasias: confirmación",
+ "difficulty": "residencia",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 61 años que tuvo tuberculosis hace 20 años. Tiene <span class='hy'>tos con expectoración purulenta diaria</span> desde hace 2 años y crépitos en la base derecha. Baciloscopias negativas. ¿Qué estudio confirma el diagnóstico más probable?",
+ "options": [
+  "Espirometría con broncodilatador",
+  "Radiografía de tórax en inspiración y espiración",
+  "Broncoscopia con biopsia",
+  "Tomografía de tórax de alta resolución"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cuadro sugiere bronquiectasias. La tomografía de alta resolución muestra la dilatación bronquial.",
+ "pearl": "La secuela de tuberculosis es una causa reconocida. También se buscan inmunodeficiencia, aspergilosis alérgica y enfermedades del tejido conectivo.",
+ "trap": "Tratarla como EPOC sin pedir la tomografía.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, Antecedentes",
+   "texto": "Diagnosis of bronchiectasis should be confirmed by high-resolution CT scanning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mide obstrucción, no confirma la dilatación.",
+  "No: es poco sensible para bronquiectasias.",
+  "No: es invasiva y no es el estudio de confirmación.",
+  "Correcta: demuestra la dilatación bronquial."
+ ]
+},
+{
+ "id": "mi-c800",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: antes del macrólido",
+ "difficulty": "avanzada",
+ "src": "chest_bronq26",
+ "vignette": "Hombre de 57 años con bronquiectasias y 4 exacerbaciones en el último año. Hace bien la terapia respiratoria. Piensas iniciar <span class='hy'>azitromicina a largo plazo</span>. ¿Qué debes descartar antes en el esputo?",
+ "options": [
+  "Micobacterias no tuberculosas",
+  "Virus respiratorio sincitial",
+  "Cándida",
+  "Neumococo resistente a penicilina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La azitromicina sola puede generar resistencia en las micobacterias no tuberculosas. Está contraindicada si se aíslan.",
+ "pearl": "También se pide electrocardiograma en personas de riesgo y audiometría si hay pérdida auditiva.",
+ "trap": "Iniciar el macrólido con un solo cultivo para bacterias comunes.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, Vigilancia",
+   "texto": "patients should be screened for nontuberculous mycobacteria before initiation of therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su presencia contraindica el macrólido prolongado.",
+  "No: no cambia la decisión.",
+  "No: suele ser colonización.",
+  "No: no contraindica el tratamiento."
+ ]
+},
+{
+ "id": "mi-c801",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: antibiótico en la exacerbación",
+ "difficulty": "dificil",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 66 años con bronquiectasias que consulta por más tos, disnea y esputo verde desde hace 3 días. Está estable. <span class='hy'>Hace 4 meses se aisló Pseudomonas aeruginosa</span> en el esputo. ¿Qué haces?",
+ "options": [
+  "Amoxicilina y cultivo solo si no mejora",
+  "Esperar el cultivo nuevo antes de iniciar antibiótico",
+  "Tomar cultivo e iniciar cobertura para Pseudomonas",
+  "Prednisolona oral sin antibiótico"
+ ],
+ "correct": 2,
+ "whyCorrect": "El antibiótico inicial se escoge según los cultivos previos. Se toma una muestra nueva antes de empezar, si es posible.",
+ "pearl": "Se espera mejoría en 7 días. Si no ocurre, se piensa en resistencia o en otro germen.",
+ "trap": "Dar el antibiótico de siempre sin revisar los cultivos anteriores.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, pregunta 1",
+   "texto": "Initial antimicrobial therapy for an exacerbation should be based on prior sputum culture results"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la amoxicilina no cubre Pseudomonas.",
+  "No: retrasa el tratamiento de la exacerbación.",
+  "Correcta: usa el cultivo previo como guía.",
+  "No: el antibiótico es la base del tratamiento."
+ ]
+},
+{
+ "id": "mi-c802",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: terapia que se debe evitar",
+ "difficulty": "avanzada",
+ "src": "chest_bronq26",
+ "vignette": "Hombre de 48 años con bronquiectasias <span class='hy'>no asociadas a fibrosis quística</span>. Tiene esputo espeso que le cuesta expulsar. ¿Cuál de estas medidas se debe evitar?",
+ "options": [
+  "Solución salina hipertónica nebulizada",
+  "Desoxirribonucleasa humana recombinante",
+  "Presión espiratoria positiva oscilante",
+  "Ciclo activo de respiración"
+ ],
+ "correct": 1,
+ "whyCorrect": "La desoxirribonucleasa recombinante aumentó las exacerbaciones en estos pacientes.",
+ "pearl": "Ese fármaco es útil en fibrosis quística, pero el resultado no se puede trasladar a las otras causas.",
+ "trap": "Usar en estos pacientes todo lo que sirve en fibrosis quística.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, tabla 1",
+   "texto": "we suggest against the use of rhDNase for airway clearance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se sugiere para facilitar la expectoración.",
+  "Correcta: se relacionó con más exacerbaciones.",
+  "No: se sugiere como técnica de limpieza bronquial.",
+  "No: se sugiere y tiene bajo costo."
+ ]
+},
+{
+ "id": "mi-c803",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: hemoptisis",
+ "difficulty": "dificil",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 59 años con bronquiectasias que presenta <span class='hy'>hemoptisis de 60 ml en 24 horas</span>. Saturación 95%, PA 126/78 mmHg y vía aérea sin compromiso. Además del antibiótico, ¿qué fármaco puedes agregar para reducir el sangrado?",
+ "options": [
+  "Ácido tranexámico",
+  "Vitamina K intravenosa",
+  "Desmopresina nasal",
+  "Octreotida intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ácido tranexámico redujo el volumen de sangrado y la necesidad de otras intervenciones.",
+ "pearl": "Se puede dar por vía intravenosa, oral o nebulizada en un sitio con monitoreo.",
+ "trap": "Esperar a que la hemoptisis sea masiva para tratarla.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, tabla 1",
+   "texto": "For patients with bronchiectasis and hemoptysis, we suggest tranexamic acid"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción farmacológica sugerida.",
+  "No: corrige el déficit de vitamina K, que aquí no se describe.",
+  "No: se usa en trastornos plaquetarios y de Von Willebrand.",
+  "No: se usa en el sangrado por várices."
+ ]
+},
+{
+ "id": "mi-c804",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: orden de los fármacos",
+ "difficulty": "residencia",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 43 años con feocromocitoma de 4 cm. La cirugía será en 3 semanas. PA 172/104 mmHg y <span class='hy'>FC 118 por minuto</span>. No recibe tratamiento. ¿Con qué empiezas la preparación?",
+ "options": [
+  "Propranolol",
+  "Labetalol",
+  "Doxazosina",
+  "Digoxina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Primero se bloquea el receptor alfa. El betabloqueador se agrega varios días después si persiste la taquicardia.",
+ "pearl": "El bloqueo alfa se inicia al menos 7 a 14 días antes de la cirugía, con dieta con sal normal o líquidos.",
+ "trap": "Tratar primero la taquicardia con un betabloqueador.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Tratamiento preoperatorio",
+   "texto": "Administering a β-blocker before an α-blocker is contraindicated, as it may cause a hypertensive attack"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin bloqueo alfa puede causar una crisis hipertensiva.",
+  "No: su efecto beta predomina y puede causar una crisis.",
+  "Correcta: el bloqueo alfa va primero.",
+  "No: no controla el efecto de las catecolaminas."
+ ]
+},
+{
+ "id": "mi-c805",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: crisis hipertensiva",
+ "difficulty": "dificil",
+ "src": "jes_feo26",
+ "vignette": "Mujer de 37 años que recibió <span class='hy'>metoclopramida por náuseas</span>. A los pocos minutos presenta cefalea intensa, palidez, sudoración y PA de 236/134 mmHg. Tiene una masa adrenal en estudio. ¿Qué fármaco eliges?",
+ "options": [
+  "Esmolol intravenoso",
+  "Fentolamina intravenosa",
+  "Hidralazina intramuscular",
+  "Clonidina oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "La metoclopramida puede desencadenar una crisis por feocromocitoma. La fentolamina, un bloqueador alfa, es la primera opción.",
+ "pearl": "Otros desencadenantes son el glucagón, los corticoides en dosis altas, los tricíclicos y el betabloqueador solo.",
+ "trap": "Dar un betabloqueador sin bloqueo alfa.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Crisis hipertensiva",
+   "texto": "The first treatment choice is intravenous administration of phentolamine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el betabloqueador solo puede empeorar la crisis.",
+  "Correcta: bloquea el efecto alfa de las catecolaminas.",
+  "No: no es la primera opción y su efecto es difícil de ajustar.",
+  "No: actúa lento y no es el tratamiento de la crisis."
+ ]
+},
+{
+ "id": "mi-c806",
+ "tipo": "datos",
+ "topic": "Endocrinología · Feocromocitoma: densidad en la tomografía",
+ "difficulty": "avanzada",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 55 años con una masa adrenal de 3 cm hallada por casualidad. En la tomografía sin contraste mides su densidad. ¿Qué valor hace <span class='hy'>más probable un feocromocitoma</span> que un adenoma rico en grasa?",
+ "options": [
+  "-20 unidades Hounsfield",
+  "0 unidades Hounsfield",
+  "8 unidades Hounsfield",
+  "32 unidades Hounsfield"
+ ],
+ "correct": 3,
+ "whyCorrect": "El feocromocitoma no tiene grasa y suele medir 20 unidades Hounsfield o más. El adenoma típico mide 10 o menos.",
+ "pearl": "La tomografía no distingue por sí sola las masas adrenales: se piden metanefrinas.",
+ "trap": "Operar o puncionar la masa antes de medir metanefrinas.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Tomografía",
+   "texto": "PCCs lack fat and have unenhanced CT attenuation values of 20 HU or more"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: indica grasa, como en el mielolipoma.",
+  "No: indica contenido graso o líquido.",
+  "No: es compatible con adenoma rico en grasa.",
+  "Correcta: una densidad alta indica que no hay grasa."
+ ]
+},
+{
+ "id": "mi-c807",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: somnolencia tras la cirugía",
+ "difficulty": "dificil",
+ "src": "jes_feo26",
+ "vignette": "Mujer de 49 años operada de un feocromocitoma hace 5 horas. Está <span class='hy'>somnolienta, sudorosa y confusa</span>. PA 112/70 mmHg y saturación de 97%. ¿Qué mides primero?",
+ "options": [
+  "Glucemia capilar",
+  "Metanefrinas en plasma",
+  "Cortisol en suero",
+  "Potasio en suero"
+ ],
+ "correct": 0,
+ "whyCorrect": "Al retirar el tumor cesa el efecto de las catecolaminas y puede aparecer hipoglucemia. Se vigila la glucosa durante 48 horas.",
+ "pearl": "La otra complicación típica es la hipotensión, que se trata con líquidos y vasopresores.",
+ "trap": "Atribuir la somnolencia a la anestesia sin medir la glucosa.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Cuidado posoperatorio",
+   "texto": "Specific postoperative complications of PPGL include severe hypotension and hypoglycemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta de inmediato la hipoglucemia.",
+  "No: sirven para el seguimiento, no para la urgencia.",
+  "No: es menos probable tras retirar una sola glándula y con PA normal.",
+  "No: no explica primero este cuadro."
+ ]
+},
+{
+ "id": "mi-c808",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: estudio genético",
+ "difficulty": "avanzada",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 40 años con un <span class='hy'>paraganglioma del cuerpo carotídeo</span>. No tiene familiares afectados. Las metanefrinas son normales. ¿Qué haces con el estudio genético?",
+ "options": [
+  "No pedirlo, porque no hay historia familiar",
+  "Pedirlo solo si las metanefrinas suben",
+  "Pedirlo solo si aparece otro tumor",
+  "Ofrecerlo desde ahora con asesoría"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estudio genético se recomienda en todos los paragangliomas de cabeza y cuello, sin importar la historia familiar.",
+ "pearl": "Las variantes de SDHD son frecuentes y dan tumores múltiples. Las de SDHB se asocian a metástasis.",
+ "trap": "Reservar el estudio para quienes tienen familiares enfermos.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Cabeza y cuello",
+   "texto": "genetic testing is recommended for all patients with HNPGL after appropriate genetic counseling"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo 27,5% de los portadores tenía historia familiar.",
+  "No: la mayoría de estos tumores no produce catecolaminas.",
+  "No: retrasa la detección de tumores múltiples.",
+  "Correcta: se ofrece a todos con asesoría."
+ ]
+},
+{
+ "id": "mi-c809",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Espondiloartritis axial: radiografía normal",
+ "difficulty": "dificil",
+ "src": "rheumint_axspa24",
+ "vignette": "Hombre de 27 años con dolor lumbar de 8 meses que lo despierta de madrugada y mejora al moverse. Tuvo uveítis anterior. HLA-B27 positivo. <span class='hy'>La radiografía de sacroilíacas es normal</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Tomografía de columna lumbar",
+  "Gammagrafía ósea",
+  "Resonancia de sacroilíacas",
+  "Repetir la radiografía en 2 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "La radiografía muestra daño, no inflamación, y tarda en cambiar. La resonancia detecta edema óseo antes de ese daño.",
+ "pearl": "El edema óseo también aparece con ejercicio intenso o dolor mecánico, así que se interpreta con la clínica.",
+ "trap": "Descartar la enfermedad por una radiografía normal.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Diagnóstico",
+   "texto": "it is recommended to perform sacroiliac joint MRI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: muestra estructura, no inflamación.",
+  "No: no es el estudio recomendado.",
+  "Correcta: detecta inflamación temprana.",
+  "No: retrasa el diagnóstico y el tratamiento."
+ ]
+},
+{
+ "id": "mi-c810",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Espondiloartritis axial: proteína C reactiva normal",
+ "difficulty": "dificil",
+ "src": "rheumint_axspa24",
+ "vignette": "Mujer de 30 años con dolor lumbar inflamatorio, talalgia y buena respuesta a naproxeno. Su hermano tiene espondilitis anquilosante. <span class='hy'>La proteína C reactiva es normal</span>. ¿Cómo interpretas este resultado?",
+ "options": [
+  "No descarta la espondiloartritis axial",
+  "Descarta una enfermedad inflamatoria axial",
+  "Confirma un dolor de origen mecánico",
+  "Obliga a suspender el naproxeno"
+ ],
+ "correct": 0,
+ "whyCorrect": "Hasta 60% de los pacientes con síntomas tiene reactantes de fase aguda normales.",
+ "pearl": "El diagnóstico reúne clínica, HLA-B27 e imagen. Ningún dato aislado es suficiente.",
+ "trap": "Suspender el estudio cuando los reactantes son normales.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Diagnóstico",
+   "texto": "with estimates suggesting that this occurs in up to 60% of patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: los reactantes pueden ser normales en más de la mitad.",
+  "No: su sensibilidad es baja en esta enfermedad.",
+  "No: la clínica es inflamatoria.",
+  "No: el resultado no cambia el tratamiento."
+ ]
+},
+{
+ "id": "mi-c811",
+ "tipo": "conducta",
+ "topic": "Reumatología · Espondiloartritis axial: primer antiinflamatorio sin respuesta",
+ "difficulty": "residencia",
+ "src": "rheumint_axspa24",
+ "vignette": "Hombre de 33 años con espondiloartritis axial activa. Tomó naproxeno en <span class='hy'>dosis plena por 3 semanas sin mejoría</span>. No tiene compromiso periférico, uveítis ni enfermedad intestinal. ¿Qué haces ahora?",
+ "options": [
+  "Agregar metotrexato semanal por 3 meses",
+  "Cambiar a un segundo antiinflamatorio",
+  "Iniciar prednisolona a largo plazo",
+  "Iniciar adalimumab de inmediato"
+ ],
+ "correct": 1,
+ "whyCorrect": "La respuesta suele verse en 2 semanas. Si no ocurre, se prueba un segundo antiinflamatorio.",
+ "pearl": "El tratamiento biológico se considera cuando la actividad sigue alta después de dos antiinflamatorios.",
+ "trap": "Dar metotrexato para los síntomas axiales, donde no hay evidencia suficiente de beneficio.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Tratamiento farmacológico",
+   "texto": "it is advisable to consider using a second NSAID"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay evidencia suficiente en síntomas axiales.",
+  "Correcta: se prueban dos antes de pasar a un biológico.",
+  "No: no se recomienda el uso prolongado en síntomas axiales.",
+  "No: falta probar un segundo antiinflamatorio."
+ ]
+},
+{
+ "id": "mi-c812",
+ "tipo": "conducta",
+ "topic": "Reumatología · Espondiloartritis axial: biológico con enfermedad intestinal",
+ "difficulty": "avanzada",
+ "src": "rheumint_axspa24",
+ "vignette": "Mujer de 35 años con espondiloartritis axial activa a pesar de dos antiinflamatorios. Tiene <span class='hy'>enfermedad de Crohn y tres episodios de uveítis anterior</span>. ¿Qué biológico eliges?",
+ "options": [
+  "Secukinumab",
+  "Etanercept",
+  "Adalimumab",
+  "Ixekizumab"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticuerpos monoclonales contra el factor de necrosis tumoral sirven para la columna, la uveítis y el intestino.",
+ "pearl": "Los inhibidores de interleucina 17 no se recomiendan con enfermedad inflamatoria intestinal. Son una buena opción si hay psoriasis grave.",
+ "trap": "Pensar que todos los bloqueadores del factor de necrosis tumoral son iguales.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Subgrupos",
+   "texto": "In cases of recurring uveitis or persistent inflammatory bowel disease, anti-TNF monoclonal antibodies are preferable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda con enfermedad inflamatoria intestinal.",
+  "No: es menos útil en uveítis y no es un anticuerpo monoclonal.",
+  "Correcta: trata los tres problemas.",
+  "No: bloquea la interleucina 17, como el secukinumab."
+ ]
+},
+{
+ "id": "mi-c813",
+ "tipo": "datos",
+ "topic": "Reumatología · Espondiloartritis axial: criterio de entrada",
+ "difficulty": "avanzada",
+ "src": "rheumint_axspa24",
+ "vignette": "Para clasificar a un paciente con espondiloartritis axial según los criterios ASAS, primero debe cumplir una condición de entrada. ¿Qué <span class='hy'>duración del dolor lumbar y edad de inicio</span> exige?",
+ "options": [
+  "Más de 6 semanas y antes de los 30 años",
+  "Más de 6 semanas y antes de los 40 años",
+  "Más de 2 meses y antes de los 50 años",
+  "Más de 3 meses y antes de los 45 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se exige dolor lumbar de más de 3 meses que inicia antes de los 45 años.",
+ "pearl": "Luego se cumple con sacroilitis en imagen y una característica, o con HLA-B27 y dos características.",
+ "trap": "Usar estos criterios de clasificación para hacer el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Criterios de clasificación",
+   "texto": "persistent back pain lasting more than three months before the age of 45"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tiempo es corto y el límite de edad es mayor.",
+  "No: 6 semanas no define dolor crónico.",
+  "No: ninguno de los dos valores corresponde.",
+  "Correcta: es la condición de entrada."
+ ]
 }
 ],
   "fichas": [
