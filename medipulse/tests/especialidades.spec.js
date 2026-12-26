@@ -71,10 +71,10 @@ test("Urología y Mastología vienen incluidas: salen en Casos con sus casos, no
     diag: SPECS.includes("Urología") || SPECS.includes("Mastología"),
     color: SPEC_COLOR["Urología"] !== "#123456"
   }));
-  expect(r).toEqual({esps: ["Urología", "Mastología"], propias: 0, uro: 18, masto: 13, diag: false, color: true});
+  expect(r).toEqual({esps: ["Urología", "Mastología"], propias: 0, uro: 18, masto: 15, diag: false, color: true});
   await page.click("nav [data-go=banco]");
   await expect(page.locator('#qSpecs [data-sp="Urología"]')).toContainText("Urología");
-  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología 13");
+  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología 15");
 });
 
 test("«Cardiología / Emergencias» (con espacios) se une a «Cardiología» si el usuario tiene las dos", async ({ page }) => {
