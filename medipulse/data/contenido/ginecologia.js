@@ -2862,8 +2862,109 @@ MP_CONTENIDO.agregar({
         "No: 90 días se usa en otras infecciones, como la sífilis primaria.",
         "No: excede la ventana definida."
       ]
-    }
-  ],
+    },
+{
+ "id": "gin-c82",
+ "topic": "Control prenatal · Diabetes gestacional: fármaco cuando no bastan dieta y ejercicio",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Gestante de 31 años, semana 29, con diabetes gestacional. Tras terapia nutricional y actividad física bien cumplidas, mantiene <span class='hy'>glucemias en ayunas entre 104 y 112 mg/dL</span>. Ecografía con feto en percentil 88. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Agregar insulina",
+  "Agregar metformina como primera línea",
+  "Agregar gliburida como primera línea",
+  "Mantener dieta y repetir en un mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terapia nutricional y de estilo de vida es el manejo inicial; si no alcanza las metas se agrega insulina, que es el fármaco preferido. Metformina y gliburida no se usan como primera línea porque cruzan la placenta.",
+ "pearl": "Diabetes gestacional: dieta y ejercicio; si no alcanza, insulina.",
+ "trap": "Elegir metformina por comodidad de la vía oral.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 15, recomendación 15.14",
+   "texto": "Insulin should be added if needed to achieve glycemic goals."
+  },
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 15, recomendación 15.19",
+   "texto": "Metformin and glyburide, individually or in combination, should not be used as first-line agents for the management of diabetes in pregnancy because both cross the placenta to the fetus"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: insulina.",
+  "No: cruza la placenta y no es de primera línea.",
+  "No: cruza la placenta y no es de primera línea.",
+  "No: las glucemias están por encima de la meta."
+ ]
+},
+{
+ "id": "gin-c83",
+ "topic": "Control prenatal · Diabetes gestacional: metas de glucemia",
+ "difficulty": "basica",
+ "src": "ada_soc27",
+ "vignette": "Gestante con diabetes gestacional, semana 30, en manejo nutricional. Trae su automonitoreo: <span class='hy'>ayunas 91 mg/dL</span> y glucemia una hora después de las comidas entre 150 y 165 mg/dL. ¿Cómo se interpreta?",
+ "options": [
+  "Ayunas en meta y posprandial fuera de meta",
+  "Ayunas y posprandial dentro de meta",
+  "Ayunas fuera de meta y posprandial en meta",
+  "Ayunas y posprandial fuera de meta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los límites superiores son: ayunas menor de 95 mg/dL, y posprandial de 1 hora menor de 140 mg/dL o de 2 horas menor de 120 mg/dL. La cifra en ayunas cumple y la de 1 hora no.",
+ "pearl": "Metas: menos de 95 en ayunas, menos de 140 a la hora, menos de 120 a las dos horas.",
+ "trap": "Aplicar las metas de la población no embarazada.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 15, recomendación 15.8",
+   "texto": "Upper limits of glucose goals are fasting plasma glucose <95 mg/dL (<5.3 mmol/L) and either 1-h postprandial glucose <140 mg/dL (<7.8 mmol/L) or 2-h postprandial glucose <120 mg/dL (<6.7 mmol/L)."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "Correcta: solo la posprandial está alta.",
+  "No: la posprandial supera 140 mg/dL.",
+  "No: 91 es menor de 95 y la posprandial está alta.",
+  "No: la de ayunas está en meta."
+ ]
+},
+{
+ "id": "gin-c84",
+ "topic": "Puerperio · Diabetes gestacional: tamizaje posparto",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Mujer de 33 años que tuvo diabetes gestacional tratada con dieta. Consulta a las <span class='hy'>6 semanas posparto</span>, lactando y asintomática. Sus glucemias en el hospital fueron normales. ¿Cuál es la conducta?",
+ "options": [
+  "Prueba de tolerancia oral con 75 g",
+  "Hemoglobina glicosilada ahora",
+  "Ningún estudio si la glucemia fue normal",
+  "Glucemia en ayunas dentro de tres años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con diabetes gestacional reciente se hace prueba de tolerancia oral a la glucosa con 75 g entre las 4 y 12 semanas posparto, interpretada con criterios de no embarazo; luego tamizaje cada 1 a 3 años de por vida.",
+ "pearl": "Posparto: curva de 75 g a las 4–12 semanas y luego cada 1–3 años.",
+ "trap": "Dar por resuelta la diabetes porque la glucemia se normalizó al nacer el bebé.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 15, recomendación 15.28",
+   "texto": "Among individuals with a recent history of GDM, perform a 75-g oral glucose tolerance test at 4–12 weeks postpartum and interpret using nonpregnancy diagnostic criteria."
+  },
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 15, recomendación 15.29",
+   "texto": "Individuals with a history of GDM should have lifelong screening for the development of type 2 diabetes or prediabetes every 1–3 years."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: curva de 75 g ahora.",
+  "No: la recomendación posparto temprana es la curva.",
+  "No: el riesgo persiste de por vida.",
+  "No: se omite la evaluación posparto."
+ ]
+}
+],
   "fichas": [
     {
       "id": "hy3",
