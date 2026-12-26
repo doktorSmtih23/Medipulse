@@ -5759,40 +5759,40 @@ MP_CONTENIDO.agregar({
       ]
     },
     {
-      "id": "mi-c147",
-      "tipo": "conducta",
-      "topic": "Endocrinología · Diabetes mellitus tipo 2: elección del tratamiento farmacológico inicial",
-      "difficulty": "residencia",
-      "src": "ada_soc",
-      "vignette": "Un hombre de 48 años con diabetes mellitus tipo 2 de diagnóstico reciente inicia tratamiento farmacológico. <span class='hy'>No tiene enfermedad aterosclerótica, insuficiencia cardíaca ni enfermedad renal crónica establecidas</span>. ¿Cuál de las siguientes opciones describe mejor el abordaje inicial recomendado?",
-      "options": [
-        "Metformina, por ser eficaz, segura, económica y ampliamente disponible",
-        "Un iSGLT2 o un GLP-1RA de entrada, independientemente del control glucémico, por su beneficio cardiorrenal",
-        "Insulina basal desde el diagnóstico, reservando los antidiabéticos orales para una segunda línea",
-        "Una sulfonilurea de primera línea, por su rapidez para alcanzar la meta de HbA1c, a pesar del riesgo de hipoglucemia"
-      ],
-      "correct": 0,
-      "whyCorrect": "En ausencia de ASCVD, insuficiencia cardíaca o ERC establecidas, la metformina sigue siendo el fármaco históricamente usado como primera línea: es eficaz, segura, económica y ampliamente disponible.",
-      "pearl": "Sin comorbilidad cardiorrenal establecida, la elección inicial se guía por decisión compartida, costo y riesgo de hipoglucemia; la metformina conserva ese papel histórico por su perfil de eficacia y seguridad.",
-      "trap": "Indicar un iSGLT2 o GLP-1RA «independientemente del control glucémico» en todo paciente con diabetes tipo 2: esa indicación aplica cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este caso.",
-      "cita": [
-        {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Choice of Glucose-Lowering Therapy",
-          "texto": "...metformin is a commonly used medication that historically has been the first-line treatment for type 2 diabetes... is effective and safe, is inexpensive and widely available."
-        },
-        {
-          "donde": "ADA Standards of Care in Diabetes—2026, Sección 9: Pharmacologic Approaches to Glycemic Treatment, Recomendación 9.6",
-          "texto": "Consider combination therapy in adults with type 2 diabetes for initial treatment to shorten time to attainment of individualized glycemic goals."
-        }
-      ],
-      "verificado": "2026-12-08",
-      "porOpcion": [
-        "Correcta: sin comorbilidad cardiorrenal establecida, la metformina conserva su papel histórico por ser eficaz, segura, económica y disponible.",
-        "No: el uso de iSGLT2/GLP-1RA independiente del control glucémico se recomienda cuando hay ASCVD, insuficiencia cardíaca o ERC establecidas, no en este paciente.",
-        "No: la insulina basal no es el tratamiento inicial habitual en este escenario; se reserva para otras indicaciones.",
-        "No: las sulfonilureas no son la opción inicial preferida, precisamente por su mayor riesgo de hipoglucemia."
-      ]
-    },
+ "id": "mi-c147",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Diabetes mellitus tipo 2: elección del tratamiento farmacológico inicial",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Un hombre de 48 años con diabetes mellitus tipo 2 de diagnóstico reciente, IMC 31 kg/m², inicia tratamiento farmacológico. HbA1c 7,8%, sin síntomas de hiperglucemia marcada. <span class='hy'>No tiene enfermedad aterosclerótica, falla cardíaca ni enfermedad renal</span> conocidas. ¿Cuál es el abordaje más adecuado?",
+ "options": [
+  "Metformina junto con un iSGLT2 o un agonista GLP-1",
+  "Metformina sola y añadir otro solo si falla la meta",
+  "Insulina basal desde el diagnóstico como primer paso",
+  "Sulfonilurea sola para alcanzar pronto la meta"
+ ],
+ "correct": 0,
+ "whyCorrect": "La recomendación vigente es incorporar temprano un iSGLT2, una terapia basada en agonistas GLP-1 o ambos; sin hiperglucemia grave, la metformina combinada con ellos suele lograr las metas con poco riesgo de hipoglucemia.",
+ "pearl": "El inicio ya no es escalonar desde metformina sola: se piensa temprano en el beneficio cardiorrenal y en el peso.",
+ "trap": "Aplicar el esquema anterior de metformina sola y esperar la falla para sumar otro fármaco.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 9, recomendación 9.6",
+   "texto": "Incorporate early use of a sodium-glucose cotransporter 2 (SGLT2) inhibitor, glucagon-like peptide 1 receptor agonist (GLP-1 RA)-based therapy, or their combination, in adults with type 2 diabetes, when appropriate, to achieve glycemic and weight management goals and provide cardiovascular and kidney benefit."
+  },
+  {
+   "donde": "ADA Standards of Care in Diabetes—2027, sección 9, recomendación 9.6",
+   "texto": "In adults with type 2 diabetes without severe hyperglycemia, metformin combined with an SGLT2 inhibitor and/or GLP-1 RA-based therapy can often achieve glycemic goals with minimal hypoglycemia risk and may avoid the need for insulin initiation."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: combinación temprana.",
+  "No: es el enfoque escalonado que la recomendación actual supera.",
+  "No: la combinación suele evitar la insulina si no hay hiperglucemia grave.",
+  "No: aporta riesgo de hipoglucemia y no el beneficio cardiorrenal."
+ ]
+},
     {
       "id": "mi-c148",
       "tipo": "conducta",
