@@ -7738,6 +7738,1440 @@ MP_CONTENIDO.agregar({
   "Correcta: el resultado positivo es poco confiable.",
   "No: el dolor no define la necesidad de confirmar."
  ]
+},
+{
+ "id": "gin-c234",
+ "tipo": "conducta",
+ "topic": "Ginecología · Sangrado posmenopáusico: endometrio delgado",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 57 años, sin menstruación desde los 51. Tuvo <span class='hy'>un solo sangrado escaso</span> hace una semana, que cedió sin tratamiento. No toma hormonas ni tiene factores de riesgo. El cuello es normal y el endometrio mide 3 mm en la ecografía transvaginal. ¿Qué haces?",
+ "options": [
+  "Vigilar sin tomar biopsia",
+  "Biopsia con cureta de Pipelle",
+  "Dilatación y curetaje",
+  "Histeroscopia diagnóstica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con un episodio único y escaso, endometrio de hasta 4 mm y sin factores de riesgo, basta la vigilancia. El valor predictivo negativo es cercano a 99 %.",
+ "pearl": "Si vuelve a sangrar, esa seguridad se pierde y hay que tomar biopsia.",
+ "trap": "Tomar biopsia a todas sin mirar el riesgo ni el grosor endometrial.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
+   "texto": "en la evaluación ecográfica tiene un grosor endometrial de hasta 4 mm, sólo requiere vigilancia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es de bajo riesgo y el endometrio es delgado.",
+  "No: con este perfil no es necesaria.",
+  "No: es invasiva y no está indicada aquí.",
+  "No: no hay sospecha de lesión focal."
+ ]
+},
+{
+ "id": "gin-c235",
+ "tipo": "conducta",
+ "topic": "Ginecología · Sangrado posmenopáusico: episodios repetidos",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 63 años sin factores de riesgo. Hace 5 meses consultó por manchado, el endometrio medía 4 mm y la dejaron en vigilancia. Desde entonces <span class='hy'>ha vuelto a sangrar tres veces</span>. La ecografía de hoy sigue igual y el cuello es normal. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Repetir la ecografía en 6 meses",
+  "Dar estrógeno vaginal por atrofia",
+  "Tomar biopsia de endometrio",
+  "Medir CA-125 en sangre"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ecografía sola basta para un primer episodio que no se repite. Si el sangrado recurre, se toma biopsia aunque el endometrio mida 4 mm o menos.",
+ "pearl": "Aunque es poco frecuente, puede haber cáncer sobre un endometrio atrófico.",
+ "trap": "Confiar otra vez en el grosor cuando el sangrado ya es recurrente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
+   "texto": "sólo aplica para mujeres con endometrio de hasta 4 mm y con HUA posmenopáusica en episodios iniciales, no recurrentes ni persistentes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de un posible cáncer.",
+  "No: asume la causa sin haber descartado cáncer.",
+  "Correcta: el sangrado recurrente obliga a tomar tejido.",
+  "No: no estudia el endometrio."
+ ]
+},
+{
+ "id": "gin-c236",
+ "tipo": "conducta",
+ "topic": "Ginecología · Sangrado posmenopáusico: biopsia benigna que no explica el cuadro",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "A una mujer de 65 años con diabetes le tomaron una biopsia con Pipelle por sangrado. El informe es de tejido benigno. <span class='hy'>Dos meses después sigue sangrando</span> y la ecografía sugiere una lesión focal en la cavidad. ¿Qué haces?",
+ "options": [
+  "Aceptar el resultado y vigilar",
+  "Dar progestágeno por 3 meses",
+  "Repetir el Pipelle en 6 meses",
+  "Histeroscopia con curetaje"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia con Pipelle es a ciegas y puede no tomar una lesión focal. Si el sangrado persiste, se estudia con histeroscopia y curetaje.",
+ "pearl": "La histeroscopia sirve además para resecar un pólipo o un mioma submucoso.",
+ "trap": "Descartar cáncer con una biopsia benigna mientras la paciente sigue sangrando.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
+   "texto": "en pacientes que persisten con sangrado uterino normal aún con resultado de patología benigno"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el sangrado persistente exige más estudio.",
+  "No: retrasa el diagnóstico de la lesión.",
+  "No: repite la misma limitación y demora el estudio.",
+  "Correcta: permite ver la lesión y tomar tejido."
+ ]
+},
+{
+ "id": "gin-c237",
+ "tipo": "datos",
+ "topic": "Ginecología · Sangrado posmenopáusico: causa más frecuente",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Estudias a un grupo de mujeres con <span class='hy'>sangrado uterino después de la menopausia</span>. La mayoría tuvo un sangrado leve que no se repitió. ¿Cuál es la causa más frecuente?",
+ "options": [
+  "Pólipo endometrial",
+  "Atrofia endometrial",
+  "Hiperplasia endometrial",
+  "Cáncer de endometrio"
+ ],
+ "correct": 1,
+ "whyCorrect": "La atrofia explica cerca de 60 % de los casos. Suele dar un sangrado leve, autolimitado y no recurrente.",
+ "pearl": "El cáncer de endometrio es cerca de 10 %: por eso todo sangrado se estudia.",
+ "trap": "Suponer que es atrofia sin haber estudiado a la paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
+   "texto": "la causa más común de sangrado uterino anormal posmenopáusico es la atrofia endometrial (60 %)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa de 25 a 30 % de los casos.",
+  "Correcta: causa cerca de 60 % de los casos.",
+  "No: causa de 5 a 10 % de los casos.",
+  "No: causa cerca de 10 % de los casos."
+ ]
+},
+{
+ "id": "gin-c238",
+ "tipo": "conducta",
+ "topic": "Ginecología · Sangrado posmenopáusico: hallazgo sin sangrado",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 60 años, <span class='hy'>sin sangrado desde la menopausia</span>. Una ecografía pedida por dolor de cadera informa endometrio de 6 mm, homogéneo. No toma hormonas ni tamoxifeno y no tiene factores de riesgo. El examen ginecológico es normal. ¿Qué le recomiendas?",
+ "options": [
+  "Biopsia, porque supera los 4 mm",
+  "Histeroscopia para ver la cavidad",
+  "Progestágeno y nueva ecografía",
+  "No tomar biopsia por este hallazgo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El umbral de 4 mm se validó en mujeres que sangran. Sin sangrado, ningún grosor aislado justifica una biopsia de rutina.",
+ "pearl": "Explícale que debe consultar si presenta cualquier sangrado.",
+ "trap": "Aplicar el punto de corte de 4 mm a una mujer sin síntomas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
+   "texto": "Tampoco se ha demostrado que en pacientes posmenopáusicas sin sangrado exista una medida de endometrio que justifique realizar biopsia indiscriminadamente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese umbral es para mujeres con sangrado.",
+  "No: no hay síntomas ni una lesión focal.",
+  "No: no hay una enfermedad que tratar.",
+  "Correcta: no sangra ni tiene factores de riesgo."
+ ]
+},
+{
+ "id": "gin-c239",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: hipertrigliceridemia",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 53 años, con útero, última menstruación hace 18 meses y <span class='hy'>sofocos que la despiertan cada noche</span>. Triglicéridos 390 mg/dL, sin eventos vasculares ni cáncer. Quiere terapia hormonal. ¿Qué esquema prefieres?",
+ "options": [
+  "Estrógeno conjugado y medroxiprogesterona",
+  "Estradiol oral y didrogesterona",
+  "Estradiol transdérmico y progesterona micronizada",
+  "Estradiol transdérmico como único fármaco"
+ ],
+ "correct": 2,
+ "whyCorrect": "La vía transdérmica evita el primer paso por el hígado y no sube los triglicéridos. Como tiene útero, necesita un progestágeno.",
+ "pearl": "La vía transdérmica tampoco se ha asociado con más trombosis venosa.",
+ "trap": "Escoger bien la vía y olvidar la protección del endometrio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Terapia hormonal",
+   "texto": "por lo cual lo debemos evitar en paciente con hipertrigliceridemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estrógeno oral sube los triglicéridos.",
+  "No: el estrógeno oral sube los triglicéridos.",
+  "Correcta: no sube los triglicéridos y protege el endometrio.",
+  "No: tiene útero y necesita un progestágeno."
+ ]
+},
+{
+ "id": "gin-c240",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: insuficiencia ovárica prematura",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 35 años con <span class='hy'>insuficiencia ovárica prematura</span> confirmada. Tiene pocos sofocos y ninguna contraindicación para hormonas. Pregunta si necesita tratamiento y por cuánto tiempo. ¿Qué le recomiendas?",
+ "options": [
+  "Terapia hormonal hasta la edad habitual de la menopausia",
+  "Terapia hormonal hasta que cedan los sofocos",
+  "Terapia hormonal durante 5 años como máximo",
+  "Solo calcio y vitamina D mientras tolere los síntomas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terapia repone lo que el ovario dejó de producir. Se mantiene hasta la edad promedio de la menopausia para proteger el hueso y el corazón, aunque haya pocos síntomas.",
+ "pearl": "Suele necesitar dosis de estrógeno más altas que la mujer de 50 años.",
+ "trap": "Tratarla como una menopausia natural y suspender al ceder los sofocos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Terapia hormonal",
+   "texto": "debe tratarse hasta la edad promedio de la menopausia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: protege el hueso y el sistema cardiovascular.",
+  "No: la indicación no depende solo de los sofocos.",
+  "No: ese límite la deja sin protección muy joven.",
+  "No: no corrige la falta de estrógeno."
+ ]
+},
+{
+ "id": "gin-c241",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: prevención de enfermedades crónicas",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 69 años, sana y <span class='hy'>sin sofocos ni síntomas vaginales</span>. Su densitometría es normal. Leyó que las hormonas previenen el infarto y la demencia y te pide que se las formules. ¿Qué le respondes?",
+ "options": [
+  "Iniciar estradiol transdérmico en dosis baja",
+  "No iniciarla: no se indica para ese fin",
+  "Iniciarla si el riesgo cardiovascular es bajo",
+  "Iniciarla durante un máximo de 2 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "La evidencia no apoya la terapia hormonal para prevenir enfermedad coronaria, ataque cerebrovascular o demencia. A su edad, además, los riesgos son mayores.",
+ "pearl": "El mejor balance se logra antes de los 60 años o en los primeros 10 años de menopausia.",
+ "trap": "Usar la terapia hormonal como tratamiento antienvejecimiento.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Terapia hormonal",
+   "texto": "no respaldan la terapia hormonal menopáusica para prevenir enfermedades crónicas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía no crea una indicación.",
+  "Correcta: no tiene síntomas ni otra indicación.",
+  "No: el riesgo bajo no crea una indicación.",
+  "No: limitar el tiempo no crea una indicación."
+ ]
+},
+{
+ "id": "gin-c242",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: mujer sin útero",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 51 años a quien le hicieron una <span class='hy'>histerectomía por miomas</span> a los 46. Desde hace 8 meses tiene bochornos intensos y duerme mal. No tiene contraindicaciones para hormonas. ¿Qué le formulas?",
+ "options": [
+  "Estrógeno con progestágeno continuo",
+  "Estrógeno con progestágeno cíclico",
+  "Progestágeno sin estrógeno",
+  "Estrógeno sin progestágeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "El progestágeno se agrega para proteger el endometrio. Sin útero basta el estrógeno.",
+ "pearl": "En mujeres sin útero, el estrógeno solo no aumentó de forma relevante el riesgo de cáncer de mama.",
+ "trap": "Agregar por costumbre un progestágeno que no necesita.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Terapia hormonal",
+   "texto": "Las mujeres sin útero que reciben TH sólo con estrógenos no tienen un mayor riesgo clínicamente significativo de cáncer de mama"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay endometrio que proteger.",
+  "No: no hay endometrio que proteger.",
+  "No: el estrógeno es el tratamiento de elección.",
+  "Correcta: controla los bochornos y basta sin útero."
+ ]
+},
+{
+ "id": "gin-c243",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: necesidad de anticoncepción",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 47 años con ciclos cada 40 a 70 días y bochornos. Empezó <span class='hy'>terapia hormonal hace un mes</span>. Tiene vida sexual activa y dejó el preservativo porque cree que las hormonas ya la protegen. ¿Qué le aclaras?",
+ "options": [
+  "Está protegida: suprime la ovulación",
+  "Está protegida desde el tercer mes",
+  "Necesita además un anticonceptivo",
+  "No necesita: a su edad ya no ovula"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terapia hormonal rara vez suprime la ovulación. En la perimenopausia puede haber ovulación hasta la última menstruación.",
+ "pearl": "El dispositivo de levonorgestrel sirve como anticonceptivo y protege el endometrio.",
+ "trap": "Confundir las dosis de la terapia hormonal con las de un anticonceptivo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Terapia hormonal",
+   "texto": "La terapia hormonal no debe utilizarse como anticoncepción, ya que rara vez suprime la ovulación o altera sustancialmente el moco cervical"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: rara vez suprime la ovulación.",
+  "No: el tiempo de uso no la hace anticonceptiva.",
+  "Correcta: todavía puede ovular y quedar en embarazo.",
+  "No: puede ovular hasta la última menstruación."
+ ]
+},
+{
+ "id": "gin-c244",
+ "tipo": "conducta",
+ "topic": "Ginecología · Terapia hormonal: sangrado antes de iniciarla",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 58 años que pide terapia hormonal por sofocos. Al interrogarla cuenta <span class='hy'>dos sangrados vaginales en el último mes</span>, que no consultó. Su última menstruación fue hace 6 años. PA 120/76 mmHg. ¿Qué haces primero?",
+ "options": [
+  "Iniciar la vía transdérmica",
+  "Iniciar con dosis baja y vigilar",
+  "Iniciar con progestágeno continuo",
+  "Estudiar la causa del sangrado"
+ ],
+ "correct": 3,
+ "whyCorrect": "El sangrado vaginal sin explicación es una contraindicación. Hay que descartar cáncer de endometrio antes de formular hormonas.",
+ "pearl": "También la contraindican el cáncer de mama, el infarto, el ataque cerebrovascular y la trombosis no provocada.",
+ "trap": "Atribuir el sangrado a la menopausia y tratarlo con hormonas.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 1 de terapia hormonal",
+   "texto": "Sangrado vaginal inexplicable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía no quita la contraindicación.",
+  "No: puede estimular un cáncer no diagnosticado.",
+  "No: puede ocultar un cáncer de endometrio.",
+  "Correcta: el sangrado se aclara antes de tratar."
+ ]
+},
+{
+ "id": "gin-c245",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Tiroides en el embarazo: Graves en el primer trimestre",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer con enfermedad de Graves controlada con <span class='hy'>metimazol</span>. Consulta con prueba de embarazo positiva; tiene 6 semanas. TSH 0,05 mUI/L y T4 libre apenas por encima del rango. ¿Qué haces con el tratamiento?",
+ "options": [
+  "Cambiar a propiltiouracilo",
+  "Continuar con metimazol",
+  "Dar yodo radiactivo",
+  "Programar tiroidectomía ya"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el primer trimestre se evita el metimazol por su riesgo de malformaciones y se prefiere el propiltiouracilo.",
+ "pearl": "Más adelante se puede volver al metimazol, porque el propiltiouracilo es más tóxico para el hígado.",
+ "trap": "Dejar el metimazol porque ya tenía bien controlada la enfermedad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "se evita el metimazol durante el primer trimestre debido a los posibles efectos teratogénicos, y se prefiere el propiltiouracilo (PTU) al comienzo del embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el antitiroideo preferido en el primer trimestre.",
+  "No: tiene riesgo teratogénico en esta etapa.",
+  "No: está contraindicado en el embarazo.",
+  "No: rara vez es la primera opción; se prefiere el segundo trimestre."
+ ]
+},
+{
+ "id": "gin-c246",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Tiroides en el embarazo: hiperémesis con TSH suprimida",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 10 semanas con vómito incoercible, cetonuria y pérdida de 6 % del peso. <span class='hy'>TSH 0,02 mUI/L, T4 libre alta y TrAb negativos</span>. No tiene bocio ni signos oculares. Además de hidratar y dar antieméticos, ¿qué haces con la tiroides?",
+ "options": [
+  "Iniciar propiltiouracilo",
+  "Iniciar metimazol",
+  "Dar solución de yodo",
+  "Observar sin antitiroideos"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hCG estimula el receptor de TSH y causa una tirotoxicosis pasajera. Los TrAb negativos van en contra de Graves.",
+ "pearl": "Suele resolverse sola cerca de la semana 20.",
+ "trap": "Diagnosticar Graves solo por la TSH suprimida.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "No requiere uso de antitiroideos de forma rutinaria y se resuelve sola cerca de la semana 20"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es enfermedad de Graves.",
+  "No: no lo necesita y es teratogénico en esta etapa.",
+  "No: no está indicada en este cuadro pasajero.",
+  "Correcta: es pasajera y se maneja con soporte."
+ ]
+},
+{
+ "id": "gin-c247",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Tiroides en el embarazo: confirmar la causa del hipertiroidismo",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 22 semanas con temblor, palpitaciones y bocio difuso. TSH indetectable y T4 libre al doble del límite. No ha tenido vómito. ¿Qué examen pides para <span class='hy'>confirmar enfermedad de Graves</span>?",
+ "options": [
+  "Gammagrafía tiroidea con tecnecio",
+  "Anticuerpos contra el receptor de TSH",
+  "Captación de yodo radiactivo",
+  "Anticuerpos antiperoxidasa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los TrAb positivos confirman la enfermedad de Graves sin exponer al feto a radiación.",
+ "pearl": "En la ecografía Doppler, un aumento difuso y marcado de la vascularización también orienta a Graves.",
+ "trap": "Pedir una gammagrafía, como en la mujer que no está en embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "se debe medir lo TrAbs (anticuerpos contra el receptor de TSH), si son positivos confirman enfermedad de Graves"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone al feto a radiación.",
+  "Correcta: son específicos y no irradian.",
+  "No: el yodo radiactivo está contraindicado.",
+  "No: indican autoinmunidad, pero no confirman Graves."
+ ]
+},
+{
+ "id": "gin-c248",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Tiroides en el embarazo: levotiroxina que no hace efecto",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 18 semanas que venía bien controlada con levotiroxina. Hace 6 semanas empezó calcio y sulfato ferroso y <span class='hy'>toma todo junto al desayuno</span>. La TSH subió de 2,1 a 6,8 mUI/L. No olvida las dosis. ¿Qué corriges primero?",
+ "options": [
+  "Agregar liotironina",
+  "Suspender el calcio y el hierro",
+  "Separar las tomas al menos 3 horas",
+  "Cambiar a extracto de tiroides"
+ ],
+ "correct": 2,
+ "whyCorrect": "El calcio y el hierro disminuyen la absorción de la levotiroxina. Debe tomarla en ayunas y separada al menos 3 horas de ellos.",
+ "pearl": "También puede tomarla de noche, 3 horas después de cenar.",
+ "trap": "Subir dosis repetidamente sin preguntar cómo la toma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "Debe separarse al menos 3 horas de los suplementos de calcio y de hierro para evitar interferencias en su absorción"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la T3 no se recomienda en el embarazo.",
+  "No: los necesita; basta con separar las tomas.",
+  "Correcta: corrige la causa de la mala absorción.",
+  "No: no se recomienda en el embarazo."
+ ]
+},
+{
+ "id": "gin-c249",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Tiroides en el embarazo: levotiroxina después del parto",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "En el primer trimestre le hallaron TSH de 5,4 mUI/L persistente, con <span class='hy'>anti-TPO negativos</span>, y recibió levotiroxina 50 µg/día. No tenía enfermedad tiroidea previa. Acaba de tener un parto normal y la TSH es 1,9 mUI/L. ¿Qué haces?",
+ "options": [
+  "Mantener 50 µg al día de por vida",
+  "Aumentar la dosis por la lactancia",
+  "Reducir la dosis en 30 %",
+  "Suspenderla y medir la TSH en 6 a 8 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si la TSH estuvo entre 4 y 10, los anti-TPO son negativos y la dosis es de 50 µg o menos, se suspende y se reevalúa.",
+ "pearl": "Si la TSH fue mayor de 10 o los anti-TPO son positivos, se reduce la dosis en 30 %.",
+ "trap": "Dejar tratamiento permanente por una alteración que apareció en el embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "debe suspender la levotiroxina y reevaluar TSH en 6 a 8 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede que ya no la necesite.",
+  "No: la lactancia no aumenta la necesidad.",
+  "No: aplica con anti-TPO positivos o TSH mayor de 10.",
+  "Correcta: cumple las condiciones para suspenderla."
+ ]
+},
+{
+ "id": "gin-c250",
+ "tipo": "datos",
+ "topic": "Obstetricia · Tiroides en el embarazo: yodo radiactivo y embarazo futuro",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 29 años que recibió <span class='hy'>yodo radiactivo</span> por enfermedad de Graves hace un mes. Quiere quedar en embarazo pronto. ¿Cuánto tiempo mínimo debe esperar desde el tratamiento?",
+ "options": [
+  "1 mes",
+  "3 meses",
+  "6 meses",
+  "24 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda esperar 6 meses después del yodo radiactivo antes de buscar embarazo, con la función tiroidea controlada.",
+ "pearl": "Mientras espera necesita un anticonceptivo eficaz.",
+ "trap": "Autorizar el embarazo apenas se normaliza la T4.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea",
+   "texto": "En pacientes que recibieron yodo radioactivo preconcepcional se recomienda haber pasado 6 meses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un plazo insuficiente.",
+  "No: es un plazo insuficiente.",
+  "Correcta: es el plazo recomendado.",
+  "No: alarga la espera sin necesidad."
+ ]
+},
+{
+ "id": "gin-c251",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Epilepsia con carbamazepina",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 24 años con epilepsia, sin crisis desde hace 2 años con <span class='hy'>carbamazepina</span>. No quiere cambiarla ni aceptar un dispositivo intrauterino. ¿Qué método conserva su eficacia con ese medicamento?",
+ "options": [
+  "Píldora combinada",
+  "Medroxiprogesterona trimestral",
+  "Píldora de solo progestágeno",
+  "Anillo vaginal"
+ ],
+ "correct": 1,
+ "whyCorrect": "La carbamazepina induce enzimas hepáticas y baja los niveles de las píldoras y el anillo. La medroxiprogesterona de depósito es categoría 1.",
+ "pearl": "Los dispositivos intrauterinos tampoco interactúan y son los métodos de elección.",
+ "trap": "Creer que toda opción de solo progestágeno es confiable con inductores enzimáticos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "El DMPA es seguro en mujeres que toman cualquier medicamento antiepiléptico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el inductor reduce su eficacia.",
+  "Correcta: no pierde eficacia con el inductor.",
+  "No: el inductor reduce su eficacia.",
+  "No: el inductor reduce su eficacia."
+ ]
+},
+{
+ "id": "gin-c252",
+ "tipo": "diagnostico",
+ "topic": "Anticoncepción · Lamotrigina y píldora combinada",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 27 años con epilepsia bien controlada con <span class='hy'>lamotrigina</span>. Empezó un anticonceptivo oral combinado hace 5 semanas y ha tenido 3 crisis. No ha olvidado dosis ni trasnochado. ¿Cuál es la explicación más probable?",
+ "options": [
+  "La lamotrigina anuló el anticonceptivo",
+  "El progestágeno causa convulsiones",
+  "El estrógeno bajó los niveles de lamotrigina",
+  "El anticonceptivo elevó los niveles de lamotrigina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticonceptivos con estrógeno bajan la concentración de lamotrigina y pueden desencadenar crisis.",
+ "pearl": "Con lamotrigina son buenas opciones la píldora de solo progestágeno, el implante o un dispositivo intrauterino.",
+ "trap": "Buscar solo si el antiepiléptico daña el anticonceptivo, y no lo contrario.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "como la lamotrigina, disminuyen su biodisponibilidad al combinarse con AHC, lo que incrementa el riesgo de convulsiones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso no explica las crisis.",
+  "No: no es el mecanismo de este cuadro.",
+  "Correcta: la interacción reduce la lamotrigina.",
+  "No: ocurre lo contrario."
+ ]
+},
+{
+ "id": "gin-c253",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Lupus con antifosfolípidos",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 31 años con lupus inactivo y <span class='hy'>anticuerpos antifosfolípidos positivos</span> en dos mediciones. Nunca ha tenido trombosis. Sus plaquetas son normales y sus menstruaciones, escasas. ¿Qué método tiene menos restricciones para ella?",
+ "options": [
+  "Dispositivo intrauterino de cobre",
+  "Medroxiprogesterona trimestral",
+  "Parche anticonceptivo",
+  "Píldora combinada en dosis baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con antifosfolípidos positivos, el dispositivo de cobre es categoría 1. Los combinados son categoría 4 y la medroxiprogesterona, 3.",
+ "pearl": "El implante y el dispositivo de levonorgestrel son categoría 2.",
+ "trap": "Formular estrógeno porque el lupus está inactivo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "Los métodos LARC, especialmente el DIU-Cu, son los métodos preferidos debido a su nulo impacto sobre la enfermedad"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no tiene hormonas y es categoría 1.",
+  "No: es categoría 3 por su posible relación con trombosis.",
+  "No: tiene estrógeno, categoría 4.",
+  "No: tiene estrógeno, categoría 4 en cualquier dosis."
+ ]
+},
+{
+ "id": "gin-c254",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Trombocitopenia grave",
+ "difficulty": "avanzada",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 26 años con trombocitopenia inmune y <span class='hy'>plaquetas en 18.000/µL</span>. Sus menstruaciones son muy abundantes y tiene anemia. Los anticuerpos antifosfolípidos son negativos. ¿Qué método la protege del embarazo y ayuda más con el sangrado?",
+ "options": [
+  "Dispositivo de cobre",
+  "Medroxiprogesterona trimestral",
+  "Ligadura de trompas",
+  "Dispositivo de levonorgestrel"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dispositivo de levonorgestrel reduce el sangrado menstrual. El de cobre puede aumentarlo y, como la medroxiprogesterona, es categoría 3.",
+ "pearl": "El cobre es ideal con antifosfolípidos, pero no con trombocitopenia grave.",
+ "trap": "Elegir el cobre por no tener hormonas, sin pensar en el sangrado.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "El DIU-LNG es la opción más favorable en estos casos, ya que reduce significativamente el sangrado menstrual"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede aumentar el sangrado menstrual.",
+  "No: es categoría 3 por el sangrado irregular.",
+  "No: es una cirugía con alto riesgo de sangrado.",
+  "Correcta: es eficaz y reduce el sangrado."
+ ]
+},
+{
+ "id": "gin-c255",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Emergencia a los 4 días y obesidad",
+ "difficulty": "dificil",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 28 años con <span class='hy'>IMC de 36 kg/m²</span>. Tuvo una relación sin protección hace 100 horas. La prueba de embarazo es negativa y no tiene signos de infección pélvica. Quiere la opción más eficaz. ¿Cuál le ofreces?",
+ "options": [
+  "Levonorgestrel 1,5 mg",
+  "Dispositivo de cobre",
+  "Régimen de Yuzpe",
+  "Levonorgestrel 3 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dispositivo de cobre es el método más eficaz, sirve hasta las 120 horas y no pierde eficacia con la obesidad.",
+ "pearl": "Si no lo acepta, la alternativa es el ulipristal, también hasta las 120 horas.",
+ "trap": "Dar levonorgestrel fuera de tiempo y a una mujer con obesidad.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "La obesidad reduce la eficacia de la píldora de LNG, pero no afecta significativamente al AU ni al DIU-Cu"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está fuera de tiempo y la obesidad reduce su eficacia.",
+  "Correcta: es el más eficaz y está dentro de las 120 horas.",
+  "No: solo sirve hasta las 72 horas.",
+  "No: doblar la dosis no corrige el retraso."
+ ]
+},
+{
+ "id": "gin-c256",
+ "tipo": "conducta",
+ "topic": "Anticoncepción · Vómito tras la píldora de emergencia",
+ "difficulty": "basica",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 20 años que tomó levonorgestrel 1,5 mg a las 12 horas de una relación sin protección. <span class='hy'>Vomitó 90 minutos después</span>. Ya se siente bien. ¿Qué le indicas?",
+ "options": [
+  "Repetir la dosis con un antiemético",
+  "Nada: ya se absorbió lo suficiente",
+  "Tomar la mitad de la dosis",
+  "Esperar y hacer una prueba en 3 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "El vómito en las primeras 3 horas puede reducir la eficacia. Se repite la dosis completa junto con un antiemético.",
+ "pearl": "Ofrécele después un método regular.",
+ "trap": "Suponer que en 90 minutos ya se absorbió todo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
+   "texto": "El vómito en las primeras 3 horas después de la ingesta del AE puede reducir su eficacia, por lo que se recomienda administrar una nueva dosis junto con un medicamento antiemético"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: vomitó antes de las 3 horas.",
+  "No: antes de las 3 horas la absorción es incierta.",
+  "No: se repite la dosis completa.",
+  "No: pierde la oportunidad de prevenir el embarazo."
+ ]
+},
+{
+ "id": "gin-c257",
+ "tipo": "diagnostico",
+ "topic": "Control prenatal · Diabetes gestacional: un solo valor alterado",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Gestante de 26 semanas. Le hacen la curva de tolerancia con 75 g de glucosa: ayunas 86 mg/dL, 1 hora 171 mg/dL y <span class='hy'>2 horas 159 mg/dL</span>. ¿Cómo la interpretas?",
+ "options": [
+  "Normal: el ayuno no está alterado",
+  "Dudosa: hay que repetirla",
+  "Prediabetes del embarazo",
+  "Diabetes gestacional"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la prueba de un paso basta un valor alterado. El límite es 92 mg/dL en ayunas, 180 a la hora y 153 a las 2 horas.",
+ "pearl": "Los dos valores alterados se exigen en la curva de 100 g, no en la de 75 g.",
+ "trap": "Pedir dos valores alterados en la curva de 75 g.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2025, tabla 2 de diabetes gestacional",
+   "texto": "Un solo valor alterado hace diagnóstico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el valor de las 2 horas está alterado.",
+  "No: un valor alterado ya hace el diagnóstico.",
+  "No: no es una categoría de esta prueba.",
+  "Correcta: el valor de las 2 horas supera 153 mg/dL."
+ ]
+},
+{
+ "id": "gin-c258",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Sangrado por desgarro",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Puérpera de 40 minutos con 900 mL de sangrado medido. <span class='hy'>El útero está firme</span> y hay un desgarro del cuello que sangra activamente. FC 118 lpm, PA 96/60 mmHg. Mientras se prepara la sutura, ¿qué medicamento le das?",
+ "options": [
+  "Metilergonovina 0,2 mg intramuscular",
+  "Ácido tranexámico 1 g intravenoso",
+  "Misoprostol 800 µg sublingual",
+  "Carbetocina 100 µg intravenosa"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ácido tranexámico reduce la mortalidad por hemorragia con cualquiera de las causas, no solo con atonía. Se pasa en 10 minutos.",
+ "pearl": "Su efecto baja 10 % por cada 15 minutos de retraso.",
+ "trap": "Reservarlo para la atonía o para cuando fallan los uterotónicos.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "es una intervención salvadora de vidas que aplica a cualquier paciente con hemorragia postparto, independientemente de la causa"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el útero ya está contraído.",
+  "Correcta: sirve sin importar la causa del sangrado.",
+  "No: el útero ya está contraído.",
+  "No: el útero ya está contraído."
+ ]
+},
+{
+ "id": "gin-c259",
+ "tipo": "datos",
+ "topic": "Hemorragia posparto · Ventana del ácido tranexámico",
+ "difficulty": "basica",
+ "src": "udea_gin26",
+ "vignette": "Remiten a una puérpera con hemorragia activa. El hospital de origen <span class='hy'>no le dio ácido tranexámico</span> y debes decidir si aún sirve. ¿Después de cuántas horas ya no se espera beneficio?",
+ "options": [
+  "1 hora",
+  "2 horas",
+  "3 horas",
+  "6 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La eficacia disminuye 10 % por cada 15 minutos de retraso y desaparece después de 3 horas.",
+ "pearl": "Sin coágulo que preservar, un antifibrinolítico no tiene sobre qué actuar.",
+ "trap": "Dejarlo como último recurso.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "disminuía un 10 % por cada 15 minutos que se retrasara la administración del medicamento, dejándonos sin ningún beneficio luego de 3 horas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún hay beneficio.",
+  "No: aún hay beneficio, aunque menor.",
+  "Correcta: es el límite de la ventana.",
+  "No: el beneficio ya se perdió."
+ ]
+},
+{
+ "id": "gin-c260",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Persistencia tras la primera dosis",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Puérpera con hemorragia por atonía. Recibió oxitocina y <span class='hy'>ácido tranexámico 1 g hace 35 minutos</span>, a los 20 minutos del parto. El sangrado sigue. ¿Qué haces con el ácido tranexámico?",
+ "options": [
+  "Repetir 1 g intravenoso en 10 minutos",
+  "Iniciar una infusión de 1 g en 8 horas",
+  "No repetirlo por riesgo de trombosis",
+  "Repetir 1 g después de 3 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el sangrado persiste 30 minutos después de la primera dosis, se da una segunda de 1 g en 10 minutos.",
+ "pearl": "El estudio WOMAN no encontró más eventos trombóticos.",
+ "trap": "Copiar el esquema de infusión que se usa en trauma.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "en caso de persistir la hemorragia luego de 30 minutos de haber sido administrado se recomienda administrar una segunda dosis también de 1 gramo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: pasaron más de 30 minutos y sigue sangrando.",
+  "No: no hay evidencia de la infusión en este contexto.",
+  "No: no aumentó la trombosis en el estudio principal.",
+  "No: se pierde la ventana de beneficio."
+ ]
+},
+{
+ "id": "gin-c261",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Uterotónico en preeclampsia",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Puérpera con preeclampsia, PA de <span class='hy'>128/80 mmHg con labetalol</span>. Tiene atonía y sigue sangrando pese a masaje, oxitocina en dosis correcta y ácido tranexámico. ¿Qué uterotónico agregas?",
+ "options": [
+  "Metilergonovina intramuscular",
+  "Metilergonovina intravenosa lenta",
+  "Misoprostol sublingual",
+  "Oxitocina en bolo rápido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La metilergonovina está contraindicada en todo trastorno hipertensivo, aunque la presión esté controlada. El misoprostol es la alternativa.",
+ "pearl": "También se evita la metilergonovina si hay antecedente de ataque cerebrovascular.",
+ "trap": "Guiarse por la presión actual y pasar por alto el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "está contraindicado en pacientes con diagnóstico de trastorno hipertensivo, independientemente de que tengan las cifras tensionales controladas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene un trastorno hipertensivo.",
+  "No: tiene un trastorno hipertensivo; la vía no lo cambia.",
+  "Correcta: es de segunda línea y no tiene esa contraindicación.",
+  "No: el bolo rápido puede causar hipotensión."
+ ]
+},
+{
+ "id": "gin-c262",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Fibrinógeno bajo",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Puérpera con hemorragia no masiva que continúa. Hemoglobina 8,6 g/dL, plaquetas 94.000/µL, <span class='hy'>fibrinógeno 130 mg/dL</span> y tiempos de coagulación normales. ¿Qué hemoderivado le transfundes primero?",
+ "options": [
+  "Glóbulos rojos",
+  "Plaquetas",
+  "Plasma fresco",
+  "Crioprecipitado"
+ ],
+ "correct": 3,
+ "whyCorrect": "El fibrinógeno por debajo de 200 mg/dL se corrige. El crioprecipitado lo aporta en mayor concentración que el plasma y con menos volumen.",
+ "pearl": "El fibrinógeno bajo predice hemorragia grave y transfusión masiva.",
+ "trap": "Pedir hemoglobina y plaquetas y olvidar el fibrinógeno.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el punto de corte crítico indicativo de transfusión es 200 mg/dl"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la indicación es una hemoglobina menor de 7 g/dL.",
+  "No: la indicación es un recuento menor de 50.000/µL.",
+  "No: aporta poco fibrinógeno y exige mucho volumen.",
+  "Correcta: corrige el fibrinógeno con poco volumen."
+ ]
+},
+{
+ "id": "gin-c263",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Elección del líquido",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Puérpera en choque por hemorragia: FC 128 lpm, PA 82/50 mmHg. Vas a dar un primer bolo de 4 mL/kg <span class='hy'>mientras llega la sangre</span>. ¿Qué líquido escoges?",
+ "options": [
+  "Solución salina al 0,9 % tibia",
+  "Lactato de Ringer tibio",
+  "Lactato de Ringer a temperatura ambiente",
+  "Solución salina al 0,9 % a temperatura ambiente"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se prefiere una solución balanceada y tibia. La salina puede empeorar la acidosis y el líquido frío causa hipotermia.",
+ "pearl": "Acidosis, hipotermia, coagulopatía e hipocalcemia aumentan la mortalidad.",
+ "trap": "Creer que un líquido a temperatura ambiente no enfría a la paciente.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "la recomendación es que los líquidos se precalienten y se administren tibios en el contexto de hemorragia postparto"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "es el Lactato de Ringer, que debería ser la primera opción en pacientes con hemorragia obstétrica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su exceso de cloro empeora la acidosis.",
+  "Correcta: es balanceado y no enfría a la paciente.",
+  "No: puede causar hipotermia.",
+  "No: aporta exceso de cloro y puede causar hipotermia."
+ ]
+},
+{
+ "id": "gin-c264",
+ "tipo": "conducta",
+ "topic": "Hemorragia posparto · Calcio tras la transfusión",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Puérpera que recibió <span class='hy'>7 unidades de glóbulos rojos</span>, plasma y plaquetas. El útero está firme, pero sangra por los sitios de punción. Fibrinógeno 265 mg/dL, plaquetas 88.000/µL, temperatura 36,5 °C, calcio ionizado 0,92 mmol/L. ¿Qué corriges?",
+ "options": [
+  "El recuento de plaquetas",
+  "El nivel de fibrinógeno",
+  "El tono uterino con misoprostol",
+  "El calcio ionizado"
+ ],
+ "correct": 3,
+ "whyCorrect": "El citrato de los hemoderivados atrapa el calcio, necesario para coagular. Se repone si el calcio ionizado es menor de 1,16.",
+ "pearl": "Mide el calcio ionizado con frecuencia durante una transfusión masiva.",
+ "trap": "Seguir transfundiendo sin medir el calcio.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "un nivel de calcio ionizado por debajo de 1,16 es un predictor independiente de hemorragia postparto severa"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es mayor de 50.000/µL.",
+  "No: es mayor de 200 mg/dL.",
+  "No: el útero está firme.",
+  "Correcta: está bajo por el citrato de las transfusiones."
+ ]
+},
+{
+ "id": "gin-c265",
+ "tipo": "diagnostico",
+ "topic": "Hemorragia posparto · Dificultad respiratoria tras la transfusión",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Puérpera de 25 años que recibió 2 unidades de glóbulos rojos. Tres horas después tiene disnea, <span class='hy'>fiebre de 38,3 °C y PA 88/54 mmHg</span>. SpO₂ 84 % e infiltrados bilaterales. No tiene ingurgitación yugular y la función cardiaca es normal en la ecografía. ¿Qué tiene?",
+ "options": [
+  "Lesión pulmonar aguda por transfusión",
+  "Sobrecarga circulatoria por transfusión",
+  "Miocardiopatía periparto",
+  "Reacción hemolítica aguda"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión pulmonar aguda aparece en las primeras 6 horas de la transfusión. Los neutrófilos activados dañan el endotelio y causan edema no cardiogénico.",
+ "pearl": "La sobrecarga circulatoria suele dar hipertensión y signos de congestión.",
+ "trap": "Dar diurético a todo edema pulmonar tras una transfusión.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "se define clínicamente como el inicio de una lesión pulmonar aguda dentro de las 6 horas posteriores a una transfusión"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es un edema no cardiogénico en las primeras 6 horas.",
+  "No: no hay congestión y la presión está baja.",
+  "No: la función cardiaca es normal.",
+  "No: no explica los infiltrados bilaterales."
+ ]
+},
+{
+ "id": "gin-c266",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección intraamniótica: fiebre en el trabajo de parto",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 39 semanas con 5 cm de dilatación. <span class='hy'>Temperatura oral de 38,2 °C en una sola toma</span>. La frecuencia cardiaca fetal es de 138 lpm, el líquido es claro y los leucocitos son 11.000/µL. ¿Qué haces ahora?",
+ "options": [
+  "Repetir la temperatura en 30 minutos",
+  "Hacer una amniocentesis",
+  "Indicar una cesárea",
+  "Pedir hemocultivos y esperar el resultado"
+ ],
+ "correct": 0,
+ "whyCorrect": "Entre 38 y 38,9 °C, la fiebre se confirma con otra toma a los 30 minutos. Con 39 °C o más basta una sola.",
+ "pearl": "Fiebre más leucocitosis, flujo cervical purulento o taquicardia fetal hacen sospechar infección intraamniótica.",
+ "trap": "Diagnosticar corioamnionitis con una sola toma de 38,2 °C.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "una temperatura oral entre 38 y 38,9 °C que persiste tras repetirse la medición a los 30 minutos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: con esta cifra hay que confirmar que la fiebre persiste.",
+  "No: es invasiva y no define la conducta en este momento.",
+  "No: no hay una indicación obstétrica.",
+  "No: retrasa la decisión y aún falta confirmar la fiebre."
+ ]
+},
+{
+ "id": "gin-c267",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Infección intraamniótica: antibiótico después del parto",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer que recibió ampicilina y gentamicina en el trabajo de parto por infección intraamniótica. Tuvo un <span class='hy'>parto vaginal</span> hace 2 horas. Está sin fiebre, el útero no duele y no tiene otros factores de riesgo. ¿Qué haces con los antibióticos?",
+ "options": [
+  "Completar 7 días por vía oral",
+  "Completar 48 horas sin fiebre",
+  "Suspenderlos",
+  "Agregar clindamicina por 24 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Después de un parto vaginal sin complicaciones, el riesgo de endometritis es bajo y no se continúan de rutina.",
+ "pearl": "Si nace por cesárea se da al menos una dosis más. Con bacteriemia o fiebre persistente se prolongan.",
+ "trap": "Completar un ciclo de días como si la infección siguiera activa.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "Los antibióticos administrados durante el intraparto por sospecha o confirmación de infección intraamniótica no deberían continuarse en el posparto"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene factores para prolongarlos.",
+  "No: ya no tiene fiebre y el parto fue vaginal.",
+  "Correcta: su riesgo de endometritis es bajo.",
+  "No: la cesárea es la que exige más antibiótico."
+ ]
+},
+{
+ "id": "gin-c268",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Infección intraamniótica: señales en la monitoría fetal",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 40 semanas en trabajo de parto, sin fiebre. La línea de base fetal <span class='hy'>subió de 130 a 158 lpm sin desaceleraciones previas</span>. Desde hace una hora hay variabilidad reducida y no hay aceleraciones. ¿Qué explica mejor este trazado?",
+ "options": [
+  "Hipoxia de evolución gradual",
+  "Sueño profundo fetal",
+  "Inflamación o infección intraamniótica",
+  "Compresión del cordón umbilical"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un aumento mayor de 10 % en la línea de base, no precedido por desaceleraciones, sugiere inflamación fetal aunque no llegue a 160 lpm.",
+ "pearl": "Puede aparecer antes que la fiebre materna.",
+ "trap": "Considerar normal toda línea de base menor de 160 lpm.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "debe suscitar sospecha de inflamación o infección intraamniótica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las desaceleraciones aparecen antes del aumento.",
+  "No: la línea de base es normal y dura hasta 50 minutos.",
+  "Correcta: la línea subió sin desaceleraciones previas.",
+  "No: produce desaceleraciones variables."
+ ]
+},
+{
+ "id": "gin-c269",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anticoagulación: falla renal grave",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 24 semanas con trombosis venosa femoral aguda. Tiene enfermedad renal con <span class='hy'>depuración de creatinina de 20 mL/min</span>. No sangra y las plaquetas son normales. ¿Con qué la anticoagulas?",
+ "options": [
+  "Heparina no fraccionada",
+  "Enoxaparina 1 mg/kg cada 12 horas",
+  "Rivaroxabán",
+  "Fondaparinux"
+ ],
+ "correct": 0,
+ "whyCorrect": "La heparina de bajo peso se elimina por el riñón y se acumula. La no fraccionada también se elimina por el hígado y no cruza la placenta.",
+ "pearl": "Además se revierte con protamina y su efecto termina pronto.",
+ "trap": "Usar la dosis habitual de enoxaparina sin revisar la función renal.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Se prefiere también sobre las HBPM en pacientes con función renal gravemente reducida (depuración de creatinina <30 mL/min)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no depende solo del riñón y es segura para el feto.",
+  "No: se acumula con esta función renal.",
+  "No: no se recomienda en el embarazo.",
+  "No: se acumula en falla renal y cruza la placenta."
+ ]
+},
+{
+ "id": "gin-c270",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anticoagulación: válvula mecánica con dosis baja de warfarina",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Mujer con <span class='hy'>válvula mitral mecánica</span>, 5 semanas de embarazo. Mantiene el INR en meta con warfarina 4 mg al día. Conoce los riesgos fetales y su prioridad es evitar una trombosis de la válvula. ¿Cuál opción es adecuada?",
+ "options": [
+  "Cambiar a enoxaparina 40 mg al día",
+  "Cambiar a apixabán 5 mg cada 12 horas",
+  "Continuar warfarina con control del INR",
+  "Suspender y dar aspirina hasta la semana 13"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con 5 mg al día o menos es razonable continuar la warfarina. El riesgo de embriopatía es bajo y es el anticoagulante que mejor previene la trombosis valvular.",
+ "pearl": "La alternativa es enoxaparina en dosis terapéutica, ajustada por anti-Xa, en el primer trimestre.",
+ "trap": "Suspender la warfarina en toda gestante sin mirar la dosis ni la indicación.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "es razonable continuar con warfarina durante los tres trimestres del embarazo si la dosis necesaria para lograr un INR terapéutico es ≤5 mg por día"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una dosis profiláctica y no protege la válvula.",
+  "No: no se recomienda en el embarazo.",
+  "Correcta: usa una dosis baja y prefiere la mayor protección.",
+  "No: la aspirina sola no protege una válvula mecánica."
+ ]
+},
+{
+ "id": "gin-c271",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anticoagulación: válvula mecánica con dosis alta de warfarina",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Mujer con válvula aórtica mecánica que necesita <span class='hy'>warfarina 8 mg al día</span> para mantener el INR en meta. Tiene 5 semanas de embarazo y función renal normal. Hay disponibilidad de niveles de anti-Xa. ¿Qué haces en el primer trimestre?",
+ "options": [
+  "Continuar warfarina en la misma dosis",
+  "Enoxaparina en dosis fija cada 24 horas",
+  "Bajar la warfarina a 5 mg al día",
+  "Enoxaparina cada 12 horas según anti-Xa"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con más de 5 mg al día aumenta el riesgo de embriopatía. Se cambia a enoxaparina ajustada por anti-Xa antes de las 6 semanas.",
+ "pearl": "Desde el segundo trimestre puede volver a la warfarina.",
+ "trap": "Bajar la dosis de warfarina y dejar la válvula sin protección.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "se cambie Warfarina por HBPM ajustada por dosis antes de las 6 semanas de gestación y durante el primer trimestre"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esa dosis tiene más riesgo de embriopatía.",
+  "No: una válvula mecánica exige ajuste con anti-Xa.",
+  "No: el INR quedaría por debajo de la meta.",
+  "Correcta: evita la embriopatía y mantiene la protección."
+ ]
+},
+{
+ "id": "gin-c272",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anticoagulación: trabajo de parto con warfarina",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Gestante de 36 semanas con válvula mecánica, <span class='hy'>todavía con warfarina</span>. Llega con 6 cm de dilatación y contracciones regulares. INR 2,9. La monitoría fetal es normal. ¿Cuál es la conducta?",
+ "options": [
+  "Revertir la anticoagulación y dejar seguir el parto vaginal",
+  "Revertir la anticoagulación y hacer cesárea",
+  "Cambiar a heparina y dejar seguir el parto vaginal",
+  "Cambiar a heparina y hacer cesárea en 36 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La warfarina cruza la placenta y el feto tarda más en normalizar el INR. La cesárea disminuye el riesgo de hemorragia intracraneal en el parto.",
+ "pearl": "Se cambia a heparina al menos 2 semanas antes del parto programado.",
+ "trap": "Pensar que al corregir el INR materno queda corregido el del feto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, tabla 4 de anticoagulación periparto",
+   "texto": "en pacientes anticoaguladas con AVK, revertir la anticoagulación y realizar cesárea"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "el INR tarda más en normalizarse en el feto y el recién nacido que en la madre"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el feto sigue anticoagulado y puede sangrar.",
+  "Correcta: protege a la madre y al feto.",
+  "No: el feto sigue anticoagulado y puede sangrar.",
+  "No: el parto está en curso y no da ese tiempo."
+ ]
+},
+{
+ "id": "gin-c273",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Anticoagulación: lactancia",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Puérpera de 3 días que tuvo un embolismo pulmonar en el embarazo. Debe seguir anticoagulada, <span class='hy'>quiere lactar y no desea inyecciones</span> a largo plazo. No hay riesgo activo de sangrado. ¿Qué anticoagulante oral le ofreces?",
+ "options": [
+  "Apixabán",
+  "Rivaroxabán",
+  "Dabigatrán",
+  "Warfarina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La warfarina es segura durante la lactancia. Los anticoagulantes orales directos no se recomiendan en esta etapa.",
+ "pearl": "La enoxaparina se mantiene hasta que el INR esté en meta.",
+ "trap": "Reanudar un anticoagulante oral directo apenas termina el embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Los AOD no están recomendados durante el embarazo y la lactancia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un anticoagulante oral directo.",
+  "No: es un anticoagulante oral directo.",
+  "No: es un anticoagulante oral directo.",
+  "Correcta: es segura durante la lactancia."
+ ]
+},
+{
+ "id": "gin-c274",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: ictericia e hipoglucemia",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 35 semanas con una semana de náuseas, vómito e ictericia. PA 118/74 mmHg, sin proteinuria. <span class='hy'>Glucosa 46 mg/dL</span>, INR 2,1, fibrinógeno bajo, creatinina 1,7 mg/dL y bilirrubina a expensas de la directa. No hay hemólisis. ¿Qué tiene?",
+ "options": [
+  "Síndrome HELLP",
+  "Hígado graso agudo del embarazo",
+  "Púrpura trombocitopénica trombótica",
+  "Colestasis del embarazo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hipoglucemia y la coagulopatía muestran falla en la síntesis hepática. La falta de hipertensión, proteinuria y hemólisis aleja el HELLP.",
+ "pearl": "Suele mejorar después del parto, que no debe retrasarse.",
+ "trap": "Llamar HELLP a toda alteración hepática del tercer trimestre.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "en ausencia de hipertensión, proteinuria o hemolisis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay hemólisis, hipertensión ni proteinuria.",
+  "Correcta: hay falla de la síntesis hepática.",
+  "No: no hay hemólisis.",
+  "No: cursa con prurito y no causa falla hepática."
+ ]
+},
+{
+ "id": "gin-c275",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: trombocitopenia profunda y confusión",
+ "difficulty": "dificil",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 27 semanas con confusión, petequias y orina oscura. PA 116/70 mmHg. <span class='hy'>Plaquetas 9.000/µL</span>, esquistocitos, LDH alta y haptoglobina baja. AST 48 U/L, tiempos de coagulación normales y Coombs directo negativo. ¿Qué examen confirma el diagnóstico más probable?",
+ "options": [
+  "Actividad de ADAMTS13",
+  "Anticuerpos anti-ADN",
+  "Relación sFlt-1/PlGF",
+  "Biopsia de médula ósea"
+ ],
+ "correct": 0,
+ "whyCorrect": "Anemia microangiopática, síntomas neurológicos y plaquetas menores de 20.000 sugieren púrpura trombocitopénica trombótica. La actividad de ADAMTS13 está ausente.",
+ "pearl": "Sin tratamiento, la mortalidad llega a 90 %: no esperes el resultado para tratarla.",
+ "trap": "Atribuir el cuadro a un HELLP con transaminasas casi normales.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "trombocitopenia profunda (plaquetas < 20.000) y actividad ausente de ADAMTS 13, sugieren PTT"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su ausencia confirma la enfermedad.",
+  "No: orienta a lupus y el Coombs es negativo.",
+  "No: orienta a preeclampsia y la presión es normal.",
+  "No: la hemólisis microangiopática ya explica el cuadro."
+ ]
+},
+{
+ "id": "gin-c276",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: hepatitis febril",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 31 semanas con <span class='hy'>fiebre de 39 °C, dolor en el hipocondrio derecho y vesículas vulvares</span>. PA 112/70 mmHg, sin proteinuria. AST 2.100 U/L, LDH alta, plaquetas 90.000/µL y bilirrubina 1,1 mg/dL. ¿Qué inicias mientras llegan los estudios?",
+ "options": [
+  "Dexametasona",
+  "Sulfato de magnesio",
+  "Aciclovir",
+  "Recambio plasmático"
+ ],
+ "correct": 2,
+ "whyCorrect": "Fiebre, transaminasas muy altas y bilirrubina casi normal sugieren hepatitis por herpes. El aciclovir se inicia sin esperar la confirmación.",
+ "pearl": "Las vesículas pueden faltar: piensa en ella ante toda falla hepática con fiebre.",
+ "trap": "Tratarla como HELLP y retrasar el antiviral.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Puede considerarse el inicio de aciclovir de forma empírica ante una disfunción hepática febril"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no trata la infección.",
+  "No: no hay preeclampsia.",
+  "Correcta: la mortalidad es alta si se retrasa.",
+  "No: es para la púrpura trombótica."
+ ]
+},
+{
+ "id": "gin-c277",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: edema materno con hidropesía fetal",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Gestante de 25 semanas con edema generalizado, cefalea, PA 146/92 mmHg y proteinuria. La ecografía muestra polihidramnios y un <span class='hy'>feto con ascitis, derrame pleural y edema de la piel</span>. ¿Cuál es el diagnóstico materno más probable?",
+ "options": [
+  "Síndrome nefrótico",
+  "Miocardiopatía periparto",
+  "Síndrome de hiperestimulación",
+  "Síndrome de Ballantyne"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el síndrome de Ballantyne o en espejo, la madre desarrolla edema y signos parecidos a los de la preeclampsia ante un feto hidrópico.",
+ "pearl": "Busca la causa de la hidropesía: isoinmunización, infección viral, anemia o malformación.",
+ "trap": "Diagnosticar preeclampsia sin mirar al feto.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Debe sospecharse ante la presencia de hidrops fetal en la ecografía y polihidramnios"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la hidropesía fetal.",
+  "No: no explica la hidropesía fetal ni la proteinuria.",
+  "No: aparece al inicio, tras estimular la ovulación.",
+  "Correcta: la madre refleja el edema del feto."
+ ]
+},
+{
+ "id": "gin-c278",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: convulsión con presión normal",
+ "difficulty": "residencia",
+ "src": "udea_gin24",
+ "vignette": "Puérpera de 6 días, con embarazo y parto normales. Tiene cefalea intensa desde ayer y hoy una convulsión tonicoclónica. <span class='hy'>PA 118/72 mmHg y debilidad del brazo derecho</span>. Se inició sulfato de magnesio. ¿Qué estudio pides primero?",
+ "options": [
+  "Electroencefalograma",
+  "Neuroimagen",
+  "Proteinuria de 24 horas",
+  "Punción lumbar"
+ ],
+ "correct": 1,
+ "whyCorrect": "El déficit focal y la presión normal obligan a pedir neuroimagen para descartar trombosis de senos venosos, hemorragia u otra causa.",
+ "pearl": "También se pide si la convulsión se repite, el coma se prolonga o el embarazo tiene menos de 20 semanas.",
+ "trap": "Aceptar el diagnóstico de eclampsia en toda puérpera que convulsiona.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Se recomienda realizar neuroimagen en eclampsia en pacientes con signos neurológicos focales"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no muestra una lesión estructural.",
+  "Correcta: hay déficit focal y presión normal.",
+  "No: retrasa el diagnóstico de una urgencia.",
+  "No: antes se debe descartar una lesión con efecto de masa."
+ ]
+},
+{
+ "id": "gin-c279",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Imitadores de la preeclampsia: plaquetas que no se recuperan",
+ "difficulty": "avanzada",
+ "src": "udea_gin24",
+ "vignette": "Mujer con parto hace 6 días por síndrome HELLP. Las plaquetas <span class='hy'>bajaron de 62.000 a 28.000/µL</span> desde el tercer día. La creatinina sube, hay esquistocitos y las transaminasas ya son normales. No sangra. ¿Qué haces?",
+ "options": [
+  "Esperar: el HELLP tarda en resolverse",
+  "Dar dexametasona hasta que suban",
+  "Transfundir plaquetas y observar",
+  "Buscar otra microangiopatía trombótica"
+ ],
+ "correct": 3,
+ "whyCorrect": "El HELLP debe mejorar después del parto. Si la trombocitopenia persiste tras el tercer día, hay que buscar otra causa, como púrpura trombótica o síndrome hemolítico urémico.",
+ "pearl": "Transaminasas normales con falla renal progresiva alejan el HELLP.",
+ "trap": "Esperar varios días a que el HELLP ceda.",
+ "cita": [
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Debe pensarse en otras causas si después del tercer día de finalizar la gestación persiste la trombocitopenia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya debía estar mejorando.",
+  "No: no corrige la causa y retrasa el estudio.",
+  "No: no sangra y no aclara la causa.",
+  "Correcta: el curso ya no es el de un HELLP."
+ ]
 }
 ],
   "fichas": [
