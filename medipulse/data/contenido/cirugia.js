@@ -5821,6 +5821,754 @@ MP_CONTENIDO.agregar({
   "No: riesgosa en trauma y no corrige la causa.",
   "No: la extremidad puede ser viable."
  ]
+},
+{
+ "id": "cir-c189",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: primer estudio con TSH normal",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 39 años con un nódulo palpable de 2 cm en el lóbulo derecho. No tiene síntomas ni antecedentes familiares. <span class='hy'>TSH de 2,1 mUI/L</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Gammagrafía de tiroides",
+  "Tiroglobulina sérica",
+  "Ecografía tiroidea",
+  "Tomografía de cuello"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con TSH normal o alta no se hace gammagrafía. La ecografía caracteriza el nódulo y los ganglios, y define si se punciona.",
+ "pearl": "La gammagrafía se reserva para la TSH suprimida o en el límite inferior.",
+ "trap": "Pedir gammagrafía a todo nódulo.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 165",
+   "texto": "En evidencia de una TSH normal o alta, no hay indicación de realizar la gammagrafía"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo aporta si la TSH está suprimida.",
+  "No: no distingue benigno de maligno.",
+  "Correcta: estima el riesgo y guía la punción.",
+  "No: no es el estudio inicial del nódulo."
+ ]
+},
+{
+ "id": "cir-c190",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: laboratorio según el antecedente",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 33 años con un nódulo tiroideo de 1,8 cm y TSH normal. Su <span class='hy'>hermano tiene neoplasia endocrina múltiple tipo 2</span>. ¿Qué examen agregas a la evaluación inicial?",
+ "options": [
+  "Calcitonina",
+  "Tiroglobulina",
+  "Paratohormona",
+  "Anticuerpos antiperoxidasa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La calcitonina no se pide de rutina. Sí se pide con antecedente de carcinoma medular o de neoplasia endocrina múltiple tipo 2, o con metástasis ganglionar.",
+ "pearl": "Otras causas la elevan: enfermedad renal crónica, hipergastrinemia y tabaquismo.",
+ "trap": "Omitirla porque no hace parte del estudio de rutina.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 165",
+   "texto": "pacientes con antecedentes familiares o personales de carcinoma medular de tiroides, de NEM2"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: busca un carcinoma medular.",
+  "No: no distingue benigno de maligno.",
+  "No: no estudia el nódulo.",
+  "No: orienta a tiroiditis autoinmune."
+ ]
+},
+{
+ "id": "cir-c191",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: nódulo caliente",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 52 años con TSH suprimida. La gammagrafía muestra un nódulo de 2,5 cm <span class='hy'>con captación alta que suprime el resto de la glándula</span>. La ecografía no tiene signos de sospecha. ¿Necesita punción?",
+ "options": [
+  "Sí, por medir más de 2 cm",
+  "Sí, por la TSH suprimida",
+  "No, a menos que siga creciendo 1 mm al año",
+  "No, porque rara vez es maligno"
+ ],
+ "correct": 3,
+ "whyCorrect": "El nódulo hiperfuncionante rara vez es maligno, por lo que no se sugiere puncionarlo. Se trata el hipertiroidismo.",
+ "pearl": "En un bocio multinodular se puncionan los nódulos fríos que cumplan criterios.",
+ "trap": "Decidir la punción solo por el tamaño.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 171",
+   "texto": "Estos nódulos rara vez son malignos, por lo que no se sugiere realizar ACAF"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tamaño no pesa igual si es caliente.",
+  "No: esa cifra apoya que es funcionante.",
+  "No: ese crecimiento no define la conducta.",
+  "Correcta: el riesgo de cáncer es muy bajo."
+ ]
+},
+{
+ "id": "cir-c192",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: muestra no diagnóstica",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 44 años con un nódulo sólido de 2 cm. La punción se informa como <span class='hy'>Bethesda I</span>, por pocas células foliculares. ¿Qué haces?",
+ "options": [
+  "Repetir la punción guiada",
+  "Lobectomía diagnóstica",
+  "Ecografía en 24 meses",
+  "Marcadores moleculares en sangre"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una muestra no diagnóstica se repite, sin importar el aspecto ecográfico. No equivale a un resultado benigno.",
+ "pearl": "Una muestra adecuada tiene al menos seis grupos de diez células foliculares.",
+ "trap": "Tomar la falta de células como un resultado tranquilizador.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 173, tabla 4",
+   "texto": "Se recomienda repetir ACAF independiente de la caracterización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: aún no hay diagnóstico.",
+  "No: se considera si la segunda tampoco es diagnóstica.",
+  "No: deja el nódulo sin diagnóstico.",
+  "No: no corrigen una muestra insuficiente."
+ ]
+},
+{
+ "id": "cir-c193",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: atipia de significado incierto",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 47 años con un nódulo de 1,8 cm TI-RADS 4. La primera punción se informa como <span class='hy'>Bethesda III</span>. No hay adenopatías. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Tiroidectomía total",
+  "Yodo radiactivo",
+  "Repetir la punción",
+  "Alta sin seguimiento"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ante una primera atipia de significado incierto se repite la punción y se agregan pruebas moleculares si hay. Si se confirma en un nódulo TI-RADS 4 o 5, se considera cirugía.",
+ "pearl": "El riesgo de malignidad estimado es de 15 a 30 %.",
+ "trap": "Operar con la primera citología indeterminada.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 173, tabla 4",
+   "texto": "Repetir ACAF independiente de los hallazgos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es excesiva sin confirmar.",
+  "No: no trata un nódulo indeterminado.",
+  "Correcta: aclara la citología.",
+  "No: el riesgo de cáncer no es despreciable."
+ ]
+},
+{
+ "id": "cir-c194",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: nódulo quístico puro",
+ "difficulty": "basica",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 30 años con un hallazgo incidental en la tiroides: nódulo de 22 mm <span class='hy'>puramente quístico, sin componente sólido</span>. No tiene síntomas. ¿Qué haces?",
+ "options": [
+  "Punción por medir más de 2 cm",
+  "No puncionar",
+  "Lobectomía",
+  "Gammagrafía"
+ ],
+ "correct": 1,
+ "whyCorrect": "El nódulo quístico puro tiene un riesgo de cáncer menor del 1 % y no se punciona con fin diagnóstico.",
+ "pearl": "Si causa síntomas por tamaño, se puede drenar para aliviarlos.",
+ "trap": "Aplicar a un quiste el umbral de tamaño de un nódulo sólido.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 168, tabla 1",
+   "texto": "Nódulos puramente quísticos (sin componente sólido)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tamaño no la justifica en un quiste puro.",
+  "Correcta: el riesgo es menor del 1 %.",
+  "No: no hay síntomas ni sospecha.",
+  "No: no aporta con este patrón."
+ ]
+},
+{
+ "id": "cir-c195",
+ "tipo": "diagnostico",
+ "topic": "Cabeza y cuello · Nódulo tiroideo: signo clínico de malignidad",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Cuatro pacientes tienen un nódulo tiroideo de 2 cm. ¿Cuál presenta el hallazgo que <span class='hy'>más sugiere malignidad</span>?",
+ "options": [
+  "Mujer con temblor y TSH suprimida",
+  "Mujer con bocio y anticuerpos positivos",
+  "Hombre con dolor cervical y fiebre",
+  "Hombre con ronquera nueva y ganglio cervical"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ronquera nueva sugiere parálisis de una cuerda vocal y la adenopatía sugiere metástasis. Ambos apuntan a cáncer invasivo.",
+ "pearl": "El sexo masculino, el crecimiento rápido y la irradiación en la infancia también aumentan el riesgo.",
+ "trap": "Atribuir la ronquera a una laringitis.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 164",
+   "texto": "cambios en el tono de la voz como ronquera, disfonía o voz debilitada (sospecha de parálisis de las cuerdas vocales)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a nódulo funcionante.",
+  "No: orienta a tiroiditis autoinmune.",
+  "No: orienta a tiroiditis subaguda.",
+  "Correcta: sugiere invasión y metástasis."
+ ]
+},
+{
+ "id": "cir-c196",
+ "tipo": "conducta",
+ "topic": "Trauma · Hígado: inestable con FAST positivo",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 28 años tras choque en moto. <span class='hy'>PA de 74/40 mmHg pese a hemocomponentes</span>. El FAST muestra líquido en el espacio hepatorrenal. ¿Qué haces?",
+ "options": [
+  "Laparotomía inmediata",
+  "Tomografía con contraste",
+  "Angioembolización",
+  "Laparoscopia diagnóstica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La inestabilidad con FAST positivo es indicación de cirugía. El estado hemodinámico decide, no el grado de la lesión.",
+ "pearl": "El manejo no operatorio y la laparoscopia son para pacientes estables.",
+ "trap": "Llevar a tomografía a un paciente inestable.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 217, tabla 4",
+   "texto": "Inestabilidad hemodinámica con FAST positivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla la hemorragia.",
+  "No: retrasa el control del sangrado.",
+  "No: es para pacientes estables con extravasación.",
+  "No: solo se usa en pacientes estables."
+ ]
+},
+{
+ "id": "cir-c197",
+ "tipo": "conducta",
+ "topic": "Trauma · Hígado: primera maniobra en la laparotomía",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "En la laparotomía por trauma cerrado hay <span class='hy'>sangrado hepático profuso</span> de varias laceraciones. ¿Cuál es la primera maniobra para controlarlo?",
+ "options": [
+  "Resección hepática mayor",
+  "Exclusión vascular total",
+  "Compresión y empaquetamiento",
+  "Ligadura de la vena porta"
+ ],
+ "correct": 2,
+ "whyCorrect": "La compresión manual y el empaquetamiento con compresas son la medida más rápida y eficaz. Si no basta, sigue la maniobra de Pringle.",
+ "pearl": "El empaquetamiento funciona peor en el sangrado arterial y en la herida penetrante.",
+ "trap": "Empezar con una resección mayor en el paciente inestable.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 219",
+   "texto": "Es la medida más rápida y efectiva para el control de sangrado de forma aguda"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda en la primera cirugía.",
+  "No: es una medida extrema.",
+  "Correcta: es la medida inicial.",
+  "No: se evita por el riesgo de necrosis."
+ ]
+},
+{
+ "id": "cir-c198",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Hígado: sangrado que persiste con Pringle",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Durante la laparotomía por trauma hepático haces la <span class='hy'>maniobra de Pringle y el sangrado oscuro continúa</span> desde atrás del hígado. No hay variantes arteriales. ¿Qué lesión sospechas?",
+ "options": [
+  "Vena porta en el hilio",
+  "Arteria hepática derecha",
+  "Conducto colédoco",
+  "Vena cava retrohepática"
+ ],
+ "correct": 3,
+ "whyCorrect": "La maniobra ocluye la arteria hepática y la porta. Si el sangrado sigue, viene de la cava retrohepática, de las venas hepáticas o de una arteria aberrante.",
+ "pearl": "El color oscuro apoya un origen venoso.",
+ "trap": "Prolongar el pinzamiento esperando que cese.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 221",
+   "texto": "la presencia de una arteria hepática aberrante o una laceración de la vena cava/vena hepática retrohepática"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: queda ocluida por la maniobra.",
+  "No: queda ocluida por la maniobra.",
+  "No: no causa un sangrado así.",
+  "Correcta: no depende del pedículo hepático."
+ ]
+},
+{
+ "id": "cir-c199",
+ "tipo": "datos",
+ "topic": "Trauma · Hígado: tiempo de pinzamiento",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "El sangrado hepático cede con la <span class='hy'>maniobra de Pringle</span> y vas a ligar los vasos de la laceración. ¿Cuánto debe durar como máximo cada periodo de pinzamiento, según el texto del curso?",
+ "options": [
+  "10 minutos",
+  "30 minutos",
+  "60 minutos",
+  "90 minutos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cada periodo de oclusión del pedículo se limita a 30 minutos para reducir la isquemia del hígado.",
+ "pearl": "El tiempo se registra en voz alta desde que se pone la pinza.",
+ "trap": "Olvidar el reloj mientras se repara la lesión.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 220",
+   "texto": "Máximo 30 min por cada periodo de pinzamiento para limitar isquemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más corto que el límite.",
+  "Correcta: es el máximo por periodo.",
+  "No: aumenta la isquemia.",
+  "No: aumenta la isquemia."
+ ]
+},
+{
+ "id": "cir-c200",
+ "tipo": "conducta",
+ "topic": "Trauma · Hígado: ligadura de la arteria hepática derecha",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "En una cirugía de control de daños tuviste que <span class='hy'>ligar la arteria hepática derecha</span>. El sangrado cesó. ¿Qué procedimiento agregas?",
+ "options": [
+  "Esplenectomía",
+  "Colecistectomía",
+  "Derivación biliodigestiva",
+  "Ligadura de la vena porta"
+ ],
+ "correct": 1,
+ "whyCorrect": "La arteria cística suele nacer de la hepática derecha. Al ligarla, la vesícula puede necrosarse y por eso se retira.",
+ "pearl": "El hígado tolera la ligadura si la vena porta está intacta.",
+ "trap": "Dejar la vesícula y encontrar una necrosis días después.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 222",
+   "texto": "en caso de ligadura de la hepática derecha, se debe realizar colecistectomía por el riesgo de necrosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el bazo no depende de esa arteria.",
+  "Correcta: evita la necrosis de la vesícula.",
+  "No: no hay lesión biliar.",
+  "No: causaría necrosis del hígado."
+ ]
+},
+{
+ "id": "cir-c201",
+ "tipo": "datos",
+ "topic": "Trauma · Hígado: retiro de las compresas",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Un paciente quedó con <span class='hy'>empaquetamiento hepático y abdomen abierto</span>. Ya está estable y sin coagulopatía en cuidado intensivo. ¿Cuándo programas el retiro de las compresas?",
+ "options": [
+  "6 a 12 horas",
+  "24 a 48 horas",
+  "72 a 96 horas",
+  "120 a 168 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una vez estable, el desempaquetamiento se hace entre 24 y 48 horas. Antes puede volver a sangrar; después aumenta el riesgo de infección.",
+ "pearl": "Antes de volver a cirugía se corrigen la hipotermia, la acidosis y la coagulopatía.",
+ "trap": "Retirar las compresas sin haber corregido la fisiología.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 219",
+   "texto": "debe ser llevado en 24 a 48 horas para desempaquetamiento"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de resangrado es alto.",
+  "Correcta: equilibra resangrado e infección.",
+  "No: aumenta el riesgo de infección.",
+  "No: aumenta el riesgo de infección."
+ ]
+},
+{
+ "id": "cir-c202",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Hígado: clasificación según la hemodinamia",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 31 años con una laceración hepática <span class='hy'>AAST grado II y PA de 80/50 mmHg</span> con signos de choque hemorrágico. ¿Cómo la clasifica la escala de la WSES?",
+ "options": [
+  "Leve, grado I",
+  "Moderada, grado II",
+  "Grave, grado III",
+  "Grave, grado IV"
+ ],
+ "correct": 3,
+ "whyCorrect": "La escala de la WSES suma la anatomía y la hemodinamia. Cualquier lesión con inestabilidad pasa al grado IV.",
+ "pearl": "El grado III corresponde a lesiones AAST IV y V en pacientes estables.",
+ "trap": "Clasificar solo por la profundidad de la laceración.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 212, tabla 2",
+   "texto": "Grave III IV - V Estable IV I - VI Inestable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para AAST I estable.",
+  "No: es para AAST II y III estables.",
+  "No: es para AAST IV y V estables.",
+  "Correcta: la inestabilidad define ese grado."
+ ]
+},
+{
+ "id": "cir-c203",
+ "tipo": "conducta",
+ "topic": "Trauma · REBOA: contraindicación",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 24 años con herida por arma blanca paraesternal. PA de 65/40 mmHg, ingurgitación yugular y <span class='hy'>líquido pericárdico en el FAST</span>. Un colega propone un REBOA. ¿Qué haces?",
+ "options": [
+  "REBOA en zona 1 y traslado",
+  "REBOA en zona 3 y traslado",
+  "Descomprimir el pericardio en cirugía",
+  "Cristaloides hasta normalizar la presión"
+ ],
+ "correct": 2,
+ "whyCorrect": "El taponamiento es una causa mecánica de choque. El REBOA no lo resuelve y está contraindicado.",
+ "pearl": "La otra contraindicación absoluta es la sospecha de disección traumática de la aorta.",
+ "trap": "Tratar todo choque por trauma como hemorragia del torso.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 230",
+   "texto": "En este contexto, el REBOA no es efectivo, ya que la causa de la hipoperfusión es mecánica y no hemorrágica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no alivia el taponamiento.",
+  "No: no alivia el taponamiento.",
+  "Correcta: trata la causa del choque.",
+  "No: retrasa la descompresión."
+ ]
+},
+{
+ "id": "cir-c204",
+ "tipo": "datos",
+ "topic": "Trauma · REBOA: sangrado abdominal",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 35 años con hemoperitoneo masivo y PA de 65/30 mmHg. Se decide un REBOA <span class='hy'>entre la subclavia izquierda y el tronco celíaco</span>. ¿Cuál es el tiempo ideal máximo de oclusión?",
+ "options": [
+  "15 minutos",
+  "30 minutos",
+  "45 minutos",
+  "60 minutos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Esa es la zona 1. Al dejar sin flujo las vísceras y los riñones, la oclusión ideal no pasa de 15 minutos.",
+ "pearl": "En la zona 3 se tolera más, porque conserva el flujo visceral y renal.",
+ "trap": "Usar en la zona 1 los tiempos de la zona 3.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 229",
+   "texto": "Zona 1: Idealmente ≤15 minutos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el límite ideal de la zona 1.",
+  "No: corresponde a la zona 3.",
+  "No: aumenta la isquemia visceral.",
+  "No: aumenta la isquemia visceral."
+ ]
+},
+{
+ "id": "cir-c205",
+ "tipo": "diagnostico",
+ "topic": "Trauma · REBOA: al desinflar el balón",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Tras controlar el sangrado, <span class='hy'>se desinfla el balón aórtico</span>. En minutos hay hipotensión y ondas T picudas. No hay sangrado activo. ¿Qué explica el cuadro?",
+ "options": [
+  "Embolia pulmonar",
+  "Reperfusión con hiperkalemia",
+  "Taponamiento cardíaco",
+  "Hipercalcemia por transfusión"
+ ],
+ "correct": 1,
+ "whyCorrect": "Al volver el flujo a tejidos isquémicos se liberan potasio y ácido láctico, y cae la presión. Por eso el balón se desinfla lentamente y con anestesia avisada.",
+ "pearl": "También se espera hipocalcemia.",
+ "trap": "Desinflar de golpe al terminar la cirugía.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 229",
+   "texto": "como acidosis láctica, hiperkalemia e hipocalcemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica las ondas T picudas.",
+  "Correcta: une la caída de presión y las ondas T.",
+  "No: no explica las ondas T picudas.",
+  "No: se espera hipocalcemia."
+ ]
+},
+{
+ "id": "cir-c206",
+ "tipo": "conducta",
+ "topic": "Trauma · Carótida: signos de duda",
+ "difficulty": "residencia",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 30 años con herida por arma blanca en el cuello, zona II. <span class='hy'>Estable, sangró en la escena y ahora no</span>. No hay soplo ni hematoma expansivo, y los pulsos temporales están presentes. ¿Qué haces?",
+ "options": [
+  "Cirugía inmediata",
+  "Angiotomografía de cuello",
+  "Alta con signos de alarma",
+  "Arteriografía de rutina en todos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El antecedente de sangrado es un signo de duda. En el paciente estable se pide angiotomografía.",
+ "pearl": "Los signos de certeza llevan a cirugía: sangrado activo, soplo o frémito, hematoma expansivo o pulsátil, y ausencia de pulso.",
+ "trap": "Descartar lesión vascular porque ya no sangra.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 238",
+   "texto": "deberían ser llevados a una imagen, ya sea ecografía, angioTAC o arteriografía"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene signos de certeza.",
+  "Correcta: es el estudio de elección en el estable.",
+  "No: el sangrado previo obliga a estudiar.",
+  "No: es invasiva y ya no es la primera opción."
+ ]
+},
+{
+ "id": "cir-c207",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Carótida: trauma cerrado",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 29 años tras choque frontal, con dolor cervical por el cinturón. La angiotomografía muestra una <span class='hy'>dilatación sacular de 4 mm en la carótida interna</span>, con flujo conservado. ¿Qué grado es en la escala de Denver?",
+ "options": [
+  "Grado I",
+  "Grado II",
+  "Grado III",
+  "Grado IV"
+ ],
+ "correct": 2,
+ "whyCorrect": "El pseudoaneurisma es el grado III. Los grados I y II son disecciones según la estrechez, el IV es oclusión y el V es transección.",
+ "pearl": "Si mide menos de 5 mm, se puede manejar con antitrombóticos y control por imagen.",
+ "trap": "Pensar que el grado depende solo de la estrechez.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 238, tabla 1",
+   "texto": "Disección o hematoma intraluminal con mayor o igual al 25 % de estrechez"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es estrechez menor del 25 %.",
+  "No: es estrechez del 25 % o más.",
+  "Correcta: corresponde a pseudoaneurisma.",
+  "No: corresponde a oclusión."
+ ]
+},
+{
+ "id": "cir-c208",
+ "tipo": "conducta",
+ "topic": "Trauma · Carótida: lesión mínima",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 40 años con trauma cerrado de cuello y examen neurológico normal. La angiotomografía muestra un <span class='hy'>colgajo intimal sin alteración del flujo</span> en la carótida interna. No hay sangrado. ¿Qué indicas?",
+ "options": [
+  "Reparo abierto con injerto",
+  "Stent carotídeo inmediato",
+  "Antiagregante y control por imagen",
+  "Ligadura de la carótida interna"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las lesiones mínimas en pacientes estables se manejan con antitrombóticos y seguimiento. El antiagregante se prefiere por costo.",
+ "pearl": "La mayoría de las lesiones con estenosis se resuelven solo con antitrombóticos.",
+ "trap": "Poner un stent a toda lesión visible.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 240",
+   "texto": "si se prefiere la terapia antiplaquetaria por el costo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrega riesgo sin necesidad.",
+  "No: se reserva para lesiones mayores.",
+  "Correcta: previene la embolia con bajo riesgo.",
+  "No: aumenta el riesgo de ataque cerebrovascular."
+ ]
+},
+{
+ "id": "cir-c209",
+ "tipo": "datos",
+ "topic": "Trauma · Carótida: control por imagen",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Mujer de 34 años con lesión carotídea cerrada grado I que recibe aspirina. Está asintomática. ¿<span class='hy'>Cuándo repites la angiotomografía</span>?",
+ "options": [
+  "1 a 2 días",
+  "7 a 10 días",
+  "45 a 60 días",
+  "90 a 180 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se repite a los 7 a 10 días, porque hasta el 60 % de las lesiones cambia de grado en ese intervalo.",
+ "pearl": "El control a los 3 a 6 meses es para seguir un pseudoaneurisma.",
+ "trap": "Dejar la clasificación inicial como definitiva.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 240",
+   "texto": "Un seguimiento con angioTAC de cuello a los 7 a 10 días después de la lesión es requerido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy pronto para ver el cambio.",
+  "Correcta: en ese lapso cambian muchas lesiones.",
+  "No: retrasa la reclasificación.",
+  "No: es el control del pseudoaneurisma."
+ ]
+},
+{
+ "id": "cir-c210",
+ "tipo": "conducta",
+ "topic": "Trauma · Vena cava: lesión suprarrenal",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Durante una laparotomía hallas una lesión de la <span class='hy'>vena cava por encima de las venas renales</span>. El paciente está inestable y no tolera un reparo largo. ¿Qué alternativa eliges?",
+ "options": [
+  "Ligadura definitiva",
+  "Injerto protésico",
+  "Shunt intravascular temporal",
+  "Solo observar el hematoma"
+ ],
+ "correct": 2,
+ "whyCorrect": "La cava suprarrenal no se liga de rutina: puede causar congestión y falla renal. Si el paciente está inestable, el shunt conserva el flujo hasta el reparo.",
+ "pearl": "La ligadura infrarrenal sí se tolera.",
+ "trap": "Aplicar a la cava suprarrenal lo que vale para la infrarrenal.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 250",
+   "texto": "si el paciente está inestable una alternativa adecuada es el uso de shunt intravascular"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 250",
+   "texto": "la ligadura suprarrenal se asocia con una morbilidad significativa que incluye nefropatía congestiva e insuficiencia renal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: arriesga congestión y falla renal.",
+  "No: toma mucho tiempo en un inestable.",
+  "Correcta: conserva el flujo y ahorra tiempo.",
+  "No: la hemorragia necesita control."
+ ]
+},
+{
+ "id": "cir-c211",
+ "tipo": "datos",
+ "topic": "Trauma · Vena cava: exposición quirúrgica",
+ "difficulty": "dificil",
+ "src": "udea_cir25",
+ "vignette": "Vas a explorar un hematoma por lesión de la <span class='hy'>vena cava infrarrenal</span>. ¿Qué maniobra te da la mejor exposición?",
+ "options": [
+  "Maniobra de Mattox izquierda",
+  "Maniobra de Pringle",
+  "Toracotomía izquierda",
+  "Maniobra de Cattell-Braasch"
+ ],
+ "correct": 3,
+ "whyCorrect": "La movilización medial de las vísceras derechas expone la cava infrarrenal y suprarrenal. Se acompaña de la maniobra de Kocher.",
+ "pearl": "La maniobra de Mattox moviliza las vísceras izquierdas y expone la aorta suprarrenal.",
+ "trap": "Confundir la rotación visceral derecha con la izquierda.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 249",
+   "texto": "se realiza la movilización medial de las vísceras del lado derecho"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone la aorta desde la izquierda.",
+  "No: ocluye el pedículo hepático.",
+  "No: expone la aorta torácica.",
+  "Correcta: rota las vísceras derechas."
+ ]
+},
+{
+ "id": "cir-c212",
+ "tipo": "conducta",
+ "topic": "Trauma · Vena cava: hematoma estable",
+ "difficulty": "avanzada",
+ "src": "udea_cir25",
+ "vignette": "Hombre de 37 años con trauma cerrado, <span class='hy'>estable y sin peritonitis</span>. La tomografía muestra lesión de la vena cava con hematoma retroperitoneal que no crece ni tiene extravasación. ¿Qué opción es razonable?",
+ "options": [
+  "Observación estrecha con imágenes",
+  "Laparotomía y ligadura de la cava",
+  "Exploración del hematoma por laparoscopia",
+  "REBOA profiláctico en zona 3"
+ ],
+ "correct": 0,
+ "whyCorrect": "En casos seleccionados, con paciente y hematoma estables, se puede observar. Abrir el hematoma puede liberar el taponamiento.",
+ "pearl": "Si el hematoma se expande, es pulsátil o sangra, se explora.",
+ "trap": "Operar todo hematoma retroperitoneal.",
+ "cita": [
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, p. 249",
+   "texto": "se puede considerar el tratamiento no operatorio con observación estrecha y seguimiento con imágenes en pacientes hemodinámicamente estables"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el paciente y el hematoma están estables.",
+  "No: libera el taponamiento sin necesidad.",
+  "No: libera el taponamiento sin necesidad.",
+  "No: no hay choque que lo justifique."
+ ]
 }
 ],
   "fichas": [
