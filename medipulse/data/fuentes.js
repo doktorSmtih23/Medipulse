@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nice_cg150", t:"Headaches in over 12s: diagnosis and management (CG150)", r:"National Institute for Health and Care Excellence · actualizada 2025", y:2025, k:"guideline", u:"https://www.nice.org.uk/guidance/cg150"},
+  {id:"urtic_ryan22", t:"Clinical review: The suggested management pathway for urticaria in primary care (Ryan D et al.)", r:"Clinical and Translational Allergy 2022;12:e12195", y:2022, k:"review", u:"https://doi.org/10.1002/clt2.12195"},
+  {id:"aospine24", t:"The 2023 AO Spine-Praxis Guidelines in Acute Spinal Cord Injury (Fehlings MG et al.)", r:"Global Spine Journal 2024;14(3 suppl):223S-230S", y:2024, k:"guideline", u:"https://doi.org/10.1177/21925682231196825"},
   {id:"acc_acs",  t:"2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes", r:"Circulation / JACC, 2025", y:2025, k:"guideline"},
   {id:"ecg_isq21",t:"Prehospital ECG With ST-depression and T-wave Inversion Are Associated With New Onset Heart Failure (incluye Tabla 1: criterios ECG de isquemia aguda, adaptados de Thygesen et al., Fourth Universal Definition of MI)", r:"J Electrocardiol, 2021", y:2021, k:"article"},
   {id:"aha_lip26",t:"2026 ACC/AHA/Multisociety Guideline on the Management of Dyslipidemia", r:"Circulation, 2026 (doi:10.1161/CIR.0000000000001423)", y:2026, k:"guideline"},

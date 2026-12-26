@@ -9937,8 +9937,299 @@ MP_CONTENIDO.agregar({
         "No: 14 días se usa en la enfermedad pélvica inflamatoria.",
         "Correcta: 21 días."
       ]
-    }
-  ],
+    },
+{
+ "id": "mi-c280",
+ "topic": "Cardiología · Arritmias: taquicardia supraventricular estable",
+ "difficulty": "residencia",
+ "src": "aha_rcp",
+ "vignette": "Mujer de 28 años sin antecedentes, con palpitaciones de inicio súbito hace 40 minutos. FC 186/min, PA 118/74 mmHg, alerta, sin dolor torácico. El electrocardiograma muestra taquicardia <span class='hy'>regular de complejo QRS estrecho</span>. No cede con la maniobra de Valsalva modificada, repetida dos veces. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Adenosina IV en bolo rápido",
+  "Cardioversión sincronizada con sedación",
+  "Amiodarona IV en infusión",
+  "Digoxina IV en dosis de carga"
+ ],
+ "correct": 0,
+ "whyCorrect": "En taquicardia regular de complejo estrecho estable que no cede con maniobras vagales, la adenosina intravenosa es la recomendación de mayor fuerza.",
+ "pearl": "Estable, regular y estrecha: maniobra vagal, luego adenosina; la cardioversión queda para la inestabilidad o el fracaso de los fármacos.",
+ "trap": "Cardiovertir por la frecuencia alta aunque la paciente esté estable.",
+ "cita": [
+  {
+   "donde": "Advanced Life Support, Regular Narrow-Complex Tachycardia",
+   "texto": "Adenosine is recommended for acute treatment of adult patients with regular narrow-complex tachycardias."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: adenosina tras el fracaso de las maniobras vagales.",
+  "No: en estables se reserva para cuando fallan maniobras y fármacos.",
+  "No: no es el fármaco de elección en esta taquicardia.",
+  "No: es de acción lenta y no hace parte del manejo agudo recomendado."
+ ]
+},
+{
+ "id": "mi-c281",
+ "topic": "Cardiología · Arritmias: taquicardia supraventricular en paciente con asma",
+ "difficulty": "dificil",
+ "src": "aha_rcp",
+ "vignette": "Hombre de 33 años con <span class='hy'>asma persistente grave</span> y crisis previas por broncoespasmo, con palpitaciones de inicio súbito. FC 178/min, PA 124/80 mmHg, sin falla cardíaca. Taquicardia regular de complejo estrecho que no cede con maniobras vagales. ¿Qué fármaco está mejor indicado?",
+ "options": [
+  "Adenosina IV en bolo rápido",
+  "Verapamilo IV en infusión lenta",
+  "Amiodarona IV en dosis de carga",
+  "Digoxina IV en dosis de carga"
+ ],
+ "correct": 1,
+ "whyCorrect": "La adenosina puede causar broncoespasmo grave en asmáticos y está contraindicada. En el paciente estable con taquicardia regular estrecha, verapamilo o diltiazem intravenosos son alternativa eficaz.",
+ "pearl": "Asma: evitar adenosina; usar un calcioantagonista no dihidropiridínico si no hay sospecha de falla sistólica.",
+ "trap": "Aplicar el algoritmo de memoria y dar adenosina sin leer los antecedentes.",
+ "cita": [
+  {
+   "donde": "Advanced Life Support, Regular Narrow-Complex Tachycardia",
+   "texto": "Adenosine can cause severe bronchospasm in patients with asthma, and thus, is contraindicated."
+  },
+  {
+   "donde": "Advanced Life Support, Regular Narrow-Complex Tachycardia",
+   "texto": "Intravenous diltiazem or verapamil can be effective for acute treatment of adult patients with hemodynamically stable narrow-complex tachycardias that are regular."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: está contraindicada por el asma.",
+  "Correcta: verapamilo, infundido lentamente.",
+  "No: no es la opción recomendada para esta taquicardia estable.",
+  "No: su efecto es lento para terminar la arritmia."
+ ]
+},
+{
+ "id": "mi-c282",
+ "topic": "Cardiología · Arritmias: taquicardia supraventricular inestable",
+ "difficulty": "basica",
+ "src": "aha_rcp",
+ "vignette": "Mujer de 61 años con palpitaciones, confusión y piel fría. FC 196/min, <span class='hy'>PA 76/48 mmHg</span>, llenado capilar lento. Taquicardia regular de complejo estrecho, sin fiebre, sangrado ni otra causa aparente. Tiene acceso venoso. ¿Cuál es la conducta?",
+ "options": [
+  "Adenosina IV en bolos repetidos",
+  "Verapamilo IV en infusión lenta",
+  "Cardioversión eléctrica sincronizada",
+  "Desfibrilación no sincronizada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipotensión, la alteración mental y los signos de choque atribuibles a la taquicardia indican cardioversión sincronizada inmediata.",
+ "pearl": "Con inestabilidad causada por la arritmia, la electricidad sincronizada va primero.",
+ "trap": "Probar fármacos en un paciente en choque, o desfibrilar sin sincronizar a quien tiene pulso.",
+ "cita": [
+  {
+   "donde": "Advanced Life Support, Regular Narrow-Complex Tachycardia",
+   "texto": "Synchronized cardioversion is recommended for acute treatment of adult patients with hemodynamically unstable narrow-complex tachycardias."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: retrasa la cardioversión en un paciente inestable.",
+  "No: agrava la hipotensión.",
+  "Correcta: cardioversión sincronizada.",
+  "No: la descarga sin sincronizar es para ritmos sin pulso o polimórficos."
+ ]
+},
+{
+ "id": "mi-c283",
+ "topic": "Neurología · Cefalea: crisis de cefalea en racimos",
+ "difficulty": "residencia",
+ "src": "nice_cg150",
+ "vignette": "Hombre de 35 años con dolor intenso periorbitario derecho desde hace 30 minutos, con <span class='hy'>lagrimeo, ptosis y congestión nasal</span> del mismo lado; camina inquieto. Ha tenido un episodio diario durante 2 semanas. Examen neurológico sin otros cambios; ya se descartaron causas secundarias. ¿Cuál es el tratamiento agudo más adecuado?",
+ "options": [
+  "Sumatriptán por vía oral al inicio del dolor",
+  "Naproxeno por vía oral en dosis de carga",
+  "Oxígeno al 100% con máscara de no reinhalación",
+  "Verapamilo por vía oral y control en consulta"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tratamiento agudo de la cefalea en racimos es oxígeno al 100% (al menos 12 L/min, máscara de no reinhalación con reservorio) o un triptán subcutáneo o nasal.",
+ "pearl": "En racimos, ni analgésicos comunes, ni opioides, ni triptanes orales sirven para la crisis.",
+ "trap": "Dar triptán oral, que actúa demasiado lento, o confundir el verapamilo preventivo con el tratamiento de la crisis.",
+ "cita": [
+  {
+   "donde": "Headaches in over 12s (CG150), recomendación 1.3.36",
+   "texto": "use 100% oxygen at a flow rate of at least 12 litres per minute with a non‑rebreathing mask and a reservoir bag"
+  },
+  {
+   "donde": "Headaches in over 12s (CG150), recomendación 1.3.38",
+   "texto": "Do not offer paracetamol, NSAIDS, opioids, ergots or oral triptans for the acute treatment of cluster headache."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: los triptanes orales no se recomiendan en racimos.",
+  "No: los antiinflamatorios no se recomiendan en racimos.",
+  "Correcta: oxígeno a alto flujo.",
+  "No: el verapamilo es preventivo, no aborta la crisis."
+ ]
+},
+{
+ "id": "mi-c284",
+ "topic": "Neurología · Cefalea: uso excesivo de analgésicos",
+ "difficulty": "residencia",
+ "src": "nice_cg150",
+ "vignette": "Mujer de 38 años con migraña episódica desde joven. Hace 5 meses tiene dolor bilateral opresivo <span class='hy'>22 días al mes</span>, con pocos rasgos de migraña. Toma ibuprofeno o acetaminofén <span class='hy'>18 días al mes</span> desde hace 4 meses. Examen neurológico y fondo de ojo normales. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Cefalea por uso excesivo de medicamentos",
+  "Migraña crónica sin uso excesivo de fármacos",
+  "Cefalea tensional crónica como único trastorno",
+  "Hipertensión intracraneal idiopática"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cefalea que aparece o empeora con acetaminofén o antiinflamatorios 15 días o más al mes durante 3 meses o más obliga a considerar cefalea por uso excesivo de medicamentos.",
+ "pearl": "Umbrales: 10 días al mes para triptanes, opioides o combinados; 15 días para acetaminofén o antiinflamatorios.",
+ "trap": "Rotular como cefalea crónica sin preguntar cuántos días al mes toma analgésicos.",
+ "cita": [
+  {
+   "donde": "Headaches in over 12s (CG150), recomendación 1.2.7",
+   "texto": "paracetamol, aspirin or an NSAID, either alone or in any combination, on 15 days per month or more."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "diagnostico",
+ "porOpcion": [
+  "Correcta: supera el umbral de días y tiempo de analgésicos.",
+  "No: el consumo de analgésicos supera el umbral y debe considerarse primero.",
+  "No: ignora el consumo de analgésicos.",
+  "No: el fondo de ojo y el examen son normales."
+ ]
+},
+{
+ "id": "mi-c285",
+ "topic": "Neurología · Cefalea: profilaxis de migraña en mujer en edad fértil",
+ "difficulty": "residencia",
+ "src": "nice_cg150",
+ "vignette": "Mujer de 26 años con migraña sin aura, <span class='hy'>6 días al mes</span>, con incapacidad laboral. No usa un método anticonceptivo de alta eficacia. No tiene asma, depresión ni bradicardia. ¿Cuál es la mejor opción preventiva?",
+ "options": [
+  "Topiramato con inicio en dosis baja",
+  "Ácido valproico con inicio en dosis baja",
+  "Propranolol con inicio en dosis baja",
+  "Sumatriptán diario en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "Propranolol, topiramato o amitriptilina son las opciones preventivas. El topiramato no debe usarse en mujeres en edad fértil sin un programa de prevención del embarazo con anticoncepción de alta eficacia, así que el propranolol es la elección.",
+ "pearl": "Antes de formular topiramato, preguntar por embarazo y anticoncepción.",
+ "trap": "Elegir topiramato por su eficacia sin revisar la anticoncepción.",
+ "cita": [
+  {
+   "donde": "Headaches in over 12s (CG150), Migraine, Prophylactic treatment",
+   "texto": "Topiramate should not be used for migraine prophylaxis in pregnancy, or in women of childbearing potential unless the conditions of the Pregnancy Prevention Programme are fulfilled, including using highly effective contraception."
+  },
+  {
+   "donde": "Headaches in over 12s (CG150), recomendación 1.3.18",
+   "texto": "Consider propranolol, topiramate or amitriptyline for migraine prevention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: riesgo fetal sin anticoncepción de alta eficacia.",
+  "No: no está entre las opciones recomendadas y es teratógeno.",
+  "Correcta: propranolol.",
+  "No: el triptán es para la crisis y su uso diario causa cefalea por uso excesivo."
+ ]
+},
+{
+ "id": "mi-c286",
+ "topic": "Dermatología · Urticaria y angioedema: urticaria aguda espontánea",
+ "difficulty": "basica",
+ "src": "urtic_ryan22",
+ "vignette": "Hombre de 24 años con habones pruriginosos de 3 días, que aparecen y desaparecen en menos de 24 horas, tras una infección respiratoria viral. Sin disnea, hipotensión ni síntomas digestivos. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Prednisolona oral durante 10 días",
+  "Antihistamínico de segunda generación",
+  "Hidroxicina en dosis altas cada 8 horas",
+  "Adrenalina intramuscular y observación"
+ ],
+ "correct": 1,
+ "whyCorrect": "La urticaria aguda espontánea sin síntomas sistémicos se trata con un antihistamínico de segunda generación a dosis estándar, sin estudios.",
+ "pearl": "La mayoría son virales o sin causa clara y se resuelven solas; no requieren paraclínicos.",
+ "trap": "Formular corticoide de entrada o antihistamínicos de primera generación.",
+ "cita": [
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), Pharmacotherapy of acute spontaneous urticaria",
+   "texto": "Treatment should commence with a standard‐dose second generation antihistamine."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: los corticoides orales rara vez están indicados.",
+  "Correcta: antihistamínico de segunda generación.",
+  "No: los de primera generación se desaconsejan por sus efectos adversos.",
+  "No: no hay criterios de anafilaxia."
+ ]
+},
+{
+ "id": "mi-c287",
+ "topic": "Dermatología · Urticaria y angioedema: urticaria crónica sin control",
+ "difficulty": "residencia",
+ "src": "urtic_ryan22",
+ "vignette": "Mujer de 41 años con habones casi diarios desde hace <span class='hy'>9 semanas</span>, sin desencadenante físico. Toma cetirizina 10 mg al día con buena adherencia y sigue con síntomas. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Añadir montelukast al antihistamínico actual",
+  "Iniciar prednisona en ciclo prolongado",
+  "Solicitar un panel amplio de alérgenos",
+  "Subir el antihistamínico hasta cuatro veces la dosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "En urticaria crónica espontánea que persiste con dosis estándar, se aumenta el antihistamínico de segunda generación hasta cuatro veces la dosis antes de remitir o escalar.",
+ "pearl": "Urticaria de más de 6 semanas es crónica: primero optimizar la dosis del antihistamínico.",
+ "trap": "Buscar alergia alimentaria con paneles o añadir fármacos sin haber subido la dosis.",
+ "cita": [
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), Challenges in management",
+   "texto": "Second generation, non‐sedating antihistamines should be used at up to four times standard dose in those patients with insufficient response to standard dose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: no se recomienda sumarlo en atención primaria antes de subir la dosis.",
+  "No: el uso prolongado de corticoide tiene daños frecuentes y graves.",
+  "No: la urticaria crónica rara vez es alérgica.",
+  "Correcta: aumentar la dosis hasta cuatro veces."
+ ]
+},
+{
+ "id": "mi-c288",
+ "topic": "Dermatología · Urticaria y angioedema: angioedema por bradicinina",
+ "difficulty": "residencia",
+ "src": "urtic_ryan22",
+ "vignette": "Hombre de 62 años con edema de labios y lengua, <span class='hy'>sin habones ni prurito</span>, de instauración progresiva en 6 horas. Toma enalapril desde hace 8 meses. Antihistamínicos sin mejoría. ¿Cuál es el mecanismo más probable?",
+ "options": [
+  "Angioedema mediado por bradicinina",
+  "Angioedema mediado por histamina",
+  "Anafilaxia alimentaria en fase inicial",
+  "Vasculitis urticarial con angioedema"
+ ],
+ "correct": 0,
+ "whyCorrect": "El angioedema aislado, sin habones, en quien toma un inhibidor de la enzima convertidora es mediado por bradicinina; no responde a antihistamínicos y puede ser mortal.",
+ "pearl": "Angioedema sin habones: pensar en bradicinina y revisar inhibidores de la enzima convertidora.",
+ "trap": "Descartar el fármaco porque lleva meses sin problemas y tratarlo como alergia.",
+ "cita": [
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), Urticaria definition",
+   "texto": "Bradykinin induced angioedema (hereditary angioedema, angiotensin converting enzyme inhibitor (ACE‐I) induced angioedema) differs in that there is often a slower evolution with the potential for fatality."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "diagnostico",
+ "porOpcion": [
+  "Correcta: angioedema por inhibidor de la enzima convertidora.",
+  "No: suele acompañarse de habones y prurito y responder a antihistamínicos.",
+  "No: no hay exposición ni compromiso de otros sistemas.",
+  "No: no hay lesiones cutáneas dolorosas ni habones."
+ ]
+}
+],
   "fichas": [
     {
       "id": "hy1",
