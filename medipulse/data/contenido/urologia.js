@@ -585,8 +585,353 @@ MP_CONTENIDO.agregar({
         "No: lo que mostró fue menos sobrediagnóstico: más de la mitad menos de cánceres insignificantes.",
         "Correcta: omitir la biopsia con resonancia negativa eliminó más de la mitad de los cánceres insignificantes."
       ]
-    }
-  ],
+    },
+{
+ "id": "uro-c18",
+ "tipo": "conducta",
+ "topic": "Cáncer de próstata · familiar joven con cáncer",
+ "difficulty": "dificil",
+ "src": "acs_prost26",
+ "vignette": "Hombre de 46 años, no afrodescendiente y sano. A su <span class='hy'>padre le diagnosticaron cáncer de próstata a los 58 años</span>. Según la Sociedad Americana contra el Cáncer, ¿qué tamizaje le corresponde?",
+ "options": [
+  "PSA cada año desde ahora",
+  "PSA cada 2 años desde ahora",
+  "PSA cada año desde los 50 años",
+  "PSA cada 2 años desde los 50 años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un familiar de primer grado diagnosticado antes de los 65 años es antecedente fuerte. El tamizaje es anual entre los 45 y los 69 años.",
+ "pearl": "En Colombia la Resolución 3280 usa otro esquema: PSA y tacto rectal cada 5 años entre los 50 y los 75 años.",
+ "trap": "Tratar todo antecedente familiar como si diera el mismo riesgo.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, recomendación 2.2",
+   "texto": "every year from ages 45 through 69 years for non‐Black men with a strong family history of prostate cancer, including a first‐degree relative diagnosed before age 65 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene antecedente familiar fuerte.",
+  "No: es para un solo familiar diagnosticado a los 65 años o más.",
+  "No: con este antecedente se inicia a los 45 años.",
+  "No: es el esquema de riesgo promedio."
+ ]
+},
+{
+ "id": "uro-c19",
+ "tipo": "conducta",
+ "topic": "Cáncer de próstata · confirmar el PSA alto",
+ "difficulty": "dificil",
+ "src": "acs_prost26",
+ "vignette": "Hombre de 58 años sin síntomas. En el tamizaje tiene <span class='hy'>PSA de 3,8 ng/ml</span>, el primero elevado. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Biopsia sistemática",
+  "Resonancia de próstata",
+  "Repetir el PSA",
+  "Control en 2 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un valor de 3 ng/ml o más es anormal a su edad y primero se confirma. En un estudio, casi la mitad volvió a la normalidad a las 2 semanas.",
+ "pearl": "Si se confirma, la resonancia o un biomarcador validado ayudan a decidir la biopsia.",
+ "trap": "Enviar a biopsia con un solo resultado.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, sección sobre repetir el PSA",
+   "texto": "only 179 (52%) of the levels remained elevated when retested after 2 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta confirmar el resultado.",
+  "No: se pide cuando la elevación se confirma.",
+  "Correcta: muchos valores se normalizan.",
+  "No: el valor es anormal y necesita seguimiento."
+ ]
+},
+{
+ "id": "uro-c20",
+ "tipo": "conducta",
+ "topic": "Cáncer de próstata · PSA alto confirmado",
+ "difficulty": "dificil",
+ "src": "acs_prost26",
+ "vignette": "Hombre de 61 años con PSA de 5,1 ng/ml. <span class='hy'>Al repetirlo da 5,3 ng/ml</span>. Tacto rectal normal, sin infección urinaria. ¿Qué le ofreces ahora?",
+ "options": [
+  "Biopsia sistemática directa",
+  "Resonancia de próstata",
+  "Ciprofloxacina y otro PSA",
+  "Gammagrafía ósea"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con la elevación confirmada se ofrece resonancia, un biomarcador validado o ambos. El resultado orienta la biopsia.",
+ "pearl": "Así se evitan biopsias innecesarias y se reduce el sobrediagnóstico.",
+ "trap": "Saltar de un PSA alto a la biopsia en todos los casos.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, recomendación 3.5.1",
+   "texto": "should be offered further evaluation with a magnetic resonance imaging and/or a validated biomarker"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para casos como tacto sospechoso o PSA muy alto.",
+  "Correcta: guía la decisión de biopsia.",
+  "No: no hay datos de infección.",
+  "No: aún no hay diagnóstico de cáncer."
+ ]
+},
+{
+ "id": "uro-c21",
+ "tipo": "diagnostico",
+ "topic": "Cáncer de próstata · PSA con finasterida",
+ "difficulty": "avanzada",
+ "src": "acs_prost26",
+ "vignette": "Hombre de 64 años que toma <span class='hy'>finasterida hace 2 años</span> por hiperplasia prostática. PSA de 2,1 ng/ml. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Normal: vale 2,1",
+  "Normal: equivale a cerca de 1",
+  "Anormal: equivale a cerca de 4,2",
+  "Anormal: equivale a cerca de 8,4"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los inhibidores de la 5-alfa reductasa bajan el PSA cerca de 50%. El valor medido se multiplica por 2.",
+ "pearl": "El valor corregido supera el corte de 3 ng/ml y debe confirmarse.",
+ "trap": "Leer el PSA sin revisar los medicamentos.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, sección Benign prostatic hyperplasia",
+   "texto": "the measured PSA result should be doubled with the corrected value being used to define an abnormal result"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta corregir por el fármaco.",
+  "No: el fármaco baja el PSA, no lo sube.",
+  "Correcta: 2,1 por 2 da 4,2.",
+  "No: se multiplica por 2, no por 4."
+ ]
+},
+{
+ "id": "uro-c22",
+ "tipo": "conducta",
+ "topic": "Cáncer de próstata · cuándo dejar de tamizar",
+ "difficulty": "residencia",
+ "src": "acs_prost26",
+ "vignette": "Hombre de <span class='hy'>77 años</span> con falla cardíaca avanzada. No tiene síntomas urinarios y sus PSA previos son normales. Pide otro PSA. ¿Qué le recomiendas?",
+ "options": [
+  "Suspender el tamizaje",
+  "PSA cada año",
+  "PSA cada 2 años",
+  "Solo tacto rectal cada año"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se recomienda tamizar desde los 75 años ni con expectativa de vida menor de 10 años.",
+ "pearl": "Con la edad aumentan los falsos positivos, las complicaciones de la biopsia y el sobrediagnóstico.",
+ "trap": "Seguir tamizando por costumbre.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, recomendación 3.3",
+   "texto": "The ACS does not recommend prostate cancer screening in men ages 75 years and older or in men at any age with <10 years life expectancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el daño supera el beneficio.",
+  "No: ya pasó la edad de tamizaje.",
+  "No: ya pasó la edad de tamizaje.",
+  "No: el tacto no se recomienda como tamizaje."
+ ]
+},
+{
+ "id": "uro-c23",
+ "tipo": "datos",
+ "topic": "Cáncer de próstata · corte de PSA después de los 70",
+ "difficulty": "avanzada",
+ "src": "acs_prost26",
+ "vignette": "Hombre de 72 años, activo y sin enfermedades. Decidió seguir con el tamizaje después de conversar sobre riesgos y beneficios. ¿<span class='hy'>Desde qué valor de PSA</span> se estudia a su edad?",
+ "options": [
+  "2,5 ng/ml",
+  "3,0 ng/ml",
+  "4,0 ng/ml",
+  "6,5 ng/ml"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre los 70 y 74 años el corte es 6,5 ng/ml. Entre los 45 y 69 años es 3 ng/ml.",
+ "pearl": "A esta edad la decisión de tamizar es individual.",
+ "trap": "Usar un solo corte para todas las edades.",
+ "cita": [
+  {
+   "donde": "American Cancer Society 2026, detección temprana del cáncer de próstata, Resumen",
+   "texto": "men ages 70–74 years with PSA levels ≥6.5 ng/mL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menor que el corte de cualquier grupo.",
+  "No: es el corte entre los 45 y 69 años.",
+  "No: es un corte tradicional que esta guía no usa.",
+  "Correcta: es el corte entre los 70 y 74 años."
+ ]
+},
+{
+ "id": "uro-c24",
+ "tipo": "conducta",
+ "topic": "Retención urinaria aguda · antes de retirar la sonda",
+ "difficulty": "dificil",
+ "src": "afu_retencion25",
+ "vignette": "Hombre de 70 años con hiperplasia prostática y retención urinaria aguda. Ya tiene sonda y función renal normal. <span class='hy'>Vas a intentar retirarla</span> en 3 días. ¿Qué inicias mientras tanto?",
+ "options": [
+  "Finasterida",
+  "Oxibutinina",
+  "Tamsulosina",
+  "Desmopresina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un alfabloqueador por 2 a 3 días mejora la probabilidad de orinar al retirar la sonda.",
+ "pearl": "Alfuzosina, tamsulosina y silodosina tienen eficacia similar.",
+ "trap": "Retirar la sonda sin preparar al paciente.",
+ "cita": [
+  {
+   "donde": "French Journal of Urology 2025, retención urinaria aguda, Resumen",
+   "texto": "administered for 2-3days significantly improve trial without catheter success rates"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tarda meses en hacer efecto.",
+  "No: puede empeorar la retención.",
+  "Correcta: facilita la micción al retirar la sonda.",
+  "No: no mejora el vaciado."
+ ]
+},
+{
+ "id": "uro-c25",
+ "tipo": "conducta",
+ "topic": "Retención urinaria aguda · duración de la sonda",
+ "difficulty": "dificil",
+ "src": "afu_retencion25",
+ "vignette": "Hombre de 68 años con primer episodio de retención urinaria aguda por hiperplasia prostática. Drenó 700 ml. Creatinina normal, sin infección, recibe alfabloqueador. ¿<span class='hy'>Cuándo intentas retirar la sonda</span>?",
+ "options": [
+  "A los 3 días",
+  "A las 2 semanas",
+  "A las 4 semanas",
+  "Después de la cirugía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un uso corto, menor de 3 a 5 días, reduce complicaciones sin empeorar el resultado.",
+ "pearl": "No hay evidencia suficiente para operar de inmediato sin este intento.",
+ "trap": "Dejar la sonda varias semanas por precaución.",
+ "cita": [
+  {
+   "donde": "French Journal of Urology 2025, retención urinaria aguda, Resumen",
+   "texto": "Short catheterization duration (<3-5days) reduces complications without compromising outcomes"
+  },
+  {
+   "donde": "French Journal of Urology 2025, retención urinaria aguda, Resumen",
+   "texto": "Evidence remains insufficient to recommend immediate surgery without trial without catheter"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: un uso corto reduce complicaciones.",
+  "No: aumenta el riesgo de complicaciones.",
+  "No: aumenta el riesgo de complicaciones.",
+  "No: primero se intenta retirar la sonda."
+ ]
+},
+{
+ "id": "uro-c26",
+ "tipo": "conducta",
+ "topic": "Torsión testicular · duda diagnóstica",
+ "difficulty": "dificil",
+ "src": "lakar_escroto24",
+ "vignette": "Niño de 11 años con dolor testicular derecho hace 4 horas y vómito. El testículo está alto y muy sensible. <span class='hy'>El Doppler no es concluyente</span>. ¿Qué haces?",
+ "options": [
+  "Antibiótico y control en 24 horas",
+  "Repetir el Doppler en 12 horas",
+  "Analgesia y reposo",
+  "Exploración quirúrgica urgente"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ninguna prueba descarta la torsión con certeza. Si persiste la duda se explora de inmediato.",
+ "pearl": "La isquemia puede ser irreversible en pocas horas.",
+ "trap": "Tranquilizarse con un Doppler dudoso.",
+ "cita": [
+  {
+   "donde": "Läkartidningen 2024, escroto agudo en niños, Resumen",
+   "texto": "none of these tools can with completely accuracy rule out a testicular torsion, and uncertainty should prompt an acute scrotal exploration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el tratamiento de una posible torsión.",
+  "No: se pierde tiempo de isquemia.",
+  "No: no trata una posible torsión.",
+  "Correcta: la duda obliga a explorar."
+ ]
+},
+{
+ "id": "uro-c27",
+ "tipo": "conducta",
+ "topic": "Torsión testicular · cirugía del testículo viable",
+ "difficulty": "avanzada",
+ "src": "lakar_escroto24",
+ "vignette": "Adolescente de 14 años llevado a cirugía por torsión testicular izquierda. Al destorcerlo <span class='hy'>el testículo recupera el color</span>. ¿Qué procedimiento completas?",
+ "options": [
+  "Fijar solo el izquierdo",
+  "Fijar ambos testículos",
+  "Orquiectomía izquierda",
+  "Cerrar sin fijar ninguno"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tratamiento es destorcer y fijar los dos testículos.",
+ "pearl": "La orquiectomía se reserva para el testículo totalmente necrótico.",
+ "trap": "Olvidar el testículo contralateral.",
+ "cita": [
+  {
+   "donde": "Läkartidningen 2024, escroto agudo en niños, Resumen",
+   "texto": "The treatment of a testicular torsion is detorsion and bilateral orchidopexy, or unilateral orchidectomy in case of a completely necrotic testicle"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: también se fija el contralateral.",
+  "Correcta: protege los dos testículos.",
+  "No: el testículo es viable.",
+  "No: la torsión puede repetirse."
+ ]
+},
+{
+ "id": "uro-c28",
+ "tipo": "conducta",
+ "topic": "Torsión testicular · después de la detorsión manual",
+ "difficulty": "avanzada",
+ "src": "psi_detorsion26",
+ "vignette": "Adolescente de 15 años con torsión testicular. Mientras alistan el quirófano haces <span class='hy'>detorsión manual y el dolor desaparece</span>. El Doppler muestra flujo. ¿Qué sigue?",
+ "options": [
+  "Alta con cita en urología en 1 mes",
+  "Observación 24 horas y alta",
+  "Exploración y fijación urgentes",
+  "Doppler en 1 semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "La detorsión manual es un complemento. No reemplaza la exploración ni la fijación urgentes.",
+ "pearl": "Intentarla se asoció con menos orquiectomías, pero la certeza de la evidencia es baja.",
+ "trap": "Dar alta porque el dolor cedió.",
+ "cita": [
+  {
+   "donde": "Pediatric Surgery International 2026, detorsión manual, Resumen",
+   "texto": "MD may be used as an adjunct if it does not delay urgent exploration and fixation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el testículo sigue sin fijar.",
+  "No: el testículo sigue sin fijar.",
+  "Correcta: la cirugía sigue siendo urgente.",
+  "No: retrasa el tratamiento definitivo."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": [],
   "revision": "verificada"

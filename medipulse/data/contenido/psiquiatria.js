@@ -1542,6 +1542,820 @@ MP_CONTENIDO.agregar({
   "No: detecta depresión.",
   "No: detecta ansiedad."
  ]
+},
+{
+ "id": "psq-c49",
+ "tipo": "diagnostico",
+ "topic": "Consumo de alcohol · gravedad del trastorno",
+ "difficulty": "residencia",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 40 años. En el último año bebió más de lo planeado, intentó dejarlo sin lograrlo, faltó al trabajo por beber y siguió pese a peleas con su pareja. <span class='hy'>Cumple 4 criterios</span>. ¿Cómo lo clasificas?",
+ "options": [
+  "Consumo de bajo riesgo",
+  "Trastorno leve",
+  "Trastorno moderado",
+  "Trastorno grave"
+ ],
+ "correct": 2,
+ "whyCorrect": "El trastorno es leve con 2 a 3 criterios, moderado con 4 a 5 y grave con 6 o más.",
+ "pearl": "La gravedad define si se ofrece medicación, además de psicoterapia.",
+ "trap": "Exigir abstinencia física para hacer el diagnóstico.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, sección Diagnosis",
+   "texto": "Patients are diagnosed with mild AUD if they have 2–3 criteria; moderate AUD with 4–5 criteria; and severe AUD with 6 or more criteria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cumple criterios de trastorno.",
+  "No: el leve tiene 2 a 3 criterios.",
+  "Correcta: cumple 4 criterios.",
+  "No: el grave tiene 6 o más criterios."
+ ]
+},
+{
+ "id": "psq-c50",
+ "tipo": "datos",
+ "topic": "Consumo de alcohol · tamizaje de una pregunta",
+ "difficulty": "residencia",
+ "src": "cmaj_oh23",
+ "vignette": "Mujer de 33 años en control general. Quieres hacer tamizaje de alcohol con <span class='hy'>una sola pregunta</span>. ¿Cuántas veces en el último año tomó en un día al menos cuántos tragos?",
+ "options": [
+  "2 tragos",
+  "3 tragos",
+  "4 tragos",
+  "5 tragos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pregunta única usa 4 o más tragos en un día para mujeres y 5 o más para hombres.",
+ "pearl": "Si es positiva se sigue con el AUDIT o el AUDIT-C.",
+ "trap": "Usar en mujeres el mismo corte de los hombres.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, sección Screening",
+   "texto": "How many times in the past year have you had 5 or more drinks in a day (for males) or 4 or more drinks in a day (for females)?"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está por debajo del corte.",
+  "No: está por debajo del corte.",
+  "Correcta: es el corte para mujeres.",
+  "No: es el corte para hombres."
+ ]
+},
+{
+ "id": "psq-c51",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · después de un tamizaje positivo",
+ "difficulty": "dificil",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 38 años con <span class='hy'>AUDIT de 17</span>. No ha tenido convulsiones ni síntomas al dejar de beber. ¿Qué sigue?",
+ "options": [
+  "Entrevista diagnóstica e intervención breve",
+  "Diazepam por 5 días",
+  "Repetir el cuestionario dentro de un año",
+  "Sertralina y control en un mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un puntaje de 16 o más es de alto riesgo. Se confirma con entrevista diagnóstica y se ofrece intervención breve.",
+ "pearl": "Una sola conversación de 5 minutos con entrevista motivacional ya reduce el consumo.",
+ "trap": "Tomar el AUDIT como diagnóstico definitivo.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "All patients who screen positive for high-risk alcohol use should be offered brief intervention"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: confirma el trastorno e inicia el manejo.",
+  "No: no tiene abstinencia.",
+  "No: el riesgo ya es alto.",
+  "No: no trata el consumo de alcohol."
+ ]
+},
+{
+ "id": "psq-c52",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · riesgo de abstinencia grave",
+ "difficulty": "dificil",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 52 años que bebe a diario y quiere dejarlo mañana. Tuvo <span class='hy'>delirium tremens hace un año</span>. Vive solo. ¿Cómo manejas la suspensión?",
+ "options": [
+  "En casa con gabapentina",
+  "En casa con clonidina",
+  "Hospitalizado con carbamazepina",
+  "Hospitalizado con benzodiacepina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El antecedente de delirium tremens indica alto riesgo. Se ofrece benzodiacepina por corto tiempo, idealmente hospitalizado.",
+ "pearl": "Un puntaje PAWSS de 4 o más también señala alto riesgo.",
+ "trap": "Aconsejar que deje de beber de golpe en casa.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "clinicians should offer a short-term benzodiazepine prescription, ideally in an inpatient setting"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una opción para bajo riesgo.",
+  "No: es una opción para bajo riesgo.",
+  "No: no es el fármaco para alto riesgo.",
+  "Correcta: previene convulsiones y delirium."
+ ]
+},
+{
+ "id": "psq-c53",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · abstinencia de bajo riesgo",
+ "difficulty": "avanzada",
+ "src": "cmaj_oh23",
+ "vignette": "Mujer de 41 años con trastorno por consumo de alcohol. Quiere dejar de beber. <span class='hy'>PAWSS de 2</span>, sin convulsiones previas y con apoyo familiar. ¿Qué le ofreces para la abstinencia?",
+ "options": [
+  "Hospitalización y diazepam",
+  "Gabapentina ambulatoria",
+  "Quetiapina ambulatoria",
+  "Hospitalización y lorazepam"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con PAWSS menor de 4 se prefiere manejo ambulatorio con un fármaco que no sea benzodiacepina.",
+ "pearl": "Carbamazepina y clonidina son otras opciones, con evidencia más débil.",
+ "trap": "Formular benzodiacepinas a toda persona que deja el alcohol.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "clinicians should consider offering nonbenzodiazepine medications, such as gabapentin, carbamazepine or clonidine for withdrawal management in an outpatient setting"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su riesgo es bajo.",
+  "Correcta: es una opción segura para bajo riesgo.",
+  "No: el antipsicótico no se recomienda.",
+  "No: su riesgo es bajo."
+ ]
+},
+{
+ "id": "psq-c54",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · meta de beber menos",
+ "difficulty": "dificil",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 45 años con trastorno moderado por consumo de alcohol. No quiere dejarlo del todo, sino <span class='hy'>beber menos</span>. Hígado y riñón normales, no usa opioides. ¿Qué fármaco ofreces?",
+ "options": [
+  "Naltrexona",
+  "Acamprosato",
+  "Sertralina",
+  "Diazepam"
+ ],
+ "correct": 0,
+ "whyCorrect": "La naltrexona sirve si la meta es la abstinencia o reducir el consumo. El acamprosato se prefiere si la meta es la abstinencia.",
+ "pearl": "Se puede iniciar aunque la persona siga bebiendo.",
+ "trap": "Negar el tratamiento a quien no busca abstinencia total.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "Naltrexone is recommended for patients who have a treatment goal of either abstinence or a reduction in alcohol consumption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ayuda a reducir el consumo.",
+  "No: se recomienda cuando la meta es abstinencia.",
+  "No: no trata este trastorno.",
+  "No: no se usa como tratamiento de mantenimiento."
+ ]
+},
+{
+ "id": "psq-c55",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · paciente que usa opioides",
+ "difficulty": "avanzada",
+ "src": "cmaj_oh23",
+ "vignette": "Mujer de 50 años con trastorno grave por consumo de alcohol que busca abstinencia. Toma <span class='hy'>morfina por dolor crónico</span>. Creatinina normal. ¿Qué fármaco eliges?",
+ "options": [
+  "Naltrexona",
+  "Acamprosato",
+  "Diazepam",
+  "Quetiapina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La naltrexona está contraindicada con cualquier uso actual de opioides. El acamprosato es la otra primera línea.",
+ "pearl": "La naltrexona puede precipitar abstinencia de opioides.",
+ "trap": "Iniciar naltrexona sin preguntar por analgésicos.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 3",
+   "texto": "Any current opioid use (prescribed or nonmedical)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicada con opioides.",
+  "Correcta: es primera línea y no interfiere con la morfina.",
+  "No: no se usa como mantenimiento y suma sedación.",
+  "No: el antipsicótico no se recomienda."
+ ]
+},
+{
+ "id": "psq-c56",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · paciente con enfermedad renal",
+ "difficulty": "avanzada",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 57 años con trastorno grave por consumo de alcohol y <span class='hy'>filtración glomerular de 20 ml/min</span>. Función hepática normal, no usa opioides. ¿Cuál fármaco está contraindicado?",
+ "options": [
+  "Naltrexona",
+  "Acamprosato",
+  "Gabapentina",
+  "Topiramato"
+ ],
+ "correct": 1,
+ "whyCorrect": "El acamprosato está contraindicado en insuficiencia renal grave.",
+ "pearl": "Naltrexona, gabapentina y topiramato exigen precaución en enfermedad renal.",
+ "trap": "Mirar solo la función hepática antes de elegir.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 3",
+   "texto": "Acamprosate hypersensitivity\n Severe renal impairment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere precaución, no está contraindicada.",
+  "Correcta: no se usa con daño renal grave.",
+  "No: requiere precaución y ajuste.",
+  "No: requiere precaución, no está contraindicado."
+ ]
+},
+{
+ "id": "psq-c57",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · depresión asociada",
+ "difficulty": "avanzada",
+ "src": "cmaj_oh23",
+ "vignette": "Hombre de 36 años con trastorno moderado por consumo de alcohol y ánimo bajo desde que bebe más. No tiene ideas suicidas ni antecedente psiquiátrico. Pide <span class='hy'>un antidepresivo</span>. ¿Qué haces?",
+ "options": [
+  "Iniciar sertralina",
+  "Iniciar trazodona en la noche",
+  "Tratar primero el consumo",
+  "Iniciar quetiapina"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda iniciar un inhibidor de recaptación de serotonina en este contexto. No mejora el ánimo y puede aumentar el consumo.",
+ "pearl": "Si ya lo tomaba con beneficio demostrado, se puede continuar con vigilancia.",
+ "trap": "Sumar fármacos para cada síntoma causado por el alcohol.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "Prescribing SSRI antidepressants is not recommended for adult and youth patients with AUD and a concurrent anxiety or depressive disorder"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aporta poco y puede aumentar el consumo.",
+  "No: en un ensayo aumentó el consumo.",
+  "Correcta: el tratamiento del consumo va primero.",
+  "No: el antipsicótico no se recomienda."
+ ]
+},
+{
+ "id": "psq-c58",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · benzodiacepina a largo plazo",
+ "difficulty": "residencia",
+ "src": "cmaj_oh23",
+ "vignette": "Mujer de 47 años que terminó el manejo de la abstinencia hace una semana. Está sin síntomas y pide <span class='hy'>seguir con diazepam para no recaer</span>. Tiene trastorno grave. ¿Qué haces?",
+ "options": [
+  "Continuar diazepam 3 meses",
+  "Cambiar a clonazepam",
+  "Alta sin más tratamiento",
+  "Suspenderlo y ofrecer naltrexona"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las benzodiacepinas no son tratamiento de mantenimiento. Todo paciente que supera la abstinencia debe recibir tratamiento continuo.",
+ "pearl": "La medicación se mantiene al menos 6 meses y luego se revisa.",
+ "trap": "Creer que el tratamiento termina con la abstinencia.",
+ "cita": [
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "Benzodiazepines should not be prescribed as ongoing treatment for AUD"
+  },
+  {
+   "donde": "CMAJ 2023, Canadian guideline for alcohol use disorder, Tabla 2",
+   "texto": "All patients who complete withdrawal management should be offered ongoing AUD care"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no previene recaídas y crea dependencia.",
+  "No: también es una benzodiacepina.",
+  "No: necesita seguimiento y tratamiento.",
+  "Correcta: es primera línea de mantenimiento."
+ ]
+},
+{
+ "id": "psq-c59",
+ "tipo": "conducta",
+ "topic": "TOC · dosis del antidepresivo",
+ "difficulty": "dificil",
+ "src": "ijp_toc26",
+ "vignette": "Hombre de 29 años con TOC. Toma <span class='hy'>fluoxetina 20 mg hace 6 semanas</span>, la tolera bien y mejoró poco. ¿Qué haces?",
+ "options": [
+  "Cambiar a sertralina",
+  "Subir la fluoxetina",
+  "Agregar risperidona",
+  "Cambiar a clomipramina"
+ ],
+ "correct": 1,
+ "whyCorrect": "El TOC necesita dosis más altas que la depresión. Para fluoxetina son 60 a 80 mg.",
+ "pearl": "Una prueba adecuada dura al menos 12 semanas.",
+ "trap": "Declarar falla con dosis y tiempo insuficientes.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Dose of SSRI",
+   "texto": "OCD be treated with a higher dose of SSRI than that used in depression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dosis actual aún es insuficiente.",
+  "Correcta: todavía no llega a la dosis útil.",
+  "No: se agrega si falla una prueba adecuada.",
+  "No: es segunda línea y no ha fallado la primera."
+ ]
+},
+{
+ "id": "psq-c60",
+ "tipo": "datos",
+ "topic": "TOC · duración de la prueba",
+ "difficulty": "dificil",
+ "src": "ijp_toc26",
+ "vignette": "Mujer de 31 años que inicia escitalopram para TOC. Pregunta <span class='hy'>cuánto debe esperar</span> para saber si sirve. ¿Qué respondes?",
+ "options": [
+  "2 semanas",
+  "4 semanas",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una prueba adecuada dura al menos 12 semanas, con dosis plenas alcanzadas en las primeras 4 a 6.",
+ "pearl": "Explicar este retraso mejora la adherencia.",
+ "trap": "Usar el mismo plazo que en la depresión.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Duration of trial",
+   "texto": "an adequate trial of an SSRI (or clomipramine) should be at least for 12 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy pronto para juzgar.",
+  "No: apenas se completa la titulación.",
+  "No: falta tiempo con dosis plena.",
+  "Correcta: es el tiempo mínimo."
+ ]
+},
+{
+ "id": "psq-c61",
+ "tipo": "conducta",
+ "topic": "TOC · respuesta parcial",
+ "difficulty": "avanzada",
+ "src": "ijp_toc26",
+ "vignette": "Hombre de 35 años con TOC y respuesta parcial a sertralina 200 mg por 14 semanas. Hay <span class='hy'>terapeuta entrenado disponible</span> y acepta. ¿Qué agregas primero?",
+ "options": [
+  "Quetiapina en dosis baja",
+  "Terapia cognitivo-conductual",
+  "Clonazepam en la noche",
+  "Olanzapina en dosis baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "La terapia cognitivo-conductual es la opción preferida para potenciar cuando está disponible.",
+ "pearl": "Si no es posible, risperidona o aripiprazol en dosis bajas son la opción antipsicótica.",
+ "trap": "Pasar de una vez a un antipsicótico.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Switching/Augmenting with CBT/BT",
+   "texto": "CBT/BT is a potential first-line augmenting option for partial/nonresponders to SSRI treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sus resultados son inconsistentes.",
+  "Correcta: tiene la mejor evidencia para potenciar.",
+  "No: no es una opción de potenciación recomendada.",
+  "No: sus resultados son inconsistentes."
+ ]
+},
+{
+ "id": "psq-c62",
+ "tipo": "conducta",
+ "topic": "TOC · antipsicótico para potenciar",
+ "difficulty": "avanzada",
+ "src": "ijp_toc26",
+ "vignette": "Mujer de 44 años con TOC. Tuvo respuesta parcial a fluvoxamina 300 mg por 16 semanas y <span class='hy'>ya completó terapia cognitivo-conductual</span>. Vas a agregar un antipsicótico. ¿Cuál eliges?",
+ "options": [
+  "Quetiapina",
+  "Olanzapina",
+  "Aripiprazol",
+  "Haloperidol"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aripiprazol y risperidona son los antipsicóticos de primera línea para potenciar.",
+ "pearl": "Se usan en dosis bajas y por al menos 8 semanas antes de juzgar.",
+ "trap": "Escoger el antipsicótico más sedante.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Antipsychotics",
+   "texto": "risperidone and aripiprazole can be considered as the first-line antipsychotic augmenting agents"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su evidencia es inconsistente.",
+  "No: su evidencia es inconsistente.",
+  "Correcta: tiene eficacia más consistente.",
+  "No: es segunda línea y se tolera peor."
+ ]
+},
+{
+ "id": "psq-c63",
+ "tipo": "conducta",
+ "topic": "TOC · cuándo suspender",
+ "difficulty": "dificil",
+ "src": "ijp_toc26",
+ "vignette": "Hombre de 27 años con TOC en <span class='hy'>remisión hace 3 meses</span> con sertralina. La tolera bien y quiere suspenderla. ¿Qué le aconsejas?",
+ "options": [
+  "Suspenderla ahora de golpe",
+  "Bajarla en 4 semanas",
+  "Seguir 1 a 2 años en remisión",
+  "Cambiarla por clonazepam"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tratamiento se mantiene al menos 1 a 2 años después de la remisión. Suspenderlo antes aumenta la recaída.",
+ "pearl": "Muchos pacientes con enfermedad grave o recaídas previas lo necesitan indefinidamente.",
+ "trap": "Retirar el fármaco apenas desaparecen los síntomas.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Maintenance treatment",
+   "texto": "Guidelines recommend continuation of SSRIs/clomipramine for at least 1–2 years after achieving remission"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy pronto y de forma brusca.",
+  "No: el riesgo de recaída sigue alto.",
+  "Correcta: reduce el riesgo de recaída.",
+  "No: no mantiene la remisión."
+ ]
+},
+{
+ "id": "psq-c64",
+ "tipo": "diagnostico",
+ "topic": "TOC · frente a personalidad obsesiva",
+ "difficulty": "dificil",
+ "src": "ijp_toc26",
+ "vignette": "Mujer de 38 años perfeccionista y rígida. Revisa cada informe varias veces porque <span class='hy'>le parece la forma correcta de trabajar</span>. No tiene pensamientos intrusivos ni rituales. Es así desde joven. ¿Cuál es el diagnóstico?",
+ "options": [
+  "TOC con buena introspección",
+  "TOC con pobre introspección",
+  "Trastorno de ansiedad generalizada",
+  "Personalidad obsesivo-compulsiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "El rasgo es estable y la persona lo ve como propio. No hay obsesiones ni compulsiones.",
+ "pearl": "En el TOC los pensamientos son intrusivos, ajenos y causan angustia.",
+ "trap": "Llamar TOC a todo perfeccionismo.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, Tabla 2",
+   "texto": "enduring and pervasive pattern of excessive preoccupation with perfectionism, orderliness and rigid control"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan obsesiones y compulsiones.",
+  "No: faltan obsesiones y compulsiones.",
+  "No: no refiere preocupaciones excesivas.",
+  "Correcta: es un patrón estable sin obsesiones."
+ ]
+},
+{
+ "id": "psq-c65",
+ "tipo": "conducta",
+ "topic": "TOC · con trastorno bipolar",
+ "difficulty": "avanzada",
+ "src": "ijp_toc26",
+ "vignette": "Hombre de 30 años con trastorno bipolar estable con litio. Ahora tiene <span class='hy'>TOC con rituales de 2 horas al día</span>. ¿Qué tratamiento prefieres para el TOC?",
+ "options": [
+  "Fluoxetina en dosis altas",
+  "Terapia cognitivo-conductual",
+  "Clomipramina",
+  "Venlafaxina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los antidepresivos pueden provocar manía o ciclos rápidos. En estos pacientes suele preferirse la psicoterapia.",
+ "pearl": "El TOC empeora en las fases depresivas y mejora en las de manía.",
+ "trap": "Tratar el TOC sin tener en cuenta el trastorno bipolar.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Comorbidity",
+   "texto": "psychotherapy is often the preferred treatment modality, with careful consideration of mood-stabilizing strategies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede provocar un viraje a manía.",
+  "Correcta: trata el TOC sin riesgo de viraje.",
+  "No: puede provocar un viraje a manía.",
+  "No: puede provocar un viraje a manía."
+ ]
+},
+{
+ "id": "psq-c66",
+ "tipo": "conducta",
+ "topic": "TOC · inicio en el embarazo",
+ "difficulty": "avanzada",
+ "src": "ijp_toc26",
+ "vignette": "Gestante de 20 semanas con <span class='hy'>TOC de inicio reciente</span>, moderado, sin ideas suicidas. No recibe tratamiento. ¿Qué opción prefieres?",
+ "options": [
+  "Exposición con prevención de respuesta",
+  "Paroxetina en dosis altas",
+  "Clomipramina",
+  "Esperar hasta después del parto"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el TOC recién diagnosticado en embarazo o posparto se prefiere la terapia cognitivo-conductual con exposición.",
+ "pearl": "Si ya tomaba un fármaco, se pesa el riesgo de recaída antes de retirarlo.",
+ "trap": "Aplazar todo tratamiento por el embarazo.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Psychiatry 2026, Clinical practice guidelines for OCD, sección Pregnancy",
+   "texto": "For newly diagnosed OCD during pregnancy and in the postpartum period, CBT/ERP is the preferred option"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es eficaz y evita exponer al feto a fármacos.",
+  "No: la psicoterapia va primero.",
+  "No: es segunda línea y se tolera peor.",
+  "No: deja a la paciente sin tratamiento."
+ ]
+},
+{
+ "id": "psq-c67",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · fármaco para ansiedad generalizada",
+ "difficulty": "residencia",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 36 años con <span class='hy'>ansiedad generalizada hace 8 meses</span>. No tiene acceso a psicoterapia y acepta tomar un fármaco. ¿Cuál inicias en primer nivel?",
+ "options": [
+  "Amitriptilina",
+  "Clonazepam",
+  "Sertralina",
+  "Propranolol"
+ ],
+ "correct": 2,
+ "whyCorrect": "La OMS recomienda un inhibidor de la recaptación de serotonina. Ninguno mostró ser mejor que otro del grupo.",
+ "pearl": "Los tricíclicos no tienen evidencia suficiente en ansiedad generalizada.",
+ "trap": "Iniciar una benzodiacepina como tratamiento de fondo.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "recommend the use of selective serotonin reuptake inhibitors (SSRIs) for GAD and PD"
+  },
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "There was insufficient evidence for the use of TCAs in a‐dults with GAD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta evidencia en ansiedad generalizada.",
+  "No: la OMS no lo recomienda como tratamiento.",
+  "Correcta: es del grupo recomendado.",
+  "No: no está entre los fármacos recomendados."
+ ]
+},
+{
+ "id": "psq-c68",
+ "tipo": "datos",
+ "topic": "Trastornos de ansiedad · uso de benzodiacepinas",
+ "difficulty": "dificil",
+ "src": "oms_ansiedad24",
+ "vignette": "Hombre de 42 años con trastorno de pánico y un episodio de <span class='hy'>ansiedad aguda grave</span>. Decides dar una benzodiacepina mientras inicia el tratamiento de fondo. ¿Por cuánto tiempo como máximo?",
+ "options": [
+  "7 días",
+  "14 días",
+  "30 días",
+  "90 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Solo se usan ante síntomas agudos graves y por 3 a 7 días.",
+ "pearl": "En primer nivel se formulan en exceso para la ansiedad.",
+ "trap": "Renovar la fórmula mes tras mes.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "only be used for severe, acute anxiety symptoms and only as a very short‐term measure (3‐7 days)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el límite recomendado.",
+  "No: supera el límite de 7 días.",
+  "No: supera el límite de 7 días.",
+  "No: supera el límite de 7 días."
+ ]
+},
+{
+ "id": "psq-c69",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · pánico sin acceso al fármaco de elección",
+ "difficulty": "avanzada",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 29 años con <span class='hy'>trastorno de pánico</span> en un hospital rural. No hay inhibidores de recaptación de serotonina ni psicoterapia. Electrocardiograma normal, sin riesgo suicida. ¿Qué opción farmacológica usas?",
+ "options": [
+  "Alprazolam diario",
+  "Imipramina",
+  "Haloperidol",
+  "Carbamazepina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los tricíclicos se recomiendan en el trastorno de pánico cuando no hay inhibidores de recaptación de serotonina.",
+ "pearl": "Esta alternativa vale para pánico, no para ansiedad generalizada.",
+ "trap": "Usar una benzodiacepina de forma continua porque es lo disponible.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "tricyclic antidepressants (TCAs) are recommended only for PD in cases where SSRIs are unavailable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda como tratamiento.",
+  "Correcta: es la alternativa si falta la primera línea.",
+  "No: un antipsicótico no trata el pánico.",
+  "No: no está entre los fármacos recomendados."
+ ]
+},
+{
+ "id": "psq-c70",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · psicoterapia a distancia",
+ "difficulty": "dificil",
+ "src": "oms_ansiedad24",
+ "vignette": "Hombre de 25 años con ansiedad generalizada. Prefiere psicoterapia, vive lejos y <span class='hy'>solo puede conectarse por internet</span>. ¿Qué le ofreces?",
+ "options": [
+  "Terapia cognitivo-conductual digital",
+  "Autoayuda sin ningún seguimiento",
+  "Esperar hasta tener cita presencial",
+  "Lorazepam hasta conseguir terapia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terapia digital y la presencial tienen resultados muy parecidos.",
+ "pearl": "La autoayuda guiada funciona mejor que la que no tiene guía.",
+ "trap": "Negar la terapia digital por creerla inferior.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "minimal to no differences between digital and face‐to‐face interventions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: rinde casi igual que la presencial.",
+  "No: la autoayuda guiada es más eficaz.",
+  "No: retrasa un tratamiento que ya es posible.",
+  "No: solo se usa por pocos días ante síntomas graves."
+ ]
+},
+{
+ "id": "psq-c71",
+ "tipo": "conducta",
+ "topic": "Trastornos de ansiedad · medidas complementarias",
+ "difficulty": "residencia",
+ "src": "oms_ansiedad24",
+ "vignette": "Mujer de 48 años con ansiedad generalizada que ya recibe escitalopram y psicoterapia. Pregunta <span class='hy'>qué más puede hacer</span>. ¿Qué le recomiendas?",
+ "options": [
+  "Diazepam cada noche",
+  "Agregar imipramina",
+  "Agregar quetiapina",
+  "Ejercicio y relajación"
+ ],
+ "correct": 3,
+ "whyCorrect": "La OMS recomienda ejercicio estructurado y técnicas de manejo del estrés, como relajación o atención plena.",
+ "pearl": "Se adapta al trabajo y la rutina de la persona.",
+ "trap": "Sumar fármacos antes de ofrecer medidas no farmacológicas.",
+ "cita": [
+  {
+   "donde": "World Psychiatry 2024, recomendaciones de la OMS para ansiedad y pánico, recomendaciones",
+   "texto": "Stress management techniques, including relaxation and/or mindfulness training, are also recommended for adults with GAD and/or PD, as is engagement in structured physical exercise"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda como tratamiento.",
+  "No: falta evidencia en ansiedad generalizada.",
+  "No: no hay motivo para un antipsicótico.",
+  "Correcta: ambas medidas están recomendadas."
+ ]
+},
+{
+ "id": "psq-c72",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · bulimia nerviosa",
+ "difficulty": "dificil",
+ "src": "abp_tca26",
+ "vignette": "Mujer de 22 años con índice de masa corporal de 23. Hace 6 meses tiene <span class='hy'>atracones y vómito provocado 4 veces por semana</span>. Potasio y electrocardiograma normales, sin riesgo suicida. ¿Qué manejo inicias?",
+ "options": [
+  "Hospitalizar y dar olanzapina",
+  "Hospitalizar y dar nutrición por sonda",
+  "Ambulatorio con terapia cognitivo-conductual",
+  "Ambulatorio solo con dieta hipocalórica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La bulimia estable se trata de forma ambulatoria, con nutrición estructurada y terapia cognitivo-conductual.",
+ "pearl": "El peso suele ser normal y puede retrasar el diagnóstico.",
+ "trap": "Hospitalizar a toda persona con bulimia.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "BN is typically managed in an outpatient setting, focusing on structured nutritional care and CBT-based treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está estable y ese fármaco no es el preferido.",
+  "No: está estable y puede comer.",
+  "Correcta: es el tratamiento de base.",
+  "No: restringir la comida favorece los atracones."
+ ]
+},
+{
+ "id": "psq-c73",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · fármaco en bulimia",
+ "difficulty": "dificil",
+ "src": "abp_tca26",
+ "vignette": "Mujer de 26 años con bulimia nerviosa. Sigue con atracones y purgas tras 3 meses de terapia bien realizada. <span class='hy'>Vas a agregar un fármaco</span>. ¿Cuál prefieres?",
+ "options": [
+  "Fluoxetina",
+  "Bupropión",
+  "Topiramato",
+  "Mirtazapina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El fármaco es complemento de la terapia y la fluoxetina es el preferido.",
+ "pearl": "No reemplaza el tratamiento nutricional ni psicológico.",
+ "trap": "Usar el fármaco como tratamiento único.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "with pharmacotherapy adjunctive, preferably fluoxetine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el fármaco preferido.",
+  "No: puede provocar convulsiones en bulimia.",
+  "No: no es el fármaco preferido.",
+  "No: no es el fármaco preferido."
+ ]
+},
+{
+ "id": "psq-c74",
+ "tipo": "conducta",
+ "topic": "Trastornos de la conducta alimentaria · trastorno por atracón",
+ "difficulty": "avanzada",
+ "src": "abp_tca26",
+ "vignette": "Hombre de 34 años con atracones semanales <span class='hy'>sin vómito, laxantes ni ejercicio excesivo</span>. Mejoró poco con terapia cognitivo-conductual. No tiene enfermedad cardíaca ni consumo de sustancias. ¿Qué fármaco es el preferido?",
+ "options": [
+  "Olanzapina",
+  "Carbonato de litio",
+  "Mirtazapina",
+  "Lisdexanfetamina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es un trastorno por atracón. Si hace falta un fármaco, se prefiere la lisdexanfetamina.",
+ "pearl": "La ausencia de conductas compensatorias lo diferencia de la bulimia.",
+ "trap": "Tratarlo como si fuera bulimia.",
+ "cita": [
+  {
+   "donde": "Brazilian Journal of Psychiatry 2026, guía de trastornos de la conducta alimentaria, Resumen",
+   "texto": "BED is treated in an outpatient setting with structured care and CBT, with lisdexamfetamine as the preferred pharmacotherapy when needed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el apetito y el peso.",
+  "No: no es tratamiento de este trastorno.",
+  "No: aumenta el apetito y el peso.",
+  "Correcta: es el fármaco preferido."
+ ]
 }
 ],
   "fichas": [],

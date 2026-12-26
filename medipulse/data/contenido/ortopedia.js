@@ -1578,6 +1578,254 @@ MP_CONTENIDO.agregar({
   "No: el efecto fue solo sobre los grampositivos.",
   "No: lo que disminuyó fue la infección profunda."
  ]
+},
+{
+ "id": "ort-c46",
+ "tipo": "conducta",
+ "topic": "Columna · lumbalgia sin signos de alarma",
+ "difficulty": "residencia",
+ "src": "kngf_lumb24",
+ "vignette": "Hombre de 35 años con <span class='hy'>dolor lumbar de 5 días</span> tras cargar cajas. No tiene fiebre, trauma, cáncer ni déficit neurológico. Pide una resonancia. ¿Qué haces?",
+ "options": [
+  "Ordenar resonancia lumbar",
+  "Ordenar radiografía lumbar",
+  "Ordenar tomografía lumbar",
+  "Explicar que no la necesita"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin signos de alarma no se recomiendan imágenes. Se explica el pronóstico y se mantiene la actividad.",
+ "pearl": "Evita palabras como desgaste o degeneración, porque aumentan el miedo al movimiento.",
+ "trap": "Pedir una imagen para tranquilizar al paciente.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla VII",
+   "texto": "this type of diagnostics is not recommended for patients with LBP without warning signs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se indica sin signos de alarma.",
+  "No: tampoco se indica sin signos de alarma.",
+  "No: agrega radiación sin beneficio.",
+  "Correcta: la imagen no cambia el manejo."
+ ]
+},
+{
+ "id": "ort-c47",
+ "tipo": "conducta",
+ "topic": "Columna · reposo",
+ "difficulty": "residencia",
+ "src": "kngf_lumb24",
+ "vignette": "Mujer de 42 años con dolor lumbar agudo de intensidad 5/10, sin signos de alarma. Trabaja en oficina. ¿Qué le indicas sobre la <span class='hy'>actividad</span>?",
+ "options": [
+  "Reposo en cama 3 días",
+  "Reposo en cama 7 días",
+  "Incapacidad hasta quedar sin dolor",
+  "Seguir activa según tolerancia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Mantenerse activa y limitar el reposo acelera la recuperación.",
+ "pearl": "Explica que cerca de la mitad de los pacientes está sin dolor a los 3 meses.",
+ "trap": "Indicar reposo prolongado por miedo a empeorar la lesión.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla VII",
+   "texto": "recovery can be expedited by remaining active and limiting bed rest"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el reposo no acelera la recuperación.",
+  "No: el reposo largo retrasa la recuperación.",
+  "No: puede retomar actividades aun con dolor.",
+  "Correcta: favorece la recuperación."
+ ]
+},
+{
+ "id": "ort-c48",
+ "tipo": "conducta",
+ "topic": "Columna · ciática reciente",
+ "difficulty": "dificil",
+ "src": "kngf_lumb24",
+ "vignette": "Hombre de 40 años con <span class='hy'>ciática de 2 semanas</span> hasta el pie. Lasègue positivo, fuerza normal y esfínteres normales. Tolera el dolor. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Resonancia y remisión a cirugía",
+  "Resonancia y manejo conservador",
+  "Manejo conservador sin resonancia",
+  "Microdiscectomía temprana"
+ ],
+ "correct": 2,
+ "whyCorrect": "La mayoría mejora mucho en los primeros 3 meses sin cirugía. Demostrar la hernia no cambia el manejo conservador.",
+ "pearl": "La hernia se retrae sola en la mayoría de los casos.",
+ "trap": "Pedir resonancia a toda ciática en la primera consulta.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla VII",
+   "texto": "by means of a MRI has no added value in conservative treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene indicación de cirugía.",
+  "No: la imagen no cambia este manejo.",
+  "Correcta: es el manejo de los primeros 3 meses.",
+  "No: no hay déficit ni falla del manejo."
+ ]
+},
+{
+ "id": "ort-c49",
+ "tipo": "conducta",
+ "topic": "Columna · ciática con alarma",
+ "difficulty": "dificil",
+ "src": "kngf_lumb24",
+ "vignette": "Mujer de 45 años en manejo por ciática. Desde ayer tiene <span class='hy'>anestesia en silla de montar y no logra orinar</span>. ¿Qué haces?",
+ "options": [
+  "Remitir a urgencias hoy",
+  "Resonancia ambulatoria en 2 semanas",
+  "Pasar sonda y control en 3 días",
+  "Aumentar la analgesia y observar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Son signos de compresión de la cola de caballo. Necesita valoración e imagen urgentes.",
+ "pearl": "También alarman la incontinencia y la pérdida progresiva de fuerza en las piernas.",
+ "trap": "Atribuir la retención de orina a los analgésicos.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla VII",
+   "texto": "unintentional loss of urine or bowel movement or inability to urinate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el retraso puede dejar daño permanente.",
+  "No: la imagen no puede esperar.",
+  "No: no trata la compresión.",
+  "No: ignora los signos de alarma."
+ ]
+},
+{
+ "id": "ort-c50",
+ "tipo": "conducta",
+ "topic": "Columna · ciática que no mejora",
+ "difficulty": "avanzada",
+ "src": "kngf_lumb24",
+ "vignette": "Hombre de 50 años con ciática sin déficit motor. Tras <span class='hy'>8 semanas de ejercicio y analgesia</span> el dolor sigue y le impide trabajar. ¿Qué haces?",
+ "options": [
+  "Reposo en cama 2 semanas",
+  "Reevaluar y considerar remisión",
+  "Repetir el mismo plan 6 meses",
+  "Dar de alta con analgésicos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no hay mejoría suficiente en 6 a 8 semanas, se revisan las opciones: seguir conservador o remitir.",
+ "pearl": "La resonancia se indica cuando se piensa en cirugía u otra terapia especializada.",
+ "trap": "Prolongar un plan que ya falló.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla VII",
+   "texto": "if the complaints have not sufficiently improved after six to eight weeks, a referral to the physician"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el reposo no acelera la recuperación.",
+  "Correcta: es el momento de revisar el plan.",
+  "No: demora otras opciones.",
+  "No: sigue con limitación importante."
+ ]
+},
+{
+ "id": "ort-c51",
+ "tipo": "datos",
+ "topic": "Columna · pronóstico",
+ "difficulty": "dificil",
+ "src": "kngf_lumb24",
+ "vignette": "Cuatro pacientes consultan por dolor lumbar de una semana sin signos de alarma. ¿Cuál tiene <span class='hy'>mayor riesgo de que el dolor persista</span>?",
+ "options": [
+  "El que hace ejercicio cada semana",
+  "El que cree que no va a mejorar",
+  "El que tiene su primer episodio",
+  "El que está contento en su trabajo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las expectativas negativas de recuperación predicen dolor persistente.",
+ "pearl": "También predicen mal curso el miedo al movimiento, la depresión, el dolor en la pierna y los episodios previos.",
+ "trap": "Evaluar solo factores físicos y no los psicosociales.",
+ "cita": [
+  {
+   "donde": "European Journal of Physical and Rehabilitation Medicine 2024, KNGF guideline on low back pain, Tabla V",
+   "texto": "Negative expectations about recovery or catastrophizing"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la actividad puede favorecer la recuperación.",
+  "Correcta: es un factor de mal pronóstico.",
+  "No: el riesgo aumenta con episodios previos.",
+  "No: lo que predice mal curso es la insatisfacción."
+ ]
+},
+{
+ "id": "ort-c52",
+ "tipo": "datos",
+ "topic": "Columna · definición de lumbalgia crónica",
+ "difficulty": "basica",
+ "src": "ghrp_oms25",
+ "vignette": "Mujer de 39 años con dolor lumbar persistente sin enfermedad ni lesión que lo explique. ¿Desde cuándo se considera <span class='hy'>crónico</span>?",
+ "options": [
+  "Más de 4 semanas",
+  "Más de 6 semanas",
+  "Más de 3 meses",
+  "Más de 6 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "La lumbalgia primaria crónica dura más de 3 meses y no se atribuye a una enfermedad o lesión estructural.",
+ "pearl": "Explica al menos 90 % de las lumbalgias crónicas en atención primaria.",
+ "trap": "Usar 6 meses como punto de corte.",
+ "cita": [
+  {
+   "donde": "Global Health Research and Policy 2025, WHO guideline on chronic primary low back pain, Introducción",
+   "texto": "a persistent or recurrent pain experience of more than three months duration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no es crónico.",
+  "No: aún no es crónico.",
+  "Correcta: es el punto de corte.",
+  "No: supera el punto de corte."
+ ]
+},
+{
+ "id": "ort-c53",
+ "tipo": "conducta",
+ "topic": "Columna · antiinflamatorio en el adulto mayor",
+ "difficulty": "dificil",
+ "src": "ghrp_oms25",
+ "vignette": "Hombre de 76 años con lumbalgia primaria crónica. Pide <span class='hy'>naproxeno diario</span>. No tiene signos de alarma. ¿Qué le recomiendas?",
+ "options": [
+  "Ejercicio sin antiinflamatorio",
+  "Naproxeno diario más omeprazol",
+  "Celecoxib diario sin protector",
+  "Diclofenaco intramuscular cada mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La recomendación a favor de los antiinflamatorios no se extiende a los adultos mayores, por falta de beneficio y posible daño.",
+ "pearl": "El plan combina educación, ejercicio y apoyo psicosocial.",
+ "trap": "Aplicar al anciano la misma indicación del adulto joven.",
+ "cita": [
+  {
+   "donde": "Global Health Research and Policy 2025, WHO guideline on chronic primary low back pain, sección Building block 5",
+   "texto": "the recommendation for NSAIDs does not apply to older people due to the lack of evidence for benefits and evidence for potential harms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita daño y mantiene la función.",
+  "No: el protector no quita el riesgo renal ni cardíaco.",
+  "No: también es un antiinflamatorio.",
+  "No: también es un antiinflamatorio."
+ ]
 }
 ],
   "fichas": [

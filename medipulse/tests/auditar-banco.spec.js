@@ -3,11 +3,14 @@
 const { test, expect } = require("@playwright/test");
 const { vigilarErrores, simularIA, abrirConClave, sinDesborde } = require("./ayudas");
 
+// El banco crece: el número de casos se cuenta en la app en vez de dejarlo fijo.
+const casosUro = page => page.evaluate(() => BUILTIN_Q.filter(q => q.specialty === "Urología").length);
+
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
 
 const propuesta = b => b.tools && b.tools[0].name === "report_auditoria"
-  ? {tool: "report_auditoria", input: {items: b.messages[0].content.includes("[9]") ? [
+  ? {tool: "report_auditoria", input: {items: b.messages[0].content.includes("primer episodio de litiasis") ? [   // solo la tanda que trae uro-c05
       {i: 4, reforzar: [{opcion: 3, nueva: "Tomar 3 litros sin medir la diuresis", descarta: "Descartada porque la meta es medir una diuresis de 2 a 2,5 L"},
                         {opcion: 0, nueva: "Cambia la correcta", descarta: "no debe pasar"}]},
       {i: 5, reforzar: [{opcion: 0, nueva: "Oxalato de calcio por hiperoxaluria", descarta: "Descartada porque el pH alcalino y el Proteus indican estruvita"}]}] : []}}
@@ -24,10 +27,12 @@ test("propone cambios, se aprueban uno por uno y se guardan como corrección sin
   errores = vigilarErrores(page);
   const pet = await simularIA(page, propuesta);
   await abrirAuditoria(page);
-  await expect(page.locator("#auditBanco")).toContainText("17 casos · 2 llamadas");
+  const n = await casosUro(page), tandas = Math.ceil(n / 10);
+  expect(n).toBeGreaterThan(10);
+  await expect(page.locator("#auditBanco")).toContainText(`${n} casos · ${tandas} llamadas`);
   await page.click("#abGo");
   await expect(page.locator("[data-abc]")).toHaveCount(2);          // la «correcta» propuesta por la IA se descartó sola
-  expect(pet.auditorias.length).toBe(2);                              // 17 casos = 2 tandas de 10
+  expect(pet.auditorias.length).toBe(tandas);                         // tandas de 10
   await expect(page.locator("#auditBanco")).toContainText("Tomar 3 litros sin medir la diuresis");
   await page.uncheck('[data-abc="1.0"]');                              // el segundo cambio no se aprueba
   await expect(page.locator("#abApply")).toHaveText("Aplicar 1 cambio");
@@ -50,7 +55,7 @@ test("si la IA no encuentra nada o falla, no se cambia nada y se dice", async ({
   await simularIA(page, b => b.tools && b.tools[0].name === "report_auditoria" ? {tool: "report_auditoria", input: {items: []}} : {json: {}});
   await abrirAuditoria(page);
   await page.click("#abGo");
-  await expect(page.locator("#auditBanco")).toContainText("no encontró distractores flojos en los 17 casos");
+  await expect(page.locator("#auditBanco")).toContainText(`no encontró distractores flojos en los ${await casosUro(page)} casos`);
   expect(await page.evaluate(() => Object.keys(S.over).length)).toBe(0);
 });
 

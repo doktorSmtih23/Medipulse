@@ -732,6 +732,316 @@ MP_CONTENIDO.agregar({
   "No: tampoco está indicado.",
   "Correcta: el riesgo es bajo."
  ]
+},
+{
+ "id": "anes-c12",
+ "tipo": "datos",
+ "topic": "Anestesia · Relajación residual: criterio para extubar",
+ "difficulty": "residencia",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 48 años que recibió rocuronio para una colecistectomía. La vigilas con <span class='hy'>electromiografía en el nervio cubital</span>. ¿Desde qué relación del tren de cuatro la puedes extubar?",
+ "options": [
+  "0,6",
+  "0,7",
+  "0,8",
+  "0,9"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una relación menor de 0,9 indica relajación residual. Se confirma el valor justo antes de extubar.",
+ "pearl": "Entre 0,7 y 0,9 todavía puede haber obstrucción de la vía aérea, debilidad y visión doble.",
+ "trap": "Aceptar 0,7 porque el volumen corriente ya es normal.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección rNMB definition",
+   "texto": "a quantitative TOF ratio < 0.9 after use of a nondepolarizing NMBA is considered indicative of rNMB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay relajación residual clara.",
+  "No: aún hay riesgo de obstrucción.",
+  "No: sigue por debajo del umbral.",
+  "Correcta: es el valor mínimo aceptado."
+ ]
+},
+{
+ "id": "anes-c13",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: pruebas clínicas",
+ "difficulty": "dificil",
+ "src": "apm_rnm26",
+ "vignette": "Hombre de 60 años al final de una hemicolectomía con rocuronio. <span class='hy'>Levanta la cabeza 5 segundos</span> y aprieta la mano. No se ha medido el bloqueo. ¿Qué haces antes de extubar?",
+ "options": [
+  "Extubar por la fuerza recuperada",
+  "Medir la relación del tren de cuatro",
+  "Repetir la prueba a los 10 minutos",
+  "Palpar el tren de cuatro en la cara"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las pruebas clínicas no descartan la relajación residual. Hace falta una medición cuantitativa.",
+ "pearl": "La palpación o la vista no detectan bien el desvanecimiento cuando la relación pasa de 0,4.",
+ "trap": "Confiar en que el paciente levanta la cabeza.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección rNMB assessment",
+   "texto": "clinical tests should not be used to assess rNMB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: esa fuerza no descarta relajación residual.",
+  "Correcta: es la forma confiable de comprobar la recuperación.",
+  "No: repetirla no la hace más confiable.",
+  "No: es subjetivo y la cara se recupera antes."
+ ]
+},
+{
+ "id": "anes-c14",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: sitio del monitor",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 55 años en cirugía con los brazos cubiertos. El monitor está en el <span class='hy'>músculo orbicular del ojo</span> y marca una relación de 0,92. Termina la cirugía. ¿Qué haces?",
+ "options": [
+  "Extubar con ese valor",
+  "Pasar el monitor al nervio cubital",
+  "Pasar el monitor al músculo superciliar",
+  "Extubar si respira sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los músculos de la cara se recuperan antes que los respiratorios. Allí se sobrestima la recuperación.",
+ "pearl": "El aductor del pulgar se recupera más tarde que el diafragma, por eso es el sitio más confiable.",
+ "trap": "Dar por bueno un valor normal medido en la cara.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección rNMB assessment",
+   "texto": "the monitoring site should be changed to the ulnar nerve at the end of surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en la cara se sobrestima la recuperación.",
+  "Correcta: es el sitio más confiable antes de extubar.",
+  "No: también se recupera antes.",
+  "No: respirar no descarta relajación residual."
+ ]
+},
+{
+ "id": "anes-c15",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: bloqueo profundo",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Hombre de 70 kg con rocuronio en laparoscopia. Al cerrar, el <span class='hy'>tren de cuatro no tiene respuestas y el conteo postetánico es 2</span>. Función renal normal. ¿Qué dosis de sugammadex aplicas?",
+ "options": [
+  "1 mg/kg",
+  "2 mg/kg",
+  "4 mg/kg",
+  "16 mg/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un bloqueo profundo. Se revierte con 4 mg/kg.",
+ "pearl": "Con 2 o más respuestas en el tren de cuatro la dosis baja a 2 mg/kg.",
+ "trap": "Dar 2 mg/kg a todos sin medir la profundidad.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "recommends sugammadex 4 mg/kg from PTC 1 to TOF count 1, 2 mg/kg from TOF count 2 to TOF ratio < 0.9"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menos de la dosis mínima recomendada.",
+  "No: es la dosis para un bloqueo menos profundo.",
+  "Correcta: es la dosis para bloqueo profundo.",
+  "No: es para reversión urgente tras intubar."
+ ]
+},
+{
+ "id": "anes-c16",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: reversión de emergencia",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 38 años que recibe <span class='hy'>rocuronio 1,2 mg/kg</span> para intubación rápida. No logras intubarla y decides revertir el bloqueo de inmediato. ¿Qué aplicas?",
+ "options": [
+  "Neostigmina 50 µg/kg",
+  "Sugammadex 2 mg/kg",
+  "Sugammadex 4 mg/kg",
+  "Sugammadex 16 mg/kg"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reversión urgente tras esa dosis de rocuronio exige 16 mg/kg de sugammadex.",
+ "pearl": "El sugammadex solo sirve para relajantes esteroideos como rocuronio.",
+ "trap": "Usar la dosis habitual del final de la cirugía.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "16 mg/kg when emergency reversal is required after an intravenous bolus of rocuronium 1.2 mg/kg for intubation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no revierte un bloqueo completo.",
+  "No: es la dosis para bloqueo moderado o superficial.",
+  "No: es la dosis para bloqueo profundo.",
+  "Correcta: es la dosis de emergencia."
+ ]
+},
+{
+ "id": "anes-c17",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: cuándo sirve la neostigmina",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Hombre de 45 años que recibió rocuronio. No hay sugammadex. El <span class='hy'>tren de cuatro no tiene respuestas</span>. ¿Qué haces?",
+ "options": [
+  "Dar neostigmina 40 µg/kg ya",
+  "Dar neostigmina 70 µg/kg ya",
+  "Esperar recuperación parcial y revertir",
+  "Extubar y vigilar en recuperación"
+ ],
+ "correct": 2,
+ "whyCorrect": "La neostigmina funciona poco en bloqueo profundo. Se espera a que haya una relación medible del tren de cuatro.",
+ "pearl": "Su efecto máximo tarda unos 10 minutos y su mejor momento es una relación de 0,4 a 0,9.",
+ "trap": "Subir la dosis de neostigmina para vencer un bloqueo profundo.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "waiting until a TOF ratio is present before administering an anticholinesterase is a practical way to maximize its effect"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con este bloqueo rinde poco.",
+  "No: el exceso puede causar bloqueo despolarizante.",
+  "Correcta: así el fármaco sí es eficaz.",
+  "No: extubar sin recuperación es peligroso."
+ ]
+},
+{
+ "id": "anes-c18",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: relajante no esteroideo",
+ "difficulty": "dificil",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 66 años que recibió <span class='hy'>cisatracurio</span>. Al final de la cirugía la relación del tren de cuatro es 0,7. ¿Con qué reviertes?",
+ "options": [
+  "Neostigmina con atropina",
+  "Sugammadex 2 mg/kg",
+  "Sugammadex 4 mg/kg",
+  "Flumazenil con atropina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sugammadex solo revierte relajantes esteroideos. Para cisatracurio se usa un anticolinesterásico con un anticolinérgico.",
+ "pearl": "El anticolinérgico evita la bradicardia y el broncoespasmo.",
+ "trap": "Usar sugammadex con cualquier relajante.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "an anticholinesterase can serve as a reversal agent for both types of nondepolarizing NMBAs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sirve para relajantes no esteroideos.",
+  "No: no revierte el cisatracurio.",
+  "No: más dosis tampoco lo revierte.",
+  "No: revierte benzodiacepinas."
+ ]
+},
+{
+ "id": "anes-c19",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: consejo tras sugammadex",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 27 años que toma <span class='hy'>anticonceptivos orales</span>. Recibió sugammadex y tiene salida el mismo día. ¿Qué le indicas?",
+ "options": [
+  "Suspender la píldora 7 días",
+  "Usar otro método por 7 días",
+  "Doblar la píldora por 7 días",
+  "Seguir la píldora sin cambios"
+ ],
+ "correct": 1,
+ "whyCorrect": "El sugammadex puede reducir la eficacia de los anticonceptivos orales. Se agrega otro método por 7 días.",
+ "pearl": "Pregunta por anticonceptivos antes de elegir el reversor.",
+ "trap": "Dar salida sin advertir sobre el riesgo de embarazo.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "the FDA recommends additional contraception for 7 days after administration of sugammadex"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suspenderla quita protección.",
+  "Correcta: cubre el periodo de menor eficacia.",
+  "No: no es la medida recomendada.",
+  "No: la eficacia puede estar reducida."
+ ]
+},
+{
+ "id": "anes-c20",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: neostigmina sin respuesta",
+ "difficulty": "avanzada",
+ "src": "apm_rnm26",
+ "vignette": "Hombre de 58 años con rocuronio. Le diste neostigmina en <span class='hy'>dosis máxima hace 10 minutos</span> y la relación del tren de cuatro sigue en 0,7. Hay sugammadex. ¿Qué haces?",
+ "options": [
+  "Aplicar sugammadex",
+  "Repetir la neostigmina",
+  "Extubar con oxígeno",
+  "Agregar más atropina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si a los 10 minutos no llega a 0,9, el bloqueo era más profundo de lo adecuado. Se usa sugammadex o se espera más.",
+ "pearl": "Pasar de la dosis máxima de neostigmina tiene efecto techo y puede empeorar la debilidad.",
+ "trap": "Seguir sumando neostigmina.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "further spontaneous recovery, use of sugammadex, or administration of additional neostigmine up to the maximum dose may be considered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: revierte el rocuronio residual.",
+  "No: ya recibió la dosis máxima.",
+  "No: aún tiene relajación residual.",
+  "No: no revierte el bloqueo."
+ ]
+},
+{
+ "id": "anes-c21",
+ "tipo": "conducta",
+ "topic": "Anestesia · Relajación residual: tiempo desde la última dosis",
+ "difficulty": "dificil",
+ "src": "apm_rnm26",
+ "vignette": "Mujer de 71 años que recibió <span class='hy'>una sola dosis de rocuronio hace 3 horas</span>. Está despierta y respira sola. No se usó monitor. ¿Qué haces con la reversión?",
+ "options": [
+  "Omitirla por el tiempo pasado",
+  "Dar neostigmina de rutina",
+  "Medir el bloqueo y decidir",
+  "Dar sugammadex de rutina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La relajación residual puede verse hasta 4 horas después de una sola dosis. La decisión depende de la medición.",
+ "pearl": "La edad de 65 años o más y la hipotermia prolongan el efecto.",
+ "trap": "Calcular la recuperación solo con el reloj.",
+ "cita": [
+  {
+   "donde": "Anesthesia and Pain Medicine 2026, Preventing residual neuromuscular blockade, sección Reversal agents",
+   "texto": "rNMB can occur as long as 4 h after even a single intubating dose of an NMBA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tiempo no asegura la recuperación.",
+  "No: la dosis depende de la profundidad medida.",
+  "Correcta: la medición define si necesita reversor.",
+  "No: la dosis depende de la profundidad medida."
+ ]
 }
 ],
   "fichas": [],
