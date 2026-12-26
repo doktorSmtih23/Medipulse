@@ -1294,6 +1294,254 @@ MP_CONTENIDO.agregar({
   "No: conviene limitar los sedantes.",
   "No: es un uso no aprobado, para considerar después."
  ]
+},
+{
+ "id": "psq-c41",
+ "tipo": "diagnostico",
+ "topic": "Anorexia nerviosa · peso todavía normal",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 16 años que bajó del percentil 95 al 50 de peso en 7 meses. Ayuna, <span class='hy'>teme engordar y se ve gorda</span> pese a tener un peso normal para la edad. No tiene atracones ni purgas. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Bulimia nerviosa",
+  "Anorexia nerviosa atípica",
+  "Trastorno por atracón",
+  "Dieta sin trastorno"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cumple los criterios de anorexia, salvo el bajo peso. El riesgo por desnutrición es similar.",
+ "pearl": "La pérdida de peso en quien tenía obesidad suele felicitarse y no estudiarse.",
+ "trap": "Descartar un trastorno alimentario porque el índice de masa corporal es normal.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Definitions",
+   "texto": "loses a considerable amount of weight but nonetheless remains in a range considered healthy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan atracones y conductas para compensarlos.",
+  "Correcta: la pérdida es grande y el peso sigue en rango normal.",
+  "No: no hay atracones.",
+  "No: hay miedo a engordar y distorsión de la imagen."
+ ]
+},
+{
+ "id": "psq-c42",
+ "tipo": "diagnostico",
+ "topic": "Anorexia nerviosa · subtipo",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "Mujer de 17 años con bajo peso, miedo a engordar y distorsión de su imagen. En los últimos 3 meses <span class='hy'>se provoca el vómito cuatro veces por semana</span>. ¿Cómo la clasificas?",
+ "options": [
+  "Anorexia nerviosa restrictiva",
+  "Bulimia nerviosa",
+  "Anorexia nerviosa atípica",
+  "Anorexia nerviosa con purgas"
+ ],
+ "correct": 3,
+ "whyCorrect": "El subtipo se define por lo que hizo en los últimos 3 meses. El bajo peso separa este cuadro de la bulimia.",
+ "pearl": "Los callos en los nudillos y las glándulas salivales grandes orientan a purga grave.",
+ "trap": "Diagnosticar bulimia por el vómito sin mirar el peso.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, Recuadro 1",
+   "texto": "Binge-eating and purging type—during the past 3 mo has regularly engaged in binge eating or purging"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese subtipo no tiene purgas regulares.",
+  "No: en la bulimia no hay peso bajo.",
+  "No: en la atípica el peso está en rango normal.",
+  "Correcta: hay bajo peso y purgas regulares."
+ ]
+},
+{
+ "id": "psq-c43",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · criterio de hospitalización",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Cuatro adolescentes con anorexia nerviosa consultan el mismo día. Todas están alertas y tienen electrolitos normales. ¿A cuál <span class='hy'>hospitalizas</span>?",
+ "options": [
+  "Peso en 85 % de la meta",
+  "Presión arterial de 100/65 mm Hg",
+  "Frecuencia de 44 por minuto en el día",
+  "Temperatura de 36,2 °C"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una frecuencia menor de 50 por minuto en el día es indicación de hospitalizar.",
+ "pearl": "También lo son menos de 75 % del peso meta, presión menor de 90/60 mm Hg y temperatura menor de 35,6 °C.",
+ "trap": "Atribuir la bradicardia a que hace mucho ejercicio.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, Recuadro 2",
+   "texto": "Heart rate <50 BPM in the daytime or <45 BPM overnight"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el corte es menos de 75 %.",
+  "No: el corte es menos de 90/60 mm Hg.",
+  "Correcta: está por debajo de 50 en el día.",
+  "No: el corte es menos de 35,6 °C."
+ ]
+},
+{
+ "id": "psq-c44",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · tratamiento ambulatorio",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "Niña de 14 años con anorexia nerviosa, estable y <span class='hy'>sin criterios de hospitalización</span>. Vive con sus padres, que quieren ayudar. ¿Qué tratamiento propones?",
+ "options": [
+  "Terapia basada en la familia con renutrición",
+  "Fluoxetina con control mensual",
+  "Olanzapina como único tratamiento",
+  "Psicoterapia individual sin los padres"
+ ],
+ "correct": 0,
+ "whyCorrect": "La renutrición y la psicoterapia son la base. En adolescentes la terapia basada en la familia es la más eficaz.",
+ "pearl": "Al inicio los cuidadores supervisan 3 comidas y 3 refrigerios al día.",
+ "trap": "Dejar que la paciente maneje sola su alimentación desde el comienzo.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Outpatient treatment overview",
+   "texto": "The core components of treatment are renourishment and psychotherapy, with family-based therapy being the most effective treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: une las dos bases del tratamiento.",
+  "No: el antidepresivo ayuda poco con desnutrición.",
+  "No: es un complemento con evidencia en desarrollo.",
+  "No: deja por fuera a los cuidadores."
+ ]
+},
+{
+ "id": "psq-c45",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · antidepresivo",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 15 años con anorexia nerviosa y peso en 78 % de la meta. Desde que perdió peso está <span class='hy'>triste y ansiosa</span>. No tiene ideas suicidas y no tenía síntomas antes. ¿Qué haces con el ánimo?",
+ "options": [
+  "Iniciar fluoxetina ya",
+  "Renutrir y volver a evaluar",
+  "Iniciar bupropión ya",
+  "Iniciar alprazolam"
+ ],
+ "correct": 1,
+ "whyCorrect": "La desnutrición causa ansiedad, tristeza e irritabilidad. El antidepresivo da poco beneficio hasta que el cerebro se renutre.",
+ "pearl": "Se considera si hay una comorbilidad clara y el peso ya se acerca a la meta.",
+ "trap": "Formular un antidepresivo en la primera consulta.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Pharmacotherapy",
+   "texto": "Antidepressants confer limited benefit until the brain has been renourished"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: rinde poco con este peso.",
+  "Correcta: los síntomas pueden mejorar al recuperar peso.",
+  "No: es un antidepresivo y rinde poco con este peso.",
+  "No: no trata la causa."
+ ]
+},
+{
+ "id": "psq-c46",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · meta de peso",
+ "difficulty": "dificil",
+ "src": "cfp_an23",
+ "vignette": "Adolescente de 15 años con anorexia nerviosa. Creció por el <span class='hy'>percentil 75 de peso hasta los 13 años</span> y hoy está en el 20. ¿Cómo fijas la meta de peso?",
+ "options": [
+  "Percentil 50 para la edad",
+  "Peso que ella acepte",
+  "Su curva previa de crecimiento",
+  "Peso mínimo sin bradicardia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se proyecta el peso que tendría si hubiera seguido en su propia curva.",
+ "pearl": "El regreso de la menstruación también indica que se acerca a la meta.",
+ "trap": "Usar el percentil 50 como meta para todas las pacientes.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Initial assessment",
+   "texto": "using a patient’s prior growth curve to project weight as if they had continued to grow along their curve without weight loss"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: queda por debajo de lo que le corresponde.",
+  "No: la enfermedad distorsiona esa decisión.",
+  "Correcta: es la referencia propia de la paciente.",
+  "No: la estabilidad no equivale a recuperación."
+ ]
+},
+{
+ "id": "psq-c47",
+ "tipo": "conducta",
+ "topic": "Anorexia nerviosa · riesgo al renutrir",
+ "difficulty": "avanzada",
+ "src": "cfp_an23",
+ "vignette": "Niña de 13 años con anorexia nerviosa y peso en <span class='hy'>70 % de la meta</span>. Frecuencia de 58 por minuto, presión de 96/62 mm Hg y electrolitos normales. ¿Dónde inicias la renutrición?",
+ "options": [
+  "En casa con control semanal",
+  "En casa con control cada 2 semanas",
+  "En hospital de día sin laboratorio",
+  "Hospitalizada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con menos de 75 % del peso meta hay riesgo de síndrome de realimentación. Se renutre en el hospital.",
+ "pearl": "En el manejo ambulatorio los exámenes se repiten al menos cada mes al comienzo.",
+ "trap": "Tranquilizarse porque los electrolitos están normales antes de alimentar.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Monitoring",
+   "texto": "generally those with a higher degree of malnutrition at presentation (ie, <75% TGW), should be admitted for renourishment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo exige vigilancia en el hospital.",
+  "No: es un control muy espaciado para este riesgo.",
+  "No: se deben vigilar los electrolitos.",
+  "Correcta: está por debajo de 75 % de la meta."
+ ]
+},
+{
+ "id": "psq-c48",
+ "tipo": "datos",
+ "topic": "Anorexia nerviosa · tamizaje",
+ "difficulty": "residencia",
+ "src": "cfp_an23",
+ "vignette": "En una consulta de adolescentes quieres aplicar un <span class='hy'>cuestionario corto de 5 preguntas</span> para detectar anorexia nerviosa. ¿Cuál usas?",
+ "options": [
+  "SCOFF",
+  "CRAFFT",
+  "PHQ-9",
+  "GAD-7"
+ ],
+ "correct": 0,
+ "whyCorrect": "El SCOFF tiene 5 preguntas y alta sensibilidad para anorexia nerviosa.",
+ "pearl": "Un resultado positivo obliga a preguntar por ingesta, peso, imagen corporal y purgas.",
+ "trap": "Usar una escala de ánimo para buscar un trastorno alimentario.",
+ "cita": [
+  {
+   "donde": "Canadian Family Physician 2023, Approach to anorexia nervosa, sección Screening for EDs in adolescents",
+   "texto": "The British 5-item SCOFF questionnaire is a commonly used screening tool with high sensitivity for AN"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el cuestionario para este fin.",
+  "No: detecta consumo de sustancias.",
+  "No: detecta depresión.",
+  "No: detecta ansiedad."
+ ]
 }
 ],
   "fichas": [],

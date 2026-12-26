@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aa_vppb25", t:"Best practice assessment and management of benign paroxysmal positional vertigo in older adults (Cox H, Frith J)", r:"Age and Ageing, 2025;54(8):afaf225", y:2025, k:"guideline", u:"https://doi.org/10.1093/ageing/afaf225"},
+  {id:"cfp_an23", t:"Approach to anorexia nervosa and atypical anorexia nervosa in adolescents", r:"Canadian Family Physician, 2023;69(6):387-391", y:2023, k:"review", u:"https://doi.org/10.46747/cfp.6906387"},
   {id:"annals_saos26", t:"In the Clinic: Obstructive Sleep Apnea (Donovan LM)", r:"Annals of Internal Medicine, 14 de julio de 2026", y:2026, k:"review", u:"https://doi.org/10.7326/ANNALS-26-02124"},
   {id:"nejm_oma25", t:"Otitis Media in Young Children (Shaikh N)", r:"New England Journal of Medicine, 2025;392:1418-1426", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMcp2400531"},
   {id:"cns_tlp23", t:"Pharmacological Management of Borderline Personality Disorder and Common Comorbidities", r:"CNS Drugs, 2023;37(6):489-497", y:2023, k:"review", u:"https://doi.org/10.1007/s40263-023-01015-6"},

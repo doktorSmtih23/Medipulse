@@ -1085,6 +1085,227 @@ MP_CONTENIDO.agregar({
   "Correcta: confirma la exposición patológica.",
   "No: tiene poca especificidad."
  ]
+},
+{
+ "id": "orl-c32",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: caídas sin vértigo",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión de pie y la glucemia son normales. ¿Qué agregas a la evaluación?",
+ "options": [
+  "Tomografía de cráneo anual",
+  "Maniobras para vértigo posicional",
+  "Betahistina de prueba",
+  "Audiometría de control"
+ ],
+ "correct": 1,
+ "whyCorrect": "En adultos mayores el vértigo posicional puede verse solo como inestabilidad o caídas. Se recomienda buscarlo aunque no haya mareo.",
+ "pearl": "En clínicas de caídas se encontró en 39 %, y una cuarta parte no refería mareo.",
+ "trap": "Descartarlo porque la paciente no siente que todo gira.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 1",
+   "texto": "expert recommendation is BPPV assessment should occur for all older adults with history of falls"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el cuadro con examen normal.",
+  "Correcta: puede ser la causa sin vértigo típico.",
+  "No: no mejora esta enfermedad.",
+  "No: no evalúa los canales semicirculares."
+ ]
+},
+{
+ "id": "orl-c33",
+ "tipo": "datos",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: canal afectado",
+ "difficulty": "residencia",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 55 años con vértigo breve al acostarse. La maniobra de Dix-Hallpike es positiva. ¿Qué <span class='hy'>canal semicircular</span> se afecta con más frecuencia en esta enfermedad?",
+ "options": [
+  "Horizontal",
+  "Anterior",
+  "Varios a la vez",
+  "Posterior"
+ ],
+ "correct": 3,
+ "whyCorrect": "El canal posterior explica entre 80 y 90 % de los casos.",
+ "pearl": "El canal horizontal se busca con la prueba de giro en supino.",
+ "trap": "Buscar solo el canal posterior y perder los demás.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
+   "texto": "This is the most common form of BPPV, accounting for 80%–90% of cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el segundo en frecuencia.",
+  "No: es 1 a 2 % de los casos.",
+  "No: es 5 a 20 % de los casos.",
+  "Correcta: es el más frecuente."
+ ]
+},
+{
+ "id": "orl-c34",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: Dix-Hallpike negativo",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 61 años con vértigo de segundos al <span class='hy'>girarse en la cama hacia ambos lados</span>. Dix-Hallpike negativo a derecha e izquierda. No tiene signos neurológicos. ¿Qué maniobra haces?",
+ "options": [
+  "Prueba de giro en supino",
+  "Maniobra de Epley",
+  "Ejercicios de Brandt-Daroff",
+  "Maniobra de Semont"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prueba de giro en supino evalúa el canal horizontal. Se recomienda probar los dos canales en cada evaluación.",
+ "pearl": "El nistagmo horizontal puede ser geotrópico o apogeotrópico.",
+ "trap": "Descartar la enfermedad con un solo Dix-Hallpike negativo.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
+   "texto": "is typically assessed using the supine roll test"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: busca compromiso del canal horizontal.",
+  "No: es tratamiento para el canal posterior.",
+  "No: no diagnostican y tienen efecto limitado.",
+  "No: es tratamiento para el canal posterior."
+ ]
+},
+{
+ "id": "orl-c35",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: medicamentos",
+ "difficulty": "residencia",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 70 años con vértigo posicional del canal posterior confirmado. Le <span class='hy'>formularon betahistina y sigue igual</span> a las 3 semanas. No tiene limitación del cuello. ¿Qué haces?",
+ "options": [
+  "Doblar la dosis de betahistina",
+  "Cambiarla por cinarizina",
+  "Cambiarla por maniobra de Epley",
+  "Agregarle proclorperazina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ningún medicamento es eficaz para el vértigo posicional. El tratamiento es la maniobra de reposición.",
+ "pearl": "Los fármacos además aumentan el riesgo de efectos adversos.",
+ "trap": "Rotar supresores vestibulares sin hacer la maniobra.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
+   "texto": "There are no effective medications to treat BPPV"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: más dosis no la hace eficaz.",
+  "No: tampoco mejora los síntomas.",
+  "Correcta: mueve los cristales fuera del canal.",
+  "No: tampoco mejora los síntomas."
+ ]
+},
+{
+ "id": "orl-c36",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: después de la maniobra",
+ "difficulty": "dificil",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 74 años a quien acabas de hacer la maniobra de Epley. ¿Qué indicas <span class='hy'>justo después</span>?",
+ "options": [
+  "Usar collar cervical 48 horas",
+  "Sostenerla sentada 60 segundos",
+  "Dormir sentada 2 noches",
+  "Evitar giros del cuello 7 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hasta en 10 % de las maniobras aparece una sensación súbita de caída. Sostener a la paciente en el borde de la camilla evita que se caiga.",
+ "pearl": "Restringir los movimientos no mejora el resultado ni evita recurrencias.",
+ "trap": "Dejarla levantarse sola apenas termina la maniobra.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "the clinician(s) should support the patient on the bedside for 60 seconds following the manoeuvre"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "Head movement restrictions post-manoeuvre are not indicated as they do not improve treatment success"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la restricción no mejora el resultado.",
+  "Correcta: previene la caída por la crisis otolítica.",
+  "No: la restricción no mejora el resultado.",
+  "No: la restricción no mejora el resultado."
+ ]
+},
+{
+ "id": "orl-c37",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: falla repetida",
+ "difficulty": "avanzada",
+ "src": "aa_vppb25",
+ "vignette": "Hombre de 68 años con vértigo posicional. Ya recibió <span class='hy'>tres maniobras de reposición bien hechas</span> en varias semanas y sigue con síntomas. ¿Qué haces?",
+ "options": [
+  "Remitir a un especialista en vértigo",
+  "Ordenar ejercicios de Brandt-Daroff",
+  "Dar cinarizina por 3 meses",
+  "Esperar a que se resuelva solo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la tercera maniobra no funciona, hay que buscar variantes raras o una causa central.",
+ "pearl": "La reevaluación se hace dentro de las 4 semanas del tratamiento.",
+ "trap": "Repetir la misma maniobra sin dudar del diagnóstico.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 10",
+   "texto": "If a third repeat repositioning manoeuvre is not effective, refer to a specialist in BPPV management"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: permite buscar otra variante u otra causa.",
+  "No: tienen efecto limitado y no se aconsejan.",
+  "No: no hay fármacos eficaces.",
+  "No: retrasa el diagnóstico de otra causa."
+ ]
+},
+{
+ "id": "orl-c38",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: paciente con cifosis",
+ "difficulty": "avanzada",
+ "src": "aa_vppb25",
+ "vignette": "Mujer de 82 años con vértigo posicional. Tiene <span class='hy'>cifosis marcada y se ahoga al acostarse boca arriba</span>. ¿Qué prueba prefieres para el canal posterior?",
+ "options": [
+  "Dix-Hallpike habitual",
+  "Prueba de giro en supino",
+  "Prueba de cabeza colgante profunda",
+  "Prueba de decúbito lateral"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prueba de decúbito lateral no exige extender el cuello ni la espalda y es sensible para el canal posterior.",
+ "pearl": "Si es positiva, la maniobra de Semont es una alternativa a la de Epley.",
+ "trap": "Renunciar al diagnóstico porque no tolera el Dix-Hallpike.",
+ "cita": [
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 6",
+   "texto": "The side lying test avoids these difficulties and has been found to be a sensitive test for anterior and posterior canals"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige extensión del cuello y posición supina.",
+  "No: evalúa el canal horizontal y es en supino.",
+  "No: exige más extensión del cuello.",
+  "Correcta: evita la extensión y el decúbito supino."
+ ]
 }
 ],
   "fichas": [],
