@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ghrp_oms25", t:"The World Health Organization guideline for non-surgical management of chronic primary low back pain in adults: implications for equitable care and strengthening health systems globally", r:"Global Health Research and Policy, 2025;10(1):26", y:2025, k:"review", u:"https://doi.org/10.1186/s41256-025-00426-w"},
+  {id:"kngf_lumb24", t:"Management of low back pain and lumbosacral radicular syndrome: the Guideline of the Royal Dutch Society for Physical Therapy (KNGF)", r:"European Journal of Physical and Rehabilitation Medicine, 2024;60(2):292-318", y:2024, k:"guideline", u:"https://doi.org/10.23736/S1973-9087.24.08352-7"},
+  {id:"apm_rnm26", t:"Current recommendations for preventing residual neuromuscular blockade (Lee JE, Jung H)", r:"Anesthesia and Pain Medicine, 2026;21(2):162-170", y:2026, k:"review", u:"https://doi.org/10.17085/apm.26556"},
   {id:"aa_vppb25", t:"Best practice assessment and management of benign paroxysmal positional vertigo in older adults (Cox H, Frith J)", r:"Age and Ageing, 2025;54(8):afaf225", y:2025, k:"guideline", u:"https://doi.org/10.1093/ageing/afaf225"},
   {id:"cfp_an23", t:"Approach to anorexia nervosa and atypical anorexia nervosa in adolescents", r:"Canadian Family Physician, 2023;69(6):387-391", y:2023, k:"review", u:"https://doi.org/10.46747/cfp.6906387"},
   {id:"annals_saos26", t:"In the Clinic: Obstructive Sleep Apnea (Donovan LM)", r:"Annals of Internal Medicine, 14 de julio de 2026", y:2026, k:"review", u:"https://doi.org/10.7326/ANNALS-26-02124"},
