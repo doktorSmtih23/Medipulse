@@ -23975,6 +23975,382 @@ MP_CONTENIDO.agregar({
   "No: su evidencia es menor en esta demencia.",
   "No: se usa para síntomas motores."
  ]
+},
+{
+ "id": "mi-c722",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: primer estudio",
+ "difficulty": "residencia",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 63 años con fiebre de 2 semanas y <span class='hy'>soplo mitral nuevo</span>. Está estable, sin falla cardíaca. No ha recibido antibióticos. ¿Qué haces antes de iniciar el tratamiento?",
+ "options": [
+  "Esperar el ecocardiograma transesofágico",
+  "Tomar al menos 2 grupos de hemocultivos",
+  "Pedir serología para Bartonella y Coxiella",
+  "Iniciar vancomicina y tomar cultivos al otro día"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hemocultivo positivo es la base del diagnóstico. Se toman al menos 2 grupos antes del antibiótico.",
+ "pearl": "En al menos 10% de los casos el cultivo no identifica el germen, muchas veces porque ya se había dado antibiótico.",
+ "trap": "Dar la primera dosis de antibiótico antes de tomar los cultivos.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Diagnóstico",
+   "texto": "At least two sets of blood cultures should be obtained before starting antibiotic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no reemplaza los cultivos.",
+  "Correcta: es el paso previo al antibiótico.",
+  "No: se pide si los cultivos son negativos.",
+  "No: el antibiótico previo puede negativizar el cultivo."
+ ]
+},
+{
+ "id": "mi-c723",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: ecocardiograma inicial negativo",
+ "difficulty": "dificil",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 58 años con bacteriemia por S. aureus, fiebre y hemorragias en astilla. El <span class='hy'>ecocardiograma transtorácico es normal</span>. ¿Qué sigue?",
+ "options": [
+  "Descartar endocarditis y tratar 7 días",
+  "Repetir el transtorácico en 1 mes",
+  "Ecocardiograma transesofágico",
+  "Cateterismo cardíaco"
+ ],
+ "correct": 2,
+ "whyCorrect": "El ecocardiograma transtorácico no detecta cerca de 40% de los casos. Si es negativo o dudoso, se hace transesofágico.",
+ "pearl": "En válvulas protésicas, el PET con FDG puede aportar más sensibilidad.",
+ "trap": "Descartar endocarditis con un ecocardiograma transtorácico normal.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Diagnóstico",
+   "texto": "it should be performed when transthoracic echocardiography is negative or equivocal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la sospecha sigue siendo alta.",
+  "No: retrasa el diagnóstico.",
+  "Correcta: tiene mayor sensibilidad.",
+  "No: no es el estudio para buscar vegetaciones."
+ ]
+},
+{
+ "id": "mi-c724",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: indicación de cirugía",
+ "difficulty": "dificil",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 49 años con endocarditis aórtica en tratamiento dirigido. Al día 3 presenta <span class='hy'>edema pulmonar por insuficiencia aórtica grave</span>. ¿Qué conducta tomas?",
+ "options": [
+  "Valoración urgente para cirugía valvular",
+  "Completar 6 semanas de antibiótico y revalorar",
+  "Cambiar el antibiótico y repetir cultivos en 5 días",
+  "Iniciar anticoagulación plena"
+ ],
+ "correct": 0,
+ "whyCorrect": "La falla cardíaca aguda por daño valvular es indicación de reemplazo valvular durante la fase aguda.",
+ "pearl": "También lo son la bacteriemia o fiebre mayor de 5 días con tratamiento adecuado, el absceso, el bloqueo y las embolias repetidas.",
+ "trap": "Esperar a terminar el antibiótico para operar.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "acute heart failure due to heart valve damage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hay falla cardíaca por daño de la válvula.",
+  "No: la demora aumenta el riesgo de muerte.",
+  "No: el problema es mecánico.",
+  "No: no corrige el daño y aumenta el sangrado."
+ ]
+},
+{
+ "id": "mi-c725",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: ácido acetilsalicílico",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 55 años con endocarditis de <span class='hy'>válvula nativa</span> y vegetación de 6 mm. No tomaba antiagregantes. Un colega propone aspirina para prevenir embolias. ¿Qué respondes?",
+ "options": [
+  "Iniciar 100 mg al día",
+  "Iniciar 300 mg al día por 2 semanas",
+  "Iniciar junto con clopidogrel",
+  "No iniciarla"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda iniciar aspirina en endocarditis de válvula nativa. Aumenta el riesgo de sangrado intracraneal y no reduce el ictus.",
+ "pearl": "El tratamiento antibiótico temprano es lo que reduce las embolias.",
+ "trap": "Tratar la vegetación como si fuera un trombo común.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "Aspirin initiation increases the risk for intracranial bleeding without reducing future stroke risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el sangrado sin beneficio.",
+  "No: aumenta el sangrado sin beneficio.",
+  "No: suma aún más riesgo de sangrado.",
+  "Correcta: no reduce el riesgo de ictus."
+ ]
+},
+{
+ "id": "mi-c726",
+ "tipo": "datos",
+ "topic": "Infectología · Endocarditis infecciosa: duración por enterococo",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 72 años con endocarditis de válvula mitral nativa por <span class='hy'>Enterococcus faecalis</span> sensible. Recibe ampicilina y ceftriaxona. ¿Cuál es la duración mínima recomendada?",
+ "options": [
+  "2 semanas",
+  "4 semanas",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La endocarditis por Enterococcus se trata al menos 6 semanas, sin importar el tipo de válvula.",
+ "pearl": "Para otros gérmenes, el mínimo es de 4 semanas en válvula nativa y de 6 semanas en protésica.",
+ "trap": "Aplicar las 4 semanas de válvula nativa a todos los gérmenes.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "cases caused by Enterococcus should be treated for at least 6 weeks, regardless of valve type"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo aplica a algunos estreptococos sensibles.",
+  "No: es el mínimo para otros gérmenes en válvula nativa.",
+  "Correcta: aplica a válvula nativa y protésica.",
+  "No: supera el mínimo recomendado."
+ ]
+},
+{
+ "id": "mi-c727",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: paso a vía oral",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Mujer de 60 años con endocarditis por estreptococo sensible. Lleva <span class='hy'>12 días de antibiótico intravenoso</span>, 4 días sin fiebre, ecocardiograma sin absceso y buena tolerancia oral. ¿Qué opción es válida?",
+ "options": [
+  "Suspender el antibiótico hoy",
+  "Completar el tratamiento por vía oral",
+  "Pasar a una dosis mensual de penicilina benzatínica",
+  "Cambiar a gentamicina sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se puede pasar a vía oral después de al menos 10 días intravenosos, con 48 horas sin fiebre, sin absceso y con buena absorción intestinal.",
+ "pearl": "Si hubo cirugía valvular, se exigen al menos 7 días intravenosos después del procedimiento.",
+ "trap": "Creer que todo el tratamiento debe ser intravenoso.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Tratamiento",
+   "texto": "Patients should receive intravenous antibiotics for at least 10 days (or 7 days after cardiac surgery) before switching to oral therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no completa la duración mínima.",
+  "Correcta: cumple todos los requisitos.",
+  "No: no es un esquema para endocarditis.",
+  "No: no se usa sola y tiene toxicidad renal."
+ ]
+},
+{
+ "id": "mi-c728",
+ "tipo": "conducta",
+ "topic": "Infectología · Endocarditis infecciosa: antes de una colonoscopia",
+ "difficulty": "avanzada",
+ "src": "afp_endocarditis26",
+ "vignette": "Hombre de 68 años con <span class='hy'>válvula aórtica protésica</span>, programado para colonoscopia de tamizaje. No tiene infección activa. ¿Qué indicas para prevenir endocarditis?",
+ "options": [
+  "Amoxicilina 2 g por vía oral",
+  "Clindamicina 600 mg por vía oral",
+  "Ampicilina con gentamicina intravenosas",
+  "No dar antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda profilaxis de rutina antes de colonoscopia, endoscopia, cistoscopia ni ecocardiograma transesofágico, aun con alto riesgo.",
+ "pearl": "Este paciente sí la requiere antes de procedimientos dentales que manipulan la encía.",
+ "trap": "Extender la profilaxis dental a los procedimientos digestivos.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2026, endocarditis infecciosa, Prevención",
+   "texto": "antibiotic prophylaxis before transesophageal echocardiogra-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el esquema para procedimientos dentales.",
+  "No: ya no se recomienda, tampoco en odontología.",
+  "No: no hay beneficio demostrado en este procedimiento.",
+  "Correcta: no está indicada, aun con prótesis."
+ ]
+},
+{
+ "id": "mi-c729",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de Guillain-Barré: sin mejoría temprana",
+ "difficulty": "avanzada",
+ "src": "nrdp_gbs24",
+ "vignette": "Mujer de 65 años con Guillain-Barré grave. Terminó <span class='hy'>inmunoglobulina hace 7 días y no mejora</span>, pero tampoco empeora. ¿Qué haces?",
+ "options": [
+  "Segundo ciclo de inmunoglobulina",
+  "Plasmaféresis de rescate",
+  "Pulsos de metilprednisolona",
+  "Soporte y vigilancia, sin otro ciclo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un segundo ciclo en pacientes de mal pronóstico no mejora la recuperación y aumenta los eventos trombóticos.",
+ "pearl": "Es distinto si mejora y luego recae: esa fluctuación sí se vuelve a tratar.",
+ "trap": "Repetir el tratamiento por falta de respuesta en los primeros días.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, Tratamiento",
+   "texto": "has no beneficial effect on recovery but increases the risk of severe adverse effects, in particular thromboembolic events"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de trombosis sin beneficio.",
+  "No: no se recomienda después de inmunoglobulina.",
+  "No: no son eficaces en esta enfermedad.",
+  "Correcta: la mejoría puede tardar semanas."
+ ]
+},
+{
+ "id": "mi-c730",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Síndrome de Guillain-Barré: variante con oftalmoplejía",
+ "difficulty": "dificil",
+ "src": "nrdp_gbs24",
+ "vignette": "Hombre de 37 años con <span class='hy'>visión doble, marcha inestable y ausencia de reflejos</span> desde hace 4 días. La fuerza es normal. Tuvo una infección respiratoria hace 10 días. ¿Qué anticuerpo apoya el diagnóstico?",
+ "options": [
+  "Anti-GQ1b",
+  "Antirreceptor de acetilcolina",
+  "Antiacuaporina 4",
+  "Anti-Hu"
+ ],
+ "correct": 0,
+ "whyCorrect": "Oftalmoplejía, ataxia y arreflexia forman la tríada del síndrome de Miller Fisher, una variante de Guillain-Barré asociada a anti-GQ1b.",
+ "pearl": "El diagnóstico es clínico. No se espera el anticuerpo para actuar.",
+ "trap": "Pensar en miastenia, que conserva los reflejos y no causa ataxia.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, Presentación clínica",
+   "texto": "a triad of ophthalmoplegia, ataxia and areflexia"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, recuadro 2",
+   "texto": "Serum anti-GQ1b antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se asocia a esta variante.",
+  "No: apoya miastenia, que conserva los reflejos.",
+  "No: apoya neuromielitis óptica.",
+  "No: apoya un síndrome paraneoplásico."
+ ]
+},
+{
+ "id": "mi-c731",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Síndrome de Guillain-Barré: dato en contra",
+ "difficulty": "dificil",
+ "src": "nrdp_gbs24",
+ "vignette": "Mujer de 29 años con debilidad de ambas piernas de 3 días. Tiene <span class='hy'>nivel sensitivo en T8, reflejos vivos y Babinski bilateral</span>. ¿Qué estudio pides primero?",
+ "options": [
+  "Velocidades de conducción nerviosa",
+  "Resonancia de columna",
+  "Anticuerpos antigangliósidos",
+  "Creatina cinasa"
+ ],
+ "correct": 1,
+ "whyCorrect": "El nivel sensitivo y los signos de motoneurona superior indican lesión de la médula y no Guillain-Barré. Requieren resonancia urgente.",
+ "pearl": "La compresión medular y la mielitis transversa son las principales causas por descartar.",
+ "trap": "Diagnosticar Guillain-Barré ante toda debilidad aguda de las piernas.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2024, síndrome de Guillain-Barré, tabla 2",
+   "texto": "Sensory level, brisk reflexes MRI spine: hyperintense lesion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: evalúan el nervio periférico y retrasan el diagnóstico.",
+  "Correcta: evalúa la médula, que es el sitio de la lesión.",
+  "No: apoyan Guillain-Barré, que aquí es improbable.",
+  "No: evalúa músculo y no explica el nivel sensitivo."
+ ]
+},
+{
+ "id": "mi-c732",
+ "tipo": "conducta",
+ "topic": "Nefrología · Potasio: sal con potasio",
+ "difficulty": "dificil",
+ "src": "nrn_potasio26",
+ "vignette": "Mujer de 64 años con hipertensión, <span class='hy'>filtración de 28 ml/min</span> y losartán. Quiere usar sal de mesa enriquecida con potasio para bajar la presión. ¿Qué le recomiendas?",
+ "options": [
+  "Usarla en lugar de la sal común",
+  "Usarla junto con la sal común",
+  "Evitarla",
+  "Usarla solo si suspende el losartán"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías recomiendan estas sales en la población general, pero excluyen la enfermedad renal crónica por el riesgo de hiperpotasemia.",
+ "pearl": "El potasio de estas sales se absorbe más de 90%. El de las frutas y verduras crudas se absorbe menos.",
+ "trap": "Recomendar la sal con potasio sin revisar la función renal.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Nephrology 2026, potasio y riñón, Conclusiones",
+   "texto": "these guidelines exclude individuals with CKD owing to concerns about hyperkalaemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene riesgo alto de hiperpotasemia.",
+  "No: suma sodio y potasio.",
+  "Correcta: la enfermedad renal y el losartán elevan el riesgo.",
+  "No: perdería la protección renal del losartán."
+ ]
+},
+{
+ "id": "mi-c733",
+ "tipo": "conducta",
+ "topic": "Nefrología · Potasio: hiperpotasemia con protección cardíaca",
+ "difficulty": "avanzada",
+ "src": "nrn_potasio26",
+ "vignette": "Hombre de 66 años con falla cardíaca con fracción reducida y enfermedad renal. Toma sacubitrilo-valsartán y espironolactona. <span class='hy'>Potasio de 5,7 mmol/l en 2 controles</span>, sin cambios en el electrocardiograma. ¿Qué estrategia ayuda a conservar el tratamiento?",
+ "options": [
+  "Suspender ambos fármacos de forma definitiva",
+  "Agregar un quelante de potasio",
+  "Reemplazar ambos por amlodipino",
+  "Agregar cloruro de potasio en dosis baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los quelantes como patirómero o ciclosilicato de sodio y circonio permiten mantener los fármacos que mejoran el pronóstico.",
+ "pearl": "Los inhibidores de SGLT2 también reducen el riesgo de hiperpotasemia.",
+ "trap": "Suspender para siempre estos fármacos: se asocia a más muerte cardiovascular.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Nephrology 2026, potasio y riñón, Quelantes de potasio",
+   "texto": "have demonstrated efficacy in enabling continuation or re-initiation of RAAS inhibitor and MRA therapy among patients with hyperkalaemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a mayor mortalidad cardiovascular.",
+  "Correcta: permite continuar el tratamiento.",
+  "No: no mejora el pronóstico de esta falla cardíaca.",
+  "No: aumenta el potasio."
+ ]
 }
 ],
   "fichas": [

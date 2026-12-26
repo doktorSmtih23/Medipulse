@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_aij25", t:"Juvenile Idiopathic Arthritis", r:"New England Journal of Medicine, 2025;393(2):162-174", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2402073"},
+  {id:"nrn_potasio26", t:"Potassium and the kidney", r:"Nature Reviews Nephrology, 2026;22:347-362", y:2026, k:"review", u:"https://doi.org/10.1038/s41581-026-01053-5"},
+  {id:"nrdp_gbs24", t:"Guillain-Barré syndrome", r:"Nature Reviews Disease Primers, 2024;10:97", y:2024, k:"review", u:"https://doi.org/10.1038/s41572-024-00580-4"},
+  {id:"afp_endocarditis26", t:"Infective Endocarditis: Diagnosis and Treatment", r:"American Family Physician, 2026;113(2):145-152", y:2026, k:"review"},
   {id:"nejm_parkinson24", t:"Parkinson's Disease", r:"New England Journal of Medicine, 2024;391(5):442-452", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2401857"},
   {id:"jama_melanoma25", t:"Cutaneous Melanoma: A Review", r:"JAMA, 2025 (en línea, 25 ago 2025)", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.13074"},
   {id:"nre_hipopara25", t:"Hypoparathyroidism: diagnosis, management and emerging therapies", r:"Nature Reviews Endocrinology, 2025;21:360-374", y:2025, k:"review", u:"https://doi.org/10.1038/s41574-024-01075-8"},

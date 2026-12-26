@@ -9440,6 +9440,192 @@ MP_CONTENIDO.agregar({
   "No: no es eficaz y tiene efectos adversos.",
   "No: no figura en el tratamiento de esta fuente."
  ]
+},
+{
+ "id": "ped-c285",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis idiopática juvenil: forma más común",
+ "difficulty": "residencia",
+ "src": "nejm_aij25",
+ "vignette": "Niña de 3 años con <span class='hy'>rodilla derecha hinchada desde hace 8 semanas</span>. Cojea en la mañana y mejora durante el día. No tiene fiebre y el estado general es bueno. Anticuerpos antinucleares positivos. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Artritis séptica de la rodilla derecha",
+  "Fiebre reumática aguda con monoartritis",
+  "Artritis idiopática juvenil oligoarticular",
+  "Sinovitis transitoria después de una virosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es la forma más común. Afecta 4 articulaciones o menos en los primeros 6 meses, sobre todo en niñas de 1 a 5 años y en la rodilla.",
+ "pearl": "No hay una prueba que la confirme. Hay que descartar infección y cáncer.",
+ "trap": "Tomar los anticuerpos antinucleares positivos como diagnóstico de lupus.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Forma oligoarticular",
+   "texto": "four or fewer joints in the first 6 months of dis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es aguda, con fiebre y dolor intenso.",
+  "No: es migratoria, dura poco y es rara a esta edad.",
+  "Correcta: la edad, la rodilla y la duración la apoyan.",
+  "No: dura menos de 2 semanas y afecta la cadera."
+ ]
+},
+{
+ "id": "ped-c286",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis idiopática juvenil: complicación silenciosa",
+ "difficulty": "dificil",
+ "src": "nejm_aij25",
+ "vignette": "Niña de 4 años con artritis idiopática juvenil oligoarticular y anticuerpos antinucleares positivos. <span class='hy'>No tiene síntomas oculares</span>. ¿Qué seguimiento requiere?",
+ "options": [
+  "Oftalmología cada 3 a 6 meses",
+  "Oftalmología solo si hay ojo rojo o dolor",
+  "Ecocardiograma cada 6 meses",
+  "Tamizaje auditivo anual"
+ ],
+ "correct": 0,
+ "whyCorrect": "La uveítis anterior crónica suele empezar sin síntomas y puede causar ceguera. Requiere examen oftalmológico periódico durante varios años.",
+ "pearl": "El mayor riesgo está en niñas menores de 6 años con anticuerpos antinucleares positivos.",
+ "trap": "Esperar a que aparezca ojo rojo para remitir.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Uveítis",
+   "texto": "proactive ophthalmo- logic screening every 3 to 6 months is recom- mended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta la uveítis antes del daño.",
+  "No: la forma crónica casi no da síntomas al inicio.",
+  "No: no es la complicación típica.",
+  "No: no es la complicación típica."
+ ]
+},
+{
+ "id": "ped-c287",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis idiopática juvenil: tratamiento de una rodilla",
+ "difficulty": "dificil",
+ "src": "nejm_aij25",
+ "vignette": "Niño de 5 años con artritis idiopática juvenil que afecta <span class='hy'>solo la rodilla izquierda</span>. No tiene uveítis. Sigue con derrame pese a 6 semanas de naproxeno. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Prednisona oral por 3 meses",
+  "Adalimumab subcutáneo",
+  "Triamcinolona intraarticular",
+  "Sinovectomía por artroscopia"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la forma oligoarticular, el corticoide dentro de la articulación es la primera línea. Controla la inflamación y previene el daño.",
+ "pearl": "Si falla o hay uveítis, se usa metotrexato, con o sin un biológico.",
+ "trap": "Dar corticoide oral prolongado, que afecta el crecimiento.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Forma oligoarticular",
+   "texto": "First-line treatment of oligoarticular JIA usu"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa daño en el crecimiento y el hueso.",
+  "No: se reserva para la falla de otros tratamientos.",
+  "Correcta: es la primera línea con pocas articulaciones.",
+  "No: no es un tratamiento inicial."
+ ]
+},
+{
+ "id": "ped-c288",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis idiopática juvenil: fiebre y exantema",
+ "difficulty": "dificil",
+ "src": "nejm_aij25",
+ "vignette": "Niño de 4 años con 3 semanas de <span class='hy'>un pico diario de fiebre y manchas asalmonadas que aparecen con ella</span>. Tiene ganglios, bazo grande, leucocitosis y proteína C reactiva muy alta. Aún no hay artritis. Hemocultivos y médula ósea normales. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Enfermedad de Kawasaki",
+  "Mononucleosis infecciosa",
+  "Lupus eritematoso sistémico pediátrico",
+  "Artritis idiopática juvenil sistémica"
+ ],
+ "correct": 3,
+ "whyCorrect": "La fiebre diaria con exantema fugaz, los ganglios y el bazo grande la orientan. La artritis puede faltar al inicio.",
+ "pearl": "Antes de tratar hay que descartar infección y cáncer.",
+ "trap": "Descartarla porque el niño todavía no tiene artritis.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Forma sistémica",
+   "texto": "Arthritis may not be present initially"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la fiebre es continua, con conjuntivitis y cambios en boca.",
+  "No: no causa exantema fugaz con cada pico de fiebre.",
+  "No: es raro a esta edad y suele bajar los leucocitos.",
+  "Correcta: el patrón de fiebre y exantema es típico."
+ ]
+},
+{
+ "id": "ped-c289",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis idiopática juvenil: deterioro brusco",
+ "difficulty": "avanzada",
+ "src": "nejm_aij25",
+ "vignette": "Niña de 7 años con artritis idiopática juvenil sistémica. Ingresa con fiebre continua, sangrado de encías y somnolencia. <span class='hy'>Ferritina de 18.000 ng/ml, plaquetas que bajaron a 70.000/μl</span> y transaminasas altas. ¿Qué complicación sospechas?",
+ "options": [
+  "Síndrome de activación macrofágica",
+  "Brote habitual de la enfermedad",
+  "Púrpura trombocitopénica inmune",
+  "Hepatitis por antiinflamatorios"
+ ],
+ "correct": 0,
+ "whyCorrect": "Fiebre, coagulopatía, citopenias, ferritina muy alta, daño hepático y compromiso neurológico definen esta complicación, que puede causar la muerte.",
+ "pearl": "En un brote habitual las plaquetas suben. Que bajen es una alarma.",
+ "trap": "Atribuir el cuadro a un brote y solo aumentar el antiinflamatorio.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Síndrome de activación macrofágica",
+   "texto": "cytopenias, hyperferritinemia, liver inju- ry, and central nervous system dysfunction"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne los rasgos principales.",
+  "No: un brote cursa con plaquetas altas.",
+  "No: no explica la ferritina ni el daño hepático.",
+  "No: no explica la ferritina ni las plaquetas bajas."
+ ]
+},
+{
+ "id": "ped-c290",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis idiopática juvenil: dolor en los talones",
+ "difficulty": "avanzada",
+ "src": "nejm_aij25",
+ "vignette": "Niño de 12 años con <span class='hy'>dolor en los talones y rodillas desde hace 4 meses</span>, peor al levantarse. Hay dolor al presionar la inserción del tendón de Aquiles y derrame en la rodilla. HLA-B27 positivo. ¿Qué forma de artritis idiopática juvenil tiene?",
+ "options": [
+  "Oligoarticular persistente",
+  "Relacionada con entesitis",
+  "Poliarticular con factor reumatoide",
+  "Sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La inflamación donde el tendón se une al hueso define esta forma. Es más común en niños varones y se asocia a HLA-B27.",
+ "pearl": "Entre 40 y 60% desarrolla compromiso de la columna o las sacroilíacas, casi siempre en la adolescencia.",
+ "trap": "Atribuir el dolor de talones a la actividad física.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, artritis idiopática juvenil, Artritis relacionada con entesitis",
+   "texto": "The presence of enthesitis (inflammation at the entheses, where tendons and ligaments attach to bone) defines enthesitis-related arthritis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: predomina en niñas pequeñas y no afecta tendones.",
+  "Correcta: hay entesitis, artritis y HLA-B27.",
+  "No: afecta muchas articulaciones, sobre todo en niñas.",
+  "No: cursa con fiebre diaria y exantema."
+ ]
 }
 ],
   "fichas": [
