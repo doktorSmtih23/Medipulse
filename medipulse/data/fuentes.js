@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"bad_onico26", t:"British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026", r:"British Journal of Dermatology, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1093/bjd/ljag318"},
+  {id:"fimm_cbp25", t:"Primary biliary cholangitis. Treatment options in 2025", r:"Frontiers in Immunology, 2025", y:2025, k:"review", u:"https://doi.org/10.3389/fimmu.2025.1698833"},
+  {id:"rr_dpm24", t:"Malignant pleural effusion: current understanding and therapeutic approach", r:"Respiratory Research, 2024", y:2024, k:"review", u:"https://doi.org/10.1186/s12931-024-02684-7"},
+  {id:"cajc_pancreas26", t:"Advances in pancreatic cancer early diagnosis, prevention, and treatment", r:"CA: A Cancer Journal for Clinicians, 2026", y:2026, k:"review", u:"https://doi.org/10.3322/caac.70035"},
   {id:"rr_fpi25", t:"Diagnosis of early idiopathic pulmonary fibrosis: current status and future perspective", r:"Respiratory Research, 2025", y:2025, k:"review", u:"https://doi.org/10.1186/s12931-025-03270-1"},
   {id:"acr_epi23", t:"2023 ACR/CHEST Guideline for the Treatment of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases", r:"Arthritis & Rheumatology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1002/art.42861"},
   {id:"bsr_ssc24", t:"The 2024 British Society for Rheumatology guideline for management of systemic sclerosis", r:"Rheumatology, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1093/rheumatology/keae394"},

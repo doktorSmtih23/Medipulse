@@ -29439,6 +29439,595 @@ MP_CONTENIDO.agregar({
   "No: los anti-TNF no se recomiendan para este fin.",
   "No: controla la articulación, pero no es una opción para el pulmón."
  ]
+},
+{
+ "id": "mi-c898",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: imagen inicial",
+ "difficulty": "residencia",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 68 años, fumador, con ictericia sin dolor, coluria y pérdida de 9 kg en 3 meses. La ecografía muestra <span class='hy'>dilatación de la vía biliar sin cálculos</span>. ¿Qué examen sigue?",
+ "options": [
+  "Tomografía con contraste del páncreas",
+  "CPRE diagnóstica con cepillado",
+  "CA 19-9 para confirmar el diagnóstico",
+  "Gammagrafía hepatobiliar"
+ ],
+ "correct": 0,
+ "whyCorrect": "La tomografía es la imagen principal: muestra el tamaño, la localización y la relación del tumor con los vasos, que define si es resecable.",
+ "pearl": "Cerca de 70% de estos tumores están en la cabeza del páncreas y obstruyen la vía biliar.",
+ "trap": "Usar el CA 19-9 como prueba diagnóstica: sirve para seguir la enfermedad.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Diagnóstico por imagen",
+   "texto": "Computed tomography is the primary imaging modality, providing crucial information on tumor size, location, and vascular involvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: localiza el tumor y evalúa los vasos.",
+  "No: hoy su papel es sobre todo terapéutico.",
+  "No: no confirma ni descarta el cáncer.",
+  "No: no muestra el páncreas ni los vasos."
+ ]
+},
+{
+ "id": "mi-c899",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: confirmación histológica",
+ "difficulty": "dificil",
+ "src": "cajc_pancreas26",
+ "vignette": "Mujer de 71 años con una masa de 4 cm en la cabeza del páncreas que <span class='hy'>rodea la arteria mesentérica superior</span>. No hay metástasis. Se planea quimioterapia. ¿Cómo obtienes la muestra para histología?",
+ "options": [
+  "Laparotomía con biopsia abierta",
+  "Ultrasonido endoscópico con punción",
+  "Citología de bilis por drenaje percutáneo",
+  "PET-CT sin biopsia"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ultrasonido endoscópico evalúa el compromiso vascular y permite tomar tejido para el diagnóstico definitivo.",
+ "pearl": "La CPRE se deja para aliviar la obstrucción biliar.",
+ "trap": "Iniciar quimioterapia sin confirmar la histología.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Diagnóstico por imagen",
+   "texto": "obtaining tissue samples for definitive histologic diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más invasiva sin ventaja diagnóstica.",
+  "Correcta: da tejido y valora los vasos.",
+  "No: su rendimiento es menor.",
+  "No: la inflamación también capta y no reemplaza la histología."
+ ]
+},
+{
+ "id": "mi-c900",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: diabetes de inicio reciente",
+ "difficulty": "dificil",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 64 años, sin sobrepeso, con <span class='hy'>diabetes diagnosticada hace 5 meses</span> y pérdida de 7 kg pese a buena alimentación. Refiere molestia epigástrica vaga. ¿Qué causa debes descartar?",
+ "options": [
+  "Diabetes autoinmune de inicio tardío",
+  "Insuficiencia suprarrenal",
+  "Cáncer de páncreas",
+  "Hemocromatosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "La diabetes de inicio después de los 50 años puede ser la primera manifestación de un cáncer de páncreas, más aún con pérdida de peso.",
+ "pearl": "Cerca de 1% de las personas mayores de 50 años con diabetes nueva tendrá este cáncer en 3 años.",
+ "trap": "Atribuir la pérdida de peso solo a la hiperglucemia.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Factores de riesgo",
+   "texto": "may be an early manifestation of underlying malignancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es posible, pero el dolor epigástrico obliga a buscar cáncer.",
+  "No: suele causar hipoglucemia.",
+  "Correcta: la combinación de datos es de alarma.",
+  "No: suele dar artropatía y alteración hepática."
+ ]
+},
+{
+ "id": "mi-c901",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de páncreas: tamizaje en población general",
+ "difficulty": "residencia",
+ "src": "cajc_pancreas26",
+ "vignette": "Mujer de 58 años, asintomática y sin antecedentes familiares. Una amiga murió por cáncer de páncreas y ella pide <span class='hy'>un examen para detectarlo a tiempo</span>. ¿Qué haces?",
+ "options": [
+  "Solicitar CA 19-9 cada año",
+  "Solicitar ultrasonido endoscópico",
+  "Solicitar resonancia de páncreas",
+  "No tamizar y corregir factores"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda el tamizaje en personas asintomáticas de riesgo promedio. La prevención se centra en los factores modificables.",
+ "pearl": "El tabaquismo es el factor modificable más fuerte: explica cerca de 25% de los casos.",
+ "trap": "Pedir un marcador que no sirve para tamizar.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Tamizaje",
+   "texto": "does not recommend routine screening for asymptomatic individuals"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es adecuado para tamizaje.",
+  "No: se reserva para personas de alto riesgo.",
+  "No: se reserva para personas de alto riesgo.",
+  "Correcta: su riesgo es el de la población general."
+ ]
+},
+{
+ "id": "mi-c902",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de páncreas: vigilancia en alto riesgo",
+ "difficulty": "avanzada",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 50 años, sano, portador de una <span class='hy'>variante patogénica en CDKN2A</span>. No tiene familiares con cáncer de páncreas. ¿Qué vigilancia ofreces?",
+ "options": [
+  "Ninguna sin familiares afectados",
+  "CA 19-9 y ecografía cada 6 meses",
+  "Tomografía cada 5 años",
+  "Resonancia de páncreas anual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los portadores de CDKN2A o STK11 tienen alto riesgo y se vigilan aunque no haya familiares afectados.",
+ "pearl": "En los programas de vigilancia, cerca de 80% de los tumores se detecta en estadio I.",
+ "trap": "Exigir un familiar afectado: ese requisito aplica a genes de riesgo menor, como BRCA2.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Vigilancia",
+   "texto": "those with a germline pathogenic variant in a high‐risk gene (STK11 or CDKN2A), regardless of family history"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el gen por sí solo justifica la vigilancia.",
+  "No: no son las pruebas recomendadas.",
+  "No: la vigilancia es anual y con otras técnicas.",
+  "Correcta: es una de las dos técnicas recomendadas, junto con el ultrasonido endoscópico."
+ ]
+},
+{
+ "id": "mi-c903",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: citología negativa",
+ "difficulty": "dificil",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 66 años con derrame pleural derecho y engrosamiento nodular de la pleura. El líquido es un exudado y <span class='hy'>dos citologías son negativas</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la citología por tercera vez",
+  "Biopsia pleural",
+  "Drenaje y control en 3 meses",
+  "Pleurodesis con talco"
+ ],
+ "correct": 1,
+ "whyCorrect": "La citología detecta cerca de la mitad de los derrames malignos. Una segunda muestra ayuda; las siguientes, no. Sigue la biopsia pleural.",
+ "pearl": "El engrosamiento pleural mayor de 1 cm y los nódulos sugieren malignidad.",
+ "trap": "Descartar cáncer por una citología negativa.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Biopsia pleural guiada",
+   "texto": "Pleural biopsy is still the essential diagnostic step for MPE, particularly when pleural fluid analysis is inconclusive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: después de la segunda no mejora el rendimiento.",
+  "Correcta: es el paso esencial si el líquido no aclara.",
+  "No: retrasa el diagnóstico.",
+  "No: primero se necesita el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c904",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Derrame pleural maligno: mesotelioma",
+ "difficulty": "dificil",
+ "src": "rr_dpm24",
+ "vignette": "Hombre de 70 años que trabajó 25 años <span class='hy'>con asbesto</span>. Tiene derrame pleural y dolor torácico. La citología es negativa. ¿Qué estudio da el mejor rendimiento diagnóstico?",
+ "options": [
+  "Segunda citología de mayor volumen",
+  "PET-CT",
+  "Toracoscopia médica con biopsia",
+  "Marcadores tumorales en el líquido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La toracoscopia permite ver la pleura y tomar biopsias dirigidas. En el mesotelioma su rendimiento se acerca a 100%.",
+ "pearl": "La citología detecta solo alrededor de 6% de los mesoteliomas.",
+ "trap": "Confiar en la citología, que rinde bien en adenocarcinoma y mal en mesotelioma.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Toracoscopia médica",
+   "texto": "it should be pursued as a first line approach, particularly where malignant mesothelioma is supposed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el volumen no mejora la sensibilidad.",
+  "No: la inflamación da falsos positivos.",
+  "Correcta: es el patrón de referencia.",
+  "No: no reemplazan la histología."
+ ]
+},
+{
+ "id": "mi-c905",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: derrame asintomático",
+ "difficulty": "residencia",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 59 años con cáncer de mama metastásico. La tomografía de control muestra un derrame pleural pequeño, ya confirmado como maligno. <span class='hy'>No tiene disnea</span>. ¿Qué haces con el derrame?",
+ "options": [
+  "Observar",
+  "Toracentesis evacuadora",
+  "Tubo de tórax y talco",
+  "Catéter pleural permanente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El manejo del derrame maligno es paliativo. Se drena solo si causa síntomas.",
+ "pearl": "El control del derrame busca aliviar la disnea.",
+ "trap": "Drenar por el hallazgo en la imagen.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Introducción",
+   "texto": "pleural fluid removal is currently recommended only in symptomatic MPE patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sin síntomas no se gana con drenar.",
+  "No: expone a riesgos sin beneficio.",
+  "No: es doloroso y no hay síntomas por tratar.",
+  "No: puede infectarse y no hay síntomas por tratar."
+ ]
+},
+{
+ "id": "mi-c906",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: manejo definitivo",
+ "difficulty": "avanzada",
+ "src": "rr_dpm24",
+ "vignette": "Hombre de 63 años con cáncer de pulmón y derrame maligno que recurre a los 10 días. La disnea mejoró al drenar y <span class='hy'>el pulmón se reexpandió por completo</span>. Quiere evitar hospitalizarse. ¿Qué ofreces?",
+ "options": [
+  "Toracentesis cada semana",
+  "Pleurectomía por toracoscopia",
+  "Urocinasa intrapleural",
+  "Catéter pleural permanente"
+ ],
+ "correct": 3,
+ "whyCorrect": "El catéter pleural permanente y la pleurodesis con talco alivian la disnea por igual. Si la persona prefiere el manejo ambulatorio, se elige el catéter.",
+ "pearl": "Antes de la pleurodesis se confirma que el pulmón se reexpande.",
+ "trap": "Repetir toracentesis cuando se espera una supervivencia de meses.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Catéter pleural permanente",
+   "texto": "either of these should be offered as a first line of management to patients with MPEs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para un pronóstico menor de 30 días.",
+  "No: prolonga la hospitalización sin mejorar el control.",
+  "No: no hay tabiques que tratar.",
+  "Correcta: se instala y se maneja de forma ambulatoria."
+ ]
+},
+{
+ "id": "mi-c907",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: analgesia en la pleurodesis",
+ "difficulty": "avanzada",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 61 años a quien se le hará <span class='hy'>pleurodesis con talco</span>. Tiene función renal normal. El equipo duda en usar ibuprofeno para el dolor por temor a que falle el procedimiento. ¿Qué respondes?",
+ "options": [
+  "Se puede usar sin reducir el éxito",
+  "Debe suspenderse 7 días antes",
+  "Solo se permite después de 30 días",
+  "Se debe reemplazar por corticoide"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ensayo TIME-1 mostró que los antiinflamatorios no aumentan el fracaso de la pleurodesis.",
+ "pearl": "El mismo ensayo favoreció los tubos más gruesos frente a los de 12 F.",
+ "trap": "Dejar a la persona con dolor por un riesgo que no se demostró.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Pleurodesis",
+   "texto": "their use during pleurodesis was not associated with lower success rates"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su uso es aceptable si no hay otra contraindicación.",
+  "No: no hay motivo para suspenderlo.",
+  "No: no se demostró que interfiera.",
+  "No: no hay razón para preferirlo como analgésico."
+ ]
+},
+{
+ "id": "mi-c908",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Colangitis biliar primaria: diagnóstico sin biopsia",
+ "difficulty": "residencia",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 48 años con prurito y fatiga. Fosfatasa alcalina 3 veces el límite, transaminasas casi normales y <span class='hy'>antimitocondriales positivos</span>. La vía biliar es normal en la ecografía. ¿Qué falta para el diagnóstico?",
+ "options": [
+  "Biopsia hepática",
+  "Colangiorresonancia",
+  "Nada más",
+  "CPRE"
+ ],
+ "correct": 2,
+ "whyCorrect": "La colestasis con antimitocondriales positivos permite diagnosticar colangitis biliar primaria sin biopsia.",
+ "pearl": "Los antimitocondriales están presentes en más de 90% de los casos.",
+ "trap": "Pedir una biopsia de rutina que no cambia la conducta.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Diagnóstico",
+   "texto": "the diagnosis of PBC can be safely set with no liver biopsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con colestasis y el anticuerpo no se necesita.",
+  "No: la enfermedad afecta los conductos pequeños, que no se ven.",
+  "Correcta: se cumplen los criterios.",
+  "No: es invasiva y no aporta."
+ ]
+},
+{
+ "id": "mi-c909",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Colangitis biliar primaria: antimitocondriales negativos",
+ "difficulty": "avanzada",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 51 años con fosfatasa alcalina elevada desde hace un año. No toma medicamentos y la colangiorresonancia es normal. Los <span class='hy'>antimitocondriales son negativos</span>. ¿Qué prueba permite el diagnóstico sin biopsia?",
+ "options": [
+  "Anti-músculo liso y anti-LKM1",
+  "ANCA con patrón perinuclear",
+  "Anti-ADN de doble cadena",
+  "Anti-gp210 y anti-sp100"
+ ],
+ "correct": 3,
+ "whyCorrect": "El anti-gp210 y el anti-sp100 aparecen hasta en la mitad de los casos con antimitocondriales negativos y permiten el diagnóstico.",
+ "pearl": "La relación mujer a hombre es cercana a 10 a 1.",
+ "trap": "Descartar la enfermedad porque los antimitocondriales son negativos.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Diagnóstico",
+   "texto": "antiglycoprotein 210 (anti-gp 210) and anti-sp100, occur in up to 50% of AMA negative PBC patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a hepatitis autoinmune.",
+  "No: es frecuente en la colangitis esclerosante.",
+  "No: orienta a lupus.",
+  "Correcta: son antinucleares específicos de esta enfermedad."
+ ]
+},
+{
+ "id": "mi-c910",
+ "tipo": "conducta",
+ "topic": "Hepatología · Colangitis biliar primaria: primera línea",
+ "difficulty": "residencia",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 45 años con colangitis biliar primaria recién diagnosticada. <span class='hy'>No tiene fibrosis</span> y está asintomática. ¿Qué indicas?",
+ "options": [
+  "Observar hasta que haya fibrosis",
+  "Ácido ursodesoxicólico",
+  "Prednisona con azatioprina",
+  "Ácido obeticólico"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ácido ursodesoxicólico es la primera línea en cualquier estadio. Retrasa la progresión y mejora la supervivencia sin trasplante.",
+ "pearl": "Quienes empiezan con fibrosis avanzada responden peor.",
+ "trap": "Esperar a que aparezcan síntomas o fibrosis.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Tratamiento",
+   "texto": "the standard of care for all patients with PBC, irrespective of liver fibrosis stage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el momento de mayor beneficio.",
+  "Correcta: se inicia desde el diagnóstico.",
+  "No: se usa en la hepatitis autoinmune.",
+  "No: se retiró del mercado."
+ ]
+},
+{
+ "id": "mi-c911",
+ "tipo": "conducta",
+ "topic": "Hepatología · Colangitis biliar primaria: respuesta insuficiente",
+ "difficulty": "avanzada",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 53 años con colangitis biliar primaria sin cirrosis. Tras <span class='hy'>12 meses de ácido ursodesoxicólico</span> en dosis plena, la fosfatasa alcalina sigue 2,4 veces el límite y tiene prurito. ¿Qué haces?",
+ "options": [
+  "Agregar elafibranor o seladelpar",
+  "Cambiar a ácido obeticólico",
+  "Suspender y remitir a trasplante",
+  "Agregar metotrexato"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los agonistas PPAR elafibranor y seladelpar son la segunda línea. Mejoran la fosfatasa alcalina y el prurito.",
+ "pearl": "La respuesta al ácido ursodesoxicólico se evalúa a los 12 meses.",
+ "trap": "Usar ácido obeticólico, que se retiró por falta de beneficio.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Segunda línea",
+   "texto": "for use in non-responders to UDCA as second line therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se suma al ácido ursodesoxicólico.",
+  "No: se retiró del mercado y puede empeorar el prurito.",
+  "No: no hay cirrosis ni descompensación.",
+  "No: no es la segunda línea aprobada."
+ ]
+},
+{
+ "id": "mi-c912",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: primera línea en adultos",
+ "difficulty": "residencia",
+ "src": "bad_onico26",
+ "vignette": "Hombre de 49 años con onicomicosis de varias uñas de los pies, <span class='hy'>confirmada por microscopía</span>. No tiene enfermedad hepática. ¿Qué formulas?",
+ "options": [
+  "Terbinafina 250 mg al día por 12 a 16 semanas",
+  "Ketoconazol 200 mg al día por 12 a 16 semanas",
+  "Griseofulvina 500 mg al día por 6 meses",
+  "Amorolfina tópica por 4 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terbinafina oral es la primera línea. En las uñas de las manos bastan 6 a 8 semanas.",
+ "pearl": "La uña puede no recuperar su aspecto aunque el hongo desaparezca.",
+ "trap": "Usar ketoconazol o griseofulvina, que no se recomiendan.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 19",
+   "texto": "for toenails, 6–8 weeks for fingernails) as a first- line treatment option to adults with FNI with no history of liver disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción recomendada en los adultos.",
+  "No: es hepatotóxico y ya no se ofrece.",
+  "No: es poco eficaz y ya no se ofrece.",
+  "No: el tópico queda para la forma leve o si no se puede dar oral."
+ ]
+},
+{
+ "id": "mi-c913",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: persona con VIH",
+ "difficulty": "dificil",
+ "src": "bad_onico26",
+ "vignette": "Mujer de 44 años con VIH en tratamiento antirretroviral con <span class='hy'>darunavir potenciado</span>. Tiene onicomicosis por dermatofito que compromete la matriz. ¿Qué antimicótico evitas por sus interacciones?",
+ "options": [
+  "Terbinafina",
+  "Fluconazol",
+  "Amorolfina",
+  "Itraconazol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El itraconazol tiene más riesgo de interacciones, sobre todo con antirretrovirales. En inmunosupresión se prefiere terbinafina o fluconazol.",
+ "pearl": "En los adultos inmunocompetentes, el itraconazol es la segunda línea.",
+ "trap": "Aplicar el orden usual sin revisar los medicamentos.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 34",
+   "texto": "as itraconazole is associated with a higher risk of drug interactions, particularly with antiretroviral therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una de las opciones preferidas.",
+  "No: es una de las opciones preferidas.",
+  "No: es tópica y casi no se absorbe.",
+  "Correcta: interactúa con el esquema antirretroviral."
+ ]
+},
+{
+ "id": "mi-c914",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: persona con diabetes",
+ "difficulty": "residencia",
+ "src": "bad_onico26",
+ "vignette": "Hombre de 60 años con diabetes y neuropatía. Tiene uñas de los pies engrosadas con <span class='hy'>cultivo positivo para dermatofito</span>. Las pruebas hepáticas son normales. ¿Qué ofreces?",
+ "options": [
+  "No tratar por la diabetes",
+  "Láser en monoterapia",
+  "Terbinafina oral",
+  "Itraconazol en pulsos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terbinafina también es la primera opción en personas con diabetes e infección por dermatofito.",
+ "pearl": "Al decidir se considera el riesgo de infección y úlcera del pie.",
+ "trap": "Asumir que la diabetes contraindica el tratamiento oral.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 36",
+   "texto": "to people with diabetes who have dermatophyte FNI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la diabetes aumenta el riesgo de complicaciones del pie.",
+  "No: no hay evidencia suficiente para usarlo solo.",
+  "Correcta: es la opción recomendada en esta situación.",
+  "No: es alternativa y debe evitarse en falla cardíaca."
+ ]
+},
+{
+ "id": "mi-c915",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: niño con onicomicosis",
+ "difficulty": "dificil",
+ "src": "bad_onico26",
+ "vignette": "Niña de 8 años con onicomicosis confirmada en una uña del pie. ¿Qué parte de la evaluación <span class='hy'>no debes omitir</span>?",
+ "options": [
+  "Glucemia y hemoglobina glicosilada",
+  "Buscar tiña del pie en ella y en la familia",
+  "Biopsia de la matriz ungueal",
+  "Radiografía del dedo afectado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se examina a la niña y a sus familiares, porque pueden ser la fuente de la infección y de la reinfección.",
+ "pearl": "La onicomicosis es rara en niños: cerca de 1 en 2000.",
+ "trap": "Tratar solo la uña y dejar la fuente en casa.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 28",
+   "texto": "to exclude them as the source of infection for the FNI or concomitant tinea pedis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se indica sin otros signos.",
+  "Correcta: permite tratar la fuente.",
+  "No: el diagnóstico ya está confirmado.",
+  "No: no hay trauma ni sospecha de exostosis."
+ ]
+},
+{
+ "id": "mi-c916",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Onicomicosis: micología negativa",
+ "difficulty": "avanzada",
+ "src": "bad_onico26",
+ "vignette": "Mujer de 55 años con uña distrófica muy sugestiva de hongos. La <span class='hy'>microscopía y el cultivo son negativos</span>. Persiste una sospecha alta. ¿Qué examen agregas?",
+ "options": [
+  "Terbinafina como prueba terapéutica",
+  "Radiografía de la falange",
+  "Histopatología de un recorte de uña",
+  "Luz de Wood"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la sospecha es alta y la micología es negativa, se envía el recorte de uña a histopatología.",
+ "pearl": "La PCR es más sensible, pero no distingue colonización de infección.",
+ "trap": "Dar tratamiento oral sin confirmar.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 11",
+   "texto": "when there is a high index of suspicion, but mycology is negative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone a efectos adversos sin diagnóstico.",
+  "No: no detecta hongos en la uña.",
+  "Correcta: puede mostrar hongos que las otras pruebas no detectaron.",
+  "No: no es útil para la mayoría de los dermatofitos ungueales."
+ ]
 }
 ],
   "fichas": [
