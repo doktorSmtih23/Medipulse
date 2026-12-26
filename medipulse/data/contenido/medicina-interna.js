@@ -20351,6 +20351,630 @@ MP_CONTENIDO.agregar({
   "No: puede desencadenar ataques.",
   "No: puede desencadenar ataques."
  ]
+},
+{
+ "id": "mi-c606",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: grosor que hace el diagnóstico",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 38 años con soplo sistólico. No tiene hipertensión, estenosis aórtica ni familiares afectados. ¿Qué <span class='hy'>grosor máximo de la pared del ventrículo izquierdo</span> basta para el diagnóstico?",
+ "options": [
+  "11 mm o más",
+  "13 mm o más",
+  "15 mm o más",
+  "30 mm o más"
+ ],
+ "correct": 2,
+ "whyCorrect": "En un adulto sin otra causa de hipertrofia, 15 mm o más en cualquier segmento hacen el diagnóstico.",
+ "pearl": "Entre 13 y 14 mm basta si hay un familiar afectado o una variante genética patogénica.",
+ "trap": "Usar en un caso sin familia afectada el umbral de los familiares.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
+   "texto": "maximal end-diastolic wall thickness of ≥15 mm anywhere in the left ventricle, in the absence of another cause of hypertrophy in adults"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no alcanza ningún umbral.",
+  "No: exige familiar afectado o variante patogénica.",
+  "Correcta: es el umbral del adulto sin otra causa.",
+  "No: ese grosor es factor de riesgo de muerte súbita."
+ ]
+},
+{
+ "id": "mi-c607",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: hipertrofia leve en un familiar",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 29 años, asintomática y normotensa. Su <span class='hy'>madre tiene miocardiopatía hipertrófica</span>. El ecocardiograma muestra un septo de <span class='hy'>14 mm</span>. ¿Cómo interpretas el hallazgo?",
+ "options": [
+  "Es diagnóstico de la enfermedad",
+  "Es una variante normal",
+  "Falta un grosor de 15 mm",
+  "Exige biopsia endomiocárdica"
+ ],
+ "correct": 0,
+ "whyCorrect": "En un familiar de una persona afectada, un grosor de 13 a 14 mm puede ser diagnóstico.",
+ "pearl": "Una prueba genética positiva tiene el mismo efecto sobre el umbral.",
+ "trap": "Aplicar los 15 mm a todos los adultos.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
+   "texto": "More limited hypertrophy (13-14 mm) can be diagnostic when present in family members of a patient with HCM"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el antecedente familiar baja el umbral.",
+  "No: 14 mm no es normal en este contexto.",
+  "No: ese umbral es para quien no tiene familia afectada.",
+  "No: la imagen y la familia bastan."
+ ]
+},
+{
+ "id": "mi-c608",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: disnea con gradiente bajo en reposo",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 45 años con miocardiopatía hipertrófica y disnea al subir escaleras. El gradiente del tracto de salida es de <span class='hy'>18 mmHg en reposo y 30 mmHg con Valsalva</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Ecocardiograma con dobutamina",
+  "Ecocardiograma con ejercicio",
+  "Gammagrafía de perfusión",
+  "Control en un año"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si hay síntomas y el gradiente no llega a 50 mmHg en reposo ni con maniobras, se busca con ejercicio. La obstrucción es dinámica.",
+ "pearl": "El ecocardiograma en reposo no la detecta hasta en la mitad de los casos.",
+ "trap": "Descartar obstrucción por un gradiente normal en reposo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.2, recomendación 5",
+   "texto": "exercise TTE is recommended for the detection and quantification of dynamic LVOTO"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dobutamina es poco específica aquí.",
+  "Correcta: reproduce la obstrucción del esfuerzo.",
+  "No: da muchos falsos positivos.",
+  "No: los síntomas aún no tienen explicación."
+ ]
+},
+{
+ "id": "mi-c609",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: primer fármaco en la obstructiva",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 50 años con miocardiopatía hipertrófica, gradiente de 64 mmHg y <span class='hy'>disnea de esfuerzo</span>. Tiene FEVI de 68 %, FC de 82 lpm y no tiene asma. ¿Con qué inicias?",
+ "options": [
+  "Amlodipino",
+  "Enalapril",
+  "Digoxina",
+  "Metoprolol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El betabloqueador no vasodilatador es la primera línea. Se ajusta hasta lograr efecto o hasta la dosis máxima tolerada.",
+ "pearl": "Baja la frecuencia y la contractilidad, y con ello la obstrucción.",
+ "trap": "Tratar la disnea como una falla cardíaca con FEVI reducida.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 1",
+   "texto": "nonvasodilating beta blockers, titrated to effectiveness or maximally tolerated doses, are recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vasodilatación aumenta la obstrucción.",
+  "No: la vasodilatación aumenta la obstrucción.",
+  "No: la mayor contractilidad aumenta la obstrucción.",
+  "Correcta: es la primera línea."
+ ]
+},
+{
+ "id": "mi-c610",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: fármaco que empeora los síntomas",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 57 años hipertenso, con miocardiopatía hipertrófica obstructiva. Recibe metoprolol. La disnea y el presíncope <span class='hy'>empezaron tras agregar amlodipino</span>. PA de 118/70 mmHg. ¿Qué haces?",
+ "options": [
+  "Suspender el amlodipino",
+  "Agregar losartán",
+  "Agregar hidralazina",
+  "Suspender el metoprolol"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los vasodilatadores bajan la poscarga y aumentan el gradiente. Conviene suspenderlos cuando hay obstrucción con síntomas.",
+ "pearl": "Para la hipertensión se prefieren el betabloqueador y el calcioantagonista no dihidropiridínico.",
+ "trap": "Sumar otro vasodilatador para controlar la presión.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 6",
+   "texto": "discontinuation of vasodilators (eg, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, dihydropyridine calcium channel blockers) or digoxin may be reasonable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: retira la causa probable.",
+  "No: es otro vasodilatador.",
+  "No: es otro vasodilatador.",
+  "No: es el tratamiento de la obstrucción."
+ ]
+},
+{
+ "id": "mi-c611",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: hipotensión aguda sin respuesta a líquidos",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 61 años con miocardiopatía hipertrófica obstructiva, en recuperación de una colecistectomía. PA de 72/40 mmHg y soplo sistólico intenso. <span class='hy'>No responde a dos bolos de cristaloides</span> y no sangra. ¿Qué usas?",
+ "options": [
+  "Dobutamina",
+  "Milrinona",
+  "Fenilefrina",
+  "Adrenalina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se necesita un vasoconstrictor sin efecto inotrópico. Al subir la poscarga se reduce la obstrucción.",
+ "pearl": "Los inotrópicos aumentan la contractilidad y empeoran el gradiente.",
+ "trap": "Elegir un inotrópico porque el paciente tiene una enfermedad cardíaca.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 4",
+   "texto": "intravenous phenylephrine (or other vasoconstrictors without inotropic activity), alone or in combination with beta-blocking drugs, is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el efecto inotrópico agrava la obstrucción.",
+  "No: es inotrópico y vasodilatador.",
+  "Correcta: sube la poscarga sin inotropismo.",
+  "No: su efecto inotrópico agrava la obstrucción."
+ ]
+},
+{
+ "id": "mi-c612",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: verapamilo que hace daño",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 66 años con miocardiopatía hipertrófica obstructiva. Tiene <span class='hy'>disnea en reposo, PA de 86/50 mmHg y gradiente de 110 mmHg</span>. ¿Cuál fármaco es potencialmente dañino en este momento?",
+ "options": [
+  "Metoprolol",
+  "Verapamilo",
+  "Fenilefrina",
+  "Disopiramida"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con disnea grave en reposo, hipotensión o gradiente mayor de 100 mmHg, el verapamilo puede causar daño por su efecto vasodilatador.",
+ "pearl": "En el paciente estable sí es la alternativa cuando el betabloqueador falla.",
+ "trap": "Usarlo como reemplazo del betabloqueador sin mirar la presión.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 7",
+   "texto": "severe dyspnea at rest, hypotension, very high resting gradients (eg, >100 mm Hg), as well as all children <6 weeks of age, verapamil is potentially harmful"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la advertencia no es para este fármaco.",
+  "Correcta: puede empeorar la hipotensión.",
+  "No: es el vasoconstrictor recomendado.",
+  "No: la advertencia no es para este fármaco."
+ ]
+},
+{
+ "id": "mi-c613",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: síntomas pese al tratamiento inicial",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 48 años con miocardiopatía hipertrófica obstructiva, FEVI de 70 % y gradiente de 75 mmHg. Sigue en <span class='hy'>clase funcional III con metoprolol en dosis máxima</span>. No planea embarazo. ¿Qué agregas?",
+ "options": [
+  "Mavacamten",
+  "Sacubitrilo-valsartán",
+  "Ivabradina",
+  "Espironolactona"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si persisten los síntomas con betabloqueador o calcioantagonista, se agrega un inhibidor de la miosina o disopiramida, o se ofrece reducción septal.",
+ "pearl": "El inhibidor de la miosina exige vigilar la FEVI.",
+ "trap": "Escalar con fármacos de la falla cardíaca con FEVI reducida.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 3",
+   "texto": "adding a myosin inhibitor (adult patients only), or disopyramide"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce la contractilidad y el gradiente.",
+  "No: la vasodilatación aumenta la obstrucción.",
+  "No: no es una opción recomendada para la obstrucción.",
+  "No: no reduce la obstrucción."
+ ]
+},
+{
+ "id": "mi-c614",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: FEVI que cae con mavacamten",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 53 años con miocardiopatía hipertrófica obstructiva que recibe mavacamten. En el control la <span class='hy'>FEVI pasó de 66 a 44 %</span>. ¿Qué haces?",
+ "options": [
+  "Seguir igual y repetir en un año",
+  "Aumentar la dosis",
+  "Interrumpir el mavacamten",
+  "Agregar verapamilo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El fármaco reduce la contractilidad. Si la FEVI baja de 50 %, se interrumpe; si se recupera, se puede reiniciar con una dosis menor.",
+ "pearl": "En los ensayos esto ocurrió hasta en el 10 % de los pacientes.",
+ "trap": "Atribuir la caída a la enfermedad y continuar el fármaco.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 5",
+   "texto": "cardiac myosin inhibitors should be discontinued"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja progresar la disfunción.",
+  "No: empeora la disfunción.",
+  "Correcta: la caída puede ser por el fármaco.",
+  "No: agrega otro inotrópico negativo."
+ ]
+},
+{
+ "id": "mi-c615",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: mavacamten y embarazo",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 31 años con miocardiopatía hipertrófica obstructiva controlada con mavacamten. <span class='hy'>Consulta porque planea un embarazo</span>. ¿Qué indicas sobre los fármacos?",
+ "options": [
+  "Seguir con mavacamten",
+  "Cambiar a enalapril",
+  "Cambiar a losartán",
+  "Cambiar a un betabloqueador"
+ ],
+ "correct": 3,
+ "whyCorrect": "El mavacamten está contraindicado en el embarazo por su posible efecto teratogénico. Los betabloqueadores tratan la obstrucción, con vigilancia del crecimiento fetal.",
+ "pearl": "En la mayoría de los casos la enfermedad estable no contraindica el embarazo.",
+ "trap": "Mantener el fármaco porque controló los síntomas.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 11",
+   "texto": "use of mavacamten is contraindicated due to potential teratogenic effects"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede ser teratogénico.",
+  "No: es fetotóxico y vasodilatador.",
+  "No: es fetotóxico y vasodilatador.",
+  "Correcta: trata los síntomas en el embarazo."
+ ]
+},
+{
+ "id": "mi-c616",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: vía del parto",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Gestante de 36 semanas con miocardiopatía hipertrófica, en clase funcional I con metoprolol. El ecocardiograma está estable y <span class='hy'>no hay indicación obstétrica de cesárea</span>. ¿Qué vía del parto recomiendas?",
+ "options": [
+  "Cesárea a las 37 semanas",
+  "Parto vaginal",
+  "Cesárea con anestesia general",
+  "Inducción inmediata"
+ ],
+ "correct": 1,
+ "whyCorrect": "El parto vaginal es la primera opción en la mayoría. La cesárea se deja para razones obstétricas o urgencias maternas.",
+ "pearl": "La anestesia epidural se puede usar si se evita la hipotensión.",
+ "trap": "Indicar cesárea solo por el diagnóstico cardíaco.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 3",
+   "texto": "vaginal delivery is recommended as the first-choice delivery option"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay indicación obstétrica.",
+  "Correcta: es la primera opción.",
+  "No: aumenta el riesgo de sangrado sin beneficio.",
+  "No: no hay motivo para terminar la gestación."
+ ]
+},
+{
+ "id": "mi-c617",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: fibrilación auricular con puntaje bajo",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 42 años con miocardiopatía hipertrófica y <span class='hy'>fibrilación auricular paroxística</span>. CHA2DS2-VASc de 0. Función renal normal y sin riesgo de sangrado. ¿Qué indicas para prevenir un ataque cerebrovascular?",
+ "options": [
+  "Nada, por el puntaje de 0",
+  "Aspirina",
+  "Apixabán",
+  "Aspirina y clopidogrel"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con miocardiopatía hipertrófica y fibrilación auricular clínica se anticoagula sin importar el puntaje. Los anticoagulantes directos son la primera línea.",
+ "pearl": "La warfarina es la segunda línea.",
+ "trap": "Decidir con un puntaje que no aplica a esta enfermedad.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.4, recomendación 1",
+   "texto": "anticoagulation is recommended with direct-acting oral anticoagulants (DOACs) as first-line option and vitamin K antagonists as second-line option, independent of CHA2DS2-VASc score"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el puntaje no define la decisión aquí.",
+  "No: no reemplaza la anticoagulación.",
+  "Correcta: es la primera línea.",
+  "No: no reemplaza la anticoagulación."
+ ]
+},
+{
+ "id": "mi-c618",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: desfibrilador en prevención primaria",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 27 años con miocardiopatía hipertrófica no obstructiva, asintomático. El ecocardiograma muestra un <span class='hy'>septo de 32 mm</span>. No hay arritmias en el Holter. ¿Qué propones para prevenir la muerte súbita?",
+ "options": [
+  "Desfibrilador implantable",
+  "Amiodarona indefinida",
+  "Ablación septal con alcohol",
+  "Solo control anual"
+ ],
+ "correct": 0,
+ "whyCorrect": "La hipertrofia de 30 mm o más es un factor mayor. Con uno o más factores mayores es razonable ofrecer el desfibrilador en decisión compartida.",
+ "pearl": "Otros factores mayores: síncope de sospecha arrítmica, aneurisma apical, FEVI menor de 50 % y muerte súbita en un familiar cercano.",
+ "trap": "Esperar a que tenga síntomas para ofrecer el dispositivo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
+   "texto": "Massive LVH ≥30 mm in any LV segment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene un factor de riesgo mayor.",
+  "No: no reemplaza al desfibrilador.",
+  "No: trata la obstrucción, que no tiene.",
+  "No: deja sin tratar un riesgo alto."
+ ]
+},
+{
+ "id": "mi-c619",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: portador sano que compite",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 19 años, ciclista de competencia, con una <span class='hy'>variante patogénica en MYBPC3</span> hallada por tamizaje familiar. ECG y ecocardiograma normales, sin síntomas ni muertes súbitas en la familia. ¿Qué recomiendas?",
+ "options": [
+  "Desfibrilador preventivo",
+  "Betabloqueador preventivo",
+  "Suspender el deporte",
+  "Seguir compitiendo con controles"
+ ],
+ "correct": 3,
+ "whyCorrect": "Quien tiene la variante sin hipertrofia puede competir. El riesgo de muerte súbita es bajo y no se indican desfibrilador ni fármacos preventivos.",
+ "pearl": "El adulto repite ECG y ecocardiograma cada 3 a 5 años; el adolescente, cada 1 a 2.",
+ "trap": "Tratar la variante genética como si fuera la enfermedad.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 2",
+   "texto": "participation in competitive sports of any intensity is reasonable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda sin hipertrofia.",
+  "No: no hay beneficio demostrado.",
+  "No: la variante sola no lo justifica.",
+  "Correcta: el riesgo es bajo sin hipertrofia."
+ ]
+},
+{
+ "id": "mi-c620",
+ "tipo": "datos",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: tamizaje de los hijos",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "A un hombre de 40 años le diagnostican miocardiopatía hipertrófica <span class='hy'>con una variante patogénica identificada</span>. Tiene un hijo de 8 años con la misma variante, asintomático, con ECG y ecocardiograma normales. ¿Cada cuánto se repiten los estudios?",
+ "options": [
+  "Cada 1 a 2 años",
+  "Cada 3 a 5 años",
+  "Cada 6 a 8 años",
+  "Solo si hay síntomas"
+ ],
+ "correct": 0,
+ "whyCorrect": "En niños y adolescentes con la variante, la vigilancia es cada 1 a 2 años, porque la hipertrofia puede aparecer con el crecimiento.",
+ "pearl": "En adultos el intervalo es de 3 a 5 años.",
+ "trap": "Dar de alta por un ecocardiograma normal.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 1",
+   "texto": "every 1-2 years in children and adolescents and every 3-5 years in adults"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el intervalo en niños portadores.",
+  "No: es el intervalo del adulto.",
+  "No: es demasiado largo.",
+  "No: la enfermedad puede avanzar sin síntomas."
+ ]
+},
+{
+ "id": "mi-c621",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: familiar sin prueba genética útil",
+ "difficulty": "dificil",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 44 años con miocardiopatía hipertrófica. Su <span class='hy'>prueba genética no halló variantes patogénicas</span>. Su hermano de 39 años está asintomático y pregunta qué debe hacerse. ¿Qué le indicas?",
+ "options": [
+  "Nada, por la prueba negativa",
+  "Panel genético al hermano",
+  "Resonancia cardíaca anual",
+  "ECG y ecocardiograma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los familiares de primer grado requieren tamizaje clínico. La prueba genética en cascada solo sirve si hay una variante identificada en la familia.",
+ "pearl": "Un resultado negativo en la persona afectada no descarta el origen familiar.",
+ "trap": "Tranquilizar a la familia por una prueba sin hallazgos.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.8, recomendación 6",
+   "texto": "both clinical screening (ECG and 2D echocardiogram) and cascade genetic testing (when a pathogenic/ likely pathogenic variant has been identified in the proband) should be offered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enfermedad puede ser familiar.",
+  "No: sin una variante conocida no orienta.",
+  "No: no es el tamizaje inicial.",
+  "Correcta: es el tamizaje de primer grado."
+ ]
+},
+{
+ "id": "mi-c622",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: ejercicio recreativo",
+ "difficulty": "residencia",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 46 años con miocardiopatía hipertrófica no obstructiva, asintomático y con <span class='hy'>obesidad</span>. No tiene factores de riesgo de muerte súbita. Dejó de caminar por miedo. ¿Qué le recomiendas?",
+ "options": [
+  "Evitar todo ejercicio",
+  "Ejercicio leve a moderado",
+  "Desfibrilador antes de caminar",
+  "Solo ejercicios isométricos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ejercicio recreativo leve a moderado mejora la capacidad física y la calidad de vida, y se recomienda.",
+ "pearl": "El ejercicio vigoroso se decide cada año con un experto.",
+ "trap": "Prohibir el ejercicio a todo paciente con esta enfermedad.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.1, recomendación 1",
+   "texto": "recreational† exercise is beneficial to improve cardiorespiratory fitness, physical functioning, and quality of life"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el sedentarismo aumenta su riesgo.",
+  "Correcta: tiene beneficio demostrado.",
+  "No: no tiene factores de riesgo que lo indiquen.",
+  "No: suben la presión y no son lo recomendado."
+ ]
+},
+{
+ "id": "mi-c623",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: obstrucción y lesión coronaria",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 59 años con miocardiopatía hipertrófica obstructiva, clase funcional III pese a tratamiento óptimo. Tiene además <span class='hy'>enfermedad coronaria de tres vasos</span> con indicación de cirugía. Riesgo quirúrgico bajo. ¿Qué propones?",
+ "options": [
+  "Ablación septal con alcohol",
+  "Implante de válvula mitral aislado",
+  "Miectomía con revascularización",
+  "Marcapasos bicameral"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si hay otra enfermedad cardíaca que requiere cirugía, se prefiere la miectomía, que resuelve ambos problemas en un tiempo.",
+ "pearl": "La ablación con alcohol es para quien tiene contraindicación o riesgo quirúrgico inaceptable.",
+ "trap": "Elegir la ablación solo por ser menos invasiva.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 2",
+   "texto": "associated cardiac disease requiring surgical treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no resuelve la enfermedad coronaria.",
+  "No: no debe hacerse solo para aliviar la obstrucción.",
+  "Correcta: trata las dos enfermedades.",
+  "No: no es el tratamiento de elección."
+ ]
+},
+{
+ "id": "mi-c624",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: obstrucción sin síntomas",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Mujer de 36 años con miocardiopatía hipertrófica y gradiente de 60 mmHg. Está <span class='hy'>asintomática y su prueba de esfuerzo es normal</span>. No tiene factores de riesgo de muerte súbita. Un familiar pregunta por la miectomía. ¿Qué respondes?",
+ "options": [
+  "No está indicada por ahora",
+  "Se indica por el gradiente",
+  "Se prefiere la ablación septal",
+  "Se indica si acepta el desfibrilador"
+ ],
+ "correct": 0,
+ "whyCorrect": "La reducción septal alivia síntomas. En quien no los tiene y conserva la capacidad de ejercicio no se recomienda.",
+ "pearl": "El gradiente de 50 mmHg o más importa cuando hay síntomas resistentes al tratamiento.",
+ "trap": "Operar por la cifra del gradiente.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 6",
+   "texto": "patients with HCM who are asymptomatic and have normal exercise capacity, SRT is not recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: expone a riesgo sin beneficio.",
+  "No: el gradiente solo no basta.",
+  "No: tampoco se recomienda sin síntomas.",
+  "No: el desfibrilador no cambia esa indicación."
+ ]
+},
+{
+ "id": "mi-c625",
+ "tipo": "conducta",
+ "topic": "Cardiología · Miocardiopatía hipertrófica: FEVI de 45 %",
+ "difficulty": "avanzada",
+ "src": "aha_hcm26",
+ "vignette": "Hombre de 62 años con miocardiopatía hipertrófica no obstructiva que recibe verapamilo. Consulta por disnea. La <span class='hy'>FEVI bajó a 45 %</span> y la angiotomografía coronaria es normal. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis de verapamilo",
+  "Cambiar a mavacamten",
+  "Agregar disopiramida",
+  "Pasar a terapia de FEVI reducida"
+ ],
+ "correct": 3,
+ "whyCorrect": "En esta enfermedad, una FEVI menor de 50 % ya es disfunción sistólica importante. Se retira el verapamilo y se inicia la terapia de falla cardíaca con FEVI reducida.",
+ "pearl": "La FEVI suele sobrestimar la función en el ventrículo hipertrófico.",
+ "trap": "Esperar a que baje de 40 % para tratar.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 1",
+   "texto": "systolic dysfunction with an LVEF <50%, GDMT for HF with reduced EF is recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 6",
+   "texto": "discontinue previously indicated negative inotropic agents (specifically, verapamil, diltiazem, or disopyramide)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un inotrópico negativo.",
+  "No: está contraindicado con FEVI baja.",
+  "No: es un inotrópico negativo.",
+  "Correcta: el umbral aquí es de 50 %."
+ ]
 }
 ],
   "fichas": [
