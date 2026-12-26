@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"msps_rabia22", t:"Lineamiento de atención clínica integral para exposición rábica y rabia", r:"Ministerio de Salud y Protección Social de Colombia, 2022", y:2022, k:"guideline", u:"https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/lineamiento-atencion-clinica-integral-rabia-2022-msps.pdf"},
   {id:"ada_soc27", t:"ADA Standards of Care in Diabetes—2027 (presentación oficial con todas las recomendaciones)", r:"American Diabetes Association, 2026", y:2027, k:"guideline"},
   {id:"eta_nod23", t:"2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management (Durante C, Hegedüs L et al.)", r:"European Thyroid Journal, 2023;12(5):e230067", y:2023, k:"guideline", u:"https://doi.org/10.1530/ETJ-23-0067"},
   {id:"pir_tb25", t:"Short Stature for the General Pediatrician (Diaz A et al.)", r:"Pediatrics in Review 2025;46(6):304-316", y:2025, k:"article", u:"https://doi.org/10.1542/pir.2024-006538"},
