@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ash_trombof23", t:"American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing", r:"Blood Advances, 2023", y:2023, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2023010177"},
+  {id:"ajh_smd26", t:"Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management", r:"American Journal of Hematology, 2026", y:2026, k:"review", u:"https://doi.org/10.1002/ajh.70405"},
+  {id:"eln_lmc25", t:"2025 European LeukemiaNet recommendations for the management of chronic myeloid leukemia", r:"Leukemia, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1038/s41375-025-02664-w"},
+  {id:"kor_sarcoid25", t:"Korean Guidelines for the Diagnosis and Management of Interstitial Lung Diseases: Sarcoidosis", r:"Tuberculosis and Respiratory Diseases, 2025", y:2025, k:"guideline", u:"https://doi.org/10.4046/trd.2024.0202"},
   {id:"rheumint_axspa24", t:"Diagnosis, monitoring, and management of axial spondyloarthritis", r:"Rheumatology International, 2024", y:2024, k:"review", u:"https://doi.org/10.1007/s00296-024-05615-3"},
   {id:"jes_feo26", t:"Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025", r:"Endocrine Journal, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1507/endocrj.EJ25-0165"},
   {id:"chest_bronq26", t:"Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline", r:"CHEST, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.chest.2026.06.057"},

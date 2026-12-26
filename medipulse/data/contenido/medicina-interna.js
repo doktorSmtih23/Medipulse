@@ -26835,6 +26835,533 @@ MP_CONTENIDO.agregar({
   "No: ninguno de los dos valores corresponde.",
   "Correcta: es la condición de entrada."
  ]
+},
+{
+ "id": "mi-c814",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Sarcoidosis: fiebre, tobillos y nódulos en las piernas",
+ "difficulty": "dificil",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 31 años con fiebre, dolor e inflamación de ambos tobillos y nódulos rojos dolorosos en las piernas. La radiografía muestra <span class='hy'>adenopatías hiliares bilaterales</span>. La baciloscopia es negativa. ¿Qué diagnóstico explica todo el cuadro?",
+ "options": [
+  "Síndrome de Löfgren",
+  "Tuberculosis ganglionar",
+  "Linfoma de Hodgkin",
+  "Artritis reactiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "El síndrome de Löfgren es una forma aguda de sarcoidosis: adenopatía hiliar bilateral, fiebre, eritema nodoso y artritis de tobillos.",
+ "pearl": "Tiene buen pronóstico y suele remitir sin tratamiento prolongado. El cuadro típico permite el diagnóstico sin biopsia.",
+ "trap": "Quedarse con el eritema nodoso aislado y no pedir la radiografía de tórax.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Manifestaciones extrapulmonares",
+   "texto": "bilateral hilar lymphadenopathy accompanied by fever, erythema nodosum, and bilateral ankle arthritis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne los cuatro hallazgos.",
+  "No: puede dar eritema nodoso, pero la adenopatía suele ser unilateral.",
+  "No: no explica la artritis de ambos tobillos.",
+  "No: no produce adenopatías hiliares."
+ ]
+},
+{
+ "id": "mi-c815",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: primera biopsia",
+ "difficulty": "dificil",
+ "src": "kor_sarcoid25",
+ "vignette": "Hombre de 44 años con tos seca. La tomografía muestra adenopatías hiliares y mediastinales bilaterales y micronódulos perilinfáticos. <span class='hy'>No tiene lesiones de piel ni adenopatías periféricas</span>. ¿Cómo obtienes el tejido?",
+ "options": [
+  "Mediastinoscopia con biopsia de ganglio paratraqueal",
+  "Biopsia pulmonar quirúrgica por toracoscopia",
+  "Punción guiada por ecografía endobronquial",
+  "Biopsia hepática guiada por ecografía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La punción guiada por ecografía endobronquial acierta en 80% a 90% y sus complicaciones son menores de 1%. Es la primera opción si hay adenopatías mediastinales.",
+ "pearl": "Si hay una lesión de piel o un ganglio periférico, se biopsia primero ese sitio.",
+ "trap": "Pasar a mediastinoscopia sin intentar la vía menos invasiva.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Abordaje histológico",
+   "texto": "biopsy using EBUS-TBNA is attempted first"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más invasiva y hoy no es la primera opción.",
+  "No: se reserva para cuando las biopsias por broncoscopio no son posibles.",
+  "Correcta: buen rendimiento y poco riesgo.",
+  "No: el hígado no es el sitio más accesible en este caso."
+ ]
+},
+{
+ "id": "mi-c816",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: granuloma con necrosis caseosa",
+ "difficulty": "avanzada",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 39 años con sospecha de sarcoidosis. La biopsia de un ganglio mediastinal informa <span class='hy'>granulomas con necrosis caseosa focal</span>. Está estable. ¿Qué haces antes de iniciar prednisolona?",
+ "options": [
+  "Medir la enzima convertidora de angiotensina",
+  "Buscar micobacterias y hongos en la muestra",
+  "Repetir la tomografía en 3 meses",
+  "Iniciar metotrexato en lugar de prednisolona"
+ ],
+ "correct": 1,
+ "whyCorrect": "La necrosis caseosa obliga a pensar primero en tuberculosis. El diagnóstico de sarcoidosis exige excluir micobacterias y hongos.",
+ "pearl": "El granuloma típico de la sarcoidosis no es caseificante ni necrosante.",
+ "trap": "Dar corticoide a una tuberculosis sin diagnosticar.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Histopatología",
+   "texto": "caseation necrosis may be observed, and the possibility of tuberculosis must be considered first"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: también puede elevarse en la tuberculosis.",
+  "Correcta: excluye la infección antes de inmunosuprimir.",
+  "No: retrasa el diagnóstico de una posible infección.",
+  "No: también inmunosuprime y deja la duda sin resolver."
+ ]
+},
+{
+ "id": "mi-c817",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: órgano que se revisa sin síntomas",
+ "difficulty": "residencia",
+ "src": "kor_sarcoid25",
+ "vignette": "Hombre de 36 años con sarcoidosis pulmonar recién confirmada. No tiene síntomas oculares, palpitaciones ni síncope. El electrocardiograma es normal. ¿Qué valoración adicional solicitas <span class='hy'>aunque no tenga síntomas</span>?",
+ "options": [
+  "Resonancia cardíaca",
+  "Resonancia cerebral",
+  "Endoscopia digestiva alta",
+  "Examen por oftalmología"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cerca de 25% tiene compromiso ocular, sobre todo uveítis anterior. Se recomienda el examen aun sin síntomas.",
+ "pearl": "El compromiso cardíaco es muy raro si no hay síntomas y el electrocardiograma es normal.",
+ "trap": "Esperar a que aparezca visión borrosa.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Manifestaciones extrapulmonares",
+   "texto": "recommended an ophthalmological examination even if there are no eye symptoms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con electrocardiograma normal y sin síntomas es de muy bajo rendimiento.",
+  "No: se pide si hay signos neurológicos.",
+  "No: el compromiso digestivo es raro.",
+  "Correcta: detecta uveítis silenciosa."
+ ]
+},
+{
+ "id": "mi-c818",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: calcio alto y suplementos",
+ "difficulty": "avanzada",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 50 años con sarcoidosis y fatiga. Su <span class='hy'>calcio está en 11,4 mg/dl</span> y la 25-hidroxivitamina D está baja. Otro servicio le formuló vitamina D en dosis altas. ¿Qué haces?",
+ "options": [
+  "Mantenerla y agregar calcio oral",
+  "Suspenderla y tratar la hipercalcemia",
+  "Cambiarla por calcitriol diario",
+  "Continuarla y repetir el calcio en 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los macrófagos activados producen calcitriol y elevan el calcio. La vitamina D puede empeorar la hipercalcemia y dañar el riñón.",
+ "pearl": "También hay riesgo de hipercalciuria, cálculos y nefrocalcinosis.",
+ "trap": "Corregir la 25-hidroxivitamina D baja sin mirar el calcio.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Fatiga",
+   "texto": "it must be administered with caution as there is a risk of fatal hypercalcemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el calcio aumenta el riesgo.",
+  "Correcta: evita que la hipercalcemia empeore.",
+  "No: el calcitriol ya está aumentado en esta enfermedad.",
+  "No: deja progresar una hipercalcemia presente."
+ ]
+},
+{
+ "id": "mi-c819",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia mieloide crónica: leucocitosis con esplenomegalia",
+ "difficulty": "residencia",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 52 años con fatiga y saciedad temprana. El bazo se palpa a 8 cm del reborde costal. Leucocitos 142.000/mm³ con mielocitos, metamielocitos y basófilos; blastos 2%. ¿Qué prueba <span class='hy'>confirma el diagnóstico</span>?",
+ "options": [
+  "Mutación JAK2 V617F",
+  "Citometría de flujo para CD5 y CD23",
+  "Fosfatasa alcalina leucocitaria",
+  "Fusión BCR::ABL1"
+ ],
+ "correct": 3,
+ "whyCorrect": "La leucemia mieloide crónica se define por la fusión BCR::ABL1, creada por la translocación 9;22.",
+ "pearl": "Se detecta por cariotipo, FISH o PCR. El cariotipo de médula permite además estadificar.",
+ "trap": "Atribuir la leucocitosis a una reacción leucemoide por la ausencia de blastos.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Diagnóstico",
+   "texto": "The hallmark of CML is the presence of the BCR::ABL1 fusion gene"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: apoya otras neoplasias mieloproliferativas.",
+  "No: estudia la leucemia linfocítica crónica.",
+  "No: es orientadora y no confirma.",
+  "Correcta: es la alteración que define la enfermedad."
+ ]
+},
+{
+ "id": "mi-c820",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: elección según comorbilidad",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 63 años con leucemia mieloide crónica en fase crónica. Tiene diabetes con mal control, <span class='hy'>infarto hace 2 años</span> y claudicación. ¿Cuál inhibidor de tirosina cinasa debes evitar por estos antecedentes?",
+ "options": [
+  "Imatinib",
+  "Nilotinib",
+  "Bosutinib",
+  "Dasatinib en dosis reducida"
+ ],
+ "correct": 1,
+ "whyCorrect": "El nilotinib eleva la glucosa y el colesterol y aumenta los eventos arteriales. No es recomendable con diabetes o riesgo cardiovascular alto.",
+ "pearl": "El dasatinib se evita en enfermedad pulmonar y el bosutinib en problemas digestivos, hepáticos o renales.",
+ "trap": "Escoger el fármaco más potente sin mirar las comorbilidades.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Primera línea",
+   "texto": "Nilotinib is inadvisable in patients with diabetes mellitus, high or very high cardiovascular risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene el menor riesgo arterial.",
+  "Correcta: empeora la glucosa y el riesgo arterial.",
+  "No: su problema principal es la diarrea y la toxicidad hepática.",
+  "No: su problema principal es el derrame pleural."
+ ]
+},
+{
+ "id": "mi-c821",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia mieloide crónica: disnea durante el tratamiento",
+ "difficulty": "dificil",
+ "src": "eln_lmc25",
+ "vignette": "Mujer de 57 años con leucemia mieloide crónica en respuesta molecular mayor. Consulta por disnea progresiva. Hay <span class='hy'>derrame pleural bilateral</span>, y el ecocardiograma muestra función ventricular normal. ¿Cuál de estos fármacos es la causa más probable?",
+ "options": [
+  "Dasatinib",
+  "Imatinib",
+  "Nilotinib",
+  "Asciminib"
+ ],
+ "correct": 0,
+ "whyCorrect": "El derrame pleural es el efecto adverso característico del dasatinib y puede aparecer tarde.",
+ "pearl": "Si recurre a pesar de bajar la dosis, o si hay hipertensión pulmonar, se cambia de fármaco.",
+ "trap": "Atribuirlo a falla cardíaca sin revisar el tratamiento.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Segunda línea",
+   "texto": "recurrent pleural effusions despite dose reductions, pulmonary hypertension"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el fármaco con mayor frecuencia de derrame pleural.",
+  "No: causa más edema periorbitario y calambres.",
+  "No: causa más eventos arteriales y elevación de glucosa.",
+  "No: el derrame es raro con este fármaco."
+ ]
+},
+{
+ "id": "mi-c822",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: respuesta desfavorable",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 46 años con leucemia mieloide crónica tratada con imatinib desde hace 12 meses. Toma bien el medicamento. El <span class='hy'>BCR::ABL1 pasó de 0,6% a 14%</span> en escala internacional y se confirmó. ¿Qué haces?",
+ "options": [
+  "Continuar igual y repetir la medición en 6 meses",
+  "Suspender el imatinib y observar la evolución",
+  "Buscar mutaciones y cambiar de inhibidor",
+  "Agregar interferón al imatinib"
+ ],
+ "correct": 2,
+ "whyCorrect": "Más de 1% a los 12 meses o la pérdida de respuesta indica resistencia. La mutación encontrada orienta la elección del siguiente fármaco.",
+ "pearl": "Con la mutación T315I las opciones son ponatinib o asciminib.",
+ "trap": "Esperar otro control cuando el ascenso ya está confirmado.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Mutaciones",
+   "texto": "BCR::ABL1 mutation testing is indicated in the case of TKI resistance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enfermedad está progresando.",
+  "No: la suspensión exige respuesta profunda y sostenida.",
+  "Correcta: define la resistencia y guía el cambio.",
+  "No: la adición de interferón no se recomienda de rutina."
+ ]
+},
+{
+ "id": "mi-c823",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: embarazo confirmado",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Mujer de 29 años con leucemia mieloide crónica en respuesta molecular mayor con imatinib. Tiene <span class='hy'>prueba de embarazo positiva, 5 semanas</span>. Hemograma normal. ¿Qué conducta tomas?",
+ "options": [
+  "Continuar imatinib en la misma dosis",
+  "Cambiar imatinib por dasatinib",
+  "Cambiar imatinib por hidroxiurea",
+  "Suspender imatinib y vigilar BCR::ABL1"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los inhibidores son teratogénicos durante la organogénesis. Se suspenden al confirmar el embarazo y se vigila cada 6 a 8 semanas.",
+ "pearl": "Si hay que controlar los recuentos, se puede usar interferón. El dasatinib se evita en todo el embarazo.",
+ "trap": "Mantener el fármaco por miedo a perder la respuesta.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Embarazo",
+   "texto": "Discontinue the TKI at confirmation of pregnancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone al embrión durante la organogénesis.",
+  "No: se debe evitar durante todo el embarazo.",
+  "No: es teratogénica en animales y no hay recuentos por controlar.",
+  "Correcta: protege al embrión y permite detectar una recaída."
+ ]
+},
+{
+ "id": "mi-c824",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome mielodisplásico: citopenia y macrocitosis",
+ "difficulty": "residencia",
+ "src": "ajh_smd26",
+ "vignette": "Hombre de 74 años con anemia macrocítica, neutropenia y trombocitopenia leve de 6 meses. Vitamina B12, folato y pruebas de tiroides normales. No bebe alcohol. El frotis muestra <span class='hy'>neutrófilos hiposegmentados</span>. ¿Qué estudio confirma el diagnóstico?",
+ "options": [
+  "Aspirado y biopsia de médula ósea",
+  "Electroforesis de hemoglobina",
+  "Prueba de antiglobulina directa",
+  "Medición de eritropoyetina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El síndrome mielodisplásico se confirma al demostrar displasia en la médula. El aspirado muestra la morfología y los blastos; la biopsia, la celularidad.",
+ "pearl": "También se pide cariotipo, que define el pronóstico y puede cambiar el tratamiento.",
+ "trap": "Seguir dando vitaminas a pesar de niveles normales.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Diagnóstico",
+   "texto": "Diagnosis is confirmed by performing a bone marrow aspiration and biopsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: demuestra la displasia y cuenta los blastos.",
+  "No: estudia hemoglobinopatías, que no dan pancitopenia.",
+  "No: estudia hemólisis autoinmune.",
+  "No: ayuda a escoger el tratamiento, no a diagnosticar."
+ ]
+},
+{
+ "id": "mi-c825",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome mielodisplásico: deleción 5q",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Mujer de 70 años con síndrome mielodisplásico de bajo riesgo y necesidad de transfusiones. Plaquetas 310.000/mm³, blastos 2% y <span class='hy'>deleción aislada de 5q</span>. ¿Qué tratamiento eliges?",
+ "options": [
+  "Azacitidina",
+  "Lenalidomida",
+  "Trasplante alogénico",
+  "Eltrombopag"
+ ],
+ "correct": 1,
+ "whyCorrect": "La lenalidomida logra independencia transfusional en cerca de dos tercios de los pacientes con deleción 5q.",
+ "pearl": "Se recomienda conocer el estado de TP53 antes de empezar, porque anuncia menor respuesta.",
+ "trap": "Ofrecer trasplante de entrada en enfermedad de bajo riesgo.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Lenalidomida",
+   "texto": "good platelets, and del5q makes it the standard of care for this subset of patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa sobre todo en alto riesgo o como línea posterior.",
+  "Correcta: es el tratamiento estándar en este subgrupo.",
+  "No: su mortalidad temprana supera el beneficio en bajo riesgo.",
+  "No: las plaquetas son normales."
+ ]
+},
+{
+ "id": "mi-c826",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome mielodisplásico: alto riesgo sin trasplante",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Hombre de 77 años con síndrome mielodisplásico, <span class='hy'>blastos de 14%</span> y cariotipo complejo. No es candidato a trasplante. ¿Qué tratamiento ha mejorado la supervivencia en un ensayo aleatorizado?",
+ "options": [
+  "Decitabina",
+  "Eritropoyetina",
+  "Azacitidina",
+  "Luspatercept"
+ ],
+ "correct": 2,
+ "whyCorrect": "La azacitidina aumentó la mediana de supervivencia de 15 a 24,5 meses en enfermedad de alto riesgo.",
+ "pearl": "El trasplante alogénico es la única opción curativa cuando el paciente es candidato.",
+ "trap": "Pensar que los dos hipometilantes tienen la misma evidencia en supervivencia.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Azanucleósidos",
+   "texto": "only 5‐azacitidine has been associated with improvement of survival in a randomized trial"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: responde de forma parecida, pero no mostró mejor supervivencia.",
+  "No: trata la anemia en bajo riesgo.",
+  "Correcta: es el estándar en alto riesgo.",
+  "No: trata la anemia en bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c827",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome mielodisplásico: mutación sin displasia",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Mujer de 68 años con anemia persistente de 10,2 g/dl sin causa. La médula <span class='hy'>no muestra displasia</span>, y se halla una mutación de TET2 con frecuencia alélica de 18%. ¿Cómo se llama esta condición?",
+ "options": [
+  "Hematopoyesis clonal de potencial indeterminado",
+  "Citopenia clonal de significado indeterminado",
+  "Síndrome mielodisplásico de bajo riesgo",
+  "Citopenia idiopática de significado indeterminado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Citopenia más mutación somática, sin criterios de mielodisplasia, define la citopenia clonal de significado indeterminado.",
+ "pearl": "No se trata, pero se vigila: puede progresar a neoplasia mieloide según el patrón de mutaciones.",
+ "trap": "Diagnosticar mielodisplasia solo por encontrar una mutación.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, ICUS, CHIP y CCUS",
+   "texto": "The presence of a somatic mutation in the context of cytopenias with no diagnostic criteria for MDS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en esa condición no hay citopenia.",
+  "Correcta: hay citopenia, mutación y ninguna displasia.",
+  "No: requiere displasia o una alteración que la defina.",
+  "No: en esa condición no hay clonalidad."
+ ]
+},
+{
+ "id": "mi-c828",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: antes de anticonceptivos",
+ "difficulty": "residencia",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 22 años que quiere iniciar un anticonceptivo oral combinado. No fuma, su PA es normal y <span class='hy'>no tiene antecedentes personales ni familiares de trombosis</span>. Pide un examen para saber si puede formar coágulos. ¿Qué haces?",
+ "options": [
+  "Pedir factor V Leiden",
+  "Pedir proteína C y proteína S",
+  "Pedir el panel completo de trombofilia",
+  "No pedir estudio de trombofilia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Hay recomendación fuerte contra el estudio de trombofilia en la población general antes de iniciar anticonceptivos combinados.",
+ "pearl": "Lo que más orienta es la historia personal y familiar de trombosis.",
+ "trap": "Pedir el panel por tranquilidad y negar un método seguro por un hallazgo sin relevancia.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "a strong recommendation against testing the general population before starting combined oral contraceptives"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda sin antecedentes.",
+  "No: no se recomienda sin antecedentes.",
+  "No: no cambia la decisión y puede causar daño.",
+  "Correcta: basta una buena historia clínica."
+ ]
+},
+{
+ "id": "mi-c829",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: familia con déficit de antitrombina",
+ "difficulty": "avanzada",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre y su hermana tienen <span class='hy'>déficit de antitrombina</span> confirmado. Ella no ha tenido trombosis. ¿Qué le propones?",
+ "options": [
+  "Estudiar el déficit familiar antes de decidir",
+  "Iniciar el anticonceptivo combinado con aspirina",
+  "Iniciar el combinado con dosis baja de estrógeno",
+  "Dar anticoagulación indefinida desde ahora"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, el estudio ayuda a decidir si debe evitar los estrógenos.",
+ "pearl": "Mientras tanto se puede ofrecer un método sin estrógeno.",
+ "trap": "Aplicar aquí la regla de no estudiar a la población general.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el resultado cambia el método que se le ofrece.",
+  "No: la aspirina no corrige este riesgo.",
+  "No: el estrógeno en dosis baja también aumenta el riesgo.",
+  "No: no ha tenido trombosis."
+ ]
+},
+{
+ "id": "mi-c830",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: trombosis tras un factor hormonal",
+ "difficulty": "avanzada",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 34 años con trombosis venosa profunda mientras usaba <span class='hy'>anticonceptivo oral combinado</span>. Ya lo suspendió y completó 3 meses de anticoagulación. ¿Qué sugiere la guía para decidir si continúa?",
+ "options": [
+  "Suspender sin más estudio",
+  "Continuar por un año fijo",
+  "Estudiar trombofilia",
+  "Repetir el dímero D cada mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la trombosis asociada a un factor hormonal se sugiere el estudio de trombofilia, porque puede definir la duración de la anticoagulación.",
+ "pearl": "Es una recomendación condicional, con certeza muy baja. Se comparte la decisión con la paciente.",
+ "trap": "Creer que nunca se estudia la trombofilia después de una trombosis.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "patients with VTE associated with nonsurgical major transient or hormonal risk factors"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se perdería a quienes se benefician de continuar.",
+  "No: un plazo fijo no responde a su riesgo.",
+  "Correcta: el resultado orienta la duración.",
+  "No: no es la estrategia sugerida en este escenario."
+ ]
 }
 ],
   "fichas": [
