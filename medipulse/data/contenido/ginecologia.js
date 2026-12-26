@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-26",
   "casos": [
     {
       "id": 4,
@@ -2768,6 +2768,99 @@ MP_CONTENIDO.agregar({
         "No: 22 días no es menor de 21.",
         "No: 33 días está dentro del rango.",
         "Correcta: 38 días supera el límite de 35."
+      ]
+    },
+    {
+      "id": "gin-c79",
+      "topic": "Ginecología · Enfermedad pélvica inflamatoria: inicio del tratamiento",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Mujer de 22 años, sexualmente activa, con dolor en hemiabdomen inferior de 3 días. Afebril. Tiene <span class='hy'>dolor a la movilización del cuello uterino</span>, sin masas anexiales. Prueba de embarazo negativa y no se halla otra causa. Las pruebas de gonococo y clamidia tardan 3 días. ¿Cuál es la conducta?",
+      "options": [
+        "Iniciar antibiótico empírico para infección pélvica hoy",
+        "Esperar las pruebas de gonococo y clamidia para tratar",
+        "Pedir ecografía transvaginal y tratar si muestra cambios",
+        "Programar laparoscopia para confirmar salpingitis"
+      ],
+      "correct": 0,
+      "whyCorrect": "En una mujer joven sexualmente activa con dolor pélvico y sin otra causa, basta uno de los tres criterios mínimos (movilización cervical, útero o anexos dolorosos) para tratar de inmediato.",
+      "pearl": "Umbral bajo: un solo criterio mínimo basta para tratar la enfermedad pélvica inflamatoria.",
+      "trap": "Esperar fiebre, ecografía o resultados microbiológicos: el retraso aumenta las secuelas.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Pelvic Inflammatory Disease, Diagnostic Considerations",
+          "texto": "Presumptive treatment for PID should be initiated for sexually active young women and other women at risk for STIs if they are experiencing pelvic or lower abdominal pain, if no cause for the illness other than PID can be identified, and if one or more of the following three minimum clinical criteria are present on pelvic examination: cervical motion tenderness, uterine tenderness, or adnexal tenderness."
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "conducta",
+      "porOpcion": [
+        "Correcta: tratamiento presuntivo con un criterio mínimo.",
+        "No: las pruebas se toman, pero el tratamiento no espera el resultado.",
+        "No: una ecografía normal no descarta la enfermedad.",
+        "No: es invasiva y no detecta endometritis."
+      ]
+    },
+    {
+      "id": "gin-c80",
+      "topic": "Ginecología · Enfermedad pélvica inflamatoria: esquema ambulatorio",
+      "difficulty": "residencia",
+      "src": "cdc_its21",
+      "vignette": "Mujer de 27 años con enfermedad pélvica inflamatoria <span class='hy'>leve a moderada</span>, sin embarazo, absceso ni alergias. Tolera la vía oral y puede volver a control. ¿Cuál es el esquema de elección?",
+      "options": [
+        "Ceftriaxona 500 mg IM única más doxiciclina por 14 días",
+        "Ceftriaxona 500 mg IM única, doxiciclina y metronidazol 14 días",
+        "Ceftriaxona 500 mg IM única, azitromicina y metronidazol",
+        "Levofloxacino 500 mg al día y metronidazol por 14 días"
+      ],
+      "correct": 1,
+      "whyCorrect": "El esquema ambulatorio recomendado es ceftriaxona 500 mg IM en dosis única, doxiciclina 100 mg cada 12 horas por 14 días y metronidazol 500 mg cada 12 horas por 14 días.",
+      "pearl": "El metronidazol hace parte del esquema de base: cubre anaerobios y vaginosis.",
+      "trap": "Dejar solo ceftriaxona y doxiciclina, o usar quinolona de entrada pese a la resistencia del gonococo.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Pelvic Inflammatory Disease, Recommended Intramuscular or Oral Regimens",
+          "texto": "Ceftriaxone 500 mg IM in a single dose*\nPLUS\nDoxycycline 100 mg orally 2 times/day for 14 days\nWITH\nMetronidazole 500 mg orally 2 times/day for 14 days"
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "conducta",
+      "porOpcion": [
+        "No: falta la cobertura de anaerobios con metronidazol.",
+        "Correcta: es el esquema intramuscular u oral recomendado.",
+        "No: la azitromicina no reemplaza a la doxiciclina en el esquema recomendado.",
+        "No: la quinolona queda para alergia a cefalosporinas con bajo riesgo de gonorrea."
+      ]
+    },
+    {
+      "id": "gin-c81",
+      "topic": "Ginecología · Enfermedad pélvica inflamatoria: manejo de contactos",
+      "difficulty": "dificil",
+      "src": "cdc_its21",
+      "vignette": "Mujer con enfermedad pélvica inflamatoria aguda y pruebas de gonococo y clamidia <span class='hy'>negativas</span>. Se va a notificar a sus parejas. ¿Las parejas de qué periodo previo al inicio de los síntomas deben evaluarse y recibir tratamiento presuntivo?",
+      "options": [
+        "Últimos 30 días",
+        "Últimos 60 días",
+        "Últimos 90 días",
+        "Últimos 180 días"
+      ],
+      "correct": 1,
+      "whyCorrect": "Se evalúan y tratan de forma presuntiva para gonococo y clamidia los contactos de los 60 días previos al inicio de síntomas, sin importar el germen aislado.",
+      "pearl": "En enfermedad pélvica inflamatoria los contactos se tratan aunque las pruebas de la paciente sean negativas.",
+      "trap": "Creer que unas pruebas negativas eximen a la pareja, o usar la ventana de 90 días de la sífilis primaria.",
+      "cita": [
+        {
+          "donde": "STI Treatment Guidelines, Pelvic Inflammatory Disease, Management of Sex Partners",
+          "texto": "Persons who have had sexual contact with a partner with PID during the 60 days preceding symptom onset should be evaluated, tested, and presumptively treated for chlamydia and gonorrhea, regardless of the PID etiology or pathogens isolated."
+        }
+      ],
+      "verificado": "2026-12-26",
+      "tipo": "datos",
+      "porOpcion": [
+        "No: la ventana es más amplia.",
+        "Correcta: 60 días.",
+        "No: 90 días se usa en otras infecciones, como la sífilis primaria.",
+        "No: excede la ventana definida."
       ]
     }
   ],
