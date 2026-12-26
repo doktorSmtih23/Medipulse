@@ -4,6 +4,11 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jamaonc_lla25", t:"Management of Adult Acute Lymphoblastic Leukemia: A Review", r:"JAMA Oncology, 2025", y:2025, k:"review", u:"https://doi.org/10.1001/jamaoncol.2025.0613"},
+  {id:"ecmm_cripto24", t:"Global guideline for the diagnosis and management of cryptococcosis (ECMM, ISHAM, ASM)", r:"The Lancet Infectious Diseases, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1016/S1473-3099(23)00731-4"},
+  {id:"apasl_hemo23", t:"Clinical practice guidelines on hemochromatosis: Asian Pacific Association for the Study of the Liver", r:"Hepatology International, 2023", y:2023, k:"guideline", u:"https://doi.org/10.1007/s12072-023-10510-3"},
+  {id:"sld_wilson25", t:"Wilson Disease: Novel Diagnostic and Therapeutic Approaches", r:"Seminars in Liver Disease, 2025", y:2025, k:"review", u:"https://doi.org/10.1055/a-2460-8999"},
+  {id:"ame_hpt24", t:"Italian Guidelines for the Management of Sporadic Primary Hyperparathyroidism", r:"Endocrine, Metabolic & Immune Disorders - Drug Targets, 2024", y:2024, k:"guideline", u:"https://doi.org/10.2174/0118715303260423231122111705"},
   {id:"ash_trombof23", t:"American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing", r:"Blood Advances, 2023", y:2023, k:"guideline", u:"https://doi.org/10.1182/bloodadvances.2023010177"},
   {id:"ajh_smd26", t:"Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management", r:"American Journal of Hematology, 2026", y:2026, k:"review", u:"https://doi.org/10.1002/ajh.70405"},
   {id:"eln_lmc25", t:"2025 European LeukemiaNet recommendations for the management of chronic myeloid leukemia", r:"Leukemia, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1038/s41375-025-02664-w"},

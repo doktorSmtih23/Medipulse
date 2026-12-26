@@ -27362,6 +27362,657 @@ MP_CONTENIDO.agregar({
   "Correcta: el resultado orienta la duración.",
   "No: no es la estrategia sugerida en este escenario."
  ]
+},
+{
+ "id": "mi-c831",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: calcio alto con PTH alta",
+ "difficulty": "residencia",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 62 años sin síntomas. En dos controles separados por 3 semanas tiene calcio corregido de 11,2 mg/dl y <span class='hy'>PTH de 118 pg/ml (alta)</span>. Fósforo bajo, vitamina D normal y calcio urinario alto. No toma medicamentos. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Hipercalcemia hipocalciúrica familiar",
+  "Hiperparatiroidismo secundario",
+  "Hiperparatiroidismo primario",
+  "Hipercalcemia por malignidad"
+ ],
+ "correct": 2,
+ "whyCorrect": "Calcio alto con PTH inapropiadamente alta en dos mediciones define el hiperparatiroidismo primario. En 85% se debe a un adenoma único.",
+ "pearl": "Las dos mediciones se separan al menos dos semanas. Se corrige el calcio por la albúmina.",
+ "trap": "Pedir primero imágenes: localizan la glándula, pero no hacen el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.3 Diagnóstico",
+   "texto": "association of hypercalcemia with inappropriately high levels of PTH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el calcio en orina sería bajo.",
+  "No: el calcio sería normal o bajo.",
+  "Correcta: PTH alta con hipercalcemia y fósforo bajo.",
+  "No: la PTH estaría suprimida."
+ ]
+},
+{
+ "id": "mi-c832",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: relación de aclaramientos",
+ "difficulty": "avanzada",
+ "src": "ame_hpt24",
+ "vignette": "Hombre de 34 años sin síntomas, con calcio de 10,9 mg/dl y PTH en el límite alto. Su padre fue operado de paratiroides y <span class='hy'>siguió con el calcio alto</span>. La relación de aclaramiento calcio/creatinina es 0,006. ¿Qué haces?",
+ "options": [
+  "Solicitar gammagrafía con sestamibi",
+  "Programar una paratiroidectomía con exploración bilateral",
+  "Iniciar cinacalcet y repetir la PTH",
+  "Solicitar estudio genético del receptor de calcio"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una relación menor de 0,01 sugiere hipercalcemia hipocalciúrica familiar. Se confirma con genética y evita una cirugía inútil.",
+ "pearl": "Es una mutación inactivante del receptor sensor de calcio.",
+ "trap": "Operar por calcio y PTH altos sin medir el calcio urinario.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.3 Diagnóstico",
+   "texto": "A ClCa/ClCr below 0.01 should prompt a genetic analysis for FHH confirmation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no resuelve la causa.",
+  "No: la cirugía no corrige esta condición.",
+  "No: retrasa el diagnóstico.",
+  "Correcta: confirma la sospecha y evita la cirugía."
+ ]
+},
+{
+ "id": "mi-c833",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: indicación quirúrgica",
+ "difficulty": "dificil",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 58 años con hiperparatiroidismo primario asintomático. Calcio 10,8 mg/dl (límite superior 10,3), TFG 78 ml/min y sin cálculos en la ecografía. La densitometría muestra <span class='hy'>T de −2,8 en radio</span>. ¿Qué recomiendas?",
+ "options": [
+  "Paratiroidectomía",
+  "Cinacalcet",
+  "Alendronato y vigilancia",
+  "Calcio y densitometría anuales"
+ ],
+ "correct": 0,
+ "whyCorrect": "La osteoporosis por densitometría es indicación de cirugía, aunque no haya síntomas. La paratiroidectomía es el único tratamiento curativo.",
+ "pearl": "Otros criterios: calcio más de 1 mg/dl sobre el límite, calciuria mayor de 4 mg/kg/día, TFG menor de 60, cálculos o edad de 50 años o menos.",
+ "trap": "Vigilar porque el calcio está poco elevado.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, Recomendación 1",
+   "texto": "Osteoporosis disclosed by DXA examination (either at the lumbar spine, femur, or ultra-distal radius level)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple un criterio quirúrgico.",
+  "No: baja el calcio, pero no mejora el hueso.",
+  "No: es la alternativa si no se opera.",
+  "No: se reserva para quien no cumple criterios."
+ ]
+},
+{
+ "id": "mi-c834",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: imagen que no localiza",
+ "difficulty": "avanzada",
+ "src": "ame_hpt24",
+ "vignette": "Hombre de 47 años con hiperparatiroidismo primario confirmado y <span class='hy'>cálculos renales a repetición</span>. La ecografía de cuello y la gammagrafía no muestran ninguna lesión. ¿Qué haces?",
+ "options": [
+  "Descartar el diagnóstico y vigilar con calcio anual",
+  "Remitir a un cirujano experto en paratiroides",
+  "Puncionar las glándulas con aguja fina",
+  "Tratar con tiazida de por vida"
+ ],
+ "correct": 1,
+ "whyCorrect": "No localizar la glándula no contraindica la cirugía. Estos casos deben operarse en un centro con experiencia.",
+ "pearl": "La PTH intraoperatoria ayuda a confirmar que la resección fue completa.",
+ "trap": "Usar la imagen para confirmar o negar el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, Indicaciones de buena práctica",
+   "texto": "Failure of disease localization does not contraindicate surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diagnóstico es bioquímico.",
+  "Correcta: tiene indicación y localización negativa.",
+  "No: la punción no es un procedimiento de rutina.",
+  "No: puede aumentar el calcio y no cura."
+ ]
+},
+{
+ "id": "mi-c835",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: calcio bajo después de la cirugía",
+ "difficulty": "dificil",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 66 años operada de un adenoma paratiroideo. Tenía fosfatasa alcalina alta y déficit de vitamina D no corregido. Al segundo día presenta parestesias, <span class='hy'>calcio 7,1 mg/dl y fósforo bajo</span>, con PTH alta. ¿Qué ocurre?",
+ "options": [
+  "Hipoparatiroidismo permanente",
+  "Hiperparatiroidismo persistente",
+  "Hipomagnesemia aislada",
+  "Síndrome de hueso hambriento"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al caer la PTH, el hueso capta calcio y fósforo con avidez. El déficit de vitamina D es un factor de riesgo independiente.",
+ "pearl": "Se previene al corregir la vitamina D antes de operar.",
+ "trap": "Llamarlo hipoparatiroidismo sin mirar el fósforo.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.4 Tratamiento",
+   "texto": "vitamin D deficiency is an independent risk factor for the occurrence of hungry bone syndrome after surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el fósforo estaría alto y la PTH baja.",
+  "No: el calcio seguiría alto.",
+  "No: no explica el fósforo bajo con PTH alta.",
+  "Correcta: calcio y fósforo bajos con PTH alta."
+ ]
+},
+{
+ "id": "mi-c836",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Enfermedad de Wilson: hepatopatía y temblor en un joven",
+ "difficulty": "residencia",
+ "src": "sld_wilson25",
+ "vignette": "Hombre de 19 años con temblor, disartria y bajo rendimiento académico. AST y ALT elevadas, <span class='hy'>ceruloplasmina de 7 mg/dl</span> y anillos de Kayser-Fleischer. ¿Qué hallazgo adicional esperas?",
+ "options": [
+  "Ferritina muy elevada",
+  "Cobre urinario de 24 horas elevado",
+  "Anticuerpos antimúsculo liso positivos",
+  "Alfa-1 antitripsina baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad de Wilson el cobre se acumula en hígado, cerebro y córnea, y su excreción urinaria aumenta.",
+ "pearl": "Un puntaje de Leipzig de 4 o más establece el diagnóstico.",
+ "trap": "Atribuir el temblor a ansiedad sin pedir pruebas hepáticas.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Puntaje de Leipzig",
+   "texto": "When the Leipzig score is equal to or higher than 4 points, a diagnosis of WD is established"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a hemocromatosis.",
+  "Correcta: refleja el exceso de cobre no unido a ceruloplasmina.",
+  "No: orienta a hepatitis autoinmune.",
+  "No: no explica los anillos corneales."
+ ]
+},
+{
+ "id": "mi-c837",
+ "tipo": "conducta",
+ "topic": "Hepatología · Enfermedad de Wilson: tratamiento con compromiso orgánico",
+ "difficulty": "dificil",
+ "src": "sld_wilson25",
+ "vignette": "Mujer de 23 años con enfermedad de Wilson recién confirmada. Tiene <span class='hy'>transaminasas elevadas y fibrosis hepática</span>, sin falla hepática. ¿Qué tratamiento inicias?",
+ "options": [
+  "Acetato de zinc",
+  "Dieta baja en cobre sola",
+  "Penicilamina",
+  "Trasplante hepático"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con cualquier grado de compromiso orgánico, la primera línea es un quelante: penicilamina o trientina.",
+ "pearl": "El tratamiento es diario, preferiblemente en ayunas y de por vida.",
+ "trap": "Empezar con zinc en un paciente con daño hepático.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Tratamiento",
+   "texto": "first-line therapy should be DPA or TRI for patients presenting with any degree of organ involvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se considera en pacientes asintomáticos detectados por tamizaje.",
+  "No: no basta para tratar el exceso de cobre.",
+  "Correcta: quelante de primera línea.",
+  "No: se reserva para falla hepática o enfermedad descompensada."
+ ]
+},
+{
+ "id": "mi-c838",
+ "tipo": "conducta",
+ "topic": "Hepatología · Enfermedad de Wilson: hermano sin síntomas",
+ "difficulty": "avanzada",
+ "src": "sld_wilson25",
+ "vignette": "Niño de 11 años, asintomático. Su hermana tiene enfermedad de Wilson con <span class='hy'>dos variantes patogénicas de ATP7B identificadas</span>. Sus transaminasas son normales. ¿Qué haces?",
+ "options": [
+  "Buscar en él las variantes de su hermana",
+  "Repetir las transaminasas cada año",
+  "Iniciar penicilamina de manera preventiva",
+  "Pedir una biopsia hepática"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando se diagnostica un caso se tamiza a toda la familia. La genética se dirige a las variantes ya conocidas.",
+ "pearl": "Si resulta afectado y sigue sin síntomas, se puede considerar el zinc.",
+ "trap": "Esperar a que aparezcan síntomas en un hermano con 25% de riesgo.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Abordaje clásico",
+   "texto": "universal screening of a patient’s relatives whenever a case is diagnosed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la forma más directa de definir su estado.",
+  "No: unas transaminasas normales no excluyen la enfermedad.",
+  "No: primero hay que confirmar que está afectado.",
+  "No: es invasiva y la genética lo resuelve."
+ ]
+},
+{
+ "id": "mi-c839",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Enfermedad de Wilson: anemia y falla hepática",
+ "difficulty": "avanzada",
+ "src": "sld_wilson25",
+ "vignette": "Mujer de 17 años con ictericia y encefalopatía de una semana. Hemoglobina 7,4 g/dl con <span class='hy'>hemólisis y Coombs directo negativo</span>. Fosfatasa alcalina baja. No toma medicamentos. ¿Cuál es la causa más probable?",
+ "options": [
+  "Hepatitis autoinmune fulminante",
+  "Enfermedad de Wilson",
+  "Intoxicación por acetaminofén",
+  "Síndrome de Budd-Chiari"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falla hepática aguda con anemia hemolítica Coombs negativa en una persona joven orienta a enfermedad de Wilson.",
+ "pearl": "Tiene mal pronóstico sin trasplante, así que se remite de inmediato.",
+ "trap": "Buscar solo causas virales y tóxicas en una adolescente con hemólisis.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Tabla 1",
+   "texto": "Coombs negative, usually in acute presentations only"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hemólisis, si existe, suele ser Coombs positiva.",
+  "Correcta: la hemólisis Coombs negativa es la clave.",
+  "No: no hay exposición y no produce hemólisis.",
+  "No: cursa con ascitis y dolor, sin hemólisis."
+ ]
+},
+{
+ "id": "mi-c840",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: primeras pruebas",
+ "difficulty": "residencia",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 48 años con fatiga, dolor en la segunda y tercera <span class='hy'>articulaciones metacarpofalángicas</span> y diabetes reciente. Sospechas hemocromatosis. ¿Con qué pruebas inicias?",
+ "options": [
+  "Ferritina y saturación de transferrina",
+  "Estudio genético de HFE",
+  "Resonancia hepática para hierro",
+  "Biopsia hepática con tinción de azul de Prusia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se empieza con ferritina y saturación de transferrina. Si las dos están altas, sigue la genética.",
+ "pearl": "La artropatía típica afecta las metacarpofalángicas y puede continuar a pesar de las flebotomías.",
+ "trap": "Pedir la genética antes de demostrar la sobrecarga.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Recomendación",
+   "texto": "The best initial tests are serum ferritin and transferrin saturation followed by genetic testing if both are elevated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: son las pruebas iniciales.",
+  "No: es el paso siguiente si las dos están altas.",
+  "No: mide la carga de hierro después.",
+  "No: hoy se usa poco para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c841",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: ferritina mayor de 1000",
+ "difficulty": "avanzada",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 55 años, homocigoto C282Y, con <span class='hy'>ferritina de 1.850 µg/l</span>. El examen físico y la ecografía son normales. Vas a iniciar flebotomías. ¿Qué más debes hacer ahora?",
+ "options": [
+  "Medir la alfafetoproteína cada mes",
+  "Suspender las carnes rojas",
+  "Evaluar el grado de fibrosis hepática",
+  "Iniciar deferasirox junto con las flebotomías"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una ferritina mayor de 1000 µg/l indica riesgo alto de cirrosis. Obliga a definir la fibrosis y a iniciar el tratamiento.",
+ "pearl": "Si hay cirrosis, sigue ecografía cada 6 meses para detectar cáncer de hígado.",
+ "trap": "Tranquilizarse por una ecografía normal.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Tratamiento",
+   "texto": "at a high risk of hepatic cirrhosis and require investigation to determine the extent of hepatic fibrosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tamizaje se hace si hay cirrosis y es semestral.",
+  "No: no hace falta restringir el hierro de la dieta.",
+  "Correcta: cambia el pronóstico y el seguimiento.",
+  "No: el quelante es una alternativa, no un complemento de rutina."
+ ]
+},
+{
+ "id": "mi-c842",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: seguimiento durante las flebotomías",
+ "difficulty": "dificil",
+ "src": "apasl_hemo23",
+ "vignette": "Mujer de 60 años con hemocromatosis en flebotomías semanales. Hoy tiene <span class='hy'>hemoglobina de 12,9 g/dl</span> y ferritina de 700 µg/l. ¿Con qué frecuencia controlas estas pruebas en la fase de inducción?",
+ "options": [
+  "Hemoglobina cada mes y ferritina cada año",
+  "Hemoglobina y ferritina cada seis meses",
+  "Hemoglobina cada cuatro sesiones y ferritina en cada una",
+  "Hemoglobina en cada sesión y ferritina cada cuatro"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hemoglobina se mide en cada flebotomía. La ferritina se mide cada cuatro y, al llegar a 200 µg/l, en cada una.",
+ "pearl": "En mantenimiento la ferritina se controla dos o tres veces al año.",
+ "trap": "Seguir extrayendo sangre sin revisar la hemoglobina.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Seguimiento",
+   "texto": "Measurement of hemoglobin at each phlebotomy is recommended, whereas serum ferritin can be measured at every fourth phlebotomy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la anemia pasaría inadvertida.",
+  "No: es muy espaciado para sesiones semanales.",
+  "No: invierte el orden recomendado.",
+  "Correcta: detecta anemia y sigue la carga de hierro."
+ ]
+},
+{
+ "id": "mi-c843",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: mala tolerancia a la flebotomía",
+ "difficulty": "avanzada",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 63 años con hemocromatosis y <span class='hy'>cardiomiopatía</span>. Las flebotomías le producen hipotensión sintomática a pesar de reducir el volumen. ¿Qué alternativa eliges?",
+ "options": [
+  "Suspender el tratamiento y vigilar",
+  "Eritrocitaféresis",
+  "Omeprazol a largo plazo",
+  "Dieta sin hierro"
+ ],
+ "correct": 1,
+ "whyCorrect": "La eritrocitaféresis retira glóbulos rojos y devuelve el plasma. Causa menos hipovolemia y necesita menos sesiones.",
+ "pearl": "También se considera si hay hipoproteinemia o trombocitopenia. La quelación es otra alternativa.",
+ "trap": "Abandonar la depleción en un paciente con daño cardíaco.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Pregunta 10",
+   "texto": "should be considered for individuals who have problems with symptoms from hypovolemia from phlebotomy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hierro seguirá dañando el corazón.",
+  "Correcta: tolera mejor el cambio de volumen.",
+  "No: no reemplaza la extracción de hierro.",
+  "No: la restricción dietaria no elimina el exceso."
+ ]
+},
+{
+ "id": "mi-c844",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: inducción con recursos limitados",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Hombre de 33 años con VIH y meningitis criptocócica confirmada. El hospital tiene poca capacidad de vigilar función renal y electrolitos, pero dispone de los tres antifúngicos. ¿Qué inducción respalda un ensayo aleatorizado <span class='hy'>en este escenario</span>?",
+ "options": [
+  "Fluconazol 1200 mg al día como único fármaco",
+  "Anfotericina liposomal en dosis única, flucitosina y fluconazol",
+  "Anfotericina desoxicolato por 2 semanas sin otro fármaco",
+  "Itraconazol más flucitosina durante 2 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una dosis única de 10 mg/kg de anfotericina liposomal con 14 días de flucitosina y fluconazol no fue inferior y se toleró mejor.",
+ "pearl": "Donde hay más recursos se prefiere anfotericina liposomal diaria con flucitosina por 2 semanas.",
+ "trap": "Usar fluconazol solo: su mortalidad a 10 semanas supera el 50%.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Meningitis en VIH",
+   "texto": "a single initial 10 mg/kg dose of liposomal amphotericin B (L-Amb), with an oral backbone of fluconazole 1200 mg daily plus 5-flucytosine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a mortalidad muy alta.",
+  "Correcta: es el esquema del ensayo AMBITION.",
+  "No: sin flucitosina hay menor supervivencia.",
+  "No: no es un esquema de inducción validado."
+ ]
+},
+{
+ "id": "mi-c845",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: cuándo iniciar antirretrovirales",
+ "difficulty": "dificil",
+ "src": "ecmm_cripto24",
+ "vignette": "Mujer de 38 años con VIH sin tratamiento y CD4 de 22 células/mm³. Lleva 5 días de inducción por <span class='hy'>meningitis criptocócica</span>. ¿Cuándo inicias los antirretrovirales?",
+ "options": [
+  "Hoy mismo",
+  "Al completar 1 semana",
+  "Entre 4 y 6 semanas",
+  "Después de 6 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Iniciar en las primeras 2 semanas aumenta la muerte y el síndrome inflamatorio de reconstitución inmune. El rango habitual es de 4 a 6 semanas.",
+ "pearl": "Conviene que el cultivo del líquido cefalorraquídeo sea negativo antes de empezar.",
+ "trap": "Aplicar aquí el inicio rápido que se usa en otros pacientes con VIH.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Inicio de antirretrovirales",
+   "texto": "delaying ART initiation for 4–6 weeks reduces the incidence of C-IRIS and death"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el inicio inmediato no se recomienda.",
+  "No: sigue siendo muy temprano.",
+  "Correcta: reduce la muerte y la reconstitución inmune.",
+  "No: prolonga la inmunosupresión sin necesidad."
+ ]
+},
+{
+ "id": "mi-c846",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: antígeno positivo sin síntomas",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Hombre de 41 años con VIH y CD4 de 60 células/mm³, asintomático. El <span class='hy'>antígeno de criptococo en sangre es positivo</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Punción lumbar",
+  "Fluconazol 200 mg al día y control",
+  "Iniciar antirretrovirales el mismo día",
+  "Repetir el antígeno en 1 mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de tratarlo como antigenemia asintomática hay que excluir meningitis con una punción lumbar.",
+ "pearl": "Si se excluye, se usa fluconazol en dosis altas y los antirretrovirales pueden empezar a las 2 semanas.",
+ "trap": "Confiar en la ausencia de cefalea para descartar meningitis.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Tamizaje",
+   "texto": "without clinical cryptococcosis after thorough investigation (including at least a LP)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: define si hay compromiso del sistema nervioso.",
+  "No: es dosis de mantenimiento y no se ha excluido meningitis.",
+  "No: puede ser peligroso si hay meningitis.",
+  "No: retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c847",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: meningitis en el embarazo",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Mujer de 27 años con VIH, embarazo de <span class='hy'>9 semanas</span> y meningitis criptocócica. ¿Qué antifúngico es la base del tratamiento en este momento?",
+ "options": [
+  "Fluconazol",
+  "Flucitosina",
+  "Voriconazol",
+  "Anfotericina B"
+ ],
+ "correct": 3,
+ "whyCorrect": "La anfotericina B es relativamente segura en el embarazo. El fluconazol y la flucitosina se evitan, sobre todo en el primer trimestre.",
+ "pearl": "En el segundo y tercer trimestre su uso se decide caso a caso.",
+ "trap": "Aplicar el esquema habitual con fluconazol en el primer trimestre.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Embarazo",
+   "texto": "Avoid use of 5-flucytosine and fluconazole in pregnancy, particularly in the first trimester"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a malformaciones.",
+  "No: interfiere con el metabolismo de ARN y ADN.",
+  "No: no hay ensayos que lo respalden en esta enfermedad.",
+  "Correcta: es la base del tratamiento."
+ ]
+},
+{
+ "id": "mi-c848",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia linfoblástica aguda: inmunofenotipo",
+ "difficulty": "dificil",
+ "src": "jamaonc_lla25",
+ "vignette": "Hombre de 28 años con fiebre, equimosis y 78% de blastos en médula ósea. Citometría: <span class='hy'>CD19 y CD22 positivos</span>, CD3 citoplasmático negativo y mieloperoxidasa negativa. ¿Qué leucemia tiene?",
+ "options": [
+  "Linfoblástica aguda de células T",
+  "Mieloide aguda",
+  "Linfoblástica aguda de células B",
+  "Linfocítica crónica"
+ ],
+ "correct": 2,
+ "whyCorrect": "CD19, CD20 y CD22 identifican el linaje B. Son también blancos de inmunoterapia.",
+ "pearl": "El linaje T se reconoce por CD3 citoplasmático, CD5 y CD7.",
+ "trap": "Definir el linaje por la morfología de los blastos.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Inmunofenotipo",
+   "texto": "Immunophenotyping distinguishes B-cell (CD19, CD20, CD22) and T-cell ALL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expresaría CD3 citoplasmático.",
+  "No: expresaría marcadores mieloides.",
+  "Correcta: blastos con marcadores B.",
+  "No: son linfocitos maduros, no blastos."
+ ]
+},
+{
+ "id": "mi-c849",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: cromosoma Filadelfia",
+ "difficulty": "dificil",
+ "src": "jamaonc_lla25",
+ "vignette": "Mujer de 52 años con leucemia linfoblástica aguda de células B. El cariotipo muestra <span class='hy'>t(9;22)</span>. ¿Qué fármaco debe formar parte del tratamiento desde el inicio?",
+ "options": [
+  "Dasatinib o ponatinib",
+  "Ácido transretinoico",
+  "Midostaurina o gilteritinib",
+  "Nelarabina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La fusión BCR::ABL1 es un blanco terapéutico. Agregar un inhibidor de tirosina cinasa aumentó de forma marcada la supervivencia.",
+ "pearl": "Hoy se combina con blinatumomab, con poca o ninguna quimioterapia intensiva.",
+ "trap": "Pensar que t(9;22) solo existe en la leucemia mieloide crónica.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Leucemia con cromosoma Filadelfia",
+   "texto": "The first was the addition of BCR::ABL1 TKIs to chemotherapy in 2000"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre la alteración causal.",
+  "No: trata la leucemia promielocítica.",
+  "No: se usa en leucemia mieloide con FLT3 mutado.",
+  "No: se usa en la leucemia de células T."
+ ]
+},
+{
+ "id": "mi-c850",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: sistema nervioso central",
+ "difficulty": "residencia",
+ "src": "jamaonc_lla25",
+ "vignette": "Hombre de 24 años con leucemia linfoblástica aguda. Está en remisión hematológica después de la inducción. Su <span class='hy'>líquido cefalorraquídeo es normal</span> y no tiene síntomas neurológicos. ¿Qué haces con el sistema nervioso central?",
+ "options": [
+  "Vigilar con resonancia cada 3 meses",
+  "Dar quimioterapia intratecal profiláctica",
+  "Irradiar cráneo y columna",
+  "Dar tratamiento intratecal solo si hay síntomas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La profilaxis intratecal forma parte del tratamiento, aunque el líquido sea normal. En adultos se usan de 8 a 12 dosis.",
+ "pearl": "Con esquemas sin quimioterapia en dosis altas se aumentó el número de dosis intratecales.",
+ "trap": "Creer que un líquido normal evita la profilaxis.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Profilaxis del sistema nervioso central",
+   "texto": "8–12 injections (in addition to systemic high dose chemotherapy) in adult ALL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no previene la recaída.",
+  "Correcta: previene la recaída en este sitio.",
+  "No: se reserva para enfermedad del sistema nervioso.",
+  "No: el compromiso suele ser silencioso."
+ ]
+},
+{
+ "id": "mi-c851",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: enfermedad residual medible",
+ "difficulty": "avanzada",
+ "src": "jamaonc_lla25",
+ "vignette": "Mujer de 35 años con leucemia linfoblástica B sin cromosoma Filadelfia. Está en remisión morfológica, pero la <span class='hy'>enfermedad residual medible es positiva</span>. ¿Qué tratamiento tiene mejor respuesta en este escenario?",
+ "options": [
+  "Repetir la misma quimioterapia",
+  "Iniciar mantenimiento oral",
+  "Observar y repetir en 6 meses",
+  "Blinatumomab"
+ ],
+ "correct": 3,
+ "whyCorrect": "La enfermedad residual predice recaída. Responde poco a más quimioterapia y bien a la inmunoterapia.",
+ "pearl": "El blinatumomab une la célula T (CD3) con el blasto (CD19).",
+ "trap": "Quedarse tranquilo con la remisión en el microscopio.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Enfermedad residual medible",
+   "texto": "It is not sensitive to more chemotherapy but responds well to immunotherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es poco sensible a más quimioterapia.",
+  "No: no elimina la enfermedad residual.",
+  "No: hay riesgo alto de recaída.",
+  "Correcta: logra negativizarla en la mayoría."
+ ]
 }
 ],
   "fichas": [
