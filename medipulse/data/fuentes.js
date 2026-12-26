@@ -4,6 +4,11 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_leish26", t:"Leishmaniasis", r:"New England Journal of Medicine, 2026;394:2026-2039", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2403309"},
+  {id:"nrdp_psoriasis25", t:"Psoriasis", r:"Nature Reviews Disease Primers, 2025;11:45", y:2025, k:"review", u:"https://doi.org/10.1038/s41572-025-00630-5"},
+  {id:"jama_celiaca26", t:"Diagnosis of Celiac Disease", r:"JAMA, 2026 (en línea, 12 ago 2026)", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.11304"},
+  {id:"nejm_gota22", t:"Gout", r:"New England Journal of Medicine, 2022;387(20):1877-1887", y:2022, k:"review", u:"https://doi.org/10.1056/NEJMcp2203385"},
+  {id:"jama_ar26", t:"Rheumatoid Arthritis in Adults: A Review", r:"JAMA, 2026 (en línea, 10 sep 2026)", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.15455"},
   {id:"ijn_mieloma25", t:"Recent Updates in the Diagnosis and Management of Kidney Diseases in Multiple Myeloma", r:"Indian Journal of Nephrology, 2025;35(1):8-20", y:2025, k:"review", u:"https://doi.org/10.25259/ijn_491_23"},
   {id:"ajh_mieloma24", t:"Multiple myeloma: 2024 update on diagnosis, risk-stratification, and management", r:"American Journal of Hematology, 2024", y:2024, k:"review", u:"https://doi.org/10.1002/ajh.27422"},
   {id:"jama_pv25", t:"Diagnosis and Treatment of Polycythemia Vera: A Review", r:"JAMA, 2025;333(2):153-160", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2024.20377"},

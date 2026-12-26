@@ -22684,6 +22684,669 @@ MP_CONTENIDO.agregar({
   "Correcta: se usa en cualquier grado de lesión renal.",
   "No: trata el hueso, no la causa del daño renal."
  ]
+},
+{
+ "id": "mi-c681",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artritis reumatoide: articulaciones que orientan",
+ "difficulty": "residencia",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 58 años con dolor de manos desde hace 2 meses y rigidez matinal de 1 hora. Tiene <span class='hy'>edema blando en muñecas y metacarpofalángicas</span> de ambas manos. Las interfalángicas distales están sanas y no hay lesiones en piel. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Osteoartrosis de manos",
+  "Artritis psoriásica",
+  "Artritis reumatoide",
+  "Gota poliarticular"
+ ],
+ "correct": 2,
+ "whyCorrect": "La artritis reumatoide es simétrica, compromete muñecas y metacarpofalángicas y respeta las interfalángicas distales.",
+ "pearl": "La rigidez matinal de más de 30 minutos aparece en cerca de 75% de los pacientes.",
+ "trap": "Confundir el aumento óseo duro de la artrosis con sinovitis.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Cuadro 1",
+   "texto": "with sparing of the distal interphalangeal joints"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: produce aumento duro y suele afectar las distales.",
+  "No: suele afectar las distales y tener lesiones en piel o uñas.",
+  "Correcta: el patrón y la rigidez son típicos.",
+  "No: suele iniciar en una articulación del pie, con ataques."
+ ]
+},
+{
+ "id": "mi-c682",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "jama_ar26",
+ "vignette": "Hombre de 60 años con artritis reumatoide <span class='hy'>recién diagnosticada</span> y actividad alta. Hígado y riñón normales, no toma alcohol. ¿Con qué inicias, además de un corticoide en dosis baja por poco tiempo?",
+ "options": [
+  "Metotrexato",
+  "Hidroxicloroquina",
+  "Adalimumab",
+  "Naproxeno solo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El metotrexato es el fármaco de primera línea. Se inicia pronto para evitar daño articular.",
+ "pearl": "Se da una vez por semana y con ácido fólico para reducir efectos adversos.",
+ "trap": "Dejar solo antiinflamatorio: alivia, pero no frena el daño.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Cuadro 1",
+   "texto": "treatment is oral methotrexate (20-25 mg/wk)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera elección sin contraindicaciones.",
+  "No: no es la primera elección en actividad alta.",
+  "No: se agrega si falla el tratamiento inicial.",
+  "No: no modifica la enfermedad."
+ ]
+},
+{
+ "id": "mi-c683",
+ "tipo": "datos",
+ "topic": "Reumatología · Artritis reumatoide: meta a los 3 meses",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 52 años que inició metotrexato por artritis reumatoide. Vuelve a control a los <span class='hy'>3 meses</span>. ¿Qué mejoría mínima de la actividad esperas para seguir con el mismo plan?",
+ "options": [
+  "20%",
+  "30%",
+  "50%",
+  "85%"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta es mejorar al menos 50% a los 3 meses y lograr remisión o baja actividad a los 6 meses.",
+ "pearl": "Si no se cumple, el tratamiento se ajusta.",
+ "trap": "Esperar un año para decidir si el tratamiento sirve.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "at least 50% improvement in disease activity by 3 months and remission or low disease activity at 6 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una mejoría insuficiente.",
+  "No: es una mejoría insuficiente.",
+  "Correcta: es el mínimo esperado a los 3 meses.",
+  "No: define una respuesta mayor, no el mínimo."
+ ]
+},
+{
+ "id": "mi-c684",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: falla del metotrexato",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Hombre de 66 años con artritis reumatoide activa tras 6 meses de metotrexato en dosis plena. <span class='hy'>Fuma y tuvo un infarto</span>. ¿Qué agregas?",
+ "options": [
+  "Tofacitinib",
+  "Un inhibidor del TNF",
+  "Prednisona indefinida",
+  "Otro antiinflamatorio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si falla el metotrexato se agrega un biológico. Los inhibidores de JAK se reservan para quien no tiene riesgo alto cardiovascular, de trombosis o de cáncer.",
+ "pearl": "El biológico funciona mejor si se mantiene el metotrexato.",
+ "trap": "Elegir un inhibidor de JAK por ser oral, sin ver el riesgo cardiovascular.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "Patients who do not achieve remission with first-line DMARDs should be prescribed biological DMARDs"
+  },
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Resumen",
+   "texto": "in patients not at high risk of thromboembolism, cardiovascular disease, or malignancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el infarto y el tabaco indican alto riesgo.",
+  "Correcta: es un biológico y se suma al metotrexato.",
+  "No: el corticoide se usa por poco tiempo.",
+  "No: no modifica la enfermedad."
+ ]
+},
+{
+ "id": "mi-c685",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artritis reumatoide: antes del biológico",
+ "difficulty": "dificil",
+ "src": "jama_ar26",
+ "vignette": "Mujer de 49 años con artritis reumatoide que va a iniciar <span class='hy'>adalimumab</span>. Está asintomática respiratoria y tiene las vacunas al día. ¿Qué estudio no puede faltar antes de la primera dosis?",
+ "options": [
+  "Prueba de tuberculosis latente",
+  "Colonoscopia con biopsias",
+  "Densitometría ósea central",
+  "Ecocardiograma transtorácico con doppler"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los inhibidores del TNF pueden reactivar la tuberculosis. Hay que buscar infección latente y tratarla antes.",
+ "pearl": "También se actualizan las vacunas antes de iniciar.",
+ "trap": "Omitir la prueba porque la persona no tiene tos.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, artritis reumatoide, Efectos adversos",
+   "texto": "can activate tuberculosis, testing for latent tuberculosis is mandatory before starting therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es obligatoria antes de iniciar.",
+  "No: no es un requisito para este fármaco.",
+  "No: puede ser útil por otras razones, pero no es requisito.",
+  "No: no es un requisito sin síntomas cardíacos."
+ ]
+},
+{
+ "id": "mi-c686",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Gota: confirmación",
+ "difficulty": "residencia",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 57 años con dolor y rubor en la <span class='hy'>primera metatarsofalángica</span> desde ayer, sin fiebre. Ácido úrico de 6,2 mg/dl. ¿Qué hallazgo confirma gota?",
+ "options": [
+  "Ácido úrico mayor de 7 mg/dl",
+  "Cristales de urato en el líquido articular",
+  "Erosión ósea en la radiografía",
+  "Mejoría del dolor a las 24 horas con colchicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los cristales de urato monosódico son la prueba de referencia. En el ataque el ácido úrico puede ser normal.",
+ "pearl": "Son cristales con birrefringencia negativa en luz polarizada.",
+ "trap": "Descartar gota por un ácido úrico normal durante el ataque.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Puntos clave",
+   "texto": "presence of monosodium urate crystals in aspirates obtained from joints, bursa, or tophi remains the reference standard"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: muchas personas con ácido úrico alto no tienen gota.",
+  "Correcta: es la prueba de referencia.",
+  "No: indica daño avanzado y suele faltar al inicio.",
+  "No: otras artritis también pueden mejorar."
+ ]
+},
+{
+ "id": "mi-c687",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: ataque con enfermedad renal",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 64 años con ataque de gota en el pie. Tiene <span class='hy'>diabetes mal controlada, hipertensión y filtración de 45 ml/min</span>. Se descartó infección articular. No toma otros fármacos que interactúen. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Naproxeno en dosis plena",
+  "Prednisona oral por 10 días",
+  "Colchicina en dosis baja",
+  "Alopurinol en dosis alta"
+ ],
+ "correct": 2,
+ "whyCorrect": "La colchicina en dosis baja evita el daño renal del antiinflamatorio y el alza de glucosa del corticoide sistémico.",
+ "pearl": "El corticoide dentro de la articulación es otra opción válida.",
+ "trap": "Dar antiinflamatorio porque sirvió en ataques previos.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Conclusiones",
+   "texto": "options would include low-dose colchicine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la función renal y la presión.",
+  "No: puede descompensar la diabetes.",
+  "Correcta: se puede usar con esta filtración.",
+  "No: no trata el dolor agudo y se inicia en dosis baja."
+ ]
+},
+{
+ "id": "mi-c688",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: cuándo bajar el ácido úrico",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Mujer de 61 años con <span class='hy'>tofos en los codos</span> y 3 ataques de gota en el último año. Hoy no tiene dolor. ¿Cómo inicias el tratamiento de fondo?",
+ "options": [
+  "Alopurinol 100 mg al día y colchicina preventiva",
+  "Alopurinol 600 mg al día, sin antiinflamatorio preventivo",
+  "Colchicina sola a largo plazo",
+  "Dieta baja en purinas y control en 1 año"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los tofos y los ataques repetidos indican alopurinol. Se inicia con 100 mg o menos y se cubre con un antiinflamatorio preventivo.",
+ "pearl": "La dosis se sube cada 3 a 6 semanas hasta llegar a la meta.",
+ "trap": "Iniciar con dosis alta: baja rápido el urato y desata ataques.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Tratamiento",
+   "texto": "Indications for urate-lowering therapy for the treatment of gout include recurrent flares (e.g., ≥2 per year), the presence of tophi"
+  },
+  {
+   "donde": "NEJM 2022, gota, Tabla 3",
+   "texto": "Initial dose of ≤100 mg administered orally"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: dosis baja, ascenso gradual y profilaxis.",
+  "No: el inicio con dosis alta favorece ataques y toxicidad.",
+  "No: no elimina los depósitos de urato.",
+  "No: la dieta sola suele ser insuficiente."
+ ]
+},
+{
+ "id": "mi-c689",
+ "tipo": "datos",
+ "topic": "Reumatología · Gota: meta de ácido úrico",
+ "difficulty": "residencia",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 55 años con gota en tratamiento con <span class='hy'>alopurinol</span>. No ha tenido más ataques. ¿Por debajo de qué valor mantienes el ácido úrico?",
+ "options": [
+  "5 mg/dl",
+  "6 mg/dl",
+  "7 mg/dl",
+  "8 mg/dl"
+ ],
+ "correct": 1,
+ "whyCorrect": "La meta es menos de 6 mg/dl. Así los cristales se disuelven y bajan los ataques.",
+ "pearl": "El urato se satura cerca de 6,8 mg/dl.",
+ "trap": "Guiarse por el rango normal del laboratorio, que puede ser más alto.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Puntos clave",
+   "texto": "establish and maintain serum urate concentrations below 6.0 mg per deciliter"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más estricto que la meta habitual.",
+  "Correcta: es la meta del tratamiento.",
+  "No: supera el punto de saturación.",
+  "No: permite que se sigan formando cristales."
+ ]
+},
+{
+ "id": "mi-c690",
+ "tipo": "conducta",
+ "topic": "Reumatología · Gota: antihipertensivo que ayuda",
+ "difficulty": "dificil",
+ "src": "nejm_gota22",
+ "vignette": "Hombre de 59 años con gota e hipertensión. Toma <span class='hy'>hidroclorotiazida</span> y tiene la presión controlada. Quieres cambiarla por un fármaco que también baje el ácido úrico. ¿Cuál eliges?",
+ "options": [
+  "Metoprolol",
+  "Enalapril",
+  "Furosemida",
+  "Losartán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El losartán aumenta la eliminación de ácido úrico. Las tiazidas y los diuréticos de asa lo elevan.",
+ "pearl": "Los calcioantagonistas y los inhibidores SGLT2 también lo bajan.",
+ "trap": "Creer que todos los antagonistas de angiotensina tienen este efecto.",
+ "cita": [
+  {
+   "donde": "NEJM 2022, gota, Comorbilidades",
+   "texto": "Conversely, losartan, calcium-channel blockers, fenofibrate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los betabloqueadores aumentan el riesgo de gota.",
+  "No: este grupo se asocia a mayor riesgo de gota.",
+  "No: los diuréticos elevan el ácido úrico.",
+  "Correcta: controla la presión y baja el ácido úrico."
+ ]
+},
+{
+ "id": "mi-c691",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: prueba inicial",
+ "difficulty": "residencia",
+ "src": "jama_celiaca26",
+ "vignette": "Mujer de 29 años con diarrea, distensión y anemia ferropénica. <span class='hy'>Come pan a diario</span>. Sospechas enfermedad celíaca. ¿Qué pides primero?",
+ "options": [
+  "Antitransglutaminasa IgA e IgA total",
+  "Antigliadina IgG sola",
+  "Tipificación HLA-DQ2 y DQ8",
+  "Prueba de hidrógeno en aliento con lactosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La antitransglutaminasa IgA es la prueba inicial. La IgA total evita un falso negativo por déficit de IgA.",
+ "pearl": "El déficit de IgA ocurre en cerca de 3% de los pacientes con enfermedad celíaca.",
+ "trap": "Pedir la serología sin la IgA total.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "Tissue transglutaminase IgA (tTG-IgA) testing is the first-line screening for celiac disease"
+  },
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "concurrently with tTG-IgA testing to prevent a false-negative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la pareja recomendada para iniciar.",
+  "No: no es la prueba inicial.",
+  "No: sirve para excluir, no para confirmar.",
+  "No: estudia intolerancia a la lactosa."
+ ]
+},
+{
+ "id": "mi-c692",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: dieta antes de la prueba",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Hombre de 34 años que <span class='hy'>dejó el gluten hace 5 meses</span> y se siente mejor. Pregunta si tiene enfermedad celíaca. La antitransglutaminasa es negativa y la IgA total es normal. ¿Qué haces?",
+ "options": [
+  "Descartar la enfermedad",
+  "Confirmarla por la mejoría con la dieta",
+  "Repetir la serología tras volver a consumir gluten",
+  "Repetir la serología en 6 meses con la misma dieta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin gluten, la serología pierde exactitud. Hay que reanudar el gluten antes de repetirla.",
+ "pearl": "La tipificación HLA no cambia con la dieta y, si es negativa, casi descarta la enfermedad.",
+ "trap": "Dar por buena una serología tomada con dieta sin gluten.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "Gluten reduction or removal from the diet impairs the diagnostic accuracy of screening"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la prueba pudo ser un falso negativo.",
+  "No: la mejoría con la dieta predice mal el diagnóstico.",
+  "Correcta: la prueba requiere consumo de gluten.",
+  "No: tendría el mismo problema."
+ ]
+},
+{
+ "id": "mi-c693",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: confirmación con títulos bajos",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Mujer de 41 años con diarrea crónica y antitransglutaminasa IgA de <span class='hy'>4 veces el límite superior</span>. La IgA total es normal y consume gluten. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Iniciar la dieta sin gluten",
+  "Repetir la prueba en 1 año",
+  "Colonoscopia con biopsias escalonadas",
+  "Endoscopia con biopsia duodenal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un título menor de 10 veces el límite requiere confirmación con endoscopia y biopsia.",
+ "pearl": "La biopsia muestra linfocitos intraepiteliales aumentados y atrofia de las vellosidades.",
+ "trap": "Quitar el gluten antes de la biopsia.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, enfermedad celíaca, Diagnóstico",
+   "texto": "All individuals with positive tTG-IgA less than 10 × ULN require endoscopic confirmation for diagnosis of celiac disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: alteraría la biopsia y dejaría dudas.",
+  "No: retrasa el diagnóstico en una persona con síntomas.",
+  "No: la lesión está en el duodeno.",
+  "Correcta: confirma el diagnóstico con títulos bajos."
+ ]
+},
+{
+ "id": "mi-c694",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: forma en gotas",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Joven de 17 años con <span class='hy'>faringoamigdalitis hace 2 semanas</span>. Desde hace 4 días tiene muchas lesiones rojas, descamativas, menores de 1 cm, en tronco y brazos. No hay placa inicial ni lesiones en palmas. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Pitiriasis rosada",
+  "Sífilis secundaria",
+  "Tiña del cuerpo",
+  "Psoriasis en gotas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La psoriasis en gotas aparece de forma súbita en niños y jóvenes, con frecuencia tras una infección por estreptococo.",
+ "pearl": "Puede resolverse sola o pasar a psoriasis crónica en placas.",
+ "trap": "Confundirla con pitiriasis rosada, que suele empezar con una placa heráldica.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Otras formas",
+   "texto": "Guttate psoriasis often appears suddenly, mainly in young adults or children"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele iniciar con una placa heráldica.",
+  "No: suele comprometer palmas y plantas.",
+  "No: forma placas anulares de borde activo.",
+  "Correcta: es típica por edad, inicio y lesión."
+ ]
+},
+{
+ "id": "mi-c695",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: forma de los pliegues",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 45 años con <span class='hy'>placas rojas, lisas y brillantes en axilas e ingles</span>, bien delimitadas y casi sin escama. El examen directo con KOH es negativo y no mejoró con antimicótico. Tiene hoyuelos en las uñas. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Psoriasis inversa",
+  "Candidiasis intertriginosa",
+  "Eritrasma",
+  "Dermatitis seborreica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La psoriasis inversa forma placas lisas y brillantes en los pliegues, con poca escama. Los hoyuelos en las uñas la apoyan.",
+ "pearl": "Se confunde con infecciones por hongos o bacterias.",
+ "trap": "Descartar psoriasis porque no hay escama gruesa.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Diagnóstico",
+   "texto": "smooth, shiny plaques with minimal or absent scaling"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el sitio, el aspecto y las uñas la apoyan.",
+  "No: el KOH es negativo y no hay lesiones satélite.",
+  "No: es parda y no explica los cambios de las uñas.",
+  "No: tiene escama grasa y no explica las uñas."
+ ]
+},
+{
+ "id": "mi-c696",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: enfermedad leve",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 38 años con placas de psoriasis en codos y rodillas, <span class='hy'>2% de la superficie corporal</span>. No tiene dolor articular ni compromiso de cara, genitales o uñas. ¿Con qué inicias?",
+ "options": [
+  "Metotrexato oral",
+  "Corticoide tópico y análogo de vitamina D",
+  "Prednisona oral en descenso por 2 semanas",
+  "Inhibidor de la interleucina 17"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad leve se inicia tratamiento tópico, con corticoide y análogos de vitamina D.",
+ "pearl": "La palma con los dedos equivale a cerca de 1% de la superficie corporal.",
+ "trap": "Dar corticoide oral para una mejoría rápida.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Resumen",
+   "texto": "For mild disease, topical therapies remain the first-line treatment, including corticosteroids, vitamin D analogues"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en enfermedad moderada a grave.",
+  "Correcta: es la primera línea en enfermedad leve.",
+  "No: puede causar rebote al suspenderla.",
+  "No: se usa en enfermedad moderada a grave."
+ ]
+},
+{
+ "id": "mi-c697",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: corticoide sistémico",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 50 años con psoriasis en placas extensa. En otra consulta recibió <span class='hy'>prednisona oral</span> y mejoró. Al suspenderla aparece eritema con descamación en casi toda la piel, escalofrío y taquicardia. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Alergia a la prednisona",
+  "Síndrome de Stevens-Johnson por prednisona",
+  "Pitiriasis rubra pilaris",
+  "Psoriasis eritrodérmica por rebote"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide sistémico puede causar rebote y desatar psoriasis eritrodérmica o pustulosa.",
+ "pearl": "La eritrodermia expone a infección y a pérdida de líquidos, y requiere manejo urgente.",
+ "trap": "Repetir la prednisona porque mejoró la primera vez.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Tratamiento oral",
+   "texto": "contraindicated due to a potential for rebound, and pustular, and erythrodermic psoriasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro inició al suspenderla.",
+  "No: produce necrosis de piel y lesiones de mucosas.",
+  "No: tiene islas de piel sana y no se relaciona con la suspensión.",
+  "Correcta: es un efecto conocido de la suspensión."
+ ]
+},
+{
+ "id": "mi-c698",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leishmaniasis: confirmación",
+ "difficulty": "residencia",
+ "src": "nejm_leish26",
+ "vignette": "Soldado de 24 años que vuelve de la selva con una <span class='hy'>úlcera indolora en el antebrazo</span>, de borde elevado, desde hace 6 semanas. No tiene fiebre. ¿Qué estudio pides primero para confirmar la sospecha?",
+ "options": [
+  "Serología para leishmania",
+  "Cultivo para bacterias comunes y micobacterias",
+  "Aspirado de médula ósea",
+  "Examen directo del borde de la lesión"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ver amastigotes en el borde de la lesión, con tinción de Giemsa, confirma leishmaniasis cutánea.",
+ "pearl": "La PCR del tejido es más sensible y ayuda a identificar la especie.",
+ "trap": "Pedir anticuerpos: aportan poco en la forma cutánea.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Diagnóstico",
+   "texto": "Antibody detection has limited value for the diagnosis of cutaneous leishmaniasis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene valor limitado en la forma cutánea.",
+  "No: busca otras causas o coinfección, no el parásito.",
+  "No: se usa en la forma visceral.",
+  "Correcta: es específico y accesible."
+ ]
+},
+{
+ "id": "mi-c699",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Leishmaniasis: forma mucosa",
+ "difficulty": "dificil",
+ "src": "nejm_leish26",
+ "vignette": "Hombre de 47 años de zona selvática con congestión nasal, epistaxis y <span class='hy'>perforación del tabique</span>. Tiene una cicatriz redonda en la pierna de una úlcera de hace 5 años. Niega consumo de cocaína. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Granulomatosis con poliangeítis",
+  "Rinoescleroma",
+  "Leishmaniasis mucosa",
+  "Lepra lepromatosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "La leishmaniasis mucosa puede aparecer años después de la cutánea y destruir el tabique nasal.",
+ "pearl": "La biopsia puede ser negativa porque hay pocos parásitos; se complementa con PCR.",
+ "trap": "Tratar como rinitis sin preguntar por úlceras previas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Presentación clínica",
+   "texto": "it develops during concurrent cutaneous leishmaniasis or several years after resolution of the cutaneous infection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele afectar riñón y pulmón, y no explica la cicatriz.",
+  "No: forma masas duras y no explica la cicatriz.",
+  "Correcta: la cicatriz y la zona la orientan.",
+  "No: tiene lesiones en piel y pérdida de sensibilidad."
+ ]
+},
+{
+ "id": "mi-c700",
+ "tipo": "conducta",
+ "topic": "Infectología · Leishmaniasis: forma cutánea compleja",
+ "difficulty": "avanzada",
+ "src": "nejm_leish26",
+ "vignette": "Hombre de 35 años con <span class='hy'>7 úlceras en cara y brazos</span> y nódulos en trayecto linfático. La PCR identifica L. braziliensis. Corazón, riñón e hígado normales. ¿Qué enfoque eliges?",
+ "options": [
+  "Observación, porque suele curar sola",
+  "Crioterapia de cada lesión",
+  "Tratamiento sistémico",
+  "Paromomicina en crema"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es una forma compleja por la especie, el número de lesiones, la cara y los nódulos linfáticos. Requiere tratamiento sistémico.",
+ "pearl": "Esta especie puede causar enfermedad mucosa, por lo que se vigila nariz y garganta después de tratar.",
+ "trap": "Usar solo tratamiento local porque las úlceras son pequeñas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Tratamiento",
+   "texto": "such as persistent ulcers or lesions, to limit scarring, and to prevent or manage metastatic infection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay riesgo de enfermedad mucosa y de cicatriz en cara.",
+  "No: el manejo local es para la forma simple.",
+  "Correcta: trata la diseminación y reduce el riesgo mucoso.",
+  "No: el manejo local es para la forma simple."
+ ]
+},
+{
+ "id": "mi-c701",
+ "tipo": "conducta",
+ "topic": "Infectología · Leishmaniasis: visceral en el embarazo",
+ "difficulty": "avanzada",
+ "src": "nejm_leish26",
+ "vignette": "Mujer de 26 años con <span class='hy'>18 semanas de embarazo</span>, fiebre de 1 mes, esplenomegalia y pancitopenia. El aspirado de médula muestra amastigotes. ¿Qué fármaco eliges?",
+ "options": [
+  "Miltefosina",
+  "Anfotericina B liposomal",
+  "Antimoniato de meglumina",
+  "Paromomicina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La anfotericina B liposomal tiene resultados favorables en el embarazo. Las otras tres opciones están contraindicadas.",
+ "pearl": "Sin tratamiento, la forma visceral con síntomas mata a la mayoría de los pacientes.",
+ "trap": "Elegir miltefosina por ser oral.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, leishmaniasis, Leishmaniasis visceral",
+   "texto": "Pentavalent antimonial agents, paromomycin, and miltefosine are contraindicated during pregnancy, but reported studies suggest favorable outcomes with liposomal amphotericin B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicada en el embarazo.",
+  "Correcta: es la opción con datos favorables.",
+  "No: está contraindicado en el embarazo.",
+  "No: está contraindicada en el embarazo."
+ ]
 }
 ],
   "fichas": [
