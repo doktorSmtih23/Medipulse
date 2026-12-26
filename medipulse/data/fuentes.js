@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"eta_nod23", t:"2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management (Durante C, Hegedüs L et al.)", r:"European Thyroid Journal, 2023;12(5):e230067", y:2023, k:"guideline", u:"https://doi.org/10.1530/ETJ-23-0067"},
   {id:"pir_tb25", t:"Short Stature for the General Pediatrician (Diaz A et al.)", r:"Pediatrics in Review 2025;46(6):304-316", y:2025, k:"article", u:"https://doi.org/10.1542/pir.2024-006538"},
   {id:"cdc_cchd26", t:"Clinical Screening and Diagnosis for Critical Congenital Heart Defects", r:"Centers for Disease Control and Prevention · actualizada 2026", y:2026, k:"guideline", u:"https://www.cdc.gov/heart-defects/hcp/screening/index.html"},
   {id:"nice_cg150", t:"Headaches in over 12s: diagnosis and management (CG150)", r:"National Institute for Health and Care Excellence · actualizada 2025", y:2025, k:"guideline", u:"https://www.nice.org.uk/guidance/cg150"},

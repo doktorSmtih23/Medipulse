@@ -10228,6 +10228,103 @@ MP_CONTENIDO.agregar({
   "No: no hay exposición ni compromiso de otros sistemas.",
   "No: no hay lesiones cutáneas dolorosas ni habones."
  ]
+},
+{
+ "id": "mi-c289",
+ "topic": "Cardiología · Fibrilación auricular: indicación de anticoagulación",
+ "difficulty": "residencia",
+ "src": "nice_fa",
+ "vignette": "Mujer de 70 años, hipertensa y diabética, con fibrilación auricular permanente detectada en un control. Asintomática, sin sangrados previos, función renal normal. Su puntaje <span class='hy'>CHA2DS2-VASc es 4</span>. ¿Cuál es la conducta para prevenir un ataque cerebrovascular?",
+ "options": [
+  "Ofrecer un anticoagulante oral directo",
+  "Iniciar aspirina en monoterapia",
+  "Iniciar clopidogrel más aspirina",
+  "Vigilar sin antitrombóticos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con CHA2DS2-VASc de 2 o más se ofrece anticoagulante oral directo, teniendo en cuenta el riesgo de sangrado.",
+ "pearl": "La aspirina sola no se ofrece para prevenir el ataque cerebrovascular en fibrilación auricular.",
+ "trap": "Elegir antiagregantes porque la paciente está asintomática.",
+ "cita": [
+  {
+   "donde": "NICE NG196, Recommendations 1.6",
+   "texto": "Offer anticoagulation with a direct‑acting oral anticoagulant to people with atrial fibrillation and a CHA2DS2‑VASc score of 2 or above, taking into account the risk of bleeding."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: anticoagulante oral directo.",
+  "No: no se ofrece aspirina sola para prevenir el ataque cerebrovascular.",
+  "No: la antiagregación no reemplaza la anticoagulación.",
+  "No: el riesgo es alto."
+ ]
+},
+{
+ "id": "mi-c290",
+ "topic": "Cardiología · Fibrilación auricular: riesgo muy bajo",
+ "difficulty": "basica",
+ "src": "nice_fa",
+ "vignette": "Hombre de 52 años con fibrilación auricular paroxística. No tiene hipertensión, diabetes, falla cardíaca, enfermedad vascular ni antecedente de eventos embólicos; su <span class='hy'>CHA2DS2-VASc es 0</span>. No hay cardioversión ni ablación programadas. ¿Qué indica para prevenir embolias?",
+ "options": [
+  "No dar anticoagulación",
+  "Anticoagulante oral directo",
+  "Warfarina con INR entre 2 y 3",
+  "Aspirina 100 mg al día"
+ ],
+ "correct": 0,
+ "whyCorrect": "En menores de 65 años sin otros factores de riesgo distintos del sexo, el riesgo es muy bajo y no se ofrece anticoagulación para prevenir el ataque cerebrovascular.",
+ "pearl": "CHA2DS2-VASc 0 en hombre o 1 en mujer por el solo sexo: no anticoagular.",
+ "trap": "Anticoagular toda fibrilación auricular sin calcular el riesgo.",
+ "cita": [
+  {
+   "donde": "NICE NG196, Recommendations 1.6",
+   "texto": "Do not offer stroke prevention therapy with anticoagulation to people aged under 65 years with atrial fibrillation and no risk factors other than their sex"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "Correcta: riesgo muy bajo.",
+  "No: el puntaje no lo justifica.",
+  "No: tampoco está indicado anticoagular con antagonistas de vitamina K.",
+  "No: la aspirina no se ofrece para este fin."
+ ]
+},
+{
+ "id": "mi-c291",
+ "topic": "Cardiología · Fibrilación auricular: control de frecuencia inicial",
+ "difficulty": "residencia",
+ "src": "nice_fa",
+ "vignette": "Hombre de 66 años, activo, con fibrilación auricular persistente de varios meses y palpitaciones. FC en reposo 112/min, PA 132/80 mmHg, sin falla cardíaca; función ventricular normal. Se decide <span class='hy'>control de la frecuencia</span>. ¿Cuál fármaco es apropiado como monoterapia inicial?",
+ "options": [
+  "Betabloqueador diferente de sotalol",
+  "Amiodarona a largo plazo",
+  "Sotalol como primera elección",
+  "Flecainida a dosis plena"
+ ],
+ "correct": 0,
+ "whyCorrect": "La monoterapia inicial es un betabloqueador estándar (no sotalol) o un calcioantagonista que limite la frecuencia (diltiazem o verapamilo). La amiodarona no se usa para control de frecuencia a largo plazo.",
+ "pearl": "Control de frecuencia: betabloqueador o diltiazem/verapamilo. Con falla cardíaca, no usar calcioantagonistas.",
+ "trap": "Usar antiarrítmicos de control del ritmo para controlar la frecuencia.",
+ "cita": [
+  {
+   "donde": "NICE NG196, Recommendations 1.7",
+   "texto": "Offer either a standard beta‑blocker (that is, a beta‑blocker other than sotalol) or a rate‑limiting calcium‑channel blocker (diltiazem or verapamil) as initial rate‑control monotherapy"
+  },
+  {
+   "donde": "NICE NG196, Recommendations 1.7",
+   "texto": "Do not offer amiodarone for long-term rate control."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "Correcta: betabloqueador estándar.",
+  "No: no se ofrece para control de frecuencia a largo plazo.",
+  "No: el sotalol se excluye como betabloqueador de control de frecuencia.",
+  "No: es un fármaco de control del ritmo."
+ ]
 }
 ],
   "fichas": [
