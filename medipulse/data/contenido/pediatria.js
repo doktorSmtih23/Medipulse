@@ -6545,6 +6545,1374 @@ MP_CONTENIDO.agregar({
   "Correcta: un hito ausente lleva a tamizaje.",
   "No: basta un hito ausente para considerar el tamizaje."
  ]
+},
+{
+ "id": "ped-c192",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Tiroiditis de Hashimoto",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 12 años que bajó su rendimiento escolar, está estreñida y no ha crecido en el último año. Tiene bocio firme no doloroso. <span class='hy'>TSH 42 mUI/L y T4 libre baja</span>. ¿Qué prueba orienta a la causa más frecuente?",
+ "options": [
+  "Anticuerpos antiperoxidasa",
+  "Anticuerpos contra el receptor de TSH",
+  "T3 reversa",
+  "Gammagrafía tiroidea"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es un hipotiroidismo primario adquirido. La causa más común es la tiroiditis linfocítica crónica, y los anticuerpos antiperoxidasa son los más sensibles.",
+ "pearl": "La caída de la velocidad de crecimiento puede ser el signo más visible en niños.",
+ "trap": "Pedir T3 o T3 reversa, que no aportan al diagnóstico de hipotiroidismo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "se solicitan anticuerpos antitiroperoxidasa (anti-TPO), más sensibles"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: apoyan la tiroiditis linfocítica crónica.",
+  "No: orientan a la enfermedad de Graves.",
+  "No: no aporta utilidad en el diagnóstico.",
+  "No: se usa en el estudio del hipertiroidismo."
+ ]
+},
+{
+ "id": "ped-c193",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipotiroidismo central",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 10 años con talla baja, cansancio y cefalea. <span class='hy'>T4 libre de 0,4 ng/dL y TSH de 2,1 mUI/L</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Ecografía de tiroides",
+  "Resonancia de la silla turca",
+  "Anticuerpos antitiroideos",
+  "Gammagrafía tiroidea"
+ ],
+ "correct": 1,
+ "whyCorrect": "La T4 libre está baja y la TSH no se eleva, lo que indica un problema en el hipotálamo o la hipófisis. Se evalúan su forma y su función, y se buscan otras deficiencias hormonales.",
+ "pearl": "El control del tratamiento se hace con T4 libre, porque la TSH no sirve en el hipotiroidismo central.",
+ "trap": "Descartar hipotiroidismo porque la TSH es normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "En el hipotiroidismo central los niveles de T4 libre están bajos y los niveles de TSH son normales o bajos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "resonancia de silla turca en el estudio de hipotiroidismo central"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en el hipotiroidismo primario.",
+  "Correcta: busca una lesión hipofisaria o hipotalámica.",
+  "No: evalúan enfermedad de la glándula.",
+  "No: evalúa la captación de la glándula."
+ ]
+},
+{
+ "id": "ped-c194",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Toma de la levotiroxina",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Adolescente con hipotiroidismo que toma levotiroxina en la dosis correcta. La TSH sigue alta. Toma la tableta <span class='hy'>con el desayuno, junto con sulfato ferroso</span>. ¿Qué haces primero?",
+ "options": [
+  "Aumentar la dosis de levotiroxina",
+  "Suspender el hierro en forma definitiva",
+  "Separar la tableta de comida y hierro",
+  "Agregar liotironina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La levotiroxina se toma con el estómago vacío, al menos 30 minutos antes de comer. Debe pasar un mínimo de 4 horas entre ella y el hierro, el calcio o las multivitaminas.",
+ "pearl": "La TSH se controla 6 a 8 semanas después de cada cambio.",
+ "trap": "Subir la dosis sin preguntar cómo la toma.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "se recomienda un intervalo mínimo de cuatro horas entre la medicación y estos productos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: primero se corrige la absorción.",
+  "No: puede tomarlo en otro horario.",
+  "Correcta: corrige la causa de la mala absorción.",
+  "No: no resuelve la mala absorción."
+ ]
+},
+{
+ "id": "ped-c195",
+ "tipo": "datos",
+ "topic": "Endocrinología · Control tras iniciar levotiroxina",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Inicias levotiroxina en una niña de 11 años con hipotiroidismo primario. ¿Cuándo mides de nuevo la <span class='hy'>TSH</span>?",
+ "options": [
+  "Entre 1 y 2 semanas",
+  "Entre 6 y 8 semanas",
+  "Entre 4 y 6 meses",
+  "Entre 9 y 12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "La TSH se mide a las 6 a 8 semanas de iniciar la terapia. Con una dosis estable, los controles pasan a cada 4 a 6 meses hasta terminar el crecimiento.",
+ "pearl": "La meta es una TSH normal, idealmente en la mitad inferior del rango.",
+ "trap": "Ajustar la dosis antes de que la TSH se estabilice.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "requiere la medición de TSH a las 6–8 semanas después del inicio de la terapia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es demasiado pronto.",
+  "Correcta: es el intervalo tras iniciar.",
+  "No: es el intervalo con dosis ya estable.",
+  "No: retrasa el ajuste."
+ ]
+},
+{
+ "id": "ped-c196",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Enfermedad de Graves: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 13 años con pérdida de peso, temblor, bocio y proptosis leve. TSH suprimida, T4 libre alta y <span class='hy'>anticuerpos contra el receptor de TSH positivos</span>. ¿Qué tratamiento inicias?",
+ "options": [
+  "Propiltiouracilo",
+  "Yodo radiactivo",
+  "Metimazol",
+  "Tiroidectomía total"
+ ],
+ "correct": 2,
+ "whyCorrect": "El metimazol es la primera opción. El propiltiouracilo está contraindicado en niños por el riesgo de hepatotoxicidad grave.",
+ "pearl": "Antes de empezar se piden perfil hepático y hemograma. El propranolol controla los síntomas.",
+ "trap": "Elegir propiltiouracilo como en el primer trimestre del embarazo.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "El uso de propiltiouracilo está contraindicado en niños por riesgo de hepatotoxicidad grave"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene riesgo de hepatotoxicidad grave.",
+  "No: es un tratamiento definitivo, no el inicial.",
+  "Correcta: es el fármaco de primera línea.",
+  "No: se reserva para indicaciones específicas."
+ ]
+},
+{
+ "id": "ped-c197",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Metimazol y neutropenia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Adolescente con enfermedad de Graves en tratamiento con metimazol hace 2 meses. Está sin fiebre. El hemograma muestra <span class='hy'>420 neutrófilos/mm³</span>. ¿Qué haces?",
+ "options": [
+  "Suspender el metimazol",
+  "Reducir la dosis a la mitad",
+  "Mantener la dosis y repetir en un mes",
+  "Cambiar a propiltiouracilo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con menos de 500 neutrófilos/mm³ se contraindica continuar el medicamento. Entre 500 y 1.000 se reduce la dosis a la mitad.",
+ "pearl": "El exantema y las artralgias son más frecuentes, suelen ser transitorios y no obligan a suspenderlo.",
+ "trap": "Tratar igual todos los grados de neutropenia.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "En caso de neutropenia grave (recuento de neutrófilos totales menores de 500/mm3), si se contraindica la continuación de la terapia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la neutropenia grave contraindica continuarlo.",
+  "No: corresponde a 500 a 1.000 neutrófilos.",
+  "No: expone a una infección grave.",
+  "No: está contraindicado en niños."
+ ]
+},
+{
+ "id": "ped-c198",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Graves: tratamiento definitivo",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Niño de 4 años con enfermedad de Graves. Tuvo hepatotoxicidad por metimazol y sigue con hipertiroidismo. Necesita un <span class='hy'>tratamiento definitivo</span>. ¿Cuál eliges?",
+ "options": [
+  "Yodo radiactivo",
+  "Tiroidectomía total",
+  "Propiltiouracilo prolongado",
+  "Metimazol en dosis baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía se indica en menores de 5 años, en quienes el yodo radiactivo está contraindicado. También se prefiere con bocio mayor de 80 g, compresión u orbitopatía activa y grave.",
+ "pearl": "El yodo radiactivo se usa en mayores de 5 años sin bocio gigante ni orbitopatía activa.",
+ "trap": "Elegir yodo radiactivo sin tener en cuenta la edad.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
+   "texto": "La cirugía se indica en menores de 5 años (en quienes se contraindica el uso de yodo radioactivo)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está contraindicado a esta edad.",
+  "Correcta: es la opción definitiva a esta edad.",
+  "No: es hepatotóxico y no es definitivo.",
+  "No: ya causó hepatotoxicidad."
+ ]
+},
+{
+ "id": "ped-c199",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Epilepsia: cuándo se diagnostica",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 8 años con dos crisis tónico-clónicas no provocadas, <span class='hy'>separadas por 3 semanas</span>. El examen neurológico y el electroencefalograma son normales. ¿Cuál es la conclusión?",
+ "options": [
+  "Tiene epilepsia",
+  "Falta una tercera crisis para el diagnóstico",
+  "El electroencefalograma normal la descarta",
+  "Son crisis sintomáticas agudas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Dos crisis no provocadas con más de 24 horas de separación bastan para el diagnóstico. Un electroencefalograma normal no lo descarta.",
+ "pearl": "También se diagnostica con una sola crisis si el riesgo de recurrencia es de 60 % o más, o con un síndrome epiléptico definido.",
+ "trap": "Descartar epilepsia por un electroencefalograma normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "Presencia de dos o más crisis epilépticas no provocadas, ocurridas con una separación mínima de 24 horas entre ellas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple el criterio clínico.",
+  "No: dos crisis no provocadas son suficientes.",
+  "No: el diagnóstico es clínico.",
+  "No: no hubo un desencadenante agudo."
+ ]
+},
+{
+ "id": "ped-c200",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Epilepsia: ausencias infantiles",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 6 años con desconexiones de 10 segundos, muchas veces al día, con parpadeo. <span class='hy'>Retoma de inmediato lo que hacía</span>. ¿Qué maniobra desencadena el episodio en la consulta?",
+ "options": [
+  "Fotoestimulación",
+  "Privación de sueño",
+  "Maniobra de Valsalva",
+  "Hiperventilación"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es una epilepsia de ausencias infantil. Tres minutos de hiperventilación desencadenan la crisis.",
+ "pearl": "Puede remitir en 60 % a los 2 años de su inicio o al llegar a la adolescencia.",
+ "trap": "Atribuir los episodios a falta de atención.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "3 minutos de hiperventilación, siempre desencadenan la crisis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más útil en epilepsias fotosensibles.",
+  "No: exacerba la epilepsia mioclónica juvenil.",
+  "No: se relaciona con el síncope.",
+  "Correcta: reproduce la ausencia típica."
+ ]
+},
+{
+ "id": "ped-c201",
+ "tipo": "conducta",
+ "topic": "Neurología · Epilepsia: mioclónica juvenil",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Adolescente de 15 años con <span class='hy'>sacudidas de los brazos al despertar</span> y una crisis tónico-clónica tras una noche sin dormir. ¿Qué medicamento puede empeorar las mioclonías?",
+ "options": [
+  "Ácido valproico",
+  "Levetiracetam",
+  "Carbamazepina",
+  "Clobazam"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es una epilepsia mioclónica juvenil. Los bloqueadores de canales de sodio, como la carbamazepina, pueden empeorar las mioclonías y las ausencias.",
+ "pearl": "Las opciones son ácido valproico, levetiracetam o lamotrigina, según el sexo, la edad y las comorbilidades.",
+ "trap": "Usar carbamazepina en cualquier crisis tónico-clónica sin buscar mioclonías.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "Los bloqueadores de canales de sodio pueden empeorar las mioclonías y las ausencias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una de las opciones eficaces.",
+  "No: es una de las opciones eficaces.",
+  "Correcta: bloquea los canales de sodio.",
+  "No: no pertenece a ese grupo."
+ ]
+},
+{
+ "id": "ped-c202",
+ "tipo": "conducta",
+ "topic": "Neurología · Epilepsia: elección con depresión asociada",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Adolescente con epilepsia focal, <span class='hy'>depresión e ideación suicida reciente</span>. Debes iniciar un medicamento anticrisis. ¿Cuál evitas por su efecto en la conducta?",
+ "options": [
+  "Levetiracetam",
+  "Lamotrigina",
+  "Lacosamida",
+  "Oxcarbazepina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El levetiracetam puede empeorar los trastornos de conducta e incluso aumentar el riesgo suicida en pacientes con ansiedad, depresión o TDAH.",
+ "pearl": "Sus efectos psiquiátricos suelen aparecer en las primeras 4 semanas.",
+ "trap": "Elegir el anticrisis sin preguntar por la salud mental.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "el uso del levetiracetam podría empeorar el trastorno del comportamiento e incluso aumentar el riesgo suicida"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: puede agravar la conducta y el ánimo.",
+  "No: no es el fármaco señalado por ese efecto.",
+  "No: no es el fármaco señalado por ese efecto.",
+  "No: no es el fármaco señalado por ese efecto."
+ ]
+},
+{
+ "id": "ped-c203",
+ "tipo": "datos",
+ "topic": "Neurología · Epilepsia: farmacorresistencia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de 7 años con crisis semanales a pesar de <span class='hy'>dos medicamentos anticrisis bien indicados y en dosis adecuadas</span>, que toleró bien. ¿Qué debes hacer?",
+ "options": [
+  "Probar un cuarto y un quinto fármaco",
+  "Declararla refractaria tras 5 años",
+  "Suspender ambos y vigilar",
+  "Remitirla como farmacorresistente"
+ ],
+ "correct": 3,
+ "whyCorrect": "La farmacorresistencia se define por la falta de control con dos medicamentos bien indicados y en dosis apropiadas. Neurología pediátrica revisa la causa y evalúa dieta cetogénica, cannabidiol o cirugía.",
+ "pearl": "No cuentan los fármacos que se suspendieron por efectos adversos.",
+ "trap": "Seguir cambiando medicamentos sin remitir.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "Se considera epilepsia farmacorresistente, si no se logra control de crisis con dos medicamentos bien indicados"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa opciones más eficaces.",
+  "No: no se exige ese tiempo.",
+  "No: puede causar un estado epiléptico.",
+  "Correcta: cumple la definición."
+ ]
+},
+{
+ "id": "ped-c204",
+ "tipo": "conducta",
+ "topic": "Neurología · Epilepsia: cuándo pedir resonancia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "¿En cuál de estos niños con epilepsia está más indicada la <span class='hy'>resonancia cerebral</span>?",
+ "options": [
+  "Ausencias típicas y examen normal",
+  "Crisis focales y retraso del desarrollo",
+  "Epilepsia mioclónica juvenil típica",
+  "Epilepsia autolimitada centrotemporal"
+ ],
+ "correct": 1,
+ "whyCorrect": "La neuroimagen se pide en crisis focales, retraso del neurodesarrollo, examen neurológico anormal o sospecha estructural o metabólica. No es de rutina en las epilepsias generalizadas idiopáticas ni en las autolimitadas.",
+ "pearl": "La resonancia es la imagen de elección; la tomografía se reserva para el contexto agudo.",
+ "trap": "Pedir imagen a todo niño con epilepsia.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "especialmente cuando cursan con crisis focales, retraso en el neurodesarrollo, alteraciones significativas al examen neurológico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una epilepsia generalizada idiopática.",
+  "Correcta: sugiere una causa estructural.",
+  "No: es una epilepsia generalizada idiopática.",
+  "No: es una epilepsia focal autolimitada."
+ ]
+},
+{
+ "id": "ped-c205",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Epilepsia: síndrome de Lennox-Gastaut",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Niño de 5 años con discapacidad intelectual, <span class='hy'>crisis tónicas durante el sueño, caídas bruscas y ausencias atípicas</span>. No ha respondido a varios fármacos. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Epilepsia de ausencias infantil",
+  "Epilepsia mioclónica juvenil",
+  "Síndrome de West",
+  "Síndrome de Lennox-Gastaut"
+ ],
+ "correct": 3,
+ "whyCorrect": "Inicia antes de los 8 años con varios tipos de crisis; las tónicas son obligatorias. Es una epilepsia refractaria con compromiso cognitivo grave.",
+ "pearl": "La callosotomía puede ayudar cuando hay muchas crisis de caída.",
+ "trap": "Confundir las ausencias atípicas con la epilepsia de ausencias.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "texto": "Crisis tónicas son obligatorias. Crisis atónicas, ataques de caída"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no causa crisis tónicas ni deterioro grave.",
+  "No: inicia en la adolescencia, con mioclonías al despertar.",
+  "No: da espasmos en el lactante.",
+  "Correcta: combina varios tipos de crisis y deterioro."
+ ]
+},
+{
+ "id": "ped-c206",
+ "tipo": "datos",
+ "topic": "Genética · Síndrome de Down: hemograma neonatal",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido con síndrome de Down, sin signos de infección. Pides un <span class='hy'>hemograma al tercer día de vida</span>. ¿Qué alteración propia de esta condición buscas?",
+ "options": [
+  "Trastorno mieloproliferativo transitorio",
+  "Anemia de Fanconi",
+  "Esferocitosis hereditaria",
+  "Trombocitopenia aloinmune neonatal"
+ ],
+ "correct": 0,
+ "whyCorrect": "El trastorno mieloproliferativo transitorio se presenta hasta en 9 % de los recién nacidos con síndrome de Down. Suele resolverse solo, pero aumenta el riesgo de leucemia y exige vigilancia.",
+ "pearl": "En el frotis aparecen blastos circulantes, con trombocitopenia.",
+ "trap": "Omitir el hemograma porque el recién nacido se ve sano.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
+   "texto": "se recomienda un hemograma al tercer día de vida para descartar trastorno mieloproliferativo transitorio neonatal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es característico de la trisomía 21.",
+  "No: no se asocia de forma típica.",
+  "No: es una enfermedad hereditaria distinta.",
+  "No: depende de anticuerpos maternos."
+ ]
+},
+{
+ "id": "ped-c207",
+ "tipo": "datos",
+ "topic": "Genética · Síndrome de Down: tamizaje tiroideo",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 4 años con síndrome de Down, asintomática. La TSH del año pasado fue normal. ¿Con qué <span class='hy'>frecuencia repites la prueba tiroidea</span>?",
+ "options": [
+  "Solo si tiene síntomas",
+  "Cada año",
+  "Cada 3 años",
+  "Al llegar a la pubertad"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la primera infancia la TSH se mide cada año. El riesgo de hipotiroidismo es mayor y sus síntomas se confunden con rasgos propios del síndrome.",
+ "pearl": "A los 2 a 3 años también se hace tamizaje de enfermedad celíaca.",
+ "trap": "Atribuir la somnolencia o el estreñimiento al síndrome.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
+   "texto": "Primera infancia (1 – 5 años) TSH anual"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los síntomas se confunden con el síndrome.",
+  "Correcta: se vigila todos los años.",
+  "No: deja un intervalo muy largo.",
+  "No: el control inicia desde el nacimiento."
+ ]
+},
+{
+ "id": "ped-c208",
+ "tipo": "conducta",
+ "topic": "Genética · Síndrome de Down: pérdida de habilidades",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Adolescente de 15 años con síndrome de Down que en 4 meses <span class='hy'>dejó de vestirse sola, duerme mal y está apática</span>. Su familia cree que es parte del síndrome. ¿Qué haces?",
+ "options": [
+  "Tranquilizar: es la evolución esperada",
+  "Iniciar un antipsicótico",
+  "Ajustar la terapia ocupacional",
+  "Buscar depresión y causas médicas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Perder habilidades ya adquiridas no es propio del síndrome. Obliga a buscar depresión, hipotiroidismo, apnea del sueño y enfermedad celíaca.",
+ "pearl": "Atribuir síntomas nuevos a la discapacidad se llama ensombrecimiento diagnóstico.",
+ "trap": "Aceptar los síntomas nuevos como parte de la condición de base.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
+   "texto": "cualquier pérdida de habilidades previamente adquiridas, lo que obliga a descartar no sólo una enfermedad psiquiátrica"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la regresión siempre se estudia.",
+  "No: falta el diagnóstico.",
+  "No: retrasa la búsqueda de la causa.",
+  "Correcta: hay causas tratables."
+ ]
+},
+{
+ "id": "ped-c209",
+ "tipo": "conducta",
+ "topic": "Infecciones perinatales · Varicela materna cerca del parto",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido a término, sano. La madre inició el <span class='hy'>exantema de varicela 2 días antes del parto</span>. ¿Qué le indicas al bebé?",
+ "options": [
+  "Vacuna contra la varicela",
+  "Inmunoglobulina específica",
+  "Aciclovir oral por 7 días",
+  "Observar y tratar si hay lesiones"
+ ],
+ "correct": 1,
+ "whyCorrect": "El mayor riesgo es cuando la varicela materna aparece entre 5 días antes y 2 días después del parto: el bebé recibe el virus sin anticuerpos. Se da inmunoglobulina específica lo antes posible, idealmente en 96 horas.",
+ "pearl": "Si aparecen lesiones, se inicia aciclovir intravenoso.",
+ "trap": "Esperar lesiones: la mortalidad sin profilaxis es de 20 a 30 %.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "deben recibir inmunoglobulina específica anti-VZV (VZIG) lo antes posible (idealmente dentro de las 96 h)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es de virus vivos y no protege a tiempo.",
+  "Correcta: aporta los anticuerpos que faltan.",
+  "No: el aciclovir intravenoso se usa si enferma.",
+  "No: la enfermedad puede ser grave."
+ ]
+},
+{
+ "id": "ped-c210",
+ "tipo": "conducta",
+ "topic": "Infecciones perinatales · Herpes neonatal",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido de 9 días con fiebre, letargia y convulsiones. No tiene lesiones en la piel. El <span class='hy'>líquido cefalorraquídeo tiene pleocitosis y Gram negativo</span>. Además de los antibióticos, ¿qué agregas?",
+ "options": [
+  "Ganciclovir intravenoso",
+  "Aciclovir intravenoso",
+  "Fluconazol intravenoso",
+  "Dexametasona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El herpes neonatal se presenta entre los 5 y 14 días, y puede no tener lesiones cutáneas. Ante sepsis o encefalitis se toma PCR y se inicia aciclovir.",
+ "pearl": "Dura 14 días en la forma cutáneo-mucosa y 21 días en la diseminada o neurológica.",
+ "trap": "Descartar herpes porque la piel está sana.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "La ausencia de lesiones cutáneas no descarta la infección, por lo que debe considerarse HSV en toda sepsis o encefalitis neonatal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa en citomegalovirus congénito.",
+  "Correcta: cubre el herpes simple.",
+  "No: no hay datos de infección por hongos.",
+  "No: no trata la causa probable."
+ ]
+},
+{
+ "id": "ped-c211",
+ "tipo": "datos",
+ "topic": "Infecciones perinatales · Duración del aciclovir",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido con <span class='hy'>encefalitis por herpes simple</span> confirmada por PCR. ¿Cuánto debe durar el aciclovir intravenoso?",
+ "options": [
+  "7 días",
+  "10 días",
+  "14 días",
+  "21 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "La forma del sistema nervioso central y la diseminada se tratan por 21 días. La forma limitada a piel, ojos y boca se trata por 14 días.",
+ "pearl": "La PCR se toma antes de iniciar el aciclovir, sin retrasarlo.",
+ "trap": "Usar la duración de la forma cutáneo-mucosa en la encefalitis.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "administrado por 14 días en las formas cutáneo-mucosas y por 21 días en las diseminadas o neurológicas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "No: es insuficiente.",
+  "No: corresponde a la forma cutáneo-mucosa.",
+  "Correcta: es la duración de la forma neurológica."
+ ]
+},
+{
+ "id": "ped-c212",
+ "tipo": "diagnostico",
+ "topic": "Infecciones perinatales · Toxoplasmosis congénita",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido con <span class='hy'>hidrocefalia, coriorretinitis y calcificaciones intracraneales</span>. La madre convive con gatos y no tuvo control prenatal. ¿Qué infección es más probable?",
+ "options": [
+  "Rubéola",
+  "Toxoplasmosis",
+  "Varicela",
+  "Parvovirus B19"
+ ],
+ "correct": 1,
+ "whyCorrect": "La tétrada clásica es coriorretinitis, hidrocefalia, calcificaciones intracraneales y convulsiones.",
+ "pearl": "En el citomegalovirus son más típicas la microcefalia y las calcificaciones periventriculares.",
+ "trap": "Tranquilizarse en un recién nacido asintomático: las secuelas oculares pueden aparecer después.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "Las manifestaciones clásicas incluyen la tétrada de coriorretinitis, hidrocefalia, calcificaciones intracraneales y convulsiones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se manifiesta con esta tétrada.",
+  "Correcta: es la presentación clásica.",
+  "No: da cicatrices en dermatomas e hipoplasia de extremidades.",
+  "No: da anemia fetal e hidropesía."
+ ]
+},
+{
+ "id": "ped-c213",
+ "tipo": "datos",
+ "topic": "Infecciones perinatales · Toxoplasmosis: riesgo según el momento",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Dos gestantes tienen toxoplasmosis aguda: una en la <span class='hy'>semana 8 y otra en la semana 34</span>. ¿Qué diferencia esperas en el riesgo fetal?",
+ "options": [
+  "En la 8 hay más transmisión y más gravedad",
+  "En la 34 hay más transmisión y más gravedad",
+  "En la 34 hay más transmisión y menos gravedad",
+  "En la 8 hay más transmisión y menos gravedad"
+ ],
+ "correct": 2,
+ "whyCorrect": "El riesgo de transmisión aumenta con la edad gestacional, pero la gravedad disminuye. La infección temprana se transmite menos, aunque puede causar daño neurológico grave o letal.",
+ "pearl": "Muchos recién nacidos con infección tardía son asintomáticos al nacer.",
+ "trap": "Suponer que mayor transmisión significa mayor gravedad.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "las infecciones tardías representan mayor riesgo de transmisión pero un compromiso clínico menor"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la transmisión temprana es menor.",
+  "No: la infección tardía suele ser menos grave.",
+  "Correcta: transmisión y gravedad van en sentido opuesto.",
+  "No: ocurre al contrario."
+ ]
+},
+{
+ "id": "ped-c214",
+ "tipo": "conducta",
+ "topic": "Infecciones perinatales · Hijo de madre con hepatitis B",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Recién nacido a término de madre con <span class='hy'>HBsAg positivo</span>. ¿Qué le indicas en las primeras 24 horas?",
+ "options": [
+  "Solo vacuna contra hepatitis B",
+  "Vacuna e inmunoglobulina",
+  "Solo inmunoglobulina",
+  "Tenofovir por 4 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se dan vacuna e inmunoglobulina en las primeras 24 horas. El riesgo de transmisión baja de 90 % a 5-10 %.",
+ "pearl": "La cesárea no reduce el riesgo. Si recibió la profilaxis, puede tomar leche materna.",
+ "trap": "Dar solo la vacuna y perder la protección inmediata.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "deben recibir inmunoglobulina y vacuna contra hepatitis B dentro de las primeras 24 horas de nacido"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta la protección inmediata.",
+  "Correcta: combina protección pasiva y activa.",
+  "No: la protección es temporal.",
+  "No: se usa en la gestante con viremia alta."
+ ]
+},
+{
+ "id": "ped-c215",
+ "tipo": "datos",
+ "topic": "Infecciones perinatales · Interpretación de hepatitis B",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Gestante con <span class='hy'>HBsAg negativo, anti-HBs positivo y anti-HBc negativo</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Infección activa",
+  "Inmunidad por infección pasada",
+  "Inmunidad por vacunación",
+  "Período de ventana"
+ ],
+ "correct": 2,
+ "whyCorrect": "La vacuna solo contiene el antígeno de superficie, por lo que genera anti-HBs aislado. El anti-HBc aparece con la infección natural.",
+ "pearl": "El anti-HBc aislado es un resultado incierto: infección remota, falso positivo o ventana.",
+ "trap": "Confundir la inmunidad por vacuna con la que deja la infección.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "Negativo Positivo Negativo Inmune por vacunación"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tendría HBsAg positivo.",
+  "No: tendría anti-HBc positivo.",
+  "Correcta: es el patrón de la vacuna.",
+  "No: tendría anti-HBc aislado."
+ ]
+},
+{
+ "id": "ped-c216",
+ "tipo": "diagnostico",
+ "topic": "Infecciones perinatales · Parvovirus B19 en la gestación",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Gestante de 18 semanas, profesora de preescolar, que tuvo exantema y artralgias hace 4 semanas. La ecografía muestra <span class='hy'>hidropesía fetal</span>. No hay incompatibilidad Rh. ¿Qué agente es más probable?",
+ "options": [
+  "Citomegalovirus",
+  "Toxoplasma gondii",
+  "Virus del Zika",
+  "Parvovirus B19"
+ ],
+ "correct": 3,
+ "whyCorrect": "El parvovirus B19 antes de las 20 semanas puede causar anemia fetal grave, hidropesía y muerte intrauterina.",
+ "pearl": "La PCR es más sensible que la serología materna.",
+ "trap": "Atribuir toda hidropesía a incompatibilidad Rh.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
+   "texto": "la infección antes de las 20 semanas puede causar anemia fetal severa, hidrops y muerte intrauterina"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más típica la microcefalia con calcificaciones.",
+  "No: es más típica la hidrocefalia con coriorretinitis.",
+  "No: es más típica la microcefalia.",
+  "Correcta: destruye los precursores de los glóbulos rojos."
+ ]
+},
+{
+ "id": "ped-c217",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Hepatitis aguda: signo de falla hepática",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 6 años con hepatitis A e ictericia. ALT de 2.800 U/L, que <span class='hy'>baja a 900 U/L en 48 horas, mientras el INR sube de 1,4 a 2,6</span>. ¿Cómo interpretas la evolución?",
+ "options": [
+  "Mejoría de la hepatitis",
+  "Falla hepática en progresión",
+  "Obstrucción de la vía biliar",
+  "Efecto esperado del virus"
+ ],
+ "correct": 1,
+ "whyCorrect": "El INR mide la función de síntesis y su ascenso indica falla hepática. Las transaminasas pueden bajar en fases terminales porque quedan pocos hepatocitos.",
+ "pearl": "Vigila también la glucemia y el estado de conciencia.",
+ "trap": "Tranquilizarse porque bajan las transaminasas.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría",
+   "texto": "Elevadas, aunque pueden disminuir en fases terminales. TP e INR: Indicadores clave de disfunción hepática"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el INR está empeorando.",
+  "Correcta: la síntesis hepática está cayendo.",
+  "No: no hay datos de colestasis obstructiva.",
+  "No: el ascenso del INR es una alarma."
+ ]
+},
+{
+ "id": "ped-c218",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Hepatitis aguda: hepatitis A según la edad",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "En un jardín infantil hay un brote de <span class='hy'>hepatitis A</span>. ¿Cómo suele presentarse en los menores de 5 años?",
+ "options": [
+  "Con ictericia marcada",
+  "Con falla hepática frecuente",
+  "Asintomática o con síntomas leves",
+  "Con evolución a la cronicidad"
+ ],
+ "correct": 2,
+ "whyCorrect": "El daño hepático depende de la respuesta inmune, por lo que los menores de 5 años suelen tener infección asintomática o leve. La ictericia es más frecuente en mayores.",
+ "pearl": "Los niños pequeños sin síntomas también transmiten el virus.",
+ "trap": "Buscar solo a los niños con ictericia durante un brote.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría",
+   "texto": "los menores de 5 años suelen tener infecciones asintomáticas o cursar con infecciones leves con síntomas inespecíficos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más propia de mayores y adultos.",
+  "No: es una complicación infrecuente.",
+  "Correcta: es la forma habitual a esa edad.",
+  "No: la hepatitis A no se vuelve crónica."
+ ]
+},
+{
+ "id": "ped-c219",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemograma: plaquetas bajas sin sangrado",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 7 años, sana, sin petequias ni sangrado. En un control tiene <span class='hy'>38.000 plaquetas/µL; el frotis muestra agregados plaquetarios</span>. ¿Qué haces?",
+ "options": [
+  "Iniciar inmunoglobulina",
+  "Transfundir plaquetas",
+  "Repetir el hemograma en citrato",
+  "Solicitar aspirado de médula"
+ ],
+ "correct": 2,
+ "whyCorrect": "La agregación plaquetaria por EDTA simula un recuento bajo. Se repite la muestra con citrato antes de estudiar o tratar.",
+ "pearl": "Primero se valida la muestra, sobre todo si el resultado no concuerda con la clínica.",
+ "trap": "Tratar una cifra sin revisar el frotis.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
+   "texto": "si es necesario, repetir el hemograma utilizando citrato como anticoagulante"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede ser un artefacto.",
+  "No: no hay sangrado y puede ser un artefacto.",
+  "Correcta: descarta la pseudotrombocitopenia.",
+  "No: es invasivo y no está indicado aún."
+ ]
+},
+{
+ "id": "ped-c220",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Hemograma: predominio de linfocitos",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 14 meses, sano. El hemograma muestra 9.800 leucocitos/µL con <span class='hy'>62 % de linfocitos y 28 % de neutrófilos</span>. ¿Cómo lo interpretas?",
+ "options": [
+  "Neutropenia moderada",
+  "Sospecha de leucemia",
+  "Infección por tosferina",
+  "Hallazgo normal para la edad"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre las 3 a 4 semanas de vida y los 5 a 6 años predominan los linfocitos. El recuento absoluto de neutrófilos es de unos 2.700/µL, que es normal.",
+ "pearl": "Se interpretan los recuentos absolutos y no solo los porcentajes.",
+ "trap": "Usar valores de referencia de adultos en un lactante.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
+   "texto": "hacia las 3–4 semanas aumenta la linfocitosis, y alrededor de los 5–6 años se restablece el predominio neutrofílico"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el recuento absoluto es normal.",
+  "No: no hay citopenias, blastos ni síntomas.",
+  "No: no hay leucocitosis marcada ni tos.",
+  "Correcta: es el predominio propio de la edad."
+ ]
+},
+{
+ "id": "ped-c221",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Hemograma: púrpura trombocitopénica inmune",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 4 años con petequias y equimosis, 2 semanas después de una infección viral. Está activo, sin fiebre ni visceromegalias. <span class='hy'>Plaquetas 14.000/µL, con hemoglobina y leucocitos normales</span>. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Leucemia aguda",
+  "Púrpura trombocitopénica inmune",
+  "Aplasia medular",
+  "Síndrome hemolítico urémico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es la principal causa de trombocitopenia aislada en niños previamente sanos, y suele seguir a una infección viral o a una vacuna. El frotis muestra plaquetas grandes.",
+ "pearl": "La mayoría se resuelve sola en semanas. Otras citopenias o visceromegalias obligan a buscar otra causa.",
+ "trap": "Asumir este diagnóstico cuando hay más de una línea celular afectada.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
+   "texto": "La púrpura trombocitopénica inmune (PTI) es la principal causa de trombocitopenia aislada en niños previamente sanos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele dar otras citopenias o visceromegalias.",
+  "Correcta: es una trombocitopenia aislada en un niño sano.",
+  "No: afecta las tres líneas celulares.",
+  "No: cursa con anemia hemolítica y daño renal."
+ ]
+},
+{
+ "id": "ped-c222",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemograma: trombocitosis con ferropenia",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de 20 meses con anemia ferropénica y <span class='hy'>680.000 plaquetas/µL</span>, sin esplenomegalia ni otros síntomas. ¿Qué haces con las plaquetas?",
+ "options": [
+  "Iniciar aspirina",
+  "Solicitar aspirado de médula",
+  "Buscar la mutación JAK2",
+  "Tratar la ferropenia y controlar"
+ ],
+ "correct": 3,
+ "whyCorrect": "La trombocitosis en niños suele ser reactiva; la ferropenia, la infección y la inflamación son causas comunes. Rara vez produce trombosis.",
+ "pearl": "Se buscan causas primarias si persiste, sobre todo si supera 1.000.000/µL o hay esplenomegalia.",
+ "trap": "Iniciar antiagregantes por una trombocitosis reactiva.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
+   "texto": "es frecuente en pediatría y en la mayoría de los casos tiene carácter reactivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la trombosis es rara en la forma reactiva.",
+  "No: hay una causa reactiva evidente.",
+  "No: las causas primarias son excepcionales en niños.",
+  "Correcta: se corrige al tratar la causa."
+ ]
+},
+{
+ "id": "ped-c223",
+ "tipo": "conducta",
+ "topic": "Hematología · Células falciformes: prevención del ictus",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niña de 4 años con anemia de células falciformes HbSS, sin síntomas neurológicos. ¿Qué <span class='hy'>estudio anual</span> identifica su riesgo de ataque cerebrovascular?",
+ "options": [
+  "Electroencefalograma",
+  "Tomografía de cráneo",
+  "Doppler carotídeo cervical",
+  "Doppler transcraneal"
+ ],
+ "correct": 3,
+ "whyCorrect": "El Doppler transcraneal se hace cada año de los 2 a los 16 años. Una velocidad mayor de 180 cm/s es anormal.",
+ "pearl": "Si se confirma el resultado anormal, hematología evalúa iniciar transfusiones crónicas.",
+ "trap": "Esperar síntomas neurológicos para estudiar.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
+   "texto": "Se recomienda realizar la ecografía Doppler transcraneal (EcoDTC) anual a todos los pacientes desde los 2 hasta los 16 años"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no evalúa el flujo cerebral.",
+  "No: no predice el riesgo y expone a radiación.",
+  "No: no evalúa los vasos intracraneales.",
+  "Correcta: mide la velocidad en las arterias cerebrales."
+ ]
+},
+{
+ "id": "ped-c224",
+ "tipo": "datos",
+ "topic": "Hematología · Células falciformes: profilaxis antibiótica",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante con diagnóstico de anemia de células falciformes por tamizaje. ¿Entre qué edades recibe la <span class='hy'>profilaxis con penicilina</span>, si no hay complicaciones?",
+ "options": [
+  "Del nacimiento al año",
+  "De los 2 meses a los 5 años",
+  "De los 6 meses a los 2 años",
+  "De los 2 a los 10 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "La asplenia funcional aumenta el riesgo de infección por gérmenes encapsulados. La profilaxis va de los 2 meses a los 5 años.",
+ "pearl": "Se prolonga si hubo esplenectomía, enfermedad neumocócica invasiva o trasplante.",
+ "trap": "Suspenderla cuando el niño completa las vacunas.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
+   "texto": "Inicia a los 2 meses hasta los 5 años"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: termina demasiado pronto.",
+  "Correcta: es el período de mayor riesgo.",
+  "No: inicia tarde y termina pronto.",
+  "No: inicia tarde."
+ ]
+},
+{
+ "id": "ped-c225",
+ "tipo": "conducta",
+ "topic": "Hematología · Células falciformes: indicación de hidroxiurea",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de 8 años con HbSS. En el último año tuvo <span class='hy'>cuatro hospitalizaciones por crisis de dolor</span>. Está con vacunas al día. ¿Qué tratamiento inicias?",
+ "options": [
+  "Hidroxiurea",
+  "Eritropoyetina",
+  "Hierro oral",
+  "Prednisolona"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tres o más ingresos por dolor vasooclusivo al año son indicación de hidroxiurea. Aumenta la hemoglobina fetal y reduce las crisis.",
+ "pearl": "Se inicia a 20 mg/kg/día con hemograma cada 4 semanas mientras se ajusta la dosis.",
+ "trap": "Limitarse a tratar cada crisis con analgésicos.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
+   "texto": "3 o más ingresos por dolor vaso oclusivo al año"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce las crisis vasooclusivas.",
+  "No: no es el tratamiento de las crisis de dolor.",
+  "No: puede sobrecargar de hierro.",
+  "No: no previene las crisis."
+ ]
+},
+{
+ "id": "ped-c226",
+ "tipo": "conducta",
+ "topic": "Hematología · Células falciformes: toxicidad por hidroxiurea",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 9 años con HbSS que toma hidroxiurea. Está asintomático. Hemograma de control: <span class='hy'>neutrófilos 900/mm³ y plaquetas 70.000/mm³</span>. ¿Qué haces?",
+ "options": [
+  "Suspenderla y reanudar a menor dosis",
+  "Mantener la dosis y controlar en 3 meses",
+  "Suspenderla en forma definitiva",
+  "Aumentar la dosis en 5 mg/kg/día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se suspende con neutrófilos menores de 1.500/mm³ o plaquetas menores de 80.000/mm³. Cuando se recuperan, se reanuda con 5 mg/kg/día menos.",
+ "pearl": "La mielosupresión es el efecto adverso más frecuente y es reversible.",
+ "trap": "Abandonar un tratamiento útil por una toxicidad reversible.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
+   "texto": "Una vez corregida la toxicidad, se reanuda la HU reduciendo la dosis en 5 mg/ Kg/d"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la mielosupresión es reversible.",
+  "No: el recuento exige suspenderla.",
+  "No: se puede reanudar al corregirse.",
+  "No: empeora la mielosupresión."
+ ]
+},
+{
+ "id": "ped-c227",
+ "tipo": "conducta",
+ "topic": "Cuidado crítico · Vasoactivos: choque caliente",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Adolescente de 13 años con pielonefritis y sepsis. Tras los bolos de cristaloides persiste hipotenso, con <span class='hy'>piel caliente, llenado capilar inmediato y pulsos saltones</span>. ¿Qué vasoactivo prefieres?",
+ "options": [
+  "Dobutamina",
+  "Dopamina",
+  "Milrinona",
+  "Noradrenalina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es un choque caliente, con resistencia vascular baja. Se prefiere noradrenalina, que aumenta el tono vascular. En el choque frío se prefiere adrenalina.",
+ "pearl": "La vasopresina se agrega si la vasoplejía no responde a catecolaminas.",
+ "trap": "Usar un vasodilatador con efecto inotrópico cuando el problema es la vasodilatación.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
+   "texto": "La adrenalina se prefiere en choque frío, mientras que la noradrenalina se prefiere en choque caliente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa cuando predomina la disfunción miocárdica.",
+  "No: causa más arritmias y menos beneficio.",
+  "No: es vasodilatadora y puede agravar la hipotensión.",
+  "Correcta: corrige la resistencia vascular baja."
+ ]
+},
+{
+ "id": "ped-c228",
+ "tipo": "conducta",
+ "topic": "Cuidado crítico · Vasoactivos: poscarga elevada",
+ "difficulty": "avanzada",
+ "src": "udea_ped26",
+ "vignette": "Niño de 5 años en posoperatorio de cirugía cardíaca, con disfunción del ventrículo derecho e <span class='hy'>hipertensión pulmonar</span>. La presión arterial es normal. ¿Qué fármaco mejora la contractilidad y reduce la resistencia pulmonar?",
+ "options": [
+  "Noradrenalina",
+  "Milrinona",
+  "Vasopresina",
+  "Azul de metileno"
+ ],
+ "correct": 1,
+ "whyCorrect": "La milrinona inhibe la fosfodiesterasa 3: mejora la contractilidad y la relajación, y dilata los vasos pulmonares y sistémicos.",
+ "pearl": "Puede causar hipotensión y se acumula en la falla renal.",
+ "trap": "Usar un vasoconstrictor cuando el problema es la poscarga alta.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
+   "texto": "Vasodilatación pulmonar y sistémica, inotropismo y lusitropismo positivo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la resistencia vascular.",
+  "Correcta: mejora la bomba y reduce la poscarga.",
+  "No: es un vasoconstrictor.",
+  "No: se reserva para la vasoplejía refractaria."
+ ]
+},
+{
+ "id": "ped-c229",
+ "tipo": "diagnostico",
+ "topic": "Cuidado crítico · Vasoactivos: choque neurogénico",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Adolescente con trauma cervical y cuadriplejía. PA 74/38 mmHg, <span class='hy'>FC 52 lpm, piel caliente y seca</span>. La ecografía no muestra sangrado. ¿Qué tipo de choque es más probable?",
+ "options": [
+  "Hemorrágico",
+  "Obstructivo",
+  "Cardiogénico",
+  "Neurogénico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La pérdida del tono simpático causa hipotensión con bradicardia y piel caliente. En los demás tipos se espera taquicardia con piel fría.",
+ "pearl": "En trauma, primero se descarta la hemorragia, que es la causa más común.",
+ "trap": "Atribuir la hipotensión a la lesión medular sin buscar sangrado.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
+   "texto": "presenta hipotensión con bradicardia y piel caliente por pérdida del tono simpático"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: daría taquicardia y piel fría.",
+  "No: daría ingurgitación yugular y taquicardia.",
+  "No: daría congestión y piel fría.",
+  "Correcta: hay pérdida del tono simpático."
+ ]
+},
+{
+ "id": "ped-c230",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Politrauma en niños: triángulo de evaluación",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 5 años atropellado. Está <span class='hy'>letárgico, pálido y moteado, pero respira sin esfuerzo ni ruidos anormales</span>. Según el triángulo de evaluación pediátrica, ¿qué tiene?",
+ "options": [
+  "Dificultad respiratoria",
+  "Choque compensado",
+  "Choque descompensado",
+  "Falla cardiorrespiratoria"
+ ],
+ "correct": 2,
+ "whyCorrect": "La apariencia y la circulación están alteradas, y la respiración es normal. Esa combinación indica choque descompensado.",
+ "pearl": "Si solo la circulación está alterada, el choque es compensado.",
+ "trap": "Esperar la hipotensión para reconocer el choque.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
+   "texto": "Anormal Normal Anormal Choque descompensado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respiración es normal.",
+  "No: la apariencia estaría conservada.",
+  "Correcta: fallan la apariencia y la circulación.",
+  "No: la respiración también estaría alterada."
+ ]
+},
+{
+ "id": "ped-c231",
+ "tipo": "datos",
+ "topic": "Trauma · Politrauma en niños: presión normal",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niña de 6 años con trauma abdominal cerrado, FC 158 lpm, pulsos periféricos ausentes y <span class='hy'>PA sistólica normal</span>. ¿Qué porcentaje de la volemia puede haber perdido sin hipotensión?",
+ "options": [
+  "Hasta 10 %",
+  "Hasta 15 %",
+  "Hasta 20 %",
+  "Hasta 45 %"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los niños mantienen la presión sistólica hasta pérdidas cercanas a 45 %. La taquicardia y la mala perfusión son signos más tempranos.",
+ "pearl": "Con pérdidas de 30 a 45 % la presión de pulso ya está disminuida.",
+ "trap": "Descartar choque porque la presión es normal.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
+   "texto": "hipotensión con pérdidas de sangre > 45 % de la volemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: una pérdida mayor también cursa sin hipotensión.",
+  "No: una pérdida mayor también cursa sin hipotensión.",
+  "No: una pérdida mayor también cursa sin hipotensión.",
+  "Correcta: la hipotensión es tardía."
+ ]
+},
+{
+ "id": "ped-c232",
+ "tipo": "conducta",
+ "topic": "Trauma · Politrauma en niños: neumotórax a tensión",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 9 años con trauma de tórax. Tiene disnea súbita, <span class='hy'>tráquea desviada a la izquierda, hiperresonancia y ausencia de murmullo a la derecha</span>, con hipotensión. ¿Qué haces primero?",
+ "options": [
+  "Descomprimir el hemitórax derecho",
+  "Radiografía de tórax urgente",
+  "Intubación orotraqueal",
+  "Bolo de cristaloides"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es un neumotórax a tensión, cuyo diagnóstico es clínico. Se descomprime de inmediato con aguja y luego se coloca el tubo de tórax.",
+ "pearl": "La ventilación con presión positiva antes de descomprimir puede empeorarlo.",
+ "trap": "Retrasar la descompresión por una radiografía.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
+   "texto": "Descompresión con aguja gruesa (14-18 según edad)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: alivia la causa del choque.",
+  "No: el diagnóstico es clínico.",
+  "No: puede empeorar la tensión.",
+  "No: no corrige la obstrucción."
+ ]
+},
+{
+ "id": "ped-c233",
+ "tipo": "conducta",
+ "topic": "Trauma · Politrauma en niños: acceso vascular",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 18 meses con choque hemorrágico. Van <span class='hy'>tres intentos fallidos de acceso venoso periférico</span>. ¿Qué sigue?",
+ "options": [
+  "Venodisección en el tobillo",
+  "Acceso intraóseo",
+  "Catéter yugular guiado por ecografía",
+  "Un cuarto intento periférico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras 3 intentos o 90 segundos sin lograr el acceso periférico, se considera la vía intraósea. Permite pasar líquidos, sangre y medicamentos.",
+ "pearl": "No se coloca en un hueso fracturado.",
+ "trap": "Perder tiempo con más punciones.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
+   "texto": "de no lograr un acceso periférico en 3 intentos o en máximo 90 segundos debe considerarse un acceso intraóseo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más lenta.",
+  "Correcta: es rápida y confiable.",
+  "No: requiere más tiempo.",
+  "No: ya se superó el límite de intentos."
+ ]
+},
+{
+ "id": "ped-c234",
+ "tipo": "datos",
+ "topic": "Dolor · Escalas en niños: elección según la edad",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Lactante de 11 meses en el posoperatorio, irritable. ¿Qué <span class='hy'>escala</span> usas para medir su dolor?",
+ "options": [
+  "Escala numérica",
+  "Escala visual analógica",
+  "Escala de caras",
+  "Escala FLACC"
+ ],
+ "correct": 3,
+ "whyCorrect": "FLACC evalúa cara, piernas, actividad, llanto y consuelo. Sirve cuando el niño no puede expresar la intensidad del dolor.",
+ "pearl": "La autoevaluación se recomienda desde los 3 a 4 años, y la escala numérica desde los 7 a 8 años.",
+ "trap": "Omitir la medición porque el niño no habla.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
+   "texto": "El observador es quien evalúa el comportamiento del niño ante el dolor, por lo que son especialmente útiles en los pacientes que no pueden expresar la intensidad de este"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere saber contar y entender números.",
+  "No: requiere autoevaluación.",
+  "No: requiere autoevaluación.",
+  "Correcta: se basa en la observación."
+ ]
+},
+{
+ "id": "ped-c235",
+ "tipo": "datos",
+ "topic": "Dolor · Escalas en niños: puntaje FLACC",
+ "difficulty": "dificil",
+ "src": "udea_ped26",
+ "vignette": "Niño de 2 años tras una fractura. Tiene <span class='hy'>mandíbula apretada constante, patea, se arquea rígido, llora sin parar y se calma algo al abrazarlo</span>. ¿Cuál es su puntaje FLACC?",
+ "options": [
+  "5: dolor moderado",
+  "6: dolor moderado",
+  "9: dolor intenso",
+  "10: dolor intenso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cara, piernas, actividad y llanto suman 2 puntos cada uno. El consuelo suma 1 porque se calma con abrazos. El total es 9, y desde 7 el dolor es intenso.",
+ "pearl": "Se repite después del analgésico para medir la respuesta.",
+ "trap": "Sumar 2 puntos en consuelo cuando el niño aún se calma.",
+ "cita": [
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
+   "texto": "1-3: Dolor leve; 4-6: Dolor moderado; 7-10: Dolor intenso"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subestima los hallazgos.",
+  "No: subestima los hallazgos.",
+  "Correcta: 2 + 2 + 2 + 2 + 1.",
+  "No: el consuelo suma 1 punto."
+ ]
 }
 ],
   "fichas": [
