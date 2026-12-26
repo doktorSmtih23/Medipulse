@@ -4,6 +4,12 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"med_hipok22", t:"Hypokalemia in Diabetes Mellitus Setting", r:"Medicina (Kaunas), 2022", y:2022, k:"review", u:"https://doi.org/10.3390/medicina58030431"},
+  {id:"lhiv_histo26", t:"Histoplasmosis: a missing piece in the global efforts to end HIV deaths", r:"The Lancet HIV, 2026", y:2026, k:"review", u:"https://doi.org/10.1016/S2352-3018(26)00006-8"},
+  {id:"ijem_atr26", t:"Approach to Renal Tubular Acidosis – A Review", r:"Indian Journal of Endocrinology and Metabolism, 2026", y:2026, k:"review", u:"https://doi.org/10.4103/ijem.ijem_774_25"},
+  {id:"tif_tdt25", t:"TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia", r:"HemaSphere, 2025", y:2025, k:"guideline", u:"https://doi.org/10.1002/hem3.70095"},
+  {id:"ejci_ea26", t:"Contemporary Management of Aortic Stenosis: Timing of Intervention and Lifetime Valve Management", r:"European Journal of Clinical Investigation, 2026", y:2026, k:"review", u:"https://doi.org/10.1111/eci.70245"},
+  {id:"ap_saf24", t:"Diagnosis and management of antiphospholipid syndrome", r:"Australian Prescriber, 2024", y:2024, k:"review", u:"https://doi.org/10.18773/austprescr.2024.055"},
   {id:"jamaonc_lla25", t:"Management of Adult Acute Lymphoblastic Leukemia: A Review", r:"JAMA Oncology, 2025", y:2025, k:"review", u:"https://doi.org/10.1001/jamaoncol.2025.0613"},
   {id:"ecmm_cripto24", t:"Global guideline for the diagnosis and management of cryptococcosis (ECMM, ISHAM, ASM)", r:"The Lancet Infectious Diseases, 2024", y:2024, k:"guideline", u:"https://doi.org/10.1016/S1473-3099(23)00731-4"},
   {id:"apasl_hemo23", t:"Clinical practice guidelines on hemochromatosis: Asian Pacific Association for the Study of the Liver", r:"Hepatology International, 2023", y:2023, k:"guideline", u:"https://doi.org/10.1007/s12072-023-10510-3"},

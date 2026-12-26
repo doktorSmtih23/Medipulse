@@ -28013,6 +28013,750 @@ MP_CONTENIDO.agregar({
   "No: hay riesgo alto de recaída.",
   "Correcta: logra negativizarla en la mayoría."
  ]
+},
+{
+ "id": "mi-c852",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: confirmar los anticuerpos",
+ "difficulty": "residencia",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 34 años con trombosis venosa profunda sin factor desencadenante. En el estudio tiene <span class='hy'>anticardiolipinas IgG en título alto</span>, medidas una sola vez. Ya está anticoagulada con heparina. ¿Qué necesitas para confirmar el diagnóstico?",
+ "options": [
+  "Repetir los anticuerpos a las 2 semanas",
+  "Biopsiar la pared de la vena que está trombosada",
+  "Repetir los anticuerpos a las 12 semanas",
+  "Demostrar una segunda trombosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico exige anticuerpos persistentes: positivos en dos ocasiones separadas por 12 semanas o más.",
+ "pearl": "Las infecciones y algunos cánceres producen positivos transitorios en título bajo.",
+ "trap": "Dar por hecho el diagnóstico con una sola medición.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Table 2",
+   "texto": "a follow-up test should be performed at least 12 weeks after the initial test to confirm persistence of antibody positivity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede captar un positivo transitorio.",
+  "No: la histología no hace parte del estudio habitual.",
+  "Correcta: demuestra que son persistentes.",
+  "No: basta el primer episodio trombótico."
+ ]
+},
+{
+ "id": "mi-c853",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: anticoagulante a largo plazo",
+ "difficulty": "dificil",
+ "src": "ap_saf24",
+ "vignette": "Hombre de 41 años con embolia pulmonar y <span class='hy'>triple positividad persistente</span> para anticuerpos antifosfolípidos. Pide apixabán para no hacerse controles de INR. ¿Qué anticoagulación recomiendas a largo plazo?",
+ "options": [
+  "Apixabán en dosis plena",
+  "Warfarina con INR de 2 a 3",
+  "Rivaroxabán más aspirina",
+  "Aspirina en dosis baja sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los anticoagulantes orales directos tienen más recurrencia que la warfarina en este síndrome. La anticoagulación es de por vida desde el primer evento.",
+ "pearl": "Un directo solo se considera si no se logra el INR, no hay adherencia al control o la warfarina está contraindicada.",
+ "trap": "Tratarlo como una embolia pulmonar cualquiera.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Pacientes con trombosis",
+   "texto": "Secondary prophylaxis with warfarin is required lifelong from the first thrombotic episode, with a target INR of 2 to 3"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay más tromboembolia recurrente que con warfarina.",
+  "Correcta: es la profilaxis secundaria de elección.",
+  "No: el directo sigue siendo inferior aunque se agregue aspirina.",
+  "No: no basta después de una trombosis."
+ ]
+},
+{
+ "id": "mi-c854",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Síndrome antifosfolípido: falla de varios órganos",
+ "difficulty": "avanzada",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 38 años con síndrome antifosfolípido. Le <span class='hy'>suspendieron la warfarina para una cirugía</span>. Cuatro días después tiene lesión renal aguda, isquemia mesentérica y elevación de troponina. ¿Qué diagnóstico es el más probable?",
+ "options": [
+  "Trombocitopenia inducida por heparina",
+  "Coagulación intravascular por sepsis",
+  "Embolia grasa posoperatoria",
+  "Síndrome antifosfolípido catastrófico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La trombosis simultánea de tres órganos en una paciente con el síndrome es diagnóstica de la forma catastrófica. Suele aparecer al interrumpir la anticoagulación.",
+ "pearl": "Se trata con anticoagulación y corticoide en dosis alta; con frecuencia se sigue de recambio plasmático.",
+ "trap": "Tratar cada órgano por separado sin ver la causa común.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Manifestaciones trombóticas",
+   "texto": "involvement of 3 organs concurrently is diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el inicio ligado a suspender la warfarina.",
+  "No: no hay foco infeccioso descrito.",
+  "No: se presenta con hipoxemia y petequias.",
+  "Correcta: tres órganos con trombosis tras suspender la anticoagulación."
+ ]
+},
+{
+ "id": "mi-c855",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: embarazo con trombosis previa",
+ "difficulty": "dificil",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 29 años con síndrome antifosfolípido y <span class='hy'>trombosis venosa hace 2 años</span>, en tratamiento con warfarina. Tiene 6 semanas de embarazo. ¿Qué indicas?",
+ "options": [
+  "Heparina de bajo peso molecular terapéutica más aspirina",
+  "Heparina de bajo peso molecular profiláctica más aspirina",
+  "Warfarina hasta la semana 12 y luego heparina",
+  "Aspirina en dosis baja hasta el parto"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con antecedente de trombosis la heparina va en dosis terapéutica, junto con aspirina, durante el embarazo y de 6 a 12 semanas después del parto.",
+ "pearl": "Si solo hay antecedente obstétrico, la dosis de heparina es profiláctica.",
+ "trap": "Usar la dosis profiláctica en quien ya tuvo una trombosis.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Pacientes con manifestaciones obstétricas",
+   "texto": "therapeutic-dose low-molecular-weight heparin and low-dose aspirin are recommended for the duration of the pregnancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ya tuvo un evento trombótico.",
+  "No: es la dosis cuando el antecedente es solo obstétrico.",
+  "No: la warfarina produce malformaciones y debe cambiarse.",
+  "No: no protege frente a una nueva trombosis."
+ ]
+},
+{
+ "id": "mi-c856",
+ "tipo": "datos",
+ "topic": "Reumatología · Síndrome antifosfolípido: interferencia en el laboratorio",
+ "difficulty": "avanzada",
+ "src": "ap_saf24",
+ "vignette": "Hombre de 45 años con trombosis venosa, tratado con <span class='hy'>rivaroxabán desde hace un mes</span>. El anticoagulante lúpico sale positivo; anticardiolipinas y anti-beta-2-glicoproteína I son negativas. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Confirma el síndrome y obliga a cambiar a warfarina",
+  "Indica una triple positividad en evolución",
+  "Puede ser un falso positivo por el anticoagulante",
+  "Descarta el síndrome por falta de anticardiolipinas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticoagulantes orales directos interfieren con la prueba de anticoagulante lúpico, incluso en dosis bajas.",
+ "pearl": "La warfarina también interfiere, y puede dar falsos positivos o falsos negativos.",
+ "trap": "Interpretar el anticoagulante lúpico sin revisar los medicamentos.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Table 2",
+   "texto": "Direct-acting oral anticoagulants can interfere with lupus anticoagulant testing and produce false-positive results, even at low doses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta descartar la interferencia y demostrar persistencia.",
+  "No: dos de las tres pruebas son negativas.",
+  "Correcta: el rivaroxabán altera la prueba.",
+  "No: basta un anticuerpo persistente de los tres."
+ ]
+},
+{
+ "id": "mi-c857",
+ "tipo": "datos",
+ "topic": "Cardiología · Estenosis aórtica: grave sin síntomas",
+ "difficulty": "avanzada",
+ "src": "ejci_ea26",
+ "vignette": "Mujer de 76 años, activa y sin síntomas, con estenosis aórtica grave y anatomía apta para implante transcatéter. Pregunta <span class='hy'>qué ganaría al intervenirse ahora</span> en vez de esperar. ¿Qué muestran los ensayos en conjunto?",
+ "options": [
+  "Menos mortalidad cardiovascular a cuatro años",
+  "Menos hospitalizaciones cardiovasculares",
+  "Menos necesidad de marcapasos",
+  "Regresión de la fibrosis miocárdica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El reemplazo temprano redujo las hospitalizaciones cardiovasculares no planeadas y los ataques cerebrovasculares, pero no la mortalidad.",
+ "pearl": "Más de 70% de los asignados a vigilancia terminó intervenido en la mayoría de los ensayos.",
+ "trap": "Prometer que la intervención temprana prolonga la vida.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.1 Estenosis grave asintomática",
+   "texto": "but not all‐cause or cardiovascular mortality at a mean follow‐up of 4.1 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la mortalidad fue similar en el metaanálisis.",
+  "Correcta: 14,6% frente a 31,9%.",
+  "No: el implante puede causar trastornos de conducción.",
+  "No: no fue un beneficio demostrado."
+ ]
+},
+{
+ "id": "mi-c858",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis aórtica: tratamiento para frenar la calcificación",
+ "difficulty": "residencia",
+ "src": "ejci_ea26",
+ "vignette": "Hombre de 68 años con <span class='hy'>estenosis aórtica leve</span>, LDL de 95 mg/dl y sin enfermedad coronaria. Pregunta si hay un medicamento que evite que la válvula empeore. ¿Qué le respondes?",
+ "options": [
+  "Atorvastatina en dosis alta diaria",
+  "Vitamina K2 con vitamina D",
+  "Alendronato semanal",
+  "Ninguno ha demostrado frenarla"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ningún fármaco ha cambiado de forma convincente la historia natural. Estatinas, vitamina K2 y bifosfonatos fallaron en los ensayos.",
+ "pearl": "La lipoproteína(a) es un blanco en estudio.",
+ "trap": "Formular estatina con el fin de frenar la válvula. Se usa por su indicación cardiovascular.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 2 Terapias modificadoras",
+   "texto": "no pharmacologic therapy has convincingly altered the natural history of calcific AS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no redujo la progresión en los ensayos.",
+  "No: el ensayo aleatorizado fue neutro.",
+  "No: no modificó la calcificación valvular.",
+  "Correcta: se hace seguimiento clínico y ecocardiográfico."
+ ]
+},
+{
+ "id": "mi-c859",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis aórtica: moderada en cirugía por otra causa",
+ "difficulty": "dificil",
+ "src": "ejci_ea26",
+ "vignette": "Hombre de 71 años con <span class='hy'>estenosis aórtica moderada</span> asintomática. Será llevado a revascularización coronaria quirúrgica por enfermedad de tres vasos. ¿Qué haces con la válvula?",
+ "options": [
+  "Reemplazarla en la misma cirugía",
+  "Vigilarla con ecocardiograma anual",
+  "Implantarla por catéter antes de la cirugía",
+  "Dilatarla con balón durante la cirugía"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la estenosis moderada, las guías recomiendan el reemplazo solo si el paciente va a cirugía cardíaca por otra indicación.",
+ "pearl": "Los ensayos de implante transcatéter en estenosis moderada siguen en curso; el primero no redujo el desenlace compuesto.",
+ "trap": "Dejarla para después y exponerlo a una segunda esternotomía.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.2 Estenosis moderada",
+   "texto": "recommend AVR in moderate AS only when patients are undergoing cardiac surgery for another indication"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la situación en que la moderada se interviene.",
+  "No: sería adecuado si no fuera a cirugía cardíaca.",
+  "No: no está recomendado en estenosis moderada.",
+  "No: no corrige la válvula de forma duradera."
+ ]
+},
+{
+ "id": "mi-c860",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Estenosis aórtica: descompensación aguda",
+ "difficulty": "dificil",
+ "src": "ejci_ea26",
+ "vignette": "Mujer de 79 años con estenosis aórtica grave en vigilancia, asintomática hace 4 meses. Consulta por <span class='hy'>edema pulmonar y fibrilación auricular nueva</span>. ¿Cómo se clasifica su estado y qué implica?",
+ "options": [
+  "Síndrome valvular estable: seguir la vigilancia",
+  "Síndrome valvular progresivo: control en 6 meses",
+  "Síndrome valvular agudo: peor pronóstico si se retrasa",
+  "Miocardiopatía por taquicardia: controlar la frecuencia"
+ ],
+ "correct": 2,
+ "whyCorrect": "El síndrome valvular agudo incluye edema pulmonar, síncope, clase funcional III–IV, fibrilación auricular nueva o caída de la fracción de eyección mayor de 10%.",
+ "pearl": "Quienes llegan así tienen más del doble de riesgo de muerte, ataque cerebrovascular u hospitalización.",
+ "trap": "Creer que la enfermedad siempre avisa con síntomas leves.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.1 Estenosis grave asintomática",
+   "texto": "patients presenting with AVS who underwent delayed AVR had more than a twofold higher risk of death, stroke, or HF hospitalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya tiene signos y síntomas.",
+  "No: el progresivo cursa con síntomas leves.",
+  "Correcta: cumple dos criterios de la forma aguda.",
+  "No: la valvulopatía grave explica el cuadro."
+ ]
+},
+{
+ "id": "mi-c861",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Talasemia: microcitosis con ferritina normal",
+ "difficulty": "residencia",
+ "src": "tif_tdt25",
+ "vignette": "Mujer de 26 años, asintomática. Hemoglobina 11,1 g/dl, <span class='hy'>VCM 64 fl, recuento de glóbulos rojos alto</span> y ferritina de 70 ng/ml. ¿Qué examen confirma la sospecha principal?",
+ "options": [
+  "Secuenciación del gen de alfaglobina",
+  "Aspirado de médula ósea con tinción de depósitos de hierro",
+  "Prueba terapéutica con hierro oral",
+  "Separación y medición de fracciones de hemoglobina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Excluida la ferropenia, los índices eritrocitarios y la medición de fracciones de hemoglobina identifican al portador de betatalasemia.",
+ "pearl": "El estudio molecular no es necesario en el portador beta, pero sí para confirmar el alfa.",
+ "trap": "Formular hierro a toda anemia microcítica.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Diagnóstico",
+   "texto": "separation and measurement of hemoglobin fractions, are the basis for the identification of β‐thalassemia carriers"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pide si las fracciones son normales y se sospecha alfa.",
+  "No: es invasivo e innecesario con ferritina normal.",
+  "No: la ferritina descarta la ferropenia.",
+  "Correcta: la hemoglobina A2 elevada confirma el rasgo beta."
+ ]
+},
+{
+ "id": "mi-c862",
+ "tipo": "datos",
+ "topic": "Hematología · Talasemia: meta de transfusión",
+ "difficulty": "dificil",
+ "src": "tif_tdt25",
+ "vignette": "Niña de 9 años con betatalasemia dependiente de transfusión, <span class='hy'>sin cardiopatía ni hematopoyesis extramedular</span>. ¿Qué hemoglobina antes de cada transfusión buscas?",
+ "options": [
+  "7 a 8 g/dl",
+  "9,5 a 10,5 g/dl",
+  "11,5 a 12,5 g/dl",
+  "13 a 15 g/dl"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se transfunde cada 2 a 5 semanas para mantener una hemoglobina pretransfusional de 9,5 a 10,5 g/dl. Así se suprime la eritropoyesis ineficaz sin sobrecargar de hierro.",
+ "pearl": "Con cardiopatía o hematopoyesis extramedular la meta sube a 10–11 g/dl.",
+ "trap": "Aplicar el umbral de 7 g/dl que se usa en el paciente hospitalizado.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Transfusión, recomendación 10",
+   "texto": "targeting a pretransfusion hemoglobin of 9.5–10.5 g/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: permite deformidad ósea y esplenomegalia.",
+  "Correcta: es la meta habitual.",
+  "No: aumenta la carga de hierro sin beneficio.",
+  "No: es el límite después de transfundir."
+ ]
+},
+{
+ "id": "mi-c863",
+ "tipo": "conducta",
+ "topic": "Hematología · Talasemia: sobrecarga de hierro en el corazón",
+ "difficulty": "avanzada",
+ "src": "tif_tdt25",
+ "vignette": "Joven de 17 años con betatalasemia mayor. Ferritina de 1.900 ng/ml, estable, y sin síntomas. Preguntan <span class='hy'>cómo saber si tiene hierro en el corazón</span>. ¿Qué solicitas?",
+ "options": [
+  "Resonancia cardíaca con T2*",
+  "Ferritina cada mes",
+  "Concentración hepática de hierro",
+  "Biopsia endomiocárdica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El T2* miocárdico mide el hierro del corazón y estima el riesgo de falla cardíaca. Se hace cada año desde los 8 a 10 años.",
+ "pearl": "El corazón acumula hierro más tarde que el hígado y también lo pierde más despacio.",
+ "trap": "Confiar en la ferritina o en el hierro hepático para estimar el corazón.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Sobrecarga de hierro, recomendación 5",
+   "texto": "LIC assessment cannot predict (or replace) mT2* assessment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la prueba que lo mide de forma directa y no invasiva.",
+  "No: refleja la tendencia global, no el corazón.",
+  "No: no predice el hierro miocárdico.",
+  "No: es invasiva y no hace falta."
+ ]
+},
+{
+ "id": "mi-c864",
+ "tipo": "conducta",
+ "topic": "Hematología · Talasemia: opción curativa",
+ "difficulty": "dificil",
+ "src": "tif_tdt25",
+ "vignette": "Niño de 5 años con betatalasemia dependiente de transfusión, bien quelado y sin daño orgánico. Tiene un <span class='hy'>hermano sano HLA idéntico</span>. ¿Qué recomiendas a la familia?",
+ "options": [
+  "Luspatercept desde ahora",
+  "Esplenectomía y seguir con las transfusiones",
+  "Trasplante de progenitores hematopoyéticos",
+  "Esperar la terapia génica a los 12 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "El trasplante se ofrece a edad temprana, antes de que aparezcan complicaciones por hierro, si hay donante HLA idéntico.",
+ "pearl": "Hasta los 14 años con hermano idéntico, el trasplante sigue siendo la opción curativa preferida.",
+ "trap": "Esperar a que haya complicaciones para plantear el trasplante.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Trasplante, recomendación 1",
+   "texto": "should be offered to TDT patients and their parents at an early age, before complications due to iron overload develop"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda en adultos y no cura.",
+  "No: no cura y aumenta infecciones y trombosis.",
+  "Correcta: es curativo y tiene el mejor resultado a esta edad.",
+  "No: retrasa una curación disponible."
+ ]
+},
+{
+ "id": "mi-c865",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Acidosis tubular renal: cálculos y debilidad",
+ "difficulty": "residencia",
+ "src": "ijem_atr26",
+ "vignette": "Mujer de 39 años con ojo y boca secos, cálculos renales y debilidad. Potasio 2,4 mEq/l, bicarbonato 13 mEq/l, cloro alto, <span class='hy'>brecha aniónica normal y pH urinario de 6,8</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Acidosis tubular renal distal",
+  "Acidosis tubular renal proximal",
+  "Acidosis tubular renal tipo 4",
+  "Diarrea crónica por laxantes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Orina alcalina en plena acidosis indica que el túbulo distal no secreta hidrogeniones. Hipopotasemia y cálculos completan el cuadro.",
+ "pearl": "El síndrome de Sjögren es una causa clásica en la mujer adulta.",
+ "trap": "Llamarla proximal por el potasio bajo, que está en ambas.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Tipo 1",
+   "texto": "the presence of inappropriately alkaline urine (pH > 5.3) in the presence of moderate-to-severe metabolic acidosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: pH urinario alto, potasio bajo y cálculos.",
+  "No: con bicarbonato tan bajo la orina se acidifica.",
+  "No: cursa con potasio alto.",
+  "No: el riñón acidificaría la orina y no habría síndrome seco que lo explique."
+ ]
+},
+{
+ "id": "mi-c866",
+ "tipo": "datos",
+ "topic": "Nefrología · Acidosis tubular renal: brecha aniónica urinaria",
+ "difficulty": "dificil",
+ "src": "ijem_atr26",
+ "vignette": "Hombre de 50 años con acidosis metabólica, cloro alto y brecha aniónica normal. En orina: sodio 20, potasio 15 y <span class='hy'>cloro 80 mmol/l</span>. ¿Qué te dice la brecha aniónica urinaria?",
+ "options": [
+  "Es positiva: apoya una causa tubular distal",
+  "Es positiva: apoya una acidosis tipo 4",
+  "Es negativa: confirma una causa proximal",
+  "Es negativa: apoya una pérdida intestinal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sodio más potasio menos cloro da −45. El riñón excreta amonio como debe, lo que orienta a una pérdida digestiva de bicarbonato.",
+ "pearl": "Una brecha negativa no descarta la forma proximal.",
+ "trap": "Olvidar que el amonio no se mide: se infiere por el cloro que lo acompaña.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Paso 2",
+   "texto": "A negative UAG indicates appropriate renal response to acidosis and suggests extrarenal bicarbonate loss"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cálculo da un valor negativo.",
+  "No: el cálculo da un valor negativo.",
+  "No: es compatible, pero no la confirma.",
+  "Correcta: 20 + 15 − 80 = −45."
+ ]
+},
+{
+ "id": "mi-c867",
+ "tipo": "conducta",
+ "topic": "Nefrología · Acidosis tubular renal: elección del álcali",
+ "difficulty": "dificil",
+ "src": "ijem_atr26",
+ "vignette": "Mujer de 28 años con acidosis tubular renal distal. Tiene <span class='hy'>potasio de 3,0 mEq/l, nefrocalcinosis e hipocitraturia</span>. ¿Qué tratamiento eliges?",
+ "options": [
+  "Bicarbonato de sodio",
+  "Citrato de potasio",
+  "Hidroclorotiazida",
+  "Fludrocortisona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El citrato de potasio corrige la acidosis, repone potasio y sube el citrato urinario, que protege de los cálculos.",
+ "pearl": "La dosis inicial es de 2 a 4 mEq/kg/día. La forma proximal necesita mucho más: 10 a 15.",
+ "trap": "Usar bicarbonato de sodio: la carga de sodio aumenta la calciuria.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Manejo del tipo 1",
+   "texto": "Potassium citrate is preferred over sodium bicarbonate because administration of sodium bicarbonate raises extracellular fluid volume and increases hypercalciuria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el calcio en la orina.",
+  "Correcta: corrige los tres problemas.",
+  "No: baja más el potasio.",
+  "No: se usa en la prueba diagnóstica y baja el potasio."
+ ]
+},
+{
+ "id": "mi-c868",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Acidosis tubular renal: potasio alto en el diabético",
+ "difficulty": "residencia",
+ "src": "ijem_atr26",
+ "vignette": "Hombre de 63 años con diabetes de 18 años, TFG de 48 ml/min y sin medicamentos que alteren el potasio. Tiene <span class='hy'>potasio de 5,9 mEq/l, bicarbonato de 18</span> y brecha aniónica normal. ¿Cuál es el mecanismo más probable?",
+ "options": [
+  "Defecto de la bomba de hidrogeniones distal",
+  "Pérdida proximal de bicarbonato",
+  "Hipoaldosteronismo hiporreninémico",
+  "Retención de ácidos orgánicos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La acidosis tubular tipo 4 se debe a falta de aldosterona o resistencia a ella. La nefropatía diabética es su causa más común.",
+ "pearl": "Los IECA, ARA II, AINE, heparina y trimetoprim la causan o la empeoran.",
+ "trap": "Atribuir el potasio a la falla renal cuando la TFG aún es suficiente.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Introducción",
+   "texto": "most often resulting from diabetic nephropathy with hyporeninemic hypoaldosteronism"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cursa con potasio bajo.",
+  "No: cursa con potasio bajo.",
+  "Correcta: explica el potasio alto con acidosis leve.",
+  "No: la brecha aniónica estaría elevada."
+ ]
+},
+{
+ "id": "mi-c869",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Histoplasmosis: úlceras y pancitopenia en VIH",
+ "difficulty": "residencia",
+ "src": "lhiv_histo26",
+ "vignette": "Hombre de 33 años con VIH sin tratamiento y CD4 de 40. Lleva 5 semanas con fiebre y pérdida de peso. Tiene hepatoesplenomegalia, pancitopenia, LDH muy alta y <span class='hy'>úlceras orales con pápulas en la cara</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Leishmaniasis visceral",
+  "Histoplasmosis diseminada",
+  "Tuberculosis miliar",
+  "Linfoma no Hodgkin de alto grado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Fiebre, compromiso reticuloendotelial y lesiones mucocutáneas en VIH avanzado orientan a histoplasmosis. En América Latina las lesiones de piel y mucosas son un rasgo predominante.",
+ "pearl": "Puede complicarse con crisis suprarrenal o síndrome hemofagocítico.",
+ "trap": "Empezar tratamiento antituberculoso sin buscar el hongo.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Presentación clínica",
+   "texto": "The presence of oropharyngeal ulcers and skin lesions could help to differentiate histoplasmosis from other opportunistic infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no suele dar úlceras orales con pápulas faciales.",
+  "Correcta: las lesiones mucocutáneas inclinan el diagnóstico.",
+  "No: se parece y puede coexistir, pero explica menos las lesiones.",
+  "No: es posible, pero menos probable con este conjunto."
+ ]
+},
+{
+ "id": "mi-c870",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: prueba inicial",
+ "difficulty": "dificil",
+ "src": "lhiv_histo26",
+ "vignette": "Mujer de 37 años con VIH avanzado, fiebre, citopenias y sospecha de histoplasmosis diseminada. El laboratorio dispone de varias pruebas. ¿Cuál da <span class='hy'>el resultado más rápido y sensible</span>?",
+ "options": [
+  "Anticuerpos por inmunodifusión",
+  "Cultivo de médula ósea",
+  "Beta-D-glucano en suero",
+  "Antígeno en orina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El antígeno en orina es rápido, no invasivo y muy sensible cuando la carga fúngica es alta, como en el VIH avanzado.",
+ "pearl": "El cultivo confirma, pero puede tardar hasta 6 semanas.",
+ "trap": "Descartar la enfermedad con una serología negativa: en VIH avanzado suele ser falsamente negativa.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Resumen",
+   "texto": "antigen tests are highly sensitive and specific and provide the best tool for early diagnosis of disseminated histoplasmosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respuesta de anticuerpos es pobre en VIH avanzado.",
+  "No: es específico, pero demora semanas.",
+  "No: es poco específico.",
+  "Correcta: mejor rendimiento y velocidad."
+ ]
+},
+{
+ "id": "mi-c871",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: forma grave",
+ "difficulty": "dificil",
+ "src": "lhiv_histo26",
+ "vignette": "Hombre de 30 años con VIH e histoplasmosis diseminada confirmada. Está <span class='hy'>hipotenso, con falla renal y trombocitopenia</span>. ¿Qué tratamiento de inducción inicias?",
+ "options": [
+  "Anfotericina B liposomal",
+  "Itraconazol oral con dosis de carga",
+  "Fluconazol intravenoso en dosis alta",
+  "Anfotericina B desoxicolato"
+ ],
+ "correct": 0,
+ "whyCorrect": "La inducción de la forma moderada a grave es anfotericina B liposomal por 2 semanas. Es más eficaz y segura que el desoxicolato.",
+ "pearl": "Luego se da itraconazol hasta completar al menos 12 meses.",
+ "trap": "Usar itraconazol desde el inicio, que solo sirve en la enfermedad leve.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Tratamiento",
+   "texto": "which has a superior efficacy and safety profile compared with amphotericin B deoxycholate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: primera línea en enfermedad grave.",
+  "No: se reserva para la forma leve y la consolidación.",
+  "No: es menos eficaz contra este hongo.",
+  "No: es más tóxica, sobre todo con falla renal."
+ ]
+},
+{
+ "id": "mi-c872",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: coinfección con tuberculosis",
+ "difficulty": "avanzada",
+ "src": "lhiv_histo26",
+ "vignette": "Mujer de 42 años con VIH, en consolidación con itraconazol por histoplasmosis. Le diagnostican <span class='hy'>tuberculosis pulmonar sensible</span>. ¿Cuál es el principal ajuste que debes considerar?",
+ "options": [
+  "Suspender el itraconazol durante la tuberculosis",
+  "Reducir la dosis de itraconazol a la mitad",
+  "Cambiar la rifampicina por rifabutina",
+  "Cambiar la isoniazida por moxifloxacina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La rifampicina induce CYP3A4 y baja cerca de 90% el itraconazol. La rifabutina induce mucho menos.",
+ "pearl": "El efavirenz también reduce el itraconazol.",
+ "trap": "Combinar los esquemas estándar sin revisar interacciones.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Coinfección con tuberculosis",
+   "texto": "Rifampicin is a potent CYP3A4 inducer and co-administration with itraconazole markedly reduces (around 90%) itraconazole levels"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja sin tratamiento la histoplasmosis.",
+  "No: empeora la exposición, que ya caería.",
+  "Correcta: conserva ambos tratamientos.",
+  "No: la isoniazida no es la que causa la interacción."
+ ]
+},
+{
+ "id": "mi-c873",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipopotasemia: hipopotasemia que no corrige",
+ "difficulty": "residencia",
+ "src": "med_hipok22",
+ "vignette": "Hombre de 58 años que toma furosemida, con diarrea. Tiene potasio de 2,7 mEq/l. Tras <span class='hy'>dos días de cloruro de potasio en dosis adecuada sigue en 2,8</span>. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis de potasio",
+  "Medir y corregir el magnesio",
+  "Agregar bicarbonato de sodio",
+  "Pedir renina y aldosterona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El déficit de magnesio impide corregir el potasio, porque mantiene su pérdida renal. Diuréticos de asa y diarrea bajan ambos.",
+ "pearl": "El magnesio se corrige antes de reponer el potasio.",
+ "trap": "Subir la dosis de potasio una y otra vez.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.6 Manejo",
+   "texto": "deficiency may prevent the correction of hypokalemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: seguirá perdiéndose por la orina.",
+  "Correcta: es una causa corregible de falta de respuesta.",
+  "No: desplaza potasio a la célula y lo baja más.",
+  "No: hay una causa evidente que resolver primero."
+ ]
+},
+{
+ "id": "mi-c874",
+ "tipo": "datos",
+ "topic": "Nefrología · Hipopotasemia: origen de la pérdida",
+ "difficulty": "dificil",
+ "src": "med_hipok22",
+ "vignette": "Mujer de 24 años con debilidad y potasio de 2,6 mEq/l. Niega vómito y medicamentos. El <span class='hy'>potasio en orina al azar es de 9 mEq/l</span>. ¿Qué causa es la más compatible?",
+ "options": [
+  "Uso oculto de diuréticos",
+  "Hiperaldosteronismo primario",
+  "Síndrome de Gitelman",
+  "Abuso de laxantes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un potasio urinario menor de 20 mEq/l indica que el riñón ahorra potasio: la pérdida es extrarrenal.",
+ "pearl": "Un valor mayor de 20 mEq/l sugiere pérdida renal.",
+ "trap": "Buscar enfermedades suprarrenales antes de mirar el potasio urinario.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.5.1 Excreción de potasio",
+   "texto": "20 mEq/L suggests extrarenal etiology"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el potasio urinario estaría alto mientras actúan.",
+  "No: aumenta la excreción renal de potasio.",
+  "No: es una pérdida renal.",
+  "Correcta: pérdida intestinal con riñón que conserva potasio."
+ ]
+},
+{
+ "id": "mi-c875",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipopotasemia: acidosis y potasio bajo",
+ "difficulty": "avanzada",
+ "src": "med_hipok22",
+ "vignette": "Hombre de 36 años con acidosis tubular distal. Llega con parálisis flácida, <span class='hy'>potasio de 1,9 mEq/l y bicarbonato de 10 mEq/l</span>. ¿Qué corriges primero?",
+ "options": [
+  "El potasio, y después la acidosis",
+  "La acidosis, y después el potasio",
+  "Ambos en la misma infusión",
+  "La acidosis, con hiperventilación asistida"
+ ],
+ "correct": 0,
+ "whyCorrect": "El bicarbonato mete potasio a la célula. Si se da primero, baja aún más un potasio que ya es peligroso.",
+ "pearl": "Con infusión rápida de potasio se requiere vía central y monitoreo electrocardiográfico continuo.",
+ "trap": "Dar bicarbonato de inmediato por el pH bajo.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.6 Manejo",
+   "texto": "correction of hypokalemia should be performed before administration of bicarbonate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita que el potasio caiga más.",
+  "No: el bicarbonato bajaría aún más el potasio.",
+  "No: el bicarbonato simultáneo anula parte de la reposición.",
+  "No: la alcalosis también baja el potasio."
+ ]
 }
 ],
   "fichas": [
