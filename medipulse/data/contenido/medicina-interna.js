@@ -17820,6 +17820,537 @@ MP_CONTENIDO.agregar({
   "No: es una contraindicación relativa.",
   "No: es relativa y depende de la cicatrización."
  ]
+},
+{
+ "id": "mi-c525",
+ "tipo": "conducta",
+ "topic": "Infectología · VIH y sistema nervioso: lesiones en anillo",
+ "difficulty": "residencia",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 34 años con VIH sin tratamiento y CD4 de 42 células/mm³. Tiene cefalea, hemiparesia y una convulsión. La resonancia muestra <span class='hy'>varias lesiones con realce en anillo en los ganglios basales</span>. IgG para toxoplasma positiva. ¿Qué inicias?",
+ "options": [
+  "Aciclovir intravenoso",
+  "Pirimetamina más sulfadiazina",
+  "Anfotericina B liposomal",
+  "Ganciclovir intravenoso"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con CD4 menor de 100, lesiones focales en anillo e IgG positiva, la primera sospecha es toxoplasmosis cerebral. Se trata 6 semanas y luego se da profilaxis secundaria.",
+ "pearl": "El trimetoprim-sulfametoxazol es la alternativa si no hay pirimetamina.",
+ "trap": "Hacer una biopsia antes de una prueba terapéutica.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
+   "texto": "la toxoplasmosis cerebral es una de las primeras etiologías a descartar"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata la encefalitis por herpes.",
+  "Correcta: trata la causa más probable.",
+  "No: trata la meningitis criptocócica.",
+  "No: trata la infección por citomegalovirus."
+ ]
+},
+{
+ "id": "mi-c526",
+ "tipo": "conducta",
+ "topic": "Infectología · VIH y sistema nervioso: hipertensión intracraneal por criptococo",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 40 años con VIH y meningitis por criptococo en tratamiento de inducción. Persisten la cefalea y el vómito. La <span class='hy'>presión de apertura es de 38 cmH₂O</span> y la imagen no muestra masas. ¿Qué haces?",
+ "options": [
+  "Acetazolamida oral",
+  "Dexametasona intravenosa",
+  "Punciones lumbares evacuadoras",
+  "Manitol intravenoso"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipertensión intracraneal por criptococo se maneja con punciones lumbares terapéuticas seriadas. Aumenta la mortalidad si no se controla.",
+ "pearl": "La inducción combina anfotericina B liposomal y flucitosina.",
+ "trap": "Usar esteroides o manitol como en el edema por tumor.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
+   "texto": "Punciones lumbares terapéuticas seriadas para la hipertensión intracraneal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda en este contexto.",
+  "No: no es útil y puede empeorar la infección.",
+  "Correcta: alivia la presión de forma directa.",
+  "No: no corrige el mecanismo."
+ ]
+},
+{
+ "id": "mi-c527",
+ "tipo": "diagnostico",
+ "topic": "Infectología · VIH y sistema nervioso: lesiones de sustancia blanca",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 45 años con VIH y CD4 de 60 células/mm³. En semanas desarrolla ataxia, hemiparesia y cambios de conducta. La resonancia muestra <span class='hy'>lesiones asimétricas de sustancia blanca, sin realce ni efecto de masa</span>. ¿Qué prueba del LCR orienta el diagnóstico?",
+ "options": [
+  "Antígeno de criptococo",
+  "PCR para virus JC",
+  "PCR para citomegalovirus",
+  "PCR para toxoplasma"
+ ],
+ "correct": 1,
+ "whyCorrect": "El cuadro sugiere leucoencefalopatía multifocal progresiva por virus JC. El tratamiento es iniciar u optimizar la terapia antirretroviral, con vigilancia del síndrome inflamatorio de reconstitución inmune.",
+ "pearl": "La toxoplasmosis suele dar lesiones con realce y efecto de masa.",
+ "trap": "Tratar como toxoplasmosis toda lesión cerebral en VIH.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
+   "texto": "PCR para el virus JC en LCR (E 98 %, S 76 %)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la criptococosis causa sobre todo meningitis.",
+  "Correcta: es el agente de la leucoencefalopatía multifocal.",
+  "No: causa ventriculitis o encefalitis periventricular.",
+  "No: causa lesiones con realce en anillo."
+ ]
+},
+{
+ "id": "mi-c528",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV: ictus del despertar",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 66 años que despertó con afasia y hemiparesia derecha; NIHSS 11. Se acostó bien hace 8 horas y la encontraron hace 2. Sin oclusión de gran vaso. La resonancia muestra <span class='hy'>lesión en difusión sin cambios en FLAIR</span>. No tiene contraindicaciones. ¿Qué haces?",
+ "options": [
+  "Trombólisis intravenosa",
+  "Solo aspirina: pasaron más de 4,5 horas",
+  "Trombectomía mecánica",
+  "Anticoagulación con heparina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La discordancia entre difusión y FLAIR sugiere un inicio reciente. Permite seleccionar para trombólisis a pacientes con ictus del despertar o de hora desconocida.",
+ "pearl": "Si el FLAIR ya es positivo, el infarto probablemente lleva más de 4,5 horas.",
+ "trap": "Descartar la trombólisis solo porque no se conoce la hora de inicio.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV",
+   "texto": "siempre y cuando existan en la RM cambios de señal en DWI y ausencia de cambios en FLAIR (discordancia DWI/FLAIR)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la imagen apoya un inicio reciente.",
+  "No: la imagen amplía la selección.",
+  "No: no tiene oclusión de gran vaso.",
+  "No: no es el tratamiento agudo."
+ ]
+},
+{
+ "id": "mi-c529",
+ "tipo": "datos",
+ "topic": "Neurología · ACV: dosis de tenecteplasa",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 120 kg con ACV isquémico de 2 horas y sin contraindicaciones. Vas a usar <span class='hy'>tenecteplasa en bolo único</span>. ¿Qué dosis das?",
+ "options": [
+  "10 mg",
+  "25 mg",
+  "30 mg",
+  "50 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis en el ACV es 0,25 mg/kg con un máximo de 25 mg. Por peso serían 30 mg, así que se aplica el tope.",
+ "pearl": "La dosis para el infarto de miocardio es mayor y no se debe usar en el ACV.",
+ "trap": "Calcular por peso y olvidar el máximo.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV",
+   "texto": "dosis de 0.25 mg/Kg único bolo, dosis maxima de 25 mg"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una dosis insuficiente.",
+  "Correcta: es la dosis máxima.",
+  "No: supera el máximo.",
+  "No: supera el máximo y aumenta el sangrado."
+ ]
+},
+{
+ "id": "mi-c530",
+ "tipo": "conducta",
+ "topic": "Hematología · Anticoagulación perioperatoria: DOAC y cirugía mayor",
+ "difficulty": "residencia",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 70 años con fibrilación auricular que toma apixabán. Tiene función renal normal. Se programa un <span class='hy'>reemplazo total de cadera</span>. ¿Cuándo suspendes el apixabán?",
+ "options": [
+  "Un día antes",
+  "Dos días antes",
+  "Cinco días antes",
+  "Siete días antes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía ortopédica mayor tiene alto riesgo de sangrado: los anticoagulantes orales directos se suspenden dos días antes. Con riesgo bajo o moderado se suspenden un día antes.",
+ "pearl": "No se necesita terapia puente con heparina.",
+ "trap": "Aplicar los cinco días de la warfarina a un anticoagulante directo.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
+   "texto": "Los DOAC se interrumpen 1 día antes de procedimientos con bajo riesgo de sangrado y dos días antes de procedimientos con alto riesgo de sangrado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el tiempo con riesgo bajo o moderado.",
+  "Correcta: es una cirugía de alto riesgo de sangrado.",
+  "No: es el tiempo de la warfarina.",
+  "No: prolonga el riesgo de trombosis."
+ ]
+},
+{
+ "id": "mi-c531",
+ "tipo": "conducta",
+ "topic": "Hematología · Anticoagulación perioperatoria: reinicio del DOAC",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 74 años que toma rivaroxabán. Tuvo una <span class='hy'>resección intestinal mayor por cáncer hace 12 horas</span>, sin sangrado. ¿Cuándo reinicias la dosis plena?",
+ "options": [
+  "Esta noche",
+  "A las 24 horas de la cirugía",
+  "De 48 a 72 horas tras la cirugía",
+  "A los 14 días de la cirugía"
+ ],
+ "correct": 2,
+ "whyCorrect": "Después de un procedimiento con alto riesgo de sangrado, el anticoagulante directo se reinicia a las 48 a 72 horas. Con riesgo bajo se reinicia a las 24 horas.",
+ "pearl": "Mientras tanto se puede usar tromboprofilaxis en dosis baja.",
+ "trap": "Reiniciar pronto porque hace efecto en pocas horas.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
+   "texto": "48 a 72 horas después de los procedimientos con alto riesgo de sangrado"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de sangrado es alto.",
+  "No: es el tiempo con riesgo bajo.",
+  "Correcta: equilibra sangrado y trombosis.",
+  "No: prolonga el riesgo de embolia."
+ ]
+},
+{
+ "id": "mi-c532",
+ "tipo": "conducta",
+ "topic": "Hematología · Anticoagulación perioperatoria: terapia puente",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "¿En cuál de estos pacientes que toman warfarina valoras la <span class='hy'>terapia puente con heparina</span> antes de una cirugía electiva?",
+ "options": [
+  "Fibrilación auricular con CHA₂DS₂-VASc de 3",
+  "Prótesis aórtica mecánica sin fibrilación",
+  "Trombosis venosa profunda de hace 2 años",
+  "Prótesis mitral mecánica"
+ ],
+ "correct": 3,
+ "whyCorrect": "La terapia puente se valora con riesgo tromboembólico alto: prótesis mitral mecánica, fibrilación auricular con CHA₂DS₂-VASc de 7 o más, o trombosis en los últimos 3 meses.",
+ "pearl": "En los demás casos aumenta el sangrado sin reducir los eventos embólicos.",
+ "trap": "Dar heparina a todo paciente que suspende la warfarina.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
+   "texto": "alto riesgo (Válvula mitral mecánica, fibrilación auricular con CHA2DS2 Vasc score ≥7, TEP/TVP en últimos 3 meses)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su riesgo no es alto.",
+  "No: su riesgo es bajo sin fibrilación auricular.",
+  "No: el evento no es reciente.",
+  "Correcta: tiene alto riesgo de trombosis."
+ ]
+},
+{
+ "id": "mi-c533",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Riñón trasplantado: interacción con tacrolimus",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 38 años con trasplante renal hace 4 meses. Su creatinina pasó de 1,1 a 1,8 mg/dL. Hace una semana inició <span class='hy'>claritromicina</span>. Tiene temblor. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Rechazo hiperagudo",
+  "Estenosis de la arteria renal",
+  "Toxicidad por tacrolimus",
+  "Recurrencia de la enfermedad de base"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los macrólidos y los azoles elevan los niveles de los inhibidores de la calcineurina, que son nefrotóxicos. Se miden los niveles y se revisan las interacciones.",
+ "pearl": "El temblor y la hipertensión apoyan la toxicidad.",
+ "trap": "Tratar un rechazo sin medir los niveles del inmunosupresor.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el paciente trasplantado de riñón",
+   "texto": "Interacciones (azoles, macrólidos, antiepilépticos, jugo de toronja)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ocurre en horas o días tras el trasplante.",
+  "No: es más propia de la etapa tardía.",
+  "Correcta: la claritromicina eleva sus niveles.",
+  "No: es más propia de la etapa tardía."
+ ]
+},
+{
+ "id": "mi-c534",
+ "tipo": "conducta",
+ "topic": "Nefrología · Riñón trasplantado: primera semana",
+ "difficulty": "residencia",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 50 años, segundo día tras un trasplante renal. Estaba orinando bien y de forma <span class='hy'>súbita queda en anuria</span>. La sonda está permeable. ¿Qué pides de inmediato?",
+ "options": [
+  "Ecografía Doppler del injerto",
+  "Carga viral de virus BK",
+  "Anticuerpos donante específicos",
+  "Biopsia programada en una semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "La anuria súbita en la primera semana obliga a descartar una trombosis arterial o venosa del injerto. El Doppler urgente es el primer estudio.",
+ "pearl": "El tiempo desde el trasplante orienta la causa.",
+ "trap": "Atribuir la anuria a necrosis tubular sin evaluar los vasos.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el paciente trasplantado de riñón",
+   "texto": "Ecografía Doppler renal urgente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evalúa el flujo del injerto.",
+  "No: esa infección aparece más tarde.",
+  "No: no descarta una trombosis urgente.",
+  "No: retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c535",
+ "tipo": "conducta",
+ "topic": "Reanimación · Paro traumático: toracotomía de reanimación",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 24 años con herida por arma cortopunzante precordial. Pierde el pulso al ingresar; <span class='hy'>lleva 5 minutos de RCP</span>. La ecografía muestra taponamiento. Hay cirujano en la sala. ¿Qué sigue?",
+ "options": [
+  "Continuar RCP y epinefrina cada 3 minutos",
+  "Toracotomía de reanimación",
+  "Terminar la reanimación",
+  "Tomografía de tórax"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el trauma penetrante de tórax, la toracotomía de reanimación se indica con menos de 15 minutos de RCP. Permite liberar el taponamiento y controlar la lesión.",
+ "pearl": "En el trauma cerrado el límite es de 10 minutos.",
+ "trap": "Tratar el paro traumático como uno de origen cardíaco.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación del paciente en paro cardiaco de origen traumático",
+   "texto": "Trauma cerrado de tórax RCCP menor 10 minutos Trauma tórax penetrante RCCP menor 15 minutos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no corrige la causa mecánica.",
+  "Correcta: corrige una causa reversible.",
+  "No: tiene una causa tratable.",
+  "No: no se traslada a un paciente en paro."
+ ]
+},
+{
+ "id": "mi-c536",
+ "tipo": "conducta",
+ "topic": "Reanimación · Ecografía en el paro: cuándo interpretar la imagen",
+ "difficulty": "residencia",
+ "src": "udea_urg26",
+ "vignette": "Durante una RCP quieres usar ecografía cardíaca <span class='hy'>sin prolongar las pausas</span>. ¿Cuál es la mejor forma de hacerlo?",
+ "options": [
+  "Buscar la ventana cuando se detienen las compresiones",
+  "Pausar 20 segundos para tener buena imagen",
+  "Interpretar en vivo durante la pausa",
+  "Grabar en la pausa e interpretar durante las compresiones"
+ ],
+ "correct": 3,
+ "whyCorrect": "La sonda se ubica antes de la pausa, se graba un clip corto y se interpreta al reanudar las compresiones. La pausa no debe pasar de 10 segundos.",
+ "pearl": "La ventana subxifoidea interfiere menos con las manos y los parches.",
+ "trap": "Buscar una imagen perfecta a costa de la perfusión.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo: guía para la reanimación",
+   "texto": "Debe grabar el clip (\"Save\") y analizarlo mientras se reanudan las compresiones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la sonda debe estar ubicada antes.",
+  "No: supera el máximo de 10 segundos.",
+  "No: prolonga la pausa.",
+  "Correcta: separa la captura de la interpretación."
+ ]
+},
+{
+ "id": "mi-c537",
+ "tipo": "conducta",
+ "topic": "Reanimación · Ecografía en el paro: actividad eléctrica con contracción",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Hombre de 61 años con choque séptico que queda sin pulso palpable. El monitor muestra ritmo sinusal y la ecografía muestra <span class='hy'>contracción organizada del ventrículo izquierdo</span>. ¿Cómo lo manejas?",
+ "options": [
+  "Terminar la reanimación",
+  "Desfibrilar de inmediato",
+  "Observar sin intervenir",
+  "Soporte agresivo con vasopresor"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es una pseudoactividad eléctrica sin pulso: el corazón se contrae, pero la presión no alcanza para palpar el pulso. Tiene mejor pronóstico y necesita vasopresores o inotrópicos y corregir la causa.",
+ "pearl": "La ecografía la distingue de la actividad eléctrica sin contracción.",
+ "trap": "Suspender los esfuerzos porque no se palpa el pulso.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo: guía para la reanimación",
+   "texto": "Estos pacientes tienen mayor supervivencia y requieren un manejo hemodinámico agresivo (vasopresores/inotrópicos)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene mayor supervivencia.",
+  "No: el ritmo no es desfibrilable.",
+  "No: está en choque profundo.",
+  "Correcta: trata la hipotensión extrema."
+ ]
+},
+{
+ "id": "mi-c538",
+ "tipo": "conducta",
+ "topic": "Urgencias · Líquidos en el paciente congestivo: responde pero no tolera",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 68 años con sepsis y falla cardíaca, hipotensa. El gasto sube 14 % al elevar las piernas. La ecografía muestra <span class='hy'>líneas B difusas y congestión venosa grave</span>. ¿Qué haces?",
+ "options": [
+  "Bolo de 30 mL/kg",
+  "Iniciar vasopresor",
+  "Diurético como única medida",
+  "Bolos de 500 mL hasta que no responda"
+ ],
+ "correct": 1,
+ "whyCorrect": "Responde a líquidos, pero no los tolera. En ese perfil se favorecen los vasoactivos y se evita agregar volumen.",
+ "pearl": "Responder a líquidos no significa necesitarlos.",
+ "trap": "Dar volumen solo porque la prueba dinámica fue positiva.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo",
+   "texto": "la reanimación hídrica debe basarse en la evaluación integrada de respuesta y tolerancia a fluidos"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, perfiles hemodinámicos (respuesta, tolerancia, manejo)",
+   "texto": "Respuesta a fluidos Tolerancia a fluidos Manejo hemodinámico Presente Presente Volumen Negativo Presente Manejo conservador con líquidos Negativo Negativo Favorecer eliminación Presente Negativo Vasoactivos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrava la congestión.",
+  "Correcta: mejora la perfusión sin más volumen.",
+  "No: no corrige la hipotensión.",
+  "No: agrava la congestión."
+ ]
+},
+{
+ "id": "mi-c539",
+ "tipo": "datos",
+ "topic": "Urgencias · Líquidos en el paciente congestivo: definir la respuesta",
+ "difficulty": "dificil",
+ "src": "udea_urg26",
+ "vignette": "Haces una elevación pasiva de las piernas en un paciente en choque. ¿Qué cambio indica que <span class='hy'>responde a líquidos</span>?",
+ "options": [
+  "Aumento del volumen sistólico ≥10 %",
+  "Aumento de la presión venosa central ≥5 mmHg",
+  "Reducción del lactato ≥5 %",
+  "Aumento de la frecuencia cardíaca ≥10 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "La respuesta a líquidos es un aumento del gasto cardíaco o del volumen sistólico de 10 a 15 % o más al aumentar la precarga.",
+ "pearl": "Hasta la mitad de los pacientes en UCI no responde a líquidos.",
+ "trap": "Usar la presión venosa central para predecir la respuesta.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo",
+   "texto": "incremento del gasto cardíaco o del volumen sistólico ≥10–15 % tras aumento de la precarga"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mide el efecto sobre el flujo.",
+  "No: indica presión, no flujo.",
+  "No: cambia más lento y no mide la precarga.",
+  "No: no indica mayor volumen sistólico."
+ ]
+},
+{
+ "id": "mi-c540",
+ "tipo": "conducta",
+ "topic": "Urgencias · Hemorragia en área rural: control inicial",
+ "difficulty": "residencia",
+ "src": "udea_urg26",
+ "vignette": "En un puesto de salud rural atiendes a un hombre con herida por machete en el muslo. Tiene <span class='hy'>sangrado pulsátil que no cede con presión directa</span>. ¿Qué haces primero?",
+ "options": [
+  "Canalizar dos venas y pasar cristaloides",
+  "Intubación orotraqueal",
+  "Torniquete proximal a la herida",
+  "Explorar y ligar el vaso"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hemorragia que amenaza la vida se controla antes que la vía aérea y los accesos. En una extremidad se usa un torniquete bien aplicado.",
+ "pearl": "Se anota la hora de colocación y se organiza la remisión.",
+ "trap": "Reponer volumen antes de detener el sangrado.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Medicina rural austera",
+   "texto": "Hemorragias de extremidades: torniquetes bien aplicados"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: primero se detiene el sangrado.",
+  "No: no hay compromiso de la vía aérea.",
+  "Correcta: detiene la hemorragia de inmediato.",
+  "No: retrasa el control y puede causar más daño."
+ ]
+},
+{
+ "id": "mi-c541",
+ "tipo": "datos",
+ "topic": "Cardiología · SCA en el anciano frágil: estrategia invasiva",
+ "difficulty": "avanzada",
+ "src": "udea_urg26",
+ "vignette": "Mujer de 84 años con fragilidad marcada y varias comorbilidades. Tiene un infarto sin elevación del ST, <span class='hy'>estable y sin dolor</span>. Según los ensayos recientes, ¿qué beneficio ofrece la estrategia invasiva de rutina?",
+ "options": [
+  "Reduce la mortalidad al año",
+  "Reduce la revascularización urgente",
+  "Reduce la mortalidad cardiovascular",
+  "Reduce los reingresos de toda causa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los ensayos en ancianos no muestran una reducción significativa de muerte o infarto. Sí hay menos revascularización urgente.",
+ "pearl": "La decisión se individualiza según fragilidad, síntomas y preferencias.",
+ "trap": "Extrapolar el beneficio en mortalidad de pacientes más jóvenes.",
+ "cita": [
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Síndrome coronario agudo en el paciente anciano",
+   "texto": "no redujo significativamente el riesgo de muerte o infarto en un año, pero sí disminuyó el riesgo de revascularización urgente"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hubo diferencia significativa.",
+  "Correcta: es el beneficio demostrado.",
+  "No: no se demostró ese beneficio.",
+  "No: no se demostró ese beneficio."
+ ]
 }
 ],
   "fichas": [
