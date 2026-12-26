@@ -48,6 +48,7 @@ const SUBESPECIALIDADES = {
   "Alergia y anafilaxia": ["Alergología", "Anafilaxia"],
   "Nefrología": ["Nefrología"],
   "Hematología": ["Hematología"],
+  "Oncología": ["Oncología"],
   "Toxicología": ["Toxicología"]
 };
 const SUB_POR_AREA = Object.fromEntries(Object.entries(SUBESPECIALIDADES).flatMap(([s, areas]) => areas.map(a => [a, s])));
