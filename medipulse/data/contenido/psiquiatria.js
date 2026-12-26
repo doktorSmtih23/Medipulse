@@ -670,6 +670,254 @@ MP_CONTENIDO.agregar({
   "Correcta: al menos seis meses.",
   "No: puede ser necesario, pero no es el mínimo señalado."
  ]
+},
+{
+ "id": "psq-c21",
+ "tipo": "diagnostico",
+ "topic": "Catatonia · reconocimiento",
+ "difficulty": "residencia",
+ "src": "bap_cat23",
+ "vignette": "Mujer de 27 años con depresión grave. Lleva 3 días sin hablar ni comer. <span class='hy'>Si le levantas el brazo, lo deja en esa posición</span>. Resiste las instrucciones. Signos vitales normales. ¿Qué diagnóstico haces?",
+ "options": [
+  "Síndrome neuroléptico maligno",
+  "Delirium hipoactivo",
+  "Catatonia",
+  "Mutismo selectivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tiene mutismo, catalepsia y negativismo. Bastan tres signos de la lista para el diagnóstico.",
+ "pearl": "Puede acompañar a la depresión, la manía, la psicosis o a una enfermedad médica.",
+ "trap": "Asociar la catatonia solo con la esquizofrenia.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, recuadro 1",
+   "texto": "Clinical picture dominated by at least three of the following clinical features"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan la fiebre y el antipsicótico.",
+  "No: la catalepsia y el negativismo orientan a otra causa.",
+  "Correcta: cumple tres signos.",
+  "No: no explica la catalepsia."
+ ]
+},
+{
+ "id": "psq-c22",
+ "tipo": "diagnostico",
+ "topic": "Catatonia · prueba diagnóstica",
+ "difficulty": "dificil",
+ "src": "bap_cat23",
+ "vignette": "Hombre de 35 años inmóvil y mudo. Dudas si es catatonia. Registras los signos y aplicas <span class='hy'>lorazepam 2 mg intravenoso</span>. ¿Qué resultado apoya el diagnóstico?",
+ "options": [
+  "Menos signos, 50 %, a los 5 minutos",
+  "Sedación profunda a los 5 minutos",
+  "Menos signos, 10 %, a las 24 horas",
+  "Ausencia de cambios a los 30 minutos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una reducción de los signos del 50 % apoya el diagnóstico. Por vía intravenosa se evalúa a los 5 minutos.",
+ "pearl": "Por vía intramuscular se espera 15 minutos y por vía oral 30.",
+ "trap": "Tomar la sedación como respuesta positiva.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, sección Work-up",
+   "texto": "a reduction in catatonic signs of 50% supports a diagnosis of catatonia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el criterio de respuesta.",
+  "No: sedar no equivale a mejorar los signos.",
+  "No: la respuesta es insuficiente y tardía.",
+  "No: no apoya el diagnóstico."
+ ]
+},
+{
+ "id": "psq-c23",
+ "tipo": "conducta",
+ "topic": "Catatonia · tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "bap_cat23",
+ "vignette": "Mujer de 44 años con trastorno bipolar y catatonia confirmada. No tiene enfermedad respiratoria. ¿Qué <span class='hy'>fármaco inicias</span>?",
+ "options": [
+  "Haloperidol",
+  "Biperideno",
+  "Fluoxetina",
+  "Lorazepam"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento específico son las benzodiacepinas, la terapia electroconvulsiva o ambas. El lorazepam es la más estudiada.",
+ "pearl": "La causa de base se trata al mismo tiempo.",
+ "trap": "Dar un antipsicótico como primera medida.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, sección Benzodiazepines",
+   "texto": "lorazepam has been most studied and, thus, is the preferred option"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de síndrome neuroléptico maligno.",
+  "No: trata la distonía por fármacos.",
+  "No: no trata el cuadro agudo.",
+  "Correcta: es el fármaco preferido."
+ ]
+},
+{
+ "id": "psq-c24",
+ "tipo": "conducta",
+ "topic": "Catatonia · respuesta parcial al lorazepam",
+ "difficulty": "avanzada",
+ "src": "bap_cat23",
+ "vignette": "Hombre de 29 años con catatonia. Recibe <span class='hy'>lorazepam 4 mg al día, con mejoría parcial y sin sedación</span>. Respira bien. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Suspenderlo por falla",
+  "Subir la dosis de lorazepam",
+  "Cambiar a olanzapina",
+  "Mantener la dosis 4 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis se sube hasta que el cuadro ceda, aparezca sedación o se llegue al menos a 16 mg al día.",
+ "pearl": "El retiro también debe ser gradual.",
+ "trap": "Declarar falla con una dosis baja.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, sección Benzodiazepines",
+   "texto": "until catatonia is fully treated, sedation occurs or dose reaches at least 16 mg/day"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no se ha completado la titulación.",
+  "Correcta: hay margen y tolera el fármaco.",
+  "No: el antipsicótico exige cautela en catatonia.",
+  "No: prolonga un cuadro con complicaciones."
+ ]
+},
+{
+ "id": "psq-c25",
+ "tipo": "conducta",
+ "topic": "Catatonia · enfermedad respiratoria grave",
+ "difficulty": "avanzada",
+ "src": "bap_cat23",
+ "vignette": "Hombre de 61 años con <span class='hy'>EPOC grave e hipercapnia</span>. Presenta catatonia y no come ni bebe. ¿Qué tratamiento específico prefieres?",
+ "options": [
+  "Lorazepam en dosis altas",
+  "Clonazepam nocturno",
+  "Terapia electroconvulsiva",
+  "Haloperidol intramuscular"
+ ],
+ "correct": 2,
+ "whyCorrect": "En enfermedad respiratoria grave se prefiere la terapia electroconvulsiva. Las benzodiacepinas pueden deprimir la respiración.",
+ "pearl": "Se usa la forma bilateral, mínimo dos veces por semana.",
+ "trap": "Dar benzodiacepinas sin valorar la función respiratoria.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, tabla 2",
+   "texto": "Consider ECT, rather than benzodiazepines, in severe respiratory disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede agravar la hipercapnia.",
+  "No: tiene el mismo riesgo respiratorio.",
+  "Correcta: evita la depresión respiratoria.",
+  "No: el antipsicótico exige cautela."
+ ]
+},
+{
+ "id": "psq-c26",
+ "tipo": "conducta",
+ "topic": "Catatonia · primer episodio sin causa clara",
+ "difficulty": "dificil",
+ "src": "bap_cat23",
+ "vignette": "Mujer de 22 años sin antecedentes. En una semana presentó <span class='hy'>ansiedad, movimientos anormales de la boca, una convulsión</span> y ahora catatonia. La resonancia es normal. ¿Qué estudio orienta la causa?",
+ "options": [
+  "Anticuerpos contra el receptor NMDA",
+  "Niveles de ceruloplasmina",
+  "Polisomnografía nocturna",
+  "Electromiografía de los cuatro miembros"
+ ],
+ "correct": 0,
+ "whyCorrect": "La encefalitis autoinmune, sobre todo contra el receptor NMDA, es una causa importante de catatonia. Los anticuerpos se buscan en suero y, en lo posible, en líquido cefalorraquídeo.",
+ "pearl": "En los servicios médicos, las causas médicas son al menos tan frecuentes como las psiquiátricas.",
+ "trap": "Remitir a psiquiatría sin estudiar causas médicas.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, recuadro 3",
+   "texto": "consider assessing for antibodies to the NMDA receptor and other relevant antibodies in the serum and ideally in cerebrospinal fluid"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el cuadro sugiere encefalitis autoinmune.",
+  "No: la evolución no sugiere enfermedad de Wilson.",
+  "No: no orienta la causa.",
+  "No: no estudia una encefalitis."
+ ]
+},
+{
+ "id": "psq-c27",
+ "tipo": "conducta",
+ "topic": "Catatonia · catatonia tras suspender un fármaco",
+ "difficulty": "avanzada",
+ "src": "bap_cat23",
+ "vignette": "Hombre de 39 años con esquizofrenia, estable por años. <span class='hy'>Dejó la clozapina hace 5 días porque se le acabó</span>. No tuvo efectos adversos. Presenta catatonia sin fiebre. Además del lorazepam, ¿qué consideras?",
+ "options": [
+  "Iniciar haloperidol de depósito",
+  "Iniciar biperideno",
+  "Suspender todo antipsicótico por un año",
+  "Reiniciar pronto la clozapina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El retiro de clozapina puede causar catatonia. Si no se suspendió por un efecto adverso grave, se reinicia pronto.",
+ "pearl": "El retiro de benzodiacepinas también puede causarla.",
+ "trap": "No preguntar por fármacos suspendidos.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, sección Treatment considerations",
+   "texto": "If clozapine has recently been discontinued for reasons other than for severe adverse effects, prompt reinstatement should be considered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de síndrome neuroléptico maligno.",
+  "No: no trata el retiro de clozapina.",
+  "No: deja la psicosis sin tratamiento.",
+  "Correcta: corrige la causa probable."
+ ]
+},
+{
+ "id": "psq-c28",
+ "tipo": "conducta",
+ "topic": "Catatonia · complicaciones médicas",
+ "difficulty": "dificil",
+ "src": "bap_cat23",
+ "vignette": "Mujer de 50 años con catatonia, <span class='hy'>inmóvil en cama desde hace 6 días</span>. Recibe lorazepam y líquidos. Tiene función renal normal y no hay sangrado. ¿Qué medida agregas?",
+ "options": [
+  "Restricción de líquidos",
+  "Tromboprofilaxis",
+  "Sujeción mecánica",
+  "Antibiótico profiláctico"
+ ],
+ "correct": 1,
+ "whyCorrect": "La inmovilidad aumenta el riesgo de trombosis venosa y embolia pulmonar. La prevención hace parte del manejo.",
+ "pearl": "También se previenen las úlceras por presión y se asegura la nutrición.",
+ "trap": "Tratar solo los signos psiquiátricos.",
+ "cita": [
+  {
+   "donde": "Clinical Medicine 2023, resumen de la guía BAP de catatonia, sección Treatment considerations",
+   "texto": "Prevention and management of medical complications can include thromboprophylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de lesión renal.",
+  "Correcta: previene la trombosis.",
+  "No: agrava la inmovilidad.",
+  "No: no se da sin infección."
+ ]
 }
 ],
   "fichas": [],

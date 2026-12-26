@@ -21626,6 +21626,192 @@ MP_CONTENIDO.agregar({
   "No: el riesgo persiste por meses o años.",
   "Correcta: son complicaciones frecuentes."
  ]
+},
+{
+ "id": "mi-c647",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de realimentación: alteración principal",
+ "difficulty": "residencia",
+ "src": "dtsch_rfs23",
+ "vignette": "Hombre de 58 años con cáncer de esófago. Casi no comió en 2 semanas. <span class='hy'>Al tercer día de nutrición enteral</span> tiene debilidad, edema y taquicardia. ¿Qué alteración esperas encontrar?",
+ "options": [
+  "Hipernatremia",
+  "Hipofosfatemia",
+  "Hiperkalemia",
+  "Hipercalcemia"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hipofosfatemia es el dato cardinal. Aparece entre 2 y 5 días después de reiniciar la alimentación.",
+ "pearl": "Suele acompañarse de hipokalemia e hipomagnesemia.",
+ "trap": "Atribuir la debilidad solo al cáncer.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, introducción",
+   "texto": "The cardinal symptom is considered to be hypophosphatemia with onset within 2–5 days of resumed feeding"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es el dato característico.",
+  "Correcta: es el dato cardinal.",
+  "No: se espera potasio bajo.",
+  "No: no es el dato característico."
+ ]
+},
+{
+ "id": "mi-c648",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de realimentación: paciente en riesgo",
+ "difficulty": "dificil",
+ "src": "dtsch_rfs23",
+ "vignette": "Vas a iniciar nutrición en cuatro pacientes con electrolitos normales y sin otros antecedentes. ¿Cuál tiene <span class='hy'>riesgo alto con un solo criterio</span>?",
+ "options": [
+  "IMC de 18 kg/m²",
+  "Ayuno de 6 días",
+  "Pérdida del 12 % del peso en 4 meses",
+  "IMC de 15 kg/m²"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un IMC menor de 16 kg/m² es criterio mayor y basta por sí solo. Los demás son criterios menores y se necesitan dos.",
+ "pearl": "Otros criterios mayores: perder más del 15 % del peso o no comer por más de 10 días.",
+ "trap": "Dar el mismo peso a todos los criterios.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, tabla 1",
+   "texto": "An increased risk for the development of refeeding syndrome is present if at least one main criterion or two secondary criteria are met"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un criterio menor.",
+  "No: es un criterio menor.",
+  "No: es un criterio menor.",
+  "Correcta: es un criterio mayor."
+ ]
+},
+{
+ "id": "mi-c649",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de realimentación: calorías iniciales",
+ "difficulty": "dificil",
+ "src": "dtsch_rfs23",
+ "vignette": "Mujer de 66 años, 40 kg, <span class='hy'>sin comer hace 12 días</span> por obstrucción gástrica. El fósforo, el potasio y el magnesio ya están corregidos. ¿Con cuántas calorías inicias la nutrición?",
+ "options": [
+  "De 10 a 20 kcal/kg al día",
+  "De 25 a 30 kcal/kg al día",
+  "De 35 a 40 kcal/kg al día",
+  "De 45 a 50 kcal/kg al día"
+ ],
+ "correct": 0,
+ "whyCorrect": "En riesgo de realimentación se empieza con pocas calorías y se sube por pasos. La meta suele alcanzarse en 7 días.",
+ "pearl": "A mayor riesgo, menor aporte inicial.",
+ "trap": "Dar el aporte completo desde el primer día.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, sección Treatment and monitoring",
+   "texto": "The ASPEN recommends an initial caloric intake of 10–20 kcal/kg/day"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el aporte inicial recomendado.",
+  "No: es un aporte completo desde el inicio.",
+  "No: aumenta el riesgo.",
+  "No: aumenta el riesgo."
+ ]
+},
+{
+ "id": "mi-c650",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de realimentación: vitamina prioritaria",
+ "difficulty": "residencia",
+ "src": "dtsch_rfs23",
+ "vignette": "Hombre de 52 años con consumo crónico de alcohol y desnutrición. <span class='hy'>Vas a iniciar la alimentación</span>. Además de electrolitos, ¿qué vitamina debes reponer?",
+ "options": [
+  "Vitamina C",
+  "Vitamina K",
+  "Tiamina",
+  "Vitamina D"
+ ],
+ "correct": 2,
+ "whyCorrect": "La reposición de tiamina, o vitamina B1, hace parte de la prevención y del tratamiento.",
+ "pearl": "El consumo de alcohol es un criterio de riesgo de realimentación.",
+ "trap": "Iniciar la nutrición y dejar la tiamina para después.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, sección Treatment and monitoring",
+   "texto": "extensive replacement of the required electrolytes and vitamins (in particular vitamin B 1 )"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la prioritaria.",
+  "No: no es la prioritaria.",
+  "Correcta: es la vitamina B1.",
+  "No: no es la prioritaria."
+ ]
+},
+{
+ "id": "mi-c651",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de realimentación: cuándo medir el fósforo",
+ "difficulty": "avanzada",
+ "src": "dtsch_rfs23",
+ "vignette": "Paciente desnutrido de 70 años que inicia nutrición. Solo puedes asegurar <span class='hy'>un control de fósforo</span> después del inicio. ¿Cuándo rinde más?",
+ "options": [
+  "A las 6 horas",
+  "A las 72 horas",
+  "A las 240 horas",
+  "A las 480 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las alteraciones de los electrolitos son más frecuentes hacia las 72 horas del inicio.",
+ "pearl": "El fósforo no suele pedirse de rutina y por eso el cuadro pasa sin diagnóstico.",
+ "trap": "Medir el fósforo una sola vez, el primer día.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, sección Diagnostic challenges",
+   "texto": "The electrolyte disturbances in RFS show a frequency peak 72 h after nutrition therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy temprano.",
+  "Correcta: coincide con el pico.",
+  "No: es muy tarde.",
+  "No: es muy tarde."
+ ]
+},
+{
+ "id": "mi-c652",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de realimentación: gravedad",
+ "difficulty": "avanzada",
+ "src": "dtsch_rfs23",
+ "vignette": "Mujer de 48 años con anorexia nerviosa. El fósforo era de 3,0 mg/dL y <span class='hy'>al cuarto día de alimentación es de 1,8 mg/dL</span>. ¿Cómo clasificas el síndrome de realimentación?",
+ "options": [
+  "No cumple criterios",
+  "Leve",
+  "Grave",
+  "Moderado"
+ ],
+ "correct": 2,
+ "whyCorrect": "El fósforo cayó 40 %. Una caída mayor del 30 % en los primeros 5 días es grave.",
+ "pearl": "Leve es de 10 a 20 % y moderado de 20 a 30 %.",
+ "trap": "Fijarse en el valor absoluto y no en el porcentaje de caída.",
+ "cita": [
+  {
+   "donde": "Dtsch Arztebl Int 2023, Refeeding Syndrome, sección Definition and epidemiology",
+   "texto": "by 10–20% (mild), 20–30% (moderate), or > 30% (severe)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la caída supera el 10 %.",
+  "No: leve llega hasta el 20 %.",
+  "Correcta: la caída es del 40 %.",
+  "No: moderado llega hasta el 30 %."
+ ]
 }
 ],
   "fichas": [

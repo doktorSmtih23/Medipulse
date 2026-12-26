@@ -515,8 +515,225 @@ MP_CONTENIDO.agregar({
         "No: la diálisis de urgencia no es la primera medida; se inicia con bicarbonato o glucosa con insulina.",
         "Correcta: bicarbonato de sodio y/o glucosa con insulina de primera línea; calcio intravenoso solo en extremis."
       ]
-    }
-  ],
+    },
+{
+ "id": "anes-c05",
+ "tipo": "conducta",
+ "topic": "Anestesia · Ayuno preoperatorio: líquidos claros en el adulto",
+ "difficulty": "basica",
+ "src": "esaic_ayuno26",
+ "vignette": "Mujer de 36 años, sana, programada para colecistectomía a las 10:00. Pregunta <span class='hy'>hasta qué hora puede tomar agua</span>. ¿Qué respondes?",
+ "options": [
+  "Hasta las 00:00",
+  "Hasta las 04:00",
+  "Hasta las 08:00",
+  "Hasta las 09:45"
+ ],
+ "correct": 2,
+ "whyCorrect": "El adulto sano puede tomar líquidos claros hasta 2 horas antes de la anestesia en cirugía programada.",
+ "pearl": "El agua sale del estómago en unos 45 minutos.",
+ "trap": "Ordenar «nada por vía oral desde la medianoche».",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Anaesthesiological societies",
+   "texto": "Adults are permitted to consume clear fluids up to 2 h before anaesthesia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: prolonga el ayuno sin beneficio.",
+  "No: son 6 horas, el tiempo de los sólidos.",
+  "Correcta: son 2 horas.",
+  "No: no respeta el intervalo recomendado."
+ ]
+},
+{
+ "id": "anes-c06",
+ "tipo": "datos",
+ "topic": "Anestesia · Ayuno preoperatorio: qué es un líquido claro",
+ "difficulty": "residencia",
+ "src": "esaic_ayuno26",
+ "vignette": "Hombre de 40 años que será operado en 3 horas. ¿Cuál de estas bebidas <span class='hy'>cuenta como líquido claro</span>?",
+ "options": [
+  "Café negro",
+  "Leche descremada",
+  "Jugo de naranja con pulpa",
+  "Gelatina de sabores"
+ ],
+ "correct": 0,
+ "whyCorrect": "Son líquidos claros el agua, el jugo sin pulpa, el té, el café negro y las bebidas con carbohidratos.",
+ "pearl": "La leche, la gelatina y los líquidos con partículas se manejan como sólidos.",
+ "trap": "Permitir gelatina porque es transparente.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Historical perspective",
+   "texto": "Clear liquids are defined as water, pulp-free juices, black tea, black coffee, and carbohydrate-rich beverages"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es un líquido claro.",
+  "No: la leche se maneja como sólido.",
+  "No: la pulpa lo excluye.",
+  "No: la gelatina se maneja como sólido."
+ ]
+},
+{
+ "id": "anes-c07",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Ayuno preoperatorio: riesgo del ayuno prolongado",
+ "difficulty": "dificil",
+ "src": "esaic_ayuno26",
+ "vignette": "Lactante de 7 meses programado para herniorrafia. La cirugía se retrasó y <span class='hy'>lleva 13 horas sin recibir nada</span>. Está irritable y sudoroso. ¿Qué buscas primero?",
+ "options": [
+  "Hiperkalemia",
+  "Hipercalcemia",
+  "Hiperglucemia",
+  "Hipoglucemia"
+ ],
+ "correct": 3,
+ "whyCorrect": "El lactante tiene poca reserva de glucógeno y gluconeogénesis inmadura. El ayuno prolongado puede causar hipoglucemia y deshidratación.",
+ "pearl": "La duración real del ayuno suele superar la recomendada.",
+ "trap": "Creer que un ayuno más largo es más seguro.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Consequences of non-adherence",
+   "texto": "They are at higher risk of dehydration and hypoglycaemia due to their limited glycogen stores"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la alteración esperada.",
+  "No: no es la alteración esperada.",
+  "No: lo esperado es lo contrario.",
+  "Correcta: es el riesgo principal."
+ ]
+},
+{
+ "id": "anes-c08",
+ "tipo": "conducta",
+ "topic": "Anestesia · Ayuno preoperatorio: chicle antes de la cirugía",
+ "difficulty": "dificil",
+ "src": "esaic_ayuno26",
+ "vignette": "Mujer de 29 años, sana, con ayuno completo para una cirugía programada. En la sala de espera la encuentras <span class='hy'>mascando chicle</span>. ¿Qué haces?",
+ "options": [
+  "Aplazar la cirugía 6 horas",
+  "Retirar el chicle y seguir",
+  "Cancelar la cirugía",
+  "Pasar una sonda nasogástrica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El chicle no aumenta el volumen gástrico de forma relevante ni el riesgo de aspiración. Se retira antes de la inducción para no obstruir la vía aérea.",
+ "pearl": "Las principales sociedades de anestesia coinciden en este punto.",
+ "trap": "Cancelar por tratar el chicle como un alimento.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Additional recommendations",
+   "texto": "elective surgery should not be delayed or cancelled due to preoperative gum chewing"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el retraso no aporta seguridad.",
+  "Correcta: basta con retirarlo.",
+  "No: no es motivo de cancelación.",
+  "No: es una medida innecesaria."
+ ]
+},
+{
+ "id": "anes-c09",
+ "tipo": "conducta",
+ "topic": "Anestesia · Ayuno preoperatorio: agonista de GLP-1",
+ "difficulty": "avanzada",
+ "src": "esaic_ayuno26",
+ "vignette": "Hombre de 48 años que inició semaglutida hace 3 semanas. <span class='hy'>Cumplió el ayuno, pero tiene náuseas y distensión</span>. La cirugía es programada. La ecografía gástrica muestra contenido sólido. ¿Qué haces?",
+ "options": [
+  "Inducir como en ayuno completo",
+  "Usar máscara laríngea",
+  "Aplazar la cirugía",
+  "Dar omeprazol e inducir"
+ ],
+ "correct": 2,
+ "whyCorrect": "Estos fármacos retrasan el vaciamiento gástrico, sobre todo al inicio. Con contenido sólido, la cirugía programada se aplaza.",
+ "pearl": "Si fuera urgente, se haría inducción de secuencia rápida.",
+ "trap": "Confiar solo en las horas de ayuno.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Gastric ultrasound",
+   "texto": "When the stomach contains solids or too much fluid, the procedure should be postponed unless it is urgent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estómago está lleno.",
+  "No: no protege de la aspiración.",
+  "Correcta: no hay urgencia que justifique el riesgo.",
+  "No: no vacía el estómago."
+ ]
+},
+{
+ "id": "anes-c10",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Ayuno preoperatorio: ecografía gástrica",
+ "difficulty": "avanzada",
+ "src": "esaic_ayuno26",
+ "vignette": "Mujer de 60 kg con hora de ayuno dudosa. En la ecografía gástrica hay <span class='hy'>líquido claro, con volumen estimado de 150 mL</span>. ¿Cómo interpretas el riesgo de aspiración?",
+ "options": [
+  "Alto, supera 1,5 mL/kg",
+  "Bajo, no supera 3 mL/kg",
+  "Bajo, porque es líquido claro",
+  "No se puede estimar sin sonda"
+ ],
+ "correct": 0,
+ "whyCorrect": "El volumen es de 2,5 mL/kg. Por encima de 1,5 mL/kg se considera un estómago no ayunado.",
+ "pearl": "La medición se hace en el antro, en decúbito lateral derecho.",
+ "trap": "Mirar el tipo de contenido y no el volumen.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Gastric ultrasound",
+   "texto": "a non-fasting/high risk state (more than 1.5 ml kg −1 )"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: son 2,5 mL/kg.",
+  "No: el corte es de 1,5 mL/kg.",
+  "No: el volumen también define el riesgo.",
+  "No: la ecografía permite estimarlo."
+ ]
+},
+{
+ "id": "anes-c11",
+ "tipo": "conducta",
+ "topic": "Anestesia · Ayuno preoperatorio: fármacos de rutina",
+ "difficulty": "dificil",
+ "src": "esaic_ayuno26",
+ "vignette": "Hombre de 32 años, sano, con ayuno correcto para cirugía de rodilla. Un colega propone <span class='hy'>ranitidina y metoclopramida a todos</span> antes de la anestesia. ¿Qué recomiendas en este paciente?",
+ "options": [
+  "Dar solo metoclopramida",
+  "Dar ambos fármacos",
+  "Dar omeprazol en su lugar",
+  "No dar profilaxis"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda la profilaxis en pacientes sin riesgo aumentado de aspiración. Se puede usar cuando el riesgo es alto.",
+ "pearl": "El ondansetrón no acelera el vaciamiento gástrico.",
+ "trap": "Aplicar a todos una medida para casos de alto riesgo.",
+ "cita": [
+  {
+   "donde": "Eur J Anaesthesiol Intensive Care 2026, Preoperative fasting guidelines, sección Pharmacological considerations",
+   "texto": "is not recommended for patients without an increased aspiration risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay riesgo aumentado.",
+  "No: no hay riesgo aumentado.",
+  "No: tampoco está indicado.",
+  "Correcta: el riesgo es bajo."
+ ]
+}
+],
   "fichas": [],
   "tarjetas": [],
   "revision": "verificada"
