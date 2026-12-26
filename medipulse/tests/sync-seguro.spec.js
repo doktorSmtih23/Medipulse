@@ -51,6 +51,9 @@ test("con datos de otra cuenta en el dispositivo, no se suben ni se mezclan; se 
     subidas++; return [200, [{actualizado: "t" + subidas}]];
   }});
   await page.goto("/"); await entrar(page);
+  // Primero termina la sincronización que dispara el inicio de sesión: si sigue en curso, la de abajo queda en cola y
+  // sube otra vez (este servidor simulado siempre responde vacío).
+  await expect.poll(() => page.evaluate(() => sincEstado)).toBe("sincronizado");
   await page.evaluate(() => { grade("q2", 2); return sincronizar(); });
   await expect.poll(() => subidas).toBe(1);
   await page.evaluate(() => cerrarSesion());
