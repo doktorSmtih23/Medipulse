@@ -4344,8 +4344,101 @@ MP_CONTENIDO.agregar({
         "No: con sangrado activo no se espera tanto.",
         "Correcta: dentro de las 24 horas."
       ]
-    }
-  ],
+    },
+{
+ "id": "cir-c142",
+ "topic": "Trauma · Trauma raquimedular: momento de la cirugía",
+ "difficulty": "basica",
+ "src": "aospine24",
+ "vignette": "Hombre de 27 años con fractura luxación cervical tras un clavado, con déficit motor y sensitivo incompleto. Está estabilizado y sin contraindicaciones quirúrgicas. ¿En qué plazo desde la lesión se recomienda completar la descompresión quirúrgica cuando es médicamente posible?",
+ "options": [
+  "Primeras 8 horas",
+  "Primeras 24 horas",
+  "Primeras 72 horas",
+  "Primeros 7 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "La recomendación fuerte es completar la descompresión dentro de las primeras 24 horas cuando sea médicamente factible.",
+ "pearl": "Lesión medular aguda: descompresión antes de 24 horas.",
+ "trap": "Diferir la cirugía esperando que ceda el edema.",
+ "cita": [
+  {
+   "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Role and Timing of Surgery",
+   "texto": "surgical decompression be completed within 24 hours after injury when medically feasible."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "No: no hay recomendación definida para la cirugía ultratemprana.",
+  "Correcta: 24 horas.",
+  "No: supera el plazo recomendado.",
+  "No: es un manejo tardío."
+ ]
+},
+{
+ "id": "cir-c143",
+ "topic": "Trauma · Trauma raquimedular: meta de presión arterial",
+ "difficulty": "dificil",
+ "src": "aospine24",
+ "vignette": "Mujer de 45 años en cuidado intensivo por lesión medular cervical traumática aguda, ya descomprimida. Volemia adecuada, sin sangrado activo, PA media 64 mmHg. ¿Qué meta de presión arterial media se sugiere?",
+ "options": [
+  "PAM de 60 a 70 mmHg",
+  "PAM de 75 a 95 mmHg",
+  "PAM de 100 a 110 mmHg",
+  "PAM de 115 a 125 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere mantener la presión arterial media entre 75-80 mmHg como límite inferior y 90-95 mmHg como superior, durante 3 a 7 días. La recomendación es débil, con evidencia de muy baja calidad.",
+ "pearl": "Evitar la hipotensión en la médula lesionada: PAM mínima 75-80 mmHg.",
+ "trap": "Tolerar PAM de 65 mmHg como en otros pacientes críticos.",
+ "cita": [
+  {
+   "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Hemodynamic Management",
+   "texto": "mean arterial pressure (MAP) be maintained between 75-80 mmHg on the low end to between 90-95 on the upper end for between 3 to 7 days post-injury."
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "conducta",
+ "porOpcion": [
+  "No: es insuficiente para la perfusión medular.",
+  "Correcta: entre 75-80 y 90-95 mmHg.",
+  "No: excede el límite superior sugerido.",
+  "No: excede con amplitud la meta."
+ ]
+},
+{
+ "id": "cir-c144",
+ "topic": "Trauma · Trauma raquimedular: duración del soporte hemodinámico",
+ "difficulty": "residencia",
+ "src": "aospine24",
+ "vignette": "Paciente con lesión medular traumática aguda en quien se inició soporte para sostener la presión arterial media en la meta. Se encuentra estable. ¿Durante cuánto tiempo después de la lesión se sugiere mantener esa meta?",
+ "options": [
+  "1 a 2 días",
+  "3 a 7 días",
+  "10 a 14 días",
+  "21 a 28 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "La meta de presión arterial media se sugiere durante 3 a 7 días tras la lesión; no se halló respaldo para exigir 7 días en todos.",
+ "pearl": "Meta de PAM en lesión medular: de 3 a 7 días.",
+ "trap": "Suspender al segundo día o asumir 7 días obligatorios.",
+ "cita": [
+  {
+   "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Hemodynamic Management",
+   "texto": "for between 3 to 7 days post-injury"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "tipo": "datos",
+ "porOpcion": [
+  "No: es más corto que lo sugerido.",
+  "Correcta: 3 a 7 días.",
+  "No: excede lo sugerido.",
+  "No: excede con amplitud lo sugerido."
+ ]
+}
+],
   "fichas": [
     {
       "id": "hy6",
