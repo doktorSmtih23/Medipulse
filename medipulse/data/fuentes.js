@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"idsa_amr26", t:"Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (Tamma PD, Bonomo RA, Heil EL, et al.)", r:"Clinical Infectious Diseases, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1093/cid/ciag481"},
+  {id:"aaaai_farm22", t:"Drug allergy: A 2022 practice parameter update (Khan DA, Banerji A, Blumenthal KG, et al.)", r:"J Allergy Clin Immunol, 2022;150(6):1333-1393", y:2022, k:"guideline", u:"https://doi.org/10.1016/j.jaci.2022.08.028"},
+  {id:"isth_hemo24", t:"International Society on Thrombosis and Haemostasis clinical practice guideline for treatment of congenital hemophilia A and B (Rezende SM, Neumann I, Angchaisuksiri P, et al.)", r:"J Thromb Haemost, 2024;22:2629-2652", y:2024, k:"guideline", u:"https://doi.org/10.1016/j.jtha.2024.05.026"},
   {id:"udea_mi25", t:"Memorias del XXV Curso de actualización en Medicina Interna 2025", r:"Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},
   {id:"udea_gin25", t:"Memorias del XXXIII Curso de actualización en Ginecología y Obstetricia 2025", r:"Universidad de Antioquia, Facultad de Medicina, 2025 (ISSN 2981-7234)", y:2025, k:"book"},
   {id:"ca_urgonco22", t:"Oncologic emergencies and urgencies: A comprehensive review", r:"CA Cancer J Clin, 2022;72(6):570-593", y:2022, k:"review", u:"https://doi.org/10.3322/caac.21727"},

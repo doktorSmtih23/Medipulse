@@ -18351,6 +18351,874 @@ MP_CONTENIDO.agregar({
   "No: no se demostró ese beneficio.",
   "No: no se demostró ese beneficio."
  ]
+},
+{
+ "id": "mi-c542",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: profilaxis",
+ "difficulty": "residencia",
+ "src": "isth_hemo24",
+ "vignette": "Niño de 2 años con hemofilia A, factor VIII menor de 1 % y <span class='hy'>dos hemartrosis espontáneas</span>. No tiene inhibidores y hay acceso a los medicamentos. ¿Qué tratamiento de base indicas?",
+ "options": [
+  "Factor VIII solo con cada sangrado",
+  "Profilaxis regular",
+  "Ácido tranexámico diario",
+  "Desmopresina semanal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la hemofilia A grave o moderadamente grave se recomienda la profilaxis en lugar del tratamiento por episodios. Se puede hacer con factor VIII o con emicizumab.",
+ "pearl": "El objetivo es evitar los sangrados que destruyen la articulación.",
+ "trap": "Esperar cada hemartrosis para tratar.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, recomendación 1",
+   "texto": "recommends prophylaxis over episodic treatment of bleeding events"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: permite que sigan los sangrados articulares.",
+  "Correcta: reduce los sangrados.",
+  "No: es un coadyuvante en sangrados mucosos.",
+  "No: no eleva el factor en la enfermedad grave."
+ ]
+},
+{
+ "id": "mi-c543",
+ "tipo": "datos",
+ "topic": "Hematología · Hemofilia: clasificación",
+ "difficulty": "basica",
+ "src": "isth_hemo24",
+ "vignette": "Hombre de 20 años con hemofilia A. Su nivel de factor VIII es de <span class='hy'>3 UI/dL</span>. ¿Cómo clasificas la enfermedad?",
+ "options": [
+  "Grave",
+  "Leve",
+  "Moderada",
+  "Portador asintomático"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hemofilia es grave con menos de 1 UI/dL, moderada entre 1 y 5, y leve entre 5 y 40.",
+ "pearl": "Un paciente con enfermedad moderada puede sangrar como uno con enfermedad grave.",
+ "trap": "Decidir la profilaxis solo por el nivel, sin mirar los sangrados.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, introducción",
+   "texto": "Hemophilia is classified as severe, moderate, or mild based on factor levels"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: exige menos de 1 UI/dL.",
+  "No: exige más de 5 UI/dL.",
+  "Correcta: está entre 1 y 5 UI/dL.",
+  "No: el nivel está en el rango de la enfermedad."
+ ]
+},
+{
+ "id": "mi-c544",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Hemofilia: falta de respuesta al factor",
+ "difficulty": "residencia",
+ "src": "isth_hemo24",
+ "vignette": "Niño de 3 años con hemofilia A grave que ha recibido factor VIII 18 veces. La hemartrosis actual <span class='hy'>no cede con la dosis que antes le funcionaba</span>. ¿Qué complicación sospechas?",
+ "options": [
+  "Enfermedad de von Willebrand asociada",
+  "Hemofilia B no diagnosticada",
+  "Deficiencia de vitamina K",
+  "Anticuerpos contra el factor VIII"
+ ],
+ "correct": 3,
+ "whyCorrect": "El factor infundido puede inducir anticuerpos que lo neutralizan, llamados inhibidores. Aparecen en el 20 a 35 % de los pacientes con hemofilia A grave.",
+ "pearl": "Se confirma con la medición del inhibidor en unidades Bethesda.",
+ "trap": "Aumentar la dosis repetidamente sin medir el inhibidor.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, introducción",
+   "texto": "The cumulative incidence of inhibitors is higher for patients with se- vere hemophilia A (20%-35%)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: antes respondía al factor VIII.",
+  "No: antes respondía al factor VIII.",
+  "No: no explica la pérdida de respuesta.",
+  "Correcta: es típica de los inhibidores."
+ ]
+},
+{
+ "id": "mi-c545",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: inhibidores y profilaxis",
+ "difficulty": "dificil",
+ "src": "isth_hemo24",
+ "vignette": "Niño de 8 años con hemofilia A grave e <span class='hy'>inhibidores de título alto</span>. Tiene sangrados frecuentes. ¿Qué profilaxis prefieres?",
+ "options": [
+  "Factor VIII en dosis habitual",
+  "Emicizumab",
+  "Factor VII activado diario",
+  "Factor IX recombinante"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la hemofilia A con inhibidores se prefiere emicizumab sobre los agentes de puente. Su aplicación es subcutánea, semanal o más espaciada.",
+ "pearl": "Emicizumab es para prevenir; no trata un sangrado agudo.",
+ "trap": "Insistir con el factor VIII en dosis habitual cuando el inhibidor lo neutraliza.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, recomendación 8",
+   "texto": "suggests prophylaxis with emicizumab over bypassing agents"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el inhibidor lo neutraliza.",
+  "Correcta: evita sangrados con menos carga.",
+  "No: es una opción menos conveniente.",
+  "No: el factor IX se usa en la hemofilia B."
+ ]
+},
+{
+ "id": "mi-c546",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: cirugía durante emicizumab",
+ "difficulty": "avanzada",
+ "src": "isth_hemo24",
+ "vignette": "Hombre de 30 años con hemofilia A e inhibidores de título alto, <span class='hy'>en profilaxis con emicizumab</span>. Requiere una cirugía que necesita un agente de puente. ¿Cuál prefieres?",
+ "options": [
+  "Factor VII activado recombinante",
+  "Complejo protrombínico activado",
+  "Plasma fresco congelado",
+  "Crioprecipitado"
+ ],
+ "correct": 0,
+ "whyCorrect": "El complejo protrombínico activado con emicizumab puede causar trombosis. Por eso se prefiere el factor VII activado recombinante.",
+ "pearl": "Emicizumab persiste semanas en la sangre, así que el riesgo continúa después de suspenderlo.",
+ "trap": "Considerar equivalentes los dos agentes de puente en este paciente.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, recomendación 10",
+   "texto": "recombinant FVIIa is preferred due to potential thrombotic complications with concomitant use of emicizumab and activated prothrombin complex concentrate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene menor riesgo trombótico con emicizumab.",
+  "No: su uso conjunto puede causar trombosis.",
+  "No: aporta poco factor y el inhibidor lo neutraliza.",
+  "No: el inhibidor neutraliza su factor VIII."
+ ]
+},
+{
+ "id": "mi-c547",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: inhibidor de título bajo",
+ "difficulty": "avanzada",
+ "src": "isth_hemo24",
+ "vignette": "Hombre de 24 años con hemofilia A grave y hematoma muscular. Tiene un <span class='hy'>inhibidor de 1 unidad Bethesda</span>, estable. ¿Con qué puedes tratar el sangrado?",
+ "options": [
+  "Emicizumab en dosis de carga",
+  "Factor IX en dosis alta",
+  "Factor VIII en dosis mayor",
+  "Desmopresina intravenosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con un inhibidor de título bajo, en general menor de 2 unidades Bethesda, una dosis de factor VIII mayor de la habitual puede lograr un buen nivel.",
+ "pearl": "Los agentes de puente se requieren cuando el título es alto.",
+ "trap": "Creer que todo inhibidor impide usar factor VIII.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, recomendación 10",
+   "texto": "may have a good FVIII recovery after higher than conventional  doses of FVIII"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no trata un sangrado agudo.",
+  "No: no reemplaza el factor VIII en la hemofilia A.",
+  "Correcta: supera un inhibidor de título bajo.",
+  "No: no eleva el factor en la enfermedad grave."
+ ]
+},
+{
+ "id": "mi-c548",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: hemofilia B con inhibidores",
+ "difficulty": "avanzada",
+ "src": "isth_hemo24",
+ "vignette": "Niño de 4 años con hemofilia B grave e inhibidores. Tuvo <span class='hy'>anafilaxia con el último concentrado</span>, que contenía factor IX. Ahora tiene una hemartrosis. ¿Qué indicas?",
+ "options": [
+  "Factor IX en dosis alta",
+  "Complejo protrombínico activado",
+  "Emicizumab",
+  "Factor VII activado recombinante"
+ ],
+ "correct": 3,
+ "whyCorrect": "El complejo protrombínico activado contiene factor IX y puede causar anafilaxia en estos pacientes. Solo es adecuado el factor VII activado recombinante.",
+ "pearl": "En la hemofilia B con inhibidores, la inducción de tolerancia puede causar síndrome nefrótico.",
+ "trap": "Elegir cualquier agente de puente sin revisar si contiene factor IX.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, introducción",
+   "texto": "only recombinant FVIIa is suitable in these cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede repetir la anafilaxia.",
+  "No: contiene factor IX.",
+  "No: se usa para prevenir sangrados en la hemofilia A.",
+  "Correcta: no contiene factor IX."
+ ]
+},
+{
+ "id": "mi-c549",
+ "tipo": "conducta",
+ "topic": "Hematología · Hemofilia: recursos limitados",
+ "difficulty": "dificil",
+ "src": "isth_hemo24",
+ "vignette": "En un hospital con recursos limitados, un niño con hemofilia A grave sin inhibidores <span class='hy'>no tiene acceso a las dosis habituales de profilaxis</span>. ¿Cuál es la mejor alternativa?",
+ "options": [
+  "Tratar solo los sangrados",
+  "Plasma fresco semanal",
+  "Profilaxis con dosis bajas",
+  "Vigilancia sin factor"
+ ],
+ "correct": 2,
+ "whyCorrect": "La profilaxis con dosis bajas de factor VIII reduce los sangrados frente a no hacer profilaxis. Se prefiere al tratamiento por episodios.",
+ "pearl": "La dosis habitual sigue siendo la mejor opción cuando está disponible.",
+ "trap": "No dar profilaxis por no poder usar la dosis completa.",
+ "cita": [
+  {
+   "donde": "Guía ISTH de hemofilia 2024, recomendación 4",
+   "texto": "suggests prophylaxis with low-dose FVIII concentrates over episodic treatment of bleeding events"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: permite más sangrados.",
+  "No: aporta poco factor y sobrecarga de volumen.",
+  "Correcta: es mejor que tratar solo los episodios.",
+  "No: el riesgo de sangrado articular es alto."
+ ]
+},
+{
+ "id": "mi-c550",
+ "tipo": "conducta",
+ "topic": "Alergología · Penicilina: historia que no sugiere alergia",
+ "difficulty": "basica",
+ "src": "aaaai_farm22",
+ "vignette": "Mujer de 34 años con neumonía. En la historia dice «alérgica a la penicilina». Al preguntarle, solo tuvo <span class='hy'>diarrea con amoxicilina</span>. ¿Qué haces?",
+ "options": [
+  "Prueba cutánea de penicilina",
+  "Retirar la etiqueta y usar penicilina",
+  "Usar levofloxacina",
+  "Desensibilización a penicilina"
+ ],
+ "correct": 1,
+ "whyCorrect": "La diarrea, la cefalea o un familiar alérgico no sugieren alergia. No se requieren pruebas para retirar la etiqueta.",
+ "pearl": "Si a la persona le preocupa, se puede ofrecer una dosis supervisada de amoxicilina.",
+ "trap": "Aceptar la etiqueta sin preguntar qué ocurrió.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 5",
+   "texto": "We recommend against any testing in patients with a history inconsistent with penicillin allergy (such as headache, family history of penicillin allergy, or diarrhea)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la historia no es de alergia.",
+  "Correcta: fue un efecto adverso, no una alergia.",
+  "No: evita sin razón el tratamiento de elección.",
+  "No: se reserva para la alergia confirmada."
+ ]
+},
+{
+ "id": "mi-c551",
+ "tipo": "conducta",
+ "topic": "Alergología · Penicilina: exantema benigno en un niño",
+ "difficulty": "residencia",
+ "src": "aaaai_farm22",
+ "vignette": "Niña de 6 años que a los 3 años tuvo un <span class='hy'>exantema maculopapular leve</span> al quinto día de amoxicilina, sin fiebre ni lesiones en mucosas. ¿Cómo confirmas si tolera el medicamento?",
+ "options": [
+  "Provocación oral directa con amoxicilina",
+  "Prueba cutánea y luego provocación",
+  "IgE específica para penicilina",
+  "Evitar los betalactámicos de por vida"
+ ],
+ "correct": 0,
+ "whyCorrect": "En los niños con una reacción cutánea benigna se hace la provocación directa, sin prueba cutánea previa.",
+ "pearl": "Muchos exantemas con amoxicilina se deben a la infección viral.",
+ "trap": "Exigir la prueba cutánea antes de la provocación.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 8",
+   "texto": "We recommend against penicillin skin testing prior to direct amoxicillin challenge in pediatric patients with a history of benign cutaneous reaction"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es segura en reacciones benignas.",
+  "No: la prueba cutánea no se recomienda aquí.",
+  "No: no confirma la tolerancia.",
+  "No: limita sin necesidad el tratamiento."
+ ]
+},
+{
+ "id": "mi-c552",
+ "tipo": "conducta",
+ "topic": "Alergología · Penicilina: anafilaxia reciente",
+ "difficulty": "residencia",
+ "src": "aaaai_farm22",
+ "vignette": "Hombre de 40 años que hace 8 meses tuvo <span class='hy'>urticaria, broncoespasmo e hipotensión</span> 10 minutos después de penicilina. Quieres definir si sigue alérgico. ¿Por dónde empiezas?",
+ "options": [
+  "Provocación oral en consulta",
+  "Provocación oral de 5 días",
+  "Prueba cutánea de penicilina",
+  "Prueba de parche"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con historia de anafilaxia o de una reacción reciente mediada por IgE, se empieza con la prueba cutánea. La provocación se hace si es negativa.",
+ "pearl": "La provocación directa se reserva para historias de bajo riesgo.",
+ "trap": "Hacer una provocación directa por la facilidad del método.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 6",
+   "texto": "We suggest penicillin skin testing for patients with a history of anaphylaxis or a recent reaction suspected to be IgE-mediated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la historia es de alto riesgo.",
+  "No: es riesgosa y no se recomienda de rutina.",
+  "Correcta: evalúa la IgE antes de exponerlo.",
+  "No: estudia reacciones tardías."
+ ]
+},
+{
+ "id": "mi-c553",
+ "tipo": "conducta",
+ "topic": "Alergología · Penicilina: cefazolina antes de cirugía",
+ "difficulty": "dificil",
+ "src": "aaaai_farm22",
+ "vignette": "Mujer de 52 años que va a cirugía de cadera. Tuvo <span class='hy'>anafilaxia con penicilina</span> hace 10 años. Nunca ha reaccionado a una cefalosporina. ¿Qué profilaxis das?",
+ "options": [
+  "Vancomicina",
+  "Clindamicina",
+  "Cefazolina tras prueba cutánea negativa",
+  "Cefazolina sin pruebas previas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción cruzada depende de la cadena lateral R1. La de cefazolina es distinta de la de las penicilinas, por lo que se puede dar aun después de una anafilaxia.",
+ "pearl": "Cambiar cefazolina por otro antibiótico aumenta la infección del sitio operatorio.",
+ "trap": "Evitar todas las cefalosporinas por el antecedente.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 12",
+   "texto": "for patients with a history of anaphylaxis to a penicillin, a structurally dissimilar R1 side chain cephalosporin can be administered without testing or additional precautions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una alternativa inferior si puede recibir cefazolina.",
+  "No: es una alternativa inferior si puede recibir cefazolina.",
+  "No: no se requiere una prueba previa.",
+  "Correcta: su cadena lateral es distinta."
+ ]
+},
+{
+ "id": "mi-c554",
+ "tipo": "conducta",
+ "topic": "Alergología · Penicilina: carbapenémico",
+ "difficulty": "residencia",
+ "src": "aaaai_farm22",
+ "vignette": "Hombre de 60 años con sepsis por una enterobacteria resistente que requiere meropenem. Tuvo <span class='hy'>urticaria con penicilina</span>. ¿Qué haces?",
+ "options": [
+  "Administrar meropenem",
+  "Prueba cutánea de meropenem",
+  "Desensibilización a meropenem",
+  "Cambiar a colistina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La reacción cruzada entre penicilinas y carbapenémicos es muy baja. Se puede administrar sin pruebas ni precauciones adicionales.",
+ "pearl": "Lo mismo aplica si la alergia es a una cefalosporina.",
+ "trap": "Retrasar el antibiótico en un paciente con sepsis.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 17",
+   "texto": "in patients with a history of penicillin or cephalosporin allergy, a carbapenem may be administered without testing or additional precautions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la reacción cruzada es muy baja.",
+  "No: retrasa el tratamiento sin necesidad.",
+  "No: retrasa el tratamiento sin necesidad.",
+  "No: es más tóxica y menos eficaz."
+ ]
+},
+{
+ "id": "mi-c555",
+ "tipo": "datos",
+ "topic": "Alergología · Alergia a medicamentos: aztreonam",
+ "difficulty": "dificil",
+ "src": "aaaai_farm22",
+ "vignette": "Se considera usar aztreonam en varios pacientes con alergia a betalactámicos. ¿Cuál <span class='hy'>antecedente</span> obliga a evaluar antes la reacción cruzada?",
+ "options": [
+  "Anafilaxia con amoxicilina",
+  "Anafilaxia con cefazolina",
+  "Anafilaxia con ceftazidima",
+  "Anafilaxia con piperacilina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aztreonam y ceftazidima comparten la misma cadena lateral R1. Con los demás betalactámicos no se requiere prueba previa.",
+ "pearl": "La cadena lateral, y no el anillo betalactámico, explica la mayoría de las reacciones cruzadas.",
+ "trap": "Suponer que aztreonam es seguro en todos los casos.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 18",
+   "texto": "aztreonam may be administered without prior testing unless there is a history of ceftazidime allergy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no comparte la cadena lateral.",
+  "No: no comparte la cadena lateral.",
+  "Correcta: tiene una cadena lateral idéntica.",
+  "No: no comparte la cadena lateral."
+ ]
+},
+{
+ "id": "mi-c556",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a medicamentos: reacción cutánea grave",
+ "difficulty": "dificil",
+ "src": "aaaai_farm22",
+ "vignette": "Mujer de 45 años con <span class='hy'>síndrome de Stevens-Johnson por trimetoprim-sulfametoxazol</span> hace 6 años. Hoy tiene cistitis y el cultivo es sensible a varios antibióticos. ¿Qué haces con el trimetoprim-sulfametoxazol?",
+ "options": [
+  "Provocación oral en un paso",
+  "Prueba cutánea y, si es negativa, usarlo",
+  "Evitarlo y usar otro antibiótico",
+  "Desensibilización rápida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Después de una reacción cutánea grave, la provocación está contraindicada. Una prueba negativa tampoco permite volver a usar el medicamento.",
+ "pearl": "La provocación directa se usa cuando la reacción a la sulfa fue benigna y remota.",
+ "trap": "Aplicar la regla de las reacciones benignas a una reacción grave.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, Provocación con medicamentos",
+   "texto": "Drug challenges are generally contraindicated in more severe non-IgE–mediated reactions such as SCARs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede reactivar una reacción mortal.",
+  "No: una prueba negativa no descarta el riesgo.",
+  "Correcta: la reexposición está contraindicada.",
+  "No: no protege de una reacción mediada por células T."
+ ]
+},
+{
+ "id": "mi-c557",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a medicamentos: sulfonamidas",
+ "difficulty": "dificil",
+ "src": "aaaai_farm22",
+ "vignette": "Hombre de 38 años con VIH que requiere trimetoprim-sulfametoxazol. Tuvo un <span class='hy'>exantema leve con ese medicamento hace 9 años</span>, sin ampollas ni compromiso de mucosas. ¿Qué indicas?",
+ "options": [
+  "Evitar la sulfa de por vida",
+  "Provocación en un paso",
+  "Desensibilización de 10 días",
+  "Prueba cutánea a sulfa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una reacción cutánea benigna de más de 5 años permite una provocación directa en un paso. Si la tolera, se retira la etiqueta de alergia.",
+ "pearl": "Antes se usaban protocolos de desensibilización de varios días para estos casos.",
+ "trap": "Privar al paciente de la profilaxis de elección.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 20",
+   "texto": "a 1-step drug challenge with TMP- SMX be performed when there is a need to delabel a sulfonamide antibiotic allergy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la reacción fue benigna y remota.",
+  "Correcta: es suficiente en una reacción benigna y remota.",
+  "No: no es necesaria con esta historia.",
+  "No: no se requiere con esta historia."
+ ]
+},
+{
+ "id": "mi-c558",
+ "tipo": "diagnostico",
+ "topic": "Alergología · AINE: asma y pólipos nasales",
+ "difficulty": "residencia",
+ "src": "aaaai_farm22",
+ "vignette": "Mujer de 36 años con asma, rinosinusitis crónica y <span class='hy'>pólipos nasales que recurren tras la cirugía</span>. Una hora después de ibuprofeno tuvo rinorrea intensa y broncoespasmo. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Alergia a ibuprofeno mediada por IgE",
+  "Enfermedad respiratoria exacerbada por aspirina",
+  "Urticaria inducida por AINE",
+  "Granulomatosis eosinofílica con poliangitis"
+ ],
+ "correct": 1,
+ "whyCorrect": "Asma, rinosinusitis crónica con pólipos y reacción respiratoria a los inhibidores de COX-1 definen el cuadro. No depende de IgE, sino del exceso de leucotrienos.",
+ "pearl": "Afecta a cerca del 7 % de los adultos con asma.",
+ "trap": "Creer que otro AINE no selectivo será seguro.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, Enfermedad respiratoria exacerbada por aspirina",
+   "texto": "AERD is a clinical entity characterized by aspirin- and NSAID- induced respiratory reactions in patients with chronic rhinosinu- sitis and asthma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el asma con pólipos.",
+  "Correcta: tiene la tríada completa.",
+  "No: la reacción fue respiratoria, sin habones.",
+  "No: faltan eosinofilia y vasculitis."
+ ]
+},
+{
+ "id": "mi-c559",
+ "tipo": "conducta",
+ "topic": "Alergología · AINE: analgésico alternativo",
+ "difficulty": "residencia",
+ "src": "aaaai_farm22",
+ "vignette": "Hombre de 44 años con asma, pólipos nasales y broncoespasmo por naproxeno. Tiene artritis gotosa aguda y <span class='hy'>necesita un AINE</span>. ¿Cuál puedes usar?",
+ "options": [
+  "Ketorolaco",
+  "Diclofenaco",
+  "Ibuprofeno en dosis baja",
+  "Celecoxib"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción se debe a la inhibición de COX-1. Un inhibidor selectivo de COX-2 es una alternativa en cualquier fenotipo de hipersensibilidad a AINE.",
+ "pearl": "El riesgo cardiovascular y renal del celecoxib sigue presente.",
+ "trap": "Cambiar a otro AINE no selectivo por ser de otra familia química.",
+ "cita": [
+  {
+   "donde": "Parámetro AAAAI/ACAAI de alergia a medicamentos 2022, enunciado 22",
+   "texto": "We suggest a selective COX-2 inhibitor may be used as an alternative analgesic in patients with any NSAID hypersensitivity phenotype when an NSAID is needed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: inhibe COX-1.",
+  "No: inhibe COX-1.",
+  "No: inhibe COX-1 aun en dosis baja.",
+  "Correcta: conserva la función de COX-1."
+ ]
+},
+{
+ "id": "mi-c560",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: cistitis por BLEE",
+ "difficulty": "residencia",
+ "src": "idsa_amr26",
+ "vignette": "Mujer de 29 años, no embarazada, con cistitis no complicada. El cultivo muestra <span class='hy'>E. coli productora de BLEE</span>, sensible a nitrofurantoína y meropenem. ¿Qué indicas?",
+ "options": [
+  "Ertapenem",
+  "Nitrofurantoína",
+  "Meropenem",
+  "Piperacilina-tazobactam"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cistitis por BLEE se trata con un agente oral activo, como nitrofurantoína. Los carbapenémicos se reservan para cuando no hay otras opciones.",
+ "pearl": "Nitrofurantoína no sirve en la pielonefritis ni en la bacteriemia.",
+ "trap": "Usar un carbapenémico en toda infección por BLEE.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 1.1",
+   "texto": "nitrofurantoin, pivmecillinam, sulopenem, and TMP-SMX (listed alphabetically and in no preferential order) are preferred treatment options for uUTIs caused by ESBL-E"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para casos sin otra opción.",
+  "Correcta: es activa y alcanza buena concentración en la vejiga.",
+  "No: se reserva para casos sin otra opción.",
+  "No: no es de elección y requiere vía intravenosa."
+ ]
+},
+{
+ "id": "mi-c561",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: mejoría con el antibiótico empírico",
+ "difficulty": "dificil",
+ "src": "idsa_amr26",
+ "vignette": "Mujer de 48 años hospitalizada por otra causa. Recibe piperacilina-tazobactam por una cistitis y ya <span class='hy'>no tiene síntomas</span>. El cultivo informa E. coli productora de BLEE. ¿Qué haces?",
+ "options": [
+  "Completar el tratamiento actual",
+  "Cambiar a meropenem",
+  "Agregar amikacina",
+  "Prolongar el tratamiento a 14 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si una cistitis por BLEE mejora con piperacilina-tazobactam empírica, no se requiere cambiarla ni prolongarla.",
+ "pearl": "Fuera de las vías urinarias, no se recomienda contra BLEE aunque el antibiograma la muestre sensible.",
+ "trap": "Tratar el informe de laboratorio y no a la paciente.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 1.4",
+   "texto": "neither a change in therapy nor an extension of treatment du- ration is necessary"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: hubo respuesta clínica.",
+  "No: no agrega beneficio si ya mejoró.",
+  "No: no agrega beneficio si ya mejoró.",
+  "No: no se requiere más tiempo."
+ ]
+},
+{
+ "id": "mi-c562",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: BLEE con hipoalbuminemia",
+ "difficulty": "avanzada",
+ "src": "idsa_amr26",
+ "vignette": "Hombre de 70 años en cuidado intensivo, con choque séptico y bacteriemia por Klebsiella productora de BLEE. <span class='hy'>Albúmina de 1,9 g/dL</span>. ¿Qué antibiótico prefieres?",
+ "options": [
+  "Ertapenem",
+  "Piperacilina-tazobactam",
+  "Cefepime",
+  "Meropenem"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ertapenem se une mucho a proteínas. Con albúmina baja se elimina más rápido y sus niveles pueden ser insuficientes, por lo que se prefiere meropenem o imipenem.",
+ "pearl": "En el paciente estable y con albúmina normal, ertapenem es una buena opción.",
+ "trap": "Considerar iguales a todos los carbapenémicos.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 1.3",
+   "texto": "Imipenem or meropenem are preferred for patients  who are critically ill or those with hypoalbuminemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sus niveles pueden ser bajos con hipoalbuminemia.",
+  "No: no se recomienda fuera de las vías urinarias.",
+  "No: no se recomienda en infección invasiva por BLEE.",
+  "Correcta: es de elección en el paciente crítico."
+ ]
+},
+{
+ "id": "mi-c563",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: paso a vía oral en BLEE",
+ "difficulty": "dificil",
+ "src": "idsa_amr26",
+ "vignette": "Mujer de 62 años con bacteriemia por E. coli productora de BLEE de foco urinario. Lleva 4 días con ertapenem, está <span class='hy'>estable y tolera la vía oral</span>. La bacteria es sensible a las cuatro opciones. ¿A cuál cambias?",
+ "options": [
+  "Nitrofurantoína",
+  "Fosfomicina",
+  "Ciprofloxacina",
+  "Amoxicilina-clavulanato"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ciprofloxacina y trimetoprim-sulfametoxazol logran niveles altos en la sangre por vía oral. Las otras opciones no alcanzan concentraciones adecuadas para una bacteriemia.",
+ "pearl": "El cambio exige sensibilidad confirmada, estabilidad y buena absorción intestinal.",
+ "trap": "Elegir por el antibiograma sin considerar el nivel en la sangre.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 1.3",
+   "texto": "oral step-down therapy with nitrofurantoin, fosfomycin, amoxicillin–clavulanate, omadacycline, or doxycy- cline is not suggested for ESBL-E bloodstream infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no alcanza niveles útiles en la sangre.",
+  "No: no alcanza niveles útiles en la sangre.",
+  "Correcta: tiene alta biodisponibilidad oral.",
+  "No: hay poca evidencia en bacteriemia por BLEE."
+ ]
+},
+{
+ "id": "mi-c564",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: Enterobacter cloacae",
+ "difficulty": "dificil",
+ "src": "idsa_amr26",
+ "vignette": "Hombre de 58 años con bacteriemia por <span class='hy'>Enterobacter cloacae</span>, sensible a ceftriaxona, piperacilina-tazobactam y cefepime. ¿Cuál eliges?",
+ "options": [
+  "Ceftriaxona",
+  "Cefepime",
+  "Piperacilina-tazobactam",
+  "Ceftazidima"
+ ],
+ "correct": 1,
+ "whyCorrect": "Esta bacteria puede aumentar la producción de AmpC durante el tratamiento y volverse resistente a las cefalosporinas de tercera generación. Cefepime es estable frente a AmpC.",
+ "pearl": "El riesgo existe aunque el antibiograma inicial muestre sensibilidad.",
+ "trap": "Elegir ceftriaxona por el informe de sensibilidad.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 2.3",
+   "texto": "Cefepime is suggested for the treatment of infections caused by organisms at moderate risk of significant AmpC production"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede surgir resistencia durante el tratamiento.",
+  "Correcta: resiste la acción de AmpC.",
+  "No: no se recomienda en infección invasiva por este grupo.",
+  "No: puede surgir resistencia durante el tratamiento."
+ ]
+},
+{
+ "id": "mi-c565",
+ "tipo": "datos",
+ "topic": "Infectología · Gramnegativos resistentes: riesgo de AmpC",
+ "difficulty": "avanzada",
+ "src": "idsa_amr26",
+ "vignette": "Cuatro hemocultivos crecen con distintas enterobacterias sensibles a ceftriaxona. ¿En cuál <span class='hy'>evitas la ceftriaxona</span> por el riesgo de que se induzca AmpC?",
+ "options": [
+  "Klebsiella aerogenes",
+  "Serratia marcescens",
+  "Morganella morganii",
+  "Providencia stuartii"
+ ],
+ "correct": 0,
+ "whyCorrect": "Klebsiella aerogenes, Enterobacter cloacae y Citrobacter freundii tienen un riesgo moderado de inducción relevante. En las otras tres el riesgo es bajo.",
+ "pearl": "Klebsiella aerogenes se llamaba antes Enterobacter aerogenes.",
+ "trap": "Incluir a Serratia, Morganella y Providencia en el mismo grupo de riesgo.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 2.1",
+   "texto": "Enterobacter cloacae complex, Klebsiella aerogenes, and  C. freundii are the most frequently encountered"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su riesgo es moderado.",
+  "No: su riesgo es bajo.",
+  "No: su riesgo es bajo.",
+  "No: su riesgo es bajo."
+ ]
+},
+{
+ "id": "mi-c566",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: metalobetalactamasa NDM",
+ "difficulty": "avanzada",
+ "src": "idsa_amr26",
+ "vignette": "Mujer de 55 años con bacteriemia por Klebsiella pneumoniae <span class='hy'>productora de NDM</span>. Aztreonam-avibactam no está disponible en tu hospital. ¿Qué alternativa usas?",
+ "options": [
+  "Ceftazidima-avibactam sola",
+  "Meropenem-vaborbactam más amikacina",
+  "Imipenem-relebactam más colistina",
+  "Ceftazidima-avibactam más aztreonam"
+ ],
+ "correct": 3,
+ "whyCorrect": "NDM no hidroliza aztreonam, y avibactam lo protege de las otras betalactamasas. La combinación reproduce el efecto de aztreonam-avibactam.",
+ "pearl": "Avibactam, vaborbactam y relebactam no inhiben las metalobetalactamasas.",
+ "trap": "Usar ceftazidima-avibactam sola, como en KPC.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 3.5",
+   "texto": "If aztreonam–avibactam is not available, ceftazidime–avibactam plus aztreonam is an alterna- tive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: NDM hidroliza la ceftazidima.",
+  "No: vaborbactam no inhibe NDM.",
+  "No: relebactam no inhibe NDM.",
+  "Correcta: aztreonam resiste a NDM y avibactam lo protege."
+ ]
+},
+{
+ "id": "mi-c567",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: carbapenemasa KPC",
+ "difficulty": "dificil",
+ "src": "idsa_amr26",
+ "vignette": "Hombre de 66 años con neumonía por Klebsiella pneumoniae <span class='hy'>productora de KPC</span>, sensible a los antibióticos nuevos. ¿Cuál es el tratamiento de elección?",
+ "options": [
+  "Colistina más tigeciclina",
+  "Ceftazidima-avibactam",
+  "Meropenem en infusión extendida",
+  "Ceftolozano-tazobactam"
+ ],
+ "correct": 1,
+ "whyCorrect": "Avibactam inhibe la carbapenemasa KPC. También son de elección meropenem-vaborbactam e imipenem-relebactam.",
+ "pearl": "Si el antibiograma confirma un betalactámico activo, no se agrega un segundo antibiótico de rutina.",
+ "trap": "Combinar varios antibióticos antiguos cuando hay un betalactámico activo.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 3.4",
+   "texto": "nem–vaborbactam are preferred treatment options for KPC-E"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más tóxica y menos eficaz.",
+  "Correcta: inhibe KPC.",
+  "No: KPC hidroliza el meropenem.",
+  "No: tazobactam no inhibe KPC."
+ ]
+},
+{
+ "id": "mi-c568",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: Pseudomonas resistente a carbapenémicos",
+ "difficulty": "avanzada",
+ "src": "idsa_amr26",
+ "vignette": "Mujer de 50 años con neumonía por Pseudomonas aeruginosa <span class='hy'>resistente a meropenem e imipenem, pero sensible a cefepime</span>. ¿Qué indicas?",
+ "options": [
+  "Colistina en dosis de carga",
+  "Ceftolozano-tazobactam en dosis alta",
+  "Cefepime en dosis alta y prolongada",
+  "Meropenem en infusión prolongada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La resistencia a carbapenémicos en Pseudomonas suele deberse a la pérdida de porinas, sin afectar a otros betalactámicos. Si es sensible a cefepime, se usa en dosis alta e infusión prolongada.",
+ "pearl": "Los antibióticos nuevos se reservan para la bacteria con resistencia de difícil tratamiento.",
+ "trap": "Suponer que la resistencia a carbapenémicos implica resistencia a todos los betalactámicos.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 4.1",
+   "texto": "the administration of a traditional non-carbapenem β-lactam is also suggested, using high dosages and prolonged infusio"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más tóxica que un betalactámico activo.",
+  "No: se reserva para cuando no hay una opción tradicional.",
+  "Correcta: la bacteria sigue siendo sensible.",
+  "No: la bacteria es resistente a meropenem."
+ ]
+},
+{
+ "id": "mi-c569",
+ "tipo": "conducta",
+ "topic": "Infectología · Gramnegativos resistentes: Acinetobacter resistente a carbapenémicos",
+ "difficulty": "avanzada",
+ "src": "idsa_amr26",
+ "vignette": "Hombre de 48 años con neumonía asociada a la ventilación por <span class='hy'>Acinetobacter baumannii resistente a carbapenémicos</span>. Todos los medicamentos están disponibles. ¿Cuál es el esquema de elección?",
+ "options": [
+  "Colistina inhalada más meropenem",
+  "Tigeciclina en dosis alta más colistina",
+  "Cefiderocol como único fármaco",
+  "Sulbactam-durlobactam más meropenem"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sulbactam actúa contra Acinetobacter y durlobactam lo protege de las betalactamasas. Se combina con imipenem o meropenem.",
+ "pearl": "Si no está disponible de inmediato, se usa ampicilina-sulbactam en dosis alta con otro agente como puente.",
+ "trap": "Mantener colistina con meropenem como primera opción.",
+ "cita": [
+  {
+   "donde": "Guía IDSA de gramnegativos resistentes 2026, pregunta 5.1",
+   "texto": "Sulbactam–durlobactam, in combination with imipenem or  meropenem, is the preferred treatment for invasive CRAB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más tóxica y no es de elección.",
+  "No: es más tóxica y no es de elección.",
+  "No: es una alternativa y se usa en combinación.",
+  "Correcta: es el esquema de elección."
+ ]
 }
 ],
   "fichas": [
