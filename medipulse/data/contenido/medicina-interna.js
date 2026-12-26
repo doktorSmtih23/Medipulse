@@ -25002,6 +25002,564 @@ MP_CONTENIDO.agregar({
   "No: la respuesta a este fármaco es limitada en este grupo.",
   "Correcta: es la opción preferida en este subtipo."
  ]
+},
+{
+ "id": "mi-c755",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Cirrosis: primer examen en hígado graso",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 52 años con diabetes tipo 2 e hígado graso en la ecografía. No tiene ictericia ni ascitis. <span class='hy'>Quieres saber su riesgo de fibrosis avanzada</span>. ¿Qué haces primero?",
+ "options": [
+  "Biopsia hepática percutánea",
+  "Calcular el índice FIB-4",
+  "Medir la presión portal por cateterismo",
+  "Tomografía de abdomen con contraste"
+ ],
+ "correct": 1,
+ "whyCorrect": "El FIB-4 usa edad, AST, ALT y plaquetas. Si está elevado, sigue la elastografía.",
+ "pearl": "Un FIB-4 menor de 1,3 hace poco probable la fibrosis avanzada. En mayores de 65 años el límite es 2,0.",
+ "trap": "Pedir biopsia a todo paciente con sospecha de cirrosis.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, figura 2",
+   "texto": "Determine Fibrosis-4 Index (FIB-4) score"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se deja para casos dudosos o sin causa clara.",
+  "Correcta: es un cálculo simple para separar el riesgo.",
+  "No: es invasivo y se hace en centros especializados.",
+  "No: no mide la fibrosis."
+ ]
+},
+{
+ "id": "mi-c756",
+ "tipo": "datos",
+ "topic": "Hepatología · Cirrosis: elastografía e interpretación",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 60 años con hepatitis C. El FIB-4 es de 3,1. Se le hace elastografía transitoria. ¿Desde qué <span class='hy'>rigidez hepática</span> se puede confirmar la cirrosis en la mayoría de los casos?",
+ "options": [
+  "5 kPa",
+  "8 kPa",
+  "15 kPa",
+  "40 kPa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una rigidez de 15 kPa o más suele confirmar cirrosis.",
+ "pearl": "La inflamación hepática intensa y la congestión por falla cardíaca pueden dar un valor alto falso.",
+ "trap": "Confundir el corte de la elastografía transitoria con el de la resonancia, que es más bajo.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, resumen",
+   "texto": "can typically confirm cirrhosis at levels of 15 kPa or greater"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un valor normal en esta técnica.",
+  "No: puede indicar algo de fibrosis, pero no confirma cirrosis.",
+  "Correcta: es el umbral de confirmación.",
+  "No: es un valor muy superior al umbral."
+ ]
+},
+{
+ "id": "mi-c757",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: cuándo evitar la endoscopia",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 55 años con cirrosis compensada. La elastografía transitoria muestra <span class='hy'>16 kPa y las plaquetas son de 190.000/μl</span>. ¿Qué haces con la endoscopia para buscar várices?",
+ "options": [
+  "Hacerla en las próximas 24 horas",
+  "Hacerla ahora y repetirla cada 6 meses",
+  "Ligar várices de forma preventiva",
+  "Aplazarla y seguir sin endoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con rigidez menor de 20 kPa y plaquetas mayores de 150.000/μl, el riesgo de várices grandes es muy bajo.",
+ "pearl": "Con 25 kPa o más, la hipertensión portal es probable y se considera un betabloqueador no selectivo.",
+ "trap": "Hacer endoscopia a todos sin mirar plaquetas y rigidez.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Hipertensión portal",
+   "texto": "platelet count greater than 150 × 109/L provided a negative likelihood ratio of 0.09"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ese plazo es para el sangrado agudo.",
+  "No: es una frecuencia excesiva.",
+  "No: no se ligan várices sin haberlas visto.",
+  "Correcta: ambos valores indican riesgo muy bajo."
+ ]
+},
+{
+ "id": "mi-c758",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: várices grandes sin sangrado",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 58 años con cirrosis. La endoscopia muestra <span class='hy'>várices esofágicas grandes que no han sangrado</span>. PA 124/76 mmHg y FC 78. No tiene asma. ¿Qué fármaco prefieres para prevenir el sangrado?",
+ "options": [
+  "Metoprolol",
+  "Carvedilol",
+  "Octreotida subcutánea",
+  "Omeprazol"
+ ],
+ "correct": 1,
+ "whyCorrect": "El carvedilol es el betabloqueador preferido. También reduce la resistencia dentro del hígado por su efecto alfa.",
+ "pearl": "La dosis óptima es 12,5 mg al día. El propranolol es la alternativa.",
+ "trap": "Usar un betabloqueador cardioselectivo, que no reduce bien el flujo esplácnico.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Várices",
+   "texto": "If large varices are encountered oncarvedilol (optimally dosed at 12.5 mg daily) is pre-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es selectivo y no baja bien la presión portal.",
+  "Correcta: es el preferido con várices grandes.",
+  "No: se usa por vía intravenosa en el sangrado activo.",
+  "No: no reduce la presión portal."
+ ]
+},
+{
+ "id": "mi-c759",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: ascitis de inicio reciente",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 61 años con cirrosis por alcohol y ascitis moderada nueva. Creatinina de 0,8 mg/dl, sodio de 137 y potasio de 4,1 mmol/l. <span class='hy'>La paracentesis descarta infección</span>. ¿Qué diuréticos inicias?",
+ "options": [
+  "Espironolactona y furosemida",
+  "Furosemida sola en dosis alta",
+  "Hidroclorotiazida sola",
+  "Acetazolamida y furosemida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La combinación de antagonista de aldosterona y diurético de asa resolvió la ascitis en más pacientes que el inicio secuencial, con menos hiperpotasemia.",
+ "pearl": "Se recomienda limitar el sodio a menos de 2 g al día, sin descuidar las calorías y la proteína.",
+ "trap": "Empezar solo con furosemida, como en la falla cardíaca.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, resumen",
+   "texto": "combination aldosterone antagonist and loop diuretics were more likely to resolve ascites"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es más eficaz y equilibra el potasio.",
+  "No: no actúa sobre la aldosterona, que está elevada.",
+  "No: no es un tratamiento de la ascitis.",
+  "No: no es la combinación recomendada."
+ ]
+},
+{
+ "id": "mi-c760",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: ascitis que obliga a paracentesis repetidas",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 56 años con cirrosis, sin encefalopatía. Necesita <span class='hy'>paracentesis cada 10 días a pesar de diuréticos en dosis óptimas</span>. La función cardíaca es normal. ¿Qué paso sigue?",
+ "options": [
+  "Duplicar la furosemida",
+  "Restringir líquidos a 500 ml al día",
+  "Remitir para evaluar una derivación TIPS",
+  "Antibiótico profiláctico y control en 6 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las paracentesis repetidas, a pesar de ajustar los diuréticos, deben llevar a evaluar una derivación portosistémica (TIPS).",
+ "pearl": "La TIPS reduce la recurrencia de la ascitis y la mortalidad a 2 años, pero aumenta la encefalopatía.",
+ "trap": "Seguir subiendo el diurético hasta causar daño renal.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Ascitis",
+   "texto": "should prompt referral for"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya recibe dosis óptimas y puede dañar el riñón.",
+  "No: la restricción se reserva para sodio menor de 125 mmol/l.",
+  "Correcta: reduce la ascitis recurrente.",
+  "No: no resuelve la ascitis refractaria."
+ ]
+},
+{
+ "id": "mi-c761",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: albúmina en peritonitis espontánea",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 63 años con cirrosis y peritonitis bacteriana espontánea adquirida en la comunidad. Ya inició ceftriaxona. ¿Qué <span class='hy'>tratamiento adicional reduce el daño renal y la mortalidad</span>?",
+ "options": [
+  "Furosemida intravenosa",
+  "Albúmina intravenosa",
+  "Dopamina en dosis baja",
+  "Solución salina hipertónica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se administra albúmina 1,5 g/kg el primer día. Redujo el daño renal y la mortalidad a 3 meses.",
+ "pearl": "Se vigila la aparición de edema pulmonar durante la infusión.",
+ "trap": "Dar solo el antibiótico y olvidar la protección renal.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 2",
+   "texto": "reduces 3-mo mortality in RCT of 126 patients from 41% to 22%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede empeorar la función renal.",
+  "Correcta: reduce el daño renal y la mortalidad.",
+  "No: no ha demostrado proteger el riñón.",
+  "No: no tiene utilidad en este cuadro."
+ ]
+},
+{
+ "id": "mi-c762",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: recurrencia de encefalopatía",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 66 años con cirrosis. Ingresa por segundo episodio de encefalopatía. <span class='hy'>Toma lactulosa y hace 3 deposiciones blandas al día</span>. No hay infección, sangrado ni estreñimiento. ¿Qué agregas para prevenir otro episodio?",
+ "options": [
+  "Rifaximina",
+  "Dieta sin proteínas",
+  "Neomicina intravenosa",
+  "Lorazepam en la noche"
+ ],
+ "correct": 0,
+ "whyCorrect": "La rifaximina 550 mg cada 12 horas, sumada a lactulosa, redujo las hospitalizaciones por encefalopatía.",
+ "pearl": "La meta de la lactulosa es de 2 a 3 deposiciones blandas al día.",
+ "trap": "Restringir la proteína: el paciente necesita cerca de 1,25 g/kg al día.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 2",
+   "texto": "rifaximin reduced hospitalization for HE to 13.6% vs 22.6% with placebo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce los reingresos cuando la lactulosa no basta.",
+  "No: empeora la pérdida de músculo y el pronóstico.",
+  "No: es tóxica para el riñón y el oído.",
+  "No: los sedantes pueden precipitar encefalopatía."
+ ]
+},
+{
+ "id": "mi-c763",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: tamización de cáncer",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 59 años con cirrosis compensada por hepatitis C <span class='hy'>curada hace 2 años</span>. Pregunta si debe seguir en control por riesgo de cáncer de hígado. ¿Qué recomiendas?",
+ "options": [
+  "Suspender los controles",
+  "Tomografía de abdomen con contraste cada 5 años",
+  "Ecografía y alfafetoproteína cada 6 meses",
+  "Biopsia hepática anual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda persona con cirrosis requiere ecografía y alfafetoproteína cada 6 meses, sin importar la causa.",
+ "pearl": "Una masa mayor de 1 cm o alfafetoproteína mayor de 20 ng/ml requiere imagen con contraste en varias fases.",
+ "trap": "Suspender la tamización porque el virus ya se eliminó.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, Tamización",
+   "texto": "biannual abdominal ultra- sound and serum α-fetoprotein is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo persiste mientras haya cirrosis.",
+  "No: es un intervalo muy largo.",
+  "Correcta: permite detectar tumores tempranos.",
+  "No: es invasiva y no sirve para tamización."
+ ]
+},
+{
+ "id": "mi-c764",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: hemocromatosis y meta de ferritina",
+ "difficulty": "avanzada",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 50 años con cirrosis y <span class='hy'>dos copias de la variante C282Y del gen HFE</span>. La ferritina es de 1.900 μg/l y la hemoglobina de 15 g/dl. ¿Cuál es el tratamiento de primera línea?",
+ "options": [
+  "Ácido ursodesoxicólico",
+  "Prednisona y azatioprina",
+  "Penicilamina",
+  "Flebotomías periódicas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hemocromatosis se trata con flebotomías hasta una ferritina de 50 a 100 μg/l.",
+ "pearl": "Es una enfermedad autosómica recesiva. El tratamiento se asocia a mejor supervivencia.",
+ "trap": "Tratar solo las complicaciones de la cirrosis y no su causa.",
+ "cita": [
+  {
+   "donde": "JAMA 2023, cirrosis, tabla 3",
+   "texto": "Iron depletion (phlebotomy) with a goal of 50-100 μg/L of ferritin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el tratamiento de la colangitis biliar primaria.",
+  "No: es el tratamiento de la hepatitis autoinmune.",
+  "No: es un quelante de cobre, útil en enfermedad de Wilson.",
+  "Correcta: retira el hierro acumulado."
+ ]
+},
+{
+ "id": "mi-c765",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: ajuste inicial del ventilador",
+ "difficulty": "residencia",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 45 años intubada por neumonía grave con SDRA. <span class='hy'>Pesa 92 kg y su peso predicho por talla es de 55 kg</span>. ¿Qué volumen corriente programas?",
+ "options": [
+  "220 ml",
+  "330 ml",
+  "550 ml",
+  "660 ml"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se usan 6 ml por kg de peso predicho: 6 × 55 = 330 ml. La presión meseta no debe pasar de 30 cm de agua.",
+ "pearl": "Esta estrategia redujo la mortalidad en 9 puntos porcentuales frente a 12 ml/kg.",
+ "trap": "Calcular con el peso real, lo que daría cerca de 550 ml.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Ventilación protectora",
+   "texto": "Ventilation with a tidal volume of 6 ml per kilogram of predicted body weight"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: equivale a 4 ml/kg, por debajo de la meta inicial.",
+  "Correcta: son 6 ml/kg de peso predicho.",
+  "No: resulta de usar el peso real.",
+  "No: equivale a 12 ml/kg y aumenta la mortalidad."
+ ]
+},
+{
+ "id": "mi-c766",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: hipoxemia que persiste",
+ "difficulty": "dificil",
+ "src": "nejm_sdra26",
+ "vignette": "Hombre de 50 años con SDRA, intubado con volumen corriente de 6 ml/kg y PEEP de 12. <span class='hy'>La PaO2/FiO2 es de 110 mmHg</span>. La presión arterial es estable. ¿Qué medida reduce la mortalidad?",
+ "options": [
+  "Óxido nítrico inhalado",
+  "Ventilación oscilatoria de alta frecuencia por 48 horas",
+  "Posición prona durante 16 horas o más al día",
+  "Subir el volumen corriente a 10 ml/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La posición prona temprana y prolongada redujo la mortalidad con PaO2/FiO2 menor de 150 mmHg.",
+ "pearl": "Distribuye mejor la ventilación y reduce la lesión causada por el ventilador.",
+ "trap": "Dejar la posición prona como último recurso.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Posición prona",
+   "texto": "prolonged prone-positioning sessions (≥16 hours per day) significantly reduced mortality"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para hipoxemia que amenaza la vida.",
+  "No: se debe evitar en estos pacientes.",
+  "Correcta: reduce la mortalidad en este rango.",
+  "No: aumenta la lesión pulmonar."
+ ]
+},
+{
+ "id": "mi-c767",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: líquidos después del choque",
+ "difficulty": "avanzada",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 62 años con SDRA por sepsis. <span class='hy'>Lleva 24 horas sin vasopresor</span>, con lactato normal y buena diuresis. El balance acumulado es de +6 litros. ¿Qué estrategia de líquidos sigues?",
+ "options": [
+  "Mantener 125 ml/h de cristaloide",
+  "Bolo de 30 ml/kg por la hipoxemia",
+  "Albúmina diaria sin diurético",
+  "Balance neutro o negativo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando el choque se resuelve, un balance neutro o negativo aumenta los días sin ventilador y acorta la estancia en cuidado intensivo.",
+ "pearl": "No redujo de forma significativa la mortalidad a 60 días, pero tampoco aumentó la falla renal.",
+ "trap": "Seguir con líquidos de mantenimiento por costumbre.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, figura 3",
+   "texto": "Neutral-to-negative fluid balance when shock resolved"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el edema pulmonar.",
+  "No: ese bolo es para la reanimación inicial de la sepsis.",
+  "No: aporta más volumen sin retirar el exceso.",
+  "Correcta: reduce el edema y el tiempo de ventilador."
+ ]
+},
+{
+ "id": "mi-c768",
+ "tipo": "diagnostico",
+ "topic": "Neumología · SDRA: descartar la causa cardíaca",
+ "difficulty": "dificil",
+ "src": "nejm_sdra26",
+ "vignette": "Hombre de 67 años con neumonía, hipoxemia aguda y opacidades bilaterales. <span class='hy'>Tiene antecedente de infarto y edema de piernas</span>. Antes de confirmar SDRA, ¿qué examen pides?",
+ "options": [
+  "Ecocardiograma",
+  "Biopsia pulmonar por toracoscopia",
+  "Espirometría con broncodilatador",
+  "Gammagrafía de ventilación y perfusión"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ecocardiograma busca una falla cardíaca que explique el edema pulmonar. Se recomienda en la mayoría de los casos.",
+ "pearl": "El edema cardíaco puede coexistir con SDRA, pero no debe ser la causa principal de la hipoxemia.",
+ "trap": "Diagnosticar SDRA solo por la radiografía.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Diagnóstico",
+   "texto": "Echocardiography should be under- taken in most cases"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evalúa si la causa es cardíaca.",
+  "No: tiene alto riesgo y casi no se usa.",
+  "No: no es útil en el paciente con hipoxemia aguda.",
+  "No: evalúa embolia, no la función cardíaca."
+ ]
+},
+{
+ "id": "mi-c769",
+ "tipo": "conducta",
+ "topic": "Neumología · SDRA: hipoxemia refractaria",
+ "difficulty": "avanzada",
+ "src": "nejm_sdra26",
+ "vignette": "Mujer de 34 años con SDRA por influenza. Está con ventilación protectora, relajante muscular y posición prona. <span class='hy'>La PaO2/FiO2 sigue en 55 mmHg y el pH es 7,18 por hipercapnia</span>. ¿Qué haces?",
+ "options": [
+  "Maniobras de reclutamiento con presión alta sostenida",
+  "Remitir para oxigenación extracorpórea venovenosa",
+  "Oxigenación extracorpórea venoarterial profiláctica",
+  "Extubar y usar ventilación no invasiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "La oxigenación extracorpórea venovenosa se reserva para hipoxemia refractaria o acidosis respiratoria grave a pesar del manejo óptimo.",
+ "pearl": "Debe hacerse en un centro con experiencia y recursos.",
+ "trap": "Remitir muy tarde, cuando ya hay falla de varios órganos.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, síndrome de dificultad respiratoria aguda, Oxigenación extracorpórea",
+   "texto": "Venovenous ECMO is reserved for patients with refractory hypoxemia or severe respiratory acido- sis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se deben evitar en estos pacientes.",
+  "Correcta: ya falló el manejo convencional óptimo.",
+  "No: esa modalidad es para falla cardíaca.",
+  "No: es peligroso con hipoxemia tan grave."
+ ]
+},
+{
+ "id": "mi-c770",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Linfoma de Hodgkin: dolor con el alcohol",
+ "difficulty": "avanzada",
+ "src": "jama_hodgkin26",
+ "vignette": "Hombre de 29 años con prurito generalizado sin brote desde hace 4 meses. Tiene ganglios cervicales firmes, no dolorosos, que <span class='hy'>le duelen a los pocos minutos de tomar cerveza</span>. ¿Qué diagnóstico sugiere más este dato?",
+ "options": [
+  "Mononucleosis infecciosa",
+  "Linfoma de Hodgkin",
+  "Tuberculosis ganglionar",
+  "Sarcoidosis"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor en los ganglios después de tomar alcohol ocurre en menos de 10% de los casos, pero es muy específico del linfoma de Hodgkin.",
+ "pearl": "El prurito generalizado puede aparecer meses antes del diagnóstico.",
+ "trap": "Tratar el prurito como dermatitis y no palpar los ganglios.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, Presentación clínica",
+   "texto": "this phenomenon of alcohol-associated pain is highly specific for cHL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: causa ganglios dolorosos, fiebre y faringitis aguda.",
+  "Correcta: el dolor con alcohol es muy específico.",
+  "No: no se asocia a dolor con el alcohol.",
+  "No: causa ganglios, pero sin este síntoma."
+ ]
+},
+{
+ "id": "mi-c771",
+ "tipo": "datos",
+ "topic": "Hematología · Linfoma de Hodgkin: estadio por sitio de los ganglios",
+ "difficulty": "dificil",
+ "src": "jama_hodgkin26",
+ "vignette": "Mujer de 26 años con linfoma de Hodgkin clásico. La tomografía por emisión de positrones muestra <span class='hy'>ganglios cervicales, mediastinales e inguinales</span>. No hay compromiso de otros órganos. Tiene sudoración nocturna profusa. ¿Cuál es el estadio?",
+ "options": [
+  "II A",
+  "II B",
+  "III B",
+  "IV B"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hay ganglios a ambos lados del diafragma: estadio III. La letra B indica síntomas como fiebre, sudoración profusa o pérdida de más de 10% del peso.",
+ "pearl": "El estadio II se limita a un solo lado del diafragma.",
+ "trap": "Contar el número de ganglios y no mirar su relación con el diafragma.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, figura 1",
+   "texto": "Lymph node regions on both sides of the diaphragm"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay compromiso a ambos lados y síntomas B.",
+  "No: hay compromiso a ambos lados del diafragma.",
+  "Correcta: ambos lados del diafragma y síntomas B.",
+  "No: requiere compromiso difuso de órganos no linfáticos."
+ ]
+},
+{
+ "id": "mi-c772",
+ "tipo": "conducta",
+ "topic": "Hematología · Linfoma de Hodgkin: sospecha de recaída",
+ "difficulty": "avanzada",
+ "src": "jama_hodgkin26",
+ "vignette": "Hombre de 38 años en remisión de un linfoma de Hodgkin desde hace 14 meses. Tiene <span class='hy'>un ganglio supraclavicular nuevo de 2,5 cm que capta en la tomografía por emisión de positrones</span>. ¿Qué haces primero?",
+ "options": [
+  "Biopsia del ganglio",
+  "Quimioterapia de rescate",
+  "Trasplante autólogo de células madre",
+  "Radioterapia sobre el ganglio"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sospecha de recaída se confirma con biopsia antes de tratar.",
+ "pearl": "Si se confirma y el paciente es apto, sigue quimioterapia de rescate y trasplante autólogo.",
+ "trap": "Tratar solo por la imagen: la inflamación también puede captar.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, linfoma de Hodgkin, Recaída",
+   "texto": "should undergo a biopsy to confirm the ongoing presence of cHL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: confirma la recaída antes de un tratamiento intenso.",
+  "No: requiere confirmar antes la recaída.",
+  "No: sigue a la quimioterapia de rescate.",
+  "No: no se da sin confirmar el diagnóstico."
+ ]
 }
 ],
   "fichas": [

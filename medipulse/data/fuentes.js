@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_sdra26", t:"Acute Respiratory Distress Syndrome", r:"New England Journal of Medicine, 2026;395:2027-2042", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2601172"},
   {id:"nejm_diseccionb25", t:"Management of Acute Type B Aortic Dissection", r:"New England Journal of Medicine, 2025;393:895-905", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2405257"},
   {id:"nejm_tiroides26", t:"Management of Differentiated Thyroid Cancer", r:"New England Journal of Medicine, 2026;394:2340-2355", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2416814"},
   {id:"nejm_pmr26", t:"Polymyalgia Rheumatica", r:"New England Journal of Medicine, 2026;394:1097-1109", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2506817"},
