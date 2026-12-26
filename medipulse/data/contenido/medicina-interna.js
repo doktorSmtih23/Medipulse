@@ -25560,6 +25560,661 @@ MP_CONTENIDO.agregar({
   "No: sigue a la quimioterapia de rescate.",
   "No: no se da sin confirmar el diagnóstico."
  ]
+},
+{
+ "id": "mi-c773",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Aldosteronismo primario: renina baja con antihipertensivos",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de 48 años con PA de 158/98 mmHg. Toma enalapril y clortalidona. Potasio 4,1 mEq/l, aldosterona 17 ng/dl y <span class='hy'>actividad de renina de 0,3 ng/ml/h</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Es un aldosteronismo secundario al diurético",
+  "Es probable un aldosteronismo primario",
+  "Es hipertensión esencial, porque el potasio es normal",
+  "No se puede interpretar mientras tome enalapril"
+ ],
+ "correct": 1,
+ "whyCorrect": "El enalapril y la clortalidona suben la renina. Si está baja a pesar de ellos, el aldosteronismo primario es probable.",
+ "pearl": "El potasio puede ser normal en el aldosteronismo primario.",
+ "trap": "Suspender los fármacos de rutina antes de la primera prueba.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, tabla",
+   "texto": "If renin is low despite these medications, patient likely has PA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en el secundario la renina está alta.",
+  "Correcta: la renina sigue suprimida pese a fármacos que la suben.",
+  "No: un potasio normal no lo descarta.",
+  "No: estos fármacos dan falsos negativos, y aquí la prueba es positiva."
+ ]
+},
+{
+ "id": "mi-c774",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: prueba con potasio bajo",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 44 años con hipertensión resistente. Potasio 2,8 mEq/l, renina suprimida y <span class='hy'>aldosterona de 8 ng/dl por inmunoensayo</span>. ¿Qué haces con el estudio de aldosteronismo primario?",
+ "options": [
+  "Descartarlo por la aldosterona menor de 10 ng/dl",
+  "Pasar directo a adrenalectomía",
+  "Pedir metanefrinas y cerrar el estudio",
+  "Corregir el potasio y repetir la prueba"
+ ],
+ "correct": 3,
+ "whyCorrect": "El potasio bajo inhibe la secreción de aldosterona y puede dar un falso negativo.",
+ "pearl": "El corte por inmunoensayo es una aldosterona de 10 ng/dl o más con la renina suprimida.",
+ "trap": "Descartar la enfermedad con una aldosterona medida durante hipopotasemia.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "a patient with hypokalemia may require repeat testing when normokalemic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el potasio bajo puede reducir la aldosterona.",
+  "No: falta confirmar el resultado y estudiar la lateralización.",
+  "No: estudian otra enfermedad y dejan esta duda abierta.",
+  "Correcta: la prueba se interpreta mejor con potasio normal."
+ ]
+},
+{
+ "id": "mi-c775",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: efecto del betabloqueador",
+ "difficulty": "avanzada",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de 51 años con hipertensión que toma solo metoprolol. Potasio 4,2 mEq/l, renina baja y <span class='hy'>aldosterona de 11 ng/dl por inmunoensayo</span>. Puede suspender el fármaco sin riesgo. ¿Qué haces?",
+ "options": [
+  "Suspender el metoprolol 2 semanas y repetir",
+  "Pedir muestreo de venas adrenales sin repetir",
+  "Iniciar espironolactona de por vida",
+  "Programar la adrenalectomía derecha"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los betabloqueadores bajan la renina y pueden dar un falso positivo. Se suspenden 2 semanas si es seguro.",
+ "pearl": "Con una aldosterona mayor de 15 ng/dl por inmunoensayo, es poco probable que el betabloqueador explique el resultado.",
+ "trap": "Creer que el betabloqueador sube la renina, como lo hacen los diuréticos.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, tabla",
+   "texto": "If renin is low, stop medication for 2 wk if safe to do so and retest"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: aclara si la renina baja se debe al fármaco.",
+  "No: se hace con una prueba claramente positiva.",
+  "No: se reserva para cuando no se puede suspender y la sospecha es alta.",
+  "No: no hay diagnóstico ni lateralización."
+ ]
+},
+{
+ "id": "mi-c776",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: tomografía normal",
+ "difficulty": "dificil",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 53 años con aldosteronismo primario y pruebas muy positivas. Quiere operarse si es posible. <span class='hy'>La tomografía muestra adrenales normales</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Descartar cirugía y dar solo tratamiento médico",
+  "Repetir la tomografía en 6 meses",
+  "Muestreo de venas adrenales",
+  "Adrenalectomía bilateral"
+ ],
+ "correct": 2,
+ "whyCorrect": "El muestreo define si la producción es de un solo lado. Se hace sin importar el resultado de la tomografía si se piensa en cirugía.",
+ "pearl": "La tomografía y el muestreo discrepan con frecuencia.",
+ "trap": "Creer que una tomografía normal descarta una causa unilateral.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "This should be undertaken regardless of CT findings"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber producción unilateral con imagen normal.",
+  "No: retrasa el estudio y no define el lado.",
+  "Correcta: define la lateralización antes de operar.",
+  "No: causa insuficiencia suprarrenal permanente."
+ ]
+},
+{
+ "id": "mi-c777",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: cirugía sin muestreo",
+ "difficulty": "avanzada",
+ "src": "jamaim_aldo26",
+ "vignette": "Mujer de <span class='hy'>31 años</span> con PA de 170/104 mmHg, potasio de 2,7 mEq/l y pruebas de aldosteronismo muy positivas. La tomografía muestra un <span class='hy'>nódulo adrenal izquierdo de 1,8 cm</span>, de 4 unidades Hounsfield. La otra adrenal es normal. ¿Qué conducta es aceptable?",
+ "options": [
+  "Biopsia del nódulo antes de decidir la cirugía",
+  "Adrenalectomía izquierda sin muestreo venoso",
+  "Espironolactona y tomografía cada año",
+  "Muestreo venoso obligatorio antes de operar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de 35 años con lesión unilateral mayor de 1 cm y pruebas muy positivas, se puede operar sin muestreo.",
+ "pearl": "Una lesión mayor de 4 cm o con más de 10 unidades Hounsfield requiere valoración por endocrinología por riesgo de cáncer.",
+ "trap": "Exigir el muestreo a toda persona candidata a cirugía.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Diagnóstico",
+   "texto": "without AVS for patients younger than 35 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la lesión no parece maligna y la biopsia no cambia la conducta.",
+  "Correcta: cumple edad, tamaño y pruebas muy positivas.",
+  "No: la cirugía da mejores resultados si la enfermedad es unilateral.",
+  "No: en este grupo se puede omitir."
+ ]
+},
+{
+ "id": "mi-c778",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Aldosteronismo primario: ginecomastia",
+ "difficulty": "residencia",
+ "src": "jamaim_aldo26",
+ "vignette": "Hombre de 57 años con aldosteronismo primario bilateral. Con espironolactona controló la presión y el potasio, pero <span class='hy'>desarrolló ginecomastia dolorosa</span>. ¿Qué cambio haces?",
+ "options": [
+  "Suspenderla y dejar solo amlodipino",
+  "Aumentar la dosis de espironolactona",
+  "Remitir para adrenalectomía bilateral",
+  "Cambiar a eplerenona dos veces al día"
+ ],
+ "correct": 3,
+ "whyCorrect": "La eplerenona bloquea el mismo receptor y tiene menos efectos hormonales. Es eficaz si se toma dos veces al día.",
+ "pearl": "Si no se tolera ningún bloqueador del receptor, se puede usar amilorida.",
+ "trap": "Dar la eplerenona una sola vez al día.",
+ "cita": [
+  {
+   "donde": "JAMA Internal Medicine 2026, aldosteronismo primario, Manejo",
+   "texto": "Eplerenone has fewer adverse effects and is effective"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja de tratar el exceso de aldosterona.",
+  "No: el efecto depende de la dosis y empeoraría.",
+  "No: causa insuficiencia suprarrenal permanente.",
+  "Correcta: mantiene el bloqueo con menos efectos adversos."
+ ]
+},
+{
+ "id": "mi-c779",
+ "tipo": "conducta",
+ "topic": "Neurología · Aneurisma no roto: pequeño e incidental",
+ "difficulty": "dificil",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 58 años, fumadora e hipertensa. Una angiorresonancia por mareo muestra un <span class='hy'>aneurisma de 4 mm en la arteria cerebral media</span>, de forma regular. No tiene síntomas ni familiares afectados. ¿Qué conducta prefieres?",
+ "options": [
+  "Embolización con espirales esta semana",
+  "Clipaje quirúrgico programado",
+  "Dejar de fumar, controlar la PA y repetir la imagen",
+  "Dar de alta sin controles, por el tamaño pequeño del aneurisma"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los aneurismas menores de 7 mm sin síntomas tienen bajo riesgo de ruptura. Se controlan los factores de riesgo y se vigila su crecimiento.",
+ "pearl": "La imagen se repite cada 6 meses hasta que esté estable y luego cada año.",
+ "trap": "Tratar todo aneurisma pequeño por miedo a la ruptura.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Tratamiento conservador",
+   "texto": "incidental UIAs should be treated conservatively because of their low risk of rupture"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo del procedimiento supera el de ruptura.",
+  "No: tiene más déficits neurológicos y el riesgo de ruptura es bajo.",
+  "Correcta: es el manejo conservador recomendado.",
+  "No: el aneurisma puede crecer y necesita seguimiento."
+ ]
+},
+{
+ "id": "mi-c780",
+ "tipo": "datos",
+ "topic": "Neurología · Aneurisma no roto: escala PHASES",
+ "difficulty": "avanzada",
+ "src": "nejm_aneu25",
+ "vignette": "Hombre de 49 años con un aneurisma no roto de 6 mm. Calculas la escala PHASES para estimar el riesgo de ruptura. ¿Qué factor de riesgo conocido <span class='hy'>no incluye esta escala</span>?",
+ "options": [
+  "Hipertensión arterial",
+  "Tabaquismo",
+  "Edad",
+  "Hemorragia subaracnoidea previa"
+ ],
+ "correct": 1,
+ "whyCorrect": "PHASES usa población, hipertensión, edad, tamaño, hemorragia previa por otro aneurisma y localización. No incluye tabaquismo, historia familiar ni forma.",
+ "pearl": "Un puntaje de 12 o más indica un riesgo de ruptura de 17,8% a 5 años.",
+ "trap": "Confiar solo en el puntaje en una persona fumadora con historia familiar.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Evaluación del riesgo",
+   "texto": "the omission of known risk factors (e.g., smoking, familial history, and aneurysm shape)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la letra H de la escala.",
+  "Correcta: el tabaquismo no se tiene en cuenta.",
+  "No: suma un punto desde los 70 años.",
+  "No: suma un punto si fue por otro aneurisma."
+ ]
+},
+{
+ "id": "mi-c781",
+ "tipo": "datos",
+ "topic": "Neurología · Aneurisma no roto: clipaje o vía endovascular",
+ "difficulty": "avanzada",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 46 años con un aneurisma de 8 mm en la circulación anterior. Pregunta en qué se diferencian las dos opciones de tratamiento. ¿Qué <span class='hy'>ventaja mostró el clipaje</span> frente al manejo endovascular a un año?",
+ "options": [
+  "Menor estancia hospitalaria",
+  "Menos déficits neurológicos nuevos",
+  "Menor mortalidad operatoria",
+  "Menos fallas del tratamiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "El clipaje tuvo menos fallas (9% frente a 19%), pero más déficits neurológicos (22% frente a 12%) y más días de hospital.",
+ "pearl": "El clipaje suele preferirse en personas jóvenes con aneurismas menores de 10 mm en la circulación anterior.",
+ "trap": "Creer que el manejo endovascular es superior en todos los resultados.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Tratamiento endovascular",
+   "texto": "surgical clipping resulted in a lower incidence of treatment failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la estancia fue menor con el manejo endovascular.",
+  "No: hubo más déficits con el clipaje.",
+  "No: no fue la ventaja descrita en el ensayo.",
+  "Correcta: ocluye el aneurisma de forma más duradera."
+ ]
+},
+{
+ "id": "mi-c782",
+ "tipo": "conducta",
+ "topic": "Neurología · Aneurisma no roto: sospecha alta con imagen normal",
+ "difficulty": "dificil",
+ "src": "nejm_aneu25",
+ "vignette": "Mujer de 50 años con cefalea nueva y diplopía. Su madre y su hermano tuvieron hemorragia subaracnoidea por aneurisma. <span class='hy'>La angiotomografía y la angiorresonancia son normales</span>. La sospecha de aneurisma sigue alta. ¿Qué estudio sigue?",
+ "options": [
+  "Angiografía por sustracción digital",
+  "Electroencefalograma con privación de sueño",
+  "Repetir la angiorresonancia en un año",
+  "Doppler de arterias carótidas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sustracción digital es el estudio de referencia. Detecta aneurismas muy pequeños que los otros métodos no muestran.",
+ "pearl": "Para el tamizaje de personas en riesgo se prefieren la angiotomografía y la angiorresonancia, que no son invasivas.",
+ "trap": "Detener el estudio por una angiotomografía normal cuando la sospecha es alta.",
+ "cita": [
+  {
+   "donde": "NEJM 2025, aneurismas intracraneales no rotos, Imágenes diagnósticas",
+   "texto": "high clinical suspicion (e.g., suggestive symptoms and strong family history) of UIA despite normal CTA"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el método de referencia ante sospecha alta.",
+  "No: no estudia los vasos.",
+  "No: retrasa el diagnóstico con síntomas activos.",
+  "No: no muestra los vasos intracraneales."
+ ]
+},
+{
+ "id": "mi-c783",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: PrEP con función renal baja",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 52 años que tiene sexo con hombres pide profilaxis preexposición. La prueba de VIH es negativa y la <span class='hy'>depuración de creatinina es de 45 ml/min</span>. Prefiere tabletas. ¿Qué esquema eliges?",
+ "options": [
+  "Tenofovir disoproxilo con emtricitabina a diario",
+  "Tenofovir disoproxilo con emtricitabina a demanda",
+  "Tenofovir alafenamida con emtricitabina a diario",
+  "Dolutegravir con lamivudina a diario"
+ ],
+ "correct": 2,
+ "whyCorrect": "La alafenamida es más segura para el riñón y el hueso. El disoproxilo se evita con depuración menor de 60 ml/min.",
+ "pearl": "El cabotegravir y el lenacapavir inyectables también son opciones con esta función renal.",
+ "trap": "Usar el esquema a demanda creyendo que protege el riñón: no hay evidencia sólida de eso.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, tabla 3",
+   "texto": "preferred with kidney impairment or bone density concerns"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se evita con depuración menor de 60 ml/min.",
+  "No: es el mismo fármaco y tiene la misma restricción renal.",
+  "Correcta: es la opción oral preferida en enfermedad renal.",
+  "No: es un tratamiento, no un esquema de PrEP."
+ ]
+},
+{
+ "id": "mi-c784",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: pareja con carga viral suprimida",
+ "difficulty": "residencia",
+ "src": "iasusa_prev26",
+ "vignette": "Mujer de 34 años con prueba de VIH negativa. Su única pareja vive con VIH, toma su tratamiento y tiene <span class='hy'>menos de 200 copias/ml desde hace 14 meses</span>. No tiene otros riesgos ni pide profilaxis. ¿Qué le indicas?",
+ "options": [
+  "Explicarle que por ahora puede no tomar PrEP",
+  "Iniciar PrEP inyectable cada 8 semanas",
+  "Dar profilaxis posexposición durante 28 días",
+  "Evitar todo contacto sexual sin condón"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con carga viral suprimida por más de 6 meses no hay riesgo de transmisión sexual del VIH. La PrEP se puede aplazar.",
+ "pearl": "Se ofrece si la persona la pide o si hay dudas sobre otras exposiciones.",
+ "trap": "Formular PrEP de forma automática porque la pareja vive con VIH.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Quién debe recibir PrEP",
+   "texto": "for more than 6 months, PrEP may generally be deferred given that this clinical scenario"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: en esta situación no hay riesgo de transmisión sexual.",
+  "No: no es necesaria en este caso si no la pide.",
+  "No: no está indicada con carga viral indetectable.",
+  "No: indetectable equivale a intransmisible."
+ ]
+},
+{
+ "id": "mi-c785",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: infección durante cabotegravir",
+ "difficulty": "avanzada",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 29 años que usa cabotegravir inyectable como PrEP. Se confirma <span class='hy'>infección por VIH durante su uso</span>. Ya se tomó la muestra para genotipo. ¿Qué tratamiento inicias mientras llega el resultado?",
+ "options": [
+  "Bictegravir con tenofovir alafenamida y emtricitabina",
+  "Darunavir con cobicistat y dos análogos de nucleósidos",
+  "Dolutegravir con lamivudina",
+  "Esperar el genotipo antes de tratar"
+ ],
+ "correct": 1,
+ "whyCorrect": "El cabotegravir puede seleccionar resistencia a los inhibidores de integrasa. Por eso se inicia con un inhibidor de proteasa potenciado.",
+ "pearl": "Si la infección ocurre con PrEP oral o lenacapavir, sí se inicia un inhibidor de integrasa.",
+ "trap": "Usar el esquema habitual con bictegravir sin preguntar qué PrEP recibía.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 3",
+   "texto": "cobicistat-boosted darunavir plus 2 NRTIs is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber resistencia a los inhibidores de integrasa.",
+  "Correcta: evita la clase con posible resistencia.",
+  "No: depende de un inhibidor de integrasa.",
+  "No: el tratamiento se inicia de inmediato."
+ ]
+},
+{
+ "id": "mi-c786",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: antiácidos y posexposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Enfermera de 38 años que inicia profilaxis posexposición con dolutegravir, tenofovir y emtricitabina por un pinchazo. <span class='hy'>Toma un antiácido con magnesio y aluminio</span>. ¿Qué le aconsejas?",
+ "options": [
+  "Tomarlos juntos con el desayuno",
+  "Duplicar la dosis de tenofovir",
+  "Suspender el dolutegravir a los 14 días",
+  "Separar el dolutegravir del antiácido"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los cationes reducen la absorción de los inhibidores de integrasa. La profilaxis no se toma en las 2 horas previas ni hasta 6 horas después del antiácido.",
+ "pearl": "El calcio y los multivitamínicos tienen el mismo efecto.",
+ "trap": "Preguntar solo por medicamentos formulados y no por los de venta libre.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Interacciones de la profilaxis posexposición",
+   "texto": "before or up to 6 hours after polyvalent cation supplements"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el antiácido reduce la concentración del dolutegravir.",
+  "No: la interacción es con el dolutegravir.",
+  "No: la profilaxis dura 28 días.",
+  "Correcta: así se conserva la absorción."
+ ]
+},
+{
+ "id": "mi-c787",
+ "tipo": "datos",
+ "topic": "Infectología · Prevención del VIH y las ITS: controles tras la exposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 26 años que recibió profilaxis posexposición completa después de una relación sexual de riesgo. La prueba inicial fue negativa. ¿Cuándo se repite la <span class='hy'>prueba de VIH de antígeno y anticuerpo</span>?",
+ "options": [
+  "A las 2 semanas y otra vez a los 6 meses",
+  "A las 4 a 6 semanas y a las 12 semanas",
+  "A los 6 meses y a los 12 meses",
+  "Cada semana durante el primer mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La prueba de antígeno y anticuerpo se repite a las 4 a 6 semanas y a las 12 semanas.",
+ "pearl": "La hepatitis B y la C se controlan a los 6 meses, porque tardan más en ser detectables.",
+ "trap": "Pedir carga viral de rutina: puede dar falsos positivos.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, Laboratorio de la profilaxis posexposición",
+   "texto": "4 to 6 weeks and again at 12 weeks. Routine quantitative HIV nucleic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: 2 semanas es muy pronto y 6 meses corresponde a las hepatitis.",
+  "Correcta: son los dos controles recomendados.",
+  "No: retrasa el diagnóstico.",
+  "No: esa frecuencia no aporta."
+ ]
+},
+{
+ "id": "mi-c788",
+ "tipo": "conducta",
+ "topic": "Infectología · Prevención del VIH y las ITS: doxiciclina posexposición",
+ "difficulty": "dificil",
+ "src": "iasusa_prev26",
+ "vignette": "Hombre de 31 años que tiene sexo con hombres. Tuvo <span class='hy'>sífilis y clamidia en el último año</span> y ayer tuvo una relación sin condón. Usa PrEP. Pregunta cómo prevenir otras infecciones bacterianas. ¿Qué le ofreces?",
+ "options": [
+  "Doxiciclina 100 mg al día de forma continua por un año",
+  "Azitromicina 1 g cada semana",
+  "Doxiciclina 200 mg en dosis única por exposición",
+  "Penicilina benzatínica cada mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis es de 200 mg, mejor en las primeras 24 horas y hasta 72 horas después de la relación.",
+ "pearl": "Protege bien contra sífilis y clamidia, y menos contra gonorrea.",
+ "trap": "Usar la doxiciclina a diario: esa forma no se recomienda.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 5",
+   "texto": "Recommended dosing is 200 mg of doxycycline monohydrate"
+  },
+  {
+   "donde": "JAMA 2026, prevención biomédica del VIH y las ITS, recuadro 5",
+   "texto": "taken within up to 72 hours after condomless sex, preferably"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el uso diario no se recomienda para prevenir ITS.",
+  "No: no es la estrategia recomendada.",
+  "Correcta: se toma en las primeras 72 horas.",
+  "No: no cubre clamidia ni es la medida recomendada."
+ ]
+},
+{
+ "id": "mi-c789",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: biopsia sin depósito de IgA",
+ "difficulty": "avanzada",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 46 años con púrpura palpable en las piernas, artralgias, dolor abdominal y hematuria. La biopsia de una <span class='hy'>lesión de piel de 6 días</span> muestra vasculitis leucocitoclástica sin IgA. ANCA y crioglobulinas negativos. ¿Qué concluyes sobre la vasculitis por IgA?",
+ "options": [
+  "Queda descartada por la falta de IgA",
+  "Solo se diagnostica si aparece fiebre",
+  "Se cambia el diagnóstico a una poliarteritis nodosa cutánea",
+  "Sigue siendo posible y la biopsia renal puede ayudar"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ausencia de IgA no excluye el diagnóstico, porque se degrada en lesiones viejas. La biopsia renal es más sensible.",
+ "pearl": "Conviene tomar dos muestras de una lesión temprana, una de ellas para inmunofluorescencia.",
+ "trap": "Tomar la biopsia de la lesión más antigua y descartar la enfermedad por el resultado.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 1",
+   "texto": "the absence of IgA deposits does not exclude the diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hasta 20% de los adultos no tiene IgA en la piel.",
+  "No: la fiebre no es un criterio.",
+  "No: esta no afecta vasos pequeños ni causa glomerulonefritis.",
+  "Correcta: el cuadro es compatible y el riñón puede mostrar IgA."
+ ]
+},
+{
+ "id": "mi-c790",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: cuándo biopsiar el riñón",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Mujer de 39 años con vasculitis por IgA confirmada en piel. La creatinina es normal, pero la <span class='hy'>proteinuria es de 0,9 g/g desde hace 4 semanas</span>, sin mejoría. ¿Qué conducta sigue?",
+ "options": [
+  "Biopsia renal",
+  "Control de orina en 6 meses",
+  "Ciclofosfamida intravenosa",
+  "Plasmaféresis"
+ ],
+ "correct": 0,
+ "whyCorrect": "La biopsia está indicada si la proteinuria mayor de 0,5 g/g persiste de 2 a 4 semanas.",
+ "pearl": "También se indica si la filtración cae más de 30% en 1 a 2 semanas.",
+ "trap": "Esperar a que suba la creatinina para estudiar el riñón.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 6",
+   "texto": "g/g for 2–4 weeks on or off any treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la proteinuria persistente cumple la indicación.",
+  "No: retrasa el estudio de un daño activo.",
+  "No: no se da sin conocer la lesión renal.",
+  "No: se discute en glomerulonefritis rápidamente progresiva."
+ ]
+},
+{
+ "id": "mi-c791",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: búsqueda de causa en el mayor",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 68 años, exfumador, con vasculitis por IgA de inicio reciente y <span class='hy'>púrpura necrótica</span>. No ha tenido infecciones ni fármacos nuevos. ¿Qué estudio agregas a la evaluación inicial?",
+ "options": [
+  "Genotipo HLA-B27",
+  "Tamizaje de cáncer según edad y sexo",
+  "Anticuerpos contra la transglutaminasa",
+  "Prueba de parche cutáneo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el adulto se buscan tumores sólidos y hematológicos, infecciones crónicas y enfermedad hepática.",
+ "pearl": "El cáncer de pulmón fue el tumor sólido más descrito, seguido de los genitourinarios y los digestivos.",
+ "trap": "Aplicar al adulto la conducta del niño, donde no se busca cáncer.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 3",
+   "texto": "Age-appropriate and sex-appropriate screening for solid and haematological malignancies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: estudia espondiloartritis.",
+  "Correcta: el cáncer es un desencadenante posible en el adulto mayor.",
+  "No: no hay datos de enfermedad celíaca.",
+  "No: estudia dermatitis de contacto."
+ ]
+},
+{
+ "id": "mi-c792",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: dolor abdominal leve",
+ "difficulty": "dificil",
+ "src": "euvas_iga26",
+ "vignette": "Mujer de 33 años con vasculitis por IgA y dolor abdominal cólico leve. No hay sangrado. <span class='hy'>La tomografía de abdomen es normal</span>, y también la orina. ¿Qué tratamiento indicas para el dolor?",
+ "options": [
+  "Pulsos de metilprednisolona y luego prednisona oral",
+  "Ciclofosfamida oral",
+  "Analgesia, dieta liviana y vigilancia estrecha",
+  "Laparoscopia exploratoria"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si el compromiso digestivo es leve, basta el manejo de síntomas con vigilancia.",
+ "pearl": "Los corticoides se consideran en casos moderados o graves, por 2 a 4 semanas si no hay otro compromiso grave.",
+ "trap": "Dar corticoide para prevenir el daño renal: no lo evita.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 9",
+   "texto": "symptomatic treatment, a light diet and close monitoring should be advised"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usan en compromiso moderado a grave.",
+  "No: se considera solo en casos refractarios.",
+  "Correcta: el dolor es aislado y la imagen es normal.",
+  "No: no hay signos de complicación quirúrgica."
+ ]
+},
+{
+ "id": "mi-c793",
+ "tipo": "conducta",
+ "topic": "Reumatología · Vasculitis por IgA del adulto: recaída solo en piel",
+ "difficulty": "avanzada",
+ "src": "euvas_iga26",
+ "vignette": "Hombre de 41 años con vasculitis por IgA. Tiene la tercera <span class='hy'>recaída limitada a la piel</span>, con púrpura no necrótica en las piernas. Orina y función renal normales. ¿Qué fármaco puedes considerar?",
+ "options": [
+  "Colchicina",
+  "Rituximab",
+  "Micofenolato",
+  "Ciclofosfamida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La colchicina o la dapsona son opciones para recaídas que solo afectan la piel. Las medias de compresión también ayudan.",
+ "pearl": "Los corticoides en curso corto se reservan para la púrpura ampollosa hemorrágica o necrótica.",
+ "trap": "Dar inmunosupresores potentes a una enfermedad limitada a la piel.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Rheumatology 2026, vasculitis por IgA del adulto, recomendación 8",
+   "texto": "Colchicine or dapsone may be considered for relapses limited to the skin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es una opción de bajo riesgo para la piel.",
+  "No: se considera en enfermedad sistémica recurrente o refractaria.",
+  "No: no es la opción para enfermedad cutánea aislada.",
+  "No: su toxicidad no se justifica."
+ ]
 }
 ],
   "fichas": [

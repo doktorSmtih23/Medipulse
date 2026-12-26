@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"euvas_iga26", t:"Evidence-based guidelines for the diagnosis and management of adult-onset IgA vasculitis", r:"Nature Reviews Rheumatology, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1038/s41584-026-01420-3"},
+  {id:"iasusa_prev26", t:"Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society–USA Panel", r:"JAMA, publicado en línea el 1 de diciembre de 2026", y:2026, k:"guideline", u:"https://doi.org/10.1001/jama.2026.19750"},
+  {id:"nejm_aneu25", t:"Unruptured Intracranial Aneurysms", r:"New England Journal of Medicine, 2025;392:2357-2366", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMcp2409371"},
+  {id:"jamaim_aldo26", t:"Primary Aldosteronism", r:"JAMA Internal Medicine, 2026;186(11):1401-1402", y:2026, k:"review", u:"https://doi.org/10.1001/jamainternmed.2026.4155"},
   {id:"nejm_sdra26", t:"Acute Respiratory Distress Syndrome", r:"New England Journal of Medicine, 2026;395:2027-2042", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2601172"},
   {id:"nejm_diseccionb25", t:"Management of Acute Type B Aortic Dissection", r:"New England Journal of Medicine, 2025;393:895-905", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2405257"},
   {id:"nejm_tiroides26", t:"Management of Differentiated Thyroid Cancer", r:"New England Journal of Medicine, 2026;394:2340-2355", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2416814"},
