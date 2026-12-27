@@ -128,7 +128,9 @@ function build() {
   const left = html.match(/<(?:script src|link rel="stylesheet" href)="(?:css|data|js)\/[^"]+"/g);
   if (left) throw new Error("Quedaron archivos sin incluir: " + left.join(", "));
   html = html.replace("<head>", `<head>\n<!-- Archivo generado por tools/un-archivo.js a partir de los módulos. No lo edites: cambia los módulos y vuelve a generarlo. -->`);
-  fs.writeFileSync(OUT, html);
+  // Las pruebas lo generan desde varios procesos a la vez: se escribe aparte y se renombra, para que nadie lo lea a medias.
+  fs.writeFileSync(`${OUT}.${process.pid}.tmp`, html);
+  fs.renameSync(`${OUT}.${process.pid}.tmp`, OUT);
   return parts.length;
 }
 

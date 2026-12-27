@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"cong_calor25", t:"Pre-hospital cooling in community-acquired heat stroke: evidence, challenges, and strategies (Cong S, et al.)", r:"Eur J Med Res 2025;30:472. doi:10.1186/s40001-025-02628-x", y:2025, k:"review", u:"https://doi.org/10.1186/s40001-025-02628-x"},
   {id:"bsg_hai25", t:"British Society of Gastroenterology guidelines for diagnosis and management of autoimmune hepatitis (Gleeson D, et al.)", r:"Gut 2025;74:1364-1409. doi:10.1136/gutjnl-2024-333171", y:2025, k:"guideline", u:"https://doi.org/10.1136/gutjnl-2024-333171"},
   {id:"cdc_sar26", t:"Clinical Overview of Measles (CDC, página para profesionales)", r:"Centers for Disease Control and Prevention, actualizada 20 nov 2026", y:2026, k:"reference", u:"https://www.cdc.gov/measles/hcp/clinical-overview/index.html"},
   {id:"s2k_cbc24", t:"S2k guideline basal cell carcinoma of the skin, update 2023 (Lang BM, et al.)", r:"J Dtsch Dermatol Ges 2024;22:1697-1714. doi:10.1111/ddg.15566", y:2024, k:"guideline", u:"https://doi.org/10.1111/ddg.15566"},

@@ -50583,6 +50583,130 @@ MP_CONTENIDO.agregar({
   "No: expone a brote y daño hepático.",
   "Correcta: evita la recaída."
  ]
+},
+{
+ "id": "mi-c1570",
+ "tipo": "diagnostico",
+ "topic": "Medicina del Deporte · Golpe de calor: reconocimiento",
+ "difficulty": "residencia",
+ "src": "cong_calor25",
+ "vignette": "Corredor de 25 años que colapsa al final de una carrera en clima cálido: temperatura rectal de 40,8 °C, piel sudorosa, <span class='hy'>desorientado y con marcha atáxica</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Golpe de calor clásico",
+  "Agotamiento por calor",
+  "Síncope asociado al ejercicio",
+  "Golpe de calor por esfuerzo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico: hipertermia, disfunción del sistema nervioso central y antecedente de ejercicio intenso. La sudoración no lo descarta.",
+ "pearl": "Hipertermia + alteración neurológica + esfuerzo: golpe de calor por esfuerzo.",
+ "trap": "Descartarlo porque el paciente todavía suda.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: diagnóstico",
+   "texto": "Diagnosis of HS is primarily clinical and hinges on three cardinal features: hyperthermia, central nervous system (CNS) dysfunction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre por exposición pasiva.",
+  "No: no cursa con disfunción neurológica marcada.",
+  "No: se recupera rápido y sin hipertermia extrema.",
+  "Correcta: reúne los tres rasgos."
+ ]
+},
+{
+ "id": "mi-c1571",
+ "tipo": "datos",
+ "topic": "Medicina del Deporte · Golpe de calor: velocidad de enfriamiento",
+ "difficulty": "avanzada",
+ "src": "cong_calor25",
+ "vignette": "Atleta con golpe de calor por esfuerzo en la carpa médica. Quieres verificar que el enfriamiento sea suficiente para la supervivencia. ¿Qué <span class='hy'>velocidad mínima</span> debes superar?",
+ "options": [
+  "0,02 °C por minuto",
+  "0,05 °C por minuto",
+  "0,15 °C por minuto",
+  "1,5 °C por minuto"
+ ],
+ "correct": 2,
+ "whyCorrect": "Superar 0,15 °C por minuto fue determinante para la supervivencia en el golpe de calor por esfuerzo.",
+ "pearl": "Meta de enfriamiento: más de 0,15 °C/min.",
+ "trap": "Conformarse con descensos lentos con métodos pasivos.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: velocidad",
+   "texto": "achieving a cooling rate > 0.15 °C/min was critical for survival"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado lento.",
+  "No: sigue siendo insuficiente.",
+  "Correcta: es el umbral descrito.",
+  "No: no es el umbral requerido."
+ ]
+},
+{
+ "id": "mi-c1572",
+ "tipo": "conducta",
+ "topic": "Medicina del Deporte · Golpe de calor: no retrasar el enfriamiento",
+ "difficulty": "dificil",
+ "src": "cong_calor25",
+ "vignette": "Hombre con golpe de calor llega a urgencias en coma, con vía aérea permeable y respirando espontáneamente. Un colega propone <span class='hy'>llevarlo primero a tomografía</span>. ¿Qué haces?",
+ "options": [
+  "Dar antipirético y vigilar la curva térmica",
+  "Hacer la tomografía y enfriar al volver",
+  "Esperar resultados de CPK y electrolitos",
+  "Iniciar el enfriamiento de inmediato"
+ ],
+ "correct": 3,
+ "whyCorrect": "El enfriamiento no debe retrasarse por procedimientos diagnósticos como la tomografía o la intubación; la demora aumenta el riesgo de falla multiorgánica y muerte.",
+ "pearl": "Primero enfriar, después estudiar.",
+ "trap": "Descartar causas neurológicas antes de bajar la temperatura.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: prioridad",
+   "texto": "life-saving cooling should never be delayed for diagnostic procedures, such as tracheal intubation or computed tomography"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los antipiréticos no tratan esta hipertermia.",
+  "No: retrasa la medida que salva la vida.",
+  "No: los laboratorios no deben demorar el enfriamiento.",
+  "Correcta: el pronóstico depende del tiempo."
+ ]
+},
+{
+ "id": "mi-c1573",
+ "tipo": "datos",
+ "topic": "Medicina del Deporte · Golpe de calor: ventana de tiempo",
+ "difficulty": "residencia",
+ "src": "cong_calor25",
+ "vignette": "Durante la planeación médica de una maratón te preguntan en <span class='hy'>cuánto tiempo</span> se debe reconocer y empezar a enfriar un golpe de calor para evitar daño orgánico irreversible.",
+ "options": [
+  "5 minutos",
+  "30 minutos",
+  "120 minutos",
+  "360 minutos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La ventana terapéutica se estima en unos 30 minutos para reconocer el cuadro e iniciar el enfriamiento rápido.",
+ "pearl": "Golpe de calor: enfriar dentro de los primeros 30 minutos.",
+ "trap": "Trasladar primero y enfriar en el hospital.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: ventana",
+   "texto": "The therapeutic window is narrow—estimated at approximately 30 min"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la ventana descrita.",
+  "Correcta: es la ventana estimada.",
+  "No: ya habría daño orgánico.",
+  "No: es muy tardío."
+ ]
 }
 ],
   "fichas": [
