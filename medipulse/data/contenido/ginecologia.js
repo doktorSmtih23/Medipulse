@@ -10409,6 +10409,227 @@ MP_CONTENIDO.agregar({
   "Correcta: acompañan a gonococo y clamidia en toda paciente.",
   "No: no aportan al manejo de la enfermedad pélvica."
  ]
+},
+{
+ "id": "gin-c319",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Cardiopatías congénitas: diabetes pregestacional",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Gestante con diabetes tipo 2 conocida desde antes del embarazo llega en la semana 9 con <span class='hy'>HbA1c de 8,4 %</span>. Sobre el corazón fetal, ¿qué corresponde?",
+ "options": [
+  "Programar ecocardiografía fetal por riesgo aumentado",
+  "Confiar en la ecografía obstétrica básica",
+  "Pedirla solo si aparece polihidramnios",
+  "Descartar el riesgo si la glucemia mejora ahora"
+ ],
+ "correct": 0,
+ "whyCorrect": "La diabetes pregestacional es la enfermedad metabólica de mayor peso: multiplica por 10 el riesgo de cardiopatía, sobre todo con HbA1c mayor de 6,5 % al concebir.",
+ "pearl": "Diabetes previa con HbA1c alta: ecocardiografía fetal.",
+ "trap": "Pensar que el riesgo desaparece al controlar la glucemia después.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, diabetes",
+   "texto": "La Diabetes Mellitus pregestacional es la más relevante, aumentando 10 veces el riesgo de CC"
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, hemoglobina glicosilada",
+   "texto": "especialmente si la hemoglobina glicosilada (HbA1C) se encuentra superior a 6,5 % al momento de concebir."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un factor materno de alto riesgo.",
+  "No: el tamizaje básico detecta pocas cardiopatías.",
+  "No: esperar signos retrasa el diagnóstico.",
+  "No: la cardiogénesis ya ocurrió con la HbA1c alta."
+ ]
+},
+{
+ "id": "gin-c320",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Cardiopatías congénitas: anticuerpos anti-Ro",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Gestante con síndrome de Sjögren y <span class='hy'>anti-Ro positivo</span>. ¿Cuál es la afectación fetal característica que se debe vigilar?",
+ "options": [
+  "Alteración del sistema de conducción con bloqueo",
+  "Anomalía de Ebstein de la válvula tricúspide",
+  "Coartación de la aorta",
+  "Transposición de las grandes arterias"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los anticuerpos anti-Ro y anti-La cruzan la placenta después de la semana 16 e inflaman y destruyen el sistema de conducción fetal.",
+ "pearl": "Anti-Ro: bloqueo cardíaco congénito.",
+ "trap": "Buscar un defecto estructural en vez de una arritmia.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, autoanticuerpos",
+   "texto": "La presencia de anticuerpos AntiRo (SSA) y Anti-La (SSB) puede causar inflamación del sistema de conducción y bloqueo cardíaco congénito"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la lesión inmune típica.",
+  "No: se asocia con litio y cannabis.",
+  "No: se asocia con síndrome de Turner.",
+  "No: se asocia con diabetes y retinoides."
+ ]
+},
+{
+ "id": "gin-c321",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Cardiopatías congénitas: exposición a litio",
+ "difficulty": "basica",
+ "src": "udea_gin26",
+ "vignette": "Mujer con trastorno bipolar recibió <span class='hy'>litio</span> durante el primer trimestre. ¿Qué cardiopatía se debe buscar en el feto?",
+ "options": [
+  "Anomalía de Ebstein",
+  "Estenosis aórtica supravalvular",
+  "Coartación de la aorta",
+  "Bloqueo auriculoventricular completo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La exposición al litio se asocia con la anomalía de Ebstein.",
+ "pearl": "Litio: anomalía de Ebstein.",
+ "trap": "Confundir con las lesiones de origen genético o inmune.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, teratógenos",
+   "texto": "El litio (anomalía de Ebstein)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la asociación descrita.",
+  "No: es propia del síndrome de Williams-Beuren.",
+  "No: es propia del síndrome de Turner.",
+  "No: es propia de los anticuerpos anti-Ro."
+ ]
+},
+{
+ "id": "gin-c322",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Cardiopatías congénitas: antiinflamatorios en el tercer trimestre",
+ "difficulty": "residencia",
+ "src": "udea_gin26",
+ "vignette": "Gestante de <span class='hy'>33 semanas</span> pide naproxeno diario por dolor lumbar. ¿Por qué se debe evitar pensando en el corazón fetal?",
+ "options": [
+  "Riesgo de cierre prematuro del conducto arterioso",
+  "Riesgo de anomalía de Ebstein por teratogénesis",
+  "Riesgo de coartación de la aorta",
+  "Riesgo de bloqueo cardíaco por paso de anticuerpos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antiinflamatorios no esteroideos en el tercer trimestre pueden cerrar antes de tiempo el conducto arterioso.",
+ "pearl": "AINE en tercer trimestre: cierre del ductus.",
+ "trap": "Pensar en malformaciones cuando el corazón ya está formado.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, teratógenos",
+   "texto": "el uso de AINES en el tercer trimestre (riesgo de cierre prematuro del ductus arterioso)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un efecto funcional tardío.",
+  "No: se forma temprano y se asocia a litio.",
+  "No: no se relaciona con antiinflamatorios.",
+  "No: depende de anticuerpos maternos."
+ ]
+},
+{
+ "id": "gin-c323",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Cardiopatías congénitas: defecto auriculoventricular",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "La ecocardiografía fetal muestra un <span class='hy'>defecto septal auriculoventricular</span>. ¿Cuál es el estudio genético mínimo que se debe ofrecer?",
+ "options": [
+  "Cariotipo fetal",
+  "Sonda FISH para 22q11.2 únicamente",
+  "Secuenciación del gen TBX5 únicamente",
+  "Ninguno si no hay otras malformaciones"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ante un defecto septal auriculoventricular se debe realizar como mínimo un cariotipo fetal, por su relación con la trisomía 21 y otras aneuploidías.",
+ "pearl": "Canal AV: cariotipo como mínimo.",
+ "trap": "Pedir una sonda dirigida a otro síndrome.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, trisomía 21",
+   "texto": "Siempre que se encuentre un defecto septal auriculoventricular debemos realizar como mínimo, un cariotipo fetal."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estudio mínimo indicado.",
+  "No: ese síndrome se asocia a lesiones conotruncales.",
+  "No: corresponde a un síndrome con defectos y bloqueos.",
+  "No: la sola lesión ya obliga a estudiar."
+ ]
+},
+{
+ "id": "gin-c324",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Cardiopatías congénitas: lesión conotruncal",
+ "difficulty": "avanzada",
+ "src": "udea_gin26",
+ "vignette": "Feto con <span class='hy'>interrupción del arco aórtico</span> en la ecocardiografía. ¿Qué alteración genética se debe sospechar en primer lugar?",
+ "options": [
+  "Microdeleción 22q11.2",
+  "Microdeleción 7q11.23",
+  "Mutación de FBN1",
+  "Monosomía del cromosoma X"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las anomalías conotruncales (tronco arterioso, interrupción del arco aórtico, tetralogía de Fallot) orientan a la microdeleción 22q11.2, y la cardiopatía es su principal signo prenatal.",
+ "pearl": "Conotruncal: pensar en 22q11.2.",
+ "trap": "Confundirla con la microdeleción de Williams.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, 22q11.2",
+   "texto": "anomalías conotruncales (tronco arterioso, interrupción del arco aórtico, tetralogía de Fallot). La malformación cardíaca es el signo de alarma prenatal más importante para esta deleción"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la asociación conotruncal clásica.",
+  "No: se asocia a estenosis aórtica supravalvular.",
+  "No: el síndrome de Marfan no se detecta así antes de nacer.",
+  "No: se asocia más a coartación."
+ ]
+},
+{
+ "id": "gin-c325",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Cardiopatías congénitas: higroma quístico",
+ "difficulty": "dificil",
+ "src": "udea_gin26",
+ "vignette": "Feto femenino con higroma quístico y cariotipo <span class='hy'>45,X</span>. ¿Qué lesiones cardíacas son las más probables?",
+ "options": [
+  "Coartación de aorta y válvula aórtica bicúspide",
+  "Estenosis pulmonar y miocardiopatía hipertrófica",
+  "Defecto auriculoventricular y tronco arterioso",
+  "Anomalía de Ebstein y comunicación interventricular"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el síndrome de Turner predominan la coartación de aorta y las anomalías valvulares aórticas, sobre todo la válvula bicúspide.",
+ "pearl": "Turner: coartación y aorta bicúspide.",
+ "trap": "Confundirlo con Noonan, que también da higroma.",
+ "cita": [
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Turner",
+   "texto": "principalmente coartación de aorta y anomalías valvulares aórticas, sobre todo válvula bicúspide."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son las lesiones típicas.",
+  "No: es el patrón del síndrome de Noonan.",
+  "No: orienta a trisomías.",
+  "No: se asocia a exposición a sustancias."
+ ]
 }
 ],
   "fichas": [

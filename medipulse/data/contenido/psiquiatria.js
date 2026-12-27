@@ -2748,6 +2748,258 @@ MP_CONTENIDO.agregar({
   "No: hubo reducciones en varios de esos desenlaces.",
   "Correcta: se asoció con menor riesgo en esos desenlaces."
  ]
+},
+{
+ "id": "psq-c87",
+ "tipo": "datos",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: dosis de inicio",
+ "difficulty": "basica",
+ "src": "clozcam25",
+ "vignette": "Hombre con esquizofrenia resistente va a iniciar <span class='hy'>clozapina</span>. ¿Cuál es la dosis del primer día para reducir el riesgo de miocarditis?",
+ "options": [
+  "12,5 mg",
+  "50 mg",
+  "100 mg",
+  "150 mg"
+ ],
+ "correct": 0,
+ "whyCorrect": "El consenso fija el inicio en 12,5 mg al día, con titulación lenta.",
+ "pearl": "Clozapina: empezar con 12,5 mg.",
+ "trap": "Titular rápido porque el paciente está muy sintomático.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, inicio",
+   "texto": "The starting dose of clozapine was set to 12.5 mg per day."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la dosis inicial definida.",
+  "No: es la meta preferida hacia el día 7.",
+  "No: corresponde a la meta del día 14.",
+  "No: es demasiado rápido y aumenta el riesgo."
+ ]
+},
+{
+ "id": "psq-c88",
+ "tipo": "conducta",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: qué vigilar el primer mes",
+ "difficulty": "residencia",
+ "src": "clozcam25",
+ "vignette": "Paciente hospitalizada inicia clozapina sin antecedentes cardíacos. ¿Qué laboratorios se deben repetir <span class='hy'>cada semana durante las primeras cuatro</span>?",
+ "options": [
+  "Troponina ultrasensible, PCR y hemograma",
+  "Péptido natriurético, lípidos y glucosa",
+  "CK total, transaminasas y creatinina",
+  "Niveles de clozapina y prolactina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El mínimo es troponina ultrasensible, proteína C reactiva y hemograma semanales en las primeras cuatro semanas, además de signos vitales y electrocardiograma.",
+ "pearl": "Primer mes: troponina, PCR y hemograma cada semana.",
+ "trap": "Vigilar solo los neutrófilos.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, monitoreo",
+   "texto": "weekly monitoring of hs-troponin, CRP and FBC was recommended in the first 4 weeks."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el esquema mínimo de tamizaje.",
+  "No: el péptido es del esquema ampliado y el resto es metabólico.",
+  "No: la CK total no es el marcador propuesto.",
+  "No: no detectan daño miocárdico."
+ ]
+},
+{
+ "id": "psq-c89",
+ "tipo": "diagnostico",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: fiebre en la tercera semana",
+ "difficulty": "residencia",
+ "src": "clozcam25",
+ "vignette": "Hombre en el <span class='hy'>día 20 de clozapina</span> presenta fiebre, malestar tipo gripal y disnea leve. ¿Qué se debe descartar primero?",
+ "options": [
+  "Miocarditis asociada a clozapina",
+  "Síndrome neuroléptico maligno",
+  "Síndrome metabólico por el antipsicótico",
+  "Recaída psicótica con somatización"
+ ],
+ "correct": 0,
+ "whyCorrect": "La miocarditis suele aparecer en el primer mes, en promedio hacia el día 21, con síntomas inespecíficos como fiebre, cuadro gripal, dolor torácico o disnea.",
+ "pearl": "Fiebre y disnea en el primer mes de clozapina: troponina.",
+ "trap": "Atribuir el cuadro a una virosis sin pedir marcadores.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, momento de aparición",
+   "texto": "The average onset of CAM is typically around 21 days after initiating treatment"
+  },
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, síntomas",
+   "texto": "Patients may present with non-specific symptoms such as flu-like symptoms, fever, fatigue, chest pain or dyspnoea."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: coincide en tiempo y en síntomas.",
+  "No: faltan rigidez y alteración de la conciencia.",
+  "No: no produce un cuadro febril agudo.",
+  "No: es un diagnóstico de exclusión aquí."
+ ]
+},
+{
+ "id": "psq-c90",
+ "tipo": "conducta",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: interacción con anticonvulsivante",
+ "difficulty": "dificil",
+ "src": "clozcam25",
+ "vignette": "Se va a iniciar clozapina en una paciente que además recibe <span class='hy'>ácido valproico</span> para el ánimo, con alternativas disponibles. ¿Cuál es la conducta preferida?",
+ "options": [
+  "Evitar el valproato durante el inicio",
+  "Subir el valproato para prevenir convulsiones",
+  "Titular la clozapina más rápido",
+  "Mantener ambos sin vigilancia adicional"
+ ],
+ "correct": 0,
+ "whyCorrect": "El valproato aumenta el riesgo de miocarditis: no usarlo si es clínicamente justificable o, si se mantiene, titular más lento y vigilar más.",
+ "pearl": "Valproato más clozapina: más riesgo de miocarditis.",
+ "trap": "Verlo solo como protector contra convulsiones.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, valproato",
+   "texto": "Do not use if clinically justifiable, or consider slower titration speed and enhanced monitoring"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: retira un factor de riesgo modificable.",
+  "No: aumenta la exposición al factor de riesgo.",
+  "No: la titulación rápida también eleva el riesgo.",
+  "No: si se mantiene, exige vigilancia mayor."
+ ]
+},
+{
+ "id": "psq-c91",
+ "tipo": "datos",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: infección reciente antes de iniciar",
+ "difficulty": "avanzada",
+ "src": "clozcam25",
+ "vignette": "Paciente candidato a clozapina tuvo una <span class='hy'>infección bacteriana con fiebre</span> ya resuelta. Si es posible esperar, ¿cuánto desde que cedió la fiebre antes de iniciar?",
+ "options": [
+  "Al menos 2 a 3 días",
+  "Al menos 2 a 3 semanas",
+  "Al menos 2 a 3 meses",
+  "Al menos 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda esperar al menos 2 a 3 semanas tras resolver la fiebre de una infección viral o bacteriana, para no sumar riesgo de miocarditis.",
+ "pearl": "Tras infección febril: esperar 2 a 3 semanas.",
+ "trap": "Iniciar al día siguiente de ceder la fiebre.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, espera tras infección",
+   "texto": "at least 2–3 weeks (89.3%, N = 56) after a viral or bacterial infection (after resolution of the fever)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la inflamación puede persistir.",
+  "Correcta: es el plazo del consenso.",
+  "No: retrasa de más un tratamiento necesario.",
+  "No: es el plazo de reexposición tras miocarditis grave."
+ ]
+},
+{
+ "id": "psq-c92",
+ "tipo": "conducta",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: reexposición no recomendada",
+ "difficulty": "avanzada",
+ "src": "clozcam25",
+ "vignette": "Paciente tuvo miocarditis por clozapina con <span class='hy'>choque cardiogénico</span>. Se recuperó, pero la psicosis reapareció. ¿Qué se aconseja sobre reintroducirla?",
+ "options": [
+  "No reexponer a la clozapina",
+  "Reiniciar a las 8 semanas con la dosis previa",
+  "Reiniciar ya con 100 mg y troponina mensual",
+  "Reiniciar si la fracción de eyección supera 30 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "En presentaciones graves, como choque cardiogénico o arritmias ventriculares, o si el corazón no volvió a su estado basal, no se recomienda la reexposición.",
+ "pearl": "Miocarditis grave: no hay reexposición.",
+ "trap": "Aplicar el plazo de los casos leves a uno grave.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, reexposición",
+   "texto": "In such severe presentations, or in situations where cardiac status has not returned to the pre-CAM baseline, rechallenge is not recommended by the core group."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la gravedad la contraindica.",
+  "No: ese plazo es para episodios leves y con titulación lenta.",
+  "No: es una dosis peligrosa y sin vigilancia suficiente.",
+  "No: exige 50 % y aquí la gravedad lo impide."
+ ]
+},
+{
+ "id": "psq-c93",
+ "tipo": "datos",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: requisito ecocardiográfico para reexponer",
+ "difficulty": "dificil",
+ "src": "clozcam25",
+ "vignette": "Tras una miocarditis leve ya resuelta se considera la reexposición. ¿Qué <span class='hy'>fracción de eyección mínima</span> en el ecocardiograma se exige?",
+ "options": [
+  "35 %",
+  "40 %",
+  "45 %",
+  "50 %"
+ ],
+ "correct": 3,
+ "whyCorrect": "Antes de reexponer se piden troponina, PCR, hemograma, signos vitales, electrocardiograma y ecocardiograma con fracción de eyección de al menos 50 %.",
+ "pearl": "Reexposición: FEVI de 50 % o más.",
+ "trap": "Aceptar una función apenas recuperada.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, antes de reexponer",
+   "texto": "transthoracic echocardiography with a left ventricular ejection fraction of at least 50%."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: corresponde a disfunción importante.",
+  "No: aún hay disfunción.",
+  "No: no alcanza el mínimo exigido.",
+  "Correcta: es el requisito mínimo."
+ ]
+},
+{
+ "id": "psq-c94",
+ "tipo": "diagnostico",
+ "topic": "Esquizofrenia · Clozapina y miocarditis: criterios diagnósticos",
+ "difficulty": "avanzada",
+ "src": "clozcam25",
+ "vignette": "Paciente con clozapina tiene <span class='hy'>troponina elevada de novo</span>, palpitaciones y función sistólica disminuida; se descartaron síndrome coronario e infección. No hay resonancia aún. ¿Qué se concluye?",
+ "options": [
+  "Cumple criterios clínicos de miocarditis",
+  "No puede diagnosticarse sin biopsia",
+  "No puede diagnosticarse sin resonancia",
+  "No es miocarditis si faltan fiebre y eosinofilia"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico clínico exige troponina elevada con un criterio mayor (resonancia) o dos menores; síntomas y caída de la función sistólica son dos menores.",
+ "pearl": "Troponina más dos criterios menores bastan.",
+ "trap": "Esperar la biopsia para actuar.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de miocarditis por clozapina, criterios",
+   "texto": "Cardiac troponin elevation (new or significant change from baseline) ^c^ with one major criterion or two minor criteria, after exclusion of acute coronary syndromes and acute infectious myocarditis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: troponina y dos criterios menores.",
+  "No: la biopsia se reserva para casos con compromiso grave.",
+  "No: la resonancia es uno de los caminos, no el único.",
+  "No: ninguno de los dos se exige."
+ ]
 }
 ],
   "fichas": [],

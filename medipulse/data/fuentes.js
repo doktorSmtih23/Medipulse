@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"clozcam25", t:"Multidisciplinary consensus on prevention, screening and monitoring of clozapine-associated myocarditis and clozapine rechallenge after myocarditis (Wagner E, Korman N, Solmi M, et al.)", r:"Br J Psychiatry 2026;228:348-356. doi:10.1192/bjp.2025.89", y:2026, k:"guideline", u:"https://doi.org/10.1192/bjp.2025.89"},
   {id:"eular_lesrs24", t:"Management of systemic lupus erythematosus: a systematic literature review informing the 2023 update of the EULAR recommendations (Kostopoulou M, Mukhtyar CB, Bertsias G, et al.)", r:"Ann Rheum Dis 2024;83:1489-1501. doi:10.1136/ard-2023-225319", y:2024, k:"review", u:"https://doi.org/10.1136/ard-2023-225319"},
   {id:"eular_les23", t:"EULAR recommendations for the management of systemic lupus erythematosus: 2023 update (Fanouriakis A, Kostopoulou M, Andersen J, et al.)", r:"Ann Rheum Dis 2024;83:15-29. doi:10.1136/ard-2023-224762", y:2024, k:"guideline", u:"https://doi.org/10.1136/ard-2023-224762"},
   {id:"aba_cicatriz25", t:"Evidence supporting conservative scar management interventions following burn injury: a review article (Edger-Lacoursière Z et al.)", r:"Journal of Burn Care & Research, 2025;46(3):504-514", y:2025, k:"article", u:"https://doi.org/10.1093/jbcr/irae204"},
