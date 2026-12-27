@@ -48679,6 +48679,165 @@ MP_CONTENIDO.agregar({
   "No: el aneurisma debe ocluirse igual.",
   "No: no se demostró en ningún grupo."
  ]
+},
+{
+ "id": "mi-c1510",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipercalcemia: primer examen de la causa",
+ "difficulty": "basica",
+ "src": "jama_hiperca22",
+ "vignette": "Mujer de 61 años, asintomática, con calcio total de <span class='hy'>11,2 mg/dL</span> confirmado en dos mediciones. ¿Cuál es el examen más importante para empezar a buscar la causa?",
+ "options": [
+  "Proteína relacionada con la paratohormona",
+  "Paratohormona intacta en suero",
+  "Gammagrafía de paratiroides",
+  "1,25-dihidroxivitamina D sérica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La paratohormona intacta es la prueba inicial más importante porque separa las causas dependientes de las independientes de paratohormona.",
+ "pearl": "Hipercalcemia confirmada: primero la PTH.",
+ "trap": "Pedir la imagen de paratiroides antes de tener el diagnóstico bioquímico.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), prueba inicial",
+   "texto": "Serum intact parathyroid hormone (PTH), the most important initial test to evaluate hypercalcemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se pide si la PTH está suprimida.",
+  "Correcta: orienta todo el algoritmo.",
+  "No: es para planear la cirugía.",
+  "No: es de segunda línea."
+ ]
+},
+{
+ "id": "mi-c1511",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipercalcemia: paratohormona normal",
+ "difficulty": "dificil",
+ "src": "jama_hiperca22",
+ "vignette": "Hombre de 55 años con cálculos renales, calcio de 11,4 mg/dL y paratohormona <span class='hy'>dentro del rango de referencia</span>. ¿Cómo interpretas ese resultado?",
+ "options": [
+  "Descarta un origen paratiroideo de la hipercalcemia",
+  "Es compatible con hiperparatiroidismo primario",
+  "Indica que la causa es un tumor oculto",
+  "Sugiere intoxicación por vitamina D"
+ ],
+ "correct": 1,
+ "whyCorrect": "En presencia de hipercalcemia, una paratohormona elevada o incluso normal es compatible con hiperparatiroidismo primario; en las otras causas suele estar suprimida.",
+ "pearl": "Con calcio alto, una PTH «normal» es anormal.",
+ "trap": "Leer el rango de referencia sin tener en cuenta el calcio.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), interpretación",
+   "texto": "an elevated or normal PTH concentration is consistent with PHPT, while a suppressed PTH level (<20 pg/mL depending on assay) indicates another cause"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: debería estar suprimida si fuera así.",
+  "Correcta: está inadecuadamente normal.",
+  "No: allí la PTH suele estar suprimida.",
+  "No: también suprime la PTH."
+ ]
+},
+{
+ "id": "mi-c1512",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipercalcemia: gravedad",
+ "difficulty": "residencia",
+ "src": "jama_hiperca22",
+ "vignette": "Paciente de 68 años con somnolencia y deshidratación. El calcio total es de <span class='hy'>14,3 mg/dL</span>. ¿En qué categoría de gravedad está?",
+ "options": [
+  "Leve",
+  "Moderada",
+  "Grave",
+  "Falsa hipercalcemia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipercalcemia grave se define por un calcio total de 14 mg/dL o más; la leve está por debajo de 12 mg/dL.",
+ "pearl": "Cortes: menos de 12 leve; 14 o más grave.",
+ "trap": "Subestimar la cifra y manejarla de forma ambulatoria.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), grave",
+   "texto": "severe, defined as total calcium of 14 mg/dL or greater"
+  },
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), leve",
+   "texto": "Mild hypercalcemia, defined as total calcium of less than 12 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: leve es menor de 12.",
+  "No: moderada queda entre 12 y 14.",
+  "Correcta: 14 o más es grave.",
+  "No: hay síntomas y cifra muy alta."
+ ]
+},
+{
+ "id": "mi-c1513",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hipercalcemia: cuándo observar",
+ "difficulty": "avanzada",
+ "src": "jama_hiperca22",
+ "vignette": "Mujer de 64 años con hiperparatiroidismo primario, calcio <span class='hy'>0,6 mg/dL por encima</span> del límite superior, densitometría y función renal normales y sin cálculos. ¿Qué opción es razonable?",
+ "options": [
+  "Paratiroidectomía urgente en esta semana",
+  "Observación con seguimiento periódico",
+  "Ácido zoledrónico mensual indefinido",
+  "Prednisona en dosis bajas por 3 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En mayores de 50 años con calcio menos de 1 mg/dL por encima del límite y sin compromiso óseo ni renal, la observación puede ser adecuada.",
+ "pearl": "Mayor de 50, calcio apenas alto, sin órgano afectado: observar.",
+ "trap": "Operar o tratar con fármacos a toda hipercalcemia leve.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), observación",
+   "texto": "In patients older than 50 years with serum calcium levels less than 1 mg above the upper normal limit and no evidence of skeletal or kidney disease, observation may be appropriate"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay urgencia.",
+  "Correcta: cumple los criterios.",
+  "No: es para hipercalcemia sintomática o grave.",
+  "No: los glucocorticoides no actúan aquí."
+ ]
+},
+{
+ "id": "mi-c1514",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hipercalcemia: cuándo usar glucocorticoides",
+ "difficulty": "residencia",
+ "src": "jama_hiperca22",
+ "vignette": "Hombre de 47 años con <span class='hy'>sarcoidosis</span> e hipercalcemia con paratohormona suprimida. ¿Qué tratamiento actúa sobre el mecanismo de esta hipercalcemia?",
+ "options": [
+  "Cinacalcet oral en dosis crecientes",
+  "Glucocorticoides sistémicos",
+  "Paratiroidectomía subtotal",
+  "Suplementos de vitamina D"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando la hipercalcemia se debe a absorción intestinal excesiva, como en las granulomatosis, la intoxicación por vitamina D y algunos linfomas, los glucocorticoides pueden ser el tratamiento primario.",
+ "pearl": "Exceso de vitamina D activa: glucocorticoides.",
+ "trap": "Indicar un tratamiento dirigido a las paratiroides con la PTH suprimida.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), glucocorticoides",
+   "texto": "Glucocorticoids may be used as primary treatment when hypercalcemia is due to excessive intestinal calcium absorption"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: actúa sobre las paratiroides.",
+  "Correcta: frena la activación y la absorción.",
+  "No: la PTH está suprimida.",
+  "No: empeorarían la hipercalcemia."
+ ]
 }
 ],
   "fichas": [
