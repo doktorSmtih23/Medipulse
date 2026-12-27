@@ -15546,6 +15546,231 @@ MP_CONTENIDO.agregar({
   "No: repetir igual no detecta mosaicos ocultos.",
   "Correcta: define el riesgo gonadal."
  ]
+},
+{
+ "id": "ped-c479",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: genitales ambiguos en 46,XX",
+ "difficulty": "basica",
+ "src": "jcem_hsc25",
+ "vignette": "Recién nacido con <span class='hy'>clítoromegalia y fusión labial posterior</span>, sin gónadas palpables, cariotipo 46,XX. ¿Cuál es la causa más frecuente?",
+ "options": [
+  "Deficiencia de 5-alfa reductasa",
+  "Insensibilidad completa a los andrógenos",
+  "Deficiencia de 21-hidroxilasa",
+  "Síndrome de Turner con mosaico"
+ ],
+ "correct": 2,
+ "whyCorrect": "La deficiencia de 21-hidroxilasa es la causa más común de ambigüedad genital en neonatos 46,XX.",
+ "pearl": "46,XX virilizada: pensar en 21-hidroxilasa.",
+ "trap": "Asignar el sexo por el aspecto externo sin estudiar.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: clínica",
+   "texto": "21OHD is the most common cause of genital ambiguity in 46,XX infants"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta a individuos 46,XY.",
+  "No: afecta a individuos 46,XY.",
+  "Correcta: es la más frecuente.",
+  "No: no viriliza de esta forma."
+ ]
+},
+{
+ "id": "ped-c480",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: crisis en el varón",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante varón de <span class='hy'>12 días</span>, genitales de aspecto normal, con vómito, diarrea, hipotensión, sodio bajo y potasio alto. ¿Qué sospechas?",
+ "options": [
+  "Alergia a la proteína de leche de vaca",
+  "Estenosis hipertrófica del píloro",
+  "Gastroenteritis viral con deshidratación grave e hipovolemia",
+  "Crisis suprarrenal por hiperplasia congénita"
+ ],
+ "correct": 3,
+ "whyCorrect": "El varón no muestra cambios genitales y puede pasar inadvertido; la crisis aparece entre los 7 y 20 días con hiponatremia e hiperkalemia.",
+ "pearl": "Varón con choque y potasio alto a las 2 semanas: suprarrenal.",
+ "trap": "Confundirlo con píloro, que cursa con potasio bajo y alcalosis.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: crisis",
+   "texto": "Patients are at risk of developing an adrenal crisis between 7 and up to 20 days of age"
+  },
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: alteraciones",
+   "texto": "hypovolemia, hypoglycemia, hyponatremia, and hyperkalemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no causa choque con esos electrolitos.",
+  "No: produce alcalosis con potasio bajo o normal.",
+  "No: no explica la hiperkalemia marcada.",
+  "Correcta: explica edad, choque y electrolitos."
+ ]
+},
+{
+ "id": "ped-c481",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: tamizaje neonatal",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "¿Qué metabolito se mide en la <span class='hy'>primera etapa del tamizaje neonatal</span> de hiperplasia suprarrenal congénita?",
+ "options": [
+  "Hormona adrenocorticotropa",
+  "Cortisol en sangre de talón",
+  "17-hidroxiprogesterona",
+  "Renina plasmática"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tamizaje de primera etapa usa 17-hidroxiprogesterona con valores de referencia según la edad gestacional; los positivos requieren confirmación.",
+ "pearl": "Tamizaje: 17-OH-progesterona, ajustada por edad gestacional.",
+ "trap": "Tratar un tamizaje positivo como diagnóstico confirmado.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tamizaje",
+   "texto": "Guidelines recommend that first-tier screens use 17-hydroxyprogesterone (17-OHP) assays"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es inestable y no se usa.",
+  "No: no se usa para tamizar.",
+  "Correcta: es el marcador de tamizaje.",
+  "No: sirve para vigilar el mineralocorticoide."
+ ]
+},
+{
+ "id": "ped-c482",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: glucocorticoide en el niño en crecimiento",
+ "difficulty": "dificil",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante con forma clásica confirmada. ¿Qué glucocorticoide eliges para el <span class='hy'>mantenimiento durante el crecimiento</span>?",
+ "options": [
+  "Hidrocortisona en suspensión oral comercial",
+  "Dexametasona en una sola dosis diaria nocturna",
+  "Prednisolona en suspensión cada 12 horas",
+  "Hidrocortisona en tabletas, tres veces al día"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda hidrocortisona de 10 a 15 mg/m²/día en tres tomas; se desaconsejan las suspensiones orales y los glucocorticoides de acción larga.",
+ "pearl": "Niño que crece: hidrocortisona en tres dosis.",
+ "trap": "Usar glucocorticoides de acción larga y frenar la talla.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tratamiento",
+   "texto": "recommend hydrocortisone in doses of 10 to 15 mg/m^2^/day divided 3 times per day for growing individuals"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la distribución del fármaco es irregular.",
+  "No: su acción larga afecta el crecimiento.",
+  "No: no es la elección en el niño pequeño.",
+  "Correcta: es el esquema recomendado."
+ ]
+},
+{
+ "id": "ped-c483",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: mineralocorticoide en el lactante",
+ "difficulty": "avanzada",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante con forma clásica <span class='hy'>virilizante simple</span>, sin pérdida de sal evidente. Además del glucocorticoide, ¿qué indicas?",
+ "options": [
+  "Restricción de sodio en la dieta",
+  "Ningún mineralocorticoide ni sal",
+  "Fludrocortisona y sodio suficiente",
+  "Espironolactona en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "Todos los lactantes con la forma clásica, perdedora de sal o virilizante simple, deben recibir fludrocortisona y sodio suficiente.",
+ "pearl": "Lactante con forma clásica: fludrocortisona siempre indicada en esta etapa.",
+ "trap": "Negar el mineralocorticoide por no haber pérdida de sal clínica.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: mineralocorticoide",
+   "texto": "all infants with classic CAH (salt-wasting and simple virilizing) receive fludrocortisone and adequate dietary sodium"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agrava la pérdida de sodio.",
+  "No: deja sin tratar el déficit subclínico.",
+  "Correcta: hay déficit subclínico de aldosterona.",
+  "No: antagoniza la aldosterona."
+ ]
+},
+{
+ "id": "ped-c484",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: cuándo dar dosis de estrés",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "Niño de 6 años con hiperplasia clásica en tratamiento. ¿En cuál situación debe recibir <span class='hy'>dosis de estrés</span> de glucocorticoide?",
+ "options": [
+  "Primer día de vacaciones",
+  "Examen final en el colegio",
+  "Discusión familiar muy intensa",
+  "Fiebre por una infección aguda"
+ ],
+ "correct": 3,
+ "whyCorrect": "Requieren dosis de estrés la enfermedad febril, la gastroenteritis con deshidratación, la cirugía y el trauma mayor; no el estrés emocional.",
+ "pearl": "Estrés físico sí; emocional no.",
+ "trap": "Aumentar la dosis ante cualquier situación de tensión.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
+   "texto": "require stress-dose glucocorticoids with any febrile illness, gastroenteritis with dehydration, surgery with general anesthesia"
+  },
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
+   "texto": "recommend against increased glucocorticoid doses for mental or emotional stress"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay ningún estresor físico.",
+  "No: el estrés emocional no lo amerita.",
+  "No: el estrés emocional no lo amerita.",
+  "Correcta: es estrés físico."
+ ]
+},
+{
+ "id": "ped-c485",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: meta de la 17-hidroxiprogesterona",
+ "difficulty": "avanzada",
+ "src": "jcem_hsc25",
+ "vignette": "En el control, un niño con hiperplasia tiene <span class='hy'>17-OH-progesterona normal</span> y ha subido mucho de peso con velocidad de talla baja. ¿Qué interpretas?",
+ "options": [
+  "Subtratamiento: subir el glucocorticoide",
+  "Control óptimo: mantener sin cambios la dosis actual",
+  "Sobretratamiento: reducir el glucocorticoide",
+  "Falla de adherencia: añadir dexametasona"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se debe normalizar por completo la 17-OH-progesterona: un valor normal indica sobretratamiento y riesgo de Cushing iatrogénico.",
+ "pearl": "17-OHP normal en HSC no es la meta.",
+ "trap": "Celebrar la cifra normal e ignorar el crecimiento.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: seguimiento",
+   "texto": "Clinicians should not attempt to completely normalize 17-OHP concentrations, as this will result in overtreatment and iatrogenic Cushing syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el exceso de andrógenos aceleraría la talla.",
+  "No: el crecimiento y el peso dicen lo contrario.",
+  "Correcta: hay exceso de glucocorticoide.",
+  "No: agravaría el hipercortisolismo."
+ ]
 }
 ],
   "fichas": [
