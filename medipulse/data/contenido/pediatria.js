@@ -13053,6 +13053,130 @@ MP_CONTENIDO.agregar({
   "Correcta: es el mínimo para hueso.",
   "No: excede con mucho el mínimo pedido."
  ]
+},
+{
+ "id": "ped-c400",
+ "tipo": "diagnostico",
+ "topic": "Infectología pediátrica · Tosferina: lactante pequeño con apnea",
+ "difficulty": "residencia",
+ "src": "adc_pert25",
+ "vignette": "Lactante de 5 semanas con accesos de tos y <span class='hy'>episodios de apnea</span>. Hemograma con 42.000 leucocitos y 72 % de linfocitos. ¿Qué diagnóstico hay que investigar primero?",
+ "options": [
+  "Bronquiolitis por virus sincitial",
+  "Sepsis por estreptococo del grupo B",
+  "Infección por Bordetella pertussis",
+  "Leucemia linfoblástica congénita"
+ ],
+ "correct": 2,
+ "whyCorrect": "En lactantes de alto riesgo, la tos o la apnea con hiperleucocitosis periférica por linfocitosis obligan a investigar tosferina y manejarla con cautela.",
+ "pearl": "Lactante con apnea y linfocitosis marcada: tosferina.",
+ "trap": "Atribuir la apnea a un virus sin mirar el hemograma.",
+ "cita": [
+  {
+   "donde": "Archives of Disease in Childhood, guía de tosferina, resumen, sospecha",
+   "texto": "Infants at high risk of infection presenting with cough and/or apnoea with a peripheral hyperleucocytosis due to lymphocytosis should be investigated and managed with caution."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica una linfocitosis tan marcada.",
+  "No: suele dar neutrofilia o neutropenia.",
+  "Correcta: tos, apnea y linfocitosis la señalan.",
+  "No: la tos paroxística orienta antes a infección."
+ ]
+},
+{
+ "id": "ped-c401",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Tosferina: contactos sin síntomas",
+ "difficulty": "residencia",
+ "src": "adc_pert25",
+ "vignette": "Se confirma tosferina en un lactante. Su tío, que lo visitó, está <span class='hy'>sin ningún síntoma</span> y pide la prueba diagnóstica. ¿Qué le indicas sobre el examen?",
+ "options": [
+  "No se recomienda probar de rutina a asintomáticos",
+  "Debe hacerse de inmediato una PCR en muestra nasofaríngea",
+  "Debe pedirse serología pareada en dos semanas",
+  "Debe cultivarse antes de darle cualquier cosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prueba a personas asintomáticas o contactos cercanos no se recomienda de rutina; la prueba rápida es para quien tiene síntomas.",
+ "pearl": "Se prueba al sintomático, no al contacto sano.",
+ "trap": "Pedir pruebas a toda la familia.",
+ "cita": [
+  {
+   "donde": "Archives of Disease in Childhood, guía de tosferina, resumen, pruebas",
+   "texto": "The testing of asymptomatic persons or close contacts is not routinely recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la recomendación.",
+  "No: se reserva para quien tiene síntomas.",
+  "No: no aporta en un asintomático.",
+  "No: el cultivo tampoco está indicado de rutina."
+ ]
+},
+{
+ "id": "ped-c402",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Tosferina: antibiótico y para qué sirve",
+ "difficulty": "basica",
+ "src": "adc_pert25",
+ "vignette": "Lactante de 2 meses con tosferina confirmada, estable. ¿Qué antibiótico indicas y <span class='hy'>con qué objetivo</span>?",
+ "options": [
+  "Amoxicilina, para evitar la sobreinfección bacteriana del pulmón",
+  "Cefalexina, para cubrir estafilococo",
+  "Ninguno, porque la tos ya comenzó",
+  "Un macrólido oral, para reducir gravedad y contagio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento antimicrobiano, usualmente un macrólido oral, se recomienda para disminuir la gravedad y el periodo infeccioso.",
+ "pearl": "Tosferina: macrólido oral.",
+ "trap": "Creer que ya no vale la pena tratar.",
+ "cita": [
+  {
+   "donde": "Archives of Disease in Childhood, guía de tosferina, resumen, tratamiento",
+   "texto": "Antimicrobial treatment, usually an oral macrolide, is recommended for infants, close contacts of symptomatic patients and individuals at risk of severe disease to decrease both severity and the infectious period."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es activo de elección contra Bordetella.",
+  "No: no cubre Bordetella.",
+  "No: en el lactante está indicado tratar.",
+  "Correcta: es el fármaco y el objetivo."
+ ]
+},
+{
+ "id": "ped-c403",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Tosferina: contacto en riesgo de enfermedad grave",
+ "difficulty": "dificil",
+ "src": "adc_pert25",
+ "vignette": "Una niña de 6 años tiene tosferina. En casa vive su hermano de <span class='hy'>3 semanas</span>, por ahora sin síntomas. ¿Qué haces con el recién nacido?",
+ "options": [
+  "Darle un macrólido, por ser contacto de alto riesgo",
+  "Observarlo y tratar solo si presenta apnea",
+  "Tomar PCR y tratar únicamente si es positiva",
+  "Vacunarlo hoy y no dar ningún antibiótico"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antibiótico se recomienda en lactantes, en contactos cercanos de casos sintomáticos y en quienes tienen riesgo de enfermedad grave; un recién nacido reúne esas condiciones.",
+ "pearl": "Contacto lactante pequeño: profilaxis sin esperar síntomas.",
+ "trap": "Esperar la apnea para tratar.",
+ "cita": [
+  {
+   "donde": "Archives of Disease in Childhood, guía de tosferina, resumen, a quién tratar",
+   "texto": "is recommended for infants, close contacts of symptomatic patients and individuals at risk of severe disease"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es contacto, lactante y de riesgo.",
+  "No: la apnea puede ser la primera manifestación grave.",
+  "No: no se prueba de rutina al asintomático.",
+  "No: a esa edad la vacuna no protege a tiempo."
+ ]
 }
 ],
   "fichas": [
