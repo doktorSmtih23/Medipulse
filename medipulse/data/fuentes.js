@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"acg_erge25", t:"Guía de práctica clínica para el diagnóstico y tratamiento de la enfermedad por reflujo gastroesofágico (ERGE) en adultos: actualización 2025", r:"Revista Colombiana de Gastroenterología, 2025; 40(Supl 3)", y:2025, k:"guideline", u:"https://doi.org/10.22516/25007440.1450"},
   {id:"bad_onico26", t:"British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026", r:"British Journal of Dermatology, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1093/bjd/ljag318"},
   {id:"fimm_cbp25", t:"Primary biliary cholangitis. Treatment options in 2025", r:"Frontiers in Immunology, 2025", y:2025, k:"review", u:"https://doi.org/10.3389/fimmu.2025.1698833"},
   {id:"rr_dpm24", t:"Malignant pleural effusion: current understanding and therapeutic approach", r:"Respiratory Research, 2024", y:2024, k:"review", u:"https://doi.org/10.1186/s12931-024-02684-7"},
@@ -182,7 +183,7 @@ const SOURCES = [
   {id:"nrdp_sepsisneo26", t:"Neonatal sepsis (Primer, Dramowski A et al.)", r:"Nature Reviews Disease Primers, 2026", y:2026, k:"article"},
   {id:"aap_ivu26", t:"Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in Children From 8 Days to 5 Years of Age (AAP)", r:"Pediatrics, 2026; 158(4)", y:2026, k:"guideline"},
   {id:"jama_cirrosis", t:"Diagnosis and Management of Cirrhosis and Its Complications: A Review (Tapper EB, Parikh ND)", r:"JAMA, 2023; 329", y:2023, k:"article"},
-  {id:"bmj_hda25", t:"Acute upper gastrointestinal bleeding: state of the art review (Rahman ZU et al.)", r:"BMJ, 2025", y:2025, k:"article"},
+  {id:"bmj_hda25", t:"Acute upper gastrointestinal bleeding: state of the art review (Rahman ZU et al.)", r:"Frontline Gastroenterology, 2025", y:2025, k:"article"},
   {id:"jama_sifilis25", t:"Syphilis: A Review (Chevalier FJ et al.)", r:"JAMA, 2025; 334", y:2025, k:"article"},
   {id:"nejm_gbs26", t:"Group B Streptococcal Disease (Review, Puopolo KM)", r:"N Engl J Med, 2026; 394", y:2026, k:"article"},
   {id:"malj_malaria22", t:"Severe malaria (White NJ)", r:"Malaria Journal, 2022; 21:284 (PubMed Central)", y:2022, k:"article"},

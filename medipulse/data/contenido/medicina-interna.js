@@ -30028,6 +30028,673 @@ MP_CONTENIDO.agregar({
   "Correcta: puede mostrar hongos que las otras pruebas no detectaron.",
   "No: no es útil para la mayoría de los dermatofitos ungueales."
  ]
+},
+{
+ "id": "mi-c917",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: síntomas típicos sin alarma",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 34 años con pirosis y regurgitación 4 días por semana desde hace 3 meses. <span class='hy'>Sin disfagia, pérdida de peso, sangrado ni anemia</span>. ¿Qué haces?",
+ "options": [
+  "Endoscopia digestiva alta antes de tratar",
+  "Inhibidor de bomba de protones diario por 8 semanas",
+  "Monitorización de pH de 24 horas con impedancia",
+  "Esofagograma con bario para confirmar el reflujo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con síntomas clásicos y sin alarma se hace un ensayo empírico de 8 semanas con inhibidor de bomba de protones una vez al día, antes de comer.",
+ "pearl": "La respuesta al tratamiento apoya, pero no confirma, el diagnóstico.",
+ "trap": "Pedir endoscopia de entrada a una paciente joven sin signos de alarma.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 3",
+   "texto": "ensayo empírico de 8 semanas con inhibidores de la bomba de protones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para alarma, falta de respuesta o recaída.",
+  "Correcta: es el paso inicial con síntomas típicos.",
+  "No: se usa cuando el diagnóstico sigue en duda.",
+  "No: no sirve como única prueba diagnóstica."
+ ]
+},
+{
+ "id": "mi-c918",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: signo de alarma",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 47 años con pirosis de 2 años. Desde hace 6 semanas tiene <span class='hy'>disfagia para sólidos</span>. Pide cambiar de inhibidor de bomba de protones. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis durante 8 semanas",
+  "Agregar un procinético en la noche",
+  "Endoscopia digestiva alta",
+  "Manometría esofágica como primer examen"
+ ],
+ "correct": 2,
+ "whyCorrect": "Disfagia, odinofagia, pérdida de peso, sangrado, vómito persistente o anemia ferropénica sin explicación obligan a hacer endoscopia.",
+ "pearl": "La manometría se pide después de descartar una lesión estructural.",
+ "trap": "Aumentar el inhibidor de bomba de protones y retrasar el diagnóstico de una estenosis o un cáncer.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 6",
+   "texto": "se recomienda una endoscopia de vías digestivas alta o superior"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de un signo de alarma.",
+  "No: no se usa en reflujo sin gastroparesia.",
+  "Correcta: la disfagia exige ver la mucosa.",
+  "No: primero se descarta una lesión estructural."
+ ]
+},
+{
+ "id": "mi-c919",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: sin respuesta a 8 semanas",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 41 años con pirosis que <span class='hy'>no mejoró tras 8 semanas</span> de inhibidor de bomba de protones bien tomado. No tiene signos de alarma. ¿Cómo programas la endoscopia?",
+ "options": [
+  "Mañana mismo, sin suspender el fármaco",
+  "Tras 2 a 4 semanas sin el fármaco",
+  "Tras 8 semanas más con doble dosis",
+  "Solo si aparece un signo de alarma"
+ ],
+ "correct": 1,
+ "whyCorrect": "La endoscopia diagnóstica se hace después de suspender el inhibidor de bomba de protones por 2 a 4 semanas, para no ocultar una esofagitis.",
+ "pearl": "También aplica si los síntomas reaparecen al suspender el tratamiento.",
+ "trap": "Hacer la endoscopia con el fármaco puesto: una mucosa curada parece normal.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 9",
+   "texto": "der los IBP durante 2 a 4 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tratamiento puede ocultar la esofagitis.",
+  "Correcta: aumenta el rendimiento de la endoscopia.",
+  "No: prolonga un tratamiento sin diagnóstico.",
+  "No: la falta de respuesta ya es indicación."
+ ]
+},
+{
+ "id": "mi-c920",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: cómo tomar el fármaco",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 38 años que sigue con pirosis pese a omeprazol. Lo toma <span class='hy'>al acostarse, dos horas después de cenar</span>. ¿Qué corriges primero?",
+ "options": [
+  "Tomarlo 30 a 60 minutos antes de comer",
+  "Tomarlo junto con la cena",
+  "Cambiarlo por famotidina en la noche",
+  "Agregar metoclopramida antes de dormir"
+ ],
+ "correct": 0,
+ "whyCorrect": "El inhibidor de bomba de protones suprime mejor el ácido cuando se toma 30 a 60 minutos antes de comer.",
+ "pearl": "Revisar la toma y la adherencia es el primer paso ante una respuesta parcial.",
+ "trap": "Escalar el tratamiento sin preguntar a qué hora lo toma.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 22",
+   "texto": "Se recomienda administrar IBP de 30 a 60 minutos antes de las comidas para controlar los síntomas de la ERGE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: coincide con la activación de las bombas.",
+  "No: la supresión es menor que antes de comer.",
+  "No: es menos eficaz.",
+  "No: no se indica sin gastroparesia."
+ ]
+},
+{
+ "id": "mi-c921",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: mantenimiento en esofagitis grave",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 58 años con <span class='hy'>esofagitis Los Ángeles C</span>. Tras 8 semanas de inhibidor de bomba de protones está asintomático y la mucosa cicatrizó. Quiere suspenderlo. ¿Qué recomiendas?",
+ "options": [
+  "Suspender y repetir la endoscopia en 1 año",
+  "Pasar a toma a demanda cuando tenga pirosis",
+  "Continuar inhibidor de bomba de protones",
+  "Cambiar a famotidina en la noche"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los grados C y D recaen con frecuencia y pronto al suspender el tratamiento, por lo que necesitan inhibidor de bomba de protones a largo plazo.",
+ "pearl": "La esofagitis puede recurrir en 1 a 2 semanas después de suspenderlo.",
+ "trap": "Dar tratamiento a demanda porque ya no hay síntomas.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Mantenimiento",
+   "texto": "deben permanecer con terapia con IBP a largo plazo para mantener la cicatrización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la recaída es temprana y frecuente.",
+  "No: esa estrategia es para enfermedad no erosiva.",
+  "Correcta: mantiene la cicatrización.",
+  "No: el inhibidor de bomba de protones previene mejor la recaída."
+ ]
+},
+{
+ "id": "mi-c922",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: enfermedad no erosiva controlada",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 36 años con reflujo y <span class='hy'>endoscopia normal, sin Barrett</span>. Está asintomática tras 8 semanas de inhibidor de bomba de protones. ¿Qué sigue?",
+ "options": [
+  "Mantener la dosis diaria de por vida",
+  "Endoscopia de control cada año",
+  "Cirugía antirreflujo electiva",
+  "Suspenderlo o tomarlo a demanda"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin esofagitis erosiva ni Barrett, y con síntomas resueltos, se intenta suspender el fármaco o usarlo solo cuando haya síntomas.",
+ "pearl": "El uso a demanda reduce cerca de la mitad el consumo del fármaco.",
+ "trap": "Dejar el tratamiento diario indefinido sin una indicación.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 23",
+   "texto": "se sugiere intentar suspenderlos o cambiar a una terapia a demanda"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene esofagitis grave ni Barrett.",
+  "No: no hay lesión que vigilar.",
+  "No: responde al tratamiento médico.",
+  "Correcta: controla los síntomas con menos fármaco."
+ ]
+},
+{
+ "id": "mi-c923",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: tos crónica sin pirosis",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 45 años con tos crónica y disfonía. La laringoscopia muestra eritema. Ya se descartaron asma y goteo posnasal. <span class='hy'>No tiene pirosis ni regurgitación</span>. Se sospecha reflujo. ¿Qué haces?",
+ "options": [
+  "Inhibidor de bomba de protones doble por 12 semanas",
+  "Confirmar reflujo por la laringoscopia y tratar",
+  "Remitir a cirugía antirreflujo",
+  "Pruebas de reflujo antes de tratar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin síntomas típicos, las manifestaciones extraesofágicas necesitan pruebas de reflujo antes de dar inhibidor de bomba de protones.",
+ "pearl": "El eritema laríngeo no es específico de reflujo.",
+ "trap": "Usar la respuesta al fármaco o la laringoscopia como prueba diagnóstica.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Manifestaciones extraesofágicas",
+   "texto": "se sometan a pruebas de reflujo para su evaluación antes del tratamiento con IBP"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin síntomas típicos primero se hacen pruebas.",
+  "No: la laringoscopia sola no permite atribuir los síntomas al reflujo.",
+  "No: exige evidencia objetiva de reflujo.",
+  "Correcta: evita tratar sin diagnóstico."
+ ]
+},
+{
+ "id": "mi-c924",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: embarazo",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Gestante de 24 semanas con pirosis nocturna que persiste <span class='hy'>pese a elevar la cabecera y cenar temprano</span>. ¿Qué fármaco eliges primero?",
+ "options": [
+  "Antiácido con calcio",
+  "Bicarbonato de sodio",
+  "Omeprazol diario",
+  "Trisilicato de magnesio"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si las medidas no farmacológicas fallan, se empieza con antiácidos, de preferencia los que contienen calcio. Después siguen sucralfato y bloqueadores H2.",
+ "pearl": "No se recomiendan antiácidos con bicarbonato ni trisilicato de magnesio en el embarazo.",
+ "trap": "Iniciar con inhibidor de bomba de protones y saltar los pasos previos.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Embarazo",
+   "texto": "La opción preferida de antiácidos son los que contienen"
+  },
+  {
+   "donde": "Guía colombiana de ERGE 2025, Embarazo, antiácidos por evitar",
+   "texto": "bicarbonato o trisilicato de magnesio durante el embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera opción farmacológica.",
+  "No: no se recomienda en el embarazo.",
+  "No: se deja para síntomas que no ceden con lo anterior.",
+  "No: no se recomienda en el embarazo."
+ ]
+},
+{
+ "id": "mi-c925",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: después de manga gástrica",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 39 años operada de <span class='hy'>manga gástrica hace 3 años</span>. No tiene pirosis ni regurgitación. ¿Qué seguimiento esofágico propones?",
+ "options": [
+  "Ninguno mientras no tenga síntomas",
+  "pH-metría anual sin tratamiento",
+  "Endoscopia ahora y luego cada 5 años",
+  "Inhibidor de bomba de protones preventivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aunque no tenga síntomas, se sugiere un cribado endoscópico a los 3 años de la manga gástrica y después cada 5 años, por el riesgo de esófago de Barrett.",
+ "pearl": "Si aparece reflujo, la endoscopia se hace sin esperar ese plazo.",
+ "trap": "Confiar en la ausencia de síntomas para descartar esofagitis o Barrett.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Seguimiento tras manga gástrica",
+   "texto": "un cribado endoscópico 3 años después de dicho procedi"
+  },
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 36",
+   "texto": "supera el umbral del 10% establecido por las directrices previas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber lesión sin síntomas.",
+  "No: no detecta esófago de Barrett.",
+  "Correcta: busca Barrett a tiempo.",
+  "No: no reemplaza la endoscopia de cribado."
+ ]
+},
+{
+ "id": "mi-c926",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: cirugía antirreflujo",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Cuatro pacientes piden cirugía antirreflujo. ¿Cuál es el <span class='hy'>mejor candidato</span>?",
+ "options": [
+  "Tos crónica, endoscopia y pH-metría normales",
+  "Hernia hiatal de 6 cm y esofagitis grado C",
+  "Pirosis funcional que no responde al fármaco",
+  "Eritema laríngeo sin síntomas típicos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía se ofrece cuando hay evidencia objetiva de reflujo, sobre todo con esofagitis C o D, hernia hiatal grande o regurgitación predominante.",
+ "pearl": "Sin evidencia objetiva de reflujo no se hacen procedimientos quirúrgicos ni endoscópicos.",
+ "trap": "Operar síntomas atípicos sin haber demostrado reflujo.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 33",
+   "texto": "una opción para el tratamiento a largo plazo de pacientes con evidencia objetiva de ERGE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay evidencia objetiva de reflujo.",
+  "Correcta: tiene reflujo demostrado y grave.",
+  "No: el síntoma no se debe a reflujo.",
+  "No: ese hallazgo no prueba reflujo."
+ ]
+},
+{
+ "id": "mi-c927",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Intestino irritable: estudio inicial con diarrea",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 27 años con dolor abdominal recurrente relacionado con la defecación y <span class='hy'>diarrea predominante</span> desde hace 8 meses. No tiene signos de alarma. Hemograma y PCR normales. ¿Qué agregas?",
+ "options": [
+  "Colonoscopia con biopsias escalonadas",
+  "Serología celíaca y calprotectina fecal",
+  "Prueba de aliento para sobrecrecimiento bacteriano",
+  "Elastasa fecal y tomografía abdominal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el intestino irritable típico basta un estudio limitado: hemograma, PCR y serología celíaca, y calprotectina fecal si hay diarrea.",
+ "pearl": "Una calprotectina baja prácticamente descarta enfermedad inflamatoria intestinal.",
+ "trap": "Pedir una batería de exámenes para llegar al diagnóstico por exclusión.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Pruebas en heces",
+   "texto": "patients with IBS-D or IBS-M should undergo faecal calprotectin measurement"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Laboratorio inicial",
+   "texto": "should include a full blood count, CRP and coeliac serologies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se indica de rutina sin signos de alarma.",
+  "Correcta: descarta las dos causas orgánicas principales.",
+  "No: no se recomienda de rutina.",
+  "No: no se recomienda de rutina."
+ ]
+},
+{
+ "id": "mi-c928",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: cuándo hacer colonoscopia",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Hombre de 56 años con dolor abdominal y diarrea de <span class='hy'>4 meses de evolución, sin episodios previos</span>. El examen físico y la calprotectina son normales. ¿Qué haces?",
+ "options": [
+  "Dieta baja en FODMAP y control en 6 meses",
+  "Amitriptilina en dosis baja",
+  "Rifaximina por 2 semanas",
+  "Colonoscopia con biopsias"
+ ],
+ "correct": 3,
+ "whyCorrect": "El inicio de síntomas después de los 50 años es signo de alarma y obliga a buscar cáncer colorrectal y colitis microscópica.",
+ "pearl": "La mucosa puede verse normal en la colitis microscópica, por eso se toman biopsias.",
+ "trap": "Diagnosticar intestino irritable de novo en un adulto mayor de 50 años.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Signos de alarma",
+   "texto": "new symptom onset after 50 years of age"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Colonoscopia",
+   "texto": "mucosal biopsies should be obtained to assess for microscopic colitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de un signo de alarma.",
+  "No: trata un diagnóstico que no se ha establecido.",
+  "No: trata un diagnóstico que no se ha establecido.",
+  "Correcta: descarta lesión estructural y colitis microscópica."
+ ]
+},
+{
+ "id": "mi-c929",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: dieta baja en FODMAP",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 31 años con intestino irritable que mejoró tras <span class='hy'>5 semanas de dieta baja en FODMAP</span>. Pregunta cómo seguir. ¿Qué indicas?",
+ "options": [
+  "Mantener la restricción completa por 1 año",
+  "Retirar también el gluten y los lácteos",
+  "Suspender la dieta y comer sin restricción",
+  "Reintroducir alimentos de forma ordenada"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dieta tiene 3 fases: restricción de 4 a 6 semanas, reintroducción sistemática y personalización.",
+ "pearl": "La restricción prolongada puede causar déficit de micronutrientes y peor calidad de vida.",
+ "trap": "Dejar la fase restrictiva como dieta permanente.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Dieta",
+   "texto": "consisting of a 4–6-week restriction phase followed by systematic reintroduction and personalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de déficit nutricional.",
+  "No: suma restricciones sin indicación.",
+  "No: pierde la información de los desencadenantes.",
+  "Correcta: identifica qué alimentos causan síntomas."
+ ]
+},
+{
+ "id": "mi-c930",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: dolor persistente",
+ "difficulty": "dificil",
+ "src": "nrdp_ibs26",
+ "vignette": "Hombre de 33 años con intestino irritable con diarrea, <span class='hy'>insomnio y dolor persistente</span> pese a dieta y aceite de menta. ¿Qué fármaco agregas?",
+ "options": [
+  "Amitriptilina en dosis baja",
+  "Tramadol a demanda",
+  "Loperamida como único cambio",
+  "Sertralina para el dolor"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los tricíclicos en dosis baja mejoran el dolor y los síntomas globales. La amitriptilina ayuda además con el sueño y enlentece el tránsito.",
+ "pearl": "Si predomina el estreñimiento o el paciente es mayor, se prefiere una amina secundaria como nortriptilina.",
+ "trap": "Usar un antidepresivo solo cuando hay depresión: el efecto intestinal es independiente.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Neuromoduladores",
+   "texto": "TCAs exert neuro- modulatory effects independent of antidepressant activity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre el dolor, la diarrea y el sueño.",
+  "No: los opioides no se recomiendan para este dolor.",
+  "No: mejora las deposiciones, pero no siempre el dolor.",
+  "No: hay poca evidencia de alivio del dolor."
+ ]
+},
+{
+ "id": "mi-c931",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: estreñimiento con dolor",
+ "difficulty": "dificil",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 40 años con intestino irritable con estreñimiento. El polietilenglicol normalizó la frecuencia, pero <span class='hy'>persisten el dolor y la distensión</span>. ¿Qué fármaco tiene mejor evidencia?",
+ "options": [
+  "Duplicar el polietilenglicol",
+  "Salvado de trigo",
+  "Linaclotida",
+  "Rifaximina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La linaclotida mejora el estreñimiento, el dolor y los síntomas globales, y es la que tiene evidencia más sólida.",
+ "pearl": "El efecto adverso más frecuente es la diarrea.",
+ "trap": "Aumentar el laxante osmótico: actúa poco sobre el dolor.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Estreñimiento predominante",
+   "texto": "Evidence is strongest for linaclotide, with high certainty and strong recommendations"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene efecto limitado sobre el dolor.",
+  "No: la fibra insoluble puede empeorar la distensión.",
+  "Correcta: trata el estreñimiento y el dolor.",
+  "No: se usa cuando predomina la diarrea."
+ ]
+},
+{
+ "id": "mi-c932",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: eluxadolina contraindicada",
+ "difficulty": "avanzada",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 48 años con intestino irritable con diarrea, <span class='hy'>colecistectomizada</span>. No mejoró con loperamida. ¿Cuál de estos fármacos debes evitar?",
+ "options": [
+  "Rifaximina",
+  "Colesevelam",
+  "Amitriptilina",
+  "Eluxadolina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La eluxadolina está contraindicada en pacientes sin vesícula por el riesgo de pancreatitis y disfunción del esfínter de Oddi.",
+ "pearl": "Después de una colecistectomía también conviene pensar en diarrea por ácidos biliares.",
+ "trap": "Elegir el fármaco por el tipo de deposición sin revisar los antecedentes biliares.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Diarrea predominante",
+   "texto": "Eluxadoline is contraindicated in patients without a gallbladder"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede usarse en ciclos de 2 semanas.",
+  "No: puede ayudar si hay diarrea por ácidos biliares.",
+  "No: puede usarse en dosis baja.",
+  "Correcta: el antecedente quirúrgico la contraindica."
+ ]
+},
+{
+ "id": "mi-c933",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: preparación antes de la endoscopia",
+ "difficulty": "residencia",
+ "src": "bmj_hda25",
+ "vignette": "Hombre de 60 años con hematemesis abundante en curso. Ya se reanimó y la endoscopia será en 1 hora. <span class='hy'>QTc de 410 ms</span>. ¿Qué fármaco mejora la visualización?",
+ "options": [
+  "Ácido tranexámico IV",
+  "Eritromicina IV",
+  "Sucralfato por sonda",
+  "Octreótida en bolo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La eritromicina IV, 250 mg entre 30 y 120 minutos antes, vacía el estómago, mejora la visualización y reduce las endoscopias repetidas.",
+ "pearl": "Revisa el QT antes de darla.",
+ "trap": "Esperar que el ácido tranexámico ayude: no baja la mortalidad y aumenta la trombosis venosa.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Procinéticos",
+   "texto": "can improve mucosal visualisation and reduce the need for repeat endoscopy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda en hemorragia digestiva alta.",
+  "Correcta: vacía el estómago antes del procedimiento.",
+  "No: cubre la mucosa y dificulta ver la lesión.",
+  "No: es para sospecha de sangrado variceal."
+ ]
+},
+{
+ "id": "mi-c934",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: momento de la endoscopia",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Mujer de 66 años con melenas, <span class='hy'>Glasgow-Blatchford de 13</span> y sin sospecha de várices. Está estable tras la reanimación. ¿Cuándo haces la endoscopia?",
+ "options": [
+  "En las primeras 2 horas",
+  "En las primeras 24 horas",
+  "Entre las 48 y las 72 horas",
+  "Cuando la hemoglobina supere 10 g/dL"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras la estabilización, la endoscopia se hace en las primeras 24 horas. Hacerla antes de 6 horas no redujo la mortalidad en pacientes de alto riesgo.",
+ "pearl": "Primero se reanima: la urgencia es corregir el choque.",
+ "trap": "Correr a endoscopia antes de completar la reanimación porque el puntaje es alto.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Momento de la endoscopia",
+   "texto": "found no mortality benefit with urgent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la endoscopia muy temprana no mejoró la supervivencia.",
+  "Correcta: permite reanimar y tratar a tiempo.",
+  "No: retrasa el tratamiento endoscópico.",
+  "No: no se espera una meta alta de hemoglobina."
+ ]
+},
+{
+ "id": "mi-c935",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: intubación antes de la endoscopia",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Cuatro pacientes con sangrado variceal esperan endoscopia. ¿Quién necesita <span class='hy'>intubación previa</span>?",
+ "options": [
+  "Melenas, alerta, hemoglobina de 6,8 g/dL",
+  "Hematemesis resuelta, ascitis a tensión",
+  "Encefalopatía grado 3 y hematemesis",
+  "Melenas, INR de 2,1 y plaquetas de 60.000"
+ ],
+ "correct": 2,
+ "whyCorrect": "La intubación se reserva para encefalopatía, hematemesis masiva o incapacidad de proteger la vía aérea.",
+ "pearl": "La intubación de rutina se ha asociado con más neumonía, estancia y mortalidad.",
+ "trap": "Intubar a todo paciente con sangrado variceal por precaución.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Intubación",
+   "texto": "intubation only for patients with encephalopathy, massive haematemesis or poor airway protection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está alerta y protege la vía aérea.",
+  "No: ya no vomita sangre y no tiene encefalopatía.",
+  "Correcta: no protege la vía aérea.",
+  "No: la coagulopatía no es indicación de intubar."
+ ]
+},
+{
+ "id": "mi-c936",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: várices gástricas",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Hombre de 57 años con cirrosis. La endoscopia muestra <span class='hy'>várices cardiofúndicas con sangrado activo</span>. ¿Qué tratamiento endoscópico eliges?",
+ "options": [
+  "Ligadura con bandas",
+  "Inyección de adrenalina",
+  "Inyección de cianoacrilato",
+  "Coagulación con argón plasma"
+ ],
+ "correct": 2,
+ "whyCorrect": "En várices gástricas, sobre todo cardiofúndicas, se recomienda inyectar cianoacrilato. La trombina es una alternativa.",
+ "pearl": "La ligadura es la primera línea en várices esofágicas.",
+ "trap": "Trasladar el tratamiento de las várices esofágicas a las gástricas.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Terapias inyectables",
+   "texto": "cyanoacr- ylate injection is strongly recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la primera línea para várices esofágicas.",
+  "No: se usa como complemento en úlceras.",
+  "Correcta: oblitera la várice gástrica.",
+  "No: no trata una várice de alto flujo."
+ ]
+},
+{
+ "id": "mi-c937",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: nutrición después del tratamiento",
+ "difficulty": "residencia",
+ "src": "bmj_hda25",
+ "vignette": "Mujer de 52 años con úlcera duodenal sangrante tratada con clip y <span class='hy'>hemostasia exitosa</span>. Está estable. ¿Cuándo reinicias la vía oral?",
+ "options": [
+  "En las primeras 24 horas",
+  "A las 48 horas",
+  "A las 72 horas",
+  "Tras una segunda endoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Reiniciar la vía oral antes de 24 horas es seguro: no aumenta el resangrado ni la mortalidad y acorta la hospitalización.",
+ "pearl": "La segunda endoscopia no es de rutina: se hace si resangra.",
+ "trap": "Prolongar el ayuno durante las 72 horas del inhibidor de bomba de protones.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Reinicio de la alimentación",
+   "texto": "is safe after successful endoscopic haemostasis for AUGIB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es segura y acorta la estancia.",
+  "No: prolonga el ayuno sin beneficio.",
+  "No: ese plazo es el del inhibidor de bomba de protones.",
+  "No: no se necesita para reiniciar la vía oral."
+ ]
 }
 ],
   "fichas": [
