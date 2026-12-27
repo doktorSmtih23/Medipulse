@@ -7,7 +7,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": 6,
@@ -4367,7 +4367,7 @@ MP_CONTENIDO.agregar({
    "texto": "surgical decompression be completed within 24 hours after injury when medically feasible."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "datos",
  "porOpcion": [
   "No: no hay recomendación definida para la cirugía ultratemprana.",
@@ -4391,17 +4391,17 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "Se sugiere mantener la presión arterial media entre 75-80 mmHg como límite inferior y 90-95 mmHg como superior, durante 3 a 7 días. La recomendación es débil, con evidencia de muy baja calidad.",
  "pearl": "Evitar la hipotensión en la médula lesionada: PAM mínima 75-80 mmHg.",
- "trap": "Tolerar PAM de 65 mmHg como en otros pacientes críticos.",
+ "trap": "Aceptar una PAM por debajo de 75 mmHg.",
  "cita": [
   {
    "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Hemodynamic Management",
    "texto": "mean arterial pressure (MAP) be maintained between 75-80 mmHg on the low end to between 90-95 on the upper end for between 3 to 7 days post-injury."
   }
  ],
- "verificado": "2026-12-26",
- "tipo": "conducta",
+ "verificado": "2026-12-27",
+ "tipo": "datos",
  "porOpcion": [
-  "No: es insuficiente para la perfusión medular.",
+  "No: queda por debajo del límite inferior sugerido (75-80 mmHg).",
   "Correcta: entre 75-80 y 90-95 mmHg.",
   "No: excede el límite superior sugerido.",
   "No: excede con amplitud la meta."
@@ -4420,16 +4420,20 @@ MP_CONTENIDO.agregar({
   "21 a 28 días"
  ],
  "correct": 1,
- "whyCorrect": "La meta de presión arterial media se sugiere durante 3 a 7 días tras la lesión; no se halló respaldo para exigir 7 días en todos.",
+ "whyCorrect": "La meta de presión arterial media se sugiere durante 3 a 7 días tras la lesión; es una recomendación débil, con evidencia de muy baja calidad.",
  "pearl": "Meta de PAM en lesión medular: de 3 a 7 días.",
- "trap": "Suspender al segundo día o asumir 7 días obligatorios.",
+ "trap": "Suspender la meta antes del tercer día.",
  "cita": [
   {
    "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Hemodynamic Management",
    "texto": "for between 3 to 7 days post-injury"
+  },
+  {
+   "donde": "AO Spine-Praxis Guidelines in Acute Spinal Cord Injury, Hemodynamic Management",
+   "texto": "the GDG acknowledged the very low quality of available evidence and formulated weak recommendations"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "datos",
  "porOpcion": [
   "No: es más corto que lo sugerido.",
@@ -4451,25 +4455,25 @@ MP_CONTENIDO.agregar({
   "Ofrecer lobectomía tiroidea"
  ],
  "correct": 0,
- "whyCorrect": "En EU-TIRADS 4 la punción se indica a partir de más de 15 mm; si mide menos, se reevalúa en un año.",
+ "whyCorrect": "En EU-TIRADS 4 la punción se indica con más de 15 mm; hasta 15 mm se reevalúa en un año.",
  "pearl": "Cortes EU-TIRADS para punción: 5 más de 10 mm, 4 más de 15 mm, 3 más de 20 mm.",
  "trap": "Puncionar todo nódulo de riesgo intermedio sin mirar el tamaño.",
  "cita": [
   {
    "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
-   "texto": "EU-TIRADS 4 (\\<15 mm): - Re-evaluate the nodule in 1 year"
+   "texto": "EU-TIRADS 4 (≤15 mm): - Re-evaluate the nodule in 1 year"
   },
   {
    "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
-   "texto": "FNA indication should be based on the following size cut-offs: - EU-TIRADS 5: \\>10 mm - EU-TIRADS 4: \\>15 mm - EU-TIRADS 3: \\>20 mm"
+   "texto": "FNA indication should be based on the following size cut-offs: - EU-TIRADS 5: >10 mm - EU-TIRADS 4: >15 mm - EU-TIRADS 3: >20 mm"
   }
  ],
- "verificado": "2026-12-26",
- "tipo": "datos",
+ "verificado": "2026-12-27",
+ "tipo": "conducta",
  "porOpcion": [
   "Correcta: seguimiento en un año.",
   "No: no alcanza el corte de 15 mm.",
-  "No: con TSH normal no aporta.",
+  "No: se indica sobre todo con TSH baja.",
   "No: no hay diagnóstico que justifique cirugía."
  ]
 },
@@ -4481,9 +4485,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 48 años con un nódulo tiroideo de 18 mm <span class='hy'>EU-TIRADS 5</span>. La primera punción se informa como <span class='hy'>Bethesda II (benigno)</span>. TSH normal, sin adenopatías. ¿Cuál es la conducta?",
  "options": [
   "Repetir la punción con aguja fina",
-  "Reevaluar el nódulo en cinco años",
+  "Reevaluar el nódulo en 3 a 5 años",
   "Dar de alta por citología benigna",
-  "Iniciar levotiroxina supresora"
+  "Ofrecer cirugía diagnóstica"
  ],
  "correct": 0,
  "whyCorrect": "Cuando la ecografía indica alto riesgo y la citología es benigna hay discordancia: en EU-TIRADS 5 mayor de 10 mm se repite la punción.",
@@ -4492,20 +4496,20 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
-   "texto": "EU-TIRADS 5 (\\>10 mm): repeat FNA"
+   "texto": "EU-TIRADS 5 (>10 mm): repeat FNA"
   },
   {
    "donde": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management, recomendaciones",
    "texto": "discrepancy between US risk score (i.e. high risk) and cytological findings (i.e. benign cytology)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "conducta",
  "porOpcion": [
   "Correcta: segunda punción.",
-  "No: ese intervalo es para EU-TIRADS 3 o 4 con citología benigna.",
+  "No: ese intervalo es para EU-TIRADS 3 o 4 benignos.",
   "No: queda sin resolver la discordancia.",
-  "No: la hormona tiroidea no está indicada para reducir nódulos."
+  "No: antes se repite la punción."
  ]
 },
 {
@@ -4522,7 +4526,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 0,
  "whyCorrect": "En Bethesda IV se ofrece cirugía sea cual sea la clase EU-TIRADS; las pruebas moleculares se consideran si existen. Si la enfermedad es de un solo lóbulo, lobectomía.",
- "pearl": "La neoplasia folicular no se distingue en citología: se necesita la pieza.",
+ "pearl": "Bethesda IV: cirugía, sea cual sea la clase EU-TIRADS.",
  "trap": "Tratarla como citología benigna porque la ecografía es de bajo riesgo.",
  "cita": [
   {
@@ -4534,13 +4538,13 @@ MP_CONTENIDO.agregar({
    "texto": "For diseases limited to one lobe, lobectomy/hemithyroidectomy is recommended."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "conducta",
  "porOpcion": [
   "Correcta: cirugía.",
-  "No: repetir no resuelve la neoplasia folicular.",
+  "No: en Bethesda IV se ofrece cirugía.",
   "No: ese control es para citología benigna.",
-  "No: es para nódulos funcionantes."
+  "No: no es el manejo de una neoplasia folicular."
  ]
 },
 {
@@ -9525,9 +9529,9 @@ MP_CONTENIDO.agregar({
  "src": "aba_cicatriz25",
  "vignette": "Paciente con quemadura profunda cicatrizada y edema estable recibe una prenda de presión a la medida. ¿Cuál es el <span class='hy'>tiempo de uso diario</span> que se aconseja?",
  "options": [
-  "Más de 4 horas",
-  "Más de 8 horas",
-  "Más de 12 horas",
+  "6 a 8 horas",
+  "8 a 12 horas",
+  "12 a 14 horas",
   "Más de 16 horas"
  ],
  "correct": 3,
@@ -9542,8 +9546,8 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: exposición insuficiente.",
   "No: equivale solo al uso nocturno.",
+  "No: queda por debajo de lo aconsejado.",
   "No: sigue por debajo de lo aconsejado.",
   "Correcta: es el tiempo aconsejado."
  ]
@@ -9557,9 +9561,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Seis semanas después de una quemadura del codo, el paciente tiene una <span class='hy'>contractura que le impide alimentarse</span>. ¿Qué intervención conservadora se indica?",
  "options": [
   "Aplicar yesos seriados de forma progresiva",
-  "Masaje vigoroso de la cicatriz",
-  "Estiramiento pasivo como única medida",
-  "Reposo con el codo en flexión"
+  "Colocar una prenda de presión a la medida",
+  "Intensificar el estiramiento pasivo repetido",
+  "Cubrir la cicatriz con láminas de gel"
  ],
  "correct": 0,
  "whyCorrect": "Los yesos seriados se aplican cuando las contracturas interfieren con la función; otras medidas deben priorizarse sobre el estiramiento pasivo.",
@@ -9574,9 +9578,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: gana rango de movimiento de forma sostenida.",
-  "No: no corrige la contractura y puede lesionar.",
+  "No: actúa sobre la cicatriz; la contractura pide yeso.",
   "No: otras modalidades deben priorizarse.",
-  "No: favorece la retracción."
+  "No: actúa sobre la cicatriz, no corrige la contractura."
  ]
 },
 {
@@ -9587,10 +9591,10 @@ MP_CONTENIDO.agregar({
  "src": "aba_cicatriz25",
  "vignette": "Una cicatriz de quemadura reciente está <span class='hy'>eritematosa, inflamada y con una pequeña dehiscencia</span>. La familia quiere masajearla con fuerza para que no engrose. ¿Qué se aconseja?",
  "options": [
-  "Evitar por ahora el masaje vigoroso de la zona",
-  "Masajear con fuerza varias veces al día",
-  "Masajear fuerte solo sobre la zona abierta",
-  "Sustituir la curación por el masaje"
+  "Diferir el masaje vigoroso hasta que mejore la piel",
+  "Masaje profundo una vez al día para dar elasticidad",
+  "Reemplazar el masaje por estiramiento pasivo intenso",
+  "Colocar ya una prenda de presión sobre la herida"
  ],
  "correct": 0,
  "whyCorrect": "Se debe evitar el masaje vigoroso al inicio de la cicatrización o cuando la cicatriz está inflamada o se abre.",
@@ -9600,14 +9604,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión sobre cicatriz posquemadura (J Burn Care Res), masaje",
    "texto": "Forceful scar massage should be avoided early in the wound healing process or when the scar is inflamed or breaks down"
+  },
+  {
+   "donde": "Revisión sobre cicatriz posquemadura (J Burn Care Res), masaje",
+   "texto": "Custom-fabricated pressure garments should be applied once the edema is stabilized and adequate healing has occurred"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: protege la piel en fase inflamatoria.",
-  "No: empeora la inflamación y la ruptura.",
-  "No: lesiona el tejido no cerrado.",
-  "No: la herida requiere su cuidado."
+  "No: con inflamación o apertura puede aumentar la cicatriz.",
+  "No: el estiramiento pasivo no se debe priorizar.",
+  "No: la prenda se pone cuando ya hay cicatrización."
  ]
 },
 {
@@ -10095,7 +10103,7 @@ MP_CONTENIDO.agregar({
  "src": "tscrs_hemo25",
  "vignette": "Hombre de 34 años con un nódulo perianal violáceo y <span class='hy'>dolor intenso y persistente desde hace 24 horas</span>. Se confirma trombosis hemorroidal externa. ¿Qué procedimiento ofreces?",
  "options": [
-  "Escleroterapia del paquete externo trombosado",
+  "Baños de asiento, analgésico y esperar",
   "Incisión simple y extracción del coágulo",
   "Ligadura con banda elástica del nódulo externo",
   "Escisión completa de la hemorroide trombosada"
@@ -10116,9 +10124,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es para hemorroides internas.",
+  "No: con dolor persistente y temprano la escisión alivia ya.",
   "No: recurre con más frecuencia.",
-  "No: bajo la línea dentada duele y no corresponde.",
+  "No: la ligadura se usa en hemorroides internas.",
   "Correcta: alivia y recurre menos."
  ]
 },
@@ -10133,7 +10141,7 @@ MP_CONTENIDO.agregar({
   "Incisión y drenaje en el consultorio",
   "Escisión urgente bajo anestesia",
   "Manejo conservador y seguimiento",
-  "Hemorroidectomía de tres paquetes"
+  "Ligadura con banda elástica del nódulo"
  ],
  "correct": 2,
  "whyCorrect": "Pasadas 48 a 72 horas el trombo suele retraerse y los síntomas mejoran, así que ya no se requiere cirugía.",
@@ -10147,10 +10155,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no aporta y puede recurrir.",
+  "No: ya no se necesita y la incisión recurre más.",
   "No: el beneficio se da en la fase temprana.",
   "Correcta: ya está resolviendo.",
-  "No: es desproporcionada."
+  "No: la ligadura se usa en hemorroides internas."
  ]
 },
 {
@@ -10161,10 +10169,10 @@ MP_CONTENIDO.agregar({
  "src": "tscrs_hemo25",
  "vignette": "Hombre de 58 años con hemorroides internas <span class='hy'>permanentemente prolapsadas e irreductibles de forma manual</span>, con sangrado frecuente a pesar de medidas conservadoras. ¿Qué le propones?",
  "options": [
-  "Crema con corticoide por tiempo indefinido",
+  "Ligadura arterial guiada por Doppler",
   "Ligadura con banda elástica en consultorio",
   "Coagulación infrarroja en varias sesiones",
-  "Tratamiento quirúrgico (hemorroidectomía)"
+  "Hemorroidectomía"
  ],
  "correct": 3,
  "whyCorrect": "El prolapso irreductible corresponde a grado IV, en el que los procedimientos de consultorio no se consideran y está indicada la cirugía.",
@@ -10177,14 +10185,14 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Chang TK, et al. Int J Colorectal Dis 2025: cirugía",
-   "texto": "Grade III/IV or mixed type HD."
+   "texto": "surgery should be considered for grade III or IV internal HD"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: solo alivia de forma temporal.",
-  "No: no se usa en grado IV.",
-  "No: es para grados bajos.",
+  "No: se describe para los grados II y III.",
+  "No: no se consideran procedimientos de consultorio en grado IV.",
+  "No: es para grados I a III.",
   "Correcta: es la indicación de cirugía."
  ]
 },
@@ -10196,13 +10204,13 @@ MP_CONTENIDO.agregar({
  "src": "tscrs_hemo25",
  "vignette": "Hombre con válvula mecánica, <span class='hy'>anticoagulado y sin posibilidad de suspender</span>, con sangrado por hemorroides internas grado II que no cede con medidas conservadoras. ¿Qué procedimiento es preferible?",
  "options": [
-  "Hemorroidectomía convencional programada",
+  "Desarterialización guiada por Doppler",
   "Ligadura con banda elástica estándar",
   "Escleroterapia con espuma de polidocanol",
-  "Suspender la anticoagulación una semana"
+  "Hemorroidectomía convencional programada"
  ],
  "correct": 2,
- "whyCorrect": "En sangrado refractario sin poder suspender el anticoagulante, la escleroterapia es una opción segura y eficaz; la ligadura está relativamente contraindicada por el riesgo de hemorragia grave al caer la escara.",
+ "whyCorrect": "En sangrado refractario sin poder suspender el anticoagulante, la escleroterapia puede ser segura y eficaz, aunque falta evidencia de alta calidad. La ligadura está relativamente contraindicada por el riesgo de hemorragia grave al caer la escara.",
  "pearl": "Anticoagulado: esclerosar antes que ligar.",
  "trap": "Elegir la ligadura porque es la primera opción en el paciente común.",
  "cita": [
@@ -10211,16 +10219,20 @@ MP_CONTENIDO.agregar({
    "texto": "Rubber band ligation (RBL) is relatively contraindicated in patients on anticoagulant or antiplatelet drugs"
   },
   {
-   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: esclerosis",
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: ligadura",
    "texto": "unable to stop anticoagulant or antiplatelet drugs, injection sclerotherapy with polidocanol foam"
+  },
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: anticoagulados",
+   "texto": "may be safe and effective treatment options, although further high-quality evidence is needed"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: exige manejar el anticoagulante y sangra más.",
-  "No: riesgo de sangrado al caer la escara.",
-  "Correcta: menor riesgo de sangrado.",
-  "No: el riesgo trombótico es alto."
+  "No: su seguridad se ha visto sobre todo con aspirina.",
+  "No: riesgo de sangrado grave al caer la escara.",
+  "Correcta: menor riesgo de sangrado tardío.",
+  "No: exige revisar y suspender el anticoagulante."
  ]
 },
 {

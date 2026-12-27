@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": 1,
@@ -10158,7 +10158,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "La urticaria aguda espontánea sin síntomas sistémicos se trata con un antihistamínico de segunda generación a dosis estándar, sin estudios.",
- "pearl": "La mayoría son virales o sin causa clara y se resuelven solas; no requieren paraclínicos.",
+ "pearl": "La urticaria aguda suele ceder en pocos días; no pedir paneles de entrada.",
  "trap": "Formular corticoide de entrada o antihistamínicos de primera generación.",
  "cita": [
   {
@@ -10166,7 +10166,7 @@ MP_CONTENIDO.agregar({
    "texto": "Treatment should commence with a standard‐dose second generation antihistamine."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "conducta",
  "porOpcion": [
   "No: los corticoides orales rara vez están indicados.",
@@ -10197,10 +10197,10 @@ MP_CONTENIDO.agregar({
    "texto": "Second generation, non‐sedating antihistamines should be used at up to four times standard dose in those patients with insufficient response to standard dose"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "conducta",
  "porOpcion": [
-  "No: no se recomienda sumarlo en atención primaria antes de subir la dosis.",
+  "No: los antileucotrienos los indica el especialista.",
   "No: el uso prolongado de corticoide tiene daños frecuentes y graves.",
   "No: la urticaria crónica rara vez es alérgica.",
   "Correcta: aumentar la dosis hasta cuatro veces."
@@ -10211,7 +10211,7 @@ MP_CONTENIDO.agregar({
  "topic": "Dermatología · Urticaria y angioedema: angioedema por bradicinina",
  "difficulty": "residencia",
  "src": "urtic_ryan22",
- "vignette": "Hombre de 62 años con edema de labios y lengua, <span class='hy'>sin habones ni prurito</span>, de instauración progresiva en 6 horas. Toma enalapril desde hace 8 meses. Antihistamínicos sin mejoría. ¿Cuál es el mecanismo más probable?",
+ "vignette": "Hombre de 62 años con edema de labios y lengua, <span class='hy'>sin habones ni prurito</span> ni otras lesiones de piel, de instauración progresiva en 6 horas. Toma enalapril desde hace 8 meses. Antihistamínicos sin mejoría. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Angioedema mediado por bradicinina",
   "Angioedema mediado por histamina",
@@ -10219,22 +10219,30 @@ MP_CONTENIDO.agregar({
   "Vasculitis urticarial con angioedema"
  ],
  "correct": 0,
- "whyCorrect": "El angioedema aislado, sin habones, en quien toma un inhibidor de la enzima convertidora es mediado por bradicinina; no responde a antihistamínicos y puede ser mortal.",
+ "whyCorrect": "El angioedema aislado, sin habones, en quien toma un inhibidor de la enzima convertidora es mediado por bradicinina; evoluciona más lento y puede ser mortal.",
  "pearl": "Angioedema sin habones: pensar en bradicinina y revisar inhibidores de la enzima convertidora.",
- "trap": "Descartar el fármaco porque lleva meses sin problemas y tratarlo como alergia.",
+ "trap": "Tratarlo como alergia y no revisar los medicamentos.",
  "cita": [
   {
    "donde": "Urticaria in primary care (Ryan D et al.), Urticaria definition",
    "texto": "Bradykinin induced angioedema (hereditary angioedema, angiotensin converting enzyme inhibitor (ACE‐I) induced angioedema) differs in that there is often a slower evolution with the potential for fatality."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), histaminic angioedema",
+   "texto": "It tends to be rapid in onset."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), Clinical history",
+   "texto": "ACE‐inhibitor related disease presents as angio‐oedema rather than acute urticaria."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "tipo": "diagnostico",
  "porOpcion": [
   "Correcta: angioedema por inhibidor de la enzima convertidora.",
-  "No: suele acompañarse de habones y prurito y responder a antihistamínicos.",
+  "No: suele ser de instauración rápida y con habones.",
   "No: no hay exposición ni compromiso de otros sistemas.",
-  "No: no hay lesiones cutáneas dolorosas ni habones."
+  "No: no hay habones ni otras lesiones de piel."
  ]
 },
 {
@@ -27285,20 +27293,24 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "Hay recomendación fuerte contra el estudio de trombofilia en la población general antes de iniciar anticonceptivos combinados.",
- "pearl": "Lo que más orienta es la historia personal y familiar de trombosis.",
- "trap": "Pedir el panel por tranquilidad y negar un método seguro por un hallazgo sin relevancia.",
+ "pearl": "Sin antecedentes, no se pide estudio antes de formular el combinado.",
+ "trap": "Pedir el panel por tranquilidad: en población general el beneficio es mínimo frente al costo.",
  "cita": [
   {
    "donde": "ASH 2023, estudio de trombofilia, Resumen",
    "texto": "a strong recommendation against testing the general population before starting combined oral contraceptives"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, justificación",
+   "texto": "large anticipated costs against a trivial benefit"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no se recomienda sin antecedentes.",
-  "No: no se recomienda sin antecedentes.",
-  "No: no cambia la decisión y puede causar daño.",
-  "Correcta: basta una buena historia clínica."
+  "No: no se recomienda en población general.",
+  "No: no se recomienda en población general.",
+  "No: no se recomienda en población general.",
+  "Correcta: hay recomendación fuerte contra estudiarla."
  ]
 },
 {
@@ -27307,29 +27319,33 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Trombofilia: familia con déficit de antitrombina",
  "difficulty": "avanzada",
  "src": "ash_trombof23",
- "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre y su hermana tienen <span class='hy'>déficit de antitrombina</span> confirmado. Ella no ha tenido trombosis. ¿Qué le propones?",
+ "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre tuvo una trombosis venosa y tiene <span class='hy'>déficit de antitrombina</span>, igual que su hermana. La paciente no ha tenido trombosis. ¿Qué le propones?",
  "options": [
-  "Estudiar el déficit familiar antes de decidir",
-  "Iniciar el anticonceptivo combinado con aspirina",
-  "Iniciar el combinado con dosis baja de estrógeno",
-  "Dar anticoagulación indefinida desde ahora"
+  "Estudiar antitrombina y decidir según el resultado",
+  "Pedir el panel completo de trombofilia hereditaria",
+  "No estudiar, como en toda mujer sin trombosis previa",
+  "Formular el combinado con dosis baja de estrógeno"
  ],
  "correct": 0,
- "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, el estudio ayuda a decidir si debe evitar los estrógenos.",
- "pearl": "Mientras tanto se puede ofrecer un método sin estrógeno.",
+ "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, se sugiere estudiar el déficit conocido y evitar los anticonceptivos combinados si ella lo tiene.",
+ "pearl": "Se estudia el déficit conocido en la familia, no todo el panel.",
  "trap": "Aplicar aquí la regla de no estudiar a la población general.",
  "cita": [
   {
    "donde": "ASH 2023, estudio de trombofilia, Resumen",
-   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency"
+   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency when considering thromboprophylaxis for minor provoking risk factors and for guidance to avoid COCs/hormone replacement therapy"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Tabla 1, recomendación 19",
+   "texto": "Test for thrombophilia and avoid COCs in women with thrombophilia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: el resultado cambia el método que se le ofrece.",
-  "No: la aspirina no corrige este riesgo.",
-  "No: el estrógeno en dosis baja también aumenta el riesgo.",
-  "No: no ha tenido trombosis."
+  "No: se sugiere estudiar solo el déficit conocido.",
+  "No: con este antecedente familiar sí se sugiere estudiar.",
+  "No: primero hay que saber si tiene el déficit."
  ]
 },
 {
@@ -27340,10 +27356,10 @@ MP_CONTENIDO.agregar({
  "src": "ash_trombof23",
  "vignette": "Mujer de 34 años con trombosis venosa profunda mientras usaba <span class='hy'>anticonceptivo oral combinado</span>. Ya lo suspendió y completó 3 meses de anticoagulación. ¿Qué sugiere la guía para decidir si continúa?",
  "options": [
-  "Suspender sin más estudio",
-  "Continuar por un año fijo",
-  "Estudiar trombofilia",
-  "Repetir el dímero D cada mes"
+  "Suspender, porque el factor hormonal ya se retiró",
+  "Anticoagular de forma indefinida sin estudiarla",
+  "Estudiar trombofilia para definir la duración",
+  "Suspender y estudiar solo si la trombosis recurre"
  ],
  "correct": 2,
  "whyCorrect": "En la trombosis asociada a un factor hormonal se sugiere el estudio de trombofilia, porque puede definir la duración de la anticoagulación.",
@@ -27351,16 +27367,16 @@ MP_CONTENIDO.agregar({
  "trap": "Creer que nunca se estudia la trombofilia después de una trombosis.",
  "cita": [
   {
-   "donde": "ASH 2023, estudio de trombofilia, Resumen",
-   "texto": "patients with VTE associated with nonsurgical major transient or hormonal risk factors"
+   "donde": "ASH 2023, estudio de trombofilia, recomendación 5",
+   "texto": "For women with VTE associated with COCs who have completed primary short-term treatment, the ASH guideline panel suggests testing for thrombophilia to guide anticoagulant treatment duration"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: se perdería a quienes se benefician de continuar.",
-  "No: un plazo fijo no responde a su riesgo.",
+  "No: la guía sugiere decidir según el estudio.",
   "Correcta: el resultado orienta la duración.",
-  "No: no es la estrategia sugerida en este escenario."
+  "No: el estudio se sugiere para decidir ahora la duración."
  ]
 },
 {
@@ -35130,7 +35146,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Tamizaje",
-   "texto": "such as an LDL-cholesterol concentration \\>4.9 mmol/l"
+   "texto": "such as an LDL-cholesterol concentration >4.9 mmol/l"
   }
  ],
  "verificado": "2026-12-26",
@@ -35258,7 +35274,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Meta",
-   "texto": "1.4 mmol/l (\\<55 mg/dl) with clinical ASCVD"
+   "texto": "1.4 mmol/l (<55 mg/dl) with clinical ASCVD"
   }
  ],
  "verificado": "2026-12-26",
@@ -35289,7 +35305,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Homocigota",
-   "texto": "a clinical diagnosis of HoFH (that is, phenotypic HoFH) should be made in children and adults with an untreated LDL-cholesterol concentration \\> 10 mmol/l"
+   "texto": "a clinical diagnosis of HoFH (that is, phenotypic HoFH) should be made in children and adults with an untreated LDL-cholesterol concentration > 10 mmol/l"
   }
  ],
  "verificado": "2026-12-26",
@@ -45758,12 +45774,12 @@ MP_CONTENIDO.agregar({
  "topic": "Reumatología · Lupus sistémico: retiro del tratamiento en remisión",
  "difficulty": "avanzada",
  "src": "eular_lesrs24",
- "vignette": "Mujer en <span class='hy'>remisión sostenida</span> pide suspender de golpe todos los medicamentos del lupus. ¿Cuál es la respuesta adecuada?",
+ "vignette": "Mujer con lupus en <span class='hy'>remisión sostenida</span>, con prednisona en dosis baja, un inmunosupresor e hidroxicloroquina, pide dejar sus medicamentos. ¿Qué le propones?",
  "options": [
-  "Reducir de forma gradual, advirtiendo riesgo de recaída",
-  "Suspender todo ya, porque la remisión es curación",
-  "Negar cualquier reducción durante toda la vida",
-  "Suspender primero la hidroxicloroquina y seguir el resto"
+  "Reducir de forma gradual y vigilar recaídas",
+  "Suspender juntos corticoide e inmunosupresor",
+  "Mantener las mismas dosis de forma indefinida",
+  "Retirar primero el antimalárico y vigilar"
  ],
  "correct": 0,
  "whyCorrect": "Lograda la remisión o la baja actividad, el glucocorticoide y los inmunosupresores se pueden reducir de forma gradual; la suspensión se ha asociado a más recaídas y solo es factible en algunos pacientes.",
@@ -45775,16 +45791,20 @@ MP_CONTENIDO.agregar({
    "texto": "In patients achieving these targets, GC and immunosuppressive therapy may gradually be tapered."
   },
   {
-   "donde": "Revisión sistemática EULAR de lupus, resumen, recaída",
+   "donde": "Revisión sistemática EULAR de lupus, resumen, remisión",
    "texto": "found higher rates of relapse in patients who discontinued glucocorticoids (GC) or immunosuppressants"
+  },
+  {
+   "donde": "Revisión sistemática EULAR de lupus, sección Safety of treatment tapering in SLE",
+   "texto": "discontinuation of antimalarials is more frequently associated with increased risk of flares"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: reduce exposición sin perder vigilancia.",
-  "No: el riesgo de recaída persiste.",
-  "No: en algunos pacientes sí es posible.",
-  "No: es el fármaco que se mantiene en todos."
+  "No: suspender se ha asociado a más recaídas.",
+  "No: alcanzada la meta se puede reducir.",
+  "No: el antimalárico se asocia a menos recaídas."
  ]
 },
 {
@@ -46859,29 +46879,33 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Amiloidosis por transtirretina: sospecha",
  "difficulty": "dificil",
  "src": "jama_attr24",
- "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, <span class='hy'>bloqueo de la conducción y fibrilación auricular</span>. No tiene hipertensión de larga data que lo explique. ¿Qué causa debes considerar?",
+ "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, bloqueo de conducción y fibrilación auricular. Antes tuvo <span class='hy'>túnel del carpo en ambas manos</span>. No tiene hipertensión ni valvulopatía. ¿Qué causa debes considerar primero?",
  "options": [
   "Miocardiopatía hipertrófica sarcomérica",
   "Amiloidosis por transtirretina",
-  "Cardiopatía por depósito de hierro",
-  "Miocarditis linfocitaria crónica"
+  "Amiloidosis por cadenas ligeras",
+  "Cardiopatía por hipertensión enmascarada"
  ],
  "correct": 1,
- "whyCorrect": "La proteína mal plegada deposita fibrillas en el corazón y puede causar insuficiencia cardíaca, bloqueo de la conducción o arritmias como la fibrilación auricular; la forma de gen normal aparece con la edad y se presenta sobre todo como miocardiopatía.",
+ "whyCorrect": "La transtirretina mal plegada deposita fibrillas en el corazón y causa insuficiencia cardíaca, bloqueo o fibrilación auricular; también se deposita en ligamentos, y el túnel del carpo bilateral en un adulto mayor con falla cardíaca debe hacerla sospechar.",
  "pearl": "Anciano con corazón grueso, bloqueo y fibrilación: pensar en amiloide.",
  "trap": "Atribuir todo a hipertrofia por presión.",
  "cita": [
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, depósito",
    "texto": "it can form amyloid fibrils that deposit in the heart causing heart failure, heart conduction block, or arrhythmia such as atrial fibrillation."
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, presentación clínica, depósito",
+   "texto": "The presence of bilateral carpal tunnel syndrome, spontaneous ligamentous rupture, and/or spinal stenosis in an older patient (>60 years) with heart failure should prompt consideration of ATTR cardiomyopathy."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: suele manifestarse antes y sin este conjunto.",
-  "Correcta: reúne edad, engrosamiento y conducción.",
-  "No: no es el perfil habitual a esta edad.",
-  "No: no explica el engrosamiento."
+  "No: no explica el antecedente en los ligamentos.",
+  "Correcta: reúne edad, corazón grueso, conducción y ligamentos.",
+  "No: el depósito previo en ligamentos orienta a transtirretina.",
+  "No: no tiene hipertensión que explique el engrosamiento."
  ]
 },
 {
@@ -46893,9 +46917,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué combinación permite <span class='hy'>diagnosticarla sin biopsia</span>?",
  "options": [
   "Excluir cadenas ligeras y hacer gammagrafía cardíaca",
-  "Medir troponina y péptido natriurético seriados",
-  "Ecocardiograma de estrés y coronariografía",
-  "Electrocardiograma y monitoreo Holter de 24 horas"
+  "Electroforesis de proteínas en suero y gammagrafía",
+  "Gammagrafía cardíaca sola, si la captación es intensa",
+  "Resonancia con realce tardío y volumen extracelular"
  ],
  "correct": 0,
  "whyCorrect": "Se excluye la amiloidosis de cadenas ligeras con cadenas ligeras libres en suero e inmunofijación, y se combina con gammagrafía cardíaca que muestre captación compatible.",
@@ -46905,14 +46929,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diagnóstico",
    "texto": "serum free light chain assay and immunofixation electrophoresis to exclude light chain amyloidosis combined with cardiac nuclear scintigraphy"
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, evaluación y diagnóstico, diagnóstico",
+   "texto": "the imaging alone cannot distinguish AL and ATTR"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es la ruta descrita.",
-  "No: no distinguen la causa.",
-  "No: estudian isquemia.",
-  "No: detectan arritmias, no el depósito."
+  "No: la electroforesis sola detecta mal la proteína monoclonal.",
+  "No: la imagen sola no separa la forma AL de la transtirretina.",
+  "No: su papel descrito es pronóstico, no definir la proteína."
  ]
 },
 {
@@ -46923,9 +46951,9 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Mujer de 80 años con insuficiencia cardíaca por amiloidosis de transtirretina y <span class='hy'>sobrecarga de volumen</span>. ¿Cuál es el pilar para aliviar los síntomas?",
  "options": [
-  "Digoxina en dosis plenas",
-  "Verapamilo de liberación prolongada",
-  "Diuréticos de asa",
+  "Espironolactona como único diurético",
+  "Carvedilol titulado hasta dosis altas",
+  "Diurético de asa ajustado a la volemia",
   "Sacubitrilo-valsartán en dosis máxima"
  ],
  "correct": 2,
@@ -46940,10 +46968,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no alivia la congestión y puede ser tóxica.",
-  "No: puede empeorar el cuadro.",
+  "No: potencia al diurético de asa, no lo reemplaza.",
+  "No: suspender dosis altas se asoció a mejor supervivencia.",
   "Correcta: es la base del alivio.",
-  "No: suele tolerarse mal por hipotensión."
+  "No: puede causar hipotensión inesperada."
  ]
 },
 {
@@ -46954,15 +46982,15 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Paciente recién diagnosticado pregunta por el <span class='hy'>tafamidis</span>. ¿Qué mostró frente a placebo en la miocardiopatía por transtirretina?",
  "options": [
-  "Alivió la disnea sin cambiar la supervivencia",
-  "Revirtió el depósito de amiloide ya formado",
-  "Redujo las arritmias pero no las hospitalizaciones",
+  "Frenó el deterioro funcional sin cambiar la supervivencia",
+  "Redujo las hospitalizaciones, pero no la mortalidad",
+  "Redujo la mortalidad, pero no las hospitalizaciones",
   "Redujo la mortalidad y las hospitalizaciones"
  ],
  "correct": 3,
  "whyCorrect": "El tafamidis, estabilizador de la proteína, redujo la mortalidad de 42,9 % a 29,5 % y las hospitalizaciones, con mayor efecto cuando se inicia temprano.",
  "pearl": "Tafamidis: menos muerte y hospitalización; mejor temprano.",
- "trap": "Esperar que revierta el daño.",
+ "trap": "Creer que frena la progresión sin cambiar desenlaces duros.",
  "cita": [
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, resultado",
@@ -46971,9 +46999,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: sí mejoró la supervivencia.",
-  "No: estabiliza la proteína, no disuelve depósitos.",
-  "No: las hospitalizaciones bajaron.",
+  "No: además mejoró la supervivencia.",
+  "No: también redujo la mortalidad.",
+  "No: también redujo las hospitalizaciones.",
   "Correcta: es lo que mostró."
  ]
 },
@@ -47169,29 +47197,33 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Neuralgia del trigémino: diagnóstico",
  "difficulty": "basica",
  "src": "pn_tn21",
- "vignette": "Mujer de 63 años con dolor facial unilateral <span class='hy'>como descargas eléctricas, muy breve y repetido</span>, que aparece al cepillarse los dientes. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Mujer de 63 años con dolor facial unilateral como descargas, muy breve, que provoca al cepillarse los dientes. <span class='hy'>No hay lagrimeo y tras cada crisis no logra provocar otra</span> por un momento. ¿Qué diagnóstico es más probable?",
  "options": [
   "Dolor facial idiopático persistente",
   "Neuralgia del trigémino",
-  "Cefalea en racimos",
-  "Disfunción temporomandibular"
+  "Cefalea neuralgiforme tipo SUNCT",
+  "Cefalea en racimos"
  ],
  "correct": 1,
  "whyCorrect": "Se caracteriza por episodios recurrentes de dolor facial muy intenso, breve y parecido a un choque eléctrico.",
  "pearl": "Descarga eléctrica breve en la cara: trigémino.",
- "trap": "Enviar primero a extracción dental.",
+ "trap": "Confundirla con SUNCT, que comparte las descargas breves.",
  "cita": [
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, definición",
    "texto": "very severe, brief and electric shock like recurrent episodes of facial pain."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, periodo refractario, definición",
+   "texto": "This contrasts with the trigeminal autonomic cephalalgia, SUNHA, in which there is mostly no refractory period after exposure to a trigger."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es un dolor continuo, no en descargas.",
+  "No: no tiene desencadenantes cutáneos.",
   "Correcta: es el patrón típico.",
-  "No: dura más y trae signos autonómicos.",
-  "No: es sordo y ligado a la masticación."
+  "No: trae lagrimeo marcado y casi nunca periodo refractario.",
+  "No: no se desencadena con estímulos inocuos."
  ]
 },
 {
@@ -47234,9 +47266,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente de 40 años con dolor facial compatible con neuralgia del trigémino y examen neurológico normal. ¿Qué incluyes en el <span class='hy'>estudio diagnóstico</span>?",
  "options": [
   "Resonancia con secuencias de alta resolución del trigémino",
-  "Tomografía simple de senos paranasales y maxilares",
-  "Radiografía panorámica y valoración periodontal",
-  "Electroencefalograma con privación de sueño"
+  "Tomografía de cráneo con angiotomografía cerebral",
+  "Registro de reflejos trigeminales y potenciales evocados",
+  "Ninguna imagen, porque el examen neurológico es del todo normal"
  ],
  "correct": 0,
  "whyCorrect": "La resonancia, con secuencias de alta resolución del nervio trigémino, debe hacer parte del estudio: permite buscar conflicto neurovascular o una enfermedad subyacente.",
@@ -47251,9 +47283,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es el estudio indicado.",
-  "No: no muestra el nervio ni el vaso.",
-  "No: busca causa dental.",
-  "No: no es una epilepsia."
+  "No: se reserva para cuando la resonancia está contraindicada.",
+  "No: se usan cuando no se puede hacer resonancia.",
+  "No: el examen normal no excluye causa secundaria ni conflicto."
  ]
 },
 {
@@ -47264,9 +47296,9 @@ MP_CONTENIDO.agregar({
  "src": "pn_tn21",
  "vignette": "Hombre de 55 años sano, con neuralgia mal controlada pese a fármacos. La resonancia muestra <span class='hy'>conflicto neurovascular del trigémino</span>. ¿Cuál es la cirugía de primera línea?",
  "options": [
-  "Radiocirugía del ganglio",
-  "Rizotomía percutánea",
-  "Neurectomía periférica",
+  "Radiocirugía estereotáctica de la raíz",
+  "Compresión del ganglio con balón",
+  "Neurólisis interna del nervio",
   "Descompresión microvascular"
  ],
  "correct": 3,
@@ -47283,7 +47315,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "No: es ablativa y queda para otros casos.",
   "No: es ablativa y queda para otros casos.",
-  "No: no trata la compresión.",
+  "No: es ablativa y tiene muchas complicaciones.",
   "Correcta: corrige la causa."
  ]
 },
@@ -47296,26 +47328,30 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 86 años muy frágil, con neuralgia del trigémino refractaria y que <span class='hy'>no tolera los medicamentos</span>. ¿Qué opción quirúrgica ofreces?",
  "options": [
   "Descompresión microvascular",
-  "Procedimiento neuroablativo",
-  "Estimulación cerebral profunda",
-  "Craniectomía descompresiva"
+  "Radiocirugía estereotáctica",
+  "Neurólisis interna por fosa posterior",
+  "Ninguna intervención, por su edad"
  ],
  "correct": 1,
- "whyCorrect": "Las técnicas neuroablativas se ofrecen cuando no hay contacto neurovascular, el paciente es demasiado frágil para la descompresión o no desea asumir su riesgo.",
+ "whyCorrect": "En quien es demasiado frágil para la descompresión se puede ofrecer neuroablación; la radiocirugía es la menos invasiva, aunque el alivio puede tardar hasta 6 meses.",
  "pearl": "Frágil y refractaria: neuroablación.",
  "trap": "Descartar toda cirugía por la edad.",
  "cita": [
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, ablativa",
    "texto": "neuroablative surgical treatments can be offered if MR imaging does not show any neurovascular contact or where patients are considered too frail for microvascular decompression"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, tratamientos quirúrgicos, ablativa",
+   "texto": "The least invasive procedure is stereotactic radiosurgery. However, pain relief can be delayed by up to 6 months"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: exige abrir el cráneo en una paciente frágil.",
-  "Correcta: es la opción menos exigente.",
-  "No: no es tratamiento de esta neuralgia.",
-  "No: es para hipertensión intracraneal."
+  "No: es un procedimiento mayor para una paciente tan frágil.",
+  "Correcta: es la ablación menos invasiva.",
+  "No: exige abrir la fosa posterior y complica mucho.",
+  "No: la fragilidad descarta la descompresión, no la ablación."
  ]
 },
 {
@@ -47450,10 +47486,10 @@ MP_CONTENIDO.agregar({
  "src": "mds_te26",
  "vignette": "Un residente revisa la <span class='hy'>evidencia de los medicamentos</span> para temblor esencial con ensayos de al menos un mes. ¿Qué concluye la revisión de la sociedad de trastornos del movimiento?",
  "options": [
-  "Es alta para propranolol y primidona",
-  "Es insuficiente para todas las intervenciones",
-  "Es moderada solo para la toxina botulínica",
-  "Es alta para topiramato a largo plazo"
+  "Propranolol y primidona son clínicamente útiles",
+  "La evidencia es insuficiente para todos",
+  "Solo la toxina botulínica resulta eficaz",
+  "Se demostró que ningún fármaco es eficaz"
  ],
  "correct": 1,
  "whyCorrect": "Aunque varios ensayos muestran mejoría con propranolol, primidona, topiramato y toxina botulínica, las fallas metodológicas dejan la evidencia como insuficiente para todas las intervenciones.",
@@ -47463,14 +47499,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Mov Disord, temblor esencial, resumen, evidencia",
    "texto": "we found significant methodological shortcomings in the studies, resulting in insufficient evidence for all interventions."
+  },
+  {
+   "donde": "Mov Disord, temblor esencial, Discussion",
+   "texto": "in the 2019 MDS EBM ET review, propranolol, primidone, and topiramate were considered to be “clinically useful” for treating people with ET"
+  },
+  {
+   "donde": "Mov Disord, temblor esencial, Discussion",
+   "texto": "GRADE does not “reject” therapeutic interventions"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: el uso es amplio, la certeza no.",
+  "No: esa era la conclusión de la revisión anterior.",
   "Correcta: es la conclusión.",
-  "No: tampoco alcanza ese nivel.",
-  "No: los estudios son cortos."
+  "No: tampoco alcanza ese nivel de evidencia.",
+  "No: evidencia insuficiente no es rechazo."
  ]
 },
 {
@@ -47904,12 +47948,12 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Hombre sano de 30 años y <span class='hy'>80 kg</span>. Con el valor estandarizado de 1 MET, ¿cuántos mililitros de oxígeno consume por minuto en reposo?",
  "options": [
-  "80 mL/min",
+  "200 mL/min",
+  "240 mL/min",
   "280 mL/min",
-  "350 mL/min",
-  "800 mL/min"
+  "320 mL/min"
  ],
- "correct": 1,
+ "correct": 2,
  "whyCorrect": "Un MET equivale a 3,5 mL de oxígeno por kilogramo por minuto; con 80 kg son 280 mL por minuto.",
  "pearl": "1 MET = 3,5 mL/kg/min.",
  "trap": "Olvidar multiplicar por el peso.",
@@ -47921,10 +47965,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: usa 1 mL/kg/min.",
-  "Correcta: 3,5 por 80 es 280.",
-  "No: corresponde a 100 kg.",
-  "No: usa 10 mL/kg/min."
+  "No: usa 2,5 mL/kg/min.",
+  "No: usa 3 mL/kg/min.",
+  "Correcta: 3,5 por 80 son 280.",
+  "No: usa 4 mL/kg/min."
  ]
 },
 {
@@ -47935,8 +47979,8 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Mujer de 40 años sana. Al trotar, su consumo de oxígeno medido es de <span class='hy'>21 mL/kg/min</span>. ¿A cuántos MET corresponde y en qué intensidad absoluta queda?",
  "options": [
-  "3 MET, moderada",
   "5 MET, moderada",
+  "6 MET, moderada",
   "6 MET, vigorosa",
   "7 MET, vigorosa"
  ],
@@ -47956,29 +48000,29 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: divide por 7.",
   "No: el cociente es 6.",
-  "Correcta: 21 entre 3,5.",
+  "No: desde 6 MET la actividad es vigorosa.",
+  "Correcta: 21 entre 3,5 son 6, ya vigorosa.",
   "No: el cociente no llega a 7."
  ]
 },
 {
  "id": "mi-c1488",
  "tipo": "datos",
- "topic": "Prescripción de ejercicio · MET: actividad de 2,5 MET",
+ "topic": "Prescripción de ejercicio · MET: actividad en el límite",
  "difficulty": "basica",
  "src": "compend24",
- "vignette": "Adulto sano de 35 años que dedica la tarde a una tarea doméstica de <span class='hy'>2,5 MET</span>. ¿Cómo se clasifica esa intensidad?",
+ "vignette": "Adulto sano de 35 años que dedica la tarde a una tarea doméstica de <span class='hy'>3,0 MET</span>. ¿Cómo se clasifica esa intensidad?",
  "options": [
   "Sedentaria",
   "Ligera",
   "Moderada",
   "Vigorosa"
  ],
- "correct": 1,
- "whyCorrect": "La intensidad ligera va de 1,6 a 2,9 MET; lo sedentario llega hasta 1,5 y lo moderado empieza en 3.",
+ "correct": 2,
+ "whyCorrect": "La intensidad moderada va de 3,0 a 5,9 MET; la ligera llega hasta 2,9 y la vigorosa empieza en 6.",
  "pearl": "Cortes: 1,5 · 3 · 6.",
- "trap": "Llamar sedentaria a cualquier actividad suave.",
+ "trap": "Dejar en intensidad ligera el valor que ya abre la moderada.",
  "cita": [
   {
    "donde": "Compendio de actividad física del adulto 2024, clases",
@@ -47987,10 +48031,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: eso es hasta 1,5 MET.",
-  "Correcta: entre 1,6 y 2,9 MET.",
-  "No: empieza en 3 MET.",
-  "No: empieza en 6 MET."
+  "No: lo sedentario llega hasta 1,5 MET.",
+  "No: la intensidad ligera termina en 2,9 MET.",
+  "Correcta: la moderada empieza en 3,0 MET.",
+  "No: la vigorosa empieza en 6 MET."
  ]
 },
 {
@@ -48036,9 +48080,9 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Mujer de 28 años sana: trota a <span class='hy'>8 MET</span> durante 30 minutos, 2 días, y monta bicicleta a 6 MET durante 60 minutos, 1 día. ¿Cuántas MET-horas acumula por semana?",
  "options": [
-  "7 MET-h",
+  "10 MET-h",
   "14 MET-h",
-  "50 MET-h",
+  "22 MET-h",
   "840 MET-h"
  ],
  "correct": 1,
@@ -48054,9 +48098,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: cuenta un solo día de trote.",
-  "Correcta: 8 más 6.",
-  "No: suma intensidades por minutos mal.",
-  "No: son 840 MET-minutos, no horas."
+  "Correcta: 8 MET-horas de trote más 6 de bicicleta.",
+  "No: toma cada sesión de trote como de una hora.",
+  "No: son 840 MET-minutos, no MET-horas."
  ]
 },
 {
@@ -48067,10 +48111,10 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Hombre de <span class='hy'>72 años con insuficiencia cardiaca</span>. Un residente quiere estimar su gasto al caminar con las tablas de MET para adultos. ¿Qué es lo adecuado?",
  "options": [
-  "Usarlas sin ajuste, el MET es universal",
-  "Reconocer que esas tablas no se hicieron para él",
-  "Usar el valor y sumar un MET por la edad",
-  "Usar la tabla pediátrica por el bajo gasto"
+  "Dar por válida la clase de intensidad a cualquier edad",
+  "Reconocer que esa tabla no está prevista para su caso",
+  "Usarlas, pues la cardiopatía solo altera el gasto máximo",
+  "Multiplicar el MET de tabla por su peso y prescribir"
  ],
  "correct": 1,
  "whyCorrect": "El compendio de adultos se limita a personas de 19 a 59 años sin enfermedades que alteren el gasto, como la insuficiencia cardiaca; para mayores de 60 existe uno aparte.",
@@ -48088,10 +48132,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la edad y la enfermedad lo modifican.",
+  "No: el compendio de adultos se limita a los 19 a 59 años.",
   "Correcta: está fuera de la población prevista.",
-  "No: no existe esa corrección.",
-  "No: es para niños y adolescentes."
+  "No: excluye enfermedades que alteran el gasto, como la insuficiencia cardiaca.",
+  "No: la tabla no refleja el gasto individual preciso."
  ]
 },
 {
@@ -50598,9 +50642,9 @@ MP_CONTENIDO.agregar({
   "Golpe de calor por esfuerzo"
  ],
  "correct": 3,
- "whyCorrect": "El diagnóstico es clínico: hipertermia, disfunción del sistema nervioso central y antecedente de ejercicio intenso. La sudoración no lo descarta.",
+ "whyCorrect": "El diagnóstico es clínico y se apoya en hipertermia, disfunción del sistema nervioso central y exposición reciente a calor o a ejercicio intenso.",
  "pearl": "Hipertermia + alteración neurológica + esfuerzo: golpe de calor por esfuerzo.",
- "trap": "Descartarlo porque el paciente todavía suda.",
+ "trap": "Llamarlo golpe de calor clásico solo porque el ambiente era cálido.",
  "cita": [
   {
    "donde": "Cong S, et al. Eur J Med Res 2025: diagnóstico",
@@ -50609,10 +50653,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: ocurre por exposición pasiva.",
-  "No: no cursa con disfunción neurológica marcada.",
-  "No: se recupera rápido y sin hipertermia extrema.",
-  "Correcta: reúne los tres rasgos."
+  "No: el clásico ocurre por exposición pasiva al calor.",
+  "No: hay disfunción del sistema nervioso central, propia del golpe de calor.",
+  "No: hay hipertermia y alteración neurológica tras el esfuerzo.",
+  "Correcta: reúne hipertermia, disfunción neurológica y esfuerzo."
  ]
 },
 {
@@ -50623,10 +50667,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Atleta con golpe de calor por esfuerzo en la carpa médica. Quieres verificar que el enfriamiento sea suficiente para la supervivencia. ¿Qué <span class='hy'>velocidad mínima</span> debes superar?",
  "options": [
-  "0,02 °C por minuto",
   "0,05 °C por minuto",
+  "0,10 °C por minuto",
   "0,15 °C por minuto",
-  "1,5 °C por minuto"
+  "0,20 °C por minuto"
  ],
  "correct": 2,
  "whyCorrect": "Superar 0,15 °C por minuto fue determinante para la supervivencia en el golpe de calor por esfuerzo.",
@@ -50641,9 +50685,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: es demasiado lento.",
-  "No: sigue siendo insuficiente.",
-  "Correcta: es el umbral descrito.",
-  "No: no es el umbral requerido."
+  "No: sigue por debajo del umbral.",
+  "Correcta: superar este umbral fue determinante para la supervivencia.",
+  "No: es lo que alcanza la inmersión en agua helada, no el umbral mínimo."
  ]
 },
 {
@@ -50654,10 +50698,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Hombre con golpe de calor llega a urgencias en coma, con vía aérea permeable y respirando espontáneamente. Un colega propone <span class='hy'>llevarlo primero a tomografía</span>. ¿Qué haces?",
  "options": [
-  "Dar antipirético y vigilar la curva térmica",
-  "Hacer la tomografía y enfriar al volver",
-  "Esperar resultados de CPK y electrolitos",
-  "Iniciar el enfriamiento de inmediato"
+  "Pasar solución fría y enfriar a fondo tras la tomografía",
+  "Tomar primero la tomografía y enfriar al regresar",
+  "Trasladar a la UCI para enfriar con monitorización invasiva",
+  "Iniciar de inmediato el enfriamiento con agua"
  ],
  "correct": 3,
  "whyCorrect": "El enfriamiento no debe retrasarse por procedimientos diagnósticos como la tomografía o la intubación; la demora aumenta el riesgo de falla multiorgánica y muerte.",
@@ -50671,10 +50715,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: los antipiréticos no tratan esta hipertermia.",
-  "No: retrasa la medida que salva la vida.",
-  "No: los laboratorios no deben demorar el enfriamiento.",
-  "Correcta: el pronóstico depende del tiempo."
+  "No: las infusiones frías enfrían poco y no reemplazan al agua.",
+  "No: el enfriamiento no se retrasa por estudios diagnósticos.",
+  "No: el traslado consume la ventana de unos 30 minutos.",
+  "Correcta: el pronóstico depende del tiempo hasta enfriar."
  ]
 },
 {
@@ -50685,10 +50729,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Durante la planeación médica de una maratón te preguntan en <span class='hy'>cuánto tiempo</span> se debe reconocer y empezar a enfriar un golpe de calor para evitar daño orgánico irreversible.",
  "options": [
-  "5 minutos",
+  "10 minutos",
   "30 minutos",
-  "120 minutos",
-  "360 minutos"
+  "60 minutos",
+  "120 minutos"
  ],
  "correct": 1,
  "whyCorrect": "La ventana terapéutica se estima en unos 30 minutos para reconocer el cuadro e iniciar el enfriamiento rápido.",
@@ -50702,10 +50746,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no es la ventana descrita.",
-  "Correcta: es la ventana estimada.",
-  "No: ya habría daño orgánico.",
-  "No: es muy tardío."
+  "No: la ventana descrita es de unos 30 minutos.",
+  "Correcta: es la ventana terapéutica estimada.",
+  "No: duplica la ventana descrita.",
+  "No: queda muy fuera de la ventana."
  ]
 },
 {
@@ -50813,10 +50857,10 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Agricultor de 66 años, sin refuerzos de vacuna conocidos, con <span class='hy'>trismo, disfagia y rigidez abdominal</span> persistente, consciente y sin fiebre. El cultivo del rasguño del pie es negativo. ¿Qué concluyes?",
  "options": [
-  "Se debe confirmar con la prueba de la espátula antes de tratarlo",
-  "Se descarta el tétanos porque el cultivo de la herida salió negativo",
-  "Es un abdomen agudo por peritonitis y requiere laparotomía exploratoria urgente",
-  "Es tétanos: el diagnóstico es clínico y el cultivo negativo no lo excluye"
+  "Debe confirmarse con la prueba de la espátula antes de tratar",
+  "Se descarta el tétanos porque el cultivo de la herida es negativo",
+  "Es una distonía por fármacos y basta un anticolinérgico",
+  "Es tétanos: un cultivo negativo no excluye el diagnóstico"
  ],
  "correct": 3,
  "whyCorrect": "El tétanos es un diagnóstico clínico; las pruebas ayudan cuando son positivas, pero un resultado negativo no lo excluye. La prueba de la espátula ya no se recomienda por el riesgo de laringoespasmo.",
@@ -50840,8 +50884,8 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "No: puede desencadenar laringoespasmo.",
   "No: el cultivo tiene sensibilidad limitada.",
-  "No: la rigidez puede simular abdomen agudo.",
-  "Correcta: clínica compatible sin vacunación."
+  "No: en la distonía no hay contracción tónica entre espasmos.",
+  "Correcta: clínica compatible y vacunación incierta."
  ]
 },
 {
@@ -50852,9 +50896,9 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Paciente con tétanos generalizado, con <span class='hy'>espasmos dolorosos que se disparan con el ruido y el tacto</span>. ¿Cuál es el fármaco base para controlarlos?",
  "options": [
-  "Toxina botulínica local",
-  "Fenitoína intravenosa en dosis de carga",
-  "Haloperidol intramuscular",
+  "Bloqueante neuromuscular desde el inicio",
+  "Sulfato de magnesio como único agente",
+  "Baclofeno por vía intratecal",
   "Benzodiacepinas intravenosas"
  ],
  "correct": 3,
@@ -50873,9 +50917,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no sirve en la enfermedad generalizada.",
-  "No: no son crisis epilépticas.",
-  "No: puede empeorar la rigidez.",
+  "No: se añade si las benzodiacepinas no bastan.",
+  "No: su papel central es la disautonomía.",
+  "No: se reserva para espasmos refractarios y tiene riesgos.",
   "Correcta: son el tratamiento base."
  ]
 },
@@ -50887,9 +50931,9 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Hombre con tétanos grave ventilado que alterna <span class='hy'>crisis de hipertensión y taquicardia con hipotensión</span> y sudoración profusa. ¿Cuál es la base del tratamiento de esta complicación?",
  "options": [
-  "Fenitoína y bloqueo neuromuscular solo",
-  "Esmolol en bolos repetidos y restricción de líquidos",
-  "Hidrocortisona y antipiréticos horarios",
+  "Labetalol como único tratamiento del cuadro",
+  "Clonidina y verapamilo como tratamiento base",
+  "Benzodiacepinas y bloqueo neuromuscular",
   "Sulfato de magnesio intravenoso y opioides"
  ],
  "correct": 3,
@@ -50904,9 +50948,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: el bloqueo no controla el sistema autónomo.",
-  "No: agrava la hipotensión de la otra fase.",
-  "No: no corrigen la causa autonómica.",
+  "No: es un complemento para la taquicardia e hipertensión.",
+  "No: son complementos con evidencia limitada.",
+  "No: controlan los espasmos, no son la base aquí.",
   "Correcta: controlan la inestabilidad."
  ]
 },
@@ -50920,7 +50964,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Medir anticuerpos y vacunar solo si son bajos",
   "Ninguna dosis: la enfermedad le dejó inmunidad",
-  "Una sola dosis de refuerzo a los diez años",
+  "Una sola dosis de refuerzo antes del egreso",
   "Completar un esquema completo de toxoide tetánico"
  ],
  "correct": 3,
@@ -50935,7 +50979,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no se condiciona a la serología.",
+  "No: la indicación no depende de la serología.",
   "No: puede volver a enfermar.",
   "No: una dosis no basta.",
   "Correcta: la enfermedad no protege."
@@ -50970,9 +51014,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no trata nada y aporta resistencia.",
+  "No: sin signos de infección no se indica antibiótico.",
   "No: sin signos no hay indicación.",
-  "No: el hisopado refleja colonización.",
+  "No: el hisopado superficial refleja colonización.",
   "Correcta: no hay infección clínica."
  ]
 },
@@ -51019,8 +51063,8 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Hombre con infección moderada de una úlcera del pie, con <span class='hy'>secreción purulenta y celulitis</span>. Antes de iniciar el antibiótico vas a tomar muestra microbiológica. ¿Cuál es la preferida?",
  "options": [
-  "Hemocultivos como única muestra del paciente",
-  "Hisopado superficial del lecho de la úlcera",
+  "Hisopado del lecho después de lavar con antiséptico",
+  "Hisopado superficial del lecho sin preparación previa",
   "Hisopado del pus que drena de manera espontánea",
   "Tejido profundo obtenido de forma aséptica"
  ],
@@ -51036,8 +51080,8 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no sustituyen la muestra local.",
-  "No: sobrerrepresenta contaminantes.",
+  "No: aun lavado, sigue siendo una muestra superficial.",
+  "No: sobrerrepresenta contaminantes y pierde anaerobios.",
   "No: sigue siendo una muestra superficial.",
   "Correcta: refleja mejor el patógeno."
  ]
@@ -51050,9 +51094,9 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Mujer con úlcera sobre la cabeza del primer metatarsiano en la que <span class='hy'>la sonda toca hueso</span>. La radiografía es normal, el cuadro lleva pocos días y persiste la duda. ¿Qué paso sigue?",
  "options": [
-  "Indicar amputación del primer radio afectado",
-  "Descartar osteomielitis por la radiografía",
-  "Repetir el hisopado superficial de la úlcera",
+  "Descartarla si la VSG es menor de 70 mm/h",
+  "Tratar como infección de tejidos blandos por la placa",
+  "Pedir una gammagrafía antes que cualquier otra imagen",
   "Solicitar resonancia magnética del pie"
  ],
  "correct": 3,
@@ -51071,9 +51115,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: falta confirmar y planear.",
-  "No: no excluye enfermedad aguda.",
-  "No: no diagnostica infección del hueso.",
+  "No: esa cifra apoya el diagnóstico, pero quedar por debajo no lo excluye.",
+  "No: la radiografía es poco sensible en la enfermedad aguda.",
+  "No: la medicina nuclear es la alternativa a la resonancia.",
   "Correcta: aclara el diagnóstico y la extensión."
  ]
 },
@@ -51116,8 +51160,8 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "A un paciente se le amputa un dedo del pie por osteomielitis y el <span class='hy'>cultivo del margen óseo resulta positivo</span>. La herida evoluciona bien. ¿Qué haces con el antibiótico?",
  "options": [
-  "Dejarlo como supresión de forma indefinida",
-  "Suspenderlo porque el hueso infectado ya se retiró",
+  "Suspenderlo a los 5 días, como tras resecar todo el hueso",
+  "Suspenderlo ya, porque el hueso infectado se retiró",
   "Prolongarlo como si no hubiera habido resección",
   "Mantenerlo hasta completar un máximo de 3 semanas"
  ],
@@ -51133,9 +51177,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no hay indicación de supresión.",
+  "No: ese plazo corto es para la resección sin hueso infectado residual.",
   "No: queda infección en el margen.",
-  "No: tras resecar se requiere menos tiempo.",
+  "No: tras la amputación menor se requiere menos tiempo.",
   "Correcta: trata el hueso infectado residual."
  ]
 },

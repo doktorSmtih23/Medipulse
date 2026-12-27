@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": 5,
@@ -9895,7 +9895,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Factores",
-   "texto": "Albumin \\<3.0 g/dL Isoimmune hemolytic disease"
+   "texto": "Albumin <3.0 g/dL Isoimmune hemolytic disease"
   }
  ],
  "verificado": "2026-12-26",
@@ -12715,33 +12715,37 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c389",
- "tipo": "conducta",
+ "tipo": "diagnostico",
  "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: cómo definirlo",
  "difficulty": "basica",
  "src": "sga_cons23",
- "vignette": "Neonato que se ve pequeño. ¿Qué se necesita para clasificarlo correctamente como <span class='hy'>pequeño para la edad gestacional</span>?",
+ "vignette": "Recién nacido de 2.400 g que se ve pequeño. ¿Qué se necesita para clasificarlo como <span class='hy'>pequeño para la edad gestacional</span>?",
  "options": [
-  "Antropometría precisa y curvas de referencia del país",
-  "Edad ósea tomada en la primera semana de vida",
-  "Nivel de hormona de crecimiento en el cordón",
-  "Peso aislado comparado con el de los hermanos"
+  "Edad gestacional, medidas precisas y curva nacional",
+  "Peso menor de 2.500 g a cualquier edad gestacional",
+  "Dos ecografías con caída del crecimiento del feto",
+  "Peso bajo el percentil 10, sin medir la longitud"
  ],
  "correct": 0,
- "whyCorrect": "El diagnóstico exige una antropometría exacta y el uso de gráficas de crecimiento nacionales.",
+ "whyCorrect": "El diagnóstico exige conocer la edad gestacional, medir con precisión peso y longitud al nacer y compararlos con curvas del país; el corte es −2 desviaciones estándar.",
  "pearl": "PEG: medir bien y usar curvas nacionales.",
- "trap": "Clasificar a ojo o por comparación familiar.",
+ "trap": "Confundirlo con bajo peso al nacer o con restricción del crecimiento intrauterino.",
  "cita": [
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, diagnóstico",
    "texto": "To diagnose SGA, accurate anthropometry and use of national growth charts are recommended."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, definición, diagnóstico",
+   "texto": "The definition of SGA requires knowledge of gestational age, precise anthropometric measurements at birth, and appropriate reference data for birth weight and birth length"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es lo que se recomienda.",
-  "No: la edad ósea no define el tamaño al nacer.",
-  "No: no hace parte del diagnóstico.",
-  "No: no es una referencia válida."
+  "No: el bajo peso incluye prematuros de tamaño adecuado.",
+  "No: eso describe la restricción del crecimiento intrauterino.",
+  "No: el corte es −2 desviaciones estándar, de peso o longitud."
  ]
 },
 {
@@ -12753,9 +12757,9 @@ MP_CONTENIDO.agregar({
  "vignette": "En el control de crecimiento, un preescolar de <span class='hy'>4 años</span> con antecedente de bajo tamaño al nacer sigue en <span class='hy'>−2,3 desviaciones estándar</span> de talla. ¿Cuál es el paso siguiente?",
  "options": [
   "Remitirlo para estudio diagnóstico",
-  "Esperar la pubertad antes de estudiarlo",
-  "Controlarlo de nuevo a los 8 años",
-  "Aumentar calorías hasta que alcance la talla"
+  "Iniciar hormona de crecimiento sin más estudios",
+  "Observarlo, pues aún no llega a −2,5 desviaciones",
+  "Pedir edad ósea y esperar si está retrasada"
  ],
  "correct": 0,
  "whyCorrect": "Se remite si la talla persiste bajo −2,5 a los 2 años o bajo −2 entre los 3 y 4 años.",
@@ -12764,15 +12768,15 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, remisión",
-   "texto": "Children born SGA with persistent short stature < -2.5 SDS at age 2 years or < -2 SDS at 3 to 4 years of age, should be referred for diagnostic workup."
+   "texto": "Children born SGA with persistent short stature < −2.5 SDS at age 2 years or < −2 SDS at 3 to 4 years of age, should be referred for diagnostic workup."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: cumple el criterio a su edad.",
-  "No: se pierde la ventana de tratamiento.",
-  "No: es demasiado tarde.",
-  "No: la sobrealimentación daña el perfil cardiometabólico."
+  "No: primero se descartan otras causas de talla baja.",
+  "No: −2,5 es el corte de los 2 años; a los 3 o 4 es −2.",
+  "No: la edad ósea predice mal la talla en estos niños."
  ]
 },
 {
@@ -12781,12 +12785,12 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: adulto joven que nació pequeño",
  "difficulty": "residencia",
  "src": "sga_cons23",
- "vignette": "Hombre de 19 años, nacido pequeño para la edad gestacional y tratado con hormona de crecimiento en la niñez, pide el alta. Está asintomático. ¿Qué <span class='hy'>no debe faltar</span> en la salida?",
+ "vignette": "Hombre de 19 años, nacido pequeño para la edad gestacional y tratado con hormona de crecimiento, llegó a su talla final. Está asintomático, con <span class='hy'>peso normal y sin antecedentes familiares</span>. ¿Qué no debe faltar al darle la salida?",
  "options": [
   "Consejería para un estilo de vida saludable",
-  "Continuar la hormona de crecimiento de por vida",
-  "Iniciar metformina como prevención universal",
-  "Dar de alta sin recomendaciones por estar sano"
+  "Perfil lipídico y glucemia anuales de por vida",
+  "Densitometría anual por haber recibido hormona",
+  "Seguir la hormona para conservar la masa magra"
  ],
  "correct": 0,
  "whyCorrect": "Todos los adultos jóvenes nacidos pequeños requieren consejería para adoptar un estilo de vida saludable.",
@@ -12796,14 +12800,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, adulto joven",
    "texto": "All young adults born SGA require counseling to adopt a healthy lifestyle."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, recomendación 28, adulto joven",
+   "texto": "Long-term medical and metabolic follow-up of previously GH-treated young adults born SGA is recommended in those with risk factors for metabolic and/or cardiovascular disease"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es lo que se recomienda a todos.",
-  "No: el tratamiento era para la talla en la infancia.",
-  "No: no hay indicación de fármaco universal.",
-  "No: su riesgo cardiometabólico amerita orientación."
+  "No: el seguimiento metabólico se reserva a quienes tienen riesgo.",
+  "No: el hueso solo se estudia si hay indicación clínica.",
+  "No: se suspende al alcanzar la talla casi adulta."
  ]
 },
 {
@@ -12814,10 +12822,10 @@ MP_CONTENIDO.agregar({
  "src": "sga_cons23",
  "vignette": "El endocrinólogo decide formular <span class='hy'>somatropina</span> por falta de recuperación del crecimiento tras un estudio sin otra causa. ¿En qué rango diario por kilo debe quedar?",
  "options": [
-  "0,005 a 0,010 mg/kg/día",
+  "0,016 a 0,033 mg/kg/día",
   "0,033 a 0,067 mg/kg/día",
-  "0,100 a 0,150 mg/kg/día",
-  "0,200 a 0,300 mg/kg/día"
+  "0,067 a 0,100 mg/kg/día",
+  "0,100 a 0,150 mg/kg/día"
  ],
  "correct": 1,
  "whyCorrect": "Se recomienda hormona de crecimiento a 0,033–0,067 mg/kg/día cuando la talla baja persiste a los 3 o 4 años.",
@@ -12831,10 +12839,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es insuficiente.",
+  "No: queda por debajo del rango recomendado.",
   "Correcta: es el rango del consenso.",
-  "No: duplica o triplica el máximo.",
-  "No: es una dosis tóxica."
+  "No: empieza en el máximo recomendado.",
+  "No: supera el máximo."
  ]
 },
 {
@@ -12843,29 +12851,33 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: ganancia de peso en el lactante",
  "difficulty": "residencia",
  "src": "sga_cons23",
- "vignette": "Lactante nacido pequeño está ganando peso muy rápido y la familia quiere <span class='hy'>seguir forzando las tomas</span> para que se vea grande. ¿Qué se debe aconsejar?",
+ "vignette": "Lactante de 4 meses nacido pequeño, sano, con lactancia materna y <span class='hy'>cruzando hacia arriba las curvas de peso para la talla</span>. La familia quiere sumar fórmula enriquecida. ¿Qué aconsejas?",
  "options": [
-  "Evitar la ganancia excesiva de peso",
-  "Seguir forzando las tomas hasta el año",
-  "Agregar azúcar a las fórmulas",
-  "Suspender la leche materna"
+  "Mantener la lactancia y evitar el exceso de peso",
+  "Sumar fórmula enriquecida hasta que iguale la talla",
+  "Dejar que gane peso rápido, porque arrastra la talla",
+  "Restringir las tomas para que baje de percentil"
  ],
  "correct": 0,
- "whyCorrect": "La ganancia excesiva de peso después de nacer se asocia con un perfil cardiometabólico desfavorable en la adultez.",
+ "whyCorrect": "En el lactante sano no se recomienda suplementar antes de los 6 meses, y la ganancia excesiva de peso se asocia con un perfil cardiometabólico desfavorable en la adultez.",
  "pearl": "PEG: recuperar sin excesos.",
  "trap": "Creer que engordar rápido es siempre bueno.",
  "cita": [
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, peso posnatal",
    "texto": "Excessive postnatal weight gain should be avoided, as this is associated with an unfavorable cardiometabolic health profile in adulthood."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, recomendación 5, peso posnatal",
+   "texto": "It is recommended to avoid additional nutritional supplementation to healthy infants up to the age of 6 months unless the infant suffers from malnutrition."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: protege la salud futura.",
-  "No: aumenta el riesgo metabólico.",
-  "No: agrega riesgo sin beneficio de talla.",
-  "No: no tiene justificación."
+  "No: no se recomienda suplementar a un lactante sano.",
+  "No: la ganancia acelerada aumenta el riesgo metabólico.",
+  "No: tampoco debe permitirse una falla de crecimiento."
  ]
 },
 {
@@ -12874,29 +12886,33 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: pronóstico de talla baja al iniciar la pubertad",
  "difficulty": "avanzada",
  "src": "sga_cons23",
- "vignette": "Adolescente nacida pequeña, en tratamiento con hormona de crecimiento, <span class='hy'>inicia pubertad</span> con una talla adulta prevista muy baja. ¿Qué se puede considerar agregar?",
+ "vignette": "Adolescente nacida pequeña, con buena respuesta a la hormona de crecimiento, inicia pubertad con una talla adulta prevista <span class='hy'>menor de −2,5 desviaciones estándar</span>. ¿Qué se puede considerar?",
  "options": [
-  "Un análogo de GnRH",
-  "Estrógenos en dosis altas",
-  "Testosterona",
-  "Levotiroxina sin hipotiroidismo"
+  "Agregar un análogo de GnRH",
+  "Subir la hormona por encima de 0,067 mg/kg/día",
+  "Suspender la hormona hasta terminar la pubertad",
+  "Agregar IGF-I recombinante al esquema actual"
  ],
  "correct": 0,
  "whyCorrect": "Cuando al inicio de la pubertad se espera una talla adulta baja, se puede considerar sumar un análogo de GnRH a la hormona de crecimiento.",
  "pearl": "Pubertad y mal pronóstico: considerar análogo de GnRH.",
- "trap": "Acelerar la pubertad y cerrar antes los cartílagos.",
+ "trap": "Subir la hormona por encima del máximo en vez de posponer la pubertad.",
  "cita": [
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, análogo de GnRH",
    "texto": "Adding GnRHa treatment could be considered when short adult height is expected at pubertal onset."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, efecto en la talla adulta, análogo de GnRH",
+   "texto": "postponement of puberty with a gonadotropin-releasing hormone analogue (GnRHa) for 2 years results in an average improvement in adult height"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "Correcta: frena la maduración ósea.",
-  "No: aceleran el cierre epifisario.",
-  "No: no está indicada en este caso.",
-  "No: no mejora la talla sin déficit."
+  "Correcta: pospone la pubertad y mejora la talla adulta.",
+  "No: supera el rango recomendado.",
+  "No: suspender tras buena respuesta hace perder talla.",
+  "No: se describe para defectos específicos del eje de IGF-I."
  ]
 },
 {
@@ -13025,6 +13041,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c399",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Infectología pediátrica · Infección osteoarticular aguda: Salmonella en un niño con drepanocitosis",
  "difficulty": "avanzada",
@@ -13442,27 +13459,31 @@ MP_CONTENIDO.agregar({
  "src": "nrdp_ab24",
  "vignette": "Lactante de 5 semanas con ictericia persistente, <span class='hy'>heces pálidas</span> y orina oscura, con bilirrubina directa elevada. ¿Qué enfermedad hay que descartar con urgencia?",
  "options": [
-  "Ictericia por leche materna",
+  "Déficit de alfa-1 antitripsina",
   "Atresia de vías biliares",
-  "Síndrome de Gilbert",
-  "Incompatibilidad ABO tardía"
+  "Síndrome de Alagille",
+  "Hepatitis neonatal idiopática"
  ],
  "correct": 1,
- "whyCorrect": "La atresia biliar es una enfermedad fibroesclerosante progresiva de la vía biliar y causa principal de colestasis neonatal; el diagnóstico temprano mejora la supervivencia.",
+ "whyCorrect": "En la colestasis neonatal persistente la atresia biliar es la causa más frecuente (25 a 40 %). Es una enfermedad fibroesclerosante progresiva de la vía biliar.",
  "pearl": "Colestasis en el lactante: descartar atresia biliar ya.",
- "trap": "Atribuir la ictericia prolongada a la lactancia.",
+ "trap": "Esperar a que la ictericia ceda sola.",
  "cita": [
   {
-   "donde": "Nat Rev Dis Primers, atresia biliar, resumen, definición",
-   "texto": "progressive inflammatory fibrosclerosing disease of the biliary system and a major cause of neonatal cholestasis."
+   "donde": "Nat Rev Dis Primers, atresia biliar, sección Diagnosis",
+   "texto": "persistent neonatal cholestasis should be considered pathological, and BA is the most common cause (25–40%)"
+  },
+  {
+   "donde": "Nat Rev Dis Primers, atresia biliar, sección Diagnosis",
+   "texto": "Prompt diagnostic evaluation is necessary in all infants who remain jaundiced beyond 2 weeks of age if formula-fed or 3 weeks if breastfed"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: cursa con bilirrubina indirecta.",
-  "Correcta: es la urgencia a descartar.",
-  "No: es indirecta y benigna.",
-  "No: es hemólisis, con indirecta."
+  "No: es un diferencial menos frecuente.",
+  "Correcta: es la causa más frecuente y la urgencia.",
+  "No: es un diferencial de causa monogénica.",
+  "No: es un diagnóstico diferencial."
  ]
 },
 {
@@ -13474,9 +13495,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Lactante de 6 semanas en quien se confirma atresia de vías biliares, sin signos de falla hepática avanzada. ¿Cuál es el <span class='hy'>tratamiento quirúrgico inicial</span>?",
  "options": [
   "Portoenterostomía de Kasai",
-  "Trasplante hepático inmediato",
-  "Colecistectomía laparoscópica",
-  "Derivación portosistémica"
+  "Trasplante hepático como primer paso",
+  "Antibióticos y ursodesoxicólico solos",
+  "Diferir cirugía hasta hipertensión portal"
  ],
  "correct": 0,
  "whyCorrect": "La portoenterostomía de Kasai realizada a tiempo restaura el flujo biliar en 50 a 75 % de los pacientes.",
@@ -13484,16 +13505,24 @@ MP_CONTENIDO.agregar({
  "trap": "Ir directo al trasplante.",
  "cita": [
   {
+   "donde": "Nat Rev Dis Primers, atresia biliar, sección Open Kasai portoenterostomy",
+   "texto": "KPE has become the global standard treatment for BA"
+  },
+  {
    "donde": "Nat Rev Dis Primers, atresia biliar, resumen, Kasai",
    "texto": "timely KPE restores bile flow in only 50-75% of patients"
+  },
+  {
+   "donde": "Nat Rev Dis Primers, atresia biliar, sección Liver transplantation",
+   "texto": "Liver transplantation is the treatment for real or expected KPE failures"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "Correcta: es la cirugía inicial.",
-  "No: se reserva para cuando falla.",
-  "No: no resuelve la obstrucción.",
-  "No: es para hipertensión portal."
+  "Correcta: es el tratamiento estándar inicial.",
+  "No: se reserva sobre todo para casos tardíos o fracaso.",
+  "No: son complementos tras el Kasai.",
+  "No: el Kasai debe hacerse a tiempo."
  ]
 },
 {
@@ -13504,10 +13533,10 @@ MP_CONTENIDO.agregar({
  "src": "nrdp_ab24",
  "vignette": "Los padres de un niño operado con portoenterostomía preguntan por el futuro. ¿Qué proporción requiere <span class='hy'>trasplante hepático antes de los 18 años</span>?",
  "options": [
-  "Menos del 10 %",
-  "Entre 20 y 30 %",
-  "Entre 60 y 75 %",
-  "Cerca del 100 %"
+  "20 a 30 %",
+  "35 a 50 %",
+  "60 a 75 %",
+  "85 a 95 %"
  ],
  "correct": 2,
  "whyCorrect": "Aun con Kasai oportuno, muchos desarrollan colangitis, hipertensión portal y fibrosis, y 60 a 75 % requiere trasplante antes de los 18 años.",
@@ -13521,10 +13550,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: subestima mucho el riesgo.",
-  "No: sigue subestimándolo.",
+  "No: subestima el riesgo.",
+  "No: sigue por debajo de lo descrito.",
   "Correcta: es la proporción descrita.",
-  "No: hay quienes conservan su hígado."
+  "No: sobrestima; algunos conservan su hígado."
  ]
 },
 {
@@ -13595,15 +13624,15 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Displasia del desarrollo de la cadera: factores de riesgo",
  "difficulty": "residencia",
  "src": "jno_ddh25",
- "vignette": "Cuatro recién nacidos a término llegan a control. El equipo quiere priorizar la ecografía de cadera. ¿Cuál antecedente <span class='hy'>se asocia con mayor riesgo</span> de displasia?",
+ "vignette": "Cuatro recién nacidos a término llegan a control. El equipo quiere priorizar la ecografía de cadera. ¿Cuál de estos datos se asocia con <span class='hy'>mayor riesgo</span> de displasia?",
  "options": [
-  "Nacimiento por cesárea electiva",
+  "Peso al nacer mayor de 4000 g",
   "Presentación podálica",
-  "Peso bajo al nacer",
-  "Embarazo gemelar"
+  "Sexo femenino",
+  "Nacimiento por cesárea"
  ],
  "correct": 1,
- "whyCorrect": "En el metaanálisis la presentación podálica, el antecedente familiar, el sexo femenino, el oligohidramnios y el peso alto se asociaron con displasia; cesárea, gemelaridad, peso bajo y prematurez no.",
+ "whyCorrect": "En el metaanálisis la presentación podálica tuvo la asociación más alta (OR 4,15). El sexo femenino y el peso alto también se asociaron, con menor fuerza; la cesárea no.",
  "pearl": "Podálica y familiar: los dos factores de mayor peso.",
  "trap": "Creer que la cesárea o el parto múltiple elevan el riesgo.",
  "cita": [
@@ -13612,16 +13641,20 @@ MP_CONTENIDO.agregar({
    "texto": "Breech presentation (OR, 4.15 [95% CI, 2.62-6.57])"
   },
   {
-   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, no asociados",
-   "texto": "Cesarean delivery, primiparity, multiple births, low birth weight, and prematurity were not associated with DDH risk."
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, asociados",
+   "texto": "female sex (OR, 2.50 [95% CI, 1.74-3.59]), high birth weight (OR, 2.00 [95% CI, 1.60-2.49])"
+  },
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, asociados",
+   "texto": "Our study, in addition to the existing literature, supports that cesarean delivery, low birth weight, and multiple births should not be included as risk factors for selective screening programs"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la cesárea no se asoció con el riesgo.",
+  "No: se asoció, pero con menor fuerza.",
   "Correcta: es el factor con mayor asociación.",
-  "No: el peso bajo no se asoció.",
-  "No: el parto múltiple no se asoció."
+  "No: se asoció, pero con menor fuerza.",
+  "No: la cesárea no se asoció con el riesgo."
  ]
 },
 {
@@ -13630,29 +13663,33 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Displasia del desarrollo de la cadera: factor poco tenido en cuenta",
  "difficulty": "dificil",
  "src": "jno_ddh25",
- "vignette": "Una niña sin antecedente familiar y en presentación cefálica nace tras un embarazo complicado. ¿Qué complicación gestacional justificaría considerar <span class='hy'>ecografía de cadera</span> por aumentar el riesgo?",
+ "vignette": "Una recién nacida a término nace en presentación cefálica, sin antecedente familiar. ¿Qué dato de la gestación apoya <span class='hy'>considerar la ecografía de cadera</span>?",
  "options": [
   "Oligohidramnios",
-  "Diabetes gestacional",
-  "Preeclampsia",
-  "Ruptura prematura de membranas"
+  "Embarazo gemelar",
+  "Primiparidad",
+  "Bajo peso al nacer"
  ],
  "correct": 0,
- "whyCorrect": "El oligohidramnios se asoció con displasia verificada por ecografía y puede considerarse criterio de remisión aunque muchos programas no lo incluyan.",
+ "whyCorrect": "El oligohidramnios se asoció con displasia verificada por ecografía y puede considerarse como factor adicional de remisión.",
  "pearl": "Poco líquido, poco espacio: piensa en la cadera.",
  "trap": "Limitarse a podálica y antecedente familiar.",
  "cita": [
   {
    "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, oligohidramnios",
-   "texto": "A risk increase was detected for oligohydramnios, which has not been included in many screening programs and might also be considered as a referral criterion for hip ultrasonography."
+   "texto": "A risk increase was detected for oligohydramnios, which had not been included in many screening programs. This finding may be useful in considering oligohydramnios as an additional risk factor for referral criteria for sonography-verified DDH."
+  },
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, oligohidramnios",
+   "texto": "Cesarian delivery, primiparity (firstborn), low birth weight, multiple births, and prematurity were not found to be associated with a risk of DDH"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "Correcta: asociado y propuesto como criterio.",
-  "No: el estudio no la identificó como factor.",
-  "No: el estudio no la identificó como factor.",
-  "No: no fue un factor señalado."
+  "Correcta: se asoció y se propone como criterio.",
+  "No: no se asoció con el riesgo.",
+  "No: no se asoció con el riesgo.",
+  "No: no se asoció con el riesgo."
  ]
 },
 {
@@ -14633,7 +14670,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
-   "texto": "documented growth acceleration (ie, increasing height percentiles, pubertal growth velocity \\>6 cm/year)"
+   "texto": "documented growth acceleration (ie, increasing height percentiles, pubertal growth velocity >6 cm/year)"
   }
  ],
  "verificado": "2026-12-27",
@@ -14997,10 +15034,10 @@ MP_CONTENIDO.agregar({
  "src": "ernica_nec25",
  "vignette": "Neonato pretérmino en tratamiento médico, estable, cuya radiografía de control muestra <span class='hy'>un asa fija</span> sin otro cambio clínico ni aire libre. ¿Qué haces?",
  "options": [
-  "Reiniciar la alimentación enteral plena",
-  "Operar de urgencia por necrosis segura de esa asa",
-  "Suspender las radiografías de control",
-  "Interpretarlo junto con la evolución, sin operar solo por eso"
+  "Llevar a laparotomía por el asa fija",
+  "Colocar un drenaje peritoneal primario",
+  "Descartar el signo y reanudar la vía enteral",
+  "Valorarla junto con la clínica y otros datos"
  ],
  "correct": 3,
  "whyCorrect": "La guía europea sugiere no tomar el asa fija aislada como indicación quirúrgica, sino valorarla con otros factores.",
@@ -15009,15 +15046,19 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 1",
-   "texto": "The panel suggests not to interpret the presence of a fixed bowel loop as single parameter as an indication for surgery"
+   "texto": "The panel suggests not to interpret the presence of a fixed bowel loop as single parameter as an indication for surgery but to consider the presence of a fixed bowel loop in combination with other factors"
+  },
+  {
+   "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 2",
+   "texto": "The panel suggests to choose either initial laparotomy or initial drainage to treat patients with suspected or confirmed perforation due to NEC"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: aún está en tratamiento activo.",
-  "No: un signo aislado no prueba necrosis.",
-  "No: el control seriado sigue siendo necesario.",
-  "Correcta: se integra con la clínica."
+  "No: sola no es indicación de cirugía.",
+  "No: el drenaje se plantea ante perforación.",
+  "No: sigue siendo un dato a integrar.",
+  "Correcta: se integra con otros factores."
  ]
 },
 {
@@ -15059,10 +15100,10 @@ MP_CONTENIDO.agregar({
  "src": "ernica_nec25",
  "vignette": "Prematuro operado por enterocolitis, con estoma, <span class='hy'>sin signos de enfermedad activa ni de obstrucción</span>. ¿Cuándo reinicias la alimentación enteral?",
  "options": [
-  "Solo después de cerrar el estoma",
-  "A partir de la tercera semana posoperatoria",
-  "Dentro de los 7 días siguientes a la cirugía",
-  "Cuando alcance las 40 semanas corregidas"
+  "Tras el cierre programado del estoma",
+  "Entre los días 10 y 14 posoperatorios",
+  "Dentro de los 7 días tras la cirugía",
+  "Al completar las 40 semanas corregidas"
  ],
  "correct": 2,
  "whyCorrect": "Sin enfermedad activa ni obstrucción se sugiere iniciar la alimentación enteral en los primeros 7 días tras la cirugía, con o sin estoma.",
@@ -15071,13 +15112,13 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 5",
-   "texto": "The panel suggests to start enteral feeding within 7 days after surgery for NEC"
+   "texto": "The panel suggests to start enteral feeding within 7 days after surgery for NEC in patients without active signs of ongoing disease or obstruction, with or without stoma"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: el estoma no impide alimentar.",
-  "No: retrasa sin beneficio demostrado.",
+  "No: se sugiere antes, haya o no estoma.",
+  "No: es posterior al plazo sugerido.",
   "Correcta: es lo sugerido.",
   "No: la edad corregida no es el criterio."
  ]
@@ -15121,10 +15162,10 @@ MP_CONTENIDO.agregar({
  "src": "jcm_hipog26",
  "vignette": "En sala de partos nace un niño sano y sin síntomas. ¿En cuál de estas situaciones está indicado el <span class='hy'>control programado de glucemia</span>?",
  "options": [
-  "Nacido por parto vaginal sin complicaciones",
-  "A término, peso adecuado, madre sana",
+  "Nacido a las 39 semanas por cesárea programada",
+  "A término, peso adecuado, madre hipertensa sin fármacos",
   "Hijo de madre con diabetes gestacional",
-  "Ictericia leve al tercer día de vida"
+  "A término, madre con hipotiroidismo tratado"
  ],
  "correct": 2,
  "whyCorrect": "Las guías coinciden en tamizar de forma dirigida a los neonatos de riesgo: pretérminos, pequeños para la edad gestacional, hijos de madre diabética y enfermos.",
@@ -15138,10 +15179,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la vía del parto no lo indica por sí sola.",
-  "No: no tiene factores de riesgo.",
+  "No: la cesárea no figura entre los grupos de riesgo.",
+  "No: no está entre los grupos de riesgo descritos.",
   "Correcta: es un grupo de riesgo.",
-  "No: la ictericia no es indicación."
+  "No: no está entre los grupos de riesgo descritos."
  ]
 },
 {
@@ -15150,11 +15191,11 @@ MP_CONTENIDO.agregar({
  "topic": "Neonatología · Hipoglucemia neonatal: asintomático con factor de riesgo",
  "difficulty": "residencia",
  "src": "jcm_hipog26",
- "vignette": "Hijo de madre diabética, 2 horas de vida, <span class='hy'>asintomático</span> y con succión adecuada, con glucemia levemente baja. ¿Cuál es la primera medida?",
+ "vignette": "Hijo de madre diabética, 2 horas de vida, <span class='hy'>asintomático y con succión adecuada</span>, con glucemia de 30 mg/dL. ¿Cuál es la primera medida?",
  "options": [
-  "Hidrocortisona intravenosa",
-  "Bolo intravenoso de dextrosa al 50 %",
-  "Glucagón intramuscular",
+  "Bolo y luego infusión de dextrosa al 10 % intravenosa",
+  "Glucagón intramuscular y traslado a UCI neonatal",
+  "Nuevo control en 3 horas, sin intervenir por ahora",
   "Gel oral de dextrosa al 40 % y alimentar"
  ],
  "correct": 3,
@@ -15169,10 +15210,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no es tratamiento inicial.",
-  "No: la solución hipertónica está contraindicada así.",
-  "No: se usa si no hay acceso venoso en casos graves.",
-  "Correcta: es la primera línea."
+  "No: la vía intravenosa se reserva para casos graves o sintomáticos.",
+  "No: el glucagón es para casos graves sin acceso venoso.",
+  "No: hay que intervenir y repetir la medición en 30 a 60 minutos.",
+  "Correcta: es la primera línea en el asintomático."
  ]
 },
 {
@@ -15186,7 +15227,7 @@ MP_CONTENIDO.agregar({
   "Esperar la confirmación del laboratorio",
   "Dar gel oral y repetir en una hora",
   "Iniciar dextrosa intravenosa de inmediato",
-  "Ofrecer pecho y observar"
+  "Poner glucagón intramuscular y reevaluar"
  ],
  "correct": 2,
  "whyCorrect": "La hipoglucemia sintomática se trata de inmediato; los casos graves o sintomáticos requieren glucosa intravenosa y monitorización continua.",
@@ -15201,9 +15242,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: la confirmación no debe retrasar el tratamiento.",
-  "No: la vía oral es insuficiente y riesgosa.",
+  "No: el cuadro grave exige glucosa intravenosa.",
   "Correcta: es una urgencia.",
-  "No: retrasa la corrección de un cuadro grave."
+  "No: se reserva para cuando no hay acceso venoso."
  ]
 },
 {
@@ -15212,12 +15253,12 @@ MP_CONTENIDO.agregar({
  "topic": "Neonatología · Hipoglucemia neonatal: confirmar la lectura del glucómetro",
  "difficulty": "dificil",
  "src": "jcm_hipog26",
- "vignette": "Neonato asintomático con una lectura baja en el glucómetro de cabecera. Antes de tomar decisiones diagnósticas, ¿qué corresponde sin retrasar el manejo?",
+ "vignette": "Neonato asintomático con una <span class='hy'>lectura baja en el glucómetro</span> de cabecera. Antes de tomar decisiones diagnósticas, ¿qué corresponde?",
  "options": [
-  "Pedir hemoglobina glucosilada",
-  "Repetir con el mismo glucómetro y confiar",
-  "Descartarla porque no hay síntomas",
-  "Confirmar con gasómetro o laboratorio"
+  "Promediar dos lecturas capilares del glucómetro",
+  "Esperar el valor del laboratorio antes de tratar",
+  "Darla por falsa porque el neonato no tiene síntomas",
+  "Confirmar con gasómetro o laboratorio sin demorar el manejo"
  ],
  "correct": 3,
  "whyCorrect": "Los glucómetros son poco exactos en valores bajos; se recomienda confirmar con gasómetro o laboratorio cuando sea posible, sin demorar el tratamiento.",
@@ -15231,8 +15272,8 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no sirve en el recién nacido.",
-  "No: el mismo equipo repite el mismo error.",
+  "No: el mismo método conserva la inexactitud.",
+  "No: la confirmación no debe demorar el tratamiento.",
   "No: puede haber hipoglucemia sin síntomas.",
   "Correcta: es lo recomendado."
  ]
@@ -15245,10 +15286,10 @@ MP_CONTENIDO.agregar({
  "src": "jcm_hipog26",
  "vignette": "Neonato de <span class='hy'>cuatro días</span> que sigue presentando hipoglucemias pese a alimentarse y recibir aportes. ¿Cuál es el paso indicado?",
  "options": [
-  "Suspender las glucometrías por ser transitoria",
-  "Alta con fórmula y control en una semana",
-  "Muestra crítica y estudio endocrino-metabólico",
-  "Repetir gel oral sin más estudios"
+  "Subir el aporte y estudiar solo si supera dos semanas",
+  "Iniciar hidrocortisona y estudiar si no responde",
+  "Tomar muestra crítica y estudio endocrino-metabólico",
+  "Sostener gel oral y alimentación más frecuente"
  ],
  "correct": 2,
  "whyCorrect": "La hipoglucemia que persiste más allá de 48 a 72 horas exige tomar la muestra crítica, apuntar a glucemias más altas e iniciar evaluación endocrina y metabólica.",
@@ -15262,10 +15303,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: ya no es transitoria.",
-  "No: hay riesgo de daño neurológico.",
+  "No: pasadas 48 a 72 horas ya obliga a estudiar.",
+  "No: primero se toma la muestra crítica y se busca la causa.",
   "Correcta: obliga a estudiar la causa.",
-  "No: solo tapa el problema."
+  "No: es manejo de la etapa transicional, ya superada."
  ]
 },
 {
@@ -15274,18 +15315,22 @@ MP_CONTENIDO.agregar({
  "topic": "Neonatología · Hipoglucemia neonatal: causa a sospechar",
  "difficulty": "avanzada",
  "src": "jcm_hipog26",
- "vignette": "Lactante de una semana con hipoglucemias recurrentes que exigen <span class='hy'>aportes altos de glucosa</span>, sin sepsis. ¿Qué causa debes buscar?",
+ "vignette": "Lactante de una semana con <span class='hy'>hipoglucemias recurrentes</span>, pasada la etapa de transición. ¿Qué causas debes estudiar?",
  "options": [
-  "Reflujo gastroesofágico",
-  "Diabetes neonatal",
-  "Ictericia por leche materna",
-  "Hiperinsulinismo congénito"
+  "Ingesta insuficiente o estrés por frío",
+  "Efecto de la diabetes materna o del bajo peso",
+  "Policitemia o betabloqueadores maternos",
+  "Hiperinsulinismo o errores del metabolismo"
  ],
  "correct": 3,
- "whyCorrect": "Ante hipoglucemia persistente, el retraso puede posponer el diagnóstico de hiperinsulinismo congénito o de errores innatos del metabolismo.",
- "pearl": "Persistente y con altos aportes: hiperinsulinismo.",
- "trap": "Atribuirlo a mala técnica de alimentación.",
+ "whyCorrect": "La hipoglucemia que persiste más allá de la transición exige estudio endocrino y metabólico; demorarlo puede retrasar el diagnóstico de hiperinsulinismo congénito o de errores innatos del metabolismo.",
+ "pearl": "Persistente: estudiar hiperinsulinismo y errores innatos.",
+ "trap": "Seguir atribuyéndola a factores de riesgo de la transición.",
  "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: etiología",
+   "texto": "Persistent or recurrent hypoglycemia beyond the transitional period warrants timely etiologic evaluation, including endocrine and metabolic assessment"
+  },
   {
    "donde": "Rusu C, et al. J Clin Med 2026: etiología",
    "texto": "conditions such as congenital hyperinsulinism or inborn errors of metabolism"
@@ -15293,10 +15338,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no explica los altos requerimientos.",
-  "No: cursa con hiperglucemia.",
-  "No: no produce hipoglucemia sostenida.",
-  "Correcta: es la causa a descartar."
+  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
+  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
+  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
+  "Correcta: son las causas a descartar."
  ]
 },
 {
@@ -15553,12 +15598,12 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Hiperplasia suprarrenal congénita: genitales ambiguos en 46,XX",
  "difficulty": "basica",
  "src": "jcem_hsc25",
- "vignette": "Recién nacido con <span class='hy'>clítoromegalia y fusión labial posterior</span>, sin gónadas palpables, cariotipo 46,XX. ¿Cuál es la causa más frecuente?",
+ "vignette": "Recién nacido con <span class='hy'>clitoromegalia y fusión labial posterior</span>, sin gónadas palpables, cariotipo 46,XX. ¿Cuál es la causa más frecuente?",
  "options": [
-  "Deficiencia de 5-alfa reductasa",
-  "Insensibilidad completa a los andrógenos",
+  "Deficiencia de 11β-hidroxilasa",
+  "Deficiencia de 3β-hidroxiesteroide deshidrogenasa",
   "Deficiencia de 21-hidroxilasa",
-  "Síndrome de Turner con mosaico"
+  "Deficiencia de aromatasa"
  ],
  "correct": 2,
  "whyCorrect": "La deficiencia de 21-hidroxilasa es la causa más común de ambigüedad genital en neonatos 46,XX.",
@@ -15572,10 +15617,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: afecta a individuos 46,XY.",
-  "No: afecta a individuos 46,XY.",
-  "Correcta: es la más frecuente.",
-  "No: no viriliza de esta forma."
+  "No: es menos frecuente que la de 21-hidroxilasa.",
+  "No: es menos frecuente que la de 21-hidroxilasa.",
+  "Correcta: es la causa más común en 46,XX.",
+  "No: es menos frecuente que la de 21-hidroxilasa."
  ]
 },
 {
@@ -15586,15 +15631,15 @@ MP_CONTENIDO.agregar({
  "src": "jcem_hsc25",
  "vignette": "Lactante varón de <span class='hy'>12 días</span>, genitales de aspecto normal, con vómito, diarrea, hipotensión, sodio bajo y potasio alto. ¿Qué sospechas?",
  "options": [
-  "Alergia a la proteína de leche de vaca",
+  "Sepsis neonatal de inicio tardío",
   "Estenosis hipertrófica del píloro",
   "Gastroenteritis viral con deshidratación grave e hipovolemia",
   "Crisis suprarrenal por hiperplasia congénita"
  ],
  "correct": 3,
- "whyCorrect": "El varón no muestra cambios genitales y puede pasar inadvertido; la crisis aparece entre los 7 y 20 días con hiponatremia e hiperkalemia.",
+ "whyCorrect": "El varón no muestra cambios evidentes en los genitales y puede pasar inadvertido; la crisis aparece entre los 7 y 20 días con hiponatremia e hiperkalemia.",
  "pearl": "Varón con choque y potasio alto a las 2 semanas: suprarrenal.",
- "trap": "Confundirlo con píloro, que cursa con potasio bajo y alcalosis.",
+ "trap": "Descartar una causa suprarrenal porque los genitales del varón son normales.",
  "cita": [
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: crisis",
@@ -15607,9 +15652,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no causa choque con esos electrolitos.",
-  "No: produce alcalosis con potasio bajo o normal.",
-  "No: no explica la hiperkalemia marcada.",
+  "No: la hiponatremia con potasio alto a esta edad orienta a la glándula suprarrenal.",
+  "No: no explica la hiperkalemia ni el choque.",
+  "No: no explica por sí sola la hiperkalemia.",
   "Correcta: explica edad, choque y electrolitos."
  ]
 },
@@ -15638,10 +15683,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es inestable y no se usa.",
-  "No: no se usa para tamizar.",
+  "No: no es el marcador de la primera etapa.",
+  "No: no es el marcador de la primera etapa.",
   "Correcta: es el marcador de tamizaje.",
-  "No: sirve para vigilar el mineralocorticoide."
+  "No: se usa en el seguimiento del mineralocorticoide."
  ]
 },
 {
@@ -15664,14 +15709,18 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tratamiento",
-   "texto": "recommend hydrocortisone in doses of 10 to 15 mg/m^2^/day divided 3 times per day for growing individuals"
+   "texto": "The 2018 Endocrine Society guidelines recommend hydrocortisone in doses of 10 to 15 mg/m2/day divided 3 times per day for growing individuals"
+  },
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: presentaciones",
+   "texto": "recommend against the use of oral hydrocortisone suspensions due to uneven drug distribution in the liquid form, or long-acting glucocorticoids because of adverse impacts on growth"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la distribución del fármaco es irregular.",
+  "No: la distribución del fármaco en el líquido es irregular.",
   "No: su acción larga afecta el crecimiento.",
-  "No: no es la elección en el niño pequeño.",
+  "No: lo recomendado es hidrocortisona en tres tomas.",
   "Correcta: es el esquema recomendado."
  ]
 },
@@ -15683,10 +15732,10 @@ MP_CONTENIDO.agregar({
  "src": "jcem_hsc25",
  "vignette": "Lactante con forma clásica <span class='hy'>virilizante simple</span>, sin pérdida de sal evidente. Además del glucocorticoide, ¿qué indicas?",
  "options": [
-  "Restricción de sodio en la dieta",
-  "Ningún mineralocorticoide ni sal",
+  "Fludrocortisona solo si aparece hiponatremia",
+  "Ningún mineralocorticoide ni sal adicional",
   "Fludrocortisona y sodio suficiente",
-  "Espironolactona en dosis baja"
+  "Sodio en la dieta, sin fludrocortisona"
  ],
  "correct": 2,
  "whyCorrect": "Todos los lactantes con la forma clásica, perdedora de sal o virilizante simple, deben recibir fludrocortisona y sodio suficiente.",
@@ -15700,10 +15749,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: agrava la pérdida de sodio.",
-  "No: deja sin tratar el déficit subclínico.",
-  "Correcta: hay déficit subclínico de aldosterona.",
-  "No: antagoniza la aldosterona."
+  "No: el déficit de aldosterona puede ser subclínico y se trata desde ya.",
+  "No: deja sin tratar ese déficit.",
+  "Correcta: hay déficit subclínico de aldosterona en todas las formas.",
+  "No: el sodio solo no reemplaza al mineralocorticoide."
  ]
 },
 {
@@ -15712,21 +15761,21 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Hiperplasia suprarrenal congénita: cuándo dar dosis de estrés",
  "difficulty": "residencia",
  "src": "jcem_hsc25",
- "vignette": "Niño de 6 años con hiperplasia clásica en tratamiento. ¿En cuál situación debe recibir <span class='hy'>dosis de estrés</span> de glucocorticoide?",
+ "vignette": "Niño de 6 años con hiperplasia suprarrenal congénita clásica en tratamiento. ¿En cuál de estas situaciones debe recibir <span class='hy'>dosis de estrés</span> de glucocorticoide?",
  "options": [
-  "Primer día de vacaciones",
-  "Examen final en el colegio",
-  "Discusión familiar muy intensa",
-  "Fiebre por una infección aguda"
+  "Examen escolar que le genera mucha ansiedad",
+  "Resfriado común que cursa sin fiebre",
+  "Duelo familiar con insomnio de varios días",
+  "Anestesia para una resonancia magnética"
  ],
  "correct": 3,
- "whyCorrect": "Requieren dosis de estrés la enfermedad febril, la gastroenteritis con deshidratación, la cirugía y el trauma mayor; no el estrés emocional.",
- "pearl": "Estrés físico sí; emocional no.",
- "trap": "Aumentar la dosis ante cualquier situación de tensión.",
+ "whyCorrect": "Requieren dosis de estrés la enfermedad febril, la gastroenteritis con deshidratación, la cirugía con anestesia general, la anestesia por otras razones y el trauma mayor; no el estrés emocional.",
+ "pearl": "La anestesia, aun sin cirugía, pide dosis de estrés.",
+ "trap": "Creer que un procedimiento sin cirugía no necesita dosis adicional.",
  "cita": [
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
-   "texto": "require stress-dose glucocorticoids with any febrile illness, gastroenteritis with dehydration, surgery with general anesthesia"
+   "texto": "require stress-dose glucocorticoids with any febrile illness, gastroenteritis with dehydration, surgery with general anesthesia, anesthesia for other reasons, or major trauma"
   },
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
@@ -15735,10 +15784,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no hay ningún estresor físico.",
   "No: el estrés emocional no lo amerita.",
+  "No: sin fiebre no está entre las indicaciones.",
   "No: el estrés emocional no lo amerita.",
-  "Correcta: es estrés físico."
+  "Correcta: la anestesia por cualquier razón la requiere."
  ]
 },
 {
@@ -16690,15 +16739,15 @@ MP_CONTENIDO.agregar({
  "topic": "Gastroenterología pediátrica · Enfermedad inflamatoria intestinal: niveles de anti-TNF",
  "difficulty": "dificil",
  "src": "naspg_tdm25",
- "vignette": "Escolar con enfermedad inflamatoria intestinal en mantenimiento con anti-TNF presenta <span class='hy'>reaparición de síntomas</span>. Se quiere optimizar la dosis. ¿Qué muestra conviene pedir?",
+ "vignette": "Escolar con enfermedad inflamatoria intestinal en mantenimiento con infliximab intravenoso presenta <span class='hy'>reaparición de síntomas</span>. Se quiere optimizar la dosis. ¿Qué muestra conviene pedir?",
  "options": [
-  "Nivel sérico del fármaco al terminar la infusión",
-  "Nivel sérico del fármaco justo antes de la dosis",
-  "Nivel en heces una semana después de aplicarlo",
-  "Dosis de TNF en suero a mitad del intervalo"
+  "Nivel del fármaco al terminar la infusión",
+  "Nivel sérico justo antes de la dosis",
+  "Nivel del fármaco una semana tras la dosis",
+  "Solo anticuerpos antifármaco, sin el nivel"
  ],
  "correct": 1,
- "whyCorrect": "El monitoreo terapéutico mide la concentración del fármaco en suero, habitualmente en el valle previo a la dosis, para ajustar y prevenir el fracaso farmacocinético; los niños pueden depurarlo rápido.",
+ "whyCorrect": "El monitoreo terapéutico mide la concentración del fármaco en suero, habitualmente en el valle previo a la dosis, para ajustar y prevenir el fracaso farmacocinético; los niños pequeños pueden depurarlo rápido.",
  "pearl": "Niveles de biológico: en el valle, antes de la siguiente dosis.",
  "trap": "Tomar la muestra tras la infusión, cuando el nivel es máximo.",
  "cita": [
@@ -16709,14 +16758,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "NASPGHAN, niveles de biológicos (2025), resumen",
    "texto": "Young children may have rapid drug clearance"
+  },
+  {
+   "donde": "NASPGHAN, niveles de biológicos (2025), sección What is TDM?",
+   "texto": "TDM can also be performed with or without concomitant measurement of antidrug antibody (ADA) levels."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: el pico no sirve para ajustar el mantenimiento.",
+  "No: al final de la infusión la concentración no es el valle.",
   "Correcta: el valle es la referencia habitual.",
-  "No: no es la muestra que se usa para dosificar.",
-  "No: se mide el medicamento, no la citocina."
+  "No: una semana después es un punto intermedio, no el valle.",
+  "No: se mide la concentración del fármaco."
  ]
 },
 {

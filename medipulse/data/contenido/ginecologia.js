@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": 4,
@@ -2991,7 +2991,7 @@ MP_CONTENIDO.agregar({
    "texto": "If an OGTT cannot be performed, fasting plasma glucose and/or glycated haemoglobin (HbA1c) could be considered, noting significantly reduced accuracy."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
@@ -3026,7 +3026,7 @@ MP_CONTENIDO.agregar({
    "texto": "Metformin could be used over COCP for metabolic indications in PCOS."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: se prefiere para indicaciones metabólicas.",
   "No: el antiandrógeno se reserva para la respuesta insuficiente y exige anticoncepción eficaz.",
@@ -3061,7 +3061,7 @@ MP_CONTENIDO.agregar({
    "texto": "The use of letrozole is still off-label in many countries."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: es una alternativa; la primera línea es el letrozol.",
   "No: puede usarse, pero hay inductores más eficaces.",
@@ -3096,7 +3096,7 @@ MP_CONTENIDO.agregar({
    "texto": "the risks of incomplete development of external genital structures of male foetuses (undervirilization) when anti-androgens are used"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: quedaría expuesta al antiandrógeno sin anticoncepción eficaz.",
   "No: para el hirsutismo se prefiere el anticonceptivo sobre la metformina.",
@@ -3127,7 +3127,7 @@ MP_CONTENIDO.agregar({
    "texto": "Women with PCOS should be informed about the increased risk of endometrial hyperplasia and endometrial cancer, acknowledging that the overall chance of developing endometrial cancer is low; therefore, routine screening is not recommended."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: no se recomienda tamizaje de rutina.",
   "No: la biopsia se considera si se detecta un endometrio engrosado en exceso.",
@@ -12481,9 +12481,9 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 30 semanas con asma conocida refiere más disnea. El <span class='hy'>flujo espiratorio pico cayó 25%</span> respecto a su mejor valor. ¿Cómo lo interpretas?",
  "options": [
-  "Hallazgo sin valor hasta después del parto",
-  "Cambio fisiológico esperado por elevación del diafragma",
-  "Efecto hormonal normal del tercer trimestre",
+  "El aumento de la ventilación minuto explica la caída",
+  "Cambio fisiológico por la elevación del diafragma",
+  "Efecto de la gestación sobre la capacidad vital forzada",
   "Deterioro del asma, porque el embarazo no altera esa medida"
  ],
  "correct": 3,
@@ -12493,15 +12493,15 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: fisiología",
-   "texto": "peak expiratory flow rate (PEFR) are unaffected by pregnancy"
+   "texto": "Notably, forced expiratory volume in 1 second, forced vital capacity and peak expiratory flow rate (PEFR) are unaffected by pregnancy."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es útil durante toda la gestación.",
-  "No: el diafragma elevado no reduce el flujo pico.",
-  "No: las hormonas no explican esa caída.",
-  "Correcta: la medida es fiable en la gestante."
+  "No: la ventilación minuto aumenta, pero el flujo pico no cambia.",
+  "No: el diafragma elevado reduce el volumen corriente, no el flujo pico.",
+  "No: la capacidad vital forzada tampoco cambia en la gestación.",
+  "Correcta: el VEF1 y el flujo pico no se alteran por el embarazo."
  ]
 },
 {
@@ -12512,10 +12512,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 28 semanas en crisis asmática. Gases: pH 7,38, <span class='hy'>PaCO2 41 mmHg</span>. ¿Qué significa este resultado?",
  "options": [
-  "Indica alcalosis respiratoria propia de la gestación",
-  "Es tranquilizador: la ventilación materna está dentro de los límites normales",
+  "Indica la alcalosis respiratoria propia de la gestación",
+  "Es tranquilizador: la ventilación está en límites normales",
   "Es un valor preocupante: en el embarazo se espera hipocapnia leve",
-  "Refleja compensación metabólica crónica esperable"
+  "Es una acidosis respiratoria que ya indica intubar"
  ],
  "correct": 2,
  "whyCorrect": "La gestante normalmente tiene hipocapnia leve, así que una PaCO2 normal o alta durante la crisis es significativa.",
@@ -12524,15 +12524,15 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: gases",
-   "texto": "mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO_2_) would be significant"
+   "texto": "note that mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO2) would be significant."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: la PaCO2 no está baja.",
-  "No: el rango normal no aplica aquí.",
-  "Correcta: sugiere fatiga y retención.",
-  "No: no hay datos de compensación."
+  "No: el rango normal no aplica en la gestante en crisis.",
+  "Correcta: la gestante debería tener hipocapnia leve.",
+  "No: con pH 7,38 no hay acidosis establecida."
  ]
 },
 {
@@ -12544,14 +12544,14 @@ MP_CONTENIDO.agregar({
  "vignette": "En una gestante con exacerbación de asma que recibe oxígeno, ¿qué <span class='hy'>rango de saturación</span> se busca mantener?",
  "options": [
   "88% a 92%",
-  "90% a 92%",
+  "92% a 95%",
   "94% a 98%",
-  "99% a 100%"
+  "98% a 100%"
  ],
  "correct": 2,
  "whyCorrect": "Se administra oxígeno para mantener saturaciones de 94 a 98% y evitar la hipoxia materna y fetal.",
  "pearl": "Meta de oxígeno en la gestante asmática: 94-98%.",
- "trap": "Aplicar la meta de la EPOC retenedora.",
+ "trap": "Usar en la gestante un rango de saturación más bajo que el indicado.",
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: oxígeno",
@@ -12560,10 +12560,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es la meta de la EPOC con retención.",
-  "No: es baja para el feto.",
-  "Correcta: es el rango recomendado.",
-  "No: no se requiere hiperoxia."
+  "No: queda por debajo del rango indicado en la gestante.",
+  "No: el límite inferior es 94%.",
+  "Correcta: es el rango recomendado en la exacerbación.",
+  "No: el rango indicado llega hasta 98%."
  ]
 },
 {
@@ -12572,11 +12572,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Asma en el embarazo: corticoide oral en la crisis",
  "difficulty": "basica",
  "src": "clinmed_asma25",
- "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que amerita corticoide sistémico</span>. Teme malformaciones. ¿Qué conducta tomas?",
+ "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que no mejora con salbutamol inhalado</span>. Teme malformaciones. ¿Qué conducta tomas?",
  "options": [
   "Manejar la crisis solo con broncodilatador inhalado",
   "Diferir el corticoide hasta terminar el primer trimestre",
-  "Reemplazarlo por un antileucotrieno oral como tratamiento de rescate",
+  "Usar un antileucotrieno oral como tratamiento de rescate",
   "Indicar prednisolona, porque el beneficio supera el riesgo posible"
  ],
  "correct": 3,
@@ -12595,10 +12595,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es insuficiente en una crisis moderada o grave.",
-  "No: retrasa un tratamiento necesario.",
-  "No: no sirve como rescate en la crisis.",
-  "Correcta: tratar pronto protege a ambos."
+  "No: si no basta, hace falta el corticoide oral.",
+  "No: si se necesita, no debe diferirse.",
+  "No: el rescate en la crisis es el corticoide oral.",
+  "Correcta: el beneficio supera el riesgo posible."
  ]
 },
 {
@@ -12612,7 +12612,7 @@ MP_CONTENIDO.agregar({
   "Dexametasona 6 mg cada 12 horas",
   "Hidrocortisona 50 mg cada 6 horas",
   "Ningún esteroide adicional al oral",
-  "Metilprednisolona 1 g en dosis única"
+  "Hidrocortisona 25 mg cada 12 horas"
  ],
  "correct": 1,
  "whyCorrect": "Con 5 mg o más de prednisolona durante las 3 semanas previas, se indica hidrocortisona 50 mg cuatro veces al día en el parto.",
@@ -12626,10 +12626,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: ese esquema es de maduración pulmonar.",
-  "Correcta: previene la insuficiencia suprarrenal.",
-  "No: el eje puede estar suprimido.",
-  "No: dosis de pulso sin indicación."
+  "No: ese no es el esquema indicado para el parto.",
+  "Correcta: es la pauta si tomó 5 mg o más las 3 semanas previas.",
+  "No: con 10 mg por 6 semanas requiere dosis adicional.",
+  "No: dosis y frecuencia menores que las indicadas."
  ]
 },
 {
@@ -12675,10 +12675,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 39 semanas con <span class='hy'>asma bien controlada</span> y presentación cefálica pregunta si necesita cesárea por su enfermedad. ¿Qué le respondes?",
  "options": [
-  "Conviene cesárea electiva para evitar la crisis",
+  "Conviene cesárea electiva para evitar una crisis en el parto",
   "La vía del parto se decide solo por razones obstétricas",
-  "El parto vaginal exige suspender los inhaladores",
-  "La cesárea es preferible si ha usado corticoide inhalado"
+  "Debe ser cesárea si requirió corticoide oral en la gestación",
+  "Parto vaginal, pero sin analgesia epidural"
  ],
  "correct": 1,
  "whyCorrect": "La decisión de cesárea debe basarse solo en consideraciones obstétricas; las crisis durante el parto son poco frecuentes.",
@@ -12688,14 +12688,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
    "texto": "the decision for a CS should be based on obstetric considerations only"
+  },
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: analgesia",
+   "texto": "an epidural is recommended for this as it reduces minute ventilation and oxygen consumption"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la cirugía no previene la crisis.",
-  "Correcta: el asma no la indica.",
-  "No: los inhaladores se continúan.",
-  "No: el corticoide inhalado no cambia la vía."
+  "No: las crisis en el parto son poco frecuentes.",
+  "Correcta: el asma por sí sola no indica cesárea.",
+  "No: el corticoide previo se maneja con hidrocortisona en el parto.",
+  "No: se recomienda la epidural para el dolor."
  ]
 },
 {

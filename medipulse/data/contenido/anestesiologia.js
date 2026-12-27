@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Anestesiología",
   "prefijo": "anes",
   "paquete": "anestesiologia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": "cir-c71",
@@ -1460,12 +1460,12 @@ MP_CONTENIDO.agregar({
  "topic": "Anestesia · Delirium posoperatorio: prevención",
  "difficulty": "dificil",
  "src": "esaic_delirium24",
- "vignette": "Mujer de 82 años con deterioro cognitivo leve, programada para cirugía de cadera. <span class='hy'>Quieres reducir el riesgo de delirium</span>. ¿Qué medida tiene la recomendación más fuerte?",
+ "vignette": "Mujer de <span class='hy'>82 años con deterioro cognitivo leve</span>, programada para cirugía de cadera. Quieres reducir el riesgo de delirium. ¿Qué intervención preventiva tiene recomendación fuerte?",
  "options": [
-  "Haloperidol profiláctico nocturno",
-  "Lorazepam en dosis baja",
+  "Haloperidol profiláctico en dosis baja",
+  "Anestesia regional en lugar de general",
   "Medidas no farmacológicas combinadas",
-  "Quetiapina desde el ingreso"
+  "Melatonina nocturna desde el ingreso"
  ],
  "correct": 2,
  "whyCorrect": "La guía recomienda con fuerza una intervención no farmacológica de varios componentes en pacientes con riesgo.",
@@ -1474,15 +1474,19 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
-   "texto": "the implementation of a non-pharmacological multicomponent intervention in patients at risk of POD"
+   "texto": "Bei allen Patienten, bei denen ein Delirrisiko besteht, sollte eine nichtpharmakologische Multikomponentenintervention durchgeführt werden (Empfehlung 4.3, moderate Evidenz, starke Empfehlung)."
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
+   "texto": "weder eine medikamentöse Prophylaxe eines POD empfohlen (Empfehlung 3.1, niedrige Evidenz, schwache Empfehlung) noch ein bestimmtes Anästhesie- oder Operationsverfahren"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
-  "No: se menciona como tratamiento cuando fallan otras medidas.",
-  "No: las benzodiacepinas no se recomiendan.",
+  "No: no se recomienda profilaxis con fármacos.",
+  "No: no se prefiere una técnica anestésica para esto.",
   "Correcta: es una de las recomendaciones fuertes.",
-  "No: no es la medida recomendada para prevenir."
+  "No: no se recomienda profilaxis con fármacos."
  ]
 },
 {
@@ -1491,29 +1495,37 @@ MP_CONTENIDO.agregar({
  "topic": "Anestesia · Delirium posoperatorio: agitación que persiste",
  "difficulty": "avanzada",
  "src": "esaic_delirium24",
- "vignette": "Hombre de 79 años, segundo día tras colectomía, con delirium agitado. Ya trataron dolor, retención e hipoxemia, y <span class='hy'>las medidas no farmacológicas fallaron</span>. QTc de 410 ms, sin parkinsonismo ni consumo de alcohol. ¿Qué fármaco das?",
+ "vignette": "Hombre de 79 años, segundo día tras colectomía, con delirium agitado. Ya trataron dolor, retención e hipoxemia, y <span class='hy'>las medidas no farmacológicas fallaron</span>. No tiene Parkinson ni demencia por cuerpos de Lewy, ni consumo de alcohol. ¿Qué fármaco das?",
  "options": [
   "Lorazepam",
   "Midazolam",
-  "Difenhidramina",
+  "Dexmedetomidina",
   "Haloperidol"
  ],
  "correct": 3,
- "whyCorrect": "Si las medidas no farmacológicas fallan, la guía indica haloperidol y desaconseja las benzodiacepinas.",
- "pearl": "Antes de darlo se revisa el QTc y se descarta parkinsonismo.",
+ "whyCorrect": "Si las medidas no farmacológicas fallan, se sugiere haloperidol en dosis baja y por poco tiempo, y se desaconsejan las benzodiacepinas.",
+ "pearl": "En bolos de 0,125 a 0,25 mg, sin pasar de 3 mg al día; cautela en Parkinson y cuerpos de Lewy.",
  "trap": "Sedar con una benzodiacepina a un anciano con delirium.",
  "cita": [
   {
    "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
-   "texto": "If non-pharmacological measures fail, POD should be treated with haloperidol. In contrast, the use of benzodiazepines is not recommended."
+   "texto": "Haloperidol sollte niedrig dosiert, kurzfristig und symptomorientiert verabreicht werden, wenn nichtpharmakologische Maßnahmen versagen"
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
+   "texto": "Daher wird der Einsatz von Benzodiazepinen zur Behandlung des POD explizit nicht empfohlen"
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
+   "texto": "Zum therapeutischen Gebrauch von Dexmedetomidin beim Auftreten eines POD konnte insbesondere bei nichtherzchirurgischen Patienten aufgrund unzureichender Evidenz keine Empfehlung ausgesprochen werden."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: es una benzodiacepina, no recomendada.",
   "No: es una benzodiacepina, no recomendada.",
-  "No: su efecto anticolinérgico puede empeorar el cuadro.",
-  "Correcta: es el fármaco indicado en este punto."
+  "No: fuera de cirugía cardíaca no hay recomendación.",
+  "Correcta: en dosis baja y por poco tiempo."
  ]
 },
 {
@@ -1522,11 +1534,11 @@ MP_CONTENIDO.agregar({
  "topic": "Anestesia · Delirium posoperatorio: antecedente de mayor riesgo",
  "difficulty": "dificil",
  "src": "md_delirium26",
- "vignette": "Mujer de 84 años con fractura de cadera, hipertensión y diabetes. Tuvo <span class='hy'>delirium en una hospitalización anterior</span>. ¿Qué dato de su historia se asocia con más fuerza a un nuevo episodio?",
+ "vignette": "Mujer de 84 años con <span class='hy'>fractura de cadera</span>, demencia, hipertensión y diabetes. Tuvo delirium en una hospitalización anterior. ¿Qué dato se asocia con más fuerza a un nuevo episodio?",
  "options": [
-  "La diabetes",
+  "La demencia",
   "La edad mayor de 80 años",
-  "La hipertensión",
+  "La diabetes",
   "El delirium previo"
  ],
  "correct": 3,
@@ -1537,14 +1549,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
    "texto": "prior history of delirium (OR = 6.44, 95% CI [2.95-14.06])"
+  },
+  {
+   "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
+   "texto": "dementia (OR = 3.42, 95% CI [2.32-5.05]); diabetes (OR = 1.66, 95% CI [1.05-2.62])"
+  },
+  {
+   "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
+   "texto": "age > 80 (odds ratios [OR] = 1.14, 95% CI [1.08-1.21])"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
-  "No: su asociación es menor, de 1,66.",
-  "No: su asociación es menor, de 1,14.",
-  "No: su asociación es menor, de 1,57.",
-  "Correcta: es la asociación más alta del grupo."
+  "No: se asocia, pero con menor fuerza (OR 3,42).",
+  "No: su asociación es menor (OR 1,14).",
+  "No: su asociación es menor (OR 1,66).",
+  "Correcta: es la asociación más alta (OR 6,44)."
  ]
 },
 {

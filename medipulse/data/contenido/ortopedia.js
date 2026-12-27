@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": "ort-c01",
@@ -2569,9 +2569,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre con luxación cerrada de rodilla reducida, índice tobillo-brazo normal y piel sana. En la férula la rodilla <span class='hy'>vuelve a subluxarse</span>. ¿Cómo la estabilizas?",
  "options": [
   "Fijador externo transarticular",
-  "Yeso inguinopédico cerrado",
-  "Reconstrucción ligamentaria en urgencia",
-  "Ortesis articulada con apoyo libre"
+  "Yeso inguinopédico cerrado bien moldeado",
+  "Reconstrucción de ambos cruzados en la primera semana",
+  "Nueva férula y reconstrucción en 3 a 6 semanas"
  ],
  "correct": 0,
  "whyCorrect": "La fijación externa que cruza la rodilla está indicada ante lesión vascular, luxación abierta o con fractura, compromiso de tejidos blandos o inestabilidad persistente.",
@@ -2586,9 +2586,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: mantiene la reducción.",
-  "No: no garantiza la reducción y oculta la pierna.",
-  "No: la reconstrucción suele diferirse.",
-  "No: permite una nueva subluxación."
+  "No: la indicación ante inestabilidad persistente es el fijador externo.",
+  "No: la reconstrucción se hace por etapas, tras estabilizar.",
+  "No: la férula ya no la mantiene reducida."
  ]
 },
 {
@@ -2600,9 +2600,9 @@ MP_CONTENIDO.agregar({
  "vignette": "A un paciente que se recuperará de una reconstrucción por lesión multiligamentaria de rodilla le explicas los riesgos. ¿Cuál es la <span class='hy'>complicación más frecuente</span>?",
  "options": [
   "Artrofibrosis",
+  "Falla del injerto",
   "Infección profunda",
-  "Trombosis venosa",
-  "Osteonecrosis femoral"
+  "Lesión del nervio peroneo"
  ],
  "correct": 0,
  "whyCorrect": "La artrofibrosis, alrededor del 10 %, es la complicación más común.",
@@ -2617,9 +2617,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es la más común.",
-  "No: ocurre con menor frecuencia.",
-  "No: no es la más frecuente descrita.",
-  "No: no es la complicación típica."
+  "No: ocurre con menos frecuencia que la rigidez.",
+  "No: su frecuencia es baja, cerca del 1 al 2 %.",
+  "No: suele producirse por tracción en el trauma inicial."
  ]
 },
 {
@@ -2630,10 +2630,10 @@ MP_CONTENIDO.agregar({
  "src": "efort_mlk26",
  "vignette": "Un paciente pregunta si conviene reconstruir los ligamentos <span class='hy'>cuanto antes</span> tras su luxación de rodilla. ¿Qué le respondes sobre operar temprano frente a diferido?",
  "options": [
-  "No es claramente superior y da más rigidez",
-  "Es superior en función y evita la rigidez",
-  "Reduce la lesión del nervio peroneo",
-  "Es superior solo por evitar la artrosis"
+  "No mejora claramente la función y da más rigidez",
+  "Mejora claramente la función a costa de más rigidez",
+  "Mejora la función y reduce la rigidez",
+  "Diferirla empeora claramente la función a largo plazo"
  ],
  "correct": 0,
  "whyCorrect": "La evidencia actual no muestra superioridad clara de la reconstrucción temprana sobre la diferida, y la cirugía temprana aumenta el riesgo de rigidez; suele hacerse entre 3 y 6 semanas.",
@@ -2647,14 +2647,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión EFORT de rodilla multiligamentaria (2026), plazo",
    "texto": "with reconstruction commonly performed later at 3-6 weeks"
+  },
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), rigidez",
+   "texto": "early surgical intervention (<3 weeks) has been associated with more than double the odds of postoperative stiffness compared with delayed surgery (≥3 weeks; OR 2.18)"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es lo que muestra la evidencia.",
-  "No: la rigidez aumenta al operar temprano.",
-  "No: no se ha demostrado ese efecto.",
-  "No: no se ha demostrado esa superioridad."
+  "No: no se ha demostrado superioridad funcional clara.",
+  "No: la cirugía temprana aumenta la rigidez (OR 2,18).",
+  "No: los resultados funcionales son comparables."
  ]
 },
 {
@@ -2665,10 +2669,10 @@ MP_CONTENIDO.agregar({
  "src": "efort_mlk26",
  "vignette": "Paciente con luxación de rodilla y lesión de <span class='hy'>alto grado de la esquina posterolateral</span>. Al planear la cirugía diferida, ¿qué técnica prefieres para esa estructura?",
  "options": [
-  "Reconstrucción anatómica",
-  "Reparación primaria con anclajes",
-  "Desbridamiento artroscópico",
-  "Inmovilización sin cirugía"
+  "Reconstrucción anatómica con injerto",
+  "Reparación primaria de la esquina con anclajes",
+  "Reparación del colateral peroneo y del poplíteo",
+  "Ortesis articulada, como en el colateral medial aislado"
  ],
  "correct": 0,
  "whyCorrect": "Para las lesiones de alto grado de la esquina posterolateral y del colateral medial se prefiere la reconstrucción anatómica a la reparación, por menos fallas y complicaciones.",
@@ -2683,9 +2687,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: falla menos que la reparación.",
-  "No: tiene más fallas.",
-  "No: no restituye la estabilidad.",
-  "No: deja inestabilidad residual."
+  "No: la reparación tiene más fallas.",
+  "No: esa reparación tuvo una falla marcadamente mayor.",
+  "No: ese manejo se describe para el colateral medial aislado."
  ]
 },
 {
@@ -3175,6 +3179,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c96",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia infantil · Pie equinovaro: recidiva",
  "difficulty": "residencia",
