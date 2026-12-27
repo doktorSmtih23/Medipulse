@@ -48838,6 +48838,254 @@ MP_CONTENIDO.agregar({
   "No: la PTH está suprimida.",
   "No: empeorarían la hipercalcemia."
  ]
+},
+{
+ "id": "mi-c1515",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: cuándo medir Lp(a)",
+ "difficulty": "basica",
+ "src": "aha_lip26",
+ "vignette": "Hombre de 38 años sin enfermedades, con padre infartado a los 49 años, pregunta por el examen de <span class='hy'>lipoproteína(a)</span>. ¿Con qué frecuencia se recomienda medirla en un adulto?",
+ "options": [
+  "Al menos una vez en la vida",
+  "Cada año junto con el perfil lipídico",
+  "Solo si el LDL supera 190 mg/dL",
+  "Solo después de un primer evento"
+ ],
+ "correct": 0,
+ "whyCorrect": "La guía recomienda medir la Lp(a) al menos una vez en todos los adultos para evaluar el riesgo cardiovascular aterosclerótico.",
+ "pearl": "Lp(a): una vez en la vida a todo adulto.",
+ "trap": "Reservarla para quien ya tiene un evento.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), medición",
+   "texto": "In all adults, measurement of Lp(a) concentration is recommended at least once for ASCVD risk assessment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: basta una medición en la vida.",
+  "No: no requiere repetición anual de rutina.",
+  "No: no depende del nivel de LDL.",
+  "No: la utilidad es antes del evento."
+ ]
+},
+{
+ "id": "mi-c1516",
+ "tipo": "datos",
+ "topic": "Cardiología · Hipolipemiantes: umbral de Lp(a)",
+ "difficulty": "dificil",
+ "src": "aha_lip26",
+ "vignette": "Mujer de 45 años en prevención primaria, con riesgo intermedio. Se pide lipoproteína(a). ¿A partir de qué valor se considera un <span class='hy'>factor potenciador de riesgo</span>?",
+ "options": [
+  "30 nmol/L",
+  "75 nmol/L",
+  "125 nmol/L",
+  "430 nmol/L"
+ ],
+ "correct": 2,
+ "whyCorrect": "La Lp(a) potencia el riesgo desde 125 nmol/L (50 mg/dL), cerca de 1,4 veces; desde 250 nmol/L el riesgo se duplica o más.",
+ "pearl": "125 nmol/L potencia; 250 nmol/L duplica.",
+ "trap": "Confundir las unidades en nmol/L con las de mg/dL.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), umbral",
+   "texto": "It is considered as a risk-enhancing factor at levels ≥125 nmol/L (50 mg/dL)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un valor bajo.",
+  "No: aún no alcanza el umbral.",
+  "Correcta: equivale a 50 mg/dL.",
+  "No: es muy superior al umbral."
+ ]
+},
+{
+ "id": "mi-c1517",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: LDL de 190 o más con estatina",
+ "difficulty": "residencia",
+ "src": "aha_lip26",
+ "vignette": "Hombre de 36 años sin enfermedad cardiovascular, LDL inicial de <span class='hy'>215 mg/dL</span>, que recibe estatina en la dosis máxima tolerada y sigue en 132 mg/dL. ¿Qué se recomienda?",
+ "options": [
+  "Aceptar la cifra por estar en prevención primaria",
+  "Añadir ezetimiba, anticuerpo anti-PCSK9 o bempedoico",
+  "Sumar un fibrato para potenciar la estatina",
+  "Cambiar la estatina por omega 3 en dosis alta"
+ ],
+ "correct": 1,
+ "whyCorrect": "En hipercolesterolemia grave con estatina máxima tolerada se recomienda añadir ezetimiba, un anticuerpo anti-PCSK9 y/o ácido bempedoico para llegar a un LDL menor de 100 mg/dL.",
+ "pearl": "LDL ≥190: meta menor de 100 con terapia añadida.",
+ "trap": "Conformarse con la estatina porque no ha habido eventos.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), terapia añadida",
+   "texto": "the addition of ezetimibe, a PCSK9 mAb and/or bempedoic acid is recommended to achieve a goal of LDL-C <100 mg/ dL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sigue por encima de la meta.",
+  "Correcta: son los fármacos a añadir.",
+  "No: no baja el LDL de forma útil.",
+  "No: abandona la base del tratamiento."
+ ]
+},
+{
+ "id": "mi-c1518",
+ "tipo": "datos",
+ "topic": "Cardiología · Hipolipemiantes: qué es inclisirán",
+ "difficulty": "avanzada",
+ "src": "aha_lip26",
+ "vignette": "Paciente con hipercolesterolemia grave pregunta por el <span class='hy'>inclisirán</span>, que se aplica pocas veces al año. ¿Qué debe saber sobre su lugar actual?",
+ "options": [
+  "Es de primera línea y ya redujo mortalidad",
+  "Baja el LDL, con estudios de desenlaces pendientes",
+  "Reemplaza a la estatina en prevención primaria",
+  "Se usa para bajar triglicéridos muy altos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El inclisirán está indicado solo para bajar el LDL, sus estudios de desenlaces cardiovasculares están pendientes y se considera un inhibidor de PCSK9 de segunda línea.",
+ "pearl": "Inclisirán: baja LDL; desenlaces aún pendientes.",
+ "trap": "Atribuirle la reducción de eventos demostrada con los anticuerpos.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), estado",
+   "texto": "Cardiovascular outcomes trials are pending for inclisiran. It is indicated only to lower LDL-C and is considered a second-line PCSK9i"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de segunda línea y sin ese dato.",
+  "Correcta: falta demostrar desenlaces.",
+  "No: la estatina sigue siendo la base.",
+  "No: su blanco es el LDL."
+ ]
+},
+{
+ "id": "mi-c1519",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: hipercolesterolemia homocigota",
+ "difficulty": "dificil",
+ "src": "aha_lip26",
+ "vignette": "Joven de 22 años con <span class='hy'>hipercolesterolemia familiar homocigota</span> y LDL de 240 mg/dL pese a estatina máxima, ezetimiba y anticuerpo anti-PCSK9. ¿Qué fármaco puede añadirse?",
+ "options": [
+  "Evinacumab",
+  "Gemfibrozilo",
+  "Niacina",
+  "Icosapento de etilo"
+ ],
+ "correct": 0,
+ "whyCorrect": "En homocigotos con LDL de 100 mg/dL o más a pesar de estatina, ezetimiba y anticuerpo anti-PCSK9, puede añadirse evinacumab.",
+ "pearl": "Homocigoto refractario: evinacumab, lomitapida o aféresis.",
+ "trap": "Intentar con fármacos para triglicéridos.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), evinacumab",
+   "texto": "the addition of evinacumab may be reasonable to lower LDL-C"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: actúa aun sin receptor funcional.",
+  "No: no se combina con estatina.",
+  "No: la guía aconseja evitarla.",
+  "No: su blanco son los triglicéridos."
+ ]
+},
+{
+ "id": "mi-c1520",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: quilomicronemia familiar",
+ "difficulty": "dificil",
+ "src": "aha_lip26",
+ "vignette": "Mujer de 29 años con <span class='hy'>síndrome de quilomicronemia familiar</span>, triglicéridos en ayunas de 1800 mg/dL y antecedente de pancreatitis. Además de la dieta, ¿qué se recomienda?",
+ "options": [
+  "Olezarsen",
+  "Evinacumab",
+  "Ácido bempedoico",
+  "Inclisirán"
+ ],
+ "correct": 0,
+ "whyCorrect": "En quilomicronemia familiar con triglicéridos de 1000 mg/dL o más se recomienda olezarsen, un inhibidor de la apoC-III, junto a la dieta para prevenir pancreatitis.",
+ "pearl": "Quilomicronemia familiar: olezarsen.",
+ "trap": "Usar un fármaco dirigido al LDL.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), olezarsen",
+   "texto": "olezarsen is recommended as an adjunct to diet to lower TG levels and reduce the risk of pancreatitis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: inhibe la apoC-III.",
+  "No: su indicación es la forma homocigota.",
+  "No: actúa sobre el LDL.",
+  "No: actúa sobre el LDL."
+ ]
+},
+{
+ "id": "mi-c1521",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: estatina y fibrato",
+ "difficulty": "residencia",
+ "src": "aha_lip26",
+ "vignette": "Hombre de 57 años en tratamiento con atorvastatina, con triglicéridos persistentemente altos en quien se decide añadir un fibrato. ¿Cuál se debe <span class='hy'>evitar</span> por el riesgo muscular?",
+ "options": [
+  "Fenofibrato",
+  "Ácido fenofíbrico",
+  "Gemfibrozilo",
+  "Ninguno difiere en riesgo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El gemfibrozilo no debe combinarse con estatinas por el aumento de efectos adversos musculares; el fenofibrato y el ácido fenofíbrico son opciones más seguras.",
+ "pearl": "Con estatina: nunca gemfibrozilo.",
+ "trap": "Creer que todos los fibratos tienen igual interacción.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), interacción",
+   "texto": "Gemfibrozil should not be used in combination with a statin due to an increased risk of muscle-related adverse effects"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la alternativa más segura.",
+  "No: también es más seguro.",
+  "Correcta: tiene la interacción relevante.",
+  "No: el gemfibrozilo sí difiere."
+ ]
+},
+{
+ "id": "mi-c1522",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipolipemiantes: suplementos",
+ "difficulty": "basica",
+ "src": "aha_lip26",
+ "vignette": "Mujer de 50 años con LDL elevado prefiere tomar <span class='hy'>suplementos naturales</span> en lugar de medicamentos para bajarlo. ¿Qué le indicas?",
+ "options": [
+  "Que no se recomiendan para bajar lípidos",
+  "Que sirven si se combinan entre sí",
+  "Que equivalen a una estatina de baja intensidad",
+  "Que se prueben un año antes de otra cosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se recomiendan los suplementos dietarios para bajar el LDL ni los triglicéridos, por datos limitados e inconsistentes y beneficio escaso.",
+ "pearl": "Suplementos: no sustituyen la terapia hipolipemiante.",
+ "trap": "Aceptar un ensayo prolongado que retrasa el tratamiento.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), suplementos",
+   "texto": "use of dietary supplements is not recommended to lower LDL-C or TG"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay evidencia suficiente.",
+  "No: combinarlos tampoco está respaldado.",
+  "No: no tienen esa equivalencia.",
+  "No: retrasa un tratamiento eficaz."
+ ]
 }
 ],
   "fichas": [
