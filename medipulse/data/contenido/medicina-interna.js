@@ -41629,6 +41629,700 @@ MP_CONTENIDO.agregar({
   "No: se reserva para enfermedad refractaria.",
   "Correcta: es la conducta sugerida."
  ]
+},
+{
+ "id": "mi-c1288",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático central: causa más frecuente",
+ "difficulty": "basica",
+ "src": "natprim_dnc23",
+ "vignette": "A nivel mundial, ¿cuál es la forma <span class='hy'>más prevalente</span> de dolor neuropático central?",
+ "options": [
+  "Dolor central posterior a un ictus",
+  "Dolor tras lesión medular",
+  "Dolor por esclerosis múltiple",
+  "Dolor tras trauma craneal"
+ ],
+ "correct": 0,
+ "whyCorrect": "Por el enorme número de ictus, el dolor central posterictus es la forma más frecuente en el mundo.",
+ "pearl": "La lesión medular da el mayor riesgo individual, no el mayor número de casos.",
+ "trap": "Confundir mayor riesgo con mayor prevalencia.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Resumen",
+   "texto": "central post-stroke pain is the most prevalent form of central neuropathic pain worldwide."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la más común.",
+  "No: tiene mayor riesgo, pero menos casos totales.",
+  "No: es frecuente, pero no la primera.",
+  "No: no es la primera."
+ ]
+},
+{
+ "id": "mi-c1289",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Dolor neuropático central: localización del ictus de mayor riesgo",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Tres meses después de un ictus, un paciente refiere dolor urente en el hemicuerpo. ¿Qué localizaciones tienen el <span class='hy'>riesgo más alto</span> de este dolor?",
+ "options": [
+  "Frontal polar, occipital y temporal anterior",
+  "Bulbar, talámica y opérculo-insular",
+  "Cerebelosa, callosa y del núcleo caudado",
+  "Cápsula anterior, prefrontal y cuneal"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor central posterictus afecta hasta a la mitad de los pacientes con ictus bulbar, talámico u opérculo-insular.",
+ "pearl": "Son puntos clave de la vía espinotalamocortical.",
+ "trap": "Buscar la lesión solo en el tálamo.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Epidemiología",
+   "texto": "affecting up to 50% of patients after med-"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Epidemiología",
+   "texto": "ullary, thalamic and operculo-insular strokes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no comprometen la vía del dolor de forma típica.",
+  "Correcta: son las de mayor riesgo.",
+  "No: no son las localizaciones descritas.",
+  "No: no son las localizaciones descritas."
+ ]
+},
+{
+ "id": "mi-c1290",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Dolor neuropático central: grado de certeza diagnóstica",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con lesión medular conocida tiene dolor urente bajo el nivel, con <span class='hy'>hipoestesia en la misma distribución</span> al examen y sin otra causa. Aún no hay imagen que confirme la lesión. ¿Qué grado de certeza corresponde?",
+ "options": [
+  "Dolor neuropático central definitivo",
+  "Dolor neuropático central posible",
+  "Dolor neuropático central probable",
+  "Dolor de origen musculoesquelético"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con historia y distribución compatibles es posible; con anomalías sensitivas en el examen y descartados otros dolores es probable; con prueba que confirme la lesión es definitivo.",
+ "pearl": "La alodinia puede ser el único hallazgo.",
+ "trap": "Llamarlo definitivo sin confirmar la lesión.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Gradación",
+   "texto": "To advance to ‘probable’, a neurological examination needs to detect somatosensory abnormalities"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Gradación",
+   "texto": "Once a lesion within the central somatosensory nervous system is confirmed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta la prueba confirmatoria.",
+  "No: ya hay hallazgos al examen.",
+  "Correcta: hay signos sensitivos sin confirmación.",
+  "No: se descartaron otras causas."
+ ]
+},
+{
+ "id": "mi-c1291",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: primera línea",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Hombre de 55 años con dolor central posterictus que interfiere con el sueño, sin cardiopatía ni otras limitaciones. ¿Cuál es una opción de <span class='hy'>primera línea</span>?",
+ "options": [
+  "Cannabidiol",
+  "Morfina de liberación prolongada",
+  "Carbamazepina",
+  "Pregabalina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La primera línea incluye antidepresivos tricíclicos, inhibidores de recaptación de serotonina y noradrenalina, gabapentina y pregabalina.",
+ "pearl": "La dosis se sube gradualmente y se reevalúa.",
+ "trap": "Empezar por opioides o cannabinoides.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tratamiento",
+   "texto": "First-line pharmacological treatments for neuropathic pain include the tricyclic antidepressants"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tratamiento",
+   "texto": "reuptake inhibitors (SNRIs), gabapentin and pregabalin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la mayoría de estudios no muestra eficacia.",
+  "No: los opioides no se recomiendan de rutina.",
+  "No: es pilar en neuralgia del trigémino.",
+  "Correcta: es primera línea."
+ ]
+},
+{
+ "id": "mi-c1292",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: QT prolongado",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Mujer de 74 años con dolor central y <span class='hy'>QT prolongado</span> en el electrocardiograma. ¿Cuál de estos fármacos conviene evitar?",
+ "options": [
+  "Pregabalina",
+  "Amitriptilina",
+  "Gabapentina",
+  "Paracetamol"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los tricíclicos tienen precaución en cardiopatía y QT prolongado, con electrocardiograma previo, y deben evitarse dosis altas en ancianos.",
+ "pearl": "En falla renal se ajustan los gabapentinoides.",
+ "trap": "Formular tricíclico sin revisar el electrocardiograma.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tabla 1",
+   "texto": "Cardiac disease, QT interval prolongation (ECG before treatment) High doses should be avoided in elderly patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su precaución principal es renal.",
+  "Correcta: es un tricíclico con riesgo cardiaco.",
+  "No: su precaución principal es renal.",
+  "No: no prolonga el QT de forma relevante."
+ ]
+},
+{
+ "id": "mi-c1293",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: espasticidad grave",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Hombre con lesión medular, dolor central y <span class='hy'>espasticidad grave</span>. ¿Qué analgésico es preferible?",
+ "options": [
+  "Lamotrigina",
+  "Amitriptilina",
+  "Gabapentina",
+  "Tapentadol"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gabapentina puede reducir la espasticidad y es mejor elección que los tricíclicos en ese contexto.",
+ "pearl": "Hay que vigilar somnolencia, sobre todo con antiespásticos.",
+ "trap": "Ignorar las comorbilidades al elegir.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "gabapentin, which may reduce spasticity, is a better choice than tricyclic antidepressants"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su evidencia es incierta.",
+  "No: es menos preferible aquí.",
+  "Correcta: también reduce la espasticidad.",
+  "No: no es primera línea."
+ ]
+},
+{
+ "id": "mi-c1294",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: ansiedad asociada",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con dolor neuropático central y <span class='hy'>trastorno de ansiedad</span> prominente. ¿Qué fármaco puede considerarse de entrada?",
+ "options": [
+  "Ketamina oral",
+  "Tramadol",
+  "Oxcarbazepina",
+  "Pregabalina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede considerarse pregabalina como primera línea en ansiedad y antidepresivos si hay síntomas depresivos.",
+ "pearl": "Vigilar signos de abuso de gabapentinoides.",
+ "trap": "Elegir sin mirar la comorbilidad psiquiátrica.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "Pregabalin may be considered first-line pharmacological treatment in patients with anxiety"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una opción establecida.",
+  "No: se reserva para exacerbaciones.",
+  "No: no es primera línea aquí.",
+  "Correcta: cubre dolor y ansiedad."
+ ]
+},
+{
+ "id": "mi-c1295",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: tramadol con antidepresivo",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con dolor central controlado parcialmente con <span class='hy'>duloxetina</span> presenta crisis de dolor. ¿Por qué hay que evitar agregar tramadol?",
+ "options": [
+  "Riesgo de hepatitis fulminante",
+  "Riesgo de síndrome serotoninérgico",
+  "Pérdida completa del efecto analgésico",
+  "Riesgo de agranulocitosis"
+ ],
+ "correct": 1,
+ "whyCorrect": "Antidepresivos y tramadol no deben combinarse por el riesgo de síndrome serotoninérgico, potencialmente mortal.",
+ "pearl": "Se manifiesta con confusión y disautonomía.",
+ "trap": "Sumar tramadol como rescate sin revisar interacciones.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Seguridad",
+   "texto": "Antidepressants and tramadol should not be combined because of the risk of serotonin syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la interacción relevante.",
+  "Correcta: es el riesgo descrito.",
+  "No: no es el problema.",
+  "No: no es la interacción relevante."
+ ]
+},
+{
+ "id": "mi-c1296",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático central: expectativa de eficacia",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Para explicar expectativas: con los fármacos de primera línea, ¿cuántos pacientes se necesita tratar para lograr <span class='hy'>un alivio moderado o bueno</span> frente a placebo?",
+ "options": [
+  "Entre 15 y 20",
+  "Solo 1",
+  "Entre 4 y 8",
+  "Más de 40"
+ ],
+ "correct": 2,
+ "whyCorrect": "El efecto es bajo: en promedio 20 %, con un número necesario a tratar de cuatro a ocho.",
+ "pearl": "Los pacientes con dolor central toleran peor los efectos adversos.",
+ "trap": "Prometer la desaparición del dolor.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Eficacia",
+   "texto": "(on average 20% and with a need for four to eight treated patients to obtain one patient with moderate to good pain relief over placebo)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es mayor de lo descrito.",
+  "No: la eficacia es mucho menor.",
+  "Correcta: es el rango descrito.",
+  "No: es mayor de lo descrito."
+ ]
+},
+{
+ "id": "mi-c1297",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: alivio parcial",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con alivio <span class='hy'>parcial</span> pese a la dosis máxima tolerada de un fármaco de primera línea. ¿Qué puede considerarse?",
+ "options": [
+  "Añadir otro con mecanismo complementario",
+  "Suspender de golpe y cambiar",
+  "Duplicar la dosis máxima",
+  "Abandonar el manejo farmacológico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con alivio parcial a la dosis máxima tolerada puede añadirse un fármaco de acción complementaria; al suspender se reduce gradualmente.",
+ "pearl": "Se complementa con medidas no farmacológicas.",
+ "trap": "Retirar bruscamente y provocar abstinencia.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "adding another drug with complementary action may be considered."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la estrategia descrita.",
+  "No: la retirada debe ser gradual.",
+  "No: aumenta la toxicidad.",
+  "No: renuncia a opciones útiles."
+ ]
+},
+{
+ "id": "mi-c1298",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: a quién tamizar",
+ "difficulty": "basica",
+ "src": "ndt_esc_erc26",
+ "vignette": "Hombre de 66 años con enfermedad coronaria conocida, <span class='hy'>sin diabetes ni hipertensión</span>. ¿Qué pides para detectar enfermedad renal?",
+ "options": [
+  "Solo creatinina si aparecen síntomas",
+  "Filtración glomerular estimada y albuminuria",
+  "Ecografía renal y uroanálisis",
+  "Nada, por no ser diabético ni hipertenso"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda tamizar con filtración estimada y albuminuria a todos los pacientes con enfermedad cardiovascular.",
+ "pearl": "El mapa de calor KDIGO ayuda a estratificar.",
+ "trap": "Limitar el tamizaje a diabéticos e hipertensos.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Tamizaje",
+   "texto": "is now recommended in all patients with CVD (not limited to patients with diabetes or hyper- tension)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la enfermedad suele ser asintomática.",
+  "Correcta: ambas pruebas.",
+  "No: no es el tamizaje indicado.",
+  "No: la enfermedad cardiovascular basta."
+ ]
+},
+{
+ "id": "mi-c1299",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: meta de presión arterial",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con enfermedad renal crónica, <span class='hy'>filtración de 45</span> y buena tolerancia. ¿Cuál es la meta de presión sistólica?",
+ "options": [
+  "130 a 139 mmHg",
+  "120 a 129 mmHg",
+  "Menos de 150 mmHg",
+  "100 a 110 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con filtración de 30 o más se recomienda 120 a 129 mmHg si se tolera, también en trasplantados.",
+ "pearl": "La guía renal KDIGO propone menos de 120 con medición estandarizada.",
+ "trap": "Aceptar cifras altas para proteger el riñón.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Presión arterial",
+   "texto": "systolic BP target of 120–129 mmHg, where tolerated, in patients with CKD and eGFR ≥30"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es la meta recomendada.",
+  "No: es muy permisiva.",
+  "No: aumenta hipotensión y síncope."
+ ]
+},
+{
+ "id": "mi-c1300",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: estatina sin importar el colesterol",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Mujer de 45 años con filtración de 50, sin diálisis y con <span class='hy'>LDL normal</span>. ¿Qué indicas sobre lípidos?",
+ "options": [
+  "Iniciar estatina solo después de los 50 años",
+  "Esperar a que suba el LDL para tratar",
+  "Iniciar estatina de intensidad moderada o alta",
+  "Indicar un inhibidor de PCSK9 como primer paso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con filtración menor de 60 sin terapia de reemplazo se recomienda estatina de intensidad moderada o alta, con o sin ezetimiba, sin depender del nivel de lípidos ni del corte de 50 años.",
+ "pearl": "El PCSK9 se usa para metas en quienes ya tienen enfermedad aterosclerótica.",
+ "trap": "Condicionar la estatina al colesterol o a la edad.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Lípidos",
+   "texto": "moderate- or high-intensity statin with or without ezetimibe) irrespec- tive of lipid levels in all patients with CKD with an eGFR < 60"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese corte no se aplicó.",
+  "No: el riesgo ya está elevado.",
+  "Correcta: tratamiento independiente del LDL.",
+  "No: no es el primer paso."
+ ]
+},
+{
+ "id": "mi-c1301",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: inhibidor SGLT2 en falla cardíaca",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "En falla cardíaca con enfermedad renal, ¿hasta qué <span class='hy'>filtración mínima</span> se recomienda un inhibidor de SGLT2, con cualquier fracción de eyección?",
+ "options": [
+  "20",
+  "30",
+  "45",
+  "60"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda con filtración de 20 o más, independientemente de la fracción de eyección.",
+ "pearl": "Conviene iniciarlo pronto incluso en la descompensación.",
+ "trap": "Retirar el fármaco con filtración menor de 45.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Falla cardíaca",
+   "texto": "an SGLT2 inhibitor is recommended in HF when eGFR is ≥20"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el umbral.",
+  "No: excluye a quienes aún se benefician.",
+  "No: es demasiado restrictivo.",
+  "No: es demasiado restrictivo."
+ ]
+},
+{
+ "id": "mi-c1302",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: antagonista mineralocorticoide con FEVI preservada",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con falla cardíaca con <span class='hy'>fracción de eyección de 55 %</span> y filtración de 35. ¿Qué puede considerarse sobre antagonistas mineralocorticoides?",
+ "options": [
+  "Eplerenona solo si hay diálisis",
+  "Ninguno con filtración menor de 60",
+  "Solo sacubitrilo en su lugar",
+  "Finerenona o espironolactona"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede considerarse un antagonista esteroideo o la finerenona con fracción de eyección de 40 % o más y filtración de 25 o más.",
+ "pearl": "El beneficio conclusivo es del antagonista no esteroideo.",
+ "trap": "Negarlo por la enfermedad renal.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Falla cardíaca",
+   "texto": "consider either a steroidal or a non-steroidal MRA (finerenone) in patients with LVEF ≥40% and CKD with an eGFR ≥25"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene ese papel.",
+  "No: el límite es 25.",
+  "No: no sustituye esta decisión.",
+  "Correcta: cualquiera de los dos puede considerarse."
+ ]
+},
+{
+ "id": "mi-c1303",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: contraste con filtración baja",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con filtración de 22 y síndrome coronario requiere <span class='hy'>coronariografía urgente</span>. ¿Qué conducta es correcta?",
+ "options": [
+  "Sustituir por prueba de esfuerzo sin contraste",
+  "Aplazar hasta que mejore la función renal",
+  "Proceder con poco contraste de baja osmolaridad",
+  "Iniciar hemodiálisis profiláctica antes"
+ ],
+ "correct": 2,
+ "whyCorrect": "No deben retrasarse los procedimientos por temor a lesión renal por contraste; se usa contraste iso o baja osmolar, poco volumen y se considera hidratación.",
+ "pearl": "El beneficio supera el riesgo renal a largo plazo.",
+ "trap": "Privar al paciente del procedimiento por su función renal.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Contraste",
+   "texto": "but should not be delayed due to concerns regarding po- tential CI-AKI."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no resuelve el cuadro agudo.",
+  "No: retrasa un tratamiento que salva.",
+  "Correcta: proteger sin retrasar.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "mi-c1304",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: metformina y contraste",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Diabético que usa <span class='hy'>metformina</span> va a un procedimiento urgente con contraste. ¿Qué haces con el fármaco?",
+ "options": [
+  "Cambiarlo por sulfonilurea antes de iniciar",
+  "Aplazar el examen hasta completar 48 horas sin él",
+  "Duplicar la dosis para evitar hiperglucemia",
+  "Suspenderlo después sin aplazar el examen"
+ ],
+ "correct": 3,
+ "whyCorrect": "La metformina puede simplemente suspenderse tras el procedimiento; los medicamentos no deben ser razón absoluta para posponerlo.",
+ "pearl": "El riesgo teórico es acidosis láctica si hay lesión renal significativa.",
+ "trap": "Cancelar el examen porque el paciente la tomó hoy.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Contraste",
+   "texto": "it can simply be withheld after the proce- dure."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hace falta cambiar.",
+  "No: el retraso no se justifica.",
+  "No: aumenta el riesgo.",
+  "Correcta: es lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1305",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: hierro intravenoso en hemodiálisis",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente en hemodiálisis de mantenimiento con <span class='hy'>ferritina de 300 µg/L y saturación de transferrina de 22 %</span>. Para reducir eventos cardiovasculares, ¿qué indicas?",
+ "options": [
+  "Hierro oral diario y control en un año",
+  "Hierro intravenoso regular en dosis altas",
+  "No dar hierro porque supera 100 µg/L",
+  "Transfundir glóbulos rojos de forma periódica"
+ ],
+ "correct": 1,
+ "whyCorrect": "En hemodiálisis de mantenimiento se recomienda hierro intravenoso proactivo, salvo ferritina mayor de 700 µg/L o saturación de 40 % o más.",
+ "pearl": "Reduce también hospitalizaciones por falla cardíaca.",
+ "trap": "Aplicar el umbral de ferritina de la población general.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Diálisis",
+   "texto": "proactive regular high-dose intravenous iron (e.g. iron sucrose) is recommended in patients on maintenance haemodialysis, unless serum ferritin is > 700"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la estrategia estudiada.",
+  "Correcta: está por debajo de los límites.",
+  "No: el límite es mucho mayor.",
+  "No: no es la forma de reponer hierro."
+ ]
+},
+{
+ "id": "mi-c1306",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: creatinina que sube al descongestionar",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Durante la descongestión la creatinina sube <span class='hy'>30 %</span>; el paciente orina bien pero sigue con edema y crépitos. ¿Qué decides?",
+ "options": [
+  "Iniciar reanimación con cristaloides",
+  "Suspender los diuréticos de inmediato",
+  "Continuar la descongestión con vigilancia",
+  "Iniciar terapia de reemplazo renal"
+ ],
+ "correct": 2,
+ "whyCorrect": "No debe frenar un ascenso de hasta 50 % si hay respuesta clínica y persiste la congestión.",
+ "pearl": "Es una recomendación de consenso.",
+ "trap": "Tratar la cifra y dejar al paciente congestivo.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Descompensación",
+   "texto": "rise in serum creatinine up to 50% during decongestion if there is evidence of clinical response yet persistent congestion."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agrava el cuadro.",
+  "No: deja la congestión sin resolver.",
+  "Correcta: el ascenso es tolerable.",
+  "No: no hay indicación."
+ ]
+},
+{
+ "id": "mi-c1307",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: anticoagulante en fibrilación auricular",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con fibrilación auricular y <span class='hy'>filtración de 25</span> que requiere anticoagulación. ¿Qué prefieres?",
+ "options": [
+  "Dabigatrán en dosis plena",
+  "Antagonista de la vitamina K",
+  "Aspirina en dosis bajas",
+  "Inhibidor del factor Xa ajustado"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con filtración de 15 o más se prefieren los inhibidores del factor Xa ajustados sobre los antagonistas de la vitamina K.",
+ "pearl": "En diálisis la decisión es incierta e individual.",
+ "trap": "Usar antiagregante como prevención del embolismo.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Anticoagulación",
+   "texto": "use of factor Xa inhibitors with appropriate dose adjustment is recommended in preference to VKAs in CKD when eGFR is ≥15"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se acumula en falla renal.",
+  "No: es la segunda opción.",
+  "No: no previene el ictus cardioembólico.",
+  "Correcta: es la preferencia recomendada."
+ ]
+},
+{
+ "id": "mi-c1308",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: descartar falla cardíaca",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con enfermedad renal y disnea; duda entre sobrecarga y falla cardíaca. ¿Qué resultado de <span class='hy'>NT-proBNP</span> ayuda a descartar falla cardíaca?",
+ "options": [
+  "Menor de 125 pg/mL",
+  "Menor de 900 pg/mL",
+  "Menor de 1800 pg/mL",
+  "Menor de 5000 pg/mL"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un NT-proBNP menor de 125 pg/mL conserva alta sensibilidad para descartarla en enfermedad renal; los valores altos son difíciles de interpretar.",
+ "pearl": "La troponina también puede estar crónicamente elevada: medir seriada.",
+ "trap": "Aceptar cortes altos como si excluyeran enfermedad.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Diagnóstico",
+   "texto": "low NT-proBNP ( < 125 pg/ml) retains high sensitivity for ruling out HF in people with CKD."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el corte para descartar.",
+  "No: perdería casos.",
+  "No: perdería casos.",
+  "No: perdería casos."
+ ]
+},
+{
+ "id": "mi-c1309",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: coronarias antes del trasplante",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Candidato a trasplante renal, asintomático, <span class='hy'>diabético</span>. Además de historia, electrocardiograma y ecocardiograma, ¿qué debe considerarse?",
+ "options": [
+  "Perfusión o angiotomografía coronaria",
+  "Cateterismo invasivo de rutina",
+  "Ningún estudio coronario adicional",
+  "Prueba de mesa inclinada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En asintomáticos con diabetes o tres años de diálisis debe considerarse perfusión miocárdica o angiotomografía coronaria.",
+ "pearl": "En bajo riesgo no se recomienda tamizaje coronario adicional.",
+ "trap": "Cateterizar a todos o no estudiar a nadie.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Trasplante",
+   "texto": "myocardial perfusion imaging or coronary computed tomography angiography should be considered in those with a 3-year history of dialysis or with diabetes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el grupo de mayor riesgo.",
+  "No: no es de rutina.",
+  "No: eso aplica al bajo riesgo.",
+  "No: estudia síncope."
+ ]
 }
 ],
   "fichas": [

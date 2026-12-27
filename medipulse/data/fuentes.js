@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ndt_esc_erc26", t:"Learning points for nephrologists from the 2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease", r:"Mayne KJ, ter Maaten JM, Theodorakopoulou M, et al. Nephrol Dial Transplant 2026. doi:10.1093/ndt/gfag214", y:2026, k:"review", u:"https://doi.org/10.1093/ndt/gfag214"},
+  {id:"natprim_dnc23", t:"Central neuropathic pain", r:"Rosner J, de Andrade DC, Davis KD, et al. Nat Rev Dis Primers 2023;9:73. doi:10.1038/s41572-023-00484-9", y:2023, k:"review", u:"https://doi.org/10.1038/s41572-023-00484-9"},
   {id:"jamasurg_wb26", t:"Whole-Blood Transfusion From Empiricism to Evidence: A Narrative Review", r:"Torres CM, Jenkins D, Sakran JV. JAMA Surg 2026. doi:10.1001/jamasurg.2026.2574", y:2026, k:"review", u:"https://doi.org/10.1001/jamasurg.2026.2574"},
   {id:"jamaim_vph26", t:"Cervical Cancer Screening Updates: Focus on Self-Collected Primary Human Papillomavirus Testing", r:"Holt HK, Kislovskiy Y, Sawaya GF. JAMA Intern Med 2026. doi:10.1001/jamainternmed.2026.3980", y:2026, k:"review", u:"https://doi.org/10.1001/jamainternmed.2026.3980"},
   {id:"jacip_masto26", t:"Management of Mastocytosis and Mast Cell Activation in Children", r:"Carter MC, Lange M, Alvarez-Twose I, et al. J Allergy Clin Immunol Pract 2026;14:30-42. doi:10.1016/j.jaip.2025.11.016", y:2026, k:"review", u:"https://doi.org/10.1016/j.jaip.2025.11.016"},
