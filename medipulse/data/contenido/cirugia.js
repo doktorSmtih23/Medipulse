@@ -6790,6 +6790,661 @@ MP_CONTENIDO.agregar({
   "No: el dolor está en el sitio operado.",
   "No: la ansiedad es un factor de riesgo, no el diagnóstico."
  ]
+},
+{
+ "id": "cir-c220",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: signo tomográfico que obliga a operar",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 34 años tras un choque vehicular, estable y con dolor abdominal. La tomografía con contraste muestra <span class='hy'>discontinuidad focal de la pared del colon</span>. ¿Qué haces?",
+ "options": [
+  "Observación con examen seriado",
+  "Repetir la tomografía en 24 horas",
+  "Lavado peritoneal diagnóstico",
+  "Laparotomía de urgencia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La discontinuidad de la pared es un signo muy específico de lesión intestinal y exige cirugía.",
+ "pearl": "También son muy específicos el aire extraluminal sin otra causa y la extravasación mesentérica activa.",
+ "trap": "Seguir observando porque el paciente está estable.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Diagnóstico",
+   "texto": "We recommend performing emergent laparotomy when CT demonstrates highly specific signs of"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hallazgo ya indica cirugía.",
+  "No: retrasa el control de la contaminación.",
+  "No: no agrega información útil.",
+  "Correcta: el signo es suficiente para operar."
+ ]
+},
+{
+ "id": "cir-c221",
+ "tipo": "datos",
+ "topic": "Trauma · Colon y recto: hallazgos específicos",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "Residente que revisa la tomografía de un trauma cerrado de abdomen. ¿Cuál de estos hallazgos es <span class='hy'>casi 100% específico</span> de lesión intestinal o mesentérica quirúrgica?",
+ "options": [
+  "Extravasación mesentérica activa",
+  "Engrosamiento de la pared de un asa",
+  "Líquido libre en la pelvis",
+  "Estriación de la grasa mesentérica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La discontinuidad de la pared, el aire extraluminal y la extravasación mesentérica activa son casi 100% específicos, aunque poco sensibles.",
+ "pearl": "Ningún hallazgo aislado distingue con seguridad todas las lesiones quirúrgicas; la combinación de varios sube la certeza.",
+ "trap": "Operar o descartar lesión por el líquido libre aislado.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Diagnóstico",
+   "texto": "Three findings—focal bowel wall discontinuity, ex-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es uno de los tres signos muy específicos.",
+  "No: es un hallazgo inespecífico.",
+  "No: es sensible pero poco específico.",
+  "No: es inespecífico."
+ ]
+},
+{
+ "id": "cir-c222",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: tomografía sin indicación clara",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 41 años con trauma cerrado de alta energía. La primera tomografía <span class='hy'>no define indicación quirúrgica</span>, pero al otro día sigue con dolor y taquicardia leve. ¿Qué haces?",
+ "options": [
+  "Alta con analgésicos y control en una semana",
+  "Examen seriado y repetir la imagen",
+  "Laparotomía sin más estudios",
+  "Iniciar vía oral y observar"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un mecanismo de alto riesgo y sin mejoría clara se recomienda examen seriado y repetir la imagen en 24 a 48 horas. La sensibilidad sube mucho.",
+ "pearl": "Cualquier deterioro clínico obliga a operar, sin importar la imagen.",
+ "trap": "Creer que una tomografía negativa descarta la lesión.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Imagen de control",
+   "texto": "We recommend repeat imaging in patients with a high-risk mechanism lacking a definitive operative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro no se ha resuelto.",
+  "Correcta: aumenta la sensibilidad del diagnóstico.",
+  "No: aún no hay indicación definitiva.",
+  "No: ignora los signos de alarma."
+ ]
+},
+{
+ "id": "cir-c223",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: reconstrucción tras control de daños",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 30 años en la segunda cirugía tras control de daños por lesión destructiva del colon. Está caliente, <span class='hy'>sin vasopresores</span> y la fascia cierra sin tensión. ¿Qué haces con el colon?",
+ "options": [
+  "Dejar el asa en discontinuidad",
+  "Anastomosis primaria diferida",
+  "Colostomía definitiva de entrada",
+  "Abdomen abierto sin reconstruir"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con la fisiología restaurada y la fascia que cierra, se prefiere restablecer la continuidad antes que dejar el intestino en discontinuidad.",
+ "pearl": "La tasa de fuga sube cuando la fascia no se puede cerrar en la primera reintervención.",
+ "trap": "Derivar por reflejo a todo paciente que pasó por control de daños.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Control de daños",
+   "texto": "intestinal continuity (by primary repair at the index operation or delayed primary anastomosis at the first reoperation)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: prolonga la discontinuidad sin necesidad.",
+  "Correcta: la fisiología y el cierre lo permiten.",
+  "No: no hay razón para derivar de forma permanente.",
+  "No: la fascia ya puede cerrarse."
+ ]
+},
+{
+ "id": "cir-c224",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: control de daños con vasopresores",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 52 años reintervenido tras control de daños por herida del colon izquierdo. <span class='hy'>Sigue dependiente de vasopresores</span> y el abdomen no cierra. ¿Qué es lo más prudente?",
+ "options": [
+  "Anastomosis primaria sin protección",
+  "Derivación fecal con colostomía",
+  "Anastomosis grapada más drenaje",
+  "Resección del colon sin más manejo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dependencia persistente de vasopresores y la imposibilidad de cerrar la fascia favorecen la derivación.",
+ "pearl": "Con soporte vasopresor persistente la fuga puede acercarse al 50%.",
+ "trap": "Anastomosar porque la técnica es posible.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Derivación selectiva",
+   "texto": "persistent vasopressor support is required after damage-control laparotomy, when fascial closure cannot be achieved"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de fuga es muy alto.",
+  "Correcta: evita una fuga en un paciente inestable.",
+  "No: el tipo de sutura no reduce ese riesgo.",
+  "No: deja el problema sin resolver."
+ ]
+},
+{
+ "id": "cir-c225",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: ostomía de protección",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 27 años estable, con resección y anastomosis de colon sigmoide por arma de fuego. Sin choque, transfusiones ni contaminación importante. ¿Agregas una <span class='hy'>ileostomía de protección</span>?",
+ "options": [
+  "Sí, por tratarse de una herida por arma de fuego",
+  "Sí, porque toda anastomosis traumática la exige",
+  "No, no se recomienda de rutina",
+  "No, pero se deja la piel y la fascia abiertas"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda la ostomía de protección de rutina después de reparar o anastomosar. Se reserva para alteración fisiológica importante o condiciones de alto riesgo.",
+ "pearl": "La presencia de una anastomosis por sí sola no justifica derivar.",
+ "trap": "Decidir por el mecanismo y no por la fisiología.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Ostomía de protección",
+   "texto": "We suggest against the routine use of protective ileostomy or loop colostomy after primary repair"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el mecanismo aislado no lo justifica.",
+  "No: no es una regla.",
+  "Correcta: no hay factores que la indiquen.",
+  "No: dejar el abdomen abierto no es la alternativa."
+ ]
+},
+{
+ "id": "cir-c226",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Colon y recto: marca del cinturón de seguridad",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 36 años, pasajera en un choque frontal, estable. Tiene una <span class='hy'>equimosis del cinturón por encima de las espinas ilíacas</span> y la tomografía inicial no muestra lesión de víscera. ¿Cómo la manejas?",
+ "options": [
+  "Alta con analgésicos tras 6 horas",
+  "Laparotomía exploratoria inmediata",
+  "Vigilancia estrecha por riesgo intestinal",
+  "Control ambulatorio en una semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las contusiones del cinturón por encima de las espinas ilíacas anterosuperiores y las hernias lumbares traumáticas obligan a sospechar más y vigilar de cerca.",
+ "pearl": "Una tomografía negativa no descarta la lesión intestinal.",
+ "trap": "Tranquilizarse por la primera imagen.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Pared abdominal",
+   "texto": "abdominal wall injuries: seatbelt contusions above the anterior superior iliac spine and traumatic lumbar hernias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de lesión oculta persiste.",
+  "No: aún no hay indicación de cirugía.",
+  "Correcta: es un marcador de lesión oculta.",
+  "No: el control llegaría tarde."
+ ]
+},
+{
+ "id": "cir-c227",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: adyuvantes históricos del recto",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 33 años con herida penetrante civil del recto extraperitoneal. Harás una colostomía proximal. ¿Qué haces con el <span class='hy'>drenaje presacro y el lavado distal</span>?",
+ "options": [
+  "Ambos de forma rutinaria",
+  "Solo el lavado distal de rutina",
+  "Solo el drenaje presacro de rutina",
+  "Ninguno de los dos de rutina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ninguno se recomienda de rutina. No redujeron las infecciones y el lavado se asoció con más complicaciones abdominales.",
+ "pearl": "El drenaje presacro selectivo se puede considerar si la herida no se puede ver o la contaminación es muy grande.",
+ "trap": "Repetir la regla antigua de derivar, lavar, drenar y reparar.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Recto extraperitoneal",
+   "texto": "We recommend against routine presacral drainage in extraperitoneal rectal injury"
+  },
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Recto extraperitoneal",
+   "texto": "We recommend against the routine use of distal rectal washout"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ninguno ha mostrado beneficio.",
+  "No: el lavado se asoció con más complicaciones.",
+  "No: el drenaje rutinario no está indicado.",
+  "Correcta: se abandonan como rutina."
+ ]
+},
+{
+ "id": "cir-c228",
+ "tipo": "datos",
+ "topic": "Trauma · Colon y recto: tipo de anastomosis",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Vas a reconstruir el colon de un paciente traumatizado. Compañeros discuten si es mejor la <span class='hy'>sutura manual o la grapadora</span>. ¿Qué dice la evidencia?",
+ "options": [
+  "La grapadora tiene menos fugas",
+  "La manual tiene menos abscesos intraabdominales",
+  "La grapadora reduce la mortalidad",
+  "No hay superioridad clara de ninguna"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ninguna técnica ha demostrado superioridad en fuga ni infección. Se elige según el intestino, la contaminación, la fisiología y la experiencia.",
+ "pearl": "La grapadora puede acortar el tiempo de construcción.",
+ "trap": "Creer que la técnica de sutura compensa una mala perfusión.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Técnica",
+   "texto": "anastomosis may be used. Stapled anastomosis may shorten anastomotic construction time, but no clear superiority"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se ha demostrado.",
+  "No: no se ha demostrado.",
+  "No: no cambia la mortalidad.",
+  "Correcta: son equivalentes en los desenlaces."
+ ]
+},
+{
+ "id": "cir-c229",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: nutrición temprana",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 45 años, estable, operado hace un día con reparación primaria de colon. No tiene choque, isquemia ni sepsis abdominal. ¿Cuándo <span class='hy'>inicias la nutrición enteral</span>?",
+ "options": [
+  "Entre las 24 y 48 horas",
+  "A los 5 días con gases",
+  "Al cerrar la herida de piel",
+  "Tras una semana de parenteral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda nutrición enteral temprana, a las 24 a 48 horas, en el paciente estable sin isquemia, discontinuidad, choque ni sepsis sin resolver.",
+ "pearl": "El abdomen abierto por sí solo no la contraindica.",
+ "trap": "Esperar el ruido intestinal para alimentar.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Nutrición",
+   "texto": "We recommend initiating early enteral nutrition within 24-48 h after operative repair of colon or rectal trauma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce las complicaciones sépticas.",
+  "No: retrasa sin beneficio.",
+  "No: la piel no define la nutrición.",
+  "No: la enteral es preferible a la parenteral."
+ ]
+},
+{
+ "id": "cir-c230",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: cierre de la colostomía",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 38 años con colostomía tras trauma. Tuvo <span class='hy'>abdomen abierto, tres reintervenciones</span> y sigue desnutrido. ¿Cuándo planeas cerrarla?",
+ "options": [
+  "Antes del alta, en la misma hospitalización",
+  "A las dos semanas, en una fecha fija",
+  "De forma diferida, cuando se recupere",
+  "No se cierra: queda como definitiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con abdomen abierto, múltiples reintervenciones y mala recuperación nutricional se sugiere el cierre diferido.",
+ "pearl": "El cierre temprano se considera solo en pacientes bien seleccionados y recuperados.",
+ "trap": "Cerrar por calendario y no por el estado del paciente.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Cierre de la ostomía",
+   "texto": "We suggest delayed reversal in patients with persistent infection, open-abdomen management, multiple"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no está recuperado.",
+  "No: el calendario fijo no aplica.",
+  "Correcta: depende de la recuperación.",
+  "No: se puede cerrar más adelante."
+ ]
+},
+{
+ "id": "cir-c231",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: viabilidad del intestino",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "En una laparotomía por trauma hay un desgarro del mesenterio y un asa de <span class='hy'>viabilidad dudosa</span>. ¿Qué ayuda objetiva puedes usar además del juicio clínico?",
+ "options": [
+  "Angiografía con verde de indocianina",
+  "Oximetría tisular portátil",
+  "Lactato del líquido peritoneal",
+  "Temperatura de la serosa con termografía"
+ ],
+ "correct": 0,
+ "whyCorrect": "La angiografía por fluorescencia con verde de indocianina es un complemento útil para valorar la perfusión.",
+ "pearl": "La oximetría tisular todavía no se recomienda de rutina en este contexto. Si no hay fluorescencia, la valoración clínica sigue siendo la referencia.",
+ "trap": "Demorar la resección de un asa claramente inviable por buscar la prueba.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Perfusión",
+   "texto": "We suggest considering objective perfusion assessment using indocyanine green fluorescence angiography"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mide la perfusión de forma objetiva.",
+  "No: no tiene evidencia suficiente.",
+  "No: no evalúa el segmento dudoso.",
+  "No: no es una prueba validada."
+ ]
+},
+{
+ "id": "cir-c232",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: neumotórax pequeño",
+ "difficulty": "residencia",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 29 años con trauma cerrado de tórax, estable y sin disnea. Tiene un <span class='hy'>neumotórax de 1,5 cm</span> y no necesita ventilación mecánica. ¿Qué haces?",
+ "options": [
+  "Observar al menos 24 horas",
+  "Tubo de tórax de gran calibre",
+  "Toracostomía digital",
+  "Toracoscopia temprana"
+ ],
+ "correct": 0,
+ "whyCorrect": "El neumotórax pequeño, de 2 cm o menos, en un paciente estable puede manejarse de forma conservadora con observación de al menos 24 horas.",
+ "pearl": "Si hay compromiso respiratorio o hemodinámico, o ventilación con presión positiva, el tubo es casi obligatorio.",
+ "trap": "Poner tubo a todo neumotórax traumático.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Neumotórax",
+   "texto": "in stable patients can be managed conservatively with at least 24 h of observation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es estable y el neumotórax es pequeño.",
+  "No: es más invasivo de lo necesario.",
+  "No: es para la descompresión de urgencia.",
+  "No: no hay indicación quirúrgica."
+ ]
+},
+{
+ "id": "cir-c233",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: hemotórax pequeño",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Mujer de 47 años estable tras una caída, con fracturas de dos costillas y un <span class='hy'>hemotórax estimado en 200 mL</span>. ¿Cuál es el manejo razonable?",
+ "options": [
+  "Tubo de tórax de inmediato",
+  "Fibrinolítico intrapleural",
+  "Toracotomía de urgencia",
+  "Manejo conservador y vigilancia"
+ ],
+ "correct": 3,
+ "whyCorrect": "El hemotórax menor de 300 mL en un paciente estable puede manejarse de forma conservadora.",
+ "pearl": "Desde 500 mL se debe considerar el drenaje.",
+ "trap": "Drenar cualquier sangre en la pleura.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "in stable patients, can be managed conservatively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el volumen no lo exige.",
+  "No: no es el tratamiento inicial.",
+  "No: no hay sangrado activo ni inestabilidad.",
+  "Correcta: es pequeño y la paciente está estable."
+ ]
+},
+{
+ "id": "cir-c234",
+ "tipo": "datos",
+ "topic": "Trauma · Tórax: cuándo drenar el hemotórax",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 55 años estable con un <span class='hy'>hemotórax de 700 mL</span> diagnosticado por tomografía. Se decide drenarlo. ¿En qué plazo es óptimo hacerlo?",
+ "options": [
+  "En la primera hora",
+  "Antes de las 72 horas",
+  "Entre el día 5 y el 7",
+  "Solo si aparece fiebre"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hemotórax de 500 mL o más se debe considerar para drenaje, y el momento óptimo es dentro de las 72 horas.",
+ "pearl": "Dejar sangre retenida favorece el empiema y el atrapamiento pulmonar.",
+ "trap": "Esperar a que la colección se complique.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "should be considered for drainage and the optimal timing for drainage is within 72 h"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en un paciente estable no hay ese apremio.",
+  "Correcta: es el plazo recomendado.",
+  "No: llega tarde.",
+  "No: no se espera a la infección."
+ ]
+},
+{
+ "id": "cir-c235",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: sangrado por el tubo",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 33 años con herida penetrante. El tubo drenó 900 mL al insertarlo y luego <span class='hy'>250 mL por hora durante 3 horas</span> seguidas, sin otra causa. ¿Qué indicas?",
+ "options": [
+  "Un segundo tubo de tórax",
+  "Pinzar el tubo para taponar",
+  "Transfundir y observar 6 horas",
+  "Cirugía de tórax"
+ ],
+ "correct": 3,
+ "whyCorrect": "Más de 200 mL por hora durante 3 horas consecutivas, o más de 1.500 mL de sangre, son indicación de considerar cirugía.",
+ "pearl": "No hace falta llegar a 1.500 mL si el ritmo persiste.",
+ "trap": "Fijarse solo en el volumen inicial.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "more than 200 mL/h over 3 consec"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no detiene el sangrado.",
+  "No: puede empeorar la mecánica y ocultar la pérdida.",
+  "No: retrasa el control de la fuente.",
+  "Correcta: el ritmo de sangrado la indica."
+ ]
+},
+{
+ "id": "cir-c236",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: embolia aérea cerebral",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 31 años con herida penetrante de pulmón, en ventilación con presión positiva. Presenta déficit neurológico súbito y se confirma <span class='hy'>embolia gaseosa cerebral</span>. ¿Qué tratamiento específico indicas?",
+ "options": [
+  "Trombólisis intravenosa",
+  "Anticoagulación plena",
+  "Oxigenoterapia hiperbárica",
+  "Manitol y craniectomía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La oxigenoterapia hiperbárica se recomienda en la embolia aérea cerebral porque reduce los émbolos de gas y mejora el desenlace neurológico.",
+ "pearl": "También hay que identificar y cerrar la entrada de aire: sellar heridas del tórax o corregir catéteres.",
+ "trap": "Tratar el déficit como un ACV trombótico.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Embolia aérea",
+   "texto": "aric oxygen therapy is recommended for man- aging cerebral air embolism"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay un trombo que disolver.",
+  "No: no actúa sobre el gas.",
+  "Correcta: reduce los émbolos de aire.",
+  "No: no trata la causa."
+ ]
+},
+{
+ "id": "cir-c237",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Tórax: laparoscopia con lesión del diafragma",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Durante una laparoscopia por trauma, el paciente presenta hipotensión súbita y <span class='hy'>aumento de la presión de la vía aérea</span> al insuflar. Se sospecha lesión del diafragma. ¿Qué está pasando?",
+ "options": [
+  "Neumotórax a tensión",
+  "Embolia grasa",
+  "Broncoaspiración",
+  "Taponamiento cardíaco"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con el diafragma roto, el gas de la insuflación pasa al tórax y puede producir neumotórax a tensión.",
+ "pearl": "Puede exigir un tubo de tórax o convertir a cirugía abierta.",
+ "trap": "Atribuir la caída de la presión solo al sangrado.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Diafragma",
+   "texto": "aware of the risk of developing tension pneumothorax due to abdominal insufflation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el gas entra al tórax por el defecto.",
+  "No: no se relaciona con la insuflación.",
+  "No: no explica la hipotensión inmediata al insuflar.",
+  "No: el antecedente apunta al diafragma."
+ ]
+},
+{
+ "id": "cir-c238",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: antibiótico al pasar un tubo",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 40 años con neumotórax por <span class='hy'>trauma cerrado</span>. Se le hará una toracostomía de urgencia y no habrá cirugía. ¿Indicas antibiótico profiláctico?",
+ "options": [
+  "Sí, cefazolina por 7 días",
+  "Sí, mientras tenga el tubo",
+  "No se sugiere en este caso",
+  "Sí, con cobertura anaerobia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La profilaxis no se sugiere con el procedimiento de descompresión. El beneficio se ve en las lesiones penetrantes.",
+ "pearl": "Sí está indicada en lesiones penetrantes y cuando hay exploración quirúrgica.",
+ "trap": "Asociar tubo de tórax con antibiótico obligatorio.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Profilaxis",
+   "texto": "only patients with penetrating injuries can benefit from antibiotic prophylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay indicación.",
+  "No: la duración del tubo no la justifica.",
+  "Correcta: es un trauma cerrado sin cirugía.",
+  "No: no se requiere cobertura alguna."
+ ]
+},
+{
+ "id": "cir-c239",
+ "tipo": "datos",
+ "topic": "Trauma · Tórax: momento de fijar las costillas",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Mujer de 58 años con tórax inestable, candidata a <span class='hy'>fijación quirúrgica de las costillas</span> y sin contraindicaciones. ¿Cuándo es mejor operarla?",
+ "options": [
+  "En las primeras 6 horas",
+  "Entre las 48 y 72 horas",
+  "Después de dos semanas",
+  "Solo si falla el destete al mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La estabilización quirúrgica se debe hacer dentro de las 48 a 72 horas. Si hay contraindicación, lo antes posible entre los días 3 y 7.",
+ "pearl": "La analgesia adecuada sigue siendo parte del manejo, se opere o no.",
+ "trap": "Dejar la fijación como último recurso.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Tórax inestable",
+   "texto": "formed within 48–72 h after injury"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se requiere esa urgencia.",
+  "Correcta: es la ventana recomendada.",
+  "No: se pierde el beneficio.",
+  "No: no se espera tanto."
+ ]
+},
+{
+ "id": "cir-c240",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: seudoquiste pulmonar traumático",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Joven de 17 años con trauma cerrado, hemoptisis leve y un <span class='hy'>seudoquiste pulmonar</span> en la tomografía, sin fiebre ni sangrado importante. ¿Qué haces?",
+ "options": [
+  "Lobectomía",
+  "Drenaje percutáneo",
+  "Manejo conservador con seguimiento",
+  "Antibiótico y embolización arterial"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los quistes y seudoquistes postraumáticos se manejan de forma conservadora, vigilando cambios de tamaño o síntomas hasta que se resuelvan.",
+ "pearl": "La cirugía se reserva para infección, sangrado grave o fracaso del manejo conservador.",
+ "trap": "Operar una lesión que suele resolverse sola.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Seudoquiste",
+   "texto": "lung cysts and pseudocysts should be managed conservatively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es excesivo.",
+  "No: no hay colección infectada.",
+  "Correcta: no hay complicaciones.",
+  "No: no hay sangrado que embolizar."
+ ]
 }
 ],
   "fichas": [

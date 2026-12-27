@@ -32776,6 +32776,1215 @@ MP_CONTENIDO.agregar({
   "No: exigiría Gram positivo o dos criterios.",
   "No: exigiría tres criterios o Gram positivo con otro."
  ]
+},
+{
+ "id": "mi-c1005",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: inducción en candidato a trasplante",
+ "difficulty": "residencia",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 58 años con mieloma sintomático recién diagnosticado, sin comorbilidades y <span class='hy'>candidato a trasplante</span>. ¿Qué inducción es el estándar?",
+ "options": [
+  "Ciclofosfamida, bortezomib, talidomida y dexametasona",
+  "Anti-CD38, lenalidomida y dexametasona",
+  "Lenalidomida, bortezomib y dexametasona",
+  "Anti-CD38, bortezomib, lenalidomida y dexametasona"
+ ],
+ "correct": 3,
+ "whyCorrect": "La inducción con cuatro fármacos es el estándar. Reemplazó a los esquemas de tres fármacos en la mayoría de los candidatos a trasplante.",
+ "pearl": "Se usan 4 a 6 ciclos antes de decidir sobre el trasplante.",
+ "trap": "Quedarse en el triplete, que fue el estándar anterior.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Inducción",
+   "texto": "Four-drug (quadruplet) regimens that combine anti-CD38 monoclonal antibodies, proteasome inhibitors, immunomodulatory drugs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene cuatro fármacos pero sin anti-CD38, que es parte del estándar.",
+  "No: es el triplete que se reserva al paciente frágil no candidato.",
+  "No: el triplete fue superado por el esquema de cuatro fármacos.",
+  "Correcta: es el esquema de cuatro fármacos."
+ ]
+},
+{
+ "id": "mi-c1006",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: anciano frágil",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 83 años con mieloma sintomático nuevo, <span class='hy'>frágil</span>, que camina con ayuda y no es candidata a trasplante. ¿Qué esquema prefieres?",
+ "options": [
+  "Cuatro fármacos y trasplante autólogo",
+  "Terapia con células CAR-T de entrada",
+  "Melfalán en dosis altas con rescate autólogo",
+  "Daratumumab, lenalidomida y dexametasona"
+ ],
+ "correct": 3,
+ "whyCorrect": "En pacientes frágiles se reserva un triplete con anti-CD38, lenalidomida y dexametasona.",
+ "pearl": "El paciente apto y no candidato a trasplante sí puede recibir cuatro fármacos.",
+ "trap": "Aplicar el esquema intensivo sin valorar la fragilidad.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, No candidato a trasplante",
+   "texto": "with Dara-Rd or Isa-Rd reserved for use in frail patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es candidata a trasplante.",
+  "No: no es una primera línea establecida.",
+  "No: es la quimioterapia del trasplante y no la tolera.",
+  "Correcta: es el triplete indicado en fragilidad."
+ ]
+},
+{
+ "id": "mi-c1007",
+ "tipo": "datos",
+ "topic": "Hematología · Mieloma múltiple: citogenética de alto riesgo",
+ "difficulty": "residencia",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 64 años con mieloma nuevo. Pides estudio citogenético y molecular de las células plasmáticas. ¿Qué hallazgo define <span class='hy'>enfermedad de alto riesgo</span>?",
+ "options": [
+  "Hiperdiploidía aislada",
+  "Translocación t(11;14) como única lesión",
+  "Deleción 17p o mutación de TP53",
+  "Deleción 13q aislada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La deleción 17p o la mutación de TP53 define alto riesgo genómico.",
+ "pearl": "Dos o más alteraciones de alto riesgo se llaman doble impacto y tienen el peor pronóstico.",
+ "trap": "Tomar cualquier alteración citogenética como de alto riesgo.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Estratificación",
+   "texto": "defines high-risk disease as the presence of a del(17p) or TP53 mutation or both"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia con riesgo estándar.",
+  "No: no define alto riesgo por sí sola.",
+  "Correcta: es criterio de alto riesgo.",
+  "No: aislada no define alto riesgo."
+ ]
+},
+{
+ "id": "mi-c1008",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: trasplante en riesgo estándar",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 61 años con mieloma de <span class='hy'>riesgo estándar</span>. Tras la inducción de cuatro fármacos logra respuesta completa con enfermedad residual medible negativa. No quiere trasplantarse ahora. ¿Qué es razonable?",
+ "options": [
+  "Suspender el tratamiento y solo vigilar",
+  "Aplazar el trasplante, decidido con ella",
+  "Trasplante alogénico en primera remisión",
+  "Cambiar de inmediato a un biespecífico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con riesgo estándar y respuesta profunda, el trasplante autólogo puede aplazarse. Se recogen las células madre antes.",
+ "pearl": "Con respuesta subóptima o alto riesgo se debe seguir con el trasplante.",
+ "trap": "Creer que aplazar el trasplante equivale a dejar de tratar.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Trasplante",
+   "texto": "MRD-negative complete response after four-drug induction can reasonably defer ASCT"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sigue la consolidación y el mantenimiento.",
+  "Correcta: es una opción aceptada en este grupo.",
+  "No: no es el trasplante usado en primera línea.",
+  "No: se reserva para la recaída."
+ ]
+},
+{
+ "id": "mi-c1009",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: doble impacto",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 55 años con mieloma, deleción 17p y ganancia de 1q. Tras la inducción tiene <span class='hy'>enfermedad residual medible negativa</span>. ¿Qué plan sigue?",
+ "options": [
+  "Aplazar el trasplante por la buena respuesta",
+  "Trasplante, consolidación y doble mantenimiento",
+  "Trasplante y mantenimiento de un solo año",
+  "Consolidación sin trasplante ni mantenimiento posterior"
+ ],
+ "correct": 1,
+ "whyCorrect": "En alto riesgo se intensifica cada fase, con trasplante aunque la enfermedad residual sea negativa, y mantenimiento con dos fármacos hasta la progresión.",
+ "pearl": "El mantenimiento del riesgo estándar suele ser de 2 a 3 años con lenalidomida.",
+ "trap": "Desescalar por una buena respuesta inicial en una enfermedad agresiva.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Alto riesgo",
+   "texto": "ASCT (regardless of postinduction MRD status), up to 4 cycles of qua- druplet consolidation, and doublet maintenance until disease progression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respuesta no anula el alto riesgo.",
+  "Correcta: es el tratamiento intensificado.",
+  "No: el mantenimiento debe seguir hasta la progresión.",
+  "No: omite las dos fases que más pesan en alto riesgo."
+ ]
+},
+{
+ "id": "mi-c1010",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: mieloma latente de bajo riesgo",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 67 años con <span class='hy'>mieloma latente de bajo riesgo</span>, sin daño de órgano ni marcadores que definan mieloma activo. ¿Qué conducta tomas?",
+ "options": [
+  "Control activo cada 6 meses",
+  "Cuatro fármacos de inducción",
+  "Trasplante autólogo temprano",
+  "Alta sin nuevos controles"
+ ],
+ "correct": 0,
+ "whyCorrect": "El mieloma latente de riesgo bajo se vigila, con control cada 6 meses.",
+ "pearl": "En riesgo intermedio el control es cada 3 a 4 meses. En alto riesgo se puede ofrecer daratumumab o un ensayo.",
+ "trap": "Tratar como mieloma activo a quien no tiene criterios.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Mieloma latente",
+   "texto": "Low risk: every 6 months Intermediate risk: every 3 to 4 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es vigilancia con la periodicidad indicada.",
+  "No: no hay mieloma activo.",
+  "No: no hay indicación de tratamiento intensivo.",
+  "No: puede progresar y requiere seguimiento."
+ ]
+},
+{
+ "id": "mi-c1011",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída con neuropatía",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 70 años con mieloma en recaída y <span class='hy'>neuropatía periférica dolorosa</span> grado 2. ¿Qué fármaco evitas en el nuevo esquema?",
+ "options": [
+  "Daratumumab",
+  "Pomalidomida",
+  "Bortezomib",
+  "Carfilzomib"
+ ],
+ "correct": 2,
+ "whyCorrect": "El bortezomib se evita en pacientes con neuropatía. Sí es útil cuando hay disfunción renal.",
+ "pearl": "El carfilzomib se evita con cardiopatía grave o hipertensión sin control.",
+ "trap": "Elegir por eficacia sin mirar las comorbilidades.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "Bortezomib is avoided in neuropathy but indicated in renal dysfunction"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su toxicidad principal no es la neuropatía.",
+  "No: su toxicidad principal es hematológica.",
+  "Correcta: empeora la neuropatía.",
+  "No: es la alternativa cuando hay neuropatía."
+ ]
+},
+{
+ "id": "mi-c1012",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída con cardiopatía",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 72 años con mieloma en recaída, <span class='hy'>hipertensión sin control</span> y falla cardíaca avanzada. ¿Qué fármaco conviene evitar?",
+ "options": [
+  "Daratumumab",
+  "Pomalidomida",
+  "Carfilzomib",
+  "Dexametasona en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "El carfilzomib se evita con cardiopatía grave o hipertensión sin control.",
+ "pearl": "Con neuropatía, el que se evita es el bortezomib.",
+ "trap": "Asumir que todos los inhibidores de proteasoma tienen la misma toxicidad.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "carfilzomib is avoided in severe car- diac disease or uncontrolled hypertension"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene esa toxicidad cardíaca.",
+  "No: no es el de mayor riesgo cardíaco aquí.",
+  "Correcta: tiene toxicidad cardiovascular.",
+  "No: en dosis baja se puede usar."
+ ]
+},
+{
+ "id": "mi-c1013",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: t(11;14) en recaída",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 66 años con mieloma en recaída. La citogenética muestra <span class='hy'>t(11;14)</span>. ¿Qué fármaco dirigido debes considerar?",
+ "options": [
+  "Venetoclax",
+  "Imatinib",
+  "Rituximab",
+  "Acalabrutinib"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el mieloma con t(11;14) en recaída se deben considerar esquemas con venetoclax, un inhibidor de BCL-2.",
+ "pearl": "Es uno de los pocos tratamientos del mieloma guiados por una alteración genética.",
+ "trap": "Usar fármacos dirigidos de otras neoplasias de células B.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "Venetoclax-based regimens should be considered for t(11;14)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre BCL-2.",
+  "No: actúa sobre BCR-ABL.",
+  "No: las células plasmáticas suelen ser CD20 negativas.",
+  "No: no es un tratamiento establecido del mieloma."
+ ]
+},
+{
+ "id": "mi-c1014",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: profilaxis antes de biespecíficos",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 63 años que inicia un <span class='hy'>anticuerpo biespecífico</span> anti-BCMA por mieloma refractario. ¿Qué premedicación reduce el riesgo de síndrome de liberación de citocinas?",
+ "options": [
+  "Rituximab",
+  "Inmunoglobulina intravenosa",
+  "Filgrastim",
+  "Tocilizumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tocilizumab, anti-receptor de interleucina 6, dado antes del biespecífico reduce el síndrome de liberación de citocinas.",
+ "pearl": "Una dosis de 8 mg/kg lo redujo a cerca del 10%, frente a cerca del 60% con uso reactivo.",
+ "trap": "Esperar a que aparezca el síndrome para actuar.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Biespecíficos",
+   "texto": "Prophylactic tocilizumab (anti–inter- leukin-6 receptor antibody) is effective when ad- ministered before bispecific antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no previene este síndrome.",
+  "No: repone anticuerpos, no frena las citocinas.",
+  "No: trata la neutropenia.",
+  "Correcta: bloquea la señal de la interleucina 6."
+ ]
+},
+{
+ "id": "mi-c1015",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: secuencia de inmunoterapia",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 57 años apto, en recaída, sin exposición previa a terapias anti-BCMA. Tiene acceso a <span class='hy'>células CAR-T y a un biespecífico</span>, y la enfermedad avanza lentamente. ¿Qué secuencia favorece la evidencia?",
+ "options": [
+  "CAR-T primero y biespecífico después",
+  "Biespecífico primero y CAR-T al fallar",
+  "Ambos de forma simultánea",
+  "Reservar las CAR-T como último recurso"
+ ],
+ "correct": 0,
+ "whyCorrect": "La evidencia favorece usar las células CAR-T antes que los biespecíficos, porque la exposición previa a biespecíficos reduce su eficacia.",
+ "pearl": "Si la enfermedad progresa muy rápido, el biespecífico se prefiere porque está disponible de inmediato.",
+ "trap": "Dejar las CAR-T para el final, cuando los linfocitos T están agotados.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Secuencia",
+   "texto": "Available evidence favors sequencing CAR T-cell therapy before bispecific antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: preserva la función de los linfocitos T.",
+  "No: la eficacia posterior de las CAR-T disminuye.",
+  "No: no es una estrategia establecida.",
+  "No: se recomienda usarlas de forma temprana."
+ ]
+},
+{
+ "id": "mi-c1016",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída tras terapia anti-BCMA",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 69 años que recae después de un <span class='hy'>tratamiento dirigido contra BCMA</span>. Si eliges otra inmunoterapia, ¿cuál es la más lógica?",
+ "options": [
+  "Otro producto dirigido contra BCMA",
+  "Un biespecífico contra GPRC5D",
+  "Un anticuerpo contra CD20",
+  "Un inhibidor de PD-1 solo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras un fármaco contra BCMA conviene cambiar de diana, por ejemplo a GPRC5D, porque el antígeno puede perderse o mutar.",
+ "pearl": "El talquetamab es el biespecífico contra GPRC5D.",
+ "trap": "Repetir la misma diana a la que el tumor ya escapó.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Secuencia",
+   "texto": "Relapse after treatment with a BCMA- directed product should generally prompt a shift in target"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el antígeno puede estar perdido o mutado.",
+  "Correcta: cambia el antígeno atacado.",
+  "No: no es una diana útil en el mieloma.",
+  "No: no tiene un papel establecido."
+ ]
+},
+{
+ "id": "mi-c1017",
+ "tipo": "datos",
+ "topic": "Hematología · Mieloma múltiple: toxicidad de belantamab",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 71 años que recibirá <span class='hy'>belantamab mafodotina</span> por mieloma en recaída. ¿Qué vigilancia específica exige este fármaco?",
+ "options": [
+  "Audiometría seriada",
+  "Ecocardiograma seriado",
+  "Control oftalmológico",
+  "Espirometría seriada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Su toxicidad característica es ocular. Requiere control oftalmológico y ajustes de dosis.",
+ "pearl": "La respuesta suele mantenerse aunque se interrumpa el tratamiento.",
+ "trap": "Vigilar solo el hemograma.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Toxicidad",
+   "texto": "Although ocular toxic effects call for ophthalmologic monitoring and dose modifications"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la ototoxicidad no es su problema típico.",
+  "No: es propio de fármacos con toxicidad cardíaca.",
+  "Correcta: la toxicidad es ocular.",
+  "No: la toxicidad pulmonar no es la característica."
+ ]
+},
+{
+ "id": "mi-c1018",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Insuficiencia cardíaca: punto de corte de NT-proBNP según la edad",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer ambulatoria de 68 años con disnea de esfuerzo leve. Su <span class='hy'>NT-proBNP es de 180 pg/mL</span> y el electrocardiograma es normal. ¿Cómo interpretas el péptido?",
+ "options": [
+  "Alto: la falla cardíaca es probable",
+  "Bajo para su edad: poco probable",
+  "No sirve en mayores de 65 años",
+  "Confirma fracción de eyección preservada"
+ ],
+ "correct": 1,
+ "whyCorrect": "El umbral ambulatorio sube con la edad: 125 pg/mL antes de los 50 años, 250 entre los 50 y 75 y 500 después de los 75. A los 68 años, 180 pg/mL no llega al corte.",
+ "pearl": "La obesidad baja el péptido y la disfunción renal lo sube.",
+ "trap": "Aplicar 125 pg/mL a cualquier edad.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Péptidos natriuréticos",
+   "texto": "≥250 pg/mL between 50 and 75 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: 125 pg/mL es el corte de los menores de 50 años.",
+  "Correcta: a su edad el corte es 250 pg/mL.",
+  "No: sirve, con puntos de corte por edad.",
+  "No: el péptido no define la fracción de eyección."
+ ]
+},
+{
+ "id": "mi-c1019",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Insuficiencia cardíaca: fracción de eyección que se recuperó",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 59 años tratado hace un año por falla cardíaca con <span class='hy'>FEVI de 30 %</span>. Hoy está asintomático y su FEVI es de 55 %. ¿Puede llamarse falla con fracción de eyección preservada?",
+ "options": [
+  "No: antes tuvo una FEVI menor de 50 %",
+  "Sí, porque hoy la FEVI supera el 50 %",
+  "Sí, porque ya no tiene síntomas",
+  "No, porque requiere cateterismo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico de fracción preservada exige que la FEVI no haya sido antes menor de 50 %. Este paciente tiene una fracción que mejoró.",
+ "pearl": "Que la función mejore no autoriza a suspender el tratamiento.",
+ "trap": "Clasificar solo con el último ecocardiograma.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Definición",
+   "texto": "requires that LVEF has not previously been"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tuvo una fracción reducida.",
+  "No: cuenta la historia de la FEVI.",
+  "No: los síntomas no definen el fenotipo.",
+  "No: el cateterismo se reserva para casos dudosos."
+ ]
+},
+{
+ "id": "mi-c1020",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: mantener el tratamiento al mejorar",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 52 años con falla cardíaca de fracción reducida. Tras un año está <span class='hy'>asintomática y con FEVI normal</span>. Pide suspender los medicamentos. No hubo una causa reversible corregida. ¿Qué haces?",
+ "options": [
+  "Suspender el betabloqueador primero",
+  "Dejar solo el diurético a demanda",
+  "Mantener la terapia a la dosis tolerada",
+  "Reducir todas las dosis a la mitad y vigilar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda continuar el tratamiento fundamental a la máxima dosis tolerada, incluso si queda asintomática o mejora la FEVI.",
+ "pearl": "Retirarlo solo se considera en casos muy seleccionados, con la causa reversible ya tratada y vigilancia estrecha.",
+ "trap": "Tomar la mejoría como curación.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Continuidad",
+   "texto": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el betabloqueador sostiene la mejoría.",
+  "No: el diurético no modifica el pronóstico.",
+  "Correcta: evita hospitalizaciones y muertes.",
+  "No: la reducción no está indicada."
+ ]
+},
+{
+ "id": "mi-c1021",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: antagonista mineralocorticoide en fracción preservada",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 74 años con falla cardíaca y <span class='hy'>FEVI de 60 %</span>. Ya toma empagliflozina y un diurético, pero sigue en clase funcional II. Potasio y función renal permiten más fármacos. ¿Qué agregas?",
+ "options": [
+  "Un antagonista mineralocorticoide",
+  "Un inhibidor del receptor y neprilisina",
+  "Un betabloqueador para la disnea",
+  "Digoxina en dosis baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antagonista mineralocorticoide, esteroideo o no esteroideo, se recomienda en la falla sintomática con cualquier fracción de eyección.",
+ "pearl": "Con fracción preservada, los inhibidores del sistema renina-angiotensina solo se pueden considerar.",
+ "trap": "Creer que con fracción preservada no hay tratamiento que cambie desenlaces.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Terapia en fracción preservada",
+   "texto": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es recomendación fuerte en cualquier fracción.",
+  "No: tiene un nivel de recomendación menor.",
+  "No: no tiene indicación aquí por sí sola.",
+  "No: no está indicada en ritmo y fracción así."
+ ]
+},
+{
+ "id": "mi-c1022",
+ "tipo": "datos",
+ "topic": "Cardiología · Insuficiencia cardíaca: ritmo de titulación",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Inicias los cuatro fármacos en un paciente con falla cardíaca de fracción reducida, estable. ¿Cada cuánto debes <span class='hy'>intentar subir las dosis</span>?",
+ "options": [
+  "Cada 1 a 2 semanas",
+  "Cada 2 a 3 meses",
+  "Solo si reaparecen síntomas",
+  "Cada 6 meses con ecocardiograma"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda subir la dosis al menos cada 1 a 2 semanas, guiado por síntomas, signos vitales y laboratorios, hasta la dosis objetivo.",
+ "pearl": "La titulación rápida reduce hospitalizaciones y muerte.",
+ "trap": "Esperar el ecocardiograma de control para titular.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Titulación",
+   "texto": "Uptitration of FMT at least every 1–2 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el intervalo recomendado.",
+  "No: es demasiado lento.",
+  "No: se titula aunque esté estable.",
+  "No: el ecocardiograma no marca el ritmo."
+ ]
+},
+{
+ "id": "mi-c1023",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: resincronización cardíaca",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 63 años en ritmo sinusal, con FEVI de 28 % pese a terapia óptima y clase funcional III. El electrocardiograma muestra <span class='hy'>bloqueo de rama izquierda con QRS de 165 ms</span>. ¿Qué dispositivo indicas?",
+ "options": [
+  "Marcapasos bicameral de estimulación derecha",
+  "Terapia de resincronización cardíaca",
+  "Asistencia ventricular permanente",
+  "Ninguno: solo ajustar el diurético"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con FEVI de 35 % o menos, ritmo sinusal, bloqueo de rama izquierda y QRS de 150 ms o más pese a terapia óptima, la resincronización está recomendada.",
+ "pearl": "Con QRS de 130 a 149 ms el nivel de recomendación baja.",
+ "trap": "Pensar solo en el desfibrilador y olvidar el QRS.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Resincronización",
+   "texto": "CRT is recommended in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, in SR with LBBB and QRS duration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la estimulación derecha puede empeorar la función.",
+  "Correcta: mejora síntomas y mortalidad.",
+  "No: es para falla avanzada seleccionada.",
+  "No: tiene una indicación clara de dispositivo."
+ ]
+},
+{
+ "id": "mi-c1024",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: desfibrilador tras un infarto reciente",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 58 años con infarto hace <span class='hy'>tres semanas</span> y FEVI de 30 %. No ha tenido arritmias ventriculares. ¿Indicas un desfibrilador implantable de prevención primaria?",
+ "options": [
+  "Sí, antes del alta hospitalaria",
+  "Sí, por la fracción de eyección",
+  "No, está contraindicado de por vida",
+  "No todavía: es muy pronto"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los primeros 40 días después del infarto el desfibrilador de prevención primaria no mejora el pronóstico y no se recomienda.",
+ "pearl": "Se reevalúa la FEVI tras la revascularización y la terapia óptima.",
+ "trap": "Indicarlo solo por el valor de la FEVI.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Desfibrilador",
+   "texto": "ICD implantation for primary prevention is not recommended within 40 days of an MI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no ha demostrado beneficio en esta fase.",
+  "No: la FEVI puede recuperarse.",
+  "No: la decisión se revisa después.",
+  "Correcta: deben pasar al menos 40 días."
+ ]
+},
+{
+ "id": "mi-c1025",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: calcioantagonista que se debe evitar",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 66 años con falla cardíaca y <span class='hy'>FEVI de 32 %</span>. Persiste con presión alta y alguien propone agregar diltiazem. ¿Qué decides?",
+ "options": [
+  "Iniciarlo en dosis baja",
+  "Cambiarlo por verapamilo",
+  "Usarlo solo si la frecuencia es alta",
+  "No usarlo por su efecto inotrópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Verapamilo y diltiazem no se recomiendan con fracción reducida porque su efecto inotrópico negativo puede desencadenar descompensaciones.",
+ "pearl": "Primero se optimizan los fármacos fundamentales, que también bajan la presión.",
+ "trap": "Tratar la presión sin mirar la fracción de eyección.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Fármacos a evitar",
+   "texto": "are not recommended in patients with HFrEF due to their negative inotropic effects"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dosis no quita el riesgo.",
+  "No: tiene el mismo problema.",
+  "No: la frecuencia alta no cambia la advertencia.",
+  "Correcta: pueden precipitar falla."
+ ]
+},
+{
+ "id": "mi-c1026",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: dosis inicial de diurético intravenoso",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 70 años que toma <span class='hy'>furosemida 40 mg al día</span> ingresa congestiva y con presión conservada. ¿Qué dosis intravenosa inicial usas?",
+ "options": [
+  "20 mg de furosemida",
+  "40 mg de furosemida",
+  "80 mg de furosemida",
+  "600 mg de furosemida"
+ ],
+ "correct": 2,
+ "whyCorrect": "En quien ya usa diurético de asa se inicia con el doble de la dosis oral diaria. Sin uso previo, con 40 mg.",
+ "pearl": "La enfermedad renal puede exigir una dosis inicial mayor.",
+ "trap": "Repetir por vía venosa la misma dosis que ya toma.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
+   "texto": "or double daily oral dose in chronic users"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menor que su dosis habitual.",
+  "No: es la dosis para quien no toma diurético.",
+  "Correcta: duplica su dosis diaria.",
+  "No: es el máximo diario, no la dosis inicial."
+ ]
+},
+{
+ "id": "mi-c1027",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: respuesta insuficiente al diurético",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 67 años con descompensación. Dos horas después del diurético intravenoso el <span class='hy'>sodio urinario es de 40 mmol/L</span> y sigue congestivo. ¿Qué sigue?",
+ "options": [
+  "Esperar 24 horas y revisar primero el peso",
+  "Doblar la dosis del diurético de asa",
+  "Restringir más el sodio y observar",
+  "Suspenderlo e iniciar dobutamina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un sodio urinario menor de 70 mmol/L a las 2 horas indica respuesta insuficiente. Se puede doblar la dosis intravenosa o añadir un diurético de otro tipo.",
+ "pearl": "También sirve el gasto urinario: la meta es 100 mL por hora o más en las primeras 6 horas.",
+ "trap": "Juzgar la respuesta solo al día siguiente con el peso.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
+   "texto": "If there is an insufficient diuretic response, the loop diuretic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa la descongestión.",
+  "Correcta: escala temprano según la natriuresis.",
+  "No: no corrige la resistencia al diurético.",
+  "No: no hay hipoperfusión que pida inotrópico."
+ ]
+},
+{
+ "id": "mi-c1028",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: opiáceos en la descompensación",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 76 años con edema pulmonar por falla cardíaca. Está disneica, sin dolor ni ansiedad intensa. Un interno propone <span class='hy'>morfina de rutina</span>. ¿Qué respondes?",
+ "options": [
+  "Aplicarla para reducir la precarga y la disnea",
+  "Usarla solo junto con oxígeno",
+  "No usarla de rutina por riesgo de daño",
+  "Darla si la presión es alta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los opiáceos no se recomiendan de rutina en la descompensación. Se reservan para dolor o ansiedad intensos o refractarios.",
+ "pearl": "El oxígeno se indica si la saturación está por debajo de 90 %.",
+ "trap": "Mantener el esquema antiguo de morfina para todo edema pulmonar.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descompensación",
+   "texto": "Routine use of opiates is not recommended in patients with DHF unless severe/intractable pain or anxiety"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el beneficio no compensa el riesgo.",
+  "No: el oxígeno no elimina el riesgo.",
+  "Correcta: puede causar daño.",
+  "No: la presión no es la indicación."
+ ]
+},
+{
+ "id": "mi-c1029",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: anemia y eritropoyetina",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 69 años con falla cardíaca de fracción reducida, hemoglobina de 10,5 g/dL y <span class='hy'>hierro normal</span>. Proponen un estimulante de la eritropoyesis para la anemia. ¿Qué haces?",
+ "options": [
+  "Iniciarlo con meta de hemoglobina 13",
+  "Iniciarlo en dosis baja y vigilar",
+  "Usarlo solo si la clase es III o IV",
+  "No usarlo: aumenta la trombosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la anemia asociada a falla cardíaca se deben evitar estos agentes: no redujeron muertes ni hospitalizaciones y aumentaron los eventos tromboembólicos.",
+ "pearl": "Siempre se debe buscar la causa de la anemia, incluido el déficit de hierro.",
+ "trap": "Corregir la cifra de hemoglobina como si mejorara el pronóstico.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Anemia",
+   "texto": "agents should be avoided for the treatment of anaemia related"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subir la meta aumenta el riesgo.",
+  "No: la dosis no elimina el riesgo.",
+  "No: la clase funcional no lo justifica.",
+  "Correcta: hay daño sin beneficio."
+ ]
+},
+{
+ "id": "mi-c1030",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: déficit de hierro",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 64 años con falla de fracción reducida, fatiga y <span class='hy'>ferritina de 60 ng/mL</span>, con hemoglobina normal. ¿Qué indicas para mejorar síntomas y calidad de vida?",
+ "options": [
+  "Hierro oral durante tres meses",
+  "Ninguno: no tiene anemia",
+  "Hierro por vía intravenosa",
+  "Transfusión de glóbulos rojos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda hierro intravenoso en la falla sintomática de fracción reducida con déficit de hierro, aun sin anemia, para mejorar síntomas y calidad de vida.",
+ "pearl": "El déficit se define con ferritina menor de 100 ng/mL, o 100 a 299 con saturación menor de 20 %.",
+ "trap": "Buscar hierro solo cuando hay anemia.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Hierro",
+   "texto": "supplementation is recommended in patients with symptomatic HFrEF and ID to alleviate HF symp"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía oral no es la recomendada aquí.",
+  "No: el déficit se trata aunque no haya anemia.",
+  "Correcta: es la vía con beneficio demostrado.",
+  "No: no hay indicación de transfundir."
+ ]
+},
+{
+ "id": "mi-c1031",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: plan de egreso",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 61 años listo para el alta tras una descompensación, ya sin congestión. ¿Cómo organizas el <span class='hy'>tratamiento de fondo</span>?",
+ "options": [
+  "Iniciarlo en la consulta de control a los tres meses",
+  "Iniciar y titular rápido desde antes del alta",
+  "Un fármaco nuevo cada seis semanas",
+  "Solo diurético hasta repetir el eco"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda iniciar y titular rápidamente antes del alta, con controles frecuentes en las primeras 6 semanas, para reducir reingresos y muerte.",
+ "pearl": "Antes del alta hay que descartar congestión persistente.",
+ "trap": "Dejar la optimización para después.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Egreso",
+   "texto": "rapid initiation and uptitration of FMT before discharge"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el periodo de mayor riesgo.",
+  "Correcta: reduce reingresos y mortalidad.",
+  "No: la secuencia lenta retrasa el beneficio.",
+  "No: el diurético no modifica el pronóstico."
+ ]
+},
+{
+ "id": "mi-c1032",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: déficit incapacitante con puntaje bajo",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Mujer de 59 años, pianista, con <span class='hy'>torpeza aislada de la mano dominante</span> que le impide tocar, de 2 horas de evolución. NIHSS 2 y tomografía sin sangrado. ¿Qué haces?",
+ "options": [
+  "Trombólisis intravenosa",
+  "Doble antiagregación y observación",
+  "Solo aspirina por NIHSS menor de 5",
+  "Esperar la resonancia para decidir"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el déficit es incapacitante, se trata con trombolítico dentro de las 4,5 horas sin importar el puntaje NIHSS.",
+ "pearl": "La pregunta clave es si el déficit le impide hacer sus actividades, no cuánto suma la escala.",
+ "trap": "Excluir de la trombólisis por un NIHSS bajo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombólisis",
+   "texto": "regardless of National Institutes of Health Stroke Scale"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el déficit es incapacitante y está en ventana.",
+  "No: es la conducta del déficit no incapacitante.",
+  "No: el puntaje aislado no decide.",
+  "No: retrasa un tratamiento que depende del tiempo."
+ ]
+},
+{
+ "id": "mi-c1033",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: déficit menor no incapacitante",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 66 años con <span class='hy'>hipoestesia aislada del antebrazo</span> de 2 horas, que no limita sus actividades. NIHSS 1, ritmo sinusal y tomografía sin sangrado. ¿Qué prefieres?",
+ "options": [
+  "Alteplasa a dosis habitual",
+  "Tenecteplasa en bolo único",
+  "Doble antiagregación plaquetaria",
+  "Anticoagulación plena por vía intravenosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "En déficits no incapacitantes la trombólisis no ha demostrado beneficio. Se prefiere la doble antiagregación.",
+ "pearl": "Que esté dentro de la ventana no obliga a trombolizar.",
+ "trap": "Trombolizar por estar a tiempo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Déficit no incapacitante",
+   "texto": "Dual antiplatelet therapy is preferred and recommended in this population"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mostró beneficio en este perfil.",
+  "No: el agente no cambia la indicación.",
+  "Correcta: es el tratamiento preferido.",
+  "No: no hay fuente cardioembólica."
+ ]
+},
+{
+ "id": "mi-c1034",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: no retrasar la trombólisis",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Hombre de 70 años con hemiparesia hace 90 minutos, elegible para trombólisis y con tomografía simple sin sangrado. La <span class='hy'>angiotomografía tardará 40 minutos</span>. ¿Qué haces?",
+ "options": [
+  "Esperar la angiotomografía",
+  "Trasladar antes de tratar",
+  "Pedir perfusión y luego decidir",
+  "Iniciar la trombólisis ya"
+ ],
+ "correct": 3,
+ "whyCorrect": "Dentro de las 4,5 horas el trombolítico se inicia lo antes posible, sin demorarlo por estudios multimodales adicionales.",
+ "pearl": "La búsqueda de oclusión de gran vaso sigue, pero en paralelo.",
+ "trap": "Completar toda la neuroimagen antes de tratar.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombólisis",
+   "texto": "initiated as quickly as possible, assuring safe administration and avoiding potential delays"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cada minuto perdido empeora el pronóstico.",
+  "No: el tratamiento no debe esperar el traslado.",
+  "No: la perfusión es para ventana extendida.",
+  "Correcta: la tomografía simple basta para decidir."
+ ]
+},
+{
+ "id": "mi-c1035",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: presión arterial tras la trombectomía",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Mujer de 68 años con oclusión de la arteria cerebral media, <span class='hy'>recanalizada por completo</span> con trombectomía. No tiene otra indicación de meta de presión. Su sistólica es 160 mmHg. ¿Qué meta evitas?",
+ "options": [
+  "Sistólica menor de 180 mmHg",
+  "Sistólica menor de 140 mmHg",
+  "Sistólica de 160 a 180 mmHg",
+  "Sistólica menor de 185 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras una recanalización exitosa, bajar la sistólica a menos de 140 mmHg durante las primeras 72 horas es dañino y no se recomienda.",
+ "pearl": "Que la arteria esté abierta no justifica una meta más agresiva.",
+ "trap": "Creer que a menor presión hay menor riesgo de sangrado sin costo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Presión arterial",
+   "texto": "for the first 72 hours is harmful and not recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el límite habitual.",
+  "Correcta: la reducción intensiva causa daño.",
+  "No: es un rango aceptable.",
+  "No: no es una meta intensiva."
+ ]
+},
+{
+ "id": "mi-c1036",
+ "tipo": "datos",
+ "topic": "Neurología · ACV isquémico: meta de glucemia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Paciente diabético con ACV isquémico y <span class='hy'>glucemia persistente de 260 mg/dL</span>. Vas a iniciar insulina. ¿Qué rango es razonable?",
+ "options": [
+  "80 a 130 mg/dL",
+  "100 a 140 mg/dL",
+  "140 a 180 mg/dL",
+  "180 a 220 mg/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es razonable tratar la hiperglucemia persistente hasta un rango de 140 a 180 mg/dL, con vigilancia estrecha.",
+ "pearl": "El control intensivo de 80 a 130 mg/dL no mejora el desenlace y causa hipoglucemia grave.",
+ "trap": "Buscar cifras normales como en el paciente ambulatorio.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Glucemia",
+   "texto": "to achieve blood glucose levels in a range of 140 to 180 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la hipoglucemia sin beneficio.",
+  "No: sigue siendo un rango estricto.",
+  "Correcta: es el rango sugerido.",
+  "No: tolera hiperglucemia que empeora el desenlace."
+ ]
+},
+{
+ "id": "mi-c1037",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: trombectomía en circulación anterior",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 72 años, independiente, con oclusión del segmento M1 hace <span class='hy'>4 horas</span>. NIHSS 16 y ASPECTS 7. Ya recibe trombólisis. ¿Qué sigue?",
+ "options": [
+  "Esperar la respuesta al trombolítico",
+  "Trombectomía mecánica",
+  "Doble antiagregación en una hora",
+  "Craniectomía descompresiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con oclusión proximal dentro de las 6 horas, NIHSS de 6 o más, buena función previa y ASPECTS de 3 a 10, la trombectomía está recomendada.",
+ "pearl": "No se espera a ver si el trombolítico funciona.",
+ "trap": "Considerar que la trombólisis reemplaza a la trombectomía.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombectomía",
+   "texto": "prestroke mRS score of 0 to 1, and ASPECTS 3 to 10, EVT is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la espera reduce el beneficio.",
+  "Correcta: cumple todos los criterios.",
+  "No: no trata la oclusión de gran vaso.",
+  "No: no hay edema maligno."
+ ]
+},
+{
+ "id": "mi-c1038",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: oclusión de la arteria basilar",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Mujer de 61 años sin discapacidad previa, con oclusión de la <span class='hy'>arteria basilar de 16 horas</span>. NIHSS 14 y daño isquémico leve en la imagen. ¿Qué indicas?",
+ "options": [
+  "Trombectomía mecánica",
+  "Manejo médico: pasaron 6 horas",
+  "Trombólisis fuera de ventana",
+  "Anticoagulación y observación"
+ ],
+ "correct": 0,
+ "whyCorrect": "En oclusión basilar con NIHSS de 10 o más, poca isquemia y menos de 24 horas, la trombectomía mejora la función y reduce la mortalidad.",
+ "pearl": "La ventana de la circulación posterior no es la misma que se enseña para la trombólisis.",
+ "trap": "Cerrar el caso por el número de horas.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Circulación posterior",
+   "texto": "EVT within 24 hours from onset of symptoms is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: está dentro de las 24 horas.",
+  "No: la ventana es más amplia.",
+  "No: no cumple criterio para trombolítico.",
+  "No: deja la oclusión sin tratar."
+ ]
+},
+{
+ "id": "mi-c1039",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: doble antiagregación en el ACV menor",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 63 años con ACV menor no cardioembólico, <span class='hy'>NIHSS 3</span>, hace 12 horas, sin trombólisis y con estenosis carotídea del 60 %. ¿Qué esquema es razonable?",
+ "options": [
+  "Aspirina sola, sin fecha de suspensión",
+  "Anticoagulante oral directo",
+  "Aspirina y clopidogrel por un año",
+  "Aspirina y clopidogrel por 21 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es razonable la doble antiagregación con aspirina y clopidogrel por 21 días y luego un solo antiagregante, para reducir la recurrencia a 90 días.",
+ "pearl": "Prolongar la doble terapia suma sangrado.",
+ "trap": "Mantener los dos antiagregantes sin fecha de salida.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Antiagregación",
+   "texto": "for 21 days followed by SAPT is reasonable to reduce the 90-day risk of recurrent stroke"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: protege menos en la fase temprana.",
+  "No: no hay indicación de anticoagular.",
+  "No: aumenta el sangrado.",
+  "Correcta: es el esquema con límite definido."
+ ]
+},
+{
+ "id": "mi-c1040",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: medias de compresión",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Mujer de 79 años con hemiplejía tras un ACV isquémico y <span class='hy'>movilidad muy reducida</span>. Piden medias elásticas de compresión para prevenir trombosis. ¿Qué respondes?",
+ "options": [
+  "Sí, en ambas piernas desde el ingreso",
+  "Sí, solo en la pierna paralizada",
+  "Sí, si no puede recibir heparina",
+  "No: causan lesiones en la piel"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las medias elásticas de compresión causan daño en la piel y úlceras en estos pacientes y se deben evitar.",
+ "pearl": "La compresión neumática intermitente es otra intervención, distinta de las medias elásticas.",
+ "trap": "Ordenar medias como medida inocua.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Profilaxis",
+   "texto": "elastic compression stockings for DVT prophylaxis should be avoided"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de lesión es alto.",
+  "No: ocurre el mismo daño.",
+  "No: la contraindicación a heparina no las vuelve seguras.",
+  "Correcta: producen daño demostrado."
+ ]
+},
+{
+ "id": "mi-c1041",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: tamizaje de disfagia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Hombre de 74 años ingresado por ACV isquémico, despierto y con disartria leve. La familia pregunta si <span class='hy'>puede comer</span>. ¿Qué haces antes?",
+ "options": [
+  "Tamizaje de deglución al pie de la cama",
+  "Dieta blanda con supervisión",
+  "Sonda nasogástrica a todos",
+  "Prueba con agua al final de la primera semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de iniciar líquidos o alimentos se recomienda un tamizaje de deglución para detectar riesgo de aspiración.",
+ "pearl": "Lo puede hacer un profesional entrenado, no solo el médico.",
+ "trap": "Asumir que puede tragar porque está alerta.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Disfagia",
+   "texto": "low screening prior to initiation of liquid or food intake is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se hace antes de la vía oral.",
+  "No: la textura no descarta aspiración.",
+  "No: no todos la necesitan.",
+  "No: debe hacerse antes de cualquier ingesta."
+ ]
+},
+{
+ "id": "mi-c1042",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: oxígeno sin hipoxemia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Mujer de 65 años con ACV isquémico leve, <span class='hy'>saturación de 97 % al aire ambiente</span> y sin indicación de trombectomía. ¿Qué haces con el oxígeno?",
+ "options": [
+  "Cánula a 2 L/min las primeras 24 horas",
+  "No administrarlo de rutina",
+  "Máscara para proteger la penumbra",
+  "Cámara hiperbárica si hay déficit"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin hipoxia y sin ser candidato a trombectomía, el oxígeno suplementario no mejora el desenlace funcional.",
+ "pearl": "La hipoxia sí se corrige y es frecuente, por lo que se vigila.",
+ "trap": "Dar oxígeno como protección cerebral.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Oxígeno",
+   "texto": "supplemental oxygen is not recommended to improve functional out"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no aporta beneficio.",
+  "Correcta: no hay hipoxemia que tratar.",
+  "No: no ha demostrado proteger.",
+  "No: no se recomienda fuera de la embolia gaseosa."
+ ]
+},
+{
+ "id": "mi-c1043",
+ "tipo": "datos",
+ "topic": "Neurología · ACV isquémico: antitrombótico adyuvante con el trombolítico",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Durante la trombólisis, un residente propone añadir <span class='hy'>argatrobán o eptifibatida</span> para mejorar el resultado. ¿Qué dice la evidencia?",
+ "options": [
+  "Mejoran la recanalización y la función a 90 días",
+  "Sirven solo en oclusión de gran vaso",
+  "No aportan beneficio y no se recomiendan",
+  "Reducen la mortalidad a 90 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los estudios no mostraron beneficio, por lo que no se recomiendan antitrombóticos adyuvantes para potenciar la trombólisis.",
+ "pearl": "Es un cambio reciente frente a lo que sugerían estudios pequeños.",
+ "trap": "Sumar fármacos suponiendo que más antitrombótico es mejor.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Terapia adyuvante",
+   "texto": "antithrombotic drugs are not recommended to enhance the outcomes from thrombolytic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se demostró.",
+  "No: tampoco en ese subgrupo se recomienda.",
+  "Correcta: no mejoran el desenlace.",
+  "No: no hay efecto en mortalidad."
+ ]
 }
 ],
   "fichas": [

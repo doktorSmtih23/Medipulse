@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_mieloma26", t:"Treatment Decisions in Multiple Myeloma", r:"New England Journal of Medicine, 2026; 395: 992-1008", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2605253"},
   {id:"jama_meningitis22", t:"Progress and Challenges in Bacterial Meningitis: A Review", r:"JAMA, 2022; 328: 2147-2155", y:2022, k:"review", u:"https://doi.org/10.1001/jama.2022.20521"},
   {id:"nejm_hormonas26", t:"Sex Hormone Influences on Venous Thrombotic and Cardiovascular Risk", r:"New England Journal of Medicine, 2026; 394: 1514-1528", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2202438"},
   {id:"drugs_anticoagerc24", t:"Anticoagulation in Chronic Kidney Disease", r:"Drugs, 2024; 84: 1199-1218", y:2024, k:"review", u:"https://doi.org/10.1007/s40265-024-02077-6"},
