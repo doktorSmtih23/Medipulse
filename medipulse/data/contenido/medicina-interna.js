@@ -42323,6 +42323,409 @@ MP_CONTENIDO.agregar({
   "No: eso aplica al bajo riesgo.",
   "No: estudia síncope."
  ]
+},
+{
+ "id": "mi-c1310",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: historia no compatible",
+ "difficulty": "basica",
+ "src": "jaci_drug22",
+ "vignette": "Paciente rotulado como alérgico a penicilina porque su <span class='hy'>madre es alérgica</span> y él tuvo una vez cefalea al tomarla. Necesita amoxicilina. ¿Qué haces?",
+ "options": [
+  "Retirar la etiqueta sin pruebas previas",
+  "Pedir pruebas cutáneas antes de decidir",
+  "Indicar un macrólido y mantener la etiqueta",
+  "Desensibilizar antes de la primera dosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cefalea, antecedente familiar o diarrea no son compatibles con alergia: no se requiere prueba; si hay ansiedad se ofrece un reto de una dosis.",
+ "pearl": "Mantener etiquetas falsas empeora el uso de antibióticos.",
+ "trap": "Estudiar o evitar por un antecedente familiar.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 5",
+   "texto": "We recommend against any testing in patients with a history inconsistent with penicillin allergy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay historia de alergia.",
+  "No: no aportan en este contexto.",
+  "No: perpetúa un rótulo falso.",
+  "No: no hay alergia que desensibilizar."
+ ]
+},
+{
+ "id": "mi-c1311",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: niño con exantema benigno",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Niño de 6 años que tuvo <span class='hy'>urticaria sin otros síntomas</span> con amoxicilina y hoy la necesita de nuevo. ¿Cuál es el paso recomendado?",
+ "options": [
+  "Prueba cutánea y luego reto si es negativa",
+  "Reto directo con amoxicilina sin prueba cutánea",
+  "Evitar todo betalactámico de por vida",
+  "Reto diario en casa durante diez días"
+ ],
+ "correct": 1,
+ "whyCorrect": "En niños con reacción cutánea benigna se recomienda el reto directo con amoxicilina sin pruebas cutáneas previas.",
+ "pearl": "Es una recomendación fuerte.",
+ "trap": "Exigir pruebas cutáneas a todos.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 8",
+   "texto": "We recommend against penicillin skin testing prior to direct amoxicillin challenge in pediatric patients with a history of benign cutaneous reaction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la prueba no es necesaria.",
+  "Correcta: es lo recomendado.",
+  "No: el riesgo de alergia real es bajo.",
+  "No: no se recomiendan retos de varios días."
+ ]
+},
+{
+ "id": "mi-c1312",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: antecedente de anafilaxia",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Adulta con <span class='hy'>anafilaxia</span> a penicilina hace 8 meses; se quiere aclarar si sigue siendo alérgica. ¿Qué se sugiere primero?",
+ "options": [
+  "Retirar la etiqueta sin más estudios",
+  "Reto directo con una dosis completa",
+  "Pruebas cutáneas con penicilina",
+  "Reto de varios días en casa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con anafilaxia o reacción reciente sugestiva de IgE se sugieren pruebas cutáneas antes de cualquier reto.",
+ "pearl": "El reto directo se reserva para bajo riesgo.",
+ "trap": "Retar directamente una historia de alto riesgo.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 6",
+   "texto": "We suggest penicillin skin testing for patients with a history of anaphylaxis or a recent reaction suspected to be IgE-mediated."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la historia es significativa.",
+  "No: es de alto riesgo.",
+  "Correcta: estratifica antes de exponer.",
+  "No: no se recomienda."
+ ]
+},
+{
+ "id": "mi-c1313",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: reacción benigna antigua",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Hombre de 40 años con <span class='hy'>exantema maculopapular hace 12 años</span> tras penicilina, sin ampollas ni síntomas sistémicos. ¿Qué puede considerarse?",
+ "options": [
+  "Prueba de parche seguida de reto de 10 días",
+  "Desensibilización en cuidado intensivo",
+  "Evitar penicilinas de forma permanente",
+  "Reto directo con amoxicilina"
+ ],
+ "correct": 3,
+ "whyCorrect": "En adultos con reacción cutánea benigna y lejana, mayor de 5 años, puede considerarse el reto directo.",
+ "pearl": "Si hay mucha ansiedad, puede hacerse antes la prueba cutánea.",
+ "trap": "Tratar una historia antigua y leve como anafilaxia.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 9",
+   "texto": "We suggest that direct amoxicillin challenge be considered in adults with a history of distant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ninguna de las dos está indicada.",
+  "No: no hay indicación.",
+  "No: probablemente no es alérgico.",
+  "Correcta: es de bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c1314",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: cambio de cefalosporina",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Mujer con <span class='hy'>exantema sin anafilaxia</span> por cefalexina necesita una cefalosporina de cadena lateral diferente. ¿Qué se sugiere?",
+ "options": [
+  "Prueba cutánea y luego desensibilización",
+  "Reto directo sin prueba cutánea previa",
+  "Cambiar a una clase no betalactámica",
+  "Administrar la misma cefalexina en casa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con alergia no anafiláctica a cefalosporina se sugiere reto directo con una de cadena lateral distinta para comprobar tolerancia.",
+ "pearl": "Con cadena lateral similar o anafilaxia sí se hace prueba cutánea antes.",
+ "trap": "Vetar toda la familia de cefalosporinas.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 10",
+   "texto": "direct challenges (without prior skin test) to cephalosporins with dissimilar side chains be performed to determine tolerance."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere.",
+  "Correcta: es lo sugerido.",
+  "No: restringe sin necesidad.",
+  "No: repite el fármaco implicado."
+ ]
+},
+{
+ "id": "mi-c1315",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: urticaria no verificada",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Paciente con <span class='hy'>urticaria</span> a penicilina en la infancia, nunca estudiada, ingresa con pielonefritis y requiere ceftriaxona. ¿Qué haces?",
+ "options": [
+  "Dar reto escalonado en dos pasos",
+  "Hacer prueba cutánea con ceftriaxona",
+  "Administrarla de forma habitual",
+  "Cambiar a ciprofloxacina por precaución"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con alergia a penicilina no verificada y no anafiláctica puede darse cualquier cefalosporina sin pruebas ni precauciones.",
+ "pearl": "La etiqueta no debe desviar el antibiótico indicado.",
+ "trap": "Elegir un antibiótico peor por una etiqueta dudosa.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 13",
+   "texto": "We suggest that for patients with a history of an unverified (not confirmed) nonanaphylactic penicillin allergy, a cephalosporin can be administered without testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hace falta fraccionar.",
+  "No: no es necesaria.",
+  "Correcta: puede darse directamente.",
+  "No: la alternativa no está justificada."
+ ]
+},
+{
+ "id": "mi-c1316",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: carbapenémico",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Bacteriemia por un germen productor de BLEE en un hombre que refiere <span class='hy'>choque anafiláctico con ampicilina</span>. ¿Cómo administras el meropenem?",
+ "options": [
+  "Sustituirlo por aztreonam obligatoriamente",
+  "Tras prueba cutánea con carbapenémico",
+  "Con desensibilización en la UCI",
+  "De forma habitual, sin pruebas previas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los carbapenémicos pueden darse sin pruebas ni precauciones aunque la reacción a penicilina haya sido anafiláctica.",
+ "pearl": "Retrasar el antibiótico correcto aumenta el riesgo.",
+ "trap": "Creer que el anillo betalactámico impide usarlo.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 17",
+   "texto": "We suggest that in patients with a history of penicillin or cephalosporin allergy, a carbapenem may be administered without testing or additional precautions."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no cubre igual las BLEE.",
+  "No: no se requiere.",
+  "No: no se requiere.",
+  "Correcta: es seguro darlo."
+ ]
+},
+{
+ "id": "mi-c1317",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: penicilina tras exantema por cefalosporina",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Niño con antecedente de <span class='hy'>urticaria por cefalexina</span>, nunca verificada, tiene faringitis estreptocócica. ¿Puede recibir amoxicilina?",
+ "options": [
+  "Solo tras prueba cutánea con penicilina",
+  "Sí, sin pruebas ni precauciones extra",
+  "No: toda penicilina queda contraindicada",
+  "Solo mediante desensibilización previa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con alergia no verificada y no anafiláctica a cefalosporina se sugiere dar penicilina sin pruebas ni precauciones adicionales.",
+ "pearl": "La prueba cutánea no se sugiere en este escenario.",
+ "trap": "Trasladar la etiqueta a todo betalactámico.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 14",
+   "texto": "We suggest that in patients with a history of an unverified nonanaphylactic cephalosporin allergy, a penicillin can be administered without testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se sugiere no hacerla.",
+  "Correcta: puede recibirla.",
+  "No: el cruce es improbable.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "mi-c1318",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: reacción cutánea grave",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Hombre que presentó <span class='hy'>necrólisis epidérmica tóxica</span> muy probablemente por un betalactámico. Tiene una infección leve con alternativas disponibles. ¿Qué conducta se recomienda?",
+ "options": [
+  "Cefalosporina con cadena distinta sin pruebas",
+  "Reto directo con amoxicilina",
+  "Evitar todos los betalactámicos",
+  "Desensibilización con el mismo fármaco"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ante una reacción cutánea grave muy probablemente por betalactámico se recomienda evitar la clase, sopesando beneficio y alternativas.",
+ "pearl": "La desensibilización no sirve en reacciones tardías graves.",
+ "trap": "Aplicar las reglas de la anafilaxia a una reacción grave tardía.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Reactividad cruzada",
+   "texto": "Avoidance of all beta-lactams is generally recommended in patients with a SCAR that is considered highly likely to be due to a beta-lactam"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa regla no aplica a reacciones graves.",
+  "No: está contraindicado.",
+  "Correcta: hay alternativas y el riesgo es alto.",
+  "No: está contraindicada."
+ ]
+},
+{
+ "id": "mi-c1319",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: penicilina tras anafilaxia a cefalosporina",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Endocarditis por enterococo que requiere ampicilina en alguien que hizo <span class='hy'>choque tras recibir ceftriaxona</span>. ¿Qué precede al tratamiento?",
+ "options": [
+  "Dar amoxicilina en dosis escalada en casa",
+  "Administrar penicilina directamente",
+  "Prohibir las penicilinas de por vida",
+  "Prueba cutánea y reto antes de tratar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con anafilaxia a cefalosporina se sugiere prueba cutánea con penicilina y reto antes de administrar penicilina.",
+ "pearl": "Si la reacción no fue anafiláctica, puede darse sin pruebas.",
+ "trap": "Extrapolar la regla inversa (penicilina a cefalosporina).",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 15",
+   "texto": "We suggest that in patients with a history of anaphylaxis to cephalosporins, penicillin skin testing and drug challenge should be performed prior to administration"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: expone sin vigilancia.",
+  "No: la historia es de alto riesgo.",
+  "No: puede no ser alérgico a penicilina.",
+  "Correcta: verifica antes de tratar."
+ ]
+},
+{
+ "id": "mi-c1320",
+ "tipo": "datos",
+ "topic": "Alergología · Alergia a betalactámicos: reto en dos pasos",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Para un reto farmacológico en <span class='hy'>dos pasos</span>, ¿cómo se reparte la dosis terapéutica?",
+ "options": [
+  "Una décima y, 20 a 30 minutos después, el resto",
+  "Mitad y, 6 horas después, la otra mitad",
+  "Una centésima y, al día siguiente, el resto",
+  "Dos dosis completas separadas por una hora"
+ ],
+ "correct": 0,
+ "whyCorrect": "El reto en dos pasos da la décima parte de la dosis y, si no hay síntomas en 20 a 30 minutos, el 90 % restante.",
+ "pearl": "El reto de un paso da la dosis completa y se observa.",
+ "trap": "Confundir el reto con una desensibilización de múltiples pasos.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Glosario",
+   "texto": "One-tenth of the treatment dose of the drug is administered, followed 20-30 minutes later by 90% of the treatment dose if no symptoms occur."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la definición.",
+  "No: no es el esquema.",
+  "No: no es el esquema.",
+  "No: supera la dosis terapéutica."
+ ]
+},
+{
+ "id": "mi-c1321",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: retos de varios días",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Al evaluar una sospecha de alergia a penicilina, un colega propone un <span class='hy'>reto de siete días</span> para descartar reacciones tardías. ¿Qué respondes?",
+ "options": [
+  "No se recomienda de rutina: basta un día",
+  "Es obligatorio en todos los adultos",
+  "Debe durar al menos catorce días",
+  "Solo vale si se hace con prueba de parche"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda contra el uso rutinario de retos de varios días; los de un día detectan la mayoría de las reacciones tardías.",
+ "pearl": "Los retos largos exponen a antibiótico innecesario.",
+ "trap": "Creer que más días son más seguridad.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 7",
+   "texto": "We recommend against the routine use of multiple-day challenges in the evaluation of penicillin allergy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la recomendación.",
+  "No: se recomienda lo contrario.",
+  "No: no hay tal requisito.",
+  "No: la prueba de parche no es requisito."
+ ]
+},
+{
+ "id": "mi-c1322",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: después de retirar la etiqueta",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Una paciente tolera el reto con amoxicilina. Para que el rótulo de alergia <span class='hy'>no reaparezca</span>, ¿qué es lo más completo?",
+ "options": [
+  "Actualizar registros y entregar constancia escrita",
+  "Borrarlo solo de la historia del hospital actual",
+  "Anotar el resultado en la nota de egreso y ya",
+  "Pedirle que lo recuerde en la próxima consulta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Debe comunicarse a hospitales, consultorios y farmacias y entregar constancia escrita al paciente y familiares.",
+ "pearl": "Con frecuencia la etiqueta se mantiene o reaparece.",
+ "trap": "Dar por hecho que un solo registro basta.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Seguimiento",
+   "texto": "The patient and relevant family members should be given written documentation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre todos los registros.",
+  "No: otros sistemas la conservan.",
+  "No: se pierde con facilidad.",
+  "No: no es un mecanismo fiable."
+ ]
 }
 ],
   "fichas": [
