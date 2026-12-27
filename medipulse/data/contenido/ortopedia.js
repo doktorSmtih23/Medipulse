@@ -3529,6 +3529,479 @@ MP_CONTENIDO.agregar({
   "No: es la forma más leve.",
   "No: lo adverso es el déficit marcado."
  ]
+},
+{
+ "id": "ort-c107",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Fractura supracondílea: fractura oculta",
+ "difficulty": "residencia",
+ "src": "children_sch25",
+ "vignette": "Niño de 5 años cayó sobre la mano extendida y tiene dolor en el codo. No se ve trazo desplazado, pero hay <span class='hy'>signo de la almohadilla grasa posterior</span>. ¿Qué se debe considerar?",
+ "options": [
+  "Pronación dolorosa de la cabeza del radio",
+  "Fractura supracondílea no desplazada",
+  "Contusión sin lesión ósea",
+  "Luxación posterior del codo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En las fracturas tipo I el único signo radiológico puede ser el derrame visible como almohadilla grasa, que predice una fractura oculta en cerca de 75% de los casos.",
+ "pearl": "Almohadilla grasa tras un trauma: trate como fractura oculta.",
+ "trap": "Dar de alta como contusión porque no se ve el trazo.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), evaluación radiológica",
+   "texto": "with a 75% positive prediction of an occult fracture"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre por tracción y no produce derrame así.",
+  "Correcta: el derrame sugiere una fractura sin desplazar.",
+  "No: el signo obliga a descartar lesión ósea.",
+  "No: sería evidente en la radiografía."
+ ]
+},
+{
+ "id": "ort-c108",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Fractura supracondílea: sin desplazamiento",
+ "difficulty": "basica",
+ "src": "children_sch25",
+ "vignette": "Niña de 6 años con fractura supracondílea <span class='hy'>Gartland tipo I</span>, pulso y función nerviosa normales. ¿Cuál es el tratamiento?",
+ "options": [
+  "Reducción abierta con placa y tornillos",
+  "Reducción cerrada y clavos percutáneos de urgencia",
+  "Inmovilizar con yeso y cabestrillo 3 a 4 semanas",
+  "Tracción esquelética hospitalizada 3 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las fracturas tipo I y IIA se inmovilizan con yeso (flexión de 60 a 90 grados) y cabestrillo durante 3 a 4 semanas.",
+ "pearl": "Gartland I: yeso, no clavos.",
+ "trap": "Operar una fractura estable.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), manejo no quirúrgico",
+   "texto": "Gartland type I and IIA supracondylar humeral fracture treatment consists of immobilization"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el manejo habitual en niños.",
+  "No: se reserva para las desplazadas.",
+  "Correcta: la fractura es estable.",
+  "No: no está indicada en una fractura estable."
+ ]
+},
+{
+ "id": "ort-c109",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Fractura supracondílea: desplazada",
+ "difficulty": "residencia",
+ "src": "children_sch25",
+ "vignette": "Niño de 7 años con fractura supracondílea <span class='hy'>completamente desplazada</span>, cerrada y con pulso presente. ¿Qué tratamiento corresponde como primera opción?",
+ "options": [
+  "Cabestrillo y control radiográfico en 3 semanas",
+  "Yeso braquiopalmar en flexión forzada del codo",
+  "Reducción abierta y placa como primera elección",
+  "Reducción cerrada y fijación con clavos percutáneos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las fracturas tipo IIB y III se tratan habitualmente con reducción cerrada bajo fluoroscopia y clavos de Kirschner percutáneos; la reducción abierta queda para el fracaso o situaciones complejas.",
+ "pearl": "Desplazada: reducción cerrada y clavos.",
+ "trap": "Abrir de entrada o intentar solo yeso.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), manejo quirúrgico",
+   "texto": "Gartland type IIB and III fractures are usually treated with closed reduction under fluoroscopy and percutaneous pinning of Kirschner wires"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: una fractura sin contacto no se deja así.",
+  "No: no mantiene la reducción y arriesga la circulación.",
+  "No: se prefiere evitar abrir cuando es posible.",
+  "Correcta: es la forma más usada."
+ ]
+},
+{
+ "id": "ort-c110",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Fractura supracondílea: nervio más lesionado",
+ "difficulty": "dificil",
+ "src": "children_sch25",
+ "vignette": "Niña con fractura supracondílea desplazada. Al pedirle el signo de OK <span class='hy'>no flexiona las falanges distales del pulgar y del índice</span>. ¿Qué nervio está comprometido?",
+ "options": [
+  "Interóseo anterior",
+  "Interóseo posterior",
+  "Cubital en el codo",
+  "Musculocutáneo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El nervio más lesionado es el interóseo anterior, rama del mediano; se evalúa pidiendo flexionar la interfalángica del pulgar y la distal del índice (signo de OK).",
+ "pearl": "Sin signo de OK: interóseo anterior.",
+ "trap": "Atribuirlo al cubital, que se evalúa abriendo los dedos.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), evaluación clínica",
+   "texto": "The anterior interosseous nerve can be evaluated by asking the patient to flex the thumb’s interphalangeal joint and the index’s distal interphalangeal joint (OK sign)"
+  },
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), evaluación clínica",
+   "texto": "The most commonly injured nerve is the anterior interosseous (median nerve)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: inerva esos flexores profundos.",
+  "No: es rama del radial y extiende los dedos.",
+  "No: se evalúa con la separación de los dedos.",
+  "No: flexiona el codo, no los dedos."
+ ]
+},
+{
+ "id": "ort-c111",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Fractura supracondílea: lesión al fijar",
+ "difficulty": "dificil",
+ "src": "children_sch25",
+ "vignette": "Niño operado con clavos cruzados. Antes movía bien la mano y ahora <span class='hy'>no puede separar los dedos</span>. ¿Cuál es la causa más probable?",
+ "options": [
+  "Lesión del radial por los clavos laterales",
+  "Lesión del cubital por el clavo medial",
+  "Lesión del mediano por la tracción",
+  "Síndrome compartimental del brazo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La configuración cruzada da más estabilidad, pero aumenta el daño iatrogénico del nervio cubital, reportado entre 1,4% y 15,6%.",
+ "pearl": "Déficit cubital nuevo tras clavos cruzados: clavo medial.",
+ "trap": "Atribuir a la fractura un déficit que apareció después de operar.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), manejo quirúrgico",
+   "texto": "cross-pinning of the surgical material gives better biomechanical stability of the fracture, but there is a higher chance of iatrogenic ulnar nerve damage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica la pérdida de la separación de dedos.",
+  "Correcta: el clavo medial pasa junto al cubital.",
+  "No: el mediano no separa los dedos.",
+  "No: daría dolor intenso y compromiso difuso."
+ ]
+},
+{
+ "id": "ort-c112",
+ "tipo": "datos",
+ "topic": "Ortopedia infantil · Fractura supracondílea: desplazamiento y riesgo",
+ "difficulty": "avanzada",
+ "src": "children_sch25",
+ "vignette": "En una fractura supracondílea el fragmento distal está desplazado en sentido <span class='hy'>posterolateral</span>. ¿Qué estructuras están en mayor riesgo?",
+ "options": [
+  "Nervio cubital y arteria cubital",
+  "Nervio radial y arteria colateral radial",
+  "Nervio mediano y arteria braquial",
+  "Nervio axilar y arteria axilar"
+ ],
+ "correct": 2,
+ "whyCorrect": "El desplazamiento posterolateral afecta el nervio mediano y la arteria braquial; el desplazamiento medial, más frecuente, pone en riesgo el radial.",
+ "pearl": "Posterolateral: mediano y braquial. Posteromedial: radial.",
+ "trap": "Invertir la relación entre desplazamiento y nervio.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), manejo quirúrgico",
+   "texto": "while posterolateral displacement affects the median nerve and brachial artery"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la asociación descrita.",
+  "No: el radial sufre con el desplazamiento medial.",
+  "Correcta: quedan tensos sobre el fragmento proximal.",
+  "No: están en el hombro, lejos de la fractura."
+ ]
+},
+{
+ "id": "ort-c113",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Fractura supracondílea: mano sin pulso",
+ "difficulty": "dificil",
+ "src": "children_sch25",
+ "vignette": "Niño de 6 años con fractura supracondílea muy desplazada y <span class='hy'>sin pulso radial palpable</span>. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Anticoagular y diferir la cirugía 48 horas",
+  "Pedir angiografía antes de mover la fractura",
+  "Inmovilizar en flexión de 120 grados y observar el pulso",
+  "Reducir y fijar de urgencia, y reevaluar la perfusión"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reducción cerrada con fijación a menudo restaura el pulso y la perfusión; si no lo hace puede requerirse exploración abierta.",
+ "pearl": "Sin pulso y desplazada: primero reducir.",
+ "trap": "Demorar la reducción por pedir imágenes vasculares.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), mano sin pulso",
+   "texto": "Surgical management consists of closed reduction and internal fixation, often leading to pulse and perfusion restoration"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no trata la causa mecánica.",
+  "No: retrasa la medida que puede restaurarlo.",
+  "No: la hiperflexión empeora la circulación.",
+  "Correcta: corregir la deformidad suele recuperar el flujo."
+ ]
+},
+{
+ "id": "ort-c114",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Fractura supracondílea: pérdida del flujo tras fijar",
+ "difficulty": "avanzada",
+ "src": "children_sch25",
+ "vignette": "Tras reducción cerrada y clavos, la mano que tenía señal vascular <span class='hy'>la pierde</span>. ¿Qué se debe hacer?",
+ "options": [
+  "Retirar los clavos y explorar por vía anterior",
+  "Mantener la fijación y vigilar durante 24 horas",
+  "Aplicar calor local y repetir el Doppler luego",
+  "Agregar un tercer clavo lateral de refuerzo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Perder la señal vascular después de reducir y fijar sugiere estructuras interpuestas en el foco: se retiran los clavos y se explora de forma abierta por abordaje anterior.",
+ "pearl": "Se pierde el flujo tras fijar: retirar clavos y explorar.",
+ "trap": "Esperar mientras la arteria sigue atrapada.",
+ "cita": [
+  {
+   "donde": "Revisión de fractura supracondílea (Surd, 2025), mano sin pulso",
+   "texto": "Such interposition should be considered when vascular signal is lost after closed reduction and fixation and should prompt pin removal and open exploration via an anterior approach"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: libera la estructura atrapada.",
+  "No: la isquemia no permite esperar.",
+  "No: no resuelve una arteria interpuesta.",
+  "No: más fijación mantiene el atrapamiento."
+ ]
+},
+{
+ "id": "ort-c115",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: conducta al sospecharla",
+ "difficulty": "residencia",
+ "src": "afp_scfe25",
+ "vignette": "Escolar de 12 años que consulta por dolor en el muslo y alteración de la marcha. Las imágenes confirman el <span class='hy'>deslizamiento de la epífisis</span>. ¿Qué se indica de inmediato?",
+ "options": [
+  "Fisioterapia de cadera y control en un mes",
+  "No apoyar la extremidad y remitir a ortopedia",
+  "Antiinflamatorio y reposo deportivo relativo",
+  "Reducir en urgencias bajo sedación y enyesar"
+ ],
+ "correct": 1,
+ "whyCorrect": "Para evitar que el deslizamiento avance, se suspende el apoyo de inmediato y se remite de urgencia al ortopedista para fijación quirúrgica.",
+ "pearl": "Epifisiólisis: sin apoyo y remisión urgente.",
+ "trap": "Manejarla como una sobrecarga y dejar caminar.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis (Am Fam Physician 2025), manejo inicial",
+   "texto": "patients should be immediately placed into non-weight-bearing status and urgently referred to an orthopedic surgeon for surgical fixation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: seguir cargando favorece que avance.",
+  "Correcta: frena la progresión hasta la fijación.",
+  "No: no detiene el deslizamiento.",
+  "No: la manipulación forzada daña la irrigación."
+ ]
+},
+{
+ "id": "ort-c116",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: proyecciones",
+ "difficulty": "basica",
+ "src": "afp_scfe25",
+ "vignette": "Niño de 13 años con dolor mal localizado en la rodilla y la ingle, y <span class='hy'>rotación interna de la cadera limitada</span>. ¿Qué estudio inicial pide?",
+ "options": [
+  "Ecografía de cadera en busca de derrame",
+  "Radiografía de rodilla anteroposterior y lateral",
+  "Radiografía de pelvis anteroposterior y en rana",
+  "Gammagrafía ósea de los miembros inferiores"
+ ],
+ "correct": 2,
+ "whyCorrect": "La epifisiólisis suele diagnosticarse con radiografías de pelvis anteroposterior y en posición de rana; puede presentarse solo con dolor en el muslo o la rodilla.",
+ "pearl": "Dolor de rodilla en un adolescente: examinar y radiografiar la cadera.",
+ "trap": "Estudiar solo la rodilla porque ahí duele.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis (Am Fam Physician 2025), diagnóstico",
+   "texto": "typically diagnosed from anteroposterior pelvis and frog-leg radiographs"
+  },
+  {
+   "donde": "Revisión de epifisiólisis (Am Fam Physician 2025), presentación",
+   "texto": "present with poorly localized pain in the hip, groin, thigh, buttock, low back, or knee"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define el deslizamiento.",
+  "No: el dolor es referido desde la cadera.",
+  "Correcta: muestran el desplazamiento de la epífisis.",
+  "No: no es el estudio de primera línea."
+ ]
+},
+{
+ "id": "ort-c117",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: signo al examen",
+ "difficulty": "residencia",
+ "src": "afp_scfe25",
+ "vignette": "Adolescente con marcha antálgica. Al <span class='hy'>flexionar pasivamente la cadera</span>, el muslo se va solo a rotación externa y abducción. ¿Cómo se llama ese hallazgo y qué sugiere?",
+ "options": [
+  "Signo de Trendelenburg, Perthes",
+  "Signo de Galeazzi, displasia",
+  "Maniobra de Ortolani, luxación",
+  "Signo de Drehmann, epifisiólisis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La rotación externa y abducción obligadas al flexionar la cadera es el signo de Drehmann, característico de la epifisiólisis.",
+ "pearl": "Drehmann: la cadera rota hacia fuera al flexionarla.",
+ "trap": "Confundirlo con maniobras de displasia del lactante.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis (Am Fam Physician 2025), examen físico",
+   "texto": "Passive flexion of the hip may induce an obligatory external rotation and abduction (Drehmann sign)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: valora la pelvis en apoyo monopodal.",
+  "No: compara la altura de las rodillas.",
+  "No: reduce una cadera luxada en el neonato.",
+  "Correcta: es la descripción del signo."
+ ]
+},
+{
+ "id": "ort-c118",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Epifisiólisis atípica: cuándo sospecharla",
+ "difficulty": "dificil",
+ "src": "jposna_scfe23",
+ "vignette": "Cuál de estos pacientes con epifisiólisis obliga a buscar una <span class='hy'>causa endocrina o metabólica</span>?",
+ "options": [
+  "Niña de 8 años con talla baja",
+  "Niño de 13 años con obesidad",
+  "Niño de 12 años y talla alta",
+  "Niña de 12 años que hace deporte"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda tamizar a los menores de 10 o mayores de 16 años, con talla o peso bajo el percentil 50, con compromiso bilateral o con deslizamiento en valgo.",
+ "pearl": "Fuera de 10 a 16 años o bajo el percentil 50: estudiar.",
+ "trap": "Creer que la obesidad convierte el caso en atípico.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis atípica (Lindgren, 2023), recomendaciones de tamizaje",
+   "texto": "We recommend patients younger than 10 or older than 16, presenting with a height below the 50"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reúne edad atípica y talla baja.",
+  "No: es el perfil típico de la forma idiopática.",
+  "No: edad y talla típicas.",
+  "No: la edad es la habitual."
+ ]
+},
+{
+ "id": "ort-c119",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Epifisiólisis atípica: laboratorios iniciales",
+ "difficulty": "dificil",
+ "src": "jposna_scfe23",
+ "vignette": "Niño de 9 años, delgado, con <span class='hy'>epifisiólisis en ambas caderas</span>. ¿Qué exámenes inician el estudio de la causa?",
+ "options": [
+  "Factor reumatoide, ANA y complemento",
+  "TSH, paratohormona y perfil metabólico",
+  "Cortisol, prolactina y catecolaminas",
+  "Hemograma, VSG y proteína C reactiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tamizaje de causas endocrinas y metabólicas empieza con TSH, PTH y un panel metabólico completo; el resto se ajusta según las alteraciones.",
+ "pearl": "Epifisiólisis atípica: TSH, PTH y panel metabólico.",
+ "trap": "Pedir perfil inmunológico o de infección.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis atípica (Lindgren, 2023), recomendaciones de tamizaje",
+   "texto": "Screening lab work for underlying endocrine and metabolic conditions should start with TSH, PTH, and a comprehensive metabolic panel"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una enfermedad autoinmune articular.",
+  "Correcta: cubren tiroides, paratiroides y riñón.",
+  "No: no son el tamizaje inicial.",
+  "No: orientan a infección, no a la causa."
+ ]
+},
+{
+ "id": "ort-c120",
+ "tipo": "datos",
+ "topic": "Ortopedia infantil · Epifisiólisis atípica: endocrinopatía más frecuente",
+ "difficulty": "residencia",
+ "src": "jposna_scfe23",
+ "vignette": "¿Cuál es la <span class='hy'>endocrinopatía que más se asocia</span> con epifisiólisis femoral proximal?",
+ "options": [
+  "Déficit de hormona de crecimiento",
+  "Hiperparatiroidismo",
+  "Hipotiroidismo",
+  "Hipogonadismo hipogonadotrópico"
+ ],
+ "correct": 2,
+ "whyCorrect": "El hipotiroidismo es la endocrinopatía más comúnmente asociada; a menudo el deslizamiento aparece antes de diagnosticarlo.",
+ "pearl": "Epifisiólisis y endocrino: pensar primero en tiroides.",
+ "trap": "Responder hormona de crecimiento por ser conocida.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis atípica (Lindgren, 2023), hipotiroidismo",
+   "texto": "Hypothyroidism is the most common endocrinopathy associated with SCFE"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se asocia, pero con menor frecuencia.",
+  "No: es mucho más raro en niños.",
+  "Correcta: es la asociación más frecuente.",
+  "No: se describe en pocos casos."
+ ]
+},
+{
+ "id": "ort-c121",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Epifisiólisis atípica: fijación contralateral",
+ "difficulty": "avanzada",
+ "src": "jposna_scfe23",
+ "vignette": "Adolescente con <span class='hy'>enfermedad renal terminal</span> y epifisiólisis en una sola cadera. ¿Qué conducta quirúrgica es adecuada?",
+ "options": [
+  "Osteotomía correctora del lado sano",
+  "Fijar solo la cadera afectada",
+  "Diferir la cirugía hasta el trasplante",
+  "Fijar in situ ambas caderas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con deslizamiento unilateral y una endocrinopatía o enfermedad renal de base se recomienda fijación in situ bilateral por el alto riesgo contralateral; además se corrige la alteración metabólica.",
+ "pearl": "Unilateral pero con enfermedad de base: fijar las dos.",
+ "trap": "Tratar igual que la forma idiopática unilateral.",
+ "cita": [
+  {
+   "donde": "Revisión de epifisiólisis atípica (Lindgren, 2023), manejo",
+   "texto": "Patients presenting with a unilateral slip who are diagnosed with an underlying endocrinopathy or renal disease should undergo bilateral in situ screw fixation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corresponde a una cadera sin deslizar.",
+  "No: deja expuesta una fisis de alto riesgo.",
+  "No: el deslizamiento progresaría.",
+  "Correcta: previene el deslizamiento del otro lado."
+ ]
 }
 ],
   "fichas": [

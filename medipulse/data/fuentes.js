@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"cureus_cornea26", t:"Scratching the surface: re-evaluating the management of corneal abrasions (Cooper CM et al.)", r:"Cureus 2026 · doi:10.7759/cureus.103351", y:2026, k:"review"},
+  {id:"afp_scfe25", t:"Slipped capital femoral epiphysis: rapid evidence review (Webb CW et al.)", r:"American Family Physician 2025;112(4):414-423 · PMID 41118186", y:2025, k:"review"},
+  {id:"jposna_scfe23", t:"Management of atypical slipped capital femoral epiphysis (Lindgren AM et al.)", r:"Journal of the Pediatric Orthopaedic Society of North America 2023 · doi:10.55275/JPOSNA-2023-727", y:2023, k:"review"},
+  {id:"children_sch25", t:"Modern treatment of supracondylar humeral fractures in children (Surd A et al.)", r:"Children (Basel) 2025 · doi:10.3390/children12050556", y:2025, k:"review"},
   {id:"mja_inf25", t:"The first Australian evidence-based guidelines on male infertility (Katz DJ et al.)", r:"Medical Journal of Australia 2025 · doi:10.5694/mja2.70080", y:2025, k:"guideline"},
   {id:"naspg_tdm25", t:"NASPGHAN position paper on therapeutic drug monitoring in pediatric inflammatory bowel disease (Felipez LM et al.)", r:"Journal of Pediatric Gastroenterology and Nutrition 2025 · doi:10.1002/jpn3.70158", y:2025, k:"guideline"},
   {id:"ecco_cd26", t:"Management of pediatric Crohn's disease: an ECCO-ESPGHAN guideline update (Shouval DS et al.)", r:"Journal of Crohn's and Colitis 2026 · doi:10.1093/ecco-jcc/jjag084", y:2026, k:"guideline"},
