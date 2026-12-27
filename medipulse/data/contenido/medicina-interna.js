@@ -38512,6 +38512,390 @@ MP_CONTENIDO.agregar({
   "No: no es apropiado como inicio.",
   "Correcta: es de primera elección y eficaz."
  ]
+},
+{
+ "id": "mi-c1189",
+ "tipo": "datos",
+ "topic": "Neurología · Hidrocefalia de presión normal: síntoma inicial",
+ "difficulty": "basica",
+ "src": "jama_hpn26",
+ "vignette": "Hombre de 74 años con <span class='hy'>ventriculomegalia</span> y sospecha de hidrocefalia de presión normal. Su hija pregunta cuál síntoma suele aparecer primero. ¿Qué responde?",
+ "options": [
+  "La alteración de la marcha",
+  "La incontinencia urinaria",
+  "La pérdida de memoria",
+  "La cefalea matutina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La alteración de la marcha, de base amplia, lenta y arrastrada y con giros difíciles, ocurre en 85 a 95 % y suele ser el primer síntoma.",
+ "pearl": "La tríada completa solo está en una parte de los pacientes al inicio.",
+ "trap": "Esperar la tríada completa para sospecharla.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Resumen",
+   "texto": "occurs in 85% to 95% of patients with iNPH and is often the earliest symptom."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: suele ser la primera manifestación.",
+  "No: es frecuente, pero suele ser posterior.",
+  "No: aparece en menos pacientes y más tarde.",
+  "No: la cefalea no es propia de la entidad."
+ ]
+},
+{
+ "id": "mi-c1190",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Hidrocefalia de presión normal: dato que no encaja",
+ "difficulty": "residencia",
+ "src": "jama_hpn26",
+ "vignette": "Mujer de 68 años con marcha inestable y ventrículos grandes. Además tiene <span class='hy'>cefalea intensa y papiledema</span>. ¿Cómo interpreta estos dos hallazgos?",
+ "options": [
+  "Son parte de la tríada en fases avanzadas",
+  "No son propios: hay que buscar otra causa",
+  "Predicen buena respuesta a la derivación",
+  "Indican sobredrenaje espontáneo del líquido"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la forma idiopática no hay hipertensión intracraneal sostenida; la cefalea intensa y el papiledema generalmente no se observan.",
+ "pearl": "El examen de pares, fuerza y sensibilidad suele ser normal; lo anormal aparece en marcha y cognición.",
+ "trap": "Atribuir signos de hipertensión intracraneal a una hidrocefalia de presión normal.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Clínica",
+   "texto": "severe headache and papilledema are generally not observed."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la tríada es marcha, cognición y orina.",
+  "Correcta: sugieren hipertensión intracraneal.",
+  "No: no son marcadores de respuesta.",
+  "No: sin derivación no hay sobredrenaje."
+ ]
+},
+{
+ "id": "mi-c1191",
+ "tipo": "datos",
+ "topic": "Neurología · Hidrocefalia de presión normal: índice de Evans",
+ "difficulty": "dificil",
+ "src": "jama_hpn26",
+ "vignette": "Tomografía de un hombre de 80 años <span class='hy'>sin síntomas</span> informa índice de Evans de 0,32. El médico quiere rotularlo como hidrocefalia de presión normal. ¿Qué es correcto?",
+ "options": [
+  "El valor basta para confirmar el diagnóstico",
+  "El valor exige remitirlo a derivación ventricular",
+  "El valor es frecuente en mayores sanos y no basta",
+  "El valor descarta atrofia cerebral asociada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un índice de Evans mayor de 0,30 aparece en más del 20 % de adultos mayores sanos; la imagen se interpreta junto con la clínica.",
+ "pearl": "Ayudan el ángulo calloso estrecho y el espacio subaracnoideo desproporcionadamente distribuido.",
+ "trap": "Diagnosticar solo por el tamaño ventricular.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Imagen",
+   "texto": "greater than 0.30 is present in more than 20% of healthy adults"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta el cuadro clínico.",
+  "No: no hay indicación sin síntomas.",
+  "Correcta: es poco específico en ancianos.",
+  "No: la atrofia también agranda ventrículos."
+ ]
+},
+{
+ "id": "mi-c1192",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: punción negativa",
+ "difficulty": "residencia",
+ "src": "jama_hpn26",
+ "vignette": "Paciente con cuadro clínico e imagen muy sugestivos. La <span class='hy'>punción lumbar evacuadora</span> de 40 mL no mejoró la marcha. La sospecha sigue siendo alta. ¿Qué sigue?",
+ "options": [
+  "Descartar la entidad y dar de alta",
+  "Iniciar un inhibidor de anhidrasa carbónica",
+  "Indicar derivación sin más estudios",
+  "Drenaje lumbar prolongado hospitalario"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con respuesta negativa o dudosa y alta sospecha puede hacerse drenaje lumbar externo, retirando 200 a 300 mL en varios días.",
+ "pearl": "La punción positiva predice bien; la negativa no descarta.",
+ "trap": "Cerrar el caso con una sola punción negativa.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Pruebas de drenaje",
+   "texto": "Extended lumbar drainage, with removal of 200 to 300 mL of CSF over several days in an inpatient setting, may be considered for patients clinically suspected to have iNPH despite negative or equivocal responses to large-volume lumbar puncture."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: una punción negativa no la excluye.",
+  "No: no hay medicamentos eficaces.",
+  "No: antes conviene predecir la respuesta.",
+  "Correcta: tiene mayor rendimiento."
+ ]
+},
+{
+ "id": "mi-c1193",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: cuándo reevaluar",
+ "difficulty": "dificil",
+ "src": "jama_hpn26",
+ "vignette": "Tras retirar 40 mL de líquido, a las <span class='hy'>dos horas</span> la velocidad de la marcha no ha cambiado y el residente quiere informar la prueba como negativa. ¿Qué indica?",
+ "options": [
+  "Volver a medir la marcha en los días siguientes",
+  "Repetir de inmediato otra punción de 40 mL",
+  "Informar la prueba como negativa definitiva",
+  "Cambiar la medición de marcha por memoria"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mejoría puede verse en horas, pero el beneficio máximo puede tardar hasta 72 horas después del drenaje.",
+ "pearl": "Las pruebas objetivas de marcha antes y después son el desenlace a medir.",
+ "trap": "Juzgar la respuesta demasiado pronto.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Pruebas de drenaje",
+   "texto": "maximal benefit may not occur until 72 hours after CSF drainage."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la respuesta puede ser tardía.",
+  "No: aún no se conoce el efecto de la primera.",
+  "No: es prematuro concluirlo.",
+  "No: la marcha es el desenlace más sensible."
+ ]
+},
+{
+ "id": "mi-c1194",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: tratamiento médico",
+ "difficulty": "residencia",
+ "src": "jama_hpn26",
+ "vignette": "Familia de un paciente con hidrocefalia de presión normal confirmada pide <span class='hy'>tratarlo solo con medicamentos</span>, como acetazolamida. ¿Qué les explica?",
+ "options": [
+  "La acetazolamida reemplaza la cirugía en ancianos",
+  "No hay fármacos eficaces; se valora una derivación",
+  "Un diurético de asa logra el mismo resultado",
+  "Un anticolinesterásico corrige la marcha"
+ ],
+ "correct": 1,
+ "whyCorrect": "No hay medicamentos eficaces para la forma idiopática; el tratamiento es derivar líquido cefalorraquídeo. Un ensayo pequeño de acetazolamida no mejoró la marcha.",
+ "pearl": "La edad avanzada por sí sola no contraindica la cirugía.",
+ "trap": "Ofrecer un diurético como sustituto de la derivación.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Pronóstico",
+   "texto": "There are no effective medications for treatment of iNPH."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no mostró mejorar la marcha.",
+  "Correcta: la derivación es el tratamiento.",
+  "No: no hay evidencia que lo respalde.",
+  "No: no trata la causa del trastorno."
+ ]
+},
+{
+ "id": "mi-c1195",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: oportunidad",
+ "difficulty": "basica",
+ "src": "jama_hpn26",
+ "vignette": "Hombre de 76 años con sospecha de hidrocefalia de presión normal propone <span class='hy'>esperar un año</span> a ver si empeora antes de estudiarse. ¿Qué le aconseja?",
+ "options": [
+  "Esperar, porque la cirugía rinde más en fase avanzada",
+  "Controlar solo si aparece incontinencia",
+  "Estudiarse ya, porque la demora empeora el resultado",
+  "Esperar, porque la enfermedad suele estabilizarse sola"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una menor duración de síntomas y una enfermedad menos avanzada se asocian con mejores resultados.",
+ "pearl": "Sin tratamiento la marcha, la cognición y la continencia suelen deteriorarse.",
+ "trap": "Posponer el estudio de una causa reversible de deterioro.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Resumen",
+   "texto": "shorter symptom duration and less advanced disease are associated with more favorable outcomes."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre lo contrario.",
+  "No: la incontinencia suele ser posterior.",
+  "Correcta: tratar antes mejora el desenlace.",
+  "No: suele ser progresiva."
+ ]
+},
+{
+ "id": "mi-c1196",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Hidrocefalia de presión normal: sobredrenaje",
+ "difficulty": "residencia",
+ "src": "jama_hpn26",
+ "vignette": "Semanas después de una derivación ventriculoperitoneal, el paciente tiene <span class='hy'>cefalea nueva al estar de pie</span> y mareo. ¿Cuál es la causa más probable?",
+ "options": [
+  "Infección precoz del sistema",
+  "Obstrucción del catéter distal",
+  "Progresión de una demencia asociada",
+  "Drenaje excesivo de líquido"
+ ],
+ "correct": 3,
+ "whyCorrect": "El sobredrenaje se presenta con cefalea nueva o postural, mareo o colecciones subdurales.",
+ "pearl": "Se presenta en alrededor de uno de cada diez pacientes derivados.",
+ "trap": "Pensar en obstrucción, que más bien reproduce los síntomas originales.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Complicaciones",
+   "texto": "new-onset headaches, dizziness, or subdural fluid"
+  },
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Resumen",
+   "texto": "presenting as postural headaches and subdural collections"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay fiebre ni signos locales.",
+  "No: la obstrucción causa subdrenaje.",
+  "No: no explica la cefalea ortostática.",
+  "Correcta: es el cuadro típico."
+ ]
+},
+{
+ "id": "mi-c1197",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: reaparición de síntomas",
+ "difficulty": "dificil",
+ "src": "jama_hpn26",
+ "vignette": "Paciente derivado que mejoró y meses después <span class='hy'>vuelve a caminar mal y a tener urgencia urinaria</span>. La imagen no muestra colecciones y el sistema está permeable. ¿Qué ajuste suele servir?",
+ "options": [
+  "Aumentar el drenaje modificando la válvula",
+  "Disminuir el drenaje modificando la válvula",
+  "Retirar la derivación y observar",
+  "Iniciar acetazolamida de mantenimiento"
+ ],
+ "correct": 0,
+ "whyCorrect": "El subdrenaje ocurre en 20 a 30 % y se manifiesta como persistencia o reaparición de los síntomas; suele corregirse aumentando la extracción de líquido.",
+ "pearl": "Antes hay que descartar falla mecánica o infección.",
+ "trap": "Ajustar la válvula en la dirección contraria.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Complicaciones",
+   "texto": "30% of patients and typically manifests as persistent, recurrent, or"
+  },
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Complicaciones",
+   "texto": "successfully managed by increasing CSF removal."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: los síntomas indican poco drenaje.",
+  "No: empeoraría el subdrenaje.",
+  "No: se perdería el beneficio logrado.",
+  "No: no tiene eficacia demostrada."
+ ]
+},
+{
+ "id": "mi-c1198",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: tipo de derivación",
+ "difficulty": "avanzada",
+ "src": "jama_hpn26",
+ "vignette": "Paciente con indicación de derivación y <span class='hy'>múltiples cirugías abdominales</span> con adherencias extensas. ¿Qué alternativa a la vía ventriculoperitoneal se puede considerar?",
+ "options": [
+  "Punciones lumbares semanales indefinidas",
+  "Derivación ventriculoatrial",
+  "Tercer ventriculostomía de rutina",
+  "Catéter externo permanente"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las derivaciones ventriculoatrial y lumboperitoneal pueden tener eficacia similar y se eligen según factores como la anatomía y las cirugías previas.",
+ "pearl": "La ventriculoperitoneal es la más usada.",
+ "trap": "Creer que un abdomen hostil cierra la opción quirúrgica.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Resumen",
+   "texto": "although ventriculoatrial and lumboperitoneal shunts may have similar efficacy."
+  },
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Tratamiento",
+   "texto": "such as anatomical considerations, surgical history,"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el beneficio es breve y mal tolerado.",
+  "Correcta: evita la cavidad peritoneal.",
+  "No: no es la alternativa descrita.",
+  "No: conlleva alto riesgo de infección."
+ ]
+},
+{
+ "id": "mi-c1199",
+ "tipo": "datos",
+ "topic": "Neurología · Hidrocefalia de presión normal: qué mejora más",
+ "difficulty": "residencia",
+ "src": "jama_hpn26",
+ "vignette": "Antes de la derivación, un paciente pregunta <span class='hy'>qué síntoma tiene más probabilidad de mejorar</span>. ¿Qué le responde?",
+ "options": [
+  "La memoria, en casi todos los casos operados",
+  "La continencia, más que cualquier otro síntoma",
+  "La marcha, en cerca de tres de cada cuatro",
+  "Los tres por igual, en menos de la mitad"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras la derivación mejora la velocidad de la marcha en 75 a 80 %; la cognición y los síntomas urinarios mejoran en 50 a 70 %.",
+ "pearl": "Fijar expectativas realistas es parte del consentimiento.",
+ "trap": "Prometer recuperación cognitiva completa.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Resumen",
+   "texto": "After shunting, approximately 75% to 80% of patients have gait velocity improvement; cognitive and urinary improvements occur in approximately 50% to 70%."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la memoria mejora menos que la marcha.",
+  "No: mejora en menor proporción que la marcha.",
+  "Correcta: es el síntoma con mejor respuesta.",
+  "No: las cifras son mayores y desiguales."
+ ]
+},
+{
+ "id": "mi-c1200",
+ "tipo": "conducta",
+ "topic": "Neurología · Hidrocefalia de presión normal: comorbilidad",
+ "difficulty": "dificil",
+ "src": "jama_hpn26",
+ "vignette": "Mujer de 84 años con marcha magnética, <span class='hy'>rasgos de enfermedad de Alzheimer</span> y respuesta clara a la punción evacuadora. El equipo duda por la edad y la comorbilidad. ¿Qué es correcto?",
+ "options": [
+  "La comorbilidad neurodegenerativa la excluye",
+  "Después de los 80 años la derivación no se ofrece",
+  "Debe tratarse primero el Alzheimer un año",
+  "Puede beneficiarse: se discute la derivación"
+ ],
+ "correct": 3,
+ "whyCorrect": "El Alzheimer, el parkinsonismo, la enfermedad vascular y la fragilidad no impiden beneficiarse de la derivación; la edad no es una contraindicación absoluta.",
+ "pearl": "Se discuten riesgos, fragilidad y metas antes de operar.",
+ "trap": "Negar la cirugía solo por edad o comorbilidad.",
+ "cita": [
+  {
+   "donde": "Hidrocefalia de presión normal idiopática, revisión (JAMA, 2026), Algoritmo",
+   "texto": "do not preclude benefit from shunting"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: pueden coexistir y aun así responder.",
+  "No: no hay un límite de edad absoluto.",
+  "No: la demora reduce el beneficio.",
+  "Correcta: la respuesta al drenaje la apoya."
+ ]
 }
 ],
   "fichas": [

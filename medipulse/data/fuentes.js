@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jama_hpn26", t:"Idiopathic normal pressure hydrocephalus: a review", r:"Maroufi SF, Yasar S, Moghekar A, Luciano MG. JAMA 2026. doi:10.1001/jama.2026.15519", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.15519"},
   {id:"afp_migra26", t:"Acute migraine treatment: guidelines from the International Headache Society", r:"Arnold MJ. Am Fam Physician 2026;113(2):196-198. Resumen de Puledda F et al. Cephalalgia 2024;44(8). doi:10.1177/03331024241252666", y:2026, k:"guideline", u:"https://doi.org/10.1177/03331024241252666"},
   {id:"nejm_nodulo26", t:"Pulmonary nodules (Clinical Practice)", r:"Callister MEJ, Silvestri GA. N Engl J Med 2026;395:894-905. doi:10.1056/NEJMcp2515063", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2515063"},
   {id:"pedrep_piloro25", t:"Minimally invasive versus open pyloromyotomy for infantile hypertrophic pyloric stenosis: insights from an updated systematic review and meta-analysis", r:"Al-Ansari AN et al. Pediatr Rep 2025;17(6):124. doi:10.3390/pediatric17060124", y:2025, k:"review", u:"https://doi.org/10.3390/pediatric17060124"},
