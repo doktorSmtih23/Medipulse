@@ -2251,6 +2251,336 @@ MP_CONTENIDO.agregar({
   "Correcta: es una interferencia del analizador.",
   "No: no explica la diferencia entre equipos."
  ]
+},
+{
+ "id": "tox-c70",
+ "tipo": "conducta",
+ "topic": "Monóxido de carbono · oximetría de pulso engañosa",
+ "difficulty": "residencia",
+ "src": "jcm_co24",
+ "vignette": "Familia con cefalea, náuseas y mareo tras dormir con un calentador a gas en un cuarto cerrado. La <span class='hy'>oximetría de pulso convencional marca 97 %</span>. ¿Qué haces?",
+ "options": [
+  "Medir carboxihemoglobina con cooximetría",
+  "Descartar intoxicación por la saturación normal",
+  "Pedir radiografía de tórax y observar",
+  "Tratar como gastroenteritis e hidratar"
+ ],
+ "correct": 0,
+ "whyCorrect": "El oxímetro convencional lee la carboxihemoglobina como si fuera oxihemoglobina; hay que medir COHb con gasometría o con un cooxímetro.",
+ "pearl": "Saturación normal no descarta monóxido.",
+ "trap": "Tranquilizarse con la oximetría de pulso.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: oxímetro",
+   "texto": "with carboxyhemoglobin levels of 70%, a pulse oximeter shows oxygen saturation values of 92%"
+  },
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: cooximetría",
+   "texto": "These devices are therefore able to distinguish between oxyhemoglobin, carboxyhemoglobin, and methemoglobin."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la prueba que identifica la intoxicación.",
+  "No: el oxímetro convencional sobrestima la saturación.",
+  "No: no detecta la carboxihemoglobina.",
+  "No: varios afectados a la vez apuntan a un tóxico."
+ ]
+},
+{
+ "id": "tox-c71",
+ "tipo": "conducta",
+ "topic": "Monóxido de carbono · tratamiento inicial",
+ "difficulty": "basica",
+ "src": "jcm_co24",
+ "vignette": "Hombre rescatado de un garaje cerrado con un motor encendido. Está despierto, con cefalea intensa y mareo. ¿Cuál es el <span class='hy'>tratamiento inicial</span>?",
+ "options": [
+  "Azul de metileno intravenoso",
+  "Oxígeno normobárico al 100 %",
+  "Oxígeno por cánula a 2 litros por minuto",
+  "Bicarbonato de sodio en infusión"
+ ],
+ "correct": 1,
+ "whyCorrect": "El antídoto es el oxígeno puro al 100 %, que acelera la eliminación del monóxido.",
+ "pearl": "Monóxido: oxígeno al 100 % de inmediato.",
+ "trap": "Dar oxígeno a bajo flujo porque satura bien.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: antídoto",
+   "texto": "The antidote to CO is oxygen, which must be administered in pure form (100%)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es para metahemoglobinemia.",
+  "Correcta: es el antídoto y se inicia de inmediato.",
+  "No: no aporta la concentración necesaria.",
+  "No: no desplaza el monóxido."
+ ]
+},
+{
+ "id": "tox-c72",
+ "tipo": "conducta",
+ "topic": "Monóxido de carbono · COHb baja con síntomas neurológicos",
+ "difficulty": "dificil",
+ "src": "jcm_co24",
+ "vignette": "Mujer expuesta a monóxido, con oxígeno desde hace horas. La <span class='hy'>carboxihemoglobina ya es de 6 %</span>, pero sigue confusa y con ataxia. ¿Qué haces?",
+ "options": [
+  "Suspender el oxígeno y pedir toxicológico",
+  "Dar de alta porque la carboxihemoglobina bajó",
+  "Remitir a un centro con cámara hiperbárica",
+  "Observar 6 horas y repetir carboxihemoglobina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La cifra de COHb no refleja la gravedad; con toxicidad neurológica o cardíaca se remite a cámara hiperbárica sin importar el valor.",
+ "pearl": "La clínica manda sobre la carboxihemoglobina.",
+ "trap": "Usar la COHb tardía para descartar gravedad.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: indicación",
+   "texto": "adult patients—regardless of their carboxyhemoglobin values—who have cardiac or neurological toxicity must be transported to specialized centers equipped with a hyperbaric chamber"
+  },
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: COHb",
+   "texto": "Note that COHb levels are absolutely not an expression of the severity of intoxication"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el oxígeno no debe suspenderse.",
+  "No: la cifra baja no descarta daño.",
+  "Correcta: hay toxicidad neurológica.",
+  "No: repetirla no cambia la indicación."
+ ]
+},
+{
+ "id": "tox-c73",
+ "tipo": "datos",
+ "topic": "Monóxido de carbono · umbral para cámara hiperbárica",
+ "difficulty": "residencia",
+ "src": "jcm_co24",
+ "vignette": "Adulto joven con intoxicación por monóxido, sin síntomas neurológicos ni cardíacos. ¿Desde qué nivel de <span class='hy'>carboxihemoglobina</span> se recomienda oxígeno hiperbárico?",
+ "options": [
+  "5 %",
+  "10 %",
+  "15 %",
+  "25 %"
+ ],
+ "correct": 3,
+ "whyCorrect": "La Undersea and Hyperbaric Medical Society lo recomienda con COHb de 25 % o más, además de los cuadros graves.",
+ "pearl": "COHb ≥25 %: indicación de cámara hiperbárica.",
+ "trap": "Usar un corte muy bajo, propio de fumadores.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: umbral",
+   "texto": "or with carboxyhemoglobin levels of 25% or higher should also receive hyperbaric oxygen therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está en rangos de fumadores o exposición leve.",
+  "No: los fumadores pesados pueden llegar a esa cifra.",
+  "No: no alcanza el umbral recomendado.",
+  "Correcta: es el umbral recomendado."
+ ]
+},
+{
+ "id": "tox-c74",
+ "tipo": "conducta",
+ "topic": "Monóxido de carbono · embarazo",
+ "difficulty": "residencia",
+ "src": "jcm_co24",
+ "vignette": "Gestante de 30 semanas intoxicada con monóxido, con cefalea y <span class='hy'>desaceleraciones en el monitoreo fetal</span>. Su COHb es de 14 %. ¿Qué indicas?",
+ "options": [
+  "Oxígeno al 100 % y remisión para hiperbárica",
+  "Oxígeno al 100 % solo hasta que la madre mejore",
+  "Cesárea inmediata antes de iniciar el oxígeno",
+  "Alta con control porque la COHb es baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sufrimiento fetal es indicación de oxígeno hiperbárico; el feto alcanza concentraciones más altas y las elimina más lento.",
+ "pearl": "En el embarazo, el feto sufre más de lo que muestra la COHb materna.",
+ "trap": "Guiarse solo por la clínica y la cifra de la madre.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: feto",
+   "texto": "Maternal exposure to CO would result in higher peak fetal COHb levels, with slower elimination of CO than that of maternal COHb."
+  },
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: indicación",
+   "texto": "Children, pregnant women, and adult patients—regardless of their carboxyhemoglobin values—who have cardiac or neurological toxicity must be transported to specialized centers equipped with a hyperbaric chamber"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: hay compromiso fetal y neurológico.",
+  "No: el feto elimina el tóxico más lentamente.",
+  "No: primero se oxigena a la madre.",
+  "No: la cifra materna no refleja al feto."
+ ]
+},
+{
+ "id": "tox-c75",
+ "tipo": "diagnostico",
+ "topic": "Monóxido de carbono · síndrome neurológico tardío",
+ "difficulty": "residencia",
+ "src": "jcm_co24",
+ "vignette": "Hombre que se recuperó por completo de una intoxicación por monóxido. <span class='hy'>Tres semanas después</span> presenta olvidos, apatía y marcha torpe. ¿Qué es lo más probable?",
+ "options": [
+  "Demencia de tipo Alzheimer",
+  "Síndrome neurológico tardío",
+  "Reexposición a monóxido esa mañana",
+  "Encefalopatía de Wernicke"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras un periodo de aparente recuperación puede aparecer encefalopatía tardía, en general dentro de los 40 días.",
+ "pearl": "Mejoría y luego deterioro a las semanas: síndrome tardío.",
+ "trap": "Dar por cerrado el caso al alta sin control.",
+ "cita": [
+  {
+   "donde": "Savioli G, et al. J Clin Med 2024: tardío",
+   "texto": "It generally occurs within 40 days of exposure, although longer latencies, up to 8 months, have also been reported."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su curso es lento y sin este antecedente.",
+  "Correcta: coincide el intervalo libre y la latencia.",
+  "No: no hay datos de nueva exposición.",
+  "No: no hay desnutrición ni alcoholismo."
+ ]
+},
+{
+ "id": "tox-c76",
+ "tipo": "conducta",
+ "topic": "Cianuro en inhalación de humo · antídoto de elección",
+ "difficulty": "residencia",
+ "src": "jacepo_hcn26",
+ "vignette": "Mujer rescatada de un <span class='hy'>incendio en un espacio cerrado</span>, con hollín en la boca, confusión, hipotensión y lactato muy alto. Ya recibe oxígeno al 100 %. ¿Qué agregas?",
+ "options": [
+  "Azul de metileno intravenoso",
+  "Nitrito de sodio intravenoso",
+  "Hidroxocobalamina intravenosa",
+  "Atropina y pralidoxima"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sospecha de cianuro por humo se trata con oxígeno al 100 % y antídoto oportuno; la hidroxocobalamina es el preferido.",
+ "pearl": "Incendio cerrado + alteración mental + lactato alto: pensar en cianuro.",
+ "trap": "Atribuir todo el cuadro al monóxido y no dar antídoto.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: antídoto",
+   "texto": "Hydroxocobalamin remains the preferred antidote for suspected cyanide poisoning"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: trata la metahemoglobinemia.",
+  "No: induce metahemoglobinemia y empeora el transporte.",
+  "Correcta: es el antídoto preferido ante la sospecha.",
+  "No: son para intoxicación por organofosforados."
+ ]
+},
+{
+ "id": "tox-c77",
+ "tipo": "conducta",
+ "topic": "Cianuro en inhalación de humo · coexistencia con monóxido",
+ "difficulty": "dificil",
+ "src": "jacepo_hcn26",
+ "vignette": "Bombero con inhalación de humo, <span class='hy'>carboxihemoglobina elevada</span> y sospecha de cianuro. ¿Por qué prefieres hidroxocobalamina a los nitritos?",
+ "options": [
+  "Actúa al convertir el cianuro en tiocianato en el hígado",
+  "Desplaza al monóxido de la hemoglobina más rápido que el oxígeno",
+  "Permite suspender el oxígeno una vez termina la infusión",
+  "No genera metahemoglobina y conserva el transporte de oxígeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "A diferencia de los antídotos antiguos, no induce metahemoglobinemia, así que no reduce aún más el transporte de oxígeno ya afectado por el monóxido.",
+ "pearl": "Con monóxido asociado, evitar antídotos que formen metahemoglobina.",
+ "trap": "Sumar metahemoglobinemia a una hipoxia ya establecida.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: transporte",
+   "texto": "Unlike older antidotes, hydroxocobalamin does not induce methemoglobinemia and thus preserves oxygen-carrying capacity, even in patients with concomitant carbon monoxide (CO) poisoning."
+  },
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: mecanismo",
+   "texto": "This cobalt-containing compound binds HCN to form cyanocobalamin, which is excreted in urine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se une al cianuro y forma cianocobalamina.",
+  "No: no actúa sobre la carboxihemoglobina.",
+  "No: el oxígeno se mantiene.",
+  "Correcta: es la ventaja descrita."
+ ]
+},
+{
+ "id": "tox-c78",
+ "tipo": "datos",
+ "topic": "Cianuro en inhalación de humo · dosis en el adulto",
+ "difficulty": "residencia",
+ "src": "jacepo_hcn26",
+ "vignette": "Adulto con sospecha de intoxicación por cianuro tras un incendio. ¿Cuál es la <span class='hy'>dosis inicial</span> de hidroxocobalamina?",
+ "options": [
+  "1 g intravenoso en bolo",
+  "2,5 g intravenosos en 5 minutos",
+  "5 g intravenosos en 15 minutos",
+  "15 g intravenosos en 24 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis del adulto es 5 g intravenosos en 15 minutos; puede repetirse 5 g según la gravedad y la respuesta.",
+ "pearl": "Hidroxocobalamina: 5 g en 15 minutos, repetible.",
+ "trap": "Confundirla con la dosis de vitamina B12 para anemia.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: dosis",
+   "texto": "For adults: 5 gm IV over 15 minutes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una cifra menor que la indicada.",
+  "No: es la mitad de la dosis inicial.",
+  "Correcta: es la dosis inicial del adulto.",
+  "No: no es la forma de administrarla."
+ ]
+},
+{
+ "id": "tox-c79",
+ "tipo": "diagnostico",
+ "topic": "Cianuro en inhalación de humo · efectos esperados",
+ "difficulty": "basica",
+ "src": "jacepo_hcn26",
+ "vignette": "Tras el antídoto para cianuro, el paciente tiene <span class='hy'>orina y piel rojizas</span>, sin hipotensión ni broncoespasmo. ¿Qué explica el hallazgo?",
+ "options": [
+  "Coloración esperada por la hidroxocobalamina",
+  "Hemólisis intravascular por el antídoto",
+  "Rabdomiólisis por la quemadura",
+  "Anafilaxia en fase inicial"
+ ],
+ "correct": 0,
+ "whyCorrect": "La cromaturia y la coloración de la piel son efectos esperados y transitorios; el color puede además interferir con pruebas colorimétricas.",
+ "pearl": "Tomar las muestras de laboratorio antes del antídoto si es posible.",
+ "trap": "Interpretar la coloración como una reacción grave.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: esperado",
+   "texto": "Expected AEs included chromaturia and skin discoloration"
+  },
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: laboratorio",
+   "texto": "Interference with colorimetric interpretation of certain laboratory tests due to the deep red color"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un efecto conocido y transitorio.",
+  "No: no es un efecto descrito del antídoto.",
+  "No: no explica la piel rojiza tras el antídoto.",
+  "No: no hay hipotensión ni broncoespasmo."
+ ]
 }
 ],
   "fichas": [],

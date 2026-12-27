@@ -52104,6 +52104,177 @@ MP_CONTENIDO.agregar({
   "No: no es la prevención recomendada.",
   "Correcta: reduce el riesgo de recurrencia."
  ]
+},
+{
+ "id": "mi-c1617",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Brucelosis: sospecha clínica",
+ "difficulty": "residencia",
+ "src": "annmed_bruc23",
+ "vignette": "Ordeñador con tres semanas de fiebre intermitente, sudoración y dolor en la región sacroilíaca. Consume <span class='hy'>queso fresco sin pasteurizar</span>. ¿Qué diagnóstico priorizas?",
+ "options": [
+  "Espondiloartritis axial",
+  "Fiebre tifoidea",
+  "Leptospirosis",
+  "Brucelosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "Lácteos sin pasteurizar y contacto con ganado, con fiebre prolongada y sacroileítis, orientan a brucelosis.",
+ "pearl": "Fiebre prolongada + sacroileítis + lácteos crudos: brucelosis.",
+ "trap": "Atribuir el dolor sacroilíaco a una causa inflamatoria sin preguntar exposición.",
+ "cita": [
+  {
+   "donde": "Maduranga S, et al. Sci Rep 2024: transmisión",
+   "texto": "The infection is typically transmitted to humans via consumption of raw and unpasteurized dairy products"
+  },
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: complicaciones",
+   "texto": "Complications such as sacroiliitis, osteomyelitis, spondylodiscitis, septic arthritis and epidural abscesses may arise"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica la fiebre ni la exposición.",
+  "No: no explica la sacroileítis ni la exposición al ganado.",
+  "No: se asocia a agua contaminada y da cuadro más agudo.",
+  "Correcta: coinciden exposición y compromiso osteoarticular."
+ ]
+},
+{
+ "id": "mi-c1618",
+ "tipo": "conducta",
+ "topic": "Infectología · Brucelosis: hemocultivo negativo inicial",
+ "difficulty": "dificil",
+ "src": "annmed_bruc23",
+ "vignette": "Veterinario con sospecha de brucelosis. Los <span class='hy'>hemocultivos van negativos al quinto día</span>. ¿Qué pides al laboratorio?",
+ "options": [
+  "Cambiar a urocultivo como prueba de confirmación",
+  "Desechar las botellas y dar el resultado como negativo",
+  "Repetir la toma solo cuando presente fiebre",
+  "Incubar cuatro semanas y hacer subcultivos ciegos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Brucella crece despacio: se sugiere incubar cuatro semanas y subcultivar a ciegas los medios aparentemente negativos; conviene tomar hemocultivos aun sin fiebre.",
+ "pearl": "Sospecha de Brucella: avisar e incubar más.",
+ "trap": "Cerrar el hemocultivo al tiempo habitual.",
+ "cita": [
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: incubación",
+   "texto": "it is suggested to incubate the inoculated medium for four weeks and perform blind subcultures of seemingly negative blood culture media"
+  },
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: sin fiebre",
+   "texto": "This underscores the necessity of obtaining blood cultures from suspected brucellosis cases, even without fever"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la muestra que confirma el cuadro.",
+  "No: el crecimiento puede ser tardío.",
+  "No: deben tomarse aunque no haya fiebre.",
+  "Correcta: mejora la recuperación del germen."
+ ]
+},
+{
+ "id": "mi-c1619",
+ "tipo": "conducta",
+ "topic": "Infectología · Brucelosis: tratamiento de la forma no complicada",
+ "difficulty": "residencia",
+ "src": "annmed_bruc23",
+ "vignette": "Adulto con brucelosis confirmada, sin compromiso de columna, corazón ni sistema nervioso. ¿Qué esquema eliges?",
+ "options": [
+  "Ceftriaxona intravenosa durante 14 días",
+  "Doxiciclina sola durante 7 días",
+  "Rifampicina sola durante 6 semanas",
+  "Doxiciclina más rifampicina por 6 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La forma no complicada se trata con esquema combinado; doxiciclina con rifampicina por seis semanas es eficaz. Los cursos cortos fallan y recaen más.",
+ "pearl": "Brucelosis: evitar monoterapia y cursos cortos; combinar por 6 semanas.",
+ "trap": "Tratarla como una bacteriemia común con un curso corto.",
+ "cita": [
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: esquema",
+   "texto": "A six-week oral administration of both doxycycline and rifampicin showed similar efficacy in treating uncomplicated brucellosis."
+  },
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: cursos cortos",
+   "texto": "Short-term treatment is discouraged because of the high failure and relapse rates."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es un esquema de elección.",
+  "No: monoterapia y curso corto favorecen la recaída.",
+  "No: la monoterapia no es un esquema adecuado.",
+  "Correcta: combinación y duración adecuadas."
+ ]
+},
+{
+ "id": "mi-c1620",
+ "tipo": "datos",
+ "topic": "Infectología · Brucelosis: recaída",
+ "difficulty": "basica",
+ "src": "annmed_bruc23",
+ "vignette": "Paciente que termina el tratamiento de brucelosis pregunta por la posibilidad de recaer. ¿Cuál es la <span class='hy'>frecuencia de recaída</span> descrita?",
+ "options": [
+  "Menor de 1 %",
+  "5 a 15 %",
+  "30 a 40 %",
+  "50 a 60 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "La recaída ocurre en 5 a 15 %, por lo general en los seis meses siguientes, aunque puede aparecer hasta los 12 meses.",
+ "pearl": "Recaída 5–15 %: controlar al menos 6 a 12 meses.",
+ "trap": "Dar de alta definitiva al terminar los antibióticos.",
+ "cita": [
+  {
+   "donde": "Qureshi KA, et al. Ann Med 2023: recaída",
+   "texto": "The incidence of relapse after treatment ranges from 5% to 15%. Typically, relapses are observed within six months after treatment completion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es claramente más frecuente.",
+  "Correcta: es el rango descrito.",
+  "No: sobrestima la recaída.",
+  "No: sobrestima mucho la recaída."
+ ]
+},
+{
+ "id": "mi-c1621",
+ "tipo": "conducta",
+ "topic": "Infectología · Brucelosis: terapia triple",
+ "difficulty": "dificil",
+ "src": "scirep_bruc24",
+ "vignette": "Paciente con brucelosis y antecedente de recaída. Quieres reforzar el esquema de doxiciclina y rifampicina para <span class='hy'>reducir fallo y recaída</span>. ¿Qué fármaco agregas?",
+ "options": [
+  "Clindamicina",
+  "Azitromicina",
+  "Ceftriaxona",
+  "Estreptomicina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Frente a doxiciclina-rifampicina, la triple terapia con estreptomicina tuvo menos fallo y recaída; la doble sigue siendo válida en la enfermedad no complicada.",
+ "pearl": "Triple con aminoglucósido: menos recaídas.",
+ "trap": "Agregar un antibiótico de amplio espectro sin actividad probada.",
+ "cita": [
+  {
+   "donde": "Maduranga S, et al. Sci Rep 2024: recaída",
+   "texto": "The same combination had a higher risk of relapses compared to triple therapy which added streptomycin"
+  },
+  {
+   "donde": "Maduranga S, et al. Sci Rep 2024: doble terapia",
+   "texto": "However, the latter is also efficacious and suitable for uncomplicated disease."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene papel en este esquema.",
+  "No: no forma parte de la triple terapia evaluada.",
+  "No: no forma parte de la triple terapia evaluada.",
+  "Correcta: la combinación triple redujo recaídas."
+ ]
 }
 ],
   "fichas": [
