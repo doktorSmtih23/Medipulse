@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"cureus_cornea26", t:"Scratching the surface: re-evaluating the management of corneal abrasions (Cooper CM et al.)", r:"Cureus 2026 · doi:10.7759/cureus.103351", y:2026, k:"review"},
   {id:"afp_scfe25", t:"Slipped capital femoral epiphysis: rapid evidence review (Webb CW et al.)", r:"American Family Physician 2025;112(4):414-423 · PMID 41118186", y:2025, k:"review"},
   {id:"jposna_scfe23", t:"Management of atypical slipped capital femoral epiphysis (Lindgren AM et al.)", r:"Journal of the Pediatric Orthopaedic Society of North America 2023 · doi:10.55275/JPOSNA-2023-727", y:2023, k:"review"},
   {id:"children_sch25", t:"Modern treatment of supracondylar humeral fractures in children (Surd A et al.)", r:"Children (Basel) 2025 · doi:10.3390/children12050556", y:2025, k:"review"},

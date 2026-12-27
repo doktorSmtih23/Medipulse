@@ -53219,6 +53219,227 @@ MP_CONTENIDO.agregar({
   "Correcta: deja prueba de la información dada.",
   "No: la decisión debe quedar documentada."
  ]
+},
+{
+ "id": "mi-c1650",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Abrasión corneal: confirmación",
+ "difficulty": "basica",
+ "src": "cureus_cornea26",
+ "vignette": "Paciente con dolor, lagrimeo y sensación de cuerpo extraño tras un <span class='hy'>rasguño con una uña</span> en el ojo. ¿Con qué se confirma el diagnóstico?",
+ "options": [
+  "Cultivo del fondo de saco conjuntival",
+  "Tonometría de aplanación en ambos ojos",
+  "Ecografía ocular en modo B del ojo afectado",
+  "Tinción con fluoresceína y luz azul cobalto"
+ ],
+ "correct": 3,
+ "whyCorrect": "La tinción con fluoresceína confirma el diagnóstico y muestra el tamaño y el patrón del defecto epitelial, que fluoresce verde con luz azul cobalto.",
+ "pearl": "Abrasión: fluoresceína.",
+ "trap": "Pedir estudios antes de teñir la córnea.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), diagnóstico",
+   "texto": "Fluorescein staining confirms the diagnosis and reveals the size and pattern of epithelial defects"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no diagnostica una lesión mecánica.",
+  "No: mide la presión, no el epitelio.",
+  "No: evalúa estructuras posteriores.",
+  "Correcta: hace visible el defecto del epitelio."
+ ]
+},
+{
+ "id": "mi-c1651",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Abrasión corneal: patrón de la tinción",
+ "difficulty": "dificil",
+ "src": "cureus_cornea26",
+ "vignette": "Al teñir con fluoresceína un ojo doloroso se observa un defecto de <span class='hy'>forma ramificada</span>. ¿Qué se debe sospechar?",
+ "options": [
+  "Abrasión traumática simple",
+  "Cuerpo extraño bajo el párpado",
+  "Queratitis por herpes",
+  "Perforación ocular oculta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los patrones ramificados sugieren enfermedad herpética y obligan a remitir; las tinciones lineales o punteadas hacen pensar en un cuerpo extraño retenido.",
+ "pearl": "Ramificado: herpes. Lineal: cuerpo extraño.",
+ "trap": "Tratarlo como una abrasión corriente.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), diagnóstico",
+   "texto": "branching patterns raise concern for herpetic disease and warrant referral"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene bordes geográficos, no ramas.",
+  "No: suele dejar líneas o puntos.",
+  "Correcta: es el patrón dendrítico.",
+  "No: se sospecha por pupila irregular o hifema."
+ ]
+},
+{
+ "id": "mi-c1652",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Abrasión corneal: usuario de lentes de contacto",
+ "difficulty": "residencia",
+ "src": "cureus_cornea26",
+ "vignette": "Mujer que <span class='hy'>duerme con lentes de contacto</span> consulta por abrasión corneal sin infiltrado. ¿Qué antibiótico tópico se prefiere?",
+ "options": [
+  "Ninguno, solo lubricante",
+  "Eritromicina en ungüento",
+  "Ácido fusídico en gel",
+  "Una fluoroquinolona"
+ ],
+ "correct": 3,
+ "whyCorrect": "En abrasiones asociadas a lentes de contacto se prefieren fluoroquinolonas para cubrir Pseudomonas, por el riesgo de queratitis rápidamente progresiva.",
+ "pearl": "Lentes de contacto: cubrir Pseudomonas.",
+ "trap": "Formular el ungüento habitual de quien no usa lentes.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), antibióticos",
+   "texto": "Fluoroquinolones are preferred for contact lens-associated abrasions to provide Pseudomonas coverage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay factor de riesgo de queratitis.",
+  "No: se usa en quienes no llevan lentes.",
+  "No: no cubre bien gramnegativos.",
+  "Correcta: cubre Pseudomonas aeruginosa."
+ ]
+},
+{
+ "id": "mi-c1653",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Abrasión corneal: anestésico para la casa",
+ "difficulty": "residencia",
+ "src": "cureus_cornea26",
+ "vignette": "Paciente con abrasión corneal pide que le formulen la <span class='hy'>proparacaína para usarla en casa</span> porque le quitó el dolor en urgencias. ¿Qué es lo más adecuado?",
+ "options": [
+  "Formularla cada hora durante una semana",
+  "Entregar el frasco para usar a libre demanda",
+  "No formularla y tratar el dolor con AINE",
+  "Ocluir el ojo y aplicarla cada seis horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anestésicos tópicos se reservan para el diagnóstico: el uso prolongado o sin supervisión retrasa la cicatrización y causa queratopatía tóxica. Los AINE tópicos y los analgésicos orales controlan el dolor con menos riesgo. Hay guías de urgencias que aceptan hasta 24 horas en casos seleccionados, postura que oftalmología no respalda.",
+ "pearl": "Anestésico tópico: para examinar, no para la casa.",
+ "trap": "Dejar el frasco porque alivió de inmediato.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), anestésicos",
+   "texto": "Topical anesthetics are intended for diagnostic use only, as their prolonged or unsupervised use has been associated with delayed epithelial healing, toxic keratopathy, and permanent corneal damage"
+  },
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), AINE tópicos",
+   "texto": "These findings suggest that topical NSAIDs may be a reasonable short-term option for pain control in uncomplicated corneal abrasions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: dosis y duración tóxicas.",
+  "No: favorece úlcera y perforación.",
+  "Correcta: alivia sin la toxicidad del anestésico.",
+  "No: el uso repetido daña el epitelio."
+ ]
+},
+{
+ "id": "mi-c1654",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Abrasión corneal: signos de alarma",
+ "difficulty": "residencia",
+ "src": "cureus_cornea26",
+ "vignette": "Tras un golpe en el ojo, cuál hallazgo indica que <span class='hy'>no se trata de una abrasión simple</span> y obliga a valoración oftalmológica urgente?",
+ "options": [
+  "Molestia intensa con la luz",
+  "Lagrimeo y enrojecimiento",
+  "Sensación de cuerpo extraño",
+  "Pupila irregular o en punta"
+ ],
+ "correct": 3,
+ "whyCorrect": "Pupila irregular o en punta, infiltrados corneales, hifema, hipopión o pérdida marcada de visión sugieren lesión penetrante o infección.",
+ "pearl": "Pupila en punta: pensar en globo abierto.",
+ "trap": "Guiarse por la intensidad del dolor.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), examen físico",
+   "texto": "Examination findings that raise concern for penetrating injury or infection include an irregular or peaked pupil, corneal infiltrates, hyphema, hypopyon, or marked vision loss"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es frecuente y no implica penetración.",
+  "No: acompañan cualquier abrasión.",
+  "No: es el síntoma habitual.",
+  "Correcta: sugiere penetración del globo."
+ ]
+},
+{
+ "id": "mi-c1655",
+ "tipo": "datos",
+ "topic": "Oftalmología · Abrasión corneal: agudeza visual",
+ "difficulty": "dificil",
+ "src": "cureus_cornea26",
+ "vignette": "En una abrasión corneal, a partir de cuánta <span class='hy'>caída de la agudeza visual</span> frente a la basal se remite con urgencia a oftalmología?",
+ "options": [
+  "Cuatro líneas o más",
+  "Una línea o más",
+  "Dos o más líneas",
+  "Solo si queda en bultos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una disminución de dos o más líneas respecto de la basal debe motivar valoración oftalmológica urgente.",
+ "pearl": "Perder 2 líneas: oftalmólogo ya.",
+ "trap": "Esperar una pérdida grave para remitir.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), examen físico",
+   "texto": "a decrease of two or more lines from a patient's baseline visual acuity should prompt urgent ophthalmologic evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasaría la remisión.",
+  "No: está por debajo del umbral.",
+  "Correcta: es el umbral citado.",
+  "No: es un criterio muy tardío."
+ ]
+},
+{
+ "id": "mi-c1656",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Abrasión corneal: seguimiento",
+ "difficulty": "dificil",
+ "src": "cureus_cornea26",
+ "vignette": "¿Cuál de estos pacientes con abrasión corneal requiere <span class='hy'>control en las primeras 24 horas</span>?",
+ "options": [
+  "Irritación leve sin captación de fluoresceína",
+  "Abrasión pequeña periférica que ya mejora",
+  "Defecto mínimo con visión normal y sin dolor",
+  "Lesión con una rama de árbol sobre el eje visual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ameritan control cercano (usualmente en 24 horas) los usuarios de lentes, los defectos grandes, los que comprometen el eje visual y las lesiones con material contaminado u orgánico.",
+ "pearl": "Orgánico, grande, central o lentes: control en 24 horas.",
+ "trap": "Dar alta sin control a una lesión con vegetal.",
+ "cita": [
+  {
+   "donde": "Revisión de abrasión corneal (Cooper, 2026), seguimiento",
+   "texto": "contact lens-associated abrasions, large epithelial defects, involvement of the visual axis, or injuries related to contaminated or organic material warrant closer follow-up, typically within 24 hours"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay defecto que vigilar.",
+  "No: puede no requerir control de rutina.",
+  "No: el riesgo de complicación es bajo.",
+  "Correcta: material vegetal y compromiso central."
+ ]
 }
 ],
   "fichas": [
