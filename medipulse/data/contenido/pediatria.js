@@ -16590,6 +16590,134 @@ MP_CONTENIDO.agregar({
   "No: es una complicación supurativa.",
   "Correcta: es de mecanismo inmune."
  ]
+},
+{
+ "id": "ped-c511",
+ "tipo": "conducta",
+ "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: inducción en bajo riesgo",
+ "difficulty": "residencia",
+ "src": "ecco_cd26",
+ "vignette": "Niño de 11 años con enfermedad de Crohn luminal de <span class='hy'>bajo riesgo</span>, recién diagnosticada. ¿Cuál es la opción preferida para inducir la remisión?",
+ "options": [
+  "Azatioprina como monoterapia",
+  "Nutrición enteral exclusiva",
+  "Terapia anti-TNF de inicio",
+  "Antibióticos de amplio espectro"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad luminal de bajo riesgo se prefieren para inducción la nutrición enteral exclusiva o la dieta de exclusión para Crohn con nutrición enteral parcial.",
+ "pearl": "Crohn pediátrico de bajo riesgo: la inducción preferida es nutricional.",
+ "trap": "Saltar al biológico en un paciente de bajo riesgo.",
+ "cita": [
+  {
+   "donde": "Guía ECCO-ESPGHAN de Crohn pediátrico (2026), resumen",
+   "texto": "For low-risk luminal disease, exclusive enteral nutrition or the Crohn's Disease Exclusion Diet with partial enteral nutrition are preferred induction options"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la estrategia preferida de inducción.",
+  "Correcta: induce remisión y apoya el crecimiento.",
+  "No: se reserva como primera línea para el alto riesgo.",
+  "No: no son la base de la inducción."
+ ]
+},
+{
+ "id": "ped-c512",
+ "tipo": "conducta",
+ "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: primera línea en alto riesgo",
+ "difficulty": "residencia",
+ "src": "ecco_cd26",
+ "vignette": "Adolescente con enfermedad de Crohn recién diagnosticada, <span class='hy'>estratificada como de alto riesgo</span>. ¿Qué tratamiento de primera línea corresponde?",
+ "options": [
+  "Mesalazina oral y control clínico en un año",
+  "Nutrición enteral exclusiva como único manejo",
+  "Iniciar un anti-TNF con medición de niveles",
+  "Corticoide oral mantenido de forma indefinida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los pacientes de alto riesgo deben iniciar terapia anti-TNF como primera línea, con monitoreo terapéutico proactivo y reactivo del fármaco.",
+ "pearl": "Alto riesgo: anti-TNF desde el comienzo, vigilando niveles.",
+ "trap": "Aplicar la escalera de bajo riesgo a todos.",
+ "cita": [
+  {
+   "donde": "Guía ECCO-ESPGHAN de Crohn pediátrico (2026), resumen",
+   "texto": "High-risk patients should start anti-TNF therapy as first-line treatment, with proactive and reactive therapeutic drug monitoring"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para un cuadro de alto riesgo.",
+  "No: es opción de inducción en bajo riesgo.",
+  "Correcta: es la recomendación para alto riesgo.",
+  "No: el corticoide no es terapia de mantenimiento."
+ ]
+},
+{
+ "id": "ped-c513",
+ "tipo": "datos",
+ "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: meta a largo plazo",
+ "difficulty": "dificil",
+ "src": "ecco_cd26",
+ "vignette": "Niña con Crohn en tratamiento, sin dolor y con energía normal. La familia cree que ya se cumplió el objetivo. ¿Cuál es la <span class='hy'>meta del manejo a largo plazo</span>?",
+ "options": [
+  "Suspender el tratamiento al año sin síntomas",
+  "Ausencia de dolor abdominal y de diarrea",
+  "Normalización del hemograma cada semestre",
+  "Remisión endoscópica con crecimiento normal"
+ ],
+ "correct": 3,
+ "whyCorrect": "El manejo a largo plazo busca remisión endoscópica, crecimiento normal, mejor calidad de vida y menos daño intestinal; la sola mejoría clínica no basta.",
+ "pearl": "Crohn pediátrico: tratar hasta la mucosa y el crecimiento.",
+ "trap": "Conformarse con la remisión clínica.",
+ "cita": [
+  {
+   "donde": "Guía ECCO-ESPGHAN de Crohn pediátrico (2026), resumen",
+   "texto": "Long-term management emphasizes achieving endoscopic remission, normal growth, improved quality of life, and reduction of bowel damage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retirar por ausencia de síntomas no es la meta.",
+  "No: los síntomas pueden ceder con inflamación activa.",
+  "No: el hemograma no refleja la mucosa.",
+  "Correcta: es el objetivo que se persigue."
+ ]
+},
+{
+ "id": "ped-c514",
+ "tipo": "conducta",
+ "topic": "Gastroenterología pediátrica · Enfermedad inflamatoria intestinal: niveles de anti-TNF",
+ "difficulty": "dificil",
+ "src": "naspg_tdm25",
+ "vignette": "Escolar con enfermedad inflamatoria intestinal en mantenimiento con anti-TNF presenta <span class='hy'>reaparición de síntomas</span>. Se quiere optimizar la dosis. ¿Qué muestra conviene pedir?",
+ "options": [
+  "Nivel sérico del fármaco al terminar la infusión",
+  "Nivel sérico del fármaco justo antes de la dosis",
+  "Nivel en heces una semana después de aplicarlo",
+  "Dosis de TNF en suero a mitad del intervalo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El monitoreo terapéutico mide la concentración del fármaco en suero, habitualmente en el valle previo a la dosis, para ajustar y prevenir el fracaso farmacocinético; los niños pueden depurarlo rápido.",
+ "pearl": "Niveles de biológico: en el valle, antes de la siguiente dosis.",
+ "trap": "Tomar la muestra tras la infusión, cuando el nivel es máximo.",
+ "cita": [
+  {
+   "donde": "NASPGHAN, niveles de biológicos (2025), resumen",
+   "texto": "measurement of drug concentration in serum usually, typically at the predose trough"
+  },
+  {
+   "donde": "NASPGHAN, niveles de biológicos (2025), resumen",
+   "texto": "Young children may have rapid drug clearance"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el pico no sirve para ajustar el mantenimiento.",
+  "Correcta: el valle es la referencia habitual.",
+  "No: no es la muestra que se usa para dosificar.",
+  "No: se mide el medicamento, no la citocina."
+ ]
 }
 ],
   "fichas": [

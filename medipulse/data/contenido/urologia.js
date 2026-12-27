@@ -1395,6 +1395,305 @@ MP_CONTENIDO.agregar({
   "Correcta: es el umbral de mala respuesta.",
   "No: el límite es mucho menor."
  ]
+},
+{
+ "id": "uro-c44",
+ "tipo": "conducta",
+ "topic": "Andrología · Infertilidad masculina: azoospermia, primer enfoque",
+ "difficulty": "residencia",
+ "src": "mja_inf25",
+ "vignette": "Hombre de 31 años con <span class='hy'>azoospermia confirmada</span>. Se quiere definir si es obstructiva o por falla de producción. ¿Qué evaluación permite orientarlo inicialmente?",
+ "options": [
+  "Ecografía abdominal y antígeno prostático",
+  "Biopsia testicular diagnóstica de entrada",
+  "Anticuerpos antiespermatozoide en semen",
+  "Volumen y pH del semen, examen escrotal y FSH"
+ ],
+ "correct": 3,
+ "whyCorrect": "La diferenciación inicial entre azoospermia obstructiva y no obstructiva se hace con el volumen y el pH seminal, el examen escrotal y la FSH; la biopsia diagnóstica no se usa de rutina.",
+ "pearl": "Azoospermia: semen (volumen y pH), testículos y FSH antes que biopsia.",
+ "trap": "Pedir biopsia testicular como primer paso.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 13",
+   "texto": "Clinically evaluate men with azoospermia to differentiate genital tract obstruction"
+  },
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 14",
+   "texto": "Diagnostic testicular biopsy should not be used routinely to differentiate between OA and NOA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no distinguen obstrucción de falla testicular.",
+  "No: no se usa de rutina para clasificarla.",
+  "No: no hacen parte de la evaluación inicial.",
+  "Correcta: es la evaluación inicial recomendada."
+ ]
+},
+{
+ "id": "uro-c45",
+ "tipo": "diagnostico",
+ "topic": "Andrología · Infertilidad masculina: obstrucción de conductos eyaculadores",
+ "difficulty": "dificil",
+ "src": "mja_inf25",
+ "vignette": "Hombre con azoospermia, <span class='hy'>semen ácido y de bajo volumen</span>, testículos de tamaño normal, gonadotropinas normales y conductos deferentes palpables. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Obstrucción de los conductos eyaculadores",
+  "Ausencia bilateral de los conductos deferentes",
+  "Azoospermia no obstructiva por falla testicular",
+  "Hipogonadismo hipogonadotrópico congénito"
+ ],
+ "correct": 0,
+ "whyCorrect": "Azoospermia ácida de bajo volumen con gonadotropinas y testículos normales y deferentes palpables define el cuadro de obstrucción de conductos eyaculadores; se estudia con ecografía transrectal o resonancia.",
+ "pearl": "Semen ácido y escaso con deferentes presentes: obstrucción eyaculatoria.",
+ "trap": "Pensar en agenesia deferente aunque los deferentes se palpen.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 27",
+   "texto": "acidic low volume azoospermia with normal gonadotrophins and testicular volumes, and palpable vas deferens"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reúne los criterios clínicos.",
+  "No: en ella los deferentes no se palpan.",
+  "No: suele haber testículos pequeños y FSH alta.",
+  "No: cursa con gonadotropinas bajas."
+ ]
+},
+{
+ "id": "uro-c46",
+ "tipo": "conducta",
+ "topic": "Andrología · Infertilidad masculina: ausencia de deferentes",
+ "difficulty": "dificil",
+ "src": "mja_inf25",
+ "vignette": "En la consulta por infertilidad, al examen <span class='hy'>no se palpan los conductos deferentes</span> en ninguno de los dos lados. ¿Qué estudios son obligatorios?",
+ "options": [
+  "Cariotipo y microdeleciones del Y",
+  "Gen CFTR e imagen de las vías renales",
+  "Biopsia testicular y prolactina sérica",
+  "Ecografía escrotal y marcadores tumorales"
+ ],
+ "correct": 1,
+ "whyCorrect": "Ante alteración estructural de los deferentes se recomienda estudiar el gen CFTR (fibrosis quística) y hacer imagen para detectar anomalías renales.",
+ "pearl": "Sin deferentes: CFTR y riñones.",
+ "trap": "Pedir cariotipo, que no se ofrece de rutina en la azoospermia obstructiva.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 22",
+   "texto": "gene testing in men with structural abnormalities of the vas deferens"
+  },
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 24",
+   "texto": "Recommend imaging for renal abnormalities in men with structural abnormalities of the vas deferens"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: en obstrucción la espermatogénesis suele ser normal.",
+  "Correcta: cubren las dos asociaciones relevantes.",
+  "No: no responden a la causa de la ausencia.",
+  "No: no estudian la asociación genética ni renal."
+ ]
+},
+{
+ "id": "uro-c47",
+ "tipo": "conducta",
+ "topic": "Andrología · Infertilidad masculina: testosterona y deseo reproductivo",
+ "difficulty": "residencia",
+ "src": "mja_inf25",
+ "vignette": "Hombre de 34 años con testosterona baja y fatiga, que <span class='hy'>quiere tener hijos pronto</span>, pide que le formulen testosterona. ¿Cuál es la conducta?",
+ "options": [
+  "Prescribirla en dosis baja junto con un antioxidante",
+  "Prescribirla en gel para mejorar el conteo espermático",
+  "Prescribirla inyectada y repetir espermograma al año",
+  "No prescribirla y estudiar la causa del hipogonadismo"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se debe prescribir testosterona a hombres con intención reproductiva actual o cercana; si hay hipogonadismo hipogonadotrópico, la espermatogénesis se induce con hCG y FSH.",
+ "pearl": "Quiere hijos: nada de testosterona exógena.",
+ "trap": "Tratar la cifra baja sin preguntar por el deseo de fertilidad.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 64",
+   "texto": "Do not prescribe testosterone for men with current or imminent reproductive intent"
+  },
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 63",
+   "texto": "induce spermatogenesis with hCG and FSH, as needed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ninguna dosis es adecuada con ese deseo.",
+  "No: suprime las gonadotropinas y baja el conteo.",
+  "No: agravaría la infertilidad durante meses.",
+  "Correcta: la testosterona externa frena la espermatogénesis."
+ ]
+},
+{
+ "id": "uro-c48",
+ "tipo": "conducta",
+ "topic": "Andrología · Varicocele: indicación de tratamiento",
+ "difficulty": "residencia",
+ "src": "mja_inf25",
+ "vignette": "Pareja con infertilidad; él tiene <span class='hy'>varicocele izquierdo palpable</span> y oligozoospermia en dos muestras. La evaluación de ella es normal. ¿Qué corresponde ofrecer?",
+ "options": [
+  "Considerar la corrección del varicocele",
+  "Contraindicar toda cirugía del varicocele",
+  "Iniciar testosterona y repetir el semen",
+  "Tratar solo si aparece dolor testicular"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se considera tratar el varicocele en hombres infértiles con varicocele clínico y alguna de estas: parámetros seminales anormales (no azoospermia), infertilidad inexplicada, fragmentación de ADN elevada o fallas de reproducción asistida.",
+ "pearl": "Varicocele palpable + semen alterado + infertilidad: considerar corrección.",
+ "trap": "Creer que el varicocele solo se opera por dolor.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 41",
+   "texto": "Consider varicocele treatment in men with infertility who have a clinical varicocele(s)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple las condiciones para considerarlo.",
+  "No: hay indicación cuando es clínico y altera el semen.",
+  "No: la testosterona empeora la producción.",
+  "No: el dolor no es requisito en este escenario."
+ ]
+},
+{
+ "id": "uro-c49",
+ "tipo": "conducta",
+ "topic": "Andrología · Varicocele: varicocele subclínico",
+ "difficulty": "dificil",
+ "src": "mja_inf25",
+ "vignette": "Hombre infértil con semen alterado. No se palpa varicocele, pero la <span class='hy'>ecografía informa venas dilatadas</span>. ¿Qué conducta es adecuada respecto a ese hallazgo?",
+ "options": [
+  "Programar varicocelectomía antes de 6 meses",
+  "No operar un varicocele que solo se ve en imagen",
+  "Embolizar las venas para mejorar el semen",
+  "Repetir ecografía cada mes hasta operar"
+ ],
+ "correct": 1,
+ "whyCorrect": "No se debe considerar la varicocelectomía en adolescentes ni adultos con varicocele subclínico; el clínicamente significativo se define por ser palpable, con maniobra de Valsalva.",
+ "pearl": "Varicocele subclínico: no se opera.",
+ "trap": "Operar la imagen en lugar del paciente.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 44",
+   "texto": "Do not consider varicocelectomy in adolescents or men who have sub"
+  },
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 40",
+   "texto": "including with Valsalva manoeuvre, to identify a potentially clinically significant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el hallazgo ecográfico aislado no la justifica.",
+  "Correcta: sin varicocele palpable no hay indicación.",
+  "No: la embolización tampoco está indicada.",
+  "No: no hay un umbral ecográfico que obligue a operar."
+ ]
+},
+{
+ "id": "uro-c50",
+ "tipo": "conducta",
+ "topic": "Andrología · Varicocele: adolescente",
+ "difficulty": "residencia",
+ "src": "mja_inf25",
+ "vignette": "Adolescente de 15 años con varicocele izquierdo palpable. ¿Cuál hallazgo apoya <span class='hy'>considerar cirugía</span>?",
+ "options": [
+  "Venas visibles solo al hacer Valsalva",
+  "Presencia del varicocele en un examen",
+  "Antecedente familiar de varicocele",
+  "Testículo izquierdo de menor volumen"
+ ],
+ "correct": 3,
+ "whyCorrect": "En adolescentes con varicocele clínico se considera la varicocelectomía si el volumen del testículo del mismo lado está reducido o hay disfunción testicular progresiva.",
+ "pearl": "Adolescente: operar por testículo que no crece o que se deteriora.",
+ "trap": "Operar la sola presencia del varicocele.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 43",
+   "texto": "Consider surgical varicocelectomy in adolescents with a clinical varicocele who have"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: describe un grado bajo sin daño demostrado.",
+  "No: su sola presencia no obliga a operar.",
+  "No: no es criterio de cirugía.",
+  "Correcta: indica afectación del testículo."
+ ]
+},
+{
+ "id": "uro-c51",
+ "tipo": "conducta",
+ "topic": "Andrología · Varicocele: varicocele derecho aislado",
+ "difficulty": "avanzada",
+ "src": "mja_inf25",
+ "vignette": "Hombre de 29 años infértil con un <span class='hy'>varicocele derecho aislado, pequeño</span>, sin otros síntomas. ¿Qué se indica sobre imagen abdominal?",
+ "options": [
+  "No pedirla de rutina solo por ese hallazgo",
+  "Pedir tomografía para descartar un tumor renal",
+  "Pedir resonancia de abdomen y de pelvis",
+  "Pedir venografía antes de cualquier decisión"
+ ],
+ "correct": 0,
+ "whyCorrect": "La guía recomienda no hacer imagen abdominal de rutina solo por un varicocele derecho aislado pequeño o moderado, en contra de la enseñanza clásica de buscar masa retroperitoneal en todo varicocele derecho.",
+ "pearl": "Derecho aislado pequeño o moderado: sin imagen abdominal de rutina.",
+ "trap": "Aplicar la regla antigua de tomografía para todo varicocele derecho.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 39",
+   "texto": "Do not routinely perform abdominal imaging solely for an isolated small or moderate right varicocele"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que recomienda la guía.",
+  "No: no se justifica de rutina con este tamaño.",
+  "No: añade costo sin indicación.",
+  "No: es un estudio invasivo sin indicación."
+ ]
+},
+{
+ "id": "uro-c52",
+ "tipo": "conducta",
+ "topic": "Andrología · Infertilidad masculina: recuperación de espermatozoides",
+ "difficulty": "dificil",
+ "src": "mja_inf25",
+ "vignette": "Hombre con <span class='hy'>azoospermia no obstructiva</span> cuya pareja hará fertilización in vitro. ¿Cuál es el método preferido para obtener espermatozoides?",
+ "options": [
+  "Aspiración testicular con aguja fina",
+  "Extracción testicular microquirúrgica",
+  "Aspiración microquirúrgica del epidídimo",
+  "Biopsia diagnóstica y luego nueva cirugía"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la azoospermia no obstructiva la microextracción testicular (micro-TESE) es el método preferido; la aspiración con aguja no se recomienda y la biopsia previa no es necesaria.",
+ "pearl": "No obstructiva: micro-TESE.",
+ "trap": "Usar la técnica epididimaria propia de la obstrucción.",
+ "cita": [
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 56",
+   "texto": "TESE is the preferred method of sperm retrieval in men with NOA"
+  },
+  {
+   "donde": "Guía australiana de infertilidad masculina (2025), enunciado 59",
+   "texto": "are not recommended for surgical sperm retrieval in NOA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomienda en este tipo de azoospermia.",
+  "Correcta: es la técnica preferida.",
+  "No: se usa cuando la causa es obstructiva.",
+  "No: la biopsia previa puede comprometer la recuperación."
+ ]
 }
 ],
   "fichas": [],
