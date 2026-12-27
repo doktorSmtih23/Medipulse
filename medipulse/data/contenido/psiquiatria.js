@@ -3655,6 +3655,161 @@ MP_CONTENIDO.agregar({
   "No: son típicos de ciertos antiepilépticos e inmunosupresores.",
   "No: corresponden a antibióticos."
  ]
+},
+{
+ "id": "psq-c116",
+ "tipo": "conducta",
+ "topic": "Riesgo suicida · psicoterapia tras un intento",
+ "difficulty": "residencia",
+ "src": "annals_suic25",
+ "vignette": "Hombre de 24 años, valorado dos semanas después de un <span class='hy'>intento de suicidio</span>. Persiste ideación intermitente, sin plan actual ni psicosis. ¿Qué psicoterapia tiene mejor respaldo para reducir un nuevo intento?",
+ "options": [
+  "Psicoterapia psicoanalítica de larga duración",
+  "Terapia cognitivo-conductual",
+  "Psicoeducación grupal sobre depresión",
+  "Terapia de apoyo sin estructura definida"
+ ],
+ "correct": 1,
+ "whyCorrect": "La guía recomienda la terapia cognitivo-conductual para reducir los intentos y la ideación en quienes tienen antecedente de conducta suicida o de violencia autodirigida.",
+ "pearl": "Intento previo: terapia cognitivo-conductual.",
+ "trap": "Ofrecer apoyo inespecífico como si fuera equivalente.",
+ "cita": [
+  {
+   "donde": "Guía VA/DoD 2024 de riesgo suicida (sinopsis, Ann Intern Med 2025), recomendación",
+   "texto": "Cognitive behavioral therapy was also recommended for reducing the risk for suicide attempts and decreasing suicidal ideation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la intervención recomendada.",
+  "Correcta: es la recomendada tras un intento.",
+  "No: informa, pero no es la recomendada.",
+  "No: no tiene la misma recomendación."
+ ]
+},
+{
+ "id": "psq-c117",
+ "tipo": "conducta",
+ "topic": "Riesgo suicida · seguimiento después del alta",
+ "difficulty": "basica",
+ "src": "annals_suic25",
+ "vignette": "Mujer de 37 años que egresa tras un <span class='hy'>intento de suicidio</span>. Vive lejos y podría faltar a los controles. Además del plan de tratamiento, ¿qué estrategia añade para prevenir la repetición?",
+ "options": [
+  "Contrato escrito de no hacerse daño",
+  "Control único a los seis meses",
+  "Comunicaciones periódicas tras el alta",
+  "Entrega de una escala para autoaplicar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La guía recomienda las comunicaciones periódicas después de un intento previo como estrategia de prevención.",
+ "pearl": "El contacto repetido tras el alta también previene.",
+ "trap": "Creer que un contrato de no suicidio protege.",
+ "cita": [
+  {
+   "donde": "Guía VA/DoD 2024 de riesgo suicida (sinopsis, Ann Intern Med 2025), seguimiento",
+   "texto": "Periodic communications after previous suicide attempts were also recommended as a prevention strategy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una estrategia recomendada aquí.",
+  "No: es tardío y aislado.",
+  "Correcta: estrategia recomendada.",
+  "No: una escala sola no previene."
+ ]
+},
+{
+ "id": "psq-c118",
+ "tipo": "conducta",
+ "topic": "Riesgo suicida · esquizofrenia con conducta suicida",
+ "difficulty": "dificil",
+ "src": "annals_suic25",
+ "vignette": "Hombre de 29 años con <span class='hy'>esquizofrenia</span> y dos intentos de suicidio pese a adherencia a risperidona. Síntomas psicóticos parcialmente controlados. ¿Qué cambio farmacológico considera?",
+ "options": [
+  "Cambiar a clozapina",
+  "Agregar una benzodiacepina fija",
+  "Cambiar a haloperidol",
+  "Agregar un estabilizador del ánimo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La clozapina tiene un papel en el manejo del riesgo suicida en personas con esquizofrenia.",
+ "pearl": "Esquizofrenia y riesgo suicida: piense en clozapina.",
+ "trap": "Dejar la clozapina solo para la falta de respuesta psicótica.",
+ "cita": [
+  {
+   "donde": "Guía VA/DoD 2024 de riesgo suicida (sinopsis, Ann Intern Med 2025), fármacos",
+   "texto": "Pharmacologic treatments, such as clozapine or ketamine infusion, also have a role in the management of suicide risk"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: fármaco con papel específico.",
+  "No: no trata el riesgo de base.",
+  "No: no aporta beneficio específico.",
+  "No: no es la opción señalada."
+ ]
+},
+{
+ "id": "psq-c119",
+ "tipo": "conducta",
+ "topic": "Riesgo suicida · depresión mayor con ideación",
+ "difficulty": "residencia",
+ "src": "annals_suic25",
+ "vignette": "Mujer de 45 años hospitalizada con <span class='hy'>trastorno depresivo mayor</span> e ideación suicida intensa. El psiquiatra busca, además de la protección y el antidepresivo, una opción con papel sobre el riesgo suicida. ¿Cuál es?",
+ "options": [
+  "Propranolol oral",
+  "Bupropión en dosis bajas",
+  "Zolpidem nocturno",
+  "Infusión de ketamina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La infusión de ketamina tiene un papel en el manejo del riesgo suicida en el trastorno depresivo mayor.",
+ "pearl": "Depresión mayor con riesgo suicida: ketamina como opción.",
+ "trap": "Esperar solo el efecto tardío del antidepresivo.",
+ "cita": [
+  {
+   "donde": "Guía VA/DoD 2024 de riesgo suicida (sinopsis, Ann Intern Med 2025), fármacos",
+   "texto": "also have a role in the management of suicide risk among those with schizophrenia or major depressive disorder, respectively."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no actúa sobre el riesgo suicida.",
+  "No: no es la opción descrita.",
+  "No: solo trata el insomnio.",
+  "Correcta: opción con papel descrito."
+ ]
+},
+{
+ "id": "psq-c120",
+ "tipo": "datos",
+ "topic": "Riesgo suicida · tamizaje poblacional",
+ "difficulty": "avanzada",
+ "src": "annals_suic25",
+ "vignette": "Una institución propone un <span class='hy'>programa de tamizaje de riesgo suicida</span> y afirma que está demostrado que reduce las muertes. Según la revisión de la guía, ¿qué puede responderse sobre esa evidencia?",
+ "options": [
+  "Demuestra reducción clara de las muertes",
+  "Es insuficiente para recomendar a favor o en contra",
+  "Demuestra que aumenta los intentos",
+  "Indica suspender cualquier instrumento validado"
+ ],
+ "correct": 1,
+ "whyCorrect": "La evidencia es insuficiente para recomendar a favor o en contra de los programas de tamizaje como forma de reducir intentos o muertes; sí existen instrumentos validados para identificar poblaciones de mayor riesgo.",
+ "pearl": "Tamizaje: evidencia insuficiente sobre desenlaces duros.",
+ "trap": "Confundir identificar riesgo con reducir muertes.",
+ "cita": [
+  {
+   "donde": "Guía VA/DoD 2024 de riesgo suicida (sinopsis, Ann Intern Med 2025), tamizaje",
+   "texto": "insufficient evidence to recommend for or against suicide risk screening programs as a means for reducing suicide attempts or deaths"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se ha demostrado.",
+  "Correcta: así lo concluye la guía.",
+  "No: no se describe daño.",
+  "No: hay instrumentos útiles para identificar riesgo."
+ ]
 }
 ],
   "fichas": [],

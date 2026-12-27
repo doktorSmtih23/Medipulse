@@ -47895,6 +47895,239 @@ MP_CONTENIDO.agregar({
   "No: la hemorragia contraindica anticoagular.",
   "No: debe intentarse su retiro."
  ]
+},
+{
+ "id": "mi-c1486",
+ "tipo": "datos",
+ "topic": "Prescripción de ejercicio · MET: consumo en reposo",
+ "difficulty": "basica",
+ "src": "compend24",
+ "vignette": "Hombre sano de 30 años y <span class='hy'>80 kg</span>. Con el valor estandarizado de 1 MET, ¿cuántos mililitros de oxígeno consume por minuto en reposo?",
+ "options": [
+  "80 mL/min",
+  "280 mL/min",
+  "350 mL/min",
+  "800 mL/min"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un MET equivale a 3,5 mL de oxígeno por kilogramo por minuto; con 80 kg son 280 mL por minuto.",
+ "pearl": "1 MET = 3,5 mL/kg/min.",
+ "trap": "Olvidar multiplicar por el peso.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, definición",
+   "texto": "1 MET = 3.5 mL/kg/min"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: usa 1 mL/kg/min.",
+  "Correcta: 3,5 por 80 es 280.",
+  "No: corresponde a 100 kg.",
+  "No: usa 10 mL/kg/min."
+ ]
+},
+{
+ "id": "mi-c1487",
+ "tipo": "datos",
+ "topic": "Prescripción de ejercicio · MET: convertir consumo en intensidad",
+ "difficulty": "residencia",
+ "src": "compend24",
+ "vignette": "Mujer de 40 años sana. Al trotar, su consumo de oxígeno medido es de <span class='hy'>21 mL/kg/min</span>. ¿A cuántos MET corresponde y en qué intensidad absoluta queda?",
+ "options": [
+  "3 MET, moderada",
+  "5 MET, moderada",
+  "6 MET, vigorosa",
+  "7 MET, vigorosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se divide 21 entre 3,5 y resultan 6 MET; desde 6 MET la actividad se clasifica como vigorosa.",
+ "pearl": "MET = consumo de oxígeno dividido por 3,5.",
+ "trap": "Dividir por 7 o situar el corte vigoroso más arriba.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, razón",
+   "texto": "METs reflect the ratio of a PA's energy cost in mL/kg/min relative to a standardized RMR of 3.5 mL/kg/min"
+  },
+  {
+   "donde": "Compendio de actividad física del adulto 2024, clases",
+   "texto": "vigorous-intensity PAs as ≥6.0 METs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: divide por 7.",
+  "No: el cociente es 6.",
+  "Correcta: 21 entre 3,5.",
+  "No: el cociente no llega a 7."
+ ]
+},
+{
+ "id": "mi-c1488",
+ "tipo": "datos",
+ "topic": "Prescripción de ejercicio · MET: actividad de 2,5 MET",
+ "difficulty": "basica",
+ "src": "compend24",
+ "vignette": "Adulto sano de 35 años que dedica la tarde a una tarea doméstica de <span class='hy'>2,5 MET</span>. ¿Cómo se clasifica esa intensidad?",
+ "options": [
+  "Sedentaria",
+  "Ligera",
+  "Moderada",
+  "Vigorosa"
+ ],
+ "correct": 1,
+ "whyCorrect": "La intensidad ligera va de 1,6 a 2,9 MET; lo sedentario llega hasta 1,5 y lo moderado empieza en 3.",
+ "pearl": "Cortes: 1,5 · 3 · 6.",
+ "trap": "Llamar sedentaria a cualquier actividad suave.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, clases",
+   "texto": "sedentary behaviors as 1.0–1.5 METs, light-intensity PAs as 1.6–2.9 METs, moderate-intensity PAs as 3.0–5.9 METs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: eso es hasta 1,5 MET.",
+  "Correcta: entre 1,6 y 2,9 MET.",
+  "No: empieza en 3 MET.",
+  "No: empieza en 6 MET."
+ ]
+},
+{
+ "id": "mi-c1489",
+ "tipo": "datos",
+ "topic": "Prescripción de ejercicio · MET: volumen semanal",
+ "difficulty": "residencia",
+ "src": "compend24",
+ "vignette": "Hombre de 50 años sin enfermedades camina rápido a <span class='hy'>4 MET</span>, 30 minutos, 5 días por semana. ¿Cuál es su volumen semanal en MET-minutos?",
+ "options": [
+  "120 MET-min",
+  "150 MET-min",
+  "600 MET-min",
+  "1200 MET-min"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se multiplica la intensidad por los minutos y por las sesiones: 4 por 30 por 5 son 600 MET-minutos, dentro del rango de 500 a 1000 que equivale a lo recomendado.",
+ "pearl": "MET-min/semana = MET × minutos × sesiones.",
+ "trap": "Sumar minutos sin multiplicar por la intensidad.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, cálculo",
+   "texto": "These values are computed by multiplying the Specific Activity MET value by the duration of the reported PA"
+  },
+  {
+   "donde": "Compendio de actividad física del adulto 2024, rango",
+   "texto": "This volume of PA is equivalent to ∼500–1000 MET-min/week"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: multiplica solo por una sesión.",
+  "No: son los minutos, sin intensidad.",
+  "Correcta: 4 por 30 por 5.",
+  "No: duplica el resultado."
+ ]
+},
+{
+ "id": "mi-c1490",
+ "tipo": "datos",
+ "topic": "Prescripción de ejercicio · MET: dos actividades en la semana",
+ "difficulty": "dificil",
+ "src": "compend24",
+ "vignette": "Mujer de 28 años sana: trota a <span class='hy'>8 MET</span> durante 30 minutos, 2 días, y monta bicicleta a 6 MET durante 60 minutos, 1 día. ¿Cuántas MET-horas acumula por semana?",
+ "options": [
+  "7 MET-h",
+  "14 MET-h",
+  "50 MET-h",
+  "840 MET-h"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cada bloque se calcula aparte y se suma: 8 por 0,5 horas por 2 días son 8 MET-horas; 6 por 1 hora son 6; el total es 14.",
+ "pearl": "Para MET-horas, convierta primero los minutos a horas.",
+ "trap": "Dar el resultado en MET-minutos como si fueran MET-horas.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, cálculo",
+   "texto": "180 MET-minutes (6.0 METs × 30 min) or 3 MET-hours (6.0 METs × 0.5 h)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cuenta un solo día de trote.",
+  "Correcta: 8 más 6.",
+  "No: suma intensidades por minutos mal.",
+  "No: son 840 MET-minutos, no horas."
+ ]
+},
+{
+ "id": "mi-c1491",
+ "tipo": "conducta",
+ "topic": "Prescripción de ejercicio · MET: límites del compendio",
+ "difficulty": "avanzada",
+ "src": "compend24",
+ "vignette": "Hombre de <span class='hy'>72 años con insuficiencia cardiaca</span>. Un residente quiere estimar su gasto al caminar con las tablas de MET para adultos. ¿Qué es lo adecuado?",
+ "options": [
+  "Usarlas sin ajuste, el MET es universal",
+  "Reconocer que esas tablas no se hicieron para él",
+  "Usar el valor y sumar un MET por la edad",
+  "Usar la tabla pediátrica por el bajo gasto"
+ ],
+ "correct": 1,
+ "whyCorrect": "El compendio de adultos se limita a personas de 19 a 59 años sin enfermedades que alteren el gasto, como la insuficiencia cardiaca; para mayores de 60 existe uno aparte.",
+ "pearl": "MET de tabla: promedio de adulto sano.",
+ "trap": "Tratar el valor de tabla como una medición individual.",
+ "cita": [
+  {
+   "donde": "Compendio de actividad física del adulto 2024, población",
+   "texto": "the 2024 Adult Compendium is intended for use in non-disabled adults and adults without significant health conditions"
+  },
+  {
+   "donde": "Compendio de actividad física del adulto 2024, edad",
+   "texto": "the 2024 Compendium is limited to adults 19–59 years of age"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la edad y la enfermedad lo modifican.",
+  "Correcta: está fuera de la población prevista.",
+  "No: no existe esa corrección.",
+  "No: es para niños y adolescentes."
+ ]
+},
+{
+ "id": "mi-c1492",
+ "tipo": "conducta",
+ "topic": "Prescripción de ejercicio · MET: intensidad en enfermedad cardiovascular",
+ "difficulty": "dificil",
+ "src": "esc_rehab26",
+ "vignette": "Hombre de 61 años en rehabilitación tras un infarto, con <span class='hy'>prueba con análisis de gases</span> disponible. ¿Cómo conviene fijar la intensidad del entrenamiento de resistencia?",
+ "options": [
+  "Con la escala general de 3 a 6 MET",
+  "Con los umbrales ventilatorios",
+  "Con un porcentaje fijo de la frecuencia predicha",
+  "Con 6 MET para todos los pacientes"
+ ],
+ "correct": 1,
+ "whyCorrect": "En enfermedad cardiovascular se desaconseja clasificar la intensidad con las escalas generales de MET y se prefieren los umbrales ventilatorios sobre las fracciones del esfuerzo máximo.",
+ "pearl": "En cardiópatas, 4 a 6 MET puede ser supramáximo.",
+ "trap": "Aplicar los cortes poblacionales de MET a un paciente cardiaco.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de rehabilitación cardiaca, escalas",
+   "texto": "is also discouraged: these metabolic equivalent-scale classifications correlate very poorly"
+  },
+  {
+   "donde": "Guía ESC 2026 de rehabilitación cardiaca, umbrales",
+   "texto": "the use of the ventilatory thresholds is preferred over using a fraction of peak effort"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se desaconseja en estos pacientes.",
+  "Correcta: es el método preferido.",
+  "No: es inferior a los umbrales.",
+  "No: podría ser supramáximo."
+ ]
 }
 ],
   "fichas": [
