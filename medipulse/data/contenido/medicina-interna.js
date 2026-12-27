@@ -33985,6 +33985,285 @@ MP_CONTENIDO.agregar({
   "Correcta: no mejoran el desenlace.",
   "No: no hay efecto en mortalidad."
  ]
+},
+{
+ "id": "mi-c1044",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: obstrucción tumoral de la vía aérea",
+ "difficulty": "dificil",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente con cáncer de pulmón y disnea progresiva por <span class='hy'>estenosis de un bronquio principal</span> causada por el tumor, con intercambio gaseoso estable. ¿Cuál es la intervención preferida?",
+ "options": [
+  "Traqueostomía urgente",
+  "Stent bronquial",
+  "Neumonectomía de rescate",
+  "Toracostomía con tubo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La colocación de stent traqueal o bronquial es la intervención menos invasiva y preferida; láser, balón y resección mecánica son alternativas.",
+ "pearl": "La intubación o la vía aérea quirúrgica se reservan para asegurar una vía aérea de emergencia.",
+ "trap": "Escalar a cirugía antes de la opción endoscópica.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Vía aérea",
+   "texto": "bronchial stenting is the least invasive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no sobrepasa una estenosis bronquial.",
+  "Correcta: es la opción menos invasiva.",
+  "No: es desproporcionada en este escenario.",
+  "No: no hay ocupación pleural."
+ ]
+},
+{
+ "id": "mi-c1045",
+ "tipo": "datos",
+ "topic": "Oncología · Urgencias oncológicas: dosis de dexametasona",
+ "difficulty": "dificil",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente con <span class='hy'>compresión medular metastásica confirmada</span>. ¿Qué esquema de dexametasona intravenosa se inicia?",
+ "options": [
+  "4 mg de carga y 4 mg cada 24 horas",
+  "10 mg de carga y 4 mg cada 6 horas",
+  "40 mg de carga y 16 mg cada 6 horas",
+  "100 mg de carga y 24 mg cada 6 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se inicia dexametasona con 10 mg de carga y luego 4 mg cada 6 horas, con analgesia opioide y valoración urgente por neurocirugía y radioterapia.",
+ "pearl": "Los corticoides no reemplazan la valoración para cirugía o radioterapia.",
+ "trap": "Usar megadosis que solo suman toxicidad.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Dexametasona",
+   "texto": "dexamethasone 10 mg IV loading dose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el esquema descrito.",
+  "No: supera lo indicado.",
+  "No: es una megadosis."
+ ]
+},
+{
+ "id": "mi-c1046",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: dexametasona y sospecha de linfoma",
+ "difficulty": "avanzada",
+ "src": "cajc_urgonc22",
+ "vignette": "Hombre con cefalea, vómito y una <span class='hy'>masa cerebral cuyo aspecto sugiere linfoma</span>, neurológicamente estable. ¿Qué haces con la dexametasona?",
+ "options": [
+  "Iniciarla a dosis altas de inmediato",
+  "Diferirla hasta tomar la biopsia",
+  "Reemplazarla por manitol continuo",
+  "Darla solo durante la noche"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si se sospecha linfoma se difiere la dexametasona porque puede reducir la masa y comprometer la biopsia diagnóstica.",
+ "pearl": "Los anticonvulsivantes preferidos en estos pacientes son los no inductores enzimáticos.",
+ "trap": "Aplicar la dosis habitual a toda masa con edema.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Linfoma",
+   "texto": "except when lymphoma is suspected"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede dejar la biopsia sin diagnóstico.",
+  "Correcta: primero se asegura el tejido.",
+  "No: no es un tratamiento de base.",
+  "No: el problema no es el horario."
+ ]
+},
+{
+ "id": "mi-c1047",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: punción lumbar con hipertensión endocraneana",
+ "difficulty": "residencia",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente con cáncer de pulmón, <span class='hy'>cefalea intratable, vómito y desviación de la línea media</span> en la tomografía. Se plantea punción lumbar. ¿Qué respondes?",
+ "options": [
+  "Hacerla para medir la presión",
+  "Hacerla con aguja fina",
+  "Está contraindicada",
+  "Hacerla después de un bolo de manitol"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con hipertensión endocraneana por lesiones ocupantes de espacio, la punción lumbar aumenta el riesgo de herniación y está contraindicada.",
+ "pearl": "La prioridad es aliviar el efecto de masa.",
+ "trap": "Creer que un bolo osmótico vuelve segura la punción.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Punción lumbar",
+   "texto": "Lumbar puncture increases the risk for herniation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede precipitar herniación.",
+  "No: el calibre no elimina el riesgo.",
+  "Correcta: el riesgo es de herniación.",
+  "No: la medida osmótica es transitoria."
+ ]
+},
+{
+ "id": "mi-c1048",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: síndrome de vena cava superior",
+ "difficulty": "residencia",
+ "src": "cajc_urgonc22",
+ "vignette": "Fumador con <span class='hy'>edema facial, ingurgitación venosa en el cuello y el tórax y disnea</span>. Se confirma masa mediastínica. ¿Cuál es una medida inicial correcta?",
+ "options": [
+  "Elevar la cabecera",
+  "Diuréticos de asa a dosis altas",
+  "Posición de Trendelenburg",
+  "Líquidos rápidos por el brazo derecho"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se eleva la cabeza para reducir la congestión venosa y se minimizan los diuréticos. El tratamiento definitivo es reducir la masa tumoral.",
+ "pearl": "El stent venoso se reserva para compromiso grave como estridor o alteración de la conciencia.",
+ "trap": "Tratar el edema con diuréticos como si fuera sobrecarga de volumen.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Vena cava superior",
+   "texto": "Elevate the head to minimize venous congestion"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: disminuye la congestión.",
+  "No: deben usarse lo mínimo.",
+  "No: empeora la congestión.",
+  "No: aumenta la presión venosa."
+ ]
+},
+{
+ "id": "mi-c1049",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Urgencias oncológicas: tratamiento definitivo de la vena cava superior",
+ "difficulty": "dificil",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente con síndrome de vena cava superior por cáncer de pulmón, estable tras las medidas iniciales. ¿Qué constituye el <span class='hy'>tratamiento definitivo</span>?",
+ "options": [
+  "Anticoagulación de por vida",
+  "Reducir la masa con terapia sistémica",
+  "Diurético crónico y restricción de sal",
+  "Fibrinólisis repetida"
+ ],
+ "correct": 1,
+ "whyCorrect": "La reducción del volumen tumoral es el tratamiento definitivo, por lo que se consulta pronto a oncología médica y radioterapia.",
+ "pearl": "El stent alivia rápido, pero no trata la causa.",
+ "trap": "Confundir la medida de alivio con el tratamiento de la causa.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Definitivo",
+   "texto": "reducing tumor bulk is definitive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no actúa sobre la masa.",
+  "Correcta: trata la causa.",
+  "No: no es un problema de volumen.",
+  "No: no reduce la compresión extrínseca."
+ ]
+},
+{
+ "id": "mi-c1050",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: calcitonina en la hipercalcemia",
+ "difficulty": "avanzada",
+ "src": "cajc_urgonc22",
+ "vignette": "Mujer con cáncer escamocelular y <span class='hy'>calcio corregido de 15 mg/dL</span>, ya en hidratación y con ácido zoledrónico. ¿Para qué agregas calcitonina?",
+ "options": [
+  "Para cubrir hasta que actúe el bisfosfonato",
+  "Para evitar la nefrotoxicidad del zoledrónico",
+  "Para tratar las metástasis óseas",
+  "Para sostener el efecto varias semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La calcitonina puede darse durante las primeras 48 horas, mientras el bisfosfonato aún no alcanza su máxima eficacia.",
+ "pearl": "El denosumab queda para los casos que no responden a bisfosfonatos.",
+ "trap": "Creer que la calcitonina da un control prolongado.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Calcitonina",
+   "texto": "Supplemental calcitonin can be administered during the first 48 hours"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es un puente de corta duración.",
+  "No: no protege el riñón.",
+  "No: no es tratamiento antitumoral.",
+  "No: su efecto es breve."
+ ]
+},
+{
+ "id": "mi-c1051",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: furosemida en la hipercalcemia",
+ "difficulty": "dificil",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente deshidratado con hipercalcemia grave asociada a cáncer. Se propone <span class='hy'>furosemida para forzar la calciuria</span>. ¿Qué decides?",
+ "options": [
+  "Darla junto con el primer litro de salino",
+  "Evitarla: primero se repone volumen",
+  "Alternarla con cada bolo de salino",
+  "Sustituir con ella al bisfosfonato"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los diuréticos de asa en general se evitan porque pueden agravar la hipercalcemia y la lesión renal en pacientes mal hidratados.",
+ "pearl": "El manejo inicial es salino intravenoso agresivo con vigilancia del volumen.",
+ "trap": "Repetir la práctica antigua de hidratar y dar furosemida.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Diuréticos",
+   "texto": "Loop diuretics are generally now avoided"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: agrava la depleción.",
+  "Correcta: es la conducta actual.",
+  "No: mantiene el riesgo renal.",
+  "No: el bisfosfonato es indispensable."
+ ]
+},
+{
+ "id": "mi-c1052",
+ "tipo": "conducta",
+ "topic": "Oncología · Urgencias oncológicas: hemorragia centinela de la carótida",
+ "difficulty": "avanzada",
+ "src": "cajc_urgonc22",
+ "vignette": "Paciente con cáncer de cabeza y cuello reirradiado presenta un <span class='hy'>sangrado por la herida que cedió solo</span>. ¿Qué conducta tomas?",
+ "options": [
+  "Alta con control en una semana",
+  "Remisión pronta a cirugía vascular",
+  "Compresa y antibiótico ambulatorio",
+  "Cauterización en el consultorio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un sangrado centinela autolimitado puede anunciar la ruptura carotídea: requiere remisión pronta a cirujanos vasculares.",
+ "pearl": "La ruptura carotídea aguda suele ser fatal.",
+ "trap": "Tranquilizarse porque el sangrado se detuvo.",
+ "cita": [
+  {
+   "donde": "Revisión de urgencias oncológicas (Gould Rothberg et al., 2022), Ruptura carotídea",
+   "texto": "require prompt referral to vascular surgeons"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede sangrar de forma masiva.",
+  "Correcta: es una alarma vascular.",
+  "No: no trata la erosión arterial.",
+  "No: puede desencadenar la ruptura."
+ ]
 }
 ],
   "fichas": [
