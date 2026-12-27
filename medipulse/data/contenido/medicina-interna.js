@@ -33613,6 +33613,378 @@ MP_CONTENIDO.agregar({
   "No: la secuencia lenta retrasa el beneficio.",
   "No: el diurético no modifica el pronóstico."
  ]
+},
+{
+ "id": "mi-c1032",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: déficit incapacitante con puntaje bajo",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Mujer de 59 años, pianista, con <span class='hy'>torpeza aislada de la mano dominante</span> que le impide tocar, de 2 horas de evolución. NIHSS 2 y tomografía sin sangrado. ¿Qué haces?",
+ "options": [
+  "Trombólisis intravenosa",
+  "Doble antiagregación y observación",
+  "Solo aspirina por NIHSS menor de 5",
+  "Esperar la resonancia para decidir"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el déficit es incapacitante, se trata con trombolítico dentro de las 4,5 horas sin importar el puntaje NIHSS.",
+ "pearl": "La pregunta clave es si el déficit le impide hacer sus actividades, no cuánto suma la escala.",
+ "trap": "Excluir de la trombólisis por un NIHSS bajo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombólisis",
+   "texto": "regardless of National Institutes of Health Stroke Scale"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el déficit es incapacitante y está en ventana.",
+  "No: es la conducta del déficit no incapacitante.",
+  "No: el puntaje aislado no decide.",
+  "No: retrasa un tratamiento que depende del tiempo."
+ ]
+},
+{
+ "id": "mi-c1033",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: déficit menor no incapacitante",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 66 años con <span class='hy'>hipoestesia aislada del antebrazo</span> de 2 horas, que no limita sus actividades. NIHSS 1, ritmo sinusal y tomografía sin sangrado. ¿Qué prefieres?",
+ "options": [
+  "Alteplasa a dosis habitual",
+  "Tenecteplasa en bolo único",
+  "Doble antiagregación plaquetaria",
+  "Anticoagulación plena por vía intravenosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "En déficits no incapacitantes la trombólisis no ha demostrado beneficio. Se prefiere la doble antiagregación.",
+ "pearl": "Que esté dentro de la ventana no obliga a trombolizar.",
+ "trap": "Trombolizar por estar a tiempo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Déficit no incapacitante",
+   "texto": "Dual antiplatelet therapy is preferred and recommended in this population"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no mostró beneficio en este perfil.",
+  "No: el agente no cambia la indicación.",
+  "Correcta: es el tratamiento preferido.",
+  "No: no hay fuente cardioembólica."
+ ]
+},
+{
+ "id": "mi-c1034",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: no retrasar la trombólisis",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Hombre de 70 años con hemiparesia hace 90 minutos, elegible para trombólisis y con tomografía simple sin sangrado. La <span class='hy'>angiotomografía tardará 40 minutos</span>. ¿Qué haces?",
+ "options": [
+  "Esperar la angiotomografía",
+  "Trasladar antes de tratar",
+  "Pedir perfusión y luego decidir",
+  "Iniciar la trombólisis ya"
+ ],
+ "correct": 3,
+ "whyCorrect": "Dentro de las 4,5 horas el trombolítico se inicia lo antes posible, sin demorarlo por estudios multimodales adicionales.",
+ "pearl": "La búsqueda de oclusión de gran vaso sigue, pero en paralelo.",
+ "trap": "Completar toda la neuroimagen antes de tratar.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombólisis",
+   "texto": "initiated as quickly as possible, assuring safe administration and avoiding potential delays"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cada minuto perdido empeora el pronóstico.",
+  "No: el tratamiento no debe esperar el traslado.",
+  "No: la perfusión es para ventana extendida.",
+  "Correcta: la tomografía simple basta para decidir."
+ ]
+},
+{
+ "id": "mi-c1035",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: presión arterial tras la trombectomía",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Mujer de 68 años con oclusión de la arteria cerebral media, <span class='hy'>recanalizada por completo</span> con trombectomía. No tiene otra indicación de meta de presión. Su sistólica es 160 mmHg. ¿Qué meta evitas?",
+ "options": [
+  "Sistólica menor de 180 mmHg",
+  "Sistólica menor de 140 mmHg",
+  "Sistólica de 160 a 180 mmHg",
+  "Sistólica menor de 185 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras una recanalización exitosa, bajar la sistólica a menos de 140 mmHg durante las primeras 72 horas es dañino y no se recomienda.",
+ "pearl": "Que la arteria esté abierta no justifica una meta más agresiva.",
+ "trap": "Creer que a menor presión hay menor riesgo de sangrado sin costo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Presión arterial",
+   "texto": "for the first 72 hours is harmful and not recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el límite habitual.",
+  "Correcta: la reducción intensiva causa daño.",
+  "No: es un rango aceptable.",
+  "No: no es una meta intensiva."
+ ]
+},
+{
+ "id": "mi-c1036",
+ "tipo": "datos",
+ "topic": "Neurología · ACV isquémico: meta de glucemia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Paciente diabético con ACV isquémico y <span class='hy'>glucemia persistente de 260 mg/dL</span>. Vas a iniciar insulina. ¿Qué rango es razonable?",
+ "options": [
+  "80 a 130 mg/dL",
+  "100 a 140 mg/dL",
+  "140 a 180 mg/dL",
+  "180 a 220 mg/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es razonable tratar la hiperglucemia persistente hasta un rango de 140 a 180 mg/dL, con vigilancia estrecha.",
+ "pearl": "El control intensivo de 80 a 130 mg/dL no mejora el desenlace y causa hipoglucemia grave.",
+ "trap": "Buscar cifras normales como en el paciente ambulatorio.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Glucemia",
+   "texto": "to achieve blood glucose levels in a range of 140 to 180 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la hipoglucemia sin beneficio.",
+  "No: sigue siendo un rango estricto.",
+  "Correcta: es el rango sugerido.",
+  "No: tolera hiperglucemia que empeora el desenlace."
+ ]
+},
+{
+ "id": "mi-c1037",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: trombectomía en circulación anterior",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 72 años, independiente, con oclusión del segmento M1 hace <span class='hy'>4 horas</span>. NIHSS 16 y ASPECTS 7. Ya recibe trombólisis. ¿Qué sigue?",
+ "options": [
+  "Esperar la respuesta al trombolítico",
+  "Trombectomía mecánica",
+  "Doble antiagregación en una hora",
+  "Craniectomía descompresiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con oclusión proximal dentro de las 6 horas, NIHSS de 6 o más, buena función previa y ASPECTS de 3 a 10, la trombectomía está recomendada.",
+ "pearl": "No se espera a ver si el trombolítico funciona.",
+ "trap": "Considerar que la trombólisis reemplaza a la trombectomía.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Trombectomía",
+   "texto": "prestroke mRS score of 0 to 1, and ASPECTS 3 to 10, EVT is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la espera reduce el beneficio.",
+  "Correcta: cumple todos los criterios.",
+  "No: no trata la oclusión de gran vaso.",
+  "No: no hay edema maligno."
+ ]
+},
+{
+ "id": "mi-c1038",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: oclusión de la arteria basilar",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Mujer de 61 años sin discapacidad previa, con oclusión de la <span class='hy'>arteria basilar de 16 horas</span>. NIHSS 14 y daño isquémico leve en la imagen. ¿Qué indicas?",
+ "options": [
+  "Trombectomía mecánica",
+  "Manejo médico: pasaron 6 horas",
+  "Trombólisis fuera de ventana",
+  "Anticoagulación y observación"
+ ],
+ "correct": 0,
+ "whyCorrect": "En oclusión basilar con NIHSS de 10 o más, poca isquemia y menos de 24 horas, la trombectomía mejora la función y reduce la mortalidad.",
+ "pearl": "La ventana de la circulación posterior no es la misma que se enseña para la trombólisis.",
+ "trap": "Cerrar el caso por el número de horas.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Circulación posterior",
+   "texto": "EVT within 24 hours from onset of symptoms is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: está dentro de las 24 horas.",
+  "No: la ventana es más amplia.",
+  "No: no cumple criterio para trombolítico.",
+  "No: deja la oclusión sin tratar."
+ ]
+},
+{
+ "id": "mi-c1039",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: doble antiagregación en el ACV menor",
+ "difficulty": "dificil",
+ "src": "aha_acv",
+ "vignette": "Hombre de 63 años con ACV menor no cardioembólico, <span class='hy'>NIHSS 3</span>, hace 12 horas, sin trombólisis y con estenosis carotídea del 60 %. ¿Qué esquema es razonable?",
+ "options": [
+  "Aspirina sola, sin fecha de suspensión",
+  "Anticoagulante oral directo",
+  "Aspirina y clopidogrel por un año",
+  "Aspirina y clopidogrel por 21 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es razonable la doble antiagregación con aspirina y clopidogrel por 21 días y luego un solo antiagregante, para reducir la recurrencia a 90 días.",
+ "pearl": "Prolongar la doble terapia suma sangrado.",
+ "trap": "Mantener los dos antiagregantes sin fecha de salida.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Antiagregación",
+   "texto": "for 21 days followed by SAPT is reasonable to reduce the 90-day risk of recurrent stroke"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: protege menos en la fase temprana.",
+  "No: no hay indicación de anticoagular.",
+  "No: aumenta el sangrado.",
+  "Correcta: es el esquema con límite definido."
+ ]
+},
+{
+ "id": "mi-c1040",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: medias de compresión",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Mujer de 79 años con hemiplejía tras un ACV isquémico y <span class='hy'>movilidad muy reducida</span>. Piden medias elásticas de compresión para prevenir trombosis. ¿Qué respondes?",
+ "options": [
+  "Sí, en ambas piernas desde el ingreso",
+  "Sí, solo en la pierna paralizada",
+  "Sí, si no puede recibir heparina",
+  "No: causan lesiones en la piel"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las medias elásticas de compresión causan daño en la piel y úlceras en estos pacientes y se deben evitar.",
+ "pearl": "La compresión neumática intermitente es otra intervención, distinta de las medias elásticas.",
+ "trap": "Ordenar medias como medida inocua.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Profilaxis",
+   "texto": "elastic compression stockings for DVT prophylaxis should be avoided"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de lesión es alto.",
+  "No: ocurre el mismo daño.",
+  "No: la contraindicación a heparina no las vuelve seguras.",
+  "Correcta: producen daño demostrado."
+ ]
+},
+{
+ "id": "mi-c1041",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: tamizaje de disfagia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Hombre de 74 años ingresado por ACV isquémico, despierto y con disartria leve. La familia pregunta si <span class='hy'>puede comer</span>. ¿Qué haces antes?",
+ "options": [
+  "Tamizaje de deglución al pie de la cama",
+  "Dieta blanda con supervisión",
+  "Sonda nasogástrica a todos",
+  "Prueba con agua al final de la primera semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de iniciar líquidos o alimentos se recomienda un tamizaje de deglución para detectar riesgo de aspiración.",
+ "pearl": "Lo puede hacer un profesional entrenado, no solo el médico.",
+ "trap": "Asumir que puede tragar porque está alerta.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Disfagia",
+   "texto": "low screening prior to initiation of liquid or food intake is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se hace antes de la vía oral.",
+  "No: la textura no descarta aspiración.",
+  "No: no todos la necesitan.",
+  "No: debe hacerse antes de cualquier ingesta."
+ ]
+},
+{
+ "id": "mi-c1042",
+ "tipo": "conducta",
+ "topic": "Neurología · ACV isquémico: oxígeno sin hipoxemia",
+ "difficulty": "residencia",
+ "src": "aha_acv",
+ "vignette": "Mujer de 65 años con ACV isquémico leve, <span class='hy'>saturación de 97 % al aire ambiente</span> y sin indicación de trombectomía. ¿Qué haces con el oxígeno?",
+ "options": [
+  "Cánula a 2 L/min las primeras 24 horas",
+  "No administrarlo de rutina",
+  "Máscara para proteger la penumbra",
+  "Cámara hiperbárica si hay déficit"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin hipoxia y sin ser candidato a trombectomía, el oxígeno suplementario no mejora el desenlace funcional.",
+ "pearl": "La hipoxia sí se corrige y es frecuente, por lo que se vigila.",
+ "trap": "Dar oxígeno como protección cerebral.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Oxígeno",
+   "texto": "supplemental oxygen is not recommended to improve functional out"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no aporta beneficio.",
+  "Correcta: no hay hipoxemia que tratar.",
+  "No: no ha demostrado proteger.",
+  "No: no se recomienda fuera de la embolia gaseosa."
+ ]
+},
+{
+ "id": "mi-c1043",
+ "tipo": "datos",
+ "topic": "Neurología · ACV isquémico: antitrombótico adyuvante con el trombolítico",
+ "difficulty": "avanzada",
+ "src": "aha_acv",
+ "vignette": "Durante la trombólisis, un residente propone añadir <span class='hy'>argatrobán o eptifibatida</span> para mejorar el resultado. ¿Qué dice la evidencia?",
+ "options": [
+  "Mejoran la recanalización y la función a 90 días",
+  "Sirven solo en oclusión de gran vaso",
+  "No aportan beneficio y no se recomiendan",
+  "Reducen la mortalidad a 90 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los estudios no mostraron beneficio, por lo que no se recomiendan antitrombóticos adyuvantes para potenciar la trombólisis.",
+ "pearl": "Es un cambio reciente frente a lo que sugerían estudios pequeños.",
+ "trap": "Sumar fármacos suponiendo que más antitrombótico es mejor.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA 2026 de ACV isquémico agudo, Terapia adyuvante",
+   "texto": "antithrombotic drugs are not recommended to enhance the outcomes from thrombolytic therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se demostró.",
+  "No: tampoco en ese subgrupo se recomienda.",
+  "Correcta: no mejoran el desenlace.",
+  "No: no hay efecto en mortalidad."
+ ]
 }
 ],
   "fichas": [
