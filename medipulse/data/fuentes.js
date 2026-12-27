@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jno_ddh25", t:"Risk Factors for Developmental Dysplasia of the Hip Before 3 Months of Age: A Meta-Analysis (Tirta M, Rahbek O, Kold S, Husum HC)", r:"JAMA Netw Open 2025;8(1):e2456153. doi:10.1001/jamanetworkopen.2024.56153", y:2025, k:"article", u:"https://doi.org/10.1001/jamanetworkopen.2024.56153"},
+  {id:"cureus_ddh23", t:"Developmental Dysplasia of the Hip (DDH): Etiology, Diagnosis, and Management (Bakarman K, Alsiddiky AM, Zamzam M, et al.)", r:"Cureus 2023;15(8):e43207. doi:10.7759/cureus.43207", y:2023, k:"review", u:"https://doi.org/10.7759/cureus.43207"},
+  {id:"jacc_psvt26", t:"Paroxysmal Supraventricular Tachycardia Treatment: Evaluating the Evidence for Established and Newly Approved Options (Villines TC, Singh N, Lacharite-Roberge AS, et al.)", r:"JACC Adv 2026;5(8):103016. doi:10.1016/j.jacadv.2026.103016", y:2026, k:"review", u:"https://doi.org/10.1016/j.jacadv.2026.103016"},
   {id:"aaos_stc24", t:"AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications (Wright JL, Kamal RN, Shapiro LM, et al.)", r:"J Gen Intern Med 2026. doi:10.1007/s11606-026-10968-5", y:2026, k:"guideline", u:"https://doi.org/10.1007/s11606-026-10968-5"},
   {id:"mds_te26", t:"Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review (Dash D, Bruno V, Schwingenschuh P, et al.)", r:"Mov Disord 2026;41(4):815-825. doi:10.1002/mds.70184", y:2026, k:"review", u:"https://doi.org/10.1002/mds.70184"},
   {id:"cont_te25", t:"Essential Tremor (Shih LC)", r:"Continuum (Minneap Minn) 2025;31(4):979-999. doi:10.1212/cont.0000000000001605", y:2025, k:"review", u:"https://doi.org/10.1212/cont.0000000000001605"},

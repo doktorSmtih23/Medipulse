@@ -47472,6 +47472,204 @@ MP_CONTENIDO.agregar({
   "No: tampoco alcanza ese nivel.",
   "No: los estudios son cortos."
  ]
+},
+{
+ "id": "mi-c1473",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: preexcitación",
+ "difficulty": "dificil",
+ "src": "jacc_psvt26",
+ "vignette": "Hombre de 24 años con <span class='hy'>onda delta</span> conocida en electrocardiogramas previos, consulta por palpitaciones y mareo. Tiene taquicardia irregular de complejo ancho, FC 230/min y PA 94/60 mmHg. ¿Cuál es la mejor conducta?",
+ "options": [
+  "Cardioversión eléctrica sincronizada",
+  "Adenosina IV en bolo rápido con salino",
+  "Verapamilo IV en infusión lenta",
+  "Metoprolol IV en bolos repetidos"
+ ],
+ "correct": 0,
+ "whyCorrect": "La taquicardia irregular y ancha en alguien con preexcitación sugiere fibrilación auricular preexcitada: los bloqueadores del nodo AV favorecen la conducción por la vía accesoria y pueden llevar a fibrilación ventricular.",
+ "pearl": "Onda delta más ritmo irregular y ancho: nada que frene el nodo AV.",
+ "trap": "Tratarla como una taquicardia paroxística común con adenosina o calcioantagonista.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, preexcitación",
+   "texto": "AV nodal-blocking therapies, such as adenosine, non-DHP CCBs, and BBs, should not be used in patients with undifferentiated WCT or when pre-excited AF is suspected"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no depende del nodo AV y es segura.",
+  "No: bloquea el nodo y favorece la vía accesoria.",
+  "No: puede degenerar en fibrilación ventricular.",
+  "No: el betabloqueador tiene el mismo riesgo."
+ ]
+},
+{
+ "id": "mi-c1474",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: maniobra vagal",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Mujer de 31 años con taquicardia regular de complejo estrecho, FC 180/min, PA 116/70 mmHg y sin otra enfermedad. Antes de administrar fármacos, ¿qué maniobra tiene <span class='hy'>mayor probabilidad</span> de revertirla?",
+ "options": [
+  "Masaje del seno carotídeo unilateral",
+  "Valsalva estándar en posición sentada",
+  "Valsalva modificada con elevación de piernas",
+  "Reflejo de inmersión con agua fría"
+ ],
+ "correct": 2,
+ "whyCorrect": "La maniobra de Valsalva modificada logra terminar la arritmia en cerca del 40 a 50%, más que la Valsalva estándar y el masaje carotídeo.",
+ "pearl": "Valsalva con jeringa y piernas arriba: la maniobra de elección.",
+ "trap": "Hacer la Valsalva sentada y darla por fallida.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, maniobra",
+   "texto": "MVM efficacy, ∼40%-50%, is superior to SVM and CSM in PSVT termination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: rinde menos y tiene riesgo vascular.",
+  "No: es inferior a la versión modificada.",
+  "Correcta: es la de mayor éxito demostrado.",
+  "No: menos estudiada para este fin."
+ ]
+},
+{
+ "id": "mi-c1475",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: falla de adenosina",
+ "difficulty": "residencia",
+ "src": "jacc_psvt26",
+ "vignette": "Hombre de 45 años, sin cardiopatía, con taquicardia regular de complejo estrecho y PA 122/78 mmHg. <span class='hy'>No cedió</span> con maniobras vagales ni con adenosina IV bien administrada. ¿Qué sigue?",
+ "options": [
+  "Cardioversión eléctrica sincronizada",
+  "Diltiazem IV en infusión",
+  "Digoxina IV en dosis de carga",
+  "Ablación con catéter de urgencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el paciente estable en quien falla la adenosina, el diltiazem o el verapamilo intravenosos son la opción recomendada; la cardioversión se reserva para la inestabilidad.",
+ "pearl": "Estable y adenosina fallida: calcioantagonista no dihidropiridínico.",
+ "trap": "Cardiovertir a un paciente hemodinámicamente estable sin agotar fármacos.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, segunda línea",
+   "texto": "For hemodynamically stable patients in whom adenosine fails, IV CCBs diltiazem and IV verapamil carry a Class IIa (moderate) recommendation"
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, cardioversión",
+   "texto": "synchronized cardioversion is reserved for hemodynamically unstable patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para el paciente inestable.",
+  "Correcta: es la alternativa tras la adenosina.",
+  "No: lenta y sin papel en este escenario.",
+  "No: es electiva, no de urgencia."
+ ]
+},
+{
+ "id": "mi-c1476",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: embarazo",
+ "difficulty": "residencia",
+ "src": "jacc_psvt26",
+ "vignette": "Gestante de 29 semanas con taquicardia regular de complejo estrecho, FC 190/min, PA 108/68 mmHg y feto sin alteraciones. Las <span class='hy'>maniobras vagales fallaron</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Amiodarona IV en infusión",
+  "Cardioversión sincronizada",
+  "Atenolol oral y observación",
+  "Adenosina IV en bolo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las maniobras vagales y la adenosina son la primera línea para terminar la taquicardia estable en el embarazo; otros fármacos y procedimientos exigen valorar riesgo y beneficio.",
+ "pearl": "El embarazo no contraindica la adenosina.",
+ "trap": "Evitar la adenosina por temor fetal y escoger algo más riesgoso.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, embarazo",
+   "texto": "VMs and adenosine are generally considered first-line therapies for acute termination of hemodynamically stable PSVT during pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: riesgo fetal y no es primera línea.",
+  "No: está estable; no es lo primero.",
+  "No: lento para terminar la crisis.",
+  "Correcta: primera línea también en gestantes."
+ ]
+},
+{
+ "id": "mi-c1477",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: prevención de recurrencias",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Mujer de 36 años con <span class='hy'>cuatro episodios en un año</span> de taquicardia por reentrada nodal, todos tratados en urgencias. Pide una solución definitiva. ¿Qué le ofrece?",
+ "options": [
+  "Flecainida oral diaria indefinida",
+  "Metoprolol oral solo durante las crisis",
+  "Ablación con catéter",
+  "Marcapasos definitivo bicameral"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la taquicardia supraventricular sintomática y recurrente la ablación con catéter es la recomendación fuerte, con éxito mayor al 95%.",
+ "pearl": "Recurrente y sintomática: ablación.",
+ "trap": "Ofrecer fármacos de por vida a quien pide curación.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, ablación",
+   "texto": "Catheter ablation is a Class I (strong) recommendation for patients with symptomatic and recurrent SVT"
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, éxito",
+   "texto": "success rates of catheter ablation to be >95% in the treatment of ongoing PSVT."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: controla pero no cura.",
+  "No: tiene evidencia limitada y no cura.",
+  "Correcta: es curativa en la gran mayoría.",
+  "No: no trata la reentrada."
+ ]
+},
+{
+ "id": "mi-c1478",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: efectos de la adenosina",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Tras un bolo de adenosina, un paciente dice sentir que <span class='hy'>se va a morir</span>, con rubor y una pausa breve en el monitor; a los segundos aparece ritmo sinusal. ¿Qué conducta corresponde?",
+ "options": [
+  "Atropina IV en bolo",
+  "Tranquilizar y monitorizar",
+  "Marcapasos transcutáneo de urgencia",
+  "Aminofilina IV en carga"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sensación de muerte inminente, el rubor y el bloqueo AV transitorio son efectos esperados y breves de la adenosina por su vida media de segundos.",
+ "pearl": "Avisarlo antes del bolo: asusta, pero dura segundos.",
+ "trap": "Tratar como complicación un efecto esperado y fugaz.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, efectos",
+   "texto": "Common adverse events (AEs) include transient AV block and asystole, flushing, chest pain, hypotension, dyspnea, atrial fibrillation (AF), bronchospasm, or coronary steal, with typically transient effects due to adenosine’s short half-life."
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, vivencia",
+   "texto": "Patients commonly describe a profound sense of “impending doom” immediately postinjection of adenosine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la pausa se resuelve sola.",
+  "Correcta: son efectos transitorios esperados.",
+  "No: no hay bradicardia persistente.",
+  "No: no se necesita antagonizar."
+ ]
 }
 ],
   "fichas": [
