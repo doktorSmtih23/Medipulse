@@ -10820,6 +10820,130 @@ MP_CONTENIDO.agregar({
   "Correcta: indicación independiente del cultivo.",
   "No: no hace falta otro cultivo."
  ]
+},
+{
+ "id": "gin-c332",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Herpes genital en el embarazo: supresión al final de la gestación",
+ "difficulty": "residencia",
+ "src": "eu_herpes24",
+ "vignette": "Gestante de 30 años, <span class='hy'>semana 34</span>, con antecedente de herpes genital recurrente, sin lesiones hoy y sin riesgo de parto pretérmino. ¿Qué indicas respecto al antiviral?",
+ "options": [
+  "Aciclovir 400 mg tres veces al día desde la semana 36",
+  "Aciclovir 400 mg solo si aparece un brote en el parto",
+  "Cesárea electiva sin antiviral por el antecedente",
+  "Aciclovir en crema vulvar desde la semana 36"
+ ],
+ "correct": 0,
+ "whyCorrect": "A toda mujer con antecedente de herpes genital se le ofrece aciclovir supresor desde la semana 36, que reduce las lesiones a término y la necesidad de cesárea.",
+ "pearl": "Antecedente de herpes: supresión desde la semana 36.",
+ "trap": "Indicar cesárea solo por el antecedente.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), supresión",
+   "texto": "Daily suppressive aciclovir 400 mg three times a day from 36 weeks gestation should therefore be offered to all women with a history of genital herpes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la supresión recomendada.",
+  "No: la supresión debe ser previa.",
+  "No: el antecedente no obliga a cesárea.",
+  "No: los tópicos no sirven para esto."
+ ]
+},
+{
+ "id": "gin-c333",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Herpes genital en el embarazo: primer episodio cerca del parto",
+ "difficulty": "dificil",
+ "src": "eu_herpes24",
+ "vignette": "Primigestante de 26 años, semana 37, con <span class='hy'>primer episodio</span> de herpes genital confirmado hace 5 días. Se espera el parto en las próximas semanas. ¿Qué vía del parto se debe considerar?",
+ "options": [
+  "Parto vaginal con electrodo en el cuero cabelludo",
+  "Cesárea por el alto riesgo de excreción viral",
+  "Inducción inmediata antes de que avance el brote",
+  "Parto vaginal si las lesiones ya no duelen"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando el primer episodio ocurre cerca del parto, en especial con síntomas dentro de las 6 semanas previas, debe considerarse la cesárea porque el riesgo de excreción viral en el trabajo de parto es muy alto.",
+ "pearl": "Primer episodio en las últimas 6 semanas: pensar en cesárea.",
+ "trap": "Tratarlo como una recurrencia, donde el riesgo neonatal es bajo.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), cesárea",
+   "texto": "Caesarean section should be considered for all women, particularly those developing symptoms within 6 weeks of delivery"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de inoculación.",
+  "Correcta: es lo que se debe considerar.",
+  "No: inducir no reduce la excreción viral.",
+  "No: el dolor no mide la excreción."
+ ]
+},
+{
+ "id": "gin-c334",
+ "tipo": "datos",
+ "topic": "Obstetricia · Herpes genital en el embarazo: consejería en la recurrencia",
+ "difficulty": "basica",
+ "src": "eu_herpes24",
+ "vignette": "Gestante de 33 años con herpes genital desde hace años pregunta, preocupada, por el <span class='hy'>riesgo para su bebé</span> si tiene brotes recurrentes. ¿Qué le explicas?",
+ "options": [
+  "El riesgo de herpes neonatal es muy alto",
+  "El riesgo de herpes neonatal es bajo",
+  "Toda recurrencia obliga a interrumpir la gestación",
+  "El virus atraviesa la placenta en cada brote"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las mujeres con herpes genital recurrente deben ser informadas de que el riesgo de herpes neonatal es bajo.",
+ "pearl": "Recurrente: riesgo neonatal bajo. Primario tardío: riesgo alto.",
+ "trap": "Extrapolar el riesgo del primer episodio a las recurrencias.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), consejería",
+   "texto": "Women with recurrent genital herpes should be informed that the risk of neonatal herpes is low"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: eso aplica al primario cercano al parto.",
+  "Correcta: es la información que debe darse.",
+  "No: no es indicación de interrupción.",
+  "No: no es el mecanismo habitual."
+ ]
+},
+{
+ "id": "gin-c335",
+ "tipo": "datos",
+ "topic": "Obstetricia · Herpes genital en el embarazo: coinfección por VIH",
+ "difficulty": "avanzada",
+ "src": "eu_herpes24",
+ "vignette": "Gestante con infección por <span class='hy'>VIH</span> y antecedente de herpes genital que planea parto vaginal. ¿Desde qué semana se le ofrece aciclovir supresor?",
+ "options": [
+  "Desde la semana 24",
+  "Desde la semana 32",
+  "Desde la semana 36",
+  "Desde la semana 39"
+ ],
+ "correct": 1,
+ "whyCorrect": "En mujeres con VIH y antecedente de herpes genital la supresión empieza antes, desde la semana 32, para reducir la transmisión del VIH, sobre todo si se planea parto vaginal.",
+ "pearl": "Con VIH se adelanta de la 36 a la 32.",
+ "trap": "Aplicar la misma semana que en la gestante sin VIH.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), VIH",
+   "texto": "should be offered daily suppressive aciclovir 400 mg three times a day from 32 weeks gestation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: más temprano de lo indicado.",
+  "Correcta: se inicia en la semana 32.",
+  "No: es la semana para quien no tiene VIH.",
+  "No: demasiado tarde."
+ ]
 }
 ],
   "fichas": [
