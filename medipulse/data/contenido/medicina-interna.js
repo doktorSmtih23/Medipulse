@@ -45941,6 +45941,413 @@ MP_CONTENIDO.agregar({
   "No: no es el manejo recomendado.",
   "No: favorece el colapso y suspende algo útil."
  ]
+},
+{
+ "id": "mi-c1424",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Glaucoma: en qué consiste",
+ "difficulty": "basica",
+ "src": "jama_glau21",
+ "vignette": "Hombre de 66 años sin síntomas. En un control visual encuentran <span class='hy'>excavación progresiva del disco óptico</span> y adelgazamiento de la capa de fibras nerviosas. ¿Qué entidad describe esto?",
+ "options": [
+  "Degeneración macular asociada a la edad",
+  "Neuritis óptica desmielinizante",
+  "Neuropatía óptica glaucomatosa",
+  "Retinopatía hipertensiva crónica"
+ ],
+ "correct": 2,
+ "whyCorrect": "El glaucoma es una neuropatía óptica crónica y progresiva con daño del nervio óptico y de la capa de fibras nerviosas, y muchos pacientes no tienen síntomas al inicio.",
+ "pearl": "Glaucoma: neuropatía óptica silenciosa.",
+ "trap": "Esperar síntomas para pensarlo.",
+ "cita": [
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, definición",
+   "texto": "Glaucoma is a chronic progressive optic neuropathy, characterized by damage to the optic nerve and retinal nerve fiber layer"
+  },
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, curso",
+   "texto": "Many patients with glaucoma are asymptomatic early in the disease course."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta la mácula, no el disco.",
+  "No: es aguda y dolorosa al mover el ojo.",
+  "Correcta: reúne los hallazgos.",
+  "No: se ve en los vasos y la retina."
+ ]
+},
+{
+ "id": "mi-c1425",
+ "tipo": "datos",
+ "topic": "Oftalmología · Glaucoma: factor de riesgo modificable",
+ "difficulty": "basica",
+ "src": "jama_glau21",
+ "vignette": "Paciente con glaucoma de ángulo abierto pregunta <span class='hy'>qué factor de riesgo se puede modificar</span> para frenar la enfermedad. ¿Cuál es el único conocido?",
+ "options": [
+  "La presión intraocular",
+  "El grosor de la córnea",
+  "El antecedente familiar",
+  "La edad del paciente"
+ ],
+ "correct": 0,
+ "whyCorrect": "La presión intraocular es el único factor de riesgo modificable conocido; edad, raza y antecedente familiar no se modifican.",
+ "pearl": "Lo único que se puede bajar es la presión.",
+ "trap": "Prometer control de factores fijos.",
+ "cita": [
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, factor modificable",
+   "texto": "Intraocular pressure is the only known modifiable risk factor."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el blanco del tratamiento.",
+  "No: es un rasgo anatómico.",
+  "No: no se puede cambiar.",
+  "No: no se puede cambiar."
+ ]
+},
+{
+ "id": "mi-c1426",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Glaucoma: fármacos que predisponen",
+ "difficulty": "residencia",
+ "src": "jama_glau21",
+ "vignette": "Mujer de 34 años que inició un fármaco para <span class='hy'>prevenir migraña</span> consulta por molestias visuales y presión ocular alta. ¿Cuál de estos medicamentos puede predisponer a glaucoma?",
+ "options": [
+  "Propranolol",
+  "Topiramato",
+  "Candesartán",
+  "Riboflavina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Corticosteroides, anticolinérgicos, algunos antidepresivos y topiramato pueden predisponer a glaucoma.",
+ "pearl": "Topiramato y corticoides: vigilar el ojo.",
+ "trap": "No revisar la lista de fármacos.",
+ "cita": [
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, fármacos",
+   "texto": "Several systemic medical conditions and medications including corticosteroids, anticholinergics, certain antidepressants, and topiramate may predispose patients to glaucoma."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se asocia; en gotas incluso baja la presión.",
+  "Correcta: está entre los descritos.",
+  "No: no se asocia con glaucoma.",
+  "No: no se asocia con glaucoma."
+ ]
+},
+{
+ "id": "mi-c1427",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Glaucoma: cómo se evalúa y se sigue",
+ "difficulty": "residencia",
+ "src": "jama_glau21",
+ "vignette": "Paciente remitido por sospecha de glaucoma. ¿Qué conjunto de pruebas permite <span class='hy'>diagnosticarlo y vigilar su progresión</span>?",
+ "options": [
+  "Tonometría, campimetría y tomografía de coherencia óptica",
+  "Refracción, test de colores y topografía corneal",
+  "Angiografía fluoresceínica y ecografía ocular",
+  "Electrorretinograma y potenciales visuales evocados"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se miden la presión intraocular, el campo visual y la tomografía de coherencia óptica.",
+ "pearl": "Presión, campo y OCT.",
+ "trap": "Guiarse solo por una toma de presión.",
+ "cita": [
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, pruebas",
+   "texto": "Diagnostic testing to assess for glaucoma and to monitor for disease progression includes measurement of intraocular pressure, perimetry, and optical coherence tomography."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son las pruebas descritas.",
+  "No: no evalúan el daño glaucomatoso.",
+  "No: se usan en enfermedad retiniana.",
+  "No: no son el estudio habitual."
+ ]
+},
+{
+ "id": "mi-c1428",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Glaucoma: qué se logra tratando",
+ "difficulty": "dificil",
+ "src": "jama_glau21",
+ "vignette": "Adulto con glaucoma confirmado que no tolera bien las gotas. ¿Qué <span class='hy'>objetivo comparten</span> todas las alternativas, sean fármacos, láser o cirugía?",
+ "options": [
+  "Regenerar las fibras nerviosas perdidas",
+  "Bajar la presión intraocular",
+  "Aumentar el flujo de la arteria oftálmica",
+  "Reducir la presión arterial sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tratamiento del glaucoma consiste en bajar la presión intraocular, con medicamentos, láser o cirugía.",
+ "pearl": "Tratar glaucoma es bajar la presión.",
+ "trap": "Prometer recuperar la visión perdida.",
+ "cita": [
+  {
+   "donde": "JAMA, glaucoma en adultos, resumen, tratamiento",
+   "texto": "Treatment of glaucoma involves lowering intraocular pressure. This can be achieved with various classes of glaucoma medications as well as laser and incisional surgical procedures."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el daño puede ser permanente.",
+  "Correcta: es el objetivo común.",
+  "No: no es el blanco del tratamiento.",
+  "No: no es la meta del tratamiento ocular."
+ ]
+},
+{
+ "id": "mi-c1429",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Catarata: presentación",
+ "difficulty": "basica",
+ "src": "jama_cat25",
+ "vignette": "Mujer de 76 años con <span class='hy'>visión borrosa progresiva e indolora</span> y deslumbramiento al manejar de noche. ¿Cuál es la causa más probable?",
+ "options": [
+  "Glaucoma de ángulo cerrado agudo",
+  "Desprendimiento de retina",
+  "Catarata relacionada con la edad",
+  "Uveítis anterior aguda"
+ ],
+ "correct": 2,
+ "whyCorrect": "La visión borrosa indolora y progresiva y el deslumbramiento son los síntomas habituales de la catarata, cuyo principal factor de riesgo es la edad.",
+ "pearl": "Borrosa, indolora y con deslumbramiento: catarata.",
+ "trap": "Confundirla con una causa aguda de pérdida visual.",
+ "cita": [
+  {
+   "donde": "JAMA, cataratas, resumen, síntomas",
+   "texto": "Painless, progressive blurring of vision and visual glare are common symptoms of cataracts."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es dolorosa y de inicio brusco.",
+  "No: es súbito, con destellos o telón.",
+  "Correcta: es el cuadro típico.",
+  "No: cursa con dolor, rojo y fotofobia."
+ ]
+},
+{
+ "id": "mi-c1430",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Catarata: cuándo operar",
+ "difficulty": "residencia",
+ "src": "jama_cat25",
+ "vignette": "Hombre de 70 años con catarata bilateral. Ve algo borroso. ¿Qué criterio define la <span class='hy'>indicación de cirugía</span>?",
+ "options": [
+  "Que la opacidad sea visible con linterna",
+  "Que la visión le impida sus actividades diarias",
+  "Que haya cumplido los setenta y cinco años",
+  "Que la catarata esté completamente madura"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía con implante de lente está indicada cuando el deterioro visual interfiere con las actividades de la vida diaria.",
+ "pearl": "Se opera por el impacto funcional, no por la madurez.",
+ "trap": "Esperar a que madure.",
+ "cita": [
+  {
+   "donde": "JAMA, cataratas, resumen, indicación",
+   "texto": "Surgery to remove the cataract and implant a permanent intraocular lens (IOL) is indicated if visual impairment impedes activities of daily living"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el hallazgo por sí solo no basta.",
+  "Correcta: es el criterio funcional.",
+  "No: la edad no es indicación.",
+  "No: ya no se espera la madurez."
+ ]
+},
+{
+ "id": "mi-c1431",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Catarata: valoración previa",
+ "difficulty": "residencia",
+ "src": "jama_cat25",
+ "vignette": "Paciente de 72 años estable, programado para cirugía de catarata con <span class='hy'>anestesia tópica</span> y en tratamiento con anticoagulante. ¿Qué ordenas antes?",
+ "options": [
+  "Ni exámenes de rutina ni suspensión del anticoagulante",
+  "Hemograma, química y electrocardiograma de rutina",
+  "Suspender el anticoagulante una semana antes",
+  "Puente con heparina y control de coagulación"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con anestesia tópica no se requieren exámenes médicos generales de rutina ni suspender los anticoagulantes.",
+ "pearl": "Catarata con anestesia tópica: sin laboratorios ni suspensión.",
+ "trap": "Aplicar el preoperatorio de una cirugía mayor.",
+ "cita": [
+  {
+   "donde": "JAMA, cataratas, resumen, preoperatorio",
+   "texto": "patients do not require preoperative general medical testing such as bloodwork or electrocardiogram, and do not need to discontinue anticoagulants for cataract surgery."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo indicado.",
+  "No: no aportan en esta cirugía.",
+  "No: expone a trombosis sin necesidad.",
+  "No: no se justifica ningún puente."
+ ]
+},
+{
+ "id": "mi-c1432",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Catarata: fármaco que complica la cirugía",
+ "difficulty": "dificil",
+ "src": "jama_cat25",
+ "vignette": "Hombre con hiperplasia prostática, en lista para cirugía de catarata. ¿Cuál de sus fármacos <span class='hy'>aumenta el riesgo de complicaciones</span> y debe conocer el oftalmólogo?",
+ "options": [
+  "Finasterida",
+  "Metformina",
+  "Losartán",
+  "Tamsulosina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antagonistas α1 usados para la hiperplasia prostática, como la tamsulosina, aumentan el riesgo de complicaciones quirúrgicas.",
+ "pearl": "Preguntar por tamsulosina antes de operar.",
+ "trap": "No relacionar un fármaco urológico con el ojo.",
+ "cita": [
+  {
+   "donde": "JAMA, cataratas, resumen, tamsulosina",
+   "texto": "such as tamsulosin, increase the risk of surgical complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es un antagonista alfa.",
+  "No: no altera la técnica quirúrgica.",
+  "No: no se asocia con esta complicación.",
+  "Correcta: es el fármaco señalado."
+ ]
+},
+{
+ "id": "mi-c1433",
+ "tipo": "datos",
+ "topic": "Oftalmología · Catarata: prevenir endoftalmitis",
+ "difficulty": "avanzada",
+ "src": "jama_cat25",
+ "vignette": "En el protocolo de cirugía de catarata se busca <span class='hy'>reducir la endoftalmitis</span> posoperatoria. ¿Qué medida la disminuyó de 0,07 % a 0,02 %?",
+ "options": [
+  "Antibiótico oral durante la semana previa",
+  "Antibiótico intraocular durante la cirugía",
+  "Lavado conjuntival con suero al terminar",
+  "Corticoide en gotas después de operar"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los antibióticos intraoculares aplicados durante la cirugía, como moxifloxacino o cefuroxima, redujeron la endoftalmitis de 0,07 % a 0,02 %.",
+ "pearl": "Antibiótico intracameral al operar.",
+ "trap": "Confiar en antibiótico sistémico.",
+ "cita": [
+  {
+   "donde": "JAMA, cataratas, resumen, profilaxis",
+   "texto": "Intraocular antibiotics, such as moxifloxacin or cefuroxime, delivered intraoperatively have reduced the rates of sight-threatening postsurgical endophthalmitis from 0.07% to 0.02%."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la medida descrita.",
+  "Correcta: es la que mostró la reducción.",
+  "No: no tiene ese efecto demostrado.",
+  "No: trata inflamación, no previene infección."
+ ]
+},
+{
+ "id": "mi-c1434",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Uveítis anterior: tratamiento",
+ "difficulty": "residencia",
+ "src": "jama_uve25",
+ "vignette": "Hombre de 28 años con ojo rojo, dolor y fotofobia. La lámpara de hendidura muestra <span class='hy'>uveítis anterior no infecciosa</span>. ¿Cuál es la primera línea?",
+ "options": [
+  "Corticosteroide en gotas",
+  "Antibiótico en gotas",
+  "Metotrexato semanal",
+  "Adalimumab subcutáneo"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la uveítis anterior no infecciosa los corticosteroides tópicos son el tratamiento de primera línea.",
+ "pearl": "Anterior no infecciosa: corticoide tópico.",
+ "trap": "Escalar a inmunosupresores de entrada.",
+ "cita": [
+  {
+   "donde": "JAMA, uveítis en adultos, resumen, anterior",
+   "texto": "For noninfectious anterior uveitis, corticosteroid eyedrops are first-line treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera línea.",
+  "No: no hay infección bacteriana.",
+  "No: es para formas posteriores.",
+  "No: es de segunda línea en refractarios."
+ ]
+},
+{
+ "id": "mi-c1435",
+ "tipo": "conducta",
+ "topic": "Oftalmología · Uveítis posterior: primera línea",
+ "difficulty": "dificil",
+ "src": "jama_uve25",
+ "vignette": "Paciente con <span class='hy'>uveítis posterior no infecciosa</span> que amenaza la visión. Además de controlar la fase activa con corticoide, ¿qué es primera línea para mantener la remisión?",
+ "options": [
+  "Un antiinflamatorio no esteroideo en gotas",
+  "Un inmunomodulador como el metotrexato",
+  "Un antiviral sistémico prolongado",
+  "Observación sin tratamiento sistémico"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la uveítis posterior no infecciosa los fármacos modificadores de la enfermedad, como metotrexato o micofenolato, son primera línea; los biológicos quedan para los refractarios.",
+ "pearl": "Posterior no infecciosa: modificador de la enfermedad.",
+ "trap": "Tratarla solo con gotas.",
+ "cita": [
+  {
+   "donde": "JAMA, uveítis en adultos, resumen, posterior",
+   "texto": "For posterior noninfectious uveitis, disease-modifying antirheumatic drugs are first-line therapy; biologics such as adalimumab are second-line treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no alcanza el segmento posterior.",
+  "Correcta: es la primera línea.",
+  "No: no hay infección viral.",
+  "No: el riesgo visual obliga a tratar."
+ ]
+},
+{
+ "id": "mi-c1436",
+ "tipo": "diagnostico",
+ "topic": "Oftalmología · Uveítis: enfermedad asociada",
+ "difficulty": "residencia",
+ "src": "jama_uve25",
+ "vignette": "Joven con episodios repetidos de uveítis anterior y <span class='hy'>dolor lumbar inflamatorio</span> de un año. ¿Qué enfermedad sistémica hay que buscar?",
+ "options": [
+  "Espondiloartritis axial",
+  "Artritis gotosa",
+  "Osteoartritis lumbar",
+  "Fibromialgia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Entre un 37 % y un 49 % de las uveítis en Estados Unidos y Europa se asocian a enfermedad sistémica, como la espondiloartritis axial.",
+ "pearl": "Uveítis recurrente y lumbalgia inflamatoria: espondiloartritis.",
+ "trap": "No preguntar por síntomas fuera del ojo.",
+ "cita": [
+  {
+   "donde": "JAMA, uveítis en adultos, resumen, asociación",
+   "texto": "37% to 49% are associated with systemic disease, such as axial spondyloarthritis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la asociación descrita.",
+  "No: no se asocia a este patrón.",
+  "No: no causa uveítis.",
+  "No: no causa inflamación ocular."
+ ]
 }
 ],
   "fichas": [

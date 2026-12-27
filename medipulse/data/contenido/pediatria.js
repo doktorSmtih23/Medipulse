@@ -13177,6 +13177,262 @@ MP_CONTENIDO.agregar({
   "No: no se prueba de rutina al asintomático.",
   "No: a esa edad la vacuna no protege a tiempo."
  ]
+},
+{
+ "id": "ped-c404",
+ "tipo": "conducta",
+ "topic": "Pediatría · Enuresis: estudio inicial",
+ "difficulty": "residencia",
+ "src": "zkjpp_enu23",
+ "vignette": "Niño de 8 años que <span class='hy'>moja la cama cuatro noches por semana</span>, sin síntomas diurnos, con examen físico normal. ¿Cómo lo estudias inicialmente?",
+ "options": [
+  "Cistouretrografía miccional y urodinamia",
+  "Resonancia de columna lumbosacra",
+  "Evaluación clínica y pruebas no invasivas",
+  "Cistoscopia bajo anestesia general"
+ ],
+ "correct": 2,
+ "whyCorrect": "Primero deben excluirse causas orgánicas, y en la mayoría basta con la evaluación clínica y pruebas no invasivas.",
+ "pearl": "Enuresis: clínica y estudios no invasivos bastan casi siempre.",
+ "trap": "Pedir estudios invasivos de entrada.",
+ "cita": [
+  {
+   "donde": "Guía alemana de enuresis, resumen, evaluación",
+   "texto": "Organic factors first have to be excluded. Clinical and noninvasive assessment is sufficient in most cases."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son invasivas y no se piden de rutina.",
+  "No: no hay signos neurológicos que la justifiquen.",
+  "Correcta: es lo que suele bastar.",
+  "No: no forma parte del estudio inicial."
+ ]
+},
+{
+ "id": "ped-c405",
+ "tipo": "conducta",
+ "topic": "Pediatría · Enuresis: pilar del tratamiento",
+ "difficulty": "basica",
+ "src": "zkjpp_enu23",
+ "vignette": "Niña de 7 años con enuresis nocturna en quien ya se descartaron causas orgánicas. La familia quiere empezar tratamiento. ¿Cuál es la <span class='hy'>base del manejo</span>?",
+ "options": [
+  "Uroterapia estándar",
+  "Antibiótico profiláctico",
+  "Neuromodulación sacra",
+  "Cirugía antirreflujo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La uroterapia estándar es el pilar del tratamiento; a ella se puede sumar uroterapia específica y fármacos si están indicados.",
+ "pearl": "Uroterapia primero; fármacos como complemento.",
+ "trap": "Empezar directamente por una intervención invasiva.",
+ "cita": [
+  {
+   "donde": "Guía alemana de enuresis, resumen, tratamiento",
+   "texto": "Standard urotherapy is the mainstay of treatment. If indicated, one can add specific urotherapy and pharmacotherapy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la base recomendada.",
+  "No: no hay infección que prevenir.",
+  "No: no es el primer paso.",
+  "No: no hay indicación anatómica."
+ ]
+},
+{
+ "id": "ped-c406",
+ "tipo": "conducta",
+ "topic": "Pediatría · Enuresis: comorbilidad",
+ "difficulty": "dificil",
+ "src": "zkjpp_enu23",
+ "vignette": "Escolar con enuresis que además presenta <span class='hy'>inatención marcada y problemas de conducta</span>. ¿Qué debe incluir el plan?",
+ "options": [
+  "Posponer cualquier evaluación hasta que deje de mojar",
+  "Abordar también el trastorno psicológico asociado",
+  "Atribuir la conducta a la enuresis y observar",
+  "Tratar solo la vejiga y remitir en un año"
+ ],
+ "correct": 1,
+ "whyCorrect": "La enuresis tiene alta tasa de trastornos psicológicos comórbidos, que también deben atenderse junto con los factores somáticos.",
+ "pearl": "Enuresis: buscar y tratar las comorbilidades.",
+ "trap": "Ver solo la vejiga.",
+ "cita": [
+  {
+   "donde": "Guía alemana de enuresis, resumen, comorbilidad",
+   "texto": "Psychological and somatic comorbid disorders must also be addressed."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa la atención del niño.",
+  "Correcta: la guía pide atenderlo.",
+  "No: puede ser un trastorno independiente.",
+  "No: deja sin atender la comorbilidad."
+ ]
+},
+{
+ "id": "ped-c407",
+ "tipo": "diagnostico",
+ "topic": "Pediatría · Autismo: signos tempranos",
+ "difficulty": "basica",
+ "src": "jama_tea23",
+ "vignette": "Niño de 16 meses que <span class='hy'>no voltea cuando lo llaman</span>, casi no señala ni hace gestos y no juega a imaginar. La audición es normal. ¿Qué debes sospechar?",
+ "options": [
+  "Trastorno del desarrollo del lenguaje aislado",
+  "Trastorno del espectro autista",
+  "Mutismo selectivo de inicio temprano",
+  "Discapacidad auditiva de tipo central"
+ ],
+ "correct": 1,
+ "whyCorrect": "Son signos tempranos comunes en los primeros dos años: no responder al nombre, pocos gestos comunicativos y falta de juego imaginativo.",
+ "pearl": "No responde al nombre, sin gestos, sin juego: pensar en autismo.",
+ "trap": "Atribuirlo a que ya hablará.",
+ "cita": [
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, signos",
+   "texto": "Common early signs and symptoms of ASD in a child's first 2 years of life include no response to name when called, no or limited use of gestures in communication, and lack of imaginative play."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el aislado conserva los gestos y el juego.",
+  "Correcta: reúne los signos tempranos.",
+  "No: el mutismo selectivo habla en algunos contextos.",
+  "No: no explica la falta de juego simbólico."
+ ]
+},
+{
+ "id": "ped-c408",
+ "tipo": "conducta",
+ "topic": "Pediatría · Autismo: cómo se confirma",
+ "difficulty": "residencia",
+ "src": "jama_tea23",
+ "vignette": "Niña de 3 años con tamización positiva para autismo. La familia pregunta <span class='hy'>cómo se confirma el diagnóstico</span>. ¿Qué respondes?",
+ "options": [
+  "Con un electroencefalograma de sueño",
+  "Con un panel genético completo en sangre periférica",
+  "Con una resonancia cerebral funcional bajo sedación",
+  "Con una evaluación integral por equipo multidisciplinario"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estándar es una evaluación integral por equipo multidisciplinario, con observación directa semiestructurada del niño y entrevista al cuidador.",
+ "pearl": "Autismo: diagnóstico clínico, multidisciplinario.",
+ "trap": "Buscar un examen que lo confirme.",
+ "cita": [
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, estándar",
+   "texto": "The criterion standard for the diagnosis of ASD is a comprehensive evaluation with a multidisciplinary team of clinicians"
+  },
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, biomarcadores",
+   "texto": "No biomarkers specific to the diagnosis of ASD have been identified."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no diagnostica autismo.",
+  "No: no hay un marcador que lo confirme.",
+  "No: la imagen no es criterio diagnóstico.",
+  "Correcta: es el estándar de referencia."
+ ]
+},
+{
+ "id": "ped-c409",
+ "tipo": "conducta",
+ "topic": "Pediatría · Autismo: tratamiento de primera línea",
+ "difficulty": "basica",
+ "src": "jama_tea23",
+ "vignette": "Preescolar de 4 años con autismo recién diagnosticado, sin agresividad ni otras comorbilidades. ¿Cuál es el <span class='hy'>tratamiento de primera línea</span>?",
+ "options": [
+  "Intervenciones conductuales intensivas",
+  "Risperidona a dosis bajas diarias",
+  "Dieta estricta sin gluten ni caseína",
+  "Metilfenidato de acción corta"
+ ],
+ "correct": 0,
+ "whyCorrect": "La primera línea son las intervenciones conductuales; las intensivas, como el modelo de Denver de inicio temprano, benefician lenguaje, juego y comunicación social en menores de 5 años.",
+ "pearl": "Primero terapia conductual; fármacos solo para comorbilidades.",
+ "trap": "Medicar el núcleo del autismo.",
+ "cita": [
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, primera línea",
+   "texto": "First-line therapy consists of behavioral interventions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera línea.",
+  "No: se reserva para irritabilidad o agresión.",
+  "No: no es un tratamiento recomendado allí.",
+  "No: es para déficit de atención asociado."
+ ]
+},
+{
+ "id": "ped-c410",
+ "tipo": "conducta",
+ "topic": "Pediatría · Autismo: irritabilidad y agresión",
+ "difficulty": "residencia",
+ "src": "jama_tea23",
+ "vignette": "Escolar con autismo que presenta <span class='hy'>irritabilidad intensa y agresiones</span> pese a la intervención conductual. ¿Qué fármaco tiene evidencia para este blanco?",
+ "options": [
+  "Fluoxetina",
+  "Clonazepam",
+  "Aripiprazol",
+  "Atomoxetina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Risperidona y aripiprazol mejoran la irritabilidad y la agresión frente a placebo, con efecto grande.",
+ "pearl": "Agresión en autismo: risperidona o aripiprazol.",
+ "trap": "Usar benzodiacepinas.",
+ "cita": [
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, fármacos",
+   "texto": "Risperidone and aripiprazole can improve irritability and aggression"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el fármaco con evidencia aquí.",
+  "No: puede desinhibir y no se recomienda.",
+  "Correcta: tiene efecto demostrado.",
+  "No: se usa para síntomas de atención."
+ ]
+},
+{
+ "id": "ped-c411",
+ "tipo": "conducta",
+ "topic": "Pediatría · Autismo: déficit de atención asociado",
+ "difficulty": "dificil",
+ "src": "jama_tea23",
+ "vignette": "Niño de 8 años con autismo que además cumple criterios de <span class='hy'>trastorno por déficit de atención e hiperactividad</span>. ¿Qué opción es efectiva para este último?",
+ "options": [
+  "Un psicoestimulante, con vigilancia de apetito y sueño",
+  "Ninguna, porque el autismo contraindica tratarlo",
+  "Un anticonvulsivante como primera elección",
+  "Un antipsicótico de depósito cada mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los psicoestimulantes son efectivos para el déficit de atención asociado; los efectos adversos más comunes afectan apetito, peso y sueño.",
+ "pearl": "El déficit de atención asociado sí se trata.",
+ "trap": "Creer que el autismo contraindica los estimulantes.",
+ "cita": [
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, estimulantes",
+   "texto": "Psychostimulants are effective for attention-deficit/hyperactivity disorder"
+  },
+  {
+   "donde": "JAMA, trastorno del espectro autista, resumen, adversos",
+   "texto": "changes in appetite, weight, and sleep."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: hay evidencia frente a placebo.",
+  "No: la comorbilidad psiquiátrica se trata.",
+  "No: no es tratamiento del déficit de atención.",
+  "No: no es la indicación."
+ ]
 }
 ],
   "fichas": [
