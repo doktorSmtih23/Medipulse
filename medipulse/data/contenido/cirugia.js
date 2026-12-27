@@ -10222,6 +10222,254 @@ MP_CONTENIDO.agregar({
   "Correcta: menor riesgo de sangrado.",
   "No: el riesgo trombótico es alto."
  ]
+},
+{
+ "id": "cir-c328",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Gastrosquisis: momento y vía del parto",
+ "difficulty": "residencia",
+ "src": "ernica_gq24",
+ "vignette": "Gestante cuyo feto tiene gastrosquisis <span class='hy'>no complicada</span>, sin otras indicaciones obstétricas. ¿Qué plan de parto propones?",
+ "options": [
+  "Cesárea programada en la semana 39",
+  "Cesárea electiva en la semana 34",
+  "Inducción rutinaria en la semana 32",
+  "Parto vaginal entre las semanas 37 y 39"
+ ],
+ "correct": 3,
+ "whyCorrect": "En gastrosquisis no complicada se sugiere parto vaginal entre 37+0 y 39+0 semanas; adelantar el nacimiento no mostró ventajas.",
+ "pearl": "Gastrosquisis simple: vaginal y a término.",
+ "trap": "Creer que las asas expuestas obligan a cesárea pretérmino.",
+ "cita": [
+  {
+   "donde": "ERNICA, gastrosquisis 2024: recomendación 1.1",
+   "texto": "The panel suggests vaginal birth between 37^+0^ and 39^+0^ in children with uncomplicated gastroschisis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cesárea no es necesaria por el defecto.",
+  "No: la prematurez no aporta beneficio.",
+  "No: expone a prematurez sin motivo.",
+  "Correcta: es lo sugerido."
+ ]
+},
+{
+ "id": "cir-c329",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Gastrosquisis: inicio de la vía enteral",
+ "difficulty": "dificil",
+ "src": "ernica_gq24",
+ "vignette": "Neonato ya reparado de una gastrosquisis simple. ¿Dentro de qué plazo tras la reparación se sugiere <span class='hy'>iniciar la alimentación enteral</span>?",
+ "options": [
+  "A partir de la sexta semana",
+  "Entre los días 21 y 28",
+  "En los primeros 14 días",
+  "Al completar el peso de 3 kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se sugiere iniciar la alimentación enteral en los primeros 14 días tras la reparación; si los residuos son escasos puede considerarse antes del día 7.",
+ "pearl": "Alimentar antes de 14 días.",
+ "trap": "Mantener ayuno prolongado por miedo al íleo.",
+ "cita": [
+  {
+   "donde": "ERNICA, gastrosquisis 2024: recomendación 3.1",
+   "texto": "The panel suggests starting enteral feeding within the first 14 days post repair"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es excesivo.",
+  "No: retrasa de forma innecesaria.",
+  "Correcta: es el plazo sugerido.",
+  "No: el peso no define el inicio."
+ ]
+},
+{
+ "id": "cir-c330",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Gastrosquisis: cierre sin anestesia general",
+ "difficulty": "avanzada",
+ "src": "ernica_gq24",
+ "vignette": "Neonato con gastrosquisis simple cuyas asas se reducen y cuyo defecto se cerrará <span class='hy'>sin anestesia general</span>. ¿Qué tipo de cierre se sugiere?",
+ "options": [
+  "Dejar el defecto abierto un año",
+  "Cierre primario de fascia con puntos",
+  "Malla sintética de entrada",
+  "Cierre sin suturas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando la reparación se hace sin anestesia general se sugiere el cierre sin suturas; bajo anestesia general se prefiere suturar para evitar hernia.",
+ "pearl": "Sin anestesia: sin suturas.",
+ "trap": "Exigir anestesia general para suturar en todos.",
+ "cita": [
+  {
+   "donde": "ERNICA, gastrosquisis 2024: recomendación 2.2",
+   "texto": "The panel suggests sutureless closure in neonates with gastroschisis and who undergo repair without general anesthesia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corresponde en gastrosquisis.",
+  "No: se prefiere cuando hay anestesia general.",
+  "No: se reserva para cuando no se logra cerrar la fascia.",
+  "Correcta: es lo sugerido en este escenario."
+ ]
+},
+{
+ "id": "cir-c331",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Onfalocele: urgencia de la cirugía",
+ "difficulty": "residencia",
+ "src": "ernica_onf26",
+ "vignette": "Recién nacido estable con onfalocele <span class='hy'>no gigante y con el saco íntegro</span>. ¿Cómo programas la cirugía?",
+ "options": [
+  "De urgencia en las primeras dos horas",
+  "Según su estado y el equipo disponible, sin urgencia",
+  "Solo después del primer año de vida",
+  "Antes del traslado, en cualquier quirófano"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el onfalocele no gigante y no roto, el momento de la cirugía se elige según la condición del paciente y la disponibilidad de un equipo experto; no es una emergencia.",
+ "pearl": "Onfalocele íntegro no es emergencia.",
+ "trap": "Tratarlo con la urgencia de una gastrosquisis expuesta.",
+ "cita": [
+  {
+   "donde": "ERNICA, onfalocele 2026: recomendación de momento quirúrgico",
+   "texto": "the procedure should not be considered an emergency"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el saco protege las vísceras.",
+  "Correcta: es lo recomendado.",
+  "No: el diferimiento es para el manejo no operatorio del gigante.",
+  "No: requiere equipo con experiencia."
+ ]
+},
+{
+ "id": "cir-c332",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Onfalocele: gigante con compromiso respiratorio",
+ "difficulty": "avanzada",
+ "src": "ernica_onf26",
+ "vignette": "Neonato con onfalocele <span class='hy'>gigante</span>, hipoplasia pulmonar e hipertensión pulmonar. ¿Qué estrategia se sugiere?",
+ "options": [
+  "Reducción forzada bajo relajación",
+  "Cierre primario inmediato a tensión",
+  "Manejo no operatorio y cierre diferido",
+  "Resección del hígado herniado"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con dificultad respiratoria, hipertensión o hipoplasia pulmonar se sugiere manejo no operatorio con cierre diferido.",
+ "pearl": "Pulmón enfermo: epitelizar y cerrar después.",
+ "trap": "Cerrar a presión y empeorar la ventilación.",
+ "cita": [
+  {
+   "donde": "ERNICA, onfalocele 2026: recomendación en onfalocele gigante",
+   "texto": "The panel suggests non-operative management with delayed closure for patients with respiratory distress, pulmonary hypertension or lung hypoplasia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene el mismo riesgo respiratorio.",
+  "No: eleva la presión abdominal y empeora la ventilación.",
+  "Correcta: evita comprometer más el pulmón.",
+  "No: no es parte del tratamiento."
+ ]
+},
+{
+ "id": "cir-c333",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Onfalocele: qué no aplicar sobre el saco",
+ "difficulty": "dificil",
+ "src": "ernica_onf26",
+ "vignette": "En un onfalocele gigante que se manejará sin cirugía inicial, ¿qué sustancia debes <span class='hy'>evitar</span> sobre el saco?",
+ "options": [
+  "Cobertura no adherente",
+  "Miel",
+  "Solución salina",
+  "Yodopovidona"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda no usar mercurocromo, soluciones de plata ni yodopovidona, y preferir sustancias no tóxicas como miel o solución salina.",
+ "pearl": "Sobre el saco: nada tóxico.",
+ "trap": "Usar antisépticos yodados por costumbre.",
+ "cita": [
+  {
+   "donde": "ERNICA, onfalocele 2026: recomendación tópica",
+   "texto": "The panel recommends refraining from using mercurochrome, silver solutions and povidone iodine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: protege sin ser tóxica.",
+  "No: es una de las opciones sugeridas.",
+  "No: es una de las opciones sugeridas.",
+  "Correcta: se debe evitar."
+ ]
+},
+{
+ "id": "cir-c334",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Onfalocele: estudio genético",
+ "difficulty": "avanzada",
+ "src": "ernica_onf26",
+ "vignette": "Recién nacido con onfalocele y sin un diagnóstico sindrómico claro. ¿Qué estudio genético se sugiere <span class='hy'>ofrecer</span>?",
+ "options": [
+  "Cariotipo como único estudio",
+  "Secuenciación del exoma completo",
+  "Prueba de una sola mutación puntual",
+  "Ningún estudio si el examen es normal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere ofrecer secuenciación del exoma completo a los pacientes con onfalocele, y del genoma cuando esté disponible.",
+ "pearl": "Onfalocele: pensar en síndrome.",
+ "trap": "Descartar un síndrome solo por el examen físico.",
+ "cita": [
+  {
+   "donde": "ERNICA, onfalocele 2026: recomendación genética",
+   "texto": "The panel suggests offering Whole Exome Sequencing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja sin detectar muchas causas.",
+  "Correcta: es lo sugerido.",
+  "No: no hay una mutación única.",
+  "No: el rendimiento del estudio justifica ofrecerlo."
+ ]
+},
+{
+ "id": "cir-c335",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Onfalocele: momento del cierre diferido",
+ "difficulty": "dificil",
+ "src": "ernica_onf26",
+ "vignette": "Los padres de un niño cuyo saco gigante ya se cubrió de piel preguntan <span class='hy'>cuándo podrán operarle la hernia ventral</span>. ¿Qué edad mínima les indicas?",
+ "options": [
+  "Seis meses de edad",
+  "Tres meses de edad",
+  "Un año de edad",
+  "Cinco años de edad"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras el manejo no operatorio se sugiere planear el cierre diferido no antes del año de edad.",
+ "pearl": "Cierre diferido: desde el año.",
+ "trap": "Cerrar pronto y provocar síndrome compartimental.",
+ "cita": [
+  {
+   "donde": "ERNICA, onfalocele 2026: recomendación de cierre diferido",
+   "texto": "not before the patient reaches the age of 1 year old"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto.",
+  "No: es demasiado pronto.",
+  "Correcta: es la edad sugerida.",
+  "No: no se sugiere esperar tanto."
+ ]
 }
 ],
   "fichas": [

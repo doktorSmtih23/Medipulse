@@ -15112,6 +15112,192 @@ MP_CONTENIDO.agregar({
   "No: no protege contra la enterocolitis.",
   "Correcta: es la estrategia preventiva."
  ]
+},
+{
+ "id": "ped-c465",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: a quién tamizar",
+ "difficulty": "basica",
+ "src": "jcm_hipog26",
+ "vignette": "En sala de partos nace un niño sano y sin síntomas. ¿En cuál de estas situaciones está indicado el <span class='hy'>control programado de glucemia</span>?",
+ "options": [
+  "Nacido por parto vaginal sin complicaciones",
+  "A término, peso adecuado, madre sana",
+  "Hijo de madre con diabetes gestacional",
+  "Ictericia leve al tercer día de vida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías coinciden en tamizar de forma dirigida a los neonatos de riesgo: pretérminos, pequeños para la edad gestacional, hijos de madre diabética y enfermos.",
+ "pearl": "Tamizaje dirigido: prematuro, pequeño, hijo de diabética, enfermo.",
+ "trap": "Medir glucemia a todo recién nacido sano.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: grupos de riesgo",
+   "texto": "preterm infants, small-for-gestational-age (SGA) neonates, infants of diabetic mothers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la vía del parto no lo indica por sí sola.",
+  "No: no tiene factores de riesgo.",
+  "Correcta: es un grupo de riesgo.",
+  "No: la ictericia no es indicación."
+ ]
+},
+{
+ "id": "ped-c466",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: asintomático con factor de riesgo",
+ "difficulty": "residencia",
+ "src": "jcm_hipog26",
+ "vignette": "Hijo de madre diabética, 2 horas de vida, <span class='hy'>asintomático</span> y con succión adecuada, con glucemia levemente baja. ¿Cuál es la primera medida?",
+ "options": [
+  "Hidrocortisona intravenosa",
+  "Bolo intravenoso de dextrosa al 50 %",
+  "Glucagón intramuscular",
+  "Gel oral de dextrosa al 40 % y alimentar"
+ ],
+ "correct": 3,
+ "whyCorrect": "En neonatos asintomáticos o con síntomas leves seleccionados, el gel de dextrosa al 40 % es de primera línea, junto con la alimentación, y puede evitar la vía intravenosa.",
+ "pearl": "Asintomático: gel y leche, no vena.",
+ "trap": "Canalizar de entrada a un neonato que succiona bien.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
+   "texto": "40% oral dextrose gel as first-line therapy for selected asymptomatic or mildly symptomatic neonates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es tratamiento inicial.",
+  "No: la solución hipertónica está contraindicada así.",
+  "No: se usa si no hay acceso venoso en casos graves.",
+  "Correcta: es la primera línea."
+ ]
+},
+{
+ "id": "ped-c467",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: neonato sintomático",
+ "difficulty": "residencia",
+ "src": "jcm_hipog26",
+ "vignette": "Recién nacido pretérmino con <span class='hy'>temblor, hipotonía y una convulsión</span>; el glucómetro marca un valor muy bajo. ¿Qué haces?",
+ "options": [
+  "Esperar la confirmación del laboratorio",
+  "Dar gel oral y repetir en una hora",
+  "Iniciar dextrosa intravenosa de inmediato",
+  "Ofrecer pecho y observar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipoglucemia sintomática se trata de inmediato; los casos graves o sintomáticos requieren glucosa intravenosa y monitorización continua.",
+ "pearl": "Con síntomas: vena, sin esperar.",
+ "trap": "Intentar primero la vía oral en un neonato que convulsiona.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
+   "texto": "Severe or symptomatic cases require IV glucose infusion and continuous monitoring"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la confirmación no debe retrasar el tratamiento.",
+  "No: la vía oral es insuficiente y riesgosa.",
+  "Correcta: es una urgencia.",
+  "No: retrasa la corrección de un cuadro grave."
+ ]
+},
+{
+ "id": "ped-c468",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: confirmar la lectura del glucómetro",
+ "difficulty": "dificil",
+ "src": "jcm_hipog26",
+ "vignette": "Neonato asintomático con una lectura baja en el glucómetro de cabecera. Antes de tomar decisiones diagnósticas, ¿qué corresponde sin retrasar el manejo?",
+ "options": [
+  "Pedir hemoglobina glucosilada",
+  "Repetir con el mismo glucómetro y confiar",
+  "Descartarla porque no hay síntomas",
+  "Confirmar con gasómetro o laboratorio"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los glucómetros son poco exactos en valores bajos; se recomienda confirmar con gasómetro o laboratorio cuando sea posible, sin demorar el tratamiento.",
+ "pearl": "Glucometría baja: confirmar, pero tratar a tiempo.",
+ "trap": "Tomar el glucómetro como valor definitivo o dejar de tratar esperando.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: medición",
+   "texto": "confirming low readings with laboratory testing or a blood gas analyzer when feasible"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve en el recién nacido.",
+  "No: el mismo equipo repite el mismo error.",
+  "No: puede haber hipoglucemia sin síntomas.",
+  "Correcta: es lo recomendado."
+ ]
+},
+{
+ "id": "ped-c469",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: hipoglucemia que persiste",
+ "difficulty": "avanzada",
+ "src": "jcm_hipog26",
+ "vignette": "Neonato de <span class='hy'>cuatro días</span> que sigue presentando hipoglucemias pese a alimentarse y recibir aportes. ¿Cuál es el paso indicado?",
+ "options": [
+  "Suspender las glucometrías por ser transitoria",
+  "Alta con fórmula y control en una semana",
+  "Muestra crítica y estudio endocrino-metabólico",
+  "Repetir gel oral sin más estudios"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipoglucemia que persiste más allá de 48 a 72 horas exige tomar la muestra crítica, apuntar a glucemias más altas e iniciar evaluación endocrina y metabólica.",
+ "pearl": "Más de 48 a 72 horas: buscar la causa.",
+ "trap": "Seguir tratándola como transitoria.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: hipoglucemia persistente",
+   "texto": "Persistent Hypoglycemia (>48–72 h): Obtain critical sample; target higher glucose levels; initiate endocrine–metabolic evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya no es transitoria.",
+  "No: hay riesgo de daño neurológico.",
+  "Correcta: obliga a estudiar la causa.",
+  "No: solo tapa el problema."
+ ]
+},
+{
+ "id": "ped-c470",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Hipoglucemia neonatal: causa a sospechar",
+ "difficulty": "avanzada",
+ "src": "jcm_hipog26",
+ "vignette": "Lactante de una semana con hipoglucemias recurrentes que exigen <span class='hy'>aportes altos de glucosa</span>, sin sepsis. ¿Qué causa debes buscar?",
+ "options": [
+  "Reflujo gastroesofágico",
+  "Diabetes neonatal",
+  "Ictericia por leche materna",
+  "Hiperinsulinismo congénito"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante hipoglucemia persistente, el retraso puede posponer el diagnóstico de hiperinsulinismo congénito o de errores innatos del metabolismo.",
+ "pearl": "Persistente y con altos aportes: hiperinsulinismo.",
+ "trap": "Atribuirlo a mala técnica de alimentación.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: etiología",
+   "texto": "conditions such as congenital hyperinsulinism or inborn errors of metabolism"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica los altos requerimientos.",
+  "No: cursa con hiperglucemia.",
+  "No: no produce hipoglucemia sostenida.",
+  "Correcta: es la causa a descartar."
+ ]
 }
 ],
   "fichas": [

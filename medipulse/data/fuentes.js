@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ernica_onf26", t:"ERNICA evidence based guideline on omphalocele (Irvine W, et al.)", r:"Orphanet J Rare Dis 2026;21 · doi:10.1186/s13023-026-04293-7", y:2026, k:"guideline"},
+  {id:"ernica_gq24", t:"ERNICA evidence based guideline on the management of gastroschisis (Mesas Burgos C, et al.)", r:"Orphanet J Rare Dis 2024;19:60 · doi:10.1186/s13023-024-03062-8", y:2024, k:"guideline"},
+  {id:"jcm_hipog26", t:"Neonatal hypoglycemia: a systematic review of international and local clinical guidelines (Rusu C, et al.)", r:"J Clin Med 2026;15(10) · doi:10.3390/jcm15103921", y:2026, k:"review"},
   {id:"ernica_nec25", t:"ERNICA evidence-based guideline on surgical aspects of necrotizing enterocolitis in premature neonates (Hulscher J, et al.)", r:"Neonatology 2025;122(3):376-384 · doi:10.1159/000542540", y:2025, k:"guideline"},
   {id:"nrdp_nec26", t:"Necrotizing enterocolitis (Hackam DJ, Modi N, Hulscher J, et al.)", r:"Nat Rev Dis Primers 2026;12(1) · doi:10.1038/s41572-026-00698-7", y:2026, k:"review"},
   {id:"es_cpp26", t:"Central precocious puberty: an Endocrine Society clinical practice guideline (Latronico AC, Roberts SA, et al.)", r:"J Clin Endocrinol Metab 2026;111:2101-2144 · doi:10.1210/clinem/dgag168", y:2026, k:"guideline"},
