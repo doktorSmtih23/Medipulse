@@ -32621,6 +32621,161 @@ MP_CONTENIDO.agregar({
   "No: deja sin tratar la trombosis proximal.",
   "No: el riesgo de sangrado supera el beneficio."
  ]
+},
+{
+ "id": "mi-c1000",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: imagen antes de la punción",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Mujer de 24 años sana, con fiebre, cefalea y rigidez de nuca de 10 horas. Glasgow 15, <span class='hy'>sin déficit focal, papiledema, convulsiones ni inmunosupresión</span>. ¿Qué haces?",
+ "options": [
+  "Tomografía cerebral y luego punción",
+  "Punción lumbar sin imagen previa",
+  "Resonancia y antibiótico según el resultado",
+  "Antibiótico y punción a las 24 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin criterios de riesgo, la imagen no aporta y puede retrasar el antibiótico.",
+ "pearl": "Requieren imagen: alteración de conciencia, déficit focal, papiledema, convulsión nueva, inmunosupresión o enfermedad del sistema nervioso.",
+ "trap": "Pedir tomografía de rutina a toda persona con rigidez de nuca.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Imagen",
+   "texto": "Brain imaging should be performed before lumbar puncture if patients present with altered mental status, focal neurological deficits"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene indicación de imagen.",
+  "Correcta: no hay datos que aumenten el riesgo de herniación.",
+  "No: el antibiótico no espera a la imagen.",
+  "No: el retraso reduce el rendimiento del cultivo."
+ ]
+},
+{
+ "id": "mi-c1001",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Meningitis bacteriana: signos meníngeos ausentes",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Hombre de 58 años con fiebre, cefalea y somnolencia de 18 horas. <span class='hy'>Kernig y Brudzinski negativos</span>. ¿Cómo interpretas esos signos?",
+ "options": [
+  "Descartan meningitis bacteriana",
+  "Orientan a meningitis viral",
+  "No la descartan por su baja sensibilidad",
+  "Descartan inflamación si no hay rigidez"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sensibilidad de Kernig y Brudzinski es cercana a 5%, y la de la rigidez de nuca, a 30%.",
+ "pearl": "La tríada de fiebre, rigidez de nuca y alteración mental aparece solo en 41% de los casos.",
+ "trap": "Omitir la punción porque el cuello está blando.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Signos meníngeos",
+   "texto": "5% for both Kernig and Brudzinki signs to 30% for nuchal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan en la mayoría de los casos.",
+  "No: no separan la causa.",
+  "Correcta: su ausencia no cambia la necesidad de punción.",
+  "No: la rigidez también falta con frecuencia."
+ ]
+},
+{
+ "id": "mi-c1002",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: listeria confirmada",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Hombre de 69 años con meningitis tratada con ceftriaxona, vancomicina, ampicilina y dexametasona. El cultivo informa <span class='hy'>Listeria monocytogenes</span>. ¿Qué cambias?",
+ "options": [
+  "Suspender la dexametasona",
+  "Suspender la ampicilina",
+  "Prolongar la dexametasona a 10 días",
+  "Cambiar la ampicilina por cefepima"
+ ],
+ "correct": 0,
+ "whyCorrect": "La dexametasona se asocia con mayor mortalidad en la neurolisteriosis: se suspende al confirmarla.",
+ "pearl": "La ampicilina es el tratamiento de elección. Las cefalosporinas no cubren Listeria.",
+ "trap": "Completar por inercia los 4 días de corticoide.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Dexametasona",
+   "texto": "should be discontinued because dexamethasone is associated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el corticoide empeora el pronóstico.",
+  "No: es el fármaco activo contra Listeria.",
+  "No: aumenta la exposición a un fármaco dañino.",
+  "No: las cefalosporinas no actúan sobre Listeria."
+ ]
+},
+{
+ "id": "mi-c1003",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: alergia a penicilina y listeria",
+ "difficulty": "avanzada",
+ "src": "jama_meningitis22",
+ "vignette": "Mujer de 66 años con linfoma y neurolisteriosis confirmada. Tiene antecedente de <span class='hy'>anafilaxia con penicilina</span>. ¿Qué antibiótico eliges?",
+ "options": [
+  "Ceftriaxona en dosis altas",
+  "Vancomicina intravenosa",
+  "Trimetoprim-sulfametoxazol",
+  "Aztreonam más rifampicina"
+ ],
+ "correct": 2,
+ "whyCorrect": "El trimetoprim-sulfametoxazol es la alternativa en neurolisteriosis con alergia a penicilina. Llega bien al líquido cefalorraquídeo.",
+ "pearl": "Vigila potasio, creatinina y hemograma.",
+ "trap": "Elegir ceftriaxona: Listeria tiene resistencia natural.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Tratamiento empírico",
+   "texto": "sulfamethoxazole can be used in patientsneurolisteriosis with allergy to penicillin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: Listeria es resistente a las cefalosporinas.",
+  "No: falla con frecuencia en la meningitis por Listeria.",
+  "Correcta: es la alternativa recomendada.",
+  "No: actúa solo sobre gramnegativos."
+ ]
+},
+{
+ "id": "mi-c1004",
+ "tipo": "datos",
+ "topic": "Infectología · Meningitis bacteriana: puntaje en el niño",
+ "difficulty": "avanzada",
+ "src": "jama_meningitis22",
+ "vignette": "Niño de 7 años con fiebre y cefalea. Líquido cefalorraquídeo: 180 células con 40% de neutrófilos, proteínas de 55 mg/dL y Gram negativo. Neutrófilos en sangre de 6.200/µL. <span class='hy'>No convulsionó</span>. ¿Cuál es su puntaje de meningitis bacteriana?",
+ "options": [
+  "0 puntos",
+  "1 punto",
+  "2 puntos",
+  "3 puntos"
+ ],
+ "correct": 0,
+ "whyCorrect": "No cumple ningún criterio: Gram positivo, proteínas mayores de 80 mg/dL, neutrófilos altos en sangre o en líquido, ni convulsión.",
+ "pearl": "Con 2 puntos o más se sospecha meningitis bacteriana. El Gram positivo vale 2.",
+ "trap": "Sumar un punto por cualquier neutrófilo en el líquido: el corte es mayor de 1.000/µL.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Puntaje de meningitis bacteriana",
+   "texto": "2 points suggests bacterial meningitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el riesgo de causa bacteriana es muy bajo.",
+  "No: ningún dato supera su punto de corte.",
+  "No: exigiría Gram positivo o dos criterios.",
+  "No: exigiría tres criterios o Gram positivo con otro."
+ ]
 }
 ],
   "fichas": [
