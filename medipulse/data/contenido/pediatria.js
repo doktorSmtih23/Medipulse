@@ -10940,6 +10940,289 @@ MP_CONTENIDO.agregar({
   "No: no produce vómito en proyectil de inicio así.",
   "No: son regurgitaciones sin patrón en proyectil."
  ]
+},
+{
+ "id": "ped-c333",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: sobredosis en casa",
+ "difficulty": "basica",
+ "src": "jamaped_opio26",
+ "vignette": "Muchacho de 16 años hallado inconsciente y con respiración muy lenta tras tomar una <span class='hy'>pastilla comprada a un amigo</span>. Hay naloxona nasal. ¿Qué hace el testigo?",
+ "options": [
+  "Llamar a emergencias y aplicar naloxona",
+  "Acostarlo de lado y esperar a que despierte",
+  "Inducir el vómito y darle agua",
+  "Aplicar naloxona solo si confiesa uso"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ante sospecha de sobredosis por opioides se llama a emergencias, se administra naloxona y se dan respiraciones o reanimación según necesidad.",
+ "pearl": "Las pastillas falsificadas pueden contener fentanilo.",
+ "trap": "Descartar opioides porque creía tomar un ansiolítico.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Tratamiento",
+   "texto": "If an opioid overdose is suspected, a bystander should immediately call emergency medical services and administer naloxone, if available."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la respuesta inmediata.",
+  "No: la depresión respiratoria mata en minutos.",
+  "No: hay riesgo de broncoaspiración.",
+  "No: se administra aunque no haya certeza."
+ ]
+},
+{
+ "id": "ped-c334",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: sin respuesta a la primera dosis",
+ "difficulty": "residencia",
+ "src": "jamaped_opio26",
+ "vignette": "Joven con sospecha de sobredosis por fentanilo sigue <span class='hy'>sin respirar bien</span> tras 4 mg de naloxona intranasal. ¿Qué sigue?",
+ "options": [
+  "Esperar 30 minutos antes de repetir",
+  "Segunda dosis a los 2 a 3 minutos",
+  "Administrar flumazenilo intranasal",
+  "Iniciar buprenorfina sublingual"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no respira tras la primera dosis se da una segunda a los 2 a 3 minutos, con ventilación; con fentanilo puede ser necesaria.",
+ "pearl": "La naloxona puede tardar 3 a 5 minutos en su efecto pleno.",
+ "trap": "Abandonar tras una sola dosis.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Tratamiento",
+   "texto": "a second dose should be provided after 2 to 3 minutes."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la demora causa hipoxia.",
+  "Correcta: repetir mientras se ventila.",
+  "No: no revierte opioides.",
+  "No: no es el fármaco de rescate."
+ ]
+},
+{
+ "id": "ped-c335",
+ "tipo": "diagnostico",
+ "topic": "Adolescencia · Opioides: qué no revierte la naloxona",
+ "difficulty": "dificil",
+ "src": "jamaped_opio26",
+ "vignette": "Adolescente que recibió naloxona recupera la respiración pero sigue <span class='hy'>muy somnoliento</span>; se sospecha que mezcló sustancias. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Alergia a la naloxona",
+  "Dosis excesiva de naloxona",
+  "Síndrome de abstinencia precipitado por naloxona",
+  "Un sedante como benzodiacepina o alcohol"
+ ],
+ "correct": 3,
+ "whyCorrect": "La naloxona no revierte los efectos de otros sedantes como benzodiacepinas o alcohol.",
+ "pearl": "Por eso se requiere atención médica aunque responda.",
+ "trap": "Asumir que todo se explica por el opioide.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Naloxona",
+   "texto": "Naloxone does not reverse the effects of other sedatives, such as benzodiazepines or alcohol."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se presenta con somnolencia.",
+  "No: la naloxona no causa sedación.",
+  "No: la abstinencia produce agitación, no sueño.",
+  "Correcta: la naloxona no actúa sobre ellos."
+ ]
+},
+{
+ "id": "ped-c336",
+ "tipo": "datos",
+ "topic": "Adolescencia · Opioides: edad de aprobación de la buprenorfina",
+ "difficulty": "basica",
+ "src": "jamaped_opio26",
+ "vignette": "En Estados Unidos, ¿desde qué edad está <span class='hy'>aprobada</span> por la FDA la buprenorfina para el trastorno por consumo de opioides?",
+ "options": [
+  "12 años",
+  "14 años",
+  "16 años",
+  "18 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es el único medicamento para este trastorno aprobado en adolescentes de 16 años o más; en menores suele usarse fuera de indicación.",
+ "pearl": "La aprobación depende de cada país.",
+ "trap": "Creer que solo puede usarse en mayores de edad.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Tratamiento",
+   "texto": "the only MOUD that is US Food and Drug Administration–approved for adolescents aged 16 years and older."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: a esa edad es uso fuera de indicación.",
+  "No: tampoco está aprobada.",
+  "Correcta: es la edad aprobada.",
+  "No: la aprobación incluye menores."
+ ]
+},
+{
+ "id": "ped-c337",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: inducción tras fentanilo",
+ "difficulty": "dificil",
+ "src": "jamaped_opio26",
+ "vignette": "Paciente de 17 años que consume fentanilo a diario quiere iniciar buprenorfina; <span class='hy'>usó hace 3 horas</span> y aún no tiene abstinencia. ¿Qué indicas?",
+ "options": [
+  "Dar naloxona y luego buprenorfina",
+  "Iniciar 16 mg de inmediato",
+  "Esperar al menos 12 a 24 horas y abstinencia franca",
+  "Negarle la buprenorfina porque aún consume fentanilo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda esperar al menos 12 a 24 horas desde el último consumo y una puntuación más alta en la escala de abstinencia para evitar una abstinencia precipitada; la decisión se comparte.",
+ "pearl": "Se pueden dar medicamentos de alivio mientras tanto.",
+ "trap": "Iniciar de inmediato y precipitar la abstinencia.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Inducción",
+   "texto": "waiting at least 12 to 24 hours since last use of fentanyl and higher Clinical Opioid Withdrawal Scale score."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: provoca abstinencia deliberada.",
+  "No: puede precipitar una abstinencia intensa.",
+  "Correcta: reduce la abstinencia precipitada.",
+  "No: es justamente quien se beneficia."
+ ]
+},
+{
+ "id": "ped-c338",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: orina positiva durante el tratamiento",
+ "difficulty": "residencia",
+ "src": "jamaped_opio26",
+ "vignette": "Adolescente en tratamiento con buprenorfina tiene una prueba de orina <span class='hy'>positiva para opioides</span>. ¿Qué conducta es correcta?",
+ "options": [
+  "Suspender la buprenorfina",
+  "Ajustar sin suspenderlo",
+  "Dar de alta del programa",
+  "Cambiar a tramadol"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si aparecen opioides se ajusta la buprenorfina en lugar de suspenderla; suspenderla aumenta el riesgo de recaída grave y muerte.",
+ "pearl": "Es una enfermedad crónica con recurrencias esperables.",
+ "trap": "Castigar la recaída retirando el tratamiento.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Seguimiento",
+   "texto": "Buprenorphine should be adjusted rather than discontinued if opioids appear on toxicology screens during treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de muerte.",
+  "Correcta: mantiene la protección.",
+  "No: rompe la continuidad del cuidado.",
+  "No: no trata el trastorno."
+ ]
+},
+{
+ "id": "ped-c339",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: duración del tratamiento",
+ "difficulty": "residencia",
+ "src": "jamaped_opio26",
+ "vignette": "Familia pide retirar la buprenorfina en <span class='hy'>dos semanas</span> porque el joven ya está bien. ¿Qué les explicas?",
+ "options": [
+  "Puede suspenderse de golpe",
+  "El retiro en pocas semanas es el estándar",
+  "No debe usarse más de un mes",
+  "Conviene mantenerlo varios meses o más"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las duraciones más largas, de varios meses y a menudo un año o más, se asocian con mejor retención y menos consumo que el retiro rápido.",
+ "pearl": "Si se decide retirar, se reduce de forma gradual.",
+ "trap": "Tratar un trastorno crónico como un episodio agudo.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Duración",
+   "texto": "longer durations (ie, at least several months and often at least 1 year) are associated with better treatment retention"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: produce abstinencia.",
+  "No: se asocia a peores resultados.",
+  "No: no hay tal límite.",
+  "Correcta: es lo que muestran los estudios."
+ ]
+},
+{
+ "id": "ped-c340",
+ "tipo": "datos",
+ "topic": "Adolescencia · Opioides: ritmo de retiro",
+ "difficulty": "dificil",
+ "src": "jamaped_opio26",
+ "vignette": "Cuando se decide retirar la buprenorfina, ¿cuánto es lo <span class='hy'>máximo</span> que se recomienda bajar por semana?",
+ "options": [
+  "De 2 a 4 mg",
+  "De 6 a 8 mg",
+  "De 10 a 12 mg",
+  "De 14 a 16 mg"
+ ],
+ "correct": 0,
+ "whyCorrect": "El descenso no debe superar 2 a 4 mg semanales y los últimos 2 mg pueden tardar más.",
+ "pearl": "El retiro es gradual para evitar abstinencia.",
+ "trap": "Reducir a la mitad de una vez.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Duración",
+   "texto": "pering regimens should not lower buprenorphine by more than 2 to 4 mg weekly"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el ritmo recomendado.",
+  "No: es un descenso brusco.",
+  "No: provocaría abstinencia.",
+  "No: equivale a suspender."
+ ]
+},
+{
+ "id": "ped-c341",
+ "tipo": "conducta",
+ "topic": "Adolescencia · Opioides: confidencialidad y familia",
+ "difficulty": "residencia",
+ "src": "jamaped_opio26",
+ "vignette": "Paciente de 16 años con trastorno por consumo de opioides inicia tratamiento y teme que sus padres se enteren. ¿Cuál es el enfoque adecuado?",
+ "options": [
+  "Informarles todo sin avisarle",
+  "Animarlo a involucrarlos, con su consentimiento",
+  "Excluir a la familia del proceso",
+  "Condicionar el tratamiento a que sus padres asistan"
+ ],
+ "correct": 1,
+ "whyCorrect": "Mantener la confidencialidad es fundamental; se anima a involucrar a los seres queridos con el consentimiento del adolescente, porque mejora los resultados.",
+ "pearl": "Hay que explicar los límites de la confidencialidad y conocer la norma local de consentimiento.",
+ "trap": "Romper la confianza o aislar al joven.",
+ "cita": [
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Familia",
+   "texto": "patients should be encouraged to involve loved ones."
+  },
+  {
+   "donde": "Opioides en adolescentes (JAMA Pediatrics, 2026), Familia",
+   "texto": "Clinicians should include caregivers in treatment whenever possible (with the consent of the adolescent)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: rompe la confianza sin valorar el riesgo.",
+  "Correcta: equilibra confidencialidad y apoyo.",
+  "No: la familia suele ayudar.",
+  "No: es una barrera al tratamiento."
+ ]
 }
 ],
   "fichas": [

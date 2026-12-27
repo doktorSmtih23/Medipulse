@@ -4,6 +4,11 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_vasc24", t:"Primary Central Nervous System Vasculitis", r:"Salvarani C, Hunder GG, Brown RD Jr. N Engl J Med 2024;391:1028-1037. doi:10.1056/NEJMra2314942", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2314942"},
+  {id:"jamaped_opio26", t:"Naloxone and Buprenorphine Treatment for Adolescent Opioid Overdose and Opioid Use Disorder: A Review", r:"Ball A, Buresh C, Hadland SE. JAMA Pediatr 2026;180:441-448. doi:10.1001/jamapediatrics.2025.6113", y:2026, k:"review", u:"https://doi.org/10.1001/jamapediatrics.2025.6113"},
+  {id:"esc_rehab26", t:"2026 ESC Guidelines on Cardiac Rehabilitation", r:"European Heart Journal, 2026. doi:10.1093/eurheartj/ehag099", y:2026, k:"guideline", u:"https://doi.org/10.1093/eurheartj/ehag099"},
+  {id:"jamasurg_sng26", t:"Nasogastric Tubes—Indications, Placement, and Management: A Review", r:"Alverdy JC, Boermeester MA, Salminen P, Zuckerbraun BS. JAMA Surg 2026 (publicado en línea). doi:10.1001/jamasurg.2026.3223", y:2026, k:"review", u:"https://doi.org/10.1001/jamasurg.2026.3223"},
+  {id:"jamaim_avr26", t:"Reframing the Approach to High-Risk Electrocardiography Patterns", r:"Jain A, Jamshed N. JAMA Intern Med 2026 (publicado en línea). doi:10.1001/jamainternmed.2026.3721", y:2026, k:"article", u:"https://doi.org/10.1001/jamainternmed.2026.3721"},
   {id:"acg_polip26", t:"ACG Clinical Guideline: Diagnosis and Management of Adenomatous Colorectal Polyposis Syndromes", r:"Mankaney G, Idos GE, Stoffel EM, et al. Am J Gastroenterol 2026;121:2086-2120. doi:10.14309/ajg.0000000000004105", y:2026, k:"guideline", u:"https://doi.org/10.14309/ajg.0000000000004105"},
   {id:"ctrc_carbon26", t:"Recommendations from the Clinical Toxicology Recommendations Collaborative on the administration of activated charcoal in acute oral overdose", r:"Hoegberg LCG, Gosselin S, Buckley NA, et al. Clin Toxicol 2026;64:419-475. doi:10.1080/15563650.2025.2609807", y:2026, k:"guideline", u:"https://doi.org/10.1080/15563650.2025.2609807"},
   {id:"nejm_tos25", t:"Unexplained or Refractory Chronic Cough in Adults", r:"Irwin RS, Madison JM. N Engl J Med 2025;392:1203-1214. doi:10.1056/NEJMra2309906", y:2025, k:"review", u:"https://doi.org/10.1056/NEJMra2309906"},

@@ -8178,6 +8178,351 @@ MP_CONTENIDO.agregar({
   "No: no está indicada sin síntomas.",
   "Correcta: busca el cáncer tiroideo asociado."
  ]
+},
+{
+ "id": "cir-c264",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: obstrucción por bridas",
+ "difficulty": "basica",
+ "src": "jamasurg_sng26",
+ "vignette": "Mujer con laparotomía previa, vómito y distensión. La tomografía muestra obstrucción de intestino delgado por bridas <span class='hy'>sin isquemia</span> ni peritonitis. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Colonoscopia descompresiva",
+  "Laparotomía de urgencia sin ensayo previo",
+  "Procinéticos y reinicio de la vía oral",
+  "Sonda, líquidos y vigilancia seriada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin estrangulación, isquemia ni peritonitis, el manejo no operatorio con descompresión resuelve cerca del 75% de las obstrucciones por adherencias.",
+ "pearl": "Se acompaña de líquidos intravenosos, reposo intestinal y examen seriado.",
+ "trap": "Operar toda obstrucción por bridas de entrada.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Obstrucción adherencial",
+   "texto": "In general, nonoperative management with NG tube decompression resolves about 75% of adhesive small-bowel obstructionswithoutischemia,strangulationorperitonitis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no descomprime el intestino delgado.",
+  "No: se reserva para compromiso intestinal o fracaso.",
+  "No: la vía oral empeora la distensión.",
+  "Correcta: resuelve la mayoría de los casos."
+ ]
+},
+{
+ "id": "cir-c265",
+ "tipo": "datos",
+ "topic": "Perioperatorio · Sonda nasogástrica: duración del manejo no operatorio",
+ "difficulty": "residencia",
+ "src": "jamasurg_sng26",
+ "vignette": "En una obstrucción adherencial sin signos de alarma manejada con sonda, ¿cuánto suele durar el <span class='hy'>ensayo no operatorio</span> antes de decidir cirugía?",
+ "options": [
+  "De 6 a 12 horas",
+  "De 48 a 72 horas",
+  "De 5 a 7 días",
+  "De 10 a 14 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Suele darse un ensayo de 48 a 72 horas para ver signos claros de resolución.",
+ "pearl": "Cualquier signo de isquemia cambia la conducta de inmediato.",
+ "trap": "Prolongar la observación sin un plazo.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Obstrucción adherencial",
+   "texto": "Patients are generally given a trial of nonoperative management of 48 to 72 hours to show clear signs of resolution of the obstruction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es muy poco para juzgar.",
+  "Correcta: es el plazo habitual.",
+  "No: retrasa una cirugía necesaria.",
+  "No: excede ampliamente lo seguro."
+ ]
+},
+{
+ "id": "cir-c266",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: contraste hidrosoluble",
+ "difficulty": "dificil",
+ "src": "jamasurg_sng26",
+ "vignette": "Paciente con obstrucción adherencial descomprimido por sonda; se instila contraste hidrosoluble y se pinza. ¿Cuándo tomas la <span class='hy'>radiografía</span> para ver si llegó al colon?",
+ "options": [
+  "A los 30 minutos",
+  "A las 2 a 4 horas",
+  "A las 12 a 24 horas",
+  "A las 72 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras la descompresión se administra el contraste, se pinza 2 horas y la radiografía se toma de 12 a 24 horas después.",
+ "pearl": "Su valor principal es diagnóstico y acortar la estancia.",
+ "trap": "Declarar obstrucción completa antes de tiempo.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Contraste",
+   "texto": "Plain radiographic imaging is performed 12 to 24 hours after contrast ad- ministration to see if contrast reaches the colon"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el contraste no ha tenido tiempo.",
+  "No: aún es precoz.",
+  "Correcta: es la ventana descrita.",
+  "No: demora la decisión."
+ ]
+},
+{
+ "id": "cir-c267",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: uso rutinario tras cirugía electiva",
+ "difficulty": "residencia",
+ "src": "jamasurg_sng26",
+ "vignette": "Hombre sometido a colectomía electiva sin complicaciones, sin vómito. El residente propone dejar la sonda hasta el primer flato. ¿Qué conducta es mejor?",
+ "options": [
+  "Mantener la sonda hasta que canalice gases",
+  "Retirarla y no usarla de forma rutinaria",
+  "Dejarla 72 horas y luego pinzarla",
+  "Conectarla a succión continua por un día"
+ ],
+ "correct": 1,
+ "whyCorrect": "El uso rutinario tras cirugía gastrointestinal electiva es innecesario y puede asociarse a más complicaciones; se reserva para quien la necesite.",
+ "pearl": "Encaja con los protocolos de recuperación acelerada (ERAS).",
+ "trap": "Creer que la sonda protege la anastomosis.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Posoperatorio",
+   "texto": "routine use of an NG tube following elec- tive gastrointestinal surgery may not only be unnecessary, but may also be associated with increased complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa la recuperación intestinal.",
+  "Correcta: la sonda queda para rescate.",
+  "No: prolonga sin beneficio.",
+  "No: aumenta molestias y pérdidas."
+ ]
+},
+{
+ "id": "cir-c268",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: confirmación antes de alimentar",
+ "difficulty": "basica",
+ "src": "jamasurg_sng26",
+ "vignette": "Se colocó una sonda nasogástrica a un paciente obnubilado y se va a iniciar <span class='hy'>nutrición enteral</span>. ¿Cómo confirmas su posición?",
+ "options": [
+  "Auscultando mientras se insufla aire",
+  "Observando el color de lo aspirado",
+  "Con radiografía de tórax y abdomen",
+  "Revisando la longitud introducida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la sonda se usará para alimentar o instilar, se confirma con radiografía, con la punta visible bajo el diafragma; la auscultación no es confiable.",
+ "pearl": "Para descompresión, el contenido gástrico claro puede bastar.",
+ "trap": "Confiar en el ruido al insuflar aire.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Verificación",
+   "texto": "if tubes are being used for enteric feeding or instillation of anything, chest and abdominal radiography should be obtained to confirm the tube’s position"
+  },
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Verificación",
+   "texto": "Auscultationwithairinsufflationisunreliableand can often be misleading."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede engañar aun con la sonda en la vía aérea.",
+  "No: no basta para alimentar.",
+  "Correcta: es obligatoria antes de instilar.",
+  "No: no excluye una vía errónea."
+ ]
+},
+{
+ "id": "cir-c269",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: sospecha de perforación",
+ "difficulty": "dificil",
+ "src": "jamasurg_sng26",
+ "vignette": "Tras colocar una sonda con resistencia, aparece dolor torácico y enfisema subcutáneo en el cuello. Se sospecha <span class='hy'>perforación</span>. ¿Qué haces con la sonda?",
+ "options": [
+  "Retirarla de inmediato y repetir el intento",
+  "Conectarla a succión de alta presión",
+  "Avanzarla para sellar la perforación",
+  "Dejarla, pedir tomografía y avisar a cirugía"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante sospecha de perforación la sonda se deja en su lugar, se obtiene tomografía y se pide valoración quirúrgica inmediata.",
+ "pearl": "La clave preventiva es no forzar.",
+ "trap": "Retirarla por reflejo y volver a intentar.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Complicaciones",
+   "texto": "If suspected, the tube should be left inplaceandcomputedtomographyimagingshouldbeobtained,and immediate surgical consultation is necessary"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede agravar la lesión.",
+  "No: aumentaría el daño.",
+  "No: extendería la perforación.",
+  "Correcta: estudia sin movilizarla."
+ ]
+},
+{
+ "id": "cir-c270",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: trauma facial",
+ "difficulty": "residencia",
+ "src": "jamasurg_sng26",
+ "vignette": "Motociclista con fractura <span class='hy'>Le Fort III</span> inestable, intubado, que requiere descompresión gástrica. ¿Qué vía eliges?",
+ "options": [
+  "Sonda nasogástrica por la narina menos lesionada",
+  "Sonda orogástrica",
+  "Sonda nasoyeyunal a ciegas",
+  "Gastrostomía quirúrgica de urgencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "En trauma facial inestable existe riesgo de paso intracraneal por la lámina cribosa; se usa la vía orogástrica.",
+ "pearl": "Lo mismo ante fractura de base de cráneo o cirugía transesfenoidal previa.",
+ "trap": "Usar la narina «sana» sin pensar en la base del cráneo.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Contraindicaciones",
+   "texto": "Risk of intracranial tube passage through disrupted cribriform plate; use orogastric route or defer until cleared"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo está en el trayecto nasal.",
+  "Correcta: evita la base del cráneo.",
+  "No: tiene el mismo riesgo.",
+  "No: es desproporcionada para descomprimir."
+ ]
+},
+{
+ "id": "cir-c271",
+ "tipo": "datos",
+ "topic": "Perioperatorio · Sonda nasogástrica: longitud a introducir",
+ "difficulty": "basica",
+ "src": "jamasurg_sng26",
+ "vignette": "¿Qué <span class='hy'>referencias anatómicas</span> se miden para estimar la longitud de una sonda nasogástrica antes de insertarla?",
+ "options": [
+  "Nariz, lóbulo de la oreja y apéndice xifoides",
+  "Nariz, comisura labial y ombligo",
+  "Boca, ángulo mandibular y horquilla esternal",
+  "Nariz, mentón y ángulo de Louis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se mide de la punta de la nariz al lóbulo de la oreja y de allí al apéndice xifoides.",
+ "pearl": "Sentado a 60 a 90 grados facilita el paso y reduce la aspiración.",
+ "trap": "Introducirla sin medir.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Inserción",
+   "texto": "the tip of the nose to the earlobe, then down to the xiphoid pro- cess"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: estima la llegada al estómago.",
+  "No: sobra longitud y las referencias no corresponden.",
+  "No: quedaría en el esófago.",
+  "No: quedaría demasiado corta."
+ ]
+},
+{
+ "id": "cir-c272",
+ "tipo": "diagnostico",
+ "topic": "Perioperatorio · Sonda nasogástrica: trastorno metabólico por succión",
+ "difficulty": "residencia",
+ "src": "jamasurg_sng26",
+ "vignette": "Paciente con sonda a succión y <span class='hy'>2 litros diarios</span> de drenaje, sin reposición de pérdidas. ¿Qué alteración esperas?",
+ "options": [
+  "Alcalosis respiratoria con hipocalcemia",
+  "Acidosis metabólica con hiperpotasemia",
+  "Alcalosis metabólica con hipopotasemia",
+  "Acidosis láctica con hipernatriuria"
+ ],
+ "correct": 2,
+ "whyCorrect": "La succión del contenido gástrico produce hipopotasemia, alcalosis metabólica y depleción de volumen.",
+ "pearl": "Las pérdidas se reponen además de los líquidos de mantenimiento, con atención al potasio.",
+ "trap": "Reponer solo mantenimiento.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Complicaciones",
+   "texto": "Suctionofgastriccontentscan lead to hypokalemia, metabolic alkalosis, and volume depletion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el efecto de la succión.",
+  "No: es el patrón contrario.",
+  "Correcta: se pierden ácido y volumen.",
+  "No: no se explica por el drenaje gástrico."
+ ]
+},
+{
+ "id": "cir-c273",
+ "tipo": "datos",
+ "topic": "Perioperatorio · Sonda nasogástrica: presión de succión",
+ "difficulty": "residencia",
+ "src": "jamasurg_sng26",
+ "vignette": "¿Qué <span class='hy'>presión de succión</span> suele emplearse para descomprimir con una sonda nasogástrica?",
+ "options": [
+  "5 a 15 mmHg",
+  "40 a 80 mmHg",
+  "150 a 200 mmHg",
+  "250 a 300 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se usa habitualmente entre 40 y 80 mmHg, suficiente para descomprimir con menor riesgo de lesión mucosa.",
+ "pearl": "La succión intermitente descomprime igual y puede lesionar menos.",
+ "trap": "Usar la máxima presión de la pared.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Manejo",
+   "texto": "the pressure typically is set between 40 and 80 mm Hg or 50 to 110 cm H2O"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no drenaría bien.",
+  "Correcta: rango habitual.",
+  "No: lesiona la mucosa.",
+  "No: es excesiva."
+ ]
+},
+{
+ "id": "cir-c274",
+ "tipo": "conducta",
+ "topic": "Perioperatorio · Sonda nasogástrica: alimentación sin intubación",
+ "difficulty": "dificil",
+ "src": "jamasurg_sng26",
+ "vignette": "Anciano <span class='hy'>no intubado</span>, con alto riesgo de broncoaspiración, necesita soporte enteral por semanas. ¿Qué estrategia es preferible?",
+ "options": [
+  "Alimentar por sonda nasogástrica en bolos",
+  "Alimentar por la sonda de descompresión",
+  "Nutrición parenteral como primera opción",
+  "Alimentar con sonda pospilórica"
+ ],
+ "correct": 3,
+ "whyCorrect": "La alimentación prepilórica se asocia a más complicaciones pulmonares y debe evitarse en no intubados; la ubicación ideal es pospilórica.",
+ "pearl": "En intubados la vía nasogástrica permite empezar antes.",
+ "trap": "Usar la sonda gástrica por ser más fácil.",
+ "cita": [
+  {
+   "donde": "Sonda nasogástrica (JAMA Surgery, 2026), Alimentación",
+   "texto": "suggest that prepyloric feeding is associated with an increased rate of pulmonary complications and pneumonia; thus this strategy should generally be avoided in nonintubated patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de neumonía.",
+  "No: está diseñada para drenar y queda en el estómago.",
+  "No: el intestino funcional se prefiere.",
+  "Correcta: disminuye la aspiración."
+ ]
 }
 ],
   "fichas": [
