@@ -45282,6 +45282,320 @@ MP_CONTENIDO.agregar({
   "No: no es la forma de inmunizar de base.",
   "No: excede lo recomendado."
  ]
+},
+{
+ "id": "mi-c1403",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: hipnótico para el insomnio",
+ "difficulty": "basica",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 79 años con insomnio de conciliación pide <span class='hy'>zolpidem</span>, que usa una vecina. No tiene otra enfermedad relevante. ¿Qué se debe hacer?",
+ "options": [
+  "No formularlo y manejar el sueño sin ese fármaco",
+  "Formularlo a la menor dosis por tiempo indefinido",
+  "Cambiar por una benzodiacepina de acción corta",
+  "Ofrecer difenhidramina antes de acostarse"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los hipnóticos tipo Z se deben evitar en el adulto mayor: causan delirium, caídas y fracturas, con mejoría mínima del sueño.",
+ "pearl": "Fármacos Z en el anciano: mismo daño que las benzodiacepinas, poco beneficio.",
+ "trap": "Creer que son más seguros que las benzodiacepinas.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, hipnóticos Z",
+   "texto": "have adverse events similar to those of benzodiazepines in older adults"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un medicamento potencialmente inapropiado.",
+  "No: la dosis baja no elimina el riesgo de caídas.",
+  "No: las benzodiacepinas también se deben evitar.",
+  "No: es muy anticolinérgica y confunde."
+ ]
+},
+{
+ "id": "mi-c1404",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: insulina según glucometría",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 82 años diabético en un hogar geriátrico recibe <span class='hy'>solo insulina rápida según la glucometría</span>, sin basal. Alterna hipoglucemias e hiperglucemias. ¿Cuál es el ajuste adecuado?",
+ "options": [
+  "Dejar ese esquema y usar uno que incluya insulina basal",
+  "Mantenerlo y aumentar las unidades de cada escalón",
+  "Medir la glucosa con más frecuencia y seguir igual",
+  "Sustituirlo por glibenclamida en dosis bajas diarias"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema solo con insulina de acción corta según la glucosa aumenta la hipoglucemia sin mejorar la hiperglucemia; no aplica a regímenes con basal.",
+ "pearl": "Escala móvil sola: evitarla en cualquier escenario.",
+ "trap": "Corregir la escala en vez de cambiar la estrategia.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, escala móvil",
+   "texto": "Avoid insulin regimens that include only short- or rapid-acting insulin dosed according to current blood glucose levels without concurrent use of basal or long-acting insulin."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: añade cobertura basal.",
+  "No: aumenta el riesgo de hipoglucemia.",
+  "No: medir más no corrige el esquema.",
+  "No: las sulfonilureas de acción larga son riesgosas."
+ ]
+},
+{
+ "id": "mi-c1405",
+ "tipo": "datos",
+ "topic": "Geriatría · Polifarmacia: sulfonilurea cuando no hay alternativa",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Anciano de 77 años sin acceso a otros antidiabéticos: se decide que <span class='hy'>necesita una sulfonilurea</span>. ¿Cuál conviene elegir por menor riesgo de hipoglucemia prolongada?",
+ "options": [
+  "Glipizida",
+  "Glibenclamida",
+  "Glimepirida",
+  "Clorpropamida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se usa una sulfonilurea, se prefieren las de acción corta, como glipizida, sobre las de acción larga.",
+ "pearl": "Si no hay remedio: sulfonilurea corta.",
+ "trap": "Elegir glibenclamida por ser la más disponible.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, sulfonilureas",
+   "texto": "If a sulfonylurea is used, choose short-acting agents (e.g., glipizide) over long- acting agents (e.g., glyburide, glimepiride)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es de acción corta.",
+  "No: es de acción larga.",
+  "No: es de acción larga.",
+  "No: es de acción muy prolongada."
+ ]
+},
+{
+ "id": "mi-c1406",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: aspirina en prevención primaria",
+ "difficulty": "basica",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 74 años <span class='hy'>sin enfermedad cardiovascular</span> pregunta si debe empezar aspirina diaria para no sufrir un infarto. ¿Qué se le recomienda?",
+ "options": [
+  "No iniciarla como prevención primaria",
+  "Iniciarla en dosis baja por la edad",
+  "Iniciarla junto con un inhibidor de bomba",
+  "Iniciar clopidogrel en su lugar"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el adulto mayor el riesgo de sangrado mayor aumenta mucho y no hay beneficio neto al iniciar aspirina en prevención primaria.",
+ "pearl": "Prevención primaria en mayores: no iniciar aspirina.",
+ "trap": "Confundir prevención primaria con secundaria.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, aspirina",
+   "texto": "Avoid initiating aspirin for primary prevention of cardiovascular disease."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el daño supera al beneficio.",
+  "No: la edad aumenta el sangrado.",
+  "No: el protector no convierte la indicación en válida.",
+  "No: tampoco está indicado sin enfermedad."
+ ]
+},
+{
+ "id": "mi-c1407",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: inhibidor de bomba prolongado",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 76 años toma <span class='hy'>omeprazol desde hace dos años</span> tras un episodio de acidez. No usa antiinflamatorios ni corticoides, y no tiene esofagitis erosiva ni Barrett. ¿Qué procede?",
+ "options": [
+  "Intentar retirarlo de forma planificada",
+  "Mantenerlo como protección por la edad",
+  "Duplicar la dosis para evitar recaídas",
+  "Añadir calcio y continuarlo sin revisión"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso programado por más de 8 semanas se debe evitar salvo alto riesgo o indicación de mantenimiento; se asocia a C. difficile, neumonía y fracturas.",
+ "pearl": "Más de 8 semanas sin indicación: desprescribir.",
+ "trap": "Dejarlo como protector gástrico indefinido.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, inhibidores de bomba",
+   "texto": "Avoid scheduled use for >8 weeks unless for high-risk patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no tiene una indicación de mantenimiento.",
+  "No: la edad sola no la justifica.",
+  "No: aumenta la exposición sin motivo.",
+  "No: no elimina los demás riesgos."
+ ]
+},
+{
+ "id": "mi-c1408",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: agitación en la demencia",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 84 años con demencia presenta <span class='hy'>deambulación y gritos ocasionales</span>, sin riesgo para sí mismo ni para otros. La familia pide quetiapina. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Intervenciones no farmacológicas y buscar desencadenantes",
+  "Quetiapina nocturna y control en tres meses",
+  "Risperidona en dosis baja de forma programada",
+  "Lorazepam a necesidad cuando grite"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antipsicóticos se reservan para cuando las medidas no farmacológicas fracasan o hay amenaza de daño grave; en demencia aumentan ictus y mortalidad.",
+ "pearl": "Demencia: antipsicótico como último recurso y con intentos de retiro.",
+ "trap": "Medicar la conducta sin buscar su causa.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, antipsicóticos",
+   "texto": "Avoid antipsychotics for behavioral problems of dementia or delirium unless documented nonpharmacologic options"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el primer paso.",
+  "No: no hay amenaza ni fracaso previo.",
+  "No: aumenta ictus y mortalidad.",
+  "No: las benzodiacepinas empeoran cognición y caídas."
+ ]
+},
+{
+ "id": "mi-c1409",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: caídas y fármacos del sistema nervioso",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 80 años con <span class='hy'>dos caídas recientes</span> toma sertralina, clonazepam y pregabalina; la examinan y no hay causa neurológica nueva. ¿Cuál es la mejor intervención?",
+ "options": [
+  "Reducir el número de estos medicamentos de forma gradual",
+  "Mantenerlos y ordenar solo fisioterapia de equilibrio",
+  "Cambiar el clonazepam por zolpidem en la noche",
+  "Añadir vitamina D y repetir la valoración en un año"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso simultáneo de tres o más fármacos activos en el sistema nervioso central aumenta caídas y fracturas: se debe minimizar su número.",
+ "pearl": "Tres o más psicoactivos y caídas: desprescribir.",
+ "trap": "Tratar la caída sin revisar la fórmula.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, tres o más fármacos del SNC",
+   "texto": "Avoid concurrent use of ≥3 CNS-active drugs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ataca el factor modificable principal.",
+  "No: ayuda, pero deja el riesgo farmacológico.",
+  "No: sigue habiendo tres fármacos activos.",
+  "No: no corrige la causa y difiere el control."
+ ]
+},
+{
+ "id": "mi-c1410",
+ "tipo": "datos",
+ "topic": "Geriatría · Polifarmacia: duración de la metoclopramida",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Paciente de 75 años con <span class='hy'>gastroparesia</span> requiere metoclopramida. Salvo casos excepcionales, ¿cuál es la duración máxima recomendada?",
+ "options": [
+  "4 semanas",
+  "8 semanas",
+  "12 semanas",
+  "24 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se evita la metoclopramida por efectos extrapiramidales; la excepción es la gastroparesia con duración no mayor de 12 semanas.",
+ "pearl": "Metoclopramida en el anciano: solo gastroparesia y hasta 12 semanas.",
+ "trap": "Renovarla indefinidamente.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, metoclopramida",
+   "texto": "Avoid, unless for gastroparesis with a duration of use not to exceed 12 weeks except in rare cases."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el límite señalado es mayor.",
+  "No: ese umbral corresponde a otra clase de fármacos.",
+  "Correcta: es el máximo señalado.",
+  "No: duplica el límite."
+ ]
+},
+{
+ "id": "mi-c1411",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: nicturia",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 81 años con <span class='hy'>nicturia</span> que le interrumpe el sueño; se descartó infección. Pide un medicamento que vio anunciado: desmopresina. ¿Qué se responde?",
+ "options": [
+  "No usarla por el riesgo de hiponatremia",
+  "Iniciarla y controlar el peso cada semana",
+  "Usarla solo las noches con más síntomas",
+  "Combinarla con un diurético al acostarse"
+ ],
+ "correct": 0,
+ "whyCorrect": "La desmopresina se debe evitar para nicturia o poliuria nocturna por alto riesgo de hiponatremia; hay alternativas más seguras, incluidas no farmacológicas.",
+ "pearl": "Nicturia en el anciano: sin desmopresina.",
+ "trap": "Tratar el síntoma sin pensar en el sodio.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, desmopresina",
+   "texto": "Avoid for treatment of nocturia or nocturnal polyuria."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo no se justifica.",
+  "No: el control de peso no previene la hiponatremia.",
+  "No: el uso intermitente conserva el riesgo.",
+  "No: empeora la diuresis nocturna y el sodio."
+ ]
+},
+{
+ "id": "mi-c1412",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: anticoagulante de inicio",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 78 años con fibrilación auricular no valvular recién diagnosticada, <span class='hy'>sin contraindicaciones ni barreras de acceso</span>, va a iniciar anticoagulación. ¿Cuál es la mejor elección?",
+ "options": [
+  "Apixabán",
+  "Warfarina",
+  "Rivaroxabán",
+  "Aspirina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se evita iniciar warfarina si es posible un anticoagulante directo, y rivaroxabán tiene más sangrado que otros directos, en particular apixabán.",
+ "pearl": "Anciano que inicia anticoagulación: directo, y de preferencia apixabán.",
+ "trap": "Escoger rivaroxabán solo por la toma única.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, warfarina",
+   "texto": "Avoid starting warfarin as initial therapy"
+  },
+  {
+   "donde": "Criterios Beers de la AGS, rivaroxabán",
+   "texto": "Avoid for long-term treatment of atrial fibrillation or VTE in favor of safer anticoagulant alternatives."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la alternativa más segura.",
+  "No: mayor sangrado intracraneal.",
+  "No: más sangrado que otros directos.",
+  "No: no sustituye la anticoagulación."
+ ]
 }
 ],
   "fichas": [

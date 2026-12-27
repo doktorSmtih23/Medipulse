@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aba_cicatriz25", t:"Evidence supporting conservative scar management interventions following burn injury: a review article (Edger-Lacoursière Z et al.)", r:"Journal of Burn Care & Research, 2025;46(3):504-514", y:2025, k:"article", u:"https://doi.org/10.1093/jbcr/irae204"},
+  {id:"aba_reanim24", t:"American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation (Cartotto R et al.)", r:"Journal of Burn Care & Research, 2024;45(3):565-589", y:2024, k:"guideline", u:"https://doi.org/10.1093/jbcr/irad125"},
+  {id:"ags_beers23", t:"American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults", r:"Journal of the American Geriatrics Society, 2023;71(7):2052-2081", y:2023, k:"guideline", u:"https://doi.org/10.1111/jgs.18372"},
   {id:"srlf_fa26", t:"Management of atrial fibrillation in adult patients admitted to intensive care units: expert recommendations from the French Intensive Care Society (Labbe V et al.)", r:"Annals of Intensive Care, 2026;16:100159", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.aicoj.2026.100159"},
   {id:"wses_volvulo23", t:"WSES consensus guidelines on sigmoid volvulus management (Tian BWCA et al.)", r:"World Journal of Emergency Surgery, 2023;18:34", y:2023, k:"guideline", u:"https://doi.org/10.1186/s13017-023-00502-x"},
   {id:"ps_cushing21", t:"Consensus on diagnosis and management of Cushing's disease: a guideline update (Fleseriu M et al.)", r:"Lancet Diabetes Endocrinol, 2021;9(12):847-875", y:2021, k:"guideline", u:"https://doi.org/10.1016/S2213-8587(21)00235-7"},

@@ -9419,6 +9419,196 @@ MP_CONTENIDO.agregar({
   "No: no está indicada para tratar el vólvulo.",
   "No: la demora aumenta necrosis y mortalidad."
  ]
+},
+{
+ "id": "cir-c303",
+ "tipo": "datos",
+ "topic": "Quemaduras · Volumen inicial de reanimación",
+ "difficulty": "residencia",
+ "src": "aba_reanim24",
+ "vignette": "Hombre de 70 kg con quemaduras de espesor parcial y total en el <span class='hy'>30 % de la superficie corporal</span>. ¿Con qué volumen de cristaloide calculado para 24 horas conviene iniciar la reanimación?",
+ "options": [
+  "2100 mL",
+  "4200 mL",
+  "6300 mL",
+  "8400 mL"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda iniciar con 2 mL por kilo por porcentaje de superficie quemada: 2 × 70 × 30 = 4200 mL, que luego se ajusta según la respuesta.",
+ "pearl": "Inicio: 2 mL/kg/% quemado, y titular.",
+ "trap": "Usar 4 mL/kg/% como punto de partida y sobrehidratar.",
+ "cita": [
+  {
+   "donde": "Guía ABA de reanimación del choque por quemaduras, volumen inicial",
+   "texto": "We recommend initiating resuscitation based on providing 2 mL/kg/% TBSA burn in order to reduce resuscitation fluid volumes."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: corresponde a 1 mL/kg/%, por debajo de lo recomendado.",
+  "Correcta: es 2 mL/kg/% de superficie quemada.",
+  "No: corresponde a 3 mL/kg/%, más de lo recomendado al inicio.",
+  "No: es la estimación de 4 mL/kg/%, que aumenta el volumen."
+ ]
+},
+{
+ "id": "cir-c304",
+ "tipo": "conducta",
+ "topic": "Quemaduras · Coloide en quemaduras extensas",
+ "difficulty": "residencia",
+ "src": "aba_reanim24",
+ "vignette": "Adulta con quemaduras del 55 % de la superficie corporal: a las 10 horas <span class='hy'>requiere cada vez más cristaloide</span> y orina poco. ¿Qué medida conviene considerar?",
+ "options": [
+  "Añadir albúmina humana",
+  "Agregar furosemida en infusión",
+  "Iniciar vitamina C en dosis altas",
+  "Cambiar a plasma como primera medida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda considerar albúmina humana, en especial en quemaduras grandes, para reducir los volúmenes y mejorar la diuresis.",
+ "pearl": "Quemadura extensa que pide cada vez más líquido: considerar albúmina.",
+ "trap": "Forzar la diuresis con diurético en un paciente hipovolémico.",
+ "cita": [
+  {
+   "donde": "Guía ABA de reanimación del choque por quemaduras, albúmina",
+   "texto": "consider the use of human albumin solution, especially in patients with larger burns, to lower resuscitation volumes and improve urine output."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reduce volumen y mejora la diuresis.",
+  "No: agrava el choque.",
+  "No: no hay recomendación a favor ni en contra.",
+  "No: no hay recomendación para usarlo como coadyuvante."
+ ]
+},
+{
+ "id": "cir-c305",
+ "tipo": "diagnostico",
+ "topic": "Quemaduras · Vigilancia durante la reanimación",
+ "difficulty": "dificil",
+ "src": "aba_reanim24",
+ "vignette": "Gran quemado en reanimación con volúmenes muy altos presenta <span class='hy'>abdomen tenso, oliguria y presiones ventilatorias en ascenso</span>. ¿Qué se debe medir para aclarar la causa?",
+ "options": [
+  "Presión intraabdominal",
+  "Termodilución transpulmonar",
+  "Presión venosa central",
+  "Procalcitonina sérica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda vigilar de forma selectiva la presión intraabdominal (y la intraocular) durante la reanimación; la termodilución transpulmonar no se recomienda para guiarla.",
+ "pearl": "Reanimación masiva con abdomen tenso: medir presión intraabdominal.",
+ "trap": "Dar más líquido ante la oliguria sin descartar síndrome compartimental.",
+ "cita": [
+  {
+   "donde": "Guía ABA de reanimación del choque por quemaduras, vigilancia",
+   "texto": "We recommend selective monitoring of intra-abdominal and intraocular pressure during burn shock resuscitation."
+  },
+  {
+   "donde": "Guía ABA de reanimación del choque por quemaduras, termodilución",
+   "texto": "We do not recommend the use of transpulmonary thermodilution-derived variables to guide burn shock resuscitation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: detecta hipertensión abdominal por exceso de líquidos.",
+  "No: no se recomienda para guiar esta reanimación.",
+  "No: no identifica el compromiso abdominal.",
+  "No: el cuadro es mecánico, no sugiere infección."
+ ]
+},
+{
+ "id": "cir-c306",
+ "tipo": "datos",
+ "topic": "Quemaduras · Prendas de presión",
+ "difficulty": "dificil",
+ "src": "aba_cicatriz25",
+ "vignette": "Paciente con quemadura profunda cicatrizada y edema estable recibe una prenda de presión a la medida. ¿Cuál es el <span class='hy'>tiempo de uso diario</span> que se aconseja?",
+ "options": [
+  "Más de 4 horas",
+  "Más de 8 horas",
+  "Más de 12 horas",
+  "Más de 16 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prenda debe mantener presión mayor de 15 mm Hg y usarse más de 16 horas al día.",
+ "pearl": "Prenda de presión: >15 mm Hg y >16 horas diarias.",
+ "trap": "Usarla solo en las noches.",
+ "cita": [
+  {
+   "donde": "Revisión sobre cicatriz posquemadura (J Burn Care Res), tiempo de uso",
+   "texto": "The wearing time should be >16 hours/day"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: exposición insuficiente.",
+  "No: equivale solo al uso nocturno.",
+  "No: sigue por debajo de lo aconsejado.",
+  "Correcta: es el tiempo aconsejado."
+ ]
+},
+{
+ "id": "cir-c307",
+ "tipo": "conducta",
+ "topic": "Quemaduras · Contractura que limita la función",
+ "difficulty": "residencia",
+ "src": "aba_cicatriz25",
+ "vignette": "Seis semanas después de una quemadura del codo, el paciente tiene una <span class='hy'>contractura que le impide alimentarse</span>. ¿Qué intervención conservadora se indica?",
+ "options": [
+  "Aplicar yesos seriados de forma progresiva",
+  "Masaje vigoroso de la cicatriz",
+  "Estiramiento pasivo como única medida",
+  "Reposo con el codo en flexión"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los yesos seriados se aplican cuando las contracturas interfieren con la función; otras medidas deben priorizarse sobre el estiramiento pasivo.",
+ "pearl": "Contractura que limita función: yesos seriados.",
+ "trap": "Confiar solo en el estiramiento pasivo.",
+ "cita": [
+  {
+   "donde": "Revisión sobre cicatriz posquemadura (J Burn Care Res), yesos seriados",
+   "texto": "Serial casting should be applied when contractures interfere with function"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: gana rango de movimiento de forma sostenida.",
+  "No: no corrige la contractura y puede lesionar.",
+  "No: otras modalidades deben priorizarse.",
+  "No: favorece la retracción."
+ ]
+},
+{
+ "id": "cir-c308",
+ "tipo": "conducta",
+ "topic": "Quemaduras · Masaje de la cicatriz",
+ "difficulty": "residencia",
+ "src": "aba_cicatriz25",
+ "vignette": "Una cicatriz de quemadura reciente está <span class='hy'>eritematosa, inflamada y con una pequeña dehiscencia</span>. La familia quiere masajearla con fuerza para que no engrose. ¿Qué se aconseja?",
+ "options": [
+  "Evitar por ahora el masaje vigoroso de la zona",
+  "Masajear con fuerza varias veces al día",
+  "Masajear fuerte solo sobre la zona abierta",
+  "Sustituir la curación por el masaje"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se debe evitar el masaje vigoroso al inicio de la cicatrización o cuando la cicatriz está inflamada o se abre.",
+ "pearl": "Cicatriz inflamada o abierta: sin masaje fuerte.",
+ "trap": "Pensar que más fuerza previene la hipertrofia.",
+ "cita": [
+  {
+   "donde": "Revisión sobre cicatriz posquemadura (J Burn Care Res), masaje",
+   "texto": "Forceful scar massage should be avoided early in the wound healing process or when the scar is inflamed or breaks down"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: protege la piel en fase inflamatoria.",
+  "No: empeora la inflamación y la ruptura.",
+  "No: lesiona el tejido no cerrado.",
+  "No: la herida requiere su cuidado."
+ ]
 }
 ],
   "fichas": [
