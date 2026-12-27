@@ -40509,6 +40509,440 @@ MP_CONTENIDO.agregar({
   "No: es para manejo de secreciones.",
   "No: la evidencia es muy limitada y es invasivo."
  ]
+},
+{
+ "id": "mi-c1252",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Elevación del ST en aVR: mecanismo",
+ "difficulty": "dificil",
+ "src": "jamaim_avr26",
+ "vignette": "Paciente con hematemesis abundante, TA 82/50 mmHg y hemoglobina 4,8 g/dL. El ECG muestra <span class='hy'>ST elevado en aVR con infradesnivel difuso</span>; la motilidad segmentaria es normal. ¿Cuál es el mecanismo más probable?",
+ "options": [
+  "Oclusión trombótica aguda del tronco izquierdo",
+  "Infarto posterior por oclusión de la circunfleja",
+  "Pericarditis aguda con compromiso difuso",
+  "Isquemia subendocárdica global por demanda"
+ ],
+ "correct": 3,
+ "whyCorrect": "El patrón refleja isquemia subendocárdica circunferencial por desequilibrio global entre aporte y demanda de oxígeno, como en anemia grave o choque.",
+ "pearl": "Anemia, sepsis, embolia pulmonar y tóxicos también lo producen.",
+ "trap": "Leer el patrón como oclusión del tronco sin mirar el contexto.",
+ "cita": [
+  {
+   "donde": "Patrones electrocardiográficos de alto riesgo (JAMA Intern Med, 2026), Puntos clave",
+   "texto": "It reflects circumferential subendocardial ischemia from a global oxygen supply-demand mismatch"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la baja probabilidad clínica y la motilidad normal pesan en contra.",
+  "No: daría infradesnivel en precordiales derechas y alteración segmentaria.",
+  "No: la pericarditis eleva el ST de forma difusa.",
+  "Correcta: hipovolemia y anemia explican el patrón."
+ ]
+},
+{
+ "id": "mi-c1253",
+ "tipo": "conducta",
+ "topic": "Cardiología · Elevación del ST en aVR: conducta en el paciente inestable",
+ "difficulty": "dificil",
+ "src": "jamaim_avr26",
+ "vignette": "Varón de 45 años con melenas, choque y anemia grave, sin dolor torácico típico. ECG con <span class='hy'>ST elevado en aVR</span> y descenso difuso; troponina normal. ¿Qué priorizas?",
+ "options": [
+  "Reanimar, controlar el sangrado y repetir ECG",
+  "Coronariografía emergente antes de todo",
+  "Aspirina, clopidogrel y heparina en bolo",
+  "Fibrinólisis sistémica inmediata"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con baja probabilidad previa de síndrome coronario agudo se prioriza reanimación, electrocardiogramas seriados y troponina de alta sensibilidad, evitando cateterismos urgentes innecesarios.",
+ "pearl": "El patrón obliga a estratificar con urgencia, no a cateterizar a todos.",
+ "trap": "Antitrombóticos en un paciente con sangrado digestivo activo.",
+ "cita": [
+  {
+   "donde": "Patrones electrocardiográficos de alto riesgo (JAMA Intern Med, 2026), Puntos clave",
+   "texto": "a likelihood-based strategy that prioritizes resuscitation, serial ECGs, and high-sensitivity troponins can prevent unnecessary emergent catheterization"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: trata la causa y vigila.",
+  "No: retrasaría el control del choque.",
+  "No: agravaría la hemorragia.",
+  "No: contraindicada con sangrado activo."
+ ]
+},
+{
+ "id": "mi-c1254",
+ "tipo": "datos",
+ "topic": "Cardiología · Elevación del ST en aVR: valor predictivo",
+ "difficulty": "dificil",
+ "src": "jamaim_avr26",
+ "vignette": "Ante una elevación del ST en aVR con descenso difuso, ¿cuál es aproximadamente su <span class='hy'>valor predictivo positivo</span> para infarto por oclusión trombótica aguda?",
+ "options": [
+  "Cerca del 1 %",
+  "Del 10 al 14 %",
+  "Del 50 al 60 %",
+  "Más del 90 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "El patrón predice alta mortalidad y enfermedad extensa, pero su valor predictivo positivo para oclusión aguda es de solo 10 a 14 %.",
+ "pearl": "Es marcador de riesgo más que localizador de la arteria culpable.",
+ "trap": "Considerarlo equivalente de infarto con elevación del ST.",
+ "cita": [
+  {
+   "donde": "Patrones electrocardiográficos de alto riesgo (JAMA Intern Med, 2026), Introducción",
+   "texto": "has only modest (approximately 10%-14%) positive predictive value"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es mayor, aunque modesto.",
+  "Correcta: es un valor modesto.",
+  "No: sobrestima mucho.",
+  "No: no es un signo casi diagnóstico."
+ ]
+},
+{
+ "id": "mi-c1255",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Elevación del ST en aVR: interpretación actual",
+ "difficulty": "residencia",
+ "src": "jamaim_avr26",
+ "vignette": "Mujer con sepsis y taquicardia cuyo ECG muestra <span class='hy'>ST elevado en aVR</span> e infradesnivel en múltiples derivaciones. ¿Cómo debe entenderse este hallazgo?",
+ "options": [
+  "Equivalente de IAM con ST que exige cateterismo",
+  "Variante benigna sin valor pronóstico",
+  "Marcador de alto riesgo no específico de SCA",
+  "Signo específico de oclusión del tronco izquierdo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un patrón de alto riesgo asociado a desenlaces adversos, pero no específico de síndrome coronario agudo; puede aparecer en sepsis, anemia, choque o embolia.",
+ "pearl": "Si la clínica sugiere isquemia coronaria, sigue las rutas de infarto por oclusión.",
+ "trap": "Activar hemodinamia solo por el trazado.",
+ "cita": [
+  {
+   "donde": "Patrones electrocardiográficos de alto riesgo (JAMA Intern Med, 2026), Puntos clave",
+   "texto": "STE-aVR with diffuse ST-segment depression is a high-risk ECG pattern that is associated with adverse outcomes but is not specific for acute coronary syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese rótulo está en revisión.",
+  "No: se asocia a mayor mortalidad.",
+  "Correcta: se interpreta con el contexto.",
+  "No: es solo un reflejo de isquemia difusa."
+ ]
+},
+{
+ "id": "mi-c1256",
+ "tipo": "conducta",
+ "topic": "Sepsis · vasopresor por vía periférica",
+ "difficulty": "residencia",
+ "src": "ssc26",
+ "vignette": "Mujer en choque séptico sigue hipotensa tras los líquidos. Tiene dos accesos periféricos funcionales y el <span class='hy'>catéter central tardará</span> una hora. ¿Qué haces?",
+ "options": [
+  "Iniciar el vasopresor por vía periférica",
+  "Esperar el catéter central para iniciarlo",
+  "Dar más bolos hasta tener el acceso",
+  "Pasarlo por una sonda nasogástrica"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere iniciar vasopresores por vía periférica para restaurar la presión en lugar de retrasarlos hasta tener acceso central.",
+ "pearl": "Requiere vigilar el acceso y tratar la extravasación; si no es posible, usar con cautela.",
+ "trap": "Retrasar la presión de perfusión esperando el catéter.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 12",
+   "texto": "starting vasopressors peripherally to restore mean arterial pressure rather than delaying initiation until central venous access is secured."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no retrasa la perfusión.",
+  "No: prolonga la hipotensión.",
+  "No: el volumen adicional puede no ayudar.",
+  "No: no es una vía para vasopresores."
+ ]
+},
+{
+ "id": "mi-c1257",
+ "tipo": "conducta",
+ "topic": "Sepsis · infusión del betalactámico",
+ "difficulty": "residencia",
+ "src": "ssc26",
+ "vignette": "Hombre con sepsis abdominal que ya recibió la <span class='hy'>dosis de carga</span> de piperacilina-tazobactam. ¿Cómo administras las dosis de mantenimiento?",
+ "options": [
+  "En bolo rápido cada seis horas",
+  "Por vía oral desde el segundo día",
+  "En bolo cada doce horas",
+  "En infusión prolongada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda la infusión prolongada de betalactámicos para el mantenimiento, después de una carga, por encima del bolo.",
+ "pearl": "Es una recomendación fuerte.",
+ "trap": "Creer que el bolo garantiza niveles suficientes.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 33",
+   "texto": "using prolonged infusion of beta-lactams for maintenance (after an initial loading dose) over bolus administration."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el bolo acorta el tiempo sobre la concentración mínima.",
+  "No: la vía oral no es apropiada en sepsis.",
+  "No: el intervalo es insuficiente.",
+  "Correcta: mejora la exposición al fármaco."
+ ]
+},
+{
+ "id": "mi-c1258",
+ "tipo": "conducta",
+ "topic": "Sepsis · cuándo suspender el antibiótico",
+ "difficulty": "dificil",
+ "src": "ssc26",
+ "vignette": "Paciente con sepsis, <span class='hy'>foco controlado</span> y duración óptima del antibiótico poco clara. ¿Qué apoya la decisión de suspender?",
+ "options": [
+  "Leucograma normal aislado",
+  "Solo la desaparición de la fiebre",
+  "Procalcitonina junto con la evaluación clínica",
+  "Completar un ciclo fijo de 14 días en total"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se sugiere usar procalcitonina y evaluación clínica para decidir la suspensión, por encima de la clínica sola.",
+ "pearl": "La procalcitonina ayuda a suspender, no a decidir el inicio.",
+ "trap": "Fijar una duración larga igual para todos.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 40",
+   "texto": "using procalcitonin AND clinical evaluation to decide when to discontinue antimicrobial therapy over clinical evaluation alone."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el leucograma es inespecífico.",
+  "No: la fiebre sola no basta.",
+  "Correcta: combina biomarcador y clínica.",
+  "No: alarga sin beneficio."
+ ]
+},
+{
+ "id": "mi-c1259",
+ "tipo": "conducta",
+ "topic": "Sepsis · procalcitonina para iniciar",
+ "difficulty": "dificil",
+ "src": "ssc26",
+ "vignette": "Urgencias: paciente con <span class='hy'>sepsis probable</span>. El residente quiere esperar la procalcitonina para decidir si inicia antibiótico. ¿Qué se sugiere?",
+ "options": [
+  "Pedir procalcitonina y proteína C antes",
+  "Iniciar solo si la procalcitonina sube",
+  "Diferir hasta repetirla a las seis horas",
+  "Decidir con la evaluación clínica sola"
+ ],
+ "correct": 3,
+ "whyCorrect": "Para decidir el inicio se sugiere la evaluación clínica sola sobre la procalcitonina más la clínica.",
+ "pearl": "Su utilidad está en acortar la duración.",
+ "trap": "Condicionar el antibiótico a un biomarcador.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 22",
+   "texto": "using clinical evaluation alone over procalcitonin plus clinical evaluation to decide whether to start antimicrobial therapy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: añade demora sin beneficio.",
+  "No: un valor bajo no descarta sepsis.",
+  "No: retrasa el antibiótico.",
+  "Correcta: no retrasa el tratamiento."
+ ]
+},
+{
+ "id": "mi-c1260",
+ "tipo": "conducta",
+ "topic": "Sepsis · baja probabilidad de infección",
+ "difficulty": "residencia",
+ "src": "ssc26",
+ "vignette": "Mujer febril, hemodinámicamente estable y <span class='hy'>sin choque</span>, en quien la infección parece poco probable tras la valoración. ¿Qué conducta se sugiere?",
+ "options": [
+  "Carbapenémico empírico y cultivos",
+  "Antibiótico de amplio espectro en una hora",
+  "Diferir el antibiótico y vigilar de cerca",
+  "Dar alta sin control programado"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con baja probabilidad de infección y sin choque se sugiere diferir el antimicrobiano y seguir monitorizando.",
+ "pearl": "Si aparece mayor probabilidad o choque, la conducta cambia.",
+ "trap": "Tratar toda fiebre como sepsis.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 20",
+   "texto": "deferring antimicrobial therapy while continuing to closely monitor the patient."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: expone a espectro excesivo.",
+  "No: es la conducta del choque o sepsis probable.",
+  "Correcta: evita antibióticos innecesarios.",
+  "No: se requiere vigilancia."
+ ]
+},
+{
+ "id": "mi-c1261",
+ "tipo": "conducta",
+ "topic": "Sepsis · cobertura de anaerobios",
+ "difficulty": "dificil",
+ "src": "ssc26",
+ "vignette": "Hombre con sepsis de origen urinario, <span class='hy'>sin factores de riesgo</span> para anaerobios ni para multirresistentes. ¿Qué esquema empírico prefieres?",
+ "options": [
+  "Carbapenémico de rutina",
+  "Con metronidazol añadido",
+  "Piperacilina-tazobactam de rutina",
+  "Sin cobertura anaerobia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin factores de riesgo para anaerobios se sugiere un esquema sin cobertura anaerobia.",
+ "pearl": "Si hay que cubrir multirresistentes, sus agentes pueden tener actividad anaerobia y son apropiados.",
+ "trap": "Cubrir anaerobios «por si acaso».",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 28",
+   "texto": "using an empiric antibiotic regimen without anaerobic coverage."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para riesgo de resistencia.",
+  "No: añade un fármaco sin indicación.",
+  "No: amplía el espectro sin motivo.",
+  "Correcta: evita daño a la microbiota."
+ ]
+},
+{
+ "id": "mi-c1262",
+ "tipo": "conducta",
+ "topic": "Sepsis · umbral de transfusión",
+ "difficulty": "residencia",
+ "src": "ssc26",
+ "vignette": "Paciente con choque séptico ya estabilizado, sin sangrado ni isquemia miocárdica, con <span class='hy'>hemoglobina 8,2 g/dL</span>. ¿Qué haces?",
+ "options": [
+  "Transfundir dos unidades de glóbulos rojos",
+  "No transfundir por ahora y vigilar",
+  "Transfundir hasta superar 10 g/dL",
+  "Iniciar eritropoyetina a dosis altas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda una estrategia restrictiva de transfusión por encima de la liberal.",
+ "pearl": "El contexto, como isquemia o sangrado, puede cambiar el umbral.",
+ "trap": "Perseguir una hemoglobina normal.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 90",
+   "texto": "using a restrictive transfusion strategy over a liberal transfusion strategy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una estrategia liberal.",
+  "Correcta: se ajusta a la estrategia restrictiva.",
+  "No: es una meta liberal sin beneficio.",
+  "No: no tiene indicación aquí."
+ ]
+},
+{
+ "id": "mi-c1263",
+ "tipo": "conducta",
+ "topic": "Sepsis · betabloqueador en choque séptico",
+ "difficulty": "dificil",
+ "src": "ssc26",
+ "vignette": "Hombre en choque séptico con norepinefrina y <span class='hy'>taquicardia sinusal de 128</span> lpm. Proponen esmolol para tratar el choque. ¿Qué opinas?",
+ "options": [
+  "Iniciar esmolol hasta una frecuencia de 90",
+  "No usar betabloqueador como tratamiento",
+  "Preferir landiolol en infusión",
+  "Usar metoprolol oral en dosis baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere no usar betabloqueadores como tratamiento del choque séptico; la evidencia se refiere a esmolol y landiolol intravenosos.",
+ "pearl": "La taquicardia suele ser compensadora.",
+ "trap": "Tratar el número de la frecuencia.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 64",
+   "texto": "against” using beta-blockers as a treatment for septic shock."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede reducir el gasto cardíaco.",
+  "Correcta: no se recomienda.",
+  "No: está incluido en la sugerencia en contra.",
+  "No: la vía oral no cambia el problema."
+ ]
+},
+{
+ "id": "mi-c1264",
+ "tipo": "conducta",
+ "topic": "Sepsis · antipiréticos",
+ "difficulty": "residencia",
+ "src": "ssc26",
+ "vignette": "Paciente con sepsis y <span class='hy'>38,6 °C</span>, sin dolor ni malestar y sin otra indicación. ¿Se deben usar antipiréticos para mejorar el pronóstico?",
+ "options": [
+  "Sí, hasta mantener menos de 37 °C",
+  "No con ese objetivo",
+  "Sí, con enfriamiento de superficie",
+  "Sí, combinando fármaco y medios físicos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere no usar antipiréticos, farmacológicos ni físicos, con el fin de mejorar desenlaces; no aplica para dolor, síntomas u otras indicaciones.",
+ "pearl": "Tratar el síntoma sigue siendo válido.",
+ "trap": "Creer que bajar la fiebre mejora la supervivencia.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 80",
+   "texto": "the use of antipyretic therapy, either pharmacologic or surface cooling, for the purpose of improving clinical outcomes."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no ha mostrado beneficio.",
+  "Correcta: se reserva para síntomas.",
+  "No: también se desaconseja con ese fin.",
+  "No: la combinación tampoco aporta."
+ ]
+},
+{
+ "id": "mi-c1265",
+ "tipo": "conducta",
+ "topic": "Sepsis · bicarbonato con lesión renal",
+ "difficulty": "dificil",
+ "src": "ssc26",
+ "vignette": "Mujer en choque séptico con <span class='hy'>pH 7,12</span> por acidemia metabólica y lesión renal aguda AKIN 2. ¿Qué se sugiere respecto al bicarbonato?",
+ "options": [
+  "Administrar bicarbonato de sodio",
+  "No usarlo bajo ninguna circunstancia",
+  "Darlo solo para reducir el vasopresor",
+  "Sustituirlo por hiperventilación"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con acidemia metabólica grave (pH ≤7,2) y lesión renal AKIN 2 o 3 se sugiere bicarbonato; en acidosis láctica sin ese contexto se desaconseja para mejorar la hemodinamia.",
+ "pearl": "La indicación depende del pH y del daño renal juntos.",
+ "trap": "Extrapolar la prohibición de la acidosis láctica a todos.",
+ "cita": [
+  {
+   "donde": "Surviving Sepsis Campaign 2026, Recomendación 96",
+   "texto": "metabolic acidemia (pH ≤7.2), and acute kidney injury (AKIN score 2 or 3), we “suggest” using sodium bicarbonate therapy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple ambos criterios.",
+  "No: en este subgrupo sí se sugiere.",
+  "No: ese no es el objetivo válido.",
+  "No: no corrige la causa."
+ ]
 }
 ],
   "fichas": [
