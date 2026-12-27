@@ -46348,6 +46348,634 @@ MP_CONTENIDO.agregar({
   "No: no causa uveítis.",
   "No: no causa inflamación ocular."
  ]
+},
+{
+ "id": "mi-c1437",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: presentación",
+ "difficulty": "residencia",
+ "src": "jama_ela26",
+ "vignette": "Hombre de 61 años con caída del pie derecho progresiva y sin dolor. Tiene <span class='hy'>atrofia y fasciculaciones junto con hiperreflexia</span> y espasticidad, sin alteración sensitiva. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Radiculopatía L5 por hernia discal",
+  "Neuropatía motora multifocal",
+  "Esclerosis lateral amiotrófica",
+  "Polineuropatía desmielinizante crónica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La enfermedad combina signos de motoneurona superior (rigidez, espasticidad) e inferior (debilidad, fasciculaciones, atrofia), con debilidad progresiva e indolora de inicio focal.",
+ "pearl": "Motoneurona superior e inferior a la vez, sin dolor: pensar en ELA.",
+ "trap": "Quedarse en la causa compresiva cuando hay signos de ambas neuronas.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, presentación",
+   "texto": "characterized by progressive painless muscle weakness that typically begins in a focal region of the body"
+  },
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, motoneuronas",
+   "texto": "dysfunction indicative of both upper motor neurons (causing muscle stiffness and spasticity) and lower motor neurons (causing weakness, fasciculations, atrophy, and flaccidity)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele doler y no produce hiperreflexia.",
+  "No: es solo de motoneurona inferior.",
+  "Correcta: reúne ambos tipos de signos.",
+  "No: es desmielinizante, con arreflexia."
+ ]
+},
+{
+ "id": "mi-c1438",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: cómo se diagnostica",
+ "difficulty": "basica",
+ "src": "jama_ela26",
+ "vignette": "Paciente con sospecha de esclerosis lateral amiotrófica por signos de motoneurona superior e inferior. ¿En qué se <span class='hy'>basa el diagnóstico</span>?",
+ "options": [
+  "En la clínica, apoyada en la electromiografía",
+  "En la resonancia cerebral con lesiones típicas",
+  "En una biopsia muscular con hallazgos propios",
+  "En un biomarcador específico del líquido cefalorraquídeo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico se basa en los hallazgos clínicos y puede apoyarse en la electromiografía; las imágenes sirven para descartar otras causas.",
+ "pearl": "ELA: diagnóstico clínico más electromiografía.",
+ "trap": "Esperar una imagen que lo confirme.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, diagnóstico",
+   "texto": "Amyotrophic lateral sclerosis is diagnosed based on clinical features, which can be supported by results of electromyography."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la base del diagnóstico.",
+  "No: la imagen sirve para excluir otras causas.",
+  "No: no es necesaria ni específica.",
+  "No: no existe uno que lo confirme."
+ ]
+},
+{
+ "id": "mi-c1439",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: ventilación no invasiva",
+ "difficulty": "dificil",
+ "src": "jama_ela26",
+ "vignette": "Mujer con esclerosis lateral amiotrófica, sin disnea ni ortopnea. En el control su <span class='hy'>capacidad vital forzada es del 45 %</span> del predicho. ¿Qué indicas?",
+ "options": [
+  "Repetir la espirometría cuando haya síntomas",
+  "Oxígeno por cánula nasal durante la noche",
+  "Traqueostomía electiva en las próximas semanas",
+  "Iniciar ventilación no invasiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ventilación no invasiva se recomienda ante hipoventilación: capacidad vital forzada menor de 80 % con síntomas, menor de 50 % aun sin síntomas, o presión inspiratoria máxima menor de 60 cm H2O.",
+ "pearl": "CVF menor de 50 %: ventilación no invasiva aunque no tenga síntomas.",
+ "trap": "Esperar a la disnea o dar solo oxígeno.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, criterios",
+   "texto": "vasive ventilation is recommended for individuals when hypoventilationdevelops,definedasforcedvitalcapacitylessthan80%withsymptoms, forced vital capacity less than 50% regardless of symptoms, or maximal inspiratory pressure less than 60 cm H2O"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: por debajo de 50 % no se esperan síntomas.",
+  "No: no corrige la hipoventilación.",
+  "No: no es el primer soporte ventilatorio.",
+  "Correcta: cumple el criterio funcional."
+ ]
+},
+{
+ "id": "mi-c1440",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: gastrostomía",
+ "difficulty": "dificil",
+ "src": "jama_ela26",
+ "vignette": "Hombre con esclerosis lateral amiotrófica y disfagia en aumento, con pérdida de peso leve. Su capacidad vital forzada es de 65 %. ¿Cuándo debe considerarse la <span class='hy'>gastrostomía</span>?",
+ "options": [
+  "Cuando presente la primera neumonía por aspiración",
+  "Ahora, antes de que se comprometa más la respiración",
+  "Cuando la capacidad vital forzada baje de 30 %",
+  "Cuando ya exista desnutrición grave documentada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La gastrostomía debe considerarse antes del compromiso respiratorio, por lo general con capacidad vital forzada mayor de 50 % y antes de desnutrición grave; así se reducen los riesgos del procedimiento.",
+ "pearl": "Gastrostomía temprana: CVF mayor de 50 % y antes de desnutrirse.",
+ "trap": "Dejarla como último recurso.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, momento",
+   "texto": "Gastrostomy tube placement should be considered before the onset of respiratory compromise, typically whileforced vital capacity remains greater than 50% and before severe"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es tarde y aumenta el riesgo.",
+  "Correcta: es la ventana segura.",
+  "No: con esa función el procedimiento es riesgoso.",
+  "No: se busca evitar llegar a ese punto."
+ ]
+},
+{
+ "id": "mi-c1441",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: afecto seudobulbar",
+ "difficulty": "residencia",
+ "src": "jama_ela26",
+ "vignette": "Paciente con esclerosis lateral amiotrófica que presenta <span class='hy'>accesos de llanto y risa incontrolables</span>, no acordes con lo que siente. ¿Qué tratamiento se recomienda?",
+ "options": [
+  "Dextrometorfano con quinidina",
+  "Lorazepam en la noche",
+  "Haloperidol en dosis bajas",
+  "Levetiracetam dos veces al día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para el afecto seudobulbar se recomienda la combinación de dextrometorfano y quinidina.",
+ "pearl": "Risa y llanto involuntarios: dextrometorfano con quinidina.",
+ "trap": "Tratarlo como depresión o como crisis.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, tratamiento",
+   "texto": "For patients with pseudobulbar affect, a combination of dextromethorphan and quinidine is recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la combinación recomendada.",
+  "No: seda y puede deprimir la respiración.",
+  "No: no trata este síntoma.",
+  "No: no son crisis epilépticas."
+ ]
+},
+{
+ "id": "mi-c1442",
+ "tipo": "datos",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: terapia génica",
+ "difficulty": "avanzada",
+ "src": "jama_ela26",
+ "vignette": "Mujer de 45 años con esclerosis lateral amiotrófica familiar. El estudio genético identifica una <span class='hy'>variante patogénica en SOD1</span>. ¿Qué tratamiento dirigido está aprobado?",
+ "options": [
+  "Nusinersén intratecal",
+  "Eteplirsén intravenoso",
+  "Tofersén intratecal",
+  "Inotersén subcutáneo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tofersén es una terapia génica de administración intratecal aprobada para quienes tienen variantes en SOD1.",
+ "pearl": "SOD1: tofersén intratecal.",
+ "trap": "Confundir los oligonucleótidos de otras enfermedades.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, tofersén",
+   "texto": "tofersen is an intrathecally administered gene therapy for patients with SOD1 gene variants."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es para atrofia muscular espinal.",
+  "No: es para distrofia de Duchenne.",
+  "Correcta: está dirigido a SOD1.",
+  "No: es para amiloidosis hereditaria."
+ ]
+},
+{
+ "id": "mi-c1443",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Angiopatía amiloide cerebral: criterios por imagen",
+ "difficulty": "residencia",
+ "src": "nejm_caa26",
+ "vignette": "Hombre de 74 años con deterioro cognitivo. La resonancia muestra <span class='hy'>varias microhemorragias lobares y siderosis superficial cortical</span>, sin lesiones en ganglios basales, tálamo ni tallo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Microangiopatía hipertensiva profunda",
+  "Vasculitis primaria del sistema nervioso",
+  "Metástasis cerebrales con sangrado",
+  "Angiopatía amiloide cerebral"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al menos dos lesiones hemorrágicas lobares, sin sangrado profundo ni otra causa, cumplen los criterios de Boston para angiopatía amiloide cerebral probable.",
+ "pearl": "Sangrados lobares múltiples sin lesiones profundas: angiopatía amiloide.",
+ "trap": "Atribuir toda microhemorragia a la hipertensión.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, criterios de Boston",
+   "texto": "of at least two lobar hemorrhagic lesions (intracerebral hemorrhage, microbleeds, or foci of cortical superficial siderosis) without hemor"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: compromete ganglios basales y tálamo.",
+  "No: no da este patrón característico.",
+  "No: habría masas con realce y edema.",
+  "Correcta: cumple el patrón lobar."
+ ]
+},
+{
+ "id": "mi-c1444",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Angiopatía amiloide cerebral: episodios focales transitorios",
+ "difficulty": "dificil",
+ "src": "nejm_caa26",
+ "vignette": "Mujer de 78 años con episodios repetidos de <span class='hy'>parestesias que avanzan de la mano a la cara en minutos</span>, estereotipados. La imagen muestra sangre en un surco de la convexidad contraria. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Ataques isquémicos transitorios cardioembólicos",
+  "Migraña con aura de inicio tardío",
+  "Episodios focales por angiopatía amiloide",
+  "Crisis de ausencia del adulto mayor"
+ ],
+ "correct": 2,
+ "whyCorrect": "La angiopatía amiloide produce episodios focales breves cuyos síntomas se propagan por partes contiguas del cuerpo durante minutos, a diferencia del ataque isquémico transitorio, y suelen asociarse a sangre cortical reciente.",
+ "pearl": "Síntomas que se propagan y sangre cortical: no es un AIT corriente.",
+ "trap": "Antiagregar como si fuera un AIT.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, propagación",
+   "texto": "the symptoms in these spells often spread along contiguous body parts over the course of minutes."
+  },
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, imagen",
+   "texto": "frequently discloses recent convexity subarachnoid hemorrhage or cortical superficial siderosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el déficit isquémico no suele propagarse así.",
+  "No: la sangre cortical obliga a otra explicación.",
+  "Correcta: reúne propagación y sangrado.",
+  "No: no cursan con parestesias que avanzan."
+ ]
+},
+{
+ "id": "mi-c1445",
+ "tipo": "conducta",
+ "topic": "Neurología · Angiopatía amiloide cerebral: presión arterial",
+ "difficulty": "residencia",
+ "src": "nejm_caa26",
+ "vignette": "Paciente de 72 años que se recupera de una hemorragia lobar atribuida a angiopatía amiloide. Su presión es de 142/88 mm Hg. ¿Qué <span class='hy'>meta de presión</span> fijas para prevenir otro sangrado?",
+ "options": [
+  "Menor de 160/100 mm Hg",
+  "Menor de 150/90 mm Hg",
+  "Menor de 140/90 mm Hg",
+  "Menor de 130/80 mm Hg"
+ ],
+ "correct": 3,
+ "whyCorrect": "Para la prevención secundaria de la hemorragia intracerebral se recomienda una meta menor de 130/80 mm Hg, con datos que sugieren beneficio también en la angiopatía amiloide.",
+ "pearl": "Tras hemorragia cerebral: menos de 130/80.",
+ "trap": "Tolerar cifras limítrofes por la edad.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, meta",
+   "texto": "Blood pressure control (target pressure, <130/80mm Hg) is recommended for secondary prevention of intracerebral hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja un riesgo alto de recurrencia.",
+  "No: sigue por encima de la meta.",
+  "No: no alcanza la meta de prevención.",
+  "Correcta: es la meta recomendada."
+ ]
+},
+{
+ "id": "mi-c1446",
+ "tipo": "conducta",
+ "topic": "Neurología · Angiopatía amiloide cerebral: forma inflamatoria",
+ "difficulty": "avanzada",
+ "src": "nejm_caa26",
+ "vignette": "Hombre de 70 años con cefalea, crisis y cambios de personalidad en semanas. La resonancia muestra <span class='hy'>hiperintensidades yuxtacorticales asimétricas y microhemorragias lobares</span>. ¿Qué tratamiento tiene respaldo observacional?",
+ "options": [
+  "Anticoagulación plena con heparina",
+  "Glucocorticoides a dosis altas",
+  "Aciclovir intravenoso empírico",
+  "Anticuerpo antiamiloide mensual"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es compatible con inflamación asociada a angiopatía amiloide; los estudios observacionales sugieren mejoría clínica y por imagen con inmunosupresión como glucocorticoides a dosis altas.",
+ "pearl": "Angiopatía amiloide inflamatoria: responde a corticoides.",
+ "trap": "No reconocer una forma tratable.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, tratamiento",
+   "texto": "a course of immunosuppressive therapy such as high-dose glucocorticoids can result in clinical and imaging improvement"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de sangrado.",
+  "Correcta: es la opción con respaldo.",
+  "No: el patrón hemorrágico orienta a otra causa.",
+  "No: puede desencadenar inflamación y sangrado."
+ ]
+},
+{
+ "id": "mi-c1447",
+ "tipo": "datos",
+ "topic": "Neurología · Angiopatía amiloide cerebral: inmunoterapia para alzhéimer",
+ "difficulty": "avanzada",
+ "src": "nejm_caa26",
+ "vignette": "Paciente con enfermedad de Alzheimer temprana candidata a inmunoterapia antiamiloide. La resonancia muestra microhemorragias. ¿Hasta <span class='hy'>cuántas microhemorragias</span> admiten las recomendaciones vigentes usarla, tras discutir riesgos?",
+ "options": [
+  "Ninguna",
+  "Hasta cuatro",
+  "Hasta diez",
+  "Hasta veinte"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las recomendaciones apoyan la inmunoterapia anti-β-amiloide en pacientes con Alzheimer que tengan hasta cuatro microhemorragias, después de discutir riesgos y beneficios.",
+ "pearl": "Inmunoterapia: hasta cuatro microhemorragias.",
+ "trap": "Excluir por una sola o aceptar muchas.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, límite",
+   "texto": "support the use of anti-Aβ immunotherapy in patients with Alzheimer’s disease who have had up to four microbleeds"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: unas pocas no la excluyen.",
+  "Correcta: es el límite descrito.",
+  "No: supera lo admitido.",
+  "No: supera ampliamente lo admitido."
+ ]
+},
+{
+ "id": "mi-c1448",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitemia esencial: umbral de plaquetas",
+ "difficulty": "basica",
+ "src": "jama_te25",
+ "vignette": "Mujer de 52 años con trombocitosis en varios controles. Se piensa en trombocitemia esencial. ¿A partir de qué <span class='hy'>recuento persistente de plaquetas</span> se define el hallazgo?",
+ "options": [
+  "300 × 10⁹/L o más",
+  "450 × 10⁹/L o más",
+  "600 × 10⁹/L o más",
+  "1000 × 10⁹/L o más"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los pacientes con trombocitemia esencial tienen un recuento persistente de plaquetas de 450 × 10⁹/L o mayor.",
+ "pearl": "Trombocitemia: plaquetas persistentes desde 450 000.",
+ "trap": "Usar el umbral antiguo de 600 000.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, umbral",
+   "texto": "persistent platelet count of 450 × 109/L or greater."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está dentro de lo normal.",
+  "Correcta: es el umbral descrito.",
+  "No: es un corte antiguo, ya no vigente.",
+  "No: marca trombocitosis extrema."
+ ]
+},
+{
+ "id": "mi-c1449",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitemia esencial: alteración genética",
+ "difficulty": "residencia",
+ "src": "jama_te25",
+ "vignette": "Hombre de 60 años con plaquetas persistentemente altas sin causa reactiva. ¿Cuál es la <span class='hy'>variante genética más frecuente</span> en la trombocitemia esencial?",
+ "options": [
+  "CALR",
+  "MPL",
+  "JAK2",
+  "BCR-ABL1"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca del 90 % tiene variantes que activan la vía JAK-STAT: JAK2 en 64 %, calreticulina en 23 % y MPL en 4 %.",
+ "pearl": "JAK2 primero, luego calreticulina y MPL.",
+ "trap": "Confundirla con la leucemia mieloide crónica.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, frecuencias",
+   "texto": "Janus kinase 2 (JAK2, 64%), calreticulin (CALR, 23%), and myeloproliferative leukemia virus oncogene (MPL, 4%)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la segunda en frecuencia.",
+  "No: es mucho menos frecuente.",
+  "Correcta: es la más común.",
+  "No: define la leucemia mieloide crónica."
+ ]
+},
+{
+ "id": "mi-c1450",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Trombocitemia esencial: riesgo de trombosis",
+ "difficulty": "dificil",
+ "src": "jama_te25",
+ "vignette": "Cuatro pacientes con trombocitemia esencial, sin factores de riesgo cardiovascular ni trombosis previa. ¿Cuál tiene <span class='hy'>mayor riesgo de trombosis</span>?",
+ "options": [
+  "Mujer de 35 años con mutación de calreticulina",
+  "Hombre de 45 años con plaquetas de 900 × 10⁹/L",
+  "Mujer de 50 años con mutación de MPL y cefalea",
+  "Hombre de 66 años con mutación de JAK2"
+ ],
+ "correct": 3,
+ "whyCorrect": "El riesgo de trombosis aumenta con trombosis previa, edad mayor de 60 años, variante de JAK2 y factores de riesgo cardiovascular.",
+ "pearl": "Riesgo: trombosis previa, más de 60, JAK2 y riesgo cardiovascular.",
+ "trap": "Guiarse por la cifra de plaquetas.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, factores",
+   "texto": "Thrombosis risk is increased among those with a history of thrombosis, age older than 60 years, a JAK2 gene variant, and cardiovascular risk factors"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es joven y sin JAK2.",
+  "No: la cifra de plaquetas no figura entre los factores.",
+  "No: no reúne los factores descritos.",
+  "Correcta: suma edad y JAK2."
+ ]
+},
+{
+ "id": "mi-c1451",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitemia esencial: antiagregación",
+ "difficulty": "residencia",
+ "src": "jama_te25",
+ "vignette": "Hombre de 48 años con trombocitemia esencial sin trombosis previa ni sangrado. ¿Qué medida se sugiere en la mayoría para <span class='hy'>reducir el riesgo de trombosis</span>?",
+ "options": [
+  "Aspirina en dosis baja",
+  "Warfarina con meta de INR 2 a 3",
+  "Clopidogrel más aspirina",
+  "Interrupción de plaquetas por aféresis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere aspirina de 81 a 100 mg al día para la mayoría de los pacientes.",
+ "pearl": "Aspirina baja para casi todos.",
+ "trap": "Anticoagular sin trombosis.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, aspirina",
+   "texto": "Use of aspirin (81-100 mg/d) is suggested for most patients with essential thrombocythemia to lower thrombosis risk."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo sugerido.",
+  "No: no hay trombosis que anticoagular.",
+  "No: aumenta el sangrado sin indicación.",
+  "No: se reserva para situaciones agudas."
+ ]
+},
+{
+ "id": "mi-c1452",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitemia esencial: citorreducción",
+ "difficulty": "dificil",
+ "src": "jama_te25",
+ "vignette": "Paciente de 67 años, ya anticoagulada por una trombosis venosa, cuya trombocitemia mantiene <span class='hy'>riesgo alto de nuevos eventos</span>. ¿Qué fármaco añades?",
+ "options": [
+  "Corticoide sistémico en dosis alta",
+  "Esplenectomía programada",
+  "Hidroxiurea como citorreductor",
+  "Imatinib a dosis estándar"
+ ],
+ "correct": 2,
+ "whyCorrect": "En pacientes de alto riesgo, la citorreducción con hidroxiurea redujo los eventos trombóticos arteriales o venosos (3,6 % frente a 24 %).",
+ "pearl": "Alto riesgo: aspirina o anticoagulante más hidroxiurea.",
+ "trap": "Quedarse solo con antiagregación.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, hidroxiurea",
+   "texto": "cytoreduction with hydroxyurea significantly lowered the risk of arterial or venous thrombotic events compared with no cytoreductive therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no reduce la trombosis aquí.",
+  "No: empeora la trombocitosis.",
+  "Correcta: es el citorreductor con evidencia.",
+  "No: no actúa sobre estas variantes."
+ ]
+},
+{
+ "id": "mi-c1453",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Amiloidosis por transtirretina: sospecha",
+ "difficulty": "dificil",
+ "src": "jama_attr24",
+ "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, <span class='hy'>bloqueo de la conducción y fibrilación auricular</span>. No tiene hipertensión de larga data que lo explique. ¿Qué causa debes considerar?",
+ "options": [
+  "Miocardiopatía hipertrófica sarcomérica",
+  "Amiloidosis por transtirretina",
+  "Cardiopatía por depósito de hierro",
+  "Miocarditis linfocitaria crónica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La proteína mal plegada deposita fibrillas en el corazón y puede causar insuficiencia cardíaca, bloqueo de la conducción o arritmias como la fibrilación auricular; la forma de gen normal aparece con la edad y se presenta sobre todo como miocardiopatía.",
+ "pearl": "Anciano con corazón grueso, bloqueo y fibrilación: pensar en amiloide.",
+ "trap": "Atribuir todo a hipertrofia por presión.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, depósito",
+   "texto": "it can form amyloid fibrils that deposit in the heart causing heart failure, heart conduction block, or arrhythmia such as atrial fibrillation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele manifestarse antes y sin este conjunto.",
+  "Correcta: reúne edad, engrosamiento y conducción.",
+  "No: no es el perfil habitual a esta edad.",
+  "No: no explica el engrosamiento."
+ ]
+},
+{
+ "id": "mi-c1454",
+ "tipo": "conducta",
+ "topic": "Cardiología · Amiloidosis por transtirretina: cómo se diagnostica",
+ "difficulty": "avanzada",
+ "src": "jama_attr24",
+ "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué combinación permite <span class='hy'>diagnosticarla sin biopsia</span>?",
+ "options": [
+  "Excluir cadenas ligeras y hacer gammagrafía cardíaca",
+  "Medir troponina y péptido natriurético seriados",
+  "Ecocardiograma de estrés y coronariografía",
+  "Electrocardiograma y monitoreo Holter de 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se excluye la amiloidosis de cadenas ligeras con cadenas ligeras libres en suero e inmunofijación, y se combina con gammagrafía cardíaca que muestre captación compatible.",
+ "pearl": "Primero descartar cadenas ligeras, luego gammagrafía.",
+ "trap": "Pedir la gammagrafía sin excluir la forma AL.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diagnóstico",
+   "texto": "serum free light chain assay and immunofixation electrophoresis to exclude light chain amyloidosis combined with cardiac nuclear scintigraphy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la ruta descrita.",
+  "No: no distinguen la causa.",
+  "No: estudian isquemia.",
+  "No: detectan arritmias, no el depósito."
+ ]
+},
+{
+ "id": "mi-c1455",
+ "tipo": "conducta",
+ "topic": "Cardiología · Amiloidosis por transtirretina: alivio de la congestión",
+ "difficulty": "residencia",
+ "src": "jama_attr24",
+ "vignette": "Mujer de 80 años con insuficiencia cardíaca por amiloidosis de transtirretina y <span class='hy'>sobrecarga de volumen</span>. ¿Cuál es el pilar para aliviar los síntomas?",
+ "options": [
+  "Digoxina en dosis plenas",
+  "Verapamilo de liberación prolongada",
+  "Diuréticos de asa",
+  "Sacubitrilo-valsartán en dosis máxima"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los diuréticos de asa, como furosemida, torsemida o bumetanida, son el tratamiento principal de la sobrecarga y de los síntomas.",
+ "pearl": "Congestión en amiloide: diurético de asa.",
+ "trap": "Aplicar el esquema de falla con fracción reducida sin cautela.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diuréticos",
+   "texto": "Loop diuretics, such as furosemide, torsemide, and bumetanide, are the primary treatment for fluid overload"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no alivia la congestión y puede ser tóxica.",
+  "No: puede empeorar el cuadro.",
+  "Correcta: es la base del alivio.",
+  "No: suele tolerarse mal por hipotensión."
+ ]
+},
+{
+ "id": "mi-c1456",
+ "tipo": "datos",
+ "topic": "Cardiología · Amiloidosis por transtirretina: efecto del estabilizador",
+ "difficulty": "dificil",
+ "src": "jama_attr24",
+ "vignette": "Paciente recién diagnosticado pregunta por el <span class='hy'>tafamidis</span>. ¿Qué mostró frente a placebo en la miocardiopatía por transtirretina?",
+ "options": [
+  "Alivió la disnea sin cambiar la supervivencia",
+  "Revirtió el depósito de amiloide ya formado",
+  "Redujo las arritmias pero no las hospitalizaciones",
+  "Redujo la mortalidad y las hospitalizaciones"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tafamidis, estabilizador de la proteína, redujo la mortalidad de 42,9 % a 29,5 % y las hospitalizaciones, con mayor efecto cuando se inicia temprano.",
+ "pearl": "Tafamidis: menos muerte y hospitalización; mejor temprano.",
+ "trap": "Esperar que revierta el daño.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, resultado",
+   "texto": "reduced mortality from 42.9% to 29.5%, reduced hospitalizations from 0.7/year to 0.48/year, and was most effective when administered early"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sí mejoró la supervivencia.",
+  "No: estabiliza la proteína, no disuelve depósitos.",
+  "No: las hospitalizaciones bajaron.",
+  "Correcta: es lo que mostró."
+ ]
 }
 ],
   "fichas": [
