@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"es_cpp26", t:"Central precocious puberty: an Endocrine Society clinical practice guideline (Latronico AC, Roberts SA, et al.)", r:"J Clin Endocrinol Metab 2026;111:2101-2144 · doi:10.1210/clinem/dgag168", y:2026, k:"guideline"},
   {id:"sip_dm25", t:"Dermatomyositis: focus on cutaneous features, etiopathogenetic mechanisms and their implications for treatment (Ali H, Werth VP, et al.)", r:"Semin Immunopathol 2025;47:32 · doi:10.1007/s00281-025-01054-9", y:2025, k:"review"},
   {id:"dggg_hombro25", t:"Shoulder Dystocia. Guideline of the DGGG, OEGGG and SGGG (S2k, AWMF 015/098, 10/2024)", r:"Geburtshilfe Frauenheilkd 2025 · doi:10.1055/a-2490-2756", y:2025, k:"guideline"},
   {id:"afp_mast24", t:"Mastitis: Rapid Evidence Review (Morcomb EF, Dargel CM, Anderson SA)", r:"Am Fam Physician 2024;110(2):174-182", y:2024, k:"review"},

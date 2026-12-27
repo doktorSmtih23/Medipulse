@@ -14550,6 +14550,285 @@ MP_CONTENIDO.agregar({
   "No: deja fuera a los escolares menores.",
   "No: no es la población objetivo escolar."
  ]
+},
+{
+ "id": "ped-c447",
+ "tipo": "datos",
+ "topic": "Endocrinología · Pubertad precoz: límites de edad",
+ "difficulty": "basica",
+ "src": "es_cpp26",
+ "vignette": "Consultan por aparición de caracteres sexuales secundarios. Según la definición tradicional de pubertad precoz central, <span class='hy'>¿antes de qué edades</span> en niñas y niños se considera precoz?",
+ "options": [
+  "7 años en niñas y 8 en niños",
+  "8 años en niñas y 9 en niños",
+  "9 años en niñas y 10 en niños",
+  "10 años en niñas y 11 en niños"
+ ],
+ "correct": 1,
+ "whyCorrect": "La pubertad precoz central se define tradicionalmente como el desarrollo de caracteres sexuales secundarios antes de los 8 años en niñas y de los 9 en niños.",
+ "pearl": "Precoz: antes de 8 (niñas) y 9 (niños).",
+ "trap": "Usar el mismo corte para ambos sexos.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: definición",
+   "texto": "before age 8 years in girls and age 9 years in boys"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son cortes un año por debajo.",
+  "Correcta: es la definición tradicional.",
+  "No: son cortes un año por encima.",
+  "No: son edades de pubertad normal."
+ ]
+},
+{
+ "id": "ped-c448",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: telarquia entre los 7 y los 8 años",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Niña de <span class='hy'>7 años y 6 meses</span> con botón mamario (Tanner B2), sin síntomas neurológicos y con velocidad de crecimiento normal. ¿Cuál es la conducta?",
+ "options": [
+  "Iniciar tratamiento con agonista de GnRH mensual",
+  "Pedir prueba de estimulación con GnRH",
+  "Solicitar resonancia cerebral contrastada",
+  "Observar con examen físico cada 4 a 6 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre los 7 y los 8 años con telarquia B2 se sugiere espera vigilante antes de pedir laboratorio o imágenes.",
+ "pearl": "7 a 8 años con B2: vigilar.",
+ "trap": "Estudiar de inmediato toda telarquia antes de los 8 años.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 1",
+   "texto": "In girls who present with thelarche (Tanner B2) between ages 7.0 and 8.0 years, we suggest watchful waiting via periodic physical examinations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay diagnóstico que tratar.",
+  "No: es prematuro sin datos de progresión.",
+  "No: no hay indicación de neuroimagen.",
+  "Correcta: es lo sugerido en este grupo."
+ ]
+},
+{
+ "id": "ped-c449",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: cuándo no basta observar",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña de 7 años y 3 meses con telarquia; en el último año la <span class='hy'>velocidad de crecimiento fue de 9 cm</span>. ¿Qué haces?",
+ "options": [
+  "Iniciar agonista de GnRH sin estudios",
+  "Observar otros seis meses",
+  "Tranquilizar y dar de alta",
+  "Evaluar con LH basal y edad ósea"
+ ],
+ "correct": 3,
+ "whyCorrect": "La aceleración del crecimiento, con velocidad puberal mayor de 6 cm/año, justifica evaluación inmediata con laboratorio y edad ósea.",
+ "pearl": "Crecimiento acelerado: estudiar ya.",
+ "trap": "Aplicar la espera vigilante pese a la aceleración.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "documented growth acceleration (ie, increasing height percentiles, pubertal growth velocity \\>6 cm/year)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta confirmar el diagnóstico.",
+  "No: la observación no aplica con aceleración.",
+  "No: hay un signo de progresión.",
+  "Correcta: la aceleración obliga a estudiar."
+ ]
+},
+{
+ "id": "ped-c450",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: hallazgos neurológicos",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Escolar de sexo femenino, 92 meses de edad, desarrollo mamario incipiente. La madre cuenta <span class='hy'>cefaleas matutinas y que tropieza con objetos a los lados</span>. ¿Qué decides?",
+ "options": [
+  "Pedir solo edad ósea en forma ambulatoria",
+  "Observar con examen físico cada seis meses",
+  "Medir la talla y volver en un año",
+  "Remitir a endocrinología pediátrica sin demora"
+ ],
+ "correct": 3,
+ "whyCorrect": "La espera vigilante no aplica a niñas con hallazgos del sistema nervioso central; deben evaluarse con prontitud por endocrinología pediátrica.",
+ "pearl": "Cefalea o campo visual alterado: evaluación inmediata.",
+ "trap": "Aplicar la observación por tener 7 a 8 años.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "does not apply to girls with early thelarche who also exhibit CNS findings"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente ante estos síntomas.",
+  "No: la observación está excluida aquí.",
+  "No: retrasa el diagnóstico de una lesión.",
+  "Correcta: hay signos de alarma neurológica."
+ ]
+},
+{
+ "id": "ped-c451",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Pubertad precoz: primera prueba de laboratorio",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Niña de 6 años y medio con pubertad que progresa. ¿Cuál es la <span class='hy'>prueba inicial</span> para saber si es de origen central?",
+ "options": [
+  "Estradiol sérico aislado",
+  "Estimulación con GnRH de entrada",
+  "FSH basal aislada",
+  "LH basal con ensayo ultrasensible"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se sugiere empezar con LH basal ultrasensible; la prueba de estimulación queda para cuando la LH basal es baja y la sospecha persiste.",
+ "pearl": "Primero LH basal ultrasensible.",
+ "trap": "Hacer prueba de estimulación a todas de entrada.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 3",
+   "texto": "we suggest an initial evaluation with a basal luteinizing hor- mone concentration by ultrasensitive assay"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define el origen central.",
+  "No: se reserva para LH basal baja.",
+  "No: discrimina peor que la LH.",
+  "Correcta: es el primer paso sugerido."
+ ]
+},
+{
+ "id": "ped-c452",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: LH basal baja con clínica evidente",
+ "difficulty": "dificil",
+ "src": "es_cpp26",
+ "vignette": "Niña con pubertad precoz <span class='hy'>rápidamente progresiva</span> y LH basal ultrasensible baja. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la LH basal dentro de un año",
+  "Descartar el origen central y dar de alta",
+  "Resonancia de abdomen y pelvis",
+  "Prueba de estimulación con GnRH"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con LH basal baja y evidencia clínica, el paso siguiente suele ser la estimulación con GnRH, sobre todo si la sospecha es alta o se necesita diagnóstico rápido.",
+ "pearl": "LH basal baja no descarta: estimular.",
+ "trap": "Excluir pubertad central solo por una LH basal baja.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "a GnRH/GnRH agonist stimulation test would generally be the next step in diagnostic evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: demora demasiado en un cuadro rápido.",
+  "No: la LH basal baja no lo descarta.",
+  "No: no es el paso que sigue.",
+  "Correcta: confirma o descarta el origen central."
+ ]
+},
+{
+ "id": "ped-c453",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: resonancia cerebral",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña de <span class='hy'>7 años</span> con pubertad precoz central confirmada, sin cefalea, convulsiones ni alteraciones visuales. ¿Qué haces respecto a la resonancia cerebral?",
+ "options": [
+  "Cambiarla por tomografía de cráneo",
+  "Pedirla por tener ya el diagnóstico",
+  "Pedirla solo si la LH supera 5 UI/L",
+  "No pedirla de forma rutinaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "En niñas de 6 a 8 años y niños de 8 a 9 años sin hallazgos neurológicos se sugiere no hacer resonancia de rutina.",
+ "pearl": "Niña de 6 a 8 años sin síntomas: sin resonancia rutinaria.",
+ "trap": "Aplicar la regla a menores de 6 años, que sí requieren imagen.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 4",
+   "texto": "In girls ages 6.0 to 8.0 years and boys ages 8.0 to 9.0 years with central precocious puberty and without central nervous system findings, we suggest that brain MRI should not be rou- tinely performed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la tomografía no la reemplaza.",
+  "No: no se justifica en este grupo.",
+  "No: el nivel de LH no es el criterio.",
+  "Correcta: es lo sugerido en esta edad."
+ ]
+},
+{
+ "id": "ped-c454",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: presentación de acción prolongada",
+ "difficulty": "dificil",
+ "src": "es_cpp26",
+ "vignette": "Niño con pubertad precoz central que iniciará tratamiento y planea usar a largo plazo una <span class='hy'>formulación trimestral o semestral</span> de agonista de GnRH. ¿Cómo comienzas?",
+ "options": [
+  "Con hormona de crecimiento y luego agonista",
+  "Con seis meses de formulación mensual primero",
+  "Con antagonista oral y luego el agonista",
+  "Directamente con la formulación prolongada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si se usará a largo plazo una preparación de acción prolongada, se sugiere iniciarla directamente sin fase mensual previa.",
+ "pearl": "Si será prolongada, empezar prolongada.",
+ "trap": "Exigir una fase mensual antes de la prolongada.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 7",
+   "texto": "we suggest initiating therapy with the long-acting gonadotropin-releasing hormone agonist preparation rather than initiating therapy with a monthly"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la hormona de crecimiento no se añade.",
+  "No: la fase mensual previa no es necesaria.",
+  "No: no forma parte del esquema.",
+  "Correcta: es lo sugerido."
+ ]
+},
+{
+ "id": "ped-c455",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: cómo monitorizar el tratamiento",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña en tratamiento con agonista de GnRH, con <span class='hy'>regresión de la mama y velocidad de crecimiento prepuberal</span>. ¿Cómo vigilas la supresión?",
+ "options": [
+  "Resonancia hipofisaria anual",
+  "LH y estradiol antes de cada dosis",
+  "Prueba de estimulación cada seis meses",
+  "Seguimiento clínico y edad ósea anual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin datos de falla terapéutica no se recomienda la medición bioquímica rutinaria; basta el control clínico con edad ósea anual.",
+ "pearl": "Si va bien clínicamente, no hace falta LH de control.",
+ "trap": "Pedir hormonas de rutina sin sospecha de falla.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 8",
+   "texto": "we suggest against routine biochemical testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve para medir la supresión.",
+  "No: el control bioquímico rutinario no se sugiere.",
+  "No: no está indicada sin falla.",
+  "Correcta: basta la evaluación clínica."
+ ]
 }
 ],
   "fichas": [
