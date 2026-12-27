@@ -2435,6 +2435,130 @@ MP_CONTENIDO.agregar({
   "No: los ensayos no mostraron diferencia.",
   "No: no lo garantiza."
  ]
+},
+{
+ "id": "ort-c73",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Túnel del carpo: diagnóstico",
+ "difficulty": "residencia",
+ "src": "aaos_stc24",
+ "vignette": "Mujer de 45 años con <span class='hy'>parestesias nocturnas en los tres primeros dedos</span> y examen característico, sin atrofia. ¿Qué necesitas para diagnosticar?",
+ "options": [
+  "Electrodiagnóstico antes de rotular el cuadro",
+  "Ecografía del nervio mediano a todo paciente",
+  "La clínica, apoyada en una escala validada",
+  "Resonancia de muñeca y columna cervical"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un diagnóstico clínico; en la presentación típica se apoyan herramientas validadas como CTS-6, sin usar de rutina ecografía ni electrodiagnóstico, que se reservan para la duda o la posible recurrencia.",
+ "pearl": "Presentación típica: diagnóstico clínico.",
+ "trap": "Exigir electromiografía a todo paciente.",
+ "cita": [
+  {
+   "donde": "AAOS, síndrome del túnel del carpo, síntesis (resumen), clínico",
+   "texto": "without routine reliance on ultrasonography or electrodiagnostic testing, which may be reserved for diagnostic uncertainty or potentially recurrent cases."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para la duda diagnóstica.",
+  "No: no se usa de rutina.",
+  "Correcta: es lo recomendado.",
+  "No: no aporta en el cuadro típico."
+ ]
+},
+{
+ "id": "ort-c74",
+ "tipo": "datos",
+ "topic": "Ortopedia · Túnel del carpo: infiltración",
+ "difficulty": "dificil",
+ "src": "aaos_stc24",
+ "vignette": "Paciente con síntomas leves pregunta qué puede esperar de una <span class='hy'>infiltración de corticoide</span> en el carpo.",
+ "options": [
+  "Curación definitiva en la mayoría de los casos",
+  "Alivio corto sin cambiar el curso",
+  "Ningún beneficio frente al placebo a corto plazo",
+  "Alivio solo si se repite de forma mensual"
+ ],
+ "correct": 1,
+ "whyCorrect": "La infiltración con corticoide muestra beneficio a corto plazo, pero no modifica el curso de la enfermedad a largo plazo.",
+ "pearl": "Infiltrar alivia, no cura.",
+ "trap": "Prometer resolución con una inyección.",
+ "cita": [
+  {
+   "donde": "AAOS, síndrome del túnel del carpo, síntesis (resumen), infiltración",
+   "texto": "corticosteroid injection demonstrates short-term benefit but does not alter the long-term disease course."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el efecto es transitorio.",
+  "Correcta: es lo que muestra la evidencia.",
+  "No: sí alivia a corto plazo.",
+  "No: no hay tal esquema."
+ ]
+},
+{
+ "id": "ort-c75",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Túnel del carpo: intervenciones sin beneficio",
+ "difficulty": "dificil",
+ "src": "aaos_stc24",
+ "vignette": "Albañil con adormecimiento leve de la mano pide que le 'pongan algo' para aguantar <span class='hy'>las próximas semanas de obra</span>. ¿Qué medida tiene beneficio demostrado?",
+ "options": [
+  "Ultrasonido terapéutico",
+  "Antiinflamatorios orales",
+  "Plasma rico en plaquetas",
+  "Infiltración con corticoide"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ultrasonido terapéutico, los corticoides orales, los antiinflamatorios y el plasma rico en plaquetas carecen de evidencia de beneficio; la infiltración con corticoide sí da alivio corto.",
+ "pearl": "AINE, ultrasonido y plasma no sirven en el túnel del carpo.",
+ "trap": "Recetar antiinflamatorios por reflejo.",
+ "cita": [
+  {
+   "donde": "AAOS, síndrome del túnel del carpo, síntesis (resumen), sin evidencia",
+   "texto": "therapeutic ultrasound, oral corticosteroids, nonsteroidal anti-inflammatory drugs, and platelet-rich plasma injections, lack evidence of clinical benefit and thus are not recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está recomendado.",
+  "No: no están recomendados.",
+  "No: no está recomendado.",
+  "Correcta: tiene beneficio a corto plazo."
+ ]
+},
+{
+ "id": "ort-c76",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Túnel del carpo: indicación de cirugía",
+ "difficulty": "basica",
+ "src": "aaos_stc24",
+ "vignette": "Hombre de 58 años con túnel del carpo y <span class='hy'>atrofia de la eminencia tenar</span>. ¿Cuál es la mejor conducta?",
+ "options": [
+  "Liberación quirúrgica del carpo",
+  "Férula nocturna por un año",
+  "Infiltraciones repetidas",
+  "Antiinflamatorios y control"
+ ],
+ "correct": 0,
+ "whyCorrect": "La liberación del túnel carpiano, abierta o endoscópica, se indica con síntomas moderados a graves, atrofia tenar o falla del manejo conservador.",
+ "pearl": "Atrofia tenar: a cirugía.",
+ "trap": "Prolongar el manejo conservador con daño axonal.",
+ "cita": [
+  {
+   "donde": "AAOS, síndrome del túnel del carpo, síntesis (resumen), cirugía",
+   "texto": "when pursued for moderate to severe symptoms, thenar atrophy, or failure of nonoperative management, may be performed via open or endoscopic release."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la atrofia indica cirugía.",
+  "No: demora con daño ya establecido.",
+  "No: no cambian el curso.",
+  "No: carecen de beneficio."
+ ]
 }
 ],
   "fichas": [
