@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"esicm_sdra23", t:"ESICM guidelines on acute respiratory distress syndrome (Grasselli G et al.)", r:"Intensive Care Med, 2023;49(7):727-759", y:2023, k:"guideline", u:"https://doi.org/10.1007/s00134-023-07050-7"},
+  {id:"ers_hfnc22", t:"ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure (Oczkowski S et al.)", r:"Eur Respir J, 2022;59(4):2101574", y:2022, k:"guideline", u:"https://doi.org/10.1183/13993003.01574-2021"},
+  {id:"ats_nirs26", t:"Noninvasive respiratory support for adult patients with acute respiratory failure (Goel NN et al.)", r:"Am J Respir Crit Care Med, 2026;212(9):2135-2158", y:2026, k:"guideline", u:"https://doi.org/10.1093/ajrccm/aamag302"},
   {id:"jama_nph26", t:"Postherpetic Neuralgia (JAMA Insights)", r:"Vollert J, Attal N, Baron R. JAMA 2026. doi:10.1001/jama.2026.19825", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.19825"},
   {id:"jama_tdah26", t:"Attention-Deficit/Hyperactivity Disorder: A Review", r:"Faraone SV, Brikell I, Doyle AE et al. JAMA 2026. doi:10.1001/jama.2026.21381", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.21381"},
   {id:"jamaneurol_hints26", t:"When to Use the HINTS Examination in Patients With Dizziness: A Review", r:"Sars C, Lelli D, Tse D, Johns P. JAMA Neurol 2026. doi:10.1001/jamaneurol.2026.2942", y:2026, k:"review", u:"https://doi.org/10.1001/jamaneurol.2026.2942"},

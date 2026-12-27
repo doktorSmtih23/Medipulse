@@ -43704,6 +43704,332 @@ MP_CONTENIDO.agregar({
   "No: el riesgo aumenta con dolor intenso, no con dolor leve.",
   "No: no es un factor de riesgo de dolor grave."
  ]
+},
+{
+ "id": "mi-c1353",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: hipoxemia sin retención de CO2",
+ "difficulty": "basica",
+ "src": "ats_nirs26",
+ "vignette": "Hombre de 58 años con neumonía adquirida en la comunidad. Con máscara simple a 8 L/min tiene <span class='hy'>SpO2 87 % y frecuencia respiratoria de 32</span>. Está alerta, hemodinámicamente estable, sin edema pulmonar cardiogénico y con PaCO2 de 36 mmHg. ¿Qué soporte es el más adecuado?",
+ "options": [
+  "Ventilación no invasiva binivel como primera elección",
+  "Cánula nasal de alto flujo con vigilancia clínica estrecha",
+  "Máscara con reservorio y nuevos gases en seis horas",
+  "Intubación inmediata y ventilación mecánica protectora"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la falla hipoxémica aguda el alto flujo tiene recomendación fuerte, frente a condicional para la ventilación no invasiva o la CPAP, con vigilancia de la necesidad de escalar.",
+ "pearl": "Hipoxemia sin hipercapnia: alto flujo primero, y vigilar para no retrasar la intubación.",
+ "trap": "Elegir la ventilación binivel por parecer el soporte más potente.",
+ "cita": [
+  {
+   "donde": "Soporte no invasivo (ATS), falla hipoxémica",
+   "texto": "The panel made a strong recommendation for HFNC and a conditional recommendation for NIV or CPAP for adults with acute hypoxemic respiratory failure"
+  },
+  {
+   "donde": "Cánula de alto flujo (ERS), comparación con la ventilación no invasiva",
+   "texto": "HFNC over NIV in hypoxaemic ARF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: en hipoxemia pura queda por detrás del alto flujo.",
+  "Correcta: recomendación fuerte, con vigilancia para escalar a tiempo.",
+  "No: deja sin escalar a un paciente que ya fracasa con oxígeno convencional.",
+  "No: no tiene criterios de urgencia para intubar sin probar antes."
+ ]
+},
+{
+ "id": "mi-c1354",
+ "tipo": "datos",
+ "topic": "Neumología · Soporte respiratorio: qué demuestra el alto flujo",
+ "difficulty": "residencia",
+ "src": "esicm_sdra23",
+ "vignette": "Un residente propone la cánula de alto flujo en un paciente con falla respiratoria hipoxémica y afirma que <span class='hy'>reduce la mortalidad</span> frente al oxígeno convencional. ¿Qué afirmación describe mejor la evidencia?",
+ "options": [
+  "Reduce la mortalidad sin modificar la tasa de intubación",
+  "Reduce tanto la intubación como la mortalidad a 90 días",
+  "Reduce la intubación, sin efecto demostrado en mortalidad",
+  "No modifica la intubación ni la mortalidad de los pacientes"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hay recomendación fuerte a favor para reducir el riesgo de intubación, pero no se puede recomendar su uso para reducir la mortalidad.",
+ "pearl": "Alto flujo: evita intubaciones; la mortalidad no ha cambiado.",
+ "trap": "Extrapolar el beneficio sobre la intubación a la supervivencia.",
+ "cita": [
+  {
+   "donde": "SDRA (ESICM), intubación",
+   "texto": "We recommend that non-mechanically ventilated patients with AHRF not due to cardiogenic pulmonary edema or acute exacerbation of COPD receive HFNO as compared to conventional oxygen therapy to reduce the risk of intubation"
+  },
+  {
+   "donde": "SDRA (ESICM), mortalidad",
+   "texto": "We are unable to make a recommendation for or against the use of HFNO over conventional oxygen therapy to reduce mortality"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la evidencia va al contrario, el efecto está en la intubación.",
+  "No: el beneficio sobre la mortalidad no se ha demostrado.",
+  "Correcta: menos intubaciones sin cambio probado en la mortalidad.",
+  "No: sí reduce el riesgo de intubación frente al convencional."
+ ]
+},
+{
+ "id": "mi-c1355",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: hipercapnia leve con mala tolerancia a la máscara",
+ "difficulty": "dificil",
+ "src": "ats_nirs26",
+ "vignette": "Hombre de 71 años con exacerbación de EPOC, <span class='hy'>pH 7,32</span> y PaCO2 54 mmHg. No tolera la máscara de ventilación no invasiva pese a ajustes. Está alerta y en una unidad que puede vigilarlo de cerca y escalar de inmediato. ¿Cuál es la alternativa aceptable?",
+ "options": [
+  "Sedación profunda para mantener la máscara binivel",
+  "Intubación orotraqueal electiva sin probar otro soporte",
+  "Oxígeno por máscara con reservorio a flujo máximo",
+  "Cánula nasal de alto flujo con reevaluación seriada"
+ ],
+ "correct": 3,
+ "whyCorrect": "El alto flujo se acepta, de forma condicional, en hipercapnia menos grave con acidemia leve (pH mayor de 7,25), si hay vigilancia estrecha y posibilidad de pasar pronto a ventilación no invasiva.",
+ "pearl": "Alto flujo en hipercapnia: solo acidemia leve y con plan de escalada.",
+ "trap": "Dar oxígeno a flujo alto sin control a un paciente retenedor.",
+ "cita": [
+  {
+   "donde": "Soporte no invasivo (ATS), falla hipercápnica",
+   "texto": "a conditional recommendation for HFNC only in patients with less severe hypercapnia and with mild acidemia (eg, pH > 7.25), provided that close monitoring and prompt escalation to NIV are available."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sedar a un retenedor agrava la hipoventilación.",
+  "No: con acidemia leve y vigilancia hay una opción menos invasiva.",
+  "No: el exceso de oxígeno sin control empeora la retención de CO2.",
+  "Correcta: acidemia leve, vigilancia estrecha y escalada disponible."
+ ]
+},
+{
+ "id": "mi-c1356",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: preoxigenar antes de intubar",
+ "difficulty": "residencia",
+ "src": "ats_nirs26",
+ "vignette": "Mujer de 49 años con neumonía grave que requiere intubación. Con máscara de no reinhalación mantiene <span class='hy'>SpO2 89 %</span>. Está hemodinámicamente estable y sin vómito. ¿Cómo conviene preoxigenarla?",
+ "options": [
+  "Máscara de no reinhalación a 15 L/min durante tres minutos",
+  "Cánula nasal convencional a 4 L/min hasta la laringoscopia",
+  "Ventilación no invasiva o cánula de alto flujo antes de inducir",
+  "Bolsa-mascarilla con insuflaciones enérgicas y rápidas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para preoxigenar antes de la intubación y prevenir la hipoxemia periintubación hay recomendación fuerte a favor del alto flujo o la ventilación no invasiva.",
+ "pearl": "Paciente hipoxémico a intubar: preoxigenar con alto flujo o ventilación no invasiva.",
+ "trap": "Repetir la máscara con reservorio que ya no está logrando oxigenar.",
+ "cita": [
+  {
+   "donde": "Soporte no invasivo (ATS), preoxigenación",
+   "texto": "The panel made a strong recommendation for HFNC or NIV for preoxygenation prior to endotracheal intubation to prevent peri-intubation hypoxemia."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: con ella ya persiste hipoxémica antes de la inducción.",
+  "No: aporta muy poco oxígeno para un pulmón con este compromiso.",
+  "Correcta: son las dos técnicas recomendadas para evitar la desaturación.",
+  "No: las insuflaciones enérgicas favorecen distensión y aspiración."
+ ]
+},
+{
+ "id": "mi-c1357",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: extubación de bajo riesgo",
+ "difficulty": "residencia",
+ "src": "ats_nirs26",
+ "vignette": "Hombre de 34 años, sin enfermedades previas, ventilado 3 días por una neumonía que ya resolvió. Superó la prueba de respiración espontánea y se considera de <span class='hy'>bajo riesgo de fracaso de la extubación</span>. ¿Qué soporte se sugiere al extubar?",
+ "options": [
+  "Ventilación no invasiva continua durante 48 horas",
+  "Cánula nasal de alto flujo tras retirar el tubo",
+  "Máscara con reservorio a 15 L/min por protocolo",
+  "CPAP nocturna programada hasta el egreso de la unidad"
+ ],
+ "correct": 1,
+ "whyCorrect": "Después de extubar tras una enfermedad crítica se sugiere alto flujo en los pacientes de bajo riesgo para reducir la reintubación; la ventilación no invasiva se reserva para los de alto riesgo.",
+ "pearl": "Extubación: bajo riesgo, alto flujo; alto riesgo, ventilación no invasiva.",
+ "trap": "Indicar ventilación no invasiva a todo paciente recién extubado.",
+ "cita": [
+  {
+   "donde": "Soporte no invasivo (ATS), postextubación",
+   "texto": "suggesting HFNC for low-risk patients and NIV for high-risk patients to reduce the need for re-intubation following extubation after critical illness."
+  },
+  {
+   "donde": "Cánula de alto flujo (ERS), bajo riesgo",
+   "texto": "HFNC over COT in nonsurgical patients at low risk of extubation failure"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la estrategia propuesta para quien tiene alto riesgo.",
+  "Correcta: en bajo riesgo se prefiere frente al oxígeno convencional.",
+  "No: el oxígeno a flujo máximo no es la opción sugerida ni lo requiere.",
+  "No: no tiene indicación de presión positiva programada."
+ ]
+},
+{
+ "id": "mi-c1358",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: extubación de alto riesgo",
+ "difficulty": "residencia",
+ "src": "ers_hfnc22",
+ "vignette": "Mujer de 76 años con EPOC e insuficiencia cardíaca, ventilada 6 días. Superó la prueba de respiración espontánea, pero es de <span class='hy'>alto riesgo de reintubación</span>. No tiene contraindicaciones para soporte con máscara. ¿Qué se prefiere al extubarla?",
+ "options": [
+  "Cánula nasal de alto flujo como único soporte",
+  "Oxígeno convencional titulado y gases de control",
+  "Ventilación no invasiva inmediatamente después",
+  "Traqueostomía antes de intentar la extubación"
+ ],
+ "correct": 2,
+ "whyCorrect": "En alto riesgo de fracaso de la extubación se prefiere la ventilación no invasiva sobre el alto flujo, salvo contraindicaciones.",
+ "pearl": "Anciano con EPOC o falla cardíaca al extubar: ventilación no invasiva preventiva.",
+ "trap": "Escoger alto flujo por comodidad en un paciente de alto riesgo.",
+ "cita": [
+  {
+   "donde": "Cánula de alto flujo (ERS), alto riesgo",
+   "texto": "NIV over HFNC for patients at high risk of extubation failure unless there are relative or absolute contraindications to NIV"
+  },
+  {
+   "donde": "Soporte no invasivo (ATS), postextubación",
+   "texto": "NIV for high-risk patients to reduce the need for re-intubation following extubation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva si hay contraindicación para la ventilación no invasiva.",
+  "No: no previene la reintubación en un paciente de este riesgo.",
+  "Correcta: es la opción preferida en alto riesgo y sin contraindicaciones.",
+  "No: superó la prueba, no hay razón para traqueostomizar primero."
+ ]
+},
+{
+ "id": "mi-c1359",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: bloqueo neuromuscular de rutina",
+ "difficulty": "dificil",
+ "src": "esicm_sdra23",
+ "vignette": "Hombre de 45 años con SDRA moderado no asociado a COVID-19, sincrónico con el ventilador con volumen corriente de 6 ml/kg de peso predicho. Proponen <span class='hy'>infusión continua de cisatracurio para reducir la mortalidad</span>. ¿Cuál es la conducta acorde con la evidencia?",
+ "options": [
+  "Iniciar cisatracurio en infusión continua por 48 horas",
+  "Cambiar a una maniobra de reclutamiento de dos minutos",
+  "Añadir remoción extracorpórea de CO2 de bajo flujo",
+  "Mantener ventilación protectora sin bloqueo rutinario"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda en contra de la infusión rutinaria de bloqueadores neuromusculares para reducir la mortalidad en SDRA moderado a grave no asociado a COVID-19.",
+ "pearl": "SDRA: el bloqueo neuromuscular continuo no se usa de rutina para bajar mortalidad.",
+ "trap": "Seguir la práctica antigua de relajar a todo SDRA moderado o grave.",
+ "cita": [
+  {
+   "donde": "SDRA (ESICM), bloqueadores neuromusculares",
+   "texto": "We recommend against the routine use of continuous infusions of NMBA to reduce mortality in patients with moderate-to-severe ARDS not due to COVID-19."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la infusión rutinaria se desaconseja para este propósito.",
+  "No: las maniobras de reclutamiento de alta presión se desaconsejan.",
+  "No: no reduce mortalidad y se desaconseja fuera de ensayos.",
+  "Correcta: la ventilación protectora se mantiene sin relajante de rutina."
+ ]
+},
+{
+ "id": "mi-c1360",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: maniobras de reclutamiento prolongadas",
+ "difficulty": "dificil",
+ "src": "esicm_sdra23",
+ "vignette": "Mujer de 39 años con SDRA por aspiración, ventilada con protección pulmonar. Ante una SpO2 de 90 %, se plantea sostener <span class='hy'>40 cmH2O durante 90 segundos</span> para reclutar alvéolos. ¿Qué indica la evidencia sobre esa maniobra?",
+ "options": [
+  "Se recomienda en contra para reducir la mortalidad",
+  "Se recomienda aplicarla a diario durante la primera semana",
+  "Se sugiere como paso previo obligatorio antes del prono",
+  "Se sugiere repetirla tras cada desconexión del circuito"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las maniobras de reclutamiento prolongadas de alta presión (35 cmH2O o más por al menos un minuto) tienen recomendación fuerte en contra.",
+ "pearl": "Presión sostenida de 35 cmH2O o más por un minuto o más: no hacerlo en SDRA.",
+ "trap": "Asumir que abrir alvéolos a alta presión mejora el pronóstico.",
+ "cita": [
+  {
+   "donde": "SDRA (ESICM), reclutamiento",
+   "texto": "We recommend against use of prolonged high-pressure recruitment maneuvers (defined as airway pressure maintained ≥ 35 cmH_2_O for at least one minute) to reduce mortality of patients with ARDS."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: recomendación fuerte en contra, con riesgo hemodinámico.",
+  "No: no hay indicación de programarla de forma diaria.",
+  "No: el prono no exige reclutamiento previo a alta presión.",
+  "No: no se recomienda el reclutamiento prolongado en ningún momento."
+ ]
+},
+{
+ "id": "mi-c1361",
+ "tipo": "datos",
+ "topic": "Neumología · Soporte respiratorio: umbral para pronar al intubado",
+ "difficulty": "residencia",
+ "src": "esicm_sdra23",
+ "vignette": "Paciente con SDRA recién intubado. Tras un periodo de estabilización con volumen corriente bajo y ajuste de PEEP, el equipo decide si <span class='hy'>iniciar la posición prona</span>. ¿Qué PaO2/FiO2 persistente marca el umbral?",
+ "options": [
+  "Menor de 100 mmHg",
+  "Menor de 150 mmHg",
+  "Menor de 200 mmHg",
+  "Menor de 300 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda iniciar el prono de forma temprana cuando, tras estabilizar, la PaO2/FiO2 sigue por debajo de 150 mmHg, con sesiones de 16 horas o más.",
+ "pearl": "Prono en SDRA intubado: PaO2/FiO2 menor de 150 tras optimizar, 16 horas o más.",
+ "trap": "Esperar a una hipoxemia extrema o pronar apenas se cumple el criterio de SDRA.",
+ "cita": [
+  {
+   "donde": "SDRA (ESICM), posición prona",
+   "texto": "during which low tidal volume is applied and PEEP adjusted and at the end of which the PaO_2_/FiO_2_ remains < 150 mmHg; and proning should be applied for prolonged sessions (16 consecutive hours or more) to reduce mortality."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esperar ese nivel retrasa una medida que reduce la mortalidad.",
+  "Correcta: es el umbral tras estabilizar y optimizar el ventilador.",
+  "No: está por encima del umbral recomendado para pronar.",
+  "No: corresponde al límite diagnóstico de SDRA, no a la indicación de prono."
+ ]
+},
+{
+ "id": "mi-c1362",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: prono despierto en COVID-19",
+ "difficulty": "residencia",
+ "src": "esicm_sdra23",
+ "vignette": "Hombre de 62 años con neumonía por SARS-CoV-2, en cánula de alto flujo, alerta y colaborador, con SpO2 de 90 % y sin criterios de intubación. ¿Qué medida <span class='hy'>sin intubarlo</span> puede reducir la necesidad de intubación?",
+ "options": [
+  "Decúbito supino estricto con cabecera plana",
+  "Remoción extracorpórea de CO2 de forma temprana",
+  "Posición prona despierto con vigilancia estrecha y continua",
+  "Maniobras de reclutamiento con máscara a alta presión"
+ ],
+ "correct": 2,
+ "whyCorrect": "En falla hipoxémica por COVID-19 sin intubación se sugiere la posición prona despierto frente al supino para reducir la intubación, vigilando para no retrasarla.",
+ "pearl": "COVID-19 con hipoxemia y sin tubo: prono despierto, sin demorar la intubación.",
+ "trap": "Creer que la posición prona solo sirve en el paciente ventilado.",
+ "cita": [
+  {
+   "donde": "SDRA (ESICM), prono despierto",
+   "texto": "We suggest awake prone positioning as compared to supine positioning for non-intubated patients with COVID-19-related AHRF to reduce intubation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el supino es el comparador frente al que se sugiere el prono.",
+  "No: no está indicada y se desaconseja fuera de ensayos.",
+  "Correcta: reduce la intubación en esta población concreta.",
+  "No: no hay sustento para reclutar con máscara y puede lesionar."
+ ]
 }
 ],
   "fichas": [
