@@ -40943,6 +40943,692 @@ MP_CONTENIDO.agregar({
   "No: ese no es el objetivo válido.",
   "No: no corrige la causa."
  ]
+},
+{
+ "id": "mi-c1266",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: tras un síndrome coronario agudo",
+ "difficulty": "basica",
+ "src": "esc_rehab26",
+ "vignette": "Hombre de 58 años con infarto tratado con stent, asintomático al alta. Además de los fármacos, ¿qué intervención tiene <span class='hy'>recomendación de clase I</span> para bajar mortalidad cardiovascular?",
+ "options": [
+  "Caminata libre sin valoración previa",
+  "Reposo relativo durante tres meses",
+  "Prueba de esfuerzo cada mes",
+  "Programa de rehabilitación cardíaca"
+ ],
+ "correct": 3,
+ "whyCorrect": "La rehabilitación cardíaca se recomienda tras síndrome coronario agudo o en síndrome coronario crónico para reducir mortalidad cardiovascular e infarto.",
+ "pearl": "Aplica con o sin angioplastia o cirugía.",
+ "trap": "Considerar la rehabilitación un complemento opcional.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 4",
+   "texto": "CR is recommended in patients after ACS or with CCS (with or without PCI or CABG) to reduce the risk of cardiovascular mortality and myocardial infarction."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta supervisión y prescripción.",
+  "No: el reposo desacondiciona.",
+  "No: no es una intervención terapéutica.",
+  "Correcta: recomendación de clase I."
+ ]
+},
+{
+ "id": "mi-c1267",
+ "tipo": "datos",
+ "topic": "Cardiología · Rehabilitación cardíaca: cuándo empezar tras el infarto",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Paciente dado de alta tras un <span class='hy'>síndrome coronario agudo</span>. Idealmente, ¿en qué plazo debe comenzar la rehabilitación?",
+ "options": [
+  "En los primeros 14 días",
+  "Entre los 2 y 3 meses",
+  "Hacia los 6 meses",
+  "Al cumplir un año"
+ ],
+ "correct": 0,
+ "whyCorrect": "Idealmente comienza en los primeros 14 días y no más allá de 30.",
+ "pearl": "El inicio temprano mejora la inscripción y los resultados funcionales.",
+ "trap": "Esperar meses por temor al ejercicio.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Nota de la tabla 3",
+   "texto": "After an ACS event, CR should ideally begin in the first 14 days and no later than 30 days."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el plazo ideal.",
+  "No: excede el límite de 30 días.",
+  "No: es muy tardío.",
+  "No: se pierde la ventana."
+ ]
+},
+{
+ "id": "mi-c1268",
+ "tipo": "datos",
+ "topic": "Cardiología · Rehabilitación cardíaca: cuándo empezar tras cirugía coronaria",
+ "difficulty": "dificil",
+ "src": "esc_rehab26",
+ "vignette": "Mujer operada de <span class='hy'>puentes coronarios</span>. ¿Cuál es el plazo máximo que no debe superarse para iniciar la rehabilitación?",
+ "options": [
+  "14 días",
+  "21 días",
+  "42 días",
+  "90 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras la cirugía debe comenzar dentro de 28 días y no retrasarse más de 42.",
+ "pearl": "Tras síndrome coronario agudo el límite es de 30 días.",
+ "trap": "Aplicar el mismo límite a ambos escenarios.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Nota de la tabla 3",
+   "texto": "Following CABG surgery, CR should commence within 28 days and must not be delayed beyond 42 days."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más corto que el límite.",
+  "No: aún está dentro del plazo de 28 días.",
+  "Correcta: es el límite máximo.",
+  "No: sobrepasa lo permitido."
+ ]
+},
+{
+ "id": "mi-c1269",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: falla cardíaca con FEVI reducida",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Hombre con falla cardíaca crónica y <span class='hy'>FEVI de 30 %</span>, estable y con terapia óptima. ¿Qué se espera al remitirlo a rehabilitación?",
+ "options": [
+  "Suspender los diuréticos a corto plazo",
+  "Recuperar la FEVI a valores normales",
+  "Menos ingresos y mayor capacidad",
+  "Evitar el implante de dispositivos"
+ ],
+ "correct": 2,
+ "whyCorrect": "En falla cardíaca con FEVI reducida se recomienda para reducir ingresos hospitalarios y mejorar VO2 pico y calidad de vida.",
+ "pearl": "También se recomienda en FEVI preservada para mejorar capacidad.",
+ "trap": "Creer que la falla cardíaca contraindica el ejercicio.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 5",
+   "texto": "CR is recommended in patients with chronic HFrEF to reduce all-cause hospital admissions and improve physical functioning (VO2peak) and HRQoL."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sustituye la terapia farmacológica.",
+  "No: no es un resultado esperable.",
+  "Correcta: son los desenlaces recomendados.",
+  "No: la indicación de dispositivos es aparte."
+ ]
+},
+{
+ "id": "mi-c1270",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: falla cardíaca descompensada",
+ "difficulty": "dificil",
+ "src": "esc_rehab26",
+ "vignette": "Paciente hospitalizada por falla cardíaca descompensada. ¿Cuándo puede <span class='hy'>comenzar</span> la rehabilitación?",
+ "options": [
+  "Al ingresar, aún congestiva e inestable",
+  "Ya sin congestión, estable y tratada",
+  "A los tres meses del egreso",
+  "Solo si la FEVI vuelve a ser normal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Puede comenzar poco después de lograr descongestión y estabilidad hemodinámica, cuando el alta es viable y se inició la terapia médica guiada.",
+ "pearl": "El inicio temprano debe considerarse para reducir mortalidad intrahospitalaria.",
+ "trap": "Posponerla indefinidamente tras una descompensación.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Nota de la tabla 3",
+   "texto": "may begin CR shortly after achieving decongestion and haemodynamic stabilization, once hospital discharge"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la inestabilidad lo impide.",
+  "Correcta: es el momento descrito.",
+  "No: retrasa el beneficio.",
+  "No: no depende de normalizar la FEVI."
+ ]
+},
+{
+ "id": "mi-c1271",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: fibrilación auricular tras ablación",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Hombre con <span class='hy'>fibrilación auricular</span> sometido a ablación con catéter, en ritmo sinusal. ¿Qué se puede plantear sobre rehabilitación?",
+ "options": [
+  "Debe aplazarse hasta suspender anticoagulación",
+  "Está contraindicada por riesgo de recurrencia",
+  "Solo sirve si tiene falla cardíaca asociada",
+  "Debe considerarse tras el procedimiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras ablación debe considerarse para mejorar capacidad física y calidad de vida; en fibrilación auricular en general puede reducir síntomas y recurrencias.",
+ "pearl": "Es una recomendación IIa.",
+ "trap": "Restringir el ejercicio por miedo a la arritmia.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 8",
+   "texto": "CR should be considered for patients with AF following radiofrequency catheter ablation to improve physical functioning (VO2peak, 6MWD) and HRQoL."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la anticoagulación no la impide.",
+  "No: no es una contraindicación.",
+  "No: se indica aun sin falla cardíaca.",
+  "Correcta: recomendación IIa."
+ ]
+},
+{
+ "id": "mi-c1272",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: portador de desfibrilador",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Paciente con <span class='hy'>desfibrilador implantado</span> pregunta si puede hacer rehabilitación cardíaca. ¿Qué respondes?",
+ "options": [
+  "No, el ejercicio puede activar descargas",
+  "Sí, está recomendada",
+  "Solo caminatas en casa sin supervisión",
+  "Solo después de retirar el dispositivo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda tras implante de desfibrilador o resincronizador para mejorar la capacidad física.",
+ "pearl": "Hay que verificar el buen funcionamiento del dispositivo durante el ejercicio.",
+ "trap": "Vetar el ejercicio a todo portador de dispositivo.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 9",
+   "texto": "CR is recommended for patients after ICD or CRT device implementation to improve physical functioning (VO2peak, 6MWD)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el ejercicio supervisado es seguro y útil.",
+  "Correcta: recomendación de clase I.",
+  "No: conviene un programa estructurado.",
+  "No: no se retira el dispositivo para esto."
+ ]
+},
+{
+ "id": "mi-c1273",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: estenosis aórtica tras implante valvular",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Mujer de 82 años dada de alta tras <span class='hy'>TAVI</span> por estenosis aórtica, con debilidad y ánimo bajo. ¿Qué indicas?",
+ "options": [
+  "Antidepresivo sin programa de ejercicio",
+  "Reposo estricto en cama por seis semanas",
+  "Rehabilitación cardíaca",
+  "Control en un año sin intervención"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras reemplazo quirúrgico o transcatéter se recomienda para mejorar función física, función mental (depresión) y calidad de vida.",
+ "pearl": "La edad avanzada no la excluye.",
+ "trap": "Indicar reposo al anciano recién intervenido.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 6",
+   "texto": "CR is recommended in patients with aortic stenosis after SAVR or TAVI to improve physical (6MWD, SPPB, activities of daily living) and mental functioning (depression) and HRQoL."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: omite la intervención recomendada.",
+  "No: agrava el desacondicionamiento.",
+  "Correcta: mejora función y ánimo.",
+  "No: pierde la ventana de recuperación."
+ ]
+},
+{
+ "id": "mi-c1274",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: rehabilitación en casa",
+ "difficulty": "residencia",
+ "src": "esc_rehab26",
+ "vignette": "Paciente de bajo riesgo que vive lejos del hospital no puede asistir al programa presencial. ¿Qué alternativa es válida con <span class='hy'>selección y monitoreo adecuados</span>?",
+ "options": [
+  "Esperar a que pueda desplazarse",
+  "Renunciar a la rehabilitación",
+  "Entrenar por intervalos intensos sin control",
+  "Programa domiciliario con monitoreo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los programas domiciliarios supervisados tienen seguridad comparable a los presenciales si hay buena selección, educación y monitoreo remoto.",
+ "pearl": "El intervalo de alta intensidad presencial tiene más eventos que el continuo moderado.",
+ "trap": "Todo o nada: presencial o no hacer.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Modalidades",
+   "texto": "Studies have demonstrated comparable safety outcomes between supervised home-based and centre-based CR programmes, provided that appropriate patient selection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el inicio.",
+  "No: deja al paciente sin beneficio.",
+  "No: aumenta el riesgo sin supervisión.",
+  "Correcta: es una opción segura."
+ ]
+},
+{
+ "id": "mi-c1275",
+ "tipo": "datos",
+ "topic": "Cardiología · Rehabilitación cardíaca: telemetría",
+ "difficulty": "dificil",
+ "src": "esc_rehab26",
+ "vignette": "Sobre el uso de <span class='hy'>telemetría</span> durante el entrenamiento, ¿cuál es la posición correcta?",
+ "options": [
+  "Obligatoria en todos los participantes",
+  "Puede considerarse en pacientes de alto riesgo",
+  "Está desaconsejada por falsos positivos",
+  "Solo aplica a programas en el domicilio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Puede considerarse en pacientes seleccionados de alto riesgo para detectar arritmias, isquemia o respuestas hemodinámicas anormales (IIb).",
+ "pearl": "La estratificación del riesgo define quién la necesita.",
+ "trap": "Exigir monitoreo continuo a todos y limitar el acceso.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 3",
+   "texto": "Telemetry during exercise training in CR may be considered in selected patients with cardiac disease at high risk"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se exige a todos.",
+  "Correcta: es una opción selectiva.",
+  "No: no se desaconseja.",
+  "No: no se limita al domicilio."
+ ]
+},
+{
+ "id": "mi-c1276",
+ "tipo": "conducta",
+ "topic": "Cardiología · Rehabilitación cardíaca: cardiopatía congénita del adulto",
+ "difficulty": "dificil",
+ "src": "esc_rehab26",
+ "vignette": "Joven de 22 años con cardiopatía congénita corregida y <span class='hy'>baja capacidad cardiorrespiratoria</span>. ¿Qué se recomienda?",
+ "options": [
+  "Restricción permanente del ejercicio",
+  "Rehabilitación cardíaca",
+  "Actividad solo en el colegio sin evaluación",
+  "Trasplante como primera opción"
+ ],
+ "correct": 1,
+ "whyCorrect": "En adultos y adolescentes en transición con baja capacidad o tras cirugía cardíaca se recomienda para mejorar VO2 pico y calidad de vida.",
+ "pearl": "Suele estar subutilizada en esta población.",
+ "trap": "Restringir el ejercicio de por vida.",
+ "cita": [
+  {
+   "donde": "ESC 2026, rehabilitación cardíaca, Tabla de recomendaciones 7",
+   "texto": "CR is recommended in adults and transitional-age patients with congenital heart disease with reduced cardiorespiratory fitness, or after cardiac surgery, to improve physical functioning (VO2peak) and HRQoL."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agrava el desacondicionamiento.",
+  "Correcta: recomendación de clase I.",
+  "No: falta evaluación y prescripción.",
+  "No: no tiene indicación."
+ ]
+},
+{
+ "id": "mi-c1277",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Vasculitis primaria del SNC: presentación",
+ "difficulty": "residencia",
+ "src": "nejm_vasc24",
+ "vignette": "Mujer de 48 años con semanas de <span class='hy'>cefalea intensa y persistente</span>, deterioro cognitivo y dos déficits focales. La resonancia muestra infartos en varios territorios y el líquido cefalorraquídeo tiene proteínas altas. No hay enfermedad sistémica ni infección. ¿Qué sospechas?",
+ "options": [
+  "Vasculitis primaria del sistema nervioso central",
+  "Síndrome de vasoconstricción cerebral reversible",
+  "Migraña con aura persistente sin infarto",
+  "Encefalopatía metabólica difusa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La combinación de déficits focales, cefalea persistente, deterioro cognitivo, infartos múltiples y líquido inflamatorio sin enfermedad sistémica es característica.",
+ "pearl": "La cefalea en trueno orienta más a vasoconstricción reversible.",
+ "trap": "Atribuir todo a ictus aterosclerótico en un adulto joven.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Manifestaciones",
+   "texto": "Headaches are usually severe and persistent"
+  },
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Líquido cefalorraquídeo",
+   "texto": "occurs in approxi- mately three quarters of patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reúne los rasgos típicos.",
+  "No: suele empezar con cefalea en trueno.",
+  "No: no explica infartos múltiples.",
+  "No: no produce infartos focales."
+ ]
+},
+{
+ "id": "mi-c1278",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Vasculitis primaria del SNC: diferencial con vasoconstricción reversible",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "Mujer posparto con <span class='hy'>cefaleas en trueno</span> repetidas, angio-TAC con estenosis segmentarias y resonancia de pared sin realce. ¿Qué es lo más probable?",
+ "options": [
+  "Vasculitis primaria del sistema nervioso central",
+  "Síndrome de vasoconstricción cerebral reversible",
+  "Arteritis de células gigantes intracraneal",
+  "Enfermedad de moyamoya"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cefalea en trueno con desencadenante y realce mínimo o ausente de la pared favorecen vasoconstricción reversible sobre vasculitis.",
+ "pearl": "La vasculitis suele tener cefalea de instalación no explosiva.",
+ "trap": "Tratar como vasculitis toda estenosis segmentaria.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Diagnóstico diferencial",
+   "texto": "aid in the differentiation of reversible cerebral vasoconstriction syndrome from pri- mary CNS vasculitis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele mostrar realce concéntrico de la pared.",
+  "Correcta: el patrón clínico y de imagen encaja.",
+  "No: afecta a mayores de 50 años.",
+  "No: es una estenosis progresiva con colaterales."
+ ]
+},
+{
+ "id": "mi-c1279",
+ "tipo": "datos",
+ "topic": "Neurología · Vasculitis primaria del SNC: resonancia normal",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "Paciente con cefalea y queja de memoria tiene una <span class='hy'>resonancia cerebral completamente normal</span>. ¿Qué implica para la sospecha de vasculitis del sistema nervioso central?",
+ "options": [
+  "Obliga a iniciar ciclofosfamida",
+  "La confirma por ser de vaso pequeño",
+  "No cambia en nada la probabilidad",
+  "La hace muy improbable"
+ ],
+ "correct": 3,
+ "whyCorrect": "Como enunciado general, una resonancia cerebral normal hace muy improbable la vasculitis del sistema nervioso central.",
+ "pearl": "La angiografía normal, en cambio, no la descarta.",
+ "trap": "Confundir el valor de la resonancia normal con el de la angiografía normal.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Imagen",
+   "texto": "normal findings make CNS vasculitis very unlikely."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay base para tratar.",
+  "No: la de vaso pequeño sí altera la resonancia.",
+  "No: reduce mucho la probabilidad.",
+  "Correcta: tiene alto valor para descartar."
+ ]
+},
+{
+ "id": "mi-c1280",
+ "tipo": "conducta",
+ "topic": "Neurología · Vasculitis primaria del SNC: angiografía normal",
+ "difficulty": "residencia",
+ "src": "nejm_vasc24",
+ "vignette": "Hombre con infartos, líquido inflamatorio y alta sospecha. La <span class='hy'>angiografía por sustracción digital es normal</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la punción lumbar en un año",
+  "Descartar la vasculitis y dar de alta",
+  "Biopsia cerebral",
+  "Iniciar anticoagulación plena"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con angiografía normal y sospecha de afectación de vaso pequeño se recomienda biopsia cerebral.",
+ "pearl": "Los vasos pequeños no se ven en la angiografía.",
+ "trap": "Descartar el diagnóstico por una angiografía normal.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Diagnóstico",
+   "texto": "performing brain biopsy in patients with a normal angio- gram when there is diagnostic suspicion of small-vessel vasculitis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el diagnóstico.",
+  "No: la angiografía normal no la excluye.",
+  "Correcta: es la forma de demostrar vaso pequeño.",
+  "No: no trata la inflamación."
+ ]
+},
+{
+ "id": "mi-c1281",
+ "tipo": "conducta",
+ "topic": "Neurología · Vasculitis primaria del SNC: dónde biopsiar",
+ "difficulty": "residencia",
+ "src": "nejm_vasc24",
+ "vignette": "Se decide biopsiar a un paciente con lesiones en resonancia. ¿Cuál es el <span class='hy'>sitio preferido</span>?",
+ "options": [
+  "Cualquier corteza escogida al azar",
+  "Un área anormal en la imagen",
+  "La arteria temporal superficial",
+  "El nervio sural"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es preferible obtener tejido de un área anormal; si debe ser a ciegas, se usa el lóbulo frontal no dominante, incluyendo parénquima y leptomeninges.",
+ "pearl": "La sensibilidad es limitada por la distribución irregular.",
+ "trap": "Biopsiar al azar teniendo una lesión accesible.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Biopsia",
+   "texto": "Obtaining tissue from an area that is abnormal on imaging is preferred over random sampling."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: solo cuando no hay lesión accesible.",
+  "Correcta: aumenta el rendimiento.",
+  "No: es para arteritis de células gigantes.",
+  "No: es para neuropatía periférica."
+ ]
+},
+{
+ "id": "mi-c1282",
+ "tipo": "datos",
+ "topic": "Neurología · Vasculitis primaria del SNC: rendimiento de la biopsia",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "El patólogo informa que el <span class='hy'>fragmento de corteza y meninges no muestra inflamación</span>. ¿Por qué aun así puede tratarse de vasculitis del encéfalo?",
+ "options": [
+  "La biopsia solo detecta infecciones",
+  "La enfermedad no afecta el parénquima",
+  "La distribución irregular de las lesiones",
+  "La inflamación es exclusivamente venosa"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sensibilidad de la biopsia es relativamente baja porque las lesiones se distribuyen de forma irregular o afectan vasos que no pueden incluirse.",
+ "pearl": "Aun así, el riesgo de complicaciones graves es bajo.",
+ "trap": "Tomar una biopsia negativa como exclusión definitiva.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Biopsia",
+   "texto": "the diagnostic sensitivity of brain biopsy has been relatively low"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: también identifica vasculitis y otras causas.",
+  "No: sí produce lesión parenquimatosa.",
+  "Correcta: es la limitación descrita.",
+  "No: compromete arterias y vasos pequeños."
+ ]
+},
+{
+ "id": "mi-c1283",
+ "tipo": "conducta",
+ "topic": "Neurología · Vasculitis primaria del SNC: tratamiento de inducción",
+ "difficulty": "residencia",
+ "src": "nejm_vasc24",
+ "vignette": "Paciente con vasculitis confirmada, <span class='hy'>múltiples infartos</span> y compromiso de vasos medianos y grandes. ¿Qué esquema de inducción eliges?",
+ "options": [
+  "Metotrexato sin glucocorticoide",
+  "Glucocorticoides solos en dosis bajas",
+  "Aspirina como único tratamiento",
+  "Glucocorticoides más ciclofosfamida"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con múltiples infartos, patrón necrosante o granulomatoso o compromiso de vasos medianos y grandes se añade ciclofosfamida a los glucocorticoides.",
+ "pearl": "La vía intravenosa en pulsos reduce la exposición total.",
+ "trap": "Usar solo corticoide en enfermedad grave.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Tratamiento",
+   "texto": "We typically initiate cyclophosphamide treatment in addi- tion to glucocorticoids in patients presenting"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el esquema de inducción.",
+  "No: es insuficiente.",
+  "No: es solo adyuvante.",
+  "Correcta: es el esquema para enfermedad grave."
+ ]
+},
+{
+ "id": "mi-c1284",
+ "tipo": "datos",
+ "topic": "Neurología · Vasculitis primaria del SNC: alternativa menos tóxica",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "Mujer joven con enfermedad grave desea evitar la ciclofosfamida. ¿Qué inmunosupresor puede ser una alternativa <span class='hy'>menos tóxica</span> para inducir remisión?",
+ "options": [
+  "Micofenolato mofetil",
+  "Hidroxicloroquina",
+  "Sulfasalazina",
+  "Colchicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Estudios observacionales muestran que el micofenolato a 2 a 3 g diarios es tan eficaz como la ciclofosfamida para inducir remisión y puede ser menos tóxico.",
+ "pearl": "También sirve como mantenimiento.",
+ "trap": "Creer que la ciclofosfamida es la única opción.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Tratamiento",
+   "texto": "There is evidence from two observational uncontrolled studies that mycophenolate mofetil (2 to 3 g daily)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la alternativa con evidencia.",
+  "No: no induce remisión en esta enfermedad.",
+  "No: no tiene papel aquí.",
+  "No: no controla la vasculitis."
+ ]
+},
+{
+ "id": "mi-c1285",
+ "tipo": "conducta",
+ "topic": "Neurología · Vasculitis primaria del SNC: profilaxis durante la inmunosupresión",
+ "difficulty": "basica",
+ "src": "nejm_vasc24",
+ "vignette": "Paciente en inducción con <span class='hy'>glucocorticoides a dosis altas y ciclofosfamida</span>. Además de cuidar el hueso, ¿qué profilaxis infecciosa indicas?",
+ "options": [
+  "Fluconazol contra Candida esofágica",
+  "Trimetoprim-sulfametoxazol contra Pneumocystis",
+  "Aciclovir contra virus herpes simple",
+  "Amoxicilina contra neumococo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda profilaxis de neumonía por Pneumocystis con trimetoprim-sulfametoxazol ante corticoide en dosis altas, ciclofosfamida o rituximab.",
+ "pearl": "También se previene la osteoporosis.",
+ "trap": "Omitir la profilaxis por falta de fiebre.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Profilaxis",
+   "texto": "prophylaxis for pneumocystis pneumonia with trimethoprim– sulfamethoxazole is recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la profilaxis señalada.",
+  "Correcta: es la profilaxis indicada.",
+  "No: no es la profilaxis señalada.",
+  "No: no cubre Pneumocystis."
+ ]
+},
+{
+ "id": "mi-c1286",
+ "tipo": "datos",
+ "topic": "Neurología · Vasculitis primaria del SNC: duración del mantenimiento",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "Paciente en remisión con micofenolato de mantenimiento. ¿Cuál es la duración <span class='hy'>mínima</span> que se aconseja antes de suspender?",
+ "options": [
+  "6 meses",
+  "12 meses",
+  "24 meses",
+  "60 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aunque la duración ideal es incierta, se aconseja mantenerlo al menos 2 años en quienes están en remisión.",
+ "pearl": "El mantenimiento se asocia con menos recaídas y muertes.",
+ "trap": "Suspender al terminar la inducción.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Mantenimiento",
+   "texto": "European guidelines advocate for its con- tinuation for a minimum of 2 years before ces- sation in patients with remission."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el tiempo de los pulsos de inducción.",
+  "No: es insuficiente.",
+  "Correcta: es el mínimo aconsejado.",
+  "No: excede el mínimo."
+ ]
+},
+{
+ "id": "mi-c1287",
+ "tipo": "conducta",
+ "topic": "Neurología · Vasculitis primaria del SNC: realce persistente en el control",
+ "difficulty": "dificil",
+ "src": "nejm_vasc24",
+ "vignette": "A los 6 meses, paciente asintomático y sin lesiones nuevas conserva <span class='hy'>realce de la pared vascular</span> en la resonancia. ¿Qué haces?",
+ "options": [
+  "Añadir rituximab",
+  "Aumentar ciclofosfamida de inmediato",
+  "Repetir la biopsia cerebral",
+  "No intensificar solo por ese hallazgo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin otros signos de actividad, el realce persistente o la angiografía sin mejoría no justifican por sí solos intensificar la inmunosupresión.",
+ "pearl": "No se sabe si refleja inflamación o remodelado.",
+ "trap": "Tratar la imagen en lugar del paciente.",
+ "cita": [
+  {
+   "donde": "Vasculitis primaria del SNC (NEJM, 2024), Seguimiento",
+   "texto": "do not clearly warrant intensification of immunosuppressive therapy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay recaída.",
+  "No: expone a toxicidad sin evidencia.",
+  "No: se reserva para enfermedad refractaria.",
+  "Correcta: es la conducta sugerida."
+ ]
 }
 ],
   "fichas": [
