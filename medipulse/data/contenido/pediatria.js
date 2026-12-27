@@ -15298,6 +15298,479 @@ MP_CONTENIDO.agregar({
   "No: no produce hipoglucemia sostenida.",
   "Correcta: es la causa a descartar."
  ]
+},
+{
+ "id": "ped-c471",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Turner: cuándo ofrecer hormona de crecimiento",
+ "difficulty": "residencia",
+ "src": "ejendo_ts24",
+ "vignette": "Niña de 3 años con síndrome de Turner confirmado, cuya talla viene cayendo de percentil. Los padres preguntan si conviene <span class='hy'>esperar a la pubertad</span> para tratar la talla. ¿Qué respondes?",
+ "options": [
+  "Iniciar estrógenos a dosis plena ahora",
+  "Esperar a que inicie la pubertad inducida",
+  "Ofrecer ya la hormona de crecimiento",
+  "Tratar solo si hay deficiencia de la hormona"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda ofrecer la hormona de crecimiento temprano, incluso desde los 2 años, porque la falla de crecimiento empieza antes del nacimiento.",
+ "pearl": "Turner: hormona de crecimiento temprana.",
+ "trap": "Exigir una deficiencia demostrada para tratar.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 2.1",
+   "texto": "We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: adelanta el cierre de las epífisis.",
+  "No: se pierde potencial de crecimiento.",
+  "Correcta: previene más pérdida de talla.",
+  "No: la indicación no depende de una deficiencia."
+ ]
+},
+{
+ "id": "ped-c472",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Turner: inducción de la pubertad",
+ "difficulty": "residencia",
+ "src": "ejendo_ts24",
+ "vignette": "Niña con síndrome de Turner de <span class='hy'>11 años y medio</span>, sin desarrollo mamario y con FSH elevada en dos mediciones. ¿Qué haces?",
+ "options": [
+  "Progesterona sola de forma cíclica",
+  "Anticonceptivo oral combinado a dosis usual",
+  "Vigilancia sin hormonas hasta los 16 años",
+  "Estrógeno a dosis baja con ascenso gradual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con FSH elevada en al menos dos mediciones se recomienda iniciar estrógeno a dosis baja entre los 11 y 12 años y aumentarla en 2 a 4 años.",
+ "pearl": "FSH alta a los 11 o 12: estrógeno en dosis baja.",
+ "trap": "Usar un anticonceptivo para inducir la pubertad.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 3.2",
+   "texto": "We recommend initiation of low dose estrogen replacement between 11 and 12 years of age, if FSH is elevated on at least two sequential measurements"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la progesterona se añade después.",
+  "No: aporta dosis demasiado altas para empezar.",
+  "No: retrasa en exceso la maduración ósea y sexual.",
+  "Correcta: reproduce la pubertad normal."
+ ]
+},
+{
+ "id": "ped-c473",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Turner: cuándo añadir progesterona",
+ "difficulty": "dificil",
+ "src": "ejendo_ts24",
+ "vignette": "Adolescente con Turner en reemplazo con estrógeno desde hace dos años que presenta su <span class='hy'>primer sangrado por disrupción</span>. ¿Qué sigue?",
+ "options": [
+  "Duplicar la dosis de estrógeno",
+  "Suspender el estrógeno un año",
+  "Añadir progesterona cíclica",
+  "Cambiar a hormona de crecimiento"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda añadir progesterona cíclica cuando aparece el sangrado, habitualmente tras 18 a 24 meses de estrógeno sin oposición.",
+ "pearl": "Primer sangrado: agregar progestágeno.",
+ "trap": "Mantener estrógeno solo y exponer el endometrio.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 3.5",
+   "texto": "We recommend adding cyclic progesterone once breakthrough bleeding occurs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo endometrial.",
+  "No: el reemplazo debe continuar.",
+  "Correcta: protege el endometrio.",
+  "No: no sustituye el reemplazo estrogénico."
+ ]
+},
+{
+ "id": "ped-c474",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Turner: recién nacida con sospecha prenatal",
+ "difficulty": "avanzada",
+ "src": "ejendo_ts24",
+ "vignette": "Recién nacida con diagnóstico prenatal de Turner; la ecocardiografía fetal y el examen al nacer fueron <span class='hy'>normales</span>. ¿Qué haces con el corazón?",
+ "options": [
+  "Cateterismo cardíaco antes del egreso",
+  "Alta sin ningún otro estudio cardíaco",
+  "Primer ecocardiograma al cumplir 9 años",
+  "Ecocardiograma a los 2 o 3 días de vida"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante diagnóstico o sospecha prenatal se recomienda ecocardiograma transtorácico a los 2 o 3 días de vida aunque el fetal y el examen sean normales.",
+ "pearl": "Turner neonatal: ecocardiograma aunque todo parezca normal.",
+ "trap": "Confiar en la ecocardiografía fetal normal.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 4.4",
+   "texto": "be examined with transthoracic echocardiography (TTE) at day 2 to day 3 of life"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es invasivo y no está indicado.",
+  "No: una coartación puede pasar inadvertida.",
+  "No: es demasiado tarde para el primero.",
+  "Correcta: es lo recomendado."
+ ]
+},
+{
+ "id": "ped-c475",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Turner: estudio renal al diagnóstico",
+ "difficulty": "basica",
+ "src": "ejendo_ts24",
+ "vignette": "Niña de 7 años recién diagnosticada de síndrome de Turner, asintomática y con presión normal. Además del corazón, ¿qué imagen pides <span class='hy'>al momento del diagnóstico</span>?",
+ "options": [
+  "Tomografía de abdomen",
+  "Resonancia cerebral",
+  "Ecografía renal",
+  "Gammagrafía ósea"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda ecografía renal al diagnóstico para detectar anomalías congénitas del riñón y las vías urinarias.",
+ "pearl": "Turner: corazón y riñón desde el diagnóstico.",
+ "trap": "No estudiar el riñón por falta de síntomas.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 7.21",
+   "texto": "We recommend a renal ultrasound at time of diagnosis to identify congenital anomalies of the kidney and urinary tract"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: irradia y no es la primera elección.",
+  "No: no hay indicación neurológica.",
+  "Correcta: es lo recomendado.",
+  "No: no aporta al seguimiento inicial."
+ ]
+},
+{
+ "id": "ped-c476",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de Turner: tamizaje de tiroides",
+ "difficulty": "dificil",
+ "src": "ejendo_ts24",
+ "vignette": "En el seguimiento de una niña con síndrome de Turner, ¿cómo se tamiza el <span class='hy'>hipotiroidismo</span>?",
+ "options": [
+  "Ecografía de tiroides anual desde el nacimiento",
+  "TSH solo si aparecen síntomas",
+  "Anticuerpos antitiroideos cada mes",
+  "TSH cada 1 a 2 años desde los 2 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda medir TSH cada 1 a 2 años desde los 2 años y durante la adultez; si está alta, buscar anticuerpos antitiroideos.",
+ "pearl": "TSH periódica desde los 2 años.",
+ "trap": "Esperar los síntomas en una población de alto riesgo autoinmune.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 7.41",
+   "texto": "We recommend screening for hypothyroidism with measurement of TSH every 1-2 years starting at 2 years of age"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la prueba de tamizaje.",
+  "No: el tamizaje es para antes de los síntomas.",
+  "No: se piden si la TSH está alta.",
+  "Correcta: es el esquema recomendado."
+ ]
+},
+{
+ "id": "ped-c477",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de Turner: tamizaje de enfermedad celíaca",
+ "difficulty": "avanzada",
+ "src": "ejendo_ts24",
+ "vignette": "Los padres de una paciente 45,X sin molestias digestivas preguntan si hay que <span class='hy'>descartar intolerancia autoinmune al gluten</span>. ¿Qué plan les propones?",
+ "options": [
+  "Con síntomas, con antigliadina de tipo IgG",
+  "A los 12 años, con biopsia duodenal de rutina",
+  "A los 2 años, antitransglutaminasa e IgA total",
+  "Desde el nacimiento, con genotipo HLA anual"
+ ],
+ "correct": 2,
+ "whyCorrect": "En asintomáticas se recomienda antitransglutaminasa IgA con IgA total desde los 2 años y luego cada 2 a 5 años.",
+ "pearl": "Celíaca: serología periódica desde los 2 años.",
+ "trap": "Pedir la serología sin medir la IgA total.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 7.30",
+   "texto": "We recommend screening for celiac disease by measuring tissue transglutaminase antibodies (TTG IgA with total IgA) in asymptomatic individuals starting at age 2 years"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se tamiza también sin síntomas.",
+  "No: la biopsia no es prueba de tamizaje.",
+  "Correcta: es lo recomendado.",
+  "No: el genotipo no se repite."
+ ]
+},
+{
+ "id": "ped-c478",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de Turner: material del cromosoma Y",
+ "difficulty": "avanzada",
+ "src": "ejendo_ts24",
+ "vignette": "Niña con cariotipo 45,X que presenta <span class='hy'>clitoromegalia y vello de patrón masculino</span>. ¿Qué estudio pides?",
+ "options": [
+  "Ecografía renal de control",
+  "Cortisol basal como único estudio",
+  "Repetir el cariotipo dentro de un año",
+  "Búsqueda molecular de material del cromosoma Y"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con cariotipo 45,X y signos de virilización se recomienda buscar material del cromosoma Y por PCR u otro método molecular, por el riesgo de gonadoblastoma.",
+ "pearl": "Virilización en Turner: buscar cromosoma Y.",
+ "trap": "Darse por satisfecho con el cariotipo estándar.",
+ "cita": [
+  {
+   "donde": "Guía internacional de síndrome de Turner 2024: recomendación 1.14",
+   "texto": "We recommend screening for Y chromosomal material by PCR or other molecular method in TS individuals with a 45,X karyotype and signs of virilization"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no estudia la virilización.",
+  "No: no explica por sí solo el cuadro.",
+  "No: repetir igual no detecta mosaicos ocultos.",
+  "Correcta: define el riesgo gonadal."
+ ]
+},
+{
+ "id": "ped-c479",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: genitales ambiguos en 46,XX",
+ "difficulty": "basica",
+ "src": "jcem_hsc25",
+ "vignette": "Recién nacido con <span class='hy'>clítoromegalia y fusión labial posterior</span>, sin gónadas palpables, cariotipo 46,XX. ¿Cuál es la causa más frecuente?",
+ "options": [
+  "Deficiencia de 5-alfa reductasa",
+  "Insensibilidad completa a los andrógenos",
+  "Deficiencia de 21-hidroxilasa",
+  "Síndrome de Turner con mosaico"
+ ],
+ "correct": 2,
+ "whyCorrect": "La deficiencia de 21-hidroxilasa es la causa más común de ambigüedad genital en neonatos 46,XX.",
+ "pearl": "46,XX virilizada: pensar en 21-hidroxilasa.",
+ "trap": "Asignar el sexo por el aspecto externo sin estudiar.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: clínica",
+   "texto": "21OHD is the most common cause of genital ambiguity in 46,XX infants"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta a individuos 46,XY.",
+  "No: afecta a individuos 46,XY.",
+  "Correcta: es la más frecuente.",
+  "No: no viriliza de esta forma."
+ ]
+},
+{
+ "id": "ped-c480",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: crisis en el varón",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante varón de <span class='hy'>12 días</span>, genitales de aspecto normal, con vómito, diarrea, hipotensión, sodio bajo y potasio alto. ¿Qué sospechas?",
+ "options": [
+  "Alergia a la proteína de leche de vaca",
+  "Estenosis hipertrófica del píloro",
+  "Gastroenteritis viral con deshidratación grave e hipovolemia",
+  "Crisis suprarrenal por hiperplasia congénita"
+ ],
+ "correct": 3,
+ "whyCorrect": "El varón no muestra cambios genitales y puede pasar inadvertido; la crisis aparece entre los 7 y 20 días con hiponatremia e hiperkalemia.",
+ "pearl": "Varón con choque y potasio alto a las 2 semanas: suprarrenal.",
+ "trap": "Confundirlo con píloro, que cursa con potasio bajo y alcalosis.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: crisis",
+   "texto": "Patients are at risk of developing an adrenal crisis between 7 and up to 20 days of age"
+  },
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: alteraciones",
+   "texto": "hypovolemia, hypoglycemia, hyponatremia, and hyperkalemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no causa choque con esos electrolitos.",
+  "No: produce alcalosis con potasio bajo o normal.",
+  "No: no explica la hiperkalemia marcada.",
+  "Correcta: explica edad, choque y electrolitos."
+ ]
+},
+{
+ "id": "ped-c481",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: tamizaje neonatal",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "¿Qué metabolito se mide en la <span class='hy'>primera etapa del tamizaje neonatal</span> de hiperplasia suprarrenal congénita?",
+ "options": [
+  "Hormona adrenocorticotropa",
+  "Cortisol en sangre de talón",
+  "17-hidroxiprogesterona",
+  "Renina plasmática"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tamizaje de primera etapa usa 17-hidroxiprogesterona con valores de referencia según la edad gestacional; los positivos requieren confirmación.",
+ "pearl": "Tamizaje: 17-OH-progesterona, ajustada por edad gestacional.",
+ "trap": "Tratar un tamizaje positivo como diagnóstico confirmado.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tamizaje",
+   "texto": "Guidelines recommend that first-tier screens use 17-hydroxyprogesterone (17-OHP) assays"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es inestable y no se usa.",
+  "No: no se usa para tamizar.",
+  "Correcta: es el marcador de tamizaje.",
+  "No: sirve para vigilar el mineralocorticoide."
+ ]
+},
+{
+ "id": "ped-c482",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: glucocorticoide en el niño en crecimiento",
+ "difficulty": "dificil",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante con forma clásica confirmada. ¿Qué glucocorticoide eliges para el <span class='hy'>mantenimiento durante el crecimiento</span>?",
+ "options": [
+  "Hidrocortisona en suspensión oral comercial",
+  "Dexametasona en una sola dosis diaria nocturna",
+  "Prednisolona en suspensión cada 12 horas",
+  "Hidrocortisona en tabletas, tres veces al día"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda hidrocortisona de 10 a 15 mg/m²/día en tres tomas; se desaconsejan las suspensiones orales y los glucocorticoides de acción larga.",
+ "pearl": "Niño que crece: hidrocortisona en tres dosis.",
+ "trap": "Usar glucocorticoides de acción larga y frenar la talla.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tratamiento",
+   "texto": "recommend hydrocortisone in doses of 10 to 15 mg/m^2^/day divided 3 times per day for growing individuals"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la distribución del fármaco es irregular.",
+  "No: su acción larga afecta el crecimiento.",
+  "No: no es la elección en el niño pequeño.",
+  "Correcta: es el esquema recomendado."
+ ]
+},
+{
+ "id": "ped-c483",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: mineralocorticoide en el lactante",
+ "difficulty": "avanzada",
+ "src": "jcem_hsc25",
+ "vignette": "Lactante con forma clásica <span class='hy'>virilizante simple</span>, sin pérdida de sal evidente. Además del glucocorticoide, ¿qué indicas?",
+ "options": [
+  "Restricción de sodio en la dieta",
+  "Ningún mineralocorticoide ni sal",
+  "Fludrocortisona y sodio suficiente",
+  "Espironolactona en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "Todos los lactantes con la forma clásica, perdedora de sal o virilizante simple, deben recibir fludrocortisona y sodio suficiente.",
+ "pearl": "Lactante con forma clásica: fludrocortisona siempre indicada en esta etapa.",
+ "trap": "Negar el mineralocorticoide por no haber pérdida de sal clínica.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: mineralocorticoide",
+   "texto": "all infants with classic CAH (salt-wasting and simple virilizing) receive fludrocortisone and adequate dietary sodium"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agrava la pérdida de sodio.",
+  "No: deja sin tratar el déficit subclínico.",
+  "Correcta: hay déficit subclínico de aldosterona.",
+  "No: antagoniza la aldosterona."
+ ]
+},
+{
+ "id": "ped-c484",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: cuándo dar dosis de estrés",
+ "difficulty": "residencia",
+ "src": "jcem_hsc25",
+ "vignette": "Niño de 6 años con hiperplasia clásica en tratamiento. ¿En cuál situación debe recibir <span class='hy'>dosis de estrés</span> de glucocorticoide?",
+ "options": [
+  "Primer día de vacaciones",
+  "Examen final en el colegio",
+  "Discusión familiar muy intensa",
+  "Fiebre por una infección aguda"
+ ],
+ "correct": 3,
+ "whyCorrect": "Requieren dosis de estrés la enfermedad febril, la gastroenteritis con deshidratación, la cirugía y el trauma mayor; no el estrés emocional.",
+ "pearl": "Estrés físico sí; emocional no.",
+ "trap": "Aumentar la dosis ante cualquier situación de tensión.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
+   "texto": "require stress-dose glucocorticoids with any febrile illness, gastroenteritis with dehydration, surgery with general anesthesia"
+  },
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: dosis de estrés",
+   "texto": "recommend against increased glucocorticoid doses for mental or emotional stress"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay ningún estresor físico.",
+  "No: el estrés emocional no lo amerita.",
+  "No: el estrés emocional no lo amerita.",
+  "Correcta: es estrés físico."
+ ]
+},
+{
+ "id": "ped-c485",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperplasia suprarrenal congénita: meta de la 17-hidroxiprogesterona",
+ "difficulty": "avanzada",
+ "src": "jcem_hsc25",
+ "vignette": "En el control, un niño con hiperplasia tiene <span class='hy'>17-OH-progesterona normal</span> y ha subido mucho de peso con velocidad de talla baja. ¿Qué interpretas?",
+ "options": [
+  "Subtratamiento: subir el glucocorticoide",
+  "Control óptimo: mantener sin cambios la dosis actual",
+  "Sobretratamiento: reducir el glucocorticoide",
+  "Falla de adherencia: añadir dexametasona"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se debe normalizar por completo la 17-OH-progesterona: un valor normal indica sobretratamiento y riesgo de Cushing iatrogénico.",
+ "pearl": "17-OHP normal en HSC no es la meta.",
+ "trap": "Celebrar la cifra normal e ignorar el crecimiento.",
+ "cita": [
+  {
+   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: seguimiento",
+   "texto": "Clinicians should not attempt to completely normalize 17-OHP concentrations, as this will result in overtreatment and iatrogenic Cushing syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el exceso de andrógenos aceleraría la talla.",
+  "No: el crecimiento y el peso dicen lo contrario.",
+  "Correcta: hay exceso de glucocorticoide.",
+  "No: agravaría el hipercortisolismo."
+ ]
 }
 ],
   "fichas": [

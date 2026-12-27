@@ -12472,6 +12472,231 @@ MP_CONTENIDO.agregar({
   "Correcta: es la más frecuente.",
   "No: no explica la parálisis aislada de un brazo."
  ]
+},
+{
+ "id": "gin-c384",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Asma en el embarazo: espirometría en la gestante",
+ "difficulty": "residencia",
+ "src": "clinmed_asma25",
+ "vignette": "Gestante de 30 semanas con asma conocida refiere más disnea. El <span class='hy'>flujo espiratorio pico cayó 25%</span> respecto a su mejor valor. ¿Cómo lo interpretas?",
+ "options": [
+  "Hallazgo sin valor hasta después del parto",
+  "Cambio fisiológico esperado por elevación del diafragma",
+  "Efecto hormonal normal del tercer trimestre",
+  "Deterioro del asma, porque el embarazo no altera esa medida"
+ ],
+ "correct": 3,
+ "whyCorrect": "El VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian por el embarazo: una caída refleja enfermedad.",
+ "pearl": "VEF1 y flujo pico no se alteran por la gestación.",
+ "trap": "Atribuir la disnea al embarazo y dejar el asma sin tratar.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: fisiología",
+   "texto": "peak expiratory flow rate (PEFR) are unaffected by pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es útil durante toda la gestación.",
+  "No: el diafragma elevado no reduce el flujo pico.",
+  "No: las hormonas no explican esa caída.",
+  "Correcta: la medida es fiable en la gestante."
+ ]
+},
+{
+ "id": "gin-c385",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Asma en el embarazo: gases arteriales en la exacerbación",
+ "difficulty": "dificil",
+ "src": "clinmed_asma25",
+ "vignette": "Gestante de 28 semanas en crisis asmática. Gases: pH 7,38, <span class='hy'>PaCO2 41 mmHg</span>. ¿Qué significa este resultado?",
+ "options": [
+  "Indica alcalosis respiratoria propia de la gestación",
+  "Es tranquilizador: la ventilación materna está dentro de los límites normales",
+  "Es un valor preocupante: en el embarazo se espera hipocapnia leve",
+  "Refleja compensación metabólica crónica esperable"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gestante normalmente tiene hipocapnia leve, así que una PaCO2 normal o alta durante la crisis es significativa.",
+ "pearl": "En la embarazada, PaCO2 'normal' en crisis asmática es alarma.",
+ "trap": "Leer los gases con los valores de la no gestante.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: gases",
+   "texto": "mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO_2_) would be significant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la PaCO2 no está baja.",
+  "No: el rango normal no aplica aquí.",
+  "Correcta: sugiere fatiga y retención.",
+  "No: no hay datos de compensación."
+ ]
+},
+{
+ "id": "gin-c386",
+ "tipo": "datos",
+ "topic": "Obstetricia · Asma en el embarazo: meta de saturación",
+ "difficulty": "residencia",
+ "src": "clinmed_asma25",
+ "vignette": "En una gestante con exacerbación de asma que recibe oxígeno, ¿qué <span class='hy'>rango de saturación</span> se busca mantener?",
+ "options": [
+  "88% a 92%",
+  "90% a 92%",
+  "94% a 98%",
+  "99% a 100%"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se administra oxígeno para mantener saturaciones de 94 a 98% y evitar la hipoxia materna y fetal.",
+ "pearl": "Meta de oxígeno en la gestante asmática: 94-98%.",
+ "trap": "Aplicar la meta de la EPOC retenedora.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: oxígeno",
+   "texto": "Oxygen therapy should be given to maintain oxygen saturations of 94–98%."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la meta de la EPOC con retención.",
+  "No: es baja para el feto.",
+  "Correcta: es el rango recomendado.",
+  "No: no se requiere hiperoxia."
+ ]
+},
+{
+ "id": "gin-c387",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Asma en el embarazo: corticoide oral en la crisis",
+ "difficulty": "basica",
+ "src": "clinmed_asma25",
+ "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que amerita corticoide sistémico</span>. Teme malformaciones. ¿Qué conducta tomas?",
+ "options": [
+  "Manejar la crisis solo con broncodilatador inhalado",
+  "Diferir el corticoide hasta terminar el primer trimestre",
+  "Reemplazarlo por un antileucotrieno oral como tratamiento de rescate",
+  "Indicar prednisolona, porque el beneficio supera el riesgo posible"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide oral no debe negarse si se necesita; la prednisolona cruza poco la placenta y el riesgo de una crisis mal tratada es mayor.",
+ "pearl": "Crisis en el embarazo: corticoide sí, sin retrasos.",
+ "trap": "Subtratar a la gestante por temor al fármaco.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: corticoide",
+   "texto": "They should not be withheld if needed."
+  },
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: corticoide",
+   "texto": "typically prednisolone, are used as a rescue therapy for asthma exacerbation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente en una crisis moderada o grave.",
+  "No: retrasa un tratamiento necesario.",
+  "No: no sirve como rescate en la crisis.",
+  "Correcta: tratar pronto protege a ambos."
+ ]
+},
+{
+ "id": "gin-c388",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Asma en el embarazo: estrés esteroideo en el parto",
+ "difficulty": "avanzada",
+ "src": "clinmed_asma25",
+ "vignette": "Asmática en trabajo de parto que recibe <span class='hy'>prednisolona 10 mg diarios desde hace 6 semanas</span>. ¿Qué agregas durante el parto?",
+ "options": [
+  "Dexametasona 6 mg cada 12 horas",
+  "Hidrocortisona 50 mg cada 6 horas",
+  "Ningún esteroide adicional al oral",
+  "Metilprednisolona 1 g en dosis única"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con 5 mg o más de prednisolona durante las 3 semanas previas, se indica hidrocortisona 50 mg cuatro veces al día en el parto.",
+ "pearl": "Esteroide crónico ≥5 mg: hidrocortisona en el parto.",
+ "trap": "Confiar en la dosis oral habitual durante el estrés del parto.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
+   "texto": "they should receive hydrocortisone 50 mg four times a day during labour"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese esquema es de maduración pulmonar.",
+  "Correcta: previene la insuficiencia suprarrenal.",
+  "No: el eje puede estar suprimido.",
+  "No: dosis de pulso sin indicación."
+ ]
+},
+{
+ "id": "gin-c389",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Asma en el embarazo: uterotónico a evitar",
+ "difficulty": "residencia",
+ "src": "clinmed_asma25",
+ "vignette": "Puérpera <span class='hy'>asmática</span> con hemorragia posparto por atonía. ¿Cuál uterotónico evitas?",
+ "options": [
+  "Dinoprostona",
+  "Oxitocina",
+  "Misoprostol",
+  "Ergometrina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ergometrina y sus derivados pueden causar broncoespasmo; la oxitocina es segura y de elección.",
+ "pearl": "Asma: oxitocina sí, ergometrina no.",
+ "trap": "Aplicar el esquema habitual de atonía sin revisar antecedentes.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: uterotónicos",
+   "texto": "Ergometrine and its derivatives can cause bronchospasm and are generally avoided."
+  },
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: uterotónicos",
+   "texto": "oxytocin can safely be used for induction of labour"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las prostaglandinas E2 pueden usarse.",
+  "No: es la de elección y es segura.",
+  "No: las prostaglandinas E1 pueden usarse.",
+  "Correcta: puede desencadenar broncoespasmo."
+ ]
+},
+{
+ "id": "gin-c390",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Asma en el embarazo: vía del parto",
+ "difficulty": "basica",
+ "src": "clinmed_asma25",
+ "vignette": "Gestante de 39 semanas con <span class='hy'>asma bien controlada</span> y presentación cefálica pregunta si necesita cesárea por su enfermedad. ¿Qué le respondes?",
+ "options": [
+  "Conviene cesárea electiva para evitar la crisis",
+  "La vía del parto se decide solo por razones obstétricas",
+  "El parto vaginal exige suspender los inhaladores",
+  "La cesárea es preferible si ha usado corticoide inhalado"
+ ],
+ "correct": 1,
+ "whyCorrect": "La decisión de cesárea debe basarse solo en consideraciones obstétricas; las crisis durante el parto son poco frecuentes.",
+ "pearl": "El asma por sí sola no indica cesárea.",
+ "trap": "Programar cesárea por miedo a la broncoconstricción.",
+ "cita": [
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
+   "texto": "the decision for a CS should be based on obstetric considerations only"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cirugía no previene la crisis.",
+  "Correcta: el asma no la indica.",
+  "No: los inhaladores se continúan.",
+  "No: el corticoide inhalado no cambia la vía."
+ ]
 }
 ],
   "fichas": [
