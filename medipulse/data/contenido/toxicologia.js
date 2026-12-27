@@ -1227,6 +1227,394 @@ MP_CONTENIDO.agregar({
   "No: no hay envenenamiento que tratar.",
   "Correcta: superó las 4 horas sin síntomas."
  ]
+},
+{
+ "id": "tox-c37",
+ "tipo": "conducta",
+ "topic": "Carbón activado · acetaminofén de liberación inmediata",
+ "difficulty": "residencia",
+ "src": "ctrc_carbon26",
+ "vignette": "Mujer de 60 kg ingirió <span class='hy'>15 g</span> de acetaminofén de liberación inmediata hace <span class='hy'>2 horas</span>. Está alerta y protege la vía aérea. Además de los niveles, ¿qué haces con el carbón activado?",
+ "options": [
+  "Dar 50 g en dosis única",
+  "Omitirlo porque pasó más de una hora",
+  "Dar 50 g cada 4 horas por un día",
+  "Darlo solo si el nivel resulta tóxico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con 200 mg/kg o más de liberación inmediata se recomienda una dosis única hasta 2 horas y se sugiere hasta 3; la dosis en adultos es de 50 g.",
+ "pearl": "La ventana clásica de una hora ya no es un límite fijo.",
+ "trap": "Negar el carbón solo porque pasó más de una hora.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For immediate-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 2 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Dosis",
+   "texto": "The dose of AC for single-dose AC and additional-dose AC is 50 g in adults or 1 g/kg (up to the adult dose) in children."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: dosis y ventana adecuadas.",
+  "No: la recomendación llega hasta 2 horas.",
+  "No: las dosis múltiples no se recomiendan aquí.",
+  "No: esperar el nivel pierde la ventana."
+ ]
+},
+{
+ "id": "tox-c38",
+ "tipo": "datos",
+ "topic": "Carbón activado · acetaminofén de liberación modificada",
+ "difficulty": "dificil",
+ "src": "ctrc_carbon26",
+ "vignette": "Adulto ingirió más de 200 mg/kg de acetaminofén de <span class='hy'>liberación modificada</span>. ¿Hasta cuánto tiempo después se <span class='hy'>recomienda</span> la dosis única de carbón activado?",
+ "options": [
+  "Hasta 1 hora",
+  "Hasta 2 horas",
+  "Hasta 5 horas",
+  "Hasta 12 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para la liberación modificada se recomienda hasta 5 horas y se sugiere hasta 6.",
+ "pearl": "Liberación inmediata: hasta 2 horas recomendado y 3 sugerido.",
+ "trap": "Aplicar la misma ventana a todas las formulaciones.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For modified-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 5 h post-ingestion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la ventana antigua y corta.",
+  "No: corresponde a la liberación inmediata.",
+  "Correcta: la absorción es más lenta.",
+  "No: excede lo recomendado."
+ ]
+},
+{
+ "id": "tox-c39",
+ "tipo": "datos",
+ "topic": "Carbón activado · dosis pediátrica",
+ "difficulty": "basica",
+ "src": "ctrc_carbon26",
+ "vignette": "Niño de <span class='hy'>20 kg</span> con una ingestión en la que está indicado el carbón activado. ¿Qué dosis única corresponde?",
+ "options": [
+  "5 g",
+  "10 g",
+  "20 g",
+  "50 g"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis es de 1 g/kg en niños, sin superar la dosis del adulto (50 g).",
+ "pearl": "La misma dosis sirve para la dosis adicional.",
+ "trap": "Dar a un niño la dosis fija del adulto.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Dosis",
+   "texto": "The dose of AC for single-dose AC and additional-dose AC is 50 g in adults or 1 g/kg (up to the adult dose) in children."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un cuarto de la dosis.",
+  "No: es la mitad de la dosis.",
+  "Correcta: 1 g por kilo.",
+  "No: es la dosis del adulto."
+ ]
+},
+{
+ "id": "tox-c40",
+ "tipo": "conducta",
+ "topic": "Carbón activado · vía aérea no protegida",
+ "difficulty": "basica",
+ "src": "ctrc_carbon26",
+ "vignette": "Hombre con ingestión reciente de varios fármacos, <span class='hy'>somnoliento</span>, con reflejo nauseoso ausente y sin intubar. ¿Qué haces con el carbón activado?",
+ "options": [
+  "Darlo por sonda nasogástrica sin intubar",
+  "No darlo mientras la vía aérea esté desprotegida",
+  "Darlo por boca con ayuda de enfermería",
+  "Dar la mitad de la dosis por boca"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay recomendación fuerte contra el carbón en pacientes sin reflejos protectores de la vía aérea que no estén intubados.",
+ "pearl": "También se evita si se prevé que los reflejos se pierdan.",
+ "trap": "Pensar que la sonda evita la broncoaspiración.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Contraindicaciones",
+   "texto": "We make a strong recommendation against the administration of AC in patients with absent airway protective reflexes who are not endotracheally intubated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la sonda sin intubar no protege.",
+  "Correcta: el riesgo de aspiración manda.",
+  "No: el riesgo es el mismo.",
+  "No: reducir la dosis no elimina el riesgo."
+ ]
+},
+{
+ "id": "tox-c41",
+ "tipo": "conducta",
+ "topic": "Carbón activado · intubar solo para darlo",
+ "difficulty": "dificil",
+ "src": "ctrc_carbon26",
+ "vignette": "Paciente consciente que <span class='hy'>se niega a tomar</span> carbón activado tras una ingestión de la que no se esperan complicaciones importantes. ¿Qué conducta es correcta?",
+ "options": [
+  "Intubarlo para poder administrarlo",
+  "Pasar sonda nasogástrica sin intubar",
+  "No intubar ni sondar solo para darlo",
+  "Sedarlo y administrarlo por sonda"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se debe intubar solo para dar carbón si no se prevén complicaciones importantes, ni pasar sonda sin intubación con ese único fin.",
+ "pearl": "La intubación tiene hipotensión, desaturación y paro como riesgos.",
+ "trap": "Forzar la descontaminación a cualquier costo.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Intubación",
+   "texto": "Endotracheal intubation should not be performed solely for the purpose of administration of AC in patients not anticipated to develop clinically significant complications of poisoning."
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Sonda",
+   "texto": "Nasogastric or orogastric tube insertion without endotracheal intubation should not be performed solely for the purpose of administration of AC."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo supera el beneficio.",
+  "No: tampoco se recomienda con ese único fin.",
+  "Correcta: el beneficio esperado es bajo.",
+  "No: sedar pone en riesgo la vía aérea."
+ ]
+},
+{
+ "id": "tox-c42",
+ "tipo": "conducta",
+ "topic": "Carbón activado · paciente ya intubado",
+ "difficulty": "residencia",
+ "src": "ctrc_carbon26",
+ "vignette": "Hombre intubado por convulsiones refractarias tras una ingestión masiva de un fármaco <span class='hy'>adsorbible</span>, sin riesgo de perforación ni íleo. ¿Qué es razonable?",
+ "options": [
+  "Evitar el carbón por estar intubado",
+  "Pasar sonda y administrar carbón activado",
+  "Esperar la extubación para darlo por boca",
+  "Administrar jarabe de ipecacuana"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si la intubación está indicada clínicamente, es razonable colocar una sonda nasogástrica u orogástrica para descontaminar con carbón.",
+ "pearl": "La intubación por otra causa cambia el balance riesgo-beneficio a favor.",
+ "trap": "Creer que la intubación contraindica el carbón.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Intubación",
+   "texto": "insertion of a nasogastric or orogastric tube is reasonable to facilitate gastrointestinal decontamination with AC."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la vía aérea protegida lo favorece.",
+  "Correcta: se aprovecha la vía aérea segura.",
+  "No: se pierde la ventana útil.",
+  "No: no es una alternativa recomendada."
+ ]
+},
+{
+ "id": "tox-c43",
+ "tipo": "conducta",
+ "topic": "Carbón activado · litio",
+ "difficulty": "residencia",
+ "src": "ctrc_carbon26",
+ "vignette": "Mujer alerta que ingirió una sobredosis de <span class='hy'>litio</span> hace 1 hora. ¿Qué indicas sobre el carbón activado?",
+ "options": [
+  "Una dosis única de 50 g",
+  "Dosis repetidas cada 4 horas",
+  "Una dosis seguida de otra a las 4 horas",
+  "No administrarlo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El litio prácticamente no se adsorbe al carbón; se recomienda no usarlo en ninguna de sus modalidades.",
+ "pearl": "Tampoco sirve para hierro, etanol, metanol ni etilenglicol.",
+ "trap": "Dar carbón a toda ingestión temprana.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Litio",
+   "texto": "For ingestions of either immediate- or modified-release lithium, we recommend against single-dose AC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no adsorbe el litio.",
+  "No: tampoco aumenta su eliminación.",
+  "No: repetirlo no cambia la adsorción.",
+  "Correcta: solo aportaría riesgo."
+ ]
+},
+{
+ "id": "tox-c44",
+ "tipo": "datos",
+ "topic": "Carbón activado · cuál sí se adsorbe",
+ "difficulty": "residencia",
+ "src": "ctrc_carbon26",
+ "vignette": "¿En cuál de estas ingestiones <span class='hy'>sí</span> puede estar indicado el carbón activado?",
+ "options": [
+  "Sales de hierro",
+  "Etanol",
+  "Salicilatos",
+  "Metanol"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los salicilatos se adsorben bien; para hierro, etanol, metanol y otros alcoholes tóxicos se desaconseja.",
+ "pearl": "Con salicilatos la ventana puede extenderse varias horas según dosis y formulación.",
+ "trap": "Agrupar salicilatos con los tóxicos no adsorbibles.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Salicilatos",
+   "texto": "For ingestions of immediate-release salicylates with a dose threshold of 200 mg/kg, we recommend single-dose AC administration for up to 2 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Hierro",
+   "texto": "For ingestions of iron, we recommend against single-dose AC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se desaconseja.",
+  "No: se absorbe muy rápido y no conviene.",
+  "Correcta: se une bien al carbón.",
+  "No: los alcoholes tóxicos se excluyen."
+ ]
+},
+{
+ "id": "tox-c45",
+ "tipo": "conducta",
+ "topic": "Carbón activado · carbamazepina en dosis alta",
+ "difficulty": "dificil",
+ "src": "ctrc_carbon26",
+ "vignette": "Paciente intubado, con peristalsis presente, tras ingerir <span class='hy'>más de 40 mg/kg</span> de carbamazepina. ¿Qué esquema de carbón se sugiere para aumentar su eliminación?",
+ "options": [
+  "Una dosis única en la primera hora",
+  "Dosis múltiples de carbón activado",
+  "Ninguno, porque no se adsorbe",
+  "Una dosis tras la extubación"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugieren dosis múltiples con más de 40 mg/kg; el esquema repite la dosis cada 4 horas o la mitad cada 2.",
+ "pearl": "Otros candidatos a dosis múltiples: colchicina, dapsona, fenobarbital, fenitoína y teofilina.",
+ "trap": "Quedarse con una sola dosis en un fármaco de absorción prolongada.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Carbamazepina",
+   "texto": "For either immediate-release or modified-release carbamazepine ingestions at a dose threshold of >40 mg/kg, we suggest multiple-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Esquema",
+   "texto": "The multiple-dose AC regimen begins with the same AC dose as for single-dose AC and repeats with that dose every 4 h or a half-dose every 2 h."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no aumenta la eliminación sostenida.",
+  "Correcta: acorta la eliminación.",
+  "No: la carbamazepina sí se adsorbe.",
+  "No: retrasa un tratamiento útil."
+ ]
+},
+{
+ "id": "tox-c46",
+ "tipo": "conducta",
+ "topic": "Carbón activado · absorción que continúa",
+ "difficulty": "dificil",
+ "src": "ctrc_carbon26",
+ "vignette": "Recibió una dosis de carbón tras ingerir salicilatos; horas después los <span class='hy'>niveles siguen subiendo</span>. Alerta, con peristalsis. ¿Qué haces?",
+ "options": [
+  "Administrar jarabe de ipecacuana",
+  "No repetir: la primera dosis basta",
+  "Hacer lavado gástrico tardío",
+  "Administrar una dosis adicional de carbón"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dosis adicional puede darse en cualquier momento tras la primera si hay evidencia o sospecha de absorción continua.",
+ "pearl": "Los niveles que suben sugieren farmacobezoar o liberación prolongada.",
+ "trap": "Pensar que la ventana de tiempo impide repetir.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Dosis adicional",
+   "texto": "can be administered to complete decontamination at any point in time following single-dose AC when there is evidence or suspicion of ongoing absorption."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una alternativa recomendada.",
+  "No: hay fármaco que aún se absorbe.",
+  "No: no es el paso indicado.",
+  "Correcta: completa la descontaminación."
+ ]
+},
+{
+ "id": "tox-c47",
+ "tipo": "conducta",
+ "topic": "Carbón activado · verapamilo de liberación modificada",
+ "difficulty": "residencia",
+ "src": "ctrc_carbon26",
+ "vignette": "Intento de autolesión con <span class='hy'>verapamilo de liberación prolongada</span>, el triple de la dosis habitual. Tensión y frecuencia cardiaca normales tres horas después. ¿Cuál es tu indicación?",
+ "options": [
+  "Carbón activado en dosis única",
+  "Observación sin carbón por el tiempo transcurrido",
+  "Carbón en dosis múltiples de rutina",
+  "Jarabe de ipecacuana y observación"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para diltiazem o verapamilo de liberación modificada con tres dosis terapéuticas se recomienda la dosis única hasta 3 horas y se sugiere hasta 5.",
+ "pearl": "Actuar antes de que aparezcan íleo o inestabilidad.",
+ "trap": "Esperar síntomas, cuando ya puede ser inseguro darlo.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Calcioantagonistas",
+   "texto": "diltiazem, three therapeutic doses; verapamil, three therapeutic doses), we recommend single-dose AC for up to 3 h post-ingestion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: está dentro de la ventana.",
+  "No: aún está en el plazo recomendado.",
+  "No: las dosis múltiples requieren juicio individual.",
+  "No: no es una alternativa recomendada."
+ ]
+},
+{
+ "id": "tox-c48",
+ "tipo": "conducta",
+ "topic": "Carbón activado · apixabán",
+ "difficulty": "dificil",
+ "src": "ctrc_carbon26",
+ "vignette": "Octogenario con fibrilación auricular se confunde de caja y toma <span class='hy'>60 mg de apixabán</span>. Llega a urgencias a las tres horas, sin hemorragias. ¿Cuál es la mejor medida inicial?",
+ "options": [
+  "Hemodiálisis urgente",
+  "Andexanet alfa de inmediato",
+  "Vitamina K intravenosa",
+  "Carbón activado en dosis única"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con apixabán desde 40 mg (o rivaroxabán desde 50 mg) se recomienda carbón hasta 1 hora y se sugiere hasta 4.",
+ "pearl": "En ancianos aplican las mismas indicaciones y contraindicaciones que en adultos.",
+ "trap": "Saltar a la reversión sin sangrado y olvidar la descontaminación.",
+ "cita": [
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Inhibidores del factor Xa",
+   "texto": "For factor Xa inhibitor ingestions at the following dose thresholds (apixaban 40 mg, rivaroxaban 50 mg), we suggest single-dose AC for up to 4 h post-ingestion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el fármaco va muy unido a proteínas.",
+  "No: no hay sangrado que justifique revertir.",
+  "No: no actúa sobre los inhibidores directos.",
+  "Correcta: reduce la absorción restante."
+ ]
 }
 ],
   "fichas": [],

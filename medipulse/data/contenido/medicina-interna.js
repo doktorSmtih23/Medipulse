@@ -40102,6 +40102,413 @@ MP_CONTENIDO.agregar({
   "Correcta: obliga a descartar, entre otras, infección por VIH.",
   "No: se asocia al síndrome de párpado laxo."
  ]
+},
+{
+ "id": "mi-c1239",
+ "tipo": "datos",
+ "topic": "Neumología · Tos crónica: definición por duración",
+ "difficulty": "basica",
+ "src": "nejm_tos25",
+ "vignette": "Adulto consulta por tos. ¿A partir de qué duración se clasifica como <span class='hy'>crónica</span>?",
+ "options": [
+  "Más de 3 semanas",
+  "Más de 8 semanas",
+  "Más de 12 semanas",
+  "Más de 24 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La tos aguda dura menos de 3 semanas, la subaguda de 3 a 8 y la crónica más de 8.",
+ "pearl": "La tos posinfecciosa no debería pasar de 8 semanas.",
+ "trap": "Confundir el límite de la tos aguda con el de la crónica.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Definiciones",
+   "texto": "Acute cough lasts for less than 3 weeks, a subacute cough 3 to 8 weeks, and a chronic cough more than 8 weeks."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: a las 3 semanas pasa a subaguda.",
+  "Correcta: es el punto de corte.",
+  "No: se toma antes el límite de crónica.",
+  "No: esperar tanto retrasa el estudio."
+ ]
+},
+{
+ "id": "mi-c1240",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: tos posinfecciosa que no cede",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Mujer con tos desde una infección respiratoria viral hace <span class='hy'>11 semanas</span>, sin otros hallazgos. ¿Qué corresponde?",
+ "options": [
+  "Esperar, porque la tos posviral dura hasta seis meses",
+  "Dar un segundo ciclo de antibiótico empírico",
+  "Estudiarla como tos crónica sin más demora",
+  "Rotularla como tos refractaria inexplicada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las toses posinfecciosas no deberían durar más de 8 semanas; superado ese plazo no debe demorarse la evaluación.",
+ "pearl": "Antes de llamarla inexplicada hay que estudiarla completa.",
+ "trap": "Atribuir meses de tos a una virosis antigua.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Definiciones",
+   "texto": "postinfectious coughs due to viral, mycoplasma, or chlamydophila infections should not last longer"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: supera el plazo esperado.",
+  "No: no hay datos de infección bacteriana.",
+  "Correcta: ya es crónica.",
+  "No: ese rótulo exige un estudio previo completo."
+ ]
+},
+{
+ "id": "mi-c1241",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Tos crónica: clasificación de la tos que persiste",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Paciente con tos de 6 meses en quien se diagnosticó <span class='hy'>asma</span>; a pesar de tratarla de forma adecuada, la tos continúa. ¿Cómo se clasifica?",
+ "options": [
+  "Tos subaguda posinfecciosa",
+  "Tos crónica inexplicada",
+  "Tos crónica explicada pero refractaria",
+  "Síndrome de tos somática (psicógena)"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si hay una enfermedad asociada a tos y esta persiste pese a tratarla, se denomina explicada pero refractaria.",
+ "pearl": "Inexplicada: estudio completo sin causa encontrada.",
+ "trap": "Usar «inexplicada» cuando sí hay un diagnóstico.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Definiciones",
+   "texto": "If an underlying disorder known to be associated with chronic cough is diagnosed but the cough persists despite treatment of this disorder, the condition is termed explained but refractory chronic cough."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la duración es de meses.",
+  "No: hay una causa identificada.",
+  "Correcta: hay causa y persiste.",
+  "No: es un diagnóstico psiquiátrico de otro tipo."
+ ]
+},
+{
+ "id": "mi-c1242",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: causas simultáneas",
+ "difficulty": "dificil",
+ "src": "nejm_tos25",
+ "vignette": "Hombre con tos crónica tratado por síndrome de tos de vía aérea superior con <span class='hy'>mejoría solo parcial</span>. ¿Qué debe considerar?",
+ "options": [
+  "Que el diagnóstico inicial era errado y suspenderlo",
+  "Que la causa es psicógena y remitir a psiquiatría",
+  "Que ya es una tos refractaria y pedir broncoscopia",
+  "Que coexisten otras causas, como asma o reflujo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El síndrome de vía aérea superior, el reflujo y el asma o bronquitis eosinofílica pueden causar tos de forma simultánea; con respuesta parcial se agrega tratamiento para las otras.",
+ "pearl": "Dos o las tres condiciones pueden coexistir.",
+ "trap": "Retirar un tratamiento que ayudó, en vez de sumar.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "Two or all three of these conditions may be simultaneous causes of cough."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la mejoría parcial apoya que era una de las causas.",
+  "No: es un diagnóstico de exclusión.",
+  "No: falta descartar las causas comunes.",
+  "Correcta: se tratan de forma conjunta."
+ ]
+},
+{
+ "id": "mi-c1243",
+ "tipo": "datos",
+ "topic": "Neumología · Tos crónica: reflujo silente",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Sobre la tos crónica por <span class='hy'>reflujo gastroesofágico</span>, ¿qué afirmación es correcta?",
+ "options": [
+  "La tos puede ser su única manifestación",
+  "Exige pirosis o regurgitación para sospecharla",
+  "Se confirma por el aspecto de las cuerdas vocales",
+  "Se descarta si la pirosis mejora y la tos sigue"
+ ],
+ "correct": 0,
+ "whyCorrect": "La tos puede ser la única manifestación del reflujo, sin síntomas digestivos (reflujo silente).",
+ "pearl": "Los cambios de las cuerdas vocales pueden deberse a la propia tos.",
+ "trap": "Descartar reflujo porque no hay agruras.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "Cough can be the sole manifestation of GERD, without GI symptoms — that is, so-called silent reflux disease."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el llamado reflujo silente.",
+  "No: puede no haber síntomas digestivos.",
+  "No: la laringoscopia no lo diagnostica.",
+  "No: la tos puede persistir aunque mejore la pirosis."
+ ]
+},
+{
+ "id": "mi-c1244",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: tratamiento del reflujo",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Mujer con tos atribuida a reflujo que recibe solo un <span class='hy'>inhibidor de la bomba de protones</span> y persiste igual. ¿Qué ajuste es el más adecuado?",
+ "options": [
+  "Duplicar el inhibidor y esperar sin más cambios",
+  "Cambiarlo por un antiácido de rescate según síntomas",
+  "Sumar medidas de dieta, peso y estilo de vida",
+  "Suspender todo, porque el reflujo queda descartado"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es poco probable que la supresión ácida sola mejore la tos por reflujo; se requieren cambios de dieta y estilo de vida, y puede añadirse un procinético.",
+ "pearl": "También hay reflujo no ácido que causa tos.",
+ "trap": "Creer que el fracaso del inhibidor descarta el reflujo.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "Acid suppression alone is not likely to improve cough due to GERD"
+  },
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Manejo",
+   "texto": "strictly following dietary and lifestyle recommendations requires behavior modifications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el problema no es solo el ácido.",
+  "No: es menos que lo que ya recibe.",
+  "Correcta: el manejo debe ser integral.",
+  "No: la supresión ácida aislada no lo descarta."
+ ]
+},
+{
+ "id": "mi-c1245",
+ "tipo": "datos",
+ "topic": "Neumología · Tos crónica: plazo de respuesta del reflujo",
+ "difficulty": "dificil",
+ "src": "nejm_tos25",
+ "vignette": "Con tratamiento intensivo del reflujo, ¿cuánto puede tardar la tos en <span class='hy'>empezar a disminuir</span>?",
+ "options": [
+  "Hasta 1 semana",
+  "Hasta 2 semanas",
+  "Hasta 4 semanas",
+  "Hasta 3 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede requerir hasta 3 meses de tratamiento intensivo antes de que la tos empiece a ceder y hasta 6 meses para resolver.",
+ "pearl": "Conviene controlar cada 4 a 6 semanas para revisar la adherencia.",
+ "trap": "Declarar fracaso a las dos semanas.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "Successful medical therapy may require up to 3 mo of intensive treatment before cough starts to abate and may require up to 6 mo before cough resolves."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto.",
+  "No: aún no es valorable.",
+  "No: el plazo puede ser mayor.",
+  "Correcta: es el plazo descrito."
+ ]
+},
+{
+ "id": "mi-c1246",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: bronquitis eosinofílica no asmática",
+ "difficulty": "dificil",
+ "src": "nejm_tos25",
+ "vignette": "Paciente no fumador con tos seca crónica, espirometría normal y <span class='hy'>sin hiperreactividad bronquial</span>. Se sospecha bronquitis eosinofílica no asmática. ¿Qué prueba pide?",
+ "options": [
+  "Eosinófilos en esputo o FENO",
+  "Repetir la prueba de metacolina",
+  "pH-metría esofágica de 24 horas",
+  "IgE total y eosinófilos en sangre"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ante esa sospecha se pide la prueba adecuada, como óxido nítrico exhalado (FENO) o eosinofilia en esputo, y se investigan causas ocupacionales o ambientales.",
+ "pearl": "Se diferencia del asma porque no hay hiperreactividad.",
+ "trap": "Descartar toda causa eosinofílica porque la metacolina fue negativa.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "the correct test (e.g., FENO or sputum eosinophilia) should be ordered"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: demuestra la inflamación eosinofílica de la vía aérea.",
+  "No: ya fue negativa y no la detecta.",
+  "No: estudia reflujo.",
+  "No: no demuestran inflamación en la vía aérea."
+ ]
+},
+{
+ "id": "mi-c1247",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Tos crónica: interpretación de la metacolina",
+ "difficulty": "dificil",
+ "src": "nejm_tos25",
+ "vignette": "Hombre con tos crónica tiene una <span class='hy'>prueba de metacolina positiva</span>, pero no mejora con tratamiento para asma. ¿Qué interpreta?",
+ "options": [
+  "El asma queda confirmada y es grave",
+  "La prueba sola puede no diagnosticar asma",
+  "La tos es psicógena y no orgánica",
+  "La prueba descarta otras causas de tos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una prueba de metacolina positiva, sin respuesta al tratamiento antiasmático, puede no ser diagnóstica de asma.",
+ "pearl": "La tos puede ser la única manifestación del asma.",
+ "trap": "Escalar el tratamiento de asma sin buscar otras causas.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "A positive methacholine challenge test alone (i.e., without a positive confirmatory response to asthma treatment) may not be diagnostic of asthma."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta la respuesta confirmatoria.",
+  "Correcta: hay que buscar otras causas.",
+  "No: nada apoya esa conclusión.",
+  "No: la prueba no excluye otras causas."
+ ]
+},
+{
+ "id": "mi-c1248",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: control de seguimiento",
+ "difficulty": "basica",
+ "src": "nejm_tos25",
+ "vignette": "Acaba de iniciar tratamiento para las causas probables de una tos crónica. ¿Cuándo conviene <span class='hy'>reevaluar</span>?",
+ "options": [
+  "En 4 a 6 semanas",
+  "En 6 a 9 meses",
+  "Solo si empeora la tos",
+  "Al cabo de un año"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda control rutinario en 4 a 6 semanas para detectar y corregir barreras en el cumplimiento del tratamiento.",
+ "pearl": "La mala adherencia es causa frecuente de «fracaso».",
+ "trap": "Formular y no volver a ver al paciente.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Fidelidad de la intervención",
+   "texto": "stress the importance of routine follow-up of patients in 4 to 6 weeks"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: permite revisar adherencia y respuesta.",
+  "No: es demasiado tarde.",
+  "No: el control debe ser programado.",
+  "No: se pierde la oportunidad de ajustar."
+ ]
+},
+{
+ "id": "mi-c1249",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: broncoscopia con imágenes normales",
+ "difficulty": "dificil",
+ "src": "nejm_tos25",
+ "vignette": "Paciente con tos persistente pese a tratar las causas comunes, con <span class='hy'>radiografía y tomografía de tórax normales</span>. ¿Qué estudio debe considerarse?",
+ "options": [
+  "Ninguno: imágenes normales descartan lesión",
+  "Gammagrafía de ventilación y perfusión",
+  "Resonancia magnética de cráneo",
+  "Broncoscopia para ver las vías aéreas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La broncoscopia debe considerarse si la tos persiste aun con radiografía y tomografía normales; la vía transnasal permite ver vía aérea alta y baja.",
+ "pearl": "Puede revelar enfermedades no sospechadas de la vía aérea.",
+ "trap": "Cerrar el estudio con una tomografía normal.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tabla 1",
+   "texto": "Bronchoscopy should be considered if cough persists, even when a chest radiograph and CT studies are normal"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las imágenes no ven toda la vía aérea.",
+  "No: busca embolia, no causa de tos.",
+  "No: no es parte del estudio habitual.",
+  "Correcta: busca lesiones no visibles en imágenes."
+ ]
+},
+{
+ "id": "mi-c1250",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Tos crónica: tos en ladrido o ausente al dormir",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Adolescente con tos <span class='hy'>perruna o en graznido</span> que desaparece mientras duerme. ¿Qué puede concluir con esos dos datos?",
+ "options": [
+  "Confirman un síndrome de tos somática",
+  "No bastan para atribuirla a causa psicológica",
+  "Confirman un tic vocal de tipo tos",
+  "Descartan por completo el reflujo y el asma"
+ ],
+ "correct": 1,
+ "whyCorrect": "Ni la ausencia de tos al dormir ni el sonido en ladrido o graznido son patognomónicos de tos somática, tic u otro diagnóstico psicológico.",
+ "pearl": "La tos por causas comunes también suele suprimirse al dormir.",
+ "trap": "Diagnosticar tos psicógena por el sonido.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Causas psicológicas",
+   "texto": "cough with a barking or honking sound is not pathognomonic of somatic cough syndrome or tic cough"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no son patognomónicos.",
+  "Correcta: hay que estudiar otras causas.",
+  "No: tampoco confirman un tic.",
+  "No: no descartan causas orgánicas."
+ ]
+},
+{
+ "id": "mi-c1251",
+ "tipo": "conducta",
+ "topic": "Neumología · Tos crónica: refractaria confirmada: opción no farmacológica",
+ "difficulty": "residencia",
+ "src": "nejm_tos25",
+ "vignette": "Mujer con tos crónica <span class='hy'>refractaria confirmada</span> tras estudio completo en una clínica de tos. ¿Qué tratamiento no farmacológico tiene respaldo de ensayos?",
+ "options": [
+  "Terapia del lenguaje multimodal",
+  "Reposo de voz durante un mes",
+  "Fisioterapia de drenaje postural",
+  "Bloqueo del nervio laríngeo superior"
+ ],
+ "correct": 0,
+ "whyCorrect": "En dos ensayos la terapia del lenguaje multimodal redujo los síntomas y mejoró la calidad de vida frente a consejos de vida saludable.",
+ "pearl": "Incluye educación, técnicas de supresión de la tos y ejercicios respiratorios.",
+ "trap": "Pasar a procedimientos con poca evidencia.",
+ "cita": [
+  {
+   "donde": "Tos crónica inexplicada o refractaria (NEJM, 2025), Tratamiento",
+   "texto": "multimodal speech therapy led to greater decreases in cough-related symptoms and improvements in quality of life."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: tiene ensayos a favor.",
+  "No: no tiene respaldo descrito.",
+  "No: es para manejo de secreciones.",
+  "No: la evidencia es muy limitada y es invasivo."
+ ]
 }
 ],
   "fichas": [
