@@ -1465,6 +1465,169 @@ MP_CONTENIDO.agregar({
   "No: no evalúa la extensión.",
   "No: no resuelve la urgencia actual."
  ]
+},
+{
+ "id": "orl-c44",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: tomografía en la evaluación inicial",
+ "difficulty": "basica",
+ "src": "bsh_hsub26",
+ "vignette": "Mujer de 48 años con hipoacusia unilateral de instalación súbita, otoscopia normal y <span class='hy'>examen neurológico sin alteraciones</span>. En urgencias proponen una tomografía de cráneo. ¿Qué respondes?",
+ "options": [
+  "No pedirla de rutina en este cuadro",
+  "Pedirla simple antes de cualquier tratamiento",
+  "Pedirla con contraste para descartar tumor",
+  "Pedirla solo si hay tinnitus asociado"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la hipoacusia súbita presumiblemente idiopática no se debe pedir tomografía de cráneo de rutina: aporta poco y añade radiación y costos.",
+ "pearl": "Hipoacusia súbita sin signos neurológicos: sin tomografía de rutina.",
+ "trap": "Usar la tomografía como tamizaje retrococlear.",
+ "cita": [
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), tomografía",
+   "texto": "Clinicians should not routinely obtain computed tomography of the head in the initial evaluation of presumed idiopathic SSNHL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: su rendimiento es muy bajo.",
+  "No: retrasa sin aportar.",
+  "No: no es el estudio retrococlear.",
+  "No: el tinnitus no la justifica."
+ ]
+},
+{
+ "id": "orl-c45",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: estudio retrococlear sin resonancia",
+ "difficulty": "residencia",
+ "src": "bsh_hsub26",
+ "vignette": "Paciente con hipoacusia súbita idiopática y <span class='hy'>marcapasos incompatible con resonancia</span>. Debes estudiar una causa retrococlear. ¿Qué es correcto?",
+ "options": [
+  "Potenciales auditivos, sin descartar si son normales",
+  "Potenciales auditivos, que si son normales descartan tumor",
+  "Tomografía simple, que reemplaza a la resonancia",
+  "Ningún estudio, porque el tratamiento no cambia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La resonancia es el método preferido; los potenciales evocados auditivos se consideran si no está disponible o está contraindicada, pero un resultado negativo no descarta enfermedad retrococlear.",
+ "pearl": "Potenciales normales no excluyen un schwannoma.",
+ "trap": "Dar por descartado el tumor con potenciales normales.",
+ "cita": [
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), alternativa",
+   "texto": "Auditory brainstem response may be considered only when MRI is unavailable or contraindicated, but a negative ABR does not fully exclude retrocochlear disease"
+  },
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), resonancia",
+   "texto": "MRI of the internal auditory canals and brain is the preferred method to investigate vestibular schwannoma"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la alternativa con su límite.",
+  "No: un resultado normal no lo excluye.",
+  "No: no sustituye a la resonancia.",
+  "No: hay que buscar causa retrococlear."
+ ]
+},
+{
+ "id": "orl-c46",
+ "tipo": "diagnostico",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: presentación bilateral",
+ "difficulty": "residencia",
+ "src": "bsh_hsub26",
+ "vignette": "Hombre de 40 años con pérdida auditiva neurosensorial <span class='hy'>bilateral</span> de instalación súbita. ¿Cómo interpretas esta presentación?",
+ "options": [
+  "Signo de alarma que exige buscar una causa",
+  "Forma habitual de la variante idiopática",
+  "Hallazgo típico de tapón de cerumen",
+  "Curso benigno que permite solo observar"
+ ],
+ "correct": 0,
+ "whyCorrect": "La hipoacusia súbita bilateral, recurrente o con signos neurológicos es una bandera roja: obliga a buscar causas infecciosas, autoinmunes, vasculares o neurológicas y a remitir con urgencia.",
+ "pearl": "Súbita bilateral, recurrente o con signos neurológicos: bandera roja.",
+ "trap": "Tratarla como la forma idiopática unilateral.",
+ "cita": [
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), banderas rojas",
+   "texto": "Bilateral, recurrent, or neurologically associated sudden hearing loss should be considered clinical red flags"
+  },
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), separación",
+   "texto": "Clinicians should distinguish idiopathic unilateral SSNHL from bilateral, recurrent, and neurologically associated presentations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no es la forma idiopática típica.",
+  "No: la idiopática suele ser unilateral.",
+  "No: el tapón produce pérdida conductiva.",
+  "No: retrasa el diagnóstico de la causa."
+ ]
+},
+{
+ "id": "orl-c47",
+ "tipo": "conducta",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: antivirales y vasodilatadores",
+ "difficulty": "basica",
+ "src": "bsh_hsub26",
+ "vignette": "Paciente con hipoacusia súbita idiopática inicia corticoide y pregunta si debe añadir <span class='hy'>un antiviral o un vasodilatador</span>. ¿Qué indicas?",
+ "options": [
+  "No añadirlos de forma rutinaria",
+  "Añadir aciclovir durante dos semanas",
+  "Añadir pentoxifilina hasta recuperar",
+  "Añadir ambos si hay vértigo"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se deben prescribir de rutina antivirales, trombolíticos, vasodilatadores ni vasoactivos en la forma idiopática, porque no muestran beneficio auditivo consistente y añaden efectos adversos.",
+ "pearl": "Idiopática: corticoide sí; antivirales y vasodilatadores no de rutina.",
+ "trap": "Sumar fármacos por las teorías viral o vascular.",
+ "cita": [
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), no rutinarios",
+   "texto": "Clinicians should not routinely prescribe antivirals, thrombolytics, vasodilators, vasoactive substances, or related agents for idiopathic SSNHL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: sin beneficio demostrado.",
+  "No: el antiviral no es rutinario.",
+  "No: el vasodilatador no es rutinario.",
+  "No: el vértigo no cambia la recomendación."
+ ]
+},
+{
+ "id": "orl-c48",
+ "tipo": "datos",
+ "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: audiometrías de seguimiento",
+ "difficulty": "residencia",
+ "src": "bsh_hsub26",
+ "vignette": "Un paciente completa el tratamiento de una hipoacusia súbita y tiene la audiometría de fin de tratamiento. Contando desde el inicio del cuadro, ¿en qué otros <span class='hy'>momentos</span> debes repetirla?",
+ "options": [
+  "A las 2 semanas y al mes",
+  "A los 2 o 3 meses y a los 6 meses",
+  "A los 6 meses y a los 2 años",
+  "Al año y a los 3 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda audiometría al terminar el tratamiento, a los 2 a 3 meses y dentro de los 6 meses, para documentar la recuperación y detectar cambios tardíos.",
+ "pearl": "Seguimiento: al terminar, a los 2-3 meses y a los 6 meses.",
+ "trap": "Dar de alta tras la primera audiometría de control.",
+ "cita": [
+  {
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), seguimiento",
+   "texto": "Clinicians should obtain follow-up audiometric evaluation after treatment completion, within 2- to 3-months, and within 6-months after SSNHL onset"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto y corto.",
+  "Correcta: son los momentos recomendados.",
+  "No: pierde el control de los 2 a 3 meses.",
+  "No: llega tarde para actuar."
+ ]
 }
 ],
   "fichas": [],

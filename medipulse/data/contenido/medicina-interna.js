@@ -49257,6 +49257,138 @@ MP_CONTENIDO.agregar({
   "No: más dosis aumenta el efecto local.",
   "No: se pierde el control con peor seguridad."
  ]
+},
+{
+ "id": "mi-c1528",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: modalidad de diálisis por hiperfosfatemia",
+ "difficulty": "residencia",
+ "src": "nejm_tls25",
+ "vignette": "Paciente con lisis tumoral establecida, <span class='hy'>hiperfosfatemia marcada, hipocalcemia sintomática y lesión renal aguda</span>. Se decide iniciar terapia de reemplazo renal. ¿Qué modalidad prefieres?",
+ "options": [
+  "Terapia de reemplazo renal continua",
+  "Hemodiálisis intermitente en días alternos",
+  "Diálisis peritoneal automatizada nocturna",
+  "Hemodiálisis intermitente corta diaria"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se prefieren las modalidades continuas porque la remoción de fósforo depende del tiempo, y además evitan el rebote que puede ocurrir tras la hemodiálisis intermitente.",
+ "pearl": "Fósforo: remoción dependiente del tiempo, mejor continua.",
+ "trap": "Elegir intermitente por ser más rápida para todos los solutos.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), modalidad",
+   "texto": "Continuous methods of dialysis are preferred in such patients because the efficacy of phosphorus removal is time dependent"
+  },
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), rebote",
+   "texto": "Continuous dialy- sis also helps prevent rebound hyperphosphate- mia, which can occur after intermittent hemo- dialysis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: remueve fósforo de forma sostenida.",
+  "No: permite rebote del fósforo.",
+  "No: no logra remoción suficiente.",
+  "No: el rebote sigue siendo posible."
+ ]
+},
+{
+ "id": "mi-c1529",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: potasio que no baja con terapia continua",
+ "difficulty": "dificil",
+ "src": "nejm_tls25",
+ "vignette": "Paciente con lisis tumoral masiva en terapia de reemplazo renal continua mantiene el <span class='hy'>potasio en 7,8 mmol/L con QRS ancho</span> pese a las medidas de redistribución. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Añadir hemodiálisis intermitente",
+  "Aumentar solo el diurético de asa",
+  "Cambiar a diálisis peritoneal",
+  "Esperar el efecto del ciclosilicato"
+ ],
+ "correct": 0,
+ "whyCorrect": "En situaciones extremas la terapia continua puede ser insuficiente para el potasio; añadir o sustituir por hemodiálisis intermitente corrige más rápido por sus mayores flujos y dializadores.",
+ "pearl": "Potasio extremo: la hemodiálisis intermitente corrige más rápido.",
+ "trap": "Mantener la terapia continua porque es la preferida para el fósforo.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), insuficiencia",
+   "texto": "Continuous renal replacement therapy for hyperkalemia may be insufficient in extreme situations"
+  },
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), alternativa",
+   "texto": "the addition or substitution of inter- mittent hemodialysis may restore electrolyte bal- ances more quickly"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: depura el potasio con mayor rapidez.",
+  "No: es insuficiente en hiperpotasemia extrema.",
+  "No: su depuración es más lenta.",
+  "No: actúa en el intestino, demasiado lento."
+ ]
+},
+{
+ "id": "mi-c1530",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome de lisis tumoral: hiperuricemia con alopurinol",
+ "difficulty": "residencia",
+ "src": "nejm_tls25",
+ "vignette": "Paciente de <span class='hy'>riesgo bajo</span> en profilaxis con alopurinol desarrolla hiperuricemia por lisis tumoral establecida. No tiene déficit de G6PD. ¿Qué indicas?",
+ "options": [
+  "Una dosis de rasburicasa",
+  "Duplicar el alopurinol",
+  "Bicarbonato intravenoso",
+  "Febuxostat en dosis alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "En pacientes de bajo riesgo que desarrollan hiperuricemia a pesar del alopurinol, el ácido úrico suele normalizarse rápido con una sola dosis de rasburicasa.",
+ "pearl": "Ácido úrico ya elevado: hay que degradarlo, no solo frenar su síntesis.",
+ "trap": "Subir la dosis del inhibidor de la xantina oxidasa.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), rasburicasa",
+   "texto": "uric acid levels generally normalize rapidly after a single dose of rasburicase"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: degrada el ácido úrico ya formado.",
+  "No: no elimina el ácido úrico presente.",
+  "No: no corrige la hiperuricemia establecida.",
+  "No: tampoco degrada el ya formado."
+ ]
+},
+{
+ "id": "mi-c1531",
+ "tipo": "datos",
+ "topic": "Hematología · Síndrome de lisis tumoral: ventana de tiempo para el diagnóstico",
+ "difficulty": "basica",
+ "src": "nejm_tls25",
+ "vignette": "Paciente en inducción presenta alteraciones metabólicas y una convulsión. Para clasificarlo como lisis tumoral clínica, ¿en qué <span class='hy'>ventana respecto al inicio del tratamiento</span> deben cumplirse los criterios?",
+ "options": [
+  "1 día antes a 3 días después",
+  "3 días antes a 7 días después",
+  "5 días antes a 10 días después",
+  "7 días antes a 14 días después"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se exigen al menos dos criterios de laboratorio y uno clínico en un periodo de 24 horas, entre 3 días antes y 7 días después del tratamiento.",
+ "pearl": "Ventana: de 3 días antes a 7 días después.",
+ "trap": "Contar solo lo que ocurre después de la primera infusión.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de lisis tumoral (2025), ventana",
+   "texto": "At least two laboratory criteria and one clinical criterion must be met during a 24-hour period within 3 days be- fore or 7 days after treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la ventana es más amplia.",
+  "Correcta: es la ventana de la definición.",
+  "No: excede la ventana definida.",
+  "No: excede la ventana definida."
+ ]
 }
 ],
   "fichas": [
