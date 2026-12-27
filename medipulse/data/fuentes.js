@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"compend24", t:"2024 Adult Compendium of Physical Activities: A third update of the energy costs of human activities (Herrmann SD, et al.)", r:"J Sport Health Sci 2024;13:6-12. doi:10.1016/j.jshs.2023.10.010", y:2024, k:"review", u:"https://doi.org/10.1016/j.jshs.2023.10.010"},
   {id:"annals_suic25", t:"Assessment and Management of Patients at Risk for Suicide: Synopsis of the 2024 VA/DoD Clinical Practice Guidelines (Brenner LA, et al.)", r:"Ann Intern Med 2025;178:416-425. doi:10.7326/ANNALS-24-01938", y:2025, k:"guideline", u:"https://doi.org/10.7326/ANNALS-24-01938"},
   {id:"nejm_sgb26", t:"Group B Streptococcal Disease (Puopolo KM)", r:"N Engl J Med 2026;394:896-905. doi:10.1056/NEJMra2313146", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2313146"},
   {id:"aha_tep26", t:"2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Creager MA, Barnes GD, Giri J, et al.)", r:"Circulation, 2026", y:2026, k:"guideline"},
