@@ -53564,6 +53564,452 @@ MP_CONTENIDO.agregar({
   "No: no alteran el estado de conciencia.",
   "Correcta: el exceso de agua y la temperatura la apoyan."
  ]
+},
+{
+ "id": "mi-c1661",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del sodio: gravedad de la hiponatremia",
+ "difficulty": "basica",
+ "src": "afp_sodio23",
+ "vignette": "Paciente ambulatorio con sodio sérico de <span class='hy'>127 mEq/L</span>. ¿Cómo se clasifica por su concentración?",
+ "options": [
+  "Grave",
+  "Leve",
+  "Moderada",
+  "Pseudohiponatremia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es leve entre 130 y 134, moderada entre 125 y 129 y grave por debajo de 125 mEq/L.",
+ "pearl": "125 a 129: moderada.",
+ "trap": "Llamar leve a cualquier valor por encima de 125.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), clasificación",
+   "texto": "moderate when 125 to 129 mEq per L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: grave es por debajo de 125.",
+  "No: leve es de 130 a 134.",
+  "Correcta: está en el rango de 125 a 129.",
+  "No: la cifra no define ese artefacto."
+ ]
+},
+{
+ "id": "mi-c1662",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del sodio: síntomas graves",
+ "difficulty": "residencia",
+ "src": "afp_sodio23",
+ "vignette": "Anciana con convulsiones y sodio de <span class='hy'>112 mEq/L</span>; la causa aún no se conoce. ¿Qué hace primero?",
+ "options": [
+  "Administrar solución salina al 0,45%",
+  "Esperar las osmolalidades en suero y orina antes de tratar",
+  "Restringir el agua libre y repetir el sodio en 12 horas",
+  "Infundir solución salina al 3%"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con sodio menor de 125 y síntomas graves se requiere infusión urgente de salina hipertónica al 3%; el tratamiento no debe retrasarse mientras se busca la causa.",
+ "pearl": "Síntomas graves: hipertónica ya, la causa después.",
+ "trap": "Aplazar el tratamiento hasta tener el diagnóstico completo.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), manejo urgente",
+   "texto": "Patients with a sodium concentration of less than 125 mEq per L and severe symptoms require emergency infusions with 3% hypertonic saline"
+  },
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), manejo urgente",
+   "texto": "treatment should not be delayed while a diagnosis is pursued"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el líquido hipotónico baja más el sodio.",
+  "No: retrasa un tratamiento vital.",
+  "No: es insuficiente con convulsiones.",
+  "Correcta: es la emergencia con indicación clara."
+ ]
+},
+{
+ "id": "mi-c1663",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del sodio: corrección demasiado rápida",
+ "difficulty": "residencia",
+ "src": "afp_sodio23",
+ "vignette": "Al reponer sodio en una hiponatremia se calcula cuidadosamente el ritmo. ¿Qué complicación se busca <span class='hy'>evitar al no corregir muy rápido</span>?",
+ "options": [
+  "Hipercalemia de rebote",
+  "Edema cerebral por agua",
+  "Desmielinización osmótica",
+  "Acidosis láctica tipo B"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las calculadoras de reposición ayudan a evitar una corrección demasiado rápida, que puede causar el síndrome de desmielinización osmótica.",
+ "pearl": "Sodio: corregir rápido puede desmielinizar.",
+ "trap": "Temer solo el edema cerebral, que es del descenso rápido.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), complicación",
+   "texto": "avoid overly rapid correction of sodium concentration, which can cause osmotic demyelination syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se relaciona con este proceso.",
+  "No: aparece al bajar la osmolalidad.",
+  "Correcta: es el riesgo de la corrección rápida.",
+  "No: no es consecuencia de corregir sodio."
+ ]
+},
+{
+ "id": "mi-c1664",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del sodio: hiponatremia hipovolémica",
+ "difficulty": "basica",
+ "src": "afp_sodio23",
+ "vignette": "Hombre con vómitos y diarrea, mucosas secas e hipotensión ortostática, <span class='hy'>sodio de 128</span> y sin síntomas neurológicos. ¿Qué líquido indica?",
+ "options": [
+  "Un vaptán intravenoso",
+  "Restricción de agua libre",
+  "Tabletas de sal sin líquidos",
+  "Solución salina al 0,9%"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hiponatremia hipovolémica se trata con infusiones de salina normal.",
+ "pearl": "Hipovolémica: salina normal.",
+ "trap": "Restringir agua a un paciente deshidratado.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), hipovolémica",
+   "texto": "Hypovolemic hyponatremia is treated with normal saline infusions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agravaría la depleción.",
+  "No: es para el paciente euvolémico.",
+  "No: no repone el volumen perdido.",
+  "Correcta: repone volumen y sodio."
+ ]
+},
+{
+ "id": "mi-c1665",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del potasio: vía de reposición",
+ "difficulty": "dificil",
+ "src": "afp_potasio23",
+ "vignette": "Paciente con debilidad muscular marcada y potasio de <span class='hy'>2,3 mEq/L</span>, con ondas U en el electrocardiograma. ¿Cómo lo maneja?",
+ "options": [
+  "Dieta rica en potasio y alta temprana",
+  "Potasio por vía oral y control ambulatorio en una semana",
+  "Reposición urgente por vía intravenosa",
+  "Suspender diurético y no reponer nada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Son criterios de urgencia un potasio de 2,5 o menos, cambios electrocardiográficos o síntomas neuromusculares; la vía oral se prefiere solo si el potasio es mayor de 2,5 y el tubo digestivo funciona.",
+ "pearl": "K 2,5 o menos, ECG alterado o debilidad: urgente.",
+ "trap": "Preferir la vía oral aun con criterios de gravedad.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), criterios de urgencia",
+   "texto": "Severe features of hypokalemia that require urgent treatment include a serum potassium level of 2.5 mEq per L or less, electrocardiography abnormalities, or neuromuscular symptoms"
+  },
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), vía",
+   "texto": "An oral route is preferred if the patient has a functioning gastrointestinal tract and a serum potassium level greater than 2.5 mEq per L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la dieta no corrige un déficit grave.",
+  "No: es demasiado lento para este cuadro.",
+  "Correcta: reúne los tres criterios de gravedad.",
+  "No: deja el riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c1666",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del potasio: electrocardiograma e hiperpotasemia",
+ "difficulty": "residencia",
+ "src": "afp_potasio23",
+ "vignette": "Un interno afirma que un electrocardiograma normal <span class='hy'>descarta una hiperpotasemia importante</span>. ¿Qué le corrige?",
+ "options": [
+  "El trazado solo cambia en la enfermedad renal",
+  "El trazado cambia a partir de 5,5 mEq/L de potasio",
+  "El trazado es más sensible que el laboratorio",
+  "El trazado puede no correlacionar con el nivel sérico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El electrocardiograma identifica trastornos de conducción, pero puede no correlacionar con la cifra de potasio; se trata de urgencia si hay síntomas o cambios.",
+ "pearl": "ECG normal no descarta hiperpotasemia.",
+ "trap": "Usar el trazado como sustituto de la medición.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), electrocardiograma",
+   "texto": "Electrocardiography identifies cardiac conduction disturbances but may not correlate with serum potassium levels"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre en otros contextos.",
+  "No: no hay un umbral fiable.",
+  "No: el laboratorio es el que mide.",
+  "Correcta: puede haber potasio alto sin cambios."
+ ]
+},
+{
+ "id": "mi-c1667",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos ácido-base: alcalosis metabólica",
+ "difficulty": "residencia",
+ "src": "afp_acidbase25",
+ "vignette": "Paciente con <span class='hy'>alcalosis metabólica</span> y compensación adecuada. ¿Qué medición orienta el paso siguiente?",
+ "options": [
+  "Brecha osmolal en suero",
+  "Brecha aniónica urinaria",
+  "Cloro en orina",
+  "Lactato arterial"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estudio de la alcalosis metabólica empieza midiendo el cloro urinario para saber si es por depleción de cloro.",
+ "pearl": "Alcalosis metabólica: cloro urinario.",
+ "trap": "Aplicar las brechas propias de la acidosis.",
+ "cita": [
+  {
+   "donde": "Revisión de interpretación ácido-base (Am Fam Physician 2025), alcalosis metabólica",
+   "texto": "Metabolic alkalosis assessment begins with measuring urine chloride levels"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa en acidosis con brecha aniónica.",
+  "No: se usa en acidosis sin brecha aniónica.",
+  "Correcta: separa las que dependen de cloro.",
+  "No: no clasifica la alcalosis."
+ ]
+},
+{
+ "id": "mi-c1668",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos ácido-base: acidosis con brecha elevada",
+ "difficulty": "dificil",
+ "src": "afp_acidbase25",
+ "vignette": "Hombre con acidosis metabólica y <span class='hy'>brecha aniónica elevada</span>. Además del análisis delta-delta, ¿qué cálculo se debe hacer?",
+ "options": [
+  "Gradiente alvéolo-arterial",
+  "Brecha aniónica urinaria",
+  "Cloro urinario",
+  "Brecha osmolal"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evaluación de la acidosis con brecha aniónica elevada incluye la brecha osmolal y el análisis delta-delta; la brecha urinaria corresponde a la acidosis sin brecha.",
+ "pearl": "Brecha alta: calcular la osmolal.",
+ "trap": "Pedir la brecha urinaria, propia de la acidosis hiperclorémica.",
+ "cita": [
+  {
+   "donde": "Revisión de interpretación ácido-base (Am Fam Physician 2025), acidosis con brecha",
+   "texto": "The evaluation for anion gap metabolic acidosis includes calculating the osmolal gap and conducting a gap-gap analysis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: evalúa oxigenación.",
+  "No: es para la acidosis sin brecha.",
+  "No: es para la alcalosis metabólica.",
+  "Correcta: busca tóxicos osmóticos."
+ ]
+},
+{
+ "id": "mi-c1669",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: disnea y dolor intensos",
+ "difficulty": "basica",
+ "src": "afp_paliat25",
+ "vignette": "Paciente con cáncer avanzado en cuidado al final de la vida con <span class='hy'>disnea y dolor intensos</span>. ¿Cuál es el pilar del tratamiento?",
+ "options": [
+  "Antiinflamatorios no esteroideos",
+  "Benzodiazepinas",
+  "Opioides",
+  "Corticoides inhalados"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para el dolor y la disnea intensos los opioides son el pilar, equilibrando eficacia y efectos adversos según los valores del paciente.",
+ "pearl": "Dolor y disnea graves al final de la vida: opioide.",
+ "trap": "Evitar el opioide por temor y dejar al paciente sin alivio.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), tratamiento",
+   "texto": "For severe pain and dyspnea, opioids are the mainstay of treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: insuficientes ante síntomas intensos.",
+  "No: sirven para la ansiedad, no como base.",
+  "Correcta: alivian ambos síntomas.",
+  "No: no alivian esta disnea."
+ ]
+},
+{
+ "id": "mi-c1670",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: estreñimiento por opioide",
+ "difficulty": "residencia",
+ "src": "afp_paliat25",
+ "vignette": "Se inicia morfina en un paciente paliativo. ¿Cómo se aborda el <span class='hy'>estreñimiento</span> esperado?",
+ "options": [
+  "Suspender el opioide al primer día sin deposición",
+  "Solo fibra y líquidos hasta que aparezca",
+  "Enema diario como primera medida preventiva",
+  "Laxante osmótico y estimulante desde el inicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estreñimiento debe prevenirse o tratarse pronto con laxantes osmóticos y estimulantes; el cuadro grave inducido por opioide puede requerir enemas, procinéticos o antagonistas mu.",
+ "pearl": "Con el opioide va el laxante.",
+ "trap": "Esperar a que se instale antes de tratarlo.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), estreñimiento",
+   "texto": "Constipation should be prevented or treated quickly with osmotic and stimulant laxatives"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: priva de analgesia sin necesidad.",
+  "No: es insuficiente con opioides.",
+  "No: queda para los casos graves.",
+  "Correcta: previene con la combinación adecuada."
+ ]
+},
+{
+ "id": "mi-c1671",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: anorexia",
+ "difficulty": "residencia",
+ "src": "afp_paliat25",
+ "vignette": "Paciente terminal come muy poco, <span class='hy'>sin molestia por ello</span>, y la familia pide un estimulante del apetito. ¿Qué es lo adecuado?",
+ "options": [
+  "Indicar nutrición parenteral total",
+  "Iniciar un estimulante del apetito de inmediato",
+  "Explicar que puede no requerir tratamiento",
+  "Poner sonda nasogástrica para alimentar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La anorexia es muy común al final de la vida y puede no necesitar tratamiento si no causa sufrimiento; los estimulantes se consideran después de abordar disfagia, dispepsia, náusea y estreñimiento.",
+ "pearl": "Sin sufrimiento, la anorexia no se trata por sí sola.",
+ "trap": "Medicar o alimentar por la angustia de la familia.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), anorexia",
+   "texto": "Anorexia is extremely common at the end of life and may not warrant specific treatment in the absence of distress"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: invasiva y sin beneficio esperado.",
+  "No: antes se corrigen otras causas.",
+  "Correcta: respeta el proceso y el confort.",
+  "No: añade molestias sin indicación."
+ ]
+},
+{
+ "id": "mi-c1672",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: delirium",
+ "difficulty": "dificil",
+ "src": "afp_paliat25",
+ "vignette": "Anciano en cuidado paliativo con <span class='hy'>confusión fluctuante</span> de aparición reciente, que toma varios fármacos sedantes. ¿Qué hace primero?",
+ "options": [
+  "Sujetar al paciente a la cama",
+  "Aumentar la dosis de benzodiazepina",
+  "Iniciar antipsicótico a dosis plena",
+  "Retirar fármacos causantes y reorientar"
+ ],
+ "correct": 3,
+ "whyCorrect": "El reconocimiento temprano del delirium, la reducción de fármacos causantes y la reorientación frecuente pueden disminuir la necesidad de psicotrópicos.",
+ "pearl": "Delirium: primero quitar causas y reorientar.",
+ "trap": "Sedar más con lo que probablemente lo provoca.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), delirium",
+   "texto": "Early recognition of delirium, reduction of offending medications, and frequent reorientation may reduce the need for psychotropic medications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta agitación y daño.",
+  "No: puede empeorar el delirium.",
+  "No: no es el primer paso.",
+  "Correcta: actúa sobre la causa sin más sedación."
+ ]
+},
+{
+ "id": "mi-c1673",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre de origen desconocido: causa reumática más frecuente",
+ "difficulty": "dificil",
+ "src": "betrains_fod22",
+ "vignette": "Adulto con fiebre prolongada en quien el estudio apunta a una <span class='hy'>enfermedad reumática</span>. ¿Cuál es la más frecuente en este contexto?",
+ "options": [
+  "Lupus eritematoso sistémico",
+  "Arteritis de células gigantes",
+  "Enfermedad de Still del adulto",
+  "Artritis reumatoide seropositiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las enfermedades reumáticas explican cerca del 22% de los casos; entre ellas predominan la enfermedad de Still del adulto, luego la arteritis de células gigantes y el lupus.",
+ "pearl": "Fiebre sin origen y causa reumática: pensar primero en Still.",
+ "trap": "Pensar antes en lupus o artritis reumatoide.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de enfermedades reumáticas en fiebre de origen desconocido (Semin Arthritis Rheum 2022), frecuencia",
+   "texto": "Adult-onset Still's disease (22.8% [95%CI 18.4-27.9%]), giant cell arteritis (11.4% [95%CI 8.0-16.3%]), and systemic lupus erythematosus (11.1% [95%CI 9.0-13.8%]) were the most frequent disorders"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocupa el tercer lugar.",
+  "No: ocupa el segundo lugar.",
+  "Correcta: encabeza la lista.",
+  "No: no figura entre las principales."
+ ]
+},
+{
+ "id": "mi-c1674",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre de origen desconocido: imagen molecular preferida",
+ "difficulty": "residencia",
+ "src": "vanrijsewijk_fod23",
+ "vignette": "Paciente con fiebre de origen desconocido y estudios básicos sin diagnóstico. Se dispone de medicina nuclear. ¿Qué <span class='hy'>imagen molecular</span> es la preferida?",
+ "options": [
+  "Gammagrafía ósea con tecnecio",
+  "Gammagrafía con galio 67",
+  "Gammagrafía con leucocitos marcados",
+  "PET/TC con 18F-FDG"
+ ],
+ "correct": 3,
+ "whyCorrect": "La PET/TC con FDG es la técnica molecular preferida por su rendimiento y menor duración; galio y leucocitos marcados se consideran solo si no está disponible.",
+ "pearl": "Fiebre sin foco: PET/TC con FDG.",
+ "trap": "Pedir de entrada las gammagrafías, de menor rendimiento o alternativas.",
+ "cita": [
+  {
+   "donde": "Revisión de imagen molecular en fiebre de origen desconocido (Semin Nucl Med 2023), imagen",
+   "texto": "it is therefore the preferred molecular diagnostic imaging technique"
+  },
+  {
+   "donde": "Revisión de imagen molecular en fiebre de origen desconocido (Semin Nucl Med 2023), imagen",
+   "texto": "can only be considered if ^18^F-FDG PET/CT is not available"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no evalúa el foco febril en general.",
+  "No: su sensibilidad es baja.",
+  "No: es alternativa si no hay PET/TC.",
+  "Correcta: es la de elección."
+ ]
 }
 ],
   "fichas": [
