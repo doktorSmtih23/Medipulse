@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ernica_hd26", t:"Updated ERNICA guidelines for the management of rectosigmoid Hirschsprung's disease 2025 (Rossi D, Irvine W, Granström AL, et al.)", r:"J Pediatr Gastroenterol Nutr 2026;83(1):185-207. doi:10.1002/jpn3.70442", y:2026, k:"guideline", u:"https://doi.org/10.1002/jpn3.70442"},
   {id:"adc_pert25", t:"Fifteen-minute consultation: A guide to pertussis (Purcell R, Heininger U, Buttery J)", r:"Arch Dis Child Educ Pract Ed 2025;110(6):250-254. doi:10.1136/archdischild-2024-327134", y:2025, k:"review", u:"https://doi.org/10.1136/archdischild-2024-327134"},
   {id:"anc_cloz26", t:"Absolute neutrophil count and adverse drug reaction monitoring during clozapine treatment: consensus guidelines from a global Delphi panel (Siskind D, Northwood K, Pillinger T, et al.)", r:"Lancet Psychiatry 2026;13:77-86. doi:10.1016/S2215-0366(25)00098-7", y:2026, k:"guideline", u:"https://doi.org/10.1016/S2215-0366(25)00098-7"},
   {id:"acta_salm26", t:"Antibiotic Treatment Duration for Salmonella Osteoarticular Infections in Children: A Systematic Review and Comparative Study (Højagergaard MA et al.)", r:"Acta Paediatr 2026;115(8):1625-1633. doi:10.1111/apa.70560", y:2026, k:"review", u:"https://doi.org/10.1111/apa.70560"},

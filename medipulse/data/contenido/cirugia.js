@@ -9609,6 +9609,262 @@ MP_CONTENIDO.agregar({
   "No: lesiona el tejido no cerrado.",
   "No: la herida requiere su cuidado."
  ]
+},
+{
+ "id": "cir-c309",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: recién nacido que no evacúa meconio",
+ "difficulty": "basica",
+ "src": "ernica_hd26",
+ "vignette": "Recién nacido a término que a las <span class='hy'>40 horas no ha expulsado meconio</span>, con abdomen distendido y vómito bilioso. ¿Qué estudio confirma la enfermedad que sospechas?",
+ "options": [
+  "Manometría anorrectal como prueba definitiva",
+  "Colon por enema con medio de contraste",
+  "Biopsia rectal con submucosa suficiente",
+  "Ecografía abdominal con Doppler"
+ ],
+ "correct": 2,
+ "whyCorrect": "La tríada de paso tardío de meconio, distensión y vómito bilioso indica biopsia rectal, y el diagnóstico debe basarse en la histología.",
+ "pearl": "Hirschsprung se confirma con histología rectal.",
+ "trap": "Dar el diagnóstico por hecho con el colon por enema.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, indicación",
+   "texto": "The classic triad of symptoms is delayed passage of meconium (>24 h in a term infant), abdominal distension, and bilious vomiting."
+  },
+  {
+   "donde": "ERNICA, guía de Hirschsprung, confirmación",
+   "texto": "The diagnosis of HSCR should be based on representative rectal histology and should be confirmed before pull‐through surgery."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: orienta, pero no reemplaza la histología.",
+  "No: sugiere el nivel, no confirma.",
+  "Correcta: es la base del diagnóstico.",
+  "No: no evalúa las células ganglionares."
+ ]
+},
+{
+ "id": "cir-c310",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Hirschsprung: de dónde tomar la biopsia",
+ "difficulty": "dificil",
+ "src": "ernica_hd26",
+ "vignette": "Vas a tomar una biopsia rectal por succión en un lactante con sospecha de Hirschsprung. ¿A qué <span class='hy'>distancia mínima por encima de la línea dentada</span> debe tomarse en la pared posterior o lateral?",
+ "options": [
+  "0,5 cm",
+  "2 cm",
+  "6 cm",
+  "10 cm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las biopsias se toman de la pared posterior o lateral, al menos 2 cm por encima de la línea dentada o a 3 cm del orificio anal, con submucosa representativa.",
+ "pearl": "Biopsia: 2 cm sobre la línea dentada.",
+ "trap": "Tomarla muy baja, donde la escasez de ganglios es normal.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, sitio de biopsia",
+   "texto": "Biopsies should be taken from the posterior and/or lateral rectal wall at least 2 cm proximal to the dentate line or 3 cm from the anal orifice, and must contain a representative amount of submucosa."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: a esa altura hay hipoganglionosis fisiológica.",
+  "Correcta: es la distancia mínima indicada.",
+  "No: es más alta de lo requerido.",
+  "No: ya no evalúa el segmento distal."
+ ]
+},
+{
+ "id": "cir-c311",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Hirschsprung: lectura de la histología",
+ "difficulty": "avanzada",
+ "src": "ernica_hd26",
+ "vignette": "En la biopsia rectal de un prematuro no se ven células ganglionares con hematoxilina-eosina. Se agregan tinciones. ¿Qué patrón <span class='hy'>apoya Hirschsprung</span>?",
+ "options": [
+  "Calretinina positiva y acetilcolinesterasa baja",
+  "Calretinina positiva y acetilcolinesterasa alta",
+  "Calretinina negativa y acetilcolinesterasa baja",
+  "Calretinina negativa y acetilcolinesterasa alta"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la enfermedad de Hirschsprung la actividad de acetilcolinesterasa está aumentada y la inmunotinción de calretinina es negativa.",
+ "pearl": "Sin calretinina y con acetilcolinesterasa alta: Hirschsprung.",
+ "trap": "Invertir el sentido de la calretinina.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, tinciones",
+   "texto": "In HSCR, acetylcholinesterase activity is increased, and calretinin immunohistochemistry is negative."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el patrón de un intestino con inervación.",
+  "No: la calretinina positiva va en contra.",
+  "No: falta el aumento de la enzima.",
+  "Correcta: es el patrón descrito."
+ ]
+},
+{
+ "id": "cir-c312",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: manejo mientras llega la cirugía",
+ "difficulty": "residencia",
+ "src": "ernica_hd26",
+ "vignette": "Neonato con Hirschsprung rectosigmoideo confirmado, estable, con descenso programado en unas semanas. ¿Cómo mantienes <span class='hy'>descomprimido el colon</span> mientras tanto?",
+ "options": [
+  "Irrigaciones rectales con solución salina cada día",
+  "Dilataciones anales con bujías cada semana",
+  "Ileostomía de entrada antes del alta",
+  "Laxantes osmóticos orales a dosis altas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes del descenso definitivo se hacen irrigaciones rectales con salina de una a tres veces al día.",
+ "pearl": "Puente a la cirugía: irrigaciones con salina.",
+ "trap": "Operar una derivación sin haber intentado irrigar.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, preoperatorio",
+   "texto": "Patients should receive saline rectal irrigations 1–3 times per day to decompress the bowel until the definitive pull‐through operation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la medida recomendada.",
+  "No: no descomprime el segmento sin ganglios.",
+  "No: se reserva para fallo de las irrigaciones.",
+  "No: empujan contra un segmento que no se relaja."
+ ]
+},
+{
+ "id": "cir-c313",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: cuándo hacer un estoma",
+ "difficulty": "residencia",
+ "src": "ernica_hd26",
+ "vignette": "Lactante con Hirschsprung en espera de cirugía. Pese a irrigaciones bien hechas sigue muy distendido y la <span class='hy'>enterocolitis no responde</span> al tratamiento médico. ¿Qué sigue?",
+ "options": [
+  "Descenso transanal de urgencia ese mismo día",
+  "Confeccionar un estoma, en principio ileostomía",
+  "Aumentar las irrigaciones y esperar dos semanas",
+  "Inyectar toxina botulínica en el esfínter anal"
+ ],
+ "correct": 1,
+ "whyCorrect": "El estoma está indicado si las irrigaciones no descomprimen, si la enterocolitis no responde o si hay perforación; el nivel empírico más seguro es la ileostomía.",
+ "pearl": "Fallo de irrigaciones o enterocolitis refractaria: estoma.",
+ "trap": "Forzar el descenso en un niño séptico.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, estoma",
+   "texto": "A stoma is indicated if rectal irrigations do not sufficiently decompress the bowel, or there are complications such as enterocolitis unresponsive to non‐operative treatment, or bowel perforation."
+  },
+  {
+   "donde": "ERNICA, guía de Hirschsprung, nivel",
+   "texto": "The safest empiric level is an ileostomy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es momento de la reconstrucción.",
+  "Correcta: es la indicación y el nivel seguro.",
+  "No: ya fracasó el manejo conservador.",
+  "No: no resuelve la urgencia."
+ ]
+},
+{
+ "id": "cir-c314",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: enterocolitis leve",
+ "difficulty": "dificil",
+ "src": "ernica_hd26",
+ "vignette": "Niño de 3 años operado de Hirschsprung, con diarrea y leve distensión, <span class='hy'>bien hidratado, electrolitos y reactantes normales</span>. ¿Qué manejo puede ser apropiado?",
+ "options": [
+  "Laparotomía exploradora de urgencia",
+  "Loperamida y control en una semana",
+  "Ambulatorio: hidratación oral, metronidazol e irrigaciones",
+  "Ingreso a cuidados intensivos con triple antibiótico intravenoso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con síntomas leves, sin alteración hidroelectrolítica y con marcadores normales, puede manejarse ambulatoriamente con hidratación oral, con o sin metronidazol oral, e irrigaciones, con ingreso si no mejora.",
+ "pearl": "Enterocolitis leve: puede ser ambulatoria, con control estrecho.",
+ "trap": "Frenar la diarrea con antidiarreicos.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, enterocolitis leve",
+   "texto": "In mild symptoms with no fluid or electrolyte balance disturbance and normal inflammatory markers, outpatient treatment with oral hydration +/− oral metronidazole and rectal irrigations may be appropriate, but prompt admission is indicated if symptoms do not improve."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay signos quirúrgicos.",
+  "No: el antidiarreico favorece la estasis.",
+  "Correcta: cumple los criterios de levedad.",
+  "No: excede la gravedad actual."
+ ]
+},
+{
+ "id": "cir-c315",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: obstrucción persistente tras el descenso",
+ "difficulty": "avanzada",
+ "src": "ernica_hd26",
+ "vignette": "Niña operada de Hirschsprung con <span class='hy'>episodios repetidos de enterocolitis</span> y obstrucción distal. El examen rectal y el colon por enema descartan causa mecánica. ¿Qué opción está recomendada?",
+ "options": [
+  "Repetir de inmediato el descenso por vía abdominal",
+  "Dilataciones preventivas diarias en casa",
+  "Toxina botulínica en el espacio interesfinteriano",
+  "Antibiótico oral continuo de por vida"
+ ],
+ "correct": 2,
+ "whyCorrect": "La toxina botulínica interesfinteriana se recomienda en síntomas recurrentes o persistentes de obstrucción de salida o de enterocolitis; puede requerir repetirse cada tres a seis meses.",
+ "pearl": "Obstrucción funcional de salida: toxina botulínica.",
+ "trap": "Reoperar antes de descartar causas tratables.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, toxina botulínica",
+   "texto": "Intersphincteric botulinum toxin injections are recommended for patients with recurrent or persistent symptoms of outlet obstruction and/or HAEC."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: antes van medidas menos agresivas.",
+  "No: las preventivas ya no se recomiendan.",
+  "Correcta: es la recomendación para este cuadro.",
+  "No: no trata la falta de relajación."
+ ]
+},
+{
+ "id": "cir-c316",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Hirschsprung: dilataciones de rutina",
+ "difficulty": "dificil",
+ "src": "ernica_hd26",
+ "vignette": "Lactante de 2 meses con descenso sin complicaciones y anastomosis de calibre adecuado. Los padres preguntan si deben <span class='hy'>dilatar el ano en casa para prevenir estenosis</span>. ¿Qué respondes?",
+ "options": [
+  "Sí, a diario durante seis meses",
+  "No se recomiendan las dilataciones preventivas",
+  "Sí, semanales hasta el control de esfínteres",
+  "Solo si el niño recibe leche de fórmula"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las dilataciones preventivas de rutina tras el descenso no se recomiendan: no han demostrado prevenir estenosis, enterocolitis ni estreñimiento y pueden causar daño.",
+ "pearl": "Sin estenosis, no se dilata.",
+ "trap": "Mantener el viejo protocolo de dilataciones.",
+ "cita": [
+  {
+   "donde": "ERNICA, guía de Hirschsprung, posoperatorio",
+   "texto": "Routine preventive dilatations after pull‐through surgery in HSCR patients are not recommended, as current evidence does not support their effectiveness in preventing stenosis, HAEC, or constipation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: carece de beneficio demostrado.",
+  "Correcta: es la recomendación actual.",
+  "No: prolonga un procedimiento doloroso sin beneficio.",
+  "No: la alimentación no define la indicación."
+ ]
 }
 ],
   "fichas": [
