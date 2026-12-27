@@ -51677,6 +51677,165 @@ MP_CONTENIDO.agregar({
   "No: riesgo de daño neurológico.",
   "No: riesgo de daño neurológico."
  ]
+},
+{
+ "id": "mi-c1604",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: paracentesis al hospitalizar",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 57 años con cirrosis y ascitis conocida, hospitalizado por deshidratación. <span class='hy'>Está afebril y sin dolor abdominal</span>. ¿Qué haces con respecto a la ascitis?",
+ "options": [
+  "Pedir ecografía y puncionar si el líquido crece",
+  "Hacer paracentesis si aparece fiebre o dolor",
+  "Iniciar ceftriaxona empírica sin puncionar",
+  "Hacer paracentesis diagnóstica al ingreso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Hasta un tercio de las peritonitis bacterianas espontáneas cursan sin fiebre ni dolor; por eso se punciona a todo hospitalizado con cirrosis y ascitis.",
+ "pearl": "Cirrótico con ascitis que se hospitaliza: paracentesis, con o sin síntomas.",
+ "trap": "Esperar fiebre o dolor para puncionar.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: paracentesis",
+   "texto": "Up to one-third of patients with spontaneous bacterial peritonitis do not have fever or pain. Therefore, diagnostic paracentesis is recommended for all hospitalized patients with cirrhosis and ascites."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el volumen no indica si hay infección.",
+  "No: un tercio no presenta fiebre ni dolor.",
+  "No: trata sin diagnóstico y sin cultivo.",
+  "Correcta: detecta una infección que puede ser silenciosa."
+ ]
+},
+{
+ "id": "mi-c1605",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: profilaxis tras peritonitis bacteriana",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 61 años con cirrosis y ascitis termina el tratamiento de su <span class='hy'>primer episodio de peritonitis bacteriana espontánea</span>. Está asintomática. ¿Qué indicas al egreso?",
+ "options": [
+  "Un ciclo mensual de ceftriaxona intravenosa",
+  "Control clínico y paracentesis solo si hay fiebre",
+  "Infusiones semanales de albúmina sin antibiótico",
+  "Antibiótico oral supresivo de forma continuada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Después del primer episodio se deja profilaxis secundaria con un antibiótico oral, como trimetoprim-sulfametoxazol o ciprofloxacino.",
+ "pearl": "Tras una peritonitis espontánea: profilaxis oral secundaria.",
+ "trap": "Dar de alta sin profilaxis porque ya está asintomática.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: profilaxis",
+   "texto": "After a first episode of spontaneous bacterial peritonitis, patients should receive secondary prophylaxis with suppressive oral antibiotics (eg, trimethoprim/sulfamethoxazole or ciprofloxacin)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la profilaxis recomendada es oral y continua.",
+  "No: deja al paciente sin prevenir la recurrencia.",
+  "No: la albúmina no reemplaza la profilaxis.",
+  "Correcta: es la profilaxis secundaria indicada."
+ ]
+},
+{
+ "id": "mi-c1606",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: albúmina en el hospitalizado sin indicación",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre hospitalizado con cirrosis y albúmina de <span class='hy'>2,6 g/dL</span>, sin peritonitis, síndrome hepatorrenal ni paracentesis de gran volumen. Proponen albúmina diaria hasta superar 3 g/dL. ¿Qué respondes?",
+ "options": [
+  "Indicarla, porque disminuye la mortalidad a 14 días",
+  "Indicarla, porque reduce las infecciones nosocomiales",
+  "Indicarla, porque previene la lesión renal aguda",
+  "No indicarla: no mejora desenlaces y da más edema"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un ensayo, llevar la albúmina por encima de 3 g/dL no redujo el desenlace compuesto de infección, disfunción renal o muerte y aumentó el edema pulmonar (4% contra 1%).",
+ "pearl": "La cifra de albúmina por sí sola no es indicación de infundirla.",
+ "trap": "Corregir un valor de laboratorio como si fuera un desenlace.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: ensayo",
+   "texto": "hospitalized patients with cirrhosis and albumin level less than 3.0 g/dL, albumin infusions (mean dose, 200 g) targeted to increase the albumin level to more than 3.0 g/dL did not improve the rate of a composite outcome (new infection, kidney dysfunction, or death) for up to 14 days"
+  },
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: edema",
+   "texto": "The rate of pulmonary edema (4% vs 1%) was higher for the albumin group."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no redujo la muerte a 14 días.",
+  "No: no redujo las infecciones nuevas.",
+  "No: no redujo la disfunción renal.",
+  "Correcta: sin beneficio y con más edema pulmonar."
+ ]
+},
+{
+ "id": "mi-c1607",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: TIPS preventivo tras sangrado variceal",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 49 años con cirrosis <span class='hy'>Child-Pugh C de 11 puntos</span> y sangrado variceal agudo, controlado con fármaco vasoactivo, antibiótico y ligadura. ¿Qué intervención dentro de las primeras 72 horas ha mejorado la supervivencia al año?",
+ "options": [
+  "Infusión de octreótido prolongada por dos semanas",
+  "Segunda sesión de ligadura endoscópica programada",
+  "Escleroterapia de las várices que hayan quedado",
+  "Derivación portosistémica intrahepática (TIPS)"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un ensayo en sangrado variceal agudo, el TIPS preventivo en las primeras 72 horas elevó la supervivencia al año de 61% a 86%.",
+ "pearl": "Alto riesgo tras sangrado variceal: pensar en TIPS temprano, sin esperar el resangrado.",
+ "trap": "Reservar el TIPS solo para cuando vuelve a sangrar.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: TIPS",
+   "texto": "in a randomized trial of 63 patients with acute variceal bleeding, preemptive TIPS within 72 h improved 1-y survival to 86% vs 61% for the control group"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el vasoactivo es de uso corto en el episodio.",
+  "No: es parte del manejo endoscópico, sin ese efecto probado.",
+  "No: no es la medida que mostró ese beneficio.",
+  "Correcta: mejoró la supervivencia en el ensayo."
+ ]
+},
+{
+ "id": "mi-c1608",
+ "tipo": "datos",
+ "topic": "Hepatología · Cirrosis: restricción de sodio en ascitis",
+ "difficulty": "basica",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer con cirrosis y ascitis pregunta cuánta sal puede consumir. ¿Cuál es el <span class='hy'>límite diario de sodio</span> recomendado?",
+ "options": [
+  "Menos de 0,5 g al día",
+  "Menos de 2 g al día",
+  "Menos de 4 g al día",
+  "Menos de 6 g al día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda restringir el sodio a menos de 2 g al día porque una ingesta mayor se asocia a más ascitis; conviene vigilarlo para no desnutrir.",
+ "pearl": "Ascitis: sodio menor de 2 g al día, con vigilancia nutricional.",
+ "trap": "Restringir en exceso y empeorar la desnutrición.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: sodio",
+   "texto": "Sodium restriction (<2 g/d) is recommended because greater intake may be associated with worse ascites."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tan estricto favorece la desnutrición.",
+  "Correcta: es el límite recomendado.",
+  "No: una ingesta mayor empeora la ascitis.",
+  "No: una ingesta mayor empeora la ascitis."
+ ]
 }
 ],
   "fichas": [

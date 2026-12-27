@@ -15771,6 +15771,262 @@ MP_CONTENIDO.agregar({
   "Correcta: hay exceso de glucocorticoide.",
   "No: agravaría el hipercortisolismo."
  ]
+},
+{
+ "id": "ped-c486",
+ "tipo": "diagnostico",
+ "topic": "Nutrición pediátrica · Obesidad: clasificación por percentil",
+ "difficulty": "residencia",
+ "src": "jama_obesped26",
+ "vignette": "Niño de 8 años con un IMC que equivale al <span class='hy'>128 % del percentil 95</span> para su edad y sexo. ¿Cómo lo clasificas?",
+ "options": [
+  "Sobrepeso",
+  "Obesidad clase 1",
+  "Obesidad clase 3",
+  "Obesidad clase 2"
+ ],
+ "correct": 3,
+ "whyCorrect": "La clase 2 va de 120 % a menos de 140 % del percentil 95 (o IMC de 35 o más, lo que sea menor) y ya es obesidad grave.",
+ "pearl": "Clase 1: hasta <120 % del P95; clase 2: 120 a <140 %; clase 3: 140 % o más.",
+ "trap": "Quedarse en «obesidad» sin estratificar la gravedad.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: clases",
+   "texto": "Class 2: BMI ≥120% to <140% of 95th percentile (or BMI ≥35, whichever is lower)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el sobrepeso está por debajo del percentil 95.",
+  "No: la clase 1 queda por debajo del 120 %.",
+  "No: la clase 3 empieza en el 140 %.",
+  "Correcta: está entre 120 % y 140 % del percentil 95."
+ ]
+},
+{
+ "id": "ped-c487",
+ "tipo": "conducta",
+ "topic": "Nutrición pediátrica · Obesidad: cuándo pensar en causa monogénica",
+ "difficulty": "residencia",
+ "src": "jama_obesped26",
+ "vignette": "Niña de 4 años con obesidad grave desde los 2 años y <span class='hy'>hambre insaciable</span>. Crece bien y su desarrollo es normal. Además de apoyar cambios de estilo de vida, ¿qué haces?",
+ "options": [
+  "Solicitar prueba de tolerancia a la glucosa",
+  "Pedir cortisol libre en orina de 24 horas",
+  "Remitir para estudio genético",
+  "Iniciar metformina y controlar en 3 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Obesidad grave antes de los 5 años con hiperfagia sugiere una forma monogénica y obliga a remitir a genética.",
+ "pearl": "Obesidad grave antes de los 5 años + hiperfagia: genética.",
+ "trap": "Atribuirlo solo a la dieta y esperar.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: monogénica",
+   "texto": "Severe obesity onset before age 5 y, hyperphagia Suggests monogenic obesity; genetics referral indicated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no busca la causa de este cuadro temprano.",
+  "No: crece bien, sin datos de exceso de cortisol.",
+  "Correcta: el inicio temprano con hiperfagia lo indica.",
+  "No: no aclara la causa y no es el paso inicial."
+ ]
+},
+{
+ "id": "ped-c488",
+ "tipo": "diagnostico",
+ "topic": "Nutrición pediátrica · Obesidad: talla que se frena",
+ "difficulty": "residencia",
+ "src": "jama_obesped26",
+ "vignette": "Niño de 9 años que ha ganado mucho peso y en el último año <span class='hy'>casi no ha crecido en talla</span>. ¿Qué sugiere este patrón?",
+ "options": [
+  "Un retraso normal previo a la pubertad",
+  "Obesidad exógena por exceso de ingesta",
+  "Una forma monogénica con hiperfagia",
+  "Una causa endocrina que amerita remisión"
+ ],
+ "correct": 3,
+ "whyCorrect": "La velocidad de crecimiento atenuada en un niño que gana peso sugiere trastorno endocrino, como déficit de hormona de crecimiento o Cushing.",
+ "pearl": "Sube de peso y no crece: buscar causa endocrina.",
+ "trap": "Asumir obesidad exógena sin mirar la curva de talla.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: endocrino",
+   "texto": "Attenuated growth velocity, violaceous striae, dorsocervical hump Suggests endocrine disorder, such as growth hormone deficiency or Cushing syndrome; endocrinology referral indicated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se debe asumir con esta ganancia de peso.",
+  "No: no explica que la talla se detenga.",
+  "No: lo típico es inicio temprano e hiperfagia.",
+  "Correcta: la talla frenada es la señal de alarma."
+ ]
+},
+{
+ "id": "ped-c489",
+ "tipo": "conducta",
+ "topic": "Nutrición pediátrica · Obesidad: tamizaje de comorbilidades",
+ "difficulty": "residencia",
+ "src": "jama_obesped26",
+ "vignette": "Niña de 11 años, asintomática, con IMC en el <span class='hy'>percentil 96</span>. La presión arterial ya se midió. ¿Qué tamizaje metabólico pides?",
+ "options": [
+  "Insulina basal e índice HOMA en ayunas",
+  "Perfil lipídico y TSH, sin otras pruebas",
+  "Perfil lipídico, glucemia o HbA1c y ALT",
+  "Ecografía hepática y cortisol de la mañana"
+ ],
+ "correct": 2,
+ "whyCorrect": "Desde los 10 años con sobrepeso u obesidad se tamiza dislipidemia (perfil lipídico), prediabetes o diabetes (glucemia, curva o HbA1c) y esteatosis (ALT).",
+ "pearl": "Desde los 10 años: lípidos, glucosa y ALT.",
+ "trap": "Pedir insulina o imágenes como tamizaje.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: lípidos",
+   "texto": "Fasting lipid panel for ages ≥10 y with overweight or obesity"
+  },
+  {
+   "donde": "Fox CK, et al. JAMA 2026: glucosa",
+   "texto": "Fasting plasma glucose or oral glucose tolerance test or HbA1c for ages ≥10 y"
+  },
+  {
+   "donde": "Fox CK, et al. JAMA 2026: hígado",
+   "texto": "MASLD ALT for ages ≥10 y"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no forman parte del tamizaje indicado.",
+  "No: omite glucosa e hígado.",
+  "Correcta: cubre lípidos, glucosa e hígado.",
+  "No: el tamizaje hepático es con ALT."
+ ]
+},
+{
+ "id": "ped-c490",
+ "tipo": "datos",
+ "topic": "Nutrición pediátrica · Obesidad: intensidad del tratamiento conductual",
+ "difficulty": "dificil",
+ "src": "jama_obesped26",
+ "vignette": "Niño de 7 años con obesidad. Vas a remitirlo a un programa familiar de comportamiento y estilo de vida. ¿Qué <span class='hy'>intensidad mínima</span> debe ofrecer?",
+ "options": [
+  "6 horas de contacto en 3 a 12 meses",
+  "12 horas de contacto en 3 a 12 meses",
+  "26 horas de contacto en 3 a 12 meses",
+  "52 horas de contacto en 3 a 12 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tratamiento intensivo aporta 26 o más horas de contacto entre 3 y 12 meses, en formato familiar.",
+ "pearl": "Intensivo = 26 horas o más en 3 a 12 meses.",
+ "trap": "Creer que un par de consultas de consejería bastan.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: intensidad",
+   "texto": "IHBLT provides 26 or more contact hours over 3 to 12 months"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda muy por debajo de la dosis recomendada.",
+  "No: no alcanza la dosis recomendada.",
+  "Correcta: es el mínimo recomendado.",
+  "No: supera el mínimo que define el programa."
+ ]
+},
+{
+ "id": "ped-c491",
+ "tipo": "conducta",
+ "topic": "Nutrición pediátrica · Obesidad: consejería breve en consulta",
+ "difficulty": "residencia",
+ "src": "jama_obesped26",
+ "vignette": "Padres de un niño de 6 años con obesidad preguntan si bastan los <span class='hy'>consejos breves en cada control</span> de consulta. ¿Qué respondes y ofreces?",
+ "options": [
+  "No bastan: metformina como primera medida",
+  "Sí bastan si se repiten en cada control",
+  "No bastan: dieta estricta solo para el niño",
+  "No bastan: programa familiar intensivo"
+ ],
+ "correct": 3,
+ "whyCorrect": "La consejería breve en atención primaria no logra una mejoría significativa; se recomienda un programa intensivo, multicomponente y basado en la familia.",
+ "pearl": "Consejería breve no es tratamiento intensivo.",
+ "trap": "Repetir el mismo consejo esperando otro resultado.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: consejería",
+   "texto": "brief office-based primary care interventions did not meaningfully improve obesity in children."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no reemplaza el manejo del estilo de vida.",
+  "No: no mejoran la obesidad de forma significativa.",
+  "No: la intervención debe incluir a la familia.",
+  "Correcta: es lo que sí reduce el IMC."
+ ]
+},
+{
+ "id": "ped-c492",
+ "tipo": "conducta",
+ "topic": "Nutrición pediátrica · Obesidad: ronquido y apnea del sueño",
+ "difficulty": "basica",
+ "src": "jama_obesped26",
+ "vignette": "Niña de 7 años con obesidad que <span class='hy'>ronca todas las noches</span>, tiene cefalea matutina y dificultad para concentrarse. ¿Qué estudio pides?",
+ "options": [
+  "Cuestionario de sueño y control anual",
+  "Oximetría puntual en la consulta",
+  "Radiografía lateral del cuello",
+  "Polisomnografía nocturna"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con ronquido, apneas, enuresis, cefalea matutina, fatiga o falta de concentración se indica polisomnografía.",
+ "pearl": "Obesidad con ronquido y síntomas diurnos: polisomnografía.",
+ "trap": "Conformarse con una saturación normal de día.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: sueño",
+   "texto": "Obtain polysomnogram with snoring, apnea, nocturnal enuresis, morning headache, fatigue, difficulty concentrating"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya tiene síntomas que exigen estudio.",
+  "No: una medida despierta no evalúa el sueño.",
+  "No: no diagnostica apnea del sueño.",
+  "Correcta: es el estudio que confirma la apnea."
+ ]
+},
+{
+ "id": "ped-c493",
+ "tipo": "datos",
+ "topic": "Nutrición pediátrica · Obesidad: fármacos en menores de 12 años",
+ "difficulty": "dificil",
+ "src": "jama_obesped26",
+ "vignette": "Los padres de un niño de 9 años con obesidad preguntan por medicamentos. Según la FDA, ¿cuál es el <span class='hy'>único fármaco para obesidad</span> aprobado en menores de 12 años?",
+ "options": [
+  "Metformina, si hay resistencia a la insulina",
+  "Liraglutida, en obesidad desde los 6 años",
+  "Setmelanotida, en formas genéticas específicas",
+  "Semaglutida, en obesidad grave de base común"
+ ],
+ "correct": 2,
+ "whyCorrect": "Bajo los 12 años la FDA solo aprueba setmelanotida, para ciertas obesidades monogénicas, Bardet-Biedl y obesidad hipotalámica adquirida.",
+ "pearl": "Menores de 12: solo setmelanotida (formas específicas) según la FDA.",
+ "trap": "Confundir la aprobación europea de liraglutida con la de la FDA.",
+ "cita": [
+  {
+   "donde": "Fox CK, et al. JAMA 2026: FDA",
+   "texto": "The only obesity pharmacotherapy currently approved by the US Food and Drug Administration (FDA) for children younger than 12 years is setmelanotide"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está aprobada para tratar obesidad.",
+  "No: esa aprobación es europea, no de la FDA.",
+  "Correcta: es la única aprobación en ese grupo.",
+  "No: no está aprobada en menores de 12."
+ ]
 }
 ],
   "fichas": [
