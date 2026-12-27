@@ -32776,6 +32776,409 @@ MP_CONTENIDO.agregar({
   "No: exigiría Gram positivo o dos criterios.",
   "No: exigiría tres criterios o Gram positivo con otro."
  ]
+},
+{
+ "id": "mi-c1005",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: inducción en candidato a trasplante",
+ "difficulty": "residencia",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 58 años con mieloma sintomático recién diagnosticado, sin comorbilidades y <span class='hy'>candidato a trasplante</span>. ¿Qué inducción es el estándar?",
+ "options": [
+  "Ciclofosfamida, bortezomib, talidomida y dexametasona",
+  "Anti-CD38, lenalidomida y dexametasona",
+  "Lenalidomida, bortezomib y dexametasona",
+  "Anti-CD38, bortezomib, lenalidomida y dexametasona"
+ ],
+ "correct": 3,
+ "whyCorrect": "La inducción con cuatro fármacos es el estándar. Reemplazó a los esquemas de tres fármacos en la mayoría de los candidatos a trasplante.",
+ "pearl": "Se usan 4 a 6 ciclos antes de decidir sobre el trasplante.",
+ "trap": "Quedarse en el triplete, que fue el estándar anterior.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Inducción",
+   "texto": "Four-drug (quadruplet) regimens that combine anti-CD38 monoclonal antibodies, proteasome inhibitors, immunomodulatory drugs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene cuatro fármacos pero sin anti-CD38, que es parte del estándar.",
+  "No: es el triplete que se reserva al paciente frágil no candidato.",
+  "No: el triplete fue superado por el esquema de cuatro fármacos.",
+  "Correcta: es el esquema de cuatro fármacos."
+ ]
+},
+{
+ "id": "mi-c1006",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: anciano frágil",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 83 años con mieloma sintomático nuevo, <span class='hy'>frágil</span>, que camina con ayuda y no es candidata a trasplante. ¿Qué esquema prefieres?",
+ "options": [
+  "Cuatro fármacos y trasplante autólogo",
+  "Terapia con células CAR-T de entrada",
+  "Melfalán en dosis altas con rescate autólogo",
+  "Daratumumab, lenalidomida y dexametasona"
+ ],
+ "correct": 3,
+ "whyCorrect": "En pacientes frágiles se reserva un triplete con anti-CD38, lenalidomida y dexametasona.",
+ "pearl": "El paciente apto y no candidato a trasplante sí puede recibir cuatro fármacos.",
+ "trap": "Aplicar el esquema intensivo sin valorar la fragilidad.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, No candidato a trasplante",
+   "texto": "with Dara-Rd or Isa-Rd reserved for use in frail patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es candidata a trasplante.",
+  "No: no es una primera línea establecida.",
+  "No: es la quimioterapia del trasplante y no la tolera.",
+  "Correcta: es el triplete indicado en fragilidad."
+ ]
+},
+{
+ "id": "mi-c1007",
+ "tipo": "datos",
+ "topic": "Hematología · Mieloma múltiple: citogenética de alto riesgo",
+ "difficulty": "residencia",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 64 años con mieloma nuevo. Pides estudio citogenético y molecular de las células plasmáticas. ¿Qué hallazgo define <span class='hy'>enfermedad de alto riesgo</span>?",
+ "options": [
+  "Hiperdiploidía aislada",
+  "Translocación t(11;14) como única lesión",
+  "Deleción 17p o mutación de TP53",
+  "Deleción 13q aislada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La deleción 17p o la mutación de TP53 define alto riesgo genómico.",
+ "pearl": "Dos o más alteraciones de alto riesgo se llaman doble impacto y tienen el peor pronóstico.",
+ "trap": "Tomar cualquier alteración citogenética como de alto riesgo.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Estratificación",
+   "texto": "defines high-risk disease as the presence of a del(17p) or TP53 mutation or both"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia con riesgo estándar.",
+  "No: no define alto riesgo por sí sola.",
+  "Correcta: es criterio de alto riesgo.",
+  "No: aislada no define alto riesgo."
+ ]
+},
+{
+ "id": "mi-c1008",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: trasplante en riesgo estándar",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 61 años con mieloma de <span class='hy'>riesgo estándar</span>. Tras la inducción de cuatro fármacos logra respuesta completa con enfermedad residual medible negativa. No quiere trasplantarse ahora. ¿Qué es razonable?",
+ "options": [
+  "Suspender el tratamiento y solo vigilar",
+  "Aplazar el trasplante, decidido con ella",
+  "Trasplante alogénico en primera remisión",
+  "Cambiar de inmediato a un biespecífico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con riesgo estándar y respuesta profunda, el trasplante autólogo puede aplazarse. Se recogen las células madre antes.",
+ "pearl": "Con respuesta subóptima o alto riesgo se debe seguir con el trasplante.",
+ "trap": "Creer que aplazar el trasplante equivale a dejar de tratar.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Trasplante",
+   "texto": "MRD-negative complete response after four-drug induction can reasonably defer ASCT"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sigue la consolidación y el mantenimiento.",
+  "Correcta: es una opción aceptada en este grupo.",
+  "No: no es el trasplante usado en primera línea.",
+  "No: se reserva para la recaída."
+ ]
+},
+{
+ "id": "mi-c1009",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: doble impacto",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 55 años con mieloma, deleción 17p y ganancia de 1q. Tras la inducción tiene <span class='hy'>enfermedad residual medible negativa</span>. ¿Qué plan sigue?",
+ "options": [
+  "Aplazar el trasplante por la buena respuesta",
+  "Trasplante, consolidación y doble mantenimiento",
+  "Trasplante y mantenimiento de un solo año",
+  "Consolidación sin trasplante ni mantenimiento posterior"
+ ],
+ "correct": 1,
+ "whyCorrect": "En alto riesgo se intensifica cada fase, con trasplante aunque la enfermedad residual sea negativa, y mantenimiento con dos fármacos hasta la progresión.",
+ "pearl": "El mantenimiento del riesgo estándar suele ser de 2 a 3 años con lenalidomida.",
+ "trap": "Desescalar por una buena respuesta inicial en una enfermedad agresiva.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Alto riesgo",
+   "texto": "ASCT (regardless of postinduction MRD status), up to 4 cycles of qua- druplet consolidation, and doublet maintenance until disease progression"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respuesta no anula el alto riesgo.",
+  "Correcta: es el tratamiento intensificado.",
+  "No: el mantenimiento debe seguir hasta la progresión.",
+  "No: omite las dos fases que más pesan en alto riesgo."
+ ]
+},
+{
+ "id": "mi-c1010",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: mieloma latente de bajo riesgo",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 67 años con <span class='hy'>mieloma latente de bajo riesgo</span>, sin daño de órgano ni marcadores que definan mieloma activo. ¿Qué conducta tomas?",
+ "options": [
+  "Control activo cada 6 meses",
+  "Cuatro fármacos de inducción",
+  "Trasplante autólogo temprano",
+  "Alta sin nuevos controles"
+ ],
+ "correct": 0,
+ "whyCorrect": "El mieloma latente de riesgo bajo se vigila, con control cada 6 meses.",
+ "pearl": "En riesgo intermedio el control es cada 3 a 4 meses. En alto riesgo se puede ofrecer daratumumab o un ensayo.",
+ "trap": "Tratar como mieloma activo a quien no tiene criterios.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Mieloma latente",
+   "texto": "Low risk: every 6 months Intermediate risk: every 3 to 4 months"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es vigilancia con la periodicidad indicada.",
+  "No: no hay mieloma activo.",
+  "No: no hay indicación de tratamiento intensivo.",
+  "No: puede progresar y requiere seguimiento."
+ ]
+},
+{
+ "id": "mi-c1011",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída con neuropatía",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 70 años con mieloma en recaída y <span class='hy'>neuropatía periférica dolorosa</span> grado 2. ¿Qué fármaco evitas en el nuevo esquema?",
+ "options": [
+  "Daratumumab",
+  "Pomalidomida",
+  "Bortezomib",
+  "Carfilzomib"
+ ],
+ "correct": 2,
+ "whyCorrect": "El bortezomib se evita en pacientes con neuropatía. Sí es útil cuando hay disfunción renal.",
+ "pearl": "El carfilzomib se evita con cardiopatía grave o hipertensión sin control.",
+ "trap": "Elegir por eficacia sin mirar las comorbilidades.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "Bortezomib is avoided in neuropathy but indicated in renal dysfunction"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su toxicidad principal no es la neuropatía.",
+  "No: su toxicidad principal es hematológica.",
+  "Correcta: empeora la neuropatía.",
+  "No: es la alternativa cuando hay neuropatía."
+ ]
+},
+{
+ "id": "mi-c1012",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída con cardiopatía",
+ "difficulty": "dificil",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 72 años con mieloma en recaída, <span class='hy'>hipertensión sin control</span> y falla cardíaca avanzada. ¿Qué fármaco conviene evitar?",
+ "options": [
+  "Daratumumab",
+  "Pomalidomida",
+  "Carfilzomib",
+  "Dexametasona en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "El carfilzomib se evita con cardiopatía grave o hipertensión sin control.",
+ "pearl": "Con neuropatía, el que se evita es el bortezomib.",
+ "trap": "Asumir que todos los inhibidores de proteasoma tienen la misma toxicidad.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "carfilzomib is avoided in severe car- diac disease or uncontrolled hypertension"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene esa toxicidad cardíaca.",
+  "No: no es el de mayor riesgo cardíaco aquí.",
+  "Correcta: tiene toxicidad cardiovascular.",
+  "No: en dosis baja se puede usar."
+ ]
+},
+{
+ "id": "mi-c1013",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: t(11;14) en recaída",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 66 años con mieloma en recaída. La citogenética muestra <span class='hy'>t(11;14)</span>. ¿Qué fármaco dirigido debes considerar?",
+ "options": [
+  "Venetoclax",
+  "Imatinib",
+  "Rituximab",
+  "Acalabrutinib"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el mieloma con t(11;14) en recaída se deben considerar esquemas con venetoclax, un inhibidor de BCL-2.",
+ "pearl": "Es uno de los pocos tratamientos del mieloma guiados por una alteración genética.",
+ "trap": "Usar fármacos dirigidos de otras neoplasias de células B.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "texto": "Venetoclax-based regimens should be considered for t(11;14)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre BCL-2.",
+  "No: actúa sobre BCR-ABL.",
+  "No: las células plasmáticas suelen ser CD20 negativas.",
+  "No: no es un tratamiento establecido del mieloma."
+ ]
+},
+{
+ "id": "mi-c1014",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: profilaxis antes de biespecíficos",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 63 años que inicia un <span class='hy'>anticuerpo biespecífico</span> anti-BCMA por mieloma refractario. ¿Qué premedicación reduce el riesgo de síndrome de liberación de citocinas?",
+ "options": [
+  "Rituximab",
+  "Inmunoglobulina intravenosa",
+  "Filgrastim",
+  "Tocilizumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tocilizumab, anti-receptor de interleucina 6, dado antes del biespecífico reduce el síndrome de liberación de citocinas.",
+ "pearl": "Una dosis de 8 mg/kg lo redujo a cerca del 10%, frente a cerca del 60% con uso reactivo.",
+ "trap": "Esperar a que aparezca el síndrome para actuar.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Biespecíficos",
+   "texto": "Prophylactic tocilizumab (anti–inter- leukin-6 receptor antibody) is effective when ad- ministered before bispecific antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no previene este síndrome.",
+  "No: repone anticuerpos, no frena las citocinas.",
+  "No: trata la neutropenia.",
+  "Correcta: bloquea la señal de la interleucina 6."
+ ]
+},
+{
+ "id": "mi-c1015",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: secuencia de inmunoterapia",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 57 años apto, en recaída, sin exposición previa a terapias anti-BCMA. Tiene acceso a <span class='hy'>células CAR-T y a un biespecífico</span>, y la enfermedad avanza lentamente. ¿Qué secuencia favorece la evidencia?",
+ "options": [
+  "CAR-T primero y biespecífico después",
+  "Biespecífico primero y CAR-T al fallar",
+  "Ambos de forma simultánea",
+  "Reservar las CAR-T como último recurso"
+ ],
+ "correct": 0,
+ "whyCorrect": "La evidencia favorece usar las células CAR-T antes que los biespecíficos, porque la exposición previa a biespecíficos reduce su eficacia.",
+ "pearl": "Si la enfermedad progresa muy rápido, el biespecífico se prefiere porque está disponible de inmediato.",
+ "trap": "Dejar las CAR-T para el final, cuando los linfocitos T están agotados.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Secuencia",
+   "texto": "Available evidence favors sequencing CAR T-cell therapy before bispecific antibodies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: preserva la función de los linfocitos T.",
+  "No: la eficacia posterior de las CAR-T disminuye.",
+  "No: no es una estrategia establecida.",
+  "No: se recomienda usarlas de forma temprana."
+ ]
+},
+{
+ "id": "mi-c1016",
+ "tipo": "conducta",
+ "topic": "Hematología · Mieloma múltiple: recaída tras terapia anti-BCMA",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Mujer de 69 años que recae después de un <span class='hy'>tratamiento dirigido contra BCMA</span>. Si eliges otra inmunoterapia, ¿cuál es la más lógica?",
+ "options": [
+  "Otro producto dirigido contra BCMA",
+  "Un biespecífico contra GPRC5D",
+  "Un anticuerpo contra CD20",
+  "Un inhibidor de PD-1 solo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras un fármaco contra BCMA conviene cambiar de diana, por ejemplo a GPRC5D, porque el antígeno puede perderse o mutar.",
+ "pearl": "El talquetamab es el biespecífico contra GPRC5D.",
+ "trap": "Repetir la misma diana a la que el tumor ya escapó.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Secuencia",
+   "texto": "Relapse after treatment with a BCMA- directed product should generally prompt a shift in target"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el antígeno puede estar perdido o mutado.",
+  "Correcta: cambia el antígeno atacado.",
+  "No: no es una diana útil en el mieloma.",
+  "No: no tiene un papel establecido."
+ ]
+},
+{
+ "id": "mi-c1017",
+ "tipo": "datos",
+ "topic": "Hematología · Mieloma múltiple: toxicidad de belantamab",
+ "difficulty": "avanzada",
+ "src": "nejm_mieloma26",
+ "vignette": "Hombre de 71 años que recibirá <span class='hy'>belantamab mafodotina</span> por mieloma en recaída. ¿Qué vigilancia específica exige este fármaco?",
+ "options": [
+  "Audiometría seriada",
+  "Ecocardiograma seriado",
+  "Control oftalmológico",
+  "Espirometría seriada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Su toxicidad característica es ocular. Requiere control oftalmológico y ajustes de dosis.",
+ "pearl": "La respuesta suele mantenerse aunque se interrumpa el tratamiento.",
+ "trap": "Vigilar solo el hemograma.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Toxicidad",
+   "texto": "Although ocular toxic effects call for ophthalmologic monitoring and dose modifications"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la ototoxicidad no es su problema típico.",
+  "No: es propio de fármacos con toxicidad cardíaca.",
+  "Correcta: la toxicidad es ocular.",
+  "No: la toxicidad pulmonar no es la característica."
+ ]
 }
 ],
   "fichas": [
