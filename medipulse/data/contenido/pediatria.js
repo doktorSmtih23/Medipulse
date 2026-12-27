@@ -9626,6 +9626,1153 @@ MP_CONTENIDO.agregar({
   "No: afecta muchas articulaciones, sobre todo en niñas.",
   "No: cursa con fiebre diaria y exantema."
  ]
+},
+{
+ "id": "ped-c291",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Laringotraqueítis: crup leve",
+ "difficulty": "residencia",
+ "src": "afp_crup26",
+ "vignette": "Preescolar con laringotraqueítis que juega y toma líquidos; <span class='hy'>solo ladra al toser</span>, sin ruidos en calma ni tirajes. ¿Cuál es el manejo?",
+ "options": [
+  "Solo vaporizaciones en casa",
+  "Adrenalina nebulizada y alta inmediata",
+  "Dexametasona oral en dosis única",
+  "Amoxicilina por siete días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los corticoides son la primera línea y se deben dar sin importar la gravedad. En el crup leve una dosis de dexametasona reduce las reconsultas.",
+ "pearl": "El aire humidificado no mostró beneficio ni daño.",
+ "trap": "Reservar el corticoide para los casos graves.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Corticoide",
+   "texto": "Corticosteroids are first-line treatment for croup and should be administered regardless of severity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la humedad no mostró beneficio.",
+  "No: es para crup moderado o grave.",
+  "Correcta: reduce el regreso a consulta.",
+  "No: la causa es viral."
+ ]
+},
+{
+ "id": "ped-c292",
+ "tipo": "datos",
+ "topic": "Vía Aérea · Laringotraqueítis: dosis de dexametasona",
+ "difficulty": "dificil",
+ "src": "afp_crup26",
+ "vignette": "Niño de 3 años y 24 kg con crup. ¿Cuál es la <span class='hy'>dosis oral estándar de dexametasona</span>?",
+ "options": [
+  "0,3 mg/kg, con máximo de 6 mg",
+  "0,6 mg/kg, con máximo de 12 mg",
+  "1 mg/kg, con máximo de 40 mg",
+  "2 mg/kg, con máximo de 60 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis más estudiada es 0,6 mg/kg oral, máximo 12 mg, en una sola toma; 0,15 mg/kg puede ser una alternativa.",
+ "pearl": "La prednisolona 1 mg/kg es otra opción.",
+ "trap": "Repetir la dosis como en otras enfermedades.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Dosis",
+   "texto": "0.6-mg/kg (maximum 12 mg) oral dose of dexameth"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: queda por debajo del estándar.",
+  "Correcta: es una dosis única.",
+  "No: supera la dosis y el tope.",
+  "No: es una dosis excesiva."
+ ]
+},
+{
+ "id": "ped-c293",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Laringotraqueítis: observación tras la adrenalina",
+ "difficulty": "dificil",
+ "src": "afp_crup26",
+ "vignette": "Lactante con crup grave que <span class='hy'>mejora a los 20 minutos</span> de adrenalina nebulizada y dexametasona. La familia pide el alta ya. ¿Qué respondes?",
+ "options": [
+  "Alta inmediata con control en 48 horas",
+  "Alta con adrenalina para la casa",
+  "Hospitalizar en observación durante 72 horas",
+  "Observar 2 a 4 horas antes del alta"
+ ],
+ "correct": 3,
+ "whyCorrect": "La adrenalina tiene vida media corta y los síntomas pueden reaparecer: se observa de 2 a 4 horas tras administrarla.",
+ "pearl": "La mejoría se espera dentro de los 30 minutos.",
+ "trap": "Confundir la mejoría inicial con resolución.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Observación",
+   "texto": "Children should be monitored for 2 to 4 hours after treatment with nebulized epinephrine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el efecto puede desaparecer antes.",
+  "No: no es un manejo domiciliario.",
+  "No: no es necesario para todos.",
+  "Correcta: cubre el riesgo de recaída."
+ ]
+},
+{
+ "id": "ped-c294",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Laringotraqueítis: radiografía de cuello",
+ "difficulty": "residencia",
+ "src": "afp_crup26",
+ "vignette": "Niño de 18 meses con cuadro típico de crup moderado. El interno solicita <span class='hy'>radiografía de cuello para ver el signo de la aguja</span>. ¿Qué respondes?",
+ "options": [
+  "Es obligatoria para confirmar el diagnóstico",
+  "Debe reemplazarse por tomografía",
+  "No se necesita en el cuadro típico",
+  "Define la dosis del corticoide"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico es clínico. El signo aparece solo en cerca de la mitad y no se correlaciona con la gravedad; manipular el cuello puede comprometer la vía aérea.",
+ "pearl": "La imagen se considera si el cuadro es atípico o no responde.",
+ "trap": "Retrasar el tratamiento para obtener una imagen.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Imagen",
+   "texto": "Radiography or laboratory testing is typically not required for diagnosis of croup unless the presentation is atypical"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diagnóstico es clínico.",
+  "No: la tomografía no es de rutina.",
+  "Correcta: no cambia la conducta.",
+  "No: la dosis depende del peso."
+ ]
+},
+{
+ "id": "ped-c295",
+ "tipo": "diagnostico",
+ "topic": "Vía Aérea · Laringotraqueítis: diferencial con epiglotitis",
+ "difficulty": "avanzada",
+ "src": "afp_crup26",
+ "vignette": "Niño de 4 años sin vacunas, con estridor y fiebre. ¿Qué hallazgo orienta más a <span class='hy'>epiglotitis que a crup</span>?",
+ "options": [
+  "Tos perruna",
+  "Disfonía",
+  "Rinorrea previa",
+  "Sialorrea"
+ ],
+ "correct": 3,
+ "whyCorrect": "La sialorrea sugiere epiglotitis y la tos sugiere crup en el niño con obstrucción alta. La epiglotitis debe pensarse en quien tiene esquema incompleto.",
+ "pearl": "El niño con epiglotitis suele adoptar posición en trípode.",
+ "trap": "Tomar la disfonía como dato que discrimina.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Diferencial",
+   "texto": "drooling suggests epiglottitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a crup.",
+  "No: es propia del crup.",
+  "No: es pródromo viral.",
+  "Correcta: apunta a epiglotitis."
+ ]
+},
+{
+ "id": "ped-c296",
+ "tipo": "diagnostico",
+ "topic": "Vía Aérea · Laringotraqueítis: falta de respuesta",
+ "difficulty": "avanzada",
+ "src": "afp_crup26",
+ "vignette": "Niño de 5 años tratado como crup, con <span class='hy'>aspecto tóxico y sin respuesta a adrenalina ni corticoide</span>. ¿Cuál es el diagnóstico a considerar?",
+ "options": [
+  "Traqueítis bacteriana",
+  "Crup espasmódico recurrente",
+  "Bronquiolitis viral",
+  "Rinofaringitis aguda"
+ ],
+ "correct": 0,
+ "whyCorrect": "La traqueítis bacteriana es una infección secundaria más grave que no responde al tratamiento empírico del crup.",
+ "pearl": "También se deben considerar absceso retrofaríngeo y cuerpo extraño.",
+ "trap": "Repetir nebulizaciones sin replantear el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Traqueítis",
+   "texto": "Bacterial tracheitis is a secondary, more severe bacterial infection that does not respond to empiric therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: explica la toxicidad y la refractariedad.",
+  "No: suele ser leve y afebril.",
+  "No: afecta la vía aérea baja.",
+  "No: no produce obstrucción grave."
+ ]
+},
+{
+ "id": "ped-c297",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Laringotraqueítis: crup recurrente",
+ "difficulty": "dificil",
+ "src": "afp_crup26",
+ "vignette": "Lactante de 2 años con <span class='hy'>tres episodios de crup en un año</span>. Está asintomático en la consulta. ¿Qué corresponde?",
+ "options": [
+  "Buscar anomalía anatómica o enfermedad de base",
+  "Solo tranquilizar a la familia",
+  "Dexametasona profiláctica cada mes durante el año",
+  "Antibiótico profiláctico en invierno"
+ ],
+ "correct": 0,
+ "whyCorrect": "Dos o más episodios al año obligan a evaluar anomalías anatómicas o condiciones asociadas, como reflujo o atopia.",
+ "pearl": "En menores de 3 años con alta sospecha de anomalía se indica endoscopia.",
+ "trap": "Tratar cada episodio sin buscar la causa.",
+ "cita": [
+  {
+   "donde": "Revisión rápida de evidencia sobre crup (AFP, 2026), Recurrencia",
+   "texto": "should prompt evaluation for an underlying anatomic abnormality or medical condition"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es lo recomendado.",
+  "No: la recurrencia requiere estudio.",
+  "No: no hay indicación de corticoide crónico.",
+  "No: la causa habitual no es bacteriana."
+ ]
+},
+{
+ "id": "ped-c298",
+ "tipo": "datos",
+ "topic": "Neonatología · Ictericia neonatal: prueba que guía el tratamiento",
+ "difficulty": "residencia",
+ "src": "aap_bili",
+ "vignette": "Neonato de 3 días con bilirrubina transcutánea alta. Antes de decidir fototerapia o escalar el cuidado, ¿qué medida es la <span class='hy'>definitiva</span>?",
+ "options": [
+  "Bilirrubina transcutánea repetida",
+  "Bilirrubina total sérica",
+  "Escala visual de Kramer",
+  "Bilirrubina directa aislada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La bilirrubina total sérica es la prueba definitiva para guiar la fototerapia y el escalamiento, incluida la exanguinotransfusión.",
+ "pearl": "La transcutánea sirve para tamizar.",
+ "trap": "Iniciar o escalar tratamiento solo con la medición transcutánea.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Prueba definitiva",
+   "texto": "Use TSB as the definitive test to guide phototherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es de tamizaje.",
+  "Correcta: guía las decisiones.",
+  "No: es imprecisa.",
+  "No: no define los umbrales."
+ ]
+},
+{
+ "id": "ped-c299",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Ictericia neonatal: factor de neurotoxicidad",
+ "difficulty": "dificil",
+ "src": "aap_bili",
+ "vignette": "Cuatro recién nacidos con la misma cifra de bilirrubina. ¿Cuál tiene un <span class='hy'>factor de riesgo de neurotoxicidad</span> que baja el umbral de tratamiento?",
+ "options": [
+  "Varón con peso de 3.800 g",
+  "Con albúmina de 2,7 g/dL",
+  "Alimentado con fórmula",
+  "Nacido por cesárea a las 39 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Son factores de neurotoxicidad: edad gestacional menor de 38 semanas, albúmina menor de 3,0 g/dL, hemólisis (incluido el déficit de G6PD), sepsis e inestabilidad clínica en las 24 horas previas.",
+ "pearl": "Estos factores bajan tanto el umbral de fototerapia como el de escalamiento.",
+ "trap": "Confundir factores para desarrollar ictericia con factores de daño neurológico.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Factores",
+   "texto": "Albumin \\<3.0 g/dL Isoimmune hemolytic disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es un factor de neurotoxicidad.",
+  "Correcta: la albúmina baja deja más bilirrubina libre.",
+  "No: no modifica el umbral.",
+  "No: no aumenta el riesgo neurológico."
+ ]
+},
+{
+ "id": "ped-c300",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ictericia neonatal: suplemento con agua",
+ "difficulty": "residencia",
+ "src": "aap_bili",
+ "vignette": "Madre de un neonato ictérico que toma pecho pregunta si debe darle <span class='hy'>agua o dextrosa</span> para bajar la bilirrubina. ¿Qué respondes?",
+ "options": [
+  "Sí, después de cada toma",
+  "Solo agua, sin dextrosa",
+  "Sí, mientras dure la fototerapia",
+  "No se deben ofrecer"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se deben dar agua ni agua con dextrosa para prevenir o disminuir la hiperbilirrubinemia.",
+ "pearl": "Si hace falta suplemento, se decide entre leche donada o fórmula junto con los padres.",
+ "trap": "Creer que hidratar con agua ayuda a eliminar la bilirrubina.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Suplementos",
+   "texto": "Oral supplementation with water or dextrose water should not be provided"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no reduce la bilirrubina.",
+  "No: tampoco el agua sola.",
+  "No: no está indicado.",
+  "Correcta: desplaza la lactancia sin beneficio."
+ ]
+},
+{
+ "id": "ped-c301",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Ictericia neonatal: ictericia por aporte insuficiente",
+ "difficulty": "dificil",
+ "src": "aap_bili",
+ "vignette": "Neonato de 4 días alimentado al pecho solo 5 veces al día, con <span class='hy'>pérdida de peso excesiva</span> e ictericia. ¿Cuál es la interpretación más probable?",
+ "options": [
+  "Ictericia por aporte insuficiente",
+  "Ictericia por leche materna tardía",
+  "Atresia de vías biliares",
+  "Síndrome de Gilbert"
+ ],
+ "correct": 0,
+ "whyCorrect": "El aporte insuficiente causa la llamada ictericia de la lactancia, que suele tener su pico entre los días 3 y 5 con pérdida de peso excesiva.",
+ "pearl": "Amamantar menos de 8 veces al día se asocia con cifras más altas.",
+ "trap": "Suspender la lactancia en lugar de optimizarla.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Lactancia",
+   "texto": "which typically peaks on days 3 to 5 after birth"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: coinciden el momento y el peso.",
+  "No: aparece más tarde y con buen peso.",
+  "No: cursa con bilirrubina directa.",
+  "No: no explica la pérdida de peso."
+ ]
+},
+{
+ "id": "ped-c302",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ictericia neonatal: déficit de G6PD con resultado normal",
+ "difficulty": "avanzada",
+ "src": "aap_bili",
+ "vignette": "Neonato con hemólisis e ictericia grave; se sospecha mucho un <span class='hy'>déficit de G6PD</span>, pero la actividad medida durante la crisis es normal. ¿Qué haces?",
+ "options": [
+  "Descartar ya el diagnóstico",
+  "Repetirla al menos 3 meses después",
+  "Repetirla en las próximas 24 horas",
+  "Pedirla solo si vuelve a subir"
+ ],
+ "correct": 1,
+ "whyCorrect": "Durante la hemólisis o tras una exanguinotransfusión el resultado puede ser falsamente normal; se repite al menos 3 meses después.",
+ "pearl": "El déficit de G6PD es una causa importante de hiperbilirrubinemia peligrosa y kernícterus.",
+ "trap": "Descartar la enfermedad con una medición hecha en plena crisis.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, G6PD",
+   "texto": "the G6PD activity should be measured at least 3 months later"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede ser un falso negativo.",
+  "Correcta: evita el falso normal.",
+  "No: persiste la interferencia.",
+  "No: el diagnóstico quedaría pendiente."
+ ]
+},
+{
+ "id": "ped-c303",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ictericia neonatal: fototerapia solar",
+ "difficulty": "residencia",
+ "src": "aap_bili",
+ "vignette": "Padres de un neonato con ictericia preguntan si <span class='hy'>ponerlo al sol</span> reemplaza la fototerapia. ¿Qué les explicas?",
+ "options": [
+  "Sí, 10 minutos cada mañana",
+  "Sí, detrás de una ventana",
+  "No se recomienda como tratamiento",
+  "Sí, si no hay factores de riesgo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aunque el sol baja la bilirrubina, no es posible usarlo de forma segura y confiable, por lo que no se recomienda.",
+ "pearl": "Existe riesgo de quemadura y de exposición insegura.",
+ "trap": "Aconsejar baños de sol caseros.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Luz solar",
+   "texto": "preclude the use of sunlight as a reliable therapeutic tool"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay dosis segura.",
+  "No: tampoco es confiable.",
+  "Correcta: no sustituye la fototerapia.",
+  "No: el riesgo no depende de eso."
+ ]
+},
+{
+ "id": "ped-c304",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ictericia neonatal: estudio del que requiere fototerapia",
+ "difficulty": "dificil",
+ "src": "aap_bili",
+ "vignette": "Neonato que inicia fototerapia. Además de la bilirrubina, ¿qué examen se pide para <span class='hy'>tener una línea de base</span>?",
+ "options": [
+  "Hemoglobina o cuadro hemático",
+  "Transaminasas y fosfatasa alcalina",
+  "Hemocultivo de rutina",
+  "Resonancia cerebral"
+ ],
+ "correct": 0,
+ "whyCorrect": "En quien requiere fototerapia se mide hemoglobina, hematocrito o cuadro hemático para buscar anemia y tener referencia.",
+ "pearl": "La causa se estudia con Coombs directo si la madre es del grupo O, Rh negativo o tiene tamizaje de anticuerpos positivo.",
+ "trap": "Iniciar la luz sin preguntarse por qué subió la bilirrubina.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Laboratorio",
+   "texto": "For infants requiring phototherapy, measure the hemoglobin concentration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta hemólisis y anemia.",
+  "No: no es de rutina.",
+  "No: solo si hay sospecha de sepsis.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "ped-c305",
+ "tipo": "datos",
+ "topic": "Neonatología · Ictericia neonatal: suspensión de la fototerapia",
+ "difficulty": "avanzada",
+ "src": "aap_bili",
+ "vignette": "Neonato que inició fototerapia cuando su umbral era de 17 mg/dL. ¿Desde qué descenso es una opción <span class='hy'>suspenderla</span>?",
+ "options": [
+  "Al bajar 0,5 mg/dL del umbral inicial",
+  "Al menos 2 mg/dL bajo ese umbral",
+  "Al llegar a 5 mg/dL",
+  "Al completar 72 horas de luz"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se puede suspender cuando la bilirrubina baja al menos 2 mg/dL por debajo del umbral por hora de vida con que se inició.",
+ "pearl": "Con riesgo de rebote (menor de 38 semanas, inicio antes de 48 horas, hemólisis) puede prolongarse.",
+ "trap": "Esperar la normalización completa.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Suspensión",
+   "texto": "Discontinuing phototherapy is an option when the TSB has decreased by at least 2 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: margen insuficiente.",
+  "Correcta: es el criterio descrito.",
+  "No: exige más de lo necesario.",
+  "No: no se define por tiempo."
+ ]
+},
+{
+ "id": "ped-c306",
+ "tipo": "datos",
+ "topic": "Neonatología · Ictericia neonatal: escalamiento del cuidado",
+ "difficulty": "avanzada",
+ "src": "aap_bili",
+ "vignette": "Un neonato tiene bilirrubina cercana al umbral de exanguinotransfusión. ¿Cómo se define el <span class='hy'>umbral para escalar el cuidado</span>?",
+ "options": [
+  "2 mg/dL por debajo del de exanguinotransfusión",
+  "2 mg/dL por encima del de fototerapia",
+  "Igual al umbral de exanguinotransfusión",
+  "25 mg/dL en cualquier neonato"
+ ],
+ "correct": 0,
+ "whyCorrect": "El umbral de escalamiento está 2 mg/dL por debajo del de exanguinotransfusión; al alcanzarlo se da hidratación IV y fototerapia intensiva urgente.",
+ "pearl": "Se consulta a neonatología para traslado a una unidad capaz de hacer exanguinotransfusión.",
+ "trap": "Esperar a cruzar el umbral de exanguinotransfusión para actuar.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Escalamiento",
+   "texto": "defined as 2 mg/dL below the exchange transfusion threshold"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: da margen para actuar.",
+  "No: no es la definición.",
+  "No: sería demasiado tarde.",
+  "No: depende de la edad y los factores."
+ ]
+},
+{
+ "id": "ped-c307",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ictericia neonatal: inmunoglobulina en isoinmunización",
+ "difficulty": "avanzada",
+ "src": "aap_bili",
+ "vignette": "Neonato con <span class='hy'>Coombs directo positivo</span> cuya bilirrubina alcanza el umbral de escalamiento pese a fototerapia. ¿Qué terapia adicional es una opción?",
+ "options": [
+  "Suplemento oral de albúmina",
+  "Eritropoyetina subcutánea",
+  "Metilprednisolona intravenosa",
+  "Inmunoglobulina intravenosa"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la enfermedad hemolítica isoinmune puede darse inmunoglobulina IV 0,5 a 1 g/kg en 2 horas, repetible a las 12 horas.",
+ "pearl": "No reemplaza las medidas de escalamiento ni la preparación de la exanguinotransfusión.",
+ "trap": "Creer que la inmunoglobulina permite suspender la vigilancia.",
+ "cita": [
+  {
+   "donde": "Guía AAP de hiperbilirrubinemia en recién nacidos de 35 semanas o más, Inmunoglobulina",
+   "texto": "over 2 hours may be provided to infants with isoimmune hemolytic disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no está indicada.",
+  "No: no actúa sobre la bilirrubina.",
+  "No: no tiene papel.",
+  "Correcta: frena la hemólisis inmune."
+ ]
+},
+{
+ "id": "ped-c308",
+ "tipo": "diagnostico",
+ "topic": "Vía Aérea · Bronquiolitis: diagnóstico clínico",
+ "difficulty": "basica",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 5 meses con rinorrea y tos hace 3 días; ahora presenta <span class='hy'>taquipnea, retracciones y crépitos difusos</span>. Sin fiebre. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Bronquiolitis viral",
+  "Neumonía bacteriana",
+  "Crisis de asma",
+  "Aspiración de cuerpo extraño"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se considera bronquiolitis ante un cuadro de vía aérea superior seguido de dificultad respiratoria o crépitos o sibilancias difusas, con o sin fiebre.",
+ "pearl": "Puede haber rechazo del alimento, vómito, deshidratación y, rara vez, apnea.",
+ "trap": "Exigir fiebre para pensar en bronquiolitis.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Diagnóstico",
+   "texto": "Consider a diagnosis of bronchiolitis in an infant if they have an upper respiratory tract infection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: la secuencia y la edad son típicas.",
+  "No: los hallazgos son difusos y sin fiebre.",
+  "No: es un primer episodio en un menor de un año.",
+  "No: no hay inicio súbito."
+ ]
+},
+{
+ "id": "ped-c309",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: radiografía de tórax",
+ "difficulty": "residencia",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 7 meses hospitalizado con bronquiolitis típica y evolución estable. La familia pide una <span class='hy'>radiografía de tórax</span>. ¿Qué corresponde?",
+ "options": [
+  "Tomarla al ingreso y al alta",
+  "No tomarla de rutina",
+  "Tomarla si hay crépitos",
+  "Tomarla si la fiebre pasa de 38 grados"
+ ],
+ "correct": 1,
+ "whyCorrect": "No se recomienda la radiografía de rutina; se considera ante deterioro inesperado o un curso no compatible.",
+ "pearl": "Tampoco se piden de rutina hemograma, cultivos ni pruebas virales.",
+ "trap": "Tomar imagen por los crépitos, que son parte del cuadro.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Radiografía",
+   "texto": "Do not routinely use CXR in infants presenting or admitted to hospital with bronchiolitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no cambia la conducta.",
+  "Correcta: el cuadro es clínico.",
+  "No: los crépitos son esperables.",
+  "No: la fiebre sola no la justifica."
+ ]
+},
+{
+ "id": "ped-c310",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: broncodilatador",
+ "difficulty": "residencia",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 8 meses con bronquiolitis y sibilancias; su madre y un hermano tienen <span class='hy'>asma</span>. ¿Qué indicas sobre el salbutamol?",
+ "options": [
+  "Probar una dosis y repetir si responde",
+  "Darlo solo si satura menos de 92%",
+  "Darlo cada 4 horas por la atopia",
+  "No administrarlo"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se usan agonistas beta 2 en menores de 12 meses con bronquiolitis, ni siquiera con antecedente personal o familiar de atopia.",
+ "pearl": "Tampoco se recomienda adrenalina ni glucocorticoides.",
+ "trap": "Hacer una prueba terapéutica por la historia familiar.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Broncodilatador",
+   "texto": "Do not use beta2 agonists in infants (< 12 months of age)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la prueba no está recomendada.",
+  "No: la hipoxemia se trata con oxígeno.",
+  "No: la atopia no modifica la recomendación.",
+  "Correcta: no cambia los desenlaces."
+ ]
+},
+{
+ "id": "ped-c311",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: corticoide",
+ "difficulty": "dificil",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 6 meses con bronquiolitis moderada en urgencias, sin infección por SARS-CoV-2. Un colega propone <span class='hy'>dexametasona</span> para acortar la estancia. ¿Qué respondes?",
+ "options": [
+  "Sí, en dosis única",
+  "Sí, junto con adrenalina",
+  "No usar glucocorticoides",
+  "Sí, inhalados por 7 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se usan glucocorticoides sistémicos ni locales en la bronquiolitis.",
+ "pearl": "La combinación con adrenalina solo se considera en enfermedad grave que requiere cuidado intensivo.",
+ "trap": "Extrapolar el manejo del crup o del asma.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Glucocorticoides",
+   "texto": "Do not use systemic or local glucocorticoids in infants with bronchiolitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin beneficio.",
+  "No: solo se considera en cuidado intensivo.",
+  "Correcta: es la recomendación.",
+  "No: tampoco los inhalados."
+ ]
+},
+{
+ "id": "ped-c312",
+ "tipo": "datos",
+ "topic": "Vía Aérea · Bronquiolitis: umbral de oxígeno",
+ "difficulty": "dificil",
+ "src": "predict_bron25",
+ "vignette": "Lactante de <span class='hy'>4 semanas de vida</span> con bronquiolitis. ¿Con qué saturación persistente se considera iniciar oxígeno suplementario?",
+ "options": [
+  "Menor de 88%",
+  "Menor de 90%",
+  "Menor de 92%",
+  "Menor de 95%"
+ ],
+ "correct": 2,
+ "whyCorrect": "En menores de 6 semanas, o menores de 12 meses con enfermedad de base, se considera oxígeno si la saturación es persistentemente menor de 92%.",
+ "pearl": "En lactantes de 6 semanas o más, sanos, el corte es menor de 90%.",
+ "trap": "Usar el mismo umbral para todas las edades.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Saturación",
+   "texto": "Persistently < 92%, for infants aged < 6 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se tarda demasiado.",
+  "No: es el corte del lactante mayor.",
+  "Correcta: por la edad.",
+  "No: sobretrata."
+ ]
+},
+{
+ "id": "ped-c313",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: cánula de alto flujo",
+ "difficulty": "dificil",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 4 meses con bronquiolitis moderada e hipoxemia. <span class='hy'>Aún no ha recibido oxígeno</span>. ¿Cuál es el soporte inicial?",
+ "options": [
+  "Cánula de alto flujo",
+  "Presión positiva continua",
+  "Oxígeno de bajo flujo",
+  "Intubación electiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "El alto flujo no es de primera línea en la bronquiolitis moderada hipoxémica; se considera cuando falla el bajo flujo.",
+ "pearl": "La presión positiva continua se considera ante falla respiratoria inminente o grave.",
+ "trap": "Empezar con alto flujo porque parece más seguro.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Alto flujo",
+   "texto": "Do not routinely use HF therapy as a first"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para falla del bajo flujo.",
+  "No: es para enfermedad grave.",
+  "Correcta: es el primer paso.",
+  "No: no hay indicación."
+ ]
+},
+{
+ "id": "ped-c314",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: hidratación no oral",
+ "difficulty": "dificil",
+ "src": "predict_bron25",
+ "vignette": "Lactante de 6 meses con bronquiolitis moderada que <span class='hy'>no logra alimentarse por boca</span> y necesita hidratación suplementaria. ¿Qué vía se prefiere primero?",
+ "options": [
+  "Sonda nasogástrica",
+  "Vía intravenosa periférica",
+  "Vía intraósea",
+  "Nutrición parenteral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sirven la vía nasogástrica o la intravenosa, pero en la enfermedad moderada se sugiere la sonda como primera opción.",
+ "pearl": "La hidratación suplementaria es una recomendación fuerte cuando no se sostiene la vía oral.",
+ "trap": "Canalizar de entrada por costumbre.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Vía",
+   "texto": "Consider NG as the preferred first method of non"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la vía preferida.",
+  "No: es aceptable pero no la primera.",
+  "No: es para emergencias.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "ped-c315",
+ "tipo": "datos",
+ "topic": "Vía Aérea · Bronquiolitis: volumen de líquidos",
+ "difficulty": "avanzada",
+ "src": "predict_bron25",
+ "vignette": "Lactante con bronquiolitis que requiere líquidos de mantenimiento. ¿Qué <span class='hy'>restricción</span> se considera para prevenir sobrecarga e hiponatremia?",
+ "options": [
+  "25 a 40% del mantenimiento",
+  "50 a 75% del mantenimiento",
+  "90 a 100% del mantenimiento",
+  "120 a 150% del mantenimiento"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se considera restringir al 50 a 75% del mantenimiento por el riesgo de sobrecarga por secreción inadecuada de hormona antidiurética.",
+ "pearl": "Se usan líquidos isotónicos con glucosa al 5% y se vigila la sobrehidratación.",
+ "trap": "Aportar líquidos de más para fluidificar secreciones.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Líquidos",
+   "texto": "Consider fluid restriction at 50%–75% of recommended maintenance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el rango sugerido.",
+  "No: favorece la sobrecarga.",
+  "No: aumenta el riesgo."
+ ]
+},
+{
+ "id": "ped-c316",
+ "tipo": "diagnostico",
+ "topic": "Vía Aérea · Bronquiolitis: riesgo de gravedad",
+ "difficulty": "residencia",
+ "src": "predict_bron25",
+ "vignette": "Cuatro lactantes consultan con bronquiolitis leve. ¿Cuál tiene un <span class='hy'>factor de riesgo de enfermedad más grave</span>?",
+ "options": [
+  "Nacido a las 39 semanas",
+  "De 10 meses y sin enfermedades",
+  "Alimentado con leche materna",
+  "Nacido a las 35 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "La prematurez menor de 37 semanas es factor de riesgo, igual que la menor edad, el humo de tabaco, la poca lactancia y las comorbilidades.",
+ "pearl": "El riesgo sube cuanto menor es la edad gestacional y cronológica.",
+ "trap": "Valorar solo la saturación del momento.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Riesgo",
+   "texto": "risk factors for more serious illness when assessing and managing infants with bronchiolitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es a término.",
+  "No: a mayor edad el riesgo es menor.",
+  "No: la lactancia protege.",
+  "Correcta: es prematuro."
+ ]
+},
+{
+ "id": "ped-c317",
+ "tipo": "conducta",
+ "topic": "Vía Aérea · Bronquiolitis: anticuerpo monoclonal",
+ "difficulty": "residencia",
+ "src": "predict_bron25",
+ "vignette": "Empieza la temporada de virus sincitial y en la consulta hay un lactante que <span class='hy'>nació a las 30 semanas</span>. ¿Qué medida preventiva específica corresponde considerar?",
+ "options": [
+  "Anticuerpo monoclonal contra el virus",
+  "Vacuna activa del virus al lactante",
+  "Azitromicina semanal",
+  "Corticoide inhalado en la temporada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En quienes tienen riesgo alto (menos de 32 semanas, enfermedad pulmonar crónica o cardiopatía congénita) se considera un anticuerpo monoclonal como nirsevimab o palivizumab.",
+ "pearl": "La vacunación materna prenatal es la otra estrategia; la inmunización activa universal del lactante no se recomienda.",
+ "trap": "Confundir anticuerpo pasivo con vacuna activa del lactante.",
+ "cita": [
+  {
+   "donde": "Guía australasiana de bronquiolitis (PREDICT), Prevención",
+   "texto": "Consider use of monoclonal antibodies (palivizumab or nirsevimab) during RSV season"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: inmunización pasiva.",
+  "No: no se recomienda de rutina.",
+  "No: no previene la infección viral.",
+  "No: no previene la bronquiolitis."
+ ]
+},
+{
+ "id": "ped-c318",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Convulsión febril: simple o compleja",
+ "difficulty": "residencia",
+ "src": "ijp_febril24",
+ "vignette": "Niño de 2 años con fiebre que tuvo una crisis generalizada de 3 minutos y, <span class='hy'>8 horas después, otra igual</span>. Hoy está alerta y sin focalidad. ¿Cómo la clasificas?",
+ "options": [
+  "Convulsión febril simple",
+  "Epilepsia que ya requiere fármaco",
+  "Estado epiléptico febril",
+  "Convulsión febril compleja"
+ ],
+ "correct": 3,
+ "whyCorrect": "La repetición dentro de 24 horas convierte el episodio en una convulsión febril compleja.",
+ "pearl": "También es compleja si es focal o dura más de 15 minutos.",
+ "trap": "Llamarla simple porque cada crisis fue corta y generalizada.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Clasificación",
+   "texto": "Repeated episodes within a 24-hour period"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se repitió el mismo día.",
+  "No: fue provocada por fiebre.",
+  "No: no hubo actividad prolongada.",
+  "Correcta: la recurrencia la define."
+ ]
+},
+{
+ "id": "ped-c319",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: crisis que no cede",
+ "difficulty": "residencia",
+ "src": "ijp_febril24",
+ "vignette": "Lactante de 14 meses con fiebre que llega convulsionando; los padres refieren <span class='hy'>7 minutos de crisis</span>. Vía aérea asegurada, sin acceso venoso. ¿Qué haces?",
+ "options": [
+  "Benzodiacepina de rescate",
+  "Antipirético y observar",
+  "Fenobarbital intramuscular",
+  "Esperar 15 minutos en total"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una crisis de más de 5 minutos difícilmente cede sola y requiere benzodiacepina; sin vía venosa se usa midazolam bucal o diazepam rectal.",
+ "pearl": "No se recomienda pasar de dos dosis por el riesgo de depresión respiratoria.",
+ "trap": "Esperar el corte de 15 minutos que sirve para clasificar, no para tratar.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Tratamiento",
+   "texto": "seizures lasting longer than five minutes are improbable to cease on their own"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es lo indicado.",
+  "No: el antipirético no detiene la crisis.",
+  "No: no es de primera línea.",
+  "No: retrasar aumenta el riesgo de estado epiléptico."
+ ]
+},
+{
+ "id": "ped-c320",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: punción lumbar",
+ "difficulty": "dificil",
+ "src": "ijp_febril24",
+ "vignette": "Lactante de 8 meses con primera crisis febril, ya recuperado. <span class='hy'>No ha recibido vacunas</span> contra Haemophilus tipo b ni neumococo. ¿Qué conducta consideras?",
+ "options": [
+  "Alta con antipirético",
+  "Punción lumbar",
+  "Electroencefalograma urgente",
+  "Resonancia cerebral"
+ ],
+ "correct": 1,
+ "whyCorrect": "Entre 6 y 12 meses se debe considerar punción lumbar si no está bien vacunado o no se conoce su estado vacunal.",
+ "pearl": "También es una opción si ya recibió antibiótico, que puede enmascarar la meningitis.",
+ "trap": "Tranquilizarse porque ya recuperó la conciencia.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Punción lumbar",
+   "texto": "a lumbar puncture should be considered if the child is not adequately immunized against Haemophilus influenzae type b"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta descartar meningitis.",
+  "Correcta: por edad y vacunas.",
+  "No: no descarta infección.",
+  "No: no es el estudio para meningitis."
+ ]
+},
+{
+ "id": "ped-c321",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: electroencefalograma",
+ "difficulty": "avanzada",
+ "src": "ijp_febril24",
+ "vignette": "Niña de 3 años con <span class='hy'>retraso del desarrollo</span> y examen neurológico anormal, que tuvo una crisis febril focal. ¿Qué estudio está indicado por su alto riesgo?",
+ "options": [
+  "Ninguno",
+  "Niveles de electrolitos como único estudio",
+  "Tomografía simple de rutina",
+  "Electroencefalograma"
+ ],
+ "correct": 3,
+ "whyCorrect": "El electroencefalograma se indica en la crisis febril compleja con estado neurológico y del desarrollo anormal, el grupo con mayor riesgo de epilepsia.",
+ "pearl": "En el niño sano con crisis simple no se pide.",
+ "trap": "Aplicar la conducta de la crisis simple a una compleja en un niño con alteración previa.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Electroencefalograma",
+   "texto": "An EEG should be performed on a child presenting with a complex FS accompanied by abnormal neurological and developmental status"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una crisis compleja de alto riesgo.",
+  "No: no basta para estudiarla.",
+  "No: la tomografía aporta poco si se recupera.",
+  "Correcta: estratifica el riesgo de epilepsia."
+ ]
+},
+{
+ "id": "ped-c322",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: antipiréticos",
+ "difficulty": "basica",
+ "src": "ijp_febril24",
+ "vignette": "Los padres de un niño que ya tuvo una crisis febril quieren darle acetaminofén <span class='hy'>cada 6 horas ante cualquier resfriado</span> para evitar otra. ¿Qué les explicas?",
+ "options": [
+  "Que el antipirético no previene las crisis",
+  "Que así se evita la recurrencia",
+  "Que mejor alternen con ibuprofeno",
+  "Que lo den solo de noche"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antipiréticos alivian al niño con fiebre pero no previenen las convulsiones febriles.",
+ "pearl": "Se dan según se necesite para el malestar.",
+ "trap": "Prometer prevención con horarios estrictos.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Antipiréticos",
+   "texto": "may provide relief for a feverish child but it does not prevent FS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no hay beneficio preventivo.",
+  "No: no está demostrado.",
+  "No: tampoco alternarlos.",
+  "No: el horario no cambia el efecto."
+ ]
+},
+{
+ "id": "ped-c323",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: profilaxis anticonvulsivante",
+ "difficulty": "residencia",
+ "src": "ijp_febril24",
+ "vignette": "Niño de 2 años con <span class='hy'>tres crisis febriles simples</span> en un año, con desarrollo normal. La familia pide un anticonvulsivante diario. ¿Qué respondes?",
+ "options": [
+  "Ácido valproico hasta los 5 años",
+  "Carbamazepina diaria",
+  "No se recomienda de rutina",
+  "Fenitoína durante la fiebre"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda profilaxis anticonvulsivante de rutina para crisis febriles simples ni complejas: los efectos adversos superan el beneficio.",
+ "pearl": "Carbamazepina y fenitoína además no son eficaces.",
+ "trap": "Tratar la ansiedad de la familia con un fármaco.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Profilaxis",
+   "texto": "chronic prophylactic ASM for both simple and complex FS is not routinely recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: su toxicidad supera el beneficio.",
+  "No: no es eficaz.",
+  "Correcta: se educa a la familia.",
+  "No: no es eficaz."
+ ]
+},
+{
+ "id": "ped-c324",
+ "tipo": "conducta",
+ "topic": "Neurología · Convulsión febril: vacunación",
+ "difficulty": "basica",
+ "src": "ijp_febril24",
+ "vignette": "Lactante de 18 meses que tuvo una crisis febril simple hace un mes. Le corresponden sus <span class='hy'>vacunas</span>. ¿Qué indicas?",
+ "options": [
+  "Aplazarlas hasta los 5 años",
+  "Vacunar según el esquema",
+  "Omitir las que dan fiebre",
+  "Vacunar solo con anticonvulsivante"
+ ],
+ "correct": 1,
+ "whyCorrect": "La convulsión febril no es motivo para evitar la vacunación.",
+ "pearl": "Las vacunas previenen infecciones que pueden desencadenar crisis.",
+ "trap": "Suspender el esquema por temor a otra crisis.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Vacunas",
+   "texto": "FS are not a reason to avoid vaccinations"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: lo deja desprotegido.",
+  "Correcta: no es contraindicación.",
+  "No: no se justifica.",
+  "No: no se requiere."
+ ]
+},
+{
+ "id": "ped-c325",
+ "tipo": "datos",
+ "topic": "Neurología · Convulsión febril: riesgo de recurrencia",
+ "difficulty": "avanzada",
+ "src": "ijp_febril24",
+ "vignette": "Primera crisis febril: inició a corta edad, hay familiar de primer grado con crisis febriles, la fiebre era baja y <span class='hy'>convulsionó al poco de iniciar la fiebre</span>. ¿Qué riesgo aproximado de recurrencia tiene?",
+ "options": [
+  "5%",
+  "20%",
+  "70%",
+  "95%"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con los cuatro factores (edad temprana, antecedente familiar, fiebre baja y poco tiempo entre fiebre y crisis) el riesgo de recurrencia es cercano al 70%; sin ninguno, 20%.",
+ "pearl": "El que la primera crisis sea simple o compleja no cambia el riesgo de recurrencia.",
+ "trap": "Creer que la recurrencia depende de que la crisis haya sido compleja.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Recurrencia",
+   "texto": "have a recurrence risk for FS of 70%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es mucho mayor.",
+  "No: es el riesgo sin factores.",
+  "Correcta: suma los cuatro factores.",
+  "No: sobrestima."
+ ]
+},
+{
+ "id": "ped-c326",
+ "tipo": "datos",
+ "topic": "Neurología · Convulsión febril: riesgo de epilepsia",
+ "difficulty": "dificil",
+ "src": "ijp_febril24",
+ "vignette": "Los padres de un niño sano con una crisis febril <span class='hy'>simple</span> preguntan la probabilidad de que tenga epilepsia. ¿Qué cifra les das?",
+ "options": [
+  "Cerca de 1%",
+  "Cerca de 10%",
+  "Cerca de 25%",
+  "Cerca de 50%"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tras una convulsión febril simple el riesgo de epilepsia es de alrededor de 1%, apenas mayor que en la población general.",
+ "pearl": "Tras las complejas sube a 4 a 15% según el número de características.",
+ "trap": "Transmitir el riesgo de las crisis complejas a una simple.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Pronóstico",
+   "texto": "have a risk of subsequent epilepsy of 1%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es bajo.",
+  "No: corresponde a crisis complejas.",
+  "No: es una cifra muy alta.",
+  "No: es una cifra muy alta."
+ ]
+},
+{
+ "id": "ped-c327",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Convulsión febril: crisis antes de los 6 meses",
+ "difficulty": "avanzada",
+ "src": "ijp_febril24",
+ "vignette": "Lactante de <span class='hy'>4 meses</span> con crisis durante una fiebre, con líquido cefalorraquídeo normal. ¿Qué debe hacer sospechar la edad?",
+ "options": [
+  "Convulsión febril típica",
+  "Epilepsia de causa genética",
+  "Crisis por antipirético",
+  "Síncope febril"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las crisis con fiebre antes de los 6 meses deben hacer sospechar el inicio de una epilepsia genética, por ejemplo por variantes en SCN1A.",
+ "pearl": "La convulsión febril se da típicamente entre los 6 meses y los 5 años.",
+ "trap": "Llamar febril a toda crisis que ocurre con fiebre.",
+ "cita": [
+  {
+   "donde": "Revisión de buenas prácticas en convulsión febril, Edad",
+   "texto": "before the age of 6 months should raise suspicion of the onset of epilepsy with a genetic etiology"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está fuera del rango de edad.",
+  "Correcta: se debe estudiar.",
+  "No: no es una causa.",
+  "No: no explica la crisis."
+ ]
 }
 ],
   "fichas": [

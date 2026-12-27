@@ -4,6 +4,19 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jama_pots26", t:"Postural Orthostatic Tachycardia Syndrome (POTS): A Review (Chung TH, Raj SR)", r:"JAMA, published online August 24, 2026", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.14809"},
+  {id:"afp_piel26", t:"Skin and Soft Tissue Infections (Chambliss ML, Rumball A, Brown CM)", r:"American Family Physician, 2026;113:440-448", y:2026, k:"review"},
+  {id:"ijd_sarna24", t:"Clinical practice guidelines for the diagnosis and treatment of scabies (Uzun S et al.)", r:"International Journal of Dermatology, 2024;63:1642-1656", y:2024, k:"guideline", u:"https://doi.org/10.1111/ijd.17327"},
+  {id:"nejm_dress24", t:"Drug Reaction with Eosinophilia and Systemic Symptoms (Kroshinsky D, Cardones ARG, Blumenthal KG)", r:"New England Journal of Medicine, 2024;391:2242-2254", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2204547"},
+  {id:"euroguiderm_ea25", t:"European Guideline (EuroGuiDerm) on atopic eczema: living update (Wollenberg A et al.)", r:"Journal of the European Academy of Dermatology and Venereology, 2025;39:1537-1566", y:2025, k:"guideline", u:"https://doi.org/10.1111/jdv.20639"},
+  {id:"ias_hf23", t:"International Atherosclerosis Society guidance for implementing best practice in the care of familial hypercholesterolaemia (Watts GF et al.)", r:"Nature Reviews Cardiology, 2023;20:845-869", y:2023, k:"guideline", u:"https://doi.org/10.1038/s41569-023-00892-0"},
+  {id:"nejm_rotador24", t:"Degenerative Rotator-Cuff Disorders (Jain NB, Khazzam MS)", r:"New England Journal of Medicine, 2024;391:2027-2034", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMcp1909797"},
+  {id:"nrdp_vzv26", t:"Varicella zoster virus infection (Bubak AN et al.)", r:"Nature Reviews Disease Primers, 2026;12:58", y:2026, k:"review", u:"https://doi.org/10.1038/s41572-026-00735-5"},
+  {id:"aha_esp25", t:"Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for CPR and ECC (Cao D et al.)", r:"Circulation, 2025;152(suppl 2)", y:2025, k:"guideline", u:"https://doi.org/10.1161/CIR.0000000000001380"},
+  {id:"ijp_febril24", t:"Best practices for the management of febrile seizures in children (Ferretti A et al.)", r:"Italian Journal of Pediatrics, 2024;50:95", y:2024, k:"review", u:"https://doi.org/10.1186/s13052-024-01666-1"},
+  {id:"predict_bron25", t:"Australasian Bronchiolitis Guideline: 2025 Update (Borland ML et al., PREDICT)", r:"Journal of Paediatrics and Child Health, 2025;61(8):1197-1215", y:2025, k:"guideline", u:"https://doi.org/10.1111/jpc.70144"},
+  {id:"nejm_pad26", t:"Peripheral Artery Disease in the Legs (McDermott MM)", r:"N Engl J Med, 2026;394:486-496", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2501200"},
+  {id:"afp_crup26", t:"Croup: Rapid Evidence Review (Cooke A, Conway S, Griffin L)", r:"American Family Physician, 2026;113(3):254-258", y:2026, k:"review"},
   {id:"cajc_urgonc22", t:"Oncologic emergencies and urgencies: A comprehensive review (Gould Rothberg BE et al.)", r:"CA: A Cancer Journal for Clinicians, 2022", y:2022, k:"review"},
   {id:"csm_last22", t:"Local Anesthetics, Local Anesthetic Systemic Toxicity (LAST), and Liposomal Bupivacaine (On'Gele MO et al.)", r:"Clinics in Sports Medicine, 2022;41(2)", y:2022, k:"review"},
   {id:"uspstf_mama24", t:"Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement", r:"JAMA, 2024;331(22):1918-1930", y:2024, k:"guideline", u:"https://doi.org/10.1001/jama.2024.5534"},

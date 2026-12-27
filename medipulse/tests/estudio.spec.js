@@ -253,9 +253,16 @@ test("la detección del tipo de documento lee la cabecera: Primer y Review son r
   expect(r).toEqual(["REV", "REV", "ECA", "REV", "GPC", "OBS"]);
 });
 
+// El banco crece: se deja un solo caso del tema para probar el escenario «pre-test de una pregunta».
+const dejarUnCaso = (page, tema) => page.evaluate(t => {
+  let ids;
+  while ((ids = estCasos(t, "")).length > 1) QUESTIONS_BANCO.splice(QUESTIONS_BANCO.findIndex(q => String(q.id) === ids[1]), 1);
+}, tema);
+
 test("Estudio con un solo caso de pre-test: singular, y sin documento no pide abrir el documento", async ({ page }) => {
   errores = vigilarErrores(page);
   await page.goto("/");
+  await dejarUnCaso(page, "Bronquiolitis");
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Bronquiolitis");
   await page.click("#estGo");
@@ -269,6 +276,7 @@ test("Estudio con un solo caso de pre-test: singular, y sin documento no pide ab
 test("con pre-test, el cierre pone el post-test como paso principal y deja terminar sin él", async ({ page }) => {
   errores = vigilarErrores(page);
   await page.goto("/");
+  await dejarUnCaso(page, "Bronquiolitis");
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Bronquiolitis");
   await page.click("#estGo");

@@ -34264,6 +34264,2851 @@ MP_CONTENIDO.agregar({
   "No: no trata la erosión arterial.",
   "No: puede desencadenar la ruptura."
  ]
+},
+{
+ "id": "mi-c1053",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Enfermedad arterial periférica: prueba inicial",
+ "difficulty": "basica",
+ "src": "nejm_pad26",
+ "vignette": "Fumador de 67 años con dificultad para caminar y <span class='hy'>factores de riesgo vascular</span>; se sospecha enfermedad arterial periférica. ¿Cuál es la prueba diagnóstica inicial?",
+ "options": [
+  "Índice tobillo-brazo",
+  "Angiotomografía de miembros",
+  "Arteriografía con contraste",
+  "Palpación seriada de pulsos"
+ ],
+ "correct": 0,
+ "whyCorrect": "El índice tobillo-brazo es la prueba inicial recomendada; un valor menor de 0,90 es compatible con enfermedad arterial periférica.",
+ "pearl": "La palpación de pulsos tiene sensibilidad y especificidad modestas.",
+ "trap": "Pedir imagen con contraste antes de confirmar con el índice.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Diagnóstico",
+   "texto": "the ABI is the recommended initial diagnostic test"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es simple y es el primer paso.",
+  "No: se reserva para planear intervención.",
+  "No: es invasiva.",
+  "No: no basta para diagnosticar."
+ ]
+},
+{
+ "id": "mi-c1054",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Enfermedad arterial periférica: presentación atípica",
+ "difficulty": "dificil",
+ "src": "nejm_pad26",
+ "vignette": "Mujer de 74 años, hipertensa y exfumadora, con <span class='hy'>dolor de cadera al caminar</span> que cede con el reposo. Radiografía de cadera sin hallazgos. ¿Qué haces?",
+ "options": [
+  "Descartar causa vascular: no es pantorrilla",
+  "Pedir resonancia de cadera",
+  "Iniciar antiinflamatorios y revalorar",
+  "Medir índice tobillo-brazo"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría no tiene claudicación clásica: puede haber dolor de cadera o de espalda al caminar que cede con el reposo, o ningún síntoma.",
+ "pearl": "Cerca de dos tercios o más tienen síntomas atípicos o ninguno.",
+ "trap": "Exigir claudicación de pantorrilla para sospechar la enfermedad.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Síntomas",
+   "texto": "atypical symptoms such as hip pain or low back pain when walking that resolves with rest"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los síntomas atípicos son frecuentes.",
+  "No: antes se descarta isquemia.",
+  "No: retrasa el diagnóstico.",
+  "Correcta: evalúa la causa vascular."
+ ]
+},
+{
+ "id": "mi-c1055",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad arterial periférica: índice dedo del pie-brazo",
+ "difficulty": "avanzada",
+ "src": "nejm_pad26",
+ "vignette": "Paciente renal crónico con arterias no compresibles. Se mide el <span class='hy'>índice dedo del pie-brazo</span>. ¿Qué valor es compatible con enfermedad arterial periférica?",
+ "options": [
+  "0,70 o menor",
+  "0,90 o menor",
+  "1,00 o menor",
+  "1,40 o menor"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un índice dedo del pie-brazo de 0,70 o menor es compatible con enfermedad arterial periférica; las arterias del dedo se calcifican menos.",
+ "pearl": "La calcificación de la capa media es frecuente en diabetes y enfermedad renal.",
+ "trap": "Aplicar al dedo el mismo corte que al tobillo.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Índice del dedo",
+   "texto": "A toe–brachial index of 0.70 or lower is consistent with peripheral artery disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el corte del dedo.",
+  "No: es el corte del índice de tobillo.",
+  "No: es parte del rango normal del tobillo.",
+  "No: indica arterias no compresibles en el tobillo."
+ ]
+},
+{
+ "id": "mi-c1056",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad arterial periférica: cilostazol y falla cardíaca",
+ "difficulty": "residencia",
+ "src": "nejm_pad26",
+ "vignette": "Hombre de 70 años con claudicación limitante que pide un medicamento para caminar más. Tiene <span class='hy'>falla cardíaca</span> con fracción de eyección reducida. ¿Qué decides sobre el cilostazol?",
+ "options": [
+  "Darlo a mitad de dosis",
+  "Darlo con ecocardiograma de control",
+  "No formularlo",
+  "Darlo si la clase funcional es I"
+ ],
+ "correct": 2,
+ "whyCorrect": "El cilostazol es un inhibidor de la fosfodiesterasa 3 y no debe formularse en ningún grado de falla cardíaca.",
+ "pearl": "Otros inhibidores de la fosfodiesterasa 3 aumentan la mortalidad en falla cardíaca.",
+ "trap": "Pensar que la falla leve permite usarlo.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Cilostazol",
+   "texto": "cilostazol should not be prescribed for patients with peripheral artery disease and any heart failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reducir la dosis no lo hace seguro.",
+  "No: la vigilancia no elimina el riesgo.",
+  "Correcta: está contraindicado.",
+  "No: aplica a cualquier falla cardíaca."
+ ]
+},
+{
+ "id": "mi-c1057",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad arterial periférica: cilostazol sin respuesta",
+ "difficulty": "dificil",
+ "src": "nejm_pad26",
+ "vignette": "Paciente sin falla cardíaca que inicia cilostazol para la claudicación. ¿A las cuántas semanas <span class='hy'>sin mejoría al caminar</span> debe suspenderse?",
+ "options": [
+  "4 semanas",
+  "12 semanas",
+  "36 semanas",
+  "52 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no mejora la capacidad de marcha a las 12 semanas, el cilostazol se suspende.",
+ "pearl": "Se inicia con 50 mg dos veces al día y se puede subir hasta 100 mg dos veces al día; su beneficio es modesto.",
+ "trap": "Mantenerlo indefinidamente sin medir el efecto.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Suspensión",
+   "texto": "does not have improved walking ability after 12 weeks, cilostazol should be discontinued"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es pronto para juzgar.",
+  "Correcta: es el plazo descrito.",
+  "No: expone sin beneficio.",
+  "No: expone sin beneficio."
+ ]
+},
+{
+ "id": "mi-c1058",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad arterial periférica: indicación de revascularización",
+ "difficulty": "residencia",
+ "src": "nejm_pad26",
+ "vignette": "Paciente con claudicación que limita su trabajo, sin isquemia en reposo ni lesiones. <span class='hy'>Aún no ha hecho un programa de ejercicio</span>. ¿Qué indicas primero?",
+ "options": [
+  "Revascularización endovascular",
+  "Derivación quirúrgica abierta",
+  "Programa de ejercicio",
+  "Aterectomía de la lesión"
+ ],
+ "correct": 2,
+ "whyCorrect": "La revascularización se reserva para síntomas limitantes que persisten después del tratamiento con ejercicio.",
+ "pearl": "El ejercicio puede ser supervisado o domiciliario estructurado.",
+ "trap": "Revascularizar la claudicación antes de intentar ejercicio.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Revascularización",
+   "texto": "should be reserved for patients who continue to have lifestyle-limiting ischemic leg symptoms after treatment with exercise"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para fracaso del ejercicio.",
+  "No: tiene más complicaciones.",
+  "Correcta: es la primera línea.",
+  "No: es una técnica de revascularización."
+ ]
+},
+{
+ "id": "mi-c1059",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad arterial periférica: ejercicio en casa",
+ "difficulty": "dificil",
+ "src": "nejm_pad26",
+ "vignette": "Paciente que no puede asistir a sesiones supervisadas iniciará <span class='hy'>caminata estructurada en casa</span>. ¿Con qué intensidad debe caminar?",
+ "options": [
+  "A paso cómodo, sin llegar a sentir dolor",
+  "A la velocidad que no cambie el pulso",
+  "Solo hasta sentir cansancio general",
+  "A un ritmo que provoque síntomas isquémicos"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ejercicio en casa de alta intensidad, que induce síntomas isquémicos, mejoró la distancia caminada; el de baja intensidad no.",
+ "pearl": "Necesita metas, seguimiento y apoyo de un entrenador.",
+ "trap": "Recomendar caminar sin molestia.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Intensidad",
+   "texto": "home-based walking exercise for peripheral artery disease should induce ischemic leg symptoms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la baja intensidad no mostró beneficio.",
+  "No: no es un criterio útil.",
+  "No: no es el objetivo.",
+  "Correcta: es lo que mejora la marcha."
+ ]
+},
+{
+ "id": "mi-c1060",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad arterial periférica: antitrombóticos",
+ "difficulty": "dificil",
+ "src": "nejm_pad26",
+ "vignette": "Paciente con enfermedad arterial periférica y bajo riesgo de sangrado. ¿Qué dosis de <span class='hy'>rivaroxabán junto con aspirina</span> baja reduce los eventos cardiovasculares?",
+ "options": [
+  "2,5 mg dos veces al día",
+  "5 mg dos veces al día",
+  "10 mg una vez al día",
+  "20 mg una vez al día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Aspirina en dosis baja más rivaroxabán 2,5 mg dos veces al día reduce eventos cardiovasculares y de la extremidad, con más sangrado mayor.",
+ "pearl": "La alternativa es un solo antiagregante: aspirina o clopidogrel.",
+ "trap": "Usar la dosis anticoagulante de fibrilación auricular.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Antitrombóticos",
+   "texto": "low-dose aspirin plus rivaroxaban at a dose of 2.5 mg twice daily reduces cardiovascular events"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la dosis vascular.",
+  "No: sola no mostró el mismo resultado.",
+  "No: es dosis de profilaxis venosa.",
+  "No: es dosis anticoagulante plena."
+ ]
+},
+{
+ "id": "mi-c1061",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad arterial periférica: meta de presión arterial",
+ "difficulty": "residencia",
+ "src": "nejm_pad26",
+ "vignette": "Mujer con enfermedad arterial periférica e hipertensión. ¿Cuál es la <span class='hy'>meta de presión arterial</span> recomendada?",
+ "options": [
+  "Menor de 120/70 mmHg",
+  "Menor de 130/80 mmHg",
+  "Menor de 140/90 mmHg",
+  "Menor de 150/90 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las guías recomiendan bajar la presión a menos de 130/80 mmHg.",
+ "pearl": "Además: estatina de alta intensidad, antitrombótico y dejar de fumar.",
+ "trap": "Mantener una meta laxa por temor a empeorar la perfusión de las piernas.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de enfermedad arterial periférica, Presión",
+   "texto": "recommend lowering blood pressure to less than 130/80"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la meta recomendada.",
+  "Correcta: es la meta de guías.",
+  "No: es insuficiente.",
+  "No: es insuficiente."
+ ]
+},
+{
+ "id": "mi-c1062",
+ "tipo": "conducta",
+ "topic": "Reanimación · Hipotermia: signos de muerte",
+ "difficulty": "dificil",
+ "src": "aha_esp25",
+ "vignette": "Montañista hallado sin pulso tras horas a la intemperie, con temperatura central de 24 °C, <span class='hy'>rigidez y pupilas dilatadas fijas</span>. No hay lesiones letales. ¿Qué haces?",
+ "options": [
+  "Reanimar y recalentar a la vez",
+  "Declarar la muerte en el sitio",
+  "Recalentar y reanimar solo si hay pulso",
+  "Esperar la medicina legal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En hipotermia grave, la rigidez aparente y las pupilas fijas no son signos confiables de muerte: si no hay lesión letal evidente se reanima de forma completa mientras se recalienta.",
+ "pearl": "La hipotermia reduce el consumo de oxígeno y permite recuperación neurológica tras paros prolongados.",
+ "trap": "Guiarse por los signos habituales de muerte en un paciente congelado.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Reanimación",
+   "texto": "full resuscitative measures should be performed immediately and continued concurrently with rewarming"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ambas cosas a la vez.",
+  "No: los signos no son confiables.",
+  "No: sin circulación no habrá pulso.",
+  "No: puede haber recuperación."
+ ]
+},
+{
+ "id": "mi-c1063",
+ "tipo": "conducta",
+ "topic": "Reanimación · Hipotermia: desfibrilación",
+ "difficulty": "avanzada",
+ "src": "aha_esp25",
+ "vignette": "Adulto en paro por hipotermia, temperatura 26 °C y fibrilación ventricular. La <span class='hy'>primera descarga no fue efectiva</span>. ¿Qué es razonable con las siguientes?",
+ "options": [
+  "Descargas cada 2 minutos sin límite",
+  "Duplicar la energía y repetir ya",
+  "Diferirlas hasta llegar a 30 °C",
+  "Suspender la reanimación"
+ ],
+ "correct": 2,
+ "whyCorrect": "Puede ser razonable desfibrilar una vez y, si no funciona, diferir nuevas descargas hasta una temperatura central de 30 °C.",
+ "pearl": "El corazón hipotérmico responde peor y las descargas repetidas pueden lesionarlo.",
+ "trap": "Seguir el ciclo normotérmico de descargas.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Desfibrilación",
+   "texto": "defibrillate once and if unsuc"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumentan el daño miocárdico.",
+  "No: la energía no es el problema.",
+  "Correcta: se recalienta primero.",
+  "No: aún puede recuperarse."
+ ]
+},
+{
+ "id": "mi-c1064",
+ "tipo": "datos",
+ "topic": "Reanimación · Hipotermia: adrenalina",
+ "difficulty": "avanzada",
+ "src": "aha_esp25",
+ "vignette": "Esquiador rescatado de un alud, sin pulso y muy frío; enfermería alista <span class='hy'>adrenalina</span>. ¿Por debajo de qué temperatura central puede ser razonable aplazarla?",
+ "options": [
+  "25 °C",
+  "30 °C",
+  "34 °C",
+  "36 °C"
+ ],
+ "correct": 1,
+ "whyCorrect": "Puede ser razonable diferir la adrenalina hasta una temperatura central de 30 °C.",
+ "pearl": "El metabolismo lento favorece la acumulación y toxicidad del fármaco.",
+ "trap": "Administrarla cada 3 a 5 minutos como en normotermia.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Adrenalina",
+   "texto": "defer administration of epinephrine until"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es inferior al corte.",
+  "Correcta: es el umbral descrito.",
+  "No: es hipotermia leve.",
+  "No: es casi normotermia."
+ ]
+},
+{
+ "id": "mi-c1065",
+ "tipo": "conducta",
+ "topic": "Reanimación · Hipotermia: recalentamiento en paro",
+ "difficulty": "residencia",
+ "src": "aha_esp25",
+ "vignette": "Excursionista perdido dos noches ingresa en paro y con 23 °C a un hospital de cuarto nivel. ¿Con qué <span class='hy'>método</span> es razonable subir su temperatura?",
+ "options": [
+  "Mantas térmicas de aire caliente",
+  "Lavado gástrico con agua tibia",
+  "Líquidos intravenosos tibios",
+  "Soporte vital extracorpóreo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Es razonable recalentar con soporte vital extracorpóreo al adulto en paro por hipotermia; además aporta circulación.",
+ "pearl": "Se prefiere la oxigenación por membrana extracorpórea sobre el puente cardiopulmonar.",
+ "trap": "Limitarse a medidas externas cuando no hay circulación.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Soporte extracorpóreo",
+   "texto": "reasonable to rewarm adults in hypothermic cardiac arrest using ECLS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente en paro.",
+  "No: no es un método eficaz.",
+  "No: son solo complemento.",
+  "Correcta: recalienta y sostiene la circulación."
+ ]
+},
+{
+ "id": "mi-c1066",
+ "tipo": "datos",
+ "topic": "Reanimación · Hipotermia: a qué hospital llevar",
+ "difficulty": "avanzada",
+ "src": "aha_esp25",
+ "vignette": "Paro por hipotermia en zona rural. ¿Hasta qué <span class='hy'>tiempo de traslado</span> puede ser razonable remitir a un centro con soporte extracorpóreo?",
+ "options": [
+  "1 hora",
+  "3 horas",
+  "6 horas",
+  "12 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Puede ser razonable trasladar al adulto en paro hipotérmico a un centro con soporte extracorpóreo si se alcanza en 6 horas.",
+ "pearl": "Durante rescates difíciles puede hacerse reanimación diferida o intermitente.",
+ "trap": "Descartar la remisión por la duración del paro.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Traslado",
+   "texto": "if it can be reached within 6 hours"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más restrictivo.",
+  "No: es más restrictivo.",
+  "Correcta: es el plazo descrito.",
+  "No: excede lo descrito."
+ ]
+},
+{
+ "id": "mi-c1067",
+ "tipo": "conducta",
+ "topic": "Reanimación · Hipotermia: capnografía",
+ "difficulty": "avanzada",
+ "src": "aha_esp25",
+ "vignette": "Durante la reanimación de un adulto hipotérmico, el CO2 espirado es de 8 mmHg. El equipo propone <span class='hy'>terminarla por ese valor</span>. ¿Qué respondes?",
+ "options": [
+  "No usarlo para predecir el desenlace",
+  "Terminar: es un pronóstico fatal",
+  "Terminar si persiste 20 minutos",
+  "Terminar si el potasio es normal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el paro hipotérmico no se recomienda usar el CO2 espirado para predecir desenlaces: suele ser más bajo que en normotermia.",
+ "pearl": "Sigue siendo útil para confirmar el tubo y vigilar la ventilación.",
+ "trap": "Aplicar el umbral de capnografía del paro normotérmico.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Capnografía",
+   "texto": "not recommended to use end-tidal carbon dioxide"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no es confiable aquí.",
+  "No: puede sobrevivir con valores bajos.",
+  "No: el tiempo no lo valida.",
+  "No: un potasio normal favorece seguir."
+ ]
+},
+{
+ "id": "mi-c1068",
+ "tipo": "conducta",
+ "topic": "Reanimación · Ahogamiento: orden con el desfibrilador",
+ "difficulty": "dificil",
+ "src": "aha_esp25",
+ "vignette": "Niño de 7 años sacado de una piscina, sin respuesta ni respiración. Llega un <span class='hy'>desfibrilador externo</span>. ¿Qué se hace primero?",
+ "options": [
+  "Conectar el desfibrilador",
+  "Compresiones abdominales",
+  "Compresiones sin ventilar",
+  "Reanimación con ventilaciones"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el paro por ahogamiento la reanimación con ventilaciones debe iniciar antes de aplicar el desfibrilador, porque el origen suele ser hipóxico.",
+ "pearl": "El desfibrilador sigue siendo razonable, aunque los ritmos desfibrilables son minoría.",
+ "trap": "Aplicar la secuencia del paro súbito del adulto.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Secuencia",
+   "texto": "CPR with breaths should be started before"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa la oxigenación.",
+  "No: no expulsan agua y provocan vómito.",
+  "No: las ventilaciones son clave.",
+  "Correcta: primero oxigenar."
+ ]
+},
+{
+ "id": "mi-c1069",
+ "tipo": "conducta",
+ "topic": "Reanimación · Ahogamiento: ventilación en el agua",
+ "difficulty": "dificil",
+ "src": "aha_esp25",
+ "vignette": "Socorrista entrenado alcanza a un bañista <span class='hy'>inconsciente</span> lejos de la orilla; puede ventilar sin ponerse en riesgo. ¿Qué es razonable?",
+ "options": [
+  "Esperar a llegar a tierra",
+  "Hacer compresiones en el agua",
+  "Dar ventilaciones dentro del agua",
+  "Buscar pulso durante un minuto"
+ ],
+ "correct": 2,
+ "whyCorrect": "Puede ser razonable que el rescatista entrenado dé ventilaciones en el agua al que no responde, si no compromete su propia seguridad.",
+ "pearl": "El ahogamiento progresa de paro respiratorio a paro cardiaco.",
+ "trap": "Posponer toda ventilación hasta sacarlo.",
+ "cita": [
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, Ventilación",
+   "texto": "in-water breaths to an unresponsive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se prolonga la hipoxia.",
+  "No: no son efectivas en el agua.",
+  "Correcta: interrumpe la progresión.",
+  "No: retrasa la atención."
+ ]
+},
+{
+ "id": "mi-c1070",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: cuándo iniciar el antiviral",
+ "difficulty": "basica",
+ "src": "nrdp_vzv26",
+ "vignette": "Mujer de 68 años con dolor y vesículas en un dermatoma torácico desde hace 2 días. El laboratorio tarda una semana en hacer la <span class='hy'>PCR</span>. ¿Qué haces?",
+ "options": [
+  "Iniciar antiviral oral ya",
+  "Esperar la PCR para tratar",
+  "Aplicar aciclovir tópico",
+  "Dar solo analgésicos"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antiviral se inicia idealmente en las primeras 72 horas del exantema y no se retrasa esperando confirmación: el diagnóstico es clínico.",
+ "pearl": "El tratamiento temprano acelera la curación y reduce el dolor agudo.",
+ "trap": "Condicionar el tratamiento a una prueba cuando el cuadro es típico.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Antiviral",
+   "texto": "should not be delayed for laboratory confirmation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: clínica y temprano.",
+  "No: se pierde la ventana.",
+  "No: la crema no es tratamiento estándar.",
+  "No: falta el antiviral."
+ ]
+},
+{
+ "id": "mi-c1071",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: más de 72 horas",
+ "difficulty": "residencia",
+ "src": "nrdp_vzv26",
+ "vignette": "Hombre de 74 años con zóster lumbar de <span class='hy'>5 días</span>; hoy siguen apareciendo vesículas nuevas. ¿Qué indicas?",
+ "options": [
+  "Ya no sirve el antiviral",
+  "Corticoide sin antiviral",
+  "Solo cuidado de la piel",
+  "Iniciar antiviral aún así"
+ ],
+ "correct": 3,
+ "whyCorrect": "Muchos expertos tratan pasadas las 72 horas si siguen saliendo lesiones, si hay inmunocompromiso o compromiso oftálmico, neurológico o extenso.",
+ "pearl": "El plazo de 72 horas es el ideal, no un límite absoluto.",
+ "trap": "Negar el antiviral solo por contar los días.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Antiviral tardío",
+   "texto": "if new lesions are still forming"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay replicación activa.",
+  "No: el corticoide no va solo.",
+  "No: se deja progresar.",
+  "Correcta: siguen saliendo lesiones."
+ ]
+},
+{
+ "id": "mi-c1072",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: zóster oftálmico",
+ "difficulty": "residencia",
+ "src": "nrdp_vzv26",
+ "vignette": "Paciente con vesículas en frente y <span class='hy'>punta de la nariz</span> del lado derecho, sin molestia visual por ahora. ¿Cuál es la conducta?",
+ "options": [
+  "Antiviral oral y control en una semana",
+  "Colirio antibiótico y antiviral oral",
+  "Antiviral y oftalmología urgente",
+  "Antiviral solo si hay síntomas oculares"
+ ],
+ "correct": 2,
+ "whyCorrect": "El compromiso de la primera rama del trigémino, sobre todo con el signo de Hutchinson, exige antiviral inmediato y evaluación oftalmológica urgente.",
+ "pearl": "El signo de Hutchinson indica afectación nasociliar.",
+ "trap": "Tranquilizarse porque aún ve bien.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Oftálmico",
+   "texto": "require urgent ophthalmologic evaluation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se puede perder la ventana ocular.",
+  "No: el antibiótico no aporta.",
+  "Correcta: riesgo para la visión.",
+  "No: puede haber daño antes de los síntomas."
+ ]
+},
+{
+ "id": "mi-c1073",
+ "tipo": "datos",
+ "topic": "Infectología · Varicela zóster: corticoides y dolor",
+ "difficulty": "dificil",
+ "src": "nrdp_vzv26",
+ "vignette": "Paciente inmunocompetente de 60 años con zóster muy doloroso pregunta si un <span class='hy'>corticoide</span> evitará la neuralgia posherpética. ¿Qué es cierto?",
+ "options": [
+  "Previene la neuralgia posherpética",
+  "Alivia el dolor agudo sin prevenirla",
+  "Sustituye al antiviral",
+  "No modifica ningún síntoma"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticoide asociado al antiviral puede reducir el dolor agudo y mejorar la calidad de vida, pero no previene la neuralgia posherpética.",
+ "pearl": "Se evita en inmunocomprometidos y nunca se da sin antiviral.",
+ "trap": "Recetarlo como prevención de la neuralgia.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Corticoides",
+   "texto": "but do not prevent PHN"
+  },
+  {
+   "donde": "Primer de virus varicela zóster, Seguridad",
+   "texto": "only be administered concurrently with antivirals"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no está demostrado.",
+  "Correcta: su efecto es en la fase aguda.",
+  "No: requiere antiviral.",
+  "No: sí reduce el dolor agudo."
+ ]
+},
+{
+ "id": "mi-c1074",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: vacuna tras un episodio",
+ "difficulty": "residencia",
+ "src": "nrdp_vzv26",
+ "vignette": "Adulto de 66 años que <span class='hy'>ya tuvo herpes zóster</span> hace dos años pregunta si debe vacunarse. ¿Qué respondes?",
+ "options": [
+  "No, ya quedó inmune",
+  "Solo si tiene anticuerpos bajos",
+  "Sí, con la de virus vivo atenuado",
+  "Sí, con la vacuna recombinante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La vacuna recombinante se recomienda sin importar el antecedente de zóster o de vacuna viva previa; son dos dosis separadas 2 a 6 meses.",
+ "pearl": "No se aplica durante un episodio activo.",
+ "trap": "Creer que un episodio protege de por vida.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Vacuna",
+   "texto": "Vaccination is recommended regardless of prior HZ history"
+  },
+  {
+   "donde": "Primer de virus varicela zóster, Esquema",
+   "texto": "consists of two intramuscular doses administered 2"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede repetirse.",
+  "No: no se pide serología.",
+  "No: la recombinante es la preferida.",
+  "Correcta: dos dosis."
+ ]
+},
+{
+ "id": "mi-c1075",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: neuralgia posherpética",
+ "difficulty": "basica",
+ "src": "nrdp_vzv26",
+ "vignette": "Cuatro meses después de un zóster intercostal persiste <span class='hy'>dolor urente con alodinia</span>. ¿Cuál es una opción de primera línea?",
+ "options": [
+  "Valaciclovir prolongado",
+  "Gabapentina",
+  "Morfina de entrada",
+  "Prednisona"
+ ],
+ "correct": 1,
+ "whyCorrect": "Son de primera línea los gabapentinoides, los antidepresivos tricíclicos y la lidocaína o capsaicina tópicas.",
+ "pearl": "Los opioides se reservan para casos refractarios.",
+ "trap": "Repetir el antiviral para un dolor que ya es neuropático.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Primera línea",
+   "texto": "First-line pharmacological options include gabapentinoids"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay replicación que tratar.",
+  "Correcta: es de primera línea.",
+  "No: es para refractarios.",
+  "No: no trata la neuralgia establecida."
+ ]
+},
+{
+ "id": "mi-c1076",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: varicela en el adolescente",
+ "difficulty": "dificil",
+ "src": "nrdp_vzv26",
+ "vignette": "Joven de 17 años con <span class='hy'>asma crónica</span> y varicela que inició hace 12 horas. ¿Qué indicas?",
+ "options": [
+  "Antiviral oral",
+  "Solo loción y acetaminofén",
+  "Aciclovir tópico",
+  "Antibiótico profiláctico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los mayores de 12 años y quienes tienen enfermedad pulmonar o cutánea crónica tienen riesgo de complicaciones y reciben antiviral oral en las primeras 24 horas.",
+ "pearl": "En el niño sano no se usa antiviral de rutina.",
+ "trap": "Tratarlo como a un niño sano.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Riesgo",
+   "texto": "should be started within the first 24 h of rash onset"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: edad y enfermedad pulmonar.",
+  "No: tiene factores de riesgo.",
+  "No: no sirve en varicela.",
+  "No: no hay sobreinfección."
+ ]
+},
+{
+ "id": "mi-c1077",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: analgesia en el niño con varicela",
+ "difficulty": "residencia",
+ "src": "nrdp_vzv26",
+ "vignette": "Niña de 5 años sana con varicela, fiebre y prurito. ¿Qué medicamento conviene <span class='hy'>evitar además de la aspirina</span>?",
+ "options": [
+  "Acetaminofén",
+  "Loción de calamina",
+  "Ibuprofeno",
+  "Compresas frías"
+ ],
+ "correct": 2,
+ "whyCorrect": "El ibuprofeno debe evitarse en lo posible porque se ha asociado a infecciones bacterianas graves de piel; la aspirina, por el síndrome de Reye.",
+ "pearl": "La fiebre se maneja con acetaminofén.",
+ "trap": "Elegir un antiinflamatorio por ser de uso común.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Analgesia",
+   "texto": "Ibuprofen should be avoided if possible"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el recomendado.",
+  "No: alivia el prurito.",
+  "Correcta: riesgo de infección de piel.",
+  "No: alivian el prurito."
+ ]
+},
+{
+ "id": "mi-c1078",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: nefrotoxicidad del aciclovir",
+ "difficulty": "dificil",
+ "src": "nrdp_vzv26",
+ "vignette": "Paciente con zóster diseminado recibe <span class='hy'>aciclovir intravenoso</span> y al tercer día sube la creatinina. ¿Qué medida preventiva faltaba con más probabilidad?",
+ "options": [
+  "Hidratación adecuada",
+  "Infusión en bolo rápido",
+  "Alcalinizar con diurético",
+  "Suplementar magnesio"
+ ],
+ "correct": 0,
+ "whyCorrect": "El aciclovir intravenoso puede precipitar en los túbulos y causar nefropatía por cristales; se previene con hidratación y ajuste por función renal.",
+ "pearl": "La infusión rápida y la deshidratación aumentan el riesgo.",
+ "trap": "Atribuir la falla a la infección sin revisar la hidratación.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Riñón",
+   "texto": "crystalline nephropathy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita la precipitación.",
+  "No: la infusión rápida aumenta el riesgo.",
+  "No: el diurético deshidrata.",
+  "No: eso se vigila con foscarnet."
+ ]
+},
+{
+ "id": "mi-c1079",
+ "tipo": "conducta",
+ "topic": "Infectología · Varicela zóster: resistencia al aciclovir",
+ "difficulty": "avanzada",
+ "src": "nrdp_vzv26",
+ "vignette": "Trasplantado de médula con zóster que <span class='hy'>progresa pese a aciclovir intravenoso</span> a dosis plenas; se sospecha resistencia. ¿Qué fármaco es de elección?",
+ "options": [
+  "Ganciclovir",
+  "Famciclovir",
+  "Foscarnet",
+  "Valaciclovir"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la resistencia al aciclovir el foscarnet es el tratamiento de elección porque no requiere activación por la timidina cinasa viral.",
+ "pearl": "Obliga a vigilar función renal y electrolitos.",
+ "trap": "Cambiar a otro análogo que depende de la misma enzima.",
+ "cita": [
+  {
+   "donde": "Primer de virus varicela zóster, Resistencia",
+   "texto": "is the treatment of choice for resistant infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es la elección.",
+  "No: comparte la activación.",
+  "Correcta: actúa directo en la polimerasa.",
+  "No: es profármaco del aciclovir."
+ ]
+},
+{
+ "id": "mi-c1080",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Hipercolesterolemia familiar: a quién sospechar",
+ "difficulty": "basica",
+ "src": "ias_hf23",
+ "vignette": "Adulto sin enfermedad cardiovascular, en control de salud, con <span class='hy'>colesterol LDL de 215 mg/dl</span>. ¿Qué debes considerar?",
+ "options": [
+  "Buscar hipercolesterolemia familiar",
+  "Repetir en cinco años",
+  "Atribuirlo a la dieta y no estudiar",
+  "Pedir calcio coronario como diagnóstico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un LDL mayor de 190 mg/dl es un criterio de tamizaje oportunista para detectar casos de hipercolesterolemia familiar en la comunidad.",
+ "pearl": "Hay que excluir causas secundarias antes de confirmar el diagnóstico fenotípico.",
+ "trap": "Explicar un LDL tan alto solo por la alimentación.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Tamizaje",
+   "texto": "such as an LDL-cholesterol concentration \\>4.9 mmol/l"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: supera el umbral.",
+  "No: retrasa el diagnóstico.",
+  "No: omite una causa genética.",
+  "No: no confirma el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c1081",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipercolesterolemia familiar: tamizaje de la familia",
+ "difficulty": "residencia",
+ "src": "ias_hf23",
+ "vignette": "Hombre de 40 años con diagnóstico <span class='hy'>definitivo</span> de hipercolesterolemia familiar. Tiene tres hijos y dos hermanos asintomáticos. ¿Qué indicas?",
+ "options": [
+  "Estudiar solo a quien tenga síntomas",
+  "Estudiar a los hijos al cumplir 40 años",
+  "Tamizaje en cascada a los familiares",
+  "Medir LDL solo a los varones"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se debe ofrecer tamizaje en cascada a todos los familiares cercanos de un caso índice definitivo, con métodos fenotípicos y genéticos.",
+ "pearl": "Si no hay prueba genética, se usa el colesterol LDL.",
+ "trap": "Esperar a que aparezca un evento coronario en la familia.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Cascada",
+   "texto": "Cascade testing should be offered to all close relatives of an index case with definite FH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enfermedad es silente.",
+  "No: pierde décadas de tratamiento.",
+  "Correcta: detecta a los afectados.",
+  "No: afecta a ambos sexos."
+ ]
+},
+{
+ "id": "mi-c1082",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipercolesterolemia familiar: criterios en niños",
+ "difficulty": "avanzada",
+ "src": "ias_hf23",
+ "vignette": "Niña de 9 años en estudio familiar de hipercolesterolemia. El residente quiere aplicarle el puntaje de la <span class='hy'>Red Holandesa de Clínicas de Lípidos</span>. ¿Qué opinas?",
+ "options": [
+  "Es el criterio de elección",
+  "Sirve ajustando por peso",
+  "Sirve si tiene xantomas",
+  "No debe usarse en niños"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los criterios fenotípicos diseñados para adultos, como los holandeses, no deben usarse en niños ni adolescentes ni en el tamizaje en cascada.",
+ "pearl": "En niños se usan umbrales de LDL según antecedentes o variante familiar.",
+ "trap": "Trasladar un puntaje de adultos a pediatría.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Niños",
+   "texto": "should not be used in children or adolescents, or when undertaking cascade testing"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para adultos índice.",
+  "No: no existe ese ajuste.",
+  "No: los xantomas no lo validan.",
+  "Correcta: no está diseñado para niños."
+ ]
+},
+{
+ "id": "mi-c1083",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipercolesterolemia familiar: inicio de estatina en la infancia",
+ "difficulty": "dificil",
+ "src": "ias_hf23",
+ "vignette": "Niño de 10 años con hipercolesterolemia familiar heterocigota y <span class='hy'>LDL de 205 mg/dl en dos tomas</span> en ayunas. ¿Cuál es la conducta?",
+ "options": [
+  "Solo dieta hasta los 18 años",
+  "Ofrecer una estatina",
+  "Secuestrante de ácidos biliares solo",
+  "Inhibidor de PCSK9 de entrada"
+ ],
+ "correct": 1,
+ "whyCorrect": "Entre los 8 y 10 años se debe ofrecer tratamiento farmacológico con LDL mayor de 190 mg/dl en dos ocasiones; la estatina es el fármaco inicial.",
+ "pearl": "Se acompaña de dieta y control de otros factores de riesgo.",
+ "trap": "Aplazar el fármaco por ser niño y acumular exposición.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Edad",
+   "texto": "Pharmacological treatment should be offered at age 8"
+  },
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Fármaco",
+   "texto": "the initial medication of choice should be a statin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta la carga acumulada de LDL.",
+  "Correcta: estatina y estilo de vida.",
+  "No: no es de primera elección.",
+  "No: no es el inicial."
+ ]
+},
+{
+ "id": "mi-c1084",
+ "tipo": "datos",
+ "topic": "Cardiología · Hipercolesterolemia familiar: meta con enfermedad establecida",
+ "difficulty": "dificil",
+ "src": "ias_hf23",
+ "vignette": "Mujer de 45 años con hipercolesterolemia familiar que ya tuvo un <span class='hy'>infarto</span>. ¿Cuál es la meta de colesterol LDL a considerar?",
+ "options": [
+  "Menos de 135 mg/dl",
+  "Menos de 100 mg/dl",
+  "Menos de 70 mg/dl",
+  "Menos de 55 mg/dl"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con enfermedad cardiovascular ateroesclerótica la meta a considerar es LDL menor de 55 mg/dl.",
+ "pearl": "Con recurrencia en 2 años pese a estatina máxima puede considerarse menos de 40 mg/dl.",
+ "trap": "Aplicar la meta de prevención primaria a quien ya tuvo un evento.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Meta",
+   "texto": "1.4 mmol/l (\\<55 mg/dl) with clinical ASCVD"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una meta pediátrica.",
+  "No: es sin enfermedad ni factores.",
+  "No: corresponde a otro nivel de riesgo.",
+  "Correcta: máximo riesgo."
+ ]
+},
+{
+ "id": "mi-c1085",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Hipercolesterolemia familiar: forma homocigota",
+ "difficulty": "dificil",
+ "src": "ias_hf23",
+ "vignette": "Niño de 7 años con <span class='hy'>xantomas tendinosos y LDL de 520 mg/dl</span> en dos tomas; descartadas causas secundarias. ¿Qué diagnóstico clínico corresponde?",
+ "options": [
+  "Heterocigota leve",
+  "Hipercolesterolemia homocigota",
+  "Hipercolesterolemia poligénica",
+  "Dislipidemia secundaria a obesidad"
+ ],
+ "correct": 1,
+ "whyCorrect": "LDL sin tratar mayor de 400 mg/dl con estigmas físicos antes de los 10 años permite el diagnóstico clínico de forma homocigota.",
+ "pearl": "Si no hay claridad genética se descartan sitosterolemia y xantomatosis cerebrotendinosa.",
+ "trap": "Pensar en la forma heterocigota pese a cifras extremas y xantomas en la infancia.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Homocigota",
+   "texto": "a clinical diagnosis of HoFH (that is, phenotypic HoFH) should be made in children and adults with an untreated LDL-cholesterol concentration \\> 10 mmol/l"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: las cifras son muy superiores.",
+  "Correcta: cumple cifra y estigmas.",
+  "No: no produce ese fenotipo.",
+  "No: se descartaron causas secundarias."
+ ]
+},
+{
+ "id": "mi-c1086",
+ "tipo": "datos",
+ "topic": "Cardiología · Hipercolesterolemia familiar: aféresis",
+ "difficulty": "avanzada",
+ "src": "ias_hf23",
+ "vignette": "Niño con forma homocigota que no alcanza metas pese al tratamiento máximo tolerado. ¿Desde qué <span class='hy'>edad</span> se debe ofrecer, si es factible, la aféresis de lipoproteínas?",
+ "options": [
+  "3 años",
+  "10 años",
+  "14 años",
+  "18 años"
+ ],
+ "correct": 0,
+ "whyCorrect": "La aféresis debe ofrecerse a los 3 años, y no después de los 8, si no se logran las metas con la medicación máxima tolerada.",
+ "pearl": "El trasplante hepático se reserva para casos seleccionados.",
+ "trap": "Posponer la aféresis hasta la edad adulta.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Aféresis",
+   "texto": "Lipoprotein apheresis should be offered, if feasible, at the age of 3 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: inicio muy temprano.",
+  "No: supera el límite de 8 años.",
+  "No: demasiado tarde.",
+  "No: demasiado tarde."
+ ]
+},
+{
+ "id": "mi-c1087",
+ "tipo": "conducta",
+ "topic": "Cardiología · Hipercolesterolemia familiar: calculadoras de riesgo en niños",
+ "difficulty": "avanzada",
+ "src": "ias_hf23",
+ "vignette": "Adolescente de 14 años con forma heterocigota. ¿Qué <span class='hy'>no</span> debe usarse para estimar su riesgo aterosclerótico?",
+ "options": [
+  "Antecedente familiar de evento",
+  "Medición de lipoproteína(a)",
+  "Puntaje de calcio coronario",
+  "Toma de presión arterial"
+ ],
+ "correct": 2,
+ "whyCorrect": "En niños y adolescentes con forma heterocigota no se usan el puntaje de calcio, la angiotomografía coronaria ni las calculadoras de riesgo específicas.",
+ "pearl": "El riesgo se valora con los factores clínicos y la lipoproteína(a).",
+ "trap": "Pedir tomografía a un adolescente para decidir tratar.",
+ "cita": [
+  {
+   "donde": "Guía IAS de hipercolesterolemia familiar, Riesgo",
+   "texto": "should not be used to assess ASCVD risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es parte de la valoración.",
+  "No: es un factor relevante.",
+  "Correcta: no está indicado.",
+  "No: es un factor relevante."
+ ]
+},
+{
+ "id": "mi-c1088",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: mantenimiento proactivo",
+ "difficulty": "residencia",
+ "src": "euroguiderm_ea25",
+ "vignette": "Adulto con dermatitis atópica que <span class='hy'>recae en los mismos sitios</span> pocos días después de suspender el corticoide tópico. ¿Qué estrategia indicas?",
+ "options": [
+  "Corticoide tópico dos veces por semana",
+  "Corticoide oral una semana al mes",
+  "Antihistamínico oral todas las noches",
+  "Antibiótico tópico preventivo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La aplicación proactiva de corticoide tópico dos veces por semana como mantenimiento se considera segura y evita recaídas.",
+ "pearl": "Siempre sobre una base diaria de emolientes.",
+ "trap": "Tratar solo cuando ya hay brote florido.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Mantenimiento",
+   "texto": "Proactive, twice- weekly TCS application as maintenance therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mantenimiento proactivo.",
+  "No: la toxicidad sistémica no se justifica.",
+  "No: eficacia limitada.",
+  "No: no previene brotes."
+ ]
+},
+{
+ "id": "mi-c1089",
+ "tipo": "datos",
+ "topic": "Dermatología · Dermatitis atópica: antihistamínicos",
+ "difficulty": "dificil",
+ "src": "euroguiderm_ea25",
+ "vignette": "Madre de un niño con dermatitis atópica pide un <span class='hy'>antihistamínico</span> para controlar la enfermedad. ¿Qué es cierto?",
+ "options": [
+  "Es la base del tratamiento",
+  "Previene la sobreinfección",
+  "Reemplaza al emoliente",
+  "Su eficacia es limitada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antihistamínicos tienen eficacia limitada en la dermatitis atópica.",
+ "pearl": "El control se logra con emolientes y antiinflamatorios tópicos.",
+ "trap": "Recetar antihistamínico en lugar de tratar la inflamación.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Antihistamínicos",
+   "texto": "Antihistamines are of limited efficacy in AE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no controla la inflamación.",
+  "No: no tiene ese efecto.",
+  "No: la barrera requiere emoliente.",
+  "Correcta: no es pilar."
+ ]
+},
+{
+ "id": "mi-c1090",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: ciclosporina y fototerapia",
+ "difficulty": "dificil",
+ "src": "euroguiderm_ea25",
+ "vignette": "Paciente con dermatitis atópica grave que recibe <span class='hy'>ciclosporina</span> pide añadir sesiones de luz ultravioleta. ¿Qué respondes?",
+ "options": [
+  "Combinar para potenciar el efecto",
+  "Combinar solo UVA",
+  "No combinarlas",
+  "Combinar reduciendo la dosis a la mitad"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ciclosporina no se combina con luz ultravioleta por el posible aumento del riesgo de cáncer de piel.",
+ "pearl": "Sí se puede asociar tratamiento tópico.",
+ "trap": "Sumar dos tratamientos eficaces sin revisar su seguridad conjunta.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Fototerapia",
+   "texto": "ciclosporin should not be combined with UV light"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo cutáneo.",
+  "No: incluye también UVA.",
+  "Correcta: se evita la asociación.",
+  "No: la dosis no elimina el riesgo."
+ ]
+},
+{
+ "id": "mi-c1091",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: sistémico en el embarazo",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_ea25",
+ "vignette": "Gestante con dermatitis atópica grave que probablemente necesitará <span class='hy'>tratamiento sistémico durante todo el embarazo</span>. ¿Qué fármaco es la primera opción?",
+ "options": [
+  "Metotrexato",
+  "Ciclosporina",
+  "Micofenolato",
+  "Upadacitinib"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando se prevé tratamiento sistémico durante todo el embarazo, la ciclosporina es la primera elección, vigilando presión y función renal.",
+ "pearl": "Metotrexato y micofenolato son teratogénicos.",
+ "trap": "Usar un corticoide sistémico prolongado.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Embarazo",
+   "texto": "ciclosporin is the first choice therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es teratogénico.",
+  "Correcta: con vigilancia.",
+  "No: es teratogénico.",
+  "No: contraindicado en el embarazo."
+ ]
+},
+{
+ "id": "mi-c1092",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: control de la ciclosporina",
+ "difficulty": "residencia",
+ "src": "euroguiderm_ea25",
+ "vignette": "Hombre de 35 años inicia ciclosporina por dermatitis atópica grave. ¿Qué debes <span class='hy'>vigilar de cerca</span>?",
+ "options": [
+  "Presión arterial y función renal",
+  "Agudeza visual y audiometría",
+  "TSH y cortisol",
+  "Densitometría y glucemia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ciclosporina tiene un margen terapéutico estrecho y exige seguimiento de la presión arterial y de signos de daño renal.",
+ "pearl": "Se controlan además hemograma y perfil hepático.",
+ "trap": "Olvidar la presión arterial en el seguimiento.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Seguridad",
+   "texto": "requires a close follow"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: nefrotoxicidad e hipertensión.",
+  "No: no son sus toxicidades.",
+  "No: no son el control central.",
+  "No: corresponde a corticoides."
+ ]
+},
+{
+ "id": "mi-c1093",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: envolturas húmedas",
+ "difficulty": "basica",
+ "src": "euroguiderm_ea25",
+ "vignette": "Lactante con brote intenso y piel muy seca. Además del emoliente abundante, ¿qué técnica ayuda a <span class='hy'>potenciar</span> su efecto en el brote?",
+ "options": [
+  "Baños calientes prolongados",
+  "Talco en los pliegues",
+  "Exfoliación suave diaria",
+  "Envolturas húmedas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda usar los emolientes con la técnica de envolturas húmedas.",
+ "pearl": "Se prefiere un emoliente rico en lípidos y con pocos ingredientes dañinos.",
+ "trap": "Aumentar el baño caliente, que reseca más.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Envolturas",
+   "texto": "Using emollients in a wet wrap technique is encouraged"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: resecan la piel.",
+  "No: reseca todavía más.",
+  "No: irrita la piel inflamada.",
+  "Correcta: mejoran la barrera."
+ ]
+},
+{
+ "id": "mi-c1094",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: lactancia y aplicación tópica",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_ea25",
+ "vignette": "Mujer lactante con eccema del <span class='hy'>pezón</span> tratado con corticoide tópico. ¿Cuándo conviene aplicarlo?",
+ "options": [
+  "Justo antes de cada toma",
+  "Solo si suspende la lactancia",
+  "Justo después de amamantar",
+  "Una vez por semana de noche"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda aplicar el tópico en el pezón inmediatamente después de amamantar para que se absorba antes de la siguiente toma.",
+ "pearl": "No se sospecha daño con corticoides ni inhibidores de calcineurina tópicos en la lactancia.",
+ "trap": "Suspender la lactancia por un tratamiento tópico.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Lactancia",
+   "texto": "immediately after nursing the child"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el lactante lo ingiere.",
+  "No: no es necesario suspender.",
+  "Correcta: da tiempo de absorción.",
+  "No: no controla el eccema."
+ ]
+},
+{
+ "id": "mi-c1095",
+ "tipo": "conducta",
+ "topic": "Dermatología · Dermatitis atópica: corticoide sistémico como rescate",
+ "difficulty": "residencia",
+ "src": "euroguiderm_ea25",
+ "vignette": "Adulto con <span class='hy'>brote agudo generalizado</span> que no cede con tópicos. ¿Qué papel tiene el corticoide sistémico?",
+ "options": [
+  "Mantenimiento por un año",
+  "Solo rescate breve del brote",
+  "Primera línea de control crónico",
+  "Está contraindicado"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticoide sistémico se sugiere solo como rescate del brote agudo y se recomienda no usarlo a largo plazo; se retira cuanto antes.",
+ "pearl": "Cursos de hasta 3 semanas pueden suspenderse sin descenso gradual.",
+ "trap": "Dejarlo como mantenimiento porque mejora rápido.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de eccema atópico, Rescate",
+   "texto": "only as rescue therapy for acute flares"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: efectos adversos y rebote.",
+  "Correcta: uso corto.",
+  "No: hay mejores opciones crónicas.",
+  "No: se permite como rescate."
+ ]
+},
+{
+ "id": "mi-c1096",
+ "tipo": "conducta",
+ "topic": "Dermatología · DRESS: primer paso",
+ "difficulty": "basica",
+ "src": "nejm_dress24",
+ "vignette": "Hombre de 60 años que toma alopurinol hace 5 semanas consulta por fiebre, exantema extenso, adenopatías y <span class='hy'>transaminasas triplicadas</span>. ¿Cuál es el primer paso y el más crítico?",
+ "options": [
+  "Identificar y suspender el fármaco",
+  "Iniciar antibiótico de amplio espectro",
+  "Biopsiar piel antes de actuar",
+  "Dar antihistamínico y observar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Lo primero y más crítico es identificar y suspender el fármaco causal más probable.",
+ "pearl": "El alopurinol es de los fármacos con más riesgo y con la latencia más larga.",
+ "trap": "Esperar la biopsia mientras sigue la exposición.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Manejo",
+   "texto": "The first and most critical step in treating DRESS is to identify and discontinue"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: retirar el causante.",
+  "No: no trata la causa.",
+  "No: no debe retrasar la suspensión.",
+  "No: ignora el compromiso orgánico."
+ ]
+},
+{
+ "id": "mi-c1097",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · DRESS: cuál fármaco sospechar",
+ "difficulty": "dificil",
+ "src": "nejm_dress24",
+ "vignette": "Paciente con cuadro compatible con DRESS. Toma acetaminofén hace 2 días, lamotrigina <span class='hy'>hace 4 semanas</span> y losartán hace años. ¿Cuál es el causante más probable?",
+ "options": [
+  "Acetaminofén",
+  "Lamotrigina",
+  "Losartán",
+  "El antihistamínico que tomó ayer"
+ ],
+ "correct": 1,
+ "whyCorrect": "La mayoría de los casos aparece tras 2 a 6 semanas de exposición continua, y los anticonvulsivantes aromáticos, con la lamotrigina entre los principales, son causantes frecuentes.",
+ "pearl": "Armar una cronología de fármacos ayuda a identificar al culpable.",
+ "trap": "Culpar al último medicamento iniciado.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Latencia",
+   "texto": "most cases have occurred after 2 to 6 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la exposición es muy corta.",
+  "Correcta: latencia y fármaco típicos.",
+  "No: la exposición es muy antigua.",
+  "No: la latencia no corresponde."
+ ]
+},
+{
+ "id": "mi-c1098",
+ "tipo": "datos",
+ "topic": "Dermatología · DRESS: descenso del corticoide",
+ "difficulty": "residencia",
+ "src": "nejm_dress24",
+ "vignette": "DRESS con nefritis que mejora con prednisona. ¿En cuánto tiempo se recomienda hacer el <span class='hy'>descenso gradual</span> para reducir recaídas?",
+ "options": [
+  "1 a 2 semanas",
+  "3 a 4 semanas",
+  "6 a 12 semanas",
+  "9 a 12 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda un descenso gradual del corticoide en 6 a 12 semanas para reducir el riesgo de recaída.",
+ "pearl": "No se inicia el descenso hasta ver mejoría clínica y de laboratorio.",
+ "trap": "Suspender como en un brote alérgico corto.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Descenso",
+   "texto": "A gradual glucocorticoid taper over the course of 6 to 12 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: favorece la recaída.",
+  "No: es demasiado rápido.",
+  "Correcta: descenso lento.",
+  "No: no es necesario tanto."
+ ]
+},
+{
+ "id": "mi-c1099",
+ "tipo": "conducta",
+ "topic": "Dermatología · DRESS: evitar en el futuro",
+ "difficulty": "residencia",
+ "src": "nejm_dress24",
+ "vignette": "Mujer que tuvo DRESS por <span class='hy'>carbamazepina</span> necesita ahora otro fármaco para su neuralgia. ¿Qué principio aplicas?",
+ "options": [
+  "Evitarla y también las relacionadas",
+  "Reintroducirla a dosis baja",
+  "Usarla con corticoide de cubierta",
+  "Probar una dosis única de ensayo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Quien tuvo DRESS debe evitar el fármaco causal y todos los relacionados estructuralmente; la reexposición está contraindicada casi siempre.",
+ "pearl": "Una dosis única sin reacción no descarta la sensibilidad.",
+ "trap": "Hacer un reto de prueba para confirmar la causa.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Prevención",
+   "texto": "avoid the culprit drug and all structurally related drugs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evitar la familia.",
+  "No: la reacción reaparece antes y puede ser grave.",
+  "No: el corticoide no la previene.",
+  "No: está contraindicado."
+ ]
+},
+{
+ "id": "mi-c1100",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · DRESS: miocarditis tardía",
+ "difficulty": "avanzada",
+ "src": "nejm_dress24",
+ "vignette": "Tres meses después de resolver un DRESS, con piel normal, aparece <span class='hy'>disnea, dolor torácico y taquicardia</span>. ¿Qué debes descartar?",
+ "options": [
+  "Crisis de ansiedad",
+  "Reinfección viral banal",
+  "Miocarditis por DRESS",
+  "Anemia por el corticoide"
+ ],
+ "correct": 2,
+ "whyCorrect": "La miocarditis puede aparecer meses después, aun con las otras manifestaciones resueltas, y la forma necrosante tiene mortalidad muy alta.",
+ "pearl": "Se apoya en troponina, electrocardiograma, ecocardiograma y resonancia.",
+ "trap": "Dar por terminado el riesgo cuando mejora la piel.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Corazón",
+   "texto": "Myocarditis was reported in up to 21%"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay que descartar causa orgánica.",
+  "No: no explica sin estudio.",
+  "Correcta: complicación tardía.",
+  "No: no produce ese cuadro."
+ ]
+},
+{
+ "id": "mi-c1101",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · DRESS: compromiso pulmonar",
+ "difficulty": "dificil",
+ "src": "nejm_dress24",
+ "vignette": "Paciente en segunda semana de exantema febril por fármaco presenta tos seca, disnea e <span class='hy'>infiltrados intersticiales</span>, con hepatitis asociada. ¿Qué error es frecuente?",
+ "options": [
+  "Confundirlo con asma ocupacional",
+  "Confundirlo con neumonía",
+  "Atribuirlo a tromboembolia",
+  "Considerarlo edema cardiogénico"
+ ],
+ "correct": 1,
+ "whyCorrect": "El compromiso pulmonar del DRESS se diagnostica erróneamente como neumonía con frecuencia y exige alta sospecha.",
+ "pearl": "Casi siempre hay además otro órgano afectado.",
+ "trap": "Agregar otro antibiótico que puede empeorar la reacción.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Pulmón",
+   "texto": "pulmonary DRESS is frequently misdiagnosed as pneumonia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es el patrón típico.",
+  "Correcta: es el error descrito.",
+  "No: no explica los infiltrados con exantema.",
+  "No: no hay datos de falla."
+ ]
+},
+{
+ "id": "mi-c1102",
+ "tipo": "datos",
+ "topic": "Dermatología · DRESS: prueba de parche",
+ "difficulty": "avanzada",
+ "src": "nejm_dress24",
+ "vignette": "Se quiere confirmar el fármaco causal de un DRESS con <span class='hy'>prueba de parche</span>. ¿Cuándo se debe hacer como mínimo?",
+ "options": [
+  "Durante el brote agudo",
+  "Al mes de resolverse",
+  "A los 6 meses de resolverse",
+  "A los 5 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para reducir falsos negativos la prueba de parche se hace al menos 6 meses después de resolverse el cuadro agudo.",
+ "pearl": "Es útil con anticonvulsivantes, betalactámicos, medios yodados e inhibidores de bomba, no con alopurinol.",
+ "trap": "Hacerla mientras el paciente aún recibe corticoide.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Parche",
+   "texto": "patch testing should be performed at least 6 months after"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede dar falsos resultados.",
+  "No: es muy pronto.",
+  "Correcta: es el mínimo.",
+  "No: no hace falta esperar tanto."
+ ]
+},
+{
+ "id": "mi-c1103",
+ "tipo": "conducta",
+ "topic": "Dermatología · DRESS: ciclosporina",
+ "difficulty": "avanzada",
+ "src": "nejm_dress24",
+ "vignette": "Paciente con DRESS moderado sin contraindicaciones; un colega propone iniciar <span class='hy'>ciclosporina</span> de entrada. ¿Qué respondes?",
+ "options": [
+  "Es la primera línea",
+  "Reemplaza la suspensión del fármaco",
+  "Se usa junto a antibiótico",
+  "No es de primera línea: corticoide"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide sistémico es la base del tratamiento; la ciclosporina se ha usado pero no se considera de primera línea.",
+ "pearl": "Los anti interleucina 5 se suman si persiste el compromiso pese al corticoide.",
+ "trap": "Preferir un ahorrador sin haber probado el tratamiento base.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de DRESS, Primera línea",
+   "texto": "Systemic glucocorticoids are the mainstay of treatment"
+  },
+  {
+   "donde": "Revisión NEJM de DRESS, Ciclosporina",
+   "texto": "cyclosporine is not currently considered a first-line treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se considera así.",
+  "No: nada reemplaza suspenderlo.",
+  "No: el antibiótico no tiene papel.",
+  "Correcta: primero el corticoide."
+ ]
+},
+{
+ "id": "mi-c1104",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: nodular grave",
+ "difficulty": "basica",
+ "src": "euroguiderm_acne26",
+ "vignette": "Hombre de 19 años con acné <span class='hy'>nodular y conglobado</span> en cara y tronco, con cicatrices en formación. No tiene contraindicaciones. ¿Cuál es el tratamiento sistémico de elección?",
+ "options": [
+  "Doxiciclina por seis meses",
+  "Azitromicina en pulsos",
+  "Zinc oral y luz azul",
+  "Isotretinoína oral"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el acné nodular o conglobado grave, y en el papulopustuloso grave, se recomienda con fuerza la isotretinoína sistémica.",
+ "pearl": "Los antibióticos sistémicos quedan como segunda opción y por tiempo limitado.",
+ "trap": "Prolongar antibióticos mientras avanzan las cicatrices.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Resumen",
+   "texto": "It is strongly recommended to treat severe papu- lopustular/moderate nodular and severe nodu- lar/conglobate acne with systemic isotretinoin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: excede el tiempo y no es de elección.",
+  "No: no es la opción recomendada.",
+  "No: es insuficiente para este grado.",
+  "Correcta: es la recomendación fuerte."
+ ]
+},
+{
+ "id": "mi-c1105",
+ "tipo": "datos",
+ "topic": "Dermatología · Acné: duración del antibiótico",
+ "difficulty": "basica",
+ "src": "euroguiderm_acne26",
+ "vignette": "Mujer de 22 años con acné papulopustuloso moderado inicia doxiciclina con un tópico. ¿Hasta cuánto se recomienda <span class='hy'>limitar el antibiótico</span> sistémico?",
+ "options": [
+  "1 mes",
+  "3 meses",
+  "9 meses",
+  "12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda limitar el antibiótico sistémico a tres meses; prolongarlo es excepcional por el riesgo de resistencia.",
+ "pearl": "Se acompaña siempre de tratamiento tópico, no como monoterapia.",
+ "trap": "Renovar la fórmula indefinidamente porque va mejorando.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Duración",
+   "texto": "limit the use of systemic antibiotics for the treatment of acne to a period of three months"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele ser muy corto para responder.",
+  "Correcta: es el límite recomendado.",
+  "No: favorece la resistencia bacteriana.",
+  "No: favorece la resistencia bacteriana."
+ ]
+},
+{
+ "id": "mi-c1106",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: elección del antibiótico",
+ "difficulty": "dificil",
+ "src": "euroguiderm_acne26",
+ "vignette": "Paciente con acné inflamatorio extenso que necesita antibiótico oral. ¿Cuál es una opción <span class='hy'>preferida</span> entre las tetraciclinas y otros?",
+ "options": [
+  "Minociclina",
+  "Tetraciclina clorhidrato",
+  "Limeciclina",
+  "Azitromicina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se prefieren doxiciclina y limeciclina sobre minociclina y tetraciclina.",
+ "pearl": "La azitromicina quedó desaconsejada para acné en Europa.",
+ "trap": "Elegir minociclina por costumbre.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Antibiótico",
+   "texto": "Doxycycline and lymecycline can be recommended in pref- erence to minocycline and tetracycline"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda por detrás de la preferida.",
+  "No: queda por detrás de la preferida.",
+  "Correcta: es de las preferidas.",
+  "No: su uso en acné está desaconsejado."
+ ]
+},
+{
+ "id": "mi-c1107",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: retinoide tópico",
+ "difficulty": "dificil",
+ "src": "euroguiderm_acne26",
+ "vignette": "Adolescente con acné comedoniano. Se decide un <span class='hy'>retinoide tópico</span>. ¿Cuál se prefiere frente a tretinoína e isotretinoína tópicas?",
+ "options": [
+  "Adapaleno",
+  "Tazaroteno",
+  "Retinol cosmético",
+  "Alitretinoína"
+ ],
+ "correct": 0,
+ "whyCorrect": "El adapaleno debe preferirse sobre la tretinoína y la isotretinoína tópicas.",
+ "pearl": "El trifaroteno se ha estudiado sobre todo en acné del tronco.",
+ "trap": "Creer que todos los retinoides tópicos son intercambiables.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Retinoide",
+   "texto": "Adapalene should be selected in preference to tretinoin and isotretinoin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el preferido.",
+  "No: no es el que señala la guía.",
+  "No: un cosmético no sustituye al fármaco.",
+  "No: no es un tópico para acné."
+ ]
+},
+{
+ "id": "mi-c1108",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: isotretinoína y embarazo",
+ "difficulty": "basica",
+ "src": "euroguiderm_acne26",
+ "vignette": "Mujer de 24 años con acné grave pide isotretinoína. Tiene vida sexual activa y <span class='hy'>no usa anticonceptivos</span>. ¿Qué exiges antes de formularla?",
+ "options": [
+  "Perfil lipídico únicamente",
+  "Suplemento de ácido fólico",
+  "Firma de un familiar",
+  "Anticoncepción eficaz"
+ ],
+ "correct": 3,
+ "whyCorrect": "La isotretinoína está contraindicada en el embarazo y en quien busca embarazo por su alta teratogenicidad; la anticoncepción eficaz es obligatoria.",
+ "pearl": "El perfil lipídico y hepático se controla, pero no reemplaza la anticoncepción.",
+ "trap": "Formular y confiar en que no habrá embarazo.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Embarazo",
+   "texto": "There is a strong contraindication for systemic isotreti- noin during pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no protege contra la teratogenicidad.",
+  "No: no previene la embriopatía.",
+  "No: no reduce ningún riesgo fetal.",
+  "Correcta: es obligatoria."
+ ]
+},
+{
+ "id": "mi-c1109",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: tópico en la gestante",
+ "difficulty": "residencia",
+ "src": "euroguiderm_acne26",
+ "vignette": "Gestante de 16 semanas con acné inflamatorio leve en la cara. ¿Qué <span class='hy'>tópico</span> puedes indicar?",
+ "options": [
+  "Adapaleno",
+  "Ácido azelaico",
+  "Trifaroteno",
+  "Clascoterona"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el embarazo se pueden considerar ácido azelaico y peróxido de benzoilo, con antibiótico tópico si hace falta.",
+ "pearl": "Si se requiere antibiótico tópico: clindamicina o eritromicina.",
+ "trap": "Usar un retinoide tópico como en la paciente no embarazada.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Embarazo",
+   "texto": "Topical therapy: Azelaic acid, BPO (if needed in combination with a topical antibiotic: clindamycin, erythromycin)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un retinoide y no figura.",
+  "Correcta: figura entre las opciones.",
+  "No: es un retinoide y no figura.",
+  "No: no figura para el embarazo."
+ ]
+},
+{
+ "id": "mi-c1110",
+ "tipo": "datos",
+ "topic": "Dermatología · Acné: dosis de isotretinoína",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_acne26",
+ "vignette": "Para un acné <span class='hy'>conglobado grave</span>, ¿qué dosis diaria de isotretinoína se puede recomendar?",
+ "options": [
+  "0,05 a 0,1 mg/kg",
+  "0,1 a 0,2 mg/kg",
+  "0,5 mg/kg o más",
+  "2 mg/kg o más"
+ ],
+ "correct": 2,
+ "whyCorrect": "En acné nodular o conglobado grave se recomienda 0,5 mg/kg al día o más; en el papulopustuloso grave o nodular moderado, 0,3 a 0,5.",
+ "pearl": "En casos refractarios puede subirse hasta 1 mg/kg al día, con duración de al menos 6 meses.",
+ "trap": "Usar la dosis baja pensada para formas menos graves.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Dosis",
+   "texto": "a dosage of systemic isotretinoin of ≥0.5 mg/kg per day can be recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para este grado.",
+  "No: es insuficiente para este grado.",
+  "Correcta: corresponde a la forma grave.",
+  "No: supera el máximo mencionado."
+ ]
+},
+{
+ "id": "mi-c1111",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: control con espironolactona",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_acne26",
+ "vignette": "Mujer sana de 27 años inicia <span class='hy'>espironolactona</span> para acné. ¿Qué controles de laboratorio necesita?",
+ "options": [
+  "Potasio cada semana",
+  "Ninguno de rutina",
+  "Función renal mensual",
+  "Cortisol trimestral"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes sanas menores de 45 años no se necesita monitoreo de laboratorio, salvo factores individuales.",
+ "pearl": "Se inicia con 50 mg y se sube a 100 mg a las 4 semanas si se tolera.",
+ "trap": "Pedir potasio seriado a toda paciente joven y sana.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Monitoreo",
+   "texto": "No laboratory monitoring is needed for healthy patients under 45"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere en este perfil.",
+  "Correcta: salvo factores de riesgo.",
+  "No: no se requiere en este perfil.",
+  "No: no tiene relación con el fármaco."
+ ]
+},
+{
+ "id": "mi-c1112",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: anticonceptivos hormonales",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_acne26",
+ "vignette": "Mujer de 20 años con acné <span class='hy'>comedoniano</span>, ciclos regulares y sin deseo de anticoncepción pide «pastillas para la cara». ¿Qué respondes?",
+ "options": [
+  "Iniciar un anticonceptivo combinado",
+  "Combinarlo con antibiótico oral",
+  "Usar solo progestágeno de depósito",
+  "No se recomiendan en este caso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los anticonceptivos hormonales no se recomiendan para acné comedoniano o papulopustuloso leve a moderado, salvo que se busque anticoncepción o haya otra indicación ginecológica.",
+ "pearl": "En formas moderadas a graves pueden ser adyuvantes en mujeres.",
+ "trap": "Ofrecerlos por estética sin indicación.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Hormonal",
+   "texto": "is not recommended for the treatment of comedonal or mild to moderate papulopustular acne"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay indicación en este cuadro.",
+  "No: tampoco necesita antibiótico oral.",
+  "No: los andrógenicos pueden empeorarlo.",
+  "Correcta: el tratamiento es tópico."
+ ]
+},
+{
+ "id": "mi-c1113",
+ "tipo": "conducta",
+ "topic": "Dermatología · Acné: forma fulminante",
+ "difficulty": "avanzada",
+ "src": "euroguiderm_acne26",
+ "vignette": "Joven con acné conglobado que en días desarrolla lesiones muy inflamadas y ulceradas, <span class='hy'>dolor intenso y fiebre</span>. ¿Qué combinación se puede considerar?",
+ "options": [
+  "Isotretinoína con corticoide sistémico",
+  "Dos antibióticos orales asociados",
+  "Antibiótico tópico con antiséptico",
+  "Espironolactona con zinc oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ante inflamación muy intensa, dolor, síntomas sistémicos o progresión fulminante se puede considerar isotretinoína con glucocorticoide sistémico para ganar control.",
+ "pearl": "Como opinión de expertos se propone prednisona 0,5 a 1 mg/kg por 4 a 5 semanas.",
+ "trap": "Tratarlo como una infección con más antibióticos.",
+ "cita": [
+  {
+   "donde": "Guía europea EuroGuiDerm de acné, Forma grave",
+   "texto": "combination of isotretinoin and systemic glucocorticosteroids can be considered"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: controla la inflamación.",
+  "No: no controla la reacción inflamatoria.",
+  "No: es insuficiente para este cuadro.",
+  "No: no sirve en la fase aguda."
+ ]
+},
+{
+ "id": "mi-c1114",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Escabiosis: signo diagnóstico",
+ "difficulty": "basica",
+ "src": "ijd_sarna24",
+ "vignette": "Hombre de 30 años con <span class='hy'>prurito nocturno</span> y pápulas excoriadas en muñecas y espacios interdigitales; su pareja tiene lo mismo. ¿Qué hallazgo es patognomónico?",
+ "options": [
+  "El surco del ácaro hembra",
+  "El signo de Nikolsky",
+  "La escama plateada adherida",
+  "La vesícula en dermatoma"
+ ],
+ "correct": 0,
+ "whyCorrect": "El surco excavado por el ácaro hembra es patognomónico de la infestación.",
+ "pearl": "No siempre se ve, sobre todo en quien se baña con frecuencia.",
+ "trap": "Descartar el diagnóstico porque no se encuentran surcos.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Lesiones",
+   "texto": "pathognomonic for clinical diagnosis of scabies infestation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el signo específico.",
+  "No: es propio de enfermedades ampollosas.",
+  "No: orienta a psoriasis.",
+  "No: orienta a herpes zóster."
+ ]
+},
+{
+ "id": "mi-c1115",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Escabiosis: raspado negativo",
+ "difficulty": "residencia",
+ "src": "ijd_sarna24",
+ "vignette": "Sospecha clínica alta de escabiosis, pero el <span class='hy'>raspado microscópico es negativo</span>. ¿Cómo lo interpretas?",
+ "options": [
+  "Descarta la escabiosis",
+  "Indica una dermatitis atópica",
+  "Obliga a biopsia profunda",
+  "No descarta la enfermedad"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un resultado positivo confirma el diagnóstico, pero uno negativo no lo excluye porque la sensibilidad del raspado es limitada.",
+ "pearl": "La dermatoscopia ayuda a ver el ácaro y el surco.",
+ "trap": "Negar el tratamiento por un examen negativo.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Microscopía",
+   "texto": "a negative result does not exclude it"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su sensibilidad es limitada.",
+  "No: el examen no define otra causa.",
+  "No: no es necesaria de rutina.",
+  "Correcta: la clínica sigue mandando."
+ ]
+},
+{
+ "id": "mi-c1116",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: primera línea",
+ "difficulty": "basica",
+ "src": "ijd_sarna24",
+ "vignette": "Adulto inmunocompetente con escabiosis clásica, sin tratamiento previo. ¿Cuál es el manejo de <span class='hy'>primera línea</span>?",
+ "options": [
+  "Ivermectina oral diaria por un mes",
+  "Antibiótico oral y antihistamínico",
+  "Corticoide tópico potente",
+  "Escabicida tópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la escabiosis clásica la primera línea es la terapia tópica; la ivermectina oral queda para el fracaso o la forma costrosa.",
+ "pearl": "La permetrina al 5% es la más usada.",
+ "trap": "Tratar solo el prurito sin eliminar el ácaro.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Consenso",
+   "texto": "first‐line treatment for classic scabies is topical therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el esquema ni la primera línea.",
+  "No: no trata la infestación.",
+  "No: puede enmascarar y no mata el ácaro.",
+  "Correcta: tópico primero."
+ ]
+},
+{
+ "id": "mi-c1117",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: cómo aplicar permetrina",
+ "difficulty": "basica",
+ "src": "ijd_sarna24",
+ "vignette": "Vas a formular <span class='hy'>permetrina al 5%</span> a un adulto con escabiosis. ¿Qué indicación es la correcta?",
+ "options": [
+  "Una sola aplicación y lavar a los 30 minutos",
+  "Dos aplicaciones con una semana de intervalo",
+  "Solo en las lesiones visibles cada noche",
+  "Aplicación diaria durante un mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se aplica dos veces con una semana de intervalo, dejándola 8 a 12 horas antes de lavar, en todo el cuerpo.",
+ "pearl": "La segunda dosis cubre los ácaros que nacen de huevos que sobrevivieron.",
+ "trap": "Aplicarla solo donde pica.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Permetrina",
+   "texto": "recommended to apply permethrin twice at a 1‐week interval, leaving it on the body for 8–12 hours"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tiempo de contacto es insuficiente.",
+  "Correcta: cubre el ciclo del ácaro.",
+  "No: debe cubrir todo el cuerpo.",
+  "No: favorece irritación sin necesidad."
+ ]
+},
+{
+ "id": "mi-c1118",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: contactos",
+ "difficulty": "basica",
+ "src": "ijd_sarna24",
+ "vignette": "Niño con escabiosis confirmada. Los padres <span class='hy'>no tienen prurito ni lesiones</span>. ¿Qué haces con ellos?",
+ "options": [
+  "Tratarlos al mismo tiempo que al niño",
+  "Vigilar y tratar si aparecen síntomas",
+  "Pedirles raspado antes de decidir",
+  "Darles solo medidas de lavado de ropa"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los familiares y contactos estrechos deben tratarse aunque no tengan evidencia clínica de escabiosis.",
+ "pearl": "La ausencia de prurito no descarta infestación por la sensibilización tardía.",
+ "trap": "Tratar solo al paciente sintomático y ver la reinfestación.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Contactos",
+   "texto": "Family members and those in close contact with the scabies patient should also be treated, even if there is no clinical evidence of scabies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: tratamiento simultáneo.",
+  "No: permite la reinfestación.",
+  "No: un negativo no descarta.",
+  "No: el lavado no reemplaza el tratamiento."
+ ]
+},
+{
+ "id": "mi-c1119",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: prurito persistente",
+ "difficulty": "residencia",
+ "src": "ijd_sarna24",
+ "vignette": "Paciente tratado correctamente hace <span class='hy'>10 días</span> consulta porque aún le pica, sin surcos ni lesiones nuevas. ¿Qué le explicas?",
+ "options": [
+  "Fracaso: iniciar ivermectina ya",
+  "Debe repetir permetrina cada noche",
+  "Puede persistir hasta 4 semanas",
+  "Es resistencia: usar corticoide oral"
+ ],
+ "correct": 2,
+ "whyCorrect": "El prurito suele ceder gradualmente, pero su resolución completa puede tardar hasta 4 semanas aun con tratamiento eficaz.",
+ "pearl": "Antihistamínicos y corticoide tópico ayudan con el eccema residual.",
+ "trap": "Retratar repetidamente y causar dermatitis irritativa.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Seguimiento",
+   "texto": "complete resolution may take up to 4 weeks"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay criterios de fracaso.",
+  "No: irrita y aumenta el prurito.",
+  "Correcta: es lo esperado.",
+  "No: no hay evidencia de resistencia."
+ ]
+},
+{
+ "id": "mi-c1120",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: forma costrosa",
+ "difficulty": "dificil",
+ "src": "ijd_sarna24",
+ "vignette": "Anciano institucionalizado con <span class='hy'>placas hiperqueratósicas extensas</span>, poco prurito y varios cuidadores afectados. ¿Qué tratamiento corresponde?",
+ "options": [
+  "Solo permetrina en una aplicación",
+  "Ivermectina oral con escabicida tópico",
+  "Solo queratolíticos tópicos",
+  "Corticoide sistémico con emolientes"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la escabiosis costrosa se combina ivermectina oral con permetrina al 5% o benzoato de bencilo.",
+ "pearl": "Un solo caso de sarna costrosa en una institución se considera brote.",
+ "trap": "Confundirla con psoriasis y dar corticoide, que la empeora.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Forma costrosa",
+   "texto": "A combination of 5% permethrin or benzyl benzoate with oral ivermectin treatment is suggested for crusted scabies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la carga de ácaros es enorme.",
+  "Correcta: tratamiento combinado.",
+  "No: no eliminan el ácaro.",
+  "No: favorece la proliferación."
+ ]
+},
+{
+ "id": "mi-c1121",
+ "tipo": "datos",
+ "topic": "Dermatología · Escabiosis: dosis de ivermectina",
+ "difficulty": "residencia",
+ "src": "ijd_sarna24",
+ "vignette": "Adulto con escabiosis que no respondió a tópicos bien aplicados. ¿Cuál es la dosis de <span class='hy'>ivermectina</span> oral por toma?",
+ "options": [
+  "50 µg/kg",
+  "100 µg/kg",
+  "200 µg/kg",
+  "800 µg/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis es de 200 µg/kg, repetida a la semana.",
+ "pearl": "En la forma costrosa se usan de 3 a 7 dosis según la gravedad.",
+ "trap": "Dar una sola dosis sin repetir.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Ivermectina",
+   "texto": "200 μg/kg of ivermectin taken twice at a 1‐week interval"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: dosis insuficiente.",
+  "No: dosis insuficiente.",
+  "Correcta: se repite a la semana.",
+  "No: excede lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1122",
+ "tipo": "datos",
+ "topic": "Dermatología · Escabiosis: límite de ivermectina en niños",
+ "difficulty": "avanzada",
+ "src": "ijd_sarna24",
+ "vignette": "Lactante de 14 meses y 10 kg con escabiosis. ¿Desde qué <span class='hy'>edad o peso</span> suele recomendarse el uso de ivermectina oral?",
+ "options": [
+  "1 año o 8 kg",
+  "2 años o 10 kg",
+  "5 años o 15 kg",
+  "12 años o 40 kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda en menores de 5 años o de menos de 15 kg por falta de datos de seguridad, aunque se acumula evidencia favorable.",
+ "pearl": "En este lactante se prefiere el tratamiento tópico.",
+ "trap": "Formularla como primera opción en lactantes.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Niños",
+   "texto": "ivermectin is not recommended for use in children younger than 5 years of age or weighing less than 15 kg"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está por debajo del límite.",
+  "No: está por debajo del límite.",
+  "Correcta: es el límite señalado.",
+  "No: el límite es menor."
+ ]
+},
+{
+ "id": "mi-c1123",
+ "tipo": "conducta",
+ "topic": "Dermatología · Escabiosis: gestante",
+ "difficulty": "dificil",
+ "src": "ijd_sarna24",
+ "vignette": "Gestante de 24 semanas con escabiosis clásica. ¿Qué opción <span class='hy'>se prefiere</span>?",
+ "options": [
+  "Ivermectina oral en dos dosis",
+  "Posponer hasta después del parto",
+  "Benzoato de bencilo al 25%",
+  "Permetrina tópica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por los datos limitados con ivermectina en gestantes y lactantes, se prefiere la permetrina, cuya absorción es mínima.",
+ "pearl": "El benzoato de bencilo no se recomienda en el embarazo.",
+ "trap": "Posponer el tratamiento por temor a los tópicos.",
+ "cita": [
+  {
+   "donde": "Guía de consenso de escabiosis (Int J Dermatol), Embarazo",
+   "texto": "treatment with permethrin should be preferred"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay pocos datos de seguridad.",
+  "No: retrasa y favorece el contagio.",
+  "No: no se recomienda en el embarazo.",
+  "Correcta: es segura y eficaz."
+ ]
+},
+{
+ "id": "mi-c1124",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: celulitis no purulenta leve",
+ "difficulty": "basica",
+ "src": "afp_piel26",
+ "vignette": "Hombre de 45 años con eritema caliente y mal delimitado en una pierna, <span class='hy'>sin pus</span>, afebril y sin alergias. ¿Qué antibiótico indicas?",
+ "options": [
+  "Cefalexina",
+  "Trimetoprim/sulfametoxazol",
+  "Doxiciclina",
+  "Vancomicina intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "La celulitis no purulenta leve se trata con penicilina o una cefalosporina de primera generación, que cubren estreptococo y estafilococo sensible.",
+ "pearl": "Cinco días suelen ser suficientes.",
+ "trap": "Cubrir SARM sin pus ni factores de riesgo.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Manejo",
+   "texto": "Nonpurulent, mild cellulitis should be treated with penicillin or first-generation cephalosporins for 5 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre lo esperado.",
+  "No: apunta a SARM, no es de elección.",
+  "No: no es la elección en este cuadro.",
+  "No: es para infección grave."
+ ]
+},
+{
+ "id": "mi-c1125",
+ "tipo": "datos",
+ "topic": "Infectología · Piel y tejidos blandos: duración",
+ "difficulty": "basica",
+ "src": "afp_piel26",
+ "vignette": "Mujer con celulitis no complicada que mejora con el antibiótico. ¿Cuántos días de tratamiento son <span class='hy'>tan eficaces</span> como esquemas más largos?",
+ "options": [
+  "2 días",
+  "5 días",
+  "10 días",
+  "14 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cinco días de antibiótico en la celulitis no complicada son tan eficaces como cursos más largos.",
+ "pearl": "Si no mejora, se buscan otro diagnóstico, resistencia o foco sin controlar.",
+ "trap": "Prolongar a dos semanas por costumbre.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Duración",
+   "texto": "Five days of antibiotics for uncomplicated cellulitis are as effective as longer"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el curso corto validado.",
+  "No: no aporta beneficio.",
+  "No: no aporta beneficio."
+ ]
+},
+{
+ "id": "mi-c1126",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: cobertura adicional",
+ "difficulty": "dificil",
+ "src": "afp_piel26",
+ "vignette": "Paciente con celulitis no purulenta en tratamiento con cefalexina. Un colega propone <span class='hy'>añadir trimetoprim/sulfametoxazol</span> «por si acaso». ¿Qué respondes?",
+ "options": [
+  "Aumenta de forma clara la curación",
+  "Reemplaza a la cefalexina",
+  "No mejora la curación clínica",
+  "Es obligatorio en la pierna"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sumar trimetoprim/sulfametoxazol no mejora las tasas de curación en la celulitis no purulenta.",
+ "pearl": "La cobertura de SARM se reserva para lo purulento o grave.",
+ "trap": "Escalar la cobertura sin indicación.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Manejo",
+   "texto": "the addition of trimethoprim/ sulfamethoxazole does not improve clinical cure rates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los ensayos no lo muestran.",
+  "No: no cubre bien estreptococo como base.",
+  "Correcta: no aporta.",
+  "No: la localización no lo exige."
+ ]
+},
+{
+ "id": "mi-c1127",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Piel y tejidos blandos: eritema bilateral",
+ "difficulty": "residencia",
+ "src": "afp_piel26",
+ "vignette": "Mujer de 72 años con insuficiencia venosa consulta por <span class='hy'>eritema en ambas piernas</span>, sin fiebre, que mejora al elevarlas. ¿Qué es lo más probable?",
+ "options": [
+  "Celulitis bilateral",
+  "Erisipela bilateral",
+  "Fascitis necrosante bilateral",
+  "Dermatitis por estasis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La celulitis bilateral es rara; ante eritema en ambas piernas hay que pensar en causas no infecciosas, sobre todo dermatitis por estasis.",
+ "pearl": "El diagnóstico inicial de celulitis falla con frecuencia.",
+ "trap": "Dar antibiótico a toda pierna roja.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Diagnóstico",
+   "texto": "bilateral cellulitis is rare"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es muy infrecuente.",
+  "No: tampoco suele ser bilateral.",
+  "No: no hay dolor ni toxicidad.",
+  "Correcta: es el simulador típico."
+ ]
+},
+{
+ "id": "mi-c1128",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: absceso o celulitis",
+ "difficulty": "residencia",
+ "src": "afp_piel26",
+ "vignette": "Área indurada y eritematosa en el muslo en la que <span class='hy'>no es claro si hay colección</span>. ¿Qué haces para diferenciar absceso de celulitis?",
+ "options": [
+  "Aspirar a ciegas con aguja",
+  "Tomografía con contraste",
+  "Ecografía a la cabecera",
+  "PCR nasal para SARM"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ecografía a la cabecera distingue con fiabilidad la celulitis del absceso.",
+ "pearl": "La tomografía o la resonancia se reservan para sospecha de infección profunda.",
+ "trap": "Aspirar el área inflamada, que rinde poco.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Imagen",
+   "texto": "Point-of-care ultrasonography can reliably distinguish cellulitis from abscess"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: rinde poco y no se recomienda.",
+  "No: excesiva para esta duda.",
+  "Correcta: es rápida y precisa.",
+  "No: no dice si hay colección."
+ ]
+},
+{
+ "id": "mi-c1129",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: antibiótico tras drenaje",
+ "difficulty": "dificil",
+ "src": "afp_piel26",
+ "vignette": "Joven con absceso cutáneo que se <span class='hy'>incide y drena</span> adecuadamente. ¿Qué aporta añadir trimetoprim/sulfametoxazol o clindamicina?",
+ "options": [
+  "Nada, el drenaje basta",
+  "Permite omitir por completo el control",
+  "Evita toda cicatriz",
+  "Reduce el fracaso terapéutico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Añadir antibiótico tras la incisión y drenaje reduce el riesgo de fracaso, a cambio de más efectos gastrointestinales.",
+ "pearl": "El empaquetamiento no reduce la recurrencia en abscesos de hasta 5 cm.",
+ "trap": "Creer que el antibiótico reemplaza el drenaje.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Absceso",
+   "texto": "reduces the risk of treat- ment failure"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay beneficio demostrado.",
+  "No: no reemplaza el procedimiento.",
+  "No: no tiene ese efecto.",
+  "Correcta: con más efectos adversos."
+ ]
+},
+{
+ "id": "mi-c1130",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: signos de necrosis",
+ "difficulty": "residencia",
+ "src": "afp_piel26",
+ "vignette": "Paciente diabético con celulitis de la pierna, <span class='hy'>bulas, piel tensa e hipoestesia</span>, con signos vitales normales. ¿Qué haces?",
+ "options": [
+  "Antibiótico oral y control en 48 horas",
+  "Compresas frías y elevación",
+  "Esperar cultivo de la superficie",
+  "Valoración quirúrgica urgente"
+ ],
+ "correct": 3,
+ "whyCorrect": "Bulas, tensión, necrosis, déficit sensitivo o crepitación obligan a pensar en infección necrosante; los signos vitales normales no deben tranquilizar. El desbridamiento quirúrgico es la base del manejo.",
+ "pearl": "No se espera la imagen si la sospecha es alta.",
+ "trap": "Confiarse porque la presión y la frecuencia son normales.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Necrosis",
+   "texto": "clinicians should not be reassured by normal vital signs"
+  },
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Cirugía",
+   "texto": "Surgical evaluation and debridement are the cornerstone of management"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el desbridamiento.",
+  "No: no trata la infección profunda.",
+  "No: el hisopado no orienta.",
+  "Correcta: es una urgencia quirúrgica."
+ ]
+},
+{
+ "id": "mi-c1131",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: antibiótico en necrosante",
+ "difficulty": "avanzada",
+ "src": "afp_piel26",
+ "vignette": "Sospecha de infección necrosante de tejidos blandos, ya con cirugía avisada. ¿Qué <span class='hy'>esquema empírico</span> es el adecuado?",
+ "options": [
+  "Cefazolina intravenosa sola, en las dosis máximas permitidas",
+  "Vancomicina, piperacilina/tazobactam y clindamicina",
+  "Penicilina oral con doxiciclina",
+  "Ciprofloxacino con metronidazol"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se cubre SARM, gramnegativos y anaerobios y se añade un antibiótico que bloquee toxinas, como la clindamicina.",
+ "pearl": "Los carbapenémicos y linezolid son alternativas según el caso.",
+ "trap": "Dar solo cobertura de celulitis simple.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Empírico",
+   "texto": "clindamycin) and provide coverage for MRSA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no cubre SARM ni anaerobios.",
+  "Correcta: amplio y antitoxina.",
+  "No: vía y espectro insuficientes.",
+  "No: no cubre SARM ni toxinas."
+ ]
+},
+{
+ "id": "mi-c1132",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: evolución esperada",
+ "difficulty": "avanzada",
+ "src": "afp_piel26",
+ "vignette": "Erisipela tratada; al <span class='hy'>día 10</span> el eritema cedió pero persisten algo de calor y edema, sin fiebre. ¿Qué haces?",
+ "options": [
+  "Cambiar a antibiótico de amplio espectro",
+  "Reiniciar un curso de 14 días",
+  "No tratarlo como fracaso y vigilar",
+  "Añadir corticoide intravenoso"
+ ],
+ "correct": 2,
+ "whyCorrect": "El edema y el calor pueden persistir al día 10 sin indicar fracaso clínico.",
+ "pearl": "Marcar el borde del eritema ayuda a seguir la evolución: suele mejorar cerca de 30% a las 72 horas.",
+ "trap": "Alargar antibióticos por signos residuales.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Pronóstico",
+   "texto": "swelling and warmth can persist at day 10 of treat- ment without indicating clinical failure"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay datos de resistencia.",
+  "No: no es necesario.",
+  "Correcta: es parte de la evolución.",
+  "No: la evidencia no lo respalda."
+ ]
+},
+{
+ "id": "mi-c1133",
+ "tipo": "conducta",
+ "topic": "Infectología · Piel y tejidos blandos: prevención de recurrencia",
+ "difficulty": "avanzada",
+ "src": "afp_piel26",
+ "vignette": "Mujer con <span class='hy'>dos episodios</span> de celulitis en la misma pierna en el último año y edema crónico. ¿Qué medida reduce la recurrencia?",
+ "options": [
+  "Medias de compresión",
+  "Baño diario con yodopovidona",
+  "Corticoide tópico continuo",
+  "PCR nasal mensual"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con dos o más episodios en la misma extremidad en 24 meses se recomiendan las medias de compresión.",
+ "pearl": "También se busca y trata la tiña del pie.",
+ "trap": "Ocuparse solo del episodio agudo.",
+ "cita": [
+  {
+   "donde": "Revisión de infecciones de piel y tejidos blandos (AFP, 2026), Recurrencia",
+   "texto": "For patients with two or more episodes of lower extremity cellulitis of the same area in the past 24 months, compression stockings are recommended to"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: actúa sobre el edema.",
+  "No: no está demostrado.",
+  "No: no previene la infección.",
+  "No: no previene nada."
+ ]
+},
+{
+ "id": "mi-c1134",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Taquicardia postural ortostática: cuadro típico",
+ "difficulty": "basica",
+ "src": "jama_pots26",
+ "vignette": "Mujer de 22 años con meses de mareo, palpitaciones y fatiga al estar de pie desde una infección viral. Al pararse, la frecuencia cardíaca sube <span class='hy'>38 latidos por minuto</span> y la presión arterial no cambia. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Taquicardia por reentrada nodal",
+  "Hipotensión ortostática neurogénica",
+  "Síncope reflejo vasovagal",
+  "Taquicardia postural ortostática"
+ ],
+ "correct": 3,
+ "whyCorrect": "Síntomas crónicos de intolerancia ortostática con aumento sostenido de al menos 30 latidos por minuto al pararse, sin hipotensión ortostática.",
+ "pearl": "En 30% a 40% de los casos los síntomas empiezan tras una infección.",
+ "trap": "Atribuirlo a ansiedad sin medir la frecuencia de pie.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Definición",
+   "texto": "sustained heart rate increase of at least 30 beats/min"
+  },
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Inicio",
+   "texto": "symptoms began within 3 months after infections"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es paroxística, sin relación con la postura.",
+  "No: la presión no cae.",
+  "No: cursa con pérdida de conciencia y bradicardia.",
+  "Correcta: cumple el criterio."
+ ]
+},
+{
+ "id": "mi-c1135",
+ "tipo": "datos",
+ "topic": "Cardiología · Taquicardia postural ortostática: umbral en adolescentes",
+ "difficulty": "residencia",
+ "src": "jama_pots26",
+ "vignette": "Adolescente de 15 años con intolerancia ortostática crónica. ¿Cuál es el <span class='hy'>aumento mínimo</span> de la frecuencia cardíaca al ponerse de pie para cumplir el criterio?",
+ "options": [
+  "20 latidos por minuto",
+  "30 latidos por minuto",
+  "40 latidos por minuto",
+  "50 latidos por minuto"
+ ],
+ "correct": 2,
+ "whyCorrect": "Entre los 12 y los 19 años se exigen al menos 40 latidos por minuto; en adultos, 30.",
+ "pearl": "Los adolescentes tienen respuestas posturales más amplias.",
+ "trap": "Aplicarle el umbral del adulto.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Adolescentes",
+   "texto": "40 beats/min in adolescents aged 12"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda por debajo de cualquier umbral.",
+  "No: es el umbral del adulto.",
+  "Correcta: umbral entre 12 y 19 años.",
+  "No: excede el criterio."
+ ]
+},
+{
+ "id": "mi-c1136",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Taquicardia postural ortostática: hipotensión ortostática",
+ "difficulty": "dificil",
+ "src": "jama_pots26",
+ "vignette": "Hombre de 68 años con diabetes que se marea al levantarse. La frecuencia sube 32 latidos y la presión pasa de <span class='hy'>132/80 a 104/66 mmHg</span>. ¿Cómo lo interpretas?",
+ "options": [
+  "Taquicardia postural ortostática",
+  "Hipotensión ortostática",
+  "Respuesta normal para la edad",
+  "Taquicardia sinusal inapropiada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La caída de al menos 20 mmHg de sistólica o 10 de diastólica es hipotensión ortostática y descarta la taquicardia postural.",
+ "pearl": "La taquicardia puede ser solo compensatoria.",
+ "trap": "Mirar la frecuencia y no la presión.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Exclusión",
+   "texto": "in the absence of orthostatic hypotension"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la hipotensión lo excluye.",
+  "Correcta: cae 28/14 mmHg.",
+  "No: la caída es patológica.",
+  "No: no depende de la presión ni de la postura."
+ ]
+},
+{
+ "id": "mi-c1137",
+ "tipo": "datos",
+ "topic": "Cardiología · Taquicardia postural ortostática: duración de los síntomas",
+ "difficulty": "residencia",
+ "src": "jama_pots26",
+ "vignette": "Para hablar de taquicardia postural ortostática, ¿cuánto deben llevar <span class='hy'>como mínimo</span> los síntomas de intolerancia ortostática?",
+ "options": [
+  "2 meses",
+  "3 meses",
+  "6 meses",
+  "12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los síntomas deben estar presentes al menos 3 meses.",
+ "pearl": "El retraso diagnóstico mediano ronda los 24 meses.",
+ "trap": "Diagnosticarlo en la convalecencia aguda de una infección.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Duración",
+   "texto": "must be present for at least 3 months"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún es insuficiente.",
+  "Correcta: es el mínimo.",
+  "No: no hace falta esperar tanto.",
+  "No: excede con mucho el criterio."
+ ]
+},
+{
+ "id": "mi-c1138",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia postural ortostática: cómo confirmarlo",
+ "difficulty": "residencia",
+ "src": "jama_pots26",
+ "vignette": "Joven con síntomas sugestivos y exámenes básicos normales. En consulta externa, sin mesa basculante, ¿qué prueba <span class='hy'>suele bastar</span> para el diagnóstico?",
+ "options": [
+  "Prueba de bipedestación activa",
+  "Holter de 24 horas",
+  "Ecocardiograma de estrés",
+  "Prueba de esfuerzo en banda"
+ ],
+ "correct": 0,
+ "whyCorrect": "La bipedestación activa mide la frecuencia en decúbito y luego de pie durante 10 minutos, y en muchos casos es suficiente.",
+ "pearl": "La mesa basculante sirve si no puede mantenerse de pie o hay duda.",
+ "trap": "Creer que sin mesa basculante no se puede diagnosticar.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Prueba",
+   "texto": "is sufficient for diagnosis of POTS in many cases"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reproduce el cambio postural.",
+  "No: no evalúa la respuesta a la postura.",
+  "No: no responde la pregunta.",
+  "No: no es el criterio."
+ ]
+},
+{
+ "id": "mi-c1139",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia postural ortostática: frecuencia en reposo alta",
+ "difficulty": "avanzada",
+ "src": "jama_pots26",
+ "vignette": "Mujer en estudio por taquicardia al estar de pie. En decúbito y en reposo mantiene <span class='hy'>118 latidos por minuto</span>. ¿Qué procede?",
+ "options": [
+  "Confirmar el diagnóstico postural",
+  "Programar mesa basculante y nada más",
+  "Iniciar fludrocortisona",
+  "Holter para buscar otra causa"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una frecuencia de reposo mayor de 100 obliga a buscar con Holter alternativas como taquicardia sinusal inapropiada o auricular.",
+ "pearl": "En la taquicardia postural la frecuencia supina suele ser normal.",
+ "trap": "Fijarse solo en el incremento al pararse.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Reposo",
+   "texto": "prompt evaluation with a Holter monitor for alternative diagnoses"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el reposo ya es anormal.",
+  "No: no aclara la taquicardia de reposo.",
+  "No: no se trata sin diagnóstico.",
+  "Correcta: descarta arritmia u otra taquicardia."
+ ]
+},
+{
+ "id": "mi-c1140",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia postural ortostática: medicamentos que la empeoran",
+ "difficulty": "dificil",
+ "src": "jama_pots26",
+ "vignette": "Paciente con taquicardia postural confirmada que toma <span class='hy'>atomoxetina</span> y espironolactona. ¿Cuál es el paso inicial más adecuado?",
+ "options": [
+  "Añadir ivabradina de entrada",
+  "Aumentar la espironolactona",
+  "Retirar o revisar esos fármacos",
+  "Restringir sal y líquidos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El manejo inicial es no farmacológico e incluye suspender medicamentos que suben la frecuencia cardíaca, como anfetaminas, atomoxetina o espironolactona.",
+ "pearl": "Los diuréticos reducen la precarga, que ya está baja.",
+ "trap": "Sumar fármacos sin revisar los que la agravan.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), No farmacológico",
+   "texto": "discontinuation of medications that increase heart rate"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: primero se corrige lo que la agrava.",
+  "No: baja aún más el volumen.",
+  "Correcta: es parte del manejo de primera línea.",
+  "No: es lo contrario de lo indicado."
+ ]
+},
+{
+ "id": "mi-c1141",
+ "tipo": "datos",
+ "topic": "Cardiología · Taquicardia postural ortostática: sal y agua",
+ "difficulty": "dificil",
+ "src": "jama_pots26",
+ "vignette": "Además de medias de compresión, ¿qué aporte diario de <span class='hy'>sal y agua</span> se propone para expandir el volumen en estos pacientes?",
+ "options": [
+  "2 g de sal y 1,5 L de agua",
+  "5 g de sal y 2 L de agua",
+  "10 g de sal y 3 L de agua",
+  "20 g de sal y 6 L de agua"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se propone subir la sal a 10 g y el agua a 3 L al día para aumentar el volumen sanguíneo y la precarga.",
+ "pearl": "Conviene revisar antes hipertensión, enfermedad renal o cardíaca.",
+ "trap": "Aplicar la restricción de sal habitual.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Volumen",
+   "texto": "increasing dietary salt to 10 g daily and water to 3 L daily"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una restricción.",
+  "No: es insuficiente.",
+  "Correcta: meta propuesta.",
+  "No: es excesivo y riesgoso."
+ ]
+},
+{
+ "id": "mi-c1142",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia postural ortostática: inicio del ejercicio",
+ "difficulty": "avanzada",
+ "src": "jama_pots26",
+ "vignette": "Mujer con taquicardia postural que no tolera trotar y quiere hacer ejercicio. ¿Cómo debe <span class='hy'>empezar</span>?",
+ "options": [
+  "Carrera continua en banda",
+  "Reposo hasta que desaparezcan los síntomas",
+  "Levantamiento de pesas de pie",
+  "Bicicleta reclinada, natación o remo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ejercicio se inicia en posición reclinada u horizontal para minimizar los síntomas, con progresión gradual hacia la posición erguida.",
+ "pearl": "El sobreesfuerzo puede empeorar los síntomas; la supervisión ayuda.",
+ "trap": "Recomendar reposo, que aumenta el desacondicionamiento.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Ejercicio",
+   "texto": "in a recumbent or horizontal position"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es ejercicio erguido desde el inicio.",
+  "No: agrava el cuadro.",
+  "No: la bipedestación desencadena síntomas.",
+  "Correcta: reduce el estrés ortostático."
+ ]
+},
+{
+ "id": "mi-c1143",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia postural ortostática: presión baja",
+ "difficulty": "avanzada",
+ "src": "jama_pots26",
+ "vignette": "Pese a líquidos, sal y compresión, una paciente mantiene intolerancia marcada y <span class='hy'>presión relativamente baja</span>. ¿Qué fármaco es una opción inicial razonable?",
+ "options": [
+  "Midodrina",
+  "Propranolol en dosis altas",
+  "Amlodipino",
+  "Furosemida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con intolerancia marcada y presión baja puede usarse un vasoconstrictor como la midodrina para sostener la presión.",
+ "pearl": "Es de acción corta y se puede usar en los momentos de más síntomas.",
+ "trap": "Usar antihipertensivos que bajen más la presión.",
+ "cita": [
+  {
+   "donde": "Revisión de taquicardia postural ortostática (JAMA, 2026), Fármaco",
+   "texto": "vasoconstrictors such as midodrine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: sostiene la presión.",
+  "No: puede bajar más la presión.",
+  "No: es vasodilatador.",
+  "No: reduce el volumen."
+ ]
 }
 ],
   "fichas": [
