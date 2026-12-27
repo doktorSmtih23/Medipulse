@@ -4,6 +4,14 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"cureus_met26", t:"Prognostic factors for mortality and visual and neurological sequelae in acute methanol poisoning: an integrative review (De Sá ME et al.)", r:"Cureus 2026 · doi:10.7759/cureus.120011", y:2026, k:"review"},
+  {id:"accpm_caus26", t:"Caustic ingestion in adult patients: what you should know, what is debated and what should come next (Walter T et al.)", r:"Anaesthesia Critical Care & Pain Medicine 2026 · doi:10.1016/j.accpm.2026.101911", y:2026, k:"review"},
+  {id:"idj_esc23", t:"Recrudescence of scarlet fever and its implications for dental professionals (Matsubara VH et al.)", r:"International Dental Journal 2023 · doi:10.1016/j.identj.2023.03.009", y:2023, k:"review"},
+  {id:"acc_cmt24", t:"Diagnosis and habilitation of congenital muscular torticollis: a narrative review (Matijević V et al.)", r:"Acta Clinica Croatica 2024 · doi:10.20471/acc.2024.63.01.19", y:2024, k:"review"},
+  {id:"meckel_sr24", t:"Should an incidental Meckel diverticulum be resected? A systematic review (Yagnik VD et al.)", r:"Clinical and Experimental Gastroenterology 2024 · doi:10.2147/CEG.S460053", y:2024, k:"review"},
+  {id:"meckel_cog25", t:"Demystifying Meckel's diverticulum: a guide for the gastroenterologist (Butler K et al.)", r:"Current Opinion in Gastroenterology 2025 · doi:10.1097/MOG.0000000000001085", y:2025, k:"review"},
+  {id:"meckel_rg26", t:"Imaging and complications of Meckel diverticulum (Panda A et al.)", r:"Radiographics 2026 · doi:10.1148/rg.250185", y:2026, k:"review"},
+  {id:"meckel_scan23", t:"Meckel diverticulum scintigraphy: technique, findings and diagnostic pitfalls (Aboughalia HA et al.)", r:"Pediatric Radiology 2023 · doi:10.1007/s00247-022-05527-z", y:2023, k:"review"},
   {id:"udea_urg25", t:"Memorias del IV Curso de actualización en Medicina de Urgencias 2025 (capítulos Consentimiento informado en urgencias y Alta voluntaria)", r:"Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},
   {id:"anp_ncc22", t:"Update on the diagnosis and management of neurocysticercosis (Takayanagui OM, Haes TM)", r:"Arquivos de Neuro-Psiquiatria 2022;80(5 Suppl 1):296-306 · doi:10.1590/0004-282X-ANP-2022-S115", y:2022, k:"review"},
   {id:"fped_ttn26", t:"Diagnostic accuracy of lung ultrasound for transient tachypnea of the newborn: a meta-analysis (Niu Y et al.)", r:"Frontiers in Pediatrics 2026;14:1855601 · doi:10.3389/fped.2026.1855601", y:2026, k:"review"},

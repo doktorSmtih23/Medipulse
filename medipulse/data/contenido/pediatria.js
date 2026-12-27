@@ -16427,6 +16427,169 @@ MP_CONTENIDO.agregar({
   "No: su voz debe valorarse.",
   "No: la evaluación es urgente, no diferida."
  ]
+},
+{
+ "id": "ped-c506",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Divertículo de Meckel: rectorragia indolora en niño",
+ "difficulty": "basica",
+ "src": "meckel_scan23",
+ "vignette": "Niño de 3 años con <span class='hy'>rectorragia abundante e indolora</span>, sin diarrea ni fiebre, ya estable. Sospechas un Meckel. ¿Cuál es el estudio indicado?",
+ "options": [
+  "Radiografía simple de abdomen de pie",
+  "Enema de bario con doble contraste",
+  "Gammagrafía con pertecnetato de Tc-99m",
+  "Coprocultivo con estudio de toxinas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gammagrafía con pertecnetato de tecnecio es el estudio más preciso para el Meckel que contiene mucosa gástrica ectópica, con una precisión reportada cercana al 90 % en niños.",
+ "pearl": "Sangrado indoloro en el niño: gammagrafía de Meckel.",
+ "trap": "Estudiar como diarrea inflamatoria o pedir imágenes simples.",
+ "cita": [
+  {
+   "donde": "Meckel y gammagrafía (Aboughalia, 2023), resumen: resumen",
+   "texto": "The most accurate imaging tool to identify a Meckel diverticulum containing ectopic gastric mucosa is the Technetium-99m pertechnetate Meckel scan"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no identifica la fuente del sangrado.",
+  "No: no muestra el divertículo sangrante con fiabilidad.",
+  "Correcta: detecta la mucosa gástrica ectópica.",
+  "No: no hay cuadro infeccioso."
+ ]
+},
+{
+ "id": "ped-c507",
+ "tipo": "diagnostico",
+ "topic": "Infectología pediátrica · Escarlatina: reconocimiento",
+ "difficulty": "basica",
+ "src": "idj_esc23",
+ "vignette": "Niña de 6 años con fiebre, odinofagia y exantema <span class='hy'>áspero como papel de lija</span>, mejillas rojas con palidez alrededor de la boca y lengua en fresa. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Rubéola",
+  "Enfermedad de Kawasaki",
+  "Sarampión",
+  "Escarlatina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La escarlatina por Streptococcus pyogenes cursa con dolor de garganta, fiebre alta, exantema en papel de lija, palidez peribucal y lengua en fresa.",
+ "pearl": "Lija más palidez peribucal y lengua en fresa: escarlatina.",
+ "trap": "Quedarse con la lengua en fresa y pensar en Kawasaki sin ver la faringitis y el exantema en lija.",
+ "cita": [
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Clinical features",
+   "texto": "a sandpaper-like skin rash"
+  },
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Orofacial manifestations",
+   "texto": "a flushed face with a circumoral pallor"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una enfermedad leve sin este cuadro.",
+  "No: no explica el exantema en lija con faringitis.",
+  "No: su exantema no es áspero y suele haber otros síntomas.",
+  "Correcta: reúne los hallazgos típicos."
+ ]
+},
+{
+ "id": "ped-c508",
+ "tipo": "diagnostico",
+ "topic": "Infectología pediátrica · Escarlatina: signo en los pliegues",
+ "difficulty": "dificil",
+ "src": "idj_esc23",
+ "vignette": "Escolar con fiebre y exantema; dudas entre escarlatina y sarampión. ¿Qué hallazgo <span class='hy'>apoya la escarlatina</span>?",
+ "options": [
+  "Manchas blancas en la mucosa del carrillo",
+  "Líneas rojas en pliegues que no blanquean",
+  "Exantema que inicia detrás de las orejas",
+  "Conjuntivitis intensa con fotofobia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las líneas de Pastia, acentuación del eritema en los pliegues de flexión que persiste a la presión, son casi patognomónicas y la diferencian del sarampión y la rubéola.",
+ "pearl": "Líneas de Pastia: pliegues rojos que no desaparecen a la presión.",
+ "trap": "Confundir los signos del sarampión con los de la escarlatina.",
+ "cita": [
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Differential diagnosis",
+   "texto": "is the presence of Pastia's lines with persistent erythema that does not disappear when the affected skin area is compressed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son las manchas propias del sarampión.",
+  "Correcta: son las líneas de Pastia.",
+  "No: esa distribución sugiere sarampión.",
+  "No: orienta a sarampión."
+ ]
+},
+{
+ "id": "ped-c509",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Escarlatina: antibiótico de elección",
+ "difficulty": "residencia",
+ "src": "idj_esc23",
+ "vignette": "Niño de 7 años sin alergias con escarlatina confirmada por prueba rápida. ¿Cuál es el <span class='hy'>tratamiento indicado</span>?",
+ "options": [
+  "Trimetoprim-sulfametoxazol por 7 días",
+  "Azitromicina durante 10 días",
+  "Amoxicilina durante 10 días",
+  "Solo acetaminofén e hidratación"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las penicilinas son de elección; la amoxicilina o la penicilina V se dan por 10 días. El antibiótico temprano acorta la infección, reduce el contagio y las complicaciones.",
+ "pearl": "Escarlatina: penicilina o amoxicilina por 10 días.",
+ "trap": "Tratarla como virosis o usar macrólido sin alergia.",
+ "cita": [
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Management",
+   "texto": "Penicillin group drugs are the antibiotic of choice"
+  },
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Management",
+   "texto": "Antibiotics should be prescribed early, as this will decrease the duration of the infection, reduce the risk of its spread, and also mitigate the development of complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está entre las opciones para estreptococo.",
+  "No: es alternativa en alergia, con pauta de 5 días.",
+  "Correcta: es el fármaco de primera línea.",
+  "No: se requiere antibiótico."
+ ]
+},
+{
+ "id": "ped-c510",
+ "tipo": "datos",
+ "topic": "Infectología pediátrica · Escarlatina: secuela no supurativa",
+ "difficulty": "residencia",
+ "src": "idj_esc23",
+ "vignette": "Madre pregunta por complicaciones tardías de la escarlatina. ¿Cuál es una <span class='hy'>secuela no supurativa</span>?",
+ "options": [
+  "Linfadenitis cervical supurada",
+  "Absceso periamigdalino",
+  "Absceso retrofaríngeo",
+  "Glomerulonefritis posestreptocócica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las secuelas no supurativas son la glomerulonefritis posestreptocócica y la carditis reumática; aparecen tras la infección, lejos del sitio inicial y por respuesta inmune.",
+ "pearl": "No supurativas: glomerulonefritis y fiebre reumática.",
+ "trap": "Mezclar las complicaciones por diseminación con las inmunes.",
+ "cita": [
+  {
+   "donde": "Revisión de escarlatina (Matsubara, 2023), Management",
+   "texto": "Nonsuppurative sequelae include poststreptococcal glomerulonephritis and rheumatic carditis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una complicación supurativa.",
+  "No: es una complicación supurativa.",
+  "No: es una complicación supurativa.",
+  "Correcta: es de mecanismo inmune."
+ ]
 }
 ],
   "fichas": [

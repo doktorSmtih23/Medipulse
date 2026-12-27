@@ -10470,6 +10470,142 @@ MP_CONTENIDO.agregar({
   "Correcta: es la edad sugerida.",
   "No: no se sugiere esperar tanto."
  ]
+},
+{
+ "id": "cir-c336",
+ "tipo": "diagnostico",
+ "topic": "Cirugía · Divertículo de Meckel: gammagrafía negativa en adulto",
+ "difficulty": "dificil",
+ "src": "meckel_cog25",
+ "vignette": "Hombre de 28 años con sangrado digestivo de origen oscuro. Endoscopias normales y <span class='hy'>gammagrafía de Meckel negativa</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Obliga a repetir solo la misma prueba",
+  "Lo descarta: la prueba detecta casi todos",
+  "Lo descarta porque en adultos no sangra",
+  "No lo descarta: rinde menos en adultos"
+ ],
+ "correct": 3,
+ "whyCorrect": "La gammagrafía tiene sensibilidad de 80 a 92 % en niños pero de 62 a 88 % en adultos; suele requerirse combinar cápsula endoscópica, tomografía y enteroscopia asistida.",
+ "pearl": "En el adulto, una gammagrafía negativa no descarta el Meckel.",
+ "trap": "Trasladar el rendimiento pediátrico al adulto.",
+ "cita": [
+  {
+   "donde": "Guía para gastroenterólogos (Butler, 2025), resumen: resumen",
+   "texto": "Meckel's scan has a sensitivity of 80-92% in children but 62-88% in adults"
+  },
+  {
+   "donde": "Guía para gastroenterólogos (Butler, 2025), resumen: resumen",
+   "texto": "A high index of suspicion and a multimodality combination of SBCE, Meckel's scan, CT and DAE is often required to diagnose MD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se necesita un enfoque multimodal.",
+  "No: su sensibilidad en adultos es limitada.",
+  "No: el sangrado también ocurre en adultos.",
+  "Correcta: la sospecha se mantiene y se usan otros estudios."
+ ]
+},
+{
+ "id": "cir-c337",
+ "tipo": "datos",
+ "topic": "Cirugía · Divertículo de Meckel: complicación según la edad",
+ "difficulty": "residencia",
+ "src": "meckel_rg26",
+ "vignette": "Residente pregunta cuál es la complicación <span class='hy'>más característica del adulto</span> frente a la del niño en el divertículo de Meckel. ¿Cuál respondes?",
+ "options": [
+  "Sangrado, frente a diverticulitis en el niño",
+  "Diverticulitis, frente a sangrado en el niño",
+  "Perforación por cáncer, frente a hernia en el niño",
+  "Fístula umbilical, frente a sangrado en el niño"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los niños se presentan más a menudo con sangrado digestivo y en los adultos es más común la diverticulitis; la obstrucción intestinal puede ocurrir a cualquier edad.",
+ "pearl": "Niño: sangra. Adulto: se inflama. Obstrucción: cualquier edad.",
+ "trap": "Invertir la presentación por edades.",
+ "cita": [
+  {
+   "donde": "Imagen del Meckel (Panda, 2026), resumen: resumen",
+   "texto": "Children more commonly present with gastrointestinal bleeding, while diverticulitis is more common in adults"
+  },
+  {
+   "donde": "Imagen del Meckel (Panda, 2026), resumen: resumen",
+   "texto": "Small-bowel obstruction can occur at any age"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está invertido.",
+  "Correcta: es el patrón por edad.",
+  "No: el cáncer no es la forma habitual.",
+  "No: no es la presentación característica del adulto."
+ ]
+},
+{
+ "id": "cir-c338",
+ "tipo": "conducta",
+ "topic": "Cirugía · Divertículo de Meckel: hallazgo incidental con factores de riesgo",
+ "difficulty": "dificil",
+ "src": "meckel_sr24",
+ "vignette": "Hombre de 24 años operado por otra causa, sin peritonitis, en quien se halla un <span class='hy'>Meckel de 3 cm</span> asintomático. ¿Cuál es la conducta más razonable?",
+ "options": [
+  "Resecar todo el íleon terminal y el ciego",
+  "Dejarlo, porque no produce síntomas",
+  "Resecarlo, por sus factores de riesgo",
+  "Programar gammagrafía anual de control"
+ ],
+ "correct": 2,
+ "whyCorrect": "La evidencia favorece la resección individualizada del Meckel incidental; sexo masculino, edad menor de 50 años, longitud mayor de 2 cm o aspecto anormal se asocian con enfermedad sintomática.",
+ "pearl": "Varón joven con Meckel largo: favorece resecar.",
+ "trap": "Tratar todo hallazgo incidental de la misma forma.",
+ "cita": [
+  {
+   "donde": "Revisión sistemática (Yagnik, 2024), Discussion",
+   "texto": "These include male gender, age below 50 years, MD longer than 2 cm or with obvious abnormality"
+  },
+  {
+   "donde": "Revisión sistemática (Yagnik, 2024), Conclusion",
+   "texto": "an individualized patient-centric decision weighted towards resection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una cirugía desproporcionada.",
+  "No: la decisión es individual, y aquí favorece resecar.",
+  "Correcta: reúne sexo, edad y longitud.",
+  "No: no hay vigilancia que sustituya la decisión."
+ ]
+},
+{
+ "id": "cir-c339",
+ "tipo": "conducta",
+ "topic": "Cirugía · Divertículo de Meckel: hallazgo incidental con peritonitis",
+ "difficulty": "dificil",
+ "src": "meckel_sr24",
+ "vignette": "Paciente en laparotomía por úlcera perforada, con <span class='hy'>contaminación difusa de la cavidad</span>. En el íleon hay un divertículo de aspecto sano. ¿Qué decides sobre él?",
+ "options": [
+  "Exteriorizarlo como ileostomía",
+  "Resecarlo con anastomosis primaria",
+  "Invaginarlo y fijarlo a la pared",
+  "No resecarlo en este contexto"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se ha recomendado no resecar el Meckel asintomático cuando hay peritonitis generalizada, implante de prótesis programado, asas distendidas o carcinomatosis; a lo sumo se secciona una banda vitelina.",
+ "pearl": "Peritonitis generalizada: no resecar el Meckel incidental.",
+ "trap": "Aplicar los criterios de resección sin mirar el campo quirúrgico.",
+ "cita": [
+  {
+   "donde": "Revisión sistemática (Yagnik, 2024), Discussion",
+   "texto": "they also recommended against resection in cases with generalized peritonitis, planned implantation of prostheses, distended bowel or carcinomatosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay motivo para derivar el intestino.",
+  "No: añade riesgo de fuga en campo contaminado.",
+  "No: no es una técnica indicada.",
+  "Correcta: el contexto lo contraindica."
+ ]
 }
 ],
   "fichas": [
