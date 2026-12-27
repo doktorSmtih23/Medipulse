@@ -49389,6 +49389,227 @@ MP_CONTENIDO.agregar({
   "No: excede la ventana definida.",
   "No: excede la ventana definida."
  ]
+},
+{
+ "id": "mi-c1532",
+ "tipo": "datos",
+ "topic": "Endocrinología · Retinopatía diabética: primer examen en diabetes tipo 1",
+ "difficulty": "basica",
+ "src": "ada_soc27",
+ "vignette": "Adulta de 22 años a quien le acaban de diagnosticar <span class='hy'>diabetes tipo 1</span>, sin síntomas visuales. ¿Cuándo debe tener su primer examen ocular completo con dilatación?",
+ "options": [
+  "Al momento del diagnóstico",
+  "A los 5 años del inicio",
+  "A los 10 años del inicio",
+  "Al aparecer síntomas visuales"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el adulto con diabetes tipo 1 el primer examen ocular completo con dilatación se hace 5 años después del inicio.",
+ "pearl": "Tipo 1: a los 5 años. Tipo 2: al diagnóstico.",
+ "trap": "Aplicar la regla de la diabetes tipo 2.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: tipo 1",
+   "texto": "Adults with type 1 diabetes should have an initial dilated and com- prehensive eye examination by an oph- thalmologist or optometrist 5 years after the onset of diabetes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la regla de la diabetes tipo 2.",
+  "Correcta: es el plazo en tipo 1.",
+  "No: llega demasiado tarde.",
+  "No: la retinopatía cursa sin síntomas."
+ ]
+},
+{
+ "id": "mi-c1533",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Retinopatía diabética: examen en diabetes tipo 2",
+ "difficulty": "basica",
+ "src": "ada_soc27",
+ "vignette": "Hombre de 55 años con <span class='hy'>diabetes tipo 2 recién diagnosticada</span> y visión normal. ¿Qué indicas respecto a sus ojos?",
+ "options": [
+  "Examen con dilatación ahora",
+  "Examen con dilatación en 5 años",
+  "Examen solo si la HbA1c supera 9 %",
+  "Examen cuando refiera visión borrosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la diabetes tipo 2 el primer examen ocular completo con dilatación se hace al momento del diagnóstico.",
+ "pearl": "Diabetes tipo 2: fondo de ojo desde el primer día.",
+ "trap": "Esperar cinco años como en la tipo 1.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: tipo 2",
+   "texto": "People with type 2 diabetes should have an initial dilated and comprehen- sive eye examination by an ophthalmol- ogist or optometrist at the time of the diabetes diagnosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la enfermedad puede llevar años sin detectarse.",
+  "No: es la regla de la diabetes tipo 1.",
+  "No: no depende de la glucemia inicial.",
+  "No: esperar síntomas es tarde."
+ ]
+},
+{
+ "id": "mi-c1534",
+ "tipo": "datos",
+ "topic": "Endocrinología · Retinopatía diabética: intervalo si no hay lesiones",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Mujer no embarazada con diabetes tipo 2, <span class='hy'>sin retinopatía en dos exámenes anuales</span> y con la glucemia en metas. ¿Cada cuánto puede hacerse el tamizaje ocular?",
+ "options": [
+  "Cada 6 meses",
+  "Cada 2 años",
+  "Cada 5 años",
+  "Cada 10 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin retinopatía en uno o más exámenes anuales y con la glucemia en metas, el tamizaje cada 2 años puede ser adecuado.",
+ "pearl": "Sin lesiones y en metas: el tamizaje puede espaciarse a 2 años.",
+ "trap": "Espaciar mucho más o suspender el tamizaje.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: intervalo",
+   "texto": "then screening for diabetic retinopathy every 2 years may be appropriate"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más frecuente de lo necesario.",
+  "Correcta: es el intervalo aceptado.",
+  "No: excede el intervalo recomendado.",
+  "No: deja sin vigilancia a la paciente."
+ ]
+},
+{
+ "id": "mi-c1535",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Retinopatía diabética: embarazo con diabetes previa",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Mujer de 30 años con <span class='hy'>diabetes tipo 1</span> planea embarazarse. Su último examen ocular fue hace 3 años. ¿Qué seguimiento ocular indicas?",
+ "options": [
+  "Antes de concebir y en el primer trimestre",
+  "Un solo examen en el tercer trimestre",
+  "Solo si durante la gestación hay preeclampsia",
+  "Un solo examen a los 12 meses del parto"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con diabetes previa se debe hacer examen ocular antes del embarazo y en el primer trimestre, y puede requerirse control cada trimestre y hasta un año posparto según el grado de retinopatía.",
+ "pearl": "Diabetes previa: ojos antes del embarazo y en el primer trimestre.",
+ "trap": "Esperar al final de la gestación.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: embarazo",
+   "texto": "Individuals with preexisting type 1 or type 2 diabetes should receive an eye exam before pregnancy as well as in the first trimester"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: detecta y vigila la progresión.",
+  "No: la progresión puede haber ocurrido antes.",
+  "No: el control no depende de preeclampsia.",
+  "No: omite todo el embarazo."
+ ]
+},
+{
+ "id": "mi-c1536",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Retinopatía diabética: edema macular central",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Paciente con diabetes y <span class='hy'>edema macular que compromete el centro de la fóvea</span> con disminución de la agudeza visual. ¿Cuál es el tratamiento de primera línea?",
+ "options": [
+  "Antiangiogénico intravítreo",
+  "Fotocoagulación panretiniana",
+  "Corticoide intravítreo",
+  "Fotocoagulación focal o en rejilla"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las inyecciones intravítreas de anti-VEGF son la primera línea en la mayoría de los ojos con edema macular central que afecta la visión; láser focal y corticoides quedan para casos persistentes o no candidatos.",
+ "pearl": "Edema macular central con baja visión: anti-VEGF.",
+ "trap": "Elegir el láser panretiniano, que trata la retinopatía proliferativa de alto riesgo.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: primera línea",
+   "texto": "Intravitreous injections of anti- VEGF are indicated as first-line treat- ment for most eyes with DME that involves the foveal center and impairs visual acuity"
+  },
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: alternativas",
+   "texto": "Macular focal/grid photocoagu- lation and intravitreal corticosteroid injections are treatment options for eyes with persistent DME despite previous anti-VEGF therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera elección.",
+  "No: se usa en retinopatía proliferativa de alto riesgo.",
+  "No: es alternativa en casos persistentes.",
+  "No: es alternativa en casos persistentes."
+ ]
+},
+{
+ "id": "mi-c1537",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Retinopatía diabética: aspirina para cardioprotección",
+ "difficulty": "dificil",
+ "src": "ada_soc27",
+ "vignette": "Hombre con diabetes, antecedente de infarto y <span class='hy'>retinopatía no proliferativa</span>. Un colega propone suspender la aspirina por riesgo de sangrado retiniano. ¿Qué haces?",
+ "options": [
+  "Mantener la aspirina",
+  "Suspender la aspirina de forma definitiva",
+  "Cambiarla por un anticoagulante oral",
+  "Suspenderla hasta tratar con láser"
+ ],
+ "correct": 0,
+ "whyCorrect": "La retinopatía no contraindica la aspirina usada para cardioprotección, porque no aumenta el riesgo de hemorragia retiniana.",
+ "pearl": "Retinopatía no contraindica la aspirina cardioprotectora.",
+ "trap": "Retirar un antiagregante indicado por un temor infundado.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: aspirina",
+   "texto": "The presence of retinopathy is not a contraindication to aspirin ther- apy for cardioprotection because aspi- rin does not increase the risk of retinal hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el beneficio se mantiene sin ese riesgo.",
+  "No: pierde la prevención secundaria.",
+  "No: no hay indicación de anticoagular.",
+  "No: no se requiere interrumpirla."
+ ]
+},
+{
+ "id": "mi-c1538",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Pie diabético: pie caliente e inflamado",
+ "difficulty": "residencia",
+ "src": "ada_soc27",
+ "vignette": "Hombre con diabetes y <span class='hy'>neuropatía periférica</span> consulta por un pie derecho caliente, edematoso y eritematoso, sin úlcera ni fiebre. ¿Qué diagnóstico debes presumir hasta demostrar otro?",
+ "options": [
+  "Neuroartropatía de Charcot activa",
+  "Celulitis bacteriana del pie",
+  "Trombosis venosa de la pierna",
+  "Ataque agudo de gota del tobillo"
+ ],
+ "correct": 0,
+ "whyCorrect": "En una persona con diabetes y neuropatía, un pie o tobillo unilateral caliente, hinchado o eritematoso se debe presumir como neuroartropatía de Charcot activa hasta establecer otro diagnóstico.",
+ "pearl": "Neuropatía + pie caliente sin herida: pensar en Charcot.",
+ "trap": "Tratar como celulitis y dejar que siga cargando el peso.",
+ "cita": [
+  {
+   "donde": "ADA Standards of Care 2027, sección 12: charcot",
+   "texto": "a unilateral warm, swollen, or erythematous foot or ankle should be presumed to represent active Charcot neuro-osteoarthropathy until an alternative diagnosis is established"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la presunción inicial.",
+  "No: sin puerta de entrada es menos probable.",
+  "No: no explica el calor del pie.",
+  "No: no es la presunción en este contexto."
+ ]
 }
 ],
   "fichas": [
