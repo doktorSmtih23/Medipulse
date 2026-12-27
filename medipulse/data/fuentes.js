@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"bsh_hsub26", t:"Clinical practice guideline: sudden hearing loss. The Brazilian taskforce (ABORL/SBO) 2026 (Bahmad F, et al.)", r:"Brazilian Journal of Otorhinolaryngology 2026;93:101903. doi:10.1016/j.bjorl.2026.101903", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.bjorl.2026.101903"},
+  {id:"efort_mlk26", t:"Multiligament-injured knee: what the general orthopedic surgeon should know (Hantes M, et al.)", r:"EFORT Open Reviews 2026;11:426-436. doi:10.1530/EOR-2026-0053", y:2026, k:"review", u:"https://doi.org/10.1530/EOR-2026-0053"},
   {id:"jamapsy_adj26", t:"Adjunctive Antipsychotics in Major Depressive Disorder: A Systematic Review and Network Meta-Analysis (McIntyre RS, et al.)", r:"JAMA Psychiatry 2026;83:741-750. doi:10.1001/jamapsychiatry.2026.0658", y:2026, k:"review", u:"https://doi.org/10.1001/jamapsychiatry.2026.0658"},
   {id:"jamapsy_disc25", t:"Incidence and Nature of Antidepressant Discontinuation Symptoms: A Systematic Review and Meta-Analysis (Kalfas M, et al.)", r:"JAMA Psychiatry 2025;82:896-904. doi:10.1001/jamapsychiatry.2025.1362", y:2025, k:"review", u:"https://doi.org/10.1001/jamapsychiatry.2025.1362"},
   {id:"jama_hiperca22", t:"Hypercalcemia: A Review (Walker MD, Shane E)", r:"JAMA 2022;328:1624-1636. doi:10.1001/jama.2022.18331", y:2022, k:"review", u:"https://doi.org/10.1001/jama.2022.18331"},

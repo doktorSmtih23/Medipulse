@@ -2559,6 +2559,134 @@ MP_CONTENIDO.agregar({
   "No: no cambian el curso.",
   "No: carecen de beneficio."
  ]
+},
+{
+ "id": "ort-c77",
+ "tipo": "conducta",
+ "topic": "Traumatología · Luxación de rodilla: inestabilidad que persiste tras reducir",
+ "difficulty": "residencia",
+ "src": "efort_mlk26",
+ "vignette": "Hombre con luxación cerrada de rodilla reducida, índice tobillo-brazo normal y piel sana. En la férula la rodilla <span class='hy'>vuelve a subluxarse</span>. ¿Cómo la estabilizas?",
+ "options": [
+  "Fijador externo transarticular",
+  "Yeso inguinopédico cerrado",
+  "Reconstrucción ligamentaria en urgencia",
+  "Ortesis articulada con apoyo libre"
+ ],
+ "correct": 0,
+ "whyCorrect": "La fijación externa que cruza la rodilla está indicada ante lesión vascular, luxación abierta o con fractura, compromiso de tejidos blandos o inestabilidad persistente.",
+ "pearl": "Rodilla que no se mantiene reducida: fijador externo transarticular.",
+ "trap": "Insistir con inmovilización externa que no controla la articulación.",
+ "cita": [
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), indicaciones",
+   "texto": "Knee-spanning external fixation is indicated in vascular injury, open or fracture-dislocations, soft-tissue compromise, or persistent instability"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: mantiene la reducción.",
+  "No: no garantiza la reducción y oculta la pierna.",
+  "No: la reconstrucción suele diferirse.",
+  "No: permite una nueva subluxación."
+ ]
+},
+{
+ "id": "ort-c78",
+ "tipo": "datos",
+ "topic": "Traumatología · Luxación de rodilla: complicación más frecuente",
+ "difficulty": "basica",
+ "src": "efort_mlk26",
+ "vignette": "A un paciente que se recuperará de una reconstrucción por lesión multiligamentaria de rodilla le explicas los riesgos. ¿Cuál es la <span class='hy'>complicación más frecuente</span>?",
+ "options": [
+  "Artrofibrosis",
+  "Infección profunda",
+  "Trombosis venosa",
+  "Osteonecrosis femoral"
+ ],
+ "correct": 0,
+ "whyCorrect": "La artrofibrosis, alrededor del 10 %, es la complicación más común.",
+ "pearl": "Rodilla multiligamentaria: la rigidez es la complicación más común.",
+ "trap": "Pensar primero en infección.",
+ "cita": [
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), complicación",
+   "texto": "Arthrofibrosis (≈10%) remains the most common complication"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la más común.",
+  "No: ocurre con menor frecuencia.",
+  "No: no es la más frecuente descrita.",
+  "No: no es la complicación típica."
+ ]
+},
+{
+ "id": "ort-c79",
+ "tipo": "datos",
+ "topic": "Traumatología · Luxación de rodilla: momento de la reconstrucción",
+ "difficulty": "dificil",
+ "src": "efort_mlk26",
+ "vignette": "Un paciente pregunta si conviene reconstruir los ligamentos <span class='hy'>cuanto antes</span> tras su luxación de rodilla. ¿Qué le respondes sobre operar temprano frente a diferido?",
+ "options": [
+  "No es claramente superior y da más rigidez",
+  "Es superior en función y evita la rigidez",
+  "Reduce la lesión del nervio peroneo",
+  "Es superior solo por evitar la artrosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "La evidencia actual no muestra superioridad clara de la reconstrucción temprana sobre la diferida, y la cirugía temprana aumenta el riesgo de rigidez; suele hacerse entre 3 y 6 semanas.",
+ "pearl": "Temprano no es claramente mejor y aumenta la rigidez.",
+ "trap": "Asumir que toda rotura ligamentaria mejora operada de inmediato.",
+ "cita": [
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), comparación",
+   "texto": "Current evidence shows no clear superiority of early versus delayed reconstruction in functional outcomes, although early surgery increases stiffness risk"
+  },
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), plazo",
+   "texto": "with reconstruction commonly performed later at 3-6 weeks"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que muestra la evidencia.",
+  "No: la rigidez aumenta al operar temprano.",
+  "No: no se ha demostrado ese efecto.",
+  "No: no se ha demostrado esa superioridad."
+ ]
+},
+{
+ "id": "ort-c80",
+ "tipo": "conducta",
+ "topic": "Traumatología · Luxación de rodilla: lesión de alto grado de la esquina posterolateral",
+ "difficulty": "avanzada",
+ "src": "efort_mlk26",
+ "vignette": "Paciente con luxación de rodilla y lesión de <span class='hy'>alto grado de la esquina posterolateral</span>. Al planear la cirugía diferida, ¿qué técnica prefieres para esa estructura?",
+ "options": [
+  "Reconstrucción anatómica",
+  "Reparación primaria con anclajes",
+  "Desbridamiento artroscópico",
+  "Inmovilización sin cirugía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para las lesiones de alto grado de la esquina posterolateral y del colateral medial se prefiere la reconstrucción anatómica a la reparación, por menos fallas y complicaciones.",
+ "pearl": "Esquina posterolateral de alto grado: reconstruir, no solo reparar.",
+ "trap": "Suturar una estructura que falla con frecuencia al repararla.",
+ "cita": [
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), técnica",
+   "texto": "Anatomic reconstruction is generally favored over repair for high-grade PLC and MCL injuries due to lower failure and complication rates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: falla menos que la reparación.",
+  "No: tiene más fallas.",
+  "No: no restituye la estabilidad.",
+  "No: deja inestabilidad residual."
+ ]
 }
 ],
   "fichas": [
