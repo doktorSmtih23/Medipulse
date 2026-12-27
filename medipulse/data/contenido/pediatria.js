@@ -14829,6 +14829,289 @@ MP_CONTENIDO.agregar({
   "No: no está indicada sin falla.",
   "Correcta: basta la evaluación clínica."
  ]
+},
+{
+ "id": "ped-c456",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: primeros signos",
+ "difficulty": "basica",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro en la unidad neonatal, ya recibiendo leche por sonda, que empieza con <span class='hy'>residuos de leche sin digerir y abdomen distendido</span>. ¿Qué complicación debes descartar primero?",
+ "options": [
+  "Enfermedad de Hirschsprung",
+  "Reflujo gastroesofágico",
+  "Estenosis hipertrófica del píloro",
+  "Enterocolitis necrotizante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La intolerancia a la vía oral con distensión abdominal suele ser la primera manifestación de la enterocolitis necrotizante, aunque es inespecífica.",
+ "pearl": "Intolerancia + distensión en prematuro: pensar en enterocolitis.",
+ "trap": "Atribuir los residuos a reflujo sin examinar el abdomen.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: clínica",
+   "texto": "The first signs of NEC are often feeding intolerance (spitting up non-digested formula or breastmilk) and abdominal distention"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele debutar con retraso del meconio.",
+  "No: no explica la distensión abdominal.",
+  "No: no es la causa típica en el prematuro.",
+  "Correcta: es la urgencia a descartar."
+ ]
+},
+{
+ "id": "ped-c457",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: imagen diagnóstica",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro de 29 semanas con distensión y deposición con sangre. ¿Qué estudio se considera el <span class='hy'>patrón de referencia</span> para confirmar la sospecha?",
+ "options": [
+  "Tránsito intestinal con bario",
+  "Ecografía abdominal",
+  "Tomografía abdominal contrastada",
+  "Radiografía de abdomen"
+ ],
+ "correct": 3,
+ "whyCorrect": "La radiografía de abdomen es el patrón de referencia: puede mostrar neumatosis, gas portal, aire libre y asas fijas o dilatadas. La ecografía es un complemento.",
+ "pearl": "Primero la radiografía; la ecografía complementa.",
+ "trap": "Reemplazar la radiografía por la ecografía.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: imágenes",
+   "texto": "The gold standard for diagnosis of NEC is abdominal radiography, which might reveal pneumatosis intestinalis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el contraste está fuera de lugar aquí.",
+  "No: es un complemento útil, de baja especificidad.",
+  "No: no se usa en el prematuro inestable.",
+  "Correcta: es el patrón de referencia."
+ ]
+},
+{
+ "id": "ped-c458",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: perforación intestinal espontánea",
+ "difficulty": "avanzada",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro extremo con distensión súbita; la radiografía muestra <span class='hy'>aire libre sin neumatosis intestinal</span>. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Íleo meconial complicado",
+  "Enterocolitis necrotizante avanzada",
+  "Vólvulo de intestino medio",
+  "Perforación intestinal espontánea"
+ ],
+ "correct": 3,
+ "whyCorrect": "La perforación intestinal espontánea se caracteriza por aire libre en ausencia de neumatosis, y su manejo difiere del de la enterocolitis.",
+ "pearl": "Aire libre sin neumatosis: perforación espontánea.",
+ "trap": "Llamar enterocolitis a todo neumoperitoneo del prematuro.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: diagnóstico diferencial",
+   "texto": "SIP is characterized by the presence of free air on abdominal X-ray, in the absence of pneumatosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se asocia a fibrosis quística y obstrucción.",
+  "No: suele acompañarse de neumatosis.",
+  "No: se presenta con vómito bilioso y obstrucción.",
+  "Correcta: es el patrón característico."
+ ]
+},
+{
+ "id": "ped-c459",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: manejo inicial confirmado",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "Recién nacido de 31 semanas con heces hemáticas; se informa gas dentro de la pared del colon. Hemodinámicamente estable. ¿Qué órdenes escribes primero?",
+ "options": [
+  "Colocar drenaje peritoneal preventivo",
+  "Llevar a laparotomía de inmediato",
+  "Continuar trofismo con leche humana",
+  "Suspender vía oral e iniciar antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La enterocolitis confirmada se trata inicialmente con reposo intestinal, suspensión de la alimentación y antibióticos de amplio espectro.",
+ "pearl": "Sin perforación: nada por vía oral y antibiótico.",
+ "trap": "Operar por la sola presencia de neumatosis.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: manejo",
+   "texto": "All infants with confirmed NEC are managed initially with bowel rest and cessation of enteral feeds (nil per os, NPO)"
+  },
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: manejo",
+   "texto": "broad-spectrum antibiotics are initiated to combat bacterial infection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el drenaje se reserva para perforación.",
+  "No: no hay indicación quirúrgica.",
+  "No: la alimentación debe suspenderse.",
+  "Correcta: es el manejo médico inicial."
+ ]
+},
+{
+ "id": "ped-c460",
+ "tipo": "datos",
+ "topic": "Neonatología · Enterocolitis necrotizante: indicación quirúrgica absoluta",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "En la enterocolitis necrotizante, ¿cuál es la <span class='hy'>única indicación absoluta</span> de cirugía?",
+ "options": [
+  "Trombocitopenia progresiva",
+  "Gas en la vena porta",
+  "Asa intestinal fija",
+  "Perforación intestinal"
+ ],
+ "correct": 3,
+ "whyCorrect": "La perforación es la única indicación absoluta; el deterioro pese al manejo médico y otros hallazgos son indicaciones adicionales que se valoran en conjunto.",
+ "pearl": "Indicación absoluta: perforación.",
+ "trap": "Tomar el gas portal o el asa fija como indicación absoluta.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: cirugía",
+   "texto": "Intestinal perforation is the only absolute indication for surgery in NEC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: orienta, pero no es absoluta.",
+  "No: se valora junto con otros datos.",
+  "No: aislada no obliga a operar.",
+  "Correcta: es la única absoluta."
+ ]
+},
+{
+ "id": "ped-c461",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: asa fija como hallazgo único",
+ "difficulty": "avanzada",
+ "src": "ernica_nec25",
+ "vignette": "Neonato pretérmino en tratamiento médico, estable, cuya radiografía de control muestra <span class='hy'>un asa fija</span> sin otro cambio clínico ni aire libre. ¿Qué haces?",
+ "options": [
+  "Reiniciar la alimentación enteral plena",
+  "Operar de urgencia por necrosis segura de esa asa",
+  "Suspender las radiografías de control",
+  "Interpretarlo junto con la evolución, sin operar solo por eso"
+ ],
+ "correct": 3,
+ "whyCorrect": "La guía europea sugiere no tomar el asa fija aislada como indicación quirúrgica, sino valorarla con otros factores.",
+ "pearl": "Un asa fija sola no lleva al quirófano.",
+ "trap": "Operar por un único signo radiológico.",
+ "cita": [
+  {
+   "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 1",
+   "texto": "The panel suggests not to interpret the presence of a fixed bowel loop as single parameter as an indication for surgery"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún está en tratamiento activo.",
+  "No: un signo aislado no prueba necrosis.",
+  "No: el control seriado sigue siendo necesario.",
+  "Correcta: se integra con la clínica."
+ ]
+},
+{
+ "id": "ped-c462",
+ "tipo": "datos",
+ "topic": "Neonatología · Enterocolitis necrotizante: frecuencia de los controles",
+ "difficulty": "dificil",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro con enterocolitis confirmada en manejo médico. ¿Cada cuánto puede ser útil <span class='hy'>repetir la radiografía</span> para detectar a tiempo una perforación?",
+ "options": [
+  "Una vez por semana",
+  "Cada 24 a 48 horas",
+  "Cada 72 horas",
+  "Cada 8 a 12 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Confirmada la enfermedad, repetir la radiografía cada 8 a 12 horas ayuda a seguir la evolución y a detectar neumoperitoneo o asa fija.",
+ "pearl": "Radiografía seriada cada 8 a 12 horas.",
+ "trap": "Esperar al deterioro clínico para repetir la imagen.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: seguimiento",
+   "texto": "repetitive abdominal radiological examination every 8–12h"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve en la fase aguda.",
+  "No: deja pasar demasiado tiempo.",
+  "No: deja pasar demasiado tiempo.",
+  "Correcta: es el intervalo descrito."
+ ]
+},
+{
+ "id": "ped-c463",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: alimentación después de operar",
+ "difficulty": "dificil",
+ "src": "ernica_nec25",
+ "vignette": "Prematuro operado por enterocolitis, con estoma, <span class='hy'>sin signos de enfermedad activa ni de obstrucción</span>. ¿Cuándo reinicias la alimentación enteral?",
+ "options": [
+  "Solo después de cerrar el estoma",
+  "A partir de la tercera semana posoperatoria",
+  "Dentro de los 7 días siguientes a la cirugía",
+  "Cuando alcance las 40 semanas corregidas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin enfermedad activa ni obstrucción se sugiere iniciar la alimentación enteral en los primeros 7 días tras la cirugía, con o sin estoma.",
+ "pearl": "Alimentar temprano: antes del día 8.",
+ "trap": "Esperar al cierre del estoma para alimentar.",
+ "cita": [
+  {
+   "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 5",
+   "texto": "The panel suggests to start enteral feeding within 7 days after surgery for NEC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el estoma no impide alimentar.",
+  "No: retrasa sin beneficio demostrado.",
+  "Correcta: es lo sugerido.",
+  "No: la edad corregida no es el criterio."
+ ]
+},
+{
+ "id": "ped-c464",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: prevención con la alimentación",
+ "difficulty": "basica",
+ "src": "nrdp_nec26",
+ "vignette": "Nace un prematuro de muy bajo peso y la leche de su madre es insuficiente. Para <span class='hy'>reducir el riesgo de enterocolitis</span>, ¿con qué complementas?",
+ "options": [
+  "Dextrosa oral hasta que la madre produzca",
+  "Fórmula para lactante a término",
+  "Fórmula de soya",
+  "Leche humana pasteurizada de donante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La leche de banco y el uso prudente de antibióticos han reducido la incidencia de enterocolitis; si falta leche propia, las opciones son la de donante o la fórmula para prematuros.",
+ "pearl": "Sin leche propia suficiente: leche de banco.",
+ "trap": "Usar cualquier fórmula sin considerar el riesgo.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: prevención",
+   "texto": "administration of donor breast milk and avoiding excessive use of antibiotics"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no aporta la nutrición necesaria.",
+  "No: no está diseñada para prematuros.",
+  "No: no protege contra la enterocolitis.",
+  "Correcta: es la estrategia preventiva."
+ ]
 }
 ],
   "fichas": [
