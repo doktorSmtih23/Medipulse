@@ -7786,6 +7786,398 @@ MP_CONTENIDO.agregar({
   "No: la tomografía no tiene papel aquí.",
   "Correcta: el músculo puede engrosar después."
  ]
+},
+{
+ "id": "cir-c252",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: a quién hacer panel genético",
+ "difficulty": "residencia",
+ "src": "acg_polip26",
+ "vignette": "Hombre de 48 años sin antecedentes familiares conocidos, con <span class='hy'>24 adenomas</span> acumulados en sus colonoscopias. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Colonoscopia de control en 10 años",
+  "Estudiar solo el gen APC",
+  "Panel multigénico germinal",
+  "Colectomía antes de estudiarlo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con 20 o más adenomas acumulados se recomienda el panel multigénico germinal; con 10 a 19 se sugiere.",
+ "pearl": "El panel mínimo incluye APC, MUTYH y los genes de reparación, entre otros.",
+ "trap": "Contar solo los pólipos de la última colonoscopia.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 1",
+   "texto": "cumulative lifetime adenomatous colorectal polyps, we"
+  },
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 1",
+   "texto": "recommend MGPT to evaluate for the presence of a germline pathogenic variant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo de cáncer obliga a estudiar antes.",
+  "No: deja por fuera otros genes causales.",
+  "Correcta: es la recomendación fuerte.",
+  "No: primero se define la causa y la carga."
+ ]
+},
+{
+ "id": "cir-c253",
+ "tipo": "diagnostico",
+ "topic": "Colon · Poliposis adenomatosa: manifestaciones extracolónicas",
+ "difficulty": "residencia",
+ "src": "acg_polip26",
+ "vignette": "Joven con un <span class='hy'>tumor desmoide</span> mesentérico e hipertrofia bilateral del epitelio pigmentario de la retina. ¿Qué gen debe estudiarse?",
+ "options": [
+  "STK11",
+  "MUTYH",
+  "MLH1",
+  "APC"
+ ],
+ "correct": 3,
+ "whyCorrect": "Desmoides, carcinoma tiroideo cribiforme morular, hipertrofia pigmentaria retiniana bilateral o múltiple y hepatoblastoma indican estudiar APC.",
+ "pearl": "Estas manifestaciones pueden preceder a los pólipos.",
+ "trap": "Esperar a la colonoscopia para sospechar la poliposis familiar.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 3",
+   "texto": "features of FAP including desmoid"
+  },
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 3",
+   "texto": "we recommend germline APC testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: causa otro síndrome polipósico.",
+  "No: su poliposis no se anuncia así.",
+  "No: se asocia al síndrome de Lynch.",
+  "Correcta: corresponde a poliposis adenomatosa familiar."
+ ]
+},
+{
+ "id": "cir-c254",
+ "tipo": "diagnostico",
+ "topic": "Colon · Poliposis adenomatosa: panel negativo",
+ "difficulty": "dificil",
+ "src": "acg_polip26",
+ "vignette": "Mujer con <span class='hy'>14 adenomas</span> acumulados y panel multigénico germinal <span class='hy'>negativo</span>. ¿Cómo se clasifica?",
+ "options": [
+  "Síndrome de Lynch sin variante hallada",
+  "Poliposis adenomatosa familiar atenuada",
+  "Poliposis colónica de causa no conocida",
+  "Poliposis asociada al gen MUTYH"
+ ],
+ "correct": 2,
+ "whyCorrect": "Diez o más adenomas acumulados con panel negativo cumplen criterios de poliposis colónica de etiología no conocida.",
+ "pearl": "Con 20 o más conviene colonoscopia cada 1 a 3 años.",
+ "trap": "Asignar un síndrome genético sin variante que lo respalde.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 6",
+   "texto": "cumulative colorectal adenomas and negative multigene panel testing meet criteria for CPUE"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se define por el número de adenomas.",
+  "No: requiere una variante de APC o el fenotipo familiar.",
+  "Correcta: es la categoría descrita.",
+  "No: exigiría variantes en MUTYH."
+ ]
+},
+{
+ "id": "cir-c255",
+ "tipo": "datos",
+ "topic": "Colon · Poliposis adenomatosa: inicio de colonoscopia en la forma clásica",
+ "difficulty": "residencia",
+ "src": "acg_polip26",
+ "vignette": "Niño asintomático cuya madre tiene poliposis adenomatosa familiar <span class='hy'>clásica</span>. ¿A qué edad debe hacerse la primera colonoscopia?",
+ "options": [
+  "Entre los 2 y 5 años",
+  "Entre los 10 y 15 años",
+  "Entre los 20 y 25 años",
+  "Entre los 45 y 50 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la forma clásica la colonoscopia basal se hace entre los 10 y 15 años y se repite cada 1 a 3 años.",
+ "pearl": "En la forma atenuada o por MUTYH se empieza a los 18 a 20 años.",
+ "trap": "Esperar a la edad del tamizaje de la población general.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 7",
+   "texto": "should undergo baseline colonoscopy by age 10"
+  },
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 7",
+   "texto": "and continue colonoscopy every 1"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es antes de lo indicado.",
+  "Correcta: es la edad recomendada.",
+  "No: corresponde al inicio de la endoscopia alta.",
+  "No: es el tamizaje de riesgo promedio."
+ ]
+},
+{
+ "id": "cir-c256",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: rectosigma poco comprometido",
+ "difficulty": "dificil",
+ "src": "acg_polip26",
+ "vignette": "Paciente con poliposis familiar que requiere cirugía y tiene <span class='hy'>8 adenomas en el recto</span>. ¿Qué procedimiento se sugiere?",
+ "options": [
+  "Colectomía segmentaria del tramo afectado",
+  "Proctocolectomía total con reservorio ileal",
+  "Proctocolectomía total con ileostomía terminal",
+  "Colectomía total con anastomosis ileorrectal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con recto respetado (20 adenomas o menos) se sugiere colectomía total con anastomosis ileorrectal para mejorar la calidad de vida.",
+ "pearl": "El recto conservado exige endoscopia anual.",
+ "trap": "Proponer la cirugía más extensa a todo paciente.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 5",
+   "texto": "In individuals with rectal sparing FAP"
+  },
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 5",
+   "texto": "suggest total colectomy and ileorectal anastomosis over total proctocolectomy and ileal pouch anal anastomosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no reduce el riesgo del colon restante.",
+  "No: se prefiere con más de 20 adenomas rectales.",
+  "No: es más mutilante de lo necesario.",
+  "Correcta: preserva la función."
+ ]
+},
+{
+ "id": "cir-c257",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: recto muy comprometido",
+ "difficulty": "dificil",
+ "src": "acg_polip26",
+ "vignette": "Hombre de 28 años con poliposis familiar e innumerables pólipos, <span class='hy'>más de 20 en el recto</span>. Prioriza reducir el riesgo de cáncer rectal. ¿Qué cirugía se sugiere?",
+ "options": [
+  "Colectomía total con anastomosis ileorrectal",
+  "Proctocolectomía total con reservorio ileoanal",
+  "Hemicolectomía derecha con vigilancia anual",
+  "Resecciones endoscópicas y sulindaco"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con más de 20 adenomas rectales se sugiere proctocolectomía total con anastomosis del reservorio ileal al ano en quien priorice reducir el riesgo de proctectomía secundaria y cáncer rectal.",
+ "pearl": "La decisión pesa el riesgo oncológico contra el resultado funcional.",
+ "trap": "Conservar un recto muy poliposo.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 4",
+   "texto": "We suggest total proctocolectomy with ileal pouch anal anastomosis over total colectomy with ileorectal anastomosis in individuals with FAP who have"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja un recto de alto riesgo.",
+  "Correcta: retira colon y recto.",
+  "No: deja la mayor parte de la mucosa en riesgo.",
+  "No: no sustituye la cirugía indicada."
+ ]
+},
+{
+ "id": "cir-c258",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: quimioprevención",
+ "difficulty": "residencia",
+ "src": "acg_polip26",
+ "vignette": "Paciente con poliposis familiar y <span class='hy'>colectomía ya indicada</span> pide tomar celecoxib en lugar de operarse. ¿Qué le respondes?",
+ "options": [
+  "Aceptar y repetir colonoscopia en un año",
+  "No reemplaza la colectomía indicada",
+  "Aceptar si combina celecoxib y sulindaco",
+  "Aceptar mientras no tenga síntomas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay recomendación fuerte contra usar quimioprevención como reemplazo de la colectomía cuando la cirugía está indicada.",
+ "pearl": "Puede ser un complemento de la vigilancia endoscópica en casos seleccionados.",
+ "trap": "Confundir reducción de pólipos con prevención demostrada del cáncer.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 6",
+   "texto": "We recommend against chemoprevention as a replacement for colectomy in patients with"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa un tratamiento necesario.",
+  "Correcta: es solo un complemento.",
+  "No: ninguna combinación la sustituye.",
+  "No: el cáncer puede ser asintomático."
+ ]
+},
+{
+ "id": "cir-c259",
+ "tipo": "datos",
+ "topic": "Colon · Poliposis adenomatosa: vigilancia duodenal según Spigelman",
+ "difficulty": "dificil",
+ "src": "acg_polip26",
+ "vignette": "Paciente con poliposis familiar cuya endoscopia muestra poliposis duodenal <span class='hy'>Spigelman III</span>. ¿En cuánto tiempo se repite?",
+ "options": [
+  "En 3 a 6 meses",
+  "En 6 a 12 meses",
+  "En 2 a 3 años",
+  "En 3 a 5 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los intervalos sugeridos son: estadio 0 cada 3 a 5 años, I cada 3, II cada 2 a 3, III cada 6 a 12 meses y IV cada 3 a 6 meses.",
+ "pearl": "La papila duodenal debe visualizarse en la vigilancia.",
+ "trap": "Usar el mismo intervalo para todos los estadios.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 9",
+   "texto": "6–12 mo for SS III, and every 3–6 mo for SS IV"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el intervalo del estadio IV.",
+  "Correcta: es el del estadio III.",
+  "No: es el del estadio II.",
+  "No: es el del estadio 0."
+ ]
+},
+{
+ "id": "cir-c260",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: adenoma duodenal grande",
+ "difficulty": "residencia",
+ "src": "acg_polip26",
+ "vignette": "Endoscopia de vigilancia: adenoma duodenal de <span class='hy'>14 mm</span> en un paciente con poliposis familiar. ¿Qué se sugiere?",
+ "options": [
+  "Iniciar quimioprevención y no resecar",
+  "Vigilar de nuevo en 3 a 5 años",
+  "Intervenirlo en lugar de solo vigilar",
+  "Duodenopancreatectomía de entrada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con adenomas duodenales mayores de 10 mm o con displasia de alto grado se sugiere intervención terapéutica; endoscópica o quirúrgica se individualiza.",
+ "pearl": "La experiencia endoscópica disponible pesa en la elección.",
+ "trap": "Saltar a cirugía mayor o limitarse a observar.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Recomendación 10",
+   "texto": "we suggest therapeutic intervention over surveillance alone."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los fármacos no suplen la resección.",
+  "No: el intervalo es demasiado largo para esta lesión.",
+  "Correcta: supera el umbral para tratar.",
+  "No: no es el primer paso obligado."
+ ]
+},
+{
+ "id": "cir-c261",
+ "tipo": "datos",
+ "topic": "Colon · Poliposis adenomatosa: inicio de endoscopia alta",
+ "difficulty": "basica",
+ "src": "acg_polip26",
+ "vignette": "Joven de 16 años con poliposis adenomatosa familiar en seguimiento del colon. ¿Cuándo debe iniciar la <span class='hy'>vigilancia endoscópica alta</span>, sin antecedentes familiares de inicio precoz?",
+ "options": [
+  "Entre los 20 y 25 años",
+  "Entre los 30 y 35 años",
+  "Entre los 40 y 45 años",
+  "Solo si aparecen síntomas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La vigilancia alta se inicia a los 20 a 25 años en poliposis familiar clásica o atenuada, y a los 30 a 35 en la asociada a MUTYH.",
+ "pearl": "Puede adelantarse según el fenotipo familiar.",
+ "trap": "Ocuparse solo del colon.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 19",
+   "texto": "Upper endoscopic surveillance should begin at age 20"
+  },
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 19",
+   "texto": "35 yr in MAP, or earlier based on the upper gastrointestinal phenotype"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la edad recomendada.",
+  "No: corresponde a la forma por MUTYH.",
+  "No: es demasiado tarde.",
+  "No: los adenomas duodenales son silentes."
+ ]
+},
+{
+ "id": "cir-c262",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: seguimiento tras anastomosis",
+ "difficulty": "basica",
+ "src": "acg_polip26",
+ "vignette": "Mujer operada de colectomía total con <span class='hy'>anastomosis ileorrectal</span> por poliposis. ¿Con qué frecuencia mínima sugieres la endoscopia baja?",
+ "options": [
+  "Cada año",
+  "Cada 3 años",
+  "Cada 5 años",
+  "No requiere más"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tras anastomosis ileorrectal o reservorio ileal se sugiere endoscopia baja anual, con intervalos menores según tamaño, histología o número.",
+ "pearl": "El reservorio también desarrolla adenomas.",
+ "trap": "Creer que la cirugía termina la vigilancia.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 13",
+   "texto": "who have undergone IPAA or IRA annual lower endoscopy is suggested."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la frecuencia sugerida.",
+  "No: deja demasiado tiempo al recto remanente.",
+  "No: es insuficiente.",
+  "No: persiste el riesgo de cáncer."
+ ]
+},
+{
+ "id": "cir-c263",
+ "tipo": "conducta",
+ "topic": "Colon · Poliposis adenomatosa: riesgo tiroideo",
+ "difficulty": "dificil",
+ "src": "acg_polip26",
+ "vignette": "Adolescente de 17 años con poliposis adenomatosa familiar, sin nódulos palpables. ¿Qué estudio <span class='hy'>basal</span> adicional debe considerarse antes de los 18 años?",
+ "options": [
+  "Ecografía testicular",
+  "Tomografía abdominal de rutina",
+  "Resonancia magnética cerebral",
+  "Ecografía de tiroides"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por el riesgo de cáncer de tiroides se considera una ecografía tiroidea basal a los 18 años; si es normal, repetir en 5 años.",
+ "pearl": "No se recomienda tamizaje imagenológico rutinario de desmoides ni adrenales.",
+ "trap": "Pedir tomografías de rutina en vez de la ecografía.",
+ "cita": [
+  {
+   "donde": "Poliposis adenomatosa colorrectal (ACG, 2026), Concepto clave 26",
+   "texto": "a baseline thyroid ultrasound should be considered by age 18 yr"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es parte de la vigilancia.",
+  "No: no se usa como tamizaje.",
+  "No: no está indicada sin síntomas.",
+  "Correcta: busca el cáncer tiroideo asociado."
+ ]
 }
 ],
   "fichas": [

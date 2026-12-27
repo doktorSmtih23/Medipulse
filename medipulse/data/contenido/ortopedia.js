@@ -2082,6 +2082,359 @@ MP_CONTENIDO.agregar({
   "No: empeora el pronóstico.",
   "No: empeora el pronóstico."
  ]
+},
+{
+ "id": "ort-c62",
+ "tipo": "diagnostico",
+ "topic": "Traumatología · Dolor femororrotuliano: diagnóstico",
+ "difficulty": "basica",
+ "src": "jama_rodilla23",
+ "vignette": "Corredora de 22 años con dolor <span class='hy'>alrededor y detrás de la rótula</span> que aparece al hacer sentadillas y subir escaleras, sin trauma, derrame ni bloqueo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Rotura degenerativa del menisco medial",
+  "Dolor femororrotuliano",
+  "Artrosis tibiofemoral incipiente",
+  "Lesión crónica del ligamento cruzado anterior"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor femororrotuliano es típico de menores de 40 años físicamente activos; el dolor anterior al hacer sentadilla es muy sensible para el diagnóstico.",
+ "pearl": "La sentadilla reproduce el dolor con 91 % de sensibilidad y 50 % de especificidad.",
+ "trap": "Buscar una lesión meniscal en todo dolor de rodilla del deportista.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "Patellofemoral pain typically affects people younger than 40 years who are physically active"
+  },
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "The presence of anterior knee pain during a squat is approximately 91% sensitive and 50% specific for patellofemoral pain."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de mayores de 40 y duele en la interlínea.",
+  "Correcta: edad, actividad y dolor con la sentadilla.",
+  "No: la edad y el patrón no corresponden.",
+  "No: daría inestabilidad tras un trauma."
+ ]
+},
+{
+ "id": "ort-c63",
+ "tipo": "conducta",
+ "topic": "Traumatología · Dolor femororrotuliano: primera línea",
+ "difficulty": "residencia",
+ "src": "jama_rodilla23",
+ "vignette": "Hombre de 27 años con diagnóstico clínico de <span class='hy'>dolor femororrotuliano</span> desde hace tres meses. ¿Cuál es el manejo inicial recomendado?",
+ "options": [
+  "Infiltración de ácido hialurónico en la rodilla",
+  "Inmovilización con férula durante seis semanas",
+  "Ejercicios de cadera y rodilla, con ortesis o vendaje",
+  "Artroscopia para regularizar el cartílago rotuliano"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomiendan ejercicios de fortalecimiento de cadera y rodilla combinados con ortesis plantares o vendaje rotuliano; no hay indicación de cirugía.",
+ "pearl": "La ortesis y el vendaje son complementos del ejercicio.",
+ "trap": "Saltar a la infiltración o a la cirugía antes de la rehabilitación.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "For patellofemoral pain, hip and knee strengthening exercises in combination with foot orthoses or patellar taping are recommended, with no indication for surgery."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no ha mostrado diferencias clínicas relevantes.",
+  "No: la inmovilización debilita el cuádriceps.",
+  "Correcta: es la primera línea.",
+  "No: la cirugía no está indicada."
+ ]
+},
+{
+ "id": "ort-c64",
+ "tipo": "conducta",
+ "topic": "Traumatología · Dolor femororrotuliano: falta de respuesta",
+ "difficulty": "dificil",
+ "src": "jama_rodilla23",
+ "vignette": "Mujer de 31 años con dolor femororrotuliano persistente tras un programa de ejercicio poco constante. Pide que la operen. ¿Qué le responde?",
+ "options": [
+  "La artroscopia está indicada si el dolor supera tres meses",
+  "La cirugía generalmente no está indicada en este cuadro",
+  "La artroplastia femororrotuliana es el paso que sigue",
+  "La meniscectomía parcial suele resolver estos casos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La remisión a cirugía (artroscopia o artroplastia femororrotuliana) en general no está indicada por falta de ensayos que muestren beneficio.",
+ "pearl": "El dolor femororrotuliano no siempre se resuelve solo: conviene insistir en rehabilitación.",
+ "trap": "Creer que la persistencia del dolor obliga a operar.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Dolor femororrotuliano, tratamiento",
+   "texto": "Referral for surgery (eg, arthroscopy to remove damaged structures, patello- femoral arthroplasty) is generally not indicated for PFP"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tiempo de dolor no crea la indicación.",
+  "Correcta: no hay beneficio demostrado.",
+  "No: no está indicada en este cuadro.",
+  "No: el problema no es meniscal."
+ ]
+},
+{
+ "id": "ort-c65",
+ "tipo": "datos",
+ "topic": "Traumatología · Dolor femororrotuliano: vendaje rotuliano",
+ "difficulty": "dificil",
+ "src": "jama_rodilla23",
+ "vignette": "Sobre el <span class='hy'>vendaje rotuliano</span> en el dolor femororrotuliano, ¿qué afirmación es correcta?",
+ "options": [
+  "Usado solo, iguala al programa de ejercicio",
+  "Empeora el dolor cuando se suma al ejercicio",
+  "Reemplaza a las ortesis plantares y al ejercicio",
+  "Ayuda cuando se combina con ejercicio, no solo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El vendaje mejora el dolor cuando se combina con ejercicio; aislado no se asoció con mejoría.",
+ "pearl": "La técnica de McConnell es la más usada.",
+ "trap": "Prescribir solo el vendaje y omitir el ejercicio.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Dolor femororrotuliano, vendaje",
+   "texto": "taping in isolation was not associated with improved outcomes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aislado no mostró mejoría.",
+  "No: combinado se asoció con mejoría.",
+  "No: ninguno reemplaza al ejercicio.",
+  "Correcta: es un complemento del ejercicio."
+ ]
+},
+{
+ "id": "ort-c66",
+ "tipo": "datos",
+ "topic": "Traumatología · Rotura meniscal: examen físico",
+ "difficulty": "residencia",
+ "src": "jama_rodilla23",
+ "vignette": "Ante la sospecha de <span class='hy'>rotura de menisco</span>, ¿qué maniobra tiene mayor sensibilidad de forma aislada?",
+ "options": [
+  "Dolor a la palpación de la interlínea",
+  "Prueba de McMurray",
+  "Sentadilla en una pierna",
+  "Percepción de chasquidos por el paciente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El dolor en la interlínea articular tiene sensibilidad de 83 %, frente a 61 % de McMurray.",
+ "pearl": "Combinar maniobras rinde más que una sola.",
+ "trap": "Descartar la rotura porque McMurray es negativo.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "joint line tenderness (83% sensitivity; 83% specificity) assist diagnosis of meniscal tears."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la de mayor sensibilidad.",
+  "No: su sensibilidad es cercana a 61 %.",
+  "No: orienta a dolor femororrotuliano.",
+  "No: los síntomas mecánicos son poco precisos."
+ ]
+},
+{
+ "id": "ort-c67",
+ "tipo": "conducta",
+ "topic": "Traumatología · Menisco degenerativo con síntomas mecánicos",
+ "difficulty": "residencia",
+ "src": "jama_rodilla23",
+ "vignette": "Hombre de 56 años con dolor en la interlínea medial, chasquidos y <span class='hy'>sensación de trabado intermitente</span>, sin rodilla bloqueada. La resonancia muestra una rotura degenerativa. ¿Qué indica?",
+ "options": [
+  "Meniscectomía parcial artroscópica pronta",
+  "Lavado artroscópico con desbridamiento",
+  "Sutura del menisco por vía artroscópica",
+  "Terapia con ejercicio como primera línea"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la rotura degenerativa el ejercicio es la primera línea y la cirugía no está indicada ni siquiera con síntomas mecánicos como chasquido o trabado.",
+ "pearl": "La meniscectomía no superó a la cirugía simulada.",
+ "trap": "Tomar el chasquido o el trabado como indicación automática de artroscopia.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "For degenerative meniscal tears, exercise therapy is first-line treatment"
+  },
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Resumen",
+   "texto": "indicated even in the presence of mechanical symptoms (eg, locking, catching)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aporta poco frente al ejercicio.",
+  "No: no tiene beneficio en este contexto.",
+  "No: la sutura es para roturas traumáticas periféricas.",
+  "Correcta: es la primera línea."
+ ]
+},
+{
+ "id": "ort-c68",
+ "tipo": "conducta",
+ "topic": "Traumatología · Rodilla bloqueada tras trauma",
+ "difficulty": "basica",
+ "src": "jama_rodilla23",
+ "vignette": "Futbolista de 24 años que tras un giro queda con la rodilla <span class='hy'>bloqueada</span> y con derrame. ¿Qué conducta corresponde?",
+ "options": [
+  "Remitir a ortopedia para valorar cirugía",
+  "Fisioterapia durante tres meses y control",
+  "Infiltrar corticoide y permitir el apoyo",
+  "Radiografía normal permite dar de alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una rodilla traumática con bloqueo agudo o inestable que cede debe remitirse al ortopedista.",
+ "pearl": "El bloqueo sugiere una rotura desplazada en asa de balde.",
+ "trap": "Aplicar a una rodilla bloqueada el manejo conservador de la rotura estable.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Recuadro de preguntas",
+   "texto": "Patients with a history of knee trauma and swelling with an acutely obstructed (locked) knee or unstable knee that gives way should be referred to an orthopedic surgeon."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: probable rotura desplazada.",
+  "No: es para roturas sin bloqueo.",
+  "No: no libera el bloqueo mecánico.",
+  "No: la radiografía no muestra el menisco."
+ ]
+},
+{
+ "id": "ort-c69",
+ "tipo": "datos",
+ "topic": "Traumatología · Rotura meniscal asintomática en resonancia",
+ "difficulty": "residencia",
+ "src": "jama_rodilla23",
+ "vignette": "A un adulto de 50 años sin dolor ni lesión previa le encuentran una <span class='hy'>rotura meniscal en una resonancia</span>. ¿Cómo se interpreta?",
+ "options": [
+  "Es un hallazgo frecuente que puede ser incidental",
+  "Indica artroscopia para evitar que progrese",
+  "Es muy rara sin trauma y obliga a repetirla",
+  "Explica cualquier dolor que aparezca después"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las roturas meniscales incidentales son frecuentes: cerca de 19 % de los adultos de 40 años o más sin dolor la tienen en la resonancia.",
+ "pearl": "La imagen se interpreta a la luz de la clínica.",
+ "trap": "Operar la imagen y no al paciente.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Diagnóstico por imagen",
+   "texto": "However, incidental meniscal tears on imaging are also com- mon."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la clínica manda.",
+  "No: sin síntomas no se opera.",
+  "No: es frecuente sin trauma.",
+  "No: un hallazgo previo no prueba la causa."
+ ]
+},
+{
+ "id": "ort-c70",
+ "tipo": "conducta",
+ "topic": "Traumatología · Menisco: cuándo pedir resonancia",
+ "difficulty": "residencia",
+ "src": "jama_rodilla23",
+ "vignette": "Mujer de 58 años con dolor de interlínea de inicio insidioso, sin trauma, bloqueo ni síntomas generales. ¿Qué hace respecto a la <span class='hy'>resonancia magnética</span>?",
+ "options": [
+  "Pedirla en la primera consulta a toda persona",
+  "Pedirla antes de autorizar la fisioterapia",
+  "No pedirla de rutina en la evaluación inicial",
+  "Reemplazarla por una tomografía de rodilla"
+ ],
+ "correct": 2,
+ "whyCorrect": "La resonancia sistemática no está indicada en la evaluación inicial, en especial en personas de edad media o mayores, donde las roturas asintomáticas son comunes.",
+ "pearl": "Se reserva para síntomas persistentes sin diagnóstico claro o signos de alarma.",
+ "trap": "Condicionar la rehabilitación a tener la imagen.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Diagnóstico por imagen",
+   "texto": "Systematic use of MRI is not indicated in first-line assessment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: genera hallazgos incidentales.",
+  "No: la fisioterapia no requiere la imagen.",
+  "Correcta: el diagnóstico inicial es clínico.",
+  "No: la tomografía no es el estudio de menisco."
+ ]
+},
+{
+ "id": "ort-c71",
+ "tipo": "conducta",
+ "topic": "Traumatología · Reparación meniscal: cuándo",
+ "difficulty": "dificil",
+ "src": "jama_rodilla23",
+ "vignette": "Deportista de 21 años con rotura traumática <span class='hy'>en la zona periférica</span> de un menisco por lo demás sano, que irá a artroscopia. ¿Qué procedimiento es una opción?",
+ "options": [
+  "Meniscectomía total",
+  "Reemplazo parcial de rodilla",
+  "Sutura o reparación meniscal",
+  "Meniscectomía de toda la zona vascular"
+ ],
+ "correct": 2,
+ "whyCorrect": "La reparación es una opción en roturas traumáticas que comprometen el tejido periférico vascularizado de un menisco sano.",
+ "pearl": "Preservar menisco protege el cartílago a largo plazo.",
+ "trap": "Resecar un menisco que podía repararse.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Tratamiento de roturas traumáticas",
+   "texto": "Meniscal repair is an arthroscopic option for traumatic tears"
+  },
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Tratamiento de roturas traumáticas",
+   "texto": "when the tear involves the peripheral vascularized tissue"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: acelera la artrosis.",
+  "No: no hay artrosis que lo justifique.",
+  "Correcta: la periferia vascularizada puede cicatrizar.",
+  "No: sacrifica el tejido que mejor cicatriza."
+ ]
+},
+{
+ "id": "ort-c72",
+ "tipo": "datos",
+ "topic": "Traumatología · Meniscectomía parcial: riesgo a largo plazo",
+ "difficulty": "dificil",
+ "src": "jama_rodilla23",
+ "vignette": "Frente al manejo no quirúrgico de la rotura meniscal, ¿qué desenlace a largo plazo se ha asociado con la <span class='hy'>meniscectomía parcial</span>?",
+ "options": [
+  "Menor riesgo de desarrollar artrosis de rodilla",
+  "Mayor probabilidad de requerir artroplastia",
+  "Mayor retorno al deporte que con rehabilitación",
+  "Desaparición del dolor de forma permanente"
+ ],
+ "correct": 1,
+ "whyCorrect": "En una gran base de datos, quienes recibieron meniscectomía parcial requirieron con más frecuencia artroplastia de rodilla (11,4 % frente a 9,5 %).",
+ "pearl": "Por eso se prefiere preservar el menisco cuando es posible.",
+ "trap": "Pensar que quitar el fragmento protege la articulación.",
+ "cita": [
+  {
+   "donde": "Evaluación y tratamiento del dolor de rodilla (JAMA, 2023), Pronóstico",
+   "texto": "undergoing partial meniscectomy demon- strated a greater propensity to"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se asocia con más artrosis, no menos.",
+  "Correcta: es un dato observacional.",
+  "No: los ensayos no mostraron diferencia.",
+  "No: no lo garantiza."
+ ]
 }
 ],
   "fichas": [
