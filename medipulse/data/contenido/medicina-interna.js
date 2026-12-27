@@ -30695,6 +30695,599 @@ MP_CONTENIDO.agregar({
   "No: ese plazo es el del inhibidor de bomba de protones.",
   "No: no se necesita para reiniciar la vía oral."
  ]
+},
+{
+ "id": "mi-c938",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Anemia ferropénica: ferritina con inflamación",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 52 años con artritis reumatoide activa. Hemoglobina 10,1 g/dL, <span class='hy'>ferritina 72 ng/mL, saturación de transferrina 11%</span> y PCR alta. ¿Cómo interpretas el perfil?",
+ "options": [
+  "Anemia causada solo por inflamación crónica",
+  "Deficiencia de hierro asociada a inflamación",
+  "Reservas de hierro normales",
+  "Sobrecarga de hierro incipiente"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con inflamación, una ferritina menor de 100 ng/mL o una saturación menor de 20% indican deficiencia de hierro que debe tratarse.",
+ "pearl": "La ferritina es un reactante de fase aguda y puede ser normal pese a la deficiencia.",
+ "trap": "Aplicar el punto de corte de una persona sana a quien tiene inflamación.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Diagnóstico",
+   "texto": "In patients with inflammation, a ferritin level of less than 100 ng/mL is diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la saturación y la ferritina apuntan además a falta de hierro.",
+  "Correcta: cumple el punto de corte para inflamación.",
+  "No: con inflamación, 72 ng/mL no son reservas adecuadas.",
+  "No: la saturación estaría alta."
+ ]
+},
+{
+ "id": "mi-c939",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: hombre sin síntomas digestivos",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 63 años con ferropenia confirmada, hemoglobina de 10,4 g/dL. <span class='hy'>No tiene síntomas digestivos ni sangrado visible</span>. Además de dar hierro, ¿qué estudio pides?",
+ "options": [
+  "Sangre oculta en heces",
+  "Tomografía de abdomen con contraste",
+  "Endoscopia alta y colonoscopia",
+  "Cápsula endoscópica"
+ ],
+ "correct": 2,
+ "whyCorrect": "En hombres y mujeres posmenopáusicas con anemia ferropénica se hace endoscopia bidireccional, porque hasta 9% tiene cáncer digestivo.",
+ "pearl": "También se buscan Helicobacter pylori y enfermedad celíaca con pruebas no invasivas.",
+ "trap": "Conformarse con sangre oculta negativa o con la mejoría tras el hierro.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Evaluación",
+   "texto": "In men and postmenopausal women, bidirectional endoscopy should be performed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: un resultado negativo no evita la endoscopia.",
+  "No: no es el estudio inicial de la mucosa.",
+  "Correcta: busca una lesión sangrante o maligna.",
+  "No: se usa si las endoscopias son normales y no hay respuesta."
+ ]
+},
+{
+ "id": "mi-c940",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: mujer joven con menorragia",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 28 años con anemia ferropénica y <span class='hy'>menstruaciones abundantes de 9 días</span>. No tiene síntomas digestivos ni antecedentes familiares. ¿Qué haces?",
+ "options": [
+  "Endoscopia alta y colonoscopia",
+  "Tratar el sangrado y dar hierro oral",
+  "Hierro intravenoso y control en un mes",
+  "Biopsia de médula ósea"
+ ],
+ "correct": 1,
+ "whyCorrect": "En una paciente joven con una causa probable es razonable tratar el sangrado, dar hierro y comprobar la respuesta.",
+ "pearl": "El riesgo de cáncer digestivo en premenopáusicas sin síntomas es menor de 1%.",
+ "trap": "Aplicar a una mujer joven con menorragia el estudio de una posmenopáusica.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Etiología",
+   "texto": "it is reasonable to treat the bleeding"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay una causa clara y el riesgo de cáncer es bajo.",
+  "Correcta: trata la causa y repone el hierro.",
+  "No: se reserva para intolerancia o falla del oral.",
+  "No: la ferritina basta para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c941",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: esquema de hierro oral",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 35 años con anemia ferropénica leve. Abandonó el sulfato ferroso <span class='hy'>tres veces al día</span> por náusea y estreñimiento. ¿Cómo lo reformulas?",
+ "options": [
+  "Una dosis en días alternos",
+  "La misma dosis con las comidas",
+  "Dos dosis al día con antiácido",
+  "Una dosis triple una vez por semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las dosis altas y frecuentes elevan la hepcidina y bloquean la absorción hasta por 48 horas. En días alternos se absorbe más y se tolera mejor.",
+ "pearl": "Debe separarse 1 hora de té, café y alimentos con calcio.",
+ "trap": "Aumentar la frecuencia para corregir más rápido la anemia.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Tratamiento",
+   "texto": "Every-other-day dosing of oral iron improves absorption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mejora la absorción y la tolerancia.",
+  "No: mantiene la dosis excesiva que no toleró.",
+  "No: el antiácido reduce la absorción.",
+  "No: concentra la dosis y los efectos adversos."
+ ]
+},
+{
+ "id": "mi-c942",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: control de la respuesta",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 44 años que toma bien el hierro oral. A las <span class='hy'>4 semanas la hemoglobina subió de 8,9 a 9,3 g/dL</span>. No hay sangrado activo. ¿Qué haces?",
+ "options": [
+  "Esperar 3 meses antes de decidir",
+  "Duplicar la dosis oral diaria",
+  "Cambiar a hierro intravenoso",
+  "Transfundir una unidad de glóbulos rojos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una respuesta adecuada es un aumento de 1 a 2 g/dL en 2 a 4 semanas. Si es menor de 1 g/dL con buena adherencia, se pasa a hierro intravenoso.",
+ "pearl": "Busca malabsorción: enfermedad celíaca, Helicobacter pylori o cirugía bariátrica.",
+ "trap": "Prolongar el hierro oral pese a la falta de respuesta.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Seguimiento",
+   "texto": "should be transitioned to intravenous (IV) therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la falta de respuesta ya es evidente.",
+  "No: más hierro oral eleva la hepcidina.",
+  "Correcta: evita la vía que no está absorbiendo.",
+  "No: está estable y sin indicación de transfusión."
+ ]
+},
+{
+ "id": "mi-c943",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: insuficiencia cardíaca",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 66 años con <span class='hy'>insuficiencia cardíaca con fracción de eyección de 32%</span>, disnea de moderados esfuerzos y ferritina de 58 ng/mL. ¿Cómo repones el hierro?",
+ "options": [
+  "Sulfato ferroso diario",
+  "Hierro intravenoso",
+  "Eritropoyetina subcutánea",
+  "Dieta rica en hierro"
+ ],
+ "correct": 1,
+ "whyCorrect": "En insuficiencia cardíaca con deficiencia de hierro se recomienda la vía intravenosa porque mejora la capacidad de ejercicio.",
+ "pearl": "La inflamación de la insuficiencia cardíaca eleva la hepcidina y limita la absorción oral.",
+ "trap": "Usar hierro oral por costumbre, como en el resto de pacientes.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Tratamiento",
+   "texto": "intravenous iron is recommended in patients with heart failure to increase exercise capacity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se absorbe poco por la hepcidina alta.",
+  "Correcta: mejora la capacidad de ejercicio.",
+  "No: no corrige la falta de hierro.",
+  "No: es insuficiente para corregir la deficiencia."
+ ]
+},
+{
+ "id": "mi-c944",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Anemia ferropénica: dolor óseo tras la infusión",
+ "difficulty": "avanzada",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 39 años que recibió <span class='hy'>varias dosis de carboximaltosa férrica</span>. Ahora tiene fatiga intensa, dolor óseo y debilidad proximal. La hemoglobina es normal. ¿Qué examen orienta el diagnóstico?",
+ "options": [
+  "Ferritina sérica",
+  "Creatina cinasa",
+  "Triptasa sérica",
+  "Fósforo sérico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La carboximaltosa férrica eleva el FGF-23, que causa pérdida renal de fosfato e hipofosfatemia.",
+ "pearl": "Si persiste puede causar osteomalacia. Conviene vigilar el fósforo con infusiones repetidas.",
+ "trap": "Atribuir la fatiga a la ferropenia que ya se corrigió.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Hierro intravenoso",
+   "texto": "Severe hypophosphatemia is most common with ferric carboxymaltose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: estará alta después de la infusión y no explica el dolor óseo.",
+  "No: no explica el dolor óseo tras la infusión.",
+  "No: es útil en una reacción aguda, no semanas después.",
+  "Correcta: busca hipofosfatemia por FGF-23."
+ ]
+},
+{
+ "id": "mi-c945",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: hierro e infección activa",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 58 años hospitalizado por <span class='hy'>bacteriemia por Staphylococcus aureus</span> en tratamiento. Tiene ferropenia, hemoglobina de 9,2 g/dL, y está estable. ¿Qué haces con el hierro intravenoso?",
+ "options": [
+  "Darlo hoy en dosis completa",
+  "Darlo hoy en dosis fraccionada",
+  "Aplazarlo hasta controlar la infección",
+  "Darlo hoy junto con eritropoyetina semanal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los expertos recomiendan no dar hierro intravenoso durante una infección activa, porque el hierro puede favorecer el crecimiento bacteriano.",
+ "pearl": "El hierro intravenoso no ha demostrado aumentar el riesgo de infección en quien no la tiene.",
+ "trap": "Corregir una anemia estable en plena bacteriemia.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Hierro intravenoso",
+   "texto": "recommend against its use in patients with active infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: conviene esperar a controlar la infección.",
+  "No: fraccionar no elimina la precaución.",
+  "Correcta: la anemia está estable y puede esperar.",
+  "No: no resuelve el problema de la infección."
+ ]
+},
+{
+ "id": "mi-c946",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: momento de la muestra",
+ "difficulty": "residencia",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 37 años con anemia hemolítica, esquistocitos y plaquetas de 11.000/µL. El equipo de aféresis está listo. ¿Cuándo tomas la muestra para <span class='hy'>actividad de ADAMTS13</span>?",
+ "options": [
+  "Antes del recambio plasmático",
+  "Al terminar el primer recambio",
+  "A las 72 horas del recambio",
+  "Cuando suban las plaquetas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La muestra se toma antes del recambio, porque el plasma del donante aporta ADAMTS13 y puede elevar el resultado.",
+ "pearl": "El resultado puede tardar más de 72 horas: el tratamiento no espera.",
+ "trap": "Retrasar el recambio hasta tener el resultado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, ADAMTS13",
+   "texto": "because the levels may be falsely elevated by ADAMTS13 in the donor plasma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita un resultado falsamente alto.",
+  "No: el plasma del donante ya alteró la medición.",
+  "No: la sensibilidad baja con cada día de recambio.",
+  "No: la enzima puede haberse recuperado."
+ ]
+},
+{
+ "id": "mi-c947",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: remisión con enzima baja",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 42 años con PTT inmune en remisión hace 14 meses. Está asintomática, con <span class='hy'>plaquetas de 230.000/µL y ADAMTS13 de 7%</span>. ¿Qué haces?",
+ "options": [
+  "Repetir el examen en 1 año",
+  "Recambio plasmático preventivo",
+  "Caplacizumab por 30 días",
+  "Rituximab preventivo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una caída de ADAMTS13 por debajo de 20% en remisión es una recaída de la enzima. El rituximab preventivo reduce la recaída clínica.",
+ "pearl": "Tras la remisión, los expertos proponen medir la enzima cada mes en el primer año y luego cada 3 a 6 meses.",
+ "trap": "Esperar a que bajen las plaquetas para actuar.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Prevención de la recaída",
+   "texto": "administration of rituximab when ADAMTS13 activity is less than 20% reduces risk of relapse"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de recaída clínica es alto.",
+  "No: se usa cuando hay microangiopatía activa.",
+  "No: no actúa sobre el autoanticuerpo.",
+  "Correcta: suprime el autoanticuerpo antes de la recaída."
+ ]
+},
+{
+ "id": "mi-c948",
+ "tipo": "datos",
+ "topic": "Hematología · PTT inmune: papel del caplacizumab",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Un paciente con PTT inmune recibe recambio plasmático, corticoide y rituximab. Se propone <span class='hy'>agregar caplacizumab</span>. ¿Qué efecto esperas?",
+ "options": [
+  "Eliminación del anticuerpo contra ADAMTS13",
+  "Menor riesgo de sangrado",
+  "Menos recaídas a largo plazo",
+  "Recuperación más rápida de las plaquetas"
+ ],
+ "correct": 3,
+ "whyCorrect": "El caplacizumab bloquea la unión de las plaquetas al factor von Willebrand. Acorta la recuperación plaquetaria y reduce la recurrencia mientras se usa.",
+ "pearl": "Su principal efecto adverso es el sangrado.",
+ "trap": "Suspender la inmunosupresión porque las plaquetas ya subieron: el autoanticuerpo sigue presente.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Caplacizumab",
+   "texto": "reduces the time to normalization of platelet count and decreases the risk of early recurrence"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso lo busca la inmunosupresión.",
+  "No: lo aumenta.",
+  "No: no reduce la recaída después de suspenderlo.",
+  "Correcta: actúa sobre la adhesión plaquetaria."
+ ]
+},
+{
+ "id": "mi-c949",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: embarazo",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Gestante de 19 semanas con PTT inmune confirmada: plaquetas de 9.000/µL y <span class='hy'>ADAMTS13 menor de 5%</span>. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Recambio plasmático y corticoide",
+  "Terminar el embarazo y observar la evolución",
+  "Caplacizumab y corticoide",
+  "Rituximab como único fármaco"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el embarazo se trata con recambio plasmático y corticoide, con respuesta similar a la de las no gestantes.",
+ "pearl": "El rituximab se reserva para casos refractarios, tras valorar riesgo y beneficio.",
+ "trap": "Confundirla con HELLP: aparece temprano y con ADAMTS13 muy baja.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Embarazo",
+   "texto": "includes corticosteroids and therapeu- tic plasma exchange"
+  },
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Embarazo, fármacos por evitar",
+   "texto": "recommended during pregnancy due to potential risks of maternal and fetal hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el tratamiento de primera línea en la gestación.",
+  "No: el parto no corrige el déficit inmune de ADAMTS13.",
+  "No: el caplacizumab no se recomienda por riesgo de hemorragia.",
+  "No: se reserva para casos refractarios."
+ ]
+},
+{
+ "id": "mi-c950",
+ "tipo": "diagnostico",
+ "topic": "Hematología · PTT inmune: remisión sin anticuerpo",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 24 años que tuvo un episodio de microangiopatía trombótica. Seis meses después está bien, pero <span class='hy'>ADAMTS13 sigue menor de 10% y no se detecta anticuerpo</span>. ¿Qué sospechas?",
+ "options": [
+  "PTT inmune curada",
+  "Síndrome hemolítico urémico atípico",
+  "PTT congénita",
+  "Trombocitopenia inmune"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una actividad persistentemente menor de 10% en remisión, sin anticuerpo, sugiere un déficit congénito. Se confirma con secuenciación del gen.",
+ "pearl": "Se trata con plasma de donante o ADAMTS13 recombinante, no con inmunosupresión.",
+ "trap": "Asumir que toda PTT del adulto es inmune.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, PTT congénita",
+   "texto": "ital rather than immune-mediated deficiency of ADAMTS13 may be"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enzima debería haberse recuperado.",
+  "No: no cursa con ADAMTS13 menor de 10%.",
+  "Correcta: el déficit persiste sin autoanticuerpo.",
+  "No: no causa déficit de ADAMTS13."
+ ]
+},
+{
+ "id": "mi-c951",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: enfermedad inflamatoria intestinal",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 34 años con psoriasis grave y <span class='hy'>enfermedad de Crohn activa</span>. ¿Qué biológico conviene evitar?",
+ "options": [
+  "Ustekinumab",
+  "Risankizumab",
+  "Adalimumab",
+  "Secukinumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los inhibidores de IL-17, como secukinumab, pueden empeorar la enfermedad inflamatoria intestinal.",
+ "pearl": "Los inhibidores de IL-12/23 e IL-23 y los anti-TNF, salvo etanercept, son opciones útiles en ambas enfermedades.",
+ "trap": "Elegir el biológico solo por la respuesta de la piel.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Inhibidores de IL-17",
+   "texto": "inhibitors can exacerbate IBD in selected patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: también trata la enfermedad inflamatoria intestinal.",
+  "No: es buena opción cuando coexisten ambas.",
+  "No: también trata la enfermedad de Crohn.",
+  "Correcta: puede exacerbar la enfermedad de Crohn."
+ ]
+},
+{
+ "id": "mi-c952",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: antes del anti-TNF",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 45 años con psoriasis extensa que va a iniciar <span class='hy'>adalimumab</span>. No tiene síntomas respiratorios. ¿Qué evaluación es indispensable?",
+ "options": [
+  "Tuberculosis, hepatitis B y C, VIH",
+  "Densitometría ósea, calcio y vitamina D",
+  "Electromiografía y ecocardiograma",
+  "Mamografía y colonoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de un anti-TNF se busca tuberculosis latente, hepatitis B y C, y VIH, por el riesgo de reactivación.",
+ "pearl": "Se evita en enfermedad desmielinizante o insuficiencia cardíaca, que pueden empeorar.",
+ "trap": "Iniciar el biológico porque la paciente no tiene tos.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Inhibidores de TNF",
+   "texto": "hepatitis B/C, HIV and tuberculosis screening"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta infecciones que se pueden reactivar.",
+  "No: no previene los riesgos del fármaco.",
+  "No: solo se piden si la historia lo sugiere.",
+  "No: siguen el esquema de tamizaje habitual."
+ ]
+},
+{
+ "id": "mi-c953",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: biológico en el embarazo",
+ "difficulty": "avanzada",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 30 años con psoriasis grave que planea embarazarse. Necesita un biológico con <span class='hy'>mínimo paso por la placenta</span>. ¿Cuál eliges?",
+ "options": [
+  "Infliximab intravenoso",
+  "Certolizumab",
+  "Secukinumab",
+  "Guselkumab"
+ ],
+ "correct": 1,
+ "whyCorrect": "El certolizumab pegol tiene un paso transplacentario mínimo y datos prospectivos sin aumento de malformaciones.",
+ "pearl": "La acitretina y el metotrexato están contraindicados.",
+ "trap": "Considerar equivalentes a todos los anti-TNF durante la gestación.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Concepción, embarazo y lactancia",
+   "texto": "certolizumab pegol is considered safe for use during pregnancy and lactation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un anticuerpo completo que atraviesa la placenta.",
+  "Correcta: carece de la porción Fc y casi no atraviesa la placenta.",
+  "No: su seguridad en el embarazo no está establecida.",
+  "No: su seguridad en el embarazo no está establecida."
+ ]
+},
+{
+ "id": "mi-c954",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: acitretina en mujer fértil",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 26 años con psoriasis hiperqueratósica. Quiere <span class='hy'>embarazarse en 1 año</span> y le proponen acitretina por 4 meses. ¿Qué recomiendas?",
+ "options": [
+  "Usarla con anticoncepción durante el tratamiento",
+  "Usarla y esperar un mes para concebir",
+  "Usarla en dosis baja con ácido fólico",
+  "Evitarla y elegir otra alternativa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La acitretina es teratogénica y puede permanecer en el tejido adiposo hasta 3 años, por lo que está contraindicada si hay posibilidad de embarazo.",
+ "pearl": "La fototerapia UVB de banda estrecha es una alternativa.",
+ "trap": "Confiar en una espera corta, como se hace con la isotretinoína.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Acitretina",
+   "texto": "contraindicated in individuals of childbearing potential"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el fármaco persiste mucho después de suspenderlo.",
+  "No: puede quedar en el tejido adiposo hasta 3 años.",
+  "No: bajar la dosis no elimina la teratogenia.",
+  "Correcta: el riesgo teratogénico dura más que su plazo."
+ ]
+},
+{
+ "id": "mi-c955",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: búsqueda de artritis",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 41 años con psoriasis en cuero cabelludo y hoyuelos ungueales. Consulta por <span class='hy'>hinchazón difusa de un dedo del pie</span> y dolor en el talón. Ácido úrico y factor reumatoide normales. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Gota",
+  "Artritis reumatoide seronegativa",
+  "Artritis psoriásica",
+  "Artrosis interfalángica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dactilitis y la entesitis en una persona con psoriasis ungueal o del cuero cabelludo orientan a artritis psoriásica.",
+ "pearl": "Afecta a cerca de 30% de las personas con psoriasis: hay que preguntar en cada control.",
+ "trap": "Esperar que el factor reumatoide sea positivo.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Artritis psoriásica",
+   "texto": "may often present with dacty- litis (swelling of entire digits)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la entesitis ni el curso.",
+  "No: no suele causar dactilitis ni entesitis.",
+  "Correcta: combina dactilitis, entesitis y uñas afectadas.",
+  "No: no causa hinchazón de todo el dedo."
+ ]
+},
+{
+ "id": "mi-c956",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: eritrodermia inestable",
+ "difficulty": "avanzada",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 55 años con psoriasis y eritema descamativo en más de 90% de la piel, con escalofrío. Ya se hospitalizó. <span class='hy'>Función renal y presión arterial normales</span>. ¿Qué fármaco actúa más rápido?",
+ "options": [
+  "Ciclosporina",
+  "Prednisona",
+  "Acitretina",
+  "Metotrexato oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la eritrodermia aguda e inestable se recomienda ciclosporina o infliximab por su efecto rápido.",
+ "pearl": "La ciclosporina exige vigilar presión arterial y creatinina, y no superar 2 años.",
+ "trap": "Dar corticoide sistémico: puede causar rebote al suspenderlo.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Psoriasis eritrodérmica",
+   "texto": "treatment with ciclosporin or infliximab is recommended, particularly in the setting of acute, unstable disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene efecto rápido y no hay contraindicación.",
+  "No: puede provocar rebote grave.",
+  "No: su efecto es lento.",
+  "No: su efecto tarda semanas."
+ ]
 }
 ],
   "fichas": [
