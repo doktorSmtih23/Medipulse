@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jcm_co24", t:"Carbon Monoxide Poisoning: From Occupational Health to Emergency Medicine (Savioli G et al.)", r:"Journal of Clinical Medicine 2024;13:2466 · doi:10.3390/jcm13092466", y:2024, k:"article"},
   {id:"bsr_sjogren25", t:"British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease (Price EJ et al.)", r:"Rheumatology 2025;64:409-439 · doi:10.1093/rheumatology/keae152", y:2025, k:"guideline"},
   {id:"extrip_eg23", t:"Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup (Ghannoum M et al.)", r:"Critical Care 2023;27:56 · doi:10.1186/s13054-022-04227-2", y:2023, k:"guideline"},
   {id:"jama_obesped26", t:"Obesity in Children Aged 2 to 12 Years: A Review (Fox CK, Armstrong SC, Kelly AS)", r:"JAMA, publicado en línea el 21 de octubre de 2026 · doi:10.1001/jama.2026.18806", y:2026, k:"article"},
