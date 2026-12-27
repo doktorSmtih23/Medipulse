@@ -51,7 +51,8 @@ const SUBESPECIALIDADES = {
   "Oncología": ["Oncología"],
   "Toxicología": ["Toxicología"],
   "Geriatría": ["Geriatría"],
-  "Oftalmología": ["Oftalmología"]
+  "Oftalmología": ["Oftalmología"],
+  "Bioética y medicina legal": ["Bioética"]
 };
 const SUB_POR_AREA = Object.fromEntries(Object.entries(SUBESPECIALIDADES).flatMap(([s, areas]) => areas.map(a => [a, s])));
 // La subespecialidad de un caso de Medicina Interna («Otros» si su tema no dice el área); "" en lo demás.

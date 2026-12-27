@@ -16229,6 +16229,204 @@ MP_CONTENIDO.agregar({
   "No: no se recomienda como rutina.",
   "No: no aporta beneficio."
  ]
+},
+{
+ "id": "ped-c500",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Taquipnea transitoria: mecanismo y evolución",
+ "difficulty": "basica",
+ "src": "fped_ttn26",
+ "vignette": "Recién nacido a término con dificultad respiratoria desde poco después del nacimiento, que <span class='hy'>mejora y desaparece antes de las 48 horas</span> con soporte leve. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Síndrome de aspiración de meconio",
+  "Enfermedad de membrana hialina",
+  "Taquipnea transitoria del recién nacido",
+  "Neumonía neonatal de inicio temprano"
+ ],
+ "correct": 2,
+ "whyCorrect": "La taquipnea transitoria se debe a un retraso en la eliminación del líquido pulmonar fetal y es autolimitada: suele resolver en 24 a 48 horas.",
+ "pearl": "Autolimitada en 24–48 h: taquipnea transitoria.",
+ "trap": "Etiquetar toda dificultad respiratoria como infección.",
+ "cita": [
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: mecanismo",
+   "texto": "a self-limiting respiratory condition caused by delayed clearance of fetal lung fluid"
+  },
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: evolución",
+   "texto": "symptoms are generally transient and typically resolve within 24–48 h"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: requiere antecedente de líquido meconiado.",
+  "No: es propia del prematuro y no cede tan rápido.",
+  "Correcta: curso breve y autolimitado.",
+  "No: no suele resolver sin antibiótico."
+ ]
+},
+{
+ "id": "ped-c501",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Taquipnea transitoria: signo ecográfico",
+ "difficulty": "residencia",
+ "src": "fped_ttn26",
+ "vignette": "Neonato con taquipnea. La ecografía pulmonar muestra una <span class='hy'>transición nítida entre campos superiores e inferiores</span>, con ecogenicidad distinta. ¿Cómo se llama el signo?",
+ "options": [
+  "Signo de la estratosfera",
+  "Signo del punto pulmonar",
+  "Broncograma aéreo dinámico",
+  "Doble punto pulmonar"
+ ],
+ "correct": 3,
+ "whyCorrect": "El doble punto pulmonar es una transición ecográfica con punto de demarcación entre los campos superiores e inferiores, descrito en la taquipnea transitoria.",
+ "pearl": "Doble punto pulmonar: orienta a taquipnea transitoria.",
+ "trap": "Confundirlo con el punto pulmonar del neumotórax.",
+ "cita": [
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: signo",
+   "texto": "the double lung point (DLP), characterized by a transition in echoes between the upper and lower lung fields with a distinct demarcation point"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un signo de neumotórax en modo M.",
+  "No: es propio del neumotórax.",
+  "No: se ve en consolidaciones.",
+  "Correcta: define ese hallazgo."
+ ]
+},
+{
+ "id": "ped-c502",
+ "tipo": "datos",
+ "topic": "Neonatología · Taquipnea transitoria: especificidad del signo",
+ "difficulty": "dificil",
+ "src": "fped_ttn26",
+ "vignette": "Un residente afirma que ver un <span class='hy'>doble punto pulmonar</span> confirma por sí solo la taquipnea transitoria. ¿Qué respondes?",
+ "options": [
+  "Es patognomónico y no requiere correlación",
+  "No es específico: puede verse en otras causas",
+  "Solo aparece en prematuros con membrana hialina",
+  "Descarta cualquier enfermedad parenquimatosa"
+ ],
+ "correct": 1,
+ "whyCorrect": "El doble punto pulmonar no es específico: también puede aparecer en neumotórax, dificultad respiratoria del prematuro y aspiración de meconio.",
+ "pearl": "Doble punto: sugestivo, no patognomónico.",
+ "trap": "Diagnosticar por un solo signo ecográfico.",
+ "cita": [
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: no específico",
+   "texto": "DLP is not a specific LUS manifestation of TTN, as it may also occur in neonatal pneumothorax, NRDS, and MAS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es patognomónico.",
+  "Correcta: exige correlación clínica.",
+  "No: se ve también en otros contextos.",
+  "No: no descarta otras causas."
+ ]
+},
+{
+ "id": "ped-c503",
+ "tipo": "conducta",
+ "topic": "Neonatología · Taquipnea transitoria: papel de la ecografía",
+ "difficulty": "residencia",
+ "src": "fped_ttn26",
+ "vignette": "Recién nacido con dificultad respiratoria; la ecografía pulmonar sugiere taquipnea transitoria pero el cuadro <span class='hy'>no evoluciona como se esperaba</span>. ¿Qué haces?",
+ "options": [
+  "Dar alta porque la ecografía es suficiente",
+  "Mantener el diagnóstico solo con la ecografía",
+  "Integrar clínica, radiografía y laboratorio",
+  "Repetir la misma ecografía y no pedir más"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los hallazgos ecográficos pueden solaparse entre enfermedades; se deben integrar otras imágenes y laboratorio, y la ecografía aún no reemplaza a la radiografía.",
+ "pearl": "La ecografía complementa, no reemplaza, a la radiografía.",
+ "trap": "Cerrar el diagnóstico con una sola prueba.",
+ "cita": [
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: solapamiento",
+   "texto": "ultrasound findings may overlap across different diseases, necessitating the integration of other imaging modalities and laboratory tests"
+  },
+  {
+   "donde": "Niu Y, et al. Front Pediatr 2026: radiografía",
+   "texto": "it cannot yet replace CXR in routine clinical practice"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay signos de alarma por la evolución.",
+  "No: la mala evolución obliga a revisar.",
+  "Correcta: hay que reevaluar con más datos.",
+  "No: no resuelve la duda diagnóstica."
+ ]
+},
+{
+ "id": "ped-c504",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: menor con peligro inminente",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Niño de 5 años con sepsis grave. Los padres exigen <span class='hy'>llevárselo sin tratamiento</span>. ¿Qué haces?",
+ "options": [
+  "Esperar que un solo padre ratifique el retiro",
+  "Aceptar el alta porque tienen la patria potestad",
+  "Aceptar el alta si firman asumiendo el riesgo",
+  "Mantener la atención y activar la protección"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante peligro inminente para la vida se debe garantizar la actuación del personal médico; la patria potestad no permite vulnerar derechos del niño y el retiro puede constituir negligencia.",
+ "pearl": "La firma de los padres no autoriza exponer la vida del niño.",
+ "trap": "Tratar al menor como un adulto representado.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "exista peligro inminente para su vida"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "podría estar incurriendo en un acto de maltrato infantil por negligencia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el número de padres no cambia el riesgo.",
+  "No: la patria potestad tiene límites.",
+  "No: la firma no exime ni protege al niño.",
+  "Correcta: prevalecen los derechos del niño."
+ ]
+},
+{
+ "id": "ped-c505",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: adolescente que rechaza",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Paciente de <span class='hy'>15 años</span>, estable, rechaza continuar la hospitalización. ¿Cuál es la conducta apropiada?",
+ "options": [
+  "Aceptar su firma como si fuera un adulto",
+  "Valoración urgente por equipo interdisciplinario",
+  "Ignorar su opinión porque es menor de edad",
+  "Programar psiquiatría en consulta externa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Debe verificarse que no esté presionado, que entienda las repercusiones y que no tenga un problema de salud mental, con evaluación urgente por psiquiatría, psicología y trabajo social.",
+ "pearl": "Rechazo en adolescente: evaluación interdisciplinaria urgente.",
+ "trap": "Decidir solo por la edad, en un sentido o en otro.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "en estos casos siempre debe ser evaluado de forma urgente por un equipo multidisciplinario compuesto por psiquiatría, psicología y trabajo social"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su capacidad es apenas relativa.",
+  "Correcta: es lo que exige su situación.",
+  "No: su voz debe valorarse.",
+  "No: la evaluación es urgente, no diferida."
+ ]
 }
 ],
   "fichas": [
