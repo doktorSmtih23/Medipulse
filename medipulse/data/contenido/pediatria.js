@@ -14550,6 +14550,754 @@ MP_CONTENIDO.agregar({
   "No: deja fuera a los escolares menores.",
   "No: no es la población objetivo escolar."
  ]
+},
+{
+ "id": "ped-c447",
+ "tipo": "datos",
+ "topic": "Endocrinología · Pubertad precoz: límites de edad",
+ "difficulty": "basica",
+ "src": "es_cpp26",
+ "vignette": "Consultan por aparición de caracteres sexuales secundarios. Según la definición tradicional de pubertad precoz central, <span class='hy'>¿antes de qué edades</span> en niñas y niños se considera precoz?",
+ "options": [
+  "7 años en niñas y 8 en niños",
+  "8 años en niñas y 9 en niños",
+  "9 años en niñas y 10 en niños",
+  "10 años en niñas y 11 en niños"
+ ],
+ "correct": 1,
+ "whyCorrect": "La pubertad precoz central se define tradicionalmente como el desarrollo de caracteres sexuales secundarios antes de los 8 años en niñas y de los 9 en niños.",
+ "pearl": "Precoz: antes de 8 (niñas) y 9 (niños).",
+ "trap": "Usar el mismo corte para ambos sexos.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: definición",
+   "texto": "before age 8 years in girls and age 9 years in boys"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son cortes un año por debajo.",
+  "Correcta: es la definición tradicional.",
+  "No: son cortes un año por encima.",
+  "No: son edades de pubertad normal."
+ ]
+},
+{
+ "id": "ped-c448",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: telarquia entre los 7 y los 8 años",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Niña de <span class='hy'>7 años y 6 meses</span> con botón mamario (Tanner B2), sin síntomas neurológicos y con velocidad de crecimiento normal. ¿Cuál es la conducta?",
+ "options": [
+  "Iniciar tratamiento con agonista de GnRH mensual",
+  "Pedir prueba de estimulación con GnRH",
+  "Solicitar resonancia cerebral contrastada",
+  "Observar con examen físico cada 4 a 6 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Entre los 7 y los 8 años con telarquia B2 se sugiere espera vigilante antes de pedir laboratorio o imágenes.",
+ "pearl": "7 a 8 años con B2: vigilar.",
+ "trap": "Estudiar de inmediato toda telarquia antes de los 8 años.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 1",
+   "texto": "In girls who present with thelarche (Tanner B2) between ages 7.0 and 8.0 years, we suggest watchful waiting via periodic physical examinations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay diagnóstico que tratar.",
+  "No: es prematuro sin datos de progresión.",
+  "No: no hay indicación de neuroimagen.",
+  "Correcta: es lo sugerido en este grupo."
+ ]
+},
+{
+ "id": "ped-c449",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: cuándo no basta observar",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña de 7 años y 3 meses con telarquia; en el último año la <span class='hy'>velocidad de crecimiento fue de 9 cm</span>. ¿Qué haces?",
+ "options": [
+  "Iniciar agonista de GnRH sin estudios",
+  "Observar otros seis meses",
+  "Tranquilizar y dar de alta",
+  "Evaluar con LH basal y edad ósea"
+ ],
+ "correct": 3,
+ "whyCorrect": "La aceleración del crecimiento, con velocidad puberal mayor de 6 cm/año, justifica evaluación inmediata con laboratorio y edad ósea.",
+ "pearl": "Crecimiento acelerado: estudiar ya.",
+ "trap": "Aplicar la espera vigilante pese a la aceleración.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "documented growth acceleration (ie, increasing height percentiles, pubertal growth velocity \\>6 cm/year)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta confirmar el diagnóstico.",
+  "No: la observación no aplica con aceleración.",
+  "No: hay un signo de progresión.",
+  "Correcta: la aceleración obliga a estudiar."
+ ]
+},
+{
+ "id": "ped-c450",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: hallazgos neurológicos",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Escolar de sexo femenino, 92 meses de edad, desarrollo mamario incipiente. La madre cuenta <span class='hy'>cefaleas matutinas y que tropieza con objetos a los lados</span>. ¿Qué decides?",
+ "options": [
+  "Pedir solo edad ósea en forma ambulatoria",
+  "Observar con examen físico cada seis meses",
+  "Medir la talla y volver en un año",
+  "Remitir a endocrinología pediátrica sin demora"
+ ],
+ "correct": 3,
+ "whyCorrect": "La espera vigilante no aplica a niñas con hallazgos del sistema nervioso central; deben evaluarse con prontitud por endocrinología pediátrica.",
+ "pearl": "Cefalea o campo visual alterado: evaluación inmediata.",
+ "trap": "Aplicar la observación por tener 7 a 8 años.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "does not apply to girls with early thelarche who also exhibit CNS findings"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente ante estos síntomas.",
+  "No: la observación está excluida aquí.",
+  "No: retrasa el diagnóstico de una lesión.",
+  "Correcta: hay signos de alarma neurológica."
+ ]
+},
+{
+ "id": "ped-c451",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Pubertad precoz: primera prueba de laboratorio",
+ "difficulty": "residencia",
+ "src": "es_cpp26",
+ "vignette": "Niña de 6 años y medio con pubertad que progresa. ¿Cuál es la <span class='hy'>prueba inicial</span> para saber si es de origen central?",
+ "options": [
+  "Estradiol sérico aislado",
+  "Estimulación con GnRH de entrada",
+  "FSH basal aislada",
+  "LH basal con ensayo ultrasensible"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se sugiere empezar con LH basal ultrasensible; la prueba de estimulación queda para cuando la LH basal es baja y la sospecha persiste.",
+ "pearl": "Primero LH basal ultrasensible.",
+ "trap": "Hacer prueba de estimulación a todas de entrada.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 3",
+   "texto": "we suggest an initial evaluation with a basal luteinizing hor- mone concentration by ultrasensitive assay"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define el origen central.",
+  "No: se reserva para LH basal baja.",
+  "No: discrimina peor que la LH.",
+  "Correcta: es el primer paso sugerido."
+ ]
+},
+{
+ "id": "ped-c452",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: LH basal baja con clínica evidente",
+ "difficulty": "dificil",
+ "src": "es_cpp26",
+ "vignette": "Niña con pubertad precoz <span class='hy'>rápidamente progresiva</span> y LH basal ultrasensible baja. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la LH basal dentro de un año",
+  "Descartar el origen central y dar de alta",
+  "Resonancia de abdomen y pelvis",
+  "Prueba de estimulación con GnRH"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con LH basal baja y evidencia clínica, el paso siguiente suele ser la estimulación con GnRH, sobre todo si la sospecha es alta o se necesita diagnóstico rápido.",
+ "pearl": "LH basal baja no descarta: estimular.",
+ "trap": "Excluir pubertad central solo por una LH basal baja.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: notas técnicas",
+   "texto": "a GnRH/GnRH agonist stimulation test would generally be the next step in diagnostic evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: demora demasiado en un cuadro rápido.",
+  "No: la LH basal baja no lo descarta.",
+  "No: no es el paso que sigue.",
+  "Correcta: confirma o descarta el origen central."
+ ]
+},
+{
+ "id": "ped-c453",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: resonancia cerebral",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña de <span class='hy'>7 años</span> con pubertad precoz central confirmada, sin cefalea, convulsiones ni alteraciones visuales. ¿Qué haces respecto a la resonancia cerebral?",
+ "options": [
+  "Cambiarla por tomografía de cráneo",
+  "Pedirla por tener ya el diagnóstico",
+  "Pedirla solo si la LH supera 5 UI/L",
+  "No pedirla de forma rutinaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "En niñas de 6 a 8 años y niños de 8 a 9 años sin hallazgos neurológicos se sugiere no hacer resonancia de rutina.",
+ "pearl": "Niña de 6 a 8 años sin síntomas: sin resonancia rutinaria.",
+ "trap": "Aplicar la regla a menores de 6 años, que sí requieren imagen.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 4",
+   "texto": "In girls ages 6.0 to 8.0 years and boys ages 8.0 to 9.0 years with central precocious puberty and without central nervous system findings, we suggest that brain MRI should not be rou- tinely performed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la tomografía no la reemplaza.",
+  "No: no se justifica en este grupo.",
+  "No: el nivel de LH no es el criterio.",
+  "Correcta: es lo sugerido en esta edad."
+ ]
+},
+{
+ "id": "ped-c454",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: presentación de acción prolongada",
+ "difficulty": "dificil",
+ "src": "es_cpp26",
+ "vignette": "Niño con pubertad precoz central que iniciará tratamiento y planea usar a largo plazo una <span class='hy'>formulación trimestral o semestral</span> de agonista de GnRH. ¿Cómo comienzas?",
+ "options": [
+  "Con hormona de crecimiento y luego agonista",
+  "Con seis meses de formulación mensual primero",
+  "Con antagonista oral y luego el agonista",
+  "Directamente con la formulación prolongada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si se usará a largo plazo una preparación de acción prolongada, se sugiere iniciarla directamente sin fase mensual previa.",
+ "pearl": "Si será prolongada, empezar prolongada.",
+ "trap": "Exigir una fase mensual antes de la prolongada.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 7",
+   "texto": "we suggest initiating therapy with the long-acting gonadotropin-releasing hormone agonist preparation rather than initiating therapy with a monthly"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la hormona de crecimiento no se añade.",
+  "No: la fase mensual previa no es necesaria.",
+  "No: no forma parte del esquema.",
+  "Correcta: es lo sugerido."
+ ]
+},
+{
+ "id": "ped-c455",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pubertad precoz: cómo monitorizar el tratamiento",
+ "difficulty": "avanzada",
+ "src": "es_cpp26",
+ "vignette": "Niña en tratamiento con agonista de GnRH, con <span class='hy'>regresión de la mama y velocidad de crecimiento prepuberal</span>. ¿Cómo vigilas la supresión?",
+ "options": [
+  "Resonancia hipofisaria anual",
+  "LH y estradiol antes de cada dosis",
+  "Prueba de estimulación cada seis meses",
+  "Seguimiento clínico y edad ósea anual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin datos de falla terapéutica no se recomienda la medición bioquímica rutinaria; basta el control clínico con edad ósea anual.",
+ "pearl": "Si va bien clínicamente, no hace falta LH de control.",
+ "trap": "Pedir hormonas de rutina sin sospecha de falla.",
+ "cita": [
+  {
+   "donde": "Endocrine Society, pubertad precoz central 2026: recomendación 8",
+   "texto": "we suggest against routine biochemical testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve para medir la supresión.",
+  "No: el control bioquímico rutinario no se sugiere.",
+  "No: no está indicada sin falla.",
+  "Correcta: basta la evaluación clínica."
+ ]
+},
+{
+ "id": "ped-c456",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: primeros signos",
+ "difficulty": "basica",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro en la unidad neonatal, ya recibiendo leche por sonda, que empieza con <span class='hy'>residuos de leche sin digerir y abdomen distendido</span>. ¿Qué complicación debes descartar primero?",
+ "options": [
+  "Enfermedad de Hirschsprung",
+  "Reflujo gastroesofágico",
+  "Estenosis hipertrófica del píloro",
+  "Enterocolitis necrotizante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La intolerancia a la vía oral con distensión abdominal suele ser la primera manifestación de la enterocolitis necrotizante, aunque es inespecífica.",
+ "pearl": "Intolerancia + distensión en prematuro: pensar en enterocolitis.",
+ "trap": "Atribuir los residuos a reflujo sin examinar el abdomen.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: clínica",
+   "texto": "The first signs of NEC are often feeding intolerance (spitting up non-digested formula or breastmilk) and abdominal distention"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele debutar con retraso del meconio.",
+  "No: no explica la distensión abdominal.",
+  "No: no es la causa típica en el prematuro.",
+  "Correcta: es la urgencia a descartar."
+ ]
+},
+{
+ "id": "ped-c457",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: imagen diagnóstica",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro de 29 semanas con distensión y deposición con sangre. ¿Qué estudio se considera el <span class='hy'>patrón de referencia</span> para confirmar la sospecha?",
+ "options": [
+  "Tránsito intestinal con bario",
+  "Ecografía abdominal",
+  "Tomografía abdominal contrastada",
+  "Radiografía de abdomen"
+ ],
+ "correct": 3,
+ "whyCorrect": "La radiografía de abdomen es el patrón de referencia: puede mostrar neumatosis, gas portal, aire libre y asas fijas o dilatadas. La ecografía es un complemento.",
+ "pearl": "Primero la radiografía; la ecografía complementa.",
+ "trap": "Reemplazar la radiografía por la ecografía.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: imágenes",
+   "texto": "The gold standard for diagnosis of NEC is abdominal radiography, which might reveal pneumatosis intestinalis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el contraste está fuera de lugar aquí.",
+  "No: es un complemento útil, de baja especificidad.",
+  "No: no se usa en el prematuro inestable.",
+  "Correcta: es el patrón de referencia."
+ ]
+},
+{
+ "id": "ped-c458",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Enterocolitis necrotizante: perforación intestinal espontánea",
+ "difficulty": "avanzada",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro extremo con distensión súbita; la radiografía muestra <span class='hy'>aire libre sin neumatosis intestinal</span>. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Íleo meconial complicado",
+  "Enterocolitis necrotizante avanzada",
+  "Vólvulo de intestino medio",
+  "Perforación intestinal espontánea"
+ ],
+ "correct": 3,
+ "whyCorrect": "La perforación intestinal espontánea se caracteriza por aire libre en ausencia de neumatosis, y su manejo difiere del de la enterocolitis.",
+ "pearl": "Aire libre sin neumatosis: perforación espontánea.",
+ "trap": "Llamar enterocolitis a todo neumoperitoneo del prematuro.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: diagnóstico diferencial",
+   "texto": "SIP is characterized by the presence of free air on abdominal X-ray, in the absence of pneumatosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se asocia a fibrosis quística y obstrucción.",
+  "No: suele acompañarse de neumatosis.",
+  "No: se presenta con vómito bilioso y obstrucción.",
+  "Correcta: es el patrón característico."
+ ]
+},
+{
+ "id": "ped-c459",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: manejo inicial confirmado",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "Recién nacido de 31 semanas con heces hemáticas; se informa gas dentro de la pared del colon. Hemodinámicamente estable. ¿Qué órdenes escribes primero?",
+ "options": [
+  "Colocar drenaje peritoneal preventivo",
+  "Llevar a laparotomía de inmediato",
+  "Continuar trofismo con leche humana",
+  "Suspender vía oral e iniciar antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La enterocolitis confirmada se trata inicialmente con reposo intestinal, suspensión de la alimentación y antibióticos de amplio espectro.",
+ "pearl": "Sin perforación: nada por vía oral y antibiótico.",
+ "trap": "Operar por la sola presencia de neumatosis.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: manejo",
+   "texto": "All infants with confirmed NEC are managed initially with bowel rest and cessation of enteral feeds (nil per os, NPO)"
+  },
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: manejo",
+   "texto": "broad-spectrum antibiotics are initiated to combat bacterial infection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el drenaje se reserva para perforación.",
+  "No: no hay indicación quirúrgica.",
+  "No: la alimentación debe suspenderse.",
+  "Correcta: es el manejo médico inicial."
+ ]
+},
+{
+ "id": "ped-c460",
+ "tipo": "datos",
+ "topic": "Neonatología · Enterocolitis necrotizante: indicación quirúrgica absoluta",
+ "difficulty": "residencia",
+ "src": "nrdp_nec26",
+ "vignette": "En la enterocolitis necrotizante, ¿cuál es la <span class='hy'>única indicación absoluta</span> de cirugía?",
+ "options": [
+  "Trombocitopenia progresiva",
+  "Gas en la vena porta",
+  "Asa intestinal fija",
+  "Perforación intestinal"
+ ],
+ "correct": 3,
+ "whyCorrect": "La perforación es la única indicación absoluta; el deterioro pese al manejo médico y otros hallazgos son indicaciones adicionales que se valoran en conjunto.",
+ "pearl": "Indicación absoluta: perforación.",
+ "trap": "Tomar el gas portal o el asa fija como indicación absoluta.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: cirugía",
+   "texto": "Intestinal perforation is the only absolute indication for surgery in NEC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: orienta, pero no es absoluta.",
+  "No: se valora junto con otros datos.",
+  "No: aislada no obliga a operar.",
+  "Correcta: es la única absoluta."
+ ]
+},
+{
+ "id": "ped-c461",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: asa fija como hallazgo único",
+ "difficulty": "avanzada",
+ "src": "ernica_nec25",
+ "vignette": "Neonato pretérmino en tratamiento médico, estable, cuya radiografía de control muestra <span class='hy'>un asa fija</span> sin otro cambio clínico ni aire libre. ¿Qué haces?",
+ "options": [
+  "Reiniciar la alimentación enteral plena",
+  "Operar de urgencia por necrosis segura de esa asa",
+  "Suspender las radiografías de control",
+  "Interpretarlo junto con la evolución, sin operar solo por eso"
+ ],
+ "correct": 3,
+ "whyCorrect": "La guía europea sugiere no tomar el asa fija aislada como indicación quirúrgica, sino valorarla con otros factores.",
+ "pearl": "Un asa fija sola no lleva al quirófano.",
+ "trap": "Operar por un único signo radiológico.",
+ "cita": [
+  {
+   "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 1",
+   "texto": "The panel suggests not to interpret the presence of a fixed bowel loop as single parameter as an indication for surgery"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún está en tratamiento activo.",
+  "No: un signo aislado no prueba necrosis.",
+  "No: el control seriado sigue siendo necesario.",
+  "Correcta: se integra con la clínica."
+ ]
+},
+{
+ "id": "ped-c462",
+ "tipo": "datos",
+ "topic": "Neonatología · Enterocolitis necrotizante: frecuencia de los controles",
+ "difficulty": "dificil",
+ "src": "nrdp_nec26",
+ "vignette": "Prematuro con enterocolitis confirmada en manejo médico. ¿Cada cuánto puede ser útil <span class='hy'>repetir la radiografía</span> para detectar a tiempo una perforación?",
+ "options": [
+  "Una vez por semana",
+  "Cada 24 a 48 horas",
+  "Cada 72 horas",
+  "Cada 8 a 12 horas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Confirmada la enfermedad, repetir la radiografía cada 8 a 12 horas ayuda a seguir la evolución y a detectar neumoperitoneo o asa fija.",
+ "pearl": "Radiografía seriada cada 8 a 12 horas.",
+ "trap": "Esperar al deterioro clínico para repetir la imagen.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: seguimiento",
+   "texto": "repetitive abdominal radiological examination every 8–12h"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve en la fase aguda.",
+  "No: deja pasar demasiado tiempo.",
+  "No: deja pasar demasiado tiempo.",
+  "Correcta: es el intervalo descrito."
+ ]
+},
+{
+ "id": "ped-c463",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: alimentación después de operar",
+ "difficulty": "dificil",
+ "src": "ernica_nec25",
+ "vignette": "Prematuro operado por enterocolitis, con estoma, <span class='hy'>sin signos de enfermedad activa ni de obstrucción</span>. ¿Cuándo reinicias la alimentación enteral?",
+ "options": [
+  "Solo después de cerrar el estoma",
+  "A partir de la tercera semana posoperatoria",
+  "Dentro de los 7 días siguientes a la cirugía",
+  "Cuando alcance las 40 semanas corregidas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin enfermedad activa ni obstrucción se sugiere iniciar la alimentación enteral en los primeros 7 días tras la cirugía, con o sin estoma.",
+ "pearl": "Alimentar temprano: antes del día 8.",
+ "trap": "Esperar al cierre del estoma para alimentar.",
+ "cita": [
+  {
+   "donde": "ERNICA, cirugía de la enterocolitis necrotizante 2025: recomendación 5",
+   "texto": "The panel suggests to start enteral feeding within 7 days after surgery for NEC"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el estoma no impide alimentar.",
+  "No: retrasa sin beneficio demostrado.",
+  "Correcta: es lo sugerido.",
+  "No: la edad corregida no es el criterio."
+ ]
+},
+{
+ "id": "ped-c464",
+ "tipo": "conducta",
+ "topic": "Neonatología · Enterocolitis necrotizante: prevención con la alimentación",
+ "difficulty": "basica",
+ "src": "nrdp_nec26",
+ "vignette": "Nace un prematuro de muy bajo peso y la leche de su madre es insuficiente. Para <span class='hy'>reducir el riesgo de enterocolitis</span>, ¿con qué complementas?",
+ "options": [
+  "Dextrosa oral hasta que la madre produzca",
+  "Fórmula para lactante a término",
+  "Fórmula de soya",
+  "Leche humana pasteurizada de donante"
+ ],
+ "correct": 3,
+ "whyCorrect": "La leche de banco y el uso prudente de antibióticos han reducido la incidencia de enterocolitis; si falta leche propia, las opciones son la de donante o la fórmula para prematuros.",
+ "pearl": "Sin leche propia suficiente: leche de banco.",
+ "trap": "Usar cualquier fórmula sin considerar el riesgo.",
+ "cita": [
+  {
+   "donde": "Hackam DJ, et al. Nat Rev Dis Primers 2026: prevención",
+   "texto": "administration of donor breast milk and avoiding excessive use of antibiotics"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no aporta la nutrición necesaria.",
+  "No: no está diseñada para prematuros.",
+  "No: no protege contra la enterocolitis.",
+  "Correcta: es la estrategia preventiva."
+ ]
+},
+{
+ "id": "ped-c465",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: a quién tamizar",
+ "difficulty": "basica",
+ "src": "jcm_hipog26",
+ "vignette": "En sala de partos nace un niño sano y sin síntomas. ¿En cuál de estas situaciones está indicado el <span class='hy'>control programado de glucemia</span>?",
+ "options": [
+  "Nacido por parto vaginal sin complicaciones",
+  "A término, peso adecuado, madre sana",
+  "Hijo de madre con diabetes gestacional",
+  "Ictericia leve al tercer día de vida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías coinciden en tamizar de forma dirigida a los neonatos de riesgo: pretérminos, pequeños para la edad gestacional, hijos de madre diabética y enfermos.",
+ "pearl": "Tamizaje dirigido: prematuro, pequeño, hijo de diabética, enfermo.",
+ "trap": "Medir glucemia a todo recién nacido sano.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: grupos de riesgo",
+   "texto": "preterm infants, small-for-gestational-age (SGA) neonates, infants of diabetic mothers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la vía del parto no lo indica por sí sola.",
+  "No: no tiene factores de riesgo.",
+  "Correcta: es un grupo de riesgo.",
+  "No: la ictericia no es indicación."
+ ]
+},
+{
+ "id": "ped-c466",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: asintomático con factor de riesgo",
+ "difficulty": "residencia",
+ "src": "jcm_hipog26",
+ "vignette": "Hijo de madre diabética, 2 horas de vida, <span class='hy'>asintomático</span> y con succión adecuada, con glucemia levemente baja. ¿Cuál es la primera medida?",
+ "options": [
+  "Hidrocortisona intravenosa",
+  "Bolo intravenoso de dextrosa al 50 %",
+  "Glucagón intramuscular",
+  "Gel oral de dextrosa al 40 % y alimentar"
+ ],
+ "correct": 3,
+ "whyCorrect": "En neonatos asintomáticos o con síntomas leves seleccionados, el gel de dextrosa al 40 % es de primera línea, junto con la alimentación, y puede evitar la vía intravenosa.",
+ "pearl": "Asintomático: gel y leche, no vena.",
+ "trap": "Canalizar de entrada a un neonato que succiona bien.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
+   "texto": "40% oral dextrose gel as first-line therapy for selected asymptomatic or mildly symptomatic neonates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es tratamiento inicial.",
+  "No: la solución hipertónica está contraindicada así.",
+  "No: se usa si no hay acceso venoso en casos graves.",
+  "Correcta: es la primera línea."
+ ]
+},
+{
+ "id": "ped-c467",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: neonato sintomático",
+ "difficulty": "residencia",
+ "src": "jcm_hipog26",
+ "vignette": "Recién nacido pretérmino con <span class='hy'>temblor, hipotonía y una convulsión</span>; el glucómetro marca un valor muy bajo. ¿Qué haces?",
+ "options": [
+  "Esperar la confirmación del laboratorio",
+  "Dar gel oral y repetir en una hora",
+  "Iniciar dextrosa intravenosa de inmediato",
+  "Ofrecer pecho y observar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipoglucemia sintomática se trata de inmediato; los casos graves o sintomáticos requieren glucosa intravenosa y monitorización continua.",
+ "pearl": "Con síntomas: vena, sin esperar.",
+ "trap": "Intentar primero la vía oral en un neonato que convulsiona.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
+   "texto": "Severe or symptomatic cases require IV glucose infusion and continuous monitoring"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la confirmación no debe retrasar el tratamiento.",
+  "No: la vía oral es insuficiente y riesgosa.",
+  "Correcta: es una urgencia.",
+  "No: retrasa la corrección de un cuadro grave."
+ ]
+},
+{
+ "id": "ped-c468",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: confirmar la lectura del glucómetro",
+ "difficulty": "dificil",
+ "src": "jcm_hipog26",
+ "vignette": "Neonato asintomático con una lectura baja en el glucómetro de cabecera. Antes de tomar decisiones diagnósticas, ¿qué corresponde sin retrasar el manejo?",
+ "options": [
+  "Pedir hemoglobina glucosilada",
+  "Repetir con el mismo glucómetro y confiar",
+  "Descartarla porque no hay síntomas",
+  "Confirmar con gasómetro o laboratorio"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los glucómetros son poco exactos en valores bajos; se recomienda confirmar con gasómetro o laboratorio cuando sea posible, sin demorar el tratamiento.",
+ "pearl": "Glucometría baja: confirmar, pero tratar a tiempo.",
+ "trap": "Tomar el glucómetro como valor definitivo o dejar de tratar esperando.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: medición",
+   "texto": "confirming low readings with laboratory testing or a blood gas analyzer when feasible"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve en el recién nacido.",
+  "No: el mismo equipo repite el mismo error.",
+  "No: puede haber hipoglucemia sin síntomas.",
+  "Correcta: es lo recomendado."
+ ]
+},
+{
+ "id": "ped-c469",
+ "tipo": "conducta",
+ "topic": "Neonatología · Hipoglucemia neonatal: hipoglucemia que persiste",
+ "difficulty": "avanzada",
+ "src": "jcm_hipog26",
+ "vignette": "Neonato de <span class='hy'>cuatro días</span> que sigue presentando hipoglucemias pese a alimentarse y recibir aportes. ¿Cuál es el paso indicado?",
+ "options": [
+  "Suspender las glucometrías por ser transitoria",
+  "Alta con fórmula y control en una semana",
+  "Muestra crítica y estudio endocrino-metabólico",
+  "Repetir gel oral sin más estudios"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipoglucemia que persiste más allá de 48 a 72 horas exige tomar la muestra crítica, apuntar a glucemias más altas e iniciar evaluación endocrina y metabólica.",
+ "pearl": "Más de 48 a 72 horas: buscar la causa.",
+ "trap": "Seguir tratándola como transitoria.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: hipoglucemia persistente",
+   "texto": "Persistent Hypoglycemia (>48–72 h): Obtain critical sample; target higher glucose levels; initiate endocrine–metabolic evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya no es transitoria.",
+  "No: hay riesgo de daño neurológico.",
+  "Correcta: obliga a estudiar la causa.",
+  "No: solo tapa el problema."
+ ]
+},
+{
+ "id": "ped-c470",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Hipoglucemia neonatal: causa a sospechar",
+ "difficulty": "avanzada",
+ "src": "jcm_hipog26",
+ "vignette": "Lactante de una semana con hipoglucemias recurrentes que exigen <span class='hy'>aportes altos de glucosa</span>, sin sepsis. ¿Qué causa debes buscar?",
+ "options": [
+  "Reflujo gastroesofágico",
+  "Diabetes neonatal",
+  "Ictericia por leche materna",
+  "Hiperinsulinismo congénito"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante hipoglucemia persistente, el retraso puede posponer el diagnóstico de hiperinsulinismo congénito o de errores innatos del metabolismo.",
+ "pearl": "Persistente y con altos aportes: hiperinsulinismo.",
+ "trap": "Atribuirlo a mala técnica de alimentación.",
+ "cita": [
+  {
+   "donde": "Rusu C, et al. J Clin Med 2026: etiología",
+   "texto": "conditions such as congenital hyperinsulinism or inborn errors of metabolism"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica los altos requerimientos.",
+  "No: cursa con hiperglucemia.",
+  "No: no produce hipoglucemia sostenida.",
+  "Correcta: es la causa a descartar."
+ ]
 }
 ],
   "fichas": [
