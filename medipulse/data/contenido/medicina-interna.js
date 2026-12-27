@@ -30695,6 +30695,2087 @@ MP_CONTENIDO.agregar({
   "No: ese plazo es el del inhibidor de bomba de protones.",
   "No: no se necesita para reiniciar la vía oral."
  ]
+},
+{
+ "id": "mi-c938",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Anemia ferropénica: ferritina con inflamación",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 52 años con artritis reumatoide activa. Hemoglobina 10,1 g/dL, <span class='hy'>ferritina 72 ng/mL, saturación de transferrina 11%</span> y PCR alta. ¿Cómo interpretas el perfil?",
+ "options": [
+  "Anemia causada solo por inflamación crónica",
+  "Deficiencia de hierro asociada a inflamación",
+  "Reservas de hierro normales",
+  "Sobrecarga de hierro incipiente"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con inflamación, una ferritina menor de 100 ng/mL o una saturación menor de 20% indican deficiencia de hierro que debe tratarse.",
+ "pearl": "La ferritina es un reactante de fase aguda y puede ser normal pese a la deficiencia.",
+ "trap": "Aplicar el punto de corte de una persona sana a quien tiene inflamación.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Diagnóstico",
+   "texto": "In patients with inflammation, a ferritin level of less than 100 ng/mL is diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la saturación y la ferritina apuntan además a falta de hierro.",
+  "Correcta: cumple el punto de corte para inflamación.",
+  "No: con inflamación, 72 ng/mL no son reservas adecuadas.",
+  "No: la saturación estaría alta."
+ ]
+},
+{
+ "id": "mi-c939",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: hombre sin síntomas digestivos",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 63 años con ferropenia confirmada, hemoglobina de 10,4 g/dL. <span class='hy'>No tiene síntomas digestivos ni sangrado visible</span>. Además de dar hierro, ¿qué estudio pides?",
+ "options": [
+  "Sangre oculta en heces",
+  "Tomografía de abdomen con contraste",
+  "Endoscopia alta y colonoscopia",
+  "Cápsula endoscópica"
+ ],
+ "correct": 2,
+ "whyCorrect": "En hombres y mujeres posmenopáusicas con anemia ferropénica se hace endoscopia bidireccional, porque hasta 9% tiene cáncer digestivo.",
+ "pearl": "También se buscan Helicobacter pylori y enfermedad celíaca con pruebas no invasivas.",
+ "trap": "Conformarse con sangre oculta negativa o con la mejoría tras el hierro.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Evaluación",
+   "texto": "In men and postmenopausal women, bidirectional endoscopy should be performed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: un resultado negativo no evita la endoscopia.",
+  "No: no es el estudio inicial de la mucosa.",
+  "Correcta: busca una lesión sangrante o maligna.",
+  "No: se usa si las endoscopias son normales y no hay respuesta."
+ ]
+},
+{
+ "id": "mi-c940",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: mujer joven con menorragia",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 28 años con anemia ferropénica y <span class='hy'>menstruaciones abundantes de 9 días</span>. No tiene síntomas digestivos ni antecedentes familiares. ¿Qué haces?",
+ "options": [
+  "Endoscopia alta y colonoscopia",
+  "Tratar el sangrado y dar hierro oral",
+  "Hierro intravenoso y control en un mes",
+  "Biopsia de médula ósea"
+ ],
+ "correct": 1,
+ "whyCorrect": "En una paciente joven con una causa probable es razonable tratar el sangrado, dar hierro y comprobar la respuesta.",
+ "pearl": "El riesgo de cáncer digestivo en premenopáusicas sin síntomas es menor de 1%.",
+ "trap": "Aplicar a una mujer joven con menorragia el estudio de una posmenopáusica.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Etiología",
+   "texto": "it is reasonable to treat the bleeding"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay una causa clara y el riesgo de cáncer es bajo.",
+  "Correcta: trata la causa y repone el hierro.",
+  "No: se reserva para intolerancia o falla del oral.",
+  "No: la ferritina basta para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c941",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: esquema de hierro oral",
+ "difficulty": "residencia",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 35 años con anemia ferropénica leve. Abandonó el sulfato ferroso <span class='hy'>tres veces al día</span> por náusea y estreñimiento. ¿Cómo lo reformulas?",
+ "options": [
+  "Una dosis en días alternos",
+  "La misma dosis con las comidas",
+  "Dos dosis al día con antiácido",
+  "Una dosis triple una vez por semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las dosis altas y frecuentes elevan la hepcidina y bloquean la absorción hasta por 48 horas. En días alternos se absorbe más y se tolera mejor.",
+ "pearl": "Debe separarse 1 hora de té, café y alimentos con calcio.",
+ "trap": "Aumentar la frecuencia para corregir más rápido la anemia.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Tratamiento",
+   "texto": "Every-other-day dosing of oral iron improves absorption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mejora la absorción y la tolerancia.",
+  "No: mantiene la dosis excesiva que no toleró.",
+  "No: el antiácido reduce la absorción.",
+  "No: concentra la dosis y los efectos adversos."
+ ]
+},
+{
+ "id": "mi-c942",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: control de la respuesta",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 44 años que toma bien el hierro oral. A las <span class='hy'>4 semanas la hemoglobina subió de 8,9 a 9,3 g/dL</span>. No hay sangrado activo. ¿Qué haces?",
+ "options": [
+  "Esperar 3 meses antes de decidir",
+  "Duplicar la dosis oral diaria",
+  "Cambiar a hierro intravenoso",
+  "Transfundir una unidad de glóbulos rojos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una respuesta adecuada es un aumento de 1 a 2 g/dL en 2 a 4 semanas. Si es menor de 1 g/dL con buena adherencia, se pasa a hierro intravenoso.",
+ "pearl": "Busca malabsorción: enfermedad celíaca, Helicobacter pylori o cirugía bariátrica.",
+ "trap": "Prolongar el hierro oral pese a la falta de respuesta.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Seguimiento",
+   "texto": "should be transitioned to intravenous (IV) therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la falta de respuesta ya es evidente.",
+  "No: más hierro oral eleva la hepcidina.",
+  "Correcta: evita la vía que no está absorbiendo.",
+  "No: está estable y sin indicación de transfusión."
+ ]
+},
+{
+ "id": "mi-c943",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: insuficiencia cardíaca",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 66 años con <span class='hy'>insuficiencia cardíaca con fracción de eyección de 32%</span>, disnea de moderados esfuerzos y ferritina de 58 ng/mL. ¿Cómo repones el hierro?",
+ "options": [
+  "Sulfato ferroso diario",
+  "Hierro intravenoso",
+  "Eritropoyetina subcutánea",
+  "Dieta rica en hierro"
+ ],
+ "correct": 1,
+ "whyCorrect": "En insuficiencia cardíaca con deficiencia de hierro se recomienda la vía intravenosa porque mejora la capacidad de ejercicio.",
+ "pearl": "La inflamación de la insuficiencia cardíaca eleva la hepcidina y limita la absorción oral.",
+ "trap": "Usar hierro oral por costumbre, como en el resto de pacientes.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Tratamiento",
+   "texto": "intravenous iron is recommended in patients with heart failure to increase exercise capacity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se absorbe poco por la hepcidina alta.",
+  "Correcta: mejora la capacidad de ejercicio.",
+  "No: no corrige la falta de hierro.",
+  "No: es insuficiente para corregir la deficiencia."
+ ]
+},
+{
+ "id": "mi-c944",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Anemia ferropénica: dolor óseo tras la infusión",
+ "difficulty": "avanzada",
+ "src": "afp_ferro25",
+ "vignette": "Mujer de 39 años que recibió <span class='hy'>varias dosis de carboximaltosa férrica</span>. Ahora tiene fatiga intensa, dolor óseo y debilidad proximal. La hemoglobina es normal. ¿Qué examen orienta el diagnóstico?",
+ "options": [
+  "Ferritina sérica",
+  "Creatina cinasa",
+  "Triptasa sérica",
+  "Fósforo sérico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La carboximaltosa férrica eleva el FGF-23, que causa pérdida renal de fosfato e hipofosfatemia.",
+ "pearl": "Si persiste puede causar osteomalacia. Conviene vigilar el fósforo con infusiones repetidas.",
+ "trap": "Atribuir la fatiga a la ferropenia que ya se corrigió.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Hierro intravenoso",
+   "texto": "Severe hypophosphatemia is most common with ferric carboxymaltose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: estará alta después de la infusión y no explica el dolor óseo.",
+  "No: no explica el dolor óseo tras la infusión.",
+  "No: es útil en una reacción aguda, no semanas después.",
+  "Correcta: busca hipofosfatemia por FGF-23."
+ ]
+},
+{
+ "id": "mi-c945",
+ "tipo": "conducta",
+ "topic": "Hematología · Anemia ferropénica: hierro e infección activa",
+ "difficulty": "dificil",
+ "src": "afp_ferro25",
+ "vignette": "Hombre de 58 años hospitalizado por <span class='hy'>bacteriemia por Staphylococcus aureus</span> en tratamiento. Tiene ferropenia, hemoglobina de 9,2 g/dL, y está estable. ¿Qué haces con el hierro intravenoso?",
+ "options": [
+  "Darlo hoy en dosis completa",
+  "Darlo hoy en dosis fraccionada",
+  "Aplazarlo hasta controlar la infección",
+  "Darlo hoy junto con eritropoyetina semanal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los expertos recomiendan no dar hierro intravenoso durante una infección activa, porque el hierro puede favorecer el crecimiento bacteriano.",
+ "pearl": "El hierro intravenoso no ha demostrado aumentar el riesgo de infección en quien no la tiene.",
+ "trap": "Corregir una anemia estable en plena bacteriemia.",
+ "cita": [
+  {
+   "donde": "American Family Physician 2025, anemia ferropénica, Hierro intravenoso",
+   "texto": "recommend against its use in patients with active infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: conviene esperar a controlar la infección.",
+  "No: fraccionar no elimina la precaución.",
+  "Correcta: la anemia está estable y puede esperar.",
+  "No: no resuelve el problema de la infección."
+ ]
+},
+{
+ "id": "mi-c946",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: momento de la muestra",
+ "difficulty": "residencia",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 37 años con anemia hemolítica, esquistocitos y plaquetas de 11.000/µL. El equipo de aféresis está listo. ¿Cuándo tomas la muestra para <span class='hy'>actividad de ADAMTS13</span>?",
+ "options": [
+  "Antes del recambio plasmático",
+  "Al terminar el primer recambio",
+  "A las 72 horas del recambio",
+  "Cuando suban las plaquetas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La muestra se toma antes del recambio, porque el plasma del donante aporta ADAMTS13 y puede elevar el resultado.",
+ "pearl": "El resultado puede tardar más de 72 horas: el tratamiento no espera.",
+ "trap": "Retrasar el recambio hasta tener el resultado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, ADAMTS13",
+   "texto": "because the levels may be falsely elevated by ADAMTS13 in the donor plasma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita un resultado falsamente alto.",
+  "No: el plasma del donante ya alteró la medición.",
+  "No: la sensibilidad baja con cada día de recambio.",
+  "No: la enzima puede haberse recuperado."
+ ]
+},
+{
+ "id": "mi-c947",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: remisión con enzima baja",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 42 años con PTT inmune en remisión hace 14 meses. Está asintomática, con <span class='hy'>plaquetas de 230.000/µL y ADAMTS13 de 7%</span>. ¿Qué haces?",
+ "options": [
+  "Repetir el examen en 1 año",
+  "Recambio plasmático preventivo",
+  "Caplacizumab por 30 días",
+  "Rituximab preventivo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una caída de ADAMTS13 por debajo de 20% en remisión es una recaída de la enzima. El rituximab preventivo reduce la recaída clínica.",
+ "pearl": "Tras la remisión, los expertos proponen medir la enzima cada mes en el primer año y luego cada 3 a 6 meses.",
+ "trap": "Esperar a que bajen las plaquetas para actuar.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Prevención de la recaída",
+   "texto": "administration of rituximab when ADAMTS13 activity is less than 20% reduces risk of relapse"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de recaída clínica es alto.",
+  "No: se usa cuando hay microangiopatía activa.",
+  "No: no actúa sobre el autoanticuerpo.",
+  "Correcta: suprime el autoanticuerpo antes de la recaída."
+ ]
+},
+{
+ "id": "mi-c948",
+ "tipo": "datos",
+ "topic": "Hematología · PTT inmune: papel del caplacizumab",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Un paciente con PTT inmune recibe recambio plasmático, corticoide y rituximab. Se propone <span class='hy'>agregar caplacizumab</span>. ¿Qué efecto esperas?",
+ "options": [
+  "Eliminación del anticuerpo contra ADAMTS13",
+  "Menor riesgo de sangrado",
+  "Menos recaídas a largo plazo",
+  "Recuperación más rápida de las plaquetas"
+ ],
+ "correct": 3,
+ "whyCorrect": "El caplacizumab bloquea la unión de las plaquetas al factor von Willebrand. Acorta la recuperación plaquetaria y reduce la recurrencia mientras se usa.",
+ "pearl": "Su principal efecto adverso es el sangrado.",
+ "trap": "Suspender la inmunosupresión porque las plaquetas ya subieron: el autoanticuerpo sigue presente.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Caplacizumab",
+   "texto": "reduces the time to normalization of platelet count and decreases the risk of early recurrence"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: eso lo busca la inmunosupresión.",
+  "No: lo aumenta.",
+  "No: no reduce la recaída después de suspenderlo.",
+  "Correcta: actúa sobre la adhesión plaquetaria."
+ ]
+},
+{
+ "id": "mi-c949",
+ "tipo": "conducta",
+ "topic": "Hematología · PTT inmune: embarazo",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Gestante de 19 semanas con PTT inmune confirmada: plaquetas de 9.000/µL y <span class='hy'>ADAMTS13 menor de 5%</span>. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Recambio plasmático y corticoide",
+  "Terminar el embarazo y observar la evolución",
+  "Caplacizumab y corticoide",
+  "Rituximab como único fármaco"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el embarazo se trata con recambio plasmático y corticoide, con respuesta similar a la de las no gestantes.",
+ "pearl": "El rituximab se reserva para casos refractarios, tras valorar riesgo y beneficio.",
+ "trap": "Confundirla con HELLP: aparece temprano y con ADAMTS13 muy baja.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Embarazo",
+   "texto": "includes corticosteroids and therapeu- tic plasma exchange"
+  },
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, Embarazo, fármacos por evitar",
+   "texto": "recommended during pregnancy due to potential risks of maternal and fetal hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el tratamiento de primera línea en la gestación.",
+  "No: el parto no corrige el déficit inmune de ADAMTS13.",
+  "No: el caplacizumab no se recomienda por riesgo de hemorragia.",
+  "No: se reserva para casos refractarios."
+ ]
+},
+{
+ "id": "mi-c950",
+ "tipo": "diagnostico",
+ "topic": "Hematología · PTT inmune: remisión sin anticuerpo",
+ "difficulty": "avanzada",
+ "src": "jama_ttp25",
+ "vignette": "Mujer de 24 años que tuvo un episodio de microangiopatía trombótica. Seis meses después está bien, pero <span class='hy'>ADAMTS13 sigue menor de 10% y no se detecta anticuerpo</span>. ¿Qué sospechas?",
+ "options": [
+  "PTT inmune curada",
+  "Síndrome hemolítico urémico atípico",
+  "PTT congénita",
+  "Trombocitopenia inmune"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una actividad persistentemente menor de 10% en remisión, sin anticuerpo, sugiere un déficit congénito. Se confirma con secuenciación del gen.",
+ "pearl": "Se trata con plasma de donante o ADAMTS13 recombinante, no con inmunosupresión.",
+ "trap": "Asumir que toda PTT del adulto es inmune.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, púrpura trombocitopénica trombótica inmune, PTT congénita",
+   "texto": "ital rather than immune-mediated deficiency of ADAMTS13 may be"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enzima debería haberse recuperado.",
+  "No: no cursa con ADAMTS13 menor de 10%.",
+  "Correcta: el déficit persiste sin autoanticuerpo.",
+  "No: no causa déficit de ADAMTS13."
+ ]
+},
+{
+ "id": "mi-c951",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: enfermedad inflamatoria intestinal",
+ "difficulty": "dificil",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 34 años con psoriasis grave y <span class='hy'>enfermedad de Crohn activa</span>. ¿Qué biológico conviene evitar?",
+ "options": [
+  "Ustekinumab",
+  "Risankizumab",
+  "Adalimumab",
+  "Secukinumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los inhibidores de IL-17, como secukinumab, pueden empeorar la enfermedad inflamatoria intestinal.",
+ "pearl": "Los inhibidores de IL-12/23 e IL-23 y los anti-TNF, salvo etanercept, son opciones útiles en ambas enfermedades.",
+ "trap": "Elegir el biológico solo por la respuesta de la piel.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Inhibidores de IL-17",
+   "texto": "inhibitors can exacerbate IBD in selected patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: también trata la enfermedad inflamatoria intestinal.",
+  "No: es buena opción cuando coexisten ambas.",
+  "No: también trata la enfermedad de Crohn.",
+  "Correcta: puede exacerbar la enfermedad de Crohn."
+ ]
+},
+{
+ "id": "mi-c952",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: antes del anti-TNF",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 45 años con psoriasis extensa que va a iniciar <span class='hy'>adalimumab</span>. No tiene síntomas respiratorios. ¿Qué evaluación es indispensable?",
+ "options": [
+  "Tuberculosis, hepatitis B y C, VIH",
+  "Densitometría ósea, calcio y vitamina D",
+  "Electromiografía y ecocardiograma",
+  "Mamografía y colonoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de un anti-TNF se busca tuberculosis latente, hepatitis B y C, y VIH, por el riesgo de reactivación.",
+ "pearl": "Se evita en enfermedad desmielinizante o insuficiencia cardíaca, que pueden empeorar.",
+ "trap": "Iniciar el biológico porque la paciente no tiene tos.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Inhibidores de TNF",
+   "texto": "hepatitis B/C, HIV and tuberculosis screening"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta infecciones que se pueden reactivar.",
+  "No: no previene los riesgos del fármaco.",
+  "No: solo se piden si la historia lo sugiere.",
+  "No: siguen el esquema de tamizaje habitual."
+ ]
+},
+{
+ "id": "mi-c953",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: biológico en el embarazo",
+ "difficulty": "avanzada",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 30 años con psoriasis grave que planea embarazarse. Necesita un biológico con <span class='hy'>mínimo paso por la placenta</span>. ¿Cuál eliges?",
+ "options": [
+  "Infliximab intravenoso",
+  "Certolizumab",
+  "Secukinumab",
+  "Guselkumab"
+ ],
+ "correct": 1,
+ "whyCorrect": "El certolizumab pegol tiene un paso transplacentario mínimo y datos prospectivos sin aumento de malformaciones.",
+ "pearl": "La acitretina y el metotrexato están contraindicados.",
+ "trap": "Considerar equivalentes a todos los anti-TNF durante la gestación.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Concepción, embarazo y lactancia",
+   "texto": "certolizumab pegol is considered safe for use during pregnancy and lactation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un anticuerpo completo que atraviesa la placenta.",
+  "Correcta: carece de la porción Fc y casi no atraviesa la placenta.",
+  "No: su seguridad en el embarazo no está establecida.",
+  "No: su seguridad en el embarazo no está establecida."
+ ]
+},
+{
+ "id": "mi-c954",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: acitretina en mujer fértil",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Mujer de 26 años con psoriasis hiperqueratósica. Quiere <span class='hy'>embarazarse en 1 año</span> y le proponen acitretina por 4 meses. ¿Qué recomiendas?",
+ "options": [
+  "Usarla con anticoncepción durante el tratamiento",
+  "Usarla y esperar un mes para concebir",
+  "Usarla en dosis baja con ácido fólico",
+  "Evitarla y elegir otra alternativa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La acitretina es teratogénica y puede permanecer en el tejido adiposo hasta 3 años, por lo que está contraindicada si hay posibilidad de embarazo.",
+ "pearl": "La fototerapia UVB de banda estrecha es una alternativa.",
+ "trap": "Confiar en una espera corta, como se hace con la isotretinoína.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Acitretina",
+   "texto": "contraindicated in individuals of childbearing potential"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el fármaco persiste mucho después de suspenderlo.",
+  "No: puede quedar en el tejido adiposo hasta 3 años.",
+  "No: bajar la dosis no elimina la teratogenia.",
+  "Correcta: el riesgo teratogénico dura más que su plazo."
+ ]
+},
+{
+ "id": "mi-c955",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Psoriasis: búsqueda de artritis",
+ "difficulty": "residencia",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 41 años con psoriasis en cuero cabelludo y hoyuelos ungueales. Consulta por <span class='hy'>hinchazón difusa de un dedo del pie</span> y dolor en el talón. Ácido úrico y factor reumatoide normales. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Gota",
+  "Artritis reumatoide seronegativa",
+  "Artritis psoriásica",
+  "Artrosis interfalángica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dactilitis y la entesitis en una persona con psoriasis ungueal o del cuero cabelludo orientan a artritis psoriásica.",
+ "pearl": "Afecta a cerca de 30% de las personas con psoriasis: hay que preguntar en cada control.",
+ "trap": "Esperar que el factor reumatoide sea positivo.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Artritis psoriásica",
+   "texto": "may often present with dacty- litis (swelling of entire digits)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica la entesitis ni el curso.",
+  "No: no suele causar dactilitis ni entesitis.",
+  "Correcta: combina dactilitis, entesitis y uñas afectadas.",
+  "No: no causa hinchazón de todo el dedo."
+ ]
+},
+{
+ "id": "mi-c956",
+ "tipo": "conducta",
+ "topic": "Dermatología · Psoriasis: eritrodermia inestable",
+ "difficulty": "avanzada",
+ "src": "nrdp_psoriasis25",
+ "vignette": "Hombre de 55 años con psoriasis y eritema descamativo en más de 90% de la piel, con escalofrío. Ya se hospitalizó. <span class='hy'>Función renal y presión arterial normales</span>. ¿Qué fármaco actúa más rápido?",
+ "options": [
+  "Ciclosporina",
+  "Prednisona",
+  "Acitretina",
+  "Metotrexato oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la eritrodermia aguda e inestable se recomienda ciclosporina o infliximab por su efecto rápido.",
+ "pearl": "La ciclosporina exige vigilar presión arterial y creatinina, y no superar 2 años.",
+ "trap": "Dar corticoide sistémico: puede causar rebote al suspenderlo.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, psoriasis, Psoriasis eritrodérmica",
+   "texto": "treatment with ciclosporin or infliximab is recommended, particularly in the setting of acute, unstable disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tiene efecto rápido y no hay contraindicación.",
+  "No: puede provocar rebote grave.",
+  "No: su efecto es lento.",
+  "No: su efecto tarda semanas."
+ ]
+},
+{
+ "id": "mi-c957",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: convulsión",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 34 años que bebió mucha agua en una carrera. Llega con <span class='hy'>convulsión y sodio de 114 mmol/L</span>. La vía aérea está asegurada. ¿Qué administras?",
+ "options": [
+  "Solución salina al 0,9% en infusión",
+  "Solución salina al 3% en bolo",
+  "Tolvaptán por sonda nasogástrica",
+  "Restricción de líquidos y vigilancia"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hiponatremia con síntomas graves se corrige de inmediato con solución salina hipertónica, por lo general al 3%.",
+ "pearl": "Un aumento de 4 a 6 mmol/L basta para reducir la presión intracraneal.",
+ "trap": "Buscar el sodio normal en las primeras horas: el objetivo es aliviar el edema cerebral.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Principios del tratamiento",
+   "texto": "Correct promptly with hypertonic saline (usually 3% saline) if acute and symptomatic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sube el sodio de forma lenta e incierta.",
+  "Correcta: reduce rápido el edema cerebral.",
+  "No: no se usa en la urgencia neurológica.",
+  "No: es para casos crónicos con pocos síntomas."
+ ]
+},
+{
+ "id": "mi-c958",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: meta inicial con síntomas graves",
+ "difficulty": "dificil",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 60 años con sodio de 112 mmol/L y obnubilación. Ya recibe solución salina al 3%. ¿Qué <span class='hy'>aumento del sodio</span> suele bastar para aliviar el edema cerebral?",
+ "options": [
+  "1 a 2 mmol/L",
+  "4 a 6 mmol/L",
+  "10 a 12 mmol/L",
+  "15 a 18 mmol/L"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un aumento de 4 a 6 mmol/L se considera suficiente para bajar la presión intracraneal y evitar la herniación.",
+ "pearl": "Resueltos los síntomas, no hace falta seguir subiendo el sodio con rapidez.",
+ "trap": "Continuar la solución hipertónica hasta normalizar el sodio.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Metas",
+   "texto": "is considered sufficient to decrease intracranial pressure and prevent severe outcomes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser insuficiente para los síntomas graves.",
+  "Correcta: es la meta inicial de la corrección.",
+  "No: supera lo que se necesita y se acerca al límite diario.",
+  "No: supera el límite de 24 horas y expone a desmielinización."
+ ]
+},
+{
+ "id": "mi-c959",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: límite con riesgo alto de desmielinización",
+ "difficulty": "dificil",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 52 años con <span class='hy'>alcoholismo, desnutrición y potasio de 2,6 mmol/L</span>. Tiene sodio de 108 mmol/L de varios días. ¿Cuál es el aumento máximo del sodio en 24 horas?",
+ "options": [
+  "4 mmol/L",
+  "8 mmol/L",
+  "12 mmol/L",
+  "18 mmol/L"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con factores de riesgo de desmielinización osmótica, la corrección no debe pasar de 8 mmol/L en 24 horas.",
+ "pearl": "Son factores de riesgo: sodio de 105 mmol/L o menos, hipopotasemia, desnutrición, alcoholismo y enfermedad hepática grave.",
+ "trap": "Olvidar que reponer potasio también sube el sodio.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Prevención de la desmielinización",
+   "texto": "in patients with additional risk factors for ODS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la meta mínima deseada, no el tope.",
+  "Correcta: es el límite con riesgo alto.",
+  "No: supera el límite para este paciente.",
+  "No: es el límite en 48 horas para riesgo habitual."
+ ]
+},
+{
+ "id": "mi-c960",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: corrección excesiva",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 58 años con cirrosis y sodio inicial de 106 mmol/L. A las 10 horas está en <span class='hy'>119 mmol/L y orina 400 mL/h</span>. Está alerta. ¿Qué haces?",
+ "options": [
+  "Continuar igual porque está alerta",
+  "Furosemida intravenosa y control en 6 horas",
+  "Solución salina al 0,9% a goteo lento",
+  "Desmopresina y dextrosa al 5%"
+ ],
+ "correct": 3,
+ "whyCorrect": "El sodio subió 13 mmol/L en una paciente de riesgo alto. Se frena la diuresis acuosa con desmopresina y se vuelve a bajar el sodio con dextrosa al 5%.",
+ "pearl": "Una diuresis súbita mayor de 100 mL/h anuncia una corrección excesiva.",
+ "trap": "Tranquilizarse por la mejoría: la desmielinización aparece 2 a 6 días después.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Corrección excesiva",
+   "texto": "The standard methods of re-lowering are intravenous desmopressin and continuous D5W administration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el daño neurológico es tardío.",
+  "No: aumenta la pérdida de agua libre.",
+  "No: puede subir más el sodio.",
+  "Correcta: detiene la diuresis y baja el sodio."
+ ]
+},
+{
+ "id": "mi-c961",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Hiponatremia: deterioro tardío",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 49 años corregido de 107 a 128 mmol/L en 24 horas. Mejoró, pero <span class='hy'>al cuarto día tiene disartria, disfagia y cuadriparesia</span>. El sodio es de 134 mmol/L. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Desmielinización osmótica",
+  "Edema cerebral por hiponatremia",
+  "Encefalopatía de Wernicke",
+  "Síndrome de Guillain-Barré"
+ ],
+ "correct": 0,
+ "whyCorrect": "La desmielinización osmótica aparece 2 a 6 días después de una corrección rápida, tras una mejoría inicial.",
+ "pearl": "La resonancia puede ser normal al inicio: no la descarta.",
+ "trap": "Descartarla porque el sodio ya es normal.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Desmielinización osmótica",
+   "texto": "should be suspected when symptoms reappear after initial improvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el curso en dos fases es característico.",
+  "No: el sodio ya se corrigió.",
+  "No: causa oftalmoplejía, ataxia y confusión.",
+  "No: no explica la relación con la corrección."
+ ]
+},
+{
+ "id": "mi-c962",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: falla prevista de la restricción hídrica",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 66 años con secreción inadecuada de antidiurético por carcinoma pulmonar. Sodio de 124 mmol/L. ¿Qué hallazgo predice que <span class='hy'>la restricción de líquidos fallará</span>?",
+ "options": [
+  "Osmolalidad urinaria de 620 mOsm/kg",
+  "Volumen urinario de 2.200 mL al día",
+  "Sodio y potasio urinarios menores que el sodio sérico",
+  "Aumento del sodio de 4 mmol/L el primer día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una osmolalidad urinaria mayor de 500 mOsm/kg predice falla de la restricción de líquidos.",
+ "pearl": "También la predicen un volumen urinario menor de 1.500 mL al día y una suma de sodio y potasio urinarios mayor que el sodio sérico.",
+ "trap": "Restringir también la sal o la proteína: el aporte de solutos ayuda a eliminar agua.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Restricción de líquidos",
+   "texto": "The urine ([Na^+^] + [K^+^]) exceeds the serum [Na^+^]"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: indica orina muy concentrada.",
+  "No: predice falla un volumen menor de 1.500 mL.",
+  "No: predice falla la relación contraria.",
+  "No: es una buena respuesta."
+ ]
+},
+{
+ "id": "mi-c963",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: inicio de tolvaptán",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 63 años con secreción inadecuada de antidiurético que no respondió a la restricción de líquidos. Vas a iniciar <span class='hy'>tolvaptán</span>. ¿Qué indicación das?",
+ "options": [
+  "Mantener la restricción a 800 mL al día",
+  "Dejar que beba agua según la sed",
+  "Agregar solución salina al 3% en infusión",
+  "Controlar el sodio a los 3 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con tolvaptán se suspende la restricción y se garantiza el acceso libre al agua, para evitar una corrección excesiva.",
+ "pearl": "Se controla el sodio a las 6 y 12 horas. Se prefiere una dosis inicial baja, de 7,5 mg.",
+ "trap": "Usarlo sin descartar antes la hipovolemia.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Tolvaptán",
+   "texto": "Ensure free access to water once tolvaptan is administered (no fluid restriction)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: favorece una corrección demasiado rápida.",
+  "Correcta: reduce el riesgo de corrección excesiva.",
+  "No: no se combina con otros tratamientos eficaces.",
+  "No: el riesgo está en las primeras horas."
+ ]
+},
+{
+ "id": "mi-c964",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: crónica con pocos síntomas",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 74 años que toma <span class='hy'>hidroclorotiazida</span>. Sodio de 126 mmol/L, similar al de hace un mes. Refiere dificultad para concentrarse, sin confusión. ¿Cuál es el primer paso?",
+ "options": [
+  "Bolo de solución salina al 3%",
+  "Desmopresina subcutánea",
+  "Tolvaptán en dosis baja",
+  "Suspender la tiazida"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la hiponatremia crónica con pocos síntomas se retira primero el fármaco que la causa y se corrige de forma gradual.",
+ "pearl": "Si hay hipopotasemia, reponer el potasio también sube el sodio.",
+ "trap": "Tratar la cifra con solución hipertónica cuando no hay síntomas moderados ni graves.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Principios del tratamiento",
+   "texto": "Discontinue medications associated with impaired renal free water excretion or natriuresis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para síntomas moderados o graves.",
+  "No: retiene agua y puede empeorarla.",
+  "No: está contraindicado si hay hipovolemia y no es el primer paso.",
+  "Correcta: elimina la causa."
+ ]
+},
+{
+ "id": "mi-c965",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: tamizaje antes de anti-CD20",
+ "difficulty": "residencia",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 31 años con esclerosis múltiple activa que iniciará <span class='hy'>ocrelizumab</span>. ¿Qué infecciones buscas antes de la primera dosis?",
+ "options": [
+  "Tuberculosis, VIH y hepatitis B",
+  "Virus JC, sífilis y toxoplasmosis",
+  "Citomegalovirus, dengue y Chagas",
+  "Epstein-Barr, zika y hepatitis A"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de un anti-CD20 es obligatorio buscar tuberculosis, VIH y hepatitis B.",
+ "pearl": "Si el anticuerpo contra el core de la hepatitis B es positivo, se consulta para valorar un antiviral aunque el antígeno sea negativo.",
+ "trap": "Confiar en un antígeno de superficie negativo sin pedir el anticuerpo contra el core.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Terapias de alta eficacia",
+   "texto": "Testing for tuberculosis, human immunodeficiency virus (HIV), and hepatitis B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita reactivaciones graves.",
+  "No: el virus JC orienta sobre todo el uso de natalizumab.",
+  "No: no son el tamizaje básico recomendado.",
+  "No: no son el tamizaje básico recomendado."
+ ]
+},
+{
+ "id": "mi-c966",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: virus JC y natalizumab",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 36 años estable con <span class='hy'>natalizumab hace 3 años</span>. Su anticuerpo contra el virus JC pasó de negativo a positivo. No tiene síntomas nuevos ni cambios en la resonancia. ¿Qué haces?",
+ "options": [
+  "Seguir igual y repetir en 2 años",
+  "Suspenderlo y observar sin tratamiento",
+  "Cambiar de fármaco o ampliar el intervalo",
+  "Aciclovir y mantener la dosis mensual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con la seroconversión se decide entre cambiar de fármaco o ampliar el intervalo de dosis, que parece reducir el riesgo de leucoencefalopatía multifocal progresiva.",
+ "pearl": "En quien es negativo, el anticuerpo se repite al menos cada 6 meses.",
+ "trap": "Suspenderlo sin reemplazo: puede causar un rebote de la enfermedad.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Natalizumab",
+   "texto": "whether to change therapies or transition to extended interval dosing of natalizumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de leucoencefalopatía aumentó.",
+  "No: el retiro sin reemplazo puede causar rebote.",
+  "Correcta: ambas opciones buscan reducir el riesgo.",
+  "No: el aciclovir no actúa sobre el virus JC."
+ ]
+},
+{
+ "id": "mi-c967",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: progresiva primaria",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Hombre de 44 años con <span class='hy'>debilidad de las piernas que progresa hace 2 años, sin brotes</span>. La resonancia y el líquido cefalorraquídeo confirman esclerosis múltiple. ¿Qué fármaco propones?",
+ "options": [
+  "Interferón beta",
+  "Acetato de glatiramer",
+  "Teriflunomida",
+  "Ocrelizumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ocrelizumab es el fármaco aprobado para la forma progresiva primaria. Reduce la progresión de la discapacidad cerca de 25%.",
+ "pearl": "El beneficio es mayor en personas jóvenes o con lesiones activas.",
+ "trap": "Prometer mejoría: algunos pacientes siguen empeorando.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Forma progresiva primaria",
+   "texto": "use ocrelizumab as first-line therapy in patients with primary progressive MS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para formas con brotes.",
+  "No: es para formas con brotes.",
+  "No: es para formas con brotes.",
+  "Correcta: mostró menor progresión en esta forma."
+ ]
+},
+{
+ "id": "mi-c968",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: actividad pese al tratamiento",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 28 años que toma <span class='hy'>teriflunomida hace 14 meses con buena adherencia</span>. Tuvo un brote y la resonancia muestra dos lesiones nuevas. ¿Qué haces?",
+ "options": [
+  "Mantenerla hasta completar 24 meses",
+  "Duplicar la dosis de teriflunomida",
+  "Cambiar a un fármaco de mayor eficacia",
+  "Agregar corticoide oral mensual"
+ ],
+ "correct": 2,
+ "whyCorrect": "La actividad nueva después de 6 meses de tratamiento obliga a considerar un cambio, por lo general a mayor eficacia.",
+ "pearl": "Los brotes en los primeros 3 a 6 meses pueden tolerarse, porque el fármaco aún no alcanza su efecto.",
+ "trap": "La inercia terapéutica: aceptar brotes repetidos por temor al cambio.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Vigilancia de la respuesta",
+   "texto": "warrants consideration of a change in treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el control de la inflamación.",
+  "No: no es una estrategia respaldada.",
+  "Correcta: hay falla pese a la adherencia.",
+  "No: no previene brotes ni lesiones a largo plazo."
+ ]
+},
+{
+ "id": "mi-c969",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: brote en los primeros meses",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Hombre de 33 años con un brote leve <span class='hy'>6 semanas después de iniciar dimetilfumarato</span>. Se recuperó por completo. Tolera bien el fármaco. ¿Cuál es la conducta más razonable?",
+ "options": [
+  "Declarar falla y cambiar a alemtuzumab",
+  "Trasplante de células hematopoyéticas",
+  "Suspenderlo y reiniciar en 6 meses",
+  "Continuar y vigilar de cerca"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ningún fármaco actúa de inmediato. Un brote en los primeros 3 a 6 meses puede tolerarse con vigilancia estrecha.",
+ "pearl": "Conviene una resonancia de referencia a los pocos meses de iniciar el tratamiento.",
+ "trap": "Confundir la latencia del efecto con falla del tratamiento.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Vigilancia de la respuesta",
+   "texto": "new relapses or lesions in the first 3 to 6 months after starting a disease-modifying therapy may be tolerated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy pronto para declarar falla.",
+  "No: se reserva para falla de fármacos de alta eficacia.",
+  "No: lo deja sin protección.",
+  "Correcta: el fármaco aún no alcanza su efecto pleno."
+ ]
+},
+{
+ "id": "mi-c970",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: brote que no mejora",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 39 años con un brote grave: paraparesia que <span class='hy'>no mejora tras 5 días de metilprednisolona</span> intravenosa. Se descartó infección. ¿Qué sigue?",
+ "options": [
+  "Plasmaféresis",
+  "Inmunoglobulina intravenosa",
+  "Ciclo oral de prednisona",
+  "Natalizumab de urgencia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Según la gravedad del brote se puede usar plasmaféresis, sola o combinada con corticoide en dosis alta.",
+ "pearl": "El corticoide acelera la recuperación, pero no cambia la discapacidad final.",
+ "trap": "Repetir corticoide indefinidamente ante un déficit grave.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Tratamiento del brote",
+   "texto": "plasmapheresis alone or in combination with high-dose glucocorticosteroid treatment may be recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción para el brote grave.",
+  "No: los datos que la respaldan son limitados.",
+  "No: repite un tratamiento que falló.",
+  "No: previene brotes futuros, no trata el actual."
+ ]
+},
+{
+ "id": "mi-c971",
+ "tipo": "datos",
+ "topic": "Neurología · Esclerosis múltiple: hallazgo incidental en resonancia",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 30 años con resonancia por migraña. Muestra <span class='hy'>lesiones típicas de desmielinización</span>, sin síntomas previos ni alteraciones al examen. ¿Qué probabilidad tiene de un primer evento clínico a 10 años?",
+ "options": [
+  "Cerca de 5%",
+  "Cerca de 20%",
+  "Cerca de 50%",
+  "Cerca de 90%"
+ ],
+ "correct": 2,
+ "whyCorrect": "El síndrome radiológico aislado evoluciona a un primer síntoma en 34% a los 5 años y 51% a los 10 años.",
+ "pearl": "El dimetilfumarato y la teriflunomida redujeron el primer evento clínico en ensayos aleatorizados.",
+ "trap": "Asumir que toda persona con este hallazgo tendrá síntomas.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Síndrome radiológico aislado",
+   "texto": "evolve to a first symptom at 5 and 10 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subestima el riesgo.",
+  "No: es menor incluso que el riesgo a 5 años.",
+  "Correcta: fue 51% en estudios retrospectivos.",
+  "No: casi la mitad sigue sin síntomas."
+ ]
+},
+{
+ "id": "mi-c972",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Esclerosis múltiple: empeoramiento lento sin lesiones nuevas",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 53 años tratada con ocrelizumab hace 6 años. Desde hace 18 meses <span class='hy'>camina cada vez peor, sin brotes ni lesiones nuevas</span>. No tiene infección. ¿Cómo lo interpretas?",
+ "options": [
+  "Falla del tratamiento antiinflamatorio",
+  "Seudobrote prolongado",
+  "Progresión secundaria",
+  "Leucoencefalopatía multifocal progresiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "El empeoramiento lento sin brotes ni lesiones nuevas indica progresión por neurodegeneración, no actividad inflamatoria.",
+ "pearl": "Sin actividad inflamatoria nueva, la progresión no obliga a cambiar el fármaco.",
+ "trap": "Escalar la inmunosupresión sin evidencia de inflamación.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Progresión",
+   "texto": "in the absence of new inflammatory activity, progression does not mean that the treatment must be changed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay brotes ni lesiones nuevas.",
+  "No: es transitorio y tiene un desencadenante.",
+  "Correcta: refleja el componente neurodegenerativo.",
+  "No: causaría un déficit subagudo con lesiones nuevas."
+ ]
+},
+{
+ "id": "mi-c973",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: warfarina y hemorragia cerebral",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 74 años con <span class='hy'>warfarina e INR de 4,1</span>. Tiene una hemorragia intracerebral y Glasgow de 11. ¿Qué usas para revertir?",
+ "options": [
+  "Vitamina K intravenosa sola",
+  "Plasma fresco congelado y vitamina K oral",
+  "Vitamina K y concentrado de complejo protrombínico",
+  "Plasma fresco congelado y protamina en infusión lenta"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el sangrado que amenaza la vida se combina vitamina K intravenosa, 5 a 10 mg, con concentrado de complejo protrombínico de cuatro factores.",
+ "pearl": "El concentrado corrige el INR más rápido y con menos volumen que el plasma.",
+ "trap": "Dar solo vitamina K: su efecto es tardío e incompleto.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Antagonistas de la vitamina K",
+   "texto": "represents the preferred strategy, achieving rapid INR normalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tarda horas y corrige de forma incompleta.",
+  "No: es la alternativa cuando no hay concentrado.",
+  "Correcta: es la reversión más rápida y confiable.",
+  "No: la protamina revierte la heparina."
+ ]
+},
+{
+ "id": "mi-c974",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: dabigatrán",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 70 años con fibrilación auricular, tratada con <span class='hy'>dabigatrán</span>. Presenta hemorragia digestiva con choque. La última dosis fue hace 3 horas. ¿Cuál es el antídoto específico?",
+ "options": [
+  "Idarucizumab",
+  "Andexanet alfa",
+  "Protamina",
+  "Vitamina K"
+ ],
+ "correct": 0,
+ "whyCorrect": "El idarucizumab, 5 g intravenosos, se une al dabigatrán y revierte su efecto en minutos.",
+ "pearl": "Si hay falla renal grave, la hemodiálisis ayuda a eliminar el dabigatrán.",
+ "trap": "Tratar todos los anticoagulantes orales directos con el mismo antídoto.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Dabigatrán",
+   "texto": "can be rapidly and specifically reversed with idarucizumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el antídoto específico.",
+  "No: actúa sobre inhibidores del factor Xa.",
+  "No: actúa sobre las heparinas.",
+  "No: actúa sobre la warfarina."
+ ]
+},
+{
+ "id": "mi-c975",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: inhibidor de Xa sin antídoto disponible",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 68 años con <span class='hy'>apixabán</span> y hematoma subdural agudo. La última dosis fue hace 4 horas. El hospital no tiene andexanet alfa. ¿Qué administras?",
+ "options": [
+  "Idarucizumab intravenoso en dos bolos",
+  "Hemodiálisis de urgencia",
+  "Vitamina K intravenosa en dosis alta",
+  "Complejo protrombínico intravenoso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando no hay andexanet alfa, el concentrado de complejo protrombínico de cuatro factores es una alternativa aceptada y muy usada.",
+ "pearl": "El andexanet alfa se asocia con trombosis en 10 a 14% de los casos.",
+ "trap": "Dializar: los inhibidores del factor Xa casi no se eliminan por diálisis.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Inhibidores del factor Xa",
+   "texto": "represents an acceptable and widely used option"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo revierte el dabigatrán.",
+  "No: elimina muy poco estos fármacos.",
+  "No: no actúa sobre el factor Xa inhibido.",
+  "Correcta: es la opción disponible más respaldada."
+ ]
+},
+{
+ "id": "mi-c976",
+ "tipo": "datos",
+ "topic": "Hematología · Sangrado con anticoagulantes: heparina no fraccionada",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 62 años que recibió <span class='hy'>4.000 unidades de heparina no fraccionada hace una hora</span>. Presenta un sangrado mayor. ¿Qué dosis de protamina corresponde?",
+ "options": [
+  "10 mg",
+  "40 mg",
+  "80 mg",
+  "100 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se da 1 mg de protamina por cada 100 unidades de heparina de las últimas 2 horas, con un máximo de 50 mg.",
+ "pearl": "Se infunde lento por el riesgo de hipotensión y reacción anafilactoide.",
+ "trap": "Esperar el mismo efecto con enoxaparina: la protamina la neutraliza solo en parte.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Heparina no fraccionada",
+   "texto": "1 mg per 100 units of heparin given within the previous two hours, up to a maximum of 50 mg"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: neutraliza solo una cuarta parte.",
+  "Correcta: 4.000 unidades entre 100.",
+  "No: supera el máximo de 50 mg.",
+  "No: supera el máximo de 50 mg."
+ ]
+},
+{
+ "id": "mi-c977",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: sangrado menor",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 71 años con fibrilación auricular y rivaroxabán. Tiene <span class='hy'>epistaxis leve desde hace 20 minutos</span>. PA 138/80 mmHg y hemoglobina de 13,8 g/dL. ¿Qué haces?",
+ "options": [
+  "Compresión local y retrasar la siguiente dosis",
+  "Complejo protrombínico y hospitalizar",
+  "Suspender el anticoagulante de forma definitiva",
+  "Cambiar el rivaroxabán por ácido acetilsalicílico"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sangrado menor se trata con medidas locales. Basta con omitir o retrasar la siguiente dosis.",
+ "pearl": "Busca causas corregibles: antiinflamatorios, hipertensión no controlada o aspirina innecesaria.",
+ "trap": "Suspender el anticoagulante por un sangrado leve: aumenta el riesgo de ictus.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Sangrado menor",
+   "texto": "Temporary withholding or delaying the next anticoagulant dose is usually sufficient"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla el sangrado sin exponer a trombosis.",
+  "No: la reversión no se recomienda en sangrado menor.",
+  "No: deja sin protección contra el ictus.",
+  "No: no protege igual y también causa sangrado."
+ ]
+},
+{
+ "id": "mi-c978",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: reinicio después de sangrado digestivo",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 76 años con fibrilación auricular y <span class='hy'>CHA2DS2-VASc de 6</span>. Sangró por una úlcera duodenal que ya se trató por endoscopia. Está estable y sin sangrado. ¿Qué haces con la anticoagulación?",
+ "options": [
+  "Suspenderla de forma definitiva",
+  "Cambiarla por ácido acetilsalicílico",
+  "Reiniciarla pronto",
+  "Esperar 6 meses para reiniciar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con la fuente tratada y riesgo trombótico alto se reinicia pronto. No hacerlo aumenta el ictus, el infarto y la muerte.",
+ "pearl": "Los eventos trombóticos se concentran en el primer mes sin anticoagulante.",
+ "trap": "Dejar suspendido el fármaco al alta sin definir la fecha de reinicio.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Reinicio de la anticoagulación",
+   "texto": "generally benefit from early resumption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de ictus es alto.",
+  "No: no previene el ictus de forma comparable.",
+  "Correcta: la fuente está controlada y el riesgo trombótico es alto.",
+  "No: los eventos trombóticos ocurren sobre todo en el primer mes."
+ ]
+},
+{
+ "id": "mi-c979",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: dosis baja sin indicación",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 69 años con fibrilación auricular, 82 kg y creatinina de 0,9 mg/dL. Recibe <span class='hy'>apixabán 2,5 mg cada 12 horas «para que no sangre»</span>. ¿Qué haces?",
+ "options": [
+  "Mantenerla por seguridad",
+  "Agregar ácido acetilsalicílico",
+  "Usar la dosis de la ficha técnica",
+  "Cambiar a warfarina con INR de 1,5 a 2"
+ ],
+ "correct": 2,
+ "whyCorrect": "Reducir la dosis sin cumplir criterios no disminuye el sangrado y aumenta el ictus y la mortalidad.",
+ "pearl": "La función renal se revisa de forma periódica para confirmar la dosis.",
+ "trap": "Bajar la dosis solo por temor al sangrado.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Prevención",
+   "texto": "fails to reduce haemorrhagic events and increases stroke and mortality risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no reduce el sangrado y protege menos.",
+  "No: aumenta el sangrado.",
+  "Correcta: es la dosis con mejor balance.",
+  "No: tampoco protege de forma adecuada."
+ ]
+},
+{
+ "id": "mi-c980",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: anticoagulante y aspirina en enfermedad coronaria estable",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 72 años con fibrilación auricular y <span class='hy'>stent coronario hace 18 meses, sin angina</span>. Toma apixabán y ácido acetilsalicílico. ¿Qué recomiendas?",
+ "options": [
+  "Mantener ambos fármacos",
+  "Dejar solo el apixabán",
+  "Dejar solo el ácido acetilsalicílico",
+  "Cambiar la aspirina por clopidogrel"
+ ],
+ "correct": 1,
+ "whyCorrect": "Pasados 6 a 12 meses de la angioplastia se deja solo el anticoagulante. Agregar aspirina aumenta el sangrado sin beneficio isquémico.",
+ "pearl": "Un inhibidor de la bomba de protones reduce el sangrado digestivo alto en pacientes de riesgo.",
+ "trap": "Mantener la aspirina de por vida en quien ya recibe anticoagulante.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Prevención",
+   "texto": "OAC alone (i.e. without antiplatelet therapy) is recommended in these patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el sangrado sin beneficio.",
+  "Correcta: protege del ictus y del evento coronario.",
+  "No: deja sin tratar el riesgo de ictus.",
+  "No: conserva una combinación innecesaria."
+ ]
+},
+{
+ "id": "mi-c981",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Sangrado con anticoagulantes: laboratorio con dabigatrán",
+ "difficulty": "avanzada",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 66 años con ictus isquémico. La familia cree que toma dabigatrán, sin saber la hora de la última dosis. No hay prueba específica. ¿Qué resultado <span class='hy'>descarta una concentración relevante</span>?",
+ "options": [
+  "Tiempo de protrombina normal",
+  "Fibrinógeno normal",
+  "Recuento de plaquetas normal",
+  "Tiempo de trombina normal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un tiempo de trombina normal descarta de forma confiable una concentración relevante de dabigatrán.",
+ "pearl": "Un tiempo de protrombina prolongado puede indicar exposición a rivaroxabán o edoxabán.",
+ "trap": "Confiar en un tiempo de protrombina normal.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Laboratorio",
+   "texto": "a normal thrombin time reliably excludes clinically relevant dabigatran levels"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede ser normal con dabigatrán.",
+  "No: no refleja la inhibición de la trombina.",
+  "No: no mide el efecto anticoagulante.",
+  "Correcta: es muy sensible a este fármaco."
+ ]
+},
+{
+ "id": "mi-c982",
+ "tipo": "datos",
+ "topic": "Infectología · Tuberculosis pulmonar: esquema de 4 meses",
+ "difficulty": "dificil",
+ "src": "jama_tbtto26",
+ "vignette": "Mujer de 27 años con tuberculosis pulmonar sensible, sin compromiso extrapulmonar ni miliar. Se plantea un esquema de <span class='hy'>4 meses</span>. ¿Qué combinación lo permite?",
+ "options": [
+  "Isoniazida, rifapentina, pirazinamida y moxifloxacina",
+  "Isoniazida, rifampicina, pirazinamida y etambutol",
+  "Bedaquilina, pretomanid y linezolid",
+  "Rifampicina, pirazinamida, etambutol y levofloxacina en dosis alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema acortado para mayores de 12 años usa isoniazida, rifapentina y moxifloxacina, con pirazinamida los 2 primeros meses.",
+ "pearl": "No fue inferior al esquema de 6 meses. Es más costoso y no está disponible en todas partes.",
+ "trap": "Acortar a 4 meses el esquema habitual con rifampicina en un adulto.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Esquema acortado",
+   "texto": "and moxifloxacin with pyrazinamide added during the first 2 months) is suggested over the standard 6-month regimen"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el esquema de 4 meses evaluado.",
+  "No: en adultos dura 6 meses.",
+  "No: es para tuberculosis resistente a rifampicina.",
+  "No: no es un esquema recomendado."
+ ]
+},
+{
+ "id": "mi-c983",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: quién no puede recibir el esquema corto",
+ "difficulty": "dificil",
+ "src": "jama_tbtto26",
+ "vignette": "Hombre de 30 años con tuberculosis sensible. Tiene infiltrado apical y <span class='hy'>compromiso de dos vértebras</span>. Pregunta por el esquema de 4 meses con rifapentina y moxifloxacina. ¿Qué respondes?",
+ "options": [
+  "No es candidato por la forma extrapulmonar",
+  "Puede recibirlo sin cambios",
+  "Puede recibirlo si se agrega etambutol",
+  "Puede recibirlo si el cultivo es negativo al segundo mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema acortado está contraindicado en la tuberculosis extrapulmonar.",
+ "pearl": "Una caverna o el compromiso de varios lóbulos no lo descartan en mayores de 12 años.",
+ "trap": "Fijarse solo en la sensibilidad del germen.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Consideraciones",
+   "texto": "requires a large number of daily pills and is contraindicated in extrapulmonary TB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se estudió solo en la forma pulmonar.",
+  "No: la forma vertebral lo contraindica.",
+  "No: agregar etambutol no cambia la contraindicación.",
+  "No: el cultivo no cambia la contraindicación."
+ ]
+},
+{
+ "id": "mi-c984",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: niño con enfermedad no grave",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Niña de 5 años con tuberculosis pulmonar sensible en <span class='hy'>un solo lóbulo, sin cavernas</span>, con baciloscopia negativa. ¿Cuánto dura el tratamiento recomendado?",
+ "options": [
+  "2 meses",
+  "4 meses",
+  "9 meses",
+  "12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En niños de 3 meses a 16 años con enfermedad sensible y no grave se recomiendan 4 meses.",
+ "pearl": "Son 2 meses con isoniazida, rifampicina y pirazinamida, con etambutol opcional, y 2 meses con isoniazida y rifampicina.",
+ "trap": "Aplicarlo a formas miliares o extrapulmonares, que quedaron excluidas.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Niños",
+   "texto": "For children aged 3 months to 16 years with drug-susceptible, nonsevere TB, a 4-month regimen"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo completa la fase intensiva.",
+  "Correcta: no fue inferior a 6 meses.",
+  "No: es más largo de lo necesario.",
+  "No: es más largo de lo necesario."
+ ]
+},
+{
+ "id": "mi-c985",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: resistencia a rifampicina",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Hombre de 36 años con tuberculosis pulmonar <span class='hy'>resistente a rifampicina y sensible a fluoroquinolonas</span>. ¿Qué tratamiento propones?",
+ "options": [
+  "Isoniazida en dosis alta y etambutol por 9 meses",
+  "Esquema inyectable por 18 meses",
+  "Bedaquilina, pretomanid, linezolid y moxifloxacina",
+  "Rifapentina, isoniazida y pirazinamida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda un esquema oral de 6 meses con bedaquilina, pretomanid, linezolid y moxifloxacina.",
+ "pearl": "Si también hay resistencia a fluoroquinolonas, se omite la moxifloxacina.",
+ "trap": "Usar rifapentina: comparte la resistencia con la rifampicina.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Tuberculosis resistente",
+   "texto": "6 months of therapy with bedaquiline, pretomanid, and linezolid, with moxifloxacin added for fluoroquinolone-susceptible disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es un esquema eficaz recomendado.",
+  "No: es más largo, más tóxico y menos eficaz.",
+  "Correcta: logró más éxito y menos efectos adversos.",
+  "No: la resistencia es cruzada con rifapentina."
+ ]
+},
+{
+ "id": "mi-c986",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Tuberculosis pulmonar: toxicidad del linezolid",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Mujer de 41 años en el cuarto mes de bedaquilina, pretomanid y linezolid. Consulta por <span class='hy'>ardor simétrico en los pies y visión borrosa</span>. Glucemia normal. ¿Qué causa es más probable?",
+ "options": [
+  "Toxicidad por bedaquilina",
+  "Toxicidad por pretomanid",
+  "Tuberculosis meníngea",
+  "Toxicidad por linezolid"
+ ],
+ "correct": 3,
+ "whyCorrect": "El linezolid prolongado causa neuropatía periférica, alteración visual y mielosupresión.",
+ "pearl": "Exige hemograma mensual, examen de neuropatía y control visual periódico.",
+ "trap": "Atribuir los síntomas a la bedaquilina, que se vigila sobre todo por el QTc y el hígado.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Seguimiento",
+   "texto": "screening for peripheral neuropathy, and periodic visual examinations"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se vigila por prolongación del QTc.",
+  "No: no es la causa más característica.",
+  "No: causaría cefalea, fiebre y signos meníngeos.",
+  "Correcta: explica los nervios y la visión."
+ ]
+},
+{
+ "id": "mi-c987",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: diferencia con coagulación intravascular",
+ "difficulty": "residencia",
+ "src": "emcna_mat25",
+ "vignette": "Hombre de 40 años con anemia hemolítica, esquistocitos y plaquetas de 22.000/µL. ¿Qué resultado orienta más a <span class='hy'>microangiopatía trombótica primaria</span> que a coagulación intravascular diseminada?",
+ "options": [
+  "Dímero D muy elevado",
+  "Lactato deshidrogenasa elevada",
+  "Tiempos de coagulación normales",
+  "Haptoglobina sérica indetectable"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la púrpura trombótica y en el síndrome hemolítico urémico los tiempos de coagulación suelen ser normales. En la coagulación intravascular se alteran.",
+ "pearl": "El estudio mínimo incluye hemograma, frotis, lactato deshidrogenasa, haptoglobina, coagulación y química.",
+ "trap": "Usar la hemólisis para separarlas: aparece en ambas.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Laboratorio",
+   "texto": "Normal coagulation studies are common (eg, in TTP, HUS)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a coagulación intravascular.",
+  "No: se eleva en ambas.",
+  "Correcta: es el dato que mejor las separa.",
+  "No: baja en ambas."
+ ]
+},
+{
+ "id": "mi-c988",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: diarrea sanguinolenta y falla renal",
+ "difficulty": "residencia",
+ "src": "emcna_mat25",
+ "vignette": "Niña de 4 años con <span class='hy'>diarrea que se volvió sanguinolenta hace 7 días</span>. Ahora tiene palidez, oliguria, esquistocitos y plaquetas de 60.000/µL. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Púrpura trombótica trombocitopénica",
+  "Síndrome hemolítico urémico por toxina Shiga",
+  "Trombocitopenia inmune con sangrado intestinal",
+  "Microangiopatía mediada por el complemento"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falla renal con hemólisis y trombocitopenia aparece 5 a 10 días después de los síntomas digestivos por Escherichia coli productora de toxina Shiga.",
+ "pearl": "El manejo es de soporte. Cerca de la mitad requiere diálisis en la fase aguda.",
+ "trap": "Descartarlo porque la diarrea ya está mejorando.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Asociadas a infección",
+   "texto": "(that commonly becomes bloody) 5 to 10 d prior to the onset of HUS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele respetar el riñón y afectar el cerebro.",
+  "Correcta: coinciden la edad, el intervalo y la falla renal.",
+  "No: no causa hemólisis ni falla renal.",
+  "No: se sospecha si no hay infección o si persiste sin mejoría."
+ ]
+},
+{
+ "id": "mi-c989",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: antibiótico en la diarrea por toxina Shiga",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Niño de 6 años con diarrea sanguinolenta de 3 días. Está afebril, hidratado y sin signos de sepsis. El cultivo informa <span class='hy'>Escherichia coli O157:H7</span>. ¿Qué haces?",
+ "options": [
+  "Hidratar y vigilar sin antibiótico",
+  "Azitromicina oral por 3 días",
+  "Ceftriaxona intravenosa por 5 días",
+  "Loperamida y control en una semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sin sepsis se evita el antibiótico: la lisis bacteriana puede liberar toxina y desencadenar el síndrome hemolítico urémico.",
+ "pearl": "Controla hemograma, creatinina y diuresis en los días siguientes.",
+ "trap": "Tratar el cultivo positivo en un niño estable.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Asociadas a infección",
+   "texto": "to prevent pathogen lysis from shedding high-levels of Shiga toxin into the blood"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el manejo es de soporte y vigilancia.",
+  "No: el antibiótico puede aumentar la liberación de toxina.",
+  "No: se reserva para sepsis.",
+  "No: retrasa la eliminación de la toxina."
+ ]
+},
+{
+ "id": "mi-c990",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: forma mediada por complemento",
+ "difficulty": "avanzada",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 29 años con anemia microangiopática, plaquetas de 68.000/µL y creatinina de 4,8 mg/dL. ADAMTS13 normal y toxina Shiga negativa. <span class='hy'>No mejora tras 5 recambios plasmáticos</span>. ¿Qué tratamiento sigue?",
+ "options": [
+  "Rituximab",
+  "Eculizumab",
+  "Caplacizumab",
+  "Esplenectomía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La forma mediada por complemento requiere bloqueo de C5. El recambio plasmático no controla la causa.",
+ "pearl": "Con tratamiento, hasta 80% puede salir de diálisis.",
+ "trap": "Prolongar el recambio plasmático mientras se pierde el riñón.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Mediada por complemento",
+   "texto": "blocking agents like eculizumab and ravulizumab attenuates the disease pro- cess and can reverse renal failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata la púrpura trombótica autoinmune.",
+  "Correcta: bloquea la vía responsable del daño.",
+  "No: trata la púrpura trombótica con déficit de ADAMTS13.",
+  "No: no corrige la activación del complemento."
+ ]
+},
+{
+ "id": "mi-c991",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: riesgo infeccioso del bloqueo de C5",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Hombre de 33 años con microangiopatía mediada por complemento que <span class='hy'>debe iniciar eculizumab hoy</span>. No tiene vacunas recientes. ¿Qué indicas?",
+ "options": [
+  "Retrasar el fármaco hasta completar el esquema de vacunación",
+  "Vacunar contra meningococo y dar penicilina profiláctica",
+  "Vacunar contra hepatitis B y dar aciclovir",
+  "Iniciar el fármaco y vacunar a los 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "El bloqueo del complemento aumenta el riesgo de meningococemia. Se vacuna y se da penicilina mientras aparecen los anticuerpos.",
+ "pearl": "La vacunación reduce el riesgo cerca de diez veces, pero no lo elimina: la fiebre exige evaluación urgente.",
+ "trap": "Retrasar el tratamiento por la vacuna.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Bloqueo del complemento",
+   "texto": "typically given antibiotics (usually penicillin VK 500 mg twice daily for 14 d"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el retraso cuesta función renal.",
+  "Correcta: protege sin demorar el tratamiento.",
+  "No: no cubre el riesgo principal.",
+  "No: lo deja expuesto a meningococo."
+ ]
+},
+{
+ "id": "mi-c992",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: persistencia después del parto",
+ "difficulty": "avanzada",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 27 años con síndrome HELLP. <span class='hy'>Cuatro días después del parto</span> sigue con hemólisis y plaquetas de 52.000/µL. La creatinina subió a 3,9 mg/dL. ADAMTS13 de 60%. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Síndrome HELLP en evolución esperada",
+  "Púrpura trombótica trombocitopénica",
+  "Hígado graso agudo del embarazo",
+  "Microangiopatía mediada por complemento"
+ ],
+ "correct": 3,
+ "whyCorrect": "El síndrome HELLP mejora al retirar la placenta. Si persiste más de 48 horas después del parto, se sospecha una microangiopatía periparto por complemento.",
+ "pearl": "El tratamiento es el bloqueo del complemento, no el recambio plasmático.",
+ "trap": "Esperar la mejoría espontánea mientras sube la creatinina.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Relacionadas con el embarazo",
+   "texto": "48 h or longer after delivery, this means that the patient no longer has pre-eclampsia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: debería mejorar en 48 horas.",
+  "No: la actividad de ADAMTS13 no está muy baja.",
+  "No: predominan la falla hepática y la hipoglucemia.",
+  "Correcta: persiste tras el parto y daña el riñón."
+ ]
+},
+{
+ "id": "mi-c993",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: causada por fármacos",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 58 años en quimioterapia con <span class='hy'>gemcitabina</span> por cáncer de páncreas. Desarrolla en semanas hipertensión, creatinina de 2,9 mg/dL, esquistocitos y plaquetas de 70.000/µL. Coagulación normal. ¿Cuál es el primer paso?",
+ "options": [
+  "Reducir la dosis de gemcitabina a la mitad",
+  "Transfundir plaquetas",
+  "Suspender la gemcitabina",
+  "Heparina en dosis terapéutica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gemcitabina causa microangiopatía trombótica. Lo primero es retirar el fármaco responsable.",
+ "pearl": "También se asocian la mitomicina C, los inhibidores de calcineurina, la quinina y el bevacizumab.",
+ "trap": "Atribuir la trombocitopenia solo a mielosupresión sin mirar el frotis.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Inducida por fármacos",
+   "texto": "Treatment involves stopping the offending agent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mantiene la exposición al agente causal.",
+  "No: no corrige la causa.",
+  "Correcta: es la medida principal.",
+  "No: no es una coagulopatía por consumo."
+ ]
+},
+{
+ "id": "mi-c994",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: heparina con filtrado muy bajo",
+ "difficulty": "residencia",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 67 años con <span class='hy'>filtrado de 12 mL/min</span> y embolia pulmonar. Puede necesitar un procedimiento urgente en las próximas horas. ¿Qué anticoagulante inicial prefieres?",
+ "options": [
+  "Heparina no fraccionada",
+  "Enoxaparina en dosis plena",
+  "Fondaparinux",
+  "Dabigatrán"
+ ],
+ "correct": 0,
+ "whyCorrect": "La heparina no fraccionada tiene vida media corta, su efecto termina en 1 a 4 horas aun con falla renal grave y se revierte con protamina.",
+ "pearl": "La enoxaparina se acumula en los estadios 4 y 5: exige ajustar la dosis.",
+ "trap": "Usar la dosis plena de enoxaparina sin revisar el filtrado.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Heparina no fraccionada",
+   "texto": "anticoagulant effects wane within 1–4 h, even in patients with significant renal impairment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es reversible y no depende del riñón.",
+  "No: se acumula y aumenta el sangrado.",
+  "No: se contraindica en falla renal grave.",
+  "No: se elimina sobre todo por el riñón."
+ ]
+},
+{
+ "id": "mi-c995",
+ "tipo": "datos",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: fórmula para ajustar la dosis",
+ "difficulty": "dificil",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 84 años, de 46 kg, con fibrilación auricular y creatinina de 1,3 mg/dL. Vas a definir la dosis de <span class='hy'>rivaroxabán</span>. ¿Qué cálculo de la función renal usas?",
+ "options": [
+  "CKD-EPI",
+  "MDRD",
+  "Cistatina C sola",
+  "Cockcroft-Gault"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las dosis de los anticoagulantes orales directos se definen con la depuración de creatinina de Cockcroft-Gault, que incluye el peso.",
+ "pearl": "En personas mayores y de bajo peso las otras fórmulas sobrestiman la función renal.",
+ "trap": "Usar el filtrado que informa el laboratorio de forma automática.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Función renal y dosis",
+   "texto": "emphasizes the importance of using CG as the"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no incluye el peso y puede sobrestimar.",
+  "No: no incluye el peso y puede sobrestimar.",
+  "No: no es la referencia para estas dosis.",
+  "Correcta: es la fórmula de referencia para la dosis."
+ ]
+},
+{
+ "id": "mi-c996",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: nefropatía por anticoagulante",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 73 años con enfermedad renal crónica estadio 3 y warfarina. Llega con <span class='hy'>hematuria, INR de 6,8 y creatinina que pasó de 1,7 a 4,1 mg/dL</span>. La ecografía no muestra obstrucción. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Nefropatía asociada a anticoagulante",
+  "Nefritis intersticial por warfarina",
+  "Ateroembolia renal",
+  "Glomerulonefritis rápidamente progresiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "La nefropatía asociada a anticoagulante causa falla renal aguda con hematuria. Con frecuencia la precede un INR muy alto.",
+ "pearl": "La biopsia muestra sangrado glomerular y cilindros de glóbulos rojos que obstruyen los túbulos.",
+ "trap": "Atribuir la hematuria solo al INR y no medir la creatinina.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Nefropatía por anticoagulante",
+   "texto": "This syndrome is marked by a rise in serum creatinine and the occurrence of micro- or macrohematuria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: explica los tres hallazgos.",
+  "No: suele causar piuria, erupción o eosinofilia.",
+  "No: suele seguir a un procedimiento vascular y dar lesiones de piel.",
+  "No: es posible, pero no explica el INR ni es lo más probable."
+ ]
+},
+{
+ "id": "mi-c997",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: diálisis y warfarina",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 61 años en hemodiálisis que toma warfarina. Presenta <span class='hy'>placas violáceas muy dolorosas en los muslos</span>, con escara central. ¿Qué complicación es más probable?",
+ "options": [
+  "Necrosis cutánea de los primeros días de warfarina",
+  "Vasculitis leucocitoclástica",
+  "Calcifilaxis",
+  "Celulitis necrosante"
+ ],
+ "correct": 2,
+ "whyCorrect": "En diálisis, la warfarina se asocia con calcificación vascular y calcifilaxis, porque inhibe proteínas dependientes de vitamina K.",
+ "pearl": "Obliga a replantear el anticoagulante y a controlar calcio, fósforo y hormona paratiroidea.",
+ "trap": "Tratarla como celulitis sin pensar en el fármaco.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Warfarina en diálisis",
+   "texto": "associated with increased aortic stiffness, periph- eral vascular disease, and calciphylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aparece entre los días 3 y 10 de iniciarla.",
+  "No: da púrpura palpable, por lo general en las piernas.",
+  "Correcta: une diálisis, warfarina y necrosis dolorosa.",
+  "No: progresa en horas con toxicidad sistémica."
+ ]
+},
+{
+ "id": "mi-c998",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: trasplante renal y tacrolimus",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 55 años con <span class='hy'>trasplante renal que toma tacrolimus</span>. Filtrado de 58 mL/min y fibrilación auricular nueva. ¿Qué anticoagulante oral directo se desaconseja?",
+ "options": [
+  "Apixabán",
+  "Rivaroxabán",
+  "Edoxabán",
+  "Dabigatrán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dabigatrán depende de la glucoproteína P. Los inhibidores de calcineurina la inhiben y elevan su concentración.",
+ "pearl": "Los demás anticoagulantes orales directos parecen tan seguros como la warfarina en el trasplante renal.",
+ "trap": "Revisar solo el filtrado y olvidar las interacciones.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Trasplante renal",
+   "texto": "European guidelines advise against using dabigatran with calcineurin inhibitors"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se puede usar con ajuste según el caso.",
+  "No: se puede usar con ajuste según el caso.",
+  "No: la recomendación en contra no es para este fármaco.",
+  "Correcta: la interacción eleva su concentración."
+ ]
+},
+{
+ "id": "mi-c999",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: catéter de diálisis trombosado",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 50 años en hemodiálisis con <span class='hy'>trombosis de la vena axilar por catéter tunelizado</span>. El catéter funciona, no está infectado y no tiene otro acceso. ¿Qué haces?",
+ "options": [
+  "Retirar el catéter de inmediato",
+  "Conservar el catéter y anticoagular",
+  "Conservar el catéter sin anticoagular",
+  "Trombólisis sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si el catéter funciona y se necesita, se conserva. Se sugiere anticoagular mientras permanezca.",
+ "pearl": "Si se retira, la anticoagulación puede terminar a los 3 meses.",
+ "trap": "Retirar por reflejo el único acceso funcional.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Tromboembolia venosa",
+   "texto": "not remove the catheter if it is functional and is going to still be needed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el único acceso sin necesidad.",
+  "Correcta: trata la trombosis y mantiene la diálisis.",
+  "No: deja sin tratar la trombosis proximal.",
+  "No: el riesgo de sangrado supera el beneficio."
+ ]
+},
+{
+ "id": "mi-c1000",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: imagen antes de la punción",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Mujer de 24 años sana, con fiebre, cefalea y rigidez de nuca de 10 horas. Glasgow 15, <span class='hy'>sin déficit focal, papiledema, convulsiones ni inmunosupresión</span>. ¿Qué haces?",
+ "options": [
+  "Tomografía cerebral y luego punción",
+  "Punción lumbar sin imagen previa",
+  "Resonancia y antibiótico según el resultado",
+  "Antibiótico y punción a las 24 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin criterios de riesgo, la imagen no aporta y puede retrasar el antibiótico.",
+ "pearl": "Requieren imagen: alteración de conciencia, déficit focal, papiledema, convulsión nueva, inmunosupresión o enfermedad del sistema nervioso.",
+ "trap": "Pedir tomografía de rutina a toda persona con rigidez de nuca.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Imagen",
+   "texto": "Brain imaging should be performed before lumbar puncture if patients present with altered mental status, focal neurological deficits"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene indicación de imagen.",
+  "Correcta: no hay datos que aumenten el riesgo de herniación.",
+  "No: el antibiótico no espera a la imagen.",
+  "No: el retraso reduce el rendimiento del cultivo."
+ ]
+},
+{
+ "id": "mi-c1001",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Meningitis bacteriana: signos meníngeos ausentes",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Hombre de 58 años con fiebre, cefalea y somnolencia de 18 horas. <span class='hy'>Kernig y Brudzinski negativos</span>. ¿Cómo interpretas esos signos?",
+ "options": [
+  "Descartan meningitis bacteriana",
+  "Orientan a meningitis viral",
+  "No la descartan por su baja sensibilidad",
+  "Descartan inflamación si no hay rigidez"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sensibilidad de Kernig y Brudzinski es cercana a 5%, y la de la rigidez de nuca, a 30%.",
+ "pearl": "La tríada de fiebre, rigidez de nuca y alteración mental aparece solo en 41% de los casos.",
+ "trap": "Omitir la punción porque el cuello está blando.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Signos meníngeos",
+   "texto": "5% for both Kernig and Brudzinki signs to 30% for nuchal"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: faltan en la mayoría de los casos.",
+  "No: no separan la causa.",
+  "Correcta: su ausencia no cambia la necesidad de punción.",
+  "No: la rigidez también falta con frecuencia."
+ ]
+},
+{
+ "id": "mi-c1002",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: listeria confirmada",
+ "difficulty": "dificil",
+ "src": "jama_meningitis22",
+ "vignette": "Hombre de 69 años con meningitis tratada con ceftriaxona, vancomicina, ampicilina y dexametasona. El cultivo informa <span class='hy'>Listeria monocytogenes</span>. ¿Qué cambias?",
+ "options": [
+  "Suspender la dexametasona",
+  "Suspender la ampicilina",
+  "Prolongar la dexametasona a 10 días",
+  "Cambiar la ampicilina por cefepima"
+ ],
+ "correct": 0,
+ "whyCorrect": "La dexametasona se asocia con mayor mortalidad en la neurolisteriosis: se suspende al confirmarla.",
+ "pearl": "La ampicilina es el tratamiento de elección. Las cefalosporinas no cubren Listeria.",
+ "trap": "Completar por inercia los 4 días de corticoide.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Dexametasona",
+   "texto": "should be discontinued because dexamethasone is associated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el corticoide empeora el pronóstico.",
+  "No: es el fármaco activo contra Listeria.",
+  "No: aumenta la exposición a un fármaco dañino.",
+  "No: las cefalosporinas no actúan sobre Listeria."
+ ]
+},
+{
+ "id": "mi-c1003",
+ "tipo": "conducta",
+ "topic": "Infectología · Meningitis bacteriana: alergia a penicilina y listeria",
+ "difficulty": "avanzada",
+ "src": "jama_meningitis22",
+ "vignette": "Mujer de 66 años con linfoma y neurolisteriosis confirmada. Tiene antecedente de <span class='hy'>anafilaxia con penicilina</span>. ¿Qué antibiótico eliges?",
+ "options": [
+  "Ceftriaxona en dosis altas",
+  "Vancomicina intravenosa",
+  "Trimetoprim-sulfametoxazol",
+  "Aztreonam más rifampicina"
+ ],
+ "correct": 2,
+ "whyCorrect": "El trimetoprim-sulfametoxazol es la alternativa en neurolisteriosis con alergia a penicilina. Llega bien al líquido cefalorraquídeo.",
+ "pearl": "Vigila potasio, creatinina y hemograma.",
+ "trap": "Elegir ceftriaxona: Listeria tiene resistencia natural.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Tratamiento empírico",
+   "texto": "sulfamethoxazole can be used in patientsneurolisteriosis with allergy to penicillin"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: Listeria es resistente a las cefalosporinas.",
+  "No: falla con frecuencia en la meningitis por Listeria.",
+  "Correcta: es la alternativa recomendada.",
+  "No: actúa solo sobre gramnegativos."
+ ]
+},
+{
+ "id": "mi-c1004",
+ "tipo": "datos",
+ "topic": "Infectología · Meningitis bacteriana: puntaje en el niño",
+ "difficulty": "avanzada",
+ "src": "jama_meningitis22",
+ "vignette": "Niño de 7 años con fiebre y cefalea. Líquido cefalorraquídeo: 180 células con 40% de neutrófilos, proteínas de 55 mg/dL y Gram negativo. Neutrófilos en sangre de 6.200/µL. <span class='hy'>No convulsionó</span>. ¿Cuál es su puntaje de meningitis bacteriana?",
+ "options": [
+  "0 puntos",
+  "1 punto",
+  "2 puntos",
+  "3 puntos"
+ ],
+ "correct": 0,
+ "whyCorrect": "No cumple ningún criterio: Gram positivo, proteínas mayores de 80 mg/dL, neutrófilos altos en sangre o en líquido, ni convulsión.",
+ "pearl": "Con 2 puntos o más se sospecha meningitis bacteriana. El Gram positivo vale 2.",
+ "trap": "Sumar un punto por cualquier neutrófilo en el líquido: el corte es mayor de 1.000/µL.",
+ "cita": [
+  {
+   "donde": "JAMA 2022, meningitis bacteriana, Puntaje de meningitis bacteriana",
+   "texto": "2 points suggests bacterial meningitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el riesgo de causa bacteriana es muy bajo.",
+  "No: ningún dato supera su punto de corte.",
+  "No: exigiría Gram positivo o dos criterios.",
+  "No: exigiría tres criterios o Gram positivo con otro."
+ ]
 }
 ],
   "fichas": [

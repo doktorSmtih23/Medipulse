@@ -9389,6 +9389,223 @@ MP_CONTENIDO.agregar({
   "No: es la mitad del valor informado.",
   "Correcta: es la cifra informada."
  ]
+},
+{
+ "id": "gin-c287",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hormonas y trombosis: menopausia y trombosis previa",
+ "difficulty": "dificil",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 53 años con sofocos intensos y útero. Tuvo una <span class='hy'>trombosis venosa hace 8 años</span> y ya no recibe anticoagulante. No quiere alternativas no hormonales. ¿Qué esquema tiene menor riesgo trombótico?",
+ "options": [
+  "Estradiol oral y noretisterona",
+  "Estrógenos equinos y medroxiprogesterona",
+  "Estradiol transdérmico y progesterona micronizada",
+  "Tibolona y estriol oral"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estradiol transdérmico evita el primer paso hepático y no aumentó la recurrencia. La progesterona micronizada tiene bajo riesgo trombótico.",
+ "pearl": "El estrógeno oral multiplicó por 7 la recurrencia en mujeres con trombosis previa.",
+ "trap": "Pensar que todas las vías del estrógeno tienen igual riesgo.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Puntos clave",
+   "texto": "therapy, transdermal estradiol is preferred. Micronized progesterone is associated with a low thrombotic risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía oral aumentó la recurrencia.",
+  "No: es la combinación con mayor efecto procoagulante.",
+  "Correcta: combina la vía y el progestágeno más seguros.",
+  "No: usa vía oral y no es la opción preferida."
+ ]
+},
+{
+ "id": "gin-c288",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hormonas y trombosis: trombosis mientras usa anticonceptivo",
+ "difficulty": "dificil",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 28 años con trombosis venosa profunda diagnosticada hoy. Usa <span class='hy'>anticonceptivo oral combinado</span> por sangrado menstrual abundante. Inicias rivaroxabán. ¿Qué haces con el anticonceptivo mientras dura la anticoagulación?",
+ "options": [
+  "Suspenderlo hoy por riesgo de progresión",
+  "Puede continuar durante la anticoagulación",
+  "Cambiarlo a medroxiprogesterona oral en dosis alta",
+  "Suspender el rivaroxabán e iniciar warfarina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con anticoagulación bien llevada es seguro continuar la hormona. Evita el sangrado abundante que puede causar el anticoagulante.",
+ "pearl": "Debe suspenderse o cambiarse por un método sin riesgo trombótico antes de terminar la anticoagulación.",
+ "trap": "Suspenderla de inmediato y provocar un sangrado uterino grave.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Trombosis previa",
+   "texto": "Data support the safety of continuing hor- mone therapy after VTE in cisgender women"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la anticoagulación controla ese riesgo.",
+  "Correcta: es seguro mientras reciba anticoagulante.",
+  "No: la dosis alta de progestágeno aumenta el riesgo trombótico.",
+  "No: no aporta beneficio."
+ ]
+},
+{
+ "id": "gin-c289",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hormonas y trombosis: duración de la anticoagulación",
+ "difficulty": "dificil",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 26 años con embolia pulmonar mientras usaba anticonceptivo oral combinado. Completó <span class='hy'>6 meses de apixabán</span> y ahora tiene un dispositivo de levonorgestrel. No tiene otros factores de riesgo. ¿Qué propones?",
+ "options": [
+  "Anticoagulación indefinida",
+  "Continuar 12 meses más",
+  "Cambiar a ácido acetilsalicílico de por vida",
+  "Suspender la anticoagulación"
+ ],
+ "correct": 3,
+ "whyCorrect": "La recurrencia después de una trombosis asociada a anticonceptivo es baja: 1,2 a 1,6 eventos por 100 personas al año.",
+ "pearl": "Lo permite que ya no usa estrógenos.",
+ "trap": "Tratarla como trombosis no provocada.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Puntos clave",
+   "texto": "can stop anticoagulant therapy after 3 to 6 months, as long as hormone therapy has been stopped"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de recurrencia es bajo.",
+  "No: no agrega beneficio en este caso.",
+  "No: no está indicado con riesgo bajo.",
+  "Correcta: ya se retiró el factor desencadenante."
+ ]
+},
+{
+ "id": "gin-c290",
+ "tipo": "datos",
+ "topic": "Ginecología · Hormonas y trombosis: método sin aumento del riesgo",
+ "difficulty": "residencia",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 37 años, con obesidad y madre con embolia pulmonar. Pide anticoncepción hormonal. ¿Qué método <span class='hy'>no aumenta el riesgo de trombosis venosa</span>?",
+ "options": [
+  "Dispositivo de levonorgestrel",
+  "Anillo vaginal combinado",
+  "Parche combinado",
+  "Acetato de medroxiprogesterona de depósito"
+ ],
+ "correct": 0,
+ "whyCorrect": "El dispositivo de levonorgestrel no aumenta el riesgo de trombosis venosa.",
+ "pearl": "Las píldoras de progestágeno en dosis baja tampoco lo aumentan, o lo hacen muy poco.",
+ "trap": "Creer que el inyectable trimestral es neutro: duplica el riesgo o más.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Progestágenos solos",
+   "texto": "The risk of VTE is not increased with the levo- norgestrel-releasing intrauterine system"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: no mostró aumento del riesgo.",
+  "No: su riesgo es similar o mayor que el de la píldora.",
+  "No: su riesgo es similar o mayor que el de la píldora.",
+  "No: se asocia con 2 a 5,7 veces más riesgo."
+ ]
+},
+{
+ "id": "gin-c291",
+ "tipo": "datos",
+ "topic": "Ginecología · Hormonas y trombosis: obesidad y píldora combinada",
+ "difficulty": "dificil",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 32 años con <span class='hy'>índice de masa corporal de 34</span>. Pregunta por la píldora combinada. Frente a una mujer de peso normal que no la usa, ¿cuánto aumenta su riesgo de trombosis venosa?",
+ "options": [
+  "Cerca de 2 veces",
+  "Cerca de 6 veces",
+  "Cerca de 12 veces",
+  "Cerca de 24 veces"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con obesidad y píldora combinada el riesgo fue 23,8 veces mayor. Con sobrepeso fue 11,6 veces mayor.",
+ "pearl": "Los factores de riesgo se multiplican, no solo se suman.",
+ "trap": "Usar el riesgo promedio de la píldora, 3,5 veces, sin mirar el peso.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Factores de riesgo",
+   "texto": "(BMI, 25 to <30) who used oral contraceptives and 23.8 times as high among those with obesity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subestima el efecto combinado.",
+  "No: subestima el efecto combinado.",
+  "No: es el valor con sobrepeso.",
+  "Correcta: la obesidad multiplica el riesgo."
+ ]
+},
+{
+ "id": "gin-c292",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hormonas y trombosis: cirugía mayor",
+ "difficulty": "avanzada",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 35 años que usa anticonceptivo combinado. Tendrá una <span class='hy'>cirugía mayor en 5 días</span> y necesita anticoncepción. No hay tiempo para que el riesgo hormonal vuelva a la línea de base. ¿Qué conducta es la más adecuada?",
+ "options": [
+  "Suspenderlo hoy y operar sin profilaxis",
+  "Continuarlo y dar tromboprofilaxis",
+  "Aplazar la cirugía 6 semanas",
+  "Cambiarlo a estrógeno oral solo"
+ ],
+ "correct": 1,
+ "whyCorrect": "El efecto procoagulante tarda 2 a 4 semanas en desaparecer. Suspenderlo días antes no ayuda y expone a embarazo y sangrado.",
+ "pearl": "La recomendación tradicional es suspenderlo 4 a 6 semanas antes si se espera inmovilización prolongada.",
+ "trap": "Suspenderlo a última hora y creer que el riesgo ya bajó.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Perioperatorio",
+   "texto": "stopping therapy) and using throm- boprophylaxis, depending on the clinical sce- nario"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo no baja en 5 días y queda sin protección.",
+  "Correcta: controla el riesgo sin perder la anticoncepción.",
+  "No: retrasa la cirugía sin necesidad.",
+  "No: el estrógeno mantiene el riesgo."
+ ]
+},
+{
+ "id": "gin-c293",
+ "tipo": "conducta",
+ "topic": "Ginecología · Hormonas y trombosis: trombofilia familiar",
+ "difficulty": "avanzada",
+ "src": "nejm_hormonas26",
+ "vignette": "Mujer de 24 años sin antecedentes. Su hermana tuvo una trombosis y pide un <span class='hy'>examen de trombofilia antes de elegir anticonceptivo</span>. No quiere asumir riesgo de trombosis. ¿Qué le propones?",
+ "options": [
+  "Estudio completo y píldora si es negativo",
+  "Dímero D y píldora si es normal",
+  "Píldora de baja dosis con ácido acetilsalicílico",
+  "Método sin riesgo trombótico, sin estudio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El antecedente familiar aumenta el riesgo 2 a 4 veces aunque la trombofilia sea negativa. Si no acepta riesgo, el estudio no cambia la elección.",
+ "pearl": "El déficit de antitrombina, proteína C o proteína S es de alto riesgo. El factor V Leiden heterocigoto es de bajo riesgo.",
+ "trap": "Dar tranquilidad con un estudio de trombofilia negativo.",
+ "cita": [
+  {
+   "donde": "New England Journal of Medicine 2026, hormonas sexuales y trombosis, Factores de riesgo",
+   "texto": "Regardless of thrombophilia status, a family history of VTE increases the thrombotic risk by a factor of 2 to 4"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: un resultado negativo no elimina el riesgo familiar.",
+  "No: el dímero D no está validado para esto.",
+  "No: la aspirina no neutraliza ese riesgo.",
+  "Correcta: responde a su preferencia y evita un estudio inútil."
+ ]
 }
 ],
   "fichas": [
