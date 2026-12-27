@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"acta_salm26", t:"Antibiotic Treatment Duration for Salmonella Osteoarticular Infections in Children: A Systematic Review and Comparative Study (Højagergaard MA et al.)", r:"Acta Paediatr 2026;115(8):1625-1633. doi:10.1111/apa.70560", y:2026, k:"review", u:"https://doi.org/10.1111/apa.70560"},
+  {id:"pir_oai25", t:"Diagnosis and Management of Acute Osteoarticular Infections: Summary of New Guidelines (Shapiro K, Carrillo-Marquez MA, Arnold SR)", r:"Pediatr Rev 2025;46(5):258-266. doi:10.1542/pir.2023-006005", y:2025, k:"review", u:"https://doi.org/10.1542/pir.2023-006005"},
   {id:"schbul_fep26", t:"Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis (Hynes-Ryan C, Keating D, Carolan A, et al.)", r:"Schizophr Bull 2026;52(2):sbag023. doi:10.1093/schbul/sbag023", y:2026, k:"guideline", u:"https://doi.org/10.1093/schbul/sbag023"},
   {id:"canmat_peri25", t:"CANMAT 2024 Clinical Practice Guideline for the Management of Perinatal Mood, Anxiety, and Related Disorders (Vigod SN, Frey BN, Clark CT, et al.)", r:"Can J Psychiatry 2025;70:429-489. doi:10.1177/07067437241303031", y:2025, k:"guideline", u:"https://doi.org/10.1177/07067437241303031"},
   {id:"sga_cons23", t:"International Consensus Guideline on Small for Gestational Age: Etiology and Management From Infancy to Early Adulthood (Hokken-Koelega ACS, van der Steen M, Boguszewski MCS, et al.)", r:"Endocr Rev 2023;44:539-565. doi:10.1210/endrev/bnad002", y:2023, k:"guideline", u:"https://doi.org/10.1210/endrev/bnad002"},
