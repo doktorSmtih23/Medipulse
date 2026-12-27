@@ -12220,6 +12220,258 @@ MP_CONTENIDO.agregar({
   "No: es insuficiente ante sepsis.",
   "Correcta: hay sospecha de sepsis."
  ]
+},
+{
+ "id": "gin-c376",
+ "tipo": "conducta",
+ "topic": "Parto · Distocia de hombros: qué maniobra no hacer",
+ "difficulty": "basica",
+ "src": "dggg_hombro25",
+ "vignette": "Sale la cabeza fetal, se retrae contra el periné y la <span class='hy'>tracción suave no libera el hombro</span>. ¿Cuál de estas acciones está prohibida?",
+ "options": [
+  "Presión suprapúbica",
+  "Presión sobre el fondo uterino",
+  "Hiperflexión de los muslos maternos",
+  "Posición materna en cuatro puntos"
+ ],
+ "correct": 1,
+ "whyCorrect": "No debe aplicarse ninguna forma de presión fúndica, porque encaja más el hombro y aumenta las lesiones.",
+ "pearl": "Distocia de hombros: nunca presionar el fondo.",
+ "trap": "Confundir la presión suprapúbica con la presión fúndica.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: medidas generales",
+   "texto": "No form of fundal pressure must be applied"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una maniobra de primera línea.",
+  "Correcta: está contraindicada.",
+  "No: es la maniobra de McRoberts.",
+  "No: es la maniobra de Gaskin."
+ ]
+},
+{
+ "id": "gin-c377",
+ "tipo": "conducta",
+ "topic": "Parto · Distocia de hombros: medidas inmediatas con oxitocina",
+ "difficulty": "residencia",
+ "src": "dggg_hombro25",
+ "vignette": "Parto con oxitocina en infusión en el que se diagnostica <span class='hy'>distocia de hombros</span>. Además de pedir ayuda, ¿qué indicas?",
+ "options": [
+  "Suspender la oxitocina y rotar externamente la cabeza",
+  "Aumentar la oxitocina y pedir pujo sostenido",
+  "Mantener la oxitocina y traccionar la cabeza",
+  "Suspender la oxitocina y pedir que deje de pujar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se suspende la oxitocina, se pide a la gestante que no puje y se evitan la tracción forzada y la rotación externa adicional.",
+ "pearl": "Alto a la oxitocina y al pujo.",
+ "trap": "Intentar resolver con más fuerza.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: medidas generales",
+   "texto": "The parturient is asked to stop pushing and to breathe calmly"
+  },
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: medidas generales",
+   "texto": "Any ongoing oxytocin infusion must be discontinued"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la rotación de la cabeza debe evitarse.",
+  "No: agrava el encajamiento.",
+  "No: la tracción lesiona el plexo braquial.",
+  "Correcta: evita impactar más el hombro."
+ ]
+},
+{
+ "id": "gin-c378",
+ "tipo": "conducta",
+ "topic": "Parto · Distocia de hombros: McRoberts sin éxito",
+ "difficulty": "residencia",
+ "src": "dggg_hombro25",
+ "vignette": "Se realizó la maniobra de <span class='hy'>McRoberts sola sin liberar el hombro</span>. ¿Qué paso debe añadirse como mínimo en este momento?",
+ "options": [
+  "Presión fúndica suave",
+  "Presión suprapúbica",
+  "Maniobra de Zavanelli",
+  "Sinfisiotomía"
+ ],
+ "correct": 1,
+ "whyCorrect": "McRoberts combinado con presión suprapúbica tiene más éxito que McRoberts solo, y debe añadirse a más tardar cuando este fracasa.",
+ "pearl": "Si McRoberts falla: presión suprapúbica.",
+ "trap": "Saltar a maniobras de último recurso.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: presión suprapúbica",
+   "texto": "The addition of suprapubic pressure to the maneuver must be considered, at the latest if the McRoberts maneuver alone has not been successful"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la presión fúndica está prohibida.",
+  "Correcta: aumenta la tasa de éxito.",
+  "No: es un último recurso.",
+  "No: es un último recurso de menor peso."
+ ]
+},
+{
+ "id": "gin-c379",
+ "tipo": "conducta",
+ "topic": "Parto · Distocia de hombros: segunda línea con hombro posterior accesible",
+ "difficulty": "avanzada",
+ "src": "dggg_hombro25",
+ "vignette": "Fallan McRoberts y la presión suprapúbica. Al examen, el <span class='hy'>hombro posterior es accesible</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Reintroducir la cabeza y hacer cesárea",
+  "Intentar maniobras de rotación interna",
+  "Extraer el hombro y brazo posteriores",
+  "Fracturar la clavícula fetal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con el hombro posterior accesible, la primera maniobra de segunda línea es extraer el hombro y brazo posteriores, con éxito de 72 a 97% frente a 43 a 77% de la rotación.",
+ "pearl": "Hombro posterior accesible: primero el brazo posterior.",
+ "trap": "Preferir la rotación, que tiene menor éxito.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: segunda línea",
+   "texto": "If the posterior shoulder is accessible, the first second-line maneuver should consist of attempted delivery of the posterior shoulder and arm"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un último recurso.",
+  "No: se usa si el brazo no es accesible.",
+  "Correcta: es la de mayor éxito.",
+  "No: es un último recurso y causa lesión."
+ ]
+},
+{
+ "id": "gin-c380",
+ "tipo": "datos",
+ "topic": "Parto · Distocia de hombros: peso estimado para ofrecer cesárea en diabéticas",
+ "difficulty": "dificil",
+ "src": "dggg_hombro25",
+ "vignette": "Gestante con <span class='hy'>diabetes</span> a término con peso fetal estimado elevado. ¿A partir de qué peso estimado debe ofrecérsele cesárea para prevenir la distocia de hombros?",
+ "options": [
+  "4000 g",
+  "4500 g",
+  "4750 g",
+  "5000 g"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cesárea debe ofrecerse con peso estimado de 4500 g o más si hay diabetes, y de 5000 g o más si no la hay.",
+ "pearl": "Cesárea ofrecida: 4500 g en diabéticas, 5000 g sin diabetes.",
+ "trap": "Usar el umbral de las no diabéticas.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: cesárea primaria",
+   "texto": "diabetic pregnant women must be offered this option when the estimated fetal weight is 4500 g or above"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el umbral de consejería tras un episodio previo.",
+  "Correcta: es el umbral en diabetes.",
+  "No: no es un umbral definido.",
+  "No: es el umbral sin diabetes."
+ ]
+},
+{
+ "id": "gin-c381",
+ "tipo": "datos",
+ "topic": "Parto · Distocia de hombros: consejería tras un episodio previo",
+ "difficulty": "residencia",
+ "src": "dggg_hombro25",
+ "vignette": "Mujer que tuvo distocia de hombros en su primer parto pregunta por el <span class='hy'>riesgo de que se repita</span>. ¿Qué cifra le informas?",
+ "options": [
+  "1 a 2 %",
+  "10 a 15 %",
+  "30 a 40 %",
+  "60 a 70 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las mujeres con distocia de hombros previa deben saber que el riesgo de recurrencia es de 10 a 15%.",
+ "pearl": "Recurrencia: 10 a 15%.",
+ "trap": "Decirle que el riesgo es igual al de la población general.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: antecedente",
+   "texto": "the risk of recurrence is 10 – 15%"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: subestima el riesgo real.",
+  "Correcta: es la cifra recomendada.",
+  "No: sobreestima el riesgo.",
+  "No: sobreestima mucho el riesgo."
+ ]
+},
+{
+ "id": "gin-c382",
+ "tipo": "diagnostico",
+ "topic": "Parto · Distocia de hombros: complicaciones maternas",
+ "difficulty": "residencia",
+ "src": "dggg_hombro25",
+ "vignette": "Parto resuelto tras maniobras por distocia de hombros. En el posparto inmediato, ¿qué dos <span class='hy'>complicaciones maternas</span> debes buscar?",
+ "options": [
+  "Preeclampsia posparto y trombosis venosa",
+  "Rotura uterina y embolia de líquido amniótico",
+  "Inversión uterina y retención de placenta",
+  "Desgarro perineal grave y hemorragia posparto"
+ ],
+ "correct": 3,
+ "whyCorrect": "La distocia de hombros aumenta el riesgo de desgarros de tercer y cuarto grado y de hemorragia posparto; debe examinarse el esfínter anal.",
+ "pearl": "Tras la distocia: revisar esfínter y sangrado.",
+ "trap": "Centrarse solo en el neonato.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: complicaciones maternas",
+   "texto": "Shoulder dystocia increases the risk of third and fourth-degree lacerations and postpartum hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no derivan de la distocia.",
+  "No: no son las complicaciones características.",
+  "No: no se asocian de forma típica.",
+  "Correcta: son las descritas."
+ ]
+},
+{
+ "id": "gin-c383",
+ "tipo": "diagnostico",
+ "topic": "Parto · Distocia de hombros: presentación más frecuente del daño neonatal",
+ "difficulty": "avanzada",
+ "src": "dggg_hombro25",
+ "vignette": "Recién nacido tras distocia de hombros que <span class='hy'>no moviliza un brazo</span>. ¿Cuál es la lesión más frecuente en este contexto?",
+ "options": [
+  "Fractura de húmero",
+  "Parálisis braquial de Klumpke",
+  "Parálisis braquial de Erb",
+  "Encefalopatía hipóxico-isquémica"
+ ],
+ "correct": 2,
+ "whyCorrect": "Entre las complicaciones neonatales, la parálisis de Erb es la más frecuente (60%), seguida de la fractura de clavícula (39%).",
+ "pearl": "Lo típico: parálisis de Erb.",
+ "trap": "Pensar primero en la parálisis de Klumpke, que es rara.",
+ "cita": [
+  {
+   "donde": "DGGG/OEGGG/SGGG, distocia de hombros: complicaciones del neonato",
+   "texto": "Erbʼs palsy, also known as brachial plexus injury (60%)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es poco frecuente.",
+  "No: es mucho menos común.",
+  "Correcta: es la más frecuente.",
+  "No: no explica la parálisis aislada de un brazo."
+ ]
 }
 ],
   "fichas": [
