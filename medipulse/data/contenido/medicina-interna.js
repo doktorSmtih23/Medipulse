@@ -37109,6 +37109,1409 @@ MP_CONTENIDO.agregar({
   "No: es vasodilatador.",
   "No: reduce el volumen."
  ]
+},
+{
+ "id": "mi-c1144",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Budd-Chiari: presentación aguda",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Mujer de 31 años, usuaria de anticonceptivos orales, con <span class='hy'>ascitis dolorosa de inicio reciente</span> y hepatomegalia. No toma alcohol. ¿Cuál es el diagnóstico que debes descartar de entrada?",
+ "options": [
+  "Trombosis de las venas suprahepáticas",
+  "Cirrosis biliar primaria",
+  "Colecistitis aguda litiásica",
+  "Peritonitis bacteriana espontánea"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ascitis dolorosa de aparición nueva es propia del síndrome de Budd-Chiari agudo, por obstrucción del drenaje venoso hepático.",
+ "pearl": "Los anticonceptivos suman riesgo, a menudo sobre una trombofilia de base.",
+ "trap": "Asumir cirrosis en una paciente joven sin factores para ella.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Presentación",
+   "texto": "New onset painful ascites in acute BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cuadro típico de Budd-Chiari agudo.",
+  "No: no cursa con ascitis dolorosa súbita.",
+  "No: no explica la ascitis.",
+  "No: aparece sobre ascitis previa."
+ ]
+},
+{
+ "id": "mi-c1145",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: método diagnóstico",
+ "difficulty": "basica",
+ "src": "ajg_budd26",
+ "vignette": "Ante la sospecha de obstrucción de las venas suprahepáticas, ¿cuál es la <span class='hy'>modalidad principal</span> para confirmar el diagnóstico y planear el tratamiento?",
+ "options": [
+  "Biopsia hepática percutánea",
+  "Endoscopia digestiva alta",
+  "Imagen vascular hepática",
+  "Elastografía de transición"
+ ],
+ "correct": 2,
+ "whyCorrect": "La imagen es el método principal; la ecografía Doppler es la puerta de entrada, y la biopsia queda para estadificar o si la imagen no es concluyente.",
+ "pearl": "La resonancia ayuda a ver colaterales y nódulos.",
+ "trap": "Ir directo a biopsia.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Diagnóstico",
+   "texto": "Imaging is the primary modality to diagnose and plan a treatment strategy for BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la primera opción.",
+  "No: busca várices, no diagnostica.",
+  "Correcta: Doppler, complementado con TC o resonancia.",
+  "No: mide rigidez, no muestra la obstrucción."
+ ]
+},
+{
+ "id": "mi-c1146",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: papel de la biopsia",
+ "difficulty": "dificil",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Doppler y resonancia que muestran <span class='hy'>claramente</span> obstrucción de las venas suprahepáticas. Un residente propone biopsia antes de tratar. ¿Qué respondes?",
+ "options": [
+  "Es obligatoria para anticoagular",
+  "Reemplaza al estudio de trombofilia",
+  "Debe hacerse vía percutánea urgente",
+  "Solo si la imagen no es concluyente"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia se reserva para estadificar o cuando la imagen no es concluyente.",
+ "pearl": "Además, puncionar un hígado congestivo antes de anticoagular añade riesgo.",
+ "trap": "Pedir histología cuando la imagen ya responde.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Biopsia",
+   "texto": "liver biopsy is reserved for staging purposes or when imaging results are not conclusive"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la imagen basta.",
+  "No: responden preguntas distintas.",
+  "No: no hay urgencia de biopsia.",
+  "Correcta: es su indicación."
+ ]
+},
+{
+ "id": "mi-c1147",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: estudio etiológico",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Hombre de 38 años con síndrome de Budd-Chiari confirmado y hematocrito en el límite alto. ¿Qué causa de base <span class='hy'>se asocia con más frecuencia</span> y debes buscar?",
+ "options": [
+  "Neoplasia mieloproliferativa",
+  "Déficit adquirido de vitamina K",
+  "Hipertiroidismo",
+  "Hemocromatosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las neoplasias mieloproliferativas son el factor de riesgo más frecuente en las series occidentales; se busca la mutación JAK2 V617F.",
+ "pearl": "La hemoconcentración puede quedar enmascarada por la hipertensión portal.",
+ "trap": "Atribuir todo a los anticonceptivos y no estudiar más.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Etiología",
+   "texto": "the most common risk factor was MPNs"
+  },
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Mutación",
+   "texto": "JAK2 V617F mutation positive"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: con estudio de JAK2.",
+  "No: favorece sangrado, no trombosis.",
+  "No: no es causa típica.",
+  "No: produce sobrecarga de hierro, no trombosis venosa."
+ ]
+},
+{
+ "id": "mi-c1148",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Budd-Chiari: primario o secundario",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con obstrucción del drenaje hepático causada por <span class='hy'>compresión de un quiste hidatídico</span> grande. ¿Cómo se clasifica?",
+ "options": [
+  "Budd-Chiari primario",
+  "Budd-Chiari secundario",
+  "Síndrome de obstrucción sinusoidal",
+  "Hepatopatía congestiva cardíaca"
+ ],
+ "correct": 1,
+ "whyCorrect": "El Budd-Chiari secundario se debe a invasión tumoral, lesión quirúrgica o compresión extrínseca, como quistes hidatídicos o poliquistosis.",
+ "pearl": "El primario suele asociarse a trombofilias y neoplasias mieloproliferativas.",
+ "trap": "Buscar trombofilia como única explicación cuando hay compresión.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Secundario",
+   "texto": "extrinsic compression due to hydatid cysts or polycystic liver disease"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay una causa externa.",
+  "Correcta: compresión extrínseca.",
+  "No: afecta los sinusoides, no esta compresión.",
+  "No: la causa no es cardíaca."
+ ]
+},
+{
+ "id": "mi-c1149",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "ajg_budd26",
+ "vignette": "Paciente estable con Budd-Chiari recién diagnosticado y función hepática conservada. ¿Cuál es el <span class='hy'>primer escalón</span> del tratamiento?",
+ "options": [
+  "Trasplante hepático",
+  "Derivación portosistémica transyugular",
+  "Anticoagulación",
+  "Diuréticos como única medida"
+ ],
+ "correct": 2,
+ "whyCorrect": "El manejo es escalonado: primero anticoagulación, luego derivación portosistémica y finalmente trasplante.",
+ "pearl": "En la falla hepática aguda el escalonamiento puede no servir.",
+ "trap": "Saltar a un procedimiento invasivo sin anticoagular.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Escalones",
+   "texto": "starting with anticoagulation followed by portosystemic shunting and liver transplantation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el último escalón.",
+  "No: es para quien no responde.",
+  "Correcta: se inicia de entrada.",
+  "No: no tratan la trombosis."
+ ]
+},
+{
+ "id": "mi-c1150",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: ascitis refractaria",
+ "difficulty": "dificil",
+ "src": "ajg_budd26",
+ "vignette": "Paciente anticoagulado correctamente que persiste con <span class='hy'>ascitis refractaria</span>; la angioplastia no fue posible. ¿Qué sigue?",
+ "options": [
+  "Aumentar la dosis de anticoagulante",
+  "Suspender la anticoagulación",
+  "Paracentesis cada semana de forma indefinida",
+  "Derivación portosistémica transyugular"
+ ],
+ "correct": 3,
+ "whyCorrect": "La derivación transyugular está indicada ante falla del tratamiento médico o la angioplastia, ascitis refractaria o sangrado por várices.",
+ "pearl": "El trasplante queda para falla de la derivación o falla hepática.",
+ "trap": "Quedarse en paracentesis repetidas.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Derivación",
+   "texto": "Failure of medical (or angioplasty) treatment, refractory ascites, variceal bleeding"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no descomprime el hígado.",
+  "No: aumenta la retrombosis.",
+  "No: es paliativa y no resuelve.",
+  "Correcta: descomprime el sistema portal."
+ ]
+},
+{
+ "id": "mi-c1151",
+ "tipo": "datos",
+ "topic": "Hepatología · Budd-Chiari: duración de la anticoagulación",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Budd-Chiari que mejoró y pregunta cuánto tiempo seguirá anticoagulado. ¿Qué le respondes en la <span class='hy'>mayoría</span> de los casos?",
+ "options": [
+  "Durante 3 meses",
+  "Durante 6 meses",
+  "Durante 12 meses",
+  "De por vida"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría, incluidos los trasplantados, requiere anticoagulación de por vida por el alto riesgo de recurrencia.",
+ "pearl": "Se usa heparina de bajo peso molecular seguida de antagonistas de vitamina K; los anticoagulantes directos se usan cada vez más.",
+ "trap": "Tratarlo como una trombosis venosa provocada.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Duración",
+   "texto": "will need lifelong anticoagulation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "No: es insuficiente.",
+  "No: el riesgo persiste.",
+  "Correcta: el riesgo de recurrencia es alto."
+ ]
+},
+{
+ "id": "mi-c1152",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: vigilancia",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Budd-Chiari <span class='hy'>crónico</span> estable desde hace años, con múltiples nódulos regenerativos. ¿Qué vigilancia requiere?",
+ "options": [
+  "Ninguna, los nódulos son benignos",
+  "Biopsia anual de todos los nódulos",
+  "Vigilancia de hepatocarcinoma",
+  "Antígeno carcinoembrionario aislado"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la forma crónica se recomienda vigilar hepatocarcinoma con imagen y alfafetoproteína; una lesión sospechosa se biopsia.",
+ "pearl": "Nódulo de 3 cm o más, cambios de imagen o alza de alfafetoproteína son señales de alarma.",
+ "trap": "Asumir que todo nódulo es regenerativo.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Vigilancia",
+   "texto": "HCC surveillance should be performed in those with chronic BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede aparecer hepatocarcinoma.",
+  "No: solo las lesiones sospechosas.",
+  "Correcta: imagen más alfafetoproteína.",
+  "No: no es el marcador."
+ ]
+},
+{
+ "id": "mi-c1153",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: embarazo",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Mujer con Budd-Chiari estable y anticoagulada que desea embarazarse. ¿Qué consejo es correcto?",
+ "options": [
+  "El embarazo está contraindicado",
+  "Puede embarazarse, con vigilancia estrecha",
+  "Debe suspender toda anticoagulación",
+  "Requiere cesárea electiva por la enfermedad"
+ ],
+ "correct": 1,
+ "whyCorrect": "El embarazo no está contraindicado; los resultados maternos son favorables, los fetales siguen siendo pobres, y se prefiere el parto vaginal.",
+ "pearl": "La heparina de bajo peso molecular se considera segura en el embarazo.",
+ "trap": "Indicar cesárea, que aumenta sangrado y trombosis.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Embarazo",
+   "texto": "Pregnancy is not contraindicated in those with BCS"
+  },
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Parto",
+   "texto": "vaginal delivery should be encouraged in BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no lo está.",
+  "Correcta: con riesgo fetal explicado.",
+  "No: el riesgo de trombosis es alto.",
+  "No: se prefiere la vía vaginal."
+ ]
+},
+{
+ "id": "mi-c1154",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma indeterminada",
+ "difficulty": "basica",
+ "src": "abd_lepra22",
+ "vignette": "Niño de zona endémica con una <span class='hy'>mácula hipocrómica única con sensibilidad disminuida</span> y menos vello, sin otro hallazgo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Lepra indeterminada",
+  "Pitiriasis alba",
+  "Vitíligo segmentario",
+  "Pitiriasis versicolor"
+ ],
+ "correct": 0,
+ "whyCorrect": "La forma indeterminada suele ser una mácula hipocrómica con sensibilidad reducida, a veces con hipohidrosis o menos vello.",
+ "pearl": "Puede curar sola o evolucionar a las formas clásicas según la respuesta inmune.",
+ "trap": "Tratar como dermatitis sin explorar la sensibilidad.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Inicial",
+   "texto": "a small hypochromic macule with reduced sensitivity"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la hipoestesia la delata.",
+  "No: no altera la sensibilidad.",
+  "No: es acrómico y con sensibilidad normal.",
+  "No: descama y la sensibilidad está intacta."
+ ]
+},
+{
+ "id": "mi-c1155",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma tuberculoide",
+ "difficulty": "residencia",
+ "src": "abd_lepra22",
+ "vignette": "Adulto con <span class='hy'>dos placas anulares bien delimitadas</span>, anestésicas y sin vello; la biopsia muestra granulomas bien formados sin bacilos. ¿Qué forma es?",
+ "options": [
+  "Lepromatosa",
+  "Indeterminada",
+  "Borderline lepromatosa",
+  "Tuberculoide"
+ ],
+ "correct": 3,
+ "whyCorrect": "La tuberculoide cursa con una a cinco placas bien definidas, pérdida de sensibilidad y granulomas organizados con pocos o ningún bacilo.",
+ "pearl": "Refleja una respuesta celular Th1 fuerte.",
+ "trap": "Esperar muchos bacilos en toda lepra.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Tuberculoide",
+   "texto": "Tuberculoid leprosy has well-defined granulomas"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene múltiples lesiones y muchos bacilos.",
+  "No: es una mácula mal definida sin granulomas.",
+  "No: es de polo multibacilar.",
+  "Correcta: pocas lesiones, paucibacilar."
+ ]
+},
+{
+ "id": "mi-c1156",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma lepromatosa",
+ "difficulty": "residencia",
+ "src": "abd_lepra22",
+ "vignette": "Hombre con numerosas lesiones <span class='hy'>bilaterales</span>, nódulos e induración difusa de cara y orejas; la biopsia muestra macrófagos vacuolados repletos de bacilos. ¿Qué forma es?",
+ "options": [
+  "Tuberculoide",
+  "Borderline tuberculoide",
+  "Lepromatosa",
+  "Indeterminada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La lepromatosa tiene lesiones extensas y simétricas, predilección por zonas frías, células de Virchow y abundantes bacilos.",
+ "pearl": "Predomina la respuesta humoral Th2.",
+ "trap": "Confundirla con linfoma o dermatofibromas.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Lepromatosa",
+   "texto": "individuals with lepromatous leprosy have a large number of lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son pocas y sin bacilos.",
+  "No: cinco a diez lesiones, mejor contenidas.",
+  "Correcta: polo multibacilar.",
+  "No: es una lesión mínima."
+ ]
+},
+{
+ "id": "mi-c1157",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: reacción tipo 1",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Paciente con lepra borderline en tratamiento: sus placas se vuelven <span class='hy'>eritematosas y edematosas</span> y aparece dolor en el nervio cubital con pérdida de fuerza. ¿Qué es?",
+ "options": [
+  "Recaída por resistencia",
+  "Farmacodermia por rifampicina",
+  "Eritema nudoso leproso",
+  "Reacción reversa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción reversa es de inicio súbito en pacientes borderline, con empeoramiento de lesiones previas, aparición de nuevas y neuritis.",
+ "pearl": "Requiere tratamiento inmediato para evitar secuelas neurales.",
+ "trap": "Interpretarla como fracaso y suspender el tratamiento.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Reacción reversa",
+   "texto": "reversal reaction (RR) typically occurs in borderline patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la recaída es lenta e insidiosa.",
+  "No: no produce neuritis focal.",
+  "No: cursa con nódulos nuevos dolorosos y fiebre.",
+  "Correcta: hipersensibilidad tipo IV."
+ ]
+},
+{
+ "id": "mi-c1158",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: eritema nudoso leproso",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Hombre con lepra lepromatosa que desarrolla de forma brusca <span class='hy'>nódulos eritematosos dolorosos</span> en cara, tronco y extremidades, con fiebre y artritis. ¿Qué tiene?",
+ "options": [
+  "Reacción reversa",
+  "Eritema nudoso clásico",
+  "Eritema nudoso leproso",
+  "Vasculitis por dapsona"
+ ],
+ "correct": 2,
+ "whyCorrect": "El eritema nudoso leproso aparece en pacientes multibacilares con nódulos dolorosos de distribución amplia y compromiso sistémico.",
+ "pearl": "A diferencia del eritema nudoso clásico, no se limita a las piernas.",
+ "trap": "Llamarlo eritema nudoso común.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Eritema nudoso",
+   "texto": "is diagnosed when a multibacillary patient (BB, BL, or LL) abruptly develops erythematous papulonodular lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de formas borderline y empeora placas previas.",
+  "No: se limita a miembros inferiores.",
+  "Correcta: típico de multibacilares.",
+  "No: no explica el patrón en lepromatosa."
+ ]
+},
+{
+ "id": "mi-c1159",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: mecanismo de la reacción reversa",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "¿Qué mecanismo de hipersensibilidad explica la <span class='hy'>reacción reversa</span> de la lepra?",
+ "options": [
+  "Tipo I, mediada por IgE",
+  "Tipo II, citotóxica",
+  "Tipo III, por inmunocomplejos",
+  "Tipo IV, celular"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción reversa es una hipersensibilidad tipo IV por exacerbación de la respuesta celular contra el bacilo, con daño neural.",
+ "pearl": "El eritema nudoso leproso se relaciona con depósito de inmunocomplejos.",
+ "trap": "Intercambiar los mecanismos de las dos reacciones.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Mecanismo",
+   "texto": "RR is a type IV hypersensitivity reaction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no participa la IgE.",
+  "No: no hay citotoxicidad por anticuerpos.",
+  "No: se asocia al eritema nudoso leproso.",
+  "Correcta: es celular."
+ ]
+},
+{
+ "id": "mi-c1160",
+ "tipo": "conducta",
+ "topic": "Infectología · Lepra: diagnóstico",
+ "difficulty": "basica",
+ "src": "abd_lepra22",
+ "vignette": "Contacto de un caso con lesiones compatibles en zona endémica. ¿En qué se basa hoy principalmente el <span class='hy'>diagnóstico</span>?",
+ "options": [
+  "En una serología estandarizada",
+  "En la clínica dermatoneurológica",
+  "En el cultivo del bacilo",
+  "En la intradermorreacción de Mitsuda"
+ ],
+ "correct": 1,
+ "whyCorrect": "No hay prueba serológica estandarizada; el control se basa en el diagnóstico clínico precoz y el tratamiento, con apoyo de bacilosopia e histología.",
+ "pearl": "La PCR ayuda en casos difíciles.",
+ "trap": "Descartar la enfermedad por una serología negativa.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Control",
+   "texto": "based on early clinical diagnosis and treatment only"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está estandarizada.",
+  "Correcta: es la base.",
+  "No: el bacilo no crece en cultivo convencional.",
+  "No: no sirve para diagnosticar."
+ ]
+},
+{
+ "id": "mi-c1161",
+ "tipo": "conducta",
+ "topic": "Infectología · Lepra: serología en contactos",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "Contacto asintomático con prueba rápida <span class='hy'>anti-PGL-1 positiva</span> y examen dermatoneurológico normal. ¿Qué haces?",
+ "options": [
+  "Seguimiento anual",
+  "Iniciar poliquimioterapia completa",
+  "Biopsiar piel sana",
+  "Declararlo enfermo y aislar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un resultado positivo no equivale a lepra; sin alteraciones clínicas se sigue anualmente por si aparecen lesiones.",
+ "pearl": "En zonas endémicas puede reflejar infección subclínica.",
+ "trap": "Tratar un resultado serológico aislado.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Contactos",
+   "texto": "should be followed annually for the appearance of lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: vigilancia clínica.",
+  "No: no hay enfermedad demostrada.",
+  "No: sin lesión no hay qué biopsiar.",
+  "No: la prueba no define enfermedad."
+ ]
+},
+{
+ "id": "mi-c1162",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: PCR",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "En un paciente <span class='hy'>paucibacilar</span> con bacilosopia negativa, ¿cómo se comporta la PCR para M. leprae frente a las formas multibacilares?",
+ "options": [
+  "Su sensibilidad aumenta",
+  "Su sensibilidad disminuye",
+  "Su especificidad cae a la mitad",
+  "No cambia en nada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sensibilidad baja de alrededor de 72% en multibacilares a 45% en paucibacilares, con especificidad estable.",
+ "pearl": "Una PCR negativa no descarta la forma paucibacilar.",
+ "trap": "Usar la PCR para descartar.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), PCR",
+   "texto": "In paucibacillary patients, the sensitivity decreases to 45%, but specificity remains stable"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay menos bacilos.",
+  "Correcta: cae a cerca de 45%.",
+  "No: la especificidad se mantiene.",
+  "No: la sensibilidad sí cambia."
+ ]
+},
+{
+ "id": "mi-c1163",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: incubación",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Un paciente con lepra <span class='hy'>lepromatosa</span> niega contactos recientes. ¿Cuál es el período de incubación promedio estimado para esta forma?",
+ "options": [
+  "2 años",
+  "4 años",
+  "6 años",
+  "10 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "El período de incubación va de meses a décadas, con un promedio estimado de 10 años en la lepromatosa y 4 en la tuberculoide.",
+ "pearl": "La duplicación muy lenta del bacilo dificulta rastrear la exposición.",
+ "trap": "Buscar solo exposiciones recientes.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Incubación",
+   "texto": "with an estimated average time of 10 years for the lepromatous form and four years for the tuberculoid form"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado corto.",
+  "No: es el promedio de la forma tuberculoide.",
+  "No: no es el promedio descrito.",
+  "Correcta: promedio de la lepromatosa."
+ ]
+},
+{
+ "id": "mi-c1164",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: imagen previa",
+ "difficulty": "basica",
+ "src": "nejm_nodulo26",
+ "vignette": "Hombre de 61 años, exfumador, con un <span class='hy'>nódulo pulmonar sólido hallado de forma incidental</span> en una tomografía. Refiere que le tomaron otra tomografía de tórax hace tres años en otra institución. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Solicitar PET-CT para definir si hay actividad",
+  "Conseguir la tomografía previa y compararlas",
+  "Pedir biopsia transtorácica guiada por imagen",
+  "Repetir la tomografía dentro de tres meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Comparar con estudios previos es esencial para estimar el riesgo de malignidad, y puede cerrar el caso sin más pruebas.",
+ "pearl": "Un nódulo sólido estable durante dos años se considera benigno.",
+ "trap": "Pedir estudios nuevos antes de revisar los que ya existen.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Resumen",
+   "texto": "A comparison of current and previous imaging studies, when available, is essential to assess the risk of the nodule being malignant."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún no se conoce el comportamiento del nódulo.",
+  "Correcta: la estabilidad previa cambia la conducta.",
+  "No: es invasiva y prematura sin estimar el riesgo.",
+  "No: la información ya puede estar disponible."
+ ]
+},
+{
+ "id": "mi-c1165",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: estabilidad del sólido",
+ "difficulty": "basica",
+ "src": "nejm_nodulo26",
+ "vignette": "Mujer de 58 años con un nódulo <span class='hy'>sólido</span> de 6 mm que <span class='hy'>no ha cambiado en dos años y medio</span> de tomografías comparables. ¿Qué indica?",
+ "options": [
+  "No requiere más seguimiento del nódulo",
+  "Repetir tomografía cada año por cinco años",
+  "Solicitar PET-CT para descartar un tumor",
+  "Biopsia transtorácica antes de dar el alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los nódulos sólidos estables por dos años se consideran benignos.",
+ "pearl": "Los subsólidos necesitan más tiempo de estabilidad antes de darlos por benignos.",
+ "trap": "Extender indefinidamente la vigilancia de un nódulo sólido estable.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Resumen",
+   "texto": "Solid nodules that have been stable for 2 years are considered to be benign, whereas subsolid nodules require a longer period of stability to be considered benign."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple el tiempo de estabilidad.",
+  "No: esa vigilancia es para otros escenarios.",
+  "No: no hay indicio que lo justifique.",
+  "No: el riesgo de un procedimiento no se compensa."
+ ]
+},
+{
+ "id": "mi-c1166",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: estabilidad del subsólido",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Paciente con un nódulo en <span class='hy'>vidrio esmerilado puro</span> pregunta cuánto tiempo, como mínimo, debe permanecer estable para considerarlo benigno. ¿Qué responde?",
+ "options": [
+  "1 año",
+  "2 años",
+  "3 años",
+  "4 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "El crecimiento de los subsólidos malignos es más lento, por lo que se exige una estabilidad de al menos cuatro años.",
+ "pearl": "Para los sólidos bastan dos años.",
+ "trap": "Aplicar el plazo de los nódulos sólidos a uno subsólido.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Puntos clave",
+   "texto": "subsolid nodules require a longer period of stability (≥4 years) before they can be considered benign"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para un nódulo subsólido.",
+  "No: es el plazo de los nódulos sólidos.",
+  "No: todavía no alcanza el plazo propuesto.",
+  "Correcta: es el plazo exigido a los subsólidos."
+ ]
+},
+{
+ "id": "mi-c1167",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: bajo riesgo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Hombre de 50 años con un nódulo sólido de <span class='hy'>6 mm</span> y un riesgo estimado de cáncer <span class='hy'>menor del 10%</span>. ¿Qué estrategia se recomienda?",
+ "options": [
+  "Resección quirúrgica por toracoscopia",
+  "PET-CT para caracterizar el nódulo",
+  "Broncoscopia de navegación con biopsia",
+  "Vigilancia con tomografías programadas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con riesgo bajo se recomienda vigilancia tomográfica; estos nódulos suelen ser muy pequeños para PET-CT o para biopsia fiable.",
+ "pearl": "Se busca crecimiento o cambios morfológicos.",
+ "trap": "Pedir PET-CT en un nódulo que no alcanza el tamaño para evaluarlo.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "CT surveillance is generally recommended. Nodules in this group are commonly less than 8 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es desproporcionado con ese riesgo.",
+  "No: es demasiado pequeño para evaluarlo así.",
+  "No: la muestra sería poco fiable a ese tamaño.",
+  "Correcta: permite detectar crecimiento sin daño."
+ ]
+},
+{
+ "id": "mi-c1168",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: crecimiento",
+ "difficulty": "dificil",
+ "src": "nejm_nodulo26",
+ "vignette": "En el control, un nódulo sólido pasó de 6,0 a 6,5 mm de diámetro. ¿Qué <span class='hy'>aumento mínimo de diámetro</span> se sugiere como umbral para hablar de crecimiento?",
+ "options": [
+  "0,2 a 0,5 mm",
+  "1,5 a 2 mm",
+  "4 a 5 mm",
+  "8 a 10 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere como umbral un aumento de 1,5 a 2 mm de diámetro, o del 25% del volumen.",
+ "pearl": "La volumetría es más sensible para cáncer que el diámetro, aunque menos específica.",
+ "trap": "Llamar crecimiento a una variación dentro del error de medición.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "Suggested thresholds for growth are an increase of 1.5 to 2 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa variación no alcanza el umbral.",
+  "Correcta: es el umbral sugerido por diámetro.",
+  "No: esperar tanto retrasa el diagnóstico.",
+  "No: ese cambio es muy superior al umbral."
+ ]
+},
+{
+ "id": "mi-c1169",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: riesgo intermedio",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Mujer de 66 años, fumadora, con un nódulo sólido de <span class='hy'>12 mm</span> y riesgo estimado de cáncer del <span class='hy'>35%</span>. ¿Qué examen es apropiado para caracterizarlo?",
+ "options": [
+  "Vigilancia tomográfica anual sin más pruebas",
+  "Radiografía de tórax de control en un año",
+  "PET-CT con fluorodesoxiglucosa",
+  "Marcadores tumorales en sangre"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los nódulos de riesgo intermedio (10 a 70%) de al menos 8 mm pueden evaluarse con PET-CT; la biopsia es otra opción.",
+ "pearl": "Después del PET-CT se vuelve a estimar el riesgo.",
+ "trap": "Vigilar sin más un nódulo de riesgo intermedio.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "Nodules that have an intermediate risk of being lung cancer (defined as a risk of 10 to 70%) and are at least 8 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la vigilancia sola es para riesgo bajo.",
+  "No: no sirve para caracterizar el nódulo.",
+  "Correcta: es útil en este tamaño y riesgo.",
+  "No: no hay utilidad clínica demostrada."
+ ]
+},
+{
+ "id": "mi-c1170",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: PET en nódulo que crece",
+ "difficulty": "avanzada",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo sólido que <span class='hy'>creció de forma clara</span> en la vigilancia. Un colega propone PET-CT para decidir si es maligno según la captación. ¿Cuál es la objeción?",
+ "options": [
+  "Una captación baja no descarta cáncer en ese caso",
+  "El PET-CT no puede emplearse para estadificar",
+  "El PET-CT solo evalúa nódulos menores de 8 mm",
+  "Una captación baja permite dar el alta con seguridad"
+ ],
+ "correct": 0,
+ "whyCorrect": "En los nódulos que crecen la prevalencia de cáncer puede ser alta incluso sin captación; el PET-CT puede usarse para estadificar.",
+ "pearl": "El crecimiento pesa más que un PET negativo.",
+ "trap": "Tranquilizarse por un PET sin captación en un nódulo que crece.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "PET-CT is not indicated for characterizing growing nodules with respect to the risk of being malignant, among which the prevalence of cancer may be high"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el crecimiento ya indica riesgo alto.",
+  "No: sí puede usarse para estadificar.",
+  "No: se usa en nódulos de 8 mm o más.",
+  "No: sería un falso tranquilizador."
+ ]
+},
+{
+ "id": "mi-c1171",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: subsólido nuevo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Tomografía incidental con un <span class='hy'>nódulo parcialmente sólido</span> no conocido antes, en un paciente que tuvo una infección respiratoria reciente. ¿Qué es lo más adecuado?",
+ "options": [
+  "Llevar de una vez a lobectomía",
+  "Solicitar PET-CT esta semana",
+  "Repetir la tomografía en 3 a 6 meses",
+  "Dar de alta sin control posterior"
+ ],
+ "correct": 2,
+ "whyCorrect": "Parte de los subsólidos se resuelven solos, por lo que se repite la tomografía a los 3 a 6 meses para confirmar que persisten.",
+ "pearl": "La resolución sugiere una causa inflamatoria o infecciosa.",
+ "trap": "Operar un hallazgo que aún puede ser transitorio.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "a repeat CT scan after a 3- or 6-month interval is generally recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta confirmar que la lesión persiste.",
+  "No: no es el primer paso en este escenario.",
+  "Correcta: primero se confirma la persistencia.",
+  "No: los subsólidos persistentes tienen riesgo."
+ ]
+},
+{
+ "id": "mi-c1172",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: componente sólido nuevo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo en vidrio esmerilado que en el control anual <span class='hy'>desarrolla un componente sólido</span>. El paciente tiene buena reserva funcional. ¿Qué conducta corresponde?",
+ "options": [
+  "Continuar con controles cada dos años",
+  "Suspender la vigilancia por lento crecimiento",
+  "Iniciar antibiótico y repetir en un año",
+  "Considerar la cirugía definitiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "La aparición de un componente sólido implica alto riesgo de cáncer invasor y obliga a considerar cirugía en pacientes aptos.",
+ "pearl": "El vidrio esmerilado estable se vigila; el que cambia se trata.",
+ "trap": "Confundir un cambio de morfología con evolución benigna.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "pure ground-glass nodules that develop a new solid component are at high risk for invasive cancer and should be considered for definitive surgery in fit patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasaría el tratamiento de un probable cáncer.",
+  "No: el componente nuevo marca progresión.",
+  "No: no hay datos de infección.",
+  "Correcta: es de alto riesgo y el paciente es apto."
+ ]
+},
+{
+ "id": "mi-c1173",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: vidrio esmerilado puro",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo en <span class='hy'>vidrio esmerilado puro</span> persistente, sin componente sólido ni cambios. ¿Qué manejo se propone?",
+ "options": [
+  "Vigilancia anual durante al menos 4 años",
+  "Biopsia transtorácica de la lesión",
+  "Resección segmentaria programada",
+  "PET-CT cada seis meses por dos años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Suelen ser enfermedad preinvasora de curso indolente; en general no requieren biopsia ni resección, sino control anual.",
+ "pearl": "La aparición de un componente sólido cambia la conducta.",
+ "trap": "Tratar todo vidrio esmerilado como un cáncer que se debe operar.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "course and biopsy or resection is generally not indicated, but annual surveillance for at least 4 years is appropriate."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se vigila por su curso indolente.",
+  "No: en general no está indicada.",
+  "No: en general no está indicada.",
+  "No: el PET-CT no aporta en estas lesiones."
+ ]
+},
+{
+ "id": "mi-c1174",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: biopsia y neumotórax",
+ "difficulty": "dificil",
+ "src": "nejm_nodulo26",
+ "vignette": "Paciente con enfisema y un nódulo periférico de riesgo intermedio. Le preocupa el <span class='hy'>neumotórax</span>. Según el ensayo aleatorizado disponible, ¿qué opción de biopsia tiene menos ese riesgo?",
+ "options": [
+  "Punción transtorácica con aguja",
+  "Ambas tienen el mismo riesgo",
+  "Broncoscopia de navegación",
+  "Biopsia quirúrgica por toracoscopia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La exactitud fue similar, pero el neumotórax ocurrió en 3% con broncoscopia de navegación frente a 28% con punción transtorácica.",
+ "pearl": "La elección también depende del tamaño, la ubicación y la experiencia local.",
+ "trap": "Asumir que la punción transtorácica es claramente más exacta.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Estrategias de biopsia",
+   "texto": "pneumothorax occurred in 28% of transthoracic needle biopsies and 3% of navigational bronchoscopies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el neumotórax fue mucho más frecuente.",
+  "No: hubo una diferencia amplia entre ambas.",
+  "Correcta: tuvo mucha menos complicación.",
+  "No: es un procedimiento quirúrgico, no la comparada."
+ ]
+},
+{
+ "id": "mi-c1175",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: riesgo alto",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo sólido en crecimiento con riesgo estimado de cáncer <span class='hy'>mayor del 70%</span>, en un paciente apto para cirugía y sin confirmación histológica. ¿Qué es aceptable?",
+ "options": [
+  "Vigilar con tomografía cada año",
+  "Proponer biopsia quirúrgica diagnóstica",
+  "Exigir biopsia no quirúrgica positiva antes de operar",
+  "Indicar quimioterapia sin histología"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes seleccionados de alto riesgo se recomienda la biopsia quirúrgica sin confirmación preoperatoria.",
+ "pearl": "Una biopsia no quirúrgica negativa no baja lo suficiente el riesgo cuando la probabilidad previa es muy alta.",
+ "trap": "Frenar la cirugía hasta obtener una biopsia positiva.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Tratamiento",
+   "texto": "Surgical biopsy is recommended for selected patients with a high risk"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el tratamiento de un probable cáncer.",
+  "Correcta: es la vía aceptada en alto riesgo.",
+  "No: no es requisito en este grupo.",
+  "No: no se trata sin diagnóstico."
+ ]
+},
+{
+ "id": "mi-c1176",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: momento de la toma",
+ "difficulty": "basica",
+ "src": "afp_migra26",
+ "vignette": "Mujer de 29 años con migraña conocida. Suele esperar a que el dolor sea <span class='hy'>intenso</span> antes de tomar su analgésico y casi no le sirve. ¿Qué le recomienda?",
+ "options": [
+  "Esperar al vómito para saber que es migraña",
+  "Tomarlo solo si el dolor supera las cuatro horas",
+  "Duplicar la dosis cuando el dolor ya es intenso",
+  "Tomarlo al inicio del dolor, cuando aún es leve"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los medicamentos abortivos deben tomarse temprano en la fase de cefalea, mientras la intensidad es leve.",
+ "pearl": "Optimizar el momento va antes de cambiar de fármaco.",
+ "trap": "Reservar el tratamiento para cuando la crisis ya está establecida.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "Abortive medications should be taken early in the headache phase while headache intensity is mild."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa aún más la toma.",
+  "No: el retraso reduce la respuesta.",
+  "No: el problema es el momento, no la dosis.",
+  "Correcta: así es más eficaz el tratamiento."
+ ]
+},
+{
+ "id": "mi-c1177",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: durante el aura",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Hombre con migraña con aura toma su triptán apenas aparecen los <span class='hy'>destellos visuales</span>, antes del dolor, con pobre resultado. ¿Cuál es la explicación y el ajuste?",
+ "options": [
+  "El triptán se inactiva: cambiar a la vía rectal",
+  "El aura indica resistencia: suspender los triptanes",
+  "La dosis es baja: tomar el doble durante el aura",
+  "El triptán no actúa en el aura: tomarlo al empezar el dolor"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría de los fármacos, incluidos triptanes y AINE, no son eficaces en el pródromo ni en el aura.",
+ "pearl": "La excepción señalada es el ubrogepant, que parece útil antes de la cefalea.",
+ "trap": "Concluir que el fármaco falló cuando se tomó fuera de su ventana.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "Most medications, including triptans and nonsteroidal anti-inflammatory drugs (NSAIDs), are not effective in the prodrome or aura phase."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el problema no es la vía de absorción.",
+  "No: no se trata de resistencia.",
+  "No: más dosis en el aura tampoco sirve.",
+  "Correcta: la ventana útil es la fase de dolor."
+ ]
+},
+{
+ "id": "mi-c1178",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: vómito temprano",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Paciente cuyas crisis comienzan con <span class='hy'>náuseas y vómito precoz</span>, por lo que no retiene las tabletas. ¿Qué ajuste es el más adecuado?",
+ "options": [
+  "Cambiar a un opioide de liberación rápida",
+  "Insistir con la tableta y esperar a que ceda",
+  "Usar formulaciones no orales",
+  "Indicar profilaxis diaria y retirar el rescate"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con vómito temprano deben considerarse vías no orales: subcutánea, intranasal o supositorios.",
+ "pearl": "Los antieméticos asociados mejoran la náusea y el vómito.",
+ "trap": "Repetir una vía que el paciente no puede absorber.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "nonoral formulations such as subcutaneous injections,"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no resuelve la vía y suma riesgos.",
+  "No: la absorción oral ya está fallando.",
+  "Correcta: evitan el problema del vómito.",
+  "No: la profilaxis no reemplaza el rescate."
+ ]
+},
+{
+ "id": "mi-c1179",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: límite de triptanes",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Paciente que usa sumatriptán cada vez con más frecuencia. Para prevenir cefalea por uso excesivo, ¿cuál es el <span class='hy'>máximo de días al mes</span> recomendado para los triptanes?",
+ "options": [
+  "4 días",
+  "8 días",
+  "12 días",
+  "18 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Para triptanes y analgésicos combinados se recomienda no pasar de 2 días por semana ni de 8 días al mes.",
+ "pearl": "Para analgésicos simples y AINE el límite es 3 días por semana y 10 al mes.",
+ "trap": "Aplicar a los triptanes el límite de los analgésicos simples.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Uso excesivo",
+   "texto": "For triptans and combined analgesics, the recommendation is to limit use to 2 days per week and 8 days per month."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más restrictivo que lo recomendado.",
+  "Correcta: es el tope mensual propuesto.",
+  "No: supera el límite para triptanes.",
+  "No: favorece la cefalea por uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1180",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: límite de AINE",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Mujer que trata sus crisis solo con naproxeno pregunta cuántos <span class='hy'>días al mes</span> puede usarlo como máximo sin favorecer la cefalea por uso excesivo. ¿Qué responde?",
+ "options": [
+  "5 días",
+  "10 días",
+  "15 días",
+  "20 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda limitar analgésicos y AINE a 3 días por semana y 10 días al mes.",
+ "pearl": "Si se acerca al límite, hay que valorar profilaxis.",
+ "trap": "Creer que un AINE de venta libre no produce cefalea por uso excesivo.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Uso excesivo",
+   "texto": "limiting the use of analgesics and NSAIDs to 3 days per week and 10 days per month"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más estricto que la recomendación.",
+  "Correcta: es el tope mensual para AINE.",
+  "No: excede el límite propuesto.",
+  "No: el riesgo de cronificación es alto."
+ ]
+},
+{
+ "id": "mi-c1181",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: lactancia",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer de 31 años que <span class='hy'>amamanta</span> a su hijo de 3 meses consulta por una crisis de migraña. No tiene otros antecedentes. ¿Qué analgésico elige como primera opción?",
+ "options": [
+  "Butalbital con cafeína",
+  "Ergotamina",
+  "Tramadol",
+  "Ibuprofeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "El acetaminofén y los AINE son seguros para tratar la migraña durante la lactancia.",
+ "pearl": "La evidencia sobre la seguridad de los triptanes en la lactancia es escasa.",
+ "trap": "Suponer que la lactancia obliga a dejar la crisis sin tratamiento.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Lactancia",
+   "texto": "Acetaminophen and NSAIDs are safe for migraine treatment during lactation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el butalbital debe evitarse.",
+  "No: no es una primera opción segura.",
+  "No: los opioides no son de elección.",
+  "Correcta: es un AINE compatible."
+ ]
+},
+{
+ "id": "mi-c1182",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: recurrencia",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Paciente que responde bien al triptán, pero el dolor <span class='hy'>reaparece al día siguiente</span> con frecuencia. ¿Qué estrategia puede prevenir la recaída sin perder eficacia inicial?",
+ "options": [
+  "Agregar un AINE de liberación prolongada",
+  "Reducir la dosis del triptán a la mitad",
+  "Retrasar el triptán hasta el dolor intenso",
+  "Sumar un opioide a cada dosis de rescate"
+ ],
+ "correct": 0,
+ "whyCorrect": "Combinar el triptán con un AINE de liberación prolongada puede mantener la eficacia inicial y prevenir la recaída.",
+ "pearl": "Naratriptán o frovatriptán, de vida media larga, son otra opción, quizá con menos eficacia inicial.",
+ "trap": "Resolver la recaída con más demora o con opioides.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Recaída",
+   "texto": "Combining a triptan with an extended-release NSAID may preserve initial effectiveness and prevent relapse."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: prolonga el efecto del tratamiento.",
+  "No: bajaría la eficacia sin evitar la recaída.",
+  "No: tratar tarde empeora la respuesta.",
+  "No: suma riesgo de uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1183",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: crisis en urgencias",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer en urgencias con una crisis de migraña de <span class='hy'>cuatro días</span> que no cede con tratamiento oral. ¿Cuál de estos manejos parenterales tiene más probabilidad de ser eficaz?",
+ "options": [
+  "Morfina intravenosa en bolos repetidos",
+  "Ácido valproico oral en dosis altas",
+  "Metoclopramida intravenosa",
+  "Butalbital combinado con cafeína"
+ ],
+ "correct": 2,
+ "whyCorrect": "En urgencias, la proclorperazina o la metoclopramida intravenosas probablemente son eficaces; agregar dexametasona reduce la recurrencia.",
+ "pearl": "El sumatriptán subcutáneo supera a las vías orales en la crisis prolongada.",
+ "trap": "Recurrir a opioides o butalbital.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Estado migrañoso",
+   "texto": "intravenous prochlorperazine or metoclopramide are likely to be effective"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los opioides no son el tratamiento.",
+  "No: su beneficio es incierto y oral no aporta.",
+  "Correcta: es una opción parenteral eficaz.",
+  "No: el butalbital debe evitarse."
+ ]
+},
+{
+ "id": "mi-c1184",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: evitar recurrencia",
+ "difficulty": "avanzada",
+ "src": "afp_migra26",
+ "vignette": "Paciente con estado migrañoso que mejora en urgencias con antiemético intravenoso. Ha <span class='hy'>reconsultado por recaída</span> en episodios previos. ¿Qué agrega para reducirla?",
+ "options": [
+  "Dexametasona",
+  "Butalbital",
+  "Lidocaína oral",
+  "Diazepam en infusión"
+ ],
+ "correct": 0,
+ "whyCorrect": "Añadir dexametasona al tratamiento abortivo puede reducir la recaída y la recurrencia.",
+ "pearl": "La evidencia de los corticoides para el dolor persistente en sí es incierta.",
+ "trap": "Confundir el efecto sobre la recurrencia con un efecto analgésico inmediato.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Estado migrañoso",
+   "texto": "adding dexamethasone to abortive therapy can reduce migraine relapse and recurrence"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: disminuye la recaída tras el alta.",
+  "No: aumenta el riesgo de uso excesivo.",
+  "No: no tiene ese efecto descrito.",
+  "No: sedaría sin prevenir la recaída."
+ ]
+},
+{
+ "id": "mi-c1185",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: presión arterial y edad",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Hombre de 68 años con migraña, sin enfermedad vascular conocida, pide un triptán. Según la guía, ¿por debajo de qué <span class='hy'>presión arterial</span> se sugiere limitar su uso en adultos mayores?",
+ "options": [
+  "120/70 mm Hg",
+  "130/85 mm Hg",
+  "150/95 mm Hg",
+  "160/100 mm Hg"
+ ],
+ "correct": 1,
+ "whyCorrect": "En mayores se pueden usar triptanes sin enfermedad cardiovascular, cerebrovascular o arterial periférica, y se sugiere limitarlos a presiones menores de 130/85 mm Hg.",
+ "pearl": "El acetaminofén es primera línea en mayores sin hepatopatía, con menos de 3 g al día.",
+ "trap": "Formular un triptán sin medir la presión.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Adulto mayor",
+   "texto": "The guideline suggests limiting use to adults with blood pressure less than 130/85 mm Hg."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más estricto que el umbral sugerido.",
+  "Correcta: es el umbral que propone la guía.",
+  "No: ya excede lo sugerido.",
+  "No: implica hipertensión no controlada."
+ ]
+},
+{
+ "id": "mi-c1186",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: contraindicación",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Joven con crisis de migraña que cursan con <span class='hy'>debilidad motora reversible de un hemicuerpo</span>, ya estudiadas como migraña hemipléjica. ¿Qué fármaco conviene evitar?",
+ "options": [
+  "Acetaminofén",
+  "Metoclopramida",
+  "Sumatriptán",
+  "Ibuprofeno"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías recomiendan evitar los triptanes en la migraña hemipléjica o basilar, entre otras situaciones.",
+ "pearl": "También se evitan con ictus o cardiopatía recientes, angina vasoespástica o hipertensión no controlada.",
+ "trap": "Tratar la migraña hemipléjica como una migraña común.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Enfermedad vascular",
+   "texto": "guidelines recommend avoiding triptan use in patients with hemiplegic or basilar migraine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una opción segura.",
+  "No: puede usarse para náuseas.",
+  "Correcta: los triptanes se evitan aquí.",
+  "No: no está contraindicado por el aura motora."
+ ]
+},
+{
+ "id": "mi-c1187",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: migraña menstrual",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer con ciclos regulares y crisis <span class='hy'>limitadas a la menstruación</span>, intensas y prolongadas. ¿Qué prevención de corto plazo puede ofrecer?",
+ "options": [
+  "Frovatriptán desde poco antes y durante la regla",
+  "Butalbital a diario durante todo el ciclo menstrual",
+  "Ergotamina a diario desde la ovulación hasta la regla",
+  "Sumatriptán solo en el último día del sangrado"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prevención corta con naproxeno, ácido mefenámico, naratriptán o frovatriptán, desde unos días antes y durante la menstruación, puede ser eficaz.",
+ "pearl": "Los triptanes, con o sin AINE, sirven para la crisis menstrual aunque respondan menos.",
+ "trap": "Indicar fármacos de alto riesgo de uso excesivo como prevención.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Migraña menstrual",
+   "texto": "frovatriptan starting a few days prior and continuing through menses can be effective"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre la ventana predecible de riesgo.",
+  "No: el butalbital debe evitarse.",
+  "No: los ergóticos quedan de último recurso.",
+  "No: llega tarde para prevenir."
+ ]
+},
+{
+ "id": "mi-c1188",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: niños",
+ "difficulty": "basica",
+ "src": "afp_migra26",
+ "vignette": "Niño de 9 años con migraña episódica, sin vómito, que nunca ha recibido tratamiento específico. ¿Qué indica como rescate inicial?",
+ "options": [
+  "Un triptán subcutáneo",
+  "Un opioide débil",
+  "Un derivado ergotamínico",
+  "Ibuprofeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "En niños, el acetaminofén y el ibuprofeno son más eficaces que el placebo; los triptanes tienen evidencia limitada.",
+ "pearl": "La respuesta a placebo es alta en la infancia.",
+ "trap": "Comenzar por fármacos con evidencia limitada en niños.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Niños",
+   "texto": "Acetaminophen and ibuprofen are more effective than placebo in children."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el primer paso en este niño.",
+  "No: no se recomienda para la migraña.",
+  "No: no es apropiado como inicio.",
+  "Correcta: es de primera elección y eficaz."
+ ]
 }
 ],
   "fichas": [

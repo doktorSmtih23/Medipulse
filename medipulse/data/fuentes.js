@@ -4,6 +4,13 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_migra26", t:"Acute migraine treatment: guidelines from the International Headache Society", r:"Arnold MJ. Am Fam Physician 2026;113(2):196-198. Resumen de Puledda F et al. Cephalalgia 2024;44(8). doi:10.1177/03331024241252666", y:2026, k:"guideline", u:"https://doi.org/10.1177/03331024241252666"},
+  {id:"nejm_nodulo26", t:"Pulmonary nodules (Clinical Practice)", r:"Callister MEJ, Silvestri GA. N Engl J Med 2026;395:894-905. doi:10.1056/NEJMcp2515063", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2515063"},
+  {id:"pedrep_piloro25", t:"Minimally invasive versus open pyloromyotomy for infantile hypertrophic pyloric stenosis: insights from an updated systematic review and meta-analysis", r:"Al-Ansari AN et al. Pediatr Rep 2025;17(6):124. doi:10.3390/pediatric17060124", y:2025, k:"review", u:"https://doi.org/10.3390/pediatric17060124"},
+  {id:"ajps_piloro22", t:"Is there any benefit with pantoprazole treatment in infantile hypertrophic pyloric stenosis?", r:"Fourie N et al. Afr J Paediatr Surg 2022;19(1):52-55. doi:10.4103/ajps.AJPS_9_21", y:2022, k:"article", u:"https://doi.org/10.4103/ajps.AJPS_9_21"},
+  {id:"bjr_piloro22", t:"Diagnostic accuracy of palpation and ultrasonography for diagnosing infantile hypertrophic pyloric stenosis: a systematic review and meta-analysis", r:"van den Bunder FA et al. Br J Radiol 2022;95(1139):20211251. doi:10.1259/bjr.20211251", y:2022, k:"review", u:"https://doi.org/10.1259/bjr.20211251"},
+  {id:"abd_lepra22", t:"Leprosy: clinical and immunopathological characteristics (Froes LAR, Sotto MN, Trindade MAB)", r:"Anais Brasileiros de Dermatologia, 2022;97:338-347", y:2022, k:"review", u:"https://doi.org/10.1016/j.abd.2021.08.006"},
+  {id:"ajg_budd26", t:"Budd-Chiari Syndrome: Presentation, Management, and Prognosis (Amjad W, Thuluvath PJ)", r:"American Journal of Gastroenterology, 2026;121:1562-1575", y:2026, k:"review", u:"https://doi.org/10.14309/ajg.0000000000003886"},
   {id:"jama_pots26", t:"Postural Orthostatic Tachycardia Syndrome (POTS): A Review (Chung TH, Raj SR)", r:"JAMA, published online August 24, 2026", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.14809"},
   {id:"afp_piel26", t:"Skin and Soft Tissue Infections (Chambliss ML, Rumball A, Brown CM)", r:"American Family Physician, 2026;113:440-448", y:2026, k:"review"},
   {id:"ijd_sarna24", t:"Clinical practice guidelines for the diagnosis and treatment of scabies (Uzun S et al.)", r:"International Journal of Dermatology, 2024;63:1642-1656", y:2024, k:"guideline", u:"https://doi.org/10.1111/ijd.17327"},
