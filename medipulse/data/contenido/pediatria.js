@@ -11502,6 +11502,344 @@ MP_CONTENIDO.agregar({
   "No: es más propio del adulto.",
   "No: no es parte de su evolución."
  ]
+},
+{
+ "id": "ped-c351",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: soplo con características benignas",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 4 años, asintomática y con crecimiento normal. Se oye un soplo sistólico suave, <span class='hy'>vibratorio, que disminuye al ponerse de pie</span>, con segundo ruido normal. ¿Cuál es la interpretación más adecuada?",
+ "options": [
+  "Soplo inocente: tranquilizar sin estudios adicionales",
+  "Comunicación interventricular pequeña: pedir ecocardiograma",
+  "Miocardiopatía hipertrófica: restringir el ejercicio físico",
+  "Soplo dudoso: radiografía y electrocardiograma de control"
+ ],
+ "correct": 0,
+ "whyCorrect": "Niño asintomático, ruidos normales y soplo sistólico suave, vibratorio o musical que se atenúa al pasar de supino a bipedestación orientan a soplo inocente y no requiere más estudios.",
+ "pearl": "Soplo inocente: sistólico, suave, musical, baja al ponerse de pie.",
+ "trap": "Pedir estudios a todo soplo en un niño sano.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, soplo inocente",
+   "texto": "If clinical features suggest an innocent heart murmur (asymptomatic child; normal heart sounds; murmur is systolic, soft, vibratory or musical in quality; murmur is suppressed when changing position from supine to standing): provide reassurance that no further investigations are required"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reúne todas las características de benignidad.",
+  "No: ese defecto da un soplo rudo, no suave y musical.",
+  "No: en ella el soplo aumenta al ponerse de pie.",
+  "No: sin signos de alarma no se necesitan estudios."
+ ]
+},
+{
+ "id": "ped-c352",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: soplo que obliga a remitir",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 7 años sin síntomas, con buen rendimiento en educación física. En el control se ausculta un <span class='hy'>soplo diastólico</span> en el borde esternal izquierdo. ¿Qué conducta corresponde?",
+ "options": [
+  "Tranquilizar a la familia y reauscultar el próximo año",
+  "Indicar profilaxis con antibiótico y vigilar en consulta",
+  "Remitir a cardiología pediátrica para evaluación",
+  "Repetir el examen de pie y dar de alta si persiste igual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un soplo diastólico es signo de alarma, igual que el holosistólico, el de intensidad 3/6 o mayor y el de timbre rudo; se remite.",
+ "pearl": "Soplo diastólico en un niño: patológico hasta demostrar lo contrario.",
+ "trap": "Atribuirlo a soplo inocente porque el niño está asintomático.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, signos de alarma",
+   "texto": "intense (≥3/6) cardiac murmur, harsh quality of the murmur, a systolic click, a diastolic or holosystolic murmur"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, remisión",
+   "texto": "When there are red flags, refer for pediatric cardiology consultation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la ausencia de síntomas no vuelve benigno un soplo diastólico.",
+  "No: no hay indicación de profilaxis sin diagnóstico.",
+  "Correcta: el soplo diastólico es un signo de alarma.",
+  "No: su persistencia obliga a estudiar, no a dar de alta."
+ ]
+},
+{
+ "id": "ped-c353",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: segundo ruido desdoblado y fijo",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 5 años con infecciones respiratorias ocasionales. Tiene soplo sistólico suave en foco pulmonar y un <span class='hy'>segundo ruido ampliamente desdoblado y fijo</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Soplo inocente de flujo pulmonar de la infancia",
+  "Comunicación interauricular tipo ostium secundum",
+  "Comunicación interventricular restrictiva pequeña",
+  "Persistencia del conducto arterioso hemodinámica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El desdoblamiento amplio y fijo del segundo ruido es característico de la comunicación interauricular; el soplo pulmonar puede parecer inocente.",
+ "pearl": "Segundo ruido desdoblado fijo = buscar comunicación interauricular.",
+ "trap": "Quedarse con el soplo suave y llamarlo inocente sin oír el segundo ruido.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, hallazgos",
+   "texto": "The physical examination features of a wide fixed split S2, systolic pulmonary flow murmur, or diastolic rumble across the tricuspid valve can be subtle"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, parecido con el inocente",
+   "texto": "The systolic pulmonary flow murmur may resemble an innocent pulmonary flow murmur"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: en el soplo inocente el segundo ruido se comporta normal.",
+  "Correcta: el desdoblamiento fijo es su dato más orientador.",
+  "No: produce un soplo rudo y holosistólico paraesternal.",
+  "No: su soplo típico es continuo bajo la clavícula."
+ ]
+},
+{
+ "id": "ped-c354",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: lactante que no sube de peso",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Lactante a término de 6 semanas con taquipnea al comer y poca ganancia de peso. Tiene precordio hiperactivo, <span class='hy'>soplo holosistólico rudo y retumbo diastólico mitral</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Comunicación interauricular aislada de tamaño moderado",
+  "Coartación de la aorta con circulación colateral extensa",
+  "Comunicación interventricular grande con hiperflujo",
+  "Estenosis pulmonar leve con foramen oval permeable"
+ ],
+ "correct": 2,
+ "whyCorrect": "La comunicación interventricular grande da síntomas entre las 4 y 6 semanas, al caer la resistencia pulmonar, con soplo holosistólico rudo y retumbo mitral por hiperflujo.",
+ "pearl": "Falla de medro a las 4-6 semanas con soplo holosistólico: comunicación interventricular grande.",
+ "trap": "Pensar en comunicación interauricular, que rara vez descompensa tan pronto.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, momento de los síntomas",
+   "texto": "larger VSDs tend to manifest symptoms within four to six weeks in term infants"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, auscultación",
+   "texto": "A diastolic rumble heard in the mitral area (due to functional mitral stenosis)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele pasar inadvertida en el lactante y no da este soplo.",
+  "No: su signo principal es la diferencia de pulsos y presiones.",
+  "Correcta: edad, síntomas y auscultación corresponden.",
+  "No: la forma leve no causa falla de medro."
+ ]
+},
+{
+ "id": "ped-c355",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: recién nacido en choque sin soplo",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Neonato de 10 días, dado de alta sano, ingresa pálido, taquipneico y en choque, con sospecha de sepsis. No se oye soplo y los <span class='hy'>pulsos femorales son muy débiles</span>. ¿Qué diagnóstico se debe considerar de inmediato?",
+ "options": [
+  "Sepsis neonatal de inicio tardío como causa única",
+  "Coartación crítica de la aorta al cerrarse el ductus",
+  "Error innato del metabolismo con acidosis grave",
+  "Taquicardia supraventricular con bajo gasto"
+ ],
+ "correct": 1,
+ "whyCorrect": "La coartación crítica se manifiesta entre los 7 y 14 días, al cerrarse el conducto; no tiene soplo característico y suele confundirse con sepsis. Los femorales débiles la delatan.",
+ "pearl": "Choque a la segunda semana de vida: palpar femorales y pensar en lesión ductus dependiente.",
+ "trap": "Tratar solo la sepsis sin revisar pulsos.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, presentación",
+   "texto": "Infants with CoA typically become symptomatic between 7 and 14 days after birth, and they are often misdiagnosed as having sepsis"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, sin soplo",
+   "texto": "because there are no characteristic murmurs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede coexistir, pero no explica los femorales débiles.",
+  "Correcta: edad, choque y pulsos femorales débiles son típicos.",
+  "No: no produce asimetría de pulsos.",
+  "No: el caso no describe una frecuencia propia de taquiarritmia."
+ ]
+},
+{
+ "id": "ped-c356",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: presión alta en los brazos",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 9 años con presión arterial elevada en ambos brazos en dos consultas. Los <span class='hy'>pulsos femorales son débiles y retrasados</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Iniciar enalapril y controlar la presión en un mes",
+  "Tomar la presión en las piernas con manguito adecuado",
+  "Pedir ecografía renal con Doppler antes que nada",
+  "Indicar monitoreo ambulatorio de presión de 24 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con presión alta en brazos y femorales débiles y retrasados, el siguiente paso es medir la presión en las piernas con un manguito apropiado para buscar coartación.",
+ "pearl": "Niño hipertenso: palpar femorales y medir presión en las piernas.",
+ "trap": "Buscar causa renal sin haber explorado los miembros inferiores.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, siguiente paso",
+   "texto": "If the arm pressure is high and associated with weak and delayed femoral pulses, the next step is obtaining leg blood pressure with an appropriate-sized cuff"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tratar sin estudiar retrasa el diagnóstico de coartación.",
+  "Correcta: confirma el gradiente entre brazos y piernas.",
+  "No: es útil en otras causas, pero el examen apunta a la aorta.",
+  "No: ya está documentada en consulta y falta explicar los pulsos."
+ ]
+},
+{
+ "id": "ped-c357",
+ "tipo": "datos",
+ "topic": "Cardiología · Examen cardiovascular en niños: cuántos soplos son patológicos",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Una madre pregunta, angustiada, si el <span class='hy'>soplo</span> que le oyeron a su hijo sano significa que tiene una enfermedad del corazón. ¿Qué proporción de los soplos en niños representa patología cardíaca?",
+ "options": [
+  "Cerca del 1 %",
+  "Cerca del 10 %",
+  "Cerca del 30 %",
+  "Cerca del 50 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "Solo alrededor del 1 % de los soplos corresponde a patología cardíaca; la tarea es reconocer los signos que distinguen ese grupo.",
+ "pearl": "La gran mayoría de los soplos pediátricos son inocentes.",
+ "trap": "Asumir que un soplo equivale a cardiopatía.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, frecuencia",
+   "texto": "only 1% of heart murmurs represent cardiac pathology"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la proporción que informa la revisión.",
+  "No: sobrestima varias veces la frecuencia real.",
+  "No: está muy por encima de lo descrito.",
+  "No: la mitad de los soplos no es patológica."
+ ]
+},
+{
+ "id": "ped-c358",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: cansancio, vómito y hepatomegalia",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Adolescente de 13 años con vómito, dolor abdominal y fatiga tras un cuadro viral. Lo manejaron dos veces como gastroenteritis. Tiene <span class='hy'>taquicardia en reposo y hepatomegalia</span>. ¿Qué diagnóstico hay que descartar?",
+ "options": [
+  "Gastroenteritis viral con deshidratación persistente",
+  "Apendicitis aguda de localización subhepática",
+  "Insuficiencia cardíaca, por posible miocarditis",
+  "Hepatitis aguda con náuseas y astenia intensas"
+ ],
+ "correct": 2,
+ "whyCorrect": "En adolescentes la falla cardíaca se presenta a menudo con síntomas digestivos. La hepatomegalia, rara en niños, y la taquicardia en reposo la sugieren.",
+ "pearl": "Vómito más taquicardia más hepatomegalia tras un virus: pensar en el corazón.",
+ "trap": "Repetir el rótulo de gastroenteritis sin revisar signos vitales.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, síntomas digestivos",
+   "texto": "Gastroenterological symptoms are more prevalent in adolescents"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, hepatomegalia",
+   "texto": "hepatomegaly can be helpful as it is uncommon in children and more specific to HF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica la taquicardia en reposo con hepatomegalia.",
+  "No: el cuadro no tiene dolor focal ni evolución quirúrgica.",
+  "Correcta: la presentación digestiva es típica a esta edad.",
+  "No: sin ictericia ni más datos no explica la taquicardia."
+ ]
+},
+{
+ "id": "ped-c359",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: dolor torácico reproducible",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 12 años con dolor torácico punzante que <span class='hy'>empeora al mover el brazo y no aparece con el ejercicio</span>. Historia personal y familiar, examen físico y electrocardiograma son normales. ¿Qué conducta es apropiada?",
+ "options": [
+  "Tranquilizar y no solicitar estudios adicionales",
+  "Pedir ecocardiograma antes de autorizar deporte",
+  "Medir troponina seriada en el servicio de urgencias",
+  "Colocar Holter de 24 horas y restringir actividad"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con dolor de características no cardíacas y antecedentes, examen y electrocardiograma normales se puede excluir patología cardíaca y basta tranquilizar.",
+ "pearl": "Dolor torácico pediátrico: casi nunca cardíaco si historia, examen y ECG son normales.",
+ "trap": "Escalar estudios por el temor que genera el síntoma.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, exclusión",
+   "texto": "cardiac pathology is excluded when the patient’s personal and family history, physical examination, and ECG are normal"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, dolor no cardíaco",
+   "texto": "pain with motion/cough, bilateral distribution, non-exertional chest pain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el patrón es musculoesquelético y todo es normal.",
+  "No: no hay signo de alarma que lo justifique.",
+  "No: no hay sospecha de isquemia ni de miocarditis.",
+  "No: no hay palpitaciones ni síncope que motiven monitoreo."
+ ]
+},
+{
+ "id": "ped-c360",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: lectura automática del electrocardiograma",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 11 años evaluado antes de ingresar a un equipo, con un tío fallecido súbitamente a los 30 años. El <span class='hy'>equipo de electrocardiografía imprime «normal»</span>. ¿Qué corresponde hacer?",
+ "options": [
+  "Autorizar el deporte con base en el informe automático",
+  "Repetir el trazo hasta que dos informes automáticos coincidan",
+  "Que lo lea un médico entrenado y remitir a cardiología",
+  "Autorizar solo deporte no competitivo sin más estudios"
+ ],
+ "correct": 2,
+ "whyCorrect": "El analizador computarizado no es confiable en niños, y el antecedente de muerte súbita familiar antes de los 50 años obliga a valoración por cardiología pediátrica.",
+ "pearl": "En niños, el electrocardiograma lo lee una persona entrenada.",
+ "trap": "Confiar en la etiqueta automática del equipo.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, lectura",
+   "texto": "The computer analyzer of the ECG should not be used, as it is unreliable in children"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, antecedente familiar",
+   "texto": "A positive response to one of the above questions should prompt further investigation by a pediatric cardiologist"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el informe automático no es confiable a esta edad.",
+  "No: repetir la lectura de máquina no corrige su limitación.",
+  "Correcta: lectura experta y estudio por el antecedente familiar.",
+  "No: el riesgo familiar exige estudio antes de decidir."
+ ]
 }
 ],
   "fichas": [

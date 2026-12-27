@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ps_cushing21", t:"Consensus on diagnosis and management of Cushing's disease: a guideline update (Fleseriu M et al.)", r:"Lancet Diabetes Endocrinol, 2021;9(12):847-875", y:2021, k:"guideline", u:"https://doi.org/10.1016/S2213-8587(21)00235-7"},
+  {id:"karatza_cardio25", t:"Missed or delayed diagnosis of heart disease by the general pediatrician (Karatza AA et al.)", r:"Children (Basel), 2025;12(3):366", y:2025, k:"review", u:"https://doi.org/10.3390/children12030366"},
   {id:"esicm_sdra23", t:"ESICM guidelines on acute respiratory distress syndrome (Grasselli G et al.)", r:"Intensive Care Med, 2023;49(7):727-759", y:2023, k:"guideline", u:"https://doi.org/10.1007/s00134-023-07050-7"},
   {id:"ers_hfnc22", t:"ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure (Oczkowski S et al.)", r:"Eur Respir J, 2022;59(4):2101574", y:2022, k:"guideline", u:"https://doi.org/10.1183/13993003.01574-2021"},
   {id:"ats_nirs26", t:"Noninvasive respiratory support for adult patients with acute respiratory failure (Goel NN et al.)", r:"Am J Respir Crit Care Med, 2026;212(9):2135-2158", y:2026, k:"guideline", u:"https://doi.org/10.1093/ajrccm/aamag302"},
