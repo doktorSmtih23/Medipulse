@@ -7166,6 +7166,285 @@ MP_CONTENIDO.agregar({
   "No: no evalúa el segmento dudoso.",
   "No: no es una prueba validada."
  ]
+},
+{
+ "id": "cir-c232",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: neumotórax pequeño",
+ "difficulty": "residencia",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 29 años con trauma cerrado de tórax, estable y sin disnea. Tiene un <span class='hy'>neumotórax de 1,5 cm</span> y no necesita ventilación mecánica. ¿Qué haces?",
+ "options": [
+  "Observar al menos 24 horas",
+  "Tubo de tórax de gran calibre",
+  "Toracostomía digital",
+  "Toracoscopia temprana"
+ ],
+ "correct": 0,
+ "whyCorrect": "El neumotórax pequeño, de 2 cm o menos, en un paciente estable puede manejarse de forma conservadora con observación de al menos 24 horas.",
+ "pearl": "Si hay compromiso respiratorio o hemodinámico, o ventilación con presión positiva, el tubo es casi obligatorio.",
+ "trap": "Poner tubo a todo neumotórax traumático.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Neumotórax",
+   "texto": "in stable patients can be managed conservatively with at least 24 h of observation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es estable y el neumotórax es pequeño.",
+  "No: es más invasivo de lo necesario.",
+  "No: es para la descompresión de urgencia.",
+  "No: no hay indicación quirúrgica."
+ ]
+},
+{
+ "id": "cir-c233",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: hemotórax pequeño",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Mujer de 47 años estable tras una caída, con fracturas de dos costillas y un <span class='hy'>hemotórax estimado en 200 mL</span>. ¿Cuál es el manejo razonable?",
+ "options": [
+  "Tubo de tórax de inmediato",
+  "Fibrinolítico intrapleural",
+  "Toracotomía de urgencia",
+  "Manejo conservador y vigilancia"
+ ],
+ "correct": 3,
+ "whyCorrect": "El hemotórax menor de 300 mL en un paciente estable puede manejarse de forma conservadora.",
+ "pearl": "Desde 500 mL se debe considerar el drenaje.",
+ "trap": "Drenar cualquier sangre en la pleura.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "in stable patients, can be managed conservatively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el volumen no lo exige.",
+  "No: no es el tratamiento inicial.",
+  "No: no hay sangrado activo ni inestabilidad.",
+  "Correcta: es pequeño y la paciente está estable."
+ ]
+},
+{
+ "id": "cir-c234",
+ "tipo": "datos",
+ "topic": "Trauma · Tórax: cuándo drenar el hemotórax",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 55 años estable con un <span class='hy'>hemotórax de 700 mL</span> diagnosticado por tomografía. Se decide drenarlo. ¿En qué plazo es óptimo hacerlo?",
+ "options": [
+  "En la primera hora",
+  "Antes de las 72 horas",
+  "Entre el día 5 y el 7",
+  "Solo si aparece fiebre"
+ ],
+ "correct": 1,
+ "whyCorrect": "El hemotórax de 500 mL o más se debe considerar para drenaje, y el momento óptimo es dentro de las 72 horas.",
+ "pearl": "Dejar sangre retenida favorece el empiema y el atrapamiento pulmonar.",
+ "trap": "Esperar a que la colección se complique.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "should be considered for drainage and the optimal timing for drainage is within 72 h"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en un paciente estable no hay ese apremio.",
+  "Correcta: es el plazo recomendado.",
+  "No: llega tarde.",
+  "No: no se espera a la infección."
+ ]
+},
+{
+ "id": "cir-c235",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: sangrado por el tubo",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 33 años con herida penetrante. El tubo drenó 900 mL al insertarlo y luego <span class='hy'>250 mL por hora durante 3 horas</span> seguidas, sin otra causa. ¿Qué indicas?",
+ "options": [
+  "Un segundo tubo de tórax",
+  "Pinzar el tubo para taponar",
+  "Transfundir y observar 6 horas",
+  "Cirugía de tórax"
+ ],
+ "correct": 3,
+ "whyCorrect": "Más de 200 mL por hora durante 3 horas consecutivas, o más de 1.500 mL de sangre, son indicación de considerar cirugía.",
+ "pearl": "No hace falta llegar a 1.500 mL si el ritmo persiste.",
+ "trap": "Fijarse solo en el volumen inicial.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Hemotórax",
+   "texto": "more than 200 mL/h over 3 consec"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no detiene el sangrado.",
+  "No: puede empeorar la mecánica y ocultar la pérdida.",
+  "No: retrasa el control de la fuente.",
+  "Correcta: el ritmo de sangrado la indica."
+ ]
+},
+{
+ "id": "cir-c236",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: embolia aérea cerebral",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 31 años con herida penetrante de pulmón, en ventilación con presión positiva. Presenta déficit neurológico súbito y se confirma <span class='hy'>embolia gaseosa cerebral</span>. ¿Qué tratamiento específico indicas?",
+ "options": [
+  "Trombólisis intravenosa",
+  "Anticoagulación plena",
+  "Oxigenoterapia hiperbárica",
+  "Manitol y craniectomía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La oxigenoterapia hiperbárica se recomienda en la embolia aérea cerebral porque reduce los émbolos de gas y mejora el desenlace neurológico.",
+ "pearl": "También hay que identificar y cerrar la entrada de aire: sellar heridas del tórax o corregir catéteres.",
+ "trap": "Tratar el déficit como un ACV trombótico.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Embolia aérea",
+   "texto": "aric oxygen therapy is recommended for man- aging cerebral air embolism"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay un trombo que disolver.",
+  "No: no actúa sobre el gas.",
+  "Correcta: reduce los émbolos de aire.",
+  "No: no trata la causa."
+ ]
+},
+{
+ "id": "cir-c237",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Tórax: laparoscopia con lesión del diafragma",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Durante una laparoscopia por trauma, el paciente presenta hipotensión súbita y <span class='hy'>aumento de la presión de la vía aérea</span> al insuflar. Se sospecha lesión del diafragma. ¿Qué está pasando?",
+ "options": [
+  "Neumotórax a tensión",
+  "Embolia grasa",
+  "Broncoaspiración",
+  "Taponamiento cardíaco"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con el diafragma roto, el gas de la insuflación pasa al tórax y puede producir neumotórax a tensión.",
+ "pearl": "Puede exigir un tubo de tórax o convertir a cirugía abierta.",
+ "trap": "Atribuir la caída de la presión solo al sangrado.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Diafragma",
+   "texto": "aware of the risk of developing tension pneumothorax due to abdominal insufflation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el gas entra al tórax por el defecto.",
+  "No: no se relaciona con la insuflación.",
+  "No: no explica la hipotensión inmediata al insuflar.",
+  "No: el antecedente apunta al diafragma."
+ ]
+},
+{
+ "id": "cir-c238",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: antibiótico al pasar un tubo",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Hombre de 40 años con neumotórax por <span class='hy'>trauma cerrado</span>. Se le hará una toracostomía de urgencia y no habrá cirugía. ¿Indicas antibiótico profiláctico?",
+ "options": [
+  "Sí, cefazolina por 7 días",
+  "Sí, mientras tenga el tubo",
+  "No se sugiere en este caso",
+  "Sí, con cobertura anaerobia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La profilaxis no se sugiere con el procedimiento de descompresión. El beneficio se ve en las lesiones penetrantes.",
+ "pearl": "Sí está indicada en lesiones penetrantes y cuando hay exploración quirúrgica.",
+ "trap": "Asociar tubo de tórax con antibiótico obligatorio.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Profilaxis",
+   "texto": "only patients with penetrating injuries can benefit from antibiotic prophylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay indicación.",
+  "No: la duración del tubo no la justifica.",
+  "Correcta: es un trauma cerrado sin cirugía.",
+  "No: no se requiere cobertura alguna."
+ ]
+},
+{
+ "id": "cir-c239",
+ "tipo": "datos",
+ "topic": "Trauma · Tórax: momento de fijar las costillas",
+ "difficulty": "dificil",
+ "src": "wses_torax25",
+ "vignette": "Mujer de 58 años con tórax inestable, candidata a <span class='hy'>fijación quirúrgica de las costillas</span> y sin contraindicaciones. ¿Cuándo es mejor operarla?",
+ "options": [
+  "En las primeras 6 horas",
+  "Entre las 48 y 72 horas",
+  "Después de dos semanas",
+  "Solo si falla el destete al mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La estabilización quirúrgica se debe hacer dentro de las 48 a 72 horas. Si hay contraindicación, lo antes posible entre los días 3 y 7.",
+ "pearl": "La analgesia adecuada sigue siendo parte del manejo, se opere o no.",
+ "trap": "Dejar la fijación como último recurso.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Tórax inestable",
+   "texto": "formed within 48–72 h after injury"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se requiere esa urgencia.",
+  "Correcta: es la ventana recomendada.",
+  "No: se pierde el beneficio.",
+  "No: no se espera tanto."
+ ]
+},
+{
+ "id": "cir-c240",
+ "tipo": "conducta",
+ "topic": "Trauma · Tórax: seudoquiste pulmonar traumático",
+ "difficulty": "avanzada",
+ "src": "wses_torax25",
+ "vignette": "Joven de 17 años con trauma cerrado, hemoptisis leve y un <span class='hy'>seudoquiste pulmonar</span> en la tomografía, sin fiebre ni sangrado importante. ¿Qué haces?",
+ "options": [
+  "Lobectomía",
+  "Drenaje percutáneo",
+  "Manejo conservador con seguimiento",
+  "Antibiótico y embolización arterial"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los quistes y seudoquistes postraumáticos se manejan de forma conservadora, vigilando cambios de tamaño o síntomas hasta que se resuelvan.",
+ "pearl": "La cirugía se reserva para infección, sangrado grave o fracaso del manejo conservador.",
+ "trap": "Operar una lesión que suele resolverse sola.",
+ "cita": [
+  {
+   "donde": "Guía WSES-AAST 2025 de trauma de tórax, Seudoquiste",
+   "texto": "lung cysts and pseudocysts should be managed conservatively"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es excesivo.",
+  "No: no hay colección infectada.",
+  "Correcta: no hay complicaciones.",
+  "No: no hay sangrado que embolizar."
+ ]
 }
 ],
   "fichas": [
