@@ -10079,6 +10079,336 @@ MP_CONTENIDO.agregar({
   "No: no está indicada sin antecedentes.",
   "No: no tiene indicación."
  ]
+},
+{
+ "id": "gin-c309",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: usuaria de dispositivo intrauterino",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 31 años con <span class='hy'>dispositivo intrauterino de cobre puesto hace dos años</span> y enfermedad pélvica inflamatoria leve. No tiene absceso ni embarazo y puede regresar a control. ¿Qué se hace con el dispositivo?",
+ "options": [
+  "Retirarlo de inmediato antes de la primera dosis de antibiótico",
+  "Dejarlo puesto, iniciar antibióticos y revisar la respuesta en 48 a 72 horas",
+  "Retirarlo al terminar los 14 días de antibióticos orales",
+  "Dejarlo y aplazar el tratamiento hasta tener los cultivos"
+ ],
+ "correct": 1,
+ "whyCorrect": "No es necesario retirar el dispositivo. Se trata igual, con seguimiento estrecho, y se considera retirarlo si no hay mejoría en 48 a 72 horas.",
+ "pearl": "EPI con DIU: se deja puesto; se piensa en retirarlo si no mejora en 2 a 3 días.",
+ "trap": "Retirar el dispositivo de entrada como si fuera la causa de la infección.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, dispositivo intrauterino",
+   "texto": "If an IUD user receives a diagnosis of PID, the IUD does not need to be removed"
+  },
+  {
+   "donde": "Enfermedad pélvica inflamatoria, seguimiento",
+   "texto": "If no clinical improvement occurs within 48–72 hours of initiating treatment, providers should consider removing the IUD."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no mejora el resultado retirarlo antes de tratar.",
+  "Correcta: se conserva y se vigila la mejoría clínica temprana.",
+  "No: no hay indicación de retiro programado al terminar.",
+  "No: el tratamiento empírico no se difiere por los cultivos."
+ ]
+},
+{
+ "id": "gin-c310",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: sospecha durante el embarazo",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Gestante de <span class='hy'>10 semanas</span> con dolor pélvico, fiebre baja y dolor a la movilización cervical. La ecografía confirma embarazo intrauterino y no muestra otra causa. ¿Cuál es el manejo?",
+ "options": [
+  "Manejo ambulatorio con ceftriaxona y metronidazol",
+  "Control en 72 horas con las pruebas antes de tratar",
+  "Hospitalizar y tratar con antibióticos intravenosos",
+  "Azitromicina oral ambulatoria y ecografía semanal"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gestante con sospecha de EPI tiene alto riesgo de morbilidad materna y parto pretérmino: se hospitaliza y se trata por vía intravenosa con apoyo de infectología.",
+ "pearl": "Embarazo más EPI = hospitalización y antibiótico intravenoso.",
+ "trap": "Manejarla como una EPI leve ambulatoria.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, embarazo",
+   "texto": "Pregnant women suspected of having PID are at high risk for maternal morbidity and preterm delivery. These women should be hospitalized and treated with IV antimicrobials in consultation with an infectious disease specialist."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el embarazo es criterio de hospitalización.",
+  "No: diferir el tratamiento aumenta el riesgo materno y fetal.",
+  "Correcta: alto riesgo de morbilidad y parto pretérmino.",
+  "No: ni el esquema ni el escenario ambulatorio son adecuados."
+ ]
+},
+{
+ "id": "gin-c311",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: esquema parenteral del absceso tubo-ovárico",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 29 años con fiebre de 39 °C, dolor pélvico y <span class='hy'>absceso tubo-ovárico de 4 cm</span>, hemodinámicamente estable y sin alergias. ¿Cuál es el plan inicial?",
+ "options": [
+  "Ceftriaxona IM única y doxiciclina oral en casa por 14 días",
+  "Ceftriaxona, doxiciclina y metronidazol, hospitalizada",
+  "Gentamicina sola por vía intravenosa hasta quedar afebril",
+  "Laparotomía inmediata con salpingooforectomía del lado afectado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un esquema parenteral recomendado es ceftriaxona 1 g cada 24 horas más doxiciclina y metronidazol, con más de 24 horas de observación hospitalaria en el absceso.",
+ "pearl": "Absceso tubo-ovárico: hospitalizar y cubrir gonococo, clamidia y anaerobios.",
+ "trap": "Tratarlo con el esquema ambulatorio de la EPI leve.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, esquema parenteral",
+   "texto": "Ceftriaxone 1 g IV every 24 hours"
+  },
+  {
+   "donde": "Enfermedad pélvica inflamatoria, componentes",
+   "texto": "Doxycycline 100 mg orally or IV every 12 hours"
+  },
+  {
+   "donde": "Enfermedad pélvica inflamatoria, observación",
+   "texto": "For women with tubo-ovarian abscesses, >24 hours of inpatient observation is recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el absceso es criterio de hospitalización y vía intravenosa.",
+  "Correcta: cubre los patógenos probables con vigilancia hospitalaria.",
+  "No: un solo fármaco no cubre clamidia ni anaerobios.",
+  "No: estable y sin ruptura se intenta primero el antibiótico."
+ ]
+},
+{
+ "id": "gin-c312",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: paso a vía oral con absceso",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Mujer con absceso tubo-ovárico tratada con clindamicina y gentamicina intravenosas. A las 48 horas está <span class='hy'>afebril y con mucho menos dolor</span>. ¿Cómo debe completar el tratamiento?",
+ "options": [
+  "Doxiciclina oral sola hasta completar siete días",
+  "Suspender los antibióticos por la mejoría clínica",
+  "Azitromicina semanal durante las dos semanas siguientes",
+  "Doxiciclina con clindamicina o metronidazol, 14 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con absceso, al pasar a vía oral se añade clindamicina o metronidazol a la doxiciclina para cubrir mejor los anaerobios, hasta completar 14 días.",
+ "pearl": "Absceso tubo-ovárico: el oral debe seguir cubriendo anaerobios hasta 14 días.",
+ "trap": "Dejar solo doxiciclina y perder la cobertura anaerobia.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, paso a vía oral",
+   "texto": "when tubo-ovarian abscess is present, clindamycin (450 mg orally 4 times/day) or metronidazole (500 mg orally 2 times/day) should be used to complete 14 days of therapy with oral doxycycline to provide more effective anaerobic coverage."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda corto en duración y sin cobertura anaerobia.",
+  "No: la mejoría temprana no autoriza suspender el tratamiento.",
+  "No: no es el esquema de continuación del absceso.",
+  "Correcta: mantiene cobertura anaerobia hasta los 14 días."
+ ]
+},
+{
+ "id": "gin-c313",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: sin mejoría con el esquema ambulatorio",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 24 años que recibe ceftriaxona, doxiciclina y metronidazol ambulatorios. A las <span class='hy'>72 horas persisten la fiebre y el dolor anexial</span>, pese a buena adherencia. ¿Qué sigue?",
+ "options": [
+  "Completar el mismo esquema hasta los 14 días y revalorar",
+  "Cambiar a una quinolona oral y citar en una semana",
+  "Hospitalizar, revisar el esquema antibiótico y ampliar los estudios",
+  "Suspender antibióticos y buscar una causa funcional"
+ ],
+ "correct": 2,
+ "whyCorrect": "Sin mejoría antes de 72 horas con manejo ambulatorio se hospitaliza, se revisa el antibiótico y se estudian otras causas, incluida la laparoscopia diagnóstica.",
+ "pearl": "EPI que no mejora en 72 horas: hospitalizar y replantear el diagnóstico.",
+ "trap": "Esperar al final del curso oral para revalorar.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, seguimiento",
+   "texto": "If no clinical improvement has occurred <72 hours after outpatient IM or oral therapy, then hospitalization, assessment of the antimicrobial regimen, and additional diagnostics, including consideration of diagnostic laparoscopy for alternative diagnoses, are recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: prolongar un esquema que fracasa retrasa el diagnóstico.",
+  "No: las quinolonas no se recomiendan de entrada y falta revalorar.",
+  "Correcta: fracaso ambulatorio obliga a hospitalizar y estudiar.",
+  "No: la fiebre y el dolor persistentes no permiten descartar infección."
+ ]
+},
+{
+ "id": "gin-c314",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: dato que la hace improbable",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 23 años con dolor pélvico bajo. El <span class='hy'>flujo cervical es normal</span> y el examen en fresco del flujo vaginal no muestra leucocitos. ¿Cómo interpretar estos hallazgos?",
+ "options": [
+  "La enfermedad pélvica es poco probable y deben buscarse otras causas",
+  "Se confirma una forma subclínica y debe tratarse igual",
+  "Se descarta toda infección y no se requieren pruebas",
+  "Indican absceso tubo-ovárico y obligan a tomografía"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mayoría de las mujeres con EPI tiene flujo mucopurulento o leucocitos en el fresco; si ambos faltan, el diagnóstico es improbable y se buscan otras causas.",
+ "pearl": "Sin leucocitos en el fresco y con cuello normal, buscar otra causa del dolor.",
+ "trap": "Mantener el diagnóstico solo por el dolor pélvico.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, examen en fresco",
+   "texto": "If the cervical discharge appears normal and no WBCs are observed on the wet prep of vaginal fluid, a PID diagnosis is unlikely, and alternative causes of pain should be considered."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: obliga a considerar otras causas de dolor.",
+  "No: no hay dato que confirme enfermedad subclínica.",
+  "No: el fresco no descarta otras infecciones ni evita las pruebas.",
+  "No: nada en el caso sugiere un absceso."
+ ]
+},
+{
+ "id": "gin-c315",
+ "tipo": "datos",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: peso de gonococo y clamidia",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Una estudiante afirma que con pruebas de <span class='hy'>gonococo y clamidia negativas</span> se descarta la enfermedad pélvica inflamatoria. ¿En qué proporción aproximada de las pacientes con cuadro agudo resultan positivas?",
+ "options": [
+  "Cerca del 10 %",
+  "Cerca del 25 %",
+  "Cerca del 50 %",
+  "Cerca del 90 %"
+ ],
+ "correct": 2,
+ "whyCorrect": "Solo alrededor de la mitad de las mujeres con EPI aguda tiene prueba positiva para alguno de los dos; por eso el esquema es de amplio espectro aunque sean negativas.",
+ "pearl": "Pruebas negativas no descartan EPI: la mitad no tiene gonococo ni clamidia.",
+ "trap": "Suspender o no iniciar tratamiento porque las pruebas salieron negativas.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, etiología",
+   "texto": "of women who received a diagnosis of acute PID, approximately 50% have a positive test for either of those organisms"
+  },
+  {
+   "donde": "Enfermedad pélvica inflamatoria, cobertura",
+   "texto": "negative endocervical screening for these organisms does not rule out upper genital tract infection."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la frecuencia de positividad es bastante mayor.",
+  "No: subestima el peso de estos dos microorganismos.",
+  "Correcta: alrededor de la mitad tiene alguna prueba positiva.",
+  "No: muchas pacientes tienen otros microorganismos implicados."
+ ]
+},
+{
+ "id": "gin-c316",
+ "tipo": "datos",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: cuándo repetir las pruebas",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Mujer tratada por enfermedad pélvica inflamatoria <span class='hy'>por clamidia</span>. Su pareja ya recibió tratamiento y ella está asintomática. ¿Cuándo debe repetirse la prueba?",
+ "options": [
+  "A las 2 semanas",
+  "Al mes",
+  "A los 3 meses",
+  "A los 12 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda mujer con EPI por clamidia o gonococo se vuelve a probar a los 3 meses, aunque su pareja haya sido tratada, para detectar reinfección.",
+ "pearl": "EPI por clamidia o gonococo: repetir la prueba a los 3 meses.",
+ "trap": "Omitir el control porque la pareja ya fue tratada.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, retesteo",
+   "texto": "All women who have received a diagnosis of chlamydial or gonococcal PID should be retested 3 months after treatment, regardless of whether their sex partners have been treated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto y puede detectar restos sin significado.",
+  "No: no es el plazo recomendado para buscar reinfección.",
+  "Correcta: a los 3 meses, se haya tratado o no la pareja.",
+  "No: un año retrasa la detección de una reinfección."
+ ]
+},
+{
+ "id": "gin-c317",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: antecedente de alergia a penicilina",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 26 años con enfermedad pélvica inflamatoria leve. Refiere <span class='hy'>ronchas con penicilina en la infancia</span>, sin anafilaxia ni reacciones a cefalosporinas. ¿Qué esquema conviene?",
+ "options": [
+  "Levofloxacino y metronidazol como primera elección",
+  "El esquema habitual con ceftriaxona intramuscular",
+  "Doxiciclina sola para evitar cualquier betalactámico",
+  "Azitromicina en dosis única y control en un mes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La reactividad cruzada es mayor con cefalosporinas de primera generación y mínima con las de tercera, como la ceftriaxona. Las quinolonas no son de elección por la resistencia del gonococo.",
+ "pearl": "Alergia a penicilina no descarta la ceftriaxona en la mayoría de los casos.",
+ "trap": "Saltar a una quinolona ante cualquier etiqueta de alergia.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, alergia",
+   "texto": "is negligible between the majority of second-generation (e.g., cefoxitin) and all third-generation (e.g., ceftriaxone) cephalosporins"
+  },
+  {
+   "donde": "Enfermedad pélvica inflamatoria, quinolonas",
+   "texto": "regimens that include a quinolone agent are not recommended for PID treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las quinolonas quedan como alternativa por la resistencia.",
+  "Correcta: la reacción cruzada con ceftriaxona es despreciable.",
+  "No: deja sin cubrir gonococo y anaerobios.",
+  "No: no es un esquema suficiente para la EPI."
+ ]
+},
+{
+ "id": "gin-c318",
+ "tipo": "conducta",
+ "topic": "Ginecología · Enfermedad pélvica inflamatoria: serologías que no deben omitirse",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 20 años con diagnóstico clínico de enfermedad pélvica inflamatoria, a quien ya se le tomaron <span class='hy'>pruebas de gonococo y clamidia</span>. ¿Qué otras pruebas deben pedirse a toda paciente?",
+ "options": [
+  "Virus del papiloma humano y citología",
+  "Herpes simple tipo 2 y hepatitis C",
+  "Virus de inmunodeficiencia y sífilis",
+  "Toxoplasma y citomegalovirus séricos"
+ ],
+ "correct": 2,
+ "whyCorrect": "A toda mujer con diagnóstico de EPI se le deben hacer pruebas de gonococo, clamidia, VIH y sífilis.",
+ "pearl": "EPI: aprovechar para tamizar VIH y sífilis.",
+ "trap": "Limitarse a las pruebas del cuello uterino.",
+ "cita": [
+  {
+   "donde": "Enfermedad pélvica inflamatoria, pruebas",
+   "texto": "All women who receive a diagnosis of PID should be tested for gonorrhea, chlamydia, HIV, and syphilis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hacen parte del tamizaje de cáncer, no de este estudio.",
+  "No: no son las exigidas ante una EPI.",
+  "Correcta: acompañan a gonococo y clamidia en toda paciente.",
+  "No: no aportan al manejo de la enfermedad pélvica."
+ ]
 }
 ],
   "fichas": [

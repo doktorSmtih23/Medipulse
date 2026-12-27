@@ -2356,6 +2356,398 @@ MP_CONTENIDO.agregar({
   "No: aumenta el apetito y el peso.",
   "Correcta: es el fármaco preferido."
  ]
+},
+{
+ "id": "psq-c75",
+ "tipo": "conducta",
+ "topic": "TDAH · preescolar de 4 años",
+ "difficulty": "residencia",
+ "src": "jama_tdah26",
+ "vignette": "Niño de <span class='hy'>4 años</span> con hiperactividad e impulsividad persistentes en casa y en el jardín, que ya afectan su convivencia. El diagnóstico de TDAH está confirmado. ¿Cuál es el tratamiento inicial?",
+ "options": [
+  "Entrenamiento a padres en manejo de la conducta",
+  "Metilfenidato de liberación prolongada a dosis baja",
+  "Guanfacina de liberación prolongada en la noche",
+  "Terapia cognitivo conductual individual para el niño"
+ ],
+ "correct": 0,
+ "whyCorrect": "En menores de 6 años el entrenamiento parental en manejo conductual es la primera línea. El medicamento se considera solo en casos graves.",
+ "pearl": "Antes de los 6 años: primero entrenar a los padres.",
+ "trap": "Formular estimulante de entrada en el preescolar.",
+ "cita": [
+  {
+   "donde": "TDAH, menores de 6 años",
+   "texto": "For children younger than 6 years, parent behavioral management training (PBMT) is first-line treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el entrenamiento a padres es la primera línea en preescolares.",
+  "No: el metilfenidato se reserva para casos graves o sin respuesta.",
+  "No: no es la primera medida y la evidencia en preescolares es escasa.",
+  "No: a esa edad la intervención se dirige a los padres."
+ ]
+},
+{
+ "id": "psq-c76",
+ "tipo": "conducta",
+ "topic": "TDAH · escolar de 8 años",
+ "difficulty": "basica",
+ "src": "jama_tdah26",
+ "vignette": "Niña de <span class='hy'>8 años</span> con TDAH de presentación combinada y deterioro escolar claro. No tiene tics, cardiopatía ni otra comorbilidad, y la familia acepta medicación. ¿Qué se recomienda como primera línea farmacológica?",
+ "options": [
+  "Atomoxetina con ajuste gradual durante varias semanas",
+  "Estimulante: metilfenidato o una anfetamina",
+  "Clonidina de liberación prolongada en dos tomas",
+  "Bupropión como antidepresivo con efecto sobre la atención"
+ ],
+ "correct": 1,
+ "whyCorrect": "Desde los 6 años las guías recomiendan metilfenidato o anfetaminas como primera línea; atomoxetina, guanfacina y clonidina son opciones adicionales.",
+ "pearl": "≥6 años: estimulante primero, con apoyo conductual cuando se necesite.",
+ "trap": "Empezar por un no estimulante por temor a los estimulantes.",
+ "cita": [
+  {
+   "donde": "TDAH, 6 años o más",
+   "texto": "For individuals with ADHD aged 6 years and older, guidelines recommend methylphenidate or amphetamines as first-line treatment, and atomoxetine, guanfacine, and clonidine as additional options"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una alternativa de segunda línea.",
+  "Correcta: los estimulantes son la primera línea desde los 6 años.",
+  "No: se usa como alternativa o ante comorbilidades específicas.",
+  "No: tiene menor efecto y no es de primera línea."
+ ]
+},
+{
+ "id": "psq-c77",
+ "tipo": "conducta",
+ "topic": "TDAH · riesgo de desvío del medicamento",
+ "difficulty": "residencia",
+ "src": "jama_tdah26",
+ "vignette": "Joven de 19 años con TDAH que vive en una residencia universitaria. Reconoce que un compañero le ha pedido <span class='hy'>venderle sus tabletas</span> y que antes compartió medicación. ¿Qué opción farmacológica conviene considerar?",
+ "options": [
+  "Metilfenidato de liberación inmediata en tres tomas diarias",
+  "Anfetamina de liberación inmediata con fórmula mensual",
+  "Un no estimulante, por la preocupación de desvío",
+  "Suspender todo tratamiento hasta que termine la carrera"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cuando preocupa el mal uso o el desvío deben considerarse los no estimulantes. Además se pueden usar acuerdos de tratamiento, cantidades pequeñas, conteo de tabletas y control de los surtidos.",
+ "pearl": "Riesgo de desvío: piensa en no estimulante y en controles de la fórmula.",
+ "trap": "Formular liberación inmediata, que tiene más potencial de desvío.",
+ "cita": [
+  {
+   "donde": "TDAH, desvío",
+   "texto": "nonstimulants should be considered when misuse or diversion is a concern."
+  },
+  {
+   "donde": "TDAH, formulaciones",
+   "texto": "long-acting stimulant formulations are preferable for treatment of daytime symptoms and are associated with lower diversion and misuse potential than immediate-release stimulants."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la liberación inmediata tiene mayor potencial de desvío.",
+  "No: mantiene un estimulante de alto potencial de mal uso.",
+  "Correcta: el riesgo de desvío es una razón para elegir un no estimulante.",
+  "No: dejar sin tratamiento también tiene riesgos y no es necesario."
+ ]
+},
+{
+ "id": "psq-c78",
+ "tipo": "conducta",
+ "topic": "TDAH · control antes de formular",
+ "difficulty": "basica",
+ "src": "jama_tdah26",
+ "vignette": "Adolescente de 14 años con TDAH que va a iniciar metilfenidato. Está sano y no tiene antecedentes cardiovasculares. ¿Qué debe medirse <span class='hy'>antes de empezar</span> y en los controles?",
+ "options": [
+  "Electrocardiograma y ecocardiograma cada tres meses",
+  "Hemograma y función hepática antes de cada fórmula",
+  "Niveles séricos del medicamento en cada visita",
+  "Presión arterial y frecuencia cardíaca de forma periódica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda medir presión arterial y frecuencia cardíaca antes de iniciar y luego de forma regular, por ejemplo cada seis meses, ajustando ante cambios clínicamente significativos.",
+ "pearl": "Estimulantes: presión y pulso basales y periódicos.",
+ "trap": "Pedir exámenes cardíacos o de laboratorio de rutina sin indicación.",
+ "cita": [
+  {
+   "donde": "TDAH, signos vitales",
+   "texto": "Guidelines recommend assessment of blood pressure and heartrate prior to starting ADHD medication and regularly thereafter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se piden de rutina en un joven sano sin antecedentes.",
+  "No: no son el control recomendado para este medicamento.",
+  "No: la dosis se ajusta por respuesta clínica y efectos adversos.",
+  "Correcta: son los controles recomendados antes y durante el tratamiento."
+ ]
+},
+{
+ "id": "psq-c79",
+ "tipo": "conducta",
+ "topic": "TDAH · sin respuesta a un estimulante",
+ "difficulty": "residencia",
+ "src": "jama_tdah26",
+ "vignette": "Niño de 10 años con TDAH que toma metilfenidato con buena adherencia y dosis optimizada, <span class='hy'>sin mejoría de los síntomas</span>. ¿Cuál es el siguiente paso más razonable?",
+ "options": [
+  "Probar la otra clase de estimulante, una anfetamina",
+  "Subir por encima de la dosis máxima aprobada",
+  "Cambiar a bupropión como segunda línea",
+  "Descartar el diagnóstico y suspender todo medicamento"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no hay mejoría con una clase de estimulante, la otra puede ser adecuada. Las dosis por encima de las aprobadas no muestran beneficio adicional a nivel de grupo.",
+ "pearl": "Falla de una clase de estimulante: prueba la otra antes de abandonar los estimulantes.",
+ "trap": "Seguir subiendo la dosis más allá de lo aprobado.",
+ "cita": [
+  {
+   "donde": "TDAH, cambio de clase",
+   "texto": "If ADHD symptoms do not improve with one stimulant class (methylphenidate or amphetamine), the other class may be suitable."
+  },
+  {
+   "donde": "TDAH, dosis",
+   "texto": "no additional benefit"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la otra clase de estimulante es el paso siguiente.",
+  "No: superar las dosis aprobadas no aporta beneficio y suma riesgo.",
+  "No: no es la opción que sigue tras fallar un solo estimulante.",
+  "No: la falta de respuesta a un fármaco no descarta el diagnóstico."
+ ]
+},
+{
+ "id": "psq-c80",
+ "tipo": "conducta",
+ "topic": "TDAH · falla de dos estimulantes",
+ "difficulty": "dificil",
+ "src": "jama_tdah26",
+ "vignette": "Adolescente de 15 años sin mejoría con metilfenidato y luego con una anfetamina. Antes de cambiar a un no estimulante, ¿qué hay que <span class='hy'>descartar primero</span>?",
+ "options": [
+  "Un polimorfismo genético del metabolismo del fármaco",
+  "Mala adherencia y factores ajenos al medicamento",
+  "Alteración estructural en una resonancia cerebral",
+  "Deterioro cognitivo mediante pruebas neuropsicológicas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras dos estimulantes sin respuesta se puede pasar o agregar un no estimulante, después de excluir falta de adherencia y factores no farmacológicos, como estrés pasajero o una comorbilidad psiquiátrica nueva.",
+ "pearl": "Antes de declarar falla: ¿la toma? ¿apareció estrés o una comorbilidad?",
+ "trap": "Cambiar de fármaco sin revisar la adherencia.",
+ "cita": [
+  {
+   "donde": "TDAH, antes de cambiar",
+   "texto": "guideline-recommended options include switching to or adding a nonstimulant medication, after excluding medication nonadherence and factors contributing to"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere para decidir el siguiente paso.",
+  "Correcta: la adherencia y los factores externos se revisan primero.",
+  "No: el TDAH no se valora con imagen para este fin.",
+  "No: las pruebas no explican por sí solas la falta de respuesta."
+ ]
+},
+{
+ "id": "psq-c81",
+ "tipo": "diagnostico",
+ "topic": "TDAH · inicio en la edad adulta",
+ "difficulty": "dificil",
+ "src": "jama_tdah26",
+ "vignette": "Mujer de 34 años con falta de concentración desde hace un año, después de un ascenso. En el colegio tenía buen rendimiento sin apoyo y <span class='hy'>no hubo síntomas antes de los 12 años</span>. Duerme mal y se nota preocupada. ¿Qué es lo más adecuado?",
+ "options": [
+  "Iniciar estimulante como prueba diagnóstica y terapéutica",
+  "Diagnosticar TDAH de inicio adulto por el deterioro actual",
+  "Buscar ansiedad, trastorno del ánimo o consumo de sustancias",
+  "Pedir pruebas neuropsicológicas para confirmar el TDAH"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico exige varios síntomas antes de los 12 años. Aunque existe la presentación de inicio adulto, la mayoría de esos casos se excluyen con un diagnóstico diferencial cuidadoso, sobre todo con ansiedad, ánimo y sustancias.",
+ "pearl": "Sin historia infantil, piensa primero en el diagnóstico diferencial.",
+ "trap": "Diagnosticar TDAH por cualquier queja de concentración reciente.",
+ "cita": [
+  {
+   "donde": "TDAH, adultos",
+   "texto": "Although adult-onset ADHD can occur, most cases are excluded by careful differential diagnosis (mainly with anxiety, mood, and substance use disorders75)"
+  },
+  {
+   "donde": "TDAH, criterio de edad",
+   "texto": "Diagnosis requires several ADHD symptoms before age 12 years"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la respuesta a un estimulante no sirve para diagnosticar.",
+  "No: falta el antecedente de síntomas en la infancia.",
+  "Correcta: primero hay que descartar las causas más probables.",
+  "No: las pruebas neuropsicológicas no confirman el diagnóstico."
+ ]
+},
+{
+ "id": "psq-c82",
+ "tipo": "conducta",
+ "topic": "TDAH · escala positiva del colegio",
+ "difficulty": "residencia",
+ "src": "jama_tdah26",
+ "vignette": "Un profesor remite a un niño de 7 años con una <span class='hy'>escala de síntomas muy alta</span>. Los padres preguntan si con ese puntaje ya se puede formular. ¿Qué corresponde?",
+ "options": [
+  "Formular, porque la escala fue diligenciada por un docente",
+  "Repetir la escala en un mes y decidir según el puntaje",
+  "Pedir un electroencefalograma antes de confirmar",
+  "Hacer entrevista clínica y verificar deterioro en dos ambientes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las escalas apoyan la entrevista y el seguimiento, pero ninguna debe usarse sola. El diagnóstico se basa en la entrevista, con síntomas que afectan el funcionamiento en dos o más ambientes.",
+ "pearl": "Una escala orienta; el diagnóstico es clínico.",
+ "trap": "Diagnosticar con un puntaje.",
+ "cita": [
+  {
+   "donde": "TDAH, escalas",
+   "texto": "None of these tools should be used in isolation to make a diagnosis."
+  },
+  {
+   "donde": "TDAH, criterios",
+   "texto": "occur in 2 or more settings (eg, home and school)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: una sola fuente no establece el diagnóstico.",
+  "No: repetir la escala no reemplaza la entrevista clínica.",
+  "No: el electroencefalograma no diagnostica TDAH.",
+  "Correcta: el diagnóstico exige entrevista y afectación en varios ambientes."
+ ]
+},
+{
+ "id": "psq-c83",
+ "tipo": "conducta",
+ "topic": "TDAH · evaluar causas que lo imitan",
+ "difficulty": "dificil",
+ "src": "jama_tdah26",
+ "vignette": "Niño de 9 años <span class='hy'>distraído solo en clase</span>, que parece no escuchar cuando le hablan, ronca y amanece cansado. Antes de confirmar TDAH, ¿qué conviene evaluar?",
+ "options": [
+  "Audición, visión, sueño y presencia de anemia",
+  "Resonancia cerebral y electroencefalograma de sueño",
+  "Coeficiente intelectual como criterio de exclusión",
+  "Prueba terapéutica con metilfenidato por un mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se deben tamizar problemas de audición y visión, que pueden simular inatención, y evaluar trastornos del sueño y anemia, que producen fatiga y empeoran la atención.",
+ "pearl": "Antes de etiquetar: oye, ve, duerme y no tiene anemia.",
+ "trap": "Atribuir toda distracción a TDAH.",
+ "cita": [
+  {
+   "donde": "TDAH, tamizaje",
+   "texto": "screen for hearing and vision impairments that may contribute toADHD symptoms and evaluate for conditions such as sleepdisorders and anemia, which can cause fatigue that may increase inattention."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: esas condiciones pueden imitar o agravar la inatención.",
+  "No: no son exámenes de rutina ante esta sospecha.",
+  "No: no descarta las causas sensoriales ni del sueño.",
+  "No: la respuesta al fármaco no diferencia las causas."
+ ]
+},
+{
+ "id": "psq-c84",
+ "tipo": "datos",
+ "topic": "TDAH · pruebas neuropsicológicas",
+ "difficulty": "residencia",
+ "src": "jama_tdah26",
+ "vignette": "Una familia solicita pruebas neuropsicológicas para <span class='hy'>confirmar o descartar</span> el TDAH. ¿Qué se les debe explicar sobre su utilidad?",
+ "options": [
+  "Son el estándar de referencia para establecer el diagnóstico",
+  "No son lo bastante específicas para hacer el diagnóstico",
+  "Un resultado normal descarta el trastorno en la mayoría",
+  "Solo sirven para decidir la dosis inicial del estimulante"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las pruebas neuropsicológicas no son suficientemente específicas para diagnosticar TDAH, porque las alteraciones que muestran también aparecen en otros trastornos; sí ayudan a identificar fortalezas y debilidades cognitivas.",
+ "pearl": "Útiles para planear apoyos, no para diagnosticar.",
+ "trap": "Condicionar el diagnóstico a una batería de pruebas.",
+ "cita": [
+  {
+   "donde": "TDAH, pruebas neuropsicológicas",
+   "texto": "ing is not sufficiently specific to diagnose ADHD"
+  },
+  {
+   "donde": "TDAH, utilidad",
+   "texto": "neuropsychological testing for individuals with ADHD can be useful to identify cognitive strengths and weaknesses"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el diagnóstico es clínico, por entrevista y criterios.",
+  "Correcta: las alteraciones no son exclusivas del TDAH.",
+  "No: un resultado normal no descarta el diagnóstico.",
+  "No: la dosis se titula por respuesta y tolerancia."
+ ]
+},
+{
+ "id": "psq-c85",
+ "tipo": "conducta",
+ "topic": "TDAH · descanso periódico del medicamento",
+ "difficulty": "avanzada",
+ "src": "jama_tdah26",
+ "vignette": "Escolar con TDAH controlado con un estimulante desde hace dos años. Los padres preguntan si debe tomarlo indefinidamente sin reevaluar. ¿Qué sugiere la evidencia citada por las guías?",
+ "options": [
+  "Suspenderlo de forma definitiva al cumplir dos años",
+  "Mantener la dosis sin cambios hasta la edad adulta",
+  "Hacer una pausa breve periódica y valorar los síntomas",
+  "Alternar cada semana entre estimulante y no estimulante"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías recomiendan pausas periódicas, en general una vez al año por algunas semanas, para evaluar la gravedad sin fármaco. Si los síntomas empeoran pronto, lo sensato es reiniciar sin esperar a completar el periodo.",
+ "pearl": "Reevaluar la necesidad: pausa anual breve y supervisada.",
+ "trap": "Continuar de por vida sin revisar si aún se necesita.",
+ "cita": [
+  {
+   "donde": "TDAH, pausas",
+   "texto": "mend periodic “medication holidays,” typically once per year for afew weeks, to assess ADHD symptom severity without pharmacologic treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay un plazo fijo que obligue a retirarlo.",
+  "No: el beneficio y el daño deben revisarse periódicamente.",
+  "Correcta: la pausa breve permite valorar si sigue siendo necesario.",
+  "No: esa alternancia no está recomendada."
+ ]
+},
+{
+ "id": "psq-c86",
+ "tipo": "datos",
+ "topic": "TDAH · beneficios observados del tratamiento",
+ "difficulty": "dificil",
+ "src": "jama_tdah26",
+ "vignette": "Unos padres dudan en aceptar el medicamento porque creen que aumenta el riesgo de accidentes y suicidio. Según grandes estudios observacionales que emulan ensayos, ¿con qué se asoció la <span class='hy'>farmacoterapia</span>?",
+ "options": [
+  "Más conductas suicidas y menor mortalidad por accidentes",
+  "Menor criminalidad sin cambios en la mortalidad global",
+  "Ningún cambio en accidentes, suicidio o consumo de sustancias",
+  "Menor mortalidad, conductas suicidas y choques de tránsito"
+ ],
+ "correct": 3,
+ "whyCorrect": "En emulaciones de ensayos con personas de 6 a 64 años, el tratamiento se asoció con menor mortalidad prematura, menos conductas suicidas, menos diagnósticos de consumo de sustancias, menos criminalidad y menos colisiones de transporte.",
+ "pearl": "Son asociaciones observacionales, pero apuntan a beneficio, no a daño.",
+ "trap": "Creer que el tratamiento aumenta el riesgo de suicidio.",
+ "cita": [
+  {
+   "donde": "TDAH, desenlaces",
+   "texto": "pharmacotherapy was associated with decreased premature mortality (crude 2-year mortality: 17.3 per 10 000 with pharmacotherapy vs 31.8 per 10 000 without pharmacotherapy), criminality (incidence rate: 65.1 vs 76.1 per 1000 person-years), suicidal behaviors (14.5 vs 16.9 per 1000 person-years), substance use disorder diagnoses (58.7 vs 69.1 per 1000 person-years), and transport collisions (24.0 vs 27.5 per 1000 person-years)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las conductas suicidas fueron menores con tratamiento.",
+  "No: la mortalidad también fue menor con tratamiento.",
+  "No: hubo reducciones en varios de esos desenlaces.",
+  "Correcta: se asoció con menor riesgo en esos desenlaces."
+ ]
 }
 ],
   "fichas": [],
