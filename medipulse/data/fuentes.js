@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jno_allo25", t:"A Clinical Practice Guideline for the Management of Pregnancy Alloimmunized to Red Blood Cell Antigens (Moise KJ, et al.)", r:"JAMA Network Open 2025;8:e2544649. doi:10.1001/jamanetworkopen.2025.44649", y:2025, k:"guideline", u:"https://doi.org/10.1001/jamanetworkopen.2025.44649"},
   {id:"eshre_endo22", t:"ESHRE guideline: endometriosis (Becker CM, et al.)", r:"Human Reproduction Open 2022;2022:hoac009. doi:10.1093/hropen/hoac009", y:2022, k:"guideline", u:"https://doi.org/10.1093/hropen/hoac009"},
   {id:"kjim_na23", t:"Evaluation and management of hypernatremia in adults: clinical perspectives (Yun G, Baek SH, Kim S)", r:"Korean Journal of Internal Medicine 2023;38:290-302. doi:10.3904/kjim.2022.346", y:2023, k:"review", u:"https://doi.org/10.3904/kjim.2022.346"},
   {id:"ca_gc26", t:"Advances in therapeutic approaches to gastric cancer (Wang F, et al.)", r:"CA: A Cancer Journal for Clinicians 2026;76:e70103. doi:10.3322/caac.70103", y:2026, k:"review", u:"https://doi.org/10.3322/caac.70103"},

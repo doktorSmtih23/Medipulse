@@ -11394,6 +11394,130 @@ MP_CONTENIDO.agregar({
   "No: es una alternativa válida.",
   "No: es un cuidado razonable."
  ]
+},
+{
+ "id": "gin-c350",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Aloinmunización eritrocitaria: identificar el feto en riesgo",
+ "difficulty": "residencia",
+ "src": "jno_allo25",
+ "vignette": "Gestante de 11 semanas, <span class='hy'>Rh negativa ya sensibilizada</span> con anticuerpos anti-D; el padre es heterocigoto. ¿Cómo determinas temprano y sin riesgo si el feto está en peligro?",
+ "options": [
+  "ADN fetal libre en sangre materna",
+  "Amniocentesis para genotipo fetal",
+  "Cordocentesis para hemograma fetal",
+  "Coombs indirecto repetido cada semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda usar ADN fetal libre para identificar de forma temprana al feto en riesgo en el embarazo aloinmunizado.",
+ "pearl": "Sensibilizada con padre heterocigoto: genotipo fetal en ADN libre.",
+ "trap": "Empezar por un procedimiento invasivo.",
+ "cita": [
+  {
+   "donde": "Moise KJ, et al. JAMA Netw Open 2025 (resumen): ADN fetal",
+   "texto": "use of cell-free fetal DNA to identify the at-risk fetus early in pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: define el riesgo sin procedimiento invasivo.",
+  "No: es invasiva y puede aumentar la sensibilización.",
+  "No: tiene riesgo fetal y es muy temprano.",
+  "No: el título no dice el antígeno del feto."
+ ]
+},
+{
+ "id": "gin-c351",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Aloinmunización eritrocitaria: vigilancia de anemia fetal",
+ "difficulty": "basica",
+ "src": "jno_allo25",
+ "vignette": "Gestante de 20 semanas aloinmunizada, con feto <span class='hy'>positivo para el antígeno</span>. ¿Qué estudio usas para detectar a tiempo la anemia fetal?",
+ "options": [
+  "Doppler de la arteria cerebral media",
+  "Doppler de la arteria umbilical",
+  "Perfil biofísico semanal",
+  "Medición seriada de la altura uterina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La velocidad sistólica máxima de la arteria cerebral media por Doppler permite detectar antes la anemia fetal.",
+ "pearl": "Anemia fetal: velocidad pico de la cerebral media.",
+ "trap": "Usar el Doppler umbilical, que valora insuficiencia placentaria.",
+ "cita": [
+  {
+   "donde": "Moise KJ, et al. JAMA Netw Open 2025 (resumen): cerebral media",
+   "texto": "implementation of middle cerebral artery peak systolic velocity Doppler measurements to detect fetal anemia earlier in pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el método recomendado.",
+  "No: valora la resistencia placentaria.",
+  "No: detecta compromiso tardío.",
+  "No: no informa sobre la hemoglobina fetal."
+ ]
+},
+{
+ "id": "gin-c352",
+ "tipo": "datos",
+ "topic": "Obstetricia · Aloinmunización eritrocitaria: momento del nacimiento",
+ "difficulty": "avanzada",
+ "src": "jno_allo25",
+ "vignette": "Gestante con <span class='hy'>aloinmunización eritrocitaria</span> y evolución favorable bajo vigilancia. ¿En qué rango de semanas se recomienda programar el nacimiento?",
+ "options": [
+  "32+0 a 33+6 semanas",
+  "34+0 a 35+6 semanas",
+  "37+0 a 38+6 semanas",
+  "40+0 a 41+6 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda prolongar la gestación hasta entre 37 semanas y 38 semanas 6 días antes del nacimiento.",
+ "pearl": "Aloinmunizada: nacimiento entre las 37 y 38+6 semanas.",
+ "trap": "Adelantar el parto a la prematurez por temor a la hemólisis.",
+ "cita": [
+  {
+   "donde": "Moise KJ, et al. JAMA Netw Open 2025 (resumen): parto",
+   "texto": "prolonging gestational age to between 37 weeks 0 days and 38 weeks 6 days before proceeding to delivery"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: expone a prematurez innecesaria.",
+  "No: sigue siendo pretérmino.",
+  "Correcta: es la ventana recomendada.",
+  "No: excede la ventana recomendada."
+ ]
+},
+{
+ "id": "gin-c353",
+ "tipo": "datos",
+ "topic": "Obstetricia · Aloinmunización eritrocitaria: transfusión intrauterina",
+ "difficulty": "dificil",
+ "src": "jno_allo25",
+ "vignette": "Feto con anemia grave por aloinmunización que requiere <span class='hy'>transfusiones intrauterinas repetidas</span>. ¿Hasta cuándo se recomienda continuarlas?",
+ "options": [
+  "Hasta el final de la semana 28",
+  "Hasta el final de la semana 32",
+  "Hasta el final de la semana 35",
+  "Hasta el final de la semana 39"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda continuar la terapia transfusional intrauterina hasta el final de la semana 35 del embarazo.",
+ "pearl": "Transfusión intrauterina: hasta terminar la semana 35.",
+ "trap": "Suspenderlas temprano y provocar un parto pretérmino.",
+ "cita": [
+  {
+   "donde": "Moise KJ, et al. JAMA Netw Open 2025 (resumen): transfusión",
+   "texto": "the continuation of intrauterine transfusion therapy until the end of the 35th week of pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suspende el tratamiento demasiado pronto.",
+  "No: obliga a un nacimiento pretérmino.",
+  "Correcta: es el límite recomendado.",
+  "No: cerca del término se prefiere el nacimiento."
+ ]
 }
 ],
   "fichas": [
