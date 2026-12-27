@@ -68,13 +68,18 @@ test("Urología y Mastología vienen incluidas: salen en Casos con sus casos, no
     propias: S.especialidades.length,
     uro: QUESTIONS.filter(q => q.specialty === "Urología").length,
     masto: QUESTIONS.filter(q => q.specialty === "Mastología").length,
+    uroIncl: QUESTIONS.filter(q => q.specialty === "Urología" && /^uro-/.test(q.id)).length,
+    mastoIncl: QUESTIONS.filter(q => q.specialty === "Mastología" && /^mas-/.test(q.id)).length,
     diag: SPECS.includes("Urología") || SPECS.includes("Mastología"),
     color: SPEC_COLOR["Urología"] !== "#123456"
   }));
-  expect(r).toEqual({esps: ["Urología", "Mastología"], propias: 0, uro: 29, masto: 15, diag: false, color: true});
+  // El número de casos incluidos crece con el banco: lo que importa es que el propio se sume y no se duplique nada.
+  expect(r.uroIncl).toBeGreaterThanOrEqual(28);
+  expect(r.mastoIncl).toBeGreaterThanOrEqual(15);
+  expect(r).toEqual({esps: ["Urología", "Mastología"], propias: 0, uro: r.uroIncl + 1, masto: r.mastoIncl, uroIncl: r.uroIncl, mastoIncl: r.mastoIncl, diag: false, color: true});
   await page.click("nav [data-go=banco]");
   await expect(page.locator('#qSpecs [data-sp="Urología"]')).toContainText("Urología");
-  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología 15");
+  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología " + r.mastoIncl);
 });
 
 test("«Cardiología / Emergencias» (con espacios) se une a «Cardiología» si el usuario tiene las dos", async ({ page }) => {

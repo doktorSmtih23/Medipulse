@@ -930,6 +930,285 @@ MP_CONTENIDO.agregar({
   "Correcta: la cirugía sigue siendo urgente.",
   "No: retrasa el tratamiento definitivo."
  ]
+},
+{
+ "id": "uro-c29",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: evaluación inicial",
+ "difficulty": "residencia",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 48 años con <span class='hy'>microhematuria confirmada en el sedimento</span>, sin síntomas. Además de la historia clínica, ¿qué incluye la evaluación inicial?",
+ "options": [
+  "Antígeno prostático y ecografía",
+  "Urotomografía antes de examinarlo",
+  "Citología urinaria en tres muestras",
+  "Presión arterial y creatinina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evaluación inicial incluye historia, examen físico con presión arterial y creatinina, para buscar riesgo de neoplasia, enfermedad renal médica y causas benignas.",
+ "pearl": "El antecedente de tabaquismo se debe detallar en paquetes-año.",
+ "trap": "Pedir imagen sin valorar la enfermedad renal.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Evaluación inicial",
+   "texto": "including blood pressure measurement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no evalúa la causa renal.",
+  "No: la imagen se decide según el riesgo.",
+  "No: no hace parte del estudio inicial.",
+  "Correcta: orienta a enfermedad renal y riesgo."
+ ]
+},
+{
+ "id": "uro-c30",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: paciente de riesgo bajo",
+ "difficulty": "dificil",
+ "src": "aua_microhem25",
+ "vignette": "Mujer de 34 años, no fumadora, con <span class='hy'>5 eritrocitos por campo</span> en un solo uroanálisis, sin otros factores de riesgo. ¿Qué haces?",
+ "options": [
+  "Cistoscopia y ecografía renal de entrada",
+  "Urotomografía multifásica",
+  "Repetir el uroanálisis en seis meses",
+  "No hacer ningún control"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el riesgo bajo o despreciable se repite el uroanálisis dentro de seis meses en lugar de hacer cistoscopia o imagen de entrada.",
+ "pearl": "Si la hematuria persiste, se reclasifica a riesgo intermedio o alto.",
+ "trap": "Someter a cistoscopia a un paciente de riesgo casi nulo.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Riesgo bajo",
+   "texto": "obtain repeat UA within six months rather than perform immediate cystos"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la conducta del riesgo intermedio.",
+  "No: expone a radiación sin necesidad.",
+  "Correcta: es la conducta recomendada.",
+  "No: hay que confirmar que desaparece."
+ ]
+},
+{
+ "id": "uro-c31",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: persistencia en riesgo bajo",
+ "difficulty": "avanzada",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 36 años clasificado como <span class='hy'>riesgo bajo</span> por microhematuria. A los cinco meses el uroanálisis sigue mostrando eritrocitos. ¿Qué sigue?",
+ "options": [
+  "Esperar otro año y repetir",
+  "Reclasificar y evaluar según el riesgo",
+  "Dar antibiótico empírico y alta sin control",
+  "Citología y, si es normal, alta"
+ ],
+ "correct": 1,
+ "whyCorrect": "Quien tiene riesgo bajo y persiste con microhematuria se reclasifica como intermedio o alto y se estudia según ese estrato.",
+ "pearl": "El control no es el final del estudio: define el paso siguiente.",
+ "trap": "Seguir repitiendo el uroanálisis sin escalar.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Reclasificación",
+   "texto": "should be reclassified as interme"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el diagnóstico.",
+  "Correcta: cambia de estrato.",
+  "No: no hay infección documentada.",
+  "No: la citología no descarta tumor."
+ ]
+},
+{
+ "id": "uro-c32",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: riesgo intermedio",
+ "difficulty": "residencia",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 52 años, fumador de 15 paquetes-año, con <span class='hy'>15 eritrocitos por campo</span>. No tiene antecedentes familiares. ¿Qué estudio recomiendas?",
+ "options": [
+  "Cistoscopia y ecografía renal",
+  "Repetir el uroanálisis en un año",
+  "Solo ecografía de vías urinarias",
+  "Citología urinaria aislada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el riesgo intermedio se recomienda cistoscopia y ecografía renal. El tumor de vejiga es la neoplasia que más se encuentra.",
+ "pearl": "La imagen sola no permite descartar un tumor de vejiga.",
+ "trap": "Cambiar la cistoscopia por una ecografía.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Riesgo intermedio",
+   "texto": "Clinicians should recommend cystoscopy and renal ultrasound in patients with MH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evalúa vejiga y riñón.",
+  "No: es demasiado tarde para su riesgo.",
+  "No: no evalúa bien la vejiga.",
+  "No: no reemplaza la cistoscopia."
+ ]
+},
+{
+ "id": "uro-c33",
+ "tipo": "diagnostico",
+ "topic": "Hematuria · Microhematuria: mujer mayor sin otros riesgos",
+ "difficulty": "avanzada",
+ "src": "aua_microhem25",
+ "vignette": "Abogada jubilada de 68 años consulta por un hallazgo del chequeo anual: hematíes en la orina. <span class='hy'>Jamás ha fumado</span>, no tiene antecedentes relevantes y el recuento es de seis por campo. ¿Qué categoría de riesgo de neoplasia le asignas?",
+ "options": [
+  "Bajo o despreciable",
+  "Intermedio",
+  "Alto por la edad",
+  "No se puede clasificar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En las mujeres, la edad de 60 años o más ubica en riesgo intermedio. La edad por sí sola no las clasifica como de riesgo alto.",
+ "pearl": "En los hombres los cortes de edad son distintos.",
+ "trap": "Aplicar a la mujer los mismos cortes de edad del hombre.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Estratificación",
+   "texto": "should not be categorized"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la edad ya la saca del riesgo bajo.",
+  "Correcta: por edad queda en intermedio.",
+  "No: la edad sola no la hace de alto riesgo.",
+  "No: los datos bastan."
+ ]
+},
+{
+ "id": "uro-c34",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: citología y marcadores",
+ "difficulty": "dificil",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 66 años de alto riesgo con microhematuria. Piden <span class='hy'>marcadores urinarios para decidir si hacen la cistoscopia</span>. ¿Qué respondes?",
+ "options": [
+  "Sí: si son negativos se omite",
+  "Sí: si además la citología resulta normal",
+  "No se usan de rutina para decidirlo",
+  "Solo si es fumador activo"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se debe usar de rutina la citología ni los marcadores urinarios para decidir la cistoscopia en los pacientes de riesgo bajo o alto.",
+ "pearl": "La citología puede servir si la cistoscopia es dudosa o persisten síntomas irritativos.",
+ "trap": "Evitar la cistoscopia por un marcador negativo.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Marcadores",
+   "texto": "should not routinely use urine cytology or urine-based tumor markers to decide whether to perform cystoscopy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: un negativo no descarta en alto riesgo.",
+  "No: tampoco la citología decide.",
+  "Correcta: el paciente requiere cistoscopia.",
+  "No: el tabaquismo no cambia la regla."
+ ]
+},
+{
+ "id": "uro-c35",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: antecedente de síndrome de Lynch",
+ "difficulty": "dificil",
+ "src": "aua_microhem25",
+ "vignette": "Mujer de 31 años con microhematuria de bajo grado. Su madre y ella tienen <span class='hy'>síndrome de Lynch</span>. ¿Qué agregas a la evaluación?",
+ "options": [
+  "Nada: es de riesgo bajo",
+  "Citología urinaria cada seis meses",
+  "Solo un uroanálisis anual",
+  "Imagen de la vía urinaria alta"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con antecedente personal o familiar de síndrome de Lynch se estudia la vía urinaria alta sin importar el estrato de riesgo.",
+ "pearl": "Lo mismo aplica al antecedente familiar de carcinoma renal o a un síndrome genético de tumor renal.",
+ "trap": "Quedarse con el estrato calculado por edad y tabaco.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Imagen alta",
+   "texto": "clinicians should perform upper tract imaging regardless of risk category"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el síndrome cambia la conducta.",
+  "No: no reemplaza la imagen.",
+  "No: no estudia el tracto superior.",
+  "Correcta: tiene riesgo de tumor urotelial alto."
+ ]
+},
+{
+ "id": "uro-c36",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: tras una evaluación negativa",
+ "difficulty": "residencia",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 57 años con cistoscopia y ecografía normales por microhematuria. Está asintomático. ¿Cómo sigue el control?",
+ "options": [
+  "Cistoscopia anual por cinco años",
+  "Urotomografía al cabo de un año",
+  "Decidir con él si repite el uroanálisis",
+  "Uroanálisis mensual durante todo un año"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras un estudio negativo se toma una decisión compartida sobre repetir o no el uroanálisis. La mayoría no necesita seguimiento urológico.",
+ "pearl": "La hematuria macroscópica o síntomas nuevos obligan a reevaluar.",
+ "trap": "Programar cistoscopias periódicas sin indicación.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Seguimiento",
+   "texto": "engage in SDM regarding whether to repeat UA in the future"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aporta muy poco diagnóstico.",
+  "No: no hay indicación de imagen.",
+  "Correcta: es una decisión compartida.",
+  "No: no se justifica esa frecuencia."
+ ]
+},
+{
+ "id": "uro-c37",
+ "tipo": "conducta",
+ "topic": "Hematuria · Microhematuria: cistoscopia normal y síntomas irritativos",
+ "difficulty": "avanzada",
+ "src": "aua_microhem25",
+ "vignette": "Hombre de 64 años, fumador, con cistoscopia e imagen normales, pero <span class='hy'>persisten la microhematuria y la urgencia miccional</span>. ¿Qué examen puede solicitarse?",
+ "options": [
+  "Citología urinaria",
+  "Antibiograma seriado",
+  "Urodinamia",
+  "Biopsia renal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el alto riesgo con microhematuria persistente y síntomas irritativos o factores para carcinoma in situ puede pedirse citología.",
+ "pearl": "El carcinoma in situ puede no verse en la cistoscopia.",
+ "trap": "Cerrar el estudio pese a los síntomas.",
+ "cita": [
+  {
+   "donde": "Guía AUA/SUFU de microhematuria, actualización 2025, Citología",
+   "texto": "Clinicians may obtain urine cytology for high-risk patients with equivocal findings"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: busca carcinoma in situ.",
+  "No: no hay datos de infección.",
+  "No: no evalúa la causa maligna.",
+  "No: no hay datos de enfermedad glomerular."
+ ]
 }
 ],
   "fichas": [],
