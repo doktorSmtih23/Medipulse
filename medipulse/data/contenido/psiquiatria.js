@@ -3000,6 +3000,320 @@ MP_CONTENIDO.agregar({
   "No: la resonancia es uno de los caminos, no el único.",
   "No: ninguno de los dos se exige."
  ]
+},
+{
+ "id": "psq-c95",
+ "tipo": "diagnostico",
+ "topic": "Trastorno bipolar · Embarazo y posparto: tamizaje positivo para bipolaridad",
+ "difficulty": "residencia",
+ "src": "canmat_peri25",
+ "vignette": "Gestante con síntomas depresivos obtiene <span class='hy'>8 puntos en el cuestionario de trastornos del ánimo</span> (MDQ), sin las preguntas suplementarias. ¿Cómo se interpreta?",
+ "options": [
+  "Descarta bipolaridad por su alto valor predictivo",
+  "Confirma trastorno bipolar y permite iniciar litio",
+  "Tamizaje positivo que exige evaluación diagnóstica",
+  "No sirve porque no se ha validado en el embarazo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con corte de 7 o más identifica posibles casos, pero solo la mitad de los positivos tiene trastorno bipolar, así que requiere evaluación diagnóstica.",
+ "pearl": "MDQ: sirve para descartar; el positivo se confirma.",
+ "trap": "Diagnosticar con el cuestionario.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, tamizaje",
+   "texto": "positive cases need to be followed by a diagnostic assessment since only 50% of those scoring positive in the MDQ have a diagnosis of BD."
+  },
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, corte",
+   "texto": "when a cut-off score of 7 or above is used"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el valor predictivo negativo aplica a los negativos.",
+  "No: un tamizaje no diagnostica.",
+  "Correcta: el positivo se confirma clínicamente.",
+  "No: hay evidencia en población perinatal."
+ ]
+},
+{
+ "id": "psq-c96",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: psicosis de inicio súbito tras el parto",
+ "difficulty": "dificil",
+ "src": "canmat_peri25",
+ "vignette": "Puérpera sin antecedentes conocidos presenta, al <span class='hy'>quinto día posparto</span>, insomnio, desorganización y delirios. ¿Qué es indispensable antes de atribuirlo a una psicosis posparto?",
+ "options": [
+  "Iniciar antidepresivo y revalorar en cuatro semanas",
+  "Examen físico, neurológico y laboratorios con toxicológico",
+  "Dar psicoterapia ambulatoria y seguir en la consulta",
+  "Aplicar un cuestionario de depresión y esperar evolución"
+ ],
+ "correct": 1,
+ "whyCorrect": "Debe hacerse examen físico y neurológico completo y laboratorios básicos, incluido toxicológico en orina, para descartar una causa orgánica.",
+ "pearl": "Psicosis puerperal: primero descartar causa orgánica.",
+ "trap": "Asumir que todo es psiquiátrico.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, evaluación",
+   "texto": "There should be a full physical and neurological examination and basic laboratory testing including urine toxicology, to rule out any organic cause."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el antidepresivo solo puede agravarla.",
+  "Correcta: descarta causas médicas.",
+  "No: es una urgencia.",
+  "No: el cuadro es psicótico y urgente."
+ ]
+},
+{
+ "id": "psq-c97",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: prevención en quien ya tuvo psicosis posparto",
+ "difficulty": "avanzada",
+ "src": "canmat_peri25",
+ "vignette": "Mujer con trastorno bipolar I que tuvo una <span class='hy'>psicosis tras su primer parto</span> planea otro embarazo. ¿Qué fármaco tiene la mejor evidencia para prevenir un nuevo episodio?",
+ "options": [
+  "Clonazepam",
+  "Sertralina",
+  "Ácido valproico",
+  "Litio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El litio es el que tiene mejor evidencia para prevenir la psicosis posparto, en especial con antecedente de psicosis posparto y trastorno bipolar I.",
+ "pearl": "Antecedente de psicosis posparto: pensar en litio.",
+ "trap": "Esperar a que reaparezcan los síntomas.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, profilaxis",
+   "texto": "Lithium appears to have the best evidence in the prevention of postpartum psychosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no previene el episodio.",
+  "No: un antidepresivo solo puede inducir viraje.",
+  "No: no se recomienda en el periodo perinatal.",
+  "Correcta: es la mejor evidencia disponible."
+ ]
+},
+{
+ "id": "psq-c98",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: estabilizada que llega al parto",
+ "difficulty": "residencia",
+ "src": "canmat_peri25",
+ "vignette": "Gestante con trastorno bipolar, en remisión con un antipsicótico bien tolerado, pregunta si debe <span class='hy'>suspenderlo al nacer el bebé</span>. ¿Qué se aconseja?",
+ "options": [
+  "Cambiarlo por un antidepresivo durante el puerperio",
+  "Suspenderlo el día del parto y reiniciar si recae",
+  "Continuar el tratamiento de mantenimiento en el posparto",
+  "Reducirlo a la mitad hasta terminar la lactancia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Quienes están en remisión con tratamiento antimaníaco o antipsicótico en el embarazo deben continuarlo en el posparto, con vigilancia estrecha.",
+ "pearl": "Remisión en el embarazo: mantener en el posparto.",
+ "trap": "Retirar el fármaco justo en el periodo de mayor riesgo.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, mantenimiento",
+   "texto": "those with BD in remission on appropriate antimanic or antipsychotic treatment in pregnancy should continue their maintenance pharmacotherapy into the postpartum"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de viraje.",
+  "No: deja sin protección el periodo crítico.",
+  "Correcta: el posparto es de alto riesgo de recaída.",
+  "No: la reducción no está sustentada."
+ ]
+},
+{
+ "id": "psq-c99",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: manía aguda durante el embarazo",
+ "difficulty": "dificil",
+ "src": "canmat_peri25",
+ "vignette": "Embarazada de 22 semanas con trastorno bipolar I, sin tratamiento, ingresa con un <span class='hy'>episodio maníaco</span>. ¿Cuál es una opción de primera línea?",
+ "options": [
+  "Ácido valproico",
+  "Quetiapina",
+  "Carbamazepina",
+  "Fluoxetina"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la manía durante el embarazo, quetiapina y aripiprazol son las monoterapias de primera línea.",
+ "pearl": "Manía en la gestación: quetiapina o aripiprazol.",
+ "trap": "Usar el esquema de fuera del embarazo sin ajustar.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, manía",
+   "texto": "quetiapine (despite concerns about a small increased risk for metabolic and sedative side effects) and aripiprazole"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomienda en el periodo perinatal.",
+  "Correcta: es primera línea por seguridad y eficacia.",
+  "No: no es primera línea y es teratógena.",
+  "No: un antidepresivo agrava la manía."
+ ]
+},
+{
+ "id": "psq-c100",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: llega tomando ácido valproico",
+ "difficulty": "residencia",
+ "src": "canmat_peri25",
+ "vignette": "En la consulta preconcepcional, una paciente eutímica desde hace dos años refiere que toma <span class='hy'>divalproato</span>. ¿Qué plan conviene proponerle?",
+ "options": [
+  "Continuarlo y agregar solo más ácido fólico",
+  "Mantenerlo sin cambios porque ya demostró ser eficaz",
+  "Suspenderlo de golpe y observar hasta el parto",
+  "Valorar en serio el cambio a otro fármaco sin desestabilizarla"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por el riesgo de malformaciones y alteraciones del neurodesarrollo se debe valorar seriamente el cambio, aun si ha sido eficaz, cuidando la estabilidad.",
+ "pearl": "Valproato y embarazo: planear el cambio antes.",
+ "trap": "Dejarlo porque funciona.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, valproato",
+   "texto": "Serious consideration should be given to switching valproic acid to another medication even if it has been an effective treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el folato no anula el riesgo.",
+  "No: ignora la teratogenicidad.",
+  "No: la suspensión brusca favorece la recaída.",
+  "Correcta: reduce el riesgo sin descuidar la salud mental."
+ ]
+},
+{
+ "id": "psq-c101",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: depresión bipolar en la gestante",
+ "difficulty": "dificil",
+ "src": "canmat_peri25",
+ "vignette": "En el segundo trimestre, una paciente con antecedente de manía lleva tres semanas con <span class='hy'>anhedonia, hipersomnia y desesperanza</span>, sin ideación suicida. ¿Qué se prefiere iniciar?",
+ "options": [
+  "Ácido valproico o carbamazepina",
+  "Sertralina o fluoxetina en monoterapia",
+  "Quetiapina o lamotrigina",
+  "Alprazolam o zolpidem"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para la depresión bipolar I aguda en el embarazo la primera línea es quetiapina o lamotrigina, teniendo presente que las concentraciones de lamotrigina bajan.",
+ "pearl": "Depresión bipolar I en embarazo: quetiapina o lamotrigina.",
+ "trap": "Tratarla como una depresión unipolar.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, depresión bipolar",
+   "texto": "For acute BD I depression, quetiapine and lamotrigine are first-line recommendations in pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomiendan en este contexto.",
+  "No: el antidepresivo solo arriesga viraje.",
+  "Correcta: son las de primera línea.",
+  "No: no tratan el episodio."
+ ]
+},
+{
+ "id": "psq-c102",
+ "tipo": "datos",
+ "topic": "Trastorno bipolar · Embarazo y posparto: litio inmediatamente después del parto",
+ "difficulty": "avanzada",
+ "src": "canmat_peri25",
+ "vignette": "Puérpera cuya dosis de litio se había subido en el embarazo reinicia la dosis previa a la gestación tras el parto. <span class='hy'>¿Cuándo medir la litemia?</span>",
+ "options": [
+  "A las 4 a 6 horas",
+  "A los 5 a 7 días",
+  "A las 4 a 6 semanas",
+  "A los 3 a 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras el parto se reanuda la dosis previa al embarazo y se mide la concentración 5 a 7 días después para ajustar.",
+ "pearl": "Litio posparto: dosis previa y litemia en 5–7 días.",
+ "trap": "Mantener la dosis alta del embarazo sin controlar.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, litio posparto",
+   "texto": "Monitor the lithium level 5–7 days later, and adjust the dose as needed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún no hay estado estable.",
+  "Correcta: es el plazo indicado.",
+  "No: se arriesga toxicidad o recaída antes.",
+  "No: es demasiado tarde."
+ ]
+},
+{
+ "id": "psq-c103",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: litio y preeclampsia",
+ "difficulty": "dificil",
+ "src": "canmat_peri25",
+ "vignette": "Gestante en tratamiento con litio desarrolla <span class='hy'>preeclampsia</span> a las 35 semanas. ¿Qué se debe hacer con el litio?",
+ "options": [
+  "Agregar un antiinflamatorio para el dolor",
+  "Duplicar la dosis para evitar la recaída",
+  "Mantenerlo sin medir niveles ni función renal",
+  "Suspenderlo por el riesgo de toxicidad renal"
+ ],
+ "correct": 3,
+ "whyCorrect": "La preeclampsia altera la función renal y eleva el riesgo de toxicidad materna y fetal, por lo que el litio se debe suspender.",
+ "pearl": "Preeclampsia: retirar el litio.",
+ "trap": "Olvidar que el litio se elimina por el riñón.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, preeclampsia",
+   "texto": "Lithium should be held for any patient that develops preeclampsia due to impaired kidney function"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los antiinflamatorios elevan la litemia.",
+  "No: aumenta la toxicidad.",
+  "No: la función renal está comprometida.",
+  "Correcta: se evita la toxicidad."
+ ]
+},
+{
+ "id": "psq-c104",
+ "tipo": "conducta",
+ "topic": "Trastorno bipolar · Embarazo y posparto: proteger el sueño",
+ "difficulty": "residencia",
+ "src": "canmat_peri25",
+ "vignette": "Puérpera con trastorno bipolar en remisión tiene tomas nocturnas cada dos horas. ¿Qué intervención <span class='hy'>no farmacológica</span> se recomienda con énfasis para evitar la recaída?",
+ "options": [
+  "Proteger el sueño con apoyo en las tomas nocturnas",
+  "Aumentar el ejercicio intenso en las noches",
+  "Restringir el sueño diurno y nocturno a cuatro horas",
+  "Suspender las visitas y dejarla sola con el bebé"
+ ],
+ "correct": 0,
+ "whyCorrect": "La protección del sueño se recomienda con fuerza para prevenir recaídas, incluida la psicosis posparto; puede lograrse con otro adulto que dé leche extraída o fórmula.",
+ "pearl": "Bipolaridad posparto: cuidar el sueño es tratamiento.",
+ "trap": "Ver el desvelo como inevitable.",
+ "cita": [
+  {
+   "donde": "Guía CANMAT de salud mental perinatal, sueño",
+   "texto": "Sleep protection interventions are highly recommended for the prevention of relapse in perinatal bipolar disorder, including to help prevent postpartum psychosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: previene recaídas.",
+  "No: interfiere con el descanso.",
+  "No: la privación de sueño precipita episodios.",
+  "No: necesita apoyo, no aislamiento."
+ ]
 }
 ],
   "fichas": [],
