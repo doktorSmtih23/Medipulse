@@ -49086,6 +49086,177 @@ MP_CONTENIDO.agregar({
   "No: no tienen esa equivalencia.",
   "No: retrasa un tratamiento eficaz."
  ]
+},
+{
+ "id": "mi-c1523",
+ "tipo": "conducta",
+ "topic": "Neumología · Inhaladores: rescate con mantenimiento de fluticasona-salmeterol",
+ "difficulty": "dificil",
+ "src": "gina26",
+ "vignette": "Mujer con asma en mantenimiento con <span class='hy'>fluticasona-salmeterol</span> dos veces al día. Pregunta qué inhalador debe usar si aparecen síntomas entre las dosis.",
+ "options": [
+  "Salbutamol a demanda",
+  "Budesonida-formoterol a demanda",
+  "Fluticasona-salmeterol a demanda",
+  "Fluticasona-vilanterol a demanda"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con un mantenimiento cuyo agonista de acción larga no es formoterol, no se debe usar budesonida-formoterol como rescate; las combinaciones sin formoterol tampoco sirven de rescate. Queda el salbutamol, o la combinación de corticoide inhalado con salbutamol.",
+ "pearl": "Mantenimiento sin formoterol: el rescate no es ICS-formoterol.",
+ "trap": "Aplicar la terapia de mantenimiento y rescate a cualquier combinación.",
+ "cita": [
+  {
+   "donde": "GINA 2026, rescate",
+   "texto": "ICS-formoterol should not be used as the reliever for patients taking maintenance ICS-LABA with a non-formoterol LABA"
+  },
+  {
+   "donde": "GINA 2026, combinaciones sin formoterol",
+   "texto": "Combination ICS- LABA with non-formoterol LABAs cannot be used as a reliever"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: rescate compatible con ese mantenimiento.",
+  "No: no se combina con un mantenimiento sin formoterol.",
+  "No: el salmeterol no sirve como rescate.",
+  "No: el vilanterol no sirve como rescate."
+ ]
+},
+{
+ "id": "mi-c1524",
+ "tipo": "datos",
+ "topic": "Neumología · Inhaladores: sobreuso de salbutamol",
+ "difficulty": "basica",
+ "src": "gina26",
+ "vignette": "En la consulta revisas la dispensación de farmacia de un adulto con asma. ¿A partir de cuántos <span class='hy'>inhaladores de salbutamol de 200 dosis al año</span> se considera sobreuso asociado a más exacerbaciones?",
+ "options": [
+  "1 o más",
+  "3 o más",
+  "6 o más",
+  "12 o más"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tres o más inhaladores de 200 dosis en un año equivalen en promedio a un uso más que diario y se asocian a más exacerbaciones y mayor mortalidad.",
+ "pearl": "Tres inhaladores al año ya es sobreuso.",
+ "trap": "Alarmarse solo con un inhalador al mes, que marca un riesgo de muerte aún mayor.",
+ "cita": [
+  {
+   "donde": "GINA 2026, sobreuso",
+   "texto": "Over-use of SABA (e.g., dispensing of three or more 200-dose canisters in a year, corresponding to average use more than daily), is associated with increased risk of asthma exacerbations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: un inhalador al año no define sobreuso.",
+  "Correcta: es el umbral de riesgo.",
+  "No: se detecta tarde el riesgo.",
+  "No: es el nivel de riesgo extremo, no el umbral."
+ ]
+},
+{
+ "id": "mi-c1525",
+ "tipo": "conducta",
+ "topic": "Neumología · Inhaladores: agitación del inhalador presurizado",
+ "difficulty": "residencia",
+ "src": "gina26",
+ "vignette": "Al revisar la técnica, un paciente agita su inhalador presurizado de budesonida-formoterol <span class='hy'>una sola vez al comienzo</span> y luego aplica dos disparos separados por un minuto. ¿Qué le corriges?",
+ "options": [
+  "Agitarlo antes de cada disparo",
+  "Agitarlo solo antes del primero",
+  "Agitarlo al terminar los dos disparos",
+  "Omitir la agitación en este fármaco"
+ ],
+ "correct": 0,
+ "whyCorrect": "En las suspensiones presurizadas hay que agitar justo antes de cada disparo; una demora de incluso 30 segundos puede cambiar mucho la dosis entregada.",
+ "pearl": "Inhalador presurizado: agitar antes de cada disparo.",
+ "trap": "Creer que una agitación inicial sirve para toda la tanda.",
+ "cita": [
+  {
+   "donde": "GINA 2026, agitación",
+   "texto": "it is essential to shake the inhaler immediately before each actuation"
+  },
+  {
+   "donde": "GINA 2026, demora",
+   "texto": "A delay of even 30 seconds can result in a much larger, or much smaller, dose being delivered"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: asegura una dosis uniforme.",
+  "No: el segundo disparo queda sin agitar.",
+  "No: no corrige la dosis ya entregada.",
+  "No: es una suspensión que requiere agitarse."
+ ]
+},
+{
+ "id": "mi-c1526",
+ "tipo": "conducta",
+ "topic": "Neumología · Inhaladores: asma aparentemente grave",
+ "difficulty": "residencia",
+ "src": "gina26",
+ "vignette": "Hombre con asma mal controlada pese a <span class='hy'>corticoide inhalado en dosis alta con broncodilatador de acción larga</span>. Lo remiten para iniciar un biológico. ¿Qué debes verificar primero?",
+ "options": [
+  "La técnica inhalatoria y la adherencia",
+  "La cifra de IgE total en suero",
+  "La tomografía de tórax de alta resolución",
+  "La respuesta a un ciclo de azitromicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de llamar grave a un asma hay que descartar los problemas más comunes: mala técnica (hasta en 80 % de los pacientes de la comunidad), mala adherencia y diagnóstico equivocado.",
+ "pearl": "Antes de escalar a biológico: técnica, adherencia y diagnóstico.",
+ "trap": "Pasar a fenotipificar sin ver cómo usa el inhalador.",
+ "cita": [
+  {
+   "donde": "GINA 2026, problemas a excluir",
+   "texto": "The most common problems that need to be excluded before making a diagnosis of severe asthma are"
+  },
+  {
+   "donde": "GINA 2026, técnica",
+   "texto": "Poor inhaler technique (up to 80% of community patients)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la causa más frecuente y corregible.",
+  "No: se pide después, para elegir biológico.",
+  "No: no es el primer paso.",
+  "No: es un tratamiento adicional posterior."
+ ]
+},
+{
+ "id": "mi-c1527",
+ "tipo": "conducta",
+ "topic": "Neumología · Inhaladores: disfonía y candidiasis por corticoide inhalado",
+ "difficulty": "basica",
+ "src": "gina26",
+ "vignette": "Paciente en tratamiento con corticoide inhalado, con buen control del asma, consulta por <span class='hy'>disfonía y placas blanquecinas</span> en la boca. Además de revisar la técnica, ¿qué le indicas?",
+ "options": [
+  "Enjuagar la boca y escupir tras cada uso",
+  "Suspender el corticoide y dejar salbutamol",
+  "Duplicar la dosis y usarla una vez al día",
+  "Cambiar el corticoide por teofilina oral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los efectos locales del corticoide inhalado se asocian a dosis altas y a mala técnica; hay que recordar enjuagar la boca y escupir después de cada uso.",
+ "pearl": "Efectos locales: técnica correcta, enjuague y dosis mínima eficaz.",
+ "trap": "Suspender el corticoide por un efecto local.",
+ "cita": [
+  {
+   "donde": "GINA 2026, enjuague",
+   "texto": "Reminding patients to rinse and spit out after using ICS"
+  },
+  {
+   "donde": "GINA 2026, efectos locales",
+   "texto": "for local side-effects, with incorrect inhaler technique"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reduce el depósito en boca y faringe.",
+  "No: deja el asma sin antiinflamatorio.",
+  "No: más dosis aumenta el efecto local.",
+  "No: se pierde el control con peor seguridad."
+ ]
 }
 ],
   "fichas": [
