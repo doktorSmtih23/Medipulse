@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ca_gc26", t:"Advances in therapeutic approaches to gastric cancer (Wang F, et al.)", r:"CA: A Cancer Journal for Clinicians 2026;76:e70103. doi:10.3322/caac.70103", y:2026, k:"review", u:"https://doi.org/10.3322/caac.70103"},
   {id:"isuog_twin25", t:"ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy (Khalil A, et al.)", r:"Ultrasound in Obstetrics & Gynecology 2025;65:253-276. doi:10.1002/uog.29166", y:2025, k:"guideline", u:"https://doi.org/10.1002/uog.29166"},
   {id:"eurds22", t:"European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update", r:"Neonatology, 2023", y:2023, k:"guia", u:"https://doi.org/10.1159/000528914"},
   {id:"bsh_hsub26", t:"Clinical practice guideline: sudden hearing loss. The Brazilian taskforce (ABORL/SBO) 2026 (Bahmad F, et al.)", r:"Brazilian Journal of Otorhinolaryngology 2026;93:101903. doi:10.1016/j.bjorl.2026.101903", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.bjorl.2026.101903"},
