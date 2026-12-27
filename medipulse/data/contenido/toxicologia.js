@@ -2740,6 +2740,173 @@ MP_CONTENIDO.agregar({
   "Correcta: es la complicación tardía más común.",
   "No: no explica una disfagia progresiva tras la quemadura."
  ]
+},
+{
+ "id": "tox-c85",
+ "tipo": "diagnostico",
+ "topic": "Toxicología · Metanol: reconocimiento",
+ "difficulty": "basica",
+ "src": "cureus_met26",
+ "vignette": "Hombre de 45 años que bebió <span class='hy'>licor adulterado</span> consulta al día siguiente con visión borrosa y respiración profunda. Los gases muestran acidosis metabólica grave con brecha aniónica alta. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Encefalopatía de Wernicke",
+  "Cetoacidosis alcohólica",
+  "Intoxicación por etanol",
+  "Intoxicación por metanol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El metanol entra a la cadena alimentaria cuando se adulteran destilados; produce acidosis metabólica grave y daño de retina y nervio óptico.",
+ "pearl": "Licor adulterado, acidosis y síntomas visuales: metanol.",
+ "trap": "Atribuir la acidosis a cetoacidosis sin explicar la visión borrosa.",
+ "cita": [
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
+   "texto": "it enters the food chain when distilled beverages are adulterated"
+  },
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
+   "texto": "The tissues most affected are the retina, the optic nerve, and the putamen"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cursa con oftalmoparesia, ataxia y confusión.",
+  "No: no explica el compromiso de la visión.",
+  "No: no causa esta acidosis con lesión visual.",
+  "Correcta: reúne exposición, acidosis y daño visual."
+ ]
+},
+{
+ "id": "tox-c86",
+ "tipo": "datos",
+ "topic": "Toxicología · Metanol: mecanismo de toxicidad",
+ "difficulty": "residencia",
+ "src": "cureus_met26",
+ "vignette": "En un paciente intoxicado con metanol, el residente pregunta <span class='hy'>qué produce el daño</span>. ¿Cuál es la respuesta correcta?",
+ "options": [
+  "El ácido fórmico formado al metabolizarlo en el hígado",
+  "La molécula de metanol que circula sin metabolizar",
+  "El ácido oxálico que precipita como cristales en tejidos",
+  "La cetona que deriva de la oxidación por el citocromo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El metanol causa poco daño por sí mismo; la deshidrogenasa alcohólica lo convierte en formaldehído y luego en ácido fórmico, que inhibe la respiración mitocondrial y produce acidosis grave.",
+ "pearl": "El tóxico es el formato, no el metanol.",
+ "trap": "Confundirlo con el ácido oxálico del etilenglicol.",
+ "cita": [
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
+   "texto": "Methanol itself causes little harm. The damage begins when the liver enzyme alcohol dehydrogenase converts it to formaldehyde and then to formic acid"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el metabolito que causa la lesión.",
+  "No: el metanol en sí produce poco daño.",
+  "No: el oxalato es propio del etilenglicol.",
+  "No: no es la vía descrita para su toxicidad."
+ ]
+},
+{
+ "id": "tox-c87",
+ "tipo": "conducta",
+ "topic": "Toxicología · Metanol: inicio del antídoto",
+ "difficulty": "dificil",
+ "src": "cureus_met26",
+ "vignette": "Varios pacientes llegan tras beber el mismo licor, con acidosis y síntomas visuales. El hospital <span class='hy'>no puede medir metanol en sangre</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Remitir la muestra y esperar el nivel de metanol",
+  "Tratar por sospecha clínica sin esperar confirmación",
+  "Iniciar antídoto solo si el pH cae por debajo de 7",
+  "Observar 12 horas y tratar si aparece ceguera"
+ ],
+ "correct": 1,
+ "whyCorrect": "En un brote con confirmación no disponible se recomienda tratar por sospecha clínica sin esperar el laboratorio; los predictores de gravedad sirven para priorizar cuidado intensivo y diálisis, no para decidir si se inicia el antídoto.",
+ "pearl": "Metanol: el antídoto se inicia con la sospecha.",
+ "trap": "Usar un punto de corte pronóstico como condición para tratar.",
+ "cita": [
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), implicaciones clínicas",
+   "texto": "the Ministry of Health advised treatment on clinical suspicion without waiting for laboratory confirmation"
+  },
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), implicaciones clínicas",
+   "texto": "not to decide whether antidotal treatment starts"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el resultado puede llegar demasiado tarde.",
+  "Correcta: la demora empeora el pronóstico.",
+  "No: ningún umbral de pH está validado para decidirlo.",
+  "No: la ceguera es el daño que se quiere evitar."
+ ]
+},
+{
+ "id": "tox-c88",
+ "tipo": "conducta",
+ "topic": "Toxicología · Metanol: pilares del tratamiento",
+ "difficulty": "residencia",
+ "src": "cureus_met26",
+ "vignette": "Paciente con intoxicación por metanol y acidosis grave. Además del soporte y la corrección de la acidosis, ¿qué <span class='hy'>tratamiento específico</span> corresponde?",
+ "options": [
+  "Administrar flumazenil y vigilar la conciencia",
+  "Dar carbón activado repetido y forzar la diuresis",
+  "Bloquear la deshidrogenasa alcohólica y valorar diálisis",
+  "Inducir la enzima hepática y esperar la eliminación"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tratamiento combina soporte, corrección de la acidosis, un antídoto que bloquea la deshidrogenasa alcohólica y hemodiálisis en pacientes seleccionados.",
+ "pearl": "Antídoto que frena la deshidrogenasa más diálisis cuando esté indicada.",
+ "trap": "Pensar en descontaminación digestiva para un alcohol.",
+ "cita": [
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
+   "texto": "Treatment combines supportive care, correction of acidosis, an antidote that blocks alcohol dehydrogenase, and hemodialysis in selected patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: revierte benzodiacepinas, no alcoholes tóxicos.",
+  "No: no son medidas útiles frente a este alcohol.",
+  "Correcta: impide formar más formato y lo retira.",
+  "No: acelerar el metabolismo produciría más tóxico."
+ ]
+},
+{
+ "id": "tox-c89",
+ "tipo": "datos",
+ "topic": "Toxicología · Metanol: predictores de muerte",
+ "difficulty": "dificil",
+ "src": "cureus_met26",
+ "vignette": "Ante un brote de metanol con pocas camas de cuidado intensivo, ¿qué datos se asocian <span class='hy'>de forma más consistente con la muerte</span>?",
+ "options": [
+  "Patrón electrocardiográfico tipo Brugada al ingreso",
+  "Nivel de metanol en suero y volumen que dice haber bebido",
+  "Índice neutrófilo linfocito y recuento de plaquetas",
+  "Acidosis grave, conciencia deprimida y falla orgánica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los factores más consistentes son la gravedad de la acidosis (pH, bicarbonato, lactato y brecha aniónica), la conciencia deprimida y la falla orgánica; el metanol sérico dio resultados inconsistentes y los índices inflamatorios son exploratorios.",
+ "pearl": "Priorizar por acidosis, conciencia y órganos, no por el nivel de metanol.",
+ "trap": "Creer que el nivel sérico de metanol define el riesgo.",
+ "cita": [
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), discusión",
+   "texto": "the factors most consistently associated with in-hospital death were the severity of metabolic acidosis (pH, bicarbonate, lactate, and anion gap), depressed consciousness, and organ failure"
+  },
+  {
+   "donde": "Revisión integrativa de metanol (De Sá, 2026), discusión",
+   "texto": "Serum methanol gave inconsistent results across cohorts"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese hallazgo también es exploratorio.",
+  "No: el metanol sérico no se comportó de forma constante.",
+  "No: los índices inflamatorios son exploratorios.",
+  "Correcta: se repiten en varias cohortes independientes."
+ ]
 }
 ],
   "fichas": [],
