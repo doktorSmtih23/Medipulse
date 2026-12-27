@@ -3911,6 +3911,231 @@ MP_CONTENIDO.agregar({
   "No: su aceptabilidad fue menor.",
   "No: su aceptabilidad fue menor."
  ]
+},
+{
+ "id": "psq-c124",
+ "tipo": "diagnostico",
+ "topic": "Consumo de alcohol · instrumento de tamizaje",
+ "difficulty": "basica",
+ "src": "mja_alcohol21",
+ "vignette": "Hombre de 45 años hospitalizado por gastritis. Refiere que <span class='hy'>bebe con frecuencia</span> y quieres detectar un consumo de riesgo con el instrumento de mejor desempeño. ¿Cuál aplicas?",
+ "options": [
+  "Volumen corpuscular medio",
+  "Cuestionario CAGE",
+  "Escala CIWA-Ar",
+  "Cuestionario AUDIT"
+ ],
+ "correct": 3,
+ "whyCorrect": "El AUDIT es el instrumento de tamizaje más efectivo y se recomienda en atención primaria y hospitalaria.",
+ "pearl": "Tamizaje de alcohol: AUDIT; gravedad de la abstinencia: CIWA-Ar.",
+ "trap": "Usar una escala de abstinencia para tamizar.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: tamizaje",
+   "texto": "The Alcohol Use Disorders Identification Test (AUDIT) is the most effective screening tool"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un marcador de apoyo, no de tamizaje.",
+  "No: es más corto y menos efectivo.",
+  "No: mide la gravedad de la abstinencia.",
+  "Correcta: es el de mejor desempeño."
+ ]
+},
+{
+ "id": "psq-c125",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · abstinencia leve: dónde y con qué",
+ "difficulty": "residencia",
+ "src": "mja_alcohol21",
+ "vignette": "Hombre de 38 años con temblor e insomnio tras suspender el alcohol. Está orientado, <span class='hy'>sin convulsiones ni delirium previos, y vive con su familia</span>. ¿Qué plan propones?",
+ "options": [
+  "Ambulatorio, con acamprosato para los síntomas",
+  "Hospitalización con diazepam en dosis fija continua",
+  "Ambulatorio, con haloperidol como único fármaco",
+  "Ambulatorio, con diazepam en descenso gradual"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría de las abstinencias se puede manejar de forma ambulatoria con apoyo adecuado, con esquemas de diazepam en descenso y entrega diaria.",
+ "pearl": "Abstinencia sin factores de gravedad: ambulatoria y con descenso de benzodiacepina.",
+ "trap": "Usar un fármaco de mantenimiento de abstinencia para tratar los síntomas agudos.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: ámbito",
+   "texto": "Most cases of withdrawal can be managed in an ambulatory setting with appropriate support"
+  },
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: fármaco",
+   "texto": "Tapering diazepam regimens (Level A) with daily staged supply from a pharmacy or clinic are recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sirve para mantener la abstinencia, no para la fase aguda.",
+  "No: no hay indicación de hospitalizar ni de dosis fija.",
+  "No: el antipsicótico no previene convulsiones.",
+  "Correcta: es el manejo recomendado."
+ ]
+},
+{
+ "id": "psq-c126",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · abstinencia en el adulto mayor",
+ "difficulty": "avanzada",
+ "src": "mja_alcohol21",
+ "vignette": "Mujer de <span class='hy'>78 años</span>, frágil, con síndrome de abstinencia alcohólica que requiere benzodiacepina. ¿Cuál es preferible?",
+ "options": [
+  "Clordiazepóxido",
+  "Diazepam",
+  "Lorazepam",
+  "Clonazepam"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el adulto mayor se sugiere una benzodiacepina de acción más corta; entre las opciones es el lorazepam.",
+ "pearl": "Mayor y frágil: benzodiacepina de acción corta.",
+ "trap": "Repetir el diazepam del adulto joven, que se acumula.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: adulto mayor",
+   "texto": "Consider shorter acting benzodiazepines for withdrawal management"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: también se acumula.",
+  "No: vida media larga con metabolitos activos.",
+  "Correcta: es la de acción más corta.",
+  "No: vida media prolongada."
+ ]
+},
+{
+ "id": "psq-c127",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · mantener la abstinencia",
+ "difficulty": "residencia",
+ "src": "mja_alcohol21",
+ "vignette": "Hombre con dependencia del alcohol que completó la desintoxicación y <span class='hy'>quiere mantenerse sin beber</span>. ¿Qué medicamento de primera línea indicas?",
+ "options": [
+  "Topiramato",
+  "Diazepam continuado",
+  "Baclofeno",
+  "Acamprosato"
+ ],
+ "correct": 3,
+ "whyCorrect": "El acamprosato se recomienda para ayudar a mantener la abstinencia; baclofeno y topiramato no son de primera línea.",
+ "pearl": "Tras la desintoxicación: acamprosato para sostener la abstinencia.",
+ "trap": "Prolongar la benzodiacepina después de la fase aguda.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: mantenimiento",
+   "texto": "Acamprosate is recommended to help maintain abstinence from alcohol"
+  },
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: segunda línea",
+   "texto": "baclofen and topiramate exists, but their side effect profiles are complex and neither should be a first-line medication"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es de primera línea.",
+  "No: es para la abstinencia aguda.",
+  "No: no es de primera línea.",
+  "Correcta: es de primera línea."
+ ]
+},
+{
+ "id": "psq-c128",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · prevenir recaída en consumo intenso",
+ "difficulty": "residencia",
+ "src": "mja_alcohol21",
+ "vignette": "Mujer con dependencia del alcohol, sin consumo de opioides y con función hepática conservada, cuyo objetivo es <span class='hy'>evitar recaer en el consumo intenso</span>. ¿Qué indicas?",
+ "options": [
+  "Diazepam de mantenimiento",
+  "Disulfiram sin supervisión",
+  "Naltrexona",
+  "Topiramato de entrada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La naltrexona se recomienda para prevenir la recaída en el consumo intenso.",
+ "pearl": "Evitar recaída en consumo intenso: naltrexona.",
+ "trap": "Dar disulfiram a quien no tiene supervisión ni busca abstinencia total.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: recaída",
+   "texto": "Naltrexone is recommended for prevention of relapse to heavy drinking"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: genera dependencia y no previene recaídas.",
+  "No: exige supervisión estrecha.",
+  "Correcta: es la indicación del fármaco.",
+  "No: no es de primera línea."
+ ]
+},
+{
+ "id": "psq-c129",
+ "tipo": "datos",
+ "topic": "Consumo de alcohol · cuándo usar disulfiram",
+ "difficulty": "avanzada",
+ "src": "mja_alcohol21",
+ "vignette": "Un colega propone disulfiram para el tratamiento de la dependencia del alcohol. ¿En cuál de estos pacientes <span class='hy'>es razonable</span>?",
+ "options": [
+  "Vive sin apoyo y rechaza cualquier seguimiento",
+  "Quiere reducir el consumo sin dejarlo del todo",
+  "Cursa con abstinencia aguda y aún está bebiendo",
+  "Motivado a la abstinencia y con toma supervisada"
+ ],
+ "correct": 3,
+ "whyCorrect": "El disulfiram solo se recomienda con supervisión estrecha y en pacientes motivados para la abstinencia.",
+ "pearl": "Disulfiram: motivación y supervisión, ambas.",
+ "trap": "Formularlo para reducir consumo, lo que expone a la reacción aversiva.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: condiciones",
+   "texto": "Disulfiram is only recommended in close supervision settings where patients are motivated for abstinence"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta la supervisión.",
+  "No: cualquier ingesta desencadena la reacción.",
+  "No: está contraindicado si hay alcohol en el organismo.",
+  "Correcta: cumple las dos condiciones."
+ ]
+},
+{
+ "id": "psq-c130",
+ "tipo": "conducta",
+ "topic": "Consumo de alcohol · dependencia durante la gestación",
+ "difficulty": "residencia",
+ "src": "mja_alcohol21",
+ "vignette": "Gestante de 16 semanas que reconoce <span class='hy'>dependencia del alcohol</span> y desea dejarlo. ¿Cuál es la conducta recomendada?",
+ "options": [
+  "Iniciar naltrexona ambulatoria y control en el primer mes",
+  "Manejo ambulatorio con diazepam en esquema de descenso",
+  "Hospitalizar en unidad materna con especialista en adicciones",
+  "Consejería breve para reducir el consumo y seguimiento"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gestante con dependencia del alcohol debe hospitalizarse para tratamiento en una unidad materna que cuente con especialista en adicciones.",
+ "pearl": "Gestante dependiente: hospitalizar.",
+ "trap": "Aplicar el manejo ambulatorio del adulto no gestante.",
+ "cita": [
+  {
+   "donde": "Haber PS, et al. Med J Aust 2021: gestación",
+   "texto": "Pregnant women who are alcohol dependent should be admitted to hospital for treatment in an appropriate maternity unit that has an addiction specialist"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el abordaje inicial en la gestante.",
+  "No: en gestación se requiere hospitalizar.",
+  "Correcta: es el ámbito recomendado.",
+  "No: insuficiente ante dependencia."
+ ]
 }
 ],
   "fichas": [],

@@ -1615,6 +1615,378 @@ MP_CONTENIDO.agregar({
   "No: no actúa sobre los inhibidores directos.",
   "Correcta: reduce la absorción restante."
  ]
+},
+{
+ "id": "tox-c49",
+ "tipo": "datos",
+ "topic": "Betabloqueadores y calcioantagonistas · control de la insulina en dosis altas",
+ "difficulty": "residencia",
+ "src": "afp_intox24",
+ "vignette": "Mujer con intoxicación por verapamilo y choque, en la que inicias <span class='hy'>insulina regular en dosis altas</span> con dextrosa. ¿Qué debes medir cada 30 minutos?",
+ "options": [
+  "Glucosa y potasio",
+  "Glucosa y sodio",
+  "Potasio y fósforo",
+  "Lactato y calcio"
+ ],
+ "correct": 0,
+ "whyCorrect": "La insulina en dosis altas puede causar hipoglucemia e hipopotasemia; se vigilan glucosa y potasio cada 30 minutos.",
+ "pearl": "Insulina en dosis altas: glucosa y potasio cada media hora.",
+ "trap": "Vigilar solo la glucemia y pasar por alto el potasio.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: vigilancia",
+   "texto": "administer with 10% dextrose; monitor serum glucose and potassium levels every 30 minutes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son los efectos adversos esperables.",
+  "No: el sodio no es el riesgo principal.",
+  "No: omite la hipoglucemia.",
+  "No: no detecta la hipoglucemia."
+ ]
+},
+{
+ "id": "tox-c50",
+ "tipo": "datos",
+ "topic": "Betabloqueadores y calcioantagonistas · dosis de insulina",
+ "difficulty": "avanzada",
+ "src": "afp_intox24",
+ "vignette": "Hombre con intoxicación por un calcioantagonista, hipotenso a pesar de líquidos, atropina, calcio y vasopresor. Decides usar insulina regular. <span class='hy'>¿Con qué esquema?</span>",
+ "options": [
+  "0,1 U/kg en bolo y luego 0,1 U/kg/h",
+  "1 U/kg en bolo y luego 0,5 a 1 U/kg/h",
+  "5 U/kg en bolo y luego 0,1 U/kg/h",
+  "10 U/kg en bolo, sin infusión posterior"
+ ],
+ "correct": 1,
+ "whyCorrect": "El esquema es 1 unidad por kilogramo en bolo seguida de 0,5 a 1 unidad por kilogramo por hora, con dextrosa.",
+ "pearl": "Dosis de rescate: diez veces la de la cetoacidosis.",
+ "trap": "Usar las dosis de la cetoacidosis diabética.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: dosis",
+   "texto": "regular insulin, 1 unit per kg IV bolus followed by 0.5 to 1 unit per kg per hour"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la dosis de la cetoacidosis.",
+  "Correcta: es el esquema recomendado.",
+  "No: ni el bolo ni la infusión corresponden.",
+  "No: el bolo es excesivo y falta la infusión."
+ ]
+},
+{
+ "id": "tox-c51",
+ "tipo": "conducta",
+ "topic": "Betabloqueadores y calcioantagonistas · latencia de la insulina",
+ "difficulty": "dificil",
+ "src": "afp_intox24",
+ "vignette": "Diez minutos después de iniciar insulina en dosis altas por sobredosis de un betabloqueador, el paciente <span class='hy'>sigue hipotenso</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Mantener el vasopresor mientras la insulina actúa",
+  "Suspender la insulina por falta de respuesta",
+  "Retirar el vasopresor y repetir el bolo de insulina",
+  "Cambiar la insulina por una infusión de flumazenil"
+ ],
+ "correct": 0,
+ "whyCorrect": "El efecto inotrópico de la insulina tarda entre 30 y 60 minutos, por lo que se requiere puente con vasopresores.",
+ "pearl": "La insulina tarda en actuar: puente con vasopresor.",
+ "trap": "Declarar fracaso antes de la media hora.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: latencia",
+   "texto": "onset of action is 30 to 60 minutes, therefore bridging with vasopressors is needed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: hace de puente hasta el efecto.",
+  "No: aún no hay tiempo de efecto.",
+  "No: deja sin soporte hemodinámico.",
+  "No: el flumazenil no trata esta intoxicación."
+ ]
+},
+{
+ "id": "tox-c52",
+ "tipo": "conducta",
+ "topic": "Digoxina · antídoto sin esperar el nivel",
+ "difficulty": "residencia",
+ "src": "afp_intox24",
+ "vignette": "Anciana que ingirió una cantidad desconocida de digoxina, con <span class='hy'>arritmia ventricular e hipotensión</span>. El nivel sérico aún no está disponible. ¿Qué haces?",
+ "options": [
+  "Colocar marcapasos y diferir el uso del antídoto",
+  "Esperar el nivel a las 6 horas para calcular viales",
+  "Dar carbón activado y dejar en observación general",
+  "Dar anticuerpos antidigoxina de forma empírica"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los casos que amenazan la vida el tratamiento empírico con anticuerpos no debe esperar el nivel sérico.",
+ "pearl": "Digoxina con inestabilidad: antídoto ya.",
+ "trap": "Retrasar el antídoto para calcular la dosis exacta.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: empírico",
+   "texto": "Empiric therapy should be used in life-threatening cases instead of waiting for a serum level"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no neutraliza el tóxico.",
+  "No: retrasa el tratamiento que salva.",
+  "No: no revierte la toxicidad ya establecida.",
+  "Correcta: es una urgencia vital."
+ ]
+},
+{
+ "id": "tox-c53",
+ "tipo": "datos",
+ "topic": "Digoxina · cálculo de viales",
+ "difficulty": "avanzada",
+ "src": "afp_intox24",
+ "vignette": "Hombre de 70 kg con intoxicación crónica por digoxina y síntomas graves. El nivel, tomado más de 6 horas después de la última dosis, es de <span class='hy'>4 ng/mL</span>. ¿Cuántos viales de anticuerpo corresponden aproximadamente?",
+ "options": [
+  "3 viales",
+  "6 viales",
+  "12 viales",
+  "28 viales"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los viales se estiman como nivel en ng/mL por peso en kg dividido entre 100: 4 × 70 / 100 = 2,8, es decir, 3 viales.",
+ "pearl": "Viales = nivel × peso / 100.",
+ "trap": "Usar la dosis de ingesta aguda desconocida en una intoxicación crónica.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: fórmula",
+   "texto": "Digoxin immune fab number of vials is estimated as (digoxin level in ng per mL) × (body weight in kg) ÷ 100"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: resulta de aplicar la fórmula.",
+  "No: es el doble de lo calculado.",
+  "No: excede con mucho lo calculado.",
+  "No: multiplica mal y divide entre 10."
+ ]
+},
+{
+ "id": "tox-c54",
+ "tipo": "conducta",
+ "topic": "Digoxina · relajante para la intubación",
+ "difficulty": "dificil",
+ "src": "afp_intox24",
+ "vignette": "Paciente con <span class='hy'>intoxicación por digoxina</span> que pierde los reflejos de la vía aérea y requiere secuencia de intubación rápida. ¿Qué eliges para la relajación?",
+ "options": [
+  "Succinilcolina",
+  "Rocuronio",
+  "Succinilcolina tras atropina",
+  "Ningún relajante muscular"
+ ],
+ "correct": 1,
+ "whyCorrect": "En toxicidad por digoxina, hiperpotasemia o rabdomiólisis se usa un relajante no despolarizante como el rocuronio.",
+ "pearl": "Digoxina: evitar la succinilcolina.",
+ "trap": "Elegir succinilcolina por ser de acción corta.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: relajante",
+   "texto": "A nondepolarizing paralytic such as rocuronium (Zemuron) should be used for patients with hyperkalemia, digoxin toxicity, or rhabdomyolysis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el que se evita en este caso.",
+  "Correcta: es no despolarizante.",
+  "No: la atropina no elimina el problema.",
+  "No: empeora las condiciones de intubación."
+ ]
+},
+{
+ "id": "tox-c55",
+ "tipo": "conducta",
+ "topic": "Salicilatos · conciencia alterada con glucemia normal",
+ "difficulty": "avanzada",
+ "src": "afp_intox24",
+ "vignette": "Joven con intoxicación por aspirina, <span class='hy'>confuso y con glucometría de 95 mg/dL</span>. ¿Qué haces respecto a la glucosa?",
+ "options": [
+  "Administrar glucagón por vía intramuscular",
+  "No dar dextrosa porque la glucemia es normal",
+  "Administrar dextrosa a pesar de la glucemia",
+  "Repetir la glucometría dentro de seis horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El salicilato puede causar neuroglucopenia con glucemia periférica normal; todo intoxicado con alteración mental debe recibir dextrosa.",
+ "pearl": "Salicilismo con confusión: dextrosa aunque la glucometría sea normal.",
+ "trap": "Confiar en la glucemia capilar.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: dextrosa",
+   "texto": "salicylate toxicity can cause neuroglyco- penia despite the patient having a normal peripheral glucose concentration"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no garantiza glucosa al cerebro.",
+  "No: el cerebro puede estar sin glucosa.",
+  "Correcta: trata la neuroglucopenia.",
+  "No: retrasa un tratamiento necesario."
+ ]
+},
+{
+ "id": "tox-c56",
+ "tipo": "conducta",
+ "topic": "Salicilatos · orina que no se alcaliniza",
+ "difficulty": "avanzada",
+ "src": "afp_intox24",
+ "vignette": "Paciente con salicilismo en infusión de bicarbonato; el pH sérico es adecuado pero el <span class='hy'>pH urinario sigue en 6</span>. ¿Qué trastorno debes corregir?",
+ "options": [
+  "Hiperfosfatemia",
+  "Hipernatremia",
+  "Hipoglucemia",
+  "Hipopotasemia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hipopotasemia impide alcalinizar la orina; hay que reponer potasio.",
+ "pearl": "Sin potasio no hay orina alcalina.",
+ "trap": "Aumentar el bicarbonato sin revisar el potasio.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: potasio",
+   "texto": "because hypokalemia prevents urine alkalization"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no interviene en este mecanismo.",
+  "No: no impide la alcalinización.",
+  "No: debe tratarse pero no explica el pH urinario.",
+  "Correcta: es la causa del fracaso."
+ ]
+},
+{
+ "id": "tox-c57",
+ "tipo": "conducta",
+ "topic": "Sulfonilureas · hipoglucemia recurrente",
+ "difficulty": "residencia",
+ "src": "afp_intox24",
+ "vignette": "Hombre que ingirió glibenclamida y presenta <span class='hy'>hipoglucemias repetidas</span> a pesar de bolos de dextrosa. ¿Qué agregas?",
+ "options": [
+  "Octreótide subcutáneo",
+  "Insulina regular",
+  "Hidrocortisona intravenosa",
+  "Alta tras el último bolo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El octreótide, 50 microgramos subcutáneos cada 6 horas, frena la liberación de insulina; después se vigila 12 a 24 horas.",
+ "pearl": "Sulfonilurea y recaída: octreótide.",
+ "trap": "Repetir solo dextrosa, que estimula más insulina.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: antídoto",
+   "texto": "Octreotide: 50 mcg per dose subcutaneously every 6 hours; monitor patient for 12 to 24 hours after most recent dose of octreotide"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: frena la secreción de insulina.",
+  "No: agravaría la hipoglucemia.",
+  "No: no es el antídoto de esta intoxicación.",
+  "No: la hipoglucemia puede reaparecer."
+ ]
+},
+{
+ "id": "tox-c58",
+ "tipo": "datos",
+ "topic": "Hierro · criterio de quelación",
+ "difficulty": "residencia",
+ "src": "afp_intox24",
+ "vignette": "Niño con ingesta de sulfato ferroso, con náuseas leves. ¿A partir de qué <span class='hy'>nivel sérico de hierro</span> suele indicarse deferoxamina?",
+ "options": [
+  "150 µg/dL",
+  "300 µg/dL",
+  "500 µg/dL",
+  "900 µg/dL"
+ ],
+ "correct": 2,
+ "whyCorrect": "La deferoxamina se indica ante toxicidad sistémica, típicamente con hierro sérico por encima de 500 µg/dL.",
+ "pearl": "Hierro: quelar con toxicidad sistémica o más de 500.",
+ "trap": "Quelar ante cualquier cifra por encima de lo normal.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: umbral",
+   "texto": "deferoxamine (Desferal) is indicated in systemic toxic- ity"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está dentro de lo que se observa.",
+  "No: aún no alcanza el umbral habitual.",
+  "Correcta: es el umbral habitual.",
+  "No: esperar tanto retrasa el antídoto."
+ ]
+},
+{
+ "id": "tox-c59",
+ "tipo": "conducta",
+ "topic": "Bloqueadores de canales de sodio · convulsiones",
+ "difficulty": "residencia",
+ "src": "afp_intox24",
+ "vignette": "Adolescente con sobredosis de difenhidramina que presenta una <span class='hy'>convulsión tónico-clónica</span> en urgencias. ¿Qué fármaco administras?",
+ "options": [
+  "Fenitoína intravenosa",
+  "Lorazepam intravenoso",
+  "Fenobarbital intravenoso",
+  "Fisostigmina intravenosa"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la toxicidad por bloqueadores de canales de sodio las convulsiones se tratan con benzodiacepinas; se evitan barbitúricos y fenitoína.",
+ "pearl": "Convulsión tóxica: benzodiacepina, no fenitoína.",
+ "trap": "Usar fenitoína, que también bloquea el canal de sodio.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: convulsiones",
+   "texto": "Benzodiazepines for seizures (avoid barbiturates and phenytoin)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: bloquea canales de sodio y se evita.",
+  "Correcta: es la primera línea.",
+  "No: los barbitúricos se evitan aquí.",
+  "No: está desaconsejada en este grupo."
+ ]
+},
+{
+ "id": "tox-c60",
+ "tipo": "diagnostico",
+ "topic": "Abordaje del intoxicado · tamizaje en orina",
+ "difficulty": "basica",
+ "src": "afp_intox24",
+ "vignette": "Paciente con alteración de conciencia y sospecha de ingesta. El <span class='hy'>tamizaje de tóxicos en orina sale negativo</span>. ¿Cómo lo interpretas?",
+ "options": [
+  "Confirma que no hubo ingesta intencional",
+  "Descarta las principales intoxicaciones",
+  "Obliga a buscar solo causas neurológicas",
+  "No descarta que haya una intoxicación"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tamizaje urinario tiene utilidad limitada: un resultado negativo depende del punto de corte y no excluye la presencia del fármaco.",
+ "pearl": "Orina negativa no excluye intoxicación.",
+ "trap": "Cerrar el estudio tóxico por un resultado negativo.",
+ "cita": [
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: tamizaje",
+   "texto": "a negative screen is based on a predetermined cutoff value, does not exclude the presence of a drug"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no informa sobre la intención.",
+  "No: muchas sustancias no se detectan.",
+  "No: no justifica abandonar la sospecha.",
+  "Correcta: la prueba es limitada."
+ ]
 }
 ],
   "fichas": [],

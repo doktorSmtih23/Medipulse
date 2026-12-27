@@ -10086,6 +10086,142 @@ MP_CONTENIDO.agregar({
   "No: la técnica cerrada tiene igual riesgo.",
   "Correcta: cicatriza sin cortar el esfínter."
  ]
+},
+{
+ "id": "cir-c324",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Hemorroides: trombosis externa reciente",
+ "difficulty": "residencia",
+ "src": "tscrs_hemo25",
+ "vignette": "Hombre de 34 años con un nódulo perianal violáceo y <span class='hy'>dolor intenso y persistente desde hace 24 horas</span>. Se confirma trombosis hemorroidal externa. ¿Qué procedimiento ofreces?",
+ "options": [
+  "Escleroterapia del paquete externo trombosado",
+  "Incisión simple y extracción del coágulo",
+  "Ligadura con banda elástica del nódulo externo",
+  "Escisión completa de la hemorroide trombosada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con dolor persistente en las primeras 72 horas, la escisión alivia de inmediato y recurre menos que la incisión con evacuación del trombo.",
+ "pearl": "Trombosis externa temprana: escindir, no solo incidir.",
+ "trap": "Sacar el coágulo por una incisión pequeña, que recurre más.",
+ "cita": [
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: momento",
+   "texto": "present with persistent pain (typically within 72 h of onset), hemorrhoidal excision provides immediate relief"
+  },
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: recurrencia",
+   "texto": "Complete excision of thrombosed hemorrhoids is associated with a lower recurrence rate of 5% to 19% compared to 30% for simple incision and thrombus evacuation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es para hemorroides internas.",
+  "No: recurre con más frecuencia.",
+  "No: bajo la línea dentada duele y no corresponde.",
+  "Correcta: alivia y recurre menos."
+ ]
+},
+{
+ "id": "cir-c325",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Hemorroides: trombosis externa en resolución",
+ "difficulty": "basica",
+ "src": "tscrs_hemo25",
+ "vignette": "Mujer con trombosis hemorroidal externa que comenzó <span class='hy'>hace seis días</span>; el dolor ha disminuido mucho y el nódulo está más pequeño. ¿Cuál es la conducta?",
+ "options": [
+  "Incisión y drenaje en el consultorio",
+  "Escisión urgente bajo anestesia",
+  "Manejo conservador y seguimiento",
+  "Hemorroidectomía de tres paquetes"
+ ],
+ "correct": 2,
+ "whyCorrect": "Pasadas 48 a 72 horas el trombo suele retraerse y los síntomas mejoran, así que ya no se requiere cirugía.",
+ "pearl": "Trombosis que ya mejora: no operar.",
+ "trap": "Operar por el aspecto del nódulo y no por los síntomas.",
+ "cita": [
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: evolución",
+   "texto": "After 48 to 72 h, the thrombus typically contracts, ameliorating the patient’s symptoms and eliminating the need for surgical treatment."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no aporta y puede recurrir.",
+  "No: el beneficio se da en la fase temprana.",
+  "Correcta: ya está resolviendo.",
+  "No: es desproporcionada."
+ ]
+},
+{
+ "id": "cir-c326",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Hemorroides: grado IV",
+ "difficulty": "residencia",
+ "src": "tscrs_hemo25",
+ "vignette": "Hombre de 58 años con hemorroides internas <span class='hy'>permanentemente prolapsadas e irreductibles de forma manual</span>, con sangrado frecuente a pesar de medidas conservadoras. ¿Qué le propones?",
+ "options": [
+  "Crema con corticoide por tiempo indefinido",
+  "Ligadura con banda elástica en consultorio",
+  "Coagulación infrarroja en varias sesiones",
+  "Tratamiento quirúrgico (hemorroidectomía)"
+ ],
+ "correct": 3,
+ "whyCorrect": "El prolapso irreductible corresponde a grado IV, en el que los procedimientos de consultorio no se consideran y está indicada la cirugía.",
+ "pearl": "Grado IV: al quirófano, no al consultorio.",
+ "trap": "Intentar ligadura en un prolapso irreductible.",
+ "cita": [
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: consultorio",
+   "texto": "Outpatient procedures would not be considered for patients with grade IV internal hemorrhoids"
+  },
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: cirugía",
+   "texto": "Grade III/IV or mixed type HD."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: solo alivia de forma temporal.",
+  "No: no se usa en grado IV.",
+  "No: es para grados bajos.",
+  "Correcta: es la indicación de cirugía."
+ ]
+},
+{
+ "id": "cir-c327",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Hemorroides: paciente anticoagulado",
+ "difficulty": "avanzada",
+ "src": "tscrs_hemo25",
+ "vignette": "Hombre con válvula mecánica, <span class='hy'>anticoagulado y sin posibilidad de suspender</span>, con sangrado por hemorroides internas grado II que no cede con medidas conservadoras. ¿Qué procedimiento es preferible?",
+ "options": [
+  "Hemorroidectomía convencional programada",
+  "Ligadura con banda elástica estándar",
+  "Escleroterapia con espuma de polidocanol",
+  "Suspender la anticoagulación una semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "En sangrado refractario sin poder suspender el anticoagulante, la escleroterapia es una opción segura y eficaz; la ligadura está relativamente contraindicada por el riesgo de hemorragia grave al caer la escara.",
+ "pearl": "Anticoagulado: esclerosar antes que ligar.",
+ "trap": "Elegir la ligadura porque es la primera opción en el paciente común.",
+ "cita": [
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: ligadura",
+   "texto": "Rubber band ligation (RBL) is relatively contraindicated in patients on anticoagulant or antiplatelet drugs"
+  },
+  {
+   "donde": "Chang TK, et al. Int J Colorectal Dis 2025: esclerosis",
+   "texto": "unable to stop anticoagulant or antiplatelet drugs, injection sclerotherapy with polidocanol foam"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: exige manejar el anticoagulante y sangra más.",
+  "No: riesgo de sangrado al caer la escara.",
+  "Correcta: menor riesgo de sangrado.",
+  "No: el riesgo trombótico es alto."
+ ]
 }
 ],
   "fichas": [
