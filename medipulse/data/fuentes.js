@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"bsr_sjogren25", t:"British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease (Price EJ et al.)", r:"Rheumatology 2025;64:409-439 · doi:10.1093/rheumatology/keae152", y:2025, k:"guideline"},
+  {id:"extrip_eg23", t:"Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup (Ghannoum M et al.)", r:"Critical Care 2023;27:56 · doi:10.1186/s13054-022-04227-2", y:2023, k:"guideline"},
   {id:"jama_obesped26", t:"Obesity in Children Aged 2 to 12 Years: A Review (Fox CK, Armstrong SC, Kelly AS)", r:"JAMA, publicado en línea el 21 de octubre de 2026 · doi:10.1001/jama.2026.18806", y:2026, k:"article"},
   {id:"dbl_crisis24", t:"Hyperglycaemic crises in adults with diabetes: a consensus report (Umpierrez GE et al., ADA/EASD/JBDS/AACE/DTS)", r:"Diabetologia 2024;67:1455-1479 · doi:10.1007/s00125-024-06183-8", y:2024, k:"guideline"},
   {id:"clinmed_asma25", t:"Management of asthma in pregnancy (Jones CE, Jamil Y)", r:"Clin Med (Lond) 2025;25(1):100277 · doi:10.1016/j.clinme.2024.100277", y:2025, k:"review"},

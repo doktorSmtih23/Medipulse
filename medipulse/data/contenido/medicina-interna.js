@@ -51836,6 +51836,274 @@ MP_CONTENIDO.agregar({
   "No: una ingesta mayor empeora la ascitis.",
   "No: una ingesta mayor empeora la ascitis."
  ]
+},
+{
+ "id": "mi-c1609",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: ANA negativo con alta sospecha",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer de 45 años con ojo y boca secos, artralgias y parotidomegalia intermitente. <span class='hy'>Los ANA son negativos</span> y la sospecha de Sjögren sigue siendo alta. ¿Qué haces?",
+ "options": [
+  "Pedir factor reumatoide como prueba definitiva",
+  "Descartar el diagnóstico y tratar la sequedad",
+  "Repetir los ANA en seis meses antes de decidir",
+  "Pedir el panel de antígenos extraíbles (ENA)"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con sospecha alta se miden los ENA (incluido anti-Ro) aunque los ANA sean negativos.",
+ "pearl": "ANA negativo no descarta Sjögren: pedir ENA.",
+ "trap": "Cerrar el estudio por un ANA negativo.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: ENA",
+   "texto": "Measure ENA even if the ANA is negative if there is a high index of suspicion of SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no confirma ni descarta Sjögren.",
+  "No: el ANA no excluye la enfermedad.",
+  "No: demora el estudio que sí aporta.",
+  "Correcta: puede detectar anti-Ro con ANA negativo."
+ ]
+},
+{
+ "id": "mi-c1610",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: biopsia cuando la serología no basta",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Hombre de 52 años con sequedad ocular y oral persistente. La clínica sugiere Sjögren, pero la <span class='hy'>serología es negativa</span> y no permite el diagnóstico. ¿Qué estudio aporta más?",
+ "options": [
+  "Resonancia magnética de la órbita",
+  "Biopsia de la glándula lagrimal principal",
+  "Gammagrafía ósea de cuerpo entero",
+  "Biopsia de glándula salival labial menor"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia de glándula salival labial menor se considera cuando no se puede diagnosticar solo con clínica y serología.",
+ "pearl": "Sin serología concluyente: biopsia labial.",
+ "trap": "Buscar el diagnóstico con imágenes o con biopsia lagrimal.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: biopsia",
+   "texto": "Consider a minor labial salivary gland biopsy to aid diagnosis in those with clinically suspected SD where the diagnosis cannot be made by clinical and serological features alone"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: lagrimal",
+   "texto": "There is currently insufficient evidence to routinely recommend lacrimal gland biopsy in SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define el diagnóstico de Sjögren.",
+  "No: no hay evidencia para pedirla de rutina.",
+  "No: no evalúa la enfermedad glandular.",
+  "Correcta: es el estudio histológico indicado."
+ ]
+},
+{
+ "id": "mi-c1611",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: tumefacción salival nueva",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren conocido consulta por un <span class='hy'>aumento de tamaño nuevo y persistente</span> de una parótida. ¿Qué haces?",
+ "options": [
+  "Tratar como parotiditis viral y observar",
+  "Iniciar pilocarpina y controlar en seis meses",
+  "Indicar corticoide oral por tiempo prolongado",
+  "Ampliar pronto el estudio por posible linfoma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una tumefacción salival nueva obliga a estudiar pronto por el riesgo de linfoma de células B.",
+ "pearl": "Sjögren + masa o parótida que crece: descartar linfoma.",
+ "trap": "Atribuir todo crecimiento parotídeo a la actividad de la enfermedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: linfoma",
+   "texto": "Individuals with SD should be offered further investigation early if they present with new salivary gland swelling or other symptoms that might suggest the development of lymphoma"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es persistente y en un grupo de riesgo.",
+  "No: la pilocarpina trata la sequedad, no la masa.",
+  "No: puede enmascarar el diagnóstico.",
+  "Correcta: hay que descartar un linfoma."
+ ]
+},
+{
+ "id": "mi-c1612",
+ "tipo": "datos",
+ "topic": "Reumatología · Enfermedad de Sjögren: riesgo de linfoma",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Paciente con diagnóstico reciente de Sjögren pregunta por el riesgo de cáncer. ¿Cuál es el <span class='hy'>riesgo de linfoma de células B</span> a lo largo de la vida?",
+ "options": [
+  "Menos de 1 %",
+  "5 a 10 %",
+  "20 a 30 %",
+  "40 a 50 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las manifestaciones sistémicas incluyen linfoma de células B, con un riesgo de por vida de 5 a 10 %.",
+ "pearl": "Sjögren: 5–10 % de riesgo de linfoma en la vida.",
+ "trap": "Creer que es una enfermedad solo de sequedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: riesgo",
+   "texto": "B-cell lymphoma (5–10% lifetime risk)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: subestima el riesgo descrito.",
+  "Correcta: es el riesgo de por vida descrito.",
+  "No: sobrestima el riesgo descrito.",
+  "No: sobrestima mucho el riesgo."
+ ]
+},
+{
+ "id": "mi-c1613",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: primera medida para el ojo seco",
+ "difficulty": "basica",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren y sensación de arena en los ojos, sin tratamiento aún. ¿Qué indicas como <span class='hy'>primera medida</span> ocular?",
+ "options": [
+  "Tapones en los puntos lagrimales",
+  "Corticoide tópico de uso continuo",
+  "Colirio de suero autólogo",
+  "Lágrimas lubricantes sin preservantes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se aconseja el uso regular de lubricante sin preservantes; suero, corticoide tópico y ciclosporina se reservan para quien persiste pese al manejo convencional.",
+ "pearl": "Empezar por lágrimas sin preservantes, con uso regular.",
+ "trap": "Saltar a terapias de segunda línea sin probar lo básico.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: lubricante",
+   "texto": "Advise regular use of a preservative free lubricating eye drop"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: corticoide",
+   "texto": "Topical steroid eye drops, under ophthalmic supervision, may be offered short term to individuals with ongoing persistent inflammation despite maximal management with conventional eye drops"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: requieren selección y pueden empeorar.",
+  "No: es de corto plazo y para casos persistentes.",
+  "No: es para síntomas que persisten pese a lo demás.",
+  "Correcta: es la base del manejo del ojo seco."
+ ]
+},
+{
+ "id": "mi-c1614",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: sequedad oral con función glandular",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Hombre con Sjögren y boca seca intensa pese a sustitutos de saliva. Conserva <span class='hy'>algo de flujo salival</span> y no tiene contraindicaciones. ¿Qué agregas?",
+ "options": [
+  "Metotrexato en dosis semanal",
+  "Un ciclo de rituximab intravenoso",
+  "Prednisona oral de mantenimiento",
+  "Un ensayo terapéutico con pilocarpina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con síntomas orales u oculares importantes y función glandular residual se considera un ensayo con pilocarpina (5 mg al día, subiendo hasta 5 mg tres o cuatro veces).",
+ "pearl": "Sequedad con glándula que aún responde: pilocarpina.",
+ "trap": "Usar inmunosupresores para tratar la sequedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: pilocarpina",
+   "texto": "Consider a trial of pilocarpine (5 mg once daily increasing to 5 mg tds/qds) in those with significant oral sicca symptoms with evidence of residual glandular function"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: biológicos",
+   "texto": "Biologic drugs are not currently recommended for use in SD outside of the treatment of specific systemic complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomienda sin complicación sistémica.",
+  "No: los biológicos no se usan para la sequedad.",
+  "No: el corticoide no se ofrece de rutina.",
+  "Correcta: estimula la secreción que queda."
+ ]
+},
+{
+ "id": "mi-c1615",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: fatiga y síntomas sistémicos",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren, <span class='hy'>fatiga marcada</span> y artralgias, sin compromiso de órgano. Ya se revisaron sueño y actividad. ¿Qué fármaco puedes ensayar?",
+ "options": [
+  "Inmunoglobulina intravenosa mensual",
+  "Prednisona oral durante 6 a 12 meses",
+  "Rituximab en dos dosis con refuerzo",
+  "Hidroxicloroquina durante 6 a 12 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "En fatiga importante con síntomas sistémicos se puede ensayar hidroxicloroquina por 6 a 12 meses; corticoides, biológicos e inmunoglobulina no son de rutina.",
+ "pearl": "Fatiga y síntomas sistémicos: ensayo con hidroxicloroquina.",
+ "trap": "Mantener corticoide crónico para la fatiga.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: HCQ",
+   "texto": "In those with significant fatigue and systemic symptoms consider a trial of HCQ for 6–12 months"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: corticoide",
+   "texto": "Systemic steroids may be used short term for specific indications but should not be offered routinely in the management of SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para complicaciones específicas.",
+  "No: el corticoide no se usa de rutina ni crónico.",
+  "No: se reserva para complicaciones específicas.",
+  "Correcta: es el ensayo que se puede considerar."
+ ]
+},
+{
+ "id": "mi-c1616",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: embarazo tras bloqueo cardíaco congénito",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con anticuerpos anti-Ro que planea un nuevo embarazo. Su hijo anterior tuvo <span class='hy'>bloqueo cardíaco congénito</span>. ¿Qué le ofreces para esta gestación?",
+ "options": [
+  "Azatioprina durante toda la gestación",
+  "Dexametasona profiláctica desde el inicio",
+  "Rituximab antes de la concepción",
+  "Hidroxicloroquina durante el embarazo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras un embarazo con bloqueo cardíaco congénito se ofrece hidroxicloroquina en los siguientes; la dexametasona se considera si el bloqueo se detecta, remitiendo de urgencia.",
+ "pearl": "Anti-Ro con hijo previo con bloqueo: hidroxicloroquina.",
+ "trap": "Dar dexametasona como prevención sin que haya bloqueo.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: HCQ",
+   "texto": "Offer HCQ in subsequent pregnancies to those who have experienced CHB in a previous pregnancy"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: dexametasona",
+   "texto": "Refer urgently to specialist centre if CHB is detected for consideration of treatment with dexamethasone"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no previene el bloqueo cardíaco.",
+  "No: se considera cuando se detecta el bloqueo.",
+  "No: no es la prevención recomendada.",
+  "Correcta: reduce el riesgo de recurrencia."
+ ]
 }
 ],
   "fichas": [
