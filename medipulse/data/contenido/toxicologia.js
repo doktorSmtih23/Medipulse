@@ -2581,6 +2581,165 @@ MP_CONTENIDO.agregar({
   "No: no explica la piel rojiza tras el antídoto.",
   "No: no hay hipotensión ni broncoespasmo."
  ]
+},
+{
+ "id": "tox-c80",
+ "tipo": "conducta",
+ "topic": "Toxicología · Cáusticos: manejo inicial",
+ "difficulty": "residencia",
+ "src": "accpm_caus26",
+ "vignette": "Hombre de 30 años llega 40 minutos después de <span class='hy'>ingerir soda cáustica</span> con intención suicida. Tiene sialorrea y dolor retroesternal. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Pasar sonda nasogástrica y lavar el estómago",
+  "Proteger la vía aérea y evitar maniobras digestivas",
+  "Inducir el vómito para retirar el cáustico",
+  "Administrar carbón activado por vía oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las prioridades son asegurar una vía aérea que puede ser difícil, identificar el agente que amerita cuidado intensivo y evitar lo que agrava la lesión: sonda nasogástrica, emesis inducida y carbón activado.",
+ "pearl": "Cáustico: vía aérea primero; sin vómito, carbón ni sonda.",
+ "trap": "Aplicar la descontaminación de otras intoxicaciones.",
+ "cita": [
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "Initial priorities are securing difficult airways"
+  },
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "avoiding manoeuvres that aggravate injury (nasogastric tube insertion, induced emesis, activated charcoal)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la sonda nasogástrica puede agravar la lesión.",
+  "Correcta: asegura la vía aérea sin agravar la quemadura.",
+  "No: el vómito expone de nuevo el esófago al cáustico.",
+  "No: el carbón activado está entre las maniobras a evitar."
+ ]
+},
+{
+ "id": "tox-c81",
+ "tipo": "conducta",
+ "topic": "Toxicología · Cáusticos: evaluación de la gravedad",
+ "difficulty": "dificil",
+ "src": "accpm_caus26",
+ "vignette": "Mujer de 42 años ingirió un volumen grande de <span class='hy'>ácido clorhídrico</span>. Ya tiene la vía aérea asegurada y está en cuidado intensivo. ¿Cómo se estadifica la gravedad de la lesión?",
+ "options": [
+  "Esofagograma con bario y placas de control",
+  "Endoscopia digestiva alta en las primeras horas",
+  "Radiografía simple de tórax y de abdomen seriada",
+  "Tomografía con contraste de cuello, tórax y abdomen"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cambio principal en la práctica es dejar la endoscopia temprana a favor de la tomografía contrastada cervico-tóraco-abdomino-pélvica para estadificar la mayoría de los pacientes y todos los que tienen una ingestión significativa.",
+ "pearl": "Ingestión cáustica significativa en adulto: tomografía contrastada.",
+ "trap": "Elegir endoscopia temprana por costumbre.",
+ "cita": [
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "The principal recent shift in practice is the abandonment of early upper gastrointestinal endoscopy in favour of contrast-enhanced cervico-thoraco-abdomino-pelvic computed tomography for severity assessment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el bario no estadifica la necrosis aguda.",
+  "No: fue la norma, pero hoy se prefiere la tomografía.",
+  "No: no valora la profundidad de la lesión en la pared.",
+  "Correcta: es el estudio que hoy guía la gravedad."
+ ]
+},
+{
+ "id": "tox-c82",
+ "tipo": "conducta",
+ "topic": "Toxicología · Cáusticos: lesión transmural",
+ "difficulty": "dificil",
+ "src": "accpm_caus26",
+ "vignette": "Hombre de 50 años, ingestión de álcali. La tomografía muestra <span class='hy'>lesión transmural del esófago (grado 3)</span>. ¿Qué manejo corresponde?",
+ "options": [
+  "Resección quirúrgica del órgano comprometido",
+  "Vigilancia estrecha con ayuno y nutrición",
+  "Corticoide intravenoso para frenar la necrosis",
+  "Dilatación endoscópica precoz del esófago"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión transmural (grado 3) obliga a resecar; los grados menores, que son la mayoría, se manejan de forma conservadora. La selección quirúrgica guiada por tomografía reduce esofagectomías innecesarias.",
+ "pearl": "Grado 3 transmural en la tomografía: resección.",
+ "trap": "Extender el manejo conservador de los grados bajos a la necrosis transmural.",
+ "cita": [
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "Transmural (grade 3) injury mandates resection, whereas lower grades, like most admissions, are managed conservatively"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la necrosis transmural exige resección.",
+  "No: el manejo conservador es para grados menores.",
+  "No: el corticoide no trata una necrosis transmural.",
+  "No: dilatar una pared necrótica no tiene lugar."
+ ]
+},
+{
+ "id": "tox-c83",
+ "tipo": "conducta",
+ "topic": "Toxicología · Cáusticos: corticoides y estenosis",
+ "difficulty": "residencia",
+ "src": "accpm_caus26",
+ "vignette": "Paciente con lesión cáustica esofágica sin necrosis transmural. La familia pide <span class='hy'>un medicamento que evite la estrechez</span>. ¿Qué se le responde sobre los corticoides?",
+ "options": [
+  "Previenen la estenosis si se dan el primer día",
+  "Su beneficio no está demostrado de forma sólida",
+  "Son obligatorios en toda lesión por un álcali",
+  "Reemplazan el seguimiento del esófago a largo plazo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La prevención farmacológica de la estenosis tiene poco sustento: solo hay ensayos pequeños y contradictorios con corticoides y los demás adyuvantes carecen de evidencia sólida.",
+ "pearl": "Corticoides para prevenir estenosis cáustica: evidencia débil.",
+ "trap": "Asumir que un antiinflamatorio evita la cicatriz.",
+ "cita": [
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "Pharmacological prevention of stricture remains poorly supported: only small, conflicting randomized trials of corticosteroids exist"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay prueba de que el inicio precoz la prevenga.",
+  "Correcta: los ensayos son pequeños y contradictorios.",
+  "No: la evidencia no permite exigirlos.",
+  "No: el seguimiento sigue siendo necesario."
+ ]
+},
+{
+ "id": "tox-c84",
+ "tipo": "diagnostico",
+ "topic": "Toxicología · Cáusticos: complicación tardía",
+ "difficulty": "residencia",
+ "src": "accpm_caus26",
+ "vignette": "Hombre que ingirió un cáustico hace dos meses y fue manejado sin cirugía. Ahora tiene <span class='hy'>disfagia progresiva a sólidos</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Acalasia secundaria a la lesión",
+  "Carcinoma escamoso del esófago",
+  "Estenosis cicatricial del esófago",
+  "Candidiasis esofágica por el ayuno"
+ ],
+ "correct": 2,
+ "whyCorrect": "La estenosis es la complicación tardía más frecuente y aparece en cerca de una cuarta parte; además conlleva riesgo de transformación maligna a largo plazo, por lo que la vigilancia es de por vida.",
+ "pearl": "Disfagia tras un cáustico: estenosis; vigilancia de por vida por riesgo de cáncer.",
+ "trap": "Saltar al cáncer, que es un riesgo mucho más tardío.",
+ "cita": [
+  {
+   "donde": "Ingestión de cáusticos en adultos (Walter, 2026), resumen",
+   "texto": "Oesophageal stricture, the commonest late complication, develops in about one quarter of patients and carries a long-term risk of malignant transformation justifying lifelong surveillance"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la secuela habitual del daño cáustico.",
+  "No: el riesgo maligno es de largo plazo, no de dos meses.",
+  "Correcta: es la complicación tardía más común.",
+  "No: no explica una disfagia progresiva tras la quemadura."
+ ]
 }
 ],
   "fichas": [],

@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"accpm_caus26", t:"Caustic ingestion in adult patients: what you should know, what is debated and what should come next (Walter T et al.)", r:"Anaesthesia Critical Care & Pain Medicine 2026 · doi:10.1016/j.accpm.2026.101911", y:2026, k:"review"},
+  {id:"idj_esc23", t:"Recrudescence of scarlet fever and its implications for dental professionals (Matsubara VH et al.)", r:"International Dental Journal 2023 · doi:10.1016/j.identj.2023.03.009", y:2023, k:"review"},
   {id:"acc_cmt24", t:"Diagnosis and habilitation of congenital muscular torticollis: a narrative review (Matijević V et al.)", r:"Acta Clinica Croatica 2024 · doi:10.20471/acc.2024.63.01.19", y:2024, k:"review"},
   {id:"meckel_sr24", t:"Should an incidental Meckel diverticulum be resected? A systematic review (Yagnik VD et al.)", r:"Clinical and Experimental Gastroenterology 2024 · doi:10.2147/CEG.S460053", y:2024, k:"review"},
   {id:"meckel_cog25", t:"Demystifying Meckel's diverticulum: a guide for the gastroenterologist (Butler K et al.)", r:"Current Opinion in Gastroenterology 2025 · doi:10.1097/MOG.0000000000001085", y:2025, k:"review"},
