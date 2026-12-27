@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"mja_inf25", t:"The first Australian evidence-based guidelines on male infertility (Katz DJ et al.)", r:"Medical Journal of Australia 2025 · doi:10.5694/mja2.70080", y:2025, k:"guideline"},
   {id:"naspg_tdm25", t:"NASPGHAN position paper on therapeutic drug monitoring in pediatric inflammatory bowel disease (Felipez LM et al.)", r:"Journal of Pediatric Gastroenterology and Nutrition 2025 · doi:10.1002/jpn3.70158", y:2025, k:"guideline"},
   {id:"ecco_cd26", t:"Management of pediatric Crohn's disease: an ECCO-ESPGHAN guideline update (Shouval DS et al.)", r:"Journal of Crohn's and Colitis 2026 · doi:10.1093/ecco-jcc/jjag084", y:2026, k:"guideline"},
   {id:"cureus_met26", t:"Prognostic factors for mortality and visual and neurological sequelae in acute methanol poisoning: an integrative review (De Sá ME et al.)", r:"Cureus 2026 · doi:10.7759/cureus.120011", y:2026, k:"review"},
