@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"wjh_ala24", t:"Amebic liver abscess: An update (Kumar R et al.)", r:"World Journal of Hepatology 2024;16:316-330 · doi:10.4254/wjh.v16.i3.316", y:2024, k:"review"},
+  {id:"minsalud_fa24", t:"Lineamiento para la atención clínica integral de la fiebre amarilla en Colombia (versión 1)", r:"Ministerio de Salud y Protección Social de Colombia, 2024", y:2024, k:"guideline"},
   {id:"minsalud_etmi23", t:"Memofichas. Estrategia para la eliminación de la transmisión materno infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas (2ª edición)", r:"Ministerio de Salud y Protección Social de Colombia, diciembre 2023", y:2023, k:"guideline"},
   {id:"amsu_mas24", t:"Meconium aspiration syndrome: from pathophysiology to treatment (Dini G et al.)", r:"Annals of Medicine and Surgery 2024;86:2023-2031 · doi:10.1097/MS9.0000000000001835", y:2024, k:"review"},
   {id:"aap_clubfoot22", t:"Diagnosis and Treatment of Idiopathic Congenital Clubfoot (Cady R et al., AAP clinical report; solo resumen consultado)", r:"Pediatrics 2022;149:e2021055555 · doi:10.1542/peds.2021-055555", y:2022, k:"guideline"},
