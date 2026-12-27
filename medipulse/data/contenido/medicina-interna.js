@@ -45596,6 +45596,196 @@ MP_CONTENIDO.agregar({
   "No: más sangrado que otros directos.",
   "No: no sustituye la anticoagulación."
  ]
+},
+{
+ "id": "mi-c1413",
+ "tipo": "datos",
+ "topic": "Reumatología · Lupus sistémico: dosis de hidroxicloroquina",
+ "difficulty": "basica",
+ "src": "eular_les23",
+ "vignette": "Mujer de <span class='hy'>70 kg</span> con lupus recién diagnosticado y función renal normal. ¿Qué dosis diaria objetivo de hidroxicloroquina le corresponde?",
+ "options": [
+  "200 mg al día",
+  "350 mg al día",
+  "500 mg al día",
+  "650 mg al día"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hidroxicloroquina se recomienda en todos los pacientes con lupus con un objetivo de 5 mg por kg de peso real al día, ajustando según el riesgo de brote y de toxicidad retiniana.",
+ "pearl": "Hidroxicloroquina: 5 mg/kg de peso real al día.",
+ "trap": "Dar una dosis fija sin mirar el peso.",
+ "cita": [
+  {
+   "donde": "Recomendaciones EULAR de lupus, resumen, hidroxicloroquina",
+   "texto": "HCQ is recommended for all patients with lupus at a target dose 5 mg/kg real body weight/day"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda por debajo del objetivo para su peso.",
+  "Correcta: son 5 mg/kg de peso real.",
+  "No: supera el objetivo y aumenta el riesgo retiniano.",
+  "No: exceso claro con toxicidad acumulativa."
+ ]
+},
+{
+ "id": "mi-c1414",
+ "tipo": "conducta",
+ "topic": "Reumatología · Lupus sistémico: glucocorticoide de mantenimiento",
+ "difficulty": "residencia",
+ "src": "eular_les23",
+ "vignette": "Hombre con lupus <span class='hy'>inactivo hace un año</span> toma hidroxicloroquina y prednisolona 10 mg diarios, que nadie ha revisado. ¿Cuál es la meta con el glucocorticoide?",
+ "options": [
+  "Bajarlo a 5 mg o menos y retirarlo si es posible",
+  "Mantener 10 mg porque está controlado",
+  "Subirlo a 15 mg para prevenir brotes",
+  "Suspender la hidroxicloroquina y dejar el esteroide"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los glucocorticoides se usan como puente en la actividad; en mantenimiento se reducen a 5 mg de prednisona o menos y, cuando se pueda, se retiran.",
+ "pearl": "Mantenimiento: máximo 5 mg/día y retirar si se puede.",
+ "trap": "Perpetuar la dosis porque la enfermedad está quieta.",
+ "cita": [
+  {
+   "donde": "Recomendaciones EULAR de lupus, resumen, glucocorticoides",
+   "texto": "for maintenance treatment, they should be minimised to equal or less than 5 mg/day (prednisone equivalent) and, when possible, withdrawn."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la meta de mantenimiento.",
+  "No: esa dosis crónica acumula daño.",
+  "No: no hay actividad que lo justifique.",
+  "No: el fármaco de base es la hidroxicloroquina."
+ ]
+},
+{
+ "id": "mi-c1415",
+ "tipo": "conducta",
+ "topic": "Reumatología · Lupus sistémico: brotes al bajar el esteroide",
+ "difficulty": "residencia",
+ "src": "eular_les23",
+ "vignette": "Paciente con artritis y lesiones cutáneas lúpicas que <span class='hy'>reaparecen cada vez que la prednisolona baja de 10 mg</span>, pese a tomar hidroxicloroquina de forma correcta. ¿Qué conviene?",
+ "options": [
+  "Agregar un inmunosupresor, como el metotrexato",
+  "Dejar fija la prednisolona en 10 mg",
+  "Cambiar la hidroxicloroquina por un AINE",
+  "Indicar pulsos de ciclofosfamida mensuales"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se debe considerar el inicio pronto de inmunosupresores (metotrexato, azatioprina, micofenolato) o biológicos (anifrolumab, belimumab) para controlar la enfermedad y permitir bajar el esteroide.",
+ "pearl": "Corticodependencia: sumar ahorrador de esteroide.",
+ "trap": "Resolver la dependencia dejando el esteroide fijo.",
+ "cita": [
+  {
+   "donde": "Recomendaciones EULAR de lupus, resumen, inmunosupresores",
+   "texto": "Prompt initiation of ISDs (methotrexate, azathioprine, mycophenolate) and/or biological agents (anifrolumab, belimumab) should be considered to control the disease and facilitate GC tapering/discontinuation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: controla y permite reducir el esteroide.",
+  "No: supera la meta de mantenimiento.",
+  "No: se pierde el fármaco de base del lupus.",
+  "No: se reserva para compromiso que amenaza órganos."
+ ]
+},
+{
+ "id": "mi-c1416",
+ "tipo": "conducta",
+ "topic": "Reumatología · Lupus sistémico: compromiso que amenaza un órgano",
+ "difficulty": "dificil",
+ "src": "eular_les23",
+ "vignette": "Mujer de 24 años con lupus desarrolla <span class='hy'>mielitis inflamatoria con paraparesia de inicio agudo</span>. Además de los glucocorticoides, ¿qué inmunosupresor corresponde considerar?",
+ "options": [
+  "Ciclofosfamida",
+  "Metotrexato",
+  "Azatioprina",
+  "Hidroxicloroquina sola"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la enfermedad que amenaza órganos se debe considerar la ciclofosfamida; el rituximab se deja para la refractaria.",
+ "pearl": "Amenaza de órgano: ciclofosfamida.",
+ "trap": "Tratar una urgencia neurológica con un ahorrador lento.",
+ "cita": [
+  {
+   "donde": "Recomendaciones EULAR de lupus, resumen, órgano amenazado",
+   "texto": "CYC and rituximab should be considered in organ-threatening and refractory disease, respectively."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la opción para compromiso grave.",
+  "No: sirve en manifestaciones articulares y cutáneas.",
+  "No: es insuficiente como inducción en este cuadro.",
+  "No: es la base, no controla una mielitis."
+ ]
+},
+{
+ "id": "mi-c1417",
+ "tipo": "conducta",
+ "topic": "Reumatología · Lupus sistémico: enfermedad refractaria",
+ "difficulty": "dificil",
+ "src": "eular_les23",
+ "vignette": "Paciente con lupus y trombocitopenia grave que <span class='hy'>persiste activa tras glucocorticoides, micofenolato y ciclofosfamida</span> bien administrados. ¿Qué se debe considerar ahora?",
+ "options": [
+  "Rituximab",
+  "Sulfasalazina",
+  "Colchicina",
+  "Leflunomida"
+ ],
+ "correct": 0,
+ "whyCorrect": "El rituximab se considera en la enfermedad refractaria a los tratamientos previos.",
+ "pearl": "Lupus refractario: rituximab.",
+ "trap": "Probar fármacos articulares en un cuadro hematológico refractario.",
+ "cita": [
+  {
+   "donde": "Recomendaciones EULAR de lupus, resumen, enfermedad refractaria",
+   "texto": "CYC and rituximab should be considered in organ-threatening and refractory disease, respectively."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la indicación en refractariedad.",
+  "No: no es un tratamiento del lupus grave.",
+  "No: se usa en serositis, no en este cuadro.",
+  "No: no corresponde a la escalada en lupus refractario."
+ ]
+},
+{
+ "id": "mi-c1418",
+ "tipo": "conducta",
+ "topic": "Reumatología · Lupus sistémico: retiro del tratamiento en remisión",
+ "difficulty": "avanzada",
+ "src": "eular_lesrs24",
+ "vignette": "Mujer en <span class='hy'>remisión sostenida</span> pide suspender de golpe todos los medicamentos del lupus. ¿Cuál es la respuesta adecuada?",
+ "options": [
+  "Reducir de forma gradual, advirtiendo riesgo de recaída",
+  "Suspender todo ya, porque la remisión es curación",
+  "Negar cualquier reducción durante toda la vida",
+  "Suspender primero la hidroxicloroquina y seguir el resto"
+ ],
+ "correct": 0,
+ "whyCorrect": "Lograda la remisión o la baja actividad, el glucocorticoide y los inmunosupresores se pueden reducir de forma gradual; la suspensión se ha asociado a más recaídas y solo es factible en algunos pacientes.",
+ "pearl": "Remisión: retirar despacio y vigilar.",
+ "trap": "Confundir remisión con curación.",
+ "cita": [
+  {
+   "donde": "Revisión sistemática EULAR de lupus, resumen, remisión",
+   "texto": "In patients achieving these targets, GC and immunosuppressive therapy may gradually be tapered."
+  },
+  {
+   "donde": "Revisión sistemática EULAR de lupus, resumen, recaída",
+   "texto": "found higher rates of relapse in patients who discontinued glucocorticoids (GC) or immunosuppressants"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reduce exposición sin perder vigilancia.",
+  "No: el riesgo de recaída persiste.",
+  "No: en algunos pacientes sí es posible.",
+  "No: es el fármaco que se mantiene en todos."
+ ]
 }
 ],
   "fichas": [

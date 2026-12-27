@@ -12154,6 +12154,378 @@ MP_CONTENIDO.agregar({
   "No: retrasa el tratamiento de un fracaso.",
   "No: bajar una dilución no es respuesta adecuada."
  ]
+},
+{
+ "id": "ped-c371",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: toma antes de las 48 horas",
+ "difficulty": "residencia",
+ "src": "res117_26",
+ "vignette": "Recién nacido por parto vaginal que egresa temprano de una zona rural y no podrá regresar. Se quiere tomar la muestra de talón antes de las 48 horas. ¿Cuál es el <span class='hy'>requisito mínimo</span> para hacerlo?",
+ "options": [
+  "6 horas de vida y primera micción",
+  "12 horas de vida y una toma de calostro",
+  "24 horas de vida y tres tomas de alimentación",
+  "36 horas de vida y ayuno de tres horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si no se puede garantizar la toma entre 48 y 72 horas, se puede tomar con mínimo 24 horas de nacido y tres tomas completas, registrando la razón; hay más falsos resultados.",
+ "pearl": "Antes de 48 horas: al menos 24 horas y tres tomas.",
+ "trap": "Tomar la muestra sin que el niño haya comido.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, toma temprana",
+   "texto": "mínimo 24 horas del nacimiento y tres tomas completas de alimentación"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado temprano y sin alimentación.",
+  "No: ni la edad ni las tomas son suficientes.",
+  "Correcta: son las dos condiciones exigidas.",
+  "No: el ayuno favorece falsos negativos."
+ ]
+},
+{
+ "id": "ped-c372",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Tamizaje neonatal: TSH de talón en el prematuro",
+ "difficulty": "residencia",
+ "src": "res117_26",
+ "vignette": "Recién nacido de <span class='hy'>34 semanas</span> con TSH en sangre de talón de 8 µUI/mL. ¿Cómo se interpreta?",
+ "options": [
+  "Tamizaje positivo: el corte en pretérmino es mayor de 6",
+  "Tamizaje negativo: el corte es mayor de 10",
+  "Diagnóstico confirmado: iniciar levotiroxina sin más estudios",
+  "Muestra inválida por tratarse de un prematuro"
+ ],
+ "correct": 0,
+ "whyCorrect": "El punto de corte en talón es mayor de 6 µUI/mL en pretérmino y mayor de 10 en el nacido a término; un positivo debe confirmarse.",
+ "pearl": "TSH de talón: >6 pretérmino, >10 a término.",
+ "trap": "Aplicar el corte del término a un prematuro.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, puntos de corte",
+   "texto": "Talón > 6 uUI/ml en RN pretérmino y > 10 uUI/ml en RN a término"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: supera el corte del pretérmino.",
+  "No: ese corte es del recién nacido a término.",
+  "No: un tamizaje no confirma ni autoriza tratar.",
+  "No: la prematuridad no invalida la muestra."
+ ]
+},
+{
+ "id": "ped-c373",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: segunda muestra en el prematuro",
+ "difficulty": "basica",
+ "src": "res117_26",
+ "vignette": "Prematuro de 33 semanas con <span class='hy'>primer tamizaje de TSH negativo</span>. ¿Qué sigue respecto al hipotiroidismo congénito?",
+ "options": [
+  "Repetir la TSH en talón a las 2 semanas de vida",
+  "Dar de alta del programa porque fue negativo",
+  "Medir T4 libre en suero a los 6 meses",
+  "Repetir la TSH en talón a los 5 días de vida"
+ ],
+ "correct": 0,
+ "whyCorrect": "En los prematuros (menos de 37 semanas) se indica retamizaje con TSH a las 2 semanas del nacimiento.",
+ "pearl": "Prematuro: retamizaje de TSH a las 2 semanas.",
+ "trap": "Cerrar el estudio con una sola muestra.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, retamizaje",
+   "texto": "se indica el retamizaje con TSH a las 2 semanas del nacimiento."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el segundo paso obligatorio.",
+  "No: un negativo inicial no basta en el prematuro.",
+  "No: es tardío y no es el método indicado.",
+  "No: ese plazo es para gemelos monocoriónicos a término."
+ ]
+},
+{
+ "id": "ped-c374",
+ "tipo": "datos",
+ "topic": "Neonatología · Tamizaje neonatal: gemelos monocoriónicos",
+ "difficulty": "dificil",
+ "src": "res117_26",
+ "vignette": "Gemelos <span class='hy'>monocoriónicos</span> nacidos a término tienen TSH de talón negativa. ¿Cuándo corresponde el retamizaje?",
+ "options": [
+  "A los 5 días de nacidos",
+  "A las 2 semanas de nacidos",
+  "Al mes de nacidos",
+  "No requieren otra muestra"
+ ],
+ "correct": 0,
+ "whyCorrect": "En los gemelos monocoriónicos a término el retamizaje se indica a los 5 días del nacimiento.",
+ "pearl": "Monocoriónicos a término: retamizaje al quinto día.",
+ "trap": "Confundir el plazo con el del prematuro.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, retamizaje de gemelos",
+   "texto": "Para los recién nacidos gemelos monocoriónicos a término, el retamizaje se indica a los 5 días de nacimiento."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el plazo definido.",
+  "No: es el plazo de los prematuros.",
+  "No: no es el plazo de la norma.",
+  "No: son uno de los grupos que se retamizan."
+ ]
+},
+{
+ "id": "ped-c375",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: prematuro extremo",
+ "difficulty": "dificil",
+ "src": "res117_26",
+ "vignette": "Nace un niño de <span class='hy'>26 semanas</span>. ¿Cómo se realiza el tamizaje de hipotiroidismo congénito?",
+ "options": [
+  "Muestra de talón a las 72 horas, sin usar cordón",
+  "Muestra de cordón al nacer, sin talón",
+  "Muestra de talón dentro de las primeras 24 horas y otra de cordón",
+  "Se difiere hasta las 40 semanas corregidas"
+ ],
+ "correct": 0,
+ "whyCorrect": "En prematuros extremos (menos de 28 semanas) no se recomienda la muestra de cordón; se toma sangre de talón a las 72 horas.",
+ "pearl": "Menor de 28 semanas: talón a las 72 horas.",
+ "trap": "Usar la muestra de cordón como en el niño a término.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, prematuro extremo",
+   "texto": "no se recomienda el tamizaje por muestra de sangre del cordón umbilical, y debe realizarse a las 72 horas del nacimiento"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que define la norma.",
+  "No: el cordón no se recomienda en este grupo.",
+  "No: es demasiado pronto y poco confiable.",
+  "No: retrasa un diagnóstico tratable."
+ ]
+},
+{
+ "id": "ped-c376",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: muestra de cordón",
+ "difficulty": "basica",
+ "src": "res117_26",
+ "vignette": "En la sala de partos se va a tomar la muestra de cordón para TSH. ¿Cuál es la <span class='hy'>forma correcta</span>?",
+ "options": [
+  "Antes de 20 minutos y sin usar el lado placentario",
+  "Antes de 2 horas y del lado placentario",
+  "Antes de 20 minutos, exprimiendo la placenta",
+  "Después del alumbramiento, sin límite de tiempo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La muestra de cordón se toma máximo 20 minutos después del nacimiento y por ningún motivo del lado placentario.",
+ "pearl": "Cordón: en 20 minutos y nunca del lado placentario.",
+ "trap": "Recoger sangre de la placenta.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, muestra de cordón",
+   "texto": "debe hacerse en un tiempo no mayor a 20 minutos posterior al nacimiento del niño o niña y por ningún motivo se debe tomar del lado placentario"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: respeta tiempo y sitio.",
+  "No: excede el tiempo y usa el lado prohibido.",
+  "No: exprimir la placenta contamina la muestra.",
+  "No: hay un tiempo máximo definido."
+ ]
+},
+{
+ "id": "ped-c377",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: transfusión previa a la muestra",
+ "difficulty": "dificil",
+ "src": "res117_26",
+ "vignette": "A un recién nacido se le tomó la muestra de talón <span class='hy'>pocas horas después de una transfusión</span>; la fenilalanina salió normal. ¿Qué procede?",
+ "options": [
+  "Repetir el tamizaje a los 7 a 10 días",
+  "Aceptar el resultado como definitivo",
+  "Repetir la muestra al día siguiente",
+  "Repetir solo si aparecen síntomas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se evita tomar la muestra en las 48 a 72 horas después de transfundir; si ya se tomó, se repite a los 7 a 10 días.",
+ "pearl": "Transfundido y ya muestreado: repetir en 7 a 10 días.",
+ "trap": "Confiar en un resultado normal con sangre del donante.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, transfusión",
+   "texto": "Si ya se realizó la toma, repetir el tamizaje a los 7 a 10 días."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita un falso negativo por dilución.",
+  "No: la sangre transfundida puede ocultar la enfermedad.",
+  "No: aún persiste el efecto de la transfusión.",
+  "No: el daño neurológico precede a los síntomas."
+ ]
+},
+{
+ "id": "ped-c378",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: nutrición parenteral",
+ "difficulty": "residencia",
+ "src": "res117_26",
+ "vignette": "Recién nacido en cuidado intensivo con <span class='hy'>nutrición parenteral total</span> cumple la edad para el tamizaje metabólico. ¿Cuál es la conducta?",
+ "options": [
+  "Tomar la muestra y repetirla al iniciar vía enteral",
+  "Esperar a suspender la parenteral para la primera toma",
+  "Tomar una sola muestra ahora y darla por definitiva si es normal",
+  "Suspender la parenteral durante una semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con nutrición parenteral total se toma la muestra inicial y se repite cuando se introduzca la alimentación enteral.",
+ "pearl": "Parenteral: tomar ahora y repetir con la enteral.",
+ "trap": "Aplazar la primera muestra y perder oportunidad.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, nutrición parenteral",
+   "texto": "Tomar muestra inicial y repetir cuando se introduzcaalimentación enteral."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no pierde tiempo y corrige la interferencia.",
+  "No: retrasa el diagnóstico de enfermedades graves.",
+  "No: puede haber falsos positivos o negativos.",
+  "No: pone en riesgo la nutrición del paciente."
+ ]
+},
+{
+ "id": "ped-c379",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Tamizaje neonatal: 17-hidroxiprogesterona según el peso",
+ "difficulty": "avanzada",
+ "src": "res117_26",
+ "vignette": "Recién nacido de <span class='hy'>1800 g</span> con 17-hidroxiprogesterona de 150 nmol/L en sangre de talón. ¿Cómo se interpreta?",
+ "options": [
+  "Negativo: el corte aquí es 180",
+  "Positivo: supera el corte de 80",
+  "Hiperplasia suprarrenal confirmada",
+  "No interpretable por el bajo peso"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los cortes dependen del peso: mayor de 250 nmol/L con menos de 1500 g, mayor de 180 entre 1500 y 2499 g y mayor de 80 desde 2500 g.",
+ "pearl": "17-OHP: el corte sube cuando baja el peso.",
+ "trap": "Usar el corte del niño de peso normal.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, puntos de corte por peso",
+   "texto": "Recién nacidos <1.500g: > 250nmol/L Recién nacidos entre 1.500g a 2.499g: > 180nmol/L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: está por debajo de 180.",
+  "No: ese corte es para 2500 g o más.",
+  "No: el valor no es positivo ni hay prueba sérica.",
+  "No: hay un corte definido para ese peso."
+ ]
+},
+{
+ "id": "ped-c380",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: confirmación de hiperplasia suprarrenal",
+ "difficulty": "avanzada",
+ "src": "res117_26",
+ "vignette": "Niña con tamizaje positivo; la <span class='hy'>17-hidroxiprogesterona sérica es de 5 ng/mL</span> y está estable. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Remitir a endocrinología para estímulo con ACTH",
+  "Descartar la enfermedad y suspender el seguimiento",
+  "Iniciar hidrocortisona sin más estudios",
+  "Repetir el tamizaje de talón en un mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un valor sérico de 2 a 9,9 ng/mL no es concluyente: se remite a endocrinología pediátrica para prueba de estímulo con ACTH.",
+ "pearl": "17-OHP sérica 2–9,9: zona gris, prueba de ACTH.",
+ "trap": "Tratar o descartar con un valor intermedio.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, confirmación",
+   "texto": "2 ng/ml a 9,9 ng/mlRemitir a endocrinología pediátrica para valoración y estudios adicionales (requiere realizar prueba de estímulo con ACTH)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el manejo del resultado no concluyente.",
+  "No: se descarta con valores menores de 2.",
+  "No: el tratamiento inmediato es para valores más altos.",
+  "No: el tamizaje no sirve para confirmar."
+ ]
+},
+{
+ "id": "ped-c381",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Tamizaje neonatal: grado del déficit de biotinidasa",
+ "difficulty": "dificil",
+ "src": "res117_26",
+ "vignette": "Lactante con tamizaje positivo tiene <span class='hy'>actividad sérica de biotinidasa del 18 %</span>. ¿Cómo se clasifica?",
+ "options": [
+  "Déficit parcial",
+  "Déficit total",
+  "Actividad normal",
+  "Portador sano"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la prueba confirmatoria, menos del 10 % es déficit total o grave y entre 10 y 30 % es déficit parcial o leve.",
+ "pearl": "Biotinidasa: <10 % total; 10–30 % parcial.",
+ "trap": "Llamar normal a cualquier actividad detectable.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, biotinidasa",
+   "texto": "< 10% déficit total o grave, entre 10-30% déficit parcial o leve."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: está entre 10 y 30 %.",
+  "No: exige menos del 10 %.",
+  "No: está por debajo de 30 %.",
+  "No: no corresponde a la categoría de la prueba."
+ ]
+},
+{
+ "id": "ped-c382",
+ "tipo": "conducta",
+ "topic": "Neonatología · Tamizaje neonatal: hemoglobinopatía tras transfusión",
+ "difficulty": "avanzada",
+ "src": "res117_26",
+ "vignette": "Neonato con posible drepanocitosis <span class='hy'>recibió glóbulos rojos</span> antes de la prueba confirmatoria. ¿Qué se debe hacer?",
+ "options": [
+  "Usar pruebas de ADN o aplazar al menos cuatro meses",
+  "Hacer electroforesis la semana siguiente",
+  "Aplicar una prueba de solubilidad",
+  "Descartar la enfermedad si no hay HbS"
+ ],
+ "correct": 0,
+ "whyCorrect": "La electroforesis después de transfundir puede errar; se usan pruebas de ADN o se pospone al menos cuatro meses.",
+ "pearl": "Transfundido: ADN o esperar cuatro meses.",
+ "trap": "Repetir pronto la electroforesis con sangre del donante.",
+ "cita": [
+  {
+   "donde": "Resolución 117 de 2026, tamizaje neonatal, transfusión y hemoglobinas",
+   "texto": "el diagnóstico de SCD debe utilizar pruebas de ADN o posponerse durante al menos cuatro meses después de la transfusión."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita interferencia de la sangre transfundida.",
+  "No: la hemoglobina del donante aún predomina.",
+  "No: no es válida con tanta hemoglobina fetal.",
+  "No: la ausencia puede ser artefacto."
+ ]
 }
 ],
   "fichas": [
