@@ -12898,6 +12898,161 @@ MP_CONTENIDO.agregar({
   "No: no está indicada en este caso.",
   "No: no mejora la talla sin déficit."
  ]
+},
+{
+ "id": "ped-c395",
+ "tipo": "diagnostico",
+ "topic": "Infectología pediátrica · Infección osteoarticular aguda: cuándo sospecharla",
+ "difficulty": "basica",
+ "src": "pir_oai25",
+ "vignette": "Niño de 5 años previamente sano con <span class='hy'>fiebre y dolor en el muslo</span> desde hace tres días; cojea y no recuerda golpes. ¿Qué diagnóstico hay que buscar activamente?",
+ "options": [
+  "Dolor de crecimiento",
+  "Infección de hueso o articulación",
+  "Contractura muscular por ejercicio",
+  "Sinovitis por uso de pantallas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La osteomielitis hematógena aguda y la artritis bacteriana exigen un alto índice de sospecha ante fiebre con dolor musculoesquelético.",
+ "pearl": "Fiebre más dolor musculoesquelético: pensar en hueso o articulación.",
+ "trap": "Atribuirlo a un golpe o al crecimiento.",
+ "cita": [
+  {
+   "donde": "Pediatrics in Review, infecciones osteoarticulares, resumen, sospecha",
+   "texto": "requires a high index of suspicion in children presenting with fever and musculoskeletal pain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no cursa con fiebre ni cojera.",
+  "Correcta: es el diagnóstico que no se puede perder.",
+  "No: no explica la fiebre.",
+  "No: no es una entidad reconocida."
+ ]
+},
+{
+ "id": "ped-c396",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Infección osteoarticular aguda: elección del antibiótico empírico",
+ "difficulty": "residencia",
+ "src": "pir_oai25",
+ "vignette": "Lactante mayor con osteomielitis aguda del fémur, ya con hemocultivos tomados. Para escoger el <span class='hy'>antibiótico empírico</span>, ¿qué dato es el más necesario?",
+ "options": [
+  "El resultado de una gammagrafía ósea completa",
+  "El antibiótico que recibió antes un hermano",
+  "La marca disponible en la farmacia",
+  "La susceptibilidad local, sobre todo de S. aureus"
+ ],
+ "correct": 3,
+ "whyCorrect": "La elección empírica exige conocer los patrones locales de susceptibilidad, en especial de Staphylococcus aureus.",
+ "pearl": "Empírico según la resistencia local de S. aureus.",
+ "trap": "Copiar un esquema de otro contexto.",
+ "cita": [
+  {
+   "donde": "Pediatrics in Review, infecciones osteoarticulares, resumen, empírico",
+   "texto": "Choosing the appropriate empirical antibiotic requires familiarity with local susceptibility patterns, especially for Staphylococcus aureus."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no orienta la susceptibilidad.",
+  "No: no informa sobre el germen actual.",
+  "No: no es un criterio clínico.",
+  "Correcta: el germen principal varía en resistencia según el sitio."
+ ]
+},
+{
+ "id": "ped-c397",
+ "tipo": "datos",
+ "topic": "Infectología pediátrica · Infección osteoarticular aguda: duración habitual",
+ "difficulty": "residencia",
+ "src": "pir_oai25",
+ "vignette": "Escolar con artritis bacteriana de rodilla, drenada y con buena evolución. La madre pregunta cuánto durará el antibiótico. ¿Cuál es el <span class='hy'>rango habitual</span> en las infecciones osteoarticulares no complicadas por gérmenes comunes?",
+ "options": [
+  "1 a 2 semanas",
+  "2 a 4 semanas",
+  "8 a 12 semanas",
+  "26 a 52 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La duración típica es de 2 a 4 semanas según el tipo de infección, la respuesta y las complicaciones.",
+ "pearl": "Infección osteoarticular: 2 a 4 semanas en lo habitual.",
+ "trap": "Prolongar meses sin motivo.",
+ "cita": [
+  {
+   "donde": "Pediatrics in Review, infecciones osteoarticulares, resumen, duración",
+   "texto": "Typical antibiotic duration for osteoarticular infection is 2-4 weeks depending on the type of infection, response to therapy, and presence of complications."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el rango típico.",
+  "No: es más de lo habitual sin complicaciones.",
+  "No: corresponde a otras infecciones."
+ ]
+},
+{
+ "id": "ped-c398",
+ "tipo": "conducta",
+ "topic": "Infectología pediátrica · Infección osteoarticular aguda: paso a la vía oral",
+ "difficulty": "dificil",
+ "src": "pir_oai25",
+ "vignette": "Niña con osteomielitis de tibia en tratamiento endovenoso: está sin fiebre, apoya el pie y la proteína C reactiva ha caído. Tolera la vía oral. ¿Qué se puede hacer?",
+ "options": [
+  "Suspender el antibiótico porque ya mejoró",
+  "Completar toda la duración por vía endovenosa",
+  "Pasar a un antibiótico oral y seguir de cerca",
+  "Esperar una radiografía normal para cambiar"
+ ],
+ "correct": 2,
+ "whyCorrect": "El paso de la vía parenteral a la oral se guía por la evidencia clínica y de laboratorio de que la infección está cediendo.",
+ "pearl": "Cambiar a oral según clínica y laboratorio.",
+ "trap": "Mantener el catéter hasta el final por costumbre.",
+ "cita": [
+  {
+   "donde": "Pediatrics in Review, infecciones osteoarticulares, resumen, transición",
+   "texto": "Transitioning from parenteral to oral antibiotics is guided by clinical and laboratory evidence of resolving infection."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta completar el tratamiento.",
+  "No: agrega riesgos del acceso venoso.",
+  "Correcta: cumple los criterios de mejoría.",
+  "No: la imagen tarda en cambiar y no guía la decisión."
+ ]
+},
+{
+ "id": "ped-c399",
+ "tipo": "datos",
+ "topic": "Infectología pediátrica · Infección osteoarticular aguda: Salmonella en un niño con drepanocitosis",
+ "difficulty": "avanzada",
+ "src": "acta_salm26",
+ "vignette": "Niño con anemia de células falciformes y <span class='hy'>osteomielitis por Salmonella</span>. ¿Qué duración mínima de antibiótico recogen las guías citadas para una infección ósea por este germen?",
+ "options": [
+  "2 semanas",
+  "3 semanas",
+  "6 semanas",
+  "16 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para Salmonella se recomienda un mínimo de 4 semanas si solo está la articulación y de 6 semanas si hay infección ósea.",
+ "pearl": "Salmonella: 4 semanas articular, 6 ósea.",
+ "trap": "Aplicar la duración de los gérmenes habituales.",
+ "cita": [
+  {
+   "donde": "Revisión sistemática de Salmonella osteoarticular, resumen, duración por Salmonella",
+   "texto": "minimum four weeks in case of joint infection only and six weeks in case of bone infection."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el piso de gérmenes comunes.",
+  "No: tampoco alcanza el mínimo articular.",
+  "Correcta: es el mínimo para hueso.",
+  "No: excede con mucho el mínimo pedido."
+ ]
 }
 ],
   "fichas": [
