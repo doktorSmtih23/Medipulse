@@ -32218,6 +32218,409 @@ MP_CONTENIDO.agregar({
   "No: causaría cefalea, fiebre y signos meníngeos.",
   "Correcta: explica los nervios y la visión."
  ]
+},
+{
+ "id": "mi-c987",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: diferencia con coagulación intravascular",
+ "difficulty": "residencia",
+ "src": "emcna_mat25",
+ "vignette": "Hombre de 40 años con anemia hemolítica, esquistocitos y plaquetas de 22.000/µL. ¿Qué resultado orienta más a <span class='hy'>microangiopatía trombótica primaria</span> que a coagulación intravascular diseminada?",
+ "options": [
+  "Dímero D muy elevado",
+  "Lactato deshidrogenasa elevada",
+  "Tiempos de coagulación normales",
+  "Haptoglobina sérica indetectable"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la púrpura trombótica y en el síndrome hemolítico urémico los tiempos de coagulación suelen ser normales. En la coagulación intravascular se alteran.",
+ "pearl": "El estudio mínimo incluye hemograma, frotis, lactato deshidrogenasa, haptoglobina, coagulación y química.",
+ "trap": "Usar la hemólisis para separarlas: aparece en ambas.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Laboratorio",
+   "texto": "Normal coagulation studies are common (eg, in TTP, HUS)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a coagulación intravascular.",
+  "No: se eleva en ambas.",
+  "Correcta: es el dato que mejor las separa.",
+  "No: baja en ambas."
+ ]
+},
+{
+ "id": "mi-c988",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: diarrea sanguinolenta y falla renal",
+ "difficulty": "residencia",
+ "src": "emcna_mat25",
+ "vignette": "Niña de 4 años con <span class='hy'>diarrea que se volvió sanguinolenta hace 7 días</span>. Ahora tiene palidez, oliguria, esquistocitos y plaquetas de 60.000/µL. ¿Qué diagnóstico es más probable?",
+ "options": [
+  "Púrpura trombótica trombocitopénica",
+  "Síndrome hemolítico urémico por toxina Shiga",
+  "Trombocitopenia inmune con sangrado intestinal",
+  "Microangiopatía mediada por el complemento"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falla renal con hemólisis y trombocitopenia aparece 5 a 10 días después de los síntomas digestivos por Escherichia coli productora de toxina Shiga.",
+ "pearl": "El manejo es de soporte. Cerca de la mitad requiere diálisis en la fase aguda.",
+ "trap": "Descartarlo porque la diarrea ya está mejorando.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Asociadas a infección",
+   "texto": "(that commonly becomes bloody) 5 to 10 d prior to the onset of HUS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele respetar el riñón y afectar el cerebro.",
+  "Correcta: coinciden la edad, el intervalo y la falla renal.",
+  "No: no causa hemólisis ni falla renal.",
+  "No: se sospecha si no hay infección o si persiste sin mejoría."
+ ]
+},
+{
+ "id": "mi-c989",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: antibiótico en la diarrea por toxina Shiga",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Niño de 6 años con diarrea sanguinolenta de 3 días. Está afebril, hidratado y sin signos de sepsis. El cultivo informa <span class='hy'>Escherichia coli O157:H7</span>. ¿Qué haces?",
+ "options": [
+  "Hidratar y vigilar sin antibiótico",
+  "Azitromicina oral por 3 días",
+  "Ceftriaxona intravenosa por 5 días",
+  "Loperamida y control en una semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sin sepsis se evita el antibiótico: la lisis bacteriana puede liberar toxina y desencadenar el síndrome hemolítico urémico.",
+ "pearl": "Controla hemograma, creatinina y diuresis en los días siguientes.",
+ "trap": "Tratar el cultivo positivo en un niño estable.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Asociadas a infección",
+   "texto": "to prevent pathogen lysis from shedding high-levels of Shiga toxin into the blood"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el manejo es de soporte y vigilancia.",
+  "No: el antibiótico puede aumentar la liberación de toxina.",
+  "No: se reserva para sepsis.",
+  "No: retrasa la eliminación de la toxina."
+ ]
+},
+{
+ "id": "mi-c990",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: forma mediada por complemento",
+ "difficulty": "avanzada",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 29 años con anemia microangiopática, plaquetas de 68.000/µL y creatinina de 4,8 mg/dL. ADAMTS13 normal y toxina Shiga negativa. <span class='hy'>No mejora tras 5 recambios plasmáticos</span>. ¿Qué tratamiento sigue?",
+ "options": [
+  "Rituximab",
+  "Eculizumab",
+  "Caplacizumab",
+  "Esplenectomía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La forma mediada por complemento requiere bloqueo de C5. El recambio plasmático no controla la causa.",
+ "pearl": "Con tratamiento, hasta 80% puede salir de diálisis.",
+ "trap": "Prolongar el recambio plasmático mientras se pierde el riñón.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Mediada por complemento",
+   "texto": "blocking agents like eculizumab and ravulizumab attenuates the disease pro- cess and can reverse renal failure"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: trata la púrpura trombótica autoinmune.",
+  "Correcta: bloquea la vía responsable del daño.",
+  "No: trata la púrpura trombótica con déficit de ADAMTS13.",
+  "No: no corrige la activación del complemento."
+ ]
+},
+{
+ "id": "mi-c991",
+ "tipo": "conducta",
+ "topic": "Hematología · Microangiopatía trombótica: riesgo infeccioso del bloqueo de C5",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Hombre de 33 años con microangiopatía mediada por complemento que <span class='hy'>debe iniciar eculizumab hoy</span>. No tiene vacunas recientes. ¿Qué indicas?",
+ "options": [
+  "Retrasar el fármaco hasta completar el esquema de vacunación",
+  "Vacunar contra meningococo y dar penicilina profiláctica",
+  "Vacunar contra hepatitis B y dar aciclovir",
+  "Iniciar el fármaco y vacunar a los 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "El bloqueo del complemento aumenta el riesgo de meningococemia. Se vacuna y se da penicilina mientras aparecen los anticuerpos.",
+ "pearl": "La vacunación reduce el riesgo cerca de diez veces, pero no lo elimina: la fiebre exige evaluación urgente.",
+ "trap": "Retrasar el tratamiento por la vacuna.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Bloqueo del complemento",
+   "texto": "typically given antibiotics (usually penicillin VK 500 mg twice daily for 14 d"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el retraso cuesta función renal.",
+  "Correcta: protege sin demorar el tratamiento.",
+  "No: no cubre el riesgo principal.",
+  "No: lo deja expuesto a meningococo."
+ ]
+},
+{
+ "id": "mi-c992",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: persistencia después del parto",
+ "difficulty": "avanzada",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 27 años con síndrome HELLP. <span class='hy'>Cuatro días después del parto</span> sigue con hemólisis y plaquetas de 52.000/µL. La creatinina subió a 3,9 mg/dL. ADAMTS13 de 60%. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Síndrome HELLP en evolución esperada",
+  "Púrpura trombótica trombocitopénica",
+  "Hígado graso agudo del embarazo",
+  "Microangiopatía mediada por complemento"
+ ],
+ "correct": 3,
+ "whyCorrect": "El síndrome HELLP mejora al retirar la placenta. Si persiste más de 48 horas después del parto, se sospecha una microangiopatía periparto por complemento.",
+ "pearl": "El tratamiento es el bloqueo del complemento, no el recambio plasmático.",
+ "trap": "Esperar la mejoría espontánea mientras sube la creatinina.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Relacionadas con el embarazo",
+   "texto": "48 h or longer after delivery, this means that the patient no longer has pre-eclampsia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: debería mejorar en 48 horas.",
+  "No: la actividad de ADAMTS13 no está muy baja.",
+  "No: predominan la falla hepática y la hipoglucemia.",
+  "Correcta: persiste tras el parto y daña el riñón."
+ ]
+},
+{
+ "id": "mi-c993",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Microangiopatía trombótica: causada por fármacos",
+ "difficulty": "dificil",
+ "src": "emcna_mat25",
+ "vignette": "Mujer de 58 años en quimioterapia con <span class='hy'>gemcitabina</span> por cáncer de páncreas. Desarrolla en semanas hipertensión, creatinina de 2,9 mg/dL, esquistocitos y plaquetas de 70.000/µL. Coagulación normal. ¿Cuál es el primer paso?",
+ "options": [
+  "Reducir la dosis de gemcitabina a la mitad",
+  "Transfundir plaquetas",
+  "Suspender la gemcitabina",
+  "Heparina en dosis terapéutica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gemcitabina causa microangiopatía trombótica. Lo primero es retirar el fármaco responsable.",
+ "pearl": "También se asocian la mitomicina C, los inhibidores de calcineurina, la quinina y el bevacizumab.",
+ "trap": "Atribuir la trombocitopenia solo a mielosupresión sin mirar el frotis.",
+ "cita": [
+  {
+   "donde": "Emergency Medicine Clinics of North America 2025, microangiopatías trombóticas, Inducida por fármacos",
+   "texto": "Treatment involves stopping the offending agent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mantiene la exposición al agente causal.",
+  "No: no corrige la causa.",
+  "Correcta: es la medida principal.",
+  "No: no es una coagulopatía por consumo."
+ ]
+},
+{
+ "id": "mi-c994",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: heparina con filtrado muy bajo",
+ "difficulty": "residencia",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 67 años con <span class='hy'>filtrado de 12 mL/min</span> y embolia pulmonar. Puede necesitar un procedimiento urgente en las próximas horas. ¿Qué anticoagulante inicial prefieres?",
+ "options": [
+  "Heparina no fraccionada",
+  "Enoxaparina en dosis plena",
+  "Fondaparinux",
+  "Dabigatrán"
+ ],
+ "correct": 0,
+ "whyCorrect": "La heparina no fraccionada tiene vida media corta, su efecto termina en 1 a 4 horas aun con falla renal grave y se revierte con protamina.",
+ "pearl": "La enoxaparina se acumula en los estadios 4 y 5: exige ajustar la dosis.",
+ "trap": "Usar la dosis plena de enoxaparina sin revisar el filtrado.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Heparina no fraccionada",
+   "texto": "anticoagulant effects wane within 1–4 h, even in patients with significant renal impairment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es reversible y no depende del riñón.",
+  "No: se acumula y aumenta el sangrado.",
+  "No: se contraindica en falla renal grave.",
+  "No: se elimina sobre todo por el riñón."
+ ]
+},
+{
+ "id": "mi-c995",
+ "tipo": "datos",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: fórmula para ajustar la dosis",
+ "difficulty": "dificil",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 84 años, de 46 kg, con fibrilación auricular y creatinina de 1,3 mg/dL. Vas a definir la dosis de <span class='hy'>rivaroxabán</span>. ¿Qué cálculo de la función renal usas?",
+ "options": [
+  "CKD-EPI",
+  "MDRD",
+  "Cistatina C sola",
+  "Cockcroft-Gault"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las dosis de los anticoagulantes orales directos se definen con la depuración de creatinina de Cockcroft-Gault, que incluye el peso.",
+ "pearl": "En personas mayores y de bajo peso las otras fórmulas sobrestiman la función renal.",
+ "trap": "Usar el filtrado que informa el laboratorio de forma automática.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Función renal y dosis",
+   "texto": "emphasizes the importance of using CG as the"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no incluye el peso y puede sobrestimar.",
+  "No: no incluye el peso y puede sobrestimar.",
+  "No: no es la referencia para estas dosis.",
+  "Correcta: es la fórmula de referencia para la dosis."
+ ]
+},
+{
+ "id": "mi-c996",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: nefropatía por anticoagulante",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 73 años con enfermedad renal crónica estadio 3 y warfarina. Llega con <span class='hy'>hematuria, INR de 6,8 y creatinina que pasó de 1,7 a 4,1 mg/dL</span>. La ecografía no muestra obstrucción. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Nefropatía asociada a anticoagulante",
+  "Nefritis intersticial por warfarina",
+  "Ateroembolia renal",
+  "Glomerulonefritis rápidamente progresiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "La nefropatía asociada a anticoagulante causa falla renal aguda con hematuria. Con frecuencia la precede un INR muy alto.",
+ "pearl": "La biopsia muestra sangrado glomerular y cilindros de glóbulos rojos que obstruyen los túbulos.",
+ "trap": "Atribuir la hematuria solo al INR y no medir la creatinina.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Nefropatía por anticoagulante",
+   "texto": "This syndrome is marked by a rise in serum creatinine and the occurrence of micro- or macrohematuria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: explica los tres hallazgos.",
+  "No: suele causar piuria, erupción o eosinofilia.",
+  "No: suele seguir a un procedimiento vascular y dar lesiones de piel.",
+  "No: es posible, pero no explica el INR ni es lo más probable."
+ ]
+},
+{
+ "id": "mi-c997",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: diálisis y warfarina",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 61 años en hemodiálisis que toma warfarina. Presenta <span class='hy'>placas violáceas muy dolorosas en los muslos</span>, con escara central. ¿Qué complicación es más probable?",
+ "options": [
+  "Necrosis cutánea de los primeros días de warfarina",
+  "Vasculitis leucocitoclástica",
+  "Calcifilaxis",
+  "Celulitis necrosante"
+ ],
+ "correct": 2,
+ "whyCorrect": "En diálisis, la warfarina se asocia con calcificación vascular y calcifilaxis, porque inhibe proteínas dependientes de vitamina K.",
+ "pearl": "Obliga a replantear el anticoagulante y a controlar calcio, fósforo y hormona paratiroidea.",
+ "trap": "Tratarla como celulitis sin pensar en el fármaco.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Warfarina en diálisis",
+   "texto": "associated with increased aortic stiffness, periph- eral vascular disease, and calciphylaxis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aparece entre los días 3 y 10 de iniciarla.",
+  "No: da púrpura palpable, por lo general en las piernas.",
+  "Correcta: une diálisis, warfarina y necrosis dolorosa.",
+  "No: progresa en horas con toxicidad sistémica."
+ ]
+},
+{
+ "id": "mi-c998",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: trasplante renal y tacrolimus",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Hombre de 55 años con <span class='hy'>trasplante renal que toma tacrolimus</span>. Filtrado de 58 mL/min y fibrilación auricular nueva. ¿Qué anticoagulante oral directo se desaconseja?",
+ "options": [
+  "Apixabán",
+  "Rivaroxabán",
+  "Edoxabán",
+  "Dabigatrán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dabigatrán depende de la glucoproteína P. Los inhibidores de calcineurina la inhiben y elevan su concentración.",
+ "pearl": "Los demás anticoagulantes orales directos parecen tan seguros como la warfarina en el trasplante renal.",
+ "trap": "Revisar solo el filtrado y olvidar las interacciones.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Trasplante renal",
+   "texto": "European guidelines advise against using dabigatran with calcineurin inhibitors"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se puede usar con ajuste según el caso.",
+  "No: se puede usar con ajuste según el caso.",
+  "No: la recomendación en contra no es para este fármaco.",
+  "Correcta: la interacción eleva su concentración."
+ ]
+},
+{
+ "id": "mi-c999",
+ "tipo": "conducta",
+ "topic": "Nefrología · Anticoagulación en enfermedad renal: catéter de diálisis trombosado",
+ "difficulty": "avanzada",
+ "src": "drugs_anticoagerc24",
+ "vignette": "Mujer de 50 años en hemodiálisis con <span class='hy'>trombosis de la vena axilar por catéter tunelizado</span>. El catéter funciona, no está infectado y no tiene otro acceso. ¿Qué haces?",
+ "options": [
+  "Retirar el catéter de inmediato",
+  "Conservar el catéter y anticoagular",
+  "Conservar el catéter sin anticoagular",
+  "Trombólisis sistémica"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si el catéter funciona y se necesita, se conserva. Se sugiere anticoagular mientras permanezca.",
+ "pearl": "Si se retira, la anticoagulación puede terminar a los 3 meses.",
+ "trap": "Retirar por reflejo el único acceso funcional.",
+ "cita": [
+  {
+   "donde": "Drugs 2024, anticoagulación en enfermedad renal crónica, Tromboembolia venosa",
+   "texto": "not remove the catheter if it is functional and is going to still be needed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el único acceso sin necesidad.",
+  "Correcta: trata la trombosis y mantiene la diálisis.",
+  "No: deja sin tratar la trombosis proximal.",
+  "No: el riesgo de sangrado supera el beneficio."
+ ]
 }
 ],
   "fichas": [
