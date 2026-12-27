@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jama_tbtto26", t:"Treatment of Pulmonary Tuberculosis (sinopsis de la guía ATS/CDC/ERS/IDSA)", r:"JAMA, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1001/jama.2026.21776"},
+  {id:"ehj_sangrado26", t:"Managing bleeds on anticoagulant therapy: a practical guide for clinicians", r:"European Heart Journal: Acute Cardiovascular Care, 2026; 15: 557-572", y:2026, k:"review", u:"https://doi.org/10.1093/ehjacc/zuag035"},
   {id:"cont_emtto26", t:"Treatment of Multiple Sclerosis", r:"Continuum, 2026; 32(2): 541-564", y:2026, k:"review"},
   {id:"cen_hiponatremia25", t:"Treatment of hyponatremia: comprehension and best clinical practice", r:"Clinical and Experimental Nephrology, 2025", y:2025, k:"review", u:"https://doi.org/10.1007/s10157-024-02606-3"},
   {id:"afp_ferro25", t:"Iron Deficiency Anemia: Evaluation and Management", r:"American Family Physician, 2025; 112(5): 538-545", y:2025, k:"review"},

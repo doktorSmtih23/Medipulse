@@ -31784,6 +31784,440 @@ MP_CONTENIDO.agregar({
   "Correcta: refleja el componente neurodegenerativo.",
   "No: causaría un déficit subagudo con lesiones nuevas."
  ]
+},
+{
+ "id": "mi-c973",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: warfarina y hemorragia cerebral",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 74 años con <span class='hy'>warfarina e INR de 4,1</span>. Tiene una hemorragia intracerebral y Glasgow de 11. ¿Qué usas para revertir?",
+ "options": [
+  "Vitamina K intravenosa sola",
+  "Plasma fresco congelado y vitamina K oral",
+  "Vitamina K y concentrado de complejo protrombínico",
+  "Plasma fresco congelado y protamina en infusión lenta"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el sangrado que amenaza la vida se combina vitamina K intravenosa, 5 a 10 mg, con concentrado de complejo protrombínico de cuatro factores.",
+ "pearl": "El concentrado corrige el INR más rápido y con menos volumen que el plasma.",
+ "trap": "Dar solo vitamina K: su efecto es tardío e incompleto.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Antagonistas de la vitamina K",
+   "texto": "represents the preferred strategy, achieving rapid INR normalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tarda horas y corrige de forma incompleta.",
+  "No: es la alternativa cuando no hay concentrado.",
+  "Correcta: es la reversión más rápida y confiable.",
+  "No: la protamina revierte la heparina."
+ ]
+},
+{
+ "id": "mi-c974",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: dabigatrán",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 70 años con fibrilación auricular, tratada con <span class='hy'>dabigatrán</span>. Presenta hemorragia digestiva con choque. La última dosis fue hace 3 horas. ¿Cuál es el antídoto específico?",
+ "options": [
+  "Idarucizumab",
+  "Andexanet alfa",
+  "Protamina",
+  "Vitamina K"
+ ],
+ "correct": 0,
+ "whyCorrect": "El idarucizumab, 5 g intravenosos, se une al dabigatrán y revierte su efecto en minutos.",
+ "pearl": "Si hay falla renal grave, la hemodiálisis ayuda a eliminar el dabigatrán.",
+ "trap": "Tratar todos los anticoagulantes orales directos con el mismo antídoto.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Dabigatrán",
+   "texto": "can be rapidly and specifically reversed with idarucizumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el antídoto específico.",
+  "No: actúa sobre inhibidores del factor Xa.",
+  "No: actúa sobre las heparinas.",
+  "No: actúa sobre la warfarina."
+ ]
+},
+{
+ "id": "mi-c975",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: inhibidor de Xa sin antídoto disponible",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 68 años con <span class='hy'>apixabán</span> y hematoma subdural agudo. La última dosis fue hace 4 horas. El hospital no tiene andexanet alfa. ¿Qué administras?",
+ "options": [
+  "Idarucizumab intravenoso en dos bolos",
+  "Hemodiálisis de urgencia",
+  "Vitamina K intravenosa en dosis alta",
+  "Complejo protrombínico intravenoso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando no hay andexanet alfa, el concentrado de complejo protrombínico de cuatro factores es una alternativa aceptada y muy usada.",
+ "pearl": "El andexanet alfa se asocia con trombosis en 10 a 14% de los casos.",
+ "trap": "Dializar: los inhibidores del factor Xa casi no se eliminan por diálisis.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Inhibidores del factor Xa",
+   "texto": "represents an acceptable and widely used option"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo revierte el dabigatrán.",
+  "No: elimina muy poco estos fármacos.",
+  "No: no actúa sobre el factor Xa inhibido.",
+  "Correcta: es la opción disponible más respaldada."
+ ]
+},
+{
+ "id": "mi-c976",
+ "tipo": "datos",
+ "topic": "Hematología · Sangrado con anticoagulantes: heparina no fraccionada",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 62 años que recibió <span class='hy'>4.000 unidades de heparina no fraccionada hace una hora</span>. Presenta un sangrado mayor. ¿Qué dosis de protamina corresponde?",
+ "options": [
+  "10 mg",
+  "40 mg",
+  "80 mg",
+  "100 mg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se da 1 mg de protamina por cada 100 unidades de heparina de las últimas 2 horas, con un máximo de 50 mg.",
+ "pearl": "Se infunde lento por el riesgo de hipotensión y reacción anafilactoide.",
+ "trap": "Esperar el mismo efecto con enoxaparina: la protamina la neutraliza solo en parte.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Heparina no fraccionada",
+   "texto": "1 mg per 100 units of heparin given within the previous two hours, up to a maximum of 50 mg"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: neutraliza solo una cuarta parte.",
+  "Correcta: 4.000 unidades entre 100.",
+  "No: supera el máximo de 50 mg.",
+  "No: supera el máximo de 50 mg."
+ ]
+},
+{
+ "id": "mi-c977",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: sangrado menor",
+ "difficulty": "residencia",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 71 años con fibrilación auricular y rivaroxabán. Tiene <span class='hy'>epistaxis leve desde hace 20 minutos</span>. PA 138/80 mmHg y hemoglobina de 13,8 g/dL. ¿Qué haces?",
+ "options": [
+  "Compresión local y retrasar la siguiente dosis",
+  "Complejo protrombínico y hospitalizar",
+  "Suspender el anticoagulante de forma definitiva",
+  "Cambiar el rivaroxabán por ácido acetilsalicílico"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sangrado menor se trata con medidas locales. Basta con omitir o retrasar la siguiente dosis.",
+ "pearl": "Busca causas corregibles: antiinflamatorios, hipertensión no controlada o aspirina innecesaria.",
+ "trap": "Suspender el anticoagulante por un sangrado leve: aumenta el riesgo de ictus.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Sangrado menor",
+   "texto": "Temporary withholding or delaying the next anticoagulant dose is usually sufficient"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: controla el sangrado sin exponer a trombosis.",
+  "No: la reversión no se recomienda en sangrado menor.",
+  "No: deja sin protección contra el ictus.",
+  "No: no protege igual y también causa sangrado."
+ ]
+},
+{
+ "id": "mi-c978",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: reinicio después de sangrado digestivo",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 76 años con fibrilación auricular y <span class='hy'>CHA2DS2-VASc de 6</span>. Sangró por una úlcera duodenal que ya se trató por endoscopia. Está estable y sin sangrado. ¿Qué haces con la anticoagulación?",
+ "options": [
+  "Suspenderla de forma definitiva",
+  "Cambiarla por ácido acetilsalicílico",
+  "Reiniciarla pronto",
+  "Esperar 6 meses para reiniciar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con la fuente tratada y riesgo trombótico alto se reinicia pronto. No hacerlo aumenta el ictus, el infarto y la muerte.",
+ "pearl": "Los eventos trombóticos se concentran en el primer mes sin anticoagulante.",
+ "trap": "Dejar suspendido el fármaco al alta sin definir la fecha de reinicio.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Reinicio de la anticoagulación",
+   "texto": "generally benefit from early resumption"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de ictus es alto.",
+  "No: no previene el ictus de forma comparable.",
+  "Correcta: la fuente está controlada y el riesgo trombótico es alto.",
+  "No: los eventos trombóticos ocurren sobre todo en el primer mes."
+ ]
+},
+{
+ "id": "mi-c979",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: dosis baja sin indicación",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 69 años con fibrilación auricular, 82 kg y creatinina de 0,9 mg/dL. Recibe <span class='hy'>apixabán 2,5 mg cada 12 horas «para que no sangre»</span>. ¿Qué haces?",
+ "options": [
+  "Mantenerla por seguridad",
+  "Agregar ácido acetilsalicílico",
+  "Usar la dosis de la ficha técnica",
+  "Cambiar a warfarina con INR de 1,5 a 2"
+ ],
+ "correct": 2,
+ "whyCorrect": "Reducir la dosis sin cumplir criterios no disminuye el sangrado y aumenta el ictus y la mortalidad.",
+ "pearl": "La función renal se revisa de forma periódica para confirmar la dosis.",
+ "trap": "Bajar la dosis solo por temor al sangrado.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Prevención",
+   "texto": "fails to reduce haemorrhagic events and increases stroke and mortality risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no reduce el sangrado y protege menos.",
+  "No: aumenta el sangrado.",
+  "Correcta: es la dosis con mejor balance.",
+  "No: tampoco protege de forma adecuada."
+ ]
+},
+{
+ "id": "mi-c980",
+ "tipo": "conducta",
+ "topic": "Hematología · Sangrado con anticoagulantes: anticoagulante y aspirina en enfermedad coronaria estable",
+ "difficulty": "dificil",
+ "src": "ehj_sangrado26",
+ "vignette": "Hombre de 72 años con fibrilación auricular y <span class='hy'>stent coronario hace 18 meses, sin angina</span>. Toma apixabán y ácido acetilsalicílico. ¿Qué recomiendas?",
+ "options": [
+  "Mantener ambos fármacos",
+  "Dejar solo el apixabán",
+  "Dejar solo el ácido acetilsalicílico",
+  "Cambiar la aspirina por clopidogrel"
+ ],
+ "correct": 1,
+ "whyCorrect": "Pasados 6 a 12 meses de la angioplastia se deja solo el anticoagulante. Agregar aspirina aumenta el sangrado sin beneficio isquémico.",
+ "pearl": "Un inhibidor de la bomba de protones reduce el sangrado digestivo alto en pacientes de riesgo.",
+ "trap": "Mantener la aspirina de por vida en quien ya recibe anticoagulante.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Prevención",
+   "texto": "OAC alone (i.e. without antiplatelet therapy) is recommended in these patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el sangrado sin beneficio.",
+  "Correcta: protege del ictus y del evento coronario.",
+  "No: deja sin tratar el riesgo de ictus.",
+  "No: conserva una combinación innecesaria."
+ ]
+},
+{
+ "id": "mi-c981",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Sangrado con anticoagulantes: laboratorio con dabigatrán",
+ "difficulty": "avanzada",
+ "src": "ehj_sangrado26",
+ "vignette": "Mujer de 66 años con ictus isquémico. La familia cree que toma dabigatrán, sin saber la hora de la última dosis. No hay prueba específica. ¿Qué resultado <span class='hy'>descarta una concentración relevante</span>?",
+ "options": [
+  "Tiempo de protrombina normal",
+  "Fibrinógeno normal",
+  "Recuento de plaquetas normal",
+  "Tiempo de trombina normal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un tiempo de trombina normal descarta de forma confiable una concentración relevante de dabigatrán.",
+ "pearl": "Un tiempo de protrombina prolongado puede indicar exposición a rivaroxabán o edoxabán.",
+ "trap": "Confiar en un tiempo de protrombina normal.",
+ "cita": [
+  {
+   "donde": "European Heart Journal: Acute Cardiovascular Care 2026, sangrado con anticoagulantes, Laboratorio",
+   "texto": "a normal thrombin time reliably excludes clinically relevant dabigatran levels"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede ser normal con dabigatrán.",
+  "No: no refleja la inhibición de la trombina.",
+  "No: no mide el efecto anticoagulante.",
+  "Correcta: es muy sensible a este fármaco."
+ ]
+},
+{
+ "id": "mi-c982",
+ "tipo": "datos",
+ "topic": "Infectología · Tuberculosis pulmonar: esquema de 4 meses",
+ "difficulty": "dificil",
+ "src": "jama_tbtto26",
+ "vignette": "Mujer de 27 años con tuberculosis pulmonar sensible, sin compromiso extrapulmonar ni miliar. Se plantea un esquema de <span class='hy'>4 meses</span>. ¿Qué combinación lo permite?",
+ "options": [
+  "Isoniazida, rifapentina, pirazinamida y moxifloxacina",
+  "Isoniazida, rifampicina, pirazinamida y etambutol",
+  "Bedaquilina, pretomanid y linezolid",
+  "Rifampicina, pirazinamida, etambutol y levofloxacina en dosis alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema acortado para mayores de 12 años usa isoniazida, rifapentina y moxifloxacina, con pirazinamida los 2 primeros meses.",
+ "pearl": "No fue inferior al esquema de 6 meses. Es más costoso y no está disponible en todas partes.",
+ "trap": "Acortar a 4 meses el esquema habitual con rifampicina en un adulto.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Esquema acortado",
+   "texto": "and moxifloxacin with pyrazinamide added during the first 2 months) is suggested over the standard 6-month regimen"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el esquema de 4 meses evaluado.",
+  "No: en adultos dura 6 meses.",
+  "No: es para tuberculosis resistente a rifampicina.",
+  "No: no es un esquema recomendado."
+ ]
+},
+{
+ "id": "mi-c983",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: quién no puede recibir el esquema corto",
+ "difficulty": "dificil",
+ "src": "jama_tbtto26",
+ "vignette": "Hombre de 30 años con tuberculosis sensible. Tiene infiltrado apical y <span class='hy'>compromiso de dos vértebras</span>. Pregunta por el esquema de 4 meses con rifapentina y moxifloxacina. ¿Qué respondes?",
+ "options": [
+  "No es candidato por la forma extrapulmonar",
+  "Puede recibirlo sin cambios",
+  "Puede recibirlo si se agrega etambutol",
+  "Puede recibirlo si el cultivo es negativo al segundo mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema acortado está contraindicado en la tuberculosis extrapulmonar.",
+ "pearl": "Una caverna o el compromiso de varios lóbulos no lo descartan en mayores de 12 años.",
+ "trap": "Fijarse solo en la sensibilidad del germen.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Consideraciones",
+   "texto": "requires a large number of daily pills and is contraindicated in extrapulmonary TB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se estudió solo en la forma pulmonar.",
+  "No: la forma vertebral lo contraindica.",
+  "No: agregar etambutol no cambia la contraindicación.",
+  "No: el cultivo no cambia la contraindicación."
+ ]
+},
+{
+ "id": "mi-c984",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: niño con enfermedad no grave",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Niña de 5 años con tuberculosis pulmonar sensible en <span class='hy'>un solo lóbulo, sin cavernas</span>, con baciloscopia negativa. ¿Cuánto dura el tratamiento recomendado?",
+ "options": [
+  "2 meses",
+  "4 meses",
+  "9 meses",
+  "12 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En niños de 3 meses a 16 años con enfermedad sensible y no grave se recomiendan 4 meses.",
+ "pearl": "Son 2 meses con isoniazida, rifampicina y pirazinamida, con etambutol opcional, y 2 meses con isoniazida y rifampicina.",
+ "trap": "Aplicarlo a formas miliares o extrapulmonares, que quedaron excluidas.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Niños",
+   "texto": "For children aged 3 months to 16 years with drug-susceptible, nonsevere TB, a 4-month regimen"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo completa la fase intensiva.",
+  "Correcta: no fue inferior a 6 meses.",
+  "No: es más largo de lo necesario.",
+  "No: es más largo de lo necesario."
+ ]
+},
+{
+ "id": "mi-c985",
+ "tipo": "conducta",
+ "topic": "Infectología · Tuberculosis pulmonar: resistencia a rifampicina",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Hombre de 36 años con tuberculosis pulmonar <span class='hy'>resistente a rifampicina y sensible a fluoroquinolonas</span>. ¿Qué tratamiento propones?",
+ "options": [
+  "Isoniazida en dosis alta y etambutol por 9 meses",
+  "Esquema inyectable por 18 meses",
+  "Bedaquilina, pretomanid, linezolid y moxifloxacina",
+  "Rifapentina, isoniazida y pirazinamida"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda un esquema oral de 6 meses con bedaquilina, pretomanid, linezolid y moxifloxacina.",
+ "pearl": "Si también hay resistencia a fluoroquinolonas, se omite la moxifloxacina.",
+ "trap": "Usar rifapentina: comparte la resistencia con la rifampicina.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Tuberculosis resistente",
+   "texto": "6 months of therapy with bedaquiline, pretomanid, and linezolid, with moxifloxacin added for fluoroquinolone-susceptible disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es un esquema eficaz recomendado.",
+  "No: es más largo, más tóxico y menos eficaz.",
+  "Correcta: logró más éxito y menos efectos adversos.",
+  "No: la resistencia es cruzada con rifapentina."
+ ]
+},
+{
+ "id": "mi-c986",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Tuberculosis pulmonar: toxicidad del linezolid",
+ "difficulty": "avanzada",
+ "src": "jama_tbtto26",
+ "vignette": "Mujer de 41 años en el cuarto mes de bedaquilina, pretomanid y linezolid. Consulta por <span class='hy'>ardor simétrico en los pies y visión borrosa</span>. Glucemia normal. ¿Qué causa es más probable?",
+ "options": [
+  "Toxicidad por bedaquilina",
+  "Toxicidad por pretomanid",
+  "Tuberculosis meníngea",
+  "Toxicidad por linezolid"
+ ],
+ "correct": 3,
+ "whyCorrect": "El linezolid prolongado causa neuropatía periférica, alteración visual y mielosupresión.",
+ "pearl": "Exige hemograma mensual, examen de neuropatía y control visual periódico.",
+ "trap": "Atribuir los síntomas a la bedaquilina, que se vigila sobre todo por el QTc y el hígado.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, sinopsis de la guía ATS/CDC/ERS/IDSA de tratamiento de la tuberculosis, Seguimiento",
+   "texto": "screening for peripheral neuropathy, and periodic visual examinations"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se vigila por prolongación del QTc.",
+  "No: no es la causa más característica.",
+  "No: causaría cefalea, fiebre y signos meníngeos.",
+  "Correcta: explica los nervios y la visión."
+ ]
 }
 ],
   "fichas": [
