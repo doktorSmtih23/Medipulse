@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"neupsig_ln25", t:"Pharmacotherapy and non-invasive neuromodulation for neuropathic pain: systematic review and meta-analysis (NeuPSIG)", r:"Soliman N, Moisset X, Ferraro MC, et al. Lancet Neurol 2025;24:413-428. doi:10.1016/S1474-4422(25)00068-7", y:2025, k:"guideline", u:"https://doi.org/10.1016/S1474-4422(25)00068-7"},
+  {id:"aan_prevmig26", t:"Pharmacologic treatment for migraine prevention in adults: AAN and American Headache Society practice guideline", r:"Potrebic S, Tanveer S, Becker WJ, et al. Neurology 2026;107:e214881. doi:10.1212/WNL.0000000000214881", y:2026, k:"guideline", u:"https://doi.org/10.1212/WNL.0000000000214881"},
   {id:"jama_hpn26", t:"Idiopathic normal pressure hydrocephalus: a review", r:"Maroufi SF, Yasar S, Moghekar A, Luciano MG. JAMA 2026. doi:10.1001/jama.2026.15519", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.15519"},
   {id:"afp_migra26", t:"Acute migraine treatment: guidelines from the International Headache Society", r:"Arnold MJ. Am Fam Physician 2026;113(2):196-198. Resumen de Puledda F et al. Cephalalgia 2024;44(8). doi:10.1177/03331024241252666", y:2026, k:"guideline", u:"https://doi.org/10.1177/03331024241252666"},
   {id:"nejm_nodulo26", t:"Pulmonary nodules (Clinical Practice)", r:"Callister MEJ, Silvestri GA. N Engl J Med 2026;395:894-905. doi:10.1056/NEJMcp2515063", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2515063"},

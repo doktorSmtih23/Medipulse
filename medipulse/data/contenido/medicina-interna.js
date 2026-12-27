@@ -38896,6 +38896,731 @@ MP_CONTENIDO.agregar({
   "No: la demora reduce el beneficio.",
   "Correcta: la respuesta al drenaje la apoya."
  ]
+},
+{
+ "id": "mi-c1201",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña, prevención: cuándo ofrecerla",
+ "difficulty": "basica",
+ "src": "aan_prevmig26",
+ "vignette": "Mujer con migraña episódica pregunta a partir de cuántos <span class='hy'>días de migraña al mes</span> conviene ofrecerle un tratamiento preventivo diario. ¿Qué responde?",
+ "options": [
+  "2 días o más",
+  "4 días o más",
+  "10 días o más",
+  "15 días o más"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se debe ofrecer prevención a quien tiene 4 o más días de migraña al mes, o 4 o más días de cefalea moderada a grave.",
+ "pearl": "También se ofrece cuando la discapacidad por migraña es importante.",
+ "trap": "Esperar a que la migraña sea crónica para prevenir.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 1",
+   "texto": "with migraine who experience ≥4 migraine days per month,"
+  },
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 1",
+   "texto": "or ≥4 moderate to severe headache days per month"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un umbral más bajo que el propuesto.",
+  "Correcta: es el umbral de la guía.",
+  "No: retrasa una intervención útil.",
+  "No: corresponde ya a migraña crónica."
+ ]
+},
+{
+ "id": "mi-c1202",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: embarazo",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Gestante de 20 semanas con migraña incapacitante y frecuente a pesar de medidas no farmacológicas. Tras decisión compartida se opta por <span class='hy'>un preventivo</span>. ¿Cuál puede ofrecer?",
+ "options": [
+  "Valproato",
+  "Topiramato",
+  "Nifedipino",
+  "Candesartán"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si se necesita prevención en el embarazo puede ofrecerse nifedipino; si no es posible, metoprolol o propranolol valorando sus riesgos.",
+ "pearl": "Primero se deben aprovechar al máximo las medidas no farmacológicas.",
+ "trap": "Mantener un preventivo teratógeno durante la gestación.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 4",
+   "texto": "during pregnancy, clinicians may offer nifedipine (Level C)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene efectos teratógenos conocidos.",
+  "No: debe evitarse en el embarazo.",
+  "Correcta: es la opción propuesta.",
+  "No: actúa sobre el eje renina y daña al feto."
+ ]
+},
+{
+ "id": "mi-c1203",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña, prevención: topiramato y anticonceptivos",
+ "difficulty": "dificil",
+ "src": "aan_prevmig26",
+ "vignette": "Mujer que usa anticonceptivos orales va a iniciar <span class='hy'>topiramato</span>. ¿A partir de qué dosis diaria debe advertirle que la anticoncepción hormonal puede perder eficacia?",
+ "options": [
+  "Más de 25 mg",
+  "Más de 50 mg",
+  "Más de 100 mg",
+  "Más de 200 mg"
+ ],
+ "correct": 3,
+ "whyCorrect": "El topiramato puede reducir la eficacia de la anticoncepción hormonal en dosis mayores de 200 mg al día.",
+ "pearl": "En implantes de etonogestrel también baja los niveles con 200 mg o más.",
+ "trap": "Olvidar además su efecto teratógeno en mujeres en edad fértil.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 7",
+   "texto": "that it can make hormonal contraception less effective at doses above 200 mg/d"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa dosis no muestra ese efecto.",
+  "No: es una dosis habitual sin ese riesgo.",
+  "No: el efecto descrito es menor.",
+  "Correcta: es el umbral señalado."
+ ]
+},
+{
+ "id": "mi-c1204",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: obesidad",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Hombre con migraña de 8 días al mes e <span class='hy'>índice de masa corporal de 34</span>, sin litiasis ni otros antecedentes. Prefiere un fármaco oral. ¿Cuál ofrece?",
+ "options": [
+  "Topiramato",
+  "Amitriptilina",
+  "Flunarizina",
+  "Valproato"
+ ],
+ "correct": 0,
+ "whyCorrect": "En pacientes con índice de masa corporal alto que van a recibir un preventivo oral se debe ofrecer topiramato, que reduce el peso.",
+ "pearl": "Amitriptilina, propranolol, flunarizina y pizotifeno pueden aumentar el peso.",
+ "trap": "Elegir un preventivo que agrave la obesidad.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 11",
+   "texto": "ered in a patient with increased body mass index, clinicians"
+  },
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 11",
+   "texto": "should offer topiramate (Level B)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ayuda además a bajar de peso.",
+  "No: suele aumentar el peso.",
+  "No: suele aumentar el peso.",
+  "No: se asocia a aumento de peso."
+ ]
+},
+{
+ "id": "mi-c1205",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: fibromialgia",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Mujer con migraña frecuente, <span class='hy'>fibromialgia</span> e insomnio. Busca un solo medicamento que pueda ayudar a ambas. ¿Cuál ofrece?",
+ "options": [
+  "Topiramato",
+  "Amitriptilina",
+  "Propranolol",
+  "Candesartán"
+ ],
+ "correct": 1,
+ "whyCorrect": "En migraña con fibromialgia se debe ofrecer amitriptilina como preventivo.",
+ "pearl": "Si una de las dos no responde, se tratan por separado.",
+ "trap": "Elegir un preventivo que no actúe sobre la comorbilidad.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 10",
+   "texto": "vention in patients with comorbid fibromyalgia (Level B)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no trata la fibromialgia.",
+  "Correcta: actúa en las dos condiciones.",
+  "No: no alivia el dolor generalizado.",
+  "No: su evidencia en migraña es insuficiente."
+ ]
+},
+{
+ "id": "mi-c1206",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: hipertensión",
+ "difficulty": "dificil",
+ "src": "aan_prevmig26",
+ "vignette": "Hombre de 45 años con migraña frecuente e <span class='hy'>hipertensión sin tratamiento</span>. Quiere un solo fármaco que pueda servir para las dos. ¿Cuál es una opción?",
+ "options": [
+  "Hidroclorotiazida",
+  "Amlodipino",
+  "Telmisartán",
+  "Hidralazina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Hay opciones de monoterapia para ambas condiciones: enalapril, nifedipino y telmisartán, con evidencia de baja confianza.",
+ "pearl": "Un betabloqueador se prefiere como antihipertensivo inicial solo con comorbilidad cardiovascular específica.",
+ "trap": "Suponer que cualquier antihipertensivo previene la migraña.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 9",
+   "texto": "able to treat both conditions, including enalapril, nifedipine, and telmisartan (Level C)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene efecto preventivo señalado.",
+  "No: no figura entre las opciones.",
+  "Correcta: sirve para ambas condiciones.",
+  "No: no previene la migraña."
+ ]
+},
+{
+ "id": "mi-c1207",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: adulto mayor con prostatismo",
+ "difficulty": "avanzada",
+ "src": "aan_prevmig26",
+ "vignette": "Hombre de 70 años con <span class='hy'>hiperplasia prostática y episodios de retención urinaria</span> necesita prevención de migraña. ¿Cuál de estos conviene evitar?",
+ "options": [
+  "Galcanezumab",
+  "Propranolol",
+  "Telmisartán",
+  "Amitriptilina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antidepresivos tricíclicos aumentan de forma significativa el riesgo de retención urinaria frente a placebo.",
+ "pearl": "En mayores también se revisan enfermedad vascular, interacciones, sedación e hipotensión.",
+ "trap": "Elegir por la comorbilidad del dolor sin mirar la próstata.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 7",
+   "texto": "tricyclic antidepressants were significantly more likely to cause urinary retention than placebo"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se asocia a retención urinaria.",
+  "No: no empeora el vaciamiento vesical.",
+  "No: no produce ese efecto.",
+  "Correcta: es un tricíclico."
+ ]
+},
+{
+ "id": "mi-c1208",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: uso excesivo de analgésicos",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Paciente con migraña que usa triptanes <span class='hy'>14 días al mes</span>, sin opioides ni barbitúricos. ¿Cuál es la conducta respecto a la prevención?",
+ "options": [
+  "Ofrecer un preventivo desde ahora",
+  "Exigir dos meses de abstinencia antes de prevenir",
+  "Contraindicar la prevención hasta que ceda",
+  "Sumar un opioide para reducir los triptanes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se debe ofrecer prevención a quienes usan medicación en exceso; iniciar el preventivo es tan eficaz como iniciarlo junto con la suspensión, con datos limitados para opioides y barbitúricos.",
+ "pearl": "Se prefieren preventivos con evidencia en este grupo: anticuerpos anti CGRP, atogepant, toxina botulínica y topiramato.",
+ "trap": "Condicionar la prevención a una desintoxicación previa.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 12",
+   "texto": "Preventive medication should be offered to those with migraine who meet criteria for medication overuse (Level B)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay que esperar.",
+  "No: retrasa sin mejorar el resultado.",
+  "No: es justamente una indicación.",
+  "No: agrava el uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1209",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña, prevención: cuándo evaluar la respuesta",
+ "difficulty": "basica",
+ "src": "aan_prevmig26",
+ "vignette": "A las <span class='hy'>tres semanas</span> de iniciar un preventivo oral, a dosis tolerada, el paciente dice que no sirve. ¿Cuánto tiempo mínimo conviene esperar antes de juzgar su eficacia?",
+ "options": [
+  "2 a 4 semanas",
+  "8 a 12 semanas",
+  "24 a 36 semanas",
+  "48 a 52 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con la mayoría de los preventivos se debe esperar al menos 8 a 12 semanas a la dosis recomendada o tolerada.",
+ "pearl": "Si a las 8 semanas la respuesta es parcial, se optimiza la dosis.",
+ "trap": "Cambiar de fármaco antes de tiempo.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 14",
+   "texto": "Clinicians should wait at least 8–12 weeks at the rec"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto para juzgar.",
+  "Correcta: es el plazo mínimo.",
+  "No: alarga un tratamiento ineficaz.",
+  "No: excede con mucho lo necesario."
+ ]
+},
+{
+ "id": "mi-c1210",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña, prevención: toxina botulínica",
+ "difficulty": "dificil",
+ "src": "aan_prevmig26",
+ "vignette": "Paciente con migraña crónica inició <span class='hy'>onabotulinumtoxinA</span> y pregunta cuándo se decidirá si funcionó. ¿Qué plazo corresponde?",
+ "options": [
+  "4 semanas",
+  "12 semanas",
+  "24 semanas",
+  "52 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para onabotulinumtoxinA se debe esperar 24 semanas a la dosis recomendada antes de evaluar la eficacia.",
+ "pearl": "Los anticuerpos anti CGRP se han evaluado a las 12 y 24 semanas.",
+ "trap": "Suspenderla tras un solo ciclo sin respuesta.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 14",
+   "texto": "Clinicians should wait 24 weeks at the recommended dose before assessing efficacy of onabotulinumtoxinA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el efecto aún no puede juzgarse.",
+  "No: es el plazo de los fármacos orales.",
+  "Correcta: es el plazo recomendado.",
+  "No: es innecesariamente largo."
+ ]
+},
+{
+ "id": "mi-c1211",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: respuesta parcial",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Tras <span class='hy'>8 semanas</span> de propranolol con buena tolerancia y adherencia, los días de migraña bajaron poco. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Optimizar la dosis hasta el máximo tolerado",
+  "Suspender y no ofrecer más preventivos",
+  "Cambiar de inmediato a toxina botulínica",
+  "Mantener igual la dosis un año completo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con respuesta subóptima a las 8 semanas se debe optimizar la dosis hasta el máximo tolerado o el máximo de los estudios.",
+ "pearl": "Si tras 12 a 24 semanas sigue igual, se decide en conjunto cambiar.",
+ "trap": "Declarar fracaso antes de alcanzar una dosis útil.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 14",
+   "texto": "If suboptimal treatment response is observed by 8 weeks, physicians should optimize the dose"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: falta llevarlo a dosis plena.",
+  "No: hay más estrategias disponibles.",
+  "No: la toxina se usa en migraña crónica.",
+  "No: prolonga una dosis insuficiente."
+ ]
+},
+{
+ "id": "mi-c1212",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: retiro",
+ "difficulty": "residencia",
+ "src": "aan_prevmig26",
+ "vignette": "Paciente con excelente control durante <span class='hy'>seis meses</span> pregunta si puede dejar el preventivo. ¿Qué es lo más adecuado?",
+ "options": [
+  "Indicar que es de por vida sin discusión",
+  "Discutir riesgos y beneficios de una reducción gradual",
+  "Suspenderlo de golpe porque ya está curado",
+  "Cambiarlo por un analgésico diario"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras 6 meses se deben discutir los beneficios y riesgos de reducir el preventivo; hay evidencia limitada de que al suspenderlo pueden volver a aumentar los días de cefalea.",
+ "pearl": "La migraña fluctúa a lo largo de la vida.",
+ "trap": "Tratar la mejoría como curación.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 17",
+   "texto": "Clinicians should discuss the potential benefits and risks of tapering a migraine preventive medication after 6 months of treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la guía permite intentar reducirlo.",
+  "Correcta: es una decisión compartida.",
+  "No: la migraña puede recaer.",
+  "No: favorece el uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1213",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña, prevención: prioridad en tolerabilidad",
+ "difficulty": "dificil",
+ "src": "aan_prevmig26",
+ "vignette": "Mujer con migraña episódica abandonó dos preventivos por efectos adversos y pide <span class='hy'>el que mejor se tolere</span>; no tiene barreras de costo. ¿Cuál ofrece?",
+ "options": [
+  "Amitriptilina",
+  "Valproato",
+  "Galcanezumab",
+  "Flunarizina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cuando preocupa la tolerabilidad se ofrecen preventivos con menos efectos secundarios: atogepant, eptinezumab, erenumab, fremanezumab o galcanezumab en la forma episódica.",
+ "pearl": "Si preocupan daños a largo plazo, se prefieren los de uso prolongado, como propranolol o topiramato.",
+ "trap": "Ofrecer otro fármaco con sedación o aumento de peso.",
+ "cita": [
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 3",
+   "texto": "mab, fremanezumab, and galcanezumab"
+  },
+  {
+   "donde": "Prevención farmacológica de la migraña, guía AAN y American Headache Society (2026), Recomendación 3",
+   "texto": "with fewer side effects (Level B)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: produce sedación y boca seca.",
+  "No: tiene efectos adversos importantes.",
+  "Correcta: está entre los mejor tolerados.",
+  "No: causa somnolencia y aumento de peso."
+ ]
+},
+{
+ "id": "mi-c1214",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: adulto mayor polimedicado",
+ "difficulty": "residencia",
+ "src": "neupsig_ln25",
+ "vignette": "Mujer de 82 años, con varios fármacos, tiene dolor neuropático periférico <span class='hy'>limitado a una zona pequeña</span> del tórax. ¿Qué opción es apropiada para empezar?",
+ "options": [
+  "Parche de lidocaína al 5 %",
+  "Amitriptilina nocturna",
+  "Tramadol de liberación prolongada",
+  "Oxicodona en dosis baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "El tratamiento tópico es de segunda línea en el dolor periférico localizado, pero puede ser primera línea en pacientes vulnerables como ancianos o polimedicados.",
+ "pearl": "Los parches deben cubrir toda el área dolorosa.",
+ "trap": "Empezar con fármacos sistémicos cuando el dolor es pequeño y la paciente frágil.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "This locally applied treatment may be appropriate as first line treatment in vulnerable patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: actúa localmente y se tolera mejor.",
+  "No: los tricíclicos no se recomiendan en ancianos.",
+  "No: es tercera línea.",
+  "No: los opioides son tercera línea."
+ ]
+},
+{
+ "id": "mi-c1215",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: riesgo de tricíclicos en ancianos",
+ "difficulty": "basica",
+ "src": "neupsig_ln25",
+ "vignette": "Hombre de 79 años con <span class='hy'>caídas recientes</span> y neuropatía diabética dolorosa. ¿Cuál de estos fármacos conviene evitar?",
+ "options": [
+  "Duloxetina",
+  "Pregabalina",
+  "Lidocaína en parche",
+  "Amitriptilina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los tricíclicos no se recomiendan en adultos mayores por sus efectos anticolinérgicos y sedantes y el mayor riesgo de caídas.",
+ "pearl": "Los demás sistémicos se inician en dosis bajas y se titulan despacio.",
+ "trap": "Formular amitriptilina por costumbre en el anciano.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "TCAs are not recommended in older adults because of their anticholinergic and sedative side effects and increased potential risk of falls."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una opción de primera línea.",
+  "No: puede usarse con titulación.",
+  "No: es local y bien tolerada.",
+  "Correcta: es un tricíclico."
+ ]
+},
+{
+ "id": "mi-c1216",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático: dosis de tricíclicos",
+ "difficulty": "dificil",
+ "src": "neupsig_ln25",
+ "vignette": "Paciente de 55 años en tratamiento con un tricíclico para dolor neuropático. ¿Por encima de qué dosis diaria se ha descrito mayor riesgo de <span class='hy'>muerte súbita cardiaca</span>?",
+ "options": [
+  "25 mg",
+  "50 mg",
+  "100 mg",
+  "300 mg"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se ha informado mayor riesgo de muerte súbita cardiaca con dosis de tricíclicos mayores de 100 mg al día.",
+ "pearl": "El rango citado para dolor neuropático es de 25 a 150 mg al día.",
+ "trap": "Escalar sin revisar el riesgo cardiaco.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "An increased risk of sudden cardiac death has been reported for doses over 100 mg/day."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la dosis inicial habitual.",
+  "No: no es el umbral descrito.",
+  "Correcta: es el umbral informado.",
+  "No: excede el rango usado en dolor."
+ ]
+},
+{
+ "id": "mi-c1217",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: dosis insuficiente",
+ "difficulty": "residencia",
+ "src": "neupsig_ln25",
+ "vignette": "Paciente con neuralgia posherpética toma <span class='hy'>gabapentina 600 mg al día</span> desde hace un mes, sin efectos adversos y con poco alivio. ¿Qué hace primero?",
+ "options": [
+  "Suspenderla y rotar a tramadol",
+  "Titular hasta 1200 a 3600 mg al día",
+  "Agregar un opioide fuerte",
+  "Declarar fracaso de primera línea"
+ ],
+ "correct": 1,
+ "whyCorrect": "El rango recomendado de gabapentina es de 1200 a 3600 mg al día en tres tomas; 600 mg es una dosis baja.",
+ "pearl": "Se inicia bajo y se sube despacio según tolerancia.",
+ "trap": "Cambiar de línea sin haber alcanzado dosis útil.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Gabapentin 1200–3600 mg in three divided doses"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tramadol es de tercera línea.",
+  "Correcta: falta alcanzar la dosis eficaz.",
+  "No: es prematuro y riesgoso.",
+  "No: aún no se probó bien."
+ ]
+},
+{
+ "id": "mi-c1218",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático: lugar del tramadol",
+ "difficulty": "dificil",
+ "src": "neupsig_ln25",
+ "vignette": "En el dolor neuropático, ¿en qué línea de tratamiento se ubica hoy el <span class='hy'>tramadol</span> según estas recomendaciones?",
+ "options": [
+  "Primera línea, junto a la duloxetina",
+  "Segunda línea, junto a la lidocaína",
+  "Tercera línea, junto a los opioides",
+  "Fuera de las opciones por inconcluso"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tramadol pasó de segunda a tercera línea, agrupado con los opioides, con recomendación débil.",
+ "pearl": "La crema de capsaicina pasó de inconclusa a segunda línea.",
+ "trap": "Recordar la posición anterior del tramadol.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Cambios",
+   "texto": "tramadol, previously second-line, is now grouped with opioids and recommended as third-line with a weak recommendation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es de primera línea.",
+  "No: fue su posición previa.",
+  "Correcta: es la ubicación actual.",
+  "No: sí tiene recomendación débil."
+ ]
+},
+{
+ "id": "mi-c1219",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: cuándo usar opioides",
+ "difficulty": "residencia",
+ "src": "neupsig_ln25",
+ "vignette": "Paciente con dolor neuropático intenso pide <span class='hy'>oxicodona como primer tratamiento</span>. ¿Cuándo es razonable considerar un opioide?",
+ "options": [
+  "Desde el inicio si la escala supera siete",
+  "Tras fallar otras opciones y por poco tiempo",
+  "De forma indefinida una vez iniciado",
+  "Solo junto con un anticonvulsivante inicial"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los opioides se consideran en quienes no responden a otros tratamientos razonables y por la menor duración posible.",
+ "pearl": "Son de tercera línea y con recomendación débil.",
+ "trap": "Guiarse solo por la intensidad del dolor.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "In patients who have not responded to other reasonable treatments, within the shortest possible duration of use."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la intensidad no cambia la línea.",
+  "Correcta: es el uso previsto.",
+  "No: se busca la menor duración.",
+  "No: no es esa la condición."
+ ]
+},
+{
+ "id": "mi-c1220",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: tercera línea localizada",
+ "difficulty": "avanzada",
+ "src": "neupsig_ln25",
+ "vignette": "Paciente con neuropatía postraumática <span class='hy'>localizada</span> que no respondió a primera línea ni a los parches. ¿Qué opción de tercera línea dirigida al área puede considerarse?",
+ "options": [
+  "Toxina botulínica tipo A",
+  "Antiinflamatorio tópico",
+  "Infusión de lidocaína continua",
+  "Vitaminas del complejo B"
+ ],
+ "correct": 0,
+ "whyCorrect": "La toxina botulínica tipo A, 50 a 300 unidades en el área dolorosa cada 3 meses, es tercera línea en dolor neuropático periférico.",
+ "pearl": "La estimulación magnética transcraneal y los opioides también se reservan para casos seleccionados.",
+ "trap": "Recurrir a analgésicos sin eficacia en dolor neuropático.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "50–300 units to the painful area every 3 months Third line for peripheral neuropathic pain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se aplica en el área afectada.",
+  "No: no está entre las recomendaciones.",
+  "No: no está recomendada aquí.",
+  "No: no hay recomendación para ello."
+ ]
+},
+{
+ "id": "mi-c1221",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático: intervalo del parche de capsaicina",
+ "difficulty": "dificil",
+ "src": "neupsig_ln25",
+ "vignette": "Un paciente recibió hoy <span class='hy'>capsaicina en parche al 8 %</span>. ¿Cuál es el intervalo mínimo para repetir la aplicación?",
+ "options": [
+  "7 días",
+  "14 días",
+  "30 días",
+  "60 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se usan 1 a 4 parches en el área dolorosa durante 30 a 60 minutos, con un intervalo mínimo de 60 días.",
+ "pearl": "Es segunda línea en dolor periférico localizado.",
+ "trap": "Indicarlo como un parche de uso diario.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "1–4 patches to the painful area for 30–60 min with a minimal application interval of 60 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es mucho antes de lo permitido.",
+  "No: es demasiado pronto.",
+  "No: aún no cumple el mínimo.",
+  "Correcta: es el intervalo mínimo."
+ ]
+},
+{
+ "id": "mi-c1222",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático: número a tratar",
+ "difficulty": "avanzada",
+ "src": "neupsig_ln25",
+ "vignette": "Al comparar las opciones de primera línea, ¿cuál tiene el <span class='hy'>número necesario a tratar más bajo</span> en el metanálisis?",
+ "options": [
+  "Ligandos alfa-2-delta",
+  "Inhibidores de recaptación de serotonina y noradrenalina",
+  "Antidepresivos tricíclicos",
+  "Los tres tienen el mismo valor"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los tricíclicos tuvieron un número necesario a tratar de 4,6; los inhibidores de recaptación, 7,4; y los alfa-2-delta, 8,9.",
+ "pearl": "Menor número a tratar indica mayor eficacia, pero la tolerancia decide en cada paciente.",
+ "trap": "Confundir la mayor eficacia con la elección en todos los pacientes.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resultados",
+   "texto": "tricyclic antidepressants (TCAs) NNT=4·6"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su valor es 8,9.",
+  "No: su valor es 7,4.",
+  "Correcta: su valor es 4,6.",
+  "No: los valores difieren."
+ ]
+},
+{
+ "id": "mi-c1223",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático: inicio de la dosis",
+ "difficulty": "basica",
+ "src": "neupsig_ln25",
+ "vignette": "Paciente que inició <span class='hy'>pregabalina 300 mg dos veces al día</span> desde el primer día consulta por mareo y somnolencia intensos. ¿Qué debió hacerse?",
+ "options": [
+  "Empezar con dosis baja y titular despacio",
+  "Asociar desde el inicio un opioide débil",
+  "Dar la dosis total en una sola toma diaria",
+  "Iniciar con la dosis máxima por la noche"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los fármacos sistémicos se inician en dosis bajas y se titulan lentamente.",
+ "pearl": "La pregabalina se usa entre 150 y 600 mg al día en dos tomas.",
+ "trap": "Comenzar con la dosis máxima del rango.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Initiate systemic drugs at low doses, titrating slowly."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: mejora la tolerancia.",
+  "No: sumaría sedación.",
+  "No: concentraría los efectos.",
+  "No: es el error cometido."
+ ]
 }
 ],
   "fichas": [
