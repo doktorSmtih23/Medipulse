@@ -11502,6 +11502,658 @@ MP_CONTENIDO.agregar({
   "No: es más propio del adulto.",
   "No: no es parte de su evolución."
  ]
+},
+{
+ "id": "ped-c351",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: soplo con características benignas",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 4 años, asintomática y con crecimiento normal. Se oye un soplo sistólico suave, <span class='hy'>vibratorio, que disminuye al ponerse de pie</span>, con segundo ruido normal. ¿Cuál es la interpretación más adecuada?",
+ "options": [
+  "Soplo inocente: tranquilizar sin estudios adicionales",
+  "Comunicación interventricular pequeña: pedir ecocardiograma",
+  "Miocardiopatía hipertrófica: restringir el ejercicio físico",
+  "Soplo dudoso: radiografía y electrocardiograma de control"
+ ],
+ "correct": 0,
+ "whyCorrect": "Niño asintomático, ruidos normales y soplo sistólico suave, vibratorio o musical que se atenúa al pasar de supino a bipedestación orientan a soplo inocente y no requiere más estudios.",
+ "pearl": "Soplo inocente: sistólico, suave, musical, baja al ponerse de pie.",
+ "trap": "Pedir estudios a todo soplo en un niño sano.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, soplo inocente",
+   "texto": "If clinical features suggest an innocent heart murmur (asymptomatic child; normal heart sounds; murmur is systolic, soft, vibratory or musical in quality; murmur is suppressed when changing position from supine to standing): provide reassurance that no further investigations are required"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reúne todas las características de benignidad.",
+  "No: ese defecto da un soplo rudo, no suave y musical.",
+  "No: en ella el soplo aumenta al ponerse de pie.",
+  "No: sin signos de alarma no se necesitan estudios."
+ ]
+},
+{
+ "id": "ped-c352",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: soplo que obliga a remitir",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 7 años sin síntomas, con buen rendimiento en educación física. En el control se ausculta un <span class='hy'>soplo diastólico</span> en el borde esternal izquierdo. ¿Qué conducta corresponde?",
+ "options": [
+  "Tranquilizar a la familia y reauscultar el próximo año",
+  "Indicar profilaxis con antibiótico y vigilar en consulta",
+  "Remitir a cardiología pediátrica para evaluación",
+  "Repetir el examen de pie y dar de alta si persiste igual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Un soplo diastólico es signo de alarma, igual que el holosistólico, el de intensidad 3/6 o mayor y el de timbre rudo; se remite.",
+ "pearl": "Soplo diastólico en un niño: patológico hasta demostrar lo contrario.",
+ "trap": "Atribuirlo a soplo inocente porque el niño está asintomático.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, signos de alarma",
+   "texto": "intense (≥3/6) cardiac murmur, harsh quality of the murmur, a systolic click, a diastolic or holosystolic murmur"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, remisión",
+   "texto": "When there are red flags, refer for pediatric cardiology consultation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la ausencia de síntomas no vuelve benigno un soplo diastólico.",
+  "No: no hay indicación de profilaxis sin diagnóstico.",
+  "Correcta: el soplo diastólico es un signo de alarma.",
+  "No: su persistencia obliga a estudiar, no a dar de alta."
+ ]
+},
+{
+ "id": "ped-c353",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: segundo ruido desdoblado y fijo",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 5 años con infecciones respiratorias ocasionales. Tiene soplo sistólico suave en foco pulmonar y un <span class='hy'>segundo ruido ampliamente desdoblado y fijo</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Soplo inocente de flujo pulmonar de la infancia",
+  "Comunicación interauricular tipo ostium secundum",
+  "Comunicación interventricular restrictiva pequeña",
+  "Persistencia del conducto arterioso hemodinámica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El desdoblamiento amplio y fijo del segundo ruido es característico de la comunicación interauricular; el soplo pulmonar puede parecer inocente.",
+ "pearl": "Segundo ruido desdoblado fijo = buscar comunicación interauricular.",
+ "trap": "Quedarse con el soplo suave y llamarlo inocente sin oír el segundo ruido.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, hallazgos",
+   "texto": "The physical examination features of a wide fixed split S2, systolic pulmonary flow murmur, or diastolic rumble across the tricuspid valve can be subtle"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, parecido con el inocente",
+   "texto": "The systolic pulmonary flow murmur may resemble an innocent pulmonary flow murmur"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: en el soplo inocente el segundo ruido se comporta normal.",
+  "Correcta: el desdoblamiento fijo es su dato más orientador.",
+  "No: produce un soplo rudo y holosistólico paraesternal.",
+  "No: su soplo típico es continuo bajo la clavícula."
+ ]
+},
+{
+ "id": "ped-c354",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: lactante que no sube de peso",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Lactante a término de 6 semanas con taquipnea al comer y poca ganancia de peso. Tiene precordio hiperactivo, <span class='hy'>soplo holosistólico rudo y retumbo diastólico mitral</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Comunicación interauricular aislada de tamaño moderado",
+  "Coartación de la aorta con circulación colateral extensa",
+  "Comunicación interventricular grande con hiperflujo",
+  "Estenosis pulmonar leve con foramen oval permeable"
+ ],
+ "correct": 2,
+ "whyCorrect": "La comunicación interventricular grande da síntomas entre las 4 y 6 semanas, al caer la resistencia pulmonar, con soplo holosistólico rudo y retumbo mitral por hiperflujo.",
+ "pearl": "Falla de medro a las 4-6 semanas con soplo holosistólico: comunicación interventricular grande.",
+ "trap": "Pensar en comunicación interauricular, que rara vez descompensa tan pronto.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, momento de los síntomas",
+   "texto": "larger VSDs tend to manifest symptoms within four to six weeks in term infants"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, auscultación",
+   "texto": "A diastolic rumble heard in the mitral area (due to functional mitral stenosis)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele pasar inadvertida en el lactante y no da este soplo.",
+  "No: su signo principal es la diferencia de pulsos y presiones.",
+  "Correcta: edad, síntomas y auscultación corresponden.",
+  "No: la forma leve no causa falla de medro."
+ ]
+},
+{
+ "id": "ped-c355",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: recién nacido en choque sin soplo",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Neonato de 10 días, dado de alta sano, ingresa pálido, taquipneico y en choque, con sospecha de sepsis. No se oye soplo y los <span class='hy'>pulsos femorales son muy débiles</span>. ¿Qué diagnóstico se debe considerar de inmediato?",
+ "options": [
+  "Sepsis neonatal de inicio tardío como causa única",
+  "Coartación crítica de la aorta al cerrarse el ductus",
+  "Error innato del metabolismo con acidosis grave",
+  "Taquicardia supraventricular con bajo gasto"
+ ],
+ "correct": 1,
+ "whyCorrect": "La coartación crítica se manifiesta entre los 7 y 14 días, al cerrarse el conducto; no tiene soplo característico y suele confundirse con sepsis. Los femorales débiles la delatan.",
+ "pearl": "Choque a la segunda semana de vida: palpar femorales y pensar en lesión ductus dependiente.",
+ "trap": "Tratar solo la sepsis sin revisar pulsos.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, presentación",
+   "texto": "Infants with CoA typically become symptomatic between 7 and 14 days after birth, and they are often misdiagnosed as having sepsis"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, sin soplo",
+   "texto": "because there are no characteristic murmurs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede coexistir, pero no explica los femorales débiles.",
+  "Correcta: edad, choque y pulsos femorales débiles son típicos.",
+  "No: no produce asimetría de pulsos.",
+  "No: el caso no describe una frecuencia propia de taquiarritmia."
+ ]
+},
+{
+ "id": "ped-c356",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: presión alta en los brazos",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 9 años con presión arterial elevada en ambos brazos en dos consultas. Los <span class='hy'>pulsos femorales son débiles y retrasados</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Iniciar enalapril y controlar la presión en un mes",
+  "Tomar la presión en las piernas con manguito adecuado",
+  "Pedir ecografía renal con Doppler antes que nada",
+  "Indicar monitoreo ambulatorio de presión de 24 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con presión alta en brazos y femorales débiles y retrasados, el siguiente paso es medir la presión en las piernas con un manguito apropiado para buscar coartación.",
+ "pearl": "Niño hipertenso: palpar femorales y medir presión en las piernas.",
+ "trap": "Buscar causa renal sin haber explorado los miembros inferiores.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, siguiente paso",
+   "texto": "If the arm pressure is high and associated with weak and delayed femoral pulses, the next step is obtaining leg blood pressure with an appropriate-sized cuff"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tratar sin estudiar retrasa el diagnóstico de coartación.",
+  "Correcta: confirma el gradiente entre brazos y piernas.",
+  "No: es útil en otras causas, pero el examen apunta a la aorta.",
+  "No: ya está documentada en consulta y falta explicar los pulsos."
+ ]
+},
+{
+ "id": "ped-c357",
+ "tipo": "datos",
+ "topic": "Cardiología · Examen cardiovascular en niños: cuántos soplos son patológicos",
+ "difficulty": "basica",
+ "src": "karatza_cardio25",
+ "vignette": "Una madre pregunta, angustiada, si el <span class='hy'>soplo</span> que le oyeron a su hijo sano significa que tiene una enfermedad del corazón. ¿Qué proporción de los soplos en niños representa patología cardíaca?",
+ "options": [
+  "Cerca del 1 %",
+  "Cerca del 10 %",
+  "Cerca del 30 %",
+  "Cerca del 50 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "Solo alrededor del 1 % de los soplos corresponde a patología cardíaca; la tarea es reconocer los signos que distinguen ese grupo.",
+ "pearl": "La gran mayoría de los soplos pediátricos son inocentes.",
+ "trap": "Asumir que un soplo equivale a cardiopatía.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, frecuencia",
+   "texto": "only 1% of heart murmurs represent cardiac pathology"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la proporción que informa la revisión.",
+  "No: sobrestima varias veces la frecuencia real.",
+  "No: está muy por encima de lo descrito.",
+  "No: la mitad de los soplos no es patológica."
+ ]
+},
+{
+ "id": "ped-c358",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Examen cardiovascular en niños: cansancio, vómito y hepatomegalia",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Adolescente de 13 años con vómito, dolor abdominal y fatiga tras un cuadro viral. Lo manejaron dos veces como gastroenteritis. Tiene <span class='hy'>taquicardia en reposo y hepatomegalia</span>. ¿Qué diagnóstico hay que descartar?",
+ "options": [
+  "Gastroenteritis viral con deshidratación persistente",
+  "Apendicitis aguda de localización subhepática",
+  "Insuficiencia cardíaca, por posible miocarditis",
+  "Hepatitis aguda con náuseas y astenia intensas"
+ ],
+ "correct": 2,
+ "whyCorrect": "En adolescentes la falla cardíaca se presenta a menudo con síntomas digestivos. La hepatomegalia, rara en niños, y la taquicardia en reposo la sugieren.",
+ "pearl": "Vómito más taquicardia más hepatomegalia tras un virus: pensar en el corazón.",
+ "trap": "Repetir el rótulo de gastroenteritis sin revisar signos vitales.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, síntomas digestivos",
+   "texto": "Gastroenterological symptoms are more prevalent in adolescents"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, hepatomegalia",
+   "texto": "hepatomegaly can be helpful as it is uncommon in children and more specific to HF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica la taquicardia en reposo con hepatomegalia.",
+  "No: el cuadro no tiene dolor focal ni evolución quirúrgica.",
+  "Correcta: la presentación digestiva es típica a esta edad.",
+  "No: sin ictericia ni más datos no explica la taquicardia."
+ ]
+},
+{
+ "id": "ped-c359",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: dolor torácico reproducible",
+ "difficulty": "residencia",
+ "src": "karatza_cardio25",
+ "vignette": "Niña de 12 años con dolor torácico punzante que <span class='hy'>empeora al mover el brazo y no aparece con el ejercicio</span>. Historia personal y familiar, examen físico y electrocardiograma son normales. ¿Qué conducta es apropiada?",
+ "options": [
+  "Tranquilizar y no solicitar estudios adicionales",
+  "Pedir ecocardiograma antes de autorizar deporte",
+  "Medir troponina seriada en el servicio de urgencias",
+  "Colocar Holter de 24 horas y restringir actividad"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con dolor de características no cardíacas y antecedentes, examen y electrocardiograma normales se puede excluir patología cardíaca y basta tranquilizar.",
+ "pearl": "Dolor torácico pediátrico: casi nunca cardíaco si historia, examen y ECG son normales.",
+ "trap": "Escalar estudios por el temor que genera el síntoma.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, exclusión",
+   "texto": "cardiac pathology is excluded when the patient’s personal and family history, physical examination, and ECG are normal"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, dolor no cardíaco",
+   "texto": "pain with motion/cough, bilateral distribution, non-exertional chest pain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el patrón es musculoesquelético y todo es normal.",
+  "No: no hay signo de alarma que lo justifique.",
+  "No: no hay sospecha de isquemia ni de miocarditis.",
+  "No: no hay palpitaciones ni síncope que motiven monitoreo."
+ ]
+},
+{
+ "id": "ped-c360",
+ "tipo": "conducta",
+ "topic": "Cardiología · Examen cardiovascular en niños: lectura automática del electrocardiograma",
+ "difficulty": "dificil",
+ "src": "karatza_cardio25",
+ "vignette": "Niño de 11 años evaluado antes de ingresar a un equipo, con un tío fallecido súbitamente a los 30 años. El <span class='hy'>equipo de electrocardiografía imprime «normal»</span>. ¿Qué corresponde hacer?",
+ "options": [
+  "Autorizar el deporte con base en el informe automático",
+  "Repetir el trazo hasta que dos informes automáticos coincidan",
+  "Que lo lea un médico entrenado y remitir a cardiología",
+  "Autorizar solo deporte no competitivo sin más estudios"
+ ],
+ "correct": 2,
+ "whyCorrect": "El analizador computarizado no es confiable en niños, y el antecedente de muerte súbita familiar antes de los 50 años obliga a valoración por cardiología pediátrica.",
+ "pearl": "En niños, el electrocardiograma lo lee una persona entrenada.",
+ "trap": "Confiar en la etiqueta automática del equipo.",
+ "cita": [
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, lectura",
+   "texto": "The computer analyzer of the ECG should not be used, as it is unreliable in children"
+  },
+  {
+   "donde": "Cardiopatías en la consulta pediátrica, antecedente familiar",
+   "texto": "A positive response to one of the above questions should prompt further investigation by a pediatric cardiologist"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el informe automático no es confiable a esta edad.",
+  "No: repetir la lectura de máquina no corrige su limitación.",
+  "Correcta: lectura experta y estudio por el antecedente familiar.",
+  "No: el riesgo familiar exige estudio antes de decidir."
+ ]
+},
+{
+ "id": "ped-c361",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: muestra para el recién nacido",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Nace el hijo de una mujer con <span class='hy'>pruebas treponémica y no treponémica reactivas</span> en el embarazo. ¿Qué muestra y examen se piden al neonato?",
+ "options": [
+  "RPR o VDRL cuantitativo en suero del neonato",
+  "RPR o VDRL cuantitativo en sangre del cordón",
+  "Prueba treponémica en suero del recién nacido",
+  "IgM antitreponema comercial en sangre capilar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se pide una prueba no treponémica cuantitativa en suero del neonato, del mismo tipo que la materna. El cordón puede contaminarse con sangre materna y la gelatina de Wharton dar falsos negativos.",
+ "pearl": "Neonato expuesto: no treponémica en su propio suero, igual a la de la madre.",
+ "trap": "Usar sangre de cordón o una prueba treponémica.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: muestra",
+   "texto": "should be evaluated with a quantitative nontreponemal serologic test (RPR or VDRL) performed on the neonate’s serum because umbilical cord blood can become contaminated with maternal blood"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la prueba y la muestra recomendadas.",
+  "No: el cordón puede dar resultados falsos.",
+  "No: los anticuerpos maternos pueden persistir más de 15 meses.",
+  "No: las pruebas de IgM comerciales no se recomiendan."
+ ]
+},
+{
+ "id": "ped-c362",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: evaluación del caso muy probable",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Recién nacido con <span class='hy'>hepatoesplenomegalia, rinitis y exantema</span>; la madre tiene serología reactiva sin tratamiento. Además de iniciar penicilina, ¿qué evaluación se recomienda?",
+ "options": [
+  "LCR, hemograma con plaquetas y radiografías de huesos largos",
+  "Solo repetir la serología a los tres meses de edad",
+  "Prueba treponémica del neonato y ecografía cerebral",
+  "Hemocultivos y radiografía de tórax como único estudio"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la sífilis congénita probada o muy probable se estudian el LCR (VDRL, células y proteínas), el hemograma con diferencial y plaquetas, y las radiografías de huesos largos, más lo que indique la clínica.",
+ "pearl": "Neonato con signos: LCR, hemograma y huesos largos.",
+ "trap": "Tratar sin evaluar compromiso neurológico, óseo y hematológico.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: evaluación",
+   "texto": "CSF analysis for VDRL, cell count, and protein"
+  },
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: huesos y hemograma",
+   "texto": "Long-bone radiographs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la evaluación mínima recomendada.",
+  "No: el neonato con signos requiere estudio inmediato.",
+  "No: la treponémica neonatal no es interpretable.",
+  "No: no evalúa líquido cefalorraquídeo ni huesos."
+ ]
+},
+{
+ "id": "ped-c363",
+ "tipo": "datos",
+ "topic": "Neonatología · Sífilis congénita: tratamiento de la infección muy probable",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato de <span class='hy'>3 días de vida</span> y 3 kg con examen compatible con sífilis congénita. ¿Qué esquema de penicilina G cristalina corresponde?",
+ "options": [
+  "25.000 U/kg IV cada 24 horas, total 5 días",
+  "50.000 U/kg IM en una dosis única de benzatínica",
+  "50.000 U/kg IV cada 12 horas, total 10 días",
+  "100.000 U/kg IV cada 4 horas, total 21 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se administran 100.000 a 150.000 U/kg al día, como 50.000 U/kg por dosis cada 12 horas en los primeros 7 días de vida y cada 8 horas después, hasta completar 10 días.",
+ "pearl": "Primera semana: 50.000 U/kg cada 12 h; luego cada 8 h; 10 días.",
+ "trap": "Usar benzatínica en dosis única en una infección probada.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: esquema",
+   "texto": "administered as 50,000 units/kg body weight/dose by IV every 12 hours during the first 7 days of life and every 8 hours thereafter for a total of 10 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: dosis, intervalo y duración son insuficientes.",
+  "No: la dosis única no basta en infección probada.",
+  "Correcta: dosis e intervalo de la primera semana.",
+  "No: excede la frecuencia y la duración recomendadas."
+ ]
+},
+{
+ "id": "ped-c364",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: dosis omitidas",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato en tratamiento con penicilina G cristalina por sífilis congénita. Por falta del medicamento se <span class='hy'>interrumpe durante dos días</span> en el día 6. ¿Qué se debe hacer?",
+ "options": [
+  "Reiniciar el esquema completo desde el primer día",
+  "Continuar y añadir dos días al final del esquema",
+  "Completar con una dosis única de benzatínica",
+  "Suspender si la serología ya muestra descenso"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se pierde más de un día de tratamiento, debe reiniciarse el curso completo.",
+ "pearl": "Más de un día sin penicilina: volver a empezar.",
+ "trap": "Sumar los días perdidos al final.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: interrupción",
+   "texto": "If >1 day of therapy is missed, the entire course should be restarted."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la interrupción obliga a reiniciar.",
+  "No: no garantiza niveles sostenidos del antibiótico.",
+  "No: no reemplaza el curso parenteral completo.",
+  "No: la serología no define suspender antes de tiempo."
+ ]
+},
+{
+ "id": "ped-c365",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: prueba rápida al parto sin control prenatal",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Gestante que <span class='hy'>no tuvo control prenatal</span> llega en trabajo de parto y su prueba treponémica rápida es reactiva. El neonato luce sano. ¿Qué conducta corresponde con el recién nacido?",
+ "options": [
+  "Esperar la confirmación materna antes de actuar",
+  "Evaluarlo y tratarlo sin esperar la confirmación",
+  "Dar de alta y citar para serología a los tres meses",
+  "Aplicar benzatínica única sin ningún estudio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay que confirmar con pruebas de laboratorio, pero el resultado no debe retrasar la evaluación ni el curso de 10 días de penicilina del neonato.",
+ "pearl": "Sin control prenatal y rápida reactiva: estudiar y tratar ya.",
+ "trap": "Aplazar el manejo del neonato hasta tener la confirmatoria.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: prueba rápida",
+   "texto": "results should not delay evaluation and treatment of the neonate. These neonates should be evaluated and treated with a 10-day course of penicillin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el resultado no debe retrasar el manejo.",
+  "Correcta: se evalúa y se da el curso de 10 días.",
+  "No: deja sin tratar una posible infección.",
+  "No: se requiere evaluación y curso completo."
+ ]
+},
+{
+ "id": "ped-c366",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: desabastecimiento de penicilina cristalina",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Neonato con <span class='hy'>signos clínicos</span> de sífilis congénita en un hospital donde la penicilina G cristalina intravenosa está escasa. ¿Cuál es la alternativa preferida para completar las dosis?",
+ "options": [
+  "Penicilina G procaínica intramuscular diaria",
+  "Penicilina G benzatínica en una sola aplicación",
+  "Azitromicina oral durante diez días seguidos",
+  "Ampicilina intravenosa como único antibiótico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la penicilina IV es limitada, se sustituyen algunas o todas las dosis diarias por penicilina G procaínica 50.000 U/kg IM al día durante 10 días. La ceftriaxona queda para cuando no hay cristalina ni procaínica.",
+ "pearl": "Sin cristalina: procaínica; ceftriaxona solo si faltan ambas.",
+ "trap": "Cambiar a benzatínica en un neonato con signos.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: desabastecimiento",
+   "texto": "If IV penicillin G is limited, substitute some or all daily doses with procaine penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la sustitución recomendada.",
+  "No: no basta en un neonato con signos clínicos.",
+  "No: no es una alternativa para sífilis congénita.",
+  "No: los datos no respaldan tratar solo con ampicilina."
+ ]
+},
+{
+ "id": "ped-c367",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: madre tratada antes del embarazo",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Neonato sano con RPR 1:2. La madre fue tratada adecuadamente <span class='hy'>dos años antes de embarazarse</span> y mantuvo RPR 1:2 estable antes, durante la gestación y al parto. El seguimiento está garantizado. ¿Qué corresponde?",
+ "options": [
+  "Sin tratamiento y control serológico hasta negativizar",
+  "Penicilina G cristalina intravenosa durante diez días",
+  "Punción lumbar y radiografías antes de decidir",
+  "Prueba treponémica neonatal para definir la conducta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es sífilis congénita improbable: no requiere evaluación ni tratamiento, pero un neonato con prueba reactiva se sigue hasta que se negativice.",
+ "pearl": "Madre serofast y tratada antes del embarazo: solo seguimiento.",
+ "trap": "Tratar la serología baja y estable como infección activa.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: sin tratamiento",
+   "texto": "No treatment is required. However, any neonate with reactive nontreponemal tests should be followed serologically to ensure the nontreponemal test returns to negative"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: basta el seguimiento serológico.",
+  "No: no hay criterios de infección en el neonato.",
+  "No: no se recomienda evaluación en este escenario.",
+  "No: es difícil de interpretar por anticuerpos maternos."
+ ]
+},
+{
+ "id": "ped-c368",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: serología que persiste a los seis meses",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Lactante no tratado al nacer por considerarse la infección improbable. A los <span class='hy'>6 meses el RPR sigue reactivo</span>. ¿Qué conducta sigue?",
+ "options": [
+  "Esperar hasta los 18 meses sin intervenir",
+  "Considerar que está infectado y tratarlo",
+  "Medir anticuerpos treponémicos y decidir",
+  "Dar de alta: son anticuerpos de la madre"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el neonato no tratado el título debe bajar a los 3 meses y ser no reactivo a los 6. Si sigue reactivo, probablemente está infectado y debe tratarse.",
+ "pearl": "RPR reactivo a los 6 meses en un no tratado: tratar.",
+ "trap": "Seguir atribuyendo la reactividad a la madre.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: seguimiento",
+   "texto": "if the nontreponemal test is still reactive, the infant is likely infected and should be treated."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el tratamiento de una infección probable.",
+  "Correcta: la persistencia indica infección del lactante.",
+  "No: la treponémica puede persistir por IgG materna.",
+  "No: a esta edad ya no se explica por paso materno."
+ ]
+},
+{
+ "id": "ped-c369",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: alergia a la penicilina",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato con sífilis congénita probada desarrolla una reacción atribuida a la penicilina. ¿Cuál es la conducta recomendada?",
+ "options": [
+  "Cambiar a eritromicina oral durante dos semanas",
+  "Desensibilizar y continuar con penicilina G",
+  "Sustituir por ampicilina en la misma dosis",
+  "Pasar a una dosis única de ceftriaxona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El neonato que necesita tratamiento y es alérgico debe desensibilizarse y tratarse con penicilina G; los datos sobre otros antimicrobianos son insuficientes.",
+ "pearl": "Sífilis congénita y alergia: desensibilizar.",
+ "trap": "Cambiar de antibiótico por comodidad.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: alergia",
+   "texto": "should be desensitized and then treated with penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay respaldo para macrólidos en este caso.",
+  "Correcta: la penicilina sigue siendo el tratamiento.",
+  "No: no hay datos suficientes para sustituirla.",
+  "No: una dosis única de ceftriaxona es inadecuada."
+ ]
+},
+{
+ "id": "ped-c370",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: seguimiento del tratado después del mes",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Niña tratada por sífilis congénita a los 3 meses. Tras <span class='hy'>18 meses de control</span>, el RPR apenas ha bajado de 1:32 a 1:16. ¿Qué se debe hacer?",
+ "options": [
+  "Repetir la prueba treponémica para confirmar curación",
+  "Reevaluar con LCR y retratar con penicilina parenteral",
+  "Continuar la observación sin cambios hasta los cinco años",
+  "Cerrar el seguimiento porque el título ya descendió"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si los títulos no caen cuatro veces a los 12 a 18 meses, se reevalúa, incluido el LCR, se trata 10 días con penicilina G parenteral y se consulta a un experto.",
+ "pearl": "Descenso menor de cuatro veces a los 12-18 meses: fracaso serológico.",
+ "trap": "Tomar cualquier descenso como respuesta suficiente.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: fracaso serológico",
+   "texto": "do not decrease fourfold after 12–18 months, the infant or child should be evaluated (e.g., CSF examination), treated with a 10-day course of parenteral penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las treponémicas persisten y no miden respuesta.",
+  "Correcta: no alcanzó el descenso de cuatro veces.",
+  "No: retrasa el tratamiento de un fracaso.",
+  "No: bajar una dilución no es respuesta adecuada."
+ ]
 }
 ],
   "fichas": [

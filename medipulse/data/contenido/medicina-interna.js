@@ -44030,6 +44030,1572 @@ MP_CONTENIDO.agregar({
   "Correcta: reduce la intubación en esta población concreta.",
   "No: no hay sustento para reclutar con máscara y puede lesionar."
  ]
+},
+{
+ "id": "mi-c1363",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: tratamiento de los síntomas motores",
+ "difficulty": "basica",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 72 años con lentitud, rigidez y temblor de reposo asimétrico de un año, que ya le <span class='hy'>impide abotonarse y caminar con seguridad</span>. ¿Con qué se inicia el tratamiento principal de los síntomas motores?",
+ "options": [
+  "Levodopa oral con un inhibidor de la descarboxilasa",
+  "Trihexifenidilo para controlar primero el temblor",
+  "Estimulación cerebral profunda del núcleo subtalámico",
+  "Selegilina sola con el fin de frenar la progresión"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las formulaciones orales de levodopa son el tratamiento principal de los síntomas motores. Ningún fármaco ha demostrado frenar la progresión.",
+ "pearl": "Síntomas motores que limitan: levodopa.",
+ "trap": "Dar anticolinérgico a un adulto mayor o esperar neuroprotección de un inhibidor de la MAO-B.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, tratamiento motor",
+   "texto": "Oral formulations of levodopa are the main treatment for motor symptoms"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el tratamiento principal y el más eficaz.",
+  "No: puede empeorar la cognición en el adulto mayor.",
+  "No: se reserva para fluctuaciones mal controladas con fármacos.",
+  "No: no frena la progresión ni basta con este compromiso."
+ ]
+},
+{
+ "id": "mi-c1364",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: sin respuesta a la levodopa",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 66 años con parkinsonismo que, tras varias semanas con dosis adecuadas de levodopa bien tomadas, <span class='hy'>no muestra ninguna mejoría motora</span> y ha tenido caídas tempranas. ¿Qué debe hacerse ante este hallazgo?",
+ "options": [
+  "Concluir que es una forma resistente y operar pronto",
+  "Reconsiderar el diagnóstico de enfermedad de Parkinson",
+  "Añadir un anticolinérgico y mantener el diagnóstico",
+  "Suspender todo seguimiento por falta de opciones"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falta de respuesta motora a la levodopa obliga a replantear el diagnóstico; hay otros parkinsonismos, como la parálisis supranuclear o la atrofia multisistémica.",
+ "pearl": "Sin respuesta a levodopa: probablemente no es Parkinson idiopático.",
+ "trap": "Escalar tratamientos sin revisar el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, respuesta a levodopa",
+   "texto": "If patients do not have a motor response to levodopa, the diagno-sis may need to be reconsidered."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cirugía no sirve en quien no responde y no es Parkinson.",
+  "Correcta: la no respuesta apunta a otro tipo de parkinsonismo.",
+  "No: añadir fármacos no corrige un diagnóstico dudoso.",
+  "No: requiere estudio y manejo multidisciplinario."
+ ]
+},
+{
+ "id": "mi-c1365",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Enfermedad de Parkinson: conducta compulsiva con el tratamiento",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 58 años con enfermedad de Parkinson. Meses después de añadir un fármaco, la familia nota que <span class='hy'>apuesta compulsivamente</span> y gasta sus ahorros. ¿Cuál es el fármaco más probablemente responsable?",
+ "options": [
+  "Pramipexol, un agonista dopaminérgico",
+  "Entacapona, un inhibidor de la COMT",
+  "Rasagilina, un inhibidor de la MAO-B",
+  "Amantadina, un antagonista de NMDA"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los agonistas dopaminérgicos producen de forma dependiente de la dosis náuseas, somnolencia, ataques de sueño, trastornos del control de impulsos y edema.",
+ "pearl": "Juego o compras compulsivas en Parkinson: revisar el agonista dopaminérgico.",
+ "trap": "Atribuirlo a deterioro cognitivo o a un problema de personalidad.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, efectos adversos",
+   "texto": "nausea, somnolence, sleep attacks, impulse-con-trol disorders, and peripheral edema."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el efecto característico de los agonistas.",
+  "No: actúa potenciando la levodopa y no es el efecto típico.",
+  "No: no es la causa habitual de este trastorno.",
+  "No: se usa sobre todo para discinesias y no explica el cuadro."
+ ]
+},
+{
+ "id": "mi-c1366",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: efecto de fin de dosis",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer de 63 años que lleva cinco años con levodopa. Ahora los síntomas <span class='hy'>reaparecen antes de la siguiente toma</span>, sin discinesias ni alucinaciones. ¿Qué ajuste es apropiado?",
+ "options": [
+  "Suspender la levodopa durante varias semanas",
+  "Cambiar la levodopa por un anticolinérgico",
+  "Fraccionar en tomas más frecuentes de levodopa",
+  "Añadir un antipsicótico de dosis baja nocturna"
+ ],
+ "correct": 2,
+ "whyCorrect": "El acortamiento del efecto se maneja aumentando la dosis total o la frecuencia, pasando a liberación prolongada o añadiendo inhibidores de la COMT o de la MAO-B.",
+ "pearl": "Fin de dosis: tomas más frecuentes, liberación prolongada o coadyuvante.",
+ "trap": "Retirar la levodopa creyendo que dejó de funcionar.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, fluctuaciones",
+   "texto": "Strategies such as in-creasing the overall dose, increasing the frequen-cy of administration, or adding or switching to extended-release formulations are often used to address these fluctuations."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suspenderla causa empeoramiento grave y no corrige el problema.",
+  "No: son menos eficaces y poco tolerados a esta edad.",
+  "Correcta: acorta los intervalos sin beneficio entre tomas.",
+  "No: no trata las fluctuaciones motoras y puede agravarlas."
+ ]
+},
+{
+ "id": "mi-c1367",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: temblor en un anciano con olvidos",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 81 años con enfermedad de Parkinson y <span class='hy'>quejas de memoria</span>. Persiste un temblor de reposo molesto y la familia pide un fármaco específico para el temblor. ¿Cuál conviene evitar?",
+ "options": [
+  "Levodopa en dosis ajustada según respuesta",
+  "Biperideno o trihexifenidilo por el temblor",
+  "Fisioterapia y ejercicio regular supervisado",
+  "Rivastigmina si se confirma la demencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los anticolinérgicos para el temblor se usan poco porque pueden empeorar la cognición en los adultos mayores.",
+ "pearl": "Anciano con Parkinson y memoria frágil: sin anticolinérgicos.",
+ "trap": "Pautar el anticolinérgico porque el síntoma dominante es el temblor.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, anticolinérgicos",
+   "texto": "they may cause worsening cognition in older patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la base del tratamiento y puede ajustarse.",
+  "Correcta: los anticolinérgicos pueden empeorar la memoria.",
+  "No: el ejercicio es parte de la base del manejo.",
+  "No: es el inhibidor con utilidad clínica en esta demencia."
+ ]
+},
+{
+ "id": "mi-c1368",
+ "tipo": "datos",
+ "topic": "Neurología · Enfermedad de Parkinson: fármaco para frenar la progresión",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Paciente con Parkinson recién diagnosticado pide el medicamento que <span class='hy'>detenga el avance de la enfermedad</span>. ¿Qué se le puede informar con base en la evidencia?",
+ "options": [
+  "La rasagilina retrasa la progresión en fases tempranas",
+  "La levodopa temprana frena la pérdida de neuronas",
+  "Ningún fármaco ha demostrado enlentecer la progresión",
+  "Los agonistas dopaminérgicos son neuroprotectores"
+ ],
+ "correct": 2,
+ "whyCorrect": "No hay tratamiento farmacológico que enlentezca de forma demostrada la progresión. Los inhibidores de la MAO-B no mostraron protección independiente de su efecto sintomático.",
+ "pearl": "Todo el arsenal actual es sintomático.",
+ "trap": "Ofrecer un inhibidor de la MAO-B como neuroprotector.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, progresión",
+   "texto": "No available pharmaco-logic therapy definitely slows the progression of Parkinson’s disease"
+  },
+  {
+   "donde": "Enfermedad de Parkinson, inhibidores de la MAO-B",
+   "texto": "did not show a protective effect that was independent of their effect on symptoms."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su efecto protector no se ha sostenido.",
+  "No: mejora la función motora sin modificar el curso.",
+  "Correcta: no existe terapia modificadora probada.",
+  "No: tampoco tienen efecto protector demostrado."
+ ]
+},
+{
+ "id": "mi-c1369",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: hipotensión ortostática",
+ "difficulty": "basica",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 74 años con Parkinson que se <span class='hy'>marea al levantarse</span>; la presión sistólica cae 30 mmHg en bipedestación. ¿Cuál es una medida apropiada?",
+ "options": [
+  "Restringir la sal y los líquidos para evitar edemas",
+  "Iniciar un diurético tiazídico en dosis baja matutina",
+  "Aumentar líquidos y sal y usar medias de compresión",
+  "Añadir un alfabloqueador antes de acostarse cada noche"
+ ],
+ "correct": 2,
+ "whyCorrect": "La disfunción autonómica con hipotensión ortostática se maneja con más líquidos y sal, medias de compresión y, si hace falta, fludrocortisona, midodrina o droxidopa.",
+ "pearl": "Hipotensión ortostática del Parkinson: líquidos, sal, compresión y luego fármacos.",
+ "trap": "Manejarla como si fuera hipertensión o ignorarla.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, síntomas autonómicos",
+   "texto": "increased fluid intake, additional dietary salt, compression stockings, and medications to increase blood pressure, such as fludrocortisone, midodrine, or droxidopa."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: empeora la caída de presión al ponerse de pie.",
+  "No: reduce el volumen y agrava la hipotensión.",
+  "Correcta: son las medidas iniciales recomendadas.",
+  "No: produce más hipotensión ortostática."
+ ]
+},
+{
+ "id": "mi-c1370",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: babeo persistente",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Mujer con Parkinson avanzado y <span class='hy'>sialorrea</span> que le impide conversar y le irrita la piel. ¿Qué opción es adecuada?",
+ "options": [
+  "Aumentar la hidratación y esperar que ceda sola",
+  "Atropina en gotas sublinguales o toxina botulínica",
+  "Haloperidol en gotas para reducir la salivación",
+  "Gastrostomía como primera medida del tratamiento"
+ ],
+ "correct": 1,
+ "whyCorrect": "El babeo se puede tratar con gotas de atropina sublingual o inyección de toxina botulínica en las glándulas salivales.",
+ "pearl": "Sialorrea: atropina sublingual o toxina botulínica.",
+ "trap": "Usar un antipsicótico por sus efectos secundarios, que empeora el parkinsonismo.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, sialorrea",
+   "texto": "Drooling can be managed with sub-lingual atropine drops or salivary-gland botuli-num toxin injections."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no trata el problema ni evita la irritación.",
+  "Correcta: actúan localmente sobre la producción o el control salival.",
+  "No: bloquea dopamina y empeora los síntomas motores.",
+  "No: no corrige la salivación ni está indicada por ello."
+ ]
+},
+{
+ "id": "mi-c1371",
+ "tipo": "datos",
+ "topic": "Neurología · Enfermedad de Parkinson: lo que la cirugía no mejora",
+ "difficulty": "dificil",
+ "src": "nejm_parkinson24",
+ "vignette": "Paciente con fluctuaciones motoras es candidato a <span class='hy'>estimulación cerebral profunda</span> y espera que corrija todos sus problemas. ¿Qué síntoma típicamente no mejora con ella?",
+ "options": [
+  "Congelamiento de la marcha y alteración del equilibrio",
+  "Tiempo diario sin beneficio entre las dosis de levodopa",
+  "Síntomas motores en el periodo sin medicación",
+  "Necesidad de dosis altas de medicación dopaminérgica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mayoría de los síntomas no motores y algunos motores, como el equilibrio y el congelamiento de la marcha, no suelen mejorar. Sí mejoran las fluctuaciones y permite reducir la medicación.",
+ "pearl": "Estimulación profunda: ayuda a fluctuaciones, no al equilibrio ni a la cognición.",
+ "trap": "Prometer mejoría de las caídas y el congelamiento.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, límites de la estimulación",
+   "texto": "some mo-tor symptoms (impaired balance and freezing of gait) typically do not improve with the use of DBS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son síntomas que suelen persistir tras la cirugía.",
+  "No: aumenta el tiempo con buen control motor.",
+  "No: mejora los síntomas fuera de medicación.",
+  "No: permite reducir la medicación dopaminérgica."
+ ]
+},
+{
+ "id": "mi-c1372",
+ "tipo": "conducta",
+ "topic": "Neurología · Enfermedad de Parkinson: movimientos violentos durante el sueño",
+ "difficulty": "residencia",
+ "src": "nejm_parkinson24",
+ "vignette": "Hombre de 68 años con Parkinson que <span class='hy'>manotea y grita mientras sueña</span> y ya golpeó a su pareja. ¿Qué tratamiento puede considerarse, además de medidas de seguridad?",
+ "options": [
+  "Aumentar la levodopa de la noche al doble",
+  "Haloperidol en dosis baja al acostarse",
+  "Melatonina o clonazepam en dosis baja",
+  "Un anticolinérgico antes de dormir cada día"
+ ],
+ "correct": 2,
+ "whyCorrect": "El sueño alterado y el trastorno de conducta del sueño REM pueden mejorar con terapia cognitivo-conductual, melatonina o clonazepam a dosis baja.",
+ "pearl": "Trastorno de conducta del sueño REM: melatonina o clonazepam bajo.",
+ "trap": "Tratarlo como psicosis y dar un bloqueador dopaminérgico.",
+ "cita": [
+  {
+   "donde": "Enfermedad de Parkinson, sueño",
+   "texto": "ameliorated with cognitive be-havioral therapy, melatonin, or low-dose clonaz-epam."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el tratamiento de la conducta durante el sueño REM.",
+  "No: empeora el parkinsonismo y no corrige el trastorno.",
+  "Correcta: son las opciones descritas para este problema.",
+  "No: puede afectar la cognición y no trata el cuadro."
+ ]
+},
+{
+ "id": "mi-c1373",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de Cushing: síntomas que van y vienen",
+ "difficulty": "dificil",
+ "src": "ps_cushing21",
+ "vignette": "Mujer con ganancia de peso, miopatía y estrías que <span class='hy'>mejoran y reaparecen por temporadas</span>. Dos pruebas aisladas de tamizaje, hechas en una fase sin síntomas, fueron normales. ¿Cómo conviene estudiarla?",
+ "options": [
+  "Cortisol salival nocturno seriado y periódico",
+  "Cortisol sérico matutino en una sola muestra",
+  "Resonancia de hipófisis antes de repetir pruebas",
+  "Descartar el diagnóstico por las pruebas normales"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el Cushing cíclico hay semanas o meses de secreción normal; las muestras salivales nocturnas múltiples y secuenciales permiten captar las fases de exceso.",
+ "pearl": "Cuadro fluctuante: repetir cortisol salival nocturno en el tiempo.",
+ "trap": "Cerrar el caso con una sola tanda de pruebas normales.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, Cushing cíclico",
+   "texto": "Multiple, periodic, sequential LNSC are particularly useful for the longitudinal surveillance needed in distinguishing patients with cyclic CS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: capta los episodios de hipercortisolismo en el tiempo.",
+  "No: no evalúa la pérdida del ritmo nocturno.",
+  "No: la imagen no diagnostica hipercortisolismo.",
+  "No: las pruebas en fase quiescente pueden ser normales."
+ ]
+},
+{
+ "id": "mi-c1374",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de Cushing: punto de corte tras dexametasona",
+ "difficulty": "basica",
+ "src": "ps_cushing21",
+ "vignette": "A un paciente se le administra <span class='hy'>1 mg de dexametasona</span> a las 23 horas. ¿Qué cortisol sérico a las 8 de la mañana se considera una supresión normal?",
+ "options": [
+  "Menor de 1,8 µg/dL",
+  "Menor de 5 µg/dL",
+  "Menor de 10 µg/dL",
+  "Menor de 18 µg/dL"
+ ],
+ "correct": 0,
+ "whyCorrect": "En personas sanas la dexametasona suprime el cortisol matutino a menos de 1,8 µg/dL (50 nmol/L).",
+ "pearl": "Supresión con 1 mg: cortisol de las 8 h menor de 1,8 µg/dL.",
+ "trap": "Usar puntos de corte altos que dejan pasar formas leves.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, punto de corte",
+   "texto": "a serum cortisol < 1.8 μg/dL (50 nmol/L) at 0800 h in the morning after 1 mg dexamethasone"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el punto de corte que define la supresión.",
+  "No: es demasiado alto y perdería casos leves.",
+  "No: corresponde a cortisol poco suprimido.",
+  "No: es un valor incompatible con supresión."
+ ]
+},
+{
+ "id": "mi-c1375",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Síndrome de Cushing: falso positivo por otra causa",
+ "difficulty": "residencia",
+ "src": "ps_cushing21",
+ "vignette": "Hombre con trastorno por consumo de alcohol, obesidad y depresión. El cortisol en orina está <span class='hy'>apenas 1,5 veces sobre el límite superior</span> y la dexametasona no suprime del todo. ¿Qué prueba ayuda a distinguirlo de un Cushing verdadero?",
+ "options": [
+  "Prueba de desmopresina con medición de ACTH",
+  "Cortisol sérico al azar en la consulta de la tarde",
+  "Tomografía suprarrenal para buscar un adenoma",
+  "Muestreo de venas suprarrenales con contraste"
+ ],
+ "correct": 0,
+ "whyCorrect": "Alcohol, obesidad y trastornos psiquiátricos activan el eje y dan elevaciones leves (pseudo-Cushing). La prueba de desmopresina o la combinada con dexametasona y CRH ayudan a separarlos.",
+ "pearl": "Elevación leve con factor que activa el eje: pensar en pseudo-Cushing.",
+ "trap": "Pasar a imágenes con un hipercortisolismo dudoso.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, pseudo-Cushing",
+   "texto": "these abnormal results tend to be mildly elevated; UFC is almost always within 3-fold of normal."
+  },
+  {
+   "donde": "Consenso de enfermedad de Cushing, pruebas",
+   "texto": "the desmopressin test may be able to distinguish between ACTH-dependent CS and pseudo-CS."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es específica para la enfermedad de Cushing y sencilla.",
+  "No: un valor aislado de la tarde no diferencia nada.",
+  "No: buscar tumor antes de confirmar lleva a incidentalomas.",
+  "No: es un procedimiento invasivo sin indicación aquí."
+ ]
+},
+{
+ "id": "mi-c1376",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: sospecha de tumor suprarrenal",
+ "difficulty": "residencia",
+ "src": "ps_cushing21",
+ "vignette": "Paciente con <span class='hy'>masa suprarrenal incidental</span> y rasgos sugestivos de hipercortisolismo. ¿Con qué prueba conviene comenzar la evaluación hormonal?",
+ "options": [
+  "Supresión nocturna con 1 mg de dexametasona",
+  "Cortisol salival nocturno como primera opción",
+  "Cortisol sérico matutino aislado y repetido",
+  "Muestreo de senos petrosos inferiores"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se sospecha un tumor suprarrenal se recomienda empezar con la prueba de dexametasona; el cortisol salival solo si se puede informar también la cortisona.",
+ "pearl": "Masa suprarrenal: empezar por la supresión con dexametasona.",
+ "trap": "Usar la saliva como primera prueba en este escenario.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, tumor suprarrenal",
+   "texto": "If an adrenal tumor is suspected, we recommend starting with DST"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la prueba inicial recomendada en este caso.",
+  "No: se usa solo si se informa además la cortisona.",
+  "No: no evalúa la autonomía de la secreción.",
+  "No: sirve para localizar ACTH, no para este tamizaje."
+ ]
+},
+{
+ "id": "mi-c1377",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: macroadenoma con pruebas concordantes",
+ "difficulty": "dificil",
+ "src": "ps_cushing21",
+ "vignette": "Mujer con hipercortisolismo confirmado y dependiente de ACTH. Las pruebas dinámicas son compatibles con origen hipofisario y la resonancia muestra un <span class='hy'>adenoma de 12 mm</span>. ¿Qué pasa con el muestreo de senos petrosos?",
+ "options": [
+  "Es obligatorio para todo adenoma antes de operar",
+  "No se necesita para confirmar el diagnóstico",
+  "Debe hacerse para decidir el lado de la cirugía",
+  "Se reemplaza por una tomografía de cuerpo entero"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un tumor de 10 mm o más y pruebas dinámicas concordantes, el muestreo no es necesario. Se recomienda en lesiones menores de 6 mm.",
+ "pearl": "Adenoma de 10 mm o más con bioquímica concordante: sin cateterismo de senos petrosos.",
+ "trap": "Indicar el procedimiento invasivo a todo paciente.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, tamaño del tumor",
+   "texto": "If a pituitary tumor ≥10 mm is detected on MRI and dynamic testing results are consistent with CD, IPSS is not necessary for diagnosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no aporta cuando tamaño y pruebas concuerdan.",
+  "Correcta: el diagnóstico ya está suficientemente sustentado.",
+  "No: no es fiable para lateralizar el tumor.",
+  "No: el origen ya está localizado en la hipófisis."
+ ]
+},
+{
+ "id": "mi-c1378",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de Cushing: lo que el muestreo no resuelve",
+ "difficulty": "dificil",
+ "src": "ps_cushing21",
+ "vignette": "Antes de una cirugía transesfenoidal se revisa un <span class='hy'>muestreo de senos petrosos</span> que confirmó origen hipofisario. ¿Para qué no es suficientemente fiable este estudio?",
+ "options": [
+  "Para definir si el tumor está a derecha o izquierda",
+  "Para confirmar que la ACTH proviene de la hipófisis",
+  "Para descartar una secreción ectópica de ACTH",
+  "Para estudiar lesiones hipofisarias menores de 6 mm"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tiene alta exactitud para localizar el origen en la hipófisis, pero no sirve de forma fiable para lateralizar el tumor.",
+ "pearl": "El cateterismo dice si es hipofisario, no de qué lado.",
+ "trap": "Planear la resección de una mitad solo con el gradiente.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, lateralización",
+   "texto": "it is not sufficiently reliable for tumor lateralization to the right or left side of the gland"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la lateralización es su punto débil.",
+  "No: es precisamente su principal fortaleza.",
+  "No: distinguir de la fuente ectópica es su objetivo.",
+  "No: en esas lesiones se recomienda realizarlo."
+ ]
+},
+{
+ "id": "mi-c1379",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: profilaxis tras la cirugía",
+ "difficulty": "residencia",
+ "src": "ps_cushing21",
+ "vignette": "Paciente operado de enfermedad de Cushing, sin sangrado, con cortisol ya bajo. El residente propone <span class='hy'>suspender la tromboprofilaxis al alta</span> porque el cortisol se normalizó. ¿Qué es lo adecuado?",
+ "options": [
+  "Considerar extenderla hasta 30 días después",
+  "Suspenderla, pues el riesgo cede de inmediato",
+  "Cambiarla por ácido acetilsalicílico de por vida",
+  "Indicarla solo si aparecen síntomas de trombosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "El riesgo de tromboembolismo venoso persiste meses tras la cirugía; la tromboprofilaxis extendida a 30 días disminuye la incidencia posoperatoria.",
+ "pearl": "Cushing operado: la hipercoagulabilidad no se apaga con la remisión.",
+ "trap": "Suponer que normalizar el cortisol elimina el riesgo de trombosis.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, riesgo persistente",
+   "texto": "VTE risk persists in the first few months after CD surgery"
+  },
+  {
+   "donde": "Consenso de enfermedad de Cushing, profilaxis",
+   "texto": "thromboprophylaxis can decrease the incidence of postoperative VTE, particularly when extended to 30 days."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reduce la trombosis en el periodo de mayor riesgo.",
+  "No: la coagulación no se normaliza de inmediato.",
+  "No: no es la profilaxis indicada para este riesgo.",
+  "No: esperar el evento anula el sentido de la profilaxis."
+ ]
+},
+{
+ "id": "mi-c1380",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: antecedente que limita un fármaco",
+ "difficulty": "dificil",
+ "src": "ps_cushing21",
+ "vignette": "Mujer con enfermedad de Cushing persistente tras cirugía y antecedente de <span class='hy'>trastorno bipolar</span>. Se discute el tratamiento médico. ¿Qué fármaco conviene evitar?",
+ "options": [
+  "Osilodrostat",
+  "Metirapona",
+  "Cabergolina",
+  "Ketoconazol"
+ ],
+ "correct": 2,
+ "whyCorrect": "La cabergolina no debe usarse en pacientes con antecedente de trastorno bipolar o del control de impulsos.",
+ "pearl": "Trastorno bipolar o impulsividad: sin cabergolina.",
+ "trap": "Elegir el fármaco solo por la potencia sobre el cortisol.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, cabergolina",
+   "texto": "cabergoline should not be used in patients with a history of bipolar or impulse control disorder"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: actúa en la suprarrenal y no tiene esta restricción.",
+  "No: es inhibidor de la esteroidogénesis sin ese veto.",
+  "Correcta: el agonista dopaminérgico puede descompensar.",
+  "No: su límite principal es otro, no el psiquiátrico."
+ ]
+},
+{
+ "id": "mi-c1381",
+ "tipo": "datos",
+ "topic": "Endocrinología · Síndrome de Cushing: el fármaco con mayor normalización",
+ "difficulty": "residencia",
+ "src": "ps_cushing21",
+ "vignette": "Paciente con enfermedad de Cushing recurrente necesita tratamiento médico y se busca la <span class='hy'>mayor probabilidad de normalizar el cortisol en orina</span>. Según los datos disponibles, ¿cuál la ofrece?",
+ "options": [
+  "Cabergolina",
+  "Pasireotida",
+  "Ketoconazol",
+  "Osilodrostat"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con la normalización del cortisol libre urinario como meta, el osilodrostat muestra la mayor eficacia según varios ensayos prospectivos.",
+ "pearl": "Para normalizar cortisol urinario, el osilodrostat encabeza.",
+ "trap": "Creer que el fármaco más antiguo es el de mayor eficacia.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, eficacia comparada",
+   "texto": "When using UFC normalization as a target, osilodrostat has the highest efficacy based on data from several prospective clinical trials"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda al final de la lista de eficacia.",
+  "No: su eficacia es inferior a la de los inhibidores suprarrenales.",
+  "No: sus datos son retrospectivos y de menor eficacia.",
+  "Correcta: tiene la mayor eficacia en ensayos prospectivos."
+ ]
+},
+{
+ "id": "mi-c1382",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Síndrome de Cushing: respuesta insuficiente al tratamiento",
+ "difficulty": "residencia",
+ "src": "ps_cushing21",
+ "vignette": "Paciente con Cushing en tratamiento médico que, tras <span class='hy'>tres meses con la dosis máxima tolerada</span>, mantiene el cortisol elevado sin mejoría clínica. Toma bien el medicamento. ¿Qué conducta sigue?",
+ "options": [
+  "Cambiar a otra opción terapéutica",
+  "Mantener igual durante un año más",
+  "Reducir la dosis para evitar efectos",
+  "Suspender todo y solo observar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el cortisol sigue elevado tras 2 a 3 meses a la dosis máxima tolerada se cambia el tratamiento; con respuesta parcial puede combinarse.",
+ "pearl": "Sin respuesta en 2 a 3 meses a dosis máxima: cambiar o combinar.",
+ "trap": "Prolongar un tratamiento que no controla la enfermedad.",
+ "cita": [
+  {
+   "donde": "Consenso de enfermedad de Cushing, cambio de tratamiento",
+   "texto": "Change in treatment should be considered if cortisol levels are persistently elevated after 2–3 months on maximum tolerated doses."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la resistencia clara obliga a cambiar de fármaco.",
+  "No: el hipercortisolismo persistente sigue causando daño.",
+  "No: bajar la dosis empeora el control.",
+  "No: dejar sin tratamiento expone a las complicaciones."
+ ]
+},
+{
+ "id": "mi-c1383",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: estudio inicial",
+ "difficulty": "basica",
+ "src": "srlf_fa26",
+ "vignette": "Hombre de 70 años en UCI por neumonía que presenta <span class='hy'>fibrilación auricular de novo</span>, estable. ¿Qué estudio se sugiere realizar de forma sistemática para buscar factores predisponentes?",
+ "options": [
+  "Ecocardiograma transtorácico",
+  "Ecocardiograma transesofágico",
+  "Angiotomografía de tórax",
+  "Holter de 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere ecocardiograma transtorácico sistemático para identificar factores predisponentes y desencadenantes reversibles; sobre el transesofágico sistemático no hay recomendación.",
+ "pearl": "FA nueva en UCI: transtorácico a todos.",
+ "trap": "Pedir transesofágico de rutina.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 1",
+   "texto": "the panel suggests performing systematic TTE to identify predisposing factors and potentially reversible triggers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estudio sistemático sugerido.",
+  "No: no hay recomendación para usarlo de rutina.",
+  "No: solo si se sospecha embolia u otra causa.",
+  "No: no aporta sobre la causa en un paciente monitorizado."
+ ]
+},
+{
+ "id": "mi-c1384",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: hormona tiroidea",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Mujer de 64 años en UCI con fibrilación auricular de novo, sin enfermedad tiroidea conocida ni signos clínicos. Se planea <span class='hy'>iniciar amiodarona</span>. ¿Qué se sugiere respecto a la TSH?",
+ "options": [
+  "Medirla porque se va a usar amiodarona",
+  "No medirla si no hay síntomas tiroideos",
+  "Medirla solo si la arritmia dura 48 horas",
+  "Medirla en todo paciente crítico con la arritmia"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se sugiere medir TSH a todos, sino ante signos de disfunción, tratamiento tiroideo previo, uso planeado de amiodarona o fracaso de la cardioversión.",
+ "pearl": "TSH dirigida: clínica, antecedente, amiodarona o cardioversión fallida.",
+ "trap": "Pedirla de rutina u omitirla antes de amiodarona.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 6",
+   "texto": "the panel suggests not systematically testing TSH, but rather testing it in the presence of one of the following"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la amiodarona planeada es indicación.",
+  "No: hay otras indicaciones además de los síntomas.",
+  "No: la duración no define la medición.",
+  "No: no se sugiere de forma sistemática."
+ ]
+},
+{
+ "id": "mi-c1385",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: choque cardiogénico",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Paciente en <span class='hy'>choque cardiogénico</span> desarrolla fibrilación auricular de novo. Además de corregir los desencadenantes, ¿qué estrategia se sugiere favorecer?",
+ "options": [
+  "Control del ritmo",
+  "Control de la frecuencia con betabloqueador",
+  "Observar sin tratar la arritmia",
+  "Anticoagular y diferir toda intervención"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el choque cardiogénico se sugiere favorecer el control del ritmo sobre el control de la frecuencia.",
+ "pearl": "FA nueva con choque cardiogénico: recuperar el ritmo.",
+ "trap": "Dar betabloqueador a un paciente en bajo gasto.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 7",
+   "texto": "the panel suggests favoring a rhythm-control strategy over a rate-control strategy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: restaurar la contracción auricular mejora el gasto.",
+  "No: el betabloqueador deprime más la contractilidad.",
+  "No: la arritmia empeora la hemodinamia.",
+  "No: la anticoagulación no resuelve la inestabilidad."
+ ]
+},
+{
+ "id": "mi-c1386",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: cardioversión con edema sin ventilación",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "Paciente con fibrilación auricular de novo y <span class='hy'>edema pulmonar agudo, sin ventilación invasiva</span>. Se requiere restaurar pronto el ritmo sinusal. ¿Qué modalidad se sugiere?",
+ "options": [
+  "Cardioversión farmacológica",
+  "Cardioversión eléctrica inmediata",
+  "Estimulación auricular rápida",
+  "Ablación por catéter urgente"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con edema pulmonar que no requiere ventilación invasiva se sugiere cardioversión farmacológica; con choque cardiogénico o edema bajo ventilación invasiva, eléctrica.",
+ "pearl": "Edema sin tubo: fármaco. Con tubo: choque eléctrico.",
+ "trap": "Sedar para cardioversión eléctrica a un paciente sin vía aérea asegurada.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 10B",
+   "texto": "not requiring invasive mechanical ventilation, when urgent restoration of sinus rhythm is required, the panel suggests pharmacological rather than electrical cardioversion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita la sedación en un paciente frágil.",
+  "No: se sugiere cuando ya hay ventilación invasiva.",
+  "No: no es el método para esta arritmia.",
+  "No: no es una medida de urgencia en UCI."
+ ]
+},
+{
+ "id": "mi-c1387",
+ "tipo": "datos",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: antiarrítmico de primera línea",
+ "difficulty": "basica",
+ "src": "srlf_fa26",
+ "vignette": "En un paciente crítico médico con fibrilación auricular de novo se decide <span class='hy'>restaurar el ritmo con un fármaco</span>. ¿Cuál se sugiere como primera línea?",
+ "options": [
+  "Amiodarona",
+  "Propafenona",
+  "Digoxina",
+  "Sotalol"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere amiodarona antes que otros antiarrítmicos como primera línea para restaurar el ritmo sinusal.",
+ "pearl": "Ritmo en el crítico: amiodarona.",
+ "trap": "Usar antiarrítmicos clase I en un corazón posiblemente estructural.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 11B",
+   "texto": "the panel suggests using amiodarone rather than other antiarrhythmic drugs as the first-line pharmacological agent to restore sinus rhythm"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera línea sugerida.",
+  "No: es arriesgada si hay cardiopatía estructural.",
+  "No: no restaura el ritmo sinusal.",
+  "No: deprime la contractilidad y prolonga el QT."
+ ]
+},
+{
+ "id": "mi-c1388",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: control de frecuencia con función normal",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Hombre de 58 años en posoperatorio abdominal: pulso irregular a 140 lpm, presión normal y <span class='hy'>ecocardiograma con función biventricular conservada</span>. No se planea cardiovertir. ¿Con qué familia de medicamentos conviene frenar la respuesta ventricular?",
+ "options": [
+  "Betabloqueadores",
+  "Amiodarona intravenosa",
+  "Digoxina en bolos",
+  "Calcioantagonistas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sin choque cardiogénico ni disfunción ventricular se sugieren betabloqueadores antes que amiodarona, digoxina o calcioantagonistas.",
+ "pearl": "Función conservada: betabloqueador.",
+ "trap": "Usar amiodarona solo para frenar la frecuencia en un corazón sano.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 13",
+   "texto": "the panel suggests using beta-blockers rather than other classes of rate-control drugs, such as amiodarone, digoxin, or calcium channel blockers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la opción sugerida en este perfil.",
+  "No: se reserva para disfunción o choque.",
+  "No: actúa lento y es poco eficaz en el estrés adrenérgico.",
+  "No: no son la clase sugerida sobre los betabloqueadores."
+ ]
+},
+{
+ "id": "mi-c1389",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: control de frecuencia con disfunción",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Anciana que depende de noradrenalina por shock. Su arritmia crónica se acelera a 150 por minuto y la <span class='hy'>FEVI es del 25 %</span>. ¿Cuál es el medicamento preferido para bajar la frecuencia cardiaca?",
+ "options": [
+  "Amiodarona",
+  "Metoprolol",
+  "Diltiazem",
+  "Digoxina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con choque que requiere vasopresor o disfunción ventricular se sugiere amiodarona antes que betabloqueadores, digoxina o calcioantagonistas.",
+ "pearl": "Disfunción o vasopresor: amiodarona.",
+ "trap": "Dar betabloqueador o diltiazem en bajo gasto.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 14",
+   "texto": "the panel suggests using amiodarone rather than other classes of rate-control drugs, such as beta-blockers, digoxin, or calcium channel blockers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: frena sin deprimir tanto la contractilidad.",
+  "No: puede agravar la hipotensión.",
+  "No: es inotrópico negativo en disfunción.",
+  "No: no es la sugerida como primera opción."
+ ]
+},
+{
+ "id": "mi-c1390",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: anticoagulación sin cardioversión",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "Paciente séptico con fibrilación auricular de novo de <span class='hy'>60 horas</span>, sin plan de cardioversión, sin trombo ni otra indicación. Se discute anticoagularlo a dosis plena. ¿Qué se sugiere?",
+ "options": [
+  "No usar anticoagulación terapéutica de rutina",
+  "Iniciarla porque ya superó las 48 horas",
+  "Iniciarla a todos los pacientes con sepsis",
+  "Usar dos antiagregantes mientras siga en UCI"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la FA de novo de al menos 48 horas sin cardioversión se sugiere no usar de rutina anticoagulación terapéutica.",
+ "pearl": "En UCI, superar 48 horas no obliga a anticoagular.",
+ "trap": "Trasladar la regla de las 48 horas del consultorio al paciente crítico.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 15B",
+   "texto": "lasting at least 48 h who are not undergoing cardioversion, the panel suggests not routinely using therapeutic anticoagulation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo de sangrado pesa y se individualiza.",
+  "No: la duración sola no la indica.",
+  "No: la sepsis no es indicación por sí misma.",
+  "No: no sustituyen la anticoagulación y suman sangrado."
+ ]
+},
+{
+ "id": "mi-c1391",
+ "tipo": "datos",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: qué heparina usar",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "En un paciente crítico con fibrilación auricular de novo <span class='hy'>se decide anticoagular</span>. ¿Qué anticoagulante se sugiere durante la fase en UCI?",
+ "options": [
+  "Heparina no fraccionada",
+  "Heparina de bajo peso",
+  "Warfarina",
+  "Apixabán"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando se decide anticoagular en UCI se sugiere heparina no fraccionada antes que la de bajo peso molecular.",
+ "pearl": "Crítico con indicación: heparina no fraccionada.",
+ "trap": "Iniciar un oral de acción directa en un paciente inestable.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 17",
+   "texto": "the panel suggests using UFH rather than LMWH"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es titulable y reversible.",
+  "No: no es la sugerida en este contexto.",
+  "No: inicio lento e interacciones en UCI.",
+  "No: absorción y reversión poco predecibles aquí."
+ ]
+},
+{
+ "id": "mi-c1392",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: arritmia previa en fase aguda",
+ "difficulty": "avanzada",
+ "src": "srlf_fa26",
+ "vignette": "Paciente con <span class='hy'>fibrilación auricular crónica</span> anticoagulada ingresa a UCI por choque séptico. No tiene válvula mecánica, estenosis mitral, ictus múltiples ni trombo. ¿Qué se sugiere durante la fase aguda?",
+ "options": [
+  "No continuar la anticoagulación a dosis plena",
+  "Mantener el anticoagulante oral habitual",
+  "Cambiar a heparina terapéutica sin interrupción",
+  "Duplicar la profilaxis y añadir aspirina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Salvo en pacientes de muy alto riesgo trombótico, se sugiere no continuar la anticoagulación terapéutica en la fase aguda de la enfermedad crítica.",
+ "pearl": "Fase crítica y riesgo no extremo: suspender la dosis plena.",
+ "trap": "Mantener la anticoagulación crónica por inercia.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 19",
+   "texto": "the panel suggests not continuing therapeutic anticoagulation in ICU patients with pre-existing AF during the acute phase of critical illness"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo de sangrado supera el beneficio inmediato.",
+  "No: es impredecible y peligroso en el choque.",
+  "No: solo para muy alto riesgo trombótico.",
+  "No: suma sangrado sin beneficio demostrado."
+ ]
+},
+{
+ "id": "mi-c1393",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: contacto con murciélago",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Hombre que despierta en una finca y nota un <span class='hy'>murciélago en la habitación</span>; tiene en un dedo un punto apenas visible. No ha sido vacunado contra rabia. ¿Cuál es el manejo?",
+ "options": [
+  "Lavado, vacuna e inmunoglobulina antirrábica",
+  "Lavado y vacuna antirrábica sin inmunoglobulina",
+  "Lavado y observación clínica durante diez días",
+  "Lavado y antibiótico, sin profilaxis antirrábica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El contacto, la mordedura o el arañazo de murciélagos y otros animales silvestres es exposición grave, sin importar la extensión o profundidad.",
+ "pearl": "Murciélago es exposición grave aunque la herida casi no se vea.",
+ "trap": "Restar importancia a una lesión diminuta.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, animales silvestres",
+   "texto": "contacto con: Murciélagos, micos, zorros, u otros animales silvestres"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: corresponde a exposición grave.",
+  "No: la vacuna sola es el manejo de la exposición leve.",
+  "No: los animales silvestres no son observables.",
+  "No: deja sin protección frente a una infección letal."
+ ]
+},
+{
+ "id": "mi-c1394",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: lavado de la herida",
+ "difficulty": "basica",
+ "src": "msps_rabia22",
+ "vignette": "Niño mordido hace 20 minutos por un perro callejero. Antes de clasificar la exposición, se inicia el manejo local. ¿Cuánto debe durar como mínimo el <span class='hy'>lavado con agua y jabón</span>?",
+ "options": [
+  "1 a 2 minutos",
+  "3 a 5 minutos",
+  "10 a 15 minutos",
+  "30 a 45 minutos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El lavado inmediato y minucioso de toda herida debe ser de mínimo 10 a 15 minutos con abundante agua y jabón.",
+ "pearl": "Lavar mínimo 10 a 15 minutos: es quizá la medida más importante.",
+ "trap": "Limpieza rápida con gasa antes de vacunar.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, lavado",
+   "texto": "el lavado inmediato y minucioso de toda herida debe ser por mínimo 10 a 15 minutos"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para remover el virus.",
+  "No: sigue por debajo del mínimo.",
+  "Correcta: es el tiempo mínimo indicado.",
+  "No: excede el mínimo y retrasaría la vacunación."
+ ]
+},
+{
+ "id": "mi-c1395",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: sutura en exposición grave",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Mujer con mordedura profunda en el antebrazo por un perro desconocido; la herida requiere <span class='hy'>punto de aproximación</span>. ¿Cuál es la secuencia correcta?",
+ "options": [
+  "Infiltrar inmunoglobulina, esperar una hora y afrontar",
+  "Suturar en forma continua y después infiltrar",
+  "Afrontar primero y aplicar inmunoglobulina al día 7",
+  "No usar inmunoglobulina si la herida se sutura"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la exposición grave se aplica la inmunoglobulina y se espera una hora para que difunda antes de colocar el punto de aproximación.",
+ "pearl": "Primero inmunoglobulina, una hora, luego el punto.",
+ "trap": "Cerrar la herida antes de infiltrar.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, sutura",
+   "texto": "se debe aplicar inmunoglobulina y esperar una hora para permitir que esta se difunda, antes de colocar punto de aproximación."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: permite que el anticuerpo actúe en el tejido.",
+  "No: el cierre completo y previo atrapa el virus.",
+  "No: la inmunoglobulina no debe diferirse así.",
+  "No: la sutura no anula la indicación."
+ ]
+},
+{
+ "id": "mi-c1396",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: mordedura de rata",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Hombre mordido en la mano por una <span class='hy'>rata doméstica de alcantarilla</span> mientras limpiaba una bodega en la ciudad. ¿Qué profilaxis antirrábica requiere?",
+ "options": [
+  "Ninguna; lavado y valorar antibiótico y antitetánica",
+  "Vacuna antirrábica por tratarse de una mano",
+  "Vacuna más inmunoglobulina por ser no observable",
+  "Inmunoglobulina sola infiltrada en la herida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión por roedores sinantrópicos (ratas, ratones) y ardillas se clasifica como no exposición a rabia.",
+ "pearl": "Ratas, ratones y ardillas: no exposición.",
+ "trap": "Aplicar la regla de la zona muy inervada a un roedor urbano.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, no exposición",
+   "texto": "Lesión causada por roedores sinantrópicos (ratas, ratones) y ardillas."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay indicación de profilaxis antirrábica.",
+  "No: la localización no cambia la especie.",
+  "No: esa regla aplica a otros animales.",
+  "No: la inmunoglobulina nunca se indica aquí sola."
+ ]
+},
+{
+ "id": "mi-c1397",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: consulta tardía con animal sano",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Mujer consulta por una mordedura en la cara ocurrida hace <span class='hy'>12 días</span>. El gato del vecino, responsable de la lesión, está vivo y sin signos de enfermedad. ¿Qué se indica?",
+ "options": [
+  "No iniciar profilaxis antirrábica",
+  "Vacuna e inmunoglobulina por ser en la cara",
+  "Vacuna antirrábica sin inmunoglobulina",
+  "Observar al gato otros diez días y vacunar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la persona consulta diez o más días después de la agresión y el perro o gato está vivo y sano, se clasifica como no exposición.",
+ "pearl": "Diez días después y el animal sano: no hubo transmisión.",
+ "trap": "Aplicar profilaxis solo porque la herida fue en la cara.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, consulta tardía",
+   "texto": "en una persona que consulta diez o más días después de ocurrida la agresión o contacto y al momento de la consulta el perro o gato se encuentra vivo y sano."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el animal ya superó el periodo de observación.",
+  "No: la localización no pesa si el animal sigue sano.",
+  "No: tampoco se requiere vacuna.",
+  "No: el periodo de observación ya se cumplió."
+ ]
+},
+{
+ "id": "mi-c1398",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: paciente inmunocomprometido",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Paciente <span class='hy'>trasplantado de riñón, inmunosuprimido</span>, con un arañazo superficial en la pierna por un gato callejero. ¿Qué manejo corresponde?",
+ "options": [
+  "Vacuna e inmunoglobulina antirrábica",
+  "Vacuna antirrábica como exposición leve",
+  "Observación del área y antibiótico",
+  "Inmunoglobulina sin vacunar todavía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Todas las exposiciones del paciente inmunocomprometido se consideran graves: se aplica inmunoglobulina junto con la vacuna.",
+ "pearl": "Inmunosupresión convierte cualquier exposición en grave.",
+ "trap": "Clasificar solo por la herida superficial en la pierna.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, inmunocomprometidos",
+   "texto": "recuerde que todos se consideran como exposición grave"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se maneja como exposición grave.",
+  "No: sería así en una persona inmunocompetente.",
+  "No: el gato callejero no puede observarse.",
+  "No: la inmunidad pasiva no reemplaza la vacuna."
+ ]
+},
+{
+ "id": "mi-c1399",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: días del esquema",
+ "difficulty": "basica",
+ "src": "msps_rabia22",
+ "vignette": "Adulto sin vacunación previa con exposición leve. Se decide vacunar. Contando como <span class='hy'>día 0 el de la consulta</span>, ¿en qué días se aplican las dosis posexposición?",
+ "options": [
+  "Días 0, 3, 7 y 14",
+  "Días 0, 7 y 21",
+  "Días 0 y 3",
+  "Días 0, 3, 7, 14 y 28"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema posexposición es de cuatro dosis: días 0, 3, 7 y 14.",
+ "pearl": "Posexposición: 0, 3, 7, 14.",
+ "trap": "Usar el esquema antiguo de cinco dosis o el de reexposición.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, esquema",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el esquema vigente.",
+  "No: no corresponde a la profilaxis posexposición.",
+  "No: es el de quien ya estaba vacunado.",
+  "No: añade una dosis que no hace parte."
+ ]
+},
+{
+ "id": "mi-c1400",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: inmunoglobulina no disponible",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Exposición grave en un puesto rural sin <span class='hy'>inmunoglobulina</span>. Se aplica la primera dosis de vacuna. ¿Hasta cuándo puede administrarse todavía la inmunoglobulina?",
+ "options": [
+  "Hasta 7 días después",
+  "Solo dentro de 24 horas",
+  "Hasta 14 días después",
+  "Hasta 72 horas después"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no está disponible con la primera dosis de vacuna, debe administrarse no después de 7 días.",
+ "pearl": "La inmunoglobulina se puede completar hasta el día 7.",
+ "trap": "Darla por perdida si no se puso el primer día.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, plazo",
+   "texto": "Si no está disponible la inmunoglobulina antirrábica durante la primera dosis de vacuna, debe ser administrada no posterior a 7 días."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ese es el plazo máximo.",
+  "No: el margen es mayor.",
+  "No: ya se habría superado el plazo.",
+  "No: es más corto de lo permitido."
+ ]
+},
+{
+ "id": "mi-c1401",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: animal que muere en observación",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Un niño mordido en el muslo por un perro con dueño estaba sin profilaxis mientras se observaba al animal. Al <span class='hy'>cuarto día el perro muere</span>. ¿Qué se debe hacer?",
+ "options": [
+  "Iniciar vacuna e inmunoglobulina",
+  "Iniciar vacuna sin inmunoglobulina",
+  "Esperar el resultado del laboratorio",
+  "Completar los diez días de vigilancia"
+ ],
+ "correct": 0,
+ "whyCorrect": "El contacto con un perro o gato que durante los 10 días de observación presente signos de rabia, muera o se pierda se clasifica como exposición grave.",
+ "pearl": "Animal que muere, se pierde o enferma: reclasificar como grave.",
+ "trap": "Esperar confirmación antes de proteger al niño.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, reclasificación",
+   "texto": "durante el periodo de observación de 10 días presente signos de rabia, fallezca o se pierda."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: pasa a ser exposición grave.",
+  "No: la vacuna sola es insuficiente en este caso.",
+  "No: el retraso puede ser fatal.",
+  "No: la observación ya no es posible."
+ ]
+},
+{
+ "id": "mi-c1402",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: vacunación antes de la exposición",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Antes de iniciar su rotación en un albergue animal, una estudiante de veterinaria sana, que nunca ha sido mordida, solicita <span class='hy'>protegerse por anticipado</span>. ¿Cómo se la inmuniza por vía intramuscular?",
+ "options": [
+  "Dos dosis, los días 0 y 7",
+  "Cuatro dosis, días 0, 3, 7 y 14",
+  "Una sola dosis anual de refuerzo",
+  "Cinco dosis en el primer mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La vacunación preexposición en Colombia son dos dosis, los días 0 y 7.",
+ "pearl": "Preexposición: días 0 y 7.",
+ "trap": "Aplicar el esquema posexposición a quien no se ha expuesto.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, preexposición",
+   "texto": "Aplicar dos (2) dosis de vacuna los días 0, y 7"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el esquema preexposición.",
+  "No: es el esquema posterior a una exposición.",
+  "No: no es la forma de inmunizar de base.",
+  "No: excede lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1403",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: hipnótico para el insomnio",
+ "difficulty": "basica",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 79 años con insomnio de conciliación pide <span class='hy'>zolpidem</span>, que usa una vecina. No tiene otra enfermedad relevante. ¿Qué se debe hacer?",
+ "options": [
+  "No formularlo y manejar el sueño sin ese fármaco",
+  "Formularlo a la menor dosis por tiempo indefinido",
+  "Cambiar por una benzodiacepina de acción corta",
+  "Ofrecer difenhidramina antes de acostarse"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los hipnóticos tipo Z se deben evitar en el adulto mayor: causan delirium, caídas y fracturas, con mejoría mínima del sueño.",
+ "pearl": "Fármacos Z en el anciano: mismo daño que las benzodiacepinas, poco beneficio.",
+ "trap": "Creer que son más seguros que las benzodiacepinas.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, hipnóticos Z",
+   "texto": "have adverse events similar to those of benzodiazepines in older adults"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un medicamento potencialmente inapropiado.",
+  "No: la dosis baja no elimina el riesgo de caídas.",
+  "No: las benzodiacepinas también se deben evitar.",
+  "No: es muy anticolinérgica y confunde."
+ ]
+},
+{
+ "id": "mi-c1404",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: insulina según glucometría",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 82 años diabético en un hogar geriátrico recibe <span class='hy'>solo insulina rápida según la glucometría</span>, sin basal. Alterna hipoglucemias e hiperglucemias. ¿Cuál es el ajuste adecuado?",
+ "options": [
+  "Dejar ese esquema y usar uno que incluya insulina basal",
+  "Mantenerlo y aumentar las unidades de cada escalón",
+  "Medir la glucosa con más frecuencia y seguir igual",
+  "Sustituirlo por glibenclamida en dosis bajas diarias"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema solo con insulina de acción corta según la glucosa aumenta la hipoglucemia sin mejorar la hiperglucemia; no aplica a regímenes con basal.",
+ "pearl": "Escala móvil sola: evitarla en cualquier escenario.",
+ "trap": "Corregir la escala en vez de cambiar la estrategia.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, escala móvil",
+   "texto": "Avoid insulin regimens that include only short- or rapid-acting insulin dosed according to current blood glucose levels without concurrent use of basal or long-acting insulin."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: añade cobertura basal.",
+  "No: aumenta el riesgo de hipoglucemia.",
+  "No: medir más no corrige el esquema.",
+  "No: las sulfonilureas de acción larga son riesgosas."
+ ]
+},
+{
+ "id": "mi-c1405",
+ "tipo": "datos",
+ "topic": "Geriatría · Polifarmacia: sulfonilurea cuando no hay alternativa",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Anciano de 77 años sin acceso a otros antidiabéticos: se decide que <span class='hy'>necesita una sulfonilurea</span>. ¿Cuál conviene elegir por menor riesgo de hipoglucemia prolongada?",
+ "options": [
+  "Glipizida",
+  "Glibenclamida",
+  "Glimepirida",
+  "Clorpropamida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se usa una sulfonilurea, se prefieren las de acción corta, como glipizida, sobre las de acción larga.",
+ "pearl": "Si no hay remedio: sulfonilurea corta.",
+ "trap": "Elegir glibenclamida por ser la más disponible.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, sulfonilureas",
+   "texto": "If a sulfonylurea is used, choose short-acting agents (e.g., glipizide) over long- acting agents (e.g., glyburide, glimepiride)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es de acción corta.",
+  "No: es de acción larga.",
+  "No: es de acción larga.",
+  "No: es de acción muy prolongada."
+ ]
+},
+{
+ "id": "mi-c1406",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: aspirina en prevención primaria",
+ "difficulty": "basica",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 74 años <span class='hy'>sin enfermedad cardiovascular</span> pregunta si debe empezar aspirina diaria para no sufrir un infarto. ¿Qué se le recomienda?",
+ "options": [
+  "No iniciarla como prevención primaria",
+  "Iniciarla en dosis baja por la edad",
+  "Iniciarla junto con un inhibidor de bomba",
+  "Iniciar clopidogrel en su lugar"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el adulto mayor el riesgo de sangrado mayor aumenta mucho y no hay beneficio neto al iniciar aspirina en prevención primaria.",
+ "pearl": "Prevención primaria en mayores: no iniciar aspirina.",
+ "trap": "Confundir prevención primaria con secundaria.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, aspirina",
+   "texto": "Avoid initiating aspirin for primary prevention of cardiovascular disease."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el daño supera al beneficio.",
+  "No: la edad aumenta el sangrado.",
+  "No: el protector no convierte la indicación en válida.",
+  "No: tampoco está indicado sin enfermedad."
+ ]
+},
+{
+ "id": "mi-c1407",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: inhibidor de bomba prolongado",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 76 años toma <span class='hy'>omeprazol desde hace dos años</span> tras un episodio de acidez. No usa antiinflamatorios ni corticoides, y no tiene esofagitis erosiva ni Barrett. ¿Qué procede?",
+ "options": [
+  "Intentar retirarlo de forma planificada",
+  "Mantenerlo como protección por la edad",
+  "Duplicar la dosis para evitar recaídas",
+  "Añadir calcio y continuarlo sin revisión"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso programado por más de 8 semanas se debe evitar salvo alto riesgo o indicación de mantenimiento; se asocia a C. difficile, neumonía y fracturas.",
+ "pearl": "Más de 8 semanas sin indicación: desprescribir.",
+ "trap": "Dejarlo como protector gástrico indefinido.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, inhibidores de bomba",
+   "texto": "Avoid scheduled use for >8 weeks unless for high-risk patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no tiene una indicación de mantenimiento.",
+  "No: la edad sola no la justifica.",
+  "No: aumenta la exposición sin motivo.",
+  "No: no elimina los demás riesgos."
+ ]
+},
+{
+ "id": "mi-c1408",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: agitación en la demencia",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 84 años con demencia presenta <span class='hy'>deambulación y gritos ocasionales</span>, sin riesgo para sí mismo ni para otros. La familia pide quetiapina. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Intervenciones no farmacológicas y buscar desencadenantes",
+  "Quetiapina nocturna y control en tres meses",
+  "Risperidona en dosis baja de forma programada",
+  "Lorazepam a necesidad cuando grite"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antipsicóticos se reservan para cuando las medidas no farmacológicas fracasan o hay amenaza de daño grave; en demencia aumentan ictus y mortalidad.",
+ "pearl": "Demencia: antipsicótico como último recurso y con intentos de retiro.",
+ "trap": "Medicar la conducta sin buscar su causa.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, antipsicóticos",
+   "texto": "Avoid antipsychotics for behavioral problems of dementia or delirium unless documented nonpharmacologic options"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el primer paso.",
+  "No: no hay amenaza ni fracaso previo.",
+  "No: aumenta ictus y mortalidad.",
+  "No: las benzodiacepinas empeoran cognición y caídas."
+ ]
+},
+{
+ "id": "mi-c1409",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: caídas y fármacos del sistema nervioso",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 80 años con <span class='hy'>dos caídas recientes</span> toma sertralina, clonazepam y pregabalina; la examinan y no hay causa neurológica nueva. ¿Cuál es la mejor intervención?",
+ "options": [
+  "Reducir el número de estos medicamentos de forma gradual",
+  "Mantenerlos y ordenar solo fisioterapia de equilibrio",
+  "Cambiar el clonazepam por zolpidem en la noche",
+  "Añadir vitamina D y repetir la valoración en un año"
+ ],
+ "correct": 0,
+ "whyCorrect": "El uso simultáneo de tres o más fármacos activos en el sistema nervioso central aumenta caídas y fracturas: se debe minimizar su número.",
+ "pearl": "Tres o más psicoactivos y caídas: desprescribir.",
+ "trap": "Tratar la caída sin revisar la fórmula.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, tres o más fármacos del SNC",
+   "texto": "Avoid concurrent use of ≥3 CNS-active drugs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ataca el factor modificable principal.",
+  "No: ayuda, pero deja el riesgo farmacológico.",
+  "No: sigue habiendo tres fármacos activos.",
+  "No: no corrige la causa y difiere el control."
+ ]
+},
+{
+ "id": "mi-c1410",
+ "tipo": "datos",
+ "topic": "Geriatría · Polifarmacia: duración de la metoclopramida",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Paciente de 75 años con <span class='hy'>gastroparesia</span> requiere metoclopramida. Salvo casos excepcionales, ¿cuál es la duración máxima recomendada?",
+ "options": [
+  "4 semanas",
+  "8 semanas",
+  "12 semanas",
+  "24 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se evita la metoclopramida por efectos extrapiramidales; la excepción es la gastroparesia con duración no mayor de 12 semanas.",
+ "pearl": "Metoclopramida en el anciano: solo gastroparesia y hasta 12 semanas.",
+ "trap": "Renovarla indefinidamente.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, metoclopramida",
+   "texto": "Avoid, unless for gastroparesis with a duration of use not to exceed 12 weeks except in rare cases."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el límite señalado es mayor.",
+  "No: ese umbral corresponde a otra clase de fármacos.",
+  "Correcta: es el máximo señalado.",
+  "No: duplica el límite."
+ ]
+},
+{
+ "id": "mi-c1411",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: nicturia",
+ "difficulty": "residencia",
+ "src": "ags_beers23",
+ "vignette": "Hombre de 81 años con <span class='hy'>nicturia</span> que le interrumpe el sueño; se descartó infección. Pide un medicamento que vio anunciado: desmopresina. ¿Qué se responde?",
+ "options": [
+  "No usarla por el riesgo de hiponatremia",
+  "Iniciarla y controlar el peso cada semana",
+  "Usarla solo las noches con más síntomas",
+  "Combinarla con un diurético al acostarse"
+ ],
+ "correct": 0,
+ "whyCorrect": "La desmopresina se debe evitar para nicturia o poliuria nocturna por alto riesgo de hiponatremia; hay alternativas más seguras, incluidas no farmacológicas.",
+ "pearl": "Nicturia en el anciano: sin desmopresina.",
+ "trap": "Tratar el síntoma sin pensar en el sodio.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, desmopresina",
+   "texto": "Avoid for treatment of nocturia or nocturnal polyuria."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo no se justifica.",
+  "No: el control de peso no previene la hiponatremia.",
+  "No: el uso intermitente conserva el riesgo.",
+  "No: empeora la diuresis nocturna y el sodio."
+ ]
+},
+{
+ "id": "mi-c1412",
+ "tipo": "conducta",
+ "topic": "Geriatría · Polifarmacia: anticoagulante de inicio",
+ "difficulty": "dificil",
+ "src": "ags_beers23",
+ "vignette": "Mujer de 78 años con fibrilación auricular no valvular recién diagnosticada, <span class='hy'>sin contraindicaciones ni barreras de acceso</span>, va a iniciar anticoagulación. ¿Cuál es la mejor elección?",
+ "options": [
+  "Apixabán",
+  "Warfarina",
+  "Rivaroxabán",
+  "Aspirina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se evita iniciar warfarina si es posible un anticoagulante directo, y rivaroxabán tiene más sangrado que otros directos, en particular apixabán.",
+ "pearl": "Anciano que inicia anticoagulación: directo, y de preferencia apixabán.",
+ "trap": "Escoger rivaroxabán solo por la toma única.",
+ "cita": [
+  {
+   "donde": "Criterios Beers de la AGS, warfarina",
+   "texto": "Avoid starting warfarin as initial therapy"
+  },
+  {
+   "donde": "Criterios Beers de la AGS, rivaroxabán",
+   "texto": "Avoid for long-term treatment of atrial fibrillation or VTE in favor of safer anticoagulant alternatives."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la alternativa más segura.",
+  "No: mayor sangrado intracraneal.",
+  "No: más sangrado que otros directos.",
+  "No: no sustituye la anticoagulación."
+ ]
 }
 ],
   "fichas": [
