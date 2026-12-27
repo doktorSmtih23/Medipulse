@@ -8833,6 +8833,270 @@ MP_CONTENIDO.agregar({
   "No: es relativa.",
   "No: es relativa."
  ]
+},
+{
+ "id": "cir-c285",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: qué producto es",
+ "difficulty": "basica",
+ "src": "jamasurg_wb26",
+ "vignette": "En la sala de reanimación de un trauma se pide el producto <span class='hy'>almacenado en frío, de liberación urgente sin pruebas cruzadas</span>. ¿A qué corresponde?",
+ "options": [
+  "Sangre total O con títulos bajos de anticuerpos",
+  "Sangre total fresca de banco ambulante",
+  "Glóbulos rojos O negativos leucorreducidos",
+  "Plasma AB fresco congelado descongelado"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sangre total del grupo O con títulos bajos es el producto frío, sin cruzar, de uso civil; la fresca se usa sobre todo en entornos militares.",
+ "pearl": "Aporta glóbulos rojos, plasma y plaquetas en una sola unidad.",
+ "trap": "Confundirla con la sangre total fresca.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Definiciones",
+   "texto": "Low-titer group O whole blood (LTOWB) refers to the cold-stored,"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Definiciones",
+   "texto": "uncrossmatched emergency-release product used in civilian"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la definición.",
+  "No: se transfunde casi sin almacenamiento.",
+  "No: es un solo componente.",
+  "No: no contiene glóbulos ni plaquetas."
+ ]
+},
+{
+ "id": "cir-c286",
+ "tipo": "conducta",
+ "topic": "Trauma · Transfusión de sangre total: qué hacer después de las primeras unidades",
+ "difficulty": "residencia",
+ "src": "jamasurg_wb26",
+ "vignette": "Paciente en choque hemorrágico recibió unidades iniciales de sangre total. Ya hay resultados de <span class='hy'>pruebas viscoelásticas</span>. ¿Cómo continúa la reanimación?",
+ "options": [
+  "Más sangre total sin medir la coagulación",
+  "Componentes guiados por metas",
+  "Cristaloides hasta normalizar la presión",
+  "Solo glóbulos rojos hasta controlar el sangrado"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sangre total funciona como puente hemostático inicial antes de pasar a componentes guiados por protocolo de transfusión masiva, viscoelasticidad o laboratorio.",
+ "pearl": "La corrección de déficits específicos se individualiza.",
+ "trap": "Usarla como único producto indefinidamente.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Práctica actual",
+   "texto": "before transitioning to goal-"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Práctica actual",
+   "texto": "directedcomponenttherapyguidedbyactivationofamassivetrans-"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ignora los déficits medidos.",
+  "Correcta: es la estrategia descrita.",
+  "No: diluye los factores de coagulación.",
+  "No: genera coagulopatía."
+ ]
+},
+{
+ "id": "cir-c287",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: quién se beneficia más",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "¿En qué pacientes de trauma se <span class='hy'>concentra</span> la ventaja de supervivencia de la sangre total frente a componentes?",
+ "options": [
+  "Los de trauma craneal aislado sin sangrado",
+  "Los estables con transfusión programada",
+  "Los que llegan con hipotensión",
+  "Todos los transfundidos por igual"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ventaja se concentró en pacientes hipotensos y creció con la gravedad del choque.",
+ "pearl": "Aplicarla indiscriminadamente puede diluir el beneficio.",
+ "trap": "Suponer un efecto uniforme.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Selección",
+   "texto": "was concentrated among patients with hypotension"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un área aún por aclarar.",
+  "No: no hay choque que revertir.",
+  "Correcta: es el subgrupo con beneficio.",
+  "No: el efecto depende del estado fisiológico."
+ ]
+},
+{
+ "id": "cir-c288",
+ "tipo": "conducta",
+ "topic": "Trauma · Transfusión de sangre total: mujer en edad fértil Rh negativa",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Mujer de 24 años, <span class='hy'>Rh negativa</span>, en choque hemorrágico; solo hay sangre total Rh positiva. ¿Cuál es el criterio más defendible?",
+ "options": [
+  "Transfundir solo plasma y diferir los glóbulos",
+  "Negar la transfusión hasta tener Rh negativo",
+  "Reanimar solo con cristaloides mientras tanto",
+  "Transfundir sopesando el riesgo inmediato de muerte"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evidencia no establece daño ni seguridad claros; se sopesa la limitada información de seguridad contra el riesgo inmediato de morir por hemorragia.",
+ "pearl": "El riesgo fetal futuro estimado es muy bajo.",
+ "trap": "Retrasar la sangre por el riesgo de aloinmunización.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "decisions must therefore balance"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corrige la pérdida de oxígeno.",
+  "No: el retraso mata más.",
+  "No: agrava la coagulopatía.",
+  "Correcta: el riesgo vital pesa más."
+ ]
+},
+{
+ "id": "cir-c289",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: riesgo futuro de Rh",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Tras una transfusión urgente Rh positiva en una mujer Rh negativa, la <span class='hy'>muerte fetal futura</span> atribuible a aloinmunización se estima:",
+ "options": [
+  "Menor de 0,3 %",
+  "Alrededor de 5 %",
+  "Alrededor de 15 %",
+  "Mayor de 30 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se estima excepcionalmente baja, menor de 0,3 %, frente a la mortalidad mucho mayor de retrasar la transfusión.",
+ "pearl": "Deben ocurrir varios eventos en secuencia para que haya enfermedad hemolítica.",
+ "trap": "Sobrestimar el riesgo y negar la sangre.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Riesgo Rh",
+   "texto": "is exceedingly low (<0.3%)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la estimación.",
+  "No: es muy superior.",
+  "No: es muy superior.",
+  "No: es muy superior."
+ ]
+},
+{
+ "id": "cir-c290",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: ensayo prehospitalario aleatorizado",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Un ensayo aleatorizado en ambulancias aéreas comparó hasta dos unidades de sangre total frente a glóbulos rojos más plasma. ¿Cuál fue el <span class='hy'>desenlace principal</span>?",
+ "options": [
+  "Menor mortalidad a 24 horas con sangre total",
+  "Sin diferencia en muerte o transfusión masiva a 24 h",
+  "Mayor hemólisis y suspensión temprana del ensayo",
+  "Menor mortalidad a 90 días con componentes"
+ ],
+ "correct": 1,
+ "whyCorrect": "El desenlace compuesto de muerte o transfusión masiva a 24 horas no difirió; no hubo problemas de seguridad.",
+ "pearl": "El traslado largo y el perfil del sistema limitan la extrapolación.",
+ "trap": "Concluir que la sangre total es superior en todo contexto.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Ensayo SWiFT",
+   "texto": "The primary composite out-"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Ensayo SWiFT",
+   "texto": "between groups (48.7% vs 47.7%; RR, 1.02; 95% CI, 0.80-1.31)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se demostró.",
+  "Correcta: resultado neutro.",
+  "No: no hubo señal de daño.",
+  "No: no hubo diferencia demostrada."
+ ]
+},
+{
+ "id": "cir-c291",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: hemólisis por anticuerpos del donante",
+ "difficulty": "residencia",
+ "src": "jamasurg_wb26",
+ "vignette": "Preocupa que la sangre total O sin cruzar cause <span class='hy'>hemólisis</span> por anti-A y anti-B. ¿Qué muestra la experiencia civil?",
+ "options": [
+  "Obliga a tipificar antes de transfundir",
+  "Es varias veces más frecuente que con componentes",
+  "No hay exceso claro frente a componentes",
+  "Aparece en la mayoría de receptores A y B"
+ ],
+ "correct": 2,
+ "whyCorrect": "La experiencia civil no ha mostrado un exceso claro de hemólisis ni de reacciones agudas frente a componentes.",
+ "pearl": "Por eso se usan unidades con títulos bajos.",
+ "trap": "Rechazarla por un riesgo teórico no confirmado.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "With respect to hemolysis, contemporary"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "civilian LTOWB experience has not demonstrated a clear excess in"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa precisamente sin cruzar.",
+  "No: no se ha visto ese exceso.",
+  "Correcta: es lo observado.",
+  "No: no hay tal frecuencia."
+ ]
+},
+{
+ "id": "cir-c292",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: limitación del almacenamiento en frío",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "¿Qué elemento de la sangre total se <span class='hy'>deteriora</span> de forma medible a los 7 días de almacenamiento en frío?",
+ "options": [
+  "El contenido de glóbulos rojos",
+  "El inicio de la formación del coágulo",
+  "La generación de trombina",
+  "El número y la función plaquetaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "El recuento y la función de las plaquetas disminuyen, con deterioro medible a los 7 y 14 días; el inicio del coágulo se mantiene relativamente estable.",
+ "pearl": "No invalida su utilidad, pero es un área incierta.",
+ "trap": "Creer que todo el potencial hemostático se pierde.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Almacenamiento",
+   "texto": "Platelet count and function decline during cold storage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el cambio descrito.",
+  "No: se mantiene relativamente estable.",
+  "No: puede conservarse.",
+  "Correcta: es lo que cae."
+ ]
 }
 ],
   "fichas": [
