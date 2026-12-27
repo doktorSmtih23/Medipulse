@@ -39621,6 +39621,487 @@ MP_CONTENIDO.agregar({
   "No: concentraría los efectos.",
   "No: es el error cometido."
  ]
+},
+{
+ "id": "mi-c1224",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis adenoviral: manejo inicial",
+ "difficulty": "basica",
+ "src": "aao_conj23",
+ "vignette": "Hombre de 30 años con ojo rojo, secreción acuosa y <span class='hy'>adenopatía preauricular</span> tras un cuadro de vía aérea superior; ayer comenzó en el otro ojo. No hay dolor intenso ni baja visual. ¿Qué conducta es la adecuada?",
+ "options": [
+  "Lágrimas artificiales, compresas frías e higiene estricta",
+  "Antibiótico tópico de amplio espectro por una semana completa",
+  "Aciclovir oral y oclusión de ambos ojos hasta control",
+  "Corticoide con antibiótico tópico desde el primer día"
+ ],
+ "correct": 0,
+ "whyCorrect": "La conjuntivitis adenoviral es autolimitada: se manejan los síntomas y se evita el contagio. Los antibióticos deben evitarse.",
+ "pearl": "El adenovirus puede sobrevivir semanas en superficies: la desinfección importa.",
+ "trap": "Formular antibiótico a todo ojo rojo con secreción.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "The use of antibiotics in the management of this viral infection should be avoided because of potential adverse treatment effects."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "artificial tears, topical antihistamines, topical steroids, oral analgesics, or cold compresses may be used to mitigate symptoms"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: tratamiento de soporte y control del contagio.",
+  "No: es viral; el antibiótico no aporta y puede dañar.",
+  "No: no es un cuadro herpético y la oclusión no sirve.",
+  "No: el corticoide se reserva para casos graves y con seguimiento."
+ ]
+},
+{
+ "id": "mi-c1225",
+ "tipo": "datos",
+ "topic": "Infectología · Conjuntivitis adenoviral: tiempo de aislamiento",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Una auxiliar de enfermería tiene queratoconjuntivitis adenoviral. ¿Cuánto tiempo, contado desde el inicio en el último ojo afectado, debe <span class='hy'>minimizar el contacto</span> con otras personas?",
+ "options": [
+  "2 a 3 días",
+  "5 a 7 días",
+  "10 a 14 días",
+  "21 a 28 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "La guía recomienda reducir al mínimo el contacto durante 10 a 14 días desde el inicio de los síntomas en el último ojo afectado.",
+ "pearl": "El lavado de manos debe hacerse con agua y jabón, no solo con alcohol gel.",
+ "trap": "Dar incapacidad corta y reintegrar al contacto con pacientes mientras aún contagia.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "encouraged to make every attempt to minimize contact with other people for 10 to 14 days from the onset of symptoms in the last eye affected."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el virus sigue transmitiéndose mucho más tiempo.",
+  "No: algunos usan 7 días, pero la recomendación de contacto es mayor.",
+  "Correcta: es el intervalo recomendado.",
+  "No: excede lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1226",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Conjuntivitis adenoviral: infiltrados subepiteliales",
+ "difficulty": "dificil",
+ "src": "aao_conj23",
+ "vignette": "Mujer que tuvo una conjuntivitis adenoviral hace <span class='hy'>dos semanas</span>. La secreción mejoró, pero ahora ve borroso y tiene fotofobia. ¿Cuál es la explicación más probable?",
+ "options": [
+  "Glaucoma agudo de ángulo cerrado por la infección previa",
+  "Infiltrados subepiteliales corneales de origen adenoviral",
+  "Sobreinfección bacteriana tardía con úlcera corneal central",
+  "Catarata secundaria a la inflamación de la conjuntiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los infiltrados subepiteliales aparecen una o más semanas después del inicio. Si afectan la visión, puede usarse corticoide tópico en la mínima dosis eficaz.",
+ "pearl": "En casos leves basta observar.",
+ "trap": "Pensar en resistencia al tratamiento y añadir antibiótico.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis, seguimiento",
+   "texto": "patients should be evaluated for the presence of corneal subepithelial infiltrates, which typically occur 1 or more weeks after the onset of conjunctivitis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no da este curso ni se relaciona con el adenovirus.",
+  "Correcta: es la complicación tardía típica.",
+  "No: cursaría con dolor, secreción y defecto epitelial.",
+  "No: una catarata no aparece en dos semanas por esto."
+ ]
+},
+{
+ "id": "mi-c1227",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis herpética: corticoides",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Hombre con ojo rojo unilateral, <span class='hy'>vesículas en el párpado</span> y antecedente de herpes ocular. ¿Qué fármaco tópico debe evitarse?",
+ "options": [
+  "Ganciclovir en gel oftálmico",
+  "Lubricante sin conservantes",
+  "Trifluridina en solución",
+  "Corticoide oftálmico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los corticoides tópicos potencian la infección epitelial por herpes simple. El antiviral tópico (ganciclovir o trifluridina) sí está indicado.",
+ "pearl": "La trifluridina causa toxicidad epitelial si se usa más de dos semanas.",
+ "trap": "Tratar el ojo rojo con una gota combinada que contiene corticoide.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Herpes Simplex Virus Conjunctivitis",
+   "texto": "Topical corticosteroids potentiate HSV epithelial infections and should be avoided."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un antiviral indicado.",
+  "No: es seguro como medida de soporte.",
+  "No: es un antiviral indicado por tiempo limitado.",
+  "Correcta: empeora la infección herpética."
+ ]
+},
+{
+ "id": "mi-c1228",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis bacteriana leve: elección del antibiótico",
+ "difficulty": "basica",
+ "src": "aao_conj23",
+ "vignette": "Adulto inmunocompetente con conjuntivitis bacteriana <span class='hy'>leve</span> que desea tratamiento. ¿Qué criterio es correcto para elegirlo?",
+ "options": [
+  "Fluoroquinolona de cuarta generación durante tres semanas",
+  "Antibiótico oral, porque el tópico no alcanza bien la conjuntiva",
+  "Tópico de amplio espectro por 5 a 7 días, según costo y acceso",
+  "Vancomicina en gotas preparadas hasta tener el cultivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ningún antibiótico tópico ha demostrado ser superior: un curso de 5 a 7 días de amplio espectro suele bastar y puede elegirse el más conveniente o barato.",
+ "pearl": "La forma leve suele resolver sola; el antibiótico acorta el cuadro.",
+ "trap": "Escalar a antibióticos de reserva en una infección autolimitada.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Mild Bacterial Conjunctivitis",
+   "texto": "Because a 5- to 7-day course of a broad-spectrum topical antibiotic is usually effective, the most convenient or least expensive option can be selected"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ni la clase ni la duración se justifican.",
+  "No: el manejo de la forma leve es tópico.",
+  "Correcta: no hay un agente superior.",
+  "No: se reserva para sospecha de resistencia en cuadros graves."
+ ]
+},
+{
+ "id": "mi-c1229",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis gonocócica en el adulto: tratamiento",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Hombre de 24 años con ojo rojo de inicio hiperagudo, edema palpebral y <span class='hy'>secreción purulenta abundante</span>. El Gram muestra diplococos intracelulares gramnegativos. Además del lavado ocular, ¿qué indica?",
+ "options": [
+  "Ceftriaxona 1 g intramuscular en dosis única",
+  "Eritromicina en ungüento cuatro veces al día",
+  "Ciprofloxacino en gotas cada hora por siete días",
+  "Penicilina benzatínica 2,4 millones intramuscular"
+ ],
+ "correct": 0,
+ "whyCorrect": "La conjuntivitis gonocócica exige tratamiento sistémico: en adultos, ceftriaxona 1 g IM en dosis única.",
+ "pearl": "La tabla de la guía oftalmológica anota 500 mg; para la conjuntivitis, la CDC indica 1 g.",
+ "trap": "Tratar solo con gotas un cuadro que amenaza la visión.",
+ "cita": [
+  {
+   "donde": "CDC, Sexually Transmitted Infections Treatment Guidelines 2021, Gonococcal Conjunctivitis",
+   "texto": "Gonococcal Conjunctivitis Among Adolescents and Adults Ceftriaxone 1 gm IM in a single dose"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Highlighted findings",
+   "texto": "Gonococcal conjunctivitis is a hyperacute, vision-threatening infectious condition that requires immediate systemic therapy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: dosis recomendada para la conjuntiva.",
+  "No: el tratamiento tópico solo es insuficiente.",
+  "No: requiere tratamiento sistémico y hay resistencia a quinolonas.",
+  "No: no cubre de forma fiable al gonococo."
+ ]
+},
+{
+ "id": "mi-c1230",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis gonocócica: seguimiento",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Paciente con conjuntivitis gonocócica que ya recibió tratamiento sistémico. ¿Con qué frecuencia debe <span class='hy'>controlarse</span>?",
+ "options": [
+  "Una vez, al terminar el primer mes",
+  "A las dos semanas, si persisten síntomas",
+  "Cada tres a cuatro días durante un mes",
+  "Diariamente hasta que resuelva"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por el riesgo de compromiso corneal y pérdida visual, se evalúa a diario hasta la resolución.",
+ "pearl": "Hay que informar y tratar a los contactos sexuales.",
+ "trap": "Aplicar el control a 3 o 4 días que corresponde a otras conjuntivitis bacterianas.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Gonococcal Conjunctivitis",
+   "texto": "Patients with gonococcal conjunctivitis should be seen daily until resolution of the conjunctivitis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sería demasiado tarde para detectar perforación.",
+  "No: la córnea puede dañarse en pocos días.",
+  "No: es el control de otras bacterianas sin mejoría.",
+  "Correcta: vigilancia diaria."
+ ]
+},
+{
+ "id": "mi-c1231",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis por clamidia en el adulto",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Mujer sexualmente activa con conjuntivitis <span class='hy'>folicular persistente por semanas</span> y prueba positiva para Chlamydia trachomatis. ¿Cuál es el manejo?",
+ "options": [
+  "Gotas de antibiótico, sin estudiar parejas, y control al mes",
+  "Corticoide tópico con descenso gradual",
+  "Antibiótico sistémico y tratar a sus parejas",
+  "Ungüento de eritromicina y aislamiento"
+ ],
+ "correct": 2,
+ "whyCorrect": "La clamidia ocular del adulto responde a tratamiento sistémico, y las parejas sexuales deben tratarse al mismo tiempo.",
+ "pearl": "Una opción es azitromicina 1 g oral en dosis única.",
+ "trap": "Tratar el ojo como una infección local.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
+   "texto": "Adult conjunctivitis usually responds to systemic therapy, and sexual contacts should be treated at the same time."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tópico no erradica la infección genital asociada.",
+  "No: no elimina la bacteria.",
+  "Correcta: trata el ojo, el foco genital y la reinfección.",
+  "No: sin tratamiento sistémico ni de parejas, recurre."
+ ]
+},
+{
+ "id": "mi-c1232",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Ojo rojo en usuario de lentes de contacto",
+ "difficulty": "dificil",
+ "src": "aao_conj23",
+ "vignette": "Usuaria de lentes de contacto con ojo rojo y compromiso corneal, con <span class='hy'>dolor moderado a intenso</span>. ¿Qué diagnóstico es obligatorio considerar?",
+ "options": [
+  "Conjuntivitis alérgica estacional",
+  "Queratitis por Acanthamoeba",
+  "Conjuntivitis papilar gigante",
+  "Síndrome de párpado laxo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la queratoconjuntivitis asociada a lentes de contacto, el dolor moderado o intenso obliga a considerar queratitis amebiana.",
+ "pearl": "Se suspenden los lentes hasta que la córnea se normalice.",
+ "trap": "Atribuir el dolor a irritación por el lente y dar corticoide.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Contact Lens-Related Keratoconjunctivitis",
+   "texto": "If moderate or severe pain is present, amoebic keratitis should be considered."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cursa con prurito, no con dolor intenso.",
+  "Correcta: es la causa grave que no debe pasarse por alto.",
+  "No: produce prurito, secreción mucosa e intolerancia al lente.",
+  "No: da irritación matinal sin queratitis dolorosa."
+ ]
+},
+{
+ "id": "mi-c1233",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Queratoconjuntivitis límbica superior y tiroides",
+ "difficulty": "dificil",
+ "src": "aao_conj23",
+ "vignette": "Mujer con irritación bilateral e <span class='hy'>inyección de la conjuntiva bulbar superior</span> con queratopatía punteada en la córnea superior. ¿Qué estudio sistémico está indicado?",
+ "options": [
+  "Anticuerpos antinucleares y anti-Ro",
+  "Niveles séricos de IgE total y específica",
+  "Hemoglobina glucosilada en ayunas",
+  "Anticuerpos tiroideos y función tiroidea"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cuadro es una queratoconjuntivitis límbica superior, asociada con frecuencia a enfermedad tiroidea, que debe investigarse.",
+ "pearl": "Tratar la tiroides no modifica el cuadro ocular.",
+ "trap": "Manejarlo como una conjuntivitis alérgica.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
+   "texto": "An underlying thyroid disorder should be investigated by means of thyroid antibody tests."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el estudio de ojo seco autoinmune.",
+  "No: es el estudio de alergia, que no da este patrón superior.",
+  "No: no se relaciona con este cuadro.",
+  "Correcta: la asociación es con enfermedad tiroidea."
+ ]
+},
+{
+ "id": "mi-c1234",
+ "tipo": "conducta",
+ "topic": "Alergología · Conjuntivitis alérgica estacional: vasoconstrictores",
+ "difficulty": "basica",
+ "src": "aao_conj23",
+ "vignette": "Hombre con conjuntivitis alérgica que usa a diario hace meses una <span class='hy'>gota vasoconstrictora</span> de venta libre; al suspenderla el ojo enrojece más. ¿Qué le indica?",
+ "options": [
+  "Aumentar la frecuencia de la gota que viene usando",
+  "Mantenerla y sumar un antibiótico tópico de amplio espectro",
+  "Retirarla y usar un antihistamínico y estabilizador tópico",
+  "Cambiarla por un corticoide tópico de uso indefinido"
+ ],
+ "correct": 2,
+ "whyCorrect": "El uso crónico de vasoconstrictores causa vasodilatación de rebote. En cuadros recurrentes o persistentes se usan estabilizadores de mastocitos, muchos combinados con antihistamínico.",
+ "pearl": "Las compresas frías y las lágrimas refrigeradas alivian.",
+ "trap": "Interpretar el rebote como falta de dosis.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "Chronic use of vasoconstrictor agents can be associated with rebound vasodilation once the agent is stopped."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "If the condition is frequently recurrent or persistent, mast-cell stabilizers can be used."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: perpetúa el rebote.",
+  "No: no hay infección.",
+  "Correcta: evita el rebote y controla la alergia.",
+  "No: el corticoide indefinido da glaucoma y catarata."
+ ]
+},
+{
+ "id": "mi-c1235",
+ "tipo": "conducta",
+ "topic": "Alergología · Conjuntivitis alérgica sin control: paso siguiente",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Paciente con conjuntivitis alérgica estacional que sigue sintomática pese a <span class='hy'>antihistamínico y estabilizador tópicos</span> bien usados. ¿Qué puede añadirse?",
+ "options": [
+  "Curso breve de un corticoide tópico de bajo riesgo",
+  "Antibiótico tópico de amplio espectro por un mes",
+  "Vasoconstrictor tópico de forma continua",
+  "Antiviral oral durante la temporada"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no hay control, puede agregarse un corticoide tópico de bajo perfil de efectos adversos por 1 a 2 semanas.",
+ "pearl": "Con corticoides crónicos o repetidos se vigila la presión intraocular.",
+ "trap": "Dejar el corticoide sin fecha de suspensión.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "If the symptoms are not adequately controlled, a brief course (1 to 2 weeks) of topical corticosteroids with a low side effect profile can be added to the regimen."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: corta duración y control.",
+  "No: no es un cuadro infeccioso.",
+  "No: causa rebote.",
+  "No: no tiene indicación."
+ ]
+},
+{
+ "id": "mi-c1236",
+ "tipo": "diagnostico",
+ "topic": "Alergología · Queratoconjuntivitis vernal",
+ "difficulty": "residencia",
+ "src": "aao_conj23",
+ "vignette": "Niño de 9 años que cada primavera tiene prurito intenso, secreción mucosa filante, <span class='hy'>papilas gigantes en el tarso superior</span> y puntos blanquecinos en el limbo. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Queratoconjuntivitis atópica del adulto",
+  "Conjuntivitis por clamidia (tracoma)",
+  "Queratoconjuntivitis vernal",
+  "Conjuntivitis adenoviral recurrente"
+ ],
+ "correct": 2,
+ "whyCorrect": "La forma vernal aparece en la infancia, con exacerbaciones estacionales, papilas gigantes tarsales y puntos de Horner-Trantas en el limbo.",
+ "pearl": "En las exacerbaciones suele requerirse corticoide tópico bajo control.",
+ "trap": "Confundirla con la forma atópica, de inicio más tardío y curso crónico.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, vernal",
+   "texto": "Giant papillary hypertrophy of superior tarsal conjunctiva"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, vernal",
+   "texto": "Onset in childhood; chronic course with acute exacerbations during spring and summer."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: comienza más tarde y con eccema palpebral.",
+  "No: es folicular y cicatricial, sin este patrón estacional.",
+  "Correcta: edad, estacionalidad y hallazgos típicos.",
+  "No: es folicular, acuosa y autolimitada."
+ ]
+},
+{
+ "id": "mi-c1237",
+ "tipo": "conducta",
+ "topic": "Infectología · Conjuntivitis crónica unilateral: descartar neoplasia",
+ "difficulty": "dificil",
+ "src": "aao_conj23",
+ "vignette": "Hombre de 72 años con conjuntivitis <span class='hy'>unilateral de meses</span>, sin respuesta a varios antibióticos, con pérdida de pestañas y engrosamiento del párpado. ¿Qué procede?",
+ "options": [
+  "Otro ciclo de antibiótico de mayor espectro",
+  "Biopsia del párpado de espesor completo",
+  "Corticoide tópico y control en tres meses",
+  "Pruebas cutáneas para aeroalérgenos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una conjuntivitis crónica rebelde puede esconder una neoplasia; ante sospecha de carcinoma sebáceo se indica biopsia palpebral de espesor completo.",
+ "pearl": "La biopsia puede salvar la visión y la vida.",
+ "trap": "Seguir rotando antibióticos.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Diagnostic Tests, biopsia",
+   "texto": "In cases of suspected sebaceous carcinoma, a full-thickness eyelid biopsy is indicated."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya fallaron y retrasa el diagnóstico.",
+  "Correcta: descarta carcinoma sebáceo.",
+  "No: enmascara y demora.",
+  "No: el cuadro unilateral no sugiere alergia."
+ ]
+},
+{
+ "id": "mi-c1238",
+ "tipo": "conducta",
+ "topic": "Infectología · Molusco contagioso palpebral en el adulto",
+ "difficulty": "dificil",
+ "src": "aao_conj23",
+ "vignette": "Adulto con conjuntivitis crónica y <span class='hy'>múltiples lesiones umbilicadas grandes</span> en los párpados, con poca inflamación conjuntival. ¿Qué debe investigar?",
+ "options": [
+  "Diabetes mellitus",
+  "Enfermedad tiroidea",
+  "Estado de inmunocompromiso",
+  "Apnea obstructiva del sueño"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el adulto, lesiones grandes y múltiples de molusco con poca reacción conjuntival pueden indicar inmunocompromiso.",
+ "pearl": "El tratamiento consiste en eliminar las lesiones palpebrales.",
+ "trap": "Tratar la conjuntivitis sin mirar el párpado.",
+ "cita": [
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Molluscum Contagiosum",
+   "texto": "In adults, large and multiple molluscum lesions with relatively little conjunctival inflammation may indicate an immunocompromised state."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la asociación descrita.",
+  "No: se asocia a la queratoconjuntivitis límbica superior.",
+  "Correcta: obliga a descartar, entre otras, infección por VIH.",
+  "No: se asocia al síndrome de párpado laxo."
+ ]
 }
 ],
   "fichas": [
