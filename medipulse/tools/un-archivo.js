@@ -84,6 +84,20 @@ function compactar(src, js) {
       return `MP_CONTENIDO.agregar(${JSON.stringify(d)});\n`; } catch (e) { return _; }
   });
 }
+// La biblioteca de fuentes crece con el banco, pero la muestra solo cita unas pocas: quita las que nada más
+// menciona en el archivo (ni un caso, ni una ficha, ni otra fuente). Cada fuente ocupa una línea en data/fuentes.js.
+function sinFuentesSueltas(html) {
+  const inicio = html.indexOf("const SOURCES = ["), fin = html.indexOf("\n];", inicio);
+  if (inicio < 0 || fin < 0) return html;
+  const antes = html.slice(0, inicio), despues = html.slice(fin);
+  let lineas = html.slice(inicio, fin).split("\n"), n;
+  do {   // se repite por si una fuente solo la mencionaba otra que ya salió
+    n = lineas.length;
+    const todo = antes + lineas.join("\n") + despues;
+    lineas = lineas.filter(l => { const m = l.match(/^\s*\{id:"([^"]+)".*\},?\s*$/); return !m || todo.split(`"${m[1]}"`).length > 2; });
+  } while (lineas.length < n);
+  return antes + lineas.join("\n") + despues;
+}
 function build() {
   let html = read("index.html"); muestra = {n: 0, total: 0};
   const parts = [];
@@ -96,6 +110,7 @@ function build() {
     if (!COMPLETO && paq && paq !== "starter") { fuera.push(read(src).match(/"especialidad":\s*"([^"]+)"/)[1]); return ""; }
     parts.push(src); return `<script>\n// ===== ${src} =====\n${safeJs(sinComentarios(compactar(src, read(src))))}</script>`;
   });
+  if (!COMPLETO) html = sinFuentesSueltas(html);
   // Librerías de vendor/ como texto: la app las carga desde aquí si no tiene la carpeta al lado.
   // Solo con --con-librerias (pesa ~2,8 MB y algunos visores se cuelgan). Por defecto, la app las busca
   // en internet (respaldos que ya tiene) y el archivo queda liviano.

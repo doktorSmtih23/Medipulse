@@ -30,6 +30,18 @@ test("el archivo único pesa poco (los visores se cuelgan con archivos grandes)"
   expect(fs.statSync(OUT).size).toBeLessThan(1.6 * 1024 * 1024);   // 1,6 MiB (decisión del autor, para que quepan más casos)
 });
 
+test("el archivo único trae las fuentes de sus casos y no las que nada cita", async ({ page }) => {
+  await page.goto("file://" + OUT);
+  const r = await page.evaluate(() => ({
+    sinFuente: QUESTIONS.filter(q => q.src && !SRC_BY_ID[q.src]).map(q => q.id),
+    n: SOURCES.length, ids: SOURCES.map(s => s.id)
+  }));
+  expect(r.sinFuente).toEqual([]);
+  expect(r.n).toBeGreaterThan(0);
+  const html = fs.readFileSync(OUT, "utf8");
+  expect(r.ids.filter(id => html.split(`"${id}"`).length < 3)).toEqual([]);   // la definición y al menos una cita
+});
+
 test("en un visor sin almacenamiento funciona en memoria y lo avisa", async ({ page }) => {
   const html = fs.readFileSync(OUT, "utf8");
   await page.route("**/visor", r => r.fulfill({contentType: "text/html", body: `<iframe sandbox="allow-scripts allow-forms" src="/app-sola" style="width:360px;height:800px;border:0"></iframe>`}));

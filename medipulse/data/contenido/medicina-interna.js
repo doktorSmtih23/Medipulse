@@ -26215,6 +26215,4486 @@ MP_CONTENIDO.agregar({
   "No: no es la opción para enfermedad cutánea aislada.",
   "No: su toxicidad no se justifica."
  ]
+},
+{
+ "id": "mi-c794",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Enfermedad renal poliquística: imagen en el familiar joven",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de <span class='hy'>24 años</span> sin síntomas. Su padre tiene enfermedad renal poliquística autosómica dominante. Quiere saber si la tiene. PA y creatinina normales. ¿Qué imagen prefieres?",
+ "options": [
+  "Ecografía renal",
+  "Resonancia magnética de abdomen",
+  "Tomografía de abdomen sin contraste",
+  "Gammagrafía renal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En personas de 30 años o menos con historia familiar se prefiere la resonancia, porque detecta quistes más pequeños.",
+ "pearl": "Entre los 16 y los 40 años, 10 quistes o más en la resonancia confirman la enfermedad, y 5 o menos prácticamente la descartan.",
+ "trap": "Descartar la enfermedad con una ecografía normal a esta edad.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Diagnóstico",
+   "texto": "magnetic resonance imaging (MRI) is preferred over ultrasound due to its superior resolution for detecting smaller cysts"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede pasar por alto quistes pequeños a esta edad.",
+  "Correcta: es más sensible en personas jóvenes.",
+  "No: irradia y detecta menos los quistes pequeños.",
+  "No: mide función, no quistes."
+ ]
+},
+{
+ "id": "mi-c795",
+ "tipo": "datos",
+ "topic": "Nefrología · Enfermedad renal poliquística: meta de presión",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Hombre de <span class='hy'>36 años</span> con enfermedad renal poliquística, riñones muy grandes y <span class='hy'>filtración de 88 ml/min/1,73 m²</span>. La PA es de 134/86 mmHg y tolera bien el losartán. ¿Qué meta de PA buscas?",
+ "options": [
+  "Hasta 110/75 mmHg",
+  "Hasta 130/80 mmHg",
+  "Hasta 140/90 mmHg",
+  "Hasta 150/90 mmHg"
+ ],
+ "correct": 0,
+ "whyCorrect": "En menores de 50 años con filtración mayor de 60 se busca una PA de 110/75 mmHg o menos. Reduce el crecimiento renal y la albuminuria.",
+ "pearl": "En mayores de 50 años o con filtración menor de 60, la meta sistólica es menor de 120 mmHg.",
+ "trap": "Aplicar la meta general de hipertensión a una persona joven con esta enfermedad.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tratamiento de la hipertensión",
+   "texto": "The recommendation of a BP goal of ≤ 110/75 for patients with ADPKD younger than aged 50 years with eGFR >60 ml/min"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la meta para su edad y función renal.",
+  "No: es menos estricta que la recomendada en este grupo.",
+  "No: permite mayor crecimiento renal.",
+  "No: es una meta insuficiente."
+ ]
+},
+{
+ "id": "mi-c796",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: fármaco que frena la progresión",
+ "difficulty": "avanzada",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de 39 años con enfermedad renal poliquística, clase <span class='hy'>1D en la clasificación de Mayo</span> y filtración de 62 ml/min/1,73 m². Su PA está controlada con enalapril. ¿Qué fármaco puede frenar la pérdida de función renal?",
+ "options": [
+  "Octreotida de larga acción",
+  "Hidroclorotiazida",
+  "Sirolimus",
+  "Tolvaptán"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tolvaptán bloquea el receptor V2 de vasopresina y reduce el crecimiento de los quistes. Se indica en clases 1C a 1E.",
+ "pearl": "Causa sed y poliuria. Se evitan los diuréticos durante su uso.",
+ "trap": "Dar tolvaptán a todo paciente, incluso con bajo riesgo de progresión.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tolvaptán",
+   "texto": "Patients at high risk for rapid eGFR decline (MIC 1C, 1D, 1E or PROPKD score > 6) may benefit from tolvaptan"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: reduce el volumen del hígado, pero no la caída de la filtración.",
+  "No: no frena la enfermedad.",
+  "No: no es un tratamiento recomendado para esto.",
+  "Correcta: es la opción en riesgo alto de progresión rápida."
+ ]
+},
+{
+ "id": "mi-c797",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: control durante tolvaptán",
+ "difficulty": "dificil",
+ "src": "jama_poliq25",
+ "vignette": "Hombre de 41 años con enfermedad renal poliquística que <span class='hy'>inicia tolvaptán</span>. Está bien hidratado y no toma otros fármacos. ¿Qué examen debes vigilar de forma periódica por seguridad?",
+ "options": [
+  "Hemograma con plaquetas",
+  "Hormona estimulante de tiroides",
+  "Pruebas de función hepática",
+  "Creatina cinasa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca de 5% presenta alteración de las pruebas hepáticas. Se miden antes, a las 2 y 4 semanas, cada mes por 18 meses y luego cada 3 meses.",
+ "pearl": "La vigilancia mantiene bajo el riesgo de lesión hepática grave (0,9%).",
+ "trap": "Controlar solo el sodio por el efecto sobre la vasopresina.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Tolvaptán",
+   "texto": "about 5% of patients treated with tolvaptan develop liver function test abnormalities"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es su toxicidad característica.",
+  "No: no afecta la tiroides.",
+  "Correcta: detecta a tiempo la lesión hepática.",
+  "No: no causa miopatía."
+ ]
+},
+{
+ "id": "mi-c798",
+ "tipo": "conducta",
+ "topic": "Nefrología · Enfermedad renal poliquística: estrógenos e hígado poliquístico",
+ "difficulty": "avanzada",
+ "src": "jama_poliq25",
+ "vignette": "Mujer de 52 años con enfermedad renal poliquística y <span class='hy'>hígado muy aumentado por quistes</span>, con saciedad temprana. Tiene sofocos y pide tratamiento hormonal. ¿Qué le recomiendas?",
+ "options": [
+  "Estrógeno oral en dosis baja",
+  "Evitar el estrógeno y usar otra opción",
+  "Estrógeno transdérmico con progesterona",
+  "Anticonceptivo oral combinado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los estrógenos pueden aumentar el crecimiento de los quistes hepáticos. Se evitan si hay hepatomegalia o riesgo alto de tenerla.",
+ "pearl": "El hígado poliquístico grave es más frecuente en mujeres.",
+ "trap": "Pensar solo en el riesgo de trombosis y no en el hígado.",
+ "cita": [
+  {
+   "donde": "JAMA 2025, enfermedad renal poliquística, Quistes hepáticos",
+   "texto": "hormone replacement therapy should be avoided in women at high risk of developing symptomatic hepatomegaly"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el estrógeno puede hacer crecer los quistes.",
+  "Correcta: evita el crecimiento del hígado.",
+  "No: también aporta estrógeno.",
+  "No: también contiene estrógeno."
+ ]
+},
+{
+ "id": "mi-c799",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Bronquiectasias: confirmación",
+ "difficulty": "residencia",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 61 años que tuvo tuberculosis hace 20 años. Tiene <span class='hy'>tos con expectoración purulenta diaria</span> desde hace 2 años y crépitos en la base derecha. Baciloscopias negativas. ¿Qué estudio confirma el diagnóstico más probable?",
+ "options": [
+  "Espirometría con broncodilatador",
+  "Radiografía de tórax en inspiración y espiración",
+  "Broncoscopia con biopsia",
+  "Tomografía de tórax de alta resolución"
+ ],
+ "correct": 3,
+ "whyCorrect": "El cuadro sugiere bronquiectasias. La tomografía de alta resolución muestra la dilatación bronquial.",
+ "pearl": "La secuela de tuberculosis es una causa reconocida. También se buscan inmunodeficiencia, aspergilosis alérgica y enfermedades del tejido conectivo.",
+ "trap": "Tratarla como EPOC sin pedir la tomografía.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, Antecedentes",
+   "texto": "Diagnosis of bronchiectasis should be confirmed by high-resolution CT scanning"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: mide obstrucción, no confirma la dilatación.",
+  "No: es poco sensible para bronquiectasias.",
+  "No: es invasiva y no es el estudio de confirmación.",
+  "Correcta: demuestra la dilatación bronquial."
+ ]
+},
+{
+ "id": "mi-c800",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: antes del macrólido",
+ "difficulty": "avanzada",
+ "src": "chest_bronq26",
+ "vignette": "Hombre de 57 años con bronquiectasias y 4 exacerbaciones en el último año. Hace bien la terapia respiratoria. Piensas iniciar <span class='hy'>azitromicina a largo plazo</span>. ¿Qué debes descartar antes en el esputo?",
+ "options": [
+  "Micobacterias no tuberculosas",
+  "Virus respiratorio sincitial",
+  "Cándida",
+  "Neumococo resistente a penicilina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La azitromicina sola puede generar resistencia en las micobacterias no tuberculosas. Está contraindicada si se aíslan.",
+ "pearl": "También se pide electrocardiograma en personas de riesgo y audiometría si hay pérdida auditiva.",
+ "trap": "Iniciar el macrólido con un solo cultivo para bacterias comunes.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, Vigilancia",
+   "texto": "patients should be screened for nontuberculous mycobacteria before initiation of therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su presencia contraindica el macrólido prolongado.",
+  "No: no cambia la decisión.",
+  "No: suele ser colonización.",
+  "No: no contraindica el tratamiento."
+ ]
+},
+{
+ "id": "mi-c801",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: antibiótico en la exacerbación",
+ "difficulty": "dificil",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 66 años con bronquiectasias que consulta por más tos, disnea y esputo verde desde hace 3 días. Está estable. <span class='hy'>Hace 4 meses se aisló Pseudomonas aeruginosa</span> en el esputo. ¿Qué haces?",
+ "options": [
+  "Amoxicilina y cultivo solo si no mejora",
+  "Esperar el cultivo nuevo antes de iniciar antibiótico",
+  "Tomar cultivo e iniciar cobertura para Pseudomonas",
+  "Prednisolona oral sin antibiótico"
+ ],
+ "correct": 2,
+ "whyCorrect": "El antibiótico inicial se escoge según los cultivos previos. Se toma una muestra nueva antes de empezar, si es posible.",
+ "pearl": "Se espera mejoría en 7 días. Si no ocurre, se piensa en resistencia o en otro germen.",
+ "trap": "Dar el antibiótico de siempre sin revisar los cultivos anteriores.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, pregunta 1",
+   "texto": "Initial antimicrobial therapy for an exacerbation should be based on prior sputum culture results"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la amoxicilina no cubre Pseudomonas.",
+  "No: retrasa el tratamiento de la exacerbación.",
+  "Correcta: usa el cultivo previo como guía.",
+  "No: el antibiótico es la base del tratamiento."
+ ]
+},
+{
+ "id": "mi-c802",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: terapia que se debe evitar",
+ "difficulty": "avanzada",
+ "src": "chest_bronq26",
+ "vignette": "Hombre de 48 años con bronquiectasias <span class='hy'>no asociadas a fibrosis quística</span>. Tiene esputo espeso que le cuesta expulsar. ¿Cuál de estas medidas se debe evitar?",
+ "options": [
+  "Solución salina hipertónica nebulizada",
+  "Desoxirribonucleasa humana recombinante",
+  "Presión espiratoria positiva oscilante",
+  "Ciclo activo de respiración"
+ ],
+ "correct": 1,
+ "whyCorrect": "La desoxirribonucleasa recombinante aumentó las exacerbaciones en estos pacientes.",
+ "pearl": "Ese fármaco es útil en fibrosis quística, pero el resultado no se puede trasladar a las otras causas.",
+ "trap": "Usar en estos pacientes todo lo que sirve en fibrosis quística.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, tabla 1",
+   "texto": "we suggest against the use of rhDNase for airway clearance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se sugiere para facilitar la expectoración.",
+  "Correcta: se relacionó con más exacerbaciones.",
+  "No: se sugiere como técnica de limpieza bronquial.",
+  "No: se sugiere y tiene bajo costo."
+ ]
+},
+{
+ "id": "mi-c803",
+ "tipo": "conducta",
+ "topic": "Neumología · Bronquiectasias: hemoptisis",
+ "difficulty": "dificil",
+ "src": "chest_bronq26",
+ "vignette": "Mujer de 59 años con bronquiectasias que presenta <span class='hy'>hemoptisis de 60 ml en 24 horas</span>. Saturación 95%, PA 126/78 mmHg y vía aérea sin compromiso. Además del antibiótico, ¿qué fármaco puedes agregar para reducir el sangrado?",
+ "options": [
+  "Ácido tranexámico",
+  "Vitamina K intravenosa",
+  "Desmopresina nasal",
+  "Octreotida intravenosa"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ácido tranexámico redujo el volumen de sangrado y la necesidad de otras intervenciones.",
+ "pearl": "Se puede dar por vía intravenosa, oral o nebulizada en un sitio con monitoreo.",
+ "trap": "Esperar a que la hemoptisis sea masiva para tratarla.",
+ "cita": [
+  {
+   "donde": "CHEST 2026, bronquiectasias del adulto, tabla 1",
+   "texto": "For patients with bronchiectasis and hemoptysis, we suggest tranexamic acid"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción farmacológica sugerida.",
+  "No: corrige el déficit de vitamina K, que aquí no se describe.",
+  "No: se usa en trastornos plaquetarios y de Von Willebrand.",
+  "No: se usa en el sangrado por várices."
+ ]
+},
+{
+ "id": "mi-c804",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: orden de los fármacos",
+ "difficulty": "residencia",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 43 años con feocromocitoma de 4 cm. La cirugía será en 3 semanas. PA 172/104 mmHg y <span class='hy'>FC 118 por minuto</span>. No recibe tratamiento. ¿Con qué empiezas la preparación?",
+ "options": [
+  "Propranolol",
+  "Labetalol",
+  "Doxazosina",
+  "Digoxina"
+ ],
+ "correct": 2,
+ "whyCorrect": "Primero se bloquea el receptor alfa. El betabloqueador se agrega varios días después si persiste la taquicardia.",
+ "pearl": "El bloqueo alfa se inicia al menos 7 a 14 días antes de la cirugía, con dieta con sal normal o líquidos.",
+ "trap": "Tratar primero la taquicardia con un betabloqueador.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Tratamiento preoperatorio",
+   "texto": "Administering a β-blocker before an α-blocker is contraindicated, as it may cause a hypertensive attack"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin bloqueo alfa puede causar una crisis hipertensiva.",
+  "No: su efecto beta predomina y puede causar una crisis.",
+  "Correcta: el bloqueo alfa va primero.",
+  "No: no controla el efecto de las catecolaminas."
+ ]
+},
+{
+ "id": "mi-c805",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: crisis hipertensiva",
+ "difficulty": "dificil",
+ "src": "jes_feo26",
+ "vignette": "Mujer de 37 años que recibió <span class='hy'>metoclopramida por náuseas</span>. A los pocos minutos presenta cefalea intensa, palidez, sudoración y PA de 236/134 mmHg. Tiene una masa adrenal en estudio. ¿Qué fármaco eliges?",
+ "options": [
+  "Esmolol intravenoso",
+  "Fentolamina intravenosa",
+  "Hidralazina intramuscular",
+  "Clonidina oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "La metoclopramida puede desencadenar una crisis por feocromocitoma. La fentolamina, un bloqueador alfa, es la primera opción.",
+ "pearl": "Otros desencadenantes son el glucagón, los corticoides en dosis altas, los tricíclicos y el betabloqueador solo.",
+ "trap": "Dar un betabloqueador sin bloqueo alfa.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Crisis hipertensiva",
+   "texto": "The first treatment choice is intravenous administration of phentolamine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el betabloqueador solo puede empeorar la crisis.",
+  "Correcta: bloquea el efecto alfa de las catecolaminas.",
+  "No: no es la primera opción y su efecto es difícil de ajustar.",
+  "No: actúa lento y no es el tratamiento de la crisis."
+ ]
+},
+{
+ "id": "mi-c806",
+ "tipo": "datos",
+ "topic": "Endocrinología · Feocromocitoma: densidad en la tomografía",
+ "difficulty": "avanzada",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 55 años con una masa adrenal de 3 cm hallada por casualidad. En la tomografía sin contraste mides su densidad. ¿Qué valor hace <span class='hy'>más probable un feocromocitoma</span> que un adenoma rico en grasa?",
+ "options": [
+  "-20 unidades Hounsfield",
+  "0 unidades Hounsfield",
+  "8 unidades Hounsfield",
+  "32 unidades Hounsfield"
+ ],
+ "correct": 3,
+ "whyCorrect": "El feocromocitoma no tiene grasa y suele medir 20 unidades Hounsfield o más. El adenoma típico mide 10 o menos.",
+ "pearl": "La tomografía no distingue por sí sola las masas adrenales: se piden metanefrinas.",
+ "trap": "Operar o puncionar la masa antes de medir metanefrinas.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Tomografía",
+   "texto": "PCCs lack fat and have unenhanced CT attenuation values of 20 HU or more"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: indica grasa, como en el mielolipoma.",
+  "No: indica contenido graso o líquido.",
+  "No: es compatible con adenoma rico en grasa.",
+  "Correcta: una densidad alta indica que no hay grasa."
+ ]
+},
+{
+ "id": "mi-c807",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: somnolencia tras la cirugía",
+ "difficulty": "dificil",
+ "src": "jes_feo26",
+ "vignette": "Mujer de 49 años operada de un feocromocitoma hace 5 horas. Está <span class='hy'>somnolienta, sudorosa y confusa</span>. PA 112/70 mmHg y saturación de 97%. ¿Qué mides primero?",
+ "options": [
+  "Glucemia capilar",
+  "Metanefrinas en plasma",
+  "Cortisol en suero",
+  "Potasio en suero"
+ ],
+ "correct": 0,
+ "whyCorrect": "Al retirar el tumor cesa el efecto de las catecolaminas y puede aparecer hipoglucemia. Se vigila la glucosa durante 48 horas.",
+ "pearl": "La otra complicación típica es la hipotensión, que se trata con líquidos y vasopresores.",
+ "trap": "Atribuir la somnolencia a la anestesia sin medir la glucosa.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Cuidado posoperatorio",
+   "texto": "Specific postoperative complications of PPGL include severe hypotension and hypoglycemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: detecta de inmediato la hipoglucemia.",
+  "No: sirven para el seguimiento, no para la urgencia.",
+  "No: es menos probable tras retirar una sola glándula y con PA normal.",
+  "No: no explica primero este cuadro."
+ ]
+},
+{
+ "id": "mi-c808",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Feocromocitoma: estudio genético",
+ "difficulty": "avanzada",
+ "src": "jes_feo26",
+ "vignette": "Hombre de 40 años con un <span class='hy'>paraganglioma del cuerpo carotídeo</span>. No tiene familiares afectados. Las metanefrinas son normales. ¿Qué haces con el estudio genético?",
+ "options": [
+  "No pedirlo, porque no hay historia familiar",
+  "Pedirlo solo si las metanefrinas suben",
+  "Pedirlo solo si aparece otro tumor",
+  "Ofrecerlo desde ahora con asesoría"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estudio genético se recomienda en todos los paragangliomas de cabeza y cuello, sin importar la historia familiar.",
+ "pearl": "Las variantes de SDHD son frecuentes y dan tumores múltiples. Las de SDHB se asocian a metástasis.",
+ "trap": "Reservar el estudio para quienes tienen familiares enfermos.",
+ "cita": [
+  {
+   "donde": "Sociedad Japonesa de Endocrinología 2025, feocromocitoma y paraganglioma, Cabeza y cuello",
+   "texto": "genetic testing is recommended for all patients with HNPGL after appropriate genetic counseling"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: solo 27,5% de los portadores tenía historia familiar.",
+  "No: la mayoría de estos tumores no produce catecolaminas.",
+  "No: retrasa la detección de tumores múltiples.",
+  "Correcta: se ofrece a todos con asesoría."
+ ]
+},
+{
+ "id": "mi-c809",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Espondiloartritis axial: radiografía normal",
+ "difficulty": "dificil",
+ "src": "rheumint_axspa24",
+ "vignette": "Hombre de 27 años con dolor lumbar de 8 meses que lo despierta de madrugada y mejora al moverse. Tuvo uveítis anterior. HLA-B27 positivo. <span class='hy'>La radiografía de sacroilíacas es normal</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Tomografía de columna lumbar",
+  "Gammagrafía ósea",
+  "Resonancia de sacroilíacas",
+  "Repetir la radiografía en 2 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "La radiografía muestra daño, no inflamación, y tarda en cambiar. La resonancia detecta edema óseo antes de ese daño.",
+ "pearl": "El edema óseo también aparece con ejercicio intenso o dolor mecánico, así que se interpreta con la clínica.",
+ "trap": "Descartar la enfermedad por una radiografía normal.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Diagnóstico",
+   "texto": "it is recommended to perform sacroiliac joint MRI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: muestra estructura, no inflamación.",
+  "No: no es el estudio recomendado.",
+  "Correcta: detecta inflamación temprana.",
+  "No: retrasa el diagnóstico y el tratamiento."
+ ]
+},
+{
+ "id": "mi-c810",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Espondiloartritis axial: proteína C reactiva normal",
+ "difficulty": "dificil",
+ "src": "rheumint_axspa24",
+ "vignette": "Mujer de 30 años con dolor lumbar inflamatorio, talalgia y buena respuesta a naproxeno. Su hermano tiene espondilitis anquilosante. <span class='hy'>La proteína C reactiva es normal</span>. ¿Cómo interpretas este resultado?",
+ "options": [
+  "No descarta la espondiloartritis axial",
+  "Descarta una enfermedad inflamatoria axial",
+  "Confirma un dolor de origen mecánico",
+  "Obliga a suspender el naproxeno"
+ ],
+ "correct": 0,
+ "whyCorrect": "Hasta 60% de los pacientes con síntomas tiene reactantes de fase aguda normales.",
+ "pearl": "El diagnóstico reúne clínica, HLA-B27 e imagen. Ningún dato aislado es suficiente.",
+ "trap": "Suspender el estudio cuando los reactantes son normales.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Diagnóstico",
+   "texto": "with estimates suggesting that this occurs in up to 60% of patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: los reactantes pueden ser normales en más de la mitad.",
+  "No: su sensibilidad es baja en esta enfermedad.",
+  "No: la clínica es inflamatoria.",
+  "No: el resultado no cambia el tratamiento."
+ ]
+},
+{
+ "id": "mi-c811",
+ "tipo": "conducta",
+ "topic": "Reumatología · Espondiloartritis axial: primer antiinflamatorio sin respuesta",
+ "difficulty": "residencia",
+ "src": "rheumint_axspa24",
+ "vignette": "Hombre de 33 años con espondiloartritis axial activa. Tomó naproxeno en <span class='hy'>dosis plena por 3 semanas sin mejoría</span>. No tiene compromiso periférico, uveítis ni enfermedad intestinal. ¿Qué haces ahora?",
+ "options": [
+  "Agregar metotrexato semanal por 3 meses",
+  "Cambiar a un segundo antiinflamatorio",
+  "Iniciar prednisolona a largo plazo",
+  "Iniciar adalimumab de inmediato"
+ ],
+ "correct": 1,
+ "whyCorrect": "La respuesta suele verse en 2 semanas. Si no ocurre, se prueba un segundo antiinflamatorio.",
+ "pearl": "El tratamiento biológico se considera cuando la actividad sigue alta después de dos antiinflamatorios.",
+ "trap": "Dar metotrexato para los síntomas axiales, donde no hay evidencia suficiente de beneficio.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Tratamiento farmacológico",
+   "texto": "it is advisable to consider using a second NSAID"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay evidencia suficiente en síntomas axiales.",
+  "Correcta: se prueban dos antes de pasar a un biológico.",
+  "No: no se recomienda el uso prolongado en síntomas axiales.",
+  "No: falta probar un segundo antiinflamatorio."
+ ]
+},
+{
+ "id": "mi-c812",
+ "tipo": "conducta",
+ "topic": "Reumatología · Espondiloartritis axial: biológico con enfermedad intestinal",
+ "difficulty": "avanzada",
+ "src": "rheumint_axspa24",
+ "vignette": "Mujer de 35 años con espondiloartritis axial activa a pesar de dos antiinflamatorios. Tiene <span class='hy'>enfermedad de Crohn y tres episodios de uveítis anterior</span>. ¿Qué biológico eliges?",
+ "options": [
+  "Secukinumab",
+  "Etanercept",
+  "Adalimumab",
+  "Ixekizumab"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticuerpos monoclonales contra el factor de necrosis tumoral sirven para la columna, la uveítis y el intestino.",
+ "pearl": "Los inhibidores de interleucina 17 no se recomiendan con enfermedad inflamatoria intestinal. Son una buena opción si hay psoriasis grave.",
+ "trap": "Pensar que todos los bloqueadores del factor de necrosis tumoral son iguales.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Subgrupos",
+   "texto": "In cases of recurring uveitis or persistent inflammatory bowel disease, anti-TNF monoclonal antibodies are preferable"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda con enfermedad inflamatoria intestinal.",
+  "No: es menos útil en uveítis y no es un anticuerpo monoclonal.",
+  "Correcta: trata los tres problemas.",
+  "No: bloquea la interleucina 17, como el secukinumab."
+ ]
+},
+{
+ "id": "mi-c813",
+ "tipo": "datos",
+ "topic": "Reumatología · Espondiloartritis axial: criterio de entrada",
+ "difficulty": "avanzada",
+ "src": "rheumint_axspa24",
+ "vignette": "Para clasificar a un paciente con espondiloartritis axial según los criterios ASAS, primero debe cumplir una condición de entrada. ¿Qué <span class='hy'>duración del dolor lumbar y edad de inicio</span> exige?",
+ "options": [
+  "Más de 6 semanas y antes de los 30 años",
+  "Más de 6 semanas y antes de los 40 años",
+  "Más de 2 meses y antes de los 50 años",
+  "Más de 3 meses y antes de los 45 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se exige dolor lumbar de más de 3 meses que inicia antes de los 45 años.",
+ "pearl": "Luego se cumple con sacroilitis en imagen y una característica, o con HLA-B27 y dos características.",
+ "trap": "Usar estos criterios de clasificación para hacer el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Rheumatology International 2024, espondiloartritis axial, Criterios de clasificación",
+   "texto": "persistent back pain lasting more than three months before the age of 45"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tiempo es corto y el límite de edad es mayor.",
+  "No: 6 semanas no define dolor crónico.",
+  "No: ninguno de los dos valores corresponde.",
+  "Correcta: es la condición de entrada."
+ ]
+},
+{
+ "id": "mi-c814",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Sarcoidosis: fiebre, tobillos y nódulos en las piernas",
+ "difficulty": "dificil",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 31 años con fiebre, dolor e inflamación de ambos tobillos y nódulos rojos dolorosos en las piernas. La radiografía muestra <span class='hy'>adenopatías hiliares bilaterales</span>. La baciloscopia es negativa. ¿Qué diagnóstico explica todo el cuadro?",
+ "options": [
+  "Síndrome de Löfgren",
+  "Tuberculosis ganglionar",
+  "Linfoma de Hodgkin",
+  "Artritis reactiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "El síndrome de Löfgren es una forma aguda de sarcoidosis: adenopatía hiliar bilateral, fiebre, eritema nodoso y artritis de tobillos.",
+ "pearl": "Tiene buen pronóstico y suele remitir sin tratamiento prolongado. El cuadro típico permite el diagnóstico sin biopsia.",
+ "trap": "Quedarse con el eritema nodoso aislado y no pedir la radiografía de tórax.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Manifestaciones extrapulmonares",
+   "texto": "bilateral hilar lymphadenopathy accompanied by fever, erythema nodosum, and bilateral ankle arthritis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reúne los cuatro hallazgos.",
+  "No: puede dar eritema nodoso, pero la adenopatía suele ser unilateral.",
+  "No: no explica la artritis de ambos tobillos.",
+  "No: no produce adenopatías hiliares."
+ ]
+},
+{
+ "id": "mi-c815",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: primera biopsia",
+ "difficulty": "dificil",
+ "src": "kor_sarcoid25",
+ "vignette": "Hombre de 44 años con tos seca. La tomografía muestra adenopatías hiliares y mediastinales bilaterales y micronódulos perilinfáticos. <span class='hy'>No tiene lesiones de piel ni adenopatías periféricas</span>. ¿Cómo obtienes el tejido?",
+ "options": [
+  "Mediastinoscopia con biopsia de ganglio paratraqueal",
+  "Biopsia pulmonar quirúrgica por toracoscopia",
+  "Punción guiada por ecografía endobronquial",
+  "Biopsia hepática guiada por ecografía"
+ ],
+ "correct": 2,
+ "whyCorrect": "La punción guiada por ecografía endobronquial acierta en 80% a 90% y sus complicaciones son menores de 1%. Es la primera opción si hay adenopatías mediastinales.",
+ "pearl": "Si hay una lesión de piel o un ganglio periférico, se biopsia primero ese sitio.",
+ "trap": "Pasar a mediastinoscopia sin intentar la vía menos invasiva.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Abordaje histológico",
+   "texto": "biopsy using EBUS-TBNA is attempted first"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más invasiva y hoy no es la primera opción.",
+  "No: se reserva para cuando las biopsias por broncoscopio no son posibles.",
+  "Correcta: buen rendimiento y poco riesgo.",
+  "No: el hígado no es el sitio más accesible en este caso."
+ ]
+},
+{
+ "id": "mi-c816",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: granuloma con necrosis caseosa",
+ "difficulty": "avanzada",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 39 años con sospecha de sarcoidosis. La biopsia de un ganglio mediastinal informa <span class='hy'>granulomas con necrosis caseosa focal</span>. Está estable. ¿Qué haces antes de iniciar prednisolona?",
+ "options": [
+  "Medir la enzima convertidora de angiotensina",
+  "Buscar micobacterias y hongos en la muestra",
+  "Repetir la tomografía en 3 meses",
+  "Iniciar metotrexato en lugar de prednisolona"
+ ],
+ "correct": 1,
+ "whyCorrect": "La necrosis caseosa obliga a pensar primero en tuberculosis. El diagnóstico de sarcoidosis exige excluir micobacterias y hongos.",
+ "pearl": "El granuloma típico de la sarcoidosis no es caseificante ni necrosante.",
+ "trap": "Dar corticoide a una tuberculosis sin diagnosticar.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Histopatología",
+   "texto": "caseation necrosis may be observed, and the possibility of tuberculosis must be considered first"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: también puede elevarse en la tuberculosis.",
+  "Correcta: excluye la infección antes de inmunosuprimir.",
+  "No: retrasa el diagnóstico de una posible infección.",
+  "No: también inmunosuprime y deja la duda sin resolver."
+ ]
+},
+{
+ "id": "mi-c817",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: órgano que se revisa sin síntomas",
+ "difficulty": "residencia",
+ "src": "kor_sarcoid25",
+ "vignette": "Hombre de 36 años con sarcoidosis pulmonar recién confirmada. No tiene síntomas oculares, palpitaciones ni síncope. El electrocardiograma es normal. ¿Qué valoración adicional solicitas <span class='hy'>aunque no tenga síntomas</span>?",
+ "options": [
+  "Resonancia cardíaca",
+  "Resonancia cerebral",
+  "Endoscopia digestiva alta",
+  "Examen por oftalmología"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cerca de 25% tiene compromiso ocular, sobre todo uveítis anterior. Se recomienda el examen aun sin síntomas.",
+ "pearl": "El compromiso cardíaco es muy raro si no hay síntomas y el electrocardiograma es normal.",
+ "trap": "Esperar a que aparezca visión borrosa.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Manifestaciones extrapulmonares",
+   "texto": "recommended an ophthalmological examination even if there are no eye symptoms"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con electrocardiograma normal y sin síntomas es de muy bajo rendimiento.",
+  "No: se pide si hay signos neurológicos.",
+  "No: el compromiso digestivo es raro.",
+  "Correcta: detecta uveítis silenciosa."
+ ]
+},
+{
+ "id": "mi-c818",
+ "tipo": "conducta",
+ "topic": "Neumología · Sarcoidosis: calcio alto y suplementos",
+ "difficulty": "avanzada",
+ "src": "kor_sarcoid25",
+ "vignette": "Mujer de 50 años con sarcoidosis y fatiga. Su <span class='hy'>calcio está en 11,4 mg/dl</span> y la 25-hidroxivitamina D está baja. Otro servicio le formuló vitamina D en dosis altas. ¿Qué haces?",
+ "options": [
+  "Mantenerla y agregar calcio oral",
+  "Suspenderla y tratar la hipercalcemia",
+  "Cambiarla por calcitriol diario",
+  "Continuarla y repetir el calcio en 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los macrófagos activados producen calcitriol y elevan el calcio. La vitamina D puede empeorar la hipercalcemia y dañar el riñón.",
+ "pearl": "También hay riesgo de hipercalciuria, cálculos y nefrocalcinosis.",
+ "trap": "Corregir la 25-hidroxivitamina D baja sin mirar el calcio.",
+ "cita": [
+  {
+   "donde": "Guía coreana 2025, sarcoidosis, Fatiga",
+   "texto": "it must be administered with caution as there is a risk of fatal hypercalcemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el calcio aumenta el riesgo.",
+  "Correcta: evita que la hipercalcemia empeore.",
+  "No: el calcitriol ya está aumentado en esta enfermedad.",
+  "No: deja progresar una hipercalcemia presente."
+ ]
+},
+{
+ "id": "mi-c819",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia mieloide crónica: leucocitosis con esplenomegalia",
+ "difficulty": "residencia",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 52 años con fatiga y saciedad temprana. El bazo se palpa a 8 cm del reborde costal. Leucocitos 142.000/mm³ con mielocitos, metamielocitos y basófilos; blastos 2%. ¿Qué prueba <span class='hy'>confirma el diagnóstico</span>?",
+ "options": [
+  "Mutación JAK2 V617F",
+  "Citometría de flujo para CD5 y CD23",
+  "Fosfatasa alcalina leucocitaria",
+  "Fusión BCR::ABL1"
+ ],
+ "correct": 3,
+ "whyCorrect": "La leucemia mieloide crónica se define por la fusión BCR::ABL1, creada por la translocación 9;22.",
+ "pearl": "Se detecta por cariotipo, FISH o PCR. El cariotipo de médula permite además estadificar.",
+ "trap": "Atribuir la leucocitosis a una reacción leucemoide por la ausencia de blastos.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Diagnóstico",
+   "texto": "The hallmark of CML is the presence of the BCR::ABL1 fusion gene"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: apoya otras neoplasias mieloproliferativas.",
+  "No: estudia la leucemia linfocítica crónica.",
+  "No: es orientadora y no confirma.",
+  "Correcta: es la alteración que define la enfermedad."
+ ]
+},
+{
+ "id": "mi-c820",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: elección según comorbilidad",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 63 años con leucemia mieloide crónica en fase crónica. Tiene diabetes con mal control, <span class='hy'>infarto hace 2 años</span> y claudicación. ¿Cuál inhibidor de tirosina cinasa debes evitar por estos antecedentes?",
+ "options": [
+  "Imatinib",
+  "Nilotinib",
+  "Bosutinib",
+  "Dasatinib en dosis reducida"
+ ],
+ "correct": 1,
+ "whyCorrect": "El nilotinib eleva la glucosa y el colesterol y aumenta los eventos arteriales. No es recomendable con diabetes o riesgo cardiovascular alto.",
+ "pearl": "El dasatinib se evita en enfermedad pulmonar y el bosutinib en problemas digestivos, hepáticos o renales.",
+ "trap": "Escoger el fármaco más potente sin mirar las comorbilidades.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Primera línea",
+   "texto": "Nilotinib is inadvisable in patients with diabetes mellitus, high or very high cardiovascular risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene el menor riesgo arterial.",
+  "Correcta: empeora la glucosa y el riesgo arterial.",
+  "No: su problema principal es la diarrea y la toxicidad hepática.",
+  "No: su problema principal es el derrame pleural."
+ ]
+},
+{
+ "id": "mi-c821",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia mieloide crónica: disnea durante el tratamiento",
+ "difficulty": "dificil",
+ "src": "eln_lmc25",
+ "vignette": "Mujer de 57 años con leucemia mieloide crónica en respuesta molecular mayor. Consulta por disnea progresiva. Hay <span class='hy'>derrame pleural bilateral</span>, y el ecocardiograma muestra función ventricular normal. ¿Cuál de estos fármacos es la causa más probable?",
+ "options": [
+  "Dasatinib",
+  "Imatinib",
+  "Nilotinib",
+  "Asciminib"
+ ],
+ "correct": 0,
+ "whyCorrect": "El derrame pleural es el efecto adverso característico del dasatinib y puede aparecer tarde.",
+ "pearl": "Si recurre a pesar de bajar la dosis, o si hay hipertensión pulmonar, se cambia de fármaco.",
+ "trap": "Atribuirlo a falla cardíaca sin revisar el tratamiento.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Segunda línea",
+   "texto": "recurrent pleural effusions despite dose reductions, pulmonary hypertension"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el fármaco con mayor frecuencia de derrame pleural.",
+  "No: causa más edema periorbitario y calambres.",
+  "No: causa más eventos arteriales y elevación de glucosa.",
+  "No: el derrame es raro con este fármaco."
+ ]
+},
+{
+ "id": "mi-c822",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: respuesta desfavorable",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Hombre de 46 años con leucemia mieloide crónica tratada con imatinib desde hace 12 meses. Toma bien el medicamento. El <span class='hy'>BCR::ABL1 pasó de 0,6% a 14%</span> en escala internacional y se confirmó. ¿Qué haces?",
+ "options": [
+  "Continuar igual y repetir la medición en 6 meses",
+  "Suspender el imatinib y observar la evolución",
+  "Buscar mutaciones y cambiar de inhibidor",
+  "Agregar interferón al imatinib"
+ ],
+ "correct": 2,
+ "whyCorrect": "Más de 1% a los 12 meses o la pérdida de respuesta indica resistencia. La mutación encontrada orienta la elección del siguiente fármaco.",
+ "pearl": "Con la mutación T315I las opciones son ponatinib o asciminib.",
+ "trap": "Esperar otro control cuando el ascenso ya está confirmado.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Mutaciones",
+   "texto": "BCR::ABL1 mutation testing is indicated in the case of TKI resistance"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la enfermedad está progresando.",
+  "No: la suspensión exige respuesta profunda y sostenida.",
+  "Correcta: define la resistencia y guía el cambio.",
+  "No: la adición de interferón no se recomienda de rutina."
+ ]
+},
+{
+ "id": "mi-c823",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia mieloide crónica: embarazo confirmado",
+ "difficulty": "avanzada",
+ "src": "eln_lmc25",
+ "vignette": "Mujer de 29 años con leucemia mieloide crónica en respuesta molecular mayor con imatinib. Tiene <span class='hy'>prueba de embarazo positiva, 5 semanas</span>. Hemograma normal. ¿Qué conducta tomas?",
+ "options": [
+  "Continuar imatinib en la misma dosis",
+  "Cambiar imatinib por dasatinib",
+  "Cambiar imatinib por hidroxiurea",
+  "Suspender imatinib y vigilar BCR::ABL1"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los inhibidores son teratogénicos durante la organogénesis. Se suspenden al confirmar el embarazo y se vigila cada 6 a 8 semanas.",
+ "pearl": "Si hay que controlar los recuentos, se puede usar interferón. El dasatinib se evita en todo el embarazo.",
+ "trap": "Mantener el fármaco por miedo a perder la respuesta.",
+ "cita": [
+  {
+   "donde": "European LeukemiaNet 2025, leucemia mieloide crónica, Embarazo",
+   "texto": "Discontinue the TKI at confirmation of pregnancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone al embrión durante la organogénesis.",
+  "No: se debe evitar durante todo el embarazo.",
+  "No: es teratogénica en animales y no hay recuentos por controlar.",
+  "Correcta: protege al embrión y permite detectar una recaída."
+ ]
+},
+{
+ "id": "mi-c824",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome mielodisplásico: citopenia y macrocitosis",
+ "difficulty": "residencia",
+ "src": "ajh_smd26",
+ "vignette": "Hombre de 74 años con anemia macrocítica, neutropenia y trombocitopenia leve de 6 meses. Vitamina B12, folato y pruebas de tiroides normales. No bebe alcohol. El frotis muestra <span class='hy'>neutrófilos hiposegmentados</span>. ¿Qué estudio confirma el diagnóstico?",
+ "options": [
+  "Aspirado y biopsia de médula ósea",
+  "Electroforesis de hemoglobina",
+  "Prueba de antiglobulina directa",
+  "Medición de eritropoyetina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El síndrome mielodisplásico se confirma al demostrar displasia en la médula. El aspirado muestra la morfología y los blastos; la biopsia, la celularidad.",
+ "pearl": "También se pide cariotipo, que define el pronóstico y puede cambiar el tratamiento.",
+ "trap": "Seguir dando vitaminas a pesar de niveles normales.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Diagnóstico",
+   "texto": "Diagnosis is confirmed by performing a bone marrow aspiration and biopsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: demuestra la displasia y cuenta los blastos.",
+  "No: estudia hemoglobinopatías, que no dan pancitopenia.",
+  "No: estudia hemólisis autoinmune.",
+  "No: ayuda a escoger el tratamiento, no a diagnosticar."
+ ]
+},
+{
+ "id": "mi-c825",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome mielodisplásico: deleción 5q",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Mujer de 70 años con síndrome mielodisplásico de bajo riesgo y necesidad de transfusiones. Plaquetas 310.000/mm³, blastos 2% y <span class='hy'>deleción aislada de 5q</span>. ¿Qué tratamiento eliges?",
+ "options": [
+  "Azacitidina",
+  "Lenalidomida",
+  "Trasplante alogénico",
+  "Eltrombopag"
+ ],
+ "correct": 1,
+ "whyCorrect": "La lenalidomida logra independencia transfusional en cerca de dos tercios de los pacientes con deleción 5q.",
+ "pearl": "Se recomienda conocer el estado de TP53 antes de empezar, porque anuncia menor respuesta.",
+ "trap": "Ofrecer trasplante de entrada en enfermedad de bajo riesgo.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Lenalidomida",
+   "texto": "good platelets, and del5q makes it the standard of care for this subset of patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se usa sobre todo en alto riesgo o como línea posterior.",
+  "Correcta: es el tratamiento estándar en este subgrupo.",
+  "No: su mortalidad temprana supera el beneficio en bajo riesgo.",
+  "No: las plaquetas son normales."
+ ]
+},
+{
+ "id": "mi-c826",
+ "tipo": "conducta",
+ "topic": "Hematología · Síndrome mielodisplásico: alto riesgo sin trasplante",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Hombre de 77 años con síndrome mielodisplásico, <span class='hy'>blastos de 14%</span> y cariotipo complejo. No es candidato a trasplante. ¿Qué tratamiento ha mejorado la supervivencia en un ensayo aleatorizado?",
+ "options": [
+  "Decitabina",
+  "Eritropoyetina",
+  "Azacitidina",
+  "Luspatercept"
+ ],
+ "correct": 2,
+ "whyCorrect": "La azacitidina aumentó la mediana de supervivencia de 15 a 24,5 meses en enfermedad de alto riesgo.",
+ "pearl": "El trasplante alogénico es la única opción curativa cuando el paciente es candidato.",
+ "trap": "Pensar que los dos hipometilantes tienen la misma evidencia en supervivencia.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, Azanucleósidos",
+   "texto": "only 5‐azacitidine has been associated with improvement of survival in a randomized trial"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: responde de forma parecida, pero no mostró mejor supervivencia.",
+  "No: trata la anemia en bajo riesgo.",
+  "Correcta: es el estándar en alto riesgo.",
+  "No: trata la anemia en bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c827",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Síndrome mielodisplásico: mutación sin displasia",
+ "difficulty": "avanzada",
+ "src": "ajh_smd26",
+ "vignette": "Mujer de 68 años con anemia persistente de 10,2 g/dl sin causa. La médula <span class='hy'>no muestra displasia</span>, y se halla una mutación de TET2 con frecuencia alélica de 18%. ¿Cómo se llama esta condición?",
+ "options": [
+  "Hematopoyesis clonal de potencial indeterminado",
+  "Citopenia clonal de significado indeterminado",
+  "Síndrome mielodisplásico de bajo riesgo",
+  "Citopenia idiopática de significado indeterminado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Citopenia más mutación somática, sin criterios de mielodisplasia, define la citopenia clonal de significado indeterminado.",
+ "pearl": "No se trata, pero se vigila: puede progresar a neoplasia mieloide según el patrón de mutaciones.",
+ "trap": "Diagnosticar mielodisplasia solo por encontrar una mutación.",
+ "cita": [
+  {
+   "donde": "American Journal of Hematology 2026, síndromes mielodisplásicos, ICUS, CHIP y CCUS",
+   "texto": "The presence of a somatic mutation in the context of cytopenias with no diagnostic criteria for MDS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: en esa condición no hay citopenia.",
+  "Correcta: hay citopenia, mutación y ninguna displasia.",
+  "No: requiere displasia o una alteración que la defina.",
+  "No: en esa condición no hay clonalidad."
+ ]
+},
+{
+ "id": "mi-c828",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: antes de anticonceptivos",
+ "difficulty": "residencia",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 22 años que quiere iniciar un anticonceptivo oral combinado. No fuma, su PA es normal y <span class='hy'>no tiene antecedentes personales ni familiares de trombosis</span>. Pide un examen para saber si puede formar coágulos. ¿Qué haces?",
+ "options": [
+  "Pedir factor V Leiden",
+  "Pedir proteína C y proteína S",
+  "Pedir el panel completo de trombofilia",
+  "No pedir estudio de trombofilia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Hay recomendación fuerte contra el estudio de trombofilia en la población general antes de iniciar anticonceptivos combinados.",
+ "pearl": "Lo que más orienta es la historia personal y familiar de trombosis.",
+ "trap": "Pedir el panel por tranquilidad y negar un método seguro por un hallazgo sin relevancia.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "a strong recommendation against testing the general population before starting combined oral contraceptives"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda sin antecedentes.",
+  "No: no se recomienda sin antecedentes.",
+  "No: no cambia la decisión y puede causar daño.",
+  "Correcta: basta una buena historia clínica."
+ ]
+},
+{
+ "id": "mi-c829",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: familia con déficit de antitrombina",
+ "difficulty": "avanzada",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre y su hermana tienen <span class='hy'>déficit de antitrombina</span> confirmado. Ella no ha tenido trombosis. ¿Qué le propones?",
+ "options": [
+  "Estudiar el déficit familiar antes de decidir",
+  "Iniciar el anticonceptivo combinado con aspirina",
+  "Iniciar el combinado con dosis baja de estrógeno",
+  "Dar anticoagulación indefinida desde ahora"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, el estudio ayuda a decidir si debe evitar los estrógenos.",
+ "pearl": "Mientras tanto se puede ofrecer un método sin estrógeno.",
+ "trap": "Aplicar aquí la regla de no estudiar a la población general.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el resultado cambia el método que se le ofrece.",
+  "No: la aspirina no corrige este riesgo.",
+  "No: el estrógeno en dosis baja también aumenta el riesgo.",
+  "No: no ha tenido trombosis."
+ ]
+},
+{
+ "id": "mi-c830",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombofilia: trombosis tras un factor hormonal",
+ "difficulty": "avanzada",
+ "src": "ash_trombof23",
+ "vignette": "Mujer de 34 años con trombosis venosa profunda mientras usaba <span class='hy'>anticonceptivo oral combinado</span>. Ya lo suspendió y completó 3 meses de anticoagulación. ¿Qué sugiere la guía para decidir si continúa?",
+ "options": [
+  "Suspender sin más estudio",
+  "Continuar por un año fijo",
+  "Estudiar trombofilia",
+  "Repetir el dímero D cada mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la trombosis asociada a un factor hormonal se sugiere el estudio de trombofilia, porque puede definir la duración de la anticoagulación.",
+ "pearl": "Es una recomendación condicional, con certeza muy baja. Se comparte la decisión con la paciente.",
+ "trap": "Creer que nunca se estudia la trombofilia después de una trombosis.",
+ "cita": [
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Resumen",
+   "texto": "patients with VTE associated with nonsurgical major transient or hormonal risk factors"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se perdería a quienes se benefician de continuar.",
+  "No: un plazo fijo no responde a su riesgo.",
+  "Correcta: el resultado orienta la duración.",
+  "No: no es la estrategia sugerida en este escenario."
+ ]
+},
+{
+ "id": "mi-c831",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: calcio alto con PTH alta",
+ "difficulty": "residencia",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 62 años sin síntomas. En dos controles separados por 3 semanas tiene calcio corregido de 11,2 mg/dl y <span class='hy'>PTH de 118 pg/ml (alta)</span>. Fósforo bajo, vitamina D normal y calcio urinario alto. No toma medicamentos. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Hipercalcemia hipocalciúrica familiar",
+  "Hiperparatiroidismo secundario",
+  "Hiperparatiroidismo primario",
+  "Hipercalcemia por malignidad"
+ ],
+ "correct": 2,
+ "whyCorrect": "Calcio alto con PTH inapropiadamente alta en dos mediciones define el hiperparatiroidismo primario. En 85% se debe a un adenoma único.",
+ "pearl": "Las dos mediciones se separan al menos dos semanas. Se corrige el calcio por la albúmina.",
+ "trap": "Pedir primero imágenes: localizan la glándula, pero no hacen el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.3 Diagnóstico",
+   "texto": "association of hypercalcemia with inappropriately high levels of PTH"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el calcio en orina sería bajo.",
+  "No: el calcio sería normal o bajo.",
+  "Correcta: PTH alta con hipercalcemia y fósforo bajo.",
+  "No: la PTH estaría suprimida."
+ ]
+},
+{
+ "id": "mi-c832",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: relación de aclaramientos",
+ "difficulty": "avanzada",
+ "src": "ame_hpt24",
+ "vignette": "Hombre de 34 años sin síntomas, con calcio de 10,9 mg/dl y PTH en el límite alto. Su padre fue operado de paratiroides y <span class='hy'>siguió con el calcio alto</span>. La relación de aclaramiento calcio/creatinina es 0,006. ¿Qué haces?",
+ "options": [
+  "Solicitar gammagrafía con sestamibi",
+  "Programar una paratiroidectomía con exploración bilateral",
+  "Iniciar cinacalcet y repetir la PTH",
+  "Solicitar estudio genético del receptor de calcio"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una relación menor de 0,01 sugiere hipercalcemia hipocalciúrica familiar. Se confirma con genética y evita una cirugía inútil.",
+ "pearl": "Es una mutación inactivante del receptor sensor de calcio.",
+ "trap": "Operar por calcio y PTH altos sin medir el calcio urinario.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.3 Diagnóstico",
+   "texto": "A ClCa/ClCr below 0.01 should prompt a genetic analysis for FHH confirmation"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no resuelve la causa.",
+  "No: la cirugía no corrige esta condición.",
+  "No: retrasa el diagnóstico.",
+  "Correcta: confirma la sospecha y evita la cirugía."
+ ]
+},
+{
+ "id": "mi-c833",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: indicación quirúrgica",
+ "difficulty": "dificil",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 58 años con hiperparatiroidismo primario asintomático. Calcio 10,8 mg/dl (límite superior 10,3), TFG 78 ml/min y sin cálculos en la ecografía. La densitometría muestra <span class='hy'>T de −2,8 en radio</span>. ¿Qué recomiendas?",
+ "options": [
+  "Paratiroidectomía",
+  "Cinacalcet",
+  "Alendronato y vigilancia",
+  "Calcio y densitometría anuales"
+ ],
+ "correct": 0,
+ "whyCorrect": "La osteoporosis por densitometría es indicación de cirugía, aunque no haya síntomas. La paratiroidectomía es el único tratamiento curativo.",
+ "pearl": "Otros criterios: calcio más de 1 mg/dl sobre el límite, calciuria mayor de 4 mg/kg/día, TFG menor de 60, cálculos o edad de 50 años o menos.",
+ "trap": "Vigilar porque el calcio está poco elevado.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, Recomendación 1",
+   "texto": "Osteoporosis disclosed by DXA examination (either at the lumbar spine, femur, or ultra-distal radius level)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: cumple un criterio quirúrgico.",
+  "No: baja el calcio, pero no mejora el hueso.",
+  "No: es la alternativa si no se opera.",
+  "No: se reserva para quien no cumple criterios."
+ ]
+},
+{
+ "id": "mi-c834",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: imagen que no localiza",
+ "difficulty": "avanzada",
+ "src": "ame_hpt24",
+ "vignette": "Hombre de 47 años con hiperparatiroidismo primario confirmado y <span class='hy'>cálculos renales a repetición</span>. La ecografía de cuello y la gammagrafía no muestran ninguna lesión. ¿Qué haces?",
+ "options": [
+  "Descartar el diagnóstico y vigilar con calcio anual",
+  "Remitir a un cirujano experto en paratiroides",
+  "Puncionar las glándulas con aguja fina",
+  "Tratar con tiazida de por vida"
+ ],
+ "correct": 1,
+ "whyCorrect": "No localizar la glándula no contraindica la cirugía. Estos casos deben operarse en un centro con experiencia.",
+ "pearl": "La PTH intraoperatoria ayuda a confirmar que la resección fue completa.",
+ "trap": "Usar la imagen para confirmar o negar el diagnóstico.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, Indicaciones de buena práctica",
+   "texto": "Failure of disease localization does not contraindicate surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el diagnóstico es bioquímico.",
+  "Correcta: tiene indicación y localización negativa.",
+  "No: la punción no es un procedimiento de rutina.",
+  "No: puede aumentar el calcio y no cura."
+ ]
+},
+{
+ "id": "mi-c835",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hiperparatiroidismo primario: calcio bajo después de la cirugía",
+ "difficulty": "dificil",
+ "src": "ame_hpt24",
+ "vignette": "Mujer de 66 años operada de un adenoma paratiroideo. Tenía fosfatasa alcalina alta y déficit de vitamina D no corregido. Al segundo día presenta parestesias, <span class='hy'>calcio 7,1 mg/dl y fósforo bajo</span>, con PTH alta. ¿Qué ocurre?",
+ "options": [
+  "Hipoparatiroidismo permanente",
+  "Hiperparatiroidismo persistente",
+  "Hipomagnesemia aislada",
+  "Síndrome de hueso hambriento"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al caer la PTH, el hueso capta calcio y fósforo con avidez. El déficit de vitamina D es un factor de riesgo independiente.",
+ "pearl": "Se previene al corregir la vitamina D antes de operar.",
+ "trap": "Llamarlo hipoparatiroidismo sin mirar el fósforo.",
+ "cita": [
+  {
+   "donde": "Guía italiana AME-SIOMMMS 2024, hiperparatiroidismo primario, 1.4 Tratamiento",
+   "texto": "vitamin D deficiency is an independent risk factor for the occurrence of hungry bone syndrome after surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el fósforo estaría alto y la PTH baja.",
+  "No: el calcio seguiría alto.",
+  "No: no explica el fósforo bajo con PTH alta.",
+  "Correcta: calcio y fósforo bajos con PTH alta."
+ ]
+},
+{
+ "id": "mi-c836",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Enfermedad de Wilson: hepatopatía y temblor en un joven",
+ "difficulty": "residencia",
+ "src": "sld_wilson25",
+ "vignette": "Hombre de 19 años con temblor, disartria y bajo rendimiento académico. AST y ALT elevadas, <span class='hy'>ceruloplasmina de 7 mg/dl</span> y anillos de Kayser-Fleischer. ¿Qué hallazgo adicional esperas?",
+ "options": [
+  "Ferritina muy elevada",
+  "Cobre urinario de 24 horas elevado",
+  "Anticuerpos antimúsculo liso positivos",
+  "Alfa-1 antitripsina baja"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la enfermedad de Wilson el cobre se acumula en hígado, cerebro y córnea, y su excreción urinaria aumenta.",
+ "pearl": "Un puntaje de Leipzig de 4 o más establece el diagnóstico.",
+ "trap": "Atribuir el temblor a ansiedad sin pedir pruebas hepáticas.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Puntaje de Leipzig",
+   "texto": "When the Leipzig score is equal to or higher than 4 points, a diagnosis of WD is established"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a hemocromatosis.",
+  "Correcta: refleja el exceso de cobre no unido a ceruloplasmina.",
+  "No: orienta a hepatitis autoinmune.",
+  "No: no explica los anillos corneales."
+ ]
+},
+{
+ "id": "mi-c837",
+ "tipo": "conducta",
+ "topic": "Hepatología · Enfermedad de Wilson: tratamiento con compromiso orgánico",
+ "difficulty": "dificil",
+ "src": "sld_wilson25",
+ "vignette": "Mujer de 23 años con enfermedad de Wilson recién confirmada. Tiene <span class='hy'>transaminasas elevadas y fibrosis hepática</span>, sin falla hepática. ¿Qué tratamiento inicias?",
+ "options": [
+  "Acetato de zinc",
+  "Dieta baja en cobre sola",
+  "Penicilamina",
+  "Trasplante hepático"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con cualquier grado de compromiso orgánico, la primera línea es un quelante: penicilamina o trientina.",
+ "pearl": "El tratamiento es diario, preferiblemente en ayunas y de por vida.",
+ "trap": "Empezar con zinc en un paciente con daño hepático.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Tratamiento",
+   "texto": "first-line therapy should be DPA or TRI for patients presenting with any degree of organ involvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se considera en pacientes asintomáticos detectados por tamizaje.",
+  "No: no basta para tratar el exceso de cobre.",
+  "Correcta: quelante de primera línea.",
+  "No: se reserva para falla hepática o enfermedad descompensada."
+ ]
+},
+{
+ "id": "mi-c838",
+ "tipo": "conducta",
+ "topic": "Hepatología · Enfermedad de Wilson: hermano sin síntomas",
+ "difficulty": "avanzada",
+ "src": "sld_wilson25",
+ "vignette": "Niño de 11 años, asintomático. Su hermana tiene enfermedad de Wilson con <span class='hy'>dos variantes patogénicas de ATP7B identificadas</span>. Sus transaminasas son normales. ¿Qué haces?",
+ "options": [
+  "Buscar en él las variantes de su hermana",
+  "Repetir las transaminasas cada año",
+  "Iniciar penicilamina de manera preventiva",
+  "Pedir una biopsia hepática"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando se diagnostica un caso se tamiza a toda la familia. La genética se dirige a las variantes ya conocidas.",
+ "pearl": "Si resulta afectado y sigue sin síntomas, se puede considerar el zinc.",
+ "trap": "Esperar a que aparezcan síntomas en un hermano con 25% de riesgo.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Abordaje clásico",
+   "texto": "universal screening of a patient’s relatives whenever a case is diagnosed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la forma más directa de definir su estado.",
+  "No: unas transaminasas normales no excluyen la enfermedad.",
+  "No: primero hay que confirmar que está afectado.",
+  "No: es invasiva y la genética lo resuelve."
+ ]
+},
+{
+ "id": "mi-c839",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Enfermedad de Wilson: anemia y falla hepática",
+ "difficulty": "avanzada",
+ "src": "sld_wilson25",
+ "vignette": "Mujer de 17 años con ictericia y encefalopatía de una semana. Hemoglobina 7,4 g/dl con <span class='hy'>hemólisis y Coombs directo negativo</span>. Fosfatasa alcalina baja. No toma medicamentos. ¿Cuál es la causa más probable?",
+ "options": [
+  "Hepatitis autoinmune fulminante",
+  "Enfermedad de Wilson",
+  "Intoxicación por acetaminofén",
+  "Síndrome de Budd-Chiari"
+ ],
+ "correct": 1,
+ "whyCorrect": "La falla hepática aguda con anemia hemolítica Coombs negativa en una persona joven orienta a enfermedad de Wilson.",
+ "pearl": "Tiene mal pronóstico sin trasplante, así que se remite de inmediato.",
+ "trap": "Buscar solo causas virales y tóxicas en una adolescente con hemólisis.",
+ "cita": [
+  {
+   "donde": "Seminars in Liver Disease 2025, enfermedad de Wilson, Tabla 1",
+   "texto": "Coombs negative, usually in acute presentations only"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la hemólisis, si existe, suele ser Coombs positiva.",
+  "Correcta: la hemólisis Coombs negativa es la clave.",
+  "No: no hay exposición y no produce hemólisis.",
+  "No: cursa con ascitis y dolor, sin hemólisis."
+ ]
+},
+{
+ "id": "mi-c840",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: primeras pruebas",
+ "difficulty": "residencia",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 48 años con fatiga, dolor en la segunda y tercera <span class='hy'>articulaciones metacarpofalángicas</span> y diabetes reciente. Sospechas hemocromatosis. ¿Con qué pruebas inicias?",
+ "options": [
+  "Ferritina y saturación de transferrina",
+  "Estudio genético de HFE",
+  "Resonancia hepática para hierro",
+  "Biopsia hepática con tinción de azul de Prusia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se empieza con ferritina y saturación de transferrina. Si las dos están altas, sigue la genética.",
+ "pearl": "La artropatía típica afecta las metacarpofalángicas y puede continuar a pesar de las flebotomías.",
+ "trap": "Pedir la genética antes de demostrar la sobrecarga.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Recomendación",
+   "texto": "The best initial tests are serum ferritin and transferrin saturation followed by genetic testing if both are elevated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: son las pruebas iniciales.",
+  "No: es el paso siguiente si las dos están altas.",
+  "No: mide la carga de hierro después.",
+  "No: hoy se usa poco para el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c841",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: ferritina mayor de 1000",
+ "difficulty": "avanzada",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 55 años, homocigoto C282Y, con <span class='hy'>ferritina de 1.850 µg/l</span>. El examen físico y la ecografía son normales. Vas a iniciar flebotomías. ¿Qué más debes hacer ahora?",
+ "options": [
+  "Medir la alfafetoproteína cada mes",
+  "Suspender las carnes rojas",
+  "Evaluar el grado de fibrosis hepática",
+  "Iniciar deferasirox junto con las flebotomías"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una ferritina mayor de 1000 µg/l indica riesgo alto de cirrosis. Obliga a definir la fibrosis y a iniciar el tratamiento.",
+ "pearl": "Si hay cirrosis, sigue ecografía cada 6 meses para detectar cáncer de hígado.",
+ "trap": "Tranquilizarse por una ecografía normal.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Tratamiento",
+   "texto": "at a high risk of hepatic cirrhosis and require investigation to determine the extent of hepatic fibrosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tamizaje se hace si hay cirrosis y es semestral.",
+  "No: no hace falta restringir el hierro de la dieta.",
+  "Correcta: cambia el pronóstico y el seguimiento.",
+  "No: el quelante es una alternativa, no un complemento de rutina."
+ ]
+},
+{
+ "id": "mi-c842",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: seguimiento durante las flebotomías",
+ "difficulty": "dificil",
+ "src": "apasl_hemo23",
+ "vignette": "Mujer de 60 años con hemocromatosis en flebotomías semanales. Hoy tiene <span class='hy'>hemoglobina de 12,9 g/dl</span> y ferritina de 700 µg/l. ¿Con qué frecuencia controlas estas pruebas en la fase de inducción?",
+ "options": [
+  "Hemoglobina cada mes y ferritina cada año",
+  "Hemoglobina y ferritina cada seis meses",
+  "Hemoglobina cada cuatro sesiones y ferritina en cada una",
+  "Hemoglobina en cada sesión y ferritina cada cuatro"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hemoglobina se mide en cada flebotomía. La ferritina se mide cada cuatro y, al llegar a 200 µg/l, en cada una.",
+ "pearl": "En mantenimiento la ferritina se controla dos o tres veces al año.",
+ "trap": "Seguir extrayendo sangre sin revisar la hemoglobina.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Seguimiento",
+   "texto": "Measurement of hemoglobin at each phlebotomy is recommended, whereas serum ferritin can be measured at every fourth phlebotomy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la anemia pasaría inadvertida.",
+  "No: es muy espaciado para sesiones semanales.",
+  "No: invierte el orden recomendado.",
+  "Correcta: detecta anemia y sigue la carga de hierro."
+ ]
+},
+{
+ "id": "mi-c843",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hemocromatosis: mala tolerancia a la flebotomía",
+ "difficulty": "avanzada",
+ "src": "apasl_hemo23",
+ "vignette": "Hombre de 63 años con hemocromatosis y <span class='hy'>cardiomiopatía</span>. Las flebotomías le producen hipotensión sintomática a pesar de reducir el volumen. ¿Qué alternativa eliges?",
+ "options": [
+  "Suspender el tratamiento y vigilar",
+  "Eritrocitaféresis",
+  "Omeprazol a largo plazo",
+  "Dieta sin hierro"
+ ],
+ "correct": 1,
+ "whyCorrect": "La eritrocitaféresis retira glóbulos rojos y devuelve el plasma. Causa menos hipovolemia y necesita menos sesiones.",
+ "pearl": "También se considera si hay hipoproteinemia o trombocitopenia. La quelación es otra alternativa.",
+ "trap": "Abandonar la depleción en un paciente con daño cardíaco.",
+ "cita": [
+  {
+   "donde": "APASL 2023, hemocromatosis, Pregunta 10",
+   "texto": "should be considered for individuals who have problems with symptoms from hypovolemia from phlebotomy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hierro seguirá dañando el corazón.",
+  "Correcta: tolera mejor el cambio de volumen.",
+  "No: no reemplaza la extracción de hierro.",
+  "No: la restricción dietaria no elimina el exceso."
+ ]
+},
+{
+ "id": "mi-c844",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: inducción con recursos limitados",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Hombre de 33 años con VIH y meningitis criptocócica confirmada. El hospital tiene poca capacidad de vigilar función renal y electrolitos, pero dispone de los tres antifúngicos. ¿Qué inducción respalda un ensayo aleatorizado <span class='hy'>en este escenario</span>?",
+ "options": [
+  "Fluconazol 1200 mg al día como único fármaco",
+  "Anfotericina liposomal en dosis única, flucitosina y fluconazol",
+  "Anfotericina desoxicolato por 2 semanas sin otro fármaco",
+  "Itraconazol más flucitosina durante 2 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Una dosis única de 10 mg/kg de anfotericina liposomal con 14 días de flucitosina y fluconazol no fue inferior y se toleró mejor.",
+ "pearl": "Donde hay más recursos se prefiere anfotericina liposomal diaria con flucitosina por 2 semanas.",
+ "trap": "Usar fluconazol solo: su mortalidad a 10 semanas supera el 50%.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Meningitis en VIH",
+   "texto": "a single initial 10 mg/kg dose of liposomal amphotericin B (L-Amb), with an oral backbone of fluconazole 1200 mg daily plus 5-flucytosine"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a mortalidad muy alta.",
+  "Correcta: es el esquema del ensayo AMBITION.",
+  "No: sin flucitosina hay menor supervivencia.",
+  "No: no es un esquema de inducción validado."
+ ]
+},
+{
+ "id": "mi-c845",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: cuándo iniciar antirretrovirales",
+ "difficulty": "dificil",
+ "src": "ecmm_cripto24",
+ "vignette": "Mujer de 38 años con VIH sin tratamiento y CD4 de 22 células/mm³. Lleva 5 días de inducción por <span class='hy'>meningitis criptocócica</span>. ¿Cuándo inicias los antirretrovirales?",
+ "options": [
+  "Hoy mismo",
+  "Al completar 1 semana",
+  "Entre 4 y 6 semanas",
+  "Después de 6 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Iniciar en las primeras 2 semanas aumenta la muerte y el síndrome inflamatorio de reconstitución inmune. El rango habitual es de 4 a 6 semanas.",
+ "pearl": "Conviene que el cultivo del líquido cefalorraquídeo sea negativo antes de empezar.",
+ "trap": "Aplicar aquí el inicio rápido que se usa en otros pacientes con VIH.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Inicio de antirretrovirales",
+   "texto": "delaying ART initiation for 4–6 weeks reduces the incidence of C-IRIS and death"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el inicio inmediato no se recomienda.",
+  "No: sigue siendo muy temprano.",
+  "Correcta: reduce la muerte y la reconstitución inmune.",
+  "No: prolonga la inmunosupresión sin necesidad."
+ ]
+},
+{
+ "id": "mi-c846",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: antígeno positivo sin síntomas",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Hombre de 41 años con VIH y CD4 de 60 células/mm³, asintomático. El <span class='hy'>antígeno de criptococo en sangre es positivo</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Punción lumbar",
+  "Fluconazol 200 mg al día y control",
+  "Iniciar antirretrovirales el mismo día",
+  "Repetir el antígeno en 1 mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de tratarlo como antigenemia asintomática hay que excluir meningitis con una punción lumbar.",
+ "pearl": "Si se excluye, se usa fluconazol en dosis altas y los antirretrovirales pueden empezar a las 2 semanas.",
+ "trap": "Confiar en la ausencia de cefalea para descartar meningitis.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Tamizaje",
+   "texto": "without clinical cryptococcosis after thorough investigation (including at least a LP)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: define si hay compromiso del sistema nervioso.",
+  "No: es dosis de mantenimiento y no se ha excluido meningitis.",
+  "No: puede ser peligroso si hay meningitis.",
+  "No: retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c847",
+ "tipo": "conducta",
+ "topic": "Infectología · Criptococosis: meningitis en el embarazo",
+ "difficulty": "avanzada",
+ "src": "ecmm_cripto24",
+ "vignette": "Mujer de 27 años con VIH, embarazo de <span class='hy'>9 semanas</span> y meningitis criptocócica. ¿Qué antifúngico es la base del tratamiento en este momento?",
+ "options": [
+  "Fluconazol",
+  "Flucitosina",
+  "Voriconazol",
+  "Anfotericina B"
+ ],
+ "correct": 3,
+ "whyCorrect": "La anfotericina B es relativamente segura en el embarazo. El fluconazol y la flucitosina se evitan, sobre todo en el primer trimestre.",
+ "pearl": "En el segundo y tercer trimestre su uso se decide caso a caso.",
+ "trap": "Aplicar el esquema habitual con fluconazol en el primer trimestre.",
+ "cita": [
+  {
+   "donde": "Guía global ECMM/ISHAM/ASM 2024, criptococosis, Embarazo",
+   "texto": "Avoid use of 5-flucytosine and fluconazole in pregnancy, particularly in the first trimester"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se asocia a malformaciones.",
+  "No: interfiere con el metabolismo de ARN y ADN.",
+  "No: no hay ensayos que lo respalden en esta enfermedad.",
+  "Correcta: es la base del tratamiento."
+ ]
+},
+{
+ "id": "mi-c848",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Leucemia linfoblástica aguda: inmunofenotipo",
+ "difficulty": "dificil",
+ "src": "jamaonc_lla25",
+ "vignette": "Hombre de 28 años con fiebre, equimosis y 78% de blastos en médula ósea. Citometría: <span class='hy'>CD19 y CD22 positivos</span>, CD3 citoplasmático negativo y mieloperoxidasa negativa. ¿Qué leucemia tiene?",
+ "options": [
+  "Linfoblástica aguda de células T",
+  "Mieloide aguda",
+  "Linfoblástica aguda de células B",
+  "Linfocítica crónica"
+ ],
+ "correct": 2,
+ "whyCorrect": "CD19, CD20 y CD22 identifican el linaje B. Son también blancos de inmunoterapia.",
+ "pearl": "El linaje T se reconoce por CD3 citoplasmático, CD5 y CD7.",
+ "trap": "Definir el linaje por la morfología de los blastos.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Inmunofenotipo",
+   "texto": "Immunophenotyping distinguishes B-cell (CD19, CD20, CD22) and T-cell ALL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expresaría CD3 citoplasmático.",
+  "No: expresaría marcadores mieloides.",
+  "Correcta: blastos con marcadores B.",
+  "No: son linfocitos maduros, no blastos."
+ ]
+},
+{
+ "id": "mi-c849",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: cromosoma Filadelfia",
+ "difficulty": "dificil",
+ "src": "jamaonc_lla25",
+ "vignette": "Mujer de 52 años con leucemia linfoblástica aguda de células B. El cariotipo muestra <span class='hy'>t(9;22)</span>. ¿Qué fármaco debe formar parte del tratamiento desde el inicio?",
+ "options": [
+  "Dasatinib o ponatinib",
+  "Ácido transretinoico",
+  "Midostaurina o gilteritinib",
+  "Nelarabina"
+ ],
+ "correct": 0,
+ "whyCorrect": "La fusión BCR::ABL1 es un blanco terapéutico. Agregar un inhibidor de tirosina cinasa aumentó de forma marcada la supervivencia.",
+ "pearl": "Hoy se combina con blinatumomab, con poca o ninguna quimioterapia intensiva.",
+ "trap": "Pensar que t(9;22) solo existe en la leucemia mieloide crónica.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Leucemia con cromosoma Filadelfia",
+   "texto": "The first was the addition of BCR::ABL1 TKIs to chemotherapy in 2000"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre la alteración causal.",
+  "No: trata la leucemia promielocítica.",
+  "No: se usa en leucemia mieloide con FLT3 mutado.",
+  "No: se usa en la leucemia de células T."
+ ]
+},
+{
+ "id": "mi-c850",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: sistema nervioso central",
+ "difficulty": "residencia",
+ "src": "jamaonc_lla25",
+ "vignette": "Hombre de 24 años con leucemia linfoblástica aguda. Está en remisión hematológica después de la inducción. Su <span class='hy'>líquido cefalorraquídeo es normal</span> y no tiene síntomas neurológicos. ¿Qué haces con el sistema nervioso central?",
+ "options": [
+  "Vigilar con resonancia cada 3 meses",
+  "Dar quimioterapia intratecal profiláctica",
+  "Irradiar cráneo y columna",
+  "Dar tratamiento intratecal solo si hay síntomas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La profilaxis intratecal forma parte del tratamiento, aunque el líquido sea normal. En adultos se usan de 8 a 12 dosis.",
+ "pearl": "Con esquemas sin quimioterapia en dosis altas se aumentó el número de dosis intratecales.",
+ "trap": "Creer que un líquido normal evita la profilaxis.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Profilaxis del sistema nervioso central",
+   "texto": "8–12 injections (in addition to systemic high dose chemotherapy) in adult ALL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la imagen no previene la recaída.",
+  "Correcta: previene la recaída en este sitio.",
+  "No: se reserva para enfermedad del sistema nervioso.",
+  "No: el compromiso suele ser silencioso."
+ ]
+},
+{
+ "id": "mi-c851",
+ "tipo": "conducta",
+ "topic": "Hematología · Leucemia linfoblástica aguda: enfermedad residual medible",
+ "difficulty": "avanzada",
+ "src": "jamaonc_lla25",
+ "vignette": "Mujer de 35 años con leucemia linfoblástica B sin cromosoma Filadelfia. Está en remisión morfológica, pero la <span class='hy'>enfermedad residual medible es positiva</span>. ¿Qué tratamiento tiene mejor respuesta en este escenario?",
+ "options": [
+  "Repetir la misma quimioterapia",
+  "Iniciar mantenimiento oral",
+  "Observar y repetir en 6 meses",
+  "Blinatumomab"
+ ],
+ "correct": 3,
+ "whyCorrect": "La enfermedad residual predice recaída. Responde poco a más quimioterapia y bien a la inmunoterapia.",
+ "pearl": "El blinatumomab une la célula T (CD3) con el blasto (CD19).",
+ "trap": "Quedarse tranquilo con la remisión en el microscopio.",
+ "cita": [
+  {
+   "donde": "JAMA Oncology 2025, leucemia linfoblástica aguda del adulto, Enfermedad residual medible",
+   "texto": "It is not sensitive to more chemotherapy but responds well to immunotherapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es poco sensible a más quimioterapia.",
+  "No: no elimina la enfermedad residual.",
+  "No: hay riesgo alto de recaída.",
+  "Correcta: logra negativizarla en la mayoría."
+ ]
+},
+{
+ "id": "mi-c852",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: confirmar los anticuerpos",
+ "difficulty": "residencia",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 34 años con trombosis venosa profunda sin factor desencadenante. En el estudio tiene <span class='hy'>anticardiolipinas IgG en título alto</span>, medidas una sola vez. Ya está anticoagulada con heparina. ¿Qué necesitas para confirmar el diagnóstico?",
+ "options": [
+  "Repetir los anticuerpos a las 2 semanas",
+  "Biopsiar la pared de la vena que está trombosada",
+  "Repetir los anticuerpos a las 12 semanas",
+  "Demostrar una segunda trombosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "El diagnóstico exige anticuerpos persistentes: positivos en dos ocasiones separadas por 12 semanas o más.",
+ "pearl": "Las infecciones y algunos cánceres producen positivos transitorios en título bajo.",
+ "trap": "Dar por hecho el diagnóstico con una sola medición.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Table 2",
+   "texto": "a follow-up test should be performed at least 12 weeks after the initial test to confirm persistence of antibody positivity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede captar un positivo transitorio.",
+  "No: la histología no hace parte del estudio habitual.",
+  "Correcta: demuestra que son persistentes.",
+  "No: basta el primer episodio trombótico."
+ ]
+},
+{
+ "id": "mi-c853",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: anticoagulante a largo plazo",
+ "difficulty": "dificil",
+ "src": "ap_saf24",
+ "vignette": "Hombre de 41 años con embolia pulmonar y <span class='hy'>triple positividad persistente</span> para anticuerpos antifosfolípidos. Pide apixabán para no hacerse controles de INR. ¿Qué anticoagulación recomiendas a largo plazo?",
+ "options": [
+  "Apixabán en dosis plena",
+  "Warfarina con INR de 2 a 3",
+  "Rivaroxabán más aspirina",
+  "Aspirina en dosis baja sola"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los anticoagulantes orales directos tienen más recurrencia que la warfarina en este síndrome. La anticoagulación es de por vida desde el primer evento.",
+ "pearl": "Un directo solo se considera si no se logra el INR, no hay adherencia al control o la warfarina está contraindicada.",
+ "trap": "Tratarlo como una embolia pulmonar cualquiera.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Pacientes con trombosis",
+   "texto": "Secondary prophylaxis with warfarin is required lifelong from the first thrombotic episode, with a target INR of 2 to 3"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay más tromboembolia recurrente que con warfarina.",
+  "Correcta: es la profilaxis secundaria de elección.",
+  "No: el directo sigue siendo inferior aunque se agregue aspirina.",
+  "No: no basta después de una trombosis."
+ ]
+},
+{
+ "id": "mi-c854",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Síndrome antifosfolípido: falla de varios órganos",
+ "difficulty": "avanzada",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 38 años con síndrome antifosfolípido. Le <span class='hy'>suspendieron la warfarina para una cirugía</span>. Cuatro días después tiene lesión renal aguda, isquemia mesentérica y elevación de troponina. ¿Qué diagnóstico es el más probable?",
+ "options": [
+  "Trombocitopenia inducida por heparina",
+  "Coagulación intravascular por sepsis",
+  "Embolia grasa posoperatoria",
+  "Síndrome antifosfolípido catastrófico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La trombosis simultánea de tres órganos en una paciente con el síndrome es diagnóstica de la forma catastrófica. Suele aparecer al interrumpir la anticoagulación.",
+ "pearl": "Se trata con anticoagulación y corticoide en dosis alta; con frecuencia se sigue de recambio plasmático.",
+ "trap": "Tratar cada órgano por separado sin ver la causa común.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Manifestaciones trombóticas",
+   "texto": "involvement of 3 organs concurrently is diagnostic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no explica el inicio ligado a suspender la warfarina.",
+  "No: no hay foco infeccioso descrito.",
+  "No: se presenta con hipoxemia y petequias.",
+  "Correcta: tres órganos con trombosis tras suspender la anticoagulación."
+ ]
+},
+{
+ "id": "mi-c855",
+ "tipo": "conducta",
+ "topic": "Reumatología · Síndrome antifosfolípido: embarazo con trombosis previa",
+ "difficulty": "dificil",
+ "src": "ap_saf24",
+ "vignette": "Mujer de 29 años con síndrome antifosfolípido y <span class='hy'>trombosis venosa hace 2 años</span>, en tratamiento con warfarina. Tiene 6 semanas de embarazo. ¿Qué indicas?",
+ "options": [
+  "Heparina de bajo peso molecular terapéutica más aspirina",
+  "Heparina de bajo peso molecular profiláctica más aspirina",
+  "Warfarina hasta la semana 12 y luego heparina",
+  "Aspirina en dosis baja hasta el parto"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con antecedente de trombosis la heparina va en dosis terapéutica, junto con aspirina, durante el embarazo y de 6 a 12 semanas después del parto.",
+ "pearl": "Si solo hay antecedente obstétrico, la dosis de heparina es profiláctica.",
+ "trap": "Usar la dosis profiláctica en quien ya tuvo una trombosis.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Pacientes con manifestaciones obstétricas",
+   "texto": "therapeutic-dose low-molecular-weight heparin and low-dose aspirin are recommended for the duration of the pregnancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: ya tuvo un evento trombótico.",
+  "No: es la dosis cuando el antecedente es solo obstétrico.",
+  "No: la warfarina produce malformaciones y debe cambiarse.",
+  "No: no protege frente a una nueva trombosis."
+ ]
+},
+{
+ "id": "mi-c856",
+ "tipo": "datos",
+ "topic": "Reumatología · Síndrome antifosfolípido: interferencia en el laboratorio",
+ "difficulty": "avanzada",
+ "src": "ap_saf24",
+ "vignette": "Hombre de 45 años con trombosis venosa, tratado con <span class='hy'>rivaroxabán desde hace un mes</span>. El anticoagulante lúpico sale positivo; anticardiolipinas y anti-beta-2-glicoproteína I son negativas. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Confirma el síndrome y obliga a cambiar a warfarina",
+  "Indica una triple positividad en evolución",
+  "Puede ser un falso positivo por el anticoagulante",
+  "Descarta el síndrome por falta de anticardiolipinas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los anticoagulantes orales directos interfieren con la prueba de anticoagulante lúpico, incluso en dosis bajas.",
+ "pearl": "La warfarina también interfiere, y puede dar falsos positivos o falsos negativos.",
+ "trap": "Interpretar el anticoagulante lúpico sin revisar los medicamentos.",
+ "cita": [
+  {
+   "donde": "Australian Prescriber 2024, síndrome antifosfolípido, Table 2",
+   "texto": "Direct-acting oral anticoagulants can interfere with lupus anticoagulant testing and produce false-positive results, even at low doses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: falta descartar la interferencia y demostrar persistencia.",
+  "No: dos de las tres pruebas son negativas.",
+  "Correcta: el rivaroxabán altera la prueba.",
+  "No: basta un anticuerpo persistente de los tres."
+ ]
+},
+{
+ "id": "mi-c857",
+ "tipo": "datos",
+ "topic": "Cardiología · Estenosis aórtica: grave sin síntomas",
+ "difficulty": "avanzada",
+ "src": "ejci_ea26",
+ "vignette": "Mujer de 76 años, activa y sin síntomas, con estenosis aórtica grave y anatomía apta para implante transcatéter. Pregunta <span class='hy'>qué ganaría al intervenirse ahora</span> en vez de esperar. ¿Qué muestran los ensayos en conjunto?",
+ "options": [
+  "Menos mortalidad cardiovascular a cuatro años",
+  "Menos hospitalizaciones cardiovasculares",
+  "Menos necesidad de marcapasos",
+  "Regresión de la fibrosis miocárdica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El reemplazo temprano redujo las hospitalizaciones cardiovasculares no planeadas y los ataques cerebrovasculares, pero no la mortalidad.",
+ "pearl": "Más de 70% de los asignados a vigilancia terminó intervenido en la mayoría de los ensayos.",
+ "trap": "Prometer que la intervención temprana prolonga la vida.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.1 Estenosis grave asintomática",
+   "texto": "but not all‐cause or cardiovascular mortality at a mean follow‐up of 4.1 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la mortalidad fue similar en el metaanálisis.",
+  "Correcta: 14,6% frente a 31,9%.",
+  "No: el implante puede causar trastornos de conducción.",
+  "No: no fue un beneficio demostrado."
+ ]
+},
+{
+ "id": "mi-c858",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis aórtica: tratamiento para frenar la calcificación",
+ "difficulty": "residencia",
+ "src": "ejci_ea26",
+ "vignette": "Hombre de 68 años con <span class='hy'>estenosis aórtica leve</span>, LDL de 95 mg/dl y sin enfermedad coronaria. Pregunta si hay un medicamento que evite que la válvula empeore. ¿Qué le respondes?",
+ "options": [
+  "Atorvastatina en dosis alta diaria",
+  "Vitamina K2 con vitamina D",
+  "Alendronato semanal",
+  "Ninguno ha demostrado frenarla"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ningún fármaco ha cambiado de forma convincente la historia natural. Estatinas, vitamina K2 y bifosfonatos fallaron en los ensayos.",
+ "pearl": "La lipoproteína(a) es un blanco en estudio.",
+ "trap": "Formular estatina con el fin de frenar la válvula. Se usa por su indicación cardiovascular.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 2 Terapias modificadoras",
+   "texto": "no pharmacologic therapy has convincingly altered the natural history of calcific AS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no redujo la progresión en los ensayos.",
+  "No: el ensayo aleatorizado fue neutro.",
+  "No: no modificó la calcificación valvular.",
+  "Correcta: se hace seguimiento clínico y ecocardiográfico."
+ ]
+},
+{
+ "id": "mi-c859",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis aórtica: moderada en cirugía por otra causa",
+ "difficulty": "dificil",
+ "src": "ejci_ea26",
+ "vignette": "Hombre de 71 años con <span class='hy'>estenosis aórtica moderada</span> asintomática. Será llevado a revascularización coronaria quirúrgica por enfermedad de tres vasos. ¿Qué haces con la válvula?",
+ "options": [
+  "Reemplazarla en la misma cirugía",
+  "Vigilarla con ecocardiograma anual",
+  "Implantarla por catéter antes de la cirugía",
+  "Dilatarla con balón durante la cirugía"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la estenosis moderada, las guías recomiendan el reemplazo solo si el paciente va a cirugía cardíaca por otra indicación.",
+ "pearl": "Los ensayos de implante transcatéter en estenosis moderada siguen en curso; el primero no redujo el desenlace compuesto.",
+ "trap": "Dejarla para después y exponerlo a una segunda esternotomía.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.2 Estenosis moderada",
+   "texto": "recommend AVR in moderate AS only when patients are undergoing cardiac surgery for another indication"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la situación en que la moderada se interviene.",
+  "No: sería adecuado si no fuera a cirugía cardíaca.",
+  "No: no está recomendado en estenosis moderada.",
+  "No: no corrige la válvula de forma duradera."
+ ]
+},
+{
+ "id": "mi-c860",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Estenosis aórtica: descompensación aguda",
+ "difficulty": "dificil",
+ "src": "ejci_ea26",
+ "vignette": "Mujer de 79 años con estenosis aórtica grave en vigilancia, asintomática hace 4 meses. Consulta por <span class='hy'>edema pulmonar y fibrilación auricular nueva</span>. ¿Cómo se clasifica su estado y qué implica?",
+ "options": [
+  "Síndrome valvular estable: seguir la vigilancia",
+  "Síndrome valvular progresivo: control en 6 meses",
+  "Síndrome valvular agudo: peor pronóstico si se retrasa",
+  "Miocardiopatía por taquicardia: controlar la frecuencia"
+ ],
+ "correct": 2,
+ "whyCorrect": "El síndrome valvular agudo incluye edema pulmonar, síncope, clase funcional III–IV, fibrilación auricular nueva o caída de la fracción de eyección mayor de 10%.",
+ "pearl": "Quienes llegan así tienen más del doble de riesgo de muerte, ataque cerebrovascular u hospitalización.",
+ "trap": "Creer que la enfermedad siempre avisa con síntomas leves.",
+ "cita": [
+  {
+   "donde": "European Journal of Clinical Investigation 2026, estenosis aórtica, 3.1 Estenosis grave asintomática",
+   "texto": "patients presenting with AVS who underwent delayed AVR had more than a twofold higher risk of death, stroke, or HF hospitalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ya tiene signos y síntomas.",
+  "No: el progresivo cursa con síntomas leves.",
+  "Correcta: cumple dos criterios de la forma aguda.",
+  "No: la valvulopatía grave explica el cuadro."
+ ]
+},
+{
+ "id": "mi-c861",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Talasemia: microcitosis con ferritina normal",
+ "difficulty": "residencia",
+ "src": "tif_tdt25",
+ "vignette": "Mujer de 26 años, asintomática. Hemoglobina 11,1 g/dl, <span class='hy'>VCM 64 fl, recuento de glóbulos rojos alto</span> y ferritina de 70 ng/ml. ¿Qué examen confirma la sospecha principal?",
+ "options": [
+  "Secuenciación del gen de alfaglobina",
+  "Aspirado de médula ósea con tinción de depósitos de hierro",
+  "Prueba terapéutica con hierro oral",
+  "Separación y medición de fracciones de hemoglobina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Excluida la ferropenia, los índices eritrocitarios y la medición de fracciones de hemoglobina identifican al portador de betatalasemia.",
+ "pearl": "El estudio molecular no es necesario en el portador beta, pero sí para confirmar el alfa.",
+ "trap": "Formular hierro a toda anemia microcítica.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Diagnóstico",
+   "texto": "separation and measurement of hemoglobin fractions, are the basis for the identification of β‐thalassemia carriers"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pide si las fracciones son normales y se sospecha alfa.",
+  "No: es invasivo e innecesario con ferritina normal.",
+  "No: la ferritina descarta la ferropenia.",
+  "Correcta: la hemoglobina A2 elevada confirma el rasgo beta."
+ ]
+},
+{
+ "id": "mi-c862",
+ "tipo": "datos",
+ "topic": "Hematología · Talasemia: meta de transfusión",
+ "difficulty": "dificil",
+ "src": "tif_tdt25",
+ "vignette": "Niña de 9 años con betatalasemia dependiente de transfusión, <span class='hy'>sin cardiopatía ni hematopoyesis extramedular</span>. ¿Qué hemoglobina antes de cada transfusión buscas?",
+ "options": [
+  "7 a 8 g/dl",
+  "9,5 a 10,5 g/dl",
+  "11,5 a 12,5 g/dl",
+  "13 a 15 g/dl"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se transfunde cada 2 a 5 semanas para mantener una hemoglobina pretransfusional de 9,5 a 10,5 g/dl. Así se suprime la eritropoyesis ineficaz sin sobrecargar de hierro.",
+ "pearl": "Con cardiopatía o hematopoyesis extramedular la meta sube a 10–11 g/dl.",
+ "trap": "Aplicar el umbral de 7 g/dl que se usa en el paciente hospitalizado.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Transfusión, recomendación 10",
+   "texto": "targeting a pretransfusion hemoglobin of 9.5–10.5 g/dL"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: permite deformidad ósea y esplenomegalia.",
+  "Correcta: es la meta habitual.",
+  "No: aumenta la carga de hierro sin beneficio.",
+  "No: es el límite después de transfundir."
+ ]
+},
+{
+ "id": "mi-c863",
+ "tipo": "conducta",
+ "topic": "Hematología · Talasemia: sobrecarga de hierro en el corazón",
+ "difficulty": "avanzada",
+ "src": "tif_tdt25",
+ "vignette": "Joven de 17 años con betatalasemia mayor. Ferritina de 1.900 ng/ml, estable, y sin síntomas. Preguntan <span class='hy'>cómo saber si tiene hierro en el corazón</span>. ¿Qué solicitas?",
+ "options": [
+  "Resonancia cardíaca con T2*",
+  "Ferritina cada mes",
+  "Concentración hepática de hierro",
+  "Biopsia endomiocárdica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El T2* miocárdico mide el hierro del corazón y estima el riesgo de falla cardíaca. Se hace cada año desde los 8 a 10 años.",
+ "pearl": "El corazón acumula hierro más tarde que el hígado y también lo pierde más despacio.",
+ "trap": "Confiar en la ferritina o en el hierro hepático para estimar el corazón.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Sobrecarga de hierro, recomendación 5",
+   "texto": "LIC assessment cannot predict (or replace) mT2* assessment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la prueba que lo mide de forma directa y no invasiva.",
+  "No: refleja la tendencia global, no el corazón.",
+  "No: no predice el hierro miocárdico.",
+  "No: es invasiva y no hace falta."
+ ]
+},
+{
+ "id": "mi-c864",
+ "tipo": "conducta",
+ "topic": "Hematología · Talasemia: opción curativa",
+ "difficulty": "dificil",
+ "src": "tif_tdt25",
+ "vignette": "Niño de 5 años con betatalasemia dependiente de transfusión, bien quelado y sin daño orgánico. Tiene un <span class='hy'>hermano sano HLA idéntico</span>. ¿Qué recomiendas a la familia?",
+ "options": [
+  "Luspatercept desde ahora",
+  "Esplenectomía y seguir con las transfusiones",
+  "Trasplante de progenitores hematopoyéticos",
+  "Esperar la terapia génica a los 12 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "El trasplante se ofrece a edad temprana, antes de que aparezcan complicaciones por hierro, si hay donante HLA idéntico.",
+ "pearl": "Hasta los 14 años con hermano idéntico, el trasplante sigue siendo la opción curativa preferida.",
+ "trap": "Esperar a que haya complicaciones para plantear el trasplante.",
+ "cita": [
+  {
+   "donde": "Guía TIF 2025, betatalasemia dependiente de transfusión, Trasplante, recomendación 1",
+   "texto": "should be offered to TDT patients and their parents at an early age, before complications due to iron overload develop"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda en adultos y no cura.",
+  "No: no cura y aumenta infecciones y trombosis.",
+  "Correcta: es curativo y tiene el mejor resultado a esta edad.",
+  "No: retrasa una curación disponible."
+ ]
+},
+{
+ "id": "mi-c865",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Acidosis tubular renal: cálculos y debilidad",
+ "difficulty": "residencia",
+ "src": "ijem_atr26",
+ "vignette": "Mujer de 39 años con ojo y boca secos, cálculos renales y debilidad. Potasio 2,4 mEq/l, bicarbonato 13 mEq/l, cloro alto, <span class='hy'>brecha aniónica normal y pH urinario de 6,8</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Acidosis tubular renal distal",
+  "Acidosis tubular renal proximal",
+  "Acidosis tubular renal tipo 4",
+  "Diarrea crónica por laxantes"
+ ],
+ "correct": 0,
+ "whyCorrect": "Orina alcalina en plena acidosis indica que el túbulo distal no secreta hidrogeniones. Hipopotasemia y cálculos completan el cuadro.",
+ "pearl": "El síndrome de Sjögren es una causa clásica en la mujer adulta.",
+ "trap": "Llamarla proximal por el potasio bajo, que está en ambas.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Tipo 1",
+   "texto": "the presence of inappropriately alkaline urine (pH > 5.3) in the presence of moderate-to-severe metabolic acidosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: pH urinario alto, potasio bajo y cálculos.",
+  "No: con bicarbonato tan bajo la orina se acidifica.",
+  "No: cursa con potasio alto.",
+  "No: el riñón acidificaría la orina y no habría síndrome seco que lo explique."
+ ]
+},
+{
+ "id": "mi-c866",
+ "tipo": "datos",
+ "topic": "Nefrología · Acidosis tubular renal: brecha aniónica urinaria",
+ "difficulty": "dificil",
+ "src": "ijem_atr26",
+ "vignette": "Hombre de 50 años con acidosis metabólica, cloro alto y brecha aniónica normal. En orina: sodio 20, potasio 15 y <span class='hy'>cloro 80 mmol/l</span>. ¿Qué te dice la brecha aniónica urinaria?",
+ "options": [
+  "Es positiva: apoya una causa tubular distal",
+  "Es positiva: apoya una acidosis tipo 4",
+  "Es negativa: confirma una causa proximal",
+  "Es negativa: apoya una pérdida intestinal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sodio más potasio menos cloro da −45. El riñón excreta amonio como debe, lo que orienta a una pérdida digestiva de bicarbonato.",
+ "pearl": "Una brecha negativa no descarta la forma proximal.",
+ "trap": "Olvidar que el amonio no se mide: se infiere por el cloro que lo acompaña.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Paso 2",
+   "texto": "A negative UAG indicates appropriate renal response to acidosis and suggests extrarenal bicarbonate loss"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cálculo da un valor negativo.",
+  "No: el cálculo da un valor negativo.",
+  "No: es compatible, pero no la confirma.",
+  "Correcta: 20 + 15 − 80 = −45."
+ ]
+},
+{
+ "id": "mi-c867",
+ "tipo": "conducta",
+ "topic": "Nefrología · Acidosis tubular renal: elección del álcali",
+ "difficulty": "dificil",
+ "src": "ijem_atr26",
+ "vignette": "Mujer de 28 años con acidosis tubular renal distal. Tiene <span class='hy'>potasio de 3,0 mEq/l, nefrocalcinosis e hipocitraturia</span>. ¿Qué tratamiento eliges?",
+ "options": [
+  "Bicarbonato de sodio",
+  "Citrato de potasio",
+  "Hidroclorotiazida",
+  "Fludrocortisona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El citrato de potasio corrige la acidosis, repone potasio y sube el citrato urinario, que protege de los cálculos.",
+ "pearl": "La dosis inicial es de 2 a 4 mEq/kg/día. La forma proximal necesita mucho más: 10 a 15.",
+ "trap": "Usar bicarbonato de sodio: la carga de sodio aumenta la calciuria.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Manejo del tipo 1",
+   "texto": "Potassium citrate is preferred over sodium bicarbonate because administration of sodium bicarbonate raises extracellular fluid volume and increases hypercalciuria"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el calcio en la orina.",
+  "Correcta: corrige los tres problemas.",
+  "No: baja más el potasio.",
+  "No: se usa en la prueba diagnóstica y baja el potasio."
+ ]
+},
+{
+ "id": "mi-c868",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Acidosis tubular renal: potasio alto en el diabético",
+ "difficulty": "residencia",
+ "src": "ijem_atr26",
+ "vignette": "Hombre de 63 años con diabetes de 18 años, TFG de 48 ml/min y sin medicamentos que alteren el potasio. Tiene <span class='hy'>potasio de 5,9 mEq/l, bicarbonato de 18</span> y brecha aniónica normal. ¿Cuál es el mecanismo más probable?",
+ "options": [
+  "Defecto de la bomba de hidrogeniones distal",
+  "Pérdida proximal de bicarbonato",
+  "Hipoaldosteronismo hiporreninémico",
+  "Retención de ácidos orgánicos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La acidosis tubular tipo 4 se debe a falta de aldosterona o resistencia a ella. La nefropatía diabética es su causa más común.",
+ "pearl": "Los IECA, ARA II, AINE, heparina y trimetoprim la causan o la empeoran.",
+ "trap": "Atribuir el potasio a la falla renal cuando la TFG aún es suficiente.",
+ "cita": [
+  {
+   "donde": "Indian Journal of Endocrinology and Metabolism 2026, acidosis tubular renal, Introducción",
+   "texto": "most often resulting from diabetic nephropathy with hyporeninemic hypoaldosteronism"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: cursa con potasio bajo.",
+  "No: cursa con potasio bajo.",
+  "Correcta: explica el potasio alto con acidosis leve.",
+  "No: la brecha aniónica estaría elevada."
+ ]
+},
+{
+ "id": "mi-c869",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Histoplasmosis: úlceras y pancitopenia en VIH",
+ "difficulty": "residencia",
+ "src": "lhiv_histo26",
+ "vignette": "Hombre de 33 años con VIH sin tratamiento y CD4 de 40. Lleva 5 semanas con fiebre y pérdida de peso. Tiene hepatoesplenomegalia, pancitopenia, LDH muy alta y <span class='hy'>úlceras orales con pápulas en la cara</span>. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Leishmaniasis visceral",
+  "Histoplasmosis diseminada",
+  "Tuberculosis miliar",
+  "Linfoma no Hodgkin de alto grado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Fiebre, compromiso reticuloendotelial y lesiones mucocutáneas en VIH avanzado orientan a histoplasmosis. En América Latina las lesiones de piel y mucosas son un rasgo predominante.",
+ "pearl": "Puede complicarse con crisis suprarrenal o síndrome hemofagocítico.",
+ "trap": "Empezar tratamiento antituberculoso sin buscar el hongo.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Presentación clínica",
+   "texto": "The presence of oropharyngeal ulcers and skin lesions could help to differentiate histoplasmosis from other opportunistic infections"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no suele dar úlceras orales con pápulas faciales.",
+  "Correcta: las lesiones mucocutáneas inclinan el diagnóstico.",
+  "No: se parece y puede coexistir, pero explica menos las lesiones.",
+  "No: es posible, pero menos probable con este conjunto."
+ ]
+},
+{
+ "id": "mi-c870",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: prueba inicial",
+ "difficulty": "dificil",
+ "src": "lhiv_histo26",
+ "vignette": "Mujer de 37 años con VIH avanzado, fiebre, citopenias y sospecha de histoplasmosis diseminada. El laboratorio dispone de varias pruebas. ¿Cuál da <span class='hy'>el resultado más rápido y sensible</span>?",
+ "options": [
+  "Anticuerpos por inmunodifusión",
+  "Cultivo de médula ósea",
+  "Beta-D-glucano en suero",
+  "Antígeno en orina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El antígeno en orina es rápido, no invasivo y muy sensible cuando la carga fúngica es alta, como en el VIH avanzado.",
+ "pearl": "El cultivo confirma, pero puede tardar hasta 6 semanas.",
+ "trap": "Descartar la enfermedad con una serología negativa: en VIH avanzado suele ser falsamente negativa.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Resumen",
+   "texto": "antigen tests are highly sensitive and specific and provide the best tool for early diagnosis of disseminated histoplasmosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la respuesta de anticuerpos es pobre en VIH avanzado.",
+  "No: es específico, pero demora semanas.",
+  "No: es poco específico.",
+  "Correcta: mejor rendimiento y velocidad."
+ ]
+},
+{
+ "id": "mi-c871",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: forma grave",
+ "difficulty": "dificil",
+ "src": "lhiv_histo26",
+ "vignette": "Hombre de 30 años con VIH e histoplasmosis diseminada confirmada. Está <span class='hy'>hipotenso, con falla renal y trombocitopenia</span>. ¿Qué tratamiento de inducción inicias?",
+ "options": [
+  "Anfotericina B liposomal",
+  "Itraconazol oral con dosis de carga",
+  "Fluconazol intravenoso en dosis alta",
+  "Anfotericina B desoxicolato"
+ ],
+ "correct": 0,
+ "whyCorrect": "La inducción de la forma moderada a grave es anfotericina B liposomal por 2 semanas. Es más eficaz y segura que el desoxicolato.",
+ "pearl": "Luego se da itraconazol hasta completar al menos 12 meses.",
+ "trap": "Usar itraconazol desde el inicio, que solo sirve en la enfermedad leve.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Tratamiento",
+   "texto": "which has a superior efficacy and safety profile compared with amphotericin B deoxycholate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: primera línea en enfermedad grave.",
+  "No: se reserva para la forma leve y la consolidación.",
+  "No: es menos eficaz contra este hongo.",
+  "No: es más tóxica, sobre todo con falla renal."
+ ]
+},
+{
+ "id": "mi-c872",
+ "tipo": "conducta",
+ "topic": "Infectología · Histoplasmosis: coinfección con tuberculosis",
+ "difficulty": "avanzada",
+ "src": "lhiv_histo26",
+ "vignette": "Mujer de 42 años con VIH, en consolidación con itraconazol por histoplasmosis. Le diagnostican <span class='hy'>tuberculosis pulmonar sensible</span>. ¿Cuál es el principal ajuste que debes considerar?",
+ "options": [
+  "Suspender el itraconazol durante la tuberculosis",
+  "Reducir la dosis de itraconazol a la mitad",
+  "Cambiar la rifampicina por rifabutina",
+  "Cambiar la isoniazida por moxifloxacina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La rifampicina induce CYP3A4 y baja cerca de 90% el itraconazol. La rifabutina induce mucho menos.",
+ "pearl": "El efavirenz también reduce el itraconazol.",
+ "trap": "Combinar los esquemas estándar sin revisar interacciones.",
+ "cita": [
+  {
+   "donde": "The Lancet HIV 2026, histoplasmosis, Coinfección con tuberculosis",
+   "texto": "Rifampicin is a potent CYP3A4 inducer and co-administration with itraconazole markedly reduces (around 90%) itraconazole levels"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: deja sin tratamiento la histoplasmosis.",
+  "No: empeora la exposición, que ya caería.",
+  "Correcta: conserva ambos tratamientos.",
+  "No: la isoniazida no es la que causa la interacción."
+ ]
+},
+{
+ "id": "mi-c873",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipopotasemia: hipopotasemia que no corrige",
+ "difficulty": "residencia",
+ "src": "med_hipok22",
+ "vignette": "Hombre de 58 años que toma furosemida, con diarrea. Tiene potasio de 2,7 mEq/l. Tras <span class='hy'>dos días de cloruro de potasio en dosis adecuada sigue en 2,8</span>. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis de potasio",
+  "Medir y corregir el magnesio",
+  "Agregar bicarbonato de sodio",
+  "Pedir renina y aldosterona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El déficit de magnesio impide corregir el potasio, porque mantiene su pérdida renal. Diuréticos de asa y diarrea bajan ambos.",
+ "pearl": "El magnesio se corrige antes de reponer el potasio.",
+ "trap": "Subir la dosis de potasio una y otra vez.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.6 Manejo",
+   "texto": "deficiency may prevent the correction of hypokalemia"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: seguirá perdiéndose por la orina.",
+  "Correcta: es una causa corregible de falta de respuesta.",
+  "No: desplaza potasio a la célula y lo baja más.",
+  "No: hay una causa evidente que resolver primero."
+ ]
+},
+{
+ "id": "mi-c874",
+ "tipo": "datos",
+ "topic": "Nefrología · Hipopotasemia: origen de la pérdida",
+ "difficulty": "dificil",
+ "src": "med_hipok22",
+ "vignette": "Mujer de 24 años con debilidad y potasio de 2,6 mEq/l. Niega vómito y medicamentos. El <span class='hy'>potasio en orina al azar es de 9 mEq/l</span>. ¿Qué causa es la más compatible?",
+ "options": [
+  "Uso oculto de diuréticos",
+  "Hiperaldosteronismo primario",
+  "Síndrome de Gitelman",
+  "Abuso de laxantes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Un potasio urinario menor de 20 mEq/l indica que el riñón ahorra potasio: la pérdida es extrarrenal.",
+ "pearl": "Un valor mayor de 20 mEq/l sugiere pérdida renal.",
+ "trap": "Buscar enfermedades suprarrenales antes de mirar el potasio urinario.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.5.1 Excreción de potasio",
+   "texto": "20 mEq/L suggests extrarenal etiology"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el potasio urinario estaría alto mientras actúan.",
+  "No: aumenta la excreción renal de potasio.",
+  "No: es una pérdida renal.",
+  "Correcta: pérdida intestinal con riñón que conserva potasio."
+ ]
+},
+{
+ "id": "mi-c875",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipopotasemia: acidosis y potasio bajo",
+ "difficulty": "avanzada",
+ "src": "med_hipok22",
+ "vignette": "Hombre de 36 años con acidosis tubular distal. Llega con parálisis flácida, <span class='hy'>potasio de 1,9 mEq/l y bicarbonato de 10 mEq/l</span>. ¿Qué corriges primero?",
+ "options": [
+  "El potasio, y después la acidosis",
+  "La acidosis, y después el potasio",
+  "Ambos en la misma infusión",
+  "La acidosis, con hiperventilación asistida"
+ ],
+ "correct": 0,
+ "whyCorrect": "El bicarbonato mete potasio a la célula. Si se da primero, baja aún más un potasio que ya es peligroso.",
+ "pearl": "Con infusión rápida de potasio se requiere vía central y monitoreo electrocardiográfico continuo.",
+ "trap": "Dar bicarbonato de inmediato por el pH bajo.",
+ "cita": [
+  {
+   "donde": "Medicina 2022, hipopotasemia en diabetes, 3.6 Manejo",
+   "texto": "correction of hypokalemia should be performed before administration of bicarbonate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita que el potasio caiga más.",
+  "No: el bicarbonato bajaría aún más el potasio.",
+  "No: el bicarbonato simultáneo anula parte de la reposición.",
+  "No: la alcalosis también baja el potasio."
+ ]
+},
+{
+ "id": "mi-c876",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artrosis: dolor de rodilla mecánico",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 63 años con obesidad. Tiene dolor en la rodilla derecha al subir escaleras desde hace 2 años y <span class='hy'>rigidez matutina de 15 minutos</span>. Hay crépito y dolor en la línea articular, sin calor. ¿Qué necesitas para hacer el diagnóstico?",
+ "options": [
+  "Radiografía de rodilla con apoyo",
+  "Los datos clínicos que ya tienes",
+  "Resonancia magnética de la rodilla",
+  "Factor reumatoide y anti-CCP"
+ ],
+ "correct": 1,
+ "whyCorrect": "El diagnóstico de artrosis es clínico. La imagen se reserva para una presentación atípica o si se sospecha otra enfermedad.",
+ "pearl": "La rigidez de la artrosis de rodilla suele durar menos de 30 minutos; la de la artritis reumatoide, más.",
+ "trap": "Pedir una radiografía de rutina: los síntomas pueden aparecer años antes de los cambios.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Diagnóstico",
+   "texto": "the diagnosis can be made based on the clinical symptoms and signs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la imagen de elección cuando hay duda, que aquí no existe.",
+  "Correcta: el cuadro es típico y no hay signos de alarma.",
+  "No: es de segunda línea cuando persiste la incertidumbre.",
+  "No: no hay sinovitis ni rigidez prolongada."
+ ]
+},
+{
+ "id": "mi-c877",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artrosis: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Hombre de 66 años con artrosis de rodilla e índice de masa corporal de 33. Le molesta para caminar y <span class='hy'>aún no ha recibido ningún tratamiento</span>. ¿Con qué empiezas?",
+ "options": [
+  "Glucosamina con condroitina por 6 meses",
+  "Infiltración de corticoide",
+  "Acetaminofén en horario fijo",
+  "Ejercicio, educación y bajar de peso"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento central es educación, ejercicio y pérdida de peso. Los medicamentos se agregan si no bastan.",
+ "pearl": "Para que el ejercicio funcione se requieren unas 12 sesiones, dos por semana.",
+ "trap": "Limitarse a formular un analgésico.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Manejo",
+   "texto": "International consensus on first-line treatments for patients with knee and hip OA includes patient education, exercises and lifestyle changes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no ha mostrado beneficio clínico relevante.",
+  "No: es de segunda línea y de efecto corto.",
+  "No: su eficacia es limitada.",
+  "Correcta: es la primera línea en rodilla y cadera."
+ ]
+},
+{
+ "id": "mi-c878",
+ "tipo": "conducta",
+ "topic": "Reumatología · Artrosis: analgesia con riesgo cardiovascular",
+ "difficulty": "dificil",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 72 años con artrosis de rodilla, hipertensión y <span class='hy'>antecedente de úlcera gástrica</span>. Hace ejercicio desde hace 4 meses y sigue con dolor. ¿Qué analgésico eliges?",
+ "options": [
+  "Antiinflamatorio tópico",
+  "Antiinflamatorio oral diario",
+  "Tramadol",
+  "Colchicina"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antiinflamatorio tópico alivia de forma similar al oral y es más seguro, lo que pesa en una persona mayor con úlcera e hipertensión.",
+ "pearl": "Si se usa la vía oral, se da la menor dosis por el menor tiempo.",
+ "trap": "Pasar directo al opioide por temor al antiinflamatorio.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Intervenciones farmacológicas",
+   "texto": "of a similar magnitude to oral NSAIDs and had a better safety profile"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: igual alivio con menos efectos sistémicos.",
+  "No: aumenta el riesgo de sangrado y la presión.",
+  "No: solo tiene recomendación condicional y más efectos adversos.",
+  "No: no ha mostrado beneficio en artrosis."
+ ]
+},
+{
+ "id": "mi-c879",
+ "tipo": "datos",
+ "topic": "Reumatología · Artrosis: infiltración articular",
+ "difficulty": "avanzada",
+ "src": "nrdp_oa25",
+ "vignette": "Hombre de 69 años con artrosis de rodilla y dolor pese a ejercicio y antiinflamatorio. Le propones un <span class='hy'>corticoide intraarticular</span> y pregunta cuánto le va a durar. ¿Qué le dices?",
+ "options": [
+  "Hasta 6 días",
+  "Hasta 6 semanas",
+  "Hasta 6 meses",
+  "Hasta 2 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "El corticoide intraarticular mejora el dolor y la función hasta por 6 semanas. Es útil para un brote, no como plan a largo plazo.",
+ "pearl": "Las infiltraciones cada 12 semanas por 2 años se asociaron a pérdida de volumen de cartílago.",
+ "trap": "Repetirlo de forma indefinida.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Intervenciones farmacológicas",
+   "texto": "caused functional improvement for up to 6 weeks compared with intra-articular saline"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el efecto dura más.",
+  "Correcta: es el beneficio demostrado frente a solución salina.",
+  "No: no se ha demostrado un efecto tan largo.",
+  "No: ese plazo se estudió para ver el cartílago."
+ ]
+},
+{
+ "id": "mi-c880",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Artrosis: artrosis de manos",
+ "difficulty": "residencia",
+ "src": "nrdp_oa25",
+ "vignette": "Mujer de 59 años con aumento de volumen <span class='hy'>duro en las interfalángicas distales</span> de varios dedos. La rigidez dura 10 minutos. No hay compromiso de muñecas ni de metacarpofalángicas. ¿Qué diagnóstico haces?",
+ "options": [
+  "Artritis reumatoide seronegativa",
+  "Artritis psoriásica",
+  "Artrosis nodal de manos",
+  "Gota tofácea"
+ ],
+ "correct": 2,
+ "whyCorrect": "El crecimiento óseo de las interfalángicas distales son los nódulos de Heberden. En las proximales se llaman nódulos de Bouchard.",
+ "pearl": "La artritis reumatoide respeta las interfalángicas distales.",
+ "trap": "Pedir un perfil reumatológico completo ante un cuadro típico.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2025, artrosis, Examen físico",
+   "texto": "observable as bony swellings at finger joints"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: compromete muñecas y metacarpofalángicas, con rigidez prolongada.",
+  "No: el aumento sería blando, con cambios en uñas o piel.",
+  "Correcta: los nódulos de Heberden son muy específicos.",
+  "No: los tofos no se limitan a este patrón."
+ ]
+},
+{
+ "id": "mi-c881",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fibromialgia: criterios diagnósticos",
+ "difficulty": "residencia",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 41 años con dolor en cuello, espalda, brazos y piernas desde hace 3 años. Duerme mal, está fatigada y olvida cosas. Examen sin sinovitis; <span class='hy'>PCR, TSH y hemograma normales</span>. ¿Qué diagnóstico haces?",
+ "options": [
+  "Polimialgia reumática",
+  "Fibromialgia",
+  "Miopatía inflamatoria",
+  "Espondiloartritis axial"
+ ],
+ "correct": 1,
+ "whyCorrect": "Dolor en al menos cuatro de cinco regiones, junto con fatiga, sueño no reparador y fallas cognitivas, define la fibromialgia.",
+ "pearl": "Los puntos dolorosos ya no se exigen.",
+ "trap": "Seguir pidiendo exámenes: los de tamizaje son PCR, VSG, TSH, hemograma y pruebas hepáticas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Criterios ACR",
+   "texto": "pain is indicated in at least four of five regions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aparece después de los 50 años y eleva los reactantes.",
+  "Correcta: dolor generalizado con síntomas centrales.",
+  "No: causa debilidad y eleva las enzimas musculares.",
+  "No: da dolor lumbar inflamatorio."
+ ]
+},
+{
+ "id": "mi-c882",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Fibromialgia: con otra enfermedad reumática",
+ "difficulty": "dificil",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 52 años con artritis reumatoide en remisión. Sigue con dolor en todo el cuerpo, sueño no reparador y <span class='hy'>molestia con la luz y los olores</span>. No tiene articulaciones inflamadas. ¿Cómo interpretas el cuadro?",
+ "options": [
+  "Actividad subclínica: escalar el biológico",
+  "No puede ser fibromialgia si tiene artritis",
+  "Neuropatía de fibras finas: biopsia de piel",
+  "Fibromialgia asociada a la artritis"
+ ],
+ "correct": 3,
+ "whyCorrect": "La fibromialgia no es un diagnóstico de exclusión: se diagnostica aunque exista otra enfermedad.",
+ "pearl": "El estímulo doloroso repetido sensibiliza el sistema nervioso central.",
+ "trap": "Escalar la inmunosupresión por un dolor que no es inflamatorio.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Diagnóstico",
+   "texto": "fibromyalgia is not a diagnosis of exclusion and should be diagnosed irrespective of other diagnoses"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay signos de inflamación.",
+  "No: con frecuencia coexisten.",
+  "No: es un hallazgo inespecífico que no cambia el manejo.",
+  "Correcta: explica el dolor con sensibilidad a estímulos."
+ ]
+},
+{
+ "id": "mi-c883",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: primera línea de manejo",
+ "difficulty": "residencia",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 38 años con diagnóstico reciente de fibromialgia. Pregunta <span class='hy'>cuál es la medida más eficaz</span> para sentirse mejor. ¿Qué le recomiendas?",
+ "options": [
+  "Reposo en los días de dolor",
+  "Naproxeno dos veces al día",
+  "Actividad física gradual",
+  "Tramadol según el dolor"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las medidas no farmacológicas son las más eficaces. El ejercicio tuvo un efecto grande sobre el dolor.",
+ "pearl": "Se empieza con poca intensidad y se avanza despacio, porque el exceso empeora los síntomas.",
+ "trap": "Empezar por un medicamento y olvidar la educación y el ejercicio.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Puntos clave",
+   "texto": "are the most effective treatments"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el reposo prolongado perpetúa el dolor.",
+  "No: los antiinflamatorios no ayudan en la fibromialgia.",
+  "Correcta: se acompaña de educación y mejor sueño.",
+  "No: los opioides deben evitarse."
+ ]
+},
+{
+ "id": "mi-c884",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: medicamento con insomnio",
+ "difficulty": "dificil",
+ "src": "nejm_fibro26",
+ "vignette": "Mujer de 45 años con fibromialgia. Hace yoga y terapia cognitivo-conductual, pero <span class='hy'>persisten el insomnio y el dolor</span>. No toma medicamentos. ¿Qué agregas primero?",
+ "options": [
+  "Amitriptilina en dosis baja de noche",
+  "Oxicodona de liberación prolongada",
+  "Prednisona en ciclo corto de dos semanas",
+  "Citalopram en la mañana"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un tricíclico nocturno en dosis baja mejora el sueño y la fatiga. Se sube despacio según la respuesta.",
+ "pearl": "Alternativas: duloxetina, milnaciprán o pregabalina.",
+ "trap": "Usar un inhibidor selectivo de serotonina: su efecto en el dolor es menor que el de los duales.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Tratamiento farmacológico",
+   "texto": "Tricyclic drugs can be of benefit, especially if a single dose is given a few hours before bedtime"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: trata el sueño y el dolor.",
+  "No: los opioides pueden empeorar el dolor y aumentan la mortalidad.",
+  "No: no es una enfermedad inflamatoria.",
+  "No: es menos eficaz por su escasa acción noradrenérgica."
+ ]
+},
+{
+ "id": "mi-c885",
+ "tipo": "conducta",
+ "topic": "Reumatología · Fibromialgia: solicitud de opioide",
+ "difficulty": "avanzada",
+ "src": "nejm_fibro26",
+ "vignette": "Hombre de 43 años con fibromialgia y lumbalgia crónica. La resonancia muestra una <span class='hy'>protrusión discal leve</span> y el examen neurológico es normal. Pide cirugía o un opioide. ¿Qué haces?",
+ "options": [
+  "Remitir a neurocirugía para discectomía",
+  "Iniciar oxicodona con control mensual",
+  "Infiltrar corticoide epidural",
+  "Iniciar tricíclico nocturno y ejercicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dolor es nociplástico. Ni la cirugía ni los opioides lo corrigen, y los opioides pueden aumentar la sensibilidad al dolor.",
+ "pearl": "El uso de opioides casi duplica la mortalidad por cualquier causa.",
+ "trap": "Operar una imagen que no explica los síntomas.",
+ "cita": [
+  {
+   "donde": "NEJM 2026, fibromialgia, Puntos clave",
+   "texto": "drugs and opioid agents are not useful, and opioids may be harmful"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay déficit y la imagen no explica el dolor generalizado.",
+  "No: aumenta el riesgo sin mejorar.",
+  "No: no actúa sobre el mecanismo del dolor.",
+  "Correcta: actúa sobre la sensibilización central."
+ ]
+},
+{
+ "id": "mi-c886",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Esclerosis sistémica: Raynaud que sugiere enfermedad",
+ "difficulty": "residencia",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 36 años con fenómeno de Raynaud desde hace un año, dedos hinchados y reflujo. Los <span class='hy'>anticuerpos antinucleares son positivos</span>. No hay engrosamiento de la piel. ¿Qué examen ayuda más a definir si hay esclerosis sistémica?",
+ "options": [
+  "Biopsia de piel",
+  "Capilaroscopia periungueal",
+  "Electromiografía",
+  "Ecografía Doppler arterial"
+ ],
+ "correct": 1,
+ "whyCorrect": "La capilaroscopia distingue el Raynaud primario del secundario y es central para el diagnóstico temprano.",
+ "pearl": "Señales tempranas: Raynaud, dedos hinchados, antinucleares, anticuerpo específico y capilaroscopia anormal.",
+ "trap": "Esperar a que aparezca el endurecimiento de la piel.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Diagnóstico",
+   "texto": "should be performed as part of initial SSc assessment and when a diagnosis of SSc is suspected"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se requiere para el diagnóstico.",
+  "Correcta: muestra el daño microvascular característico.",
+  "No: sirve si hay sospecha de miopatía.",
+  "No: evalúa vasos grandes."
+ ]
+},
+{
+ "id": "mi-c887",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: crisis renal",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 47 años con esclerosis sistémica difusa de un año y anti-ARN polimerasa III. Presenta cefalea, <span class='hy'>presión de 198/116 mm Hg y creatinina de 2,9 mg/dl</span>; antes era normal. ¿Qué inicias?",
+ "options": [
+  "Metilprednisolona en pulsos",
+  "Ciclofosfamida intravenosa",
+  "Captopril y subir la dosis",
+  "Recambio plasmático"
+ ],
+ "correct": 2,
+ "whyCorrect": "La crisis renal se trata de inmediato con un IECA, que se sube hasta la dosis máxima aunque la creatinina esté alta.",
+ "pearl": "Factores de riesgo: enfermedad difusa temprana, anti-ARN polimerasa III y corticoides en dosis altas.",
+ "trap": "Suspender o evitar el IECA por la elevación de la creatinina.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Crisis renal",
+   "texto": "ACEi should be initiated or continued in all cases of diagnosed SRC and up titrated to maximum therapeutic dose"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: los corticoides se asocian con esta complicación.",
+  "No: no controla la crisis hipertensiva.",
+  "Correcta: es la base del tratamiento agudo.",
+  "No: se usa en otras microangiopatías trombóticas."
+ ]
+},
+{
+ "id": "mi-c888",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: tamizaje pulmonar al diagnóstico",
+ "difficulty": "residencia",
+ "src": "bsr_ssc24",
+ "vignette": "Hombre de 50 años con esclerosis sistémica recién diagnosticada. <span class='hy'>No tiene tos ni disnea</span> y la radiografía de tórax es normal. ¿Cómo evalúas el pulmón?",
+ "options": [
+  "Repetir la radiografía cada año",
+  "Espirometría si aparece disnea",
+  "Lavado broncoalveolar inicial",
+  "Tomografía y función pulmonar"
+ ],
+ "correct": 3,
+ "whyCorrect": "A toda persona con esclerosis sistémica se le hace tomografía y pruebas de función pulmonar con difusión al diagnóstico, aunque no tenga síntomas.",
+ "pearl": "Si hay compromiso, las pruebas de función se repiten cada 3 a 6 meses en los primeros años.",
+ "trap": "Confiar en la radiografía: puede ser normal al inicio.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Enfermedad pulmonar intersticial",
+   "texto": "All SSc cases should be screened for ILD with baseline chest HRCT and PFTs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es poco sensible.",
+  "No: llega tarde al diagnóstico.",
+  "No: no se usa como tamizaje.",
+  "Correcta: es el tamizaje inicial para todos."
+ ]
+},
+{
+ "id": "mi-c889",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: hipertensión pulmonar",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 61 años con esclerosis sistémica limitada de 12 años. Está asintomática. <span class='hy'>¿Cada cuánto</span> se busca hipertensión arterial pulmonar?",
+ "options": [
+  "Cada 6 meses",
+  "Cada año",
+  "Cada 3 años",
+  "Cuando haya disnea"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tamizaje es anual con función pulmonar, ecocardiograma y NT-proBNP.",
+ "pearl": "El diagnóstico se confirma con cateterismo derecho.",
+ "trap": "Dejar de buscarla en la forma limitada, donde también aparece.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Hipertensión pulmonar",
+   "texto": "Screening for PAH should be undertaken in all people with SSc on an annual basis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda tan frecuente sin síntomas.",
+  "Correcta: se hace en todas las personas con la enfermedad.",
+  "No: aparece en 1 a 2% por año.",
+  "No: la disnea es un signo tardío."
+ ]
+},
+{
+ "id": "mi-c890",
+ "tipo": "conducta",
+ "topic": "Reumatología · Esclerosis sistémica: úlceras digitales",
+ "difficulty": "dificil",
+ "src": "bsr_ssc24",
+ "vignette": "Mujer de 44 años con esclerosis sistémica y Raynaud tratado con nifedipino. Presenta <span class='hy'>dos úlceras en los pulpejos</span>, sin infección ni necrosis. ¿Qué agregas?",
+ "options": [
+  "Sildenafil",
+  "Bosentán",
+  "Warfarina",
+  "Prednisona"
+ ],
+ "correct": 0,
+ "whyCorrect": "El sildenafil es la primera línea para cicatrizar las úlceras digitales y prevenir nuevas. El bosentán queda como segunda línea.",
+ "pearl": "La necrosis nueva o la isquemia crítica es una urgencia.",
+ "trap": "Mantener solo el calcioantagonista cuando ya hay úlceras.",
+ "cita": [
+  {
+   "donde": "Guía BSR 2024, esclerosis sistémica, Úlceras digitales",
+   "texto": "is recommended as first-line agent in DU healing and secondary prevention and bosentan as second-line treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: favorece la cicatrización y previene la recurrencia.",
+  "No: se usa si falla o no se tolera la primera línea.",
+  "No: no trata la vasculopatía digital.",
+  "No: aumenta el riesgo de crisis renal."
+ ]
+},
+{
+ "id": "mi-c891",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: paciente que ya dejó el gluten",
+ "difficulty": "dificil",
+ "src": "jama_celiaca26",
+ "vignette": "Hombre de 33 años que <span class='hy'>dejó el gluten hace 8 meses</span> y mejoró. Quiere saber si tiene enfermedad celíaca y no desea volver a consumirlo. La antitransglutaminasa es negativa. ¿Qué examen aporta más ahora?",
+ "options": [
+  "Repetir la antitransglutaminasa",
+  "Endoscopia con biopsia duodenal",
+  "Tipificación de HLA",
+  "Anticuerpos antiendomisio"
+ ],
+ "correct": 2,
+ "whyCorrect": "El HLA no cambia con la dieta. Si no tiene los haplotipos asociados, la enfermedad es muy improbable.",
+ "pearl": "Para confirmar el diagnóstico tendría que reintroducir el gluten antes de las pruebas.",
+ "trap": "Descartar la enfermedad con una serología tomada sin consumir gluten.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Prueba genética",
+   "texto": "is helpful to exclude celiac disease in patients already consuming a gluten-free diet"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: seguirá negativa mientras no coma gluten.",
+  "No: la mucosa puede haberse recuperado.",
+  "Correcta: su valor predictivo negativo se acerca a 100%.",
+  "No: también se negativizan con la dieta."
+ ]
+},
+{
+ "id": "mi-c892",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: niño con títulos muy altos",
+ "difficulty": "avanzada",
+ "src": "jama_celiaca26",
+ "vignette": "Niño de 7 años con diarrea y baja talla. IgA total normal y antitransglutaminasa IgA <span class='hy'>14 veces el límite superior</span>. No tiene otras enfermedades. Los padres prefieren evitar la endoscopia. ¿Qué haces?",
+ "options": [
+  "Iniciar la dieta y repetir la serología",
+  "Antiendomisio IgA en una segunda muestra",
+  "Biopsia duodenal antes de iniciar la dieta",
+  "Tipificar HLA para confirmar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de 18 años se puede diagnosticar sin biopsia si el título es de 10 veces el límite o más y el antiendomisio es positivo en otra muestra.",
+ "pearl": "No aplica si hay déficit de IgA ni en ciertas enfermedades autoinmunes o cromosómicas.",
+ "trap": "Retirar el gluten antes de completar la confirmación.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Diagnóstico serológico en niños",
+   "texto": "and a positive endomysial IgA is obtained on a second blood draw"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dieta altera la prueba confirmatoria.",
+  "Correcta: completa los criterios sin endoscopia.",
+  "No: con este título existe una vía sin biopsia.",
+  "No: tener el haplotipo no confirma la enfermedad."
+ ]
+},
+{
+ "id": "mi-c893",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Enfermedad celíaca: adulto con títulos altos",
+ "difficulty": "avanzada",
+ "src": "jama_celiaca26",
+ "vignette": "Un hombre de 57 años baja de peso y evacúa líquido cuatro veces al día. Su serología celíaca sale <span class='hy'>muy elevada, 12 veces lo normal</span>. Pregunta si puede empezar la dieta hoy mismo. ¿Qué le recomiendas?",
+ "options": [
+  "Dieta sin gluten y control en 6 meses",
+  "Repetir la serología en 3 meses",
+  "Antiendomisio y diagnóstico sin biopsia",
+  "Endoscopia con biopsias de duodeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "Por encima de los 45 años se recomienda la endoscopia, aunque el título sea alto, para confirmar y buscar otras causas como cáncer.",
+ "pearl": "La histología muestra linfocitos intraepiteliales aumentados y atrofia de vellosidades.",
+ "trap": "Extender a todas las edades la vía sin biopsia de los niños.",
+ "cita": [
+  {
+   "donde": "JAMA 2026, diagnóstico de enfermedad celíaca, Biopsia o serología",
+   "texto": "For individuals older than 45 years, endoscopic evaluation is recommended to evaluate for other conditions"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde la oportunidad de confirmar.",
+  "No: retrasa el estudio en alguien con pérdida de peso.",
+  "No: esa opción se plantea en adultos menores de 45 años.",
+  "Correcta: confirma y descarta malignidad."
+ ]
+},
+{
+ "id": "mi-c894",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Fibrosis pulmonar idiopática: disnea y crépitos en velcro",
+ "difficulty": "residencia",
+ "src": "rr_fpi25",
+ "vignette": "Hombre de 71 años, exfumador, con disnea progresiva y tos seca desde hace un año. Tiene <span class='hy'>crépitos finos basales en velcro</span> e hipocratismo digital. ¿Qué examen solicitas para orientar el diagnóstico?",
+ "options": [
+  "Tomografía de tórax de alta resolución",
+  "Ecocardiograma transesofágico",
+  "Espirometría con broncodilatador",
+  "Biopsia pulmonar por videotoracoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La tomografía de alta resolución busca el patrón de neumonía intersticial usual. Si está presente y se excluyen otras causas, no se necesita biopsia.",
+ "pearl": "Los crépitos en velcro se oyen antes de que aparezca el patrón completo en la imagen.",
+ "trap": "Atribuir la disnea a EPOC o falla cardíaca por el tabaquismo y la edad.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2025, fibrosis pulmonar idiopática, Criterios diagnósticos",
+   "texto": "HRCT imaging is the primary choice for IPF diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el examen que más orienta el diagnóstico.",
+  "No: no explica los crépitos en velcro con hipocratismo.",
+  "No: ayuda a seguir la función, pero no define el patrón.",
+  "No: tiene más riesgo y se reserva para casos dudosos."
+ ]
+},
+{
+ "id": "mi-c895",
+ "tipo": "conducta",
+ "topic": "Neumología · Fibrosis pulmonar idiopática: tratamiento de la fibrosis",
+ "difficulty": "dificil",
+ "src": "rr_fpi25",
+ "vignette": "Hombre de 68 años con fibrosis pulmonar idiopática confirmada en junta. La capacidad vital <span class='hy'>cayó de 82 a 74% en un año</span>. ¿Qué tratamiento inicias?",
+ "options": [
+  "Prednisona más azatioprina",
+  "Micofenolato",
+  "Nintedanib",
+  "Rituximab"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los antifibróticos nintedanib y pirfenidona hacen más lenta la caída de la función pulmonar. No revierten la fibrosis.",
+ "pearl": "Sin tratamiento, la supervivencia mediana es de 3 a 5 años.",
+ "trap": "Tratarla con inmunosupresores como si fuera una enfermedad autoinmune.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2025, fibrosis pulmonar idiopática, Introducción",
+   "texto": "has been shown to slow, rather than reverse, the decline in lung function and to prolong patients’ survival"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es una enfermedad inflamatoria.",
+  "No: se usa en la enfermedad intersticial autoinmune.",
+  "Correcta: es un antifibrótico eficaz.",
+  "No: se usa en la enfermedad intersticial autoinmune."
+ ]
+},
+{
+ "id": "mi-c896",
+ "tipo": "conducta",
+ "topic": "Neumología · Enfermedad pulmonar intersticial: corticoides en esclerosis sistémica",
+ "difficulty": "avanzada",
+ "src": "acr_epi23",
+ "vignette": "Mujer de 49 años con esclerosis sistémica y enfermedad pulmonar intersticial. La capacidad vital es de 68%. <span class='hy'>¿Cuál tratamiento debes evitar</span> como primera línea?",
+ "options": [
+  "Micofenolato",
+  "Tocilizumab",
+  "Nintedanib",
+  "Prednisona"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la esclerosis sistémica la recomendación en contra de los corticoides es fuerte, por el riesgo de crisis renal.",
+ "pearl": "El micofenolato es la opción preferida.",
+ "trap": "Usar prednisona porque sí se acepta en otras enfermedades autoinmunes con compromiso pulmonar.",
+ "cita": [
+  {
+   "donde": "Guía ACR/CHEST 2023, enfermedad pulmonar intersticial autoinmune, Primera línea",
+   "texto": "For people with SSc-ILD, we strongly recommend against glucocorticoids as first-line ILD treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la opción preferida de primera línea.",
+  "No: es una opción de primera línea.",
+  "No: es una opción de primera línea en esta enfermedad.",
+  "Correcta: hay recomendación fuerte en contra."
+ ]
+},
+{
+ "id": "mi-c897",
+ "tipo": "conducta",
+ "topic": "Neumología · Enfermedad pulmonar intersticial: artritis reumatoide con compromiso pulmonar",
+ "difficulty": "dificil",
+ "src": "acr_epi23",
+ "vignette": "Hombre de 60 años con artritis reumatoide en remisión, que desarrolla <span class='hy'>enfermedad pulmonar intersticial fibrosante</span> sintomática. ¿Qué fármaco es una opción de primera línea para el pulmón?",
+ "options": [
+  "Leflunomida",
+  "Micofenolato",
+  "Etanercept",
+  "Metotrexato"
+ ],
+ "correct": 1,
+ "whyCorrect": "Micofenolato, rituximab, ciclofosfamida y azatioprina son opciones de primera línea en la enfermedad pulmonar intersticial autoinmune.",
+ "pearl": "En la artritis reumatoide también se acepta un curso corto de corticoide.",
+ "trap": "Elegir el fármaco por su efecto articular: varios no sirven para el pulmón.",
+ "cita": [
+  {
+   "donde": "Guía ACR/CHEST 2023, enfermedad pulmonar intersticial autoinmune, Primera línea",
+   "texto": "we conditionally recommend against leflunomide, methotrexate, TNFi, and abatacept as first-line ILD treatment options"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se recomienda en contra para tratar el pulmón.",
+  "Correcta: es una de las opciones recomendadas.",
+  "No: los anti-TNF no se recomiendan para este fin.",
+  "No: controla la articulación, pero no es una opción para el pulmón."
+ ]
+},
+{
+ "id": "mi-c898",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: imagen inicial",
+ "difficulty": "residencia",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 68 años, fumador, con ictericia sin dolor, coluria y pérdida de 9 kg en 3 meses. La ecografía muestra <span class='hy'>dilatación de la vía biliar sin cálculos</span>. ¿Qué examen sigue?",
+ "options": [
+  "Tomografía con contraste del páncreas",
+  "CPRE diagnóstica con cepillado",
+  "CA 19-9 para confirmar el diagnóstico",
+  "Gammagrafía hepatobiliar"
+ ],
+ "correct": 0,
+ "whyCorrect": "La tomografía es la imagen principal: muestra el tamaño, la localización y la relación del tumor con los vasos, que define si es resecable.",
+ "pearl": "Cerca de 70% de estos tumores están en la cabeza del páncreas y obstruyen la vía biliar.",
+ "trap": "Usar el CA 19-9 como prueba diagnóstica: sirve para seguir la enfermedad.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Diagnóstico por imagen",
+   "texto": "Computed tomography is the primary imaging modality, providing crucial information on tumor size, location, and vascular involvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: localiza el tumor y evalúa los vasos.",
+  "No: hoy su papel es sobre todo terapéutico.",
+  "No: no confirma ni descarta el cáncer.",
+  "No: no muestra el páncreas ni los vasos."
+ ]
+},
+{
+ "id": "mi-c899",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: confirmación histológica",
+ "difficulty": "dificil",
+ "src": "cajc_pancreas26",
+ "vignette": "Mujer de 71 años con una masa de 4 cm en la cabeza del páncreas que <span class='hy'>rodea la arteria mesentérica superior</span>. No hay metástasis. Se planea quimioterapia. ¿Cómo obtienes la muestra para histología?",
+ "options": [
+  "Laparotomía con biopsia abierta",
+  "Ultrasonido endoscópico con punción",
+  "Citología de bilis por drenaje percutáneo",
+  "PET-CT sin biopsia"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ultrasonido endoscópico evalúa el compromiso vascular y permite tomar tejido para el diagnóstico definitivo.",
+ "pearl": "La CPRE se deja para aliviar la obstrucción biliar.",
+ "trap": "Iniciar quimioterapia sin confirmar la histología.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Diagnóstico por imagen",
+   "texto": "obtaining tissue samples for definitive histologic diagnosis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es más invasiva sin ventaja diagnóstica.",
+  "Correcta: da tejido y valora los vasos.",
+  "No: su rendimiento es menor.",
+  "No: la inflamación también capta y no reemplaza la histología."
+ ]
+},
+{
+ "id": "mi-c900",
+ "tipo": "diagnostico",
+ "topic": "Oncología · Cáncer de páncreas: diabetes de inicio reciente",
+ "difficulty": "dificil",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 64 años, sin sobrepeso, con <span class='hy'>diabetes diagnosticada hace 5 meses</span> y pérdida de 7 kg pese a buena alimentación. Refiere molestia epigástrica vaga. ¿Qué causa debes descartar?",
+ "options": [
+  "Diabetes autoinmune de inicio tardío",
+  "Insuficiencia suprarrenal",
+  "Cáncer de páncreas",
+  "Hemocromatosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "La diabetes de inicio después de los 50 años puede ser la primera manifestación de un cáncer de páncreas, más aún con pérdida de peso.",
+ "pearl": "Cerca de 1% de las personas mayores de 50 años con diabetes nueva tendrá este cáncer en 3 años.",
+ "trap": "Atribuir la pérdida de peso solo a la hiperglucemia.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Factores de riesgo",
+   "texto": "may be an early manifestation of underlying malignancy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es posible, pero el dolor epigástrico obliga a buscar cáncer.",
+  "No: suele causar hipoglucemia.",
+  "Correcta: la combinación de datos es de alarma.",
+  "No: suele dar artropatía y alteración hepática."
+ ]
+},
+{
+ "id": "mi-c901",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de páncreas: tamizaje en población general",
+ "difficulty": "residencia",
+ "src": "cajc_pancreas26",
+ "vignette": "Mujer de 58 años, asintomática y sin antecedentes familiares. Una amiga murió por cáncer de páncreas y ella pide <span class='hy'>un examen para detectarlo a tiempo</span>. ¿Qué haces?",
+ "options": [
+  "Solicitar CA 19-9 cada año",
+  "Solicitar ultrasonido endoscópico",
+  "Solicitar resonancia de páncreas",
+  "No tamizar y corregir factores"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda el tamizaje en personas asintomáticas de riesgo promedio. La prevención se centra en los factores modificables.",
+ "pearl": "El tabaquismo es el factor modificable más fuerte: explica cerca de 25% de los casos.",
+ "trap": "Pedir un marcador que no sirve para tamizar.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Tamizaje",
+   "texto": "does not recommend routine screening for asymptomatic individuals"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no es adecuado para tamizaje.",
+  "No: se reserva para personas de alto riesgo.",
+  "No: se reserva para personas de alto riesgo.",
+  "Correcta: su riesgo es el de la población general."
+ ]
+},
+{
+ "id": "mi-c902",
+ "tipo": "conducta",
+ "topic": "Oncología · Cáncer de páncreas: vigilancia en alto riesgo",
+ "difficulty": "avanzada",
+ "src": "cajc_pancreas26",
+ "vignette": "Hombre de 50 años, sano, portador de una <span class='hy'>variante patogénica en CDKN2A</span>. No tiene familiares con cáncer de páncreas. ¿Qué vigilancia ofreces?",
+ "options": [
+  "Ninguna sin familiares afectados",
+  "CA 19-9 y ecografía cada 6 meses",
+  "Tomografía cada 5 años",
+  "Resonancia de páncreas anual"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los portadores de CDKN2A o STK11 tienen alto riesgo y se vigilan aunque no haya familiares afectados.",
+ "pearl": "En los programas de vigilancia, cerca de 80% de los tumores se detecta en estadio I.",
+ "trap": "Exigir un familiar afectado: ese requisito aplica a genes de riesgo menor, como BRCA2.",
+ "cita": [
+  {
+   "donde": "CA: A Cancer Journal for Clinicians 2026, cáncer de páncreas, Vigilancia",
+   "texto": "those with a germline pathogenic variant in a high‐risk gene (STK11 or CDKN2A), regardless of family history"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el gen por sí solo justifica la vigilancia.",
+  "No: no son las pruebas recomendadas.",
+  "No: la vigilancia es anual y con otras técnicas.",
+  "Correcta: es una de las dos técnicas recomendadas, junto con el ultrasonido endoscópico."
+ ]
+},
+{
+ "id": "mi-c903",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: citología negativa",
+ "difficulty": "dificil",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 66 años con derrame pleural derecho y engrosamiento nodular de la pleura. El líquido es un exudado y <span class='hy'>dos citologías son negativas</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Repetir la citología por tercera vez",
+  "Biopsia pleural",
+  "Drenaje y control en 3 meses",
+  "Pleurodesis con talco"
+ ],
+ "correct": 1,
+ "whyCorrect": "La citología detecta cerca de la mitad de los derrames malignos. Una segunda muestra ayuda; las siguientes, no. Sigue la biopsia pleural.",
+ "pearl": "El engrosamiento pleural mayor de 1 cm y los nódulos sugieren malignidad.",
+ "trap": "Descartar cáncer por una citología negativa.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Biopsia pleural guiada",
+   "texto": "Pleural biopsy is still the essential diagnostic step for MPE, particularly when pleural fluid analysis is inconclusive"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: después de la segunda no mejora el rendimiento.",
+  "Correcta: es el paso esencial si el líquido no aclara.",
+  "No: retrasa el diagnóstico.",
+  "No: primero se necesita el diagnóstico."
+ ]
+},
+{
+ "id": "mi-c904",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Derrame pleural maligno: mesotelioma",
+ "difficulty": "dificil",
+ "src": "rr_dpm24",
+ "vignette": "Hombre de 70 años que trabajó 25 años <span class='hy'>con asbesto</span>. Tiene derrame pleural y dolor torácico. La citología es negativa. ¿Qué estudio da el mejor rendimiento diagnóstico?",
+ "options": [
+  "Segunda citología de mayor volumen",
+  "PET-CT",
+  "Toracoscopia médica con biopsia",
+  "Marcadores tumorales en el líquido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La toracoscopia permite ver la pleura y tomar biopsias dirigidas. En el mesotelioma su rendimiento se acerca a 100%.",
+ "pearl": "La citología detecta solo alrededor de 6% de los mesoteliomas.",
+ "trap": "Confiar en la citología, que rinde bien en adenocarcinoma y mal en mesotelioma.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Toracoscopia médica",
+   "texto": "it should be pursued as a first line approach, particularly where malignant mesothelioma is supposed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el volumen no mejora la sensibilidad.",
+  "No: la inflamación da falsos positivos.",
+  "Correcta: es el patrón de referencia.",
+  "No: no reemplazan la histología."
+ ]
+},
+{
+ "id": "mi-c905",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: derrame asintomático",
+ "difficulty": "residencia",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 59 años con cáncer de mama metastásico. La tomografía de control muestra un derrame pleural pequeño, ya confirmado como maligno. <span class='hy'>No tiene disnea</span>. ¿Qué haces con el derrame?",
+ "options": [
+  "Observar",
+  "Toracentesis evacuadora",
+  "Tubo de tórax y talco",
+  "Catéter pleural permanente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El manejo del derrame maligno es paliativo. Se drena solo si causa síntomas.",
+ "pearl": "El control del derrame busca aliviar la disnea.",
+ "trap": "Drenar por el hallazgo en la imagen.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Introducción",
+   "texto": "pleural fluid removal is currently recommended only in symptomatic MPE patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: sin síntomas no se gana con drenar.",
+  "No: expone a riesgos sin beneficio.",
+  "No: es doloroso y no hay síntomas por tratar.",
+  "No: puede infectarse y no hay síntomas por tratar."
+ ]
+},
+{
+ "id": "mi-c906",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: manejo definitivo",
+ "difficulty": "avanzada",
+ "src": "rr_dpm24",
+ "vignette": "Hombre de 63 años con cáncer de pulmón y derrame maligno que recurre a los 10 días. La disnea mejoró al drenar y <span class='hy'>el pulmón se reexpandió por completo</span>. Quiere evitar hospitalizarse. ¿Qué ofreces?",
+ "options": [
+  "Toracentesis cada semana",
+  "Pleurectomía por toracoscopia",
+  "Urocinasa intrapleural",
+  "Catéter pleural permanente"
+ ],
+ "correct": 3,
+ "whyCorrect": "El catéter pleural permanente y la pleurodesis con talco alivian la disnea por igual. Si la persona prefiere el manejo ambulatorio, se elige el catéter.",
+ "pearl": "Antes de la pleurodesis se confirma que el pulmón se reexpande.",
+ "trap": "Repetir toracentesis cuando se espera una supervivencia de meses.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Catéter pleural permanente",
+   "texto": "either of these should be offered as a first line of management to patients with MPEs"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para un pronóstico menor de 30 días.",
+  "No: prolonga la hospitalización sin mejorar el control.",
+  "No: no hay tabiques que tratar.",
+  "Correcta: se instala y se maneja de forma ambulatoria."
+ ]
+},
+{
+ "id": "mi-c907",
+ "tipo": "conducta",
+ "topic": "Neumología · Derrame pleural maligno: analgesia en la pleurodesis",
+ "difficulty": "avanzada",
+ "src": "rr_dpm24",
+ "vignette": "Mujer de 61 años a quien se le hará <span class='hy'>pleurodesis con talco</span>. Tiene función renal normal. El equipo duda en usar ibuprofeno para el dolor por temor a que falle el procedimiento. ¿Qué respondes?",
+ "options": [
+  "Se puede usar sin reducir el éxito",
+  "Debe suspenderse 7 días antes",
+  "Solo se permite después de 30 días",
+  "Se debe reemplazar por corticoide"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ensayo TIME-1 mostró que los antiinflamatorios no aumentan el fracaso de la pleurodesis.",
+ "pearl": "El mismo ensayo favoreció los tubos más gruesos frente a los de 12 F.",
+ "trap": "Dejar a la persona con dolor por un riesgo que no se demostró.",
+ "cita": [
+  {
+   "donde": "Respiratory Research 2024, derrame pleural maligno, Pleurodesis",
+   "texto": "their use during pleurodesis was not associated with lower success rates"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: su uso es aceptable si no hay otra contraindicación.",
+  "No: no hay motivo para suspenderlo.",
+  "No: no se demostró que interfiera.",
+  "No: no hay razón para preferirlo como analgésico."
+ ]
+},
+{
+ "id": "mi-c908",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Colangitis biliar primaria: diagnóstico sin biopsia",
+ "difficulty": "residencia",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 48 años con prurito y fatiga. Fosfatasa alcalina 3 veces el límite, transaminasas casi normales y <span class='hy'>antimitocondriales positivos</span>. La vía biliar es normal en la ecografía. ¿Qué falta para el diagnóstico?",
+ "options": [
+  "Biopsia hepática",
+  "Colangiorresonancia",
+  "Nada más",
+  "CPRE"
+ ],
+ "correct": 2,
+ "whyCorrect": "La colestasis con antimitocondriales positivos permite diagnosticar colangitis biliar primaria sin biopsia.",
+ "pearl": "Los antimitocondriales están presentes en más de 90% de los casos.",
+ "trap": "Pedir una biopsia de rutina que no cambia la conducta.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Diagnóstico",
+   "texto": "the diagnosis of PBC can be safely set with no liver biopsy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: con colestasis y el anticuerpo no se necesita.",
+  "No: la enfermedad afecta los conductos pequeños, que no se ven.",
+  "Correcta: se cumplen los criterios.",
+  "No: es invasiva y no aporta."
+ ]
+},
+{
+ "id": "mi-c909",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Colangitis biliar primaria: antimitocondriales negativos",
+ "difficulty": "avanzada",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 51 años con fosfatasa alcalina elevada desde hace un año. No toma medicamentos y la colangiorresonancia es normal. Los <span class='hy'>antimitocondriales son negativos</span>. ¿Qué prueba permite el diagnóstico sin biopsia?",
+ "options": [
+  "Anti-músculo liso y anti-LKM1",
+  "ANCA con patrón perinuclear",
+  "Anti-ADN de doble cadena",
+  "Anti-gp210 y anti-sp100"
+ ],
+ "correct": 3,
+ "whyCorrect": "El anti-gp210 y el anti-sp100 aparecen hasta en la mitad de los casos con antimitocondriales negativos y permiten el diagnóstico.",
+ "pearl": "La relación mujer a hombre es cercana a 10 a 1.",
+ "trap": "Descartar la enfermedad porque los antimitocondriales son negativos.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Diagnóstico",
+   "texto": "antiglycoprotein 210 (anti-gp 210) and anti-sp100, occur in up to 50% of AMA negative PBC patients"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: orienta a hepatitis autoinmune.",
+  "No: es frecuente en la colangitis esclerosante.",
+  "No: orienta a lupus.",
+  "Correcta: son antinucleares específicos de esta enfermedad."
+ ]
+},
+{
+ "id": "mi-c910",
+ "tipo": "conducta",
+ "topic": "Hepatología · Colangitis biliar primaria: primera línea",
+ "difficulty": "residencia",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 45 años con colangitis biliar primaria recién diagnosticada. <span class='hy'>No tiene fibrosis</span> y está asintomática. ¿Qué indicas?",
+ "options": [
+  "Observar hasta que haya fibrosis",
+  "Ácido ursodesoxicólico",
+  "Prednisona con azatioprina",
+  "Ácido obeticólico"
+ ],
+ "correct": 1,
+ "whyCorrect": "El ácido ursodesoxicólico es la primera línea en cualquier estadio. Retrasa la progresión y mejora la supervivencia sin trasplante.",
+ "pearl": "Quienes empiezan con fibrosis avanzada responden peor.",
+ "trap": "Esperar a que aparezcan síntomas o fibrosis.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Tratamiento",
+   "texto": "the standard of care for all patients with PBC, irrespective of liver fibrosis stage"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el momento de mayor beneficio.",
+  "Correcta: se inicia desde el diagnóstico.",
+  "No: se usa en la hepatitis autoinmune.",
+  "No: se retiró del mercado."
+ ]
+},
+{
+ "id": "mi-c911",
+ "tipo": "conducta",
+ "topic": "Hepatología · Colangitis biliar primaria: respuesta insuficiente",
+ "difficulty": "avanzada",
+ "src": "fimm_cbp25",
+ "vignette": "Mujer de 53 años con colangitis biliar primaria sin cirrosis. Tras <span class='hy'>12 meses de ácido ursodesoxicólico</span> en dosis plena, la fosfatasa alcalina sigue 2,4 veces el límite y tiene prurito. ¿Qué haces?",
+ "options": [
+  "Agregar elafibranor o seladelpar",
+  "Cambiar a ácido obeticólico",
+  "Suspender y remitir a trasplante",
+  "Agregar metotrexato"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los agonistas PPAR elafibranor y seladelpar son la segunda línea. Mejoran la fosfatasa alcalina y el prurito.",
+ "pearl": "La respuesta al ácido ursodesoxicólico se evalúa a los 12 meses.",
+ "trap": "Usar ácido obeticólico, que se retiró por falta de beneficio.",
+ "cita": [
+  {
+   "donde": "Frontiers in Immunology 2025, colangitis biliar primaria, Segunda línea",
+   "texto": "for use in non-responders to UDCA as second line therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se suma al ácido ursodesoxicólico.",
+  "No: se retiró del mercado y puede empeorar el prurito.",
+  "No: no hay cirrosis ni descompensación.",
+  "No: no es la segunda línea aprobada."
+ ]
+},
+{
+ "id": "mi-c912",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: primera línea en adultos",
+ "difficulty": "residencia",
+ "src": "bad_onico26",
+ "vignette": "Hombre de 49 años con onicomicosis de varias uñas de los pies, <span class='hy'>confirmada por microscopía</span>. No tiene enfermedad hepática. ¿Qué formulas?",
+ "options": [
+  "Terbinafina 250 mg al día por 12 a 16 semanas",
+  "Ketoconazol 200 mg al día por 12 a 16 semanas",
+  "Griseofulvina 500 mg al día por 6 meses",
+  "Amorolfina tópica por 4 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La terbinafina oral es la primera línea. En las uñas de las manos bastan 6 a 8 semanas.",
+ "pearl": "La uña puede no recuperar su aspecto aunque el hongo desaparezca.",
+ "trap": "Usar ketoconazol o griseofulvina, que no se recomiendan.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 19",
+   "texto": "for toenails, 6–8 weeks for fingernails) as a first- line treatment option to adults with FNI with no history of liver disease"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción recomendada en los adultos.",
+  "No: es hepatotóxico y ya no se ofrece.",
+  "No: es poco eficaz y ya no se ofrece.",
+  "No: el tópico queda para la forma leve o si no se puede dar oral."
+ ]
+},
+{
+ "id": "mi-c913",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: persona con VIH",
+ "difficulty": "dificil",
+ "src": "bad_onico26",
+ "vignette": "Mujer de 44 años con VIH en tratamiento antirretroviral con <span class='hy'>darunavir potenciado</span>. Tiene onicomicosis por dermatofito que compromete la matriz. ¿Qué antimicótico evitas por sus interacciones?",
+ "options": [
+  "Terbinafina",
+  "Fluconazol",
+  "Amorolfina",
+  "Itraconazol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El itraconazol tiene más riesgo de interacciones, sobre todo con antirretrovirales. En inmunosupresión se prefiere terbinafina o fluconazol.",
+ "pearl": "En los adultos inmunocompetentes, el itraconazol es la segunda línea.",
+ "trap": "Aplicar el orden usual sin revisar los medicamentos.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 34",
+   "texto": "as itraconazole is associated with a higher risk of drug interactions, particularly with antiretroviral therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es una de las opciones preferidas.",
+  "No: es una de las opciones preferidas.",
+  "No: es tópica y casi no se absorbe.",
+  "Correcta: interactúa con el esquema antirretroviral."
+ ]
+},
+{
+ "id": "mi-c914",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: persona con diabetes",
+ "difficulty": "residencia",
+ "src": "bad_onico26",
+ "vignette": "Hombre de 60 años con diabetes y neuropatía. Tiene uñas de los pies engrosadas con <span class='hy'>cultivo positivo para dermatofito</span>. Las pruebas hepáticas son normales. ¿Qué ofreces?",
+ "options": [
+  "No tratar por la diabetes",
+  "Láser en monoterapia",
+  "Terbinafina oral",
+  "Itraconazol en pulsos"
+ ],
+ "correct": 2,
+ "whyCorrect": "La terbinafina también es la primera opción en personas con diabetes e infección por dermatofito.",
+ "pearl": "Al decidir se considera el riesgo de infección y úlcera del pie.",
+ "trap": "Asumir que la diabetes contraindica el tratamiento oral.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 36",
+   "texto": "to people with diabetes who have dermatophyte FNI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la diabetes aumenta el riesgo de complicaciones del pie.",
+  "No: no hay evidencia suficiente para usarlo solo.",
+  "Correcta: es la opción recomendada en esta situación.",
+  "No: es alternativa y debe evitarse en falla cardíaca."
+ ]
+},
+{
+ "id": "mi-c915",
+ "tipo": "conducta",
+ "topic": "Dermatología · Onicomicosis: niño con onicomicosis",
+ "difficulty": "dificil",
+ "src": "bad_onico26",
+ "vignette": "Niña de 8 años con onicomicosis confirmada en una uña del pie. ¿Qué parte de la evaluación <span class='hy'>no debes omitir</span>?",
+ "options": [
+  "Glucemia y hemoglobina glicosilada",
+  "Buscar tiña del pie en ella y en la familia",
+  "Biopsia de la matriz ungueal",
+  "Radiografía del dedo afectado"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se examina a la niña y a sus familiares, porque pueden ser la fuente de la infección y de la reinfección.",
+ "pearl": "La onicomicosis es rara en niños: cerca de 1 en 2000.",
+ "trap": "Tratar solo la uña y dejar la fuente en casa.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 28",
+   "texto": "to exclude them as the source of infection for the FNI or concomitant tinea pedis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se indica sin otros signos.",
+  "Correcta: permite tratar la fuente.",
+  "No: el diagnóstico ya está confirmado.",
+  "No: no hay trauma ni sospecha de exostosis."
+ ]
+},
+{
+ "id": "mi-c916",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Onicomicosis: micología negativa",
+ "difficulty": "avanzada",
+ "src": "bad_onico26",
+ "vignette": "Mujer de 55 años con uña distrófica muy sugestiva de hongos. La <span class='hy'>microscopía y el cultivo son negativos</span>. Persiste una sospecha alta. ¿Qué examen agregas?",
+ "options": [
+  "Terbinafina como prueba terapéutica",
+  "Radiografía de la falange",
+  "Histopatología de un recorte de uña",
+  "Luz de Wood"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si la sospecha es alta y la micología es negativa, se envía el recorte de uña a histopatología.",
+ "pearl": "La PCR es más sensible, pero no distingue colonización de infección.",
+ "trap": "Dar tratamiento oral sin confirmar.",
+ "cita": [
+  {
+   "donde": "Guía BAD 2026, onicomicosis, Recomendación 11",
+   "texto": "when there is a high index of suspicion, but mycology is negative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: expone a efectos adversos sin diagnóstico.",
+  "No: no detecta hongos en la uña.",
+  "Correcta: puede mostrar hongos que las otras pruebas no detectaron.",
+  "No: no es útil para la mayoría de los dermatofitos ungueales."
+ ]
+},
+{
+ "id": "mi-c917",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: síntomas típicos sin alarma",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 34 años con pirosis y regurgitación 4 días por semana desde hace 3 meses. <span class='hy'>Sin disfagia, pérdida de peso, sangrado ni anemia</span>. ¿Qué haces?",
+ "options": [
+  "Endoscopia digestiva alta antes de tratar",
+  "Inhibidor de bomba de protones diario por 8 semanas",
+  "Monitorización de pH de 24 horas con impedancia",
+  "Esofagograma con bario para confirmar el reflujo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con síntomas clásicos y sin alarma se hace un ensayo empírico de 8 semanas con inhibidor de bomba de protones una vez al día, antes de comer.",
+ "pearl": "La respuesta al tratamiento apoya, pero no confirma, el diagnóstico.",
+ "trap": "Pedir endoscopia de entrada a una paciente joven sin signos de alarma.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 3",
+   "texto": "ensayo empírico de 8 semanas con inhibidores de la bomba de protones"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para alarma, falta de respuesta o recaída.",
+  "Correcta: es el paso inicial con síntomas típicos.",
+  "No: se usa cuando el diagnóstico sigue en duda.",
+  "No: no sirve como única prueba diagnóstica."
+ ]
+},
+{
+ "id": "mi-c918",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: signo de alarma",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 47 años con pirosis de 2 años. Desde hace 6 semanas tiene <span class='hy'>disfagia para sólidos</span>. Pide cambiar de inhibidor de bomba de protones. ¿Qué haces?",
+ "options": [
+  "Duplicar la dosis durante 8 semanas",
+  "Agregar un procinético en la noche",
+  "Endoscopia digestiva alta",
+  "Manometría esofágica como primer examen"
+ ],
+ "correct": 2,
+ "whyCorrect": "Disfagia, odinofagia, pérdida de peso, sangrado, vómito persistente o anemia ferropénica sin explicación obligan a hacer endoscopia.",
+ "pearl": "La manometría se pide después de descartar una lesión estructural.",
+ "trap": "Aumentar el inhibidor de bomba de protones y retrasar el diagnóstico de una estenosis o un cáncer.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 6",
+   "texto": "se recomienda una endoscopia de vías digestivas alta o superior"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de un signo de alarma.",
+  "No: no se usa en reflujo sin gastroparesia.",
+  "Correcta: la disfagia exige ver la mucosa.",
+  "No: primero se descarta una lesión estructural."
+ ]
+},
+{
+ "id": "mi-c919",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: sin respuesta a 8 semanas",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 41 años con pirosis que <span class='hy'>no mejoró tras 8 semanas</span> de inhibidor de bomba de protones bien tomado. No tiene signos de alarma. ¿Cómo programas la endoscopia?",
+ "options": [
+  "Mañana mismo, sin suspender el fármaco",
+  "Tras 2 a 4 semanas sin el fármaco",
+  "Tras 8 semanas más con doble dosis",
+  "Solo si aparece un signo de alarma"
+ ],
+ "correct": 1,
+ "whyCorrect": "La endoscopia diagnóstica se hace después de suspender el inhibidor de bomba de protones por 2 a 4 semanas, para no ocultar una esofagitis.",
+ "pearl": "También aplica si los síntomas reaparecen al suspender el tratamiento.",
+ "trap": "Hacer la endoscopia con el fármaco puesto: una mucosa curada parece normal.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 9",
+   "texto": "der los IBP durante 2 a 4 semanas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el tratamiento puede ocultar la esofagitis.",
+  "Correcta: aumenta el rendimiento de la endoscopia.",
+  "No: prolonga un tratamiento sin diagnóstico.",
+  "No: la falta de respuesta ya es indicación."
+ ]
+},
+{
+ "id": "mi-c920",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: cómo tomar el fármaco",
+ "difficulty": "basica",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 38 años que sigue con pirosis pese a omeprazol. Lo toma <span class='hy'>al acostarse, dos horas después de cenar</span>. ¿Qué corriges primero?",
+ "options": [
+  "Tomarlo 30 a 60 minutos antes de comer",
+  "Tomarlo junto con la cena",
+  "Cambiarlo por famotidina en la noche",
+  "Agregar metoclopramida antes de dormir"
+ ],
+ "correct": 0,
+ "whyCorrect": "El inhibidor de bomba de protones suprime mejor el ácido cuando se toma 30 a 60 minutos antes de comer.",
+ "pearl": "Revisar la toma y la adherencia es el primer paso ante una respuesta parcial.",
+ "trap": "Escalar el tratamiento sin preguntar a qué hora lo toma.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 22",
+   "texto": "Se recomienda administrar IBP de 30 a 60 minutos antes de las comidas para controlar los síntomas de la ERGE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: coincide con la activación de las bombas.",
+  "No: la supresión es menor que antes de comer.",
+  "No: es menos eficaz.",
+  "No: no se indica sin gastroparesia."
+ ]
+},
+{
+ "id": "mi-c921",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: mantenimiento en esofagitis grave",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Hombre de 58 años con <span class='hy'>esofagitis Los Ángeles C</span>. Tras 8 semanas de inhibidor de bomba de protones está asintomático y la mucosa cicatrizó. Quiere suspenderlo. ¿Qué recomiendas?",
+ "options": [
+  "Suspender y repetir la endoscopia en 1 año",
+  "Pasar a toma a demanda cuando tenga pirosis",
+  "Continuar inhibidor de bomba de protones",
+  "Cambiar a famotidina en la noche"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los grados C y D recaen con frecuencia y pronto al suspender el tratamiento, por lo que necesitan inhibidor de bomba de protones a largo plazo.",
+ "pearl": "La esofagitis puede recurrir en 1 a 2 semanas después de suspenderlo.",
+ "trap": "Dar tratamiento a demanda porque ya no hay síntomas.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Mantenimiento",
+   "texto": "deben permanecer con terapia con IBP a largo plazo para mantener la cicatrización"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la recaída es temprana y frecuente.",
+  "No: esa estrategia es para enfermedad no erosiva.",
+  "Correcta: mantiene la cicatrización.",
+  "No: el inhibidor de bomba de protones previene mejor la recaída."
+ ]
+},
+{
+ "id": "mi-c922",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: enfermedad no erosiva controlada",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 36 años con reflujo y <span class='hy'>endoscopia normal, sin Barrett</span>. Está asintomática tras 8 semanas de inhibidor de bomba de protones. ¿Qué sigue?",
+ "options": [
+  "Mantener la dosis diaria de por vida",
+  "Endoscopia de control cada año",
+  "Cirugía antirreflujo electiva",
+  "Suspenderlo o tomarlo a demanda"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin esofagitis erosiva ni Barrett, y con síntomas resueltos, se intenta suspender el fármaco o usarlo solo cuando haya síntomas.",
+ "pearl": "El uso a demanda reduce cerca de la mitad el consumo del fármaco.",
+ "trap": "Dejar el tratamiento diario indefinido sin una indicación.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 23",
+   "texto": "se sugiere intentar suspenderlos o cambiar a una terapia a demanda"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene esofagitis grave ni Barrett.",
+  "No: no hay lesión que vigilar.",
+  "No: responde al tratamiento médico.",
+  "Correcta: controla los síntomas con menos fármaco."
+ ]
+},
+{
+ "id": "mi-c923",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: tos crónica sin pirosis",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 45 años con tos crónica y disfonía. La laringoscopia muestra eritema. Ya se descartaron asma y goteo posnasal. <span class='hy'>No tiene pirosis ni regurgitación</span>. Se sospecha reflujo. ¿Qué haces?",
+ "options": [
+  "Inhibidor de bomba de protones doble por 12 semanas",
+  "Confirmar reflujo por la laringoscopia y tratar",
+  "Remitir a cirugía antirreflujo",
+  "Pruebas de reflujo antes de tratar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin síntomas típicos, las manifestaciones extraesofágicas necesitan pruebas de reflujo antes de dar inhibidor de bomba de protones.",
+ "pearl": "El eritema laríngeo no es específico de reflujo.",
+ "trap": "Usar la respuesta al fármaco o la laringoscopia como prueba diagnóstica.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Manifestaciones extraesofágicas",
+   "texto": "se sometan a pruebas de reflujo para su evaluación antes del tratamiento con IBP"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sin síntomas típicos primero se hacen pruebas.",
+  "No: la laringoscopia sola no permite atribuir los síntomas al reflujo.",
+  "No: exige evidencia objetiva de reflujo.",
+  "Correcta: evita tratar sin diagnóstico."
+ ]
+},
+{
+ "id": "mi-c924",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: embarazo",
+ "difficulty": "residencia",
+ "src": "acg_erge25",
+ "vignette": "Gestante de 24 semanas con pirosis nocturna que persiste <span class='hy'>pese a elevar la cabecera y cenar temprano</span>. ¿Qué fármaco eliges primero?",
+ "options": [
+  "Antiácido con calcio",
+  "Bicarbonato de sodio",
+  "Omeprazol diario",
+  "Trisilicato de magnesio"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si las medidas no farmacológicas fallan, se empieza con antiácidos, de preferencia los que contienen calcio. Después siguen sucralfato y bloqueadores H2.",
+ "pearl": "No se recomiendan antiácidos con bicarbonato ni trisilicato de magnesio en el embarazo.",
+ "trap": "Iniciar con inhibidor de bomba de protones y saltar los pasos previos.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Embarazo",
+   "texto": "La opción preferida de antiácidos son los que contienen"
+  },
+  {
+   "donde": "Guía colombiana de ERGE 2025, Embarazo, antiácidos por evitar",
+   "texto": "bicarbonato o trisilicato de magnesio durante el embarazo"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la primera opción farmacológica.",
+  "No: no se recomienda en el embarazo.",
+  "No: se deja para síntomas que no ceden con lo anterior.",
+  "No: no se recomienda en el embarazo."
+ ]
+},
+{
+ "id": "mi-c925",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: después de manga gástrica",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Mujer de 39 años operada de <span class='hy'>manga gástrica hace 3 años</span>. No tiene pirosis ni regurgitación. ¿Qué seguimiento esofágico propones?",
+ "options": [
+  "Ninguno mientras no tenga síntomas",
+  "pH-metría anual sin tratamiento",
+  "Endoscopia ahora y luego cada 5 años",
+  "Inhibidor de bomba de protones preventivo"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aunque no tenga síntomas, se sugiere un cribado endoscópico a los 3 años de la manga gástrica y después cada 5 años, por el riesgo de esófago de Barrett.",
+ "pearl": "Si aparece reflujo, la endoscopia se hace sin esperar ese plazo.",
+ "trap": "Confiar en la ausencia de síntomas para descartar esofagitis o Barrett.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Seguimiento tras manga gástrica",
+   "texto": "un cribado endoscópico 3 años después de dicho procedi"
+  },
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 36",
+   "texto": "supera el umbral del 10% establecido por las directrices previas"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede haber lesión sin síntomas.",
+  "No: no detecta esófago de Barrett.",
+  "Correcta: busca Barrett a tiempo.",
+  "No: no reemplaza la endoscopia de cribado."
+ ]
+},
+{
+ "id": "mi-c926",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Reflujo gastroesofágico: cirugía antirreflujo",
+ "difficulty": "dificil",
+ "src": "acg_erge25",
+ "vignette": "Cuatro pacientes piden cirugía antirreflujo. ¿Cuál es el <span class='hy'>mejor candidato</span>?",
+ "options": [
+  "Tos crónica, endoscopia y pH-metría normales",
+  "Hernia hiatal de 6 cm y esofagitis grado C",
+  "Pirosis funcional que no responde al fármaco",
+  "Eritema laríngeo sin síntomas típicos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía se ofrece cuando hay evidencia objetiva de reflujo, sobre todo con esofagitis C o D, hernia hiatal grande o regurgitación predominante.",
+ "pearl": "Sin evidencia objetiva de reflujo no se hacen procedimientos quirúrgicos ni endoscópicos.",
+ "trap": "Operar síntomas atípicos sin haber demostrado reflujo.",
+ "cita": [
+  {
+   "donde": "Guía colombiana de ERGE 2025, Recomendación 33",
+   "texto": "una opción para el tratamiento a largo plazo de pacientes con evidencia objetiva de ERGE"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay evidencia objetiva de reflujo.",
+  "Correcta: tiene reflujo demostrado y grave.",
+  "No: el síntoma no se debe a reflujo.",
+  "No: ese hallazgo no prueba reflujo."
+ ]
+},
+{
+ "id": "mi-c927",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Intestino irritable: estudio inicial con diarrea",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 27 años con dolor abdominal recurrente relacionado con la defecación y <span class='hy'>diarrea predominante</span> desde hace 8 meses. No tiene signos de alarma. Hemograma y PCR normales. ¿Qué agregas?",
+ "options": [
+  "Colonoscopia con biopsias escalonadas",
+  "Serología celíaca y calprotectina fecal",
+  "Prueba de aliento para sobrecrecimiento bacteriano",
+  "Elastasa fecal y tomografía abdominal"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el intestino irritable típico basta un estudio limitado: hemograma, PCR y serología celíaca, y calprotectina fecal si hay diarrea.",
+ "pearl": "Una calprotectina baja prácticamente descarta enfermedad inflamatoria intestinal.",
+ "trap": "Pedir una batería de exámenes para llegar al diagnóstico por exclusión.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Pruebas en heces",
+   "texto": "patients with IBS-D or IBS-M should undergo faecal calprotectin measurement"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Laboratorio inicial",
+   "texto": "should include a full blood count, CRP and coeliac serologies"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se indica de rutina sin signos de alarma.",
+  "Correcta: descarta las dos causas orgánicas principales.",
+  "No: no se recomienda de rutina.",
+  "No: no se recomienda de rutina."
+ ]
+},
+{
+ "id": "mi-c928",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: cuándo hacer colonoscopia",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Hombre de 56 años con dolor abdominal y diarrea de <span class='hy'>4 meses de evolución, sin episodios previos</span>. El examen físico y la calprotectina son normales. ¿Qué haces?",
+ "options": [
+  "Dieta baja en FODMAP y control en 6 meses",
+  "Amitriptilina en dosis baja",
+  "Rifaximina por 2 semanas",
+  "Colonoscopia con biopsias"
+ ],
+ "correct": 3,
+ "whyCorrect": "El inicio de síntomas después de los 50 años es signo de alarma y obliga a buscar cáncer colorrectal y colitis microscópica.",
+ "pearl": "La mucosa puede verse normal en la colitis microscópica, por eso se toman biopsias.",
+ "trap": "Diagnosticar intestino irritable de novo en un adulto mayor de 50 años.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Signos de alarma",
+   "texto": "new symptom onset after 50 years of age"
+  },
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Colonoscopia",
+   "texto": "mucosal biopsies should be obtained to assess for microscopic colitis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el estudio de un signo de alarma.",
+  "No: trata un diagnóstico que no se ha establecido.",
+  "No: trata un diagnóstico que no se ha establecido.",
+  "Correcta: descarta lesión estructural y colitis microscópica."
+ ]
+},
+{
+ "id": "mi-c929",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: dieta baja en FODMAP",
+ "difficulty": "residencia",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 31 años con intestino irritable que mejoró tras <span class='hy'>5 semanas de dieta baja en FODMAP</span>. Pregunta cómo seguir. ¿Qué indicas?",
+ "options": [
+  "Mantener la restricción completa por 1 año",
+  "Retirar también el gluten y los lácteos",
+  "Suspender la dieta y comer sin restricción",
+  "Reintroducir alimentos de forma ordenada"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dieta tiene 3 fases: restricción de 4 a 6 semanas, reintroducción sistemática y personalización.",
+ "pearl": "La restricción prolongada puede causar déficit de micronutrientes y peor calidad de vida.",
+ "trap": "Dejar la fase restrictiva como dieta permanente.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Dieta",
+   "texto": "consisting of a 4–6-week restriction phase followed by systematic reintroduction and personalization"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aumenta el riesgo de déficit nutricional.",
+  "No: suma restricciones sin indicación.",
+  "No: pierde la información de los desencadenantes.",
+  "Correcta: identifica qué alimentos causan síntomas."
+ ]
+},
+{
+ "id": "mi-c930",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: dolor persistente",
+ "difficulty": "dificil",
+ "src": "nrdp_ibs26",
+ "vignette": "Hombre de 33 años con intestino irritable con diarrea, <span class='hy'>insomnio y dolor persistente</span> pese a dieta y aceite de menta. ¿Qué fármaco agregas?",
+ "options": [
+  "Amitriptilina en dosis baja",
+  "Tramadol a demanda",
+  "Loperamida como único cambio",
+  "Sertralina para el dolor"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los tricíclicos en dosis baja mejoran el dolor y los síntomas globales. La amitriptilina ayuda además con el sueño y enlentece el tránsito.",
+ "pearl": "Si predomina el estreñimiento o el paciente es mayor, se prefiere una amina secundaria como nortriptilina.",
+ "trap": "Usar un antidepresivo solo cuando hay depresión: el efecto intestinal es independiente.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Neuromoduladores",
+   "texto": "TCAs exert neuro- modulatory effects independent of antidepressant activity"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: actúa sobre el dolor, la diarrea y el sueño.",
+  "No: los opioides no se recomiendan para este dolor.",
+  "No: mejora las deposiciones, pero no siempre el dolor.",
+  "No: hay poca evidencia de alivio del dolor."
+ ]
+},
+{
+ "id": "mi-c931",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: estreñimiento con dolor",
+ "difficulty": "dificil",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 40 años con intestino irritable con estreñimiento. El polietilenglicol normalizó la frecuencia, pero <span class='hy'>persisten el dolor y la distensión</span>. ¿Qué fármaco tiene mejor evidencia?",
+ "options": [
+  "Duplicar el polietilenglicol",
+  "Salvado de trigo",
+  "Linaclotida",
+  "Rifaximina"
+ ],
+ "correct": 2,
+ "whyCorrect": "La linaclotida mejora el estreñimiento, el dolor y los síntomas globales, y es la que tiene evidencia más sólida.",
+ "pearl": "El efecto adverso más frecuente es la diarrea.",
+ "trap": "Aumentar el laxante osmótico: actúa poco sobre el dolor.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Estreñimiento predominante",
+   "texto": "Evidence is strongest for linaclotide, with high certainty and strong recommendations"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: tiene efecto limitado sobre el dolor.",
+  "No: la fibra insoluble puede empeorar la distensión.",
+  "Correcta: trata el estreñimiento y el dolor.",
+  "No: se usa cuando predomina la diarrea."
+ ]
+},
+{
+ "id": "mi-c932",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Intestino irritable: eluxadolina contraindicada",
+ "difficulty": "avanzada",
+ "src": "nrdp_ibs26",
+ "vignette": "Mujer de 48 años con intestino irritable con diarrea, <span class='hy'>colecistectomizada</span>. No mejoró con loperamida. ¿Cuál de estos fármacos debes evitar?",
+ "options": [
+  "Rifaximina",
+  "Colesevelam",
+  "Amitriptilina",
+  "Eluxadolina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La eluxadolina está contraindicada en pacientes sin vesícula por el riesgo de pancreatitis y disfunción del esfínter de Oddi.",
+ "pearl": "Después de una colecistectomía también conviene pensar en diarrea por ácidos biliares.",
+ "trap": "Elegir el fármaco por el tipo de deposición sin revisar los antecedentes biliares.",
+ "cita": [
+  {
+   "donde": "Nature Reviews Disease Primers 2026, intestino irritable, Diarrea predominante",
+   "texto": "Eluxadoline is contraindicated in patients without a gallbladder"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: puede usarse en ciclos de 2 semanas.",
+  "No: puede ayudar si hay diarrea por ácidos biliares.",
+  "No: puede usarse en dosis baja.",
+  "Correcta: el antecedente quirúrgico la contraindica."
+ ]
+},
+{
+ "id": "mi-c933",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: preparación antes de la endoscopia",
+ "difficulty": "residencia",
+ "src": "bmj_hda25",
+ "vignette": "Hombre de 60 años con hematemesis abundante en curso. Ya se reanimó y la endoscopia será en 1 hora. <span class='hy'>QTc de 410 ms</span>. ¿Qué fármaco mejora la visualización?",
+ "options": [
+  "Ácido tranexámico IV",
+  "Eritromicina IV",
+  "Sucralfato por sonda",
+  "Octreótida en bolo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La eritromicina IV, 250 mg entre 30 y 120 minutos antes, vacía el estómago, mejora la visualización y reduce las endoscopias repetidas.",
+ "pearl": "Revisa el QT antes de darla.",
+ "trap": "Esperar que el ácido tranexámico ayude: no baja la mortalidad y aumenta la trombosis venosa.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Procinéticos",
+   "texto": "can improve mucosal visualisation and reduce the need for repeat endoscopy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se recomienda en hemorragia digestiva alta.",
+  "Correcta: vacía el estómago antes del procedimiento.",
+  "No: cubre la mucosa y dificulta ver la lesión.",
+  "No: es para sospecha de sangrado variceal."
+ ]
+},
+{
+ "id": "mi-c934",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: momento de la endoscopia",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Mujer de 66 años con melenas, <span class='hy'>Glasgow-Blatchford de 13</span> y sin sospecha de várices. Está estable tras la reanimación. ¿Cuándo haces la endoscopia?",
+ "options": [
+  "En las primeras 2 horas",
+  "En las primeras 24 horas",
+  "Entre las 48 y las 72 horas",
+  "Cuando la hemoglobina supere 10 g/dL"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras la estabilización, la endoscopia se hace en las primeras 24 horas. Hacerla antes de 6 horas no redujo la mortalidad en pacientes de alto riesgo.",
+ "pearl": "Primero se reanima: la urgencia es corregir el choque.",
+ "trap": "Correr a endoscopia antes de completar la reanimación porque el puntaje es alto.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Momento de la endoscopia",
+   "texto": "found no mortality benefit with urgent"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la endoscopia muy temprana no mejoró la supervivencia.",
+  "Correcta: permite reanimar y tratar a tiempo.",
+  "No: retrasa el tratamiento endoscópico.",
+  "No: no se espera una meta alta de hemoglobina."
+ ]
+},
+{
+ "id": "mi-c935",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: intubación antes de la endoscopia",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Cuatro pacientes con sangrado variceal esperan endoscopia. ¿Quién necesita <span class='hy'>intubación previa</span>?",
+ "options": [
+  "Melenas, alerta, hemoglobina de 6,8 g/dL",
+  "Hematemesis resuelta, ascitis a tensión",
+  "Encefalopatía grado 3 y hematemesis",
+  "Melenas, INR de 2,1 y plaquetas de 60.000"
+ ],
+ "correct": 2,
+ "whyCorrect": "La intubación se reserva para encefalopatía, hematemesis masiva o incapacidad de proteger la vía aérea.",
+ "pearl": "La intubación de rutina se ha asociado con más neumonía, estancia y mortalidad.",
+ "trap": "Intubar a todo paciente con sangrado variceal por precaución.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Intubación",
+   "texto": "intubation only for patients with encephalopathy, massive haematemesis or poor airway protection"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está alerta y protege la vía aérea.",
+  "No: ya no vomita sangre y no tiene encefalopatía.",
+  "Correcta: no protege la vía aérea.",
+  "No: la coagulopatía no es indicación de intubar."
+ ]
+},
+{
+ "id": "mi-c936",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: várices gástricas",
+ "difficulty": "dificil",
+ "src": "bmj_hda25",
+ "vignette": "Hombre de 57 años con cirrosis. La endoscopia muestra <span class='hy'>várices cardiofúndicas con sangrado activo</span>. ¿Qué tratamiento endoscópico eliges?",
+ "options": [
+  "Ligadura con bandas",
+  "Inyección de adrenalina",
+  "Inyección de cianoacrilato",
+  "Coagulación con argón plasma"
+ ],
+ "correct": 2,
+ "whyCorrect": "En várices gástricas, sobre todo cardiofúndicas, se recomienda inyectar cianoacrilato. La trombina es una alternativa.",
+ "pearl": "La ligadura es la primera línea en várices esofágicas.",
+ "trap": "Trasladar el tratamiento de las várices esofágicas a las gástricas.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Terapias inyectables",
+   "texto": "cyanoacr- ylate injection is strongly recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la primera línea para várices esofágicas.",
+  "No: se usa como complemento en úlceras.",
+  "Correcta: oblitera la várice gástrica.",
+  "No: no trata una várice de alto flujo."
+ ]
+},
+{
+ "id": "mi-c937",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hemorragia digestiva: nutrición después del tratamiento",
+ "difficulty": "residencia",
+ "src": "bmj_hda25",
+ "vignette": "Mujer de 52 años con úlcera duodenal sangrante tratada con clip y <span class='hy'>hemostasia exitosa</span>. Está estable. ¿Cuándo reinicias la vía oral?",
+ "options": [
+  "En las primeras 24 horas",
+  "A las 48 horas",
+  "A las 72 horas",
+  "Tras una segunda endoscopia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Reiniciar la vía oral antes de 24 horas es seguro: no aumenta el resangrado ni la mortalidad y acorta la hospitalización.",
+ "pearl": "La segunda endoscopia no es de rutina: se hace si resangra.",
+ "trap": "Prolongar el ayuno durante las 72 horas del inhibidor de bomba de protones.",
+ "cita": [
+  {
+   "donde": "Frontline Gastroenterology 2025, hemorragia digestiva alta, Reinicio de la alimentación",
+   "texto": "is safe after successful endoscopic haemostasis for AUGIB"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es segura y acorta la estancia.",
+  "No: prolonga el ayuno sin beneficio.",
+  "No: ese plazo es el del inhibidor de bomba de protones.",
+  "No: no se necesita para reiniciar la vía oral."
+ ]
 }
 ],
   "fichas": [
