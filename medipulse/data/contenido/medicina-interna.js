@@ -33179,6 +33179,440 @@ MP_CONTENIDO.agregar({
   "Correcta: la toxicidad es ocular.",
   "No: la toxicidad pulmonar no es la característica."
  ]
+},
+{
+ "id": "mi-c1018",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Insuficiencia cardíaca: punto de corte de NT-proBNP según la edad",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer ambulatoria de 68 años con disnea de esfuerzo leve. Su <span class='hy'>NT-proBNP es de 180 pg/mL</span> y el electrocardiograma es normal. ¿Cómo interpretas el péptido?",
+ "options": [
+  "Alto: la falla cardíaca es probable",
+  "Bajo para su edad: poco probable",
+  "No sirve en mayores de 65 años",
+  "Confirma fracción de eyección preservada"
+ ],
+ "correct": 1,
+ "whyCorrect": "El umbral ambulatorio sube con la edad: 125 pg/mL antes de los 50 años, 250 entre los 50 y 75 y 500 después de los 75. A los 68 años, 180 pg/mL no llega al corte.",
+ "pearl": "La obesidad baja el péptido y la disfunción renal lo sube.",
+ "trap": "Aplicar 125 pg/mL a cualquier edad.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Péptidos natriuréticos",
+   "texto": "≥250 pg/mL between 50 and 75 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: 125 pg/mL es el corte de los menores de 50 años.",
+  "Correcta: a su edad el corte es 250 pg/mL.",
+  "No: sirve, con puntos de corte por edad.",
+  "No: el péptido no define la fracción de eyección."
+ ]
+},
+{
+ "id": "mi-c1019",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Insuficiencia cardíaca: fracción de eyección que se recuperó",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 59 años tratado hace un año por falla cardíaca con <span class='hy'>FEVI de 30 %</span>. Hoy está asintomático y su FEVI es de 55 %. ¿Puede llamarse falla con fracción de eyección preservada?",
+ "options": [
+  "No: antes tuvo una FEVI menor de 50 %",
+  "Sí, porque hoy la FEVI supera el 50 %",
+  "Sí, porque ya no tiene síntomas",
+  "No, porque requiere cateterismo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico de fracción preservada exige que la FEVI no haya sido antes menor de 50 %. Este paciente tiene una fracción que mejoró.",
+ "pearl": "Que la función mejore no autoriza a suspender el tratamiento.",
+ "trap": "Clasificar solo con el último ecocardiograma.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Definición",
+   "texto": "requires that LVEF has not previously been"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: tuvo una fracción reducida.",
+  "No: cuenta la historia de la FEVI.",
+  "No: los síntomas no definen el fenotipo.",
+  "No: el cateterismo se reserva para casos dudosos."
+ ]
+},
+{
+ "id": "mi-c1020",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: mantener el tratamiento al mejorar",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 52 años con falla cardíaca de fracción reducida. Tras un año está <span class='hy'>asintomática y con FEVI normal</span>. Pide suspender los medicamentos. No hubo una causa reversible corregida. ¿Qué haces?",
+ "options": [
+  "Suspender el betabloqueador primero",
+  "Dejar solo el diurético a demanda",
+  "Mantener la terapia a la dosis tolerada",
+  "Reducir todas las dosis a la mitad y vigilar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda continuar el tratamiento fundamental a la máxima dosis tolerada, incluso si queda asintomática o mejora la FEVI.",
+ "pearl": "Retirarlo solo se considera en casos muy seleccionados, con la causa reversible ya tratada y vigilancia estrecha.",
+ "trap": "Tomar la mejoría como curación.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Continuidad",
+   "texto": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el betabloqueador sostiene la mejoría.",
+  "No: el diurético no modifica el pronóstico.",
+  "Correcta: evita hospitalizaciones y muertes.",
+  "No: la reducción no está indicada."
+ ]
+},
+{
+ "id": "mi-c1021",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: antagonista mineralocorticoide en fracción preservada",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 74 años con falla cardíaca y <span class='hy'>FEVI de 60 %</span>. Ya toma empagliflozina y un diurético, pero sigue en clase funcional II. Potasio y función renal permiten más fármacos. ¿Qué agregas?",
+ "options": [
+  "Un antagonista mineralocorticoide",
+  "Un inhibidor del receptor y neprilisina",
+  "Un betabloqueador para la disnea",
+  "Digoxina en dosis baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "El antagonista mineralocorticoide, esteroideo o no esteroideo, se recomienda en la falla sintomática con cualquier fracción de eyección.",
+ "pearl": "Con fracción preservada, los inhibidores del sistema renina-angiotensina solo se pueden considerar.",
+ "trap": "Creer que con fracción preservada no hay tratamiento que cambie desenlaces.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Terapia en fracción preservada",
+   "texto": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es recomendación fuerte en cualquier fracción.",
+  "No: tiene un nivel de recomendación menor.",
+  "No: no tiene indicación aquí por sí sola.",
+  "No: no está indicada en ritmo y fracción así."
+ ]
+},
+{
+ "id": "mi-c1022",
+ "tipo": "datos",
+ "topic": "Cardiología · Insuficiencia cardíaca: ritmo de titulación",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Inicias los cuatro fármacos en un paciente con falla cardíaca de fracción reducida, estable. ¿Cada cuánto debes <span class='hy'>intentar subir las dosis</span>?",
+ "options": [
+  "Cada 1 a 2 semanas",
+  "Cada 2 a 3 meses",
+  "Solo si reaparecen síntomas",
+  "Cada 6 meses con ecocardiograma"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda subir la dosis al menos cada 1 a 2 semanas, guiado por síntomas, signos vitales y laboratorios, hasta la dosis objetivo.",
+ "pearl": "La titulación rápida reduce hospitalizaciones y muerte.",
+ "trap": "Esperar el ecocardiograma de control para titular.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Titulación",
+   "texto": "Uptitration of FMT at least every 1–2 weeks"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es el intervalo recomendado.",
+  "No: es demasiado lento.",
+  "No: se titula aunque esté estable.",
+  "No: el ecocardiograma no marca el ritmo."
+ ]
+},
+{
+ "id": "mi-c1023",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: resincronización cardíaca",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 63 años en ritmo sinusal, con FEVI de 28 % pese a terapia óptima y clase funcional III. El electrocardiograma muestra <span class='hy'>bloqueo de rama izquierda con QRS de 165 ms</span>. ¿Qué dispositivo indicas?",
+ "options": [
+  "Marcapasos bicameral de estimulación derecha",
+  "Terapia de resincronización cardíaca",
+  "Asistencia ventricular permanente",
+  "Ninguno: solo ajustar el diurético"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con FEVI de 35 % o menos, ritmo sinusal, bloqueo de rama izquierda y QRS de 150 ms o más pese a terapia óptima, la resincronización está recomendada.",
+ "pearl": "Con QRS de 130 a 149 ms el nivel de recomendación baja.",
+ "trap": "Pensar solo en el desfibrilador y olvidar el QRS.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Resincronización",
+   "texto": "CRT is recommended in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, in SR with LBBB and QRS duration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la estimulación derecha puede empeorar la función.",
+  "Correcta: mejora síntomas y mortalidad.",
+  "No: es para falla avanzada seleccionada.",
+  "No: tiene una indicación clara de dispositivo."
+ ]
+},
+{
+ "id": "mi-c1024",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: desfibrilador tras un infarto reciente",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 58 años con infarto hace <span class='hy'>tres semanas</span> y FEVI de 30 %. No ha tenido arritmias ventriculares. ¿Indicas un desfibrilador implantable de prevención primaria?",
+ "options": [
+  "Sí, antes del alta hospitalaria",
+  "Sí, por la fracción de eyección",
+  "No, está contraindicado de por vida",
+  "No todavía: es muy pronto"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los primeros 40 días después del infarto el desfibrilador de prevención primaria no mejora el pronóstico y no se recomienda.",
+ "pearl": "Se reevalúa la FEVI tras la revascularización y la terapia óptima.",
+ "trap": "Indicarlo solo por el valor de la FEVI.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Desfibrilador",
+   "texto": "ICD implantation for primary prevention is not recommended within 40 days of an MI"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no ha demostrado beneficio en esta fase.",
+  "No: la FEVI puede recuperarse.",
+  "No: la decisión se revisa después.",
+  "Correcta: deben pasar al menos 40 días."
+ ]
+},
+{
+ "id": "mi-c1025",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: calcioantagonista que se debe evitar",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 66 años con falla cardíaca y <span class='hy'>FEVI de 32 %</span>. Persiste con presión alta y alguien propone agregar diltiazem. ¿Qué decides?",
+ "options": [
+  "Iniciarlo en dosis baja",
+  "Cambiarlo por verapamilo",
+  "Usarlo solo si la frecuencia es alta",
+  "No usarlo por su efecto inotrópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Verapamilo y diltiazem no se recomiendan con fracción reducida porque su efecto inotrópico negativo puede desencadenar descompensaciones.",
+ "pearl": "Primero se optimizan los fármacos fundamentales, que también bajan la presión.",
+ "trap": "Tratar la presión sin mirar la fracción de eyección.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Fármacos a evitar",
+   "texto": "are not recommended in patients with HFrEF due to their negative inotropic effects"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la dosis no quita el riesgo.",
+  "No: tiene el mismo problema.",
+  "No: la frecuencia alta no cambia la advertencia.",
+  "Correcta: pueden precipitar falla."
+ ]
+},
+{
+ "id": "mi-c1026",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: dosis inicial de diurético intravenoso",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 70 años que toma <span class='hy'>furosemida 40 mg al día</span> ingresa congestiva y con presión conservada. ¿Qué dosis intravenosa inicial usas?",
+ "options": [
+  "20 mg de furosemida",
+  "40 mg de furosemida",
+  "80 mg de furosemida",
+  "600 mg de furosemida"
+ ],
+ "correct": 2,
+ "whyCorrect": "En quien ya usa diurético de asa se inicia con el doble de la dosis oral diaria. Sin uso previo, con 40 mg.",
+ "pearl": "La enfermedad renal puede exigir una dosis inicial mayor.",
+ "trap": "Repetir por vía venosa la misma dosis que ya toma.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
+   "texto": "or double daily oral dose in chronic users"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es menor que su dosis habitual.",
+  "No: es la dosis para quien no toma diurético.",
+  "Correcta: duplica su dosis diaria.",
+  "No: es el máximo diario, no la dosis inicial."
+ ]
+},
+{
+ "id": "mi-c1027",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: respuesta insuficiente al diurético",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 67 años con descompensación. Dos horas después del diurético intravenoso el <span class='hy'>sodio urinario es de 40 mmol/L</span> y sigue congestivo. ¿Qué sigue?",
+ "options": [
+  "Esperar 24 horas y revisar primero el peso",
+  "Doblar la dosis del diurético de asa",
+  "Restringir más el sodio y observar",
+  "Suspenderlo e iniciar dobutamina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un sodio urinario menor de 70 mmol/L a las 2 horas indica respuesta insuficiente. Se puede doblar la dosis intravenosa o añadir un diurético de otro tipo.",
+ "pearl": "También sirve el gasto urinario: la meta es 100 mL por hora o más en las primeras 6 horas.",
+ "trap": "Juzgar la respuesta solo al día siguiente con el peso.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
+   "texto": "If there is an insufficient diuretic response, the loop diuretic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa la descongestión.",
+  "Correcta: escala temprano según la natriuresis.",
+  "No: no corrige la resistencia al diurético.",
+  "No: no hay hipoperfusión que pida inotrópico."
+ ]
+},
+{
+ "id": "mi-c1028",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: opiáceos en la descompensación",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 76 años con edema pulmonar por falla cardíaca. Está disneica, sin dolor ni ansiedad intensa. Un interno propone <span class='hy'>morfina de rutina</span>. ¿Qué respondes?",
+ "options": [
+  "Aplicarla para reducir la precarga y la disnea",
+  "Usarla solo junto con oxígeno",
+  "No usarla de rutina por riesgo de daño",
+  "Darla si la presión es alta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los opiáceos no se recomiendan de rutina en la descompensación. Se reservan para dolor o ansiedad intensos o refractarios.",
+ "pearl": "El oxígeno se indica si la saturación está por debajo de 90 %.",
+ "trap": "Mantener el esquema antiguo de morfina para todo edema pulmonar.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descompensación",
+   "texto": "Routine use of opiates is not recommended in patients with DHF unless severe/intractable pain or anxiety"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el beneficio no compensa el riesgo.",
+  "No: el oxígeno no elimina el riesgo.",
+  "Correcta: puede causar daño.",
+  "No: la presión no es la indicación."
+ ]
+},
+{
+ "id": "mi-c1029",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: anemia y eritropoyetina",
+ "difficulty": "avanzada",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 69 años con falla cardíaca de fracción reducida, hemoglobina de 10,5 g/dL y <span class='hy'>hierro normal</span>. Proponen un estimulante de la eritropoyesis para la anemia. ¿Qué haces?",
+ "options": [
+  "Iniciarlo con meta de hemoglobina 13",
+  "Iniciarlo en dosis baja y vigilar",
+  "Usarlo solo si la clase es III o IV",
+  "No usarlo: aumenta la trombosis"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la anemia asociada a falla cardíaca se deben evitar estos agentes: no redujeron muertes ni hospitalizaciones y aumentaron los eventos tromboembólicos.",
+ "pearl": "Siempre se debe buscar la causa de la anemia, incluido el déficit de hierro.",
+ "trap": "Corregir la cifra de hemoglobina como si mejorara el pronóstico.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Anemia",
+   "texto": "agents should be avoided for the treatment of anaemia related"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subir la meta aumenta el riesgo.",
+  "No: la dosis no elimina el riesgo.",
+  "No: la clase funcional no lo justifica.",
+  "Correcta: hay daño sin beneficio."
+ ]
+},
+{
+ "id": "mi-c1030",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: déficit de hierro",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Mujer de 64 años con falla de fracción reducida, fatiga y <span class='hy'>ferritina de 60 ng/mL</span>, con hemoglobina normal. ¿Qué indicas para mejorar síntomas y calidad de vida?",
+ "options": [
+  "Hierro oral durante tres meses",
+  "Ninguno: no tiene anemia",
+  "Hierro por vía intravenosa",
+  "Transfusión de glóbulos rojos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda hierro intravenoso en la falla sintomática de fracción reducida con déficit de hierro, aun sin anemia, para mejorar síntomas y calidad de vida.",
+ "pearl": "El déficit se define con ferritina menor de 100 ng/mL, o 100 a 299 con saturación menor de 20 %.",
+ "trap": "Buscar hierro solo cuando hay anemia.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Hierro",
+   "texto": "supplementation is recommended in patients with symptomatic HFrEF and ID to alleviate HF symp"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vía oral no es la recomendada aquí.",
+  "No: el déficit se trata aunque no haya anemia.",
+  "Correcta: es la vía con beneficio demostrado.",
+  "No: no hay indicación de transfundir."
+ ]
+},
+{
+ "id": "mi-c1031",
+ "tipo": "conducta",
+ "topic": "Cardiología · Insuficiencia cardíaca: plan de egreso",
+ "difficulty": "dificil",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 61 años listo para el alta tras una descompensación, ya sin congestión. ¿Cómo organizas el <span class='hy'>tratamiento de fondo</span>?",
+ "options": [
+  "Iniciarlo en la consulta de control a los tres meses",
+  "Iniciar y titular rápido desde antes del alta",
+  "Un fármaco nuevo cada seis semanas",
+  "Solo diurético hasta repetir el eco"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda iniciar y titular rápidamente antes del alta, con controles frecuentes en las primeras 6 semanas, para reducir reingresos y muerte.",
+ "pearl": "Antes del alta hay que descartar congestión persistente.",
+ "trap": "Dejar la optimización para después.",
+ "cita": [
+  {
+   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Egreso",
+   "texto": "rapid initiation and uptitration of FMT before discharge"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se pierde el periodo de mayor riesgo.",
+  "Correcta: reduce reingresos y mortalidad.",
+  "No: la secuencia lenta retrasa el beneficio.",
+  "No: el diurético no modifica el pronóstico."
+ ]
 }
 ],
   "fichas": [
