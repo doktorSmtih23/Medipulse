@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_intox24", t:"Acute Medication Poisoning (Vega IL, Griswold MK, Laskey D)", r:"Am Fam Physician 2024;109(2):143-153", y:2024, k:"review"},
+  {id:"mja_alcohol21", t:"New Australian guidelines for the treatment of alcohol problems: an overview of recommendations (Haber PS, et al.)", r:"Med J Aust 2021;215(Suppl 7):S3-S32. doi:10.5694/mja2.51254", y:2021, k:"guideline", u:"https://doi.org/10.5694/mja2.51254"},
   {id:"dmj_infdm25", t:"Diabetes Mellitus and Infectious Diseases: Current Evidence and Clinical Implications (Kim T, Choi SH)", r:"Diabetes Metab J 2025;49:915-933. doi:10.4093/dmj.2025.0508", y:2025, k:"review", u:"https://doi.org/10.4093/dmj.2025.0508"},
   {id:"tscrs_hemo25", t:"Taiwan Society of Colon and Rectal Surgeons consensus on the management of hemorrhoidal disease (Chang TK, et al.)", r:"Int J Colorectal Dis 2025;40:224. doi:10.1007/s00384-025-05010-9", y:2025, k:"guideline", u:"https://doi.org/10.1007/s00384-025-05010-9"},
   {id:"sudarshan_tet25", t:"Tetanus: recognition and management (Sudarshan R, et al.)", r:"Lancet Infect Dis 2025;25:e645. doi:10.1016/S1473-3099(25)00292-0", y:2025, k:"review", u:"https://doi.org/10.1016/S1473-3099(25)00292-0"},
