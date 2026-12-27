@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jmu_fp23", t:"Plantar Fasciitis: An Updated Review (Tseng WC, Chen YC, Lee TM, Chen WS)", r:"J Med Ultrasound 2023;31:268-274. doi:10.4103/jmu.jmu_2_23", y:2023, k:"review", u:"https://doi.org/10.4103/jmu.jmu_2_23"},
+  {id:"cur_msk26", t:"A Systematic Approach to the Evaluation of Acute Musculoskeletal Injuries in the Emergency Department (Rossie D)", r:"Cureus 2026;18:e111769. doi:10.7759/cureus.111769", y:2026, k:"review", u:"https://doi.org/10.7759/cureus.111769"},
   {id:"figo_miodx25", t:"Diagnosis and classification of uterine fibroids (Lakabi R, Munro MG, Murji A, et al.)", r:"Int J Gynaecol Obstet 2025;171:566-573. doi:10.1002/ijgo.70538", y:2025, k:"review", u:"https://doi.org/10.1002/ijgo.70538"},
   {id:"rr_hp26", t:"Update on pulmonary hypertension (Olschewski H)", r:"Respiratory Research 2026;27. doi:10.1186/s12931-026-03635-0", y:2026, k:"review", u:"https://doi.org/10.1186/s12931-026-03635-0"},
   {id:"vir_hcv25", t:"A Comprehensive Review of Antiviral Therapy for Hepatitis C (Di Marco L, et al.)", r:"Viruses 2025;17:163. doi:10.3390/v17020163", y:2025, k:"review", u:"https://doi.org/10.3390/v17020163"},
