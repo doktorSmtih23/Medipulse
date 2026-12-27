@@ -1546,6 +1546,192 @@ MP_CONTENIDO.agregar({
   "No: su asociación es menor, de 1,57.",
   "Correcta: es la asociación más alta del grupo."
  ]
+},
+{
+ "id": "anes-c38",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: primeros síntomas",
+ "difficulty": "residencia",
+ "src": "csm_last22",
+ "vignette": "Hombre de 45 años, tres minutos después de un bloqueo de plexo braquial, refiere <span class='hy'>adormecimiento peribucal, tinnitus y mareo</span>. ¿Cuál es la interpretación?",
+ "options": [
+  "Crisis de ansiedad por el procedimiento",
+  "Pródromo de toxicidad sistémica",
+  "Alergia al anestésico local",
+  "Síncope vasovagal tardío"
+ ],
+ "correct": 1,
+ "whyCorrect": "El mareo, el tinnitus, los trastornos visuales y el entumecimiento peribucal a los pocos minutos de la inyección son el pródromo clásico.",
+ "pearl": "Puede progresar rápido a convulsión, arritmia o paro.",
+ "trap": "Atribuir los síntomas a ansiedad y seguir inyectando.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Presentación",
+   "texto": "tinnitus, visual disturbances, and perioral"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es un diagnóstico de exclusión aquí.",
+  "Correcta: detén la inyección y pide ayuda.",
+  "No: no hay urticaria ni broncoespasmo.",
+  "No: no explica el tinnitus."
+ ]
+},
+{
+ "id": "anes-c39",
+ "tipo": "diagnostico",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: presentación tardía",
+ "difficulty": "avanzada",
+ "src": "csm_last22",
+ "vignette": "Paciente con bloqueo del plano transverso del abdomen presenta <span class='hy'>hipotensión y arritmia 45 minutos después</span>, sin síntomas neurológicos previos. ¿Qué afirmación es correcta?",
+ "options": [
+  "El tiempo transcurrido descarta la toxicidad",
+  "Sin convulsión no puede ser toxicidad",
+  "La toxicidad puede ser tardía y atípica",
+  "Los bloqueos de fascia no la producen"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca de un tercio de los casos es atípico: solo cardiovascular o después de cinco minutos. Hay casos entre 11 y 60 minutos y aun después de una hora.",
+ "pearl": "La sedación puede ocultar los síntomas neurológicos.",
+ "trap": "Descartarla porque ya pasó mucho tiempo.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Presentación atípica",
+   "texto": "approximately one-third of reported cases present atypically"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: hay presentaciones tardías.",
+  "No: puede ser solo cardiovascular.",
+  "Correcta: debe sospecharse igual.",
+  "No: también se ha descrito con ellos."
+ ]
+},
+{
+ "id": "anes-c40",
+ "tipo": "conducta",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: persistencia de la inestabilidad",
+ "difficulty": "dificil",
+ "src": "csm_last22",
+ "vignette": "Tras el bolo y la infusión de lípidos, el paciente <span class='hy'>sigue inestable</span>. ¿Qué haces con la emulsión?",
+ "options": [
+  "Suspender la emulsión y pasar a vasopresina",
+  "Mantener la misma velocidad y esperar 30 minutos",
+  "Repetir el bolo y doblar la infusión",
+  "Cambiarla por propofol en infusión"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si persiste la inestabilidad se repite el bolo y se duplica la velocidad de la infusión.",
+ "pearl": "El propofol no sirve como fuente de lípidos.",
+ "trap": "Sustituir los lípidos por propofol.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Escalamiento",
+   "texto": "the bolus dose should be repeated and the infusion rate"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: la vasopresina no se recomienda.",
+  "No: la conducta es intensificar.",
+  "Correcta: es el siguiente paso.",
+  "No: deprime el miocardio."
+ ]
+},
+{
+ "id": "anes-c41",
+ "tipo": "conducta",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: antiarrítmico",
+ "difficulty": "avanzada",
+ "src": "csm_last22",
+ "vignette": "Paciente con toxicidad por bupivacaína desarrolla <span class='hy'>arritmia ventricular</span>. ¿Cuál antiarrítmico prefieres?",
+ "options": [
+  "Lidocaína",
+  "Amiodarona",
+  "Verapamilo",
+  "Metoprolol"
+ ],
+ "correct": 1,
+ "whyCorrect": "La amiodarona es la opción preferida. La lidocaína debe evitarse porque es otro anestésico local.",
+ "pearl": "Tampoco se recomiendan calcioantagonistas ni betabloqueadores.",
+ "trap": "Usar lidocaína como en otras arritmias ventriculares.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Arritmias",
+   "texto": "Amiodarone is highly preferred"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suma toxicidad.",
+  "Correcta: es el preferido.",
+  "No: deprime la contractilidad.",
+  "No: agrava la depresión miocárdica."
+ ]
+},
+{
+ "id": "anes-c42",
+ "tipo": "datos",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: vigilancia posterior",
+ "difficulty": "dificil",
+ "src": "csm_last22",
+ "vignette": "Paciente que presentó <span class='hy'>inestabilidad cardiovascular</span> por toxicidad y ya está estable. ¿Cuánto tiempo mínimo debe observarse?",
+ "options": [
+  "De 1 hora",
+  "De 2 horas",
+  "De 4 a 6 horas",
+  "De 48 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Tras inestabilidad cardiovascular se observa de 4 a 6 horas. Con solo síntomas neurológicos, mínimo 2 horas.",
+ "pearl": "La infusión lipídica continúa al menos 15 minutos tras la estabilidad.",
+ "trap": "Aplicar el tiempo de los casos solo neurológicos.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Observación",
+   "texto": "4 to 6 hours if cardiovascular instability occurred"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "No: es para síntomas neurológicos aislados.",
+  "Correcta: es el mínimo tras compromiso cardiovascular.",
+  "No: excede lo señalado."
+ ]
+},
+{
+ "id": "anes-c43",
+ "tipo": "conducta",
+ "topic": "Anestesia · Toxicidad por anestésicos locales: prevención",
+ "difficulty": "residencia",
+ "src": "csm_last22",
+ "vignette": "Vas a inyectar un volumen alto de anestésico local. ¿Qué práctica reduce el riesgo de toxicidad?",
+ "options": [
+  "Inyectar toda la dosis en un solo bolo",
+  "Aspirar una vez y confiar en el resultado",
+  "Fraccionar la dosis y aspirar entre cada parte",
+  "Aumentar la concentración para usar menos volumen"
+ ],
+ "correct": 2,
+ "whyCorrect": "La inyección fraccionada con aspiración intermitente permite detectar la migración de la aguja y detenerse antes de administrar toda la dosis.",
+ "pearl": "La aspiración puede ser falsamente negativa, y el ultrasonido reduce el riesgo sin eliminarlo.",
+ "trap": "Confiar en una sola aspiración negativa.",
+ "cita": [
+  {
+   "donde": "Revisión de anestésicos locales y su toxicidad sistémica (On'Gele et al., 2022), Prevención",
+   "texto": "Incremental injection and intermittent aspiration can also reduce the risk"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: impide suspender a tiempo.",
+  "No: existen falsos negativos.",
+  "Correcta: limita la exposición.",
+  "No: la toxicidad depende de la dosis total."
+ ]
 }
 ],
   "fichas": [],

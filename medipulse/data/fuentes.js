@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"csm_last22", t:"Local Anesthetics, Local Anesthetic Systemic Toxicity (LAST), and Liposomal Bupivacaine (On'Gele MO et al.)", r:"Clinics in Sports Medicine, 2022;41(2)", y:2022, k:"review"},
   {id:"uspstf_mama24", t:"Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement", r:"JAMA, 2024;331(22):1918-1930", y:2024, k:"guideline", u:"https://doi.org/10.1001/jama.2024.5534"},
   {id:"aua_microhem25", t:"Updates to Microhematuria: AUA/SUFU Guideline (2025) (Barocas DA et al.)", r:"The Journal of Urology, 2025;213:547-557", y:2025, k:"guideline", u:"https://doi.org/10.1097/JU.0000000000004490"},
   {id:"nejm_mieloma26", t:"Treatment Decisions in Multiple Myeloma", r:"New England Journal of Medicine, 2026; 395: 992-1008", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2605253"},
