@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"udea_urg25", t:"Memorias del IV Curso de actualización en Medicina de Urgencias 2025 (capítulos Consentimiento informado en urgencias y Alta voluntaria)", r:"Universidad de Antioquia, Facultad de Medicina, 2025", y:2025, k:"book"},
+  {id:"anp_ncc22", t:"Update on the diagnosis and management of neurocysticercosis (Takayanagui OM, Haes TM)", r:"Arquivos de Neuro-Psiquiatria 2022;80(5 Suppl 1):296-306 · doi:10.1590/0004-282X-ANP-2022-S115", y:2022, k:"review"},
   {id:"fped_ttn26", t:"Diagnostic accuracy of lung ultrasound for transient tachypnea of the newborn: a meta-analysis (Niu Y et al.)", r:"Frontiers in Pediatrics 2026;14:1855601 · doi:10.3389/fped.2026.1855601", y:2026, k:"review"},
   {id:"ojrd_lcpd22", t:"Legg-Calvé-Perthes disease overview (Rodríguez-Olivas AO et al.)", r:"Orphanet Journal of Rare Diseases 2022;17:125 · doi:10.1186/s13023-022-02275-z", y:2022, k:"review"},
   {id:"wjh_ala24", t:"Amebic liver abscess: An update (Kumar R et al.)", r:"World Journal of Hepatology 2024;16:316-330 · doi:10.4254/wjh.v16.i3.316", y:2024, k:"review"},

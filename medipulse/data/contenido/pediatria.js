@@ -16361,6 +16361,72 @@ MP_CONTENIDO.agregar({
   "Correcta: hay que reevaluar con más datos.",
   "No: no resuelve la duda diagnóstica."
  ]
+},
+{
+ "id": "ped-c504",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: menor con peligro inminente",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Niño de 5 años con sepsis grave. Los padres exigen <span class='hy'>llevárselo sin tratamiento</span>. ¿Qué haces?",
+ "options": [
+  "Esperar que un solo padre ratifique el retiro",
+  "Aceptar el alta porque tienen la patria potestad",
+  "Aceptar el alta si firman asumiendo el riesgo",
+  "Mantener la atención y activar la protección"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ante peligro inminente para la vida se debe garantizar la actuación del personal médico; la patria potestad no permite vulnerar derechos del niño y el retiro puede constituir negligencia.",
+ "pearl": "La firma de los padres no autoriza exponer la vida del niño.",
+ "trap": "Tratar al menor como un adulto representado.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "exista peligro inminente para su vida"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "podría estar incurriendo en un acto de maltrato infantil por negligencia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el número de padres no cambia el riesgo.",
+  "No: la patria potestad tiene límites.",
+  "No: la firma no exime ni protege al niño.",
+  "Correcta: prevalecen los derechos del niño."
+ ]
+},
+{
+ "id": "ped-c505",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: adolescente que rechaza",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Paciente de <span class='hy'>15 años</span>, estable, rechaza continuar la hospitalización. ¿Cuál es la conducta apropiada?",
+ "options": [
+  "Aceptar su firma como si fuera un adulto",
+  "Valoración urgente por equipo interdisciplinario",
+  "Ignorar su opinión porque es menor de edad",
+  "Programar psiquiatría en consulta externa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Debe verificarse que no esté presionado, que entienda las repercusiones y que no tenga un problema de salud mental, con evaluación urgente por psiquiatría, psicología y trabajo social.",
+ "pearl": "Rechazo en adolescente: evaluación interdisciplinaria urgente.",
+ "trap": "Decidir solo por la edad, en un sentido o en otro.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "en estos casos siempre debe ser evaluado de forma urgente por un equipo multidisciplinario compuesto por psiquiatría, psicología y trabajo social"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su capacidad es apenas relativa.",
+  "Correcta: es lo que exige su situación.",
+  "No: su voz debe valorarse.",
+  "No: la evaluación es urgente, no diferida."
+ ]
 }
 ],
   "fichas": [

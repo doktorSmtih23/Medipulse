@@ -52722,6 +52722,503 @@ MP_CONTENIDO.agregar({
   "No: su riesgo de ruptura es mayor.",
   "Correcta: es una indicación de drenaje precoz."
  ]
+},
+{
+ "id": "mi-c1635",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Neurocisticercosis: sospecha en epilepsia tardía",
+ "difficulty": "basica",
+ "src": "anp_ncc22",
+ "vignette": "Hombre de 52 años, de zona rural con cría de cerdos sin control sanitario, presenta su <span class='hy'>primera crisis epiléptica</span>. La tomografía muestra varias calcificaciones puntiformes. ¿Cuál es la causa más probable?",
+ "options": [
+  "Esclerosis tuberosa",
+  "Toxoplasmosis cerebral",
+  "Neurocisticercosis",
+  "Metástasis cerebrales"
+ ],
+ "correct": 2,
+ "whyCorrect": "La neurocisticercosis se considera la principal causa de epilepsia de inicio tardío en zonas endémicas y en su fase final deja nódulos calcificados.",
+ "pearl": "Epilepsia de inicio tardío en zona endémica: pensar en cisticercosis.",
+ "trap": "Buscar solo tumor o enfermedad vascular.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: epilepsia",
+   "texto": "NCC is considered to be the main cause of late-onset epilepsy in endemic areas"
+  },
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: calcificación",
+   "texto": "resulting in a calcified nodule"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele manifestarse desde la infancia.",
+  "No: es típica de inmunosupresión y capta en anillo.",
+  "Correcta: encaja con exposición y calcificaciones.",
+  "No: no suelen ser calcificaciones puntiformes."
+ ]
+},
+{
+ "id": "mi-c1636",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: elección de imagen",
+ "difficulty": "residencia",
+ "src": "anp_ncc22",
+ "vignette": "Sospechas cisticercos pequeños <span class='hy'>dentro del cuarto ventrículo</span> y en cisternas basales. La tomografía no muestra lesiones. ¿Qué estudio es el más útil?",
+ "options": [
+  "Radiografías de cráneo y muslos",
+  "Repetir la tomografía con contraste",
+  "Electroencefalograma prolongado",
+  "Resonancia magnética cerebral"
+ ],
+ "correct": 3,
+ "whyCorrect": "La resonancia es más sensible para quistes pequeños, intraventriculares, de tronco, cerebelo y racemosos; la tomografía lo es para calcificaciones.",
+ "pearl": "Resonancia para quistes; tomografía para calcificaciones.",
+ "trap": "Descartar la enfermedad con una tomografía normal.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: resonancia",
+   "texto": "MRI is more sensitive than CT scans for the diagnosis of NCC"
+  },
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: calcificación",
+   "texto": "CT scans are more sensitive in the detection of calcifications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no muestra quistes intracraneales.",
+  "No: los quistes no inflamados suelen ser invisibles.",
+  "No: no localiza el parásito.",
+  "Correcta: detecta las formas que la TC no ve."
+ ]
+},
+{
+ "id": "mi-c1637",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: quistes viables múltiples",
+ "difficulty": "dificil",
+ "src": "anp_ncc22",
+ "vignette": "Paciente con crisis y <span class='hy'>cinco quistes viables</span> en el parénquima, sin hipertensión intracraneal. Ya recibe anticrisis. ¿Qué esquema antiparasitario y coadyuvante es el recomendado?",
+ "options": [
+  "Praziquantel solo, durante un único día",
+  "Albendazol en monoterapia, sin corticoide",
+  "Albendazol más praziquantel, con corticoide",
+  "Solo corticoide, sin antiparasitario"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con más de dos quistes viables se recomienda combinar albendazol y praziquantel, con corticoides concomitantes, en particular dexametasona.",
+ "pearl": "Más de dos quistes viables: doble antiparasitario y esteroide.",
+ "trap": "Dar antiparasitario sin cubrir la inflamación.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: combinación",
+   "texto": "ALB combined with PZQ for those with more than two viable parenchymal cysticerci"
+  },
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: esteroide",
+   "texto": "Concomitant steroids are recommended, particularly dexamethasone"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el esquema ni la duración adecuada.",
+  "No: la monoterapia es para uno o dos quistes.",
+  "Correcta: es el esquema recomendado.",
+  "No: hay parásitos viables que se pueden tratar."
+ ]
+},
+{
+ "id": "mi-c1638",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: lesión calcificada",
+ "difficulty": "residencia",
+ "src": "anp_ncc22",
+ "vignette": "Mujer con epilepsia controlada. La tomografía muestra <span class='hy'>un solo nódulo calcificado</span>, sin edema. ¿Qué indicas sobre el antiparasitario?",
+ "options": [
+  "Dar albendazol hasta que desaparezca",
+  "Dar albendazol durante dos semanas",
+  "Dar praziquantel y dexametasona",
+  "No darlo: el parásito ya está muerto"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las lesiones calcificadas no requieren antiparasitario porque los cisticercos ya están muertos; el manejo es sintomático.",
+ "pearl": "Calcificado: anticrisis, no cestocida.",
+ "trap": "Tratar la imagen como infección activa.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: calcificadas",
+   "texto": "Calcified lesions do not require antiparasitic therapy because the cysticerci are thought to be already dead"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la calcificación no desaparece con fármacos.",
+  "No: no aporta beneficio en calcificaciones.",
+  "No: no hay indicación de cestocida.",
+  "Correcta: no hay parásito viable."
+ ]
+},
+{
+ "id": "mi-c1639",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: hipertensión intracraneal",
+ "difficulty": "dificil",
+ "src": "anp_ncc22",
+ "vignette": "Paciente con cefalea intensa, vómito y papiledema. La resonancia muestra <span class='hy'>hidrocefalia</span> por cisticercos en la base. ¿Qué es lo prioritario?",
+ "options": [
+  "Iniciar anticrisis y dar de alta",
+  "Iniciar cestocidas a dosis altas",
+  "Manejar la hipertensión intracraneal",
+  "Pedir serología antes de actuar"
+ ],
+ "correct": 2,
+ "whyCorrect": "En hidrocefalia o hipertensión intracraneal lo prioritario es controlar la presión, habitualmente con derivación, antes de cualquier otra terapia.",
+ "pearl": "Primero la presión, después el parásito.",
+ "trap": "Dar antiparasitario de entrada con hidrocefalia.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: prioridad",
+   "texto": "the priority is to manage the hypertension problem before considering any other form of therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay riesgo vital sin resolver.",
+  "No: aumentaría la inflamación y la presión.",
+  "Correcta: es la urgencia vital.",
+  "No: no debe retrasar el manejo urgente."
+ ]
+},
+{
+ "id": "mi-c1640",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: quiste ventricular móvil",
+ "difficulty": "dificil",
+ "src": "anp_ncc22",
+ "vignette": "Paciente con cisticerco <span class='hy'>libre y móvil en un ventrículo</span>, con cefalea al mover la cabeza. ¿Cuál es el manejo preferido?",
+ "options": [
+  "Observación sin ningún tratamiento",
+  "Albendazol antes de cualquier cirugía",
+  "Praziquantel ambulatorio por un mes",
+  "Extracción por neuroendoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los quistes ventriculares libres se extraen, preferiblemente por neuroendoscopia; el antiparasitario previo puede inflamarlos y debe evitarse.",
+ "pearl": "Quiste ventricular móvil: neuroendoscopia, sin cestocida previo.",
+ "trap": "Inflamar el quiste antes de sacarlo.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: extracción",
+   "texto": "Ventricular freely mobile cysts should be treated with surgical or, preferably, neuroendoscopic removal"
+  },
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: evitar",
+   "texto": "pre-operative antiparasitic therapy should generally be avoided"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede causar hidrocefalia súbita.",
+  "No: puede inflamar el quiste y adherirlo.",
+  "No: hay riesgo de obstrucción aguda.",
+  "Correcta: es la conducta recomendada."
+ ]
+},
+{
+ "id": "mi-c1641",
+ "tipo": "conducta",
+ "topic": "Infectología · Neurocisticercosis: lesión única en degeneración",
+ "difficulty": "residencia",
+ "src": "anp_ncc22",
+ "vignette": "Joven con una crisis y <span class='hy'>una sola lesión que realza en anillo</span> compatible con cisticerco en degeneración. ¿Cuál es el manejo recomendado?",
+ "options": [
+  "Resección quirúrgica de la lesión",
+  "Albendazol y praziquantel combinados",
+  "Anticrisis y manejo sintomático",
+  "Albendazol durante un mes o más"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las lesiones únicas que realzan corresponden a quistes en degeneración que suelen resolver solos; en ellas no se recomienda habitualmente albendazol.",
+ "pearl": "Lesión única en degeneración: anticrisis y observar.",
+ "trap": "Creer que todo quiste exige cestocida.",
+ "cita": [
+  {
+   "donde": "Takayanagui OM, Haes TM. Arq Neuropsiquiatr 2022: única",
+   "texto": "ALB is not usually recommended for single enhancing lesions (SEL)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no requiere cirugía.",
+  "No: la combinación es para varios quistes viables.",
+  "Correcta: suele resolver espontáneamente.",
+  "No: el curso largo es para formas subaracnoideas."
+ ]
+},
+{
+ "id": "mi-c1642",
+ "tipo": "conducta",
+ "topic": "Bioética · Consentimiento informado: urgencia vital",
+ "difficulty": "basica",
+ "src": "udea_urg25",
+ "vignette": "Hombre adulto llega a urgencias <span class='hy'>inconsciente</span>, con riesgo inminente de muerte y sin acompañantes. Requiere un procedimiento inmediato. ¿Cómo procedes?",
+ "options": [
+  "Solicitas firma a dos testigos del servicio",
+  "Esperas a que llegue un familiar a firmar",
+  "Pides autorización judicial antes de actuar",
+  "Intervienes y lo registras en la historia"
+ ],
+ "correct": 3,
+ "whyCorrect": "En urgencia vital con el paciente inconsciente se puede prescindir inicialmente del consentimiento para salvar la vida, dejando constancia en la historia clínica.",
+ "pearl": "Urgencia vital sin capacidad de consentir: actuar y documentar.",
+ "trap": "Retrasar el tratamiento por conseguir una firma.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "cuando se presenta una emergencia, en especial si el paciente se encuentra inconsciente"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "el Artículo 14 respalda intervenciones emergentes para salvaguardar la vida sin previo consentimiento"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los testigos no suplen ni se exigen.",
+  "No: la espera pone en riesgo la vida.",
+  "No: no se requiere orden judicial en la urgencia.",
+  "Correcta: prima la protección de la vida."
+ ]
+},
+{
+ "id": "mi-c1643",
+ "tipo": "conducta",
+ "topic": "Bioética · Consentimiento informado: rechazo previo",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Paciente lúcido e informado <span class='hy'>rechaza la intubación</span> y lo deja claro. Horas después pierde la conciencia y su familia pide que lo intubes. ¿Qué haces?",
+ "options": [
+  "Intubas porque al estar inconsciente es urgencia",
+  "Intubas porque ahora decide la familia",
+  "Respetas la decisión que tomó estando capaz",
+  "Pides a la familia firmar y revocas el rechazo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El consentimiento sustituto no procede cuando el paciente, en pleno uso de sus facultades, fue informado y decidió rechazar el tratamiento; cambiar la titularidad atenta contra su autonomía.",
+ "pearl": "Una negativa informada no se anula al perder la conciencia.",
+ "trap": "Usar a la familia para revertir lo que el paciente decidió.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "El consentimiento “sustituto” no siempre será procedente, especialmente si el paciente en pleno uso de sus facultades ha sido informado y ha decidido previamente rechazar un tratamiento"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la urgencia no borra el rechazo informado.",
+  "No: la familia no desplaza una decisión válida.",
+  "Correcta: preserva su autonomía.",
+  "No: un tercero no revoca su decisión."
+ ]
+},
+{
+ "id": "mi-c1644",
+ "tipo": "conducta",
+ "topic": "Bioética · Consentimiento informado: paciente que no sabe firmar",
+ "difficulty": "residencia",
+ "src": "udea_urg25",
+ "vignette": "Mujer capaz acepta un procedimiento tras la explicación, pero <span class='hy'>no sabe firmar</span>. ¿Cómo formalizas su consentimiento?",
+ "options": [
+  "Autorización verbal sin ningún registro",
+  "Firma del médico tratante en su nombre",
+  "Firma de dos testigos en lugar de su huella",
+  "Huella suya y firma de quien ella designe"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si el paciente no sabe firmar, se recomienda que registre su huella y que otra persona designada por el paciente firme a su nombre.",
+ "pearl": "No sabe firmar: huella y firmante que el paciente designe.",
+ "trap": "Que firme el propio personal de salud.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "Sí el paciente no sabe firmar, se recomienda que el paciente registre su huella digital"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "a su nombre debe firmar otra persona que el paciente designe"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el acto debe quedar documentado.",
+  "No: el médico no puede consentir por ella.",
+  "No: los testigos no reemplazan su huella.",
+  "Correcta: respeta su voluntad y deja prueba."
+ ]
+},
+{
+ "id": "mi-c1645",
+ "tipo": "conducta",
+ "topic": "Bioética · Consentimiento informado: forma verbal o escrita",
+ "difficulty": "residencia",
+ "src": "udea_urg25",
+ "vignette": "Paciente con crisis asmática consciente necesita <span class='hy'>broncodilatadores inhalados</span>. Le explicas y empieza a usarlos. ¿Qué consentimiento basta?",
+ "options": [
+  "Ninguno, porque es manejo de rutina",
+  "Escrito, con formato específico firmado",
+  "Verbal o tácito, tras informarle",
+  "Escrito, firmado por un familiar"
+ ],
+ "correct": 2,
+ "whyCorrect": "En procedimientos o prescripciones de bajo riesgo cabe el consentimiento verbal o tácito, sin eximir de informar; el escrito se reserva al alto riesgo o a tratamientos experimentales.",
+ "pearl": "Bajo riesgo: verbal o tácito, pero informado.",
+ "trap": "Creer que sin formato no hay consentimiento, o que no hay que informar.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "el CI siempre debería ser por escrito en condiciones de alto riesgo o tratamientos experimentales"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "existe el consentimiento tácito o verbal"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: informar y contar con su voluntad es obligatorio.",
+  "No: no se exige para algo de bajo riesgo.",
+  "Correcta: es proporcional al riesgo.",
+  "No: es capaz y decide por sí mismo."
+ ]
+},
+{
+ "id": "mi-c1646",
+ "tipo": "diagnostico",
+ "topic": "Bioética · Consentimiento informado: capacidad de decisión",
+ "difficulty": "dificil",
+ "src": "udea_urg25",
+ "vignette": "Paciente repite con exactitud riesgos y beneficios, pero <span class='hy'>no admite que se apliquen a su caso</span>, pese a la evidencia. ¿Qué habilidad de la capacidad falla?",
+ "options": [
+  "Razonar las consecuencias de la opción",
+  "Comunicar una opción de forma estable",
+  "Comprender la información relevante",
+  "Valorar la información en sus circunstancias"
+ ],
+ "correct": 3,
+ "whyCorrect": "La capacidad exige comunicar opciones, comprender la información, valorar su significado en las propias circunstancias y razonar las consecuencias.",
+ "pearl": "Entender no basta: hay que aplicarlo a la propia situación.",
+ "trap": "Dar por capaz a quien solo repite la información.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "valorar el significado de la información en sus circunstancias"
+  },
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "razonar las consecuencias de la decisión específica expresada"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el fallo es anterior a ese paso.",
+  "No: la opción la puede expresar.",
+  "No: repite la información correctamente.",
+  "Correcta: no reconoce que le concierne."
+ ]
+},
+{
+ "id": "mi-c1647",
+ "tipo": "datos",
+ "topic": "Bioética · Consentimiento informado: relación con la historia clínica",
+ "difficulty": "basica",
+ "src": "udea_urg25",
+ "vignette": "Auditoría pregunta qué tratamiento documental tiene el formato de consentimiento informado firmado en urgencias. ¿Cuál es correcto?",
+ "options": [
+  "Se conserva solo hasta el egreso del paciente",
+  "Es un documento aparte que custodia el paciente",
+  "Es anexo de la historia clínica y sigue sus reglas",
+  "Es un papel administrativo de facturación"
+ ],
+ "correct": 2,
+ "whyCorrect": "La Resolución 1995 de 1999 lo define como anexo de la historia clínica, con las mismas normas de diligenciamiento, conservación, custodia y confidencialidad.",
+ "pearl": "El consentimiento es anexo de la historia clínica.",
+ "trap": "Tratarlo como un trámite administrativo desechable.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, consentimiento informado",
+   "texto": "el consentimiento informado debe ser un anexo a la historia clínica"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se conserva como la historia clínica.",
+  "No: lo custodia la institución.",
+  "Correcta: comparte custodia y confidencialidad.",
+  "No: es un documento clínico y legal."
+ ]
+},
+{
+ "id": "mi-c1648",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: primeros pasos",
+ "difficulty": "basica",
+ "src": "udea_urg25",
+ "vignette": "Adulto con dolor torácico en estudio decide irse contra el consejo médico. Está orientado. ¿Cuál es tu <span class='hy'>conducta inicial</span>?",
+ "options": [
+  "Remitirlo a un juez antes de dejarlo salir",
+  "Retenerlo hasta completar todos los estudios",
+  "Entregar el formato para firma sin explicar más",
+  "Informar los riesgos y evaluar su capacidad"
+ ],
+ "correct": 3,
+ "whyCorrect": "El médico debe informar diagnóstico, riesgos y opciones, verificar que comprende, que es capaz y que no hay coerción, y documentarlo.",
+ "pearl": "Antes de la firma: información, capacidad y ausencia de coerción.",
+ "trap": "Reducir el alta voluntaria a firmar un formato.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "asegurar que el paciente comprenda los riesgos, que tenga la capacidad mental para la toma de decisiones y que no exista coerción"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corresponde a un juez.",
+  "No: es capaz y puede decidir.",
+  "No: sin información la decisión no es válida.",
+  "Correcta: protege su autonomía y su salud."
+ ]
+},
+{
+ "id": "mi-c1649",
+ "tipo": "conducta",
+ "topic": "Bioética · Alta voluntaria: qué documentar",
+ "difficulty": "residencia",
+ "src": "udea_urg25",
+ "vignette": "El paciente, capaz e informado, mantiene su decisión de irse. ¿Qué <span class='hy'>registro</span> es el adecuado?",
+ "options": [
+  "Solo una nota breve que diga que se fugó",
+  "Solo el formato de alta con la firma del paciente",
+  "Formato firmado y nota detallada en la historia",
+  "Ningún registro, porque fue decisión suya"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se requiere el formato o consentimiento de alta voluntaria y, además, documentar en la historia la conversación, las explicaciones y la decisión.",
+ "pearl": "Alta voluntaria: formato más nota detallada.",
+ "trap": "Confiar en que la firma sola basta.",
+ "cita": [
+  {
+   "donde": "Curso de Urgencias UdeA 2025, alta voluntaria",
+   "texto": "Documentar detalladamente la conversación con el paciente, las explicaciones proporcionadas y la decisión final"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una fuga y falta el detalle.",
+  "No: no muestra qué se le explicó.",
+  "Correcta: deja prueba de la información dada.",
+  "No: la decisión debe quedar documentada."
+ ]
 }
 ],
   "fichas": [
