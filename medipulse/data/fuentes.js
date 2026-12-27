@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"sga_cons23", t:"International Consensus Guideline on Small for Gestational Age: Etiology and Management From Infancy to Early Adulthood (Hokken-Koelega ACS, van der Steen M, Boguszewski MCS, et al.)", r:"Endocr Rev 2023;44:539-565. doi:10.1210/endrev/bnad002", y:2023, k:"guideline", u:"https://doi.org/10.1210/endrev/bnad002"},
   {id:"jperi_dap24", t:"Procedural closure of the patent ductus arteriosus in preterm infants: a clinical practice guideline (Mitra S, Bischoff AR, Sathanandam S, et al.)", r:"J Perinatol 2024;44:1402-1408. doi:10.1038/s41372-024-02052-9", y:2024, k:"guideline", u:"https://doi.org/10.1038/s41372-024-02052-9"},
   {id:"aap_dap25", t:"Patent Ductus Arteriosus in Preterm Infants (Ambalavanan N, Aucott SW, Salavitabar A, Levy VY; AAP)", r:"Pediatrics 2025;155(5):e2025071425. doi:10.1542/peds.2025-071425", y:2025, k:"guideline", u:"https://doi.org/10.1542/peds.2025-071425"},
   {id:"clozcam25", t:"Multidisciplinary consensus on prevention, screening and monitoring of clozapine-associated myocarditis and clozapine rechallenge after myocarditis (Wagner E, Korman N, Solmi M, et al.)", r:"Br J Psychiatry 2026;228:348-356. doi:10.1192/bjp.2025.89", y:2026, k:"guideline", u:"https://doi.org/10.1192/bjp.2025.89"},

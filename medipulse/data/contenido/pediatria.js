@@ -12712,6 +12712,192 @@ MP_CONTENIDO.agregar({
   "No: se usa en cardiopatías con mezcla insuficiente.",
   "No: es un paliativo de hiperflujo por otras causas."
  ]
+},
+{
+ "id": "ped-c389",
+ "tipo": "conducta",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: cómo definirlo",
+ "difficulty": "basica",
+ "src": "sga_cons23",
+ "vignette": "Neonato que se ve pequeño. ¿Qué se necesita para clasificarlo correctamente como <span class='hy'>pequeño para la edad gestacional</span>?",
+ "options": [
+  "Antropometría precisa y curvas de referencia del país",
+  "Edad ósea tomada en la primera semana de vida",
+  "Nivel de hormona de crecimiento en el cordón",
+  "Peso aislado comparado con el de los hermanos"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico exige una antropometría exacta y el uso de gráficas de crecimiento nacionales.",
+ "pearl": "PEG: medir bien y usar curvas nacionales.",
+ "trap": "Clasificar a ojo o por comparación familiar.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, diagnóstico",
+   "texto": "To diagnose SGA, accurate anthropometry and use of national growth charts are recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que se recomienda.",
+  "No: la edad ósea no define el tamaño al nacer.",
+  "No: no hace parte del diagnóstico.",
+  "No: no es una referencia válida."
+ ]
+},
+{
+ "id": "ped-c390",
+ "tipo": "conducta",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: cuándo remitir",
+ "difficulty": "residencia",
+ "src": "sga_cons23",
+ "vignette": "En el control de crecimiento, un preescolar de <span class='hy'>4 años</span> con antecedente de bajo tamaño al nacer sigue en <span class='hy'>−2,3 desviaciones estándar</span> de talla. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Remitirlo para estudio diagnóstico",
+  "Esperar la pubertad antes de estudiarlo",
+  "Controlarlo de nuevo a los 8 años",
+  "Aumentar calorías hasta que alcance la talla"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se remite si la talla persiste bajo −2,5 a los 2 años o bajo −2 entre los 3 y 4 años.",
+ "pearl": "PEG sin recuperación: −2,5 a los 2; −2 a los 3–4.",
+ "trap": "Seguir esperando el crecimiento compensador.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, remisión",
+   "texto": "Children born SGA with persistent short stature < -2.5 SDS at age 2 years or < -2 SDS at 3 to 4 years of age, should be referred for diagnostic workup."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple el criterio a su edad.",
+  "No: se pierde la ventana de tratamiento.",
+  "No: es demasiado tarde.",
+  "No: la sobrealimentación daña el perfil cardiometabólico."
+ ]
+},
+{
+ "id": "ped-c391",
+ "tipo": "conducta",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: adulto joven que nació pequeño",
+ "difficulty": "residencia",
+ "src": "sga_cons23",
+ "vignette": "Hombre de 19 años, nacido pequeño para la edad gestacional y tratado con hormona de crecimiento en la niñez, pide el alta. Está asintomático. ¿Qué <span class='hy'>no debe faltar</span> en la salida?",
+ "options": [
+  "Consejería para un estilo de vida saludable",
+  "Continuar la hormona de crecimiento de por vida",
+  "Iniciar metformina como prevención universal",
+  "Dar de alta sin recomendaciones por estar sano"
+ ],
+ "correct": 0,
+ "whyCorrect": "Todos los adultos jóvenes nacidos pequeños requieren consejería para adoptar un estilo de vida saludable.",
+ "pearl": "Adulto nacido PEG: consejería de estilo de vida.",
+ "trap": "Cerrar el seguimiento al terminar de crecer.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, adulto joven",
+   "texto": "All young adults born SGA require counseling to adopt a healthy lifestyle."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que se recomienda a todos.",
+  "No: el tratamiento era para la talla en la infancia.",
+  "No: no hay indicación de fármaco universal.",
+  "No: su riesgo cardiometabólico amerita orientación."
+ ]
+},
+{
+ "id": "ped-c392",
+ "tipo": "datos",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: dosis de hormona de crecimiento",
+ "difficulty": "avanzada",
+ "src": "sga_cons23",
+ "vignette": "El endocrinólogo decide formular <span class='hy'>somatropina</span> por falta de recuperación del crecimiento tras un estudio sin otra causa. ¿En qué rango diario por kilo debe quedar?",
+ "options": [
+  "0,005 a 0,010 mg/kg/día",
+  "0,033 a 0,067 mg/kg/día",
+  "0,100 a 0,150 mg/kg/día",
+  "0,200 a 0,300 mg/kg/día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda hormona de crecimiento a 0,033–0,067 mg/kg/día cuando la talla baja persiste a los 3 o 4 años.",
+ "pearl": "PEG: hormona de crecimiento 0,033–0,067 mg/kg/día.",
+ "trap": "Confundir las unidades o el rango.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, dosis",
+   "texto": "Treatment with 0.033 to 0.067 mg GH/kg/day is recommended in case of persistent short stature at age of 3 to 4 years."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el rango del consenso.",
+  "No: duplica o triplica el máximo.",
+  "No: es una dosis tóxica."
+ ]
+},
+{
+ "id": "ped-c393",
+ "tipo": "conducta",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: ganancia de peso en el lactante",
+ "difficulty": "residencia",
+ "src": "sga_cons23",
+ "vignette": "Lactante nacido pequeño está ganando peso muy rápido y la familia quiere <span class='hy'>seguir forzando las tomas</span> para que se vea grande. ¿Qué se debe aconsejar?",
+ "options": [
+  "Evitar la ganancia excesiva de peso",
+  "Seguir forzando las tomas hasta el año",
+  "Agregar azúcar a las fórmulas",
+  "Suspender la leche materna"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ganancia excesiva de peso después de nacer se asocia con un perfil cardiometabólico desfavorable en la adultez.",
+ "pearl": "PEG: recuperar sin excesos.",
+ "trap": "Creer que engordar rápido es siempre bueno.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, peso posnatal",
+   "texto": "Excessive postnatal weight gain should be avoided, as this is associated with an unfavorable cardiometabolic health profile in adulthood."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: protege la salud futura.",
+  "No: aumenta el riesgo metabólico.",
+  "No: agrega riesgo sin beneficio de talla.",
+  "No: no tiene justificación."
+ ]
+},
+{
+ "id": "ped-c394",
+ "tipo": "conducta",
+ "topic": "Pediatría · Talla baja en el pequeño para la edad gestacional: pronóstico de talla baja al iniciar la pubertad",
+ "difficulty": "avanzada",
+ "src": "sga_cons23",
+ "vignette": "Adolescente nacida pequeña, en tratamiento con hormona de crecimiento, <span class='hy'>inicia pubertad</span> con una talla adulta prevista muy baja. ¿Qué se puede considerar agregar?",
+ "options": [
+  "Un análogo de GnRH",
+  "Estrógenos en dosis altas",
+  "Testosterona",
+  "Levotiroxina sin hipotiroidismo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando al inicio de la pubertad se espera una talla adulta baja, se puede considerar sumar un análogo de GnRH a la hormona de crecimiento.",
+ "pearl": "Pubertad y mal pronóstico: considerar análogo de GnRH.",
+ "trap": "Acelerar la pubertad y cerrar antes los cartílagos.",
+ "cita": [
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, análogo de GnRH",
+   "texto": "Adding GnRHa treatment could be considered when short adult height is expected at pubertal onset."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: frena la maduración ósea.",
+  "No: aceleran el cierre epifisario.",
+  "No: no está indicada en este caso.",
+  "No: no mejora la talla sin déficit."
+ ]
 }
 ],
   "fichas": [

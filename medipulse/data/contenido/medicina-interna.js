@@ -45786,6 +45786,161 @@ MP_CONTENIDO.agregar({
   "No: en algunos pacientes sí es posible.",
   "No: es el fármaco que se mantiene en todos."
  ]
+},
+{
+ "id": "mi-c1419",
+ "tipo": "datos",
+ "topic": "Neumología · Soporte respiratorio: umbral de oxigenación para membrana extracorpórea",
+ "difficulty": "avanzada",
+ "src": "esicm_sdra23",
+ "vignette": "Paciente con SDRA grave bajo ventilación protectora y en prono. El equipo revisa los criterios del ensayo en que se apoya la remisión. ¿Qué <span class='hy'>PaO2/FiO2 sostenida por más de 6 horas</span> es criterio de ingreso?",
+ "options": [
+  "Menor de 80 mmHg",
+  "Menor de 100 mmHg",
+  "Menor de 120 mmHg",
+  "Menor de 150 mmHg"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los criterios EOLIA incluyen PaO2/FiO2 menor de 80 mmHg por más de 6 horas, o menor de 50 mmHg por más de 3 horas.",
+ "pearl": "EOLIA: <50 por 3 h, o <80 por 6 h.",
+ "trap": "Confundirlo con el umbral de 150 para pronar.",
+ "cita": [
+  {
+   "donde": "Guía ESICM de SDRA 2023, criterios EOLIA",
+   "texto": "a PaO2/FiO2 < 50 mmHg for > 3 hours, or a PaO2/FiO2 of < 80 mmHg for > 6 hours"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el umbral de 6 horas.",
+  "No: es SDRA grave, pero no alcanza el criterio.",
+  "No: está muy por encima del criterio.",
+  "No: es el umbral para iniciar prono."
+ ]
+},
+{
+ "id": "mi-c1420",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Soporte respiratorio: acidosis respiratoria como criterio de remisión",
+ "difficulty": "avanzada",
+ "src": "esicm_sdra23",
+ "vignette": "SDRA por neumonía. PaO2/FiO2 de 95 mmHg, pero desde hace 8 horas <span class='hy'>pH 7,18 y PaCO2 72 mmHg</span> con frecuencia de 35 y presión meseta de 32. ¿Cómo se interpreta?",
+ "options": [
+  "Cumple criterio de membrana extracorpórea por acidosis",
+  "No cumple criterio porque la PaO2/FiO2 supera 80",
+  "Solo requiere remoción extracorpórea de CO2",
+  "Aún debe subirse la presión meseta a 40 cmH2O"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un pH menor de 7,25 con PaCO2 de 60 mmHg o más por más de 6 horas, con ventilación ajustada, es criterio de ingreso aunque la oxigenación no sea tan baja.",
+ "pearl": "pH <7,25 y PaCO2 ≥60 por >6 h también indica ECMO.",
+ "trap": "Mirar solo la oxigenación.",
+ "cita": [
+  {
+   "donde": "Guía ESICM de SDRA 2023, criterios EOLIA",
+   "texto": "a pH of < 7.25 with a PaCO2 of ≥ 60 mmHg for > 6 hours, with the respiratory rate increased to 35 breaths per minute and mechanical ventilation settings adjusted to keep a plateau pressure of ≤ 32 cmH2O"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple el criterio gasométrico de hipercapnia.",
+  "No: hay un criterio independiente por pH y PaCO2.",
+  "No: la guía no recomienda esa técnica en SDRA.",
+  "No: rompe la ventilación protectora."
+ ]
+},
+{
+ "id": "mi-c1421",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: remoción extracorpórea de dióxido de carbono",
+ "difficulty": "dificil",
+ "src": "esicm_sdra23",
+ "vignette": "Paciente con SDRA no asociado a COVID-19 e hipercapnia moderada. Proponen un circuito de <span class='hy'>bajo flujo solo para retirar CO2</span> con la meta de bajar la mortalidad. ¿Qué recomienda la evidencia?",
+ "options": [
+  "No usarlo fuera de un ensayo clínico",
+  "Usarlo en todo SDRA con PaCO2 mayor de 45",
+  "Preferirlo sobre la membrana extracorpórea",
+  "Iniciarlo antes de la posición prona"
+ ],
+ "correct": 0,
+ "whyCorrect": "La guía recomienda en contra de la remoción extracorpórea de CO2 para prevenir muerte en SDRA fuera de ensayos clínicos.",
+ "pearl": "Remoción de CO2 extracorpórea: solo en investigación.",
+ "trap": "Creer que cualquier circuito extracorpóreo sirve.",
+ "cita": [
+  {
+   "donde": "Guía ESICM de SDRA 2023, recomendación",
+   "texto": "We recommend against the use of ECCO2R for the treatment of ARDS not due to COVID-19 to prevent mortality outside of randomized controlled trials."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no mostró menor mortalidad.",
+  "No: el umbral y la indicación no existen.",
+  "No: no reemplaza a la membrana extracorpórea.",
+  "No: desplazaría una medida que sí reduce muertes."
+ ]
+},
+{
+ "id": "mi-c1422",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: dónde hacer la membrana extracorpórea",
+ "difficulty": "residencia",
+ "src": "esicm_sdra23",
+ "vignette": "En un hospital sin programa propio, un adulto con SDRA grave <span class='hy'>cumple criterios de membrana extracorpórea</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Gestionar su manejo en un centro especializado en ECMO",
+  "Canular localmente con un equipo sin experiencia",
+  "Esperar falla multiorgánica antes de remitirlo",
+  "Sustituirla con óxido nítrico de forma indefinida"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda tratar a estos pacientes con ECMO en un centro que cumpla estándares organizativos definidos; los equipos móviles permiten el traslado.",
+ "pearl": "ECMO: en centro organizado, con traslado.",
+ "trap": "Improvisar la técnica o remitir tarde.",
+ "cita": [
+  {
+   "donde": "Guía ESICM de SDRA 2023, recomendación",
+   "texto": "should be treated with ECMO in an ECMO center which meets defined organizational standards"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es donde se recomienda hacerla.",
+  "No: sin estándares aumenta el riesgo.",
+  "No: se pierde la ventana útil.",
+  "No: no reemplaza el soporte extracorpóreo."
+ ]
+},
+{
+ "id": "mi-c1423",
+ "tipo": "conducta",
+ "topic": "Neumología · Soporte respiratorio: cuidados que siguen con la membrana extracorpórea",
+ "difficulty": "dificil",
+ "src": "esicm_sdra23",
+ "vignette": "Paciente ya canulado en ECMO venovenosa por SDRA. Un interno propone volver a volúmenes corrientes altos porque <span class='hy'>la máquina ya oxigena</span>. ¿Qué se debe hacer?",
+ "options": [
+  "Mantener ventilación protectora y considerar prono",
+  "Subir el volumen corriente para abrir alvéolos",
+  "Desconectar el ventilador y dejar solo la membrana",
+  "Suspender el prono y fijar PEEP en cero"
+ ],
+ "correct": 0,
+ "whyCorrect": "El buen resultado con ECMO exige un paquete de cuidados que incluye ventilación protectora y posición prona.",
+ "pearl": "Con ECMO se sigue protegiendo el pulmón.",
+ "trap": "Relajar la ventilación protectora al canular.",
+ "cita": [
+  {
+   "donde": "Guía ESICM de SDRA 2023, cuidados asociados",
+   "texto": "including lung-protective ventilation and prone positioning, is required to achieve improved outcomes in patients receiving ECMO."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la membrana complementa, no reemplaza esos cuidados.",
+  "No: reintroduce la lesión por ventilador.",
+  "No: no es el manejo recomendado.",
+  "No: favorece el colapso y suspende algo útil."
+ ]
 }
 ],
   "fichas": [
