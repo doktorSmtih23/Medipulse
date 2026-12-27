@@ -16027,6 +16027,208 @@ MP_CONTENIDO.agregar({
   "Correcta: es la única aprobación en ese grupo.",
   "No: no está aprobada en menores de 12."
  ]
+},
+{
+ "id": "ped-c494",
+ "tipo": "conducta",
+ "topic": "Neonatología · Líquido meconiado: recién nacido no vigoroso",
+ "difficulty": "residencia",
+ "src": "amsu_mas24",
+ "vignette": "Recién nacido a término con líquido amniótico meconiado, <span class='hy'>hipotónico y sin esfuerzo respiratorio</span>. Ya está bajo la lámpara de calor radiante. ¿Qué haces?",
+ "options": [
+  "Administrar surfactante en la sala de partos de forma inmediata",
+  "Intubar y aspirar la tráquea antes de cualquier ventilación",
+  "Aspirar estómago y orofaringe antes de estimular la respiración",
+  "Pasos iniciales y, si no respira, ventilación con presión positiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ya no se recomienda la intubación y aspiración traqueal de rutina: se completan los pasos iniciales y, si persiste sin respirar o con frecuencia menor de 100, se ventila.",
+ "pearl": "No retrasar la ventilación por aspirar meconio.",
+ "trap": "Aplicar la conducta antigua de intubar a todo no vigoroso.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: pasos",
+   "texto": "If the infant still does not show adequate breathing efforts or has a heart rate of less than 100 beats per minute after the initial steps, PPV should be initiated."
+  },
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: rutina",
+   "texto": "recommended against routine endotracheal intubation for non-vigorous MSAF neonates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es parte de la reanimación inicial.",
+  "No: ya no se recomienda como rutina.",
+  "No: retrasa la ventilación sin beneficio demostrado.",
+  "Correcta: prioriza la ventilación efectiva."
+ ]
+},
+{
+ "id": "ped-c495",
+ "tipo": "conducta",
+ "topic": "Neonatología · Líquido meconiado: obstrucción durante la ventilación",
+ "difficulty": "dificil",
+ "src": "amsu_mas24",
+ "vignette": "Recién nacido no vigoroso con meconio espeso. Se ventila con máscara, pero <span class='hy'>el tórax no se eleva</span> pese a corregir la técnica; se sospecha obstrucción. ¿Qué haces?",
+ "options": [
+  "Suspender la ventilación y dar solo oxígeno libre",
+  "Continuar la misma ventilación hasta que mejore",
+  "Aspirar la tráquea con un aspirador de meconio",
+  "Iniciar compresiones torácicas sin ventilar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La aspiración traqueal con aspirador de meconio está indicada cuando la obstrucción impide una ventilación efectiva.",
+ "pearl": "Aspirar tráquea solo si la obstrucción impide ventilar.",
+ "trap": "Creer que la tráquea ya no se aspira en ningún caso.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: indicación",
+   "texto": "Tracheal suction with a meconium aspirator is indicated if airway obstruction prevents effective PPV."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el oxígeno libre no ventila a quien no respira.",
+  "No: sin elevación del tórax no está ventilando.",
+  "Correcta: es la indicación que se mantiene.",
+  "No: primero hay que lograr ventilar."
+ ]
+},
+{
+ "id": "ped-c496",
+ "tipo": "datos",
+ "topic": "Neonatología · Líquido meconiado: saturación objetivo",
+ "difficulty": "residencia",
+ "src": "amsu_mas24",
+ "vignette": "Lactante recién nacido con síndrome de aspiración de meconio que recibe oxígeno. ¿Qué <span class='hy'>saturación</span> se busca?",
+ "options": [
+  "75 a 80 %",
+  "80 a 85 %",
+  "90 a 95 %",
+  "99 a 100 %"
+ ],
+ "correct": 2,
+ "whyCorrect": "El oxígeno es el tratamiento principal y se titula a una saturación de 90 a 95 %.",
+ "pearl": "Meta de saturación 90–95 %.",
+ "trap": "Buscar 100 % por temor a la hipertensión pulmonar.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: meta",
+   "texto": "Oxygen saturations should be targeted within the range of 90–95%."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es hipoxemia franca.",
+  "No: queda por debajo de la meta.",
+  "Correcta: es el rango recomendado.",
+  "No: expone a hiperoxia."
+ ]
+},
+{
+ "id": "ped-c497",
+ "tipo": "conducta",
+ "topic": "Neonatología · Líquido meconiado: surfactante en el intubado",
+ "difficulty": "dificil",
+ "src": "amsu_mas24",
+ "vignette": "Neonato con aspiración de meconio, <span class='hy'>intubado y con FiO₂ de 60 %</span>. La radiografía muestra infiltrados difusos. ¿Qué agregas?",
+ "options": [
+  "Restricción de oxígeno a FiO₂ de 30 %",
+  "Corticoide sistémico",
+  "Aspiración traqueal cada hora",
+  "Surfactante exógeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "El meconio inactiva el surfactante; se recomienda surfactante exógeno en intubados que requieren FiO₂ de 50 % o más. El corticoide no se recomienda de rutina.",
+ "pearl": "Intubado con FiO₂ ≥50 %: surfactante.",
+ "trap": "Dar corticoide de rutina por la neumonitis química.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: surfactante",
+   "texto": "recommends exogenous surfactant therapy for all intubated infants with MAS requiring FiO_2_ greater than or equal to 50%"
+  },
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: esteroide",
+   "texto": "there is no conclusive evidence to propose routine steroid therapy in the management of MAS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agravaría la hipoxemia.",
+  "No: no hay evidencia para usarlo de rutina.",
+  "No: no corrige la lesión y causa estrés.",
+  "Correcta: repone el surfactante inactivado."
+ ]
+},
+{
+ "id": "ped-c498",
+ "tipo": "conducta",
+ "topic": "Neonatología · Líquido meconiado: hipertensión pulmonar",
+ "difficulty": "dificil",
+ "src": "amsu_mas24",
+ "vignette": "Neonato con aspiración de meconio e hipoxemia refractaria, ventilado y con surfactante. El ecocardiograma muestra <span class='hy'>hipertensión pulmonar persistente</span> e índice de oxigenación de 27. ¿Qué inicias?",
+ "options": [
+  "Oxigenación por membrana sin ensayo previo",
+  "Sildenafil oral en dosis única",
+  "Indometacina intravenosa",
+  "Óxido nítrico inhalado"
+ ],
+ "correct": 3,
+ "whyCorrect": "El óxido nítrico inhalado es un vasodilatador pulmonar selectivo que reduce la necesidad de ECMO; un índice de oxigenación de 25 se considera momento óptimo para iniciarlo.",
+ "pearl": "Índice de oxigenación ≥25 con HPPRN: óxido nítrico.",
+ "trap": "Saltar a ECMO sin ofrecer antes el vasodilatador inhalado.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: NO",
+   "texto": "Randomized controlled trials have indicated that iNO therapy can decrease the need for ECMO"
+  },
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: umbral",
+   "texto": "An oxygenation index of 25 may be considered the optimal time to initiate iNO therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva como rescate si lo demás falla.",
+  "No: hay poca evidencia en recién nacidos.",
+  "No: favorece el cierre ductal y no trata la hipertensión.",
+  "Correcta: es el vasodilatador de elección."
+ ]
+},
+{
+ "id": "ped-c499",
+ "tipo": "conducta",
+ "topic": "Neonatología · Líquido meconiado: prevención obstétrica",
+ "difficulty": "basica",
+ "src": "amsu_mas24",
+ "vignette": "Gestante sin complicaciones que alcanza las <span class='hy'>41 semanas</span>. ¿Qué medida reduce el riesgo de síndrome de aspiración de meconio?",
+ "options": [
+  "Esperar el inicio espontáneo hasta las 43 semanas",
+  "Ofrecer inducción electiva del trabajo de parto",
+  "Indicar amnioinfusión profiláctica de rutina",
+  "Programar aspiración de la vía aérea en el periné"
+ ],
+ "correct": 1,
+ "whyCorrect": "La inducción a partir de las 41 semanas reduce la incidencia del síndrome; la amnioinfusión rutinaria no se recomienda y la aspiración intraparto no aporta.",
+ "pearl": "Evitar el embarazo prolongado previene la aspiración de meconio.",
+ "trap": "Confiar en medidas al nacer en vez de evitar el postérmino.",
+ "cita": [
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: inducción",
+   "texto": "elective induction of labour for pregnancies more than or equal to 41 weeks is associated with a significant reduction in the incidence of MAS"
+  },
+  {
+   "donde": "Dini G, et al. Ann Med Surg 2024: amnioinfusión",
+   "texto": "concluded that routine prophylactic amnioinfusion for dilution of MSAF is not recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo aumenta en el postérmino.",
+  "Correcta: reduce el riesgo de forma demostrada.",
+  "No: no se recomienda como rutina.",
+  "No: no aporta beneficio."
+ ]
 }
 ],
   "fichas": [

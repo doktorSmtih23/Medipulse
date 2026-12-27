@@ -12697,6 +12697,177 @@ MP_CONTENIDO.agregar({
   "No: los inhaladores se continúan.",
   "No: el corticoide inhalado no cambia la vía."
  ]
+},
+{
+ "id": "gin-c391",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas: seguimiento del niño expuesto",
+ "difficulty": "residencia",
+ "src": "minsalud_etmi23",
+ "vignette": "Hija de madre con Chagas crónico. Los exámenes parasitológicos <span class='hy'>al nacer y a los 3 meses fueron negativos</span>. Está asintomática. ¿Qué sigue?",
+ "options": [
+  "Serología para anticuerpos a las 6 semanas",
+  "Alta definitiva del seguimiento a los 3 meses",
+  "Serología para anticuerpos entre los 8 y 10 meses",
+  "Benznidazol empírico por ser hija expuesta"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con parasitológicos negativos, el diagnóstico se descarta o confirma con serología entre los 8 y 10 meses, cuando ya no interfieren los anticuerpos maternos.",
+ "pearl": "Chagas congénito: parasitología al inicio, serología a los 8–10 meses.",
+ "trap": "Dar de alta porque los primeros exámenes fueron negativos.",
+ "cita": [
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: seguimiento",
+   "texto": "Si los exámenes parasitológicos al nacimiento o a los 3 meses son negativos, se realizarán"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún persisten anticuerpos de la madre.",
+  "No: los parasitológicos negativos no lo descartan.",
+  "Correcta: es el paso que define el diagnóstico.",
+  "No: no se trata sin confirmar la infección."
+ ]
+},
+{
+ "id": "gin-c392",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas: lactancia materna",
+ "difficulty": "basica",
+ "src": "minsalud_etmi23",
+ "vignette": "Puérpera con <span class='hy'>enfermedad de Chagas crónica</span> quiere amamantar a su recién nacido. ¿Qué le indicas?",
+ "options": [
+  "Puede lactar con leche extraída y pasteurizada",
+  "Debe suspender la lactancia mientras sea seropositiva",
+  "Puede lactar solo si antes completa benznidazol",
+  "Puede lactar; la lactancia no está contraindicada"
+ ],
+ "correct": 3,
+ "whyCorrect": "La lactancia materna no está contraindicada en la madre con Chagas; el tratamiento materno se inicia al terminar la lactancia exclusiva.",
+ "pearl": "Chagas no contraindica la lactancia.",
+ "trap": "Extrapolar la conducta del VIH.",
+ "cita": [
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: lactancia",
+   "texto": "La lactancia materna no está contraindicada, incluso cuando la madre o el niño o niña están recibiendo tratamiento para la enfermedad de Chagas."
+  },
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: momento",
+   "texto": "Al finalizar la lactancia materna exclusiva se podrá dar inicio al tratamiento de la madre."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere pasteurizar la leche.",
+  "No: la seropositividad no impide lactar.",
+  "No: no se exige tratar antes de lactar.",
+  "Correcta: no hay contraindicación."
+ ]
+},
+{
+ "id": "gin-c393",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas: tratamiento de la madre",
+ "difficulty": "residencia",
+ "src": "minsalud_etmi23",
+ "vignette": "Mujer con Chagas crónico que ya terminó la lactancia exclusiva y va a iniciar <span class='hy'>benznidazol</span>. ¿Qué es indispensable asegurar?",
+ "options": [
+  "Parasitemia positiva antes de la primera dosis",
+  "Un método anticonceptivo durante el tratamiento",
+  "Hospitalización durante los primeros diez días",
+  "Coadministración de nifurtimox desde el primer día"
+ ],
+ "correct": 1,
+ "whyCorrect": "No debe haber embarazo durante el tratamiento; además se hacen controles a los 10, 30 y 60 días. Benznidazol y nifurtimox son alternativas, no se combinan.",
+ "pearl": "Antiparasitario de Chagas: anticoncepción y controles.",
+ "trap": "Iniciar el fármaco sin preguntar por anticoncepción.",
+ "cita": [
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: anticoncepción",
+   "texto": "Recuerde a la mujer que no debe quedar embarazada durante el tratamiento."
+  },
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: controles",
+   "texto": "Realice controles médicos a los 10, 30 y 60 días de iniciado el tratamiento."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: en fase crónica no se exige parasitemia.",
+  "Correcta: es requisito explícito.",
+  "No: el manejo es ambulatorio con controles.",
+  "No: son opciones alternativas, no conjuntas."
+ ]
+},
+{
+ "id": "gin-c394",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Chagas: hijos previos",
+ "difficulty": "dificil",
+ "src": "minsalud_etmi23",
+ "vignette": "Gestante con Chagas <span class='hy'>confirmado por dos serologías</span>. Tiene dos hijos de 3 y 6 años, sanos. ¿Qué haces respecto a ellos?",
+ "options": [
+  "Tratarlos con benznidazol sin pruebas previas",
+  "Observarlos y estudiar solo si aparecen síntomas",
+  "Estudiarlos y tratar a los que resulten positivos",
+  "Estudiar únicamente al menor, si fue amamantado"
+ ],
+ "correct": 2,
+ "whyCorrect": "Confirmado el diagnóstico materno se estudian los hijos previos, y los positivos reciben tratamiento; la falta de síntomas no descarta la enfermedad.",
+ "pearl": "Madre confirmada: tamizar a todos los hijos.",
+ "trap": "Creer que un niño sano no necesita estudio.",
+ "cita": [
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: hijos",
+   "texto": "En tales casos se debe estudiar a los hijos previos al embarazo actual"
+  },
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: asintomáticos",
+   "texto": "la ausencia de síntomas al nacer, no implica ausencia de enfermedad"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: primero se confirma la infección.",
+  "No: la infección suele ser asintomática por años.",
+  "Correcta: es la conducta indicada.",
+  "No: la vía principal es la materna, no la leche."
+ ]
+},
+{
+ "id": "gin-c395",
+ "tipo": "datos",
+ "topic": "Obstetricia · Chagas: control después del tratamiento",
+ "difficulty": "dificil",
+ "src": "minsalud_etmi23",
+ "vignette": "Lactante con Chagas congénito que completó el tratamiento. Además de los controles clínicos, ¿con qué <span class='hy'>criterio serológico</span> termina el seguimiento?",
+ "options": [
+  "Hasta cumplir un año, sin importar el resultado",
+  "Hasta un resultado negativo aislado",
+  "Hasta que la parasitemia directa sea negativa",
+  "Hasta dos resultados negativos consecutivos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se hace ELISA a los 6 y 12 meses de terminado el tratamiento, o cada 6 meses, hasta obtener al menos dos negativos consecutivos.",
+ "pearl": "Curación serológica: dos negativos seguidos.",
+ "trap": "Cerrar el caso con el primer negativo.",
+ "cita": [
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: control",
+   "texto": "deberán realizar pruebas serológicas (ELISA) a los"
+  },
+  {
+   "donde": "Minsalud, memofichas ETMI 2023: criterio",
+   "texto": "dos resultados negativos consecutivos"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: depende del resultado, no de la edad.",
+  "No: se piden al menos dos.",
+  "No: el seguimiento es serológico.",
+  "Correcta: es el criterio del lineamiento."
+ ]
 }
 ],
   "fichas": [

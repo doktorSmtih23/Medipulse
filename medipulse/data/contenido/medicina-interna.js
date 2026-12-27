@@ -52275,6 +52275,453 @@ MP_CONTENIDO.agregar({
   "No: no forma parte de la triple terapia evaluada.",
   "Correcta: la combinación triple redujo recaídas."
  ]
+},
+{
+ "id": "mi-c1622",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre amarilla: enfermedad leve",
+ "difficulty": "residencia",
+ "src": "minsalud_fa24",
+ "vignette": "Hombre con sospecha de fiebre amarilla, con <span class='hy'>2 días de fiebre y náuseas sin vómito</span>. Sin signos de alarma y con laboratorios inespecíficos. ¿Cuál es el manejo?",
+ "options": [
+  "Alta inmediata con acetaminofén sin paraclínicos de control",
+  "Alta con ibuprofeno y control ambulatorio en una semana",
+  "Traslado a cuidado intensivo con bolos de cristaloides",
+  "Vigilancia hospitalaria 48 horas, hidratación oral y acetaminofén"
+ ],
+ "correct": 3,
+ "whyCorrect": "El grupo A se maneja en baja complejidad con 48 horas de vigilancia hospitalaria, hidratación, acetaminofén máximo 3 g al día, sin AINE ni aspirina, y paraclínicos cada 24 horas.",
+ "pearl": "Grupo A: observar 48 horas y evitar AINE.",
+ "trap": "Dar de alta de inmediato por ser un cuadro leve.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: vigilancia",
+   "texto": "48 horas de vigilancia en hospitalización."
+  },
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: analgesia",
+   "texto": "Limitar el uso de acetaminofén a un máximo de 3 gr/ día."
+  },
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: AINE",
+   "texto": "No usar AINES o acido acetil salicílico."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: requiere vigilancia y laboratorios diarios.",
+  "No: los AINE aumentan el riesgo de sangrado.",
+  "No: no tiene signos de gravedad.",
+  "Correcta: es el manejo del grupo A."
+ ]
+},
+{
+ "id": "mi-c1623",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre amarilla: signos de alarma",
+ "difficulty": "dificil",
+ "src": "minsalud_fa24",
+ "vignette": "Mujer con sospecha de fiebre amarilla, dolor abdominal persistente y epistaxis leve. <span class='hy'>AST 900 U/L, plaquetas 45.000</span>, creatinina 1,0 mg/dL, INR 1,2 y presión normal. ¿Dónde y cómo la manejas?",
+ "options": [
+  "Domicilio, con hemograma de control en 72 horas",
+  "Baja complejidad, con hidratación por vía oral",
+  "Cuidado intensivo, con ventilación mecánica",
+  "Mediana complejidad, con líquidos intravenosos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tiene signos de alarma sin criterios de gravedad: grupo B, que exige al menos mediana complejidad e hidratación intravenosa.",
+ "pearl": "Alarma sin gravedad: grupo B, hospitalizar en mediana complejidad.",
+ "trap": "Clasificar como grupo C solo por las plaquetas bajas.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: nivel",
+   "texto": "se clasifica el paciente en el grupo B el cual debe ser manejo en mínimo un nivel de complejidad media"
+  },
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: líquidos",
+   "texto": "Hidratación intravenosa"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: necesita hospitalización.",
+  "No: es el manejo del grupo A.",
+  "No: no hay criterios de gravedad.",
+  "Correcta: corresponde al grupo B."
+ ]
+},
+{
+ "id": "mi-c1624",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre amarilla: criterios de gravedad",
+ "difficulty": "residencia",
+ "src": "minsalud_fa24",
+ "vignette": "Paciente hospitalizado por fiebre amarilla. En el control aparece <span class='hy'>INR de 1,8 y creatinina de 2,4 mg/dL</span>, con oliguria. ¿Cuál es la conducta?",
+ "options": [
+  "Aplicar vitamina K intramuscular y observar",
+  "Continuar en sala y repetir pruebas en 24 horas",
+  "Trasladar a cuidado intensivo y dar cristaloides",
+  "Iniciar diclofenaco y vigilar la diuresis"
+ ],
+ "correct": 2,
+ "whyCorrect": "INR mayor de 1,5, creatinina mayor de 2 mg/dL y oliguria son signos de gravedad: grupo C, con traslado a cuidado intensivo y cristaloides.",
+ "pearl": "Gravedad en fiebre amarilla: cuidado intensivo.",
+ "trap": "Esperar al control del día siguiente.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: traslado",
+   "texto": "Se reclasifica el paciente en el grupo C, se debe trasladar al paciente a una unidad de cuidados intensivos"
+  },
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: IM",
+   "texto": "Evitar vías intramusculares."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se evita la vía intramuscular.",
+  "No: ya cumple criterios de gravedad.",
+  "Correcta: es el manejo del grupo C.",
+  "No: el AINE está contraindicado."
+ ]
+},
+{
+ "id": "mi-c1625",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre amarilla: hepatitis tardía",
+ "difficulty": "dificil",
+ "src": "minsalud_fa24",
+ "vignette": "Paciente que se recuperó de fiebre amarilla y fue dado de alta. <span class='hy'>Seis semanas después del inicio</span> tiene AST 900 U/L. Serologías para otras hepatitis negativas. ¿Qué es lo más probable?",
+ "options": [
+  "Obstrucción biliar por colelitiasis",
+  "Reinfección por el virus de la fiebre amarilla",
+  "Hepatitis crónica por el virus amarílico",
+  "Hepatitis tardía propia de la fiebre amarilla"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede presentarse una hepatitis tardía hasta 60 días después del inicio, con transaminasas por encima de 500 U/L.",
+ "pearl": "Fiebre amarilla: vigilar transaminasas después del alta.",
+ "trap": "Pensar en reinfección pese a la inmunidad duradera.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: definición",
+   "texto": "La hepatitis tardía la cual puede presentarse hasta 60 días después del inicio del cuadro con niveles de transaminasa superiores a las 500 U/I"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay patrón obstructivo.",
+  "No: no es el fenómeno descrito.",
+  "No: no se describe forma crónica.",
+  "Correcta: coincide el tiempo y el patrón."
+ ]
+},
+{
+ "id": "mi-c1626",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre amarilla: notificación",
+ "difficulty": "basica",
+ "src": "minsalud_fa24",
+ "vignette": "En urgencias clasificas a un paciente como <span class='hy'>caso probable de fiebre amarilla</span>. ¿Con qué periodicidad se notifica al SIVIGILA?",
+ "options": [
+  "Solo al confirmar por laboratorio",
+  "De forma semanal rutinaria",
+  "De forma superinmediata",
+  "Solo si el paciente fallece"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los casos probables y las muertes probables de fiebre amarilla se notifican de manera superinmediata.",
+ "pearl": "Fiebre amarilla: notificación superinmediata desde la sospecha probable.",
+ "trap": "Esperar la confirmación para notificar.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: notificación",
+   "texto": "un caso probable de fiebre amarilla y las muertes probables de fiebre amarilla deben reportarse de manera superinmediata al SIVIGILA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se notifica desde el caso probable.",
+  "No: el evento no admite notificación semanal.",
+  "Correcta: es lo exigido.",
+  "No: se notifican casos y muertes."
+ ]
+},
+{
+ "id": "mi-c1627",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre amarilla: vacunas vivas",
+ "difficulty": "residencia",
+ "src": "minsalud_fa24",
+ "vignette": "Adulto de 30 años recibió <span class='hy'>triple viral hace una semana</span> y ahora pide la vacuna contra fiebre amarilla. No viaja pronto. ¿Qué le indicas?",
+ "options": [
+  "No aplicarla, porque ya recibió una vacuna viva",
+  "Aplicarla hoy en el brazo contrario al anterior",
+  "Aplicarla cuando cumpla 2 semanas de la triple viral",
+  "Aplicarla cuando cumpla 4 semanas de la triple viral"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las vacunas vivas pueden aplicarse simultáneamente; si no se ponen el mismo día, se debe esperar 4 semanas entre una y otra.",
+ "pearl": "Dos vacunas vivas: el mismo día o separadas 4 semanas.",
+ "trap": "Aplicarla en cualquier momento por ser otra vacuna.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: intervalo",
+   "texto": "si no se administran al mismo tiempo, se debe esperar un mes (4 semanas) entre una y otra vacuna viva"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: solo hay que esperar.",
+  "No: ya no es aplicación simultánea.",
+  "No: el intervalo es insuficiente.",
+  "Correcta: respeta el intervalo mínimo."
+ ]
+},
+{
+ "id": "mi-c1628",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre amarilla: vacunación del viajero",
+ "difficulty": "basica",
+ "src": "minsalud_fa24",
+ "vignette": "Turista de 35 años sin antecedente de vacunación irá a un <span class='hy'>municipio de alto riesgo</span>. ¿Con cuánta anticipación mínima debe vacunarse?",
+ "options": [
+  "3 días",
+  "10 días",
+  "30 días",
+  "90 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si no hay antecedente vacunal, la dosis se aplica 10 días antes de ingresar a la zona de riesgo; entre 1 y 59 años no requiere refuerzo.",
+ "pearl": "Vacuna de fiebre amarilla: 10 días antes del viaje, dosis única.",
+ "trap": "Vacunar la víspera del viaje.",
+ "cita": [
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: plazo",
+   "texto": "aplicar la vacuna 10 días antes de ingresar a las zonas de riesgo"
+  },
+  {
+   "donde": "Minsalud, lineamiento de fiebre amarilla 2024: refuerzo",
+   "texto": "Entre 1 a 59 años, no se requiere revacunación"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no alcanza a haber protección.",
+  "Correcta: es el plazo indicado.",
+  "No: no se exige tanta anticipación.",
+  "No: excede lo necesario."
+ ]
+},
+{
+ "id": "mi-c1629",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Absceso hepático amebiano: cuadro típico",
+ "difficulty": "basica",
+ "src": "wjh_ala24",
+ "vignette": "Hombre de 38 años, bebedor habitual, con 2 semanas de fiebre y dolor en hipocondrio derecho. La ecografía muestra una <span class='hy'>lesión única en el lóbulo derecho</span>. Vive en zona tropical. ¿Cuál es la causa más probable?",
+ "options": [
+  "Hemangioma cavernoso hepático",
+  "Quiste hidatídico complicado",
+  "Absceso hepático amebiano",
+  "Hepatocarcinoma sobre cirrosis"
+ ],
+ "correct": 2,
+ "whyCorrect": "Varón en edad media, consumo de alcohol, fiebre, dolor en hipocondrio derecho y lesión en lóbulo derecho en zona endémica sugieren absceso amebiano.",
+ "pearl": "Absceso amebiano: varón, alcohol, lóbulo derecho.",
+ "trap": "Descartarlo porque no tiene diarrea.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: sexo",
+   "texto": "Males are 4-9 times more likely to have ALA than females"
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: alcohol",
+   "texto": "Alcohol consumption increases the risk of developing ALA."
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: lóbulo",
+   "texto": "ALA more frequently affects this part of the liver"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no produce fiebre.",
+  "No: no suele dar este cuadro febril agudo.",
+  "Correcta: reúne los rasgos típicos.",
+  "No: no explica el cuadro febril agudo."
+ ]
+},
+{
+ "id": "mi-c1630",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Absceso hepático amebiano: serología negativa temprana",
+ "difficulty": "dificil",
+ "src": "wjh_ala24",
+ "vignette": "Paciente con <span class='hy'>4 días de fiebre</span> y lesión hepática compatible. Los anticuerpos antiamebianos son negativos. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Indica infección curada en los últimos meses",
+  "Lo descarta: la serología es positiva desde el inicio",
+  "Indica absceso piógeno y suspendes el antiamebiano",
+  "No lo descarta: los anticuerpos tardan 5 a 7 días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los anticuerpos se detectan solo 5 a 7 días después de la infección, así que puede haber falsos negativos en la primera semana.",
+ "pearl": "Serología antiamebiana negativa en la primera semana no descarta.",
+ "trap": "Excluir el diagnóstico con una serología precoz.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: tiempo",
+   "texto": "anti-amebic antibodies become detectable in serum only 5-7 d after infection"
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: falso negativo",
+   "texto": "they might be false negatives during the first week of illness"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la infección curada dejaría anticuerpos.",
+  "No: los anticuerpos no son inmediatos.",
+  "No: la serología negativa no prueba otra causa.",
+  "Correcta: es un falso negativo posible."
+ ]
+},
+{
+ "id": "mi-c1631",
+ "tipo": "conducta",
+ "topic": "Infectología · Absceso hepático amebiano: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "wjh_ala24",
+ "vignette": "Absceso amebiano no complicado de 4 cm en el lóbulo derecho. El paciente está estable. ¿Cuál es el <span class='hy'>manejo inicial</span>?",
+ "options": [
+  "Drenaje laparoscópico y antibiótico",
+  "Drenaje percutáneo inmediato con catéter",
+  "Metronidazol, sin drenaje de entrada",
+  "Ceftriaxona sola por 14 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "La mayoría de los no complicados se resuelven con amebicida solo; en lesiones menores de 5 cm el drenaje no aporta beneficio.",
+ "pearl": "Amebiano no complicado y pequeño: médico, no drenaje.",
+ "trap": "Drenar toda colección hepática.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: conservador",
+   "texto": "Thus, a conservative strategy should be adopted for most patients with uncomplicated ALA."
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: pequeños",
+   "texto": "patients with small ALAs (< 5 cm) did not show any benefit after draining"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cirugía es un recurso de rescate.",
+  "No: no aporta beneficio en este tamaño.",
+  "Correcta: es el manejo de elección.",
+  "No: la ceftriaxona no actúa sobre amebas."
+ ]
+},
+{
+ "id": "mi-c1632",
+ "tipo": "conducta",
+ "topic": "Infectología · Absceso hepático amebiano: agente luminal",
+ "difficulty": "residencia",
+ "src": "wjh_ala24",
+ "vignette": "Paciente con absceso amebiano que completó <span class='hy'>10 días de metronidazol</span> y está asintomático. ¿Qué falta?",
+ "options": [
+  "Nada más, pues ya desaparecieron los síntomas",
+  "Repetir otro ciclo completo de metronidazol",
+  "Drenar la cavidad residual vista en ecografía",
+  "Dar un amebicida luminal como paromomicina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El parásito puede persistir en el colon: tras el metronidazol se da un agente luminal; sin él hay recaídas cercanas al 10 %.",
+ "pearl": "Después del metronidazol, siempre amebicida luminal.",
+ "trap": "Cerrar el tratamiento al ceder la fiebre.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: luminal",
+   "texto": "MTZ treatment should be followed with a luminal agent, such as paromomycin"
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: recaída",
+   "texto": "The failure to take luminal medicines can result in relapse of infection in about 10% patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda el reservorio intestinal.",
+  "No: el metronidazol no actúa bien en la luz.",
+  "No: no se drena una cavidad residual asintomática.",
+  "Correcta: erradica los quistes intestinales."
+ ]
+},
+{
+ "id": "mi-c1633",
+ "tipo": "conducta",
+ "topic": "Infectología · Absceso hepático amebiano: falla del tratamiento médico",
+ "difficulty": "residencia",
+ "src": "wjh_ala24",
+ "vignette": "Hombre con absceso amebiano de 9 cm que <span class='hy'>sigue febril y con dolor tras 5 días</span> de metronidazol. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Continuar igual hasta completar 3 semanas",
+  "Cambiar a cirugía abierta de entrada",
+  "Drenaje percutáneo guiado por imagen",
+  "Añadir fluconazol al esquema actual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Si no hay respuesta en 3 a 5 días de tratamiento médico se debe considerar el drenaje percutáneo, preferido sobre la cirugía.",
+ "pearl": "Sin respuesta a los 3–5 días: drenaje percutáneo.",
+ "trap": "Esperar indefinidamente con el mismo fármaco.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: falla",
+   "texto": "percutaneous drainage should be considered for patients who fail to respond within 3 to 5 d of medical therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya pasó el plazo de espera.",
+  "No: la cirugía se reserva si falla la radiología.",
+  "Correcta: es la indicación más frecuente de drenaje.",
+  "No: no hay indicación de antifúngico."
+ ]
+},
+{
+ "id": "mi-c1634",
+ "tipo": "conducta",
+ "topic": "Infectología · Absceso hepático amebiano: riesgo de ruptura",
+ "difficulty": "dificil",
+ "src": "wjh_ala24",
+ "vignette": "Paciente con absceso amebiano de 6 cm <span class='hy'>en el lóbulo izquierdo</span>, con dolor epigástrico. Acaba de iniciar metronidazol. ¿Qué decides?",
+ "options": [
+  "Contraindicar el drenaje por la localización",
+  "Drenar solo si no mejora después de dos semanas",
+  "Manejar igual que uno del lóbulo derecho",
+  "Considerar drenaje temprano por riesgo de ruptura"
+ ],
+ "correct": 3,
+ "whyCorrect": "La localización en lóbulo izquierdo o caudado aumenta el riesgo de ruptura y es indicación de considerar drenaje temprano.",
+ "pearl": "Lóbulo izquierdo: pensar en drenar temprano.",
+ "trap": "Tratar la localización izquierda como cualquiera.",
+ "cita": [
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: indicación",
+   "texto": "Other indications that warrant consideration of early drainage are: (1) ALA in the left lobe or caudate lobe"
+  },
+  {
+   "donde": "Kumar R, et al. World J Hepatol 2024: riesgo",
+   "texto": "the left lobe ALA is at a higher risk of rupture"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la localización favorece drenar, no lo impide.",
+  "No: la espera aumenta el riesgo de ruptura.",
+  "No: su riesgo de ruptura es mayor.",
+  "Correcta: es una indicación de drenaje precoz."
+ ]
 }
 ],
   "fichas": [
