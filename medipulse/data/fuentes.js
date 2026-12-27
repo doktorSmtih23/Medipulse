@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"schbul_fep26", t:"Clinical Practice Guideline on the Choice of First Antipsychotic Medicine for Females Experiencing a First-Episode of Psychosis (Hynes-Ryan C, Keating D, Carolan A, et al.)", r:"Schizophr Bull 2026;52(2):sbag023. doi:10.1093/schbul/sbag023", y:2026, k:"guideline", u:"https://doi.org/10.1093/schbul/sbag023"},
+  {id:"canmat_peri25", t:"CANMAT 2024 Clinical Practice Guideline for the Management of Perinatal Mood, Anxiety, and Related Disorders (Vigod SN, Frey BN, Clark CT, et al.)", r:"Can J Psychiatry 2025;70:429-489. doi:10.1177/07067437241303031", y:2025, k:"guideline", u:"https://doi.org/10.1177/07067437241303031"},
   {id:"sga_cons23", t:"International Consensus Guideline on Small for Gestational Age: Etiology and Management From Infancy to Early Adulthood (Hokken-Koelega ACS, van der Steen M, Boguszewski MCS, et al.)", r:"Endocr Rev 2023;44:539-565. doi:10.1210/endrev/bnad002", y:2023, k:"guideline", u:"https://doi.org/10.1210/endrev/bnad002"},
   {id:"jperi_dap24", t:"Procedural closure of the patent ductus arteriosus in preterm infants: a clinical practice guideline (Mitra S, Bischoff AR, Sathanandam S, et al.)", r:"J Perinatol 2024;44:1402-1408. doi:10.1038/s41372-024-02052-9", y:2024, k:"guideline", u:"https://doi.org/10.1038/s41372-024-02052-9"},
   {id:"aap_dap25", t:"Patent Ductus Arteriosus in Preterm Infants (Ambalavanan N, Aucott SW, Salavitabar A, Levy VY; AAP)", r:"Pediatrics 2025;155(5):e2025071425. doi:10.1542/peds.2025-071425", y:2025, k:"guideline", u:"https://doi.org/10.1542/peds.2025-071425"},
