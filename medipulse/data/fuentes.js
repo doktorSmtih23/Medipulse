@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"eular_lesrs24", t:"Management of systemic lupus erythematosus: a systematic literature review informing the 2023 update of the EULAR recommendations (Kostopoulou M, Mukhtyar CB, Bertsias G, et al.)", r:"Ann Rheum Dis 2024;83:1489-1501. doi:10.1136/ard-2023-225319", y:2024, k:"review", u:"https://doi.org/10.1136/ard-2023-225319"},
+  {id:"eular_les23", t:"EULAR recommendations for the management of systemic lupus erythematosus: 2023 update (Fanouriakis A, Kostopoulou M, Andersen J, et al.)", r:"Ann Rheum Dis 2024;83:15-29. doi:10.1136/ard-2023-224762", y:2024, k:"guideline", u:"https://doi.org/10.1136/ard-2023-224762"},
   {id:"aba_cicatriz25", t:"Evidence supporting conservative scar management interventions following burn injury: a review article (Edger-Lacoursière Z et al.)", r:"Journal of Burn Care & Research, 2025;46(3):504-514", y:2025, k:"article", u:"https://doi.org/10.1093/jbcr/irae204"},
   {id:"aba_reanim24", t:"American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation (Cartotto R et al.)", r:"Journal of Burn Care & Research, 2024;45(3):565-589", y:2024, k:"guideline", u:"https://doi.org/10.1093/jbcr/irad125"},
   {id:"ags_beers23", t:"American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults", r:"Journal of the American Geriatrics Society, 2023;71(7):2052-2081", y:2023, k:"guideline", u:"https://doi.org/10.1111/jgs.18372"},
