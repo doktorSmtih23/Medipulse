@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"ejendo_ts24", t:"Clinical practice guidelines for the care of girls and women with Turner syndrome (Gravholt CH, et al.)", r:"Eur J Endocrinol 2024;190(6):G53-G151 · doi:10.1093/ejendo/lvae050", y:2024, k:"guideline"},
   {id:"ernica_onf26", t:"ERNICA evidence based guideline on omphalocele (Irvine W, et al.)", r:"Orphanet J Rare Dis 2026;21 · doi:10.1186/s13023-026-04293-7", y:2026, k:"guideline"},
   {id:"ernica_gq24", t:"ERNICA evidence based guideline on the management of gastroschisis (Mesas Burgos C, et al.)", r:"Orphanet J Rare Dis 2024;19:60 · doi:10.1186/s13023-024-03062-8", y:2024, k:"guideline"},
   {id:"jcm_hipog26", t:"Neonatal hypoglycemia: a systematic review of international and local clinical guidelines (Rusu C, et al.)", r:"J Clin Med 2026;15(10) · doi:10.3390/jcm15103921", y:2026, k:"review"},
