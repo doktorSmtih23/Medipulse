@@ -100,6 +100,9 @@ test("lo que se cambia mientras se sube queda pendiente de subir", async ({ page
     await new Promise(r => soltar = r); return [200, [{actualizado: "t1"}]];
   }});
   await page.goto("/"); await entrar(page);
+  // Primero termina la sincronización que dispara el inicio de sesión: si sigue en curso cuando se marca una respuesta,
+  // sube por su cuenta y se queda con «soltar», y la subida de la prueba no se libera nunca.
+  await expect.poll(() => page.evaluate(() => sincEstado)).toBe("sincronizado");
   await page.evaluate(() => { grade("q2", 2); window.subida = sincEmpujar(); });
   await expect.poll(() => !!soltar).toBe(true);
   await page.evaluate(() => { grade("q3", 2); });
