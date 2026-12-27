@@ -4,6 +4,12 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_saliv24", t:"Salivary gland disorders: rapid evidence review (Kim MJ et al.)", r:"American Family Physician 2024;109(6):550-559 · PMID 38905553", y:2024, k:"review"},
+  {id:"afp_cripto23", t:"Cryptorchidism (undescended testicle) (Nguyen V et al.)", r:"American Family Physician 2023;108(4):378-385 · PMID 37843945", y:2023, k:"review"},
+  {id:"afp_lbp25", t:"Acute low back pain: diagnosis and management (Earwood JS et al.)", r:"American Family Physician 2025;112(5):526-536 · PMID 41252835", y:2025, k:"review"},
+  {id:"afp_occup25", t:"Common occupational upper extremity musculoskeletal disorders (Hall S, Compton MR)", r:"American Family Physician 2025;111(5):451-458 · PMID 40378326", y:2025, k:"review"},
+  {id:"afp_overuse23", t:"Childhood and adolescent sports-related overuse injuries (Lintner LJ et al.)", r:"American Family Physician 2023;108(6):544-553 · PMID 38215415", y:2023, k:"review"},
+  {id:"afp_stenosis24", t:"Lumbar spinal stenosis: diagnosis and management (Webb CW et al.)", r:"American Family Physician 2024;109(4):350-359 · PMID 38648834", y:2024, k:"review"},
   {id:"cureus_cornea26", t:"Scratching the surface: re-evaluating the management of corneal abrasions (Cooper CM et al.)", r:"Cureus 2026 · doi:10.7759/cureus.103351", y:2026, k:"review"},
   {id:"afp_scfe25", t:"Slipped capital femoral epiphysis: rapid evidence review (Webb CW et al.)", r:"American Family Physician 2025;112(4):414-423 · PMID 41118186", y:2025, k:"review"},
   {id:"jposna_scfe23", t:"Management of atypical slipped capital femoral epiphysis (Lindgren AM et al.)", r:"Journal of the Pediatric Orthopaedic Society of North America 2023 · doi:10.55275/JPOSNA-2023-727", y:2023, k:"review"},

@@ -10606,6 +10606,161 @@ MP_CONTENIDO.agregar({
   "No: no es una técnica indicada.",
   "Correcta: el contexto lo contraindica."
  ]
+},
+{
+ "id": "cir-c340",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Criptorquidia: bilateral no palpable",
+ "difficulty": "dificil",
+ "src": "afp_cripto23",
+ "vignette": "Recién nacido a término en quien <span class='hy'>no se palpa ninguno de los dos testículos</span>. ¿Qué evaluación es prioritaria?",
+ "options": [
+  "Ecografía escrotal de control al año de vida",
+  "Estudio endocrino por desarrollo sexual diferente",
+  "Orquidopexia bilateral en la primera semana",
+  "Observación hasta la pubertad sin estudios"
+ ],
+ "correct": 1,
+ "whyCorrect": "Ante testículos bilaterales no palpables se requiere evaluación endocrinológica para descartar trastornos del desarrollo sexual.",
+ "pearl": "Ninguno palpable: pensar en desarrollo sexual diferente.",
+ "trap": "Tratarlo como una criptorquidia corriente.",
+ "cita": [
+  {
+   "donde": "Revisión de criptorquidia (Am Fam Physician 2023), evaluación",
+   "texto": "Patients with bilateral undescended testicles that are nonpalpable should undergo endocrinologic evaluation for sexual development disorders"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa un diagnóstico urgente.",
+  "Correcta: es lo primero a descartar.",
+  "No: se opera sin conocer la causa.",
+  "No: omite un estudio necesario."
+ ]
+},
+{
+ "id": "cir-c341",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Criptorquidia: testículo retráctil",
+ "difficulty": "residencia",
+ "src": "afp_cripto23",
+ "vignette": "Niño de 4 años con un testículo que sube al canal y <span class='hy'>se deja descender y permanece en la bolsa</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Tratamiento con gonadotropina coriónica",
+  "Orquidopexia en los próximos meses",
+  "Control anual hasta la pubertad",
+  "Alta definitiva sin más controles"
+ ],
+ "correct": 2,
+ "whyCorrect": "El testículo retráctil es una variante que se vigila cada año hasta la pubertad, porque puede volverse ascendido; después ese riesgo es improbable.",
+ "pearl": "Retráctil: vigilar cada año.",
+ "trap": "Darle de alta o llevarlo de una vez a cirugía.",
+ "cita": [
+  {
+   "donde": "Revisión de criptorquidia (Am Fam Physician 2023), testículo retráctil",
+   "texto": "Retractile testicles are a variant of cryptorchidism and should be monitored annually until puberty"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el manejo indicado.",
+  "No: no requiere cirugía si permanece abajo.",
+  "Correcta: vigila un posible ascenso.",
+  "No: puede ascender más adelante."
+ ]
+},
+{
+ "id": "cir-c342",
+ "tipo": "datos",
+ "topic": "Cabeza y cuello · Glándulas salivales: sitio de los cálculos",
+ "difficulty": "basica",
+ "src": "afp_saliv24",
+ "vignette": "¿En qué glándula se forma la <span class='hy'>mayoría de los cálculos salivales</span>?",
+ "options": [
+  "Salivales menores",
+  "Parótida",
+  "Sublingual",
+  "Submandibular"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las submandibulares producen saliva mucinosa rica en calcio y fosfato que drena por un conducto largo contra la gravedad: concentran más del 80% de los cálculos.",
+ "pearl": "Cálculo salival: submandibular.",
+ "trap": "Responder parótida por ser la más grande.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), epidemiología",
+   "texto": "The submandibular glands are responsible for more than 80% of salivary stones"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la localización habitual.",
+  "No: es más propensa a infección y tumores.",
+  "No: rara vez forma cálculos.",
+  "Correcta: saliva espesa y conducto ascendente."
+ ]
+},
+{
+ "id": "cir-c343",
+ "tipo": "datos",
+ "topic": "Cabeza y cuello · Glándulas salivales: germen de la sialoadenitis",
+ "difficulty": "residencia",
+ "src": "afp_saliv24",
+ "vignette": "Adulto mayor deshidratado con parotiditis supurativa aguda. ¿Cuál es la <span class='hy'>bacteria más frecuente</span>?",
+ "options": [
+  "Streptococcus pyogenes",
+  "Staphylococcus aureus",
+  "Pseudomonas aeruginosa",
+  "Haemophilus influenzae"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sialoadenitis puede ser bacteriana, viral u obstructiva; la bacteria más común es Staphylococcus aureus.",
+ "pearl": "Sialoadenitis bacteriana: cubrir S. aureus.",
+ "trap": "Elegir un antibiótico sin actividad antiestafilocócica.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), sialoadenitis",
+   "texto": "the most common bacteria is Staphylococcus aureus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el principal.",
+  "Correcta: es el germen más frecuente.",
+  "No: no es lo habitual.",
+  "No: no es el principal."
+ ]
+},
+{
+ "id": "cir-c344",
+ "tipo": "diagnostico",
+ "topic": "Cabeza y cuello · Glándulas salivales: parotiditis recurrente en vacunados",
+ "difficulty": "dificil",
+ "src": "afp_saliv24",
+ "vignette": "Niño con <span class='hy'>vacunas completas</span> que presenta episodios repetidos de inflamación parotídea. ¿Cuál es la causa más probable en ese contexto?",
+ "options": [
+  "Adenoma pleomorfo de parótida",
+  "Parotiditis por virus de paperas",
+  "Parotiditis recurrente juvenil",
+  "Sialolitiasis de la sublingual"
+ ],
+ "correct": 2,
+ "whyCorrect": "En niños, las paperas son la causa viral más común a nivel global, pero en poblaciones vacunadas predomina la parotiditis recurrente juvenil.",
+ "pearl": "Vacunado y con recurrencias: parotiditis juvenil.",
+ "trap": "Diagnosticar paperas en cada episodio.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), etiología",
+   "texto": "mumps (globally) and juvenile recurrent parotitis (in vaccinated populations)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una masa firme de crecimiento lento.",
+  "No: es raro que repita y menos en vacunados.",
+  "Correcta: es lo típico en vacunados.",
+  "No: no produce inflamación parotídea."
+ ]
 }
 ],
   "fichas": [
