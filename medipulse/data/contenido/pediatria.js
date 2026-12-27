@@ -13879,6 +13879,270 @@ MP_CONTENIDO.agregar({
   "No: no está indicado de entrada.",
   "No: no sustituye el estilo de vida."
  ]
+},
+{
+ "id": "ped-c426",
+ "tipo": "datos",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: límite de los corticoides antenatales",
+ "difficulty": "basica",
+ "src": "eurds22",
+ "vignette": "Una gestante tiene <span class='hy'>alto riesgo de parto pretérmino</span>. ¿Hasta cuántas semanas completas se le debe ofrecer el curso único de corticoides antenatales?",
+ "options": [
+  "28 semanas",
+  "32 semanas",
+  "34 semanas",
+  "37 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se ofrece un curso único desde que el embarazo se considera potencialmente viable hasta las 34 semanas completas, idealmente al menos 24 horas antes del parto.",
+ "pearl": "Curso único de corticoides hasta las 34 semanas completas.",
+ "trap": "Confundirlo con el límite de 32 semanas del curso repetido.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: corticoides",
+   "texto": "from when pregnancy is considered potentially viable up to 34 completed weeks of gestation, ideally at least 24 h before birth"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja fuera a muchas gestantes que se benefician.",
+  "No: es el límite para considerar un curso repetido.",
+  "Correcta: es el límite del curso único.",
+  "No: excede la recomendación."
+ ]
+},
+{
+ "id": "ped-c427",
+ "tipo": "conducta",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: presión de inicio al nacer",
+ "difficulty": "residencia",
+ "src": "eurds22",
+ "vignette": "Recién nacido de 29 semanas que al nacer <span class='hy'>respira espontáneamente</span>, con quejido y retracciones. FC 140 lpm. ¿Cuál es la medida de soporte respiratorio inicial?",
+ "options": [
+  "CPAP con al menos 6 cm H2O",
+  "Intubación y surfactante inmediatos",
+  "Ventilación con bolsa y máscara",
+  "Oxígeno libre por cámara cefálica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El prematuro que respira espontáneamente se estabiliza con CPAP; la intubación se reserva para quien no responde a la ventilación con presión positiva.",
+ "pearl": "Prematuro que respira: CPAP de entrada, no intubación.",
+ "trap": "Intubar de rutina por la prematurez.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: CPAP",
+   "texto": "Spontaneously breathing preterm infants should be stabilised using CPAP"
+  },
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: presión",
+   "texto": "Expert consensus is to start with CPAP pressure at least 6 cm H_2_O"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: estabiliza y evita ventilación invasiva.",
+  "No: se reserva para la falla de la presión positiva.",
+  "No: se usa en apnea o bradicardia, y es preferible el tubo en T.",
+  "No: no entrega presión distensiva."
+ ]
+},
+{
+ "id": "ped-c428",
+ "tipo": "datos",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: FiO2 inicial en el menor de 28 semanas",
+ "difficulty": "residencia",
+ "src": "eurds22",
+ "vignette": "Vas a recibir a un recién nacido de <span class='hy'>26 semanas</span> que requerirá estabilización en sala de partos. ¿Con qué FiO2 inicial programas el mezclador?",
+ "options": [
+  "0,21",
+  "0,30",
+  "0,60",
+  "1,00"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se usa FiO2 inicial de 0,30 en menores de 28 semanas, 0,21 a 0,30 entre 28 y 31 semanas y 0,21 desde las 32, con ajustes por pulsooximetría.",
+ "pearl": "Menor de 28 semanas: empezar con FiO2 0,30 y titular.",
+ "trap": "Iniciar con oxígeno al 100 % en el prematuro extremo.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: FiO2",
+   "texto": "Use an initial FiO_2_ of 0.30 for babies <28 weeks of gestation and 0.21–0.30 for those 28–31 weeks, 0.21 for 32 weeks of gestation and above"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la cifra desde las 32 semanas.",
+  "Correcta: es la FiO2 para menores de 28 semanas.",
+  "No: excede lo recomendado.",
+  "No: produce hiperoxia."
+ ]
+},
+{
+ "id": "ped-c429",
+ "tipo": "conducta",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: cuándo dar surfactante",
+ "difficulty": "dificil",
+ "src": "eurds22",
+ "vignette": "Prematuro de 28 semanas en CPAP de <span class='hy'>6 cm H2O</span> desde el nacimiento. A las 2 horas tiene más retracciones y necesita <span class='hy'>FiO2 0,40</span> para saturar 92 %. ¿Qué haces?",
+ "options": [
+  "Administrar surfactante",
+  "Subir la FiO2 y observar 12 horas",
+  "Iniciar ventilación mecánica convencional",
+  "Iniciar dexametasona a dosis baja"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se propone tratar al prematuro que empeora con surfactante cuando requiere FiO2 mayor de 0,30 con CPAP de al menos 6 cm H2O, de forma temprana en el curso de la enfermedad.",
+ "pearl": "CPAP 6 o más y FiO2 mayor de 0,30 en ascenso: surfactante.",
+ "trap": "Solo subir el oxígeno y retrasar el surfactante.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: umbral",
+   "texto": "treat worsening babies with RDS when FiO_2_ > 0.30 on CPAP pressure ≥6 cm H_2_O"
+  },
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: momento",
+   "texto": "Rescue surfactant should be given early in the course of the disease"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple el umbral de rescate.",
+  "No: retrasa un tratamiento que debe ser temprano.",
+  "No: se reserva para la falla de otros métodos.",
+  "No: se considera tras una o dos semanas en ventilador."
+ ]
+},
+{
+ "id": "ped-c430",
+ "tipo": "conducta",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: técnica de administración del surfactante",
+ "difficulty": "residencia",
+ "src": "eurds22",
+ "vignette": "Prematuro de 27 semanas que <span class='hy'>respira espontáneamente en CPAP</span> cumple criterios para surfactante. ¿Cuál es el método preferido para administrarlo?",
+ "options": [
+  "Catéter delgado con técnica LISA",
+  "Tubo endotraqueal con ventilación prolongada",
+  "Máscara laríngea como primera opción",
+  "Nebulización a través de la interfaz"
+ ],
+ "correct": 0,
+ "whyCorrect": "En quien respira espontáneamente en CPAP se prefiere la técnica LISA, con catéter delgado y sin ventilación mecánica.",
+ "pearl": "Respira en CPAP: surfactante por LISA.",
+ "trap": "Intubar y dejar ventilado para dar el surfactante.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: LISA",
+   "texto": "LISA is the preferred method of surfactant administration for spontaneously breathing babies on CPAP"
+  },
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: máscara laríngea",
+   "texto": "Laryngeal mask surfactant may be used for more mature infants >1.0 kg"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita la ventilación mecánica.",
+  "No: aumenta el daño pulmonar.",
+  "No: es opción en niños más maduros de más de 1 kg.",
+  "No: no es el método recomendado."
+ ]
+},
+{
+ "id": "ped-c431",
+ "tipo": "datos",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: dosis inicial de poractant alfa",
+ "difficulty": "avanzada",
+ "src": "eurds22",
+ "vignette": "Vas a dar <span class='hy'>poractant alfa</span> como rescate a un prematuro con dificultad respiratoria. ¿Cuál es la dosis inicial preferida, en mg/kg?",
+ "options": [
+  "50 mg/kg",
+  "100 mg/kg",
+  "200 mg/kg",
+  "400 mg/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una dosis inicial de 200 mg/kg de poractant alfa es mejor que 100 mg/kg de poractant alfa o 100 mg/kg de beractant para el rescate.",
+ "pearl": "Poractant de rescate: empezar con 200 mg/kg.",
+ "trap": "Usar 100 mg/kg como primera dosis.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: dosis",
+   "texto": "An initial dose of 200 mg/kg of poractant alfa is better than 100 mg/kg of poractant alfa or 100 mg/kg beractant for rescue therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la dosis habitual de otro surfactante.",
+  "No: rinde menos que la dosis alta.",
+  "Correcta: es la dosis inicial preferida.",
+  "No: no está recomendada como dosis inicial."
+ ]
+},
+{
+ "id": "ped-c432",
+ "tipo": "datos",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: meta de saturación",
+ "difficulty": "basica",
+ "src": "eurds22",
+ "vignette": "Prematuro de 30 semanas ya estabilizado que <span class='hy'>recibe oxígeno suplementario</span> en la unidad neonatal. ¿Cuál es la meta de saturación?",
+ "options": [
+  "80 a 84 %",
+  "85 a 89 %",
+  "90 a 94 %",
+  "96 a 100 %"
+ ],
+ "correct": 2,
+ "whyCorrect": "La meta de saturación en el prematuro que recibe oxígeno es de 90 a 94 %, con alarmas en 89 y 95 %.",
+ "pearl": "Prematuro con oxígeno: saturar entre 90 y 94 %.",
+ "trap": "Buscar saturaciones cercanas a 100 %.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: meta",
+   "texto": "the saturation target should be between 90 and 94%"
+  },
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: alarmas",
+   "texto": "Alarm limits should be set to 89% and 95%"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la hipoxemia sostenida aumenta el daño.",
+  "No: las metas bajas aumentan la mortalidad.",
+  "Correcta: es el rango recomendado.",
+  "No: la hiperoxia favorece la retinopatía."
+ ]
+},
+{
+ "id": "ped-c433",
+ "tipo": "datos",
+ "topic": "Neonatología · Dificultad respiratoria del prematuro: cafeína para retirar el ventilador",
+ "difficulty": "avanzada",
+ "src": "eurds22",
+ "vignette": "Prematuro en ventilación mecánica en quien se planea la <span class='hy'>extubación</span>. ¿Cuál es la dosis de carga de citrato de cafeína?",
+ "options": [
+  "5 mg/kg",
+  "10 mg/kg",
+  "20 mg/kg",
+  "40 mg/kg"
+ ],
+ "correct": 2,
+ "whyCorrect": "La cafeína se usa para facilitar el destete con carga de 20 mg/kg y mantenimiento de 5 a 10 mg/kg.",
+ "pearl": "Cafeína: carga 20 mg/kg, mantenimiento 5 a 10 mg/kg.",
+ "trap": "Usar la dosis de mantenimiento como carga.",
+ "cita": [
+  {
+   "donde": "Consenso europeo de dificultad respiratoria neonatal 2022: cafeína",
+   "texto": "Caffeine (20 mg/kg loading, 5–10 mg/kg maintenance) should be used to facilitate weaning from MV"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es parte del rango de mantenimiento.",
+  "No: es el límite alto del mantenimiento.",
+  "Correcta: es la dosis de carga.",
+  "No: duplica la carga recomendada."
+ ]
 }
 ],
   "fichas": [

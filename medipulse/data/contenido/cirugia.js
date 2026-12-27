@@ -9865,6 +9865,99 @@ MP_CONTENIDO.agregar({
   "No: prolonga un procedimiento doloroso sin beneficio.",
   "No: la alimentación no define la indicación."
  ]
+},
+{
+ "id": "cir-c317",
+ "tipo": "datos",
+ "topic": "Gástrico · Cáncer gástrico: principal factor etiológico",
+ "difficulty": "basica",
+ "src": "ca_gc26",
+ "vignette": "En una charla sobre prevención de <span class='hy'>cáncer gástrico no cardial</span>, ¿cuál es el principal factor etiológico sobre el que se debe actuar?",
+ "options": [
+  "Infección por Helicobacter pylori",
+  "Infección por virus de Epstein-Barr",
+  "Reflujo gastroesofágico crónico",
+  "Consumo habitual de antiinflamatorios"
+ ],
+ "correct": 0,
+ "whyCorrect": "Helicobacter pylori es el principal factor etiológico del cáncer gástrico, en particular del no cardial.",
+ "pearl": "Cáncer gástrico no cardial: Helicobacter pylori es la causa principal.",
+ "trap": "Atribuirlo al reflujo, que se relaciona con otros tumores.",
+ "cita": [
+  {
+   "donde": "Wang F, et al. CA Cancer J Clin 2026: etiología",
+   "texto": "Helicobacter pylori infection is the primary etiologic factor for gastric cancer, particularly noncardia gastric cancer"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la causa principal y es tratable.",
+  "No: define un subtipo molecular minoritario.",
+  "No: se asocia a la unión esofagogástrica y al esófago.",
+  "No: causa úlcera, no es el principal factor de cáncer."
+ ]
+},
+{
+ "id": "cir-c318",
+ "tipo": "diagnostico",
+ "topic": "Gástrico · Cáncer gástrico: profundidad del tumor",
+ "difficulty": "residencia",
+ "src": "ca_gc26",
+ "vignette": "Hombre de 62 años con <span class='hy'>adenocarcinoma gástrico</span> confirmado por biopsia. Se quiere definir la profundidad de invasión para saber si es candidato a resección endoscópica. ¿Qué estudio pides?",
+ "options": [
+  "Ultrasonido endoscópico",
+  "Tomografía de abdomen y pelvis",
+  "Serie de vías digestivas altas",
+  "Tomografía por emisión de positrones"
+ ],
+ "correct": 0,
+ "whyCorrect": "El ultrasonido endoscópico es importante para estadificar la profundidad (T) y detectar candidatos a resección endoscópica; la tomografía lo complementa para metástasis a distancia.",
+ "pearl": "La T del cáncer gástrico temprano se define con ultrasonido endoscópico.",
+ "trap": "Pedir tomografía para decidir una resección endoscópica.",
+ "cita": [
+  {
+   "donde": "Wang F, et al. CA Cancer J Clin 2026: ultrasonido",
+   "texto": "Endoscopic ultrasound (EUS) is important for tumor staging, namely, tumor (T) staging, enabling differentiation between T1/T2 and T3/T4 gastric cancers and identifying candidates for endoscopic resection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: distingue las capas de la pared.",
+  "No: sirve para buscar diseminación a distancia.",
+  "No: no evalúa la profundidad en la pared.",
+  "No: no define las capas invadidas."
+ ]
+},
+{
+ "id": "cir-c319",
+ "tipo": "conducta",
+ "topic": "Gástrico · Cáncer gástrico: extensión de la linfadenectomía",
+ "difficulty": "residencia",
+ "src": "ca_gc26",
+ "vignette": "Hombre de 58 años con adenocarcinoma del antro, resecable y sin metástasis, que va a <span class='hy'>gastrectomía con intención curativa</span>. ¿Qué linfadenectomía es el estándar?",
+ "options": [
+  "Linfadenectomía D2",
+  "Linfadenectomía D1 perigástrica",
+  "Disección paraaórtica extendida",
+  "Biopsia de ganglio centinela sola"
+ ],
+ "correct": 0,
+ "whyCorrect": "La linfadenectomía D2 es el estándar de la gastrectomía curativa, de preferencia en centros con experiencia.",
+ "pearl": "Gastrectomía curativa: D2.",
+ "trap": "Limitarse a los ganglios perigástricos.",
+ "cita": [
+  {
+   "donde": "Wang F, et al. CA Cancer J Clin 2026: D2",
+   "texto": "these studies established D2 lymphadenectomy as the standard for curative gastrectomy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estándar oncológico.",
+  "No: es una disección insuficiente.",
+  "No: no forma parte del estándar.",
+  "No: es una estrategia en investigación para tumor temprano."
+ ]
 }
 ],
   "fichas": [
