@@ -11518,6 +11518,192 @@ MP_CONTENIDO.agregar({
   "Correcta: es el límite recomendado.",
   "No: cerca del término se prefiere el nacimiento."
  ]
+},
+{
+ "id": "gin-c354",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: mioma submucoso",
+ "difficulty": "basica",
+ "src": "figo_miom26",
+ "vignette": "Mujer de 34 años con sangrado menstrual abundante, anemia e <span class='hy'>infertilidad</span>. La histerosonografía muestra un mioma submucoso FIGO 1 de 3 cm. ¿Qué tratamiento quirúrgico indicas?",
+ "options": [
+  "Miomectomía histeroscópica",
+  "Miomectomía por laparotomía",
+  "Ablación endometrial",
+  "Histerectomía total"
+ ],
+ "correct": 0,
+ "whyCorrect": "La miomectomía histeroscópica es la técnica estándar para los miomas submucosos FIGO 0, 1 y algunos tipo 2: conserva el útero, controla el sangrado y mejora los desenlaces de fertilidad.",
+ "pearl": "Submucoso FIGO 0-1: histeroscopia.",
+ "trap": "Abrir el útero para un mioma que se reseca por la cavidad.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: histeroscópica",
+   "texto": "Hysteroscopic myomectomy is the standard surgical technique for the removal of submucosal fibroids (FIGO Type 0, 1, and selected Type 2)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estándar y conserva la fertilidad.",
+  "No: es más invasiva y deja cicatriz uterina.",
+  "No: impide un embarazo posterior seguro.",
+  "No: elimina la fertilidad que desea conservar."
+ ]
+},
+{
+ "id": "gin-c355",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Miomatosis: crecimiento en una mujer mayor",
+ "difficulty": "residencia",
+ "src": "figo_miom26",
+ "vignette": "Mujer de 56 años, posmenopáusica sin terapia hormonal, con un <span class='hy'>mioma que ha crecido</span> en el último año y dolor pélvico nuevo. ¿Qué debes considerar primero?",
+ "options": [
+  "Posible sarcoma uterino",
+  "Degeneración benigna por hipoestrogenismo",
+  "Crecimiento esperado de un mioma antiguo",
+  "Adenomiosis asociada no diagnosticada"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mediana de edad del leiomiosarcoma es 54 años, por lo que un mioma que crece en este grupo debe despertar la preocupación por un proceso maligno.",
+ "pearl": "Mioma que crece tras la menopausia: descartar sarcoma.",
+ "trap": "Atribuir el crecimiento a la evolución normal del mioma.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: sarcoma",
+   "texto": "The median age at diagnosis of leiomyosarcoma is 54 years, thus a growing fibroid in this age group should raise concern for a malignant process"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: obliga a estudiar malignidad.",
+  "No: sin estrógenos se espera reducción.",
+  "No: los miomas no suelen crecer en esta etapa.",
+  "No: no explica el crecimiento del nódulo."
+ ]
+},
+{
+ "id": "gin-c356",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: biopsia endometrial antes de tratar",
+ "difficulty": "residencia",
+ "src": "figo_miom26",
+ "vignette": "Mujer de <span class='hy'>47 años</span> con miomas y sangrado menstrual abundante. Se planea tratamiento. Además de la ecografía y la hemoglobina, ¿qué debes hacer antes?",
+ "options": [
+  "Muestreo endometrial",
+  "Medir el CA-125 sérico",
+  "Tomografía de abdomen y pelvis",
+  "Iniciar el tratamiento sin más estudios"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las mayores de 45 años, y las menores con falla del manejo médico o exposición estrogénica sin oposición, deben someterse a muestreo endometrial.",
+ "pearl": "Sangrado anormal después de los 45: biopsia de endometrio.",
+ "trap": "Atribuir todo el sangrado a los miomas.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: muestreo",
+   "texto": "those who are older than 45 years should undergo endometrial sampling"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: descarta lesiones premalignas y malignas.",
+  "No: no sirve para tamizar el endometrio.",
+  "No: no evalúa la histología endometrial.",
+  "No: puede pasarse por alto una neoplasia."
+ ]
+},
+{
+ "id": "gin-c357",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: radiofrecuencia y deseo de embarazo",
+ "difficulty": "dificil",
+ "src": "figo_miom26",
+ "vignette": "Mujer de 31 años con mioma intramural sintomático que <span class='hy'>está buscando embarazo</span>. Pide ablación por radiofrecuencia porque \"no corta el útero\". ¿Qué respondes?",
+ "options": [
+  "No recomendarla si busca concebir",
+  "Indicarla y permitir embarazo inmediato",
+  "Indicarla solo por vía transcervical",
+  "Indicarla junto con análogo de GnRH"
+ ],
+ "correct": 0,
+ "whyCorrect": "La seguridad y efectividad sobre la fertilidad no están establecidas para todas las vías, y no puede recomendarse a quienes intentan concebir o desean embarazo futuro por falta de evidencia de alto nivel.",
+ "pearl": "Radiofrecuencia: no se recomienda a quien busca embarazo.",
+ "trap": "Asumir que no cortar el útero la hace segura para el embarazo.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: fertilidad",
+   "texto": "it cannot be recommended for patients actively attempting conception or having a desire for future conception due to the lack of high‐level evidence"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: falta evidencia sobre el embarazo posterior.",
+  "No: no hay datos que garanticen seguridad.",
+  "No: la limitación aplica a todas las vías.",
+  "No: el fármaco no resuelve la incertidumbre."
+ ]
+},
+{
+ "id": "gin-c358",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: límite de la radiofrecuencia",
+ "difficulty": "avanzada",
+ "src": "figo_miom26",
+ "vignette": "Se evalúa ablación por radiofrecuencia en una mujer con varios miomas. ¿Cuál de ellos <span class='hy'>no debe tratarse</span> porque puede necrosar su pedículo y desprenderse?",
+ "options": [
+  "FIGO 7, subseroso pediculado",
+  "FIGO 3, intramural que toca el endometrio",
+  "FIGO 4, totalmente intramural",
+  "FIGO 5, subseroso con parte intramural"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los miomas FIGO 7 no se han incluido en estudios de radiofrecuencia porque ablacionarlos puede necrosar el pedículo y avulsionar el mioma.",
+ "pearl": "Mioma pediculado subseroso: no hacer radiofrecuencia.",
+ "trap": "Tratar cualquier mioma accesible sin mirar su tipo FIGO.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: pedículo",
+   "texto": "ablation of these fibroids can lead to necrosis of the stalk and avulsion of the fibroid"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: riesgo de necrosis y desprendimiento.",
+  "No: es un tipo tratable con radiofrecuencia.",
+  "No: es un tipo tratable con radiofrecuencia.",
+  "No: es un tipo tratable con radiofrecuencia."
+ ]
+},
+{
+ "id": "gin-c359",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: reducir la intravasación en histeroscopia",
+ "difficulty": "avanzada",
+ "src": "figo_miom26",
+ "vignette": "Se programa miomectomía histeroscópica de un mioma submucoso grande. Antes de iniciar quieres <span class='hy'>reducir el sangrado y la intravasación</span> de líquido. ¿Qué medida usas?",
+ "options": [
+  "Inyección cervical de vasopresina diluida",
+  "Aumentar la presión de la solución de distensión",
+  "Infusión de oxitocina en bolo intravenoso",
+  "Usar solución hipotónica sin electrolitos"
+ ],
+ "correct": 0,
+ "whyCorrect": "La inyección cervical o intralesional de vasopresina diluida antes del procedimiento reduce el volumen de líquido, la intravasación y el sangrado, y mejora la visión.",
+ "pearl": "Histeroscopia: vasopresina diluida antes de resecar.",
+ "trap": "Subir la presión de distensión y aumentar la intravasación.",
+ "cita": [
+  {
+   "donde": "Lewis JM, et al. (FIGO) 2026: vasopresina",
+   "texto": "cervical injection and intralesional injection of dilute vasopressin before the start of the case significantly reduces the volume of inflow fluid, fluid intravasation, intraoperative blood loss"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reduce intravasación y sangrado.",
+  "No: aumenta la absorción de líquido.",
+  "No: no es la medida con este efecto demostrado.",
+  "No: eleva el riesgo de alteraciones electrolíticas."
+ ]
 }
 ],
   "fichas": [
