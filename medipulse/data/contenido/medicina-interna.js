@@ -49800,6 +49800,165 @@ MP_CONTENIDO.agregar({
   "No: empeora la hipernatremia.",
   "No: es para la diabetes insípida central."
  ]
+},
+{
+ "id": "mi-c1545",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hepatitis C: tratamiento de primera línea",
+ "difficulty": "basica",
+ "src": "vir_hcv25",
+ "vignette": "Hombre de 46 años con <span class='hy'>infección crónica por hepatitis C</span>, sin cirrosis y sin tratamiento previo. ¿Qué esquema indicas?",
+ "options": [
+  "Sofosbuvir con velpatasvir",
+  "Interferón pegilado con ribavirina",
+  "Telaprevir con interferón y ribavirina",
+  "Sofosbuvir en monoterapia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las guías de las sociedades de hígado recomiendan de primera línea los antivirales de acción directa pangenotípicos, como glecaprevir-pibrentasvir o sofosbuvir-velpatasvir.",
+ "pearl": "Hepatitis C: antivirales pangenotípicos orales, sin interferón.",
+ "trap": "Usar esquemas con interferón ya superados.",
+ "cita": [
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: primera línea",
+   "texto": "These guidelines recommend DAAs like glecaprevir-pibrentasvir and sofosbuvir-velpatasvir as first-line treatments"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un esquema pangenotípico de primera línea.",
+  "No: es un esquema antiguo y peor tolerado.",
+  "No: es de primera generación y tiene más toxicidad.",
+  "No: se usa en combinación para evitar resistencia."
+ ]
+},
+{
+ "id": "mi-c1546",
+ "tipo": "datos",
+ "topic": "Hepatología · Hepatitis C: duración habitual",
+ "difficulty": "basica",
+ "src": "vir_hcv25",
+ "vignette": "Paciente con hepatitis C que inicia un <span class='hy'>antiviral de acción directa pangenotípico</span> pregunta cuánto durará el tratamiento. ¿Cuál es la duración habitual?",
+ "options": [
+  "2 a 4 semanas",
+  "8 a 12 semanas",
+  "24 a 48 semanas",
+  "De forma indefinida"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los esquemas pangenotípicos duran con frecuencia de 8 a 12 semanas en la mayoría de los grupos de pacientes.",
+ "pearl": "Hepatitis C: se cura en 8 a 12 semanas.",
+ "trap": "Recordar las 24 a 48 semanas de la era del interferón.",
+ "cita": [
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: duración",
+   "texto": "shorter treatment durations, which often range from 8 to 12 weeks for most patient populations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente en la infección crónica.",
+  "Correcta: es la duración habitual.",
+  "No: correspondía a esquemas con interferón.",
+  "No: el objetivo es la curación."
+ ]
+},
+{
+ "id": "mi-c1547",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Hepatitis C: genotipificación previa",
+ "difficulty": "dificil",
+ "src": "vir_hcv25",
+ "vignette": "En un programa rural se quiere iniciar tratamiento de hepatitis C rápido. No hay disponibilidad de <span class='hy'>genotipo viral</span>. ¿Cómo procedes?",
+ "options": [
+  "Iniciar un esquema pangenotípico",
+  "Esperar el genotipo antes de tratar",
+  "Tratar como genotipo 1 con interferón",
+  "Hacer biopsia hepática para elegir"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los antivirales pangenotípicos reducen la necesidad de determinar el genotipo antes de iniciar y permiten un tratamiento más rápido y accesible.",
+ "pearl": "Con pangenotípicos no hay que esperar el genotipo.",
+ "trap": "Retrasar la cura por una prueba que ya no define el esquema.",
+ "cita": [
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: genotipo",
+   "texto": "This shift reduces the need for genotype testing before initiating therapy, enabling faster, more accessible treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre los genotipos principales.",
+  "No: retrasa el tratamiento sin necesidad.",
+  "No: el interferón ya no es la opción.",
+  "No: la biopsia no define el genotipo."
+ ]
+},
+{
+ "id": "mi-c1548",
+ "tipo": "datos",
+ "topic": "Hepatología · Hepatitis C: mecanismo de los antivirales",
+ "difficulty": "avanzada",
+ "src": "vir_hcv25",
+ "vignette": "Paciente recibe sofosbuvir-velpatasvir. Un estudiante pregunta <span class='hy'>sobre qué actúa el sofosbuvir</span>. ¿Cuál es su blanco?",
+ "options": [
+  "Proteasa NS3/4A",
+  "Proteína NS5A",
+  "Polimerasa NS5B",
+  "Proteína de envoltura E2"
+ ],
+ "correct": 2,
+ "whyCorrect": "El sofosbuvir inhibe la ARN polimerasa dependiente de ARN NS5B; velpatasvir actúa sobre NS5A y glecaprevir sobre la proteasa NS3/4A.",
+ "pearl": "-buvir: polimerasa NS5B; -asvir: NS5A; -previr: proteasa NS3/4A.",
+ "trap": "Confundir el blanco según el sufijo del fármaco.",
+ "cita": [
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: sofosbuvir",
+   "texto": "Sofosbuvir NS5B (polymerase)"
+  },
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: NS5A",
+   "texto": "Drugs like Ledipasvir, Velpatasvir, and Pibrentasvir were designed to bind NS5A"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el blanco de glecaprevir y voxilaprevir.",
+  "No: es el blanco de velpatasvir y pibrentasvir.",
+  "Correcta: es la polimerasa que copia el ARN viral.",
+  "No: no es blanco de estos fármacos."
+ ]
+},
+{
+ "id": "mi-c1549",
+ "tipo": "conducta",
+ "topic": "Hepatología · Hepatitis C: falla a un esquema con inhibidor NS5A",
+ "difficulty": "avanzada",
+ "src": "vir_hcv25",
+ "vignette": "Mujer con hepatitis C que <span class='hy'>no respondió a un esquema previo con un inhibidor de NS5A</span>. ¿Qué esquema de rescate es el indicado?",
+ "options": [
+  "Sofosbuvir, velpatasvir y voxilaprevir",
+  "Repetir el mismo esquema por más tiempo",
+  "Interferón pegilado con ribavirina",
+  "Sofosbuvir con ribavirina únicamente"
+ ],
+ "correct": 0,
+ "whyCorrect": "La combinación de sofosbuvir, velpatasvir y voxilaprevir es una opción potente sobre todo en quienes fallaron a otros antivirales.",
+ "pearl": "Fallo a antivirales de acción directa: triple terapia con voxilaprevir.",
+ "trap": "Repetir el esquema que ya falló.",
+ "cita": [
+  {
+   "donde": "Di Marco L, et al. Viruses 2025: rescate",
+   "texto": "The combination therapy of Sofosbuvir, Velpatasvir, and Voxilaprevir represents a powerful option, particularly for patients who have previously failed treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la opción de rescate.",
+  "No: hay riesgo de resistencia al mismo blanco.",
+  "No: es menos eficaz y peor tolerado.",
+  "No: no basta tras falla a un inhibidor NS5A."
+ ]
 }
 ],
   "fichas": [
