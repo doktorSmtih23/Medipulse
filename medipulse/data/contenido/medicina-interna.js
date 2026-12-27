@@ -31288,6 +31288,502 @@ MP_CONTENIDO.agregar({
   "No: su efecto es lento.",
   "No: su efecto tarda semanas."
  ]
+},
+{
+ "id": "mi-c957",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: convulsión",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 34 años que bebió mucha agua en una carrera. Llega con <span class='hy'>convulsión y sodio de 114 mmol/L</span>. La vía aérea está asegurada. ¿Qué administras?",
+ "options": [
+  "Solución salina al 0,9% en infusión",
+  "Solución salina al 3% en bolo",
+  "Tolvaptán por sonda nasogástrica",
+  "Restricción de líquidos y vigilancia"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hiponatremia con síntomas graves se corrige de inmediato con solución salina hipertónica, por lo general al 3%.",
+ "pearl": "Un aumento de 4 a 6 mmol/L basta para reducir la presión intracraneal.",
+ "trap": "Buscar el sodio normal en las primeras horas: el objetivo es aliviar el edema cerebral.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Principios del tratamiento",
+   "texto": "Correct promptly with hypertonic saline (usually 3% saline) if acute and symptomatic"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: sube el sodio de forma lenta e incierta.",
+  "Correcta: reduce rápido el edema cerebral.",
+  "No: no se usa en la urgencia neurológica.",
+  "No: es para casos crónicos con pocos síntomas."
+ ]
+},
+{
+ "id": "mi-c958",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: meta inicial con síntomas graves",
+ "difficulty": "dificil",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 60 años con sodio de 112 mmol/L y obnubilación. Ya recibe solución salina al 3%. ¿Qué <span class='hy'>aumento del sodio</span> suele bastar para aliviar el edema cerebral?",
+ "options": [
+  "1 a 2 mmol/L",
+  "4 a 6 mmol/L",
+  "10 a 12 mmol/L",
+  "15 a 18 mmol/L"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un aumento de 4 a 6 mmol/L se considera suficiente para bajar la presión intracraneal y evitar la herniación.",
+ "pearl": "Resueltos los síntomas, no hace falta seguir subiendo el sodio con rapidez.",
+ "trap": "Continuar la solución hipertónica hasta normalizar el sodio.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Metas",
+   "texto": "is considered sufficient to decrease intracranial pressure and prevent severe outcomes"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: suele ser insuficiente para los síntomas graves.",
+  "Correcta: es la meta inicial de la corrección.",
+  "No: supera lo que se necesita y se acerca al límite diario.",
+  "No: supera el límite de 24 horas y expone a desmielinización."
+ ]
+},
+{
+ "id": "mi-c959",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: límite con riesgo alto de desmielinización",
+ "difficulty": "dificil",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 52 años con <span class='hy'>alcoholismo, desnutrición y potasio de 2,6 mmol/L</span>. Tiene sodio de 108 mmol/L de varios días. ¿Cuál es el aumento máximo del sodio en 24 horas?",
+ "options": [
+  "4 mmol/L",
+  "8 mmol/L",
+  "12 mmol/L",
+  "18 mmol/L"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con factores de riesgo de desmielinización osmótica, la corrección no debe pasar de 8 mmol/L en 24 horas.",
+ "pearl": "Son factores de riesgo: sodio de 105 mmol/L o menos, hipopotasemia, desnutrición, alcoholismo y enfermedad hepática grave.",
+ "trap": "Olvidar que reponer potasio también sube el sodio.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Prevención de la desmielinización",
+   "texto": "in patients with additional risk factors for ODS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es la meta mínima deseada, no el tope.",
+  "Correcta: es el límite con riesgo alto.",
+  "No: supera el límite para este paciente.",
+  "No: es el límite en 48 horas para riesgo habitual."
+ ]
+},
+{
+ "id": "mi-c960",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: corrección excesiva",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 58 años con cirrosis y sodio inicial de 106 mmol/L. A las 10 horas está en <span class='hy'>119 mmol/L y orina 400 mL/h</span>. Está alerta. ¿Qué haces?",
+ "options": [
+  "Continuar igual porque está alerta",
+  "Furosemida intravenosa y control en 6 horas",
+  "Solución salina al 0,9% a goteo lento",
+  "Desmopresina y dextrosa al 5%"
+ ],
+ "correct": 3,
+ "whyCorrect": "El sodio subió 13 mmol/L en una paciente de riesgo alto. Se frena la diuresis acuosa con desmopresina y se vuelve a bajar el sodio con dextrosa al 5%.",
+ "pearl": "Una diuresis súbita mayor de 100 mL/h anuncia una corrección excesiva.",
+ "trap": "Tranquilizarse por la mejoría: la desmielinización aparece 2 a 6 días después.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Corrección excesiva",
+   "texto": "The standard methods of re-lowering are intravenous desmopressin and continuous D5W administration"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el daño neurológico es tardío.",
+  "No: aumenta la pérdida de agua libre.",
+  "No: puede subir más el sodio.",
+  "Correcta: detiene la diuresis y baja el sodio."
+ ]
+},
+{
+ "id": "mi-c961",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Hiponatremia: deterioro tardío",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 49 años corregido de 107 a 128 mmol/L en 24 horas. Mejoró, pero <span class='hy'>al cuarto día tiene disartria, disfagia y cuadriparesia</span>. El sodio es de 134 mmol/L. ¿Qué diagnóstico sospechas?",
+ "options": [
+  "Desmielinización osmótica",
+  "Edema cerebral por hiponatremia",
+  "Encefalopatía de Wernicke",
+  "Síndrome de Guillain-Barré"
+ ],
+ "correct": 0,
+ "whyCorrect": "La desmielinización osmótica aparece 2 a 6 días después de una corrección rápida, tras una mejoría inicial.",
+ "pearl": "La resonancia puede ser normal al inicio: no la descarta.",
+ "trap": "Descartarla porque el sodio ya es normal.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Desmielinización osmótica",
+   "texto": "should be suspected when symptoms reappear after initial improvement"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: el curso en dos fases es característico.",
+  "No: el sodio ya se corrigió.",
+  "No: causa oftalmoplejía, ataxia y confusión.",
+  "No: no explica la relación con la corrección."
+ ]
+},
+{
+ "id": "mi-c962",
+ "tipo": "datos",
+ "topic": "Nefrología · Hiponatremia: falla prevista de la restricción hídrica",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 66 años con secreción inadecuada de antidiurético por carcinoma pulmonar. Sodio de 124 mmol/L. ¿Qué hallazgo predice que <span class='hy'>la restricción de líquidos fallará</span>?",
+ "options": [
+  "Osmolalidad urinaria de 620 mOsm/kg",
+  "Volumen urinario de 2.200 mL al día",
+  "Sodio y potasio urinarios menores que el sodio sérico",
+  "Aumento del sodio de 4 mmol/L el primer día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una osmolalidad urinaria mayor de 500 mOsm/kg predice falla de la restricción de líquidos.",
+ "pearl": "También la predicen un volumen urinario menor de 1.500 mL al día y una suma de sodio y potasio urinarios mayor que el sodio sérico.",
+ "trap": "Restringir también la sal o la proteína: el aporte de solutos ayuda a eliminar agua.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Restricción de líquidos",
+   "texto": "The urine ([Na^+^] + [K^+^]) exceeds the serum [Na^+^]"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: indica orina muy concentrada.",
+  "No: predice falla un volumen menor de 1.500 mL.",
+  "No: predice falla la relación contraria.",
+  "No: es una buena respuesta."
+ ]
+},
+{
+ "id": "mi-c963",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: inicio de tolvaptán",
+ "difficulty": "avanzada",
+ "src": "cen_hiponatremia25",
+ "vignette": "Hombre de 63 años con secreción inadecuada de antidiurético que no respondió a la restricción de líquidos. Vas a iniciar <span class='hy'>tolvaptán</span>. ¿Qué indicación das?",
+ "options": [
+  "Mantener la restricción a 800 mL al día",
+  "Dejar que beba agua según la sed",
+  "Agregar solución salina al 3% en infusión",
+  "Controlar el sodio a los 3 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con tolvaptán se suspende la restricción y se garantiza el acceso libre al agua, para evitar una corrección excesiva.",
+ "pearl": "Se controla el sodio a las 6 y 12 horas. Se prefiere una dosis inicial baja, de 7,5 mg.",
+ "trap": "Usarlo sin descartar antes la hipovolemia.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Tolvaptán",
+   "texto": "Ensure free access to water once tolvaptan is administered (no fluid restriction)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: favorece una corrección demasiado rápida.",
+  "Correcta: reduce el riesgo de corrección excesiva.",
+  "No: no se combina con otros tratamientos eficaces.",
+  "No: el riesgo está en las primeras horas."
+ ]
+},
+{
+ "id": "mi-c964",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hiponatremia: crónica con pocos síntomas",
+ "difficulty": "residencia",
+ "src": "cen_hiponatremia25",
+ "vignette": "Mujer de 74 años que toma <span class='hy'>hidroclorotiazida</span>. Sodio de 126 mmol/L, similar al de hace un mes. Refiere dificultad para concentrarse, sin confusión. ¿Cuál es el primer paso?",
+ "options": [
+  "Bolo de solución salina al 3%",
+  "Desmopresina subcutánea",
+  "Tolvaptán en dosis baja",
+  "Suspender la tiazida"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la hiponatremia crónica con pocos síntomas se retira primero el fármaco que la causa y se corrige de forma gradual.",
+ "pearl": "Si hay hipopotasemia, reponer el potasio también sube el sodio.",
+ "trap": "Tratar la cifra con solución hipertónica cuando no hay síntomas moderados ni graves.",
+ "cita": [
+  {
+   "donde": "Clinical and Experimental Nephrology 2025, tratamiento de la hiponatremia, Principios del tratamiento",
+   "texto": "Discontinue medications associated with impaired renal free water excretion or natriuresis"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: se reserva para síntomas moderados o graves.",
+  "No: retiene agua y puede empeorarla.",
+  "No: está contraindicado si hay hipovolemia y no es el primer paso.",
+  "Correcta: elimina la causa."
+ ]
+},
+{
+ "id": "mi-c965",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: tamizaje antes de anti-CD20",
+ "difficulty": "residencia",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 31 años con esclerosis múltiple activa que iniciará <span class='hy'>ocrelizumab</span>. ¿Qué infecciones buscas antes de la primera dosis?",
+ "options": [
+  "Tuberculosis, VIH y hepatitis B",
+  "Virus JC, sífilis y toxoplasmosis",
+  "Citomegalovirus, dengue y Chagas",
+  "Epstein-Barr, zika y hepatitis A"
+ ],
+ "correct": 0,
+ "whyCorrect": "Antes de un anti-CD20 es obligatorio buscar tuberculosis, VIH y hepatitis B.",
+ "pearl": "Si el anticuerpo contra el core de la hepatitis B es positivo, se consulta para valorar un antiviral aunque el antígeno sea negativo.",
+ "trap": "Confiar en un antígeno de superficie negativo sin pedir el anticuerpo contra el core.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Terapias de alta eficacia",
+   "texto": "Testing for tuberculosis, human immunodeficiency virus (HIV), and hepatitis B"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: evita reactivaciones graves.",
+  "No: el virus JC orienta sobre todo el uso de natalizumab.",
+  "No: no son el tamizaje básico recomendado.",
+  "No: no son el tamizaje básico recomendado."
+ ]
+},
+{
+ "id": "mi-c966",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: virus JC y natalizumab",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 36 años estable con <span class='hy'>natalizumab hace 3 años</span>. Su anticuerpo contra el virus JC pasó de negativo a positivo. No tiene síntomas nuevos ni cambios en la resonancia. ¿Qué haces?",
+ "options": [
+  "Seguir igual y repetir en 2 años",
+  "Suspenderlo y observar sin tratamiento",
+  "Cambiar de fármaco o ampliar el intervalo",
+  "Aciclovir y mantener la dosis mensual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con la seroconversión se decide entre cambiar de fármaco o ampliar el intervalo de dosis, que parece reducir el riesgo de leucoencefalopatía multifocal progresiva.",
+ "pearl": "En quien es negativo, el anticuerpo se repite al menos cada 6 meses.",
+ "trap": "Suspenderlo sin reemplazo: puede causar un rebote de la enfermedad.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Natalizumab",
+   "texto": "whether to change therapies or transition to extended interval dosing of natalizumab"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de leucoencefalopatía aumentó.",
+  "No: el retiro sin reemplazo puede causar rebote.",
+  "Correcta: ambas opciones buscan reducir el riesgo.",
+  "No: el aciclovir no actúa sobre el virus JC."
+ ]
+},
+{
+ "id": "mi-c967",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: progresiva primaria",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Hombre de 44 años con <span class='hy'>debilidad de las piernas que progresa hace 2 años, sin brotes</span>. La resonancia y el líquido cefalorraquídeo confirman esclerosis múltiple. ¿Qué fármaco propones?",
+ "options": [
+  "Interferón beta",
+  "Acetato de glatiramer",
+  "Teriflunomida",
+  "Ocrelizumab"
+ ],
+ "correct": 3,
+ "whyCorrect": "El ocrelizumab es el fármaco aprobado para la forma progresiva primaria. Reduce la progresión de la discapacidad cerca de 25%.",
+ "pearl": "El beneficio es mayor en personas jóvenes o con lesiones activas.",
+ "trap": "Prometer mejoría: algunos pacientes siguen empeorando.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Forma progresiva primaria",
+   "texto": "use ocrelizumab as first-line therapy in patients with primary progressive MS"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es para formas con brotes.",
+  "No: es para formas con brotes.",
+  "No: es para formas con brotes.",
+  "Correcta: mostró menor progresión en esta forma."
+ ]
+},
+{
+ "id": "mi-c968",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: actividad pese al tratamiento",
+ "difficulty": "dificil",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 28 años que toma <span class='hy'>teriflunomida hace 14 meses con buena adherencia</span>. Tuvo un brote y la resonancia muestra dos lesiones nuevas. ¿Qué haces?",
+ "options": [
+  "Mantenerla hasta completar 24 meses",
+  "Duplicar la dosis de teriflunomida",
+  "Cambiar a un fármaco de mayor eficacia",
+  "Agregar corticoide oral mensual"
+ ],
+ "correct": 2,
+ "whyCorrect": "La actividad nueva después de 6 meses de tratamiento obliga a considerar un cambio, por lo general a mayor eficacia.",
+ "pearl": "Los brotes en los primeros 3 a 6 meses pueden tolerarse, porque el fármaco aún no alcanza su efecto.",
+ "trap": "La inercia terapéutica: aceptar brotes repetidos por temor al cambio.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Vigilancia de la respuesta",
+   "texto": "warrants consideration of a change in treatment"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: retrasa el control de la inflamación.",
+  "No: no es una estrategia respaldada.",
+  "Correcta: hay falla pese a la adherencia.",
+  "No: no previene brotes ni lesiones a largo plazo."
+ ]
+},
+{
+ "id": "mi-c969",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: brote en los primeros meses",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Hombre de 33 años con un brote leve <span class='hy'>6 semanas después de iniciar dimetilfumarato</span>. Se recuperó por completo. Tolera bien el fármaco. ¿Cuál es la conducta más razonable?",
+ "options": [
+  "Declarar falla y cambiar a alemtuzumab",
+  "Trasplante de células hematopoyéticas",
+  "Suspenderlo y reiniciar en 6 meses",
+  "Continuar y vigilar de cerca"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ningún fármaco actúa de inmediato. Un brote en los primeros 3 a 6 meses puede tolerarse con vigilancia estrecha.",
+ "pearl": "Conviene una resonancia de referencia a los pocos meses de iniciar el tratamiento.",
+ "trap": "Confundir la latencia del efecto con falla del tratamiento.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Vigilancia de la respuesta",
+   "texto": "new relapses or lesions in the first 3 to 6 months after starting a disease-modifying therapy may be tolerated"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es muy pronto para declarar falla.",
+  "No: se reserva para falla de fármacos de alta eficacia.",
+  "No: lo deja sin protección.",
+  "Correcta: el fármaco aún no alcanza su efecto pleno."
+ ]
+},
+{
+ "id": "mi-c970",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis múltiple: brote que no mejora",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 39 años con un brote grave: paraparesia que <span class='hy'>no mejora tras 5 días de metilprednisolona</span> intravenosa. Se descartó infección. ¿Qué sigue?",
+ "options": [
+  "Plasmaféresis",
+  "Inmunoglobulina intravenosa",
+  "Ciclo oral de prednisona",
+  "Natalizumab de urgencia"
+ ],
+ "correct": 0,
+ "whyCorrect": "Según la gravedad del brote se puede usar plasmaféresis, sola o combinada con corticoide en dosis alta.",
+ "pearl": "El corticoide acelera la recuperación, pero no cambia la discapacidad final.",
+ "trap": "Repetir corticoide indefinidamente ante un déficit grave.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Tratamiento del brote",
+   "texto": "plasmapheresis alone or in combination with high-dose glucocorticosteroid treatment may be recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es la opción para el brote grave.",
+  "No: los datos que la respaldan son limitados.",
+  "No: repite un tratamiento que falló.",
+  "No: previene brotes futuros, no trata el actual."
+ ]
+},
+{
+ "id": "mi-c971",
+ "tipo": "datos",
+ "topic": "Neurología · Esclerosis múltiple: hallazgo incidental en resonancia",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 30 años con resonancia por migraña. Muestra <span class='hy'>lesiones típicas de desmielinización</span>, sin síntomas previos ni alteraciones al examen. ¿Qué probabilidad tiene de un primer evento clínico a 10 años?",
+ "options": [
+  "Cerca de 5%",
+  "Cerca de 20%",
+  "Cerca de 50%",
+  "Cerca de 90%"
+ ],
+ "correct": 2,
+ "whyCorrect": "El síndrome radiológico aislado evoluciona a un primer síntoma en 34% a los 5 años y 51% a los 10 años.",
+ "pearl": "El dimetilfumarato y la teriflunomida redujeron el primer evento clínico en ensayos aleatorizados.",
+ "trap": "Asumir que toda persona con este hallazgo tendrá síntomas.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Síndrome radiológico aislado",
+   "texto": "evolve to a first symptom at 5 and 10 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: subestima el riesgo.",
+  "No: es menor incluso que el riesgo a 5 años.",
+  "Correcta: fue 51% en estudios retrospectivos.",
+  "No: casi la mitad sigue sin síntomas."
+ ]
+},
+{
+ "id": "mi-c972",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Esclerosis múltiple: empeoramiento lento sin lesiones nuevas",
+ "difficulty": "avanzada",
+ "src": "cont_emtto26",
+ "vignette": "Mujer de 53 años tratada con ocrelizumab hace 6 años. Desde hace 18 meses <span class='hy'>camina cada vez peor, sin brotes ni lesiones nuevas</span>. No tiene infección. ¿Cómo lo interpretas?",
+ "options": [
+  "Falla del tratamiento antiinflamatorio",
+  "Seudobrote prolongado",
+  "Progresión secundaria",
+  "Leucoencefalopatía multifocal progresiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "El empeoramiento lento sin brotes ni lesiones nuevas indica progresión por neurodegeneración, no actividad inflamatoria.",
+ "pearl": "Sin actividad inflamatoria nueva, la progresión no obliga a cambiar el fármaco.",
+ "trap": "Escalar la inmunosupresión sin evidencia de inflamación.",
+ "cita": [
+  {
+   "donde": "Continuum 2026, tratamiento de la esclerosis múltiple, Progresión",
+   "texto": "in the absence of new inflammatory activity, progression does not mean that the treatment must be changed"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay brotes ni lesiones nuevas.",
+  "No: es transitorio y tiene un desencadenante.",
+  "Correcta: refleja el componente neurodegenerativo.",
+  "No: causaría un déficit subagudo con lesiones nuevas."
+ ]
 }
 ],
   "fichas": [

@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"cont_emtto26", t:"Treatment of Multiple Sclerosis", r:"Continuum, 2026; 32(2): 541-564", y:2026, k:"review"},
+  {id:"cen_hiponatremia25", t:"Treatment of hyponatremia: comprehension and best clinical practice", r:"Clinical and Experimental Nephrology, 2025", y:2025, k:"review", u:"https://doi.org/10.1007/s10157-024-02606-3"},
   {id:"afp_ferro25", t:"Iron Deficiency Anemia: Evaluation and Management", r:"American Family Physician, 2025; 112(5): 538-545", y:2025, k:"review"},
   {id:"acg_erge25", t:"Guía de práctica clínica para el diagnóstico y tratamiento de la enfermedad por reflujo gastroesofágico (ERGE) en adultos: actualización 2025", r:"Revista Colombiana de Gastroenterología, 2025; 40(Supl 3)", y:2025, k:"guideline", u:"https://doi.org/10.22516/25007440.1450"},
   {id:"bad_onico26", t:"British Association of Dermatologists guideline for managing fungal nail infection (onychomycosis) 2026", r:"British Journal of Dermatology, 2026", y:2026, k:"guideline", u:"https://doi.org/10.1093/bjd/ljag318"},
