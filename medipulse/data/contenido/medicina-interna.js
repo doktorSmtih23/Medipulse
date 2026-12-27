@@ -47472,6 +47472,429 @@ MP_CONTENIDO.agregar({
   "No: tampoco alcanza ese nivel.",
   "No: los estudios son cortos."
  ]
+},
+{
+ "id": "mi-c1473",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: preexcitación",
+ "difficulty": "dificil",
+ "src": "jacc_psvt26",
+ "vignette": "Hombre de 24 años con <span class='hy'>onda delta</span> conocida en electrocardiogramas previos, consulta por palpitaciones y mareo. Tiene taquicardia irregular de complejo ancho, FC 230/min y PA 94/60 mmHg. ¿Cuál es la mejor conducta?",
+ "options": [
+  "Cardioversión eléctrica sincronizada",
+  "Adenosina IV en bolo rápido con salino",
+  "Verapamilo IV en infusión lenta",
+  "Metoprolol IV en bolos repetidos"
+ ],
+ "correct": 0,
+ "whyCorrect": "La taquicardia irregular y ancha en alguien con preexcitación sugiere fibrilación auricular preexcitada: los bloqueadores del nodo AV favorecen la conducción por la vía accesoria y pueden llevar a fibrilación ventricular.",
+ "pearl": "Onda delta más ritmo irregular y ancho: nada que frene el nodo AV.",
+ "trap": "Tratarla como una taquicardia paroxística común con adenosina o calcioantagonista.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, preexcitación",
+   "texto": "AV nodal-blocking therapies, such as adenosine, non-DHP CCBs, and BBs, should not be used in patients with undifferentiated WCT or when pre-excited AF is suspected"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no depende del nodo AV y es segura.",
+  "No: bloquea el nodo y favorece la vía accesoria.",
+  "No: puede degenerar en fibrilación ventricular.",
+  "No: el betabloqueador tiene el mismo riesgo."
+ ]
+},
+{
+ "id": "mi-c1474",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: maniobra vagal",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Mujer de 31 años con taquicardia regular de complejo estrecho, FC 180/min, PA 116/70 mmHg y sin otra enfermedad. Antes de administrar fármacos, ¿qué maniobra tiene <span class='hy'>mayor probabilidad</span> de revertirla?",
+ "options": [
+  "Masaje del seno carotídeo unilateral",
+  "Valsalva estándar en posición sentada",
+  "Valsalva modificada con elevación de piernas",
+  "Reflejo de inmersión con agua fría"
+ ],
+ "correct": 2,
+ "whyCorrect": "La maniobra de Valsalva modificada logra terminar la arritmia en cerca del 40 a 50%, más que la Valsalva estándar y el masaje carotídeo.",
+ "pearl": "Valsalva con jeringa y piernas arriba: la maniobra de elección.",
+ "trap": "Hacer la Valsalva sentada y darla por fallida.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, maniobra",
+   "texto": "MVM efficacy, ∼40%-50%, is superior to SVM and CSM in PSVT termination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: rinde menos y tiene riesgo vascular.",
+  "No: es inferior a la versión modificada.",
+  "Correcta: es la de mayor éxito demostrado.",
+  "No: menos estudiada para este fin."
+ ]
+},
+{
+ "id": "mi-c1475",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: falla de adenosina",
+ "difficulty": "residencia",
+ "src": "jacc_psvt26",
+ "vignette": "Hombre de 45 años, sin cardiopatía, con taquicardia regular de complejo estrecho y PA 122/78 mmHg. <span class='hy'>No cedió</span> con maniobras vagales ni con adenosina IV bien administrada. ¿Qué sigue?",
+ "options": [
+  "Cardioversión eléctrica sincronizada",
+  "Diltiazem IV en infusión",
+  "Digoxina IV en dosis de carga",
+  "Ablación con catéter de urgencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el paciente estable en quien falla la adenosina, el diltiazem o el verapamilo intravenosos son la opción recomendada; la cardioversión se reserva para la inestabilidad.",
+ "pearl": "Estable y adenosina fallida: calcioantagonista no dihidropiridínico.",
+ "trap": "Cardiovertir a un paciente hemodinámicamente estable sin agotar fármacos.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, segunda línea",
+   "texto": "For hemodynamically stable patients in whom adenosine fails, IV CCBs diltiazem and IV verapamil carry a Class IIa (moderate) recommendation"
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, cardioversión",
+   "texto": "synchronized cardioversion is reserved for hemodynamically unstable patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para el paciente inestable.",
+  "Correcta: es la alternativa tras la adenosina.",
+  "No: lenta y sin papel en este escenario.",
+  "No: es electiva, no de urgencia."
+ ]
+},
+{
+ "id": "mi-c1476",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: embarazo",
+ "difficulty": "residencia",
+ "src": "jacc_psvt26",
+ "vignette": "Gestante de 29 semanas con taquicardia regular de complejo estrecho, FC 190/min, PA 108/68 mmHg y feto sin alteraciones. Las <span class='hy'>maniobras vagales fallaron</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Amiodarona IV en infusión",
+  "Cardioversión sincronizada",
+  "Atenolol oral y observación",
+  "Adenosina IV en bolo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las maniobras vagales y la adenosina son la primera línea para terminar la taquicardia estable en el embarazo; otros fármacos y procedimientos exigen valorar riesgo y beneficio.",
+ "pearl": "El embarazo no contraindica la adenosina.",
+ "trap": "Evitar la adenosina por temor fetal y escoger algo más riesgoso.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, embarazo",
+   "texto": "VMs and adenosine are generally considered first-line therapies for acute termination of hemodynamically stable PSVT during pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: riesgo fetal y no es primera línea.",
+  "No: está estable; no es lo primero.",
+  "No: lento para terminar la crisis.",
+  "Correcta: primera línea también en gestantes."
+ ]
+},
+{
+ "id": "mi-c1477",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: prevención de recurrencias",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Mujer de 36 años con <span class='hy'>cuatro episodios en un año</span> de taquicardia por reentrada nodal, todos tratados en urgencias. Pide una solución definitiva. ¿Qué le ofrece?",
+ "options": [
+  "Flecainida oral diaria indefinida",
+  "Metoprolol oral solo durante las crisis",
+  "Ablación con catéter",
+  "Marcapasos definitivo bicameral"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la taquicardia supraventricular sintomática y recurrente la ablación con catéter es la recomendación fuerte, con éxito mayor al 95%.",
+ "pearl": "Recurrente y sintomática: ablación.",
+ "trap": "Ofrecer fármacos de por vida a quien pide curación.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, ablación",
+   "texto": "Catheter ablation is a Class I (strong) recommendation for patients with symptomatic and recurrent SVT"
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, éxito",
+   "texto": "success rates of catheter ablation to be >95% in the treatment of ongoing PSVT."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: controla pero no cura.",
+  "No: tiene evidencia limitada y no cura.",
+  "Correcta: es curativa en la gran mayoría.",
+  "No: no trata la reentrada."
+ ]
+},
+{
+ "id": "mi-c1478",
+ "tipo": "conducta",
+ "topic": "Cardiología · Taquicardia supraventricular paroxística: efectos de la adenosina",
+ "difficulty": "basica",
+ "src": "jacc_psvt26",
+ "vignette": "Tras un bolo de adenosina, un paciente dice sentir que <span class='hy'>se va a morir</span>, con rubor y una pausa breve en el monitor; a los segundos aparece ritmo sinusal. ¿Qué conducta corresponde?",
+ "options": [
+  "Atropina IV en bolo",
+  "Tranquilizar y monitorizar",
+  "Marcapasos transcutáneo de urgencia",
+  "Aminofilina IV en carga"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sensación de muerte inminente, el rubor y el bloqueo AV transitorio son efectos esperados y breves de la adenosina por su vida media de segundos.",
+ "pearl": "Avisarlo antes del bolo: asusta, pero dura segundos.",
+ "trap": "Tratar como complicación un efecto esperado y fugaz.",
+ "cita": [
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, efectos",
+   "texto": "Common adverse events (AEs) include transient AV block and asystole, flushing, chest pain, hypotension, dyspnea, atrial fibrillation (AF), bronchospasm, or coronary steal, with typically transient effects due to adenosine’s short half-life."
+  },
+  {
+   "donde": "JACC Adv 2026, revisión de taquicardia supraventricular paroxística, vivencia",
+   "texto": "Patients commonly describe a profound sense of “impending doom” immediately postinjection of adenosine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la pausa se resuelve sola.",
+  "Correcta: son efectos transitorios esperados.",
+  "No: no hay bradicardia persistente.",
+  "No: no se necesita antagonizar."
+ ]
+},
+{
+ "id": "mi-c1479",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: hallazgo incidental asintomático",
+ "difficulty": "residencia",
+ "src": "aha_tep26",
+ "vignette": "Mujer de 60 años con cáncer de pulmón en estadificación. La tomografía muestra una embolia segmentaria <span class='hy'>no sospechada</span>; está asintomática y hemodinámicamente normal. ¿Dónde debe manejarse?",
+ "options": [
+  "Hospitalizar en sala para vigilar",
+  "Egreso desde urgencias con tratamiento",
+  "Ingresar a cuidado intermedio",
+  "Observar 24 horas y repetir la angiografía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La embolia asintomática corresponde a la categoría de menor riesgo (A), que puede egresar con seguridad desde urgencias sin hospitalización.",
+ "pearl": "Asintomática: categoría A, se va a casa con tratamiento.",
+ "trap": "Hospitalizar solo por la palabra embolia.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, categoría A",
+   "texto": "Patients with acute PE who are asymptomatic (AHA/ACC PE Category A) can safely be dis- charged home from the emergency room and do not need to be hospitalized."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no necesita hospitalización.",
+  "Correcta: la categoría A permite el egreso.",
+  "No: no hay criterio de cuidado intermedio.",
+  "No: no aporta en una paciente estable."
+ ]
+},
+{
+ "id": "mi-c1480",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: síndrome antifosfolípido",
+ "difficulty": "residencia",
+ "src": "aha_tep26",
+ "vignette": "Hombre de 34 años con embolia pulmonar aguda estable y <span class='hy'>síndrome antifosfolípido trombótico</span> ya diagnosticado. Para la anticoagulación oral, ¿qué elige?",
+ "options": [
+  "Apixabán",
+  "Rivaroxabán",
+  "Dabigatrán",
+  "Warfarina"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el síndrome antifosfolípido trombótico se recomienda un antagonista de la vitamina K por encima de un anticoagulante oral directo para prevenir trombosis venosa y arterial.",
+ "pearl": "Antifosfolípido: la excepción donde gana la warfarina.",
+ "trap": "Aplicar la preferencia general por los anticoagulantes directos.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, antifosfolípido",
+   "texto": "In patients with acute PE and established throm- botic antiphospholipid antibody syndrome, a VKA is recommended in preference to a DOAC for the prevention of venous and arterial thrombosis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los directos son inferiores aquí.",
+  "No: se relaciona con más eventos en este grupo.",
+  "No: es un anticoagulante directo.",
+  "Correcta: antagonista de vitamina K."
+ ]
+},
+{
+ "id": "mi-c1481",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: lactancia",
+ "difficulty": "residencia",
+ "src": "aha_tep26",
+ "vignette": "Puérpera de 29 años que <span class='hy'>amamanta</span> presenta embolia pulmonar aguda sin inestabilidad. No tiene contraindicación para anticoagular. ¿Qué fármaco es adecuado?",
+ "options": [
+  "Enoxaparina",
+  "Apixabán",
+  "Rivaroxabán",
+  "Edoxabán"
+ ],
+ "correct": 0,
+ "whyCorrect": "Durante la lactancia se recomiendan heparina de bajo peso molecular, heparina no fraccionada o warfarina en lugar de un anticoagulante directo, por el posible sangrado del lactante.",
+ "pearl": "Lactancia: heparina o warfarina, no anticoagulantes directos.",
+ "trap": "Elegir un anticoagulante directo por comodidad oral.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, lactancia",
+   "texto": "In patients with acute PE who are breastfeeding and require anticoagulation, LMWH, UFH, or war- farin are recommended over a DOAC, to prevent potential bleeding in the infant."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: compatible con la lactancia.",
+  "No: se evitan los directos al lactar.",
+  "No: mismo problema de clase.",
+  "No: mismo problema de clase."
+ ]
+},
+{
+ "id": "mi-c1482",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: duración sin factor reversible",
+ "difficulty": "basica",
+ "src": "aha_tep26",
+ "vignette": "Hombre de 52 años completa 6 meses de anticoagulante directo por una primera embolia <span class='hy'>sin ningún factor desencadenante</span>, sin sangrados. Está asintomático. ¿Qué recomienda?",
+ "options": [
+  "Suspender y vigilar síntomas",
+  "Cambiar a aspirina de forma indefinida",
+  "Continuar anticoagulación extendida",
+  "Repetir la imagen y suspender si resolvió"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ante una primera embolia sin un factor de riesgo mayor reversible se recomienda continuar la anticoagulación en la fase extendida, por el alto riesgo de recurrencia.",
+ "pearl": "Embolia no provocada: la anticoagulación se prolonga.",
+ "trap": "Suspender a los 6 meses porque el paciente ya está bien.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, fase extendida",
+   "texto": "In patients with a first acute PE without a major reversible risk factor and in those with a persis- tent risk factor, continuing anticoagulation beyond the initial treatment phase (3-6 months) into the extended phase is recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo de recurrencia es alto.",
+  "No: no sustituye al anticoagulante.",
+  "Correcta: fase extendida sin fecha de fin.",
+  "No: la imagen no define la duración."
+ ]
+},
+{
+ "id": "mi-c1483",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: duración con factor mayor reversible",
+ "difficulty": "basica",
+ "src": "aha_tep26",
+ "vignette": "Mujer de 41 años con primera embolia pulmonar <span class='hy'>dos semanas después de una cirugía mayor</span>. A los 3 meses camina normal y no tiene otros factores. ¿Cuál es el plan?",
+ "options": [
+  "Anticoagular de por vida",
+  "Suspender al terminar la fase inicial",
+  "Mantener a dosis reducida durante un año más",
+  "Cambiar a aspirina por un año"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un factor de riesgo mayor reversible se recomienda suspender al final de la fase inicial de 3 a 6 meses en lugar de prolongarla.",
+ "pearl": "Provocada por un factor mayor transitorio: 3 a 6 meses y fuera.",
+ "trap": "Extender a todos por miedo a la recurrencia.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, factor reversible",
+   "texto": "reversible risk factor, stopping anticoagulation at the end of the initial treatment phase (3-6 months) is recommended over continuing anticoagulation into the extended treatment phase"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo de recurrencia es bajo.",
+  "Correcta: el desencadenante ya no está.",
+  "No: añade sangrado sin beneficio claro.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "mi-c1484",
+ "tipo": "diagnostico",
+ "topic": "Neumología · TEP: disnea persistente",
+ "difficulty": "dificil",
+ "src": "aha_tep26",
+ "vignette": "Hombre de 63 años con embolia pulmonar hace 4 meses, bien anticoagulado, persiste con <span class='hy'>disnea de esfuerzo</span>. ¿Qué estudios son los más adecuados para descartar enfermedad tromboembólica crónica?",
+ "options": [
+  "Ecocardiograma transtorácico aislado",
+  "Angiotomografía para medir el trombo residual",
+  "Ecocardiograma y gammagrafía de perfusión",
+  "Dímero D y ecografía venosa de piernas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con disnea tras 3 meses de anticoagulación se debe buscar enfermedad tromboembólica crónica; combinar ecocardiograma y gammagrafía de perfusión es preferible al ecocardiograma solo.",
+ "pearl": "Disnea a los 3 meses: perfusión pulmonar más eco.",
+ "trap": "Descartarla con un ecocardiograma normal.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, evaluar",
+   "texto": "In patients with ongoing dyspnea and/or functional impairment after ≥3 months of therapeutic antico- agulation after an acute PE, a diagnostic evalua- tion is recommended to assess for CTEPD."
+  },
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, estudios",
+   "texto": "it is reasonable to obtain both a transtho- racic echocardiogram (TTE)* and a lung perfusion scan (planar V/Q, or V/Q single-photon emission CT [SPECT], SPECT/CT) over an echocardiogram alone"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: solo, no excluye la enfermedad.",
+  "No: no es el estudio para excluirla.",
+  "Correcta: es la combinación recomendada.",
+  "No: no evalúan la perfusión pulmonar."
+ ]
+},
+{
+ "id": "mi-c1485",
+ "tipo": "conducta",
+ "topic": "Neumología · TEP: filtro de vena cava",
+ "difficulty": "residencia",
+ "src": "aha_tep26",
+ "vignette": "Paciente con embolia pulmonar aguda y <span class='hy'>hemorragia intracraneal reciente</span>, por lo que no puede anticoagularse. Se decide proteger contra nuevos émbolos. ¿Cuál es la conducta?",
+ "options": [
+  "Filtro recuperable y retirarlo cuando sea posible",
+  "Filtro permanente sin control posterior",
+  "Heparina a dosis plena con vigilancia",
+  "Filtro recuperable para dejarlo indefinidamente"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no tolera anticoagulación y requiere filtro, se prefiere uno recuperable y debe intentarse el retiro apenas baje el riesgo y tolere el anticoagulante, para evitar complicaciones tardías.",
+ "pearl": "Filtro que se pone para sacarlo.",
+ "trap": "Poner el filtro y olvidarlo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, tipo",
+   "texto": "retrievable IVC filters are recommended over permanent filters"
+  },
+  {
+   "donde": "Guía AHA/ACC de embolia pulmonar aguda, retiro",
+   "texto": "In patients with retrievable IVC filters, retrieval should be attempted as soon as the risk of PE has sufficiently decreased and anticoagulation tolerated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: recuperable y con plan de retiro.",
+  "No: aumenta complicaciones tardías.",
+  "No: la hemorragia contraindica anticoagular.",
+  "No: debe intentarse su retiro."
+ ]
 }
 ],
   "fichas": [

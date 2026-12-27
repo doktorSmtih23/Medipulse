@@ -13588,6 +13588,204 @@ MP_CONTENIDO.agregar({
   "No: no hay causa viral.",
   "Correcta: es la opción que se suma."
  ]
+},
+{
+ "id": "ped-c417",
+ "tipo": "datos",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: factores de riesgo",
+ "difficulty": "residencia",
+ "src": "jno_ddh25",
+ "vignette": "Cuatro recién nacidos a término llegan a control. El equipo quiere priorizar la ecografía de cadera. ¿Cuál antecedente <span class='hy'>se asocia con mayor riesgo</span> de displasia?",
+ "options": [
+  "Nacimiento por cesárea electiva",
+  "Presentación podálica",
+  "Peso bajo al nacer",
+  "Embarazo gemelar"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el metaanálisis la presentación podálica, el antecedente familiar, el sexo femenino, el oligohidramnios y el peso alto se asociaron con displasia; cesárea, gemelaridad, peso bajo y prematurez no.",
+ "pearl": "Podálica y familiar: los dos factores de mayor peso.",
+ "trap": "Creer que la cesárea o el parto múltiple elevan el riesgo.",
+ "cita": [
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, asociados",
+   "texto": "Breech presentation (OR, 4.15 [95% CI, 2.62-6.57])"
+  },
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, no asociados",
+   "texto": "Cesarean delivery, primiparity, multiple births, low birth weight, and prematurity were not associated with DDH risk."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cesárea no se asoció con el riesgo.",
+  "Correcta: es el factor con mayor asociación.",
+  "No: el peso bajo no se asoció.",
+  "No: el parto múltiple no se asoció."
+ ]
+},
+{
+ "id": "ped-c418",
+ "tipo": "datos",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: factor poco tenido en cuenta",
+ "difficulty": "dificil",
+ "src": "jno_ddh25",
+ "vignette": "Una niña sin antecedente familiar y en presentación cefálica nace tras un embarazo complicado. ¿Qué complicación gestacional justificaría considerar <span class='hy'>ecografía de cadera</span> por aumentar el riesgo?",
+ "options": [
+  "Oligohidramnios",
+  "Diabetes gestacional",
+  "Preeclampsia",
+  "Ruptura prematura de membranas"
+ ],
+ "correct": 0,
+ "whyCorrect": "El oligohidramnios se asoció con displasia verificada por ecografía y puede considerarse criterio de remisión aunque muchos programas no lo incluyan.",
+ "pearl": "Poco líquido, poco espacio: piensa en la cadera.",
+ "trap": "Limitarse a podálica y antecedente familiar.",
+ "cita": [
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, oligohidramnios",
+   "texto": "A risk increase was detected for oligohydramnios, which has not been included in many screening programs and might also be considered as a referral criterion for hip ultrasonography."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: asociado y propuesto como criterio.",
+  "No: el estudio no la identificó como factor.",
+  "No: el estudio no la identificó como factor.",
+  "No: no fue un factor señalado."
+ ]
+},
+{
+ "id": "ped-c419",
+ "tipo": "diagnostico",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: maniobra de Ortolani",
+ "difficulty": "basica",
+ "src": "cureus_ddh23",
+ "vignette": "Al examinar a un neonato, con la cadera en flexión de 90° se abduce empujando el trocánter mayor y se percibe un <span class='hy'>chasquido de reducción</span>. ¿Qué indica?",
+ "options": [
+  "Cadera luxada que es reducible",
+  "Cadera reducida que puede luxarse",
+  "Luxación fija que no reduce",
+  "Displasia acetabular con cadera estable"
+ ],
+ "correct": 0,
+ "whyCorrect": "La maniobra de Ortolani positiva significa que la cadera estaba luxada y se logró reducir; la de Barlow detecta una cadera que puede sacarse.",
+ "pearl": "Ortolani mete la cadera; Barlow la saca.",
+ "trap": "Confundir Ortolani con Barlow.",
+ "cita": [
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, Ortolani",
+   "texto": "Sensing a clunk is considered to be a positive result for the Ortolani test, indicating a dislocated and reducible hip."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el significado de Ortolani positivo.",
+  "No: eso lo detecta la maniobra de Barlow.",
+  "No: si reduce, no es fija.",
+  "No: hay luxación, no solo displasia."
+ ]
+},
+{
+ "id": "ped-c420",
+ "tipo": "conducta",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "cureus_ddh23",
+ "vignette": "Lactante de 3 semanas con la <span class='hy'>cadera izquierda completamente luxada</span>, confirmada por ecografía. ¿Cuál es la conducta?",
+ "options": [
+  "Observar y repetir ecografía a los 3 meses",
+  "Reducción abierta antes de los 2 meses",
+  "Arnés de Pavlik de inmediato",
+  "Doble pañal y control mensual"
+ ],
+ "correct": 2,
+ "whyCorrect": "La luxación completa en el neonato se trata de inmediato; el arnés de Pavlik es la ortesis más usada hasta los 6 meses.",
+ "pearl": "Luxada al nacer: Pavlik ya.",
+ "trap": "Esperar resolución espontánea de una luxación completa.",
+ "cita": [
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, inicio",
+   "texto": "When the hip joint is fully dislocated at the neonatal stage, it is advised to start treatment immediately."
+  },
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, arnés",
+   "texto": "the Pavlik harness is the most often used orthosis during this period."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la luxación completa no se observa.",
+  "No: la cirugía no es el primer paso.",
+  "Correcta: tratamiento inmediato con arnés.",
+  "No: el doble pañal no es un tratamiento."
+ ]
+},
+{
+ "id": "ped-c421",
+ "tipo": "conducta",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: fracaso del arnés o diagnóstico tardío",
+ "difficulty": "residencia",
+ "src": "cureus_ddh23",
+ "vignette": "Niña de <span class='hy'>9 meses</span> con cadera luxada que no respondió al arnés. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Mantener el arnés hasta el año de edad",
+  "Reducción cerrada y yeso en espica",
+  "Osteotomía pélvica de salvamento",
+  "Vigilancia radiográfica cada 6 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Después de los 6 meses, o si el arnés falla, se indica reducción cerrada o abierta con inmovilización en espica; la cerrada es la primera opción.",
+ "pearl": "Más de 6 meses o Pavlik fallido: reducir bajo anestesia y enyesar.",
+ "trap": "Insistir con el arnés fuera de su ventana útil.",
+ "cita": [
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, indicación",
+   "texto": "If the hip reduction fails or the child is older than six months, then this is an indication for a closed or OR and Spica cast immobilization."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su eficacia cae con la edad.",
+  "Correcta: corresponde a esta edad y situación.",
+  "No: es para casos no reducibles o de rescate.",
+  "No: una luxación requiere reducción."
+ ]
+},
+{
+ "id": "ped-c422",
+ "tipo": "conducta",
+ "topic": "Pediatría · Displasia del desarrollo de la cadera: complicación del arnés",
+ "difficulty": "residencia",
+ "src": "cureus_ddh23",
+ "vignette": "Al ajustar el arnés de Pavlik, los padres preguntan por qué no se debe <span class='hy'>forzar más la abducción</span> para que sane antes. ¿Qué se busca evitar?",
+ "options": [
+  "Necrosis avascular de la cabeza femoral",
+  "Parálisis del nervio peroneo común",
+  "Luxación inferior de la cadera",
+  "Fractura de la diáfisis del fémur"
+ ],
+ "correct": 0,
+ "whyCorrect": "La necrosis avascular es la complicación más grave del arnés y se asocia con abducción excesiva; la flexión excesiva puede causar luxación inferior o parálisis femoral.",
+ "pearl": "Demasiada abducción: necrosis; demasiada flexión: nervio femoral.",
+ "trap": "Pensar que más abducción acelera la curación.",
+ "cita": [
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, necrosis",
+   "texto": "Avascular necrosis (AVN) of the femoral head is reported as the most serious complication and is associated with excessive abduction of the hip."
+  },
+  {
+   "donde": "Cureus 2023, displasia del desarrollo de la cadera, flexión",
+   "texto": "Placing the harness such that the hips are flexed excessively may dislocate the joint in a downward direction or even result in femoral nerve palsy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se relaciona con abducción excesiva.",
+  "No: el nervio en riesgo es el femoral.",
+  "No: se asocia con flexión excesiva.",
+  "No: no es complicación descrita."
+ ]
 }
 ],
   "fichas": [
