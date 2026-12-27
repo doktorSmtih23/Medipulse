@@ -3366,6 +3366,169 @@ MP_CONTENIDO.agregar({
   "No: se reserva para mayor área de daño.",
   "Correcta: es la conducta adecuada."
  ]
+},
+{
+ "id": "ort-c102",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Tortícolis muscular congénita: lado afectado",
+ "difficulty": "residencia",
+ "src": "acc_cmt24",
+ "vignette": "Lactante que mantiene la cabeza <span class='hy'>inclinada a la derecha</span> y mira hacia la izquierda desde el nacimiento. Sospechas tortícolis muscular. ¿Qué músculo está acortado?",
+ "options": [
+  "Esternocleidomastoideo derecho",
+  "Esternocleidomastoideo izquierdo",
+  "Trapecio superior izquierdo",
+  "Escaleno anterior izquierdo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El recién nacido flexiona lateralmente la cabeza hacia el lado enfermo y la rota hacia el lado sano.",
+ "pearl": "Inclina hacia el lado enfermo y mira al sano.",
+ "trap": "Atribuir la lesión al lado hacia el que mira.",
+ "cita": [
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Clinical Features",
+   "texto": "performs lateral flexion of the head ipsilaterally, i.e., towards the diseased side, and rotates the head contralaterally, looking towards the healthy side"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la cabeza se inclina hacia él.",
+  "No: ese es el lado sano, hacia donde mira.",
+  "No: no es el músculo implicado.",
+  "No: no produce este patrón."
+ ]
+},
+{
+ "id": "ort-c103",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Tortícolis muscular congénita: masa en el músculo",
+ "difficulty": "residencia",
+ "src": "acc_cmt24",
+ "vignette": "Lactante de 6 semanas con una <span class='hy'>masa indolora en el esternocleidomastoideo</span> y rotación cervical limitada. ¿Cuál es el manejo?",
+ "options": [
+  "Observar hasta los 6 meses sin intervenir",
+  "Iniciar ya fisioterapia con estiramientos",
+  "Hacer biopsia de la masa antes de tratar",
+  "Programar tenotomía en las próximas semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "El tratamiento es conservador y el inicio temprano de la fisioterapia es más eficaz; empezar antes del primer mes logra rango normal en 1,5 meses en la gran mayoría, y el retraso alarga el tratamiento.",
+ "pearl": "Tortícolis con masa: fisioterapia temprana, no biopsia ni espera.",
+ "trap": "Esperar resolución espontánea por tratarse de una masa benigna.",
+ "cita": [
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Treatment",
+   "texto": "There is strong evidence that earlier initiation of physical therapy is more effective than later initiation of physical therapy"
+  },
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Clinical Features",
+   "texto": "Two to three weeks after delivery, a painless palpable mass, shortening of the SCM muscle and its hypertonus appear"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el retraso empeora el resultado.",
+  "Correcta: la edad al inicio marca el pronóstico.",
+  "No: el cuadro es típico y clínico.",
+  "No: la cirugía es para el fracaso conservador."
+ ]
+},
+{
+ "id": "ort-c104",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Tortícolis muscular congénita: alteración asociada",
+ "difficulty": "dificil",
+ "src": "acc_cmt24",
+ "vignette": "Niña de 2 meses con tortícolis muscular confirmada. Además de iniciar fisioterapia, ¿qué <span class='hy'>alteración asociada</span> debes buscar activamente?",
+ "options": [
+  "Atresia de las vías biliares",
+  "Cardiopatía congénita cianosante",
+  "Displasia del desarrollo de la cadera",
+  "Malrotación del intestino medio"
+ ],
+ "correct": 2,
+ "whyCorrect": "La revisión reporta displasia congénita de cadera en hasta 20 % de los niños con tortícolis muscular, por lo que se debe estudiar la cadera.",
+ "pearl": "Tortícolis muscular: revisa la cadera.",
+ "trap": "Tratar solo el cuello y omitir el resto del examen.",
+ "cita": [
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Diagnosis",
+   "texto": "Since children with muscular torticollis also have congenital hip dysplasia in 20% of cases (every fifth child), it is necessary to take an x-ray of the hip"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no guarda relación con este cuadro.",
+  "No: no es la asociación descrita.",
+  "Correcta: es la asociación que hay que descartar.",
+  "No: no guarda relación con este cuadro."
+ ]
+},
+{
+ "id": "ort-c105",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Tortícolis muscular congénita: fracaso del manejo conservador",
+ "difficulty": "residencia",
+ "src": "acc_cmt24",
+ "vignette": "Niño de <span class='hy'>14 meses</span> con tortícolis muscular persistente pese a fisioterapia bien cumplida desde los primeros meses. ¿Qué sigue?",
+ "options": [
+  "Alta: se corregirá sola al caminar",
+  "Más fisioterapia igual hasta los 5 años",
+  "Inmovilización rígida del cuello por meses",
+  "Cirugía: tenotomía del músculo acortado"
+ ],
+ "correct": 3,
+ "whyCorrect": "La persistencia a pesar del tratamiento conservador después del año de edad requiere cirugía, habitualmente entre los 12 y 18 meses.",
+ "pearl": "Persiste tras el año de fisioterapia: cirugía.",
+ "trap": "Prolongar indefinidamente el manejo conservador.",
+ "cita": [
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Surgical treatment",
+   "texto": "persistence of CMT despite conservative treatment after the child is one year old requires surgical treatment"
+  },
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Surgical treatment",
+   "texto": "The operation is most often performed between 12 and 18 months of age"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay base para esperar resolución.",
+  "No: se pierde la ventana de corrección.",
+  "No: no corrige el acortamiento.",
+  "Correcta: cumple el criterio de fracaso."
+ ]
+},
+{
+ "id": "ort-c106",
+ "tipo": "datos",
+ "topic": "Ortopedia infantil · Tortícolis muscular congénita: factor de peor pronóstico",
+ "difficulty": "dificil",
+ "src": "acc_cmt24",
+ "vignette": "Tres lactantes inician fisioterapia por tortícolis muscular. ¿Qué hallazgo predice <span class='hy'>tratamiento más largo</span> y mayor probabilidad de cirugía?",
+ "options": [
+  "Masa fibrosa en el esternocleidomastoideo",
+  "Inicio de la terapia antes del primer mes",
+  "Forma postural, sin aumento del tono",
+  "Rango pasivo cervical casi simétrico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se asocian con peor resultado la masa fibrosa, un mayor déficit del rango pasivo y una mayor edad al iniciar el tratamiento.",
+ "pearl": "Masa, gran déficit e inicio tardío: peor pronóstico.",
+ "trap": "Confundir los factores de buen pronóstico con los de riesgo.",
+ "cita": [
+  {
+   "donde": "Revisión de tortícolis congénita (Matijević, 2024), Duration of treatment",
+   "texto": "presence of a fibrous mass in the SCM; 2) a more serious deficit in the passive range of motion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es uno de los tres factores adversos.",
+  "No: empezar temprano mejora el pronóstico.",
+  "No: es la forma más leve.",
+  "No: lo adverso es el déficit marcado."
+ ]
 }
 ],
   "fichas": [

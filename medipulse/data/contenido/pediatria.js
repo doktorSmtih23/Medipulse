@@ -16427,6 +16427,37 @@ MP_CONTENIDO.agregar({
   "No: su voz debe valorarse.",
   "No: la evaluación es urgente, no diferida."
  ]
+},
+{
+ "id": "ped-c506",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Divertículo de Meckel: rectorragia indolora en niño",
+ "difficulty": "basica",
+ "src": "meckel_scan23",
+ "vignette": "Niño de 3 años con <span class='hy'>rectorragia abundante e indolora</span>, sin diarrea ni fiebre, ya estable. Sospechas un Meckel. ¿Cuál es el estudio indicado?",
+ "options": [
+  "Radiografía simple de abdomen de pie",
+  "Enema de bario con doble contraste",
+  "Gammagrafía con pertecnetato de Tc-99m",
+  "Coprocultivo con estudio de toxinas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gammagrafía con pertecnetato de tecnecio es el estudio más preciso para el Meckel que contiene mucosa gástrica ectópica, con una precisión reportada cercana al 90 % en niños.",
+ "pearl": "Sangrado indoloro en el niño: gammagrafía de Meckel.",
+ "trap": "Estudiar como diarrea inflamatoria o pedir imágenes simples.",
+ "cita": [
+  {
+   "donde": "Meckel y gammagrafía (Aboughalia, 2023), resumen: resumen",
+   "texto": "The most accurate imaging tool to identify a Meckel diverticulum containing ectopic gastric mucosa is the Technetium-99m pertechnetate Meckel scan"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no identifica la fuente del sangrado.",
+  "No: no muestra el divertículo sangrante con fiabilidad.",
+  "Correcta: detecta la mucosa gástrica ectópica.",
+  "No: no hay cuadro infeccioso."
+ ]
 }
 ],
   "fichas": [
