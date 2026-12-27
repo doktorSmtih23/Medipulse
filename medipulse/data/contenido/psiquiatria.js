@@ -3531,6 +3531,130 @@ MP_CONTENIDO.agregar({
   "No: no está contraindicada por sexo.",
   "Correcta: evita retrasos si hay resistencia."
  ]
+},
+{
+ "id": "psq-c112",
+ "tipo": "datos",
+ "topic": "Esquizofrenia · Clozapina y neutrófilos: umbral para considerar suspender",
+ "difficulty": "avanzada",
+ "src": "anc_cloz26",
+ "vignette": "Paciente en clozapina hace 5 meses, sin antecedentes hematológicos. Según el consenso de expertos, ¿con qué <span class='hy'>recuento absoluto de neutrófilos</span> por litro se considera suspenderla?",
+ "options": [
+  "Menos de 0,5 × 10⁹",
+  "Menos de 1,0 × 10⁹",
+  "Menos de 2,0 × 10⁹",
+  "Menos de 3,5 × 10⁹"
+ ],
+ "correct": 1,
+ "whyCorrect": "El consenso propone bajar el umbral para considerar la suspensión a 1,0 × 10⁹ células por litro en la población general.",
+ "pearl": "Clozapina: considerar suspender con neutrófilos <1,0.",
+ "trap": "Aplicar el umbral de leucocitos totales.",
+ "cita": [
+  {
+   "donde": "Consenso mundial de vigilancia de la clozapina, resumen, umbrales",
+   "texto": "lowering ANC thresholds for consideration of clozapine cessation to 1·0 × 10^9^ cells per L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese umbral es para el fenotipo Duffy nulo.",
+  "Correcta: es el umbral propuesto en general.",
+  "No: es más restrictivo que lo propuesto.",
+  "No: ese valor no es de neutrófilos para suspender."
+ ]
+},
+{
+ "id": "psq-c113",
+ "tipo": "conducta",
+ "topic": "Esquizofrenia · Clozapina y neutrófilos: fenotipo Duffy nulo",
+ "difficulty": "dificil",
+ "src": "anc_cloz26",
+ "vignette": "Hombre afrodescendiente en clozapina, con fenotipo <span class='hy'>Duffy nulo</span> confirmado, tiene neutrófilos de 0,9 × 10⁹/L, estables y sin fiebre. ¿Qué corresponde según el consenso?",
+ "options": [
+  "Aplicar su umbral de 0,5 y no suspender por esta cifra",
+  "Suspender de inmediato por estar bajo 1,0",
+  "Suspender y no volver a ofrecer clozapina",
+  "Cambiar a olanzapina por neutropenia grave"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para las personas Duffy nulas el umbral propuesto es 0,5 × 10⁹ células por litro, porque sus recuentos basales son más bajos.",
+ "pearl": "Duffy nulo: el umbral es 0,5.",
+ "trap": "Privar de clozapina por una neutropenia benigna.",
+ "cita": [
+  {
+   "donde": "Consenso mundial de vigilancia de la clozapina, resumen, Duffy nulo",
+   "texto": "(0·5 × 10^9^ cells per L for Duffy antigen receptor for chemokines-null individuals)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: 0,9 está por encima de su umbral.",
+  "No: ese umbral es para la población general.",
+  "No: se perdería un tratamiento útil sin motivo.",
+  "No: la cifra no es neutropenia grave para su fenotipo."
+ ]
+},
+{
+ "id": "psq-c114",
+ "tipo": "datos",
+ "topic": "Esquizofrenia · Clozapina y neutrófilos: hasta cuándo el hemograma rutinario",
+ "difficulty": "residencia",
+ "src": "anc_cloz26",
+ "vignette": "Paciente estable en clozapina, con neutrófilos normales en todos sus controles, pregunta <span class='hy'>hasta cuándo seguirán los hemogramas de rutina</span>. ¿Qué propone el consenso?",
+ "options": [
+  "Suspenderlos a las 18 semanas",
+  "Suspenderlos después de 2 años",
+  "Suspenderlos después de 10 años",
+  "Mantenerlos de por vida"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda dejar el recuento rutinario de neutrófilos después de 2 años de tratamiento.",
+ "pearl": "Hemograma rutinario: hasta los 2 años.",
+ "trap": "Creer que dura toda la vida.",
+ "cita": [
+  {
+   "donde": "Consenso mundial de vigilancia de la clozapina, resumen, duración",
+   "texto": "discontinuing routine ANC monitoring after 2 years."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es muy pronto.",
+  "Correcta: es lo propuesto.",
+  "No: es más de lo necesario.",
+  "No: es la práctica que se busca cambiar."
+ ]
+},
+{
+ "id": "psq-c115",
+ "tipo": "conducta",
+ "topic": "Esquizofrenia · Clozapina y neutrófilos: qué más se vigila",
+ "difficulty": "residencia",
+ "src": "anc_cloz26",
+ "vignette": "Tras años sin problemas hematológicos, el control de un paciente en clozapina se reduce al recuento de células. ¿Qué otros efectos adversos <span class='hy'>deben vigilarse activamente</span>?",
+ "options": [
+  "Estreñimiento, síndrome metabólico, sialorrea y taquicardia",
+  "Ototoxicidad, neuropatía periférica y cataratas",
+  "Hiperplasia gingival, hirsutismo y temblor fino",
+  "Tendinitis, fotosensibilidad y manchas dentales"
+ ],
+ "correct": 0,
+ "whyCorrect": "El consenso pide vigilar síndrome metabólico, estreñimiento, reflujo, sialorrea, enuresis nocturna, taquicardia, apnea del sueño y sedación, entre otros.",
+ "pearl": "Clozapina: no es solo el hemograma.",
+ "trap": "Olvidar el estreñimiento, que puede ser grave.",
+ "cita": [
+  {
+   "donde": "Consenso mundial de vigilancia de la clozapina, resumen, efectos adversos",
+   "texto": "should address the metabolic syndrome, constipation, gastro-oesophageal reflux, sialorrhea, nocturnal enuresis, tachycardia, sleep apnoea, sedation, and other ADRs."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son los que el consenso enumera.",
+  "No: corresponden a otros fármacos.",
+  "No: son típicos de ciertos antiepilépticos e inmunosupresores.",
+  "No: corresponden a antibióticos."
+ ]
 }
 ],
   "fichas": [],
