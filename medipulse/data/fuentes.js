@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aaos_stc24", t:"AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications (Wright JL, Kamal RN, Shapiro LM, et al.)", r:"J Gen Intern Med 2026. doi:10.1007/s11606-026-10968-5", y:2026, k:"guideline", u:"https://doi.org/10.1007/s11606-026-10968-5"},
+  {id:"mds_te26", t:"Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review (Dash D, Bruno V, Schwingenschuh P, et al.)", r:"Mov Disord 2026;41(4):815-825. doi:10.1002/mds.70184", y:2026, k:"review", u:"https://doi.org/10.1002/mds.70184"},
+  {id:"cont_te25", t:"Essential Tremor (Shih LC)", r:"Continuum (Minneap Minn) 2025;31(4):979-999. doi:10.1212/cont.0000000000001605", y:2025, k:"review", u:"https://doi.org/10.1212/cont.0000000000001605"},
   {id:"pn_tn21", t:"Trigeminal neuralgia: a practical guide (Lambru G, Zakrzewska J, Matharu M)", r:"Pract Neurol 2021;21(5):392-402. doi:10.1136/practneurol-2020-002782", y:2021, k:"review", u:"https://doi.org/10.1136/practneurol-2020-002782"},
   {id:"nrdp_tn24", t:"Trigeminal neuralgia (Ashina S, Robertson CE, Srikiatkhachorn A, et al.)", r:"Nat Rev Dis Primers 2024;10(1):39. doi:10.1038/s41572-024-00523-z", y:2024, k:"review", u:"https://doi.org/10.1038/s41572-024-00523-z"},
   {id:"aasm_spi25", t:"Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline (Winkelman JW, Berkowski JA, DelRosso LM, et al.)", r:"J Clin Sleep Med 2025;21(1):137-152. doi:10.5664/jcsm.11390", y:2025, k:"guideline", u:"https://doi.org/10.5664/jcsm.11390"},

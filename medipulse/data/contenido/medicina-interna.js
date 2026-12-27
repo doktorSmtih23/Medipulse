@@ -47317,6 +47317,161 @@ MP_CONTENIDO.agregar({
   "No: no es tratamiento de esta neuralgia.",
   "No: es para hipertensión intracraneal."
  ]
+},
+{
+ "id": "mi-c1468",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Temblor esencial: diagnóstico",
+ "difficulty": "basica",
+ "src": "cont_te25",
+ "vignette": "Hombre de 60 años con años de <span class='hy'>temblor de ambas manos al sostener una taza y al escribir</span>, sin lentitud de movimientos ni rigidez. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Enfermedad de Parkinson",
+  "Temblor esencial",
+  "Temblor cerebeloso",
+  "Distonía focal de la mano"
+ ],
+ "correct": 1,
+ "whyCorrect": "El temblor esencial es un temblor primario que consiste en temblor de acción bilateral de los miembros superiores.",
+ "pearl": "Temblor de acción en ambas manos: esencial.",
+ "trap": "Llamar Parkinson a todo temblor del adulto mayor.",
+ "cita": [
+  {
+   "donde": "Continuum, temblor esencial, resumen, definición",
+   "texto": "a primary tremor disorder consisting of bilateral upper limb action tremor"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de reposo y va con bradicinesia.",
+  "Correcta: es el patrón descrito.",
+  "No: es intencional y trae ataxia.",
+  "No: hay posturas anormales."
+ ]
+},
+{
+ "id": "mi-c1469",
+ "tipo": "conducta",
+ "topic": "Neurología · Temblor esencial: temblor de inicio reciente",
+ "difficulty": "residencia",
+ "src": "cont_te25",
+ "vignette": "Mujer de 34 años con temblor de ambas manos que <span class='hy'>comenzó hace tres semanas</span>. No tiene antecedentes familiares. ¿Qué haces primero?",
+ "options": [
+  "Iniciar propranolol y reevaluar en 3 meses",
+  "Pedir una resonancia cerebral con difusión",
+  "Buscar fármacos y alteraciones metabólicas",
+  "Remitir a estimulación cerebral profunda"
+ ],
+ "correct": 2,
+ "whyCorrect": "En todo paciente con temblor de inicio reciente se deben considerar siempre el temblor inducido por medicamentos y las alteraciones metabólicas.",
+ "pearl": "Temblor nuevo: fármacos y metabolismo primero.",
+ "trap": "Rotularlo como esencial sin descartar causas.",
+ "cita": [
+  {
+   "donde": "Continuum, temblor esencial, resumen, reciente",
+   "texto": "Drug-induced tremor and metabolic disturbances should always be considered in patients with recent-onset tremor."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: trata sin haber buscado la causa.",
+  "No: no es el primer estudio sin focalización.",
+  "Correcta: son las causas a descartar.",
+  "No: es para enfermedad refractaria."
+ ]
+},
+{
+ "id": "mi-c1470",
+ "tipo": "conducta",
+ "topic": "Neurología · Temblor esencial: tratamiento oral",
+ "difficulty": "basica",
+ "src": "cont_te25",
+ "vignette": "Carpintero de 48 años con temblor esencial que ya le impide trabajar, sin asma ni bradicardia. ¿Qué <span class='hy'>fármaco oral de base</span> eliges?",
+ "options": [
+  "Levodopa con carbidopa",
+  "Clonazepam en dosis alta",
+  "Trihexifenidilo",
+  "Propranolol"
+ ],
+ "correct": 3,
+ "whyCorrect": "El propranolol y la primidona son los pilares del tratamiento farmacológico oral.",
+ "pearl": "Base oral: propranolol o primidona.",
+ "trap": "Tratarlo con antiparkinsonianos.",
+ "cita": [
+  {
+   "donde": "Continuum, temblor esencial, resumen, pilares",
+   "texto": "Oral pharmacotherapies, including propranolol and primidone, are mainstays of treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es para la enfermedad de Parkinson.",
+  "No: no es un pilar del tratamiento.",
+  "No: es un anticolinérgico para parkinsonismo.",
+  "Correcta: es de los pilares."
+ ]
+},
+{
+ "id": "mi-c1471",
+ "tipo": "conducta",
+ "topic": "Neurología · Temblor esencial: refractario",
+ "difficulty": "dificil",
+ "src": "cont_te25",
+ "vignette": "Hombre de 70 años con temblor esencial <span class='hy'>incapacitante pese a propranolol y primidona</span> en dosis adecuadas. ¿Qué opción puede ofrecerse?",
+ "options": [
+  "Estimulación cerebral profunda del tálamo",
+  "Trasplante de células dopaminérgicas",
+  "Palidotomía bilateral por radiofrecuencia",
+  "Plasmaféresis en sesiones mensuales"
+ ],
+ "correct": 0,
+ "whyCorrect": "La estimulación cerebral profunda y la talamotomía por ultrasonido focalizado pueden ofrecerse para el temblor incapacitante que no responde a fármacos.",
+ "pearl": "Refractario e incapacitante: tálamo.",
+ "trap": "Seguir rotando fármacos sin ofrecer intervención.",
+ "cita": [
+  {
+   "donde": "Continuum, temblor esencial, resumen, refractario",
+   "texto": "DBS and focused ultrasound thalamotomy can be offered to alleviate disabling, medication-refractory tremor."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es una opción establecida.",
+  "No: no es tratamiento del temblor.",
+  "No: no es el blanco ni la técnica descrita.",
+  "No: no tiene mecanismo autoinmune."
+ ]
+},
+{
+ "id": "mi-c1472",
+ "tipo": "datos",
+ "topic": "Neurología · Temblor esencial: calidad de la evidencia",
+ "difficulty": "avanzada",
+ "src": "mds_te26",
+ "vignette": "Un residente revisa la <span class='hy'>evidencia de los medicamentos</span> para temblor esencial con ensayos de al menos un mes. ¿Qué concluye la revisión de la sociedad de trastornos del movimiento?",
+ "options": [
+  "Es alta para propranolol y primidona",
+  "Es insuficiente para todas las intervenciones",
+  "Es moderada solo para la toxina botulínica",
+  "Es alta para topiramato a largo plazo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Aunque varios ensayos muestran mejoría con propranolol, primidona, topiramato y toxina botulínica, las fallas metodológicas dejan la evidencia como insuficiente para todas las intervenciones.",
+ "pearl": "Mejoría descrita no equivale a evidencia sólida.",
+ "trap": "Confundir el uso habitual con evidencia robusta.",
+ "cita": [
+  {
+   "donde": "Mov Disord, temblor esencial, resumen, evidencia",
+   "texto": "we found significant methodological shortcomings in the studies, resulting in insufficient evidence for all interventions."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el uso es amplio, la certeza no.",
+  "Correcta: es la conclusión.",
+  "No: tampoco alcanza ese nivel.",
+  "No: los estudios son cortos."
+ ]
 }
 ],
   "fichas": [
