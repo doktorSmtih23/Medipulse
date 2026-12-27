@@ -37737,6 +37737,781 @@ MP_CONTENIDO.agregar({
   "No: no es el promedio descrito.",
   "Correcta: promedio de la lepromatosa."
  ]
+},
+{
+ "id": "mi-c1164",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: imagen previa",
+ "difficulty": "basica",
+ "src": "nejm_nodulo26",
+ "vignette": "Hombre de 61 años, exfumador, con un <span class='hy'>nódulo pulmonar sólido hallado de forma incidental</span> en una tomografía. Refiere que le tomaron otra tomografía de tórax hace tres años en otra institución. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Solicitar PET-CT para definir si hay actividad",
+  "Conseguir la tomografía previa y compararlas",
+  "Pedir biopsia transtorácica guiada por imagen",
+  "Repetir la tomografía dentro de tres meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "Comparar con estudios previos es esencial para estimar el riesgo de malignidad, y puede cerrar el caso sin más pruebas.",
+ "pearl": "Un nódulo sólido estable durante dos años se considera benigno.",
+ "trap": "Pedir estudios nuevos antes de revisar los que ya existen.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Resumen",
+   "texto": "A comparison of current and previous imaging studies, when available, is essential to assess the risk of the nodule being malignant."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún no se conoce el comportamiento del nódulo.",
+  "Correcta: la estabilidad previa cambia la conducta.",
+  "No: es invasiva y prematura sin estimar el riesgo.",
+  "No: la información ya puede estar disponible."
+ ]
+},
+{
+ "id": "mi-c1165",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: estabilidad del sólido",
+ "difficulty": "basica",
+ "src": "nejm_nodulo26",
+ "vignette": "Mujer de 58 años con un nódulo <span class='hy'>sólido</span> de 6 mm que <span class='hy'>no ha cambiado en dos años y medio</span> de tomografías comparables. ¿Qué indica?",
+ "options": [
+  "No requiere más seguimiento del nódulo",
+  "Repetir tomografía cada año por cinco años",
+  "Solicitar PET-CT para descartar un tumor",
+  "Biopsia transtorácica antes de dar el alta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Los nódulos sólidos estables por dos años se consideran benignos.",
+ "pearl": "Los subsólidos necesitan más tiempo de estabilidad antes de darlos por benignos.",
+ "trap": "Extender indefinidamente la vigilancia de un nódulo sólido estable.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Resumen",
+   "texto": "Solid nodules that have been stable for 2 years are considered to be benign, whereas subsolid nodules require a longer period of stability to be considered benign."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple el tiempo de estabilidad.",
+  "No: esa vigilancia es para otros escenarios.",
+  "No: no hay indicio que lo justifique.",
+  "No: el riesgo de un procedimiento no se compensa."
+ ]
+},
+{
+ "id": "mi-c1166",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: estabilidad del subsólido",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Paciente con un nódulo en <span class='hy'>vidrio esmerilado puro</span> pregunta cuánto tiempo, como mínimo, debe permanecer estable para considerarlo benigno. ¿Qué responde?",
+ "options": [
+  "1 año",
+  "2 años",
+  "3 años",
+  "4 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "El crecimiento de los subsólidos malignos es más lento, por lo que se exige una estabilidad de al menos cuatro años.",
+ "pearl": "Para los sólidos bastan dos años.",
+ "trap": "Aplicar el plazo de los nódulos sólidos a uno subsólido.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Puntos clave",
+   "texto": "subsolid nodules require a longer period of stability (≥4 years) before they can be considered benign"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para un nódulo subsólido.",
+  "No: es el plazo de los nódulos sólidos.",
+  "No: todavía no alcanza el plazo propuesto.",
+  "Correcta: es el plazo exigido a los subsólidos."
+ ]
+},
+{
+ "id": "mi-c1167",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: bajo riesgo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Hombre de 50 años con un nódulo sólido de <span class='hy'>6 mm</span> y un riesgo estimado de cáncer <span class='hy'>menor del 10%</span>. ¿Qué estrategia se recomienda?",
+ "options": [
+  "Resección quirúrgica por toracoscopia",
+  "PET-CT para caracterizar el nódulo",
+  "Broncoscopia de navegación con biopsia",
+  "Vigilancia con tomografías programadas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con riesgo bajo se recomienda vigilancia tomográfica; estos nódulos suelen ser muy pequeños para PET-CT o para biopsia fiable.",
+ "pearl": "Se busca crecimiento o cambios morfológicos.",
+ "trap": "Pedir PET-CT en un nódulo que no alcanza el tamaño para evaluarlo.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "CT surveillance is generally recommended. Nodules in this group are commonly less than 8 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es desproporcionado con ese riesgo.",
+  "No: es demasiado pequeño para evaluarlo así.",
+  "No: la muestra sería poco fiable a ese tamaño.",
+  "Correcta: permite detectar crecimiento sin daño."
+ ]
+},
+{
+ "id": "mi-c1168",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: crecimiento",
+ "difficulty": "dificil",
+ "src": "nejm_nodulo26",
+ "vignette": "En el control, un nódulo sólido pasó de 6,0 a 6,5 mm de diámetro. ¿Qué <span class='hy'>aumento mínimo de diámetro</span> se sugiere como umbral para hablar de crecimiento?",
+ "options": [
+  "0,2 a 0,5 mm",
+  "1,5 a 2 mm",
+  "4 a 5 mm",
+  "8 a 10 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere como umbral un aumento de 1,5 a 2 mm de diámetro, o del 25% del volumen.",
+ "pearl": "La volumetría es más sensible para cáncer que el diámetro, aunque menos específica.",
+ "trap": "Llamar crecimiento a una variación dentro del error de medición.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "Suggested thresholds for growth are an increase of 1.5 to 2 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa variación no alcanza el umbral.",
+  "Correcta: es el umbral sugerido por diámetro.",
+  "No: esperar tanto retrasa el diagnóstico.",
+  "No: ese cambio es muy superior al umbral."
+ ]
+},
+{
+ "id": "mi-c1169",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: riesgo intermedio",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Mujer de 66 años, fumadora, con un nódulo sólido de <span class='hy'>12 mm</span> y riesgo estimado de cáncer del <span class='hy'>35%</span>. ¿Qué examen es apropiado para caracterizarlo?",
+ "options": [
+  "Vigilancia tomográfica anual sin más pruebas",
+  "Radiografía de tórax de control en un año",
+  "PET-CT con fluorodesoxiglucosa",
+  "Marcadores tumorales en sangre"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los nódulos de riesgo intermedio (10 a 70%) de al menos 8 mm pueden evaluarse con PET-CT; la biopsia es otra opción.",
+ "pearl": "Después del PET-CT se vuelve a estimar el riesgo.",
+ "trap": "Vigilar sin más un nódulo de riesgo intermedio.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "Nodules that have an intermediate risk of being lung cancer (defined as a risk of 10 to 70%) and are at least 8 mm in diameter"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la vigilancia sola es para riesgo bajo.",
+  "No: no sirve para caracterizar el nódulo.",
+  "Correcta: es útil en este tamaño y riesgo.",
+  "No: no hay utilidad clínica demostrada."
+ ]
+},
+{
+ "id": "mi-c1170",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: PET en nódulo que crece",
+ "difficulty": "avanzada",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo sólido que <span class='hy'>creció de forma clara</span> en la vigilancia. Un colega propone PET-CT para decidir si es maligno según la captación. ¿Cuál es la objeción?",
+ "options": [
+  "Una captación baja no descarta cáncer en ese caso",
+  "El PET-CT no puede emplearse para estadificar",
+  "El PET-CT solo evalúa nódulos menores de 8 mm",
+  "Una captación baja permite dar el alta con seguridad"
+ ],
+ "correct": 0,
+ "whyCorrect": "En los nódulos que crecen la prevalencia de cáncer puede ser alta incluso sin captación; el PET-CT puede usarse para estadificar.",
+ "pearl": "El crecimiento pesa más que un PET negativo.",
+ "trap": "Tranquilizarse por un PET sin captación en un nódulo que crece.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulo sólido",
+   "texto": "PET-CT is not indicated for characterizing growing nodules with respect to the risk of being malignant, among which the prevalence of cancer may be high"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el crecimiento ya indica riesgo alto.",
+  "No: sí puede usarse para estadificar.",
+  "No: se usa en nódulos de 8 mm o más.",
+  "No: sería un falso tranquilizador."
+ ]
+},
+{
+ "id": "mi-c1171",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: subsólido nuevo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Tomografía incidental con un <span class='hy'>nódulo parcialmente sólido</span> no conocido antes, en un paciente que tuvo una infección respiratoria reciente. ¿Qué es lo más adecuado?",
+ "options": [
+  "Llevar de una vez a lobectomía",
+  "Solicitar PET-CT esta semana",
+  "Repetir la tomografía en 3 a 6 meses",
+  "Dar de alta sin control posterior"
+ ],
+ "correct": 2,
+ "whyCorrect": "Parte de los subsólidos se resuelven solos, por lo que se repite la tomografía a los 3 a 6 meses para confirmar que persisten.",
+ "pearl": "La resolución sugiere una causa inflamatoria o infecciosa.",
+ "trap": "Operar un hallazgo que aún puede ser transitorio.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "a repeat CT scan after a 3- or 6-month interval is generally recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta confirmar que la lesión persiste.",
+  "No: no es el primer paso en este escenario.",
+  "Correcta: primero se confirma la persistencia.",
+  "No: los subsólidos persistentes tienen riesgo."
+ ]
+},
+{
+ "id": "mi-c1172",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: componente sólido nuevo",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo en vidrio esmerilado que en el control anual <span class='hy'>desarrolla un componente sólido</span>. El paciente tiene buena reserva funcional. ¿Qué conducta corresponde?",
+ "options": [
+  "Continuar con controles cada dos años",
+  "Suspender la vigilancia por lento crecimiento",
+  "Iniciar antibiótico y repetir en un año",
+  "Considerar la cirugía definitiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "La aparición de un componente sólido implica alto riesgo de cáncer invasor y obliga a considerar cirugía en pacientes aptos.",
+ "pearl": "El vidrio esmerilado estable se vigila; el que cambia se trata.",
+ "trap": "Confundir un cambio de morfología con evolución benigna.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "pure ground-glass nodules that develop a new solid component are at high risk for invasive cancer and should be considered for definitive surgery in fit patients."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasaría el tratamiento de un probable cáncer.",
+  "No: el componente nuevo marca progresión.",
+  "No: no hay datos de infección.",
+  "Correcta: es de alto riesgo y el paciente es apto."
+ ]
+},
+{
+ "id": "mi-c1173",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: vidrio esmerilado puro",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo en <span class='hy'>vidrio esmerilado puro</span> persistente, sin componente sólido ni cambios. ¿Qué manejo se propone?",
+ "options": [
+  "Vigilancia anual durante al menos 4 años",
+  "Biopsia transtorácica de la lesión",
+  "Resección segmentaria programada",
+  "PET-CT cada seis meses por dos años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Suelen ser enfermedad preinvasora de curso indolente; en general no requieren biopsia ni resección, sino control anual.",
+ "pearl": "La aparición de un componente sólido cambia la conducta.",
+ "trap": "Tratar todo vidrio esmerilado como un cáncer que se debe operar.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Nódulos subsólidos",
+   "texto": "course and biopsy or resection is generally not indicated, but annual surveillance for at least 4 years is appropriate."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se vigila por su curso indolente.",
+  "No: en general no está indicada.",
+  "No: en general no está indicada.",
+  "No: el PET-CT no aporta en estas lesiones."
+ ]
+},
+{
+ "id": "mi-c1174",
+ "tipo": "datos",
+ "topic": "Neumología · Nódulo pulmonar: biopsia y neumotórax",
+ "difficulty": "dificil",
+ "src": "nejm_nodulo26",
+ "vignette": "Paciente con enfisema y un nódulo periférico de riesgo intermedio. Le preocupa el <span class='hy'>neumotórax</span>. Según el ensayo aleatorizado disponible, ¿qué opción de biopsia tiene menos ese riesgo?",
+ "options": [
+  "Punción transtorácica con aguja",
+  "Ambas tienen el mismo riesgo",
+  "Broncoscopia de navegación",
+  "Biopsia quirúrgica por toracoscopia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La exactitud fue similar, pero el neumotórax ocurrió en 3% con broncoscopia de navegación frente a 28% con punción transtorácica.",
+ "pearl": "La elección también depende del tamaño, la ubicación y la experiencia local.",
+ "trap": "Asumir que la punción transtorácica es claramente más exacta.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Estrategias de biopsia",
+   "texto": "pneumothorax occurred in 28% of transthoracic needle biopsies and 3% of navigational bronchoscopies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el neumotórax fue mucho más frecuente.",
+  "No: hubo una diferencia amplia entre ambas.",
+  "Correcta: tuvo mucha menos complicación.",
+  "No: es un procedimiento quirúrgico, no la comparada."
+ ]
+},
+{
+ "id": "mi-c1175",
+ "tipo": "conducta",
+ "topic": "Neumología · Nódulo pulmonar: riesgo alto",
+ "difficulty": "residencia",
+ "src": "nejm_nodulo26",
+ "vignette": "Nódulo sólido en crecimiento con riesgo estimado de cáncer <span class='hy'>mayor del 70%</span>, en un paciente apto para cirugía y sin confirmación histológica. ¿Qué es aceptable?",
+ "options": [
+  "Vigilar con tomografía cada año",
+  "Proponer biopsia quirúrgica diagnóstica",
+  "Exigir biopsia no quirúrgica positiva antes de operar",
+  "Indicar quimioterapia sin histología"
+ ],
+ "correct": 1,
+ "whyCorrect": "En pacientes seleccionados de alto riesgo se recomienda la biopsia quirúrgica sin confirmación preoperatoria.",
+ "pearl": "Una biopsia no quirúrgica negativa no baja lo suficiente el riesgo cuando la probabilidad previa es muy alta.",
+ "trap": "Frenar la cirugía hasta obtener una biopsia positiva.",
+ "cita": [
+  {
+   "donde": "Nódulos pulmonares, práctica clínica (New England Journal of Medicine, 2026), Tratamiento",
+   "texto": "Surgical biopsy is recommended for selected patients with a high risk"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el tratamiento de un probable cáncer.",
+  "Correcta: es la vía aceptada en alto riesgo.",
+  "No: no es requisito en este grupo.",
+  "No: no se trata sin diagnóstico."
+ ]
+},
+{
+ "id": "mi-c1176",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: momento de la toma",
+ "difficulty": "basica",
+ "src": "afp_migra26",
+ "vignette": "Mujer de 29 años con migraña conocida. Suele esperar a que el dolor sea <span class='hy'>intenso</span> antes de tomar su analgésico y casi no le sirve. ¿Qué le recomienda?",
+ "options": [
+  "Esperar al vómito para saber que es migraña",
+  "Tomarlo solo si el dolor supera las cuatro horas",
+  "Duplicar la dosis cuando el dolor ya es intenso",
+  "Tomarlo al inicio del dolor, cuando aún es leve"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los medicamentos abortivos deben tomarse temprano en la fase de cefalea, mientras la intensidad es leve.",
+ "pearl": "Optimizar el momento va antes de cambiar de fármaco.",
+ "trap": "Reservar el tratamiento para cuando la crisis ya está establecida.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "Abortive medications should be taken early in the headache phase while headache intensity is mild."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa aún más la toma.",
+  "No: el retraso reduce la respuesta.",
+  "No: el problema es el momento, no la dosis.",
+  "Correcta: así es más eficaz el tratamiento."
+ ]
+},
+{
+ "id": "mi-c1177",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: durante el aura",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Hombre con migraña con aura toma su triptán apenas aparecen los <span class='hy'>destellos visuales</span>, antes del dolor, con pobre resultado. ¿Cuál es la explicación y el ajuste?",
+ "options": [
+  "El triptán se inactiva: cambiar a la vía rectal",
+  "El aura indica resistencia: suspender los triptanes",
+  "La dosis es baja: tomar el doble durante el aura",
+  "El triptán no actúa en el aura: tomarlo al empezar el dolor"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría de los fármacos, incluidos triptanes y AINE, no son eficaces en el pródromo ni en el aura.",
+ "pearl": "La excepción señalada es el ubrogepant, que parece útil antes de la cefalea.",
+ "trap": "Concluir que el fármaco falló cuando se tomó fuera de su ventana.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "Most medications, including triptans and nonsteroidal anti-inflammatory drugs (NSAIDs), are not effective in the prodrome or aura phase."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el problema no es la vía de absorción.",
+  "No: no se trata de resistencia.",
+  "No: más dosis en el aura tampoco sirve.",
+  "Correcta: la ventana útil es la fase de dolor."
+ ]
+},
+{
+ "id": "mi-c1178",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: vómito temprano",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Paciente cuyas crisis comienzan con <span class='hy'>náuseas y vómito precoz</span>, por lo que no retiene las tabletas. ¿Qué ajuste es el más adecuado?",
+ "options": [
+  "Cambiar a un opioide de liberación rápida",
+  "Insistir con la tableta y esperar a que ceda",
+  "Usar formulaciones no orales",
+  "Indicar profilaxis diaria y retirar el rescate"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con vómito temprano deben considerarse vías no orales: subcutánea, intranasal o supositorios.",
+ "pearl": "Los antieméticos asociados mejoran la náusea y el vómito.",
+ "trap": "Repetir una vía que el paciente no puede absorber.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Momento",
+   "texto": "nonoral formulations such as subcutaneous injections,"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no resuelve la vía y suma riesgos.",
+  "No: la absorción oral ya está fallando.",
+  "Correcta: evitan el problema del vómito.",
+  "No: la profilaxis no reemplaza el rescate."
+ ]
+},
+{
+ "id": "mi-c1179",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: límite de triptanes",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Paciente que usa sumatriptán cada vez con más frecuencia. Para prevenir cefalea por uso excesivo, ¿cuál es el <span class='hy'>máximo de días al mes</span> recomendado para los triptanes?",
+ "options": [
+  "4 días",
+  "8 días",
+  "12 días",
+  "18 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Para triptanes y analgésicos combinados se recomienda no pasar de 2 días por semana ni de 8 días al mes.",
+ "pearl": "Para analgésicos simples y AINE el límite es 3 días por semana y 10 al mes.",
+ "trap": "Aplicar a los triptanes el límite de los analgésicos simples.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Uso excesivo",
+   "texto": "For triptans and combined analgesics, the recommendation is to limit use to 2 days per week and 8 days per month."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más restrictivo que lo recomendado.",
+  "Correcta: es el tope mensual propuesto.",
+  "No: supera el límite para triptanes.",
+  "No: favorece la cefalea por uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1180",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: límite de AINE",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Mujer que trata sus crisis solo con naproxeno pregunta cuántos <span class='hy'>días al mes</span> puede usarlo como máximo sin favorecer la cefalea por uso excesivo. ¿Qué responde?",
+ "options": [
+  "5 días",
+  "10 días",
+  "15 días",
+  "20 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda limitar analgésicos y AINE a 3 días por semana y 10 días al mes.",
+ "pearl": "Si se acerca al límite, hay que valorar profilaxis.",
+ "trap": "Creer que un AINE de venta libre no produce cefalea por uso excesivo.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Uso excesivo",
+   "texto": "limiting the use of analgesics and NSAIDs to 3 days per week and 10 days per month"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más estricto que la recomendación.",
+  "Correcta: es el tope mensual para AINE.",
+  "No: excede el límite propuesto.",
+  "No: el riesgo de cronificación es alto."
+ ]
+},
+{
+ "id": "mi-c1181",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: lactancia",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer de 31 años que <span class='hy'>amamanta</span> a su hijo de 3 meses consulta por una crisis de migraña. No tiene otros antecedentes. ¿Qué analgésico elige como primera opción?",
+ "options": [
+  "Butalbital con cafeína",
+  "Ergotamina",
+  "Tramadol",
+  "Ibuprofeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "El acetaminofén y los AINE son seguros para tratar la migraña durante la lactancia.",
+ "pearl": "La evidencia sobre la seguridad de los triptanes en la lactancia es escasa.",
+ "trap": "Suponer que la lactancia obliga a dejar la crisis sin tratamiento.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Lactancia",
+   "texto": "Acetaminophen and NSAIDs are safe for migraine treatment during lactation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el butalbital debe evitarse.",
+  "No: no es una primera opción segura.",
+  "No: los opioides no son de elección.",
+  "Correcta: es un AINE compatible."
+ ]
+},
+{
+ "id": "mi-c1182",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: recurrencia",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Paciente que responde bien al triptán, pero el dolor <span class='hy'>reaparece al día siguiente</span> con frecuencia. ¿Qué estrategia puede prevenir la recaída sin perder eficacia inicial?",
+ "options": [
+  "Agregar un AINE de liberación prolongada",
+  "Reducir la dosis del triptán a la mitad",
+  "Retrasar el triptán hasta el dolor intenso",
+  "Sumar un opioide a cada dosis de rescate"
+ ],
+ "correct": 0,
+ "whyCorrect": "Combinar el triptán con un AINE de liberación prolongada puede mantener la eficacia inicial y prevenir la recaída.",
+ "pearl": "Naratriptán o frovatriptán, de vida media larga, son otra opción, quizá con menos eficacia inicial.",
+ "trap": "Resolver la recaída con más demora o con opioides.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Recaída",
+   "texto": "Combining a triptan with an extended-release NSAID may preserve initial effectiveness and prevent relapse."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: prolonga el efecto del tratamiento.",
+  "No: bajaría la eficacia sin evitar la recaída.",
+  "No: tratar tarde empeora la respuesta.",
+  "No: suma riesgo de uso excesivo."
+ ]
+},
+{
+ "id": "mi-c1183",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: crisis en urgencias",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer en urgencias con una crisis de migraña de <span class='hy'>cuatro días</span> que no cede con tratamiento oral. ¿Cuál de estos manejos parenterales tiene más probabilidad de ser eficaz?",
+ "options": [
+  "Morfina intravenosa en bolos repetidos",
+  "Ácido valproico oral en dosis altas",
+  "Metoclopramida intravenosa",
+  "Butalbital combinado con cafeína"
+ ],
+ "correct": 2,
+ "whyCorrect": "En urgencias, la proclorperazina o la metoclopramida intravenosas probablemente son eficaces; agregar dexametasona reduce la recurrencia.",
+ "pearl": "El sumatriptán subcutáneo supera a las vías orales en la crisis prolongada.",
+ "trap": "Recurrir a opioides o butalbital.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Estado migrañoso",
+   "texto": "intravenous prochlorperazine or metoclopramide are likely to be effective"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los opioides no son el tratamiento.",
+  "No: su beneficio es incierto y oral no aporta.",
+  "Correcta: es una opción parenteral eficaz.",
+  "No: el butalbital debe evitarse."
+ ]
+},
+{
+ "id": "mi-c1184",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: evitar recurrencia",
+ "difficulty": "avanzada",
+ "src": "afp_migra26",
+ "vignette": "Paciente con estado migrañoso que mejora en urgencias con antiemético intravenoso. Ha <span class='hy'>reconsultado por recaída</span> en episodios previos. ¿Qué agrega para reducirla?",
+ "options": [
+  "Dexametasona",
+  "Butalbital",
+  "Lidocaína oral",
+  "Diazepam en infusión"
+ ],
+ "correct": 0,
+ "whyCorrect": "Añadir dexametasona al tratamiento abortivo puede reducir la recaída y la recurrencia.",
+ "pearl": "La evidencia de los corticoides para el dolor persistente en sí es incierta.",
+ "trap": "Confundir el efecto sobre la recurrencia con un efecto analgésico inmediato.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Estado migrañoso",
+   "texto": "adding dexamethasone to abortive therapy can reduce migraine relapse and recurrence"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: disminuye la recaída tras el alta.",
+  "No: aumenta el riesgo de uso excesivo.",
+  "No: no tiene ese efecto descrito.",
+  "No: sedaría sin prevenir la recaída."
+ ]
+},
+{
+ "id": "mi-c1185",
+ "tipo": "datos",
+ "topic": "Neurología · Migraña aguda: presión arterial y edad",
+ "difficulty": "dificil",
+ "src": "afp_migra26",
+ "vignette": "Hombre de 68 años con migraña, sin enfermedad vascular conocida, pide un triptán. Según la guía, ¿por debajo de qué <span class='hy'>presión arterial</span> se sugiere limitar su uso en adultos mayores?",
+ "options": [
+  "120/70 mm Hg",
+  "130/85 mm Hg",
+  "150/95 mm Hg",
+  "160/100 mm Hg"
+ ],
+ "correct": 1,
+ "whyCorrect": "En mayores se pueden usar triptanes sin enfermedad cardiovascular, cerebrovascular o arterial periférica, y se sugiere limitarlos a presiones menores de 130/85 mm Hg.",
+ "pearl": "El acetaminofén es primera línea en mayores sin hepatopatía, con menos de 3 g al día.",
+ "trap": "Formular un triptán sin medir la presión.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Adulto mayor",
+   "texto": "The guideline suggests limiting use to adults with blood pressure less than 130/85 mm Hg."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es más estricto que el umbral sugerido.",
+  "Correcta: es el umbral que propone la guía.",
+  "No: ya excede lo sugerido.",
+  "No: implica hipertensión no controlada."
+ ]
+},
+{
+ "id": "mi-c1186",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: contraindicación",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Joven con crisis de migraña que cursan con <span class='hy'>debilidad motora reversible de un hemicuerpo</span>, ya estudiadas como migraña hemipléjica. ¿Qué fármaco conviene evitar?",
+ "options": [
+  "Acetaminofén",
+  "Metoclopramida",
+  "Sumatriptán",
+  "Ibuprofeno"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las guías recomiendan evitar los triptanes en la migraña hemipléjica o basilar, entre otras situaciones.",
+ "pearl": "También se evitan con ictus o cardiopatía recientes, angina vasoespástica o hipertensión no controlada.",
+ "trap": "Tratar la migraña hemipléjica como una migraña común.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Enfermedad vascular",
+   "texto": "guidelines recommend avoiding triptan use in patients with hemiplegic or basilar migraine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una opción segura.",
+  "No: puede usarse para náuseas.",
+  "Correcta: los triptanes se evitan aquí.",
+  "No: no está contraindicado por el aura motora."
+ ]
+},
+{
+ "id": "mi-c1187",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: migraña menstrual",
+ "difficulty": "residencia",
+ "src": "afp_migra26",
+ "vignette": "Mujer con ciclos regulares y crisis <span class='hy'>limitadas a la menstruación</span>, intensas y prolongadas. ¿Qué prevención de corto plazo puede ofrecer?",
+ "options": [
+  "Frovatriptán desde poco antes y durante la regla",
+  "Butalbital a diario durante todo el ciclo menstrual",
+  "Ergotamina a diario desde la ovulación hasta la regla",
+  "Sumatriptán solo en el último día del sangrado"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prevención corta con naproxeno, ácido mefenámico, naratriptán o frovatriptán, desde unos días antes y durante la menstruación, puede ser eficaz.",
+ "pearl": "Los triptanes, con o sin AINE, sirven para la crisis menstrual aunque respondan menos.",
+ "trap": "Indicar fármacos de alto riesgo de uso excesivo como prevención.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Migraña menstrual",
+   "texto": "frovatriptan starting a few days prior and continuing through menses can be effective"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre la ventana predecible de riesgo.",
+  "No: el butalbital debe evitarse.",
+  "No: los ergóticos quedan de último recurso.",
+  "No: llega tarde para prevenir."
+ ]
+},
+{
+ "id": "mi-c1188",
+ "tipo": "conducta",
+ "topic": "Neurología · Migraña aguda: niños",
+ "difficulty": "basica",
+ "src": "afp_migra26",
+ "vignette": "Niño de 9 años con migraña episódica, sin vómito, que nunca ha recibido tratamiento específico. ¿Qué indica como rescate inicial?",
+ "options": [
+  "Un triptán subcutáneo",
+  "Un opioide débil",
+  "Un derivado ergotamínico",
+  "Ibuprofeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "En niños, el acetaminofén y el ibuprofeno son más eficaces que el placebo; los triptanes tienen evidencia limitada.",
+ "pearl": "La respuesta a placebo es alta en la infancia.",
+ "trap": "Comenzar por fármacos con evidencia limitada en niños.",
+ "cita": [
+  {
+   "donde": "Tratamiento agudo de la migraña, guía de la International Headache Society (American Family Physician, 2026), Niños",
+   "texto": "Acetaminophen and ibuprofen are more effective than placebo in children."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el primer paso en este niño.",
+  "No: no se recomienda para la migraña.",
+  "No: no es apropiado como inicio.",
+  "Correcta: es de primera elección y eficaz."
+ ]
 }
 ],
   "fichas": [

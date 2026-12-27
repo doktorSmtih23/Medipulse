@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_migra26", t:"Acute migraine treatment: guidelines from the International Headache Society", r:"Arnold MJ. Am Fam Physician 2026;113(2):196-198. Resumen de Puledda F et al. Cephalalgia 2024;44(8). doi:10.1177/03331024241252666", y:2026, k:"guideline", u:"https://doi.org/10.1177/03331024241252666"},
+  {id:"nejm_nodulo26", t:"Pulmonary nodules (Clinical Practice)", r:"Callister MEJ, Silvestri GA. N Engl J Med 2026;395:894-905. doi:10.1056/NEJMcp2515063", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMcp2515063"},
   {id:"pedrep_piloro25", t:"Minimally invasive versus open pyloromyotomy for infantile hypertrophic pyloric stenosis: insights from an updated systematic review and meta-analysis", r:"Al-Ansari AN et al. Pediatr Rep 2025;17(6):124. doi:10.3390/pediatric17060124", y:2025, k:"review", u:"https://doi.org/10.3390/pediatric17060124"},
   {id:"ajps_piloro22", t:"Is there any benefit with pantoprazole treatment in infantile hypertrophic pyloric stenosis?", r:"Fourie N et al. Afr J Paediatr Surg 2022;19(1):52-55. doi:10.4103/ajps.AJPS_9_21", y:2022, k:"article", u:"https://doi.org/10.4103/ajps.AJPS_9_21"},
   {id:"bjr_piloro22", t:"Diagnostic accuracy of palpation and ultrasonography for diagnosing infantile hypertrophic pyloric stenosis: a systematic review and meta-analysis", r:"van den Bunder FA et al. Br J Radiol 2022;95(1139):20211251. doi:10.1259/bjr.20211251", y:2022, k:"review", u:"https://doi.org/10.1259/bjr.20211251"},
