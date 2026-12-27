@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"vanrijsewijk_fod23", t:"Molecular imaging of fever of unknown origin: an update (van Rijsewijk ND et al.)", r:"Semin Nucl Med 2023;53(1):4-17 · DOI 10.1053/j.semnuclmed.2022.07.002", y:2023, k:"review"},
+  {id:"betrains_fod22", t:"Rheumatic disorders among patients with fever of unknown origin: systematic review and meta-analysis (Betrains A et al.)", r:"Semin Arthritis Rheum 2022;56:152066 · DOI 10.1016/j.semarthrit.2022.152066", y:2022, k:"review"},
+  {id:"afp_paliat25", t:"End-of-life palliative care: role of the family physician (McGregor TL et al.)", r:"American Family Physician 2025;112(5):493-503 · PMID 41252832", y:2025, k:"review"},
   {id:"afp_acidbase25", t:"Acid-base interpretation: a practical approach (Morikawa MJ, Ganesh PR)", r:"American Family Physician 2025;111(2):148-155 · PMID 39964926", y:2025, k:"review"},
   {id:"afp_potasio23", t:"Potassium disorders: hypokalemia and hyperkalemia (Kim MJ et al.)", r:"American Family Physician 2023;107(1):59-70 · PMID 36689973", y:2023, k:"review"},
   {id:"afp_sodio23", t:"Diagnosis and management of sodium disorders: hyponatremia and hypernatremia (Miller NE et al.)", r:"American Family Physician 2023;108(5):476-486 · PMID 37983699", y:2023, k:"review"},

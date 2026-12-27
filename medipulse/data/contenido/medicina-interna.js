@@ -53820,6 +53820,196 @@ MP_CONTENIDO.agregar({
   "No: es para la alcalosis metabólica.",
   "Correcta: busca tóxicos osmóticos."
  ]
+},
+{
+ "id": "mi-c1669",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: disnea y dolor intensos",
+ "difficulty": "basica",
+ "src": "afp_paliat25",
+ "vignette": "Paciente con cáncer avanzado en cuidado al final de la vida con <span class='hy'>disnea y dolor intensos</span>. ¿Cuál es el pilar del tratamiento?",
+ "options": [
+  "Antiinflamatorios no esteroideos",
+  "Benzodiazepinas",
+  "Opioides",
+  "Corticoides inhalados"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para el dolor y la disnea intensos los opioides son el pilar, equilibrando eficacia y efectos adversos según los valores del paciente.",
+ "pearl": "Dolor y disnea graves al final de la vida: opioide.",
+ "trap": "Evitar el opioide por temor y dejar al paciente sin alivio.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), tratamiento",
+   "texto": "For severe pain and dyspnea, opioids are the mainstay of treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: insuficientes ante síntomas intensos.",
+  "No: sirven para la ansiedad, no como base.",
+  "Correcta: alivian ambos síntomas.",
+  "No: no alivian esta disnea."
+ ]
+},
+{
+ "id": "mi-c1670",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: estreñimiento por opioide",
+ "difficulty": "residencia",
+ "src": "afp_paliat25",
+ "vignette": "Se inicia morfina en un paciente paliativo. ¿Cómo se aborda el <span class='hy'>estreñimiento</span> esperado?",
+ "options": [
+  "Suspender el opioide al primer día sin deposición",
+  "Solo fibra y líquidos hasta que aparezca",
+  "Enema diario como primera medida preventiva",
+  "Laxante osmótico y estimulante desde el inicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "El estreñimiento debe prevenirse o tratarse pronto con laxantes osmóticos y estimulantes; el cuadro grave inducido por opioide puede requerir enemas, procinéticos o antagonistas mu.",
+ "pearl": "Con el opioide va el laxante.",
+ "trap": "Esperar a que se instale antes de tratarlo.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), estreñimiento",
+   "texto": "Constipation should be prevented or treated quickly with osmotic and stimulant laxatives"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: priva de analgesia sin necesidad.",
+  "No: es insuficiente con opioides.",
+  "No: queda para los casos graves.",
+  "Correcta: previene con la combinación adecuada."
+ ]
+},
+{
+ "id": "mi-c1671",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: anorexia",
+ "difficulty": "residencia",
+ "src": "afp_paliat25",
+ "vignette": "Paciente terminal come muy poco, <span class='hy'>sin molestia por ello</span>, y la familia pide un estimulante del apetito. ¿Qué es lo adecuado?",
+ "options": [
+  "Indicar nutrición parenteral total",
+  "Iniciar un estimulante del apetito de inmediato",
+  "Explicar que puede no requerir tratamiento",
+  "Poner sonda nasogástrica para alimentar"
+ ],
+ "correct": 2,
+ "whyCorrect": "La anorexia es muy común al final de la vida y puede no necesitar tratamiento si no causa sufrimiento; los estimulantes se consideran después de abordar disfagia, dispepsia, náusea y estreñimiento.",
+ "pearl": "Sin sufrimiento, la anorexia no se trata por sí sola.",
+ "trap": "Medicar o alimentar por la angustia de la familia.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), anorexia",
+   "texto": "Anorexia is extremely common at the end of life and may not warrant specific treatment in the absence of distress"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: invasiva y sin beneficio esperado.",
+  "No: antes se corrigen otras causas.",
+  "Correcta: respeta el proceso y el confort.",
+  "No: añade molestias sin indicación."
+ ]
+},
+{
+ "id": "mi-c1672",
+ "tipo": "conducta",
+ "topic": "Geriatría · Cuidado paliativo: delirium",
+ "difficulty": "dificil",
+ "src": "afp_paliat25",
+ "vignette": "Anciano en cuidado paliativo con <span class='hy'>confusión fluctuante</span> de aparición reciente, que toma varios fármacos sedantes. ¿Qué hace primero?",
+ "options": [
+  "Sujetar al paciente a la cama",
+  "Aumentar la dosis de benzodiazepina",
+  "Iniciar antipsicótico a dosis plena",
+  "Retirar fármacos causantes y reorientar"
+ ],
+ "correct": 3,
+ "whyCorrect": "El reconocimiento temprano del delirium, la reducción de fármacos causantes y la reorientación frecuente pueden disminuir la necesidad de psicotrópicos.",
+ "pearl": "Delirium: primero quitar causas y reorientar.",
+ "trap": "Sedar más con lo que probablemente lo provoca.",
+ "cita": [
+  {
+   "donde": "Revisión de cuidado paliativo al final de la vida (Am Fam Physician 2025), delirium",
+   "texto": "Early recognition of delirium, reduction of offending medications, and frequent reorientation may reduce the need for psychotropic medications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta agitación y daño.",
+  "No: puede empeorar el delirium.",
+  "No: no es el primer paso.",
+  "Correcta: actúa sobre la causa sin más sedación."
+ ]
+},
+{
+ "id": "mi-c1673",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre de origen desconocido: causa reumática más frecuente",
+ "difficulty": "dificil",
+ "src": "betrains_fod22",
+ "vignette": "Adulto con fiebre prolongada en quien el estudio apunta a una <span class='hy'>enfermedad reumática</span>. ¿Cuál es la más frecuente en este contexto?",
+ "options": [
+  "Lupus eritematoso sistémico",
+  "Arteritis de células gigantes",
+  "Enfermedad de Still del adulto",
+  "Artritis reumatoide seropositiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las enfermedades reumáticas explican cerca del 22% de los casos; entre ellas predominan la enfermedad de Still del adulto, luego la arteritis de células gigantes y el lupus.",
+ "pearl": "Fiebre sin origen y causa reumática: pensar primero en Still.",
+ "trap": "Pensar antes en lupus o artritis reumatoide.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de enfermedades reumáticas en fiebre de origen desconocido (Semin Arthritis Rheum 2022), frecuencia",
+   "texto": "Adult-onset Still's disease (22.8% [95%CI 18.4-27.9%]), giant cell arteritis (11.4% [95%CI 8.0-16.3%]), and systemic lupus erythematosus (11.1% [95%CI 9.0-13.8%]) were the most frequent disorders"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocupa el tercer lugar.",
+  "No: ocupa el segundo lugar.",
+  "Correcta: encabeza la lista.",
+  "No: no figura entre las principales."
+ ]
+},
+{
+ "id": "mi-c1674",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre de origen desconocido: imagen molecular preferida",
+ "difficulty": "residencia",
+ "src": "vanrijsewijk_fod23",
+ "vignette": "Paciente con fiebre de origen desconocido y estudios básicos sin diagnóstico. Se dispone de medicina nuclear. ¿Qué <span class='hy'>imagen molecular</span> es la preferida?",
+ "options": [
+  "Gammagrafía ósea con tecnecio",
+  "Gammagrafía con galio 67",
+  "Gammagrafía con leucocitos marcados",
+  "PET/TC con 18F-FDG"
+ ],
+ "correct": 3,
+ "whyCorrect": "La PET/TC con FDG es la técnica molecular preferida por su rendimiento y menor duración; galio y leucocitos marcados se consideran solo si no está disponible.",
+ "pearl": "Fiebre sin foco: PET/TC con FDG.",
+ "trap": "Pedir de entrada las gammagrafías, de menor rendimiento o alternativas.",
+ "cita": [
+  {
+   "donde": "Revisión de imagen molecular en fiebre de origen desconocido (Semin Nucl Med 2023), imagen",
+   "texto": "it is therefore the preferred molecular diagnostic imaging technique"
+  },
+  {
+   "donde": "Revisión de imagen molecular en fiebre de origen desconocido (Semin Nucl Med 2023), imagen",
+   "texto": "can only be considered if ^18^F-FDG PET/CT is not available"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no evalúa el foco febril en general.",
+  "No: su sensibilidad es baja.",
+  "No: es alternativa si no hay PET/TC.",
+  "Correcta: es la de elección."
+ ]
 }
 ],
   "fichas": [
