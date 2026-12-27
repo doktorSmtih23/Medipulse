@@ -46697,6 +46697,285 @@ MP_CONTENIDO.agregar({
   "No: supera lo admitido.",
   "No: supera ampliamente lo admitido."
  ]
+},
+{
+ "id": "mi-c1448",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitemia esencial: umbral de plaquetas",
+ "difficulty": "basica",
+ "src": "jama_te25",
+ "vignette": "Mujer de 52 años con trombocitosis en varios controles. Se piensa en trombocitemia esencial. ¿A partir de qué <span class='hy'>recuento persistente de plaquetas</span> se define el hallazgo?",
+ "options": [
+  "300 × 10⁹/L o más",
+  "450 × 10⁹/L o más",
+  "600 × 10⁹/L o más",
+  "1000 × 10⁹/L o más"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los pacientes con trombocitemia esencial tienen un recuento persistente de plaquetas de 450 × 10⁹/L o mayor.",
+ "pearl": "Trombocitemia: plaquetas persistentes desde 450 000.",
+ "trap": "Usar el umbral antiguo de 600 000.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, umbral",
+   "texto": "persistent platelet count of 450 × 109/L or greater."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: está dentro de lo normal.",
+  "Correcta: es el umbral descrito.",
+  "No: es un corte antiguo, ya no vigente.",
+  "No: marca trombocitosis extrema."
+ ]
+},
+{
+ "id": "mi-c1449",
+ "tipo": "datos",
+ "topic": "Hematología · Trombocitemia esencial: alteración genética",
+ "difficulty": "residencia",
+ "src": "jama_te25",
+ "vignette": "Hombre de 60 años con plaquetas persistentemente altas sin causa reactiva. ¿Cuál es la <span class='hy'>variante genética más frecuente</span> en la trombocitemia esencial?",
+ "options": [
+  "CALR",
+  "MPL",
+  "JAK2",
+  "BCR-ABL1"
+ ],
+ "correct": 2,
+ "whyCorrect": "Cerca del 90 % tiene variantes que activan la vía JAK-STAT: JAK2 en 64 %, calreticulina en 23 % y MPL en 4 %.",
+ "pearl": "JAK2 primero, luego calreticulina y MPL.",
+ "trap": "Confundirla con la leucemia mieloide crónica.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, frecuencias",
+   "texto": "Janus kinase 2 (JAK2, 64%), calreticulin (CALR, 23%), and myeloproliferative leukemia virus oncogene (MPL, 4%)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la segunda en frecuencia.",
+  "No: es mucho menos frecuente.",
+  "Correcta: es la más común.",
+  "No: define la leucemia mieloide crónica."
+ ]
+},
+{
+ "id": "mi-c1450",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Trombocitemia esencial: riesgo de trombosis",
+ "difficulty": "dificil",
+ "src": "jama_te25",
+ "vignette": "Cuatro pacientes con trombocitemia esencial, sin factores de riesgo cardiovascular ni trombosis previa. ¿Cuál tiene <span class='hy'>mayor riesgo de trombosis</span>?",
+ "options": [
+  "Mujer de 35 años con mutación de calreticulina",
+  "Hombre de 45 años con plaquetas de 900 × 10⁹/L",
+  "Mujer de 50 años con mutación de MPL y cefalea",
+  "Hombre de 66 años con mutación de JAK2"
+ ],
+ "correct": 3,
+ "whyCorrect": "El riesgo de trombosis aumenta con trombosis previa, edad mayor de 60 años, variante de JAK2 y factores de riesgo cardiovascular.",
+ "pearl": "Riesgo: trombosis previa, más de 60, JAK2 y riesgo cardiovascular.",
+ "trap": "Guiarse por la cifra de plaquetas.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, factores",
+   "texto": "Thrombosis risk is increased among those with a history of thrombosis, age older than 60 years, a JAK2 gene variant, and cardiovascular risk factors"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es joven y sin JAK2.",
+  "No: la cifra de plaquetas no figura entre los factores.",
+  "No: no reúne los factores descritos.",
+  "Correcta: suma edad y JAK2."
+ ]
+},
+{
+ "id": "mi-c1451",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitemia esencial: antiagregación",
+ "difficulty": "residencia",
+ "src": "jama_te25",
+ "vignette": "Hombre de 48 años con trombocitemia esencial sin trombosis previa ni sangrado. ¿Qué medida se sugiere en la mayoría para <span class='hy'>reducir el riesgo de trombosis</span>?",
+ "options": [
+  "Aspirina en dosis baja",
+  "Warfarina con meta de INR 2 a 3",
+  "Clopidogrel más aspirina",
+  "Interrupción de plaquetas por aféresis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere aspirina de 81 a 100 mg al día para la mayoría de los pacientes.",
+ "pearl": "Aspirina baja para casi todos.",
+ "trap": "Anticoagular sin trombosis.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, aspirina",
+   "texto": "Use of aspirin (81-100 mg/d) is suggested for most patients with essential thrombocythemia to lower thrombosis risk."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo sugerido.",
+  "No: no hay trombosis que anticoagular.",
+  "No: aumenta el sangrado sin indicación.",
+  "No: se reserva para situaciones agudas."
+ ]
+},
+{
+ "id": "mi-c1452",
+ "tipo": "conducta",
+ "topic": "Hematología · Trombocitemia esencial: citorreducción",
+ "difficulty": "dificil",
+ "src": "jama_te25",
+ "vignette": "Paciente de 67 años, ya anticoagulada por una trombosis venosa, cuya trombocitemia mantiene <span class='hy'>riesgo alto de nuevos eventos</span>. ¿Qué fármaco añades?",
+ "options": [
+  "Corticoide sistémico en dosis alta",
+  "Esplenectomía programada",
+  "Hidroxiurea como citorreductor",
+  "Imatinib a dosis estándar"
+ ],
+ "correct": 2,
+ "whyCorrect": "En pacientes de alto riesgo, la citorreducción con hidroxiurea redujo los eventos trombóticos arteriales o venosos (3,6 % frente a 24 %).",
+ "pearl": "Alto riesgo: aspirina o anticoagulante más hidroxiurea.",
+ "trap": "Quedarse solo con antiagregación.",
+ "cita": [
+  {
+   "donde": "JAMA, trombocitemia esencial, resumen, hidroxiurea",
+   "texto": "cytoreduction with hydroxyurea significantly lowered the risk of arterial or venous thrombotic events compared with no cytoreductive therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no reduce la trombosis aquí.",
+  "No: empeora la trombocitosis.",
+  "Correcta: es el citorreductor con evidencia.",
+  "No: no actúa sobre estas variantes."
+ ]
+},
+{
+ "id": "mi-c1453",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Amiloidosis por transtirretina: sospecha",
+ "difficulty": "dificil",
+ "src": "jama_attr24",
+ "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, <span class='hy'>bloqueo de la conducción y fibrilación auricular</span>. No tiene hipertensión de larga data que lo explique. ¿Qué causa debes considerar?",
+ "options": [
+  "Miocardiopatía hipertrófica sarcomérica",
+  "Amiloidosis por transtirretina",
+  "Cardiopatía por depósito de hierro",
+  "Miocarditis linfocitaria crónica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La proteína mal plegada deposita fibrillas en el corazón y puede causar insuficiencia cardíaca, bloqueo de la conducción o arritmias como la fibrilación auricular; la forma de gen normal aparece con la edad y se presenta sobre todo como miocardiopatía.",
+ "pearl": "Anciano con corazón grueso, bloqueo y fibrilación: pensar en amiloide.",
+ "trap": "Atribuir todo a hipertrofia por presión.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, depósito",
+   "texto": "it can form amyloid fibrils that deposit in the heart causing heart failure, heart conduction block, or arrhythmia such as atrial fibrillation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele manifestarse antes y sin este conjunto.",
+  "Correcta: reúne edad, engrosamiento y conducción.",
+  "No: no es el perfil habitual a esta edad.",
+  "No: no explica el engrosamiento."
+ ]
+},
+{
+ "id": "mi-c1454",
+ "tipo": "conducta",
+ "topic": "Cardiología · Amiloidosis por transtirretina: cómo se diagnostica",
+ "difficulty": "avanzada",
+ "src": "jama_attr24",
+ "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué combinación permite <span class='hy'>diagnosticarla sin biopsia</span>?",
+ "options": [
+  "Excluir cadenas ligeras y hacer gammagrafía cardíaca",
+  "Medir troponina y péptido natriurético seriados",
+  "Ecocardiograma de estrés y coronariografía",
+  "Electrocardiograma y monitoreo Holter de 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se excluye la amiloidosis de cadenas ligeras con cadenas ligeras libres en suero e inmunofijación, y se combina con gammagrafía cardíaca que muestre captación compatible.",
+ "pearl": "Primero descartar cadenas ligeras, luego gammagrafía.",
+ "trap": "Pedir la gammagrafía sin excluir la forma AL.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diagnóstico",
+   "texto": "serum free light chain assay and immunofixation electrophoresis to exclude light chain amyloidosis combined with cardiac nuclear scintigraphy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la ruta descrita.",
+  "No: no distinguen la causa.",
+  "No: estudian isquemia.",
+  "No: detectan arritmias, no el depósito."
+ ]
+},
+{
+ "id": "mi-c1455",
+ "tipo": "conducta",
+ "topic": "Cardiología · Amiloidosis por transtirretina: alivio de la congestión",
+ "difficulty": "residencia",
+ "src": "jama_attr24",
+ "vignette": "Mujer de 80 años con insuficiencia cardíaca por amiloidosis de transtirretina y <span class='hy'>sobrecarga de volumen</span>. ¿Cuál es el pilar para aliviar los síntomas?",
+ "options": [
+  "Digoxina en dosis plenas",
+  "Verapamilo de liberación prolongada",
+  "Diuréticos de asa",
+  "Sacubitrilo-valsartán en dosis máxima"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los diuréticos de asa, como furosemida, torsemida o bumetanida, son el tratamiento principal de la sobrecarga y de los síntomas.",
+ "pearl": "Congestión en amiloide: diurético de asa.",
+ "trap": "Aplicar el esquema de falla con fracción reducida sin cautela.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diuréticos",
+   "texto": "Loop diuretics, such as furosemide, torsemide, and bumetanide, are the primary treatment for fluid overload"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no alivia la congestión y puede ser tóxica.",
+  "No: puede empeorar el cuadro.",
+  "Correcta: es la base del alivio.",
+  "No: suele tolerarse mal por hipotensión."
+ ]
+},
+{
+ "id": "mi-c1456",
+ "tipo": "datos",
+ "topic": "Cardiología · Amiloidosis por transtirretina: efecto del estabilizador",
+ "difficulty": "dificil",
+ "src": "jama_attr24",
+ "vignette": "Paciente recién diagnosticado pregunta por el <span class='hy'>tafamidis</span>. ¿Qué mostró frente a placebo en la miocardiopatía por transtirretina?",
+ "options": [
+  "Alivió la disnea sin cambiar la supervivencia",
+  "Revirtió el depósito de amiloide ya formado",
+  "Redujo las arritmias pero no las hospitalizaciones",
+  "Redujo la mortalidad y las hospitalizaciones"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tafamidis, estabilizador de la proteína, redujo la mortalidad de 42,9 % a 29,5 % y las hospitalizaciones, con mayor efecto cuando se inicia temprano.",
+ "pearl": "Tafamidis: menos muerte y hospitalización; mejor temprano.",
+ "trap": "Esperar que revierta el daño.",
+ "cita": [
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, resultado",
+   "texto": "reduced mortality from 42.9% to 29.5%, reduced hospitalizations from 0.7/year to 0.48/year, and was most effective when administered early"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sí mejoró la supervivencia.",
+  "No: estabiliza la proteína, no disuelve depósitos.",
+  "No: las hospitalizaciones bajaron.",
+  "Correcta: es lo que mostró."
+ ]
 }
 ],
   "fichas": [

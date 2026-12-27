@@ -13433,6 +13433,161 @@ MP_CONTENIDO.agregar({
   "No: no es tratamiento del déficit de atención.",
   "No: no es la indicación."
  ]
+},
+{
+ "id": "ped-c412",
+ "tipo": "diagnostico",
+ "topic": "Pediatría · Atresia biliar: sospecha",
+ "difficulty": "residencia",
+ "src": "nrdp_ab24",
+ "vignette": "Lactante de 5 semanas con ictericia persistente, <span class='hy'>heces pálidas</span> y orina oscura, con bilirrubina directa elevada. ¿Qué enfermedad hay que descartar con urgencia?",
+ "options": [
+  "Ictericia por leche materna",
+  "Atresia de vías biliares",
+  "Síndrome de Gilbert",
+  "Incompatibilidad ABO tardía"
+ ],
+ "correct": 1,
+ "whyCorrect": "La atresia biliar es una enfermedad fibroesclerosante progresiva de la vía biliar y causa principal de colestasis neonatal; el diagnóstico temprano mejora la supervivencia.",
+ "pearl": "Colestasis en el lactante: descartar atresia biliar ya.",
+ "trap": "Atribuir la ictericia prolongada a la lactancia.",
+ "cita": [
+  {
+   "donde": "Nat Rev Dis Primers, atresia biliar, resumen, definición",
+   "texto": "progressive inflammatory fibrosclerosing disease of the biliary system and a major cause of neonatal cholestasis."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cursa con bilirrubina indirecta.",
+  "Correcta: es la urgencia a descartar.",
+  "No: es indirecta y benigna.",
+  "No: es hemólisis, con indirecta."
+ ]
+},
+{
+ "id": "ped-c413",
+ "tipo": "conducta",
+ "topic": "Pediatría · Atresia biliar: cirugía inicial",
+ "difficulty": "basica",
+ "src": "nrdp_ab24",
+ "vignette": "Lactante de 6 semanas en quien se confirma atresia de vías biliares, sin signos de falla hepática avanzada. ¿Cuál es el <span class='hy'>tratamiento quirúrgico inicial</span>?",
+ "options": [
+  "Portoenterostomía de Kasai",
+  "Trasplante hepático inmediato",
+  "Colecistectomía laparoscópica",
+  "Derivación portosistémica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La portoenterostomía de Kasai realizada a tiempo restaura el flujo biliar en 50 a 75 % de los pacientes.",
+ "pearl": "Primero Kasai, y a tiempo.",
+ "trap": "Ir directo al trasplante.",
+ "cita": [
+  {
+   "donde": "Nat Rev Dis Primers, atresia biliar, resumen, Kasai",
+   "texto": "timely KPE restores bile flow in only 50-75% of patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la cirugía inicial.",
+  "No: se reserva para cuando falla.",
+  "No: no resuelve la obstrucción.",
+  "No: es para hipertensión portal."
+ ]
+},
+{
+ "id": "ped-c414",
+ "tipo": "datos",
+ "topic": "Pediatría · Atresia biliar: pronóstico",
+ "difficulty": "avanzada",
+ "src": "nrdp_ab24",
+ "vignette": "Los padres de un niño operado con portoenterostomía preguntan por el futuro. ¿Qué proporción requiere <span class='hy'>trasplante hepático antes de los 18 años</span>?",
+ "options": [
+  "Menos del 10 %",
+  "Entre 20 y 30 %",
+  "Entre 60 y 75 %",
+  "Cerca del 100 %"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aun con Kasai oportuno, muchos desarrollan colangitis, hipertensión portal y fibrosis, y 60 a 75 % requiere trasplante antes de los 18 años.",
+ "pearl": "Kasai gana tiempo: la mayoría acaba en trasplante.",
+ "trap": "Decir que la cirugía es curativa.",
+ "cita": [
+  {
+   "donde": "Nat Rev Dis Primers, atresia biliar, resumen, trasplante",
+   "texto": "60-75% of patients require liver transplantation by the age of 18 years."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: subestima mucho el riesgo.",
+  "No: sigue subestimándolo.",
+  "Correcta: es la proporción descrita.",
+  "No: hay quienes conservan su hígado."
+ ]
+},
+{
+ "id": "ped-c415",
+ "tipo": "diagnostico",
+ "topic": "Pediatría · Esofagitis eosinofílica: confirmación",
+ "difficulty": "residencia",
+ "src": "espghan_eoe24",
+ "vignette": "Niño de 11 años con atopia, disfagia e impactación de alimentos. ¿Qué hallazgo define la <span class='hy'>histología</span> de la enfermedad que sospechas?",
+ "options": [
+  "Metaplasia intestinal del epitelio esofágico",
+  "Infiltrado eosinofílico del epitelio escamoso",
+  "Granulomas no caseificantes transmurales",
+  "Ausencia de células ganglionares"
+ ],
+ "correct": 1,
+ "whyCorrect": "La esofagitis eosinofílica es una inflamación crónica con síntomas de disfunción esofágica y un infiltrado predominantemente eosinofílico del epitelio escamoso.",
+ "pearl": "Disfagia e impactación en atópico: biopsiar buscando eosinófilos.",
+ "trap": "Tratar como reflujo sin biopsia.",
+ "cita": [
+  {
+   "donde": "ESPGHAN, esofagitis eosinofílica, resumen, definición",
+   "texto": "chronic inflammatory disease of the esophagus characterized by symptoms of esophageal dysfunction and histologically by predominantly eosinophilic infiltration of the squamous epithelium."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el esófago de Barrett.",
+  "Correcta: es el hallazgo definitorio.",
+  "No: sugiere enfermedad de Crohn.",
+  "No: es propia de Hirschsprung."
+ ]
+},
+{
+ "id": "ped-c416",
+ "tipo": "conducta",
+ "topic": "Pediatría · Esofagitis eosinofílica: caso refractario",
+ "difficulty": "avanzada",
+ "src": "espghan_eoe24",
+ "vignette": "Adolescente con esofagitis eosinofílica que no responde a las opciones iniciales de dieta y fármacos. ¿Qué grupo terapéutico <span class='hy'>se incorpora para los refractarios</span>?",
+ "options": [
+  "Antibióticos de amplio espectro",
+  "Procinéticos a dosis altas",
+  "Antivirales contra herpes",
+  "Medicamentos biológicos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los biológicos pasan a formar parte de las opciones para la esofagitis eosinofílica refractaria.",
+ "pearl": "Refractaria: considerar biológicos.",
+ "trap": "Repetir indefinidamente lo que no funcionó.",
+ "cita": [
+  {
+   "donde": "ESPGHAN, esofagitis eosinofílica, resumen, refractaria",
+   "texto": "Biologics are becoming a part of the potential armamentarium for refractory EoE"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una infección.",
+  "No: no tratan la inflamación.",
+  "No: no hay causa viral.",
+  "Correcta: es la opción que se suma."
+ ]
 }
 ],
   "fichas": [

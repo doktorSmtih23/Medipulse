@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jama_attr24", t:"Cardiac Amyloidosis Due to Transthyretin Protein: A Review (Ruberg FL, Maurer MS)", r:"JAMA 2024;331(9):778-791. doi:10.1001/jama.2024.0442", y:2024, k:"review", u:"https://doi.org/10.1001/jama.2024.0442"},
+  {id:"espghan_eoe24", t:"Diagnosis and management of eosinophilic esophagitis in children: an update from ESPGHAN (Amil-Dias J, Oliva S, Papadopoulou A, et al.)", r:"J Pediatr Gastroenterol Nutr 2024;79(2):394-437. doi:10.1002/jpn3.12188", y:2024, k:"guideline", u:"https://doi.org/10.1002/jpn3.12188"},
+  {id:"nrdp_ab24", t:"Biliary atresia (Tam PKH, Wells RG, Tang CSM, et al.)", r:"Nat Rev Dis Primers 2024;10(1):47. doi:10.1038/s41572-024-00533-x", y:2024, k:"review", u:"https://doi.org/10.1038/s41572-024-00533-x"},
+  {id:"jama_te25", t:"Essential Thrombocythemia: A Review (Tefferi A, Gangat N, Loscocco GG, et al.)", r:"JAMA 2025;333(8):701-714. doi:10.1001/jama.2024.25349", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2024.25349"},
   {id:"nejm_caa26", t:"Cerebral Amyloid Angiopathy (Greenberg SM)", r:"N Engl J Med 2026;394:1836-1845. doi:10.1056/NEJMra2411298", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2411298"},
   {id:"jama_ela26", t:"Amyotrophic Lateral Sclerosis: A Review (Ravits J, Ferrey D, Gundogdu B, Qayoumi W, Zale C)", r:"JAMA, publicado en línea el 11 de mayo de 2026. doi:10.1001/jama.2026.6385", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.6385"},
   {id:"jama_uve25", t:"Uveitis in Adults: A Review (Maghsoudlou P, Epps SJ, Guly CM, Dick AD)", r:"JAMA 2025;334(5):419-434. doi:10.1001/jama.2025.4358", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.4358"},
