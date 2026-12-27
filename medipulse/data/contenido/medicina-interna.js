@@ -46976,6 +46976,347 @@ MP_CONTENIDO.agregar({
   "No: las hospitalizaciones bajaron.",
   "Correcta: es lo que mostró."
  ]
+},
+{
+ "id": "mi-c1457",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de piernas inquietas: estudio inicial",
+ "difficulty": "basica",
+ "src": "aasm_spi25",
+ "vignette": "Mujer de 45 años con <span class='hy'>urgencia de mover las piernas al acostarse</span>, que alivia al caminar y le quita el sueño. ¿Qué examen debe pedirse en ella?",
+ "options": [
+  "Polisomnografía con electromiografía",
+  "Electromiografía y neuroconducciones",
+  "Ferritina y saturación de transferrina",
+  "Resonancia de columna lumbosacra"
+ ],
+ "correct": 2,
+ "whyCorrect": "En todo paciente con piernas inquietas clínicamente significativas deben medirse con regularidad los estudios de hierro, incluidas la ferritina y la saturación de transferrina.",
+ "pearl": "Piernas inquietas: mirar siempre el hierro.",
+ "trap": "Pedir polisomnografía de entrada.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, hierro",
+   "texto": "clinicians should regularly test serum iron studies including ferritin and transferrin saturation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el diagnóstico es clínico.",
+  "No: se reserva si hay sospecha de neuropatía.",
+  "Correcta: orientan el tratamiento.",
+  "No: no explica este patrón."
+ ]
+},
+{
+ "id": "mi-c1458",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de piernas inquietas: cuándo dar hierro",
+ "difficulty": "dificil",
+ "src": "aasm_spi25",
+ "vignette": "Hombre de 50 años con piernas inquietas que le impiden dormir. <span class='hy'>Ferritina 60 ng/mL y saturación de transferrina 24 %</span>, sin anemia. ¿Qué indicas primero?",
+ "options": [
+  "Suplementar hierro",
+  "Iniciar pramipexol",
+  "Iniciar clonazepam",
+  "No suplementar: el hierro es normal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el adulto con piernas inquietas se suplementa hierro, oral o intravenoso, si la ferritina es de 75 ng/mL o menos o la saturación es menor del 20 %; estas metas difieren de las de la población general.",
+ "pearl": "Umbral propio: ferritina ≤75 o saturación <20 %.",
+ "trap": "Leer la ferritina con los rangos habituales.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, umbral",
+   "texto": "supplementation of iron in adults with RLS should be instituted with oral or IV iron if serum ferritin ≤ 75 ng/mL or transferrin saturation < 20%"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la ferritina está bajo el umbral.",
+  "No: los dopaminérgicos ya no son de rutina.",
+  "No: se sugiere no usarlo.",
+  "No: para esta enfermedad está bajo."
+ ]
+},
+{
+ "id": "mi-c1459",
+ "tipo": "datos",
+ "topic": "Neurología · Síndrome de piernas inquietas: meta en niños",
+ "difficulty": "avanzada",
+ "src": "aasm_spi25",
+ "vignette": "Niño de 9 años con síndrome de piernas inquietas. ¿Por debajo de qué <span class='hy'>ferritina</span> se indica suplementar hierro?",
+ "options": [
+  "30 ng/mL",
+  "50 ng/mL",
+  "75 ng/mL",
+  "100 ng/mL"
+ ],
+ "correct": 1,
+ "whyCorrect": "En niños la suplementación, oral o intravenosa, se instaura con ferritina menor de 50 ng/mL.",
+ "pearl": "Niños: ferritina menor de 50.",
+ "trap": "Aplicar el corte del adulto.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, niños",
+   "texto": "In children, supplementation of iron should be instituted for serum ferritin < 50 ng/mL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un corte demasiado bajo.",
+  "Correcta: es el corte pediátrico.",
+  "No: es el corte del adulto.",
+  "No: es el límite para vía venosa en adultos."
+ ]
+},
+{
+ "id": "mi-c1460",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de piernas inquietas: factores agravantes",
+ "difficulty": "residencia",
+ "src": "aasm_spi25",
+ "vignette": "Mujer de 38 años cuyos síntomas empeoraron desde que toma <span class='hy'>difenhidramina para dormir</span>. Ferritina 110 ng/mL. ¿Cuál es el primer paso?",
+ "options": [
+  "Agregar un agonista dopaminérgico nocturno",
+  "Administrar hierro intravenoso en dosis única",
+  "Cambiar por una dosis mayor del antihistamínico",
+  "Retirar el agente agravante y revisar otros"
+ ],
+ "correct": 3,
+ "whyCorrect": "El primer paso es corregir los factores que empeoran el cuadro: alcohol, cafeína, fármacos antihistamínicos, serotoninérgicos o antidopaminérgicos y la apnea del sueño sin tratar.",
+ "pearl": "Antes de medicar, quitar lo que empeora.",
+ "trap": "Sumar fármacos sin revisar la lista.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, agravantes",
+   "texto": "The first step in the management of RLS should be addressing exacerbating factors, such as alcohol, caffeine, antihistaminergic, serotonergic, antidopaminergic medications, and untreated obstructive sleep apnea."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja intacta la causa.",
+  "No: la ferritina no lo justifica.",
+  "No: empeoraría los síntomas.",
+  "Correcta: es el primer paso."
+ ]
+},
+{
+ "id": "mi-c1461",
+ "tipo": "conducta",
+ "topic": "Neurología · Síndrome de piernas inquietas: fármaco de elección",
+ "difficulty": "residencia",
+ "src": "aasm_spi25",
+ "vignette": "Hombre de 55 años con piernas inquietas crónicas y molestas pese a retirar agravantes; <span class='hy'>hierro en metas</span>. ¿Qué fármaco inicias?",
+ "options": [
+  "Ropinirol al acostarse",
+  "Ácido valproico nocturno",
+  "Pregabalina al atardecer",
+  "Carbamazepina en dosis baja"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los ligandos alfa2delta (gabapentina enacarbil, gabapentina y pregabalina) tienen recomendación fuerte; los agonistas dopaminérgicos no se sugieren como uso habitual.",
+ "pearl": "Primera línea: gabapentinoide.",
+ "trap": "Empezar con un agonista dopaminérgico por costumbre.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, pregabalina",
+   "texto": "the AASM recommends the use of pregabalin over no pregabalin (strong recommendation, moderate certainty of evidence)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se sugiere no usarlo de rutina.",
+  "No: se sugiere no usarlo.",
+  "Correcta: tiene recomendación fuerte.",
+  "No: se sugiere no usarlo."
+ ]
+},
+{
+ "id": "mi-c1462",
+ "tipo": "datos",
+ "topic": "Neurología · Síndrome de piernas inquietas: riesgo de los dopaminérgicos",
+ "difficulty": "dificil",
+ "src": "aasm_spi25",
+ "vignette": "Paciente con piernas inquietas pide pramipexol porque a un familiar le funcionó. ¿Cuál es el problema de <span class='hy'>uso prolongado</span> que más pesa para no indicarlo de rutina?",
+ "options": [
+  "Discinesia tardía irreversible",
+  "Aumentación de los síntomas",
+  "Parkinsonismo inducido por el fármaco",
+  "Dependencia con síndrome de abstinencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los agonistas dopaminérgicos pueden aliviar a corto plazo, pero sus efectos adversos a largo plazo, en particular la aumentación, hacen que no se sugieran como tratamiento habitual.",
+ "pearl": "Dopaminérgicos: alivian hoy, aumentan los síntomas mañana.",
+ "trap": "Subir la dosis cuando el cuadro empeora.",
+ "cita": [
+  {
+   "donde": "AASM, síndrome de piernas inquietas, resumen, aumentación",
+   "texto": "a lower value on adverse effects with long-term use (particularly augmentation)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es propia de los antidopaminérgicos.",
+  "Correcta: es el problema principal.",
+  "No: el fármaco estimula la dopamina.",
+  "No: no es el motivo descrito."
+ ]
+},
+{
+ "id": "mi-c1463",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Neuralgia del trigémino: diagnóstico",
+ "difficulty": "basica",
+ "src": "pn_tn21",
+ "vignette": "Mujer de 63 años con dolor facial unilateral <span class='hy'>como descargas eléctricas, muy breve y repetido</span>, que aparece al cepillarse los dientes. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Dolor facial idiopático persistente",
+  "Neuralgia del trigémino",
+  "Cefalea en racimos",
+  "Disfunción temporomandibular"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se caracteriza por episodios recurrentes de dolor facial muy intenso, breve y parecido a un choque eléctrico.",
+ "pearl": "Descarga eléctrica breve en la cara: trigémino.",
+ "trap": "Enviar primero a extracción dental.",
+ "cita": [
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, resumen, definición",
+   "texto": "very severe, brief and electric shock like recurrent episodes of facial pain."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un dolor continuo, no en descargas.",
+  "Correcta: es el patrón típico.",
+  "No: dura más y trae signos autonómicos.",
+  "No: es sordo y ligado a la masticación."
+ ]
+},
+{
+ "id": "mi-c1464",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia del trigémino: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "nrdp_tn24",
+ "vignette": "Hombre de 58 años con neuralgia del trigémino recién diagnosticada, sin contraindicaciones farmacológicas. ¿Qué <span class='hy'>primera línea</span> eliges?",
+ "options": [
+  "Gabapentina",
+  "Amitriptilina",
+  "Carbamazepina",
+  "Tramadol"
+ ],
+ "correct": 2,
+ "whyCorrect": "Carbamazepina y oxcarbazepina son los fármacos de primera elección.",
+ "pearl": "Trigémino: carbamazepina u oxcarbazepina.",
+ "trap": "Tratarlo como un dolor neuropático cualquiera.",
+ "cita": [
+  {
+   "donde": "Nat Rev Dis Primers, neuralgia del trigémino, resumen, primera línea",
+   "texto": "First-line pharmacological treatments include carbamazepine and oxcarbazepine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda como alternativa o adyuvante.",
+  "No: no es de elección aquí.",
+  "Correcta: es de primera línea.",
+  "No: los opioides no controlan las descargas."
+ ]
+},
+{
+ "id": "mi-c1465",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia del trigémino: estudio por imagen",
+ "difficulty": "residencia",
+ "src": "pn_tn21",
+ "vignette": "Paciente de 40 años con dolor facial compatible con neuralgia del trigémino y examen neurológico normal. ¿Qué incluyes en el <span class='hy'>estudio diagnóstico</span>?",
+ "options": [
+  "Resonancia con secuencias de alta resolución del trigémino",
+  "Tomografía simple de senos paranasales y maxilares",
+  "Radiografía panorámica y valoración periodontal",
+  "Electroencefalograma con privación de sueño"
+ ],
+ "correct": 0,
+ "whyCorrect": "La resonancia, con secuencias de alta resolución del nervio trigémino, debe hacer parte del estudio: permite buscar conflicto neurovascular o una enfermedad subyacente.",
+ "pearl": "Toda neuralgia del trigémino merece resonancia.",
+ "trap": "Conformarse con la clínica sin imagen.",
+ "cita": [
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, resumen, imagen",
+   "texto": "MR imaging, including high-resolution trigeminal sequences, should be performed as part of the diagnostic work-up."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estudio indicado.",
+  "No: no muestra el nervio ni el vaso.",
+  "No: busca causa dental.",
+  "No: no es una epilepsia."
+ ]
+},
+{
+ "id": "mi-c1466",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia del trigémino: refractaria con conflicto vascular",
+ "difficulty": "dificil",
+ "src": "pn_tn21",
+ "vignette": "Hombre de 55 años sano, con neuralgia mal controlada pese a fármacos. La resonancia muestra <span class='hy'>conflicto neurovascular del trigémino</span>. ¿Cuál es la cirugía de primera línea?",
+ "options": [
+  "Radiocirugía del ganglio",
+  "Rizotomía percutánea",
+  "Neurectomía periférica",
+  "Descompresión microvascular"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando hay conflicto neurovascular, la descompresión microvascular es la cirugía de primera línea.",
+ "pearl": "Conflicto vascular y buen estado: descompresión.",
+ "trap": "Elegir una técnica ablativa en quien puede operarse.",
+ "cita": [
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, resumen, descompresión",
+   "texto": "Trigeminal microvascular decompression is the first-line surgery in patients with trigeminal neurovascular conflict"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es ablativa y queda para otros casos.",
+  "No: es ablativa y queda para otros casos.",
+  "No: no trata la compresión.",
+  "Correcta: corrige la causa."
+ ]
+},
+{
+ "id": "mi-c1467",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia del trigémino: cirugía en el frágil",
+ "difficulty": "avanzada",
+ "src": "pn_tn21",
+ "vignette": "Mujer de 86 años muy frágil, con neuralgia del trigémino refractaria y que <span class='hy'>no tolera los medicamentos</span>. ¿Qué opción quirúrgica ofreces?",
+ "options": [
+  "Descompresión microvascular",
+  "Procedimiento neuroablativo",
+  "Estimulación cerebral profunda",
+  "Craniectomía descompresiva"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las técnicas neuroablativas se ofrecen cuando no hay contacto neurovascular, el paciente es demasiado frágil para la descompresión o no desea asumir su riesgo.",
+ "pearl": "Frágil y refractaria: neuroablación.",
+ "trap": "Descartar toda cirugía por la edad.",
+ "cita": [
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, resumen, ablativa",
+   "texto": "neuroablative surgical treatments can be offered if MR imaging does not show any neurovascular contact or where patients are considered too frail for microvascular decompression"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: exige abrir el cráneo en una paciente frágil.",
+  "Correcta: es la opción menos exigente.",
+  "No: no es tratamiento de esta neuralgia.",
+  "No: es para hipertensión intracraneal."
+ ]
 }
 ],
   "fichas": [
