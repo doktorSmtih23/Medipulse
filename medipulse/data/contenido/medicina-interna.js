@@ -43102,6 +43102,608 @@ MP_CONTENIDO.agregar({
   "No: no cubre SARM.",
   "Correcta: es lo demostrado."
  ]
+},
+{
+ "id": "mi-c1335",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: sin nistagmo y con marcha alterada",
+ "difficulty": "dificil",
+ "src": "jamaneurol_hints26",
+ "vignette": "Mujer de 68 años, hipertensa, con mareo continuo de inicio súbito hace 14 horas. No hay déficit focal, diplopía ni disartria. <span class='hy'>No se observa nistagmo</span> en la mirada primaria ni lateral. Al intentar caminar presenta una <span class='hy'>inestabilidad objetiva nueva</span>. ¿Qué conducta es la apropiada?",
+ "options": [
+  "Estudiar causa central: es un síndrome de desequilibrio agudo",
+  "Aplicar el HINTS completo y dar alta si el impulso es anormal",
+  "Hacer maniobra de Epley y citar a control en una semana",
+  "Iniciar sedante vestibular y observar si aparece el nistagmo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sin nistagmo en reposo, el HINTS no sirve para descartar un ictus. En ese grupo la marcha es la pista: una alteración objetiva nueva define un síndrome de desequilibrio agudo y obliga a buscar una causa central.",
+ "pearl": "Mareo continuo sin nistagmo: no hagas HINTS, evalúa la marcha.",
+ "trap": "Aplicar el HINTS a todo mareo continuo aunque no haya nistagmo.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, conclusiones",
+   "texto": "new objective change in gait, they have acute imbalance syndrome and should be investigated for a central cause"
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, figura del examen",
+   "texto": "If absent, do not apply HINTS. Assess gait instead."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: una marcha alterada nueva sin nistagmo exige buscar causa central.",
+  "No: sin nistagmo en reposo el HINTS no debe aplicarse.",
+  "No: no hay un cuadro posicional y la marcha nueva obliga a descartar ictus.",
+  "No: esperar el nistagmo retrasa el estudio de un posible ictus."
+ ]
+},
+{
+ "id": "mi-c1336",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: pérdida auditiva unilateral nueva",
+ "difficulty": "dificil",
+ "src": "jamaneurol_hints26",
+ "vignette": "Hombre de 61 años con vértigo continuo desde hace 6 horas y nistagmo horizontal unidireccional. El impulso cefálico es <span class='hy'>anormal</span> y no hay desviación vertical en el cover cruzado. Refiere que desde que empezó <span class='hy'>oye menos por el oído derecho</span>, confirmado al frotar los dedos junto a cada oreja. ¿Qué conducta corresponde?",
+ "options": [
+  "Alta con diagnóstico de neuritis vestibular y control ambulatorio",
+  "Neuroimagen y estudio de ictus de la arteria cerebelosa anteroinferior",
+  "Audiometría ambulatoria en las próximas semanas por hipoacusia",
+  "Corticoide oral por laberintitis y reevaluación en 72 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La hipoacusia unilateral nueva hace pensar en un infarto en el territorio de la arteria cerebelosa anteroinferior, que afecta el laberinto y puede dar un impulso cefálico anormal. Un componente central del HINTS+ obliga a neuroimagen.",
+ "pearl": "HINTS+ suma la audición: hipoacusia nueva = posible ictus, aunque el impulso sea anormal.",
+ "trap": "Quedarse con las tres partes clásicas del HINTS y dar alta.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, arteria cerebelosa anteroinferior",
+   "texto": "Unilateral hearing loss: consider anterior inferior cerebellar artery stroke even if head impulse test results are abnormal (labyrinthine infarct)"
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, conducta",
+   "texto": "Any 1 component central Central cause not excluded. Neuroimaging and stroke workup."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la hipoacusia nueva impide atribuir el cuadro a neuritis vestibular.",
+  "Correcta: la audición alterada es un hallazgo central y exige neuroimagen.",
+  "No: diferir el estudio deja pasar un posible infarto laberíntico.",
+  "No: tratar como laberintitis omite descartar el ictus."
+ ]
+},
+{
+ "id": "mi-c1337",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: HINTS+ totalmente periférico",
+ "difficulty": "residencia",
+ "src": "jamaneurol_hints26",
+ "vignette": "Mujer de 34 años, sin factores de riesgo, con vértigo continuo desde ayer y nistagmo horizontal en una sola dirección. No tiene síntomas neurológicos. El impulso cefálico muestra <span class='hy'>sacada correctiva</span>, no hay desviación vertical y <span class='hy'>la audición es simétrica</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Resonancia cerebral urgente antes de cualquier alta",
+  "Tomografía de cráneo simple para descartar un ictus",
+  "Alta sin neuroimagen con diagnóstico de neuritis vestibular",
+  "Hospitalizar para repetir el examen neurológico cada 6 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con nistagmo en reposo, sin rasgos centrales y los cuatro componentes del HINTS+ periféricos, la neuritis vestibular queda confirmada y el paciente puede irse sin neuroimagen si no hay otra indicación.",
+ "pearl": "Cuatro componentes periféricos en quien tiene nistagmo: no hace falta imagen.",
+ "trap": "Pedir tomografía por defecto ante todo vértigo agudo.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, interpretación global",
+   "texto": "All 4 peripheral VN confirmed. Discharge without neuroimaging (absent other indications)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay ningún hallazgo central que la justifique.",
+  "No: la tomografía no aporta cuando el examen completo es periférico.",
+  "Correcta: el HINTS+ periférico permite el alta sin imagen.",
+  "No: no hay motivo de ingreso si el examen es periférico y sin alarmas."
+ ]
+},
+{
+ "id": "mi-c1338",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: mareo continuo de muy bajo riesgo central",
+ "difficulty": "dificil",
+ "src": "jamaneurol_hints26",
+ "vignette": "Hombre de 29 años, sano, con mareo de inicio agudo desde hace un día. No hay síntomas ni signos neurológicos, <span class='hy'>no tiene nistagmo</span>, la audición es normal y <span class='hy'>camina sin dificultad</span>. ¿Cuál es el siguiente paso más adecuado?",
+ "options": [
+  "Resonancia cerebral para descartar un ictus sin nistagmo",
+  "Aplicar el impulso cefálico y tratar como central si es normal",
+  "Angiotomografía de vasos de cuello antes de decidir el alta",
+  "Investigar vértigo posicional, migraña vestibular o causa médica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin rasgos centrales, sin nistagmo, sin hipoacusia, con marcha normal y sin múltiples factores de riesgo, la probabilidad de causa central es muy baja. Se pueden buscar vértigo posicional, migraña vestibular o una causa médica general.",
+ "pearl": "En quien no tiene nistagmo, un impulso cefálico normal es lo esperable en BPPV o migraña y engaña.",
+ "trap": "Hacer impulso cefálico sin nistagmo y leer el resultado normal como ictus.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, riesgo muy bajo",
+   "texto": "If a patient presents with acute-onset persistent dizziness in the first several days after onset and screens negative for central causes, has no nystagmus, has no hearing loss, has no objective change in gait, and lacks multiple cardiovascular risk factors, they likely have a very low risk of a central cause."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo central es muy bajo con este perfil clínico.",
+  "No: sin nistagmo el impulso normal no indica causa central.",
+  "No: no hay datos que sugieran disección ni enfermedad vascular.",
+  "Correcta: descartados los rasgos centrales, se buscan causas benignas."
+ ]
+},
+{
+ "id": "mi-c1339",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Vértigo agudo: desviación vertical en el cover cruzado",
+ "difficulty": "residencia",
+ "src": "jamaneurol_hints26",
+ "vignette": "Hombre de 64 años con vértigo continuo y nistagmo horizontal. El impulso cefálico es anormal. Al alternar la oclusión de cada ojo, el que se destapa <span class='hy'>hace un movimiento vertical</span> de refijación. ¿Cómo se interpreta el examen?",
+ "options": [
+  "Neuritis vestibular, porque el impulso cefálico es anormal",
+  "Patrón central: la causa central no queda descartada",
+  "Vértigo posicional del canal posterior con nistagmo vertical",
+  "Resultado indeterminado que se repite al ceder los síntomas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La desviación en sentido vertical (skew) es un hallazgo central. Basta un solo componente central para que no se pueda excluir un ictus, aunque el impulso cefálico sea anormal.",
+ "pearl": "El HINTS es periférico solo si los tres componentes lo son.",
+ "trap": "Tranquilizarse con un impulso cefálico anormal e ignorar el skew.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, test de desviación",
+   "texto": "Central (stroke) Vertical skew deviation: uncovered eye corrects vertically (hypertropia)"
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, interpretación global",
+   "texto": "Any 1 component central Central cause not excluded."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el impulso anormal no anula una desviación vertical.",
+  "Correcta: el skew vertical es un componente central del examen.",
+  "No: el hallazgo es del cover cruzado y no de una maniobra posicional.",
+  "No: el resultado es central y requiere estudio inmediato."
+ ]
+},
+{
+ "id": "mi-c1340",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Vértigo agudo: nistagmo que cambia de dirección",
+ "difficulty": "residencia",
+ "src": "jamaneurol_hints26",
+ "vignette": "Mujer de 70 años con mareo persistente. Al mirar a la derecha el nistagmo bate hacia la derecha y al mirar a la izquierda <span class='hy'>bate hacia la izquierda</span>. No refiere diplopía ni debilidad. ¿Qué indica este hallazgo?",
+ "options": [
+  "Neuritis vestibular con compensación central incompleta",
+  "Vértigo posicional del canal horizontal en fase aguda",
+  "Origen central, que obliga a neuroimagen y estudio de ictus",
+  "Nistagmo fisiológico de posición extrema sin significado"
+ ],
+ "correct": 2,
+ "whyCorrect": "El nistagmo evocado por la mirada que cambia de dirección es un componente central del HINTS. En la neuritis vestibular el nistagmo mantiene la misma dirección en todas las posiciones de la mirada.",
+ "pearl": "Periférico: nistagmo unidireccional. Cambia de dirección: piensa en central.",
+ "trap": "Descartar ictus porque no hay déficit focal.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, dirección del nistagmo",
+   "texto": "Direction-changing (gaze-evoked) or purely vertical nystagmus at rest"
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, interpretación global",
+   "texto": "Any 1 component central Central cause not excluded. Neuroimaging and stroke workup."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la neuritis vestibular produce nistagmo unidireccional.",
+  "No: el nistagmo aparece con la mirada y no con maniobras posicionales.",
+  "Correcta: el cambio de dirección es un signo central.",
+  "No: en un mareo agudo persistente no se puede considerar fisiológico."
+ ]
+},
+{
+ "id": "mi-c1341",
+ "tipo": "datos",
+ "topic": "Neurología · Vértigo agudo: examen neurológico normal",
+ "difficulty": "dificil",
+ "src": "jamaneurol_hints26",
+ "vignette": "Un residente propone dar de alta a un paciente con vértigo agudo continuo porque <span class='hy'>el examen neurológico general es normal</span>. Según los datos de exactitud diagnóstica, ¿cuál es el principal problema de ese razonamiento?",
+ "options": [
+  "Su especificidad para causa central es cercana a la mitad",
+  "Su sensibilidad y su especificidad para causa central son bajas",
+  "Su especificidad es alta, así que un resultado normal basta",
+  "Su sensibilidad para causa central es menor de la mitad"
+ ],
+ "correct": 3,
+ "whyCorrect": "El examen neurológico general tiene sensibilidad de 46,8% y especificidad de 92,8% para causas centrales. Un hallazgo positivo alerta, pero uno normal no descarta un ictus.",
+ "pearl": "Alta especificidad sirve para sospechar; baja sensibilidad impide descartar.",
+ "trap": "Confundir alta especificidad con capacidad para descartar.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, examen neurológico",
+   "texto": "ity and specificity of the general neurological examination were reported as 46.8% and 92.8%, respectively, for identifying all central"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la especificidad es alta, cercana al 93%.",
+  "No: la sensibilidad es baja pero la especificidad es alta.",
+  "No: la especificidad alta no permite descartar con un resultado normal.",
+  "Correcta: con 46,8% de sensibilidad, más de la mitad puede pasar inadvertida."
+ ]
+},
+{
+ "id": "mi-c1342",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: diplopía y disartria",
+ "difficulty": "residencia",
+ "src": "jamaneurol_hints26",
+ "vignette": "Hombre de 72 años con vértigo continuo y nistagmo horizontal de inicio hace 3 horas. Además tiene <span class='hy'>diplopía y disartria</span>. Un colega quiere completar el HINTS y decidir el alta según el resultado. ¿Qué conducta es la correcta?",
+ "options": [
+  "Activar el estudio de ictus sin condicionarlo al HINTS",
+  "Completar el HINTS y dar alta si los tres datos son periféricos",
+  "Completar el HINTS+ y pedir imagen si hay hipoacusia",
+  "Tratar los síntomas y repetir el HINTS a las 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Primero se buscan rasgos centrales. Debilidad focal, diplopía, disartria, dismetría, disfagia y otros signos obligan a estudiar ictus; en ese paciente no se puede dar alta basándose en el HINTS.",
+ "pearl": "Primero los rasgos centrales, después el nistagmo y solo entonces el HINTS.",
+ "trap": "Usar el HINTS para anular un signo neurológico evidente.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, orden del examen",
+   "texto": "Clinicians first screen for central features and confirm nystagmus at rest before applying the examination."
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, rasgos centrales",
+   "texto": "Focal weakness, diplopia, dysarthria, dysmetria, dysphagia,"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: los rasgos centrales ya indican estudio de ictus.",
+  "No: un HINTS periférico no autoriza el alta con rasgos centrales.",
+  "No: la imagen no depende de que exista hipoacusia.",
+  "No: esperar un día desperdicia la ventana terapéutica."
+ ]
+},
+{
+ "id": "mi-c1343",
+ "tipo": "conducta",
+ "topic": "Neurología · Vértigo agudo: nistagmo dudoso a simple vista",
+ "difficulty": "avanzada",
+ "src": "jamaneurol_hints26",
+ "vignette": "Paciente con vértigo agudo persistente y sin rasgos centrales. Al mirar al frente y a los lados <span class='hy'>no queda claro si hay nistagmo</span>. Antes de decidir si el HINTS es aplicable, ¿qué conviene hacer?",
+ "options": [
+  "Buscar el nistagmo con la maniobra de Dix-Hallpike",
+  "Suprimir la fijación visual con gafas de Frenzel o similar",
+  "Aplicar el impulso cefálico y deducir si había nistagmo",
+  "Considerar que no lo hay y clasificar el cuadro como central"
+ ],
+ "correct": 1,
+ "whyCorrect": "La fijación visual puede ocultar un nistagmo. Se puede eliminar con gafas de Frenzel, cubriendo un ojo e iluminando el otro, o con una hoja en blanco. El nistagmo provocado por pruebas posicionales no cuenta como nistagmo en reposo.",
+ "pearl": "La presencia de nistagmo en reposo decide todo el algoritmo: búscalo sin fijación.",
+ "trap": "Confundir el nistagmo de las pruebas posicionales con nistagmo en reposo.",
+ "cita": [
+  {
+   "donde": "HINTS en el paciente con mareo, supresión de la fijación",
+   "texto": "do this include using goggles that prevent fixation (eg, Frenzel goggles with or without video)"
+  },
+  {
+   "donde": "HINTS en el paciente con mareo, pruebas posicionales",
+   "texto": "Nystagmus produced during positional testing is not nystagmus at rest"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el nistagmo de las pruebas posicionales no es nistagmo en reposo.",
+  "Correcta: sin fijación aparece el nistagmo que estaba oculto.",
+  "No: el impulso cefálico no informa si hay nistagmo en reposo.",
+  "No: primero hay que buscarlo adecuadamente antes de clasificar."
+ ]
+},
+{
+ "id": "mi-c1344",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Neuralgia posherpética: cuándo se establece",
+ "difficulty": "basica",
+ "src": "jama_nph26",
+ "vignette": "Hombre de 66 años que tuvo un herpes zóster torácico hace <span class='hy'>5 meses</span>. Las lesiones curaron, pero persiste dolor quemante en el mismo dermatoma y le molesta el roce de la camisa. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Neuralgia posherpética, por dolor persistente en el dermatoma",
+  "Zóster recurrente sin erupción en el mismo dermatoma",
+  "Dolor agudo del zóster todavía en fase esperable",
+  "Neuropatía compresiva intercostal sin relación con el virus"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es dolor neuropático en el dermatoma del zóster que persiste más de 3 meses. El dolor al roce (alodinia) es característico.",
+ "pearl": "Dolor en el dermatoma más de 3 meses después del zóster = neuralgia posherpética.",
+ "trap": "Considerarlo todavía dolor agudo pese al tiempo transcurrido.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, definición",
+   "texto": "(PHN) is chronic neuropathicpain in the dermatomal area ofshingles that persists for morethan 3 months."
+  },
+  {
+   "donde": "Neuralgia posherpética, alodinia",
+   "texto": "Patients may also have allodynia, defined as pain arising from"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: dolor dermatómico de más de 3 meses tras el zóster.",
+  "No: sin erupción ni datos de reactivación no se plantea recurrencia.",
+  "No: ya superó los 3 meses que definen la cronicidad.",
+  "No: el antecedente y el dermatoma explican el dolor."
+ ]
+},
+{
+ "id": "mi-c1345",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: primera línea en un adulto sin comorbilidad",
+ "difficulty": "basica",
+ "src": "jama_nph26",
+ "vignette": "Mujer de 52 años, sana, con neuralgia posherpética de intensidad moderada. Ha tomado <span class='hy'>acetaminofén e ibuprofeno sin alivio</span>. ¿Qué grupo farmacológico es de primera línea?",
+ "options": [
+  "Un opioide fuerte de liberación prolongada en dos tomas",
+  "Un gabapentinoide, un tricíclico o un dual como duloxetina",
+  "Un antiviral oral en dosis plenas durante un mes más",
+  "Un corticoide sistémico en pauta descendente de dos semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los ligandos alfa-2-delta, los antidepresivos tricíclicos y los inhibidores de la recaptación de serotonina y noradrenalina son primera línea. El acetaminofén y los antiinflamatorios no suelen servir.",
+ "pearl": "Dolor neuropático: gabapentinoide, tricíclico o dual.",
+ "trap": "Insistir con analgésicos comunes en dolor neuropático.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, primera línea",
+   "texto": "First-line medications for PHN are α2δ ligands, such as gaba-pentin; tricyclic antidepressants; and serotonin-norepinephrine"
+  },
+  {
+   "donde": "Neuralgia posherpética, analgésicos comunes",
+   "texto": "inflammatory drugs are generally ineffective for PHN."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los opioides son de tercera línea en casos graves.",
+  "Correcta: son los tres grupos de primera línea.",
+  "No: el antiviral no trata el dolor crónico establecido.",
+  "No: el corticoide no está indicado en la neuralgia establecida."
+ ]
+},
+{
+ "id": "mi-c1346",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: anciano frágil y polimedicado",
+ "difficulty": "dificil",
+ "src": "jama_nph26",
+ "vignette": "Hombre de 82 años, frágil, con hiperplasia prostática y <span class='hy'>ocho medicamentos</span>, con neuralgia posherpética localizada en un dermatoma torácico. ¿Qué opción inicial tiene mejor perfil?",
+ "options": [
+  "Amitriptilina nocturna con aumento semanal de la dosis",
+  "Gabapentina con ascenso rápido hasta la dosis máxima",
+  "Lidocaína en parche sobre la zona dolorosa",
+  "Tramadol de liberación prolongada dos veces al día"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los tratamientos tópicos son seguros y bien tolerados. Son de segunda línea, pero pueden preferirse de entrada en ancianos o en quien tiene comorbilidades o polifarmacia. Los tricíclicos no suelen recomendarse con hiperplasia prostática o fragilidad.",
+ "pearl": "Frágil y polimedicado con dolor localizado: empieza por lo tópico.",
+ "trap": "Aplicar la primera línea sistémica sin mirar las comorbilidades.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, tópicos",
+   "texto": "considered second-line treatment but may be the preferred firstchoice in certain patients (eg, older individuals or those with comor-bidities or polypharmacy)"
+  },
+  {
+   "donde": "Neuralgia posherpética, tricíclicos",
+   "texto": "and not usually recommended in patientswith benign prostatic hyperplasia or those who are older, frail, or"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tricíclico no se recomienda con este perfil.",
+  "No: el ascenso rápido favorece somnolencia y caídas en el frágil.",
+  "Correcta: el tópico evita efectos sistémicos e interacciones.",
+  "No: el opioide es de tercera línea y arriesgado en este paciente."
+ ]
+},
+{
+ "id": "mi-c1347",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: contraindicación de los tricíclicos",
+ "difficulty": "residencia",
+ "src": "jama_nph26",
+ "vignette": "Paciente de 61 años con neuralgia posherpética que sufrió un <span class='hy'>infarto de miocardio hace 6 semanas</span>. ¿Cuál de estos fármacos de primera línea está contraindicado?",
+ "options": [
+  "Gabapentina en ascenso gradual según tolerancia",
+  "Pregabalina ajustada a la función renal",
+  "Duloxetina con control de la presión arterial",
+  "Amitriptilina u otro antidepresivo tricíclico"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los antidepresivos tricíclicos están contraindicados con infarto de miocardio reciente y en el glaucoma de ángulo cerrado.",
+ "pearl": "Tricíclicos: no en infarto reciente ni glaucoma de ángulo estrecho.",
+ "trap": "Olvidar el riesgo cardíaco de los tricíclicos.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, contraindicaciones",
+   "texto": "However, tricyclic antidepressants are con-traindicated in patients with recent myocardial infarction andnarrow-angle glaucoma"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene esa contraindicación cardíaca.",
+  "No: se ajusta por función renal, no está contraindicada por el infarto.",
+  "No: no es el fármaco contraindicado en este caso.",
+  "Correcta: el infarto reciente contraindica los tricíclicos."
+ ]
+},
+{
+ "id": "mi-c1348",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: cuándo evaluar la respuesta",
+ "difficulty": "residencia",
+ "src": "jama_nph26",
+ "vignette": "Se inicia gabapentina a una mujer con neuralgia posherpética. Ella pregunta cuándo sabrán <span class='hy'>si está funcionando</span>. ¿Cuándo debe evaluarse el dolor, la función y la tolerancia?",
+ "options": [
+  "Entre 4 y 8 semanas después de iniciar",
+  "A las 48 horas de la primera dosis",
+  "A los 6 meses, cuando ceda el periodo agudo",
+  "Solo si la paciente pide cambiar el medicamento"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se deben evaluar intensidad del dolor, alodinia, función y tolerabilidad entre 4 y 8 semanas después de empezar.",
+ "pearl": "Dale tiempo al fármaco: revisión entre 4 y 8 semanas.",
+ "trap": "Declarar fracaso a los pocos días.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, seguimiento",
+   "texto": "tolerability should be assessed 4 to 8 weeks after starting therapy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la ventana recomendada para valorar la respuesta.",
+  "No: es demasiado pronto para juzgar la eficacia.",
+  "No: esperar tanto prolonga un tratamiento quizá inútil.",
+  "No: el seguimiento debe ser programado y activo."
+ ]
+},
+{
+ "id": "mi-c1349",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: respuesta parcial",
+ "difficulty": "residencia",
+ "src": "jama_nph26",
+ "vignette": "Hombre de 70 años con neuralgia posherpética que, tras 8 semanas de pregabalina bien tolerada, refiere una <span class='hy'>mejoría parcial</span>. ¿Qué se debe considerar?",
+ "options": [
+  "Suspender la pregabalina y empezar otro fármaco solo",
+  "Añadir un segundo fármaco y hacer terapia combinada",
+  "Pasar de una vez a un opioide de liberación prolongada",
+  "Mantener igual seis meses antes de cualquier cambio"
+ ],
+ "correct": 1,
+ "whyCorrect": "La terapia combinada se considera cuando hay mejoría parcial con el tratamiento inicial. El cambio a otra alternativa se reserva para quien no mejora o empeora.",
+ "pearl": "Parcial: combina. Nula o peor: cambia.",
+ "trap": "Cambiar de fármaco y perder el beneficio ya obtenido.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, combinación",
+   "texto": "Combination therapy should be considered for patientswho experience partial symptom improvement with initial"
+  },
+  {
+   "donde": "Neuralgia posherpética, cambio",
+   "texto": "worsen with initial therapy should be switched to an alternative"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el cambio se reserva para falta de respuesta o empeoramiento.",
+  "Correcta: la respuesta parcial justifica combinar.",
+  "No: el opioide es de tercera línea.",
+  "No: ya pasó el tiempo para valorar la respuesta."
+ ]
+},
+{
+ "id": "mi-c1350",
+ "tipo": "datos",
+ "topic": "Neurología · Neuralgia posherpética: toxina botulínica",
+ "difficulty": "avanzada",
+ "src": "jama_nph26",
+ "vignette": "Paciente con neuralgia posherpética refractaria pregunta por la <span class='hy'>toxina botulínica subcutánea</span>. ¿En qué lugar del esquema escalonado se ubica?",
+ "options": [
+  "Primera línea, por su efecto local y duradero",
+  "Segunda línea, junto con la lidocaína y la capsaicina",
+  "Tercera línea, por costo y pocos estudios publicados",
+  "Fuera de las guías, por carecer de cualquier evidencia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La toxina botulínica tipo A puede aliviar el dolor de algunos pacientes, pero se recomienda como tercera línea por su alto costo y el número limitado de estudios.",
+ "pearl": "Toxina botulínica: opción de tercera línea.",
+ "trap": "Ofrecerla antes de agotar los tratamientos más simples.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, refractaria",
+   "texto": "but is recommended as third-line therapy due to high"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: antes van los fármacos sistémicos de primera línea.",
+  "No: los de segunda línea son los tratamientos tópicos.",
+  "Correcta: es tercera línea por costo y evidencia limitada.",
+  "No: sí figura en las recomendaciones, como tercera línea."
+ ]
+},
+{
+ "id": "mi-c1351",
+ "tipo": "conducta",
+ "topic": "Neurología · Neuralgia posherpética: vacuna después de un zóster",
+ "difficulty": "dificil",
+ "src": "jama_nph26",
+ "vignette": "Mujer de 58 años inmunocompetente que <span class='hy'>ya tuvo herpes zóster</span> pregunta si aún vale la pena vacunarse. ¿Qué se le recomienda en el esquema de Estados Unidos?",
+ "options": [
+  "No vacunar, porque el episodio le dio inmunidad definitiva",
+  "Aplicar la vacuna de virus vivo contra la varicela",
+  "Medir anticuerpos y vacunar solo si resultan negativos",
+  "Aplicar la vacuna recombinante no viva contra el herpes zóster"
+ ],
+ "correct": 3,
+ "whyCorrect": "El comité asesor de inmunizaciones de Estados Unidos recomienda la vacuna recombinante no viva a inmunocompetentes desde los 50 años y a inmunocomprometidos desde los 19, incluso si ya tuvieron zóster. Ofrece más de 90% de protección en adultos sanos.",
+ "pearl": "Haber tenido zóster no quita la indicación de la vacuna recombinante.",
+ "trap": "Creer que el episodio previo protege para siempre.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, prevención",
+   "texto": "recommends the nonlive recombinant vaccine Shingrixfor all immunocompetent adults aged 50 years or older"
+  },
+  {
+   "donde": "Neuralgia posherpética, antecedente",
+   "texto": "previously had shingles,be-"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la recomendación incluye a quienes ya tuvieron zóster.",
+  "No: la indicada para prevenir zóster es la recombinante no viva.",
+  "No: no se requiere serología para indicarla.",
+  "Correcta: tiene indicación aunque ya haya tenido el episodio."
+ ]
+},
+{
+ "id": "mi-c1352",
+ "tipo": "datos",
+ "topic": "Neurología · Neuralgia posherpética: riesgo de dolor persistente grave",
+ "difficulty": "avanzada",
+ "src": "jama_nph26",
+ "vignette": "Un hombre de 72 años consulta con zóster agudo. ¿Cuál de estas características lo pone en <span class='hy'>mayor riesgo de neuralgia posherpética grave</span>?",
+ "options": [
+  "Compromiso de la rama V1 del trigémino",
+  "Compromiso de un solo dermatoma lumbar",
+  "Erupción pruriginosa con poco dolor inicial",
+  "Haber recibido la vacuna de la varicela en la infancia"
+ ],
+ "correct": 0,
+ "whyCorrect": "La neuralgia grave es más probable si el brote sigue la rama V1 del trigémino (4,3% frente a 1,7%) o cursa con dolor de alta intensidad (4,1% frente a 1,9%).",
+ "pearl": "V1 y dolor intenso: vigila de cerca la evolución del dolor.",
+ "trap": "Fijarse solo en la extensión de la erupción.",
+ "cita": [
+  {
+   "donde": "Neuralgia posherpética, factores de riesgo",
+   "texto": "likely if the acute shingles outbreak follows a distribution along theV1 branch of the trigeminal nerve (severe PHN in 4.3% vs 1.7% inotherareas)orcauseshigh-intensitypain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la distribución en V1 aumenta el riesgo.",
+  "No: no es la localización de mayor riesgo descrita.",
+  "No: el riesgo aumenta con dolor intenso, no con dolor leve.",
+  "No: no es un factor de riesgo de dolor grave."
+ ]
 }
 ],
   "fichas": [
