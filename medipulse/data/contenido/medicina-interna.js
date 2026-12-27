@@ -37109,6 +37109,634 @@ MP_CONTENIDO.agregar({
   "No: es vasodilatador.",
   "No: reduce el volumen."
  ]
+},
+{
+ "id": "mi-c1144",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Budd-Chiari: presentación aguda",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Mujer de 31 años, usuaria de anticonceptivos orales, con <span class='hy'>ascitis dolorosa de inicio reciente</span> y hepatomegalia. No toma alcohol. ¿Cuál es el diagnóstico que debes descartar de entrada?",
+ "options": [
+  "Trombosis de las venas suprahepáticas",
+  "Cirrosis biliar primaria",
+  "Colecistitis aguda litiásica",
+  "Peritonitis bacteriana espontánea"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ascitis dolorosa de aparición nueva es propia del síndrome de Budd-Chiari agudo, por obstrucción del drenaje venoso hepático.",
+ "pearl": "Los anticonceptivos suman riesgo, a menudo sobre una trombofilia de base.",
+ "trap": "Asumir cirrosis en una paciente joven sin factores para ella.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Presentación",
+   "texto": "New onset painful ascites in acute BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cuadro típico de Budd-Chiari agudo.",
+  "No: no cursa con ascitis dolorosa súbita.",
+  "No: no explica la ascitis.",
+  "No: aparece sobre ascitis previa."
+ ]
+},
+{
+ "id": "mi-c1145",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: método diagnóstico",
+ "difficulty": "basica",
+ "src": "ajg_budd26",
+ "vignette": "Ante la sospecha de obstrucción de las venas suprahepáticas, ¿cuál es la <span class='hy'>modalidad principal</span> para confirmar el diagnóstico y planear el tratamiento?",
+ "options": [
+  "Biopsia hepática percutánea",
+  "Endoscopia digestiva alta",
+  "Imagen vascular hepática",
+  "Elastografía de transición"
+ ],
+ "correct": 2,
+ "whyCorrect": "La imagen es el método principal; la ecografía Doppler es la puerta de entrada, y la biopsia queda para estadificar o si la imagen no es concluyente.",
+ "pearl": "La resonancia ayuda a ver colaterales y nódulos.",
+ "trap": "Ir directo a biopsia.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Diagnóstico",
+   "texto": "Imaging is the primary modality to diagnose and plan a treatment strategy for BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la primera opción.",
+  "No: busca várices, no diagnostica.",
+  "Correcta: Doppler, complementado con TC o resonancia.",
+  "No: mide rigidez, no muestra la obstrucción."
+ ]
+},
+{
+ "id": "mi-c1146",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: papel de la biopsia",
+ "difficulty": "dificil",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Doppler y resonancia que muestran <span class='hy'>claramente</span> obstrucción de las venas suprahepáticas. Un residente propone biopsia antes de tratar. ¿Qué respondes?",
+ "options": [
+  "Es obligatoria para anticoagular",
+  "Reemplaza al estudio de trombofilia",
+  "Debe hacerse vía percutánea urgente",
+  "Solo si la imagen no es concluyente"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia se reserva para estadificar o cuando la imagen no es concluyente.",
+ "pearl": "Además, puncionar un hígado congestivo antes de anticoagular añade riesgo.",
+ "trap": "Pedir histología cuando la imagen ya responde.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Biopsia",
+   "texto": "liver biopsy is reserved for staging purposes or when imaging results are not conclusive"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la imagen basta.",
+  "No: responden preguntas distintas.",
+  "No: no hay urgencia de biopsia.",
+  "Correcta: es su indicación."
+ ]
+},
+{
+ "id": "mi-c1147",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: estudio etiológico",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Hombre de 38 años con síndrome de Budd-Chiari confirmado y hematocrito en el límite alto. ¿Qué causa de base <span class='hy'>se asocia con más frecuencia</span> y debes buscar?",
+ "options": [
+  "Neoplasia mieloproliferativa",
+  "Déficit adquirido de vitamina K",
+  "Hipertiroidismo",
+  "Hemocromatosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las neoplasias mieloproliferativas son el factor de riesgo más frecuente en las series occidentales; se busca la mutación JAK2 V617F.",
+ "pearl": "La hemoconcentración puede quedar enmascarada por la hipertensión portal.",
+ "trap": "Atribuir todo a los anticonceptivos y no estudiar más.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Etiología",
+   "texto": "the most common risk factor was MPNs"
+  },
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Mutación",
+   "texto": "JAK2 V617F mutation positive"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: con estudio de JAK2.",
+  "No: favorece sangrado, no trombosis.",
+  "No: no es causa típica.",
+  "No: produce sobrecarga de hierro, no trombosis venosa."
+ ]
+},
+{
+ "id": "mi-c1148",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Budd-Chiari: primario o secundario",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con obstrucción del drenaje hepático causada por <span class='hy'>compresión de un quiste hidatídico</span> grande. ¿Cómo se clasifica?",
+ "options": [
+  "Budd-Chiari primario",
+  "Budd-Chiari secundario",
+  "Síndrome de obstrucción sinusoidal",
+  "Hepatopatía congestiva cardíaca"
+ ],
+ "correct": 1,
+ "whyCorrect": "El Budd-Chiari secundario se debe a invasión tumoral, lesión quirúrgica o compresión extrínseca, como quistes hidatídicos o poliquistosis.",
+ "pearl": "El primario suele asociarse a trombofilias y neoplasias mieloproliferativas.",
+ "trap": "Buscar trombofilia como única explicación cuando hay compresión.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Secundario",
+   "texto": "extrinsic compression due to hydatid cysts or polycystic liver disease"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay una causa externa.",
+  "Correcta: compresión extrínseca.",
+  "No: afecta los sinusoides, no esta compresión.",
+  "No: la causa no es cardíaca."
+ ]
+},
+{
+ "id": "mi-c1149",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: tratamiento inicial",
+ "difficulty": "basica",
+ "src": "ajg_budd26",
+ "vignette": "Paciente estable con Budd-Chiari recién diagnosticado y función hepática conservada. ¿Cuál es el <span class='hy'>primer escalón</span> del tratamiento?",
+ "options": [
+  "Trasplante hepático",
+  "Derivación portosistémica transyugular",
+  "Anticoagulación",
+  "Diuréticos como única medida"
+ ],
+ "correct": 2,
+ "whyCorrect": "El manejo es escalonado: primero anticoagulación, luego derivación portosistémica y finalmente trasplante.",
+ "pearl": "En la falla hepática aguda el escalonamiento puede no servir.",
+ "trap": "Saltar a un procedimiento invasivo sin anticoagular.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Escalones",
+   "texto": "starting with anticoagulation followed by portosystemic shunting and liver transplantation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el último escalón.",
+  "No: es para quien no responde.",
+  "Correcta: se inicia de entrada.",
+  "No: no tratan la trombosis."
+ ]
+},
+{
+ "id": "mi-c1150",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: ascitis refractaria",
+ "difficulty": "dificil",
+ "src": "ajg_budd26",
+ "vignette": "Paciente anticoagulado correctamente que persiste con <span class='hy'>ascitis refractaria</span>; la angioplastia no fue posible. ¿Qué sigue?",
+ "options": [
+  "Aumentar la dosis de anticoagulante",
+  "Suspender la anticoagulación",
+  "Paracentesis cada semana de forma indefinida",
+  "Derivación portosistémica transyugular"
+ ],
+ "correct": 3,
+ "whyCorrect": "La derivación transyugular está indicada ante falla del tratamiento médico o la angioplastia, ascitis refractaria o sangrado por várices.",
+ "pearl": "El trasplante queda para falla de la derivación o falla hepática.",
+ "trap": "Quedarse en paracentesis repetidas.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Derivación",
+   "texto": "Failure of medical (or angioplasty) treatment, refractory ascites, variceal bleeding"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no descomprime el hígado.",
+  "No: aumenta la retrombosis.",
+  "No: es paliativa y no resuelve.",
+  "Correcta: descomprime el sistema portal."
+ ]
+},
+{
+ "id": "mi-c1151",
+ "tipo": "datos",
+ "topic": "Hepatología · Budd-Chiari: duración de la anticoagulación",
+ "difficulty": "residencia",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Budd-Chiari que mejoró y pregunta cuánto tiempo seguirá anticoagulado. ¿Qué le respondes en la <span class='hy'>mayoría</span> de los casos?",
+ "options": [
+  "Durante 3 meses",
+  "Durante 6 meses",
+  "Durante 12 meses",
+  "De por vida"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría, incluidos los trasplantados, requiere anticoagulación de por vida por el alto riesgo de recurrencia.",
+ "pearl": "Se usa heparina de bajo peso molecular seguida de antagonistas de vitamina K; los anticoagulantes directos se usan cada vez más.",
+ "trap": "Tratarlo como una trombosis venosa provocada.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Duración",
+   "texto": "will need lifelong anticoagulation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "No: es insuficiente.",
+  "No: el riesgo persiste.",
+  "Correcta: el riesgo de recurrencia es alto."
+ ]
+},
+{
+ "id": "mi-c1152",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: vigilancia",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Paciente con Budd-Chiari <span class='hy'>crónico</span> estable desde hace años, con múltiples nódulos regenerativos. ¿Qué vigilancia requiere?",
+ "options": [
+  "Ninguna, los nódulos son benignos",
+  "Biopsia anual de todos los nódulos",
+  "Vigilancia de hepatocarcinoma",
+  "Antígeno carcinoembrionario aislado"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la forma crónica se recomienda vigilar hepatocarcinoma con imagen y alfafetoproteína; una lesión sospechosa se biopsia.",
+ "pearl": "Nódulo de 3 cm o más, cambios de imagen o alza de alfafetoproteína son señales de alarma.",
+ "trap": "Asumir que todo nódulo es regenerativo.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Vigilancia",
+   "texto": "HCC surveillance should be performed in those with chronic BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede aparecer hepatocarcinoma.",
+  "No: solo las lesiones sospechosas.",
+  "Correcta: imagen más alfafetoproteína.",
+  "No: no es el marcador."
+ ]
+},
+{
+ "id": "mi-c1153",
+ "tipo": "conducta",
+ "topic": "Hepatología · Budd-Chiari: embarazo",
+ "difficulty": "avanzada",
+ "src": "ajg_budd26",
+ "vignette": "Mujer con Budd-Chiari estable y anticoagulada que desea embarazarse. ¿Qué consejo es correcto?",
+ "options": [
+  "El embarazo está contraindicado",
+  "Puede embarazarse, con vigilancia estrecha",
+  "Debe suspender toda anticoagulación",
+  "Requiere cesárea electiva por la enfermedad"
+ ],
+ "correct": 1,
+ "whyCorrect": "El embarazo no está contraindicado; los resultados maternos son favorables, los fetales siguen siendo pobres, y se prefiere el parto vaginal.",
+ "pearl": "La heparina de bajo peso molecular se considera segura en el embarazo.",
+ "trap": "Indicar cesárea, que aumenta sangrado y trombosis.",
+ "cita": [
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Embarazo",
+   "texto": "Pregnancy is not contraindicated in those with BCS"
+  },
+  {
+   "donde": "Revisión de síndrome de Budd-Chiari (American Journal of Gastroenterology, 2026), Parto",
+   "texto": "vaginal delivery should be encouraged in BCS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no lo está.",
+  "Correcta: con riesgo fetal explicado.",
+  "No: el riesgo de trombosis es alto.",
+  "No: se prefiere la vía vaginal."
+ ]
+},
+{
+ "id": "mi-c1154",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma indeterminada",
+ "difficulty": "basica",
+ "src": "abd_lepra22",
+ "vignette": "Niño de zona endémica con una <span class='hy'>mácula hipocrómica única con sensibilidad disminuida</span> y menos vello, sin otro hallazgo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Lepra indeterminada",
+  "Pitiriasis alba",
+  "Vitíligo segmentario",
+  "Pitiriasis versicolor"
+ ],
+ "correct": 0,
+ "whyCorrect": "La forma indeterminada suele ser una mácula hipocrómica con sensibilidad reducida, a veces con hipohidrosis o menos vello.",
+ "pearl": "Puede curar sola o evolucionar a las formas clásicas según la respuesta inmune.",
+ "trap": "Tratar como dermatitis sin explorar la sensibilidad.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Inicial",
+   "texto": "a small hypochromic macule with reduced sensitivity"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la hipoestesia la delata.",
+  "No: no altera la sensibilidad.",
+  "No: es acrómico y con sensibilidad normal.",
+  "No: descama y la sensibilidad está intacta."
+ ]
+},
+{
+ "id": "mi-c1155",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma tuberculoide",
+ "difficulty": "residencia",
+ "src": "abd_lepra22",
+ "vignette": "Adulto con <span class='hy'>dos placas anulares bien delimitadas</span>, anestésicas y sin vello; la biopsia muestra granulomas bien formados sin bacilos. ¿Qué forma es?",
+ "options": [
+  "Lepromatosa",
+  "Indeterminada",
+  "Borderline lepromatosa",
+  "Tuberculoide"
+ ],
+ "correct": 3,
+ "whyCorrect": "La tuberculoide cursa con una a cinco placas bien definidas, pérdida de sensibilidad y granulomas organizados con pocos o ningún bacilo.",
+ "pearl": "Refleja una respuesta celular Th1 fuerte.",
+ "trap": "Esperar muchos bacilos en toda lepra.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Tuberculoide",
+   "texto": "Tuberculoid leprosy has well-defined granulomas"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene múltiples lesiones y muchos bacilos.",
+  "No: es una mácula mal definida sin granulomas.",
+  "No: es de polo multibacilar.",
+  "Correcta: pocas lesiones, paucibacilar."
+ ]
+},
+{
+ "id": "mi-c1156",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: forma lepromatosa",
+ "difficulty": "residencia",
+ "src": "abd_lepra22",
+ "vignette": "Hombre con numerosas lesiones <span class='hy'>bilaterales</span>, nódulos e induración difusa de cara y orejas; la biopsia muestra macrófagos vacuolados repletos de bacilos. ¿Qué forma es?",
+ "options": [
+  "Tuberculoide",
+  "Borderline tuberculoide",
+  "Lepromatosa",
+  "Indeterminada"
+ ],
+ "correct": 2,
+ "whyCorrect": "La lepromatosa tiene lesiones extensas y simétricas, predilección por zonas frías, células de Virchow y abundantes bacilos.",
+ "pearl": "Predomina la respuesta humoral Th2.",
+ "trap": "Confundirla con linfoma o dermatofibromas.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Lepromatosa",
+   "texto": "individuals with lepromatous leprosy have a large number of lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son pocas y sin bacilos.",
+  "No: cinco a diez lesiones, mejor contenidas.",
+  "Correcta: polo multibacilar.",
+  "No: es una lesión mínima."
+ ]
+},
+{
+ "id": "mi-c1157",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: reacción tipo 1",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Paciente con lepra borderline en tratamiento: sus placas se vuelven <span class='hy'>eritematosas y edematosas</span> y aparece dolor en el nervio cubital con pérdida de fuerza. ¿Qué es?",
+ "options": [
+  "Recaída por resistencia",
+  "Farmacodermia por rifampicina",
+  "Eritema nudoso leproso",
+  "Reacción reversa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción reversa es de inicio súbito en pacientes borderline, con empeoramiento de lesiones previas, aparición de nuevas y neuritis.",
+ "pearl": "Requiere tratamiento inmediato para evitar secuelas neurales.",
+ "trap": "Interpretarla como fracaso y suspender el tratamiento.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Reacción reversa",
+   "texto": "reversal reaction (RR) typically occurs in borderline patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la recaída es lenta e insidiosa.",
+  "No: no produce neuritis focal.",
+  "No: cursa con nódulos nuevos dolorosos y fiebre.",
+  "Correcta: hipersensibilidad tipo IV."
+ ]
+},
+{
+ "id": "mi-c1158",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Lepra: eritema nudoso leproso",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Hombre con lepra lepromatosa que desarrolla de forma brusca <span class='hy'>nódulos eritematosos dolorosos</span> en cara, tronco y extremidades, con fiebre y artritis. ¿Qué tiene?",
+ "options": [
+  "Reacción reversa",
+  "Eritema nudoso clásico",
+  "Eritema nudoso leproso",
+  "Vasculitis por dapsona"
+ ],
+ "correct": 2,
+ "whyCorrect": "El eritema nudoso leproso aparece en pacientes multibacilares con nódulos dolorosos de distribución amplia y compromiso sistémico.",
+ "pearl": "A diferencia del eritema nudoso clásico, no se limita a las piernas.",
+ "trap": "Llamarlo eritema nudoso común.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Eritema nudoso",
+   "texto": "is diagnosed when a multibacillary patient (BB, BL, or LL) abruptly develops erythematous papulonodular lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de formas borderline y empeora placas previas.",
+  "No: se limita a miembros inferiores.",
+  "Correcta: típico de multibacilares.",
+  "No: no explica el patrón en lepromatosa."
+ ]
+},
+{
+ "id": "mi-c1159",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: mecanismo de la reacción reversa",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "¿Qué mecanismo de hipersensibilidad explica la <span class='hy'>reacción reversa</span> de la lepra?",
+ "options": [
+  "Tipo I, mediada por IgE",
+  "Tipo II, citotóxica",
+  "Tipo III, por inmunocomplejos",
+  "Tipo IV, celular"
+ ],
+ "correct": 3,
+ "whyCorrect": "La reacción reversa es una hipersensibilidad tipo IV por exacerbación de la respuesta celular contra el bacilo, con daño neural.",
+ "pearl": "El eritema nudoso leproso se relaciona con depósito de inmunocomplejos.",
+ "trap": "Intercambiar los mecanismos de las dos reacciones.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Mecanismo",
+   "texto": "RR is a type IV hypersensitivity reaction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no participa la IgE.",
+  "No: no hay citotoxicidad por anticuerpos.",
+  "No: se asocia al eritema nudoso leproso.",
+  "Correcta: es celular."
+ ]
+},
+{
+ "id": "mi-c1160",
+ "tipo": "conducta",
+ "topic": "Infectología · Lepra: diagnóstico",
+ "difficulty": "basica",
+ "src": "abd_lepra22",
+ "vignette": "Contacto de un caso con lesiones compatibles en zona endémica. ¿En qué se basa hoy principalmente el <span class='hy'>diagnóstico</span>?",
+ "options": [
+  "En una serología estandarizada",
+  "En la clínica dermatoneurológica",
+  "En el cultivo del bacilo",
+  "En la intradermorreacción de Mitsuda"
+ ],
+ "correct": 1,
+ "whyCorrect": "No hay prueba serológica estandarizada; el control se basa en el diagnóstico clínico precoz y el tratamiento, con apoyo de bacilosopia e histología.",
+ "pearl": "La PCR ayuda en casos difíciles.",
+ "trap": "Descartar la enfermedad por una serología negativa.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Control",
+   "texto": "based on early clinical diagnosis and treatment only"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está estandarizada.",
+  "Correcta: es la base.",
+  "No: el bacilo no crece en cultivo convencional.",
+  "No: no sirve para diagnosticar."
+ ]
+},
+{
+ "id": "mi-c1161",
+ "tipo": "conducta",
+ "topic": "Infectología · Lepra: serología en contactos",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "Contacto asintomático con prueba rápida <span class='hy'>anti-PGL-1 positiva</span> y examen dermatoneurológico normal. ¿Qué haces?",
+ "options": [
+  "Seguimiento anual",
+  "Iniciar poliquimioterapia completa",
+  "Biopsiar piel sana",
+  "Declararlo enfermo y aislar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un resultado positivo no equivale a lepra; sin alteraciones clínicas se sigue anualmente por si aparecen lesiones.",
+ "pearl": "En zonas endémicas puede reflejar infección subclínica.",
+ "trap": "Tratar un resultado serológico aislado.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Contactos",
+   "texto": "should be followed annually for the appearance of lesions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: vigilancia clínica.",
+  "No: no hay enfermedad demostrada.",
+  "No: sin lesión no hay qué biopsiar.",
+  "No: la prueba no define enfermedad."
+ ]
+},
+{
+ "id": "mi-c1162",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: PCR",
+ "difficulty": "avanzada",
+ "src": "abd_lepra22",
+ "vignette": "En un paciente <span class='hy'>paucibacilar</span> con bacilosopia negativa, ¿cómo se comporta la PCR para M. leprae frente a las formas multibacilares?",
+ "options": [
+  "Su sensibilidad aumenta",
+  "Su sensibilidad disminuye",
+  "Su especificidad cae a la mitad",
+  "No cambia en nada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sensibilidad baja de alrededor de 72% en multibacilares a 45% en paucibacilares, con especificidad estable.",
+ "pearl": "Una PCR negativa no descarta la forma paucibacilar.",
+ "trap": "Usar la PCR para descartar.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), PCR",
+   "texto": "In paucibacillary patients, the sensitivity decreases to 45%, but specificity remains stable"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay menos bacilos.",
+  "Correcta: cae a cerca de 45%.",
+  "No: la especificidad se mantiene.",
+  "No: la sensibilidad sí cambia."
+ ]
+},
+{
+ "id": "mi-c1163",
+ "tipo": "datos",
+ "topic": "Infectología · Lepra: incubación",
+ "difficulty": "dificil",
+ "src": "abd_lepra22",
+ "vignette": "Un paciente con lepra <span class='hy'>lepromatosa</span> niega contactos recientes. ¿Cuál es el período de incubación promedio estimado para esta forma?",
+ "options": [
+  "2 años",
+  "4 años",
+  "6 años",
+  "10 años"
+ ],
+ "correct": 3,
+ "whyCorrect": "El período de incubación va de meses a décadas, con un promedio estimado de 10 años en la lepromatosa y 4 en la tuberculoide.",
+ "pearl": "La duplicación muy lenta del bacilo dificulta rastrear la exposición.",
+ "trap": "Buscar solo exposiciones recientes.",
+ "cita": [
+  {
+   "donde": "Revisión de lepra: clínica e inmunopatología (Anais Brasileiros de Dermatologia, 2022), Incubación",
+   "texto": "with an estimated average time of 10 years for the lepromatous form and four years for the tuberculoid form"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado corto.",
+  "No: es el promedio de la forma tuberculoide.",
+  "No: no es el promedio descrito.",
+  "Correcta: promedio de la lepromatosa."
+ ]
 }
 ],
   "fichas": [

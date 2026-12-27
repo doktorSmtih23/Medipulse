@@ -7445,6 +7445,347 @@ MP_CONTENIDO.agregar({
   "Correcta: no hay complicaciones.",
   "No: no hay sangrado que embolizar."
  ]
+},
+{
+ "id": "cir-c241",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: prueba de elección",
+ "difficulty": "basica",
+ "src": "bjr_piloro22",
+ "vignette": "Lactante de 5 semanas con <span class='hy'>vómito no bilioso en proyectil</span> después de cada toma, queda con hambre y no gana peso. No se palpa ninguna masa. ¿Qué estudio solicita para confirmar la sospecha?",
+ "options": [
+  "Ecografía abdominal del píloro",
+  "Radiografía simple de abdomen",
+  "Serie gastroduodenal con contraste",
+  "Tomografía abdominal con contraste"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ecografía, hecha por personal con experiencia, es un método válido, no invasivo y permite observar directamente el canal pilórico.",
+ "pearl": "El contraste digestivo se reserva para cuando la ecografía no define.",
+ "trap": "Pedir primero un estudio con radiación porque no se palpa la oliva.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de diagnóstico de la estenosis pilórica (British Journal of Radiology, 2022), Discusión",
+   "texto": "ultrasonography by an experienced ultrasonographer or (pediatric) radiologist is a valid method to diagnose IHPS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ve el canal pilórico y no irradia.",
+  "No: se considera obsoleta para este diagnóstico.",
+  "No: irradia y queda para ecografía no diagnóstica.",
+  "No: no tiene un papel en esta sospecha."
+ ]
+},
+{
+ "id": "cir-c242",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: grosor muscular",
+ "difficulty": "residencia",
+ "src": "bjr_piloro22",
+ "vignette": "Lactante de 6 semanas con vómito en proyectil. La ecografía muestra un <span class='hy'>músculo pilórico de 3,4 mm</span> de grosor, medido por un radiólogo con experiencia. ¿Cómo interpreta el hallazgo según la mejor evidencia agrupada?",
+ "options": [
+  "No confirma, porque el umbral útil es 4 mm",
+  "Apoya el diagnóstico de estenosis pilórica",
+  "No es interpretable sin una serie con contraste",
+  "Descarta el diagnóstico por estar bajo 5 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un punto de corte de 3 mm la sensibilidad y la especificidad agrupadas superan a las obtenidas con 4 mm.",
+ "pearl": "Con vómito compatible y ecografía positiva, el lactante pasa a corrección y cirugía.",
+ "trap": "Aferrarse al corte de 4 mm y dejar pasar el caso.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de diagnóstico de la estenosis pilórica (British Journal of Radiology, 2022), Discusión",
+   "texto": "We advise to use PMT ≥ 3 mm to confirm the diagnosis of IHPS."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el corte de 3 mm fue algo más exacto que 4 mm.",
+  "Correcta: supera el corte aconsejado de 3 mm.",
+  "No: la ecografía basta cuando es positiva.",
+  "No: ese umbral no es un criterio usado."
+ ]
+},
+{
+ "id": "cir-c243",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: oliva ausente",
+ "difficulty": "residencia",
+ "src": "bjr_piloro22",
+ "vignette": "Un interno descarta estenosis pilórica en un lactante con vómito en proyectil porque <span class='hy'>no palpó la oliva pilórica</span>. ¿Qué le responde?",
+ "options": [
+  "Que la palpación negativa la descarta con seguridad",
+  "Que la palpación es muy sensible en manos actuales",
+  "Que la oliva ausente no la descarta",
+  "Que basta repetir la palpación al día siguiente"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sensibilidad de la palpación varía ampliamente, es limitada y parece haber empeorado con los años.",
+ "pearl": "El signo clásico es útil si está, pero su ausencia no excluye nada.",
+ "trap": "Cerrar el diagnóstico diferencial con el examen físico solo.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de diagnóstico de la estenosis pilórica (British Journal of Radiology, 2022), Discusión",
+   "texto": "palpation of a pyloric ‘olive’ has limited sensitivity and that this appears to be worsening over time"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su sensibilidad es limitada y variable.",
+  "No: la sensibilidad ha ido disminuyendo.",
+  "Correcta: se necesita ecografía.",
+  "No: repetir el examen solo retrasa el diagnóstico."
+ ]
+},
+{
+ "id": "cir-c244",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: trastorno ácido-base",
+ "difficulty": "basica",
+ "src": "ajps_piloro22",
+ "vignette": "Lactante de 7 semanas con <span class='hy'>10 días de vómito en proyectil</span> y deshidratación, con estenosis pilórica confirmada. ¿Qué alteración metabólica espera encontrar?",
+ "options": [
+  "Acidosis metabólica con cloro y potasio altos",
+  "Acidosis metabólica con brecha aniónica alta",
+  "Alcalosis respiratoria con sodio muy elevado",
+  "Alcalosis metabólica con cloro y potasio bajos"
+ ],
+ "correct": 3,
+ "whyCorrect": "La pérdida de ácido clorhídrico produce deshidratación y alcalosis metabólica hipoclorémica e hipopotasémica.",
+ "pearl": "El cloro bajo limita la excreción de bicarbonato y sostiene la alcalosis.",
+ "trap": "Suponer acidosis por ser un niño deshidratado que vomita.",
+ "cita": [
+  {
+   "donde": "Estudio de corrección metabólica preoperatoria en estenosis pilórica (African Journal of Paediatric Surgery, 2022), Introducción",
+   "texto": "Loss of hydrochloric acid (HCl) leads to dehydration and metabolic alkalosis with hypochloraemia and hypokalaemia."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se pierde ácido y el cloro baja.",
+  "No: el trastorno primario es una alcalosis.",
+  "No: el origen no es ventilatorio.",
+  "Correcta: es el patrón por pérdida gástrica."
+ ]
+},
+{
+ "id": "cir-c245",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: primer paso",
+ "difficulty": "residencia",
+ "src": "ajps_piloro22",
+ "vignette": "Lactante de 6 semanas con ecografía positiva. Tiene <span class='hy'>pH 7,56, cloro 82 mmol/L y bicarbonato 36 mmol/L</span>, con signos de deshidratación. ¿Cuál es la conducta?",
+ "options": [
+  "Reanimar con líquidos IV y corregir electrolitos antes de operar",
+  "Llevar a piloromiotomía de urgencia en las próximas dos horas",
+  "Iniciar bicarbonato de sodio y operar en cuanto suba el sodio",
+  "Dar fórmula espesada por sonda y diferir la cirugía un mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La cirugía no es una urgencia inmediata: primero se restituyen líquidos y se corrigen cloro y potasio hasta normalizar el estado ácido-base.",
+ "pearl": "Se recomienda reposición IV apropiada antes de la corrección quirúrgica.",
+ "trap": "Operar de inmediato a un lactante alcalótico.",
+ "cita": [
+  {
+   "donde": "Estudio de corrección metabólica preoperatoria en estenosis pilórica (African Journal of Paediatric Surgery, 2022), Introducción",
+   "texto": "Appropriate fluid resuscitation with intravenous (IV) 0.45% saline is required before corrective surgery."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la corrección metabólica precede a la cirugía.",
+  "No: la anestesia en alcalosis franca es riesgosa.",
+  "No: el bicarbonato agravaría la alcalosis.",
+  "No: la obstrucción no se resuelve con la dieta."
+ ]
+},
+{
+ "id": "cir-c246",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: listo para cirugía",
+ "difficulty": "dificil",
+ "src": "ajps_piloro22",
+ "vignette": "Lactante con estenosis pilórica en reposición IV, hospitalizado en un centro que exige <span class='hy'>corrección metabólica antes de anestesiar</span>. ¿Con cuál control de gases y electrolitos puede programarse la cirugía?",
+ "options": [
+  "pH 7,44, bicarbonato 25, cloro 101, potasio normal",
+  "pH 7,46, bicarbonato 34, cloro 99, potasio normal",
+  "pH 7,48, bicarbonato 27, cloro 84, potasio normal",
+  "pH 7,56, bicarbonato 25, cloro 101, potasio normal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el estudio se operaba con pH menor de 7,5, bicarbonato menor de 28 mmol/L, cloro mayor de 95 mmol/L y potasio normal.",
+ "pearl": "Basta un parámetro fuera de meta para seguir reponiendo.",
+ "trap": "Fijarse solo en el pH y pasar por alto cloro o bicarbonato.",
+ "cita": [
+  {
+   "donde": "Estudio de corrección metabólica preoperatoria en estenosis pilórica (African Journal of Paediatric Surgery, 2022), Métodos",
+   "texto": "surgery was only carried out when metabolic derangements were within acceptable range, i.e., pH below 7.5, serum bicarbonate <28 mmol/L, chloride level more than 95 mmol/l and a normal serum potassium."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: todos los parámetros están en meta.",
+  "No: el bicarbonato sigue alto.",
+  "No: el cloro sigue bajo.",
+  "No: el pH aún está alcalótico."
+ ]
+},
+{
+ "id": "cir-c247",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: papel del cloro",
+ "difficulty": "residencia",
+ "src": "ajps_piloro22",
+ "vignette": "En un lactante con estenosis pilórica y alcalosis hipoclorémica se discute la reposición. ¿Qué aporte es el que <span class='hy'>permite revertir la alcalosis</span>?",
+ "options": [
+  "El aporte de bicarbonato de sodio",
+  "El aporte suficiente de cloro",
+  "El aporte de gluconato de calcio",
+  "El aporte de agua libre sin sales"
+ ],
+ "correct": 1,
+ "whyCorrect": "La reposición de cloro permite excretar bicarbonato y revierte las alteraciones electrolíticas por pérdida de contenido gástrico.",
+ "pearl": "El cloro total administrado se correlacionó con la rapidez de la corrección.",
+ "trap": "Corregir solo volumen sin reponer cloro.",
+ "cita": [
+  {
+   "donde": "Estudio de corrección metabólica preoperatoria en estenosis pilórica (African Journal of Paediatric Surgery, 2022), Introducción",
+   "texto": "chloride administration can reverse the pattern of electrolyte abnormalities and metabolic alkalosis associated with loss of gastric content."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumentaría la alcalosis que se quiere corregir.",
+  "Correcta: sin cloro no se excreta el bicarbonato.",
+  "No: no actúa sobre la alcalosis.",
+  "No: no repone el ion perdido y diluye el sodio."
+ ]
+},
+{
+ "id": "cir-c248",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: tratamiento definitivo",
+ "difficulty": "basica",
+ "src": "pedrep_piloro25",
+ "vignette": "Lactante de 5 semanas con estenosis pilórica, ya <span class='hy'>hidratado y con electrolitos normales</span>. Los padres preguntan cuál es el tratamiento definitivo. ¿Qué les indica?",
+ "options": [
+  "Piloroplastia con resección",
+  "Gastroyeyunostomía",
+  "Piloromiotomía",
+  "Dilatación endoscópica con balón"
+ ],
+ "correct": 2,
+ "whyCorrect": "La piloromiotomía, que abre longitudinalmente la capa seromuscular hipertrófica, es el estándar de manejo.",
+ "pearl": "Puede hacerse abierta o por laparoscopia.",
+ "trap": "Proponer resecar o derivar cuando basta seccionar el músculo.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de piloromiotomía laparoscópica y abierta (Pediatric Reports, 2025), Introducción",
+   "texto": "which is the gold standard for managing children with IHPS"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere resecar el píloro.",
+  "No: es una derivación innecesaria.",
+  "Correcta: es el tratamiento de referencia.",
+  "No: no es el manejo de referencia."
+ ]
+},
+{
+ "id": "cir-c249",
+ "tipo": "datos",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: vía laparoscópica",
+ "difficulty": "residencia",
+ "src": "pedrep_piloro25",
+ "vignette": "Se comparan las dos vías de piloromiotomía para un lactante en un centro con poca experiencia laparoscópica. ¿Qué desventaja mostró la <span class='hy'>laparoscopia</span> frente a la cirugía abierta?",
+ "options": [
+  "Más infecciones de la herida operatoria",
+  "Más horas hasta la alimentación plena",
+  "Mayor tasa de piloromiotomía incompleta",
+  "Más reintervenciones con diferencia clara"
+ ],
+ "correct": 2,
+ "whyCorrect": "La laparoscopia logró alimentación plena antes y tuvo menos infección de herida, pero más miotomías incompletas.",
+ "pearl": "La experiencia del cirujano pesa en la elección de la vía.",
+ "trap": "Creer que la vía mínimamente invasiva gana en todos los desenlaces.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de piloromiotomía laparoscópica y abierta (Pediatric Reports, 2025), Conclusiones",
+   "texto": "LP is associated with a higher incidence of incomplete pyloromyotomy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la laparoscopia tuvo menos infecciones.",
+  "No: la laparoscopia la logró más pronto.",
+  "Correcta: es su principal desventaja.",
+  "No: la diferencia no fue significativa."
+ ]
+},
+{
+ "id": "cir-c250",
+ "tipo": "diagnostico",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: vómito posoperatorio",
+ "difficulty": "dificil",
+ "src": "pedrep_piloro25",
+ "vignette": "Lactante operado por laparoscopia hace 10 días. Persiste con <span class='hy'>vómito en proyectil tras cada toma, sin ganar peso</span>, con herida sana y abdomen blando. ¿Qué causa de reintervención debe sospechar primero?",
+ "options": [
+  "Hernia incisional encarcelada",
+  "Piloromiotomía incompleta",
+  "Infección del sitio operatorio",
+  "Seroma de la pared abdominal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las miotomías incompletas fueron la principal razón de reintervención, y se concentraron en la vía laparoscópica.",
+ "pearl": "El vómito leve aislado puede verse tras la cirugía; la persistencia sin ganancia de peso obliga a estudiar.",
+ "trap": "Atribuir un vómito obstructivo persistente a la herida.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de piloromiotomía laparoscópica y abierta (Pediatric Reports, 2025), Discusión",
+   "texto": "Ten out of sixteen reoperations were due to incomplete pyloromyotomies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: daría una masa dolorosa en la herida.",
+  "Correcta: la obstrucción persiste.",
+  "No: la herida está sana.",
+  "No: no produce obstrucción gástrica."
+ ]
+},
+{
+ "id": "cir-c251",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Estenosis pilórica: ecografía negativa",
+ "difficulty": "avanzada",
+ "src": "bjr_piloro22",
+ "vignette": "Prematuro pequeño para su edad, con vómito en proyectil que persiste; la <span class='hy'>primera ecografía no cumple criterios</span> de estenosis pilórica. Está estable. ¿Qué conducta es la adecuada?",
+ "options": [
+  "Descartar la estenosis y dar de alta con fórmula",
+  "Llevar a cirugía exploratoria sin más estudios",
+  "Pedir tomografía abdominal para aclarar el caso",
+  "Repetir la ecografía en un par de días"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los lactantes con bajo peso o poca edad pueden no alcanzar todavía los criterios, por lo que se sugiere repetir la ecografía.",
+ "pearl": "Los puntos de corte se derivan sobre todo de nacidos a término.",
+ "trap": "Dar por excluido el diagnóstico con una sola ecografía en un prematuro.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de diagnóstico de la estenosis pilórica (British Journal of Radiology, 2022), Discusión",
+   "texto": "infants with low (birth)weight and age might not meet the diagnostic criteria and suggest in these cases repeated sonography after a couple of days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la prueba inicial puede ser falsamente negativa.",
+  "No: no se opera sin diagnóstico.",
+  "No: la tomografía no tiene papel aquí.",
+  "Correcta: el músculo puede engrosar después."
+ ]
 }
 ],
   "fichas": [
