@@ -1987,6 +1987,270 @@ MP_CONTENIDO.agregar({
   "No: no justifica abandonar la sospecha.",
   "Correcta: la prueba es limitada."
  ]
+},
+{
+ "id": "tox-c62",
+ "tipo": "diagnostico",
+ "topic": "Alcoholes tóxicos · Etilenglicol: reconocer la intoxicación",
+ "difficulty": "residencia",
+ "src": "extrip_eg23",
+ "vignette": "Hombre que llega con marcha atáxica, como embriagado, tras ingerir un líquido de su taller. Horas después tiene acidosis metabólica con brecha aniónica alta, lesión renal y <span class='hy'>cristales de oxalato de calcio</span> en la orina. ¿Qué tóxico sospechas?",
+ "options": [
+  "Etilenglicol",
+  "Metanol",
+  "Alcohol isopropílico",
+  "Salicilatos"
+ ],
+ "correct": 0,
+ "whyCorrect": "Empieza como una embriaguez; al metabolizarse aparece acidosis y el oxalato de calcio se deposita en los tejidos y lesiona el riñón.",
+ "pearl": "Embriaguez + acidosis con brecha alta + oxalato de calcio: etilenglicol.",
+ "trap": "Quedarse en «embriaguez» y no pedir gases ni uroanálisis.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: clínica",
+   "texto": "The initial clinical manifestations of EG poisoning mimic those of ethanol ingestion, namely inebriation and ataxia."
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: oxalato",
+   "texto": "deposition of calcium oxalate crystals in tissues causes AKI and neurological complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: explica acidosis, cristales y lesión renal.",
+  "No: su daño característico es visual, sin oxalato.",
+  "No: da cetosis sin acidosis con brecha alta.",
+  "No: no produce cristales de oxalato de calcio."
+ ]
+},
+{
+ "id": "tox-c63",
+ "tipo": "conducta",
+ "topic": "Alcoholes tóxicos · Etilenglicol: antídoto de elección",
+ "difficulty": "basica",
+ "src": "extrip_eg23",
+ "vignette": "Mujer que ingirió anticongelante hace 1 hora. Está alerta, con función renal normal, y hay disponibilidad de antídotos y diálisis. ¿Qué <span class='hy'>antídoto de elección</span> inicias?",
+ "options": [
+  "Etanol",
+  "Fomepizol",
+  "Flumazenil",
+  "Azul de metileno"
+ ],
+ "correct": 1,
+ "whyCorrect": "El fomepizol ha reemplazado en gran medida al etanol; ambos compiten por la alcohol deshidrogenasa y frenan la formación de metabolitos tóxicos.",
+ "pearl": "Etilenglicol: bloquear la alcohol deshidrogenasa, de preferencia con fomepizol.",
+ "trap": "Esperar a que aparezca la acidosis para dar el antídoto.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: fomepizol",
+   "texto": "has largely replaced ethanol as the antidote of choice for EG poisoning in many countries"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: mecanismo",
+   "texto": "Ethanol and fomepizole both compete with EG for ADH, so their administration prevents the metabolism of EG"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sirve, pero es la alternativa.",
+  "Correcta: es el antídoto preferido.",
+  "No: antagoniza benzodiacepinas, no alcoholes.",
+  "No: trata la metahemoglobinemia."
+ ]
+},
+{
+ "id": "tox-c64",
+ "tipo": "datos",
+ "topic": "Alcoholes tóxicos · Etilenglicol: metabolito de la acidosis",
+ "difficulty": "residencia",
+ "src": "extrip_eg23",
+ "vignette": "En una intoxicación por etilenglicol, el compuesto original es poco tóxico. ¿Qué metabolito contribuye principalmente a la <span class='hy'>acidemia</span>?",
+ "options": [
+  "Oxalato de calcio",
+  "Formiato",
+  "Glicolato",
+  "Acetoacetato"
+ ],
+ "correct": 2,
+ "whyCorrect": "El glicolato contribuye a la acidemia; el oxalato de calcio se deposita y causa lesión renal y neurológica.",
+ "pearl": "Glicolato: acidosis. Oxalato: cristales y daño renal.",
+ "trap": "Confundirlo con el formiato, propio del metanol.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: metabolitos",
+   "texto": "glycolate contributes to the acidemia, while deposition of calcium oxalate crystals in tissues causes AKI and neurological complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su efecto principal es depositarse en tejidos.",
+  "No: es el metabolito típico del metanol.",
+  "Correcta: es el ácido que más aporta.",
+  "No: es un cuerpo cetónico de la cetoacidosis."
+ ]
+},
+{
+ "id": "tox-c65",
+ "tipo": "conducta",
+ "topic": "Alcoholes tóxicos · Etilenglicol: indicación clínica de diálisis",
+ "difficulty": "residencia",
+ "src": "extrip_eg23",
+ "vignette": "Hombre con intoxicación confirmada por etilenglicol, que ya recibe fomepizol. Presenta una <span class='hy'>convulsión</span> y queda en coma. ¿Qué haces?",
+ "options": [
+  "Dar carbón activado en dosis repetidas",
+  "Continuar solo el fomepizol y vigilar",
+  "Cambiar el fomepizol por etanol intravenoso",
+  "Indicar tratamiento extracorpóreo (diálisis)"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los síntomas graves (coma, convulsiones o lesión renal aguda) son indicación recomendada de tratamiento extracorpóreo además del soporte.",
+ "pearl": "Coma, convulsiones o lesión renal aguda: diálisis.",
+ "trap": "Creer que con el antídoto ya no hace falta dializar.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: indicación",
+   "texto": "Recommend ECTR if there are severe clinical features (coma, seizures, or AKI)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sustituye la depuración extracorpórea.",
+  "No: el antídoto no retira los metabolitos ya formados.",
+  "No: cambiar de antídoto no retira el tóxico.",
+  "Correcta: la gravedad clínica obliga a dializar."
+ ]
+},
+{
+ "id": "tox-c66",
+ "tipo": "datos",
+ "topic": "Alcoholes tóxicos · Etilenglicol: brecha aniónica para dializar",
+ "difficulty": "dificil",
+ "src": "extrip_eg23",
+ "vignette": "Paciente con ingesta de etilenglicol, sin medición de glicolato. ¿Por encima de qué <span class='hy'>brecha aniónica calculada con potasio</span> se recomienda diálisis?",
+ "options": [
+  "12 mmol/L",
+  "18 mmol/L",
+  "23 mmol/L",
+  "27 mmol/L"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda con glicolato mayor de 12 mmol/L o brecha aniónica mayor de 27 mmol/L; entre 23 y 27 la recomendación es condicional.",
+ "pearl": "Brecha > 27: diálisis recomendada; 23–27: sugerida.",
+ "trap": "Tomar 12 como brecha, cuando es la cifra de glicolato.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: umbral",
+   "texto": "Recommend ECTR if glycolate concentration is > 12 mmol/L or anion gap > 27 mmol/L"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: condicional",
+   "texto": "Suggest ECTR if glycolate concentration 8–12 mmol/L or anion gap 23–27 mmol/L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: 12 mmol/L es el umbral de glicolato.",
+  "No: 18 mmol/L se usa para suspender la diálisis.",
+  "No: desde 23 solo se sugiere.",
+  "Correcta: por encima se recomienda dializar."
+ ]
+},
+{
+ "id": "tox-c67",
+ "tipo": "conducta",
+ "topic": "Alcoholes tóxicos · Etilenglicol: modalidad de diálisis",
+ "difficulty": "residencia",
+ "src": "extrip_eg23",
+ "vignette": "Hombre con intoxicación por etilenglicol, hemodinámicamente estable y sin edema cerebral, que requiere depuración. Hay <span class='hy'>todas las modalidades disponibles</span>. ¿Cuál eliges?",
+ "options": [
+  "Hemodiálisis intermitente",
+  "Terapia renal continua",
+  "Diálisis peritoneal",
+  "Hemoperfusión con carbón"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con todas las modalidades disponibles se recomienda la hemodiálisis intermitente; la terapia continua es la alternativa si no la hay.",
+ "pearl": "Etilenglicol: hemodiálisis intermitente primero.",
+ "trap": "Elegir la terapia continua por costumbre de cuidado intensivo.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: modalidad",
+   "texto": "we recommend using intermittent hemodialysis rather than any other type of ECTR"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la modalidad recomendada.",
+  "No: queda para cuando no hay intermitente.",
+  "No: depura mucho más lento.",
+  "No: el etilenglicol no se retira bien así."
+ ]
+},
+{
+ "id": "tox-c68",
+ "tipo": "conducta",
+ "topic": "Alcoholes tóxicos · Etilenglicol: cuándo suspender la diálisis",
+ "difficulty": "dificil",
+ "src": "extrip_eg23",
+ "vignette": "Paciente en hemodiálisis por etilenglicol, sin medición de glicolato. La <span class='hy'>brecha aniónica con potasio bajó de 30 a 16 mmol/L</span>. ¿Qué haces con la diálisis?",
+ "options": [
+  "Mantenerla hasta que la brecha sea menor de 8",
+  "Suspenderla, porque la brecha ya es menor de 18",
+  "Mantenerla hasta que desaparezcan los cristales",
+  "Mantenerla hasta completar 24 horas seguidas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda detener el tratamiento extracorpóreo cuando la brecha aniónica es menor de 18 mmol/L.",
+ "pearl": "Brecha < 18 mmol/L: suspender la diálisis.",
+ "trap": "Prolongar la diálisis por tiempo fijo.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: suspensión",
+   "texto": "We recommend stopping ECTR when the anion gap"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: cifra",
+   "texto": "Cessation of ECTR is recommended once the anion gap is < 18 mmol/L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese umbral no hace parte del criterio.",
+  "Correcta: ya cumple el criterio para detenerla.",
+  "No: la cristaluria no guía la suspensión.",
+  "No: no se define por un tiempo fijo."
+ ]
+},
+{
+ "id": "tox-c69",
+ "tipo": "diagnostico",
+ "topic": "Alcoholes tóxicos · Etilenglicol: lactato falsamente alto",
+ "difficulty": "dificil",
+ "src": "extrip_eg23",
+ "vignette": "Paciente con acidosis tras ingerir anticongelante. El analizador de gases reporta lactato muy alto, pero la <span class='hy'>medición del laboratorio central es casi normal</span>. ¿Cuál es la explicación más probable?",
+ "options": [
+  "El fomepizol genera lactato al metabolizarse",
+  "Hay isquemia intestinal que progresa rápidamente",
+  "El glicolato interfiere con la lectura de lactato",
+  "El oxalato de calcio bloquea el ciclo de Cori"
+ ],
+ "correct": 2,
+ "whyCorrect": "El glicolato elevado puede elevar falsamente el lactato en algunos analizadores; esa discrepancia se conoce como brecha de lactato.",
+ "pearl": "Lactato alto en un equipo y normal en otro: pensar en glicolato.",
+ "trap": "Tratar como choque o isquemia un artefacto de laboratorio.",
+ "cita": [
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: interferencia",
+   "texto": "An elevated glycolate concentration can falsely elevate the plasma lactate concentration on some analyzers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el fomepizol no produce ese artefacto.",
+  "No: el laboratorio central no la confirmaría normal.",
+  "Correcta: es una interferencia del analizador.",
+  "No: no explica la diferencia entre equipos."
+ ]
 }
 ],
   "fichas": [],

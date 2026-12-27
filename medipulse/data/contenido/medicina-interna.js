@@ -51677,6 +51677,433 @@ MP_CONTENIDO.agregar({
   "No: riesgo de daño neurológico.",
   "No: riesgo de daño neurológico."
  ]
+},
+{
+ "id": "mi-c1604",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: paracentesis al hospitalizar",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 57 años con cirrosis y ascitis conocida, hospitalizado por deshidratación. <span class='hy'>Está afebril y sin dolor abdominal</span>. ¿Qué haces con respecto a la ascitis?",
+ "options": [
+  "Pedir ecografía y puncionar si el líquido crece",
+  "Hacer paracentesis si aparece fiebre o dolor",
+  "Iniciar ceftriaxona empírica sin puncionar",
+  "Hacer paracentesis diagnóstica al ingreso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Hasta un tercio de las peritonitis bacterianas espontáneas cursan sin fiebre ni dolor; por eso se punciona a todo hospitalizado con cirrosis y ascitis.",
+ "pearl": "Cirrótico con ascitis que se hospitaliza: paracentesis, con o sin síntomas.",
+ "trap": "Esperar fiebre o dolor para puncionar.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: paracentesis",
+   "texto": "Up to one-third of patients with spontaneous bacterial peritonitis do not have fever or pain. Therefore, diagnostic paracentesis is recommended for all hospitalized patients with cirrhosis and ascites."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el volumen no indica si hay infección.",
+  "No: un tercio no presenta fiebre ni dolor.",
+  "No: trata sin diagnóstico y sin cultivo.",
+  "Correcta: detecta una infección que puede ser silenciosa."
+ ]
+},
+{
+ "id": "mi-c1605",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: profilaxis tras peritonitis bacteriana",
+ "difficulty": "residencia",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer de 61 años con cirrosis y ascitis termina el tratamiento de su <span class='hy'>primer episodio de peritonitis bacteriana espontánea</span>. Está asintomática. ¿Qué indicas al egreso?",
+ "options": [
+  "Un ciclo mensual de ceftriaxona intravenosa",
+  "Control clínico y paracentesis solo si hay fiebre",
+  "Infusiones semanales de albúmina sin antibiótico",
+  "Antibiótico oral supresivo de forma continuada"
+ ],
+ "correct": 3,
+ "whyCorrect": "Después del primer episodio se deja profilaxis secundaria con un antibiótico oral, como trimetoprim-sulfametoxazol o ciprofloxacino.",
+ "pearl": "Tras una peritonitis espontánea: profilaxis oral secundaria.",
+ "trap": "Dar de alta sin profilaxis porque ya está asintomática.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: profilaxis",
+   "texto": "After a first episode of spontaneous bacterial peritonitis, patients should receive secondary prophylaxis with suppressive oral antibiotics (eg, trimethoprim/sulfamethoxazole or ciprofloxacin)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la profilaxis recomendada es oral y continua.",
+  "No: deja al paciente sin prevenir la recurrencia.",
+  "No: la albúmina no reemplaza la profilaxis.",
+  "Correcta: es la profilaxis secundaria indicada."
+ ]
+},
+{
+ "id": "mi-c1606",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: albúmina en el hospitalizado sin indicación",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre hospitalizado con cirrosis y albúmina de <span class='hy'>2,6 g/dL</span>, sin peritonitis, síndrome hepatorrenal ni paracentesis de gran volumen. Proponen albúmina diaria hasta superar 3 g/dL. ¿Qué respondes?",
+ "options": [
+  "Indicarla, porque disminuye la mortalidad a 14 días",
+  "Indicarla, porque reduce las infecciones nosocomiales",
+  "Indicarla, porque previene la lesión renal aguda",
+  "No indicarla: no mejora desenlaces y da más edema"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un ensayo, llevar la albúmina por encima de 3 g/dL no redujo el desenlace compuesto de infección, disfunción renal o muerte y aumentó el edema pulmonar (4% contra 1%).",
+ "pearl": "La cifra de albúmina por sí sola no es indicación de infundirla.",
+ "trap": "Corregir un valor de laboratorio como si fuera un desenlace.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: ensayo",
+   "texto": "hospitalized patients with cirrhosis and albumin level less than 3.0 g/dL, albumin infusions (mean dose, 200 g) targeted to increase the albumin level to more than 3.0 g/dL did not improve the rate of a composite outcome (new infection, kidney dysfunction, or death) for up to 14 days"
+  },
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: edema",
+   "texto": "The rate of pulmonary edema (4% vs 1%) was higher for the albumin group."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no redujo la muerte a 14 días.",
+  "No: no redujo las infecciones nuevas.",
+  "No: no redujo la disfunción renal.",
+  "Correcta: sin beneficio y con más edema pulmonar."
+ ]
+},
+{
+ "id": "mi-c1607",
+ "tipo": "conducta",
+ "topic": "Hepatología · Cirrosis: TIPS preventivo tras sangrado variceal",
+ "difficulty": "dificil",
+ "src": "jama_cirrosis",
+ "vignette": "Hombre de 49 años con cirrosis <span class='hy'>Child-Pugh C de 11 puntos</span> y sangrado variceal agudo, controlado con fármaco vasoactivo, antibiótico y ligadura. ¿Qué intervención dentro de las primeras 72 horas ha mejorado la supervivencia al año?",
+ "options": [
+  "Infusión de octreótido prolongada por dos semanas",
+  "Segunda sesión de ligadura endoscópica programada",
+  "Escleroterapia de las várices que hayan quedado",
+  "Derivación portosistémica intrahepática (TIPS)"
+ ],
+ "correct": 3,
+ "whyCorrect": "En un ensayo en sangrado variceal agudo, el TIPS preventivo en las primeras 72 horas elevó la supervivencia al año de 61% a 86%.",
+ "pearl": "Alto riesgo tras sangrado variceal: pensar en TIPS temprano, sin esperar el resangrado.",
+ "trap": "Reservar el TIPS solo para cuando vuelve a sangrar.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: TIPS",
+   "texto": "in a randomized trial of 63 patients with acute variceal bleeding, preemptive TIPS within 72 h improved 1-y survival to 86% vs 61% for the control group"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el vasoactivo es de uso corto en el episodio.",
+  "No: es parte del manejo endoscópico, sin ese efecto probado.",
+  "No: no es la medida que mostró ese beneficio.",
+  "Correcta: mejoró la supervivencia en el ensayo."
+ ]
+},
+{
+ "id": "mi-c1608",
+ "tipo": "datos",
+ "topic": "Hepatología · Cirrosis: restricción de sodio en ascitis",
+ "difficulty": "basica",
+ "src": "jama_cirrosis",
+ "vignette": "Mujer con cirrosis y ascitis pregunta cuánta sal puede consumir. ¿Cuál es el <span class='hy'>límite diario de sodio</span> recomendado?",
+ "options": [
+  "Menos de 0,5 g al día",
+  "Menos de 2 g al día",
+  "Menos de 4 g al día",
+  "Menos de 6 g al día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda restringir el sodio a menos de 2 g al día porque una ingesta mayor se asocia a más ascitis; conviene vigilarlo para no desnutrir.",
+ "pearl": "Ascitis: sodio menor de 2 g al día, con vigilancia nutricional.",
+ "trap": "Restringir en exceso y empeorar la desnutrición.",
+ "cita": [
+  {
+   "donde": "Tapper EB, Parikh ND. JAMA 2023: sodio",
+   "texto": "Sodium restriction (<2 g/d) is recommended because greater intake may be associated with worse ascites."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tan estricto favorece la desnutrición.",
+  "Correcta: es el límite recomendado.",
+  "No: una ingesta mayor empeora la ascitis.",
+  "No: una ingesta mayor empeora la ascitis."
+ ]
+},
+{
+ "id": "mi-c1609",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: ANA negativo con alta sospecha",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer de 45 años con ojo y boca secos, artralgias y parotidomegalia intermitente. <span class='hy'>Los ANA son negativos</span> y la sospecha de Sjögren sigue siendo alta. ¿Qué haces?",
+ "options": [
+  "Pedir factor reumatoide como prueba definitiva",
+  "Descartar el diagnóstico y tratar la sequedad",
+  "Repetir los ANA en seis meses antes de decidir",
+  "Pedir el panel de antígenos extraíbles (ENA)"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con sospecha alta se miden los ENA (incluido anti-Ro) aunque los ANA sean negativos.",
+ "pearl": "ANA negativo no descarta Sjögren: pedir ENA.",
+ "trap": "Cerrar el estudio por un ANA negativo.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: ENA",
+   "texto": "Measure ENA even if the ANA is negative if there is a high index of suspicion of SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no confirma ni descarta Sjögren.",
+  "No: el ANA no excluye la enfermedad.",
+  "No: demora el estudio que sí aporta.",
+  "Correcta: puede detectar anti-Ro con ANA negativo."
+ ]
+},
+{
+ "id": "mi-c1610",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: biopsia cuando la serología no basta",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Hombre de 52 años con sequedad ocular y oral persistente. La clínica sugiere Sjögren, pero la <span class='hy'>serología es negativa</span> y no permite el diagnóstico. ¿Qué estudio aporta más?",
+ "options": [
+  "Resonancia magnética de la órbita",
+  "Biopsia de la glándula lagrimal principal",
+  "Gammagrafía ósea de cuerpo entero",
+  "Biopsia de glándula salival labial menor"
+ ],
+ "correct": 3,
+ "whyCorrect": "La biopsia de glándula salival labial menor se considera cuando no se puede diagnosticar solo con clínica y serología.",
+ "pearl": "Sin serología concluyente: biopsia labial.",
+ "trap": "Buscar el diagnóstico con imágenes o con biopsia lagrimal.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: biopsia",
+   "texto": "Consider a minor labial salivary gland biopsy to aid diagnosis in those with clinically suspected SD where the diagnosis cannot be made by clinical and serological features alone"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: lagrimal",
+   "texto": "There is currently insufficient evidence to routinely recommend lacrimal gland biopsy in SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define el diagnóstico de Sjögren.",
+  "No: no hay evidencia para pedirla de rutina.",
+  "No: no evalúa la enfermedad glandular.",
+  "Correcta: es el estudio histológico indicado."
+ ]
+},
+{
+ "id": "mi-c1611",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: tumefacción salival nueva",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren conocido consulta por un <span class='hy'>aumento de tamaño nuevo y persistente</span> de una parótida. ¿Qué haces?",
+ "options": [
+  "Tratar como parotiditis viral y observar",
+  "Iniciar pilocarpina y controlar en seis meses",
+  "Indicar corticoide oral por tiempo prolongado",
+  "Ampliar pronto el estudio por posible linfoma"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una tumefacción salival nueva obliga a estudiar pronto por el riesgo de linfoma de células B.",
+ "pearl": "Sjögren + masa o parótida que crece: descartar linfoma.",
+ "trap": "Atribuir todo crecimiento parotídeo a la actividad de la enfermedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: linfoma",
+   "texto": "Individuals with SD should be offered further investigation early if they present with new salivary gland swelling or other symptoms that might suggest the development of lymphoma"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es persistente y en un grupo de riesgo.",
+  "No: la pilocarpina trata la sequedad, no la masa.",
+  "No: puede enmascarar el diagnóstico.",
+  "Correcta: hay que descartar un linfoma."
+ ]
+},
+{
+ "id": "mi-c1612",
+ "tipo": "datos",
+ "topic": "Reumatología · Enfermedad de Sjögren: riesgo de linfoma",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Paciente con diagnóstico reciente de Sjögren pregunta por el riesgo de cáncer. ¿Cuál es el <span class='hy'>riesgo de linfoma de células B</span> a lo largo de la vida?",
+ "options": [
+  "Menos de 1 %",
+  "5 a 10 %",
+  "20 a 30 %",
+  "40 a 50 %"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las manifestaciones sistémicas incluyen linfoma de células B, con un riesgo de por vida de 5 a 10 %.",
+ "pearl": "Sjögren: 5–10 % de riesgo de linfoma en la vida.",
+ "trap": "Creer que es una enfermedad solo de sequedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: riesgo",
+   "texto": "B-cell lymphoma (5–10% lifetime risk)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: subestima el riesgo descrito.",
+  "Correcta: es el riesgo de por vida descrito.",
+  "No: sobrestima el riesgo descrito.",
+  "No: sobrestima mucho el riesgo."
+ ]
+},
+{
+ "id": "mi-c1613",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: primera medida para el ojo seco",
+ "difficulty": "basica",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren y sensación de arena en los ojos, sin tratamiento aún. ¿Qué indicas como <span class='hy'>primera medida</span> ocular?",
+ "options": [
+  "Tapones en los puntos lagrimales",
+  "Corticoide tópico de uso continuo",
+  "Colirio de suero autólogo",
+  "Lágrimas lubricantes sin preservantes"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se aconseja el uso regular de lubricante sin preservantes; suero, corticoide tópico y ciclosporina se reservan para quien persiste pese al manejo convencional.",
+ "pearl": "Empezar por lágrimas sin preservantes, con uso regular.",
+ "trap": "Saltar a terapias de segunda línea sin probar lo básico.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: lubricante",
+   "texto": "Advise regular use of a preservative free lubricating eye drop"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: corticoide",
+   "texto": "Topical steroid eye drops, under ophthalmic supervision, may be offered short term to individuals with ongoing persistent inflammation despite maximal management with conventional eye drops"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: requieren selección y pueden empeorar.",
+  "No: es de corto plazo y para casos persistentes.",
+  "No: es para síntomas que persisten pese a lo demás.",
+  "Correcta: es la base del manejo del ojo seco."
+ ]
+},
+{
+ "id": "mi-c1614",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: sequedad oral con función glandular",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Hombre con Sjögren y boca seca intensa pese a sustitutos de saliva. Conserva <span class='hy'>algo de flujo salival</span> y no tiene contraindicaciones. ¿Qué agregas?",
+ "options": [
+  "Metotrexato en dosis semanal",
+  "Un ciclo de rituximab intravenoso",
+  "Prednisona oral de mantenimiento",
+  "Un ensayo terapéutico con pilocarpina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con síntomas orales u oculares importantes y función glandular residual se considera un ensayo con pilocarpina (5 mg al día, subiendo hasta 5 mg tres o cuatro veces).",
+ "pearl": "Sequedad con glándula que aún responde: pilocarpina.",
+ "trap": "Usar inmunosupresores para tratar la sequedad.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: pilocarpina",
+   "texto": "Consider a trial of pilocarpine (5 mg once daily increasing to 5 mg tds/qds) in those with significant oral sicca symptoms with evidence of residual glandular function"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: biológicos",
+   "texto": "Biologic drugs are not currently recommended for use in SD outside of the treatment of specific systemic complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomienda sin complicación sistémica.",
+  "No: los biológicos no se usan para la sequedad.",
+  "No: el corticoide no se ofrece de rutina.",
+  "Correcta: estimula la secreción que queda."
+ ]
+},
+{
+ "id": "mi-c1615",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: fatiga y síntomas sistémicos",
+ "difficulty": "residencia",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con Sjögren, <span class='hy'>fatiga marcada</span> y artralgias, sin compromiso de órgano. Ya se revisaron sueño y actividad. ¿Qué fármaco puedes ensayar?",
+ "options": [
+  "Inmunoglobulina intravenosa mensual",
+  "Prednisona oral durante 6 a 12 meses",
+  "Rituximab en dos dosis con refuerzo",
+  "Hidroxicloroquina durante 6 a 12 meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "En fatiga importante con síntomas sistémicos se puede ensayar hidroxicloroquina por 6 a 12 meses; corticoides, biológicos e inmunoglobulina no son de rutina.",
+ "pearl": "Fatiga y síntomas sistémicos: ensayo con hidroxicloroquina.",
+ "trap": "Mantener corticoide crónico para la fatiga.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: HCQ",
+   "texto": "In those with significant fatigue and systemic symptoms consider a trial of HCQ for 6–12 months"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: corticoide",
+   "texto": "Systemic steroids may be used short term for specific indications but should not be offered routinely in the management of SD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para complicaciones específicas.",
+  "No: el corticoide no se usa de rutina ni crónico.",
+  "No: se reserva para complicaciones específicas.",
+  "Correcta: es el ensayo que se puede considerar."
+ ]
+},
+{
+ "id": "mi-c1616",
+ "tipo": "conducta",
+ "topic": "Reumatología · Enfermedad de Sjögren: embarazo tras bloqueo cardíaco congénito",
+ "difficulty": "dificil",
+ "src": "bsr_sjogren25",
+ "vignette": "Mujer con anticuerpos anti-Ro que planea un nuevo embarazo. Su hijo anterior tuvo <span class='hy'>bloqueo cardíaco congénito</span>. ¿Qué le ofreces para esta gestación?",
+ "options": [
+  "Azatioprina durante toda la gestación",
+  "Dexametasona profiláctica desde el inicio",
+  "Rituximab antes de la concepción",
+  "Hidroxicloroquina durante el embarazo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Tras un embarazo con bloqueo cardíaco congénito se ofrece hidroxicloroquina en los siguientes; la dexametasona se considera si el bloqueo se detecta, remitiendo de urgencia.",
+ "pearl": "Anti-Ro con hijo previo con bloqueo: hidroxicloroquina.",
+ "trap": "Dar dexametasona como prevención sin que haya bloqueo.",
+ "cita": [
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: HCQ",
+   "texto": "Offer HCQ in subsequent pregnancies to those who have experienced CHB in a previous pregnancy"
+  },
+  {
+   "donde": "Price EJ, et al. (BSR), Rheumatology 2025: dexametasona",
+   "texto": "Refer urgently to specialist centre if CHB is detected for consideration of treatment with dexamethasone"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no previene el bloqueo cardíaco.",
+  "No: se considera cuando se detecta el bloqueo.",
+  "No: no es la prevención recomendada.",
+  "Correcta: reduce el riesgo de recurrencia."
+ ]
 }
 ],
   "fichas": [
