@@ -10944,6 +10944,266 @@ MP_CONTENIDO.agregar({
   "No: es la semana para quien no tiene VIH.",
   "No: demasiado tarde."
  ]
+},
+{
+ "id": "gin-c336",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Embarazo gemelar: determinación de la corionicidad",
+ "difficulty": "basica",
+ "src": "isuog_twin25",
+ "vignette": "Ecografía a las 12 semanas con dos fetos. En la inserción de la membrana que los separa se ve una <span class='hy'>proyección triangular gruesa de tejido (signo lambda)</span>. ¿Qué tipo de gestación es?",
+ "options": [
+  "Bicorial biamniótica",
+  "Monocorial biamniótica",
+  "Monocorial monoamniótica",
+  "Gemelos unidos o siameses"
+ ],
+ "correct": 0,
+ "whyCorrect": "El signo lambda o pico gemelar indica membranas coriónicas fusionadas entre las amnióticas, propio de la gestación bicorial biamniótica; la monocorial biamniótica muestra el signo en T.",
+ "pearl": "Lambda: bicorial. T: monocorial biamniótica.",
+ "trap": "Confundir el signo lambda con el signo en T.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: signo lambda",
+   "texto": "In dichorionic diamniotic (DCDA) twin pregnancy, the twins are separated by a thick layer of fused chorionic membranes, with two thin amniotic layers, one on each side, giving the appearance of a ‘full lambda’ or ‘twin peak sign’"
+  },
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: signo T",
+   "texto": "monochorionic diamniotic (MCDA) twin pregnancy (T‐sign or empty lambda sign)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el hallazgo típico.",
+  "No: muestra una membrana fina con signo en T.",
+  "No: no tiene membrana entre los fetos.",
+  "No: comparten partes corporales, sin membrana."
+ ]
+},
+{
+ "id": "gin-c337",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo gemelar: edad gestacional en el primer trimestre",
+ "difficulty": "residencia",
+ "src": "isuog_twin25",
+ "vignette": "Gestación gemelar espontánea en ecografía de la semana 11. Las <span class='hy'>longitudes cráneo-caudales son de 45 y 49 mm</span>. ¿Cuál usas para calcular la edad gestacional?",
+ "options": [
+  "La longitud del gemelo mayor",
+  "La longitud del gemelo menor",
+  "El promedio de las dos longitudes",
+  "La fecha de la última menstruación"
+ ],
+ "correct": 0,
+ "whyCorrect": "En gemelos concebidos espontáneamente se usa la mayor de las dos longitudes cráneo-caudales para estimar la edad gestacional.",
+ "pearl": "Gemelos: fechar con el feto de mayor longitud.",
+ "trap": "Promediar las dos medidas.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: datación",
+   "texto": "In twin pregnancies conceived spontaneously, the larger of the two crown–rump lengths (CRLs) should be used to estimate gestational age"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la medida recomendada.",
+  "No: subestima la edad y oculta un retraso de crecimiento.",
+  "No: no es el método recomendado.",
+  "No: es menos precisa que la ecografía temprana."
+ ]
+},
+{
+ "id": "gin-c338",
+ "tipo": "datos",
+ "topic": "Obstetricia · Embarazo gemelar: seguimiento de la gestación monocorial",
+ "difficulty": "residencia",
+ "src": "isuog_twin25",
+ "vignette": "Gestante con embarazo <span class='hy'>monocorial biamniótico no complicado</span>. A partir de la semana 16, ¿cada cuánto debe tener ecografía?",
+ "options": [
+  "Cada semana",
+  "Cada 2 semanas",
+  "Cada 4 semanas",
+  "Cada 6 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "La gestación monocorial no complicada se examina en el primer trimestre y cada 2 semanas después de la semana 16 para detectar a tiempo el síndrome de transfusión feto-fetal.",
+ "pearl": "Monocorial: ecografía cada 2 semanas desde la 16.",
+ "trap": "Seguirla cada 4 semanas como a la bicorial.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: seguimiento",
+   "texto": "Uncomplicated monochorionic twins should have a first‐trimester scan and be scanned every 2 weeks after 16 weeks, in order to detect TTTS in a timely manner"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para situaciones complicadas.",
+  "Correcta: es el intervalo recomendado.",
+  "No: es un intervalo propio de la bicorial.",
+  "No: el síndrome puede instalarse entre controles."
+ ]
+},
+{
+ "id": "gin-c339",
+ "tipo": "diagnostico",
+ "topic": "Obstetricia · Embarazo gemelar: diagnóstico de transfusión feto-fetal",
+ "difficulty": "dificil",
+ "src": "isuog_twin25",
+ "vignette": "Embarazo monocorial biamniótico de 19 semanas. Un feto tiene bolsillo vertical máximo de <span class='hy'>1,5 cm</span> y el otro de <span class='hy'>9 cm</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Síndrome de transfusión feto-fetal",
+  "Restricción selectiva del crecimiento",
+  "Secuencia anemia-policitemia",
+  "Rotura de membranas de un saco"
+ ],
+ "correct": 0,
+ "whyCorrect": "El síndrome exige un desequilibrio marcado de líquido: donante con bolsillo máximo de 2 cm o menos y receptor con 8 cm o más en la clasificación de Quintero.",
+ "pearl": "Transfusión feto-fetal: un saco con 2 cm o menos y el otro con 8 cm o más.",
+ "trap": "Atribuirlo a restricción selectiva sin mirar el líquido del otro feto.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: criterio",
+   "texto": "the ‘donor’ twin has a DVP ≤ 2 cm (oligohydramnios) and the ‘recipient’ twin has a DVP ≥ 8 cm (polyhydramnios)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple oligohidramnios y polihidramnios.",
+  "No: se define por peso y discordancia, no por polihidramnios.",
+  "No: se detecta por velocidad de la arteria cerebral media.",
+  "No: no explica el exceso de líquido del otro saco."
+ ]
+},
+{
+ "id": "gin-c340",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo gemelar: tratamiento de la transfusión feto-fetal",
+ "difficulty": "residencia",
+ "src": "isuog_twin25",
+ "vignette": "Gestante de 20 semanas con síndrome de transfusión feto-fetal en <span class='hy'>estadio III de Quintero</span>, en un centro con medicina fetal. ¿Cuál es el tratamiento de elección?",
+ "options": [
+  "Ablación con láser de las anastomosis",
+  "Amniodrenajes seriados del receptor",
+  "Vigilancia ecográfica semanal",
+  "Interrupción inmediata por cesárea"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ablación con láser es el tratamiento de elección en los estadios II, III y IV de Quintero; la amniorreducción seriada es alternativa después de la semana 26 cuando no hay láser.",
+ "pearl": "Quintero II a IV: láser.",
+ "trap": "Elegir amniorreducción antes de la semana 26 habiendo láser.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: láser",
+   "texto": "Laser ablation is the treatment of choice for TTTS at Quintero Stages II, III and IV"
+  },
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: alternativa",
+   "texto": "When laser treatment is not available, serial amnioreduction is an acceptable alternative after 26 weeks' gestation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: actúa sobre la causa.",
+  "No: es alternativa tardía si no hay láser.",
+  "No: se puede considerar en estadio I asintomático.",
+  "No: el feto no es viable para eso."
+ ]
+},
+{
+ "id": "gin-c341",
+ "tipo": "datos",
+ "topic": "Obstetricia · Embarazo gemelar: punto de corte de longitud cervical",
+ "difficulty": "avanzada",
+ "src": "isuog_twin25",
+ "vignette": "Gestante con embarazo gemelar en la ecografía de detalle de la semana 20. ¿Qué <span class='hy'>longitud cervical</span> se usa como punto de corte pragmático para riesgo de parto pretérmino?",
+ "options": [
+  "15 mm",
+  "25 mm",
+  "30 mm",
+  "35 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "La longitud cervical transvaginal es el método preferido de tamizaje y 25 mm es un corte pragmático entre las semanas 18 y 24.",
+ "pearl": "Gemelar: cérvix de 25 mm o menos entre las semanas 18 y 24 marca riesgo.",
+ "trap": "Confundirlo con los 15 mm en que puede considerarse el cerclaje.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: corte",
+   "texto": "25 mm is a pragmatic cut‐off between 18 and 24 gestational weeks"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el umbral en que puede considerarse cerclaje.",
+  "Correcta: es el punto de corte de tamizaje.",
+  "No: es más alto que el recomendado.",
+  "No: es más alto que el recomendado."
+ ]
+},
+{
+ "id": "gin-c342",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Embarazo gemelar: progesterona preventiva",
+ "difficulty": "dificil",
+ "src": "isuog_twin25",
+ "vignette": "Gestante de 18 semanas con embarazo gemelar, sin antecedentes y con <span class='hy'>cérvix de 38 mm</span>. Pide progesterona para prevenir parto pretérmino. ¿Qué indicas?",
+ "options": [
+  "No formularla de forma rutinaria",
+  "Progesterona vaginal hasta la semana 36",
+  "Caproato de progesterona semanal",
+  "Cerclaje cervical profiláctico"
+ ],
+ "correct": 0,
+ "whyCorrect": "La progesterona profiláctica no se recomienda en el embarazo gemelar no seleccionado; la vaginal puede considerarse si el cérvix mide 25 mm o menos.",
+ "pearl": "Gemelar con cérvix normal: sin progesterona de rutina.",
+ "trap": "Formularla solo por tratarse de un embarazo gemelar.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: rutina",
+   "texto": "Prophylactic use of progesterone is not recommended for the prevention of preterm birth in unselected twin pregnancy"
+  },
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: cérvix corto",
+   "texto": "Prophylactic use of vaginal progesterone may be considered in twin pregnancy with cervical length ≤ 25 mm"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay indicación con cérvix normal.",
+  "No: se considera con cérvix de 25 mm o menos.",
+  "No: no previene el parto en gemelar no seleccionado.",
+  "No: se considera con cérvix muy corto o dilatado."
+ ]
+},
+{
+ "id": "gin-c343",
+ "tipo": "datos",
+ "topic": "Obstetricia · Embarazo gemelar: restricción selectiva del crecimiento",
+ "difficulty": "avanzada",
+ "src": "isuog_twin25",
+ "vignette": "Para definir de forma convencional la <span class='hy'>restricción selectiva del crecimiento</span> se exige que un feto esté bajo el percentil 10. ¿Qué discordancia mínima de peso estimado entre gemelos se requiere además?",
+ "options": [
+  "10 %",
+  "15 %",
+  "25 %",
+  "40 %"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se define convencionalmente como un feto con peso estimado bajo el percentil 10 y discordancia entre gemelos de 25 % o más.",
+ "pearl": "Restricción selectiva: un feto bajo p10 y discordancia de 25 % o más.",
+ "trap": "Usar la discordancia sin mirar el percentil.",
+ "cita": [
+  {
+   "donde": "ISUOG 2025, ecografía en embarazo gemelar: definición",
+   "texto": "sFGR is conventionally defined as a condition in which one fetus has EFW < 10^th^ centile and the intertwin EFW discordance is ≥ 25%"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un margen dentro de lo esperable.",
+  "No: es menor que el umbral.",
+  "Correcta: es la discordancia de la definición.",
+  "No: es muy superior al umbral."
+ ]
 }
 ],
   "fichas": [
