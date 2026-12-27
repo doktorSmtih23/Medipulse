@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"minsalud_etmi23", t:"Memofichas. Estrategia para la eliminación de la transmisión materno infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas (2ª edición)", r:"Ministerio de Salud y Protección Social de Colombia, diciembre 2023", y:2023, k:"guideline"},
   {id:"amsu_mas24", t:"Meconium aspiration syndrome: from pathophysiology to treatment (Dini G et al.)", r:"Annals of Medicine and Surgery 2024;86:2023-2031 · doi:10.1097/MS9.0000000000001835", y:2024, k:"review"},
   {id:"aap_clubfoot22", t:"Diagnosis and Treatment of Idiopathic Congenital Clubfoot (Cady R et al., AAP clinical report; solo resumen consultado)", r:"Pediatrics 2022;149:e2021055555 · doi:10.1542/peds.2021-055555", y:2022, k:"guideline"},
   {id:"sanjo23", t:"Guideline for management of septic arthritis in native joints (SANJO) (Ravn C et al.)", r:"Journal of Bone and Joint Infection 2023;8:29-37 · doi:10.5194/jbji-8-29-2023", y:2023, k:"guideline"},
