@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_acidbase25", t:"Acid-base interpretation: a practical approach (Morikawa MJ, Ganesh PR)", r:"American Family Physician 2025;111(2):148-155 · PMID 39964926", y:2025, k:"review"},
+  {id:"afp_potasio23", t:"Potassium disorders: hypokalemia and hyperkalemia (Kim MJ et al.)", r:"American Family Physician 2023;107(1):59-70 · PMID 36689973", y:2023, k:"review"},
+  {id:"afp_sodio23", t:"Diagnosis and management of sodium disorders: hyponatremia and hypernatremia (Miller NE et al.)", r:"American Family Physician 2023;108(5):476-486 · PMID 37983699", y:2023, k:"review"},
   {id:"afp_ahog26", t:"Prevention and treatment of drowning (Mott TF et al.)", r:"American Family Physician 2026;114(5):506-512 · PMID 43062857", y:2026, k:"review"},
   {id:"afp_calor26", t:"Heat-related illnesses (Gauer RL et al.)", r:"American Family Physician 2026;113(4):369-381 · PMID 42101601", y:2026, k:"review"},
   {id:"afp_linfa25", t:"Lymphadenopathy: evaluation and differential diagnosis (Falk N et al.)", r:"American Family Physician 2025;112(3):286-293 · PMID 40961306", y:2025, k:"review"},

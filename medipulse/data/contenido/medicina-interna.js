@@ -53564,6 +53564,262 @@ MP_CONTENIDO.agregar({
   "No: no alteran el estado de conciencia.",
   "Correcta: el exceso de agua y la temperatura la apoyan."
  ]
+},
+{
+ "id": "mi-c1661",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del sodio: gravedad de la hiponatremia",
+ "difficulty": "basica",
+ "src": "afp_sodio23",
+ "vignette": "Paciente ambulatorio con sodio sérico de <span class='hy'>127 mEq/L</span>. ¿Cómo se clasifica por su concentración?",
+ "options": [
+  "Grave",
+  "Leve",
+  "Moderada",
+  "Pseudohiponatremia"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es leve entre 130 y 134, moderada entre 125 y 129 y grave por debajo de 125 mEq/L.",
+ "pearl": "125 a 129: moderada.",
+ "trap": "Llamar leve a cualquier valor por encima de 125.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), clasificación",
+   "texto": "moderate when 125 to 129 mEq per L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: grave es por debajo de 125.",
+  "No: leve es de 130 a 134.",
+  "Correcta: está en el rango de 125 a 129.",
+  "No: la cifra no define ese artefacto."
+ ]
+},
+{
+ "id": "mi-c1662",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del sodio: síntomas graves",
+ "difficulty": "residencia",
+ "src": "afp_sodio23",
+ "vignette": "Anciana con convulsiones y sodio de <span class='hy'>112 mEq/L</span>; la causa aún no se conoce. ¿Qué hace primero?",
+ "options": [
+  "Administrar solución salina al 0,45%",
+  "Esperar las osmolalidades en suero y orina antes de tratar",
+  "Restringir el agua libre y repetir el sodio en 12 horas",
+  "Infundir solución salina al 3%"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con sodio menor de 125 y síntomas graves se requiere infusión urgente de salina hipertónica al 3%; el tratamiento no debe retrasarse mientras se busca la causa.",
+ "pearl": "Síntomas graves: hipertónica ya, la causa después.",
+ "trap": "Aplazar el tratamiento hasta tener el diagnóstico completo.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), manejo urgente",
+   "texto": "Patients with a sodium concentration of less than 125 mEq per L and severe symptoms require emergency infusions with 3% hypertonic saline"
+  },
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), manejo urgente",
+   "texto": "treatment should not be delayed while a diagnosis is pursued"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el líquido hipotónico baja más el sodio.",
+  "No: retrasa un tratamiento vital.",
+  "No: es insuficiente con convulsiones.",
+  "Correcta: es la emergencia con indicación clara."
+ ]
+},
+{
+ "id": "mi-c1663",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del sodio: corrección demasiado rápida",
+ "difficulty": "residencia",
+ "src": "afp_sodio23",
+ "vignette": "Al reponer sodio en una hiponatremia se calcula cuidadosamente el ritmo. ¿Qué complicación se busca <span class='hy'>evitar al no corregir muy rápido</span>?",
+ "options": [
+  "Hipercalemia de rebote",
+  "Edema cerebral por agua",
+  "Desmielinización osmótica",
+  "Acidosis láctica tipo B"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las calculadoras de reposición ayudan a evitar una corrección demasiado rápida, que puede causar el síndrome de desmielinización osmótica.",
+ "pearl": "Sodio: corregir rápido puede desmielinizar.",
+ "trap": "Temer solo el edema cerebral, que es del descenso rápido.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), complicación",
+   "texto": "avoid overly rapid correction of sodium concentration, which can cause osmotic demyelination syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se relaciona con este proceso.",
+  "No: aparece al bajar la osmolalidad.",
+  "Correcta: es el riesgo de la corrección rápida.",
+  "No: no es consecuencia de corregir sodio."
+ ]
+},
+{
+ "id": "mi-c1664",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del sodio: hiponatremia hipovolémica",
+ "difficulty": "basica",
+ "src": "afp_sodio23",
+ "vignette": "Hombre con vómitos y diarrea, mucosas secas e hipotensión ortostática, <span class='hy'>sodio de 128</span> y sin síntomas neurológicos. ¿Qué líquido indica?",
+ "options": [
+  "Un vaptán intravenoso",
+  "Restricción de agua libre",
+  "Tabletas de sal sin líquidos",
+  "Solución salina al 0,9%"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hiponatremia hipovolémica se trata con infusiones de salina normal.",
+ "pearl": "Hipovolémica: salina normal.",
+ "trap": "Restringir agua a un paciente deshidratado.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del sodio (Am Fam Physician 2023), hipovolémica",
+   "texto": "Hypovolemic hyponatremia is treated with normal saline infusions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agravaría la depleción.",
+  "No: es para el paciente euvolémico.",
+  "No: no repone el volumen perdido.",
+  "Correcta: repone volumen y sodio."
+ ]
+},
+{
+ "id": "mi-c1665",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos del potasio: vía de reposición",
+ "difficulty": "dificil",
+ "src": "afp_potasio23",
+ "vignette": "Paciente con debilidad muscular marcada y potasio de <span class='hy'>2,3 mEq/L</span>, con ondas U en el electrocardiograma. ¿Cómo lo maneja?",
+ "options": [
+  "Dieta rica en potasio y alta temprana",
+  "Potasio por vía oral y control ambulatorio en una semana",
+  "Reposición urgente por vía intravenosa",
+  "Suspender diurético y no reponer nada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Son criterios de urgencia un potasio de 2,5 o menos, cambios electrocardiográficos o síntomas neuromusculares; la vía oral se prefiere solo si el potasio es mayor de 2,5 y el tubo digestivo funciona.",
+ "pearl": "K 2,5 o menos, ECG alterado o debilidad: urgente.",
+ "trap": "Preferir la vía oral aun con criterios de gravedad.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), criterios de urgencia",
+   "texto": "Severe features of hypokalemia that require urgent treatment include a serum potassium level of 2.5 mEq per L or less, electrocardiography abnormalities, or neuromuscular symptoms"
+  },
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), vía",
+   "texto": "An oral route is preferred if the patient has a functioning gastrointestinal tract and a serum potassium level greater than 2.5 mEq per L"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la dieta no corrige un déficit grave.",
+  "No: es demasiado lento para este cuadro.",
+  "Correcta: reúne los tres criterios de gravedad.",
+  "No: deja el riesgo de arritmia."
+ ]
+},
+{
+ "id": "mi-c1666",
+ "tipo": "datos",
+ "topic": "Nefrología · Trastornos del potasio: electrocardiograma e hiperpotasemia",
+ "difficulty": "residencia",
+ "src": "afp_potasio23",
+ "vignette": "Un interno afirma que un electrocardiograma normal <span class='hy'>descarta una hiperpotasemia importante</span>. ¿Qué le corrige?",
+ "options": [
+  "El trazado solo cambia en la enfermedad renal",
+  "El trazado cambia a partir de 5,5 mEq/L de potasio",
+  "El trazado es más sensible que el laboratorio",
+  "El trazado puede no correlacionar con el nivel sérico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El electrocardiograma identifica trastornos de conducción, pero puede no correlacionar con la cifra de potasio; se trata de urgencia si hay síntomas o cambios.",
+ "pearl": "ECG normal no descarta hiperpotasemia.",
+ "trap": "Usar el trazado como sustituto de la medición.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos del potasio (Am Fam Physician 2023), electrocardiograma",
+   "texto": "Electrocardiography identifies cardiac conduction disturbances but may not correlate with serum potassium levels"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre en otros contextos.",
+  "No: no hay un umbral fiable.",
+  "No: el laboratorio es el que mide.",
+  "Correcta: puede haber potasio alto sin cambios."
+ ]
+},
+{
+ "id": "mi-c1667",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos ácido-base: alcalosis metabólica",
+ "difficulty": "residencia",
+ "src": "afp_acidbase25",
+ "vignette": "Paciente con <span class='hy'>alcalosis metabólica</span> y compensación adecuada. ¿Qué medición orienta el paso siguiente?",
+ "options": [
+  "Brecha osmolal en suero",
+  "Brecha aniónica urinaria",
+  "Cloro en orina",
+  "Lactato arterial"
+ ],
+ "correct": 2,
+ "whyCorrect": "El estudio de la alcalosis metabólica empieza midiendo el cloro urinario para saber si es por depleción de cloro.",
+ "pearl": "Alcalosis metabólica: cloro urinario.",
+ "trap": "Aplicar las brechas propias de la acidosis.",
+ "cita": [
+  {
+   "donde": "Revisión de interpretación ácido-base (Am Fam Physician 2025), alcalosis metabólica",
+   "texto": "Metabolic alkalosis assessment begins with measuring urine chloride levels"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa en acidosis con brecha aniónica.",
+  "No: se usa en acidosis sin brecha aniónica.",
+  "Correcta: separa las que dependen de cloro.",
+  "No: no clasifica la alcalosis."
+ ]
+},
+{
+ "id": "mi-c1668",
+ "tipo": "conducta",
+ "topic": "Nefrología · Trastornos ácido-base: acidosis con brecha elevada",
+ "difficulty": "dificil",
+ "src": "afp_acidbase25",
+ "vignette": "Hombre con acidosis metabólica y <span class='hy'>brecha aniónica elevada</span>. Además del análisis delta-delta, ¿qué cálculo se debe hacer?",
+ "options": [
+  "Gradiente alvéolo-arterial",
+  "Brecha aniónica urinaria",
+  "Cloro urinario",
+  "Brecha osmolal"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evaluación de la acidosis con brecha aniónica elevada incluye la brecha osmolal y el análisis delta-delta; la brecha urinaria corresponde a la acidosis sin brecha.",
+ "pearl": "Brecha alta: calcular la osmolal.",
+ "trap": "Pedir la brecha urinaria, propia de la acidosis hiperclorémica.",
+ "cita": [
+  {
+   "donde": "Revisión de interpretación ácido-base (Am Fam Physician 2025), acidosis con brecha",
+   "texto": "The evaluation for anion gap metabolic acidosis includes calculating the osmolal gap and conducting a gap-gap analysis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: evalúa oxigenación.",
+  "No: es para la acidosis sin brecha.",
+  "No: es para la alcalosis metabólica.",
+  "Correcta: busca tóxicos osmóticos."
+ ]
 }
 ],
   "fichas": [
