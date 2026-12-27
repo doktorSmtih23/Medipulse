@@ -51200,6 +51200,254 @@ MP_CONTENIDO.agregar({
   "No: el balón empeoraría la insuficiencia.",
   "Correcta: cumple todas las condiciones."
  ]
+},
+{
+ "id": "mi-c1589",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Dermatomiositis: anticuerpo asociado a neoplasia",
+ "difficulty": "residencia",
+ "src": "sip_dm25",
+ "vignette": "Hombre de 62 años con eritema en heliotropo, pápulas de Gottron y debilidad proximal de reciente inicio. ¿Qué autoanticuerpo <span class='hy'>obliga a buscar cáncer</span> con más insistencia?",
+ "options": [
+  "Anti-TIF1γ",
+  "Anti-Mi-2",
+  "Anti-Jo-1",
+  "Anti-MDA-5"
+ ],
+ "correct": 0,
+ "whyCorrect": "El anti-TIF1γ se correlaciona de forma significativa con mayor riesgo de malignidad en adultos.",
+ "pearl": "Anti-TIF1γ: buscar neoplasia.",
+ "trap": "Atribuir el riesgo de cáncer a cualquier anticuerpo de miositis por igual.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: autoanticuerpos",
+   "texto": "Significantly correlated with an elevated risk of malignancy in adults"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el marcador de riesgo tumoral.",
+  "No: se asocia a cuadro clásico y buen pronóstico.",
+  "No: se asocia al síndrome antisintetasa.",
+  "No: se asocia sobre todo a enfermedad pulmonar."
+ ]
+},
+{
+ "id": "mi-c1590",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Dermatomiositis: piel florida sin debilidad y disnea rápida",
+ "difficulty": "avanzada",
+ "src": "sip_dm25",
+ "vignette": "Mujer con lesiones cutáneas típicas de dermatomiositis, <span class='hy'>sin debilidad muscular</span>, con disnea que progresa en semanas. ¿Qué anticuerpo esperas?",
+ "options": [
+  "Anti-MDA5",
+  "Anti-Mi-2",
+  "Anti-TIF1γ",
+  "Anti-NXP2"
+ ],
+ "correct": 0,
+ "whyCorrect": "El anti-MDA5 se asocia con dermatomiositis clínicamente amiopática y con enfermedad pulmonar intersticial, que puede ser rápidamente progresiva.",
+ "pearl": "Amiopática + pulmón rápido: anti-MDA5.",
+ "trap": "Descartar dermatomiositis porque no hay debilidad.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: fenotipos",
+   "texto": "anti-MDA5 is often linked to clinically amyopathic DM and is associated with ILD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el fenotipo descrito.",
+  "No: da cuadro clásico con buena respuesta.",
+  "No: su asociación principal es con neoplasia.",
+  "No: se vincula a riesgo de cáncer y calcinosis."
+ ]
+},
+{
+ "id": "mi-c1591",
+ "tipo": "datos",
+ "topic": "Reumatología · Dermatomiositis: anticuerpo de buen pronóstico",
+ "difficulty": "dificil",
+ "src": "sip_dm25",
+ "vignette": "Paciente con dermatomiositis de presentación clásica: heliotropo, Gottron y signo del chal. ¿Qué autoanticuerpo se asocia a <span class='hy'>respuesta y pronóstico favorables</span>?",
+ "options": [
+  "Anti-SRP",
+  "Anti-MDA5",
+  "Anti-TIF1γ",
+  "Anti-Mi-2"
+ ],
+ "correct": 3,
+ "whyCorrect": "El anti-Mi-2 acompaña el cuadro clásico y suele asociarse a tratamiento y pronóstico favorables.",
+ "pearl": "Anti-Mi-2: clásica y de buen pronóstico.",
+ "trap": "Suponer que todo anticuerpo positivo empeora el pronóstico.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: autoanticuerpos",
+   "texto": "Anti-Mi-2 is generally associated with a favorable treatment and prognosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se asocia a miopatía necrosante grave.",
+  "No: suele cursar con afección pulmonar grave.",
+  "No: implica riesgo de malignidad.",
+  "Correcta: es el de evolución favorable."
+ ]
+},
+{
+ "id": "mi-c1592",
+ "tipo": "diagnostico",
+ "topic": "Reumatología · Dermatomiositis: manos de mecánico con neumopatía",
+ "difficulty": "residencia",
+ "src": "sip_dm25",
+ "vignette": "Mujer con fiebre, artritis, fenómeno de Raynaud, infiltrados intersticiales y <span class='hy'>fisuras hiperqueratósicas en los dedos</span>, con debilidad proximal. ¿Qué entidad sugiere?",
+ "options": [
+  "Artritis reumatoide con neumopatía",
+  "Esclerosis sistémica cutánea difusa",
+  "Lupus eritematoso sistémico",
+  "Síndrome antisintetasa"
+ ],
+ "correct": 3,
+ "whyCorrect": "Miositis, neumopatía intersticial, artritis, Raynaud, fiebre y manos de mecánico forman el síndrome antisintetasa.",
+ "pearl": "Manos de mecánico + pulmón + miositis: antisintetasa.",
+ "trap": "Quedarse en la artritis y no mirar las manos.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: síndrome antisintetasa",
+   "texto": "myositis, ILD, arthritis, Raynaud's phenomenon, fever"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la miositis y el Raynaud no son lo típico.",
+  "No: no da manos de mecánico ni este conjunto.",
+  "No: no explica las fisuras de los dedos.",
+  "Correcta: reúne la constelación descrita."
+ ]
+},
+{
+ "id": "mi-c1593",
+ "tipo": "datos",
+ "topic": "Reumatología · Dermatomiositis: cáncer más frecuente en el hombre",
+ "difficulty": "avanzada",
+ "src": "sip_dm25",
+ "vignette": "Hombre con dermatomiositis recién diagnosticada en quien planeas la búsqueda de neoplasia. ¿Cuál es el <span class='hy'>cáncer más frecuente en hombres</span> con esta enfermedad?",
+ "options": [
+  "Cáncer de riñón",
+  "Adenocarcinoma de próstata",
+  "Melanoma cutáneo",
+  "Cáncer de pulmón"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los hombres con dermatomiositis el cáncer de pulmón es el más prevalente; en las mujeres, los de mama y ginecológicos.",
+ "pearl": "Hombre: pulmón; mujer: mama y ginecológicos.",
+ "trap": "Guiarse por la frecuencia de la población general.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: neoplasia asociada",
+   "texto": "Lung cancer is the most prevalent type of cancer in men with DM"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el característico.",
+  "No: no encabeza la lista en esta enfermedad.",
+  "No: no es el característico.",
+  "Correcta: es el más prevalente."
+ ]
+},
+{
+ "id": "mi-c1594",
+ "tipo": "conducta",
+ "topic": "Reumatología · Dermatomiositis: primera línea en la forma amiopática",
+ "difficulty": "dificil",
+ "src": "sip_dm25",
+ "vignette": "Paciente con dermatomiositis <span class='hy'>amiopática</span>, con lesiones cutáneas, sin compromiso pulmonar ni muscular. ¿Qué fármaco es de primera línea?",
+ "options": [
+  "Plasmaféresis",
+  "Ciclofosfamida intravenosa",
+  "Rituximab",
+  "Hidroxicloroquina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hidroxicloroquina es tratamiento de primera línea en la dermatomiositis amiopática.",
+ "pearl": "Solo piel: antimalárico.",
+ "trap": "Iniciar inmunosupresión intensa por una enfermedad cutánea.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: tratamiento",
+   "texto": "Hydroxychloroquine (HCQ) is a first line treatment for amyopathic DM patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene lugar en este cuadro.",
+  "No: es excesivo para enfermedad cutánea.",
+  "No: se reserva para casos refractarios.",
+  "Correcta: es de primera línea."
+ ]
+},
+{
+ "id": "mi-c1595",
+ "tipo": "conducta",
+ "topic": "Reumatología · Dermatomiositis: compromiso pulmonar",
+ "difficulty": "avanzada",
+ "src": "sip_dm25",
+ "vignette": "Mujer con dermatomiositis y <span class='hy'>neumopatía intersticial</span> estable, que necesita un inmunosupresor además del corticoide. ¿Cuál se considera de primera línea?",
+ "options": [
+  "Leflunomida",
+  "Metotrexato a dosis semanal",
+  "Hidroxicloroquina",
+  "Micofenolato mofetilo"
+ ],
+ "correct": 3,
+ "whyCorrect": "En pacientes con compromiso pulmonar el micofenolato mofetilo es un fármaco de primera línea.",
+ "pearl": "Pulmón en miositis: micofenolato.",
+ "trap": "Elegir metotrexato, que puede dañar el pulmón.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: tratamiento",
+   "texto": "In patients who have pulmonary involvement, MMF is a first-line treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es de elección en neumopatía.",
+  "No: se evita cuando hay afección pulmonar.",
+  "No: no basta para la neumopatía.",
+  "Correcta: es el de elección con pulmón."
+ ]
+},
+{
+ "id": "mi-c1596",
+ "tipo": "conducta",
+ "topic": "Reumatología · Dermatomiositis: tamizaje tras el diagnóstico",
+ "difficulty": "basica",
+ "src": "sip_dm25",
+ "vignette": "Mujer de 55 años con dermatomiositis de nuevo diagnóstico y sin síntomas de alarma. Además de tratarla, ¿qué debes <span class='hy'>planear</span>?",
+ "options": [
+  "Ningún estudio si no hay síntomas",
+  "Biopsia renal de protocolo",
+  "Endoscopia alta anual de por vida",
+  "Búsqueda de cáncer según riesgo y edad"
+ ],
+ "correct": 3,
+ "whyCorrect": "La dermatomiositis puede ser un síndrome paraneoplásico; corresponde un estudio según factores de riesgo y el tamizaje de cáncer propio de la edad.",
+ "pearl": "Dermatomiositis del adulto: buscar cáncer.",
+ "trap": "Esperar síntomas para estudiar una neoplasia.",
+ "cita": [
+  {
+   "donde": "Ali H, et al. Semin Immunopathol 2025: neoplasia asociada",
+   "texto": "warrants a workup based on risk factors and age-appropriate cancer screening"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la neoplasia puede ser silenciosa.",
+  "No: el riñón no es el foco de esta enfermedad.",
+  "No: no corresponde un esquema único de por vida.",
+  "Correcta: es lo recomendado."
+ ]
 }
 ],
   "fichas": [
