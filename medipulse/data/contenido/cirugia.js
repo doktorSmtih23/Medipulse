@@ -9958,6 +9958,134 @@ MP_CONTENIDO.agregar({
   "No: no forma parte del estándar.",
   "No: es una estrategia en investigación para tumor temprano."
  ]
+},
+{
+ "id": "cir-c320",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Fisura anal: crónica, primera línea",
+ "difficulty": "residencia",
+ "src": "siucp_fis23",
+ "vignette": "Hombre de 40 años con <span class='hy'>dolor anal al defecar hace 4 meses</span>, fisura posterior con bordes indurados e hipertonía del esfínter. Ya probó fibra y baños. ¿Qué indicas?",
+ "options": [
+  "Corticoide tópico de alta potencia",
+  "Esfinterotomía lateral interna inmediata",
+  "Dilatación anal digital en consultorio",
+  "Bloqueador de calcio o nitrato tópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la fisura crónica típica la primera línea es un bloqueador de los canales de calcio o un nitrato tópicos, junto con las medidas dietarias.",
+ "pearl": "Fisura crónica: primero relajante tópico del esfínter.",
+ "trap": "Operar sin haber intentado el tratamiento médico.",
+ "cita": [
+  {
+   "donde": "Sociedad Italiana de Coloproctología, guía de fisura anal (2023): primera línea",
+   "texto": "the first-line treatment may be represented by topical application of calcium channel blockers or nitrates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no relaja el esfínter.",
+  "No: se reserva para la falta de respuesta.",
+  "No: tiene riesgo de incontinencia.",
+  "Correcta: reduce la hipertonía sin daño esfinteriano."
+ ]
+},
+{
+ "id": "cir-c321",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Fisura anal: presentación atípica",
+ "difficulty": "dificil",
+ "src": "siucp_fis23",
+ "vignette": "Mujer de 24 años con diarrea y pérdida de peso, con una <span class='hy'>fisura anal lateral, múltiple y poco dolorosa</span>. ¿Cuál es el siguiente paso más adecuado?",
+ "options": [
+  "Formular fibra y baños de asiento únicamente",
+  "Iniciar nifedipino tópico y citar en 3 meses",
+  "Programar esfinterotomía lateral interna",
+  "Estudiar enfermedad asociada con endoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "En las fisuras atípicas, sobre todo si se sospecha enfermedad inflamatoria intestinal o cáncer, los estudios como colonoscopia, anoscopia o ecografía endoanal son útiles.",
+ "pearl": "Fisura atípica: busca enfermedad inflamatoria, cáncer u otra causa.",
+ "trap": "Tratar una fisura lateral como si fuera idiopática.",
+ "cita": [
+  {
+   "donde": "Sociedad Italiana de Coloproctología, guía de fisura anal (2023): atípica",
+   "texto": "In patients with atypical anal fissures, especially when an associated pathology including inflammatory bowel diseases or colorectal and anal cancer is suspected, imaging investigations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: insuficiente ante signos de alarma.",
+  "No: trata el síntoma y retrasa el diagnóstico.",
+  "No: está mal indicada sin diagnóstico.",
+  "Correcta: hay que descartar enfermedad de base."
+ ]
+},
+{
+ "id": "cir-c322",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Fisura anal: refractaria con hipertonía",
+ "difficulty": "residencia",
+ "src": "siucp_fis23",
+ "vignette": "Hombre de 35 años, continente, con fisura crónica que <span class='hy'>no cicatrizó con tratamiento médico</span> y con hipertonía esfinteriana. ¿Qué cirugía es de elección?",
+ "options": [
+  "Fisurectomía aislada",
+  "Esfinterotomía posterior media",
+  "Dilatación anal forzada",
+  "Esfinterotomía lateral interna"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la fisura crónica refractaria con hipertonía y sin incontinencia, la esfinterotomía lateral interna es el tratamiento de elección.",
+ "pearl": "Refractaria + hipertonía + continente: esfinterotomía lateral interna.",
+ "trap": "Elegir la dilatación manual, con alto riesgo de incontinencia.",
+ "cita": [
+  {
+   "donde": "Sociedad Italiana de Coloproctología, guía de fisura anal (2023): elección",
+   "texto": "lateral internal sphincterotomy should be considered as the treatment of choice in the subjects with no clinical complain of fecal inc"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cicatriza menos que la esfinterotomía.",
+  "No: deja deformidad y manchado.",
+  "No: menos eficaz y con incontinencia.",
+  "Correcta: mayor tasa de cicatrización."
+ ]
+},
+{
+ "id": "cir-c323",
+ "tipo": "conducta",
+ "topic": "Coloproctología · Fisura anal: riesgo de incontinencia",
+ "difficulty": "avanzada",
+ "src": "siucp_fis23",
+ "vignette": "Mujer multípara con <span class='hy'>lesión obstétrica previa del esfínter</span> y fisura crónica que no respondió al manejo médico; la presión de reposo anal es baja. ¿Qué alternativa quirúrgica eliges?",
+ "options": [
+  "Dilatación anal digital bajo anestesia",
+  "Esfinterotomía lateral interna abierta",
+  "Esfinterotomía lateral interna cerrada",
+  "Colgajo anocutáneo de avance"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con alto riesgo de incontinencia (presión de reposo baja, cirugía o trauma previo, lesión obstétrica) el colgajo anocutáneo es una alternativa; la esfinterotomía no debe ofrecerse si hay lesión esfinteriana documentada.",
+ "pearl": "Esfínter dañado: preservar y usar colgajo.",
+ "trap": "Hacer esfinterotomía como a cualquier otro paciente.",
+ "cita": [
+  {
+   "donde": "Sociedad Italiana de Coloproctología, guía de fisura anal (2023): colgajo",
+   "texto": "anocutaneous flap may be considered as an alternative surgical option in patients with chronic anal fissure and high risk of incontinence after sphincterotomy"
+  },
+  {
+   "donde": "Sociedad Italiana de Coloproctología, guía de fisura anal (2023): contraindicación",
+   "texto": "terotomy should not be offered to patients with baseline fecal incontinence or with a documented anal sphincter injury or obstetrical trauma"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: riesgo alto de incontinencia.",
+  "No: agrava el riesgo de incontinencia.",
+  "No: la técnica cerrada tiene igual riesgo.",
+  "Correcta: cicatriza sin cortar el esfínter."
+ ]
 }
 ],
   "fichas": [

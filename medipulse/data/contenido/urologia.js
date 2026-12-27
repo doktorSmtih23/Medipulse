@@ -1333,6 +1333,68 @@ MP_CONTENIDO.agregar({
   "No: deja la isquemia sin tratar.",
   "Correcta: ambas cosas, con prioridad urológica."
  ]
+},
+{
+ "id": "uro-c42",
+ "tipo": "conducta",
+ "topic": "Litiasis urinaria · analgesia del cólico",
+ "difficulty": "basica",
+ "src": "akram_lit24",
+ "vignette": "Mujer de 36 años con cólico renal por un cálculo ureteral de 4 mm, sin fiebre, con función renal normal y <span class='hy'>sin contraindicaciones farmacológicas</span>. ¿Qué analgésico usas primero?",
+ "options": [
+  "Morfina intravenosa en bolos",
+  "Antiinflamatorio no esteroideo",
+  "Butilbromuro de hioscina",
+  "Tramadol cada ocho horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los antiinflamatorios no esteroideos y el paracetamol alivian mejor que los opioides y son la primera línea si no hay contraindicaciones.",
+ "pearl": "Cólico renal: AINE de primera línea.",
+ "trap": "Empezar con opioides porque el dolor es intenso.",
+ "cita": [
+  {
+   "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA): analgesia",
+   "texto": "provide better pain relief than opioids; hence, they should be used as a first-line drug after ruling out contraindications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de rescate, no de primera línea.",
+  "Correcta: mejor alivio que los opioides.",
+  "No: no es la primera línea recomendada.",
+  "No: el opioide no es superior."
+ ]
+},
+{
+ "id": "uro-c43",
+ "tipo": "datos",
+ "topic": "Litiasis urinaria · densidad y ondas de choque",
+ "difficulty": "avanzada",
+ "src": "akram_lit24",
+ "vignette": "Vas a escoger tratamiento para un cálculo renal de 12 mm. ¿Por encima de qué <span class='hy'>densidad en la tomografía</span> es poco probable que la litotricia extracorpórea funcione?",
+ "options": [
+  "200 unidades Hounsfield",
+  "500 unidades Hounsfield",
+  "1000 unidades Hounsfield",
+  "3000 unidades Hounsfield"
+ ],
+ "correct": 2,
+ "whyCorrect": "La litotricia extracorpórea es poco eficaz en cálculos con densidad mayor de 1000 unidades Hounsfield.",
+ "pearl": "Más de 1000 UH: piensa en endoscopia o percutánea.",
+ "trap": "Decidir solo por el tamaño y olvidar la densidad.",
+ "cita": [
+  {
+   "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA): densidad",
+   "texto": "SWL is unlikely to be effective for stones with a density of >1000 HU"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa densidad responde bien.",
+  "No: aún responde a ondas de choque.",
+  "Correcta: es el umbral de mala respuesta.",
+  "No: el límite es mucho menor."
+ ]
 }
 ],
   "fichas": [],

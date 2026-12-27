@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"akram_lit24", t:"Urological guidelines for kidney stones: overview and comprehensive update (Akram M, et al.)", r:"J Clin Med 2024;13:1114. doi:10.3390/jcm13041114", y:2024, k:"review", u:"https://doi.org/10.3390/jcm13041114"},
+  {id:"siucp_fis23", t:"SIUCP guidelines for the management of anal fissure (Brillantino A, et al.)", r:"BMC Surg 2023;23:311. doi:10.1186/s12893-023-02223-z", y:2023, k:"guideline", u:"https://doi.org/10.1186/s12893-023-02223-z"},
   {id:"cong_calor25", t:"Pre-hospital cooling in community-acquired heat stroke: evidence, challenges, and strategies (Cong S, et al.)", r:"Eur J Med Res 2025;30:472. doi:10.1186/s40001-025-02628-x", y:2025, k:"review", u:"https://doi.org/10.1186/s40001-025-02628-x"},
   {id:"bsg_hai25", t:"British Society of Gastroenterology guidelines for diagnosis and management of autoimmune hepatitis (Gleeson D, et al.)", r:"Gut 2025;74:1364-1409. doi:10.1136/gutjnl-2024-333171", y:2025, k:"guideline", u:"https://doi.org/10.1136/gutjnl-2024-333171"},
   {id:"cdc_sar26", t:"Clinical Overview of Measles (CDC, página para profesionales)", r:"Centers for Disease Control and Prevention, actualizada 20 nov 2026", y:2026, k:"reference", u:"https://www.cdc.gov/measles/hcp/clinical-overview/index.html"},
