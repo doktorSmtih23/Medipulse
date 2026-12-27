@@ -14302,6 +14302,254 @@ MP_CONTENIDO.agregar({
   "No: no actúa contra el virus.",
   "Correcta: no hay infección bacteriana."
  ]
+},
+{
+ "id": "ped-c439",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre reumática: intervalo PR en el paciente con carditis",
+ "difficulty": "dificil",
+ "src": "nrdp_fr26",
+ "vignette": "Niña de 9 años con <span class='hy'>carditis demostrada por ecocardiograma</span>, fiebre y un intervalo PR prolongado, con infección estreptocócica reciente. ¿Cómo cuentas el PR prolongado para los criterios de Jones?",
+ "options": [
+  "Cuenta solo si el PR persiste a las dos semanas",
+  "Cuenta como un criterio menor adicional",
+  "Cuenta como un segundo criterio mayor",
+  "No cuenta, porque la carditis ya es criterio mayor"
+ ],
+ "correct": 3,
+ "whyCorrect": "El PR prolongado es criterio menor y solo se computa cuando la carditis no se ha contado como criterio mayor.",
+ "pearl": "Carditis mayor anula el PR como menor.",
+ "trap": "Contar dos veces la misma afectación cardiaca.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: Tabla 1",
+   "texto": "Only counted if carditis is not a major manifestation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no existe ese requisito temporal.",
+  "No: duplica la afectación cardiaca.",
+  "No: el PR no es un criterio mayor.",
+  "Correcta: evita contar dos veces el corazón."
+ ]
+},
+{
+ "id": "ped-c440",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Fiebre reumática: mejor evidencia de infección estreptocócica",
+ "difficulty": "residencia",
+ "src": "nrdp_fr26",
+ "vignette": "Niño de 8 años con artritis migratoria, evaluado tres semanas después de un dolor de garganta. ¿Cuál es la <span class='hy'>prueba más sólida</span> de infección estreptocócica previa?",
+ "options": [
+  "Una prueba rápida de antígeno positiva",
+  "Un único título de anticuerpos elevado",
+  "Un cultivo faríngeo positivo",
+  "Un título de anticuerpos en ascenso"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evidencia de mayor peso es un título de anticuerpos antiestreptocócicos en ascenso; le siguen el título único elevado, el cultivo y las pruebas rápidas.",
+ "pearl": "Lo más fuerte: títulos que suben.",
+ "trap": "Dar al cultivo el primer lugar cuando la infección ya pasó.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: evidencia estreptocócica",
+   "texto": "Highest evidence is a rising streptococcal antibody titre"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es inferior al ascenso de títulos.",
+  "No: es válido pero de menor peso.",
+  "No: puede reflejar estado de portador.",
+  "Correcta: demuestra infección reciente."
+ ]
+},
+{
+ "id": "ped-c441",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre reumática: analgesia antes de confirmar el diagnóstico",
+ "difficulty": "avanzada",
+ "src": "nrdp_fr26",
+ "vignette": "Escolar con artralgias intensas y fiebre, en quien sospechas fiebre reumática aguda pero <span class='hy'>todavía no está confirmada</span>. ¿Qué das para el dolor?",
+ "options": [
+  "Prednisolona",
+  "Naproxeno",
+  "Ácido acetilsalicílico",
+  "Acetaminofén"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se usa acetaminofén hasta confirmar el diagnóstico; los antiinflamatorios no esteroideos se inician después, porque pueden enmascarar la evolución articular.",
+ "pearl": "Sin diagnóstico confirmado: acetaminofén.",
+ "trap": "Iniciar antiinflamatorios y borrar la poliartritis migratoria.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: manejo sintomático",
+   "texto": "Paracetamol until the diagnosis has been confirmed; NSAIDs after confirmation of the diagnosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es de excepción y no es la primera línea.",
+  "No: se reserva para después de confirmar.",
+  "No: es antiinflamatorio y enmascara el cuadro.",
+  "Correcta: no interfiere con el diagnóstico."
+ ]
+},
+{
+ "id": "ped-c442",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre reumática: corea que interfiere con la vida diaria",
+ "difficulty": "residencia",
+ "src": "nrdp_fr26",
+ "vignette": "Niña de 11 años con corea de Sydenham; los movimientos <span class='hy'>le impiden comer y escribir</span>. Además de la profilaxis antibiótica, ¿qué tratamiento sintomático consideras primero?",
+ "options": [
+  "Fenitoína",
+  "Ácido valproico",
+  "Levetiracetam",
+  "Carbamazepina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se puede considerar haloperidol o carbamazepina cuando la corea interfiere con las actividades; el valproato se reserva para casos refractarios.",
+ "pearl": "Corea limitante: carbamazepina o haloperidol; valproato si no responde.",
+ "trap": "Empezar por el fármaco reservado para refractarios.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: corea",
+   "texto": "Haloperidol or carbamazepine can be considered if the abnormal movements interfere with daily activities; valproic acid reserved for refractory cases"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se usa para la corea reumática.",
+  "No: se reserva para casos refractarios.",
+  "No: no figura entre las opciones recomendadas.",
+  "Correcta: es una de las opciones iniciales."
+ ]
+},
+{
+ "id": "ped-c443",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre reumática: intervalo de la penicilina benzatínica",
+ "difficulty": "basica",
+ "src": "nrdp_fr26",
+ "vignette": "Adolescente que superó un primer episodio de fiebre reumática aguda e inicia profilaxis secundaria con <span class='hy'>penicilina benzatínica</span>. ¿Cada cuánto se aplica habitualmente?",
+ "options": [
+  "Cada 14 días",
+  "Cada 28 días",
+  "Cada 60 días",
+  "Cada 90 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dosis se administra cada 28 días; en algunos pacientes con recurrencia pese a la adherencia puede acortarse a cada 3 semanas.",
+ "pearl": "Profilaxis: cada 28 días.",
+ "trap": "Espaciarla a intervalos que dejan niveles insuficientes.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: profilaxis secundaria",
+   "texto": "A dose is administered every 28 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el intervalo habitual.",
+  "Correcta: es la frecuencia recomendada.",
+  "No: deja períodos sin protección.",
+  "No: deja períodos sin protección."
+ ]
+},
+{
+ "id": "ped-c444",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre reumática: duración de la profilaxis en enfermedad grave",
+ "difficulty": "residencia",
+ "src": "nrdp_fr26",
+ "vignette": "Joven de 22 años con <span class='hy'>cardiopatía reumática grave</span> que cumplió 10 años de profilaxis sin recurrencias y pide suspenderla. ¿Qué le indicas?",
+ "options": [
+  "Cambiar a amoxicilina solo en invierno",
+  "Suspenderla por superar los 10 años",
+  "Suspenderla y tratar cada faringitis",
+  "Mantenerla de por vida"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la cardiopatía reumática grave la profilaxis secundaria es de por vida; los 10 años o los 21 años de edad no bastan en este grupo.",
+ "pearl": "Valvulopatía grave: profilaxis indefinida.",
+ "trap": "Aplicar la duración de los casos leves a una enfermedad grave.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: duración",
+   "texto": "lifelong secondary antibiotic prophylaxis in patients with severe RHD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja la mayor parte del año sin protección.",
+  "No: ese plazo no aplica a enfermedad grave.",
+  "No: las recurrencias pueden ser inadvertidas.",
+  "Correcta: la gravedad obliga a continuar."
+ ]
+},
+{
+ "id": "ped-c445",
+ "tipo": "conducta",
+ "topic": "Infectología · Fiebre reumática: inyección intramuscular con valvulopatía grave",
+ "difficulty": "avanzada",
+ "src": "nrdp_fr26",
+ "vignette": "Mujer con <span class='hy'>estenosis mitral reumática grave e insuficiencia cardiaca</span> que necesita profilaxis secundaria. Según la advertencia de la American Heart Association, ¿qué penicilina prefieres?",
+ "options": [
+  "Benzatínica intravenosa cada 28 días",
+  "Benzatínica intramuscular cada 28 días",
+  "Benzatínica intramuscular cada 21 días",
+  "Penicilina oral"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se han descrito colapso cardiovascular y muerte súbita tras la inyección en pacientes con valvulopatía grave, por lo que la advertencia recomienda penicilina oral.",
+ "pearl": "Valvulopatía grave: pensar en penicilina oral.",
+ "trap": "Aplicar la vía habitual sin valorar la reserva cardiovascular.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: seguridad",
+   "texto": "patients with severe valve disease should receive oral penicillin instead of intramuscular BPG"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la benzatínica no se administra intravenosa.",
+  "No: es la vía con el riesgo descrito.",
+  "No: aumenta el número de inyecciones.",
+  "Correcta: evita el riesgo de la inyección."
+ ]
+},
+{
+ "id": "ped-c446",
+ "tipo": "datos",
+ "topic": "Infectología · Fiebre reumática: edades del tamizaje ecocardiográfico",
+ "difficulty": "dificil",
+ "src": "nrdp_fr26",
+ "vignette": "En un municipio con <span class='hy'>alta prevalencia de cardiopatía reumática</span> se planea tamizaje ecocardiográfico escolar según la OMS. ¿Qué grupo de edad incluyes?",
+ "options": [
+  "De 2 a 10 años",
+  "De 5 a 19 años",
+  "De 12 a 25 años",
+  "De 15 a 45 años"
+ ],
+ "correct": 1,
+ "whyCorrect": "La OMS recomienda el tamizaje en niños y adolescentes de 5 a 19 años, y en gestantes de poblaciones de alto riesgo.",
+ "pearl": "Tamizaje: 5 a 19 años en zonas de riesgo.",
+ "trap": "Iniciar el tamizaje en preescolares.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: tamizaje",
+   "texto": "children and adolescents 5–19 years of age and for pregnant women in high-risk populations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el rango recomendado.",
+  "Correcta: es el grupo definido.",
+  "No: deja fuera a los escolares menores.",
+  "No: no es la población objetivo escolar."
+ ]
 }
 ],
   "fichas": [

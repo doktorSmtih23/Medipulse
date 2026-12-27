@@ -12034,6 +12034,192 @@ MP_CONTENIDO.agregar({
   "No: pueden aumentar las recaídas.",
   "Correcta: es la terapia supresora."
  ]
+},
+{
+ "id": "gin-c370",
+ "tipo": "conducta",
+ "topic": "Puerperio · Mastitis lactacional: primer manejo",
+ "difficulty": "residencia",
+ "src": "afp_mast24",
+ "vignette": "Mujer en la segunda semana posparto, con un área mamaria dolorosa y eritematosa desde hace <span class='hy'>12 horas</span>, estado general bueno y sin fluctuación. ¿Cuál es el manejo inicial?",
+ "options": [
+  "Drenaje con aguja guiado por ecografía",
+  "Calor local, masaje firme y vaciado con extractor",
+  "Antibiótico intravenoso y suspender la lactancia",
+  "Antiinflamatorio, hielo y lactancia directa"
+ ],
+ "correct": 3,
+ "whyCorrect": "La mayoría de las mastitis son inflamatorias y no infecciosas: se ensaya 1 a 2 días de antiinflamatorio, hielo, alimentación directa al pecho y mínima extracción.",
+ "pearl": "Mastitis temprana: medidas conservadoras 1 a 2 días.",
+ "trap": "Vaciar a la fuerza y aplicar calor, que empeoran la inflamación.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): tratamiento",
+   "texto": "a 1- to 2-day trial of conservative measures (i.e., nonsteroidal anti-inflammatory drugs, ice application, feeding the infant directly from the breast, and minimizing pumping)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay absceso que drenar.",
+  "No: aumentan la producción y el trauma.",
+  "No: es excesivo y no se suspende la lactancia.",
+  "Correcta: son las medidas conservadoras."
+ ]
+},
+{
+ "id": "gin-c371",
+ "tipo": "diagnostico",
+ "topic": "Puerperio · Mastitis lactacional: cómo se diagnostica",
+ "difficulty": "basica",
+ "src": "afp_mast24",
+ "vignette": "Puérpera con fiebre, malestar y un <span class='hy'>área focal dolorosa y eritematosa</span> en una mama, sin mejoría ni empeoramiento previos ni inmunosupresión. ¿Qué necesitas para el diagnóstico?",
+ "options": [
+  "Mamografía bilateral",
+  "Ecografía mamaria urgente",
+  "Hemograma y proteína C reactiva",
+  "Basta la evaluación clínica"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico y no requiere laboratorio ni imágenes en el cuadro no complicado.",
+ "pearl": "Mastitis no complicada: diagnóstico clínico.",
+ "trap": "Pedir imagen de rutina en un cuadro típico.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): diagnóstico",
+   "texto": "Diagnosis is made clinically based on the presence of symptoms such as fever, malaise, focal breast tenderness"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene papel en este cuadro.",
+  "No: se reserva para casos complicados.",
+  "No: no son necesarios para diagnosticar.",
+  "Correcta: el cuadro es suficiente."
+ ]
+},
+{
+ "id": "gin-c372",
+ "tipo": "diagnostico",
+ "topic": "Puerperio · Mastitis lactacional: cuándo pedir ecografía",
+ "difficulty": "residencia",
+ "src": "afp_mast24",
+ "vignette": "Mujer tratada por mastitis que presenta un <span class='hy'>nuevo episodio en la misma zona</span> un mes después. ¿Qué estudio está indicado para descartar un absceso?",
+ "options": [
+  "Biopsia con aguja gruesa",
+  "Mamografía diagnóstica",
+  "Resonancia de mama",
+  "Ecografía mamaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ecografía se indica en inmunocomprometidas o cuando los síntomas empeoran o recurren, para identificar abscesos.",
+ "pearl": "Recurrencia o empeoramiento: ecografía.",
+ "trap": "Repetir antibiótico sin buscar una colección.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): imagen",
+   "texto": "ultrasonography should be performed to identify abscesses in immuno-compromised patients or those with worsening or recurrent symptoms"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corresponde como primer paso.",
+  "No: no es el estudio para absceso.",
+  "No: no es la primera elección.",
+  "Correcta: detecta la colección."
+ ]
+},
+{
+ "id": "gin-c373",
+ "tipo": "conducta",
+ "topic": "Puerperio · Mastitis lactacional: falla del manejo conservador",
+ "difficulty": "residencia",
+ "src": "afp_mast24",
+ "vignette": "Puérpera con mastitis que completó <span class='hy'>dos días de medidas conservadoras sin mejoría</span>; está hemodinámicamente estable y tolera la vía oral. ¿Qué haces?",
+ "options": [
+  "Hospitalizar para antibiótico intravenoso",
+  "Antibiótico oral de amplio espectro contra gramnegativos",
+  "Probiótico oral y continuar las mismas medidas",
+  "Antibiótico oral contra estafilococo y estreptococo"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin mejoría se prescribe un antibiótico de espectro reducido que cubra la flora cutánea; la mayoría se maneja en forma ambulatoria.",
+ "pearl": "Sin respuesta: antibiótico oral de espectro reducido.",
+ "trap": "Hospitalizar a una paciente estable que tolera la vía oral.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): antibiótico",
+   "texto": "If there is no improvement in symptoms, narrow-spectrum antibiotics may be prescribed to cover common skin flora (e.g., Staphylococcus, Streptococcus)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay criterios de ingreso.",
+  "No: no es el blanco de la flora cutánea.",
+  "No: el probiótico no tiene buena evidencia.",
+  "Correcta: cubre la flora habitual."
+ ]
+},
+{
+ "id": "gin-c374",
+ "tipo": "conducta",
+ "topic": "Puerperio · Mastitis lactacional: recomendación para prevenir recurrencia",
+ "difficulty": "avanzada",
+ "src": "afp_mast24",
+ "vignette": "Lactante de 6 semanas; la madre ha tenido mastitis y ahora <span class='hy'>se extrae leche después de cada toma</span> para vaciar por completo la mama. ¿Qué le aconsejas?",
+ "options": [
+  "Mantener las extracciones hasta vaciar la mama",
+  "Lactancia a demanda y reducir las extracciones",
+  "Añadir masaje vigoroso antes de cada toma",
+  "Suspender la lactancia en la mama afectada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sobreestimulación de la producción y el masaje agresivo aumentan el riesgo; se favorece la lactancia fisiológica con buen agarre en vez del extractor.",
+ "pearl": "Vaciar de más produce más leche y más mastitis.",
+ "trap": "Creer que vaciar por completo previene la mastitis.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): factores de riesgo",
+   "texto": "excessive pumping to empty the breast, heat application, and breast massage are no longer recommended because they may worsen the condition"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: perpetúa el problema.",
+  "Correcta: evita la sobreproducción.",
+  "No: el trauma tisular aumenta el riesgo.",
+  "No: interrumpir favorece la congestión."
+ ]
+},
+{
+ "id": "gin-c375",
+ "tipo": "conducta",
+ "topic": "Puerperio · Mastitis lactacional: indicación de hospitalización",
+ "difficulty": "residencia",
+ "src": "afp_mast24",
+ "vignette": "Mujer con mastitis en antibiótico oral que presenta <span class='hy'>fiebre de 39,5 °C, taquicardia e hipotensión</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Programar ecografía ambulatoria en una semana",
+  "Cambiar a otro antibiótico oral y citar en 48 horas",
+  "Añadir hielo y antiinflamatorio en casa",
+  "Hospitalizar y dar antibiótico intravenoso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si el cuadro empeora o hay preocupación por sepsis, se requieren antibióticos intravenosos e ingreso.",
+ "pearl": "Signos de sepsis: hospitalizar.",
+ "trap": "Manejar ambulatoriamente una paciente que se deteriora.",
+ "cita": [
+  {
+   "donde": "Morcomb EF, et al. Am Fam Physician 2024 (resumen): gravedad",
+   "texto": "if the condition worsens or there is a concern for sepsis, intravenous antibiotics and hospital admission may be required"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el plazo es inaceptable.",
+  "No: retrasa el manejo de una urgencia.",
+  "No: es insuficiente ante sepsis.",
+  "Correcta: hay sospecha de sepsis."
+ ]
 }
 ],
   "fichas": [

@@ -51138,6 +51138,68 @@ MP_CONTENIDO.agregar({
   "No: tras resecar se requiere menos tiempo.",
   "Correcta: trata el hueso infectado residual."
  ]
+},
+{
+ "id": "mi-c1587",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis mitral reumática: anticoagulante en fibrilación auricular",
+ "difficulty": "residencia",
+ "src": "nrdp_fr26",
+ "vignette": "Mujer de 38 años con <span class='hy'>estenosis mitral reumática grave</span> y fibrilación auricular de reciente diagnóstico, función renal normal. ¿Qué anticoagulante indicas?",
+ "options": [
+  "Ácido acetilsalicílico",
+  "Rivaroxabán",
+  "Apixabán",
+  "Warfarina"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la estenosis mitral reumática con fibrilación auricular los antagonistas de la vitamina K superaron al rivaroxabán y siguen siendo el anticoagulante de elección.",
+ "pearl": "Mitral reumática: antagonista de vitamina K, no anticoagulante directo.",
+ "trap": "Extrapolar los anticoagulantes directos de la fibrilación no valvular.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: anticoagulación",
+   "texto": "vitamin K antagonists remain a guideline recommen- dation as the anticoagulant of choice in rheumatic mitral stenosis and atrial fibrillation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: un antiagregante no protege lo suficiente.",
+  "No: fue inferior en el ensayo disponible.",
+  "No: no es el recomendado en mitral reumática.",
+  "Correcta: es el de elección en este grupo."
+ ]
+},
+{
+ "id": "mi-c1588",
+ "tipo": "conducta",
+ "topic": "Cardiología · Estenosis mitral reumática: candidato a comisurotomía percutánea",
+ "difficulty": "dificil",
+ "src": "nrdp_fr26",
+ "vignette": "Cuatro pacientes con <span class='hy'>estenosis mitral reumática grave</span> (área menor de 1,5 cm²) y síntomas. ¿Cuál es el mejor candidato para comisurotomía mitral percutánea?",
+ "options": [
+  "Válvula muy calcificada con insuficiencia moderada",
+  "Válvula flexible con trombo en la aurícula izquierda",
+  "Válvula flexible con insuficiencia mitral grave",
+  "Válvula flexible, insuficiencia leve y sin trombo"
+ ],
+ "correct": 3,
+ "whyCorrect": "La comisurotomía percutánea es la intervención de elección cuando la morfología es favorable y no hay insuficiencia moderada o grave, trombo auricular ni calcificación grave.",
+ "pearl": "Balón: válvula favorable, sin trombo ni insuficiencia relevante.",
+ "trap": "Indicarla solo por el área valvular.",
+ "cita": [
+  {
+   "donde": "Zühlke L, et al. Nat Rev Dis Primers 2026: intervención",
+   "texto": "favourable valve morphol- ogy, absence of moderate or severe mitral regurgitation, left atrial thrombus or severe valvular calcification"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: tiene dos características desfavorables.",
+  "No: el trombo contraindica el procedimiento.",
+  "No: el balón empeoraría la insuficiencia.",
+  "Correcta: cumple todas las condiciones."
+ ]
 }
 ],
   "fichas": [
