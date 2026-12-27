@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"fped_ttn26", t:"Diagnostic accuracy of lung ultrasound for transient tachypnea of the newborn: a meta-analysis (Niu Y et al.)", r:"Frontiers in Pediatrics 2026;14:1855601 · doi:10.3389/fped.2026.1855601", y:2026, k:"review"},
+  {id:"ojrd_lcpd22", t:"Legg-Calvé-Perthes disease overview (Rodríguez-Olivas AO et al.)", r:"Orphanet Journal of Rare Diseases 2022;17:125 · doi:10.1186/s13023-022-02275-z", y:2022, k:"review"},
   {id:"wjh_ala24", t:"Amebic liver abscess: An update (Kumar R et al.)", r:"World Journal of Hepatology 2024;16:316-330 · doi:10.4254/wjh.v16.i3.316", y:2024, k:"review"},
   {id:"minsalud_fa24", t:"Lineamiento para la atención clínica integral de la fiebre amarilla en Colombia (versión 1)", r:"Ministerio de Salud y Protección Social de Colombia, 2024", y:2024, k:"guideline"},
   {id:"minsalud_etmi23", t:"Memofichas. Estrategia para la eliminación de la transmisión materno infantil del VIH, la sífilis, la hepatitis B y la enfermedad de Chagas (2ª edición)", r:"Ministerio de Salud y Protección Social de Colombia, diciembre 2023", y:2023, k:"guideline"},

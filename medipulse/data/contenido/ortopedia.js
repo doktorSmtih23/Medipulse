@@ -3207,6 +3207,165 @@ MP_CONTENIDO.agregar({
   "Correcta: es la causa principal de recidiva.",
   "No: no tiene relación con la recidiva."
  ]
+},
+{
+ "id": "ort-c97",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Perthes: imagen temprana",
+ "difficulty": "residencia",
+ "src": "ojrd_lcpd22",
+ "vignette": "Escolar con dolor en la ingle desde hace 3 semanas. Sospechas necrosis de la cabeza femoral, pero las proyecciones anteroposterior y en rana salieron <span class='hy'>sin alteraciones</span>. ¿Qué estudio sigue?",
+ "options": [
+  "Ecografía como estudio definitivo",
+  "Tomografía computarizada de pelvis",
+  "Radiografía de control en un año",
+  "Resonancia magnética de cadera"
+ ],
+ "correct": 3,
+ "whyCorrect": "La resonancia puede mostrar alteraciones del fémur proximal antes que la radiografía y permite diagnóstico y tratamiento oportunos.",
+ "pearl": "Radiografía normal con sospecha: resonancia.",
+ "trap": "Dar el alta con una radiografía inicial normal.",
+ "cita": [
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: resonancia",
+   "texto": "MRI may show proximal femoral abnormalities before radiography in the setting of Legg–Calvé–Perthes disease"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no define la necrosis de la cabeza.",
+  "No: aporta poco en la fase inicial e irradia.",
+  "No: se perdería el momento de actuar.",
+  "Correcta: detecta el daño antes que la radiografía."
+ ]
+},
+{
+ "id": "ort-c98",
+ "tipo": "datos",
+ "topic": "Ortopedia infantil · Perthes: clasificación del pilar lateral",
+ "difficulty": "dificil",
+ "src": "ojrd_lcpd22",
+ "vignette": "En la fase de fragmentación, la radiografía muestra que el <span class='hy'>pilar lateral</span> de la epífisis ha perdido más del 50 % de su altura. ¿Qué grupo de Herring es?",
+ "options": [
+  "Grupo C de Herring",
+  "Grupo A de Herring",
+  "Grupo B de Herring",
+  "Catterall tipo I"
+ ],
+ "correct": 0,
+ "whyCorrect": "La clasificación de Herring se basa en la altura del pilar lateral: A sin compromiso, B pérdida menor del 50 %, C mayor del 50 %.",
+ "pearl": "Herring: A intacto, B <50 %, C >50 %.",
+ "trap": "Confundirla con Catterall, que mide la extensión de la lesión.",
+ "cita": [
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: grupos",
+   "texto": "group B: height loss < 50%; and group C: height loss > 50%"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: pérdida mayor de la mitad de la altura.",
+  "No: el grupo A conserva toda la altura.",
+  "No: el grupo B pierde menos del 50 %.",
+  "No: Catterall I es compromiso de 0 a 25 %."
+ ]
+},
+{
+ "id": "ort-c99",
+ "tipo": "datos",
+ "topic": "Ortopedia infantil · Perthes: pronóstico según la edad",
+ "difficulty": "basica",
+ "src": "ojrd_lcpd22",
+ "vignette": "Los padres de un niño con Perthes preguntan por el pronóstico. ¿Qué factor de la <span class='hy'>edad de presentación</span> es desfavorable?",
+ "options": [
+  "Inicio entre los 5 y 7 años",
+  "Inicio en la adolescencia",
+  "Inicio poco después de los 4 años",
+  "La edad no modifica el pronóstico"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los niños de 5 a 7 años tienen mejor pronóstico que los mayores; en la adolescencia el pronóstico es malo.",
+ "pearl": "Perthes: a mayor edad de inicio, peor pronóstico.",
+ "trap": "Creer que el inicio tardío es más benigno.",
+ "cita": [
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: edad",
+   "texto": "patients in adolescence have a poor prognosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el grupo de mejor evolución.",
+  "Correcta: se asocia a mal pronóstico.",
+  "No: no es la edad de peor evolución.",
+  "No: la edad es un factor pronóstico."
+ ]
+},
+{
+ "id": "ort-c100",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Perthes: manejo inicial del dolor",
+ "difficulty": "residencia",
+ "src": "ojrd_lcpd22",
+ "vignette": "Niño de 6 años con Perthes ya confirmado que presenta <span class='hy'>dolor y rigidez</span> de la cadera. ¿Cuál es la primera medida?",
+ "options": [
+  "Tracción cutánea hospitalaria de entrada",
+  "Osteotomía femoral de urgencia",
+  "Reposo 5 a 7 días y antiinflamatorios",
+  "Artroplastia de apoyo en la misma semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "El dolor o la rigidez se manejan primero con reposo de 5 a 7 días y antiinflamatorios; la tracción es para quienes no responden.",
+ "pearl": "Dolor y rigidez: reposo y AINE antes que nada.",
+ "trap": "Saltar a la tracción o a la cirugía sin probar el reposo.",
+ "cita": [
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: reposo",
+   "texto": "Patients with hip pain or stiffness should rest for 5 to 7 days"
+  },
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: tracción",
+   "texto": "Patients who do not respond to rest are hospitalized and placed in bilateral skin traction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa si el reposo falla.",
+  "No: la cirugía se reserva a casos seleccionados.",
+  "Correcta: es el primer paso.",
+  "No: es una opción de casos graves en mayores."
+ ]
+},
+{
+ "id": "ort-c101",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Perthes: indicación de cirugía",
+ "difficulty": "dificil",
+ "src": "ojrd_lcpd22",
+ "vignette": "Niño de 5 años con Perthes en fase inicial, <span class='hy'>movilidad completa e indolora</span> y compromiso de la cabeza femoral de bajo riesgo radiológico. ¿Qué conducta tomas?",
+ "options": [
+  "Liberación percutánea de los abductores",
+  "Osteotomía de Salter preventiva",
+  "Osteotomía femoral varizante precoz",
+  "Manejo sin cirugía con seguimiento"
+ ],
+ "correct": 3,
+ "whyCorrect": "En fases iniciales, con movilidad completa e indolora y bajo riesgo radiológico, en general no se requiere cirugía.",
+ "pearl": "Móvil, indoloro y bajo riesgo: observar.",
+ "trap": "Operar por el solo diagnóstico.",
+ "cita": [
+  {
+   "donde": "Rodríguez-Olivas AO, et al. Orphanet J Rare Dis 2022: no quirúrgico",
+   "texto": "surgical treatment is not necessary in patients at early stages, which have full and painless range of motion of the hip"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa si hay contractura en aducción.",
+  "No: se reserva para mayor área de daño.",
+  "No: se reserva para mayor área de daño.",
+  "Correcta: es la conducta adecuada."
+ ]
 }
 ],
   "fichas": [
