@@ -50940,6 +50940,204 @@ MP_CONTENIDO.agregar({
   "No: una dosis no basta.",
   "Correcta: la enfermedad no protege."
  ]
+},
+{
+ "id": "mi-c1581",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pie diabético: úlcera sin signos de infección",
+ "difficulty": "basica",
+ "src": "dmj_infdm25",
+ "vignette": "Hombre de 61 años con úlcera plantar neuropática de 2 cm, <span class='hy'>sin eritema, calor, edema, dolor ni pus</span>. Un hisopado tomado en otro servicio informa flora mixta. ¿Cuál es la conducta respecto al antibiótico?",
+ "options": [
+  "Aplicar antibiótico tópico y repetir el hisopado",
+  "Iniciar antibiótico oral contra cocos grampositivos",
+  "Tratar con amplio espectro guiado por el hisopado",
+  "No formular antibiótico y seguir las curaciones"
+ ],
+ "correct": 3,
+ "whyCorrect": "La infección se diagnostica por la clínica; una úlcera sin signos inflamatorios no está infectada y no debe recibir antibiótico, aunque un hisopado superficial aísle bacterias.",
+ "pearl": "Úlcera colonizada no es úlcera infectada.",
+ "trap": "Tratar el resultado de un hisopado superficial.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: antibiótico",
+   "texto": "Clinically uninfected ulcers should never receive antibiotics"
+  },
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: diagnóstico",
+   "texto": "Diagnosis should be clinical based on at least two local signs of inflammation (erythema, warmth, swelling, pain, and purulence)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no trata nada y aporta resistencia.",
+  "No: sin signos no hay indicación.",
+  "No: el hisopado refleja colonización.",
+  "Correcta: no hay infección clínica."
+ ]
+},
+{
+ "id": "mi-c1582",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pie diabético: infección leve sin antibiótico previo",
+ "difficulty": "residencia",
+ "src": "dmj_infdm25",
+ "vignette": "Mujer con úlcera en el antepié que presenta <span class='hy'>eritema y calor localizados</span>, sin compromiso sistémico y sin antibióticos previos. ¿Qué cobertura empírica eliges?",
+ "options": [
+  "Ninguna hasta recibir el cultivo de la úlcera",
+  "Grampositivos, gramnegativos y anaerobios",
+  "Cobertura contra Pseudomonas desde el inicio",
+  "Solo cocos grampositivos aerobios"
+ ],
+ "correct": 3,
+ "whyCorrect": "En la infección leve sin antibiótico previo basta cubrir cocos grampositivos aerobios: estreptococos betahemolíticos y S. aureus.",
+ "pearl": "Leve y sin antibiótico previo: estafilococo y estreptococo.",
+ "trap": "Ampliar el espectro solo porque el paciente es diabético.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: cobertura",
+   "texto": "mild diabetic foot infections without prior antibiotics are managed with agents targeting aerobic gram-positive cocci only"
+  },
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: Pseudomonas",
+   "texto": "coverage is reserved for those with recent isolation or in high-risk regions"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: hay infección clínica y debe tratarse.",
+  "No: es para infección moderada o grave.",
+  "No: se reserva para aislamiento reciente o zonas de riesgo.",
+  "Correcta: es la cobertura suficiente."
+ ]
+},
+{
+ "id": "mi-c1583",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pie diabético: muestra para cultivo",
+ "difficulty": "residencia",
+ "src": "dmj_infdm25",
+ "vignette": "Hombre con infección moderada de una úlcera del pie, con <span class='hy'>secreción purulenta y celulitis</span>. Antes de iniciar el antibiótico vas a tomar muestra microbiológica. ¿Cuál es la preferida?",
+ "options": [
+  "Hemocultivos como única muestra del paciente",
+  "Hisopado superficial del lecho de la úlcera",
+  "Hisopado del pus que drena de manera espontánea",
+  "Tejido profundo obtenido de forma aséptica"
+ ],
+ "correct": 3,
+ "whyCorrect": "El hisopado superficial suele dar una mezcla que sobrerrepresenta contaminantes y pierde anaerobios; se prefiere tejido profundo o hueso tomado asépticamente.",
+ "pearl": "En pie diabético se cultiva tejido, no superficie.",
+ "trap": "Enviar un hisopado porque es más rápido.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: muestra",
+   "texto": "deep tissue or bone specimens obtained aseptically are preferred for culture"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sustituyen la muestra local.",
+  "No: sobrerrepresenta contaminantes.",
+  "No: sigue siendo una muestra superficial.",
+  "Correcta: refleja mejor el patógeno."
+ ]
+},
+{
+ "id": "mi-c1584",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Pie diabético: sospecha de osteomielitis con radiografía normal",
+ "difficulty": "avanzada",
+ "src": "dmj_infdm25",
+ "vignette": "Mujer con úlcera sobre la cabeza del primer metatarsiano en la que <span class='hy'>la sonda toca hueso</span>. La radiografía es normal, el cuadro lleva pocos días y persiste la duda. ¿Qué paso sigue?",
+ "options": [
+  "Indicar amputación del primer radio afectado",
+  "Descartar osteomielitis por la radiografía",
+  "Repetir el hisopado superficial de la úlcera",
+  "Solicitar resonancia magnética del pie"
+ ],
+ "correct": 3,
+ "whyCorrect": "La radiografía es poco sensible en la osteomielitis aguda; si persiste la duda se recurre a la resonancia, que además delimita el compromiso de tejidos blandos.",
+ "pearl": "Sonda que toca hueso y radiografía normal: resonancia.",
+ "trap": "Descartar la infección ósea con una placa temprana.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: radiografía",
+   "texto": "radiographs (insensitive to acute osteomyelitis)"
+  },
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: resonancia",
+   "texto": "in cases of uncertainties, it is diagnosed through MRI or nuclear imaging as an alternative to MRI"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta confirmar y planear.",
+  "No: no excluye enfermedad aguda.",
+  "No: no diagnostica infección del hueso.",
+  "Correcta: aclara el diagnóstico y la extensión."
+ ]
+},
+{
+ "id": "mi-c1585",
+ "tipo": "datos",
+ "topic": "Endocrinología · Pie diabético: duración en osteomielitis sin resección",
+ "difficulty": "dificil",
+ "src": "dmj_infdm25",
+ "vignette": "Hombre con osteomielitis de una falange confirmada, que recibirá <span class='hy'>tratamiento médico, sin resección de hueso ni amputación</span>. ¿Cuánto tiempo de antibiótico se plantea?",
+ "options": [
+  "1 a 2 semanas",
+  "3 semanas",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para la osteomielitis del pie diabético sin resección ósea ni amputación se plantean 6 semanas de antibiótico.",
+ "pearl": "Osteomielitis sin cirugía ósea: 6 semanas.",
+ "trap": "Usar la duración de una infección de tejidos blandos.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: duración",
+   "texto": "6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la duración habitual en tejidos blandos.",
+  "No: aplica tras amputación menor con margen positivo.",
+  "Correcta: es la duración recomendada sin resección.",
+  "No: excede lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1586",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Pie diabético: margen óseo positivo tras amputación menor",
+ "difficulty": "avanzada",
+ "src": "dmj_infdm25",
+ "vignette": "A un paciente se le amputa un dedo del pie por osteomielitis y el <span class='hy'>cultivo del margen óseo resulta positivo</span>. La herida evoluciona bien. ¿Qué haces con el antibiótico?",
+ "options": [
+  "Dejarlo como supresión de forma indefinida",
+  "Suspenderlo porque el hueso infectado ya se retiró",
+  "Prolongarlo como si no hubiera habido resección",
+  "Mantenerlo hasta completar un máximo de 3 semanas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con amputación menor y margen óseo positivo se considera antibiótico hasta por 3 semanas, menos que en la osteomielitis no resecada.",
+ "pearl": "Margen positivo: hasta 3 semanas.",
+ "trap": "Suspender por la apariencia de la herida.",
+ "cita": [
+  {
+   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: margen",
+   "texto": "antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay indicación de supresión.",
+  "No: queda infección en el margen.",
+  "No: tras resecar se requiere menos tiempo.",
+  "Correcta: trata el hueso infectado residual."
+ ]
 }
 ],
   "fichas": [
