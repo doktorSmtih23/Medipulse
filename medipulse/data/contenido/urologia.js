@@ -1209,6 +1209,130 @@ MP_CONTENIDO.agregar({
   "No: no evalúa la causa maligna.",
   "No: no hay datos de enfermedad glomerular."
  ]
+},
+{
+ "id": "uro-c38",
+ "tipo": "diagnostico",
+ "topic": "Urología · Priapismo: gasometría cavernosa",
+ "difficulty": "residencia",
+ "src": "aua_pri21",
+ "vignette": "Hombre con erección dolorosa de seis horas y cuerpos cavernosos rígidos. La sangre aspirada es oscura. ¿Qué <span class='hy'>gasometría cavernosa</span> confirma el tipo isquémico?",
+ "options": [
+  "Oxígeno alto, dióxido de carbono bajo y pH normal",
+  "Oxígeno normal, dióxido de carbono normal y pH alto",
+  "Oxígeno bajo, dióxido de carbono alto y pH ácido",
+  "Oxígeno bajo, dióxido de carbono bajo y pH alto"
+ ],
+ "correct": 2,
+ "whyCorrect": "El priapismo isquémico agudo cursa con poco o ningún flujo cavernoso y gases anormales: hipoxia, hipercapnia y acidosis.",
+ "pearl": "Isquémico: hipoxia, hipercapnia y acidosis.",
+ "trap": "Confundirlo con la sangre arterial del no isquémico.",
+ "cita": [
+  {
+   "donde": "AUA/SMSNA, priapismo isquémico agudo, resumen, definición",
+   "texto": "characterized by little or no cavernous blood flow and abnormal cavernous blood gases (ie, hypoxic, hypercarbic, acidotic) represents a medical emergency"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: corresponde a sangre arterial, de flujo alto.",
+  "No: no refleja isquemia.",
+  "Correcta: es el patrón isquémico.",
+  "No: la isquemia acumula dióxido de carbono y ácido."
+ ]
+},
+{
+ "id": "uro-c39",
+ "tipo": "datos",
+ "topic": "Urología · Priapismo: secuela de no tratar",
+ "difficulty": "basica",
+ "src": "aua_pri21",
+ "vignette": "Paciente con priapismo isquémico de varias horas duda en aceptar el tratamiento. ¿Qué <span class='hy'>secuela</span> debes explicarle?",
+ "options": [
+  "Infertilidad por atrofia de ambos testículos",
+  "Fibrosis de los cavernosos y disfunción eréctil",
+  "Estrechez de la uretra con retención urinaria",
+  "Cáncer de pene a mediano plazo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es una urgencia que puede llevar a fibrosis cavernosa y posterior disfunción eréctil.",
+ "pearl": "Priapismo isquémico: el tiempo es tejido.",
+ "trap": "Restarle urgencia porque no amenaza la vida.",
+ "cita": [
+  {
+   "donde": "AUA/SMSNA, priapismo isquémico agudo, resumen, secuela",
+   "texto": "represents a medical emergency and may lead to cavernosal fibrosis and subsequent erectile dysfunction."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el testículo no se afecta.",
+  "Correcta: es la consecuencia descrita.",
+  "No: la uretra no es la que sufre.",
+  "No: no hay relación descrita."
+ ]
+},
+{
+ "id": "uro-c40",
+ "tipo": "conducta",
+ "topic": "Urología · Priapismo: tipo no isquémico",
+ "difficulty": "dificil",
+ "src": "aua_pri22",
+ "vignette": "Joven con erección parcial, indolora, desde hace dos días tras un golpe en el periné. La gasometría cavernosa es de <span class='hy'>aspecto arterial</span>. ¿Cómo lo enfocas?",
+ "options": [
+  "No es una urgencia; decidir según el paciente",
+  "Fenilefrina intracavernosa repetida ya mismo",
+  "Derivación quirúrgica distal de urgencia",
+  "Prótesis peneana antes de que aparezca fibrosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "El priapismo no isquémico no es una urgencia y su tratamiento se basa en los objetivos del paciente, los recursos y la experiencia.",
+ "pearl": "No isquémico: no es urgencia.",
+ "trap": "Tratarlo como si fuera isquémico.",
+ "cita": [
+  {
+   "donde": "AUA/SMSNA, priapismo recurrente y no isquémico, resumen, no isquémico",
+   "texto": "NIP is not an emergency and treatment must be based on patient objectives, available resources, and clinician experience."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: permite un manejo sin prisa.",
+  "No: es un tratamiento del tipo isquémico.",
+  "No: no hay isquemia que descomprimir.",
+  "No: es desproporcionado y sin indicación."
+ ]
+},
+{
+ "id": "uro-c41",
+ "tipo": "conducta",
+ "topic": "Urología · Priapismo: paciente con anemia falciforme",
+ "difficulty": "avanzada",
+ "src": "aua_pri22",
+ "vignette": "Hombre con anemia de células falciformes llega con <span class='hy'>priapismo isquémico de cinco horas</span>. ¿Cuál es la conducta inicial?",
+ "options": [
+  "Hidratación y oxígeno, y ver evolución varias horas",
+  "Exanguinotransfusión antes de tocar el pene",
+  "Analgesia opioide y alta con control por hematología",
+  "Aliviar la erección, con el manejo de su anemia a la par"
+ ],
+ "correct": 3,
+ "whyCorrect": "En anemia falciforme el manejo inicial se centra en el alivio urológico de la erección, y las medidas propias de la enfermedad se dan de forma simultánea.",
+ "pearl": "Falciforme: tratar el pene sin esperar a la hematología.",
+ "trap": "Dar solo medidas sistémicas y perder tiempo.",
+ "cita": [
+  {
+   "donde": "AUA/SMSNA, priapismo recurrente y no isquémico, resumen, anemia falciforme",
+   "texto": "Sickle cell disease patients presenting with an acute ischemic priapism event should initially be managed with a focus on urologic relief of the erection; standard sickle cell assessment and interventions should be considered concurrent with urologic intervention."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa la descompresión.",
+  "No: no debe anteceder al alivio urológico.",
+  "No: deja la isquemia sin tratar.",
+  "Correcta: ambas cosas, con prioridad urológica."
+ ]
 }
 ],
   "fichas": [],
