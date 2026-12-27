@@ -1826,6 +1826,262 @@ MP_CONTENIDO.agregar({
   "No: también es un antiinflamatorio.",
   "No: también es un antiinflamatorio."
  ]
+},
+{
+ "id": "ort-c54",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia · Manguito rotador: maniobra del supraespinoso",
+ "difficulty": "basica",
+ "src": "nejm_rotador24",
+ "vignette": "Oficinista de 55 años con dolor lateral de hombro nocturno. Tiene debilidad al resistir la elevación en el plano escapular <span class='hy'>con el pulgar hacia abajo</span>. ¿Qué tendón se está evaluando?",
+ "options": [
+  "Subescapular",
+  "Redondo menor",
+  "Infraespinoso",
+  "Supraespinoso"
+ ],
+ "correct": 3,
+ "whyCorrect": "La posición de lata vacía evalúa el supraespinoso, que asiste la abducción del brazo.",
+ "pearl": "El subescapular asiste la rotación interna; infraespinoso y redondo menor, la externa.",
+ "trap": "Atribuir toda debilidad del hombro al deltoides o a un rotador.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Examen",
+   "texto": "especially in the empty-can position"
+  },
+  {
+   "donde": "Revisión NEJM de manguito rotador, Anatomía",
+   "texto": "supraspinatus (assists with abduction of the arm)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es rotador interno.",
+  "No: es rotador externo.",
+  "No: es rotador externo.",
+  "Correcta: es la maniobra de lata vacía."
+ ]
+},
+{
+ "id": "ort-c55",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Manguito rotador: imagen de rutina",
+ "difficulty": "residencia",
+ "src": "nejm_rotador24",
+ "vignette": "Hombre de 50 años con dolor de hombro atraumático de 6 semanas; historia y examen sugieren claramente <span class='hy'>tendinopatía degenerativa</span>. En atención primaria, ¿qué haces primero?",
+ "options": [
+  "Fisioterapia estructurada",
+  "Resonancia de hombro",
+  "Artroscopia diagnóstica",
+  "Ecografía seriada"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando el diagnóstico es confiable, la fisioterapia es un primer paso apropiado; no se recomienda imagen avanzada de rutina en atención primaria porque hay roturas incidentales.",
+ "pearl": "Se pide ecografía o resonancia si hay duda, posible cirugía o se necesita conocer la extensión.",
+ "trap": "Pedir resonancia antes de tratar.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Tratamiento",
+   "texto": "physical therapy is an appropriate initial step"
+  },
+  {
+   "donde": "Revisión NEJM de manguito rotador, Imagen",
+   "texto": "routine imaging in primary care settings is not recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se inicia tratamiento.",
+  "No: no cambia la conducta inicial.",
+  "No: no es un estudio inicial.",
+  "No: no aporta al seguimiento inicial."
+ ]
+},
+{
+ "id": "ort-c56",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Manguito rotador: rotura traumática",
+ "difficulty": "residencia",
+ "src": "nejm_rotador24",
+ "vignette": "Hombre de 42 años que tras una <span class='hy'>caída de una escalera alta</span> no puede elevar el brazo; la ecografía muestra rotura completa. ¿Cuál es la conducta?",
+ "options": [
+  "Fisioterapia por 6 meses",
+  "Infiltración subacromial y reposo",
+  "Reparación quirúrgica pronta",
+  "Cabestrillo y control anual"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las roturas traumáticas se operan pronto para evitar la degeneración muscular y la retracción del tendón.",
+ "pearl": "La mayoría de las degenerativas, en cambio, se manejan sin cirugía.",
+ "trap": "Aplicar el manejo conservador de la rotura degenerativa a una traumática.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Trauma",
+   "texto": "traumatic rotator-cuff tears should be treated operatively soon after"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el músculo se deteriora.",
+  "No: no repara el tendón.",
+  "Correcta: cirugía temprana.",
+  "No: retrasa el tratamiento."
+ ]
+},
+{
+ "id": "ort-c57",
+ "tipo": "datos",
+ "topic": "Ortopedia · Manguito rotador: tamaño de la rotura y dolor",
+ "difficulty": "dificil",
+ "src": "nejm_rotador24",
+ "vignette": "Paciente con rotura degenerativa pregunta si el <span class='hy'>tamaño</span> visto en la resonancia explica cuánto le duele. ¿Qué es cierto?",
+ "options": [
+  "La relación con el dolor es débil",
+  "El dolor crece con el tamaño",
+  "Solo duelen las roturas completas",
+  "El grosor predice la función"
+ ],
+ "correct": 0,
+ "whyCorrect": "El tamaño y el grosor de la rotura no se asocian fuertemente con el dolor ni con la función.",
+ "pearl": "Por eso no se opera solo por la imagen.",
+ "trap": "Indicar cirugía por el tamaño visto en la resonancia.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Correlación",
+   "texto": "not strongly associated with shoulder pain and function"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: se trata al paciente.",
+  "No: no hay esa relación.",
+  "No: las parciales también duelen.",
+  "No: no es predictor fuerte."
+ ]
+},
+{
+ "id": "ort-c58",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Manguito rotador: descompresión subacromial",
+ "difficulty": "dificil",
+ "src": "nejm_rotador24",
+ "vignette": "Mujer con dolor subacromial por enfermedad del manguito sin rotura reparable; le ofrecen <span class='hy'>descompresión artroscópica</span>. ¿Qué muestra la evidencia?",
+ "options": [
+  "Supera claramente a la fisioterapia",
+  "No supera a la cirugía simulada",
+  "Previene las roturas futuras",
+  "Es el tratamiento inicial"
+ ],
+ "correct": 1,
+ "whyCorrect": "La descompresión subacromial no fue superior a la cirugía simulada y no se recomienda.",
+ "pearl": "La acromioplastia tampoco se recomienda de rutina en la reparación.",
+ "trap": "Creer que ampliar el espacio resuelve el dolor.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Cirugía",
+   "texto": "subacromial decompression was not superior to sham surgery"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no está demostrado.",
+  "Correcta: no se recomienda.",
+  "No: no hay esa evidencia.",
+  "No: lo inicial es conservador."
+ ]
+},
+{
+ "id": "ort-c59",
+ "tipo": "datos",
+ "topic": "Ortopedia · Manguito rotador: infiltración",
+ "difficulty": "residencia",
+ "src": "nejm_rotador24",
+ "vignette": "Paciente que no logra hacer fisioterapia por dolor recibe una <span class='hy'>infiltración subacromial de corticoide</span>. ¿Qué beneficio puede esperar?",
+ "options": [
+  "Curación del tendón",
+  "Reducción de la rotura",
+  "Alivio permanente",
+  "Alivio de corto plazo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El corticoide subacromial puede dar alivio del dolor y mejoría funcional a corto plazo; la evidencia es limitada.",
+ "pearl": "Sirve para facilitar la fisioterapia.",
+ "trap": "Presentarla como tratamiento definitivo y repetirla sin límite.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Infiltración",
+   "texto": "provide short-term pain relief"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no repara tejido.",
+  "No: no modifica la rotura.",
+  "No: el efecto no perdura.",
+  "Correcta: efecto transitorio."
+ ]
+},
+{
+ "id": "ort-c60",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Manguito rotador: plasma rico en plaquetas",
+ "difficulty": "avanzada",
+ "src": "nejm_rotador24",
+ "vignette": "Deportista recreativo con rotura parcial degenerativa pide <span class='hy'>plasma rico en plaquetas</span>. ¿Qué le respondes?",
+ "options": [
+  "Que es de primera línea en roturas",
+  "Reemplaza la fisioterapia",
+  "No se recomienda actualmente",
+  "Se indica antes de operar"
+ ],
+ "correct": 2,
+ "whyCorrect": "Faltan ensayos aleatorizados robustos, así que las terapias ortobiológicas no se recomiendan actualmente.",
+ "pearl": "Lo mismo aplica a las células madre.",
+ "trap": "Aceptar una terapia popular sin evidencia.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Biológicos",
+   "texto": "their use is not currently recommended"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no tiene respaldo.",
+  "No: no la reemplaza.",
+  "Correcta: sin evidencia suficiente.",
+  "No: no es requisito."
+ ]
+},
+{
+ "id": "ort-c61",
+ "tipo": "datos",
+ "topic": "Ortopedia · Manguito rotador: quién se beneficia de cirugía",
+ "difficulty": "avanzada",
+ "src": "nejm_rotador24",
+ "vignette": "En roturas degenerativas que no mejoran, ¿qué perfil se asocia en estudios observacionales a <span class='hy'>mejor resultado quirúrgico</span>?",
+ "options": [
+  "Mayor edad y rotura grande",
+  "Más joven y rotura pequeña",
+  "Infiltración grasa avanzada",
+  "Alto temor al movimiento"
+ ],
+ "correct": 1,
+ "whyCorrect": "La cirugía se asocia a mejor función y menos dolor en pacientes más jóvenes, con roturas pequeñas y bajo temor y evitación.",
+ "pearl": "La infiltración grasa se asocia a peores resultados.",
+ "trap": "Reservar la cirugía para las roturas más grandes y antiguas.",
+ "cita": [
+  {
+   "donde": "Revisión NEJM de manguito rotador, Pronóstico",
+   "texto": "function and reduced pain in patients who are younger"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: es el peor perfil.",
+  "Correcta: es el grupo favorable.",
+  "No: empeora el pronóstico.",
+  "No: empeora el pronóstico."
+ ]
 }
 ],
   "fichas": [
