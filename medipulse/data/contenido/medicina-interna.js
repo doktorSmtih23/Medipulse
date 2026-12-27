@@ -46348,6 +46348,355 @@ MP_CONTENIDO.agregar({
   "No: no causa uveítis.",
   "No: no causa inflamación ocular."
  ]
+},
+{
+ "id": "mi-c1437",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: presentación",
+ "difficulty": "residencia",
+ "src": "jama_ela26",
+ "vignette": "Hombre de 61 años con caída del pie derecho progresiva y sin dolor. Tiene <span class='hy'>atrofia y fasciculaciones junto con hiperreflexia</span> y espasticidad, sin alteración sensitiva. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Radiculopatía L5 por hernia discal",
+  "Neuropatía motora multifocal",
+  "Esclerosis lateral amiotrófica",
+  "Polineuropatía desmielinizante crónica"
+ ],
+ "correct": 2,
+ "whyCorrect": "La enfermedad combina signos de motoneurona superior (rigidez, espasticidad) e inferior (debilidad, fasciculaciones, atrofia), con debilidad progresiva e indolora de inicio focal.",
+ "pearl": "Motoneurona superior e inferior a la vez, sin dolor: pensar en ELA.",
+ "trap": "Quedarse en la causa compresiva cuando hay signos de ambas neuronas.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, presentación",
+   "texto": "characterized by progressive painless muscle weakness that typically begins in a focal region of the body"
+  },
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, motoneuronas",
+   "texto": "dysfunction indicative of both upper motor neurons (causing muscle stiffness and spasticity) and lower motor neurons (causing weakness, fasciculations, atrophy, and flaccidity)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: suele doler y no produce hiperreflexia.",
+  "No: es solo de motoneurona inferior.",
+  "Correcta: reúne ambos tipos de signos.",
+  "No: es desmielinizante, con arreflexia."
+ ]
+},
+{
+ "id": "mi-c1438",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: cómo se diagnostica",
+ "difficulty": "basica",
+ "src": "jama_ela26",
+ "vignette": "Paciente con sospecha de esclerosis lateral amiotrófica por signos de motoneurona superior e inferior. ¿En qué se <span class='hy'>basa el diagnóstico</span>?",
+ "options": [
+  "En la clínica, apoyada en la electromiografía",
+  "En la resonancia cerebral con lesiones típicas",
+  "En una biopsia muscular con hallazgos propios",
+  "En un biomarcador específico del líquido cefalorraquídeo"
+ ],
+ "correct": 0,
+ "whyCorrect": "El diagnóstico se basa en los hallazgos clínicos y puede apoyarse en la electromiografía; las imágenes sirven para descartar otras causas.",
+ "pearl": "ELA: diagnóstico clínico más electromiografía.",
+ "trap": "Esperar una imagen que lo confirme.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, diagnóstico",
+   "texto": "Amyotrophic lateral sclerosis is diagnosed based on clinical features, which can be supported by results of electromyography."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la base del diagnóstico.",
+  "No: la imagen sirve para excluir otras causas.",
+  "No: no es necesaria ni específica.",
+  "No: no existe uno que lo confirme."
+ ]
+},
+{
+ "id": "mi-c1439",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: ventilación no invasiva",
+ "difficulty": "dificil",
+ "src": "jama_ela26",
+ "vignette": "Mujer con esclerosis lateral amiotrófica, sin disnea ni ortopnea. En el control su <span class='hy'>capacidad vital forzada es del 45 %</span> del predicho. ¿Qué indicas?",
+ "options": [
+  "Repetir la espirometría cuando haya síntomas",
+  "Oxígeno por cánula nasal durante la noche",
+  "Traqueostomía electiva en las próximas semanas",
+  "Iniciar ventilación no invasiva"
+ ],
+ "correct": 3,
+ "whyCorrect": "La ventilación no invasiva se recomienda ante hipoventilación: capacidad vital forzada menor de 80 % con síntomas, menor de 50 % aun sin síntomas, o presión inspiratoria máxima menor de 60 cm H2O.",
+ "pearl": "CVF menor de 50 %: ventilación no invasiva aunque no tenga síntomas.",
+ "trap": "Esperar a la disnea o dar solo oxígeno.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, criterios",
+   "texto": "vasive ventilation is recommended for individuals when hypoventilationdevelops,definedasforcedvitalcapacitylessthan80%withsymptoms, forced vital capacity less than 50% regardless of symptoms, or maximal inspiratory pressure less than 60 cm H2O"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: por debajo de 50 % no se esperan síntomas.",
+  "No: no corrige la hipoventilación.",
+  "No: no es el primer soporte ventilatorio.",
+  "Correcta: cumple el criterio funcional."
+ ]
+},
+{
+ "id": "mi-c1440",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: gastrostomía",
+ "difficulty": "dificil",
+ "src": "jama_ela26",
+ "vignette": "Hombre con esclerosis lateral amiotrófica y disfagia en aumento, con pérdida de peso leve. Su capacidad vital forzada es de 65 %. ¿Cuándo debe considerarse la <span class='hy'>gastrostomía</span>?",
+ "options": [
+  "Cuando presente la primera neumonía por aspiración",
+  "Ahora, antes de que se comprometa más la respiración",
+  "Cuando la capacidad vital forzada baje de 30 %",
+  "Cuando ya exista desnutrición grave documentada"
+ ],
+ "correct": 1,
+ "whyCorrect": "La gastrostomía debe considerarse antes del compromiso respiratorio, por lo general con capacidad vital forzada mayor de 50 % y antes de desnutrición grave; así se reducen los riesgos del procedimiento.",
+ "pearl": "Gastrostomía temprana: CVF mayor de 50 % y antes de desnutrirse.",
+ "trap": "Dejarla como último recurso.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, momento",
+   "texto": "Gastrostomy tube placement should be considered before the onset of respiratory compromise, typically whileforced vital capacity remains greater than 50% and before severe"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es tarde y aumenta el riesgo.",
+  "Correcta: es la ventana segura.",
+  "No: con esa función el procedimiento es riesgoso.",
+  "No: se busca evitar llegar a ese punto."
+ ]
+},
+{
+ "id": "mi-c1441",
+ "tipo": "conducta",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: afecto seudobulbar",
+ "difficulty": "residencia",
+ "src": "jama_ela26",
+ "vignette": "Paciente con esclerosis lateral amiotrófica que presenta <span class='hy'>accesos de llanto y risa incontrolables</span>, no acordes con lo que siente. ¿Qué tratamiento se recomienda?",
+ "options": [
+  "Dextrometorfano con quinidina",
+  "Lorazepam en la noche",
+  "Haloperidol en dosis bajas",
+  "Levetiracetam dos veces al día"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para el afecto seudobulbar se recomienda la combinación de dextrometorfano y quinidina.",
+ "pearl": "Risa y llanto involuntarios: dextrometorfano con quinidina.",
+ "trap": "Tratarlo como depresión o como crisis.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, tratamiento",
+   "texto": "For patients with pseudobulbar affect, a combination of dextromethorphan and quinidine is recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la combinación recomendada.",
+  "No: seda y puede deprimir la respiración.",
+  "No: no trata este síntoma.",
+  "No: no son crisis epilépticas."
+ ]
+},
+{
+ "id": "mi-c1442",
+ "tipo": "datos",
+ "topic": "Neurología · Esclerosis lateral amiotrófica: terapia génica",
+ "difficulty": "avanzada",
+ "src": "jama_ela26",
+ "vignette": "Mujer de 45 años con esclerosis lateral amiotrófica familiar. El estudio genético identifica una <span class='hy'>variante patogénica en SOD1</span>. ¿Qué tratamiento dirigido está aprobado?",
+ "options": [
+  "Nusinersén intratecal",
+  "Eteplirsén intravenoso",
+  "Tofersén intratecal",
+  "Inotersén subcutáneo"
+ ],
+ "correct": 2,
+ "whyCorrect": "El tofersén es una terapia génica de administración intratecal aprobada para quienes tienen variantes en SOD1.",
+ "pearl": "SOD1: tofersén intratecal.",
+ "trap": "Confundir los oligonucleótidos de otras enfermedades.",
+ "cita": [
+  {
+   "donde": "JAMA, esclerosis lateral amiotrófica, tofersén",
+   "texto": "tofersen is an intrathecally administered gene therapy for patients with SOD1 gene variants."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es para atrofia muscular espinal.",
+  "No: es para distrofia de Duchenne.",
+  "Correcta: está dirigido a SOD1.",
+  "No: es para amiloidosis hereditaria."
+ ]
+},
+{
+ "id": "mi-c1443",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Angiopatía amiloide cerebral: criterios por imagen",
+ "difficulty": "residencia",
+ "src": "nejm_caa26",
+ "vignette": "Hombre de 74 años con deterioro cognitivo. La resonancia muestra <span class='hy'>varias microhemorragias lobares y siderosis superficial cortical</span>, sin lesiones en ganglios basales, tálamo ni tallo. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Microangiopatía hipertensiva profunda",
+  "Vasculitis primaria del sistema nervioso",
+  "Metástasis cerebrales con sangrado",
+  "Angiopatía amiloide cerebral"
+ ],
+ "correct": 3,
+ "whyCorrect": "Al menos dos lesiones hemorrágicas lobares, sin sangrado profundo ni otra causa, cumplen los criterios de Boston para angiopatía amiloide cerebral probable.",
+ "pearl": "Sangrados lobares múltiples sin lesiones profundas: angiopatía amiloide.",
+ "trap": "Atribuir toda microhemorragia a la hipertensión.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, criterios de Boston",
+   "texto": "of at least two lobar hemorrhagic lesions (intracerebral hemorrhage, microbleeds, or foci of cortical superficial siderosis) without hemor"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: compromete ganglios basales y tálamo.",
+  "No: no da este patrón característico.",
+  "No: habría masas con realce y edema.",
+  "Correcta: cumple el patrón lobar."
+ ]
+},
+{
+ "id": "mi-c1444",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Angiopatía amiloide cerebral: episodios focales transitorios",
+ "difficulty": "dificil",
+ "src": "nejm_caa26",
+ "vignette": "Mujer de 78 años con episodios repetidos de <span class='hy'>parestesias que avanzan de la mano a la cara en minutos</span>, estereotipados. La imagen muestra sangre en un surco de la convexidad contraria. ¿Qué explica mejor el cuadro?",
+ "options": [
+  "Ataques isquémicos transitorios cardioembólicos",
+  "Migraña con aura de inicio tardío",
+  "Episodios focales por angiopatía amiloide",
+  "Crisis de ausencia del adulto mayor"
+ ],
+ "correct": 2,
+ "whyCorrect": "La angiopatía amiloide produce episodios focales breves cuyos síntomas se propagan por partes contiguas del cuerpo durante minutos, a diferencia del ataque isquémico transitorio, y suelen asociarse a sangre cortical reciente.",
+ "pearl": "Síntomas que se propagan y sangre cortical: no es un AIT corriente.",
+ "trap": "Antiagregar como si fuera un AIT.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, propagación",
+   "texto": "the symptoms in these spells often spread along contiguous body parts over the course of minutes."
+  },
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, imagen",
+   "texto": "frequently discloses recent convexity subarachnoid hemorrhage or cortical superficial siderosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el déficit isquémico no suele propagarse así.",
+  "No: la sangre cortical obliga a otra explicación.",
+  "Correcta: reúne propagación y sangrado.",
+  "No: no cursan con parestesias que avanzan."
+ ]
+},
+{
+ "id": "mi-c1445",
+ "tipo": "conducta",
+ "topic": "Neurología · Angiopatía amiloide cerebral: presión arterial",
+ "difficulty": "residencia",
+ "src": "nejm_caa26",
+ "vignette": "Paciente de 72 años que se recupera de una hemorragia lobar atribuida a angiopatía amiloide. Su presión es de 142/88 mm Hg. ¿Qué <span class='hy'>meta de presión</span> fijas para prevenir otro sangrado?",
+ "options": [
+  "Menor de 160/100 mm Hg",
+  "Menor de 150/90 mm Hg",
+  "Menor de 140/90 mm Hg",
+  "Menor de 130/80 mm Hg"
+ ],
+ "correct": 3,
+ "whyCorrect": "Para la prevención secundaria de la hemorragia intracerebral se recomienda una meta menor de 130/80 mm Hg, con datos que sugieren beneficio también en la angiopatía amiloide.",
+ "pearl": "Tras hemorragia cerebral: menos de 130/80.",
+ "trap": "Tolerar cifras limítrofes por la edad.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, meta",
+   "texto": "Blood pressure control (target pressure, <130/80mm Hg) is recommended for secondary prevention of intracerebral hemorrhage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja un riesgo alto de recurrencia.",
+  "No: sigue por encima de la meta.",
+  "No: no alcanza la meta de prevención.",
+  "Correcta: es la meta recomendada."
+ ]
+},
+{
+ "id": "mi-c1446",
+ "tipo": "conducta",
+ "topic": "Neurología · Angiopatía amiloide cerebral: forma inflamatoria",
+ "difficulty": "avanzada",
+ "src": "nejm_caa26",
+ "vignette": "Hombre de 70 años con cefalea, crisis y cambios de personalidad en semanas. La resonancia muestra <span class='hy'>hiperintensidades yuxtacorticales asimétricas y microhemorragias lobares</span>. ¿Qué tratamiento tiene respaldo observacional?",
+ "options": [
+  "Anticoagulación plena con heparina",
+  "Glucocorticoides a dosis altas",
+  "Aciclovir intravenoso empírico",
+  "Anticuerpo antiamiloide mensual"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es compatible con inflamación asociada a angiopatía amiloide; los estudios observacionales sugieren mejoría clínica y por imagen con inmunosupresión como glucocorticoides a dosis altas.",
+ "pearl": "Angiopatía amiloide inflamatoria: responde a corticoides.",
+ "trap": "No reconocer una forma tratable.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, tratamiento",
+   "texto": "a course of immunosuppressive therapy such as high-dose glucocorticoids can result in clinical and imaging improvement"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de sangrado.",
+  "Correcta: es la opción con respaldo.",
+  "No: el patrón hemorrágico orienta a otra causa.",
+  "No: puede desencadenar inflamación y sangrado."
+ ]
+},
+{
+ "id": "mi-c1447",
+ "tipo": "datos",
+ "topic": "Neurología · Angiopatía amiloide cerebral: inmunoterapia para alzhéimer",
+ "difficulty": "avanzada",
+ "src": "nejm_caa26",
+ "vignette": "Paciente con enfermedad de Alzheimer temprana candidata a inmunoterapia antiamiloide. La resonancia muestra microhemorragias. ¿Hasta <span class='hy'>cuántas microhemorragias</span> admiten las recomendaciones vigentes usarla, tras discutir riesgos?",
+ "options": [
+  "Ninguna",
+  "Hasta cuatro",
+  "Hasta diez",
+  "Hasta veinte"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las recomendaciones apoyan la inmunoterapia anti-β-amiloide en pacientes con Alzheimer que tengan hasta cuatro microhemorragias, después de discutir riesgos y beneficios.",
+ "pearl": "Inmunoterapia: hasta cuatro microhemorragias.",
+ "trap": "Excluir por una sola o aceptar muchas.",
+ "cita": [
+  {
+   "donde": "NEJM, angiopatía amiloide cerebral, límite",
+   "texto": "support the use of anti-Aβ immunotherapy in patients with Alzheimer’s disease who have had up to four microbleeds"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: unas pocas no la excluyen.",
+  "Correcta: es el límite descrito.",
+  "No: supera lo admitido.",
+  "No: supera ampliamente lo admitido."
+ ]
 }
 ],
   "fichas": [

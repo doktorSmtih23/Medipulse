@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"nejm_caa26", t:"Cerebral Amyloid Angiopathy (Greenberg SM)", r:"N Engl J Med 2026;394:1836-1845. doi:10.1056/NEJMra2411298", y:2026, k:"review", u:"https://doi.org/10.1056/NEJMra2411298"},
+  {id:"jama_ela26", t:"Amyotrophic Lateral Sclerosis: A Review (Ravits J, Ferrey D, Gundogdu B, Qayoumi W, Zale C)", r:"JAMA, publicado en línea el 11 de mayo de 2026. doi:10.1001/jama.2026.6385", y:2026, k:"review", u:"https://doi.org/10.1001/jama.2026.6385"},
   {id:"jama_uve25", t:"Uveitis in Adults: A Review (Maghsoudlou P, Epps SJ, Guly CM, Dick AD)", r:"JAMA 2025;334(5):419-434. doi:10.1001/jama.2025.4358", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.4358"},
   {id:"jama_cat25", t:"Cataracts: A Review (Chen SP, Woreta F, Chang DF)", r:"JAMA 2025;333(23):2093-2103. doi:10.1001/jama.2025.1597", y:2025, k:"review", u:"https://doi.org/10.1001/jama.2025.1597"},
   {id:"jama_glau21", t:"Glaucoma in Adults-Screening, Diagnosis, and Management: A Review (Stein JD, Khawaja AP, Weizer JS)", r:"JAMA 2021;325(2):164-174. doi:10.1001/jama.2020.21899", y:2021, k:"review", u:"https://doi.org/10.1001/jama.2020.21899"},
