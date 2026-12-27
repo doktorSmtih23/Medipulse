@@ -16718,6 +16718,285 @@ MP_CONTENIDO.agregar({
   "No: no es la muestra que se usa para dosificar.",
   "No: se mide el medicamento, no la citocina."
  ]
+},
+{
+ "id": "ped-c515",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Exantemas en niños: mano, pie y boca",
+ "difficulty": "basica",
+ "src": "afp_rash26",
+ "vignette": "Niño de 3 años con <span class='hy'>úlceras orales dolorosas</span> y vesículas en manos, pies y glúteos. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Gingivoestomatitis por herpes simple",
+  "Varicela de curso habitual",
+  "Enfermedad de mano, pie y boca",
+  "Impétigo ampolloso"
+ ],
+ "correct": 2,
+ "whyCorrect": "La enfermedad de mano, pie y boca cursa con úlceras orales dolorosas y erupción vesicular en manos, pies, glúteos y genitales.",
+ "pearl": "Boca, manos, pies y glúteos: enfermedad de mano, pie y boca.",
+ "trap": "Confundirla con varicela, que es centrípeta y en distintos estadios.",
+ "cita": [
+  {
+   "donde": "Revisión de exantemas infantiles (Am Fam Physician 2026), mano, pie y boca",
+   "texto": "Hand-foot-and-mouth disease presents with painful oral ulcers and vesicular eruption of the hands, feet, buttocks, and genitals"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta encías y labios, sin manos ni pies.",
+  "No: predomina en tronco y cara.",
+  "Correcta: es la distribución típica.",
+  "No: son ampollas flácidas cutáneas."
+ ]
+},
+{
+ "id": "ped-c516",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Exantemas en niños: eritema infeccioso",
+ "difficulty": "basica",
+ "src": "afp_rash26",
+ "vignette": "Escolar con <span class='hy'>mejillas muy rojas</span>, como abofeteadas, seguidas de un exantema reticulado en tronco y extremidades. ¿Diagnóstico?",
+ "options": [
+  "Roséola súbita",
+  "Escarlatina",
+  "Sarampión",
+  "Eritema infeccioso"
+ ],
+ "correct": 3,
+ "whyCorrect": "El eritema infeccioso comienza con el signo de la mejilla abofeteada y progresa a lesiones reticulares en tronco y extremidades.",
+ "pearl": "Mejilla abofeteada y luego encaje: parvovirus.",
+ "trap": "Tratarlo con antibiótico como si fuera escarlatina.",
+ "cita": [
+  {
+   "donde": "Revisión de exantemas infantiles (Am Fam Physician 2026), eritema infeccioso",
+   "texto": "Erythema infectiosum presents with the slapped cheek rash that progresses to reticular lesions on the trunk and extremities"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aparece al ceder la fiebre en lactantes.",
+  "No: la piel es áspera como lija.",
+  "No: hay catarro, conjuntivitis y fiebre alta.",
+  "Correcta: es la evolución característica."
+ ]
+},
+{
+ "id": "ped-c517",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Exantemas en niños: impétigo ampolloso",
+ "difficulty": "residencia",
+ "src": "afp_rash26",
+ "vignette": "Niña con <span class='hy'>ampollas flácidas</span> en el tronco, sin costras color miel. ¿Qué diagnóstico y conducta corresponden?",
+ "options": [
+  "Molusco contagioso, se observa",
+  "Impétigo ampolloso, se trata con antibiótico",
+  "Impétigo no ampolloso, solo aseo",
+  "Pitiriasis rosada, se trata con antihistamínico oral"
+ ],
+ "correct": 1,
+ "whyCorrect": "El impétigo no ampolloso tiene costras color miel; el ampolloso se presenta con ampollas flácidas. Ambos se tratan con antibióticos.",
+ "pearl": "Ampolla flácida: impétigo ampolloso, antibiótico.",
+ "trap": "Esperar costras mielicéricas para diagnosticar impétigo.",
+ "cita": [
+  {
+   "donde": "Revisión de exantemas infantiles (Am Fam Physician 2026), impétigo",
+   "texto": "bullous impetigo presents with flaccid bullae; both are treated with antibiotics"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: son pápulas umbilicadas, no ampollas.",
+  "Correcta: coincide la lesión y requiere antibiótico.",
+  "No: la costra color miel es lo suyo y lleva antibiótico.",
+  "No: produce placas descamativas ovales."
+ ]
+},
+{
+ "id": "ped-c518",
+ "tipo": "conducta",
+ "topic": "Dermatología · Exantemas en niños: molusco contagioso",
+ "difficulty": "residencia",
+ "src": "afp_rash26",
+ "vignette": "Niño sano de 5 años con varias <span class='hy'>pápulas en cúpula umbilicadas</span> asintomáticas. La madre pregunta si hay que quitarlas. ¿Qué responde?",
+ "options": [
+  "Deben extirparse antes de que se maligne",
+  "Requieren aciclovir oral diez días",
+  "Suelen resolver solas en meses o años",
+  "Necesitan antibiótico tópico dos semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "El molusco contagioso se resuelve espontáneamente en meses a años; crioterapia, curetaje o tópicos son opciones, no obligaciones.",
+ "pearl": "Molusco: esperar es válido.",
+ "trap": "Tratarlo como herpes o infección bacteriana.",
+ "cita": [
+  {
+   "donde": "Revisión de exantemas infantiles (Am Fam Physician 2026), molusco",
+   "texto": "Molluscum contagiosum is characterized by dome-shaped umbilicated papules that spontaneously resolve over months to years without intervention"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una lesión benigna.",
+  "No: no es un herpesvirus.",
+  "Correcta: es autolimitado.",
+  "No: la causa es un poxvirus."
+ ]
+},
+{
+ "id": "ped-c519",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Exantemas en niños: pitiriasis rosada",
+ "difficulty": "basica",
+ "src": "afp_rash26",
+ "vignette": "Adolescente con una <span class='hy'>placa grande inicial</span> en el tronco, seguida días después de múltiples lesiones pequeñas orientadas en las líneas de la piel. ¿Qué es?",
+ "options": [
+  "Eccema numular",
+  "Tiña del cuerpo",
+  "Psoriasis en gotas",
+  "Pitiriasis rosada"
+ ],
+ "correct": 3,
+ "whyCorrect": "La pitiriasis rosada suele empezar con un gran parche heraldo en el tronco y sigue con lesiones menores alineadas con las líneas de Langer.",
+ "pearl": "Parche heraldo y árbol de navidad: pitiriasis rosada.",
+ "trap": "Tratar el parche inicial como tiña y no reconocer la erupción posterior.",
+ "cita": [
+  {
+   "donde": "Revisión de exantemas infantiles (Am Fam Physician 2026), pitiriasis rosada",
+   "texto": "Pityriasis rosea usually presents with a large herald patch on the trunk followed by the eruption of numerous smaller lesions aligned with Langer lines"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: placas en moneda muy pruriginosas.",
+  "No: no produce erupción secundaria orientada.",
+  "No: suele seguir a faringitis, sin parche heraldo.",
+  "Correcta: es la secuencia típica."
+ ]
+},
+{
+ "id": "ped-c520",
+ "tipo": "conducta",
+ "topic": "Infectología · Parásitos intestinales: oxiuros",
+ "difficulty": "basica",
+ "src": "afp_paras23",
+ "vignette": "Niño de 6 años con <span class='hy'>prurito anal nocturno</span>. Se sospechan oxiuros. ¿Cómo se confirma?",
+ "options": [
+  "Coprocultivo en medio selectivo",
+  "Test de la cinta adhesiva perianal",
+  "Serología de anticuerpos IgG en sangre venosa",
+  "Hemograma en busca de eosinofilia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las infecciones por oxiuros se diagnostican visualmente o con la prueba de la cinta o de la paleta; albendazol y pamoato de pirantel son efectivos.",
+ "pearl": "Oxiuros: cinta adhesiva perianal.",
+ "trap": "Pedir coprológico corriente y confiarse de un resultado negativo.",
+ "cita": [
+  {
+   "donde": "Revisión de parásitos intestinales (Am Fam Physician 2023), oxiuros",
+   "texto": "Pinworm infections are diagnosed visually or by a tape test or paddle test"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: busca bacterias.",
+  "Correcta: recoge los huevos de la piel perianal.",
+  "No: no se usa para este parásito.",
+  "No: no confirma el diagnóstico."
+ ]
+},
+{
+ "id": "ped-c521",
+ "tipo": "conducta",
+ "topic": "Infectología · Parásitos intestinales: giardiasis",
+ "difficulty": "dificil",
+ "src": "afp_paras23",
+ "vignette": "Niño con <span class='hy'>diarrea de 10 días</span> y distensión abdominal; se sospecha giardiasis. ¿Qué examen se recomienda?",
+ "options": [
+  "Detección de anticuerpos séricos contra Giardia",
+  "Coloración de Gram de la materia fecal fresca",
+  "Microscopía fecal con anticuerpo fluorescente directo",
+  "Endoscopia con biopsia duodenal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para Giardia se recomienda la microscopía de materia fecal con inmunofluorescencia directa; se trata con metronidazol, nitazoxanida o tinidazol.",
+ "pearl": "Giardia: inmunofluorescencia en heces.",
+ "trap": "Ir a un estudio invasivo sin examinar las heces.",
+ "cita": [
+  {
+   "donde": "Revisión de parásitos intestinales (Am Fam Physician 2023), giardiasis",
+   "texto": "To diagnose Giardia infection, stool microscopy with direct fluorescent antibody testing is recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la prueba diagnóstica.",
+  "No: no identifica protozoos.",
+  "Correcta: es el método recomendado.",
+  "No: es invasiva y no de primera línea."
+ ]
+},
+{
+ "id": "ped-c522",
+ "tipo": "diagnostico",
+ "topic": "Gastroenterología · Dolor abdominal agudo en el niño: signos de remisión quirúrgica",
+ "difficulty": "residencia",
+ "src": "afp_abdped24",
+ "vignette": "Niño de 8 años con dolor abdominal. ¿Cuál característica <span class='hy'>obliga a remitir a cirugía</span>?",
+ "options": [
+  "Hay diarrea acuosa sin sangre ni rigidez",
+  "El vómito precedió varias horas al dolor",
+  "El dolor es difuso y va disminuyendo",
+  "El dolor apareció antes del vómito"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sugieren causa quirúrgica el dolor intenso, localizado y progresivo, el dolor que precede al vómito, el vómito bilioso, la hematoquecia, la defensa y la rigidez.",
+ "pearl": "Dolor antes del vómito: pensar quirúrgico.",
+ "trap": "Atribuirlo a gastroenteritis sin mirar la secuencia.",
+ "cita": [
+  {
+   "donde": "Revisión de dolor abdominal agudo en niños (Am Fam Physician 2024), signos de alarma",
+   "texto": "pain that is severe, localized, and increases in intensity; pain preceding vomiting; bilious vomiting; hematochezia; guarding; and rigidity"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: orienta a causa infecciosa.",
+  "No: es más propio de una gastroenteritis.",
+  "No: su evolución es tranquilizadora.",
+  "Correcta: es un signo de alarma."
+ ]
+},
+{
+ "id": "ped-c523",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Dolor abdominal agudo en el niño: imagen inicial",
+ "difficulty": "basica",
+ "src": "afp_abdped24",
+ "vignette": "Niña de 9 años con dolor en fosa ilíaca derecha y sospecha de apendicitis. ¿Cuál es la <span class='hy'>imagen de primera elección</span>?",
+ "options": [
+  "Tomografía con contraste",
+  "Ecografía abdominal",
+  "Resonancia de abdomen",
+  "Radiografía de abdomen"
+ ],
+ "correct": 1,
+ "whyCorrect": "La ecografía, incluida la realizada en el punto de atención, es la imagen inicial preferida en niños por su bajo costo, facilidad y ausencia de radiación ionizante.",
+ "pearl": "Niño con dolor abdominal: ecografía primero.",
+ "trap": "Pedir tomografía de entrada e irradiar sin necesidad.",
+ "cita": [
+  {
+   "donde": "Revisión de dolor abdominal agudo en niños (Am Fam Physician 2024), imagen",
+   "texto": "is the preferred initial imaging modality due to its low cost, ease of use, and lack of ionizing radiation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: irradia y queda como segunda opción.",
+  "Correcta: es la de primera línea.",
+  "No: no es la prueba inicial.",
+  "No: aporta poco en apendicitis."
+ ]
 }
 ],
   "fichas": [

@@ -10761,6 +10761,72 @@ MP_CONTENIDO.agregar({
   "Correcta: es lo típico en vacunados.",
   "No: no produce inflamación parotídea."
  ]
+},
+{
+ "id": "cir-c345",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Trastornos temporomandibulares: diagnóstico",
+ "difficulty": "residencia",
+ "src": "afp_tmd23",
+ "vignette": "Mujer de 29 años con dolor preauricular, <span class='hy'>chasquido al abrir la boca</span> y dolor a la palpación de los músculos de la masticación. ¿Cómo se establece el diagnóstico?",
+ "options": [
+  "Con radiografía panorámica y laboratorios",
+  "Con resonancia magnética de ambas articulaciones",
+  "Con tomografía y electromiografía facial",
+  "Con la historia clínica y el examen físico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico; la tomografía o la resonancia se reservan para cuando hay duda diagnóstica.",
+ "pearl": "Trastorno temporomandibular: diagnóstico clínico.",
+ "trap": "Pedir imágenes de entrada.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), diagnóstico",
+   "texto": "The diagnosis is based on history and physical examination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no confirman este trastorno.",
+  "No: se reserva para los casos dudosos.",
+  "No: no son el primer paso.",
+  "Correcta: basta la clínica en el cuadro típico."
+ ]
+},
+{
+ "id": "cir-c346",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Trastornos temporomandibulares: manejo inicial",
+ "difficulty": "residencia",
+ "src": "afp_tmd23",
+ "vignette": "Paciente con diagnóstico reciente de trastorno temporomandibular y dolor moderado. ¿Cuál es el <span class='hy'>manejo inicial</span> más adecuado?",
+ "options": [
+  "Educación, dieta blanda, terapia física y AINE",
+  "Cirugía artroscópica de la articulación afectada",
+  "Infiltración con plasma rico en plaquetas",
+  "Antibiótico y férula rígida permanente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El manejo incluye educación (higiene del sueño, dieta blanda), terapia cognitivo-conductual y física, y fármacos como los AINE; la cirugía se reserva para casos refractarios.",
+ "pearl": "Empezar conservador; cirugía solo si es refractario.",
+ "trap": "Saltar a procedimientos con beneficio débil.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), tratamiento",
+   "texto": "Nonpharmacologic therapy includes patient education"
+  },
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), tratamiento",
+   "texto": "A referral to oral and maxillofacial surgery is indicated for refractory cases"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el manejo conservador de inicio.",
+  "No: se reserva para el dolor refractario.",
+  "No: la evidencia de beneficio es débil.",
+  "No: no es una infección."
+ ]
 }
 ],
   "fichas": [

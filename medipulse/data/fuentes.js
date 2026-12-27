@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_abdped24", t:"Acute abdominal pain in children: evaluation and management (Buel KL et al.)", r:"American Family Physician 2024;110(6):621-631 · PMID 39700366", y:2024, k:"review"},
+  {id:"afp_tmd23", t:"Temporomandibular disorders: rapid evidence review (Matheson EM et al.)", r:"American Family Physician 2023;107(1):52-58 · PMID 36689971", y:2023, k:"review"},
+  {id:"afp_paras23", t:"Common intestinal parasites (Pyzocha N, Cuda A)", r:"American Family Physician 2023;108(5):487-493 · PMID 37983700", y:2023, k:"review"},
+  {id:"afp_rash26", t:"Common skin rashes in children (Wilson JL et al.)", r:"American Family Physician 2026;114(4):345-357 · PMID 42886188", y:2026, k:"review"},
   {id:"afp_saliv24", t:"Salivary gland disorders: rapid evidence review (Kim MJ et al.)", r:"American Family Physician 2024;109(6):550-559 · PMID 38905553", y:2024, k:"review"},
   {id:"afp_cripto23", t:"Cryptorchidism (undescended testicle) (Nguyen V et al.)", r:"American Family Physician 2023;108(4):378-385 · PMID 37843945", y:2023, k:"review"},
   {id:"afp_lbp25", t:"Acute low back pain: diagnosis and management (Earwood JS et al.)", r:"American Family Physician 2025;112(5):526-536 · PMID 41252835", y:2025, k:"review"},
