@@ -10606,6 +10606,351 @@ MP_CONTENIDO.agregar({
   "No: no es una técnica indicada.",
   "Correcta: el contexto lo contraindica."
  ]
+},
+{
+ "id": "cir-c340",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Criptorquidia: bilateral no palpable",
+ "difficulty": "dificil",
+ "src": "afp_cripto23",
+ "vignette": "Recién nacido a término en quien <span class='hy'>no se palpa ninguno de los dos testículos</span>. ¿Qué evaluación es prioritaria?",
+ "options": [
+  "Ecografía escrotal de control al año de vida",
+  "Estudio endocrino por desarrollo sexual diferente",
+  "Orquidopexia bilateral en la primera semana",
+  "Observación hasta la pubertad sin estudios"
+ ],
+ "correct": 1,
+ "whyCorrect": "Ante testículos bilaterales no palpables se requiere evaluación endocrinológica para descartar trastornos del desarrollo sexual.",
+ "pearl": "Ninguno palpable: pensar en desarrollo sexual diferente.",
+ "trap": "Tratarlo como una criptorquidia corriente.",
+ "cita": [
+  {
+   "donde": "Revisión de criptorquidia (Am Fam Physician 2023), evaluación",
+   "texto": "Patients with bilateral undescended testicles that are nonpalpable should undergo endocrinologic evaluation for sexual development disorders"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa un diagnóstico urgente.",
+  "Correcta: es lo primero a descartar.",
+  "No: se opera sin conocer la causa.",
+  "No: omite un estudio necesario."
+ ]
+},
+{
+ "id": "cir-c341",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Criptorquidia: testículo retráctil",
+ "difficulty": "residencia",
+ "src": "afp_cripto23",
+ "vignette": "Niño de 4 años con un testículo que sube al canal y <span class='hy'>se deja descender y permanece en la bolsa</span>. ¿Cuál es la conducta?",
+ "options": [
+  "Tratamiento con gonadotropina coriónica",
+  "Orquidopexia en los próximos meses",
+  "Control anual hasta la pubertad",
+  "Alta definitiva sin más controles"
+ ],
+ "correct": 2,
+ "whyCorrect": "El testículo retráctil es una variante que se vigila cada año hasta la pubertad, porque puede volverse ascendido; después ese riesgo es improbable.",
+ "pearl": "Retráctil: vigilar cada año.",
+ "trap": "Darle de alta o llevarlo de una vez a cirugía.",
+ "cita": [
+  {
+   "donde": "Revisión de criptorquidia (Am Fam Physician 2023), testículo retráctil",
+   "texto": "Retractile testicles are a variant of cryptorchidism and should be monitored annually until puberty"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el manejo indicado.",
+  "No: no requiere cirugía si permanece abajo.",
+  "Correcta: vigila un posible ascenso.",
+  "No: puede ascender más adelante."
+ ]
+},
+{
+ "id": "cir-c342",
+ "tipo": "datos",
+ "topic": "Cabeza y cuello · Glándulas salivales: sitio de los cálculos",
+ "difficulty": "basica",
+ "src": "afp_saliv24",
+ "vignette": "¿En qué glándula se forma la <span class='hy'>mayoría de los cálculos salivales</span>?",
+ "options": [
+  "Salivales menores",
+  "Parótida",
+  "Sublingual",
+  "Submandibular"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las submandibulares producen saliva mucinosa rica en calcio y fosfato que drena por un conducto largo contra la gravedad: concentran más del 80% de los cálculos.",
+ "pearl": "Cálculo salival: submandibular.",
+ "trap": "Responder parótida por ser la más grande.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), epidemiología",
+   "texto": "The submandibular glands are responsible for more than 80% of salivary stones"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la localización habitual.",
+  "No: es más propensa a infección y tumores.",
+  "No: rara vez forma cálculos.",
+  "Correcta: saliva espesa y conducto ascendente."
+ ]
+},
+{
+ "id": "cir-c343",
+ "tipo": "datos",
+ "topic": "Cabeza y cuello · Glándulas salivales: germen de la sialoadenitis",
+ "difficulty": "residencia",
+ "src": "afp_saliv24",
+ "vignette": "Adulto mayor deshidratado con parotiditis supurativa aguda. ¿Cuál es la <span class='hy'>bacteria más frecuente</span>?",
+ "options": [
+  "Streptococcus pyogenes",
+  "Staphylococcus aureus",
+  "Pseudomonas aeruginosa",
+  "Haemophilus influenzae"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sialoadenitis puede ser bacteriana, viral u obstructiva; la bacteria más común es Staphylococcus aureus.",
+ "pearl": "Sialoadenitis bacteriana: cubrir S. aureus.",
+ "trap": "Elegir un antibiótico sin actividad antiestafilocócica.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), sialoadenitis",
+   "texto": "the most common bacteria is Staphylococcus aureus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el principal.",
+  "Correcta: es el germen más frecuente.",
+  "No: no es lo habitual.",
+  "No: no es el principal."
+ ]
+},
+{
+ "id": "cir-c344",
+ "tipo": "diagnostico",
+ "topic": "Cabeza y cuello · Glándulas salivales: parotiditis recurrente en vacunados",
+ "difficulty": "dificil",
+ "src": "afp_saliv24",
+ "vignette": "Niño con <span class='hy'>vacunas completas</span> que presenta episodios repetidos de inflamación parotídea. ¿Cuál es la causa más probable en ese contexto?",
+ "options": [
+  "Adenoma pleomorfo de parótida",
+  "Parotiditis por virus de paperas",
+  "Parotiditis recurrente juvenil",
+  "Sialolitiasis de la sublingual"
+ ],
+ "correct": 2,
+ "whyCorrect": "En niños, las paperas son la causa viral más común a nivel global, pero en poblaciones vacunadas predomina la parotiditis recurrente juvenil.",
+ "pearl": "Vacunado y con recurrencias: parotiditis juvenil.",
+ "trap": "Diagnosticar paperas en cada episodio.",
+ "cita": [
+  {
+   "donde": "Revisión de glándulas salivales (Am Fam Physician 2024), etiología",
+   "texto": "mumps (globally) and juvenile recurrent parotitis (in vaccinated populations)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una masa firme de crecimiento lento.",
+  "No: es raro que repita y menos en vacunados.",
+  "Correcta: es lo típico en vacunados.",
+  "No: no produce inflamación parotídea."
+ ]
+},
+{
+ "id": "cir-c345",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Trastornos temporomandibulares: diagnóstico",
+ "difficulty": "residencia",
+ "src": "afp_tmd23",
+ "vignette": "Mujer de 29 años con dolor preauricular, <span class='hy'>chasquido al abrir la boca</span> y dolor a la palpación de los músculos de la masticación. ¿Cómo se establece el diagnóstico?",
+ "options": [
+  "Con radiografía panorámica y laboratorios",
+  "Con resonancia magnética de ambas articulaciones",
+  "Con tomografía y electromiografía facial",
+  "Con la historia clínica y el examen físico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico; la tomografía o la resonancia se reservan para cuando hay duda diagnóstica.",
+ "pearl": "Trastorno temporomandibular: diagnóstico clínico.",
+ "trap": "Pedir imágenes de entrada.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), diagnóstico",
+   "texto": "The diagnosis is based on history and physical examination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no confirman este trastorno.",
+  "No: se reserva para los casos dudosos.",
+  "No: no son el primer paso.",
+  "Correcta: basta la clínica en el cuadro típico."
+ ]
+},
+{
+ "id": "cir-c346",
+ "tipo": "conducta",
+ "topic": "Cabeza y cuello · Trastornos temporomandibulares: manejo inicial",
+ "difficulty": "residencia",
+ "src": "afp_tmd23",
+ "vignette": "Paciente con diagnóstico reciente de trastorno temporomandibular y dolor moderado. ¿Cuál es el <span class='hy'>manejo inicial</span> más adecuado?",
+ "options": [
+  "Educación, dieta blanda, terapia física y AINE",
+  "Cirugía artroscópica de la articulación afectada",
+  "Infiltración con plasma rico en plaquetas",
+  "Antibiótico y férula rígida permanente"
+ ],
+ "correct": 0,
+ "whyCorrect": "El manejo incluye educación (higiene del sueño, dieta blanda), terapia cognitivo-conductual y física, y fármacos como los AINE; la cirugía se reserva para casos refractarios.",
+ "pearl": "Empezar conservador; cirugía solo si es refractario.",
+ "trap": "Saltar a procedimientos con beneficio débil.",
+ "cita": [
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), tratamiento",
+   "texto": "Nonpharmacologic therapy includes patient education"
+  },
+  {
+   "donde": "Revisión de trastornos temporomandibulares (Am Fam Physician 2023), tratamiento",
+   "texto": "A referral to oral and maxillofacial surgery is indicated for refractory cases"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el manejo conservador de inicio.",
+  "No: se reserva para el dolor refractario.",
+  "No: la evidencia de beneficio es débil.",
+  "No: no es una infección."
+ ]
+},
+{
+ "id": "cir-c347",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: estudio inicial",
+ "difficulty": "basica",
+ "src": "afp_cext26",
+ "vignette": "Niño de 4 años asintomático; la madre cree que <span class='hy'>se tragó un juguete metálico</span>. ¿Con qué estudio empieza?",
+ "options": [
+  "Tomografía con contraste",
+  "Radiografía simple",
+  "Ecografía de abdomen",
+  "Endoscopia diagnóstica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El diagnóstico empieza con radiografía simple, que es la más sensible para objetos metálicos.",
+ "pearl": "Sospecha de cuerpo extraño metálico: radiografía simple primero.",
+ "trap": "Llevar a endoscopia sin localizar el objeto.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), diagnóstico",
+   "texto": "Diagnosis should begin with plain radiography because it is most sensitive for metallic objects"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: irradia más y no es el primer paso.",
+  "Correcta: localiza el objeto metálico.",
+  "No: no es la prueba para metales.",
+  "No: se decide después de localizarlo."
+ ]
+},
+{
+ "id": "cir-c348",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: pila de botón, medida puente",
+ "difficulty": "dificil",
+ "src": "afp_cext26",
+ "vignette": "Niña de 3 años que tragó una <span class='hy'>pila de botón</span> hace una hora, alojada en el esófago. Mientras se organiza la endoscopia urgente, ¿qué puede darse?",
+ "options": [
+  "Carbón activado",
+  "Jarabe para inducir vómito",
+  "Miel por vía oral",
+  "Un vaso de leche con antiácido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pila de botón es una emergencia por el daño tisular rápido; la miel o el sucralfato pueden usarse como tratamiento puente, sin retrasar la endoscopia.",
+ "pearl": "Pila en esófago: miel (mayor de un año) mientras llega la endoscopia.",
+ "trap": "Inducir el vómito o esperar a que la pila pase sola.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), pila de botón",
+   "texto": "honey or sucralfate can be used as interim treatment before emergent EGD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no neutraliza la lesión y dificulta la visión.",
+  "No: expone de nuevo la mucosa y arriesga aspiración.",
+  "Correcta: es la medida puente descrita.",
+  "No: no hay respaldo y no frena el daño."
+ ]
+},
+{
+ "id": "cir-c349",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: moneda en esófago proximal",
+ "difficulty": "residencia",
+ "src": "afp_cext26",
+ "vignette": "Preescolar que rechaza los sólidos tras jugar con dinero. Se confirma una <span class='hy'>moneda alojada en la parte alta del esófago</span>. ¿Qué plan es el indicado?",
+ "options": [
+  "Cirugía abierta de entrada",
+  "Observación en casa una semana",
+  "Laxante y control de las heces",
+  "Extracción por endoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las monedas a menudo pasan solas, pero las grandes o alojadas proximalmente en niños pequeños pueden requerir endoscopia.",
+ "pearl": "Moneda alta y con síntomas en un niño pequeño: endoscopia.",
+ "trap": "Aplicar la observación de una moneda gástrica a una esofágica sintomática.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), monedas",
+   "texto": "large or proximally lodged coins in young children may require EGD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la endoscopia la resuelve antes.",
+  "No: eso vale para la que ya llegó al estómago.",
+  "No: no moviliza una moneda impactada.",
+  "Correcta: está alta y produce síntomas."
+ ]
+},
+{
+ "id": "cir-c350",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: impactación de alimento",
+ "difficulty": "residencia",
+ "src": "afp_cext26",
+ "vignette": "Adolescente que desde una comida <span class='hy'>no puede tragar ni la saliva</span>; se sospecha impactación de carne en el esófago. ¿Qué conducta corresponde?",
+ "options": [
+  "Endoscopia de emergencia",
+  "Radiografía de control en 24 horas",
+  "Dieta líquida y cita ambulatoria",
+  "Inhibidor de bomba y observación"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las impactaciones de alimento y los objetos absorbentes requieren endoscopia de emergencia porque tienden a obstruir el esófago.",
+ "pearl": "Bolo impactado con sialorrea: endoscopia ya.",
+ "trap": "Esperar el paso espontáneo con el paciente sin manejar su saliva.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), impactación",
+   "texto": "Food impactions and absorptive objects also require emergent EGD because of their propensity to obstruct the esophagus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: hay obstrucción y riesgo de aspiración.",
+  "No: el retraso aumenta el daño.",
+  "No: no puede tragar líquidos.",
+  "No: no desimpacta el bolo."
+ ]
 }
 ],
   "fichas": [

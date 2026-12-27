@@ -4002,6 +4002,258 @@ MP_CONTENIDO.agregar({
   "No: el deslizamiento progresaría.",
   "Correcta: previene el deslizamiento del otro lado."
  ]
+},
+{
+ "id": "ort-c122",
+ "tipo": "diagnostico",
+ "topic": "Columna · Estenosis lumbar: cuadro clínico",
+ "difficulty": "residencia",
+ "src": "afp_stenosis24",
+ "vignette": "Hombre de 66 años con dolor lumbar que irradia a ambos glúteos y piernas, <span class='hy'>empeora al caminar y alivia al sentarse</span> o inclinarse. ¿Qué es lo más probable?",
+ "options": [
+  "Estenosis del canal lumbar",
+  "Enfermedad arterial periférica",
+  "Hernia discal lumbar aguda",
+  "Sacroilitis inflamatoria"
+ ],
+ "correct": 0,
+ "whyCorrect": "El dolor urente o tipo calambre en glúteos y piernas que empeora de pie o al caminar y mejora al flexionarse o sentarse es característico de la estenosis lumbar degenerativa.",
+ "pearl": "Mejora al inclinarse: canal estrecho.",
+ "trap": "Confundirlo con claudicación vascular, que cede al detenerse aunque siga de pie.",
+ "cita": [
+  {
+   "donde": "Revisión de estenosis lumbar (Am Fam Physician 2024), cuadro clínico",
+   "texto": "worsens with standing and walking and improves with bending forward or sitting"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el patrón postural típico.",
+  "No: el dolor cede con solo detenerse.",
+  "No: suele empeorar al sentarse y ser unilateral.",
+  "No: es propia de jóvenes con rigidez matutina."
+ ]
+},
+{
+ "id": "ort-c123",
+ "tipo": "conducta",
+ "topic": "Columna · Estenosis lumbar: estudio",
+ "difficulty": "basica",
+ "src": "afp_stenosis24",
+ "vignette": "Mujer de 70 años con <span class='hy'>claudicación neurógena</span> que afecta su marcha y se plantea intervenirla. ¿Qué imagen se recomienda?",
+ "options": [
+  "Radiografía simple de columna lumbar",
+  "Resonancia magnética de columna lumbar",
+  "Gammagrafía ósea de cuerpo completo",
+  "Ecografía Doppler de miembros inferiores"
+ ],
+ "correct": 1,
+ "whyCorrect": "La resonancia es la prueba recomendada porque permite medir el canal en cortes transversales.",
+ "pearl": "Estenosis: resonancia.",
+ "trap": "Quedarse con la radiografía, que no muestra el canal.",
+ "cita": [
+  {
+   "donde": "Revisión de estenosis lumbar (Am Fam Physician 2024), diagnóstico",
+   "texto": "Magnetic resonance imaging is the recommended diagnostic test because it allows cross-sectional measurement of the spinal canal"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no permite medir el canal.",
+  "Correcta: muestra el canal y las raíces.",
+  "No: no evalúa la compresión neural.",
+  "No: estudia vasos, no el canal."
+ ]
+},
+{
+ "id": "ort-c124",
+ "tipo": "conducta",
+ "topic": "Columna · Lumbalgia aguda: fármacos",
+ "difficulty": "dificil",
+ "src": "afp_lbp25",
+ "vignette": "Adulto con <span class='hy'>lumbalgia aguda inespecífica</span>, sin señales de alarma. ¿Cuál esquema es el más adecuado?",
+ "options": [
+  "Acetaminofén en horario y reposo relativo",
+  "Reposo en cama y relajante con una benzodiazepina",
+  "Mantenerse activo, calor local y un AINE",
+  "Pregabalina nocturna y control en un mes"
+ ],
+ "correct": 2,
+ "whyCorrect": "La primera línea es mantener la actividad, calor y otras medidas no farmacológicas; los AINE son una opción. No se recomiendan de rutina benzodiazepinas, gabapentinoides, opioides ni acetaminofén.",
+ "pearl": "Lumbalgia aguda: moverse, calor, AINE.",
+ "trap": "Formular acetaminofén de rutina.",
+ "cita": [
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), tratamiento",
+   "texto": "first-line treatment involves maintaining activity, use of heat therapy, and other nonpharmacologic treatments"
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), tratamiento",
+   "texto": "Drugs that should not routinely be used include benzodiazepines, gabapentin, pregabalin, opioids, and acetaminophen"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el acetaminofén no se usa de rutina.",
+  "No: ni reposo en cama ni benzodiazepinas.",
+  "Correcta: sigue la primera línea.",
+  "No: el gabapentinoide no está indicado."
+ ]
+},
+{
+ "id": "ort-c125",
+ "tipo": "conducta",
+ "topic": "Columna · Lumbalgia aguda: cuándo estudiar",
+ "difficulty": "residencia",
+ "src": "afp_lbp25",
+ "vignette": "Paciente con lumbalgia inespecífica que sigue con dolor <span class='hy'>9 semanas después</span> pese a un manejo adecuado, sin déficit. ¿Qué procede?",
+ "options": [
+  "Repetir el mismo manejo sin estudios",
+  "Iniciar un opioide de acción prolongada diaria",
+  "Indicar reposo laboral de tres meses",
+  "Pedir imágenes y laboratorios para buscar causa"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dolor que persiste más de 8 semanas pese a tratamiento apropiado amerita considerar imágenes y laboratorios para identificar causas específicas.",
+ "pearl": "Más de 8 semanas: estudiar.",
+ "trap": "Esperar indefinidamente o escalar a opioides.",
+ "cita": [
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), seguimiento",
+   "texto": "Patients with pain persisting beyond 8 weeks despite appropriate therapy should be considered for imaging and laboratory evaluation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya se superó el plazo de espera.",
+  "No: no es la respuesta a la persistencia.",
+  "No: la inactividad empeora el pronóstico.",
+  "Correcta: corresponde al umbral de estudio."
+ ]
+},
+{
+ "id": "ort-c126",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Enfermedad de Sever",
+ "difficulty": "residencia",
+ "src": "afp_overuse23",
+ "vignette": "Niño de 10 años futbolista con <span class='hy'>dolor en el talón</span> que empeora al correr. Duele al comprimir el calcáneo con las dos manos. ¿Diagnóstico?",
+ "options": [
+  "Apofisitis del calcáneo",
+  "Fascitis plantar",
+  "Fractura de estrés de tibia",
+  "Coalición tarsiana"
+ ],
+ "correct": 0,
+ "whyCorrect": "La apofisitis calcánea es una causa frecuente de dolor de talón en el deportista joven y se diagnostica clínicamente con la prueba de compresión del calcáneo.",
+ "pearl": "Niño deportista y dolor de talón: comprimir el calcáneo.",
+ "trap": "Rotularlo como fascitis plantar del adulto.",
+ "cita": [
+  {
+   "donde": "Revisión de lesiones por sobreuso infantil (Am Fam Physician 2023), apofisitis calcánea",
+   "texto": "Calcaneal apophysitis is a common cause of heel pain in young athletes and can be diagnosed clinically with the calcaneal squeeze test"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la compresión reproduce el dolor.",
+  "No: duele en la planta y es del adulto.",
+  "No: el dolor no está en el calcáneo.",
+  "No: produce rigidez del retropié."
+ ]
+},
+{
+ "id": "ort-c127",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Muñeca del gimnasta",
+ "difficulty": "dificil",
+ "src": "afp_overuse23",
+ "vignette": "Gimnasta de 11 años con <span class='hy'>dolor crónico de muñeca</span> y sensibilidad en la fisis distal del radio. ¿Manejo inicial?",
+ "options": [
+  "Infiltración con corticoide en la fisis",
+  "Inmovilización y manejo conservador",
+  "Epifisiodesis temprana del radio distal",
+  "Continuar entrenando con analgésicos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La muñeca del gimnasta es una lesión por sobreuso de la epífisis distal del radio y se maneja de forma conservadora con inmovilización.",
+ "pearl": "Fisis del radio irritada: inmovilizar.",
+ "trap": "Dejar que siga cargando con analgesia.",
+ "cita": [
+  {
+   "donde": "Revisión de lesiones por sobreuso infantil (Am Fam Physician 2023), muñeca del gimnasta",
+   "texto": "Gymnast's wrist should be managed conservatively with immobilization"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: daña un cartílago de crecimiento.",
+  "Correcta: permite recuperar la fisis.",
+  "No: es cirugía no indicada de entrada.",
+  "No: la carga perpetúa la lesión."
+ ]
+},
+{
+ "id": "ort-c128",
+ "tipo": "diagnostico",
+ "topic": "Ortopedia infantil · Codo del lanzador",
+ "difficulty": "avanzada",
+ "src": "afp_overuse23",
+ "vignette": "Beisbolista de 12 años con dolor en la cara medial del codo y <span class='hy'>menor velocidad de lanzamiento</span>. ¿Qué lesión explica el cuadro?",
+ "options": [
+  "Osteocondritis del cóndilo lateral",
+  "Epicondilitis lateral del codo",
+  "Apofisitis del epicóndilo medial",
+  "Bursitis del olécranon"
+ ],
+ "correct": 2,
+ "whyCorrect": "El codo de las ligas menores es una apofisitis del epicóndilo medial; suele referirse pérdida de velocidad o de precisión al lanzar.",
+ "pearl": "Lanzador con dolor medial: apófisis medial.",
+ "trap": "Pensar en el codo de tenista del adulto.",
+ "cita": [
+  {
+   "donde": "Revisión de lesiones por sobreuso infantil (Am Fam Physician 2023), codo de ligas menores",
+   "texto": "little league elbow is an apophysitis of the medial epicondyle"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el dolor es lateral.",
+  "No: duele en la cara lateral y es del adulto.",
+  "Correcta: es la lesión por tracción medial.",
+  "No: produce tumefacción posterior."
+ ]
+},
+{
+ "id": "ort-c129",
+ "tipo": "conducta",
+ "topic": "Mano · Dedo en gatillo",
+ "difficulty": "residencia",
+ "src": "afp_occup25",
+ "vignette": "Operaria que sujeta herramientas todo el día presenta un dedo que <span class='hy'>se traba al extenderlo</span>. ¿Cuál es el tratamiento de primera línea?",
+ "options": [
+  "Inmovilización con yeso por seis semanas",
+  "Liberación quirúrgica inmediata de la polea",
+  "Antibiótico oral durante diez días",
+  "Infiltración local con corticosteroide"
+ ],
+ "correct": 3,
+ "whyCorrect": "El dedo en gatillo es una tenosinovitis estenosante de los flexores; la infiltración con corticoide es de primera línea.",
+ "pearl": "Dedo en gatillo: infiltrar primero.",
+ "trap": "Ir a cirugía sin intentar la infiltración.",
+ "cita": [
+  {
+   "donde": "Revisión de lesiones ocupacionales (Am Fam Physician 2025), dedo en gatillo",
+   "texto": "Corticosteroid injection is a first-line treatment for trigger finger"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el manejo recomendado.",
+  "No: queda para el fracaso conservador.",
+  "No: no es una infección.",
+  "Correcta: es la primera línea."
+ ]
 }
 ],
   "fichas": [
