@@ -49959,6 +49959,223 @@ MP_CONTENIDO.agregar({
   "No: es menos eficaz y peor tolerado.",
   "No: no basta tras falla a un inhibidor NS5A."
  ]
+},
+{
+ "id": "mi-c1550",
+ "tipo": "diagnostico",
+ "topic": "Neumología · Hipertensión pulmonar: clasificación hemodinámica",
+ "difficulty": "residencia",
+ "src": "rr_hp26",
+ "vignette": "Cateterismo derecho: presión arterial pulmonar media de 34 mmHg, <span class='hy'>presión de enclavamiento de 10 mmHg</span> y resistencia vascular pulmonar de 6 unidades Wood. ¿Cómo la clasificas?",
+ "options": [
+  "Hipertensión pulmonar precapilar",
+  "Poscapilar aislada",
+  "Combinada pre y poscapilar",
+  "Hipertensión pulmonar de ejercicio"
+ ],
+ "correct": 0,
+ "whyCorrect": "La hipertensión pulmonar precapilar se define por presión media mayor de 20 mmHg con enclavamiento de 15 mmHg o menos y resistencia mayor de 2 unidades Wood.",
+ "pearl": "Media > 20: mirar enclavamiento (15) y resistencia (2).",
+ "trap": "Clasificar solo por la presión media sin usar el enclavamiento.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: precapilar",
+   "texto": "Precapillary PH is defined by a maximum pulmonary arterial wedge pressure of 15 mmHg and a pulmonary arterial resistance (PVR) above 2 Wood units (WU)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: enclavamiento normal y resistencia alta.",
+  "No: exigiría enclavamiento mayor de 15.",
+  "No: también exige enclavamiento mayor de 15.",
+  "No: se define con medidas en esfuerzo."
+ ]
+},
+{
+ "id": "mi-c1551",
+ "tipo": "conducta",
+ "topic": "Neumología · Hipertensión pulmonar: componente poscapilar",
+ "difficulty": "dificil",
+ "src": "rr_hp26",
+ "vignette": "Paciente con falla cardíaca y cateterismo que muestra media de 42 mmHg, <span class='hy'>enclavamiento de 20 mmHg</span> y resistencia de 4 unidades Wood. Proponen tadalafilo. ¿Qué decides?",
+ "options": [
+  "No iniciar vasodilatador pulmonar",
+  "Iniciar tadalafilo a dosis plena",
+  "Iniciar bosentán junto con tadalafilo",
+  "Iniciar epoprostenol en infusión"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la forma combinada no hay estudios de alta calidad que muestren beneficio de ningún fármaco para hipertensión arterial pulmonar cuando el enclavamiento supera 15 mmHg, y con tadalafilo la mortalidad favoreció al placebo.",
+ "pearl": "Enclavamiento > 15: no dar vasodilatadores pulmonares.",
+ "trap": "Tratar la presión pulmonar alta como si fuera hipertensión arterial pulmonar.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: PAWP",
+   "texto": "there is not a single high-quality study showing evidence for beneficial effects of any PAH drug in patients with PAWP > 15 mmHg"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay beneficio demostrado.",
+  "No: el ensayo no mostró beneficio y preocupó la mortalidad.",
+  "No: añade fármacos sin evidencia.",
+  "No: es para hipertensión arterial pulmonar."
+ ]
+},
+{
+ "id": "mi-c1552",
+ "tipo": "conducta",
+ "topic": "Neumología · Hipertensión pulmonar: terapia inicial del grupo 1",
+ "difficulty": "residencia",
+ "src": "rr_hp26",
+ "vignette": "Mujer de 34 años sin comorbilidades con <span class='hy'>hipertensión arterial pulmonar idiopática</span> confirmada, sin respuesta vasorreactiva y sin criterios de alto riesgo. ¿Qué esquema inicial es el habitual?",
+ "options": [
+  "Antagonista de endotelina y sildenafilo",
+  "Calcioantagonista a dosis altas y solo",
+  "Sotatercept como primer y único fármaco",
+  "Anticoagulación y diurético sin vasodilatador"
+ ],
+ "correct": 0,
+ "whyCorrect": "Según el algoritmo, el paciente típico inicia terapia oral combinada con un antagonista de receptores de endotelina y un inhibidor de la fosfodiesterasa 5, y se reevalúa el riesgo.",
+ "pearl": "HAP sin vasorreactividad: doble terapia oral inicial.",
+ "trap": "Usar calcioantagonistas sin vasorreactividad positiva.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: combinación",
+   "texto": "mostly go on an oral combination therapy with an endothelin receptor antagonist (ERA) and a PDE5i"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la combinación inicial habitual.",
+  "No: requiere respuesta vasorreactiva.",
+  "No: se añade al escalar la terapia.",
+  "No: no trata la vasculopatía pulmonar."
+ ]
+},
+{
+ "id": "mi-c1553",
+ "tipo": "conducta",
+ "topic": "Neumología · Hipertensión pulmonar: asociada a enfermedad pulmonar",
+ "difficulty": "dificil",
+ "src": "rr_hp26",
+ "vignette": "Hombre con <span class='hy'>EPOC e hipertensión pulmonar leve</span> en el cateterismo. Pregunta por un vasodilatador pulmonar específico. ¿Cuál es la postura actual?",
+ "options": [
+  "No se recomienda de rutina en el grupo 3",
+  "Iniciar antagonista de endotelina de entrada",
+  "Iniciar treprostinil inhalado a todo paciente",
+  "Iniciar triple terapia como en el grupo 1"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la hipertensión pulmonar del grupo 3 no se recomienda tratar con fármacos para hipertensión arterial pulmonar; pueden hacerse excepciones si es muy grave y en centros expertos.",
+ "pearl": "Grupo 3: tratar el pulmón; vasodilatadores solo por excepción.",
+ "trap": "Extrapolar el tratamiento del grupo 1.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: grupo 3",
+   "texto": "therapy with PAH drugs is not recommended in Group 3 PH"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no es tratamiento de rutina.",
+  "No: no está recomendado en este grupo.",
+  "No: en EPOC se asoció a efectos adversos y muertes.",
+  "No: no aplica a la forma leve por EPOC."
+ ]
+},
+{
+ "id": "mi-c1554",
+ "tipo": "conducta",
+ "topic": "Neumología · Hipertensión pulmonar: tromboembólica crónica operable",
+ "difficulty": "basica",
+ "src": "rr_hp26",
+ "vignette": "Mujer con disnea un año después de una embolia. Se confirma <span class='hy'>hipertensión pulmonar tromboembólica crónica operable</span>. Ya está anticoagulada. ¿Qué sigue?",
+ "options": [
+  "Endarterectomía pulmonar",
+  "Riociguat como primera opción",
+  "Angioplastia pulmonar con balón",
+  "Trasplante pulmonar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el paciente puede operarse con endarterectomía pulmonar, debe operarse; la angioplastia con balón y el tratamiento médico quedan para quienes no.",
+ "pearl": "Tromboembólica crónica operable: endarterectomía.",
+ "trap": "Dar tratamiento médico a quien puede curarse con cirugía.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: endarterectomía",
+   "texto": "If patients can be operated by means of pulmonary endarterectomy, they should actually be operated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el tratamiento de elección.",
+  "No: se usa en los no operables.",
+  "No: es la alternativa cuando no se puede operar.",
+  "No: no es el paso en un caso operable."
+ ]
+},
+{
+ "id": "mi-c1555",
+ "tipo": "conducta",
+ "topic": "Neumología · Hipertensión pulmonar: tromboembólica crónica inoperable",
+ "difficulty": "avanzada",
+ "src": "rr_hp26",
+ "vignette": "Paciente con hipertensión pulmonar tromboembólica crónica <span class='hy'>no operable</span> por lesiones distales accesibles por cateterismo. ¿Qué opción se prefiere?",
+ "options": [
+  "Angioplastia pulmonar con balón",
+  "Selexipag como primera línea",
+  "Macitentán a dosis altas",
+  "Endarterectomía pulmonar de rescate"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la enfermedad inoperable se prefiere la angioplastia pulmonar con balón frente al tratamiento médico con riociguat.",
+ "pearl": "Inoperable: angioplastia con balón antes que fármacos.",
+ "trap": "Empezar con fármacos cuyo ensayo no mostró beneficio.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: angioplastia",
+   "texto": "balloon pulmonary angioplasty is the preferred therapy option vs. medical therapy with riociguat"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la opción preferida.",
+  "No: su estudio se suspendió por futilidad.",
+  "No: su estudio se terminó por futilidad.",
+  "No: ya se definió que no es operable."
+ ]
+},
+{
+ "id": "mi-c1556",
+ "tipo": "datos",
+ "topic": "Neumología · Hipertensión pulmonar: efectos adversos del sotatercept",
+ "difficulty": "avanzada",
+ "src": "rr_hp26",
+ "vignette": "Paciente con hipertensión arterial pulmonar en tratamiento con <span class='hy'>sotatercept</span>. ¿Cuál es un efecto adverso de especial interés que debes vigilar?",
+ "options": [
+  "Telangiectasias y epistaxis",
+  "Tos seca y angioedema",
+  "Ototoxicidad irreversible",
+  "Hipercalemia y ginecomastia"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el seguimiento a largo plazo aparecieron telangiectasias y sangrado nasal en cerca del 20% durante el primer año, además de sangrados graves en alrededor del 5%.",
+ "pearl": "Sotatercept: telangiectasias y sangrado.",
+ "trap": "No vigilar sangrado por no ser un anticoagulante.",
+ "cita": [
+  {
+   "donde": "Olschewski H. Respir Res 2026: telangiectasias",
+   "texto": "There were adverse events of special interest (AESI), teleangiectasia and nose bleeding"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son los eventos descritos.",
+  "No: son propios de otros grupos de fármacos.",
+  "No: no se describe con este fármaco.",
+  "No: es típico de antagonistas de aldosterona."
+ ]
 }
 ],
   "fichas": [
