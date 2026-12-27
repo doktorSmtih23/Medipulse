@@ -12526,6 +12526,192 @@ MP_CONTENIDO.agregar({
   "No: no es válida con tanta hemoglobina fetal.",
   "No: la ausencia puede ser artefacto."
  ]
+},
+{
+ "id": "ped-c383",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ductus arterioso persistente: confirmar la repercusión",
+ "difficulty": "basica",
+ "src": "aap_dap25",
+ "vignette": "Prematuro de 27 semanas con soplo y pulsos amplios al quinto día. ¿Qué examen se necesita para <span class='hy'>confirmar el ductus y saber si repercute</span>?",
+ "options": [
+  "Ecocardiografía",
+  "Radiografía de tórax",
+  "Péptido natriurético",
+  "Electrocardiograma"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ecocardiografía es esencial para confirmar el ductus y valorar su importancia hemodinámica.",
+ "pearl": "Ductus del prematuro: ecocardiografía.",
+ "trap": "Tratar solo por el soplo.",
+ "cita": [
+  {
+   "donde": "Informe clínico de la AAP sobre ductus en prematuros, resumen, diagnóstico",
+   "texto": "Echocardiography is essential for confirming the presence of a PDA and assessing hemodynamic significance."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: confirma y mide la repercusión.",
+  "No: muestra signos indirectos e inespecíficos.",
+  "No: apoya, pero no confirma ni caracteriza.",
+  "No: no visualiza el conducto."
+ ]
+},
+{
+ "id": "ped-c384",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ductus arterioso persistente: tratamiento precoz",
+ "difficulty": "residencia",
+ "src": "aap_dap25",
+ "vignette": "Prematuro de 26 semanas con ductus permeable en el ecocardiograma del <span class='hy'>tercer día de vida</span>, sin inestabilidad grave. ¿Qué conducta se recomienda?",
+ "options": [
+  "Manejo expectante con seguimiento",
+  "Ibuprofeno profiláctico desde ya",
+  "Ligadura quirúrgica temprana",
+  "Cierre por cateterismo en la primera semana"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cierre médico profiláctico o antes de las 2 semanas no mostró beneficio frente al manejo expectante y no se recomienda.",
+ "pearl": "Antes de 2 semanas: no cerrar de rutina.",
+ "trap": "Cerrar todo ductus apenas se ve.",
+ "cita": [
+  {
+   "donde": "Informe clínico de la AAP sobre ductus en prematuros, resumen, cierre temprano",
+   "texto": "indicate the lack of benefits of prophylactic or early (<2 weeks of age) medical closure of PDA as compared with expectant management, and they are, therefore, not recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que sostiene la evidencia actual.",
+  "No: la profilaxis no mejora los desenlaces.",
+  "No: los procedimientos no son primera línea.",
+  "No: no hay beneficio y agrega riesgo."
+ ]
+},
+{
+ "id": "ped-c385",
+ "tipo": "datos",
+ "topic": "Neonatología · Ductus arterioso persistente: fármacos para el cierre médico",
+ "difficulty": "residencia",
+ "src": "aap_dap25",
+ "vignette": "Prematuro de 3 semanas con ductus hemodinámicamente significativo en quien se decide cierre farmacológico. ¿Cuáles son <span class='hy'>las opciones reconocidas</span>?",
+ "options": [
+  "Ibuprofeno o paracetamol",
+  "Prostaglandina E1 o sildenafil",
+  "Furosemida o digoxina",
+  "Dexametasona o cafeína"
+ ],
+ "correct": 0,
+ "whyCorrect": "El cierre médico del ductus significativo se hace con ibuprofeno o paracetamol.",
+ "pearl": "Cierre médico: ibuprofeno o paracetamol.",
+ "trap": "Dar prostaglandina, que mantiene el ductus abierto.",
+ "cita": [
+  {
+   "donde": "Informe clínico de la AAP sobre ductus en prematuros, resumen, fármacos",
+   "texto": "Medical closure of a PDA using ibuprofen or acetaminophen is an option for a hemodynamically significant PDA (hsPDA)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son los fármacos reconocidos.",
+  "No: la prostaglandina mantiene abierto el conducto.",
+  "No: manejan síntomas, no cierran el ductus.",
+  "No: tienen otras indicaciones neonatales."
+ ]
+},
+{
+ "id": "ped-c386",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ductus arterioso persistente: fracaso del tratamiento médico",
+ "difficulty": "dificil",
+ "src": "aap_dap25",
+ "vignette": "Lactante prematuro con ductus significativo que <span class='hy'>persiste pese a dos ciclos de fármacos</span> y sigue dependiente del ventilador. ¿Qué se puede considerar?",
+ "options": [
+  "Cierre por cateterismo o ligadura quirúrgica",
+  "Repetir fármacos de forma indefinida",
+  "Iniciar prostaglandina en infusión",
+  "Dar de alta sin seguimiento cardiológico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si el ductus significativo persiste pese al tratamiento médico, o este está contraindicado, se considera el cierre por catéter o la ligadura.",
+ "pearl": "Falla médica: catéter o cirugía.",
+ "trap": "Insistir sin límite con el mismo fármaco.",
+ "cita": [
+  {
+   "donde": "Informe clínico de la AAP sobre ductus en prematuros, resumen, rescate",
+   "texto": "If the hsPDA persists despite medical therapy (or if medical therapy is contraindicated), such infants may be considered for either transcatheter closure or surgical ligation."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son las opciones de rescate.",
+  "No: suma toxicidad sin probar beneficio.",
+  "No: mantendría abierto el conducto.",
+  "No: el ductus sigue repercutiendo."
+ ]
+},
+{
+ "id": "ped-c387",
+ "tipo": "diagnostico",
+ "topic": "Neonatología · Ductus arterioso persistente: quién es candidato a cierre por procedimiento",
+ "difficulty": "avanzada",
+ "src": "jperi_dap24",
+ "vignette": "¿En cuál de estos niños es razonable considerar el <span class='hy'>cierre por procedimiento</span> de un ductus grande y significativo?",
+ "options": [
+  "Nacido a las 25 semanas, con 14 días en ventilación invasiva",
+  "Nacido a las 33 semanas, respirando aire ambiente",
+  "Nacido a las 26 semanas, al segundo día de vida",
+  "Nacido a término, asintomático y sin ventilador"
+ ],
+ "correct": 0,
+ "whyCorrect": "La guía plantea considerar el cierre por procedimiento en menores de 28 semanas con ventilación invasiva por más de 10 días y ductus grande y significativo.",
+ "pearl": "Procedimiento: <28 semanas y >10 días ventilado.",
+ "trap": "Intervenir a un prematuro tardío estable.",
+ "cita": [
+  {
+   "donde": "Guía de cierre del ductus por procedimiento, resumen, candidatos",
+   "texto": "Procedural PDA closure may be considered in extremely preterm infants (<28 weeks gestational age) requiring invasive mechanical ventilation >10 postnatal days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cumple edad y ventilación.",
+  "No: no es extremo ni está ventilado.",
+  "No: es demasiado pronto.",
+  "No: no pertenece al grupo de la recomendación."
+ ]
+},
+{
+ "id": "ped-c388",
+ "tipo": "conducta",
+ "topic": "Neonatología · Ductus arterioso persistente: qué procedimiento preferir",
+ "difficulty": "dificil",
+ "src": "jperi_dap24",
+ "vignette": "Prematuro extremo que requiere cierre por procedimiento en un centro <span class='hy'>con experiencia en hemodinamia neonatal</span> y con anatomía adecuada. ¿Qué técnica se prefiere?",
+ "options": [
+  "Cierre transcatéter",
+  "Ligadura por toracotomía",
+  "Septostomía con balón",
+  "Cerclaje de la arteria pulmonar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con experiencia institucional y características adecuadas, el cierre transcatéter puede ser la opción preferida sobre la ligadura.",
+ "pearl": "Si hay experiencia, catéter antes que ligadura.",
+ "trap": "Operar por costumbre.",
+ "cita": [
+  {
+   "donde": "Guía de cierre del ductus por procedimiento, resumen, técnica",
+   "texto": "transcatheter PDA closure may be considered as the preferred approach over PDA ligation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la preferida en ese contexto.",
+  "No: queda como alternativa.",
+  "No: se usa en cardiopatías con mezcla insuficiente.",
+  "No: es un paliativo de hiperflujo por otras causas."
+ ]
 }
 ],
   "fichas": [
