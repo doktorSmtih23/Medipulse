@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"clinmed_asma25", t:"Management of asthma in pregnancy (Jones CE, Jamil Y)", r:"Clin Med (Lond) 2025;25(1):100277 · doi:10.1016/j.clinme.2024.100277", y:2025, k:"review"},
   {id:"jcem_hsc25", t:"Clinical manifestations and treatment challenges in infants and children with classic congenital adrenal hyperplasia (Nokoff NJ, Buchanan C, Barker JM)", r:"J Clin Endocrinol Metab 2025;110(Suppl 1):S13-S24 · doi:10.1210/clinem/dgae563", y:2025, k:"review"},
   {id:"ejendo_ts24", t:"Clinical practice guidelines for the care of girls and women with Turner syndrome (Gravholt CH, et al.)", r:"Eur J Endocrinol 2024;190(6):G53-G151 · doi:10.1093/ejendo/lvae050", y:2024, k:"guideline"},
   {id:"ernica_onf26", t:"ERNICA evidence based guideline on omphalocele (Irvine W, et al.)", r:"Orphanet J Rare Dis 2026;21 · doi:10.1186/s13023-026-04293-7", y:2026, k:"guideline"},
