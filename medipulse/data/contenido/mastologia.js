@@ -495,6 +495,192 @@ MP_CONTENIDO.agregar({
   "No: se reserva para casos graves, por especialista.",
   "No: los diuréticos no tienen lugar en este manejo."
  ]
+},
+{
+ "id": "mas-c16",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Mamografía: edad de inicio y periodicidad",
+ "difficulty": "residencia",
+ "src": "uspstf_mama24",
+ "vignette": "Mujer de 41 años, asintomática y de riesgo promedio. Según la fuerza de tarea de servicios preventivos de Estados Unidos (USPSTF), ¿qué le ofreces?",
+ "options": [
+  "Mamografía cada dos años desde ahora",
+  "Mamografía anual desde los 50 años",
+  "Ecografía anual hasta los 50 años",
+  "Examen clínico y mamografía a los 45"
+ ],
+ "correct": 0,
+ "whyCorrect": "La USPSTF recomienda mamografía cada dos años entre los 40 y 74 años en mujeres de riesgo promedio.",
+ "pearl": "En Colombia la Resolución 3280 define su propio esquema: revisa cuál marco pide la pregunta.",
+ "trap": "Usar la edad de inicio de recomendaciones previas.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Recomendación",
+   "texto": "The USPSTF recommends biennial screening mammography for women aged 40 to 74 years"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: desde los 40, cada dos años.",
+  "No: inicia antes y es bienal.",
+  "No: la ecografía no es la prueba de tamizaje.",
+  "No: no hay razón para esperar."
+ ]
+},
+{
+ "id": "mas-c17",
+ "tipo": "diagnostico",
+ "topic": "Tamizaje · Mamografía: mayores de 75 años",
+ "difficulty": "dificil",
+ "src": "uspstf_mama24",
+ "vignette": "Mujer de 78 años, sana, pregunta si debe seguir con la mamografía. ¿Qué concluye la USPSTF sobre su grupo de edad?",
+ "options": [
+  "Recomienda suspenderla",
+  "Recomienda hacerla cada año",
+  "La evidencia es insuficiente",
+  "Recomienda cambiar a resonancia"
+ ],
+ "correct": 2,
+ "whyCorrect": "A los 75 años o más la evidencia es insuficiente para establecer el balance de beneficios y daños. La decisión se individualiza.",
+ "pearl": "Evidencia insuficiente no es lo mismo que recomendar en contra.",
+ "trap": "Leer un enunciado de evidencia insuficiente como una prohibición.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Mayores de 75",
+   "texto": "screening mammography in women 75 years or older"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no recomienda en contra.",
+  "No: no hay recomendación a favor.",
+  "Correcta: no se puede establecer el balance.",
+  "No: la resonancia no la reemplaza."
+ ]
+},
+{
+ "id": "mas-c18",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Mamografía: mamas densas",
+ "difficulty": "avanzada",
+ "src": "uspstf_mama24",
+ "vignette": "Mujer de 50 años con mamografía negativa que informa <span class='hy'>mamas densas</span>. Pregunta por ecografía o resonancia complementaria. Según la USPSTF, ¿qué le explicas?",
+ "options": [
+  "Se recomienda ecografía cada año",
+  "Se recomienda resonancia cada dos años",
+  "No hay evidencia suficiente aún",
+  "Están contraindicadas por falsos positivos"
+ ],
+ "correct": 2,
+ "whyCorrect": "Para el tamizaje suplementario con ecografía o resonancia en mamas densas, la evidencia es insuficiente.",
+ "pearl": "Las mamas densas no sacan a la paciente del grupo de riesgo promedio para la mamografía bienal.",
+ "trap": "Ordenar una segunda imagen como si fuera una recomendación establecida.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Mamas densas",
+   "texto": "supplemental screening for breast cancer using breast ultrasonography or magnetic resonance imaging"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no hay recomendación a favor.",
+  "No: tampoco para resonancia.",
+  "Correcta: no está definido el balance.",
+  "No: no las declara contraindicadas."
+ ]
+},
+{
+ "id": "mas-c19",
+ "tipo": "diagnostico",
+ "topic": "Tamizaje · Mamografía: a quién no aplica",
+ "difficulty": "dificil",
+ "src": "uspstf_mama24",
+ "vignette": "Cuatro pacientes de 45 años piden tamizaje. ¿En cuál <span class='hy'>no aplica</span> la recomendación bienal de riesgo promedio?",
+ "options": [
+  "Con madre con cáncer de mama",
+  "Con mamas densas en la mamografía",
+  "Con radioterapia de tórax en la niñez",
+  "Con menarquia antes de los doce años de edad"
+ ],
+ "correct": 2,
+ "whyCorrect": "La recomendación no aplica a portadoras de variantes de alto riesgo, a quienes recibieron radiación torácica en dosis altas siendo jóvenes, ni a quienes tuvieron cáncer o una lesión de alto riesgo.",
+ "pearl": "Un familiar de primer grado o las mamas densas sí están incluidos.",
+ "trap": "Excluir a toda paciente con antecedente familiar.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Población",
+   "texto": "a history of high-dose radiation therapy"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está incluida en la recomendación.",
+  "No: también está incluida.",
+  "Correcta: requiere otra estrategia.",
+  "No: no la excluye."
+ ]
+},
+{
+ "id": "mas-c20",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Mamografía: familiar de primer grado",
+ "difficulty": "dificil",
+ "src": "uspstf_mama24",
+ "vignette": "Mujer de 43 años cuya hermana tuvo cáncer de mama a los 60. No se conocen variantes genéticas. ¿Cómo la clasifica la recomendación de la USPSTF para la mamografía?",
+ "options": [
+  "Fuera de la recomendación general de tamizaje",
+  "Solo resonancia anual",
+  "Candidata a mastectomía reductora",
+  "Incluida: mamografía cada dos años"
+ ],
+ "correct": 3,
+ "whyCorrect": "La recomendación sí se aplica a mujeres con antecedente familiar en primer grado. La valoración del riesgo genético se hace aparte.",
+ "pearl": "El antecedente familiar obliga además a evaluar si amerita consejería genética.",
+ "trap": "Confundir antecedente familiar con variante patogénica confirmada.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Población",
+   "texto": "ommendations apply to persons who have factors associated with"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: está incluida.",
+  "No: no reemplaza la mamografía.",
+  "No: no hay indicación quirúrgica.",
+  "Correcta: sigue el esquema bienal."
+ ]
+},
+{
+ "id": "mas-c21",
+ "tipo": "datos",
+ "topic": "Tamizaje · Mamografía: tomosíntesis",
+ "difficulty": "avanzada",
+ "src": "uspstf_mama24",
+ "vignette": "Radiología ofrece <span class='hy'>tomosíntesis</span> para el tamizaje. Según la USPSTF, ¿cómo se debe usar?",
+ "options": [
+  "Sola, porque reemplaza la imagen en dos dimensiones",
+  "Junto con imagen 2D, real o sintética",
+  "Solo en mamas densas",
+  "No sirve para tamizaje"
+ ],
+ "correct": 1,
+ "whyCorrect": "La mamografía digital y la tomosíntesis son efectivas. La tomosíntesis debe acompañarse de mamografía digital o de una imagen 2D sintética.",
+ "pearl": "La imagen sintética evita sumar una segunda exposición.",
+ "trap": "Creer que la tomosíntesis es un estudio complementario aparte.",
+ "cita": [
+  {
+   "donde": "USPSTF 2024, tamizaje de cáncer de mama (JAMA), Modalidad",
+   "texto": "DBT must be accompanied by traditional digital mammog"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: requiere una imagen 2D.",
+  "Correcta: es la forma indicada.",
+  "No: no se limita a mamas densas.",
+  "No: es una modalidad válida."
+ ]
 }
 ],
   "fichas": [],

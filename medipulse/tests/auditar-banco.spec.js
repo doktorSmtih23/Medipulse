@@ -64,7 +64,8 @@ test("con la IA caída avisa y deja el banco como estaba", async ({ page }) => {
   await simularIA(page, () => ({status: 500}));
   await abrirAuditoria(page);
   await page.click("#abGo");
-  await expect(page.locator("#auditBanco")).toContainText("No se pudo conectar con la IA");
+  // Con la IA caída la app reintenta tanda por tanda: la espera crece con el número de casos.
+  await expect(page.locator("#auditBanco")).toContainText("No se pudo conectar con la IA", {timeout: 25000});
   expect(await page.evaluate(() => Object.keys(S.over).length)).toBe(0);
 });
 
