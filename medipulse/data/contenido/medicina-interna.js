@@ -50707,6 +50707,239 @@ MP_CONTENIDO.agregar({
   "No: ya habría daño orgánico.",
   "No: es muy tardío."
  ]
+},
+{
+ "id": "mi-c1574",
+ "tipo": "conducta",
+ "topic": "Hepatología · Encefalopatía hepática: qué hacer primero",
+ "difficulty": "residencia",
+ "src": "csh_eh25",
+ "vignette": "Hombre de 58 años con cirrosis, llevado por somnolencia y asterixis desde ayer. Temperatura de 37,9 °C, <span class='hy'>abdomen con ascitis dolorosa</span>. Además de iniciar lactulosa, ¿qué es prioritario?",
+ "options": [
+  "Pedir resonancia cerebral antes de tratar",
+  "Restringir del todo la proteína de la dieta",
+  "Sedarlo con una benzodiacepina",
+  "Buscar y corregir el factor precipitante"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los desencadenantes como infección, sangrado digestivo y trastornos electrolíticos deben buscarse y eliminarse activamente; aquí la fiebre y la ascitis dolorosa obligan a descartar infección.",
+ "pearl": "Encefalopatía nueva: busca el desencadenante.",
+ "trap": "Tratar el amonio y dejar pasar la infección que lo descompensó.",
+ "cita": [
+  {
+   "donde": "Chinese Society of Hepatology. J Clin Transl Hepatol 2025: desencadenantes",
+   "texto": "HE and MHE precipitants (such as infection, gastrointestinal bleeding, electrolyte imbalances, etc.) should be actively identified and eliminated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es de rutina y retrasa el manejo.",
+  "No: la restricción total desnutre.",
+  "No: puede profundizar la encefalopatía.",
+  "Correcta: trata la causa de la descompensación."
+ ]
+},
+{
+ "id": "mi-c1575",
+ "tipo": "diagnostico",
+ "topic": "Hepatología · Encefalopatía hepática: amonio normal",
+ "difficulty": "dificil",
+ "src": "csh_eh25",
+ "vignette": "Paciente con cirrosis y confusión aguda; el <span class='hy'>amonio venoso, bien tomado y procesado, es normal</span>. ¿Cómo interpretas el resultado?",
+ "options": [
+  "Confirma que el episodio ya se resolvió",
+  "No cambia en nada la probabilidad diagnóstica",
+  "Indica que la encefalopatía es de grado bajo",
+  "Hace poco probable la encefalopatía hepática"
+ ],
+ "correct": 3,
+ "whyCorrect": "El amonio elevado no mide gravedad ni grado, pero un valor normal tiene alto valor predictivo negativo para encefalopatía hepática, así que obliga a buscar otra causa.",
+ "pearl": "Amonio normal: piensa en otra causa.",
+ "trap": "Usar el valor del amonio para graduar la encefalopatía.",
+ "cita": [
+  {
+   "donde": "Chinese Society of Hepatology. J Clin Transl Hepatol 2025: amonio",
+   "texto": "Elevated blood ammonia is not an indicator of disease severity, prognosis, or HE grade. However, it has a high negative predictive value for HE diagnosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el paciente sigue confuso.",
+  "No: su valor predictivo negativo es alto.",
+  "No: no sirve para graduar.",
+  "Correcta: busca otra causa de la confusión."
+ ]
+},
+{
+ "id": "mi-c1576",
+ "tipo": "conducta",
+ "topic": "Hepatología · Encefalopatía hepática: prevención tras el primer episodio",
+ "difficulty": "residencia",
+ "src": "csh_eh25",
+ "vignette": "Hombre con cirrosis dado de alta tras su <span class='hy'>primer episodio de encefalopatía</span>, ya resuelto y con el desencadenante corregido. ¿Qué indicas?",
+ "options": [
+  "Antibiótico intravenoso mensual preventivo",
+  "Ningún fármaco hasta que aparezca otro episodio",
+  "Dieta sin proteína animal de forma indefinida",
+  "Lactulosa de mantenimiento como profilaxis secundaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "Una vez controlada la encefalopatía es necesaria la prevención secundaria, con lactulosa, rifaximina u ornitina aspartato como fármacos de primera línea, además de educación y apoyo nutricional.",
+ "pearl": "Tras el primer episodio, no lo dejes sin profilaxis.",
+ "trap": "Suspender todo porque el paciente ya está despierto.",
+ "cita": [
+  {
+   "donde": "Chinese Society of Hepatology. J Clin Transl Hepatol 2025: profilaxis",
+   "texto": "Once HE is under control, secondary prevention becomes necessary"
+  },
+  {
+   "donde": "Chinese Society of Hepatology. J Clin Transl Hepatol 2025: fármacos",
+   "texto": "Lactulose, rifaximin, or ornithine aspartate can serve as first-line drugs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la estrategia de prevención.",
+  "No: el riesgo de recaída es alto.",
+  "No: favorece la desnutrición.",
+  "Correcta: reduce la recurrencia."
+ ]
+},
+{
+ "id": "mi-c1577",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Tétanos: diagnóstico",
+ "difficulty": "residencia",
+ "src": "sudarshan_tet25",
+ "vignette": "Agricultor de 66 años, sin refuerzos de vacuna conocidos, con <span class='hy'>trismo, disfagia y rigidez abdominal</span> persistente, consciente y sin fiebre. El cultivo del rasguño del pie es negativo. ¿Qué concluyes?",
+ "options": [
+  "Se debe confirmar con la prueba de la espátula antes de tratarlo",
+  "Se descarta el tétanos porque el cultivo de la herida salió negativo",
+  "Es un abdomen agudo por peritonitis y requiere laparotomía exploratoria urgente",
+  "Es tétanos: el diagnóstico es clínico y el cultivo negativo no lo excluye"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tétanos es un diagnóstico clínico; las pruebas ayudan cuando son positivas, pero un resultado negativo no lo excluye. La prueba de la espátula ya no se recomienda por el riesgo de laringoespasmo.",
+ "pearl": "Tétanos: trata por la clínica.",
+ "trap": "Esperar el laboratorio para iniciar el manejo.",
+ "cita": [
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: diagnóstico",
+   "texto": "Tetanus is a clinical diagnosis"
+  },
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: pruebas",
+   "texto": "negative results cannot exclude tetanus"
+  },
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: espátula",
+   "texto": "is no longer recommended due to the risk of precipitating laryngospasm and airway obstruction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede desencadenar laringoespasmo.",
+  "No: el cultivo tiene sensibilidad limitada.",
+  "No: la rigidez puede simular abdomen agudo.",
+  "Correcta: clínica compatible sin vacunación."
+ ]
+},
+{
+ "id": "mi-c1578",
+ "tipo": "conducta",
+ "topic": "Infectología · Tétanos: control de los espasmos",
+ "difficulty": "residencia",
+ "src": "sudarshan_tet25",
+ "vignette": "Paciente con tétanos generalizado, con <span class='hy'>espasmos dolorosos que se disparan con el ruido y el tacto</span>. ¿Cuál es el fármaco base para controlarlos?",
+ "options": [
+  "Toxina botulínica local",
+  "Fenitoína intravenosa en dosis de carga",
+  "Haloperidol intramuscular",
+  "Benzodiacepinas intravenosas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las benzodiacepinas son la piedra angular del control de los espasmos; además se atiende al paciente en un ambiente silencioso y oscuro.",
+ "pearl": "Espasmos del tétanos: benzodiacepina y ambiente sin estímulos.",
+ "trap": "Tratar los espasmos como si fueran crisis epilépticas.",
+ "cita": [
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: espasmos",
+   "texto": "Benzodiazepines are the cornerstone of spasm control."
+  },
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: estímulos",
+   "texto": "Muscle spasms are exacerbated by stimuli, including loud noises, flashes of light, and touch"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no sirve en la enfermedad generalizada.",
+  "No: no son crisis epilépticas.",
+  "No: puede empeorar la rigidez.",
+  "Correcta: son el tratamiento base."
+ ]
+},
+{
+ "id": "mi-c1579",
+ "tipo": "conducta",
+ "topic": "Infectología · Tétanos: disautonomía",
+ "difficulty": "dificil",
+ "src": "sudarshan_tet25",
+ "vignette": "Hombre con tétanos grave ventilado que alterna <span class='hy'>crisis de hipertensión y taquicardia con hipotensión</span> y sudoración profusa. ¿Cuál es la base del tratamiento de esta complicación?",
+ "options": [
+  "Fenitoína y bloqueo neuromuscular solo",
+  "Esmolol en bolos repetidos y restricción de líquidos",
+  "Hidrocortisona y antipiréticos horarios",
+  "Sulfato de magnesio intravenoso y opioides"
+ ],
+ "correct": 3,
+ "whyCorrect": "La disautonomía del tétanos se trata principalmente con sulfato de magnesio intravenoso y opioides.",
+ "pearl": "Disautonomía tetánica: magnesio y opioides.",
+ "trap": "Tratar solo el pico de presión y provocar colapso en la fase hipotensiva.",
+ "cita": [
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: disautonomía",
+   "texto": "The mainstays of treatment for dysautonomia are IV magnesium sulphate and opioids"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el bloqueo no controla el sistema autónomo.",
+  "No: agrava la hipotensión de la otra fase.",
+  "No: no corrigen la causa autonómica.",
+  "Correcta: controlan la inestabilidad."
+ ]
+},
+{
+ "id": "mi-c1580",
+ "tipo": "conducta",
+ "topic": "Infectología · Tétanos: al egreso",
+ "difficulty": "basica",
+ "src": "sudarshan_tet25",
+ "vignette": "Mujer de 70 años que <span class='hy'>se recuperó de un tétanos generalizado</span> y va a ser dada de alta. ¿Qué indicas sobre la vacunación?",
+ "options": [
+  "Medir anticuerpos y vacunar solo si son bajos",
+  "Ninguna dosis: la enfermedad le dejó inmunidad",
+  "Una sola dosis de refuerzo a los diez años",
+  "Completar un esquema completo de toxoide tetánico"
+ ],
+ "correct": 3,
+ "whyCorrect": "La infección natural no confiere inmunidad, así que todo paciente que se recupera de tétanos necesita un esquema completo de inmunización.",
+ "pearl": "El tétanos no inmuniza: vacuna al que sobrevive.",
+ "trap": "Suponer protección después de haber enfermado.",
+ "cita": [
+  {
+   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: inmunidad",
+   "texto": "natural infection does not confer immunity, so all patients who recover from tetanus require a full course of immunisation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se condiciona a la serología.",
+  "No: puede volver a enfermar.",
+  "No: una dosis no basta.",
+  "Correcta: la enfermedad no protege."
+ ]
 }
 ],
   "fichas": [

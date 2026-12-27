@@ -11890,6 +11890,150 @@ MP_CONTENIDO.agregar({
   "No: es sensible pero no excluye con certeza.",
   "No: no hay marcador que los distinga."
  ]
+},
+{
+ "id": "gin-c366",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Vaginosis bacteriana: completar el diagnóstico clínico",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 27 años con <span class='hy'>flujo homogéneo, delgado y lechoso</span> y pH vaginal de 4,8; la prueba de aminas es negativa. ¿Qué hallazgo adicional permite el diagnóstico clínico?",
+ "options": [
+  "Seudohifas en la preparación con hidróxido de potasio",
+  "Cultivo positivo para Gardnerella vaginalis",
+  "Cocobacilos informados en la citología cervical",
+  "Células guía en el examen microscópico"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico clínico exige al menos tres de cuatro criterios: flujo homogéneo, células guía, pH mayor de 4,5 y olor a pescado. Ya hay dos, así que las células guía completan el tercero.",
+ "pearl": "Amsel: tres de cuatro criterios.",
+ "trap": "Diagnosticar con un cultivo de Gardnerella, que no es específico.",
+ "cita": [
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: criterios",
+   "texto": "Clinical diagnosis of BV by Amsel criteria requires at least three of the following four symptoms or signs"
+  },
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: células guía",
+   "texto": "Clue cells (e.g., vaginal epithelial cells studded with adherent bacteria) on microscopic examination"
+  },
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: cultivo",
+   "texto": "Culture of G. vaginalis is not recommended as a diagnostic tool because it is not specific."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: orientan a candidiasis.",
+  "No: el cultivo no es específico.",
+  "No: la citología no sirve para diagnosticarla.",
+  "Correcta: es el tercer criterio."
+ ]
+},
+{
+ "id": "gin-c367",
+ "tipo": "conducta",
+ "topic": "Ginecología · Vaginosis bacteriana: gestante sintomática",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Gestante de 16 semanas con <span class='hy'>flujo de mal olor y molestias</span>; se confirma vaginosis bacteriana. ¿Qué indicas?",
+ "options": [
+  "Indicar solo probióticos intravaginales",
+  "Diferir cualquier tratamiento al posparto",
+  "Tratar con tinidazol en dosis única diaria",
+  "Tratar con metronidazol oral o vaginal"
+ ],
+ "correct": 3,
+ "whyCorrect": "Toda gestante sintomática debe tratarse, porque la vaginosis sintomática se asocia a ruptura de membranas, parto pretérmino e infección intraamniótica. El tinidazol se evita en el embarazo.",
+ "pearl": "Gestante con síntomas: trata.",
+ "trap": "Negar el metronidazol por miedo a teratogenicidad.",
+ "cita": [
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: embarazo",
+   "texto": "BV treatment is recommended for all symptomatic pregnant women because symptomatic BV has been associated with adverse pregnancy outcomes"
+  },
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: tinidazol",
+   "texto": "tinidazole should be avoided during pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no reemplazan al antibiótico.",
+  "No: hay riesgo obstétrico al esperar.",
+  "No: el tinidazol se evita en la gestación.",
+  "Correcta: reduce síntomas y es seguro."
+ ]
+},
+{
+ "id": "gin-c368",
+ "tipo": "conducta",
+ "topic": "Ginecología · Vaginosis bacteriana: alergia al metronidazol",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Mujer de 33 años con vaginosis bacteriana sintomática y <span class='hy'>alergia documentada al metronidazol</span>. ¿Qué tratamiento prefieres?",
+ "options": [
+  "Fluconazol oral en dosis única",
+  "Gel vaginal de metronidazol",
+  "Tinidazol oral por dos días",
+  "Clindamicina en crema intravaginal"
+ ],
+ "correct": 3,
+ "whyCorrect": "En alergia o intolerancia a metronidazol o tinidazol se prefiere la clindamicina intravaginal. El gel de metronidazol solo se considera si no hay alergia sino intolerancia oral.",
+ "pearl": "Alergia a nitroimidazol: clindamicina.",
+ "trap": "Creer que cambiar a vía vaginal evita la alergia.",
+ "cita": [
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: alergia",
+   "texto": "Intravaginal clindamycin cream is preferred in case of allergy or intolerance to metronidazole or tinidazole."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un antimicótico.",
+  "No: es el mismo fármaco.",
+  "No: es otro nitroimidazol.",
+  "Correcta: es otra familia."
+ ]
+},
+{
+ "id": "gin-c369",
+ "tipo": "conducta",
+ "topic": "Ginecología · Vaginosis bacteriana: recurrencias múltiples",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Mujer con <span class='hy'>cuatro recurrencias</span> de vaginosis bacteriana en el último año, cada una tratada con un esquema completo que la mejoró. ¿Qué estrategia reduce nuevas recurrencias?",
+ "options": [
+  "Lactobacilos orales como único tratamiento de mantenimiento",
+  "Vitamina D en dosis altas de forma indefinida",
+  "Duchas vaginales con antiséptico después de cada menstruación",
+  "Gel de metronidazol dos veces por semana por más de tres meses"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con recurrencias múltiples, el gel de metronidazol al 0,75 % dos veces por semana por más de tres meses reduce los episodios, aunque el beneficio no persiste al suspenderlo.",
+ "pearl": "Recurrencia frecuente: terapia supresora con gel.",
+ "trap": "Recomendar duchas, que pueden aumentar la recaída.",
+ "cita": [
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: supresión",
+   "texto": "0.75% metronidazole gel or 750 mg metronidazole vaginal suppository twice weekly for >3 months has been reported to reduce recurrences"
+  },
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: vitamina D",
+   "texto": "High-dose Vitamin D supplementation has not been determined to decrease BV recurrence in randomized controlled trials"
+  },
+  {
+   "donde": "CDC. STI Treatment Guidelines. MMWR 2021: duchas",
+   "texto": "Douching might increase the risk for relapse"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay apoyo para usarlos como reemplazo.",
+  "No: no ha mostrado beneficio.",
+  "No: pueden aumentar las recaídas.",
+  "Correcta: es la terapia supresora."
+ ]
 }
 ],
   "fichas": [

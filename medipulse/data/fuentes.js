@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"sudarshan_tet25", t:"Tetanus: recognition and management (Sudarshan R, et al.)", r:"Lancet Infect Dis 2025;25:e645. doi:10.1016/S1473-3099(25)00292-0", y:2025, k:"review", u:"https://doi.org/10.1016/S1473-3099(25)00292-0"},
+  {id:"csh_eh25", t:"Chinese guidelines on the management of hepatic encephalopathy in cirrhosis (2024)", r:"J Clin Transl Hepatol 2025;13:253. doi:10.14218/JCTH.2024.00484", y:2025, k:"guideline", u:"https://doi.org/10.14218/JCTH.2024.00484"},
   {id:"akram_lit24", t:"Urological guidelines for kidney stones: overview and comprehensive update (Akram M, et al.)", r:"J Clin Med 2024;13:1114. doi:10.3390/jcm13041114", y:2024, k:"review", u:"https://doi.org/10.3390/jcm13041114"},
   {id:"siucp_fis23", t:"SIUCP guidelines for the management of anal fissure (Brillantino A, et al.)", r:"BMC Surg 2023;23:311. doi:10.1186/s12893-023-02223-z", y:2023, k:"guideline", u:"https://doi.org/10.1186/s12893-023-02223-z"},
   {id:"cong_calor25", t:"Pre-hospital cooling in community-acquired heat stroke: evidence, challenges, and strategies (Cong S, et al.)", r:"Eur J Med Res 2025;30:472. doi:10.1186/s40001-025-02628-x", y:2025, k:"review", u:"https://doi.org/10.1186/s40001-025-02628-x"},
