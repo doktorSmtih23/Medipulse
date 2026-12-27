@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"srlf_fa26", t:"Management of atrial fibrillation in adult patients admitted to intensive care units: expert recommendations from the French Intensive Care Society (Labbe V et al.)", r:"Annals of Intensive Care, 2026;16:100159", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.aicoj.2026.100159"},
+  {id:"wses_volvulo23", t:"WSES consensus guidelines on sigmoid volvulus management (Tian BWCA et al.)", r:"World Journal of Emergency Surgery, 2023;18:34", y:2023, k:"guideline", u:"https://doi.org/10.1186/s13017-023-00502-x"},
   {id:"ps_cushing21", t:"Consensus on diagnosis and management of Cushing's disease: a guideline update (Fleseriu M et al.)", r:"Lancet Diabetes Endocrinol, 2021;9(12):847-875", y:2021, k:"guideline", u:"https://doi.org/10.1016/S2213-8587(21)00235-7"},
   {id:"karatza_cardio25", t:"Missed or delayed diagnosis of heart disease by the general pediatrician (Karatza AA et al.)", r:"Children (Basel), 2025;12(3):366", y:2025, k:"review", u:"https://doi.org/10.3390/children12030366"},
   {id:"esicm_sdra23", t:"ESICM guidelines on acute respiratory distress syndrome (Grasselli G et al.)", r:"Intensive Care Med, 2023;49(7):727-759", y:2023, k:"guideline", u:"https://doi.org/10.1007/s00134-023-07050-7"},

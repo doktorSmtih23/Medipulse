@@ -44662,6 +44662,626 @@ MP_CONTENIDO.agregar({
   "No: bajar la dosis empeora el control.",
   "No: dejar sin tratamiento expone a las complicaciones."
  ]
+},
+{
+ "id": "mi-c1383",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: estudio inicial",
+ "difficulty": "basica",
+ "src": "srlf_fa26",
+ "vignette": "Hombre de 70 años en UCI por neumonía que presenta <span class='hy'>fibrilación auricular de novo</span>, estable. ¿Qué estudio se sugiere realizar de forma sistemática para buscar factores predisponentes?",
+ "options": [
+  "Ecocardiograma transtorácico",
+  "Ecocardiograma transesofágico",
+  "Angiotomografía de tórax",
+  "Holter de 24 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere ecocardiograma transtorácico sistemático para identificar factores predisponentes y desencadenantes reversibles; sobre el transesofágico sistemático no hay recomendación.",
+ "pearl": "FA nueva en UCI: transtorácico a todos.",
+ "trap": "Pedir transesofágico de rutina.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 1",
+   "texto": "the panel suggests performing systematic TTE to identify predisposing factors and potentially reversible triggers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estudio sistemático sugerido.",
+  "No: no hay recomendación para usarlo de rutina.",
+  "No: solo si se sospecha embolia u otra causa.",
+  "No: no aporta sobre la causa en un paciente monitorizado."
+ ]
+},
+{
+ "id": "mi-c1384",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: hormona tiroidea",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Mujer de 64 años en UCI con fibrilación auricular de novo, sin enfermedad tiroidea conocida ni signos clínicos. Se planea <span class='hy'>iniciar amiodarona</span>. ¿Qué se sugiere respecto a la TSH?",
+ "options": [
+  "Medirla porque se va a usar amiodarona",
+  "No medirla si no hay síntomas tiroideos",
+  "Medirla solo si la arritmia dura 48 horas",
+  "Medirla en todo paciente crítico con la arritmia"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se sugiere medir TSH a todos, sino ante signos de disfunción, tratamiento tiroideo previo, uso planeado de amiodarona o fracaso de la cardioversión.",
+ "pearl": "TSH dirigida: clínica, antecedente, amiodarona o cardioversión fallida.",
+ "trap": "Pedirla de rutina u omitirla antes de amiodarona.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 6",
+   "texto": "the panel suggests not systematically testing TSH, but rather testing it in the presence of one of the following"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la amiodarona planeada es indicación.",
+  "No: hay otras indicaciones además de los síntomas.",
+  "No: la duración no define la medición.",
+  "No: no se sugiere de forma sistemática."
+ ]
+},
+{
+ "id": "mi-c1385",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: choque cardiogénico",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Paciente en <span class='hy'>choque cardiogénico</span> desarrolla fibrilación auricular de novo. Además de corregir los desencadenantes, ¿qué estrategia se sugiere favorecer?",
+ "options": [
+  "Control del ritmo",
+  "Control de la frecuencia con betabloqueador",
+  "Observar sin tratar la arritmia",
+  "Anticoagular y diferir toda intervención"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el choque cardiogénico se sugiere favorecer el control del ritmo sobre el control de la frecuencia.",
+ "pearl": "FA nueva con choque cardiogénico: recuperar el ritmo.",
+ "trap": "Dar betabloqueador a un paciente en bajo gasto.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 7",
+   "texto": "the panel suggests favoring a rhythm-control strategy over a rate-control strategy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: restaurar la contracción auricular mejora el gasto.",
+  "No: el betabloqueador deprime más la contractilidad.",
+  "No: la arritmia empeora la hemodinamia.",
+  "No: la anticoagulación no resuelve la inestabilidad."
+ ]
+},
+{
+ "id": "mi-c1386",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: cardioversión con edema sin ventilación",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "Paciente con fibrilación auricular de novo y <span class='hy'>edema pulmonar agudo, sin ventilación invasiva</span>. Se requiere restaurar pronto el ritmo sinusal. ¿Qué modalidad se sugiere?",
+ "options": [
+  "Cardioversión farmacológica",
+  "Cardioversión eléctrica inmediata",
+  "Estimulación auricular rápida",
+  "Ablación por catéter urgente"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con edema pulmonar que no requiere ventilación invasiva se sugiere cardioversión farmacológica; con choque cardiogénico o edema bajo ventilación invasiva, eléctrica.",
+ "pearl": "Edema sin tubo: fármaco. Con tubo: choque eléctrico.",
+ "trap": "Sedar para cardioversión eléctrica a un paciente sin vía aérea asegurada.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 10B",
+   "texto": "not requiring invasive mechanical ventilation, when urgent restoration of sinus rhythm is required, the panel suggests pharmacological rather than electrical cardioversion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita la sedación en un paciente frágil.",
+  "No: se sugiere cuando ya hay ventilación invasiva.",
+  "No: no es el método para esta arritmia.",
+  "No: no es una medida de urgencia en UCI."
+ ]
+},
+{
+ "id": "mi-c1387",
+ "tipo": "datos",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: antiarrítmico de primera línea",
+ "difficulty": "basica",
+ "src": "srlf_fa26",
+ "vignette": "En un paciente crítico médico con fibrilación auricular de novo se decide <span class='hy'>restaurar el ritmo con un fármaco</span>. ¿Cuál se sugiere como primera línea?",
+ "options": [
+  "Amiodarona",
+  "Propafenona",
+  "Digoxina",
+  "Sotalol"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se sugiere amiodarona antes que otros antiarrítmicos como primera línea para restaurar el ritmo sinusal.",
+ "pearl": "Ritmo en el crítico: amiodarona.",
+ "trap": "Usar antiarrítmicos clase I en un corazón posiblemente estructural.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 11B",
+   "texto": "the panel suggests using amiodarone rather than other antiarrhythmic drugs as the first-line pharmacological agent to restore sinus rhythm"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera línea sugerida.",
+  "No: es arriesgada si hay cardiopatía estructural.",
+  "No: no restaura el ritmo sinusal.",
+  "No: deprime la contractilidad y prolonga el QT."
+ ]
+},
+{
+ "id": "mi-c1388",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: control de frecuencia con función normal",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Hombre de 58 años en posoperatorio abdominal: pulso irregular a 140 lpm, presión normal y <span class='hy'>ecocardiograma con función biventricular conservada</span>. No se planea cardiovertir. ¿Con qué familia de medicamentos conviene frenar la respuesta ventricular?",
+ "options": [
+  "Betabloqueadores",
+  "Amiodarona intravenosa",
+  "Digoxina en bolos",
+  "Calcioantagonistas"
+ ],
+ "correct": 0,
+ "whyCorrect": "Sin choque cardiogénico ni disfunción ventricular se sugieren betabloqueadores antes que amiodarona, digoxina o calcioantagonistas.",
+ "pearl": "Función conservada: betabloqueador.",
+ "trap": "Usar amiodarona solo para frenar la frecuencia en un corazón sano.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 13",
+   "texto": "the panel suggests using beta-blockers rather than other classes of rate-control drugs, such as amiodarone, digoxin, or calcium channel blockers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la opción sugerida en este perfil.",
+  "No: se reserva para disfunción o choque.",
+  "No: actúa lento y es poco eficaz en el estrés adrenérgico.",
+  "No: no son la clase sugerida sobre los betabloqueadores."
+ ]
+},
+{
+ "id": "mi-c1389",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: control de frecuencia con disfunción",
+ "difficulty": "residencia",
+ "src": "srlf_fa26",
+ "vignette": "Anciana que depende de noradrenalina por shock. Su arritmia crónica se acelera a 150 por minuto y la <span class='hy'>FEVI es del 25 %</span>. ¿Cuál es el medicamento preferido para bajar la frecuencia cardiaca?",
+ "options": [
+  "Amiodarona",
+  "Metoprolol",
+  "Diltiazem",
+  "Digoxina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con choque que requiere vasopresor o disfunción ventricular se sugiere amiodarona antes que betabloqueadores, digoxina o calcioantagonistas.",
+ "pearl": "Disfunción o vasopresor: amiodarona.",
+ "trap": "Dar betabloqueador o diltiazem en bajo gasto.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 14",
+   "texto": "the panel suggests using amiodarone rather than other classes of rate-control drugs, such as beta-blockers, digoxin, or calcium channel blockers"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: frena sin deprimir tanto la contractilidad.",
+  "No: puede agravar la hipotensión.",
+  "No: es inotrópico negativo en disfunción.",
+  "No: no es la sugerida como primera opción."
+ ]
+},
+{
+ "id": "mi-c1390",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: anticoagulación sin cardioversión",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "Paciente séptico con fibrilación auricular de novo de <span class='hy'>60 horas</span>, sin plan de cardioversión, sin trombo ni otra indicación. Se discute anticoagularlo a dosis plena. ¿Qué se sugiere?",
+ "options": [
+  "No usar anticoagulación terapéutica de rutina",
+  "Iniciarla porque ya superó las 48 horas",
+  "Iniciarla a todos los pacientes con sepsis",
+  "Usar dos antiagregantes mientras siga en UCI"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la FA de novo de al menos 48 horas sin cardioversión se sugiere no usar de rutina anticoagulación terapéutica.",
+ "pearl": "En UCI, superar 48 horas no obliga a anticoagular.",
+ "trap": "Trasladar la regla de las 48 horas del consultorio al paciente crítico.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 15B",
+   "texto": "lasting at least 48 h who are not undergoing cardioversion, the panel suggests not routinely using therapeutic anticoagulation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo de sangrado pesa y se individualiza.",
+  "No: la duración sola no la indica.",
+  "No: la sepsis no es indicación por sí misma.",
+  "No: no sustituyen la anticoagulación y suman sangrado."
+ ]
+},
+{
+ "id": "mi-c1391",
+ "tipo": "datos",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: qué heparina usar",
+ "difficulty": "dificil",
+ "src": "srlf_fa26",
+ "vignette": "En un paciente crítico con fibrilación auricular de novo <span class='hy'>se decide anticoagular</span>. ¿Qué anticoagulante se sugiere durante la fase en UCI?",
+ "options": [
+  "Heparina no fraccionada",
+  "Heparina de bajo peso",
+  "Warfarina",
+  "Apixabán"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cuando se decide anticoagular en UCI se sugiere heparina no fraccionada antes que la de bajo peso molecular.",
+ "pearl": "Crítico con indicación: heparina no fraccionada.",
+ "trap": "Iniciar un oral de acción directa en un paciente inestable.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 17",
+   "texto": "the panel suggests using UFH rather than LMWH"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es titulable y reversible.",
+  "No: no es la sugerida en este contexto.",
+  "No: inicio lento e interacciones en UCI.",
+  "No: absorción y reversión poco predecibles aquí."
+ ]
+},
+{
+ "id": "mi-c1392",
+ "tipo": "conducta",
+ "topic": "Cardiología · Fibrilación auricular en el paciente crítico: arritmia previa en fase aguda",
+ "difficulty": "avanzada",
+ "src": "srlf_fa26",
+ "vignette": "Paciente con <span class='hy'>fibrilación auricular crónica</span> anticoagulada ingresa a UCI por choque séptico. No tiene válvula mecánica, estenosis mitral, ictus múltiples ni trombo. ¿Qué se sugiere durante la fase aguda?",
+ "options": [
+  "No continuar la anticoagulación a dosis plena",
+  "Mantener el anticoagulante oral habitual",
+  "Cambiar a heparina terapéutica sin interrupción",
+  "Duplicar la profilaxis y añadir aspirina"
+ ],
+ "correct": 0,
+ "whyCorrect": "Salvo en pacientes de muy alto riesgo trombótico, se sugiere no continuar la anticoagulación terapéutica en la fase aguda de la enfermedad crítica.",
+ "pearl": "Fase crítica y riesgo no extremo: suspender la dosis plena.",
+ "trap": "Mantener la anticoagulación crónica por inercia.",
+ "cita": [
+  {
+   "donde": "Sociedad Francesa de Cuidado Intensivo, fibrilación auricular en UCI: recomendación 19",
+   "texto": "the panel suggests not continuing therapeutic anticoagulation in ICU patients with pre-existing AF during the acute phase of critical illness"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riesgo de sangrado supera el beneficio inmediato.",
+  "No: es impredecible y peligroso en el choque.",
+  "No: solo para muy alto riesgo trombótico.",
+  "No: suma sangrado sin beneficio demostrado."
+ ]
+},
+{
+ "id": "mi-c1393",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: contacto con murciélago",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Hombre que despierta en una finca y nota un <span class='hy'>murciélago en la habitación</span>; tiene en un dedo un punto apenas visible. No ha sido vacunado contra rabia. ¿Cuál es el manejo?",
+ "options": [
+  "Lavado, vacuna e inmunoglobulina antirrábica",
+  "Lavado y vacuna antirrábica sin inmunoglobulina",
+  "Lavado y observación clínica durante diez días",
+  "Lavado y antibiótico, sin profilaxis antirrábica"
+ ],
+ "correct": 0,
+ "whyCorrect": "El contacto, la mordedura o el arañazo de murciélagos y otros animales silvestres es exposición grave, sin importar la extensión o profundidad.",
+ "pearl": "Murciélago es exposición grave aunque la herida casi no se vea.",
+ "trap": "Restar importancia a una lesión diminuta.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, animales silvestres",
+   "texto": "contacto con: Murciélagos, micos, zorros, u otros animales silvestres"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: corresponde a exposición grave.",
+  "No: la vacuna sola es el manejo de la exposición leve.",
+  "No: los animales silvestres no son observables.",
+  "No: deja sin protección frente a una infección letal."
+ ]
+},
+{
+ "id": "mi-c1394",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: lavado de la herida",
+ "difficulty": "basica",
+ "src": "msps_rabia22",
+ "vignette": "Niño mordido hace 20 minutos por un perro callejero. Antes de clasificar la exposición, se inicia el manejo local. ¿Cuánto debe durar como mínimo el <span class='hy'>lavado con agua y jabón</span>?",
+ "options": [
+  "1 a 2 minutos",
+  "3 a 5 minutos",
+  "10 a 15 minutos",
+  "30 a 45 minutos"
+ ],
+ "correct": 2,
+ "whyCorrect": "El lavado inmediato y minucioso de toda herida debe ser de mínimo 10 a 15 minutos con abundante agua y jabón.",
+ "pearl": "Lavar mínimo 10 a 15 minutos: es quizá la medida más importante.",
+ "trap": "Limpieza rápida con gasa antes de vacunar.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, lavado",
+   "texto": "el lavado inmediato y minucioso de toda herida debe ser por mínimo 10 a 15 minutos"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente para remover el virus.",
+  "No: sigue por debajo del mínimo.",
+  "Correcta: es el tiempo mínimo indicado.",
+  "No: excede el mínimo y retrasaría la vacunación."
+ ]
+},
+{
+ "id": "mi-c1395",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: sutura en exposición grave",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Mujer con mordedura profunda en el antebrazo por un perro desconocido; la herida requiere <span class='hy'>punto de aproximación</span>. ¿Cuál es la secuencia correcta?",
+ "options": [
+  "Infiltrar inmunoglobulina, esperar una hora y afrontar",
+  "Suturar en forma continua y después infiltrar",
+  "Afrontar primero y aplicar inmunoglobulina al día 7",
+  "No usar inmunoglobulina si la herida se sutura"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la exposición grave se aplica la inmunoglobulina y se espera una hora para que difunda antes de colocar el punto de aproximación.",
+ "pearl": "Primero inmunoglobulina, una hora, luego el punto.",
+ "trap": "Cerrar la herida antes de infiltrar.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, sutura",
+   "texto": "se debe aplicar inmunoglobulina y esperar una hora para permitir que esta se difunda, antes de colocar punto de aproximación."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: permite que el anticuerpo actúe en el tejido.",
+  "No: el cierre completo y previo atrapa el virus.",
+  "No: la inmunoglobulina no debe diferirse así.",
+  "No: la sutura no anula la indicación."
+ ]
+},
+{
+ "id": "mi-c1396",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: mordedura de rata",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Hombre mordido en la mano por una <span class='hy'>rata doméstica de alcantarilla</span> mientras limpiaba una bodega en la ciudad. ¿Qué profilaxis antirrábica requiere?",
+ "options": [
+  "Ninguna; lavado y valorar antibiótico y antitetánica",
+  "Vacuna antirrábica por tratarse de una mano",
+  "Vacuna más inmunoglobulina por ser no observable",
+  "Inmunoglobulina sola infiltrada en la herida"
+ ],
+ "correct": 0,
+ "whyCorrect": "La lesión por roedores sinantrópicos (ratas, ratones) y ardillas se clasifica como no exposición a rabia.",
+ "pearl": "Ratas, ratones y ardillas: no exposición.",
+ "trap": "Aplicar la regla de la zona muy inervada a un roedor urbano.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, no exposición",
+   "texto": "Lesión causada por roedores sinantrópicos (ratas, ratones) y ardillas."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay indicación de profilaxis antirrábica.",
+  "No: la localización no cambia la especie.",
+  "No: esa regla aplica a otros animales.",
+  "No: la inmunoglobulina nunca se indica aquí sola."
+ ]
+},
+{
+ "id": "mi-c1397",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: consulta tardía con animal sano",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Mujer consulta por una mordedura en la cara ocurrida hace <span class='hy'>12 días</span>. El gato del vecino, responsable de la lesión, está vivo y sin signos de enfermedad. ¿Qué se indica?",
+ "options": [
+  "No iniciar profilaxis antirrábica",
+  "Vacuna e inmunoglobulina por ser en la cara",
+  "Vacuna antirrábica sin inmunoglobulina",
+  "Observar al gato otros diez días y vacunar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la persona consulta diez o más días después de la agresión y el perro o gato está vivo y sano, se clasifica como no exposición.",
+ "pearl": "Diez días después y el animal sano: no hubo transmisión.",
+ "trap": "Aplicar profilaxis solo porque la herida fue en la cara.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, consulta tardía",
+   "texto": "en una persona que consulta diez o más días después de ocurrida la agresión o contacto y al momento de la consulta el perro o gato se encuentra vivo y sano."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el animal ya superó el periodo de observación.",
+  "No: la localización no pesa si el animal sigue sano.",
+  "No: tampoco se requiere vacuna.",
+  "No: el periodo de observación ya se cumplió."
+ ]
+},
+{
+ "id": "mi-c1398",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: paciente inmunocomprometido",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Paciente <span class='hy'>trasplantado de riñón, inmunosuprimido</span>, con un arañazo superficial en la pierna por un gato callejero. ¿Qué manejo corresponde?",
+ "options": [
+  "Vacuna e inmunoglobulina antirrábica",
+  "Vacuna antirrábica como exposición leve",
+  "Observación del área y antibiótico",
+  "Inmunoglobulina sin vacunar todavía"
+ ],
+ "correct": 0,
+ "whyCorrect": "Todas las exposiciones del paciente inmunocomprometido se consideran graves: se aplica inmunoglobulina junto con la vacuna.",
+ "pearl": "Inmunosupresión convierte cualquier exposición en grave.",
+ "trap": "Clasificar solo por la herida superficial en la pierna.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, inmunocomprometidos",
+   "texto": "recuerde que todos se consideran como exposición grave"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: se maneja como exposición grave.",
+  "No: sería así en una persona inmunocompetente.",
+  "No: el gato callejero no puede observarse.",
+  "No: la inmunidad pasiva no reemplaza la vacuna."
+ ]
+},
+{
+ "id": "mi-c1399",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: días del esquema",
+ "difficulty": "basica",
+ "src": "msps_rabia22",
+ "vignette": "Adulto sin vacunación previa con exposición leve. Se decide vacunar. Contando como <span class='hy'>día 0 el de la consulta</span>, ¿en qué días se aplican las dosis posexposición?",
+ "options": [
+  "Días 0, 3, 7 y 14",
+  "Días 0, 7 y 21",
+  "Días 0 y 3",
+  "Días 0, 3, 7, 14 y 28"
+ ],
+ "correct": 0,
+ "whyCorrect": "El esquema posexposición es de cuatro dosis: días 0, 3, 7 y 14.",
+ "pearl": "Posexposición: 0, 3, 7, 14.",
+ "trap": "Usar el esquema antiguo de cinco dosis o el de reexposición.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, esquema",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el esquema vigente.",
+  "No: no corresponde a la profilaxis posexposición.",
+  "No: es el de quien ya estaba vacunado.",
+  "No: añade una dosis que no hace parte."
+ ]
+},
+{
+ "id": "mi-c1400",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: inmunoglobulina no disponible",
+ "difficulty": "dificil",
+ "src": "msps_rabia22",
+ "vignette": "Exposición grave en un puesto rural sin <span class='hy'>inmunoglobulina</span>. Se aplica la primera dosis de vacuna. ¿Hasta cuándo puede administrarse todavía la inmunoglobulina?",
+ "options": [
+  "Hasta 7 días después",
+  "Solo dentro de 24 horas",
+  "Hasta 14 días después",
+  "Hasta 72 horas después"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si no está disponible con la primera dosis de vacuna, debe administrarse no después de 7 días.",
+ "pearl": "La inmunoglobulina se puede completar hasta el día 7.",
+ "trap": "Darla por perdida si no se puso el primer día.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, plazo",
+   "texto": "Si no está disponible la inmunoglobulina antirrábica durante la primera dosis de vacuna, debe ser administrada no posterior a 7 días."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: ese es el plazo máximo.",
+  "No: el margen es mayor.",
+  "No: ya se habría superado el plazo.",
+  "No: es más corto de lo permitido."
+ ]
+},
+{
+ "id": "mi-c1401",
+ "tipo": "conducta",
+ "topic": "Infectología · Rabia: animal que muere en observación",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Un niño mordido en el muslo por un perro con dueño estaba sin profilaxis mientras se observaba al animal. Al <span class='hy'>cuarto día el perro muere</span>. ¿Qué se debe hacer?",
+ "options": [
+  "Iniciar vacuna e inmunoglobulina",
+  "Iniciar vacuna sin inmunoglobulina",
+  "Esperar el resultado del laboratorio",
+  "Completar los diez días de vigilancia"
+ ],
+ "correct": 0,
+ "whyCorrect": "El contacto con un perro o gato que durante los 10 días de observación presente signos de rabia, muera o se pierda se clasifica como exposición grave.",
+ "pearl": "Animal que muere, se pierde o enferma: reclasificar como grave.",
+ "trap": "Esperar confirmación antes de proteger al niño.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, reclasificación",
+   "texto": "durante el periodo de observación de 10 días presente signos de rabia, fallezca o se pierda."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: pasa a ser exposición grave.",
+  "No: la vacuna sola es insuficiente en este caso.",
+  "No: el retraso puede ser fatal.",
+  "No: la observación ya no es posible."
+ ]
+},
+{
+ "id": "mi-c1402",
+ "tipo": "datos",
+ "topic": "Infectología · Rabia: vacunación antes de la exposición",
+ "difficulty": "residencia",
+ "src": "msps_rabia22",
+ "vignette": "Antes de iniciar su rotación en un albergue animal, una estudiante de veterinaria sana, que nunca ha sido mordida, solicita <span class='hy'>protegerse por anticipado</span>. ¿Cómo se la inmuniza por vía intramuscular?",
+ "options": [
+  "Dos dosis, los días 0 y 7",
+  "Cuatro dosis, días 0, 3, 7 y 14",
+  "Una sola dosis anual de refuerzo",
+  "Cinco dosis en el primer mes"
+ ],
+ "correct": 0,
+ "whyCorrect": "La vacunación preexposición en Colombia son dos dosis, los días 0 y 7.",
+ "pearl": "Preexposición: días 0 y 7.",
+ "trap": "Aplicar el esquema posexposición a quien no se ha expuesto.",
+ "cita": [
+  {
+   "donde": "Lineamiento de rabia del Minsalud, preexposición",
+   "texto": "Aplicar dos (2) dosis de vacuna los días 0, y 7"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el esquema preexposición.",
+  "No: es el esquema posterior a una exposición.",
+  "No: no es la forma de inmunizar de base.",
+  "No: excede lo recomendado."
+ ]
 }
 ],
   "fichas": [

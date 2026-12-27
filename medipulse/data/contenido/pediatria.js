@@ -11840,6 +11840,320 @@ MP_CONTENIDO.agregar({
   "Correcta: lectura experta y estudio por el antecedente familiar.",
   "No: el riesgo familiar exige estudio antes de decidir."
  ]
+},
+{
+ "id": "ped-c361",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: muestra para el recién nacido",
+ "difficulty": "basica",
+ "src": "cdc_its21",
+ "vignette": "Nace el hijo de una mujer con <span class='hy'>pruebas treponémica y no treponémica reactivas</span> en el embarazo. ¿Qué muestra y examen se piden al neonato?",
+ "options": [
+  "RPR o VDRL cuantitativo en suero del neonato",
+  "RPR o VDRL cuantitativo en sangre del cordón",
+  "Prueba treponémica en suero del recién nacido",
+  "IgM antitreponema comercial en sangre capilar"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se pide una prueba no treponémica cuantitativa en suero del neonato, del mismo tipo que la materna. El cordón puede contaminarse con sangre materna y la gelatina de Wharton dar falsos negativos.",
+ "pearl": "Neonato expuesto: no treponémica en su propio suero, igual a la de la madre.",
+ "trap": "Usar sangre de cordón o una prueba treponémica.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: muestra",
+   "texto": "should be evaluated with a quantitative nontreponemal serologic test (RPR or VDRL) performed on the neonate’s serum because umbilical cord blood can become contaminated with maternal blood"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la prueba y la muestra recomendadas.",
+  "No: el cordón puede dar resultados falsos.",
+  "No: los anticuerpos maternos pueden persistir más de 15 meses.",
+  "No: las pruebas de IgM comerciales no se recomiendan."
+ ]
+},
+{
+ "id": "ped-c362",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: evaluación del caso muy probable",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Recién nacido con <span class='hy'>hepatoesplenomegalia, rinitis y exantema</span>; la madre tiene serología reactiva sin tratamiento. Además de iniciar penicilina, ¿qué evaluación se recomienda?",
+ "options": [
+  "LCR, hemograma con plaquetas y radiografías de huesos largos",
+  "Solo repetir la serología a los tres meses de edad",
+  "Prueba treponémica del neonato y ecografía cerebral",
+  "Hemocultivos y radiografía de tórax como único estudio"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la sífilis congénita probada o muy probable se estudian el LCR (VDRL, células y proteínas), el hemograma con diferencial y plaquetas, y las radiografías de huesos largos, más lo que indique la clínica.",
+ "pearl": "Neonato con signos: LCR, hemograma y huesos largos.",
+ "trap": "Tratar sin evaluar compromiso neurológico, óseo y hematológico.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: evaluación",
+   "texto": "CSF analysis for VDRL, cell count, and protein"
+  },
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: huesos y hemograma",
+   "texto": "Long-bone radiographs"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la evaluación mínima recomendada.",
+  "No: el neonato con signos requiere estudio inmediato.",
+  "No: la treponémica neonatal no es interpretable.",
+  "No: no evalúa líquido cefalorraquídeo ni huesos."
+ ]
+},
+{
+ "id": "ped-c363",
+ "tipo": "datos",
+ "topic": "Neonatología · Sífilis congénita: tratamiento de la infección muy probable",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato de <span class='hy'>3 días de vida</span> y 3 kg con examen compatible con sífilis congénita. ¿Qué esquema de penicilina G cristalina corresponde?",
+ "options": [
+  "25.000 U/kg IV cada 24 horas, total 5 días",
+  "50.000 U/kg IM en una dosis única de benzatínica",
+  "50.000 U/kg IV cada 12 horas, total 10 días",
+  "100.000 U/kg IV cada 4 horas, total 21 días"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se administran 100.000 a 150.000 U/kg al día, como 50.000 U/kg por dosis cada 12 horas en los primeros 7 días de vida y cada 8 horas después, hasta completar 10 días.",
+ "pearl": "Primera semana: 50.000 U/kg cada 12 h; luego cada 8 h; 10 días.",
+ "trap": "Usar benzatínica en dosis única en una infección probada.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: esquema",
+   "texto": "administered as 50,000 units/kg body weight/dose by IV every 12 hours during the first 7 days of life and every 8 hours thereafter for a total of 10 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: dosis, intervalo y duración son insuficientes.",
+  "No: la dosis única no basta en infección probada.",
+  "Correcta: dosis e intervalo de la primera semana.",
+  "No: excede la frecuencia y la duración recomendadas."
+ ]
+},
+{
+ "id": "ped-c364",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: dosis omitidas",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato en tratamiento con penicilina G cristalina por sífilis congénita. Por falta del medicamento se <span class='hy'>interrumpe durante dos días</span> en el día 6. ¿Qué se debe hacer?",
+ "options": [
+  "Reiniciar el esquema completo desde el primer día",
+  "Continuar y añadir dos días al final del esquema",
+  "Completar con una dosis única de benzatínica",
+  "Suspender si la serología ya muestra descenso"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si se pierde más de un día de tratamiento, debe reiniciarse el curso completo.",
+ "pearl": "Más de un día sin penicilina: volver a empezar.",
+ "trap": "Sumar los días perdidos al final.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: interrupción",
+   "texto": "If >1 day of therapy is missed, the entire course should be restarted."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la interrupción obliga a reiniciar.",
+  "No: no garantiza niveles sostenidos del antibiótico.",
+  "No: no reemplaza el curso parenteral completo.",
+  "No: la serología no define suspender antes de tiempo."
+ ]
+},
+{
+ "id": "ped-c365",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: prueba rápida al parto sin control prenatal",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Gestante que <span class='hy'>no tuvo control prenatal</span> llega en trabajo de parto y su prueba treponémica rápida es reactiva. El neonato luce sano. ¿Qué conducta corresponde con el recién nacido?",
+ "options": [
+  "Esperar la confirmación materna antes de actuar",
+  "Evaluarlo y tratarlo sin esperar la confirmación",
+  "Dar de alta y citar para serología a los tres meses",
+  "Aplicar benzatínica única sin ningún estudio"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay que confirmar con pruebas de laboratorio, pero el resultado no debe retrasar la evaluación ni el curso de 10 días de penicilina del neonato.",
+ "pearl": "Sin control prenatal y rápida reactiva: estudiar y tratar ya.",
+ "trap": "Aplazar el manejo del neonato hasta tener la confirmatoria.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: prueba rápida",
+   "texto": "results should not delay evaluation and treatment of the neonate. These neonates should be evaluated and treated with a 10-day course of penicillin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el resultado no debe retrasar el manejo.",
+  "Correcta: se evalúa y se da el curso de 10 días.",
+  "No: deja sin tratar una posible infección.",
+  "No: se requiere evaluación y curso completo."
+ ]
+},
+{
+ "id": "ped-c366",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: desabastecimiento de penicilina cristalina",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Neonato con <span class='hy'>signos clínicos</span> de sífilis congénita en un hospital donde la penicilina G cristalina intravenosa está escasa. ¿Cuál es la alternativa preferida para completar las dosis?",
+ "options": [
+  "Penicilina G procaínica intramuscular diaria",
+  "Penicilina G benzatínica en una sola aplicación",
+  "Azitromicina oral durante diez días seguidos",
+  "Ampicilina intravenosa como único antibiótico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Si la penicilina IV es limitada, se sustituyen algunas o todas las dosis diarias por penicilina G procaínica 50.000 U/kg IM al día durante 10 días. La ceftriaxona queda para cuando no hay cristalina ni procaínica.",
+ "pearl": "Sin cristalina: procaínica; ceftriaxona solo si faltan ambas.",
+ "trap": "Cambiar a benzatínica en un neonato con signos.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: desabastecimiento",
+   "texto": "If IV penicillin G is limited, substitute some or all daily doses with procaine penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la sustitución recomendada.",
+  "No: no basta en un neonato con signos clínicos.",
+  "No: no es una alternativa para sífilis congénita.",
+  "No: los datos no respaldan tratar solo con ampicilina."
+ ]
+},
+{
+ "id": "ped-c367",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: madre tratada antes del embarazo",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Neonato sano con RPR 1:2. La madre fue tratada adecuadamente <span class='hy'>dos años antes de embarazarse</span> y mantuvo RPR 1:2 estable antes, durante la gestación y al parto. El seguimiento está garantizado. ¿Qué corresponde?",
+ "options": [
+  "Sin tratamiento y control serológico hasta negativizar",
+  "Penicilina G cristalina intravenosa durante diez días",
+  "Punción lumbar y radiografías antes de decidir",
+  "Prueba treponémica neonatal para definir la conducta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Es sífilis congénita improbable: no requiere evaluación ni tratamiento, pero un neonato con prueba reactiva se sigue hasta que se negativice.",
+ "pearl": "Madre serofast y tratada antes del embarazo: solo seguimiento.",
+ "trap": "Tratar la serología baja y estable como infección activa.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: sin tratamiento",
+   "texto": "No treatment is required. However, any neonate with reactive nontreponemal tests should be followed serologically to ensure the nontreponemal test returns to negative"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: basta el seguimiento serológico.",
+  "No: no hay criterios de infección en el neonato.",
+  "No: no se recomienda evaluación en este escenario.",
+  "No: es difícil de interpretar por anticuerpos maternos."
+ ]
+},
+{
+ "id": "ped-c368",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: serología que persiste a los seis meses",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Lactante no tratado al nacer por considerarse la infección improbable. A los <span class='hy'>6 meses el RPR sigue reactivo</span>. ¿Qué conducta sigue?",
+ "options": [
+  "Esperar hasta los 18 meses sin intervenir",
+  "Considerar que está infectado y tratarlo",
+  "Medir anticuerpos treponémicos y decidir",
+  "Dar de alta: son anticuerpos de la madre"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el neonato no tratado el título debe bajar a los 3 meses y ser no reactivo a los 6. Si sigue reactivo, probablemente está infectado y debe tratarse.",
+ "pearl": "RPR reactivo a los 6 meses en un no tratado: tratar.",
+ "trap": "Seguir atribuyendo la reactividad a la madre.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: seguimiento",
+   "texto": "if the nontreponemal test is still reactive, the infant is likely infected and should be treated."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el tratamiento de una infección probable.",
+  "Correcta: la persistencia indica infección del lactante.",
+  "No: la treponémica puede persistir por IgG materna.",
+  "No: a esta edad ya no se explica por paso materno."
+ ]
+},
+{
+ "id": "ped-c369",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: alergia a la penicilina",
+ "difficulty": "residencia",
+ "src": "cdc_its21",
+ "vignette": "Neonato con sífilis congénita probada desarrolla una reacción atribuida a la penicilina. ¿Cuál es la conducta recomendada?",
+ "options": [
+  "Cambiar a eritromicina oral durante dos semanas",
+  "Desensibilizar y continuar con penicilina G",
+  "Sustituir por ampicilina en la misma dosis",
+  "Pasar a una dosis única de ceftriaxona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El neonato que necesita tratamiento y es alérgico debe desensibilizarse y tratarse con penicilina G; los datos sobre otros antimicrobianos son insuficientes.",
+ "pearl": "Sífilis congénita y alergia: desensibilizar.",
+ "trap": "Cambiar de antibiótico por comodidad.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: alergia",
+   "texto": "should be desensitized and then treated with penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay respaldo para macrólidos en este caso.",
+  "Correcta: la penicilina sigue siendo el tratamiento.",
+  "No: no hay datos suficientes para sustituirla.",
+  "No: una dosis única de ceftriaxona es inadecuada."
+ ]
+},
+{
+ "id": "ped-c370",
+ "tipo": "conducta",
+ "topic": "Neonatología · Sífilis congénita: seguimiento del tratado después del mes",
+ "difficulty": "dificil",
+ "src": "cdc_its21",
+ "vignette": "Niña tratada por sífilis congénita a los 3 meses. Tras <span class='hy'>18 meses de control</span>, el RPR apenas ha bajado de 1:32 a 1:16. ¿Qué se debe hacer?",
+ "options": [
+  "Repetir la prueba treponémica para confirmar curación",
+  "Reevaluar con LCR y retratar con penicilina parenteral",
+  "Continuar la observación sin cambios hasta los cinco años",
+  "Cerrar el seguimiento porque el título ya descendió"
+ ],
+ "correct": 1,
+ "whyCorrect": "Si los títulos no caen cuatro veces a los 12 a 18 meses, se reevalúa, incluido el LCR, se trata 10 días con penicilina G parenteral y se consulta a un experto.",
+ "pearl": "Descenso menor de cuatro veces a los 12-18 meses: fracaso serológico.",
+ "trap": "Tomar cualquier descenso como respuesta suficiente.",
+ "cita": [
+  {
+   "donde": "Guía CDC de ITS, sífilis congénita: fracaso serológico",
+   "texto": "do not decrease fourfold after 12–18 months, the infant or child should be evaluated (e.g., CSF examination), treated with a 10-day course of parenteral penicillin G"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: las treponémicas persisten y no miden respuesta.",
+  "Correcta: no alcanzó el descenso de cuatro veces.",
+  "No: retrasa el tratamiento de un fracaso.",
+  "No: bajar una dilución no es respuesta adecuada."
+ ]
 }
 ],
   "fichas": [
