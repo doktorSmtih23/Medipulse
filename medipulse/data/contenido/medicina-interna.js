@@ -49610,6 +49610,196 @@ MP_CONTENIDO.agregar({
   "No: no explica el calor del pie.",
   "No: no es la presunción en este contexto."
  ]
+},
+{
+ "id": "mi-c1539",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Hipernatremia: poliuria con orina diluida",
+ "difficulty": "basica",
+ "src": "kjim_na23",
+ "vignette": "Hombre de 45 años tras un trauma craneal, con <span class='hy'>diuresis de 5 L al día</span>, sodio de 152 mEq/L y <span class='hy'>osmolalidad urinaria de 120 mOsm/kg</span>. ¿Qué sugiere este patrón?",
+ "options": [
+  "Diabetes insípida",
+  "Diuresis osmótica",
+  "Pérdidas digestivas de agua",
+  "Ganancia de sodio hipertónico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Una osmolalidad urinaria menor de 300 mOsm/kg con poliuria de más de 3 L al día sugiere diabetes insípida.",
+ "pearl": "Hipernatremia, poliuria y orina diluida: diabetes insípida.",
+ "trap": "Confundirla con diuresis osmótica, que no deja la orina tan diluida.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: criterio",
+   "texto": "A Uosm < 300 mOsm/kg and polyuria (> 3 L/day or > 40 mL/kg/day) suggest the presence of diabetes insipidus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: la orina diluida con poliuria la sugiere.",
+  "No: cursa con excreción alta de solutos.",
+  "No: el riñón concentraría la orina.",
+  "No: no produce orina diluida con poliuria."
+ ]
+},
+{
+ "id": "mi-c1540",
+ "tipo": "diagnostico",
+ "topic": "Nefrología · Hipernatremia: respuesta a la desmopresina",
+ "difficulty": "residencia",
+ "src": "kjim_na23",
+ "vignette": "Mujer con hipernatremia y orina diluida recibe desmopresina. La <span class='hy'>osmolalidad urinaria sube de 150 a 420 mOsm/kg</span> y la diuresis cae de forma marcada. ¿Cuál es la causa más probable?",
+ "options": [
+  "Diabetes insípida central",
+  "Diabetes insípida nefrogénica",
+  "Diuresis osmótica por glucosa",
+  "Hipodipsia primaria"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un aumento de al menos 50 % en la osmolalidad urinaria con caída de la diuresis tras desmopresina indica diabetes insípida central; en la nefrogénica no cambia.",
+ "pearl": "Responde a desmopresina: central. No responde: nefrogénica.",
+ "trap": "Invertir la interpretación de la prueba.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: desmopresina",
+   "texto": "which is associated with at least a 50% increase in Uosm along with a significant decrease in UV in central diabetes insipidus, whereas no change is seen in nephrogenic diabetes insipidus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: el riñón responde a la hormona.",
+  "No: no habría respuesta a la desmopresina.",
+  "No: no depende de la vasopresina.",
+  "No: la orina estaría concentrada."
+ ]
+},
+{
+ "id": "mi-c1541",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipernatremia: paciente en choque",
+ "difficulty": "residencia",
+ "src": "kjim_na23",
+ "vignette": "Anciano traído de un hogar geriátrico con <span class='hy'>PA 76/40 mmHg</span>, mucosas secas y sodio de 168 mEq/L. ¿Qué líquido administras primero?",
+ "options": [
+  "Solución salina al 0,9 %",
+  "Dextrosa en agua al 5 %",
+  "Solución salina al 0,45 %",
+  "Agua libre por sonda enteral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con choque o hipotensión se reanima primero con salina al 0,9 % o cristaloide balanceado, sea cual sea el sodio, hasta restaurar el volumen.",
+ "pearl": "Hipernatremia con choque: primero restaurar volumen con isotónico.",
+ "trap": "Dar agua libre de entrada a un paciente hipotenso.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: reanimación",
+   "texto": "In case of shock or hypotension, 0.9% normal saline or balanced crystalloid should be used for resuscitation regardless of the sNa level until the restoration of volume has been reached"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: corrige la hipoperfusión.",
+  "No: se distribuye fuera del espacio intravascular.",
+  "No: es para corregir el agua después de estabilizar.",
+  "No: no restaura el volumen con rapidez."
+ ]
+},
+{
+ "id": "mi-c1542",
+ "tipo": "datos",
+ "topic": "Nefrología · Hipernatremia: déficit de agua libre",
+ "difficulty": "avanzada",
+ "src": "kjim_na23",
+ "vignette": "Hombre de 70 kg con hipernatremia por falta de ingesta y <span class='hy'>sodio de 160 mEq/L</span>. Con agua corporal total del 60 % y sodio meta de 140, ¿cuál es el déficit de agua aproximado?",
+ "options": [
+  "3 litros",
+  "6 litros",
+  "9 litros",
+  "12 litros"
+ ],
+ "correct": 1,
+ "whyCorrect": "El déficit se calcula como agua corporal total por (sodio/140 − 1): 42 × 0,143 es cerca de 6 L.",
+ "pearl": "Déficit de agua = agua corporal total × (Na/140 − 1).",
+ "trap": "Usar el peso total en lugar del agua corporal total.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: fórmula",
+   "texto": "Water deficit=total body water (TBW;L)×(sNa/140-1)"
+  },
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: agua corporal",
+   "texto": "TBW is generally estimated to be 60% of the body weight for men and 50% for women"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: subestima el déficit a la mitad.",
+  "Correcta: 42 L por 0,143.",
+  "No: sobrestima el déficit.",
+  "No: resulta de usar un factor erróneo."
+ ]
+},
+{
+ "id": "mi-c1543",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipernatremia: sobrecarga aguda de sodio",
+ "difficulty": "dificil",
+ "src": "kjim_na23",
+ "vignette": "Paciente que hace <span class='hy'>6 horas</span> recibió por error bicarbonato hipertónico y ahora tiene sodio de 165 mEq/L con somnolencia. ¿Qué velocidad de descenso buscas en las primeras horas?",
+ "options": [
+  "1 a 2 mEq/L por hora",
+  "Menos de 0,25 mEq/L por hora",
+  "Máximo 6 mEq/L por día",
+  "4 a 5 mEq/L por hora"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la hipernatremia aguda sintomática por carga de sodio se corrige rápido, 1 a 2 mEq/L por hora en las primeras 6 a 8 horas, hasta 145 en 24 horas.",
+ "pearl": "Aguda por carga de sodio: corrección rápida de 1 a 2 por hora.",
+ "trap": "Aplicar el límite lento de la hipernatremia crónica.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: velocidad",
+   "texto": "a more aggressive rapid correction of plasma sodium (falling by 1–2 mmol/L/hr for the first 6–8 hours, restoring a sNa concentration of 145 mmol/L within 24 hours)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el ritmo para el cuadro agudo.",
+  "No: corregir tan lento aumenta la mortalidad.",
+  "No: es un ritmo excesivamente lento.",
+  "No: supera lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1544",
+ "tipo": "conducta",
+ "topic": "Nefrología · Hipernatremia: paciente con sobrecarga de volumen",
+ "difficulty": "dificil",
+ "src": "kjim_na23",
+ "vignette": "Paciente en UCI con hipernatremia de 156 mEq/L tras recibir abundantes soluciones salinas; tiene <span class='hy'>edema pulmonar y periférico</span>. ¿Cómo lo corriges?",
+ "options": [
+  "Dextrosa al 5 % más diurético",
+  "Solución salina al 0,9 % a goteo alto",
+  "Restricción estricta de agua",
+  "Desmopresina intranasal cada 12 horas"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la hipernatremia con sobrecarga de volumen el agua libre se repone con dextrosa al 5 % y se agregan diuréticos para eliminar sodio y mantener balance negativo.",
+ "pearl": "Hipervolémica: agua libre y natriuresis a la vez.",
+ "trap": "Dar agua libre sin retirar el exceso de sodio.",
+ "cita": [
+  {
+   "donde": "Yun G, et al. Korean J Intern Med 2023: hipervolémica",
+   "texto": "In patients with volume overload (hypervolemic hypernatremia), the free water deficit can be replaced with 5% dextrose in water, and diuretics should be administered to promote sodium excretion and maintain a negative fluid balance"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: repone agua y saca sodio.",
+  "No: aporta más sodio y volumen.",
+  "No: empeora la hipernatremia.",
+  "No: es para la diabetes insípida central."
+ ]
 }
 ],
   "fichas": [
