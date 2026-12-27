@@ -41629,6 +41629,1479 @@ MP_CONTENIDO.agregar({
   "No: se reserva para enfermedad refractaria.",
   "Correcta: es la conducta sugerida."
  ]
+},
+{
+ "id": "mi-c1288",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático central: causa más frecuente",
+ "difficulty": "basica",
+ "src": "natprim_dnc23",
+ "vignette": "A nivel mundial, ¿cuál es la forma <span class='hy'>más prevalente</span> de dolor neuropático central?",
+ "options": [
+  "Dolor central posterior a un ictus",
+  "Dolor tras lesión medular",
+  "Dolor por esclerosis múltiple",
+  "Dolor tras trauma craneal"
+ ],
+ "correct": 0,
+ "whyCorrect": "Por el enorme número de ictus, el dolor central posterictus es la forma más frecuente en el mundo.",
+ "pearl": "La lesión medular da el mayor riesgo individual, no el mayor número de casos.",
+ "trap": "Confundir mayor riesgo con mayor prevalencia.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Resumen",
+   "texto": "central post-stroke pain is the most prevalent form of central neuropathic pain worldwide."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la más común.",
+  "No: tiene mayor riesgo, pero menos casos totales.",
+  "No: es frecuente, pero no la primera.",
+  "No: no es la primera."
+ ]
+},
+{
+ "id": "mi-c1289",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Dolor neuropático central: localización del ictus de mayor riesgo",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Tres meses después de un ictus, un paciente refiere dolor urente en el hemicuerpo. ¿Qué localizaciones tienen el <span class='hy'>riesgo más alto</span> de este dolor?",
+ "options": [
+  "Frontal polar, occipital y temporal anterior",
+  "Bulbar, talámica y opérculo-insular",
+  "Cerebelosa, callosa y del núcleo caudado",
+  "Cápsula anterior, prefrontal y cuneal"
+ ],
+ "correct": 1,
+ "whyCorrect": "El dolor central posterictus afecta hasta a la mitad de los pacientes con ictus bulbar, talámico u opérculo-insular.",
+ "pearl": "Son puntos clave de la vía espinotalamocortical.",
+ "trap": "Buscar la lesión solo en el tálamo.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Epidemiología",
+   "texto": "affecting up to 50% of patients after med-"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Epidemiología",
+   "texto": "ullary, thalamic and operculo-insular strokes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no comprometen la vía del dolor de forma típica.",
+  "Correcta: son las de mayor riesgo.",
+  "No: no son las localizaciones descritas.",
+  "No: no son las localizaciones descritas."
+ ]
+},
+{
+ "id": "mi-c1290",
+ "tipo": "diagnostico",
+ "topic": "Neurología · Dolor neuropático central: grado de certeza diagnóstica",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con lesión medular conocida tiene dolor urente bajo el nivel, con <span class='hy'>hipoestesia en la misma distribución</span> al examen y sin otra causa. Aún no hay imagen que confirme la lesión. ¿Qué grado de certeza corresponde?",
+ "options": [
+  "Dolor neuropático central definitivo",
+  "Dolor neuropático central posible",
+  "Dolor neuropático central probable",
+  "Dolor de origen musculoesquelético"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con historia y distribución compatibles es posible; con anomalías sensitivas en el examen y descartados otros dolores es probable; con prueba que confirme la lesión es definitivo.",
+ "pearl": "La alodinia puede ser el único hallazgo.",
+ "trap": "Llamarlo definitivo sin confirmar la lesión.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Gradación",
+   "texto": "To advance to ‘probable’, a neurological examination needs to detect somatosensory abnormalities"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Gradación",
+   "texto": "Once a lesion within the central somatosensory nervous system is confirmed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: falta la prueba confirmatoria.",
+  "No: ya hay hallazgos al examen.",
+  "Correcta: hay signos sensitivos sin confirmación.",
+  "No: se descartaron otras causas."
+ ]
+},
+{
+ "id": "mi-c1291",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: primera línea",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Hombre de 55 años con dolor central posterictus que interfiere con el sueño, sin cardiopatía ni otras limitaciones. ¿Cuál es una opción de <span class='hy'>primera línea</span>?",
+ "options": [
+  "Cannabidiol",
+  "Morfina de liberación prolongada",
+  "Carbamazepina",
+  "Pregabalina"
+ ],
+ "correct": 3,
+ "whyCorrect": "La primera línea incluye antidepresivos tricíclicos, inhibidores de recaptación de serotonina y noradrenalina, gabapentina y pregabalina.",
+ "pearl": "La dosis se sube gradualmente y se reevalúa.",
+ "trap": "Empezar por opioides o cannabinoides.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tratamiento",
+   "texto": "First-line pharmacological treatments for neuropathic pain include the tricyclic antidepressants"
+  },
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tratamiento",
+   "texto": "reuptake inhibitors (SNRIs), gabapentin and pregabalin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la mayoría de estudios no muestra eficacia.",
+  "No: los opioides no se recomiendan de rutina.",
+  "No: es pilar en neuralgia del trigémino.",
+  "Correcta: es primera línea."
+ ]
+},
+{
+ "id": "mi-c1292",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: QT prolongado",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Mujer de 74 años con dolor central y <span class='hy'>QT prolongado</span> en el electrocardiograma. ¿Cuál de estos fármacos conviene evitar?",
+ "options": [
+  "Pregabalina",
+  "Amitriptilina",
+  "Gabapentina",
+  "Paracetamol"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los tricíclicos tienen precaución en cardiopatía y QT prolongado, con electrocardiograma previo, y deben evitarse dosis altas en ancianos.",
+ "pearl": "En falla renal se ajustan los gabapentinoides.",
+ "trap": "Formular tricíclico sin revisar el electrocardiograma.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Tabla 1",
+   "texto": "Cardiac disease, QT interval prolongation (ECG before treatment) High doses should be avoided in elderly patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su precaución principal es renal.",
+  "Correcta: es un tricíclico con riesgo cardiaco.",
+  "No: su precaución principal es renal.",
+  "No: no prolonga el QT de forma relevante."
+ ]
+},
+{
+ "id": "mi-c1293",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: espasticidad grave",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Hombre con lesión medular, dolor central y <span class='hy'>espasticidad grave</span>. ¿Qué analgésico es preferible?",
+ "options": [
+  "Lamotrigina",
+  "Amitriptilina",
+  "Gabapentina",
+  "Tapentadol"
+ ],
+ "correct": 2,
+ "whyCorrect": "La gabapentina puede reducir la espasticidad y es mejor elección que los tricíclicos en ese contexto.",
+ "pearl": "Hay que vigilar somnolencia, sobre todo con antiespásticos.",
+ "trap": "Ignorar las comorbilidades al elegir.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "gabapentin, which may reduce spasticity, is a better choice than tricyclic antidepressants"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su evidencia es incierta.",
+  "No: es menos preferible aquí.",
+  "Correcta: también reduce la espasticidad.",
+  "No: no es primera línea."
+ ]
+},
+{
+ "id": "mi-c1294",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: ansiedad asociada",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con dolor neuropático central y <span class='hy'>trastorno de ansiedad</span> prominente. ¿Qué fármaco puede considerarse de entrada?",
+ "options": [
+  "Ketamina oral",
+  "Tramadol",
+  "Oxcarbazepina",
+  "Pregabalina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede considerarse pregabalina como primera línea en ansiedad y antidepresivos si hay síntomas depresivos.",
+ "pearl": "Vigilar signos de abuso de gabapentinoides.",
+ "trap": "Elegir sin mirar la comorbilidad psiquiátrica.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "Pregabalin may be considered first-line pharmacological treatment in patients with anxiety"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una opción establecida.",
+  "No: se reserva para exacerbaciones.",
+  "No: no es primera línea aquí.",
+  "Correcta: cubre dolor y ansiedad."
+ ]
+},
+{
+ "id": "mi-c1295",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: tramadol con antidepresivo",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con dolor central controlado parcialmente con <span class='hy'>duloxetina</span> presenta crisis de dolor. ¿Por qué hay que evitar agregar tramadol?",
+ "options": [
+  "Riesgo de hepatitis fulminante",
+  "Riesgo de síndrome serotoninérgico",
+  "Pérdida completa del efecto analgésico",
+  "Riesgo de agranulocitosis"
+ ],
+ "correct": 1,
+ "whyCorrect": "Antidepresivos y tramadol no deben combinarse por el riesgo de síndrome serotoninérgico, potencialmente mortal.",
+ "pearl": "Se manifiesta con confusión y disautonomía.",
+ "trap": "Sumar tramadol como rescate sin revisar interacciones.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Seguridad",
+   "texto": "Antidepressants and tramadol should not be combined because of the risk of serotonin syndrome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la interacción relevante.",
+  "Correcta: es el riesgo descrito.",
+  "No: no es el problema.",
+  "No: no es la interacción relevante."
+ ]
+},
+{
+ "id": "mi-c1296",
+ "tipo": "datos",
+ "topic": "Neurología · Dolor neuropático central: expectativa de eficacia",
+ "difficulty": "dificil",
+ "src": "natprim_dnc23",
+ "vignette": "Para explicar expectativas: con los fármacos de primera línea, ¿cuántos pacientes se necesita tratar para lograr <span class='hy'>un alivio moderado o bueno</span> frente a placebo?",
+ "options": [
+  "Entre 15 y 20",
+  "Solo 1",
+  "Entre 4 y 8",
+  "Más de 40"
+ ],
+ "correct": 2,
+ "whyCorrect": "El efecto es bajo: en promedio 20 %, con un número necesario a tratar de cuatro a ocho.",
+ "pearl": "Los pacientes con dolor central toleran peor los efectos adversos.",
+ "trap": "Prometer la desaparición del dolor.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Eficacia",
+   "texto": "(on average 20% and with a need for four to eight treated patients to obtain one patient with moderate to good pain relief over placebo)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es mayor de lo descrito.",
+  "No: la eficacia es mucho menor.",
+  "Correcta: es el rango descrito.",
+  "No: es mayor de lo descrito."
+ ]
+},
+{
+ "id": "mi-c1297",
+ "tipo": "conducta",
+ "topic": "Neurología · Dolor neuropático central: alivio parcial",
+ "difficulty": "residencia",
+ "src": "natprim_dnc23",
+ "vignette": "Paciente con alivio <span class='hy'>parcial</span> pese a la dosis máxima tolerada de un fármaco de primera línea. ¿Qué puede considerarse?",
+ "options": [
+  "Añadir otro con mecanismo complementario",
+  "Suspender de golpe y cambiar",
+  "Duplicar la dosis máxima",
+  "Abandonar el manejo farmacológico"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con alivio parcial a la dosis máxima tolerada puede añadirse un fármaco de acción complementaria; al suspender se reduce gradualmente.",
+ "pearl": "Se complementa con medidas no farmacológicas.",
+ "trap": "Retirar bruscamente y provocar abstinencia.",
+ "cita": [
+  {
+   "donde": "Dolor neuropático central (Nature Reviews Disease Primers, 2023), Principios",
+   "texto": "adding another drug with complementary action may be considered."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la estrategia descrita.",
+  "No: la retirada debe ser gradual.",
+  "No: aumenta la toxicidad.",
+  "No: renuncia a opciones útiles."
+ ]
+},
+{
+ "id": "mi-c1298",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: a quién tamizar",
+ "difficulty": "basica",
+ "src": "ndt_esc_erc26",
+ "vignette": "Hombre de 66 años con enfermedad coronaria conocida, <span class='hy'>sin diabetes ni hipertensión</span>. ¿Qué pides para detectar enfermedad renal?",
+ "options": [
+  "Solo creatinina si aparecen síntomas",
+  "Filtración glomerular estimada y albuminuria",
+  "Ecografía renal y uroanálisis",
+  "Nada, por no ser diabético ni hipertenso"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda tamizar con filtración estimada y albuminuria a todos los pacientes con enfermedad cardiovascular.",
+ "pearl": "El mapa de calor KDIGO ayuda a estratificar.",
+ "trap": "Limitar el tamizaje a diabéticos e hipertensos.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Tamizaje",
+   "texto": "is now recommended in all patients with CVD (not limited to patients with diabetes or hyper- tension)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la enfermedad suele ser asintomática.",
+  "Correcta: ambas pruebas.",
+  "No: no es el tamizaje indicado.",
+  "No: la enfermedad cardiovascular basta."
+ ]
+},
+{
+ "id": "mi-c1299",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: meta de presión arterial",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con enfermedad renal crónica, <span class='hy'>filtración de 45</span> y buena tolerancia. ¿Cuál es la meta de presión sistólica?",
+ "options": [
+  "130 a 139 mmHg",
+  "120 a 129 mmHg",
+  "Menos de 150 mmHg",
+  "100 a 110 mmHg"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con filtración de 30 o más se recomienda 120 a 129 mmHg si se tolera, también en trasplantados.",
+ "pearl": "La guía renal KDIGO propone menos de 120 con medición estandarizada.",
+ "trap": "Aceptar cifras altas para proteger el riñón.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Presión arterial",
+   "texto": "systolic BP target of 120–129 mmHg, where tolerated, in patients with CKD and eGFR ≥30"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es la meta recomendada.",
+  "No: es muy permisiva.",
+  "No: aumenta hipotensión y síncope."
+ ]
+},
+{
+ "id": "mi-c1300",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: estatina sin importar el colesterol",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Mujer de 45 años con filtración de 50, sin diálisis y con <span class='hy'>LDL normal</span>. ¿Qué indicas sobre lípidos?",
+ "options": [
+  "Iniciar estatina solo después de los 50 años",
+  "Esperar a que suba el LDL para tratar",
+  "Iniciar estatina de intensidad moderada o alta",
+  "Indicar un inhibidor de PCSK9 como primer paso"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con filtración menor de 60 sin terapia de reemplazo se recomienda estatina de intensidad moderada o alta, con o sin ezetimiba, sin depender del nivel de lípidos ni del corte de 50 años.",
+ "pearl": "El PCSK9 se usa para metas en quienes ya tienen enfermedad aterosclerótica.",
+ "trap": "Condicionar la estatina al colesterol o a la edad.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Lípidos",
+   "texto": "moderate- or high-intensity statin with or without ezetimibe) irrespec- tive of lipid levels in all patients with CKD with an eGFR < 60"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ese corte no se aplicó.",
+  "No: el riesgo ya está elevado.",
+  "Correcta: tratamiento independiente del LDL.",
+  "No: no es el primer paso."
+ ]
+},
+{
+ "id": "mi-c1301",
+ "tipo": "datos",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: inhibidor SGLT2 en falla cardíaca",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "En falla cardíaca con enfermedad renal, ¿hasta qué <span class='hy'>filtración mínima</span> se recomienda un inhibidor de SGLT2, con cualquier fracción de eyección?",
+ "options": [
+  "20",
+  "30",
+  "45",
+  "60"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda con filtración de 20 o más, independientemente de la fracción de eyección.",
+ "pearl": "Conviene iniciarlo pronto incluso en la descompensación.",
+ "trap": "Retirar el fármaco con filtración menor de 45.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Falla cardíaca",
+   "texto": "an SGLT2 inhibitor is recommended in HF when eGFR is ≥20"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el umbral.",
+  "No: excluye a quienes aún se benefician.",
+  "No: es demasiado restrictivo.",
+  "No: es demasiado restrictivo."
+ ]
+},
+{
+ "id": "mi-c1302",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: antagonista mineralocorticoide con FEVI preservada",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con falla cardíaca con <span class='hy'>fracción de eyección de 55 %</span> y filtración de 35. ¿Qué puede considerarse sobre antagonistas mineralocorticoides?",
+ "options": [
+  "Eplerenona solo si hay diálisis",
+  "Ninguno con filtración menor de 60",
+  "Solo sacubitrilo en su lugar",
+  "Finerenona o espironolactona"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede considerarse un antagonista esteroideo o la finerenona con fracción de eyección de 40 % o más y filtración de 25 o más.",
+ "pearl": "El beneficio conclusivo es del antagonista no esteroideo.",
+ "trap": "Negarlo por la enfermedad renal.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Falla cardíaca",
+   "texto": "consider either a steroidal or a non-steroidal MRA (finerenone) in patients with LVEF ≥40% and CKD with an eGFR ≥25"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no tiene ese papel.",
+  "No: el límite es 25.",
+  "No: no sustituye esta decisión.",
+  "Correcta: cualquiera de los dos puede considerarse."
+ ]
+},
+{
+ "id": "mi-c1303",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: contraste con filtración baja",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con filtración de 22 y síndrome coronario requiere <span class='hy'>coronariografía urgente</span>. ¿Qué conducta es correcta?",
+ "options": [
+  "Sustituir por prueba de esfuerzo sin contraste",
+  "Aplazar hasta que mejore la función renal",
+  "Proceder con poco contraste de baja osmolaridad",
+  "Iniciar hemodiálisis profiláctica antes"
+ ],
+ "correct": 2,
+ "whyCorrect": "No deben retrasarse los procedimientos por temor a lesión renal por contraste; se usa contraste iso o baja osmolar, poco volumen y se considera hidratación.",
+ "pearl": "El beneficio supera el riesgo renal a largo plazo.",
+ "trap": "Privar al paciente del procedimiento por su función renal.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Contraste",
+   "texto": "but should not be delayed due to concerns regarding po- tential CI-AKI."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no resuelve el cuadro agudo.",
+  "No: retrasa un tratamiento que salva.",
+  "Correcta: proteger sin retrasar.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "mi-c1304",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: metformina y contraste",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Diabético que usa <span class='hy'>metformina</span> va a un procedimiento urgente con contraste. ¿Qué haces con el fármaco?",
+ "options": [
+  "Cambiarlo por sulfonilurea antes de iniciar",
+  "Aplazar el examen hasta completar 48 horas sin él",
+  "Duplicar la dosis para evitar hiperglucemia",
+  "Suspenderlo después sin aplazar el examen"
+ ],
+ "correct": 3,
+ "whyCorrect": "La metformina puede simplemente suspenderse tras el procedimiento; los medicamentos no deben ser razón absoluta para posponerlo.",
+ "pearl": "El riesgo teórico es acidosis láctica si hay lesión renal significativa.",
+ "trap": "Cancelar el examen porque el paciente la tomó hoy.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Contraste",
+   "texto": "it can simply be withheld after the proce- dure."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hace falta cambiar.",
+  "No: el retraso no se justifica.",
+  "No: aumenta el riesgo.",
+  "Correcta: es lo recomendado."
+ ]
+},
+{
+ "id": "mi-c1305",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: hierro intravenoso en hemodiálisis",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente en hemodiálisis de mantenimiento con <span class='hy'>ferritina de 300 µg/L y saturación de transferrina de 22 %</span>. Para reducir eventos cardiovasculares, ¿qué indicas?",
+ "options": [
+  "Hierro oral diario y control en un año",
+  "Hierro intravenoso regular en dosis altas",
+  "No dar hierro porque supera 100 µg/L",
+  "Transfundir glóbulos rojos de forma periódica"
+ ],
+ "correct": 1,
+ "whyCorrect": "En hemodiálisis de mantenimiento se recomienda hierro intravenoso proactivo, salvo ferritina mayor de 700 µg/L o saturación de 40 % o más.",
+ "pearl": "Reduce también hospitalizaciones por falla cardíaca.",
+ "trap": "Aplicar el umbral de ferritina de la población general.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Diálisis",
+   "texto": "proactive regular high-dose intravenous iron (e.g. iron sucrose) is recommended in patients on maintenance haemodialysis, unless serum ferritin is > 700"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la estrategia estudiada.",
+  "Correcta: está por debajo de los límites.",
+  "No: el límite es mucho mayor.",
+  "No: no es la forma de reponer hierro."
+ ]
+},
+{
+ "id": "mi-c1306",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: creatinina que sube al descongestionar",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Durante la descongestión la creatinina sube <span class='hy'>30 %</span>; el paciente orina bien pero sigue con edema y crépitos. ¿Qué decides?",
+ "options": [
+  "Iniciar reanimación con cristaloides",
+  "Suspender los diuréticos de inmediato",
+  "Continuar la descongestión con vigilancia",
+  "Iniciar terapia de reemplazo renal"
+ ],
+ "correct": 2,
+ "whyCorrect": "No debe frenar un ascenso de hasta 50 % si hay respuesta clínica y persiste la congestión.",
+ "pearl": "Es una recomendación de consenso.",
+ "trap": "Tratar la cifra y dejar al paciente congestivo.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Descompensación",
+   "texto": "rise in serum creatinine up to 50% during decongestion if there is evidence of clinical response yet persistent congestion."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: agrava el cuadro.",
+  "No: deja la congestión sin resolver.",
+  "Correcta: el ascenso es tolerable.",
+  "No: no hay indicación."
+ ]
+},
+{
+ "id": "mi-c1307",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: anticoagulante en fibrilación auricular",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con fibrilación auricular y <span class='hy'>filtración de 25</span> que requiere anticoagulación. ¿Qué prefieres?",
+ "options": [
+  "Dabigatrán en dosis plena",
+  "Antagonista de la vitamina K",
+  "Aspirina en dosis bajas",
+  "Inhibidor del factor Xa ajustado"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con filtración de 15 o más se prefieren los inhibidores del factor Xa ajustados sobre los antagonistas de la vitamina K.",
+ "pearl": "En diálisis la decisión es incierta e individual.",
+ "trap": "Usar antiagregante como prevención del embolismo.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Anticoagulación",
+   "texto": "use of factor Xa inhibitors with appropriate dose adjustment is recommended in preference to VKAs in CKD when eGFR is ≥15"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se acumula en falla renal.",
+  "No: es la segunda opción.",
+  "No: no previene el ictus cardioembólico.",
+  "Correcta: es la preferencia recomendada."
+ ]
+},
+{
+ "id": "mi-c1308",
+ "tipo": "diagnostico",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: descartar falla cardíaca",
+ "difficulty": "residencia",
+ "src": "ndt_esc_erc26",
+ "vignette": "Paciente con enfermedad renal y disnea; duda entre sobrecarga y falla cardíaca. ¿Qué resultado de <span class='hy'>NT-proBNP</span> ayuda a descartar falla cardíaca?",
+ "options": [
+  "Menor de 125 pg/mL",
+  "Menor de 900 pg/mL",
+  "Menor de 1800 pg/mL",
+  "Menor de 5000 pg/mL"
+ ],
+ "correct": 0,
+ "whyCorrect": "Un NT-proBNP menor de 125 pg/mL conserva alta sensibilidad para descartarla en enfermedad renal; los valores altos son difíciles de interpretar.",
+ "pearl": "La troponina también puede estar crónicamente elevada: medir seriada.",
+ "trap": "Aceptar cortes altos como si excluyeran enfermedad.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Diagnóstico",
+   "texto": "low NT-proBNP ( < 125 pg/ml) retains high sensitivity for ruling out HF in people with CKD."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el corte para descartar.",
+  "No: perdería casos.",
+  "No: perdería casos.",
+  "No: perdería casos."
+ ]
+},
+{
+ "id": "mi-c1309",
+ "tipo": "conducta",
+ "topic": "Cardiología · Enfermedad renal y cardiovascular: coronarias antes del trasplante",
+ "difficulty": "dificil",
+ "src": "ndt_esc_erc26",
+ "vignette": "Candidato a trasplante renal, asintomático, <span class='hy'>diabético</span>. Además de historia, electrocardiograma y ecocardiograma, ¿qué debe considerarse?",
+ "options": [
+  "Perfusión o angiotomografía coronaria",
+  "Cateterismo invasivo de rutina",
+  "Ningún estudio coronario adicional",
+  "Prueba de mesa inclinada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En asintomáticos con diabetes o tres años de diálisis debe considerarse perfusión miocárdica o angiotomografía coronaria.",
+ "pearl": "En bajo riesgo no se recomienda tamizaje coronario adicional.",
+ "trap": "Cateterizar a todos o no estudiar a nadie.",
+ "cita": [
+  {
+   "donde": "ESC/ERA 2026, enfermedad cardiovascular y renal (resumen en NDT), Trasplante",
+   "texto": "myocardial perfusion imaging or coronary computed tomography angiography should be considered in those with a 3-year history of dialysis or with diabetes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el grupo de mayor riesgo.",
+  "No: no es de rutina.",
+  "No: eso aplica al bajo riesgo.",
+  "No: estudia síncope."
+ ]
+},
+{
+ "id": "mi-c1310",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: historia no compatible",
+ "difficulty": "basica",
+ "src": "jaci_drug22",
+ "vignette": "Paciente rotulado como alérgico a penicilina porque su <span class='hy'>madre es alérgica</span> y él tuvo una vez cefalea al tomarla. Necesita amoxicilina. ¿Qué haces?",
+ "options": [
+  "Retirar la etiqueta sin pruebas previas",
+  "Pedir pruebas cutáneas antes de decidir",
+  "Indicar un macrólido y mantener la etiqueta",
+  "Desensibilizar antes de la primera dosis"
+ ],
+ "correct": 0,
+ "whyCorrect": "Cefalea, antecedente familiar o diarrea no son compatibles con alergia: no se requiere prueba; si hay ansiedad se ofrece un reto de una dosis.",
+ "pearl": "Mantener etiquetas falsas empeora el uso de antibióticos.",
+ "trap": "Estudiar o evitar por un antecedente familiar.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 5",
+   "texto": "We recommend against any testing in patients with a history inconsistent with penicillin allergy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: no hay historia de alergia.",
+  "No: no aportan en este contexto.",
+  "No: perpetúa un rótulo falso.",
+  "No: no hay alergia que desensibilizar."
+ ]
+},
+{
+ "id": "mi-c1311",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: niño con exantema benigno",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Niño de 6 años que tuvo <span class='hy'>urticaria sin otros síntomas</span> con amoxicilina y hoy la necesita de nuevo. ¿Cuál es el paso recomendado?",
+ "options": [
+  "Prueba cutánea y luego reto si es negativa",
+  "Reto directo con amoxicilina sin prueba cutánea",
+  "Evitar todo betalactámico de por vida",
+  "Reto diario en casa durante diez días"
+ ],
+ "correct": 1,
+ "whyCorrect": "En niños con reacción cutánea benigna se recomienda el reto directo con amoxicilina sin pruebas cutáneas previas.",
+ "pearl": "Es una recomendación fuerte.",
+ "trap": "Exigir pruebas cutáneas a todos.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 8",
+   "texto": "We recommend against penicillin skin testing prior to direct amoxicillin challenge in pediatric patients with a history of benign cutaneous reaction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la prueba no es necesaria.",
+  "Correcta: es lo recomendado.",
+  "No: el riesgo de alergia real es bajo.",
+  "No: no se recomiendan retos de varios días."
+ ]
+},
+{
+ "id": "mi-c1312",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: antecedente de anafilaxia",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Adulta con <span class='hy'>anafilaxia</span> a penicilina hace 8 meses; se quiere aclarar si sigue siendo alérgica. ¿Qué se sugiere primero?",
+ "options": [
+  "Retirar la etiqueta sin más estudios",
+  "Reto directo con una dosis completa",
+  "Pruebas cutáneas con penicilina",
+  "Reto de varios días en casa"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con anafilaxia o reacción reciente sugestiva de IgE se sugieren pruebas cutáneas antes de cualquier reto.",
+ "pearl": "El reto directo se reserva para bajo riesgo.",
+ "trap": "Retar directamente una historia de alto riesgo.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 6",
+   "texto": "We suggest penicillin skin testing for patients with a history of anaphylaxis or a recent reaction suspected to be IgE-mediated."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la historia es significativa.",
+  "No: es de alto riesgo.",
+  "Correcta: estratifica antes de exponer.",
+  "No: no se recomienda."
+ ]
+},
+{
+ "id": "mi-c1313",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: reacción benigna antigua",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Hombre de 40 años con <span class='hy'>exantema maculopapular hace 12 años</span> tras penicilina, sin ampollas ni síntomas sistémicos. ¿Qué puede considerarse?",
+ "options": [
+  "Prueba de parche seguida de reto de 10 días",
+  "Desensibilización en cuidado intensivo",
+  "Evitar penicilinas de forma permanente",
+  "Reto directo con amoxicilina"
+ ],
+ "correct": 3,
+ "whyCorrect": "En adultos con reacción cutánea benigna y lejana, mayor de 5 años, puede considerarse el reto directo.",
+ "pearl": "Si hay mucha ansiedad, puede hacerse antes la prueba cutánea.",
+ "trap": "Tratar una historia antigua y leve como anafilaxia.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 9",
+   "texto": "We suggest that direct amoxicillin challenge be considered in adults with a history of distant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ninguna de las dos está indicada.",
+  "No: no hay indicación.",
+  "No: probablemente no es alérgico.",
+  "Correcta: es de bajo riesgo."
+ ]
+},
+{
+ "id": "mi-c1314",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: cambio de cefalosporina",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Mujer con <span class='hy'>exantema sin anafilaxia</span> por cefalexina necesita una cefalosporina de cadena lateral diferente. ¿Qué se sugiere?",
+ "options": [
+  "Prueba cutánea y luego desensibilización",
+  "Reto directo sin prueba cutánea previa",
+  "Cambiar a una clase no betalactámica",
+  "Administrar la misma cefalexina en casa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con alergia no anafiláctica a cefalosporina se sugiere reto directo con una de cadena lateral distinta para comprobar tolerancia.",
+ "pearl": "Con cadena lateral similar o anafilaxia sí se hace prueba cutánea antes.",
+ "trap": "Vetar toda la familia de cefalosporinas.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 10",
+   "texto": "direct challenges (without prior skin test) to cephalosporins with dissimilar side chains be performed to determine tolerance."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se requiere.",
+  "Correcta: es lo sugerido.",
+  "No: restringe sin necesidad.",
+  "No: repite el fármaco implicado."
+ ]
+},
+{
+ "id": "mi-c1315",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: urticaria no verificada",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Paciente con <span class='hy'>urticaria</span> a penicilina en la infancia, nunca estudiada, ingresa con pielonefritis y requiere ceftriaxona. ¿Qué haces?",
+ "options": [
+  "Dar reto escalonado en dos pasos",
+  "Hacer prueba cutánea con ceftriaxona",
+  "Administrarla de forma habitual",
+  "Cambiar a ciprofloxacina por precaución"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con alergia a penicilina no verificada y no anafiláctica puede darse cualquier cefalosporina sin pruebas ni precauciones.",
+ "pearl": "La etiqueta no debe desviar el antibiótico indicado.",
+ "trap": "Elegir un antibiótico peor por una etiqueta dudosa.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 13",
+   "texto": "We suggest that for patients with a history of an unverified (not confirmed) nonanaphylactic penicillin allergy, a cephalosporin can be administered without testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hace falta fraccionar.",
+  "No: no es necesaria.",
+  "Correcta: puede darse directamente.",
+  "No: la alternativa no está justificada."
+ ]
+},
+{
+ "id": "mi-c1316",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: carbapenémico",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Bacteriemia por un germen productor de BLEE en un hombre que refiere <span class='hy'>choque anafiláctico con ampicilina</span>. ¿Cómo administras el meropenem?",
+ "options": [
+  "Sustituirlo por aztreonam obligatoriamente",
+  "Tras prueba cutánea con carbapenémico",
+  "Con desensibilización en la UCI",
+  "De forma habitual, sin pruebas previas"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los carbapenémicos pueden darse sin pruebas ni precauciones aunque la reacción a penicilina haya sido anafiláctica.",
+ "pearl": "Retrasar el antibiótico correcto aumenta el riesgo.",
+ "trap": "Creer que el anillo betalactámico impide usarlo.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 17",
+   "texto": "We suggest that in patients with a history of penicillin or cephalosporin allergy, a carbapenem may be administered without testing or additional precautions."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no cubre igual las BLEE.",
+  "No: no se requiere.",
+  "No: no se requiere.",
+  "Correcta: es seguro darlo."
+ ]
+},
+{
+ "id": "mi-c1317",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: penicilina tras exantema por cefalosporina",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Niño con antecedente de <span class='hy'>urticaria por cefalexina</span>, nunca verificada, tiene faringitis estreptocócica. ¿Puede recibir amoxicilina?",
+ "options": [
+  "Solo tras prueba cutánea con penicilina",
+  "Sí, sin pruebas ni precauciones extra",
+  "No: toda penicilina queda contraindicada",
+  "Solo mediante desensibilización previa"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con alergia no verificada y no anafiláctica a cefalosporina se sugiere dar penicilina sin pruebas ni precauciones adicionales.",
+ "pearl": "La prueba cutánea no se sugiere en este escenario.",
+ "trap": "Trasladar la etiqueta a todo betalactámico.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 14",
+   "texto": "We suggest that in patients with a history of an unverified nonanaphylactic cephalosporin allergy, a penicillin can be administered without testing"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se sugiere no hacerla.",
+  "Correcta: puede recibirla.",
+  "No: el cruce es improbable.",
+  "No: no está indicada."
+ ]
+},
+{
+ "id": "mi-c1318",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: reacción cutánea grave",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Hombre que presentó <span class='hy'>necrólisis epidérmica tóxica</span> muy probablemente por un betalactámico. Tiene una infección leve con alternativas disponibles. ¿Qué conducta se recomienda?",
+ "options": [
+  "Cefalosporina con cadena distinta sin pruebas",
+  "Reto directo con amoxicilina",
+  "Evitar todos los betalactámicos",
+  "Desensibilización con el mismo fármaco"
+ ],
+ "correct": 2,
+ "whyCorrect": "Ante una reacción cutánea grave muy probablemente por betalactámico se recomienda evitar la clase, sopesando beneficio y alternativas.",
+ "pearl": "La desensibilización no sirve en reacciones tardías graves.",
+ "trap": "Aplicar las reglas de la anafilaxia a una reacción grave tardía.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Reactividad cruzada",
+   "texto": "Avoidance of all beta-lactams is generally recommended in patients with a SCAR that is considered highly likely to be due to a beta-lactam"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esa regla no aplica a reacciones graves.",
+  "No: está contraindicado.",
+  "Correcta: hay alternativas y el riesgo es alto.",
+  "No: está contraindicada."
+ ]
+},
+{
+ "id": "mi-c1319",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: penicilina tras anafilaxia a cefalosporina",
+ "difficulty": "dificil",
+ "src": "jaci_drug22",
+ "vignette": "Endocarditis por enterococo que requiere ampicilina en alguien que hizo <span class='hy'>choque tras recibir ceftriaxona</span>. ¿Qué precede al tratamiento?",
+ "options": [
+  "Dar amoxicilina en dosis escalada en casa",
+  "Administrar penicilina directamente",
+  "Prohibir las penicilinas de por vida",
+  "Prueba cutánea y reto antes de tratar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con anafilaxia a cefalosporina se sugiere prueba cutánea con penicilina y reto antes de administrar penicilina.",
+ "pearl": "Si la reacción no fue anafiláctica, puede darse sin pruebas.",
+ "trap": "Extrapolar la regla inversa (penicilina a cefalosporina).",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 15",
+   "texto": "We suggest that in patients with a history of anaphylaxis to cephalosporins, penicillin skin testing and drug challenge should be performed prior to administration"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: expone sin vigilancia.",
+  "No: la historia es de alto riesgo.",
+  "No: puede no ser alérgico a penicilina.",
+  "Correcta: verifica antes de tratar."
+ ]
+},
+{
+ "id": "mi-c1320",
+ "tipo": "datos",
+ "topic": "Alergología · Alergia a betalactámicos: reto en dos pasos",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Para un reto farmacológico en <span class='hy'>dos pasos</span>, ¿cómo se reparte la dosis terapéutica?",
+ "options": [
+  "Una décima y, 20 a 30 minutos después, el resto",
+  "Mitad y, 6 horas después, la otra mitad",
+  "Una centésima y, al día siguiente, el resto",
+  "Dos dosis completas separadas por una hora"
+ ],
+ "correct": 0,
+ "whyCorrect": "El reto en dos pasos da la décima parte de la dosis y, si no hay síntomas en 20 a 30 minutos, el 90 % restante.",
+ "pearl": "El reto de un paso da la dosis completa y se observa.",
+ "trap": "Confundir el reto con una desensibilización de múltiples pasos.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Glosario",
+   "texto": "One-tenth of the treatment dose of the drug is administered, followed 20-30 minutes later by 90% of the treatment dose if no symptoms occur."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la definición.",
+  "No: no es el esquema.",
+  "No: no es el esquema.",
+  "No: supera la dosis terapéutica."
+ ]
+},
+{
+ "id": "mi-c1321",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: retos de varios días",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Al evaluar una sospecha de alergia a penicilina, un colega propone un <span class='hy'>reto de siete días</span> para descartar reacciones tardías. ¿Qué respondes?",
+ "options": [
+  "No se recomienda de rutina: basta un día",
+  "Es obligatorio en todos los adultos",
+  "Debe durar al menos catorce días",
+  "Solo vale si se hace con prueba de parche"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda contra el uso rutinario de retos de varios días; los de un día detectan la mayoría de las reacciones tardías.",
+ "pearl": "Los retos largos exponen a antibiótico innecesario.",
+ "trap": "Creer que más días son más seguridad.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), CBS 7",
+   "texto": "We recommend against the routine use of multiple-day challenges in the evaluation of penicillin allergy."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la recomendación.",
+  "No: se recomienda lo contrario.",
+  "No: no hay tal requisito.",
+  "No: la prueba de parche no es requisito."
+ ]
+},
+{
+ "id": "mi-c1322",
+ "tipo": "conducta",
+ "topic": "Alergología · Alergia a betalactámicos: después de retirar la etiqueta",
+ "difficulty": "residencia",
+ "src": "jaci_drug22",
+ "vignette": "Una paciente tolera el reto con amoxicilina. Para que el rótulo de alergia <span class='hy'>no reaparezca</span>, ¿qué es lo más completo?",
+ "options": [
+  "Actualizar registros y entregar constancia escrita",
+  "Borrarlo solo de la historia del hospital actual",
+  "Anotar el resultado en la nota de egreso y ya",
+  "Pedirle que lo recuerde en la próxima consulta"
+ ],
+ "correct": 0,
+ "whyCorrect": "Debe comunicarse a hospitales, consultorios y farmacias y entregar constancia escrita al paciente y familiares.",
+ "pearl": "Con frecuencia la etiqueta se mantiene o reaparece.",
+ "trap": "Dar por hecho que un solo registro basta.",
+ "cita": [
+  {
+   "donde": "Parámetro de alergia a fármacos (AAAAI/ACAAI, 2022), Seguimiento",
+   "texto": "The patient and relevant family members should be given written documentation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: cubre todos los registros.",
+  "No: otros sistemas la conservan.",
+  "No: se pierde con facilidad.",
+  "No: no es un mecanismo fiable."
+ ]
+},
+{
+ "id": "mi-c1323",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: toma de hemocultivos",
+ "difficulty": "basica",
+ "src": "natprim_mrsa26",
+ "vignette": "Paciente con fiebre y catéter de hemodiálisis en quien se sospecha bacteriemia. ¿Cómo tomas los <span class='hy'>hemocultivos iniciales</span>?",
+ "options": [
+  "Dos sets de punciones distintas",
+  "Un set único con el doble de volumen",
+  "Dos botellas del mismo punzón",
+  "Solo una muestra del catéter"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomiendan dos sets de sitios de punción separados para aumentar la sensibilidad y distinguir contaminación.",
+ "pearl": "Los de control se repiten cada 24 a 48 horas.",
+ "trap": "Confiar en una sola muestra.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Diagnóstico",
+   "texto": "two sets of blood cultures drawn from separate venipuncture sites"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo recomendado.",
+  "No: menor sensibilidad.",
+  "No: no son sitios distintos.",
+  "No: no descarta contaminación."
+ ]
+},
+{
+ "id": "mi-c1324",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: hemocultivos de control",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Se inició vancomicina por bacteriemia por S. aureus resistente a meticilina y el paciente está afebril a las 24 horas. ¿Qué haces con los <span class='hy'>hemocultivos</span>?",
+ "options": [
+  "No repetirlos porque ya está afebril",
+  "Repetirlos cada 24 a 48 horas hasta negativizar",
+  "Repetirlos solo si reaparecen fiebre o hipotensión",
+  "Repetirlos una vez a la semana"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomiendan hemocultivos de seguimiento cada 24 a 48 horas hasta documentar la depuración.",
+ "pearl": "La persistencia cambia la duración y la búsqueda de focos.",
+ "trap": "Dar por resuelta la bacteriemia por la mejoría clínica.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Diagnóstico",
+   "texto": "mended every 24–48 h until clearance of bacteraemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la clínica no basta.",
+  "Correcta: documenta la depuración.",
+  "No: se detecta tarde la persistencia.",
+  "No: el intervalo es muy largo."
+ ]
+},
+{
+ "id": "mi-c1325",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: ecocardiograma",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Hombre con bacteriemia por S. aureus a partir de un absceso de piel, <span class='hy'>sin soplo ni fenómenos embólicos</span>. ¿Qué estudio cardíaco indicas?",
+ "options": [
+  "Solo electrocardiograma seriado durante la estancia",
+  "Ninguno porque no tiene soplo",
+  "Ecocardiograma, iniciando por transtorácico",
+  "Tomografía coronaria con contraste"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda bacteriemia por S. aureus resistente a meticilina requiere ecocardiografía, usualmente transtorácica primero; alrededor del 11 % tiene endocarditis.",
+ "pearl": "La transesofágica se considera si la primera no es diagnóstica.",
+ "trap": "Omitir el eco porque el examen cardíaco es normal.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Imagen",
+   "texto": "all patients with MRSA bacteraemia should undergo echocardiography"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no evalúa las válvulas.",
+  "No: la endocarditis puede ser silente.",
+  "Correcta: es obligatorio.",
+  "No: no es el estudio indicado."
+ ]
+},
+{
+ "id": "mi-c1326",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: qué reduce la mortalidad",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Un hospital quiere disminuir las muertes por bacteriemia por S. aureus. ¿Qué medida <span class='hy'>estandarizada</span> lo ha logrado?",
+ "options": [
+  "Gammaglobulina intravenosa de rutina",
+  "Profilaxis antifúngica en todo caso",
+  "Aislamiento protector prolongado en sala estéril",
+  "Interconsulta obligatoria a infectología"
+ ],
+ "correct": 3,
+ "whyCorrect": "La interconsulta obligatoria con infectología, la ecocardiografía, los hemocultivos de control y el antibiótico adecuado reducen la mortalidad.",
+ "pearl": "Aun así, cerca de una cuarta parte muere en tres meses.",
+ "trap": "Creer que basta con elegir el antibiótico.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Manejo",
+   "texto": "such as mandatory infectious diseases consultation, routine echocardiography, follow-up blood cultures"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está indicada de rutina.",
+  "No: no tiene relación con el germen.",
+  "No: no se ha demostrado.",
+  "Correcta: es una de las medidas."
+ ]
+},
+{
+ "id": "mi-c1327",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: duración no complicada",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus <span class='hy'>no complicada</span>, con foco retirado y depuración rápida. ¿Cuál es la duración estándar del antibiótico?",
+ "options": [
+  "2 semanas",
+  "5 días",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La duración estándar es de 2 semanas en la no complicada y de 4 a 6 en la complicada.",
+ "pearl": "Menos de 2 semanas se asocia a recaída en estudios observacionales.",
+ "trap": "Tratarla como otras bacteriemias de curso corto.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Tratamiento",
+   "texto": "Standard durations of therapy are typically 4–6 weeks for compli- cated SAB and 2 weeks for uncomplicated SAB"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estándar.",
+  "No: se asocia a recaída.",
+  "No: es para la complicada.",
+  "No: excede lo necesario."
+ ]
+},
+{
+ "id": "mi-c1328",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: vigilancia de vancomicina",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Paciente con bacteriemia tratado con vancomicina. ¿Qué <span class='hy'>meta farmacocinética</span> se recomienda para ajustar la dosis?",
+ "options": [
+  "Área bajo la curva sobre la CIM",
+  "Nivel valle entre 15 y 20 mg/L",
+  "Nivel pico una hora tras la dosis",
+  "Dosis fija sin medir niveles"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda apuntar al área bajo la curva sobre la CIM, que busca eficacia con menor nefrotoxicidad que la guía por valle.",
+ "pearl": "La CIM se mide por microdilución en caldo.",
+ "trap": "Seguir ajustando solo por el valle.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Vancomicina",
+   "texto": "recommend targeting a ratio of the area under the vancomycin concentration–time curve (AUC)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la meta vigente.",
+  "No: esa vigilancia fue reemplazada.",
+  "No: no guía la terapia.",
+  "No: es un fármaco de estrecho margen."
+ ]
+},
+{
+ "id": "mi-c1329",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: linezolid y catéter",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus relacionada con <span class='hy'>catéter</span>. Se propone linezolid oral por su buena biodisponibilidad. ¿Qué respondes?",
+ "options": [
+  "Es la primera elección cuando se busca la vía oral",
+  "No usarlo: hay una alerta de mayor mortalidad",
+  "Es superior a vancomicina en bacteriemia",
+  "Basta con agregarlo por tres días"
+ ],
+ "correct": 1,
+ "whyCorrect": "En infecciones relacionadas con catéter hubo más muertes con linezolid, lo que motivó una alerta de la FDA; no es primera línea.",
+ "pearl": "Sí tiene indicación en neumonía y piel.",
+ "trap": "Elegirlo solo por la biodisponibilidad oral.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Oxazolidinonas",
+   "texto": "prompting an FDA warning against the use for linezolid for catheter-related BSIs."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su papel es controvertido.",
+  "Correcta: existe esa alerta.",
+  "No: no se demostró.",
+  "No: no hay ese esquema."
+ ]
+},
+{
+ "id": "mi-c1330",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: terapia combinada",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Un colega propone sumar un <span class='hy'>segundo antibiótico</span> de rutina a la vancomicina en bacteriemia por S. aureus resistente a meticilina. ¿Qué muestra la evidencia?",
+ "options": [
+  "Acorta el tratamiento a una semana",
+  "Reduce a la mitad la mortalidad a 90 días",
+  "Sin mejoría clara en desenlaces clínicos",
+  "Evita toda toxicidad renal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Algunos ensayos reducen la bacteriemia persistente, pero no hay evidencia clara de mejores desenlaces clínicos; puede aumentar toxicidad.",
+ "pearl": "La combinación puede usarse como rescate o en casos seleccionados.",
+ "trap": "Confundir un desenlace microbiológico con uno clínico.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Combinación",
+   "texto": "there is no clear evidence that combination therapy improves clinically meaningful outcomes in MRSA bacteraemia."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se ha demostrado.",
+  "No: no hay tal reducción.",
+  "Correcta: no está demostrado.",
+  "No: puede aumentar el daño."
+ ]
+},
+{
+ "id": "mi-c1331",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: gentamicina adyuvante",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Se plantea agregar <span class='hy'>gentamicina a dosis baja</span> a la terapia de una bacteriemia por S. aureus. ¿Cuál es el riesgo descrito?",
+ "options": [
+  "Prolongación grave del PT",
+  "Síndrome serotoninérgico",
+  "Neumonía eosinofílica",
+  "Lesión renal aguda"
+ ],
+ "correct": 3,
+ "whyCorrect": "La combinación con gentamicina en dosis baja se ha relacionado con lesión renal aguda.",
+ "pearl": "Rifampicina se asocia a hepatotoxicidad.",
+ "trap": "Creer que la dosis baja es inocua.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Combinación",
+   "texto": "includ- ing acute kidney injury with adjunctive low-dose gentamicin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el efecto descrito.",
+  "No: corresponde a linezolid.",
+  "No: se asocia a daptomicina.",
+  "Correcta: es la toxicidad descrita."
+ ]
+},
+{
+ "id": "mi-c1332",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: resistencia a daptomicina",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "¿Qué escenario aumenta el riesgo de <span class='hy'>resistencia emergente a daptomicina</span> durante el tratamiento?",
+ "options": [
+  "Depuración en el primer hemocultivo",
+  "Bacteriemia persistente con foco sin controlar",
+  "Infección de piel drenada por completo",
+  "Dosis altas ajustadas al peso desde el primer día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se asocian bacteriemia persistente, aislamiento VISA, control inadecuado del foco y dosis insuficiente.",
+ "pearl": "El control del foco es parte del tratamiento.",
+ "trap": "Atribuir el fracaso solo al fármaco.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Daptomicina",
+   "texto": "Risk factors for treatment-emergent resistance include persistent MRSA bacteraemia"
+  },
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Daptomicina",
+   "texto": "inadequate source control"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un escenario favorable.",
+  "Correcta: reúne dos factores.",
+  "No: es de bajo riesgo.",
+  "No: el riesgo es con dosis insuficiente."
+ ]
+},
+{
+ "id": "mi-c1333",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: paso a vía oral",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus <span class='hy'>resistente a meticilina</span> ya estable. Se quiere pasar a vía oral citando ensayos de terapia oral. ¿Cuál es la objeción?",
+ "options": [
+  "La vía oral solo sirve en endocarditis",
+  "Los ensayos demostraron mayor mortalidad",
+  "Esos ensayos casi no incluyeron SARM",
+  "No existe antibiótico oral activo"
+ ],
+ "correct": 2,
+ "whyCorrect": "La evidencia de paso a vía oral proviene casi por completo de S. aureus sensible a meticilina.",
+ "pearl": "No deben extraerse conclusiones para SARM todavía.",
+ "trap": "Extrapolar resultados de sensibles a resistentes.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Vía oral",
+   "texto": "the evidence supporting these practices is almost entirely limited to MSSA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: también sirve en otras.",
+  "No: no se mostró eso.",
+  "Correcta: es la limitación.",
+  "No: sí existen opciones."
+ ]
+},
+{
+ "id": "mi-c1334",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: absceso cutáneo",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Joven con <span class='hy'>absceso</span> no complicado en una zona con alta prevalencia de SARM adquirido en la comunidad. ¿Qué manejo da mejores tasas de curación?",
+ "options": [
+  "Vancomicina intravenosa en manejo ambulatorio",
+  "Solo drenaje sin antibiótico",
+  "Cefalexina sin drenaje",
+  "Drenaje más trimetoprim-sulfametoxazol"
+ ],
+ "correct": 3,
+ "whyCorrect": "En alta prevalencia, sumar trimetoprim-sulfametoxazol al drenaje logra más curación y menos recurrencias que el drenaje solo.",
+ "pearl": "También se reducen infecciones en convivientes.",
+ "trap": "Dar un betalactámico que no cubre SARM.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Piel",
+   "texto": "trimethoprim–sulfamethoxazole experienced higher cure rates and lower rates of subsequent surgical drainage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es excesiva.",
+  "No: cura menos.",
+  "No: no cubre SARM.",
+  "Correcta: es lo demostrado."
+ ]
 }
 ],
   "fichas": [
