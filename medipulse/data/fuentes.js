@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"aap_clubfoot22", t:"Diagnosis and Treatment of Idiopathic Congenital Clubfoot (Cady R et al., AAP clinical report; solo resumen consultado)", r:"Pediatrics 2022;149:e2021055555 · doi:10.1542/peds.2021-055555", y:2022, k:"guideline"},
+  {id:"sanjo23", t:"Guideline for management of septic arthritis in native joints (SANJO) (Ravn C et al.)", r:"Journal of Bone and Joint Infection 2023;8:29-37 · doi:10.5194/jbji-8-29-2023", y:2023, k:"guideline"},
   {id:"jacepo_hcn26", t:"Intravenous Hydroxocobalamin for Cyanide Poisoning From Smoke Inhalation: A Comprehensive Scoping Review (Dunne R et al.; financiada por el fabricante)", r:"JACEP Open 2026;7:100340 · doi:10.1016/j.acepjo.2026.100340", y:2026, k:"review"},
   {id:"scirep_bruc24", t:"A systematic review and meta-analysis of comparative clinical studies on antibiotic treatment of brucellosis (Maduranga S et al.)", r:"Scientific Reports 2024;14:19037 · doi:10.1038/s41598-024-69669-w", y:2024, k:"review"},
   {id:"annmed_bruc23", t:"Brucellosis: epidemiology, pathogenesis, diagnosis and treatment: a comprehensive review (Qureshi KA et al.)", r:"Annals of Medicine 2023;55:2295398 · doi:10.1080/07853890.2023.2295398", y:2023, k:"article"},

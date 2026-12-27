@@ -2904,6 +2904,309 @@ MP_CONTENIDO.agregar({
   "Correcta: es la presentación típica.",
   "No: duele en la parte posterior del talón."
  ]
+},
+{
+ "id": "ort-c88",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Artritis séptica: aspirar antes del antibiótico",
+ "difficulty": "residencia",
+ "src": "sanjo23",
+ "vignette": "Hombre de 60 años con rodilla caliente, roja y con derrame desde ayer. Tiene 37,9 °C y está <span class='hy'>hemodinámicamente estable</span>. ¿Cuál es el paso siguiente?",
+ "options": [
+  "Iniciar antiinflamatorio y reevaluar según la proteína C reactiva",
+  "Iniciar antibiótico empírico y aspirar si no mejora en 48 horas",
+  "Pedir resonancia magnética antes de cualquier otra intervención",
+  "Aspirar la articulación y tomar hemocultivos antes del antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "En el paciente sin sepsis, el antibiótico se inicia después de aspirar líquido sinovial y tomar hemocultivos, para no falsear los cultivos.",
+ "pearl": "Primero la muestra, luego el antibiótico (salvo sepsis).",
+ "trap": "Dar antibiótico antes de puncionar y perder el germen.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: secuencia",
+   "texto": "We suggest the antibiotic treatment for suspected SANJO should be started after aspiration of synovial fluid for laboratory analysis and obtaining blood cultures"
+  },
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: prontitud",
+   "texto": "We recommend aspiration of synovial fluid should be performed as quickly as possible when SANJO is suspected"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ningún examen de sangre confirma ni descarta.",
+  "No: el antibiótico previo puede negativizar el cultivo.",
+  "No: demora el diagnóstico, que se basa en la punción.",
+  "Correcta: preserva el rendimiento de los cultivos."
+ ]
+},
+{
+ "id": "ort-c89",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Artritis séptica: sepsis asociada",
+ "difficulty": "basica",
+ "src": "sanjo23",
+ "vignette": "Mujer con artritis de cadera, <span class='hy'>hipotensión, taquicardia y confusión</span>. La punción requiere guía y aún no está disponible. ¿Qué haces primero?",
+ "options": [
+  "Esperar la punción guiada para no alterar el cultivo",
+  "Iniciar antibiótico empírico sin demora y reanimar",
+  "Programar artroscopia electiva al día siguiente",
+  "Indicar antiinflamatorio hasta tener el cultivo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con sepsis o choque séptico el antibiótico empírico se inicia cuanto antes, según el protocolo de sepsis.",
+ "pearl": "Sepsis manda: no se retrasa el antibiótico por el cultivo.",
+ "trap": "Aplicar la regla de aspirar primero también al paciente séptico.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: sepsis",
+   "texto": "In cases with sepsis or septic shock, empirical antibiotic treatment must be started as soon as possible according to institutional sepsis guidelines"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la demora aumenta el riesgo vital.",
+  "Correcta: la sepsis obliga a tratar de inmediato.",
+  "No: el tratamiento no puede esperar al día siguiente.",
+  "No: no trata la infección ni la sepsis."
+ ]
+},
+{
+ "id": "ort-c90",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Artritis séptica: cristales no la descartan",
+ "difficulty": "dificil",
+ "src": "sanjo23",
+ "vignette": "Hombre con gota conocida y monoartritis de tobillo. El líquido muestra <span class='hy'>cristales de urato</span> y 70.000 leucocitos por µL. ¿Qué haces?",
+ "options": [
+  "Infiltrar corticoide intraarticular y dar de alta",
+  "Confirmar crisis de gota y tratar solo con colchicina",
+  "Cultivar y manejar como posible artritis séptica",
+  "Descartar infección porque los cristales la excluyen"
+ ],
+ "correct": 2,
+ "whyCorrect": "La presencia de cristales no descarta la infección, y un recuento mayor de 50.000 la sugiere.",
+ "pearl": "Gota y sepsis articular pueden coexistir.",
+ "trap": "Cerrar el diagnóstico al ver cristales.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: cristales",
+   "texto": "Gout and pseudogout may also increase levels of white blood cell count in the joint. Nevertheless, the presence of crystals does not rule out SANJO"
+  },
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: recuento",
+   "texto": "A synovial white blood cell count of > 50 000 cells µL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el corticoide puede agravar una infección.",
+  "No: deja sin tratar una posible infección.",
+  "Correcta: hay que descartar infección con cultivo.",
+  "No: los cristales no excluyen la infección."
+ ]
+},
+{
+ "id": "ort-c91",
+ "tipo": "datos",
+ "topic": "Ortopedia · Artritis séptica: recuento sugestivo",
+ "difficulty": "residencia",
+ "src": "sanjo23",
+ "vignette": "Al analizar el líquido sinovial de una monoartritis aguda, ¿a partir de qué <span class='hy'>recuento de leucocitos</span> se considera sugestivo de artritis séptica?",
+ "options": [
+  "Más de 2.000 por µL",
+  "Más de 10.000 por µL",
+  "Más de 50.000 por µL",
+  "Más de 200.000 por µL"
+ ],
+ "correct": 2,
+ "whyCorrect": "Más de 50.000 por µL la sugiere, aunque no basta por sí solo; menos de 25.000 reduce la probabilidad sin excluirla.",
+ "pearl": "Más de 50.000 sugiere; menos de 25.000 no excluye.",
+ "trap": "Tomar el punto de corte como diagnóstico definitivo.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: alto",
+   "texto": "A synovial white blood cell count of > 50 000 cells µL"
+  },
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: bajo",
+   "texto": "decreases post-test probability, but it cannot exclude SANJO"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el umbral de líquido inflamatorio inicial.",
+  "No: es inespecífico entre causas inflamatorias.",
+  "Correcta: es el umbral sugestivo descrito.",
+  "No: exigirlo dejaría pasar muchos casos."
+ ]
+},
+{
+ "id": "ort-c92",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Artritis séptica: antibiótico empírico",
+ "difficulty": "residencia",
+ "src": "sanjo23",
+ "vignette": "Adulto sano con artritis séptica de rodilla. El <span class='hy'>Gram no muestra gérmenes</span> y no tiene factores de riesgo para resistentes. ¿Qué esquema empírico eliges?",
+ "options": [
+  "Ciprofloxacino más clindamicina",
+  "Vancomicina más meropenem",
+  "Ceftriaxona más metronidazol",
+  "Cefazolina más ceftriaxona"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin riesgo de resistentes y con Gram negativo, se sugiere una penicilina o cefalosporina antiestafilocócica más ceftriaxona, o amoxicilina-clavulánico sola.",
+ "pearl": "Cubrir estafilococo y estreptococo, ajustar con el cultivo.",
+ "trap": "Usar cobertura de resistentes sin factores de riesgo.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: empírico",
+   "texto": "In the absence of risk factors for resistant microorganisms and with negative Gram stain, the authors recommend a combination of semisynthetic penicillin (e.g. cloxacillin, cefazoline) plus ceftriaxone or monotherapy with amoxicillin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el esquema sugerido.",
+  "No: cobertura de resistentes sin indicación.",
+  "No: añade anaerobios sin razón.",
+  "Correcta: es la combinación sugerida."
+ ]
+},
+{
+ "id": "ort-c93",
+ "tipo": "datos",
+ "topic": "Ortopedia · Artritis séptica: germen en menores de cinco años",
+ "difficulty": "residencia",
+ "src": "sanjo23",
+ "vignette": "Niño de 2 años con artritis séptica de tobillo. Además de Staphylococcus aureus, ¿qué germen debe cubrir el esquema empírico por su <span class='hy'>edad</span>?",
+ "options": [
+  "Pseudomonas aeruginosa",
+  "Kingella kingae",
+  "Mycoplasma pneumoniae",
+  "Enterococcus faecalis"
+ ],
+ "correct": 1,
+ "whyCorrect": "En menores de cinco años se debe cubrir Kingella kingae.",
+ "pearl": "Menor de 5 años: pensar en Kingella.",
+ "trap": "Cubrir solo estafilococo sin mirar la edad.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: edad",
+   "texto": "Kingella kingae should be covered"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la cobertura indicada por la edad.",
+  "Correcta: es el germen propio de esta edad.",
+  "No: no es causa habitual de artritis séptica.",
+  "No: no es la cobertura indicada por la edad."
+ ]
+},
+{
+ "id": "ort-c94",
+ "tipo": "datos",
+ "topic": "Ortopedia · Artritis séptica: duración en el niño",
+ "difficulty": "dificil",
+ "src": "sanjo23",
+ "vignette": "Escolar inmunocompetente con artritis séptica diagnosticada temprano y buena respuesta al antibiótico. ¿Cuál es la <span class='hy'>duración total</span> sugerida?",
+ "options": [
+  "1 semana",
+  "2 a 3 semanas",
+  "6 a 8 semanas",
+  "12 a 16 semanas"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la forma no complicada se dan mínimo 2 a 4 días intravenosos y 2 a 3 semanas en total.",
+ "pearl": "No complicada en niños: ciclo corto, 2 a 3 semanas.",
+ "trap": "Prolongar el tratamiento como en la osteomielitis complicada.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: total",
+   "texto": "The duration of therapy for non-complicated p-SANJO is 2–3 weeks."
+  },
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: intravenoso",
+   "texto": "The minimum duration of intravenous antibiotic therapy for non-complicated p-SANJO is 2–4 d."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: queda por debajo de la duración sugerida.",
+  "Correcta: es la duración sugerida.",
+  "No: es más larga de lo necesario.",
+  "No: es mucho más larga de lo necesario."
+ ]
+},
+{
+ "id": "ort-c95",
+ "tipo": "conducta",
+ "topic": "Ortopedia · Artritis séptica: origen tuberculoso temprano",
+ "difficulty": "dificil",
+ "src": "sanjo23",
+ "vignette": "Migrante de zona endémica con monoartritis de rodilla de tres meses. Se confirma <span class='hy'>artritis tuberculosa temprana</span>, sin abscesos grandes. ¿Qué indicas?",
+ "options": [
+  "Lavado artroscópico y cefazolina",
+  "Sinovectomía urgente antes de los fármacos",
+  "Artroplastia total de rodilla inmediata",
+  "Tratamiento antituberculoso sin cirugía"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los casos tempranos se tratan solo con fármacos; la cirugía se evita en la fase activa salvo abscesos grandes, hueso desvitalizado o mala respuesta.",
+ "pearl": "TB articular temprana: manejo médico.",
+ "trap": "Tratarla como una artritis piógena con lavado urgente.",
+ "cita": [
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: temprana",
+   "texto": "Early cases of TB arthritis should be treated with medical therapy alone"
+  },
+  {
+   "donde": "Ravn C, et al. (SANJO), J Bone Jt Infect 2023: cirugía",
+   "texto": "Surgical intervention should be avoided in the active phase of TB arthritis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no trata la micobacteria.",
+  "No: la cirugía se evita en la fase activa.",
+  "No: no procede en una infección activa temprana.",
+  "Correcta: los casos tempranos se manejan con fármacos."
+ ]
+},
+{
+ "id": "ort-c96",
+ "tipo": "conducta",
+ "topic": "Ortopedia infantil · Pie equinovaro: recidiva",
+ "difficulty": "residencia",
+ "src": "aap_clubfoot22",
+ "vignette": "Niño de 2 años tratado con Ponseti con buena corrección inicial, que ahora presenta <span class='hy'>recidiva de la deformidad</span>. ¿Qué debes averiguar primero?",
+ "options": [
+  "Si usó calzado deportivo de suela rígida",
+  "Si caminó después de los doce meses de edad",
+  "Cómo se ha usado la férula y si se suspendió antes",
+  "Si tiene antecedente familiar de pie plano"
+ ],
+ "correct": 2,
+ "whyCorrect": "La recurrencia es muy alta cuando la fase de férula no se cumple bien o se suspende antes de tiempo; la educación de los padres es clave.",
+ "pearl": "Recidiva tras Ponseti: revisar adherencia a la férula.",
+ "trap": "Atribuir la recidiva a un fracaso del método sin preguntar por la férula.",
+ "cita": [
+  {
+   "donde": "Cady R, et al. (AAP), Pediatrics 2022, resumen: férula",
+   "texto": "There is a very high rate of recurrent deformity when bracing is not done properly or is stopped prematurely."
+  },
+  {
+   "donde": "Cady R, et al. (AAP), Pediatrics 2022, resumen: padres",
+   "texto": "An important factor in the ultimate success of the Ponseti method is parental understanding of the bracing phase."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no explica la recurrencia.",
+  "No: no es la causa descrita de recidiva.",
+  "Correcta: es la causa principal de recidiva.",
+  "No: no tiene relación con la recidiva."
+ ]
 }
 ],
   "fichas": [
