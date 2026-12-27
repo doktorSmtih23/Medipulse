@@ -6790,6 +6790,382 @@ MP_CONTENIDO.agregar({
   "No: el dolor está en el sitio operado.",
   "No: la ansiedad es un factor de riesgo, no el diagnóstico."
  ]
+},
+{
+ "id": "cir-c220",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: signo tomográfico que obliga a operar",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 34 años tras un choque vehicular, estable y con dolor abdominal. La tomografía con contraste muestra <span class='hy'>discontinuidad focal de la pared del colon</span>. ¿Qué haces?",
+ "options": [
+  "Observación con examen seriado",
+  "Repetir la tomografía en 24 horas",
+  "Lavado peritoneal diagnóstico",
+  "Laparotomía de urgencia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La discontinuidad de la pared es un signo muy específico de lesión intestinal y exige cirugía.",
+ "pearl": "También son muy específicos el aire extraluminal sin otra causa y la extravasación mesentérica activa.",
+ "trap": "Seguir observando porque el paciente está estable.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Diagnóstico",
+   "texto": "We recommend performing emergent laparotomy when CT demonstrates highly specific signs of"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el hallazgo ya indica cirugía.",
+  "No: retrasa el control de la contaminación.",
+  "No: no agrega información útil.",
+  "Correcta: el signo es suficiente para operar."
+ ]
+},
+{
+ "id": "cir-c221",
+ "tipo": "datos",
+ "topic": "Trauma · Colon y recto: hallazgos específicos",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "Residente que revisa la tomografía de un trauma cerrado de abdomen. ¿Cuál de estos hallazgos es <span class='hy'>casi 100% específico</span> de lesión intestinal o mesentérica quirúrgica?",
+ "options": [
+  "Extravasación mesentérica activa",
+  "Engrosamiento de la pared de un asa",
+  "Líquido libre en la pelvis",
+  "Estriación de la grasa mesentérica"
+ ],
+ "correct": 0,
+ "whyCorrect": "La discontinuidad de la pared, el aire extraluminal y la extravasación mesentérica activa son casi 100% específicos, aunque poco sensibles.",
+ "pearl": "Ningún hallazgo aislado distingue con seguridad todas las lesiones quirúrgicas; la combinación de varios sube la certeza.",
+ "trap": "Operar o descartar lesión por el líquido libre aislado.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Diagnóstico",
+   "texto": "Three findings—focal bowel wall discontinuity, ex-"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: es uno de los tres signos muy específicos.",
+  "No: es un hallazgo inespecífico.",
+  "No: es sensible pero poco específico.",
+  "No: es inespecífico."
+ ]
+},
+{
+ "id": "cir-c222",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: tomografía sin indicación clara",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 41 años con trauma cerrado de alta energía. La primera tomografía <span class='hy'>no define indicación quirúrgica</span>, pero al otro día sigue con dolor y taquicardia leve. ¿Qué haces?",
+ "options": [
+  "Alta con analgésicos y control en una semana",
+  "Examen seriado y repetir la imagen",
+  "Laparotomía sin más estudios",
+  "Iniciar vía oral y observar"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con un mecanismo de alto riesgo y sin mejoría clara se recomienda examen seriado y repetir la imagen en 24 a 48 horas. La sensibilidad sube mucho.",
+ "pearl": "Cualquier deterioro clínico obliga a operar, sin importar la imagen.",
+ "trap": "Creer que una tomografía negativa descarta la lesión.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Imagen de control",
+   "texto": "We recommend repeat imaging in patients with a high-risk mechanism lacking a definitive operative"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el cuadro no se ha resuelto.",
+  "Correcta: aumenta la sensibilidad del diagnóstico.",
+  "No: aún no hay indicación definitiva.",
+  "No: ignora los signos de alarma."
+ ]
+},
+{
+ "id": "cir-c223",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: reconstrucción tras control de daños",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 30 años en la segunda cirugía tras control de daños por lesión destructiva del colon. Está caliente, <span class='hy'>sin vasopresores</span> y la fascia cierra sin tensión. ¿Qué haces con el colon?",
+ "options": [
+  "Dejar el asa en discontinuidad",
+  "Anastomosis primaria diferida",
+  "Colostomía definitiva de entrada",
+  "Abdomen abierto sin reconstruir"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con la fisiología restaurada y la fascia que cierra, se prefiere restablecer la continuidad antes que dejar el intestino en discontinuidad.",
+ "pearl": "La tasa de fuga sube cuando la fascia no se puede cerrar en la primera reintervención.",
+ "trap": "Derivar por reflejo a todo paciente que pasó por control de daños.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Control de daños",
+   "texto": "intestinal continuity (by primary repair at the index operation or delayed primary anastomosis at the first reoperation)"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: prolonga la discontinuidad sin necesidad.",
+  "Correcta: la fisiología y el cierre lo permiten.",
+  "No: no hay razón para derivar de forma permanente.",
+  "No: la fascia ya puede cerrarse."
+ ]
+},
+{
+ "id": "cir-c224",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: control de daños con vasopresores",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 52 años reintervenido tras control de daños por herida del colon izquierdo. <span class='hy'>Sigue dependiente de vasopresores</span> y el abdomen no cierra. ¿Qué es lo más prudente?",
+ "options": [
+  "Anastomosis primaria sin protección",
+  "Derivación fecal con colostomía",
+  "Anastomosis grapada más drenaje",
+  "Resección del colon sin más manejo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La dependencia persistente de vasopresores y la imposibilidad de cerrar la fascia favorecen la derivación.",
+ "pearl": "Con soporte vasopresor persistente la fuga puede acercarse al 50%.",
+ "trap": "Anastomosar porque la técnica es posible.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Derivación selectiva",
+   "texto": "persistent vasopressor support is required after damage-control laparotomy, when fascial closure cannot be achieved"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de fuga es muy alto.",
+  "Correcta: evita una fuga en un paciente inestable.",
+  "No: el tipo de sutura no reduce ese riesgo.",
+  "No: deja el problema sin resolver."
+ ]
+},
+{
+ "id": "cir-c225",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: ostomía de protección",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 27 años estable, con resección y anastomosis de colon sigmoide por arma de fuego. Sin choque, transfusiones ni contaminación importante. ¿Agregas una <span class='hy'>ileostomía de protección</span>?",
+ "options": [
+  "Sí, por tratarse de una herida por arma de fuego",
+  "Sí, porque toda anastomosis traumática la exige",
+  "No, no se recomienda de rutina",
+  "No, pero se deja la piel y la fascia abiertas"
+ ],
+ "correct": 2,
+ "whyCorrect": "No se recomienda la ostomía de protección de rutina después de reparar o anastomosar. Se reserva para alteración fisiológica importante o condiciones de alto riesgo.",
+ "pearl": "La presencia de una anastomosis por sí sola no justifica derivar.",
+ "trap": "Decidir por el mecanismo y no por la fisiología.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Ostomía de protección",
+   "texto": "We suggest against the routine use of protective ileostomy or loop colostomy after primary repair"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el mecanismo aislado no lo justifica.",
+  "No: no es una regla.",
+  "Correcta: no hay factores que la indiquen.",
+  "No: dejar el abdomen abierto no es la alternativa."
+ ]
+},
+{
+ "id": "cir-c226",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Colon y recto: marca del cinturón de seguridad",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Mujer de 36 años, pasajera en un choque frontal, estable. Tiene una <span class='hy'>equimosis del cinturón por encima de las espinas ilíacas</span> y la tomografía inicial no muestra lesión de víscera. ¿Cómo la manejas?",
+ "options": [
+  "Alta con analgésicos tras 6 horas",
+  "Laparotomía exploratoria inmediata",
+  "Vigilancia estrecha por riesgo intestinal",
+  "Control ambulatorio en una semana"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las contusiones del cinturón por encima de las espinas ilíacas anterosuperiores y las hernias lumbares traumáticas obligan a sospechar más y vigilar de cerca.",
+ "pearl": "Una tomografía negativa no descarta la lesión intestinal.",
+ "trap": "Tranquilizarse por la primera imagen.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Pared abdominal",
+   "texto": "abdominal wall injuries: seatbelt contusions above the anterior superior iliac spine and traumatic lumbar hernias"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: el riesgo de lesión oculta persiste.",
+  "No: aún no hay indicación de cirugía.",
+  "Correcta: es un marcador de lesión oculta.",
+  "No: el control llegaría tarde."
+ ]
+},
+{
+ "id": "cir-c227",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: adyuvantes históricos del recto",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 33 años con herida penetrante civil del recto extraperitoneal. Harás una colostomía proximal. ¿Qué haces con el <span class='hy'>drenaje presacro y el lavado distal</span>?",
+ "options": [
+  "Ambos de forma rutinaria",
+  "Solo el lavado distal de rutina",
+  "Solo el drenaje presacro de rutina",
+  "Ninguno de los dos de rutina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ninguno se recomienda de rutina. No redujeron las infecciones y el lavado se asoció con más complicaciones abdominales.",
+ "pearl": "El drenaje presacro selectivo se puede considerar si la herida no se puede ver o la contaminación es muy grande.",
+ "trap": "Repetir la regla antigua de derivar, lavar, drenar y reparar.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Recto extraperitoneal",
+   "texto": "We recommend against routine presacral drainage in extraperitoneal rectal injury"
+  },
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Recto extraperitoneal",
+   "texto": "We recommend against the routine use of distal rectal washout"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: ninguno ha mostrado beneficio.",
+  "No: el lavado se asoció con más complicaciones.",
+  "No: el drenaje rutinario no está indicado.",
+  "Correcta: se abandonan como rutina."
+ ]
+},
+{
+ "id": "cir-c228",
+ "tipo": "datos",
+ "topic": "Trauma · Colon y recto: tipo de anastomosis",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Vas a reconstruir el colon de un paciente traumatizado. Compañeros discuten si es mejor la <span class='hy'>sutura manual o la grapadora</span>. ¿Qué dice la evidencia?",
+ "options": [
+  "La grapadora tiene menos fugas",
+  "La manual tiene menos abscesos intraabdominales",
+  "La grapadora reduce la mortalidad",
+  "No hay superioridad clara de ninguna"
+ ],
+ "correct": 3,
+ "whyCorrect": "Ninguna técnica ha demostrado superioridad en fuga ni infección. Se elige según el intestino, la contaminación, la fisiología y la experiencia.",
+ "pearl": "La grapadora puede acortar el tiempo de construcción.",
+ "trap": "Creer que la técnica de sutura compensa una mala perfusión.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Técnica",
+   "texto": "anastomosis may be used. Stapled anastomosis may shorten anastomotic construction time, but no clear superiority"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: no se ha demostrado.",
+  "No: no se ha demostrado.",
+  "No: no cambia la mortalidad.",
+  "Correcta: son equivalentes en los desenlaces."
+ ]
+},
+{
+ "id": "cir-c229",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: nutrición temprana",
+ "difficulty": "residencia",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 45 años, estable, operado hace un día con reparación primaria de colon. No tiene choque, isquemia ni sepsis abdominal. ¿Cuándo <span class='hy'>inicias la nutrición enteral</span>?",
+ "options": [
+  "Entre las 24 y 48 horas",
+  "A los 5 días con gases",
+  "Al cerrar la herida de piel",
+  "Tras una semana de parenteral"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda nutrición enteral temprana, a las 24 a 48 horas, en el paciente estable sin isquemia, discontinuidad, choque ni sepsis sin resolver.",
+ "pearl": "El abdomen abierto por sí solo no la contraindica.",
+ "trap": "Esperar el ruido intestinal para alimentar.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Nutrición",
+   "texto": "We recommend initiating early enteral nutrition within 24-48 h after operative repair of colon or rectal trauma"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: reduce las complicaciones sépticas.",
+  "No: retrasa sin beneficio.",
+  "No: la piel no define la nutrición.",
+  "No: la enteral es preferible a la parenteral."
+ ]
+},
+{
+ "id": "cir-c230",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: cierre de la colostomía",
+ "difficulty": "dificil",
+ "src": "wses_colon26",
+ "vignette": "Hombre de 38 años con colostomía tras trauma. Tuvo <span class='hy'>abdomen abierto, tres reintervenciones</span> y sigue desnutrido. ¿Cuándo planeas cerrarla?",
+ "options": [
+  "Antes del alta, en la misma hospitalización",
+  "A las dos semanas, en una fecha fija",
+  "De forma diferida, cuando se recupere",
+  "No se cierra: queda como definitiva"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con abdomen abierto, múltiples reintervenciones y mala recuperación nutricional se sugiere el cierre diferido.",
+ "pearl": "El cierre temprano se considera solo en pacientes bien seleccionados y recuperados.",
+ "trap": "Cerrar por calendario y no por el estado del paciente.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Cierre de la ostomía",
+   "texto": "We suggest delayed reversal in patients with persistent infection, open-abdomen management, multiple"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "No: aún no está recuperado.",
+  "No: el calendario fijo no aplica.",
+  "Correcta: depende de la recuperación.",
+  "No: se puede cerrar más adelante."
+ ]
+},
+{
+ "id": "cir-c231",
+ "tipo": "conducta",
+ "topic": "Trauma · Colon y recto: viabilidad del intestino",
+ "difficulty": "avanzada",
+ "src": "wses_colon26",
+ "vignette": "En una laparotomía por trauma hay un desgarro del mesenterio y un asa de <span class='hy'>viabilidad dudosa</span>. ¿Qué ayuda objetiva puedes usar además del juicio clínico?",
+ "options": [
+  "Angiografía con verde de indocianina",
+  "Oximetría tisular portátil",
+  "Lactato del líquido peritoneal",
+  "Temperatura de la serosa con termografía"
+ ],
+ "correct": 0,
+ "whyCorrect": "La angiografía por fluorescencia con verde de indocianina es un complemento útil para valorar la perfusión.",
+ "pearl": "La oximetría tisular todavía no se recomienda de rutina en este contexto. Si no hay fluorescencia, la valoración clínica sigue siendo la referencia.",
+ "trap": "Demorar la resección de un asa claramente inviable por buscar la prueba.",
+ "cita": [
+  {
+   "donde": "JAMA Surgery 2026, recomendaciones WSES sobre trauma de colon y recto, Perfusión",
+   "texto": "We suggest considering objective perfusion assessment using indocyanine green fluorescence angiography"
+  }
+ ],
+ "verificado": "2026-12-26",
+ "porOpcion": [
+  "Correcta: mide la perfusión de forma objetiva.",
+  "No: no tiene evidencia suficiente.",
+  "No: no evalúa el segmento dudoso.",
+  "No: no es una prueba validada."
+ ]
 }
 ],
   "fichas": [
