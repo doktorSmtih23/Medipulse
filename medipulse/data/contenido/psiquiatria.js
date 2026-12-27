@@ -3314,6 +3314,223 @@ MP_CONTENIDO.agregar({
   "No: la privación de sueño precipita episodios.",
   "No: necesita apoyo, no aislamiento."
  ]
+},
+{
+ "id": "psq-c105",
+ "tipo": "conducta",
+ "topic": "Psicosis · Primer episodio en mujeres: antipsicótico preferido",
+ "difficulty": "residencia",
+ "src": "schbul_fep26",
+ "vignette": "Mujer de 22 años con un primer episodio psicótico, sin comorbilidades, teme subir de peso y perder la menstruación. ¿Cuál antipsicótico se <span class='hy'>prefiere ofrecer de entrada</span>?",
+ "options": [
+  "Olanzapina",
+  "Aripiprazol",
+  "Risperidona",
+  "Paliperidona"
+ ],
+ "correct": 1,
+ "whyCorrect": "El aripiprazol es la primera elección por su perfil favorable de prolactina y cardiometabólico.",
+ "pearl": "Mujer con primer episodio: aripiprazol.",
+ "trap": "Empezar olanzapina por costumbre.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, primera elección",
+   "texto": "we recommend aripiprazole as the preferred medicine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: alto riesgo cardiometabólico.",
+  "Correcta: menor riesgo de prolactina y metabólico.",
+  "No: eleva la prolactina.",
+  "No: eleva la prolactina."
+ ]
+},
+{
+ "id": "psq-c106",
+ "tipo": "datos",
+ "topic": "Psicosis · Primer episodio en mujeres: dosis de inicio en la adulta",
+ "difficulty": "avanzada",
+ "src": "schbul_fep26",
+ "vignette": "Se va a iniciar aripiprazol en una mujer de 28 años con un primer episodio. El panel consideró alta la dosis de arranque del fabricante. <span class='hy'>¿Con cuánto se recomienda empezar?</span>",
+ "options": [
+  "2 mg al día",
+  "5 mg al día",
+  "10 mg al día",
+  "30 mg al día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomienda iniciar con 5 mg en mujeres adultas, porque los 10 mg del fabricante se consideraron demasiado altos.",
+ "pearl": "Aripiprazol en mujeres: iniciar con 5 mg.",
+ "trap": "Copiar la dosis de la etiqueta.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, dosis de inicio",
+   "texto": "A starting dose of 5 mg for adult females is therefore recommended."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es menor que la sugerida para la adulta.",
+  "Correcta: es la dosis recomendada.",
+  "No: es la del fabricante, que se consideró alta.",
+  "No: es una dosis máxima, no de inicio."
+ ]
+},
+{
+ "id": "psq-c107",
+ "tipo": "conducta",
+ "topic": "Psicosis · Primer episodio en mujeres: fármacos que no van de primera línea",
+ "difficulty": "residencia",
+ "src": "schbul_fep26",
+ "vignette": "Adolescente de 16 años con primer episodio psicótico. La familia pide el medicamento que le dio buen resultado a un primo. ¿Cuál de estos <span class='hy'>no se recomienda como primera línea</span> en ella?",
+ "options": [
+  "Lurasidona",
+  "Aripiprazol",
+  "Brexpiprazol",
+  "Olanzapina"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los de mayor riesgo, como olanzapina, quetiapina, risperidona, paliperidona, amisulprida y los de primera generación, no van de primera línea en mujeres.",
+ "pearl": "Olanzapina no es primera línea en mujeres con primer episodio.",
+ "trap": "Elegir por la experiencia de otro paciente.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, no primera línea",
+   "texto": "olanzapine, quetiapine, risperidone, paliperidone, and amisulpride—are not recommended first-line."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es opción en adolescentes.",
+  "No: es la primera elección.",
+  "No: es una alternativa en adolescentes.",
+  "Correcta: su riesgo metabólico la excluye del inicio."
+ ]
+},
+{
+ "id": "psq-c108",
+ "tipo": "datos",
+ "topic": "Psicosis · Primer episodio en mujeres: anticoncepción con cariprazina",
+ "difficulty": "avanzada",
+ "src": "schbul_fep26",
+ "vignette": "Mujer en edad fértil que recibe cariprazina decide suspenderla. ¿Por cuánto tiempo <span class='hy'>después de la última dosis</span> debe mantener anticoncepción altamente efectiva?",
+ "options": [
+  "Al menos 1 semana",
+  "Al menos 4 semanas",
+  "Al menos 10 semanas",
+  "Al menos 26 semanas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda anticoncepción altamente efectiva durante el tratamiento y al menos 10 semanas después de la última dosis.",
+ "pearl": "Cariprazina: anticoncepción hasta 10 semanas después.",
+ "trap": "Pensar que el riesgo termina al suspender.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, cariprazina",
+   "texto": "contraceptive methods are recommended during treatment with cariprazine and for at least ten weeks following the last dose of cariprazine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el fármaco persiste mucho más.",
+  "No: sigue siendo insuficiente.",
+  "Correcta: es el plazo recomendado.",
+  "No: excede lo indicado."
+ ]
+},
+{
+ "id": "psq-c109",
+ "tipo": "diagnostico",
+ "topic": "Psicosis · Primer episodio en mujeres: cuánto esperar el efecto",
+ "difficulty": "dificil",
+ "src": "schbul_fep26",
+ "vignette": "Al quinto día de aripiprazol, la paciente sigue con ideas delirantes, sin riesgo inminente ni efectos adversos. La familia dice que fracasó. ¿Cómo se interpreta?",
+ "options": [
+  "Es fracaso confirmado y debe pasar a clozapina",
+  "Aún no alcanza el estado estable; tarda cerca de 2 semanas",
+  "Hay resistencia al tratamiento y se agrega otro antipsicótico",
+  "La dosis no sirve y debe triplicarse de inmediato"
+ ],
+ "correct": 1,
+ "whyCorrect": "Por su vida media larga, el aripiprazol tarda aproximadamente 2 semanas en llegar al estado estable y su efecto es más lento.",
+ "pearl": "Aripiprazol: dar tiempo, cerca de 2 semanas.",
+ "trap": "Cambiar a los pocos días.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, vida media",
+   "texto": "may take longer to reach steady state (approximately 2 weeks) resulting in a longer time-to-effect."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se han probado dos esquemas completos.",
+  "Correcta: el efecto aún está en desarrollo.",
+  "No: es demasiado pronto para hablar de resistencia.",
+  "No: aumenta efectos adversos sin fundamento."
+ ]
+},
+{
+ "id": "psq-c110",
+ "tipo": "conducta",
+ "topic": "Psicosis · Primer episodio en mujeres: opción en la adolescente",
+ "difficulty": "dificil",
+ "src": "schbul_fep26",
+ "vignette": "Paciente de 15 años que no toleró el aripiprazol por acatisia. Se busca otro agonista parcial recomendado para su edad. ¿Cuál es?",
+ "options": [
+  "Amisulprida",
+  "Cariprazina",
+  "Brexpiprazol",
+  "Haloperidol"
+ ],
+ "correct": 2,
+ "whyCorrect": "El brexpiprazol es la opción recomendada entre los 13 y 17 años; la cariprazina quedó solo para adultas.",
+ "pearl": "Adolescente: brexpiprazol como alternativa.",
+ "trap": "Extrapolar las opciones de la adulta.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, adolescentes",
+   "texto": "brexpiprazole and cariprazine* are also recommended with brexpiprazole an option for females aged 13-17 years."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: eleva la prolactina y no es de primera línea.",
+  "No: se recomienda solo en adultas.",
+  "Correcta: está recomendado para su edad.",
+  "No: es de primera generación."
+ ]
+},
+{
+ "id": "psq-c111",
+ "tipo": "conducta",
+ "topic": "Psicosis · Primer episodio en mujeres: pensar en clozapina desde el inicio",
+ "difficulty": "avanzada",
+ "src": "schbul_fep26",
+ "vignette": "En la primera consulta de una mujer con psicosis de inicio reciente, el equipo arma el plan de seguimiento. ¿Qué se recomienda <span class='hy'>respecto a la clozapina</span>?",
+ "options": [
+  "Mencionarla solo tras cinco años de enfermedad",
+  "Iniciarla como primer fármaco en todas",
+  "Descartarla en mujeres por sus efectos",
+  "Empezar a planearla desde la primera presentación"
+ ],
+ "correct": 3,
+ "whyCorrect": "Se recomienda empezar a planear el uso de clozapina desde la primera presentación, sin que sea un fármaco de primera línea.",
+ "pearl": "Clozapina: anticipar, no iniciar de entrada.",
+ "trap": "Esperar años para considerar la resistencia.",
+ "cita": [
+  {
+   "donde": "Guía del primer antipsicótico en mujeres, revisión",
+   "texto": "A recommendation to start planning for clozapine from the time of first presentation is also detailed."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el retraso empeora el pronóstico.",
+  "No: no es de primera línea.",
+  "No: no está contraindicada por sexo.",
+  "Correcta: evita retrasos si hay resistencia."
+ ]
 }
 ],
   "fichas": [],
