@@ -71,8 +71,8 @@ let muestra = {n: 0, total: 0};
 function muestraDe(d) {
   const cupo = PRESUPUESTO_CASOS / N_BASICAS, casos = (d.casos || []).map(recortado);
   const orden = casos.map((q, i) => [q, i]).sort((a, b) => (+!!(b[0].porOpcion && b[0].cita) - +!!(a[0].porOpcion && a[0].cita)) || b[1] - a[1]);
-  const dentro = new Set(); let usado = 0;
-  for (const [q, i] of orden) { const b = Buffer.byteLength(JSON.stringify(q)); if (usado + b > cupo) continue; usado += b; dentro.add(i); }
+  const dentro = new Set(); let usado = 1;   // corchetes de la lista (cada caso suma además su coma)
+  for (const [q, i] of orden) { const b = Buffer.byteLength(JSON.stringify(q)) + 1; if (usado + b > cupo) continue; usado += b; dentro.add(i); }
   muestra.n += dentro.size; muestra.total += casos.length;
   return Object.assign({}, d, {casos: casos.filter((q, i) => dentro.has(i))});
 }
@@ -128,7 +128,9 @@ function build() {
   const left = html.match(/<(?:script src|link rel="stylesheet" href)="(?:css|data|js)\/[^"]+"/g);
   if (left) throw new Error("Quedaron archivos sin incluir: " + left.join(", "));
   html = html.replace("<head>", `<head>\n<!-- Archivo generado por tools/un-archivo.js a partir de los módulos. No lo edites: cambia los módulos y vuelve a generarlo. -->`);
-  fs.writeFileSync(OUT, html);
+  // Las pruebas lo generan desde varios procesos a la vez: se escribe aparte y se renombra, para que nadie lo lea a medias.
+  fs.writeFileSync(`${OUT}.${process.pid}.tmp`, html);
+  fs.renameSync(`${OUT}.${process.pid}.tmp`, OUT);
   return parts.length;
 }
 

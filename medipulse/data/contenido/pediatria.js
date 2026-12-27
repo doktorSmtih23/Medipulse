@@ -14143,6 +14143,165 @@ MP_CONTENIDO.agregar({
   "Correcta: es la dosis de carga.",
   "No: duplica la carga recomendada."
  ]
+},
+{
+ "id": "ped-c434",
+ "tipo": "conducta",
+ "topic": "Infectología · Sarampión: confirmación de laboratorio",
+ "difficulty": "dificil",
+ "src": "cdc_sar26",
+ "vignette": "Niño de 3 años no vacunado con fiebre, tos, conjuntivitis y <span class='hy'>exantema maculopapular que inició hoy</span>. Sospechas sarampión. ¿Qué muestras tomas en esta primera consulta?",
+ "options": [
+  "Hemocultivo y biopsia de la lesión cutánea",
+  "Solo suero para IgM, y repetir en un mes",
+  "Suero para IgG como única prueba",
+  "Suero para IgM y frotis faríngeo para RT-PCR"
+ ],
+ "correct": 3,
+ "whyCorrect": "En todo paciente con sospecha se toman al primer contacto una muestra de suero y un frotis faríngeo o nasofaríngeo; la confirmación usa IgM y ARN viral por RT-PCR.",
+ "pearl": "Sospecha de sarampión: suero más muestra respiratoria el mismo día.",
+ "trap": "Pedir solo serología y perder la muestra para PCR y genotipo.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): muestras",
+   "texto": "Obtain both a serum sample and a throat swab (or nasopharyngeal swab) from patients suspected to have measles at first contact with them"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no son pruebas de confirmación.",
+  "No: falta la muestra respiratoria.",
+  "No: no diagnostica infección aguda por sí sola.",
+  "Correcta: cubre serología y detección del virus."
+ ]
+},
+{
+ "id": "ped-c435",
+ "tipo": "datos",
+ "topic": "Infectología · Sarampión: aislamiento",
+ "difficulty": "residencia",
+ "src": "cdc_sar26",
+ "vignette": "Preescolar hospitalizado con sarampión confirmado. Enfermería pregunta <span class='hy'>cuánto tiempo mantener el aislamiento</span> después de la aparición del exantema.",
+ "options": [
+  "1 día",
+  "4 días",
+  "7 días",
+  "14 días"
+ ],
+ "correct": 1,
+ "whyCorrect": "El paciente debe permanecer aislado durante 4 días después de que aparece el exantema, con precauciones de transmisión aérea.",
+ "pearl": "Contagioso desde 4 días antes hasta 4 días después del exantema.",
+ "trap": "Levantar el aislamiento cuando cede la fiebre.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): aislamiento",
+   "texto": "People who are infected should be isolated for 4 days after they develop a rash"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: todavía es contagioso.",
+  "Correcta: es el periodo indicado.",
+  "No: excede lo recomendado.",
+  "No: excede con mucho el periodo contagioso."
+ ]
+},
+{
+ "id": "ped-c436",
+ "tipo": "datos",
+ "topic": "Infectología · Sarampión: vitamina A en lactantes",
+ "difficulty": "avanzada",
+ "src": "cdc_sar26",
+ "vignette": "<span class='hy'>Lactante de 8 meses</span> hospitalizado por sarampión con neumonía. Vas a ordenar vitamina A, una dosis hoy y otra mañana. ¿Cuánto en cada dosis?",
+ "options": [
+  "50 000 UI",
+  "100 000 UI",
+  "200 000 UI",
+  "400 000 UI"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los niños con sarampión grave deben recibir vitamina A: dos dosis, al diagnóstico y al día siguiente; de 6 a 11 meses son 100 000 UI cada una.",
+ "pearl": "Vitamina A: 50 000 (<6 meses), 100 000 (6–11 meses), 200 000 (≥12 meses), dos días.",
+ "trap": "Usar la dosis del mayor de 1 año.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): dosis",
+   "texto": "100,000 IU for infants 6–11 months of age"
+  },
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): repetición",
+   "texto": "it should be administered immediately upon diagnosis and repeated the next day for a total of 2 doses"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es la dosis del menor de 6 meses.",
+  "Correcta: corresponde a 6–11 meses.",
+  "No: es la dosis desde los 12 meses.",
+  "No: supera la dosis y arriesga toxicidad."
+ ]
+},
+{
+ "id": "ped-c437",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Sarampión: complicación tardía",
+ "difficulty": "dificil",
+ "src": "cdc_sar26",
+ "vignette": "Niña de 9 años con <span class='hy'>deterioro escolar y conductual progresivo</span> de varios meses y ahora crisis convulsivas. Tuvo sarampión al año de edad. ¿Qué sospechas?",
+ "options": [
+  "Epilepsia de ausencias de la infancia",
+  "Encefalitis aguda posinfecciosa",
+  "Encefalomielitis aguda diseminada",
+  "Panencefalitis esclerosante subaguda"
+ ],
+ "correct": 3,
+ "whyCorrect": "La panencefalitis esclerosante subaguda es una degeneración rara y fatal con deterioro conductual e intelectual y convulsiones, que aparece 7 a 10 años después del sarampión.",
+ "pearl": "Deterioro años después del sarampión: panencefalitis esclerosante subaguda.",
+ "trap": "Confundirla con la encefalitis aguda, que ocurre durante la enfermedad.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): latencia",
+   "texto": "Seizures that generally develop 7 to 10 years after measles infection"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no causa deterioro intelectual progresivo.",
+  "No: ocurre durante la enfermedad aguda.",
+  "No: es un cuadro agudo posinfeccioso.",
+  "Correcta: latencia y clínica compatibles."
+ ]
+},
+{
+ "id": "ped-c438",
+ "tipo": "conducta",
+ "topic": "Infectología · Sarampión: antibióticos",
+ "difficulty": "residencia",
+ "src": "cdc_sar26",
+ "vignette": "Niña de 5 años con sarampión, febril, con tos y conjuntivitis, <span class='hy'>sin signos de sobreinfección</span> al examen. La madre pide un antibiótico. ¿Qué indicas?",
+ "options": [
+  "Ribavirina oral desde el primer día",
+  "Amoxicilina para prevenir la neumonía",
+  "Azitromicina para acortar la enfermedad",
+  "Manejo de soporte, sin antibiótico"
+ ],
+ "correct": 3,
+ "whyCorrect": "No hay evidencia que respalde el uso rutinario de antibióticos; se reservan para las complicaciones bacterianas. El manejo es de soporte.",
+ "pearl": "Antibiótico solo si hay complicación bacteriana.",
+ "trap": "Formular antibiótico profiláctico por la tos y la fiebre.",
+ "cita": [
+  {
+   "donde": "CDC, Clinical Overview of Measles (actualizado 2026): antibióticos",
+   "texto": "There is no evidence to support routine use of antibiotics for measles treatment"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se ha usado en casos graves o inmunosuprimidos.",
+  "No: no se recomienda profilaxis rutinaria.",
+  "No: no actúa contra el virus.",
+  "Correcta: no hay infección bacteriana."
+ ]
 }
 ],
   "fichas": [

@@ -50397,6 +50397,316 @@ MP_CONTENIDO.agregar({
   "No: no es tratamiento del tumor avanzado.",
   "Correcta: es la segunda línea."
  ]
+},
+{
+ "id": "mi-c1564",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hepatitis autoinmune: tratamiento inicial",
+ "difficulty": "residencia",
+ "src": "bsg_hai25",
+ "vignette": "Mujer de 34 años con <span class='hy'>hepatitis autoinmune confirmada por biopsia</span>, sin cirrosis, con transaminasas 8 veces sobre lo normal y sin contraindicaciones. ¿Qué esquema de primera línea indicas?",
+ "options": [
+  "Ácido ursodesoxicólico solo",
+  "Azatioprina como único fármaco",
+  "Micofenolato como único fármaco",
+  "Corticosteroide más azatioprina"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento inicial de primera línea suele ser un corticosteroide combinado con azatioprina.",
+ "pearl": "Hepatitis autoinmune: esteroide + azatioprina.",
+ "trap": "Iniciar solo azatioprina, que no sirve para inducir.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): primera línea",
+   "texto": "first-line initial therapy should usually comprise a corticosteroid plus azathioprine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es tratamiento de la colangitis biliar primaria.",
+  "No: falta el esteroide para inducir remisión.",
+  "No: no está establecido como primera línea.",
+  "Correcta: es el esquema inicial recomendado."
+ ]
+},
+{
+ "id": "mi-c1565",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hepatitis autoinmune: antes de azatioprina",
+ "difficulty": "dificil",
+ "src": "bsg_hai25",
+ "vignette": "Hombre con hepatitis autoinmune en prednisolona al que vas a <span class='hy'>agregar azatioprina</span>. ¿Qué estudio conviene pedir antes para evitar toxicidad grave?",
+ "options": [
+  "Genotipo de la enzima CYP2C19",
+  "Genotipo HLA-B*5701",
+  "Actividad de glucosa-6-fosfato deshidrogenasa",
+  "Actividad de tiopurina metiltransferasa"
+ ],
+ "correct": 3,
+ "whyCorrect": "Si está disponible, se mide la actividad de tiopurina metiltransferasa antes de iniciar azatioprina para descartar deficiencia homocigota.",
+ "pearl": "Antes de azatioprina: TPMT.",
+ "trap": "Iniciar sin evaluar el riesgo de mielotoxicidad.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): TPMT",
+   "texto": "thiopurine methyltransferase (TPMT) enzyme activity be measured before starting azathioprine, to exclude homozygosity for TPMT deficiency"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta a otros fármacos, no a tiopurinas.",
+  "No: predice hipersensibilidad a abacavir.",
+  "No: importa para fármacos oxidantes.",
+  "Correcta: detecta la deficiencia homocigota."
+ ]
+},
+{
+ "id": "mi-c1566",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hepatitis autoinmune: budesonida",
+ "difficulty": "avanzada",
+ "src": "bsg_hai25",
+ "vignette": "Cuál de estos pacientes con hepatitis autoinmune <span class='hy'>no es candidato a budesonida</span> como esteroide inicial.",
+ "options": [
+  "Mujer con osteopenia y fibrosis leve",
+  "Mujer obesa sin cirrosis",
+  "Hombre diabético sin fibrosis avanzada",
+  "Mujer con cirrosis en la biopsia"
+ ],
+ "correct": 3,
+ "whyCorrect": "La budesonida se considera en adultos sin cirrosis cuando preocupan los efectos del esteroide; en cirrosis se debe evitar.",
+ "pearl": "Budesonida solo sin cirrosis y fuera de hepatitis aguda grave.",
+ "trap": "Elegir budesonida por sus menores efectos adversos sin revisar si hay cirrosis.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): cirrosis",
+   "texto": "budesonide (initially 9 mg/day) be considered in adults without cirrhosis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: sin cirrosis puede recibirla.",
+  "No: sin cirrosis es una buena candidata.",
+  "No: sin cirrosis puede recibirla.",
+  "Correcta: la cirrosis la contraindica."
+ ]
+},
+{
+ "id": "mi-c1567",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Hepatitis autoinmune: meta del tratamiento",
+ "difficulty": "residencia",
+ "src": "bsg_hai25",
+ "vignette": "Paciente con hepatitis autoinmune asintomática tras cuatro meses de tratamiento. ¿Cómo defines la <span class='hy'>remisión bioquímica</span>?",
+ "options": [
+  "Desaparición de los síntomas clínicos",
+  "Reducción de ALT a menos del doble",
+  "Negativización de los anticuerpos ANA",
+  "Normalización de transaminasas e IgG"
+ ],
+ "correct": 3,
+ "whyCorrect": "La remisión bioquímica exige transaminasas séricas e IgG normales.",
+ "pearl": "Meta: ALT, AST e IgG normales.",
+ "trap": "Conformarse con que la ALT baje, sin normalizar la IgG.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): remisión",
+   "texto": "Biochemical remission Normal serum transaminases and IgG"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la clínica no basta.",
+  "No: una mejoría parcial no es remisión.",
+  "No: los autoanticuerpos no definen respuesta.",
+  "Correcta: es la definición usada como meta."
+ ]
+},
+{
+ "id": "mi-c1568",
+ "tipo": "datos",
+ "topic": "Gastroenterología · Hepatitis autoinmune: suspensión de azatioprina",
+ "difficulty": "avanzada",
+ "src": "bsg_hai25",
+ "vignette": "Mujer con hepatitis autoinmune en azatioprina, sin esteroides, que pregunta cuándo puede considerarse <span class='hy'>retirar el inmunosupresor</span>. ¿Tras cuánto tiempo de respuesta bioquímica completa sostenida?",
+ "options": [
+  "1 año",
+  "2 años",
+  "3 a 4 años",
+  "8 a 10 años"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con respuesta bioquímica completa sostenida durante 3 a 4 años se puede considerar retirar la azatioprina, con vigilancia de recaída.",
+ "pearl": "Retiro de azatioprina: tras 3–4 años de remisión sostenida.",
+ "trap": "Suspender al normalizar las enzimas.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): retiro",
+   "texto": "in patients with sustained CBR over 3–4 years, consideration of withdrawing azathioprine"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado pronto.",
+  "No: sigue siendo insuficiente.",
+  "Correcta: es el plazo recomendado.",
+  "No: no se exige tanto tiempo."
+ ]
+},
+{
+ "id": "mi-c1569",
+ "tipo": "conducta",
+ "topic": "Gastroenterología · Hepatitis autoinmune: embarazo",
+ "difficulty": "dificil",
+ "src": "bsg_hai25",
+ "vignette": "Gestante de 8 semanas con hepatitis autoinmune en remisión con <span class='hy'>prednisolona y azatioprina</span>. Pregunta si debe suspenderlos. ¿Qué indicas?",
+ "options": [
+  "Cambiar la azatioprina por micofenolato",
+  "Suspender la azatioprina y seguir el esteroide",
+  "Suspender ambos hasta el posparto",
+  "Continuar ambos durante todo el embarazo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El tratamiento con corticosteroides, con o sin tiopurinas, debe continuarse durante todo el embarazo. El micofenolato no se usa en la gestación.",
+ "pearl": "Embarazo: mantener esteroide y tiopurina; evitar micofenolato.",
+ "trap": "Suspender la inmunosupresión y provocar una recaída.",
+ "cita": [
+  {
+   "donde": "British Society of Gastroenterology, guía de hepatitis autoinmune (2025): embarazo",
+   "texto": "treatment of AIH during pregnancy, with corticosteroids (prednisolone/budesonide) with or without thiopurines, should be continued throughout the pregnancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el micofenolato es teratógeno.",
+  "No: la tiopurina puede continuarse.",
+  "No: expone a brote y daño hepático.",
+  "Correcta: evita la recaída."
+ ]
+},
+{
+ "id": "mi-c1570",
+ "tipo": "diagnostico",
+ "topic": "Medicina del Deporte · Golpe de calor: reconocimiento",
+ "difficulty": "residencia",
+ "src": "cong_calor25",
+ "vignette": "Corredor de 25 años que colapsa al final de una carrera en clima cálido: temperatura rectal de 40,8 °C, piel sudorosa, <span class='hy'>desorientado y con marcha atáxica</span>. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Golpe de calor clásico",
+  "Agotamiento por calor",
+  "Síncope asociado al ejercicio",
+  "Golpe de calor por esfuerzo"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico es clínico: hipertermia, disfunción del sistema nervioso central y antecedente de ejercicio intenso. La sudoración no lo descarta.",
+ "pearl": "Hipertermia + alteración neurológica + esfuerzo: golpe de calor por esfuerzo.",
+ "trap": "Descartarlo porque el paciente todavía suda.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: diagnóstico",
+   "texto": "Diagnosis of HS is primarily clinical and hinges on three cardinal features: hyperthermia, central nervous system (CNS) dysfunction"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ocurre por exposición pasiva.",
+  "No: no cursa con disfunción neurológica marcada.",
+  "No: se recupera rápido y sin hipertermia extrema.",
+  "Correcta: reúne los tres rasgos."
+ ]
+},
+{
+ "id": "mi-c1571",
+ "tipo": "datos",
+ "topic": "Medicina del Deporte · Golpe de calor: velocidad de enfriamiento",
+ "difficulty": "avanzada",
+ "src": "cong_calor25",
+ "vignette": "Atleta con golpe de calor por esfuerzo en la carpa médica. Quieres verificar que el enfriamiento sea suficiente para la supervivencia. ¿Qué <span class='hy'>velocidad mínima</span> debes superar?",
+ "options": [
+  "0,02 °C por minuto",
+  "0,05 °C por minuto",
+  "0,15 °C por minuto",
+  "1,5 °C por minuto"
+ ],
+ "correct": 2,
+ "whyCorrect": "Superar 0,15 °C por minuto fue determinante para la supervivencia en el golpe de calor por esfuerzo.",
+ "pearl": "Meta de enfriamiento: más de 0,15 °C/min.",
+ "trap": "Conformarse con descensos lentos con métodos pasivos.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: velocidad",
+   "texto": "achieving a cooling rate > 0.15 °C/min was critical for survival"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado lento.",
+  "No: sigue siendo insuficiente.",
+  "Correcta: es el umbral descrito.",
+  "No: no es el umbral requerido."
+ ]
+},
+{
+ "id": "mi-c1572",
+ "tipo": "conducta",
+ "topic": "Medicina del Deporte · Golpe de calor: no retrasar el enfriamiento",
+ "difficulty": "dificil",
+ "src": "cong_calor25",
+ "vignette": "Hombre con golpe de calor llega a urgencias en coma, con vía aérea permeable y respirando espontáneamente. Un colega propone <span class='hy'>llevarlo primero a tomografía</span>. ¿Qué haces?",
+ "options": [
+  "Dar antipirético y vigilar la curva térmica",
+  "Hacer la tomografía y enfriar al volver",
+  "Esperar resultados de CPK y electrolitos",
+  "Iniciar el enfriamiento de inmediato"
+ ],
+ "correct": 3,
+ "whyCorrect": "El enfriamiento no debe retrasarse por procedimientos diagnósticos como la tomografía o la intubación; la demora aumenta el riesgo de falla multiorgánica y muerte.",
+ "pearl": "Primero enfriar, después estudiar.",
+ "trap": "Descartar causas neurológicas antes de bajar la temperatura.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: prioridad",
+   "texto": "life-saving cooling should never be delayed for diagnostic procedures, such as tracheal intubation or computed tomography"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: los antipiréticos no tratan esta hipertermia.",
+  "No: retrasa la medida que salva la vida.",
+  "No: los laboratorios no deben demorar el enfriamiento.",
+  "Correcta: el pronóstico depende del tiempo."
+ ]
+},
+{
+ "id": "mi-c1573",
+ "tipo": "datos",
+ "topic": "Medicina del Deporte · Golpe de calor: ventana de tiempo",
+ "difficulty": "residencia",
+ "src": "cong_calor25",
+ "vignette": "Durante la planeación médica de una maratón te preguntan en <span class='hy'>cuánto tiempo</span> se debe reconocer y empezar a enfriar un golpe de calor para evitar daño orgánico irreversible.",
+ "options": [
+  "5 minutos",
+  "30 minutos",
+  "120 minutos",
+  "360 minutos"
+ ],
+ "correct": 1,
+ "whyCorrect": "La ventana terapéutica se estima en unos 30 minutos para reconocer el cuadro e iniciar el enfriamiento rápido.",
+ "pearl": "Golpe de calor: enfriar dentro de los primeros 30 minutos.",
+ "trap": "Trasladar primero y enfriar en el hospital.",
+ "cita": [
+  {
+   "donde": "Cong S, et al. Eur J Med Res 2025: ventana",
+   "texto": "The therapeutic window is narrow—estimated at approximately 30 min"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la ventana descrita.",
+  "Correcta: es la ventana estimada.",
+  "No: ya habría daño orgánico.",
+  "No: es muy tardío."
+ ]
 }
 ],
   "fichas": [
