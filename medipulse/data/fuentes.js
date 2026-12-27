@@ -4,6 +4,8 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jamapsy_adj26", t:"Adjunctive Antipsychotics in Major Depressive Disorder: A Systematic Review and Network Meta-Analysis (McIntyre RS, et al.)", r:"JAMA Psychiatry 2026;83:741-750. doi:10.1001/jamapsychiatry.2026.0658", y:2026, k:"review", u:"https://doi.org/10.1001/jamapsychiatry.2026.0658"},
+  {id:"jamapsy_disc25", t:"Incidence and Nature of Antidepressant Discontinuation Symptoms: A Systematic Review and Meta-Analysis (Kalfas M, et al.)", r:"JAMA Psychiatry 2025;82:896-904. doi:10.1001/jamapsychiatry.2025.1362", y:2025, k:"review", u:"https://doi.org/10.1001/jamapsychiatry.2025.1362"},
   {id:"jama_hiperca22", t:"Hypercalcemia: A Review (Walker MD, Shane E)", r:"JAMA 2022;328:1624-1636. doi:10.1001/jama.2022.18331", y:2022, k:"review", u:"https://doi.org/10.1001/jama.2022.18331"},
   {id:"eu_herpes24", t:"2024 European guidelines for the management of genital herpes (Patel R, et al.)", r:"J Eur Acad Dermatol Venereol 2025;39:742-758. doi:10.1111/jdv.20450", y:2024, k:"guideline", u:"https://doi.org/10.1111/jdv.20450"},
   {id:"compend24", t:"2024 Adult Compendium of Physical Activities: A third update of the energy costs of human activities (Herrmann SD, et al.)", r:"J Sport Health Sci 2024;13:6-12. doi:10.1016/j.jshs.2023.10.010", y:2024, k:"review", u:"https://doi.org/10.1016/j.jshs.2023.10.010"},

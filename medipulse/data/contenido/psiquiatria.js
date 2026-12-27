@@ -3810,6 +3810,107 @@ MP_CONTENIDO.agregar({
   "No: no se describe daño.",
   "No: hay instrumentos útiles para identificar riesgo."
  ]
+},
+{
+ "id": "psq-c121",
+ "tipo": "diagnostico",
+ "topic": "Depresión mayor · recaída frente a síntomas de suspensión",
+ "difficulty": "residencia",
+ "src": "jamapsy_disc25",
+ "vignette": "Mujer con depresión mayor en remisión suspendió su antidepresivo. Semanas después, ya sin mareo ni náuseas, reaparecen <span class='hy'>ánimo bajo persistente y anhedonia</span>. ¿Cómo interpretas el cuadro?",
+ "options": [
+  "Recaída de la depresión",
+  "Síndrome de suspensión tardío",
+  "Trastorno de ansiedad por suspensión",
+  "Viraje a un trastorno bipolar"
+ ],
+ "correct": 0,
+ "whyCorrect": "El empeoramiento del ánimo no se asoció con la suspensión: cuando la depresión aparece más adelante, indica recaída.",
+ "pearl": "Ánimo bajo que reaparece después de suspender: pensar en recaída.",
+ "trap": "Atribuir a la suspensión un nuevo episodio depresivo.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de síntomas por suspensión de antidepresivos (JAMA Psychiatry 2025), ánimo y suspensión",
+   "texto": "Mood worsening was not associated with discontinuation"
+  },
+  {
+   "donde": "Metaanálisis de síntomas por suspensión de antidepresivos (JAMA Psychiatry 2025), interpretación",
+   "texto": "later presentation of depression after discontinuation is indicative of depression relapse"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el regreso de la enfermedad.",
+  "No: la suspensión no se asoció con empeorar el ánimo.",
+  "No: el cuadro es depresivo, no ansioso.",
+  "No: no hay síntomas de manía."
+ ]
+},
+{
+ "id": "psq-c122",
+ "tipo": "datos",
+ "topic": "Depresión mayor · síntoma de suspensión más frecuente",
+ "difficulty": "basica",
+ "src": "jamapsy_disc25",
+ "vignette": "Vas a retirar el antidepresivo a un adulto en remisión y le explicas qué puede sentir en los primeros días. Según los ensayos aleatorizados, ¿cuál es el <span class='hy'>síntoma de suspensión más prevalente</span>?",
+ "options": [
+  "Mareo",
+  "Náuseas",
+  "Nerviosismo",
+  "Tristeza"
+ ],
+ "correct": 0,
+ "whyCorrect": "El mareo fue el síntoma de suspensión más prevalente; náuseas, vértigo y nerviosismo también aumentan, y no se asoció con síntomas depresivos.",
+ "pearl": "Suspensión de antidepresivo: el mareo es lo más frecuente.",
+ "trap": "Esperar tristeza como síntoma de suspensión.",
+ "cita": [
+  {
+   "donde": "Metaanálisis de síntomas por suspensión de antidepresivos (JAMA Psychiatry 2025), más prevalente",
+   "texto": "Dizziness was the most prevalent discontinuation symptom"
+  },
+  {
+   "donde": "Metaanálisis de síntomas por suspensión de antidepresivos (JAMA Psychiatry 2025), depresión",
+   "texto": "Discontinuation was not associated with depression symptoms"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el más prevalente.",
+  "No: aumenta, pero es menos prevalente.",
+  "No: aumenta, pero es menos prevalente.",
+  "No: no se asoció con la suspensión."
+ ]
+},
+{
+ "id": "psq-c123",
+ "tipo": "datos",
+ "topic": "Depresión mayor · adyuvante con mejor aceptabilidad",
+ "difficulty": "dificil",
+ "src": "jamapsy_adj26",
+ "vignette": "Paciente con depresión mayor sin remisión pese a un antidepresivo. Vas a añadir un antipsicótico atípico y le preocupa <span class='hy'>tener que abandonarlo por mala tolerancia</span>. ¿Cuál mostró la mejor aceptabilidad como adyuvante?",
+ "options": [
+  "Aripiprazol",
+  "Brexpiprazol",
+  "Cariprazina",
+  "Quetiapina de liberación prolongada"
+ ],
+ "correct": 0,
+ "whyCorrect": "En el metaanálisis en red de los adyuvantes aprobados, el aripiprazol tuvo la mejor aceptabilidad, medida como abandono por cualquier causa.",
+ "pearl": "Adyuvante con mejor aceptabilidad en depresión: aripiprazol.",
+ "trap": "Elegir por eficacia sin mirar los abandonos.",
+ "cita": [
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), aceptabilidad",
+   "texto": "with aripiprazole exhibiting the highest acceptability"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: tuvo el menor abandono relativo.",
+  "No: su aceptabilidad fue menor.",
+  "No: su aceptabilidad fue menor.",
+  "No: su aceptabilidad fue menor."
+ ]
 }
 ],
   "fichas": [],
