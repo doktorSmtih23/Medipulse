@@ -51448,6 +51448,235 @@ MP_CONTENIDO.agregar({
   "No: no corresponde un esquema único de por vida.",
   "Correcta: es lo recomendado."
  ]
+},
+{
+ "id": "mi-c1597",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Crisis hiperglucémica: cetoacidosis con glucosa casi normal",
+ "difficulty": "residencia",
+ "src": "dbl_crisis24",
+ "vignette": "Mujer con diabetes tipo 2 en tratamiento con <span class='hy'>dapagliflozina</span>, con vómito y dolor abdominal. Glucosa 178 mg/dL, pH 7,18, betahidroxibutirato 5 mmol/L. ¿Cuál es tu diagnóstico?",
+ "options": [
+  "Acidosis láctica asociada a fármacos",
+  "Cetosis de ayuno sin relevancia",
+  "Estado hiperglucémico hiperosmolar",
+  "Cetoacidosis diabética euglucémica"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los inhibidores SGLT2 explican hoy buena parte de las cetoacidosis con glucosa baja o casi normal, en especial la euglucémica.",
+ "pearl": "Con SGLT2, la glucosa casi normal no descarta cetoacidosis.",
+ "trap": "Descartar cetoacidosis porque la glucosa es menor de 250.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: euglucémica",
+   "texto": "the use of SGLT2 inhibitors in those with type 1 diabetes and type 2 diabetes has accounted for the majority of cases of euglycaemic DKA"
+  },
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: cetonas",
+   "texto": "Blood concentrations of β-hydroxybutyrate ≥3.0 mmol/l correlate well with acid–base changes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la cetonemia explica la acidosis.",
+  "No: el ayuno no da acidosis tan marcada.",
+  "No: no hay hiperglucemia marcada.",
+  "Correcta: acidosis, cetonemia alta y SGLT2."
+ ]
+},
+{
+ "id": "mi-c1598",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Crisis hiperglucémica: potasio bajo al ingreso",
+ "difficulty": "dificil",
+ "src": "dbl_crisis24",
+ "vignette": "Adulto con cetoacidosis recibe solución salina. Potasio sérico <span class='hy'>3,1 mmol/L</span>, orina presente. ¿Qué haces con la insulina?",
+ "options": [
+  "Iniciar la infusión a 0,05 U/kg/h sin potasio",
+  "Iniciar la infusión a 0,1 U/kg/h y vigilar",
+  "Dar un bolo de 0,1 U/kg y luego potasio",
+  "Diferirla y reponer potasio hasta superar 3,5 mmol/L"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con potasio menor de 3,5 mmol/L se repone primero y se retrasa la insulina para evitar arritmias y debilidad respiratoria.",
+ "pearl": "K < 3,5: potasio antes que insulina.",
+ "trap": "Iniciar insulina de inmediato porque hay cetoacidosis.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: potasio",
+   "texto": "potassium replacement should begin at a rate of 10 mmol/h, and insulin therapy should be delayed until the potassium level increases to >3.5 mmol/l"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: incluso a dosis baja es riesgoso.",
+  "No: la insulina bajaría más el potasio.",
+  "No: el bolo agrava la hipokalemia.",
+  "Correcta: evita una hipokalemia peligrosa."
+ ]
+},
+{
+ "id": "mi-c1599",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Crisis hiperglucémica: glucosa en descenso durante el tratamiento",
+ "difficulty": "residencia",
+ "src": "dbl_crisis24",
+ "vignette": "Paciente en cetoacidosis con infusión de insulina. La glucosa llegó a <span class='hy'>230 mg/dL</span>, pero persiste acidosis y cetonemia. ¿Qué ajuste haces?",
+ "options": [
+  "Pasar de una vez a insulina subcutánea basal",
+  "Suspender la insulina hasta que suba la glucosa",
+  "Mantener la misma dosis y solo cambiar a salina al 0,45%",
+  "Añadir dextrosa 5-10% y bajar la insulina a 0,05 U/kg/h"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando la glucosa baja de 250 mg/dL se agrega dextrosa y se reduce la infusión a 0,05 U/kg/h, sin suspenderla mientras haya cetoacidosis.",
+ "pearl": "Glucosa <250: dextrosa, no suspender insulina.",
+ "trap": "Tratar la glucosa en vez de la cetosis.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: ajuste",
+   "texto": "5–10% dextrose should be added to the 0.9% saline infusion and the insulin infusion rate should be reduced to 0.05 U kg^−1^ h^−1^"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aún no hay resolución.",
+  "No: la cetoacidosis recurriría.",
+  "No: hay riesgo de hipoglucemia.",
+  "Correcta: corrige la cetosis sin hipoglucemia."
+ ]
+},
+{
+ "id": "mi-c1600",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Crisis hiperglucémica: bicarbonato",
+ "difficulty": "basica",
+ "src": "dbl_crisis24",
+ "vignette": "Cetoacidosis con <span class='hy'>pH 7,12</span> en un adulto estable. ¿Indicas bicarbonato?",
+ "options": [
+  "Sí: previene el edema cerebral en adultos",
+  "Sí: está indicado con un pH menor de 7,3",
+  "Sí: acelera la resolución de la cetosis",
+  "No: se reserva para pH menor de 7,0"
+ ],
+ "correct": 3,
+ "whyCorrect": "No se recomienda de rutina: no mejora desenlaces y puede causar hipokalemia y edema cerebral; se considera si el pH es menor de 7,0.",
+ "pearl": "Bicarbonato solo en acidosis muy grave (pH <7,0).",
+ "trap": "Corregir el pH con bicarbonato por costumbre.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: bicarbonato",
+   "texto": "Routine bicarbonate administration is not recommended"
+  },
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: bicarbonato",
+   "texto": "bicarbonate administration should be considered if the acidosis is severe"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede favorecerlo.",
+  "No: ese no es el umbral.",
+  "No: no mejora la recuperación.",
+  "Correcta: 7,12 no alcanza el umbral."
+ ]
+},
+{
+ "id": "mi-c1601",
+ "tipo": "datos",
+ "topic": "Endocrinología · Crisis hiperglucémica: criterios de resolución",
+ "difficulty": "avanzada",
+ "src": "dbl_crisis24",
+ "vignette": "¿Cuál de estos conjuntos define la <span class='hy'>resolución de la cetoacidosis diabética</span>?",
+ "options": [
+  "Cetonemia <3,0 mmol/L y pH ≥7,0 con glucosa normal",
+  "Glucosa <250 mg/dL y anión gap normal",
+  "Cetonuria negativa y glucosa <200 mg/dL",
+  "Cetonemia <0,6 mmol/L y pH ≥7,3 o bicarbonato ≥18"
+ ],
+ "correct": 3,
+ "whyCorrect": "Resolución: cetonas plasmáticas menores de 0,6 mmol/L y pH venoso de 7,3 o más, o bicarbonato de 18 o más. El anión gap y la cetonuria no sirven como criterio.",
+ "pearl": "Se resuelve con cetonas y pH, no con glucosa.",
+ "trap": "Usar la cetonuria o el anión gap para suspender la infusión.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: resolución",
+   "texto": "Resolution of DKA is defined as achieving plasma ketone <0.6 mmol/l and venous pH ≥7.3 or bicarbonate ≥18 mmol/l"
+  },
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: resolución",
+   "texto": "urinary ketone measurement should be avoided as a criterion of DKA resolution"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: esos valores son de enfermedad activa.",
+  "No: la hipercloremia altera el anión gap.",
+  "No: la cetonuria no es fiable.",
+  "Correcta: son los criterios vigentes."
+ ]
+},
+{
+ "id": "mi-c1602",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Crisis hiperglucémica: transición a insulina subcutánea",
+ "difficulty": "residencia",
+ "src": "dbl_crisis24",
+ "vignette": "Cetoacidosis ya resuelta; vas a pasar a <span class='hy'>esquema basal-bolo</span>. ¿Cuándo suspendes la infusión intravenosa?",
+ "options": [
+  "Doce horas después de la primera dosis subcutánea",
+  "En el mismo momento de la primera dosis subcutánea",
+  "Seis horas antes de la primera dosis subcutánea",
+  "Una a dos horas después de aplicar la insulina subcutánea"
+ ],
+ "correct": 3,
+ "whyCorrect": "Debe haber superposición de 1 a 2 horas entre la insulina subcutánea y el retiro de la intravenosa para evitar recaída.",
+ "pearl": "Superponer 1-2 horas evita la recaída.",
+ "trap": "Retirar la bomba antes de que actúe la insulina subcutánea.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: transición",
+   "texto": "it is important to allow an overlap of 1–2 h between the administration of subcutaneous insulin and the discontinuation of intravenous insulin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aumenta el riesgo de hipoglucemia.",
+  "No: deja un intervalo sin insulina.",
+  "No: favorece la recaída.",
+  "Correcta: cubre el inicio de acción."
+ ]
+},
+{
+ "id": "mi-c1603",
+ "tipo": "datos",
+ "topic": "Endocrinología · Crisis hiperglucémica: velocidad de corrección en el estado hiperosmolar",
+ "difficulty": "avanzada",
+ "src": "dbl_crisis24",
+ "vignette": "En un adulto mayor con estado hiperosmolar, ¿cuál es el <span class='hy'>límite de descenso del sodio sérico</span> en 24 horas?",
+ "options": [
+  "10 mmol/L",
+  "18 mmol/L",
+  "24 mmol/L",
+  "30 mmol/L"
+ ],
+ "correct": 0,
+ "whyCorrect": "El descenso de sodio no debe superar 10 mmol/L en 24 horas y la osmolalidad debe bajar 3 a 8 mOsm/kg por hora.",
+ "pearl": "Hiperosmolar: corregir despacio.",
+ "trap": "Corregir rápido con soluciones hipotónicas.",
+ "cita": [
+  {
+   "donde": "Umpierrez GE, et al. Diabetologia 2024: velocidad",
+   "texto": "the rate of decline of serum sodium should not exceed 10 mmol/l in 24 h"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el máximo recomendado.",
+  "No: excede el límite de seguridad.",
+  "No: riesgo de daño neurológico.",
+  "No: riesgo de daño neurológico."
+ ]
 }
 ],
   "fichas": [
