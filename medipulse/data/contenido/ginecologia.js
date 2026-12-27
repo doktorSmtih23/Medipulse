@@ -10630,6 +10630,196 @@ MP_CONTENIDO.agregar({
   "No: orienta a trisomías.",
   "No: se asocia a exposición a sustancias."
  ]
+},
+{
+ "id": "gin-c326",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Estreptococo del grupo B: cesárea programada",
+ "difficulty": "residencia",
+ "src": "nejm_sgb26",
+ "vignette": "Mujer con colonización rectovaginal documentada llega a las 39 semanas para <span class='hy'>cesárea electiva</span> por antecedente de miomectomía. No tiene contracciones ni ha roto membranas. ¿Qué profilaxis antiestreptocócica corresponde?",
+ "options": [
+  "Penicilina G desde el ingreso",
+  "No requiere profilaxis para estreptococo",
+  "Ampicilina hasta 48 horas después",
+  "Nuevo cultivo antes de la cirugía"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con cesárea programada antes del inicio del trabajo de parto y membranas íntegras no está indicada la profilaxis intraparto contra estreptococo, sin importar la edad gestacional.",
+ "pearl": "Sin trabajo de parto y sin ruptura, no hay paso por el canal.",
+ "trap": "Dar profilaxis solo porque el cultivo es positivo.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, excepción",
+   "texto": "cesarean birth before onset of labor and with intact membranes at time of delivery, antibiotic prophylaxis for group B streptococcus is not indicated"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está indicada en este escenario.",
+  "Correcta: es la excepción descrita.",
+  "No: no hay indicación posparto.",
+  "No: el estado ya se conoce."
+ ]
+},
+{
+ "id": "gin-c327",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Estreptococo del grupo B: estado desconocido en pretérmino",
+ "difficulty": "basica",
+ "src": "nejm_sgb26",
+ "vignette": "Gestante de 33 semanas en <span class='hy'>trabajo de parto pretérmino</span>, sin cultivo para estreptococo del grupo B en este embarazo. ¿Cuál es la conducta frente a este germen?",
+ "options": [
+  "Tomar cultivo y esperar el resultado",
+  "No dar antibiótico porque no hay fiebre",
+  "Iniciar profilaxis antibiótica intraparto",
+  "Tratar solo al recién nacido si presenta síntomas"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con estado desconocido, el trabajo de parto antes de las 37 semanas indica profilaxis intraparto.",
+ "pearl": "Desconocido más pretérmino: profilaxis.",
+ "trap": "Esperar el cultivo mientras avanza el parto.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, estado desconocido",
+   "texto": "Unknown group B streptococcus status in current pregnancy and any"
+  },
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, pretérmino",
+   "texto": "Preterm onset of labor (gestation <37 wk)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el parto no espera el resultado.",
+  "No: la prematurez basta para indicarla.",
+  "Correcta: es una indicación establecida.",
+  "No: la prevención es intraparto."
+ ]
+},
+{
+ "id": "gin-c328",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Estreptococo del grupo B: alergia a penicilina de bajo riesgo",
+ "difficulty": "dificil",
+ "src": "nejm_sgb26",
+ "vignette": "Primigestante portadora de estreptococo B inicia contracciones a las 39 semanas. De niña, la amoxicilina le produjo <span class='hy'>un brote cutáneo sin otras molestias</span>; nunca se estudió. ¿Cuál de estos antibióticos conviene?",
+ "options": [
+  "Cefazolina IV",
+  "Clindamicina IV",
+  "Vancomicina IV",
+  "Eritromicina IV"
+ ],
+ "correct": 0,
+ "whyCorrect": "La cefazolina es profilaxis adecuada; clindamicina y vancomicina son menos eficaces para prevenir la enfermedad de inicio temprano, y la resistencia a macrólidos y lincosamidas es alta.",
+ "pearl": "Alergia no grave: cefazolina antes que clindamicina.",
+ "trap": "Saltar a clindamicina ante cualquier etiqueta de alergia.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, alternativas",
+   "texto": "Although cefazolin can be considered adequate prophylaxis against group B strepto- coccus, clindamycin and vancomycin are not as effective in preventing early-onset disease."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: alternativa adecuada y eficaz.",
+  "No: menos eficaz y con mucha resistencia.",
+  "No: menos eficaz; se reserva.",
+  "No: la resistencia es muy frecuente."
+ ]
+},
+{
+ "id": "gin-c329",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Estreptococo del grupo B: bacteriuria en el embarazo",
+ "difficulty": "residencia",
+ "src": "nejm_sgb26",
+ "vignette": "Gestante a término en trabajo de parto. A las 14 semanas tuvo <span class='hy'>bacteriuria por estreptococo del grupo B</span>, tratada, con urocultivo de control negativo. ¿Qué hace?",
+ "options": [
+  "Tomar cultivo rectovaginal y decidir",
+  "No dar profilaxis porque ya fue tratada",
+  "Pedir prueba molecular antes de decidir",
+  "Dar profilaxis intraparto"
+ ],
+ "correct": 3,
+ "whyCorrect": "Quien tuvo bacteriuria por estreptococo del grupo B en el embarazo se considera colonizada al parto aunque haya recibido tratamiento.",
+ "pearl": "Bacteriuria por estreptococo B equivale a colonización.",
+ "trap": "Creer que tratar la bacteriuria elimina la colonización.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, bacteriuria",
+   "texto": "Even after ap- propriate treatment, pregnant persons with these conditions are considered to be colonized with group B streptococcus at the time of childbirth."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se necesita confirmar.",
+  "No: el tratamiento no erradica la colonización.",
+  "No: ya se considera colonizada.",
+  "Correcta: se asume colonizada."
+ ]
+},
+{
+ "id": "gin-c330",
+ "tipo": "datos",
+ "topic": "Obstetricia · Estreptococo del grupo B: momento del tamizaje",
+ "difficulty": "basica",
+ "src": "nejm_sgb26",
+ "vignette": "Una gestante de 28 semanas pregunta cuándo le tomarán el <span class='hy'>cultivo para estreptococo del grupo B</span>, en un programa de tamizaje universal basado en cultivo. ¿Qué le responde?",
+ "options": [
+  "Entre las 24 y 28 semanas",
+  "A las 36 semanas o después",
+  "Entre las 30 y 32 semanas",
+  "Solo al iniciar el trabajo de parto"
+ ],
+ "correct": 1,
+ "whyCorrect": "El cultivo tomado a las 36 semanas o después es el que mejor refleja la colonización al momento del parto.",
+ "pearl": "Tamizaje desde la semana 36.",
+ "trap": "Tamizar temprano, junto con la curva de glucosa.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, momento",
+   "texto": "vaginal culture for group B streptococcus per- formed at 36 weeks’ gestation or later correlates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: demasiado temprano para predecir.",
+  "Correcta: es el momento que correlaciona.",
+  "No: la colonización puede cambiar después.",
+  "No: no permitiría planear la profilaxis."
+ ]
+},
+{
+ "id": "gin-c331",
+ "tipo": "conducta",
+ "topic": "Obstetricia · Estreptococo del grupo B: hijo previo afectado",
+ "difficulty": "residencia",
+ "src": "nejm_sgb26",
+ "vignette": "Multípara cuyo primer bebé fue hospitalizado por <span class='hy'>meningitis por Streptococcus agalactiae</span> ingresa a término con contracciones. Su hisopado de este control salió negativo. ¿Cuál es la conducta materna?",
+ "options": [
+  "Observar sin antibiótico por cultivo negativo",
+  "Antibiótico solo si aparece fiebre",
+  "Profilaxis intraparto con penicilina",
+  "Repetir el cultivo y decidir luego"
+ ],
+ "correct": 2,
+ "whyCorrect": "El antecedente de un hijo con enfermedad por estreptococo del grupo B es por sí mismo indicación de profilaxis intraparto.",
+ "pearl": "Hijo previo afectado: profilaxis sin mirar el cultivo.",
+ "trap": "Confiar en el cultivo negativo actual.",
+ "cita": [
+  {
+   "donde": "N Engl J Med 2026, enfermedad por estreptococo del grupo B, antecedente",
+   "texto": "Group B streptococcal disease in previous infant"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el antecedente pesa más que el cultivo.",
+  "No: esperar la fiebre es tarde.",
+  "Correcta: indicación independiente del cultivo.",
+  "No: no hace falta otro cultivo."
+ ]
 }
 ],
   "fichas": [
