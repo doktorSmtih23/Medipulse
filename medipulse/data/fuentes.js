@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"natprim_mrsa26", t:"Methicillin-resistant Staphylococcus aureus", r:"Parsons JB, Westgeest AC, Conlon BP, et al. Nat Rev Dis Primers 2026;12:53. doi:10.1038/s41572-026-00729-3", y:2026, k:"review", u:"https://doi.org/10.1038/s41572-026-00729-3"},
   {id:"jaci_drug22", t:"Drug allergy: A 2022 practice parameter update", r:"Khan DA, Banerji A, Blumenthal KG, et al. J Allergy Clin Immunol 2022;150(6):1333-1393. doi:10.1016/j.jaci.2022.08.028", y:2022, k:"guideline", u:"https://doi.org/10.1016/j.jaci.2022.08.028"},
   {id:"ndt_esc_erc26", t:"Learning points for nephrologists from the 2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease", r:"Mayne KJ, ter Maaten JM, Theodorakopoulou M, et al. Nephrol Dial Transplant 2026. doi:10.1093/ndt/gfag214", y:2026, k:"review", u:"https://doi.org/10.1093/ndt/gfag214"},
   {id:"natprim_dnc23", t:"Central neuropathic pain", r:"Rosner J, de Andrade DC, Davis KD, et al. Nat Rev Dis Primers 2023;9:73. doi:10.1038/s41572-023-00484-9", y:2023, k:"review", u:"https://doi.org/10.1038/s41572-023-00484-9"},

@@ -42726,6 +42726,382 @@ MP_CONTENIDO.agregar({
   "No: se pierde con facilidad.",
   "No: no es un mecanismo fiable."
  ]
+},
+{
+ "id": "mi-c1323",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: toma de hemocultivos",
+ "difficulty": "basica",
+ "src": "natprim_mrsa26",
+ "vignette": "Paciente con fiebre y catéter de hemodiálisis en quien se sospecha bacteriemia. ¿Cómo tomas los <span class='hy'>hemocultivos iniciales</span>?",
+ "options": [
+  "Dos sets de punciones distintas",
+  "Un set único con el doble de volumen",
+  "Dos botellas del mismo punzón",
+  "Solo una muestra del catéter"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomiendan dos sets de sitios de punción separados para aumentar la sensibilidad y distinguir contaminación.",
+ "pearl": "Los de control se repiten cada 24 a 48 horas.",
+ "trap": "Confiar en una sola muestra.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Diagnóstico",
+   "texto": "two sets of blood cultures drawn from separate venipuncture sites"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo recomendado.",
+  "No: menor sensibilidad.",
+  "No: no son sitios distintos.",
+  "No: no descarta contaminación."
+ ]
+},
+{
+ "id": "mi-c1324",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: hemocultivos de control",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Se inició vancomicina por bacteriemia por S. aureus resistente a meticilina y el paciente está afebril a las 24 horas. ¿Qué haces con los <span class='hy'>hemocultivos</span>?",
+ "options": [
+  "No repetirlos porque ya está afebril",
+  "Repetirlos cada 24 a 48 horas hasta negativizar",
+  "Repetirlos solo si reaparecen fiebre o hipotensión",
+  "Repetirlos una vez a la semana"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se recomiendan hemocultivos de seguimiento cada 24 a 48 horas hasta documentar la depuración.",
+ "pearl": "La persistencia cambia la duración y la búsqueda de focos.",
+ "trap": "Dar por resuelta la bacteriemia por la mejoría clínica.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Diagnóstico",
+   "texto": "mended every 24–48 h until clearance of bacteraemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la clínica no basta.",
+  "Correcta: documenta la depuración.",
+  "No: se detecta tarde la persistencia.",
+  "No: el intervalo es muy largo."
+ ]
+},
+{
+ "id": "mi-c1325",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: ecocardiograma",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Hombre con bacteriemia por S. aureus a partir de un absceso de piel, <span class='hy'>sin soplo ni fenómenos embólicos</span>. ¿Qué estudio cardíaco indicas?",
+ "options": [
+  "Solo electrocardiograma seriado durante la estancia",
+  "Ninguno porque no tiene soplo",
+  "Ecocardiograma, iniciando por transtorácico",
+  "Tomografía coronaria con contraste"
+ ],
+ "correct": 2,
+ "whyCorrect": "Toda bacteriemia por S. aureus resistente a meticilina requiere ecocardiografía, usualmente transtorácica primero; alrededor del 11 % tiene endocarditis.",
+ "pearl": "La transesofágica se considera si la primera no es diagnóstica.",
+ "trap": "Omitir el eco porque el examen cardíaco es normal.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Imagen",
+   "texto": "all patients with MRSA bacteraemia should undergo echocardiography"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no evalúa las válvulas.",
+  "No: la endocarditis puede ser silente.",
+  "Correcta: es obligatorio.",
+  "No: no es el estudio indicado."
+ ]
+},
+{
+ "id": "mi-c1326",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: qué reduce la mortalidad",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Un hospital quiere disminuir las muertes por bacteriemia por S. aureus. ¿Qué medida <span class='hy'>estandarizada</span> lo ha logrado?",
+ "options": [
+  "Gammaglobulina intravenosa de rutina",
+  "Profilaxis antifúngica en todo caso",
+  "Aislamiento protector prolongado en sala estéril",
+  "Interconsulta obligatoria a infectología"
+ ],
+ "correct": 3,
+ "whyCorrect": "La interconsulta obligatoria con infectología, la ecocardiografía, los hemocultivos de control y el antibiótico adecuado reducen la mortalidad.",
+ "pearl": "Aun así, cerca de una cuarta parte muere en tres meses.",
+ "trap": "Creer que basta con elegir el antibiótico.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Manejo",
+   "texto": "such as mandatory infectious diseases consultation, routine echocardiography, follow-up blood cultures"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está indicada de rutina.",
+  "No: no tiene relación con el germen.",
+  "No: no se ha demostrado.",
+  "Correcta: es una de las medidas."
+ ]
+},
+{
+ "id": "mi-c1327",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: duración no complicada",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus <span class='hy'>no complicada</span>, con foco retirado y depuración rápida. ¿Cuál es la duración estándar del antibiótico?",
+ "options": [
+  "2 semanas",
+  "5 días",
+  "6 semanas",
+  "12 semanas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La duración estándar es de 2 semanas en la no complicada y de 4 a 6 en la complicada.",
+ "pearl": "Menos de 2 semanas se asocia a recaída en estudios observacionales.",
+ "trap": "Tratarla como otras bacteriemias de curso corto.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Tratamiento",
+   "texto": "Standard durations of therapy are typically 4–6 weeks for compli- cated SAB and 2 weeks for uncomplicated SAB"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el estándar.",
+  "No: se asocia a recaída.",
+  "No: es para la complicada.",
+  "No: excede lo necesario."
+ ]
+},
+{
+ "id": "mi-c1328",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: vigilancia de vancomicina",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Paciente con bacteriemia tratado con vancomicina. ¿Qué <span class='hy'>meta farmacocinética</span> se recomienda para ajustar la dosis?",
+ "options": [
+  "Área bajo la curva sobre la CIM",
+  "Nivel valle entre 15 y 20 mg/L",
+  "Nivel pico una hora tras la dosis",
+  "Dosis fija sin medir niveles"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se recomienda apuntar al área bajo la curva sobre la CIM, que busca eficacia con menor nefrotoxicidad que la guía por valle.",
+ "pearl": "La CIM se mide por microdilución en caldo.",
+ "trap": "Seguir ajustando solo por el valle.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Vancomicina",
+   "texto": "recommend targeting a ratio of the area under the vancomycin concentration–time curve (AUC)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la meta vigente.",
+  "No: esa vigilancia fue reemplazada.",
+  "No: no guía la terapia.",
+  "No: es un fármaco de estrecho margen."
+ ]
+},
+{
+ "id": "mi-c1329",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: linezolid y catéter",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus relacionada con <span class='hy'>catéter</span>. Se propone linezolid oral por su buena biodisponibilidad. ¿Qué respondes?",
+ "options": [
+  "Es la primera elección cuando se busca la vía oral",
+  "No usarlo: hay una alerta de mayor mortalidad",
+  "Es superior a vancomicina en bacteriemia",
+  "Basta con agregarlo por tres días"
+ ],
+ "correct": 1,
+ "whyCorrect": "En infecciones relacionadas con catéter hubo más muertes con linezolid, lo que motivó una alerta de la FDA; no es primera línea.",
+ "pearl": "Sí tiene indicación en neumonía y piel.",
+ "trap": "Elegirlo solo por la biodisponibilidad oral.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Oxazolidinonas",
+   "texto": "prompting an FDA warning against the use for linezolid for catheter-related BSIs."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: su papel es controvertido.",
+  "Correcta: existe esa alerta.",
+  "No: no se demostró.",
+  "No: no hay ese esquema."
+ ]
+},
+{
+ "id": "mi-c1330",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: terapia combinada",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Un colega propone sumar un <span class='hy'>segundo antibiótico</span> de rutina a la vancomicina en bacteriemia por S. aureus resistente a meticilina. ¿Qué muestra la evidencia?",
+ "options": [
+  "Acorta el tratamiento a una semana",
+  "Reduce a la mitad la mortalidad a 90 días",
+  "Sin mejoría clara en desenlaces clínicos",
+  "Evita toda toxicidad renal"
+ ],
+ "correct": 2,
+ "whyCorrect": "Algunos ensayos reducen la bacteriemia persistente, pero no hay evidencia clara de mejores desenlaces clínicos; puede aumentar toxicidad.",
+ "pearl": "La combinación puede usarse como rescate o en casos seleccionados.",
+ "trap": "Confundir un desenlace microbiológico con uno clínico.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Combinación",
+   "texto": "there is no clear evidence that combination therapy improves clinically meaningful outcomes in MRSA bacteraemia."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se ha demostrado.",
+  "No: no hay tal reducción.",
+  "Correcta: no está demostrado.",
+  "No: puede aumentar el daño."
+ ]
+},
+{
+ "id": "mi-c1331",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: gentamicina adyuvante",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Se plantea agregar <span class='hy'>gentamicina a dosis baja</span> a la terapia de una bacteriemia por S. aureus. ¿Cuál es el riesgo descrito?",
+ "options": [
+  "Prolongación grave del PT",
+  "Síndrome serotoninérgico",
+  "Neumonía eosinofílica",
+  "Lesión renal aguda"
+ ],
+ "correct": 3,
+ "whyCorrect": "La combinación con gentamicina en dosis baja se ha relacionado con lesión renal aguda.",
+ "pearl": "Rifampicina se asocia a hepatotoxicidad.",
+ "trap": "Creer que la dosis baja es inocua.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Combinación",
+   "texto": "includ- ing acute kidney injury with adjunctive low-dose gentamicin"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el efecto descrito.",
+  "No: corresponde a linezolid.",
+  "No: se asocia a daptomicina.",
+  "Correcta: es la toxicidad descrita."
+ ]
+},
+{
+ "id": "mi-c1332",
+ "tipo": "datos",
+ "topic": "Infectología · Bacteriemia por S. aureus: resistencia a daptomicina",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "¿Qué escenario aumenta el riesgo de <span class='hy'>resistencia emergente a daptomicina</span> durante el tratamiento?",
+ "options": [
+  "Depuración en el primer hemocultivo",
+  "Bacteriemia persistente con foco sin controlar",
+  "Infección de piel drenada por completo",
+  "Dosis altas ajustadas al peso desde el primer día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se asocian bacteriemia persistente, aislamiento VISA, control inadecuado del foco y dosis insuficiente.",
+ "pearl": "El control del foco es parte del tratamiento.",
+ "trap": "Atribuir el fracaso solo al fármaco.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Daptomicina",
+   "texto": "Risk factors for treatment-emergent resistance include persistent MRSA bacteraemia"
+  },
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Daptomicina",
+   "texto": "inadequate source control"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un escenario favorable.",
+  "Correcta: reúne dos factores.",
+  "No: es de bajo riesgo.",
+  "No: el riesgo es con dosis insuficiente."
+ ]
+},
+{
+ "id": "mi-c1333",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: paso a vía oral",
+ "difficulty": "dificil",
+ "src": "natprim_mrsa26",
+ "vignette": "Bacteriemia por S. aureus <span class='hy'>resistente a meticilina</span> ya estable. Se quiere pasar a vía oral citando ensayos de terapia oral. ¿Cuál es la objeción?",
+ "options": [
+  "La vía oral solo sirve en endocarditis",
+  "Los ensayos demostraron mayor mortalidad",
+  "Esos ensayos casi no incluyeron SARM",
+  "No existe antibiótico oral activo"
+ ],
+ "correct": 2,
+ "whyCorrect": "La evidencia de paso a vía oral proviene casi por completo de S. aureus sensible a meticilina.",
+ "pearl": "No deben extraerse conclusiones para SARM todavía.",
+ "trap": "Extrapolar resultados de sensibles a resistentes.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Vía oral",
+   "texto": "the evidence supporting these practices is almost entirely limited to MSSA"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: también sirve en otras.",
+  "No: no se mostró eso.",
+  "Correcta: es la limitación.",
+  "No: sí existen opciones."
+ ]
+},
+{
+ "id": "mi-c1334",
+ "tipo": "conducta",
+ "topic": "Infectología · Bacteriemia por S. aureus: absceso cutáneo",
+ "difficulty": "residencia",
+ "src": "natprim_mrsa26",
+ "vignette": "Joven con <span class='hy'>absceso</span> no complicado en una zona con alta prevalencia de SARM adquirido en la comunidad. ¿Qué manejo da mejores tasas de curación?",
+ "options": [
+  "Vancomicina intravenosa en manejo ambulatorio",
+  "Solo drenaje sin antibiótico",
+  "Cefalexina sin drenaje",
+  "Drenaje más trimetoprim-sulfametoxazol"
+ ],
+ "correct": 3,
+ "whyCorrect": "En alta prevalencia, sumar trimetoprim-sulfametoxazol al drenaje logra más curación y menos recurrencias que el drenaje solo.",
+ "pearl": "También se reducen infecciones en convivientes.",
+ "trap": "Dar un betalactámico que no cubre SARM.",
+ "cita": [
+  {
+   "donde": "SARM (Nature Reviews Disease Primers, 2026), Piel",
+   "texto": "trimethoprim–sulfamethoxazole experienced higher cure rates and lower rates of subsequent surgical drainage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es excesiva.",
+  "No: cura menos.",
+  "No: no cubre SARM.",
+  "Correcta: es lo demostrado."
+ ]
 }
 ],
   "fichas": [
