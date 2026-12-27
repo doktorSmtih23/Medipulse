@@ -2449,6 +2449,138 @@ MP_CONTENIDO.agregar({
   "No: no hay datos de nueva exposición.",
   "No: no hay desnutrición ni alcoholismo."
  ]
+},
+{
+ "id": "tox-c76",
+ "tipo": "conducta",
+ "topic": "Cianuro en inhalación de humo · antídoto de elección",
+ "difficulty": "residencia",
+ "src": "jacepo_hcn26",
+ "vignette": "Mujer rescatada de un <span class='hy'>incendio en un espacio cerrado</span>, con hollín en la boca, confusión, hipotensión y lactato muy alto. Ya recibe oxígeno al 100 %. ¿Qué agregas?",
+ "options": [
+  "Azul de metileno intravenoso",
+  "Nitrito de sodio intravenoso",
+  "Hidroxocobalamina intravenosa",
+  "Atropina y pralidoxima"
+ ],
+ "correct": 2,
+ "whyCorrect": "La sospecha de cianuro por humo se trata con oxígeno al 100 % y antídoto oportuno; la hidroxocobalamina es el preferido.",
+ "pearl": "Incendio cerrado + alteración mental + lactato alto: pensar en cianuro.",
+ "trap": "Atribuir todo el cuadro al monóxido y no dar antídoto.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: antídoto",
+   "texto": "Hydroxocobalamin remains the preferred antidote for suspected cyanide poisoning"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: trata la metahemoglobinemia.",
+  "No: induce metahemoglobinemia y empeora el transporte.",
+  "Correcta: es el antídoto preferido ante la sospecha.",
+  "No: son para intoxicación por organofosforados."
+ ]
+},
+{
+ "id": "tox-c77",
+ "tipo": "conducta",
+ "topic": "Cianuro en inhalación de humo · coexistencia con monóxido",
+ "difficulty": "dificil",
+ "src": "jacepo_hcn26",
+ "vignette": "Bombero con inhalación de humo, <span class='hy'>carboxihemoglobina elevada</span> y sospecha de cianuro. ¿Por qué prefieres hidroxocobalamina a los nitritos?",
+ "options": [
+  "Actúa al convertir el cianuro en tiocianato en el hígado",
+  "Desplaza al monóxido de la hemoglobina más rápido que el oxígeno",
+  "Permite suspender el oxígeno una vez termina la infusión",
+  "No genera metahemoglobina y conserva el transporte de oxígeno"
+ ],
+ "correct": 3,
+ "whyCorrect": "A diferencia de los antídotos antiguos, no induce metahemoglobinemia, así que no reduce aún más el transporte de oxígeno ya afectado por el monóxido.",
+ "pearl": "Con monóxido asociado, evitar antídotos que formen metahemoglobina.",
+ "trap": "Sumar metahemoglobinemia a una hipoxia ya establecida.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: transporte",
+   "texto": "Unlike older antidotes, hydroxocobalamin does not induce methemoglobinemia and thus preserves oxygen-carrying capacity, even in patients with concomitant carbon monoxide (CO) poisoning."
+  },
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: mecanismo",
+   "texto": "This cobalt-containing compound binds HCN to form cyanocobalamin, which is excreted in urine."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se une al cianuro y forma cianocobalamina.",
+  "No: no actúa sobre la carboxihemoglobina.",
+  "No: el oxígeno se mantiene.",
+  "Correcta: es la ventaja descrita."
+ ]
+},
+{
+ "id": "tox-c78",
+ "tipo": "datos",
+ "topic": "Cianuro en inhalación de humo · dosis en el adulto",
+ "difficulty": "residencia",
+ "src": "jacepo_hcn26",
+ "vignette": "Adulto con sospecha de intoxicación por cianuro tras un incendio. ¿Cuál es la <span class='hy'>dosis inicial</span> de hidroxocobalamina?",
+ "options": [
+  "1 g intravenoso en bolo",
+  "2,5 g intravenosos en 5 minutos",
+  "5 g intravenosos en 15 minutos",
+  "15 g intravenosos en 24 horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La dosis del adulto es 5 g intravenosos en 15 minutos; puede repetirse 5 g según la gravedad y la respuesta.",
+ "pearl": "Hidroxocobalamina: 5 g en 15 minutos, repetible.",
+ "trap": "Confundirla con la dosis de vitamina B12 para anemia.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: dosis",
+   "texto": "For adults: 5 gm IV over 15 minutes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es una cifra menor que la indicada.",
+  "No: es la mitad de la dosis inicial.",
+  "Correcta: es la dosis inicial del adulto.",
+  "No: no es la forma de administrarla."
+ ]
+},
+{
+ "id": "tox-c79",
+ "tipo": "diagnostico",
+ "topic": "Cianuro en inhalación de humo · efectos esperados",
+ "difficulty": "basica",
+ "src": "jacepo_hcn26",
+ "vignette": "Tras el antídoto para cianuro, el paciente tiene <span class='hy'>orina y piel rojizas</span>, sin hipotensión ni broncoespasmo. ¿Qué explica el hallazgo?",
+ "options": [
+  "Coloración esperada por la hidroxocobalamina",
+  "Hemólisis intravascular por el antídoto",
+  "Rabdomiólisis por la quemadura",
+  "Anafilaxia en fase inicial"
+ ],
+ "correct": 0,
+ "whyCorrect": "La cromaturia y la coloración de la piel son efectos esperados y transitorios; el color puede además interferir con pruebas colorimétricas.",
+ "pearl": "Tomar las muestras de laboratorio antes del antídoto si es posible.",
+ "trap": "Interpretar la coloración como una reacción grave.",
+ "cita": [
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: esperado",
+   "texto": "Expected AEs included chromaturia and skin discoloration"
+  },
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: laboratorio",
+   "texto": "Interference with colorimetric interpretation of certain laboratory tests due to the deep red color"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es un efecto conocido y transitorio.",
+  "No: no es un efecto descrito del antídoto.",
+  "No: no explica la piel rojiza tras el antídoto.",
+  "No: no hay hipotensión ni broncoespasmo."
+ ]
 }
 ],
   "fichas": [],

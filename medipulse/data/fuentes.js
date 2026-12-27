@@ -4,6 +4,9 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jacepo_hcn26", t:"Intravenous Hydroxocobalamin for Cyanide Poisoning From Smoke Inhalation: A Comprehensive Scoping Review (Dunne R et al.; financiada por el fabricante)", r:"JACEP Open 2026;7:100340 · doi:10.1016/j.acepjo.2026.100340", y:2026, k:"review"},
+  {id:"scirep_bruc24", t:"A systematic review and meta-analysis of comparative clinical studies on antibiotic treatment of brucellosis (Maduranga S et al.)", r:"Scientific Reports 2024;14:19037 · doi:10.1038/s41598-024-69669-w", y:2024, k:"review"},
+  {id:"annmed_bruc23", t:"Brucellosis: epidemiology, pathogenesis, diagnosis and treatment: a comprehensive review (Qureshi KA et al.)", r:"Annals of Medicine 2023;55:2295398 · doi:10.1080/07853890.2023.2295398", y:2023, k:"article"},
   {id:"jcm_co24", t:"Carbon Monoxide Poisoning: From Occupational Health to Emergency Medicine (Savioli G et al.)", r:"Journal of Clinical Medicine 2024;13:2466 · doi:10.3390/jcm13092466", y:2024, k:"article"},
   {id:"bsr_sjogren25", t:"British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease (Price EJ et al.)", r:"Rheumatology 2025;64:409-439 · doi:10.1093/rheumatology/keae152", y:2025, k:"guideline"},
   {id:"extrip_eg23", t:"Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup (Ghannoum M et al.)", r:"Critical Care 2023;27:56 · doi:10.1186/s13054-022-04227-2", y:2023, k:"guideline"},
