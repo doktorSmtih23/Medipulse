@@ -11204,6 +11204,196 @@ MP_CONTENIDO.agregar({
   "Correcta: es la discordancia de la definición.",
   "No: es muy superior al umbral."
  ]
+},
+{
+ "id": "gin-c344",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: cirugía del endometrioma",
+ "difficulty": "residencia",
+ "src": "eshre_endo22",
+ "vignette": "Mujer de 29 años con <span class='hy'>endometrioma ovárico de 6 cm</span> y dolor que no cede con tratamiento hormonal; se decide operar. ¿Qué técnica reduce más la recurrencia y el dolor?",
+ "options": [
+  "Quistectomía con extracción de la cápsula",
+  "Drenaje y coagulación de la cápsula",
+  "Punción y aspiración guiada por ecografía",
+  "Ooforectomía del lado comprometido"
+ ],
+ "correct": 0,
+ "whyCorrect": "Al operar un endometrioma se debe hacer quistectomía en lugar de drenaje y coagulación, porque reduce la recurrencia del quiste y del dolor.",
+ "pearl": "Endometrioma que se opera: quistectomía, no drenaje.",
+ "trap": "Drenar y coagular por parecer más conservador.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: quistectomía",
+   "texto": "clinicians should perform cystectomy instead of drainage and coagulation, as cystectomy reduces recurrence of endometrioma and endometriosis-associated pain"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: menor recurrencia y menos dolor.",
+  "No: recidiva con más frecuencia.",
+  "No: el quiste se vuelve a llenar.",
+  "No: es excesiva en una mujer joven."
+ ]
+},
+{
+ "id": "gin-c345",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: infertilidad y supresión ovárica",
+ "difficulty": "residencia",
+ "src": "eshre_endo22",
+ "vignette": "Pareja que busca embarazo hace 18 meses. Ella tiene <span class='hy'>endometriosis</span> y pide un análogo de GnRH durante 6 meses \"para quedar embarazada más fácil\". ¿Qué respondes?",
+ "options": [
+  "No indicarlo: no mejora la fertilidad",
+  "Indicarlo y suspenderlo antes de concebir",
+  "Cambiarlo por anticonceptivos continuos",
+  "Indicarlo junto con letrozol diario"
+ ],
+ "correct": 0,
+ "whyCorrect": "En mujeres infértiles con endometriosis no se debe prescribir supresión ovárica para mejorar la fertilidad.",
+ "pearl": "Infertilidad: la supresión hormonal no ayuda a concebir.",
+ "trap": "Retrasar el embarazo con tratamiento hormonal sin beneficio.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: supresión",
+   "texto": "In infertile women with endometriosis, clinicians should not prescribe ovarian suppression treatment to improve fertility"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: solo retrasa la búsqueda.",
+  "No: tampoco ofrece beneficio reproductivo.",
+  "No: también suprime la ovulación.",
+  "No: no mejora la fertilidad en este contexto."
+ ]
+},
+{
+ "id": "gin-c346",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: endometrioma antes de reproducción asistida",
+ "difficulty": "dificil",
+ "src": "eshre_endo22",
+ "vignette": "Mujer de 36 años que va a <span class='hy'>fertilización in vitro</span>. Tiene un endometrioma de 3 cm, asintomático, y reserva ovárica limítrofe. ¿Qué haces con el quiste?",
+ "options": [
+  "No operarlo de rutina antes del procedimiento",
+  "Quistectomía antes de iniciar la estimulación",
+  "Drenaje y coagulación dos meses antes",
+  "Ooforectomía unilateral preventiva"
+ ],
+ "correct": 0,
+ "whyCorrect": "No se recomienda operar de rutina el endometrioma antes de la reproducción asistida para mejorar la tasa de nacido vivo: no hay beneficio y la cirugía probablemente afecta la reserva ovárica.",
+ "pearl": "Endometrioma asintomático antes de FIV: no operar de rutina.",
+ "trap": "Operar para mejorar el resultado y perder reserva ovárica.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: reproducción asistida",
+   "texto": "surgery for ovarian endometrioma prior to ART to improve live birth rates, as the current evidence shows no benefit and surgery is likely to have a negative impact on ovarian reserve"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: evita dañar la reserva sin beneficio.",
+  "No: se reserva para dolor o acceso a los folículos.",
+  "No: recidiva y tampoco mejora el resultado.",
+  "No: reduce aún más la reserva."
+ ]
+},
+{
+ "id": "gin-c347",
+ "tipo": "datos",
+ "topic": "Ginecología · Endometriosis: prevención de recurrencia del dolor",
+ "difficulty": "avanzada",
+ "src": "eshre_endo22",
+ "vignette": "Mujer operada por endometriosis que no desea embarazo. Para <span class='hy'>prevenir la recurrencia de la dismenorrea</span> se indica un SIU de levonorgestrel o un anticonceptivo combinado. ¿Durante cuánto tiempo como mínimo?",
+ "options": [
+  "3 a 6 meses",
+  "6 a 12 meses",
+  "18 a 24 meses",
+  "48 a 60 meses"
+ ],
+ "correct": 2,
+ "whyCorrect": "Se recomienda considerar el uso posoperatorio del SIU de levonorgestrel o de un anticonceptivo combinado por al menos 18 a 24 meses como prevención secundaria de la dismenorrea.",
+ "pearl": "Posoperatorio sin deseo de embarazo: hormonal por 18 a 24 meses o más.",
+ "trap": "Suspender la supresión a los pocos meses.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: posoperatorio",
+   "texto": "postoperative use of a LNG-IUS system (52 mg) or a combined hormonal contraceptive for at least 18–24 months for the secondary prevention of endometriosis-associated dysmenorrhoea"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es demasiado corto.",
+  "No: sigue siendo insuficiente.",
+  "Correcta: es la duración mínima sugerida.",
+  "No: excede el mínimo planteado."
+ ]
+},
+{
+ "id": "gin-c348",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: dolor refractario",
+ "difficulty": "dificil",
+ "src": "eshre_endo22",
+ "vignette": "Mujer con endometriosis y dolor que <span class='hy'>persiste pese a progestágenos, análogos de GnRH y dos cirugías</span>. ¿Qué grupo farmacológico se recomienda en este escenario?",
+ "options": [
+  "Inhibidores de la aromatasa",
+  "Antifibrinolíticos orales",
+  "Moduladores del CA-125",
+  "Antibióticos de amplio espectro"
+ ],
+ "correct": 0,
+ "whyCorrect": "En dolor refractario a otros tratamientos médicos o quirúrgicos se recomiendan los inhibidores de la aromatasa, que pueden combinarse con anticonceptivos, progestágenos o análogos de GnRH.",
+ "pearl": "Endometriosis refractaria: inhibidor de aromatasa combinado.",
+ "trap": "Repetir cirugías sin probar otra línea médica.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: aromatasa",
+   "texto": "In women with endometriosis-associated pain refractory to other medical or surgical treatment, it is recommended to prescribe aromatase inhibitors"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: reducen el dolor refractario.",
+  "No: tratan el sangrado, no la endometriosis.",
+  "No: no es un grupo terapéutico.",
+  "No: la enfermedad no es infecciosa."
+ ]
+},
+{
+ "id": "gin-c349",
+ "tipo": "conducta",
+ "topic": "Ginecología · Endometriosis: terapia hormonal en la menopausia",
+ "difficulty": "avanzada",
+ "src": "eshre_endo22",
+ "vignette": "Mujer de 49 años con <span class='hy'>antecedente de endometriosis</span> e histerectomía con salpingooforectomía bilateral, ahora con oleadas de calor intensas. ¿Qué debes evitar?",
+ "options": [
+  "Esquema de estrógeno solo",
+  "Terapia combinada de estrógeno y progestágeno",
+  "Tratamiento no hormonal de las oleadas",
+  "Seguimiento periódico de la densidad ósea"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la posmenopausia con antecedente de endometriosis se deben evitar los esquemas de estrógeno solo por un posible mayor riesgo de transformación maligna; puede considerarse terapia combinada.",
+ "pearl": "Antecedente de endometriosis: no dar estrógeno solo, aun sin útero.",
+ "trap": "Aplicar la regla general de estrógeno solo tras histerectomía.",
+ "cita": [
+  {
+   "donde": "Guía ESHRE de endometriosis: estrógeno solo",
+   "texto": "Clinicians should avoid prescribing oestrogen-only regimens for the treatment of vasomotor symptoms in postmenopausal women with a history of endometriosis"
+  },
+  {
+   "donde": "Guía ESHRE de endometriosis: combinada",
+   "texto": "Clinicians may consider combined menopausal hormone therapy for the treatment of postmenopausal symptoms in women"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es lo que se debe evitar.",
+  "No: es la opción que puede considerarse.",
+  "No: es una alternativa válida.",
+  "No: es un cuidado razonable."
+ ]
 }
 ],
   "fichas": [
