@@ -10827,6 +10827,130 @@ MP_CONTENIDO.agregar({
   "No: la evidencia de beneficio es débil.",
   "No: no es una infección."
  ]
+},
+{
+ "id": "cir-c347",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: estudio inicial",
+ "difficulty": "basica",
+ "src": "afp_cext26",
+ "vignette": "Niño de 4 años asintomático; la madre cree que <span class='hy'>se tragó un juguete metálico</span>. ¿Con qué estudio empieza?",
+ "options": [
+  "Tomografía con contraste",
+  "Radiografía simple",
+  "Ecografía de abdomen",
+  "Endoscopia diagnóstica"
+ ],
+ "correct": 1,
+ "whyCorrect": "El diagnóstico empieza con radiografía simple, que es la más sensible para objetos metálicos.",
+ "pearl": "Sospecha de cuerpo extraño metálico: radiografía simple primero.",
+ "trap": "Llevar a endoscopia sin localizar el objeto.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), diagnóstico",
+   "texto": "Diagnosis should begin with plain radiography because it is most sensitive for metallic objects"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: irradia más y no es el primer paso.",
+  "Correcta: localiza el objeto metálico.",
+  "No: no es la prueba para metales.",
+  "No: se decide después de localizarlo."
+ ]
+},
+{
+ "id": "cir-c348",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: pila de botón, medida puente",
+ "difficulty": "dificil",
+ "src": "afp_cext26",
+ "vignette": "Niña de 3 años que tragó una <span class='hy'>pila de botón</span> hace una hora, alojada en el esófago. Mientras se organiza la endoscopia urgente, ¿qué puede darse?",
+ "options": [
+  "Carbón activado",
+  "Jarabe para inducir vómito",
+  "Miel por vía oral",
+  "Un vaso de leche con antiácido"
+ ],
+ "correct": 2,
+ "whyCorrect": "La pila de botón es una emergencia por el daño tisular rápido; la miel o el sucralfato pueden usarse como tratamiento puente, sin retrasar la endoscopia.",
+ "pearl": "Pila en esófago: miel (mayor de un año) mientras llega la endoscopia.",
+ "trap": "Inducir el vómito o esperar a que la pila pase sola.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), pila de botón",
+   "texto": "honey or sucralfate can be used as interim treatment before emergent EGD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no neutraliza la lesión y dificulta la visión.",
+  "No: expone de nuevo la mucosa y arriesga aspiración.",
+  "Correcta: es la medida puente descrita.",
+  "No: no hay respaldo y no frena el daño."
+ ]
+},
+{
+ "id": "cir-c349",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: moneda en esófago proximal",
+ "difficulty": "residencia",
+ "src": "afp_cext26",
+ "vignette": "Preescolar que rechaza los sólidos tras jugar con dinero. Se confirma una <span class='hy'>moneda alojada en la parte alta del esófago</span>. ¿Qué plan es el indicado?",
+ "options": [
+  "Cirugía abierta de entrada",
+  "Observación en casa una semana",
+  "Laxante y control de las heces",
+  "Extracción por endoscopia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Las monedas a menudo pasan solas, pero las grandes o alojadas proximalmente en niños pequeños pueden requerir endoscopia.",
+ "pearl": "Moneda alta y con síntomas en un niño pequeño: endoscopia.",
+ "trap": "Aplicar la observación de una moneda gástrica a una esofágica sintomática.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), monedas",
+   "texto": "large or proximally lodged coins in young children may require EGD"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la endoscopia la resuelve antes.",
+  "No: eso vale para la que ya llegó al estómago.",
+  "No: no moviliza una moneda impactada.",
+  "Correcta: está alta y produce síntomas."
+ ]
+},
+{
+ "id": "cir-c350",
+ "tipo": "conducta",
+ "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: impactación de alimento",
+ "difficulty": "residencia",
+ "src": "afp_cext26",
+ "vignette": "Adolescente que desde una comida <span class='hy'>no puede tragar ni la saliva</span>; se sospecha impactación de carne en el esófago. ¿Qué conducta corresponde?",
+ "options": [
+  "Endoscopia de emergencia",
+  "Radiografía de control en 24 horas",
+  "Dieta líquida y cita ambulatoria",
+  "Inhibidor de bomba y observación"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las impactaciones de alimento y los objetos absorbentes requieren endoscopia de emergencia porque tienden a obstruir el esófago.",
+ "pearl": "Bolo impactado con sialorrea: endoscopia ya.",
+ "trap": "Esperar el paso espontáneo con el paciente sin manejar su saliva.",
+ "cita": [
+  {
+   "donde": "Revisión de ingestión de cuerpos extraños en niños (Am Fam Physician 2026), impactación",
+   "texto": "Food impactions and absorptive objects also require emergent EGD because of their propensity to obstruct the esophagus"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: hay obstrucción y riesgo de aspiración.",
+  "No: el retraso aumenta el daño.",
+  "No: no puede tragar líquidos.",
+  "No: no desimpacta el bolo."
+ ]
 }
 ],
   "fichas": [

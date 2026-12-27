@@ -53440,6 +53440,130 @@ MP_CONTENIDO.agregar({
   "No: el riesgo de complicación es bajo.",
   "Correcta: material vegetal y compromiso central."
  ]
+},
+{
+ "id": "mi-c1657",
+ "tipo": "datos",
+ "topic": "Hematología · Adenopatías en el adulto: localización sospechosa",
+ "difficulty": "basica",
+ "src": "afp_linfa25",
+ "vignette": "Adulto con una adenopatía aislada. ¿Cuál localización aumenta la <span class='hy'>sospecha de malignidad</span>?",
+ "options": [
+  "Inguinal superficial",
+  "Submandibular",
+  "Supraclavicular",
+  "Cervical anterior"
+ ],
+ "correct": 2,
+ "whyCorrect": "Aunque la adenopatía localizada suele ser benigna, puede corresponder a infección o cáncer, sobre todo si compromete ganglios epitrocleares o supraclaviculares.",
+ "pearl": "Ganglio supraclavicular o epitroclear: estudiar.",
+ "trap": "Tratar todo ganglio aislado como reactivo.",
+ "cita": [
+  {
+   "donde": "Revisión de adenopatías (Am Fam Physician 2025), localización",
+   "texto": "particularly if epitrochlear or supraclavicular nodes are affected"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es frecuente en personas sanas.",
+  "No: suele ser reactiva a focos orales.",
+  "Correcta: es una región de alto riesgo.",
+  "No: suele acompañar infecciones virales."
+ ]
+},
+{
+ "id": "mi-c1658",
+ "tipo": "conducta",
+ "topic": "Hematología · Adenopatías en el adulto: persistencia",
+ "difficulty": "residencia",
+ "src": "afp_linfa25",
+ "vignette": "Hombre de 40 años con adenopatía cervical <span class='hy'>desde hace seis semanas</span>, sin foco infeccioso evidente. ¿Qué hace?",
+ "options": [
+  "Enviar a radioterapia del cuello",
+  "Observar otros tres meses sin estudios",
+  "Iniciar un ciclo corto de corticoide oral",
+  "Pedir laboratorios e imagen dirigidos"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando la adenopatía persiste más de cuatro semanas o hay síntomas sistémicos, deben pedirse imagen y laboratorios apropiados (hemograma, PCR, VSG, estudio de tuberculosis).",
+ "pearl": "Más de cuatro semanas: se estudia.",
+ "trap": "Seguir esperando pasado el mes.",
+ "cita": [
+  {
+   "donde": "Revisión de adenopatías (Am Fam Physician 2025), estudio",
+   "texto": "When lymphadenopathy persists beyond four weeks or is accompanied by systemic symptoms, imaging and appropriate laboratory studies"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay diagnóstico que lo justifique.",
+  "No: retrasa un posible diagnóstico.",
+  "No: puede enmascarar un linfoma.",
+  "Correcta: supera el plazo de observación."
+ ]
+},
+{
+ "id": "mi-c1659",
+ "tipo": "conducta",
+ "topic": "Hematología · Adenopatías en el adulto: corticoides antes del diagnóstico",
+ "difficulty": "dificil",
+ "src": "afp_linfa25",
+ "vignette": "Paciente con ganglios duros y adheridos, fiebre y pérdida de peso, aún sin biopsia. El residente propone <span class='hy'>prednisona para bajar la inflamación</span>. ¿Qué responde?",
+ "options": [
+  "Darla solo si la proteína C reactiva está alta",
+  "Darla por cinco días y luego tomar la biopsia",
+  "Evitarla: puede ocultar el diagnóstico histológico",
+  "Darla junto con un antibiótico oral de amplio espectro"
+ ],
+ "correct": 2,
+ "whyCorrect": "Los corticosteroides deben evitarse porque pueden enmascarar el diagnóstico histológico de linfoma u otra neoplasia.",
+ "pearl": "Sin biopsia, sin corticoide.",
+ "trap": "Buscar alivio rápido y perder la oportunidad diagnóstica.",
+ "cita": [
+  {
+   "donde": "Revisión de adenopatías (Am Fam Physician 2025), corticoides",
+   "texto": "Corticosteroids should be avoided because they can mask the histologic diagnosis of lymphoma or other malignancy"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el reactante no cambia el riesgo.",
+  "No: puede alterar la muestra.",
+  "Correcta: preserva el rendimiento de la biopsia.",
+  "No: el antibiótico no anula ese efecto."
+ ]
+},
+{
+ "id": "mi-c1660",
+ "tipo": "diagnostico",
+ "topic": "Medicina del Deporte · Enfermedad por calor: imitadores del golpe de calor",
+ "difficulty": "dificil",
+ "src": "afp_calor26",
+ "vignette": "Corredora que colapsa al final de una maratón con confusión y vómito. Bebió grandes cantidades de agua y su <span class='hy'>temperatura rectal es casi normal</span>. ¿Qué sospecha?",
+ "options": [
+  "Edema por calor",
+  "Golpe de calor por esfuerzo",
+  "Calambres por calor",
+  "Hiponatremia asociada al ejercicio"
+ ],
+ "correct": 3,
+ "whyCorrect": "La hiponatremia grave asociada al ejercicio y el colapso asociado al rasgo falciforme pueden simular un golpe de calor, pero exigen un tratamiento diferente.",
+ "pearl": "Confusión tras beber mucho y sin hipertermia: medir sodio.",
+ "trap": "Asumir golpe de calor sin medir temperatura central ni sodio.",
+ "cita": [
+  {
+   "donde": "Revisión de enfermedades por calor (Am Fam Physician 2026), diagnóstico diferencial",
+   "texto": "because they can mimic heat stroke but require different treatments"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un cuadro leve sin confusión.",
+  "No: cursa con hipertermia central marcada.",
+  "No: no alteran el estado de conciencia.",
+  "Correcta: el exceso de agua y la temperatura la apoyan."
+ ]
 }
 ],
   "fichas": [

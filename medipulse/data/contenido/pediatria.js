@@ -16997,6 +16997,41 @@ MP_CONTENIDO.agregar({
   "No: no es la prueba inicial.",
   "No: aporta poco en apendicitis."
  ]
+},
+{
+ "id": "ped-c524",
+ "tipo": "conducta",
+ "topic": "Urgencias pediátricas · Ahogamiento: prevención",
+ "difficulty": "residencia",
+ "src": "afp_ahog26",
+ "vignette": "Padres de un niño de 2 años preguntan cómo <span class='hy'>prevenir el ahogamiento</span> en la piscina de la casa. ¿Qué medida recomienda?",
+ "options": [
+  "Clases de natación como única medida de protección",
+  "Flotadores inflables en los brazos sin un adulto presente",
+  "Cerca que rodee la piscina y supervisión al alcance",
+  "Vigilancia desde una ventana mientras juega"
+ ],
+ "correct": 2,
+ "whyCorrect": "Las medidas con respaldo incluyen cercar la piscina, usar dispositivos de flotación ajustados, supervisión atenta (al alcance de la mano en quien no nada) y clases de natación en mayores de un año.",
+ "pearl": "Cerca cerrada y adulto al alcance de la mano.",
+ "trap": "Confiar en una sola medida, sobre todo en la natación.",
+ "cita": [
+  {
+   "donde": "Revisión de ahogamiento (Am Fam Physician 2026), prevención",
+   "texto": "Evidence-supported methods include enclosed pool fencing"
+  },
+  {
+   "donde": "Revisión de ahogamiento (Am Fam Physician 2026), prevención",
+   "texto": "attentive supervision of children (including touch supervision for nonswimmers)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es complemento, no basta por sí sola.",
+  "No: no sustituyen la supervisión.",
+  "Correcta: combina barrera y supervisión.",
+  "No: no permite intervenir a tiempo."
+ ]
 }
 ],
   "fichas": [

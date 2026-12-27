@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"afp_ahog26", t:"Prevention and treatment of drowning (Mott TF et al.)", r:"American Family Physician 2026;114(5):506-512 · PMID 43062857", y:2026, k:"review"},
+  {id:"afp_calor26", t:"Heat-related illnesses (Gauer RL et al.)", r:"American Family Physician 2026;113(4):369-381 · PMID 42101601", y:2026, k:"review"},
+  {id:"afp_linfa25", t:"Lymphadenopathy: evaluation and differential diagnosis (Falk N et al.)", r:"American Family Physician 2025;112(3):286-293 · PMID 40961306", y:2025, k:"review"},
+  {id:"afp_cext26", t:"Foreign body ingestion in children (Valerio C, Williamson R)", r:"American Family Physician 2026;113(4):326-331 · PMID 42101596", y:2026, k:"review"},
   {id:"afp_abdped24", t:"Acute abdominal pain in children: evaluation and management (Buel KL et al.)", r:"American Family Physician 2024;110(6):621-631 · PMID 39700366", y:2024, k:"review"},
   {id:"afp_tmd23", t:"Temporomandibular disorders: rapid evidence review (Matheson EM et al.)", r:"American Family Physician 2023;107(1):52-58 · PMID 36689971", y:2023, k:"review"},
   {id:"afp_paras23", t:"Common intestinal parasites (Pyzocha N, Cuda A)", r:"American Family Physician 2023;108(5):487-493 · PMID 37983700", y:2023, k:"review"},
