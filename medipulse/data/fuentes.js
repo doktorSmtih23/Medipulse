@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"figo_miodx25", t:"Diagnosis and classification of uterine fibroids (Lakabi R, Munro MG, Murji A, et al.)", r:"Int J Gynaecol Obstet 2025;171:566-573. doi:10.1002/ijgo.70538", y:2025, k:"review", u:"https://doi.org/10.1002/ijgo.70538"},
   {id:"rr_hp26", t:"Update on pulmonary hypertension (Olschewski H)", r:"Respiratory Research 2026;27. doi:10.1186/s12931-026-03635-0", y:2026, k:"review", u:"https://doi.org/10.1186/s12931-026-03635-0"},
   {id:"vir_hcv25", t:"A Comprehensive Review of Antiviral Therapy for Hepatitis C (Di Marco L, et al.)", r:"Viruses 2025;17:163. doi:10.3390/v17020163", y:2025, k:"review", u:"https://doi.org/10.3390/v17020163"},
   {id:"figo_miom26", t:"Surgical management of uterine fibroids (Lewis JM, et al.)", r:"International Journal of Gynecology & Obstetrics 2026;174:554-578. doi:10.1002/ijgo.71123", y:2026, k:"review", u:"https://doi.org/10.1002/ijgo.71123"},
