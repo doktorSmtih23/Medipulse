@@ -50176,6 +50176,227 @@ MP_CONTENIDO.agregar({
   "No: no se describe con este fármaco.",
   "No: es típico de antagonistas de aldosterona."
  ]
+},
+{
+ "id": "mi-c1557",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Carcinoma basocelular: aspecto típico",
+ "difficulty": "basica",
+ "src": "s2k_cbc24",
+ "vignette": "Agricultor de 68 años con una lesión en el ala nasal de meses de evolución: <span class='hy'>nódulo perlado con telangiectasias</span> y ulceración central. ¿Diagnóstico más probable?",
+ "options": [
+  "Queratosis seborreica irritada",
+  "Carcinoma escamocelular invasor",
+  "Melanoma nodular amelanótico",
+  "Carcinoma basocelular nodular"
+ ],
+ "correct": 3,
+ "whyCorrect": "El basocelular nodular clásico es un nódulo brillante, perlado, de bordes prominentes surcados por telangiectasias, a veces con ulceración central.",
+ "pearl": "Perla + telangiectasias + úlcera central: basocelular.",
+ "trap": "Confundirlo con escamocelular por estar ulcerado.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): clínica",
+   "texto": "Classic nodular BCC (nBCC) presents as a shiny, pearly nodule with prominent margins laced with telangiectasias; there may be central ulceration"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es verrugosa y de aspecto adherido.",
+  "No: suele ser queratósico o costroso.",
+  "No: no forma borde perlado con telangiectasias.",
+  "Correcta: es el aspecto clásico."
+ ]
+},
+{
+ "id": "mi-c1558",
+ "tipo": "conducta",
+ "topic": "Dermatología · Carcinoma basocelular: confirmación",
+ "difficulty": "basica",
+ "src": "s2k_cbc24",
+ "vignette": "Lesión facial con sospecha clínica y dermatoscópica de carcinoma basocelular en una mujer de 60 años. Vas a planear el tratamiento. ¿Qué <span class='hy'>confirma el diagnóstico</span>?",
+ "options": [
+  "Ecografía de piel de alta frecuencia",
+  "Dermatoscopia con patrón característico",
+  "Microscopía confocal de la lesión",
+  "Estudio histológico de la lesión"
+ ],
+ "correct": 3,
+ "whyCorrect": "El diagnóstico debe confirmarse con estudio histológico de una biopsia o de la escisión, según tamaño y enfoque terapéutico.",
+ "pearl": "La dermatoscopia apoya; la histología confirma.",
+ "trap": "Tratar solo con la impresión dermatoscópica.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): histología",
+   "texto": "The diagnosis of BCC shall be confirmed by histological examination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no establece el diagnóstico.",
+  "No: mejora la fiabilidad clínica, no confirma.",
+  "No: es un apoyo no invasivo.",
+  "Correcta: es el estándar de confirmación."
+ ]
+},
+{
+ "id": "mi-c1559",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Carcinoma basocelular: zona de alto riesgo",
+ "difficulty": "dificil",
+ "src": "s2k_cbc24",
+ "vignette": "Hombre de 70 años con basocelular nodular bien definido, primario, de <span class='hy'>8 mm en el párpado inferior</span>. ¿Cómo estratificas su riesgo de recurrencia?",
+ "options": [
+  "Alto riesgo solo si hubiera recidivado",
+  "Bajo riesgo por ser nodular y primario",
+  "Bajo riesgo por medir menos de 1 cm",
+  "Alto riesgo por sitio y tamaño"
+ ],
+ "correct": 3,
+ "whyCorrect": "Los párpados pertenecen a la zona H, donde un tumor mayor de 6 mm se considera de alto riesgo de recurrencia.",
+ "pearl": "Zona H (nariz, párpados, labios, orejas): más de 6 mm es alto riesgo.",
+ "trap": "Guiarse solo por el subtipo histológico.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): zona H",
+   "texto": "The “H zone” – areas with a high recurrence risk – includes the nose, eyelids/eyebrows/periorbital region"
+  },
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): tamaño",
+   "texto": "H zone > 6 mm ‐ M zone > 10 mm ‐ L zone > 20 mm"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la recidiva es otro criterio, no el único.",
+  "No: el sitio pesa sobre el subtipo.",
+  "No: el límite en zona H es 6 mm.",
+  "Correcta: zona H y más de 6 mm."
+ ]
+},
+{
+ "id": "mi-c1560",
+ "tipo": "datos",
+ "topic": "Dermatología · Carcinoma basocelular: margen en bajo riesgo",
+ "difficulty": "residencia",
+ "src": "s2k_cbc24",
+ "vignette": "Basocelular nodular primario de bajo riesgo en la espalda que se va a resecar con cirugía convencional. ¿Qué <span class='hy'>margen quirúrgico</span> se recomienda?",
+ "options": [
+  "1 a 2 mm",
+  "3 a 5 mm",
+  "8 a 10 mm",
+  "15 a 20 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Para los tumores de bajo riesgo tratados con escisión convencional se recomiendan márgenes de 3 a 5 mm.",
+ "pearl": "Basocelular de bajo riesgo: margen de 3 a 5 mm.",
+ "trap": "Usar los márgenes amplios propios del melanoma.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): margen",
+   "texto": "If conventional excision is used, surgical margins of 3 to 5 mm should be chosen for BCCs with a low recurrence risk"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es insuficiente.",
+  "Correcta: es el margen recomendado.",
+  "No: es excesivo para bajo riesgo.",
+  "No: es propio de otros tumores."
+ ]
+},
+{
+ "id": "mi-c1561",
+ "tipo": "conducta",
+ "topic": "Dermatología · Carcinoma basocelular: alto riesgo o recidivado",
+ "difficulty": "dificil",
+ "src": "s2k_cbc24",
+ "vignette": "Basocelular <span class='hy'>esclerosante y recidivado en el surco nasogeniano</span> de una mujer de 58 años. ¿Qué técnica indicas?",
+ "options": [
+  "Crioterapia en dos ciclos de congelación",
+  "Escisión convencional con margen de 3 mm",
+  "Imiquimod tópico durante varias semanas",
+  "Cirugía con control microscópico de márgenes"
+ ],
+ "correct": 3,
+ "whyCorrect": "En los tumores de alto riesgo de recurrencia y en los recidivados se debe hacer cirugía controlada microscópicamente.",
+ "pearl": "Alto riesgo o recidiva: cirugía micrográfica.",
+ "trap": "Tratar una recidiva con métodos destructivos o tópicos.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): alto riesgo",
+   "texto": "For BCCs with a high recurrence risk and recurrent tumors, microscopically controlled surgery shall be performed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no permite verificar márgenes.",
+  "No: el margen estrecho es para bajo riesgo.",
+  "No: no trata un tumor esclerosante profundo.",
+  "Correcta: asegura márgenes completos."
+ ]
+},
+{
+ "id": "mi-c1562",
+ "tipo": "conducta",
+ "topic": "Dermatología · Carcinoma basocelular: síndrome de nevos basocelulares",
+ "difficulty": "avanzada",
+ "src": "s2k_cbc24",
+ "vignette": "Joven de 22 años con <span class='hy'>síndrome de nevos basocelulares</span> y un tumor facial. Prefiere no operarse y pregunta por radioterapia. ¿Qué respondes?",
+ "options": [
+  "Es útil si se combina con imiquimod tópico",
+  "Es la primera elección en pacientes jóvenes",
+  "Puede usarse si se fracciona en más sesiones",
+  "La radioterapia no debe usarse en este síndrome"
+ ],
+ "correct": 3,
+ "whyCorrect": "La radioterapia no debe usarse en síndromes con mayor sensibilidad a la radiación, como el síndrome de carcinoma basocelular, el xeroderma pigmentoso, el lupus o la esclerodermia.",
+ "pearl": "Gorlin: radioterapia contraindicada.",
+ "trap": "Ofrecerla como alternativa a la cirugía sin revisar el síndrome.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): radioterapia",
+   "texto": "Radiation therapy shall not be used in patients with syndromes and autoimmune disorders that are associated with increased sensitivity to radiation"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la combinación no elimina el riesgo.",
+  "No: está contraindicada en este síndrome.",
+  "No: fraccionar no elimina el riesgo.",
+  "Correcta: induciría nuevos tumores."
+ ]
+},
+{
+ "id": "mi-c1563",
+ "tipo": "conducta",
+ "topic": "Dermatología · Carcinoma basocelular: avanzado que progresa",
+ "difficulty": "avanzada",
+ "src": "s2k_cbc24",
+ "vignette": "Hombre con basocelular localmente avanzado que <span class='hy'>progresa bajo un inhibidor de la vía hedgehog</span>. ¿Qué opción sistémica corresponde discutir?",
+ "options": [
+  "Un inhibidor de BRAF",
+  "Quimioterapia con platino",
+  "Un retinoide por vía oral",
+  "Inmunoterapia anti-PD-1"
+ ],
+ "correct": 3,
+ "whyCorrect": "En enfermedad localmente avanzada o metastásica con progresión o intolerancia a un inhibidor hedgehog se debe discutir el tratamiento anti-PD-1.",
+ "pearl": "Secuencia en avanzado: inhibidor hedgehog y luego anti-PD-1.",
+ "trap": "Volver a la quimioterapia antigua con respuestas cortas.",
+ "cita": [
+  {
+   "donde": "Guía S2k de carcinoma basocelular (Lang BM, et al. 2024): segunda línea",
+   "texto": "In patients with locally advanced or metastatic BCC showing disease progression or intolerance on therapy with a hedgehog inhibitor, therapy with anti‐PD‐1 shall be discussed"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: actúa sobre una vía propia del melanoma.",
+  "No: tiene respuestas bajas y cortas.",
+  "No: no es tratamiento del tumor avanzado.",
+  "Correcta: es la segunda línea."
+ ]
 }
 ],
   "fichas": [

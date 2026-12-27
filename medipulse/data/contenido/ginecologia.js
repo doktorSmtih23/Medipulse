@@ -11704,6 +11704,192 @@ MP_CONTENIDO.agregar({
   "No: no es la medida con este efecto demostrado.",
   "No: eleva el riesgo de alteraciones electrolíticas."
  ]
+},
+{
+ "id": "gin-c360",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Miomatosis: imagen inicial",
+ "difficulty": "basica",
+ "src": "figo_miodx25",
+ "vignette": "Mujer de 39 años con sangrado menstrual abundante y útero aumentado de tamaño al examen. Sospechas miomas. ¿Qué <span class='hy'>estudio de imagen pides primero</span>?",
+ "options": [
+  "Ecografía transvaginal",
+  "Resonancia magnética pélvica",
+  "Histeroscopia diagnóstica",
+  "Tomografía de abdomen y pelvis"
+ ],
+ "correct": 0,
+ "whyCorrect": "La ecografía es la modalidad de primera línea por disponibilidad, facilidad, ausencia de radiación y bajo costo; la resonancia se reserva para casos complejos o planeación quirúrgica.",
+ "pearl": "Miomas: primero ecografía; resonancia para mapear.",
+ "trap": "Pedir resonancia de entrada en todos los casos.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): primera línea",
+   "texto": "ultrasonography is the first‐line modality due to its availability, ease of use, absence of radiation exposure, and relatively low cost"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la primera línea.",
+  "No: es para casos complejos o planeación.",
+  "No: es invasiva y no ve miomas externos.",
+  "No: no es el estudio para caracterizar miomas."
+ ]
+},
+{
+ "id": "gin-c361",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Miomatosis: sospecha de componente submucoso",
+ "difficulty": "residencia",
+ "src": "figo_miodx25",
+ "vignette": "Mujer de 36 años con sangrado abundante. La ecografía transvaginal deja dudas sobre si un mioma <span class='hy'>deforma la cavidad endometrial</span>. ¿Qué examen aclara mejor el componente submucoso?",
+ "options": [
+  "Histerosonografía con infusión salina",
+  "Ecografía transabdominal de control",
+  "Tomografía pélvica con contraste",
+  "Histerosalpingografía convencional"
+ ],
+ "correct": 0,
+ "whyCorrect": "La histerosonografía con solución salina o gel aumenta la precisión y tiene sensibilidad y especificidad casi perfectas para miomas submucosos.",
+ "pearl": "Duda de submucoso: histerosonografía.",
+ "trap": "Repetir la misma ecografía sin distender la cavidad.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): histerosonografía",
+   "texto": "sonohysterography achieve near‐perfect sensitivity and specificity (98%–100%) for diagnosing submucosal fibroids"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: delinea el componente submucoso.",
+  "No: tiene menos resolución de la cavidad.",
+  "No: no caracteriza bien los miomas.",
+  "No: evalúa sobre todo las trompas."
+ ]
+},
+{
+ "id": "gin-c362",
+ "tipo": "datos",
+ "topic": "Ginecología · Miomatosis: clasificación tipo 0",
+ "difficulty": "residencia",
+ "src": "figo_miodx25",
+ "vignette": "En una histeroscopia se ve un mioma <span class='hy'>completamente dentro de la cavidad</span>, unido al endometrio por un pedículo delgado. ¿Qué tipo FIGO es?",
+ "options": [
+  "Tipo 0",
+  "Tipo 1",
+  "Tipo 2",
+  "Tipo 4"
+ ],
+ "correct": 0,
+ "whyCorrect": "El mioma totalmente intracavitario y pediculado, sin compromiso del miometrio, es tipo 0.",
+ "pearl": "FIGO 0: intracavitario pediculado.",
+ "trap": "Confundir con el tipo 1, que ya penetra el miometrio.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): tipo 0",
+   "texto": "without any myometrial involvement, is designated as a “Type 0”"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es intracavitario y pediculado.",
+  "No: tiene menos del 50% intramural.",
+  "No: tiene 50% o más intramural.",
+  "No: es totalmente intramural."
+ ]
+},
+{
+ "id": "gin-c363",
+ "tipo": "datos",
+ "topic": "Ginecología · Miomatosis: clasificación tipo 2",
+ "difficulty": "dificil",
+ "src": "figo_miodx25",
+ "vignette": "La histerosonografía muestra un mioma que deforma la cavidad y tiene <span class='hy'>alrededor del 70% de su diámetro en el miometrio</span>. ¿Qué tipo FIGO es?",
+ "options": [
+  "Tipo 1",
+  "Tipo 2",
+  "Tipo 3",
+  "Tipo 4"
+ ],
+ "correct": 1,
+ "whyCorrect": "El mioma tipo 2 deforma la cavidad con 50% o más (y menos del 100%) de su diámetro medio dentro del miometrio.",
+ "pearl": "Submucoso: tipo 1 menos de 50% intramural; tipo 2, 50% o más.",
+ "trap": "Invertir el corte entre tipo 1 y tipo 2.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): tipo 2",
+   "texto": "A Type 2 fibroid focally distorts the endometrial cavity but with ≥50% (and <100%) of its mean diameter located within the myometrium"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tipo 1 tiene menos del 50% intramural.",
+  "Correcta: submucoso con mayoría intramural.",
+  "No: toca el endometrio sin deformar la cavidad.",
+  "No: no contacta el endometrio."
+ ]
+},
+{
+ "id": "gin-c364",
+ "tipo": "conducta",
+ "topic": "Ginecología · Miomatosis: mejor técnica para mapear",
+ "difficulty": "dificil",
+ "src": "figo_miodx25",
+ "vignette": "Mujer de 33 años con <span class='hy'>múltiples miomas en un útero grande</span> que planea miomectomía. La ecografía está limitada por las sombras. ¿Qué solicitas?",
+ "options": [
+  "Resonancia magnética pélvica",
+  "Histeroscopia diagnóstica",
+  "Ecografía transabdominal",
+  "Tomografía con contraste"
+ ],
+ "correct": 0,
+ "whyCorrect": "La resonancia es la modalidad más exacta, con sensibilidad de 99%, y es especialmente valiosa para mapear los miomas antes de cirugía o tratamientos mínimamente invasivos.",
+ "pearl": "Útero grande y multimiomatoso preoperatorio: resonancia.",
+ "trap": "Operar con un mapa ecográfico incompleto.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): mapeo",
+   "texto": "It is especially valuable for fibroid mapping in preparation for surgery or minimally invasive treatments"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: mapea número, sitio y tipo.",
+  "No: no evalúa miomas intramurales grandes.",
+  "No: tiene las mismas limitaciones acústicas.",
+  "No: aporta poco contraste de tejidos blandos."
+ ]
+},
+{
+ "id": "gin-c365",
+ "tipo": "diagnostico",
+ "topic": "Ginecología · Miomatosis: descartar sarcoma",
+ "difficulty": "avanzada",
+ "src": "figo_miodx25",
+ "vignette": "Mujer de 58 años, posmenopáusica, con una masa uterina que creció. Pregunta si una imagen puede <span class='hy'>confirmar que no es un sarcoma</span>. ¿Qué le respondes?",
+ "options": [
+  "El diagnóstico definitivo es histológico",
+  "La ecografía Doppler basta para excluirlo",
+  "La resonancia normal lo descarta por completo",
+  "Un marcador sérico permite descartarlo"
+ ],
+ "correct": 0,
+ "whyCorrect": "Ninguna modalidad de imagen ni marcador tumoral distingue con seguridad mioma de leiomiosarcoma; solo la pieza quirúrgica da el diagnóstico final.",
+ "pearl": "Masa uterina que crece en posmenopausia: alta sospecha.",
+ "trap": "Tranquilizar con una imagen de aspecto benigno.",
+ "cita": [
+  {
+   "donde": "FIGO, Int J Gynaecol Obstet 2025 (miomas): histología",
+   "texto": "only a surgical specimen can provide a final diagnosis, as none of the imaging modalities, nor any tumor markers, can safely distinguish them"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: solo la pieza quirúrgica lo define.",
+  "No: comparten aspecto ecográfico.",
+  "No: es sensible pero no excluye con certeza.",
+  "No: no hay marcador que los distinga."
+ ]
 }
 ],
   "fichas": [

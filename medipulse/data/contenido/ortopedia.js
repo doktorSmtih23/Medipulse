@@ -2687,6 +2687,223 @@ MP_CONTENIDO.agregar({
   "No: no restituye la estabilidad.",
   "No: deja inestabilidad residual."
  ]
+},
+{
+ "id": "ort-c81",
+ "tipo": "conducta",
+ "topic": "Traumatología · Reglas de Ottawa: tobillo con indicación de radiografía",
+ "difficulty": "basica",
+ "src": "cur_msk26",
+ "vignette": "Hombre de 29 años con inversión del tobillo hace 2 horas. Tiene dolor maleolar y <span class='hy'>dolor a la palpación en la punta del maléolo lateral</span>. Camina cojeando. ¿Qué haces?",
+ "options": [
+  "Pedir resonancia magnética urgente",
+  "Dar alta con vendaje sin imagen",
+  "Pedir radiografía de tobillo",
+  "Pedir tomografía computarizada"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con dolor en la zona maleolar más dolor en el borde posterior o la punta de un maléolo, está indicada la radiografía aunque el paciente camine.",
+ "pearl": "Ottawa tobillo: dolor óseo maleolar o no dar cuatro pasos.",
+ "trap": "Creer que caminar descarta la fractura.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: regla de tobillo",
+   "texto": "Ankle radiographs are indicated when there is pain in the malleolar zone plus either tenderness at the posterior edge or tip of either malleolus, or inability to bear weight for four steps"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el primer estudio.",
+  "No: hay dolor óseo en el maléolo.",
+  "Correcta: cumple un criterio óseo de la regla.",
+  "No: se reserva si la radiografía no aclara."
+ ]
+},
+{
+ "id": "ort-c82",
+ "tipo": "conducta",
+ "topic": "Traumatología · Reglas de Ottawa: tobillo sin criterios",
+ "difficulty": "residencia",
+ "src": "cur_msk26",
+ "vignette": "Mujer de 24 años con esguince en inversión. Dolor maleolar, sin dolor en bordes ni puntas óseas; duele por delante del maléolo lateral. <span class='hy'>Dio cuatro pasos al caer y los da en urgencias</span>. ¿Qué haces?",
+ "options": [
+  "Inmovilizar con yeso y citar a ortopedia",
+  "Pedir radiografía de tobillo en tres planos",
+  "Pedir radiografía de pie y de tobillo",
+  "Manejar como esguince sin radiografía"
+ ],
+ "correct": 3,
+ "whyCorrect": "Sin dolor óseo en los maléolos y con capacidad de dar cuatro pasos, la regla no indica radiografía y ayuda a evitar imágenes innecesarias.",
+ "pearl": "Sin criterios de Ottawa no hace falta radiografía.",
+ "trap": "Pedir radiografía a todo tobillo doloroso.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: regla de tobillo",
+   "texto": "Ankle radiographs are indicated when there is pain in the malleolar zone plus either tenderness at the posterior edge or tip of either malleolus, or inability to bear weight for four steps"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es excesivo para un esguince sin criterios.",
+  "No: no hay criterios óseos.",
+  "No: tampoco hay dolor en el mediopié.",
+  "Correcta: no cumple ningún criterio."
+ ]
+},
+{
+ "id": "ort-c83",
+ "tipo": "diagnostico",
+ "topic": "Traumatología · Reglas de Ottawa: pie",
+ "difficulty": "dificil",
+ "src": "cur_msk26",
+ "vignette": "Futbolista con torsión del pie. Refiere dolor en el mediopié. Los maléolos no duelen. ¿Qué hallazgo <span class='hy'>indica radiografía del pie</span>?",
+ "options": [
+  "Dolor delante del maléolo lateral",
+  "Dolor en la base del quinto metatarsiano",
+  "Edema difuso en el dorso del pie",
+  "Dolor en la punta del maléolo medial"
+ ],
+ "correct": 1,
+ "whyCorrect": "La radiografía de pie se indica con dolor en el mediopié más dolor en la base del quinto metatarsiano o en el navicular, o incapacidad para cargar.",
+ "pearl": "Ottawa pie: base del quinto metatarsiano y navicular.",
+ "trap": "Aplicar los puntos del tobillo al mediopié.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: regla de pie",
+   "texto": "Foot radiographs are indicated when there is pain in the midfoot zone plus tenderness at the base of the fifth metatarsal or the navicular"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es el sitio ligamentario del esguince.",
+  "Correcta: es un punto de la regla del pie.",
+  "No: el edema no es criterio de la regla.",
+  "No: es criterio de radiografía de tobillo."
+ ]
+},
+{
+ "id": "ort-c84",
+ "tipo": "conducta",
+ "topic": "Traumatología · Reglas de Ottawa: rodilla",
+ "difficulty": "dificil",
+ "src": "cur_msk26",
+ "vignette": "Mujer de 61 años que se golpeó la rodilla al caer. Flexiona más de 90 grados, carga el peso y <span class='hy'>no tiene dolor en rótula ni peroné</span>. ¿Qué decides?",
+ "options": [
+  "Pedir resonancia para descartar fractura",
+  "Dar alta sin imagen por carga conservada",
+  "Pedir radiografía de rodilla por la edad",
+  "Puncionar la rodilla antes de decidir"
+ ],
+ "correct": 2,
+ "whyCorrect": "La regla de rodilla indica radiografía si hay cualquiera de estos: edad de 55 años o más, dolor aislado en la rótula, dolor en la cabeza del peroné, no flexionar a 90 grados o no dar cuatro pasos.",
+ "pearl": "Ottawa rodilla: 55 años o más ya basta.",
+ "trap": "Ignorar la edad como criterio independiente.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: regla de rodilla",
+   "texto": "Knee radiographs are recommended in patients with acute knee injury if any of the following are present: age 55 years or older"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la radiografía es el primer estudio.",
+  "No: cumple el criterio de edad.",
+  "Correcta: la edad por sí sola la indica.",
+  "No: no hay indicación para puncionar."
+ ]
+},
+{
+ "id": "ort-c85",
+ "tipo": "diagnostico",
+ "topic": "Traumatología · Lesión de Lisfranc: sospecha clínica",
+ "difficulty": "residencia",
+ "src": "cur_msk26",
+ "vignette": "Hombre de 35 años con dolor en el mediopié tras pisar mal con el pie en punta. No puede cargar y aparece <span class='hy'>equimosis en el arco plantar</span>. ¿Qué lesión sospechas?",
+ "options": [
+  "Rotura del tendón de Aquiles",
+  "Esguince lateral del tobillo",
+  "Fractura de la base del quinto",
+  "Lesión del complejo de Lisfranc"
+ ],
+ "correct": 3,
+ "whyCorrect": "La equimosis plantar en el arco es muy específica de lesión de Lisfranc, junto con dolor tarsometatarsiano e incapacidad de cargar desproporcionada.",
+ "pearl": "Equimosis plantar en el arco: Lisfranc.",
+ "trap": "Rotularlo como esguince simple.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: equimosis",
+   "texto": "The most characteristic clinical finding is plantar ecchymosis at the arch of the foot, which is highly specific for Lisfranc injury when present"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: afecta la parte posterior y la flexión plantar.",
+  "No: el dolor sería perimaleolar lateral.",
+  "No: duele en el borde lateral, sin equimosis del arco.",
+  "Correcta: es el hallazgo característico."
+ ]
+},
+{
+ "id": "ort-c86",
+ "tipo": "diagnostico",
+ "topic": "Traumatología · Lesión de Lisfranc: proyección útil",
+ "difficulty": "avanzada",
+ "src": "cur_msk26",
+ "vignette": "Paciente con sospecha de lesión de Lisfranc y <span class='hy'>radiografías sin apoyo de apariencia normal</span>. Tolera algo de carga. ¿Qué pides?",
+ "options": [
+  "Alta con analgesia y control si persiste",
+  "Radiografía del pie con carga de peso",
+  "Ecografía del tendón de Aquiles",
+  "Radiografía de tobillo en tres planos"
+ ],
+ "correct": 1,
+ "whyCorrect": "Las radiografías sin carga pueden parecer normales; la proyección anteroposterior con apoyo es el estudio estándar y una diástasis mayor de 2 mm entre las bases del primer y segundo metatarsianos es diagnóstica.",
+ "pearl": "Lisfranc: radiografía con carga; más de 2 mm es diagnóstico.",
+ "trap": "Confiar en una radiografía sin apoyo normal.",
+ "cita": [
+  {
+   "donde": "Rossie D. Cureus 2026: carga",
+   "texto": "Standard NWB radiographs may appear normal; weight-bearing AP views of the foot are the standard diagnostic study when the patient can tolerate them"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se puede perder una lesión inestable.",
+  "Correcta: la carga revela la inestabilidad.",
+  "No: estudia otra estructura.",
+  "No: no muestra las articulaciones tarsometatarsianas."
+ ]
+},
+{
+ "id": "ort-c87",
+ "tipo": "diagnostico",
+ "topic": "Traumatología · Fascitis plantar: diagnóstico clínico",
+ "difficulty": "basica",
+ "src": "jmu_fp23",
+ "vignette": "Mujer de 45 años con dolor en el talón medial, <span class='hy'>peor con los primeros pasos de la mañana</span>, que mejora al caminar. Duele al palpar el tubérculo medial del calcáneo. ¿Diagnóstico?",
+ "options": [
+  "Fractura por estrés del calcáneo",
+  "Síndrome del túnel tarsiano",
+  "Fascitis plantar",
+  "Tendinopatía de Aquiles"
+ ],
+ "correct": 2,
+ "whyCorrect": "El cuadro típico es dolor inferior y medial del talón, peor con los primeros pasos al levantarse, con sensibilidad en el tubérculo medial del calcáneo.",
+ "pearl": "Dolor al primer paso de la mañana: fascitis plantar.",
+ "trap": "Atribuirlo al espolón calcáneo de la radiografía.",
+ "cita": [
+  {
+   "donde": "Tseng WC, et al. J Med Ultrasound 2023: clínica",
+   "texto": "The typical clinical history of PF includes pain at the inferior and medial heel and is worst with the first few steps out of bed in the morning"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el dolor empeora con la actividad.",
+  "No: daría síntomas neuropáticos.",
+  "Correcta: es la presentación típica.",
+  "No: duele en la parte posterior del talón."
+ ]
 }
 ],
   "fichas": [
