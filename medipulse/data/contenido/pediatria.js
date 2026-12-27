@@ -13786,6 +13786,99 @@ MP_CONTENIDO.agregar({
   "No: se asocia con flexión excesiva.",
   "No: no es complicación descrita."
  ]
+},
+{
+ "id": "ped-c423",
+ "tipo": "conducta",
+ "topic": "Riesgo cardiovascular en la infancia · tamizaje universal de lípidos",
+ "difficulty": "basica",
+ "src": "aha_lip26",
+ "vignette": "En el control de crecimiento, un niño sano de <span class='hy'>10 años</span>, sin antecedentes familiares conocidos, nunca ha tenido un perfil lipídico. ¿Qué indicas?",
+ "options": [
+  "Pedir el perfil lipídico como tamizaje",
+  "Esperar a los 19 años para pedirlo",
+  "Pedirlo solo si tiene obesidad",
+  "Pedirlo si aparece un familiar afectado"
+ ],
+ "correct": 0,
+ "whyCorrect": "Entre los 9 y los 11 años se recomienda tamizar con perfil lipídico a quienes no se han estudiado, para detectar hipercolesterolemia familiar y otros trastornos.",
+ "pearl": "Perfil lipídico universal entre los 9 y 11 años.",
+ "trap": "Tamizar solo al niño con obesidad o con antecedentes.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), tamizaje universal",
+   "texto": "In children 9 to 11 y of age not previously tested, it is recommended to screen with a lipid profile"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: está en la edad recomendada.",
+  "No: se pierde la ventana pediátrica.",
+  "No: el tamizaje es universal a esta edad.",
+  "No: muchas familias no se conocen afectadas."
+ ]
+},
+{
+ "id": "ped-c424",
+ "tipo": "datos",
+ "topic": "Riesgo cardiovascular en la infancia · tamizaje en cascada",
+ "difficulty": "residencia",
+ "src": "aha_lip26",
+ "vignette": "Un hombre de 34 años acaba de recibir el diagnóstico de hipercolesterolemia familiar y pregunta por sus hijos sanos. ¿<span class='hy'>Desde qué edad</span> es razonable hacerles el perfil lipídico?",
+ "options": [
+  "Desde los 2 años",
+  "Desde los 9 años",
+  "Desde los 12 años",
+  "Desde los 18 años"
+ ],
+ "correct": 0,
+ "whyCorrect": "Con familiares de primer o segundo grado con hipercolesterolemia familiar, enfermedad prematura o hipercolesterolemia grave, el tamizaje en cascada puede empezar desde los 2 años.",
+ "pearl": "Familia afectada: desde los 2 años. Sin antecedentes: 9 a 11.",
+ "trap": "Aplicar la edad del tamizaje universal al hijo de un afectado.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), cascada",
+   "texto": "starting at ≥2 y of age to identify FH"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la edad de inicio en cascada.",
+  "No: es la edad del tamizaje universal.",
+  "No: retrasa el diagnóstico sin motivo.",
+  "No: se pierde toda la infancia."
+ ]
+},
+{
+ "id": "ped-c425",
+ "tipo": "conducta",
+ "topic": "Riesgo cardiovascular en la infancia · primer paso ante lípidos alterados",
+ "difficulty": "basica",
+ "src": "aha_lip26",
+ "vignette": "Adolescente de 13 años con <span class='hy'>triglicéridos y colesterol no HDL elevados</span>, asintomático y sin criterios de hipercolesterolemia familiar. ¿Cuál es el manejo recomendado de entrada?",
+ "options": [
+  "Intervención sobre el estilo de vida",
+  "Estatina de intensidad moderada",
+  "Fibrato en dosis bajas",
+  "Omega 3 en dosis altas"
+ ],
+ "correct": 0,
+ "whyCorrect": "En niños y adolescentes con alteraciones lipídicas se recomienda el manejo del estilo de vida para mejorar el LDL, los triglicéridos y el colesterol no HDL.",
+ "pearl": "Niño con dislipidemia sin causa grave: estilo de vida primero.",
+ "trap": "Medicalizar antes de intervenir dieta y actividad.",
+ "cita": [
+  {
+   "donde": "Guía ACC/AHA de dislipidemia (Circulation 2026), estilo de vida",
+   "texto": "lifestyle management is recommended to improve LDL-C, TG, and non–HDL-C"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la base del manejo.",
+  "No: no es el primer paso en este caso.",
+  "No: no está indicado de entrada.",
+  "No: no sustituye el estilo de vida."
+ ]
 }
 ],
   "fichas": [
