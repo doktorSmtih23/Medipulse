@@ -8523,6 +8523,580 @@ MP_CONTENIDO.agregar({
   "No: el intestino funcional se prefiere.",
   "Correcta: disminuye la aspiración."
  ]
+},
+{
+ "id": "cir-c275",
+ "tipo": "diagnostico",
+ "topic": "Tórax · Catéter pigtail: qué líquido drena mal",
+ "difficulty": "residencia",
+ "src": "jamasurg_pig26",
+ "vignette": "Paciente con derrame pleural <span class='hy'>espeso y turbio</span> tiene un catéter de 8,5 French que casi no drena, sin acodaduras. ¿Qué explica mejor la falla?",
+ "options": [
+  "El calibre pequeño limita el flujo de líquidos viscosos",
+  "La succión colapsa la luz de los catéteres delgados",
+  "El catéter curvo impide drenar líquidos pleurales",
+  "El derrame se resolvió y ya no queda líquido"
+ ],
+ "correct": 0,
+ "whyCorrect": "Por la ley de Poiseuille el flujo depende mucho del radio; los catéteres delgados se obstruyen y rinden menos con líquidos viscosos.",
+ "pearl": "Un calibre mayor de pigtail mitiga el problema.",
+ "trap": "Suponer que la falta de drenaje significa resolución.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Flujo",
+   "texto": "pigtail catheters may become clogged and function less effectively when used with higher-viscosity fluids."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la limitación física descrita.",
+  "No: la succión no causa ese efecto.",
+  "No: la forma curva no impide drenar.",
+  "No: el líquido espeso sigue presente."
+ ]
+},
+{
+ "id": "cir-c276",
+ "tipo": "conducta",
+ "topic": "Tórax · Catéter pigtail: hemotórax traumático",
+ "difficulty": "dificil",
+ "src": "jamasurg_pig26",
+ "vignette": "Hombre estable con <span class='hy'>hemotórax traumático</span>. ¿Qué se sabe del catéter de 14 French frente a un tubo de gran calibre?",
+ "options": [
+  "Falla tres veces más que el tubo grueso",
+  "Falla de forma similar y duele menos al insertarlo",
+  "Está contraindicado en sangre de origen traumático",
+  "Duele más y drena menos que el tubo grueso"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un ensayo aleatorizado encontró tasas de falla sin diferencia significativa y menos dolor de inserción con el catéter de 14 French.",
+ "pearl": "La inestabilidad o el hemotórax masivo sí inclinan al tubo grueso.",
+ "trap": "Exigir un tubo grueso para toda sangre pleural.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Ensayo en trauma",
+   "texto": "found that pigtail catheters were as effective as large-bore chest tubes with no significant dif- ference in failure rates"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hubo diferencia significativa.",
+  "Correcta: resume el hallazgo del ensayo.",
+  "No: no está contraindicado en el paciente estable.",
+  "No: dolió menos."
+ ]
+},
+{
+ "id": "cir-c277",
+ "tipo": "conducta",
+ "topic": "Tórax · Catéter pigtail: cuándo preferir tubo grueso",
+ "difficulty": "residencia",
+ "src": "jamasurg_pig26",
+ "vignette": "Cuatro pacientes necesitan drenaje pleural. ¿En cuál conviene más un <span class='hy'>tubo de gran calibre</span>?",
+ "options": [
+  "Neumotórax espontáneo primario estable",
+  "Derrame trasudativo en paciente estable",
+  "Hemotórax masivo con inestabilidad hemodinámica",
+  "Derrame exudativo simple de baja viscosidad"
+ ],
+ "correct": 2,
+ "whyCorrect": "La inestabilidad que exige drenaje, el hemotórax masivo y a veces los derrames gruesos organizados favorecen el tubo de gran calibre.",
+ "pearl": "La viscosidad y la velocidad de drenaje guían la elección.",
+ "trap": "Poner un catéter delgado cuando urge evacuar mucho volumen.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Elección del calibre",
+   "texto": "large-bore chest tube drainage, including hemodynamic instability requiring drainage, massive hemothorax"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se prefiere el calibre pequeño.",
+  "No: el pigtail es de primera línea.",
+  "Correcta: requiere evacuación rápida.",
+  "No: el pigtail drena bien."
+ ]
+},
+{
+ "id": "cir-c278",
+ "tipo": "conducta",
+ "topic": "Tórax · Catéter pigtail: sitio de punción en el borde costal",
+ "difficulty": "basica",
+ "src": "jamasurg_pig26",
+ "vignette": "Vas a insertar un pigtail con técnica de Seldinger. ¿Por dónde debe pasar la <span class='hy'>aguja respecto a la costilla</span>?",
+ "options": [
+  "Entre la costilla y el esternón",
+  "Por el borde inferior de la costilla",
+  "Por el centro del cartílago costal",
+  "Por el borde superior de la costilla"
+ ],
+ "correct": 3,
+ "whyCorrect": "La aguja se introduce sobre el borde superior para evitar el paquete neurovascular que corre por el borde inferior.",
+ "pearl": "Colocarlo mal puede lesionar vasos y nervio intercostal.",
+ "trap": "Rozar el borde inferior de la costilla.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Técnica",
+   "texto": "is inserted at the superior edge of the rib to avoid injury to the neurovascular bundle"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el acceso descrito.",
+  "No: allí corre el paquete neurovascular.",
+  "No: no es el acceso descrito.",
+  "Correcta: evita el paquete intercostal."
+ ]
+},
+{
+ "id": "cir-c279",
+ "tipo": "datos",
+ "topic": "Tórax · Catéter pigtail: triángulo de seguridad",
+ "difficulty": "residencia",
+ "src": "jamasurg_pig26",
+ "vignette": "El sitio más usado es el <span class='hy'>triángulo de seguridad</span>. ¿Qué estructuras lo delimitan?",
+ "options": [
+  "Pectoral mayor, dorsal ancho y línea inframamaria",
+  "Trapecio, escápula y columna vertebral",
+  "Recto abdominal, esternón y clavícula",
+  "Serrato posterior, diafragma y axila"
+ ],
+ "correct": 0,
+ "whyCorrect": "Lo forman el borde lateral del pectoral mayor, el borde anterior del dorsal ancho y por abajo la línea inframamaria.",
+ "pearl": "Para neumotórax se usa a menudo el quinto espacio en línea axilar anterior.",
+ "trap": "Confundirlo con el triángulo de auscultación posterior.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Sitio de inserción",
+   "texto": "The triangle of safety is com- posed of the lateral edge of the pectoralis major, anterior border of the latissimus dorsi, and horizontally by the inframammary line."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: son sus tres límites.",
+  "No: es una región posterior.",
+  "No: no corresponde al tórax lateral.",
+  "No: no define el triángulo."
+ ]
+},
+{
+ "id": "cir-c280",
+ "tipo": "conducta",
+ "topic": "Tórax · Catéter pigtail: guía ecográfica",
+ "difficulty": "basica",
+ "src": "jamasurg_pig26",
+ "vignette": "Paciente estable con derrame pleural que requiere catéter. ¿Qué recomendación reduce <span class='hy'>eventos adversos</span>?",
+ "options": [
+  "Usar solo referencias anatómicas",
+  "Insertarlo guiado por ecografía",
+  "Colocarlo sin anestesia local",
+  "Pinzar el catéter al insertarlo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Fuera de las urgencias se recomienda en general la guía ecográfica porque reduce eventos adversos.",
+ "pearl": "Las referencias anatómicas sirven en colecciones grandes ya localizadas.",
+ "trap": "Puncionar a ciegas un derrame pequeño.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Imagen",
+   "texto": "ultrasound-guided placement is generally recommended for all pigtail catheter placements outside of emergent scenarios"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: aceptable solo en casos seleccionados.",
+  "Correcta: es la recomendación.",
+  "No: la analgesia es esencial.",
+  "No: no tiene sentido al insertar."
+ ]
+},
+{
+ "id": "cir-c281",
+ "tipo": "diagnostico",
+ "topic": "Tórax · Catéter pigtail: catéter que no funciona tras ponerlo",
+ "difficulty": "dificil",
+ "src": "jamasurg_pig26",
+ "vignette": "Recién colocado, el pigtail <span class='hy'>no drena</span> y la radiografía no muestra la punta enrollada. ¿Qué complicación propia de este dispositivo sospechas?",
+ "options": [
+  "Edema pulmonar por reexpansión del pulmón",
+  "Neumotórax por fuga a través de la pared",
+  "Retención del obturador dentro del catéter",
+  "Lesión del conducto torácico con quilotórax"
+ ],
+ "correct": 2,
+ "whyCorrect": "El obturador que endereza el catéter puede quedar retenido e impedir su funcionamiento; la punta enrollada visible demuestra que se retiró.",
+ "pearl": "Hay que confirmar su retiro antes de conectar el drenaje.",
+ "trap": "Cambiar la succión sin revisar el dispositivo.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Complicaciones",
+   "texto": "A unique complication specific to pigtail catheters is the reten- tion of the obturator"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: cursa con hipoxemia, no con esto.",
+  "No: no explica la punta sin enrollar.",
+  "Correcta: explica la punta recta y la falta de drenaje.",
+  "No: daría drenaje lechoso."
+ ]
+},
+{
+ "id": "cir-c282",
+ "tipo": "conducta",
+ "topic": "Tórax · Catéter pigtail: retiro del catéter",
+ "difficulty": "residencia",
+ "src": "jamasurg_pig26",
+ "vignette": "Un pigtail ya puede retirarse tras resolverse el neumotórax. ¿Qué <span class='hy'>paso lo distingue</span> del retiro de un tubo grueso?",
+ "options": [
+  "Pinzarlo y dejarlo puesto una semana",
+  "Retirarlo con la succión conectada",
+  "Traccionar durante la inspiración profunda",
+  "Desenrollar la punta antes de traccionar"
+ ],
+ "correct": 3,
+ "whyCorrect": "Puede requerir desenrollarse antes del retiro, a menudo cortando el hilo que mantiene la espiral, para no lesionar tejido.",
+ "pearl": "Se retira al final de la espiración con Valsalva o en apnea, sin succión.",
+ "trap": "Halar la espiral aún fijada.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Retiro",
+   "texto": "pigtail catheters may need to be uncoiled before removal to avoid tissue injury."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es parte del retiro.",
+  "No: debe desconectarse la succión.",
+  "No: se hace en espiración o apnea.",
+  "Correcta: es la diferencia descrita."
+ ]
+},
+{
+ "id": "cir-c283",
+ "tipo": "datos",
+ "topic": "Tórax · Catéter pigtail: criterios de retiro",
+ "difficulty": "residencia",
+ "src": "jamasurg_pig26",
+ "vignette": "Para decidir el retiro de un pigtail, ¿qué combinación de factores es la <span class='hy'>determinante</span>?",
+ "options": [
+  "Número de días desde la inserción del catéter",
+  "Cantidad y calidad del líquido y resolución de la causa",
+  "Desaparición completa del dolor en el sitio",
+  "Normalización de la temperatura corporal"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se decide según cantidad y calidad del líquido y resolución de la patología, como la reexpansión sin fuga aérea en el neumotórax.",
+ "pearl": "Antes de retirar se desconecta la succión.",
+ "trap": "Retirar por calendario.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Retiro",
+   "texto": "The determining factors for removing a pigtail catheter include the quantity and quality of the fluid and resolution of the underlying pathology."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay un plazo fijo.",
+  "Correcta: son los factores clave.",
+  "No: el dolor no define el retiro.",
+  "No: es insuficiente por sí sola."
+ ]
+},
+{
+ "id": "cir-c284",
+ "tipo": "datos",
+ "topic": "Tórax · Catéter pigtail: contraindicaciones",
+ "difficulty": "dificil",
+ "src": "jamasurg_pig26",
+ "vignette": "Sobre las <span class='hy'>contraindicaciones</span> para colocar un catéter pigtail, ¿cuál afirmación es correcta?",
+ "options": [
+  "No hay absolutas; la coagulopatía grave es relativa",
+  "La coagulopatía grave es una contraindicación absoluta",
+  "La infección de la piel suprayacente es absoluta",
+  "La pleurodesis previa impide el procedimiento"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se considera un procedimiento salvavidas sin contraindicaciones absolutas; coagulopatía grave, adherencias, infección cutánea o falta de ventana segura son relativas.",
+ "pearl": "Se pondera riesgo y urgencia.",
+ "trap": "Negar el drenaje urgente por una contraindicación relativa.",
+ "cita": [
+  {
+   "donde": "Catéter pigtail (JAMA Surgery, 2026), Contraindicaciones",
+   "texto": "Pigtail catheter placement is considered a lifesaving procedure with no absolute contraindications."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: todas son relativas.",
+  "No: es relativa.",
+  "No: es relativa.",
+  "No: es relativa."
+ ]
+},
+{
+ "id": "cir-c285",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: qué producto es",
+ "difficulty": "basica",
+ "src": "jamasurg_wb26",
+ "vignette": "En la sala de reanimación de un trauma se pide el producto <span class='hy'>almacenado en frío, de liberación urgente sin pruebas cruzadas</span>. ¿A qué corresponde?",
+ "options": [
+  "Sangre total O con títulos bajos de anticuerpos",
+  "Sangre total fresca de banco ambulante",
+  "Glóbulos rojos O negativos leucorreducidos",
+  "Plasma AB fresco congelado descongelado"
+ ],
+ "correct": 0,
+ "whyCorrect": "La sangre total del grupo O con títulos bajos es el producto frío, sin cruzar, de uso civil; la fresca se usa sobre todo en entornos militares.",
+ "pearl": "Aporta glóbulos rojos, plasma y plaquetas en una sola unidad.",
+ "trap": "Confundirla con la sangre total fresca.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Definiciones",
+   "texto": "Low-titer group O whole blood (LTOWB) refers to the cold-stored,"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Definiciones",
+   "texto": "uncrossmatched emergency-release product used in civilian"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la definición.",
+  "No: se transfunde casi sin almacenamiento.",
+  "No: es un solo componente.",
+  "No: no contiene glóbulos ni plaquetas."
+ ]
+},
+{
+ "id": "cir-c286",
+ "tipo": "conducta",
+ "topic": "Trauma · Transfusión de sangre total: qué hacer después de las primeras unidades",
+ "difficulty": "residencia",
+ "src": "jamasurg_wb26",
+ "vignette": "Paciente en choque hemorrágico recibió unidades iniciales de sangre total. Ya hay resultados de <span class='hy'>pruebas viscoelásticas</span>. ¿Cómo continúa la reanimación?",
+ "options": [
+  "Más sangre total sin medir la coagulación",
+  "Componentes guiados por metas",
+  "Cristaloides hasta normalizar la presión",
+  "Solo glóbulos rojos hasta controlar el sangrado"
+ ],
+ "correct": 1,
+ "whyCorrect": "La sangre total funciona como puente hemostático inicial antes de pasar a componentes guiados por protocolo de transfusión masiva, viscoelasticidad o laboratorio.",
+ "pearl": "La corrección de déficits específicos se individualiza.",
+ "trap": "Usarla como único producto indefinidamente.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Práctica actual",
+   "texto": "before transitioning to goal-"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Práctica actual",
+   "texto": "directedcomponenttherapyguidedbyactivationofamassivetrans-"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ignora los déficits medidos.",
+  "Correcta: es la estrategia descrita.",
+  "No: diluye los factores de coagulación.",
+  "No: genera coagulopatía."
+ ]
+},
+{
+ "id": "cir-c287",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: quién se beneficia más",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "¿En qué pacientes de trauma se <span class='hy'>concentra</span> la ventaja de supervivencia de la sangre total frente a componentes?",
+ "options": [
+  "Los de trauma craneal aislado sin sangrado",
+  "Los estables con transfusión programada",
+  "Los que llegan con hipotensión",
+  "Todos los transfundidos por igual"
+ ],
+ "correct": 2,
+ "whyCorrect": "La ventaja se concentró en pacientes hipotensos y creció con la gravedad del choque.",
+ "pearl": "Aplicarla indiscriminadamente puede diluir el beneficio.",
+ "trap": "Suponer un efecto uniforme.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Selección",
+   "texto": "was concentrated among patients with hypotension"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es un área aún por aclarar.",
+  "No: no hay choque que revertir.",
+  "Correcta: es el subgrupo con beneficio.",
+  "No: el efecto depende del estado fisiológico."
+ ]
+},
+{
+ "id": "cir-c288",
+ "tipo": "conducta",
+ "topic": "Trauma · Transfusión de sangre total: mujer en edad fértil Rh negativa",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Mujer de 24 años, <span class='hy'>Rh negativa</span>, en choque hemorrágico; solo hay sangre total Rh positiva. ¿Cuál es el criterio más defendible?",
+ "options": [
+  "Transfundir solo plasma y diferir los glóbulos",
+  "Negar la transfusión hasta tener Rh negativo",
+  "Reanimar solo con cristaloides mientras tanto",
+  "Transfundir sopesando el riesgo inmediato de muerte"
+ ],
+ "correct": 3,
+ "whyCorrect": "La evidencia no establece daño ni seguridad claros; se sopesa la limitada información de seguridad contra el riesgo inmediato de morir por hemorragia.",
+ "pearl": "El riesgo fetal futuro estimado es muy bajo.",
+ "trap": "Retrasar la sangre por el riesgo de aloinmunización.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "decisions must therefore balance"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no corrige la pérdida de oxígeno.",
+  "No: el retraso mata más.",
+  "No: agrava la coagulopatía.",
+  "Correcta: el riesgo vital pesa más."
+ ]
+},
+{
+ "id": "cir-c289",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: riesgo futuro de Rh",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Tras una transfusión urgente Rh positiva en una mujer Rh negativa, la <span class='hy'>muerte fetal futura</span> atribuible a aloinmunización se estima:",
+ "options": [
+  "Menor de 0,3 %",
+  "Alrededor de 5 %",
+  "Alrededor de 15 %",
+  "Mayor de 30 %"
+ ],
+ "correct": 0,
+ "whyCorrect": "Se estima excepcionalmente baja, menor de 0,3 %, frente a la mortalidad mucho mayor de retrasar la transfusión.",
+ "pearl": "Deben ocurrir varios eventos en secuencia para que haya enfermedad hemolítica.",
+ "trap": "Sobrestimar el riesgo y negar la sangre.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Riesgo Rh",
+   "texto": "is exceedingly low (<0.3%)"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la estimación.",
+  "No: es muy superior.",
+  "No: es muy superior.",
+  "No: es muy superior."
+ ]
+},
+{
+ "id": "cir-c290",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: ensayo prehospitalario aleatorizado",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "Un ensayo aleatorizado en ambulancias aéreas comparó hasta dos unidades de sangre total frente a glóbulos rojos más plasma. ¿Cuál fue el <span class='hy'>desenlace principal</span>?",
+ "options": [
+  "Menor mortalidad a 24 horas con sangre total",
+  "Sin diferencia en muerte o transfusión masiva a 24 h",
+  "Mayor hemólisis y suspensión temprana del ensayo",
+  "Menor mortalidad a 90 días con componentes"
+ ],
+ "correct": 1,
+ "whyCorrect": "El desenlace compuesto de muerte o transfusión masiva a 24 horas no difirió; no hubo problemas de seguridad.",
+ "pearl": "El traslado largo y el perfil del sistema limitan la extrapolación.",
+ "trap": "Concluir que la sangre total es superior en todo contexto.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Ensayo SWiFT",
+   "texto": "The primary composite out-"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Ensayo SWiFT",
+   "texto": "between groups (48.7% vs 47.7%; RR, 1.02; 95% CI, 0.80-1.31)."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se demostró.",
+  "Correcta: resultado neutro.",
+  "No: no hubo señal de daño.",
+  "No: no hubo diferencia demostrada."
+ ]
+},
+{
+ "id": "cir-c291",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: hemólisis por anticuerpos del donante",
+ "difficulty": "residencia",
+ "src": "jamasurg_wb26",
+ "vignette": "Preocupa que la sangre total O sin cruzar cause <span class='hy'>hemólisis</span> por anti-A y anti-B. ¿Qué muestra la experiencia civil?",
+ "options": [
+  "Obliga a tipificar antes de transfundir",
+  "Es varias veces más frecuente que con componentes",
+  "No hay exceso claro frente a componentes",
+  "Aparece en la mayoría de receptores A y B"
+ ],
+ "correct": 2,
+ "whyCorrect": "La experiencia civil no ha mostrado un exceso claro de hemólisis ni de reacciones agudas frente a componentes.",
+ "pearl": "Por eso se usan unidades con títulos bajos.",
+ "trap": "Rechazarla por un riesgo teórico no confirmado.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "With respect to hemolysis, contemporary"
+  },
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Seguridad",
+   "texto": "civilian LTOWB experience has not demonstrated a clear excess in"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se usa precisamente sin cruzar.",
+  "No: no se ha visto ese exceso.",
+  "Correcta: es lo observado.",
+  "No: no hay tal frecuencia."
+ ]
+},
+{
+ "id": "cir-c292",
+ "tipo": "datos",
+ "topic": "Trauma · Transfusión de sangre total: limitación del almacenamiento en frío",
+ "difficulty": "dificil",
+ "src": "jamasurg_wb26",
+ "vignette": "¿Qué elemento de la sangre total se <span class='hy'>deteriora</span> de forma medible a los 7 días de almacenamiento en frío?",
+ "options": [
+  "El contenido de glóbulos rojos",
+  "El inicio de la formación del coágulo",
+  "La generación de trombina",
+  "El número y la función plaquetaria"
+ ],
+ "correct": 3,
+ "whyCorrect": "El recuento y la función de las plaquetas disminuyen, con deterioro medible a los 7 y 14 días; el inicio del coágulo se mantiene relativamente estable.",
+ "pearl": "No invalida su utilidad, pero es un área incierta.",
+ "trap": "Creer que todo el potencial hemostático se pierde.",
+ "cita": [
+  {
+   "donde": "Sangre total (JAMA Surgery, 2026), Almacenamiento",
+   "texto": "Platelet count and function decline during cold storage"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es el cambio descrito.",
+  "No: se mantiene relativamente estable.",
+  "No: puede conservarse.",
+  "Correcta: es lo que cae."
+ ]
 }
 ],
   "fichas": [

@@ -9827,6 +9827,258 @@ MP_CONTENIDO.agregar({
   "Correcta: sin bradicardia no sirve.",
   "No: es razonable."
  ]
+},
+{
+ "id": "gin-c301",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: qué muestra se toma",
+ "difficulty": "basica",
+ "src": "jamaim_vph26",
+ "vignette": "Mujer de 36 años de riesgo promedio rechaza el espéculo por una mala experiencia previa. Le ofreces <span class='hy'>recolectar ella misma</span> la muestra para VPH. ¿Qué muestra debe tomar?",
+ "options": [
+  "Hisopado vaginal, sin espéculo",
+  "Raspado del endocérvix con cepillo",
+  "Primera orina de la mañana",
+  "Hisopado anal y perineal"
+ ],
+ "correct": 0,
+ "whyCorrect": "En la autotoma la paciente recoge su muestra con un hisopo vaginal, no cervical, evitando el examen con espéculo.",
+ "pearl": "Ayuda a quienes tienen antecedente de trauma sexual o limitación de movilidad.",
+ "trap": "Creer que ella debe llegar al cuello uterino.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Técnica",
+   "texto": "Patients collect their own samples using a vaginal (not cer- vical)swab,avoidingaspeculum-basedpelvicexamination"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es la muestra descrita.",
+  "No: requiere espéculo y personal.",
+  "No: no es la muestra de la autotoma cervical.",
+  "No: no evalúa el riesgo de cuello uterino."
+ ]
+},
+{
+ "id": "gin-c302",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: paciente con VIH",
+ "difficulty": "dificil",
+ "src": "jamaim_vph26",
+ "vignette": "Mujer de 40 años que vive con <span class='hy'>VIH</span> pide autotoma para no hacerse el examen pélvico. ¿Cuál es la respuesta adecuada?",
+ "options": [
+  "Es la prueba preferida en toda paciente con VIH",
+  "No es de elección; si rechaza el examen, decidirlo juntas",
+  "Está prohibida aun si rechaza el examen pélvico",
+  "Reemplaza el seguimiento por un tamizaje cada diez años"
+ ],
+ "correct": 1,
+ "whyCorrect": "La autotoma no es apropiada en riesgo mayor que el promedio; si rechaza el examen pélvico puede considerarse tras decisión compartida, explicando el mayor riesgo de no detectar lesiones.",
+ "pearl": "En riesgo alto el seguimiento es más frecuente.",
+ "trap": "Extender la indicación de riesgo promedio a la inmunosuprimida.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Indicaciones",
+   "texto": "Primary HPV testing, including self-collected and clinician- collected, is not appropriate for patients at higher than average risk"
+  },
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Excepción",
+   "texto": "self- collected primary HPV testing can be considered after shared de- cision-making"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es la prueba preferida.",
+  "Correcta: es la excepción prevista.",
+  "No: puede considerarse tras informar.",
+  "No: el riesgo alto exige mayor frecuencia."
+ ]
+},
+{
+ "id": "gin-c303",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: exposición a dietilestilbestrol",
+ "difficulty": "dificil",
+ "src": "jamaim_vph26",
+ "vignette": "Mujer con antecedente de exposición <span class='hy'>in utero a dietilestilbestrol</span> consulta para tamizaje. ¿Qué corresponde?",
+ "options": [
+  "Ningún tamizaje si la citología previa fue normal",
+  "Autotoma para VPH cada cinco años",
+  "Citología anual con inspección y palpación vaginal",
+  "Solo ecografía transvaginal cada dos años"
+ ],
+ "correct": 2,
+ "whyCorrect": "En expuestas in utero se hace citología cada año con inspección visual y palpación de la vagina superior y sus paredes.",
+ "pearl": "El riesgo es de adenocarcinoma de células claras.",
+ "trap": "Tratarla como de riesgo promedio.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Tabla",
+   "texto": "Cytology every year with visual inspection and\n\npalpation of the upper vagina and sidewalls;"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo persiste.",
+  "No: la autotoma no es apropiada en alto riesgo.",
+  "Correcta: es el seguimiento descrito.",
+  "No: no es método de tamizaje."
+ ]
+},
+{
+ "id": "gin-c304",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: seguimiento tras tratar una lesión",
+ "difficulty": "residencia",
+ "src": "jamaim_vph26",
+ "vignette": "Paciente tratada hace seis meses por una <span class='hy'>lesión de alto grado</span> pregunta si el control puede ser por autotoma. ¿Qué le indicas?",
+ "options": [
+  "Sí, con tal de repetirla cada cinco años",
+  "Sí, la autotoma es la prueba de control preferida",
+  "No necesita controles después del tratamiento",
+  "No se recomienda; debe tomarla el profesional"
+ ],
+ "correct": 3,
+ "whyCorrect": "La autotoma no se recomienda en vigilancia activa por un resultado anormal ni tras tratar una lesión precancerosa.",
+ "pearl": "Solo si rechaza el examen pélvico podría considerarse tras decisión compartida.",
+ "trap": "Confundir tamizaje con seguimiento.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Indicaciones",
+   "texto": "Self-collected primary HPV testing is also not recom- mended for patients undergoing active surveillance for an abnor- mal screening test result or after treatment for a precancerous le- sion"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ni la prueba ni el intervalo corresponden.",
+  "No: no es la prueba de control.",
+  "No: el seguimiento es prolongado.",
+  "Correcta: es vigilancia, no tamizaje."
+ ]
+},
+{
+ "id": "gin-c305",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: positivo para otros genotipos",
+ "difficulty": "dificil",
+ "src": "jamaim_vph26",
+ "vignette": "Autotoma positiva para VPH de alto riesgo <span class='hy'>distinto de 16 y 18</span>. ¿Cuál es el siguiente paso?",
+ "options": [
+  "Hacer citología sobre la misma muestra vaginal",
+  "Citar para citología tomada por el profesional",
+  "Repetir la autotoma a los cinco años",
+  "Conización diagnóstica inmediata"
+ ],
+ "correct": 1,
+ "whyCorrect": "Los positivos para tipos distintos de 16 y 18 requieren una segunda consulta con citología recolectada por el clínico para definir la conducta.",
+ "pearl": "Otros resultados positivos pasan a colposcopia según las guías de manejo.",
+ "trap": "Intentar citología en la muestra de autotoma.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Manejo del positivo",
+   "texto": "others (those positive for HPV types other than 16/18) will require a second visit for a clinician-collected cytology to determine the next steps in management."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la muestra vaginal no sirve.",
+  "Correcta: se necesita la citología cervical.",
+  "No: deja sin seguimiento un positivo.",
+  "No: es excesiva sin más estudio."
+ ]
+},
+{
+ "id": "gin-c306",
+ "tipo": "datos",
+ "topic": "Tamizaje · Autotoma para VPH: límite frente a la toma por el profesional",
+ "difficulty": "residencia",
+ "src": "jamaim_vph26",
+ "vignette": "¿Cuál es una <span class='hy'>limitación</span> de la muestra autotomada positiva frente a la tomada por el profesional?",
+ "options": [
+  "Detecta muchas menos lesiones de alto grado",
+  "No permite identificar el genotipo viral",
+  "No permite hacer citología con esa muestra",
+  "Requiere espéculo para su procesamiento"
+ ],
+ "correct": 2,
+ "whyCorrect": "La muestra cervical positiva puede usarse de inmediato para citología; la vaginal autotomada no es apta.",
+ "pearl": "Por eso algunos casos requieren una segunda cita.",
+ "trap": "Suponer que ambas muestras son intercambiables.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Manejo del positivo",
+   "texto": "self-collected HPV-positive vaginal samples are not suitable for cy- tologic testing."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la sensibilidad es similar.",
+  "No: la concordancia de tipos es buena.",
+  "Correcta: es la diferencia práctica.",
+  "No: no usa espéculo."
+ ]
+},
+{
+ "id": "gin-c307",
+ "tipo": "datos",
+ "topic": "Tamizaje · Autotoma para VPH: sensibilidad de la autotoma",
+ "difficulty": "residencia",
+ "src": "jamaim_vph26",
+ "vignette": "Comparada con la muestra tomada por el profesional, ¿cómo es la <span class='hy'>sensibilidad</span> de la autotoma para detectar lesión de grado 2 o mayor?",
+ "options": [
+  "Nula sin citología",
+  "Cercana a la mitad",
+  "El doble",
+  "Similar"
+ ],
+ "correct": 3,
+ "whyCorrect": "La autotoma es aceptable por tener sensibilidad similar para lesiones CIN2 o peores y concordancia de genotipos.",
+ "pearl": "Ampliar el acceso solo sirve si los positivos reciben seguimiento.",
+ "trap": "Rechazarla por creerla mucho menos sensible.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Exactitud",
+   "texto": "Self-collected primary HPV testing is acceptable given similar sensitivityfordetectingcervicalintraepithelialneoplasia(CIN)grade 2 or worse to clinician-collected samples"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no depende de la citología.",
+  "No: no hay tal pérdida.",
+  "No: no la supera así.",
+  "Correcta: es comparable."
+ ]
+},
+{
+ "id": "gin-c308",
+ "tipo": "conducta",
+ "topic": "Tamizaje · Autotoma para VPH: tras histerectomía total",
+ "difficulty": "residencia",
+ "src": "jamaim_vph26",
+ "vignette": "Mujer de 50 años con <span class='hy'>histerectomía total</span> por miomas, sin lesiones de alto grado ni cáncer previos, pregunta por su tamizaje. ¿Qué indicas?",
+ "options": [
+  "Autotoma vaginal cada cinco años",
+  "No requiere tamizaje cervical",
+  "Citología de cúpula cada tres años",
+  "Colposcopia anual de control"
+ ],
+ "correct": 1,
+ "whyCorrect": "Tras histerectomía total sin CIN2, CIN3 o adenocarcinoma in situ en los 25 años previos ni cáncer de cuello, no se debe tamizar, incluso si está inmunocomprometida.",
+ "pearl": "Con antecedente de lesión de alto grado la conducta cambia.",
+ "trap": "Seguir tamizando una cúpula sin antecedentes.",
+ "cita": [
+  {
+   "donde": "Autotoma para VPH (JAMA Internal Medicine, 2026), Tabla",
+   "texto": "Screening should not be performed, even in immunocompromised patients"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no está indicada.",
+  "Correcta: no hay cuello que tamizar ni riesgo previo.",
+  "No: no está indicada sin antecedentes.",
+  "No: no tiene indicación."
+ ]
 }
 ],
   "fichas": [

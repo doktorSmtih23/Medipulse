@@ -11223,6 +11223,285 @@ MP_CONTENIDO.agregar({
   "No: la familia suele ayudar.",
   "No: es una barrera al tratamiento."
  ]
+},
+{
+ "id": "ped-c342",
+ "tipo": "diagnostico",
+ "topic": "Dermatología · Mastocitosis: signo de Darier",
+ "difficulty": "basica",
+ "src": "jacip_masto26",
+ "vignette": "Lactante de 8 meses con máculas y placas pardas desde los 3 meses; al <span class='hy'>frotarlas aparecen habón y eritema</span>. Está creciendo bien, sin organomegalias. ¿Cuál es el diagnóstico?",
+ "options": [
+  "Mastocitosis cutánea",
+  "Urticaria colinérgica",
+  "Neurofibromatosis tipo 1",
+  "Histiocitosis de células de Langerhans"
+ ],
+ "correct": 0,
+ "whyCorrect": "Las lesiones típicas con signo de Darier positivo bastan para diagnosticar mastocitosis cutánea.",
+ "pearl": "En niños suele ser limitada a la piel y remitir en la adolescencia.",
+ "trap": "Pedir biopsia de médula ósea de rutina.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Diagnóstico",
+   "texto": "with a positive Darier’s sign is sufficient to diagnose CM."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: lesión típica con Darier positivo.",
+  "No: da habones fugaces sin manchas fijas.",
+  "No: las manchas no forman habón al frotar.",
+  "No: cursa con pápulas descamativas y compromiso sistémico."
+ ]
+},
+{
+ "id": "ped-c343",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: cuándo no provocar el signo",
+ "difficulty": "dificil",
+ "src": "jacip_masto26",
+ "vignette": "Recién nacido con <span class='hy'>piel engrosada y eritematosa en casi toda su extensión</span> y ampollas. ¿Qué precaución tienes al examinar el signo de Darier?",
+ "options": [
+  "Frotar con fuerza para confirmarlo",
+  "Evitarlo o provocarlo con suavidad",
+  "Repetirlo en varias zonas a la vez",
+  "Hacerlo tras suspender la analgesia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Con alta carga de mastocitos, como en la forma difusa, la irritación fuerte puede causar rubor e incluso hipotensión.",
+ "pearl": "También aplica al mastocitoma y a la forma maculopapular polimorfa.",
+ "trap": "Frotar enérgicamente una piel muy infiltrada.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Examen físico",
+   "texto": "Darier’s sign should be avoided or elicited gently"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: puede desencadenar hipotensión.",
+  "Correcta: evita liberar mediadores en masa.",
+  "No: multiplica la liberación de mediadores.",
+  "No: no tiene ningún fundamento."
+ ]
+},
+{
+ "id": "ped-c344",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: cuándo sospechar enfermedad sistémica",
+ "difficulty": "dificil",
+ "src": "jacip_masto26",
+ "vignette": "Niña de 4 años con mastocitosis cutánea. En el control hay <span class='hy'>hepatoesplenomegalia y citopenias</span>. ¿Qué procede?",
+ "options": [
+  "Esperar la regresión en la pubertad",
+  "Aumentar solo el antihistamínico",
+  "Considerar biopsia de médula ósea",
+  "Repetir el signo de Darier"
+ ],
+ "correct": 2,
+ "whyCorrect": "Citopenia, falla para crecer, disfunción orgánica u organomegalia obligan a considerar biopsia de médula ósea.",
+ "pearl": "La ecografía abdominal ayuda porque la organomegalia predice enfermedad sistémica.",
+ "trap": "Asumir que toda mastocitosis infantil es solo cutánea.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Médula ósea",
+   "texto": "A BM biopsy should be considered if pediatric patients present with cytopenia, failure to thrive"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: retrasa el diagnóstico.",
+  "No: no estudia la causa.",
+  "Correcta: hay signos de enfermedad sistémica.",
+  "No: no informa sobre órganos internos."
+ ]
+},
+{
+ "id": "ped-c345",
+ "tipo": "datos",
+ "topic": "Dermatología · Mastocitosis: triptasa tras anafilaxia",
+ "difficulty": "dificil",
+ "src": "jacip_masto26",
+ "vignette": "Niño con mastocitosis que tuvo anafilaxia y ya se recuperó. ¿Cuándo debe medirse la <span class='hy'>triptasa basal</span>?",
+ "options": [
+  "Seis meses después como mínimo",
+  "A los 30 minutos del inicio",
+  "Durante la reacción aguda",
+  "24 a 48 horas tras resolverse"
+ ],
+ "correct": 3,
+ "whyCorrect": "La triptasa basal se determina 24 a 48 horas después de la resolución clínica, porque sube transitoriamente durante la anafilaxia.",
+ "pearl": "Más de 20 ng/mL es criterio menor de enfermedad sistémica.",
+ "trap": "Tomar como basal una muestra de la fase aguda.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Triptasa",
+   "texto": "baseline serum tryptase levels should be determined 24 to 48 hours following the clinical resolution of anaphylaxis"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es necesario esperar tanto.",
+  "No: sigue elevada por la reacción.",
+  "No: no representa el basal.",
+  "Correcta: ya refleja el valor basal."
+ ]
+},
+{
+ "id": "ped-c346",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: vacunación",
+ "difficulty": "residencia",
+ "src": "jacip_masto26",
+ "vignette": "Madre de un lactante con mastocitosis cutánea pregunta si debe <span class='hy'>suspender las vacunas</span>. ¿Qué le indicas?",
+ "options": [
+  "Diferir todas hasta la pubertad",
+  "Vacunar según el esquema vigente",
+  "Omitir las vacunas de virus vivos",
+  "Vacunar solo tras biopsia de médula"
+ ],
+ "correct": 1,
+ "whyCorrect": "Deben vacunarse según las recomendaciones locales o nacionales, porque las reacciones no son significativamente mayores; con premedicación antihistamínica y observación según el caso.",
+ "pearl": "Con piel muy extensa o triptasa alta, la primera dosis conviene en entorno controlado.",
+ "trap": "Retirar la vacunación por miedo a la reacción.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Vacunas",
+   "texto": "Children with mastocytosis should be vaccinated according to local institutional or national recommendations"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: deja al niño desprotegido.",
+  "Correcta: es la recomendación.",
+  "No: no hay esa restricción.",
+  "No: no se requiere biopsia."
+ ]
+},
+{
+ "id": "ped-c347",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: medicamentos sin reacción previa",
+ "difficulty": "residencia",
+ "src": "jacip_masto26",
+ "vignette": "Niño con mastocitosis que <span class='hy'>nunca ha reaccionado a ibuprofeno</span> tiene fiebre y dolor. ¿Cuál es el criterio correcto?",
+ "options": [
+  "Exigir pruebas preoperatorias previas",
+  "Prohibir todos los antiinflamatorios",
+  "No retirar el fármaco por precaución",
+  "Usar solo corticoide sistémico"
+ ],
+ "correct": 2,
+ "whyCorrect": "En niños sin reacciones previas no se recomienda suspender medicamentos ni hacer pruebas preoperatorias de rutina; sí evitar lo que ya le causó reacción.",
+ "pearl": "Varios fármacos pueden liberar mediadores, pero el antecedente personal manda.",
+ "trap": "Dar una lista de prohibiciones sin antecedente.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Desencadenantes",
+   "texto": "it is not recommended to withhold any medications or to perform routine preoperative drug testing."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se recomiendan de rutina.",
+  "No: restringe sin beneficio.",
+  "Correcta: no hay razón para retirarlo.",
+  "No: expone a efectos adversos."
+ ]
+},
+{
+ "id": "ped-c348",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: primera línea en síntomas",
+ "difficulty": "residencia",
+ "src": "jacip_masto26",
+ "vignette": "Escolar de 5 años con mastocitosis maculopapular y <span class='hy'>prurito y rubor frecuentes</span>. ¿Qué inicias como primera línea?",
+ "options": [
+  "Imatinib por vía oral",
+  "Corticoide oral por varios meses",
+  "Omalizumab subcutáneo mensual",
+  "Antihistamínico H1 de segunda generación"
+ ],
+ "correct": 3,
+ "whyCorrect": "En niños sintomáticos la primera línea son los antihistamínicos H1 de segunda generación y/o estabilizadores del mastocito.",
+ "pearl": "La dosis puede aumentarse hasta cuatro veces la habitual.",
+ "trap": "Empezar por terapias reservadas a casos refractarios.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Tratamiento",
+   "texto": "In symptomatic children, the first-line therapy includes second-generation H1 antihistamines"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se reserva para enfermedad agresiva o refractaria.",
+  "No: el uso prolongado daña el crecimiento.",
+  "No: es para casos graves refractarios.",
+  "Correcta: es la primera línea."
+ ]
+},
+{
+ "id": "ped-c349",
+ "tipo": "conducta",
+ "topic": "Dermatología · Mastocitosis: autoinyector de adrenalina",
+ "difficulty": "dificil",
+ "src": "jacip_masto26",
+ "vignette": "¿En cuál de estos niños con mastocitosis cutánea se justifica <span class='hy'>prescribir autoinyector de adrenalina</span>?",
+ "options": [
+  "Mastocitoma solitario asintomático",
+  "Forma difusa con ampollas y triptasa alta",
+  "Pocas máculas sin ningún síntoma",
+  "Prurito leve controlado con loratadina"
+ ],
+ "correct": 1,
+ "whyCorrect": "Se sugiere en lesiones extensas o difusas, síntomas graves o recurrentes, anafilaxia previa, triptasa mayor de 20 ng/mL o enfermedad sistémica.",
+ "pearl": "Hay que entrenar a cuidadores y prever una segunda dosis.",
+ "trap": "Formular adrenalina por el solo diagnóstico.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Medicación de emergencia",
+   "texto": "suggest providing an epinephrine autoinjector to children with extensive skin lesions, including those with DCM"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el riesgo es muy bajo.",
+  "Correcta: reúne factores de riesgo.",
+  "No: el riesgo es muy bajo.",
+  "No: no tiene datos de gravedad."
+ ]
+},
+{
+ "id": "ped-c350",
+ "tipo": "datos",
+ "topic": "Dermatología · Mastocitosis: pronóstico",
+ "difficulty": "basica",
+ "src": "jacip_masto26",
+ "vignette": "Los padres de un lactante con mastocitosis maculopapular polimorfa preguntan qué esperar. ¿Cuál es la evolución <span class='hy'>más habitual</span>?",
+ "options": [
+  "Tiende a remitir hacia la pubertad",
+  "Progresa a leucemia de mastocitos",
+  "Persiste igual durante toda la vida",
+  "Evoluciona a linfoma cutáneo"
+ ],
+ "correct": 0,
+ "whyCorrect": "La mastocitosis cutánea infantil suele tener un pronóstico favorable con regresión espontánea alrededor de la pubertad.",
+ "pearl": "La variante monomorfa puede persistir en la edad adulta.",
+ "trap": "Extrapolar el comportamiento del adulto al niño.",
+ "cita": [
+  {
+   "donde": "Mastocitosis en niños (JACI In Practice, 2026), Pronóstico",
+   "texto": "polymorphic MPCM resolves spontaneously around puberty."
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: es el curso habitual.",
+  "No: es excepcional.",
+  "No: es más propio del adulto.",
+  "No: no es parte de su evolución."
+ ]
 }
 ],
   "fichas": [

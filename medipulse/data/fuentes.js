@@ -4,6 +4,10 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"jamasurg_wb26", t:"Whole-Blood Transfusion From Empiricism to Evidence: A Narrative Review", r:"Torres CM, Jenkins D, Sakran JV. JAMA Surg 2026. doi:10.1001/jamasurg.2026.2574", y:2026, k:"review", u:"https://doi.org/10.1001/jamasurg.2026.2574"},
+  {id:"jamaim_vph26", t:"Cervical Cancer Screening Updates: Focus on Self-Collected Primary Human Papillomavirus Testing", r:"Holt HK, Kislovskiy Y, Sawaya GF. JAMA Intern Med 2026. doi:10.1001/jamainternmed.2026.3980", y:2026, k:"review", u:"https://doi.org/10.1001/jamainternmed.2026.3980"},
+  {id:"jacip_masto26", t:"Management of Mastocytosis and Mast Cell Activation in Children", r:"Carter MC, Lange M, Alvarez-Twose I, et al. J Allergy Clin Immunol Pract 2026;14:30-42. doi:10.1016/j.jaip.2025.11.016", y:2026, k:"review", u:"https://doi.org/10.1016/j.jaip.2025.11.016"},
+  {id:"jamasurg_pig26", t:"Comprehensive Review of Pigtail Catheter Management", r:"Anderson D, Elgar G, Cooke DT, Godoy LA. JAMA Surg 2026. doi:10.1001/jamasurg.2026.4169", y:2026, k:"review", u:"https://doi.org/10.1001/jamasurg.2026.4169"},
   {id:"nejm_vasc24", t:"Primary Central Nervous System Vasculitis", r:"Salvarani C, Hunder GG, Brown RD Jr. N Engl J Med 2024;391:1028-1037. doi:10.1056/NEJMra2314942", y:2024, k:"review", u:"https://doi.org/10.1056/NEJMra2314942"},
   {id:"jamaped_opio26", t:"Naloxone and Buprenorphine Treatment for Adolescent Opioid Overdose and Opioid Use Disorder: A Review", r:"Ball A, Buresh C, Hadland SE. JAMA Pediatr 2026;180:441-448. doi:10.1001/jamapediatrics.2025.6113", y:2026, k:"review", u:"https://doi.org/10.1001/jamapediatrics.2025.6113"},
   {id:"esc_rehab26", t:"2026 ESC Guidelines on Cardiac Rehabilitation", r:"European Heart Journal, 2026. doi:10.1093/eurheartj/ehag099", y:2026, k:"guideline", u:"https://doi.org/10.1093/eurheartj/ehag099"},
