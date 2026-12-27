@@ -4,6 +4,7 @@
 // v: nota de vigencia que se muestra en la biblioteca (vacía = versión más reciente publicada).
 const SOURCES_CHECKED = "noviembre de 2026";
 const SOURCES = [
+  {id:"eurds22", t:"European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update", r:"Neonatology, 2023", y:2023, k:"guia", u:"https://doi.org/10.1159/000528914"},
   {id:"bsh_hsub26", t:"Clinical practice guideline: sudden hearing loss. The Brazilian taskforce (ABORL/SBO) 2026 (Bahmad F, et al.)", r:"Brazilian Journal of Otorhinolaryngology 2026;93:101903. doi:10.1016/j.bjorl.2026.101903", y:2026, k:"guideline", u:"https://doi.org/10.1016/j.bjorl.2026.101903"},
   {id:"efort_mlk26", t:"Multiligament-injured knee: what the general orthopedic surgeon should know (Hantes M, et al.)", r:"EFORT Open Reviews 2026;11:426-436. doi:10.1530/EOR-2026-0053", y:2026, k:"review", u:"https://doi.org/10.1530/EOR-2026-0053"},
   {id:"jamapsy_adj26", t:"Adjunctive Antipsychotics in Major Depressive Disorder: A Systematic Review and Network Meta-Analysis (McIntyre RS, et al.)", r:"JAMA Psychiatry 2026;83:741-750. doi:10.1001/jamapsychiatry.2026.0658", y:2026, k:"review", u:"https://doi.org/10.1001/jamapsychiatry.2026.0658"},
