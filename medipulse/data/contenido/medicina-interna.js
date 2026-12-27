@@ -48128,6 +48128,716 @@ MP_CONTENIDO.agregar({
   "No: es inferior a los umbrales.",
   "No: podría ser supramáximo."
  ]
+},
+{
+ "id": "mi-c1493",
+ "tipo": "conducta",
+ "topic": "Neumología · Cánula de alto flujo: neumonía con hipoxemia",
+ "difficulty": "basica",
+ "src": "ers_hfnc22",
+ "vignette": "Hombre de 58 años con neumonía y <span class='hy'>insuficiencia respiratoria hipoxémica</span>. Con oxígeno por cánula convencional persiste con saturación baja y 30 respiraciones por minuto, sin indicación de intubación inmediata. ¿Qué soporte conviene?",
+ "options": [
+  "Mascarilla de oxígeno convencional",
+  "Cánula nasal de alto flujo",
+  "Presión positiva continua domiciliaria",
+  "Broncodilatador nebulizado continuo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En insuficiencia respiratoria aguda hipoxémica se sugiere la cánula de alto flujo sobre el oxígeno convencional.",
+ "pearl": "Hipoxémico: alto flujo antes que oxígeno convencional.",
+ "trap": "Subir indefinidamente el oxígeno convencional.",
+ "cita": [
+  {
+   "donde": "Guía ERS de cánula nasal de alto flujo (Eur Respir J 2022), recomendación 1",
+   "texto": "HFNC over COT in hypoxaemic ARF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es oxígeno convencional.",
+  "Correcta: es lo sugerido en hipoxemia.",
+  "No: no es el equipo para esta urgencia.",
+  "No: no corrige la hipoxemia."
+ ]
+},
+{
+ "id": "mi-c1494",
+ "tipo": "conducta",
+ "topic": "Neumología · Cánula de alto flujo: alto flujo o ventilación no invasiva",
+ "difficulty": "residencia",
+ "src": "ers_hfnc22",
+ "vignette": "Mujer de 44 años con neumonía viral, <span class='hy'>hipoxemia sin hipercapnia</span> y sin EPOC ni falla cardiaca. Se decide escalar el soporte y hay disponibles varios equipos. ¿Cuál es el preferido como primera opción?",
+ "options": [
+  "Ventilación no invasiva con dos niveles de presión",
+  "Cánula nasal de alto flujo",
+  "Máscara con reservorio de forma prolongada",
+  "Intubación electiva sin ensayo previo"
+ ],
+ "correct": 1,
+ "whyCorrect": "La guía sugiere la cánula de alto flujo sobre la ventilación no invasiva en la insuficiencia respiratoria hipoxémica.",
+ "pearl": "Hipoxémico puro: alto flujo antes que ventilación no invasiva.",
+ "trap": "Tratar toda falla respiratoria con ventilación no invasiva.",
+ "cita": [
+  {
+   "donde": "Guía ERS de cánula nasal de alto flujo (Eur Respir J 2022), recomendación 2",
+   "texto": "HFNC over NIV in hypoxaemic ARF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se prefiere el alto flujo aquí.",
+  "Correcta: preferida sobre la ventilación no invasiva.",
+  "No: es oxígeno convencional.",
+  "No: no hay indicación de intubar ya."
+ ]
+},
+{
+ "id": "mi-c1495",
+ "tipo": "conducta",
+ "topic": "Neumología · Cánula de alto flujo: pausas de la ventilación no invasiva",
+ "difficulty": "dificil",
+ "src": "ers_hfnc22",
+ "vignette": "Paciente en <span class='hy'>ventilación no invasiva</span> que necesita pausas para comer y para el cuidado de la piel. Durante las pausas se desatura. ¿Qué soporte usar mientras está sin la máscara?",
+ "options": [
+  "Oxígeno por cánula convencional",
+  "Cánula nasal de alto flujo",
+  "Ningún soporte durante la pausa",
+  "Máscara simple a flujo bajo"
+ ],
+ "correct": 1,
+ "whyCorrect": "En las pausas de la ventilación no invasiva se sugiere la cánula de alto flujo sobre el oxígeno convencional.",
+ "pearl": "Las pausas de la máscara se cubren con alto flujo.",
+ "trap": "Volver al oxígeno convencional en cada pausa.",
+ "cita": [
+  {
+   "donde": "Guía ERS de cánula nasal de alto flujo (Eur Respir J 2022), recomendación 3",
+   "texto": "HFNC over COT during breaks from NIV"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: es inferior en las pausas.",
+  "Correcta: sugerida durante las pausas.",
+  "No: deja al paciente sin apoyo.",
+  "No: es oxígeno convencional."
+ ]
+},
+{
+ "id": "mi-c1496",
+ "tipo": "datos",
+ "topic": "Neumología · Cánula de alto flujo: posoperatorio de alto riesgo",
+ "difficulty": "avanzada",
+ "src": "ers_hfnc22",
+ "vignette": "Hombre de 70 años, obeso, en posoperatorio de cirugía abdominal mayor y con <span class='hy'>alto riesgo de complicaciones pulmonares</span>. ¿Qué plantea la guía europea sobre el soporte preventivo?",
+ "options": [
+  "Alto flujo como única opción válida",
+  "Alto flujo o ventilación no invasiva",
+  "Oxígeno convencional como preferido",
+  "Ningún soporte hasta que haya falla"
+ ],
+ "correct": 1,
+ "whyCorrect": "En posoperados de alto riesgo se sugiere cualquiera de las dos: cánula de alto flujo o ventilación no invasiva. En los de bajo riesgo las alternativas son alto flujo u oxígeno convencional.",
+ "pearl": "Posoperatorio: alto riesgo, alto flujo o no invasiva.",
+ "trap": "Aplicar la regla del paciente de bajo riesgo al de alto riesgo.",
+ "cita": [
+  {
+   "donde": "Guía ERS de cánula nasal de alto flujo (Eur Respir J 2022), recomendaciones 4 y 5",
+   "texto": "either HFNC or NIV in post-operative patients at high risk of pulmonary complications"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: la ventilación no invasiva también vale.",
+  "Correcta: ambas son aceptables.",
+  "No: esa dupla es para bajo riesgo.",
+  "No: la recomendación es preventiva."
+ ]
+},
+{
+ "id": "mi-c1497",
+ "tipo": "conducta",
+ "topic": "Neumología · Cánula de alto flujo: EPOC con hipercapnia",
+ "difficulty": "basica",
+ "src": "ers_hfnc22",
+ "vignette": "Hombre de 72 años con EPOC exacerbado, pH 7,29 y <span class='hy'>PaCO2 elevada</span>, consciente y sin contraindicaciones para máscara. El equipo tiene disponible cánula de alto flujo. ¿Qué se intenta primero?",
+ "options": [
+  "Cánula nasal de alto flujo",
+  "Ventilación no invasiva",
+  "Oxígeno a alto flujo por reservorio",
+  "Intubación orotraqueal inmediata"
+ ],
+ "correct": 1,
+ "whyCorrect": "En EPOC con falla respiratoria hipercápnica se sugiere un ensayo de ventilación no invasiva antes de usar la cánula de alto flujo.",
+ "pearl": "Hipercapnia en EPOC: primero ventilación no invasiva.",
+ "trap": "Usar alto flujo de entrada por ser más cómodo.",
+ "cita": [
+  {
+   "donde": "Guía ERS de cánula nasal de alto flujo (Eur Respir J 2022), recomendación 8",
+   "texto": "trialling NIV prior to use of HFNC in patients with COPD and hypercapnic ARF"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: va después del ensayo no invasivo.",
+  "Correcta: es el primer paso sugerido.",
+  "No: puede empeorar la hipercapnia.",
+  "No: aún no está indicada."
+ ]
+},
+{
+ "id": "mi-c1498",
+ "tipo": "diagnostico",
+ "topic": "Infectología · Úlcera genital: herpes, prueba diagnóstica",
+ "difficulty": "basica",
+ "src": "eu_herpes24",
+ "vignette": "Mujer de 23 años con <span class='hy'>vesículas y erosiones vulvares dolorosas</span> de 3 días. Nunca había tenido algo parecido. ¿Qué examen confirma mejor el diagnóstico?",
+ "options": [
+  "Citología de Tzanck de la base de la lesión",
+  "Detección de ADN viral en hisopado de la lesión",
+  "Serología IgM en sangre en la primera consulta",
+  "Inmunofluorescencia directa para antígeno viral"
+ ],
+ "correct": 1,
+ "whyCorrect": "La detección de ADN del virus en el hisopado es el método de referencia y el preferido; además permite tipificar entre tipo 1 y 2 en el primer episodio.",
+ "pearl": "Lesión activa: hisopo y PCR, con tipificación.",
+ "trap": "Pedir serología o Tzanck teniendo una lesión para hisopar.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), método preferido",
+   "texto": "HSV DNA detection is now considered the gold standard for diagnosis"
+  },
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), obsoletos",
+   "texto": "Tzanck and Papanicolaou staining are no longer recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ya no se recomienda.",
+  "Correcta: es el método de referencia.",
+  "No: la serología no confirma la lesión actual.",
+  "No: ya no se recomienda como método."
+ ]
+},
+{
+ "id": "mi-c1499",
+ "tipo": "conducta",
+ "topic": "Infectología · Úlcera genital: herpes, inicio del antiviral",
+ "difficulty": "residencia",
+ "src": "eu_herpes24",
+ "vignette": "Hombre de 27 años con primer episodio de úlceras genitales múltiples y dolorosas que comenzaron <span class='hy'>hace 4 días</span>; todavía aparecen vesículas nuevas. Se tomó el hisopado. ¿Qué haces?",
+ "options": [
+  "Esperar la PCR antes de dar tratamiento",
+  "Iniciar antiviral oral en la misma consulta",
+  "Indicar aciclovir en crema sobre las lesiones",
+  "Hospitalizar para aciclovir intravenoso"
+ ],
+ "correct": 1,
+ "whyCorrect": "Quien consulta dentro de los 5 días del inicio, o mientras siguen saliendo lesiones, debe recibir antiviral oral. Los tópicos no se recomiendan y la vía venosa se reserva para quien no tolera la oral.",
+ "pearl": "Ventana: 5 días o lesiones nuevas.",
+ "trap": "Retrasar el antiviral hasta tener la confirmación.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), indicación",
+   "texto": "Patients presenting within 5 days of the start of the episode, or while new lesions are still forming, should be given oral antiviral drugs"
+  },
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), tópicos",
+   "texto": "Topical agents are not recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el tratamiento no debe esperar.",
+  "Correcta: está dentro de la ventana.",
+  "No: los tópicos no se recomiendan.",
+  "No: tolera la vía oral."
+ ]
+},
+{
+ "id": "mi-c1500",
+ "tipo": "datos",
+ "topic": "Infectología · Úlcera genital: herpes, dosis del primer episodio",
+ "difficulty": "dificil",
+ "src": "eu_herpes24",
+ "vignette": "Mujer de 31 años, inmunocompetente y sin embarazo, con <span class='hy'>primer episodio</span> de herpes genital. ¿Cuál es un esquema adecuado de valaciclovir oral?",
+ "options": [
+  "500 mg una vez al día por 3 días",
+  "500 mg dos veces al día por 5 a 10 días",
+  "1000 mg tres veces al día por 14 a 21 días",
+  "2000 mg dos veces al día por un solo día"
+ ],
+ "correct": 1,
+ "whyCorrect": "Para el primer episodio los esquemas duran de 5 a 10 días; con valaciclovir es 500 mg dos veces al día.",
+ "pearl": "Primer episodio: valaciclovir 500 mg cada 12 horas, 5 a 10 días.",
+ "trap": "Usar la pauta corta de las recurrencias en el primer episodio.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), duración",
+   "texto": "The recommended regimens—all for 5–10 days"
+  },
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), dosis",
+   "texto": "Valaciclovir 500 mg two times a day"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: dosis y duración insuficientes.",
+  "Correcta: es el esquema del primer episodio.",
+  "No: es la pauta usada en el zóster y prolongada.",
+  "No: es la pauta del herpes labial."
+ ]
+},
+{
+ "id": "mi-c1501",
+ "tipo": "conducta",
+ "topic": "Infectología · Úlcera genital: herpes, recurrencia episódica",
+ "difficulty": "residencia",
+ "src": "eu_herpes24",
+ "vignette": "Hombre de 29 años con herpes genital conocido y <span class='hy'>3 recurrencias al año</span>, que reconoce el pródromo. Prefiere tratar solo los brotes. ¿Cuál esquema corto conviene intentar primero?",
+ "options": [
+  "Aciclovir 800 mg tres veces al día por 2 días",
+  "Aciclovir 400 mg dos veces al día de forma continua",
+  "Aciclovir 200 mg una vez al día por 10 días",
+  "Aciclovir en crema cinco veces al día por 5 días"
+ ],
+ "correct": 0,
+ "whyCorrect": "Para las recurrencias se ensayan primero las pautas cortas, como aciclovir 800 mg tres veces al día por 2 días, iniciadas por el propio paciente.",
+ "pearl": "Brote recurrente: pauta corta y medicamento en casa.",
+ "trap": "Dar terapia supresora a quien pide tratar los brotes.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), pauta corta",
+   "texto": "Aciclovir 800 mg three times daily for 2 days"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "Correcta: pauta corta de primera intención.",
+  "No: es terapia supresora continua.",
+  "No: dosis insuficiente.",
+  "No: los tópicos no se recomiendan."
+ ]
+},
+{
+ "id": "mi-c1502",
+ "tipo": "conducta",
+ "topic": "Infectología · Úlcera genital: herpes, terapia supresora",
+ "difficulty": "dificil",
+ "src": "eu_herpes24",
+ "vignette": "Mujer de 34 años con herpes genital y <span class='hy'>recurrencias muy frecuentes</span> que afectan su vida de pareja. Acepta tomar medicación diaria. ¿Qué esquema indicas?",
+ "options": [
+  "Aciclovir 400 mg una vez al día",
+  "Aciclovir 400 mg dos veces al día",
+  "Aciclovir 800 mg tres veces al día por 2 días al mes",
+  "Aciclovir tópico diario en la zona de los brotes"
+ ],
+ "correct": 1,
+ "whyCorrect": "La supresión con aciclovir usa 800 mg al día repartidos, como 400 mg dos veces; una sola toma diaria de aciclovir no suprime las recurrencias. La decisión se revisa al menos cada año.",
+ "pearl": "Aciclovir supresor: nunca en una sola toma diaria.",
+ "trap": "Simplificar a una toma diaria con aciclovir.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), dosis",
+   "texto": "The optimal total daily dose of suppressive aciclovir therapy is 800 mg"
+  },
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), una toma",
+   "texto": "Once‐daily aciclovir does not suppress genital herpes recurrences"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: una toma diaria no suprime.",
+  "Correcta: 800 mg al día divididos.",
+  "No: es la pauta episódica.",
+  "No: los tópicos no se recomiendan."
+ ]
+},
+{
+ "id": "mi-c1503",
+ "tipo": "conducta",
+ "topic": "Infectología · Úlcera genital: herpes, serología en asintomáticos",
+ "difficulty": "avanzada",
+ "src": "eu_herpes24",
+ "vignette": "Hombre de 25 años, sin síntomas ni antecedente de lesiones y sin factores especiales, pide en un chequeo una <span class='hy'>serología para herpes</span>. ¿Qué es lo adecuado?",
+ "options": [
+  "Pedir IgM y repetirla cada seis meses",
+  "Explicar que no se recomienda de rutina",
+  "Hisopar uretra y glande para PCR de tamizaje",
+  "Tratar de forma empírica y pedir IgG después"
+ ],
+ "correct": 1,
+ "whyCorrect": "La serología no se recomienda de rutina en personas asintomáticas; el hisopado sin lesiones tampoco sirve, porque la excreción viral es intermitente.",
+ "pearl": "Sin síntomas: no hay tamizaje de herpes.",
+ "trap": "Buscar el estado de portador con hisopados.",
+ "cita": [
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), serología",
+   "texto": "Serological testing is not routinely recommended in asymptomatic patients"
+  },
+  {
+   "donde": "Guía europea de herpes genital (J Eur Acad Dermatol Venereol 2025), hisopado",
+   "texto": "testing swabs from asymptomatic patients is not recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no es una prueba útil de tamizaje.",
+  "Correcta: no está indicada de rutina.",
+  "No: la excreción es intermitente.",
+  "No: no hay indicación de tratar."
+ ]
+},
+{
+ "id": "mi-c1504",
+ "tipo": "conducta",
+ "topic": "Neurología · Hemorragia subaracnoidea: cuándo tratar el aneurisma",
+ "difficulty": "residencia",
+ "src": "aha_hsa23",
+ "vignette": "Mujer de 48 años con hemorragia subaracnoidea y aneurisma de la arteria comunicante anterior identificado en la angiotomografía <span class='hy'>6 horas</span> después del ictus. Está estable. ¿Cuándo debe asegurarse el aneurisma?",
+ "options": [
+  "Tras 2 semanas, pasada la ventana de vasoespasmo",
+  "Tan pronto sea posible, idealmente en 24 horas",
+  "Entre el día 7 y el 10, con el cerebro desinflamado",
+  "Solo si presenta un segundo sangrado"
+ ],
+ "correct": 1,
+ "whyCorrect": "El resangrado aumenta la mortalidad; la evaluación, la identificación de la fuente y el tratamiento del aneurisma roto se recomiendan de preferencia dentro de las primeras 24 horas.",
+ "pearl": "Aneurisma roto: asegurarlo en las primeras 24 horas.",
+ "trap": "Diferir la oclusión por temor al vasoespasmo.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), mensaje clave",
+   "texto": "treatment of the ruptured aneurysm are recommended, preferably within 24 hours"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: expone al resangrado.",
+  "Correcta: es el plazo recomendado.",
+  "No: es el periodo de mayor vasoespasmo.",
+  "No: el resangrado puede ser letal."
+ ]
+},
+{
+ "id": "mi-c1505",
+ "tipo": "conducta",
+ "topic": "Neurología · Hemorragia subaracnoidea: clip o coil",
+ "difficulty": "dificil",
+ "src": "aha_hsa23",
+ "vignette": "Hombre de 52 años, buen grado clínico, con aneurisma roto de la <span class='hy'>circulación anterior</span> que el equipo considera igualmente apto para clipaje o embolización primaria. ¿Qué se recomienda?",
+ "options": [
+  "Clipaje quirúrgico por ser más definitivo",
+  "Embolización primaria con coils",
+  "Manejo médico y repetir imagen en 3 meses",
+  "Derivación ventricular como tratamiento único"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando ambas técnicas son igualmente apropiadas en un paciente de buen grado con aneurisma de circulación anterior, se recomienda la embolización primaria para mejorar el desenlace funcional al año.",
+ "pearl": "Apto para ambas: coil.",
+ "trap": "Elegir clip solo porque es la técnica clásica.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), modalidad",
+   "texto": "primary coiling is recommended in preference to clipping to improve 1-year functional outcome"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: el coil da mejor desenlace funcional.",
+  "Correcta: es la opción recomendada.",
+  "No: deja el riesgo de resangrado.",
+  "No: no ocluye el aneurisma."
+ ]
+},
+{
+ "id": "mi-c1506",
+ "tipo": "conducta",
+ "topic": "Neurología · Hemorragia subaracnoidea: estatinas y magnesio",
+ "difficulty": "avanzada",
+ "src": "aha_hsa23",
+ "vignette": "Paciente en el día 2 de una hemorragia subaracnoidea aneurismática ya embolizada. Recibe nimodipino. Un residente propone añadir <span class='hy'>atorvastatina y sulfato de magnesio</span> para prevenir la isquemia tardía. ¿Qué respondes?",
+ "options": [
+  "Añadir ambos desde hoy y por 21 días",
+  "No añadir ninguno de forma rutinaria",
+  "Añadir solo magnesio en infusión continua",
+  "Añadir solo la estatina en dosis alta"
+ ],
+ "correct": 1,
+ "whyCorrect": "No se recomienda el uso rutinario de estatinas ni de magnesio intravenoso; el nimodipino enteral temprano es el fármaco que previene la isquemia cerebral tardía.",
+ "pearl": "Isquemia tardía: nimodipino; ni estatina ni magnesio.",
+ "trap": "Sumar fármacos con plausibilidad pero sin beneficio demostrado.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), rutina",
+   "texto": "Routine use of statin therapy and intravenous magnesium is not recommended"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: ninguno ha mostrado beneficio.",
+  "Correcta: no se recomiendan de rutina.",
+  "No: el magnesio tampoco sirve de rutina.",
+  "No: la estatina tampoco sirve de rutina."
+ ]
+},
+{
+ "id": "mi-c1507",
+ "tipo": "conducta",
+ "topic": "Neurología · Hemorragia subaracnoidea: isquemia cerebral tardía sintomática",
+ "difficulty": "residencia",
+ "src": "aha_hsa23",
+ "vignette": "Mujer de 55 años, día 7 tras la embolización de un aneurisma, presenta <span class='hy'>afasia y debilidad del brazo derecho</span> nuevas. La tomografía descarta resangrado e hidrocefalia. ¿Qué medida hemodinámica indicas?",
+ "options": [
+  "Restringir líquidos y bajar la presión arterial",
+  "Elevar la presión arterial y mantener euvolemia",
+  "Expandir con coloides hasta lograr hipervolemia",
+  "Iniciar antihipertensivos y diurético de asa"
+ ],
+ "correct": 1,
+ "whyCorrect": "En la isquemia cerebral tardía sintomática elevar la presión arterial y mantener la euvolemia puede reducir su progresión y gravedad.",
+ "pearl": "Déficit nuevo por vasoespasmo: subir presión, euvolemia.",
+ "trap": "Bajar la presión en un territorio con perfusión comprometida.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), isquemia tardía",
+   "texto": "Elevating blood pressure and maintaining euvolemia in patients with symptomatic delayed cerebral ischemia can be beneficial"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: empeora la perfusión cerebral.",
+  "Correcta: es la conducta recomendada.",
+  "No: la hipervolemia añade daño.",
+  "No: reduce la presión de perfusión."
+ ]
+},
+{
+ "id": "mi-c1508",
+ "tipo": "conducta",
+ "topic": "Neurología · Hemorragia subaracnoidea: profilaxis hemodinámica",
+ "difficulty": "dificil",
+ "src": "aha_hsa23",
+ "vignette": "Hombre de 46 años en el día 3, neurológicamente <span class='hy'>sin déficit nuevo</span>, con riesgo de isquemia cerebral tardía. ¿Qué estrategia de volumen y presión es adecuada como prevención?",
+ "options": [
+  "Hipervolemia e hipertensión inducidas de entrada",
+  "Euvolemia sin aumento profiláctico de la presión",
+  "Restricción hídrica para evitar el edema",
+  "Hemodilución con cristaloides en bolos repetidos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El aumento hemodinámico profiláctico y la hipervolemia no deben realizarse por el daño iatrogénico; se busca la euvolemia.",
+ "pearl": "Prevenir: euvolemia. Tratar el déficit: subir la presión.",
+ "trap": "Aplicar la triple H antes de que haya isquemia.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), profilaxis",
+   "texto": "prophylactic hemodynamic augmentation and hypervolemia should not be performed"
+  },
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), euvolemia",
+   "texto": "maintain euvolemia and avoid excess morbidity associated with hypervolemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: causa complicaciones sin beneficio.",
+  "Correcta: euvolemia sin profilaxis hipertensiva.",
+  "No: la hipovolemia favorece la isquemia.",
+  "No: es una forma de hipervolemia."
+ ]
+},
+{
+ "id": "mi-c1509",
+ "tipo": "datos",
+ "topic": "Neurología · Hemorragia subaracnoidea: antifibrinolíticos",
+ "difficulty": "avanzada",
+ "src": "aha_hsa23",
+ "vignette": "En una sala se discute dar <span class='hy'>ácido tranexámico de rutina</span> a todo paciente con hemorragia subaracnoidea aneurismática para prevenir el resangrado. ¿Qué muestra la evidencia recogida por la guía?",
+ "options": [
+  "Reduce la mortalidad si se da en 24 horas",
+  "No mejora los desenlaces funcionales",
+  "Sustituye al tratamiento del aneurisma",
+  "Mejora el pronóstico en los grados altos"
+ ],
+ "correct": 1,
+ "whyCorrect": "El uso rutinario de antifibrinolíticos no mejoró los desenlaces funcionales; lo que previene el resangrado es asegurar pronto el aneurisma.",
+ "pearl": "Resangrado: asegurar el aneurisma, no tranexámico de rutina.",
+ "trap": "Extrapolar el beneficio del tranexámico en trauma o posparto.",
+ "cita": [
+  {
+   "donde": "Guía AHA/ASA de hemorragia subaracnoidea aneurismática (Stroke 2023), antifibrinolíticos",
+   "texto": "Routine use of antifibrinolytic therapy did not improve functional outcomes"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no se demostró ese beneficio.",
+  "Correcta: no mejoró la función.",
+  "No: el aneurisma debe ocluirse igual.",
+  "No: no se demostró en ningún grupo."
+ ]
+},
+{
+ "id": "mi-c1510",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipercalcemia: primer examen de la causa",
+ "difficulty": "basica",
+ "src": "jama_hiperca22",
+ "vignette": "Mujer de 61 años, asintomática, con calcio total de <span class='hy'>11,2 mg/dL</span> confirmado en dos mediciones. ¿Cuál es el examen más importante para empezar a buscar la causa?",
+ "options": [
+  "Proteína relacionada con la paratohormona",
+  "Paratohormona intacta en suero",
+  "Gammagrafía de paratiroides",
+  "1,25-dihidroxivitamina D sérica"
+ ],
+ "correct": 1,
+ "whyCorrect": "La paratohormona intacta es la prueba inicial más importante porque separa las causas dependientes de las independientes de paratohormona.",
+ "pearl": "Hipercalcemia confirmada: primero la PTH.",
+ "trap": "Pedir la imagen de paratiroides antes de tener el diagnóstico bioquímico.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), prueba inicial",
+   "texto": "Serum intact parathyroid hormone (PTH), the most important initial test to evaluate hypercalcemia"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: se pide si la PTH está suprimida.",
+  "Correcta: orienta todo el algoritmo.",
+  "No: es para planear la cirugía.",
+  "No: es de segunda línea."
+ ]
+},
+{
+ "id": "mi-c1511",
+ "tipo": "diagnostico",
+ "topic": "Endocrinología · Hipercalcemia: paratohormona normal",
+ "difficulty": "dificil",
+ "src": "jama_hiperca22",
+ "vignette": "Hombre de 55 años con cálculos renales, calcio de 11,4 mg/dL y paratohormona <span class='hy'>dentro del rango de referencia</span>. ¿Cómo interpretas ese resultado?",
+ "options": [
+  "Descarta un origen paratiroideo de la hipercalcemia",
+  "Es compatible con hiperparatiroidismo primario",
+  "Indica que la causa es un tumor oculto",
+  "Sugiere intoxicación por vitamina D"
+ ],
+ "correct": 1,
+ "whyCorrect": "En presencia de hipercalcemia, una paratohormona elevada o incluso normal es compatible con hiperparatiroidismo primario; en las otras causas suele estar suprimida.",
+ "pearl": "Con calcio alto, una PTH «normal» es anormal.",
+ "trap": "Leer el rango de referencia sin tener en cuenta el calcio.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), interpretación",
+   "texto": "an elevated or normal PTH concentration is consistent with PHPT, while a suppressed PTH level (<20 pg/mL depending on assay) indicates another cause"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: debería estar suprimida si fuera así.",
+  "Correcta: está inadecuadamente normal.",
+  "No: allí la PTH suele estar suprimida.",
+  "No: también suprime la PTH."
+ ]
+},
+{
+ "id": "mi-c1512",
+ "tipo": "datos",
+ "topic": "Endocrinología · Hipercalcemia: gravedad",
+ "difficulty": "residencia",
+ "src": "jama_hiperca22",
+ "vignette": "Paciente de 68 años con somnolencia y deshidratación. El calcio total es de <span class='hy'>14,3 mg/dL</span>. ¿En qué categoría de gravedad está?",
+ "options": [
+  "Leve",
+  "Moderada",
+  "Grave",
+  "Falsa hipercalcemia"
+ ],
+ "correct": 2,
+ "whyCorrect": "La hipercalcemia grave se define por un calcio total de 14 mg/dL o más; la leve está por debajo de 12 mg/dL.",
+ "pearl": "Cortes: menos de 12 leve; 14 o más grave.",
+ "trap": "Subestimar la cifra y manejarla de forma ambulatoria.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), grave",
+   "texto": "severe, defined as total calcium of 14 mg/dL or greater"
+  },
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), leve",
+   "texto": "Mild hypercalcemia, defined as total calcium of less than 12 mg/dL"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: leve es menor de 12.",
+  "No: moderada queda entre 12 y 14.",
+  "Correcta: 14 o más es grave.",
+  "No: hay síntomas y cifra muy alta."
+ ]
+},
+{
+ "id": "mi-c1513",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hipercalcemia: cuándo observar",
+ "difficulty": "avanzada",
+ "src": "jama_hiperca22",
+ "vignette": "Mujer de 64 años con hiperparatiroidismo primario, calcio <span class='hy'>0,6 mg/dL por encima</span> del límite superior, densitometría y función renal normales y sin cálculos. ¿Qué opción es razonable?",
+ "options": [
+  "Paratiroidectomía urgente en esta semana",
+  "Observación con seguimiento periódico",
+  "Ácido zoledrónico mensual indefinido",
+  "Prednisona en dosis bajas por 3 meses"
+ ],
+ "correct": 1,
+ "whyCorrect": "En mayores de 50 años con calcio menos de 1 mg/dL por encima del límite y sin compromiso óseo ni renal, la observación puede ser adecuada.",
+ "pearl": "Mayor de 50, calcio apenas alto, sin órgano afectado: observar.",
+ "trap": "Operar o tratar con fármacos a toda hipercalcemia leve.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), observación",
+   "texto": "In patients older than 50 years with serum calcium levels less than 1 mg above the upper normal limit and no evidence of skeletal or kidney disease, observation may be appropriate"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: no hay urgencia.",
+  "Correcta: cumple los criterios.",
+  "No: es para hipercalcemia sintomática o grave.",
+  "No: los glucocorticoides no actúan aquí."
+ ]
+},
+{
+ "id": "mi-c1514",
+ "tipo": "conducta",
+ "topic": "Endocrinología · Hipercalcemia: cuándo usar glucocorticoides",
+ "difficulty": "residencia",
+ "src": "jama_hiperca22",
+ "vignette": "Hombre de 47 años con <span class='hy'>sarcoidosis</span> e hipercalcemia con paratohormona suprimida. ¿Qué tratamiento actúa sobre el mecanismo de esta hipercalcemia?",
+ "options": [
+  "Cinacalcet oral en dosis crecientes",
+  "Glucocorticoides sistémicos",
+  "Paratiroidectomía subtotal",
+  "Suplementos de vitamina D"
+ ],
+ "correct": 1,
+ "whyCorrect": "Cuando la hipercalcemia se debe a absorción intestinal excesiva, como en las granulomatosis, la intoxicación por vitamina D y algunos linfomas, los glucocorticoides pueden ser el tratamiento primario.",
+ "pearl": "Exceso de vitamina D activa: glucocorticoides.",
+ "trap": "Indicar un tratamiento dirigido a las paratiroides con la PTH suprimida.",
+ "cita": [
+  {
+   "donde": "Walker y Shane, revisión de hipercalcemia (JAMA 2022), glucocorticoides",
+   "texto": "Glucocorticoids may be used as primary treatment when hypercalcemia is due to excessive intestinal calcium absorption"
+  }
+ ],
+ "verificado": "2026-12-27",
+ "porOpcion": [
+  "No: actúa sobre las paratiroides.",
+  "Correcta: frena la activación y la absorción.",
+  "No: la PTH está suprimida.",
+  "No: empeorarían la hipercalcemia."
+ ]
 }
 ],
   "fichas": [
