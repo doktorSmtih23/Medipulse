@@ -15724,10 +15724,10 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Leucemia promielocítica aguda: sospecha inicial",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Hombre de 29 años con dos semanas de equimosis y sangrado de encías. Hb 8,1 g/dL, plaquetas 22.000/µL, neutrófilos 900/µL, <span class='hy'>INR 1,9, fibrinógeno 98 mg/dL y dímero D muy alto</span>. El extendido muestra promielocitos con bastones de Auer. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 29 años con dos semanas de equimosis y sangrado de encías. Hb 8,1 g/dL, plaquetas 22.000/µL, neutrófilos 900/µL, leucocitos 2.800/µL, <span class='hy'>INR 1,9, fibrinógeno 98 mg/dL y dímero D muy alto</span>. El extendido muestra promielocitos con bastones de Auer. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Leucemia promielocítica aguda",
-  "Trombocitopenia inmune",
+  "Leucemia mieloide crónica",
   "Púrpura trombocitopénica trombótica",
   "Anemia aplásica grave"
  ],
@@ -15739,14 +15739,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "sospecha de leucemia mieloide aguda + coagulopatía = sospecha de LPA"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 273",
+   "texto": "Otras neoplasias mieloides, como la leucemia mieloide crónica (LMC), también pueden cursar con promielocitos circulantes, aunque en estos casos es característico un recuento leucocitario elevado, basofilia y una desviación a la izquierda con maduración completa de la serie mieloide."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 280",
+   "texto": "Las pruebas de coagulación son, generalmente, normales, aunque pueden estar prolongadas en caso de pacientes muy graves, sin embargo, su prolongación orientará inicialmente a sospechar otras causas de MAT"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 269",
+   "texto": "Anemia aplásica grave (celularidad de la médula ósea <25 % o 25 %–50 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 273",
+   "texto": "La primera es la más común. Se presenta hasta en el 75 % de los casos y se caracteriza por leucopenia asociada a los hallazgos anteriormente descritos en el extendido de sangre periférica."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: une pancitopenia, coagulopatía y promielocitos.",
-  "No: solo bajan las plaquetas y la coagulación es normal.",
-  "No: la coagulación es normal y hay esquistocitos.",
-  "No: no da coagulopatía ni bastones de Auer."
+  "No: cursa con leucocitos altos, basofilia y maduración completa.",
+  "No: la coagulación suele ser normal y hay esquistocitos.",
+  "No: se define por una médula con muy pocas células."
  ]
 },
 {
@@ -15755,12 +15771,12 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Leucemia promielocítica aguda: cuándo iniciar el tratamiento",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Mujer de 33 años con pancitopenia, coagulopatía de consumo y <span class='hy'>promielocitos con bastones de Auer</span>. El resultado de PML-RARA tarda tres días. ¿Qué haces con el ácido transretinoico?",
+ "vignette": "Mujer de 33 años con pancitopenia, coagulopatía de consumo y <span class='hy'>promielocitos con bastones de Auer</span>. El resultado de PML-RARA tarda tres días. ¿Cuándo inicias el ácido transretinoico?",
  "options": [
-  "Esperar el resultado molecular",
-  "Esperar la biopsia de médula",
-  "Iniciarlo de inmediato",
-  "Iniciarlo al corregir el INR"
+  "Al tener la citometría de flujo",
+  "Al tener la coagulación corregida",
+  "Al tener la sospecha diagnóstica",
+  "Al tener la muestra de médula"
  ],
  "correct": 2,
  "whyCorrect": "El ácido transretinoico se inicia apenas se sospecha la enfermedad. Demorarlo más de 24 horas aumenta la mortalidad temprana, que se debe sobre todo a hemorragias.",
@@ -15770,14 +15786,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "La administración del medicamento debe hacerse inmediatamente se identifique la sospecha diagnóstica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "Aunque no es indispensable la realización del aspirado y biopsia de médula ósea"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "administración de ATRA >24 horas desde la sospecha diagnóstica (HR 2.95, IC 1.39 - 6.28)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 275",
+   "texto": "posteriormente se descarta la LPA, puede"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 275",
+   "texto": "suspenderse el ATRA sin problema."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la confirmación no debe retrasar el inicio.",
-  "No: la biopsia no es requisito para empezar.",
-  "Correcta: se inicia con la sola sospecha.",
-  "No: el fármaco ayuda a controlar la coagulopatía."
+  "No: se inicia sin esperar esa corrección.",
+  "Correcta: se inicia apenas se sospecha.",
+  "No: el estudio de médula no es indispensable."
  ]
 },
 {
@@ -15786,12 +15818,12 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Leucemia promielocítica aguda: fibrinógeno bajo",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Hombre de 41 años con leucemia promielocítica aguda en el primer día de ácido transretinoico. Plaquetas 62.000/µL, INR 1,3 y <span class='hy'>fibrinógeno 74 mg/dL</span>. ¿Qué hemocomponente indicas?",
+ "vignette": "Hombre de 41 años con leucemia promielocítica aguda en el primer día de ácido transretinoico. Plaquetas 62.000/µL, INR 1,3 y <span class='hy'>fibrinógeno 74 mg/dL</span>. ¿Qué indicas para la coagulopatía?",
  "options": [
-  "Plaquetas",
+  "Concentrado de plaquetas",
   "Crioprecipitado",
   "Plasma fresco congelado",
-  "Glóbulos rojos"
+  "Trombomodulina recombinante"
  ],
  "correct": 1,
  "whyCorrect": "El crioprecipitado o el concentrado de fibrinógeno se indica cuando el fibrinógeno está por debajo de 100 a 150 mg/dL. Las plaquetas y el INR están en valores aceptables.",
@@ -15801,14 +15833,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "Crioprecipitado/concentrado de fibrinógeno Fibrinógeno <100-150 mg/dL"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "Monitorizar niveles de plaquetas, TP/TTPa y fibrinógeno. Cada 6 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "Conteo plaquetario <30 000/µL (o <50 000/µL con sangrado). Plasma fresco congelado INR >1.5"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "Trombomodulina recombinante Usada en Japón y no recomendada en práctica clínica extensa por falta de estudios"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: están por encima del umbral.",
-  "Correcta: corrige el valor alterado.",
+  "No: están por encima de ambos umbrales.",
+  "Correcta: el fibrinógeno está por debajo del umbral.",
   "No: se indica con INR mayor de 1,5.",
-  "No: no corrigen el fibrinógeno."
+  "No: no se recomienda, por falta de estudios."
  ]
 },
 {
@@ -15826,15 +15870,19 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "En esta leucemia se transfunden plaquetas por debajo de 30.000/µL, y si hay sangrado el umbral sube a 50.000/µL.",
- "pearl": "Es un umbral más alto que el de otras leucemias, por el riesgo de hemorragia intracraneal.",
- "trap": "Usar el umbral de 10.000/µL de otras trombocitopenias por quimioterapia.",
+ "pearl": "Las plaquetas, los tiempos de coagulación y el fibrinógeno se controlan cada 6 horas.",
+ "trap": "Usar el umbral sin sangrado en quien ya está sangrando.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "Conteo plaquetario <30 000/µL (o <50 000/µL con sangrado)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "Monitorizar niveles de plaquetas, TP/TTPa y fibrinógeno. Cada 6 horas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es muy bajo para esta coagulopatía.",
   "No: queda por debajo de lo recomendado.",
@@ -15850,12 +15898,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 36 años en su quinto día de ácido transretinoico. Presenta <span class='hy'>fiebre, disnea, hipotensión, infiltrados pulmonares y creatinina en ascenso</span>. Los leucocitos subieron a 24.000/µL. Mientras descartas infección, ¿qué tratamiento inicias?",
  "options": [
-  "Heparina intravenosa",
-  "Furosemida intravenosa",
-  "Dexametasona intravenosa",
-  "Anfotericina intravenosa"
+  "Prednisona 0,5 mg/kg al día",
+  "Dexametasona 10 mg cada 12 horas",
+  "Metilprednisolona 50 mg al día",
+  "Dexametasona 40 mg al día"
  ],
- "correct": 2,
+ "correct": 1,
  "whyCorrect": "Es un síndrome de diferenciación, por maduración acelerada de las células leucémicas. Ante la sospecha se da dexametasona 10 mg cada 12 horas, al menos por tres días.",
  "pearl": "El corticoide también se usa como profilaxis, sobre todo en la enfermedad de alto riesgo.",
  "trap": "Esperar la confirmación: el cuadro se parece a una neumonía o a sobrecarga.",
@@ -15863,14 +15911,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "La dexametasona 10 mg (cada 12 horas) debe administrarse para el tratamiento de un DS sospechado o manifiesto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 277",
+   "texto": "los corticosteroides profilácticos se han utilizado en ensayos clínicos prospectivos y se recomiendan para prevenir el DS en todos los pacientes con LPA recién diagnosticada, especialmente en aquellos con enfermedad de alto riesgo (11). Se utilizaron diversas dosis, horarios y formulaciones, como metilprednisolona 50 mg/día, entre los días uno y cinco, seguido de reducción gradual en el día seis, o prednisona 0.5–1 mg/kg/día, desde el día 1 hasta la remisión completa."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 266",
+   "texto": "Interpretación inicial: sepsis vs. trombocitopenia inmune. Paraclínicos para dengue negativos. Se toman hemocultivos y se inicia dexametasona 40 mg IV al día, para 4 días."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: los anticoagulantes no se recomiendan aquí.",
-  "No: no trata la causa y hay hipotensión.",
-  "Correcta: se inicia con la sola sospecha.",
-  "No: no hay datos de infección por hongos."
+  "No: es un esquema de profilaxis.",
+  "Correcta: es la dosis de tratamiento, desde la sospecha.",
+  "No: es un esquema de profilaxis.",
+  "No: se usa al sospechar trombocitopenia inmune."
  ]
 },
 {
@@ -15879,29 +15935,41 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Leucemia promielocítica aguda: antifibrinolítico",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Mujer de 45 años en <span class='hy'>inducción por leucemia promielocítica aguda</span>. Tiene epistaxis leve. Un colega propone ácido tranexámico. ¿Qué respondes?",
+ "vignette": "Mujer de 45 años en <span class='hy'>inducción por leucemia promielocítica aguda</span>. Tiene epistaxis leve. Un colega propone ácido tranexámico. ¿Cuál es la conducta?",
  "options": [
-  "Está contraindicado en la inducción",
-  "Se da solo si el INR pasa de 1,5",
-  "Se da si el fibrinógeno es bajo",
-  "Se da junto con heparina profiláctica"
+  "Dar el tranexámico a dosis bajas",
+  "Cambiarlo por heparina profiláctica",
+  "Reponer según plaquetas y coagulación",
+  "Suspender el ácido transretinoico"
  ],
- "correct": 0,
- "whyCorrect": "El ácido tranexámico está contraindicado durante la inducción, por casos de tromboembolismo fatal. El sangrado se maneja con ácido transretinoico y hemocomponentes.",
+ "correct": 2,
+ "whyCorrect": "El ácido tranexámico está contraindicado durante la inducción, por casos de tromboembolismo fatal. El sangrado se maneja vigilando y reponiendo según las plaquetas y la coagulación.",
  "pearl": "Tampoco se recomienda la heparina profiláctica: no reduce las hemorragias.",
- "trap": "Usarlo por la fibrinólisis aumentada, sin pensar en la trombosis.",
+ "trap": "Usar el tranexámico por la fibrinólisis aumentada, sin pensar en la trombosis.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "Está contraindicado el uso de ácido tranexámico en la fase de inducción"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 277",
+   "texto": "pues hay reportes de caso de tromboembolismos fatales por lo mismo."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "No hay evidencia de que el uso de anticoagulantes como heparinas, de manera profiláctica, impacte la presentación de los eventos hemorrágicos ni la sobrevida de los pacientes"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 276",
+   "texto": "Monitorizar niveles de plaquetas, TP/TTPa y fibrinógeno. Cada 6 horas Crioprecipitado/concentrado de fibrinógeno Fibrinógeno <100-150 mg/dL Plaquetas Conteo plaquetario <30 000/µL (o <50 000/µL con sangrado). Plasma fresco congelado INR >1.5"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: hay riesgo de tromboembolismo fatal.",
-  "No: en ese caso se da plasma.",
-  "No: en ese caso se da crioprecipitado.",
-  "No: ninguno de los dos se recomienda."
+  "No: está contraindicado en la inducción.",
+  "No: la heparina profiláctica no reduce las hemorragias.",
+  "Correcta: corrige la coagulopatía sin ese riesgo.",
+  "No: es el tratamiento de la enfermedad."
  ]
 },
 {
@@ -15925,14 +15993,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "caracterizada por la translocación cromosómica balanceada t(15;17) en precursores promielocíticos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 269",
+   "texto": "generando un bloqueo en la diferenciación, donde las células leucémicas se detienen en la etapa de promielocitos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "al unirse al RARa provoca un cambio conformacional en el receptor que logra inducir la transcripción de genes."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es propia de la leucemia mieloide crónica.",
-  "No: corresponde a otra leucemia mieloide aguda.",
+  "No: no es la alteración que define esta leucemia.",
+  "No: no es la alteración que define esta leucemia.",
   "Correcta: define la enfermedad.",
-  "No: corresponde a otra leucemia mieloide aguda."
+  "No: no es la alteración que define esta leucemia."
  ]
 },
 {
@@ -15941,29 +16017,37 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Microangiopatía trombótica: puntaje PLASMIC",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 31 años con cefalea y confusión. Plaquetas 14.000/µL, hemólisis con esquistocitos, VCM 86 fL, creatinina 0,9 mg/dL e INR 1,0. <span class='hy'>No tiene cáncer ni trasplante</span>. ¿Cuántos puntos suma en la escala PLASMIC?",
+ "vignette": "Mujer de 31 años con cefalea y confusión. Plaquetas 14.000/µL, hemólisis con esquistocitos, VCM 86 fL, creatinina 2,2 mg/dL e INR 1,0. <span class='hy'>No tiene cáncer ni trasplante</span>. ¿Cuántos puntos suma en la escala PLASMIC?",
  "options": [
   "4 puntos",
   "5 puntos",
   "6 puntos",
   "7 puntos"
  ],
- "correct": 3,
- "whyCorrect": "Suma un punto por cada variable: plaquetas menores de 30.000, hemólisis, sin cáncer activo, sin trasplante, VCM menor de 90, creatinina menor de 2 e INR menor de 1,5. Con 6 o 7 puntos la probabilidad de deficiencia grave de ADAMTS13 es alta.",
+ "correct": 2,
+ "whyCorrect": "Suma un punto por cada variable: plaquetas menores de 30.000, hemólisis, sin cáncer activo, sin trasplante, VCM menor de 90, creatinina menor de 2 e INR menor de 1,5. Aquí faltan los puntos de creatinina: son 6, probabilidad alta de deficiencia grave de ADAMTS13.",
  "pearl": "Con probabilidad alta se inicia el recambio plasmático sin esperar la actividad de ADAMTS13.",
- "trap": "Olvidar que la ausencia de cáncer y de trasplante también suma.",
+ "trap": "Dar el punto de creatinina con un valor mayor de 2,0.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "6-7 puntos: alta probabilidad de ADAMTS13 < 10 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 283",
+   "texto": "Estas son: la trombocitopenia <30 000, la hemólisis, la ausencia de neoplasia activa, la ausencia de trasplante de órgano sólido o células madre, el VCM <90, la CrS <2.0 mg/dl y el INR <1.5. Cada una de estas variables otorga 1 punto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 285",
+   "texto": "es imperativo iniciar el recambio plasmático de inmediato, ante la sospecha clínica, sin necesidad de esperar la confirmación de la actividad de ADAMTS13."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: cumple más variables; sería probabilidad baja.",
-  "No: cumple más variables; sería intermedia.",
-  "No: cumple las siete variables.",
-  "Correcta: cumple las siete variables."
+  "No: cumple más variables que esas.",
+  "No: cumple más variables que esas.",
+  "Correcta: suman todas menos la creatinina.",
+  "No: la creatinina de 2,2 no suma."
  ]
 },
 {
@@ -15987,9 +16071,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología",
    "texto": "la mayor elevación de creatinina (>2,3 mg/dl) y la presencia de lesión renal aguda fue más común en los SHU, SHUa y en las causas secundarias de MAT"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 282",
+   "texto": "se establece un punto de corte para PTT < 10 % de actividad."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 284",
+   "texto": "CID: tiempo de protrombina y TPPa prolongados"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 284",
+   "texto": "Toxina Shiga/EHEC positiva"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 280",
+   "texto": "Asimismo, todos los casos de PTT documentados tuvieron valores de CrS < 2,3 mg/dL, siendo el promedio de CrS entre 1.3 mg/dL, en comparación con 4.6 mg/dL de los casos de SHU y SHU-a."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: compromiso renal con ADAMTS13 conservada.",
   "No: exige una actividad menor de 10 %.",
