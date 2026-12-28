@@ -2,6 +2,7 @@
 // hasta llegar al tamaño pedido (100 por defecto).
 // Uso: node tools/auditoria/bloque.js [tamaño]           lista las fuentes y los ids del bloque
 //      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
+//      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
 //      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json al bloque n de auditados.json
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const { ROOT, casos } = require("./comun.js");
@@ -16,6 +17,10 @@ if (modo === "ver") {
     console.log(`W: ${q.whyCorrect}\nP: ${q.pearl}\nT: ${q.trap}`);
     for (const c of q.cita || []) console.log(`C: ${c.texto}`);
   }
+} else if (modo === "avisos") {
+  const delata = /(^|\s)(solo|sola|solos|ya|sin|único|única|siempre|nunca|porque|pues|del todo|desde el inicio)(\s|$|,)/i;
+  for (const q of todos.filter(q => resto.includes(String(q.id))))
+    q.options.forEach((o, i) => { if (delata.test(o)) console.log(`${q.id} ${"ABCD"[i]}${i === q.correct ? "*" : " "} ${o}`); });
 } else if (modo === "cerrar") {
   const [bloque, ...ids] = resto;
   const leer = f => JSON.parse(fs.readFileSync(path.join(__dirname, f), "utf8"));

@@ -97,6 +97,13 @@ test("en los casos auditados, toda cifra de la explicación está en la cita, el
   expect(casos.filter(q => !q.porOpcion).map(donde), "a un caso auditado le falta porOpcion").toEqual([]);
 });
 
+test("en los casos auditados, ninguna opción trae pegada su justificación", () => {
+  const coletilla = /(^|[\s,;])(porque|pues|ya que|dado que|puesto que|debido a|como si|como (en|tras) )/i;
+  const malas = todos("casos").filter(c => AUDITADOS.includes(String(c.id)))
+    .flatMap(c => c.options.filter(o => coletilla.test(o)).map(o => `${c.id}: ${o}`));
+  expect(malas).toEqual([]);
+});
+
 test("la cola de auditoría no repite casos ya auditados y contiene todos los de fuentes solo en resumen", () => {
   const cola = require("../tools/auditoria/por-auditar.json").ids;
   expect(cola.filter(id => AUDITADOS.includes(id))).toEqual([]);

@@ -12722,9 +12722,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Recién nacido de 2.400 g que se ve pequeño. ¿Qué se necesita para clasificarlo como <span class='hy'>pequeño para la edad gestacional</span>?",
  "options": [
   "Edad gestacional, medidas precisas y curva nacional",
-  "Peso menor de 2.500 g a cualquier edad gestacional",
+  "Peso al nacer menor de 2.500 g",
   "Dos ecografías con caída del crecimiento del feto",
-  "Peso bajo el percentil 10, sin medir la longitud"
+  "Índice de masa corporal bajo −2 desviaciones"
  ],
  "correct": 0,
  "whyCorrect": "El diagnóstico exige conocer la edad gestacional, medir con precisión peso y longitud al nacer y compararlos con curvas del país; el corte es −2 desviaciones estándar.",
@@ -12752,12 +12752,12 @@ MP_CONTENIDO.agregar({
    "texto": "Being born SGA is defined as having a birth weight and/or birth length below −2 SDS for gestational age."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es lo que se recomienda.",
   "No: el bajo peso incluye prematuros de tamaño adecuado.",
   "No: eso describe la restricción del crecimiento intrauterino.",
-  "No: el corte es −2 desviaciones estándar, de peso o longitud."
+  "No: se usan el peso o la longitud, no el índice de masa corporal."
  ]
 },
 {
@@ -12769,9 +12769,9 @@ MP_CONTENIDO.agregar({
  "vignette": "En el control de crecimiento, un preescolar de <span class='hy'>4 años</span> con antecedente de bajo tamaño al nacer sigue en <span class='hy'>−2,3 desviaciones estándar</span> de talla. ¿Cuál es el paso siguiente?",
  "options": [
   "Remitirlo para estudio diagnóstico",
-  "Iniciar hormona de crecimiento sin más estudios",
-  "Observarlo, pues aún no llega a −2,5 desviaciones",
-  "Pedir edad ósea y esperar si está retrasada"
+  "Iniciar hormona de crecimiento",
+  "Controlar y remitir si cae bajo −2,5",
+  "Pedir edad ósea y repetir el control"
  ],
  "correct": 0,
  "whyCorrect": "Se remite si la talla persiste bajo −2,5 a los 2 años o bajo −2 entre los 3 y 4 años.",
@@ -12787,7 +12787,7 @@ MP_CONTENIDO.agregar({
    "texto": "As bone age is inaccurate in predicting adult height in children born SGA (4), routine bone age assessment is not recommended."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: cumple el criterio a su edad.",
   "No: primero se descartan otras causas de talla baja.",
@@ -12804,9 +12804,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 19 años, nacido pequeño para la edad gestacional y tratado con hormona de crecimiento, llegó a su talla final. Está asintomático, con <span class='hy'>peso normal y sin antecedentes familiares</span>. ¿Qué no debe faltar al darle la salida?",
  "options": [
   "Consejería para un estilo de vida saludable",
-  "Perfil lipídico y glucemia anuales de por vida",
-  "Densitometría anual por haber recibido hormona",
-  "Seguir la hormona para conservar la masa magra"
+  "Perfil lipídico y glucemia de control",
+  "Densitometría ósea",
+  "Continuar la hormona durante la adultez"
  ],
  "correct": 0,
  "whyCorrect": "Todos los adultos jóvenes nacidos pequeños requieren consejería para adoptar un estilo de vida saludable.",
@@ -12830,7 +12830,7 @@ MP_CONTENIDO.agregar({
    "texto": "GH treatment is discontinued in case of (near-)adult height attainment defined as growth rate less than 1 cm in 6 months in combination with closed epiphyses"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es lo que se recomienda a todos.",
   "No: el seguimiento metabólico se reserva a quienes tienen riesgo.",
@@ -12877,10 +12877,10 @@ MP_CONTENIDO.agregar({
  "src": "sga_cons23",
  "vignette": "Lactante de 4 meses nacido pequeño, sano, con lactancia materna y <span class='hy'>cruzando hacia arriba las curvas de peso para la talla</span>. La familia quiere sumar fórmula enriquecida. ¿Qué aconsejas?",
  "options": [
-  "Mantener la lactancia y evitar el exceso de peso",
-  "Sumar fórmula enriquecida hasta que iguale la talla",
-  "Dejar que gane peso rápido, porque arrastra la talla",
-  "Iniciar alimentación complementaria desde ya"
+  "Mantener la lactancia sin suplementos",
+  "Sumar fórmula enriquecida",
+  "Favorecer una recuperación rápida del peso",
+  "Iniciar alimentación complementaria"
  ],
  "correct": 0,
  "whyCorrect": "En el lactante sano no se recomienda suplementar antes de los 6 meses, y la ganancia excesiva de peso se asocia con un perfil cardiometabólico desfavorable en la adultez.",
@@ -12904,7 +12904,7 @@ MP_CONTENIDO.agregar({
    "texto": "Therefore, current WHO policy recommends exclusive breastfeeding or using standard formulas rather than nutrient-enriched formulas up to the age of 6 months."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: protege la salud futura.",
   "No: no se recomienda suplementar a un lactante sano.",
@@ -13544,11 +13544,11 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Atresia biliar: cirugía inicial",
  "difficulty": "basica",
  "src": "nrdp_ab24",
- "vignette": "Lactante de 6 semanas en quien se confirma atresia de vías biliares, sin signos de falla hepática avanzada. ¿Cuál es el <span class='hy'>tratamiento quirúrgico inicial</span>?",
+ "vignette": "Lactante de 6 semanas en quien se confirma atresia de vías biliares, sin signos de falla hepática avanzada. ¿Cuál es el <span class='hy'>tratamiento inicial</span>?",
  "options": [
   "Portoenterostomía de Kasai",
-  "Trasplante hepático como primer paso",
-  "Antibióticos y ursodesoxicólico solos",
+  "Trasplante hepático",
+  "Antibióticos y ursodesoxicólico",
   "Hepaticoyeyunostomía en Y de Roux"
  ],
  "correct": 0,
@@ -13573,7 +13573,7 @@ MP_CONTENIDO.agregar({
    "texto": "The use of both agents is widespread and uncontentious but with virtually no actual evidence. Cholangitis is a common postoperative problem — it occurs in up to 80% of patients after KPE"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es el tratamiento estándar inicial.",
   "No: es el tratamiento de los fracasos, reales o esperados, del Kasai.",
@@ -13727,7 +13727,7 @@ MP_CONTENIDO.agregar({
  "topic": "Pediatría · Displasia del desarrollo de la cadera: factor poco tenido en cuenta",
  "difficulty": "dificil",
  "src": "jno_ddh25",
- "vignette": "Una recién nacida a término nace en presentación cefálica, sin antecedente familiar. ¿Qué dato de la gestación apoya <span class='hy'>considerar la ecografía de cadera</span>?",
+ "vignette": "Una recién nacida a término nace en presentación cefálica, sin antecedente familiar. ¿Qué dato perinatal apoya <span class='hy'>considerar la ecografía de cadera</span>?",
  "options": [
   "Oligohidramnios",
   "Embarazo gemelar",
@@ -15098,7 +15098,7 @@ MP_CONTENIDO.agregar({
  "src": "ernica_nec25",
  "vignette": "Neonato pretérmino en tratamiento médico, estable, cuya radiografía de control muestra <span class='hy'>un asa fija</span> sin otro cambio clínico ni aire libre. ¿Qué haces?",
  "options": [
-  "Llevar a laparotomía por el asa fija",
+  "Llevar a laparotomía exploratoria",
   "Colocar un drenaje peritoneal primario",
   "Descartar el signo y reanudar la vía enteral",
   "Valorarla junto con la clínica y otros datos"
@@ -15117,7 +15117,7 @@ MP_CONTENIDO.agregar({
    "texto": "The panel suggests to choose either initial laparotomy or initial drainage to treat patients with suspected or confirmed perforation due to NEC"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: sola no es indicación de cirugía.",
   "No: el drenaje se plantea ante perforación.",
@@ -15259,7 +15259,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Bolo y luego infusión de dextrosa al 10 % intravenosa",
   "Glucagón intramuscular y traslado a UCI neonatal",
-  "Nuevo control en 3 horas, sin intervenir por ahora",
+  "Nuevo control en 3 horas",
   "Gel oral de dextrosa al 40 % y alimentar"
  ],
  "correct": 3,
@@ -15288,7 +15288,7 @@ MP_CONTENIDO.agregar({
    "texto": "NO IV ACCESS give Glucagon IM"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la vía intravenosa se reserva para casos graves o sintomáticos.",
   "No: el glucagón intramuscular figura para cuando no hay acceso venoso.",
@@ -15345,15 +15345,15 @@ MP_CONTENIDO.agregar({
  "topic": "Neonatología · Hipoglucemia neonatal: confirmar la lectura del glucómetro",
  "difficulty": "dificil",
  "src": "jcm_hipog26",
- "vignette": "Neonato asintomático con una <span class='hy'>lectura baja en el glucómetro</span> de cabecera. Antes de tomar decisiones diagnósticas, ¿qué corresponde?",
+ "vignette": "Neonato asintomático con una <span class='hy'>lectura baja en el glucómetro</span> de cabecera. ¿Qué haces?",
  "options": [
-  "Promediar dos lecturas capilares del glucómetro",
-  "Esperar el valor del laboratorio antes de tratar",
-  "Iniciar dextrosa intravenosa mientras llega el laboratorio",
-  "Confirmar con gasómetro o laboratorio sin demorar el manejo"
+  "Repetir con glucómetro y tratar según el promedio",
+  "Confirmar con laboratorio y tratar según el resultado",
+  "Confirmar con laboratorio e iniciar dextrosa intravenosa",
+  "Confirmar con laboratorio y dar gel oral de dextrosa"
  ],
  "correct": 3,
- "whyCorrect": "Los glucómetros son poco exactos en valores bajos; se recomienda confirmar con gasómetro o laboratorio cuando sea posible, sin demorar el tratamiento.",
+ "whyCorrect": "Los glucómetros son poco exactos en valores bajos; se confirma con el laboratorio sin demorar el tratamiento, y en el asintomático el gel oral de dextrosa al 40 % es de primera línea.",
  "pearl": "Glucometría baja: confirmar, pero tratar a tiempo.",
  "trap": "Tomar el glucómetro como valor definitivo o dejar de tratar esperando.",
  "cita": [
@@ -15376,10 +15376,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el mismo método conserva la inexactitud.",
+  "No: repetir el mismo método conserva la inexactitud.",
   "No: la confirmación no debe demorar el tratamiento.",
   "No: la vía intravenosa se reserva para casos graves o sintomáticos.",
-  "Correcta: es lo recomendado."
+  "Correcta: confirma sin demorar el tratamiento oral."
  ]
 },
 {
@@ -15390,8 +15390,8 @@ MP_CONTENIDO.agregar({
  "src": "jcm_hipog26",
  "vignette": "Neonato de <span class='hy'>cuatro días</span> que sigue presentando hipoglucemias pese a alimentarse y recibir aportes. ¿Cuál es el paso indicado?",
  "options": [
-  "Subir el aporte y estudiar solo si supera dos semanas",
-  "Iniciar hidrocortisona y estudiar si no responde",
+  "Subir el aporte de glucosa y repetir el control",
+  "Iniciar hidrocortisona empírica",
   "Tomar muestra crítica y estudio endocrino-metabólico",
   "Sostener gel oral y alimentación más frecuente"
  ],
@@ -15856,10 +15856,10 @@ MP_CONTENIDO.agregar({
  "src": "jcem_hsc25",
  "vignette": "Lactante con forma clásica <span class='hy'>virilizante simple</span>, sin pérdida de sal evidente. Además del glucocorticoide, ¿qué indicas?",
  "options": [
-  "Fludrocortisona solo si aparece hiponatremia",
-  "Ningún mineralocorticoide ni sal adicional",
-  "Fludrocortisona y sodio suficiente",
-  "Sodio en la dieta, sin fludrocortisona"
+  "Fludrocortisona cuando aparezca hiponatremia",
+  "Control periódico de electrolitos",
+  "Fludrocortisona y sodio",
+  "Suplemento de sodio"
  ],
  "correct": 2,
  "whyCorrect": "Todos los lactantes con la forma clásica, perdedora de sal o virilizante simple, deben recibir fludrocortisona y sodio suficiente.",
@@ -15875,10 +15875,10 @@ MP_CONTENIDO.agregar({
    "texto": "Clinically apparent aldosterone deficiency is present in those with classic CAH, but subclinical aldosterone is present in all forms of 21OHD"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el déficit de aldosterona puede ser subclínico y se trata desde ya.",
-  "No: deja sin tratar ese déficit.",
+  "No: el déficit de aldosterona puede ser subclínico y se trata sin esperar.",
+  "No: vigilar sin tratar deja ese déficit.",
   "Correcta: hay déficit subclínico de aldosterona en todas las formas.",
   "No: el sodio solo no reemplaza al mineralocorticoide."
  ]
@@ -15893,7 +15893,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Examen escolar que le genera mucha ansiedad",
   "Resfriado común que cursa sin fiebre",
-  "Duelo familiar con insomnio de varios días",
+  "Golpe leve en la rodilla al jugar",
   "Anestesia para una resonancia magnética"
  ],
  "correct": 3,
@@ -15910,11 +15910,11 @@ MP_CONTENIDO.agregar({
    "texto": "recommend against increased glucocorticoid doses for mental or emotional stress"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el estrés emocional no lo amerita.",
   "No: sin fiebre no está entre las indicaciones.",
-  "No: el estrés emocional no lo amerita.",
+  "No: se indica ante un trauma mayor, no uno leve.",
   "Correcta: la anestesia por cualquier razón la requiere."
  ]
 },
@@ -16884,7 +16884,7 @@ MP_CONTENIDO.agregar({
   "Nivel del fármaco al terminar la infusión",
   "Nivel sérico justo antes de la dosis",
   "Nivel del fármaco una semana tras la dosis",
-  "Solo anticuerpos antifármaco, sin el nivel"
+  "Anticuerpos antifármaco"
  ],
  "correct": 1,
  "whyCorrect": "El monitoreo terapéutico mide la concentración del fármaco en suero, habitualmente en el valle previo a la dosis, para ajustar y prevenir el fracaso farmacocinético; los niños pequeños pueden depurarlo rápido.",
@@ -16904,12 +16904,12 @@ MP_CONTENIDO.agregar({
    "texto": "TDM can also be performed with or without concomitant measurement of antidrug antibody (ADA) levels."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: al final de la infusión la concentración no es el valle.",
   "Correcta: el valle es la referencia habitual.",
   "No: una semana después es un punto intermedio, no el valle.",
-  "No: se mide la concentración del fármaco."
+  "No: lo que se mide es la concentración del fármaco."
  ]
 },
 {

@@ -1344,8 +1344,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Opioide intravenoso en dosis tituladas",
   "Antiinflamatorio no esteroideo",
-  "Alfabloqueante como único tratamiento",
-  "Derivación urinaria desde el inicio"
+  "Alfabloqueante oral",
+  "Derivación urinaria"
  ],
  "correct": 1,
  "whyCorrect": "Los antiinflamatorios no esteroideos y el paracetamol alivian mejor que los opioides y son la primera línea si no hay contraindicaciones.",
@@ -1365,7 +1365,7 @@ MP_CONTENIDO.agregar({
    "texto": "Several drugs are available to be used as medical expulsive therapy (MET) for urolithiasis [3,4,5]. These include α-blockers, calcium channel inhibitors, and phosphodiesterase type 5 (PDE5) inhibitors"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: alivia menos que un AINE o el paracetamol.",
   "Correcta: mejor alivio que los opioides.",

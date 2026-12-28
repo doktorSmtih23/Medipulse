@@ -10151,9 +10151,9 @@ MP_CONTENIDO.agregar({
  "src": "urtic_ryan22",
  "vignette": "Hombre de 24 años con habones pruriginosos de 3 días, que aparecen y desaparecen en menos de 24 horas, tras una infección respiratoria viral. Sin disnea, hipotensión ni síntomas digestivos. ¿Cuál es el manejo inicial?",
  "options": [
-  "Prednisolona oral durante 10 días",
+  "Prednisolona oral en ciclo corto",
   "Antihistamínico de segunda generación",
-  "Hidroxicina en dosis altas cada 8 horas",
+  "Hidroxicina cada 8 horas",
   "Pedir IgE específica antes de formular"
  ],
  "correct": 1,
@@ -10182,7 +10182,7 @@ MP_CONTENIDO.agregar({
    "texto": "The use of first‐generation antihistamines is discouraged in all age groups due to their poor side effect profile."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "tipo": "conducta",
  "porOpcion": [
   "No: los corticoides orales rara vez están indicados.",
@@ -10199,8 +10199,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 41 años con habones casi diarios desde hace <span class='hy'>9 semanas</span>, sin desencadenante físico. Toma cetirizina 10 mg al día con buena adherencia y sigue con síntomas. ¿Cuál es el paso siguiente?",
  "options": [
   "Añadir montelukast al antihistamínico actual",
-  "Iniciar prednisona en ciclo prolongado",
-  "Solicitar un panel amplio de alérgenos",
+  "Iniciar prednisona oral",
+  "Solicitar pruebas de alergia",
   "Subir el antihistamínico hasta cuatro veces la dosis"
  ],
  "correct": 3,
@@ -10237,7 +10237,7 @@ MP_CONTENIDO.agregar({
  "tipo": "conducta",
  "porOpcion": [
   "No: los antileucotrienos los indica el especialista.",
-  "No: el uso prolongado de corticoide tiene daños frecuentes y graves.",
+  "No: los corticoides orales rara vez están indicados.",
   "No: la urticaria crónica rara vez es alérgica.",
   "Correcta: aumentar la dosis hasta cuatro veces."
  ]
@@ -27324,7 +27324,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Pedir factor V Leiden",
   "Pedir proteína C y proteína S",
-  "Evitar el combinado por precaución, sin estudiar",
+  "Indicar un método sin estrógenos, sin estudiar",
   "Formular el combinado sin pedir estudio"
  ],
  "correct": 3,
@@ -27363,7 +27363,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Estudiar antitrombina y decidir según el resultado",
   "Pedir el panel completo de trombofilia hereditaria",
-  "No estudiar, como en toda mujer sin trombosis previa",
+  "Estudiar solo factor V Leiden y protrombina",
   "Formular el combinado con dosis baja de estrógeno"
  ],
  "correct": 0,
@@ -27388,7 +27388,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "Correcta: el resultado cambia el método que se le ofrece.",
   "No: se sugiere estudiar solo el déficit conocido.",
-  "No: con este antecedente familiar sí se sugiere estudiar.",
+  "No: se sugiere estudiar el déficit conocido en la familia, que es el de antitrombina.",
   "No: primero hay que saber si tiene el déficit."
  ]
 },
@@ -27400,10 +27400,10 @@ MP_CONTENIDO.agregar({
  "src": "ash_trombof23",
  "vignette": "Mujer de 34 años con trombosis venosa profunda mientras usaba <span class='hy'>anticonceptivo oral combinado</span>. Ya lo suspendió y completó 3 meses de anticoagulación. ¿Qué sugiere la guía para decidir si continúa?",
  "options": [
-  "Suspender, porque el factor hormonal ya se retiró",
-  "Anticoagular de forma indefinida sin estudiarla",
-  "Estudiar trombofilia para definir la duración",
-  "Suspender y estudiar solo si la trombosis recurre"
+  "Suspender la anticoagulación",
+  "Anticoagular de forma indefinida",
+  "Pedir estudio de trombofilia",
+  "Prolongar tres meses más y luego suspender"
  ],
  "correct": 2,
  "whyCorrect": "En la trombosis asociada a un factor hormonal se sugiere el estudio de trombofilia, porque puede definir la duración de la anticoagulación.",
@@ -27415,12 +27415,12 @@ MP_CONTENIDO.agregar({
    "texto": "For women with VTE associated with COCs who have completed primary short-term treatment, the ASH guideline panel suggests testing for thrombophilia to guide anticoagulant treatment duration. The panel suggests indefinite anticoagulant treatment for women with thrombophilia and stopping anticoagulant treatment for women without thrombophilia (conditional recommendation based on very low certainty"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: con trombofilia se sugiere seguir, así que primero se estudia.",
   "No: la guía sugiere decidir según el estudio.",
   "Correcta: el resultado orienta la duración.",
-  "No: el estudio se sugiere para decidir ahora la duración."
+  "No: la duración se define con el resultado del estudio."
  ]
 },
 {
@@ -45820,10 +45820,10 @@ MP_CONTENIDO.agregar({
  "src": "eular_lesrs24",
  "vignette": "Mujer con lupus en <span class='hy'>remisión sostenida</span>, con prednisona en dosis baja, un inmunosupresor e hidroxicloroquina, pide dejar sus medicamentos. ¿Qué le propones?",
  "options": [
-  "Reducir de forma gradual y vigilar recaídas",
-  "Suspender juntos corticoide e inmunosupresor",
-  "Mantener las mismas dosis de forma indefinida",
-  "Retirar primero el antimalárico y vigilar"
+  "Reducir gradualmente corticoide e inmunosupresor",
+  "Suspender corticoide e inmunosupresor",
+  "Mantener las dosis actuales",
+  "Retirar primero la hidroxicloroquina"
  ],
  "correct": 0,
  "whyCorrect": "Lograda la remisión o la baja actividad, el glucocorticoide y los inmunosupresores se pueden reducir de forma gradual; la suspensión se ha asociado a más recaídas y solo es factible en algunos pacientes.",
@@ -45843,7 +45843,7 @@ MP_CONTENIDO.agregar({
    "texto": "Two randomised trials with some concerns regarding risk of bias found higher rates of relapse in patients who discontinued glucocorticoids (GC) or immunosuppressants in SLE and LN, respectively, yet observational cohort studies suggest that treatment withdrawal might be feasible in a subset of patients"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: reduce exposición sin perder vigilancia.",
   "No: suspender se ha asociado a más recaídas.",
@@ -46966,11 +46966,11 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Amiloidosis por transtirretina: cómo se diagnostica",
  "difficulty": "avanzada",
  "src": "jama_attr24",
- "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué combinación permite <span class='hy'>diagnosticarla sin biopsia</span>?",
+ "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué ruta permite <span class='hy'>diagnosticarla sin biopsia</span>?",
  "options": [
   "Excluir cadenas ligeras y hacer gammagrafía cardíaca",
   "Electroforesis de proteínas en suero y gammagrafía",
-  "Gammagrafía cardíaca sola, si la captación es intensa",
+  "Gammagrafía cardíaca con captación intensa",
   "Resonancia con realce tardío y volumen extracelular"
  ],
  "correct": 0,
@@ -46991,7 +46991,7 @@ MP_CONTENIDO.agregar({
    "texto": "Serum protein electrophoresis has poor sensitivity (<75%) for identifying the low abundance of monoclonal"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es la ruta descrita.",
   "No: la electroforesis sola detecta mal la proteína monoclonal.",
@@ -47007,10 +47007,10 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Mujer de 80 años con insuficiencia cardíaca por amiloidosis de transtirretina y <span class='hy'>sobrecarga de volumen</span>. ¿Cuál es el pilar para aliviar los síntomas?",
  "options": [
-  "Espironolactona como único diurético",
-  "Carvedilol titulado hasta dosis altas",
-  "Diurético de asa ajustado a la volemia",
-  "Sacubitrilo-valsartán en dosis máxima"
+  "Espironolactona",
+  "Carvedilol",
+  "Furosemida",
+  "Sacubitrilo-valsartán"
  ],
  "correct": 2,
  "whyCorrect": "Los diuréticos de asa, como furosemida, torsemida o bumetanida, son el tratamiento principal de la sobrecarga y de los síntomas.",
@@ -47034,11 +47034,11 @@ MP_CONTENIDO.agregar({
    "texto": "Patients with ATTR cardiomyopathy may develop unanticipated hypotension when treated with antihypertensive or standard heart failure medications such as β-blockers or angiotensin receptor/neprilysin inhibitors"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: potencia al diurético de asa, no lo reemplaza.",
-  "No: suspender dosis altas se asoció a mejor supervivencia.",
-  "Correcta: es la base del alivio.",
+  "No: el tratamiento principal de la sobrecarga es el diurético de asa.",
+  "Correcta: el diurético de asa es la base del alivio.",
   "No: puede causar hipotensión inesperada."
  ]
 },
@@ -47050,10 +47050,10 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Paciente recién diagnosticado pregunta por el <span class='hy'>tafamidis</span>. ¿Qué mostró frente a placebo en la miocardiopatía por transtirretina?",
  "options": [
-  "Frenó el deterioro funcional sin cambiar la supervivencia",
-  "Redujo las hospitalizaciones, pero no la mortalidad",
-  "Redujo la mortalidad, pero no las hospitalizaciones",
-  "Redujo la mortalidad y las hospitalizaciones"
+  "Iguales muertes e iguales hospitalizaciones",
+  "Iguales muertes y menos hospitalizaciones",
+  "Menos muertes e iguales hospitalizaciones",
+  "Menos muertes y menos hospitalizaciones"
  ],
  "correct": 3,
  "whyCorrect": "El tafamidis, estabilizador de la proteína, redujo la mortalidad de 42,9 % a 29,5 % y las hospitalizaciones, con mayor efecto cuando se inicia temprano.",
@@ -47065,9 +47065,9 @@ MP_CONTENIDO.agregar({
    "texto": "An ATTR-directed therapy that inhibited misfolding of the TTR protein (tafamidis, a protein stabilizer), compared with placebo, reduced mortality from 42.9% to 29.5%, reduced hospitalizations from 0.7/year to 0.48/year, and was most effective when administered early in disease course."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: además mejoró la supervivencia.",
+  "No: redujo ambas.",
   "No: también redujo la mortalidad.",
   "No: también redujo las hospitalizaciones.",
   "Correcta: es lo que mostró."
@@ -47348,7 +47348,7 @@ MP_CONTENIDO.agregar({
   "Resonancia con secuencias de alta resolución del trigémino",
   "Tomografía de cráneo con angiotomografía cerebral",
   "Registro de reflejos trigeminales y potenciales evocados",
-  "Ninguna imagen, porque el examen neurológico es del todo normal"
+  "Seguimiento clínico sin pedir ninguna imagen"
  ],
  "correct": 0,
  "whyCorrect": "La resonancia, con secuencias de alta resolución del nervio trigémino, debe hacer parte del estudio: permite buscar conflicto neurovascular o una enfermedad subyacente.",
@@ -47600,7 +47600,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Propranolol y primidona son clínicamente útiles",
   "La evidencia es insuficiente para todos",
-  "Solo la toxina botulínica resulta eficaz",
+  "La toxina botulínica es clínicamente útil",
   "Se demostró que ningún fármaco es eficaz"
  ],
  "correct": 1,
@@ -47625,7 +47625,7 @@ MP_CONTENIDO.agregar({
    "texto": "More than one RCT documented improvement in tremor severity for propranolol, primidone, topiramate, and BtA."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: esa era la conclusión de la revisión anterior.",
   "Correcta: es la conclusión.",
@@ -48231,9 +48231,9 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Hombre de <span class='hy'>72 años con insuficiencia cardiaca</span>. Un residente quiere estimar su gasto al caminar con las tablas de MET para adultos. ¿Qué es lo adecuado?",
  "options": [
-  "Dar por válida la clase de intensidad a cualquier edad",
+  "Usar la clase de intensidad de la tabla sin ajustes",
   "Reconocer que esa tabla no está prevista para su caso",
-  "Usarlas, pues la cardiopatía solo altera el gasto máximo",
+  "Usar el valor de tabla con una meta más baja",
   "Multiplicar el MET de tabla por su peso y prescribir"
  ],
  "correct": 1,
@@ -48258,7 +48258,7 @@ MP_CONTENIDO.agregar({
    "texto": "Several factors can influence RMR and the EE of PA;38, 39, 40 thus, the Compendium can serve as a starting point for prescribing individual activities but does not reflect precise individual EE values."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el compendio de adultos se limita a los 19 a 59 años.",
   "Correcta: está fuera de la población prevista.",
@@ -50830,10 +50830,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Hombre con golpe de calor llega a urgencias en coma, con vía aérea permeable y respirando espontáneamente. Un colega propone <span class='hy'>llevarlo primero a tomografía</span>. ¿Qué haces?",
  "options": [
-  "Pasar solución fría y enfriar a fondo tras la tomografía",
+  "Infusión fría intravenosa y hielo en axilas e ingles",
   "Tomar primero la tomografía y enfriar al regresar",
   "Trasladar a la UCI para enfriar con monitorización invasiva",
-  "Iniciar de inmediato el enfriamiento con agua"
+  "Enfriar con inmersión en agua helada"
  ],
  "correct": 3,
  "whyCorrect": "El enfriamiento no debe retrasarse por procedimientos diagnósticos como la tomografía o la intubación; la demora aumenta el riesgo de falla multiorgánica y muerte.",
@@ -50863,10 +50863,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: las infusiones frías enfrían poco y no reemplazan al agua.",
+  "No: enfrían poco y se asocian con peores resultados.",
   "No: el enfriamiento no se retrasa por estudios diagnósticos.",
   "No: el traslado consume la ventana de unos 30 minutos.",
-  "Correcta: el pronóstico depende del tiempo hasta enfriar."
+  "Correcta: es el método más eficaz y no debe retrasarse."
  ]
 },
 {
@@ -51005,10 +51005,10 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Agricultor de 66 años, sin refuerzos de vacuna conocidos, con <span class='hy'>trismo, disfagia y rigidez abdominal</span> persistente, consciente y sin fiebre. El cultivo del rasguño del pie es negativo. ¿Qué concluyes?",
  "options": [
-  "Debe confirmarse con la prueba de la espátula antes de tratar",
-  "Se descarta el tétanos porque el cultivo de la herida es negativo",
-  "Es una distonía por fármacos y basta un anticolinérgico",
-  "Es un tétanos generalizado y se trata ya"
+  "Falta confirmarlo con la prueba de la espátula",
+  "No es tétanos y debe buscarse otra causa",
+  "Es una distonía por fármacos",
+  "Es un tétanos generalizado"
  ],
  "correct": 3,
  "whyCorrect": "El tétanos es un diagnóstico clínico; las pruebas ayudan cuando son positivas, pero un resultado negativo no lo excluye. La prueba de la espátula ya no se recomienda por el riesgo de laringoespasmo.",
@@ -51048,8 +51048,8 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Paciente con tétanos generalizado, con <span class='hy'>espasmos dolorosos que se disparan con el ruido y el tacto</span>. ¿Cuál es el fármaco base para controlarlos?",
  "options": [
-  "Bloqueante neuromuscular desde el inicio",
-  "Sulfato de magnesio como único agente",
+  "Bloqueante neuromuscular",
+  "Sulfato de magnesio intravenoso",
   "Baclofeno por vía intratecal",
   "Benzodiacepinas intravenosas"
  ],
@@ -51079,7 +51079,7 @@ MP_CONTENIDO.agregar({
    "texto": "Muscle spasms are exacerbated by stimuli, including loud noises, flashes of light, and touch, underscoring the importance of nursing patients in quiet, dark environments."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: se añade si las benzodiacepinas no bastan.",
   "No: su papel central es la disautonomía.",
@@ -51095,8 +51095,8 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Hombre con tétanos grave ventilado que alterna <span class='hy'>crisis de hipertensión y taquicardia con hipotensión</span> y sudoración profusa. ¿Cuál es la base del tratamiento de esta complicación?",
  "options": [
-  "Labetalol como único tratamiento del cuadro",
-  "Clonidina y verapamilo como tratamiento base",
+  "Labetalol intravenoso",
+  "Clonidina y verapamilo",
   "Benzodiacepinas y bloqueo neuromuscular",
   "Sulfato de magnesio intravenoso y opioides"
  ],
@@ -51138,10 +51138,10 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Mujer de 70 años que <span class='hy'>se recuperó de un tétanos generalizado</span> y va a ser dada de alta. ¿Qué indicas sobre la vacunación?",
  "options": [
-  "Medir anticuerpos y vacunar solo si son bajos",
-  "Ninguna dosis: la enfermedad le dejó inmunidad",
-  "Una sola dosis de refuerzo antes del egreso",
-  "Completar un esquema completo de toxoide tetánico"
+  "Medir anticuerpos y decidir según el título",
+  "No vacunar",
+  "Aplicar una dosis de refuerzo",
+  "Aplicar el esquema completo de toxoide"
  ],
  "correct": 3,
  "whyCorrect": "La infección natural no confiere inmunidad, así que todo paciente que se recupera de tétanos necesita un esquema completo de inmunización.",
@@ -51153,11 +51153,11 @@ MP_CONTENIDO.agregar({
    "texto": "natural infection does not confer immunity, so all patients who recover from tetanus require a full course of immunisation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la indicación no depende de la serología.",
-  "No: puede volver a enfermar.",
-  "No: una dosis no basta.",
+  "No: la enfermedad no deja inmunidad.",
+  "No: se necesita un esquema completo.",
   "Correcta: la enfermedad no protege."
  ]
 },
@@ -51169,7 +51169,7 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Hombre de 61 años con úlcera plantar neuropática de 2 cm, <span class='hy'>sin eritema, calor, edema, dolor ni pus</span>. Un hisopado tomado en otro servicio informa flora mixta. ¿Cuál es la conducta respecto al antibiótico?",
  "options": [
-  "Aplicar antibiótico tópico y repetir el hisopado",
+  "Tomar cultivo de tejido profundo y decidir con el resultado",
   "Iniciar antibiótico oral contra cocos grampositivos",
   "Tratar con amplio espectro guiado por el hisopado",
   "No formular antibiótico y seguir las curaciones"
@@ -51192,9 +51192,9 @@ MP_CONTENIDO.agregar({
    "texto": "Because superficial swab or wound‐bed cultures often yield a polymicrobial mix that overrepresents contaminants and under detects anaerobic pathogens, deep tissue or bone specimens obtained aseptically are preferred for culture"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: sin signos de infección no se indica antibiótico.",
+  "No: la infección se diagnostica por la clínica, no por el cultivo.",
   "No: sin signos no hay indicación.",
   "No: el hisopado superficial refleja colonización.",
   "Correcta: no hay infección clínica."
@@ -51210,8 +51210,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Ninguna hasta recibir el cultivo de la úlcera",
   "Grampositivos, gramnegativos y anaerobios",
-  "Cobertura contra Pseudomonas desde el inicio",
-  "Solo cocos grampositivos aerobios"
+  "Grampositivos y Pseudomonas",
+  "Cocos grampositivos aerobios"
  ],
  "correct": 3,
  "whyCorrect": "En la infección leve sin antibiótico previo basta cubrir cocos grampositivos aerobios: estafilococos y estreptococos.",
@@ -51249,16 +51249,16 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1583",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Endocrinología · Pie diabético: muestra para cultivo",
  "difficulty": "residencia",
  "src": "dmj_infdm25",
- "vignette": "Hombre con infección moderada de una úlcera del pie, con <span class='hy'>secreción purulenta y celulitis</span>. Antes de iniciar el antibiótico vas a tomar muestra microbiológica. ¿Cuál es la preferida?",
+ "vignette": "Hombre con infección moderada de una úlcera del pie, con secreción purulenta y celulitis. Un colega propone enviar un <span class='hy'>hisopado superficial</span>. ¿Qué limitación tiene esa muestra?",
  "options": [
-  "Hisopado del lecho después de lavar con antiséptico",
-  "Hisopado superficial del lecho sin preparación previa",
-  "Hisopado del pus que drena de manera espontánea",
-  "Tejido profundo obtenido de forma aséptica"
+  "Sobrerrepresenta anaerobios y pierde contaminantes",
+  "Pierde tanto contaminantes como anaerobios",
+  "Aísla un solo germen y pierde la flora mixta",
+  "Sobrerrepresenta contaminantes y pierde anaerobios"
  ],
  "correct": 3,
  "whyCorrect": "El hisopado superficial suele dar una mezcla que sobrerrepresenta contaminantes y pierde anaerobios; se prefiere tejido profundo o hueso tomado asépticamente.",
@@ -51270,12 +51270,12 @@ MP_CONTENIDO.agregar({
    "texto": "Because superficial swab or wound‐bed cultures often yield a polymicrobial mix that overrepresents contaminants and under detects anaerobic pathogens, deep tissue or bone specimens obtained aseptically are preferred for culture"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: aun lavado, sigue siendo una muestra superficial.",
-  "No: sobrerrepresenta contaminantes y pierde anaerobios.",
-  "No: sigue siendo una muestra superficial.",
-  "Correcta: refleja mejor el patógeno."
+  "No: es al revés.",
+  "No: los contaminantes quedan sobrerrepresentados.",
+  "No: suele dar una mezcla polimicrobiana.",
+  "Correcta: por eso se prefiere el tejido profundo."
  ]
 },
 {
@@ -51286,8 +51286,8 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Mujer con úlcera sobre la cabeza del primer metatarsiano en la que <span class='hy'>la sonda toca hueso</span>. La radiografía es normal, el cuadro lleva pocos días y persiste la duda. ¿Qué paso sigue?",
  "options": [
-  "Descartarla si la VSG es menor de 70 mm/h",
-  "Tratar como infección de tejidos blandos por la placa",
+  "Descartar osteomielitis si la VSG es menor de 70 mm/h",
+  "Tratar como infección solo de tejidos blandos",
   "Pedir una gammagrafía antes que cualquier otra imagen",
   "Solicitar resonancia magnética del pie"
  ],
@@ -51301,7 +51301,7 @@ MP_CONTENIDO.agregar({
    "texto": "Osteomyelitis is diagnosed using a probe-to-bone test (palpation of the bone through the ulcer with a sterile probe having a sensitivity of 0.87 and a specificity 0.83) and radiographs (insensitive to acute osteomyelitis) plus inflammatory markers (ESR ≥70 mm/hr having a sensitivity of 0.81 and a specificity of 0.80); in cases of uncertainties, it is diagnosed through MRI or nuclear imaging as an alternative to MRI. MRI provides high sensitivity and specificity for osteomyelitis and uniquely allows the assessment of the extent of adjacent soft tissue involvement."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: esa cifra apoya el diagnóstico, pero quedar por debajo no lo excluye.",
   "No: la radiografía es poco sensible en la enfermedad aguda.",
@@ -51352,10 +51352,10 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "A un paciente se le amputa un dedo del pie por osteomielitis y el <span class='hy'>cultivo del margen óseo resulta positivo</span>. La herida evoluciona bien. ¿Qué haces con el antibiótico?",
  "options": [
-  "Suspenderlo a los 5 días, como tras resecar todo el hueso",
-  "Suspenderlo ya, porque el hueso infectado se retiró",
-  "Prolongarlo como si no hubiera habido resección",
-  "Mantenerlo hasta completar un máximo de 3 semanas"
+  "Suspenderlo a los 5 días",
+  "Suspenderlo de inmediato",
+  "Completar 6 semanas",
+  "Completar hasta 3 semanas"
  ],
  "correct": 3,
  "whyCorrect": "Con amputación menor y margen óseo positivo se considera antibiótico hasta por 3 semanas, menos que en la osteomielitis no resecada.",
@@ -51371,9 +51371,9 @@ MP_CONTENIDO.agregar({
    "texto": "antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture and 6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: ese plazo corto es para la resección sin hueso infectado residual.",
+  "No: ese plazo es para la resección; tras amputación menor con margen positivo, hasta 3 semanas.",
   "No: queda infección en el margen.",
   "No: tras la amputación menor se requiere menos tiempo.",
   "Correcta: trata el hueso infectado residual."

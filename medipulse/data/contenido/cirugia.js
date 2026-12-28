@@ -4458,7 +4458,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 41 años, eutiroidea, con un nódulo tiroideo único de <span class='hy'>12 mm clasificado EU-TIRADS 4</span>. No hay adenopatías sospechosas, radiación previa ni antecedente familiar. ¿Cuál es la conducta?",
  "options": [
   "Reevaluar el nódulo en un año",
-  "Hacer punción con aguja fina ya",
+  "Hacer punción con aguja fina",
   "Solicitar gammagrafía tiroidea",
   "Reevaluar en tres a cinco años"
  ],
@@ -4480,7 +4480,7 @@ MP_CONTENIDO.agregar({
    "texto": "Thyroid scintigraphy should be performed when serum TSH is subnormal"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "tipo": "conducta",
  "porOpcion": [
   "Correcta: seguimiento en un año.",
@@ -4498,7 +4498,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Repetir la punción con aguja fina",
   "Reevaluar el nódulo en 3 a 5 años",
-  "Dar de alta por citología benigna",
+  "Tomar una biopsia con aguja gruesa",
   "Ofrecer cirugía diagnóstica"
  ],
  "correct": 0,
@@ -4517,14 +4517,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "ETA 2023, nódulo tiroideo, texto completo",
    "texto": "Bethesda II - EU-TIRADS 3 (>20 mm) and 4 (>15 mm): re-evaluate the nodule in 3–5 years"
+  },
+  {
+   "donde": "ETA 2023, nódulo tiroideo, Table 1, biopsia con aguja gruesa",
+   "texto": "Core-needle biopsy should not be used as a first-line tool to assess thyroid nodules after US but could be considered a second-line procedure for specific conditions"
+  },
+  {
+   "donde": "ETA 2023, nódulo tiroideo, biopsia con aguja gruesa",
+   "texto": "repeat inadequate FNA as an alternative to diagnostic surgery"
+  },
+  {
+   "donde": "ETA 2023, nódulo tiroideo, biopsia con aguja gruesa",
+   "texto": "repeat Bethesda class III cytology"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "tipo": "conducta",
  "porOpcion": [
   "Correcta: segunda punción.",
   "No: ese intervalo es para EU-TIRADS 3 o 4 benignos.",
-  "No: queda sin resolver la discordancia.",
+  "No: se considera si la punción repetida es inadecuada o repite Bethesda III.",
   "No: antes se repite la punción."
  ]
 },
@@ -9551,14 +9563,14 @@ MP_CONTENIDO.agregar({
  "topic": "Quemaduras · Prendas de presión",
  "difficulty": "dificil",
  "src": "aba_cicatriz25",
- "vignette": "Paciente con quemadura profunda cicatrizada y edema estable recibe una prenda de presión a la medida. ¿Cuál es el <span class='hy'>tiempo de uso diario</span> que se aconseja?",
+ "vignette": "Paciente con quemadura profunda cicatrizada y edema estable recibe una prenda de presión a la medida. ¿Qué <span class='hy'>tiempo de uso diario</span> se debe superar?",
  "options": [
-  "6 a 8 horas",
-  "8 a 12 horas",
-  "12 a 14 horas",
-  "Más de 16 horas"
+  "8 horas",
+  "12 horas",
+  "16 horas",
+  "20 horas"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La prenda debe mantener presión mayor de 15 mm Hg y usarse más de 16 horas al día.",
  "pearl": "Prenda de presión: >15 mm Hg y >16 horas diarias.",
  "trap": "Usarla solo en las noches.",
@@ -9572,12 +9584,12 @@ MP_CONTENIDO.agregar({
    "texto": "Garments should be monitored on a regular basis to ensure that optional pressure, >15 mm Hg, is maintained"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: se aconsejan más de 16 horas diarias.",
-  "No: queda por debajo de lo aconsejado.",
-  "No: sigue por debajo de lo aconsejado.",
-  "Correcta: es el tiempo aconsejado."
+  "No: el umbral aconsejado es mayor.",
+  "No: el umbral aconsejado es mayor.",
+  "Correcta: se aconsejan más de 16 horas.",
+  "No: el umbral descrito es 16 horas."
  ]
 },
 {
@@ -9635,10 +9647,10 @@ MP_CONTENIDO.agregar({
  "src": "aba_cicatriz25",
  "vignette": "Una cicatriz de quemadura reciente está <span class='hy'>eritematosa, inflamada y con una pequeña dehiscencia</span>. La familia quiere masajearla con fuerza para que no engrose. ¿Qué se aconseja?",
  "options": [
-  "Diferir el masaje vigoroso hasta que mejore la piel",
-  "Masaje profundo una vez al día para dar elasticidad",
-  "Reemplazar el masaje por estiramiento pasivo intenso",
-  "Colocar ya una prenda de presión sobre la herida"
+  "Diferir el masaje vigoroso",
+  "Masaje profundo una vez al día",
+  "Reemplazar el masaje por estiramiento pasivo",
+  "Colocar una prenda de presión a la medida"
  ],
  "correct": 0,
  "whyCorrect": "Se debe evitar el masaje vigoroso al inicio de la cicatrización o cuando la cicatriz está inflamada o se abre.",
@@ -9658,7 +9670,7 @@ MP_CONTENIDO.agregar({
    "texto": "Other treatment modalities should be prioritized over passive stretching for scar management."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: protege la piel en fase inflamatoria.",
   "No: se evita el masaje vigoroso con la cicatriz inflamada o abierta.",
@@ -10151,7 +10163,7 @@ MP_CONTENIDO.agregar({
  "src": "tscrs_hemo25",
  "vignette": "Hombre de 34 años con un nódulo perianal violáceo y <span class='hy'>dolor intenso y persistente desde hace 24 horas</span>. Se confirma trombosis hemorroidal externa. ¿Qué conducta propones?",
  "options": [
-  "Baños de asiento, analgésico y esperar",
+  "Baños de asiento y analgésico oral",
   "Incisión simple y extracción del coágulo",
   "Ligadura con banda elástica del nódulo externo",
   "Escisión completa de la hemorroide trombosada"
@@ -10188,16 +10200,16 @@ MP_CONTENIDO.agregar({
  "topic": "Coloproctología · Hemorroides: trombosis externa en resolución",
  "difficulty": "basica",
  "src": "tscrs_hemo25",
- "vignette": "Mujer con trombosis hemorroidal externa que comenzó <span class='hy'>hace seis días</span>; el dolor ha disminuido mucho y el nódulo está más pequeño. ¿Cuál es la conducta?",
+ "vignette": "Mujer con trombosis hemorroidal externa que comenzó <span class='hy'>hace seis días</span>; el dolor es leve y el nódulo persiste. ¿Cuál es la conducta?",
  "options": [
   "Incisión y drenaje en el consultorio",
-  "Escisión urgente bajo anestesia",
+  "Escisión bajo anestesia local",
   "Manejo conservador y seguimiento",
   "Ligadura con banda elástica del nódulo"
  ],
  "correct": 2,
  "whyCorrect": "Pasadas 48 a 72 horas el trombo suele retraerse y los síntomas mejoran, así que ya no se requiere cirugía.",
- "pearl": "Trombosis que ya mejora: no operar.",
+ "pearl": "Trombosis externa de más de 72 horas: manejo conservador.",
  "trap": "Operar por el aspecto del nódulo y no por los síntomas.",
  "cita": [
   {
@@ -10217,11 +10229,11 @@ MP_CONTENIDO.agregar({
    "texto": "The common outpatient procedures performed for internal hemorrhoids are RBL, bipolar diathermy (Bicap, HET bipolar system), laser photocoagulation, infrared coagulation, sclerotherapy, and cryosurgery."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: ya no se necesita y la incisión recurre más.",
   "No: el beneficio se da en la fase temprana.",
-  "Correcta: ya está resolviendo.",
+  "Correcta: pasadas 72 horas suele ceder sin cirugía.",
   "No: la ligadura es un procedimiento para hemorroides internas."
  ]
 },

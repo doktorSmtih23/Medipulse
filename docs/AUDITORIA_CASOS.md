@@ -17,7 +17,7 @@ bloque anota aquí con cuántos llegó:
 
 | Bloque | Casos | Con fallos al llegar al revisor |
 |---|---|---|
-| 1 | 97 | 31 |
+| 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -42,8 +42,11 @@ Cada punto se comprueba en cada caso, no por muestreo:
    frase en la cita o su dato en el enunciado. Si no la hay, se agrega la cita o se borra la afirmación.
 5. **Distractores:** cada uno se descarta solo con un dato de la fuente. Pregunta de control: «¿alguien que no
    la leyó lo tacha por sentido común, por absurdo o porque no responde a la pregunta?». Si sí, se reescribe.
-6. **Pistas:** sin coletillas, sin que el resaltado señale la respuesta, sin que la correcta sea la única con
-   justificación o la más larga.
+6. **Pistas:** ninguna opción se acierta o se descarta sin saber el tema. Se revisa, en cada caso: razón o
+   condición pegada; calificativo que la hunde o la salva («del todo», «sola», «ya», «sin más», «desde el
+   inicio»); que solo una comparta palabras con lo resaltado; que solo una tenga otra forma que las tres restantes
+   (la única que no es un examen, la única sin «sin»); dos opciones que se solapan; y que la correcta sea la más
+   larga.
 7. **Clasificación:** `tipo` y tema coinciden con lo que se pregunta. El `id` no cambia.
 
 Antes de aceptar una cita nueva se lee de dónde sale (encabezado, fila de la tabla o recomendación): una frase
@@ -80,14 +83,17 @@ npm test
 npm run revisar
 ```
 
+Antes, mirar a mano lo que salga de `node tools/auditoria/bloque.js avisos <ids del bloque>` (avisa, no bloquea).
+
 Las pruebas exigen, en todo caso auditado: cifras con respaldo, `porOpcion`, fuente que no sea de solo resumen,
 citas sin escapes. La herramienta de citas comprueba que cada frase esté en el documento.
 
 ## 5. Segundo par de ojos
 
-Un agente de solo lectura revisa el bloque ya corregido, con los textos, y responde por cada caso: (a) qué
-afirmación no tiene respaldo, (b) qué cita existe pero habla de otra cosa, (c) qué distractor se cae sin haber
-leído la fuente, (d) qué opción es discutible o qué pista delata la respuesta. Cada hallazgo se verifica en la
+Un agente de solo lectura revisa el bloque ya corregido, con los textos, en dos pasadas separadas (juntas, la
+segunda se pierde). Primera, por cada caso: (a) qué afirmación no tiene respaldo, (b) qué cita existe pero habla
+de otra cosa, (c) qué distractor se cae sin haber leído la fuente, (d) qué opción es discutible. Segunda, solo
+enunciado y opciones: (e) toda pista del punto 6. Cada hallazgo se verifica en la
 fuente antes de aplicarlo. Después el revisor vuelve a mirar solo los casos que se cambiaron, y se repite el paso 4.
 
 ## 6. Entregar
@@ -106,4 +112,5 @@ Fallos ya vistos (bloque 1): citas solo del resumen; frases de `porOpcion` más 
 cita; distractores absurdos («a los 3 años», «dar de alta sin más»); opción correcta con la justificación
 pegada; resaltado que señalaba la respuesta; barras invertidas dentro de las citas; distractor que la propia
 fuente apoyaba; cita de una recomendación sobre otra situación (trombofilia antes de anticonceptivos respaldada
-con una de tromboprofilaxis).
+con una de tromboprofilaxis); opciones con la justificación pegada («…, porque…») que pasaron dos rondas del
+revisor y solo salieron con una búsqueda automática: ahora hay prueba.

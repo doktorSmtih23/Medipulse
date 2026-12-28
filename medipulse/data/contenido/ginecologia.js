@@ -3009,12 +3009,12 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología ginecológica · SOP: hirsutismo y ciclos irregulares",
  "difficulty": "basica",
  "src": "sop_int23",
- "vignette": "Mujer de 23 años con síndrome de ovario poliquístico, IMC de 24 kg/m² y glucemia normal. Le molestan el <span class='hy'>hirsutismo y los ciclos irregulares</span>. No desea embarazo y no tiene contraindicación para estrógenos. ¿Qué fármaco es preferible para empezar?",
+ "vignette": "Mujer de 23 años con síndrome de ovario poliquístico, IMC de 24 kg/m² y glucemia normal. Le molestan el <span class='hy'>hirsutismo y los ciclos irregulares</span>. No desea embarazo y no tiene contraindicaciones farmacológicas. ¿Qué fármaco es preferible para empezar?",
  "options": [
-  "Metformina sola",
-  "Espironolactona sola",
+  "Metformina en dosis progresiva",
+  "Espironolactona en dosis baja",
   "Letrozol en ciclos",
-  "Anticonceptivo combinado"
+  "Anticonceptivo oral combinado"
  ],
  "correct": 3,
  "whyCorrect": "Para el hirsutismo y los ciclos irregulares se prefiere el anticonceptivo oral combinado sobre la metformina. La metformina se prefiere cuando la indicación es metabólica.",
@@ -3038,7 +3038,7 @@ MP_CONTENIDO.agregar({
    "texto": "Letrozole should be the first-line pharmacological treatment for ovulation induction in infertile anovulatory women with PCOS, with no other infertility factors."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: se prefiere para indicaciones metabólicas.",
   "No: el antiandrógeno se reserva para la respuesta insuficiente y exige anticoncepción eficaz.",
@@ -3139,7 +3139,7 @@ MP_CONTENIDO.agregar({
   "Ecografía transvaginal anual para medir endometrio",
   "Biopsia de endometrio al diagnóstico y cada 3 años",
   "Informar del riesgo, sin tamizaje de rutina",
-  "Biopsia de endometrio si además tiene sobrepeso"
+  "Explicar que ese riesgo comienza con la menopausia"
  ],
  "correct": 2,
  "whyCorrect": "El SOP aumenta de forma marcada el riesgo de hiperplasia y cáncer de endometrio antes de la menopausia, pero la probabilidad absoluta es baja. Se informa a la paciente y no se recomienda el tamizaje de rutina.",
@@ -3164,7 +3164,7 @@ MP_CONTENIDO.agregar({
   "No: no se recomienda tamizaje de rutina.",
   "No: la biopsia se considera ante un endometrio engrosado en exceso.",
   "Correcta: informar, sin tamizaje de rutina.",
-  "No: la biopsia se considera ante un endometrio engrosado en exceso."
+  "No: antes de la menopausia el riesgo es marcadamente mayor."
  ]
 },
 {
@@ -12507,19 +12507,19 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c384",
- "tipo": "diagnostico",
+ "tipo": "datos",
  "topic": "Obstetricia · Asma en el embarazo: espirometría en la gestante",
  "difficulty": "residencia",
  "src": "clinmed_asma25",
- "vignette": "Gestante de 30 semanas con asma conocida refiere más disnea. El <span class='hy'>flujo espiratorio pico cayó 25%</span> respecto a su mejor valor. ¿Cómo lo interpretas?",
+ "vignette": "Gestante de <span class='hy'>30 semanas</span> con asma conocida refiere más disnea. Antes de vigilarla con pruebas, ¿cuál de estas medidas cambia por el embarazo mismo?",
  "options": [
-  "El aumento de la ventilación minuto explica la caída",
-  "Cambio fisiológico por la elevación del diafragma",
-  "Efecto de la gestación sobre la capacidad vital forzada",
-  "Deterioro del asma"
+  "VEF1",
+  "Capacidad vital forzada",
+  "Flujo espiratorio pico",
+  "Ventilación minuto"
  ],
  "correct": 3,
- "whyCorrect": "El VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian por el embarazo: una caída refleja enfermedad.",
+ "whyCorrect": "La ventilación minuto aumenta desde el inicio del embarazo; el VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian.",
  "pearl": "VEF1 y flujo pico no se alteran por la gestación.",
  "trap": "Atribuir la disnea al embarazo y dejar el asma sin tratar.",
  "cita": [
@@ -12534,10 +12534,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la ventilación minuto aumenta, pero el flujo pico no cambia.",
-  "No: el diafragma elevado reduce el volumen corriente, no el flujo pico.",
-  "No: la capacidad vital forzada tampoco cambia en la gestación.",
-  "Correcta: el VEF1 y el flujo pico no se alteran por el embarazo."
+  "No: el embarazo no lo altera.",
+  "No: el embarazo no la altera.",
+  "No: el embarazo no lo altera.",
+  "Correcta: aumenta desde el inicio del embarazo."
  ]
 },
 {
@@ -12549,9 +12549,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Gestante de 28 semanas en crisis asmática. Gases: pH 7,38, <span class='hy'>PaCO2 41 mmHg</span>. ¿Qué significa este resultado?",
  "options": [
   "Indica la alcalosis respiratoria propia de la gestación",
-  "Es tranquilizador: la ventilación está en límites normales",
-  "Es un valor preocupante en la gestante",
-  "Solo preocuparía si pasara de 45 mmHg"
+  "Es tranquilizador en la gestante",
+  "Es preocupante en la gestante",
+  "Preocupa a partir de 45 mmHg"
  ],
  "correct": 2,
  "whyCorrect": "La gestante normalmente tiene hipocapnia leve, así que una PaCO2 normal o alta durante la crisis es significativa.",
@@ -12614,10 +12614,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que no mejora con salbutamol inhalado</span>. Teme malformaciones. ¿Qué conducta tomas?",
  "options": [
-  "Seguir solo con salbutamol inhalado",
+  "Aumentar la frecuencia del salbutamol",
   "Diferir el corticoide hasta el segundo trimestre",
   "Usar un antileucotrieno oral como rescate",
-  "Indicar prednisolona oral desde ya"
+  "Indicar prednisolona oral"
  ],
  "correct": 3,
  "whyCorrect": "El corticoide oral no debe negarse si se necesita; la prednisolona cruza poco la placenta y el riesgo de una crisis mal tratada es mayor.",
@@ -12637,7 +12637,7 @@ MP_CONTENIDO.agregar({
    "texto": "Prednisolone is not transferred across the placenta in significant amounts (<10%), and it is recommended that the significant benefit outweighs the possible risk."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: si no basta, hace falta el corticoide oral.",
   "No: si se necesita, no debe diferirse.",
@@ -12719,7 +12719,7 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 39 semanas con <span class='hy'>asma bien controlada</span> y presentación cefálica pregunta si necesita cesárea por su enfermedad. ¿Qué le respondes?",
  "options": [
-  "Conviene cesárea electiva para evitar una crisis en el parto",
+  "Conviene programar una cesárea electiva",
   "La vía del parto se decide solo por razones obstétricas",
   "Debe ser cesárea si requirió corticoide oral en la gestación",
   "Parto vaginal, pero sin analgesia epidural"
@@ -12746,7 +12746,7 @@ MP_CONTENIDO.agregar({
    "texto": "If a patient has been on an OCS dose of more than or equal to prednisolone 5 mg (or equivalent) for the 3 weeks prior to delivery, they should receive hydrocortisone 50 mg four times a day during labour"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: las crisis en el parto son poco frecuentes.",
   "Correcta: el asma por sí sola no indica cesárea.",

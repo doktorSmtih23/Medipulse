@@ -2642,10 +2642,10 @@ MP_CONTENIDO.agregar({
  "src": "efort_mlk26",
  "vignette": "Un paciente pregunta si conviene reconstruir los ligamentos <span class='hy'>cuanto antes</span> tras su luxación de rodilla. ¿Qué le respondes sobre operar temprano frente a diferido?",
  "options": [
-  "No mejora claramente la función y da más rigidez",
-  "Mejora claramente la función a costa de más rigidez",
-  "Mejora la función y reduce la rigidez",
-  "Diferirla empeora claramente la función a largo plazo"
+  "Función similar y más rigidez",
+  "Mejor función y más rigidez",
+  "Mejor función y menos rigidez",
+  "Función similar y menos rigidez"
  ],
  "correct": 0,
  "whyCorrect": "La evidencia actual no muestra superioridad clara de la reconstrucción temprana sobre la diferida, y la cirugía temprana aumenta el riesgo de rigidez; suele hacerse entre 3 y 6 semanas.",
@@ -2665,12 +2665,12 @@ MP_CONTENIDO.agregar({
    "texto": "early surgical intervention (<3 weeks) has been associated with more than double the odds of postoperative stiffness compared with delayed surgery (≥3 weeks; OR 2.18)"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: es lo que muestra la evidencia.",
+  "Correcta: sin superioridad funcional clara y con más rigidez.",
   "No: no se ha demostrado superioridad funcional clara.",
-  "No: la cirugía temprana aumenta la rigidez (OR 2,18).",
-  "No: los resultados funcionales son comparables."
+  "No: la cirugía temprana aumenta la rigidez.",
+  "No: la rigidez es mayor con la cirugía temprana."
  ]
 },
 {
@@ -2682,9 +2682,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente con luxación de rodilla y lesión de <span class='hy'>alto grado de la esquina posterolateral</span>. Al planear la cirugía diferida, ¿qué manejo prefieres para esa estructura?",
  "options": [
   "Reconstrucción anatómica con injerto",
-  "Reparación primaria de la esquina con anclajes",
+  "Fijador externo hasta que cicatrice la esquina",
   "Reparación del colateral peroneo y del poplíteo",
-  "Ortesis articulada, sin cirugía de esa esquina"
+  "Ortesis articulada de rodilla"
  ],
  "correct": 0,
  "whyCorrect": "Para las lesiones de alto grado de la esquina posterolateral y del colateral medial se prefiere la reconstrucción anatómica a la reparación, por menos fallas y complicaciones.",
@@ -2702,12 +2702,16 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión EFORT de rodilla multiligamentaria (2026), Medial collateral ligament and posteromedial corner",
    "texto": "Isolated MCL injuries can frequently be managed nonoperatively in a hinged knee brace"
+  },
+  {
+   "donde": "EFORT Open Rev 2026, fijación externa",
+   "texto": "Contemporary evidence supports the selective use of knee-spanning external fixation (KSEF) as a temporizing strategy"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: falla menos que la reparación.",
-  "No: la reparación tiene más fallas.",
+  "No: el fijador externo es una medida temporal.",
   "No: esa reparación tuvo una falla marcadamente mayor.",
   "No: ese manejo se describe para el colateral medial aislado."
  ]
