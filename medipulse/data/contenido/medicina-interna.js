@@ -17272,12 +17272,12 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Debilidad: parálisis descendente",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Hombre de 35 años que comió conservas caseras hace 2 días. Tiene visión doble, ptosis bilateral, disfagia y boca seca, y ahora <span class='hy'>debilidad de brazos que baja a las piernas</span>. Las pupilas están dilatadas y responden mal. Está alerta y afebril. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 35 años con un día de evolución. Tiene visión doble, ptosis bilateral, disfagia y boca seca, y ahora <span class='hy'>debilidad de brazos que baja a las piernas</span>. Las pupilas están dilatadas y responden mal. Está alerta y afebril. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Síndrome de Guillain-Barré",
+  "Difteria",
   "Crisis miasténica",
   "Botulismo",
-  "Tétanos"
+  "Síndrome de Miller Fisher"
  ],
  "correct": 2,
  "whyCorrect": "La parálisis flácida que desciende desde los pares craneales, con pupilas dilatadas y síntomas autonómicos, es típica del botulismo. La forma alimentaria es la más frecuente.",
@@ -17287,14 +17287,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
    "texto": "siendo una clave diagnóstica la midriasis bilateral"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 137",
+   "texto": "Botulismo: inicio agudo de neuropatía craneal bilateral (midriasis, diplopía, nistagmo, ptosis, disfagia, disartria y debilidad facial) asociado a parálisis flácida descendente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 137",
+   "texto": "Difteria: neuropatía craneal y periférica, evolución ascendente y progresiva"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "Miller Fisher (diplopía, ataxia y arreflexia)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 142",
+   "texto": "El diagnóstico es clínico (teniendo siempre en cuenta las formas de contagio: la alimentaria es la más frecuente, asociada a heridas, o infantil, asociada a miel). Si está disponible, se puede medir la toxina a través de ELISA o PCR, sea en sangre o en materia fecal. El tratamiento se realiza con antitoxina y medidas de soporte."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la debilidad suele ser ascendente.",
-  "No: no altera las pupilas.",
+  "No: su evolución es ascendente y progresiva.",
+  "No: la midriasis bilateral apunta a otra causa.",
   "Correcta: es descendente, con midriasis y boca seca.",
-  "No: da rigidez y espasmos, no flacidez."
+  "No: es diplopía con ataxia y arreflexia."
  ]
 },
 {
@@ -17349,14 +17365,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
    "texto": "El diagnóstico se realiza con medición en orina ocasional de porfobilinógeno y ácido delta- aminolevulínico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "se pueden solicitar anticuerpos antigangliósidos pero el tiempo de positividad es muy variable"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "generalmente mujeres, jóvenes, con dolor abdominal de gran intensidad no quirúrgico, con síndrome de secreción inadecuada de hormona antidiurética y alteraciones psiquiátricas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "clasifica de entrada la crisis como grave"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "Requiere un manejo temprano con al menos 4 días de hemina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 136",
+   "texto": "Plomo y mercurio: debilidad proximal y distal, con afectación neuromuscular."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no explican el dolor ni los síntomas psiquiátricos.",
+  "No: se piden en Guillain-Barré, que no explica este conjunto.",
   "Correcta: confirma la porfiria aguda.",
-  "No: no explica la neuropatía con taquicardia persistente.",
-  "No: no es la primera sospecha con este conjunto."
+  "No: el dolor y los síntomas psiquiátricos apuntan a porfiria.",
+  "No: el plomo da debilidad, pero este conjunto sugiere porfiria."
  ]
 },
 {
@@ -17370,7 +17406,7 @@ MP_CONTENIDO.agregar({
   "Síndrome de Lambert-Eaton",
   "Miastenia gravis",
   "Polimiositis",
-  "Esclerosis lateral amiotrófica"
+  "Botulismo"
  ],
  "correct": 0,
  "whyCorrect": "En el síndrome de Lambert-Eaton la fuerza mejora con la actividad repetida, y los reflejos están reducidos pero aumentan tras la contracción voluntaria.",
@@ -17380,14 +17416,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
    "texto": "en Lambert Eaton están disminuidos o ausentes, pero pueden aumentar tras la contracción voluntaria"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 134",
+   "texto": "Debilidad fluctuante: varía de intensidad a lo largo del día, en Lambert Eaton mejora con la actividad repetitiva."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 134",
+   "texto": "ROT suelen ser normales"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 137",
+   "texto": "Botulismo: inicio agudo de neuropatía craneal bilateral (midriasis, diplopía, nistagmo, ptosis, disfagia, disartria y debilidad facial) asociado a parálisis flácida descendente."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: mejora con la actividad y facilita los reflejos.",
   "No: empeora con el uso y los reflejos son normales.",
-  "No: no mejora con la repetición.",
-  "No: da atrofia y fasciculaciones progresivas."
+  "No: en las miopatías los reflejos suelen ser normales.",
+  "No: es agudo, con pares craneales y parálisis descendente."
  ]
 },
 {
@@ -17396,29 +17444,41 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Debilidad: neuropatía con visceromegalia",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Hombre de 46 años con debilidad de las cuatro extremidades, arreflexia y pérdida de sensibilidad en guante y media. Tiene <span class='hy'>hepatoesplenomegalia, hipotiroidismo, piel oscurecida y un componente monoclonal</span>. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 46 años con debilidad de las cuatro extremidades, arreflexia y pérdida de sensibilidad en guante y media. Tiene <span class='hy'>un componente monoclonal y una lesión ósea esclerótica</span>, con hepatoesplenomegalia y piel oscurecida. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Amiloidosis sistémica",
-  "Neuropatía diabética",
-  "Síndrome de Sjögren",
+  "Polineuropatía desmielinizante crónica",
+  "Neuropatía vasculítica",
   "Síndrome POEMS"
  ],
  "correct": 3,
- "whyCorrect": "El conjunto de polineuropatía, organomegalia, endocrinopatía, componente monoclonal y cambios en la piel define el síndrome POEMS.",
- "pearl": "La neuropatía es desmielinizante y se considera paraneoplásica.",
- "trap": "Atribuir la neuropatía solo al hipotiroidismo.",
+ "whyCorrect": "La polineuropatía y el trastorno monoclonal de células plasmáticas son obligatorios. A ellos se suman un criterio mayor, como la lesión esclerótica, y uno menor, como la organomegalia o los cambios en la piel.",
+ "pearl": "Siempre que se piense en una polineuropatía desmielinizante crónica hay que descartar el síndrome POEMS.",
+ "trap": "Contar el hipotiroidismo o la diabetes como criterio de endocrinopatía.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
    "texto": "las paraneoplásicas como el POEMS (polyneuropathy, organomegaly, endocrinopathy, monoclonal plasma cell disorder, skin changes)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 142",
+   "texto": "Los criterios diagnósticos mandatorios que se deben cumplir son la polineuropatía y un desorden de células plasmáticas monoclonales, acompañado de un criterio mayor (enfermedad de Castleman, VEGF elevado, lesiones escleróticas) y un criterio menor (organomegalia, volumen extravascular aumentado, endocrinopatía excluyendo como criterio hipotiroidismo/diabetes y cambios en piel como hiperpigmentación, hipertricosis, plétora, acrocianosis, flushing o uñas blancas)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 142",
+   "texto": "Se resalta que siempre que se sospeche CIDP se debe descartar POEMS (60 % de los casos son diagnosticados de manera errónea como CIDP)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "La presentación clásica es mononeuritis múltiple de características axonales."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no explica la endocrinopatía ni los cambios en la piel.",
-  "No: no da visceromegalia ni componente monoclonal.",
-  "No: no reúne este conjunto.",
-  "Correcta: cumple los cinco componentes."
+  "No: no es la entidad que definen estos criterios.",
+  "No: no explica la lesión ósea ni las otras alteraciones.",
+  "No: suele ser una mononeuritis múltiple axonal.",
+  "Correcta: reúne los criterios obligatorios, un mayor y un menor."
  ]
 },
 {
