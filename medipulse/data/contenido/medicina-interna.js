@@ -15275,14 +15275,14 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Monitoreo ambulatorio de presión: hipertensión enmascarada",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Hombre de 49 años, fumador, sin tratamiento. En consulta tiene 132/84 mmHg. El ecocardiograma muestra hipertrofia del ventrículo izquierdo. El monitoreo de 24 horas da un <span class='hy'>promedio de 142/88 mmHg</span>. ¿Cómo lo clasificas?",
+ "vignette": "Hombre de 49 años, fumador, sin tratamiento. En consulta tiene 126/78 mmHg. El ecocardiograma muestra hipertrofia del ventrículo izquierdo. El monitoreo de 24 horas da un <span class='hy'>promedio de 142/88 mmHg</span>. ¿Cómo lo clasificas?",
  "options": [
   "Hipertensión de bata blanca",
-  "Normotenso",
   "Hipertensión enmascarada",
-  "Hipertensión resistente"
+  "Hipertensión no controlada enmascarada",
+  "Hipertensión confirmada"
  ],
- "correct": 2,
+ "correct": 1,
  "whyCorrect": "La presión en consulta no llega al rango de hipertensión, pero la ambulatoria sí. Su riesgo se parece al de una hipertensión confirmada no controlada.",
  "pearl": "Hay que sospecharla si la presión en consulta es limítrofe y ya hay daño de órgano.",
  "trap": "Quedarse tranquilo con la presión del consultorio.",
@@ -15290,14 +15290,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
    "texto": "corresponde a aquellos pacientes que por PAMC serían catalogados como no hipertensos, pero que de manera ambulatoria realmente están hipertensos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 168",
+   "texto": "HT ≥140/90 ≥ 135/85 ≥ 135/85 ≥ 130/80 ≥ 120/70"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
+   "texto": "Clínicamente su riesgo se asemeja al de una HT confirmada no controlada"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
+   "texto": "Hipertensión no controlada enmascarada: son aquellos pacientes con tratamiento para HT y que ambulatoriamente se encuentra por fuera de metas; sin embargo, por PAMC se encuentran falsamente en metas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es alta en consulta y normal fuera.",
-  "No: el promedio de 24 horas está elevado.",
-  "Correcta: normal en consulta y alta fuera.",
-  "No: no recibe tratamiento."
+  "Correcta: no es alta en consulta y sí lo es fuera.",
+  "No: ese fenotipo es de quien ya recibe tratamiento.",
+  "No: la presión en consulta no está en rango de hipertensión."
  ]
 },
 {
@@ -15321,9 +15333,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
    "texto": "es el responsable de hasta el 40 % de las HT que son catalogadas como resistentes"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 166",
+   "texto": "Excluir los pacientes con HT pseudoresistente de los pacientes con HT resistente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
+   "texto": "Hipertensión de bata blanca no controlada: son pacientes con diagnóstico de HT y tratamiento, que en PAMC presentan cifras tensionales que llevan a catalogarlos como fuera de metas; no obstante, de manera ambulatoria (sea MAPA o AMPA) el paciente tiene cifras tensionales en metas en todos los promedios, siendo el fenómeno de bata blanca el responsable de encontrar falsamente al paciente fuera de metas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: confirma o descarta la resistencia.",
   "No: aún no se confirma que sea resistente.",
@@ -15352,9 +15372,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
    "texto": "ausencia del descenso fisiológico de la PA (0 %-9.9 %) se denomina non dipping"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 171",
+   "texto": "Bajo condiciones fisiológicas durante el sueño ocurre un descenso normal de la PA del 10 %-20 % (fenómeno denominado como dipping o descenso) que se sostiene hasta el despertar."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 171",
+   "texto": "Si el paciente tiene un descenso más profundo respecto al rango normal (es decir, mayor a 20 %) entonces se denomina extreme dipping o descenso extremo."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 172",
+   "texto": "Por el contrario, si el paciente durante el sueño presenta un aumento de la PA se denomina rising o elevador."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: exige una caída de 10 a 20 %.",
   "Correcta: la caída es menor de 10 %.",
@@ -15368,14 +15400,14 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Monitoreo ambulatorio de presión: validez del estudio",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Revisas cuatro monitoreos de 24 horas <span class='hy'>antes de interpretar los promedios</span>. ¿Cuál se puede considerar satisfactorio?",
+ "vignette": "Revisas cuatro monitoreos de 24 horas <span class='hy'>antes de interpretar los promedios</span>. Ninguno tiene dos horas seguidas sin registro. ¿Cuál se puede considerar satisfactorio?",
  "options": [
-  "60 % de tomas válidas y 24 diurnas",
-  "75 % de tomas válidas y 3 horas vacías",
-  "78 % de tomas válidas y 9 nocturnas",
-  "82 % de tomas válidas y 4 nocturnas"
+  "65 % válidas, 24 diurnas y 9 nocturnas",
+  "72 % válidas, 22 diurnas y 8 nocturnas",
+  "76 % válidas, 18 diurnas y 9 nocturnas",
+  "82 % válidas, 30 diurnas y 6 nocturnas"
  ],
- "correct": 2,
+ "correct": 1,
  "whyCorrect": "Se exige al menos 70 % de mediciones válidas, 20 diurnas y 7 nocturnas, sin dos horas seguidas sin registro.",
  "pearl": "El periodo de sueño debe durar entre 6 y 12 horas.",
  "trap": "Leer los promedios sin comprobar la calidad del registro.",
@@ -15383,14 +15415,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial",
    "texto": "Deben haberse obtenido al menos 70 % de las mediciones programadas. • Mínimas mediciones diurnas: 20. • Mínimas mediciones nocturnas: 7."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 168",
+   "texto": "No debe existir un período de dos horas consecutivas sin al menos un registro."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no llega a 70 % de tomas válidas.",
-  "No: no debe haber dos horas seguidas sin registro.",
-  "Correcta: cumple el porcentaje y las tomas nocturnas.",
-  "No: necesita al menos 7 tomas nocturnas."
+  "No: no llega al 70 % de mediciones.",
+  "Correcta: cumple los tres mínimos.",
+  "No: necesita al menos 20 mediciones diurnas.",
+  "No: necesita al menos 7 mediciones nocturnas."
  ]
 },
 {
@@ -15401,10 +15437,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 44 años con pericarditis tuberculosa confirmada que inicia el tratamiento de primera línea. La prueba de <span class='hy'>VIH es negativa</span>. ¿Qué tratamiento adyuvante agregas?",
  "options": [
-  "Anakinra por 6 meses",
-  "Prednisolona por 6 semanas",
-  "Colchicina por 3 meses",
-  "Azatioprina por 12 meses"
+  "Colchicina durante 3 meses",
+  "Prednisolona durante 6 semanas",
+  "Prednisolona durante 6 meses",
+  "Anakinra en aplicación diaria"
  ],
  "correct": 1,
  "whyCorrect": "En pacientes sin VIH se agrega prednisolona durante 6 semanas. El objetivo es reducir la pericarditis constrictiva, que aparece en cerca de 40 % de los casos.",
@@ -15414,14 +15450,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "en pacientes VIH negativo, se da manejo adyuvante con prednisolona durante 6 semanas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "el principal objetivo es reducir el riesgo de pericarditis constrictiva, la cual se presenta en aproximadamente el 40 % de los pacientes (17)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "sin embargo, se debe evitar en la pericarditis tuberculosa asociada al VIH, por aumento del riesgo de malignidad."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "Su uso se ha recomendado en pacientes con pericarditis recurrente, resistentes a la colchicina y/o dependientes de corticosteroides"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: se reserva para la forma recurrente resistente.",
+  "No: con AINE, es el manejo de la forma viral.",
   "Correcta: es el adyuvante cuando no hay VIH.",
-  "No: es el manejo de la forma viral o idiopática.",
-  "No: es una opción de tercera línea en la recurrente."
+  "No: el corticoide adyuvante no dura todo el tratamiento.",
+  "No: se estudia para la forma recurrente resistente."
  ]
 },
 {
@@ -15432,12 +15480,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 57 años con pericarditis aguda no infecciosa. Tiene una <span class='hy'>lesión renal aguda con creatinina de 2,9 mg/dL</span>. ¿Qué antiinflamatorio eliges?",
  "options": [
-  "Ibuprofeno a dosis media",
-  "Indometacina a dosis baja",
-  "Prednisona a dosis alta",
-  "Prednisona a dosis baja"
+  "Ibuprofeno a dosis reducida",
+  "Ácido acetilsalicílico",
+  "Prednisona 0,3 mg/kg al día",
+  "Prednisona 1 mg/kg al día"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La lesión renal contraindica los antiinflamatorios no esteroideos. En ese caso el corticoide pasa a ser de primera línea, a dosis baja o moderada: 0,2 a 0,5 mg/kg al día.",
  "pearl": "El desmonte es lento, de 1 a 2,5 mg cada 2 a 6 semanas, cuando no hay síntomas y la PCR es normal.",
  "trap": "Usar dosis altas de corticoide, que no son las recomendadas.",
@@ -15449,14 +15497,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "Se recomiendan dosis bajas a moderadas de prednisona (0.2 a 0.5 mg/kg/día)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 18",
+   "texto": "el ácido acetilsalicílico, el cual es de preferencia en pacientes con enfermedad cardiovascular"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: puede empeorar la lesión renal.",
-  "No: también es un antiinflamatorio no esteroideo.",
-  "No: la dosis recomendada es baja o moderada.",
-  "Correcta: es la opción si no se puede dar un AINE."
+  "No: es un AINE y hay lesión renal.",
+  "No: también es un AINE; se prefiere en enfermedad cardiovascular.",
+  "Correcta: es una dosis baja, para quien no puede recibir AINE.",
+  "No: supera la dosis recomendada, de 0,2 a 0,5."
  ]
 },
 {
@@ -15465,29 +15517,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Síndromes pericárdicos: regreso al deporte",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Ciclista <span class='hy'>profesional</span> de 24 años con pericarditis aguda sin compromiso del miocardio. A las 2 semanas ya no tiene dolor y quiere volver a competir. ¿Cuánto debe durar, como mínimo, la restricción de la actividad física?",
+ "vignette": "Ciclista <span class='hy'>profesional</span> de 24 años con pericarditis aguda sin compromiso del miocardio. A las 2 semanas no tiene dolor, la PCR es normal y quiere volver a competir. ¿Hasta cuándo debe restringir la actividad física?",
  "options": [
-  "1 mes",
-  "3 meses",
-  "9 meses",
-  "12 meses"
+  "Hasta hoy, porque la PCR es normal",
+  "Hasta un mes después del dolor",
+  "Hasta completar 3 meses",
+  "Hasta completar 6 meses"
  ],
- "correct": 1,
- "whyCorrect": "En deportistas de alto rendimiento se restringe la actividad física al menos por 3 meses, aunque los síntomas desaparezcan antes.",
+ "correct": 2,
+ "whyCorrect": "En deportistas de alto rendimiento se restringe la actividad física al menos por 3 meses, aunque los síntomas y la PCR ya se hayan normalizado.",
  "pearl": "Si hay miopericarditis, la restricción se puede extender hasta 6 meses.",
  "trap": "Autorizar la competencia solo porque ya no hay dolor.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "la actividad física se debe restringir al menos durante 3 meses, especialmente en los deportistas de alto rendimiento"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 19",
+   "texto": "En el caso de la pericarditis aguda y pacientes que no sean deportistas de alto rendimiento, se puede retomar la actividad una vez los marcadores inflamatorios hayan regresado al basal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "La recomendación se puede extender hasta 6 meses en casos de miopericarditis."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
+  "No: ese criterio es para quien no es de alto rendimiento.",
   "No: es menos del mínimo recomendado.",
   "Correcta: es el mínimo en deportistas de alto rendimiento.",
-  "No: supera incluso lo indicado en miopericarditis.",
-  "No: no se recomienda una restricción tan larga."
+  "No: ese plazo se considera en la miopericarditis."
  ]
 },
 {
@@ -15498,27 +15558,35 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 64 años con disnea progresiva, hipotensión, distensión yugular y pulso paradójico. No tiene fiebre, dolor torácico ni frote, y la <span class='hy'>PCR es normal</span>. La ecografía confirma taponamiento. ¿Qué causa se vuelve más probable por la falta de inflamación?",
  "options": [
-  "Viral",
-  "Purulenta",
-  "Neoplásica",
-  "Autoinmune"
+  "Infección viral",
+  "Tuberculosis",
+  "Neoplasia",
+  "Idiopática crónica"
  ],
  "correct": 2,
- "whyCorrect": "El taponamiento sin signos inflamatorios se asocia con mayor riesgo de causa neoplásica (razón de verosimilitud de 2,9). Hay que buscar un tumor en el interrogatorio, el examen y el líquido.",
+ "whyCorrect": "El taponamiento sin signos inflamatorios se asocia con mayor riesgo de causa neoplásica (razón de verosimilitud de 2,9). Hay que buscar activamente datos de malignidad.",
  "pearl": "Un derrame grande sin taponamiento ni inflamación apunta más a una causa idiopática crónica.",
  "trap": "Asumir causa viral en todo derrame pericárdico.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "taponamiento cardíaco en ausencia de signos inflamatorios se asocia con un mayor riesgo de etiología neoplásica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
+   "texto": "El derrame pericárdico grave, con ausencia de taponamiento cardiaco y signos inflamatorios, tiene una mayor probabilidad de asociarse con una etiología idiopática crónica (LR de 20)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
+   "texto": "(LR de 2.9), por lo que se debe interrogar y examinar acuciosamente al paciente en búsqueda de cualquier elemento que apoye el diagnóstico de malignidad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: suele acompañarse de dolor e inflamación.",
-  "No: cursa con fiebre y reactantes muy altos.",
+  "No: no es la asociación descrita para este cuadro.",
+  "No: es frecuente, pero no es la causa que señala la falta de inflamación.",
   "Correcta: es la asociación descrita.",
-  "No: suele haber inflamación sistémica."
+  "No: se sugiere con derrame grave sin taponamiento."
  ]
 },
 {
@@ -15529,10 +15597,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 27 años con pericarditis aguda de 2 días, tras un resfriado. Está <span class='hy'>afebril, estable, sin derrame y con troponina normal</span>. No vive en zona de alta tuberculosis. ¿Qué haces?",
  "options": [
-  "Hospitalizar y buscar la causa",
-  "Tratar y seguir en forma ambulatoria",
-  "Solicitar pericardiocentesis diagnóstica",
-  "Solicitar serologías virales y seguir"
+  "Hospitalizar para buscar la causa",
+  "AINE y colchicina en forma ambulatoria",
+  "Prednisona y colchicina en forma ambulatoria",
+  "Resonancia cardíaca antes de tratar"
  ],
  "correct": 1,
  "whyCorrect": "Sin predictores de mal pronóstico ni sospecha de una causa específica, se da una prueba terapéutica con AINE y colchicina. Si mejora, se detienen los estudios y se sigue de forma ambulatoria.",
@@ -15542,14 +15610,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "sin predictores de mal pronóstico ni sospecha de etiología específica, el siguiente paso es dar una prueba terapéutica con AINE y colchicina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "Pericarditis viral: por lo general, son presentaciones autolimitadas con adecuada respuesta al manejo con AINE y colchicina (17). En estos casos, se evita el uso de los corticosteroides, debido a que se han asociado con reactivación de infecciones virales y favorecen el desarrollo de inflamación (1)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no tiene predictores de mal pronóstico.",
-  "Correcta: es un paciente de bajo riesgo.",
-  "No: no hay derrame ni sospecha específica.",
-  "No: su rendimiento es bajo y no cambia la conducta."
+  "Correcta: es la prueba terapéutica en bajo riesgo.",
+  "No: el corticoide se evita en la causa viral.",
+  "No: primero se da la prueba terapéutica."
  ]
 },
 {
@@ -15558,29 +15630,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Síndromes pericárdicos: análisis del líquido",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "En el informe de un líquido pericárdico lees «exudado según los criterios de Light» porque tiene <span class='hy'>proteínas y LDH altas</span>. ¿Cuál es el problema de esa conclusión?",
+ "vignette": "Te informan un líquido pericárdico como «exudado», con <span class='hy'>proteínas y LDH altas</span>. ¿Cuál afirmación sobre su estudio es correcta?",
  "options": [
-  "Los criterios exigen medir también la ADA",
-  "El anticoagulante del tubo eleva la LDH",
-  "Las proteínas bajan si hay inflamación",
-  "El líquido normal ya tiene valores altos"
+  "Los marcadores tumorales confirman si es maligno",
+  "Los puntos de corte pleurales no sirven aquí",
+  "La ADA descarta tuberculosis con un corte fijo",
+  "La prueba molecular viral está indicada"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "Los criterios de Light no están validados en el pericardio. El líquido pericárdico tiene de por sí mucha proteína y LDH, y por eso muchos derrames se clasifican mal como exudados.",
- "pearl": "Tampoco se recomiendan los marcadores tumorales en este líquido; la citología sí puede ayudar.",
+ "pearl": "Si se sospecha malignidad, la citología puede ayudar.",
  "trap": "Trasladar al pericardio los puntos de corte del líquido pleural.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "el líquido pericárdico tiene un alto contenido en proteínas y lactato deshidrogenasa, por lo que una gran proporción se clasifican en exudado y esto es incorrecto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 17",
+   "texto": "Estos criterios no se han validado en pacientes con derrame pericárdico."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 17",
+   "texto": "La utilidad de los marcadores tumorales tampoco está bien establecida y, de momento, se desaconseja su uso, al igual que las pruebas moleculares virales (1)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 17",
+   "texto": "Otros estudios que se pueden solicitar si se sospecha tuberculosis es la adenosina deaminasa (ADA) y el interferón gamma, aunque sus puntos de corte en este fluido tampoco son muy claros"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 17",
+   "texto": "En caso de que se sospeche malignidad, la citología podría ser útil."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la ADA no forma parte de los criterios de Light.",
-  "No: esa no es la limitación descrita.",
-  "No: no explica el error de clasificación.",
-  "Correcta: por eso se clasifican mal."
+  "No: su utilidad no está establecida y se desaconsejan.",
+  "Correcta: los criterios de Light no están validados en el pericardio.",
+  "No: sus puntos de corte en este líquido no son claros.",
+  "No: se desaconseja su uso."
  ]
 },
 {
@@ -15589,12 +15677,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Síndromes pericárdicos: edema y ascitis tardíos",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 49 años que tuvo pericarditis bacteriana hace un año. Consulta por <span class='hy'>edema de piernas, ascitis y hepatomegalia dolorosa</span>. La fracción de eyección es normal y la radiografía lateral muestra calcificaciones alrededor del corazón. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Mujer de 49 años que tuvo pericarditis bacteriana hace un año. Consulta por <span class='hy'>edema de piernas, ascitis y hepatomegalia dolorosa</span>. La fracción de eyección es normal, no hay derrame y la radiografía lateral muestra calcificaciones alrededor del corazón. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Pericarditis constrictiva",
+  "Pericarditis efusivo-constrictiva",
   "Taponamiento cardíaco",
-  "Miocardiopatía dilatada",
-  "Pericarditis recurrente"
+  "Cirrosis hepática descompensada"
  ],
  "correct": 0,
  "whyCorrect": "El pericardio pierde elasticidad y limita el llenado ventricular, lo que da signos de falla cardíaca derecha. El antecedente de pericarditis bacteriana y la calcificación lo apoyan.",
@@ -15604,14 +15692,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "existe una alteración que restringe el llenado ventricular por pérdida de la elasticidad del pericardio"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
+   "texto": "La pericarditis constrictiva se puede presentar con efusión (pericarditis efusivo- constrictiva), transitoria o crónica."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 15",
+   "texto": "En la pericarditis constrictiva se pueden encontrar calcificaciones en el pericardio, especialmente en la proyección lateral, pero es un hallazgo infrecuente"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 10",
+   "texto": "La pericarditis constrictiva se presenta en mayor frecuencia cuando el primer episodio es de etiología bacteriana (entre un 20 % y un 30 %)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 18",
+   "texto": "Se considera especialmente útil para el diagnóstico de pericarditis constrictiva, pues es el estudio más sensible para identificar calcificaciones y permite la planeación quirúrgica en caso de que se requiera pericardiectomía"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: reúne antecedente, clínica y calcificación.",
-  "No: es un cuadro agudo con compromiso hemodinámico.",
-  "No: la fracción de eyección es normal.",
-  "No: cursaría con dolor e inflamación."
+  "No: exige que haya derrame.",
+  "No: se produce por acumulación de líquido, y no hay derrame.",
+  "No: el antecedente y la calcificación señalan al pericardio."
  ]
 },
 {
