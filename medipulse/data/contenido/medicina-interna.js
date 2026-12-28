@@ -14455,9 +14455,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
    "texto": "todos los pacientes con una lesión adrenal tengan una prueba de supresión con dosis bajas de dexametasona"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 184",
+   "texto": "Hiperaldosteronismo primario: los incidentalomas con producción autónoma de mineralocorticoides representan aproximadamente el 10 % de las masas adrenales funcionales, son casi en su totalidad benignas y se deben sospechar ante la presencia concomitante de hipertensión —típicamente hipertensión resistente, que amerita el uso de 3 o más antihipertensivos a dosis máxima para mantener las cifras tensionales en metas— o hipokalemia espontánea o inducida por diuréticos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 185",
+   "texto": "recientemente se han publicado estudios que demuestran que la probabilidad de feocromocitoma en el contexto de una lesión adrenal con características imagenológicas claramente benignas (lesión TC <4 cm, <10 UH) es cercana a cero"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "No se recomienda el uso de pruebas adicionales como el cortisol salival nocturno o el cortisol libre en orina de 24 horas, pues a menudo los resultados están dentro de rangos normales"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: con menos de 10 UH el feocromocitoma es muy improbable.",
   "No: es normotensa y su potasio es normal.",
@@ -14474,9 +14486,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Vas a estudiar cuatro nódulos suprarrenales incidentales en pacientes <span class='hy'>sin síntomas y sin cirugía planeada</span>. ¿En cuál se pueden omitir las metanefrinas?",
  "options": [
   "Nódulo de 3 cm con 8 UH",
-  "Nódulo de 3 cm con 28 UH",
-  "Nódulo de 5 cm con 35 UH",
-  "Nódulo de 4,5 cm con 22 UH"
+  "Nódulo de 3 cm con 18 UH",
+  "Nódulo de 4,5 cm con 8 UH",
+  "Nódulo de 5 cm con 18 UH"
  ],
  "correct": 0,
  "whyCorrect": "Con menos de 4 cm y menos de 10 UH, la probabilidad de feocromocitoma es cercana a cero. En los demás se descarta, sobre todo antes de operar.",
@@ -14486,14 +14498,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
    "texto": "claramente benignas (lesión TC <4 cm, <10 UH) es cercana a cero"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "En todos los demás pacientes con características no concluyentes por imagen, sintomáticos y especialmente en quienes se planee un abordaje quirúrgico de la lesión, se debe descartar de forma sistemática la secreción excesiva de catecolaminas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
+   "texto": "Una atenuación de 10 unidades Hounsfield (UH) o menos en la TAC simple es consistente con una lesión benigna, indica alto contenido de lípidos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: es pequeño y rico en grasa.",
-  "No: su densidad no es concluyente.",
-  "No: es grande y denso.",
-  "No: es grande y denso."
+  "Correcta: tiene menos de 4 cm y menos de 10 UH.",
+  "No: supera las 10 UH.",
+  "No: supera los 4 cm.",
+  "No: supera los dos límites."
  ]
 },
 {
@@ -14502,12 +14522,12 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Incidentaloma adrenal: antes de la biopsia",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Hombre de 64 años con cáncer de pulmón y un nódulo suprarrenal de 3,5 cm y 32 UH. La junta decide que <span class='hy'>confirmar una metástasis cambiaría el tratamiento</span> y pide una biopsia. ¿Qué debes hacer antes?",
+ "vignette": "Hombre de 64 años con cáncer de pulmón y un nódulo suprarrenal de 3,5 cm y 32 UH. La junta decide que <span class='hy'>confirmar una metástasis cambiaría el tratamiento</span> y pide una biopsia. ¿Qué haces antes de la punción?",
  "options": [
-  "Repetir la tomografía en 6 meses",
-  "Cateterizar las venas adrenales",
-  "Dar dexametasona por 2 días",
-  "Descartar exceso de catecolaminas"
+  "Medir aldosterona y renina",
+  "Hacer supresión con dexametasona",
+  "Medir metanefrinas en plasma",
+  "Pedir tomografía con lavado"
  ],
  "correct": 3,
  "whyCorrect": "La biopsia adrenal casi nunca está indicada, salvo que se sospeche metástasis y cambie la conducta. Antes hay que descartar un feocromocitoma.",
@@ -14517,14 +14537,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
    "texto": "biopsia, deberá excluir primero la hiperproducción de catecolaminas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
+   "texto": "Biopsia de adrenales: rara vez está indicada, tiene pobre precisión para distinguir tumores suprarrenales benignos de malignos y puede conducir a diseminación tumoral si la masa es un CAC. La única excepción es que se tenga una fuerte sospecha de metástasis adrenal y la confirmación con biopsia cambiaría el enfoque del tratamiento."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 185",
+   "texto": "se realiza mediante la medición de metanefrinas (MN) libres séricas o metanefrinas fraccionadas en orina 24 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
+   "texto": "la TAC contrastada, específicamente con protocolo de adrenales, es la que tenemos más ampliamente disponible, se evalúa la velocidad de eliminación del contraste, un lavado absoluto de más del 60 % y uno relativo de más del 40 % son indicativos de adenomas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: retrasa una decisión oncológica.",
-  "No: sirve para lateralizar la producción hormonal.",
-  "No: no hace segura la biopsia.",
-  "Correcta: puncionar un feocromocitoma es peligroso."
+  "No: busca aldosterona, y la punción exige descartar catecolaminas.",
+  "No: busca cortisol, y la punción exige descartar catecolaminas.",
+  "Correcta: descarta un feocromocitoma antes de puncionar.",
+  "No: caracteriza la lesión, pero no descarta un feocromocitoma."
  ]
 },
 {
@@ -14535,10 +14567,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 60 años con nódulo suprarrenal de <span class='hy'>2 cm, homogéneo, de 5 UH</span>. El cortisol tras dexametasona es de 1,1 µg/dL. No tiene hipertensión, diabetes ni potasio bajo. ¿Qué seguimiento necesita?",
  "options": [
-  "Tomografía cada año por 5 años",
-  "No necesita más imágenes",
-  "Tomografía a los 6 meses",
-  "Resonancia a los 12 meses"
+  "Tomografía de control anual por 5 años",
+  "Sin imágenes de control",
+  "Tomografía de control a los 6 a 12 meses",
+  "Resonancia de control a los 12 meses"
  ],
  "correct": 1,
  "whyCorrect": "Si la lesión no produce hormonas y tiene aspecto claro de adenoma, no se repiten imágenes. La transformación maligna es menor de 0,1 %.",
@@ -14548,14 +14580,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
    "texto": "las guías actuales recomiendan no realizar nuevas imágenes de seguimiento posterior al diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "Por el contrario, en caso de tratarse de un TANP en el que no se puede asegurar una naturaleza benigna de la lesión por sus características de imagen, la recomendación es realizar una TC de control 6 a12 meses después del diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "Sin embargo, se ha descrito que cerca del 5 % de los TANP pueden evolucionar a MACS, por lo que en caso de que un paciente con TANP presente alguna === página 187 === 187 patología potencialmente atribuible al hipercortisolismo (descritas en el apartado de MACS) durante el seguimiento, se debería considerar repetir la PSDBD."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: expone a radiación sin beneficio.",
-  "Correcta: es benigna y no funcionante.",
-  "No: es para lesiones de naturaleza dudosa.",
-  "No: no aporta en un adenoma típico."
+  "No: un adenoma claro no necesita imágenes periódicas.",
+  "Correcta: es un adenoma claro y no funcionante.",
+  "No: es para la lesión cuya benignidad no se puede asegurar.",
+  "No: tampoco se recomienda repetir la imagen con otra técnica."
  ]
 },
 {
@@ -14566,7 +14606,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 56 años con adenoma suprarrenal izquierdo de 3 cm. No tiene estrías ni debilidad. El cortisol tras 1 mg de dexametasona es de 4,2 µg/dL, con ACTH baja. Tiene <span class='hy'>diabetes, hipertensión y una fractura vertebral</span>, y su riesgo quirúrgico es bajo. ¿Qué le propones?",
  "options": [
-  "Vigilancia anual sin tratamiento",
+  "Vigilancia clínica anual",
   "Ketoconazol de forma indefinida",
   "Adrenalectomía unilateral",
   "Adrenalectomía bilateral"
@@ -14579,9 +14619,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
    "texto": "la adrenalectomía unilateral en pacientes con MACS confirmada y comorbilidades cardiometabólicas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 183",
+   "texto": "En pacientes en quienes no se identifiquen comorbilidades, se podrá optar por la vigilancia y la terapia médica se reservará a pacientes con comorbilidades, pero pobres candidatos a cirugía."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 183",
+   "texto": "Se describe que hasta el 50 % de los pacientes pueden desarrollar insuficiencia adrenal en el postoperatorio."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es una opción si no hay comorbilidades.",
   "No: se reserva para malos candidatos a cirugía.",
@@ -14599,7 +14647,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Menos de 2 %",
   "Cerca de 6 %",
-  "Cerca de 12 %",
+  "Cerca de 10 %",
   "25 % o más"
  ],
  "correct": 3,
@@ -14608,15 +14656,19 @@ MP_CONTENIDO.agregar({
  "trap": "Vigilar una masa grande como si fuera un adenoma.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
-   "texto": "mayor o igual al 25 % en aquellos tumores mayores de 6 cm"
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
+   "texto": "El riesgo de CAC es inferior al 2 % en tumores menores a 4 cm, del 6 % en tumores entre 4 cm y 6 cm, y mayor o igual al 25 % en aquellos tumores mayores de 6 cm."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 179",
+   "texto": "Las malignas corresponden a cerca del 10 % de los incidentalomas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: corresponde a menos de 4 cm.",
   "No: corresponde a entre 4 y 6 cm.",
-  "No: no corresponde a ningún rango descrito.",
+  "No: es la parte de todos los incidentalomas que son malignos.",
   "Correcta: corresponde a más de 6 cm."
  ]
 },
@@ -14628,10 +14680,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 45 años con úlcera duodenal que terminó el tratamiento para H. pylori <span class='hy'>hace 5 semanas</span>. Sigue tomando omeprazol a diario. ¿Cómo confirmas la erradicación?",
  "options": [
-  "Prueba de aliento sin suspender nada",
+  "Prueba de aliento sin suspender el omeprazol",
   "Prueba de aliento tras 14 días sin omeprazol",
-  "Anticuerpos IgG en sangre",
-  "No se confirma si está asintomático"
+  "Serología IgG para H. pylori",
+  "Prueba de aliento tras 3 días sin omeprazol"
  ],
  "correct": 1,
  "whyCorrect": "Todos los pacientes deben confirmar la erradicación, al menos 4 semanas después del tratamiento. El inhibidor de bomba se suspende 14 días antes para evitar un falso negativo.",
@@ -14641,14 +14693,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "Se recomienda suspender el uso de IBP 14 días antes de la prueba."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "Todos los pacientes deben someterse a una prueba de erradicación a las 4 semanas después de completar la terapia."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 374",
+   "texto": "Es posible utilizar antiácidos de barrera, como el hidróxido de aluminio, para el control de los síntomas antes de la prueba; sin embargo, recomendamos suspenderlos 2 o 3 días antes de la toma de la muestra."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 371",
+   "texto": "pero no distingue entre infección activa y pasada, debido a la persistencia prolongada de los anticuerpos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el omeprazol puede dar un falso negativo.",
-  "Correcta: cumple el tiempo y evita el falso negativo.",
-  "No: siguen positivos después de la cura.",
-  "No: se confirma en todos los pacientes."
+  "No: el omeprazol debe suspenderse antes de la prueba.",
+  "Correcta: cumple el tiempo y respeta la suspensión.",
+  "No: los anticuerpos persisten y no distinguen infección activa.",
+  "No: ese plazo se sugiere para los antiácidos de barrera, no para el omeprazol."
  ]
 },
 {
@@ -14660,9 +14724,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 50 años con dispepsia y biopsia positiva para H. pylori. <span class='hy'>Nunca ha recibido tratamiento</span> y no es alérgica a medicamentos. Se consiguen todos los fármacos. ¿Qué esquema prefieres?",
  "options": [
   "Bismuto, metronidazol, tetraciclina e IBP",
+  "Bismuto, metronidazol, doxiciclina e IBP",
   "Claritromicina, amoxicilina e IBP",
-  "Levofloxacina, amoxicilina e IBP",
-  "Metronidazol, amoxicilina e IBP"
+  "Levofloxacina, amoxicilina e IBP"
  ],
  "correct": 0,
  "whyCorrect": "La terapia cuádruple con bismuto por 10 a 14 días es la primera línea, con éxito cercano a 90 %. La triple con claritromicina dejó de serlo por la resistencia.",
@@ -14676,14 +14740,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "se retira el uso de claritromicina como primera línea, por las altas tasas de resistencia general"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "La justificación es que la tasa de erradicación con el tratamiento estándar es de aproximadamente 75 %, siendo más efectiva la terapia cuádruple con bismuto, con una tasa de éxito cercana al 90 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "Se ha visto que cuanto se disminuye el número de días de tratamiento o se cambia tetraciclina por doxiciclina, la tasa de erradicación puede disminuir."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "En nuestro país, se debe tener precaución con el uso de quinolonas, debido a su potencial para inducir resistencia. Además, forman parte de los tratamientos avanzados para la tuberculosis, una enfermedad de gran relevancia epidemiológica a nivel nacional."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es la de mayor éxito como primera línea.",
+  "No: cambiar tetraciclina por doxiciclina puede reducir la erradicación.",
   "No: la resistencia a claritromicina la desplazó.",
-  "No: favorece resistencia y se cuida para tuberculosis.",
-  "No: tiene menor tasa de erradicación."
+  "No: las quinolonas exigen precaución por resistencia y por la tuberculosis."
  ]
 },
 {
@@ -14694,10 +14770,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 48 años, <span class='hy'>sin síntomas digestivos</span>. Una biopsia tomada durante una endoscopia de tamización informa H. pylori con gastritis leve. ¿Qué le recomiendas?",
  "options": [
-  "No tratar porque es un colonizante",
-  "Repetir la endoscopia en un año",
-  "Solo inhibidor de bomba por 8 semanas",
-  "Tratamiento de erradicación"
+  "Tratar si aparecen síntomas",
+  "Dar omeprazol por 8 semanas",
+  "Vigilar con endoscopia anual",
+  "Dar tratamiento de erradicación"
  ],
  "correct": 3,
  "whyCorrect": "En el paciente asintomático con hallazgo incidental se prefiere tratar. La erradicación reduce el riesgo de cáncer gástrico cerca de 34 %.",
@@ -14707,13 +14783,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "en pacientes asintomáticos con hallazgo incidental de Helicobacter pylori, se recomienda favorecer el tratamiento"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 369",
+   "texto": "clasificó a H. pylori como un carcinógeno tipo 1."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 369",
+   "texto": "La terapia de erradicación reduce el riesgo de cáncer gástrico en aproximadamente un 34 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 371",
+   "texto": "Este se basa en la combinación de antibióticos con inhibidores de la secreción ácida."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es un carcinógeno y se prefiere tratar.",
-  "No: deja activa la infección.",
-  "No: no elimina la bacteria.",
+  "No: en el hallazgo incidental se prefiere tratar sin esperar síntomas.",
+  "No: el inhibidor de bomba se combina con antibióticos para erradicar.",
+  "No: deja activa una bacteria carcinógena.",
   "Correcta: reduce el riesgo de cáncer gástrico."
  ]
 },
@@ -14728,7 +14816,7 @@ MP_CONTENIDO.agregar({
   "Biopsia de médula ósea",
   "Electroforesis de hemoglobina",
   "Prueba de H. pylori",
-  "Anticuerpos antinucleares"
+  "Nivel de vitamina B12"
  ],
  "correct": 2,
  "whyCorrect": "La anemia ferropénica sin explicación es una indicación para buscar y tratar H. pylori. La infección también se asocia con deficiencia de B12 y trombocitopenia inmune.",
@@ -14740,12 +14828,12 @@ MP_CONTENIDO.agregar({
    "texto": "La anemia ferropénica inexplicada, la deficiencia de vitamina B12 y algunos casos de púrpura trombocitopénica pueden estar relacionados con la infección por H. pylori"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es invasiva y la causa aún se puede buscar.",
   "No: la ferropenia ya explica la anemia.",
   "Correcta: es una causa tratable de ferropenia.",
-  "No: no hay datos de autoinmunidad."
+  "No: la anemia descrita es por falta de hierro."
  ]
 },
 {
@@ -14769,45 +14857,65 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "Un efecto característico de las sales de bismuto es el oscurecimiento de la lengua y las heces."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 374",
+   "texto": "La recomendación es advertir al paciente sobre estas manifestaciones, las cuales suelen ser temporales, mientras se realiza el esquema de manejo, ya que su aparición es una causa frecuente de suspensión del tratamiento por parte del paciente."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es esperable y temporal.",
   "No: la hemoglobina y los signos vitales no cambiaron.",
-  "No: altera el gusto, no oscurece las heces.",
+  "No: el efecto característico descrito es el de las sales de bismuto.",
   "No: no explica las heces oscuras."
  ]
 },
 {
  "id": "mi-c419",
- "tipo": "datos",
+ "tipo": "conducta",
  "topic": "Gastroenterología · Helicobacter pylori: causa modificable de fracaso",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Un paciente sigue con H. pylori después del primer esquema. Tomaba 14 tabletas al día y <span class='hy'>dejó varias dosis por náuseas</span>. ¿Cuál es el factor de fracaso más común que se puede corregir?",
+ "vignette": "Vas a iniciar terapia cuádruple con bismuto a un hombre de 52 años que <span class='hy'>abandonó otro tratamiento por náuseas y por el número de tabletas</span>. ¿Qué haces para reducir el riesgo de fracaso?",
  "options": [
-  "La edad avanzada",
-  "La falta de adherencia",
-  "La reinfección en casa",
-  "El genotipo CYP2C19"
+  "Explicar el esquema y sus efectos",
+  "Reducir la duración a 7 días",
+  "Cambiar tetraciclina por doxiciclina",
+  "Retirar el bismuto del esquema"
  ],
- "correct": 1,
- "whyCorrect": "La falta de adherencia es un factor común y modificable. Influyen el número de tabletas, los efectos adversos y la poca explicación al paciente.",
+ "correct": 0,
+ "whyCorrect": "La falta de adherencia es un factor de fracaso común y modificable. Influyen el número de tabletas, los efectos adversos y la falta de comprensión, así que se explica el esquema y lo que puede sentir.",
  "pearl": "Entre 30 y 70 % de los pacientes tiene efectos adversos leves o moderados.",
  "trap": "Atribuir todo fracaso a resistencia sin preguntar cómo tomó el tratamiento.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "La falta de adherencia al tratamiento es un factor de riesgo común y modificable para el fracaso en la erradicación."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 374",
+   "texto": "La causa de no adherencia incluye la cantidad excesiva de comprimidos, regímenes de tratamiento complejos, intolerancia a los medicamentos, falta de comprensión sobre la importancia del tratamiento para la salud, y problemas de comunicación entre el paciente y el médico."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 374",
+   "texto": "Los efectos adversos leves a moderados ocurren entre el 30 % y el 70 % de los pacientes, entre los que se encuentran alteraciones en el gusto, náuseas, diarrea, cefalea y síntomas gastrointestinales inespecíficos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "Se ha visto que cuanto se disminuye el número de días de tratamiento o se cambia tetraciclina por doxiciclina, la tasa de erradicación puede disminuir."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
+   "texto": "El bismuto tiene un efecto sinérgico con algunos antibióticos, pudiendo superar la resistencia de la claritromicina y levofloxacina en algunas descripciones, por lo que adicionarlo puede aumentar su efectividad."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no es modificable.",
-  "Correcta: es común y se puede corregir.",
-  "No: es poco frecuente a corto plazo.",
-  "No: influye, pero no es modificable."
+  "Correcta: mejora la adherencia sin debilitar el esquema.",
+  "No: acortar los días puede reducir la erradicación.",
+  "No: ese cambio puede reducir la erradicación.",
+  "No: el bismuto aumenta la efectividad frente a la resistencia."
  ]
 },
 {
