@@ -13576,7 +13576,7 @@ MP_CONTENIDO.agregar({
   "Suspender albúmina y subir terlipresina",
   "Mantener ambas y añadir antibiótico"
  ],
- "correct": 3,
+ "correct": 0,
  "whyCorrect": "La terlipresina con albúmina puede causar insuficiencia respiratoria por edema pulmonar. Una reacción adversa grave obliga a suspender el vasoconstrictor, y la albúmina se ajusta al estado de volumen.",
  "pearl": "Hay que usarla con precaución en quien ya está sobrecargado.",
  "trap": "Seguir con albúmina a la misma dosis sin reevaluar el volumen.",
@@ -13979,6 +13979,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
    "texto": "El síndrome de hemorragia pulmonar grave (SPHS por sus siglas en inglés) es una condición que se ha descrito en formas graves de leptospirosis."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "El SPHS tiene una mortalidad que varía dependiendo de la cohorte que se revise, alcanzando hasta el 70 %"
   }
  ],
  "verificado": "2026-12-28",
@@ -14004,7 +14008,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "Fiebre, cefalea y erupción que empieza en muñecas y tobillos tras una picadura de garrapata indican rickettsiosis. La doxiciclina se inicia por sospecha, porque el retraso aumenta la mortalidad.",
- "pearl": "Se da 100 mg cada 12 horas hasta 3 días después de ceder la fiebre, con un mínimo de 5 a 7 días.",
+ "pearl": "Se da 100 mg dos veces al día, hasta tres días después de ceder la fiebre, con un mínimo de 5 a 7 días.",
  "trap": "Esperar la confirmación serológica para empezar.",
  "cita": [
   {
@@ -14108,6 +14112,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
    "texto": "elevación de transaminasas (puede hallarse AST > ALT dado por lesión miocárdica)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "El diagnóstico se realiza por la detección del virus mediante prueba molecular RT-PCR en suero o en orina, en los primeros 10 días de infección"
   }
  ],
  "verificado": "2026-12-28",
@@ -14354,6 +14362,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 98",
    "texto": "Los metaanálisis han evidenciado tasas de éxito de esta intervención, que se encuentran entre el 70 y el 99 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
+   "texto": "En estas últimas se origina alrededor del 90 % de las hemoptisis."
   }
  ],
  "verificado": "2026-12-28",
@@ -14529,7 +14541,7 @@ MP_CONTENIDO.agregar({
   "Medir metanefrinas en plasma",
   "Pedir tomografía con lavado"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La biopsia adrenal casi nunca está indicada, salvo que se sospeche metástasis y cambie la conducta. Antes hay que descartar un feocromocitoma.",
  "pearl": "Si la masa es un carcinoma adrenocortical, la biopsia puede diseminarlo.",
  "trap": "Puncionar la lesión sin haber medido metanefrinas.",
@@ -14568,9 +14580,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 60 años con nódulo suprarrenal de <span class='hy'>2 cm, homogéneo, de 5 UH</span>. El cortisol tras dexametasona es de 1,1 µg/dL. No tiene hipertensión, diabetes ni potasio bajo. ¿Qué seguimiento necesita?",
  "options": [
   "Tomografía de control anual por 5 años",
-  "Sin imágenes de control",
+  "Alta sin más imágenes ni hormonas",
   "Tomografía de control a los 6 a 12 meses",
-  "Resonancia de control a los 12 meses"
+  "Supresión anual sin repetir imágenes"
  ],
  "correct": 1,
  "whyCorrect": "Si la lesión no produce hormonas y tiene aspecto claro de adenoma, no se repiten imágenes. La transformación maligna es menor de 0,1 %.",
@@ -14588,6 +14600,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
    "texto": "Sin embargo, se ha descrito que cerca del 5 % de los TANP pueden evolucionar a MACS, por lo que en caso de que un paciente con TANP presente alguna === página 187 === 187 patología potencialmente atribuible al hipercortisolismo (descritas en el apartado de MACS) durante el seguimiento, se debería considerar repetir la PSDBD."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "En este grupo de pacientes no se recomienda repetir los estudios bioquímicos de rutina durante el seguimiento."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "se ha demostrado en estudios de cohorte prospectivos que la tasa de transformación maligna de estas lesiones es <0.1 %"
   }
  ],
  "verificado": "2026-12-28",
@@ -14595,7 +14615,7 @@ MP_CONTENIDO.agregar({
   "No: un adenoma claro no necesita imágenes periódicas.",
   "Correcta: es un adenoma claro y no funcionante.",
   "No: es para la lesión cuya benignidad no se puede asegurar.",
-  "No: tampoco se recomienda repetir la imagen con otra técnica."
+  "No: no se recomienda repetir las hormonas de rutina."
  ]
 },
 {
@@ -14662,6 +14682,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 179",
    "texto": "Las malignas corresponden a cerca del 10 % de los incidentalomas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
+   "texto": "La edad es un factor para tener en cuenta, porque los incidentalomas benignos son poco comunes en pacientes menores de 40 años y en este grupo etario tumores menores de 4 cm pueden corresponder a una etiología maligna."
   }
  ],
  "verificado": "2026-12-28",
@@ -14752,6 +14776,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 373",
    "texto": "En nuestro país, se debe tener precaución con el uso de quinolonas, debido a su potencial para inducir resistencia. Además, forman parte de los tratamientos avanzados para la tuberculosis, una enfermedad de gran relevancia epidemiológica a nivel nacional."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 372",
+   "texto": "Triple cuádruple con bismuto: sal de bismuto 300 mg, 4 veces al día, + metronidazol 500 mg, 3-4 veces al día, + tetraciclina 500 mg, 4 veces al día, + IBP 2 veces al día, por 10- 14 días."
   }
  ],
  "verificado": "2026-12-28",
@@ -14926,12 +14954,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Cuatro mujeres tienen dedos que cambian de color con el frío. ¿En cuál es <span class='hy'>más probable una causa secundaria</span>?",
  "options": [
-  "28 años, simétrico y con madre afectada",
   "24 años, con ataques por estrés",
+  "25 años, con cambios en los pulgares",
   "26 años, con fases blanca, azul y roja",
-  "25 años, con cambios en los pulgares"
+  "28 años, simétrico y con madre afectada"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "En el Raynaud primario no es usual que cambie el pulgar. Si lo hace, probablemente hay daño estructural de la microcirculación y una causa secundaria.",
  "pearl": "El Raynaud primario suele empezar antes de los 30 años, ser simétrico y no dejar lesiones.",
  "trap": "Dar por primario un Raynaud solo porque la paciente es joven.",
@@ -14955,10 +14983,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la simetría y los antecedentes familiares son propios del primario.",
   "No: el estrés es un desencadenante habitual del fenómeno.",
+  "Correcta: el pulgar rara vez se afecta en el primario.",
   "No: las tres fases son parte del fenómeno y no indican la causa.",
-  "Correcta: el pulgar rara vez se afecta en el primario."
+  "No: la simetría y los antecedentes familiares son propios del primario."
  ]
 },
 {
@@ -15365,7 +15393,7 @@ MP_CONTENIDO.agregar({
   "Elevador nocturno"
  ],
  "correct": 1,
- "whyCorrect": "La presión debe bajar entre 10 y 20 % al dormir. Aquí bajó cerca de 4 %, así que no hay descenso fisiológico.",
+ "whyCorrect": "La presión debe bajar entre 10 y 20 % al dormir. Aquí bajó menos de 10 %, así que no hay descenso fisiológico.",
  "pearl": "Este patrón, llamado también non-dipper, se asocia con más enfermedad cardiovascular y con hipertensión secundaria.",
  "trap": "Informar el patrón como definitivo: puede cambiar de una noche a otra.",
  "cita": [
@@ -15419,6 +15447,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 168",
    "texto": "No debe existir un período de dos horas consecutivas sin al menos un registro."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 168",
+   "texto": "El periodo de sueño del paciente debe ser entre 6 horas y 12 horas."
   }
  ],
  "verificado": "2026-12-28",
@@ -15501,6 +15533,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 18",
    "texto": "el ácido acetilsalicílico, el cual es de preferencia en pacientes con enfermedad cardiovascular"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 19",
+   "texto": "a medida que se evidencia una resolución completa de la sintomatología y niveles normales de proteína C reactiva, se realiza un desmonte progresivo (1-2.5 mg cada 2 a 6 semanas)"
   }
  ],
  "verificado": "2026-12-28",
@@ -15519,7 +15555,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Ciclista <span class='hy'>profesional</span> de 24 años con pericarditis aguda sin compromiso del miocardio. A las 2 semanas no tiene dolor, la PCR es normal y quiere volver a competir. ¿Hasta cuándo debe restringir la actividad física?",
  "options": [
-  "Hasta hoy, porque la PCR es normal",
+  "Hasta hoy mismo",
   "Hasta un mes después del dolor",
   "Hasta completar 3 meses",
   "Hasta completar 6 meses"
@@ -15544,7 +15580,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: ese criterio es para quien no es de alto rendimiento.",
+  "No: normalizar la PCR no basta en alto rendimiento.",
   "No: es menos del mínimo recomendado.",
   "Correcta: es el mínimo en deportistas de alto rendimiento.",
   "No: ese plazo se considera en la miopericarditis."
@@ -16064,7 +16100,7 @@ MP_CONTENIDO.agregar({
   "Coagulación intravascular diseminada"
  ],
  "correct": 0,
- "whyCorrect": "La falla renal marcada, las plaquetas por encima de 30.000 y una ADAMTS13 mayor de 10 % orientan al síndrome hemolítico urémico atípico. La toxina Shiga negativa descarta la forma típica.",
+ "whyCorrect": "La falla renal marcada y una ADAMTS13 mayor de 10 % orientan al síndrome hemolítico urémico atípico. La toxina Shiga negativa descarta la forma típica.",
  "pearl": "En la púrpura trombocitopénica trombótica la creatinina suele ser menor de 2,3 mg/dL.",
  "trap": "Tratar toda microangiopatía como púrpura trombocitopénica trombótica.",
  "cita": [
@@ -16975,17 +17011,17 @@ MP_CONTENIDO.agregar({
   "Una causa no bacteriana confirmada"
  ],
  "correct": 2,
- "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Aquí bajó cerca de 21 %, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
+ "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Aquí bajó mucho menos, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
  "pearl": "Importa más el cambio en el tiempo que un valor aislado.",
  "trap": "Conformarse con que el valor bajó un poco.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
-   "texto": "con disminución <50 %–60 % de su valor inicial, sugiere tratamiento inadecuado"
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 56",
+   "texto": "la procalcitonina puede apoyar la distinción entre proceso bacteriano y no infeccioso o post infeccioso, orientando la necesidad de continuar o ajustar la antibioticoterapia."
   },
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 56",
-   "texto": "la procalcitonina puede apoyar la distinción entre proceso bacteriano y no infeccioso o post infeccioso, orientando la necesidad de continuar o ajustar la antibioticoterapia."
+   "texto": "Una proteína C reactiva (PCR) persistentemente elevada más allá de 72-96 horas, con disminución <50 %–60 % de su valor inicial, sugiere tratamiento inadecuado (valor predictivo negativo ~94 %)"
   }
  ],
  "verificado": "2026-12-28",
@@ -17404,7 +17440,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 63 años, fumador, con debilidad proximal y boca seca. Los reflejos están disminuidos, pero <span class='hy'>aumentan después de contraer el músculo</span>, y la fuerza mejora al repetir el movimiento. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Síndrome de Lambert-Eaton",
-  "Miastenia gravis",
+  "Miastenia gravis generalizada",
   "Polimiositis",
   "Botulismo"
  ],

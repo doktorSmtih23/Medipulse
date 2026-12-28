@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": "psq-c01",
@@ -3889,29 +3889,49 @@ MP_CONTENIDO.agregar({
  "topic": "Depresión mayor · adyuvante con mejor aceptabilidad",
  "difficulty": "dificil",
  "src": "jamapsy_adj26",
- "vignette": "Paciente con depresión mayor sin remisión pese a un antidepresivo. Vas a añadir un antipsicótico atípico y le preocupa <span class='hy'>tener que abandonarlo por mala tolerancia</span>. ¿Cuál mostró la mejor aceptabilidad como adyuvante?",
+ "vignette": "Paciente con depresión mayor sin remisión pese a un antidepresivo. Vas a añadir un antipsicótico atípico y le preocupa <span class='hy'>terminar abandonándolo</span>. ¿Cuál mostró la mejor aceptabilidad como adyuvante?",
  "options": [
   "Aripiprazol",
-  "Brexpiprazol",
   "Cariprazina",
-  "Quetiapina de liberación prolongada"
+  "Brexpiprazol",
+  "Lumateperona"
  ],
  "correct": 0,
- "whyCorrect": "En el metaanálisis en red de los adyuvantes aprobados, el aripiprazol tuvo la mejor aceptabilidad, medida como abandono por cualquier causa.",
- "pearl": "Adyuvante con mejor aceptabilidad en depresión: aripiprazol.",
+ "whyCorrect": "El aripiprazol tuvo la mejor aceptabilidad, medida como abandono por cualquier causa. La lumateperona tuvo la mayor eficacia y la menor aceptabilidad.",
+ "pearl": "Al elegir el adyuvante se sopesan juntas la eficacia y la aceptabilidad.",
  "trap": "Elegir por eficacia sin mirar los abandonos.",
  "cita": [
   {
    "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), aceptabilidad",
    "texto": "with aripiprazole exhibiting the highest acceptability"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "The highest acceptability was noted for aripiprazole (RR, 1.16; 95% CrI, 0.89-1.50), followed hierarchically by cariprazine (RR, 1.44; 95% CrI, 1.15-1.82), brexpiprazole (RR, 1.47;"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "and lumateperone (RR, 2.30; 95% CrI, 1.45-3.84) compared to placebo"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "Compared to placebo, lumateperone had the highest efficacy (RR, 1.72; 95% CrI, 1.40-2.15)"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "Clinical decisions regarding atypical antipsychotics need to simultaneously weigh estimated relative efficacy as well as acceptability."
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "and acceptability (ie, all-cause discontinuation)."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: tuvo el menor abandono relativo.",
-  "No: su aceptabilidad fue menor.",
-  "No: su aceptabilidad fue menor.",
-  "No: su aceptabilidad fue menor."
+  "No: tuvo más abandonos que el aripiprazol.",
+  "No: también tuvo más abandonos que el aripiprazol.",
+  "No: fue el de mayor eficacia y el de más abandonos."
  ]
 },
 {

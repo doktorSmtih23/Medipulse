@@ -99,6 +99,8 @@ def cuatro(cid, opciones, analisis, correcta=None, **campos):
     pon(cid, options=opciones, porOpcion=analisis, **campos)
     if correcta is not None:
         pon(cid, correct=correcta)
+    marcadas = [i for i, linea in enumerate(analisis) if linea.startswith("Correcta")]
+    assert marcadas == [val(cid, "correct")], (cid, "la línea «Correcta» no coincide con la respuesta", marcadas, val(cid, "correct"))
 
 
 exec(open(parche).read())

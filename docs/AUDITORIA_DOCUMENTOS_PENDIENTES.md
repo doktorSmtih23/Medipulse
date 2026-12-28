@@ -22,6 +22,7 @@ Esta tabla la genera `node tools/auditoria/bloque.js faltan`.
 | 5 | Caustic ingestion in adult patients: what you should know, what is debated and what should come next (Walter T et al.) | https://doi.org/10.1016/j.accpm.2026.101911 |
 | 4 | Foreign body ingestion in children (Valerio C, Williamson R) | https://pubmed.ncbi.nlm.nih.gov/42101596/ |
 | 4 | A Clinical Practice Guideline for the Management of Pregnancy Alloimmunized to Red Blood Cell Antigens (Moise KJ, et al.) | https://doi.org/10.1001/jamanetworkopen.2025.44649 |
+| 4 | Noninvasive respiratory support for adult patients with acute respiratory failure (Goel NN et al.) | https://doi.org/10.1093/ajrccm/aamag302 |
 | 4 | Essential Tremor (Shih LC) | https://doi.org/10.1212/cont.0000000000001605 |
 | 4 | Diagnosis and management of sodium disorders: hyponatremia and hypernatremia (Miller NE et al.) | https://pubmed.ncbi.nlm.nih.gov/37983699/ |
 | 4 | End-of-life palliative care: role of the family physician (McGregor TL et al.) | https://pubmed.ncbi.nlm.nih.gov/41252832/ |
