@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": "uro-c01",
@@ -1340,12 +1340,12 @@ MP_CONTENIDO.agregar({
  "topic": "Litiasis urinaria · analgesia del cólico",
  "difficulty": "basica",
  "src": "akram_lit24",
- "vignette": "Mujer de 36 años con cólico renal por un cálculo ureteral de 4 mm, sin fiebre, con función renal normal y <span class='hy'>sin contraindicaciones farmacológicas</span>. ¿Qué analgésico usas primero?",
+ "vignette": "Mujer de 36 años con cólico renal por un <span class='hy'>cálculo ureteral de 4 mm, sin fiebre</span>, con función renal normal y sin contraindicaciones farmacológicas. ¿Cuál es tu primera medida para el dolor?",
  "options": [
-  "Morfina intravenosa en bolos",
+  "Opioide intravenoso en dosis tituladas",
   "Antiinflamatorio no esteroideo",
-  "Butilbromuro de hioscina",
-  "Tramadol cada ocho horas"
+  "Alfabloqueante oral",
+  "Derivación urinaria"
  ],
  "correct": 1,
  "whyCorrect": "Los antiinflamatorios no esteroideos y el paracetamol alivian mejor que los opioides y son la primera línea si no hay contraindicaciones.",
@@ -1355,14 +1355,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA): analgesia",
    "texto": "provide better pain relief than opioids; hence, they should be used as a first-line drug after ruling out contraindications"
+  },
+  {
+   "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA): analgesia",
+   "texto": "Pain persisting despite analgesia warrants renal decompression"
+  },
+  {
+   "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA), 3.1. Medical Treatment",
+   "texto": "Several drugs are available to be used as medical expulsive therapy (MET) for urolithiasis [3,4,5]. These include α-blockers, calcium channel inhibitors, and phosphodiesterase type 5 (PDE5) inhibitors"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es de rescate, no de primera línea.",
+  "No: alivia menos que un AINE o el paracetamol.",
   "Correcta: mejor alivio que los opioides.",
-  "No: no es la primera línea recomendada.",
-  "No: el opioide no es superior."
+  "No: es terapia expulsiva, no la analgesia.",
+  "No: se reserva para el dolor que no cede."
  ]
 },
 {
@@ -1373,14 +1381,14 @@ MP_CONTENIDO.agregar({
  "src": "akram_lit24",
  "vignette": "Vas a escoger tratamiento para un cálculo renal de 12 mm. ¿Por encima de qué <span class='hy'>densidad en la tomografía</span> es poco probable que la litotricia extracorpórea funcione?",
  "options": [
-  "200 unidades Hounsfield",
   "500 unidades Hounsfield",
+  "700 unidades Hounsfield",
   "1000 unidades Hounsfield",
-  "3000 unidades Hounsfield"
+  "1500 unidades Hounsfield"
  ],
  "correct": 2,
  "whyCorrect": "La litotricia extracorpórea es poco eficaz en cálculos con densidad mayor de 1000 unidades Hounsfield.",
- "pearl": "Más de 1000 UH: piensa en endoscopia o percutánea.",
+ "pearl": "Más de 1000 UH: la litotricia extracorpórea probablemente falle.",
  "trap": "Decidir solo por el tamaño y olvidar la densidad.",
  "cita": [
   {
@@ -1388,12 +1396,12 @@ MP_CONTENIDO.agregar({
    "texto": "SWL is unlikely to be effective for stones with a density of >1000 HU"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: esa densidad responde bien.",
-  "No: aún responde a ondas de choque.",
+  "No: el umbral descrito es mayor.",
+  "No: el umbral descrito es mayor.",
   "Correcta: es el umbral de mala respuesta.",
-  "No: el límite es mucho menor."
+  "No: desde antes ya es poco probable que funcione."
  ]
 },
 {

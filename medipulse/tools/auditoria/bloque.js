@@ -1,0 +1,58 @@
+// Arma el siguiente bloque de auditoría: fuentes completas, primero las que solo se leyeron en resumen,
+// hasta llegar al tamaño pedido (100 por defecto).
+// Uso: node tools/auditoria/bloque.js [tamaño]           lista las fuentes y los ids del bloque
+//      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
+//      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
+//      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json al bloque n de auditados.json
+const fs = require("fs"), path = require("path"), vm = require("vm");
+const { ROOT, casos } = require("./comun.js");
+
+const todos = casos();
+const [modo, ...resto] = process.argv.slice(2);
+
+if (modo === "ver") {
+  for (const q of todos.filter(q => resto.includes(String(q.id)))) {
+    console.log(`\n## ${q.id} [${q.tipo}] ${q.src}\n${q.vignette}`);
+    q.options.forEach((o, i) => console.log(` ${i === q.correct ? "*" : " "}${"ABCD"[i]} ${o} || ${(q.porOpcion || [])[i] || ""}`));
+    console.log(`W: ${q.whyCorrect}\nP: ${q.pearl}\nT: ${q.trap}`);
+    for (const c of q.cita || []) console.log(`C: ${c.texto}`);
+  }
+} else if (modo === "avisos") {
+  const delata = /(^|\s)(solo|sola|solos|ya|sin|único|única|siempre|nunca|porque|pues|del todo|desde el inicio)(\s|$|,)/i;
+  for (const q of todos.filter(q => resto.includes(String(q.id))))
+    q.options.forEach((o, i) => { if (delata.test(o)) console.log(`${q.id} ${"ABCD"[i]}${i === q.correct ? "*" : " "} ${o}`); });
+} else if (modo === "cerrar") {
+  const [bloque, ...ids] = resto;
+  const leer = f => JSON.parse(fs.readFileSync(path.join(__dirname, f), "utf8"));
+  const escribir = (f, x) => fs.writeFileSync(path.join(__dirname, f), JSON.stringify(x) + "\n");
+  const cola = leer("por-auditar.json"), hechos = leer("auditados.json");
+  const fuera = ids.filter(id => !cola.ids.includes(id));
+  if (!bloque || !ids.length || fuera.length) {
+    console.error("Uso: cerrar <n> <id ...>; no están en la cola: " + (fuera.join(" ") || "—"));
+    process.exit(1);
+  }
+  cola.ids = cola.ids.filter(id => !ids.includes(id));
+  hechos.bloques[bloque] = [...(hechos.bloques[bloque] || []), ...ids];
+  escribir("por-auditar.json", cola);
+  escribir("auditados.json", hechos);
+  console.log(`Bloque ${bloque}: ${hechos.bloques[bloque].length} casos. Quedan ${cola.ids.length}.`);
+} else {
+  const contexto = {};
+  vm.createContext(contexto);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "data", "fuentes.js"), "utf8") + "\n;this.S = SOURCES", contexto);
+  const fuentes = Object.fromEntries(contexto.S.map(s => [s.id, s]));
+  const cola = new Set(require("./por-auditar.json").ids);
+  const porFuente = {};
+  for (const q of todos) if (cola.has(String(q.id))) (porFuente[q.src] = porFuente[q.src] || []).push(q.id);
+  const orden = Object.entries(porFuente).sort((a, b) =>
+    (fuentes[b[0]].soloResumen ? 1 : 0) - (fuentes[a[0]].soloResumen ? 1 : 0) || b[1].length - a[1].length);
+  const meta = Number(modo) || 100;
+  let n = 0;
+  for (const [src, ids] of orden) {
+    if (n >= meta) break;
+    n += ids.length;
+    const f = fuentes[src];
+    console.log(`${src} (${f.y})${f.soloResumen ? " [solo resumen]" : ""} · ${ids.length} casos\n  ${f.t}${f.u ? "\n  " + f.u : ""}\n  ${ids.join(" ")}`);
+  }
+  console.log(`\nBloque: ${n} casos. Quedan por auditar en total: ${cola.size}.`);
+}

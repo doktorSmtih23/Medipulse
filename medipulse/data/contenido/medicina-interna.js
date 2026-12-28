@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": 1,
@@ -10151,28 +10151,44 @@ MP_CONTENIDO.agregar({
  "src": "urtic_ryan22",
  "vignette": "Hombre de 24 años con habones pruriginosos de 3 días, que aparecen y desaparecen en menos de 24 horas, tras una infección respiratoria viral. Sin disnea, hipotensión ni síntomas digestivos. ¿Cuál es el manejo inicial?",
  "options": [
-  "Prednisolona oral durante 10 días",
+  "Prednisolona oral en ciclo corto",
   "Antihistamínico de segunda generación",
-  "Hidroxicina en dosis altas cada 8 horas",
-  "Adrenalina intramuscular y observación"
+  "Hidroxicina cada 8 horas",
+  "Pedir IgE específica antes de formular"
  ],
  "correct": 1,
  "whyCorrect": "La urticaria aguda espontánea sin síntomas sistémicos se trata con un antihistamínico de segunda generación a dosis estándar, sin estudios.",
- "pearl": "La mayoría son virales o sin causa clara y se resuelven solas; no requieren paraclínicos.",
+ "pearl": "La urticaria aguda suele ceder en pocos días; no pedir paneles de entrada.",
  "trap": "Formular corticoide de entrada o antihistamínicos de primera generación.",
  "cita": [
   {
    "donde": "Urticaria in primary care (Ryan D et al.), Pharmacotherapy of acute spontaneous urticaria",
    "texto": "Treatment should commence with a standard‐dose second generation antihistamine."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "Patients should be told: that generally the causes of acute urticaria are unknown although stress and infection can be contributing factors and, importantly, require no investigations."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "Independent of symptoms, acute urticaria usually resolves within 2–3 days and by week 6 the latest."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "oral steroids are rarely indicated, due to their side effects: even short courses of oral steroids in otherwise healthy individuals are associated with a bewildering array of adverse events."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "The use of first‐generation antihistamines is discouraged in all age groups due to their poor side effect profile."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "tipo": "conducta",
  "porOpcion": [
   "No: los corticoides orales rara vez están indicados.",
   "Correcta: antihistamínico de segunda generación.",
   "No: los de primera generación se desaconsejan por sus efectos adversos.",
-  "No: no hay criterios de anafilaxia."
+  "No: la urticaria aguda no requiere estudios."
  ]
 },
 {
@@ -10183,8 +10199,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 41 años con habones casi diarios desde hace <span class='hy'>9 semanas</span>, sin desencadenante físico. Toma cetirizina 10 mg al día con buena adherencia y sigue con síntomas. ¿Cuál es el paso siguiente?",
  "options": [
   "Añadir montelukast al antihistamínico actual",
-  "Iniciar prednisona en ciclo prolongado",
-  "Solicitar un panel amplio de alérgenos",
+  "Iniciar prednisona oral",
+  "Solicitar pruebas de alergia",
   "Subir el antihistamínico hasta cuatro veces la dosis"
  ],
  "correct": 3,
@@ -10195,13 +10211,33 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Urticaria in primary care (Ryan D et al.), Challenges in management",
    "texto": "Second generation, non‐sedating antihistamines should be used at up to four times standard dose in those patients with insufficient response to standard dose"
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "Approximately 40% of patients with CSU will achieve disease control with high dose (4x standard dose) second‐generation oral antihistamines: this further increases up to 70% when using omalizumab with very much smaller incremental benefits gained from addition of other treatments (leukotriene receptor antagonists (LTRAs), ciclosporin etc, which should be administered only by specialists)."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "oral steroids are rarely indicated, due to their side effects: even short courses of oral steroids in otherwise healthy individuals are associated with a bewildering array of adverse events. [50] Longer term use, studied in other chronic diseases similarly reveal the high frequency and severity of side effects."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "Although urticaria is often thought to be due to type 1 hypersensitivity, (immunoglobulinE (IgE) mediated allergy), this is infrequently the case and very rarely without involvement of other body systems (cardio‐respiratory, gastrointestinal) and very rarely the case for chronic urticaria."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "If symptoms are of 6 weeks or more duration, by definition, the patient has CU."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "Referral should be undertaken if the patient has had symptoms for six or more weeks in spite of an adequate trial of high dose second generation antihistamine therapy (four times standard dose)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "tipo": "conducta",
  "porOpcion": [
-  "No: no se recomienda sumarlo en atención primaria antes de subir la dosis.",
-  "No: el uso prolongado de corticoide tiene daños frecuentes y graves.",
+  "No: los antileucotrienos los indica el especialista.",
+  "No: los corticoides orales rara vez están indicados.",
   "No: la urticaria crónica rara vez es alérgica.",
   "Correcta: aumentar la dosis hasta cuatro veces."
  ]
@@ -10211,7 +10247,7 @@ MP_CONTENIDO.agregar({
  "topic": "Dermatología · Urticaria y angioedema: angioedema por bradicinina",
  "difficulty": "residencia",
  "src": "urtic_ryan22",
- "vignette": "Hombre de 62 años con edema de labios y lengua, <span class='hy'>sin habones ni prurito</span>, de instauración progresiva en 6 horas. Toma enalapril desde hace 8 meses. Antihistamínicos sin mejoría. ¿Cuál es el mecanismo más probable?",
+ "vignette": "Hombre de 62 años con edema de labios y lengua, <span class='hy'>sin habones ni prurito</span> ni otras lesiones de piel, de instauración progresiva en 6 horas. Toma enalapril desde hace 8 meses. Sin alimento nuevo, disnea ni hipotensión. Antihistamínicos sin mejoría. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Angioedema mediado por bradicinina",
   "Angioedema mediado por histamina",
@@ -10219,22 +10255,30 @@ MP_CONTENIDO.agregar({
   "Vasculitis urticarial con angioedema"
  ],
  "correct": 0,
- "whyCorrect": "El angioedema aislado, sin habones, en quien toma un inhibidor de la enzima convertidora es mediado por bradicinina; no responde a antihistamínicos y puede ser mortal.",
+ "whyCorrect": "El angioedema aislado, sin habones, en quien toma un inhibidor de la enzima convertidora es mediado por bradicinina; evoluciona más lento y puede ser mortal.",
  "pearl": "Angioedema sin habones: pensar en bradicinina y revisar inhibidores de la enzima convertidora.",
- "trap": "Descartar el fármaco porque lleva meses sin problemas y tratarlo como alergia.",
+ "trap": "Tratarlo como alergia y no revisar los medicamentos.",
  "cita": [
   {
    "donde": "Urticaria in primary care (Ryan D et al.), Urticaria definition",
    "texto": "Bradykinin induced angioedema (hereditary angioedema, angiotensin converting enzyme inhibitor (ACE‐I) induced angioedema) differs in that there is often a slower evolution with the potential for fatality."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), Clinical history",
+   "texto": "ACE‐inhibitor related disease presents as angio‐oedema rather than acute urticaria."
+  },
+  {
+   "donde": "Urticaria in primary care (Ryan D et al.), texto completo",
+   "texto": "It is to be noted that the angioedema occurring with urticaria is mast call mediated and does not result in fatalities: It tends to be rapid in onset."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "tipo": "diagnostico",
  "porOpcion": [
   "Correcta: angioedema por inhibidor de la enzima convertidora.",
-  "No: suele acompañarse de habones y prurito y responder a antihistamínicos.",
+  "No: suele ser de instauración rápida y con habones.",
   "No: no hay exposición ni compromiso de otros sistemas.",
-  "No: no hay lesiones cutáneas dolorosas ni habones."
+  "No: no hay habones ni otras lesiones de piel."
  ]
 },
 {
@@ -27280,25 +27324,33 @@ MP_CONTENIDO.agregar({
  "options": [
   "Pedir factor V Leiden",
   "Pedir proteína C y proteína S",
-  "Pedir el panel completo de trombofilia",
-  "No pedir estudio de trombofilia"
+  "Indicar un método sin estrógenos, sin estudiar",
+  "Formular el combinado sin pedir estudio"
  ],
  "correct": 3,
  "whyCorrect": "Hay recomendación fuerte contra el estudio de trombofilia en la población general antes de iniciar anticonceptivos combinados.",
- "pearl": "Lo que más orienta es la historia personal y familiar de trombosis.",
- "trap": "Pedir el panel por tranquilidad y negar un método seguro por un hallazgo sin relevancia.",
+ "pearl": "Sin antecedentes, no se pide estudio antes de formular el combinado.",
+ "trap": "Pedir el panel por tranquilidad: en población general el beneficio es mínimo frente al costo.",
  "cita": [
   {
    "donde": "ASH 2023, estudio de trombofilia, Resumen",
    "texto": "a strong recommendation against testing the general population before starting combined oral contraceptives"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, justificación",
+   "texto": "large anticipated costs against a trivial benefit"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, justificación",
+   "texto": "a strategy of not testing for thrombophilia and using COCs in women from the general population should be favored"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no se recomienda sin antecedentes.",
-  "No: no se recomienda sin antecedentes.",
-  "No: no cambia la decisión y puede causar daño.",
-  "Correcta: basta una buena historia clínica."
+  "No: no se recomienda en población general.",
+  "No: no se recomienda en población general.",
+  "No: la guía favorece no estudiar y usar el combinado.",
+  "Correcta: hay recomendación fuerte contra estudiarla."
  ]
 },
 {
@@ -27307,29 +27359,37 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Trombofilia: familia con déficit de antitrombina",
  "difficulty": "avanzada",
  "src": "ash_trombof23",
- "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre y su hermana tienen <span class='hy'>déficit de antitrombina</span> confirmado. Ella no ha tenido trombosis. ¿Qué le propones?",
+ "vignette": "Mujer de 26 años que solicita anticonceptivo oral combinado. Su madre tuvo una trombosis venosa y tiene <span class='hy'>déficit de antitrombina</span>, igual que su hermana. La paciente no ha tenido trombosis. ¿Qué le propones?",
  "options": [
-  "Estudiar el déficit familiar antes de decidir",
-  "Iniciar el anticonceptivo combinado con aspirina",
-  "Iniciar el combinado con dosis baja de estrógeno",
-  "Dar anticoagulación indefinida desde ahora"
+  "Estudiar antitrombina y decidir según el resultado",
+  "Pedir el panel completo de trombofilia hereditaria",
+  "Estudiar solo factor V Leiden y protrombina",
+  "Formular el combinado con dosis baja de estrógeno"
  ],
  "correct": 0,
- "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, el estudio ayuda a decidir si debe evitar los estrógenos.",
- "pearl": "Mientras tanto se puede ofrecer un método sin estrógeno.",
+ "whyCorrect": "Con historia familiar de déficit de antitrombina, proteína C o proteína S, se sugiere estudiar el déficit conocido y evitar los anticonceptivos combinados si ella lo tiene.",
+ "pearl": "Se estudia el déficit conocido en la familia, no todo el panel.",
  "trap": "Aplicar aquí la regla de no estudiar a la población general.",
  "cita": [
   {
    "donde": "ASH 2023, estudio de trombofilia, Resumen",
-   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency"
+   "texto": "individuals with a family history of antithrombin, protein C, or protein S deficiency when considering thromboprophylaxis for minor provoking risk factors and for guidance to avoid COCs/hormone replacement therapy"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, Tabla 1, recomendación 19",
+   "texto": "Test for thrombophilia and avoid COCs in women with thrombophilia"
+  },
+  {
+   "donde": "ASH 2023, estudio de trombofilia, recomendación 19",
+   "texto": "For women with a family history of VTE and known antithrombin, protein C, or protein S deficiency in the family (high-risk thrombophilia), the ASH guideline panel suggests testing for the known familial thrombophilia. The panel suggests avoidance of COCs for women with high-risk thrombophilia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: el resultado cambia el método que se le ofrece.",
-  "No: la aspirina no corrige este riesgo.",
-  "No: el estrógeno en dosis baja también aumenta el riesgo.",
-  "No: no ha tenido trombosis."
+  "No: se sugiere estudiar solo el déficit conocido.",
+  "No: se sugiere estudiar el déficit conocido en la familia, que es el de antitrombina.",
+  "No: primero hay que saber si tiene el déficit."
  ]
 },
 {
@@ -27340,27 +27400,27 @@ MP_CONTENIDO.agregar({
  "src": "ash_trombof23",
  "vignette": "Mujer de 34 años con trombosis venosa profunda mientras usaba <span class='hy'>anticonceptivo oral combinado</span>. Ya lo suspendió y completó 3 meses de anticoagulación. ¿Qué sugiere la guía para decidir si continúa?",
  "options": [
-  "Suspender sin más estudio",
-  "Continuar por un año fijo",
-  "Estudiar trombofilia",
-  "Repetir el dímero D cada mes"
+  "Suspender la anticoagulación",
+  "Anticoagular de forma indefinida",
+  "Pedir estudio de trombofilia",
+  "Prolongar tres meses más y luego suspender"
  ],
  "correct": 2,
  "whyCorrect": "En la trombosis asociada a un factor hormonal se sugiere el estudio de trombofilia, porque puede definir la duración de la anticoagulación.",
- "pearl": "Es una recomendación condicional, con certeza muy baja. Se comparte la decisión con la paciente.",
+ "pearl": "Es una recomendación condicional, con certeza muy baja.",
  "trap": "Creer que nunca se estudia la trombofilia después de una trombosis.",
  "cita": [
   {
-   "donde": "ASH 2023, estudio de trombofilia, Resumen",
-   "texto": "patients with VTE associated with nonsurgical major transient or hormonal risk factors"
+   "donde": "ASH 2023, estudio de trombofilia, Conclusions and research needs for this recommendation",
+   "texto": "For women with VTE associated with COCs who have completed primary short-term treatment, the ASH guideline panel suggests testing for thrombophilia to guide anticoagulant treatment duration. The panel suggests indefinite anticoagulant treatment for women with thrombophilia and stopping anticoagulant treatment for women without thrombophilia (conditional recommendation based on very low certainty"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: se perdería a quienes se benefician de continuar.",
-  "No: un plazo fijo no responde a su riesgo.",
+  "No: con trombofilia se sugiere seguir, así que primero se estudia.",
+  "No: la guía sugiere decidir según el estudio.",
   "Correcta: el resultado orienta la duración.",
-  "No: no es la estrategia sugerida en este escenario."
+  "No: la duración se define con el resultado del estudio."
  ]
 },
 {
@@ -35130,7 +35190,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Tamizaje",
-   "texto": "such as an LDL-cholesterol concentration \\>4.9 mmol/l"
+   "texto": "such as an LDL-cholesterol concentration >4.9 mmol/l"
   }
  ],
  "verificado": "2026-12-26",
@@ -35258,7 +35318,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Meta",
-   "texto": "1.4 mmol/l (\\<55 mg/dl) with clinical ASCVD"
+   "texto": "1.4 mmol/l (<55 mg/dl) with clinical ASCVD"
   }
  ],
  "verificado": "2026-12-26",
@@ -35289,7 +35349,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía IAS de hipercolesterolemia familiar, Homocigota",
-   "texto": "a clinical diagnosis of HoFH (that is, phenotypic HoFH) should be made in children and adults with an untreated LDL-cholesterol concentration \\> 10 mmol/l"
+   "texto": "a clinical diagnosis of HoFH (that is, phenotypic HoFH) should be made in children and adults with an untreated LDL-cholesterol concentration > 10 mmol/l"
   }
  ],
  "verificado": "2026-12-26",
@@ -45758,12 +45818,12 @@ MP_CONTENIDO.agregar({
  "topic": "Reumatología · Lupus sistémico: retiro del tratamiento en remisión",
  "difficulty": "avanzada",
  "src": "eular_lesrs24",
- "vignette": "Mujer en <span class='hy'>remisión sostenida</span> pide suspender de golpe todos los medicamentos del lupus. ¿Cuál es la respuesta adecuada?",
+ "vignette": "Mujer con lupus en <span class='hy'>remisión sostenida</span>, con prednisona en dosis baja, un inmunosupresor e hidroxicloroquina, pide dejar sus medicamentos. ¿Qué le propones?",
  "options": [
-  "Reducir de forma gradual, advirtiendo riesgo de recaída",
-  "Suspender todo ya, porque la remisión es curación",
-  "Negar cualquier reducción durante toda la vida",
-  "Suspender primero la hidroxicloroquina y seguir el resto"
+  "Reducir gradualmente corticoide e inmunosupresor",
+  "Suspender corticoide e inmunosupresor",
+  "Mantener las dosis actuales",
+  "Retirar primero la hidroxicloroquina"
  ],
  "correct": 0,
  "whyCorrect": "Lograda la remisión o la baja actividad, el glucocorticoide y los inmunosupresores se pueden reducir de forma gradual; la suspensión se ha asociado a más recaídas y solo es factible en algunos pacientes.",
@@ -45775,16 +45835,20 @@ MP_CONTENIDO.agregar({
    "texto": "In patients achieving these targets, GC and immunosuppressive therapy may gradually be tapered."
   },
   {
-   "donde": "Revisión sistemática EULAR de lupus, resumen, recaída",
-   "texto": "found higher rates of relapse in patients who discontinued glucocorticoids (GC) or immunosuppressants"
+   "donde": "Revisión sistemática EULAR de lupus, sección Safety of treatment tapering in SLE",
+   "texto": "discontinuation of antimalarials is more frequently associated with increased risk of flares"
+  },
+  {
+   "donde": "EULAR 2024, lupus: revisión sistemática de retiro, Results",
+   "texto": "Two randomised trials with some concerns regarding risk of bias found higher rates of relapse in patients who discontinued glucocorticoids (GC) or immunosuppressants in SLE and LN, respectively, yet observational cohort studies suggest that treatment withdrawal might be feasible in a subset of patients"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: reduce exposición sin perder vigilancia.",
-  "No: el riesgo de recaída persiste.",
-  "No: en algunos pacientes sí es posible.",
-  "No: es el fármaco que se mantiene en todos."
+  "No: suspender se ha asociado a más recaídas.",
+  "No: alcanzada la meta se puede reducir.",
+  "No: el antimalárico se asocia a menos recaídas."
  ]
 },
 {
@@ -46859,29 +46923,41 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Amiloidosis por transtirretina: sospecha",
  "difficulty": "dificil",
  "src": "jama_attr24",
- "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, <span class='hy'>bloqueo de la conducción y fibrilación auricular</span>. No tiene hipertensión de larga data que lo explique. ¿Qué causa debes considerar?",
+ "vignette": "Hombre de 78 años con insuficiencia cardíaca, ventrículo engrosado, bloqueo de conducción y fibrilación auricular. Antes tuvo <span class='hy'>túnel del carpo en ambas manos</span>. Tiene hipertensión leve bien controlada y no tiene valvulopatía. ¿Qué causa debes considerar primero?",
  "options": [
   "Miocardiopatía hipertrófica sarcomérica",
   "Amiloidosis por transtirretina",
-  "Cardiopatía por depósito de hierro",
-  "Miocarditis linfocitaria crónica"
+  "Amiloidosis por cadenas ligeras",
+  "Cardiopatía hipertensiva"
  ],
  "correct": 1,
- "whyCorrect": "La proteína mal plegada deposita fibrillas en el corazón y puede causar insuficiencia cardíaca, bloqueo de la conducción o arritmias como la fibrilación auricular; la forma de gen normal aparece con la edad y se presenta sobre todo como miocardiopatía.",
+ "whyCorrect": "La transtirretina mal plegada deposita fibrillas en el corazón y causa insuficiencia cardíaca, bloqueo o fibrilación auricular; también se deposita en ligamentos, y el túnel del carpo bilateral en un adulto mayor con falla cardíaca debe hacerla sospechar.",
  "pearl": "Anciano con corazón grueso, bloqueo y fibrilación: pensar en amiloide.",
  "trap": "Atribuir todo a hipertrofia por presión.",
  "cita": [
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, depósito",
    "texto": "it can form amyloid fibrils that deposit in the heart causing heart failure, heart conduction block, or arrhythmia such as atrial fibrillation."
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, presentación clínica, depósito",
+   "texto": "The presence of bilateral carpal tunnel syndrome, spontaneous ligamentous rupture, and/or spinal stenosis in an older patient (>60 years) with heart failure should prompt consideration of ATTR cardiomyopathy."
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, Clinical Presentation",
+   "texto": "ATTR amyloidosis develops in patients who have other common diseases, such as hypertension, that can cause increased LV wall thickness, which may prevent identification of ATTR cardiomyopathy."
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, Clinical Presentation",
+   "texto": "Deposition of amyloid fibrils in ligamentous structures often precedes deposition in the myocardium by approximately 5 to 15 years"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: suele manifestarse antes y sin este conjunto.",
-  "Correcta: reúne edad, engrosamiento y conducción.",
-  "No: no es el perfil habitual a esta edad.",
-  "No: no explica el engrosamiento."
+  "No: no explica el antecedente en los ligamentos.",
+  "Correcta: reúne edad, corazón grueso, conducción y ligamentos.",
+  "No: el depósito previo en ligamentos orienta a transtirretina.",
+  "No: la hipertensión puede ocultar la amiloidosis y no explica el túnel del carpo."
  ]
 },
 {
@@ -46890,12 +46966,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Amiloidosis por transtirretina: cómo se diagnostica",
  "difficulty": "avanzada",
  "src": "jama_attr24",
- "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué combinación permite <span class='hy'>diagnosticarla sin biopsia</span>?",
+ "vignette": "Paciente con sospecha de amiloidosis cardíaca por transtirretina. ¿Qué ruta permite <span class='hy'>diagnosticarla sin biopsia</span>?",
  "options": [
   "Excluir cadenas ligeras y hacer gammagrafía cardíaca",
-  "Medir troponina y péptido natriurético seriados",
-  "Ecocardiograma de estrés y coronariografía",
-  "Electrocardiograma y monitoreo Holter de 24 horas"
+  "Electroforesis de proteínas en suero y gammagrafía",
+  "Gammagrafía cardíaca con captación intensa",
+  "Resonancia con realce tardío y volumen extracelular"
  ],
  "correct": 0,
  "whyCorrect": "Se excluye la amiloidosis de cadenas ligeras con cadenas ligeras libres en suero e inmunofijación, y se combina con gammagrafía cardíaca que muestre captación compatible.",
@@ -46905,14 +46981,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diagnóstico",
    "texto": "serum free light chain assay and immunofixation electrophoresis to exclude light chain amyloidosis combined with cardiac nuclear scintigraphy"
+  },
+  {
+   "donde": "JAMA, amiloidosis cardíaca por transtirretina, evaluación y diagnóstico, diagnóstico",
+   "texto": "the imaging alone cannot distinguish AL and ATTR"
+  },
+  {
+   "donde": "JAMA 2024, miocardiopatía amiloide por transtirretina, Assessment and Diagnosis",
+   "texto": "Serum protein electrophoresis has poor sensitivity (<75%) for identifying the low abundance of monoclonal"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es la ruta descrita.",
-  "No: no distinguen la causa.",
-  "No: estudian isquemia.",
-  "No: detectan arritmias, no el depósito."
+  "No: la electroforesis sola detecta mal la proteína monoclonal.",
+  "No: la imagen sola no separa la forma AL de la transtirretina.",
+  "No: sin biopsia la ruta es excluir cadenas ligeras y hacer gammagrafía."
  ]
 },
 {
@@ -46923,10 +47007,10 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Mujer de 80 años con insuficiencia cardíaca por amiloidosis de transtirretina y <span class='hy'>sobrecarga de volumen</span>. ¿Cuál es el pilar para aliviar los síntomas?",
  "options": [
-  "Digoxina en dosis plenas",
-  "Verapamilo de liberación prolongada",
-  "Diuréticos de asa",
-  "Sacubitrilo-valsartán en dosis máxima"
+  "Espironolactona",
+  "Carvedilol",
+  "Furosemida",
+  "Sacubitrilo-valsartán"
  ],
  "correct": 2,
  "whyCorrect": "Los diuréticos de asa, como furosemida, torsemida o bumetanida, son el tratamiento principal de la sobrecarga y de los síntomas.",
@@ -46936,14 +47020,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, diuréticos",
    "texto": "Loop diuretics, such as furosemide, torsemide, and bumetanide, are the primary treatment for fluid overload"
+  },
+  {
+   "donde": "JAMA 2024, miocardiopatía amiloide por transtirretina, Treatment",
+   "texto": "Mineralocorticoid receptor antagonists (MRAs, including spironolactone and eplerenone) enhance diuresis by loop diuretics and block sodium reabsorption in the distal tubule of nephron to mitigate hypokalemia associated with loop diuretics."
+  },
+  {
+   "donde": "JAMA 2024, miocardiopatía amiloide por transtirretina, Treatment",
+   "texto": "Relatively high-dose β-blockers, such as carvedilol, 12.5 to 25 mg, twice daily, when discontinued, were associated with survival improvement."
+  },
+  {
+   "donde": "JAMA 2024, miocardiopatía amiloide por transtirretina, Clinical Presentation",
+   "texto": "Patients with ATTR cardiomyopathy may develop unanticipated hypotension when treated with antihypertensive or standard heart failure medications such as β-blockers or angiotensin receptor/neprilysin inhibitors"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no alivia la congestión y puede ser tóxica.",
-  "No: puede empeorar el cuadro.",
-  "Correcta: es la base del alivio.",
-  "No: suele tolerarse mal por hipotensión."
+  "No: potencia al diurético de asa, no lo reemplaza.",
+  "No: el tratamiento principal de la sobrecarga es el diurético de asa.",
+  "Correcta: el diurético de asa es la base del alivio.",
+  "No: puede causar hipotensión inesperada."
  ]
 },
 {
@@ -46954,26 +47050,26 @@ MP_CONTENIDO.agregar({
  "src": "jama_attr24",
  "vignette": "Paciente recién diagnosticado pregunta por el <span class='hy'>tafamidis</span>. ¿Qué mostró frente a placebo en la miocardiopatía por transtirretina?",
  "options": [
-  "Alivió la disnea sin cambiar la supervivencia",
-  "Revirtió el depósito de amiloide ya formado",
-  "Redujo las arritmias pero no las hospitalizaciones",
-  "Redujo la mortalidad y las hospitalizaciones"
+  "Iguales muertes e iguales hospitalizaciones",
+  "Iguales muertes y menos hospitalizaciones",
+  "Menos muertes e iguales hospitalizaciones",
+  "Menos muertes y menos hospitalizaciones"
  ],
  "correct": 3,
  "whyCorrect": "El tafamidis, estabilizador de la proteína, redujo la mortalidad de 42,9 % a 29,5 % y las hospitalizaciones, con mayor efecto cuando se inicia temprano.",
  "pearl": "Tafamidis: menos muerte y hospitalización; mejor temprano.",
- "trap": "Esperar que revierta el daño.",
+ "trap": "Creer que frena la progresión sin cambiar desenlaces duros.",
  "cita": [
   {
-   "donde": "JAMA, amiloidosis cardíaca por transtirretina, resumen, resultado",
-   "texto": "reduced mortality from 42.9% to 29.5%, reduced hospitalizations from 0.7/year to 0.48/year, and was most effective when administered early"
+   "donde": "JAMA 2024, miocardiopatía amiloide por transtirretina, OBSERVATIONS",
+   "texto": "An ATTR-directed therapy that inhibited misfolding of the TTR protein (tafamidis, a protein stabilizer), compared with placebo, reduced mortality from 42.9% to 29.5%, reduced hospitalizations from 0.7/year to 0.48/year, and was most effective when administered early in disease course."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: sí mejoró la supervivencia.",
-  "No: estabiliza la proteína, no disuelve depósitos.",
-  "No: las hospitalizaciones bajaron.",
+  "No: redujo ambas.",
+  "No: también redujo la mortalidad.",
+  "No: también redujo las hospitalizaciones.",
   "Correcta: es lo que mostró."
  ]
 },
@@ -47169,29 +47265,45 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Neuralgia del trigémino: diagnóstico",
  "difficulty": "basica",
  "src": "pn_tn21",
- "vignette": "Mujer de 63 años con dolor facial unilateral <span class='hy'>como descargas eléctricas, muy breve y repetido</span>, que aparece al cepillarse los dientes. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Mujer de 63 años con dolor facial unilateral como descargas, muy breve, que provoca al cepillarse los dientes. <span class='hy'>No hay lagrimeo y tras cada crisis no logra provocar otra</span> por un momento. ¿Qué diagnóstico es más probable?",
  "options": [
   "Dolor facial idiopático persistente",
   "Neuralgia del trigémino",
-  "Cefalea en racimos",
+  "Cefalea neuralgiforme tipo SUNCT",
   "Disfunción temporomandibular"
  ],
  "correct": 1,
  "whyCorrect": "Se caracteriza por episodios recurrentes de dolor facial muy intenso, breve y parecido a un choque eléctrico.",
  "pearl": "Descarga eléctrica breve en la cara: trigémino.",
- "trap": "Enviar primero a extracción dental.",
+ "trap": "Confundirla con SUNCT, que comparte las descargas breves.",
  "cita": [
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, definición",
    "texto": "very severe, brief and electric shock like recurrent episodes of facial pain."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, periodo refractario, definición",
+   "texto": "This contrasts with the trigeminal autonomic cephalalgia, SUNHA, in which there is mostly no refractory period after exposure to a trigger."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Laterality and site of pain",
+   "texto": "trigeminal autonomic cephalalgias such as short-lasting unilateral neuralgiform headache attacks (SUNHA) should be considered if pain is associated with cranial autonomic symptoms"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, triggers",
+   "texto": "One of the hallmark clinical features of TN is the triggerability of the attacks by innocuous mechanical stimulation of the face and intraoral mucosa ipsilateral to the side of the pain."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Table 3 (última columna: dolor facial idiopático persistente)",
+   "texto": "Cutaneous/intraoral triggers | Present | Yes, but rare | Present | None"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es un dolor continuo, no en descargas.",
+  "No: no tiene desencadenantes en piel ni en boca.",
   "Correcta: es el patrón típico.",
-  "No: dura más y trae signos autonómicos.",
-  "No: es sordo y ligado a la masticación."
+  "No: se acompaña de síntomas autonómicos y suele no tener periodo refractario.",
+  "No: la neuralgia se distingue porque el estímulo inocuo la dispara."
  ]
 },
 {
@@ -47234,9 +47346,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente de 40 años con dolor facial compatible con neuralgia del trigémino y examen neurológico normal. ¿Qué incluyes en el <span class='hy'>estudio diagnóstico</span>?",
  "options": [
   "Resonancia con secuencias de alta resolución del trigémino",
-  "Tomografía simple de senos paranasales y maxilares",
-  "Radiografía panorámica y valoración periodontal",
-  "Electroencefalograma con privación de sueño"
+  "Tomografía de cráneo con angiotomografía cerebral",
+  "Registro de reflejos trigeminales y potenciales evocados",
+  "Seguimiento clínico sin pedir ninguna imagen"
  ],
  "correct": 0,
  "whyCorrect": "La resonancia, con secuencias de alta resolución del nervio trigémino, debe hacer parte del estudio: permite buscar conflicto neurovascular o una enfermedad subyacente.",
@@ -47246,14 +47358,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, imagen",
    "texto": "MR imaging, including high-resolution trigeminal sequences, should be performed as part of the diagnostic work-up."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Investigations",
+   "texto": "MR of the brain is the gold-standard investigation to exclude secondary causes of TN. If MR is contraindicated, a CT scan of the head, CT cerebral angiogram and trigeminal-evoked potentials and/or neurophysiological recordings of trigeminal reflexes should be used."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Examination",
+   "texto": "The physical and neurological examinations are generally normal, though approximately 30% of cases can have sensory changes including mild hypoaesthesia"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, resumen, Investigations",
+   "texto": "Detailed trigeminal MR brain scan sequences are pivotal to detecting the presence of a trigeminal neurovascular conflict"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es el estudio indicado.",
-  "No: no muestra el nervio ni el vaso.",
-  "No: busca causa dental.",
-  "No: no es una epilepsia."
+  "No: se reserva para cuando la resonancia está contraindicada.",
+  "No: se usan cuando no se puede hacer resonancia.",
+  "No: el examen normal no excluye causa secundaria ni conflicto."
  ]
 },
 {
@@ -47264,9 +47388,9 @@ MP_CONTENIDO.agregar({
  "src": "pn_tn21",
  "vignette": "Hombre de 55 años sano, con neuralgia mal controlada pese a fármacos. La resonancia muestra <span class='hy'>conflicto neurovascular del trigémino</span>. ¿Cuál es la cirugía de primera línea?",
  "options": [
-  "Radiocirugía del ganglio",
-  "Rizotomía percutánea",
-  "Neurectomía periférica",
+  "Radiocirugía estereotáctica de la raíz",
+  "Compresión del ganglio con balón",
+  "Neurólisis interna del nervio",
   "Descompresión microvascular"
  ],
  "correct": 3,
@@ -47277,13 +47401,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, descompresión",
    "texto": "Trigeminal microvascular decompression is the first-line surgery in patients with trigeminal neurovascular conflict"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Surgical treatments",
+   "texto": "There are three types of surgical intervention available: (1) invasive, non-ablative (microvascular decompression), (2) invasive, ablative (controlled lesioning of the trigeminal ganglion or root by mechanical (balloon compression), thermal (radiofrequency thermocoagulation) or chemical means (glycerol rhizolysis), separation of trigeminal nerve fascicles in the posterior fossa (internal neurolysis)) and (3) non-invasive ablative (stereotactic radiosurgery"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Surgical treatments",
+   "texto": "Emerging evidence suggests that trigeminal internal neurolysis is highly effective in the long term but has a high complication rate (facial hypoaesthesia 96%, anaesthesia dolorosa 3.9%)."
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, texto completo",
+   "texto": "neuroablative surgical treatments can be offered if MR imaging does not show any neurovascular contact or where patients are considered too frail for microvascular decompression"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es ablativa y queda para otros casos.",
-  "No: es ablativa y queda para otros casos.",
-  "No: no trata la compresión.",
+  "No: es ablativa; se ofrece sin contacto vascular o en frágiles.",
+  "No: es ablativa; se ofrece sin contacto vascular o en frágiles.",
+  "No: tiene una tasa alta de complicaciones.",
   "Correcta: corrige la causa."
  ]
 },
@@ -47296,26 +47432,38 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 86 años muy frágil, con neuralgia del trigémino refractaria y que <span class='hy'>no tolera los medicamentos</span>. ¿Qué opción quirúrgica ofreces?",
  "options": [
   "Descompresión microvascular",
-  "Procedimiento neuroablativo",
-  "Estimulación cerebral profunda",
-  "Craniectomía descompresiva"
+  "Radiocirugía estereotáctica",
+  "Neurólisis interna del nervio",
+  "Rizólisis percutánea con glicerol"
  ],
  "correct": 1,
- "whyCorrect": "Las técnicas neuroablativas se ofrecen cuando no hay contacto neurovascular, el paciente es demasiado frágil para la descompresión o no desea asumir su riesgo.",
+ "whyCorrect": "En quien es demasiado frágil para la descompresión se puede ofrecer neuroablación; la radiocirugía es la menos invasiva, aunque el alivio puede tardar hasta 6 meses.",
  "pearl": "Frágil y refractaria: neuroablación.",
  "trap": "Descartar toda cirugía por la edad.",
  "cita": [
   {
    "donde": "Pract Neurol, neuralgia del trigémino, resumen, ablativa",
    "texto": "neuroablative surgical treatments can be offered if MR imaging does not show any neurovascular contact or where patients are considered too frail for microvascular decompression"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, tratamientos quirúrgicos, ablativa",
+   "texto": "The least invasive procedure is stereotactic radiosurgery. However, pain relief can be delayed by up to 6 months"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Surgical treatments",
+   "texto": "There are three types of surgical intervention available: (1) invasive, non-ablative (microvascular decompression), (2) invasive, ablative (controlled lesioning of the trigeminal ganglion or root by mechanical (balloon compression), thermal (radiofrequency thermocoagulation) or chemical means (glycerol rhizolysis), separation of trigeminal nerve fascicles in the posterior fossa (internal neurolysis)) and (3) non-invasive ablative (stereotactic radiosurgery"
+  },
+  {
+   "donde": "Pract Neurol, neuralgia del trigémino, Surgical treatments",
+   "texto": "Emerging evidence suggests that trigeminal internal neurolysis is highly effective in the long term but has a high complication rate (facial hypoaesthesia 96%, anaesthesia dolorosa 3.9%)."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: exige abrir el cráneo en una paciente frágil.",
-  "Correcta: es la opción menos exigente.",
-  "No: no es tratamiento de esta neuralgia.",
-  "No: es para hipertensión intracraneal."
+  "No: es un procedimiento mayor para una paciente tan frágil.",
+  "Correcta: es la ablación menos invasiva.",
+  "No: tiene una tasa alta de complicaciones.",
+  "No: es ablativa, pero la radiocirugía es la menos invasiva."
  ]
 },
 {
@@ -47450,10 +47598,10 @@ MP_CONTENIDO.agregar({
  "src": "mds_te26",
  "vignette": "Un residente revisa la <span class='hy'>evidencia de los medicamentos</span> para temblor esencial con ensayos de al menos un mes. ¿Qué concluye la revisión de la sociedad de trastornos del movimiento?",
  "options": [
-  "Es alta para propranolol y primidona",
-  "Es insuficiente para todas las intervenciones",
-  "Es moderada solo para la toxina botulínica",
-  "Es alta para topiramato a largo plazo"
+  "Propranolol y primidona son clínicamente útiles",
+  "La evidencia es insuficiente para todos",
+  "La toxina botulínica es clínicamente útil",
+  "Se demostró que ningún fármaco es eficaz"
  ],
  "correct": 1,
  "whyCorrect": "Aunque varios ensayos muestran mejoría con propranolol, primidona, topiramato y toxina botulínica, las fallas metodológicas dejan la evidencia como insuficiente para todas las intervenciones.",
@@ -47463,14 +47611,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Mov Disord, temblor esencial, resumen, evidencia",
    "texto": "we found significant methodological shortcomings in the studies, resulting in insufficient evidence for all interventions."
+  },
+  {
+   "donde": "Mov Disord, temblor esencial, Discussion",
+   "texto": "in the 2019 MDS EBM ET review, propranolol, primidone, and topiramate were considered to be “clinically useful” for treating people with ET"
+  },
+  {
+   "donde": "Mov Disord, temblor esencial, Discussion",
+   "texto": "GRADE does not “reject” therapeutic interventions"
+  },
+  {
+   "donde": "MDS, temblor esencial, revisión basada en evidencia, Results",
+   "texto": "More than one RCT documented improvement in tremor severity for propranolol, primidone, topiramate, and BtA."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el uso es amplio, la certeza no.",
+  "No: esa era la conclusión de la revisión anterior.",
   "Correcta: es la conclusión.",
-  "No: tampoco alcanza ese nivel.",
-  "No: los estudios son cortos."
+  "No: tampoco alcanza ese nivel de evidencia.",
+  "No: evidencia insuficiente no es rechazo."
  ]
 },
 {
@@ -47904,12 +48064,12 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Hombre sano de 30 años y <span class='hy'>80 kg</span>. Con el valor estandarizado de 1 MET, ¿cuántos mililitros de oxígeno consume por minuto en reposo?",
  "options": [
-  "80 mL/min",
+  "200 mL/min",
+  "240 mL/min",
   "280 mL/min",
-  "350 mL/min",
-  "800 mL/min"
+  "320 mL/min"
  ],
- "correct": 1,
+ "correct": 2,
  "whyCorrect": "Un MET equivale a 3,5 mL de oxígeno por kilogramo por minuto; con 80 kg son 280 mL por minuto.",
  "pearl": "1 MET = 3,5 mL/kg/min.",
  "trap": "Olvidar multiplicar por el peso.",
@@ -47921,10 +48081,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: usa 1 mL/kg/min.",
-  "Correcta: 3,5 por 80 es 280.",
-  "No: corresponde a 100 kg.",
-  "No: usa 10 mL/kg/min."
+  "No: usa un factor menor que 3,5 mL/kg/min.",
+  "No: también usa un factor menor que 3,5.",
+  "Correcta: 3,5 por 80 son 280.",
+  "No: usa un factor mayor que 3,5 mL/kg/min."
  ]
 },
 {
@@ -47935,15 +48095,15 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Mujer de 40 años sana. Al trotar, su consumo de oxígeno medido es de <span class='hy'>21 mL/kg/min</span>. ¿A cuántos MET corresponde y en qué intensidad absoluta queda?",
  "options": [
-  "3 MET, moderada",
   "5 MET, moderada",
+  "6 MET, moderada",
   "6 MET, vigorosa",
   "7 MET, vigorosa"
  ],
  "correct": 2,
  "whyCorrect": "Se divide 21 entre 3,5 y resultan 6 MET; desde 6 MET la actividad se clasifica como vigorosa.",
  "pearl": "MET = consumo de oxígeno dividido por 3,5.",
- "trap": "Dividir por 7 o situar el corte vigoroso más arriba.",
+ "trap": "Equivocar el divisor o situar el corte vigoroso más arriba.",
  "cita": [
   {
    "donde": "Compendio de actividad física del adulto 2024, razón",
@@ -47956,41 +48116,45 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: divide por 7.",
   "No: el cociente es 6.",
-  "Correcta: 21 entre 3,5.",
+  "No: desde 6 MET la actividad es vigorosa.",
+  "Correcta: 21 entre 3,5 son 6, ya vigorosa.",
   "No: el cociente no llega a 7."
  ]
 },
 {
  "id": "mi-c1488",
  "tipo": "datos",
- "topic": "Prescripción de ejercicio · MET: actividad de 2,5 MET",
+ "topic": "Prescripción de ejercicio · MET: actividad en el límite",
  "difficulty": "basica",
  "src": "compend24",
- "vignette": "Adulto sano de 35 años que dedica la tarde a una tarea doméstica de <span class='hy'>2,5 MET</span>. ¿Cómo se clasifica esa intensidad?",
+ "vignette": "Adulto sano de 35 años que dedica la tarde a una tarea doméstica de <span class='hy'>3,0 MET</span>. ¿Cómo se clasifica esa intensidad?",
  "options": [
   "Sedentaria",
   "Ligera",
   "Moderada",
   "Vigorosa"
  ],
- "correct": 1,
- "whyCorrect": "La intensidad ligera va de 1,6 a 2,9 MET; lo sedentario llega hasta 1,5 y lo moderado empieza en 3.",
+ "correct": 2,
+ "whyCorrect": "La intensidad moderada va de 3,0 a 5,9 MET; la ligera llega hasta 2,9 y la vigorosa empieza en 6.",
  "pearl": "Cortes: 1,5 · 3 · 6.",
- "trap": "Llamar sedentaria a cualquier actividad suave.",
+ "trap": "Dejar en intensidad ligera el valor que ya abre la moderada.",
  "cita": [
   {
    "donde": "Compendio de actividad física del adulto 2024, clases",
    "texto": "sedentary behaviors as 1.0–1.5 METs, light-intensity PAs as 1.6–2.9 METs, moderate-intensity PAs as 3.0–5.9 METs"
+  },
+  {
+   "donde": "2024 Adult Compendium of Physical Activities, definiciones de intensidad",
+   "texto": "vigorous-intensity PAs as ≥6.0 METs"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: eso es hasta 1,5 MET.",
-  "Correcta: entre 1,6 y 2,9 MET.",
-  "No: empieza en 3 MET.",
-  "No: empieza en 6 MET."
+  "No: lo sedentario llega hasta 1,5 MET.",
+  "No: la intensidad ligera termina en 2,9 MET.",
+  "Correcta: la moderada empieza en 3,0 MET.",
+  "No: la vigorosa empieza en 6 MET."
  ]
 },
 {
@@ -48016,8 +48180,8 @@ MP_CONTENIDO.agregar({
    "texto": "These values are computed by multiplying the Specific Activity MET value by the duration of the reported PA"
   },
   {
-   "donde": "Compendio de actividad física del adulto 2024, rango",
-   "texto": "This volume of PA is equivalent to ∼500–1000 MET-min/week"
+   "donde": "2024 Adult Compendium of Physical Activities, Utility",
+   "texto": "The 2018 U.S. PA Guidelines recommend 150–300 min/week of moderate-intensity PA, 75 min/week of vigorous-intensity PA, or a combination of both. This volume of PA is equivalent to ∼500–1000 MET-min/week"
   }
  ],
  "verificado": "2026-12-27",
@@ -48036,9 +48200,9 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Mujer de 28 años sana: trota a <span class='hy'>8 MET</span> durante 30 minutos, 2 días, y monta bicicleta a 6 MET durante 60 minutos, 1 día. ¿Cuántas MET-horas acumula por semana?",
  "options": [
-  "7 MET-h",
+  "10 MET-h",
   "14 MET-h",
-  "50 MET-h",
+  "22 MET-h",
   "840 MET-h"
  ],
  "correct": 1,
@@ -48054,9 +48218,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: cuenta un solo día de trote.",
-  "Correcta: 8 más 6.",
-  "No: suma intensidades por minutos mal.",
-  "No: son 840 MET-minutos, no horas."
+  "Correcta: 8 MET-horas de trote más 6 de bicicleta.",
+  "No: toma cada sesión de trote como de una hora.",
+  "No: son 840 MET-minutos, no MET-horas."
  ]
 },
 {
@@ -48067,10 +48231,10 @@ MP_CONTENIDO.agregar({
  "src": "compend24",
  "vignette": "Hombre de <span class='hy'>72 años con insuficiencia cardiaca</span>. Un residente quiere estimar su gasto al caminar con las tablas de MET para adultos. ¿Qué es lo adecuado?",
  "options": [
-  "Usarlas sin ajuste, el MET es universal",
-  "Reconocer que esas tablas no se hicieron para él",
-  "Usar el valor y sumar un MET por la edad",
-  "Usar la tabla pediátrica por el bajo gasto"
+  "Usar la clase de intensidad de la tabla sin ajustes",
+  "Reconocer que esa tabla no está prevista para su caso",
+  "Usar el valor de tabla con una meta más baja",
+  "Multiplicar el MET de tabla por su peso y prescribir"
  ],
  "correct": 1,
  "whyCorrect": "El compendio de adultos se limita a personas de 19 a 59 años sin enfermedades que alteren el gasto, como la insuficiencia cardiaca; para mayores de 60 existe uno aparte.",
@@ -48078,20 +48242,28 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar el valor de tabla como una medición individual.",
  "cita": [
   {
-   "donde": "Compendio de actividad física del adulto 2024, población",
-   "texto": "the 2024 Adult Compendium is intended for use in non-disabled adults and adults without significant health conditions"
-  },
-  {
    "donde": "Compendio de actividad física del adulto 2024, edad",
    "texto": "the 2024 Compendium is limited to adults 19–59 years of age"
+  },
+  {
+   "donde": "2024 Adult Compendium of Physical Activities, Strengths and limitations",
+   "texto": "As with prior versions of the Compendium, the 2024 Adult Compendium is intended for use in non-disabled adults and adults without significant health conditions that affect EE or metabolism (e.g., heart failure patients"
+  },
+  {
+   "donde": "2024 Adult Compendium of Physical Activities, Discussion",
+   "texto": "For the 2024 revision, we added Adult to the Compendium and limited it to 19–59 years of age to differentiate it from the Youth Compendium (ages 6–18)19 and the Older Adult Compendium (≥60 years of age)"
+  },
+  {
+   "donde": "2024 Adult Compendium of Physical Activities, Relative EE and absolute EE",
+   "texto": "Several factors can influence RMR and the EE of PA;38, 39, 40 thus, the Compendium can serve as a starting point for prescribing individual activities but does not reflect precise individual EE values."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la edad y la enfermedad lo modifican.",
+  "No: el compendio de adultos se limita a los 19 a 59 años.",
   "Correcta: está fuera de la población prevista.",
-  "No: no existe esa corrección.",
-  "No: es para niños y adolescentes."
+  "No: excluye enfermedades que alteran el gasto, como la insuficiencia cardiaca.",
+  "No: la tabla no refleja el gasto individual preciso."
  ]
 },
 {
@@ -50598,21 +50770,21 @@ MP_CONTENIDO.agregar({
   "Golpe de calor por esfuerzo"
  ],
  "correct": 3,
- "whyCorrect": "El diagnóstico es clínico: hipertermia, disfunción del sistema nervioso central y antecedente de ejercicio intenso. La sudoración no lo descarta.",
+ "whyCorrect": "El diagnóstico es clínico y se apoya en hipertermia, disfunción del sistema nervioso central y exposición reciente a calor o a ejercicio intenso.",
  "pearl": "Hipertermia + alteración neurológica + esfuerzo: golpe de calor por esfuerzo.",
- "trap": "Descartarlo porque el paciente todavía suda.",
+ "trap": "Llamarlo golpe de calor clásico solo porque el ambiente era cálido.",
  "cita": [
   {
-   "donde": "Cong S, et al. Eur J Med Res 2025: diagnóstico",
-   "texto": "Diagnosis of HS is primarily clinical and hinges on three cardinal features: hyperthermia, central nervous system (CNS) dysfunction"
+   "donde": "Golpe de calor, revisión (Eur J Med Res 2025), Introduction",
+   "texto": "Diagnosis of HS is primarily clinical and hinges on three cardinal features: hyperthermia, central nervous system (CNS) dysfunction (e.g., ataxia, seizures, altered mental status, or coma), and a history of recent exposure to either high environmental temperatures (classic heat stroke, CHS) or intense physical exertion (exertional heat stroke, EHS)"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: ocurre por exposición pasiva.",
-  "No: no cursa con disfunción neurológica marcada.",
-  "No: se recupera rápido y sin hipertermia extrema.",
-  "Correcta: reúne los tres rasgos."
+  "No: el clásico se asocia a calor ambiental, no a ejercicio intenso.",
+  "No: hay disfunción del sistema nervioso central, propia del golpe de calor.",
+  "No: hay hipertermia y alteración neurológica tras el esfuerzo.",
+  "Correcta: reúne hipertermia, disfunción neurológica y esfuerzo."
  ]
 },
 {
@@ -50623,10 +50795,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Atleta con golpe de calor por esfuerzo en la carpa médica. Quieres verificar que el enfriamiento sea suficiente para la supervivencia. ¿Qué <span class='hy'>velocidad mínima</span> debes superar?",
  "options": [
-  "0,02 °C por minuto",
   "0,05 °C por minuto",
+  "0,10 °C por minuto",
   "0,15 °C por minuto",
-  "1,5 °C por minuto"
+  "0,20 °C por minuto"
  ],
  "correct": 2,
  "whyCorrect": "Superar 0,15 °C por minuto fue determinante para la supervivencia en el golpe de calor por esfuerzo.",
@@ -50636,14 +50808,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Cong S, et al. Eur J Med Res 2025: velocidad",
    "texto": "achieving a cooling rate > 0.15 °C/min was critical for survival"
+  },
+  {
+   "donde": "Golpe de calor, revisión (Eur J Med Res 2025), Cooling in the ED",
+   "texto": "Immersion in ice water at 2 °C can achieve a cooling rate of at least 0.2 °C per minute"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: es demasiado lento.",
-  "No: sigue siendo insuficiente.",
-  "Correcta: es el umbral descrito.",
-  "No: no es el umbral requerido."
+  "No: sigue por debajo del umbral.",
+  "Correcta: superar este umbral fue determinante para la supervivencia.",
+  "No: es lo que puede lograr el agua helada, no el umbral."
  ]
 },
 {
@@ -50654,10 +50830,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Hombre con golpe de calor llega a urgencias en coma, con vía aérea permeable y respirando espontáneamente. Un colega propone <span class='hy'>llevarlo primero a tomografía</span>. ¿Qué haces?",
  "options": [
-  "Dar antipirético y vigilar la curva térmica",
-  "Hacer la tomografía y enfriar al volver",
-  "Esperar resultados de CPK y electrolitos",
-  "Iniciar el enfriamiento de inmediato"
+  "Infusión fría intravenosa y hielo en axilas e ingles",
+  "Tomar primero la tomografía y enfriar al regresar",
+  "Trasladar a la UCI para enfriar con monitorización invasiva",
+  "Enfriar con inmersión en agua helada"
  ],
  "correct": 3,
  "whyCorrect": "El enfriamiento no debe retrasarse por procedimientos diagnósticos como la tomografía o la intubación; la demora aumenta el riesgo de falla multiorgánica y muerte.",
@@ -50667,14 +50843,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Cong S, et al. Eur J Med Res 2025: prioridad",
    "texto": "life-saving cooling should never be delayed for diagnostic procedures, such as tracheal intubation or computed tomography"
+  },
+  {
+   "donde": "Golpe de calor, revisión (Eur J Med Res 2025), Introduction",
+   "texto": "The therapeutic window is narrow—estimated at approximately 30 min—within which prompt recognition and rapid initiation of cooling are imperative to prevent irreversible organ damage"
+  },
+  {
+   "donde": "Golpe de calor, revisión (Eur J Med Res 2025), Cooling rates and outcomes in EHS",
+   "texto": "In contrast, ineffective techniques—including ice packs to arterial sites, spray fans, cold IV infusions, cooling blankets, warm water wiping, or single-fan use—were associated with lower cooling rates and worse outcomes."
+  },
+  {
+   "donde": "Golpe de calor, revisión (Eur J Med Res 2025), Cooling in the ED",
+   "texto": "Delays in cooling are associated with increased risk of multi-organ dysfunction and death."
+  },
+  {
+   "donde": "Cong S, Cooling in the ED",
+   "texto": "ice-water immersion, which remains the most effective method"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: los antipiréticos no tratan esta hipertermia.",
-  "No: retrasa la medida que salva la vida.",
-  "No: los laboratorios no deben demorar el enfriamiento.",
-  "Correcta: el pronóstico depende del tiempo."
+  "No: enfrían poco y se asocian con peores resultados.",
+  "No: el enfriamiento no se retrasa por estudios diagnósticos.",
+  "No: el traslado consume la ventana de unos 30 minutos.",
+  "Correcta: es el método más eficaz y no debe retrasarse."
  ]
 },
 {
@@ -50685,10 +50877,10 @@ MP_CONTENIDO.agregar({
  "src": "cong_calor25",
  "vignette": "Durante la planeación médica de una maratón te preguntan en <span class='hy'>cuánto tiempo</span> se debe reconocer y empezar a enfriar un golpe de calor para evitar daño orgánico irreversible.",
  "options": [
-  "5 minutos",
+  "10 minutos",
   "30 minutos",
-  "120 minutos",
-  "360 minutos"
+  "60 minutos",
+  "120 minutos"
  ],
  "correct": 1,
  "whyCorrect": "La ventana terapéutica se estima en unos 30 minutos para reconocer el cuadro e iniciar el enfriamiento rápido.",
@@ -50702,10 +50894,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: no es la ventana descrita.",
-  "Correcta: es la ventana estimada.",
-  "No: ya habría daño orgánico.",
-  "No: es muy tardío."
+  "No: la ventana descrita es de unos 30 minutos.",
+  "Correcta: es la ventana terapéutica estimada.",
+  "No: duplica la ventana descrita.",
+  "No: queda muy fuera de la ventana."
  ]
 },
 {
@@ -50813,10 +51005,10 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Agricultor de 66 años, sin refuerzos de vacuna conocidos, con <span class='hy'>trismo, disfagia y rigidez abdominal</span> persistente, consciente y sin fiebre. El cultivo del rasguño del pie es negativo. ¿Qué concluyes?",
  "options": [
-  "Se debe confirmar con la prueba de la espátula antes de tratarlo",
-  "Se descarta el tétanos porque el cultivo de la herida salió negativo",
-  "Es un abdomen agudo por peritonitis y requiere laparotomía exploratoria urgente",
-  "Es tétanos: el diagnóstico es clínico y el cultivo negativo no lo excluye"
+  "Falta confirmarlo con la prueba de la espátula",
+  "No es tétanos y debe buscarse otra causa",
+  "Es una distonía por fármacos",
+  "Es un tétanos generalizado"
  ],
  "correct": 3,
  "whyCorrect": "El tétanos es un diagnóstico clínico; las pruebas ayudan cuando son positivas, pero un resultado negativo no lo excluye. La prueba de la espátula ya no se recomienda por el riesgo de laringoespasmo.",
@@ -50828,20 +51020,24 @@ MP_CONTENIDO.agregar({
    "texto": "Tetanus is a clinical diagnosis"
   },
   {
-   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: pruebas",
-   "texto": "negative results cannot exclude tetanus"
-  },
-  {
    "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: espátula",
    "texto": "is no longer recommended due to the risk of precipitating laryngospasm and airway obstruction"
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Table 1, distonía por fármacos",
+   "texto": "Absence of tonic muscle contraction between spasms"
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Table 2 (cultivo)",
+   "texto": "Limited sensitivity - negative culture does not exclude tetanus"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: puede desencadenar laringoespasmo.",
   "No: el cultivo tiene sensibilidad limitada.",
-  "No: la rigidez puede simular abdomen agudo.",
-  "Correcta: clínica compatible sin vacunación."
+  "No: en la distonía no hay contracción tónica entre espasmos.",
+  "Correcta: clínica compatible y vacunación incierta."
  ]
 },
 {
@@ -50852,9 +51048,9 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Paciente con tétanos generalizado, con <span class='hy'>espasmos dolorosos que se disparan con el ruido y el tacto</span>. ¿Cuál es el fármaco base para controlarlos?",
  "options": [
-  "Toxina botulínica local",
-  "Fenitoína intravenosa en dosis de carga",
-  "Haloperidol intramuscular",
+  "Bloqueante neuromuscular",
+  "Sulfato de magnesio intravenoso",
+  "Baclofeno por vía intratecal",
   "Benzodiacepinas intravenosas"
  ],
  "correct": 3,
@@ -50867,15 +51063,27 @@ MP_CONTENIDO.agregar({
    "texto": "Benzodiazepines are the cornerstone of spasm control."
   },
   {
-   "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: estímulos",
-   "texto": "Muscle spasms are exacerbated by stimuli, including loud noises, flashes of light, and touch"
+   "donde": "Lancet Infect Dis 2025, tétanos, Control of Muscle Spasms",
+   "texto": "If benzodiazepines prove inadequate for control, most guidelines advocate for neuromuscular blockade (NMB)."
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Management of Dysautonomia",
+   "texto": "The mainstays of treatment for dysautonomia are IV magnesium sulphate and opioids"
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Control of Muscle Spasms",
+   "texto": "Intrathecal baclofen has been used for refractory spasms, but is not widely practised given procedural risks and mortality concerns."
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Clinical Presentation",
+   "texto": "Muscle spasms are exacerbated by stimuli, including loud noises, flashes of light, and touch, underscoring the importance of nursing patients in quiet, dark environments."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no sirve en la enfermedad generalizada.",
-  "No: no son crisis epilépticas.",
-  "No: puede empeorar la rigidez.",
+  "No: se añade si las benzodiacepinas no bastan.",
+  "No: su papel central es la disautonomía.",
+  "No: se reserva para espasmos refractarios y tiene riesgos.",
   "Correcta: son el tratamiento base."
  ]
 },
@@ -50887,26 +51095,38 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Hombre con tétanos grave ventilado que alterna <span class='hy'>crisis de hipertensión y taquicardia con hipotensión</span> y sudoración profusa. ¿Cuál es la base del tratamiento de esta complicación?",
  "options": [
-  "Fenitoína y bloqueo neuromuscular solo",
-  "Esmolol en bolos repetidos y restricción de líquidos",
-  "Hidrocortisona y antipiréticos horarios",
+  "Labetalol intravenoso",
+  "Clonidina y verapamilo",
+  "Benzodiacepinas y bloqueo neuromuscular",
   "Sulfato de magnesio intravenoso y opioides"
  ],
  "correct": 3,
  "whyCorrect": "La disautonomía del tétanos se trata principalmente con sulfato de magnesio intravenoso y opioides.",
  "pearl": "Disautonomía tetánica: magnesio y opioides.",
- "trap": "Tratar solo el pico de presión y provocar colapso en la fase hipotensiva.",
+ "trap": "Tratar solo el pico de presión con un antihipertensivo.",
  "cita": [
   {
    "donde": "Sudarshan R, et al. Lancet Infect Dis 2025: disautonomía",
    "texto": "The mainstays of treatment for dysautonomia are IV magnesium sulphate and opioids"
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Management of Dysautonomia",
+   "texto": "Patients with tachycardia and hypertension frequently require treatment with adrenoceptor antagonists. Labetalol, a combined alpha and beta adrenoceptor blocker, is often preferred due to its short half-life."
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Management of Dysautonomia",
+   "texto": "Though evidence is limited, clonidine, dexmedetomidine and verapamil are also helpful in our experience."
+  },
+  {
+   "donde": "Lancet Infect Dis 2025, tétanos, Control of Muscle Spasms",
+   "texto": "Benzodiazepines are the cornerstone of spasm control."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el bloqueo no controla el sistema autónomo.",
-  "No: agrava la hipotensión de la otra fase.",
-  "No: no corrigen la causa autonómica.",
+  "No: es un complemento para la taquicardia e hipertensión.",
+  "No: son complementos con evidencia limitada.",
+  "No: controlan los espasmos, no son la base aquí.",
   "Correcta: controlan la inestabilidad."
  ]
 },
@@ -50918,10 +51138,10 @@ MP_CONTENIDO.agregar({
  "src": "sudarshan_tet25",
  "vignette": "Mujer de 70 años que <span class='hy'>se recuperó de un tétanos generalizado</span> y va a ser dada de alta. ¿Qué indicas sobre la vacunación?",
  "options": [
-  "Medir anticuerpos y vacunar solo si son bajos",
-  "Ninguna dosis: la enfermedad le dejó inmunidad",
-  "Una sola dosis de refuerzo a los diez años",
-  "Completar un esquema completo de toxoide tetánico"
+  "Medir anticuerpos y decidir según el título",
+  "No vacunar",
+  "Aplicar una dosis de refuerzo",
+  "Aplicar el esquema completo de toxoide"
  ],
  "correct": 3,
  "whyCorrect": "La infección natural no confiere inmunidad, así que todo paciente que se recupera de tétanos necesita un esquema completo de inmunización.",
@@ -50933,11 +51153,11 @@ MP_CONTENIDO.agregar({
    "texto": "natural infection does not confer immunity, so all patients who recover from tetanus require a full course of immunisation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no se condiciona a la serología.",
-  "No: puede volver a enfermar.",
-  "No: una dosis no basta.",
+  "No: la indicación no depende de la serología.",
+  "No: la enfermedad no deja inmunidad.",
+  "No: se necesita un esquema completo.",
   "Correcta: la enfermedad no protege."
  ]
 },
@@ -50949,7 +51169,7 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Hombre de 61 años con úlcera plantar neuropática de 2 cm, <span class='hy'>sin eritema, calor, edema, dolor ni pus</span>. Un hisopado tomado en otro servicio informa flora mixta. ¿Cuál es la conducta respecto al antibiótico?",
  "options": [
-  "Aplicar antibiótico tópico y repetir el hisopado",
+  "Tomar cultivo de tejido profundo y decidir con el resultado",
   "Iniciar antibiótico oral contra cocos grampositivos",
   "Tratar con amplio espectro guiado por el hisopado",
   "No formular antibiótico y seguir las curaciones"
@@ -50966,13 +51186,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Kim T, Choi SH. Diabetes Metab J 2025: diagnóstico",
    "texto": "Diagnosis should be clinical based on at least two local signs of inflammation (erythema, warmth, swelling, pain, and purulence)"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "Because superficial swab or wound‐bed cultures often yield a polymicrobial mix that overrepresents contaminants and under detects anaerobic pathogens, deep tissue or bone specimens obtained aseptically are preferred for culture"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no trata nada y aporta resistencia.",
+  "No: la infección se diagnostica por la clínica, no por el cultivo.",
   "No: sin signos no hay indicación.",
-  "No: el hisopado refleja colonización.",
+  "No: el hisopado superficial refleja colonización.",
   "Correcta: no hay infección clínica."
  ]
 },
@@ -50982,15 +51206,15 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Pie diabético: infección leve sin antibiótico previo",
  "difficulty": "residencia",
  "src": "dmj_infdm25",
- "vignette": "Mujer con úlcera en el antepié que presenta <span class='hy'>eritema y calor localizados</span>, sin compromiso sistémico y sin antibióticos previos. ¿Qué cobertura empírica eliges?",
+ "vignette": "Mujer con úlcera en el antepié que presenta <span class='hy'>eritema de 1 cm alrededor y calor local</span>, sin compromiso sistémico y sin antibióticos previos. ¿Qué cobertura empírica eliges?",
  "options": [
   "Ninguna hasta recibir el cultivo de la úlcera",
   "Grampositivos, gramnegativos y anaerobios",
-  "Cobertura contra Pseudomonas desde el inicio",
-  "Solo cocos grampositivos aerobios"
+  "Grampositivos y Pseudomonas",
+  "Cocos grampositivos aerobios"
  ],
  "correct": 3,
- "whyCorrect": "En la infección leve sin antibiótico previo basta cubrir cocos grampositivos aerobios: estreptococos betahemolíticos y S. aureus.",
+ "whyCorrect": "En la infección leve sin antibiótico previo basta cubrir cocos grampositivos aerobios: estafilococos y estreptococos.",
  "pearl": "Leve y sin antibiótico previo: estafilococo y estreptococo.",
  "trap": "Ampliar el espectro solo porque el paciente es diabético.",
  "cita": [
@@ -51001,9 +51225,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Kim T, Choi SH. Diabetes Metab J 2025: Pseudomonas",
    "texto": "coverage is reserved for those with recent isolation or in high-risk regions"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "Conversely, moderate-severe infections require broader regimens, including gram-negatives and anaerobes, including ampicillin/sulbactam, typically for 1 to 2 weeks"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Table 2, infección leve",
+   "texto": "Target gram-positive cocci (staphylococci and streptococci)"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, Table 2, infección leve",
+   "texto": "≥2 local signs: erythema >0.5 to <2 cm warmth, tenderness, swelling/induration, purulence"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: hay infección clínica y debe tratarse.",
   "No: es para infección moderada o grave.",
@@ -51013,16 +51249,16 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1583",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Endocrinología · Pie diabético: muestra para cultivo",
  "difficulty": "residencia",
  "src": "dmj_infdm25",
- "vignette": "Hombre con infección moderada de una úlcera del pie, con <span class='hy'>secreción purulenta y celulitis</span>. Antes de iniciar el antibiótico vas a tomar muestra microbiológica. ¿Cuál es la preferida?",
+ "vignette": "Hombre con infección moderada de una úlcera del pie, con secreción purulenta y celulitis. Un colega propone enviar un <span class='hy'>hisopado superficial</span>. ¿Qué limitación tiene esa muestra?",
  "options": [
-  "Hemocultivos como única muestra del paciente",
-  "Hisopado superficial del lecho de la úlcera",
-  "Hisopado del pus que drena de manera espontánea",
-  "Tejido profundo obtenido de forma aséptica"
+  "Sobrerrepresenta anaerobios y pierde contaminantes",
+  "Pierde tanto contaminantes como anaerobios",
+  "Aísla un solo germen y pierde la flora mixta",
+  "Sobrerrepresenta contaminantes y pierde anaerobios"
  ],
  "correct": 3,
  "whyCorrect": "El hisopado superficial suele dar una mezcla que sobrerrepresenta contaminantes y pierde anaerobios; se prefiere tejido profundo o hueso tomado asépticamente.",
@@ -51030,16 +51266,16 @@ MP_CONTENIDO.agregar({
  "trap": "Enviar un hisopado porque es más rápido.",
  "cita": [
   {
-   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: muestra",
-   "texto": "deep tissue or bone specimens obtained aseptically are preferred for culture"
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "Because superficial swab or wound‐bed cultures often yield a polymicrobial mix that overrepresents contaminants and under detects anaerobic pathogens, deep tissue or bone specimens obtained aseptically are preferred for culture"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no sustituyen la muestra local.",
-  "No: sobrerrepresenta contaminantes.",
-  "No: sigue siendo una muestra superficial.",
-  "Correcta: refleja mejor el patógeno."
+  "No: es al revés.",
+  "No: los contaminantes quedan sobrerrepresentados.",
+  "No: suele dar una mezcla polimicrobiana.",
+  "Correcta: por eso se prefiere el tejido profundo."
  ]
 },
 {
@@ -51050,9 +51286,9 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "Mujer con úlcera sobre la cabeza del primer metatarsiano en la que <span class='hy'>la sonda toca hueso</span>. La radiografía es normal, el cuadro lleva pocos días y persiste la duda. ¿Qué paso sigue?",
  "options": [
-  "Indicar amputación del primer radio afectado",
-  "Descartar osteomielitis por la radiografía",
-  "Repetir el hisopado superficial de la úlcera",
+  "Descartar osteomielitis si la VSG es menor de 70 mm/h",
+  "Tratar como infección solo de tejidos blandos",
+  "Pedir una gammagrafía antes que cualquier otra imagen",
   "Solicitar resonancia magnética del pie"
  ],
  "correct": 3,
@@ -51061,19 +51297,15 @@ MP_CONTENIDO.agregar({
  "trap": "Descartar la infección ósea con una placa temprana.",
  "cita": [
   {
-   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: radiografía",
-   "texto": "radiographs (insensitive to acute osteomyelitis)"
-  },
-  {
-   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: resonancia",
-   "texto": "in cases of uncertainties, it is diagnosed through MRI or nuclear imaging as an alternative to MRI"
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "Osteomyelitis is diagnosed using a probe-to-bone test (palpation of the bone through the ulcer with a sterile probe having a sensitivity of 0.87 and a specificity 0.83) and radiographs (insensitive to acute osteomyelitis) plus inflammatory markers (ESR ≥70 mm/hr having a sensitivity of 0.81 and a specificity of 0.80); in cases of uncertainties, it is diagnosed through MRI or nuclear imaging as an alternative to MRI. MRI provides high sensitivity and specificity for osteomyelitis and uniquely allows the assessment of the extent of adjacent soft tissue involvement."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: falta confirmar y planear.",
-  "No: no excluye enfermedad aguda.",
-  "No: no diagnostica infección del hueso.",
+  "No: esa cifra apoya el diagnóstico, pero quedar por debajo no lo excluye.",
+  "No: la radiografía es poco sensible en la enfermedad aguda.",
+  "No: la medicina nuclear es la alternativa a la resonancia.",
   "Correcta: aclara el diagnóstico y la extensión."
  ]
 },
@@ -51096,8 +51328,12 @@ MP_CONTENIDO.agregar({
  "trap": "Usar la duración de una infección de tejidos blandos.",
  "cita": [
   {
-   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: duración",
-   "texto": "6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation"
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "Conversely, moderate-severe infections require broader regimens, including gram-negatives and anaerobes, including ampicillin/sulbactam, typically for 1 to 2 weeks"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture and 6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation"
   }
  ],
  "verificado": "2026-12-27",
@@ -51116,10 +51352,10 @@ MP_CONTENIDO.agregar({
  "src": "dmj_infdm25",
  "vignette": "A un paciente se le amputa un dedo del pie por osteomielitis y el <span class='hy'>cultivo del margen óseo resulta positivo</span>. La herida evoluciona bien. ¿Qué haces con el antibiótico?",
  "options": [
-  "Dejarlo como supresión de forma indefinida",
-  "Suspenderlo porque el hueso infectado ya se retiró",
-  "Prolongarlo como si no hubiera habido resección",
-  "Mantenerlo hasta completar un máximo de 3 semanas"
+  "Suspenderlo a los 5 días",
+  "Suspenderlo de inmediato",
+  "Completar 6 semanas",
+  "Completar hasta 3 semanas"
  ],
  "correct": 3,
  "whyCorrect": "Con amputación menor y margen óseo positivo se considera antibiótico hasta por 3 semanas, menos que en la osteomielitis no resecada.",
@@ -51127,15 +51363,19 @@ MP_CONTENIDO.agregar({
  "trap": "Suspender por la apariencia de la herida.",
  "cita": [
   {
-   "donde": "Kim T, Choi SH. Diabetes Metab J 2025: margen",
-   "texto": "antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture"
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Table 2, osteomielitis",
+   "texto": "Resection: 2–5 days Minor amputation: 3 weeks No surgery: 6 weeks"
+  },
+  {
+   "donde": "Diabetes Metab J 2025, infecciones en diabetes, Diabetic foot infection",
+   "texto": "antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture and 6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no hay indicación de supresión.",
+  "No: ese plazo es para la resección; tras amputación menor con margen positivo, hasta 3 semanas.",
   "No: queda infección en el margen.",
-  "No: tras resecar se requiere menos tiempo.",
+  "No: tras la amputación menor se requiere menos tiempo.",
   "Correcta: trata el hueso infectado residual."
  ]
 },

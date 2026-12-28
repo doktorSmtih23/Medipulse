@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": 4,
@@ -2989,14 +2989,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 1.9.10",
    "texto": "If an OGTT cannot be performed, fasting plasma glucose and/or glycated haemoglobin (HbA1c) could be considered, noting significantly reduced accuracy."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.9.12",
+   "texto": "Insulin resistance is a pathophysiological factor in PCOS; however, clinically available insulin assays are of limited clinical relevance and are not recommended in routine care"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
   "Correcta: la más exacta, con cualquier IMC.",
-  "No: no es la prueba recomendada para el estado glucémico."
+  "No: las pruebas de insulina no se recomiendan en la atención habitual."
  ]
 },
 {
@@ -3005,12 +3009,12 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología ginecológica · SOP: hirsutismo y ciclos irregulares",
  "difficulty": "basica",
  "src": "sop_int23",
- "vignette": "Mujer de 23 años con síndrome de ovario poliquístico, IMC de 24 kg/m² y glucemia normal. Le molestan el <span class='hy'>hirsutismo y los ciclos irregulares</span>. No desea embarazo y no tiene contraindicación para estrógenos. ¿Qué fármaco es preferible para empezar?",
+ "vignette": "Mujer de 23 años con síndrome de ovario poliquístico, IMC de 24 kg/m² y glucemia normal. Le molestan el <span class='hy'>hirsutismo y los ciclos irregulares</span>. No desea embarazo y no tiene contraindicaciones farmacológicas. ¿Qué fármaco es preferible para empezar?",
  "options": [
-  "Metformina sola",
-  "Espironolactona sola",
+  "Metformina en dosis progresiva",
+  "Espironolactona en dosis baja",
   "Letrozol en ciclos",
-  "Anticonceptivo combinado"
+  "Anticonceptivo oral combinado"
  ],
  "correct": 3,
  "whyCorrect": "Para el hirsutismo y los ciclos irregulares se prefiere el anticonceptivo oral combinado sobre la metformina. La metformina se prefiere cuando la indicación es metabólica.",
@@ -3024,9 +3028,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 4.4.2",
    "texto": "Metformin could be used over COCP for metabolic indications in PCOS."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación sobre antiandrógenos",
+   "texto": "In combination with effective contraception, anti-androgens could be considered to treat hirsutism in women with PCOS, if there is a suboptimal response after a minimum of 6 months of COCP and/or cosmetic therapy."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.3.1",
+   "texto": "Letrozole should be the first-line pharmacological treatment for ovulation induction in infertile anovulatory women with PCOS, with no other infertility factors."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: se prefiere para indicaciones metabólicas.",
   "No: el antiandrógeno se reserva para la respuesta insuficiente y exige anticoncepción eficaz.",
@@ -3059,9 +3071,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 5.3.2",
    "texto": "The use of letrozole is still off-label in many countries."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.4.1.1",
+   "texto": "Metformin could be used alone, in women with PCOS with anovulatory infertility and no other infertility factors, to improve clinical pregnancy and live birth rates, whilst informing women that there are more effective ovulation agents."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, uso fuera de indicación",
+   "texto": "Where off-label use of ovulation induction agents is allowed, healthcare professionals need to inform women and discuss the evidence, possible concerns, and side effects."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es una alternativa; la primera línea es el letrozol.",
   "No: puede usarse, pero hay inductores más eficaces.",
@@ -3080,7 +3100,7 @@ MP_CONTENIDO.agregar({
   "Cambiar el anticonceptivo por espironolactona",
   "Cambiar el anticonceptivo por metformina",
   "Añadir espironolactona sin suspenderlo",
-  "Mantener igual hasta completar dos años"
+  "Mantener igual hasta los 12 meses"
  ],
  "correct": 2,
  "whyCorrect": "Si la respuesta es insuficiente tras al menos 6 meses de anticonceptivo o medidas cosméticas, puede añadirse un antiandrógeno junto con anticoncepción eficaz, por el riesgo de subvirilización de un feto masculino.",
@@ -3094,14 +3114,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 4.6.3",
    "texto": "the risks of incomplete development of external genital structures of male foetuses (undervirilization) when anti-androgens are used"
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, anticonceptivos y metformina",
+   "texto": "COCP could be used over metformin for management of hirsutism in irregular menstrual cycles in PCOS."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-27",
  "porOpcion": [
   "No: quedaría expuesta al antiandrógeno sin anticoncepción eficaz.",
   "No: para el hirsutismo se prefiere el anticonceptivo sobre la metformina.",
   "Correcta: antiandrógeno añadido, con anticoncepción eficaz.",
-  "No: ya pasaron los 6 meses mínimos para valorar la respuesta."
+  "No: con 6 meses sin respuesta suficiente ya se puede añadir."
  ]
 },
 {
@@ -3115,7 +3139,7 @@ MP_CONTENIDO.agregar({
   "Ecografía transvaginal anual para medir endometrio",
   "Biopsia de endometrio al diagnóstico y cada 3 años",
   "Informar del riesgo, sin tamizaje de rutina",
-  "Histeroscopia diagnóstica antes de los 35 años"
+  "Explicar que ese riesgo comienza con la menopausia"
  ],
  "correct": 2,
  "whyCorrect": "El SOP aumenta de forma marcada el riesgo de hiperplasia y cáncer de endometrio antes de la menopausia, pero la probabilidad absoluta es baja. Se informa a la paciente y no se recomienda el tamizaje de rutina.",
@@ -3125,14 +3149,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 1.11.2",
    "texto": "Women with PCOS should be informed about the increased risk of endometrial hyperplasia and endometrial cancer, acknowledging that the overall chance of developing endometrial cancer is low; therefore, routine screening is not recommended."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.11.5",
+   "texto": "When excessive endometrial thickness is detected, consideration of a biopsy with histological analysis and withdrawal bleed is indicated."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.11.1",
+   "texto": "premenopausal women with PCOS have markedly higher risk of developing endometrial hyperplasia and endometrial cancer."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no se recomienda tamizaje de rutina.",
-  "No: la biopsia se considera si se detecta un endometrio engrosado en exceso.",
+  "No: la biopsia se considera ante un endometrio engrosado en exceso.",
   "Correcta: informar, sin tamizaje de rutina.",
-  "No: no hay indicación en una paciente sin síntomas."
+  "No: antes de la menopausia el riesgo es marcadamente mayor."
  ]
 },
 {
@@ -12475,33 +12507,37 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c384",
- "tipo": "diagnostico",
+ "tipo": "datos",
  "topic": "Obstetricia · Asma en el embarazo: espirometría en la gestante",
  "difficulty": "residencia",
  "src": "clinmed_asma25",
- "vignette": "Gestante de 30 semanas con asma conocida refiere más disnea. El <span class='hy'>flujo espiratorio pico cayó 25%</span> respecto a su mejor valor. ¿Cómo lo interpretas?",
+ "vignette": "Gestante de <span class='hy'>30 semanas</span> con asma conocida refiere más disnea. Antes de vigilarla con pruebas, ¿cuál de estas medidas cambia por el embarazo mismo?",
  "options": [
-  "Hallazgo sin valor hasta después del parto",
-  "Cambio fisiológico esperado por elevación del diafragma",
-  "Efecto hormonal normal del tercer trimestre",
-  "Deterioro del asma, porque el embarazo no altera esa medida"
+  "VEF1",
+  "Capacidad vital forzada",
+  "Flujo espiratorio pico",
+  "Ventilación minuto"
  ],
  "correct": 3,
- "whyCorrect": "El VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian por el embarazo: una caída refleja enfermedad.",
+ "whyCorrect": "La ventilación minuto aumenta desde el inicio del embarazo; el VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian.",
  "pearl": "VEF1 y flujo pico no se alteran por la gestación.",
  "trap": "Atribuir la disnea al embarazo y dejar el asma sin tratar.",
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: fisiología",
-   "texto": "peak expiratory flow rate (PEFR) are unaffected by pregnancy"
+   "texto": "Notably, forced expiratory volume in 1 second, forced vital capacity and peak expiratory flow rate (PEFR) are unaffected by pregnancy."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Asthma and pregnancy",
+   "texto": "There are well-documented physiological changes that occur within the respiratory system in pregnancy: increased oxygen demand and an increase in minute ventilation from early pregnancy; later, increased elevation of the diaphragm to accommodate the pregnancy, resulting in a reduction in tidal volume."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es útil durante toda la gestación.",
-  "No: el diafragma elevado no reduce el flujo pico.",
-  "No: las hormonas no explican esa caída.",
-  "Correcta: la medida es fiable en la gestante."
+  "No: el embarazo no lo altera.",
+  "No: el embarazo no la altera.",
+  "No: el embarazo no lo altera.",
+  "Correcta: aumenta desde el inicio del embarazo."
  ]
 },
 {
@@ -12512,10 +12548,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 28 semanas en crisis asmática. Gases: pH 7,38, <span class='hy'>PaCO2 41 mmHg</span>. ¿Qué significa este resultado?",
  "options": [
-  "Indica alcalosis respiratoria propia de la gestación",
-  "Es tranquilizador: la ventilación materna está dentro de los límites normales",
-  "Es un valor preocupante: en el embarazo se espera hipocapnia leve",
-  "Refleja compensación metabólica crónica esperable"
+  "Indica la alcalosis respiratoria propia de la gestación",
+  "Es tranquilizador en la gestante",
+  "Es preocupante en la gestante",
+  "Preocupa a partir de 45 mmHg"
  ],
  "correct": 2,
  "whyCorrect": "La gestante normalmente tiene hipocapnia leve, así que una PaCO2 normal o alta durante la crisis es significativa.",
@@ -12524,15 +12560,15 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: gases",
-   "texto": "mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO_2_) would be significant"
+   "texto": "note that mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO2) would be significant."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la PaCO2 no está baja.",
-  "No: el rango normal no aplica aquí.",
-  "Correcta: sugiere fatiga y retención.",
-  "No: no hay datos de compensación."
+  "No: se espera hipocapnia leve, así que ese valor no tranquiliza.",
+  "Correcta: la gestante debería tener hipocapnia leve.",
+  "No: en la gestante una PaCO2 normal ya es significativa."
  ]
 },
 {
@@ -12544,26 +12580,30 @@ MP_CONTENIDO.agregar({
  "vignette": "En una gestante con exacerbación de asma que recibe oxígeno, ¿qué <span class='hy'>rango de saturación</span> se busca mantener?",
  "options": [
   "88% a 92%",
-  "90% a 92%",
+  "92% a 95%",
   "94% a 98%",
-  "99% a 100%"
+  "98% a 100%"
  ],
  "correct": 2,
  "whyCorrect": "Se administra oxígeno para mantener saturaciones de 94 a 98% y evitar la hipoxia materna y fetal.",
  "pearl": "Meta de oxígeno en la gestante asmática: 94-98%.",
- "trap": "Aplicar la meta de la EPOC retenedora.",
+ "trap": "Usar en la gestante un rango de saturación más bajo que el indicado.",
  "cita": [
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: oxígeno",
    "texto": "Oxygen therapy should be given to maintain oxygen saturations of 94–98%."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Exacerbations in pregnancy",
+   "texto": "The priority in management of exacerbations is to treat early and adequately to avoid maternal, and subsequent fetal, hypoxia."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es la meta de la EPOC con retención.",
-  "No: es baja para el feto.",
-  "Correcta: es el rango recomendado.",
-  "No: no se requiere hiperoxia."
+  "No: queda por debajo del rango indicado en la gestante.",
+  "No: el límite inferior es 94%.",
+  "Correcta: es el rango recomendado en la exacerbación.",
+  "No: el rango indicado llega hasta 98%."
  ]
 },
 {
@@ -12572,12 +12612,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Asma en el embarazo: corticoide oral en la crisis",
  "difficulty": "basica",
  "src": "clinmed_asma25",
- "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que amerita corticoide sistémico</span>. Teme malformaciones. ¿Qué conducta tomas?",
+ "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que no mejora con salbutamol inhalado</span>. Teme malformaciones. ¿Qué conducta tomas?",
  "options": [
-  "Manejar la crisis solo con broncodilatador inhalado",
-  "Diferir el corticoide hasta terminar el primer trimestre",
-  "Reemplazarlo por un antileucotrieno oral como tratamiento de rescate",
-  "Indicar prednisolona, porque el beneficio supera el riesgo posible"
+  "Aumentar la frecuencia del salbutamol",
+  "Diferir el corticoide hasta el segundo trimestre",
+  "Usar un antileucotrieno oral como rescate",
+  "Indicar prednisolona oral"
  ],
  "correct": 3,
  "whyCorrect": "El corticoide oral no debe negarse si se necesita; la prednisolona cruza poco la placenta y el riesgo de una crisis mal tratada es mayor.",
@@ -12591,14 +12631,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: corticoide",
    "texto": "typically prednisolone, are used as a rescue therapy for asthma exacerbation"
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Management of asthma in pregnancy",
+   "texto": "Prednisolone is not transferred across the placenta in significant amounts (<10%), and it is recommended that the significant benefit outweighs the possible risk."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es insuficiente en una crisis moderada o grave.",
-  "No: retrasa un tratamiento necesario.",
-  "No: no sirve como rescate en la crisis.",
-  "Correcta: tratar pronto protege a ambos."
+  "No: si no basta, hace falta el corticoide oral.",
+  "No: si se necesita, no debe diferirse.",
+  "No: el rescate en la crisis es el corticoide oral.",
+  "Correcta: el beneficio supera el riesgo posible."
  ]
 },
 {
@@ -12612,7 +12656,7 @@ MP_CONTENIDO.agregar({
   "Dexametasona 6 mg cada 12 horas",
   "Hidrocortisona 50 mg cada 6 horas",
   "Ningún esteroide adicional al oral",
-  "Metilprednisolona 1 g en dosis única"
+  "Hidrocortisona 25 mg cada 12 horas"
  ],
  "correct": 1,
  "whyCorrect": "Con 5 mg o más de prednisolona durante las 3 semanas previas, se indica hidrocortisona 50 mg cuatro veces al día en el parto.",
@@ -12620,16 +12664,16 @@ MP_CONTENIDO.agregar({
  "trap": "Confiar en la dosis oral habitual durante el estrés del parto.",
  "cita": [
   {
-   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
-   "texto": "they should receive hydrocortisone 50 mg four times a day during labour"
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "If a patient has been on an OCS dose of more than or equal to prednisolone 5 mg (or equivalent) for the 3 weeks prior to delivery, they should receive hydrocortisone 50 mg four times a day during labour"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: ese esquema es de maduración pulmonar.",
-  "Correcta: previene la insuficiencia suprarrenal.",
-  "No: el eje puede estar suprimido.",
-  "No: dosis de pulso sin indicación."
+  "No: ese no es el esquema indicado para el parto.",
+  "Correcta: es la pauta si tomó 5 mg o más las 3 semanas previas.",
+  "No: con 10 mg por 6 semanas requiere dosis adicional.",
+  "No: dosis y frecuencia menores que las indicadas."
  ]
 },
 {
@@ -12655,8 +12699,8 @@ MP_CONTENIDO.agregar({
    "texto": "Ergometrine and its derivatives can cause bronchospasm and are generally avoided."
   },
   {
-   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: uterotónicos",
-   "texto": "oxytocin can safely be used for induction of labour"
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "oxytocin can safely be used for induction of labour and is the drug of choice for management of a postpartum haemorrhage, and prostaglandins E1 and E2 can be used also."
   }
  ],
  "verificado": "2026-12-27",
@@ -12675,10 +12719,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 39 semanas con <span class='hy'>asma bien controlada</span> y presentación cefálica pregunta si necesita cesárea por su enfermedad. ¿Qué le respondes?",
  "options": [
-  "Conviene cesárea electiva para evitar la crisis",
+  "Conviene programar una cesárea electiva",
   "La vía del parto se decide solo por razones obstétricas",
-  "El parto vaginal exige suspender los inhaladores",
-  "La cesárea es preferible si ha usado corticoide inhalado"
+  "Debe ser cesárea si requirió corticoide oral en la gestación",
+  "Parto vaginal, pero sin analgesia epidural"
  ],
  "correct": 1,
  "whyCorrect": "La decisión de cesárea debe basarse solo en consideraciones obstétricas; las crisis durante el parto son poco frecuentes.",
@@ -12688,14 +12732,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
    "texto": "the decision for a CS should be based on obstetric considerations only"
+  },
+  {
+   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: analgesia",
+   "texto": "an epidural is recommended for this as it reduces minute ventilation and oxygen consumption"
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "Asthma exacerbations in labour and delivery are uncommon, with reported rates of 10% in the peripartum period."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "If a patient has been on an OCS dose of more than or equal to prednisolone 5 mg (or equivalent) for the 3 weeks prior to delivery, they should receive hydrocortisone 50 mg four times a day during labour"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la cirugía no previene la crisis.",
-  "Correcta: el asma no la indica.",
-  "No: los inhaladores se continúan.",
-  "No: el corticoide inhalado no cambia la vía."
+  "No: las crisis en el parto son poco frecuentes.",
+  "Correcta: el asma por sí sola no indica cesárea.",
+  "No: el corticoide previo se maneja con hidrocortisona en el parto.",
+  "No: se recomienda la epidural para el dolor."
  ]
 },
 {

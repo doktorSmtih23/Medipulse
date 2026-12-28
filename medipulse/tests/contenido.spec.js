@@ -22,7 +22,7 @@ test.beforeAll(async ({ browser }) => {
   const page = await browser.newPage();
   await page.goto("/");
   C = await page.evaluate(() => ({
-    specs: [...SPECS, ...SPECS_MODULOS], fuentes: SOURCES.map(s => s.id),
+    specs: [...SPECS, ...SPECS_MODULOS], fuentes: SOURCES.map(s => s.id), soloResumen: SOURCES.filter(s => s.soloResumen).map(s => s.id),
     esp: MP_CONTENIDO.especialidades,
     total: {casos: BUILTIN_Q.length, fichas: HY_CARDS.length, tarjetas: BUILTIN_F.length}
   }));
@@ -65,6 +65,54 @@ test("todo caso visible de cualquier especialidad trae su cita textual y la fech
   // la lista no guarda casos que ya cumplen ni ids que no existen
   const sobran = SIN_CITA_PERMITIDOS.filter(id => { const x = visibles("casos").find(q => String(q.id) === id); return !x || !sinCita(x); });
   expect(sobran, "quita estos ids de SIN_CITA_PERMITIDOS").toEqual([]);
+});
+
+// Fuentes marcadas soloResumen en data/fuentes.js: de ellas solo se leyó el resumen, no el documento.
+// Un caso visible no puede apoyarse en una. Esta lista son los que faltan por auditar: solo debe achicarse.
+const SOLO_RESUMEN_PENDIENTES = ["cir-c303", "cir-c304", "cir-c305", "cir-c336", "cir-c337", "cir-c340", "cir-c341", "cir-c342", "cir-c343", "cir-c344", "cir-c345", "cir-c346", "cir-c347", "cir-c348", "cir-c349", "cir-c350", "gin-c350", "gin-c351", "gin-c352", "gin-c353", "gin-c370", "gin-c371", "gin-c372", "gin-c373", "gin-c374", "gin-c375", "mi-c1353", "mi-c1355", "mi-c1356", "mi-c1357", "mi-c1358", "mi-c1413", "mi-c1414", "mi-c1415", "mi-c1416", "mi-c1417", "mi-c1424", "mi-c1425", "mi-c1426", "mi-c1427", "mi-c1428", "mi-c1429", "mi-c1430", "mi-c1431", "mi-c1432", "mi-c1433", "mi-c1434", "mi-c1435", "mi-c1436", "mi-c1448", "mi-c1449", "mi-c1450", "mi-c1451", "mi-c1452", "mi-c1464", "mi-c1468", "mi-c1469", "mi-c1470", "mi-c1471", "mi-c1493", "mi-c1494", "mi-c1495", "mi-c1496", "mi-c1497", "mi-c1510", "mi-c1511", "mi-c1512", "mi-c1513", "mi-c1514", "mi-c1657", "mi-c1658", "mi-c1659", "mi-c1660", "mi-c1661", "mi-c1662", "mi-c1663", "mi-c1664", "mi-c1665", "mi-c1666", "mi-c1667", "mi-c1668", "mi-c1669", "mi-c1670", "mi-c1671", "mi-c1672", "mi-c1673", "mi-c1674", "mi-c335", "mi-c336", "mi-c337", "mi-c338", "orl-c42", "orl-c43", "ort-c115", "ort-c116", "ort-c117", "ort-c122", "ort-c123", "ort-c124", "ort-c125", "ort-c126", "ort-c127", "ort-c128", "ort-c129", "ort-c73", "ort-c74", "ort-c75", "ort-c76", "ped-c383", "ped-c384", "ped-c385", "ped-c386", "ped-c387", "ped-c388", "ped-c395", "ped-c396", "ped-c397", "ped-c398", "ped-c400", "ped-c401", "ped-c402", "ped-c403", "ped-c404", "ped-c405", "ped-c406", "ped-c407", "ped-c408", "ped-c409", "ped-c410", "ped-c411", "ped-c415", "ped-c416", "ped-c506", "ped-c511", "ped-c512", "ped-c513", "ped-c515", "ped-c516", "ped-c517", "ped-c518", "ped-c519", "ped-c520", "ped-c521", "ped-c522", "ped-c523", "ped-c524", "psq-c112", "psq-c113", "psq-c114", "psq-c115", "psq-c116", "psq-c117", "psq-c118", "psq-c119", "psq-c120", "psq-c123", "psq-c124", "psq-c125", "psq-c126", "psq-c127", "psq-c128", "psq-c129", "psq-c130", "psq-c72", "psq-c73", "psq-c74", "tox-c80", "tox-c81", "tox-c82", "tox-c83", "tox-c84", "uro-c24", "uro-c25", "uro-c26", "uro-c27", "uro-c28", "uro-c38", "uro-c39", "uro-c40", "uro-c41"];
+test("ningún caso visible se apoya en una fuente de la que solo se leyó el resumen (salvo los que faltan por auditar)", () => {
+  const solo = new Set(C.soloResumen);
+  const mal = visibles("casos").filter(x => solo.has(x.src) && !SOLO_RESUMEN_PENDIENTES.includes(String(x.id))).map(donde);
+  expect(mal, "consigue el documento completo o deja el caso como pendiente").toEqual([]);
+  const sobran = SOLO_RESUMEN_PENDIENTES.filter(id => { const x = visibles("casos").find(q => String(q.id) === id); return !x || !solo.has(x.src); });
+  expect(sobran, "quita estos ids de SOLO_RESUMEN_PENDIENTES").toEqual([]);
+});
+
+// Casos auditados contra el documento completo (método en docs/AUDITORIA_CASOS.md): lo que afirman la
+// explicación y el análisis de cada opción se tiene que poder comprobar en la propia tarjeta.
+const AUDITADOS = Object.values(require("../tools/auditoria/auditados.json").bloques).flat();
+// Cifras sueltas; las que van pegadas a una letra (VEF1, PaCO2) son parte de un nombre.
+const cifras = t => (String(t).match(/(?<![\p{L}\d]|\d[.,])\d+(?:[.,]\d+)?/gu) || []).map(n => n.replace(",", ".").replace(/\.0+$/, ""));
+test("en los casos auditados, toda cifra de la explicación está en la cita, el enunciado o la opción", () => {
+  const casos = visibles("casos").filter(q => AUDITADOS.includes(String(q.id)));
+  expect(casos.map(q => String(q.id)).sort(), "un id auditado no existe o quedó pendiente").toEqual([...AUDITADOS].sort());
+  const mal = casos.flatMap(q => {
+    const base = [q.vignette, ...q.cita.map(c => c.texto)];
+    const faltan = (texto, ...opciones) => { const hay = new Set(cifras([...base, ...opciones].join(" "))); return cifras(texto).filter(n => !hay.has(n)); };
+    const sueltas = [...faltan([q.whyCorrect, q.pearl, q.trap].join(" "), q.options[q.correct]),
+      ...(q.porOpcion || []).flatMap((t, i) => faltan(t, q.options[i], q.options[q.correct]))];
+    return sueltas.length ? [`${q.id}: ${[...new Set(sueltas)].join(" ")}`] : [];
+  });
+  expect(mal).toEqual([]);
+  expect(casos.filter(q => !q.porOpcion).map(donde), "a un caso auditado le falta porOpcion").toEqual([]);
+});
+
+test("en los casos auditados, ninguna opción trae pegada su justificación", () => {
+  const coletilla = /(^|[\s,;])(porque|pues|ya que|dado que|puesto que|debido a|como si|como (en|tras) )/i;
+  const malas = todos("casos").filter(c => AUDITADOS.includes(String(c.id)))
+    .flatMap(c => c.options.filter(o => coletilla.test(o)).map(o => `${c.id}: ${o}`));
+  expect(malas).toEqual([]);
+});
+
+test("la cola de auditoría no repite casos ya auditados y contiene todos los de fuentes solo en resumen", () => {
+  const cola = require("../tools/auditoria/por-auditar.json").ids;
+  expect(cola.filter(id => AUDITADOS.includes(id))).toEqual([]);
+  expect(SOLO_RESUMEN_PENDIENTES.filter(id => !cola.includes(id))).toEqual([]);
+});
+
+test("las citas no traen escapes de formato (una barra invertida antes de un signo)", () => {
+  const mal = visibles("casos").filter(x => (x.cita || []).some(c => /\\[<>]/.test(c.texto))).map(donde);
+  expect(mal).toEqual([]);
 });
 
 test("en una especialidad verificada, también las fichas y tarjetas visibles traen su cita y la fecha", () => {

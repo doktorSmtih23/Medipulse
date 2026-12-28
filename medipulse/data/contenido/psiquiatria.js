@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-27",
   "casos": [
     {
       "id": "psq-c01",
@@ -3813,6 +3813,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c121",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Depresión mayor · recaída frente a síntomas de suspensión",
  "difficulty": "residencia",
@@ -3848,6 +3849,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c122",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Depresión mayor · síntoma de suspensión más frecuente",
  "difficulty": "basica",

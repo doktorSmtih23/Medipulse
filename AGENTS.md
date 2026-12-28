@@ -182,6 +182,7 @@ Reglas:
 - **`"estado": "pendiente"`** saca un ítem de la app sin borrarlo (sin verificar o fuera de la demostración). Se conserva su id para no perder el progreso; al verificarlo se quita el campo.
 - **Sin topes por especialidad, pero con control de peso:** `npm run peso` muestra cuánto pesa el contenido de cada especialidad y cuántos casos caben. El archivo único (`tools/un-archivo.js`) lleva solo las 4 básicas (paquete `starter`; con `--completo`, todo) y no incluye las fuentes que nada cita y tiene un límite de 1,6 MiB (`tests/vista-previa.spec.js`). El otro límite son unos 3 MB de contenido, desde donde conviene cargar cada especialidad solo cuando se abre. El progreso del usuario vive en localStorage (unos 5 MB): desde 3,5 MB Hoy avisa (`ESPACIO_AVISO`, js/estado.js).
 - `npm test` valida todo esto (`tests/contenido.spec.js`): formato, fuentes, ids repetidos o desaparecidos y posición de las respuestas.
+- **Auditar casos existentes:** sigue [docs/AUDITORIA_CASOS.md](docs/AUDITORIA_CASOS.md) completo, caso por caso.
 
 ## Cómo integrar código hecho en otra IA (por ejemplo, Gemini)
 
