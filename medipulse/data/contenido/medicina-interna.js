@@ -17007,24 +17007,40 @@ MP_CONTENIDO.agregar({
   "PET-CT de cuerpo entero",
   "Colonoscopia total",
   "Resonancia de mama",
-  "Tomografía de tórax"
+  "Marcador CA 15-3 en suero"
  ],
  "correct": 2,
- "whyCorrect": "Una metástasis axilar de adenocarcinoma en una mujer se considera de origen mamario hasta demostrar lo contrario. Si la mamografía es negativa, la resonancia puede mostrar un tumor oculto en cerca de 70 % de los casos.",
+ "whyCorrect": "En una mujer, una adenopatía axilar con adenocarcinoma debe hacer sospechar cáncer de mama. Si la mamografía es negativa, la resonancia puede mostrar un tumor oculto en hasta 72 % de los casos.",
  "pearl": "Se trata con intención curativa, como un cáncer de mama en estadio II.",
  "trap": "Tratarla como enfermedad metastásica incurable.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "Si la mamografía es negativa, se recomienda una resonancia magnética (RM) de mama"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "Mujer con adenopatía axilar Hay que diferenciarlo de la masa axilar. En el abordaje diagnóstico de la adenopatía axilar, siempre se debe llevar a sospechar cáncer de mama (72 % de los casos), bien sea ipsilateral o hasta en un 40 % de los casos, contralateral."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "El pronóstico corresponde a un carcinoma estadio II de mama, y tratamiento con intención curativa (21)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 72",
+   "texto": "En CUP extracervical, los estudios no han demostrado su superioridad vs. el estándar de referencia (TAC contrastada), con tasas de detección entre el 28 % y el 41 %, por lo que no está recomendado"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 74",
+   "texto": "evitando decisiones diagnósticas o terapéuticas sin confirmación histológica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no es el estudio de elección en este caso.",
+  "No: fuera del cuello no supera a la tomografía.",
   "No: la inmunohistoquímica no apunta al colon.",
   "Correcta: busca un tumor de mama oculto.",
-  "No: no es sensible para un tumor de mama oculto."
+  "No: no localiza el tumor ni reemplaza la imagen."
  ]
 },
 {
@@ -17037,7 +17053,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Adenocarcinoma de pulmón",
   "Adenocarcinoma de mama",
-  "Carcinoma de tiroides",
+  "Carcinoma de riñón",
   "Adenocarcinoma de colon"
  ],
  "correct": 3,
@@ -17048,13 +17064,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "CK7 -, CK20 +, CDX2 +, característico de cáncer colorrectal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "Con TTF-1 +, CK7 +, CK20 -."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "Una tinción positiva para CEA, CK7, ER/PR y mamaglobina, junto con negatividad para CK20 y TTF1, sugiere un origen mamario."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "Los esquemas de tratamiento recomendados son similares al cáncer colorrectal metastásico, con respuestas similares en estudios retrospectivos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 71",
+   "texto": "colonoscopia indiscriminada en todo paciente con CUP, con apenas un 1.8 % de detección de cáncer de colon y unos riesgos no menores (perforación colónica)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es TTF-1 y CK7 positivo, con CK20 negativo.",
   "No: es CK7 positivo y CK20 negativo.",
-  "No: no expresa CDX2 ni CK20.",
+  "No: este perfil es el descrito para el colorrectal.",
   "Correcta: es el perfil característico."
  ]
 },
@@ -17066,10 +17098,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 62 años, fumador, con un ganglio cervical alto. La biopsia informa <span class='hy'>carcinoma escamocelular</span>. La resonancia de cabeza y cuello, la nasofibrolaringoscopia, la endoscopia alta y la broncoscopia no muestran el primario. ¿Qué estudio sigue?",
  "options": [
-  "Colonoscopia total",
-  "Gammagrafía ósea",
+  "Colonoscopia con biopsias",
+  "PET-CT con galio-68",
   "PET-CT con FDG",
-  "Marcadores tumorales"
+  "Panendoscopia con amigdalectomía"
  ],
  "correct": 2,
  "whyCorrect": "En la adenopatía cervical escamocelular el PET-CT sí es útil, con una detección muy alta. Se hace cuando los estudios de cabeza y cuello no encuentran el origen.",
@@ -17083,14 +17115,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "Si persiste la incertidumbre, proceder con PET-FDG"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
+   "texto": "Si tras estos estudios no se identifica el tumor primario, se debe realizar una panendoscopia con biopsias dirigidas de la nasofaringe, hipofaringe y orofaringe, además de una amigdalectomía bilateral"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
+   "texto": "el estudio más sensible es el PET- CT, con el radiotrazador 68Ga (68Ga- DOTATATE PET/CT), que se une a las células que expresan el receptor de somatostatina"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el origen esperado está en cabeza y cuello.",
-  "No: no busca el tumor primario.",
-  "Correcta: es el paso siguiente en este escenario.",
-  "No: no localizan el tumor escamocelular."
+  "No: ese trazador es para tumores neuroendocrinos.",
+  "Correcta: es el paso que sigue en este orden.",
+  "No: se hace si el PET-CT tampoco encuentra el primario."
  ]
 },
 {
@@ -17101,27 +17141,43 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 24 años con disnea y dolor lumbar. Tiene <span class='hy'>masas en el mediastino y el retroperitoneo, con β-hCG y alfafetoproteína muy altas</span>. Los testículos son normales. La biopsia informa carcinoma pobremente diferenciado. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Linfoma de Hodgkin",
+  "Linfoma",
   "Tumor germinal extragonadal",
-  "Carcinoma tímico",
-  "Sarcoma retroperitoneal"
+  "Carcinoma neuroendocrino de alto grado",
+  "Sarcoma"
  ],
  "correct": 1,
- "whyCorrect": "Un hombre joven con un carcinoma pobremente diferenciado en la línea media y con β-hCG y alfafetoproteína altas tiene un tumor germinal extragonadal hasta demostrar lo contrario.",
+ "whyCorrect": "En un hombre joven con un carcinoma pobremente diferenciado en la línea media y con β-hCG y alfafetoproteína altas se debe sospechar un tumor germinal extragonadal.",
  "pearl": "Es candidato a quimioterapia con platinos y tiene buen pronóstico.",
  "trap": "Tratarlo como un primario desconocido de mal pronóstico.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "En hombres jóvenes, con carcinoma pobremente diferenciado con compromiso de adenopatías mediastinales y retroperitoneo, se debe sospechar tumor de células germinales extragonadal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 75",
+   "texto": "si CD45 es positivo — linfoma. Si S100 y HMB-45 son positivos — melanoma. Si vimentina es positiva — sarcoma. Si AE1-AE3 es positivo —> carcinoma, continuar con el paso 2."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 73",
+   "texto": "Alfafetoproteína (AFP) Cáncer hepatocelular, tumores de células germinales Gonadotropina coriónica humana (hCG) Tumores de células germinales, coriocarcinoma"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
+   "texto": "En el caso de alto grado, su comportamiento es agresivo, similar al carcinoma de células pequeñas de pulmón, con compromiso diseminado, comúnmente adenopatías retroperitoneales y mediastino."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
+   "texto": "Clásicamente, presentan elevación de bHCG y AFP. Candidatos a Qt con platinos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no eleva estos dos marcadores.",
+  "No: se identifica con CD45 y no es un carcinoma.",
   "Correcta: edad, línea media y marcadores coinciden.",
-  "No: no explica las masas retroperitoneales ni los marcadores.",
-  "No: no eleva estos dos marcadores."
+  "No: no explica la β-hCG y la alfafetoproteína tan altas.",
+  "No: se identifica con vimentina y no es un carcinoma."
  ]
 },
 {
@@ -17145,9 +17201,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "En pacientes con adenocarcinoma y lesiones blásticas óseas siempre se debe medir el antígeno específico de próstata"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 73",
+   "texto": "Antígeno prostático específico (PSA) Cáncer de próstata CA-125 Cáncer de ovario CA 19-9 Cáncer pancreático, cáncer gastrointestinal Antígeno carcinoembrionario (CEA) Cáncer colorrectal, adenocarcinomas Alfafetoproteína (AFP) Cáncer hepatocelular, tumores de células germinales Gonadotropina coriónica humana (hCG) Tumores de células germinales, coriocarcinoma CA 15-3 Cáncer de mama Calcitonina Carcinoma medular de tiroides"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "Tener en cuenta posibles falsos positivos: hiperplasia prostática benigna, trauma e infecciones."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: orienta a páncreas o vía digestiva.",
   "No: orienta a hígado o tumor germinal.",
@@ -17161,29 +17225,45 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Cáncer de primario desconocido: biopsia sin tumor",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 65 años con masa retroperitoneal de 9 cm y adenopatías inguinales de 3 cm. La biopsia de la masa informa <span class='hy'>solo tejido necrótico, sin células tumorales</span>. La sospecha de cáncer es alta. ¿Qué haces?",
+ "vignette": "Mujer de 65 años con una masa retroperitoneal de difícil acceso y adenopatías inguinales de 3 cm. La biopsia de la masa informa <span class='hy'>solo tejido necrótico, sin células tumorales</span>. La sospecha de cáncer es alta. ¿Qué haces?",
  "options": [
-  "Descartar cáncer y hacer control",
-  "Repetirla en una lesión accesible",
-  "Iniciar quimioterapia empírica",
-  "Pedir una secuenciación genética"
+  "Biopsia líquida en sangre",
+  "Escisión de un ganglio inguinal",
+  "Nueva punción en el mismo sitio",
+  "Secuenciación genética de la muestra"
  ],
  "correct": 1,
- "whyCorrect": "Una biopsia con necrosis no descarta el cáncer: indica una muestra poco representativa. Se repite en la lesión más grande, accesible y sospechosa; aquí, un ganglio inguinal.",
+ "whyCorrect": "Una biopsia con necrosis no descarta el cáncer: indica una muestra poco representativa. Se repite en una lesión accesible y sospechosa; aquí, un ganglio inguinal.",
  "pearl": "Si dos biopsias fallan, ayuda la evaluación rápida por el patólogo durante el procedimiento.",
  "trap": "Tomar una biopsia negativa como prueba de que no hay tumor.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido",
    "texto": "se recomienda repetir la biopsia, eligiendo la lesión más grande, accesible y con características altamente sospechosas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "Una de las principales razones de una biopsia negativa es la selección inadecuada del sitio de muestreo, lo que puede llevar a obtener tejido no representativo o predominantemente necrótico."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "Si el problema radica en una muestra insuficiente, que no permite análisis inmunohistoquímico, se debe considerar una biopsia con aguja gruesa, guiada por imagen, o si la lesión es accesible, una biopsia escisional o quirúrgica, especialmente en ganglios linfáticos sospechosos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "la biopsia líquida (ADN tumoral circulante), útil cuando la obtención de tejido no es viable"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "Cuando dos biopsias consecutivas no logran establecer el diagnóstico histológico, es crucial garantizar la calidad de la muestra. Una estrategia útil es la evaluación rápida en el sitio, en la que el patólogo examina el tejido durante el procedimiento, confirmando que es suficiente y contiene células tumorales antes de su procesamiento"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la muestra no fue representativa.",
-  "Correcta: hay que obtener tejido viable.",
-  "No: falta la confirmación histológica.",
-  "No: no sirve sin tejido tumoral adecuado."
+  "No: se considera cuando no es viable obtener tejido.",
+  "Correcta: es una lesión accesible y sospechosa.",
+  "No: ese sitio dio tejido no representativo.",
+  "No: la muestra no tiene células tumorales."
  ]
 },
 {
