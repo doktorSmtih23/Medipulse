@@ -15,7 +15,8 @@ Toma fuentes completas, primero las que solo se leyeron en resumen.
 
 - Orden de búsqueda: Drive del autor, PubMed Central, la revista o la entidad que publica la guía.
 - Un archivo `<src>.txt` por fuente en una carpeta **fuera del repositorio** (es público y los textos tienen derechos de autor).
-- Se lee entero. Si solo se consigue el resumen, o una parte, se dice; lo que no se pueda citar literal no se afirma.
+- Se leen completas las secciones que tratan lo que pregunta cada caso (un artículo corto, entero) y al entregar se dice
+  qué se leyó. Si solo se consigue el resumen o una parte del documento, se dice; lo que no se pueda citar literal no se afirma.
 - Sin documento: el caso queda `"estado": "pendiente"` y la fuente va a la lista que se le pide al autor.
 
 ## 3. Revisar cada caso
@@ -71,8 +72,8 @@ npm test
 npm run revisar
 ```
 
-Las pruebas exigen, en todo caso auditado: cifras con respaldo, `porOpcion`, fuente leída completa, citas sin
-escapes. La herramienta de citas comprueba que cada frase esté en el documento.
+Las pruebas exigen, en todo caso auditado: cifras con respaldo, `porOpcion`, fuente que no sea de solo resumen,
+citas sin escapes. La herramienta de citas comprueba que cada frase esté en el documento.
 
 ## 5. Segundo par de ojos
 
