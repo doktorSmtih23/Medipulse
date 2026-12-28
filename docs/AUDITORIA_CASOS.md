@@ -11,6 +11,14 @@ node tools/auditoria/bloque.js
 
 Toma fuentes completas, primero las que solo se leyeron en resumen.
 
+**Tamaño del bloque: 100.** Sube a 150 (`node tools/auditoria/bloque.js 150`) solo cuando dos bloques seguidos
+lleguen al revisor (paso 5) con fallos en 5 de cada 100 casos o menos, y vuelve a 100 si uno pasa de 10. Cada
+bloque anota aquí con cuántos llegó:
+
+| Bloque | Casos | Con fallos al llegar al revisor |
+|---|---|---|
+| 1 | 97 | 31 |
+
 ## 2. Conseguir el documento completo de cada fuente
 
 - Orden de búsqueda: Drive del autor, PubMed Central, la revista o la entidad que publica la guía.
