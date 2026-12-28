@@ -16122,9 +16122,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP",
    "texto": "es indispensable la vigilancia hemodinámica continua"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
+   "texto": "inicio de anticoagulación con heparinas de bajo peso molecular (HBPM), ajustadas a peso o heparina no fraccionada (HNF) por normograma"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
+   "texto": "estudios han mostrado que el riesgo de sangrado mayor, predominantemente en el sistema nervioso central, sobrepasa el beneficio de su uso, en comparación con el uso de anticoagulación únicamente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
+   "texto": "indicaciones como deterioro clínico o no mejoría con manejo inicial (48-72 horas)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: anticoagular y vigilar de cerca.",
   "No: se reserva para la inestabilidad hemodinámica.",
@@ -16140,27 +16152,43 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 47 años, activa y sin cáncer. Una tomografía muestra <span class='hy'>una sola embolia subsegmentaria</span>. Satura 98 %, tiene troponina normal y el Doppler de piernas no muestra trombosis. No tiene factores de riesgo de recurrencia. ¿Qué conducta es apropiada?",
  "options": [
-  "Anticoagular por 6 meses",
-  "Implantar un filtro de vena cava",
-  "Vigilar sin anticoagular",
-  "Anticoagular en forma indefinida"
+  "Apixabán durante 3 meses",
+  "Apixabán sin fecha de suspensión",
+  "Observación con Doppler seriado",
+  "Alta sin anticoagular ni Doppler"
  ],
  "correct": 2,
- "whyCorrect": "En la embolia subsegmentaria aislada, sin trombosis venosa profunda y con bajo riesgo de recurrencia, la vigilancia clínica puede ser apropiada. La recurrencia y el sangrado son similares con o sin anticoagulación.",
- "pearl": "Si hay cáncer, trombosis de las piernas o movilidad reducida, se prefiere anticoagular.",
+ "whyCorrect": "En la embolia subsegmentaria aislada, sin trombosis venosa profunda y con bajo riesgo de recurrencia, la vigilancia clínica con Doppler seriado puede ser apropiada. La recurrencia y el sangrado son similares con o sin anticoagulación.",
+ "pearl": "Con alto riesgo de recurrencia se recomienda anticoagular: pesan el cáncer, la trombosis venosa y la movilidad reducida.",
  "trap": "Anticoagular por reflejo, sin pesar el riesgo de sangrado.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP",
    "texto": "en pacientes con TEPss aislado y bajo riesgo de recurrencia, la vigilancia clínica puede ser apropiada"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 213",
+   "texto": "Los resultados mostraron tasas de recurrencia de ETEV y de sangrado mayor similares entre ambos grupos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 213",
+   "texto": "mientras que en aquellos con alto riesgo, se recomienda la anticoagulación (9)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 213",
+   "texto": "La decisión de anticoagular a pacientes con TEPss debe individualizarse, considerando factores como la presencia de TVP concomitante, antecedentes de cáncer, movilidad reducida y otros factores de riesgo para ETEV."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 214",
+   "texto": "lo más adecuado era considerar, desde el inicio, observación clínica sin anticoagulación y realizar ecografía Doppler venoso seriado de miembros inferiores."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el riesgo de recurrencia es bajo.",
-  "No: no hay trombosis ni contraindicación para anticoagular.",
+  "No: no hay motivo para una terapia indefinida.",
   "Correcta: es de bajo riesgo y sin trombosis en piernas.",
-  "No: no hay motivo para una terapia indefinida."
+  "No: la observación exige vigilar las piernas."
  ]
 },
 {
@@ -16178,15 +16206,31 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "En pacientes estables y con sPESI de 0 no hay evidencia de que la ecocardiografía de rutina mejore los resultados. Se asocia con más trombólisis, más ingresos a cuidado intensivo y mayor costo.",
- "pearl": "Con un sPESI de 1 o más sí se evalúan el ventrículo derecho y la troponina.",
+ "pearl": "Con un sPESI de 1 o más conviene evaluar el ventrículo derecho y la troponina.",
  "trap": "Pedir el examen a todo paciente con embolia pulmonar.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP",
    "texto": "se debe tener un uso selectivo de la ecocardiografía, en lugar de rutina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 217",
+   "texto": "(sPESI ≥1) debería llevar al médico a considerar evaluar la presencia de disfunción del VD y de elevación de los marcadores de isquemia miocárdica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 218",
+   "texto": "se evidenció que estos pacientes tenían mayor probabilidad de recibir tratamiento trombolítico sistémico y de presentar una hemorragia mayor. También se asoció con un aumento en las tasas de ingreso a la unidad de cuidados intensivos, en la duración de la estancia hospitalaria y los costos fueron significativamente superiores en los hospitales con altas tasas de ecocardiograma"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 219",
+   "texto": "reservar el uso de ecocardiografía y biomarcadores para pacientes con comorbilidades que puedan tener mayor riesgo de mortalidad."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 217",
+   "texto": "podría considerarse el alta temprana sin necesidad de más pruebas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: retrasa el tratamiento y no cambia la conducta.",
   "Correcta: el uso debe ser selectivo.",
@@ -16209,15 +16253,19 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "El apixabán se inicia con 10 mg cada 12 horas durante 7 días y sigue con 5 mg cada 12 horas. Como hubo un factor provocador mayor y transitorio, se da por 3 meses.",
- "pearl": "El periodo de 21 días corresponde al rivaroxabán.",
+ "pearl": "Antes de anticoagular se descarta una contraindicación absoluta.",
  "trap": "Omitir la dosis inicial más alta.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP",
    "texto": "apixaban 10 mg cada 12 horas, por 7 días, y luego, 5 mg cada 12 horas, por 3 meses, por tratarse de un factor provocador transitorio mayor"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
+   "texto": "debido a que no se cuenta con una contraindicación absoluta para su inicio"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: falta la dosis inicial más alta.",
   "No: es la mitad de la dosis que corresponde.",
@@ -16236,7 +16284,7 @@ MP_CONTENIDO.agregar({
   "Ferropenia absoluta",
   "Ferropenia funcional",
   "Sobrecarga de hierro",
-  "Reservas de hierro normales"
+  "Déficit aislado de eritropoyetina"
  ],
  "correct": 1,
  "whyCorrect": "Hay hierro almacenado, pero no está disponible para formar glóbulos rojos. La inflamación eleva la hepcidina, que bloquea la absorción y la salida del hierro de los depósitos.",
@@ -16246,14 +16294,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "a pesar de depósitos adecuados de hierro (ferritina > 100), este no está disponible para la eritropoyesis"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "definida por una ferritina <100 ng/mL y un índice de saturación de transferrina (IST) <20 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "La hepcidina, una proteína reguladora sintetizada en el hígado, limita la absorción intestinal de hierro y su liberación desde el sistema reticuloendotelial, afectando la disponibilidad de hierro para la médula ósea."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "Se debe evitar la suplementación si la ferritina es ≥700 ng/mL o IST ≥40 %."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: requiere ferritina menor de 100 ng/mL.",
-  "Correcta: ferritina adecuada con saturación baja.",
-  "No: la saturación estaría alta.",
-  "No: la saturación baja indica falta de hierro disponible."
+  "Correcta: ferritina mayor de 100 con saturación baja.",
+  "No: ni la ferritina ni la saturación llegan a esos valores.",
+  "No: la saturación baja muestra que falta hierro disponible."
  ]
 },
 {
@@ -16265,7 +16325,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 58 años con enfermedad renal crónica G4, sin diálisis, con fatiga leve. Hb 10,8 g/dL, <span class='hy'>ferritina 48 ng/mL e índice de saturación 11 %</span>. Vitamina B12 y folato normales. ¿Qué inicias?",
  "options": [
   "Eritropoyetina subcutánea",
-  "Transfusión de glóbulos rojos",
+  "Inhibidor del factor inducible por hipoxia",
   "Suplemento de hierro",
   "Darbepoetina y ácido fólico"
  ],
@@ -16281,12 +16341,20 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "en pacientes con hemoglobina inferior a 10 g/dL"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 341",
+   "texto": "antes de iniciar HIF, se deben corregir las causas tratables de la anemia."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "En estadios de ERC 1 al 4, se puede utilizar hierro oral en pulsos cada 48 horas, para evitar picos de hepcidina."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la Hb es mayor de 10 g/dL y falta hierro.",
-  "No: se reserva para cuando otros tratamientos fallan.",
+  "No: antes se corrigen las causas tratables.",
   "Correcta: corrige la causa presente.",
   "No: el folato es normal y falta hierro."
  ]
@@ -16297,29 +16365,33 @@ MP_CONTENIDO.agregar({
  "topic": "Nefrología · Enfermedad renal crónica: límite de hemoglobina",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Un paciente con enfermedad renal crónica recibe <span class='hy'>eritropoyetina</span>. ¿Por debajo de qué valor se debe mantener la hemoglobina durante el tratamiento?",
+ "vignette": "Un paciente con enfermedad renal crónica, sin diálisis, recibe <span class='hy'>eritropoyetina</span>. ¿Por debajo de qué valor se debe mantener la hemoglobina durante el tratamiento?",
  "options": [
   "9,5 g/dL",
   "10,5 g/dL",
   "11,5 g/dL",
-  "13,5 g/dL"
+  "12,5 g/dL"
  ],
  "correct": 2,
- "whyCorrect": "Durante el tratamiento de mantenimiento la hemoglobina debe quedar por debajo de 11,5 g/dL. Llevarla a valores normales aumenta el riesgo del tratamiento sin dar más beneficio.",
+ "whyCorrect": "En quien no está en diálisis y recibe un estimulante de la eritropoyesis, la hemoglobina se debe mantener por debajo de 11,5 g/dL.",
  "pearl": "Si llega a 12 o 13 g/dL, el medicamento se debe suspender.",
  "trap": "Buscar una hemoglobina normal, como en otras anemias.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "Se debe mantener la hemoglobina por debajo de 11.5 g/dL"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "evitando sobrepasar cifras de 12 a 13 g/dL, momento en el que se debería suspender."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es más bajo que el límite recomendado.",
   "No: es más bajo que el límite recomendado.",
   "Correcta: es el límite de mantenimiento.",
-  "No: supera el valor en que se debe suspender."
+  "No: supera el límite para quien no está en diálisis."
  ]
 },
 {
@@ -16330,10 +16402,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 63 años con enfermedad renal crónica G3b, albuminuria grave y falla cardíaca, en losartán. En dos controles el <span class='hy'>potasio es de 5,7 mEq/L</span>; el ECG es normal y ya sigue la dieta. ¿Qué haces?",
  "options": [
-  "Agregar un quelante y mantener losartán",
-  "Suspender losartán en forma definitiva",
-  "Cambiar losartán por enalapril",
-  "Iniciar diálisis de forma programada"
+  "Quelante y mantener el losartán",
+  "Quelante y suspender el losartán",
+  "Gluconato de calcio intravenoso",
+  "Insulina rápida con dextrosa"
  ],
  "correct": 0,
  "whyCorrect": "En la hipercalemia crónica se prefiere un quelante nuevo, como patiromer o ciclosilicato de zirconio, para poder mantener el bloqueo del sistema renina-angiotensina y su beneficio cardiovascular.",
@@ -16343,14 +16415,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "debe procurarse mantener la medicación mediante el uso de intercambiadores de potasio"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 337",
+   "texto": "gluconato de calcio (1 g IV en 10 minutos) para estabilizar la membrana celular."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 337",
+   "texto": "Medidas temporales para reducir el potasio sérico: ○ Insulina rápida (10 U IV) + dextrosa (25 g IV), para evitar hipoglucemia."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 338",
+   "texto": "En la actualidad, se prefieren los quelantes de potasio de última generación, como el partiromer y el ciclosilicato de zirconio sódico, debido a su mejor perfil de seguridad gastrointestinal y su más rápido inicio de acción."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 338",
+   "texto": "Poliestireno sulfonato de calcio: 15 g 3-4 veces al día (reservar su uso para cuando no estén disponibles las nuevas resinas)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: controla el potasio y conserva el beneficio.",
-  "No: se pierde la protección cardiovascular.",
-  "No: también eleva el potasio.",
-  "No: es para casos refractarios o falla renal grave."
+  "No: se pierde el beneficio cardiovascular.",
+  "No: estabiliza la membrana en la urgencia, y el ECG es normal.",
+  "No: es una medida temporal para la urgencia."
  ]
 },
 {
@@ -16361,27 +16449,35 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 66 años en hemodiálisis que recibe calcitriol y cinacalcet. La <span class='hy'>hormona paratiroidea bajó hasta el límite inferior del valor de referencia</span>. El calcio está en el límite alto. ¿Qué haces?",
  "options": [
-  "Mantener ambos medicamentos",
-  "Subir el calcitriol",
-  "Subir el cinacalcet",
-  "Reducir la supresión"
+  "Mantener ambos en su dosis",
+  "Cambiar cinacalcet por más calcitriol",
+  "Cambiar calcitriol por más cinacalcet",
+  "Reducir la dosis de ambos"
  ],
  "correct": 3,
  "whyCorrect": "En diálisis la hormona paratiroidea se mantiene entre 2 y 9 veces el valor de referencia. Un valor tan bajo indica sobresupresión, con riesgo de hueso adinámico.",
- "pearl": "La biopsia ósea es el estándar de oro, pero la decisión suele tomarse con el laboratorio.",
+ "pearl": "La biopsia ósea es el estándar de oro del diagnóstico histológico.",
  "trap": "Buscar una hormona paratiroidea normal en un paciente en diálisis.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "Mantener entre 2 y 9 veces el valor de referencia de la PTH en pacientes en diálisis. Siempre evitar su sobresupresión por riesgo de hueso adinámico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 343",
+   "texto": "Biopsia ósea: estándar de oro para el diagnóstico histológico mediante tinción de tetraciclina."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 342",
+   "texto": "Asimismo, la reducción en la producción de calcitriol afecta la absorción de calcio, perpetuando la hipocalcemia."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la hormona ya está por debajo de la meta.",
-  "No: la suprime más y sube el calcio.",
-  "No: la suprime más.",
-  "Correcta: hay riesgo de hueso adinámico."
+  "No: la seguiría suprimiendo y el calcio está alto.",
+  "No: la seguiría suprimiendo.",
+  "Correcta: evita la sobresupresión y el hueso adinámico."
  ]
 },
 {
@@ -16393,9 +16489,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 70 años con enfermedad renal crónica G4 y falla cardíaca, con edema importante y buena diuresis residual. Recibe <span class='hy'>furosemida a la dosis máxima tolerada</span> y sigue congestionado, con sodio urinario de 28 mEq/L. ¿Cuál es el siguiente paso?",
  "options": [
   "Agregar una tiazida o acetazolamida",
-  "Cambiar a espironolactona sola",
+  "Cambiar la furosemida por otro de asa",
   "Iniciar ultrafiltración de urgencia",
-  "Agregar solución salina hipertónica"
+  "Restringir el agua y esperar respuesta"
  ],
  "correct": 0,
  "whyCorrect": "No logra la euvolemia con la dosis máxima de un diurético de asa, es decir, tiene resistencia. Se combina con una tiazida o con acetazolamida para bloquear otro segmento de la nefrona.",
@@ -16405,14 +16501,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "la terapia descongestiva usualmente se realiza combinando un diurético de asa con uno tiazídico o con acetazolamida"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
+   "texto": "Sin embargo, en ocasiones se requiere la combinación de diferentes terapias diuréticas para alcanzar la descongestión deseada de manera eficiente, debido a la resistencia a los diuréticos de asa."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
+   "texto": "La diuresis y el sodio urinario superior a 50 meq/l en orina ocasional son marcadores de respuesta."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
+   "texto": "En casos refractarios, se debe considerar la ultrafiltración como terapia avanzada de descongestión."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
+   "texto": "El objetivo del tratamiento es la descongestión temprana, empleando diuréticos en pacientes con función renal residual y terapias avanzadas de ultrafiltración en casos refractarios, guiadas por monitorización intradialítica."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es el paso siguiente a la dosis máxima.",
-  "No: sola es insuficiente y eleva el potasio.",
+  "No: ante la resistencia se combinan diuréticos.",
   "No: se reserva para el caso refractario.",
-  "No: no es la conducta descrita ante la resistencia."
+  "No: sigue congestionado y falta intensificar la descongestión."
  ]
 },
 {
@@ -16423,10 +16535,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "A un paciente con enfermedad renal crónica G3 le indicas hierro oral <span class='hy'>cada 48 horas en lugar de cada día</span>. ¿Cuál es la razón?",
  "options": [
-  "Reducir el riesgo de hipotensión",
+  "Disminuir el estreñimiento y las náuseas",
   "Evitar los picos de hepcidina",
-  "Prevenir la sobrecarga hepática",
-  "Retrasar el vaciamiento gástrico"
+  "Impedir que la ferritina pase de 700",
+  "Igualar la absorción del hierro intravenoso"
  ],
  "correct": 1,
  "whyCorrect": "Cada dosis de hierro eleva la hepcidina, que bloquea la absorción intestinal de la siguiente. Al espaciar las dosis se evita ese pico.",
@@ -16436,14 +16548,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
    "texto": "se puede utilizar hierro oral en pulsos cada 48 horas, para evitar picos de hepcidina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "La hepcidina, una proteína reguladora sintetizada en el hígado, limita la absorción intestinal de hierro y su liberación desde el sistema reticuloendotelial, afectando la disponibilidad de hierro para la médula ósea."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "Se debe evitar la suplementación si la ferritina es ≥700 ng/mL o IST ≥40 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "Se prefiere el hierro parenteral en pacientes en hemodiálisis, por su mejor absorción y menor incidencia de efectos adversos gastrointestinales."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la hipotensión se asocia con el hierro intravenoso.",
+  "No: la razón descrita es otra, la hepcidina.",
   "Correcta: la hepcidina limita la absorción.",
-  "No: no es el motivo del intervalo.",
-  "No: el hierro no se espacia por ese motivo."
+  "No: ese valor lleva a suspender el hierro, no a espaciarlo.",
+  "No: el intervalo busca evitar el pico de hepcidina."
  ]
 },
 {
