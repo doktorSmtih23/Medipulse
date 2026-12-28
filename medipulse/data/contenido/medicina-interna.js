@@ -14924,29 +14924,41 @@ MP_CONTENIDO.agregar({
  "topic": "Reumatología · Fenómeno de Raynaud: señales de causa secundaria",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Cuatro personas tienen dedos que cambian a blanco y azul con el frío. ¿En cuál es <span class='hy'>más probable una causa secundaria</span>?",
+ "vignette": "Cuatro mujeres tienen dedos que cambian de color con el frío. ¿En cuál es <span class='hy'>más probable una causa secundaria</span>?",
  "options": [
-  "Mujer de 19, simétrico y sin dolor",
-  "Mujer de 24, con madre afectada",
-  "Mujer de 22, respeta los pulgares",
-  "Mujer de 46, afecta los pulgares"
+  "28 años, simétrico y con madre afectada",
+  "24 años, con ataques por estrés",
+  "26 años, con fases blanca, azul y roja",
+  "25 años, con cambios en los pulgares"
  ],
  "correct": 3,
- "whyCorrect": "El inicio después de los 40 años y el compromiso del pulgar sugieren una causa secundaria. También la asimetría, el dolor y las úlceras.",
- "pearl": "El Raynaud primario suele empezar antes de los 30, ser simétrico y respetar el pulgar.",
- "trap": "Dar por primario un Raynaud que empieza en la edad madura.",
+ "whyCorrect": "En el Raynaud primario no es usual que cambie el pulgar. Si lo hace, probablemente hay daño estructural de la microcirculación y una causa secundaria.",
+ "pearl": "El Raynaud primario suele empezar antes de los 30 años, ser simétrico y no dejar lesiones.",
+ "trap": "Dar por primario un Raynaud solo porque la paciente es joven.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "La presencia de cambios en dicho artejo probablemente refleja daños estructurales en la microcirculación y, consecuentemente, una causa secundaria."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 116",
+   "texto": "Este fenómeno se presenta con cambios en la coloración cutánea, bien sea trifásicos (palidez, cianosis y rubicundez) o bifásicos (palidez seguido de cianosis o rubicundez), y desencadenados usualmente por frío, estrés o estímulos repetitivos en los dedos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 117",
+   "texto": "Simetría: en la etiología primaria, la sintomatología es simétrica y predecible, y usualmente ocurre en los mismos dedos de ambas manos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 117",
+   "texto": "ya que entre el 30 % y el 50 % de los pacientes que presentan un Raynaud primario tienen antecedentes familiares en primer grado."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es el perfil típico del primario.",
-  "No: hasta la mitad de los primarios tiene familiares afectados.",
-  "No: respetar el pulgar apoya el primario.",
-  "Correcta: la edad y el pulgar sugieren causa secundaria."
+  "No: la simetría y los antecedentes familiares son propios del primario.",
+  "No: el estrés es un desencadenante habitual del fenómeno.",
+  "No: las tres fases son parte del fenómeno y no indican la causa.",
+  "Correcta: el pulgar rara vez se afecta en el primario."
  ]
 },
 {
@@ -14957,7 +14969,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 27 años con Raynaud primario. Evita el frío y usa guantes, pero <span class='hy'>sigue con varios episodios al día</span>. La presión es de 124/78 mmHg. ¿Qué medicamento inicias?",
  "options": [
-  "Propranolol",
+  "Losartán",
   "Sildenafil",
   "Amlodipino",
   "Iloprost"
@@ -14970,14 +14982,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "El manejo de primera línea farmacológico son los calcioantagonistas dihidropiridínicos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 126",
+   "texto": "Losartan 25-50 mg VO q24h. Iloprost 0.5-2 mcg/kg/min IV por 6-24h durante 2-5 días."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 127",
+   "texto": "El tratamiento del fenómeno de Raynaud se basa en el manejo médico no farmacológico, la educación del paciente y evitar desencadenantes."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: puede empeorar la vasoconstricción.",
-  "No: se deja para cuando falla la primera línea.",
+  "No: es una opción, pero no la primera línea.",
+  "No: es una opción, pero no la primera línea.",
   "Correcta: es de la primera línea.",
-  "No: es intravenoso y para casos graves."
+  "No: se da por vía intravenosa y no es la primera línea."
  ]
 },
 {
@@ -14988,10 +15008,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 43 años con Raynaud desde hace un año. Tiene los <span class='hy'>dedos hinchados</span>, sin piel dura, y ANA de 1:640. No tiene disnea ni reflujo. ¿Qué estudio sigue?",
  "options": [
-  "Capilaroscopia y anticuerpos",
-  "Biopsia de piel de los dedos",
-  "Repetir los ANA en un año",
-  "Arteriografía de las manos"
+  "Capilaroscopia y anticuerpos específicos",
+  "Tomografía de tórax de alta resolución",
+  "Manometría esofágica y función pulmonar",
+  "Complemento, anti-DNA y crioglobulinas"
  ],
  "correct": 0,
  "whyCorrect": "Raynaud con dedos hinchados o ANA positivos son banderas rojas de esclerosis sistémica muy temprana. Se piden anticuerpos específicos y videocapilaroscopia.",
@@ -15001,14 +15021,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "requieren la realización de anticuerpos específicos para esclerosis sistémica (anticentrómero, antitopoisomerasa I/SCL-70 y anti-RNA polimerasa III) y una videocapilaroscopia"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 122",
+   "texto": "En caso de que alguno de los anticuerpos sean positivos o de que la capilaroscopia resulte anormal, se debe realizar TAC de tórax de alta resolución (TACAR), pruebas de función pulmonar y manometría esofágica, para buscar hipotonía del esfínter esofágico inferior, incluso en pacientes asintomáticos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: permite un diagnóstico muy temprano.",
-  "No: no es necesaria en esta etapa.",
-  "No: pierde la oportunidad de un diagnóstico temprano.",
-  "No: no hay sospecha de oclusión de grandes vasos."
+  "No: sigue si los anticuerpos o la capilaroscopia salen alterados.",
+  "No: también sigue a un resultado alterado.",
+  "No: no estudian la esclerosis sistémica que sugieren los dedos hinchados."
  ]
 },
 {
@@ -15019,10 +15043,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Haces una videocapilaroscopia a una mujer con Raynaud. ¿Qué hallazgo tiene <span class='hy'>más peso para un patrón de esclerosis</span>?",
  "options": [
-  "Asas en forma de horquilla",
-  "Megacapilares",
-  "Un cruce entre capilares",
-  "Nueve capilares por milímetro"
+  "Asas con diámetro apical de 30 µm",
+  "Asas con diámetro apical de 55 µm",
+  "Densidad de 9 capilares por milímetro",
+  "Microhemorragias aisladas"
  ],
  "correct": 1,
  "whyCorrect": "Los megacapilares y la pérdida de densidad, con menos de 7 capilares por milímetro, son los marcadores de más peso.",
@@ -15032,14 +15056,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "megacapilares (distancia apical >50 ugm) y la pérdida de la densidad (<7 capilares por milímetro lineal)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 123",
+   "texto": "Las anormalidades se reportan para diferentes dominios: la densidad de capilares (lo normal es 7-20 capilares/mm lineal), el diámetro apical (debe ser menor de 20 micrómetros), la morfología (en forma de horquilla, con máximo dos cruces entre capilares y sin tortuosidad marcada) y las microhemorragias (deben estar ausentes)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es la forma normal.",
-  "Correcta: es un marcador de esclerosis.",
-  "No: hasta dos cruces es normal.",
-  "No: lo normal es de 7 a 20."
+  "No: supera lo normal, pero no llega a megacapilar.",
+  "Correcta: es un megacapilar, marcador de esclerosis.",
+  "No: está dentro de lo normal.",
+  "No: es anormal, pero no es de los marcadores de más peso."
  ]
 },
 {
@@ -15051,7 +15079,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 18 años con índice de masa corporal de 16 kg/m². Tiene las manos <span class='hy'>azules de forma permanente</span>, simétricas y sin dolor. No hay fases de palidez ni enrojecimiento, ni úlceras. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Fenómeno de Raynaud primario",
-  "Eritromelalgia",
+  "Síndrome benigno del dedo azul",
   "Enfermedad de Buerger",
   "Acrocianosis"
  ],
@@ -15063,13 +15091,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "la decoloración cianótica de los dedos. La presentación clásica es en una mujer joven con bajo índice de masa corporal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 124",
+   "texto": "Clínicamente, se manifiesta con los cambios en la coloración de forma más persistente (a diferencia del Raynaud, que son episódicos), simétricos e indoloros."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 124",
+   "texto": "Síndrome benigno del dedo azul (BBFS, por sus siglas en inglés) y síndrome de Achenbach: ambas entidades se refieren a decoloración o palidez/cianosis monofásica y benigna en los dedos. La diferencia entre ambos radica en que en el síndrome de Achenbach hay dolor con los cambios en la coloración, predominantemente en la cara volar, mientras que el síndrome benigno del dedo azul los cambios son anodinos. Estos fenómenos ocurren de forma más frecuente en pacientes mayores (alrededor de los sesenta años). Contrario al Raynaud, no afectan la punta de los dedos y no se desencadenan por cambios en la temperatura."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 123",
+   "texto": "tromboangeitis obliterante (enfermedad de Buerger), una vasculitis no ateroesclerótica típica de hombres jóvenes fumadores con claudicación en los dedos, trombosis superficial e isquemia crónica que amenaza la extremidad (úlceras y/o pérdida del tejido)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es episódico y tiene fases de color.",
-  "No: da enrojecimiento que empeora con el calor.",
-  "No: da dolor, isquemia y úlceras en fumadores.",
+  "No: es de personas mayores y no afecta la punta de los dedos.",
+  "No: es típica de hombres jóvenes fumadores, con isquemia y úlceras.",
   "Correcta: es persistente, simétrica e indolora."
  ]
 },
@@ -15084,7 +15124,7 @@ MP_CONTENIDO.agregar({
   "Fenómeno de Raynaud secundario",
   "Perniosis",
   "Eritromelalgia",
-  "Livedo reticularis"
+  "Síndrome de Achenbach"
  ],
  "correct": 2,
  "whyCorrect": "La eritromelalgia da enrojecimiento distal que empeora con el calor y mejora con el frío. Es lo contrario del Raynaud, y no tiene cambios secuenciales de color.",
@@ -15094,14 +15134,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
    "texto": "en la eritromelalgia no hay diferentes coloraciones secuenciales, empeora con el calor y mejora con el frío"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 124",
+   "texto": "La diferencia entre ambos radica en que en el síndrome de Achenbach hay dolor con los cambios en la coloración, predominantemente en la cara volar, mientras que el síndrome benigno del dedo azul los cambios son anodinos. Estos fenómenos ocurren de forma más frecuente en pacientes mayores (alrededor de los sesenta años). Contrario al Raynaud, no afectan la punta de los dedos y no se desencadenan por cambios en la temperatura."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 125",
+   "texto": "Perniosis o chilblains (sabañones): es una condición inflamatoria de la piel, caracterizada por presentar placas, pápulas y máculas eritematovioláceas localizadas en la región distal de los dedos, desencadenadas por el frío o ambientes húmedos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: empeora con el frío.",
+  "No: el Raynaud se desencadena con el frío y cambia de color por fases.",
   "No: la desencadenan el frío y la humedad.",
   "Correcta: el frío alivia y el calor empeora.",
-  "No: es una red violácea, sin dolor ni calor."
+  "No: da dolor con decoloración, sin relación con la temperatura."
  ]
 },
 {
@@ -15113,9 +15161,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 34 años con VIH y CD4 de 90, nunca tratada para tuberculosis. Tiene tos, fiebre y pérdida de peso. El Xpert Ultra en esputo informa <span class='hy'>trazas, resistencia a rifampicina indeterminada</span>. ¿Cómo procedes?",
  "options": [
   "Tomarlo como confirmación y tratar",
-  "Repetir la prueba en un mes",
-  "Esperar el cultivo para tratar",
-  "Considerarlo un falso positivo"
+  "Confirmar con una segunda prueba Ultra",
+  "Esperar el cultivo antes de tratar",
+  "Considerarlo un resultado falso positivo"
  ],
  "correct": 0,
  "whyCorrect": "En personas con VIH, la OMS acepta las trazas como confirmación microbiológica. Lo mismo ocurre en niños y en la enfermedad extrapulmonar.",
@@ -15125,14 +15173,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
    "texto": "recomienda considerar las trazas como confirmación microbiológica de tuberculosis en los siguientes casos (5): ● Pacientes que viven con VIH"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 206",
+   "texto": "De la misma forma, la OMS no recomienda la realización de una segunda Xpert Ultra como medio de confirmación o para descartar el diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 201",
+   "texto": "este tiene limitaciones importantes, como el tiempo necesario para su resultado (desde 2 hasta 6 semanas)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: con VIH y síntomas, las trazas confirman.",
-  "No: retrasa el tratamiento de una infección grave.",
-  "No: el cultivo tarda semanas.",
-  "No: tiene síntomas y nunca había sido tratada."
+  "Correcta: con VIH, las trazas confirman.",
+  "No: la OMS no recomienda repetirla para confirmar o descartar.",
+  "No: en este grupo las trazas ya confirman, y el cultivo tarda semanas.",
+  "No: en personas con VIH las trazas cuentan como confirmación."
  ]
 },
 {
@@ -15143,10 +15199,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 52 años, sin VIH, que <span class='hy'>terminó tratamiento para tuberculosis pulmonar hace 14 meses</span>. Tiene tos leve desde hace 2 semanas, sin fiebre, y la radiografía es igual a la previa. El Xpert Ultra informa trazas. ¿Qué explicación hay que considerar primero?",
  "options": [
-  "Resistencia a la rifampicina",
+  "Recaída con carga bacilar alta",
   "ADN de bacilos no viables",
-  "Micobacteria no tuberculosa",
-  "Baja calidad de la muestra"
+  "Infección por micobacteria no tuberculosa",
+  "Reactivación con una cepa resistente"
  ],
  "correct": 1,
  "whyCorrect": "En los primeros 5 años después del tratamiento, la prueba puede amplificar ADN de bacilos muertos. Se decide con cultivo, clínica e imágenes.",
@@ -15156,14 +15212,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
    "texto": "falsos positivos (amplificación de material genético de bacilos no viables), y resulta mayor en aquellos con tratamiento menor a 5 años"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 202",
+   "texto": "Además de los resultados semicuantitativos “muy bajo”, “bajo”, “medio” y “alto” reportados en Xpert MTB/RIF, en Ultra existe una nueva categoría denominada trazas, la cual representa la cantidad mínima de ADN de la micobacteria detectable por medio de los genes multicopia (IS6110 e IS1081). En este caso, no se reporta la sensibilidad a la rifampicina debido a que no existe amplificación de las sondas del gen rpoB, por lo que esta resistencia no puede ser determinada"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 203",
+   "texto": "De hecho, la OMS recomienda el uso de Xpert Ultra como estudio inicial en pacientes con clínica de tuberculosis pulmonar, aunque hayan sido tratados en los 5 años previos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: las trazas no permiten evaluarla.",
-  "Correcta: fue tratado hace poco y está casi asintomático.",
-  "No: la prueba busca genes de M. tuberculosis.",
-  "No: daría un resultado inválido o negativo."
+  "No: las trazas son la mínima cantidad de ADN detectable.",
+  "Correcta: fue tratado hace menos de 5 años y casi no tiene síntomas.",
+  "No: los blancos de la prueba son genes de M. tuberculosis.",
+  "No: las trazas no informan resistencia."
  ]
 },
 {
@@ -15174,10 +15238,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Un informe de Xpert Ultra dice «trazas, <span class='hy'>resistencia a rifampicina indeterminada</span>». ¿Por qué no se pudo definir la resistencia?",
  "options": [
-  "La muestra tenía sangre",
-  "El bacilo es resistente",
-  "Hay dos cepas mezcladas",
-  "No se amplificó el gen rpoB"
+  "La prueba Ultra no incluye el gen rpoB",
+  "El gen rpoB tiene una mutación de resistencia",
+  "Los genes multicopia bloquean las sondas",
+  "El ADN no alcanzó para amplificar rpoB"
  ],
  "correct": 3,
  "whyCorrect": "Las trazas se detectan por los genes multicopia IS6110 e IS1081. La cantidad de ADN no alcanza para amplificar rpoB, que es el que informa la resistencia.",
@@ -15187,13 +15251,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis",
    "texto": "no se reporta la sensibilidad a la rifampicina debido a que no existe amplificación de las sondas del gen rpoB"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 202",
+   "texto": "Ambas pruebas tienen la capacidad de amplificar el gen rpoB, codificante de la subunidad β de la ARN polimerasa, diana terapéutica de la rifampicina, por lo que la detección de la variedad nativa dicta la susceptibilidad al medicamento, y las variedades mutantes definen la resistencia"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 201",
+   "texto": "en 2017 se desarrolló Xpert MTB/RIF Ultra, una prueba de nueva generación que incorpora una PCR completamente anidada y los genes multicopia IS6110 e IS1081 como objetivos de amplificación."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no es la razón de este resultado.",
-  "No: indeterminada no significa resistente.",
-  "No: no es lo que indica este informe.",
+  "No: sí lo incluye, junto con los genes multicopia.",
+  "No: una variante mutante se informa como resistencia.",
+  "No: los genes multicopia son blancos de amplificación que suman sensibilidad.",
   "Correcta: hay muy poco ADN para ese gen."
  ]
 },
