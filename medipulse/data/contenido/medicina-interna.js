@@ -13571,7 +13571,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 61 años con cirrosis y síndrome hepatorrenal, en su tercer día de terlipresina con albúmina. Desde anoche tiene <span class='hy'>disnea, crépitos en ambos pulmones y saturación de 84 %</span>. No tiene fiebre. ¿Qué haces con el tratamiento?",
  "options": [
-  "Suspender terlipresina y ajustar albúmina",
+  "Suspender terlipresina y reducir albúmina",
   "Mantener terlipresina y subir albúmina",
   "Suspender albúmina y subir terlipresina",
   "Mantener ambas y añadir antibiótico"
@@ -13612,7 +13612,7 @@ MP_CONTENIDO.agregar({
  "topic": "Nefrología · Síndrome hepatorrenal: cilindros granulosos",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Hombre de 63 años con cirrosis descompensada, que estuvo en choque séptico hace tres días. La creatinina sigue subiendo a pesar de reponer volumen. El sedimento muestra <span class='hy'>cilindros granulosos y células epiteliales tubulares</span>. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 63 años con cirrosis descompensada, que estuvo en choque séptico hace tres días. La creatinina sigue subiendo a pesar de reponer volumen. El sedimento muestra <span class='hy'>cilindros granulosos y células epiteliales renales</span>. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Azoemia prerrenal",
   "Necrosis tubular aguda",
@@ -13843,8 +13843,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Ceftriaxona por 7 días",
   "Azitromicina por 3 días",
-  "Artesunato a las 0, 12 y 24 h",
-  "Metilprednisolona y plasmaféresis"
+  "Amoxicilina por 7 días",
+  "Doxiciclina por 7 días"
  ],
  "correct": 0,
  "whyCorrect": "La enfermedad grave se trata por vía intravenosa durante 7 días con penicilina G, ampicilina, ceftriaxona o cefotaxima, junto con soporte.",
@@ -13857,23 +13857,15 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
-   "texto": "Con respecto a los esteroides y la plasmaféresis la evidencia es mixta y no concluyente, con un beneficio potencial en casos con compromiso pulmonar."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
    "texto": "en casos leves se recomienda doxiciclina (100 mg 2 veces al día), ampicilina (500- 750 mg 4 veces al día), amoxicilina oral (500 mg 4 veces al día), todas las anteriores con una duración de 7 a 10 días. Otra opción es azitromicina (500 mg 1 vez al día por 3 días)."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
-   "texto": "Malaria complicada Tratamiento inicial • Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es una opción intravenosa para la forma grave.",
   "No: es un esquema de la forma leve.",
-  "No: es el tratamiento de la malaria grave.",
-  "No: su evidencia es mixta y no reemplaza al antibiótico."
+  "No: es un esquema de la forma leve.",
+  "No: es un esquema de la forma leve."
  ]
 },
 {
@@ -13886,7 +13878,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Iniciar antibiótico y repetir la serología",
   "Iniciar antibiótico y cultivar hoy la orina",
-  "Iniciar antibiótico y pedir antígeno urinario",
+  "Pedir antígeno urinario antes del antibiótico",
   "Repetir la serología antes del antibiótico"
  ],
  "correct": 0,
@@ -13927,7 +13919,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "Correcta: la sospecha basta y la prueba fue temprana.",
   "No: en la orina se cultiva después del día 7.",
-  "No: la búsqueda del antígeno no ha tenido éxito.",
+  "No: retrasa el tratamiento y buscar el antígeno no ha tenido éxito.",
   "No: esperar retrasa un tratamiento que la sospecha ya justifica."
  ]
 },
@@ -13976,7 +13968,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Leptospirosis: hemoptisis",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Hombre de 38 años con leptospirosis confirmada por serología. Al sexto día tiene tos con sangre, saturación de 82 % y <span class='hy'>consolidaciones alveolares en ambos pulmones</span>. La hemoglobina bajó de 13,8 a 10,9 g/dL. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 38 años con leptospirosis confirmada por serología. Al sexto día tiene tos con sangre, saturación de 82 % y <span class='hy'>consolidaciones nuevas en ambos pulmones</span>. La hemoglobina bajó de 13,8 a 10,9 g/dL. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Neumonía bacteriana sobreagregada",
   "Edema pulmonar por sobrecarga",
@@ -14023,7 +14015,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Pedir PCR y dar doxiciclina si es positiva",
   "Iniciar doxiciclina y pedir serología",
-  "Iniciar penicilina G y pedir serología",
+  "Iniciar ceftriaxona y pedir hemocultivos",
   "Hidratar como dengue y repetir plaquetas"
  ],
  "correct": 1,
@@ -14101,7 +14093,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Fiebre amarilla: periodo de intoxicación",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Hombre de 24 años, no vacunado, que volvió de una zona selvática del Putumayo. Tuvo 3 días de fiebre y mialgias, <span class='hy'>mejoró un día y recayó</span> con ictericia, hematemesis y oliguria. La frecuencia cardíaca es de 62 lpm con 39,2 °C. La AST es mayor que la ALT. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 24 años que volvió de una zona selvática del Putumayo. Tuvo 3 días de fiebre y mialgias, <span class='hy'>mejoró un día y recayó</span> con ictericia, hematemesis y oliguria. La frecuencia cardíaca es de 62 lpm con 39,2 °C. La AST es mayor que la ALT. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Fiebre amarilla",
   "Leptospirosis",
@@ -14203,7 +14195,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Malaria: recaída por vivax",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Un paciente recibió solo cloroquina por malaria por <span class='hy'>Plasmodium vivax</span> y se curó. Dos meses después, sin volver a la zona, tiene otra vez fiebre y gota gruesa positiva para vivax. ¿Qué explica la recaída?",
+ "vignette": "Un paciente recibió solo cloroquina por malaria por <span class='hy'>Plasmodium vivax</span> y se curó. Dos meses después, sin volver a la zona, tiene otra vez fiebre y gota gruesa positiva para vivax. ¿Qué explica este nuevo episodio?",
  "options": [
   "Resistencia a la cloroquina",
   "Hipnozoítos en el hígado",
@@ -14335,9 +14327,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 48 años con bronquiectasias en el pulmón derecho. Expectora 300 mL de sangre en una hora, está somnolienta y satura 78 %. La tomografía previa muestra <span class='hy'>sangrado del lado derecho</span>. ¿Cómo aseguras la vía aérea?",
  "options": [
   "Intubar el bronquio derecho con tubo de 8,5",
-  "Intubar la tráquea con un tubo de 7,0",
+  "Intubar el bronquio izquierdo con tubo de 7,0",
   "Intubar el bronquio izquierdo con tubo de 8,5",
-  "Bloquear el bronquio superior izquierdo"
+  "Intubar el bronquio derecho con tubo de 7,0"
  ],
  "correct": 2,
  "whyCorrect": "Se protege el pulmón sano con intubación selectiva del bronquio contralateral al sangrado. El tubo debe ser de 8,5 o más para que pase el broncoscopio.",
@@ -14360,9 +14352,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: ventila el pulmón que sangra.",
-  "No: no aísla el pulmón sano y el tubo es pequeño para el broncoscopio.",
+  "No: el tubo es pequeño para el broncoscopio.",
   "Correcta: aísla y ventila el pulmón sano.",
-  "No: ocluye parte del pulmón sano y no aísla el que sangra."
+  "No: ventila el pulmón que sangra y el tubo es pequeño."
  ]
 },
 {
@@ -14376,7 +14368,7 @@ MP_CONTENIDO.agregar({
   "Lobectomía de urgencia",
   "Ácido tranexámico nebulizado",
   "Adrenalina instilada por broncoscopia",
-  "Embolización arterial bronquial"
+  "Embolización por catéter"
  ],
  "correct": 3,
  "whyCorrect": "La embolización bronquial es la primera línea para el control definitivo, después de estabilizar y localizar el sangrado. Tiene éxito en 70 a 99 % de los casos.",
@@ -14469,7 +14461,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neumología · Hemoptisis: seudohemoptisis",
  "difficulty": "basica",
  "src": "udea_mi25",
- "vignette": "Hombre de 51 años que toma ibuprofeno a diario. Dice que «escupió sangre». La muestra es <span class='hy'>oscura, con restos de comida y pH ácido</span>. Tiene epigastralgia y no tiene tos. ¿De dónde viene el sangrado?",
+ "vignette": "Hombre de 51 años que dice que «escupió sangre». No sabe si tosió o vomitó. La muestra es <span class='hy'>oscura, con restos de comida y pH ácido</span>. ¿De dónde viene el sangrado?",
  "options": [
   "Tracto digestivo superior",
   "Vía aérea superior",
@@ -14565,10 +14557,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Vas a estudiar cuatro nódulos suprarrenales incidentales en pacientes <span class='hy'>sin síntomas y sin cirugía planeada</span>. ¿En cuál se pueden omitir las metanefrinas?",
  "options": [
-  "Nódulo de 3 cm con 8 UH",
-  "Nódulo de 3 cm con 18 UH",
-  "Nódulo de 4,5 cm con 8 UH",
-  "Nódulo de 5 cm con 18 UH"
+  "Nódulo de 3,5 cm con 8 UH",
+  "Nódulo de 1,5 cm con 18 UH",
+  "Nódulo de 5 cm con 4 UH",
+  "Nódulo de 2,5 cm con 14 UH"
  ],
  "correct": 0,
  "whyCorrect": "Con menos de 4 cm y menos de 10 UH, la probabilidad de feocromocitoma es cercana a cero. En los demás se descarta, sobre todo antes de operar.",
@@ -14597,7 +14589,7 @@ MP_CONTENIDO.agregar({
   "Correcta: tiene menos de 4 cm y menos de 10 UH.",
   "No: supera las 10 UH.",
   "No: supera los 4 cm.",
-  "No: supera los dos límites."
+  "No: supera las 10 UH."
  ]
 },
 {
@@ -14704,12 +14696,12 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Incidentaloma adrenal: secreción leve de cortisol con comorbilidades",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 56 años con adenoma suprarrenal izquierdo de 3 cm. No tiene estrías ni debilidad. El cortisol tras 1 mg de dexametasona es de 4,2 µg/dL, con ACTH baja. Tiene <span class='hy'>diabetes, hipertensión y una fractura vertebral</span>, y su riesgo quirúrgico es bajo. ¿Qué le propones?",
+ "vignette": "Mujer de 56 años con adenoma suprarrenal izquierdo de 3 cm. No tiene estrías ni debilidad. El cortisol tras 1 mg de dexametasona es de 4,2 µg/dL, con ACTH baja. Tiene <span class='hy'>diabetes, hipertensión y una fractura vertebral</span>. No tiene enfermedad cardíaca ni pulmonar. ¿Qué le propones?",
  "options": [
   "Vigilancia clínica anual",
   "Ketoconazol de forma indefinida",
   "Adrenalectomía unilateral",
-  "Adrenalectomía bilateral"
+  "Cateterismo de venas suprarrenales"
  ],
  "correct": 2,
  "whyCorrect": "Tiene secreción autónoma leve de cortisol con comorbilidades atribuibles. En ese caso se recomienda la adrenalectomía unilateral.",
@@ -14739,6 +14731,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
    "texto": "fracturas por fragilidad"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 183",
+   "texto": "En caso de que nos enfrentemos a una lesión bilateral, se deberá evaluar cuál lesión se visualiza de mayor tamaño y si no hay diferencias significativas, se aconseja la realización de un cateterismo de venas adrenales"
   }
  ],
  "verificado": "2026-12-28",
@@ -14746,7 +14742,7 @@ MP_CONTENIDO.agregar({
   "No: es una opción si no hay comorbilidades.",
   "No: se reserva para malos candidatos a cirugía.",
   "Correcta: hay secreción confirmada y comorbilidades.",
-  "No: la lesión es de un solo lado."
+  "No: se aconseja cuando la lesión es de ambos lados."
  ]
 },
 {
@@ -14755,14 +14751,14 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Incidentaloma adrenal: tamaño y riesgo de cáncer",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Un hombre de 47 años tiene una masa suprarrenal incidental de <span class='hy'>7 cm, heterogénea y con bordes irregulares</span>. ¿Cuál es el riesgo aproximado de carcinoma adrenocortical según su tamaño?",
+ "vignette": "Un hombre de 47 años tiene una masa suprarrenal incidental de <span class='hy'>5 cm, heterogénea y con bordes irregulares</span>. ¿Cuál es el riesgo aproximado de carcinoma adrenocortical según su tamaño?",
  "options": [
   "Menos de 2 %",
   "Cerca de 6 %",
   "Cerca de 10 %",
   "25 % o más"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "El riesgo es menor de 2 % por debajo de 4 cm, cerca de 6 % entre 4 y 6 cm, y de 25 % o más por encima de 6 cm.",
  "pearl": "En menores de 40 años, una lesión pequeña también puede ser maligna.",
  "trap": "Vigilar una masa grande como si fuera un adenoma.",
@@ -14783,9 +14779,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: corresponde a menos de 4 cm.",
-  "No: corresponde a entre 4 y 6 cm.",
+  "Correcta: corresponde a entre 4 y 6 cm.",
   "No: es la parte de todos los incidentalomas que son malignos.",
-  "Correcta: corresponde a más de 6 cm."
+  "No: corresponde a más de 6 cm."
  ]
 },
 {
@@ -15751,7 +15747,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Ciclista <span class='hy'>profesional</span> de 24 años con pericarditis aguda sin compromiso del miocardio. A las 2 semanas no tiene dolor, la PCR es normal y quiere volver a competir. ¿Hasta cuándo debe restringir la actividad física?",
  "options": [
-  "Hasta hoy mismo",
+  "Hasta normalizar dolor y PCR",
   "Hasta un mes después del dolor",
   "Hasta completar 3 meses",
   "Hasta completar 6 meses"
@@ -15872,9 +15868,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Te informan un líquido pericárdico como «exudado», con <span class='hy'>proteínas y LDH altas</span>. ¿Cuál afirmación sobre su estudio es correcta?",
  "options": [
-  "Los marcadores tumorales confirman si es maligno",
-  "Los puntos de corte pleurales no sirven aquí",
-  "La ADA descarta tuberculosis con un corte fijo",
+  "Los marcadores tumorales confirman malignidad",
+  "Los criterios pleurales lo clasifican mal",
+  "Una ADA baja descarta tuberculosis",
   "La prueba molecular viral está indicada"
  ],
  "correct": 1,
@@ -15972,7 +15968,7 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Leucemia promielocítica aguda: sospecha inicial",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Hombre de 29 años con dos semanas de equimosis y sangrado de encías. Hb 8,1 g/dL, plaquetas 22.000/µL, neutrófilos 900/µL, leucocitos 2.800/µL, <span class='hy'>INR 1,9, fibrinógeno 98 mg/dL y dímero D muy alto</span>. El extendido muestra promielocitos con bastones de Auer. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Hombre de 29 años con dos semanas de equimosis y sangrado de encías. Hb 8,1 g/dL, plaquetas 22.000/µL, neutrófilos 900/µL, leucocitos 2.800/µL, <span class='hy'>INR 1,9, fibrinógeno 98 mg/dL y dímero D muy alto</span>. El extendido muestra células inmaduras con bastones de Auer. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Leucemia promielocítica aguda",
   "Leucemia mieloide crónica",
@@ -15980,7 +15976,7 @@ MP_CONTENIDO.agregar({
   "Anemia aplásica grave"
  ],
  "correct": 0,
- "whyCorrect": "Una leucemia mieloide aguda con coagulopatía de consumo es una leucemia promielocítica hasta demostrar lo contrario. Los promielocitos con bastones de Auer lo respaldan.",
+ "whyCorrect": "Una leucemia mieloide aguda con coagulopatía de consumo es una leucemia promielocítica hasta demostrar lo contrario. Los bastones de Auer lo respaldan.",
  "pearl": "La forma hipergranular, la más común, suele cursar con leucopenia y no con leucocitosis.",
  "trap": "Iniciar dexametasona por trombocitopenia inmune sin mirar el extendido.",
  "cita": [
@@ -16015,7 +16011,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: une pancitopenia, coagulopatía y promielocitos.",
+  "Correcta: une pancitopenia, coagulopatía y bastones de Auer.",
   "No: cursa con leucocitos altos, basofilia y maduración completa.",
   "No: la coagulación suele ser normal y hay esquistocitos.",
   "No: se define por una médula con muy pocas células."
@@ -16166,10 +16162,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 36 años en su quinto día de ácido transretinoico. Presenta <span class='hy'>fiebre, disnea, hipotensión, infiltrados pulmonares y creatinina en ascenso</span>. Los leucocitos subieron a 24.000/µL. Mientras descartas infección, ¿qué tratamiento inicias?",
  "options": [
-  "Prednisona 0,5 mg/kg al día",
+  "Prednisona 0,5 mg/kg cada 24 horas",
   "Dexametasona 10 mg cada 12 horas",
-  "Metilprednisolona 50 mg al día",
-  "Dexametasona 40 mg al día"
+  "Metilprednisolona 50 mg cada 24 horas",
+  "Dexametasona 40 mg cada 24 horas"
  ],
  "correct": 1,
  "whyCorrect": "Es un síndrome de diferenciación, por maduración acelerada de las células leucémicas. Ante la sospecha se da dexametasona 10 mg cada 12 horas, al menos por tres días.",
@@ -16477,8 +16473,8 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c451",
- "tipo": "conducta",
- "topic": "Neumología · TEP: ecocardiografía en bajo riesgo",
+ "tipo": "datos",
+ "topic": "Neumología · TEP: puntaje sPESI",
  "difficulty": "dificil",
  "src": "udea_mi25",
  "vignette": "Cuatro pacientes sin cáncer tienen una embolia pulmonar aguda. ¿Cuál tiene un <span class='hy'>puntaje sPESI de 0</span>?",
@@ -16828,7 +16824,7 @@ MP_CONTENIDO.agregar({
  "vignette": "A un paciente con enfermedad renal crónica G3 le indicas hierro oral <span class='hy'>cada 48 horas en lugar de cada día</span>. ¿Qué mecanismo justifica ese intervalo?",
  "options": [
   "Saturación del transportador intestinal",
-  "Aumento transitorio de la hepcidina",
+  "Elevación de la hepcidina sérica",
   "Exceso de ferritina circulante",
   "Irritación de la mucosa gástrica"
  ],
@@ -16872,7 +16868,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Trombólisis por catéter",
   "Embolectomía abierta",
-  "Anticoagular y reevaluar mañana",
+  "Fasciotomía de urgencia",
   "Amputación de la extremidad"
  ],
  "correct": 3,
@@ -16897,7 +16893,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "No: el daño ya es irreversible.",
   "No: el daño ya es irreversible.",
-  "No: no hay nada que esperar, el daño es irreversible.",
+  "No: la categoría III lleva a amputación.",
   "Correcta: la extremidad no es viable."
  ]
 },
@@ -16907,7 +16903,7 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Trombosis arterial: antes de la imagen",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Mujer de 68 años con dolor súbito en la pierna izquierda, palidez, frialdad sin pulsos y con menor sensibilidad en los dedos. La <span class='hy'>angiotomografía demora dos horas</span>. No tiene contraindicación para anticoagular. ¿Qué haces mientras tanto?",
+ "vignette": "Mujer de 68 años con dolor súbito en la pierna izquierda, palidez, frialdad sin pulsos y con menor sensibilidad en los dedos. La <span class='hy'>angiotomografía demora dos horas</span>. No tiene sangrado ni cirugía reciente. ¿Qué haces mientras tanto?",
  "options": [
   "Iniciar rivaroxabán oral",
   "Iniciar heparina no fraccionada",
@@ -16958,7 +16954,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Embolia de la arteria femoral",
   "Vasculitis de pequeños vasos",
-  "Microembolias de cristales de colesterol",
+  "Microembolias de colesterol",
   "Trombosis de la arteria poplítea"
  ],
  "correct": 2,
@@ -17004,7 +17000,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 61 años, ya revascularizada por una embolia en la arteria femoral. No tiene aterosclerosis, otros síntomas ni antecedentes. ¿Qué estudios haces <span class='hy'>primero para buscar el origen</span>?",
  "options": [
   "Factor V Leiden y proteína C",
-  "Homocisteína y antitrombina",
+  "Holter y ecocardiograma transesofágico",
   "Anticuerpos antifosfolípidos",
   "Electrocardiograma y ecocardiograma"
  ],
@@ -17049,7 +17045,7 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: no se piden de rutina en trombosis arterial.",
-  "No: no son los estudios iniciales.",
+  "No: siguen si los estudios iniciales no aclaran y persiste la sospecha.",
   "No: se piden si hay datos que lo sugieran, como pérdidas obstétricas.",
   "Correcta: buscan la causa cardíaca."
  ]
@@ -17293,10 +17289,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 59 años hospitalizado por neumonía. La PCR era de 280 mg/L al ingreso y es de <span class='hy'>220 mg/L al séptimo día</span>. ¿Qué sugiere este cambio?",
  "options": [
-  "Una respuesta adecuada al antibiótico",
-  "Una resolución todavía en plazo",
+  "Una respuesta esperada al antibiótico",
+  "Una resolución lenta por la edad",
   "Un tratamiento inadecuado",
-  "Una causa no bacteriana confirmada"
+  "Una recaída tras la mejoría inicial"
  ],
  "correct": 2,
  "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Al séptimo día bajó mucho menos, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
@@ -17317,7 +17313,7 @@ MP_CONTENIDO.agregar({
   "No: se espera un descenso de al menos 50 %.",
   "No: pasadas 96 horas, un descenso menor de 50 % ya sugiere falla.",
   "Correcta: bajó menos de la mitad.",
-  "No: la PCR no confirma la causa."
+  "No: una recaída exige una mejoría previa que aquí no se describe."
  ]
 },
 {
@@ -17329,7 +17325,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 53 años con adenopatía axilar. La biopsia muestra <span class='hy'>adenocarcinoma con receptores de estrógeno positivos</span>. El examen de las mamas y la mamografía son normales. ¿Qué estudio sigue?",
  "options": [
   "PET-CT de cuerpo entero",
-  "Colonoscopia total",
+  "Mamografía de control en 6 meses",
   "Resonancia de mama",
   "Marcador CA 15-3 en suero"
  ],
@@ -17362,7 +17358,7 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: fuera del cuello no supera a la tomografía.",
-  "No: la inmunohistoquímica no apunta al colon.",
+  "No: si la mamografía es negativa, sigue la resonancia.",
   "Correcta: busca un tumor de mama oculto.",
   "No: no localiza el tumor ni reemplaza la imagen."
  ]
@@ -17426,7 +17422,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 62 años, fumador, con un ganglio cervical alto. La biopsia informa <span class='hy'>carcinoma escamocelular</span>. La resonancia de cabeza y cuello, la nasofibrolaringoscopia, la endoscopia alta y la broncoscopia no muestran el primario. ¿Qué estudio sigue?",
  "options": [
-  "Colonoscopia con biopsias",
+  "Tomografía de tórax y abdomen",
   "PET-CT con galio-68",
   "PET-CT con FDG",
   "Panendoscopia con amigdalectomía"
@@ -17463,7 +17459,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el origen esperado está en cabeza y cuello.",
+  "No: es la referencia cuando el primario está fuera del cuello.",
   "No: ese trazador es para tumores neuroendocrinos.",
   "Correcta: es el paso que sigue en este orden.",
   "No: se hace si el PET-CT tampoco encuentra el primario."
@@ -17572,7 +17568,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 65 años con una masa retroperitoneal de difícil acceso y adenopatías inguinales de 3 cm. La biopsia de la masa informa <span class='hy'>solo tejido necrótico, sin células tumorales</span>. La sospecha de cáncer es alta. ¿Qué haces?",
  "options": [
   "Biopsia líquida en sangre",
-  "Escisión de un ganglio inguinal",
+  "Biopsia por escisión de un ganglio",
   "Nueva punción en el mismo sitio",
   "Secuenciación genética de la muestra"
  ],

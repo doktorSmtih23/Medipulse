@@ -21,7 +21,7 @@ bloque anota aquí con cuántos llegó:
 | Bloque | Casos | Con fallos al llegar al revisor |
 |---|---|---|
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
-| 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada |
+| 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
 
 ## 2. Conseguir el documento completo de cada fuente
 
