@@ -1,6 +1,7 @@
-// Arma el siguiente bloque de auditoría: fuentes completas, primero las que solo se leyeron en resumen,
-// hasta llegar al tamaño pedido (100 por defecto).
+// Arma el siguiente bloque de auditoría, primero con las fuentes que solo se leyeron en resumen, hasta el tamaño
+// pedido (100 por defecto). Las de sin-documento.json esperan a que llegue el PDF completo.
 // Uso: node tools/auditoria/bloque.js [tamaño]           lista las fuentes y los ids del bloque
+//      node tools/auditoria/bloque.js faltan             fuentes sin documento, en Markdown, para pedirlas
 //      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
 //      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
 //      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json al bloque n de auditados.json
@@ -42,14 +43,28 @@ if (modo === "ver") {
   vm.runInContext(fs.readFileSync(path.join(ROOT, "data", "fuentes.js"), "utf8") + "\n;this.S = SOURCES", contexto);
   const fuentes = Object.fromEntries(contexto.S.map(s => [s.id, s]));
   const cola = new Set(require("./por-auditar.json").ids);
+  const sinDocumento = new Set(require("./sin-documento.json"));
   const porFuente = {};
   for (const q of todos) if (cola.has(String(q.id))) (porFuente[q.src] = porFuente[q.src] || []).push(q.id);
+  if (modo === "faltan") {
+    console.log("| Casos | Documento | Enlace |\n|---|---|---|");
+    Object.entries(porFuente).filter(([src]) => sinDocumento.has(src)).sort((a, b) => b[1].length - a[1].length)
+      .forEach(([src, ids]) => {
+        const f = fuentes[src], texto = `${f.r || ""} ${f.u || ""}`;
+        const doi = (texto.match(/10\.\d{4,}\/[^\s·,;]+/) || [])[0], pmid = (texto.match(/PMID:? ?(\d{6,})/) || [])[1];
+        const enlace = doi ? `https://doi.org/${doi.replace(/\.$/, "")}` : pmid ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : f.u || f.r;
+        console.log(`| ${ids.length} | ${f.t} | ${enlace} |`);
+      });
+    process.exit(0);
+  }
+  for (const src of sinDocumento) delete porFuente[src];
   const orden = Object.entries(porFuente).sort((a, b) =>
     (fuentes[b[0]].soloResumen ? 1 : 0) - (fuentes[a[0]].soloResumen ? 1 : 0) || b[1].length - a[1].length);
   const meta = Number(modo) || 100;
   let n = 0;
-  for (const [src, ids] of orden) {
+  for (const [src, todas] of orden) {
     if (n >= meta) break;
+    const ids = todas.slice(0, meta - n);
     n += ids.length;
     const f = fuentes[src];
     console.log(`${src} (${f.y})${f.soloResumen ? " [solo resumen]" : ""} · ${ids.length} casos\n  ${f.t}${f.u ? "\n  " + f.u : ""}\n  ${ids.join(" ")}`);

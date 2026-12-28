@@ -9,7 +9,10 @@ caso queda `"estado": "pendiente"`. Todos los comandos se corren dentro de `medi
 node tools/auditoria/bloque.js
 ```
 
-Toma fuentes completas, primero las que solo se leyeron en resumen.
+Primero las fuentes que solo se leyeron en resumen. Las que no tienen documento completo esperan en
+`tools/auditoria/sin-documento.json` y se le piden al autor
+([AUDITORIA_DOCUMENTOS_PENDIENTES.md](AUDITORIA_DOCUMENTOS_PENDIENTES.md)). Los libros grandes se parten entre
+bloques.
 
 **Tamaño del bloque: 100.** Sube a 150 (`node tools/auditoria/bloque.js 150`) solo cuando dos bloques seguidos
 lleguen al revisor (paso 5) con fallos en 5 de cada 100 casos o menos, y vuelve a 100 si uno pasa de 10. Cada
