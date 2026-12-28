@@ -46,7 +46,6 @@ Esta tabla la genera `node tools/auditoria/bloque.js faltan`.
 | 2 | Potassium disorders: hypokalemia and hyperkalemia (Kim MJ et al.) | https://pubmed.ncbi.nlm.nih.gov/36689973/ |
 | 2 | Acid-base interpretation: a practical approach (Morikawa MJ, Ganesh PR) | https://pubmed.ncbi.nlm.nih.gov/39964926/ |
 | 2 | Lumbar spinal stenosis: diagnosis and management (Webb CW et al.) | https://pubmed.ncbi.nlm.nih.gov/38648834/ |
-| 2 | Acute low back pain: diagnosis and management (Earwood JS et al.) | https://pubmed.ncbi.nlm.nih.gov/41252835/ |
 | 2 | Diagnosis and management of peritonsillar abscess | https://doi.org/10.53738/REVMED.2025.21.933.47742 |
 | 2 | Procedural closure of the patent ductus arteriosus in preterm infants: a clinical practice guideline (Mitra S, Bischoff AR, Sathanandam S, et al.) | https://doi.org/10.1038/s41372-024-02052-9 |
 | 2 | Diagnosis and management of eosinophilic esophagitis in children: an update from ESPGHAN (Amil-Dias J, Oliva S, Papadopoulou A, et al.) | https://doi.org/10.1002/jpn3.12188 |
