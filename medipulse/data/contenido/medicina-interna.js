@@ -13635,6 +13635,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
    "texto": "El citoquímico de orina aporta claves importantes acerca de la etiología del deterioro de la función renal, por ejemplo, el sedimento urinario blando es sugestivo de lesión prerrenal; la presencia de cilindros granulosos y células epiteliales tubulares son altamente sugestivos de NTA, y la presencia de eritrocitos dismórficos o cilindros hemáticos es sugestivo de glomerulonefritis."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 27",
+   "texto": "Esta forma es potencialmente reversible con la restauración del volumen intravascular"
   }
  ],
  "verificado": "2026-12-28",
@@ -13815,6 +13819,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
    "texto": "En paraclínicos puede evidenciarse leucopenia, albuminuria, hiperbilirrubinemia con la directa, incluso, elevación a 5-10 mg/dL, con solo un leve incremento de la fosfatasa alcalina, elevación de transaminasas (puede hallarse AST > ALT dado por lesión miocárdica) que aumentan progresivamente desde las 48-72 h de la enfermedad"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "un 10 % desarrollará la forma grave conocida como síndrome de Weil"
   }
  ],
  "verificado": "2026-12-28",
@@ -13833,15 +13841,15 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer agricultora de 41 años con sospecha de leptospirosis. Tiene <span class='hy'>ictericia, creatinina de 3,1 mg/dL</span> y confusión leve. No es alérgica a medicamentos. ¿Qué antibiótico inicias?",
  "options": [
-  "Ceftriaxona intravenosa por 7 días",
-  "Azitromicina intravenosa por 3 días",
-  "Artesunato intravenoso a las 0, 12 y 24 h",
+  "Ceftriaxona por 7 días",
+  "Azitromicina por 3 días",
+  "Artesunato a las 0, 12 y 24 h",
   "Metilprednisolona y plasmaféresis"
  ],
  "correct": 0,
  "whyCorrect": "La enfermedad grave se trata por vía intravenosa durante 7 días con penicilina G, ampicilina, ceftriaxona o cefotaxima, junto con soporte.",
- "pearl": "Los esquemas orales se reservan para los casos leves.",
- "trap": "Usar un esquema oral de caso leve en alguien con falla de órganos.",
+ "pearl": "La doxiciclina y la azitromicina se proponen para los casos leves.",
+ "trap": "Usar un esquema de caso leve en alguien con falla de órganos.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
@@ -13849,15 +13857,15 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
-   "texto": "Otra opción es azitromicina (500 mg 1 vez al día por 3 días)."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
-   "texto": "Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
+   "texto": "Con respecto a los esteroides y la plasmaféresis la evidencia es mixta y no concluyente, con un beneficio potencial en casos con compromiso pulmonar."
   },
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
-   "texto": "Con respecto a los esteroides y la plasmaféresis la evidencia es mixta y no concluyente, con un beneficio potencial en casos con compromiso pulmonar."
+   "texto": "en casos leves se recomienda doxiciclina (100 mg 2 veces al día), ampicilina (500- 750 mg 4 veces al día), amoxicilina oral (500 mg 4 veces al día), todas las anteriores con una duración de 7 a 10 días. Otra opción es azitromicina (500 mg 1 vez al día por 3 días)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
+   "texto": "Malaria complicada Tratamiento inicial • Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
   }
  ],
  "verificado": "2026-12-28",
@@ -13882,8 +13890,8 @@ MP_CONTENIDO.agregar({
   "Repetir la serología antes del antibiótico"
  ],
  "correct": 0,
- "whyCorrect": "En la primera semana la serología suele ser negativa porque aún no hay anticuerpos. La sospecha clínica basta para iniciar el antibiótico, y la prueba se repite entre 7 y 14 días desde el inicio.",
- "pearl": "En esa primera semana sirve más la PCR en sangre.",
+ "whyCorrect": "En la primera semana los anticuerpos suelen ser muy bajos o inexistentes, así que una serología negativa no la descarta. La sospecha clínica basta para iniciar el antibiótico, y la prueba se repite entre 7 y 14 días desde el inicio.",
+ "pearl": "En los primeros días, la PCR es otra alternativa para el diagnóstico.",
  "trap": "Descartar la enfermedad con una serología tomada demasiado pronto.",
  "cita": [
   {
@@ -13905,6 +13913,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
    "texto": "si la sospecha persiste, deberían repetirse entre 7 a 14 días desde que inició el cuadro"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
+   "texto": "en la primera semana de la enfermedad los niveles de anticuerpos son por lo general muy bajos o inexistentes"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "Otra alternativa para el diagnóstico es la PCR, que es útil en los primeros"
   }
  ],
  "verificado": "2026-12-28",
@@ -13969,7 +13985,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "La leptospirosis puede causar hemorragia alveolar, con o sin ictericia. Se diagnostica por hemoptisis, hipoxemia, caída de hemoglobina o consolidaciones sin otra explicación.",
- "pearl": "Su mortalidad puede llegar a 70 %, así que requiere soporte temprano.",
+ "pearl": "Su mortalidad varía según la cohorte y puede llegar a 70 %.",
  "trap": "Tratarla como una neumonía común y no notar la caída de la hemoglobina.",
  "cita": [
   {
@@ -13983,6 +13999,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
    "texto": "El SPHS tiene una mortalidad que varía dependiendo de la cohorte que se revise, alcanzando hasta el 70 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "puede presentarse en ausencia o junto con el síndrome de Weil"
   }
  ],
  "verificado": "2026-12-28",
@@ -14069,7 +14089,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: así es el exantema del dengue.",
+  "No: respetar palmas y plantas se describe en el exantema del dengue.",
   "No: la extensión va en sentido contrario.",
   "No: palmas y plantas se comprometen en una fase avanzada.",
   "Correcta: es el patrón clásico."
@@ -14159,6 +14179,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
    "texto": "El estándar de referencia para los métodos indirectos y en general para el diagnóstico de la leptospirosis es la prueba de aglutinación microscópica (MAT por sus siglas en inglés)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "El tratamiento es de soporte, no existe una terapia antiviral específica"
   }
  ],
  "verificado": "2026-12-28",
@@ -14184,7 +14208,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "P. vivax y P. ovale dejan formas latentes en el hígado, los hipnozoítos. Por eso al esquema se le agrega primaquina durante 14 días.",
- "pearl": "El secuestro en la microcirculación es propio de P. falciparum.",
+ "pearl": "El secuestro en la microcirculación se asocia sobre todo a P. falciparum.",
  "trap": "Tratar vivax solo con cloroquina.",
  "cita": [
   {
@@ -14236,7 +14260,7 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
-   "texto": "Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
+   "texto": "Malaria complicada Tratamiento inicial • Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
   }
  ],
  "verificado": "2026-12-28",
@@ -14276,6 +14300,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
    "texto": "La broncoscopia rígida permite aislamiento bronquial y aseguramiento de vía aérea con mayor facilidad, también permite una aspiración más efectiva con uso simultáneo de broncoscopia flexible"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 93",
+   "texto": "tanto la broncoscopia como la tomografía son igual de efectivas en la localización del sangrado"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 93",
+   "texto": "cuando se sospecha una etiología infecciosa, para efectuar toma de muestras microbiológicas"
   }
  ],
  "verificado": "2026-12-28",
@@ -14301,7 +14333,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "Se protege el pulmón sano con intubación selectiva del bronquio contralateral al sangrado. El tubo debe ser de 8,5 o más para que pase el broncoscopio.",
- "pearl": "En la hemoptisis masiva el riesgo principal es la asfixia, antes que la pérdida de sangre.",
+ "pearl": "Una hemoptisis es masiva cuando causa falla respiratoria por obstrucción de la vía aérea o hipotensión.",
  "trap": "Dejar que la sangre pase al pulmón que todavía ventila.",
  "cita": [
   {
@@ -14313,8 +14345,8 @@ MP_CONTENIDO.agregar({
    "texto": "Durante la intubación, se debe tener en cuenta utilizar un diámetro de tubo de 8.5 o mayor, para permitir la inserción del broncoscopio."
   },
   {
-   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
-   "texto": "Para el bronquio derecho, debido a su trayecto más corto, existe la posibilidad de bloquear selectivamente el bronquio del lóbulo superior derecho."
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 84",
+   "texto": "la hemoptisis masiva debe entenderse como aquella que genera falla respiratoria por obstrucción de vía aérea o hipotensión"
   }
  ],
  "verificado": "2026-12-28",
@@ -14322,7 +14354,7 @@ MP_CONTENIDO.agregar({
   "No: ventila el pulmón que sangra.",
   "No: no aísla el pulmón sano y el tubo es pequeño para el broncoscopio.",
   "Correcta: aísla y ventila el pulmón sano.",
-  "No: ese bloqueo se describe del lado que sangra, y aquí es el derecho."
+  "No: ocluye parte del pulmón sano y no aísla el que sangra."
  ]
 },
 {
@@ -14344,10 +14376,6 @@ MP_CONTENIDO.agregar({
  "trap": "Operar de entrada: la cirugía de urgencia tiene mortalidad alta.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Hemoptisis",
-   "texto": "en la actualidad, la primera línea es la embolización de la arteria bronquial"
-  },
-  {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 98",
    "texto": "En la actualidad, es considerada como único recurso, confiriendo tasas de mortalidad altas, de hasta el 38 %"
   },
@@ -14366,11 +14394,19 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
    "texto": "En estas últimas se origina alrededor del 90 % de las hemoptisis."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "hubo un mayor número de pacientes que cesaron el sangrado a los 30 minutos en el brazo de ácido tranexámico nebulizado"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "Para el manejo definitivo, en la actualidad, la primera línea es la embolización de la arteria bronquial"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la cirugía es el último recurso y tiene mortalidad alta.",
+  "No: tiene mortalidad alta, de hasta 38 %.",
   "No: ayuda a frenar el sangrado, pero no es el manejo definitivo.",
   "No: su eficacia solo se apoya en reportes de casos.",
   "Correcta: controla el vaso que sangra."
@@ -14401,13 +14437,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
    "texto": "Además, los pedículos vasculares que nutren las arterias bronquiales también dan irrigación a estructuras como el esófago y, más importante aún, la médula espinal."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 140",
+   "texto": "se manifiestan con paraparesia o quadriparesia"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 140",
+   "texto": "es frecuente el compromiso de esfínteres"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: la debilidad de ambas piernas con retención urinaria localiza en la médula.",
   "Correcta: se ocluyó la arteria espinal anterior.",
-  "No: el cuadro se explica por la oclusión de una arteria medular.",
+  "No: la complicación descrita tras esta embolización es la isquemia medular.",
   "No: da fiebre, leucocitosis y dolor, sin déficit motor."
  ]
 },
@@ -14436,6 +14480,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
    "texto": "Rojo brillante/ Espumoso. pH alcalino. En cunchos de café, con partículas de comida, presente en sonda nasogástrica, pH ácido. Rojo brillante, también presente en tracto respiratorio superior."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 84",
+   "texto": "la evaluación de la cavidad oral y de las fosas nasales es esencial"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 84",
+   "texto": "Es usual que los pacientes con verdadera hemoptisis presenten franca tos"
   }
  ],
  "verificado": "2026-12-28",
@@ -14479,6 +14531,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
    "texto": "No se recomienda el uso de pruebas adicionales como el cortisol salival nocturno o el cortisol libre en orina de 24 horas, pues a menudo los resultados están dentro de rangos normales"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "Es la anomalía bioquímica más frecuente en los pacientes con incidentaloma adrenal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "se presenta en ausencia de signos clínicos característicos del síndrome de Cushing"
   }
  ],
  "verificado": "2026-12-28",
@@ -14504,8 +14564,8 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 0,
  "whyCorrect": "Con menos de 4 cm y menos de 10 UH, la probabilidad de feocromocitoma es cercana a cero. En los demás se descarta, sobre todo antes de operar.",
- "pearl": "Diez UH o menos indica alto contenido de grasa, propio de un adenoma.",
- "trap": "Pedir metanefrinas a todos: aumenta los falsos positivos.",
+ "pearl": "Diez UH o menos indica alto contenido de grasa, propio de una lesión benigna.",
+ "trap": "Pedir metanefrinas a todos: no se recomienda buscar el feocromocitoma de forma sistemática.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal",
@@ -14518,6 +14578,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 181",
    "texto": "Una atenuación de 10 unidades Hounsfield (UH) o menos en la TAC simple es consistente con una lesión benigna, indica alto contenido de lípidos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 187",
+   "texto": "La búsqueda de hiperaldosteronismo primario y feocromocitoma no se hará de forma sistemática"
   }
  ],
  "verificado": "2026-12-28",
@@ -14599,15 +14663,23 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
-   "texto": "Sin embargo, se ha descrito que cerca del 5 % de los TANP pueden evolucionar a MACS, por lo que en caso de que un paciente con TANP presente alguna === página 187 === 187 patología potencialmente atribuible al hipercortisolismo (descritas en el apartado de MACS) durante el seguimiento, se debería considerar repetir la PSDBD."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
    "texto": "En este grupo de pacientes no se recomienda repetir los estudios bioquímicos de rutina durante el seguimiento."
   },
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
    "texto": "se ha demostrado en estudios de cohorte prospectivos que la tasa de transformación maligna de estas lesiones es <0.1 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 186",
+   "texto": "Sin embargo, se ha descrito que cerca del 5 % de los TANP pueden evolucionar a MACS, por lo que en caso de que un paciente con TANP presente alguna"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 187",
+   "texto": "patología potencialmente atribuible al hipercortisolismo (descritas en el apartado de MACS) durante el seguimiento, se debería considerar repetir la PSDBD."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "cualquier valor por encima de 1.8 ug/dL es sugestivo de MACS"
   }
  ],
  "verificado": "2026-12-28",
@@ -14647,13 +14719,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 183",
    "texto": "Se describe que hasta el 50 % de los pacientes pueden desarrollar insuficiencia adrenal en el postoperatorio."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "cualquier valor por encima de 1.8 ug/dL es sugestivo de MACS"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "mayor prevalencia de hipertensión, dislipidemia, diabetes mellitus tipo 2"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Incidentaloma adrenal, p. 182",
+   "texto": "fracturas por fragilidad"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: es una opción si no hay comorbilidades.",
   "No: se reserva para malos candidatos a cirugía.",
-  "Correcta: trata la fuente y mejora las comorbilidades.",
+  "Correcta: hay secreción confirmada y comorbilidades.",
   "No: la lesión es de un solo lado."
  ]
 },
@@ -14710,7 +14794,7 @@ MP_CONTENIDO.agregar({
   "Prueba de aliento tras 3 días sin omeprazol"
  ],
  "correct": 1,
- "whyCorrect": "Todos los pacientes deben confirmar la erradicación, al menos 4 semanas después del tratamiento. El inhibidor de bomba se suspende 14 días antes para evitar un falso negativo.",
+ "whyCorrect": "Todos los pacientes deben confirmar la erradicación, al menos 4 semanas después del tratamiento. El inhibidor de bomba se suspende 14 días antes.",
  "pearl": "Los anticuerpos persisten por mucho tiempo y no distinguen una infección activa.",
  "trap": "Hacer la prueba mientras toma el inhibidor de bomba.",
  "cita": [
@@ -14841,10 +14925,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 39 años con <span class='hy'>anemia ferropénica sin causa aparente</span>. La endoscopia, la colonoscopia y la serología para celiaquía son normales, y sus menstruaciones son escasas. El hierro oral no la corrige. ¿Qué estudio pides ahora?",
  "options": [
-  "Biopsia de médula ósea",
-  "Electroforesis de hemoglobina",
-  "Prueba de H. pylori",
-  "Nivel de vitamina B12"
+  "Serología IgG para H. pylori",
+  "Anticuerpos anticélula parietal",
+  "Prueba de aliento para H. pylori",
+  "Biopsia de médula ósea"
  ],
  "correct": 2,
  "whyCorrect": "La anemia ferropénica sin explicación es una indicación para buscar y tratar H. pylori. La infección también se asocia con deficiencia de B12 y trombocitopenia inmune.",
@@ -14854,14 +14938,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Helicobacter pylori",
    "texto": "La anemia ferropénica inexplicada, la deficiencia de vitamina B12 y algunos casos de púrpura trombocitopénica pueden estar relacionados con la infección por H. pylori"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 371",
+   "texto": "pero no distingue entre infección activa y pasada"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 375",
+   "texto": "la recomendación es buscar y erradicar H. pylori en los casos de anemia ferropénica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Helicobacter pylori, p. 369",
+   "texto": "La Guía ACG 2024, recomienda que se debe buscar, tratarlo en caso de encontrarlo y buscar erradicación en las siguientes condiciones: ● Prevención primaria y secundaria de adenocarcinoma gástrico. ● Linfoma MALT. ● Enfermedad ulcerosa péptica. ● Dispepsia funcional. ● Anemia ferropénica inexplicada."
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es invasiva y la causa aún se puede buscar.",
-  "No: la ferropenia ya explica la anemia.",
-  "Correcta: es una causa tratable de ferropenia.",
-  "No: la anemia descrita es por falta de hierro."
+  "No: no distingue una infección activa de una pasada.",
+  "No: primero se busca H. pylori, indicado ante una ferropenia sin causa.",
+  "Correcta: busca infección activa, una causa tratable de ferropenia.",
+  "No: la ferropenia ya está establecida y falta buscar su causa."
  ]
 },
 {
@@ -14979,6 +15075,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 117",
    "texto": "ya que entre el 30 % y el 50 % de los pacientes que presentan un Raynaud primario tienen antecedentes familiares en primer grado."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 117",
+   "texto": "no es usual que los pacientes con Raynaud primario presenten cambios en el primer dedo"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 121",
+   "texto": "Edad de inicio <30 años >40 años"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 121",
+   "texto": "Lesiones tróficas No Sí"
   }
  ],
  "verificado": "2026-12-28",
@@ -15005,7 +15113,7 @@ MP_CONTENIDO.agregar({
  "correct": 2,
  "whyCorrect": "Si las medidas generales no bastan, la primera línea son los calcioantagonistas dihidropiridínicos, como amlodipino o nifedipino.",
  "pearl": "Los betabloqueadores pueden desencadenar o empeorar el Raynaud.",
- "trap": "Empezar por fármacos que se reservan para casos refractarios.",
+ "trap": "Empezar por fármacos que no son de primera línea.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
@@ -15018,6 +15126,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 127",
    "texto": "El tratamiento del fenómeno de Raynaud se basa en el manejo médico no farmacológico, la educación del paciente y evitar desencadenantes."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 126",
+   "texto": "Nifedipino 10-30 mg VO q8h. Amlodipino 5-10 mg VO q24h. Sildenafil 20-25 mg VO q8h/50 mg VO q12h. Tadalafil 20 mg VO q12h-24h-48h. Losartan 25-50 mg VO q24h."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 117",
+   "texto": "hay un gran número de fármacos que pueden favorecer o generar vasoconstricción distal (ergotamínicos, quimioterapéuticos, terapia de reemplazo hormonal, betabloqueadores"
   }
  ],
  "verificado": "2026-12-28",
@@ -15047,12 +15163,12 @@ MP_CONTENIDO.agregar({
  "trap": "Esperar a que la piel se endurezca para pensar en esclerosis.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud",
-   "texto": "requieren la realización de anticuerpos específicos para esclerosis sistémica (anticentrómero, antitopoisomerasa I/SCL-70 y anti-RNA polimerasa III) y una videocapilaroscopia"
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 122",
+   "texto": "En caso de que alguno de los anticuerpos sean positivos o de que la capilaroscopia resulte anormal, se debe realizar TAC de tórax de alta resolución (TACAR), pruebas de función pulmonar y manometría esofágica, para buscar hipotonía del esfínter esofágico inferior, incluso en pacientes asintomáticos"
   },
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 122",
-   "texto": "En caso de que alguno de los anticuerpos sean positivos o de que la capilaroscopia resulte anormal, se debe realizar TAC de tórax de alta resolución (TACAR), pruebas de función pulmonar y manometría esofágica, para buscar hipotonía del esfínter esofágico inferior, incluso en pacientes asintomáticos"
+   "texto": "pacientes con fenómeno de Raynaud que cursen con banderas rojas (ANA positivos o puffy fingers) requieren la realización de anticuerpos específicos para esclerosis sistémica (anticentrómero, antitopoisomerasa I/SCL-70 y anti-RNA polimerasa III) y una videocapilaroscopia"
   }
  ],
  "verificado": "2026-12-28",
@@ -15131,6 +15247,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 123",
    "texto": "tromboangeitis obliterante (enfermedad de Buerger), una vasculitis no ateroesclerótica típica de hombres jóvenes fumadores con claudicación en los dedos, trombosis superficial e isquemia crónica que amenaza la extremidad (úlceras y/o pérdida del tejido)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 125",
+   "texto": "Las más relevantes son la anorexia nerviosa"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 116",
+   "texto": "Este fenómeno se presenta con cambios en la coloración cutánea, bien sea trifásicos (palidez, cianosis y rubicundez) o bifásicos (palidez seguido de cianosis o rubicundez), y desencadenados usualmente por frío, estrés o estímulos repetitivos en los dedos."
   }
  ],
  "verificado": "2026-12-28",
@@ -15170,6 +15294,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 125",
    "texto": "Perniosis o chilblains (sabañones): es una condición inflamatoria de la piel, caracterizada por presentar placas, pápulas y máculas eritematovioláceas localizadas en la región distal de los dedos, desencadenadas por el frío o ambientes húmedos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 124",
+   "texto": "hace referencia a la rubicundez distal, usualmente provocada por hiperviscosidad o paraproteinemias"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Fenómeno de Raynaud, p. 116",
+   "texto": "Este fenómeno se presenta con cambios en la coloración cutánea, bien sea trifásicos (palidez, cianosis y rubicundez) o bifásicos (palidez seguido de cianosis o rubicundez), y desencadenados usualmente por frío, estrés o estímulos repetitivos en los dedos."
   }
  ],
  "verificado": "2026-12-28",
@@ -15209,6 +15341,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 201",
    "texto": "este tiene limitaciones importantes, como el tiempo necesario para su resultado (desde 2 hasta 6 semanas)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 203",
+   "texto": "Niños con sospecha de tuberculosis pulmonar."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 203",
+   "texto": "Sospecha de tuberculosis extrapulmonar."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 206",
+   "texto": "es necesario comprobar la susceptibilidad a los antituberculosos mediante el cultivo"
   }
  ],
  "verificado": "2026-12-28",
@@ -15248,6 +15392,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 203",
    "texto": "De hecho, la OMS recomienda el uso de Xpert Ultra como estudio inicial en pacientes con clínica de tuberculosis pulmonar, aunque hayan sido tratados en los 5 años previos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 203",
+   "texto": "la decisión de tratar debe basarse en el contexto clínico y en la información complementaria disponible"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 202",
+   "texto": "incrementar la sensibilidad de detección del ADN de M. tuberculosis"
   }
  ],
  "verificado": "2026-12-28",
@@ -15287,6 +15439,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 201",
    "texto": "en 2017 se desarrolló Xpert MTB/RIF Ultra, una prueba de nueva generación que incorpora una PCR completamente anidada y los genes multicopia IS6110 e IS1081 como objetivos de amplificación."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Resultado de trazas en tuberculosis, p. 206",
+   "texto": "es necesario comprobar la susceptibilidad a los antituberculosos mediante el cultivo"
   }
  ],
  "verificado": "2026-12-28",
@@ -15330,6 +15486,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
    "texto": "Hipertensión no controlada enmascarada: son aquellos pacientes con tratamiento para HT y que ambulatoriamente se encuentra por fuera de metas; sin embargo, por PAMC se encuentran falsamente en metas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 169",
+   "texto": "son aquellos pacientes clasificados como hipertensos por PAMC, pero cuyos promedios se encuentran por debajo de los rangos de HT"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
+   "texto": "debería sospecharse en aquellos pacientes con cifras tensionales elevadas que aún no llegan a rango de hipertensión"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 172",
+   "texto": "HT enmascarada en presencia de compromiso de órgano diana"
   }
  ],
  "verificado": "2026-12-28",
@@ -15355,7 +15523,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 0,
  "whyCorrect": "El fenómeno de bata blanca explica hasta 40 % de las hipertensiones llamadas resistentes. Antes de intensificar hay que comprobar la presión fuera del consultorio.",
- "pearl": "Los mareos con presión normal en casa sugieren exceso de tratamiento.",
+ "pearl": "La hipotensión con el tratamiento también es indicación de monitoreo.",
  "trap": "Agregar un cuarto fármaco con base en la presión del consultorio.",
  "cita": [
   {
@@ -15369,13 +15537,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 170",
    "texto": "Hipertensión de bata blanca no controlada: son pacientes con diagnóstico de HT y tratamiento, que en PAMC presentan cifras tensionales que llevan a catalogarlos como fuera de metas; no obstante, de manera ambulatoria (sea MAPA o AMPA) el paciente tiene cifras tensionales en metas en todos los promedios, siendo el fenómeno de bata blanca el responsable de encontrar falsamente al paciente fuera de metas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 166",
+   "texto": "Episodios de hipotensión con el tratamiento antihipertensivo"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: confirma o descarta la resistencia.",
   "No: aún no se confirma que sea resistente.",
-  "No: puede causar hipotensión.",
+  "No: en casa la presión está en metas.",
   "No: primero se confirma la resistencia."
  ]
 },
@@ -15412,6 +15584,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 172",
    "texto": "Por el contrario, si el paciente durante el sueño presenta un aumento de la PA se denomina rising o elevador."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 172",
+   "texto": "se ha asociado como fuertes predictores de enfermedad cardiovascular y de HT de causa secundaria"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Monitoreo ambulatorio de la presión arterial, p. 172",
+   "texto": "hasta el 30 % de los pacientes pueden cambiar de un patrón de descenso a un patrón de no descenso/ascenso de una noche a otra"
   }
  ],
  "verificado": "2026-12-28",
@@ -15494,6 +15674,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
    "texto": "Su uso se ha recomendado en pacientes con pericarditis recurrente, resistentes a la colchicina y/o dependientes de corticosteroides"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "Pericarditis viral: por lo general, son presentaciones autolimitadas con adecuada respuesta al manejo con AINE y colchicina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
+   "texto": "seguido de isoniazida y rifampicina durante 4 meses (6 meses en total)"
   }
  ],
  "verificado": "2026-12-28",
@@ -15524,10 +15712,6 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
-   "texto": "en casos que contraindiquen el uso de AINE, como las alergias, la lesión renal y el embarazo"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
    "texto": "Se recomiendan dosis bajas a moderadas de prednisona (0.2 a 0.5 mg/kg/día)"
   },
   {
@@ -15537,6 +15721,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 19",
    "texto": "a medida que se evidencia una resolución completa de la sintomatología y niveles normales de proteína C reactiva, se realiza un desmonte progresivo (1-2.5 mg cada 2 a 6 semanas)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 19",
+   "texto": "se consideran primera línea de tratamiento en pacientes con enfermedades autoinmunes subyacentes que estén relacionadas con la etiología de la enfermedad, o en casos que contraindiquen el uso de AINE, como las alergias, la lesión renal y el embarazo"
   }
  ],
  "verificado": "2026-12-28",
@@ -15615,6 +15803,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
    "texto": "(LR de 2.9), por lo que se debe interrogar y examinar acuciosamente al paciente en búsqueda de cualquier elemento que apoye el diagnóstico de malignidad"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 11",
+   "texto": "en países en vías de desarrollo se produce por infección por Mycobacterium tuberculosis hasta en un 70 %"
   }
  ],
  "verificado": "2026-12-28",
@@ -15650,6 +15842,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 20",
    "texto": "Pericarditis viral: por lo general, son presentaciones autolimitadas con adecuada respuesta al manejo con AINE y colchicina (17). En estos casos, se evita el uso de los corticosteroides, debido a que se han asociado con reactivación de infecciones virales y favorecen el desarrollo de inflamación (1)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 16",
+   "texto": "Si se presenta mejoría, se pueden detener los estudios y dar de alta con tratamiento y posterior seguimiento ambulatorio. Aquellos que no tengan respuesta a la prueba terapéutica se deben hospitalizar"
   }
  ],
  "verificado": "2026-12-28",
@@ -15723,7 +15919,7 @@ MP_CONTENIDO.agregar({
  "correct": 0,
  "whyCorrect": "El pericardio pierde elasticidad y limita el llenado ventricular, lo que da signos de falla cardíaca derecha. El antecedente de pericarditis bacteriana y la calcificación lo apoyan.",
  "pearl": "La tomografía es el estudio más sensible para ver las calcificaciones y ayuda a planear la cirugía.",
- "trap": "Atribuir la ascitis a cirrosis sin mirar las venas del cuello ni el pericardio.",
+ "trap": "Atribuir la ascitis a cirrosis sin buscar el antecedente ni la calcificación.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos",
@@ -15744,6 +15940,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 18",
    "texto": "Se considera especialmente útil para el diagnóstico de pericarditis constrictiva, pues es el estudio más sensible para identificar calcificaciones y permite la planeación quirúrgica en caso de que se requiera pericardiectomía"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
+   "texto": "En la pericarditis constrictiva se pueden encontrar signos de falla cardiaca derecha, como edemas periféricos, ascitis o hepatomegalia dolorosa"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndromes pericárdicos, p. 13",
+   "texto": "la acumulación rápida del líquido pericárdico puede evolucionar a un taponamiento cardíaco"
   }
  ],
  "verificado": "2026-12-28",
@@ -15791,6 +15995,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 273",
    "texto": "La primera es la más común. Se presenta hasta en el 75 % de los casos y se caracteriza por leucopenia asociada a los hallazgos anteriormente descritos en el extendido de sangre periférica."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 272",
+   "texto": "La identificación de promielocitos circulantes con bastones de Auer (gránulos azurofílicos) o de células de Faggot (el conjunto de varios bastones de Auer) respalda fuertemente el diagnóstico de LPA"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 281",
+   "texto": "el énfasis será buscar la presencia de esquistocitos"
   }
  ],
  "verificado": "2026-12-28",
@@ -15838,6 +16050,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 275",
    "texto": "suspenderse el ATRA sin problema."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "establecer factores de riesgo para la mortalidad temprana por LPA"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 270",
+   "texto": "es principalmente explicada por complicaciones hemorrágicas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "NO debe retrasar la conducta terapéutica más urgente"
   }
  ],
  "verificado": "2026-12-28",
@@ -15945,16 +16169,20 @@ MP_CONTENIDO.agregar({
  "trap": "Esperar la confirmación: el cuadro se parece a una neumonía o a sobrecarga.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Urgencias en hematología",
-   "texto": "La dexametasona 10 mg (cada 12 horas) debe administrarse para el tratamiento de un DS sospechado o manifiesto"
-  },
-  {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 277",
    "texto": "los corticosteroides profilácticos se han utilizado en ensayos clínicos prospectivos y se recomiendan para prevenir el DS en todos los pacientes con LPA recién diagnosticada, especialmente en aquellos con enfermedad de alto riesgo (11). Se utilizaron diversas dosis, horarios y formulaciones, como metilprednisolona 50 mg/día, entre los días uno y cinco, seguido de reducción gradual en el día seis, o prednisona 0.5–1 mg/kg/día, desde el día 1 hasta la remisión completa."
   },
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 266",
    "texto": "Interpretación inicial: sepsis vs. trombocitopenia inmune. Paraclínicos para dengue negativos. Se toman hemocultivos y se inicia dexametasona 40 mg IV al día, para 4 días."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 277",
+   "texto": "secundario al proceso acelerado de diferenciación celular generado por el tratamiento farmacológico. Puede cursar con disnea, distrés respiratorio, fiebre"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 277",
+   "texto": "La dexametasona 10 mg (cada 12 horas) debe administrarse para el tratamiento de un DS sospechado o manifiesto, hasta la resolución de los síntomas y signos, o durante un mínimo de tres días"
   }
  ],
  "verificado": "2026-12-28",
@@ -16027,16 +16255,20 @@ MP_CONTENIDO.agregar({
  "trap": "Esperar este resultado para empezar el tratamiento.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Urgencias en hematología",
-   "texto": "caracterizada por la translocación cromosómica balanceada t(15;17) en precursores promielocíticos"
-  },
-  {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 269",
    "texto": "generando un bloqueo en la diferenciación, donde las células leucémicas se detienen en la etapa de promielocitos"
   },
   {
    "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
    "texto": "al unirse al RARa provoca un cambio conformacional en el receptor que logra inducir la transcripción de genes."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 269",
+   "texto": "caracterizada por la translocación cromosómica balanceada t(15;17) en precursores promielocíticos, que conlleva a la producción de la oncoproteína PML-RARa"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Urgencias en hematología, p. 274",
+   "texto": "la confirmación de la mutación del gen de fusión PML-RARa hace el diagnóstico"
   }
  ],
  "verificado": "2026-12-28",
@@ -16061,7 +16293,7 @@ MP_CONTENIDO.agregar({
   "7 puntos"
  ],
  "correct": 2,
- "whyCorrect": "Suma un punto por cada variable: plaquetas menores de 30.000, hemólisis, sin cáncer activo, sin trasplante, VCM menor de 90, creatinina menor de 2 e INR menor de 1,5. Aquí faltan los puntos de creatinina: son 6, probabilidad alta de deficiencia grave de ADAMTS13.",
+ "whyCorrect": "Suma un punto por cada variable: plaquetas menores de 30.000, hemólisis, sin cáncer activo, sin trasplante, VCM menor de 90, creatinina menor de 2 e INR menor de 1,5. Aquí falta el punto de creatinina: son 6, probabilidad alta de deficiencia grave de ADAMTS13.",
  "pearl": "Con probabilidad alta se inicia el recambio plasmático sin esperar la actividad de ADAMTS13.",
  "trap": "Dar el punto de creatinina con un valor mayor de 2,0.",
  "cita": [
@@ -16169,7 +16401,15 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
-   "texto": "indicaciones como deterioro clínico o no mejoría con manejo inicial (48-72 horas)"
+   "texto": "nivel intermedio alto, por presentar un PESI clase III, aumento en los marcadores miocárdicos, disfunción del VD por ecocardiografía transtorácica y estabilidad hemodinámica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 217",
+   "texto": "La presencia de choque o inestabilidad hemodinámica es un marcador clínico de pacientes con TEP de alto riesgo que se benefician de la trombólisis sistémica temprana"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 211",
+   "texto": "la reperfusión de rescate es controversial, indicaciones como deterioro clínico o no mejoría con manejo inicial (48-72 horas)"
   }
  ],
  "verificado": "2026-12-28",
@@ -16233,45 +16473,33 @@ MP_CONTENIDO.agregar({
  "topic": "Neumología · TEP: ecocardiografía en bajo riesgo",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 30 años con embolia pulmonar lobar. FC 98 lpm, PA 116/72 mmHg, saturación 95 %, sin cáncer ni enfermedad cardiopulmonar. Su <span class='hy'>puntaje sPESI es 0</span>. ¿Qué haces respecto a la ecocardiografía?",
+ "vignette": "Cuatro pacientes sin cáncer tienen una embolia pulmonar aguda. ¿Cuál tiene un <span class='hy'>puntaje sPESI de 0</span>?",
  "options": [
-  "Hacerla antes de anticoagular",
-  "Omitirla y tratar como bajo riesgo",
-  "Hacerla antes de dar el alta",
-  "Omitirla solo si la troponina es normal"
+  "55 años, con EPOC, FC 90, PAS 130 y SatO2 94 %",
+  "60 años, sin comorbilidad, FC 114, PAS 124 y SatO2 95 %",
+  "79 años, sin comorbilidad, FC 106, PAS 104 y SatO2 91 %",
+  "82 años, sin comorbilidad, FC 88, PAS 128 y SatO2 96 %"
  ],
- "correct": 1,
- "whyCorrect": "En pacientes estables y con sPESI de 0 no hay evidencia de que la ecocardiografía de rutina mejore los resultados. Se asocia con más trombólisis, más ingresos a cuidado intensivo y mayor costo.",
- "pearl": "Con un sPESI de 1 o más conviene evaluar el ventrículo derecho y la troponina.",
- "trap": "Pedir el examen a todo paciente con embolia pulmonar.",
+ "correct": 2,
+ "whyCorrect": "El sPESI suma por edad mayor de 80 años, cáncer, enfermedad cardiopulmonar crónica, frecuencia cardíaca mayor de 109, presión sistólica menor de 100 y saturación menor de 90 %. Este paciente está cerca de varios cortes sin cruzar ninguno.",
+ "pearl": "Con un sPESI de 1 o más se debe evaluar el ventrículo derecho y los marcadores de lesión miocárdica.",
+ "trap": "Sumar puntos por valores alterados que todavía no llegan al punto de corte.",
  "cita": [
-  {
-   "donde": "Memorias UdeA 2025, Controversias en TEP",
-   "texto": "se debe tener un uso selectivo de la ecocardiografía, en lugar de rutina"
-  },
   {
    "donde": "Memorias UdeA 2025, Controversias en TEP, p. 217",
    "texto": "(sPESI ≥1) debería llevar al médico a considerar evaluar la presencia de disfunción del VD y de elevación de los marcadores de isquemia miocárdica"
   },
   {
-   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 218",
-   "texto": "se evidenció que estos pacientes tenían mayor probabilidad de recibir tratamiento trombolítico sistémico y de presentar una hemorragia mayor. También se asoció con un aumento en las tasas de ingreso a la unidad de cuidados intensivos, en la duración de la estancia hospitalaria y los costos fueron significativamente superiores en los hospitales con altas tasas de ecocardiograma"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 219",
-   "texto": "reservar el uso de ecocardiografía y biomarcadores para pacientes con comorbilidades que puedan tener mayor riesgo de mortalidad."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 217",
-   "texto": "podría considerarse el alta temprana sin necesidad de más pruebas"
+   "donde": "Memorias UdeA 2025, Controversias en TEP, p. 216",
+   "texto": "Edad >80 años Antecedentes: e Cáncer + Enfermedad cardiopulmonar crónica Frecuencia cardiaca >109 Presión arterial sistólica <100 Saturación de Oxígeno <90%"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: retrasa el tratamiento y no cambia la conducta.",
-  "Correcta: el uso debe ser selectivo.",
-  "No: no es requisito para el alta temprana.",
-  "No: tampoco la troponina es de rutina en bajo riesgo."
+  "No: la enfermedad cardiopulmonar crónica suma.",
+  "No: la frecuencia cardíaca mayor de 109 suma.",
+  "Correcta: ningún dato cruza su punto de corte.",
+  "No: la edad mayor de 80 años suma."
  ]
 },
 {
@@ -16323,7 +16551,7 @@ MP_CONTENIDO.agregar({
   "Déficit aislado de eritropoyetina"
  ],
  "correct": 1,
- "whyCorrect": "Hay hierro almacenado, pero no está disponible para formar glóbulos rojos. La inflamación eleva la hepcidina, que bloquea la absorción y la salida del hierro de los depósitos.",
+ "whyCorrect": "Hay hierro almacenado, pero no está disponible para formar glóbulos rojos. La inflamación y la alteración de la hepcidina limitan la absorción del hierro y su salida de los depósitos.",
  "pearl": "La ferropenia absoluta en enfermedad renal se define con ferritina menor de 100 ng/mL e índice menor de 20 %.",
  "trap": "Descartar la falta de hierro porque la ferritina es alta.",
  "cita": [
@@ -16342,6 +16570,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
    "texto": "Se debe evitar la suplementación si la ferritina es ≥700 ng/mL o IST ≥40 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "la inflamación crónica y la alteración en la regulación de la hepcidina contribuyen significativamente a su patogénesis"
   }
  ],
  "verificado": "2026-12-28",
@@ -16366,7 +16598,7 @@ MP_CONTENIDO.agregar({
   "Darbepoetina y ácido fólico"
  ],
  "correct": 2,
- "whyCorrect": "Tiene ferropenia absoluta, así que primero se repone el hierro. Los estimulantes de la eritropoyesis se consideran con Hb menor de 10 g/dL y con las causas tratables ya corregidas.",
+ "whyCorrect": "Tiene ferropenia absoluta, así que primero se repone el hierro. Los estimulantes de la eritropoyesis se consideran con Hb menor de 10 g/dL.",
  "pearl": "En etapas 1 a 4 el hierro oral se puede dar cada 48 horas para evitar los picos de hepcidina.",
  "trap": "Empezar eritropoyetina sin haber evaluado el hierro.",
  "cita": [
@@ -16385,6 +16617,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
    "texto": "En estadios de ERC 1 al 4, se puede utilizar hierro oral en pulsos cada 48 horas, para evitar picos de hepcidina."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "definida por una ferritina <100 ng/mL y un índice de saturación de transferrina (IST) <20 %"
   }
  ],
  "verificado": "2026-12-28",
@@ -16414,12 +16650,12 @@ MP_CONTENIDO.agregar({
  "trap": "Buscar una hemoglobina normal, como en otras anemias.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
-   "texto": "Se debe mantener la hemoglobina por debajo de 11.5 g/dL"
-  },
-  {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
    "texto": "evitando sobrepasar cifras de 12 a 13 g/dL, momento en el que se debería suspender."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 341",
+   "texto": "En pacientes sin diálisis, incluyendo trasplantados, se debe considerar el inicio de AEE no solo con base en la hemoglobina, sino también valorando los síntomas de la anemia, los posibles beneficios de aumentar la hemoglobina y los riesgos asociados a transfusiones o al uso de AEE. Se debe mantener la hemoglobina por debajo de 11.5 g/dL"
   }
  ],
  "verificado": "2026-12-28",
@@ -16449,10 +16685,6 @@ MP_CONTENIDO.agregar({
  "trap": "Quitar el losartán ante el primer potasio alto.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
-   "texto": "debe procurarse mantener la medicación mediante el uso de intercambiadores de potasio"
-  },
-  {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 337",
    "texto": "gluconato de calcio (1 g IV en 10 minutos) para estabilizar la membrana celular."
   },
@@ -16467,6 +16699,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 338",
    "texto": "Poliestireno sulfonato de calcio: 15 g 3-4 veces al día (reservar su uso para cuando no estén disponibles las nuevas resinas)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 338",
+   "texto": "debe procurarse mantener la medicación mediante el uso de intercambiadores de potasio, con el fin de aprovechar sus beneficios cardiovasculares conocidos"
   }
  ],
  "verificado": "2026-12-28",
@@ -16506,6 +16742,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 342",
    "texto": "Asimismo, la reducción en la producción de calcitriol afecta la absorción de calcio, perpetuando la hipocalcemia."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 343",
+   "texto": "Uso de calcimiméticos (cinacalcet), especialmente en pacientes en diálisis y/o análogos de vitamina D"
   }
  ],
  "verificado": "2026-12-28",
@@ -16553,6 +16793,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
    "texto": "El objetivo del tratamiento es la descongestión temprana, empleando diuréticos en pacientes con función renal residual y terapias avanzadas de ultrafiltración en casos refractarios, guiadas por monitorización intradialítica."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 339",
+   "texto": "Esta resistencia se define como la incapacidad para lograr la euvolemia con dosis máximas toleradas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 343",
+   "texto": "La combinación de diuréticos con bloqueo doble o triple tubular"
   }
  ],
  "verificado": "2026-12-28",
@@ -16569,15 +16817,15 @@ MP_CONTENIDO.agregar({
  "topic": "Nefrología · Enfermedad renal crónica: hierro oral en días alternos",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "A un paciente con enfermedad renal crónica G3 le indicas hierro oral <span class='hy'>cada 48 horas en lugar de cada día</span>. ¿Cuál es la razón?",
+ "vignette": "A un paciente con enfermedad renal crónica G3 le indicas hierro oral <span class='hy'>cada 48 horas en lugar de cada día</span>. ¿Qué mecanismo justifica ese intervalo?",
  "options": [
-  "Disminuir el estreñimiento y las náuseas",
-  "Evitar los picos de hepcidina",
-  "Impedir que la ferritina pase de 700",
-  "Igualar la absorción del hierro intravenoso"
+  "Saturación del transportador intestinal",
+  "Aumento transitorio de la hepcidina",
+  "Exceso de ferritina circulante",
+  "Irritación de la mucosa gástrica"
  ],
  "correct": 1,
- "whyCorrect": "Cada dosis de hierro eleva la hepcidina, que bloquea la absorción intestinal de la siguiente. Al espaciar las dosis se evita ese pico.",
+ "whyCorrect": "El hierro oral puede causar picos de hepcidina, que limita la absorción intestinal del hierro. Al espaciar las dosis se evitan esos picos.",
  "pearl": "En hemodiálisis se prefiere el hierro intravenoso, porque se aprovecha mejor.",
  "trap": "Aumentar la dosis diaria cuando no hay respuesta.",
  "cita": [
@@ -16600,10 +16848,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la razón descrita es otra, la hepcidina.",
+  "No: el intervalo se indica para evitar el pico de hepcidina.",
   "Correcta: la hepcidina limita la absorción.",
-  "No: ese valor lleva a suspender el hierro, no a espaciarlo.",
-  "No: el intervalo busca evitar el pico de hepcidina."
+  "No: la ferritina marca cuándo suspender el hierro, no cada cuánto darlo.",
+  "No: la intolerancia digestiva es otro problema; el intervalo busca evitar el pico de hepcidina."
  ]
 },
 {
@@ -16631,6 +16879,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 107",
    "texto": "III Irreversible Profunda, anestésico Profundo, parálisis Amputación por pérdida importante de tejido. Daños permanentes inevitables en los nervios. Inaudible Inaudible"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 107",
+   "texto": "Salvable si se revasculariza tempranamente Inaudible Audible"
   }
  ],
  "verificado": "2026-12-28",
@@ -16669,18 +16921,22 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
-   "texto": "normalmente entre 1.5-2.5 veces"
+   "texto": "La trombólisis intraarterial por catéter instila un agente trombolítico (activador tisular del plasminógeno [tPA] es el más utilizado) directamente en la arteria ocluida."
   },
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
-   "texto": "La trombólisis intraarterial por catéter instila un agente trombolítico (activador tisular del plasminógeno [tPA] es el más utilizado) directamente en la arteria ocluida."
+   "texto": "heparina no fraccionada con un bolo inicial de 5000 UI o 70-100 UI/kg seguido de una infusión continua"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
+   "texto": "TTPa) normalmente entre 1.5-2.5 veces"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: se da de entrada cuando la extremidad no está amenazada.",
-  "Correcta: limita la extensión del trombo.",
-  "No: la antiagregación no reemplaza la heparina.",
+  "Correcta: es el pilar y no espera la imagen.",
+  "No: el pilar es la anticoagulación.",
   "No: la trombólisis usada aquí es por catéter."
  ]
 },
@@ -16699,7 +16955,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "Es el síndrome del dedo azul: isquemia de los dedos con flujo conservado en las arterias proximales. Lo causan cristales de colesterol que se desprenden de una placa y ocluyen vasos pequeños.",
- "pearl": "Manipular una arteria enferma durante un cateterismo puede desprender la placa.",
+ "pearl": "Los procedimientos vasculares, como el cateterismo, pueden causar trombosis arterial.",
  "trap": "Descartar una causa arterial porque los pulsos están presentes.",
  "cita": [
   {
@@ -16768,6 +17024,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 110",
    "texto": "persiste una alta sospecha que la trombosis sea de origen cardiogénico, se pueden extender estudios a holter de 24 horas y ecocardiograma transesofágico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 109",
+   "texto": "Un electrocardiograma es de gran utilidad para evaluar posibles arritmias"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 109",
+   "texto": "Si se adiciona un ecocardiograma (inicialmente transtorácico)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 104",
+   "texto": "representan una proporción importante de eventos tromboembólicos arteriales"
   }
  ],
  "verificado": "2026-12-28",
@@ -16798,7 +17066,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
-   "texto": "Contraindicaciones para tratamiento trombolítico en isquemia aguda de extremidad Absolutas ● Evento cerebrovascular establecido en los 2 meses previos. ● Sangrado activo. ● Sangrado gastrointestinal los 10 días previos. ● Neurocirugía o trauma intracraneal en los últimos 3 meses. Relativa ● RCP en los últimos 10 días. ● Cirugía mayor no vascular o de trauma en los últimos 10 días. ● Hipertensión no controlada (>180 mmHg PAS o >110 mmHg PAD). ● Punción de vaso no compresible. ● Cirugía ocular reciente. Relativa menor ● Falla hepática, particularmente con coagulopatía. ● Endocarditis bacteriana."
+   "texto": "Contraindicaciones para tratamiento trombolítico en isquemia aguda de extremidad Absolutas ● Evento cerebrovascular establecido en los 2 meses previos. ● Sangrado activo. ● Sangrado gastrointestinal los 10 días previos. ● Neurocirugía o trauma intracraneal en los últimos 3 meses. Relativa ● RCP en los últimos 10 días. ● Cirugía mayor no vascular o de trauma en los últimos 10 días. ● Hipertensión no controlada (>180 mmHg PAS o >110 mmHg PAD). ● Punción de vaso no compresible. ● Cirugía ocular reciente. Relativa menor ● Falla hepática, particularmente con coagulopatía. ● Endocarditis bacteriana. ● Embarazo."
   }
  ],
  "verificado": "2026-12-28",
@@ -16840,8 +17108,12 @@ MP_CONTENIDO.agregar({
    "texto": "la broncoscopia flexible está indicada cuando, a pesar de estudios no invasivos, no se logra un diagnóstico claro o el paciente continúa sin responder (17)."
   },
   {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 52",
+   "texto": "requiriendo seguimiento a largo plazo antes de cambiar la terapia, puesto que no es indicativo necesariamente de fallo terapéutico"
+  },
+  {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
-   "texto": "El tratamiento de elección son corticosteroides sistémicos en lugar de antimicrobianos"
+   "texto": "La NOC puede ser idiopática o presentarse secundaria a infecciones, fármacos o enfermedades autoinmunes. El tratamiento de elección son corticosteroides sistémicos en lugar de antimicrobianos"
   }
  ],
  "verificado": "2026-12-28",
@@ -16905,7 +17177,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neumología · Neumonía que no resuelve: consolidaciones migratorias",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Mujer de 55 años con tos y fiebre baja de 7 semanas, sin respuesta a dos antibióticos. Las tomografías muestran <span class='hy'>consolidaciones que cambian de sitio</span>, con vidrio esmerilado y patrón perilobulillar. Los cultivos son negativos. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Mujer de 55 años con tos y fiebre baja de 7 semanas, con respuesta apenas parcial a dos antibióticos. Las tomografías muestran <span class='hy'>consolidaciones que cambian de sitio</span>, con vidrio esmerilado y patrón perilobulillar. Los cultivos son negativos. ¿Cuál es el diagnóstico más probable?",
  "options": [
   "Neumonía en organización",
   "Tuberculosis pulmonar",
@@ -16913,7 +17185,7 @@ MP_CONTENIDO.agregar({
   "Neumonía lipoidea"
  ],
  "correct": 0,
- "whyCorrect": "Las consolidaciones migratorias, el patrón perilobulillar y la falta de respuesta a los antibióticos son típicos de la neumonía en organización. Se confirma con biopsia.",
+ "whyCorrect": "Las consolidaciones migratorias, el patrón perilobulillar y la respuesta apenas parcial a los antibióticos son típicos de la neumonía en organización. Se confirma con biopsia.",
  "pearl": "Se trata con corticoide sistémico y con el manejo de la causa, si la hay.",
  "trap": "Llamar resistente a una enfermedad que no es infecciosa.",
  "cita": [
@@ -16944,6 +17216,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
    "texto": "cursa con opacidades que no responden a antibióticos y típicamente son de baja densidad en el TC."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "El diagnóstico se confirma con biopsia pulmonar transbronquial"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 61",
+   "texto": "se deben sospechar en inmunocomprometidos"
   }
  ],
  "verificado": "2026-12-28",
@@ -16973,10 +17253,6 @@ MP_CONTENIDO.agregar({
  "trap": "Ampliar el antibiótico sin replantear el diagnóstico.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
-   "texto": "la falta de respuesta al tratamiento antibiótico debe llevar a buscar activamente tromboembolismo mediante angio-TC"
-  },
-  {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 56",
    "texto": "una angiografía pulmonar por TC (angio-TC) puede confirmar o descartar tromboembolismo."
   },
@@ -16987,6 +17263,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 57",
    "texto": "el antígeno urinario para neumococo y Legionella"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "la falta de respuesta al tratamiento antibiótico debe llevar a buscar activamente tromboembolismo mediante angio-TC, ya que el manejo es completamente diferente (anticoagulación)"
   }
  ],
  "verificado": "2026-12-28",
@@ -17003,7 +17283,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neumología · Neumonía que no resuelve: proteína C reactiva",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Hombre de 59 años hospitalizado por neumonía. La PCR era de 280 mg/L al ingreso y es de <span class='hy'>220 mg/L al cuarto día</span>. ¿Qué sugiere este cambio?",
+ "vignette": "Hombre de 59 años hospitalizado por neumonía. La PCR era de 280 mg/L al ingreso y es de <span class='hy'>220 mg/L al séptimo día</span>. ¿Qué sugiere este cambio?",
  "options": [
   "Una respuesta adecuada al antibiótico",
   "Una resolución todavía en plazo",
@@ -17011,7 +17291,7 @@ MP_CONTENIDO.agregar({
   "Una causa no bacteriana confirmada"
  ],
  "correct": 2,
- "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Aquí bajó mucho menos, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
+ "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Al séptimo día bajó mucho menos, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
  "pearl": "Importa más el cambio en el tiempo que un valor aislado.",
  "trap": "Conformarse con que el valor bajó un poco.",
  "cita": [
@@ -17027,7 +17307,7 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: se espera un descenso de al menos 50 %.",
-  "No: a las 72 a 96 horas la PCR ya debía haber bajado.",
+  "No: pasadas 96 horas, un descenso menor de 50 % ya sugiere falla.",
   "Correcta: bajó menos de la mitad.",
   "No: la PCR no confirma la causa."
  ]
@@ -17051,10 +17331,6 @@ MP_CONTENIDO.agregar({
  "trap": "Tratarla como enfermedad metastásica incurable.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
-   "texto": "Si la mamografía es negativa, se recomienda una resonancia magnética (RM) de mama"
-  },
-  {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
    "texto": "Mujer con adenopatía axilar Hay que diferenciarlo de la masa axilar. En el abordaje diagnóstico de la adenopatía axilar, siempre se debe llevar a sospechar cáncer de mama (72 % de los casos), bien sea ipsilateral o hasta en un 40 % de los casos, contralateral."
   },
@@ -17069,6 +17345,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 74",
    "texto": "evitando decisiones diagnósticas o terapéuticas sin confirmación histológica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "Si la mamografía es negativa, se recomienda una resonancia magnética (RM) de mama, que puede detectar un tumor oculto en hasta el 72 % de los casos"
   }
  ],
  "verificado": "2026-12-28",
@@ -17098,10 +17378,6 @@ MP_CONTENIDO.agregar({
  "trap": "Hacer colonoscopia a todo primario desconocido: solo detecta 1,8 %.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Primario de origen desconocido",
-   "texto": "CK7 -, CK20 +, CDX2 +, característico de cáncer colorrectal"
-  },
-  {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
    "texto": "Con TTF-1 +, CK7 +, CK20 -."
   },
@@ -17116,13 +17392,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 71",
    "texto": "colonoscopia indiscriminada en todo paciente con CUP, con apenas un 1.8 % de detección de cáncer de colon y unos riesgos no menores (perforación colónica)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 78",
+   "texto": "CK7 -, CK20 +, CDX2 +, característico de cáncer colorrectal y colonoscopia normal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 71",
+   "texto": "solo se deben pedir estudios endoscópicos si hay una sospecha clínica (metástasis intraabdominales, anemia, CK20 +, CK 7 -)"
   }
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
   "No: es TTF-1 y CK7 positivo, con CK20 negativo.",
   "No: es CK7 positivo y CK20 negativo.",
-  "No: este perfil es el descrito para el colorrectal.",
+  "No: CK20 y CDX2 positivos son característicos del colorrectal.",
   "Correcta: es el perfil característico."
  ]
 },
@@ -17159,6 +17443,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
    "texto": "el estudio más sensible es el PET- CT, con el radiotrazador 68Ga (68Ga- DOTATATE PET/CT), que se une a las células que expresan el receptor de somatostatina"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 72",
+   "texto": "llegando a ser tan alta como del 93.3 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 72",
+   "texto": "En CUP extracervical, los estudios no han demostrado su superioridad vs. el estándar de referencia (TAC contrastada), con tasas de detección entre el 28 % y el 41 %, por lo que no está recomendado"
   }
  ],
  "verificado": "2026-12-28",
@@ -17206,6 +17498,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 79",
    "texto": "Clásicamente, presentan elevación de bHCG y AFP. Candidatos a Qt con platinos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "Escenarios clínicos de buen pronóstico que corresponden al 20 % de CUP"
   }
  ],
  "verificado": "2026-12-28",
@@ -17245,6 +17541,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
    "texto": "Tener en cuenta posibles falsos positivos: hiperplasia prostática benigna, trauma e infecciones."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Primario de origen desconocido, p. 77",
+   "texto": "este escenario es análogo al cáncer de próstata, dada su alta especificidad"
   }
  ],
  "verificado": "2026-12-28",
@@ -17317,7 +17617,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "La parálisis flácida que desciende desde los pares craneales, con pupilas dilatadas y síntomas autonómicos, es típica del botulismo. La forma alimentaria es la más frecuente.",
- "pearl": "El diagnóstico es clínico y se trata con antitoxina y soporte respiratorio.",
+ "pearl": "El diagnóstico es clínico y se trata con antitoxina y medidas de soporte.",
  "trap": "Confundirlo con miastenia: las pupilas dilatadas la hacen poco probable.",
  "cita": [
   {
@@ -17339,6 +17639,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 142",
    "texto": "El diagnóstico es clínico (teniendo siempre en cuenta las formas de contagio: la alimentaria es la más frecuente, asociada a heridas, o infantil, asociada a miel). Si está disponible, se puede medir la toxina a través de ELISA o PCR, sea en sangre o en materia fecal. El tratamiento se realiza con antitoxina y medidas de soporte."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 142",
+   "texto": "compromiso del sistema simpático/parasimpático con boca seca"
   }
  ],
  "verificado": "2026-12-28",
@@ -17421,6 +17725,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 136",
    "texto": "Plomo y mercurio: debilidad proximal y distal, con afectación neuromuscular."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "Puede comprometer los nervios frénicos llevando a la falla ventilatoria, además de su clásica disautonomía con taquicardia sinusal persistente"
   }
  ],
  "verificado": "2026-12-28",
@@ -17428,7 +17736,7 @@ MP_CONTENIDO.agregar({
   "No: se piden en Guillain-Barré, que no explica este conjunto.",
   "Correcta: confirma la porfiria aguda.",
   "No: el dolor y los síntomas psiquiátricos apuntan a porfiria.",
-  "No: el plomo da debilidad, pero este conjunto sugiere porfiria."
+  "No: no explica la hiponatremia por secreción inadecuada."
  ]
 },
 {
@@ -17450,10 +17758,6 @@ MP_CONTENIDO.agregar({
  "trap": "Diagnosticar miastenia en toda debilidad fluctuante.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad",
-   "texto": "en Lambert Eaton están disminuidos o ausentes, pero pueden aumentar tras la contracción voluntaria"
-  },
-  {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 134",
    "texto": "Debilidad fluctuante: varía de intensidad a lo largo del día, en Lambert Eaton mejora con la actividad repetitiva."
   },
@@ -17464,6 +17768,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 137",
    "texto": "Botulismo: inicio agudo de neuropatía craneal bilateral (midriasis, diplopía, nistagmo, ptosis, disfagia, disartria y debilidad facial) asociado a parálisis flácida descendente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 134",
+   "texto": "En MG los ROT son normales, en Lambert Eaton están disminuidos o ausentes, pero pueden aumentar tras la contracción voluntaria"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque del paciente con debilidad, p. 141",
+   "texto": "con caída del 10 % de los potenciales motores"
   }
  ],
  "verificado": "2026-12-28",
@@ -17511,7 +17823,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no es la entidad que definen estos criterios.",
+  "No: la lesión esclerótica es criterio mayor de POEMS.",
   "No: no explica la lesión ósea ni las otras alteraciones.",
   "No: suele ser una mononeuritis múltiple axonal.",
   "Correcta: reúne los criterios obligatorios, un mayor y un menor."

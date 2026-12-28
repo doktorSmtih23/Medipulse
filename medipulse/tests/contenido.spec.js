@@ -115,6 +115,11 @@ test("las citas no traen escapes de formato (una barra invertida antes de un sig
   expect(mal).toEqual([]);
 });
 
+test("las citas no traen marcas de página del texto extraído", () => {
+  const mal = visibles("casos").filter(x => (x.cita || []).some(c => c.texto.includes("==="))).map(donde);
+  expect(mal).toEqual([]);
+});
+
 test("en una especialidad verificada, también las fichas y tarjetas visibles traen su cita y la fecha", () => {
   const verificadas = C.esp.filter(e => e.revision === "verificada").map(e => e.especialidad);
   expect(verificadas).toEqual(expect.arrayContaining(["Medicina Interna", "Pediatría", "Ginecología", "Cirugía", "Epidemiología y Estadística", "Ortopedia y Traumatología", "Urología", "Mastología", "Psiquiatría", "Toxicología"]));

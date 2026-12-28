@@ -3897,21 +3897,13 @@ MP_CONTENIDO.agregar({
   "Lumateperona"
  ],
  "correct": 0,
- "whyCorrect": "El aripiprazol tuvo la mejor aceptabilidad, medida como abandono por cualquier causa. La lumateperona tuvo la mayor eficacia y la menor aceptabilidad.",
+ "whyCorrect": "El aripiprazol tuvo la mejor aceptabilidad, medida como abandono por cualquier causa. La comparación es indirecta, sin estudios que los enfrenten. La lumateperona tuvo la mayor eficacia y la menor aceptabilidad.",
  "pearl": "Al elegir el adyuvante se sopesan juntas la eficacia y la aceptabilidad.",
  "trap": "Elegir por eficacia sin mirar los abandonos.",
  "cita": [
   {
    "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), aceptabilidad",
    "texto": "with aripiprazole exhibiting the highest acceptability"
-  },
-  {
-   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
-   "texto": "The highest acceptability was noted for aripiprazole (RR, 1.16; 95% CrI, 0.89-1.50), followed hierarchically by cariprazine (RR, 1.44; 95% CrI, 1.15-1.82), brexpiprazole (RR, 1.47;"
-  },
-  {
-   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
-   "texto": "and lumateperone (RR, 2.30; 95% CrI, 1.45-3.84) compared to placebo"
   },
   {
    "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
@@ -3924,6 +3916,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
    "texto": "and acceptability (ie, all-cause discontinuation)."
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "The highest acceptability was noted for aripiprazole (RR, 1.16; 95% CrI, 0.89-1.50)"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "followed by cariprazine (RR, 1.44; 95% CrI, 1.15-1.82), brexpiprazole (RR, 1.47; 95% CrI, 1.18-1.85), quetiapine XR (RR, 1.56; 95% CrI, 1.14-2.12), and lumateperone (RR, 2.30; 95% CrI, 1.45-3.84)"
+  },
+  {
+   "donde": "Metaanálisis en red de antipsicóticos adyuvantes (JAMA Psychiatry 2026), texto completo",
+   "texto": "there are no head-to-head trials"
   }
  ],
  "verificado": "2026-12-28",
