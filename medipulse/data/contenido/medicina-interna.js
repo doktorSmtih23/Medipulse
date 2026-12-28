@@ -14173,16 +14173,20 @@ MP_CONTENIDO.agregar({
    "texto": "también se dispone de pruebas serológicas, midiendo IgM específica contra fiebre amarilla mediante técnica de ELISA posterior al sexto día de síntomas."
   },
   {
-   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 37",
-   "texto": "Su detección es posible mediante cultivo, RT-PCR o a través del antígeno NS1"
-  },
-  {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
    "texto": "El estándar de referencia para los métodos indirectos y en general para el diagnóstico de la leptospirosis es la prueba de aglutinación microscópica (MAT por sus siglas en inglés)"
   },
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
    "texto": "El tratamiento es de soporte, no existe una terapia antiviral específica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 36",
+   "texto": "El dengue es una infección viral transmitida por los mosquitos Aedes aegypti y Aedes albopictus"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 37",
+   "texto": "Durante una infección aguda primaria, el virus puede encontrarse en la sangre en los primeros 5 a 6 días después del inicio de los síntomas. Su detección es posible mediante cultivo, RT-PCR o a través del antígeno NS1"
   }
  ],
  "verificado": "2026-12-28",
@@ -14261,6 +14265,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
    "texto": "Malaria complicada Tratamiento inicial • Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
+   "texto": "Malaria por P. falciparum • Artemeter+lumefantrina TCA (5-24 mg/kg peso de artemeter y 29-144 mg/kg de lumefantrina) vía oral cada 12 horas por tres días con las comidas. • Dihidroartemisina+piperaquina (4 mg/kg y 18 mg/kg día) vía oral cada día por tres días. • Artesunato 4 mg/kg día y mefloquina 8 mg/kg día por tres días. • Artesunato 4 mg/kg día y amodiaquina 10 mg base /kg día por tres días. • Artesunato 4 mg/kg día por tres días, seguido de una dosis única de sulfadoxina- pirimetamina (25 mg/kg-1.25 mg/kg). Malaria por P. vivax, P. malariae, P. ovale y P. knowlesi cloroquina sensibles"
   }
  ],
  "verificado": "2026-12-28",
@@ -16603,14 +16611,6 @@ MP_CONTENIDO.agregar({
  "trap": "Empezar eritropoyetina sin haber evaluado el hierro.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
-   "texto": "se recomienda iniciar el hierro cuando la ferritina es <100 ng/mL e IST <40 %"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica",
-   "texto": "en pacientes con hemoglobina inferior a 10 g/dL"
-  },
-  {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 341",
    "texto": "antes de iniciar HIF, se deben corregir las causas tratables de la anemia."
   },
@@ -16621,6 +16621,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
    "texto": "definida por una ferritina <100 ng/mL y un índice de saturación de transferrina (IST) <20 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "Para pacientes con ERC sin hemodiálisis o en diálisis peritoneal, se recomienda iniciar el hierro cuando la ferritina es <100 ng/mL e IST <40 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Complicaciones de la enfermedad renal crónica, p. 340",
+   "texto": "Se sugiere iniciar el tratamiento con agentes estimulantes de la eritropoyesis (AEE) en pacientes con hemoglobina inferior a 10 g/dL"
   }
  ],
  "verificado": "2026-12-28",
