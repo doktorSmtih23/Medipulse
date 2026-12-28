@@ -16580,7 +16580,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Trombólisis por catéter",
   "Embolectomía abierta",
-  "Bypass quirúrgico urgente",
+  "Anticoagular y reevaluar mañana",
   "Amputación de la extremidad"
  ],
  "correct": 3,
@@ -16591,13 +16591,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
    "texto": "Intentar revascularizar podría traer incluso problemas como síndrome de isquemia–reperfusión sin ningún beneficio clínico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 107",
+   "texto": "III Irreversible Profunda, anestésico Profundo, parálisis Amputación por pérdida importante de tejido. Daños permanentes inevitables en los nervios. Inaudible Inaudible"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el daño ya es irreversible.",
   "No: el daño ya es irreversible.",
-  "No: expone a reperfusión sin beneficio.",
+  "No: no hay nada que esperar, el daño es irreversible.",
   "Correcta: la extremidad no es viable."
  ]
 },
@@ -16607,12 +16611,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Trombosis arterial: antes de la imagen",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Mujer de 68 años con dolor súbito en la pierna izquierda, palidez, frialdad y sin pulsos. La <span class='hy'>angiotomografía demora dos horas</span>. No tiene contraindicación para anticoagular. ¿Qué haces mientras tanto?",
+ "vignette": "Mujer de 68 años con dolor súbito en la pierna izquierda, palidez, frialdad sin pulsos y con menor sensibilidad en los dedos. La <span class='hy'>angiotomografía demora dos horas</span>. No tiene contraindicación para anticoagular. ¿Qué haces mientras tanto?",
  "options": [
-  "Esperar la imagen para decidir",
+  "Iniciar rivaroxabán oral",
   "Iniciar heparina no fraccionada",
   "Iniciar aspirina y clopidogrel",
-  "Iniciar trombólisis sistémica"
+  "Iniciar alteplasa intravenosa"
  ],
  "correct": 1,
  "whyCorrect": "La anticoagulación es el pilar del manejo y se puede iniciar antes de la imagen si la sospecha es alta. Se usa heparina no fraccionada en bolo y luego en infusión.",
@@ -16620,13 +16624,25 @@ MP_CONTENIDO.agregar({
  "trap": "Aplazar la heparina hasta confirmar la oclusión.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
-   "texto": "incluso se puede iniciar previo a realizar estudios imagenológicos diagnósticos que confirmen la sospecha"
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
+   "texto": "La anticoagulación sistémica es el pilar para el manejo de esta entidad e incluso se puede iniciar previo a realizar estudios imagenológicos diagnósticos que confirmen la sospecha"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 109",
+   "texto": "Cuando la trombosis arterial genera una isquemia no amenazante de una extremidad, el manejo principalmente se basa en anticoagulación, en este caso no se requieren infusiones de heparina no fraccionada y se puede iniciar de entrada anticoagulación, ya sea con heparinas de bajo peso molecular o anticoagulantes orales directos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
+   "texto": "normalmente entre 1.5-2.5 veces"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
+   "texto": "La trombólisis intraarterial por catéter instila un agente trombolítico (activador tisular del plasminógeno [tPA] es el más utilizado) directamente en la arteria ocluida."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el retraso aumenta el daño del tejido.",
+  "No: se da de entrada cuando la extremidad no está amenazada.",
   "Correcta: limita la extensión del trombo.",
   "No: la antiagregación no reemplaza la heparina.",
   "No: la trombólisis usada aquí es por catéter."
@@ -16638,10 +16654,10 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Trombosis arterial: dedo doloroso con pulsos",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Hombre de 69 años, con aterosclerosis extensa, a quien le hicieron un cateterismo hace 4 días. Tiene <span class='hy'>dolor, cianosis y frialdad en dos dedos del pie, con pulsos pedios palpables</span>. ¿Cuál es la explicación más probable?",
+ "vignette": "Hombre de 69 años, con aterosclerosis extensa, a quien le hicieron un cateterismo hace 4 días. Tiene <span class='hy'>dolor, cianosis y frialdad en dos dedos del pie derecho, con pulsos pedios palpables</span>. ¿Cuál es la explicación más probable?",
  "options": [
   "Embolia de la arteria femoral",
-  "Trombosis venosa profunda",
+  "Vasculitis de pequeños vasos",
   "Microembolias de cristales de colesterol",
   "Trombosis de la arteria poplítea"
  ],
@@ -16653,12 +16669,28 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
    "texto": "Puede producirse microembolización de cristales de colesterol (ateroembolia), causando oclusiones de vasos pequeños"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 106",
+   "texto": "Síndrome del dedo azul: implica isquemia digital, usualmente en los dedos de los pies, con flujo preservado en las arterias proximales. Generalmente se presenta con dolor, cianosis y frialdad en el o los dedos afectados, pero con pulsos distales palpables."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 110",
+   "texto": "Vasculitis: enfermedad bilateral, síntomas sistémicos, signos de enfermedad del tejido conectivo al examen físico, afección de otros órganos o sistemas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 105",
+   "texto": "La ruptura y embolización de una placa aterosclerótica expone material trombogénico, llevando a la formación de trombos y la embolización de cristales de colesterol o fragmentos de placa más grandes"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 105",
+   "texto": "Causas iatrogénicas: las intervenciones médicas, en particular los procedimientos vasculares, pueden causar o contribuir a la trombosis arterial. Algunos ejemplos son el cateterismo cardiaco, colocación de stents"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: faltarían los pulsos distales.",
-  "No: daría edema de la pierna, no isquemia de dedos.",
+  "No: suele ser bilateral y con síntomas sistémicos.",
   "Correcta: ocluyen vasos pequeños y respetan los pulsos.",
   "No: faltarían los pulsos distales."
  ]
@@ -16673,7 +16705,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Factor V Leiden y proteína C",
   "Homocisteína y antitrombina",
-  "Tomografía por emisión de positrones",
+  "Anticuerpos antifosfolípidos",
   "Electrocardiograma y ecocardiograma"
  ],
  "correct": 3,
@@ -16688,13 +16720,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
    "texto": "la evidencia actual no apoya la hipótesis de que alguna de las trombofilias hereditarias sean un factor de riesgo importante para la enfermedad arterial"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 110",
+   "texto": "El resto de etiologías, cuya incidencia es mucho menos frecuente, se estudian guiadas por signos, síntomas y factores sociodemográficos de cada paciente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 110",
+   "texto": "Síndrome antifosfolípido: eventos vasculares previos (arteriales o venosos), livedo reticularis, trombocitopenia, pérdidas obstétricas, alteraciones valvulares cardiacas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 110",
+   "texto": "persiste una alta sospecha que la trombosis sea de origen cardiogénico, se pueden extender estudios a holter de 24 horas y ecocardiograma transesofágico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no se piden de rutina en trombosis arterial.",
   "No: no son los estudios iniciales.",
-  "No: se busca cáncer solo si hay síntomas que lo sugieran.",
+  "No: se piden si hay datos que lo sugieran, como pérdidas obstétricas.",
   "Correcta: buscan la causa cardíaca."
  ]
 },
@@ -16717,11 +16761,11 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar todas las contraindicaciones como si pesaran igual.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial",
-   "texto": "Evento cerebrovascular establecido en los 2 meses previos"
+   "donde": "Memorias UdeA 2025, Enfoque de la trombosis arterial, p. 108",
+   "texto": "Contraindicaciones para tratamiento trombolítico en isquemia aguda de extremidad Absolutas ● Evento cerebrovascular establecido en los 2 meses previos. ● Sangrado activo. ● Sangrado gastrointestinal los 10 días previos. ● Neurocirugía o trauma intracraneal en los últimos 3 meses. Relativa ● RCP en los últimos 10 días. ● Cirugía mayor no vascular o de trauma en los últimos 10 días. ● Hipertensión no controlada (>180 mmHg PAS o >110 mmHg PAD). ● Punción de vaso no compresible. ● Cirugía ocular reciente. Relativa menor ● Falla hepática, particularmente con coagulopatía. ● Endocarditis bacteriana."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: ocurrió dentro de los 2 meses.",
   "No: es una contraindicación relativa.",
