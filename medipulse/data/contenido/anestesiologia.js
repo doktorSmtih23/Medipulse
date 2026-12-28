@@ -1479,6 +1479,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
    "texto": "weder eine medikamentöse Prophylaxe eines POD empfohlen (Empfehlung 3.1, niedrige Evidenz, schwache Empfehlung) noch ein bestimmtes Anästhesie- oder Operationsverfahren"
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, texto completo",
+   "texto": "Diese Multikomponentenintervention umfasst beispielsweise Maßnahmen wie Stressabbau, Schlafförderung (z. B. Geräuschminderung/Ohrstöpsel, Augenbinden), reorientierende Maßnahmen (z. B. Bereitstellung von Brillen und Hörgeräten), frühzeitige Entfernung von Kathetern, frühzeitiger Kostaufbau und Mobilisierung."
   }
  ],
  "verificado": "2026-12-27",
@@ -1518,6 +1522,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía ESAIC 2024 de delirium posoperatorio, resumen",
    "texto": "Zum therapeutischen Gebrauch von Dexmedetomidin beim Auftreten eines POD konnte insbesondere bei nichtherzchirurgischen Patienten aufgrund unzureichender Evidenz keine Empfehlung ausgesprochen werden."
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, texto completo",
+   "texto": "Die Anwendung sollte in Bolusform und mit der niedrigstmöglichen Dosis (0,125–0,25 mg) erfolgen, wobei eine maximale Tagesdosis von 3 mg nicht überschritten werden sollte."
+  },
+  {
+   "donde": "Guía ESAIC 2024 de delirium posoperatorio, texto completo",
+   "texto": "Vorsicht ist bei Menschen mit vorbestehenden neurologischen Erkrankungen wie der Parkinson-Krankheit oder Lewy-Körperchen-Demenz geboten."
   }
  ],
  "verificado": "2026-12-27",
@@ -1534,11 +1546,11 @@ MP_CONTENIDO.agregar({
  "topic": "Anestesia · Delirium posoperatorio: antecedente de mayor riesgo",
  "difficulty": "dificil",
  "src": "md_delirium26",
- "vignette": "Mujer de 84 años con <span class='hy'>fractura de cadera</span>, demencia, hipertensión y diabetes. Tuvo delirium en una hospitalización anterior. ¿Qué dato se asocia con más fuerza a un nuevo episodio?",
+ "vignette": "Mujer de 84 años con <span class='hy'>fractura de cadera</span>, demencia e hipertensión, programada para anestesia general. Tuvo delirium en una hospitalización anterior. ¿Qué dato se asocia con más fuerza a un nuevo episodio?",
  "options": [
   "La demencia",
   "La edad mayor de 80 años",
-  "La diabetes",
+  "La anestesia general",
   "El delirium previo"
  ],
  "correct": 3,
@@ -1552,18 +1564,22 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
-   "texto": "dementia (OR = 3.42, 95% CI [2.32-5.05]); diabetes (OR = 1.66, 95% CI [1.05-2.62])"
+   "texto": "age > 80 (odds ratios [OR] = 1.14, 95% CI [1.08-1.21])"
   },
   {
-   "donde": "Medicine 2026, delirium tras fractura de cadera, resumen",
-   "texto": "age > 80 (odds ratios [OR] = 1.14, 95% CI [1.08-1.21])"
+   "donde": "Delirium tras fractura de cadera, metaanálisis (Medicine 2026), Results:",
+   "texto": "Meta-analysis results suggest that prevalence of POD after hip fracture was (effect size = 23%, 95% confidence intervals [CI] [19–28%])"
+  },
+  {
+   "donde": "Delirium tras fractura de cadera, metaanálisis (Medicine 2026), Results:",
+   "texto": "dementia (OR = 3.42, 95% CI [2.32–5.05]); diabetes (OR = 1.66, 95% CI [1.05–2.62]); general anesthesia (OR = 1.53, 95% CI [1.09–2.15])"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: se asocia, pero con menor fuerza (OR 3,42).",
   "No: su asociación es menor (OR 1,14).",
-  "No: su asociación es menor (OR 1,66).",
+  "No: su asociación es menor (OR 1,53).",
   "Correcta: es la asociación más alta (OR 6,44)."
  ]
 },

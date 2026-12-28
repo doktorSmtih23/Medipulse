@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": "uro-c01",
@@ -1359,6 +1359,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA): analgesia",
    "texto": "Pain persisting despite analgesia warrants renal decompression"
+  },
+  {
+   "donde": "Akram M, et al. J Clin Med 2024 (guías EAU y AUA), 3.1. Medical Treatment",
+   "texto": "Several drugs are available to be used as medical expulsive therapy (MET) for urolithiasis [3,4,5]. These include α-blockers, calcium channel inhibitors, and phosphodiesterase type 5 (PDE5) inhibitors"
   }
  ],
  "verificado": "2026-12-27",
@@ -1384,7 +1388,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "La litotricia extracorpórea es poco eficaz en cálculos con densidad mayor de 1000 unidades Hounsfield.",
- "pearl": "Más de 1000 UH: piensa en endoscopia o percutánea.",
+ "pearl": "Más de 1000 UH: la litotricia extracorpórea probablemente falle.",
  "trap": "Decidir solo por el tamaño y olvidar la densidad.",
  "cita": [
   {
@@ -1392,7 +1396,7 @@ MP_CONTENIDO.agregar({
    "texto": "SWL is unlikely to be effective for stones with a density of >1000 HU"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el umbral descrito es mayor.",
   "No: el umbral descrito es mayor.",

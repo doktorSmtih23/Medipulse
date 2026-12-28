@@ -78,6 +78,31 @@ test("ningún caso visible se apoya en una fuente de la que solo se leyó el res
   expect(sobran, "quita estos ids de SOLO_RESUMEN_PENDIENTES").toEqual([]);
 });
 
+// Casos auditados contra el documento completo (método en docs/AUDITORIA_CASOS.md): lo que afirman la
+// explicación y el análisis de cada opción se tiene que poder comprobar en la propia tarjeta.
+const AUDITADOS = Object.values(require("../tools/auditoria/auditados.json").bloques).flat();
+// Cifras sueltas; las que van pegadas a una letra (VEF1, PaCO2) son parte de un nombre.
+const cifras = t => (String(t).match(/(?<![\p{L}\d]|\d[.,])\d+(?:[.,]\d+)?/gu) || []).map(n => n.replace(",", ".").replace(/\.0+$/, ""));
+test("en los casos auditados, toda cifra de la explicación está en la cita, el enunciado o la opción", () => {
+  const casos = visibles("casos").filter(q => AUDITADOS.includes(String(q.id)));
+  expect(casos.map(q => String(q.id)).sort(), "un id auditado no existe o quedó pendiente").toEqual([...AUDITADOS].sort());
+  const mal = casos.flatMap(q => {
+    const base = [q.vignette, ...q.cita.map(c => c.texto)];
+    const faltan = (texto, ...opciones) => { const hay = new Set(cifras([...base, ...opciones].join(" "))); return cifras(texto).filter(n => !hay.has(n)); };
+    const sueltas = [...faltan([q.whyCorrect, q.pearl, q.trap].join(" "), q.options[q.correct]),
+      ...(q.porOpcion || []).flatMap((t, i) => faltan(t, q.options[i], q.options[q.correct]))];
+    return sueltas.length ? [`${q.id}: ${[...new Set(sueltas)].join(" ")}`] : [];
+  });
+  expect(mal).toEqual([]);
+  expect(casos.filter(q => !q.porOpcion).map(donde), "a un caso auditado le falta porOpcion").toEqual([]);
+});
+
+test("la cola de auditoría no repite casos ya auditados y contiene todos los de fuentes solo en resumen", () => {
+  const cola = require("../tools/auditoria/por-auditar.json").ids;
+  expect(cola.filter(id => AUDITADOS.includes(id))).toEqual([]);
+  expect(SOLO_RESUMEN_PENDIENTES.filter(id => !cola.includes(id))).toEqual([]);
+});
+
 test("las citas no traen escapes de formato (una barra invertida antes de un signo)", () => {
   const mal = visibles("casos").filter(x => (x.cita || []).some(c => /\\[<>]/.test(c.texto))).map(donde);
   expect(mal).toEqual([]);

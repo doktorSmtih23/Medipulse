@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": 5,
@@ -12738,6 +12738,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, definición, diagnóstico",
    "texto": "The definition of SGA requires knowledge of gestational age, precise anthropometric measurements at birth, and appropriate reference data for birth weight and birth length"
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Essential points",
+   "texto": "Low birth weight is defined by the World Health Organization (WHO) as a birth weight of less than 2500 g (1). This definition includes, however, both preterm neonates, who are generally born with an appropriate size for their gestational age, and neonates with a low birth weight for gestational age."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Definition of SGA and Intrauterine Growth Retardation",
+   "texto": "IUGR refers to inappropriate gain in estimated fetal weight and abdominal circumference during a certain period of gestation based on 2 ultrasound measurements, irrespective of the size at birth"
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Definitions",
+   "texto": "Being born SGA is defined as having a birth weight and/or birth length below −2 SDS for gestational age."
   }
  ],
  "verificado": "2026-12-27",
@@ -12769,6 +12781,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, resumen, remisión",
    "texto": "Children born SGA with persistent short stature < −2.5 SDS at age 2 years or < −2 SDS at 3 to 4 years of age, should be referred for diagnostic workup."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Early Life and Childhood",
+   "texto": "As bone age is inaccurate in predicting adult height in children born SGA (4), routine bone age assessment is not recommended."
   }
  ],
  "verificado": "2026-12-27",
@@ -12804,6 +12820,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, recomendación 28, adulto joven",
    "texto": "Long-term medical and metabolic follow-up of previously GH-treated young adults born SGA is recommended in those with risk factors for metabolic and/or cardiovascular disease"
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Additional challenges in low- and middle-income countries",
+   "texto": "Bone mineral density and kidney function should only be investigated when clinically indicated."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Clinical management during GH treatment (Table 5)",
+   "texto": "GH treatment is discontinued in case of (near-)adult height attainment defined as growth rate less than 1 cm in 6 months in combination with closed epiphyses"
   }
  ],
  "verificado": "2026-12-27",
@@ -12856,7 +12880,7 @@ MP_CONTENIDO.agregar({
   "Mantener la lactancia y evitar el exceso de peso",
   "Sumar fórmula enriquecida hasta que iguale la talla",
   "Dejar que gane peso rápido, porque arrastra la talla",
-  "Restringir las tomas para que baje de percentil"
+  "Iniciar alimentación complementaria desde ya"
  ],
  "correct": 0,
  "whyCorrect": "En el lactante sano no se recomienda suplementar antes de los 6 meses, y la ganancia excesiva de peso se asocia con un perfil cardiometabólico desfavorable en la adultez.",
@@ -12870,6 +12894,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, recomendación 5, peso posnatal",
    "texto": "It is recommended to avoid additional nutritional supplementation to healthy infants up to the age of 6 months unless the infant suffers from malnutrition."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Additional challenges in low- and middle-income countries",
+   "texto": "This may only be achieved by changing the feeding policy based on very close monitoring of the growth trajectory—allowing neither failure to thrive nor excessive catch-up in weight."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Additional challenges in low- and middle-income countries",
+   "texto": "Therefore, current WHO policy recommends exclusive breastfeeding or using standard formulas rather than nutrient-enriched formulas up to the age of 6 months."
   }
  ],
  "verificado": "2026-12-27",
@@ -12877,7 +12909,7 @@ MP_CONTENIDO.agregar({
   "Correcta: protege la salud futura.",
   "No: no se recomienda suplementar a un lactante sano.",
   "No: la ganancia acelerada aumenta el riesgo metabólico.",
-  "No: tampoco debe permitirse una falla de crecimiento."
+  "No: se recomienda lactancia o fórmula estándar hasta los 6 meses."
  ]
 },
 {
@@ -12905,14 +12937,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Consenso internacional de pequeño para la edad gestacional, efecto en la talla adulta, análogo de GnRH",
    "texto": "postponement of puberty with a gonadotropin-releasing hormone analogue (GnRHa) for 2 years results in an average improvement in adult height"
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Abstract",
+   "texto": "Treatment with 0.033 to 0.067 mg GH/kg/day is recommended in case of persistent short stature at age of 3 to 4 years."
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, Clinical management during GH treatment (Table 5)",
+   "texto": "A French study showed that cessation of GH treatment after a positive growth response for 3 years leads to catch-down growth and is, therefore, not recommended"
+  },
+  {
+   "donde": "Consenso internacional de pequeño para la edad gestacional, mutaciones de IGF1",
+   "texto": "Children with biallelic (homozygous or compound heterozygous) IGF1 mutations (OMIM-608747) are born with a very low birth weight and length and microcephaly, although patients homozygous for less disruptive IGF1 mutations or harboring heterozygous IGF1 mutations have a milder phenotype. Recombinant IGF-I treatment is moderately effective"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: pospone la pubertad y mejora la talla adulta.",
   "No: supera el rango recomendado.",
   "No: suspender tras buena respuesta hace perder talla.",
-  "No: se describe para defectos específicos del eje de IGF-I."
+  "No: se describe para mutaciones del gen de IGF-I."
  ]
 },
 {
@@ -13476,14 +13520,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nat Rev Dis Primers, atresia biliar, sección Diagnosis",
    "texto": "Prompt diagnostic evaluation is necessary in all infants who remain jaundiced beyond 2 weeks of age if formula-fed or 3 weeks if breastfed"
+  },
+  {
+   "donde": "Nat Rev Dis Primers 2024, atresia biliar, texto completo",
+   "texto": "Biliary atresia (BA) is a progressive inflammatory fibrosclerosing disease of the biliary system and a major cause of neonatal cholestasis."
+  },
+  {
+   "donde": "Nat Rev Dis Primers 2024, atresia biliar, Diagnosis",
+   "texto": "Differential diagnosis includes monogenic aetiologies (25%), such as Alagille syndrome, other congenital causes, such as ɑ1-antitrypsin deficiency, cystic fibrosis, tyrosinaemia, choledochal cyst and others, total parenteral nutrition-associated cholestasis and so-called idiopathic neonatal hepatitis."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es un diferencial menos frecuente.",
+  "No: está en el diferencial, pero no es la causa más frecuente.",
   "Correcta: es la causa más frecuente y la urgencia.",
   "No: es un diferencial de causa monogénica.",
-  "No: es un diagnóstico diferencial."
+  "No: está en el diferencial, pero no es la causa más frecuente."
  ]
 },
 {
@@ -13497,7 +13549,7 @@ MP_CONTENIDO.agregar({
   "Portoenterostomía de Kasai",
   "Trasplante hepático como primer paso",
   "Antibióticos y ursodesoxicólico solos",
-  "Diferir cirugía hasta hipertensión portal"
+  "Hepaticoyeyunostomía en Y de Roux"
  ],
  "correct": 0,
  "whyCorrect": "La portoenterostomía de Kasai realizada a tiempo restaura el flujo biliar en 50 a 75 % de los pacientes.",
@@ -13515,14 +13567,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nat Rev Dis Primers, atresia biliar, sección Liver transplantation",
    "texto": "Liver transplantation is the treatment for real or expected KPE failures"
+  },
+  {
+   "donde": "Nat Rev Dis Primers 2024, atresia biliar, Antibiotics and ursodeoxycholic acid",
+   "texto": "The use of both agents is widespread and uncontentious but with virtually no actual evidence. Cholangitis is a common postoperative problem — it occurs in up to 80% of patients after KPE"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "Correcta: es el tratamiento estándar inicial.",
-  "No: se reserva sobre todo para casos tardíos o fracaso.",
-  "No: son complementos tras el Kasai.",
-  "No: el Kasai debe hacerse a tiempo."
+  "No: es el tratamiento de los fracasos, reales o esperados, del Kasai.",
+  "No: se usan como complemento, con casi ninguna evidencia.",
+  "No: el estándar inicial es la portoenterostomía de Kasai."
  ]
 },
 {
@@ -13546,6 +13602,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nat Rev Dis Primers, atresia biliar, resumen, trasplante",
    "texto": "60-75% of patients require liver transplantation by the age of 18 years."
+  },
+  {
+   "donde": "Nat Rev Dis Primers 2024, atresia biliar, texto completo",
+   "texto": "timely KPE restores bile flow in only 50–75% of patients of whom many subsequently develop cholangitis, portal hypertension and progressive fibrosis; 60–75% of patients require liver transplantation by the age of 18 years."
   }
  ],
  "verificado": "2026-12-27",
@@ -13647,9 +13707,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, asociados",
    "texto": "Our study, in addition to the existing literature, supports that cesarean delivery, low birth weight, and multiple births should not be included as risk factors for selective screening programs"
+  },
+  {
+   "donde": "JAMA Netw Open 2025, metaanálisis de factores de riesgo, texto completo",
+   "texto": "family history (OR, 3.83 [95% CI, 2.05-7.15])"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: se asoció, pero con menor fuerza.",
   "Correcta: es el factor con mayor asociación.",
@@ -13672,7 +13736,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 0,
  "whyCorrect": "El oligohidramnios se asoció con displasia verificada por ecografía y puede considerarse como factor adicional de remisión.",
- "pearl": "Poco líquido, poco espacio: piensa en la cadera.",
+ "pearl": "Oligohidramnios: piensa en la cadera.",
  "trap": "Limitarse a podálica y antecedente familiar.",
  "cita": [
   {
@@ -13684,7 +13748,7 @@ MP_CONTENIDO.agregar({
    "texto": "Cesarian delivery, primiparity (firstborn), low birth weight, multiple births, and prematurity were not found to be associated with a risk of DDH"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: se asoció y se propone como criterio.",
   "No: no se asoció con el riesgo.",
@@ -15107,7 +15171,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "Sin enfermedad activa ni obstrucción se sugiere iniciar la alimentación enteral en los primeros 7 días tras la cirugía, con o sin estoma.",
- "pearl": "Alimentar temprano: antes del día 8.",
+ "pearl": "Alimentar temprano: dentro de la primera semana.",
  "trap": "Esperar al cierre del estoma para alimentar.",
  "cita": [
   {
@@ -15173,8 +15237,8 @@ MP_CONTENIDO.agregar({
  "trap": "Medir glucemia a todo recién nacido sano.",
  "cita": [
   {
-   "donde": "Rusu C, et al. J Clin Med 2026: grupos de riesgo",
-   "texto": "preterm infants, small-for-gestational-age (SGA) neonates, infants of diabetic mothers"
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 1. Introduction",
+   "texto": "particularly among at-risk newborns such as preterm infants, small-for-gestational-age (SGA) neonates, infants of diabetic mothers, and critically ill neonates."
   }
  ],
  "verificado": "2026-12-27",
@@ -15206,12 +15270,28 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
    "texto": "40% oral dextrose gel as first-line therapy for selected asymptomatic or mildly symptomatic neonates"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 5. Integrated Clinical Algorithm for Practice",
+   "texto": "Transitional Management: Early and frequent feeding; consider 40% oral dextrose gel; re-test at 30–60 min."
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 2. Historical Overview of Diagnosis and Treatment",
+   "texto": "incorporation of 40% oral dextrose gel have reduced the need for intravenous therapy and NICU admission to selected cases."
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, evolución del manejo",
+   "texto": "rapid escalation for severe or symptomatic cases"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, tabla de algoritmos",
+   "texto": "NO IV ACCESS give Glucagon IM"
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
   "No: la vía intravenosa se reserva para casos graves o sintomáticos.",
-  "No: el glucagón es para casos graves sin acceso venoso.",
+  "No: el glucagón intramuscular figura para cuando no hay acceso venoso.",
   "No: hay que intervenir y repetir la medición en 30 a 60 minutos.",
   "Correcta: es la primera línea en el asintomático."
  ]
@@ -15224,9 +15304,9 @@ MP_CONTENIDO.agregar({
  "src": "jcm_hipog26",
  "vignette": "Recién nacido pretérmino con <span class='hy'>temblor, hipotonía y una convulsión</span>; el glucómetro marca un valor muy bajo. ¿Qué haces?",
  "options": [
-  "Esperar la confirmación del laboratorio",
+  "Pasar dextrosa al 50 % intravenosa",
   "Dar gel oral y repetir en una hora",
-  "Iniciar dextrosa intravenosa de inmediato",
+  "Iniciar dextrosa al 10 % intravenosa",
   "Poner glucagón intramuscular y reevaluar"
  ],
  "correct": 2,
@@ -15237,11 +15317,23 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Rusu C, et al. J Clin Med 2026: tratamiento",
    "texto": "Severe or symptomatic cases require IV glucose infusion and continuous monitoring"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, tabla de algoritmos",
+   "texto": "Give IV 10% glucose 2.5 mL/kg"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, tabla de algoritmos",
+   "texto": "NO IV ACCESS give Glucagon IM"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, texto completo",
+   "texto": "All guidelines recommended targeted screening of at-risk neonates and immediate treatment of symptomatic hypoglycemia."
   }
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: la confirmación no debe retrasar el tratamiento.",
+  "No: en el neonato se usa dextrosa al 10 %, no concentrada.",
   "No: el cuadro grave exige glucosa intravenosa.",
   "Correcta: es una urgencia.",
   "No: se reserva para cuando no hay acceso venoso."
@@ -15257,7 +15349,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Promediar dos lecturas capilares del glucómetro",
   "Esperar el valor del laboratorio antes de tratar",
-  "Darla por falsa porque el neonato no tiene síntomas",
+  "Iniciar dextrosa intravenosa mientras llega el laboratorio",
   "Confirmar con gasómetro o laboratorio sin demorar el manejo"
  ],
  "correct": 3,
@@ -15266,15 +15358,27 @@ MP_CONTENIDO.agregar({
  "trap": "Tomar el glucómetro como valor definitivo o dejar de tratar esperando.",
  "cita": [
   {
-   "donde": "Rusu C, et al. J Clin Med 2026: medición",
-   "texto": "confirming low readings with laboratory testing or a blood gas analyzer when feasible"
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 6. Discussion",
+   "texto": "A further challenge in neonatal hypoglycemia management is the limited accuracy of point-of-care glucometers at low glucose concentrations."
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 5. Integrated Clinical Algorithm for Practice",
+   "texto": "Severe or symptomatic cases require IV glucose infusion and continuous monitoring"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 6. Discussion",
+   "texto": "40% oral dextrose gel as first-line therapy for selected asymptomatic or mildly symptomatic neonates"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 6. Discussion",
+   "texto": "confirming low readings with laboratory testing or a blood gas analyzer when feasible—without delaying treatment disproportionately"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el mismo método conserva la inexactitud.",
   "No: la confirmación no debe demorar el tratamiento.",
-  "No: puede haber hipoglucemia sin síntomas.",
+  "No: la vía intravenosa se reserva para casos graves o sintomáticos.",
   "Correcta: es lo recomendado."
  ]
 },
@@ -15299,9 +15403,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Rusu C, et al. J Clin Med 2026: hipoglucemia persistente",
    "texto": "Persistent Hypoglycemia (>48–72 h): Obtain critical sample; target higher glucose levels; initiate endocrine–metabolic evaluation"
+  },
+  {
+   "donde": "J Clin Med 2026, hipoglucemia neonatal, 6. Discussion",
+   "texto": "Persistent or recurrent hypoglycemia beyond the transitional period warrants timely etiologic evaluation, including endocrine and metabolic assessment"
+  },
+  {
+   "donde": "Rusu C, 5. Integrated Clinical Algorithm for Practice",
+   "texto": "Transitional Management: Early and frequent feeding; consider 40% oral dextrose gel; re-test at 30–60 min"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: pasadas 48 a 72 horas ya obliga a estudiar.",
   "No: primero se toma la muestra crítica y se busca la causa.",
@@ -15338,9 +15450,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-27",
  "porOpcion": [
-  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
-  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
-  "No: es un factor de riesgo; si persiste, hay que buscar otra causa.",
+  "No: lo que persiste pide buscar causas endocrinas o metabólicas.",
+  "No: tras la transición se estudian causas endocrinas o metabólicas.",
+  "No: no explica por sí sola una hipoglucemia que persiste.",
   "Correcta: son las causas a descartar."
  ]
 },
@@ -15638,7 +15750,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "El varón no muestra cambios evidentes en los genitales y puede pasar inadvertido; la crisis aparece entre los 7 y 20 días con hiponatremia e hiperkalemia.",
- "pearl": "Varón con choque y potasio alto a las 2 semanas: suprarrenal.",
+ "pearl": "Varón con choque y potasio alto entre los 7 y 20 días: suprarrenal.",
  "trap": "Descartar una causa suprarrenal porque los genitales del varón son normales.",
  "cita": [
   {
@@ -15648,13 +15760,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: alteraciones",
    "texto": "hypovolemia, hypoglycemia, hyponatremia, and hyperkalemia"
+  },
+  {
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Newborn Screening and Diagnosis",
+   "texto": "Infants with 46,XY karyotype can be missed, as there are no overt physical characteristics."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la hiponatremia con potasio alto a esta edad orienta a la glándula suprarrenal.",
-  "No: no explica la hiperkalemia ni el choque.",
-  "No: no explica por sí sola la hiperkalemia.",
+  "No: sodio bajo y potasio alto a esta edad apuntan a crisis suprarrenal.",
+  "No: sodio bajo y potasio alto a esta edad apuntan a crisis suprarrenal.",
+  "No: sodio bajo y potasio alto a esta edad apuntan a crisis suprarrenal.",
   "Correcta: explica edad, choque y electrolitos."
  ]
 },
@@ -15677,8 +15793,16 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar un tamizaje positivo como diagnóstico confirmado.",
  "cita": [
   {
-   "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: tamizaje",
-   "texto": "Guidelines recommend that first-tier screens use 17-hydroxyprogesterone (17-OHP) assays"
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Newborn Screening and Diagnosis",
+   "texto": "Guidelines recommend that first-tier screens use 17-hydroxyprogesterone (17-OHP) assays standardized to a common technology with norms by gestational age"
+  },
+  {
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Newborn Screening and Diagnosis",
+   "texto": "False positive rates are high; therefore, any positive screen requires confirmatory testing"
+  },
+  {
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Mineralocorticoid Treatment",
+   "texto": "Therefore, careful monitoring of blood pressure and serum plasma renin activity can aid in the titration of sodium chloride and fludrocortisone dosing"
   }
  ],
  "verificado": "2026-12-27",
@@ -15686,7 +15810,7 @@ MP_CONTENIDO.agregar({
   "No: no es el marcador de la primera etapa.",
   "No: no es el marcador de la primera etapa.",
   "Correcta: es el marcador de tamizaje.",
-  "No: se usa en el seguimiento del mineralocorticoide."
+  "No: se usa para ajustar el mineralocorticoide en el seguimiento."
  ]
 },
 {
@@ -15745,6 +15869,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: mineralocorticoide",
    "texto": "all infants with classic CAH (salt-wasting and simple virilizing) receive fludrocortisone and adequate dietary sodium"
+  },
+  {
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Mineralocorticoid Treatment",
+   "texto": "Clinically apparent aldosterone deficiency is present in those with classic CAH, but subclinical aldosterone is present in all forms of 21OHD"
   }
  ],
  "verificado": "2026-12-27",
@@ -15811,14 +15939,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Nokoff NJ, et al. J Clin Endocrinol Metab 2025: seguimiento",
    "texto": "Clinicians should not attempt to completely normalize 17-OHP concentrations, as this will result in overtreatment and iatrogenic Cushing syndrome"
+  },
+  {
+   "donde": "JCEM 2025, hiperplasia suprarrenal congénita, Monitoring",
+   "texto": "On physical and radiographic examination, providers should evaluate for growth acceleration, signs of virilization, and advanced bone maturation, as these may indicate undertreatment."
+  },
+  {
+   "donde": "Nokoff NJ, Monitoring",
+   "texto": "with the exception of 17-OHP, where normal values indicate overtreatment"
+  },
+  {
+   "donde": "Nokoff NJ, Monitoring",
+   "texto": "Decreased growth velocity, accelerated weight gain, and hypertension may occur with chronic overtreatment"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: el exceso de andrógenos aceleraría la talla.",
   "No: el crecimiento y el peso dicen lo contrario.",
   "Correcta: hay exceso de glucocorticoide.",
-  "No: agravaría el hipercortisolismo."
+  "No: hay signos de sobretratamiento, no de falta de dosis."
  ]
 },
 {

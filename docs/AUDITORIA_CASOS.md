@@ -1,0 +1,100 @@
+# Método para auditar casos existentes (bloques de hasta 100)
+
+El autor no puede revisar caso por caso: las reglas de [AGENTS.md](../AGENTS.md) se cumplen completas o el
+caso queda `"estado": "pendiente"`. Todos los comandos se corren dentro de `medipulse/`.
+
+## 1. Armar el bloque
+
+```bash
+node tools/auditoria/bloque.js
+```
+
+Toma fuentes completas, primero las que solo se leyeron en resumen.
+
+## 2. Conseguir el documento completo de cada fuente
+
+- Orden de búsqueda: Drive del autor, PubMed Central, la revista o la entidad que publica la guía.
+- Un archivo `<src>.txt` por fuente en una carpeta **fuera del repositorio** (es público y los textos tienen derechos de autor).
+- Se lee entero. Si solo se consigue el resumen, o una parte, se dice; lo que no se pueda citar literal no se afirma.
+- Sin documento: el caso queda `"estado": "pendiente"` y la fuente va a la lista que se le pide al autor.
+
+## 3. Revisar cada caso
+
+```bash
+node tools/auditoria/bloque.js ver <id> <id>
+```
+
+Cada punto se comprueba en cada caso, no por muestreo:
+
+1. **Respuesta correcta:** es la única defendible según el documento, para esa población y situación.
+2. **Fuente:** de 2021 en adelante (salvo norma legal vigente) y sin una versión más nueva que la cambie.
+3. **Cita:** frase literal, leída en su contexto (misma población, fármaco y momento).
+4. **Respaldo:** cada afirmación de la explicación, la perla, la trampa y cada línea de `porOpcion` tiene su
+   frase en la cita o su dato en el enunciado. Si no la hay, se agrega la cita o se borra la afirmación.
+5. **Distractores:** cada uno se descarta solo con un dato de la fuente. Pregunta de control: «¿alguien que no
+   la leyó lo tacha por sentido común, por absurdo o porque no responde a la pregunta?». Si sí, se reescribe.
+6. **Pistas:** sin coletillas, sin que el resaltado señale la respuesta, sin que la correcta sea la única con
+   justificación o la más larga.
+7. **Clasificación:** `tipo` y tema coinciden con lo que se pregunta. El `id` no cambia.
+
+Antes de aceptar una cita nueva se lee de dónde sale (encabezado, fila de la tabla o recomendación): una frase
+que coincide en palabras puede hablar de otra población, fármaco o situación. Cada frase nueva de la explicación,
+la perla o la trampa señala su cita, o no se escribe. Un distractor nuevo se busca primero en la fuente: ella
+misma puede apoyarlo y volverlo defendible.
+
+Los cambios se escriben en un parche (guardado fuera del repositorio) que recorta las citas del texto, sin
+transcribirlas:
+
+```bash
+python3 -I tools/auditoria/aplicar.py <parche.py> <carpeta-de-textos>
+```
+
+## 4. Comprobaciones automáticas
+
+Pasar los ids aprobados de la cola a la lista de auditados (los que quedan `"pendiente"` se quedan en la cola):
+
+```bash
+node tools/auditoria/bloque.js cerrar <n> <id> <id>
+```
+
+Y correr:
+
+```bash
+node tools/auditoria/citas.js <carpeta-de-textos>
+```
+
+```bash
+npm test
+```
+
+```bash
+npm run revisar
+```
+
+Las pruebas exigen, en todo caso auditado: cifras con respaldo, `porOpcion`, fuente leída completa, citas sin
+escapes. La herramienta de citas comprueba que cada frase esté en el documento.
+
+## 5. Segundo par de ojos
+
+Un agente de solo lectura revisa el bloque ya corregido, con los textos, y responde por cada caso: (a) qué
+afirmación no tiene respaldo, (b) qué cita existe pero habla de otra cosa, (c) qué distractor se cae sin haber
+leído la fuente, (d) qué opción es discutible o qué pista delata la respuesta. Cada hallazgo se verifica en la
+fuente antes de aplicarlo. Después el revisor vuelve a mirar solo los casos que se cambiaron, y se repite el paso 4.
+
+## 6. Entregar
+
+- Subir la versión de `CACHE` en `sw.js` y la fecha `actualizado`.
+- Informar cuántos quedaron aprobados, corregidos y pendientes (y por qué), qué se leyó de cada fuente y los DOI.
+- Capturas a 390 px antes de cualquier PR; no se publica sin el visto bueno del autor.
+- La revisión por un médico que exige AGENTS.md no la puede hacer un agente: se declara como pendiente.
+
+## Cada error nuevo se vuelve regla
+
+Si el autor o el revisor encuentran un fallo que este método dejó pasar, se agrega aquí y, si se puede
+comprobar solo, se escribe primero la prueba que falla.
+
+Fallos ya vistos (bloque 1): citas solo del resumen; frases de `porOpcion` más amplias que la cita; cifras sin
+cita; distractores absurdos («a los 3 años», «dar de alta sin más»); opción correcta con la justificación
+pegada; resaltado que señalaba la respuesta; barras invertidas dentro de las citas; distractor que la propia
+fuente apoyaba; cita de una recomendación sobre otra situación (trombofilia antes de anticonceptivos respaldada
+con una de tromboprofilaxis).

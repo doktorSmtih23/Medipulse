@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": 4,
@@ -2989,6 +2989,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 1.9.10",
    "texto": "If an OGTT cannot be performed, fasting plasma glucose and/or glycated haemoglobin (HbA1c) could be considered, noting significantly reduced accuracy."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.9.12",
+   "texto": "Insulin resistance is a pathophysiological factor in PCOS; however, clinically available insulin assays are of limited clinical relevance and are not recommended in routine care"
   }
  ],
  "verificado": "2026-12-27",
@@ -2996,7 +3000,7 @@ MP_CONTENIDO.agregar({
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
   "No: es alternativa si no se puede hacer la curva, con menor exactitud.",
   "Correcta: la más exacta, con cualquier IMC.",
-  "No: no es la prueba recomendada para el estado glucémico."
+  "No: las pruebas de insulina no se recomiendan en la atención habitual."
  ]
 },
 {
@@ -3024,6 +3028,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 4.4.2",
    "texto": "Metformin could be used over COCP for metabolic indications in PCOS."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación sobre antiandrógenos",
+   "texto": "In combination with effective contraception, anti-androgens could be considered to treat hirsutism in women with PCOS, if there is a suboptimal response after a minimum of 6 months of COCP and/or cosmetic therapy."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.3.1",
+   "texto": "Letrozole should be the first-line pharmacological treatment for ovulation induction in infertile anovulatory women with PCOS, with no other infertility factors."
   }
  ],
  "verificado": "2026-12-27",
@@ -3059,9 +3071,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 5.3.2",
    "texto": "The use of letrozole is still off-label in many countries."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 5.4.1.1",
+   "texto": "Metformin could be used alone, in women with PCOS with anovulatory infertility and no other infertility factors, to improve clinical pregnancy and live birth rates, whilst informing women that there are more effective ovulation agents."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, uso fuera de indicación",
+   "texto": "Where off-label use of ovulation induction agents is allowed, healthcare professionals need to inform women and discuss the evidence, possible concerns, and side effects."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: es una alternativa; la primera línea es el letrozol.",
   "No: puede usarse, pero hay inductores más eficaces.",
@@ -3080,7 +3100,7 @@ MP_CONTENIDO.agregar({
   "Cambiar el anticonceptivo por espironolactona",
   "Cambiar el anticonceptivo por metformina",
   "Añadir espironolactona sin suspenderlo",
-  "Mantener igual hasta completar dos años"
+  "Mantener igual hasta los 12 meses"
  ],
  "correct": 2,
  "whyCorrect": "Si la respuesta es insuficiente tras al menos 6 meses de anticonceptivo o medidas cosméticas, puede añadirse un antiandrógeno junto con anticoncepción eficaz, por el riesgo de subvirilización de un feto masculino.",
@@ -3094,6 +3114,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 4.6.3",
    "texto": "the risks of incomplete development of external genital structures of male foetuses (undervirilization) when anti-androgens are used"
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, anticonceptivos y metformina",
+   "texto": "COCP could be used over metformin for management of hirsutism in irregular menstrual cycles in PCOS."
   }
  ],
  "verificado": "2026-12-27",
@@ -3101,7 +3125,7 @@ MP_CONTENIDO.agregar({
   "No: quedaría expuesta al antiandrógeno sin anticoncepción eficaz.",
   "No: para el hirsutismo se prefiere el anticonceptivo sobre la metformina.",
   "Correcta: antiandrógeno añadido, con anticoncepción eficaz.",
-  "No: ya pasaron los 6 meses mínimos para valorar la respuesta."
+  "No: con 6 meses sin respuesta suficiente ya se puede añadir."
  ]
 },
 {
@@ -3115,7 +3139,7 @@ MP_CONTENIDO.agregar({
   "Ecografía transvaginal anual para medir endometrio",
   "Biopsia de endometrio al diagnóstico y cada 3 años",
   "Informar del riesgo, sin tamizaje de rutina",
-  "Histeroscopia diagnóstica antes de los 35 años"
+  "Biopsia de endometrio si además tiene sobrepeso"
  ],
  "correct": 2,
  "whyCorrect": "El SOP aumenta de forma marcada el riesgo de hiperplasia y cáncer de endometrio antes de la menopausia, pero la probabilidad absoluta es baja. Se informa a la paciente y no se recomienda el tamizaje de rutina.",
@@ -3125,14 +3149,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía internacional de SOP 2023, recomendación 1.11.2",
    "texto": "Women with PCOS should be informed about the increased risk of endometrial hyperplasia and endometrial cancer, acknowledging that the overall chance of developing endometrial cancer is low; therefore, routine screening is not recommended."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.11.5",
+   "texto": "When excessive endometrial thickness is detected, consideration of a biopsy with histological analysis and withdrawal bleed is indicated."
+  },
+  {
+   "donde": "Guía internacional de SOP 2023, recomendación 1.11.1",
+   "texto": "premenopausal women with PCOS have markedly higher risk of developing endometrial hyperplasia and endometrial cancer."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no se recomienda tamizaje de rutina.",
-  "No: la biopsia se considera si se detecta un endometrio engrosado en exceso.",
+  "No: la biopsia se considera ante un endometrio engrosado en exceso.",
   "Correcta: informar, sin tamizaje de rutina.",
-  "No: no hay indicación en una paciente sin síntomas."
+  "No: la biopsia se considera ante un endometrio engrosado en exceso."
  ]
 },
 {
@@ -12484,7 +12516,7 @@ MP_CONTENIDO.agregar({
   "El aumento de la ventilación minuto explica la caída",
   "Cambio fisiológico por la elevación del diafragma",
   "Efecto de la gestación sobre la capacidad vital forzada",
-  "Deterioro del asma, porque el embarazo no altera esa medida"
+  "Deterioro del asma"
  ],
  "correct": 3,
  "whyCorrect": "El VEF1, la capacidad vital forzada y el flujo espiratorio pico no cambian por el embarazo: una caída refleja enfermedad.",
@@ -12494,9 +12526,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: fisiología",
    "texto": "Notably, forced expiratory volume in 1 second, forced vital capacity and peak expiratory flow rate (PEFR) are unaffected by pregnancy."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Asthma and pregnancy",
+   "texto": "There are well-documented physiological changes that occur within the respiratory system in pregnancy: increased oxygen demand and an increase in minute ventilation from early pregnancy; later, increased elevation of the diaphragm to accommodate the pregnancy, resulting in a reduction in tidal volume."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la ventilación minuto aumenta, pero el flujo pico no cambia.",
   "No: el diafragma elevado reduce el volumen corriente, no el flujo pico.",
@@ -12514,8 +12550,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Indica la alcalosis respiratoria propia de la gestación",
   "Es tranquilizador: la ventilación está en límites normales",
-  "Es un valor preocupante: en el embarazo se espera hipocapnia leve",
-  "Es una acidosis respiratoria que ya indica intubar"
+  "Es un valor preocupante en la gestante",
+  "Solo preocuparía si pasara de 45 mmHg"
  ],
  "correct": 2,
  "whyCorrect": "La gestante normalmente tiene hipocapnia leve, así que una PaCO2 normal o alta durante la crisis es significativa.",
@@ -12527,12 +12563,12 @@ MP_CONTENIDO.agregar({
    "texto": "note that mild hypocapnia is normal in pregnancy, so a normal or raised arterial carbon dioxide level (PaCO2) would be significant."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: la PaCO2 no está baja.",
-  "No: el rango normal no aplica en la gestante en crisis.",
+  "No: se espera hipocapnia leve, así que ese valor no tranquiliza.",
   "Correcta: la gestante debería tener hipocapnia leve.",
-  "No: con pH 7,38 no hay acidosis establecida."
+  "No: en la gestante una PaCO2 normal ya es significativa."
  ]
 },
 {
@@ -12556,6 +12592,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: oxígeno",
    "texto": "Oxygen therapy should be given to maintain oxygen saturations of 94–98%."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Exacerbations in pregnancy",
+   "texto": "The priority in management of exacerbations is to treat early and adequately to avoid maternal, and subsequent fetal, hypoxia."
   }
  ],
  "verificado": "2026-12-27",
@@ -12574,10 +12614,10 @@ MP_CONTENIDO.agregar({
  "src": "clinmed_asma25",
  "vignette": "Gestante de 10 semanas con <span class='hy'>exacerbación asmática que no mejora con salbutamol inhalado</span>. Teme malformaciones. ¿Qué conducta tomas?",
  "options": [
-  "Manejar la crisis solo con broncodilatador inhalado",
-  "Diferir el corticoide hasta terminar el primer trimestre",
-  "Usar un antileucotrieno oral como tratamiento de rescate",
-  "Indicar prednisolona, porque el beneficio supera el riesgo posible"
+  "Seguir solo con salbutamol inhalado",
+  "Diferir el corticoide hasta el segundo trimestre",
+  "Usar un antileucotrieno oral como rescate",
+  "Indicar prednisolona oral desde ya"
  ],
  "correct": 3,
  "whyCorrect": "El corticoide oral no debe negarse si se necesita; la prednisolona cruza poco la placenta y el riesgo de una crisis mal tratada es mayor.",
@@ -12591,6 +12631,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: corticoide",
    "texto": "typically prednisolone, are used as a rescue therapy for asthma exacerbation"
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Management of asthma in pregnancy",
+   "texto": "Prednisolone is not transferred across the placenta in significant amounts (<10%), and it is recommended that the significant benefit outweighs the possible risk."
   }
  ],
  "verificado": "2026-12-27",
@@ -12620,8 +12664,8 @@ MP_CONTENIDO.agregar({
  "trap": "Confiar en la dosis oral habitual durante el estrés del parto.",
  "cita": [
   {
-   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: parto",
-   "texto": "they should receive hydrocortisone 50 mg four times a day during labour"
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "If a patient has been on an OCS dose of more than or equal to prednisolone 5 mg (or equivalent) for the 3 weeks prior to delivery, they should receive hydrocortisone 50 mg four times a day during labour"
   }
  ],
  "verificado": "2026-12-27",
@@ -12655,8 +12699,8 @@ MP_CONTENIDO.agregar({
    "texto": "Ergometrine and its derivatives can cause bronchospasm and are generally avoided."
   },
   {
-   "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: uterotónicos",
-   "texto": "oxytocin can safely be used for induction of labour"
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "oxytocin can safely be used for induction of labour and is the drug of choice for management of a postpartum haemorrhage, and prostaglandins E1 and E2 can be used also."
   }
  ],
  "verificado": "2026-12-27",
@@ -12692,6 +12736,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Jones CE, Jamil Y. Clin Med (Lond) 2025: analgesia",
    "texto": "an epidural is recommended for this as it reduces minute ventilation and oxygen consumption"
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "Asthma exacerbations in labour and delivery are uncommon, with reported rates of 10% in the peripartum period."
+  },
+  {
+   "donde": "Asma en el embarazo (Clin Med 2025), Considerations for labour and delivery",
+   "texto": "If a patient has been on an OCS dose of more than or equal to prednisolone 5 mg (or equivalent) for the 3 weeks prior to delivery, they should receive hydrocortisone 50 mg four times a day during labour"
   }
  ],
  "verificado": "2026-12-27",

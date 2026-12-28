@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "casos": [
     {
       "id": "ort-c01",
@@ -2571,7 +2571,7 @@ MP_CONTENIDO.agregar({
   "Fijador externo transarticular",
   "Yeso inguinopédico cerrado bien moldeado",
   "Reconstrucción de ambos cruzados en la primera semana",
-  "Nueva férula y reconstrucción en 3 a 6 semanas"
+  "Ortesis articulada bloqueada en extensión"
  ],
  "correct": 0,
  "whyCorrect": "La fijación externa que cruza la rodilla está indicada ante lesión vascular, luxación abierta o con fractura, compromiso de tejidos blandos o inestabilidad persistente.",
@@ -2581,14 +2581,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión EFORT de rodilla multiligamentaria (2026), indicaciones",
    "texto": "Knee-spanning external fixation is indicated in vascular injury, open or fracture-dislocations, soft-tissue compromise, or persistent instability"
+  },
+  {
+   "donde": "EFORT Open Rev 2026, fijación externa",
+   "texto": "Modern staged protocols typically employ immediate KSEF placement, followed by delayed definitive ligament reconstruction once soft-tissue swelling has resolved"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: mantiene la reducción.",
   "No: la indicación ante inestabilidad persistente es el fijador externo.",
   "No: la reconstrucción se hace por etapas, tras estabilizar.",
-  "No: la férula ya no la mantiene reducida."
+  "No: ante inestabilidad persistente se indica el fijador externo."
  ]
 },
 {
@@ -2597,7 +2601,7 @@ MP_CONTENIDO.agregar({
  "topic": "Traumatología · Luxación de rodilla: complicación más frecuente",
  "difficulty": "basica",
  "src": "efort_mlk26",
- "vignette": "A un paciente que se recuperará de una reconstrucción por lesión multiligamentaria de rodilla le explicas los riesgos. ¿Cuál es la <span class='hy'>complicación más frecuente</span>?",
+ "vignette": "A un paciente que se recuperará de una reconstrucción por lesión multiligamentaria de rodilla le explicas los riesgos. ¿Cuál es la <span class='hy'>complicación posoperatoria más frecuente</span>?",
  "options": [
   "Artrofibrosis",
   "Falla del injerto",
@@ -2605,19 +2609,27 @@ MP_CONTENIDO.agregar({
   "Lesión del nervio peroneo"
  ],
  "correct": 0,
- "whyCorrect": "La artrofibrosis, alrededor del 10 %, es la complicación más común.",
- "pearl": "Rodilla multiligamentaria: la rigidez es la complicación más común.",
+ "whyCorrect": "La artrofibrosis es la complicación posoperatoria más frecuente, con tasas de 8 a 20 %.",
+ "pearl": "Rodilla multiligamentaria: la rigidez es la complicación posoperatoria más común.",
  "trap": "Pensar primero en infección.",
  "cita": [
   {
-   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), complicación",
-   "texto": "Arthrofibrosis (≈10%) remains the most common complication"
+   "donde": "EFORT Open Rev 2026, lesión multiligamentaria de rodilla, Complications",
+   "texto": "Infection rates remain relatively low at approximately 1–2%"
+  },
+  {
+   "donde": "EFORT Open Rev 2026, lesión multiligamentaria de rodilla, Neurological evaluation in knee dislocation",
+   "texto": "Peroneal nerve injury is typically traction-related and is associated with lateral-sided ligament injuries, especially LCL and PLC disruption."
+  },
+  {
+   "donde": "EFORT Open Rev 2026, complicaciones",
+   "texto": "Arthrofibrosis is the most frequently reported complication, with rates ranging from 8 to 20%"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: es la más común.",
-  "No: ocurre con menos frecuencia que la rigidez.",
+  "Correcta: es la más frecuente, de 8 a 20 %.",
+  "No: la más frecuente es la artrofibrosis.",
   "No: su frecuencia es baja, cerca del 1 al 2 %.",
   "No: suele producirse por tracción en el trauma inicial."
  ]
@@ -2667,12 +2679,12 @@ MP_CONTENIDO.agregar({
  "topic": "Traumatología · Luxación de rodilla: lesión de alto grado de la esquina posterolateral",
  "difficulty": "avanzada",
  "src": "efort_mlk26",
- "vignette": "Paciente con luxación de rodilla y lesión de <span class='hy'>alto grado de la esquina posterolateral</span>. Al planear la cirugía diferida, ¿qué técnica prefieres para esa estructura?",
+ "vignette": "Paciente con luxación de rodilla y lesión de <span class='hy'>alto grado de la esquina posterolateral</span>. Al planear la cirugía diferida, ¿qué manejo prefieres para esa estructura?",
  "options": [
   "Reconstrucción anatómica con injerto",
   "Reparación primaria de la esquina con anclajes",
   "Reparación del colateral peroneo y del poplíteo",
-  "Ortesis articulada, como en el colateral medial aislado"
+  "Ortesis articulada, sin cirugía de esa esquina"
  ],
  "correct": 0,
  "whyCorrect": "Para las lesiones de alto grado de la esquina posterolateral y del colateral medial se prefiere la reconstrucción anatómica a la reparación, por menos fallas y complicaciones.",
@@ -2682,9 +2694,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión EFORT de rodilla multiligamentaria (2026), técnica",
    "texto": "Anatomic reconstruction is generally favored over repair for high-grade PLC and MCL injuries due to lower failure and complication rates"
+  },
+  {
+   "donde": "EFORT Open Rev 2026, lesión multiligamentaria de rodilla, Posterolateral corner",
+   "texto": "Notably, repair of the fibular collateral ligament and popliteus complex – often combined with staged cruciate reconstruction – was associated with a markedly higher failure rate of 38%, whereas hybrid or anatomic reconstruction techniques demonstrated failure rates closer to 9%."
+  },
+  {
+   "donde": "Revisión EFORT de rodilla multiligamentaria (2026), Medial collateral ligament and posteromedial corner",
+   "texto": "Isolated MCL injuries can frequently be managed nonoperatively in a hinged knee brace"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: falla menos que la reparación.",
   "No: la reparación tiene más fallas.",
