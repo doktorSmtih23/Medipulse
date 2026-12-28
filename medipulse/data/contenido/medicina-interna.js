@@ -16479,10 +16479,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Cuatro pacientes sin cáncer tienen una embolia pulmonar aguda. ¿Cuál tiene un <span class='hy'>puntaje sPESI de 0</span>?",
  "options": [
-  "55 años, con EPOC, FC 90, PAS 130 y SatO2 94 %",
-  "60 años, sin comorbilidad, FC 114, PAS 124 y SatO2 95 %",
-  "79 años, sin comorbilidad, FC 106, PAS 104 y SatO2 91 %",
-  "82 años, sin comorbilidad, FC 88, PAS 128 y SatO2 96 %"
+  "55 años, con EPOC, FC 90, PAS 130 y SatO2 94 %",
+  "60 años, sin comorbilidad, FC 114, PAS 124 y SatO2 95 %",
+  "79 años, sin comorbilidad, FC 106, PAS 104 y SatO2 91 %",
+  "82 años, sin comorbilidad, FC 88, PAS 128 y SatO2 96 %"
  ],
  "correct": 2,
  "whyCorrect": "El sPESI suma por edad mayor de 80 años, cáncer, enfermedad cardiopulmonar crónica, frecuencia cardíaca mayor de 109, presión sistólica menor de 100 y saturación menor de 90 %. Este paciente está cerca de varios cortes sin cruzar ninguno.",
