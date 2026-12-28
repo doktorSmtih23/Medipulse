@@ -16792,16 +16792,28 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar la radiografía y no al paciente.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
-   "texto": "en pacientes con enfermedad pulmonar subyacente o de edad avanzada, este proceso puede extenderse hasta 12 semanas o más"
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 54",
+   "texto": "La resolución radiográfica se logra en la mayoría de los casos entre 4 y 8 semanas; sin embargo, en pacientes con enfermedad pulmonar subyacente o de edad avanzada, este proceso puede extenderse hasta 12 semanas o más (19)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 54",
+   "texto": "Resolución clínica (1-2 semanas): mejoría de síntomas como tos y disnea."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 57",
+   "texto": "la broncoscopia flexible está indicada cuando, a pesar de estudios no invasivos, no se logra un diagnóstico claro o el paciente continúa sin responder (17)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "El tratamiento de elección son corticosteroides sistémicos en lugar de antimicrobianos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no hay signos de infección activa.",
   "Correcta: está dentro del tiempo esperado.",
-  "No: es prematura si hay mejoría clínica.",
-  "No: no hay datos de neumonía en organización."
+  "No: se indica si no mejora ni se logra un diagnóstico.",
+  "No: es el tratamiento de la neumonía en organización."
  ]
 },
 {
@@ -16825,13 +16837,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
    "texto": "La broncoscopia es el método diagnóstico de elección en estos casos, permite visualizar y biopsiar la lesión"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 57",
+   "texto": "en aproximadamente 20%-30 % de las neumonías que no resuelven, especialmente en fumadores o adultos mayores, se llega a descubrir una lesión endobronquial neoplásica (como un carcinoma broncogénico) que estaba causando una obstrucción con neumonía post-obstructiva (25-26)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "una masa endobronquial (por ejemplo, carcinoma de células escamosas) obstruye parcialmente un bronquio lobar, causando atelectasia parcial e infecciones recurrentes distal al obstáculo (neumonía postobstructiva). El cuadro clínico aparenta una NAC que inicialmente mejora con antibióticos pero recurre o nunca aclara completamente mientras la obstrucción persista."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 63",
+   "texto": "Escalar gradualmente: primero broncoscopia (menos invasiva), y si aún no hay diagnóstico y el paciente lo amerita, considerar biopsia quirúrgica o percutánea."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 57",
+   "texto": "Un galactomanano positivo tiene buena sensibilidad (70 %-90 %) para aspergilosis invasiva"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: busca aspergilosis en inmunosuprimidos.",
-  "No: es más invasiva y se deja para después.",
-  "No: no muestra la obstrucción.",
+  "No: apoya el diagnóstico de aspergilosis invasiva.",
+  "No: es más invasiva y va después de la broncoscopia.",
+  "No: no muestra una obstrucción del bronquio.",
   "Correcta: permite ver y biopsiar la lesión."
  ]
 },
@@ -16856,14 +16884,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
    "texto": "suele presentarse con consolidaciones migratorias persistentes y respuesta parcial a antibióticos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "El tratamiento de elección son corticosteroides sistémicos en lugar de antimicrobianos y el manejo de la causa en caso de ser secundaria."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "En la TACAR se observan típicamente opacidades en vidrio esmerilado, consolidaciones con broncograma aéreo y un patrón perilobulillar característico (27-28)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 61",
+   "texto": "típicamente cursa con cavernas en lóbulos superiores y síntomas constitucionales."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 61",
+   "texto": "caracterizada por nódulos que pueden cavitar y el signo radiológico del “halo” (infiltrado con área de hemorragia alrededor) (27)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "Resultante ante la aspiración de sustancias oleosas (por ejemplo, parafina, aceites minerales utilizados en ciertos tratamientos tradicionales o contenido gástrico rico en lípidos en pacientes con trastorno en la deglución), puede dar lugar a una neumonía por lípidos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "cursa con opacidades que no responden a antibióticos y típicamente son de baja densidad en el TC."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: el patrón migratorio es característico.",
   "No: suele dar cavernas en los lóbulos superiores.",
   "No: da nódulos con halo en inmunosuprimidos.",
-  "No: da opacidades de baja densidad tras aspirar aceites."
+  "No: sigue a aspirar aceites y da opacidades de baja densidad."
  ]
 },
 {
@@ -16876,7 +16928,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Broncoscopia con lavado",
   "Angiotomografía de tórax",
-  "Radiografía de control",
+  "Radiografía de tórax de control",
   "Antígenos urinarios"
  ],
  "correct": 1,
@@ -16887,14 +16939,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
    "texto": "la falta de respuesta al tratamiento antibiótico debe llevar a buscar activamente tromboembolismo mediante angio-TC"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 56",
+   "texto": "una angiografía pulmonar por TC (angio-TC) puede confirmar o descartar tromboembolismo."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 62",
+   "texto": "un émbolo pulmonar que produce infarto puede presentarse clínicamente con fiebre, dolor pleurítico y opacidades pulmonares en la imagen, simulando una neumonía (4, 27)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 57",
+   "texto": "el antígeno urinario para neumococo y Legionella"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no muestra la circulación pulmonar.",
+  "No: no estudia las arterias pulmonares.",
   "Correcta: confirma o descarta la embolia.",
-  "No: no distingue infarto de neumonía.",
-  "No: no explican el cuadro ni el riesgo trombótico."
+  "No: no confirma ni descarta una embolia.",
+  "No: buscan neumococo y Legionella, y el cuadro sugiere otra causa."
  ]
 },
 {
@@ -16905,10 +16969,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 59 años hospitalizado por neumonía. La PCR era de 280 mg/L al ingreso y es de <span class='hy'>220 mg/L al cuarto día</span>. ¿Qué sugiere este cambio?",
  "options": [
-  "Una respuesta adecuada",
-  "Una causa viral",
+  "Una respuesta adecuada al antibiótico",
+  "Una resolución todavía en plazo",
   "Un tratamiento inadecuado",
-  "Una causa autoinmune"
+  "Una causa no bacteriana confirmada"
  ],
  "correct": 2,
  "whyCorrect": "A las 72 a 96 horas la PCR debería bajar al menos entre 50 y 60 %. Aquí bajó cerca de 21 %, lo que sugiere un tratamiento inadecuado y obliga a reevaluar.",
@@ -16918,14 +16982,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Neumonía que no resuelve",
    "texto": "con disminución <50 %–60 % de su valor inicial, sugiere tratamiento inadecuado"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Neumonía que no resuelve, p. 56",
+   "texto": "la procalcitonina puede apoyar la distinción entre proceso bacteriano y no infeccioso o post infeccioso, orientando la necesidad de continuar o ajustar la antibioticoterapia."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el descenso esperado es mayor.",
-  "No: la PCR no define la causa.",
+  "No: se espera un descenso de al menos 50 %.",
+  "No: a las 72 a 96 horas la PCR ya debía haber bajado.",
   "Correcta: bajó menos de la mitad.",
-  "No: la PCR no define la causa."
+  "No: la PCR no confirma la causa."
  ]
 },
 {
