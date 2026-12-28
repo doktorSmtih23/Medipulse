@@ -20,7 +20,7 @@ const SOURCES = [
   {id:"afp_rash26", soloResumen: true, t:"Common skin rashes in children (Wilson JL et al.)", r:"American Family Physician 2026;114(4):345-357 · PMID 42886188", y:2026, k:"review"},
   {id:"afp_saliv24", soloResumen: true, t:"Salivary gland disorders: rapid evidence review (Kim MJ et al.)", r:"American Family Physician 2024;109(6):550-559 · PMID 38905553", y:2024, k:"review"},
   {id:"afp_cripto23", soloResumen: true, t:"Cryptorchidism (undescended testicle) (Nguyen V et al.)", r:"American Family Physician 2023;108(4):378-385 · PMID 37843945", y:2023, k:"review"},
-  {id:"afp_lbp25", soloResumen: true, t:"Acute low back pain: diagnosis and management (Earwood JS et al.)", r:"American Family Physician 2025;112(5):526-536 · PMID 41252835", y:2025, k:"review"},
+  {id:"afp_lbp25", t:"Acute low back pain: diagnosis and management (Earwood JS et al.)", r:"American Family Physician 2025;112(5):526-536 · PMID 41252835", y:2025, k:"review"},
   {id:"afp_occup25", soloResumen: true, t:"Common occupational upper extremity musculoskeletal disorders (Hall S, Compton MR)", r:"American Family Physician 2025;111(5):451-458 · PMID 40378326", y:2025, k:"review"},
   {id:"afp_overuse23", soloResumen: true, t:"Childhood and adolescent sports-related overuse injuries (Lintner LJ et al.)", r:"American Family Physician 2023;108(6):544-553 · PMID 38215415", y:2023, k:"review"},
   {id:"afp_stenosis24", soloResumen: true, t:"Lumbar spinal stenosis: diagnosis and management (Webb CW et al.)", r:"American Family Physician 2024;109(4):350-359 · PMID 38648834", y:2024, k:"review"},

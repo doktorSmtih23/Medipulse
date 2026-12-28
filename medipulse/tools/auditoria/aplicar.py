@@ -81,6 +81,7 @@ def mas(cid, desde, hasta=None, donde=None):
         assert j >= 0 and j - i < 900, (cid, src, "no está el final", hasta)
         texto = t[i:j + len(hasta)]
     texto = re.sub(r"\s*\n\s*", " ", texto).replace("\\<", "<").replace("\\>", ">").strip()
+    assert "===" not in texto, (cid, "la cita cruza un salto de página: pártela en dos", texto)
     paginas = re.findall(r"=== página (\d+) ===", t[:i])
     if not donde and paginas:
         base = re.sub(r", p\. \d+$", "", val(cid, "cita")[0]["donde"])
