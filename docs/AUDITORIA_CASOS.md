@@ -9,7 +9,10 @@ caso queda `"estado": "pendiente"`. Todos los comandos se corren dentro de `medi
 node tools/auditoria/bloque.js
 ```
 
-Toma fuentes completas, primero las que solo se leyeron en resumen.
+Primero las fuentes que solo se leyeron en resumen. Las que no tienen documento completo esperan en
+`tools/auditoria/sin-documento.json` y se le piden al autor
+([AUDITORIA_DOCUMENTOS_PENDIENTES.md](AUDITORIA_DOCUMENTOS_PENDIENTES.md)). Los libros grandes se parten entre
+bloques.
 
 **Tamaño del bloque: 100.** Sube a 150 (`node tools/auditoria/bloque.js 150`) solo cuando dos bloques seguidos
 lleguen al revisor (paso 5) con fallos en 5 de cada 100 casos o menos, y vuelve a 100 si uno pasa de 10. Cada
@@ -18,6 +21,7 @@ bloque anota aquí con cuántos llegó:
 | Bloque | Casos | Con fallos al llegar al revisor |
 |---|---|---|
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
+| 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -48,6 +52,12 @@ Cada punto se comprueba en cada caso, no por muestreo:
    (la única que no es un examen, la única sin «sin»); dos opciones que se solapan; y que la correcta sea la más
    larga.
 7. **Clasificación:** `tipo` y tema coinciden con lo que se pregunta. El `id` no cambia.
+
+Antes de pasar al revisor se repasan dos cosas que más fallaron en el bloque 2:
+
+- **Cada perla tiene su propia cita**, y cada cita nombra de qué habla (enfermedad, fármaco o población), no solo la frase suelta.
+- **Un libro o memoria de curso no basta si la guía vigente dice otra cosa:** en lo que cambia la conducta se contrasta
+  con la guía, y si se contradicen se pregunta otra cosa.
 
 Antes de aceptar una cita nueva se lee de dónde sale (encabezado, fila de la tabla o recomendación): una frase
 que coincide en palabras puede hablar de otra población, fármaco o situación. Cada frase nueva de la explicación,
