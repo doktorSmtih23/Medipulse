@@ -13517,8 +13517,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 58 años con cirrosis y ascitis. La creatinina pasó de 0,9 a 2,4 mg/dL en cinco días. Se suspendió el diurético y recibió albúmina por 48 horas, <span class='hy'>sin mejoría</span>. El sedimento urinario y la ecografía renal son normales. No tiene edema pulmonar ni isquemia. ¿Qué tratamiento eliges?",
  "options": [
   "Terlipresina más albúmina",
-  "Midodrina más octreotide",
-  "Furosemida en infusión",
+  "Midodrina, octreotide y albúmina",
+  "Terapia de reemplazo renal",
   "Cristaloides por 48 horas más"
  ],
  "correct": 0,
@@ -13529,14 +13529,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
    "texto": "La terlipresina, un análogo de la vasopresina, se considera como primera línea de tratamiento"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 27",
+   "texto": "Síndrome hepatorrenal (HRS): se considera un subtipo de AKI caracterizado por disfunción renal secundaria a intensa vasoconstricción renal sin un daño estructural evidente en un paciente con cirrosis descompensada en quien se han descartado otras etiologías y que no responde a manejo con expansión de volumen tras 24-48 horas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "Ante el diagnóstico de un síndrome hepatorrenal, el tratamiento de elección incluye el uso de agentes vasoconstrictores en combinación con albúmina."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "La norepinefrina se emplea como alternativa, ha mostrado tasas de respuesta similares a la de la terlipresina y se usa principalmente en contextos donde esta última no se encuentra disponible."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Requiere monitoreo en unidad de cuidado intensivo."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "Por último, el uso de midodrina en asociación con octreotide tienen un efecto vasoconstrictor débil, y son inferiores con respecto a la terlipresina a la hora de revertir el síndrome hepatorrenal."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 32",
+   "texto": "En pacientes con AKI refractaria se puede considerar la terapia de reemplazo renal (TRR), especialmente en aquellos con hipervolemia grave, acidosis metabólica severa o hiperpotasemia resistente al tratamiento."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es la primera línea.",
-  "No: su efecto es débil y revierte menos casos.",
-  "No: empeora la perfusión renal.",
-  "No: ya hubo expansión suficiente sin respuesta."
+  "No: su efecto es débil y es inferior para revertir el cuadro.",
+  "No: se considera en la lesión refractaria, sobre todo con complicaciones graves.",
+  "No: ya hubo expansión de volumen sin respuesta."
  ]
 },
 {
@@ -13545,29 +13569,41 @@ MP_CONTENIDO.agregar({
  "topic": "Nefrología · Síndrome hepatorrenal: disnea durante el tratamiento",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Mujer de 61 años con cirrosis y síndrome hepatorrenal, en su tercer día de terlipresina con albúmina. Desde anoche tiene <span class='hy'>disnea, crépitos en ambos pulmones y saturación de 84 %</span>. No tiene fiebre. ¿Cuál es la explicación más probable?",
+ "vignette": "Mujer de 61 años con cirrosis y síndrome hepatorrenal, en su tercer día de terlipresina con albúmina. Desde anoche tiene <span class='hy'>disnea, crépitos en ambos pulmones y saturación de 84 %</span>. No tiene fiebre. ¿Qué haces con el tratamiento?",
  "options": [
-  "Embolia pulmonar",
-  "Hemorragia alveolar",
-  "Neumonía por aspiración",
-  "Edema pulmonar por sobrecarga"
+  "Suspender terlipresina y ajustar albúmina",
+  "Mantener terlipresina y subir albúmina",
+  "Suspender albúmina y subir terlipresina",
+  "Mantener ambas y añadir antibiótico"
  ],
  "correct": 3,
- "whyCorrect": "La terlipresina junto con albúmina aumenta el riesgo de insuficiencia respiratoria por edema pulmonar. Por eso se vigila de cerca la sobrecarga de volumen.",
+ "whyCorrect": "La terlipresina con albúmina puede causar insuficiencia respiratoria por edema pulmonar. Una reacción adversa grave obliga a suspender el vasoconstrictor, y la albúmina se ajusta al estado de volumen.",
  "pearl": "Hay que usarla con precaución en quien ya está sobrecargado.",
  "trap": "Seguir con albúmina a la misma dosis sin reevaluar el volumen.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
    "texto": "usado de forma concomitante con albúmina ha mostrado una mayor incidencia de insuficiencia respiratoria secundaria a edema pulmonar"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Eventos adversos: eventos isquémicos (cardiacos, periféricos o mesentéricos) y edema pulmonar."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Criterios para descontinuación ● Creatinina sérica sin una variación mayor de 0.3 mg/dL respecto a la basal. ● No mejoría en la creatinina sérica después de 48 h -72 h a dosis máxima tolerada. ● Reacciones adversas graves."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "La dosis se debe ajustar de acuerdo al estado de volumen de cada paciente."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no explica los crépitos bilaterales.",
-  "No: no hay hemoptisis ni causa que la sugiera.",
-  "No: no hay fiebre ni un evento de aspiración.",
-  "Correcta: es una complicación conocida de esta combinación."
+  "Correcta: es un efecto adverso grave y la albúmina se ajusta al volumen.",
+  "No: la dosis de albúmina se ajusta al volumen, y aquí sobra.",
+  "No: el edema pulmonar es un efecto adverso de la terlipresina.",
+  "No: sin fiebre, el cuadro encaja con un efecto adverso conocido."
  ]
 },
 {
@@ -13589,11 +13625,19 @@ MP_CONTENIDO.agregar({
  "trap": "Llamar hepatorrenal a toda falla renal en cirrosis.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
-   "texto": "la presencia de cilindros granulosos y células epiteliales tubulares son altamente sugestivos de NTA"
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 27",
+   "texto": "Necrosis tubular aguda (NTA): representa una lesión estructural del parénquima renal debido a isquemia prolongada, sepsis, exposición a nefrotóxicos o disfunción mitocondrial inducida por estrés oxidativo. La NTA se distingue por la persistencia de AKI a pesar de la corrección de la hipovolemia y suele requerir terapia de reemplazo renal en casos graves."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 27",
+   "texto": "Síndrome hepatorrenal (HRS): se considera un subtipo de AKI caracterizado por disfunción renal secundaria a intensa vasoconstricción renal sin un daño estructural evidente en un paciente con cirrosis descompensada en quien se han descartado otras etiologías y que no responde a manejo con expansión de volumen tras 24-48 horas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "El citoquímico de orina aporta claves importantes acerca de la etiología del deterioro de la función renal, por ejemplo, el sedimento urinario blando es sugestivo de lesión prerrenal; la presencia de cilindros granulosos y células epiteliales tubulares son altamente sugestivos de NTA, y la presencia de eritrocitos dismórficos o cilindros hemáticos es sugestivo de glomerulonefritis."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: debía mejorar con volumen y el sedimento sería blando.",
   "Correcta: el sedimento muestra daño tubular.",
@@ -13607,29 +13651,33 @@ MP_CONTENIDO.agregar({
  "topic": "Nefrología · Síndrome hepatorrenal: sodio urinario",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Un paciente con cirrosis y ascitis tiene lesión renal aguda. La fracción excretada de sodio es de 0,6 %. ¿Por qué ese valor <span class='hy'>no basta para descartar necrosis tubular</span>?",
+ "vignette": "Un paciente con <span class='hy'>cirrosis y ascitis</span> tiene lesión renal aguda. La fracción excretada de sodio es de 0,6 %. ¿Por debajo de qué valor apoyaría un síndrome hepatorrenal y descartaría necrosis tubular?",
  "options": [
-  "El lactato altera la medición del sodio",
-  "La bilirrubina eleva el sodio urinario",
-  "La cirrosis aumenta la avidez por sodio",
-  "La sarcopenia reduce el sodio filtrado"
+  "0,1 %",
+  "0,5 %",
+  "1 %",
+  "2 %"
  ],
- "correct": 2,
- "whyCorrect": "La activación neurohumoral de la cirrosis hace que el riñón retenga mucho sodio. Por eso el corte de 1 % es poco confiable y se propone uno menor de 0,1 %.",
- "pearl": "El valor se interpreta siempre junto con el contexto clínico y el sedimento.",
+ "correct": 0,
+ "whyCorrect": "La activación neurohumoral de la cirrosis aumenta la avidez por sodio y hace poco confiable el corte de 1 %. Se propone una fracción excretada menor de 0,1 %.",
+ "pearl": "El corte se aplica dentro de un contexto clínico adecuado.",
  "trap": "Aplicar el corte de 1 % a un paciente con ascitis.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
-   "texto": "tienen una mayor avidez por sodio derivado de la activación neurohumoral, lo que hace poco confiable este punto de corte"
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "Previamente se había planteado la fracción excretada de sodio (FENa) como herramienta útil a la hora de descartar necrosis tubular aguda como etiología de la AKI y como prueba confirmatoria de hipovolemia o síndrome hepatorrenal. Inicialmente se consideró como punto de corte una FENa menor del 1 %, sin embargo, los pacientes con cirrosis descompensada y ascitis concomitante, tienen una mayor avidez por sodio derivado de la activación neurohumoral, lo que hace poco confiable este punto de corte."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "En la actualidad se ha propuesto como valor de referencia una FENa menor de 0.1 % para confirmar un síndrome hepatorrenal y descartar NTA, lo anterior bajo un contexto clínico adecuado."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no es la limitación descrita.",
-  "No: la bilirrubina interfiere con la creatinina.",
-  "Correcta: baja la excreción aun con daño tubular.",
-  "No: la sarcopenia reduce la creatinina."
+  "Correcta: es el valor propuesto en cirrosis.",
+  "No: el valor propuesto en cirrosis es más bajo.",
+  "No: es el corte clásico, poco confiable con ascitis.",
+  "No: está por encima incluso del corte clásico."
  ]
 },
 {
@@ -13640,27 +13688,47 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 55 años con síndrome hepatorrenal que recibe terlipresina más albúmina. Lleva <span class='hy'>72 horas con la dosis máxima tolerada</span> y la creatinina sigue en 3,6 mg/dL, sin ningún descenso. ¿Qué haces con el vasoconstrictor?",
  "options": [
-  "Suspenderlo",
-  "Continuarlo hasta el día 14",
-  "Bajar la dosis a la mitad",
-  "Continuarlo hasta el día 21"
+  "Suspender la terlipresina",
+  "Mantener la terlipresina hasta el día 14",
+  "Cambiar a midodrina y octreotide",
+  "Añadir norepinefrina a la terlipresina"
  ],
  "correct": 0,
- "whyCorrect": "Si la creatinina no mejora tras 48 a 72 horas con la dosis máxima tolerada, el tratamiento se suspende. Seguir solo expone a isquemia y edema pulmonar.",
+ "whyCorrect": "Si la creatinina no mejora tras 48 a 72 horas con la dosis máxima tolerada, el vasoconstrictor se suspende. Además, la terlipresina causa eventos isquémicos y edema pulmonar.",
  "pearl": "Aun con respuesta, la duración total es de hasta 14 días.",
  "trap": "Completar 14 días en alguien que no respondió.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
    "texto": "No mejoría en la creatinina sérica después de 48 h -72 h a dosis máxima tolerada."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Duración total de 14 días."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Eventos adversos: eventos isquémicos (cardiacos, periféricos o mesentéricos) y edema pulmonar."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "La norepinefrina se emplea como alternativa, ha mostrado tasas de respuesta similares a la de la terlipresina y se usa principalmente en contextos donde esta última no se encuentra disponible."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 31",
+   "texto": "Sólo considerarlos en caso de que la terlipresina se encuentre contraindicada y no haya posibilidad de trasladar al paciente a unidad de cuidados intensivos para inicio de soporte con norepinefrina."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 30",
+   "texto": "Por último, el uso de midodrina en asociación con octreotide tienen un efecto vasoconstrictor débil, y son inferiores con respecto a la terlipresina a la hora de revertir el síndrome hepatorrenal."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: cumple el criterio de suspensión.",
-  "No: ese es el máximo para quien responde.",
-  "No: no hay beneficio que mantener.",
-  "No: supera incluso la duración máxima."
+  "Correcta: cumple un criterio de suspensión.",
+  "No: 14 días es la duración total, y aquí no hubo respuesta.",
+  "No: es inferior y se deja para cuando no se puede usar otra cosa.",
+  "No: la norepinefrina es la alternativa a la terlipresina, no un añadido."
  ]
 },
 {
@@ -13672,8 +13740,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 66 años con cirrosis avanzada y <span class='hy'>pérdida marcada de masa muscular</span>. La creatinina es de 0,8 mg/dL. Quieres estimar mejor su filtración glomerular. ¿Qué marcador es más confiable en él?",
  "options": [
   "Nitrógeno ureico",
-  "Sodio urinario",
-  "Relación urea y creatinina",
+  "NGAL urinario",
+  "Interleucina 18",
   "Cistatina C"
  ],
  "correct": 3,
@@ -13682,15 +13750,31 @@ MP_CONTENIDO.agregar({
  "trap": "Tomar una creatinina normal como prueba de un riñón sano.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis",
-   "texto": "ha surgido como un marcador más confiable para estimar la tasa de filtración glomerular"
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 28",
+   "texto": "En pacientes con hepatopatía avanzada, la disminución de la síntesis hepática de creatina, así como la sarcopenia significativa que presentan estos pacientes, se traduce en una reducción de la producción endógena de creatinina, lo que puede llevar a sobreestimar la función renal del paciente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "La cistatina C (CysC), una proteína de bajo peso molecular producida por todas las células nucleadas que se filtra libremente a nivel glomerular, ha surgido como un marcador más confiable para estimar la tasa de filtración glomerular, dado que sus valores no están influenciados por la función hepática de base que puede tener el paciente."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "Disminución del metabolismo proteico y generación de BUN por parte del hígado."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "El NGAL es un marcador de daño tubular cuya expresión aumenta en respuesta a la lesión del epitelio tubular proximal"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Lesión renal aguda en cirrosis, p. 29",
+   "texto": "Por otro lado, la IL-18 es un marcador inflamatorio liberado por las células tubulares renales en respuesta a una lesión aguda"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el hígado enfermo produce menos urea.",
-  "No: no estima la filtración glomerular.",
-  "No: ambos valores están alterados en cirrosis.",
+  "No: el hígado enfermo genera menos urea.",
+  "No: es un marcador de daño tubular, no de filtración.",
+  "No: es un marcador inflamatorio de lesión tubular.",
   "Correcta: no depende de la función hepática."
  ]
 },
@@ -13700,12 +13784,12 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Leptospirosis: forma grave",
  "difficulty": "residencia",
  "src": "udea_mi25",
- "vignette": "Un trabajador de matadero de 34 años lleva 8 días con fiebre y <span class='hy'>dolor intenso en las pantorrillas</span>. Tiene ojos rojos sin secreción e ictericia. Bilirrubina total 28 mg/dL, ALT 110 U/L, creatinina 3,8 mg/dL, potasio 3,0 mEq/L y CPK elevada. ¿Cuál es el diagnóstico más probable?",
+ "vignette": "Un trabajador de matadero de 34 años lleva 8 días con fiebre y <span class='hy'>dolor intenso en las pantorrillas</span>. Tiene ojos rojos sin secreción e ictericia. Bilirrubina total 42 mg/dL, ALT 110 U/L, creatinina 3,8 mg/dL, potasio 3,0 mEq/L y CPK elevada. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Hepatitis A fulminante",
-  "Leptospirosis",
-  "Fiebre amarilla",
-  "Dengue grave"
+  "Malaria grave por P. falciparum",
+  "Leptospirosis en forma grave",
+  "Fiebre amarilla en intoxicación",
+  "Dengue con daño grave de órganos"
  ],
  "correct": 1,
  "whyCorrect": "La exposición a animales, el dolor de pantorrillas y la inyección conjuntival orientan a leptospirosis. La bilirrubina muy alta con transaminasas poco elevadas y la falla renal con potasio bajo son propias de su forma grave.",
@@ -13715,14 +13799,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "elevación exagerada de las bilirrubinas (40- 80 mg/dl) y lesión renal aguda no oligúrica, hipocalémica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "Por consiguiente, los grupos de riesgo son granjeros, trabajadores de mataderos, veterinarios, cazadores"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "La infección tiene un curso bifásico: una fase inicial (fase leptospirémica) con una duración de 5 a 7 días que se caracteriza por la presencia de fiebre intermitente entre 38 °C y 40 °C; síntomas generales como escalofríos, cefalea (70 % a 98 %), inyección conjuntival sin secreción (28 % a 99 %), mialgias (97 %), especialmente con dolor muscular en pantorrilla"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "En los paraclínicos, es común encontrar trombocitopenia, leucocitosis leve, elevación de reactantes como PCR y VSG, de transaminasas (moderada, rara vez mayor de 200) y de la CPK"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "En paraclínicos puede evidenciarse leucopenia, albuminuria, hiperbilirrubinemia con la directa, incluso, elevación a 5-10 mg/dL, con solo un leve incremento de la fosfatasa alcalina, elevación de transaminasas (puede hallarse AST > ALT dado por lesión miocárdica) que aumentan progresivamente desde las 48-72 h de la enfermedad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: daría transaminasas muy altas.",
+  "No: no hay antecedente de zona palúdica y la exposición es a animales.",
   "Correcta: reúne exposición, clínica y laboratorio típicos.",
-  "No: las transaminasas suelen subir de forma progresiva.",
-  "No: no explica el potasio bajo ni esta bilirrubina."
+  "No: en ella las transaminasas suben de forma progresiva.",
+  "No: la bilirrubina muy alta con potasio bajo apunta a otra causa."
  ]
 },
 {
@@ -13733,27 +13833,39 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer agricultora de 41 años con sospecha de leptospirosis. Tiene <span class='hy'>ictericia, creatinina de 3,1 mg/dL</span> y confusión leve. No es alérgica a medicamentos. ¿Qué antibiótico inicias?",
  "options": [
-  "Azitromicina oral por 3 días",
-  "Amoxicilina oral por 7 días",
   "Ceftriaxona intravenosa por 7 días",
-  "Doxiciclina oral por 10 días"
+  "Azitromicina intravenosa por 3 días",
+  "Artesunato intravenoso a las 0, 12 y 24 h",
+  "Metilprednisolona y plasmaféresis"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "La enfermedad grave se trata por vía intravenosa durante 7 días con penicilina G, ampicilina, ceftriaxona o cefotaxima, junto con soporte.",
  "pearl": "Los esquemas orales se reservan para los casos leves.",
  "trap": "Usar un esquema oral de caso leve en alguien con falla de órganos.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
-   "texto": "ceftriaxona o cefotaxime (1 gramo al día) IV por 7 días"
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
+   "texto": "En enfermedad grave, el tratamiento de elección es penicilina G (1.5 millones de unidades 4 veces al día), ampicilina (0.5-1 gr cada 6 horas), ceftriaxona o cefotaxime (1 gramo al día) IV por 7 días."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
+   "texto": "Otra opción es azitromicina (500 mg 1 vez al día por 3 días)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
+   "texto": "Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 40",
+   "texto": "Con respecto a los esteroides y la plasmaféresis la evidencia es mixta y no concluyente, con un beneficio potencial en casos con compromiso pulmonar."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es una opción para casos leves.",
-  "No: es una opción para casos leves.",
   "Correcta: es una opción intravenosa para la forma grave.",
-  "No: es una opción para casos leves."
+  "No: es un esquema de la forma leve.",
+  "No: es el tratamiento de la malaria grave.",
+  "No: su evidencia es mixta y no reemplaza al antibiótico."
  ]
 },
 {
@@ -13764,10 +13876,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 29 años que limpió un sótano inundado con ratas. Consulta en el <span class='hy'>tercer día de fiebre</span>, con mialgias en pantorrillas e inyección conjuntival. La serología para leptospira es negativa. ¿Cómo procedes?",
  "options": [
-  "Tratar y repetir la serología",
-  "Descartar leptospirosis por el resultado",
-  "Esperar el cultivo para tratar",
-  "Repetir la serología y tratar si es positiva"
+  "Iniciar antibiótico y repetir la serología",
+  "Iniciar antibiótico y cultivar hoy la orina",
+  "Iniciar antibiótico y pedir antígeno urinario",
+  "Repetir la serología antes del antibiótico"
  ],
  "correct": 0,
  "whyCorrect": "En la primera semana la serología suele ser negativa porque aún no hay anticuerpos. La sospecha clínica basta para iniciar el antibiótico, y la prueba se repite entre 7 y 14 días desde el inicio.",
@@ -13781,14 +13893,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "la mayoría de las pruebas serológicas no son útiles para diagnosticar la infección en la primera semana"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "En cuanto a los métodos directos, el antígeno se ha intentado identificar en sangre y orina sin éxito."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "Después de 7 días del inicio del cuadro es posible cultivarlas en orina, en donde pueden estar presentes hasta 30 días."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "si la sospecha persiste, deberían repetirse entre 7 a 14 días desde que inició el cuadro"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: la sospecha es alta y la prueba fue temprana.",
-  "No: un resultado temprano no la descarta.",
-  "No: el cultivo puede tardar hasta 3 meses.",
-  "No: retrasa el tratamiento sin necesidad."
+  "Correcta: la sospecha basta y la prueba fue temprana.",
+  "No: en la orina se cultiva después del día 7.",
+  "No: la búsqueda del antígeno no ha tenido éxito.",
+  "No: esperar retrasa un tratamiento que la sospecha ya justifica."
  ]
 },
 {
@@ -13797,29 +13921,37 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Leptospirosis: criterio serológico",
  "difficulty": "avanzada",
  "src": "udea_mi25",
- "vignette": "Un paciente con sospecha de leptospirosis tiene una prueba de aglutinación microscópica con <span class='hy'>título de 1:200 en la fase aguda</span>. ¿Qué resultado en la muestra de dos semanas después confirma el diagnóstico?",
+ "vignette": "Un paciente con fiebre, ictericia y mialgias tiene sospecha de leptospirosis. Se estudia con <span class='hy'>aglutinación microscópica</span>. ¿Qué resultado confirma el diagnóstico?",
  "options": [
-  "1:200",
-  "1:300",
-  "1:400",
-  "1:800"
+  "Un solo título de 1:400",
+  "Aumento de 1:100 a 1:200",
+  "Aumento de 1:100 a 1:400",
+  "Dos títulos seguidos de 1:400"
  ],
- "correct": 3,
- "whyCorrect": "El diagnóstico exige que el título aumente 4 veces entre la fase aguda y la convaleciente. También confirma un solo título de 1:800 o más.",
- "pearl": "Un título aislado de 1:200 sugiere la infección, pero no la confirma.",
+ "correct": 2,
+ "whyCorrect": "El diagnóstico exige que el título aumente 4 veces entre la fase aguda y la convaleciente, o un solo título de 1:800 o más.",
+ "pearl": "Las dos muestras se toman con un intervalo de 2 semanas.",
  "trap": "Dar por confirmado el caso con un título bajo aislado.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "aumento de 4 veces los títulos entre la fase aguda y convaleciente o con un solo resultado con títulos mayores o iguales a 1:800"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "Este método no es útil en la fase leptospirémica y se tienen que tomar muestras pareadas, una en la fase aguda (primera muestra) y otra en la fase convaleciente (segunda muestra), con un intervalo de tiempo de 2 semanas entre ambas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "Un solo título que exceda 1:200 o títulos seriados mayores a 1:100 sugieren la leptospirosis pero no es suficiente para el diagnóstico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el título no cambió.",
-  "No: aumentó menos de 4 veces.",
-  "No: solo se duplicó.",
-  "Correcta: aumentó 4 veces."
+  "No: un título aislado así sugiere la infección sin confirmarla.",
+  "No: el título apenas se duplicó.",
+  "Correcta: el título aumentó 4 veces.",
+  "No: sin un aumento de 4 veces ni llegar a 1:800, solo la sugiere."
  ]
 },
 {
@@ -13830,10 +13962,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 38 años con leptospirosis confirmada por serología. Al sexto día tiene tos con sangre, saturación de 82 % y <span class='hy'>consolidaciones alveolares en ambos pulmones</span>. La hemoglobina bajó de 13,8 a 10,9 g/dL. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Neumonía bacteriana agregada",
-  "Tromboembolia pulmonar",
-  "Hemorragia pulmonar grave",
-  "Edema por miocarditis"
+  "Neumonía bacteriana sobreagregada",
+  "Edema pulmonar por sobrecarga",
+  "Hemorragia alveolar difusa",
+  "Edema pulmonar por miocarditis"
  ],
  "correct": 2,
  "whyCorrect": "La leptospirosis puede causar hemorragia alveolar, con o sin ictericia. Se diagnostica por hemoptisis, hipoxemia, caída de hemoglobina o consolidaciones sin otra explicación.",
@@ -13843,14 +13975,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "hemoptisis, hipoxemia arterial, caída de la hemoglobina (por lo menos 10 % en relación con el valor previo) o consolidaciones alveolares"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 38",
+   "texto": "El síndrome de hemorragia pulmonar grave (SPHS por sus siglas en inglés) es una condición que se ha descrito en formas graves de leptospirosis."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: no explica la caída de la hemoglobina.",
-  "No: no da consolidaciones bilaterales difusas.",
-  "Correcta: reúne todos los criterios.",
-  "No: no explica el sangrado ni la anemia."
+  "No: no explica la hemoptisis con caída de la hemoglobina.",
+  "Correcta: reúne los criterios de hemorragia pulmonar grave.",
+  "No: no explica la sangre al toser ni la caída de la hemoglobina."
  ]
 },
 {
@@ -13861,10 +13997,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 26 años que trabaja en una finca de Urabá, donde lo picó una garrapata. Lleva 5 días con fiebre y cefalea. Hoy aparecieron <span class='hy'>manchas y petequias en muñecas y tobillos</span>. Las plaquetas están en 88.000/µL. ¿Qué haces?",
  "options": [
-  "Pedir serología y tratar si es positiva",
-  "Iniciar doxiciclina de inmediato",
-  "Iniciar ceftriaxona y observar",
-  "Dar soporte y repetir plaquetas"
+  "Pedir PCR y dar doxiciclina si es positiva",
+  "Iniciar doxiciclina y pedir serología",
+  "Iniciar penicilina G y pedir serología",
+  "Hidratar como dengue y repetir plaquetas"
  ],
  "correct": 1,
  "whyCorrect": "Fiebre, cefalea y erupción que empieza en muñecas y tobillos tras una picadura de garrapata indican rickettsiosis. La doxiciclina se inicia por sospecha, porque el retraso aumenta la mortalidad.",
@@ -13874,14 +14010,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "ante la sospecha clínica se debe iniciar tratamiento empírico oportunamente, incluso sin esperar confirmación serológica"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 41",
+   "texto": "Clásicamente se ha descrito la triada de: fiebre y cefalea asociadas a la aparición de erupción; la cual generalmente aparece entre el tercer a quinto día de la enfermedad, se caracteriza por las máculas eritematosas de 1 a 4 mm que evolucionan a petequias y usualmente inician a nivel de tobillos y muñecas y se extienden al tronco."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 41",
+   "texto": "El tratamiento de elección es con doxiciclina en dosis de 100 mg oral o intravenosa, dos veces al día, por tres días posterior a la defervescencia (por un mínimo de 5-7 días)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 41",
+   "texto": "dado que el inicio tardío del tratamiento tiene una alta mortalidad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: esperar aumenta la mortalidad.",
-  "Correcta: es el tratamiento de elección y es urgente.",
-  "No: no es el tratamiento de elección.",
-  "No: deja sin tratar una infección letal."
+  "No: esperar el resultado retrasa un tratamiento urgente.",
+  "Correcta: es el tratamiento de elección y no se espera confirmación.",
+  "No: el tratamiento de elección es la doxiciclina.",
+  "No: la garrapata y la erupción desde muñecas y tobillos orientan a rickettsiosis."
  ]
 },
 {
@@ -13892,9 +14040,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Atiendes a una paciente con fiebre, cefalea y sospecha de <span class='hy'>fiebre manchada por rickettsia</span>. ¿Cuál es la evolución más típica de la erupción?",
  "options": [
-  "Tronco, luego extremidades",
-  "Cara, luego tronco y pies",
-  "Palmas y plantas, luego cara",
+  "Tronco, respetando palmas y plantas",
+  "Tronco, luego muñecas y tobillos",
+  "Palmas y plantas, luego tronco",
   "Muñecas y tobillos, luego tronco"
  ],
  "correct": 3,
@@ -13905,14 +14053,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "usualmente inician a nivel de tobillos y muñecas y se extienden al tronco"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 36",
+   "texto": "exantema macular inespecífico que respeta palmas y plantas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 41",
+   "texto": "Típicamente, en una fase más avanzada de la enfermedad se pueden comprometer palmas y plantas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la extensión es la contraria.",
-  "No: no es el patrón descrito.",
-  "No: palmas y plantas se afectan más tarde.",
-  "Correcta: es el patrón centrípeto clásico."
+  "No: así es el exantema del dengue.",
+  "No: la extensión va en sentido contrario.",
+  "No: palmas y plantas se comprometen en una fase avanzada.",
+  "Correcta: es el patrón clásico."
  ]
 },
 {
@@ -13926,7 +14082,7 @@ MP_CONTENIDO.agregar({
   "Fiebre amarilla",
   "Leptospirosis",
   "Malaria por P. vivax",
-  "Hepatitis A"
+  "Dengue grave"
  ],
  "correct": 0,
  "whyCorrect": "El curso en tres etapas, con mejoría breve y recaída con ictericia y sangrado, es típico. También orientan la bradicardia relativa y la AST mayor que la ALT.",
@@ -13940,14 +14096,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "bradicardia relativa (signo de Faget)"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 37",
+   "texto": "La fase crítica se desarrolla entre el tercer y séptimo día de la enfermedad, cuando la fiebre comienza a disminuir."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "Este periodo de intoxicación comienza aproximadamente del día 3 al 6 del inicio de la infección, con reaparición de la fiebre, decaimiento, síntomas gastrointestinales, ictericia y trastornos hemorrágicos."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "elevación de transaminasas (puede hallarse AST > ALT dado por lesión miocárdica)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "Correcta: reúne exposición, curso bifásico y signo de Faget.",
-  "No: suele dar transaminasas poco elevadas.",
-  "No: no explica este curso ni el sangrado.",
-  "No: no da remisión con recaída hemorrágica."
+  "Correcta: reúne exposición, curso en etapas y signo de Faget.",
+  "No: la AST mayor que la ALT con bradicardia relativa apunta a otra causa.",
+  "No: no explica la mejoría breve seguida de ictericia y sangrado.",
+  "No: su fase crítica empieza al ceder la fiebre, sin bradicardia relativa descrita."
  ]
 },
 {
@@ -13958,10 +14126,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 31 años con sospecha de fiebre amarilla. Consulta en el <span class='hy'>cuarto día de síntomas</span>. ¿Qué prueba tiene más valor para confirmarla hoy?",
  "options": [
-  "IgM por ELISA",
-  "IgG en muestras pareadas",
+  "IgM por ELISA en suero",
+  "Antígeno NS1 en suero",
   "RT-PCR en suero",
-  "Cultivo de orina"
+  "Aglutinación microscópica en suero"
  ],
  "correct": 2,
  "whyCorrect": "El virus se detecta por RT-PCR en suero u orina durante los primeros 10 días. La IgM se mide después del sexto día de síntomas.",
@@ -13971,14 +14139,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "prueba molecular RT-PCR en suero o en orina, en los primeros 10 días de infección"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 42",
+   "texto": "también se dispone de pruebas serológicas, midiendo IgM específica contra fiebre amarilla mediante técnica de ELISA posterior al sexto día de síntomas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 37",
+   "texto": "Su detección es posible mediante cultivo, RT-PCR o a través del antígeno NS1"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 39",
+   "texto": "El estándar de referencia para los métodos indirectos y en general para el diagnóstico de la leptospirosis es la prueba de aglutinación microscópica (MAT por sus siglas en inglés)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: se mide después del sexto día.",
-  "No: no sirve para el diagnóstico de hoy.",
-  "Correcta: detecta el virus en la fase temprana.",
-  "No: busca bacterias, no este virus."
+  "No: se mide después del sexto día de síntomas.",
+  "No: el NS1 detecta dengue, no este virus.",
+  "Correcta: detecta el virus en los primeros 10 días.",
+  "No: es la prueba de referencia de la leptospirosis."
  ]
 },
 {
@@ -14006,13 +14186,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "primaquina 0.25 mg/kg día por 14 días"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 36",
+   "texto": "malaria grave, que es más frecuente en P. falciparum, debido a que afecta los eritrocitos durante todo su ciclo de vida y se asocia a secuestro de estos en la microvasculatura"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: la fiebre habría vuelto pronto, no a los dos meses.",
+  "No: el cuadro había respondido y se curó con cloroquina.",
   "Correcta: la primaquina previene esta recaída.",
-  "No: explica la gravedad de falciparum.",
+  "No: el secuestro se asocia a la forma grave por P. falciparum.",
   "No: no volvió a la zona de transmisión."
  ]
 },
@@ -14024,10 +14208,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 36 años que llegó hace 9 días de una mina en el Chocó, con fiebre y escalofríos. La primera <span class='hy'>gota gruesa es negativa</span>. Está estable y la sospecha sigue siendo alta. ¿Qué haces?",
  "options": [
-  "Descartar malaria y buscar otra causa",
-  "Dar artesunato intravenoso",
-  "Repetirla a los 7 días",
-  "Repetirla en 12 a 24 horas"
+  "Iniciar artemeter con lumefantrina",
+  "Iniciar artesunato intravenoso",
+  "Repetir la gota gruesa en 48 a 72 horas",
+  "Repetir la gota gruesa en 12 a 24 horas"
  ],
  "correct": 3,
  "whyCorrect": "Con sospecha alta, una gota gruesa negativa no descarta malaria. Se repite cada 12 a 24 horas o durante los escalofríos, cuando el rendimiento es mayor.",
@@ -14037,13 +14221,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico",
    "texto": "un resultado negativo podría repetirse en intervalos de 12-24 horas o durante el episodio de escalofríos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 36",
+   "texto": "El método estándar para el diagnóstico es la microscopía de frotis sérico (gota gruesa) que permite identificar la especie causante y cuantificar la parasitemia (fp/mL)."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Síndrome febril icterohemorrágico, p. 44",
+   "texto": "Artesunato intravenoso 2.4 mg/kg hora 0, 12 horas y 24 horas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: una sola lámina no la descarta.",
-  "No: no tiene signos de gravedad ni diagnóstico.",
-  "No: es demasiado tarde si es falciparum.",
+  "No: el tratamiento depende de la especie y aún no hay diagnóstico.",
+  "No: se usa en la malaria complicada, y está estable.",
+  "No: el intervalo recomendado es más corto.",
   "Correcta: aumenta el rendimiento de la prueba."
  ]
 },
@@ -14068,14 +14260,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis",
    "texto": "la tomografía logra la identificación de la etiología en un 77 % de los casos, mientras que la broncoscopia en un 8 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 93",
+   "texto": "la imagen de elección inicial es la tomografía de tórax con contraste IV, la cual ha probado ser superior que la broncoscopia y que la arteriografía en identificar una etiología."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "La broncoscopia rígida permite aislamiento bronquial y aseguramiento de vía aérea con mayor facilidad, también permite una aspiración más efectiva con uso simultáneo de broncoscopia flexible"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es superior para hallar la causa.",
   "No: localiza, pero rara vez muestra la causa.",
-  "No: se reserva para embolizar.",
-  "No: es para el sangrado que amenaza la vía aérea."
+  "No: la tomografía la supera para hallar la causa.",
+  "No: se usa para aislar y aspirar en el sangrado grave."
  ]
 },
 {
@@ -14086,10 +14286,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Mujer de 48 años con bronquiectasias en el pulmón derecho. Expectora 300 mL de sangre en una hora, está somnolienta y satura 78 %. La tomografía previa muestra <span class='hy'>sangrado del lado derecho</span>. ¿Cómo aseguras la vía aérea?",
  "options": [
-  "Intubar el bronquio derecho",
-  "Ventilación no invasiva",
-  "Intubar el bronquio izquierdo",
-  "Cánula nasal de alto flujo"
+  "Intubar el bronquio derecho con tubo de 8,5",
+  "Intubar la tráquea con un tubo de 7,0",
+  "Intubar el bronquio izquierdo con tubo de 8,5",
+  "Bloquear el bronquio superior izquierdo"
  ],
  "correct": 2,
  "whyCorrect": "Se protege el pulmón sano con intubación selectiva del bronquio contralateral al sangrado. El tubo debe ser de 8,5 o más para que pase el broncoscopio.",
@@ -14099,14 +14299,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis",
    "texto": "se debe aislar el pulmón sangrante mediante la intubación selectiva del bronquio contralateral al sangrado"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "Durante la intubación, se debe tener en cuenta utilizar un diámetro de tubo de 8.5 o mayor, para permitir la inserción del broncoscopio."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "Para el bronquio derecho, debido a su trayecto más corto, existe la posibilidad de bloquear selectivamente el bronquio del lóbulo superior derecho."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: ventila el pulmón que sangra.",
-  "No: no protege la vía aérea y favorece la aspiración.",
+  "No: no aísla el pulmón sano y el tubo es pequeño para el broncoscopio.",
   "Correcta: aísla y ventila el pulmón sano.",
-  "No: no protege la vía aérea en alguien somnoliento."
+  "No: ese bloqueo se describe del lado que sangra, y aquí es el derecho."
  ]
 },
 {
@@ -14118,9 +14326,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 54 años con secuelas de tuberculosis y hemoptisis recurrente. Ya fue estabilizado, y la angiotomografía muestra una <span class='hy'>arteria bronquial hipertrofiada</span> que explica el sangrado. ¿Cuál es el tratamiento de primera línea?",
  "options": [
   "Lobectomía de urgencia",
-  "Ácido tranexámico por 3 meses",
-  "Radioterapia local",
-  "Embolización de la arteria bronquial"
+  "Ácido tranexámico nebulizado",
+  "Adrenalina instilada por broncoscopia",
+  "Embolización arterial bronquial"
  ],
  "correct": 3,
  "whyCorrect": "La embolización bronquial es la primera línea para el control definitivo, después de estabilizar y localizar el sangrado. Tiene éxito en 70 a 99 % de los casos.",
@@ -14130,13 +14338,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis",
    "texto": "en la actualidad, la primera línea es la embolización de la arteria bronquial"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 98",
+   "texto": "En la actualidad, es considerada como único recurso, confiriendo tasas de mortalidad altas, de hasta el 38 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "La broncoscopia flexible inicial permitirá el manejo con múltiples estrategias, sea acodándose mientras se espera la formación del coágulo en sangrados distales o con la inserción de bloqueador bronquial, intubación bronquial selectiva, inserción de stent, biopegamentos, instilación de salino frío, epinefrina, desmopresina, ácido tranexámico o complejo de fibrinógeno con trombina."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 97",
+   "texto": "Posterior a estas intervenciones, cuya eficacia es soportada solo en reportes de casos, la recurrencia gira entre el 10 % y el 30 %."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 98",
+   "texto": "Los metaanálisis han evidenciado tasas de éxito de esta intervención, que se encuentran entre el 70 y el 99 %"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: se reserva para cuando fallan otras medidas.",
-  "No: es un apoyo, no un control definitivo.",
-  "No: no trata una arteria hipertrofiada.",
+  "No: la cirugía es el último recurso y tiene mortalidad alta.",
+  "No: ayuda a frenar el sangrado, pero no es el manejo definitivo.",
+  "No: su eficacia solo se apoya en reportes de casos.",
   "Correcta: controla el vaso que sangra."
  ]
 },
@@ -14146,11 +14370,11 @@ MP_CONTENIDO.agregar({
  "topic": "Neumología · Hemoptisis: complicación de la embolización",
  "difficulty": "dificil",
  "src": "udea_mi25",
- "vignette": "Seis horas después de una embolización de arterias bronquiales, un hombre de 60 años nota <span class='hy'>debilidad en ambas piernas</span> y no puede orinar. Conserva la sensibilidad a la vibración. ¿Cuál es la causa más probable?",
+ "vignette": "Seis horas después de una embolización de arterias bronquiales, un hombre de 60 años nota <span class='hy'>debilidad en ambas piernas</span> y no puede orinar. ¿Cuál es la causa más probable?",
  "options": [
-  "Embolia cerebral bilateral",
+  "Infarto cerebral por émbolo paradójico",
   "Isquemia de la médula espinal",
-  "Neuropatía por el contraste",
+  "Neurotoxicidad por el medio de contraste",
   "Síndrome postembolización"
  ],
  "correct": 1,
@@ -14159,16 +14383,20 @@ MP_CONTENIDO.agregar({
  "trap": "Atribuir la debilidad al reposo o a la sedación.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, Hemoptisis",
-   "texto": "la isquemia de la médula espinal debido a embolismo de la arteria espinal anterior"
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 98",
+   "texto": "Las más comunes incluyen dolor temporal irradiado hacia la espalda, dolor torácico, disfagia, síndrome postembólico (fiebre, leucocitosis y dolor) y —la más temida y a la cual se le debe prestar mayor atención— la isquemia de la médula espinal debido a embolismo de la arteria espinal anterior"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
+   "texto": "Además, los pedículos vasculares que nutren las arterias bronquiales también dan irrigación a estructuras como el esófago y, más importante aún, la médula espinal."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: no explica la paraparesia con retención urinaria.",
+  "No: la debilidad de ambas piernas con retención urinaria localiza en la médula.",
   "Correcta: se ocluyó la arteria espinal anterior.",
-  "No: no produce este cuadro agudo.",
-  "No: da fiebre y dolor, sin debilidad."
+  "No: el cuadro se explica por la oclusión de una arteria medular.",
+  "No: da fiebre, leucocitosis y dolor, sin déficit motor."
  ]
 },
 {
@@ -14180,9 +14408,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 51 años que toma ibuprofeno a diario. Dice que «escupió sangre». La muestra es <span class='hy'>oscura, con restos de comida y pH ácido</span>. Tiene epigastralgia y no tiene tos. ¿De dónde viene el sangrado?",
  "options": [
   "Tracto digestivo superior",
-  "Árbol bronquial",
-  "Capilares alveolares",
-  "Arteria pulmonar"
+  "Vía aérea superior",
+  "Arterias bronquiales",
+  "Capilares alveolares"
  ],
  "correct": 0,
  "whyCorrect": "La sangre oscura, con comida y pH ácido, viene del estómago. La hemoptisis verdadera es roja, espumosa, de pH alcalino y suele acompañarse de tos.",
@@ -14192,14 +14420,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Hemoptisis",
    "texto": "siendo alcalino el de la verdadera hemoptisis y acídico el de la hematemesis"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Hemoptisis, p. 85",
+   "texto": "Rojo brillante/ Espumoso. pH alcalino. En cunchos de café, con partículas de comida, presente en sonda nasogástrica, pH ácido. Rojo brillante, también presente en tracto respiratorio superior."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: es una hematemesis.",
-  "No: daría sangre roja, espumosa y alcalina.",
-  "No: da hipoxemia y opacidades difusas.",
-  "No: daría un sangrado rojo con tos."
+  "No: la sangre de nariz o encías sería roja brillante.",
+  "No: daría sangre roja, espumosa y alcalina, con tos.",
+  "No: la hemorragia alveolar es hemoptisis, con pH alcalino."
  ]
 },
 {

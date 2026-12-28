@@ -8,6 +8,8 @@ El parche es código propio (se ejecuta), se guarda fuera del repositorio y usa:
   opc(id, "B", analisis=None, texto=None) cambia una opción o su línea de porOpcion
   sust(id, campo, antes, despues)         reemplaza un fragmento de un campo
   pon(id, campo=valor)                    fija un campo
+  cuatro(id, opciones, porOpcion, correcta=None, **campos)  cambia las cuatro opciones a la vez
+Si el texto marca sus páginas con «=== página N ===», la cita nueva anota la página.
 Cada caso tocado queda con «verificado» y su archivo con «actualizado» en la fecha de hoy.
 """
 import datetime
@@ -79,6 +81,10 @@ def mas(cid, desde, hasta=None, donde=None):
         assert j >= 0 and j - i < 900, (cid, src, "no está el final", hasta)
         texto = t[i:j + len(hasta)]
     texto = re.sub(r"\s*\n\s*", " ", texto).replace("\\<", "<").replace("\\>", ">").strip()
+    paginas = re.findall(r"=== página (\d+) ===", t[:i])
+    if not donde and paginas:
+        base = re.sub(r", p\. \d+$", "", val(cid, "cita")[0]["donde"])
+        donde = f"{base}, p. {paginas[-1]}"
     if not donde:
         base = val(cid, "cita")[0]["donde"].rsplit(", ", 1)[0]
         titulos = re.findall(r"(?m)^#{1,4}\s+(.+?)\s*$", t[:i])
@@ -87,6 +93,12 @@ def mas(cid, desde, hasta=None, donde=None):
     if not any(_junto(texto) in _junto(c["texto"]) for c in citas):
         citas.append({"donde": donde, "texto": texto})
     pon(cid, cita=citas)
+
+
+def cuatro(cid, opciones, analisis, correcta=None, **campos):
+    pon(cid, options=opciones, porOpcion=analisis, **campos)
+    if correcta is not None:
+        pon(cid, correct=correcta)
 
 
 exec(open(parche).read())
