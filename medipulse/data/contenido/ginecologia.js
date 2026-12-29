@@ -5901,11 +5901,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Anemia en el embarazo: duración del hierro oral",
  "difficulty": "basica",
  "src": "udea_gin25",
- "vignette": "Mujer tratada con hierro oral por anemia ferropénica del embarazo. En el control, la <span class='hy'>Hb ya es normal</span>, pero la ferritina es de 18 ng/mL. Tolera bien el tratamiento y pregunta si ya puede suspenderlo. ¿Qué le indicas?",
+ "vignette": "Mujer tratada con hierro oral por anemia ferropénica del embarazo. Tuvo su parto hace 2 meses. En el control, la <span class='hy'>Hb ya es normal</span>, pero la ferritina es de 18 ng/mL. Tolera bien el tratamiento y pregunta si ya puede suspenderlo. ¿Qué le indicas?",
  "options": [
   "Suspenderlo y reiniciar si baja la Hb",
   "Suspenderlo y seguir solo con la dieta",
-  "Mantenerlo hasta reponer las reservas",
+  "Mantenerlo y controlar la ferritina",
   "Cambiarlo por hierro intravenoso"
  ],
  "correct": 2,
@@ -6978,7 +6978,7 @@ MP_CONTENIDO.agregar({
  "tipo": "conducta",
  "topic": "Obstetricia · Trabajo de parto: consulta en fase latente",
  "difficulty": "basica",
- "src": "udea_gin25",
+ "src": "res3280",
  "vignette": "Primigestante sana de 39 semanas con contracciones irregulares desde hace 5 horas. <span class='hy'>Cérvix de 3 cm</span>, membranas íntegras, feto en cefálica y monitoreo normal. Vive a 10 minutos del hospital. ¿Qué haces?",
  "options": [
   "Hospitalizar e iniciar oxitocina",
@@ -6987,27 +6987,27 @@ MP_CONTENIDO.agregar({
   "Volver a casa con signos de alarma"
  ],
  "correct": 3,
- "whyCorrect": "Con 3 cm y contracciones irregulares todavía no requiere ingreso. Con monitoreo normal y fácil acceso, vuelve a casa con signos de alarma: el ingreso temprano aumenta las intervenciones innecesarias.",
- "pearl": "Una enfermedad por vigilar, un riesgo social o una inducción justifican hospitalizarla.",
- "trap": "Diagnosticar un parto detenido durante la fase latente.",
+ "whyCorrect": "La admisión se considera con dinámica regular, borramiento mayor de 50 % y 4 cm. Con 3 cm y contracciones irregulares no los cumple: con monitoreo normal y fácil acceso, vuelve a casa con signos de alarma.",
+ "pearl": "Sin criterios de admisión, el riesgo obstétrico y las condiciones de acceso deciden si se observa, se alberga o se hospitaliza.",
+ "trap": "Hospitalizar por contracciones sin cumplir los criterios de ingreso.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, p. 214",
-   "texto": "ya que la admisión hospitalaria temprana y/o inoportuna aumenta el riesgo de intervencionismo innecesario"
+   "donde": "Resolución 3280 de 2018 · Ruta materno perinatal, p. 282",
+   "texto": "Se debe considerar la admisión de la gestante a la IPS para la atención del parto cuando se cumplan los siguientes criterios: Dinámica uterina regular. Borramiento cervical >50% Dilatación de 4 cm."
   },
   {
-   "donde": "Memorias UdeA 2025, p. 214",
-   "texto": "para fines prácticos se considera que el inicio del trabajo de parto se da cuando se presentan contracciones regulares asociadas a cambios cervicales"
+   "donde": "Resolución 3280 de 2018 · Ruta materno perinatal, p. 282",
+   "texto": "Valorar el riesgo obstétrico y las condiciones de acceso (distancia al domicilio, condiciones y disponibilidad de transporte, etc.), socioeconómicas, cognitivas y de aseguramiento de la gestante para la toma de decisiones sobre la observación, albergue o la hospitalización de las pacientes que no cumplan con los criterios de admisión en el trabajo de parto."
   },
   {
-   "donde": "Memorias UdeA 2025, p. 214",
-   "texto": "excepto en casos en que sea necesario vigilancia de morbilidad materna o fetal, condición social que requiera aseguramiento o en mujeres en el contexto de una inducción de parto farmacológico."
+   "donde": "Resolución 3280 de 2018 · Ruta materno perinatal, p. 283",
+   "texto": "Quienes no estén en condiciones para la admisión, deberán recibir información sobre signos para observar, cambios para analizar e indicaciones muy precisas de regresar al hospital cuando ocurran estos cambios"
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: interviene un proceso normal.",
-  "No: interviene un proceso normal.",
+  "No: no cumple los criterios de ingreso.",
+  "No: no hay razón para intervenir el parto.",
   "No: sin riesgo y viviendo cerca, no necesita quedarse hospitalizada.",
   "Correcta: es de bajo riesgo y tiene fácil acceso."
  ]
@@ -7073,8 +7073,8 @@ MP_CONTENIDO.agregar({
   "Pausa de oxitocina y deambulación"
  ],
  "correct": 2,
- "whyCorrect": "Sin progreso de 1 cm en 6 horas, con oxitocina y membranas rotas, se diagnostica detención de la fase activa y se propone cesárea.",
- "pearl": "Antes de este diagnóstico hay que haber usado oxitocina y roto las membranas.",
+ "whyCorrect": "Sin progreso de 1 cm en 6 horas, con dinámica irregular pese a la oxitocina y con membranas rotas, hay detención de la fase activa y se propone cesárea.",
+ "pearl": "Con dinámica regular y membranas rotas, el plazo sin progreso es de 4 horas.",
  "trap": "Aplicar este criterio durante la fase latente.",
  "cita": [
   {
@@ -7088,6 +7088,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, tabla 1, p. 217",
    "texto": "Evaluar posibilidad de realizar parto instrumentado: estación +2 o mayor"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 1, p. 216",
+   "texto": "Detención de la fase activa No progresión al menos de 1 cm de dilatación en un periodo de 4 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 1, p. 216",
+   "texto": "En caso de tener dinámica regular y membranas rotas se debe plantear a la materna una cesárea."
   }
  ],
  "verificado": "2026-12-29",
@@ -7104,7 +7112,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Trabajo de parto: expulsivo con analgesia epidural",
  "difficulty": "avanzada",
  "src": "udea_gin25",
- "vignette": "Primípara con analgesia epidural que lleva <span class='hy'>1 hora y 30 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien. ¿Qué haces?",
+ "vignette": "Primípara que lleva <span class='hy'>1 hora y 30 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien. ¿Qué haces?",
  "options": [
   "Cesárea",
   "Continuar el pujo y reevaluar",
@@ -7660,7 +7668,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Desgarro del esfínter anal: profilaxis antibiótica",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Vas a reparar en quirófano un desgarro perineal de <span class='hy'>cuarto grado</span>. La paciente pesa 68 kg, no tiene alergias y no recibió antibióticos durante el parto. ¿Qué profilaxis eliges?",
+ "vignette": "Vas a reparar en quirófano un desgarro perineal de <span class='hy'>cuarto grado</span>. La paciente no tiene alergias y no recibió antibióticos durante el parto. ¿Qué profilaxis eliges?",
  "options": [
   "Cefazolina más metronidazol",
   "Ampicilina más gentamicina",
@@ -7670,7 +7678,7 @@ MP_CONTENIDO.agregar({
  "correct": 0,
  "whyCorrect": "Los desgarros de tercer y cuarto grado se tratan como heridas contaminadas y llevan profilaxis: una cefalosporina de segunda generación o cefazolina más metronidazol.",
  "pearl": "Otra opción es una cefalosporina de segunda generación, como la cefoxitina.",
- "trap": "Dar metronidazol solo y omitir la cefazolina.",
+ "trap": "Usar clindamicina sin que haya alergia a la penicilina.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, OASIS",
@@ -8275,7 +8283,7 @@ MP_CONTENIDO.agregar({
   "Diagnosticar infertilidad inexplicada"
  ],
  "correct": 0,
- "whyCorrect": "Un espermograma alterado se confirma con una segunda muestra antes de decidir.",
+ "whyCorrect": "Con 9 millones/mL hay oligozoospermia: se confirma con una segunda muestra antes de decidir.",
  "pearl": "El factor masculino interviene hasta en la mitad de los casos.",
  "trap": "Definir un factor masculino con una sola muestra.",
  "cita": [
@@ -8290,6 +8298,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Infertilidad",
    "texto": "En algunos casos, los espermogramas inicialmente alterados van a requerir una segunda evaluación"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad, tabla 2, p. 171",
+   "texto": "Concentración 15 millones de espermatozoides/mL (menos de esto indica oligozoospermia)"
   }
  ],
  "verificado": "2026-12-29",
@@ -8297,7 +8309,7 @@ MP_CONTENIDO.agregar({
   "Correcta: hay que confirmar la alteración.",
   "No: primero hay que confirmar la alteración.",
   "No: primero hay que confirmar la alteración.",
-  "No: exige que los estudios básicos sean normales."
+  "No: este espermograma está alterado, así que no es inexplicada."
  ]
 },
 {
@@ -8343,13 +8355,13 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 57 años, sin menstruación desde los 51. Tuvo <span class='hy'>un solo sangrado escaso</span> hace una semana, que cedió sin tratamiento. No toma hormonas ni tiene factores de riesgo. El cuello es normal. La ecografía transvaginal muestra todo el endometrio, que mide 3 mm, y ella puede volver a control. ¿Qué haces?",
  "options": [
-  "Vigilar sin tomar biopsia",
+  "Vigilancia clínica",
   "Biopsia con cureta de Pipelle",
   "Dilatación y curetaje",
   "Histeroscopia diagnóstica"
  ],
  "correct": 0,
- "whyCorrect": "Con un episodio único y escaso, endometrio visto completo de hasta 4 mm y sin factores de riesgo, basta la vigilancia.",
+ "whyCorrect": "Con un episodio único y escaso, endometrio visto completo de hasta 4 mm y sin factores de riesgo, basta la vigilancia: puede volver a control.",
  "pearl": "Si vuelve a sangrar, esa seguridad se pierde y hay que tomar biopsia.",
  "trap": "Tomar biopsia a todas sin mirar el riesgo ni el grosor endometrial.",
  "cita": [
@@ -8360,6 +8372,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 159",
    "texto": "sólo aplica para mujeres con endometrio de hasta 4 mm y con HUA posmenopáusica en episodios iniciales, no recurrentes ni persistentes"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 163",
+   "texto": "en caso de grosor endometrial mayor de 4 mm o no evaluable, por el riesgo significativo de cáncer de endometrio requiere biopsia de endometrio"
   }
  ],
  "verificado": "2026-12-29",

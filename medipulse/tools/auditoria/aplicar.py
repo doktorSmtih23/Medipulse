@@ -71,7 +71,7 @@ def quitar(cid, fragmento):
 
 
 def mas(cid, desde, hasta=None, donde=None):
-    src = ubicar(cid)[3]["src"]
+    src = val(cid, "src")
     t = open(f"{textos}/{src}.txt").read()
     i = t.find(desde)
     assert i >= 0, (cid, src, "no está el inicio", desde)

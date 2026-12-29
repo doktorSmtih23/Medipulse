@@ -6973,7 +6973,7 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
-   "texto": "Ácido valproico, levetiracetam o lamotrigina. Los bloqueadores"
+   "texto": "Ácido valproico, levetiracetam o lamotrigina"
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
@@ -6988,7 +6988,7 @@ MP_CONTENIDO.agregar({
    "texto": "Agonista gabaérgico, prolonga la apertura de canales de cloro"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: ácido valproico, p. 28",
    "texto": "Temblor fino en manos. Trombocitopenia e inhibición de la agregación plaquetaria. Teratogénesis."
   }
  ],
@@ -7217,7 +7217,7 @@ MP_CONTENIDO.agregar({
  "topic": "Genética · Síndrome de Down: tamizaje tiroideo",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Niña de 4 años con síndrome de Down, asintomática. La TSH del año pasado fue normal. ¿Con qué <span class='hy'>frecuencia repites la prueba tiroidea</span>?",
+ "vignette": "Niña de 4 años con síndrome de Down, asintomática. La última TSH fue normal. ¿Con qué <span class='hy'>frecuencia repites la prueba tiroidea</span>?",
  "options": [
   "Cada 6 meses",
   "Cada año",
