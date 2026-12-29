@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": 5,
@@ -6556,24 +6556,48 @@ MP_CONTENIDO.agregar({
  "options": [
   "Anticuerpos antiperoxidasa",
   "Anticuerpos contra el receptor de TSH",
-  "T3 reversa",
+  "Resonancia de silla turca",
   "Gammagrafía tiroidea"
  ],
  "correct": 0,
  "whyCorrect": "Es un hipotiroidismo primario adquirido. La causa más común es la tiroiditis linfocítica crónica, y los anticuerpos antiperoxidasa son los más sensibles.",
- "pearl": "La caída de la velocidad de crecimiento puede ser el signo más visible en niños.",
- "trap": "Pedir T3 o T3 reversa, que no aportan al diagnóstico de hipotiroidismo.",
+ "pearl": "En niños, la deficiencia crónica de hormona tiroidea retrasa el crecimiento y la maduración ósea.",
+ "trap": "Buscar una causa hipofisaria cuando la TSH está elevada.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "se solicitan anticuerpos antitiroperoxidasa (anti-TPO), más sensibles"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 9",
+   "texto": "siendo la más común la tiroiditis linfocítica crónica o tiroiditis de Hashimoto"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 10",
+   "texto": "En el hipotiroidismo primario se encuentran niveles de T4 libre bajos (o normales en el caso del hipotiroidismo subclínico) con elevación de los niveles de TSH."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 11",
+   "texto": "Pueden requerirse imágenes como ecografía tiroidea en el estudio de hipotiroidismo primario, o resonancia de silla turca en el estudio de hipotiroidismo central."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 13",
+   "texto": "Trastorno autoinmune, los anticuerpos del receptor de TSH estimula síntesis de hormonas TSH suprimida T3 y T4 alta Anticuerpos TSI/TRAB positivos."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "Cuando los anticuerpos contra el receptor de TSH son negativos, cuando hay dudas en el diagnóstico o cuando se evidencia la presencia de uno o varios nódulos en la ecografía se indica realizar gammagrafía con I123 o preferiblemente con Tec99"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 10",
+   "texto": "En el paciente pediátrico con deficiencia crónica de hormona tiroidea se presenta retraso en el crecimiento y en la maduración ósea"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "Correcta: apoyan la tiroiditis linfocítica crónica.",
   "No: orientan a la enfermedad de Graves.",
-  "No: no aporta utilidad en el diagnóstico.",
+  "No: se usa en el hipotiroidismo central y aquí la TSH está elevada.",
   "No: se usa en el estudio del hipertiroidismo."
  ]
 },
@@ -6588,11 +6612,11 @@ MP_CONTENIDO.agregar({
   "Ecografía de tiroides",
   "Resonancia de la silla turca",
   "Anticuerpos antitiroideos",
-  "Gammagrafía tiroidea"
+  "Repetir el perfil en 3 meses"
  ],
  "correct": 1,
  "whyCorrect": "La T4 libre está baja y la TSH no se eleva, lo que indica un problema en el hipotálamo o la hipófisis. Se evalúan su forma y su función, y se buscan otras deficiencias hormonales.",
- "pearl": "El control del tratamiento se hace con T4 libre, porque la TSH no sirve en el hipotiroidismo central.",
+ "pearl": "El tratamiento del hipotiroidismo central se controla con la T4 libre.",
  "trap": "Descartar hipotiroidismo porque la TSH es normal.",
  "cita": [
   {
@@ -6600,16 +6624,32 @@ MP_CONTENIDO.agregar({
    "texto": "En el hipotiroidismo central los niveles de T4 libre están bajos y los niveles de TSH son normales o bajos"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
-   "texto": "resonancia de silla turca en el estudio de hipotiroidismo central"
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 9",
+   "texto": "Causas adquiridas de hipotiroidismo central: se debe realizar una evaluación morfológica y funcional del hipotálamo y la hipófisis"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 11",
+   "texto": "Adicionalmente ante la sospecha de hipotiroidismo primario y por la frecuencia de la tiroiditis linfocítica crónica se solicitan anticuerpos antitiroperoxidasa (anti-TPO), más sensibles, y anticuerpos antitiroglobulina (anti-tg)."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 11",
+   "texto": "Pueden requerirse imágenes como ecografía tiroidea en el estudio de hipotiroidismo primario, o resonancia de silla turca en el estudio de hipotiroidismo central."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 12",
+   "texto": "En hipotiroidismo central se tienen en cuenta los niveles de T4 libre los cuales también deben estar en rango normal."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 12",
+   "texto": "El diagnóstico se realiza con niveles de TSH que se encuentran elevados y niveles de T4L en rango de la normalidad. Se recomienda repetir la medición en 2 a 3 meses para descartar fluctuaciones transitorias o errores de laboratorio."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: se usa en el hipotiroidismo primario.",
   "Correcta: busca una lesión hipofisaria o hipotalámica.",
-  "No: evalúan enfermedad de la glándula.",
-  "No: evalúa la captación de la glándula."
+  "No: se piden ante la sospecha de hipotiroidismo primario.",
+  "No: se hace cuando la T4 libre es normal y la TSH alta."
  ]
 },
 {
@@ -6620,27 +6660,35 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Adolescente con hipotiroidismo que toma levotiroxina en la dosis correcta. La TSH sigue alta. Toma la tableta <span class='hy'>con el desayuno, junto con sulfato ferroso</span>. ¿Qué haces primero?",
  "options": [
-  "Aumentar la dosis de levotiroxina",
-  "Suspender el hierro en forma definitiva",
-  "Separar la tableta de comida y hierro",
-  "Agregar liotironina"
+  "Aumentar la dosis y medir la TSH en 6 semanas",
+  "Tomarla en ayunas y el hierro 1 hora después",
+  "Tomarla en ayunas y el hierro 4 horas después",
+  "Tomarla con el desayuno y el hierro en la cena"
  ],
  "correct": 2,
  "whyCorrect": "La levotiroxina se toma con el estómago vacío, al menos 30 minutos antes de comer. Debe pasar un mínimo de 4 horas entre ella y el hierro, el calcio o las multivitaminas.",
- "pearl": "La TSH se controla 6 a 8 semanas después de cada cambio.",
+ "pearl": "Con una dosis estable, la TSH se controla cada 4 a 6 meses hasta completar el crecimiento.",
  "trap": "Subir la dosis sin preguntar cómo la toma.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "se recomienda un intervalo mínimo de cuatro horas entre la medicación y estos productos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 12",
+   "texto": "La absorción de la levotiroxina puede verse afectada por los alimentos por lo que se indica su administración con el estómago vacío, al menos 30 minutos antes de ingerir alimentos, con adecuada cantidad de agua."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 12",
+   "texto": "Una vez que se alcanza una dosis estable con un control adecuado de los niveles hormonales, los controles deben realizarse cada 4–6 meses hasta completar el crecimiento lineal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: primero se corrige la absorción.",
-  "No: puede tomarlo en otro horario.",
-  "Correcta: corrige la causa de la mala absorción.",
-  "No: no resuelve la mala absorción."
+  "No: primero se corrige la causa de la mala absorción.",
+  "No: el intervalo es insuficiente.",
+  "Correcta: corrige las dos causas de la mala absorción.",
+  "No: debe tomarse con el estómago vacío."
  ]
 },
 {
@@ -6659,19 +6707,23 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "La TSH se mide a las 6 a 8 semanas de iniciar la terapia. Con una dosis estable, los controles pasan a cada 4 a 6 meses hasta terminar el crecimiento.",
  "pearl": "La meta es una TSH normal, idealmente en la mitad inferior del rango.",
- "trap": "Ajustar la dosis antes de que la TSH se estabilice.",
+ "trap": "Usar desde el inicio el intervalo de control de la dosis estable.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "requiere la medición de TSH a las 6–8 semanas después del inicio de la terapia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 12",
+   "texto": "Una vez que se alcanza una dosis estable con un control adecuado de los niveles hormonales, los controles deben realizarse cada 4–6 meses hasta completar el crecimiento lineal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es demasiado pronto.",
+  "No: el control se hace entre las 6 y 8 semanas.",
   "Correcta: es el intervalo tras iniciar.",
   "No: es el intervalo con dosis ya estable.",
-  "No: retrasa el ajuste."
+  "No: supera el intervalo recomendado."
  ]
 },
 {
@@ -6690,14 +6742,34 @@ MP_CONTENIDO.agregar({
  "correct": 2,
  "whyCorrect": "El metimazol es la primera opción. El propiltiouracilo está contraindicado en niños por el riesgo de hepatotoxicidad grave.",
  "pearl": "Antes de empezar se piden perfil hepático y hemograma. El propranolol controla los síntomas.",
- "trap": "Elegir propiltiouracilo como en el primer trimestre del embarazo.",
+ "trap": "Elegir propiltiouracilo sin tener en cuenta su toxicidad en niños.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "El uso de propiltiouracilo está contraindicado en niños por riesgo de hepatotoxicidad grave"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "La terapia farmacológica es la primera opción. El medicamento indicado es el metimazol."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "El tratamiento definitivo con tiroidectomía total o ablación con yodo radiactivo"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "La cirugía se indica en menores de 5 años (en quienes se contraindica el uso de yodo radioactivo), bocio gigante (mayor de 80 gr) o compresivo y en orbitopatía activa y severa."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "Antes de empezar el tratamiento siempre debe realizarse perfil hepático (alanino transferasa, aspartato transferasa, gammaglutamil transpeptidasa y bilirrubinas) y hemograma"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "También se considera el uso de un betabloqueador mientras se logra normalizar los niveles de hormonas tiroideas y para el control de los síntomas adrenérgicos. El medicamento de elección es el propranolol"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
   "No: tiene riesgo de hepatotoxicidad grave.",
   "No: es un tratamiento definitivo, no el inicial.",
@@ -6719,20 +6791,28 @@ MP_CONTENIDO.agregar({
   "Cambiar a propiltiouracilo"
  ],
  "correct": 0,
- "whyCorrect": "Con menos de 500 neutrófilos/mm³ se contraindica continuar el medicamento. Entre 500 y 1.000 se reduce la dosis a la mitad.",
+ "whyCorrect": "Con menos de 500 neutrófilos/mm³ se contraindica continuar el medicamento.",
  "pearl": "El exantema y las artralgias son más frecuentes, suelen ser transitorios y no obligan a suspenderlo.",
- "trap": "Tratar igual todos los grados de neutropenia.",
+ "trap": "Tratar la neutropenia grave con un simple ajuste de dosis.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "En caso de neutropenia grave (recuento de neutrófilos totales menores de 500/mm3), si se contraindica la continuación de la terapia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "También se presenta exantema y artralgias, las cuales son más frecuentes (25 %), suelen ser transitorias y no contraindican la continuidad del medicamento."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "El uso de propiltiouracilo está contraindicado en niños por riesgo de hepatotoxicidad grave"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: la neutropenia grave contraindica continuarlo.",
-  "No: corresponde a 500 a 1.000 neutrófilos.",
-  "No: expone a una infección grave.",
+  "No: con neutropenia grave hay que suspenderlo, no bajar la dosis.",
+  "No: con este recuento se contraindica continuarlo.",
   "No: está contraindicado en niños."
  ]
 },
@@ -6742,29 +6822,37 @@ MP_CONTENIDO.agregar({
  "topic": "Endocrinología · Graves: tratamiento definitivo",
  "difficulty": "avanzada",
  "src": "udea_ped26",
- "vignette": "Niño de 4 años con enfermedad de Graves. Tuvo hepatotoxicidad por metimazol y sigue con hipertiroidismo. Necesita un <span class='hy'>tratamiento definitivo</span>. ¿Cuál eliges?",
+ "vignette": "Niño de 4 años con enfermedad de Graves. Tuvo <span class='hy'>hepatotoxicidad por metimazol</span> y sigue con hipertiroidismo. ¿Qué tratamiento eliges?",
  "options": [
   "Yodo radiactivo",
   "Tiroidectomía total",
-  "Propiltiouracilo prolongado",
-  "Metimazol en dosis baja"
+  "Propiltiouracilo",
+  "Metimazol en dosis menor"
  ],
  "correct": 1,
- "whyCorrect": "La cirugía se indica en menores de 5 años, en quienes el yodo radiactivo está contraindicado. También se prefiere con bocio mayor de 80 g, compresión u orbitopatía activa y grave.",
- "pearl": "El yodo radiactivo se usa en mayores de 5 años sin bocio gigante ni orbitopatía activa.",
+ "whyCorrect": "A los 4 años el yodo radiactivo está contraindicado, así que la opción definitiva es la cirugía.",
+ "pearl": "También se opera con bocio mayor de 80 g, compresión u orbitopatía activa y grave.",
  "trap": "Elegir yodo radiactivo sin tener en cuenta la edad.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
-   "texto": "La cirugía se indica en menores de 5 años (en quienes se contraindica el uso de yodo radioactivo)"
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "El tratamiento definitivo con tiroidectomía total o ablación con yodo radiactivo se indica cuando hay reacciones adversas al medicamento, frecuentes recaídas, falta de adherencia, por petición del paciente y la familia, o si no se ha logrado remisión"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "El uso de propiltiouracilo está contraindicado en niños por riesgo de hepatotoxicidad grave"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
+   "texto": "La cirugía se indica en menores de 5 años (en quienes se contraindica el uso de yodo radioactivo), bocio gigante (mayor de 80 gr) o compresivo y en orbitopatía activa y severa."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: está contraindicado a esta edad.",
   "Correcta: es la opción definitiva a esta edad.",
-  "No: es hepatotóxico y no es definitivo.",
-  "No: ya causó hepatotoxicidad."
+  "No: está contraindicado en niños por hepatotoxicidad.",
+  "No: la reacción al medicamento indica tratamiento definitivo."
  ]
 },
 {
@@ -6775,10 +6863,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niño de 8 años con dos crisis tónico-clónicas no provocadas, <span class='hy'>separadas por 3 semanas</span>. El examen neurológico y el electroencefalograma son normales. ¿Cuál es la conclusión?",
  "options": [
-  "Tiene epilepsia",
-  "Falta una tercera crisis para el diagnóstico",
+  "Cumple criterios de epilepsia",
+  "Requiere una tercera crisis para definirlo",
   "El electroencefalograma normal la descarta",
-  "Son crisis sintomáticas agudas"
+  "Requiere una resonancia para confirmarlo"
  ],
  "correct": 0,
  "whyCorrect": "Dos crisis no provocadas con más de 24 horas de separación bastan para el diagnóstico. Un electroencefalograma normal no lo descarta.",
@@ -6788,14 +6876,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
    "texto": "Presencia de dos o más crisis epilépticas no provocadas, ocurridas con una separación mínima de 24 horas entre ellas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 20",
+   "texto": "2. Aparición de una única crisis no provocada, acompañada de una probabilidad de recurrencia de crisis posterior, igual o superior al 60 %, comparable al riesgo existente tras dos crisis no provocadas. 3. Identificación de un síndrome epiléptico específico."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 26",
+   "texto": "Es importante tener en cuenta que un electroencefalograma normal, no descarta el diagnóstico de epilepsia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 27",
+   "texto": "Sin embargo, no debe solicitarse de rutina y no hace parte de los estudios diagnósticos de primera línea en una gran variedad de síndromes epilépticos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "Correcta: cumple el criterio clínico.",
+  "Correcta: tiene dos crisis no provocadas separadas por más de 24 horas.",
   "No: dos crisis no provocadas son suficientes.",
-  "No: el diagnóstico es clínico.",
-  "No: no hubo un desencadenante agudo."
+  "No: un trazado normal no descarta el diagnóstico.",
+  "No: con dos crisis no provocadas ya se cumplen los criterios."
  ]
 },
 {
@@ -6804,29 +6904,49 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Epilepsia: ausencias infantiles",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Niña de 6 años con desconexiones de 10 segundos, muchas veces al día, con parpadeo. <span class='hy'>Retoma de inmediato lo que hacía</span>. ¿Qué maniobra desencadena el episodio en la consulta?",
+ "vignette": "Niña de 6 años con desconexiones de 10 segundos, muchas veces al día, con parpadeo. <span class='hy'>Retoma de inmediato lo que hacía</span>. ¿Qué maniobra de activación es la más útil para reproducir el episodio?",
  "options": [
   "Fotoestimulación",
+  "Hiperventilación",
   "Privación de sueño",
-  "Maniobra de Valsalva",
-  "Hiperventilación"
+  "Registro durante el sueño"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "Es una epilepsia de ausencias infantil. Tres minutos de hiperventilación desencadenan la crisis.",
  "pearl": "Puede remitir en 60 % a los 2 años de su inicio o al llegar a la adolescencia.",
  "trap": "Atribuir los episodios a falta de atención.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
    "texto": "3 minutos de hiperventilación, siempre desencadenan la crisis"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
+   "texto": "Ausencia típica: Inicio repentino de pérdida completa de la conciencia, con mirada fija, pérdida de la expresión facial e interrupción de la actividad, frecuentemente con automatismos orales o manuales y pestañeo. Retorno inmediato a la actividad, duración 3-20 segundos."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
+   "texto": "Remite en el 60 % a los 2 años del inicio de las crisis o al inicio de la adolescencia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 27",
+   "texto": "prueba de hiperventilación en epilepsia de ausencias infantiles o la fotoestimulación en epilepsias fotosensibles"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
+   "texto": "Exacerbadas por privación de sueño"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia con puntas centrotemporales, p. 23",
+   "texto": "70 % ocurren durante el sueño, son prolongadas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es más útil en epilepsias fotosensibles.",
+  "No: es útil en las epilepsias fotosensibles.",
+  "Correcta: desencadena la ausencia típica.",
   "No: exacerba la epilepsia mioclónica juvenil.",
-  "No: se relaciona con el síncope.",
-  "Correcta: reproduce la ausencia típica."
+  "No: el predominio durante el sueño es de la epilepsia centrotemporal."
  ]
 },
 {
@@ -6840,24 +6960,44 @@ MP_CONTENIDO.agregar({
   "Ácido valproico",
   "Levetiracetam",
   "Carbamazepina",
-  "Clobazam"
+  "Fenobarbital"
  ],
  "correct": 2,
  "whyCorrect": "Es una epilepsia mioclónica juvenil. Los bloqueadores de canales de sodio, como la carbamazepina, pueden empeorar las mioclonías y las ausencias.",
- "pearl": "Las opciones son ácido valproico, levetiracetam o lamotrigina, según el sexo, la edad y las comorbilidades.",
+ "pearl": "Esta epilepsia requiere tratamiento permanente y se exacerba con la privación de sueño o el alcohol.",
  "trap": "Usar carbamazepina en cualquier crisis tónico-clónica sin buscar mioclonías.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Los bloqueadores de canales de sodio pueden empeorar las mioclonías y las ausencias"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
+   "texto": "Ácido valproico, levetiracetam o lamotrigina"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
+   "texto": "Carbamazepina Bloqueador de canales de sodio"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
+   "texto": "Exacerbadas por privación de sueño o ingesta de alcohol Requieren tratamiento permanente"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: fenobarbital, p. 30",
+   "texto": "Agonista gabaérgico, prolonga la apertura de canales de cloro"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: ácido valproico, p. 28",
+   "texto": "Temblor fino en manos. Trombocitopenia e inhibición de la agregación plaquetaria. Teratogénesis."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es una de las opciones eficaces.",
-  "No: es una de las opciones eficaces.",
+  "No: es una opción para este síndrome, aunque es teratógeno.",
+  "No: es una de las opciones para este síndrome.",
   "Correcta: bloquea los canales de sodio.",
-  "No: no pertenece a ese grupo."
+  "No: actúa sobre el sistema GABA."
  ]
 },
 {
@@ -6866,12 +7006,12 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Epilepsia: elección con depresión asociada",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Adolescente con epilepsia focal, <span class='hy'>depresión e ideación suicida reciente</span>. Debes iniciar un medicamento anticrisis. ¿Cuál evitas por su efecto en la conducta?",
+ "vignette": "Adolescente con epilepsia focal, <span class='hy'>depresión e ideación suicida reciente</span>. Debes iniciar un medicamento anticrisis. ¿Cuál de estos evitas por ese antecedente?",
  "options": [
   "Levetiracetam",
-  "Lamotrigina",
+  "Carbamazepina",
   "Lacosamida",
-  "Oxcarbazepina"
+  "Ácido valproico"
  ],
  "correct": 0,
  "whyCorrect": "El levetiracetam puede empeorar los trastornos de conducta e incluso aumentar el riesgo suicida en pacientes con ansiedad, depresión o TDAH.",
@@ -6881,28 +7021,44 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
    "texto": "el uso del levetiracetam podría empeorar el trastorno del comportamiento e incluso aumentar el riesgo suicida"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: levetiracetam, p. 29",
+   "texto": "Eventos adversos psiquiátricos: se reportan en las primeras 4 semanas."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: carbamazepina, p. 28",
+   "texto": "Somnolencia, fatiga, mareos, visión borrosa, erupción cutánea. Diplopia, ataxia, leucopenia, hipertransaminasemia, hiponatremia. Reacciones cutáneas graves. DRESS. StevenJohnson"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: lacosamida, p. 29",
+   "texto": "Mareo, cefalea, náuseas, diplopía, inestabilidad en la marcha, vómito. Arritmias y bloqueo AV muy raro."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: ácido valproico, p. 28",
+   "texto": "Elevación de enzimas hepáticas. <2 años mayor riesgo de disfunción hepática fatal principalmente en politerapia. Pancreatitis. Aumento de peso por aumento de la ingesta. Caída del pelo mejora con la administración de biotina. Temblor fino en manos. Trombocitopenia e inhibición de la agregación plaquetaria. Teratogénesis."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "Correcta: puede agravar la conducta y el ánimo.",
-  "No: no es el fármaco señalado por ese efecto.",
-  "No: no es el fármaco señalado por ese efecto.",
-  "No: no es el fármaco señalado por ese efecto."
+  "Correcta: puede agravar el ánimo y aumentar el riesgo suicida.",
+  "No: se destacan hiponatremia y reacciones cutáneas graves.",
+  "No: se destacan mareo y, muy raro, bloqueo AV.",
+  "No: se destacan toxicidad hepática, trombocitopenia y teratogenicidad."
  ]
 },
 {
  "id": "ped-c203",
- "tipo": "datos",
+ "tipo": "conducta",
  "topic": "Neurología · Epilepsia: farmacorresistencia",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niña de 7 años con crisis semanales a pesar de <span class='hy'>dos medicamentos anticrisis bien indicados y en dosis adecuadas</span>, que toleró bien. ¿Qué debes hacer?",
+ "vignette": "Niña de 7 años con crisis semanales a pesar de <span class='hy'>dos medicamentos anticrisis bien indicados y en dosis adecuadas</span>, que toleró bien. ¿Qué es lo prioritario?",
  "options": [
-  "Probar un cuarto y un quinto fármaco",
-  "Declararla refractaria tras 5 años",
-  "Suspender ambos y vigilar",
-  "Remitirla como farmacorresistente"
+  "Cambiar a un tercer fármaco",
+  "Añadir un tercer fármaco",
+  "Iniciar dieta cetogénica",
+  "Remitirla a neurología pediátrica"
  ],
  "correct": 3,
  "whyCorrect": "La farmacorresistencia se define por la falta de control con dos medicamentos bien indicados y en dosis apropiadas. Neurología pediátrica revisa la causa y evalúa dieta cetogénica, cannabidiol o cirugía.",
@@ -6910,16 +7066,20 @@ MP_CONTENIDO.agregar({
  "trap": "Seguir cambiando medicamentos sin remitir.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
-   "texto": "Se considera epilepsia farmacorresistente, si no se logra control de crisis con dos medicamentos bien indicados"
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 31",
+   "texto": "Se considera epilepsia farmacorresistente, si no se logra control de crisis con dos medicamentos bien indicados, a dosis apropiadas y que no hayan requerido suspenderse por efectos adversos."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 31",
+   "texto": "Estos casos siempre deben ser evaluados por neurología pediátrica, para hacer una evaluación profunda de la causa de la pobre respuesta al tratamiento y a su vez evaluar la necesidad de fármacos como el cannabidiol, la terapia cetogénica y cirugía de epilepsia, en pacientes que sean candidatos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: retrasa opciones más eficaces.",
-  "No: no se exige ese tiempo.",
-  "No: puede causar un estado epiléptico.",
-  "Correcta: cumple la definición."
+  "No: con dos fármacos sin control, lo que sigue es que la evalúe neurología pediátrica.",
+  "No: antes de sumar otro, neurología pediátrica debe revisar la causa.",
+  "No: esa terapia la valora neurología pediátrica tras estudiar la causa.",
+  "Correcta: cumple la definición de farmacorresistencia."
  ]
 },
 {
@@ -6930,10 +7090,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "¿En cuál de estos niños con epilepsia está más indicada la <span class='hy'>resonancia cerebral</span>?",
  "options": [
-  "Ausencias típicas y examen normal",
+  "Ausencias típicas de pocos segundos",
   "Crisis focales y retraso del desarrollo",
-  "Epilepsia mioclónica juvenil típica",
-  "Epilepsia autolimitada centrotemporal"
+  "Mioclonías al despertar y tras trasnochar",
+  "Puntas centrotemporales y crisis al dormir"
  ],
  "correct": 1,
  "whyCorrect": "La neuroimagen se pide en crisis focales, retraso del neurodesarrollo, examen neurológico anormal o sospecha estructural o metabólica. No es de rutina en las epilepsias generalizadas idiopáticas ni en las autolimitadas.",
@@ -6943,14 +7103,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
    "texto": "especialmente cuando cursan con crisis focales, retraso en el neurodesarrollo, alteraciones significativas al examen neurológico"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 27",
+   "texto": "Sin embargo, no debe solicitarse de rutina y no hace parte de los estudios diagnósticos de primera línea en una gran variedad de síndromes epilépticos, como, por ejemplo: epilepsias generalizadas idiopáticas, epilepsias focales autolimitadas de la infancia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 27",
+   "texto": "En caso de solicitarla, la imagen de elección es la resonancia magnética cerebral, otras imágenes como la tomografía de cráneo generalmente no tiene un papel dentro de la aproximación diagnóstica de la epilepsia, sin embargo, puede ser útil en el contexto agudo, dentro del diagnóstico diferencial de crisis provocadas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es una epilepsia generalizada idiopática.",
+  "No: en las epilepsias generalizadas idiopáticas no es de rutina.",
   "Correcta: sugiere una causa estructural.",
-  "No: es una epilepsia generalizada idiopática.",
-  "No: es una epilepsia focal autolimitada."
+  "No: en las epilepsias generalizadas idiopáticas no es de rutina.",
+  "No: en las epilepsias focales autolimitadas no es de rutina."
  ]
 },
 {
@@ -6972,15 +7140,39 @@ MP_CONTENIDO.agregar({
  "trap": "Confundir las ausencias atípicas con la epilepsia de ausencias.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
    "texto": "Crisis tónicas son obligatorias. Crisis atónicas, ataques de caída"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
+   "texto": "Epilepsia refractaria, con compromiso cognitivo y comportamental grave."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
+   "texto": "Edad de inicio usual: < 8 años."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
+   "texto": "Callosotomía puede ser útil en pacientes con muchas crisis de caída."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
+   "texto": "Ausencia típica: Inicio repentino de pérdida completa de la conciencia, con mirada fija, pérdida de la expresión facial e interrupción de la actividad, frecuentemente con automatismos orales o manuales y pestañeo. Retorno inmediato a la actividad, duración 3-20 segundos."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
+   "texto": "Edad de inicio usual: 10-24 años. Semiología crisis: Crisis mioclónicas, usualmente en la primera hora posterior al despertar."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de West, p. 25",
+   "texto": "Edad de inicio usual: 3-12 meses. Semiología crisis: Espasmos epilépticos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: no causa crisis tónicas ni deterioro grave.",
-  "No: inicia en la adolescencia, con mioclonías al despertar.",
-  "No: da espasmos en el lactante.",
+  "No: cursa con ausencias típicas y retorno inmediato a la actividad.",
+  "No: inicia desde los 10 años, con mioclonías al despertar.",
+  "No: inicia en el lactante, con espasmos.",
   "Correcta: combina varios tipos de crisis y deterioro."
  ]
 },
@@ -6990,29 +7182,33 @@ MP_CONTENIDO.agregar({
  "topic": "Genética · Síndrome de Down: hemograma neonatal",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Recién nacido con síndrome de Down, sin signos de infección. Pides un <span class='hy'>hemograma al tercer día de vida</span>. ¿Qué alteración propia de esta condición buscas?",
+ "vignette": "Recién nacido con <span class='hy'>síndrome de Down</span>, sano a la exploración. Quieres descartar un trastorno mieloproliferativo transitorio. ¿Cuándo pides el hemograma?",
  "options": [
-  "Trastorno mieloproliferativo transitorio",
-  "Anemia de Fanconi",
-  "Esferocitosis hereditaria",
-  "Trombocitopenia aloinmune neonatal"
+  "Al tercer día de vida",
+  "A los 15 días de vida",
+  "Al mes de vida",
+  "A los 2 meses de vida"
  ],
  "correct": 0,
- "whyCorrect": "El trastorno mieloproliferativo transitorio se presenta hasta en 9 % de los recién nacidos con síndrome de Down. Suele resolverse solo, pero aumenta el riesgo de leucemia y exige vigilancia.",
- "pearl": "En el frotis aparecen blastos circulantes, con trombocitopenia.",
+ "whyCorrect": "Se recomienda un hemograma al tercer día de vida para descartar el trastorno mieloproliferativo transitorio neonatal, presente hasta en el 9 %.",
+ "pearl": "En el recién nacido también se verifica la TSH neonatal como tamizaje de hipotiroidismo congénito.",
  "trap": "Omitir el hemograma porque el recién nacido se ve sano.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
-   "texto": "se recomienda un hemograma al tercer día de vida para descartar trastorno mieloproliferativo transitorio neonatal"
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 59",
+   "texto": "Asimismo, se verifica la TSH neonatal como tamizaje de hipotiroidismo congénito (2 - 7 %)."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 59",
+   "texto": "se recomienda un hemograma al tercer día de vida para descartar trastorno mieloproliferativo transitorio neonatal (presente hasta en el 9 %)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "Correcta: es característico de la trisomía 21.",
-  "No: no se asocia de forma típica.",
-  "No: es una enfermedad hereditaria distinta.",
-  "No: depende de anticuerpos maternos."
+  "Correcta: es el momento recomendado.",
+  "No: se recomienda al tercer día de vida.",
+  "No: se recomienda al tercer día de vida.",
+  "No: se recomienda al tercer día de vida."
  ]
 },
 {
@@ -7021,29 +7217,33 @@ MP_CONTENIDO.agregar({
  "topic": "Genética · Síndrome de Down: tamizaje tiroideo",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Niña de 4 años con síndrome de Down, asintomática. La TSH del año pasado fue normal. ¿Con qué <span class='hy'>frecuencia repites la prueba tiroidea</span>?",
+ "vignette": "Niña de 4 años con síndrome de Down, asintomática. La última TSH fue normal. ¿Con qué <span class='hy'>frecuencia repites la prueba tiroidea</span>?",
  "options": [
-  "Solo si tiene síntomas",
+  "Cada 6 meses",
   "Cada año",
-  "Cada 3 años",
-  "Al llegar a la pubertad"
+  "Cada 2 años",
+  "Cada 3 años"
  ],
  "correct": 1,
- "whyCorrect": "En la primera infancia la TSH se mide cada año. El riesgo de hipotiroidismo es mayor y sus síntomas se confunden con rasgos propios del síndrome.",
- "pearl": "A los 2 a 3 años también se hace tamizaje de enfermedad celíaca.",
- "trap": "Atribuir la somnolencia o el estreñimiento al síndrome.",
+ "whyCorrect": "En la primera infancia, de 1 a 5 años, la TSH se mide cada año.",
+ "pearl": "Al pasar de lactante a preescolar, el control pasa de semestral a anual.",
+ "trap": "Aplicar a una preescolar el intervalo del lactante.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
    "texto": "Primera infancia (1 – 5 años) TSH anual"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 63",
+   "texto": "6 - 12 meses: Evaluación fonoaudiológica y perfil tiroideo (TSH y T4​libre). Cada 1 − 2 meses (0 − 6m). Semestral (6 − 12m)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: los síntomas se confunden con el síndrome.",
-  "Correcta: se vigila todos los años.",
-  "No: deja un intervalo muy largo.",
-  "No: el control inicia desde el nacimiento."
+  "No: el control semestral es del lactante.",
+  "Correcta: es la frecuencia en la primera infancia.",
+  "No: a esta edad la TSH es anual.",
+  "No: a esta edad la TSH es anual."
  ]
 },
 {
@@ -7052,29 +7252,37 @@ MP_CONTENIDO.agregar({
  "topic": "Genética · Síndrome de Down: pérdida de habilidades",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Adolescente de 15 años con síndrome de Down que en 4 meses <span class='hy'>dejó de vestirse sola, duerme mal y está apática</span>. Su familia cree que es parte del síndrome. ¿Qué haces?",
+ "vignette": "Adolescente de 15 años con síndrome de Down que en 4 meses <span class='hy'>dejó de vestirse sola, duerme mal y está apática</span>. ¿Qué haces?",
  "options": [
-  "Tranquilizar: es la evolución esperada",
-  "Iniciar un antipsicótico",
-  "Ajustar la terapia ocupacional",
-  "Buscar depresión y causas médicas"
+  "Iniciar un antidepresivo",
+  "Remitir a terapia ocupacional",
+  "Remitir a evaluación por trastorno del espectro autista",
+  "Descartar depresión y enfermedades médicas"
  ],
  "correct": 3,
- "whyCorrect": "Perder habilidades ya adquiridas no es propio del síndrome. Obliga a buscar depresión, hipotiroidismo, apnea del sueño y enfermedad celíaca.",
+ "whyCorrect": "Perder habilidades ya adquiridas obliga a descartar depresión y causas médicas como hipotiroidismo, apnea del sueño o enfermedad celíaca.",
  "pearl": "Atribuir síntomas nuevos a la discapacidad se llama ensombrecimiento diagnóstico.",
  "trap": "Aceptar los síntomas nuevos como parte de la condición de base.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down",
    "texto": "cualquier pérdida de habilidades previamente adquiridas, lo que obliga a descartar no sólo una enfermedad psiquiátrica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 61",
+   "texto": "Es fundamental evitar el ensombrecimiento diagnóstico, donde los nuevos síntomas, como apatía, ansiedad o conductas disruptivas, se atribuyen erróneamente a la discapacidad intelectual basal en lugar de ser identificados como un trastorno tratable."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 61",
+   "texto": "En la primera infancia, la principal preocupación es el trastorno del espectro autista"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: la regresión siempre se estudia.",
-  "No: falta el diagnóstico.",
-  "No: retrasa la búsqueda de la causa.",
-  "Correcta: hay causas tratables."
+  "No: primero se descartan las causas psiquiátricas y médicas.",
+  "No: la terapia no reemplaza el estudio de la causa.",
+  "No: esa preocupación es propia de la primera infancia.",
+  "Correcta: la pérdida de habilidades obliga a buscar la causa."
  ]
 },
 {
@@ -7091,21 +7299,33 @@ MP_CONTENIDO.agregar({
   "Observar y tratar si hay lesiones"
  ],
  "correct": 1,
- "whyCorrect": "El mayor riesgo es cuando la varicela materna aparece entre 5 días antes y 2 días después del parto: el bebé recibe el virus sin anticuerpos. Se da inmunoglobulina específica lo antes posible, idealmente en 96 horas.",
- "pearl": "Si aparecen lesiones, se inicia aciclovir intravenoso.",
+ "whyCorrect": "El mayor riesgo es cuando la varicela materna aparece entre 5 días antes y 2 días después del parto: el bebé se expone al virus sin anticuerpos maternos. Se da inmunoglobulina específica lo antes posible, idealmente en 96 horas.",
+ "pearl": "Si desarrolla la enfermedad, se inicia aciclovir intravenoso.",
  "trap": "Esperar lesiones: la mortalidad sin profilaxis es de 20 a 30 %.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "deben recibir inmunoglobulina específica anti-VZV (VZIG) lo antes posible (idealmente dentro de las 96 h)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 214",
+   "texto": "El mayor riesgo ocurre cuando la madre desarrolla varicela entre 5 días antes y 2 días después del parto, ya que el recién nacido se expone a alta viremia sin recibir anticuerpos protectores maternos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "La mortalidad alcanza el 20–30 % sin profilaxis."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "Si desarrollan enfermedad, se inicia aciclovir intravenoso."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es de virus vivos y no protege a tiempo.",
+  "No: en este periodo lo indicado es la inmunoglobulina.",
   "Correcta: aporta los anticuerpos que faltan.",
-  "No: el aciclovir intravenoso se usa si enferma.",
-  "No: la enfermedad puede ser grave."
+  "No: el aciclovir se usa intravenoso y si desarrolla la enfermedad.",
+  "No: sin profilaxis la mortalidad es alta."
  ]
 },
 {
@@ -7114,29 +7334,49 @@ MP_CONTENIDO.agregar({
  "topic": "Infecciones perinatales · Herpes neonatal",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Recién nacido de 9 días con fiebre, letargia y convulsiones. No tiene lesiones en la piel. El <span class='hy'>líquido cefalorraquídeo tiene pleocitosis y Gram negativo</span>. Además de los antibióticos, ¿qué agregas?",
+ "vignette": "Recién nacido de 9 días con fiebre, letargia y convulsiones. No tiene lesiones en la piel. El <span class='hy'>líquido cefalorraquídeo tiene pleocitosis y la coloración de Gram no muestra bacterias</span>. Además de los antibióticos, ¿qué agregas?",
  "options": [
   "Ganciclovir intravenoso",
   "Aciclovir intravenoso",
-  "Fluconazol intravenoso",
-  "Dexametasona"
+  "Pirimetamina y sulfadiazina",
+  "Inmunoglobulina anti-VZV"
  ],
  "correct": 1,
  "whyCorrect": "El herpes neonatal se presenta entre los 5 y 14 días, y puede no tener lesiones cutáneas. Ante sepsis o encefalitis se toma PCR y se inicia aciclovir.",
- "pearl": "Dura 14 días en la forma cutáneo-mucosa y 21 días en la diseminada o neurológica.",
+ "pearl": "La PCR en líquido cefalorraquídeo se toma antes de iniciar el aciclovir.",
  "trap": "Descartar herpes porque la piel está sana.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "La ausencia de lesiones cutáneas no descarta la infección, por lo que debe considerarse HSV en toda sepsis o encefalitis neonatal"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "En el recién nacido, la infección suele manifestarse entre los 5 y 14 días de vida con síndrome séptico sin foco, lesiones vesiculares o alteraciones neurológicas."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "La PCR es la prueba diagnóstica de elección (>95 % de sensibilidad) y debe realizarse en LCR, exudado vesicular, sangre o aspirado nasofaríngeo, antes de iniciar aciclovir."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales: citomegalovirus congénito, p. 212",
+   "texto": "El tratamiento antiviral se reserva para recién nacidos sintomáticos o con compromiso del sistema nervioso central, con valganciclovir oral o ganciclovir intravenoso durante seis meses"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales: toxoplasmosis, manejo de la gestante, p. 214",
+   "texto": "Si la PCR en líquido amniótico es positiva, se recomienda cambiar el manejo a sulfadiazina pirimetamina hasta el final del embarazo."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "Los neonatos expuestos a varicela materna en el período crítico (−5 a +2 días del parto) deben recibir inmunoglobulina específica anti-VZV (VZIG) lo antes posible"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: se usa en citomegalovirus congénito.",
+  "No: es el tratamiento del citomegalovirus congénito.",
   "Correcta: cubre el herpes simple.",
-  "No: no hay datos de infección por hongos.",
-  "No: no trata la causa probable."
+  "No: está descrito para la toxoplasmosis confirmada en la gestación.",
+  "No: se usa tras la exposición a varicela materna."
  ]
 },
 {
@@ -7154,18 +7394,22 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "La forma del sistema nervioso central y la diseminada se tratan por 21 días. La forma limitada a piel, ojos y boca se trata por 14 días.",
- "pearl": "La PCR se toma antes de iniciar el aciclovir, sin retrasarlo.",
+ "pearl": "La PCR se toma antes de iniciar el aciclovir.",
  "trap": "Usar la duración de la forma cutáneo-mucosa en la encefalitis.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "administrado por 14 días en las formas cutáneo-mucosas y por 21 días en las diseminadas o neurológicas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 215",
+   "texto": "La PCR es la prueba diagnóstica de elección (>95 % de sensibilidad) y debe realizarse en LCR, exudado vesicular, sangre o aspirado nasofaríngeo, antes de iniciar aciclovir."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: es insuficiente.",
-  "No: es insuficiente.",
+  "No: es menor que la duración recomendada.",
+  "No: es menor que la duración recomendada.",
   "No: corresponde a la forma cutáneo-mucosa.",
   "Correcta: es la duración de la forma neurológica."
  ]

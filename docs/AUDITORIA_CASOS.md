@@ -22,6 +22,7 @@ bloque anota aquí con cuántos llegó:
 |---|---|---|
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
 | 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
+| 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -58,6 +59,9 @@ Antes de pasar al revisor se repasan dos cosas que más fallaron en el bloque 2:
 - **Cada perla tiene su propia cita**, y cada cita nombra de qué habla (enfermedad, fármaco o población), no solo la frase suelta.
 - **Un libro o memoria de curso no basta si la guía vigente dice otra cosa:** en lo que cambia la conducta se contrasta
   con la guía, y si se contradicen se pregunta otra cosa.
+- **Contraste con la norma y las guías, por tema, antes de reescribir:** primero la norma colombiana vigente (en
+  materno perinatal, la Resolución 3280 de 2018, que está en el Drive del autor) y luego la guía internacional
+  actual, abriendo el documento y no un fragmento del buscador. Lo que no se pueda abrir se declara sin contrastar.
 
 Antes de aceptar una cita nueva se lee de dónde sale (encabezado, fila de la tabla o recomendación): una frase
 que coincide en palabras puede hablar de otra población, fármaco o situación. Cada frase nueva de la explicación,
@@ -124,3 +128,20 @@ pegada; resaltado que señalaba la respuesta; barras invertidas dentro de las ci
 fuente apoyaba; cita de una recomendación sobre otra situación (trombofilia antes de anticonceptivos respaldada
 con una de tromboprofilaxis); opciones con la justificación pegada («…, porque…») que pasaron dos rondas del
 revisor y solo salieron con una búsqueda automática: ahora hay prueba.
+Fallos ya vistos (bloque 3): oponer a la clave una opción que también es correcta, solo que va después («primero separar
+las tomas» frente a «subir la dosis»); afirmar que un fármaco no tiene un efecto porque no sale en una tabla; citar una
+fila de una tabla de dos columnas que mezcla las dos; una cita de tabla que no nombra de qué fila es; el rótulo «tabla»
+arrastrado a una cita de otra página; una pregunta que ya descarta opciones («¿qué evita un tratamiento innecesario?»);
+un valor «incorrecto» que una guía vigente acepta (45° en la episiotomía).
+En la pasada de pistas del mismo bloque: la clave es la única que nombra el dato resaltado; el enunciado anuncia la
+respuesta («el quirófano está listo», «tiene quien la acompañe», «cree que ya está protegida»); tres opciones del mismo
+tipo y una distinta (tres aplazan, tres intervienen); y dos libros que piden cifras distintas (3 h y 4 h de separación
+de la levotiroxina): la clave debe cumplir ambos. Al reescribir opciones, correr `npm test`: dos casos pueden quedar
+tan parecidos que la prueba de repetidos falla.
+Al reescribir por pistas se crean otras: una cifra del enunciado que solo repite la clave («disponibles en 7 horas» y
+«reparar a las 7 horas»). Cada caso reescrito vuelve al revisor.
+Tercer fallo del bloque 3: el contraste con guías y norma se hizo al final y obligó a cambiar 22 casos que ya estaban
+aprobados. Se vio: un umbral de fase activa distinto en el libro (6 cm) y en la Resolución 3280 (más de 6 cm); píldoras
+de emergencia hasta 72 h en el libro y hasta 120 h en la norma; y plazos que las guías no comparten (meses de hierro,
+cuándo repetir el espermograma, horas de expulsivo). Arreglo: preguntar la conducta sin la cifra discutida, o poner el
+dato del enunciado donde todas coinciden, y recortar de la cita la parte que la guía ya no sostiene.

@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": "ort-c01",
@@ -4100,17 +4100,17 @@ MP_CONTENIDO.agregar({
  "topic": "Columna · Lumbalgia aguda: fármacos",
  "difficulty": "dificil",
  "src": "afp_lbp25",
- "vignette": "Adulto con <span class='hy'>lumbalgia aguda inespecífica</span>, sin señales de alarma. ¿Cuál esquema es el más adecuado?",
+ "vignette": "Adulto con <span class='hy'>lumbalgia aguda inespecífica</span>, sin irradiación ni señales de alarma. ¿Cuál es el manejo inicial más adecuado?",
  "options": [
-  "Acetaminofén en horario y reposo relativo",
-  "Reposo en cama y relajante con una benzodiazepina",
-  "Mantenerse activo, calor local y un AINE",
-  "Pregabalina nocturna y control en un mes"
+  "Acetaminofén en horario y calor local",
+  "Reposo en cama y relajante muscular",
+  "Actividad habitual y un AINE",
+  "Corticoide oral en ciclo corto"
  ],
  "correct": 2,
- "whyCorrect": "La primera línea es mantener la actividad, calor y otras medidas no farmacológicas; los AINE son una opción. No se recomiendan de rutina benzodiazepinas, gabapentinoides, opioides ni acetaminofén.",
- "pearl": "Lumbalgia aguda: moverse, calor, AINE.",
- "trap": "Formular acetaminofén de rutina.",
+ "whyCorrect": "Se recomienda continuar la actividad habitual y evitar el reposo en cama; los AINE son una opción farmacológica de primera línea. No se recomiendan de rutina benzodiazepinas, gabapentinoides, opioides ni acetaminofén.",
+ "pearl": "El calor local varias veces al día también ayuda al dolor y a la movilidad.",
+ "trap": "Formular acetaminofén por costumbre.",
  "cita": [
   {
    "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), tratamiento",
@@ -4119,14 +4119,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), tratamiento",
    "texto": "Drugs that should not routinely be used include benzodiazepines, gabapentin, pregabalin, opioids, and acetaminophen"
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Continuing usual activity and avoidance of bed rest are recommended for patients."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Heat therapy for 20 minutes several times daily is also beneficial, improving pain, range of motion, and disability in several small studies."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Nonsteroidal anti-inflammatory drugs provide low to moderate pain reduction and functional improvement and are a firstline pharmacotherapy option across multiple guidelines."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Acetaminophen is no more effective than placebo"
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Short-interval systemic corticosteroids improve function and slightly improve pain in patients with acute radicular low back pain;​however, they do not improve nonradicular acute low back pain, are not recommended by guidelines, and should be used with caution."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Nonbenzodiazepine muscle relaxants (eg, cyclobenzaprine, tizanidine [Zanaflex], methocarbamol) are supported by moderate-certainty evidence for small pain and functional improvements but with increased risk of adverse effects;​these drugs similarly are not recommended by guidelines."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-28",
  "porOpcion": [
-  "No: el acetaminofén no se usa de rutina.",
-  "No: ni reposo en cama ni benzodiazepinas.",
-  "Correcta: sigue la primera línea.",
-  "No: el gabapentinoide no está indicado."
+  "No: el acetaminofén no es más eficaz que el placebo.",
+  "No: se recomienda evitar el reposo en cama.",
+  "Correcta: corresponde a la primera línea.",
+  "No: no mejora el dolor lumbar sin irradiación."
  ]
 },
 {
@@ -4135,29 +4159,41 @@ MP_CONTENIDO.agregar({
  "topic": "Columna · Lumbalgia aguda: cuándo estudiar",
  "difficulty": "residencia",
  "src": "afp_lbp25",
- "vignette": "Paciente con lumbalgia inespecífica que sigue con dolor <span class='hy'>9 semanas después</span> pese a un manejo adecuado, sin déficit. ¿Qué procede?",
+ "vignette": "Adulto con lumbalgia inespecífica que sigue con dolor <span class='hy'>9 semanas después</span> pese a un manejo adecuado, sin irradiación ni déficit. ¿Qué corresponde plantear a partir de ahora?",
  "options": [
-  "Repetir el mismo manejo sin estudios",
-  "Iniciar un opioide de acción prolongada diaria",
-  "Indicar reposo laboral de tres meses",
-  "Pedir imágenes y laboratorios para buscar causa"
+  "Aplazar todo estudio hasta las 12 semanas",
+  "Considerar imágenes y laboratorios",
+  "Cambiar el AINE por un opioide",
+  "Añadir un corticoide sistémico en ciclo corto"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "El dolor que persiste más de 8 semanas pese a tratamiento apropiado amerita considerar imágenes y laboratorios para identificar causas específicas.",
- "pearl": "Más de 8 semanas: estudiar.",
- "trap": "Esperar indefinidamente o escalar a opioides.",
+ "pearl": "La lumbalgia se considera crónica cuando dura más de 12 semanas.",
+ "trap": "Esperar a que se vuelva crónica para estudiarla.",
  "cita": [
   {
    "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), seguimiento",
    "texto": "Patients with pain persisting beyond 8 weeks despite appropriate therapy should be considered for imaging and laboratory evaluation"
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Acute low back pain is defined as pain lasting up to 4 weeks, subacute low back pain as lasting 4 to 12 weeks, and chronic low back pain as lasting more than 12 weeks."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Opioids do not significantly reduce acute low back pain except in acute traumatic injuries;​they are not recommended in situations other than those."
+  },
+  {
+   "donde": "Revisión de lumbalgia aguda (Am Fam Physician 2025), texto completo",
+   "texto": "Short-interval systemic corticosteroids improve function and slightly improve pain in patients with acute radicular low back pain;​however, they do not improve nonradicular acute low back pain, are not recommended by guidelines, and should be used with caution."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: ya se superó el plazo de espera.",
-  "No: no es la respuesta a la persistencia.",
-  "No: la inactividad empeora el pronóstico.",
-  "Correcta: corresponde al umbral de estudio."
+  "No: desde las 8 semanas ya debe considerarse el estudio.",
+  "Correcta: corresponde a ese umbral.",
+  "No: los opioides no se recomiendan fuera del trauma agudo.",
+  "No: en dolor agudo sin irradiación no mejora y no se recomienda."
  ]
 },
 {

@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": 1,
@@ -1235,45 +1235,45 @@ MP_CONTENIDO.agregar({
     },
     {
       "id": "mi-c22",
-      "tipo": "diagnostico",
+      "tipo": "conducta",
       "topic": "Neurología · Demencia atípica",
       "difficulty": "dificil",
-      "src": "jama_dem",
-      "vignette": "Hombre de <span class='hy'>58 años</span> con deterioro cognitivo de <span class='hy'>inicio rápido</span> en pocos meses, que ya le impide trabajar. Su esposa lo confirma. La RM no muestra infartos ni tumor. ¿Qué evaluación diagnóstica adicional debe considerarse?",
+      "src": "detecd25",
+      "vignette": "Hombre de 58 años con <span class='hy'>deterioro cognitivo que avanzó en pocos meses</span> y que ya le impide trabajar; su esposa lo confirma. Los laboratorios iniciales son normales y la resonancia no muestra infartos ni tumor. ¿Cuál es el paso siguiente?",
       "options": [
-        "Estudios de LCR o pruebas genéticas, por ser una demencia atípica",
-        "Enfermedad de Alzheimer típica: iniciar donepezilo y reevaluar en 6 meses",
-        "Repetir el MoCA en 3 meses y observar la evolución",
-        "Pruebas de tiroides, B12 y VDRL; si son normales, diagnosticar Alzheimer"
+        "Remitirlo pronto al especialista",
+        "Iniciar donepezilo y reevaluar la respuesta en seis meses",
+        "Pedir de entrada una PET con amiloide desde la consulta",
+        "Repetir en un mes el panel de laboratorio inicial"
       ],
       "correct": 0,
-      "whyCorrect": "Inicio antes de los 65 años, comienzo rápido o compromiso de varios dominios sin afectar la memoria episódica son rasgos de demencia atípica. En esos casos puede considerarse evaluar con biomarcadores en LCR o pruebas genéticas, además de la historia corroborada por un familiar y el examen mental.",
-      "pearl": "El diagnóstico de demencia exige pérdida en varios dominios que afecte la vida diaria, corroborada por alguien cercano.",
-      "trap": "Etiquetar como Alzheimer típico a un paciente joven con curso rápido.",
+      "whyCorrect": "Se pide evaluar sin demora, por lo general con remisión a especialista, a quien tiene hallazgos atípicos, dudas en la interpretación o sospecha de un cuadro de inicio temprano o de progresión rápida. La demencia rápidamente progresiva, que suele desarrollarse en semanas o meses, se considera urgente.",
+      "pearl": "Inicio temprano: antes de los 65 años. Progresión rápida: desarrollo subagudo en semanas o meses.",
+      "trap": "Manejar como un Alzheimer habitual un cuadro de progresión rápida antes de los 65 años.",
       "cita": [
         {
-          "donde": "Resumen, observaciones",
-          "texto": "Dementia is an acquired loss of cognition in multiple cognitive domains sufficiently severe to affect social or occupational function."
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, recomendación 12",
+          "texto": "A patient with atypical findings or in whom there is uncertainty about how to interpret the evaluation, or that is suspected of having an early‐onset or rapidly progressive cognitive–behavioral condition, should be further evaluated expeditiously, usually including referral to a specialist (Strength of Recommendation A)."
         },
         {
-          "donde": "Resumen, observaciones",
-          "texto": "Diagnosing dementia requires a history evaluating for cognitive decline and impairment in daily activities, with corroboration from a close friend or family member, in addition to a thorough mental status examination by a clinician"
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 12",
+          "texto": "Delirium and rapidly progressive dementia (usually defined as developing subacutely within weeks or months) are considered to be urgent medical problems requiring rapid, and in some cases inpatient, evaluation and management."
         },
         {
-          "donde": "Resumen, observaciones",
-          "texto": "Additional evaluation with cerebrospinal fluid assays or genetic testing may be considered in atypical dementia cases, such as age of onset younger than 65 years, rapid symptom onset, and/or impairment in multiple cognitive domains but not episodic memory."
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 12",
+          "texto": "Atypical, rapidly progressive or early‐onset (young age of onset, age < 65 years) dementias pose unique diagnostic and care challenges"
         },
         {
-          "donde": "Resumen, observaciones",
-          "texto": "Brain neuroimaging may demonstrate structural changes including, but not limited to, focal atrophy, infarcts, and tumor, that may not be identified on physical examination."
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, recomendación 18",
+          "texto": "If diagnostic uncertainty still exists after obtaining structural imaging with or without FDG PET and/or CSF Aβ42 and tau/p‐tau, the dementia specialist can obtain an amyloid PET scan according to the appropriate use criteria to evaluate for cerebral amyloid pathology (Strength of Recommendation B)."
         }
       ],
-      "verificado": "2026-11-15",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "Correcta: inicio antes de los 65 años y curso rápido: considerar LCR o pruebas genéticas.",
-        "No: un deterioro de inicio rápido en meses no es el curso del Alzheimer típico y obliga a buscar otras causas.",
-        "No: esperar retrasa el estudio de una demencia rápidamente progresiva, que requiere evaluación adicional ya.",
-        "No: descartar causas reversibles es necesario, pero un curso rápido exige además estudios de LCR o genéticos."
+        "Correcta: inicio antes de los 65 años y curso de meses piden evaluación pronta, por lo general con especialista.",
+        "No: un curso de meses antes de los 65 años obliga a ampliar el estudio antes de asumir un Alzheimer habitual.",
+        "No: la PET con amiloide queda para el especialista si persiste la duda tras la imagen estructural y otros estudios.",
+        "No: la demencia de progresión rápida es un problema médico urgente y repetir el panel aplaza la evaluación."
       ]
     },
     {
@@ -1321,34 +1321,46 @@ MP_CONTENIDO.agregar({
       "tipo": "diagnostico",
       "topic": "Neurología · Demencia: evaluación inicial de causas reversibles",
       "difficulty": "residencia",
-      "src": "jama_dem",
-      "vignette": "Mujer de 74 años con deterioro cognitivo lentamente progresivo de varios meses, confirmado por su hija, que afecta sus actividades diarias. El examen neurológico es normal, sin signos focales. Dentro de la evaluación de laboratorio inicial, ¿qué dos pruebas se recomiendan específicamente para buscar causas reversibles del deterioro cognitivo?",
+      "src": "detecd25",
+      "vignette": "Mujer de 74 años con deterioro cognitivo lentamente progresivo, confirmado por su hija, que ya afecta sus actividades diarias. El examen neurológico no muestra signos focales. Siguiendo la guía de la Alzheimer's Association, además de la imagen cerebral, ¿qué <span class='hy'>laboratorio de rutina</span> corresponde pedir?",
       "options": [
-        "Función tiroidea y nivel de vitamina B12",
-        "Genotipo de APOE y biomarcadores de amiloide en LCR",
-        "PET con amiloide y PET con tau",
-        "Pruebas genéticas para mutaciones de presenilina"
+        "Hemograma, química completa, TSH, B12, homocisteína, PCR y VSG",
+        "TSH y vitamina B12, y ampliar si alguna resulta alterada",
+        "Hemograma y glucemia, con TSH y B12 solo si hay síntomas",
+        "Biomarcadores de amiloide y tau en líquido cefalorraquídeo"
       ],
       "correct": 0,
-      "whyCorrect": "Dentro de la evaluación inicial de la demencia, se recomienda la medición de la función tiroidea y el nivel de vitamina B12 como pruebas de laboratorio para identificar causas reversibles del deterioro cognitivo; las pruebas genéticas y los biomarcadores avanzados se reservan para presentaciones atípicas o cuando la certeza diagnóstica es baja.",
-      "pearl": "Evaluación inicial de la demencia: historia con corroboración de un familiar, examen mental, y en laboratorio, función tiroidea y B12.",
-      "trap": "Solicitar biomarcadores avanzados (LCR, PET, genética) como primer paso en una presentación típica, sin antes descartar causas reversibles con pruebas básicas.",
+      "whyCorrect": "La guía, de enfoque estadounidense, reconoce que las recomendaciones no coinciden en qué pruebas pedir. Escalona los laboratorios según el riesgo y fija un primer nivel para todos: hemograma con diferencial, perfil metabólico completo (función renal y hepática, electrolitos, glucosa, calcio, magnesio y fósforo), TSH, vitamina B12, homocisteína, proteína C reactiva y velocidad de sedimentación.",
+      "pearl": "El laboratorio de primer nivel se acompaña de una imagen estructural del cerebro.",
+      "trap": "Limitar el laboratorio inicial a la TSH y la vitamina B12.",
       "cita": [
         {
-          "donde": "Evaluación diagnóstica, pruebas de laboratorio",
-          "texto": "Laboratory testing • Thyroid function and vitamin B12 level • Other tests as indicated, such as for metabolic, infectious, autoimmune, and other etiologies"
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, recomendación 8",
+          "texto": "Clinicians should obtain routine Tier 1 laboratory studies in all patients"
         },
         {
-          "donde": "Evaluación diagnóstica",
-          "texto": "medical workup, such as for cardiac, metabolic, and other etiologies, may be considered to evaluate for reversible causes of cognitive impairment such as psychiatric disorders (depression) and thyroid dysfunction"
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, lista de primer nivel",
+          "texto": "complete blood count (CBC) with differential; complete metabolic (e.g., Chem‐20) panel with renal and hepatic panels, electrolytes, glucose, calcium, magnesium, and phosphate; thyroid‐stimulating hormone (TSH); vitamin B12 level; homocysteine level; C‐reactive protein (CRP), and erythrocyte sedimentation rate (ESR)."
+        },
+        {
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 8",
+          "texto": "A routine laboratory panel as first‐line diagnostic testing (in conjunction with structural neuroimaging, see Recommendation 9)"
+        },
+        {
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 8",
+          "texto": "Routine first‐line laboratory testing in patients suspected of having AD/ADRD is nearly universally recommended by specialty society practice parameters, and non‐US health authority guidelines, but lack consistency regarding which tests should be included"
+        },
+        {
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, métodos",
+          "texto": "The workgroup adopted a multidisciplinary and US health‐care–centric perspective"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "Correcta: función tiroidea y vitamina B12 son las pruebas de laboratorio de la evaluación inicial para causas reversibles.",
-        "No: el genotipo de APOE y los biomarcadores de amiloide en LCR no son parte de la evaluación inicial de rutina.",
-        "No: la PET con amiloide o con tau se reserva para presentaciones atípicas, no para la evaluación inicial.",
-        "No: las pruebas genéticas se reservan para sospecha de demencia de inicio joven o antecedente familiar, no para la evaluación inicial de rutina."
+        "Correcta: es el panel de primer nivel que se pide en todos los pacientes.",
+        "No: TSH y B12 hacen parte del primer nivel, pero este incluye además hemograma, química completa y reactantes.",
+        "No: la TSH y la vitamina B12 se piden en todos, no según los síntomas.",
+        "No: esos biomarcadores no figuran en el panel de primer nivel que se pide en todos."
       ]
     },
     {
@@ -1356,34 +1368,38 @@ MP_CONTENIDO.agregar({
       "tipo": "diagnostico",
       "topic": "Neurología · Demencia: neuroimagen estructural en la evaluación inicial",
       "difficulty": "residencia",
-      "src": "aan_dem01",
-      "vignette": "Hombre de 70 años con deterioro cognitivo progresivo de varios meses, confirmado por su esposa. El examen neurológico no muestra signos focales. Según la guía de la Academia Americana de Neurología para el diagnóstico de la demencia, ¿cuál estudio de imagen corresponde en la evaluación inicial de rutina?",
+      "src": "detecd25",
+      "vignette": "Hombre de 70 años con deterioro cognitivo progresivo de dos años de evolución, confirmado por su esposa, sin signos focales. ¿Cuál es la <span class='hy'>imagen de elección</span> en la evaluación inicial?",
       "options": [
-        "Tomografía por emisión de positrones (PET), por su mayor sensibilidad",
-        "SPECT, dado que tiene mejor rendimiento que los criterios clínicos",
-        "Tomografía computarizada sin contraste o resonancia magnética",
-        "Ningún estudio de imagen, salvo que aparezcan signos neurológicos focales"
+        "Tomografía por emisión de positrones con amiloide",
+        "Tomografía computarizada simple de cráneo",
+        "Resonancia magnética cerebral",
+        "Ninguna, mientras no aparezcan signos focales"
       ],
       "correct": 2,
-      "whyCorrect": "La neuroimagen estructural, con tomografía computarizada sin contraste o con resonancia magnética, es apropiada en la evaluación inicial de rutina de todo paciente con demencia, y no se limita a quienes presentan signos neurológicos focales. El PET y el SPECT no se recomiendan para uso de rutina en la evaluación diagnóstica de la demencia.",
-      "pearl": "TC sin contraste o RM: parte de la evaluación inicial de rutina de la demencia, no solo ante signos focales.",
-      "trap": "Reservar la neuroimagen solo para pacientes con signos neurológicos focales, en vez de incluirla en la evaluación inicial de rutina de toda demencia.",
+      "whyCorrect": "Al estudiar un síndrome cognitivo o conductual se pide una imagen estructural del cerebro para ayudar a establecer la causa. Se hace resonancia; la tomografía se pide si la resonancia no está disponible o está contraindicada.",
+      "pearl": "Una imagen sin cambios no descarta una enfermedad de Alzheimer u otra demencia de base.",
+      "trap": "Reservar la neuroimagen para cuando aparecen signos focales.",
       "cita": [
         {
-          "donde": "Practice recommendations",
-          "texto": "Structural neuroimaging with either a noncontrast CT or MR scan in the routine initial evaluation of patients with dementia is appropriate (Guideline)."
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, recomendación 9",
+          "texto": "In a patient being evaluated for a cognitive–behavioral syndrome, the clinician should obtain structural brain imaging to aid in establishing the cause(s). If magnetic resonance imaging (MRI) is not available or is contraindicated, computed tomography (CT) should be obtained (Strength of Recommendation A)."
         },
         {
-          "donde": "Practice recommendations",
-          "texto": "For patients with suspected dementia, SPECT cannot be recommended for routine use in either initial or differential diagnosis as it has not demonstrated superiority to clinical criteria (Guideline). PET imaging is not recommended for routine use in the diagnostic evaluation of dementia at this time (Guideline)."
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 9",
+          "texto": "When available, brain MRI without contrast provides standard of care"
+        },
+        {
+          "donde": "DETeCD-ADRD, resumen para atención primaria, Alzheimers Dement 2025, fundamento de la recomendación 9",
+          "texto": "Absence of such changes does not exclude presence of underlying AD/ADRD pathological changes"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: el PET no se recomienda para uso de rutina en la evaluación diagnóstica de la demencia.",
-        "No: el SPECT no ha demostrado superioridad sobre los criterios clínicos y no se recomienda de rutina.",
-        "Correcta: la TC sin contraste o la RM son apropiadas en la evaluación inicial de rutina de todo paciente con demencia.",
-        "No: la neuroimagen estructural es apropiada en la evaluación inicial de rutina, sin limitarse a quienes tienen signos focales."
+        "No: la imagen que se pide de entrada es estructural, no la PET con amiloide.",
+        "No: la tomografía queda para cuando la resonancia no está disponible o está contraindicada.",
+        "Correcta: es la imagen estructural de elección si está disponible y no hay contraindicación.",
+        "No: la imagen estructural se pide al estudiar un síndrome cognitivo, sin exigir signos focales."
       ]
     },
     {
@@ -1422,42 +1438,38 @@ MP_CONTENIDO.agregar({
       "tipo": "diagnostico",
       "topic": "Neurología · Dolor neuropático: graduación",
       "difficulty": "residencia",
-      "src": "nrdp_np",
-      "vignette": "Mujer de 61 años con diabetes y dolor quemante en ambos pies, en distribución de «calcetín». En el examen, el roce suave con un algodón le produce dolor (<span class='hy'>alodinia</span>) y hay hipoestesia en la misma zona. Aún no tiene estudios de conducción nerviosa. Según el sistema de graduación, ¿cómo se clasifica el diagnóstico de dolor neuropático?",
+      "src": "jungersen_np26",
+      "vignette": "Mujer de 61 años con diabetes y dolor quemante en ambos pies, en distribución de «calcetín». En el examen, el roce suave con un algodón le produce <span class='hy'>dolor</span> y hay hipoestesia en la misma zona. ¿Con qué nivel de certeza se clasifica su dolor neuropático?",
       "options": [
-        "Posible: no justifica tratamiento hasta confirmarlo",
-        "Definitivo, porque hay alodinia",
-        "Probable: ya justifica iniciar tratamiento",
-        "No es neuropático hasta tener la electromiografía"
+        "Posible",
+        "Definitivo",
+        "Probable",
+        "Sin clasificar hasta la conducción nerviosa"
       ],
       "correct": 2,
-      "whyCorrect": "Historia de lesión o enfermedad neurológica con distribución plausible es dolor neuropático «posible». Si el examen confirma signos sensitivos (como alodinia e hipoestesia), es «probable». Es «definitivo» solo cuando una prueba objetiva (neurofisiología, biopsia de piel) confirma la lesión. Con dolor neuropático probable ya se debe tratar.",
-      "pearl": "Alodinia: dolor por un estímulo que normalmente no duele.",
-      "trap": "Esperar la electromiografía para tratar a un paciente con dolor neuropático probable.",
+      "whyCorrect": "La graduación es escalonada. «Posible»: la historia sugiere una explicación y la distribución del dolor es neuroanatómicamente plausible. «Probable»: además hay signos sensitivos, como alodinia o hiperalgesia, en esa distribución. «Definitivo»: además se confirma de forma objetiva una lesión o enfermedad del sistema somatosensitivo que explique el dolor.",
+      "pearl": "Distribución neuroanatómicamente plausible es la que puede corresponder al daño neurológico del paciente.",
+      "trap": "Creer que sin estudios de conducción no se puede clasificar el dolor.",
       "cita": [
         {
-          "donde": "Resumen",
-          "texto": "Neuropathic pain is caused by a lesion or disease of the somatosensory system, including peripheral fibres (Aβ, Aδ and C fibres) and central neurons, and affects 7–10% of the general population."
+          "donde": "Jungersen RC et al., Eur J Pain 2026, descripción del algoritmo NeuPSIG (revisión en esclerosis múltiple)",
+          "texto": "To indicate possible neuropathic pain, patients must meet two criteria. First, the medical history should prompt a possible explanation for neuropathic pain, and patients should present with clinical symptoms. Second, the experienced pain distribution must be neuroanatomically plausible"
         },
         {
-          "donde": "Diagnóstico: sistema de graduación",
-          "texto": "If the patient’s history suggests the presence of a neurological lesion or disease and the pain could be related to such (for example, using validated screening tools) and the pain distribution is neuroanatomically plausible, the pain is termed ‘possible’ neuropathic pain."
+          "donde": "Jungersen RC et al., Eur J Pain 2026, descripción del algoritmo NeuPSIG (revisión en esclerosis múltiple)",
+          "texto": "To indicate probable neuropathic pain, pain must also be associated with sensory abnormalities (i.e., clinical signs such as allodynia and/or hyperalgesia) in the same neuroanatomical plausible distribution"
         },
         {
-          "donde": "Diagnóstico: sistema de graduación",
-          "texto": "‘Probable’ neuropathic pain requires supporting evidence obtained by a clinical examination of sensory signs (for example, bedside testing and quantitative sensory testing). ‘Definite’ neuropathic pain requires that an objective diagnostic test confirms the lesion or disease of the somatosensory nervous system (for example, neurophysiological tests and skin biopsy). A minimum finding of probable neuropathic pain should lead to treatment."
-        },
-        {
-          "donde": "Glosario",
-          "texto": "Allodynia Pain caused by a normally non-painful stimulus."
+          "donde": "Jungersen RC et al., Eur J Pain 2026, descripción del algoritmo NeuPSIG (revisión en esclerosis múltiple)",
+          "texto": "to establish definite neuropathic pain, additional objective confirmation of a lesion or disease in the somatosensory nervous system that may explain the pain is required"
         }
       ],
-      "verificado": "2026-11-15",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: con signos sensitivos en el examen ya es probable, y se trata.",
-        "No: el definitivo exige una prueba objetiva que confirme la lesión.",
-        "Correcta: historia plausible más alodinia e hipoestesia: probable, y ya justifica tratar.",
-        "No: con dolor neuropático probable se trata sin esperar la electromiografía."
+        "No: con signos sensitivos en la misma distribución se supera el nivel posible.",
+        "No: el nivel definitivo exige confirmar de forma objetiva la lesión o enfermedad somatosensitiva.",
+        "Correcta: historia y distribución compatibles, más alodinia en la misma zona.",
+        "No: la historia y el examen permiten graduarlo; la confirmación objetiva se exige para el nivel definitivo."
       ]
     },
     {
@@ -1465,38 +1477,54 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Dolor neuropático: tratamiento",
       "difficulty": "basica",
-      "src": "nrdp_np",
-      "vignette": "Hombre de 66 años con neuropatía diabética dolorosa que le impide dormir. Función renal normal. ¿Cuál es una opción de primera línea?",
+      "src": "neupsig_ln25",
+      "vignette": "Hombre de 52 años con neuropatía diabética dolorosa que le impide dormir. Su función renal es normal y no toma otros medicamentos para el dolor ni tiene otras enfermedades. ¿Cuál de estos fármacos es de <span class='hy'>primera línea</span>?",
       "options": [
-        "Pregabalina, gabapentina, duloxetina o un tricíclico",
-        "Tramadol como primer fármaco, por ser un dolor intenso",
-        "Ibuprofeno a dosis altas de forma continua",
-        "Topiramato como estabilizador de membrana"
+        "Duloxetina",
+        "Tramadol",
+        "Parche de capsaicina al 8 %",
+        "Toxina botulínica tipo A"
       ],
       "correct": 0,
-      "whyCorrect": "Pregabalina, gabapentina, duloxetina y los antidepresivos tricíclicos tienen recomendación fuerte y son de primera línea para el dolor neuropático periférico y central. Otros antiepilépticos (como topiramato) no tienen esa evidencia, aunque algunos sirven en subgrupos.",
-      "pearl": "Para tamizar el componente neuropático existen cuestionarios simples como el DN4 o la escala LANSS.",
-      "trap": "Usar AINE o un opioide como primera opción en un dolor neuropático.",
+      "whyCorrect": "Son de primera línea los antidepresivos tricíclicos, los ligandos α2δ y los inhibidores de recaptación de serotonina y noradrenalina, como la duloxetina. El parche de capsaicina al 8 % es de segunda línea; el tramadol y la toxina botulínica, de tercera. En personas vulnerables, como adultos mayores o con varias enfermedades o medicamentos, un tratamiento local puede proponerse primero.",
+      "pearl": "Duloxetina: 60 a 120 mg una vez al día, empezando con dosis baja y subiendo poco a poco.",
+      "trap": "Empezar por un tratamiento de líneas posteriores porque el dolor es intenso.",
       "cita": [
         {
-          "donde": "Tratamiento de primera línea",
-          "texto": "pregabalin (a GABA analogue), gabapentin (a GABA inhibitor), duloxetine (a serotonin–noradrenaline reuptake inhibitor) and various tricyclic antidepressants have strong recommendations for use and are recommended as first-line treatments for peripheral and central neuropathic pain."
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, conclusiones",
+          "texto": "we continue to propose TCAs, SNRIs, and α2δ-ligands as first-line treatments."
         },
         {
-          "donde": "Tratamiento",
-          "texto": "Antiepileptics other than α2δ ligands (for example, topiramate, oxcarbazepine, carbamazepine, valproate, zonisamide, lacosamide and levetiracetam) fall into these categories, although some agents are probably effective in subgroups of patients."
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, tabla de dosis",
+          "texto": "Duloxetine 60–120 mg once a day"
         },
         {
-          "donde": "Epidemiología: herramientas de tamizaje",
-          "texto": "In using screening tools, such as the Douleur Neuropathique 4 questions (DN4) or the Leeds Assessment of Neuropathic Symptoms and Signs (LANSS) pain scale"
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, tabla de dosis",
+          "texto": "Capsaicin 8% patches‡ 1–4 patches to the painful area for 30–60 min with a minimal application interval of 60 days Second line for peripheral neuropathic pain"
+        },
+        {
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, tabla de dosis",
+          "texto": "Botulinum toxin type A‡ 50–300 units to the painful area every 3 months Third line for peripheral neuropathic pain"
+        },
+        {
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, resumen",
+          "texto": "Tramadol, which was previously a second-line treatment, is now grouped with opioids and recommended as a third-line option with a weak recommendation."
+        },
+        {
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, discusión",
+          "texto": "These treatments might be proposed as first-line in patients who are susceptible (eg, older adults or in the presence of multiple comorbidities or medications with high risk of drug interactions)."
+        },
+        {
+          "donde": "Soliman N et al., NeuPSIG, Lancet Neurol 2025, nota de la tabla de dosis",
+          "texto": "Initiate systemic drugs at low doses, titrating slowly."
         }
       ],
-      "verificado": "2026-11-15",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "Correcta: pregabalina, gabapentina, duloxetina y tricíclicos tienen recomendación fuerte de primera línea.",
-        "No: el opioide no es la primera opción en el dolor neuropático.",
-        "No: los AINE no son la primera opción en el dolor neuropático.",
-        "No: el topiramato no tiene la evidencia de los fármacos de primera línea."
+        "Correcta: los inhibidores de recaptación de serotonina y noradrenalina, como la duloxetina, son de primera línea.",
+        "No: el tramadol pasó a tercera línea, agrupado con los opioides.",
+        "No: el parche de capsaicina al 8 % es de segunda línea en el dolor neuropático periférico.",
+        "No: la toxina botulínica tipo A es de tercera línea en el dolor neuropático periférico."
       ]
     },
     {
@@ -4854,34 +4882,54 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Herniación uncal",
       "difficulty": "residencia",
-      "src": "udea_hte",
-      "vignette": "Hombre de 63 años con cefalea súbita que se deteriora en urgencias: Glasgow de 13 a 8, <span class='hy'>pupila izquierda dilatada</span> y <span class='hy'>hemiparesia derecha</span>. Aún no tiene TAC. Ya aseguraste la vía aérea. ¿Qué haces?",
+      "src": "hossain_tbi23",
+      "vignette": "Hombre de 63 años que cae de una escalera. En urgencias el Glasgow baja de 13 a 8 y aparecen <span class='hy'>pupila izquierda dilatada y hemiparesia derecha</span>. Ya aseguraste la vía aérea y aún no tiene TAC. ¿Qué haces?",
       "options": [
-        "Esperar la TAC para definir el manejo",
-        "Punción lumbar para medir la presión",
-        "Corticoide IV en dosis alta",
-        "Hiperosmolar ya, junto con la TAC"
+        "Tomar la TAC primero y decidir el tratamiento según hallazgos",
+        "Iniciar manitol en infusión continua y pasar enseguida a la TAC",
+        "Dar dexametasona intravenosa y pasar enseguida a la TAC",
+        "Dar un bolo hiperosmolar y pasar enseguida a la TAC"
       ],
       "correct": 3,
-      "whyCorrect": "Cambio agudo de conciencia, midriasis ipsilateral y hemiparesia contralateral son los signos de la herniación transtentorial (uncal). La reanimación y la terapia hiperosmolar inicial van antes de las imágenes y continúan mientras se hacen; no se retrasan esperando el diagnóstico.",
-      "pearl": "La herniación es potencialmente reversible si se trata a tiempo.",
-      "trap": "Esperar la TAC antes de iniciar la terapia hiperosmolar.",
+      "whyCorrect": "La pupila dilatada con Glasgow en descenso hace muy probable la hipertensión intracraneal con herniación, que exige medidas temporales para bajar la presión, como la solución hiperosmolar (manitol o salina hipertónica) en bolo. La TAC se toma inmediatamente después de estabilizar y define si hay que operar.",
+      "pearl": "La osmoterapia es una medida puente: se da en bolo, no como infusión continua.",
+      "trap": "Retrasar el tratamiento de la herniación hasta tener la TAC.",
       "cita": [
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, diagnóstico",
-          "texto": "Los signos cardinales de la herniación transtentorial (uncal) son un cambio agudo en la conciencia, asociado con la dilatación pupilar ipsolateral y la hemiparesia contralateral"
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, manejo prehospitalario",
+          "texto": "Patients presenting with low GCS scores, including extensor posturing and/or dilated pupil(s), have a high likelihood of increased ICP and/or cerebral herniation, requiring temporary ICP-reducing measures."
         },
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, neuroimagen",
-          "texto": "Las medidas de reanimación iniciales y la estabilización, incluidas las intervenciones en la vía aérea, el soporte circulatorio, ventilatorio y la terapia hiperosmolar inicial, deben ocurrir antes y continuar simultáneamente con las imágenes de diagnósticas."
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, terapias para bajar la PIC",
+          "texto": "When signs of increased ICP and/or cerebral herniation are present, temporary ICP-reducing measures must be considered"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, terapias para bajar la PIC",
+          "texto": "Obviously, head-and whole-body imaging by multislice CT scanning, also evaluating the entire spine, is acquired immediately following stabilization."
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, terapia hiperosmolar",
+          "texto": "At present, osmotherapy should only be used as an interim measure for emergent ICP- lowering, by bolus administration and not as a continuous therapy"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, esteroides",
+          "texto": "There is level 1 evidence that dexamethasone is ineffective in improving outcomes and is associated with significantly increased complication rates and mortality, and should thus be avoided in the acute management of sTBI"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, manejo prehospitalario",
+          "texto": "Hyperosmolar solutions such as mannitol or hypertonic saline (HTS)"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, terapias para bajar la PIC",
+          "texto": "Depending on the CT findings, prompt surgical evacuation of mass lesions or a primary decompressive craniectomy (DC) may be needed"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: la terapia hiperosmolar va antes de las imágenes y en simultáneo.",
-        "No: con signos de herniación la punción lumbar no está indicada; se trata la hipertensión endocraneana.",
-        "No: el capítulo reserva los corticoides para el edema vasogénico, no para cualquier hipertensión endocraneana.",
-        "Correcta: signos de herniación uncal: terapia hiperosmolar sin esperar la TAC."
+        "No: ante signos de herniación, las medidas para bajar la presión intracraneal no esperan la imagen.",
+        "No: la osmoterapia se usa en bolo, como medida puente, y no como infusión continua.",
+        "No: la dexametasona no mejora los desenlaces en el trauma grave y aumenta las complicaciones y la mortalidad.",
+        "Correcta: con signos de herniación, terapia hiperosmolar temporal ya y TAC apenas se estabilice."
       ]
     },
     {
@@ -4889,34 +4937,42 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Hiperventilación en hipertensión endocraneana",
       "difficulty": "dificil",
-      "src": "udea_hte",
-      "vignette": "Paciente intubado con hematoma subdural agudo y signos de herniación mientras se prepara el quirófano. Ya recibió solución salina hipertónica. ¿Cómo usas la ventilación?",
+      "src": "hossain_tbi23",
+      "vignette": "Paciente intubado con hematoma subdural agudo traumático y <span class='hy'>signos de herniación</span> mientras se prepara el quirófano. Ya recibió solución salina hipertónica. ¿Cómo ajustas la ventilación?",
       "options": [
-        "Hiperventilación breve a PaCO2 30–35 mmHg",
-        "PaCO2 menor de 25 mmHg hasta la cirugía",
-        "Hiperventilación por 24 horas a 30 mmHg",
-        "Mantener la PaCO2 en 40 mmHg hasta la cirugía"
+        "Hiperventilar a una PaCO2 de 30–34 mmHg",
+        "Dejar una PaCO2 de 40–45 mmHg",
+        "Hiperventilar a una PaCO2 de 25 mmHg durante 24 horas",
+        "Mantener una PaCO2 de 35–40 mmHg sin cambios"
       ],
       "correct": 0,
-      "whyCorrect": "La hiperventilación puede usarse como puente: un curso breve (menos de 2 horas) a PaCO2 de 30 a 35 mmHg mientras se da el tratamiento definitivo. Prolongarla produce vasoconstricción e isquemia cerebral.",
-      "pearl": "Más de 4 horas de hiperventilación no es eficaz y aumenta el riesgo de isquemia.",
+      "whyCorrect": "Con signos de herniación, la hiperventilación leve a moderada, usada de forma temporal, baja la presión intracraneal mientras llega el tratamiento definitivo. El límite inferior es una PaCO2 de 4,0–4,5 kPa (unos 30–34 mmHg): más abajo, la vasoconstricción cerebral puede agravar la lesión isquémica.",
+      "pearl": "La hiperventilación y la osmoterapia ganan tiempo; no reemplazan la evacuación de una masa que la requiera.",
       "trap": "Hiperventilar de forma intensa o prolongada.",
       "cita": [
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 1",
-          "texto": "Hiperventilación temporal se puede considerar un curso breve (< 2 h) de hiperventilación a una PaCO2 de 30 - 35 mm Hg"
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, manejo prehospitalario",
+          "texto": "and mild-to-moderate hyperventilation to, but not less than, a paCO2 of 4.0–4.5 kPa due to a risk of cerebral vasoconstriction exacerbating ischemic injuries, are ICP-lowering options"
         },
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 1",
-          "texto": "existe riesgo de generar isquemia cerebral segundaria a fenómenos de vasoconstricción cuando esta medida se perpetua"
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, resumen",
+          "texto": "Osmotherapy and hyperventilation are effective as temporary measures to reduce intracranial pressure (ICP)."
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, terapias para bajar la PIC",
+          "texto": "Depending on the CT findings, prompt surgical evacuation of mass lesions or a primary decompressive craniectomy (DC) may be needed"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, tabla 1",
+          "texto": "Thresholds for avoiding secondary insults ICP < 20–22 mmHg CPP ≥ 60 mmHg^a^ Systolic BT >100 mmHg pO2 >10 kPa O2 saturation >95% pCO2 4.5–5.5 kPa"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "Correcta: curso breve (menos de 2 horas) a PaCO2 de 30 a 35 mmHg como puente.",
-        "No: la meta es 30 a 35 mmHg; más baja aumenta el riesgo de isquemia.",
-        "No: prolongarla produce vasoconstricción e isquemia cerebral.",
-        "No: un curso breve de hiperventilación es una medida puente aceptada mientras llega el tratamiento definitivo."
+        "Correcta: hiperventilación leve a moderada (4,0–4,5 kPa, unos 30–34 mmHg) como medida temporal.",
+        "No: con herniación la PaCO2 se baja de forma temporal para reducir la presión intracraneal, no se deja alta.",
+        "No: bajar de unos 30 mmHg arriesga isquemia por vasoconstricción, y la hiperventilación es solo temporal.",
+        "No: es el rango habitual para evitar daño secundario; con herniación se admite hiperventilar de forma temporal."
       ]
     },
     {
@@ -4924,34 +4980,46 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Corticoides en el edema cerebral",
       "difficulty": "residencia",
-      "src": "udea_hte",
-      "vignette": "Hombre de 35 años con trauma craneoencefálico grave y contusiones con edema en la TAC. Un colega propone <span class='hy'>dexametasona IV</span> para el edema. ¿Qué respondes?",
+      "src": "hossain_tbi23",
+      "vignette": "Hombre de 35 años con trauma craneoencefálico grave y contusiones con edema en la TAC. ¿Cuál de estas medidas indicas frente al <span class='hy'>edema y la presión intracraneal</span>?",
       "options": [
-        "Sí: reduce el edema y la mortalidad",
-        "No: en el TEC aumenta la mortalidad",
-        "Sí, pero solo durante 48 horas",
-        "Sí, si la presión intracraneal supera 22"
+        "Dexametasona mientras persista el edema en la TAC",
+        "Solución hiperosmolar si sube la presión intracraneal",
+        "Hipotermia profiláctica activa desde el ingreso",
+        "Metilprednisolona en dosis altas por pocos días"
       ],
       "correct": 1,
-      "whyCorrect": "Los corticoides en dosis alta sirven para el edema vasogénico de tumores, abscesos o algunas infecciones del sistema nervioso central. En el trauma craneoencefálico, la hemorragia intracerebral y la hemorragia subaracnoidea aumentan la mortalidad y las secuelas.",
-      "pearl": "Edema de tumor: sí corticoide. Trauma, hemorragia intracerebral o subaracnoidea: no.",
+      "whyCorrect": "En la fase aguda del trauma craneoencefálico grave la dexametasona no mejora los desenlaces y se asocia con más complicaciones y mortalidad. Los esteroides y la hipotermia no se recomiendan por los efectos adversos observados en ensayos. Si la presión intracraneal sube, la osmoterapia la reduce de forma temporal.",
+      "pearl": "Entre las medidas para bajar la presión intracraneal están la cabecera elevada, la sedación y la osmoterapia.",
       "trap": "Dar corticoide a cualquier edema cerebral.",
       "cita": [
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 0",
-          "texto": "La terapia con corticosteroides en altas dosis (0,15 mg/kg/dosis cada 6 horas; 10 mg cada 6 horas por 4 días), se inicia para el edema vasogénico resultante de tumores cerebrales"
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, esteroides",
+          "texto": "There is level 1 evidence that dexamethasone is ineffective in improving outcomes and is associated with significantly increased complication rates and mortality, and should thus be avoided in the acute management of sTBI"
         },
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 0",
-          "texto": "Caso contrario en las condiciones como TEC, hemorragia intracerebral (HIC), hemorragia subaracnoidea (HSA), donde la mortalidad aumenta junto a las secuelas neurológicas (11)."
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, resumen",
+          "texto": "There are no neuroprotective drugs with proven clinical benefit, and steroids and hypothermia cannot be recommended due to adverse effects in randomized controlled trials."
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, tabla 2",
+          "texto": "Elevated head of bed (HOB) at 15–30°, treat fever 3. Optimize pain relief and sedation 4. Normal or negative fluid balance 5. Osmotherapy (3% NaCl or mannitol"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, manejo de la temperatura",
+          "texto": "When summarizing several RCTs on hypothermia for sTBI, including the POLAR [52] and EUROTHERM [53] studies, ICP is reduced. However, the outcome is not improved, in fact in the EUROTHERM study the mortality was higher and the functional outcomes were worse. Current practice, based on limited evidence, focuses on reducing significant elevations in temperature while active hypothermia should only be evaluated in the setting of RCTs"
+        },
+        {
+          "donde": "Hossain I et al., Curr Opin Crit Care 2023, resumen",
+          "texto": "Osmotherapy and hyperventilation are effective as temporary measures to reduce intracranial pressure (ICP)."
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: en el trauma craneoencefálico los corticoides aumentan la mortalidad.",
-        "Correcta: en el TEC los corticoides aumentan la mortalidad y las secuelas.",
-        "No: el problema no es la duración; en el TEC no están indicados.",
-        "No: la presión intracraneal alta no cambia que en el TEC aumenten la mortalidad."
+        "No: la dexametasona no mejora los desenlaces y aumenta las complicaciones y la mortalidad.",
+        "Correcta: la osmoterapia baja de forma eficaz y temporal la presión intracraneal.",
+        "No: la hipotermia reduce la presión, pero no mejora el desenlace y la activa queda para ensayos clínicos.",
+        "No: los esteroides no se recomiendan por los efectos adversos vistos en ensayos aleatorizados."
       ]
     },
     {
@@ -4959,34 +5027,54 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Monitor de presión intracraneal en el TEC",
       "difficulty": "avanzada",
-      "src": "udea_hte",
-      "vignette": "Hombre de <span class='hy'>52 años</span> con trauma craneoencefálico, <span class='hy'>Glasgow de 6</span> tras la reanimación y <span class='hy'>postura de descerebración</span>. La TAC de cráneo es normal y la presión arterial es de 128/76. ¿Qué indicas?",
+      "src": "rubiano_tec26",
+      "vignette": "Hombre de 52 años con trauma craneoencefálico, <span class='hy'>Glasgow de 6</span> tras la reanimación y postura de descerebración. La TAC de cráneo es normal y la presión arterial es de 128/76 mmHg. El hospital cuenta con monitoreo invasivo. ¿Qué indicas?",
       "options": [
-        "Nada: la TAC normal descarta hipertensión",
-        "Repetir la TAC en 48 horas y decidir",
+        "Manejo médico sin monitor invasivo",
+        "Repetir la TAC en 48 horas y decidir después",
         "Craniectomía descompresiva primaria",
         "Monitoreo de la presión intracraneal"
       ],
       "correct": 3,
-      "whyCorrect": "Se recomienda monitorear la PIC en el TEC con Glasgow de 3 a 8 tras la reanimación y TAC anormal, o con TAC normal si cumple al menos dos de tres criterios: edad mayor de 40 años, PAS menor de 90 mmHg o postura anormal. Él cumple edad y postura.",
-      "pearl": "Umbral de tratamiento: PIC mayor de 22 mmHg por más de 5 minutos.",
-      "trap": "Creer que una TAC normal excluye la hipertensión endocraneana en el coma traumático.",
+      "whyCorrect": "En el trauma craneoencefálico con Glasgow de 8 o menos, el monitoreo invasivo se indica con TAC anormal, o con dos o más de estos: edad mayor de 40 años, postura motora anormal o presión sistólica menor de 90 mmHg. Él tiene 52 años y postura de descerebración.",
+      "pearl": "También se indica en el trauma moderado o grave cuando no se puede seguir el examen neurológico, como bajo sedación o ventilación mecánica.",
+      "trap": "Creer que una TAC normal excluye la indicación de monitoreo en el coma traumático.",
       "cita": [
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, monitorización de la PIC",
-          "texto": "En pacientes que han sufrido una lesión cerebral traumática, se recomienda la monitorización de la PIC en aquellos que permanecen comatosos después de la reanimación (escala de coma de Glasgow [GCS] de 3 a 8) y tienen:"
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, texto sobre neuromonitoreo",
+          "texto": "In facilities equipped with invasive intracranial pressure (ICP) and brain tissue oxygen pressure (PbtO2) monitoring, it is recommended to assess whether these modalities are indicated for the individual patient"
         },
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, monitorización de la PIC",
-          "texto": "Cumplen al menos dos de los siguientes tres criterios: • Edad> 40 años. • Presión arterial sistólica (PAS) < 90 mm Hg. • Postura anormal."
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, monitor de presión intracraneal",
+          "texto": "GCS ≤8 + Abnormal CT scan∗"
+        },
+        {
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, monitor de presión intracraneal",
+          "texto": "GCS ≤8 + Two or more of the following are present∗: Age >40 years Abnormal motor posturing SBP <90 mm Hg"
+        },
+        {
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, monitor de presión intracraneal",
+          "texto": "Patients with moderate to severe TBI in whom serial neurological examinations are not feasible, such as those requiring sedation or mechanical ventilation"
+        },
+        {
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, craniectomía",
+          "texto": "Persistent intracranial compliance impairment despite optimal medical therapy, hematoma drainage and/or EVD"
+        },
+        {
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, craniectomía",
+          "texto": "Large intracranial hematoma + Zumkeller Index >3"
+        },
+        {
+          "donde": "Rubiano AM et al., consenso colombiano BOOTStraP, Brain Spine 2026, tabla 11, craniectomía",
+          "texto": "Significant cerebral edema on CT imaging"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: con TAC normal se monitorea si cumple dos de tres criterios, y él cumple edad y postura.",
-        "No: cumple criterios de monitoreo ahora; no se espera.",
-        "No: la craniectomía se evalúa si fallan las medidas previas; hoy no hay masa en la TAC.",
-        "Correcta: Glasgow de 6, mayor de 40 años y postura anormal: monitoreo de la PIC."
+        "No: con TAC normal se indica monitoreo si hay dos de tres condiciones, y él tiene edad y postura.",
+        "No: ya cumple la indicación de monitoreo y no hace falta otra imagen para indicarlo.",
+        "No: la craniectomía se indica, entre otras, por hematoma grande, edema importante o alteración que persiste pese al manejo.",
+        "Correcta: Glasgow de 8 o menos, más de 40 años y postura motora anormal cumplen la indicación."
       ]
     },
     {
@@ -4994,34 +5082,42 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Neurología · Terapia hiperosmolar en choque",
       "difficulty": "dificil",
-      "src": "udea_hte",
-      "vignette": "Motociclista de 29 años con trauma craneoencefálico y fractura de pelvis. Tiene <span class='hy'>PA 82/50 mmHg</span> y signos de herniación. Vas a iniciar terapia hiperosmolar. ¿Cuál eliges?",
+      "src": "wses_tbi23",
+      "vignette": "Hombre de 29 años con trauma craneoencefálico grave aislado, en un hospital con UCI y tomógrafo, pero sin neurocirugía. Sangró mucho por una herida del cuero cabelludo, tiene <span class='hy'>presión arterial de 82/50 mmHg</span> y muestra signos de herniación. Mientras repones volumen y coordinas el traslado, vas a iniciar osmoterapia. ¿Cuál eliges?",
       "options": [
-        "Salina hipertónica en bolo",
-        "Manitol 1 g/kg en 15 minutos",
+        "Solución salina hipertónica",
+        "Manitol en bolo de 1 g/kg",
         "Manitol en infusión continua",
-        "Furosemida IV 40 mg para reducir el edema cerebral"
+        "Furosemida intravenosa de 40 mg"
       ],
       "correct": 0,
-      "whyCorrect": "La solución salina hipertónica es de elección cuando está indicada la terapia hiperosmolar. El manitol no se prefiere en el paciente en choque porque puede agravarlo. Se prefieren bolos de 2 mL/kg a la infusión.",
-      "pearl": "Concentraciones mayores de 7,5 % van por catéter venoso central.",
-      "trap": "Usar manitol en un paciente hipotenso.",
+      "whyCorrect": "La osmoterapia, con manitol o salina hipertónica, se usa ante signos de hipertensión intracraneal o herniación mientras llega el tratamiento quirúrgico. No hay ensayos suficientes que demuestren que el manitol sea superior a la salina hipertónica, y por el efecto diurético del manitol la salina hipertónica es razonable en la hipovolemia.",
+      "pearl": "El uso temprano de manitol, y no el de salina hipertónica, parece asociarse con más lesión renal aguda.",
+      "trap": "Elegir manitol sin pensar en su efecto diurético cuando hay hipovolemia.",
       "cita": [
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 1",
-          "texto": "no se prefiere su uso en pacientes con estado de choque, ya que puede agravar la condición."
+          "donde": "Picetti E et al., consenso WSES, World J Emerg Surg 2023, recomendación 26",
+          "texto": "We recommend osmotherapy as a therapeutic maneuver to be utilized in patients with signs of intracranial hypertension/brain herniation awaiting emergent neurosurgery"
         },
         {
-          "donde": "Ramírez Ríos R, Gómez Serna CM. Hipertensión endocraneana: «diagnóstico y manejo del código cerebral» (cap. 6), Neurocirugía UdeA, nivel 1",
-          "texto": "La solución salina hipertónica según la guía para el manejo del edema cerebral de Cuidado Critico Neurológico reciente, es de elección para todas las condiciones patológicas en las cuales este indicado el uso de terapia hiperosmolar (HSA, TEC, HIC, ECV isquémica)"
+          "donde": "Picetti E et al., consenso WSES, World J Emerg Surg 2023, discusión",
+          "texto": "Osmotherapy (i.e., mannitol or hypertonic saline) is effective in the rapid control of ICP through a reduction in blood viscosity and an increase in plasma osmolarity [53]. Currently, adequately powered randomized controlled studies clearly showing the superiority of mannitol compared to hypertonic saline are lacking."
+        },
+        {
+          "donde": "Picetti E et al., consenso WSES, World J Emerg Surg 2023, discusión",
+          "texto": "Considering the diuretic effect of mannitol, hypertonic saline is a potentially reasonable choice in cases of hypovolemia"
+        },
+        {
+          "donde": "Picetti E et al., consenso WSES, World J Emerg Surg 2023, discusión",
+          "texto": "Moreover, the early utilization of mannitol, but not hypertonic saline, seems to be associated with increased incidence of acute kidney injury"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "Correcta: en choque, solución salina hipertónica en bolo; el manitol puede agravarlo.",
-        "No: el manitol no se prefiere en choque porque puede agravarlo.",
-        "No: el manitol no se prefiere en choque, y se usa en bolos, no en infusión.",
-        "No: los diuréticos de asa no son terapia hiperosmolar y empeoran la hipovolemia del choque."
+        "Correcta: con hipovolemia, la salina hipertónica es una opción razonable frente al efecto diurético del manitol.",
+        "No: el efecto diurético del manitol es un inconveniente con hipovolemia; ahí la salina hipertónica es razonable.",
+        "No: cambiar la forma de administrarlo no quita el efecto diurético del manitol.",
+        "No: la osmoterapia se hace con manitol o salina hipertónica, no con un diurético de asa."
       ]
     },
     {
@@ -6832,32 +6928,40 @@ MP_CONTENIDO.agregar({
     {
       "id": "mi-c185",
       "tipo": "diagnostico",
-      "topic": "Neurología · Radiculopatía lumbar: hallazgo más específico en el examen físico",
+      "topic": "Neurología · Radiculopatía lumbar: signo de Lasègue cruzado",
       "difficulty": "residencia",
-      "src": "nass_lde12",
-      "vignette": "Hombre de 35 años consulta por dolor lumbar irradiado a la pierna izquierda con trayecto posterior hasta el tobillo, de 2 semanas de evolución. Al examen, la elevación de la pierna izquierda extendida reproduce el dolor irradiado. Al elevar la pierna derecha (la pierna sana, sin dolor), <span class='hy'>también se reproduce el dolor irradiado hacia la pierna izquierda</span>. ¿Qué hallazgo semiológico representa este último signo y qué característica tiene frente a la elevación de la pierna sintomática?",
+      "src": "wfns_lumb24",
+      "vignette": "Hombre de 35 años con dolor lumbar irradiado a la pierna izquierda por la cara posterior hasta el tobillo, de 2 semanas. En decúbito supino, al elevar extendida la <span class='hy'>pierna derecha</span>, se reproduce el dolor en la pierna izquierda. ¿Cómo se llama este hallazgo?",
       "options": [
-        "Signo de Lasègue ipsilateral; es más sensible pero menos específico para hernia discal lumbar con radiculopatía",
-        "Signo de Lasègue cruzado; es menos sensible pero más específico para hernia discal lumbar con radiculopatía",
-        "Signo de Kernig; indica irritación meníngea y no orienta hacia patología discal lumbar",
-        "Maniobra de Valsalva positiva; solo confirma aumento de la presión intraabdominal, sin valor localizador"
+        "Signo de Lasègue",
+        "Signo de Lasègue cruzado",
+        "Prueba de estiramiento femoral",
+        "Prueba de slump"
       ],
       "correct": 1,
-      "whyCorrect": "Que la elevación de la pierna sana reproduzca el dolor irradiado hacia la pierna sintomática es el signo de Lasègue cruzado (straight leg raise cruzado), recomendado por la guía para el diagnóstico de hernia discal lumbar con radiculopatía. A diferencia del Lasègue ipsilateral (sensible pero poco específico), el cruzado es mucho más específico, aunque menos sensible. El signo de Kernig es de irritación meníngea y la maniobra de Valsalva no es la que se describe en el caso.",
-      "pearl": "Lasègue cruzado (dolor irradiado a la pierna afectada al elevar la pierna sana): menos sensible pero más específico que el Lasègue ipsilateral para hernia discal lumbar con radiculopatía.",
-      "trap": "Confundir el Lasègue cruzado con el ipsilateral, o pensar que cualquier signo de elevación de la pierna extendida tiene el mismo valor diagnóstico independientemente de cuál pierna se eleve.",
+      "whyCorrect": "El signo de Lasègue reproduce el dolor en la misma pierna que se eleva; el Lasègue cruzado, en la pierna contraria. Ambos se consideran pruebas esenciales cuando se sospecha una hernia discal lumbar, junto con la fuerza, la sensibilidad y los esfínteres.",
+      "pearl": "Usadas solas, la mayoría de las pruebas físicas no diagnostican bien una hernia discal: conviene combinarlas.",
+      "trap": "Llamar Lasègue simple al dolor que aparece en la pierna contraria a la que se eleva.",
       "cita": [
         {
-          "donde": "NASS, recomendación Grado A",
-          "texto": "Manual muscle testing, sensory testing, supine straight leg raise, Lasegue's sign and crossed Lasegue's sign are recommended for use in diagnosing lumbar disc herniation with radiculopathy."
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "Essential diagnostic tests in patients with suspected lumbar herniated disc are evaluation of muscle strength, sensory disturbance, sphincter dysfunction as well as the Lasegue sign (reproduction of same-sided leg pain with raising of straight leg with the patient supine), and crossed Lasegue sign (reproduction of contralateral leg pain with raising of straight leg with the patient supine).[5]"
+        },
+        {
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "When used in isolation, most physical tests do not accurately diagnose lumbar disc herniation.[63] For this reason, several tests should be used in combination."
+        },
+        {
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "There is insufficient evidence on use of other tests for clinical diagnosis of LHD (Bragard test, Christodoulides test – femoral stretch test, slump test, Bowstring test, cough impulse test, Bell test, hyperextension test, lumbar range of motion, absence of reflexes)"
         }
       ],
-      "verificado": "2026-12-14",
+      "verificado": "2026-12-29",
       "porOpcion": [
-        "No: el Lasègue ipsilateral es el que se obtiene al elevar la pierna sintomática, no la sana; además es sensible pero poco específico, lo contrario de lo que describe el caso.",
-        "Correcta: el dolor irradiado a la pierna sintomática al elevar la pierna sana es el Lasègue cruzado, menos sensible pero más específico para hernia discal lumbar con radiculopatía.",
-        "No: el signo de Kernig evalúa irritación meníngea (resistencia a la extensión de la rodilla con cadera flexionada), no radiculopatía lumbar.",
-        "No: la maniobra descrita es la elevación de la pierna extendida contralateral, no una maniobra de Valsalva."
+        "No: el signo de Lasègue es el dolor en la misma pierna que se eleva.",
+        "Correcta: dolor en la pierna contraria al elevar la pierna extendida en decúbito supino.",
+        "No: el dolor contralateral al elevar la pierna es el Lasègue cruzado; para esta prueba la evidencia es insuficiente.",
+        "No: el dolor contralateral al elevar la pierna es el Lasègue cruzado; para la prueba de slump la evidencia es insuficiente."
       ]
     },
     {
