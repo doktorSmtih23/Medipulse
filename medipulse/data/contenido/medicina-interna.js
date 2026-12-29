@@ -6928,7 +6928,7 @@ MP_CONTENIDO.agregar({
     {
       "id": "mi-c185",
       "tipo": "diagnostico",
-      "topic": "Neurología · Radiculopatía lumbar: hallazgo más específico en el examen físico",
+      "topic": "Neurología · Radiculopatía lumbar: signo de Lasègue cruzado",
       "difficulty": "residencia",
       "src": "wfns_lumb24",
       "vignette": "Hombre de 35 años con dolor lumbar irradiado a la pierna izquierda por la cara posterior hasta el tobillo, de 2 semanas. En decúbito supino, al elevar extendida la <span class='hy'>pierna derecha</span>, se reproduce el dolor en la pierna izquierda. ¿Cómo se llama este hallazgo?",
