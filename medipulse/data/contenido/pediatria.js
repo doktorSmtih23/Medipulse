@@ -7189,9 +7189,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Recién nacido con <span class='hy'>síndrome de Down</span>, sano a la exploración. Quieres descartar un trastorno mieloproliferativo transitorio. ¿Cuándo pides el hemograma?",
  "options": [
   "Al tercer día de vida",
-  "A los 15 días de edad",
-  "Al mes de edad",
-  "A los 2 meses de edad"
+  "A los 15 días de vida",
+  "Al mes de vida",
+  "A los 2 meses de vida"
  ],
  "correct": 0,
  "whyCorrect": "Se recomienda un hemograma al tercer día de vida para descartar el trastorno mieloproliferativo transitorio neonatal, presente hasta en el 9 %.",

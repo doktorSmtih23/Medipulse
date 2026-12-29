@@ -5495,7 +5495,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Abdomen agudo en la gestante: apendicitis con ecografía no concluyente",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Gestante de 24 semanas con dolor en el flanco derecho, vómito y fiebre de 20 horas. Sospechas apendicitis. La <span class='hy'>ecografía no logra ver el apéndice</span> y el hospital no tiene resonancia y conseguirla tarda 2 días. Está estable y el feto tiene buena vitalidad. ¿Qué sigue?",
+ "vignette": "Gestante de 24 semanas con dolor en el flanco derecho, vómito y fiebre de 20 horas. Sospechas apendicitis. La <span class='hy'>ecografía no logra ver el apéndice</span> y el hospital no tiene resonancia; conseguirla tarda 2 días. Está estable y el feto tiene buena vitalidad. ¿Qué sigue?",
  "options": [
   "Repetir la ecografía abdominal",
   "Antibiótico IV y observación",
@@ -5941,7 +5941,7 @@ MP_CONTENIDO.agregar({
   "Metotrexato IM en dosis única",
   "Repetir la β-hCG en 48 horas",
   "Misoprostol vaginal",
-  "Repetir la ecografía en 2 semanas"
+  "Repetir la β-hCG en 2 semanas"
  ],
  "correct": 1,
  "whyCorrect": "Es un embarazo de localización desconocida. Con una β-hCG por debajo de la zona discriminatoria, el útero vacío no descarta un embarazo viable. Se repite la hormona a las 48 horas.",
@@ -5970,7 +5970,7 @@ MP_CONTENIDO.agregar({
   "No: podría dañar un embarazo viable.",
   "Correcta: la tendencia orienta el diagnóstico.",
   "No: no se ha demostrado que el embarazo sea inviable.",
-  "No: dejaría dos semanas sin seguimiento un posible ectópico."
+  "No: el control se hace a las 48 horas."
  ]
 },
 {
@@ -5979,7 +5979,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Hemorragia del primer trimestre: ascenso lento de la β-hCG",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Mujer con 6 semanas de amenorrea, estable, con dolor pélvico leve. La β-hCG pasó de <span class='hy'>1.100 a 1.310 mUI/mL en 48 horas</span>. Por vía vaginal aún no se ve saco gestacional en ninguna parte. ¿Qué indica este cambio?",
+ "vignette": "Mujer con 6 semanas de amenorrea, estable, con dolor pélvico leve. La β-hCG pasó de <span class='hy'>1.100 a 1.310 mUI/mL en 48 horas</span>. En la ecografía transvaginal todavía no se ve saco gestacional. ¿Qué indica este cambio?",
  "options": [
   "Ascenso esperado en un embarazo viable",
   "Ascenso bajo, que confirma un ectópico",
@@ -6037,10 +6037,6 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, tabla 2, p. 53",
    "texto": "Embarazo intrauterino de viabilidad incierta Saco gestacional presente, sin presencia de embrión con actividad cardiaca y sin cumplimiento de criterios para pérdida gestacional."
-  },
-  {
-   "donde": "Memorias UdeA 2025, tabla 3: contraindicación absoluta del metotrexato, p. 56",
-   "texto": "Embarazo intrauterino"
   }
  ],
  "verificado": "2026-12-29",
@@ -6776,7 +6772,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Monitoreo fetal intraparto: tipo de desaceleración",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer en trabajo de parto, 7 cm. El trazado muestra descensos de la frecuencia fetal de <span class='hy'>caída y recuperación abruptas</span>; unas empiezan antes y otras después de la contracción. ¿Cómo se clasifican?",
+ "vignette": "Mujer en trabajo de parto, 7 cm. El trazado muestra descensos de la frecuencia fetal de <span class='hy'>caída y recuperación abruptas</span>; unos empiezan antes y otros después de la contracción. ¿Cómo se clasifican?",
  "options": [
   "Desaceleraciones tempranas",
   "Desaceleraciones variables",
@@ -6890,7 +6886,7 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: primero se intenta la reanimación.",
-  "No: la deja en decúbito supino y el oxígeno no es de rutina.",
+  "No: se indica suspender la oxitocina, no reducirla, y el oxígeno no es de rutina.",
   "No: no corrige la causa.",
   "Correcta: corrige lo reversible."
  ]
@@ -7621,16 +7617,16 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c218",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Obstetricia · Desgarro del esfínter anal: reparación diferida",
  "difficulty": "avanzada",
  "src": "udea_gin25",
- "vignette": "Son las 2 a. m. y una puérpera tiene un desgarro que compromete ambos esfínteres. <span class='hy'>No sangra y está estable</span>. El ginecólogo con experiencia y el quirófano estarán disponibles en 7 horas. ¿Qué haces?",
+ "vignette": "Son las 2 a. m. y una puérpera tiene un desgarro que compromete ambos esfínteres. <span class='hy'>No sangra y está estable</span>. El ginecólogo con experiencia y el quirófano no están disponibles por ahora. ¿Hasta cuánto se puede diferir la reparación sin efectos negativos?",
  "options": [
-  "Repararlo ahora en la sala de partos",
-  "Repararlo en quirófano a las 7 horas",
-  "Repararlo en quirófano a las 24 horas",
-  "Repararlo en quirófano a las 48 horas"
+  "Hasta 6 horas",
+  "Hasta 12 horas",
+  "Hasta 24 horas",
+  "Hasta 48 horas"
  ],
  "correct": 1,
  "whyCorrect": "Si no hay recursos, la reparación puede retrasarse hasta 12 horas sin peores resultados. Es mejor hacerla en quirófano y con personal capacitado.",
@@ -7656,9 +7652,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: los desgarros de tercer y cuarto grado se reparan en salas de cirugía.",
-  "Correcta: está dentro de las 12 horas y con mejores condiciones.",
-  "No: supera las 12 horas descritas sin efectos negativos.",
+  "No: el margen descrito es mayor, de hasta 12 horas.",
+  "Correcta: es el plazo descrito sin efectos negativos.",
+  "No: supera las 12 horas descritas.",
   "No: queda muy por fuera del plazo de 12 horas."
  ]
 },

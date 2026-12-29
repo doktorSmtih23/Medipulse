@@ -135,3 +135,5 @@ respuesta («el quirófano está listo», «tiene quien la acompañe», «cree q
 tipo y una distinta (tres aplazan, tres intervienen); y dos libros que piden cifras distintas (3 h y 4 h de separación
 de la levotiroxina): la clave debe cumplir ambos. Al reescribir opciones, correr `npm test`: dos casos pueden quedar
 tan parecidos que la prueba de repetidos falla.
+Al reescribir por pistas se crean otras: una cifra del enunciado que solo repite la clave («disponibles en 7 horas» y
+«reparar a las 7 horas»). Cada caso reescrito vuelve al revisor.
