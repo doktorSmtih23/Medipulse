@@ -5669,7 +5669,7 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "La torsión se opera de urgencia para destorcer el anexo y conservar el ovario. La laparoscopia es la vía preferida.",
  "pearl": "La torsión puede ocurrir en cualquier trimestre, pero es más frecuente en el primero.",
- "trap": "Retirar el ovario de entrada: se reserva para la necrosis establecida.",
+ "trap": "Retirar el ovario de entrada en lugar de destorcerlo.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, p. 27",
@@ -5712,18 +5712,18 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, p. 40",
-   "texto": "La OMS define la anemia durante la gestación como un valor de hemoglobina (Hb) <11 g/dL en cualquier trimestre de la gestación."
-  },
-  {
-   "donde": "Memorias UdeA 2025, p. 40",
    "texto": "de tal manera que a medida que las demandas de hierro se incrementan, la DH precede a la aparición de la anemia."
   },
   {
    "donde": "Memorias UdeA 2025, p. 44",
    "texto": "El VCM con microcitosis <80 femtolitros puede estar presente en pacientes con talasemia menor, anemia de células falciformes y betatalasemia"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 40",
+   "texto": "El CDC (por sus siglas en inglés, Centers for Disease Control and Prevention) y la ACOG (por sus siglas en inglés, The American College of Obstetricians and Gynecologists), definen la anemia como una Hb / hematocrito (Hto) <11 g/ dL / 33 % durante el primero y el tercer trimestre, y <10,5 g/dL / 32,5 % en el segundo trimestre"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: la hemoglobina no está por debajo de 11 g/dL.",
   "No: una ferritina menor de 30 ng/mL indica que falta hierro.",
@@ -5805,10 +5805,6 @@ MP_CONTENIDO.agregar({
    "texto": "Las dosis más altas, ya sea en términos de dosis individual o frecuencia, tienden a elevar los niveles circulantes de hepcidina que disminuye después de 48 horas, para reducir así la fracción de hierro absorbida en el duodeno y el yeyuno proximal al día siguiente. Esto ha llevado al respaldo de la dosificación de día alterno, de tal manera que el hierro se absorba más eficientemente. Por lo tanto, para maximizar la absorción del hierro y reducir los efectos secundarios, se recomienda administrarlo cada dos días"
   },
   {
-   "donde": "Memorias UdeA 2025, p. 40",
-   "texto": "La anemia es leve cuando la Hb se encuentra entre 10,9 – 9 g/dL"
-  },
-  {
    "donde": "Memorias UdeA 2025, p. 41",
    "texto": "Limitar el uso de las transfusiones de glóbulos rojos"
   },
@@ -5822,7 +5818,7 @@ MP_CONTENIDO.agregar({
   "No: el hierro IV se restringe al segundo y tercer trimestre.",
   "Correcta: es eficaz y adecuado para esta edad gestacional.",
   "No: el hierro IV no se usa en el primer trimestre.",
-  "No: es una anemia leve y las transfusiones se limitan."
+  "No: está asintomática y las transfusiones se limitan."
  ]
 },
 {
@@ -5901,33 +5897,41 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c170",
- "tipo": "datos",
+ "tipo": "conducta",
  "topic": "Obstetricia · Anemia en el embarazo: duración del hierro oral",
  "difficulty": "basica",
  "src": "udea_gin25",
- "vignette": "Mujer tratada con hierro oral por anemia ferropénica del embarazo. En el control, la <span class='hy'>Hb ya es normal</span>, pero la ferritina es de 18 ng/mL. Tolera bien el tratamiento y pregunta cuándo suspenderlo. ¿Cuánto debe continuar, como mínimo?",
+ "vignette": "Mujer tratada con hierro oral por anemia ferropénica del embarazo. En el control, la <span class='hy'>Hb ya es normal</span>, pero la ferritina es de 18 ng/mL. Tolera bien el tratamiento y pregunta si ya puede suspenderlo. ¿Qué le indicas?",
  "options": [
-  "1 a 2 meses",
-  "2 a 3 meses",
-  "4 a 6 meses",
-  "9 a 12 meses"
+  "Suspenderlo y reiniciar si baja la Hb",
+  "Suspenderlo y seguir solo con la dieta",
+  "Mantenerlo hasta reponer las reservas",
+  "Cambiarlo por hierro intravenoso"
  ],
  "correct": 2,
- "whyCorrect": "Al normalizarse la hemoglobina, el hierro oral se mantiene al menos 4 a 6 meses para llenar las reservas.",
+ "whyCorrect": "Al normalizarse la hemoglobina, el hierro oral se mantiene hasta llenar las reservas: con ferritina de 18 ng/mL todavía falta.",
  "pearl": "La meta aproximada es una ferritina de 50 ng/mL y una saturación de transferrina de 30 %.",
  "trap": "Suspender el hierro apenas se corrige la hemoglobina.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, p. 45",
-   "texto": "Después de la normalización de los niveles de Hb, el hierro oral debe continuarse durante al menos 4 a 6 meses hasta que se alcance un nivel objetivo de ferritina de aproximadamente 50 μg/L y una saturación de transferrina de al menos 30 %"
+   "texto": "Después de la normalización de los niveles de Hb, el hierro oral debe continuarse"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 45",
+   "texto": "hasta que se alcance un nivel objetivo de ferritina de aproximadamente 50 μg/L y una saturación de transferrina de al menos 30 %"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 45",
+   "texto": "Las indicaciones para la terapia con hierro intravenoso incluyen: gestación >14 semanas, la ADH grave (Hb <7 g/ dL), intolerancia o falta de respuesta al hierro vía oral"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: no alcanza para llenar las reservas.",
-  "No: no alcanza para llenar las reservas.",
-  "Correcta: es el tiempo mínimo recomendado.",
-  "No: supera el mínimo recomendado."
+  "No: la hemoglobina normal no indica que las reservas estén llenas.",
+  "No: las reservas siguen bajas y el tratamiento no ha terminado.",
+  "Correcta: además de corregir la anemia hay que llenar las reservas.",
+  "No: tolera el hierro oral y ya no tiene anemia."
  ]
 },
 {
@@ -6265,7 +6269,7 @@ MP_CONTENIDO.agregar({
   "Metotrexato en dosis única",
   "Salpingostomía laparoscópica",
   "Una β-hCG de control en 4 semanas",
-  "β-hCG cada 48 horas"
+  "Vigilancia con β-hCG seriada"
  ],
  "correct": 3,
  "whyCorrect": "Cumple los criterios de manejo expectante: asintomática, β-hCG menor de 1.000 y en descenso, masa menor de 3 cm, sin actividad cardíaca y con acceso a control.",
@@ -6279,18 +6283,14 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 55",
    "texto": "Las cirugías como salpingectomía o salpingostomía (tratamiento para los ectópicos ubicados en la trompa de Falopio), se realizan en pacientes inestables o con contraindicaciones o fallas del tratamiento médico."
-  },
-  {
-   "donde": "Memorias UdeA 2025, p. 55",
-   "texto": "Si los niveles de β-hCG disminuyen, considere el manejo expectante ante una posible pérdida gestacional, con controles de β-hCG cada 48 horas hasta que sean indetectables (<5 mUI/mL)."
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: cumple los criterios para no tratar.",
   "No: no hay rotura ni progresión.",
-  "No: los controles se hacen cada 48 horas hasta que sea indetectable.",
-  "Correcta: cumple todos los criterios."
+  "No: un solo control tardío no vigila el descenso.",
+  "Correcta: cumple los criterios y puede asistir a controles."
  ]
 },
 {
@@ -6886,7 +6886,7 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: primero se intenta la reanimación.",
-  "No: se indica suspender la oxitocina, no reducirla, y el oxígeno no es de rutina.",
+  "No: el oxígeno no es de rutina y no incluye el cambio de posición.",
   "No: no corrige la causa.",
   "Correcta: corrige lo reversible."
  ]
@@ -6987,8 +6987,8 @@ MP_CONTENIDO.agregar({
   "Volver a casa con signos de alarma"
  ],
  "correct": 3,
- "whyCorrect": "Está en fase latente. Si todo está bien, se evita hospitalizar antes de los 6 cm, porque el ingreso temprano aumenta las intervenciones innecesarias.",
- "pearl": "Se hospitaliza antes si hay una enfermedad por vigilar, un riesgo social o una inducción.",
+ "whyCorrect": "Con 3 cm y contracciones irregulares todavía no requiere ingreso. Con monitoreo normal y fácil acceso, vuelve a casa con signos de alarma: el ingreso temprano aumenta las intervenciones innecesarias.",
+ "pearl": "Una enfermedad por vigilar, un riesgo social o una inducción justifican hospitalizarla.",
  "trap": "Diagnosticar un parto detenido durante la fase latente.",
  "cita": [
   {
@@ -6997,18 +6997,18 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, p. 214",
-   "texto": "para fines prácticos se considera que el inicio del trabajo de parto se da cuando se presentan contracciones regulares asociadas a cambios cervicales como acortamiento, reblandecimiento y dilatación no mayor de 5 cm; esta es la definición de fase latente"
+   "texto": "para fines prácticos se considera que el inicio del trabajo de parto se da cuando se presentan contracciones regulares asociadas a cambios cervicales"
   },
   {
-   "donde": "Memorias UdeA 2025, p. 218",
-   "texto": "no existe un patrón que permita establecer criterios unificados acerca de las anormalidades de la fase latente y en consecuencia no es factible generar un algoritmo de manejo derivado; razón principal por la cual se debe evitar la admisión hospitalaria antes de que la mujer se encuentre en la fase activa, dilatación igual o mayor a 6 cm, excepto en casos en que sea necesario vigilancia de morbilidad materna o fetal, condición social que requiera aseguramiento o en mujeres en el contexto de una inducción de parto farmacológico."
+   "donde": "Memorias UdeA 2025, p. 214",
+   "texto": "excepto en casos en que sea necesario vigilancia de morbilidad materna o fetal, condición social que requiera aseguramiento o en mujeres en el contexto de una inducción de parto farmacológico."
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: interviene un proceso normal.",
   "No: interviene un proceso normal.",
-  "No: sin enfermedad ni riesgo social, se evita ingresarla antes de la fase activa.",
+  "No: sin riesgo y viviendo cerca, no necesita quedarse hospitalizada.",
   "Correcta: es de bajo riesgo y tiene fácil acceso."
  ]
 },
@@ -7065,7 +7065,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Trabajo de parto: dilatación detenida pese a la oxitocina",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Gestante de 41 semanas en parto activo. A las 8:00 tenía 6 cm y le rompieron la bolsa. Desde entonces recibe oxitocina con aumentos progresivos, sin lograr una dinámica regular. <span class='hy'>A las 14:00 sigue en 6 cm</span>. La frecuencia fetal es tranquilizadora. ¿Qué le propones?",
+ "vignette": "Gestante de 41 semanas en parto activo. A las 8:00 tenía 7 cm y le rompieron la bolsa. Desde entonces recibe oxitocina con aumentos progresivos, sin lograr una dinámica regular. <span class='hy'>A las 14:00 sigue en 7 cm</span>. La frecuencia fetal es tranquilizadora. ¿Qué le propones?",
  "options": [
   "Otras 2 horas de oxitocina y reevaluar",
   "Parto instrumentado con vacuum",
@@ -7075,15 +7075,11 @@ MP_CONTENIDO.agregar({
  "correct": 2,
  "whyCorrect": "Sin progreso de 1 cm en 6 horas, con oxitocina y membranas rotas, se diagnostica detención de la fase activa y se propone cesárea.",
  "pearl": "Antes de este diagnóstico hay que haber usado oxitocina y roto las membranas.",
- "trap": "Aplicar este criterio antes de los 6 cm.",
+ "trap": "Aplicar este criterio durante la fase latente.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, tabla 1",
    "texto": "No progresión al menos de 1 cm de dilatación en un periodo de 6 horas con dinámica uterina irregular, uso de oxitocina y membranas ovulares rotas"
-  },
-  {
-   "donde": "Memorias UdeA 2025, etapas del trabajo de parto, p. 214",
-   "texto": "La fase activa inicia, teóricamente, en el momento en que la mujer alcanza la dilatación cervical de 6 cm"
   },
   {
    "donde": "Memorias UdeA 2025, etapas del trabajo de parto, p. 214",
@@ -7108,7 +7104,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Trabajo de parto: expulsivo con analgesia epidural",
  "difficulty": "avanzada",
  "src": "udea_gin25",
- "vignette": "Primípara con <span class='hy'>analgesia epidural</span> que lleva <span class='hy'>3 horas y 10 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien. ¿Qué haces?",
+ "vignette": "Primípara con analgesia epidural que lleva <span class='hy'>1 hora y 30 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien. ¿Qué haces?",
  "options": [
   "Cesárea",
   "Continuar el pujo y reevaluar",
@@ -7116,14 +7112,10 @@ MP_CONTENIDO.agregar({
   "Episiotomía mediolateral"
  ],
  "correct": 1,
- "whyCorrect": "En la primípara el límite es de 3 horas y se agrega 1 hora si tiene analgesia epidural. Aún no es un expulsivo prolongado y hay descenso.",
- "pearl": "En la multípara el límite es de 2 horas, o 3 con analgesia.",
- "trap": "Aplicar el límite de 3 horas sin tener en cuenta la analgesia.",
+ "whyCorrect": "En la primípara el límite del expulsivo es de 3 horas. Lleva mucho menos, el feto desciende y el monitoreo es normal: se continúa el pujo y se reevalúa.",
+ "pearl": "En la multípara el límite es de 2 horas.",
+ "trap": "Indicar cesárea antes de cumplir el tiempo cuando hay descenso y bienestar fetal.",
  "cita": [
-  {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 217",
-   "texto": "Primíparas: 3 horas. -! Multíparas: 2 horas. *a cada subgrupo se le debe adicionar 1 hora, si la mujer se encuentra bajo analgesia obstétrica."
-  },
   {
    "donde": "Memorias UdeA 2025, tabla 1, p. 217",
    "texto": "Evaluar posibilidad de realizar parto instrumentado: estación +2 o mayor"
@@ -7131,6 +7123,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, lesiones obstétricas del esfínter anal: episiotomía, p. 201",
    "texto": "la recomendación actual apoyada por la FIGO es su restricción para casos seleccionados en lugar de la episiotomía rutinaria"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 1, p. 217",
+   "texto": "Primíparas: 3 horas. -! Multíparas: 2 horas."
   }
  ],
  "verificado": "2026-12-29",
@@ -7668,13 +7664,13 @@ MP_CONTENIDO.agregar({
  "options": [
   "Cefazolina más metronidazol",
   "Ampicilina más gentamicina",
-  "Cefazolina",
+  "Metronidazol",
   "Clindamicina en dosis única"
  ],
  "correct": 0,
  "whyCorrect": "Los desgarros de tercer y cuarto grado se tratan como heridas contaminadas y llevan profilaxis: una cefalosporina de segunda generación o cefazolina más metronidazol.",
  "pearl": "Otra opción es una cefalosporina de segunda generación, como la cefoxitina.",
- "trap": "Formular cefazolina y olvidar el metronidazol.",
+ "trap": "Dar metronidazol solo y omitir la cefazolina.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, OASIS",
@@ -7693,7 +7689,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "Correcta: es uno de los esquemas recomendados.",
   "No: no figura entre los esquemas recomendados.",
-  "No: la cefazolina se indica junto con metronidazol.",
+  "No: se indica junto con cefazolina, no solo.",
   "No: se reserva para la alergia a penicilina."
  ]
 },
@@ -7836,7 +7832,7 @@ MP_CONTENIDO.agregar({
  "topic": "Ginecología · Incontinencia de urgencia: presión arterial sin control",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Mujer de 59 años que pierde orina antes de alcanzar el baño, pese a 3 meses de terapia conductual. No tiene glaucoma ni retención. Su PA sigue en <span class='hy'>178/108 mmHg</span> y están ajustando el tratamiento. ¿Qué medicamento para la vejiga puede empezar?",
+ "vignette": "Mujer de 59 años que pierde orina antes de alcanzar el baño, pese a 3 meses de terapia conductual. No tiene glaucoma ni retención. Su PA sigue en <span class='hy'>186/114 mmHg</span> y están ajustando el tratamiento. ¿Qué medicamento para la vejiga puede empezar?",
  "options": [
   "Solifenacina",
   "Mirabegrón",
@@ -8273,24 +8269,16 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Pareja con 14 meses de infertilidad. La evaluación de ella es normal. El espermograma de él, tomado con 3 días de abstinencia, muestra <span class='hy'>9 millones de espermatozoides/mL</span>. Él no tiene antecedentes de importancia. ¿Qué sigue?",
  "options": [
-  "Repetirlo al cabo de un mes",
+  "Repetir el espermograma",
   "Biopsia testicular",
   "Iniciar inseminación intrauterina",
   "Diagnosticar infertilidad inexplicada"
  ],
  "correct": 0,
- "whyCorrect": "Con 9 millones/mL hay oligozoospermia, pero el resultado se confirma con otra muestra un mes después.",
+ "whyCorrect": "Un espermograma alterado se confirma con una segunda muestra antes de decidir.",
  "pearl": "El factor masculino interviene hasta en la mitad de los casos.",
  "trap": "Definir un factor masculino con una sola muestra.",
  "cita": [
-  {
-   "donde": "Memorias UdeA 2025, Infertilidad",
-   "texto": "van a requerir una segunda evaluación después de un mes de la primera muestra, antes de tomar la decisión"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Infertilidad, p. 171",
-   "texto": "Concentración 15 millones de espermatozoides/mL (menos de esto indica oligozoospermia)"
-  },
   {
    "donde": "Memorias UdeA 2025, Infertilidad, p. 170",
    "texto": "Además, 20 % de los casos pueden tener causas combinadas con afectación simultánea del factor masculino, por lo que en general se considera que hasta el 50 % de los casos requieren intervención a este nivel"
@@ -8298,6 +8286,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Infertilidad, p. 167",
    "texto": "El otro 15 % de los casos se describe como “infertilidad inexplicada” (8), cuando después de toda esta evaluación no se encuentran resultados anormales."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Infertilidad",
+   "texto": "En algunos casos, los espermogramas inicialmente alterados van a requerir una segunda evaluación"
   }
  ],
  "verificado": "2026-12-29",
@@ -8349,7 +8341,7 @@ MP_CONTENIDO.agregar({
  "topic": "Ginecología · Sangrado posmenopáusico: endometrio delgado",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer de 57 años, sin menstruación desde los 51. Tuvo <span class='hy'>un solo sangrado escaso</span> hace una semana, que cedió sin tratamiento. No toma hormonas ni tiene factores de riesgo. El cuello es normal y el endometrio mide 3 mm en la ecografía transvaginal. ¿Qué haces?",
+ "vignette": "Mujer de 57 años, sin menstruación desde los 51. Tuvo <span class='hy'>un solo sangrado escaso</span> hace una semana, que cedió sin tratamiento. No toma hormonas ni tiene factores de riesgo. El cuello es normal. La ecografía transvaginal muestra todo el endometrio, que mide 3 mm, y ella puede volver a control. ¿Qué haces?",
  "options": [
   "Vigilar sin tomar biopsia",
   "Biopsia con cureta de Pipelle",
@@ -8357,7 +8349,7 @@ MP_CONTENIDO.agregar({
   "Histeroscopia diagnóstica"
  ],
  "correct": 0,
- "whyCorrect": "Con un episodio único y escaso, endometrio de hasta 4 mm y sin factores de riesgo, basta la vigilancia. El valor predictivo negativo es cercano a 99 %.",
+ "whyCorrect": "Con un episodio único y escaso, endometrio visto completo de hasta 4 mm y sin factores de riesgo, basta la vigilancia.",
  "pearl": "Si vuelve a sangrar, esa seguridad se pierde y hay que tomar biopsia.",
  "trap": "Tomar biopsia a todas sin mirar el riesgo ni el grosor endometrial.",
  "cita": [
@@ -8366,15 +8358,11 @@ MP_CONTENIDO.agregar({
    "texto": "si la paciente ha presentado un episodio único de escaso volumen autolimitado, y adicionalmente en la evaluación ecográfica tiene un grosor endometrial de hasta 4 mm, sólo requiere vigilancia"
   },
   {
-   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 158",
-   "texto": "grosores endometriales menores a 3, 4 o 5 mm tienen un valor predictivo negativo muy alto mayor cercanos al 99 % para descartar cáncer de endometrio."
-  },
-  {
    "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 159",
    "texto": "sólo aplica para mujeres con endometrio de hasta 4 mm y con HUA posmenopáusica en episodios iniciales, no recurrentes ni persistentes"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: es de bajo riesgo y el endometrio es delgado.",
   "No: con este perfil no es necesaria.",
@@ -8396,7 +8384,7 @@ MP_CONTENIDO.agregar({
   "Citología cervical y control"
  ],
  "correct": 2,
- "whyCorrect": "La ecografía sola basta para un primer episodio que no se repite. Si el sangrado recurre, se toma biopsia aunque el endometrio mida 4 mm o menos.",
+ "whyCorrect": "El sangrado recurrente obliga a tomar biopsia, aunque el endometrio mida 4 mm o menos.",
  "pearl": "Aunque es poco frecuente, puede haber cáncer sobre un endometrio atrófico.",
  "trap": "Confiar otra vez en el grosor cuando el sangrado ya es recurrente.",
  "cita": [
@@ -8513,17 +8501,13 @@ MP_CONTENIDO.agregar({
   "Vigilancia clínica"
  ],
  "correct": 3,
- "whyCorrect": "El umbral de 4 mm se usa en mujeres con sangrado. Sin sangrado, no se ha demostrado un grosor que justifique biopsia indiscriminada.",
+ "whyCorrect": "Sin sangrado, no se ha demostrado un grosor que justifique biopsia indiscriminada.",
  "pearl": "Explícale que debe consultar si presenta cualquier sangrado.",
- "trap": "Aplicar el punto de corte de 4 mm a una mujer sin síntomas.",
+ "trap": "Biopsiar solo por el grosor a una mujer sin síntomas.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Sangrado posmenopáusico",
    "texto": "Tampoco se ha demostrado que en pacientes posmenopáusicas sin sangrado exista una medida de endometrio que justifique realizar biopsia indiscriminadamente"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 158",
-   "texto": "Debido a esto la ACOG ha recomendado utilizar la ecografía transvaginal como evaluación inicial apropiada para pacientes con sangrado uterino posmenopáusico, y en aquellas que tengan un endometrio ≤4 mm omitir toma de muestras de endometrio debido a un valor predictivo negativo 99 % para cáncer de endometrio."
   },
   {
    "donde": "Memorias UdeA 2025, Sangrado posmenopáusico, p. 162",
@@ -8532,7 +8516,7 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: el umbral de 4 mm es para mujeres con sangrado.",
+  "No: sin sangrado no se ha demostrado un grosor que la justifique.",
   "No: no hay sangrado ni una lesión focal.",
   "No: no hay sangrado ni una enfermedad demostrada.",
   "Correcta: sin sangrado, el grosor aislado no obliga a biopsia."
@@ -8771,7 +8755,7 @@ MP_CONTENIDO.agregar({
   "Pedir ecografía transvaginal"
  ],
  "correct": 3,
- "whyCorrect": "El sangrado vaginal sin explicación es una contraindicación. Se empieza por la ecografía transvaginal. Hay que descartar cáncer de endometrio antes de formular hormonas.",
+ "whyCorrect": "El sangrado vaginal sin explicación contraindica la terapia. Se empieza por la ecografía transvaginal y, como el sangrado se repitió, también hace falta biopsia de endometrio antes de pensar en hormonas.",
  "pearl": "La terapia hormonal conlleva riesgo de ataque cerebrovascular, enfermedad cardiovascular, cáncer de mama y tromboembolia venosa.",
  "trap": "Atribuir el sangrado a la menopausia y tratarlo con hormonas.",
  "cita": [
@@ -8794,6 +8778,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 158",
    "texto": "Debido a esto la ACOG ha recomendado utilizar la ecografía transvaginal como evaluación inicial apropiada para pacientes con sangrado uterino posmenopáusico"
+  },
+  {
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 163",
+   "texto": "En cualquier otro caso, el sangrado abundante, recurrente o persistente, o en caso de grosor endometrial mayor de 4 mm o no evaluable, por el riesgo significativo de cáncer de endometrio requiere biopsia de endometrio para descartarlo o confirmarlo."
   }
  ],
  "verificado": "2026-12-29",
@@ -8801,7 +8789,7 @@ MP_CONTENIDO.agregar({
   "No: el sangrado sin explicación la contraindica.",
   "No: ya lleva 6 años sin menstruar.",
   "No: el sangrado sin explicación contraindica la terapia.",
-  "Correcta: es la evaluación inicial del sangrado posmenopáusico."
+  "Correcta: es el primer paso para estudiar el sangrado."
  ]
 },
 {
@@ -9226,7 +9214,7 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "El dispositivo de cobre es el método más eficaz, sirve hasta las 120 horas y no pierde eficacia con la obesidad.",
  "pearl": "Si no lo acepta, la alternativa es el ulipristal, también hasta las 120 horas.",
- "trap": "Dar levonorgestrel fuera de tiempo y a una mujer con obesidad.",
+ "trap": "Dar levonorgestrel a una mujer con obesidad que pide el método más eficaz.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales",
@@ -9238,22 +9226,14 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 82",
-   "texto": "Levonorgestrel (LNG): Una dosis única de 1,5 mg, aprobado por la FDA dentro de las 72 horas posteriores a la relación sexual (27). Varios estudios han demostrado que su eficacia anticonceptiva se mantiene hasta las 96 horas, siendo ésta una recomendación off label"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 82",
-   "texto": "Método Yuzpe: Dosis altas de ACOs (100 μg de etinilestradiol y 0,5 mg de levonorgestrel), seguidas de una segunda dosis 12 horas después, dentro de las primeras 72 horas posterior al coito."
-  },
-  {
-   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 82",
    "texto": "DIU-Cu: Es altamente efectivo hasta 120 horas después de una relación sexual sin protección"
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: está fuera de tiempo y la obesidad reduce su eficacia.",
+  "No: es menos eficaz que el cobre y la obesidad reduce su efecto.",
   "Correcta: es el más eficaz y está dentro de las 120 horas.",
-  "No: solo se usa hasta las 72 horas.",
+  "No: es menos eficaz que el dispositivo de cobre.",
   "No: sirve en este plazo, pero es menos eficaz que el cobre."
  ]
 },

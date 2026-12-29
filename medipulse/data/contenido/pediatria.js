@@ -6791,17 +6791,13 @@ MP_CONTENIDO.agregar({
   "Cambiar a propiltiouracilo"
  ],
  "correct": 0,
- "whyCorrect": "Con menos de 500 neutrófilos/mm³ se contraindica continuar el medicamento. Entre 500 y 1.000 se reduce la dosis a la mitad.",
+ "whyCorrect": "Con menos de 500 neutrófilos/mm³ se contraindica continuar el medicamento.",
  "pearl": "El exantema y las artralgias son más frecuentes, suelen ser transitorios y no obligan a suspenderlo.",
- "trap": "Tratar igual todos los grados de neutropenia.",
+ "trap": "Tratar la neutropenia grave con un simple ajuste de dosis.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes",
    "texto": "En caso de neutropenia grave (recuento de neutrófilos totales menores de 500/mm3), si se contraindica la continuación de la terapia"
-  },
-  {
-   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
-   "texto": "Cuando el recuento de neutrófilos está entre 500 y 1.000/ mm3 se debe reducir la dosis un 50 %."
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
@@ -6812,10 +6808,10 @@ MP_CONTENIDO.agregar({
    "texto": "El uso de propiltiouracilo está contraindicado en niños por riesgo de hepatotoxicidad grave"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: la neutropenia grave contraindica continuarlo.",
-  "No: corresponde a 500 a 1.000 neutrófilos.",
+  "No: con neutropenia grave hay que suspenderlo, no bajar la dosis.",
   "No: con este recuento se contraindica continuarlo.",
   "No: está contraindicado en niños."
  ]
@@ -6834,8 +6830,8 @@ MP_CONTENIDO.agregar({
   "Metimazol en dosis menor"
  ],
  "correct": 1,
- "whyCorrect": "La cirugía se indica en menores de 5 años, en quienes el yodo radiactivo está contraindicado. También se prefiere con bocio mayor de 80 g, compresión u orbitopatía activa y grave.",
- "pearl": "El yodo radiactivo se usa en mayores de 5 años sin bocio gigante ni orbitopatía activa.",
+ "whyCorrect": "A los 4 años el yodo radiactivo está contraindicado, así que la opción definitiva es la cirugía.",
+ "pearl": "También se opera con bocio mayor de 80 g, compresión u orbitopatía activa y grave.",
  "trap": "Elegir yodo radiactivo sin tener en cuenta la edad.",
  "cita": [
   {
@@ -6848,14 +6844,10 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
-   "texto": "El yodo radioactivo tiene como objetivo generar hipotiroidismo definitivo y se indica en mayores de 5 años"
-  },
-  {
-   "donde": "Memorias de Pediatría UdeA 2026, Patología tiroidea en niños y adolescentes, p. 17",
    "texto": "La cirugía se indica en menores de 5 años (en quienes se contraindica el uso de yodo radioactivo), bocio gigante (mayor de 80 gr) o compresivo y en orbitopatía activa y severa."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: está contraindicado a esta edad.",
   "Correcta: es la opción definitiva a esta edad.",
@@ -6994,11 +6986,15 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: fenobarbital, p. 30",
    "texto": "Agonista gabaérgico, prolonga la apertura de canales de cloro"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
+   "texto": "Temblor fino en manos. Trombocitopenia e inhibición de la agregación plaquetaria. Teratogénesis."
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es una de las opciones para este síndrome.",
+  "No: es una opción para este síndrome, aunque es teratógeno.",
   "No: es una de las opciones para este síndrome.",
   "Correcta: bloquea los canales de sodio.",
   "No: actúa sobre el sistema GABA."
@@ -7048,7 +7044,7 @@ MP_CONTENIDO.agregar({
   "Correcta: puede agravar el ánimo y aumentar el riesgo suicida.",
   "No: se destacan hiponatremia y reacciones cutáneas graves.",
   "No: se destacan mareo y, muy raro, bloqueo AV.",
-  "No: se destacan toxicidad hepática y trombocitopenia."
+  "No: se destacan toxicidad hepática, trombocitopenia y teratogenicidad."
  ]
 },
 {
@@ -7230,7 +7226,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "En la primera infancia, de 1 a 5 años, la TSH se mide cada año.",
- "pearl": "A los 2 a 3 años también se hace tamizaje de enfermedad celíaca.",
+ "pearl": "Al pasar de lactante a preescolar, el control pasa de semestral a anual.",
  "trap": "Aplicar a una preescolar el intervalo del lactante.",
  "cita": [
   {
@@ -7240,13 +7236,9 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 63",
    "texto": "6 - 12 meses: Evaluación fonoaudiológica y perfil tiroideo (TSH y T4​libre). Cada 1 − 2 meses (0 − 6m). Semestral (6 − 12m)."
-  },
-  {
-   "donde": "Memorias de Pediatría UdeA 2026, Seguimiento integral del niño y la niña con síndrome de Down, p. 63",
-   "texto": "Tamizaje para enfermedad celíaca (2 − 3 años)"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: el control semestral es del lactante.",
   "Correcta: es la frecuencia en la primera infancia.",
