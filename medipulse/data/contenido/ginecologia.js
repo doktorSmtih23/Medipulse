@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": 4,
@@ -5326,10 +5326,10 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, p. 12",
-   "texto": "La arreflexia aparece con niveles >10 mEq/L, la depresión respiratoria con niveles >13 mEq/L; el paro cardíaco"
+   "texto": "La arreflexia aparece con niveles >10 mEq/L, la depresión respiratoria con niveles >13 mEq/L; el paro cardíaco aparece con niveles cercanos a 25 mEq/L"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: esos signos ya indican toxicidad y no se piden niveles de rutina.",
   "Correcta: retira el magnesio y antagoniza su efecto.",
@@ -5442,12 +5442,12 @@ MP_CONTENIDO.agregar({
    "texto": "Sólo indicado si han fracasado los otros tratamientos ya que es fetotóxico por acúmulo de cianida si se utiliza más de 4 horas. Por lo tanto, se trata de un agente de último recurso"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: está contraindicado en la falla cardíaca congestiva.",
   "No: causa taquicardia y se evita en la cardiopatía.",
   "No: se reserva para cuando fracasan los demás.",
-  "Correcta: baja la presión y alivia la congestión."
+  "Correcta: es una buena opción cuando hay edema pulmonar."
  ]
 },
 {
@@ -5524,9 +5524,9 @@ MP_CONTENIDO.agregar({
    "texto": "lo que demuestra que la correcta utilización de estas imágenes diagnósticas tiene mejores desenlaces sobre el bienestar del binomio que las complicaciones quirúrgicas que podrían darse en caso de omisión o retraso en el diagnóstico"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: la demora favorece la perforación.",
+  "No: aplaza el diagnóstico, y pasarlo por alto aumenta las complicaciones.",
   "No: el manejo solo con antibiótico tiene más complicaciones.",
   "Correcta: aclara el diagnóstico sin demora.",
   "No: hay un estudio adecuado disponible ahora."
@@ -5571,10 +5571,10 @@ MP_CONTENIDO.agregar({
    "texto": "Semana 16 - 25 250 - 280 Discapacidad intelectual severa"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: a su edad se describen desde 60 mGy.",
-  "No: también se describen efectos entre las semanas 16 y 25.",
+  "No: entre las semanas 8 y 15 se describen efectos desde 60 mGy.",
   "No: se describe desde 60 mGy entre las semanas 8 y 15.",
   "No: ese efecto es de antes de la implantación y desde 50 mGy."
  ]
@@ -5622,7 +5622,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Gestante de 27 semanas con cólico renal izquierdo, <span class='hy'>T 39 °C y piuria</span>. La ecografía muestra hidronefrosis por un <span class='hy'>cálculo ureteral obstructivo</span>. Ya recibe líquidos y antibiótico IV. ¿Qué más necesita?",
  "options": [
-  "Tamsulosina y esperar la expulsión",
+  "Analgesia y esperar la expulsión",
   "Derivación de la vía urinaria",
   "Litotricia extracorpórea",
   "Nefrolitotomía percutánea"
@@ -5645,9 +5645,9 @@ MP_CONTENIDO.agregar({
    "texto": "Como en los casos anteriores, la ecografía es la modalidad diagnóstica de primera línea debido a su seguridad y ausencia de radiación ionizante (20). En esos casos donde la ecografía no es concluyente, la resonancia magnética puede ser una alternativa útil."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es para el cálculo sin infección.",
+  "No: ese manejo conservador es para pacientes sin infección.",
   "Correcta: drena la orina infectada.",
   "No: está contraindicada en el embarazo.",
   "No: está contraindicada en el embarazo."
@@ -5659,7 +5659,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Abdomen agudo en la gestante: torsión anexial",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Gestante de 9 semanas con dolor súbito e intenso en la fosa ilíaca derecha y vómito. La ecografía muestra embrión vivo intrauterino y <span class='hy'>ovario derecho de 8 cm con flujo disminuido</span>. Está estable. ¿Qué haces?",
+ "vignette": "Gestante de 9 semanas con dolor súbito e intenso en la fosa ilíaca derecha y vómito. La ecografía muestra embrión vivo intrauterino y <span class='hy'>ovario derecho de 8 cm con un quiste y flujo disminuido</span>. Está estable. ¿Qué haces?",
  "options": [
   "Analgesia y ecografía en 48 horas",
   "Laparoscopia para destorcer el anexo",
@@ -5680,11 +5680,11 @@ MP_CONTENIDO.agregar({
    "texto": "requiere intervención quirúrgica urgente para destorcer el anexo y preservar la función ovárica. La laparoscopia es el método preferido. En casos donde la necrosis ovárica ya ha ocurrido, puede ser necesario realizar una ooforectomía unilateral (24)."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: la demora lleva a necrosis.",
   "Correcta: restablece el flujo y conserva el ovario.",
-  "No: no corrige la torsión.",
+  "No: no destuerce el anexo.",
   "No: primero se intenta conservar el ovario."
  ]
 },
@@ -5737,12 +5737,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Anemia en el embarazo: ferritina con inflamación",
  "difficulty": "avanzada",
  "src": "udea_gin25",
- "vignette": "Gestante de 22 semanas con <span class='hy'>artritis reumatoide activa</span>. Hb 9,2 g/dL, <span class='hy'>ferritina 64 ng/mL, saturación de transferrina 11 %</span> y proteína C reactiva muy alta. Vitamina B12, folato y creatinina normales. ¿Cómo interpretas el estudio?",
+ "vignette": "Gestante de 22 semanas con <span class='hy'>artritis reumatoide activa</span>. Hb 9,2 g/dL, <span class='hy'>ferritina 64 ng/mL, saturación de transferrina 11 %</span> y proteína C reactiva muy alta. Vitamina B12, folato y creatinina normales. ¿Cómo está el hierro de esta paciente?",
  "options": [
-  "Tiene deficiencia absoluta de hierro",
-  "Tiene reservas de hierro suficientes",
-  "Tiene anemia de la inflamación",
-  "Tiene anemia dilucional del embarazo"
+  "Deficiencia absoluta de hierro",
+  "Deficiencia funcional de hierro",
+  "Anemia dilucional del embarazo",
+  "Hierro no valorable por ahora"
  ],
  "correct": 0,
  "whyCorrect": "La ferritina sube con la inflamación. En ese contexto, un valor menor de 100 ng/mL ya indica deficiencia absoluta de hierro, y la saturación baja lo apoya.",
@@ -5760,14 +5760,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 43",
    "texto": "Los puntos de corte para el diagnóstico son <16 % en ausencia de inflamación y <20 % con inflamación."
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 40",
+   "texto": "La deficiencia funcional ocurre debido a la inadecuada entrega del hierro a la medula ósea a pesar de reservas suficientes (ferritina normal o elevada)"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "Correcta: 64 ng/mL es bajo si hay inflamación.",
-  "No: la inflamación eleva la ferritina y oculta el déficit.",
-  "No: la ferritina menor de 100 muestra que también falta hierro.",
-  "No: una saturación menor de 20 % con inflamación indica falta de hierro."
+  "Correcta: con inflamación, una ferritina menor de 100 ng/mL lo indica.",
+  "No: esa forma cursa con reservas suficientes, y aquí la ferritina menor de 100 indica que faltan.",
+  "No: la saturación menor de 20 % con inflamación indica falta de hierro.",
+  "No: con inflamación hay un corte de ferritina propio, de 100 ng/mL."
  ]
 },
 {
@@ -5807,9 +5811,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 41",
    "texto": "Limitar el uso de las transfusiones de glóbulos rojos"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 44",
+   "texto": "La eficacia del hierro oral aumenta cuando se toma por la mañana después de un ayuno nocturno, con una dosis única diaria, o cada dos días"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: el hierro IV se restringe al segundo y tercer trimestre.",
   "Correcta: es eficaz y adecuado para esta edad gestacional.",
@@ -5875,15 +5883,15 @@ MP_CONTENIDO.agregar({
  "trap": "Olvidar sumar el hierro de las reservas.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, p. 46",
-   "texto": "x (Hb objetivo – Hb real en g/dL) x 2,4 + hierro reservas (500 a 1.000 mg ó 10-15 mg/kg)"
-  },
-  {
    "donde": "Memorias UdeA 2025, p. 47",
    "texto": "La dosis más alta se determina por el peso de la paciente en 20 mg/kg, y no debe ser mayor. Adicionalmente cada dosis no debe exceder 1,000 mg"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 46",
+   "texto": "Las prácticas actuales utilizan la fórmula de Ganzoni: Déficit de hierro (mg) = peso corporal * (kg) x (Hb objetivo – Hb real en g/dL) x 2,4 + hierro reservas (500 a 1.000 mg ó 10-15 mg/kg). *Peso ideal pregestacional"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: falta sumar las reservas.",
   "No: omite el factor 2,4.",
@@ -5955,9 +5963,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 55",
    "texto": "Las cirugías como salpingectomía o salpingostomía (tratamiento para los ectópicos ubicados en la trompa de Falopio), se realizan en pacientes inestables o con contraindicaciones o fallas del tratamiento médico."
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3: contraindicación absoluta del metotrexato, p. 56",
+   "texto": "Embarazo intrauterino"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: podría dañar un embarazo viable.",
   "Correcta: la tendencia orienta el diagnóstico.",
@@ -6029,9 +6041,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, tabla 2, p. 53",
    "texto": "Embarazo intrauterino de viabilidad incierta Saco gestacional presente, sin presencia de embrión con actividad cardiaca y sin cumplimiento de criterios para pérdida gestacional."
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3: contraindicación absoluta del metotrexato, p. 56",
+   "texto": "Embarazo intrauterino"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: todavía no hay criterios de pérdida.",
   "No: podría interrumpir un embarazo viable.",
@@ -6210,10 +6226,6 @@ MP_CONTENIDO.agregar({
    "texto": "La laparoscopia es la aproximación quirúrgica preferida en pacientes estables hemodinámicamente"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 3, p. 56",
-   "texto": "Contraindicaciones relativas Embarazo intrauterino Actividad cardiaca presente Evidencia de inmunodeﬁciencia β-hCG inicial >5.000 mUI/mL Anemia moderada a grave, leucopenia o trombocitopenia Tamaño del embarazo >4 cm en imagen ecográﬁca"
-  },
-  {
    "donde": "Memorias UdeA 2025, p. 59",
    "texto": "El manejo expectante se considera en pacientes con niveles de β-hCG <1.000 mUI/mL y en descenso, masa anexial menor a 3 cm o no detectada, asintomáticas, sin actividad cardiaca fetal, sin rotura tubárica, y con acceso adecuado al seguimiento y cuidado médicos (1)."
   },
@@ -6224,11 +6236,27 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 56",
    "texto": "incompleta del producto de la concepción con persistencia del trofoblasto y recurrencia de los síntomas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3: contraindicaciones relativas del metotrexato, p. 56",
+   "texto": "Actividad cardiaca presente"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3: contraindicaciones relativas del metotrexato, p. 56",
+   "texto": "β-hCG inicial >5.000 mUI/mL"
+  },
+  {
+   "donde": "Memorias UdeA 2025, tabla 3: contraindicaciones relativas del metotrexato, p. 56",
+   "texto": "Tamaño del embarazo >4 cm en imagen ecográﬁca"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 55",
+   "texto": "Las cirugías como salpingectomía o salpingostomía (tratamiento para los ectópicos ubicados en la trompa de Falopio), se realizan en pacientes inestables o con contraindicaciones o fallas del tratamiento médico."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "Correcta: el metotrexato tiene alta probabilidad de fallar.",
+  "Correcta: está estable y el metotrexato tiene tres contraindicaciones relativas.",
   "No: tiene tres contraindicaciones relativas.",
   "No: la β-hCG es alta y hay actividad cardíaca.",
   "No: está estable y puede operarse por laparoscopia."
@@ -6240,7 +6268,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Embarazo ectópico: candidata a manejo expectante",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Mujer asintomática y estable con masa anexial de 1,8 cm, sin actividad cardíaca ni líquido libre. La β-hCG <span class='hy'>bajó de 720 a 510 mUI/mL en 48 horas</span>. Vive cerca del hospital y puede asistir a controles. ¿Qué opción evita un tratamiento innecesario?",
+ "vignette": "Mujer asintomática y estable con masa anexial de 1,8 cm, sin actividad cardíaca ni líquido libre. La β-hCG <span class='hy'>bajó de 720 a 510 mUI/mL en 48 horas</span>. Vive cerca del hospital y puede asistir a controles. ¿Qué conducta tomas?",
  "options": [
   "Metotrexato en dosis única",
   "Salpingostomía laparoscópica",
@@ -6265,7 +6293,7 @@ MP_CONTENIDO.agregar({
    "texto": "Si los niveles de β-hCG disminuyen, considere el manejo expectante ante una posible pérdida gestacional, con controles de β-hCG cada 48 horas hasta que sean indetectables (<5 mUI/mL)."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: cumple los criterios para no tratar.",
   "No: no hay rotura ni progresión.",
@@ -6904,14 +6932,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, p. 132",
    "texto": "Hay otras tecnologías y alternativas para evaluar el bienestar fetal en el periodo intraparto como el electrocardiograma fetal intrauterino y el ph del cuero cabelludo. En esta revisión no describimos esas tecnologías porque en nuestro medio no son utilizadas, adicional la evidencia científica sigue siendo controversial alrededor de su uso."
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 214",
+   "texto": "Primera etapa: esta inicia, clínicamente, con las contracciones uterinas que conllevan a modificaciones del cérvix y termina cuando se alcanza la dilatación cervical completa"
+  },
+  {
+   "donde": "Memorias UdeA 2025, p. 217",
+   "texto": "Evaluar posibilidad de realizar parto instrumentado: estación +2 o mayor"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: es la vía disponible con esa dilatación.",
   "No: retrasa el nacimiento y su evidencia es controvertida.",
   "No: el nacimiento debe ocurrir entre los minutos 12 y 15.",
-  "No: con 7 cm no hay condiciones para instrumentar."
+  "No: se plantea en el expulsivo y con 7 cm la primera etapa no ha terminado."
  ]
 },
 {
@@ -7007,11 +7043,11 @@ MP_CONTENIDO.agregar({
    "texto": "Evaluar dinámica uterina si es irregular iniciar uso de oxitocina. En casos de membranas íntegras, realizar ruptura artiﬁcial. Si requiere alguna de las dos intervenciones anteriores reevaluar en 2 horas."
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 217",
+   "donde": "Memorias UdeA 2025, parámetros del trabajo de parto, p. 217",
    "texto": "quienes se benefician del intervencionismo farmacológico son, principalmente, las dinámicas"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 214",
+   "donde": "Memorias UdeA 2025, etapas del trabajo de parto, p. 214",
    "texto": "Primera etapa: esta inicia, clínicamente, con las contracciones uterinas que conllevan a modificaciones del cérvix y termina cuando se alcanza la dilatación cervical completa"
   },
   {
@@ -7023,7 +7059,7 @@ MP_CONTENIDO.agregar({
    "texto": "No progresión al menos de 1 cm de dilatación en un periodo de 4 horas"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: corrige la causa dinámica.",
   "No: aún se puede corregir la dinámica.",
@@ -7054,11 +7090,11 @@ MP_CONTENIDO.agregar({
    "texto": "No progresión al menos de 1 cm de dilatación en un periodo de 6 horas con dinámica uterina irregular, uso de oxitocina y membranas ovulares rotas"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 214",
+   "donde": "Memorias UdeA 2025, etapas del trabajo de parto, p. 214",
    "texto": "La fase activa inicia, teóricamente, en el momento en que la mujer alcanza la dilatación cervical de 6 cm"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 214",
+   "donde": "Memorias UdeA 2025, etapas del trabajo de parto, p. 214",
    "texto": "Primera etapa: esta inicia, clínicamente, con las contracciones uterinas que conllevan a modificaciones del cérvix y termina cuando se alcanza la dilatación cervical completa"
   },
   {
@@ -7066,7 +7102,7 @@ MP_CONTENIDO.agregar({
    "texto": "Evaluar posibilidad de realizar parto instrumentado: estación +2 o mayor"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: ya van 6 horas sin progreso con oxitocina y membranas rotas.",
   "No: se considera en el expulsivo.",
@@ -7101,11 +7137,11 @@ MP_CONTENIDO.agregar({
    "texto": "Evaluar posibilidad de realizar parto instrumentado: estación +2 o mayor"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 201",
+   "donde": "Memorias UdeA 2025, lesiones obstétricas del esfínter anal: episiotomía, p. 201",
    "texto": "la recomendación actual apoyada por la FIGO es su restricción para casos seleccionados en lugar de la episiotomía rutinaria"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: todavía no cumple el tiempo.",
   "Correcta: hay descenso, bienestar y tiempo disponible.",
@@ -7573,9 +7609,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, OASIS, p. 210",
    "texto": "En las pacientes que se haya reconocido trauma obstétrico, es importante la valoración de la integridad del esfínter anal durante el periodo posparto. Lo anterior se realiza puede realizar mediante diversas técnicas de imagen"
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS, p. 202",
+   "texto": "única herramienta para diagnóstico temprano de OASIS oculta o con periné intacto"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: la imagen se describe para el seguimiento posparto.",
   "Correcta: detecta lesiones ocultas y ojales rectovaginales.",
@@ -7592,8 +7632,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Son las 2 a. m. y una puérpera tiene un desgarro que compromete ambos esfínteres. <span class='hy'>No sangra y está estable</span>. El ginecólogo con experiencia y el quirófano estarán disponibles en 7 horas. ¿Qué haces?",
  "options": [
   "Repararlo en la sala de partos",
-  "Suturar la piel y dar de alta",
-  "Dejarlo cicatrizar y operar en 3 meses",
+  "Cerrar la piel ahora y reparar en 48 horas",
+  "Diferir la reparación 6 semanas",
   "Esperar y repararlo en quirófano"
  ],
  "correct": 3,
@@ -7618,12 +7658,12 @@ MP_CONTENIDO.agregar({
    "texto": "Debemos asegurar la comodidad de la paciente y si es necesario se debe brindar anestesia, la cual puede ser local, regional o general, esto con el fin de asegurar analgesia y relajación muscular."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: faltan exposición, anestesia y experiencia.",
-  "No: deja los esfínteres sin reparar.",
-  "No: la reparación debe ser temprana.",
-  "Correcta: está dentro de las 12 horas y es más segura."
+  "No: los desgarros de tercer y cuarto grado se reparan en salas de cirugía.",
+  "No: solo se describe retrasarla hasta 12 horas sin efectos negativos.",
+  "No: la reparación no se difiere semanas: el límite descrito es de 12 horas.",
+  "Correcta: está dentro de las 12 horas y con mejores condiciones."
  ]
 },
 {
@@ -7637,7 +7677,7 @@ MP_CONTENIDO.agregar({
   "Cefazolina más metronidazol",
   "Ampicilina más gentamicina",
   "Cefazolina en monoterapia",
-  "Ninguna si se lava bien la herida"
+  "Clindamicina en dosis única"
  ],
  "correct": 0,
  "whyCorrect": "Los desgarros de tercer y cuarto grado se tratan como heridas contaminadas y llevan profilaxis: una cefalosporina de segunda generación o cefazolina más metronidazol.",
@@ -7651,14 +7691,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, OASIS, p. 202",
    "texto": "Cefalosporina de segunda generación cefotetan o cefoxitin. ii. Cefazolina 3gr IV + Metronidazol 500 mg IV."
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS, p. 202",
+   "texto": "Alergia a penicilina: 1. Clindamicina 900 mg dosis única"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: es uno de los esquemas recomendados.",
   "No: no figura entre los esquemas recomendados.",
   "No: la cefazolina se indica junto con metronidazol.",
-  "No: es una herida contaminada y requiere profilaxis."
+  "No: se reserva para la alergia a penicilina."
  ]
 },
 {
@@ -7671,13 +7715,13 @@ MP_CONTENIDO.agregar({
  "options": [
   "15°",
   "30°",
-  "45°",
-  "60°"
+  "60°",
+  "90°"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La episiotomía mediolateral se hace a 60° de la línea media, desde la horquilla posterior. Se asocia con menos lesiones del esfínter que la medial.",
  "pearl": "La episiotomía se reserva para casos seleccionados: no se hace de rutina.",
- "trap": "Hacer un corte muy cerrado, que se comporta como una episiotomía medial.",
+ "trap": "Confundir la técnica mediolateral con la medial, que se asocia con más lesiones del esfínter.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, OASIS",
@@ -7692,12 +7736,12 @@ MP_CONTENIDO.agregar({
    "texto": "la recomendación actual apoyada por la FIGO es su restricción para casos seleccionados en lugar de la episiotomía rutinaria"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: es menor que el ángulo descrito.",
-  "No: es menor que el ángulo descrito.",
-  "No: es menor que el ángulo descrito.",
-  "Correcta: aleja el corte del esfínter anal."
+  "No: el ángulo descrito es de 60°.",
+  "No: el ángulo descrito es de 60°.",
+  "Correcta: aleja el corte del esfínter anal.",
+  "No: el ángulo descrito es de 60°."
  ]
 },
 {
@@ -7706,22 +7750,18 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Desgarro del esfínter anal: prevención en el expulsivo",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Una gestante de 39 semanas pregunta qué medida tiene <span class='hy'>evidencia para disminuir los desgarros del esfínter</span> durante el parto vaginal. ¿Cuál le recomiendas?",
+ "vignette": "Una gestante de 39 semanas pregunta qué medida tiene <span class='hy'>evidencia para prevenir los desgarros del esfínter</span> en un parto vaginal. ¿Cuál le recomiendas para su parto?",
  "options": [
   "Masaje perineal desde la semana 35",
   "Compresas calientes en el expulsivo",
   "Episiotomía de rutina",
-  "Cesárea programada"
+  "Entrenamiento del piso pélvico"
  ],
  "correct": 1,
  "whyCorrect": "Las compresas calientes en el periné durante la segunda etapa redujeron las lesiones del esfínter a cerca de la mitad (RR 0,48).",
  "pearl": "En nulíparas, el masaje prenatal reduce los desgarros que necesitan sutura, pero no las lesiones del esfínter.",
  "trap": "Atribuir al masaje perineal una protección del esfínter que no se demostró.",
  "cita": [
-  {
-   "donde": "Memorias UdeA 2025, OASIS",
-   "texto": "Se ha encontrado una disminución significativa con un RR = 0,48 (IC = 0,28-0,84)"
-  },
   {
    "donde": "Memorias UdeA 2025, OASIS",
    "texto": "los masajes perineales no logran la prevención de las lesiones obstétricas del esfínter anal"
@@ -7737,14 +7777,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, OASIS, p. 201",
    "texto": "el parto por cesárea no se ha asociado con una disminución de las tasas de incontinencia fecal a largo plazo y, por lo tanto, no se recomienda de forma rutinaria para reducir las complicaciones de las lesiones obstétricas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS, p. 200",
+   "texto": "Se ha encontrado una disminución significativa con un RR = 0,48 (IC = 0,28-0,84), con la aplicación de compresas caliente en el periné durante la segunda etapa del trabajo de parto"
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS, p. 200",
+   "texto": "Entrenamiento en los músculos del piso pélvico: Se ha encontrado en un metaanálisis de estudios aleatorizados, que mujeres con continencia que recibieron entrenamiento en los músculos del piso pélvico tuvieron reducción en un 30 % del reporte de incontinencia urinaria en los 6 meses"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: no redujo las lesiones del esfínter.",
   "Correcta: redujeron las lesiones del esfínter.",
   "No: la recomendación es restringirla.",
-  "No: no se recomienda de rutina para esto."
+  "No: se describe para reducir la incontinencia urinaria, no las lesiones del esfínter."
  ]
 },
 {
@@ -7813,27 +7861,27 @@ MP_CONTENIDO.agregar({
  "trap": "Formular mirabegrón a todas por sus menos efectos anticolinérgicos.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, tabla 1",
+   "donde": "Memorias UdeA 2025, incontinencia urinaria",
    "texto": "Hipersensibilidad a mirabegron, retención urinaria signiﬁcativa, hipertensión no controlada"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 139",
+   "donde": "Memorias UdeA 2025, incontinencia urinaria, p. 139",
    "texto": "Solifenacina Bloquea los receptores muscarínicos, disminuyendo la contracción del músculo detrusor. 5 mg una vez al día, puede aumentarse a 10 mg. Sequedad bucal, constipación, mareos. Glaucoma, retención urinaria, obstrucción urinaria."
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 138",
+   "donde": "Memorias UdeA 2025, incontinencia urinaria, p. 138",
    "texto": "la terapia hormonal sistémica ha demostrado un efecto adverso sobre la incontinencia"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 138",
+   "donde": "Memorias UdeA 2025, incontinencia urinaria, p. 138",
    "texto": "La EUA y la AUA/SUFU recomienda preferir formulaciones de liberación prolongada por su menor tasa de efectos adversos"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1, p. 138",
+   "donde": "Memorias UdeA 2025, incontinencia urinaria, p. 138",
    "texto": "Solifenacina: Selectiva para receptores M3, lo que mejora el perfil de efectos adversos."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: no tiene contraindicaciones para usarla.",
   "No: está contraindicado si la hipertensión no está controlada.",
@@ -7992,7 +8040,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c227",
- "tipo": "conducta",
+ "tipo": "diagnostico",
  "topic": "Ginecología · Menopausia: diagnóstico del síndrome genitourinario",
  "difficulty": "residencia",
  "src": "udea_gin25",
@@ -8029,7 +8077,7 @@ MP_CONTENIDO.agregar({
    "texto": "no se ha establecido un nivel por debajo del cual la mayoría de las mujeres desarrollarán el SGM."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: las hormonas en sangre no lo confirman ni lo descartan.",
   "No: no hay un nivel que defina el síndrome.",
@@ -8243,7 +8291,7 @@ MP_CONTENIDO.agregar({
   "Diagnosticar infertilidad inexplicada"
  ],
  "correct": 0,
- "whyCorrect": "Una concentración menor de 15 millones/mL indica oligozoospermia, pero el resultado se confirma con otra muestra un mes después.",
+ "whyCorrect": "Con 9 millones/mL hay oligozoospermia, pero el resultado se confirma con otra muestra un mes después.",
  "pearl": "El factor masculino interviene hasta en la mitad de los casos.",
  "trap": "Definir un factor masculino con una sola muestra.",
  "cita": [
@@ -8264,7 +8312,7 @@ MP_CONTENIDO.agregar({
    "texto": "El otro 15 % de los casos se describe como “infertilidad inexplicada” (8), cuando después de toda esta evaluación no se encuentran resultados anormales."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: hay que confirmar la alteración.",
   "No: primero hay que confirmar la alteración.",
@@ -8744,23 +8792,23 @@ MP_CONTENIDO.agregar({
  "trap": "Atribuir el sangrado a la menopausia y tratarlo con hormonas.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2025, tabla 1 de terapia hormonal",
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal",
    "texto": "Sangrado vaginal inexplicable"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1 de terapia hormonal, p. 158",
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 158",
    "texto": "Cualquier sangrado anormal en la menopausia debe ser estudiado cuidadosamente debido a que puede ser la manifestación primaria de cánceres ginecológicos como el de endometrio y en Colombia puede ser manifestación común de cáncer de cuello uterino"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1 de terapia hormonal, p. 232",
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 232",
    "texto": "Sin embargo, la THM conlleva riesgos que son bien conocidos, incluido el riesgo de accidente cerebrovascular, enfermedad cardiovascular, cáncer de mama y tromboembolia venosa"
   },
   {
-   "donde": "Memorias UdeA 2025, tabla 1 de terapia hormonal, p. 230",
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 230",
    "texto": "La menopausia es un proceso fisiológico normal en la mujer que implica la desaparición de las menstruaciones. El término se deriva de las palabras griegas: men (mes) y pausis (cesación), se considera como la fecha del último ciclo menstrual de la mujer, por lo tanto, su diagnóstico se hace en forma retrospectiva, un año posterior a este momento."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: el sangrado sin explicación la contraindica.",
   "No: ya lleva 6 años sin menstruar.",
@@ -8844,9 +8892,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Disfunción tiroidea, p. 153",
    "texto": "Se caracteriza por TSH suprimida con T4 alta, pero anticuerpos contra receptor de TSH (TrAbs) negativos. Se debe dar el soporte de hidratación, nutrición y antieméticos necesario hasta la resolución de los síntomas."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Disfunción tiroidea, p. 152",
+   "texto": "se evita el metimazol durante el primer trimestre debido a los posibles efectos teratogénicos"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: no es enfermedad de Graves.",
   "No: no lo necesita y es teratogénico en esta etapa.",
@@ -8856,7 +8908,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c247",
- "tipo": "conducta",
+ "tipo": "diagnostico",
  "topic": "Obstetricia · Tiroides en el embarazo: confirmar la causa del hipertiroidismo",
  "difficulty": "residencia",
  "src": "udea_gin25",
@@ -8893,7 +8945,7 @@ MP_CONTENIDO.agregar({
    "texto": "El patrón de aumento marcado y difuso en la vascularización (infierno tiroideo) es muy característico de la enfermedad de Graves"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: expone al feto a radiación.",
   "Correcta: son específicos y no irradian.",
@@ -8907,17 +8959,17 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Tiroides en el embarazo: levotiroxina que no hace efecto",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Gestante de 18 semanas que venía bien controlada con levotiroxina. Hace 6 semanas empezó calcio y sulfato ferroso y <span class='hy'>toma todo junto al desayuno</span>. La TSH subió de 2,1 a 6,8 mUI/L. No olvida las dosis. ¿Qué corriges primero?",
+ "vignette": "Gestante de 18 semanas que venía bien controlada con levotiroxina. Hace 6 semanas empezó calcio y sulfato ferroso y <span class='hy'>toma todo junto al desayuno</span>. La TSH subió de 2,1 a 6,8 mUI/L. No olvida las dosis. ¿Cómo debe tomar la levotiroxina frente a los suplementos?",
  "options": [
-  "Aumentar la levotiroxina en 30 %",
-  "Suspender el calcio y el hierro",
-  "Separar las tomas de los suplementos",
-  "Pasar la levotiroxina a la cena"
+  "Junto con ellos, en ayunas",
+  "Separada 30 minutos de ellos",
+  "Separada 1 hora de ellos",
+  "Separada 3 horas de ellos"
  ],
- "correct": 2,
- "whyCorrect": "El calcio y el hierro disminuyen la absorción de la levotiroxina. Debe tomarla en ayunas y separada al menos 3 horas de ellos.",
+ "correct": 3,
+ "whyCorrect": "El calcio y el hierro interfieren con la absorción de la levotiroxina. Debe separarse al menos 3 horas de ellos y tomarse con el estómago vacío.",
  "pearl": "También puede tomarla de noche, 3 horas después de cenar.",
- "trap": "Subir dosis repetidamente sin preguntar cómo la toma.",
+ "trap": "Confundir el margen con el desayuno con el margen con el calcio y el hierro.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Disfunción tiroidea",
@@ -8928,12 +8980,12 @@ MP_CONTENIDO.agregar({
    "texto": "La levotiroxina debe tomarse con estómago vacío, preferiblemente en ayunas, 30 a 60 minutos antes de desayunar, pero también puede consumirse en la noche 3 horas después de cenar."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: primero se corrige lo que impide absorberla.",
-  "No: basta con separar las tomas.",
-  "Correcta: corrige la causa de la mala absorción.",
-  "No: de noche se toma 3 horas después de cenar."
+  "No: el calcio y el hierro interfieren con su absorción.",
+  "No: 30 a 60 minutos es el margen con el desayuno, no con los suplementos.",
+  "No: con calcio y hierro la separación mínima es de 3 horas.",
+  "Correcta: evita que interfieran con su absorción."
  ]
 },
 {
@@ -9053,14 +9105,14 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 27 años con epilepsia bien controlada con <span class='hy'>lamotrigina</span>. Empezó un anticonceptivo oral combinado hace 5 semanas y ha tenido 3 crisis. No ha olvidado dosis ni trasnochado. ¿Cuál es la explicación más probable?",
  "options": [
-  "La lamotrigina anuló el anticonceptivo",
+  "La epilepsia se volvió resistente a la lamotrigina",
   "El progestágeno causa convulsiones",
   "El estrógeno bajó los niveles de lamotrigina",
   "El anticonceptivo elevó los niveles de lamotrigina"
  ],
  "correct": 2,
  "whyCorrect": "Los anticonceptivos con estrógeno bajan la concentración de lamotrigina y pueden desencadenar crisis.",
- "pearl": "Con lamotrigina son buenas opciones la píldora de solo progestágeno, el implante o un dispositivo intrauterino.",
+ "pearl": "Con lamotrigina son buenas opciones la píldora de solo progestágeno o un dispositivo intrauterino.",
  "trap": "Buscar solo si el antiepiléptico daña el anticonceptivo, y no lo contrario.",
  "cita": [
   {
@@ -9076,9 +9128,9 @@ MP_CONTENIDO.agregar({
    "texto": "Los DIU de cobre y de LNG son considerados los métodos anticonceptivos de elección debido a que ofrecen una alta eficacia anticonceptiva y no interactúan con los medicamentos antiepilépticos."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: eso no explica las crisis.",
+  "No: estaba controlada y las crisis empiezan con el anticonceptivo, que reduce la lamotrigina.",
   "No: la píldora de solo progestágeno es adecuada con lamotrigina.",
   "Correcta: la interacción reduce la lamotrigina.",
   "No: ocurre lo contrario."
@@ -9142,7 +9194,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "El dispositivo de levonorgestrel reduce el sangrado menstrual. El de cobre puede aumentarlo y, como la medroxiprogesterona, es categoría 3.",
- "pearl": "El cobre es ideal con antifosfolípidos, pero no con trombocitopenia grave.",
+ "pearl": "Con anticuerpos antifosfolípidos se prefiere el cobre, pero no si hay trombocitopenia grave.",
  "trap": "Elegir el cobre por no tener hormonas, sin pensar en el sangrado.",
  "cita": [
   {
@@ -9156,13 +9208,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 81",
    "texto": "Trombocitopenia grave 2 2 3 2 2 3"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 80",
+   "texto": "Pacientes con aPL positivos o riesgo trombótico elevado: o Los AHC están absolutamente contraindicados. o Los métodos LARC, especialmente el DIU-Cu, son los métodos preferidos debido a su nulo impacto sobre la enfermedad"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: puede aumentar el sangrado menstrual.",
   "No: es categoría 3 con trombocitopenia grave.",
-  "No: la opción más favorable en este caso es otra.",
+  "No: la reducción significativa del sangrado se describe con el dispositivo de levonorgestrel.",
   "Correcta: es eficaz y reduce el sangrado."
  ]
 },
@@ -9199,9 +9255,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 82",
    "texto": "Método Yuzpe: Dosis altas de ACOs (100 μg de etinilestradiol y 0,5 mg de levonorgestrel), seguidas de una segunda dosis 12 horas después, dentro de las primeras 72 horas posterior al coito."
+  },
+  {
+   "donde": "Memorias UdeA 2025, Anticoncepción en condiciones especiales, p. 82",
+   "texto": "DIU-Cu: Es altamente efectivo hasta 120 horas después de una relación sexual sin protección"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: está fuera de tiempo y la obesidad reduce su eficacia.",
   "Correcta: es el más eficaz y está dentro de las 120 horas.",

@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": "ort-c01",
@@ -4159,10 +4159,10 @@ MP_CONTENIDO.agregar({
  "topic": "Columna · Lumbalgia aguda: cuándo estudiar",
  "difficulty": "residencia",
  "src": "afp_lbp25",
- "vignette": "Adulto con lumbalgia inespecífica que sigue con dolor <span class='hy'>9 semanas después</span> pese a un manejo adecuado, sin irradiación ni déficit. ¿Qué procede?",
+ "vignette": "Adulto con lumbalgia inespecífica que sigue con dolor <span class='hy'>9 semanas después</span> pese a un manejo adecuado, sin irradiación ni déficit. ¿Qué corresponde plantear a partir de ahora?",
  "options": [
-  "Mantener el manejo y revisar a las 12 semanas",
-  "Evaluar con imágenes y laboratorios",
+  "Aplazar todo estudio hasta las 12 semanas",
+  "Considerar imágenes y laboratorios",
   "Cambiar el AINE por un opioide",
   "Añadir un corticoide sistémico en ciclo corto"
  ],
@@ -4188,12 +4188,12 @@ MP_CONTENIDO.agregar({
    "texto": "Short-interval systemic corticosteroids improve function and slightly improve pain in patients with acute radicular low back pain;​however, they do not improve nonradicular acute low back pain, are not recommended by guidelines, and should be used with caution."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: más de 8 semanas con manejo apropiado ya justifica estudiar la causa.",
-  "Correcta: corresponde al umbral de estudio.",
+  "No: desde las 8 semanas ya debe considerarse el estudio.",
+  "Correcta: corresponde a ese umbral.",
   "No: los opioides no se recomiendan fuera del trauma agudo.",
-  "No: no mejora el dolor lumbar sin irradiación."
+  "No: en dolor agudo sin irradiación no mejora y no se recomienda."
  ]
 },
 {

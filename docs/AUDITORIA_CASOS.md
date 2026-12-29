@@ -22,6 +22,7 @@ bloque anota aquí con cuántos llegó:
 |---|---|---|
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
 | 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
+| 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -124,3 +125,8 @@ pegada; resaltado que señalaba la respuesta; barras invertidas dentro de las ci
 fuente apoyaba; cita de una recomendación sobre otra situación (trombofilia antes de anticonceptivos respaldada
 con una de tromboprofilaxis); opciones con la justificación pegada («…, porque…») que pasaron dos rondas del
 revisor y solo salieron con una búsqueda automática: ahora hay prueba.
+Fallos ya vistos (bloque 3): oponer a la clave una opción que también es correcta, solo que va después («primero separar
+las tomas» frente a «subir la dosis»); afirmar que un fármaco no tiene un efecto porque no sale en una tabla; citar una
+fila de una tabla de dos columnas que mezcla las dos; una cita de tabla que no nombra de qué fila es; el rótulo «tabla»
+arrastrado a una cita de otra página; una pregunta que ya descarta opciones («¿qué evita un tratamiento innecesario?»);
+un valor «incorrecto» que una guía vigente acepta (45° en la episiotomía).

@@ -84,7 +84,7 @@ def mas(cid, desde, hasta=None, donde=None):
     assert "===" not in texto, (cid, "la cita cruza un salto de página: pártela en dos", texto)
     paginas = re.findall(r"=== página (\d+) ===", t[:i])
     if not donde and paginas:
-        base = re.sub(r", p\. \d+$", "", val(cid, "cita")[0]["donde"])
+        base = re.sub(r", tabla [^,]*", "", re.sub(r", p\. \d+$", "", val(cid, "cita")[0]["donde"]))
         donde = f"{base}, p. {paginas[-1]}"
     if not donde:
         base = val(cid, "cita")[0]["donde"].rsplit(", ", 1)[0]

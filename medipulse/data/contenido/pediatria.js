@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "casos": [
     {
       "id": 5,
@@ -6895,15 +6895,15 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 27",
-   "texto": "Sin embargo, no debe solicitarse de rutina y no hace parte"
+   "texto": "Sin embargo, no debe solicitarse de rutina y no hace parte de los estudios diagnósticos de primera línea en una gran variedad de síndromes epilépticos"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: tiene dos crisis no provocadas separadas por más de 24 horas.",
   "No: dos crisis no provocadas son suficientes.",
   "No: un trazado normal no descarta el diagnóstico.",
-  "No: la neuroimagen no hace parte de los criterios."
+  "No: con dos crisis no provocadas ya se cumplen los criterios."
  ]
 },
 {
@@ -6925,15 +6925,15 @@ MP_CONTENIDO.agregar({
  "trap": "Atribuir los episodios a falta de atención.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
    "texto": "3 minutos de hiperventilación, siempre desencadenan la crisis"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 24",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
    "texto": "Ausencia típica: Inicio repentino de pérdida completa de la conciencia, con mirada fija, pérdida de la expresión facial e interrupción de la actividad, frecuentemente con automatismos orales o manuales y pestañeo. Retorno inmediato a la actividad, duración 3-20 segundos."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 24",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
    "texto": "Remite en el 60 % a los 2 años del inicio de las crisis o al inicio de la adolescencia"
   },
   {
@@ -6941,15 +6941,15 @@ MP_CONTENIDO.agregar({
    "texto": "prueba de hiperventilación en epilepsia de ausencias infantiles o la fotoestimulación en epilepsias fotosensibles"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 25",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Exacerbadas por privación de sueño"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 23",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia con puntas centrotemporales, p. 23",
    "texto": "70 % ocurren durante el sueño, son prolongadas"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: es útil en las epilepsias fotosensibles.",
   "Correcta: desencadena la ausencia típica.",
@@ -6976,11 +6976,11 @@ MP_CONTENIDO.agregar({
  "trap": "Usar carbamazepina en cualquier crisis tónico-clónica sin buscar mioclonías.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Los bloqueadores de canales de sodio pueden empeorar las mioclonías y las ausencias"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 25",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Ácido valproico, levetiracetam o lamotrigina. Los bloqueadores"
   },
   {
@@ -6988,15 +6988,15 @@ MP_CONTENIDO.agregar({
    "texto": "Carbamazepina Bloqueador de canales de sodio"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 25",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Exacerbadas por privación de sueño o ingesta de alcohol Requieren tratamiento permanente"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 30",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: fenobarbital, p. 30",
    "texto": "Agonista gabaérgico, prolonga la apertura de canales de cloro"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: es una de las opciones para este síndrome.",
   "No: es una de las opciones para este síndrome.",
@@ -7010,7 +7010,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Epilepsia: elección con depresión asociada",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Adolescente con epilepsia focal, <span class='hy'>depresión e ideación suicida reciente</span>. Debes iniciar un medicamento anticrisis. ¿Cuál evitas porque puede aumentar ese riesgo?",
+ "vignette": "Adolescente con epilepsia focal, <span class='hy'>depresión e ideación suicida reciente</span>. Debes iniciar un medicamento anticrisis. ¿Cuál de estos evitas por ese antecedente?",
  "options": [
   "Levetiracetam",
   "Carbamazepina",
@@ -7027,28 +7027,28 @@ MP_CONTENIDO.agregar({
    "texto": "el uso del levetiracetam podría empeorar el trastorno del comportamiento e incluso aumentar el riesgo suicida"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 29",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: levetiracetam, p. 29",
    "texto": "Eventos adversos psiquiátricos: se reportan en las primeras 4 semanas."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: carbamazepina, p. 28",
    "texto": "Somnolencia, fatiga, mareos, visión borrosa, erupción cutánea. Diplopia, ataxia, leucopenia, hipertransaminasemia, hiponatremia. Reacciones cutáneas graves. DRESS. StevenJohnson"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 29",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: lacosamida, p. 29",
    "texto": "Mareo, cefalea, náuseas, diplopía, inestabilidad en la marcha, vómito. Arritmias y bloqueo AV muy raro."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 28",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 2: ácido valproico, p. 28",
    "texto": "Elevación de enzimas hepáticas. <2 años mayor riesgo de disfunción hepática fatal principalmente en politerapia. Pancreatitis. Aumento de peso por aumento de la ingesta. Caída del pelo mejora con la administración de biotina. Temblor fino en manos. Trombocitopenia e inhibición de la agregación plaquetaria. Teratogénesis."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: puede agravar el ánimo y aumentar el riesgo suicida.",
-  "No: entre sus efectos adversos no figura ese riesgo.",
-  "No: entre sus efectos adversos no figura ese riesgo.",
-  "No: entre sus efectos adversos no figura ese riesgo."
+  "No: no es el que se destaca por ese riesgo.",
+  "No: no es el que se destaca por ese riesgo.",
+  "No: no es el que se destaca por ese riesgo."
  ]
 },
 {
@@ -7144,35 +7144,35 @@ MP_CONTENIDO.agregar({
  "trap": "Confundir las ausencias atípicas con la epilepsia de ausencias.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
    "texto": "Crisis tónicas son obligatorias. Crisis atónicas, ataques de caída"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 26",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
    "texto": "Epilepsia refractaria, con compromiso cognitivo y comportamental grave."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 26",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
    "texto": "Edad de inicio usual: < 8 años."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 26",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de Lennox-Gastaut, p. 26",
    "texto": "Callosotomía puede ser útil en pacientes con muchas crisis de caída."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 24",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia de ausencias infantil, p. 24",
    "texto": "Ausencia típica: Inicio repentino de pérdida completa de la conciencia, con mirada fija, pérdida de la expresión facial e interrupción de la actividad, frecuentemente con automatismos orales o manuales y pestañeo. Retorno inmediato a la actividad, duración 3-20 segundos."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 25",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: epilepsia mioclónica juvenil, p. 25",
    "texto": "Edad de inicio usual: 10-24 años. Semiología crisis: Crisis mioclónicas, usualmente en la primera hora posterior al despertar."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, p. 25",
+   "donde": "Memorias de Pediatría UdeA 2026, Epilepsia en pediatría, tabla 1: síndrome de West, p. 25",
    "texto": "Edad de inicio usual: 3-12 meses. Semiología crisis: Espasmos epilépticos"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: cursa con ausencias típicas y retorno inmediato a la actividad.",
   "No: inicia desde los 10 años, con mioclonías al despertar.",
@@ -7367,11 +7367,11 @@ MP_CONTENIDO.agregar({
    "texto": "La PCR es la prueba diagnóstica de elección (>95 % de sensibilidad) y debe realizarse en LCR, exudado vesicular, sangre o aspirado nasofaríngeo, antes de iniciar aciclovir."
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 212",
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales: citomegalovirus congénito, p. 212",
    "texto": "El tratamiento antiviral se reserva para recién nacidos sintomáticos o con compromiso del sistema nervioso central, con valganciclovir oral o ganciclovir intravenoso durante seis meses"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 214",
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales: toxoplasmosis, manejo de la gestante, p. 214",
    "texto": "Si la PCR en líquido amniótico es positiva, se recomienda cambiar el manejo a sulfadiazina pirimetamina hasta el final del embarazo."
   },
   {
@@ -7379,11 +7379,11 @@ MP_CONTENIDO.agregar({
    "texto": "Los neonatos expuestos a varicela materna en el período crítico (−5 a +2 días del parto) deben recibir inmunoglobulina específica anti-VZV (VZIG) lo antes posible"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: es el tratamiento del citomegalovirus congénito.",
   "Correcta: cubre el herpes simple.",
-  "No: es el manejo usado en la toxoplasmosis.",
+  "No: está descrito para la toxoplasmosis confirmada en la gestación.",
   "No: se usa tras la exposición a varicela materna."
  ]
 },
