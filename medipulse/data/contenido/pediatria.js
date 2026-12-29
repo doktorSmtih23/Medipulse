@@ -7046,9 +7046,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: puede agravar el ánimo y aumentar el riesgo suicida.",
-  "No: no es el que se destaca por ese riesgo.",
-  "No: no es el que se destaca por ese riesgo.",
-  "No: no es el que se destaca por ese riesgo."
+  "No: se destacan hiponatremia y reacciones cutáneas graves.",
+  "No: se destacan mareo y, muy raro, bloqueo AV.",
+  "No: se destacan toxicidad hepática y trombocitopenia."
  ]
 },
 {
@@ -7057,12 +7057,12 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Epilepsia: farmacorresistencia",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niña de 7 años con crisis semanales a pesar de <span class='hy'>dos medicamentos anticrisis bien indicados y en dosis adecuadas</span>, que toleró bien. ¿Qué debes hacer?",
+ "vignette": "Niña de 7 años con crisis semanales a pesar de <span class='hy'>dos medicamentos anticrisis bien indicados y en dosis adecuadas</span>, que toleró bien. ¿Qué es lo prioritario?",
  "options": [
-  "Probar un tercer fármaco antes de remitir",
-  "Completar un año antes de clasificarla",
-  "Iniciar dieta cetogénica en consulta general",
-  "Remitirla como farmacorresistente"
+  "Cambiar a un tercer fármaco",
+  "Añadir un tercer fármaco",
+  "Iniciar dieta cetogénica",
+  "Remitirla a neurología pediátrica"
  ],
  "correct": 3,
  "whyCorrect": "La farmacorresistencia se define por la falta de control con dos medicamentos bien indicados y en dosis apropiadas. Neurología pediátrica revisa la causa y evalúa dieta cetogénica, cannabidiol o cirugía.",
@@ -7078,12 +7078,12 @@ MP_CONTENIDO.agregar({
    "texto": "Estos casos siempre deben ser evaluados por neurología pediátrica, para hacer una evaluación profunda de la causa de la pobre respuesta al tratamiento y a su vez evaluar la necesidad de fármacos como el cannabidiol, la terapia cetogénica y cirugía de epilepsia, en pacientes que sean candidatos."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: con dos fármacos sin control ya debe evaluarla neurología pediátrica.",
-  "No: la definición se basa en dos fármacos sin control.",
+  "No: con dos fármacos sin control, lo que sigue es que la evalúe neurología pediátrica.",
+  "No: antes de sumar otro, neurología pediátrica debe revisar la causa.",
   "No: esa terapia la valora neurología pediátrica tras estudiar la causa.",
-  "Correcta: cumple la definición."
+  "Correcta: cumple la definición de farmacorresistencia."
  ]
 },
 {
@@ -7094,10 +7094,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "¿En cuál de estos niños con epilepsia está más indicada la <span class='hy'>resonancia cerebral</span>?",
  "options": [
-  "Ausencias típicas y desarrollo normal",
+  "Ausencias típicas de pocos segundos",
   "Crisis focales y retraso del desarrollo",
-  "Mioclonías al despertar y examen normal",
-  "Puntas centrotemporales y examen normal"
+  "Mioclonías al despertar y tras trasnochar",
+  "Puntas centrotemporales y crisis al dormir"
  ],
  "correct": 1,
  "whyCorrect": "La neuroimagen se pide en crisis focales, retraso del neurodesarrollo, examen neurológico anormal o sospecha estructural o metabólica. No es de rutina en las epilepsias generalizadas idiopáticas ni en las autolimitadas.",
@@ -7117,12 +7117,12 @@ MP_CONTENIDO.agregar({
    "texto": "En caso de solicitarla, la imagen de elección es la resonancia magnética cerebral, otras imágenes como la tomografía de cráneo generalmente no tiene un papel dentro de la aproximación diagnóstica de la epilepsia, sin embargo, puede ser útil en el contexto agudo, dentro del diagnóstico diferencial de crisis provocadas."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: no tiene indicación de neuroimagen.",
+  "No: en las epilepsias generalizadas idiopáticas no es de rutina.",
   "Correcta: sugiere una causa estructural.",
-  "No: no tiene indicación de neuroimagen.",
-  "No: es una epilepsia focal autolimitada."
+  "No: en las epilepsias generalizadas idiopáticas no es de rutina.",
+  "No: en las epilepsias focales autolimitadas no es de rutina."
  ]
 },
 {
@@ -7189,9 +7189,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Recién nacido con <span class='hy'>síndrome de Down</span>, sano a la exploración. Quieres descartar un trastorno mieloproliferativo transitorio. ¿Cuándo pides el hemograma?",
  "options": [
   "Al tercer día de vida",
-  "A los 2 meses de edad",
-  "A los 6 meses de edad",
-  "Al año de edad"
+  "A los 15 días de edad",
+  "Al mes de edad",
+  "A los 2 meses de edad"
  ],
  "correct": 0,
  "whyCorrect": "Se recomienda un hemograma al tercer día de vida para descartar el trastorno mieloproliferativo transitorio neonatal, presente hasta en el 9 %.",
@@ -7207,12 +7207,12 @@ MP_CONTENIDO.agregar({
    "texto": "se recomienda un hemograma al tercer día de vida para descartar trastorno mieloproliferativo transitorio neonatal (presente hasta en el 9 %)"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: es el momento recomendado.",
-  "No: se pide antes, en el periodo neonatal.",
-  "No: se pide antes, en el periodo neonatal.",
-  "No: se pide antes, en el periodo neonatal."
+  "No: se recomienda al tercer día de vida.",
+  "No: se recomienda al tercer día de vida.",
+  "No: se recomienda al tercer día de vida."
  ]
 },
 {
@@ -7260,10 +7260,10 @@ MP_CONTENIDO.agregar({
  "topic": "Genética · Síndrome de Down: pérdida de habilidades",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Adolescente de 15 años con síndrome de Down que en 4 meses <span class='hy'>dejó de vestirse sola, duerme mal y está apática</span>. Su familia cree que es parte del síndrome. ¿Qué haces?",
+ "vignette": "Adolescente de 15 años con síndrome de Down que en 4 meses <span class='hy'>dejó de vestirse sola, duerme mal y está apática</span>. ¿Qué haces?",
  "options": [
-  "Iniciar un antidepresivo por probable depresión",
-  "Remitir a terapia ocupacional por la pérdida de autonomía",
+  "Iniciar un antidepresivo",
+  "Remitir a terapia ocupacional",
   "Remitir a evaluación por trastorno del espectro autista",
   "Descartar depresión y enfermedades médicas"
  ],
@@ -7285,7 +7285,7 @@ MP_CONTENIDO.agregar({
    "texto": "En la primera infancia, la principal preocupación es el trastorno del espectro autista"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: primero se descartan las causas psiquiátricas y médicas.",
   "No: la terapia no reemplaza el estudio de la causa.",

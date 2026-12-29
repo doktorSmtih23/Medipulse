@@ -22,7 +22,7 @@ bloque anota aquí con cuántos llegó:
 |---|---|---|
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
 | 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
-| 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada |
+| 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -130,3 +130,8 @@ las tomas» frente a «subir la dosis»); afirmar que un fármaco no tiene un ef
 fila de una tabla de dos columnas que mezcla las dos; una cita de tabla que no nombra de qué fila es; el rótulo «tabla»
 arrastrado a una cita de otra página; una pregunta que ya descarta opciones («¿qué evita un tratamiento innecesario?»);
 un valor «incorrecto» que una guía vigente acepta (45° en la episiotomía).
+En la pasada de pistas del mismo bloque: la clave es la única que nombra el dato resaltado; el enunciado anuncia la
+respuesta («el quirófano está listo», «tiene quien la acompañe», «cree que ya está protegida»); tres opciones del mismo
+tipo y una distinta (tres aplazan, tres intervienen); y dos libros que piden cifras distintas (3 h y 4 h de separación
+de la levotiroxina): la clave debe cumplir ambos. Al reescribir opciones, correr `npm test`: dos casos pueden quedar
+tan parecidos que la prueba de repetidos falla.

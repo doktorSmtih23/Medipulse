@@ -5495,12 +5495,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Abdomen agudo en la gestante: apendicitis con ecografía no concluyente",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Gestante de 24 semanas con dolor en el flanco derecho, vómito y fiebre de 20 horas. Sospechas apendicitis. La <span class='hy'>ecografía no logra ver el apéndice</span> y el hospital no tiene resonancia. Está estable y el feto tiene buena vitalidad. ¿Qué sigue?",
+ "vignette": "Gestante de 24 semanas con dolor en el flanco derecho, vómito y fiebre de 20 horas. Sospechas apendicitis. La <span class='hy'>ecografía no logra ver el apéndice</span> y el hospital no tiene resonancia y conseguirla tarda 2 días. Está estable y el feto tiene buena vitalidad. ¿Qué sigue?",
  "options": [
-  "Repetir la ecografía en 24 horas",
-  "Antibiótico IV y observación por 48 horas",
+  "Repetir la ecografía abdominal",
+  "Antibiótico IV y observación",
   "Tomografía de abdomen y pelvis",
-  "Remitirla para resonancia mañana"
+  "Remitirla para resonancia"
  ],
  "correct": 2,
  "whyCorrect": "La ecografía es el primer estudio y la resonancia, el segundo. Si no hay resonancia, la tomografía es segura y suficiente. Retrasar el diagnóstico es más peligroso que la radiación.",
@@ -5585,7 +5585,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Abdomen agudo en la gestante: colecistitis aguda",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Gestante de 20 semanas con dolor en hipocondrio derecho, fiebre y Murphy positivo. La ecografía muestra <span class='hy'>cálculos y pared vesicular engrosada</span>, con vía biliar normal. Es su segundo episodio. Ya recibe líquidos, analgesia y antibiótico. ¿Qué tratamiento definitivo propones?",
+ "vignette": "Gestante de 20 semanas con dolor en hipocondrio derecho, fiebre y Murphy positivo. La ecografía muestra <span class='hy'>cálculos y pared vesicular engrosada</span>, con vía biliar normal. Es su segundo episodio. Ya recibe líquidos, analgesia y antibiótico. ¿Qué tratamiento propones?",
  "options": [
   "Colecistectomía laparoscópica temprana",
   "Colecistectomía abierta en el tercer trimestre",
@@ -5606,7 +5606,7 @@ MP_CONTENIDO.agregar({
    "texto": "Sin embargo, la evidencia actual favorece la intervención quirúrgica temprana, específicamente la colecistectomía laparoscópica, debido a los altos índices de recurrencia y complicaciones asociadas al manejo conservador (19). La colecistectomía laparoscópica es segura durante todos los trimestres del embarazo y está asociada con menor incidencia de complicaciones como sepsis, tromboembolismo venoso y obstrucción intestinal."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: evita recurrencias y complicaciones.",
   "No: retrasa el tratamiento y usa una vía menos favorable.",
@@ -5741,7 +5741,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Deficiencia absoluta de hierro",
   "Deficiencia funcional de hierro",
-  "Anemia dilucional del embarazo",
+  "Hierro suficiente, con anemia dilucional",
   "Hierro no valorable por ahora"
  ],
  "correct": 0,
@@ -5941,7 +5941,7 @@ MP_CONTENIDO.agregar({
   "Metotrexato IM en dosis única",
   "Repetir la β-hCG en 48 horas",
   "Misoprostol vaginal",
-  "Laparoscopia diagnóstica"
+  "Repetir la ecografía en 2 semanas"
  ],
  "correct": 1,
  "whyCorrect": "Es un embarazo de localización desconocida. Con una β-hCG por debajo de la zona discriminatoria, el útero vacío no descarta un embarazo viable. Se repite la hormona a las 48 horas.",
@@ -5961,10 +5961,6 @@ MP_CONTENIDO.agregar({
    "texto": "El rango discriminatorio (posibilidad de ver el saco gestacional usando la ecografía con un nivel determinado de la hormona) se encuentra entre 1.500 – 3.500 mUI/mL"
   },
   {
-   "donde": "Memorias UdeA 2025, p. 55",
-   "texto": "Las cirugías como salpingectomía o salpingostomía (tratamiento para los ectópicos ubicados en la trompa de Falopio), se realizan en pacientes inestables o con contraindicaciones o fallas del tratamiento médico."
-  },
-  {
    "donde": "Memorias UdeA 2025, tabla 3: contraindicación absoluta del metotrexato, p. 56",
    "texto": "Embarazo intrauterino"
   }
@@ -5974,7 +5970,7 @@ MP_CONTENIDO.agregar({
   "No: podría dañar un embarazo viable.",
   "Correcta: la tendencia orienta el diagnóstico.",
   "No: no se ha demostrado que el embarazo sea inviable.",
-  "No: está estable y sin signos de rotura."
+  "No: dejaría dos semanas sin seguimiento un posible ectópico."
  ]
 },
 {
@@ -5983,12 +5979,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Hemorragia del primer trimestre: ascenso lento de la β-hCG",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Mujer con 6 semanas de amenorrea, estable, con dolor pélvico leve. La β-hCG pasó de <span class='hy'>1.100 a 1.310 mUI/mL en 48 horas</span>. La ecografía transvaginal sigue sin mostrar la localización. ¿Qué indica este cambio?",
+ "vignette": "Mujer con 6 semanas de amenorrea, estable, con dolor pélvico leve. La β-hCG pasó de <span class='hy'>1.100 a 1.310 mUI/mL en 48 horas</span>. Por vía vaginal aún no se ve saco gestacional en ninguna parte. ¿Qué indica este cambio?",
  "options": [
-  "Confirma un embarazo ectópico",
-  "Confirma un embarazo intrauterino viable",
-  "Apunta a ectópico o a pérdida gestacional",
-  "Apunta a una enfermedad trofoblástica"
+  "Ascenso esperado en un embarazo viable",
+  "Ascenso bajo, que confirma un ectópico",
+  "Ascenso bajo, sin precisar dónde está",
+  "Ascenso propio de enfermedad trofoblástica"
  ],
  "correct": 2,
  "whyCorrect": "Con un valor inicial menor de 1.500 se espera un ascenso de al menos 49 % en 48 horas. Pasar de 1.100 a 1.310 no llega a eso, lo que sugiere ectópico o pérdida, sin decir dónde está el embarazo.",
@@ -6008,12 +6004,12 @@ MP_CONTENIDO.agregar({
    "texto": "El diagnóstico se basa en ecografía, mostrando una masa heterogénea con un patrón característico de \"tormenta de nieve\", y niveles elevados de β-hCG."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: la curva no demuestra la localización.",
   "No: el ascenso es menor del esperado.",
-  "Correcta: el ascenso es insuficiente y hay que seguir el estudio.",
-  "No: se diagnostica con niveles elevados de β-hCG y ecografía."
+  "No: la curva no demuestra la localización.",
+  "Correcta: no alcanza lo esperado y hay que seguir el estudio.",
+  "No: se diagnostica con ecografía y niveles elevados de β-hCG."
  ]
 },
 {
@@ -6022,12 +6018,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Hemorragia del primer trimestre: saco gestacional sin embrión",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Mujer con 6 semanas de amenorrea y manchado escaso. La ecografía transvaginal muestra un <span class='hy'>saco intrauterino de 17 mm sin vesícula vitelina ni embrión</span>. Es su primera ecografía. Está estable y desea el embarazo. ¿Qué conducta tomas?",
+ "vignette": "Mujer con 6 semanas de amenorrea y manchado escaso. La ecografía transvaginal muestra un <span class='hy'>saco intrauterino de 17 mm sin vesícula vitelina ni embrión</span>. Es su primera ecografía. Está estable. ¿Qué conducta tomas?",
  "options": [
   "Repetir la ecografía en 2 semanas",
   "Aspiración manual endouterina",
   "Mifepristona y misoprostol",
-  "Metotrexato IM"
+  "Repetir la β-hCG en 48 horas"
  ],
  "correct": 0,
  "whyCorrect": "Un saco menor de 25 mm sin embrión no confirma la pérdida: es un embarazo de viabilidad incierta. Se confirma si dos semanas después sigue sin haber embrión con actividad cardíaca.",
@@ -6052,7 +6048,7 @@ MP_CONTENIDO.agregar({
   "Correcta: todavía no hay criterios de pérdida.",
   "No: podría interrumpir un embarazo viable.",
   "No: podría interrumpir un embarazo viable.",
-  "No: el embarazo es intrauterino."
+  "No: con un saco dentro del útero, la viabilidad se define por ecografía."
  ]
 },
 {
@@ -6137,15 +6133,15 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 31 años con <span class='hy'>muerte embrionaria a las 9 semanas</span>. Está estable, elige el manejo médico y el hospital tiene mifepristona. ¿Qué esquema indicas?",
  "options": [
-  "Mifepristona 200 mg y luego misoprostol 800 µg",
-  "Mifepristona 600 mg y luego misoprostol 400 µg",
-  "Misoprostol 600 µg por vía oral",
-  "Misoprostol 400 µg por vía vaginal"
+  "Mifepristona 200 mg y misoprostol 400 µg",
+  "Mifepristona 200 mg y misoprostol 800 µg",
+  "Mifepristona 600 mg y misoprostol 400 µg",
+  "Mifepristona 600 mg y misoprostol 800 µg"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "Para el manejo médico se recomienda mifepristona 200 mg por vía oral, seguida de misoprostol 800 µg. Sin mifepristona se usa misoprostol 800 µg.",
  "pearl": "Si se opta por cirugía, la aspiración manual endouterina se prefiere al legrado.",
- "trap": "Usar la dosis del aborto incompleto en una muerte embrionaria.",
+ "trap": "Subir la dosis de mifepristona o bajar la de misoprostol.",
  "cita": [
   {
    "donde": "Memorias UdeA 2025, p. 59",
@@ -6156,12 +6152,12 @@ MP_CONTENIDO.agregar({
    "texto": "Para el manejo quirúrgico, la aspiración manual endouterina (AMEU) es preferida sobre el curetaje por causar menos dolor, menor sangrado y ser más breve (1)."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
+  "No: se recomiendan 800 µg de misoprostol.",
   "Correcta: es el esquema que recomienda la OMS.",
   "No: se recomiendan 200 mg de mifepristona y 800 µg de misoprostol.",
-  "No: es la dosis propuesta para el aborto incompleto.",
-  "No: sin mifepristona se sugieren 800 µg de misoprostol."
+  "No: se recomiendan 200 mg de mifepristona."
  ]
 },
 {
@@ -6272,8 +6268,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Metotrexato en dosis única",
   "Salpingostomía laparoscópica",
-  "Control con ecografía en 4 semanas",
-  "Seguimiento con β-hCG seriada"
+  "Una β-hCG de control en 4 semanas",
+  "β-hCG cada 48 horas"
  ],
  "correct": 3,
  "whyCorrect": "Cumple los criterios de manejo expectante: asintomática, β-hCG menor de 1.000 y en descenso, masa menor de 3 cm, sin actividad cardíaca y con acceso a control.",
@@ -6297,7 +6293,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "No: cumple los criterios para no tratar.",
   "No: no hay rotura ni progresión.",
-  "No: el seguimiento se hace con β-hCG seriada.",
+  "No: los controles se hacen cada 48 horas hasta que sea indetectable.",
   "Correcta: cumple todos los criterios."
  ]
 },
@@ -6780,7 +6776,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Monitoreo fetal intraparto: tipo de desaceleración",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer en trabajo de parto, 7 cm. El trazado muestra descensos de la frecuencia fetal de <span class='hy'>caída y recuperación abruptas</span>, que cambian de forma y aparecen en momentos distintos respecto a cada contracción. ¿Cómo se clasifican?",
+ "vignette": "Mujer en trabajo de parto, 7 cm. El trazado muestra descensos de la frecuencia fetal de <span class='hy'>caída y recuperación abruptas</span>; unas empiezan antes y otras después de la contracción. ¿Cómo se clasifican?",
  "options": [
   "Desaceleraciones tempranas",
   "Desaceleraciones variables",
@@ -6809,7 +6805,7 @@ MP_CONTENIDO.agregar({
    "texto": "también existe un patrón característico del monitoreo fetal categoría 3 que se llama el patrón sinusoidal."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: son graduales y coinciden con la contracción.",
   "Correcta: son abruptas y de relación cambiante.",
@@ -6862,10 +6858,10 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Monitoreo fetal intraparto: reanimación intrauterina",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer sana de 40 semanas, 6 cm, con <span class='hy'>infusión de oxitocina</span>. Aparecen desaceleraciones tardías recurrentes con variabilidad normal. Está en decúbito supino. PA 116/72 mmHg, SpO₂ 98 %. ¿Qué haces primero?",
+ "vignette": "Mujer sana de 40 semanas, 6 cm, con infusión de oxitocina. Aparecen <span class='hy'>desaceleraciones tardías recurrentes</span> con variabilidad normal. Está en decúbito supino. PA 116/72 mmHg, SpO₂ 98 %. ¿Qué haces primero?",
  "options": [
-  "Cesárea inmediata",
-  "Oxígeno por máscara y continuar igual",
+  "Cesárea",
+  "Reducir la oxitocina a la mitad y dar oxígeno",
   "Amniotomía y electrodo fetal",
   "Suspender oxitocina y decúbito lateral"
  ],
@@ -6891,10 +6887,10 @@ MP_CONTENIDO.agregar({
    "texto": "por lo tanto en la evidencia científica actual se aconseja la utilización de oxígeno en patologías que hagan sospechar realmente una disminución del oxígeno materno o utilizarlo solamente por algunos minutos hasta cuando el feto recupere a categoría 1 el monitoreo fetal."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: primero se intenta la reanimación.",
-  "No: deja actuando la oxitocina y no es de rutina.",
+  "No: la deja en decúbito supino y el oxígeno no es de rutina.",
   "No: no corrige la causa.",
   "Correcta: corrige lo reversible."
  ]
@@ -6905,7 +6901,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Monitoreo fetal intraparto: falta de recuperación",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Trazado categoría III a 7 cm de dilatación. Suspendiste la oxitocina, la ubicaste en decúbito lateral y diste líquidos. Han pasado <span class='hy'>9 minutos sin recuperación</span>. El equipo y el quirófano están listos. ¿Qué haces?",
+ "vignette": "Trazado categoría III a 7 cm de dilatación. Suspendiste la oxitocina, la ubicaste en decúbito lateral y diste líquidos. Han pasado <span class='hy'>9 minutos sin recuperación</span>. ¿Qué haces?",
  "options": [
   "Cesárea",
   "Medir el pH del cuero cabelludo",
@@ -6987,11 +6983,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Trabajo de parto: consulta en fase latente",
  "difficulty": "basica",
  "src": "udea_gin25",
- "vignette": "Primigestante sana de 39 semanas con contracciones irregulares desde hace 5 horas. <span class='hy'>Cérvix de 3 cm</span>, membranas íntegras, feto en cefálica y monitoreo normal. Vive a 10 minutos del hospital y tiene quien la acompañe. ¿Qué haces?",
+ "vignette": "Primigestante sana de 39 semanas con contracciones irregulares desde hace 5 horas. <span class='hy'>Cérvix de 3 cm</span>, membranas íntegras, feto en cefálica y monitoreo normal. Vive a 10 minutos del hospital. ¿Qué haces?",
  "options": [
   "Hospitalizar e iniciar oxitocina",
-  "Hospitalizar y romper las membranas",
-  "Cesárea por falta de progreso",
+  "Romper las membranas y observar",
+  "Hospitalizar y vigilar hasta la fase activa",
   "Volver a casa con signos de alarma"
  ],
  "correct": 3,
@@ -7012,11 +7008,11 @@ MP_CONTENIDO.agregar({
    "texto": "no existe un patrón que permita establecer criterios unificados acerca de las anormalidades de la fase latente y en consecuencia no es factible generar un algoritmo de manejo derivado; razón principal por la cual se debe evitar la admisión hospitalaria antes de que la mujer se encuentre en la fase activa, dilatación igual o mayor a 6 cm, excepto en casos en que sea necesario vigilancia de morbilidad materna o fetal, condición social que requiera aseguramiento o en mujeres en el contexto de una inducción de parto farmacológico."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: interviene un proceso normal.",
   "No: interviene un proceso normal.",
-  "No: en fase latente no hay detención del parto.",
+  "No: sin enfermedad ni riesgo social, se evita ingresarla antes de la fase activa.",
   "Correcta: es de bajo riesgo y tiene fácil acceso."
  ]
 },
@@ -7116,12 +7112,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Trabajo de parto: expulsivo con analgesia epidural",
  "difficulty": "avanzada",
  "src": "udea_gin25",
- "vignette": "Primípara con <span class='hy'>analgesia epidural</span> que lleva <span class='hy'>3 horas y 10 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien y quiere seguir pujando. ¿Qué haces?",
+ "vignette": "Primípara con <span class='hy'>analgesia epidural</span> que lleva <span class='hy'>3 horas y 10 minutos en expulsivo</span>. El feto desciende lentamente, está en estación +1 y el monitoreo es categoría I. La madre está bien. ¿Qué haces?",
  "options": [
-  "Cesárea por expulsivo prolongado",
+  "Cesárea",
   "Continuar el pujo y reevaluar",
   "Fórceps en este momento",
-  "Episiotomía para acelerar el nacimiento"
+  "Episiotomía mediolateral"
  ],
  "correct": 1,
  "whyCorrect": "En la primípara el límite es de 3 horas y se agrega 1 hora si tiene analgesia epidural. Aún no es un expulsivo prolongado y hay descenso.",
@@ -7578,11 +7574,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Desgarro del esfínter anal: periné íntegro",
  "difficulty": "dificil",
  "src": "udea_gin25",
- "vignette": "Primípara que acaba de tener un parto con vacuum. El <span class='hy'>periné se ve íntegro</span> y hay un desgarro vaginal posterior pequeño que no sangra. Con su consentimiento, ¿qué no puedes omitir antes de terminar la atención?",
+ "vignette": "Primípara que acaba de tener un parto con vacuum. El <span class='hy'>periné se ve íntegro</span> y hay un desgarro vaginal posterior pequeño que no sangra. ¿Qué haces antes de dar por terminada la revisión?",
  "options": [
   "Ecografía transanal",
   "Tacto rectal",
-  "Revisión diferida si hay síntomas",
+  "Repetir la inspección visual",
   "Manometría anal"
  ],
  "correct": 1,
@@ -7612,14 +7608,14 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, OASIS, p. 202",
-   "texto": "única herramienta para diagnóstico temprano de OASIS oculta o con periné intacto"
+   "texto": "La realización del examen rectal digital ha sido un punto de controversia a lo largo de los años, ya que algunos autores consideraban que puede tener como consecuencia angustia en las puérperas, especialmente en aquellas con antecedente de agresión sexual, lo cual puede no encontrarse documentado. Sin embargo, la recomendación actual apoyada por diferentes guías y sociedades es su realización sistemática ya que es la única herramienta para diagnóstico temprano de OASIS oculta o con periné intacto"
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: la imagen se describe para el seguimiento posparto.",
   "Correcta: detecta lesiones ocultas y ojales rectovaginales.",
-  "No: el periné se examina en todas tras el parto vaginal.",
+  "No: la inspección se combina con palpación.",
   "No: no hace parte del examen inmediato que se describe."
  ]
 },
@@ -7631,12 +7627,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Son las 2 a. m. y una puérpera tiene un desgarro que compromete ambos esfínteres. <span class='hy'>No sangra y está estable</span>. El ginecólogo con experiencia y el quirófano estarán disponibles en 7 horas. ¿Qué haces?",
  "options": [
-  "Repararlo en la sala de partos",
-  "Cerrar la piel ahora y reparar en 48 horas",
-  "Diferir la reparación 6 semanas",
-  "Esperar y repararlo en quirófano"
+  "Repararlo ahora en la sala de partos",
+  "Repararlo en quirófano a las 7 horas",
+  "Repararlo en quirófano a las 24 horas",
+  "Repararlo en quirófano a las 48 horas"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "Si no hay recursos, la reparación puede retrasarse hasta 12 horas sin peores resultados. Es mejor hacerla en quirófano y con personal capacitado.",
  "pearl": "En un ensayo, reparar a las 8 a 12 horas dio la misma continencia al año.",
  "trap": "Reparar de prisa, con mala luz y sin relajación muscular.",
@@ -7661,9 +7657,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: los desgarros de tercer y cuarto grado se reparan en salas de cirugía.",
-  "No: solo se describe retrasarla hasta 12 horas sin efectos negativos.",
-  "No: la reparación no se difiere semanas: el límite descrito es de 12 horas.",
-  "Correcta: está dentro de las 12 horas y con mejores condiciones."
+  "Correcta: está dentro de las 12 horas y con mejores condiciones.",
+  "No: supera las 12 horas descritas sin efectos negativos.",
+  "No: queda muy por fuera del plazo de 12 horas."
  ]
 },
 {
@@ -7676,7 +7672,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Cefazolina más metronidazol",
   "Ampicilina más gentamicina",
-  "Cefazolina en monoterapia",
+  "Cefazolina",
   "Clindamicina en dosis única"
  ],
  "correct": 0,
@@ -7750,11 +7746,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Desgarro del esfínter anal: prevención en el expulsivo",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Una gestante de 39 semanas pregunta qué medida tiene <span class='hy'>evidencia para prevenir los desgarros del esfínter</span> en un parto vaginal. ¿Cuál le recomiendas para su parto?",
+ "vignette": "Una gestante de 33 semanas pregunta qué medida tiene <span class='hy'>evidencia para prevenir los desgarros del esfínter</span> en un parto vaginal. ¿Cuál le recomiendas para su parto?",
  "options": [
   "Masaje perineal desde la semana 35",
   "Compresas calientes en el expulsivo",
-  "Episiotomía de rutina",
+  "Episiotomía medial",
   "Entrenamiento del piso pélvico"
  ],
  "correct": 1,
@@ -7771,27 +7767,23 @@ MP_CONTENIDO.agregar({
    "texto": "En una revisión de Cochrane (16), encontraron reducción de la tasa de laceraciones que requerían sutura en nulíparas con un número necesario a tratar de 15"
   },
   {
-   "donde": "Memorias UdeA 2025, OASIS, p. 201",
-   "texto": "la recomendación actual apoyada por la FIGO es su restricción para casos seleccionados en lugar de la episiotomía rutinaria"
-  },
-  {
-   "donde": "Memorias UdeA 2025, OASIS, p. 201",
-   "texto": "el parto por cesárea no se ha asociado con una disminución de las tasas de incontinencia fecal a largo plazo y, por lo tanto, no se recomienda de forma rutinaria para reducir las complicaciones de las lesiones obstétricas."
-  },
-  {
    "donde": "Memorias UdeA 2025, OASIS, p. 200",
    "texto": "Se ha encontrado una disminución significativa con un RR = 0,48 (IC = 0,28-0,84), con la aplicación de compresas caliente en el periné durante la segunda etapa del trabajo de parto"
   },
   {
    "donde": "Memorias UdeA 2025, OASIS, p. 200",
    "texto": "Entrenamiento en los músculos del piso pélvico: Se ha encontrado en un metaanálisis de estudios aleatorizados, que mujeres con continencia que recibieron entrenamiento en los músculos del piso pélvico tuvieron reducción en un 30 % del reporte de incontinencia urinaria en los 6 meses"
+  },
+  {
+   "donde": "Memorias UdeA 2025, OASIS, p. 201",
+   "texto": "Episiotomía: la técnica de la episiotomía tiene un papel importante en la incidencia de OASIS, y es menor en las episiotomías medio laterales en comparación con las mediales, por lo que esta debe ser la técnica de elección"
   }
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
   "No: no redujo las lesiones del esfínter.",
   "Correcta: redujeron las lesiones del esfínter.",
-  "No: la recomendación es restringirla.",
+  "No: se asocia con más lesiones del esfínter que la mediolateral.",
   "No: se describe para reducir la incontinencia urinaria, no las lesiones del esfínter."
  ]
 },
@@ -7852,7 +7844,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Solifenacina",
   "Mirabegrón",
-  "Oxibutinina en dosis máxima con mirabegrón",
+  "Solifenacina más mirabegrón",
   "Estrógeno oral"
  ],
  "correct": 0,
@@ -7898,7 +7890,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 84 años con <span class='hy'>demencia moderada</span> que vive con su hija. Moja el pañal porque avisa tarde cuando siente ganas. El uroanálisis es normal y no tiene retención. ¿Qué medida inicial es la más apropiada?",
  "options": [
   "Oxibutinina oral",
-  "Ejercicios de piso pélvico autónomos",
+  "Ejercicios de piso pélvico",
   "Micción inducida a intervalos regulares",
   "Entrenamiento vesical con distracción"
  ],
@@ -7928,7 +7920,7 @@ MP_CONTENIDO.agregar({
    "texto": "somnolencia y confusión. Debido a los efectos adversos"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: los antimuscarínicos pueden causar confusión.",
   "No: exigen contracciones voluntarias y repetidas.",
@@ -8044,12 +8036,12 @@ MP_CONTENIDO.agregar({
  "topic": "Ginecología · Menopausia: diagnóstico del síndrome genitourinario",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer de 56 años, última menstruación a los 51. Consulta por ardor vulvar, dispareunia y disuria. Los urocultivos son negativos. La <span class='hy'>vagina se ve pálida y sin rugosidades</span>, sin flujo ni lesiones. Sospechas síndrome genitourinario: ¿cómo lo confirmas?",
+ "vignette": "Mujer de 56 años, última menstruación a los 51. Consulta por ardor vulvar, dispareunia y disuria. Los urocultivos son negativos. La <span class='hy'>vagina se ve pálida y sin rugosidades</span>, sin flujo ni lesiones. Sospechas síndrome genitourinario: ¿en qué se basa su diagnóstico?",
  "options": [
-  "Confirmar con FSH",
-  "Confirmar con estradiol sérico",
-  "Confirmar con índice de maduración",
-  "Diagnosticar con la clínica"
+  "La FSH elevada",
+  "El estradiol bajo",
+  "El índice de maduración vaginal",
+  "Los síntomas y los signos"
  ],
  "correct": 3,
  "whyCorrect": "El diagnóstico se hace con síntomas molestos, signos compatibles y exclusión de otras causas. Las hormonas en sangre no lo confirman ni lo descartan.",
@@ -8198,7 +8190,7 @@ MP_CONTENIDO.agregar({
   "Esperar a completar 12 meses",
   "Estudiar a la pareja ahora",
   "Inducir la ovulación con letrozol",
-  "Remitir directo a fertilización in vitro"
+  "Remitir a fertilización in vitro"
  ],
  "correct": 1,
  "whyCorrect": "Desde los 35 años, la infertilidad se define tras 6 meses sin embarazo. Se estudia a los dos a la vez.",
@@ -8226,7 +8218,7 @@ MP_CONTENIDO.agregar({
    "texto": "La infertilidad se define como la ausencia de embarazo después de 12 meses de relaciones sexuales sin protección en una pareja en que la mujer tiene menos de 35 años"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: ese plazo es para menores de 35 años.",
   "Correcta: ya cumple el criterio por su edad.",
@@ -8283,7 +8275,7 @@ MP_CONTENIDO.agregar({
  "topic": "Ginecología · Infertilidad: espermograma alterado",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Pareja con 14 meses de infertilidad. La evaluación de ella es normal. El primer espermograma de él, tomado con 3 días de abstinencia, muestra <span class='hy'>9 millones de espermatozoides/mL</span>. Él no tiene antecedentes de importancia. ¿Qué sigue?",
+ "vignette": "Pareja con 14 meses de infertilidad. La evaluación de ella es normal. El espermograma de él, tomado con 3 días de abstinencia, muestra <span class='hy'>9 millones de espermatozoides/mL</span>. Él no tiene antecedentes de importancia. ¿Qué sigue?",
  "options": [
   "Repetirlo al cabo de un mes",
   "Biopsia testicular",
@@ -8328,7 +8320,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 31 años con infertilidad y sin antecedentes pélvicos. La histerosalpingografía informa <span class='hy'>obstrucción tubárica proximal bilateral</span>. En este contexto, el valor predictivo positivo del examen es 38 % y el negativo, 94 %. ¿Cómo procedes?",
  "options": [
-  "Diagnosticar factor tubárico definitivo",
+  "Diagnosticar factor tubárico",
   "Remitir a fertilización in vitro",
   "Confirmar con otro estudio",
   "Descartar el factor tubárico"
@@ -8347,7 +8339,7 @@ MP_CONTENIDO.agregar({
    "texto": "En caso de evidenciar obstrucción bilateral, se puede considerar un abordaje quirúrgico para restaurar la permeabilidad tubárica que, según el nivel de la obstrucción, podría ser histeroscópico o laparoscópico, o considerar estimulación ovárica con fertilización in vitro (IVF, por sus siglas en inglés)"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: es más probable que sea un falso positivo.",
   "No: primero se confirma la obstrucción.",
@@ -8403,7 +8395,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 63 años sin factores de riesgo. Hace 5 meses consultó por manchado, el endometrio medía 4 mm y la dejaron en vigilancia. Desde entonces <span class='hy'>ha vuelto a sangrar tres veces</span>. La ecografía de hoy sigue igual y el cuello es normal. ¿Cuál es el paso siguiente?",
  "options": [
   "Repetir la ecografía en 6 meses",
-  "Dar estrógeno vaginal por atrofia",
+  "Dar estrógeno vaginal",
   "Tomar biopsia de endometrio",
   "Citología cervical y control"
  ],
@@ -8425,7 +8417,7 @@ MP_CONTENIDO.agregar({
    "texto": "El objetivo primario de la evaluación inicial de una paciente menopáusica con sangrado es descartar cáncer y luego identificar la causa para poder definir un plan de tratamiento"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: retrasa el estudio de un posible cáncer.",
   "No: asume la causa sin haber descartado cáncer.",
@@ -8441,9 +8433,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "A una mujer de 65 años con diabetes le tomaron una biopsia con Pipelle por sangrado. El informe es de tejido benigno. <span class='hy'>Dos meses después sigue sangrando</span> y la ecografía sugiere una lesión focal en la cavidad. ¿Qué haces?",
  "options": [
-  "Aceptar el resultado y vigilar",
+  "Pedir una resonancia de pelvis",
   "Dar progestágeno por 3 meses",
-  "Repetir el Pipelle en 6 meses",
+  "Repetir el Pipelle ahora",
   "Histeroscopia con curetaje"
  ],
  "correct": 3,
@@ -8472,11 +8464,11 @@ MP_CONTENIDO.agregar({
    "texto": "desea realizar procedimientos excisionales de patologías focales como pólipos o miomas; permite la visión directa del endometrio y toma de muestra dirigidas"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
-  "No: el sangrado persistente exige más estudio.",
+  "No: el sangrado persistente exige tomar tejido, no otra imagen.",
   "No: retrasa el diagnóstico de la lesión.",
-  "No: repite la misma limitación y demora el estudio.",
+  "No: es a ciegas y puede volver a no tomar la lesión.",
   "Correcta: permite ver la lesión y tomar tejido."
  ]
 },
@@ -8522,7 +8514,7 @@ MP_CONTENIDO.agregar({
   "Biopsia de endometrio con Pipelle",
   "Histeroscopia para ver la cavidad",
   "Progestágeno y nueva ecografía",
-  "Vigilar y consultar si sangra"
+  "Vigilancia clínica"
  ],
  "correct": 3,
  "whyCorrect": "El umbral de 4 mm se usa en mujeres con sangrado. Sin sangrado, no se ha demostrado un grosor que justifique biopsia indiscriminada.",
@@ -8542,7 +8534,7 @@ MP_CONTENIDO.agregar({
    "texto": "La histeroscopia de otra manera es altamente recomendada en pacientes con HUA posmenopáusica, en especial en quienes se sospechan lesiones focales"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: el umbral de 4 mm es para mujeres con sangrado.",
   "No: no hay sangrado ni una lesión focal.",
@@ -8615,8 +8607,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Terapia hormonal hasta la edad habitual de la menopausia",
   "Terapia hormonal hasta que cedan los sofocos",
-  "Terapia hormonal durante 5 años como máximo",
-  "Calcio y vitamina D mientras tolere los síntomas"
+  "Terapia hormonal durante 5 años",
+  "Calcio y vitamina D"
  ],
  "correct": 0,
  "whyCorrect": "La terapia repone lo que el ovario dejó de producir. Se mantiene hasta la edad promedio de la menopausia para proteger el hueso y el corazón, aunque haya pocos síntomas.",
@@ -8636,7 +8628,7 @@ MP_CONTENIDO.agregar({
    "texto": "y pueden obtener beneficios significativos en la calidad de vida del alivio de los síntomas y prevención de deterioro óseo precoz y enfermedad cardiovascular prematura"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: protege el hueso y el sistema cardiovascular.",
   "No: la indicación no depende solo de los sofocos.",
@@ -8652,12 +8644,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 69 años, sana y <span class='hy'>sin sofocos ni síntomas vaginales</span>. Su densitometría es normal. Leyó que las hormonas previenen el infarto y la demencia y te pide que se las formules. ¿Qué le respondes?",
  "options": [
-  "Que la vía transdérmica sí ofrece esa prevención",
-  "Que no se indican para prevenir esas enfermedades",
-  "Que la prevención se logra si su riesgo es bajo",
-  "Que la prevención exige añadir progesterona"
+  "Sí, si se usa la vía transdérmica",
+  "Sí, si su riesgo es bajo",
+  "No, debió empezarla antes de los 60",
+  "No, no se indica para prevenirlas"
  ],
- "correct": 1,
+ "correct": 3,
  "whyCorrect": "La evidencia no apoya la terapia hormonal para prevenir enfermedad coronaria, ataque cerebrovascular o demencia. A su edad, además, los riesgos son mayores.",
  "pearl": "El mejor balance se logra antes de los 60 años o en los primeros 10 años de menopausia.",
  "trap": "Usar la terapia hormonal como tratamiento antienvejecimiento.",
@@ -8672,10 +8664,6 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2025, Terapia hormonal, p. 233",
-   "texto": "Sin embargo, es importante señalar que la WHI empleó sólo una vía de administración (oral), una formulación de estrógeno (estrógenos equinos conjugados 0,625 mg) y sólo un progestágeno (acetato de medroxiprogesterona 2,5 mg)"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Terapia hormonal, p. 233",
    "texto": "las mujeres menores de 60 años tuvieron una relación beneficio-riesgo más favorable que las mujeres de 60 a 69 años o de 70 a 79 años."
   },
   {
@@ -8683,12 +8671,12 @@ MP_CONTENIDO.agregar({
    "texto": "por lo cual hoy se acepta por las diferentes sociedades académicas la “ventana de oportunidad” de tratar a las mujeres menores de 60 años o en los 10 años consiguientes a su último periodo menstrual."
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: no se respalda su uso para prevenir enfermedades crónicas.",
-  "Correcta: no tiene síntomas ni otra indicación.",
   "No: un riesgo bajo no crea una indicación preventiva.",
-  "No: tampoco se respalda con progestágeno para ese fin."
+  "No: empezar antes tampoco se respalda para prevenir esas enfermedades.",
+  "Correcta: no tiene síntomas ni otra indicación."
  ]
 },
 {
@@ -8736,12 +8724,12 @@ MP_CONTENIDO.agregar({
  "topic": "Ginecología · Terapia hormonal: necesidad de anticoncepción",
  "difficulty": "residencia",
  "src": "udea_gin25",
- "vignette": "Mujer de 47 años con ciclos cada 40 a 70 días y bochornos. Empezó <span class='hy'>terapia hormonal hace un mes</span>. Tiene vida sexual activa y dejó el preservativo porque cree que las hormonas ya la protegen. ¿Qué le aclaras?",
+ "vignette": "Mujer de 47 años con ciclos cada 40 a 70 días y bochornos. Empezó <span class='hy'>terapia hormonal hace un mes</span>. Tiene vida sexual activa y pregunta si la terapia le basta para evitar un embarazo. ¿Qué le respondes?",
  "options": [
-  "La terapia hormonal la protege",
+  "La terapia hormonal ya la protege",
   "Quedará protegida desde el tercer mes",
-  "Necesita además un anticonceptivo",
-  "A su edad no necesita anticoncepción"
+  "Todavía necesita un anticonceptivo",
+  "A su edad ya no necesita anticoncepción"
  ],
  "correct": 2,
  "whyCorrect": "La terapia hormonal rara vez suprime la ovulación. En la perimenopausia puede haber ovulación hasta la última menstruación.",
@@ -8765,7 +8753,7 @@ MP_CONTENIDO.agregar({
    "texto": "Otra opción para pacientes intolerantes al progestágeno sería un dispositivo intrauterino de levonorgestrel, eficaz además de anticoncepción, aunque no está autorizado para la protección endometrial en todos los países"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "No: rara vez suprime la ovulación.",
   "No: la terapia no sirve como anticonceptivo.",
@@ -8784,10 +8772,10 @@ MP_CONTENIDO.agregar({
   "Iniciar estradiol transdérmico y progesterona",
   "Medir FSH para confirmar la menopausia",
   "Iniciar un progestágeno continuo",
-  "Estudiar la causa del sangrado"
+  "Pedir ecografía transvaginal"
  ],
  "correct": 3,
- "whyCorrect": "El sangrado vaginal sin explicación es una contraindicación. Hay que descartar cáncer de endometrio antes de formular hormonas.",
+ "whyCorrect": "El sangrado vaginal sin explicación es una contraindicación. Se empieza por la ecografía transvaginal. Hay que descartar cáncer de endometrio antes de formular hormonas.",
  "pearl": "La terapia hormonal conlleva riesgo de ataque cerebrovascular, enfermedad cardiovascular, cáncer de mama y tromboembolia venosa.",
  "trap": "Atribuir el sangrado a la menopausia y tratarlo con hormonas.",
  "cita": [
@@ -8806,6 +8794,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 230",
    "texto": "La menopausia es un proceso fisiológico normal en la mujer que implica la desaparición de las menstruaciones. El término se deriva de las palabras griegas: men (mes) y pausis (cesación), se considera como la fecha del último ciclo menstrual de la mujer, por lo tanto, su diagnóstico se hace en forma retrospectiva, un año posterior a este momento."
+  },
+  {
+   "donde": "Memorias UdeA 2025, sangrado uterino y terapia hormonal, p. 158",
+   "texto": "Debido a esto la ACOG ha recomendado utilizar la ecografía transvaginal como evaluación inicial apropiada para pacientes con sangrado uterino posmenopáusico"
   }
  ],
  "verificado": "2026-12-29",
@@ -8813,7 +8805,7 @@ MP_CONTENIDO.agregar({
   "No: el sangrado sin explicación la contraindica.",
   "No: ya lleva 6 años sin menstruar.",
   "No: el sangrado sin explicación contraindica la terapia.",
-  "Correcta: el sangrado se aclara antes de tratar."
+  "Correcta: es la evaluación inicial del sangrado posmenopáusico."
  ]
 },
 {
@@ -8961,13 +8953,13 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Gestante de 18 semanas que venía bien controlada con levotiroxina. Hace 6 semanas empezó calcio y sulfato ferroso y <span class='hy'>toma todo junto al desayuno</span>. La TSH subió de 2,1 a 6,8 mUI/L. No olvida las dosis. ¿Cómo debe tomar la levotiroxina frente a los suplementos?",
  "options": [
-  "Junto con ellos, en ayunas",
   "Separada 30 minutos de ellos",
   "Separada 1 hora de ellos",
-  "Separada 3 horas de ellos"
+  "Separada 2 horas de ellos",
+  "Separada 4 horas de ellos"
  ],
  "correct": 3,
- "whyCorrect": "El calcio y el hierro interfieren con la absorción de la levotiroxina. Debe separarse al menos 3 horas de ellos y tomarse con el estómago vacío.",
+ "whyCorrect": "El calcio y el hierro interfieren con la absorción de la levotiroxina. Debe separarse al menos 3 horas de ellos, así que 4 horas cumple, y tomarse con el estómago vacío.",
  "pearl": "También puede tomarla de noche, 3 horas después de cenar.",
  "trap": "Confundir el margen con el desayuno con el margen con el calcio y el hierro.",
  "cita": [
@@ -8982,10 +8974,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-29",
  "porOpcion": [
-  "No: el calcio y el hierro interfieren con su absorción.",
   "No: 30 a 60 minutos es el margen con el desayuno, no con los suplementos.",
   "No: con calcio y hierro la separación mínima es de 3 horas.",
-  "Correcta: evita que interfieran con su absorción."
+  "No: no alcanza la separación mínima de 3 horas.",
+  "Correcta: cumple la separación mínima de 3 horas con los suplementos."
  ]
 },
 {
@@ -9277,7 +9269,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin25",
  "vignette": "Mujer de 20 años que tomó levonorgestrel 1,5 mg a las 12 horas de una relación sin protección. <span class='hy'>Vomitó 90 minutos después</span>. Ya se siente bien. ¿Qué le indicas?",
  "options": [
-  "Repetir la dosis con un antiemético",
+  "Repetir la dosis completa",
   "No repetir la dosis",
   "Tomar media dosis adicional",
   "Esperar y hacer una prueba en 3 semanas"
@@ -9296,7 +9288,7 @@ MP_CONTENIDO.agregar({
    "texto": "se debe advertir a las mujeres que la AE no protege contra infecciones de transmisión sexual (ITS) y fomentar la adopción de métodos anticonceptivos regulares con mejor perfil de seguridad y menores efectos secundarios"
   }
  ],
- "verificado": "2026-12-28",
+ "verificado": "2026-12-29",
  "porOpcion": [
   "Correcta: vomitó antes de las 3 horas.",
   "No: el vómito antes de 3 horas puede reducir la eficacia.",
