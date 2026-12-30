@@ -83,5 +83,12 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 | Glaucoma (5 casos) | AAO, Primary Open-Angle Glaucoma Preferred Practice Pattern, Ophthalmology 2026 — https://doi.org/10.1016/j.ophtha.2025.12.029 | **Sí** |
 | Priapismo (2 casos) | EAU Guidelines on Sexual and Reproductive Health, edición 2026 (documento completo, uroweb.org) | **Sí** |
 
+## Para contrastar el bloque 4 (no bloquea la auditoría)
+
+| Documento | Casos | Por qué |
+|---|---|---|
+| 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy — https://doi.org/10.1093/eurheartj/ehaf193 | gin-c132, gin-c133 | El sitio de la ESC no dejó descargarla; falta confirmar la contraindicación preconcepcional y la meta de anti-Xa |
+| Pituitary Society, consenso de prolactinoma 2023 — https://doi.org/10.1038/s41574-023-00886-5 | gin-c120 a gin-c123 | Solo se pudo ver el resumen |
+
 Esta lista la genera `node tools/auditoria/bloque.js faltan` (desde `medipulse/`); la revisión y los reemplazos se
 escriben a mano.
