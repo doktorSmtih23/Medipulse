@@ -19725,10 +19725,6 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
-   "texto": "Se emplean cuando la espirometría pre y pos broncodilatador es normal y no permite un diagnóstico concluyente"
-  },
-  {
-   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
    "texto": "Disminución del FEV1 desde el valor basal de ≥20 % con dosis estándar de metacolina"
   },
   {
@@ -19746,6 +19742,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
    "texto": "Capacidad de difusión de monóxido de carbono (DLCO) La DLCO normal varía entre 20 y 30 ml/min/mmHg. Esta prueba refleja múltiples componentes de la función pulmonar, incluyendo la capacidad de difusión de la membrana alveolocapilar"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
+   "texto": "Las pruebas de broncoprovocación son estudios utilizados para evaluar la hiperreactividad bronquial. Se emplean cuando la espirometría pre y pos broncodilatador es normal y no permite un diagnóstico concluyente"
   }
  ],
  "verificado": "2026-12-30",
@@ -19807,7 +19807,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_mi25",
  "vignette": "Hombre de 68 años con EPOC leve y <span class='hy'>disnea desproporcionada</span>. Su capacidad de difusión de monóxido de carbono es de 34 % del predicho. ¿Qué debes buscar?",
  "options": [
-  "Avance del enfisema",
+  "Obstrucción de la vía aérea superior",
   "Hiperreactividad bronquial asociada",
   "Hipertensión pulmonar asociada",
   "Atrapamiento aéreo sin hiperinsuflación"
@@ -19836,11 +19836,15 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
    "texto": "Las pruebas de broncoprovocación son estudios utilizados para evaluar la hiperreactividad bronquial"
+  },
+  {
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar, p. 148",
+   "texto": "El FIF50 % corresponde a los flujos medidos tras la inspiración y espiración forzada cuando se ha inhalado o exhalado el 50 % de la capacidad vital. Aunque no se usan de forma rutinaria en la interpretación de la espirometría, pueden ser útiles para valorar la obstrucción de la vía aérea superior"
   }
  ],
  "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la difusión baja según la gravedad del enfisema, y aquí es leve.",
+  "No: se valora con los flujos de la curva flujo-volumen.",
   "No: se evalúa con pruebas de broncoprovocación.",
   "Correcta: es una causa que hay que buscar.",
   "No: eso se identifica con los volúmenes pulmonares."
@@ -19866,11 +19870,11 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
-   "texto": "Infarto de miocardio en la última semana"
+   "texto": "Infección respiratoria activa como TBC o influenza (riesgo de infección en el personal de salud)"
   },
   {
-   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar",
-   "texto": "Infección respiratoria activa como TBC o influenza (riesgo de infección en el personal de salud)"
+   "donde": "Memorias UdeA 2025, Pruebas de función pulmonar, p. 149",
+   "texto": "Contraindicaciones de la espirometría o de la curva de flujo-volumen … Infarto de miocardio en la última semana"
   }
  ],
  "verificado": "2026-12-30",

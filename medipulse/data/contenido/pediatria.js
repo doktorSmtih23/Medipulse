@@ -8137,14 +8137,6 @@ MP_CONTENIDO.agregar({
  "trap": "Elegir el inotrópico sin pensar en la circulación pulmonar.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 110",
-   "texto": "Disfunción sistólica. * Falla cardíaca con RVS normal o alta."
-  },
-  {
-   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 108",
-   "texto": "a dosis bajas actúa sobre receptores β y produce aumento del GC, mientras que a dosis altas predomina el efecto α con vasoconstricción"
-  },
-  {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 112",
    "texto": "La dopamina no se recomienda como primera línea por mayor riesgo de arritmias"
   },
@@ -8153,13 +8145,21 @@ MP_CONTENIDO.agregar({
    "texto": "El milrinone inhibe las fosfodiesterasas miocárdicas y vasculares"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, columnas mecanismo, indicaciones y precauciones",
    "texto": "Milrinone Inhibidor PDE-3 → ↑AMPc → Vasodilatación pulmonar y sistémica, inotropismo y lusitropismo positivo * Disfunción miocárdica postoperatoria. * Falla cardíaca con disfunción del ventrículo derecho. * Hipertensión pulmonar. * Desmonte de ECMO. * Hipotensión. * Arritmias. * Acumulación en falla renal"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
+   "texto": "La dobutamina es el agente de primera elección cuando predomina la disfunción miocárdica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 108",
+   "texto": "la epinefrina, que a dosis bajas actúa sobre receptores β y produce aumento del GC, mientras que a dosis altas predomina el efecto α con vasoconstricción"
   }
  ],
  "verificado": "2026-12-30",
  "porOpcion": [
-  "No: su uso es la disfunción sistólica; con hipertensión pulmonar se prefiere la milrinona.",
+  "No: se elige cuando predomina la disfunción miocárdica; con hipertensión pulmonar se prefiere la milrinona.",
   "Correcta: apoya el ventrículo derecho y dilata la circulación pulmonar.",
   "No: a dosis altas predomina la vasoconstricción.",
   "No: aumenta las arritmias y no es de primera línea."
@@ -8424,15 +8424,19 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
-   "texto": "Es el propio paciente el que describe la intensidad del dolor, por lo que se recomienda su uso a partir de los 3 a 4 años"
-  },
-  {
-   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
    "texto": "Para estas es necesario que los niños además de saber contar sepan el significado de los números en la escala, lo que suele darse a partir de los 7 a 8 años"
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
    "texto": "una de las más usadas es la Escala Cara, Piernas, Actividad, Llanto y Consuelo (FLACC)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
+   "texto": "Métodos de autoevaluación Es el propio paciente el que describe la intensidad del dolor, por lo que se recomienda su uso a partir de los 3 a 4 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
+   "texto": "la escala de caras donde hay rostros con diferentes expresiones faciales ordenadas desde la ausencia del dolor hasta el máximo dolor posible, como la escala de caras Wong-Baker y la escala revisada del dolor facial (FPS-R, por sus siglas en inglés)"
   }
  ],
  "verificado": "2026-12-30",
@@ -8580,16 +8584,16 @@ MP_CONTENIDO.agregar({
    "texto": "un ascenso acelerado a través de los percentiles indica que los mecanismos compensatorios clásicos (redistribución de LCR y sangre venosa) han sido sobrepasados por un aumento patológico de volumen en algún componente"
   },
   {
-   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 39",
-   "texto": "mucopolisacaridosis, donde se acumulan sustratos"
-  },
-  {
    "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 40",
    "texto": "fontanela abombada y tensa es un signo de alarma cardinal); signos de hipertensión intracraneal: vómitos en escopeta"
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 42",
    "texto": "se reserva para situaciones agudas, ponderando su riesgo de radiación"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 39",
+   "texto": "Megalencefalia: aumento real del volumen del parénquima cerebral. Puede ser anatómica (aumento del número o tamaño de las células) o metabólica (trastornos de almacenamiento como leucodistrofias o mucopolisacaridosis, donde se acumulan sustratos en el tejido cerebral)"
   }
  ],
  "verificado": "2026-12-30",

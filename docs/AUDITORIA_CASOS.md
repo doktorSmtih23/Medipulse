@@ -168,3 +168,7 @@ columnas de la página (la herramienta de citas no lo ve: cada cita nueva se lee
 se busca la copia limpia); una pregunta que cualquiera contesta sin saber el tema («tiene fiebre, ¿juega?»):
 se pregunta algo que exija el dato; y una escala de autoevaluación ofrecida para un niño que por su edad nadie
 pondría a responder (el distractor se descarta por sentido común aunque la fuente dé la edad).
+En la tercera y la cuarta revisión: tras reescribir una pregunta, ninguna cita nombraba la respuesta nueva
+(miocarditis, FLACC): al cambiar la clave se vuelve a comprobar que una cita la nombre; una celda de tabla citada
+sin decir de qué columna es (va en el localizador); y un plazo del curso que la guía vigente acorta (deporte tras
+miocarditis: el curso dice seis meses y la guía AHA/ACC 2025 admite menos de tres en casos seleccionados).
