@@ -4770,7 +4770,7 @@ MP_CONTENIDO.agregar({
   "Controlar la dosis con TTPa cada mes"
  ],
  "correct": 2,
- "whyCorrect": "La enoxaparina exige medir anti-Xa (meta 0,8 a 1,2 U/mL) y ajustar la dosis cada semana. Sin esos niveles está contraindicada, porque la dosis fija se asocia con trombosis de la válvula.",
+ "whyCorrect": "La enoxaparina exige medir anti-Xa y ajustar la dosis cada semana. Sin esos niveles está contraindicada, porque la dosis fija se asocia con trombosis de la válvula.",
  "pearl": "Con menos de 5 mg diarios de warfarina, el riesgo de embriopatía es bajo y se puede continuar.",
  "trap": "Pasar a enoxaparina por peso y no volver a controlarla.",
  "cita": [

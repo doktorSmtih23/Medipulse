@@ -6707,12 +6707,12 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Mujer de 35 años con hemoperitoneo masivo y PA de 65/30 mmHg. Se decide un REBOA <span class='hy'>entre la subclavia izquierda y el tronco celíaco</span>. ¿Qué tiempo de oclusión conviene no superar idealmente?",
  "options": [
+  "5 minutos",
   "15 minutos",
-  "30 minutos",
-  "45 minutos",
-  "60 minutos"
+  "60 minutos",
+  "90 minutos"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "Esa es la zona 1. La oclusión prolongada causa isquemia distal y falla multiorgánica; idealmente no pasa de 15 minutos.",
  "pearl": "En la zona 3, usada en hemorragias pélvicas, el tiempo de oclusión tolerado es mayor.",
  "trap": "Usar en la zona 1 los tiempos de la zona 3.",
@@ -6736,10 +6736,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-30",
  "porOpcion": [
+  "No: el tiempo ideal descrito para esa zona es mayor.",
   "Correcta: es el límite ideal de la zona 1.",
-  "No: es el límite de la zona 3.",
-  "No: aumenta la isquemia visceral.",
-  "No: aumenta la isquemia visceral."
+  "No: supera los límites descritos para las dos zonas.",
+  "No: con esa duración aumenta mucho la isquemia distal."
  ]
 },
 {
