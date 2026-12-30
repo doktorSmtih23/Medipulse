@@ -47,14 +47,24 @@ if (modo === "ver") {
   const porFuente = {};
   for (const q of todos) if (cola.has(String(q.id))) (porFuente[q.src] = porFuente[q.src] || []).push(q.id);
   if (modo === "faltan") {
-    console.log("| Casos | Documento | Enlace |\n|---|---|---|");
-    Object.entries(porFuente).filter(([src]) => sinDocumento.has(src)).sort((a, b) => b[1].length - a[1].length)
-      .forEach(([src, ids]) => {
+    // Con un mes de margen: no tiene sentido pedir un documento que sale de los 5 años al cambiar el año.
+    const minimo = new Date(Date.now() + 30 * 864e5).getFullYear() - 5;
+    const pendientes = Object.entries(porFuente).filter(([src]) => sinDocumento.has(src)).sort((a, b) => b[1].length - a[1].length);
+    const tabla = filas => {
+      console.log("| Casos | Documento | Enlace |\n|---|---|---|");
+      for (const [src, ids] of filas) {
         const f = fuentes[src], texto = `${f.r || ""} ${f.u || ""}`;
         const doi = (texto.match(/10\.\d{4,}\/[^\s·,;]+/) || [])[0], pmid = (texto.match(/PMID:? ?(\d{6,})/) || [])[1];
         const enlace = doi ? `https://doi.org/${doi.replace(/\.$/, "")}` : pmid ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : f.u || f.r;
-        console.log(`| ${ids.length} | ${f.t} | ${enlace} |`);
-      });
+        console.log(`| ${ids.length} | ${f.t} (${f.y}) | ${enlace} |`);
+      }
+    };
+    tabla(pendientes.filter(([src]) => Number(fuentes[src].y) >= minimo));
+    const viejas = pendientes.filter(([src]) => Number(fuentes[src].y) < minimo);
+    if (viejas.length) {
+      console.log(`\n## No pedir: anteriores a ${minimo}, hay que cambiarles la fuente\n`);
+      tabla(viejas);
+    }
     process.exit(0);
   }
   for (const src of sinDocumento) delete porFuente[src];
