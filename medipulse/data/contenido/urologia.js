@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": "uro-c01",
@@ -774,6 +774,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c24",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Retención urinaria aguda · antes de retirar la sonda",
  "difficulty": "dificil",
@@ -805,6 +806,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c25",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Retención urinaria aguda · duración de la sonda",
  "difficulty": "dificil",
@@ -840,6 +842,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c26",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Torsión testicular · duda diagnóstica",
  "difficulty": "dificil",
@@ -871,6 +874,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c27",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Torsión testicular · cirugía del testículo viable",
  "difficulty": "avanzada",
@@ -902,6 +906,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c28",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Torsión testicular · después de la detorsión manual",
  "difficulty": "avanzada",
@@ -1212,6 +1217,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c38",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Urología · Priapismo: gasometría cavernosa",
  "difficulty": "residencia",
@@ -1243,6 +1249,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c39",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Urología · Priapismo: secuela de no tratar",
  "difficulty": "basica",
@@ -1274,6 +1281,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c40",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Urología · Priapismo: tipo no isquémico",
  "difficulty": "dificil",
@@ -1305,6 +1313,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "uro-c41",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Urología · Priapismo: paciente con anemia falciforme",
  "difficulty": "avanzada",

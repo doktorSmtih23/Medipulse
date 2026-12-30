@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": "ort-c01",
@@ -2438,6 +2438,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c73",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia · Túnel del carpo: diagnóstico",
  "difficulty": "residencia",
@@ -2469,6 +2470,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c74",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Ortopedia · Túnel del carpo: infiltración",
  "difficulty": "dificil",
@@ -2500,6 +2502,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c75",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia · Túnel del carpo: intervenciones sin beneficio",
  "difficulty": "dificil",
@@ -2531,6 +2534,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c76",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia · Túnel del carpo: indicación de cirugía",
  "difficulty": "basica",
@@ -3813,6 +3817,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c115",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: conducta al sospecharla",
  "difficulty": "residencia",
@@ -3844,6 +3849,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c116",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: proyecciones",
  "difficulty": "basica",
@@ -3879,6 +3885,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c117",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Ortopedia infantil · Epifisiólisis femoral proximal: signo al examen",
  "difficulty": "residencia",
@@ -4034,6 +4041,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c122",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Columna · Estenosis lumbar: cuadro clínico",
  "difficulty": "residencia",
@@ -4065,6 +4073,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c123",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Columna · Estenosis lumbar: estudio",
  "difficulty": "basica",
@@ -4198,6 +4207,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c126",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Ortopedia infantil · Enfermedad de Sever",
  "difficulty": "residencia",
@@ -4229,6 +4239,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c127",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Ortopedia infantil · Muñeca del gimnasta",
  "difficulty": "dificil",
@@ -4260,6 +4271,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c128",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Ortopedia infantil · Codo del lanzador",
  "difficulty": "avanzada",
@@ -4291,6 +4303,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ort-c129",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Mano · Dedo en gatillo",
  "difficulty": "residencia",

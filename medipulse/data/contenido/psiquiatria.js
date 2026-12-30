@@ -2266,6 +2266,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c72",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Trastornos de la conducta alimentaria · bulimia nerviosa",
  "difficulty": "dificil",
@@ -2297,6 +2298,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c73",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Trastornos de la conducta alimentaria · fármaco en bulimia",
  "difficulty": "dificil",
@@ -2328,6 +2330,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c74",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Trastornos de la conducta alimentaria · trastorno por atracón",
  "difficulty": "avanzada",
@@ -3534,6 +3537,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c112",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Esquizofrenia · Clozapina y neutrófilos: umbral para considerar suspender",
  "difficulty": "avanzada",
@@ -3565,6 +3569,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c113",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Esquizofrenia · Clozapina y neutrófilos: fenotipo Duffy nulo",
  "difficulty": "dificil",
@@ -3596,6 +3601,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c114",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Esquizofrenia · Clozapina y neutrófilos: hasta cuándo el hemograma rutinario",
  "difficulty": "residencia",
@@ -3627,6 +3633,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c115",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Esquizofrenia · Clozapina y neutrófilos: qué más se vigila",
  "difficulty": "residencia",
@@ -3658,6 +3665,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c116",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Riesgo suicida · psicoterapia tras un intento",
  "difficulty": "residencia",
@@ -3689,6 +3697,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c117",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Riesgo suicida · seguimiento después del alta",
  "difficulty": "basica",
@@ -3720,6 +3729,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c118",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Riesgo suicida · esquizofrenia con conducta suicida",
  "difficulty": "dificil",
@@ -3751,6 +3761,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c119",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Riesgo suicida · depresión mayor con ideación",
  "difficulty": "residencia",
@@ -3782,6 +3793,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c120",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Riesgo suicida · tamizaje poblacional",
  "difficulty": "avanzada",
@@ -3940,6 +3952,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c124",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Consumo de alcohol · instrumento de tamizaje",
  "difficulty": "basica",
@@ -3971,6 +3984,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c125",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Consumo de alcohol · abstinencia leve: dónde y con qué",
  "difficulty": "residencia",
@@ -4006,6 +4020,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c126",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Consumo de alcohol · abstinencia en el adulto mayor",
  "difficulty": "avanzada",
@@ -4037,6 +4052,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c127",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Consumo de alcohol · mantener la abstinencia",
  "difficulty": "residencia",
@@ -4072,6 +4088,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c128",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Consumo de alcohol · prevenir recaída en consumo intenso",
  "difficulty": "residencia",
@@ -4103,6 +4120,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c129",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Consumo de alcohol · cuándo usar disulfiram",
  "difficulty": "avanzada",
@@ -4134,6 +4152,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "psq-c130",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Consumo de alcohol · dependencia durante la gestación",
  "difficulty": "residencia",

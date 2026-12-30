@@ -24,6 +24,7 @@ bloque anota aquí con cuántos llegó:
 | 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
 | 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
 | 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
+| 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -32,6 +33,7 @@ bloque anota aquí con cuántos llegó:
 - Se leen completas las secciones que tratan lo que pregunta cada caso (un artículo corto, entero) y al entregar se dice
   qué se leyó. Si solo se consigue el resumen o una parte del documento, se dice; lo que no se pueda citar literal no se afirma.
 - Sin documento: el caso queda `"estado": "pendiente"` y la fuente va a la lista que se le pide al autor.
+- Nada visible se apoya en una fuente marcada `soloResumen`: la prueba de contenido lo exige en casos, fichas y tarjetas.
 
 ## 3. Revisar cada caso
 
@@ -154,3 +156,20 @@ valor que aparece como distractor (3 g de acetaminofén en hepatopatía); y un r
 guía vigente contradice (implante con cualquier antirretroviral: con efavirenz es categoría 2 de la OMS).
 El contraste con guías internacionales va antes del informe, no después: ahí salieron un distractor que era el
 límite de otra guía (30 minutos de REBOA en zona 1) y una meta de anti-Xa sin contrastar para válvula mitral.
+Fallos ya vistos (bloque 5): una palabra resaltada que anuncia la respuesta («primer» antes de «repetir el
+examen»; «sin cirrosis» frente a un vasoactivo); un dato del enunciado que solo sirve para señalar la clave
+(«tomado con EDTA» y la clave pide citrato); dos rasgos cruzados en que la correcta es la única que reúne los dos
+mayoritarios («terapia endoscópica» y «vía intravenosa»); una clasificación del curso que el documento técnico
+internacional no sostiene («contraindicación absoluta» de la espirometría: se pregunta sin el rótulo); un nombre
+mal escrito en la memoria que se copia a la explicación (se escribe bien y se recorta la cita); una sugerencia
+(«puede que») preguntada como efecto demostrado; y, en los libros de curso, capítulos que se contradicen entre sí
+(colestiramina en la colestasis: no se usa como distractor lo que otro capítulo apoya).
+En la segunda revisión del bloque 5: una cita literal pero sin sentido porque la extracción mezcló las dos
+columnas de la página (la herramienta de citas no lo ve: cada cita nueva se lee como frase y, si no tiene sentido,
+se busca la copia limpia); una pregunta que cualquiera contesta sin saber el tema («tiene fiebre, ¿juega?»):
+se pregunta algo que exija el dato; y una escala de autoevaluación ofrecida para un niño que por su edad nadie
+pondría a responder (el distractor se descarta por sentido común aunque la fuente dé la edad).
+En la tercera y la cuarta revisión: tras reescribir una pregunta, ninguna cita nombraba la respuesta nueva
+(miocarditis, FLACC): al cambiar la clave se vuelve a comprobar que una cita la nombre; una celda de tabla citada
+sin decir de qué columna es (va en el localizador); y un plazo del curso que la guía vigente acorta (deporte tras
+miocarditis: el curso dice seis meses y la guía AHA/ACC 2025 admite menos de tres en casos seleccionados).

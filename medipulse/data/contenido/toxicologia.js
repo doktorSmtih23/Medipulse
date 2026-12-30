@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Toxicología",
   "prefijo": "tox",
   "paquete": "toxicologia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-30",
   "revision": "verificada",
   "casos": [
     {
@@ -2584,6 +2584,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "tox-c80",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Toxicología · Cáusticos: manejo inicial",
  "difficulty": "residencia",
@@ -2619,6 +2620,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "tox-c81",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Toxicología · Cáusticos: evaluación de la gravedad",
  "difficulty": "dificil",
@@ -2650,6 +2652,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "tox-c82",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Toxicología · Cáusticos: lesión transmural",
  "difficulty": "dificil",
@@ -2681,6 +2684,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "tox-c83",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Toxicología · Cáusticos: corticoides y estenosis",
  "difficulty": "residencia",
@@ -2712,6 +2716,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "tox-c84",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Toxicología · Cáusticos: complicación tardía",
  "difficulty": "residencia",
