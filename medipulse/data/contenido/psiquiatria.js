@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": "psq-c01",
@@ -2990,7 +2990,7 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Consenso internacional de miocarditis por clozapina, criterios",
-   "texto": "Cardiac troponin elevation (new or significant change from baseline) ^c^ with one major criterion or two minor criteria, after exclusion of acute coronary syndromes and acute infectious myocarditis"
+   "texto": "Cardiac troponin elevation (new or significant change from baseline) with one major criterion or two minor criteria, after exclusion of acute coronary syndromes and acute infectious myocarditis"
   }
  ],
  "verificado": "2026-12-27",

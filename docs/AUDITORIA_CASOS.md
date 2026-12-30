@@ -23,6 +23,7 @@ bloque anota aquí con cuántos llegó:
 | 1 | 97 | 31 por respaldo y distractores, y 39 por pistas en una pasada aparte |
 | 2 | 96 | 69 por respaldo y distractores (sobre todo perlas sin cita propia); ninguna clave con la letra equivocada. Segunda pasada (pistas): 27 |
 | 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
+| 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -145,3 +146,11 @@ aprobados. Se vio: un umbral de fase activa distinto en el libro (6 cm) y en la 
 de emergencia hasta 72 h en el libro y hasta 120 h en la norma; y plazos que las guías no comparten (meses de hierro,
 cuándo repetir el espermograma, horas de expulsivo). Arreglo: preguntar la conducta sin la cifra discutida, o poner el
 dato del enunciado donde todas coinciden, y recortar de la cita la parte que la guía ya no sostiene.
+Fallos ya vistos (bloque 4): una sola opción actúa y tres esperan, o al revés (la pasada propia del punto 6 dejó
+pasar 22 casos así: antes del revisor se cuenta en cada caso cuántas opciones actúan y cuántas esperan); el enunciado
+trae la propuesta equivocada («un colega propone un REBOA»); una opción se descarta por un dato del propio
+enunciado (una semana de gestación que ya pasó, «no acepta dispositivos»); una cifra máxima que otra guía pone en un
+valor que aparece como distractor (3 g de acetaminofén en hepatopatía); y un resumen de curso que afirma algo que la
+guía vigente contradice (implante con cualquier antirretroviral: con efavirenz es categoría 2 de la OMS).
+El contraste con guías internacionales va antes del informe, no después: ahí salieron un distractor que era el
+límite de otra guía (30 minutos de REBOA en zona 1) y una meta de anti-Xa sin contrastar para válvula mitral.

@@ -7,7 +7,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": 6,
@@ -4860,12 +4860,16 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "La aparición súbita de vómitos de aspecto bilioso es el síntoma cardinal, y en este contexto el vólvulo debe ser la principal sospecha diagnóstica hasta que se demuestre lo contrario"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 93",
+   "texto": "La mayoría de los vólvulos por malrotación ocurren en el primer mes de vida, con el 70 % de casos en la primera semana de vida"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: el vómito no es bilioso.",
-  "No: el vómito no es bilioso y aparece después de las 2 semanas.",
+  "No: el vómito no es bilioso.",
   "Correcta: es una emergencia quirúrgica.",
   "No: no explica un inicio súbito con vómito verde."
  ]
@@ -4880,7 +4884,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Tránsito intestinal con contraste",
   "Tomografía de abdomen contrastada",
-  "Sonda gástrica y observación 12 horas",
+  "Enema de reducción guiado por ecografía",
   "Reanimación y cirugía urgente"
  ],
  "correct": 3,
@@ -4891,45 +4895,69 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "cuando la presentación es de un vólvulo, la urgencia es la reanimación hídrica y la devolvulación quirúrgica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 94",
+   "texto": "representa el estándar de oro para su diagnóstico pues permite ubicar el ligamento de Treitz; sin embargo, no tiene papel en el escenario de las complicaciones de malrotación"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 90",
+   "texto": "en un paciente estable, la primera línea es la reducción radiológica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no tiene papel en el vólvulo agudo.",
   "No: retrasa la cirugía.",
-  "No: el intestino se está necrosando.",
+  "No: es el tratamiento de la invaginación estable.",
   "Correcta: la isquemia avanza con cada hora."
  ]
 },
 {
  "id": "cir-c158",
- "tipo": "diagnostico",
+ "tipo": "conducta",
  "topic": "Cirugía pediátrica · Sangrado rectal indoloro",
  "difficulty": "residencia",
  "src": "udea_cir25",
  "vignette": "Niño de 2 años, sano, con <span class='hy'>rectorragia abundante e indolora</span>. Hemoglobina de 7,5 g/dL. El abdomen es blando y no hay fisuras. ¿Qué estudio orienta el diagnóstico más probable?",
  "options": [
   "Gammagrafía con tecnecio 99",
-  "Coprocultivo",
-  "Colon por enema con bario",
-  "Manometría anorrectal"
+  "Ecografía de abdomen",
+  "Tomografía de abdomen contrastada",
+  "Videocápsula endoscópica"
  ],
  "correct": 0,
  "whyCorrect": "El cuadro es típico del divertículo de Meckel. El tecnecio 99 se capta en la mucosa gástrica ectópica, que produce ácido y ulcera el intestino vecino.",
  "pearl": "Una gammagrafía negativa no lo descarta: puede no haber mucosa gástrica.",
- "trap": "Atribuir a una fisura un sangrado que causa anemia.",
+ "trap": "Atribuir a una fisura o a una colitis un sangrado indoloro que causa anemia.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "Utiliza un radio marcador con afinidad por la mucosa gástrica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 92",
+   "texto": "los divertículos que no tienen mucosa gástrica ectópica pueden ser pasados por alto"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 92",
+   "texto": "Ecografía de abdomen: en pacientes pediátricos con dolor abdominal es, a menudo, la primera modalidad de imagen realizada, pero requiere de un alto nivel de sospecha para realizar el diagnóstico de un divertículo de Meckel. En una cantidad no apreciable de pacientes puede ser mal diagnosticado como apendicitis aguda"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 92",
+   "texto": "Tomografía axial computarizada (TAC): puede ser de ayuda en el diagnóstico de alguna de las complicaciones causadas por el divertículo (invaginación, obstrucción intestinal, inflamación, perforación), pero puede ser poco específica en los pacientes que no se presentan de esta manera"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 92",
+   "texto": "se han descrito varios reportes de caso con uso de video cápsula endoscópica para la detección del foco de sangrado con resultados positivos, pero se requiere de mayor experiencia debido a que solo han sido pocos casos los reportados con esta indicación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: detecta mucosa gástrica ectópica.",
-  "No: la colitis infecciosa cursa con diarrea y dolor.",
-  "No: no detecta el divertículo de forma confiable.",
-  "No: evalúa la enfermedad de Hirschsprung."
+  "No: exige una sospecha muy dirigida y suele confundirlo.",
+  "No: es poco específica sin una complicación como la invaginación.",
+  "No: para este uso hay pocos casos descritos."
  ]
 },
 {
@@ -4940,27 +4968,35 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Niña de 6 años operada por sospecha de apendicitis. En la laparoscopia el <span class='hy'>apéndice es normal</span>. ¿Qué debes hacer antes de terminar?",
  "options": [
-  "Tomar cultivo y cerrar",
+  "Extirpar el apéndice y cerrar",
   "Revisar el íleon distal",
-  "Convertir a laparotomía mediana",
-  "Dejar un dren y observar"
+  "Biopsiar un ganglio del mesenterio",
+  "Revisar el colon ascendente"
  ],
  "correct": 1,
  "whyCorrect": "Un divertículo de Meckel inflamado simula una apendicitis. Si el apéndice es normal, se revisa el íleon distal para buscarlo.",
- "pearl": "Se localiza en el borde antimesentérico, a unos 60 cm de la válvula ileocecal.",
+ "pearl": "El divertículo se localiza en el borde antimesentérico, a unos 60 cm de la válvula ileocecal.",
  "trap": "Terminar la cirugía sin explicar el dolor.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "siempre es mandatorio la búsqueda de un divertículo de Meckel cuando se hace un diagnóstico preoperatorio de apendicitis aguda y no se encuentra patología apendicular"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 91",
+   "texto": "localizado en el borde antimesentérico del intestino"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 91",
+   "texto": "localizarse a 2 pies de la válvula ileocecal (60 cm)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: deja sin buscar otra causa.",
+  "No: deja sin buscar la causa del dolor.",
   "Correcta: allí se encuentra el divertículo de Meckel.",
-  "No: la revisión se puede hacer por laparoscopia.",
-  "No: no busca la causa."
+  "No: la búsqueda obligada es la del divertículo.",
+  "No: el divertículo está en el íleon y no en el colon."
  ]
 },
 {
@@ -4971,27 +5007,43 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Niño de 4 años con dolor intenso en fosa ilíaca derecha y sospecha de apendicitis. <span class='hy'>El cirujano llega en 2 horas</span>. ¿Qué haces con la analgesia?",
  "options": [
-  "Darla ahora",
-  "Esperar la valoración del cirujano",
-  "Darla solo si la ecografía es negativa",
-  "Darla después de iniciar el antibiótico"
+  "Iniciar morfina intravenosa ahora",
+  "Iniciar tramadol intravenoso ahora",
+  "Esperar y que la indique el cirujano",
+  "Darla si la ecografía es negativa"
  ],
  "correct": 0,
- "whyCorrect": "La analgesia no enmascara los signos ni causa errores diagnósticos. Permite examinar mejor al niño.",
+ "whyCorrect": "La analgesia no enmascara los signos ni causa errores diagnósticos, así que no se aplaza. En el dolor intenso se usa un opioide como la morfina.",
  "pearl": "También se suspende la vía oral y se inician líquidos.",
  "trap": "Dejar al niño con dolor para «no tapar el cuadro».",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "la analgesia no enmascara los síntomas y que no lleva a fallas en el diagnóstico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 87",
+   "texto": "La analgesia es un pilar fundamental en el manejo preoperatorio y no se debería postergar su inicio esperando la valoración por cirujano"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 84",
+   "texto": "Tramadol (no usar en <10 años)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 87",
+   "texto": "se debe suspender la vía oral como anticipo a una intervención quirúrgica, por lo que es crucial iniciar líquidos de mantenimiento"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 87",
+   "texto": "siendo muy frecuente el uso de acetaminofén, AINES y morfina intravenosos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: alivia y facilita el examen.",
-  "No: prolonga el dolor sin beneficio.",
-  "No: la imagen no condiciona la analgesia.",
-  "No: no depende del antibiótico."
+  "Correcta: alivia sin enmascarar el diagnóstico.",
+  "No: el tramadol no se usa antes de los 10 años.",
+  "No: la analgesia no se debe aplazar hasta esa valoración.",
+  "No: el inicio no depende del resultado de la imagen."
  ]
 },
 {
@@ -5002,9 +5054,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Un lactante de 18 meses tiene apendicitis perforada con peritonitis generalizada. ¿Qué característica anatómica explica que a esa edad <span class='hy'>la infección no quede contenida</span>?",
  "options": [
-  "Apéndice más largo",
-  "Ciego más móvil",
-  "Pared apendicular más gruesa",
+  "Base apendicular ancha, en embudo",
+  "Hiperplasia del tejido linfoide",
+  "Apéndice de luz larga y delgada",
   "Epiplón poco desarrollado"
  ],
  "correct": 3,
@@ -5015,14 +5067,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años",
    "texto": "en niños pequeños el epiplón no está bien desarrollado, y es incapaz de contener el material purulento"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 84",
+   "texto": "La luz apendicular es larga y delgada, con forma de tubo, menos en lactantes, donde tiene forma de embudo (con una base amplia), razón principal por la que es poco frecuente la apendicitis"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 85",
+   "texto": "agrandamiento del tejido linfático (hiperplasia linfoide)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Abdomen agudo del menor de 5 años, p. 84",
+   "texto": "El riesgo de perforación incrementa con retrasos en el diagnóstico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no explica la falta de contención.",
-  "No: no explica la falta de contención.",
-  "No: la pared es más delgada y se perfora antes.",
-  "Correcta: no logra formar un plastrón."
+  "No: esa forma hace menos frecuente la apendicitis.",
+  "No: es una causa de obstrucción de la luz.",
+  "No: en el lactante el apéndice tiene forma de embudo.",
+  "Correcta: no logra contener el material purulento."
  ]
 },
 {
@@ -5033,8 +5097,8 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Niña de 2 años, sana, con hernia umbilical <span class='hy'>reducible de 0,8 cm</span>, sin dolor. El defecto se ha reducido con el tiempo. ¿Qué indicas?",
  "options": [
-  "Cirugía electiva este mes",
-  "Faja o moneda sobre el ombligo",
+  "Reparación electiva en este mes",
+  "Reparación al cumplir los 3 años",
   "Observar hasta los 5 años",
   "Ecografía cada 3 meses"
  ],
@@ -5046,12 +5110,24 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
    "texto": "Si el niño está asintomático y no presenta signos de complicaciones, no se recomienda realizar manejo quirúrgico antes de los 5 años"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 115",
+   "texto": "mayoría de los defectos (hasta un 90 %) se cierran antes de los 4 años"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 115",
+   "texto": "la intervención quirúrgica está indicada antes de esta edad en casos de hernia umbilical asociada a síndromes genéticos o condiciones predisponentes (como hipotiroidismo), o en hernias de gran tamaño cuyo defecto no disminuye a los 2 años de vida"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 120",
+   "texto": "es crucial mantener una vigilancia clínica adecuada"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es probable el cierre espontáneo.",
-  "No: no acelera el cierre y puede lesionar la piel.",
+  "No: sin complicaciones no se opera antes de los 5 años.",
   "Correcta: es probable que cierre sola.",
   "No: el seguimiento es clínico."
  ]
@@ -5066,25 +5142,37 @@ MP_CONTENIDO.agregar({
  "options": [
   "Observar hasta los 5 años",
   "Programar la reparación",
-  "Observar si es menor de 1 cm",
-  "Drenar en consulta"
+  "Operar de urgencia esa misma noche",
+  "Reevaluar en un año con ecografía"
  ],
  "correct": 1,
  "whyCorrect": "Es una hernia epigástrica. A diferencia de la umbilical, no se resuelve sola, y la corrección se programa al confirmar el diagnóstico.",
- "pearl": "El contenido suele ser grasa preperitoneal.",
+ "pearl": "Casi dos tercios de las hernias epigástricas son asintomáticas y reducibles.",
  "trap": "Tratarla como una hernia umbilical.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
    "texto": "A diferencia de las hernias umbilicales, las hernias epigástricas no se resuelven espontáneamente"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 114",
+   "texto": "Casi dos tercios de las hernias epigástricas son asintomáticas y reducibles"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 115",
+   "texto": "por lo que se recomienda programar su corrección quirúrgica de manera electiva una vez se confirme el diagnóstico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 115",
+   "texto": "no se recomienda realizar manejo quirúrgico antes de los 5 años"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es la conducta en la hernia umbilical.",
   "Correcta: no cierra de forma espontánea.",
-  "No: el tamaño no predice su cierre.",
-  "No: no es un absceso."
+  "No: es reducible; la corrección se programa de forma electiva.",
+  "No: al confirmar el diagnóstico se programa la cirugía."
  ]
 },
 {
@@ -5093,7 +5181,7 @@ MP_CONTENIDO.agregar({
  "topic": "Cirugía pediátrica · Hidrocele persistente",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Niño de <span class='hy'>20 meses</span> con aumento del escroto derecho que transilumina, crece durante el día y disminuye al dormir. ¿Qué indicas?",
+ "vignette": "Niño de <span class='hy'>3 años</span> con aumento del escroto derecho que transilumina, crece durante el día y disminuye al dormir. ¿Qué indicas?",
  "options": [
   "Punción y aspiración",
   "Observar hasta los 5 años",
@@ -5103,16 +5191,24 @@ MP_CONTENIDO.agregar({
  "correct": 3,
  "whyCorrect": "El cambio de tamaño durante el día indica un hidrocele comunicante. Si persiste después del primer año, se corrige con la ligadura del conducto peritoneovaginal.",
  "pearl": "Antes del año se observa, porque suele resolverse.",
- "trap": "Puncionar el hidrocele: recurre y puede infectarse.",
+ "trap": "Seguir esperando porque parece benigno: después del primer año está indicada la cirugía.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
    "texto": "Si no se resuelven después del primer año, lo más probable es que se trate de un hidrocele comunicante, en cuyo caso está indicada la corrección quirúrgica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 117",
+   "texto": "Los hidroceles en niños se manejan de forma expectante hasta el primer año de vida, ya que suelen resolverse espontáneamente y son comunes al nacer"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 117",
+   "texto": "El hidrocele comunicante varía de tamaño a lo largo del día, con un aumento de volumen durante la actividad diurna y en posición de bipedestación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la comunicación persiste y puede causar infección.",
+  "No: la corrección es ligar el conducto peritoneovaginal.",
   "No: ya pasó la edad de cierre esperado.",
   "No: se usa en la fimosis.",
   "Correcta: persiste después del año."
@@ -5126,27 +5222,39 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Niño de 2 años cuyo prepucio no se retrae. El <span class='hy'>orificio es flexible y sin cicatriz</span>. Orina bien y no ha tenido infecciones. ¿Qué le indicas a la madre?",
  "options": [
-  "Higiene sin forzar la retracción",
+  "Higiene y esperar su evolución",
   "Retraer un poco en cada baño",
   "Circuncisión electiva",
   "Dilatación en consulta"
  ],
  "correct": 0,
  "whyCorrect": "Es una fimosis fisiológica. Forzar el prepucio puede causar cicatrices, fimosis patológica o parafimosis.",
- "pearl": "Si se requiere tratamiento, el corticoide tópico es la primera opción.",
+ "pearl": "Antes de pensar en cirugía se puede usar un corticoide tópico durante 6 a 8 semanas.",
  "trap": "Recomendar ejercicios de retracción a esta edad.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
    "texto": "no se debe retraer el prepucio antes de los 3 años de vida"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 119",
+   "texto": "fimosis fisiológica se caracteriza por un orificio prepucial flexible y sin cicatrices"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 119",
+   "texto": "puede considerarse un tratamiento médico conservador utilizando corticosteroides tópicos (en concentraciones de 0,05-0,1 %), aplicados directamente en la salida del prepucio dos veces al día durante un ciclo de 6 a 8 semanas, lo que ha demostrado una tasa de éxito superior al 80 %"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 119",
+   "texto": "Las indicaciones para realizar la circuncisión antes de los 4 años incluyen infecciones urinarias recurrentes en ausencia de anomalías del tracto urinario, parafimosis o balanitis a repetición"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: se resuelve con el crecimiento.",
   "No: puede causar cicatrices.",
   "No: no tiene una indicación.",
-  "No: causa dolor y cicatrices."
+  "No: forzar el prepucio puede causar cicatrices."
  ]
 },
 {
@@ -5164,20 +5272,24 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "La criptorquidia con hipospadias, o la ausencia bilateral de testículos palpables, sugiere una alteración de la diferenciación sexual. Requiere estudio endocrino y genético.",
- "pearl": "Se debe descartar una hiperplasia suprarrenal congénita, que puede ser mortal.",
+ "pearl": "Para el testículo no palpable, ninguna técnica de imagen ha superado a la laparoscopia.",
  "trap": "Tratarlos como dos malformaciones aisladas.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría",
    "texto": "criptorquidia unilateral asociada con hipospadias sugiere una alteración en la diferenciación sexual y requiere estudios endocrinos y genéticos adicionales"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Calendario quirúrgico en pediatría, p. 118",
+   "texto": "Hasta el momento, ninguna técnica de imagen para testículos no palpables ha demostrado ser superior a la laparoscopia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: retrasa un diagnóstico importante.",
   "Correcta: busca una alteración de la diferenciación sexual.",
   "No: no es el estudio prioritario.",
-  "No: no aclara la causa."
+  "No: no reemplaza el estudio de la diferenciación sexual."
  ]
 },
 {
@@ -5186,28 +5298,40 @@ MP_CONTENIDO.agregar({
  "topic": "Cirugía pediátrica · Pila de botón en el esófago",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Niño de 2 años con sialorrea. La radiografía muestra un disco con <span class='hy'>doble halo en el esófago medio</span>. La ingesta fue hace 1 hora. ¿Qué haces?",
+ "vignette": "Niño de 2 años con sialorrea. Falta la pila de un juguete y la radiografía muestra un <span class='hy'>disco metálico en el esófago medio</span>. La ingesta fue hace 1 hora. ¿Qué haces?",
  "options": [
-  "Repetir la radiografía en 12 horas",
-  "Inducir el vómito",
-  "Laxante y control en casa",
+  "Broncoscopia urgente",
+  "Endoscopia en las próximas 24 horas",
+  "Radiografía de control en 6 horas",
   "Endoscopia urgente"
  ],
  "correct": 3,
- "whyCorrect": "El doble halo identifica una pila de botón. En el esófago causa necrosis en pocas horas, por lo que se extrae de forma urgente.",
+ "whyCorrect": "Una pila de botón en el esófago exige intervención urgente: puede causar necrosis, perforación y fístulas.",
  "pearl": "Las complicaciones incluyen perforación, estenosis y fístula traqueoesofágica.",
  "trap": "Confundirla con una moneda y esperar su paso.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
    "texto": "Intervención urgente Obstrucción esofágica Pila de botón en esófago"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 130",
+   "texto": "Aquellas pilas que se encuentren más allá del esófago y el paciente se encuentre asintomático: puede darse de alta, con observación en casa y control radiológico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 131",
+   "texto": "Complicaciones de la ingesta de pilas de botón: • Fístulas traqueoesofágicas. • Perforación y estenosis esofágica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 130",
+   "texto": "necrosis licuefactiva por fuga de solución alcalina"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la lesión progresa en horas.",
-  "No: aumenta el daño y el riesgo de aspiración.",
-  "No: solo se observa si pasó del esófago y no hay síntomas.",
+  "No: la pila está en el esófago, no en la vía aérea.",
+  "No: una pila en el esófago no admite espera.",
+  "No: la situación exige intervenir de inmediato.",
   "Correcta: evita la necrosis del esófago."
  ]
 },
@@ -5220,9 +5344,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Niña de 5 años que se tragó <span class='hy'>dos imanes de alta potencia</span> hace 2 horas. Está asintomática. La radiografía los muestra en el estómago. ¿Qué haces?",
  "options": [
   "Extracción endoscópica urgente",
-  "Observar porque está asintomática",
+  "Observar mientras siga asintomática",
   "Laxante y radiografía en 48 horas",
-  "Alta con signos de alarma"
+  "Laparotomía exploratoria urgente"
  ],
  "correct": 0,
  "whyCorrect": "Dos imanes pueden atraerse a través de las paredes intestinales y causar necrosis, perforación y fístulas. En el esófago o el estómago se extraen de inmediato.",
@@ -5232,14 +5356,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
    "texto": "Los imanes en esófago o estómago requieren de extracción inmediata"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 131",
+   "texto": "La atracción de sus polos puede generar tracción y atrapamiento de las paredes intestinales, que puede generar necrosis por presión, obstrucciones, ulceración, perforación y formación de fístulas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 129",
+   "texto": "1 imán con 1 objeto metálico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 129",
+   "texto": "Objetos como baterías, imanes o elementos afilados pueden requerir extracción incluso si no hay síntomas, para evitar complicaciones"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: evita que pasen al intestino.",
-  "No: los síntomas aparecen cuando ya hay daño.",
-  "No: permite que pasen al intestino.",
-  "No: tiene alto riesgo de perforación."
+  "No: dos imanes se extraen aunque no den síntomas.",
+  "No: aplaza una extracción que debe ser inmediata.",
+  "No: en el estómago la extracción es endoscópica."
  ]
 },
 {
@@ -5253,7 +5389,7 @@ MP_CONTENIDO.agregar({
   "Salbutamol y control en una semana",
   "Antibiótico por neumonía",
   "Broncoscopia",
-  "Alta: la radiografía lo descarta"
+  "Radiografía en espiración y control en 48 horas"
  ],
  "correct": 2,
  "whyCorrect": "La mayoría de los cuerpos extraños aspirados son radiolúcidos. Una radiografía normal no los descarta cuando hay atragantamiento y hallazgos unilaterales.",
@@ -5263,14 +5399,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría",
    "texto": "Las radiografías de tórax normales no son suficientes para descartar ACE"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 125",
+   "texto": "la mayoría de los cuerpos extraños son radiolúcidos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 124",
+   "texto": "puede ir seguido de un periodo sin síntomas, lo cual no debe confundirse con una resolución, ya que podría retrasar el diagnóstico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Ingesta de cuerpo extraño en pediatría, p. 125",
+   "texto": "El árbol traqueobronquial debe ser examinado en todos los casos con sospecha moderada o alta de ACE mediante broncoscopia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: las sibilancias son focales y hay atragantamiento.",
   "No: no hay datos de infección.",
   "Correcta: confirma y permite extraerlo.",
-  "No: el maní no se ve en la radiografía."
+  "No: aplaza la extracción con una sospecha alta."
  ]
 },
 {
@@ -5279,29 +5427,33 @@ MP_CONTENIDO.agregar({
  "topic": "Infecciones · Sitio operatorio: duración de la profilaxis",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Mujer de 50 años a quien se le hizo una colecistectomía electiva. Recibió cefazolina antes de la incisión y la cirugía no tuvo complicaciones. ¿Qué indicas sobre el <span class='hy'>antibiótico profiláctico</span>?",
+ "vignette": "Mujer de 50 años a quien se le hizo una colecistectomía electiva. Recibió cefazolina antes de la incisión y la cirugía no tuvo complicaciones. ¿Cuándo debe terminar la <span class='hy'>profilaxis antibiótica</span>?",
  "options": [
-  "Continuarlo 24 horas",
-  "Suspenderlo al terminar la cirugía",
-  "Continuarlo hasta retirar los puntos",
-  "Cambiarlo a vía oral por 5 días"
+  "A las 24 horas de la cirugía",
+  "Al terminar la cirugía",
+  "A las 48 horas, con la herida limpia",
+  "Al dar el alta hospitalaria"
  ],
  "correct": 1,
- "whyCorrect": "La profilaxis no se debe prolongar después de terminar la cirugía. Hacerlo no reduce la infección y favorece la resistencia.",
- "pearl": "Lo que protege es el nivel del antibiótico en el tejido al momento de la incisión.",
+ "whyCorrect": "La profilaxis no se debe prolongar después de terminar la cirugía: es una recomendación fuerte de la OMS.",
+ "pearl": "La profilaxis va 30 a 60 minutos antes de la incisión; con vancomicina, dentro de las 2 horas previas.",
  "trap": "Dar «un día más» por seguridad.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
    "texto": "No se debe prolongar la proﬁlaxis antibiótica luego de ﬁnalizado el acto quirúrgico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?, p. 76",
+   "texto": "Administrar antibiótico proﬁláctico dentro de las 2 horas anteriores a la incisión quirúrgica en el caso de vancomicina y en los demás casos con 60 a 30 minutos antes es suﬁciente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no agrega beneficio.",
+  "No: prolongarla no agrega beneficio.",
   "Correcta: no hay beneficio en prolongarla.",
-  "No: aumenta los efectos adversos.",
-  "No: no hay infección que tratar."
+  "No: prolongarla no agrega beneficio.",
+  "No: la profilaxis termina con la cirugía."
  ]
 },
 {
@@ -5318,21 +5470,25 @@ MP_CONTENIDO.agregar({
   "Máquina eléctrica"
  ],
  "correct": 3,
- "whyCorrect": "Se prefiere no retirar el vello. Si es necesario, se usa máquina eléctrica, porque la cuchilla causa microlesiones que favorecen la infección.",
+ "whyCorrect": "Se prefiere no retirar el vello. Si es necesario, se usa máquina eléctrica y no cuchilla.",
  "pearl": "La piel se prepara con clorhexidina en base alcohólica.",
  "trap": "Rasurar de rutina la noche anterior.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
    "texto": "De realizarse, se debe hacer con máquina eléctrica (clipper) y nunca rasurado con cuchilla"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?, p. 76",
+   "texto": "El lavado de la piel en el sitio de la incisión se debe hacer con soluciones antisépicas de gluconato de clorhexidina con base alcohólica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: las microlesiones se colonizan durante la noche.",
-  "No: la cuchilla lesiona la piel.",
-  "No: no es la recomendación de esta fuente.",
-  "Correcta: causa menos daño a la piel."
+  "No: se recomienda no rasurar con cuchilla.",
+  "No: el problema es la cuchilla y no el momento.",
+  "No: la recomendación es la máquina eléctrica.",
+  "Correcta: es la forma recomendada si hay que retirar el vello."
  ]
 },
 {
@@ -5344,7 +5500,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 60 años con hernioplastia con <span class='hy'>malla hace 70 días</span>. Presenta un absceso profundo en contacto con la malla. ¿Cómo lo clasificas según el tiempo?",
  "options": [
   "Infección del sitio operatorio",
-  "Infección no relacionada, por ser mayor de 30 días",
+  "Infección no relacionada con la cirugía",
   "Infección adquirida en la comunidad",
   "Reacción a cuerpo extraño"
  ],
@@ -5356,9 +5512,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
    "texto": "dentro de los primeros 30 días después de la cirugía o 90 días en caso de implantación de material protésico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?, p. 75",
+   "texto": "salvamento del material protésico como, por ejemplo, las mallas de polipropileno"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: está dentro de los 90 días.",
   "No: con prótesis el plazo es mayor.",
@@ -5372,7 +5532,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infecciones · Sitio operatorio: clase de herida",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Hombre de 66 años operado por diverticulitis perforada con <span class='hy'>peritonitis fecal</span>. ¿Cómo clasificas la herida quirúrgica?",
+ "vignette": "Hombre de 66 años operado por diverticulitis perforada con <span class='hy'>peritonitis</span>. ¿Cómo clasificas la herida quirúrgica?",
  "options": [
   "Limpia",
   "Limpia-contaminada",
@@ -5380,16 +5540,20 @@ MP_CONTENIDO.agregar({
   "Sucia-infectada"
  ],
  "correct": 3,
- "whyCorrect": "Una víscera perforada con infección establecida corresponde a una herida sucia-infectada. Su riesgo de infección supera el 40 %.",
- "pearl": "La apendicitis no complicada se clasifica como contaminada.",
+ "whyCorrect": "Una víscera perforada con infección establecida corresponde a una herida sucia-infectada.",
+ "pearl": "La inflamación aguda no purulenta corresponde a una herida contaminada.",
  "trap": "Llamar contaminada a toda herida con contenido intestinal.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?",
    "texto": "Heridas con tejido desvitalizado retenido y aquellas que involucran una infección clínica existente o vísceras perforadas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, ¿Qué hay de nuevo en infección de sitio operatorio?, p. 72",
+   "texto": "derrame macroscópico del tracto gastrointestinal, y las incisiones en las que se encuentra inﬂamación aguda no purulenta se incluyen en esta categoría"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: hay infección y se ingresó al tracto digestivo.",
   "No: exige un ingreso controlado y sin infección.",
@@ -5418,14 +5582,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
    "texto": "calcificación en palomitas de maíz, que es patognomónica de los hamartomas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 61",
+   "texto": "La presencia de grasa es un signo de benignidad"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 61",
+   "texto": "Los nódulos malignos pueden mostrar patrones de calcificación puntiformes y excéntricos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: suele tener bordes espiculados y no contiene grasa.",
+  "No: suele tener bordes irregulares y la grasa apunta a benignidad.",
   "Correcta: tiene el patrón característico.",
-  "No: suele ser múltiple y sin grasa.",
-  "No: suele ser central y no contiene grasa."
+  "No: la grasa apunta a benignidad.",
+  "No: la calcificación en palomitas es propia del hamartoma."
  ]
 },
 {
@@ -5434,7 +5606,7 @@ MP_CONTENIDO.agregar({
  "topic": "Tórax · Nódulo pulmonar: consistencia y riesgo",
  "difficulty": "dificil",
  "src": "udea_cir25",
- "vignette": "Una tomografía muestra cuatro nódulos de tamaño similar en distintos pacientes. ¿Cuál <span class='hy'>consistencia</span> se asocia con mayor riesgo de malignidad?",
+ "vignette": "Se comparan cuatro nódulos pulmonares de tamaño similar en la tomografía. ¿Cuál <span class='hy'>consistencia</span> se asocia con mayor riesgo de malignidad?",
  "options": [
   "Sólido",
   "Vidrio esmerilado puro",
@@ -5443,15 +5615,23 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "El nódulo parcialmente sólido tiene un riesgo de malignidad cercano al 50 %, mayor que el del vidrio esmerilado puro y el del sólido.",
- "pearl": "El componente sólido suele corresponder a la parte invasora.",
+ "pearl": "Las lesiones mayores de 3 cm se consideran malignas hasta que se demuestre lo contrario.",
  "trap": "Suponer que el nódulo sólido es siempre el más peligroso.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
-   "texto": "entre los nódulos subsólidos, los parcialmente sólidos, tienen un riesgo de malignidad del 50 %"
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 61",
+   "texto": "las lesiones >3 cm, deben considerarse malignas hasta que se demuestre lo contrario"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 60",
+   "texto": "Los nódulos parcialmente sólidos tienen un mayor riesgo de malignidad en comparación con los nódulos sólidos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 61",
+   "texto": "entre los nódulos subsólidos, los parcialmente sólidos, tienen un riesgo de malignidad del 50 %, mientras que los de vidrio esmerilado puros representan menor riesgo de malignidad, un 15 %"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: su riesgo es menor.",
   "No: su riesgo es cercano al 15 %.",
@@ -5469,24 +5649,28 @@ MP_CONTENIDO.agregar({
  "options": [
   "Tomografía de control en 3 meses",
   "Tomografía de control en 12 meses",
-  "Antibiótico y nueva radiografía",
-  "Resección diagnóstica y terapéutica"
+  "Radioterapia estereotáctica",
+  "Cirugía diagnóstica y terapéutica"
  ],
  "correct": 3,
- "whyCorrect": "Con probabilidad alta de malignidad y paciente operable, se puede optar por cirugía, que confirma el diagnóstico y trata la lesión.",
- "pearl": "El seguimiento con tomografía se reserva para los nódulos de baja probabilidad.",
+ "whyCorrect": "Con probabilidad alta de malignidad y paciente operable se puede optar por cirugía, que confirma el diagnóstico y trata la lesión. La fuente plantea la cirugía después de la biopsia.",
+ "pearl": "En un nódulo sólido mayor de 8 mm, el control por tomografía es la vía cuando la probabilidad es baja.",
  "trap": "Vigilar un nódulo con alta sospecha.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico",
-   "texto": "En aquellos con PM alta se puede optar por cirugía diagnóstica y terapéutica"
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 63",
+   "texto": "En aquellos con PM alta se puede optar por cirugía diagnóstica y terapéutica previo toma de biopsia"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Nódulo pulmonar solitario: Enfoque diagnóstico, p. 63",
+   "texto": "En los NPS sólidos >8 mm con baja PM se debe realizar una TC simple a los 3 - 6 meses, 9 - 12 meses y a los 24 meses"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es para la probabilidad baja.",
   "No: retrasa el tratamiento.",
-  "No: no hay datos de infección.",
+  "No: es operable y puede ir a cirugía.",
   "Correcta: es operable y tiene probabilidad alta."
  ]
 },
@@ -5500,25 +5684,29 @@ MP_CONTENIDO.agregar({
  "options": [
   "Borde inferior de la costilla superior",
   "Borde superior de la costilla inferior",
-  "Centro del espacio, junto al esternón",
-  "Segundo espacio, línea paraesternal"
+  "Punto medio del espacio intercostal",
+  "Sobre el cartílago, junto al esternón"
  ],
  "correct": 1,
  "whyCorrect": "El paquete vasculonervioso va por el borde inferior de cada costilla. Se ingresa sobre el borde superior de la costilla inferior.",
- "pearl": "El triángulo de seguridad se ubica a nivel del quinto espacio intercostal.",
+ "pearl": "El triángulo de seguridad se trabaja usualmente a la altura del quinto arco intercostal.",
  "trap": "Confundir los bordes y lesionar la arteria intercostal.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
    "texto": "reborde superior de la costilla inferior para evitar lesionar el paquete vasculonervioso intercostal"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte, p. 186",
+   "texto": "Se localiza el triángulo de seguridad del tórax, el cual está delimitado por borde posterior del pectoral mayor, borde anterior del dorsal ancho, la base de la axila y el reborde del arco costal donde se trabajará, usualmente a nivel del quinto arco intercostal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: por allí pasa el paquete.",
   "Correcta: evita el paquete.",
-  "No: puede lesionar la arteria mamaria interna.",
-  "No: puede lesionar la arteria mamaria interna."
+  "No: el trayecto va sobre el borde superior de la costilla inferior.",
+  "No: el ingreso es por el triángulo de seguridad."
  ]
 },
 {
@@ -5531,24 +5719,32 @@ MP_CONTENIDO.agregar({
  "options": [
   "Reintroducirlo con técnica estéril",
   "Fijarlo donde está y aumentar la succión",
-  "Cubrir el orificio con gasa",
+  "Retirarlo y observar con radiografía",
   "Retirarlo y colocar uno nuevo"
  ],
  "correct": 3,
- "whyCorrect": "Un tubo desalojado no se reintroduce, porque lleva bacterias a la pleura. Se retira y se coloca otro si aún se necesita.",
- "pearl": "El enfisema subcutáneo o la falta de drenaje obligan a revisar la posición.",
+ "whyCorrect": "Un tubo desalojado no se reintroduce por el riesgo de infección. Se retira y se coloca otro si aún se necesita.",
+ "pearl": "Un enfisema subcutáneo extenso o la falta de drenaje obligan a revisar la posición.",
  "trap": "Empujar el tubo para «salvarlo».",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
    "texto": "Todos los tubos desalojados, se deben retirar, no reintroducir por el riesgo de complicaciones infecciosas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte, p. 197",
+   "texto": "Se debe sospechar cuando no hay drenaje adecuado del tubo o hay enfisema subcutáneo extenso"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte, p. 196",
+   "texto": "no se recomienda el uso rutinario de succión negativa externa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: aumenta el riesgo de empiema.",
-  "No: la fuga de aire continúa.",
-  "No: no asegura el drenaje.",
+  "No: lleva riesgo de infección.",
+  "No: no corrige la posición y la succión rutinaria no se recomienda.",
+  "No: el neumotórax persiste y necesita drenaje.",
   "Correcta: evita la infección y drena la pleura."
  ]
 },
@@ -5560,10 +5756,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Mujer de 28 años a quien le retiraron el tubo de tórax hace 4 horas, con maniobra de Valsalva. Está <span class='hy'>asintomática y satura 97 %</span>. ¿Qué indicas?",
  "options": [
-  "Radiografía de control de rutina",
-  "Tomografía de tórax",
-  "Vigilancia clínica sin radiografía",
-  "Radiografía cada 6 horas por un día"
+  "Radiografía a las 6 horas del retiro",
+  "Oxígeno suplementario por 24 horas",
+  "Observar y estudiar según síntomas",
+  "Ecografía pleural antes del alta"
  ],
  "correct": 2,
  "whyCorrect": "La radiografía de rutina después del retiro no cambia la conducta ni los desenlaces. Se pide solo si aparecen síntomas.",
@@ -5573,14 +5769,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte",
    "texto": "Se recomienda entonces no realizar radiografías de control rutinarias y solo en caso de presentar síntomas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte, p. 197",
+   "texto": "no es crucial definir el retiro en una fase específica del ciclo respiratorio, siempre y cuando se realice con maniobra de Valsalva"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Toracostomía cerrada, Estado del Arte, p. 197",
+   "texto": "no sólo no tiene impacto en la conducta a seguir ni en los desenlaces del paciente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no cambia la conducta sin síntomas.",
-  "No: expone a radiación sin beneficio.",
-  "Correcta: solo se estudia si hay síntomas.",
-  "No: no cambia la conducta sin síntomas."
+  "No: sin síntomas no cambia la conducta.",
+  "No: satura bien y está asintomática.",
+  "Correcta: la imagen se reserva para quien tiene síntomas.",
+  "No: sin síntomas no se pide imagen de control."
  ]
 },
 {
@@ -5594,7 +5798,7 @@ MP_CONTENIDO.agregar({
   "Vólvulo gástrico agudo",
   "Perforación esofágica",
   "Pancreatitis aguda",
-  "Esofagitis grave"
+  "Infarto de miocardio inferior"
  ],
  "correct": 0,
  "whyCorrect": "Dolor epigástrico, arcadas no productivas e imposibilidad de pasar la sonda forman la tríada de Borchardt, propia del vólvulo gástrico agudo.",
@@ -5604,14 +5808,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
    "texto": "imposibilidad para el paso de sonda nasogástrica) en pacientes con vólvulo gástrico agudo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal, p. 158",
+   "texto": "puede generar igualmente complicaciones mecánicas secundarias, obstrucción, necrosis y perforación gástrica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: tiene la tríada completa.",
   "No: suele seguir a vómito o instrumentación.",
   "No: no impide el paso de la sonda.",
-  "No: no impide el paso de la sonda."
+  "No: no explica que la sonda no pase."
  ]
 },
 {
@@ -5628,18 +5836,22 @@ MP_CONTENIDO.agregar({
   "Úlceras de Cameron"
  ],
  "correct": 3,
- "whyCorrect": "Las úlceras de Cameron se forman donde el diafragma comprime el estómago herniado. Causan un sangrado lento que puede ser la única manifestación.",
- "pearl": "Se tratan con inhibidor de bomba y hierro; la reparación se valora según el caso.",
+ "whyCorrect": "Las úlceras de Cameron causan un sangrado lento y progresivo que, en hernias gigantes, puede manifestarse solo como anemia.",
+ "pearl": "En una hernia gigante, la anemia crónica puede ser el único hallazgo.",
  "trap": "Considerar la hernia un hallazgo sin relación con la anemia.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
    "texto": "sangrado endoluminal lento y progresivo generado por úlceras de Cameron"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal, p. 157",
+   "texto": "especialmente en hernias gigantes, el único hallazgo de presentación es la anemia crónica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es un vaso único que sangra de forma aguda.",
+  "No: no explica unas erosiones lineales a esa altura.",
   "No: no son erosiones lineales.",
   "No: no se localiza a la altura del diafragma.",
   "Correcta: son típicas de la hernia grande."
@@ -5655,7 +5867,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Funduplicatura laparoscópica",
   "Vigilancia clínica",
-  "Manometría esofágica",
+  "Inhibidor de bomba de protones",
   "Reparación con malla"
  ],
  "correct": 1,
@@ -5666,13 +5878,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal",
    "texto": "cuando son asintomáticas no requieren tratamiento quirúrgico"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal, p. 159",
+   "texto": "Para todos los pacientes sintomáticos que no tengan una contraindicación mayor a la anestesia general y/o múltiples factores de riesgo para recurrencia, está recomendada la reparación quirúrgica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Hernia hiatal, p. 158",
+   "texto": "La indicación de manejo quirúrgico estará estrechamente relacionada con la ERGE y su sintomatología"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no tiene reflujo que tratar.",
   "Correcta: es asintomática.",
-  "No: no cambia la conducta sin síntomas.",
+  "No: no tiene síntomas ni esofagitis que tratar.",
   "No: no tiene indicación."
  ]
 },
@@ -5697,9 +5917,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica",
    "texto": "los clips endoscópicos son el método estándar para perforaciones pequeñas (<2 cm)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 266",
+   "texto": "se duplica con retrasos de 24 horas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 268",
+   "texto": "Antibioticoterapia intravenosa de amplio espectro (aerobios y anaerobios)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 268",
+   "texto": "Inhibidor de bomba de protones"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 268",
+   "texto": "Monitorización hemodinámica, reanimación volumétrica. • Nada vía oral"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: cierra la lesión sin retraso.",
   "No: se reserva para lesiones extensas o esófago enfermo.",
@@ -5722,15 +5958,23 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "La mayoría son iatrogénicas, sobre todo por endoscopia terapéutica, como las dilataciones. La ruptura espontánea explica cerca del 15 %.",
- "pearl": "El dolor después de una endoscopia obliga a descartar perforación.",
+ "pearl": "En las iatrogénicas, las partes más afectadas son la hipofaringe y el esófago distal.",
  "trap": "Pensar primero en el síndrome de Boerhaave por ser el más descrito.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica",
    "texto": "Perforaciones iatrogénicas: Es la causa más común, principalmente por procedimientos endoscópicos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 266",
+   "texto": "Las partes más afectadas son la hipofaringe y el esófago distal"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Perforación esofágica, p. 266",
+   "texto": "son la principal causa no iatrogénica (15 % de los casos)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: explica cerca del 15 %.",
   "No: es poco frecuente.",
@@ -5759,12 +6003,24 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Esófago de Barrett desde el consultorio",
    "texto": "En estos criterios se expresa la afectación circunferencial con la letra C y la extensión máxima con la letra M"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Esófago de Barrett desde el consultorio, p. 42",
+   "texto": "así como la extensión proximal a la parte superior de los pliegues gástricos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Esófago de Barrett desde el consultorio, p. 43",
+   "texto": "segmento largo, es definido como compromiso mayor a 3 cm"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Esófago de Barrett desde el consultorio, p. 43",
+   "texto": "se ha descrito una mayor proporción de progresión a adenocarcinoma de esófago en aquellas personas con Esófago de Barrett de segmento largo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: invierte los valores.",
-  "No: M se mide desde la unión, no desde el borde circunferencial.",
+  "No: M se mide desde los pliegues gástricos.",
   "Correcta: 2 cm circunferenciales y 5 cm máximos.",
   "No: M no es la suma de las dos medidas."
  ]
@@ -5780,7 +6036,7 @@ MP_CONTENIDO.agregar({
   "Tacto rectal repetido",
   "Proctoscopia rígida",
   "Resonancia de pelvis",
-  "Colon por enema con bario"
+  "Laparoscopia diagnóstica"
  ],
  "correct": 1,
  "whyCorrect": "El tratamiento depende de si la lesión es intra o extraperitoneal. La proctoscopia rígida la localiza, y combinada con la tomografía alcanza una sensibilidad de 97 %.",
@@ -5790,14 +6046,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Trauma de recto abordaje inicial para el cirujano general",
    "texto": "es fundamental complementar el diagnóstico con una proctoscopia rígida para precisar la localización de la lesión"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Trauma de recto abordaje inicial para el cirujano general, p. 20",
+   "texto": "Debe considerarse que este tiene una sensibilidad del 33 al 52 %, con una alta tasa de falsos negativos del 63 al 67 %"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Trauma de recto abordaje inicial para el cirujano general, p. 21",
+   "texto": "se puede optar por una laparoscopia diagnóstica para descartar un componente intraperitoneal"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Trauma de recto abordaje inicial para el cirujano general, p. 21",
+   "texto": "El empleo combinado de estas técnicas permite lograr una sensibilidad del 97 %"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: tiene muchos falsos negativos.",
   "Correcta: define localización y tamaño.",
-  "No: retrasa el manejo en trauma.",
-  "No: el bario contamina si hay perforación."
+  "No: no es el complemento indicado de la tomografía.",
+  "No: se reserva si la proctoscopia no logra localizarla."
  ]
 },
 {
@@ -5810,7 +6078,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Angiotomografía",
   "Índice tobillo-brazo",
-  "Observar con Doppler cada hora",
+  "Arteriografía de urgencia",
   "Exploración quirúrgica inmediata"
  ],
  "correct": 3,
@@ -5821,13 +6089,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores",
    "texto": "proporciona evidencia definitiva de lesión vascular y justifica la exploración quirúrgica inmediata"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores, p. 258",
+   "texto": "en ausencia de estos, pueden presentarse signos de duda o signos blandos (Tabla 4), como disminución de pulsos, hematoma pequeño no pulsátil, déficit neurológico asociado o heridas en proximidad a un vaso principal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es para los signos blandos.",
   "No: es poco confiable en trauma y retrasa el manejo.",
-  "No: hay una lesión confirmada.",
+  "No: con signos duros se explora sin más estudios.",
   "Correcta: tiene signos duros."
  ]
 },
@@ -5840,26 +6112,30 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 32 años con fractura desplazada de fémur distal. <span class='hy'>No se palpa el pulso pedio</span>. No hay sangrado ni hematoma en expansión. ¿Qué haces primero?",
  "options": [
   "Alinear la extremidad y reevaluar",
-  "Fasciotomía de los compartimentos",
-  "Heparina en infusión",
-  "Amputación por encima de la rodilla"
+  "Medir el índice tobillo-brazo",
+  "Pedir angiotomografía de inmediato",
+  "Llevar a exploración vascular"
  ],
  "correct": 0,
- "whyCorrect": "La deformidad puede comprimir o acodar la arteria. Se reduce la fractura y luego se vuelve a evaluar el flujo distal.",
+ "whyCorrect": "En una fractura o luxación primero se realinea la extremidad y luego se vuelve a evaluar el flujo distal.",
  "pearl": "Si el pulso no regresa, se estudia y trata la lesión vascular con urgencia.",
  "trap": "Concluir que la arteria está lesionada antes de alinear.",
  "cita": [
   {
    "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores",
    "texto": "requieren la reducción o realineación de las lesiones antes de evaluar el flujo distal"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Isquemia aguda traumática de miembros inferiores, p. 259",
+   "texto": "no recomienda su uso en trauma vascular"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: puede recuperar el flujo.",
-  "No: no hay síndrome compartimental.",
-  "No: riesgosa en trauma y no corrige la causa.",
-  "No: la extremidad puede ser viable."
+  "Correcta: la reducción puede recuperar el flujo.",
+  "No: no se recomienda en el trauma vascular.",
+  "No: antes se realinea y se vuelve a examinar.",
+  "No: antes se reduce la fractura y se reevalúa."
  ]
 },
 {
@@ -5881,11 +6157,19 @@ MP_CONTENIDO.agregar({
  "trap": "Pedir gammagrafía a todo nódulo.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 165",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 165",
    "texto": "En evidencia de una TSH normal o alta, no hay indicación de realizar la gammagrafía"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 164",
+   "texto": "deben ser evaluados de forma inicial con un ultrasonido de tiroides formal y con estudios hormonales"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 171",
+   "texto": "se recomienda realizarse cuando se encuentre la TSH sérica suprimida o en límites inferiores"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: solo aporta si la TSH está suprimida.",
   "No: no distingue benigno de maligno.",
@@ -5912,15 +6196,23 @@ MP_CONTENIDO.agregar({
  "trap": "Omitirla porque no hace parte del estudio de rutina.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 165",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 165",
    "texto": "pacientes con antecedentes familiares o personales de carcinoma medular de tiroides, de NEM2"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 165",
+   "texto": "su elevación es multicausal: enfermedad renal crónica, hipergastrinemia, alcoholismo, tabaquismo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 165",
+   "texto": "La medición de paratohormona tampoco es recomendada de rutina"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: busca un carcinoma medular.",
   "No: no distingue benigno de maligno.",
-  "No: no estudia el nódulo.",
+  "No: no se recomienda en la evaluación inicial.",
   "No: orienta a tiroiditis autoinmune."
  ]
 },
@@ -5930,12 +6222,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cabeza y cuello · Nódulo tiroideo: nódulo caliente",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Mujer de 52 años con TSH suprimida. La gammagrafía muestra un nódulo de 2,5 cm <span class='hy'>con captación alta que suprime el resto de la glándula</span>. La ecografía no tiene signos de sospecha. ¿Necesita punción?",
+ "vignette": "Mujer de 52 años con TSH suprimida. La gammagrafía muestra un nódulo de 2,5 cm <span class='hy'>con captación alta que suprime el resto de la glándula</span>. La ecografía no tiene signos de sospecha. ¿Qué haces?",
  "options": [
-  "Sí, por medir más de 2 cm",
-  "Sí, por la TSH suprimida",
-  "No, a menos que siga creciendo 1 mm al año",
-  "No, porque rara vez es maligno"
+  "Punción guiada del nódulo",
+  "Punción solo si crece en un año",
+  "Lobectomía diagnóstica",
+  "Tratar el hipertiroidismo, sin punción"
  ],
  "correct": 3,
  "whyCorrect": "El nódulo hiperfuncionante rara vez es maligno, por lo que no se sugiere puncionarlo. Se trata el hipertiroidismo.",
@@ -5943,16 +6235,24 @@ MP_CONTENIDO.agregar({
  "trap": "Decidir la punción solo por el tamaño.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 171",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 171",
    "texto": "Estos nódulos rara vez son malignos, por lo que no se sugiere realizar ACAF"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 171",
+   "texto": "los nódulos no funcionales, que tienen indicación de ACAF"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 175",
+   "texto": "Las guías recomiendan el yodo radiactivo en pacientes con NT hiperfuncionantes y solitarios, como alternativa a la cirugía"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el tamaño no pesa igual si es caliente.",
-  "No: esa cifra apoya que es funcionante.",
-  "No: ese crecimiento no define la conducta.",
-  "Correcta: el riesgo de cáncer es muy bajo."
+  "No: en un nódulo caliente el tamaño no la indica.",
+  "No: la indicación no depende de ese crecimiento.",
+  "No: el riesgo de cáncer es muy bajo.",
+  "Correcta: rara vez es maligno."
  ]
 },
 {
@@ -5966,7 +6266,7 @@ MP_CONTENIDO.agregar({
   "Repetir la punción guiada",
   "Lobectomía diagnóstica",
   "Ecografía en 24 meses",
-  "Marcadores moleculares en sangre"
+  "Pruebas moleculares"
  ],
  "correct": 0,
  "whyCorrect": "Una muestra no diagnóstica se repite, sin importar el aspecto ecográfico. No equivale a un resultado benigno.",
@@ -5974,16 +6274,24 @@ MP_CONTENIDO.agregar({
  "trap": "Tomar la falta de células como un resultado tranquilizador.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 173, tabla 4",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 173, tabla 4",
    "texto": "Se recomienda repetir ACAF independiente de la caracterización"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 171",
+   "texto": "Para que una muestra sea adecuada, se requieren al menos seis grupos de células foliculares y cada grupo debe estar compuesto por al menos diez células foliculares benignas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 172",
+   "texto": "Si la primera biopsia resulta una prueba no diagnóstica o no satisfactoria, o discrepa una caracterización ecográfica de alto riesgo y hallazgos citológicos sugestivos de benignidad, debe repetirse la biopsia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: aún no hay diagnóstico.",
-  "No: se considera si la segunda tampoco es diagnóstica.",
+  "No: se valora si la segunda tampoco es diagnóstica.",
   "No: deja el nódulo sin diagnóstico.",
-  "No: no corrigen una muestra insuficiente."
+  "No: lo molecular se plantea en citología indeterminada."
  ]
 },
 {
@@ -5997,24 +6305,36 @@ MP_CONTENIDO.agregar({
   "Tiroidectomía total",
   "Yodo radiactivo",
   "Repetir la punción",
-  "Alta sin seguimiento"
+  "Control ecográfico en 24 meses"
  ],
  "correct": 2,
- "whyCorrect": "Ante una primera atipia de significado incierto se repite la punción y se agregan pruebas moleculares si hay. Si se confirma en un nódulo TI-RADS 4 o 5, se considera cirugía.",
+ "whyCorrect": "Ante una primera atipia de significado incierto se repite la punción y se agregan pruebas moleculares si hay. Si se confirma en un nódulo TI-RADS 4 o 5, se considera cirugía o vigilancia activa.",
  "pearl": "El riesgo de malignidad estimado es de 15 a 30 %.",
  "trap": "Operar con la primera citología indeterminada.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 173, tabla 4",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 173, tabla 4",
    "texto": "Repetir ACAF independiente de los hallazgos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 172",
+   "texto": "Atipia de signiﬁcado incierto (III) 15-30 %"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 173",
+   "texto": "Se recomienda cirugía versus vigilancia activa** + pruebas moleculares"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 173",
+   "texto": "Si TI-RADS 4 o 5 + 2do ACAF Bethesda III Se recomienda cirugía versus vigilancia activa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es excesiva sin confirmar.",
-  "No: no trata un nódulo indeterminado.",
+  "No: se plantea en los nódulos hiperfuncionantes.",
   "Correcta: aclara la citología.",
-  "No: el riesgo de cáncer no es despreciable."
+  "No: una primera atipia pide repetir la punción."
  ]
 },
 {
@@ -6032,20 +6352,24 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "El nódulo quístico puro tiene un riesgo de cáncer menor del 1 % y no se punciona con fin diagnóstico.",
- "pearl": "Si causa síntomas por tamaño, se puede drenar para aliviarlos.",
+ "pearl": "La ablación con etanol sirve en los nódulos quísticos con síntomas o mayores de 3 cm.",
  "trap": "Aplicar a un quiste el umbral de tamaño de un nódulo sólido.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 168, tabla 1",
-   "texto": "Nódulos puramente quísticos (sin componente sólido)"
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 169, tabla 1, fila «Benigno» (riesgo y biopsia)",
+   "texto": "Benigno Nódulos puramente quísticos (sin componente sólido) <1 Sin biopsia"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 175",
+   "texto": "La ablación con etanol es un tratamiento seguro, económico y eficaz en los NT quísticos sintomáticos o mayores de 3 cm"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: el tamaño no la justifica en un quiste puro.",
   "Correcta: el riesgo es menor del 1 %.",
   "No: no hay síntomas ni sospecha.",
-  "No: no aporta con este patrón."
+  "No: se reserva para la TSH suprimida o en el límite inferior."
  ]
 },
 {
@@ -6057,7 +6381,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Cuatro pacientes tienen un nódulo tiroideo de 2 cm. ¿Cuál presenta el hallazgo que <span class='hy'>más sugiere malignidad</span>?",
  "options": [
   "Mujer con temblor y TSH suprimida",
-  "Mujer con bocio y anticuerpos positivos",
+  "Mujer con bocio difuso sin cambios en años",
   "Hombre con dolor cervical y fiebre",
   "Hombre con ronquera nueva y ganglio cervical"
  ],
@@ -6067,15 +6391,27 @@ MP_CONTENIDO.agregar({
  "trap": "Atribuir la ronquera a una laringitis.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 164",
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 164",
    "texto": "cambios en el tono de la voz como ronquera, disfonía o voz debilitada (sospecha de parálisis de las cuerdas vocales)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 164",
+   "texto": "asociadas a linfadenopatía cervical previamente ausente sugieren malignidad"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 164",
+   "texto": "Antecedentes personales de radioterapia o radiación en la infancia en cabeza y cuello"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, nódulo tiroideo, p. 164",
+   "texto": "Sexo masculino (del 20-30 % de riesgo de malignidad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: orienta a nódulo funcionante.",
-  "No: orienta a tiroiditis autoinmune.",
-  "No: orienta a tiroiditis subaguda.",
+  "No: no tiene un signo de alarma.",
+  "No: no figura entre los signos de sospecha.",
   "Correcta: sugiere invasión y metástasis."
  ]
 },
@@ -6089,8 +6425,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Laparotomía inmediata",
   "Tomografía con contraste",
-  "Angioembolización",
-  "Laparoscopia diagnóstica"
+  "Angioembolización inmediata",
+  "Laparoscopia de urgencia"
  ],
  "correct": 0,
  "whyCorrect": "La inestabilidad con FAST positivo es indicación de cirugía. El estado hemodinámico decide, no el grado de la lesión.",
@@ -6098,11 +6434,19 @@ MP_CONTENIDO.agregar({
  "trap": "Llevar a tomografía a un paciente inestable.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 217, tabla 4",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 217, tabla 4",
    "texto": "Inestabilidad hemodinámica con FAST positivo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 217",
+   "texto": "se considera que el manejo quirúrgico es una medida obligatoria en pacientes inestables, mientras que el manejo no operatorio se realiza en pacientes hemodinámicamente estables incluso en pacientes con lesiones de alto grado"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 218",
+   "texto": "Está indicada sólo en pacientes estables hemodinámicamente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: controla la hemorragia.",
   "No: retrasa el control del sangrado.",
@@ -6129,11 +6473,15 @@ MP_CONTENIDO.agregar({
  "trap": "Empezar con una resección mayor en el paciente inestable.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 219",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 219",
    "texto": "Es la medida más rápida y efectiva para el control de sangrado de forma aguda"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 220",
+   "texto": "Si con el empaquetamiento no logra controlar el sangrado, el siguiente paso es realizar la maniobra de Pringle"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no se recomienda en la primera cirugía.",
   "No: es una medida extrema.",
@@ -6147,7 +6495,7 @@ MP_CONTENIDO.agregar({
  "topic": "Trauma · Hígado: sangrado que persiste con Pringle",
  "difficulty": "avanzada",
  "src": "udea_cir25",
- "vignette": "Durante la laparotomía por trauma hepático haces la <span class='hy'>maniobra de Pringle y el sangrado oscuro continúa</span> desde atrás del hígado. No hay variantes arteriales. ¿Qué lesión sospechas?",
+ "vignette": "Durante la laparotomía por trauma hepático haces la <span class='hy'>maniobra de Pringle y el sangrado oscuro continúa</span> con la misma intensidad. No hay variantes arteriales. ¿Qué lesión sospechas?",
  "options": [
   "Vena porta en el hilio",
   "Arteria hepática derecha",
@@ -6156,15 +6504,19 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 3,
  "whyCorrect": "La maniobra ocluye la arteria hepática y la porta. Si el sangrado sigue, viene de la cava retrohepática, de las venas hepáticas o de una arteria aberrante.",
- "pearl": "El color oscuro apoya un origen venoso.",
+ "pearl": "El pedículo hepático que se pinza lo forman la vena porta, la arteria hepática propia y el colédoco.",
  "trap": "Prolongar el pinzamiento esperando que cese.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 221",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 221",
    "texto": "la presencia de una arteria hepática aberrante o una laceración de la vena cava/vena hepática retrohepática"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 213",
+   "texto": "la identificación del pedículo hepático, compuesto por la vena porta"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: queda ocluida por la maniobra.",
   "No: queda ocluida por la maniobra.",
@@ -6178,24 +6530,28 @@ MP_CONTENIDO.agregar({
  "topic": "Trauma · Hígado: tiempo de pinzamiento",
  "difficulty": "dificil",
  "src": "udea_cir25",
- "vignette": "El sangrado hepático cede con la <span class='hy'>maniobra de Pringle</span> y vas a ligar los vasos de la laceración. ¿Cuánto debe durar como máximo cada periodo de pinzamiento, según el texto del curso?",
+ "vignette": "El sangrado hepático cede con la <span class='hy'>maniobra de Pringle</span> y vas a ligar los vasos de la laceración. ¿Cuánto debe durar como máximo cada periodo de pinzamiento?",
  "options": [
-  "10 minutos",
+  "5 minutos",
   "30 minutos",
   "60 minutos",
   "90 minutos"
  ],
  "correct": 1,
  "whyCorrect": "Cada periodo de oclusión del pedículo se limita a 30 minutos para reducir la isquemia del hígado.",
- "pearl": "El tiempo se registra en voz alta desde que se pone la pinza.",
+ "pearl": "La maniobra de Pringle se usa cuando el sangrado persiste pese al empaquetamiento.",
  "trap": "Olvidar el reloj mientras se repara la lesión.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 220",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 220",
    "texto": "Máximo 30 min por cada periodo de pinzamiento para limitar isquemia"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 220",
+   "texto": "Si con el empaquetamiento no logra controlar el sangrado, el siguiente paso es realizar la maniobra de Pringle"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es más corto que el límite.",
   "Correcta: es el máximo por periodo.",
@@ -6217,16 +6573,20 @@ MP_CONTENIDO.agregar({
   "Ligadura de la vena porta"
  ],
  "correct": 1,
- "whyCorrect": "La arteria cística suele nacer de la hepática derecha. Al ligarla, la vesícula puede necrosarse y por eso se retira.",
- "pearl": "El hígado tolera la ligadura si la vena porta está intacta.",
+ "whyCorrect": "Al ligar la arteria hepática derecha la vesícula puede necrosarse, por eso se retira.",
+ "pearl": "Si la vena porta no se puede reparar, se liga solo con la arteria hepática intacta.",
  "trap": "Dejar la vesícula y encontrar una necrosis días después.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 222",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 222",
    "texto": "en caso de ligadura de la hepática derecha, se debe realizar colecistectomía por el riesgo de necrosis"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 222",
+   "texto": "Si no es posible reparar la vena porta y se debe ligar, se recomienda sólo en caso de arteria hepática intacta"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: el bazo no depende de esa arteria.",
   "Correcta: evita la necrosis de la vesícula.",
@@ -6242,27 +6602,31 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Un paciente quedó con <span class='hy'>empaquetamiento hepático y abdomen abierto</span>. Ya está estable y sin coagulopatía en cuidado intensivo. ¿Cuándo programas el retiro de las compresas?",
  "options": [
-  "6 a 12 horas",
-  "24 a 48 horas",
-  "72 a 96 horas",
-  "120 a 168 horas"
+  "Entre 6 y 12 horas",
+  "Entre 24 y 48 horas",
+  "Entre 5 y 7 días",
+  "Entre 10 y 14 días"
  ],
  "correct": 1,
- "whyCorrect": "Una vez estable, el desempaquetamiento se hace entre 24 y 48 horas. Antes puede volver a sangrar; después aumenta el riesgo de infección.",
- "pearl": "Antes de volver a cirugía se corrigen la hipotermia, la acidosis y la coagulopatía.",
+ "whyCorrect": "Una vez estabilizado, el paciente vuelve en 24 a 48 horas para retirar las compresas y cerrar la pared.",
+ "pearl": "Mientras se espera el retiro, la reanimación sigue en cuidado intensivo.",
  "trap": "Retirar las compresas sin haber corregido la fisiología.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 219",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 219",
    "texto": "debe ser llevado en 24 a 48 horas para desempaquetamiento"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma hepático, p. 219",
+   "texto": "luego debe continuar la etapa de reanimación en UCI"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el riesgo de resangrado es alto.",
-  "Correcta: equilibra resangrado e infección.",
-  "No: aumenta el riesgo de infección.",
-  "No: aumenta el riesgo de infección."
+  "No: es antes del plazo recomendado.",
+  "Correcta: es el plazo recomendado una vez estable.",
+  "No: supera el plazo recomendado.",
+  "No: supera el plazo recomendado."
  ]
 },
 {
@@ -6284,11 +6648,15 @@ MP_CONTENIDO.agregar({
  "trap": "Clasificar solo por la profundidad de la laceración.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 212, tabla 2",
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 212, tabla 2",
    "texto": "Grave III IV - V Estable IV I - VI Inestable"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 212",
+   "texto": "Presión arterial sistólica < 90 mmHg con evidencia clínica de choque hemorrágico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es para AAST I estable.",
   "No: es para AAST II y III estables.",
@@ -6302,7 +6670,7 @@ MP_CONTENIDO.agregar({
  "topic": "Trauma · REBOA: contraindicación",
  "difficulty": "dificil",
  "src": "udea_cir25",
- "vignette": "Hombre de 24 años con herida por arma blanca paraesternal. PA de 65/40 mmHg, ingurgitación yugular y <span class='hy'>líquido pericárdico en el FAST</span>. Un colega propone un REBOA. ¿Qué haces?",
+ "vignette": "Hombre de 24 años con herida por arma blanca paraesternal. PA de 65/40 mmHg, ingurgitación yugular y <span class='hy'>líquido pericárdico en el FAST</span>. ¿Qué haces?",
  "options": [
   "REBOA en zona 1 y traslado",
   "REBOA en zona 3 y traslado",
@@ -6315,11 +6683,15 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar todo choque por trauma como hemorragia del torso.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 230",
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 230",
    "texto": "En este contexto, el REBOA no es efectivo, ya que la causa de la hipoperfusión es mecánica y no hemorrágica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 230",
+   "texto": "Sospecha de disección traumática de la aorta: La insuflación del balón puede agravar la disección y provocar isquemia severa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no alivia el taponamiento.",
   "No: no alivia el taponamiento.",
@@ -6333,29 +6705,41 @@ MP_CONTENIDO.agregar({
  "topic": "Trauma · REBOA: sangrado abdominal",
  "difficulty": "avanzada",
  "src": "udea_cir25",
- "vignette": "Mujer de 35 años con hemoperitoneo masivo y PA de 65/30 mmHg. Se decide un REBOA <span class='hy'>entre la subclavia izquierda y el tronco celíaco</span>. ¿Cuál es el tiempo ideal máximo de oclusión?",
+ "vignette": "Mujer de 35 años con hemoperitoneo masivo y PA de 65/30 mmHg. Se decide un REBOA <span class='hy'>entre la subclavia izquierda y el tronco celíaco</span>. ¿Qué tiempo de oclusión conviene no superar idealmente?",
  "options": [
+  "5 minutos",
   "15 minutos",
-  "30 minutos",
-  "45 minutos",
-  "60 minutos"
+  "60 minutos",
+  "90 minutos"
  ],
- "correct": 0,
- "whyCorrect": "Esa es la zona 1. Al dejar sin flujo las vísceras y los riñones, la oclusión ideal no pasa de 15 minutos.",
- "pearl": "En la zona 3 se tolera más, porque conserva el flujo visceral y renal.",
+ "correct": 1,
+ "whyCorrect": "Esa es la zona 1. La oclusión prolongada causa isquemia distal y falla multiorgánica; idealmente no pasa de 15 minutos.",
+ "pearl": "En la zona 3, usada en hemorragias pélvicas, el tiempo de oclusión tolerado es mayor.",
  "trap": "Usar en la zona 1 los tiempos de la zona 3.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 229",
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 229",
    "texto": "Zona 1: Idealmente ≤15 minutos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 229",
+   "texto": "Zona 3: Desde la arteria renal más distal hasta la bifurcación. Utilizada para hemorragias pélvicas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 229",
+   "texto": "Zona 3: ≤30 minutos, con un máximo de 59 minutos"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 231",
+   "texto": "La oclusión prolongada puede provocar isquemia distal e insuficiencia multiorgánica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
+  "No: el tiempo ideal descrito para esa zona es mayor.",
   "Correcta: es el límite ideal de la zona 1.",
-  "No: corresponde a la zona 3.",
-  "No: aumenta la isquemia visceral.",
-  "No: aumenta la isquemia visceral."
+  "No: supera los límites descritos para las dos zonas.",
+  "No: con esa duración aumenta mucho la isquemia distal."
  ]
 },
 {
@@ -6377,11 +6761,11 @@ MP_CONTENIDO.agregar({
  "trap": "Desinflar de golpe al terminar la cirugía.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 229",
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 229",
    "texto": "como acidosis láctica, hiperkalemia e hipocalcemia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no explica las ondas T picudas.",
   "Correcta: une la caída de presión y las ondas T.",
@@ -6400,7 +6784,7 @@ MP_CONTENIDO.agregar({
   "Cirugía inmediata",
   "Angiotomografía de cuello",
   "Alta con signos de alarma",
-  "Arteriografía de rutina en todos"
+  "Arteriografía como primer estudio"
  ],
  "correct": 1,
  "whyCorrect": "El antecedente de sangrado es un signo de duda. En el paciente estable se pide angiotomografía.",
@@ -6408,16 +6792,24 @@ MP_CONTENIDO.agregar({
  "trap": "Descartar lesión vascular porque ya no sangra.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 238",
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 238",
    "texto": "deberían ser llevados a una imagen, ya sea ecografía, angioTAC o arteriografía"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 238",
+   "texto": "Siendo en la actualidad el estándar de oro, el angioTAC de cuello, con adecuada sensibilidad y especificidad para lesiones vasculares, mayor disponibilidad, no invasivo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, REBOA, p. 238",
+   "texto": "siendo signos de certeza: sangrado activo, soplo o thrill, hematoma expansivo o pulsátil o ausencia de pulsos temporales, si estos están presentes, el paciente tiene indicación de cirugía emergente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no tiene signos de certeza.",
   "Correcta: es el estudio de elección en el estable.",
   "No: el sangrado previo obliga a estudiar.",
-  "No: es invasiva y ya no es la primera opción."
+  "No: es invasiva y no es la primera opción."
  ]
 },
 {
@@ -6439,11 +6831,15 @@ MP_CONTENIDO.agregar({
  "trap": "Pensar que el grado depende solo de la estrechez.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 238, tabla 1",
-   "texto": "Disección o hematoma intraluminal con mayor o igual al 25 % de estrechez"
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "pseudoaneurisma menor de 5 mm en tamaño, signos de isquemia cerebral que no sean candidatos a manejo endovascular, oclusión del vaso con competencia del polígono de Willis, pueden ser observados sin aumentar la morbimortalidad"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, Trauma carotídeo cerrado, p. 238, tabla 1 (grados de Denver)",
+   "texto": "I Irregularidad luminal o disección con menos del 25 % de estrechez II Disección o hematoma intraluminal con mayor o igual al 25 % de estrechez, trombo intraluminal, ﬂap intraluminal elevado III Pseudoaneurisma IV Oclusión V Transección con extravasación sanguínea"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es estrechez menor del 25 %.",
   "No: es estrechez del 25 % o más.",
@@ -6462,7 +6858,7 @@ MP_CONTENIDO.agregar({
   "Reparo abierto con injerto",
   "Stent carotídeo inmediato",
   "Antiagregante y control por imagen",
-  "Ligadura de la carótida interna"
+  "Observación sin antitrombóticos"
  ],
  "correct": 2,
  "whyCorrect": "Las lesiones mínimas en pacientes estables se manejan con antitrombóticos y seguimiento. El antiagregante se prefiere por costo.",
@@ -6470,16 +6866,28 @@ MP_CONTENIDO.agregar({
  "trap": "Poner un stent a toda lesión visible.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 240",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
    "texto": "si se prefiere la terapia antiplaquetaria por el costo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "lesiones mínimas definidas como un flap intimal sin alteración en el flujo"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "el 90 % de las lesiones estenosis resolverán, y el 67 % de vasos ocluidos recanalizarán con terapia antitrombótica sola"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "La terapia antitrombótica se usa para lograr prevenir la trombosis, detener la embolización o prevenir la propagación del trombo cuando ya se ha formado"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: agrega riesgo sin necesidad.",
+  "No: una lesión mínima se puede manejar sin cirugía.",
   "No: se reserva para lesiones mayores.",
-  "Correcta: previene la embolia con bajo riesgo.",
-  "No: aumenta el riesgo de ataque cerebrovascular."
+  "Correcta: previene la embolización.",
+  "No: sin antitrombótico persiste el riesgo de embolia."
  ]
 },
 {
@@ -6501,13 +6909,21 @@ MP_CONTENIDO.agregar({
  "trap": "Dejar la clasificación inicial como definitiva.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 240",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
    "texto": "Un seguimiento con angioTAC de cuello a los 7 a 10 días después de la lesión es requerido"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "En pacientes con un pseudoaneurisma, una TAC a los 3 a 6 meses es necesaria"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma carotídeo cerrado, p. 240",
+   "texto": "ya que hasta el 60 % de los pacientes, las lesiones pueden cambiar su clasificación de gravedad en este intervalo de tiempo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es muy pronto para ver el cambio.",
+  "No: es antes del plazo recomendado.",
   "Correcta: en ese lapso cambian muchas lesiones.",
   "No: retrasa la reclasificación.",
   "No: es el control del pseudoaneurisma."
@@ -6523,8 +6939,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Ligadura definitiva",
   "Injerto protésico",
-  "Shunt intravascular temporal",
-  "Solo observar el hematoma"
+  "Shunt intravascular",
+  "Observar el hematoma"
  ],
  "correct": 2,
  "whyCorrect": "La cava suprarrenal no se liga de rutina: puede causar congestión y falla renal. Si el paciente está inestable, el shunt conserva el flujo hasta el reparo.",
@@ -6532,15 +6948,23 @@ MP_CONTENIDO.agregar({
  "trap": "Aplicar a la cava suprarrenal lo que vale para la infrarrenal.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 250",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 250",
    "texto": "si el paciente está inestable una alternativa adecuada es el uso de shunt intravascular"
   },
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 250",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 250",
    "texto": "la ligadura suprarrenal se asocia con una morbilidad significativa que incluye nefropatía congestiva e insuficiencia renal"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 249",
+   "texto": "La ligadura de la VCI generalmente no se realiza en lesiones suprarrenales"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 250",
+   "texto": "Mientras que la ligadura de la cava infrarrenal es bien tolerada"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: arriesga congestión y falla renal.",
   "No: toma mucho tiempo en un inestable.",
@@ -6567,15 +6991,27 @@ MP_CONTENIDO.agregar({
  "trap": "Confundir la rotación visceral derecha con la izquierda.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 249",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 249",
    "texto": "se realiza la movilización medial de las vísceras del lado derecho"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 248",
+   "texto": "Aorta Abdominal Suprarrenal. Tronco Celíaco y Ramas. Arteria Mesentérica Superior. Vena Mesentérica Superior. Vasos Renales Proximales. Movilización medial de la víscera sobre el lado izquierdo (Maniobra de Mattox)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 248",
+   "texto": "Movilización de la víscera sobre el lado derecha (Maniobra de Catell-Braash)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 249",
+   "texto": "acompañada de movilización duodenal (Maniobra de Kocher)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: expone la aorta desde la izquierda.",
   "No: ocluye el pedículo hepático.",
-  "No: expone la aorta torácica.",
+  "No: no da acceso a la cava infrarrenal.",
   "Correcta: rota las vísceras derechas."
  ]
 },
@@ -6590,24 +7026,32 @@ MP_CONTENIDO.agregar({
   "Observación estrecha con imágenes",
   "Laparotomía y ligadura de la cava",
   "Exploración del hematoma por laparoscopia",
-  "REBOA profiláctico en zona 3"
+  "Alta con control clínico en una semana"
  ],
  "correct": 0,
- "whyCorrect": "En casos seleccionados, con paciente y hematoma estables, se puede observar. Abrir el hematoma puede liberar el taponamiento.",
+ "whyCorrect": "En casos seleccionados, con paciente y hematoma estables, se puede observar con imágenes. Si una lesión cerrada requiere reparo y el paciente está estable, se prefiere la vía endovascular.",
  "pearl": "Si el hematoma se expande, es pulsátil o sangra, se explora.",
  "trap": "Operar todo hematoma retroperitoneal.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, p. 249",
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 249",
    "texto": "se puede considerar el tratamiento no operatorio con observación estrecha y seguimiento con imágenes en pacientes hemodinámicamente estables"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 249",
+   "texto": "se recomienda la exploración quirúrgica de los hematomas retroperitoneales en pacientes hemodinámicamente inestables o que tienen un hematoma retroperitoneal inestable (en expansión, pulsátil o con sangrado activo)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, trauma de vena cava, p. 251",
+   "texto": "En los pacientes que están lo suficientemente estables como para someterse a estudios de imagen y se descubre que tienen lesiones cerradas de la VCI, se los debe tratar preferentemente con reparación endovascular"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: el paciente y el hematoma están estables.",
-  "No: libera el taponamiento sin necesidad.",
-  "No: libera el taponamiento sin necesidad.",
-  "No: no hay choque que lo justifique."
+  "No: la exploración se reserva para la inestabilidad.",
+  "No: un hematoma estable no requiere exploración.",
+  "No: necesita observación estrecha y seguimiento con imágenes."
  ]
 },
 {
@@ -6618,7 +7062,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Mujer de 45 años que recibió <span class='hy'>morfina intratecal</span> a las 8:00 para una histerectomía. A las 14:00 está despierta y sin dolor. Piden pasarla a un cuarto sin vigilancia. ¿Qué indicas?",
  "options": [
-  "Trasladarla: ya pasaron 6 horas",
+  "Trasladarla tras 6 horas estable",
   "Vigilarla hasta completar 12 horas",
   "Vigilarla hasta completar 24 horas",
   "Dar naloxona preventiva y trasladarla"
@@ -6631,14 +7075,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, morfina intratecal",
    "texto": "deben permanecer bajo vigilancia clínica durante 24 horas"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, morfina intratecal, p. 146",
+   "texto": "tiene un efecto analgésico de hasta 24 horas de duración"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: la depresión respiratoria puede ser tardía.",
   "No: el riesgo continúa después de 12 horas.",
   "Correcta: cubre el periodo de riesgo.",
-  "No: se vigila; la naloxona trata la depresión respiratoria."
+  "No: lo indicado es la vigilancia clínica durante 24 horas."
  ]
 },
 {
@@ -6649,9 +7097,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_cir25",
  "vignette": "Hombre de 63 años programado para cirugía abdominal mayor. Se quiere poner un catéter epidural. ¿Qué hallazgo <span class='hy'>contraindica la técnica</span>?",
  "options": [
-  "Creatinina de 1,8 mg/dl",
-  "Hemoglobina de 9,5 g/dl",
-  "Leucocitos de 12.000",
+  "Creatinina de 3,1 mg/dl",
+  "Hemoglobina de 7,8 g/dl",
+  "Tiempo de protrombina 1,3 veces el control",
   "Plaquetas de 42.000"
  ],
  "correct": 3,
@@ -6660,15 +7108,19 @@ MP_CONTENIDO.agregar({
  "trap": "Revisar el hemograma y pasar por alto las plaquetas.",
  "cita": [
   {
-   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, analgesia neuraxial",
-   "texto": "conteo plaquetario <50.000"
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, analgesia neuraxial, p. 147",
+   "texto": "infección sobre el sitio de inserción, o rechazo del paciente"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, analgesia neuraxial, p. 147",
+   "texto": "La analgesia neuraxial está contraindicada en caso de coagulopatía (tiempos de coagulación por encima de 1,5 del control o conteo plaquetario <50.000)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no es una contraindicación de la técnica.",
-  "No: no es una contraindicación de la técnica.",
-  "No: por sí solo no la contraindica.",
+  "No: por sí sola no contraindica la técnica.",
+  "No: por sí sola no contraindica la técnica.",
+  "No: no supera 1,5 veces el control.",
   "Correcta: sube el riesgo de hematoma epidural."
  ]
 },
@@ -6697,14 +7149,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, infusiones analgésicas",
    "texto": "una alternativa altamente efectiva en pacientes sometidos\na cirugía abdominal mayor"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, infusiones analgésicas, p. 146",
+   "texto": "puede llegar a tener una tasa de fallas de hasta 32 %"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: es la alternativa descrita para este caso.",
-  "No: no es la alternativa que respalda el texto.",
-  "No: no es la alternativa que respalda el texto.",
-  "No: seda, pero no da analgesia."
+  "No: la alternativa descrita a la epidural es la lidocaína.",
+  "No: no es la infusión comparada con la epidural.",
+  "No: es un sedante y no sustituye la analgesia epidural."
  ]
 },
 {
@@ -6713,12 +7169,12 @@ MP_CONTENIDO.agregar({
  "topic": "Perioperatorio · Dolor posoperatorio: acetaminofén en hepatopatía",
  "difficulty": "residencia",
  "src": "udea_cir25",
- "vignette": "Hombre de 60 años con cirrosis compensada, en posoperatorio de herniorrafia. ¿Cuál es la <span class='hy'>dosis máxima diaria de acetaminofén</span> que indicas?",
+ "vignette": "Hombre de 60 años con cirrosis compensada, en posoperatorio de herniorrafia. ¿Cómo manejas el <span class='hy'>acetaminofén</span>?",
  "options": [
-  "1 g",
-  "2 g",
-  "3 g",
-  "4 g"
+  "Usarlo con un máximo de 4 g al día",
+  "Usarlo con un máximo de 2 g al día",
+  "Suspenderlo y usar un antiinflamatorio",
+  "Suspenderlo y usar un opioide en infusión"
  ],
  "correct": 1,
  "whyCorrect": "En hepatopatía se reduce a la mitad: 2 g al día.",
@@ -6728,14 +7184,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, acetaminofén",
    "texto": "la disminución de la dosis\ndiaria total a 2 g/día es una estrategia prudente"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, acetaminofén, p. 149",
+   "texto": "En pacientes con hepatopatía su dosis máxima debe ser reducida a la mitad (2 g/día)"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, acetaminofén, p. 145",
+   "texto": "trastorno por uso de sustancias, y desnutrición"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es menor de lo recomendado y puede dejar dolor.",
+  "No: con hepatopatía el máximo se reduce a la mitad.",
   "Correcta: es la mitad de la dosis habitual.",
-  "No: supera el límite para hepatopatía.",
-  "No: es la dosis máxima sin enfermedad hepática."
+  "No: puede usarse si se reduce la dosis.",
+  "No: puede usarse si se reduce la dosis."
  ]
 },
 {
@@ -6744,7 +7208,7 @@ MP_CONTENIDO.agregar({
  "topic": "Perioperatorio · Dolor posoperatorio: antiinflamatorio y anastomosis",
  "difficulty": "avanzada",
  "src": "udea_cir25",
- "vignette": "Hombre de 66 años operado de urgencia por cáncer de colon obstructivo, con anastomosis primaria. <span class='hy'>Albúmina de 2,4 g/dl</span>. Creatinina normal. ¿Qué analgésico evitas?",
+ "vignette": "Hombre de 66 años operado de urgencia por cáncer de colon obstructivo, con anastomosis primaria. <span class='hy'>Albúmina de 2,4 g/dl</span>. Creatinina normal. ¿Qué conviene evitar en el plan analgésico?",
  "options": [
   "Acetaminofén",
   "Bloqueo del plano transverso",
@@ -6759,9 +7223,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, AINE",
    "texto": "está asociado al uso de AINES en\npacientes masculinos sometidos a cirugía colorrectal urgente,\ncon albúmina sérica baja"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, AINE, p. 145",
+   "texto": "los AINES pueden ser usados a corto plazo como analgesia en fracturas sin incremento del riesgo de no unión"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es parte de la base analgésica.",
   "No: reduce el dolor y el uso de opioides.",
@@ -6790,11 +7258,15 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, dolor de rebote",
    "texto": "consiste en la exacerbación aguda\ndel dolor en el momento en el que el bloqueo deja de hacer\nefecto"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, dolor de rebote, p. 147",
+   "texto": "Para su prevención es fundamental la educación al paciente y la instrucción sobre el uso de analgesia sistémica multimodal adecuada durante el periodo de transición entre el efecto pleno del bloqueo y su resolución"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el estiramiento pasivo no duele y la perfusión es buena.",
+  "No: el dolor coincide con el fin del bloqueo y no hay signos de otra causa.",
   "No: recuperó la movilidad.",
   "No: se presenta con síntomas neurológicos o cardiacos.",
   "Correcta: coincide con el fin del bloqueo."
@@ -6821,9 +7293,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, introducción",
    "texto": "dolor que persiste o\nque recurre luego de 3 meses de la intervención quirúrgica"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, introducción, p. 148",
+   "texto": "Algunas cirugías más asociadas a DCPO son las mastectomías, toracotomías, herniorrafia inguinal, amputaciones de miembros y cirugía de columna"
+  },
+  {
+   "donde": "Memorias de Cirugía UdeA 2025, dolor perioperatorio, introducción, p. 148",
+   "texto": "También ocurre más frecuentemente en mujeres, jóvenes, pacientes con IMC alto, pacientes con síndromes dolorosos crónicos preexistentes (fibromialgia, lumbalgia, migraña), uso crónico de opioides, y comorbilidades psiquiátricas, especialmente la ansiedad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: pasó de 3 meses y no hay otra causa.",
   "No: ya superó los 3 meses.",
