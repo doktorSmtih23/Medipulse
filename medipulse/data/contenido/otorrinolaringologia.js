@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Otorrinolaringología",
   "prefijo": "orl",
   "paquete": "otorrinolaringologia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": "cir-c79",
@@ -1406,6 +1406,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "orl-c42",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Otorrinolaringología · Absceso periamigdalino: reconocimiento",
  "difficulty": "residencia",
@@ -1437,6 +1438,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "orl-c43",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Otorrinolaringología · Absceso periamigdalino: signos de extensión",
  "difficulty": "avanzada",

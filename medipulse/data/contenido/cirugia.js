@@ -9942,6 +9942,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c303",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Quemaduras · Volumen inicial de reanimación",
  "difficulty": "residencia",
@@ -9973,6 +9974,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c304",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Quemaduras · Coloide en quemaduras extensas",
  "difficulty": "residencia",
@@ -10004,6 +10006,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c305",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Quemaduras · Vigilancia durante la reanimación",
  "difficulty": "dificil",
@@ -11061,6 +11064,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c336",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Cirugía · Divertículo de Meckel: gammagrafía negativa en adulto",
  "difficulty": "dificil",
@@ -11096,6 +11100,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c337",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Cirugía · Divertículo de Meckel: complicación según la edad",
  "difficulty": "residencia",
@@ -11197,6 +11202,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c340",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Criptorquidia: bilateral no palpable",
  "difficulty": "dificil",
@@ -11228,6 +11234,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c341",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Criptorquidia: testículo retráctil",
  "difficulty": "residencia",
@@ -11259,6 +11266,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c342",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Cabeza y cuello · Glándulas salivales: sitio de los cálculos",
  "difficulty": "basica",
@@ -11290,6 +11298,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c343",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Cabeza y cuello · Glándulas salivales: germen de la sialoadenitis",
  "difficulty": "residencia",
@@ -11321,6 +11330,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c344",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Cabeza y cuello · Glándulas salivales: parotiditis recurrente en vacunados",
  "difficulty": "dificil",
@@ -11352,6 +11362,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c345",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cabeza y cuello · Trastornos temporomandibulares: diagnóstico",
  "difficulty": "residencia",
@@ -11383,6 +11394,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c346",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cabeza y cuello · Trastornos temporomandibulares: manejo inicial",
  "difficulty": "residencia",
@@ -11418,6 +11430,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c347",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: estudio inicial",
  "difficulty": "basica",
@@ -11449,6 +11462,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c348",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: pila de botón, medida puente",
  "difficulty": "dificil",
@@ -11480,6 +11494,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c349",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: moneda en esófago proximal",
  "difficulty": "residencia",
@@ -11511,6 +11526,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "cir-c350",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Cirugía pediátrica · Cuerpo extraño ingerido: impactación de alimento",
  "difficulty": "residencia",

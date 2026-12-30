@@ -13409,6 +13409,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c383",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neonatología · Ductus arterioso persistente: confirmar la repercusión",
  "difficulty": "basica",
@@ -13440,6 +13441,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c384",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neonatología · Ductus arterioso persistente: tratamiento precoz",
  "difficulty": "residencia",
@@ -13471,6 +13473,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c385",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Neonatología · Ductus arterioso persistente: fármacos para el cierre médico",
  "difficulty": "residencia",
@@ -13502,6 +13505,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c386",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neonatología · Ductus arterioso persistente: fracaso del tratamiento médico",
  "difficulty": "dificil",
@@ -13533,6 +13537,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c387",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Neonatología · Ductus arterioso persistente: quién es candidato a cierre por procedimiento",
  "difficulty": "avanzada",
@@ -13564,6 +13569,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c388",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neonatología · Ductus arterioso persistente: qué procedimiento preferir",
  "difficulty": "dificil",
@@ -13841,6 +13847,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c395",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Infectología pediátrica · Infección osteoarticular aguda: cuándo sospecharla",
  "difficulty": "basica",
@@ -13872,6 +13879,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c396",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología pediátrica · Infección osteoarticular aguda: elección del antibiótico empírico",
  "difficulty": "residencia",
@@ -13903,6 +13911,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c397",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Infectología pediátrica · Infección osteoarticular aguda: duración habitual",
  "difficulty": "residencia",
@@ -13934,6 +13943,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c398",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología pediátrica · Infección osteoarticular aguda: paso a la vía oral",
  "difficulty": "dificil",
@@ -13997,6 +14007,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c400",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Infectología pediátrica · Tosferina: lactante pequeño con apnea",
  "difficulty": "residencia",
@@ -14028,6 +14039,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c401",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología pediátrica · Tosferina: contactos sin síntomas",
  "difficulty": "residencia",
@@ -14059,6 +14071,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c402",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología pediátrica · Tosferina: antibiótico y para qué sirve",
  "difficulty": "basica",
@@ -14090,6 +14103,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c403",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología pediátrica · Tosferina: contacto en riesgo de enfermedad grave",
  "difficulty": "dificil",
@@ -14121,6 +14135,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c404",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Enuresis: estudio inicial",
  "difficulty": "residencia",
@@ -14152,6 +14167,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c405",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Enuresis: pilar del tratamiento",
  "difficulty": "basica",
@@ -14183,6 +14199,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c406",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Enuresis: comorbilidad",
  "difficulty": "dificil",
@@ -14214,6 +14231,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c407",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Pediatría · Autismo: signos tempranos",
  "difficulty": "basica",
@@ -14245,6 +14263,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c408",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Autismo: cómo se confirma",
  "difficulty": "residencia",
@@ -14280,6 +14299,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c409",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Autismo: tratamiento de primera línea",
  "difficulty": "basica",
@@ -14311,6 +14331,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c410",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Autismo: irritabilidad y agresión",
  "difficulty": "residencia",
@@ -14342,6 +14363,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c411",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Autismo: déficit de atención asociado",
  "difficulty": "dificil",
@@ -14498,6 +14520,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c415",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Pediatría · Esofagitis eosinofílica: confirmación",
  "difficulty": "residencia",
@@ -14529,6 +14552,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c416",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Pediatría · Esofagitis eosinofílica: caso refractario",
  "difficulty": "avanzada",
@@ -17499,6 +17523,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c506",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Gastroenterología · Divertículo de Meckel: rectorragia indolora en niño",
  "difficulty": "basica",
@@ -17662,6 +17687,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c511",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: inducción en bajo riesgo",
  "difficulty": "residencia",
@@ -17693,6 +17719,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c512",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: primera línea en alto riesgo",
  "difficulty": "residencia",
@@ -17724,6 +17751,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c513",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Gastroenterología pediátrica · Enfermedad de Crohn: meta a largo plazo",
  "difficulty": "dificil",
@@ -17794,6 +17822,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c515",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Dermatología · Exantemas en niños: mano, pie y boca",
  "difficulty": "basica",
@@ -17825,6 +17854,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c516",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Dermatología · Exantemas en niños: eritema infeccioso",
  "difficulty": "basica",
@@ -17856,6 +17886,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c517",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Dermatología · Exantemas en niños: impétigo ampolloso",
  "difficulty": "residencia",
@@ -17887,6 +17918,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c518",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Dermatología · Exantemas en niños: molusco contagioso",
  "difficulty": "residencia",
@@ -17918,6 +17950,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c519",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Dermatología · Exantemas en niños: pitiriasis rosada",
  "difficulty": "basica",
@@ -17949,6 +17982,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c520",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología · Parásitos intestinales: oxiuros",
  "difficulty": "basica",
@@ -17980,6 +18014,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c521",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología · Parásitos intestinales: giardiasis",
  "difficulty": "dificil",
@@ -18011,6 +18046,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c522",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Gastroenterología · Dolor abdominal agudo en el niño: signos de remisión quirúrgica",
  "difficulty": "residencia",
@@ -18042,6 +18078,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c523",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Gastroenterología · Dolor abdominal agudo en el niño: imagen inicial",
  "difficulty": "basica",
@@ -18073,6 +18110,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "ped-c524",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Urgencias pediátricas · Ahogamiento: prevención",
  "difficulty": "residencia",

@@ -12673,6 +12673,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c350",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Obstetricia · Aloinmunización eritrocitaria: identificar el feto en riesgo",
  "difficulty": "residencia",
@@ -12704,6 +12705,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c351",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Obstetricia · Aloinmunización eritrocitaria: vigilancia de anemia fetal",
  "difficulty": "basica",
@@ -12735,6 +12737,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c352",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Obstetricia · Aloinmunización eritrocitaria: momento del nacimiento",
  "difficulty": "avanzada",
@@ -12766,6 +12769,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c353",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Obstetricia · Aloinmunización eritrocitaria: transfusión intrauterina",
  "difficulty": "dificil",
@@ -13313,6 +13317,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c370",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Puerperio · Mastitis lactacional: primer manejo",
  "difficulty": "residencia",
@@ -13344,6 +13349,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c371",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Puerperio · Mastitis lactacional: cómo se diagnostica",
  "difficulty": "basica",
@@ -13375,6 +13381,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c372",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Puerperio · Mastitis lactacional: cuándo pedir ecografía",
  "difficulty": "residencia",
@@ -13406,6 +13413,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c373",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Puerperio · Mastitis lactacional: falla del manejo conservador",
  "difficulty": "residencia",
@@ -13437,6 +13445,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c374",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Puerperio · Mastitis lactacional: recomendación para prevenir recurrencia",
  "difficulty": "avanzada",
@@ -13468,6 +13477,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c375",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Puerperio · Mastitis lactacional: indicación de hospitalización",
  "difficulty": "residencia",

@@ -1,6 +1,8 @@
 # Documentos que faltan para auditar
 
-Estos casos se escribieron leyendo solo el resumen. No se pueden auditar sin el artículo completo. Cuando llegue un PDF,
+Estos casos se escribieron leyendo solo el resumen. No se pueden auditar sin el artículo completo. Desde el 30 de
+diciembre de 2026 los 177 están `"estado": "pendiente"`: no se ven en la app, y vuelven cuando se auditen contra el
+documento (se les quita el campo). Cuando llegue un PDF,
 se quita su fuente de `medipulse/tools/auditoria/sin-documento.json` y entra en el siguiente bloque.
 
 **Última revisión: 30 de diciembre de 2026.** Se buscó en el Drive por título y por DOI y no apareció ninguno. En

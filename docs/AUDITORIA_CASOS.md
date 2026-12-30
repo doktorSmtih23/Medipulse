@@ -33,6 +33,7 @@ bloque anota aquí con cuántos llegó:
 - Se leen completas las secciones que tratan lo que pregunta cada caso (un artículo corto, entero) y al entregar se dice
   qué se leyó. Si solo se consigue el resumen o una parte del documento, se dice; lo que no se pueda citar literal no se afirma.
 - Sin documento: el caso queda `"estado": "pendiente"` y la fuente va a la lista que se le pide al autor.
+- Nada visible se apoya en una fuente marcada `soloResumen`: la prueba de contenido lo exige en casos, fichas y tarjetas.
 
 ## 3. Revisar cada caso
 

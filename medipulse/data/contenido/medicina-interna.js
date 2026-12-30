@@ -11941,6 +11941,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c335",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Transfusión de glóbulos rojos: paciente estable",
  "difficulty": "basica",
@@ -11976,6 +11977,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c336",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Transfusión de glóbulos rojos: infarto agudo de miocardio",
  "difficulty": "dificil",
@@ -12007,6 +12009,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c337",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Transfusión de plaquetas: punción lumbar",
  "difficulty": "avanzada",
@@ -12042,6 +12045,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c338",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Hematología · Transfusión de plaquetas: profilaxis",
  "difficulty": "dificil",
@@ -45891,6 +45895,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1353",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Soporte respiratorio: hipoxemia sin retención de CO2",
  "difficulty": "basica",
@@ -45961,6 +45966,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1355",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Soporte respiratorio: hipercapnia leve con mala tolerancia a la máscara",
  "difficulty": "dificil",
@@ -45992,6 +45998,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1356",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Soporte respiratorio: preoxigenar antes de intubar",
  "difficulty": "residencia",
@@ -46023,6 +46030,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1357",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Soporte respiratorio: extubación de bajo riesgo",
  "difficulty": "residencia",
@@ -46058,6 +46066,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1358",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Soporte respiratorio: extubación de alto riesgo",
  "difficulty": "residencia",
@@ -47783,6 +47792,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1413",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Reumatología · Lupus sistémico: dosis de hidroxicloroquina",
  "difficulty": "basica",
@@ -47814,6 +47824,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1414",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Reumatología · Lupus sistémico: glucocorticoide de mantenimiento",
  "difficulty": "residencia",
@@ -47845,6 +47856,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1415",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Reumatología · Lupus sistémico: brotes al bajar el esteroide",
  "difficulty": "residencia",
@@ -47876,6 +47888,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1416",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Reumatología · Lupus sistémico: compromiso que amenaza un órgano",
  "difficulty": "dificil",
@@ -47907,6 +47920,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1417",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Reumatología · Lupus sistémico: enfermedad refractaria",
  "difficulty": "dificil",
@@ -48132,6 +48146,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1424",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Oftalmología · Glaucoma: en qué consiste",
  "difficulty": "basica",
@@ -48167,6 +48182,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1425",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Oftalmología · Glaucoma: factor de riesgo modificable",
  "difficulty": "basica",
@@ -48198,6 +48214,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1426",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Oftalmología · Glaucoma: fármacos que predisponen",
  "difficulty": "residencia",
@@ -48229,6 +48246,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1427",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Glaucoma: cómo se evalúa y se sigue",
  "difficulty": "residencia",
@@ -48260,6 +48278,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1428",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Glaucoma: qué se logra tratando",
  "difficulty": "dificil",
@@ -48291,6 +48310,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1429",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Oftalmología · Catarata: presentación",
  "difficulty": "basica",
@@ -48322,6 +48342,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1430",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Catarata: cuándo operar",
  "difficulty": "residencia",
@@ -48353,6 +48374,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1431",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Catarata: valoración previa",
  "difficulty": "residencia",
@@ -48384,6 +48406,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1432",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Catarata: fármaco que complica la cirugía",
  "difficulty": "dificil",
@@ -48415,6 +48438,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1433",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Oftalmología · Catarata: prevenir endoftalmitis",
  "difficulty": "avanzada",
@@ -48446,6 +48470,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1434",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Uveítis anterior: tratamiento",
  "difficulty": "residencia",
@@ -48477,6 +48502,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1435",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Oftalmología · Uveítis posterior: primera línea",
  "difficulty": "dificil",
@@ -48508,6 +48534,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1436",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Oftalmología · Uveítis: enfermedad asociada",
  "difficulty": "residencia",
@@ -48888,6 +48915,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1448",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Hematología · Trombocitemia esencial: umbral de plaquetas",
  "difficulty": "basica",
@@ -48919,6 +48947,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1449",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Hematología · Trombocitemia esencial: alteración genética",
  "difficulty": "residencia",
@@ -48950,6 +48979,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1450",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Hematología · Trombocitemia esencial: riesgo de trombosis",
  "difficulty": "dificil",
@@ -48981,6 +49011,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1451",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Trombocitemia esencial: antiagregación",
  "difficulty": "residencia",
@@ -49012,6 +49043,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1452",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Trombocitemia esencial: citorreducción",
  "difficulty": "dificil",
@@ -49432,6 +49464,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1464",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neurología · Neuralgia del trigémino: tratamiento inicial",
  "difficulty": "basica",
@@ -49592,6 +49625,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1468",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Neurología · Temblor esencial: diagnóstico",
  "difficulty": "basica",
@@ -49623,6 +49657,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1469",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neurología · Temblor esencial: temblor de inicio reciente",
  "difficulty": "residencia",
@@ -49654,6 +49689,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1470",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neurología · Temblor esencial: tratamiento oral",
  "difficulty": "basica",
@@ -49685,6 +49721,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1471",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neurología · Temblor esencial: refractario",
  "difficulty": "dificil",
@@ -50427,6 +50464,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1493",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Cánula de alto flujo: neumonía con hipoxemia",
  "difficulty": "basica",
@@ -50458,6 +50496,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1494",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Cánula de alto flujo: alto flujo o ventilación no invasiva",
  "difficulty": "residencia",
@@ -50489,6 +50528,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1495",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Cánula de alto flujo: pausas de la ventilación no invasiva",
  "difficulty": "dificil",
@@ -50520,6 +50560,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1496",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Neumología · Cánula de alto flujo: posoperatorio de alto riesgo",
  "difficulty": "avanzada",
@@ -50551,6 +50592,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1497",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Neumología · Cánula de alto flujo: EPOC con hipercapnia",
  "difficulty": "basica",
@@ -50978,6 +51020,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1510",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Endocrinología · Hipercalcemia: primer examen de la causa",
  "difficulty": "basica",
@@ -51009,6 +51052,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1511",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Endocrinología · Hipercalcemia: paratohormona normal",
  "difficulty": "dificil",
@@ -51040,6 +51084,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1512",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Endocrinología · Hipercalcemia: gravedad",
  "difficulty": "residencia",
@@ -51075,6 +51120,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1513",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Endocrinología · Hipercalcemia: cuándo observar",
  "difficulty": "avanzada",
@@ -51106,6 +51152,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1514",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Endocrinología · Hipercalcemia: cuándo usar glucocorticoides",
  "difficulty": "residencia",
@@ -55807,6 +55854,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1657",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Hematología · Adenopatías en el adulto: localización sospechosa",
  "difficulty": "basica",
@@ -55838,6 +55886,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1658",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Adenopatías en el adulto: persistencia",
  "difficulty": "residencia",
@@ -55869,6 +55918,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1659",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Hematología · Adenopatías en el adulto: corticoides antes del diagnóstico",
  "difficulty": "dificil",
@@ -55900,6 +55950,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1660",
+ "estado": "pendiente",
  "tipo": "diagnostico",
  "topic": "Medicina del Deporte · Enfermedad por calor: imitadores del golpe de calor",
  "difficulty": "dificil",
@@ -55931,6 +55982,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1661",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Nefrología · Trastornos del sodio: gravedad de la hiponatremia",
  "difficulty": "basica",
@@ -55962,6 +56014,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1662",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Nefrología · Trastornos del sodio: síntomas graves",
  "difficulty": "residencia",
@@ -55997,6 +56050,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1663",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Nefrología · Trastornos del sodio: corrección demasiado rápida",
  "difficulty": "residencia",
@@ -56028,6 +56082,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1664",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Nefrología · Trastornos del sodio: hiponatremia hipovolémica",
  "difficulty": "basica",
@@ -56059,6 +56114,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1665",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Nefrología · Trastornos del potasio: vía de reposición",
  "difficulty": "dificil",
@@ -56094,6 +56150,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1666",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Nefrología · Trastornos del potasio: electrocardiograma e hiperpotasemia",
  "difficulty": "residencia",
@@ -56125,6 +56182,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1667",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Nefrología · Trastornos ácido-base: alcalosis metabólica",
  "difficulty": "residencia",
@@ -56156,6 +56214,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1668",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Nefrología · Trastornos ácido-base: acidosis con brecha elevada",
  "difficulty": "dificil",
@@ -56187,6 +56246,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1669",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Geriatría · Cuidado paliativo: disnea y dolor intensos",
  "difficulty": "basica",
@@ -56218,6 +56278,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1670",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Geriatría · Cuidado paliativo: estreñimiento por opioide",
  "difficulty": "residencia",
@@ -56249,6 +56310,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1671",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Geriatría · Cuidado paliativo: anorexia",
  "difficulty": "residencia",
@@ -56280,6 +56342,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1672",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Geriatría · Cuidado paliativo: delirium",
  "difficulty": "dificil",
@@ -56311,6 +56374,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1673",
+ "estado": "pendiente",
  "tipo": "datos",
  "topic": "Infectología · Fiebre de origen desconocido: causa reumática más frecuente",
  "difficulty": "dificil",
@@ -56342,6 +56406,7 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "mi-c1674",
+ "estado": "pendiente",
  "tipo": "conducta",
  "topic": "Infectología · Fiebre de origen desconocido: imagen molecular preferida",
  "difficulty": "residencia",
