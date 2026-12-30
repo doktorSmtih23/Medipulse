@@ -8,7 +8,7 @@ const { casos, auditados } = require("./comun.js");
 const [carpeta, ...pedidos] = process.argv.slice(2);
 if (!carpeta) { console.error("Uso: node tools/auditoria/citas.js <carpeta-de-textos> [id ...]"); process.exit(2); }
 
-const normal = t => t.normalize("NFKC").toLowerCase().replace(/\\(?=[<>])/g, "").replace(/[\s\-‐‑‒–—]+/g, "").replace(/[’‘]/g, "'").replace(/[“”]/g, "\"");
+const normal = t => t.normalize("NFKC").toLowerCase().replace(/\\(?=[<>])/g, "").replace(/[\s\u00ad\-‐‑‒–—]+/g, "").replace(/[’‘]/g, "'").replace(/[“”]/g, "\"");
 const ids = new Set(pedidos.length ? pedidos : auditados());
 const textos = {};
 const texto = src => {

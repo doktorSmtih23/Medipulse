@@ -115,6 +115,11 @@ test("las citas no traen escapes de formato (una barra invertida antes de un sig
   expect(mal).toEqual([]);
 });
 
+test("las citas no traen llamadas de nota de una tabla (^a^)", () => {
+  const mal = todos("casos").flatMap(x => (x.cita || []).filter(c => /\^[a-z]\^/i.test(c.texto)).map(() => donde(x)));
+  expect(mal).toEqual([]);
+});
+
 test("las citas no traen marcas de página del texto extraído", () => {
   const mal = visibles("casos").filter(x => (x.cita || []).some(c => c.texto.includes("==="))).map(donde);
   expect(mal).toEqual([]);

@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": 1,
@@ -4964,10 +4964,10 @@ MP_CONTENIDO.agregar({
         },
         {
           "donde": "Hossain I et al., Curr Opin Crit Care 2023, tabla 1",
-          "texto": "Thresholds for avoiding secondary insults ICP < 20–22 mmHg CPP ≥ 60 mmHg^a^ Systolic BT >100 mmHg pO2 >10 kPa O2 saturation >95% pCO2 4.5–5.5 kPa"
+          "texto": "Thresholds for avoiding secondary insults ICP < 20–22 mmHg CPP ≥ 60 mmHg Systolic BT >100 mmHg pO2 >10 kPa O2 saturation >95% pCO2 4.5–5.5 kPa"
         }
       ],
-      "verificado": "2026-12-29",
+      "verificado": "2026-12-30",
       "porOpcion": [
         "Correcta: hiperventilación leve a moderada (4,0–4,5 kPa, unos 30–34 mmHg) como medida temporal.",
         "No: con herniación la PaCO2 se baja de forma temporal para reducir la presión intracraneal, no se deja alta.",
@@ -6945,18 +6945,22 @@ MP_CONTENIDO.agregar({
       "cita": [
         {
           "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
-          "texto": "Essential diagnostic tests in patients with suspected lumbar herniated disc are evaluation of muscle strength, sensory disturbance, sphincter dysfunction as well as the Lasegue sign (reproduction of same-sided leg pain with raising of straight leg with the patient supine), and crossed Lasegue sign (reproduction of contralateral leg pain with raising of straight leg with the patient supine).[5]"
-        },
-        {
-          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
-          "texto": "When used in isolation, most physical tests do not accurately diagnose lumbar disc herniation.[63] For this reason, several tests should be used in combination."
-        },
-        {
-          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
           "texto": "There is insufficient evidence on use of other tests for clinical diagnosis of LHD (Bragard test, Christodoulides test – femoral stretch test, slump test, Bowstring test, cough impulse test, Bell test, hyperextension test, lumbar range of motion, absence of reflexes)"
+        },
+        {
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "Essential diagnostic tests in patients with suspected lumbar herniated disc are evaluation of muscle strength, sensory disturbance, sphincter dysfunction as well as the Lasegue sign (reproduction of same-sided leg pain with raising of straight leg with the patient supine), and crossed Lasegue sign (reproduction of contralateral leg pain with raising of straight leg with the patient supine)"
+        },
+        {
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "When used in isolation, most physical tests do not accurately diagnose lumbar disc herniation"
+        },
+        {
+          "donde": "Pojskic M et al., comité de columna de la WFNS, World Neurosurg X 2024, examen físico",
+          "texto": "For this reason, several tests should be used in combination."
         }
       ],
-      "verificado": "2026-12-29",
+      "verificado": "2026-12-30",
       "porOpcion": [
         "No: el signo de Lasègue es el dolor en la misma pierna que se eleva.",
         "Correcta: dolor en la pierna contraria al elevar la pierna extendida en decúbito supino.",
@@ -40841,9 +40845,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "This locally applied treatment may be appropriate as first line treatment in vulnerable patients"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "although of low effectiveness, have high safety and tolerability"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Recommended for people living with peripheral neuropathic pain in a localised area, which can be covered by the allowed number of capsaicin 8% patches or lidocaine 5% plasters."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "TCAs are not recommended in older adults"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2, nota § (cambios frente a 2015)",
+   "texto": "tramadol, previously second-line, is now grouped with opioids and recommended as third-line with a weak recommendation"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "weak recommendation for BTX-A, rTMS, and opioids as third-line treatments"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: actúa localmente y se tolera mejor.",
   "No: los tricíclicos no se recomiendan en ancianos.",
@@ -40872,9 +40896,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "TCAs are not recommended in older adults because of their anticholinergic and sedative side effects and increased potential risk of falls."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "we continue to propose TCAs, SNRIs, and α2δ-ligands as first-line treatments"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Initiate systemic drugs at low doses, titrating slowly."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "although of low effectiveness, have high safety and tolerability"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es una opción de primera línea.",
   "No: puede usarse con titulación.",
@@ -40893,7 +40929,7 @@ MP_CONTENIDO.agregar({
   "25 mg",
   "50 mg",
   "100 mg",
-  "300 mg"
+  "150 mg"
  ],
  "correct": 2,
  "whyCorrect": "Se ha informado mayor riesgo de muerte súbita cardiaca con dosis de tricíclicos mayores de 100 mg al día.",
@@ -40903,14 +40939,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "An increased risk of sudden cardiac death has been reported for doses over 100 mg/day."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "25–150 mg once a day or in two divided doses"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es la dosis inicial habitual.",
+  "No: es el extremo bajo del rango citado, no el umbral de riesgo.",
   "No: no es el umbral descrito.",
   "Correcta: es el umbral informado.",
-  "No: excede el rango usado en dolor."
+  "No: es el extremo alto del rango; el riesgo se describe por encima de 100 mg."
  ]
 },
 {
@@ -40919,7 +40959,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Dolor neuropático: dosis insuficiente",
  "difficulty": "residencia",
  "src": "neupsig_ln25",
- "vignette": "Paciente con neuralgia posherpética toma <span class='hy'>gabapentina 600 mg al día</span> desde hace un mes, sin efectos adversos y con poco alivio. ¿Qué hace primero?",
+ "vignette": "Paciente con neuralgia posherpética y función renal normal toma <span class='hy'>gabapentina 600 mg al día</span> desde hace un mes, sin efectos adversos y con poco alivio. ¿Qué hace primero?",
  "options": [
   "Suspenderla y rotar a tramadol",
   "Titular hasta 1200 a 3600 mg al día",
@@ -40934,9 +40974,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "Gabapentin 1200–3600 mg in three divided doses"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Initiate systemic drugs at low doses, titrating slowly."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2, nota § (cambios frente a 2015)",
+   "texto": "tramadol, previously second-line, is now grouped with opioids and recommended as third-line with a weak recommendation"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "should be restricted to third-line in patients with worsening pain who have not responded to other reasonable treatments"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: el tramadol es de tercera línea.",
   "Correcta: falta alcanzar la dosis eficaz.",
@@ -40950,7 +41002,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Dolor neuropático: lugar del tramadol",
  "difficulty": "dificil",
  "src": "neupsig_ln25",
- "vignette": "En el dolor neuropático, ¿en qué línea de tratamiento se ubica hoy el <span class='hy'>tramadol</span> según estas recomendaciones?",
+ "vignette": "En el dolor neuropático, ¿en qué línea de tratamiento se ubica hoy el <span class='hy'>tramadol</span> según las recomendaciones del grupo NeuPSIG?",
  "options": [
   "Primera línea, junto a la duloxetina",
   "Segunda línea, junto a la lidocaína",
@@ -40963,11 +41015,15 @@ MP_CONTENIDO.agregar({
  "trap": "Recordar la posición anterior del tramadol.",
  "cita": [
   {
-   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Cambios",
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2, nota § (cambios frente a 2015)",
    "texto": "tramadol, previously second-line, is now grouped with opioids and recommended as third-line with a weak recommendation"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2, nota § (cambios frente a 2015)",
+   "texto": "capsaicin cream, previously inconclusive, is now second-line"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no es de primera línea.",
   "No: fue su posición previa.",
@@ -40985,7 +41041,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Desde el inicio si la escala supera siete",
   "Tras fallar otras opciones y por poco tiempo",
-  "De forma indefinida una vez iniciado",
+  "Si falla el primer fármaco de primera línea",
   "Solo junto con un anticonvulsivante inicial"
  ],
  "correct": 1,
@@ -40996,13 +41052,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "In patients who have not responded to other reasonable treatments, within the shortest possible duration of use."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "should be restricted to third-line in patients with worsening pain who have not responded to other reasonable treatments"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "weak recommendation for BTX-A, rTMS, and opioids as third-line treatments"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la intensidad no cambia la línea.",
+  "No: se reservan para quien no respondió a otros tratamientos, aunque el dolor sea intenso.",
   "Correcta: es el uso previsto.",
-  "No: se busca la menor duración.",
+  "No: antes deben probarse los demás tratamientos razonables.",
   "No: no es esa la condición."
  ]
 },
@@ -41015,26 +41079,46 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente con neuropatía postraumática <span class='hy'>localizada</span> que no respondió a primera línea ni a los parches. ¿Qué opción de tercera línea dirigida al área puede considerarse?",
  "options": [
   "Toxina botulínica tipo A",
-  "Antiinflamatorio tópico",
-  "Infusión de lidocaína continua",
-  "Vitaminas del complejo B"
+  "Estimulación magnética transcraneal repetitiva",
+  "Crema de capsaicina",
+  "Estimulación eléctrica nerviosa transcutánea"
  ],
  "correct": 0,
  "whyCorrect": "La toxina botulínica tipo A, 50 a 300 unidades en el área dolorosa cada 3 meses, es tercera línea en dolor neuropático periférico.",
  "pearl": "La estimulación magnética transcraneal y los opioides también se reservan para casos seleccionados.",
- "trap": "Recurrir a analgésicos sin eficacia en dolor neuropático.",
+ "trap": "Olvidar que la estimulación magnética, aunque también es de tercera línea, no se aplica en el área dolorosa.",
  "cita": [
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "50–300 units to the painful area every 3 months Third line for peripheral neuropathic pain"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "weak recommendation for BTX-A, rTMS, and opioids as third-line treatments"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "rTMS (10–20 Hz targeting M1)"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "May be used in selected patients"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Capsaicin cream‡§ Usually 0·075% one to three times per day Second line for peripheral neuropathic pain"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Panel de recomendaciones inconclusas",
+   "texto": "Inconclusive evidence for use* • Carbamazepine–oxcarbazepine† • Lacosamide • Lamotrigine • NMDA receptor antagonists • Selective serotonin reuptake inhibitors • Transcranial direct current stimulation • Transcutaneous electrical nerve stimulation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: se aplica en el área afectada.",
-  "No: no está entre las recomendaciones.",
-  "No: no está recomendada aquí.",
-  "No: no hay recomendación para ello."
+  "No: es de tercera línea, pero actúa sobre la corteza motora y no sobre el área dolorosa.",
+  "No: la crema de capsaicina es de segunda línea.",
+  "No: su evidencia es inconclusa en el dolor neuropático."
  ]
 },
 {
@@ -41057,10 +41141,10 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
-   "texto": "1–4 patches to the painful area for 30–60 min with a minimal application interval of 60 days"
+   "texto": "1–4 patches to the painful area for 30–60 min with a minimal application interval of 60 days Second line for peripheral neuropathic pain"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es mucho antes de lo permitido.",
   "No: es demasiado pronto.",
@@ -41074,29 +41158,49 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Dolor neuropático: número a tratar",
  "difficulty": "avanzada",
  "src": "neupsig_ln25",
- "vignette": "Al comparar las opciones de primera línea, ¿cuál tiene el <span class='hy'>número necesario a tratar más bajo</span> en el metanálisis?",
+ "vignette": "Al comparar estos tratamientos del dolor neuropático, ¿cuál tiene el <span class='hy'>número necesario a tratar más bajo</span> en el metanálisis del grupo NeuPSIG?",
  "options": [
   "Ligandos alfa-2-delta",
   "Inhibidores de recaptación de serotonina y noradrenalina",
   "Antidepresivos tricíclicos",
-  "Los tres tienen el mismo valor"
+  "Parches de capsaicina al 8 %"
  ],
  "correct": 2,
- "whyCorrect": "Los tricíclicos tuvieron un número necesario a tratar de 4,6; los inhibidores de recaptación, 7,4; y los alfa-2-delta, 8,9.",
- "pearl": "Menor número a tratar indica mayor eficacia, pero la tolerancia decide en cada paciente.",
- "trap": "Confundir la mayor eficacia con la elección en todos los pacientes.",
+ "whyCorrect": "Los tricíclicos tuvieron un número necesario a tratar de 4,6; los inhibidores de recaptación, 7,4; los alfa-2-delta, 8,9, y el parche de capsaicina al 8 %, 13,2.",
+ "pearl": "No hay prueba de superioridad entre tricíclicos, inhibidores de recaptación y alfa-2-delta en comparaciones directas; la elección depende de los riesgos de cada paciente.",
+ "trap": "Tomar el número a tratar más bajo como prueba de que un fármaco supera a los otros.",
  "cita": [
   {
-   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resultados",
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
    "texto": "tricyclic antidepressants (TCAs) NNT=4·6"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "serotonin and norepinephrine reuptake inhibitors (SNRIs) NNT=7·4"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "α2δ-ligands NNT=8·9 (7·4–11·10)"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Resumen (Findings)",
+   "texto": "capsaicin 8% patches NNT=13·2"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "there is no evidence of superiority of any of these drugs in head-to-head trials"
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Discusión",
+   "texto": "we recommend that prescribers systematically assess the applicable risks when proposing these treatments."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: su valor es 8,9.",
   "No: su valor es 7,4.",
   "Correcta: su valor es 4,6.",
-  "No: los valores difieren."
+  "No: su valor es 13,2."
  ]
 },
 {
@@ -41108,9 +41212,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Paciente que inició <span class='hy'>pregabalina 300 mg dos veces al día</span> desde el primer día consulta por mareo y somnolencia intensos. ¿Qué debió hacerse?",
  "options": [
   "Empezar con dosis baja y titular despacio",
-  "Asociar desde el inicio un opioide débil",
+  "Empezar con 600 mg al día en tres tomas",
   "Dar la dosis total en una sola toma diaria",
-  "Iniciar con la dosis máxima por la noche"
+  "Empezar con 600 mg al día y reducir si no tolera"
  ],
  "correct": 0,
  "whyCorrect": "Los fármacos sistémicos se inician en dosis bajas y se titulan lentamente.",
@@ -41120,14 +41224,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
    "texto": "Initiate systemic drugs at low doses, titrating slowly."
+  },
+  {
+   "donde": "Dolor neuropático, recomendaciones NeuPSIG (Lancet Neurology, 2025), Tabla 2",
+   "texto": "Pregabalin 150–600 mg in two divided doses"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: mejora la tolerancia.",
-  "No: sumaría sedación.",
-  "No: concentraría los efectos.",
-  "No: es el error cometido."
+  "Correcta: los fármacos sistémicos se inician bajo y se suben despacio.",
+  "No: sigue siendo la dosis máxima desde el primer día.",
+  "No: la pregabalina se reparte en dos tomas.",
+  "No: la titulación va de una dosis baja hacia arriba."
  ]
 },
 {
