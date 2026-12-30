@@ -152,3 +152,5 @@ trae la propuesta equivocada («un colega propone un REBOA»); una opción se de
 enunciado (una semana de gestación que ya pasó, «no acepta dispositivos»); una cifra máxima que otra guía pone en un
 valor que aparece como distractor (3 g de acetaminofén en hepatopatía); y un resumen de curso que afirma algo que la
 guía vigente contradice (implante con cualquier antirretroviral: con efavirenz es categoría 2 de la OMS).
+El contraste con guías internacionales va antes del informe, no después: ahí salieron un distractor que era el
+límite de otra guía (30 minutos de REBOA en zona 1) y una meta de anti-Xa sin contrastar para válvula mitral.
