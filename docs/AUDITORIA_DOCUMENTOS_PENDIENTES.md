@@ -90,5 +90,16 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 | 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy — https://doi.org/10.1093/eurheartj/ehaf193 | gin-c132, gin-c133 | El sitio de la ESC no dejó descargarla; falta confirmar la contraindicación preconcepcional y la meta de anti-Xa |
 | Pituitary Society, consenso de prolactinoma 2023 — https://doi.org/10.1038/s41574-023-00886-5 | gin-c120 a gin-c123 | Solo se pudo ver el resumen |
 
+## Para contrastar el bloque 5 (no bloquea la auditoría)
+
+| Documento | Casos | Por qué |
+|---|---|---|
+| Surviving Sepsis Campaign 2026 — https://doi.org/10.1097/CCM.0000000000007075 | mi-c497 a mi-c499, ped-c227 | No se consiguió ni resumen ni texto |
+| Pediatric and Adult Brain Death/Death by Neurologic Criteria, AAN 2023 — https://doi.org/10.1212/WNL.0000000000207740 | ped-c256 | Solo resumen; se quitaron las cifras discutidas |
+| AGA, reactivación de hepatitis B, 2025 — https://doi.org/10.1053/j.gastro.2024.11.008 | mi-c486 | Solo resumen |
+| ACG, hemorragia digestiva baja, 2023 — https://doi.org/10.14309/ajg.0000000000002130 | mi-c504, mi-c505 | Solo resumen; se quitó el punto de corte de Oakland |
+| RCOG Green-top 43, colestasis del embarazo, 2022 — https://doi.org/10.1111/1471-0528.17206 | gin-c180 a gin-c184 | No está en PubMed Central |
+| NICE NG23, menopausia — https://www.nice.org.uk/guidance/ng23 | gin-c129 a gin-c131 | El sitio no dejó abrirla |
+
 Esta lista la genera `node tools/auditoria/bloque.js faltan` (desde `medipulse/`); la revisión y los reemplazos se
 escriben a mano.

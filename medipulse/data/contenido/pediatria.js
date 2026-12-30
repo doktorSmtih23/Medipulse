@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": 5,
@@ -7420,12 +7420,12 @@ MP_CONTENIDO.agregar({
  "topic": "Infecciones perinatales · Toxoplasmosis congénita",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Recién nacido con <span class='hy'>hidrocefalia, coriorretinitis y calcificaciones intracraneales</span>. La madre convive con gatos y no tuvo control prenatal. ¿Qué infección es más probable?",
+ "vignette": "Recién nacido con <span class='hy'>hidrocefalia, coriorretinitis y calcificaciones intracraneales</span>. La madre no tuvo control prenatal. ¿Qué infección es más probable?",
  "options": [
-  "Rubéola",
+  "Citomegalovirus",
   "Toxoplasmosis",
-  "Varicela",
-  "Parvovirus B19"
+  "Sífilis",
+  "Rubéola"
  ],
  "correct": 1,
  "whyCorrect": "La tétrada clásica es coriorretinitis, hidrocefalia, calcificaciones intracraneales y convulsiones.",
@@ -7435,14 +7435,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "Las manifestaciones clásicas incluyen la tétrada de coriorretinitis, hidrocefalia, calcificaciones intracraneales y convulsiones"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 212",
+   "texto": "Los signos más orientadores incluyen ictericia colestásica, hepatoesplenomegalia, trombocitopenia, púrpura, microcefalia y calcificaciones periventriculares"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 210",
+   "texto": "Las manifestaciones más orientadoras incluyen lesiones mucocutáneas, hepatomegalia, rinorrea serosa persistente (“coriza sifilítica”), anemia y alteraciones óseas visibles en radiografías (periostitis, osteocondritis)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 213",
+   "texto": "una gran proporción de recién nacidos será asintomático al nacimiento, pero tendrá el potencial de desarrollar secuelas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no se manifiesta con esta tétrada.",
-  "Correcta: es la presentación clásica.",
-  "No: da cicatrices en dermatomas e hipoplasia de extremidades.",
-  "No: da anemia fetal e hidropesía."
+  "No: son más típicas la microcefalia y las calcificaciones periventriculares.",
+  "Correcta: es la tétrada clásica.",
+  "No: orientan lesiones mucocutáneas, rinorrea y alteraciones óseas.",
+  "No: la tétrada descrita es la de la toxoplasmosis."
  ]
 },
 {
@@ -7460,15 +7472,23 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "El riesgo de transmisión aumenta con la edad gestacional, pero la gravedad disminuye. La infección temprana se transmite menos, aunque puede causar daño neurológico grave o letal.",
- "pearl": "Muchos recién nacidos con infección tardía son asintomáticos al nacer.",
+ "pearl": "Muchos recién nacidos con toxoplasmosis congénita no tienen síntomas al nacer, pero pueden tener secuelas.",
  "trap": "Suponer que mayor transmisión significa mayor gravedad.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "las infecciones tardías representan mayor riesgo de transmisión pero un compromiso clínico menor"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 213",
+   "texto": "una infección temprana conlleva un menor riesgo de transmisión pero con riesgo de compromiso grave, potencialmente letal y de lesiones neurológicas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 213",
+   "texto": "una gran proporción de recién nacidos será asintomático al nacimiento, pero tendrá el potencial de desarrollar secuelas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: la transmisión temprana es menor.",
   "No: la infección tardía suele ser menos grave.",
@@ -7482,29 +7502,41 @@ MP_CONTENIDO.agregar({
  "topic": "Infecciones perinatales · Hijo de madre con hepatitis B",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Recién nacido a término de madre con <span class='hy'>HBsAg positivo</span>. ¿Qué le indicas en las primeras 24 horas?",
+ "vignette": "Recién nacido a término de <span class='hy'>madre con HBsAg positivo</span> y carga viral baja. ¿Qué le indicas?",
  "options": [
-  "Solo vacuna contra hepatitis B",
-  "Vacuna e inmunoglobulina",
-  "Solo inmunoglobulina",
-  "Tenofovir por 4 semanas"
+  "Vacuna al nacer; inmunoglobulina según la viremia materna",
+  "Vacuna e inmunoglobulina, ambas al nacer",
+  "Inmunoglobulina al nacer; vacuna al mes de vida",
+  "Vacuna e inmunoglobulina según la serología del neonato"
  ],
  "correct": 1,
- "whyCorrect": "Se dan vacuna e inmunoglobulina en las primeras 24 horas. El riesgo de transmisión baja de 90 % a 5-10 %.",
- "pearl": "La cesárea no reduce el riesgo. Si recibió la profilaxis, puede tomar leche materna.",
- "trap": "Dar solo la vacuna y perder la protección inmediata.",
+ "whyCorrect": "Todo recién nacido de madre con HBsAg positivo recibe inmunoglobulina y vacuna contra la hepatitis B. Con la inmunoprofilaxis el riesgo de transmisión baja de 90 % a 5-10 %.",
+ "pearl": "La cesárea no reduce la transmisión, y con inmunoprofilaxis no se recomienda suspender la lactancia.",
+ "trap": "Omitir la inmunoglobulina porque la carga viral materna es baja.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
-   "texto": "deben recibir inmunoglobulina y vacuna contra hepatitis B dentro de las primeras 24 horas de nacido"
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "todo recién nacido de madre con HBsAg positivo (y en según algunos autores, con estado serológico desconocido) deben recibir inmunoglobulina y vacuna contra hepatitis B"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 216",
+   "texto": "La vía del nacimiento no modifica el riesgo … la cesárea no ofrece protección adicional"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "no existe recomendación de suspender la misma cuando se ha administrado una inmunoprofilaxis segura"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "logrando así el riesgo de la transmisión vertical de un 90 % a un 5-10 %"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: falta la protección inmediata.",
-  "Correcta: combina protección pasiva y activa.",
-  "No: la protección es temporal.",
-  "No: se usa en la gestante con viremia alta."
+  "No: la inmunoglobulina se indica a todo hijo de madre con HBsAg positivo.",
+  "Correcta: todo hijo de madre con HBsAg positivo recibe las dos.",
+  "No: la vacuna se pone junto con la inmunoglobulina, al nacer.",
+  "No: la indicación depende del HBsAg de la madre."
  ]
 },
 {
@@ -7518,24 +7550,36 @@ MP_CONTENIDO.agregar({
   "Infección activa",
   "Inmunidad por infección pasada",
   "Inmunidad por vacunación",
-  "Período de ventana"
+  "Infección en fase de ventana"
  ],
  "correct": 2,
- "whyCorrect": "La vacuna solo contiene el antígeno de superficie, por lo que genera anti-HBs aislado. El anti-HBc aparece con la infección natural.",
+ "whyCorrect": "Con HBsAg y anti-HBc negativos, un anti-HBs positivo es el patrón de vacunación. La infección pasada deja además anti-HBc positivo.",
  "pearl": "El anti-HBc aislado es un resultado incierto: infección remota, falso positivo o ventana.",
  "trap": "Confundir la inmunidad por vacuna con la que deja la infección.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "Negativo Positivo Negativo Inmune por vacunación"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "Positivo Negativo Positivo Infección por hepatitis B activa (aguda o crónica, según el contexto clínico)."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "Negativo Positivo Positivo Inmune por infección pasada."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 217",
+   "texto": "Negativo Negativo Positivo Resultado incierto: puede representar infección pasada remota, falso positivo o fase de ventana."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: tendría HBsAg positivo.",
   "No: tendría anti-HBc positivo.",
-  "Correcta: es el patrón de la vacuna.",
-  "No: tendría anti-HBc aislado."
+  "Correcta: es el patrón de la vacunación.",
+  "No: en la ventana puede aparecer el anti-HBc aislado."
  ]
 },
 {
@@ -7554,19 +7598,35 @@ MP_CONTENIDO.agregar({
  "correct": 3,
  "whyCorrect": "El parvovirus B19 antes de las 20 semanas puede causar anemia fetal grave, hidropesía y muerte intrauterina.",
  "pearl": "La PCR es más sensible que la serología materna.",
- "trap": "Atribuir toda hidropesía a incompatibilidad Rh.",
+ "trap": "Quedarse en la incompatibilidad Rh y no estudiar una infección.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales",
    "texto": "la infección antes de las 20 semanas puede causar anemia fetal severa, hidrops y muerte intrauterina"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 212",
+   "texto": "Los hallazgos ecográficos más sugestivos son microcefalia, calcificaciones intracraneales, ventriculomegalia, hepatoesplenomegalia y restricción del crecimiento intrauterino"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 213",
+   "texto": "Las manifestaciones clásicas incluyen la tétrada de coriorretinitis, hidrocefalia, calcificaciones intracraneales y convulsiones"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 212",
+   "texto": "puede causar síndrome congénito por Zika, caracterizado por microcefalia, calcificaciones intracraneales, ventriculomegalia y alteraciones oculares"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Claves diagnósticas en infecciones perinatales, p. 212",
+   "texto": "El diagnóstico se realiza mediante PCR en sangre fetal o neonatal, siendo más sensible que la serología materna (IgM/IgG)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: es más típica la microcefalia con calcificaciones.",
   "No: es más típica la hidrocefalia con coriorretinitis.",
   "No: es más típica la microcefalia.",
-  "Correcta: destruye los precursores de los glóbulos rojos."
+  "Correcta: antes de las 20 semanas puede causar anemia fetal grave e hidropesía."
  ]
 },
 {
@@ -7579,25 +7639,41 @@ MP_CONTENIDO.agregar({
  "options": [
   "Mejoría de la hepatitis",
   "Falla hepática en progresión",
-  "Obstrucción de la vía biliar",
-  "Efecto esperado del virus"
+  "Paso a un patrón colestásico",
+  "Nuevo daño hepatocelular agudo"
  ],
  "correct": 1,
- "whyCorrect": "El INR mide la función de síntesis y su ascenso indica falla hepática. Las transaminasas pueden bajar en fases terminales porque quedan pocos hepatocitos.",
+ "whyCorrect": "El INR es un indicador de la función de síntesis y su ascenso señala disfunción hepática. Las transaminasas marcan lesión y pueden bajar en fases terminales.",
  "pearl": "Vigila también la glucemia y el estado de conciencia.",
  "trap": "Tranquilizarse porque bajan las transaminasas.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría",
    "texto": "Elevadas, aunque pueden disminuir en fases terminales. TP e INR: Indicadores clave de disfunción hepática"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 204",
+   "texto": "Transaminasas (ALT, AST): Marcadores de lesión hepatocelular, la elevación de ALT es más específica de daño hepático."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 204",
+   "texto": "Fosfatasa alcalina y GGT: Útiles para diferenciar daño hepatocelular de la colestasis"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 205",
+   "texto": "Puede presentarse con ictericia progresiva, alteraciones del estado de conciencia (encefalopatía hepática), sangrado, hipoglucemia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 204",
+   "texto": "Tiempo de protrombina (TP), INR y albúmina: Indicadores de función sintética hepática."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el INR está empeorando.",
-  "Correcta: la síntesis hepática está cayendo.",
-  "No: no hay datos de colestasis obstructiva.",
-  "No: el ascenso del INR es una alarma."
+  "No: las transaminasas pueden bajar en fases terminales y aquí el INR sube.",
+  "Correcta: el INR indica que la función hepática se deteriora.",
+  "No: la colestasis se valora con bilirrubinas, fosfatasa alcalina y GGT.",
+  "No: la lesión se refleja en las transaminasas, que aquí bajan."
  ]
 },
 {
@@ -7606,29 +7682,41 @@ MP_CONTENIDO.agregar({
  "topic": "Gastroenterología · Hepatitis aguda: hepatitis A según la edad",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "En un jardín infantil hay un brote de <span class='hy'>hepatitis A</span>. ¿Cómo suele presentarse en los menores de 5 años?",
+ "vignette": "En un jardín infantil hay un brote de hepatitis A. ¿Qué esperas en los <span class='hy'>menores de 5 años</span>?",
  "options": [
-  "Con ictericia marcada",
-  "Con falla hepática frecuente",
-  "Asintomática o con síntomas leves",
-  "Con evolución a la cronicidad"
+  "Ictericia leve en la mayoría",
+  "Un cuadro más grave que el de un adolescente",
+  "Cuadros asintomáticos o leves",
+  "Falla hepática aguda con frecuencia"
  ],
  "correct": 2,
- "whyCorrect": "El daño hepático depende de la respuesta inmune, por lo que los menores de 5 años suelen tener infección asintomática o leve. La ictericia es más frecuente en mayores.",
- "pearl": "Los niños pequeños sin síntomas también transmiten el virus.",
+ "whyCorrect": "El daño hepático depende de la respuesta inmune, y los menores de 5 años suelen tener infección sin síntomas o leve.",
+ "pearl": "La transmisión es fecal-oral y el virus resiste en el ambiente: puede contaminar aguas y alimentos.",
  "trap": "Buscar solo a los niños con ictericia durante un brote.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría",
-   "texto": "los menores de 5 años suelen tener infecciones asintomáticas o cursar con infecciones leves con síntomas inespecíficos"
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 201",
+   "texto": "al ser el daño hepático por esta infección mediado por el sistema inmune, los menores de 5 años suelen tener infecciones asintomáticas o cursar con infecciones leves con síntomas inespecíficos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 207",
+   "texto": "La falla hepática aguda es una complicación grave e infrecuente de la hepatitis aguda"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 201",
+   "texto": "La transmisión del virus es fecal-oral."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Hepatitis aguda de origen infeccioso en pediatría, p. 201",
+   "texto": "Estas propiedades le dan a este virus la capacidad de sobrevivir en el ambiente, además de contaminar aguas y alimentos mal cocidos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es más propia de mayores y adultos.",
-  "No: es una complicación infrecuente.",
-  "Correcta: es la forma habitual a esa edad.",
-  "No: la hepatitis A no se vuelve crónica."
+  "No: a esa edad los síntomas suelen faltar o ser inespecíficos.",
+  "No: el daño depende de la respuesta inmune y a esa edad suele ser leve.",
+  "Correcta: es la forma habitual antes de los 5 años.",
+  "No: la falla hepática aguda es una complicación infrecuente."
  ]
 },
 {
@@ -7637,29 +7725,37 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Hemograma: plaquetas bajas sin sangrado",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Niña de 7 años, sana, sin petequias ni sangrado. En un control tiene <span class='hy'>38.000 plaquetas/µL; el frotis muestra agregados plaquetarios</span>. ¿Qué haces?",
+ "vignette": "Niña de 7 años, <span class='hy'>sin petequias ni sangrado</span>. En un control, su hemograma informa 38.000 plaquetas/µL. ¿Cuál es el paso siguiente?",
  "options": [
-  "Iniciar inmunoglobulina",
-  "Transfundir plaquetas",
-  "Repetir el hemograma en citrato",
-  "Solicitar aspirado de médula"
+  "Repetir el hemograma en 2 a 4 semanas",
+  "Verificar la muestra y repetir el recuento en citrato",
+  "Verificar la muestra y hospitalizar si se confirma",
+  "Iniciar inmunoglobulina intravenosa"
  ],
- "correct": 2,
- "whyCorrect": "La agregación plaquetaria por EDTA simula un recuento bajo. Se repite la muestra con citrato antes de estudiar o tratar.",
- "pearl": "Primero se valida la muestra, sobre todo si el resultado no concuerda con la clínica.",
+ "correct": 1,
+ "whyCorrect": "La agregación plaquetaria por EDTA puede simular un recuento bajo. La evaluación empieza por validar la muestra, revisar el frotis y, si es necesario, repetir con citrato.",
+ "pearl": "Ante cualquier trombocitopenia se descartan primero los artefactos de la muestra.",
  "trap": "Tratar una cifra sin revisar el frotis.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
-   "texto": "si es necesario, repetir el hemograma utilizando citrato como anticoagulante"
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "La evaluación de las plaquetas debe iniciar con la verificación de la validez de la muestra. Es fundamental descartar artefactos como la pseudotrombocitopenia por agregación plaquetaria inducida por EDTA o el satelitismo plaquetaleucocito, los cuales pueden simular recuentos bajos falsos."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "si desciende por debajo de 20.000/μL puede aparecer sangrado espontáneo, requiriendo hospitalización y manejo urgente"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "Ante cualquier duda, se recomienda revisar el frotis periférico y, si es necesario, repetir el hemograma utilizando citrato como anticoagulante"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: puede ser un artefacto.",
-  "No: no hay sangrado y puede ser un artefacto.",
-  "Correcta: descarta la pseudotrombocitopenia.",
-  "No: es invasivo y no está indicado aún."
+  "No: antes de dar plazos hay que validar este resultado.",
+  "Correcta: descarta una pseudotrombocitopenia.",
+  "No: la hospitalización urgente se plantea por debajo de 20.000.",
+  "No: no se trata un recuento sin validarlo."
  ]
 },
 {
@@ -7668,29 +7764,45 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Hemograma: predominio de linfocitos",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Lactante de 14 meses, sano. El hemograma muestra 9.800 leucocitos/µL con <span class='hy'>62 % de linfocitos y 28 % de neutrófilos</span>. ¿Cómo lo interpretas?",
+ "vignette": "Lactante de 14 meses en control de crecimiento. El hemograma muestra 9.800 leucocitos/µL con <span class='hy'>62 % de linfocitos y 28 % de neutrófilos</span>, con hemoglobina y plaquetas normales. ¿Cómo lo interpretas?",
  "options": [
-  "Neutropenia moderada",
+  "Neutropenia benigna del lactante",
   "Sospecha de leucemia",
-  "Infección por tosferina",
+  "Linfocitosis por tos ferina",
   "Hallazgo normal para la edad"
  ],
  "correct": 3,
- "whyCorrect": "Entre las 3 a 4 semanas de vida y los 5 a 6 años predominan los linfocitos. El recuento absoluto de neutrófilos es de unos 2.700/µL, que es normal.",
+ "whyCorrect": "Desde las 3 a 4 semanas de vida y hasta los 5 a 6 años predominan los linfocitos. El recuento absoluto de neutrófilos queda por encima del rango de neutropenia.",
  "pearl": "Se interpretan los recuentos absolutos y no solo los porcentajes.",
  "trap": "Usar valores de referencia de adultos en un lactante.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
    "texto": "hacia las 3–4 semanas aumenta la linfocitosis, y alrededor de los 5–6 años se restablece el predominio neutrofílico"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 128",
+   "texto": "se analizan los recuentos absolutos, ya que los porcentajes diferenciales aislados pueden inducir error"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 129",
+   "texto": "La linfocitosis relativa es un hallazgo fisiológico en lactantes y niños pequeños, pero patológicamente puede observarse en infecciones virales como mononucleosis, citomegalovirus o rubéola, así como en la tos ferina, donde la linfocitosis es marcada y con morfología característica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 129",
+   "texto": "Si persiste o se asocia con otras citopenias, como anemia o trombocitopenia, se deben solicitar estudios complementarios que incluyan frotis periférico, recuento de reticulocitos, LDH, ferritina, serologías virales y aspirado de médula ósea"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
+   "texto": "La neutropenia tiene especial relevancia en pediatría debido al riesgo de infecciones graves. Se clasifica según el recuento absoluto de neutrófilos en: • • • • Leve (1.000–1.500/μL)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el recuento absoluto es normal.",
-  "No: no hay citopenias, blastos ni síntomas.",
-  "No: no hay leucocitosis marcada ni tos.",
-  "Correcta: es el predominio propio de la edad."
+  "No: el recuento absoluto queda por encima del rango de neutropenia.",
+  "No: ese predominio es propio de la edad y no hay otras citopenias.",
+  "No: la tos ferina da una linfocitosis marcada.",
+  "Correcta: a esa edad predominan los linfocitos."
  ]
 },
 {
@@ -7708,20 +7820,32 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "Es la principal causa de trombocitopenia aislada en niños previamente sanos, y suele seguir a una infección viral o a una vacuna. El frotis muestra plaquetas grandes.",
- "pearl": "La mayoría se resuelve sola en semanas. Otras citopenias o visceromegalias obligan a buscar otra causa.",
+ "pearl": "La mayoría de los casos son autolimitados y se resuelven en semanas.",
  "trap": "Asumir este diagnóstico cuando hay más de una línea celular afectada.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
    "texto": "La púrpura trombocitopénica inmune (PTI) es la principal causa de trombocitopenia aislada en niños previamente sanos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "generalmente posterior a una infección viral o a la vacunación. Se caracteriza por un recuento plaquetario menor de 100.000/μL, con plaquetas grandes en el frotis y función medular normal"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "La mayoría de los casos son autolimitados y se resuelven espontáneamente en semanas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "La disminución en la producción puede deberse a infecciones virales (citomegalovirus, parvovirus B19, VIH), fármacos mielosupresores (quimioterapia, anticonvulsivantes), aplasia medular, infiltración neoplásica o síndromes congénitos de falla medular como la anemia de Fanconi o el síndrome de Wiskott– Aldrich. En estos casos, el frotis periférico muestra plaquetas pequeñas o ausentes, y suele coexistir pancitopenia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: suele dar otras citopenias o visceromegalias.",
+  "No: la infiltración de la médula suele acompañarse de pancitopenia.",
   "Correcta: es una trombocitopenia aislada en un niño sano.",
-  "No: afecta las tres líneas celulares.",
-  "No: cursa con anemia hemolítica y daño renal."
+  "No: suele coexistir pancitopenia.",
+  "No: aquí la trombocitopenia es aislada, con hemoglobina normal."
  ]
 },
 {
@@ -7732,8 +7856,8 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niña de 20 meses con anemia ferropénica y <span class='hy'>680.000 plaquetas/µL</span>, sin esplenomegalia ni otros síntomas. ¿Qué haces con las plaquetas?",
  "options": [
-  "Iniciar aspirina",
-  "Solicitar aspirado de médula",
+  "Dar aspirina mientras se repone el hierro",
+  "Pedir mielograma antes de dar hierro",
   "Buscar la mutación JAK2",
   "Tratar la ferropenia y controlar"
  ],
@@ -7745,14 +7869,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma",
    "texto": "es frecuente en pediatría y en la mayoría de los casos tiene carácter reactivo"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "Las causas más comunes incluyen infecciones bacterianas o virales, procesos inflamatorios, deficiencia de hierro y recuperación postquimioterapia o postsangrado. Estas formas secundarias se asocian con plaquetas morfológicamente normales y rara vez generan complicaciones trombóticas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lectura sistemática del hemograma, p. 131",
+   "texto": "La trombocitosis persistente, especialmente si es superior a 1.000.000/μL o se acompaña de esplenomegalia, debe motivar la búsqueda de causas primarias, como trombocitemia esencial o síndromes mieloproliferativos, aunque estos son excepcionales en niños"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: la trombosis es rara en la forma reactiva.",
-  "No: hay una causa reactiva evidente.",
+  "No: hay una causa reactiva; las primarias se buscan si persiste.",
   "No: las causas primarias son excepcionales en niños.",
-  "Correcta: se corrige al tratar la causa."
+  "Correcta: es una forma reactiva; las primarias se buscan si persiste."
  ]
 },
 {
@@ -7763,27 +7895,39 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niña de 4 años con anemia de células falciformes HbSS, sin síntomas neurológicos. ¿Qué <span class='hy'>estudio anual</span> identifica su riesgo de ataque cerebrovascular?",
  "options": [
-  "Electroencefalograma",
-  "Tomografía de cráneo",
-  "Doppler carotídeo cervical",
+  "Resonancia magnética cerebral",
+  "Angiorresonancia cerebral",
+  "Doppler de vasos del cuello",
   "Doppler transcraneal"
  ],
  "correct": 3,
- "whyCorrect": "El Doppler transcraneal se hace cada año de los 2 a los 16 años. Una velocidad mayor de 180 cm/s es anormal.",
- "pearl": "Si se confirma el resultado anormal, hematología evalúa iniciar transfusiones crónicas.",
+ "whyCorrect": "En las formas HbSS se hace Doppler transcraneal cada año de los 2 a los 16 años para prevenir el ataque cerebrovascular.",
+ "pearl": "Si se confirma un Doppler alterado, hematología evalúa iniciar transfusiones crónicas.",
  "trap": "Esperar síntomas neurológicos para estudiar.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
    "texto": "Se recomienda realizar la ecografía Doppler transcraneal (EcoDTC) anual a todos los pacientes desde los 2 hasta los 16 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 141",
+   "texto": "El tamizaje consiste en la realización de RM cerebral entre los 4 y 6 años o antes en caso de los factores de riesgo mencionados"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 140",
+   "texto": "Se debe solicitar RM/Angio RM preferente y repetir DTC en 1 semana."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 140",
+   "texto": "Si se confirma DTC alterado o RM/Angio RM alterado, deben ser evaluados por hematología para evaluar la necesidad de iniciar régimen hipertransfusional"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no evalúa el flujo cerebral.",
-  "No: no predice el riesgo y expone a radiación.",
-  "No: no evalúa los vasos intracraneales.",
-  "Correcta: mide la velocidad en las arterias cerebrales."
+  "No: busca infartos silentes desde los 4 a 6 años; no es el control anual.",
+  "No: se pide cuando el Doppler transcraneal es anormal.",
+  "No: el control anual recomendado es el transcraneal.",
+  "Correcta: se hace cada año de los 2 a los 16 años."
  ]
 },
 {
@@ -7802,17 +7946,29 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "La asplenia funcional aumenta el riesgo de infección por gérmenes encapsulados. La profilaxis va de los 2 meses a los 5 años.",
  "pearl": "Se prolonga si hubo esplenectomía, enfermedad neumocócica invasiva o trasplante.",
- "trap": "Suspenderla cuando el niño completa las vacunas.",
+ "trap": "Suspenderla antes de los 5 años.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
-   "texto": "Inicia a los 2 meses hasta los 5 años"
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "La infección es una causa importante de morbilidad y mortalidad, debido al hipoesplenismo o asplenismo funcional"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "existe mayor riesgo de infección graves, en especial por microorganismos encapsulados"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "Profilaxis antibiótica: Inicia a los 2 meses hasta los 5 años, aunque en caso de esplenectomía quirúrgica, antecedentes de enfermedad neumocócica invasiva o trasplante de progenitores puede continuar de forma indefinida"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "Se recomienda con penicilina V"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: termina demasiado pronto.",
-  "Correcta: es el período de mayor riesgo.",
+  "Correcta: es el período indicado si no hay esplenectomía ni enfermedad neumocócica previa.",
   "No: inicia tarde y termina pronto.",
   "No: inicia tarde."
  ]
@@ -7826,26 +7982,50 @@ MP_CONTENIDO.agregar({
  "vignette": "Niña de 8 años con HbSS. En el último año tuvo <span class='hy'>cuatro hospitalizaciones por crisis de dolor</span>. Está con vacunas al día. ¿Qué tratamiento inicias?",
  "options": [
   "Hidroxiurea",
-  "Eritropoyetina",
-  "Hierro oral",
-  "Prednisolona"
+  "Transfusiones crónicas",
+  "Ácido fólico diario",
+  "Penicilina V profiláctica"
  ],
  "correct": 0,
- "whyCorrect": "Tres o más ingresos por dolor vasooclusivo al año son indicación de hidroxiurea. Aumenta la hemoglobina fetal y reduce las crisis.",
- "pearl": "Se inicia a 20 mg/kg/día con hemograma cada 4 semanas mientras se ajusta la dosis.",
+ "whyCorrect": "Tres o más ingresos por dolor vasooclusivo al año son indicación de hidroxiurea. Su efecto se ve en el aumento de la hemoglobina, la hemoglobina fetal y el VCM.",
+ "pearl": "Desde los 9 meses, aun sin síntomas, también se puede indicar para prevenir complicaciones.",
  "trap": "Limitarse a tratar cada crisis con analgésicos.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "Su acción se evidencia por aumento de Hb, HbF y VCM y la disminución de reticulocitos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "Dosis: iniciar a 20 mg/Kg/día oral."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "mientras se escala la dosis, se deben realizar controles analíticos con hemograma, función renal y hepática cada 4 semanas y una vez se haya alcanzado la dosis objetivo cada 3 meses"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "Ácido fólico: no es necesaria su administración sistemática"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 143",
+   "texto": "Profilaxis antibiótica: Inicia a los 2 meses hasta los 5 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
    "texto": "3 o más ingresos por dolor vaso oclusivo al año"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "Las indicaciones relativas son niños desde los 9 meses asintomáticos para prevenir complicaciones"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: reduce las crisis vasooclusivas.",
-  "No: no es el tratamiento de las crisis de dolor.",
-  "No: puede sobrecargar de hierro.",
-  "No: no previene las crisis."
+  "Correcta: tiene cuatro ingresos por dolor en un año.",
+  "No: ante tres o más ingresos por dolor la indicación es la hidroxiurea.",
+  "No: no es necesario darlo de forma sistemática.",
+  "No: la profilaxis va de los 2 meses a los 5 años."
  ]
 },
 {
@@ -7854,29 +8034,37 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Células falciformes: toxicidad por hidroxiurea",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niño de 9 años con HbSS que toma hidroxiurea. Está asintomático. Hemograma de control: <span class='hy'>neutrófilos 900/mm³ y plaquetas 70.000/mm³</span>. ¿Qué haces?",
+ "vignette": "Niño de 9 años con HbSS que toma hidroxiurea. Está asintomático. Hemograma de control: <span class='hy'>neutrófilos 600/mm³ y plaquetas 70.000/mm³</span>. ¿Qué haces?",
  "options": [
-  "Suspenderla y reanudar a menor dosis",
-  "Mantener la dosis y controlar en 3 meses",
-  "Suspenderla en forma definitiva",
-  "Aumentar la dosis en 5 mg/kg/día"
+  "Suspenderla y reanudar con 5 mg/kg/día menos",
+  "Suspenderla y reanudar con 10 mg/kg/día menos",
+  "Reducirla en 5 mg/kg/día y continuarla",
+  "Reducirla en 10 mg/kg/día y continuarla"
  ],
  "correct": 0,
- "whyCorrect": "Se suspende con neutrófilos menores de 1.500/mm³ o plaquetas menores de 80.000/mm³. Cuando se recuperan, se reanuda con 5 mg/kg/día menos.",
+ "whyCorrect": "Hay neutropenia y trombocitopenia por mielosupresión: se suspende la hidroxiurea y, corregida la toxicidad, se reanuda con 5 mg/kg/día menos.",
  "pearl": "La mielosupresión es el efecto adverso más frecuente y es reversible.",
  "trap": "Abandonar un tratamiento útil por una toxicidad reversible.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme",
    "texto": "Una vez corregida la toxicidad, se reanuda la HU reduciendo la dosis en 5 mg/ Kg/d"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "El efecto tóxico más frecuente y que obliga a monitorización es la mielosupresión en forma de plaquetopenia y leucopenia reversibles"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Enfermedad de células falciforme, p. 142",
+   "texto": "Debe suspenderse si: • • Neutrófilos totales <1.500/mm3 (en niños pequeños puede plantearse el límite 1.250/mm3), plaquetas <80.000/mm3 o reticulocitos <100.000/ mm3"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: la mielosupresión es reversible.",
-  "No: el recuento exige suspenderla.",
-  "No: se puede reanudar al corregirse.",
-  "No: empeora la mielosupresión."
+  "Correcta: se suspende y, corregida la toxicidad, se reanuda con esa reducción.",
+  "No: la reducción indicada es de 5 mg/kg/día.",
+  "No: con estas cifras hay que suspenderla.",
+  "No: con estas cifras hay que suspenderla."
  ]
 },
 {
@@ -7889,25 +8077,45 @@ MP_CONTENIDO.agregar({
  "options": [
   "Dobutamina",
   "Dopamina",
-  "Milrinona",
+  "Vasopresina",
   "Noradrenalina"
  ],
  "correct": 3,
  "whyCorrect": "Es un choque caliente, con resistencia vascular baja. Se prefiere noradrenalina, que aumenta el tono vascular. En el choque frío se prefiere adrenalina.",
  "pearl": "La vasopresina se agrega si la vasoplejía no responde a catecolaminas.",
- "trap": "Usar un vasodilatador con efecto inotrópico cuando el problema es la vasodilatación.",
+ "trap": "Elegir un inotrópico cuando el problema es la vasodilatación.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
    "texto": "La adrenalina se prefiere en choque frío, mientras que la noradrenalina se prefiere en choque caliente"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Distributivo: Se caracteriza por vasodilatación y redistribución del volumen intravascular como resultado de la disminución de la RVS y fuga capilar"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 112",
+   "texto": "La dopamina no se recomienda como primera línea por mayor riesgo de arritmias y menor beneficio clínico, se utiliza cuando no se dispone de otra alternativa"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 112",
+   "texto": "La dobutamina es el agente de primera elección cuando predomina la disfunción miocárdica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 112",
+   "texto": "La vasopresina es útil como adyuvante en casos de vasoplejía refractaria, especialmente cuando se requieren altas dosis de catecolaminas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 109",
+   "texto": "la vasopresina se reserva para casos de choque refractario a catecolaminas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: se usa cuando predomina la disfunción miocárdica.",
-  "No: causa más arritmias y menos beneficio.",
-  "No: es vasodilatadora y puede agravar la hipotensión.",
-  "Correcta: corrige la resistencia vascular baja."
+  "No: no es de primera línea por sus arritmias y menor beneficio.",
+  "No: se reserva para el choque que no responde a las catecolaminas.",
+  "Correcta: se prefiere en el choque caliente."
  ]
 },
 {
@@ -7916,29 +8124,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cuidado crítico · Vasoactivos: poscarga elevada",
  "difficulty": "avanzada",
  "src": "udea_ped26",
- "vignette": "Niño de 5 años en posoperatorio de cirugía cardíaca, con disfunción del ventrículo derecho e <span class='hy'>hipertensión pulmonar</span>. La presión arterial es normal. ¿Qué fármaco mejora la contractilidad y reduce la resistencia pulmonar?",
+ "vignette": "Niño de 5 años en posoperatorio de cirugía cardíaca, con <span class='hy'>disfunción del ventrículo derecho e hipertensión pulmonar</span>. La presión arterial es normal. ¿Qué fármaco eliges?",
  "options": [
-  "Noradrenalina",
+  "Dobutamina",
   "Milrinona",
-  "Vasopresina",
-  "Azul de metileno"
+  "Adrenalina",
+  "Dopamina"
  ],
  "correct": 1,
- "whyCorrect": "La milrinona inhibe la fosfodiesterasa 3: mejora la contractilidad y la relajación, y dilata los vasos pulmonares y sistémicos.",
+ "whyCorrect": "La milrinona inhibe las fosfodiesterasas: tiene efecto inotrópico y lusitrópico positivo y produce vasodilatación pulmonar y sistémica. Está indicada en la disfunción del ventrículo derecho y la hipertensión pulmonar.",
  "pearl": "Puede causar hipotensión y se acumula en la falla renal.",
- "trap": "Usar un vasoconstrictor cuando el problema es la poscarga alta.",
+ "trap": "Elegir el inotrópico sin pensar en la circulación pulmonar.",
  "cita": [
   {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 110",
+   "texto": "Disfunción sistólica. * Falla cardíaca con RVS normal o alta."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 108",
+   "texto": "a dosis bajas actúa sobre receptores β y produce aumento del GC, mientras que a dosis altas predomina el efecto α con vasoconstricción"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 112",
+   "texto": "La dopamina no se recomienda como primera línea por mayor riesgo de arritmias"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 227",
+   "texto": "El milrinone inhibe las fosfodiesterasas miocárdicas y vasculares"
+  },
+  {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
-   "texto": "Vasodilatación pulmonar y sistémica, inotropismo y lusitropismo positivo"
+   "texto": "Milrinone Inhibidor PDE-3 → ↑AMPc → Vasodilatación pulmonar y sistémica, inotropismo y lusitropismo positivo * Disfunción miocárdica postoperatoria. * Falla cardíaca con disfunción del ventrículo derecho. * Hipertensión pulmonar. * Desmonte de ECMO. * Hipotensión. * Arritmias. * Acumulación en falla renal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: aumenta la resistencia vascular.",
-  "Correcta: mejora la bomba y reduce la poscarga.",
-  "No: es un vasoconstrictor.",
-  "No: se reserva para la vasoplejía refractaria."
+  "No: su uso es la disfunción sistólica; con hipertensión pulmonar se prefiere la milrinona.",
+  "Correcta: apoya el ventrículo derecho y dilata la circulación pulmonar.",
+  "No: a dosis altas predomina la vasoconstricción.",
+  "No: aumenta las arritmias y no es de primera línea."
  ]
 },
 {
@@ -7947,7 +8171,7 @@ MP_CONTENIDO.agregar({
  "topic": "Cuidado crítico · Vasoactivos: choque neurogénico",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Adolescente con trauma cervical y cuadriplejía. PA 74/38 mmHg, <span class='hy'>FC 52 lpm, piel caliente y seca</span>. La ecografía no muestra sangrado. ¿Qué tipo de choque es más probable?",
+ "vignette": "Adolescente con trauma cervical y cuadriplejía. <span class='hy'>PA 74/38 mmHg, FC 52 lpm</span>, piel caliente y seca. ¿Qué tipo de choque es más probable?",
  "options": [
   "Hemorrágico",
   "Obstructivo",
@@ -7955,20 +8179,40 @@ MP_CONTENIDO.agregar({
   "Neurogénico"
  ],
  "correct": 3,
- "whyCorrect": "La pérdida del tono simpático causa hipotensión con bradicardia y piel caliente. En los demás tipos se espera taquicardia con piel fría.",
- "pearl": "En trauma, primero se descarta la hemorragia, que es la causa más común.",
- "trap": "Atribuir la hipotensión a la lesión medular sin buscar sangrado.",
+ "whyCorrect": "La pérdida del tono simpático causa hipotensión con bradicardia y piel caliente. El choque hipovolémico, en cambio, cursa con taquicardia y piel fría.",
+ "pearl": "El choque más frecuente en la infancia es el hipovolémico, que suele deberse a pérdida de volumen intravascular.",
+ "trap": "Confundirlo con un choque hipovolémico sin mirar la frecuencia cardíaca.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
    "texto": "presenta hipotensión con bradicardia y piel caliente por pérdida del tono simpático"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Se presenta clínicamente con piel fría y pálida, llenado capilar prolongado, oliguria y taquicardia."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Se debe sospechar ante manifestaciones que puedan sugerir cualquiera de dichas condiciones (p. ej. ingurgitación yugular, desviación de la tráquea, ruidos respiratorios asimétricos o ruidos cardíacos atenuados"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Cardiogénico: Se debe a una disfunción del miocardio que impide un bombeo adecuado de sangre"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Se caracteriza por disminución del GC, aumento de las presiones de llenado y edema pulmonar, con manifestaciones clínicas de bajo gasto y congestión"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
+   "texto": "Hipovolémico: Es el tipo de choque más frecuente en la … infancia. Por lo general, se debe a pérdida de volumen intravascular"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: daría taquicardia y piel fría.",
-  "No: daría ingurgitación yugular y taquicardia.",
-  "No: daría congestión y piel fría.",
+  "No: cursa con taquicardia y piel fría y pálida.",
+  "No: se sospecha con ingurgitación yugular, tráquea desviada o ruidos asimétricos.",
+  "No: daría congestión y edema pulmonar.",
   "Correcta: hay pérdida del tono simpático."
  ]
 },
@@ -7980,58 +8224,98 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niño de 5 años atropellado. Está <span class='hy'>letárgico, pálido y moteado, pero respira sin esfuerzo ni ruidos anormales</span>. Según el triángulo de evaluación pediátrica, ¿qué tiene?",
  "options": [
-  "Dificultad respiratoria",
+  "Disfunción del sistema nervioso",
   "Choque compensado",
   "Choque descompensado",
-  "Falla cardiorrespiratoria"
+  "Fallo cardiorrespiratorio"
  ],
  "correct": 2,
- "whyCorrect": "La apariencia y la circulación están alteradas, y la respiración es normal. Esa combinación indica choque descompensado.",
+ "whyCorrect": "La apariencia y la circulación están alteradas y la respiración es normal: esa combinación es choque descompensado.",
  "pearl": "Si solo la circulación está alterada, el choque es compensado.",
  "trap": "Esperar la hipotensión para reconocer el choque.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
    "texto": "Anormal Normal Anormal Choque descompensado"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 92",
+   "texto": "Anormal Normal Normal Disfunción SNC"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 92",
+   "texto": "Normal Normal Anormal Choque compensado"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 92",
+   "texto": "Anormal Anormal Anormal Fallo cardiorrespiratorio"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la respiración es normal.",
-  "No: la apariencia estaría conservada.",
+  "No: ahí solo falla la apariencia.",
+  "No: en él la apariencia se conserva.",
   "Correcta: fallan la apariencia y la circulación.",
   "No: la respiración también estaría alterada."
  ]
 },
 {
  "id": "ped-c231",
- "tipo": "datos",
- "topic": "Trauma · Politrauma en niños: presión normal",
+ "tipo": "diagnostico",
+ "topic": "Trauma · Politrauma en niños: estimar la pérdida de sangre",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niña de 6 años con trauma abdominal cerrado, FC 158 lpm, pulsos periféricos ausentes y <span class='hy'>PA sistólica normal</span>. ¿Qué porcentaje de la volemia puede haber perdido sin hipotensión?",
+ "vignette": "Niña de 6 años letárgica tras un trauma abdominal cerrado, con FC 158 lpm, <span class='hy'>pulsos periféricos ausentes</span> y presión sistólica normal. ¿Qué pérdida de volumen sanguíneo estimas?",
  "options": [
-  "Hasta 10 %",
-  "Hasta 15 %",
-  "Hasta 20 %",
-  "Hasta 45 %"
+  "Menos del 30 %",
+  "Del 30 al 45 %",
+  "Más del 45 %",
+  "No estimable con presión normal"
  ],
- "correct": 3,
- "whyCorrect": "Los niños mantienen la presión sistólica hasta pérdidas cercanas a 45 %. La taquicardia y la mala perfusión son signos más tempranos.",
- "pearl": "Con pérdidas de 30 a 45 % la presión de pulso ya está disminuida.",
- "trap": "Descartar choque porque la presión es normal.",
+ "correct": 1,
+ "whyCorrect": "Taquicardia marcada, pulsos periféricos ausentes, letargo y presión sistólica todavía normal corresponden a una pérdida moderada, de 30 a 45 % del volumen. En los niños la presión sistólica puede ser normal en presencia de choque.",
+ "pearl": "La hipotensión caracteriza la pérdida grave, de más de 45 %.",
+ "trap": "Descartar un choque porque la presión es normal.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
-   "texto": "hipotensión con pérdidas de sangre > 45 % de la volemia"
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98",
+   "texto": "En los niños la taquicardia y la disminución de la perfusión distal son signos tempranos de hipovolemia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98, tabla 8, columna de la pérdida moderada",
+   "texto": "Aumento marcado de la frecuencia cardiaca; pulsos centrales débiles; pulsos periféricos ausentes; presión sistólica normal; presión de pulso disminuida"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98",
+   "texto": "Pérdida de volumen sanguíneo moderada (30 - 45 %)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 91",
+   "texto": "Presión sistólica normal en presencia de choque"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98",
+   "texto": "Pérdida de volumen sanguíneo grave (>45 %)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98, tabla 8, columna de la pérdida leve",
+   "texto": "Aumento de la frecuencia cardiaca; pulsos periféricos débiles; presión sistólica normal; presión de pulso normal"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98, tabla 8, columna de la pérdida grave",
+   "texto": "pulsos periféricos ausentes; hipotensión; presión de pulso disminuida"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 98, tabla 8, columna de la pérdida moderada",
+   "texto": "Letárgico; respuesta disminuida al dolor"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: una pérdida mayor también cursa sin hipotensión.",
-  "No: una pérdida mayor también cursa sin hipotensión.",
-  "No: una pérdida mayor también cursa sin hipotensión.",
-  "Correcta: la hipotensión es tardía."
+  "No: en la pérdida leve los pulsos periféricos son débiles, no ausentes.",
+  "Correcta: es el perfil de la pérdida moderada.",
+  "No: la pérdida grave cursa con hipotensión.",
+  "No: la presión puede ser normal y los demás signos permiten estimarla."
  ]
 },
 {
@@ -8042,27 +8326,39 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niño de 9 años con trauma de tórax. Tiene disnea súbita, <span class='hy'>tráquea desviada a la izquierda, hiperresonancia y ausencia de murmullo a la derecha</span>, con hipotensión. ¿Qué haces primero?",
  "options": [
-  "Descomprimir el hemitórax derecho",
-  "Radiografía de tórax urgente",
-  "Intubación orotraqueal",
-  "Bolo de cristaloides"
+  "Hacer descompresión torácica con aguja",
+  "Tomar una radiografía de tórax",
+  "Intubar y ventilar con presión positiva",
+  "Pasar un bolo de cristaloides"
  ],
  "correct": 0,
- "whyCorrect": "Es un neumotórax a tensión, cuyo diagnóstico es clínico. Se descomprime de inmediato con aguja y luego se coloca el tubo de tórax.",
- "pearl": "La ventilación con presión positiva antes de descomprimir puede empeorarlo.",
- "trap": "Retrasar la descompresión por una radiografía.",
+ "whyCorrect": "Es un neumotórax a tensión, de diagnóstico clínico. Causa un choque obstructivo que se trata con descompresión inmediata.",
+ "pearl": "Se descomprime en el 2.º espacio intercostal en la línea medioclavicular o en el 5.º espacio en la línea axilar.",
+ "trap": "Retrasar la descompresión por pedir una radiografía.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
-   "texto": "Descompresión con aguja gruesa (14-18 según edad)"
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 97",
+   "texto": "entre las lesiones más importantes, se encuentran: 1) Neumotórax a tensión 2) Neumotórax abierto 3) Hemotórax masivo 4) Taponamiento cardiaco y 5) Tórax inestable, cuyo diagnóstico es clínico"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 97",
+   "texto": "Disnea súbita, hemitórax abombado e inmóvil, hiperresonante, desviación de la tráquea contra lateral, ausencia de murmullo vesicular"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 97",
+   "texto": "Descompresión con aguja gruesa (14-18 según edad) en el 2° espacio intercostal línea medio clavicular o en 5° espacio con línea axilar medial"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 107",
+   "texto": "El tratamiento consiste en eliminar la causa subyacente (p. ej. pericardiocentesis en taponamiento cardíaco, descompresión o toracostomía en neumotórax a tensión"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: alivia la causa del choque.",
+  "Correcta: es la intervención inmediata del neumotórax a tensión.",
   "No: el diagnóstico es clínico.",
-  "No: puede empeorar la tensión.",
-  "No: no corrige la obstrucción."
+  "No: antes hay que descomprimir la lesión que causa el choque.",
+  "No: el choque es obstructivo y se trata quitando la causa."
  ]
 },
 {
@@ -8071,45 +8367,49 @@ MP_CONTENIDO.agregar({
  "topic": "Trauma · Politrauma en niños: acceso vascular",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Lactante de 18 meses con choque hemorrágico. Van <span class='hy'>tres intentos fallidos de acceso venoso periférico</span>. ¿Qué sigue?",
+ "vignette": "Lactante de 18 meses con choque hemorrágico. Van tres intentos fallidos de acceso venoso periférico. ¿Qué sigue?",
  "options": [
-  "Venodisección en el tobillo",
+  "Disección venosa en el tobillo",
   "Acceso intraóseo",
   "Catéter yugular guiado por ecografía",
-  "Un cuarto intento periférico"
+  "Catéter femoral por vía percutánea"
  ],
  "correct": 1,
- "whyCorrect": "Tras 3 intentos o 90 segundos sin lograr el acceso periférico, se considera la vía intraósea. Permite pasar líquidos, sangre y medicamentos.",
- "pearl": "No se coloca en un hueso fracturado.",
+ "whyCorrect": "Si no se logra un acceso periférico en 3 intentos o en máximo 90 segundos, se debe considerar el acceso intraóseo.",
+ "pearl": "En el choque hemorrágico se buscan dos accesos venosos de buen calibre mientras se controla el sangrado.",
  "trap": "Perder tiempo con más punciones.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría",
    "texto": "de no lograr un acceso periférico en 3 intentos o en máximo 90 segundos debe considerarse un acceso intraóseo"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Politrauma en pediatría, p. 100",
+   "texto": "se debe controlar el sangrado y recuperar el volumen sanguíneo, para ello se obtienen dos accesos venosos de buen calibre"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es más lenta.",
-  "Correcta: es rápida y confiable.",
-  "No: requiere más tiempo.",
-  "No: ya se superó el límite de intentos."
+  "No: tras tres intentos fallidos la vía indicada es la intraósea.",
+  "Correcta: se considera tras 3 intentos o 90 segundos.",
+  "No: tras tres intentos fallidos la vía indicada es la intraósea.",
+  "No: tras tres intentos fallidos la vía indicada es la intraósea."
  ]
 },
 {
  "id": "ped-c234",
- "tipo": "datos",
- "topic": "Dolor · Escalas en niños: elección según la edad",
+ "tipo": "conducta",
+ "topic": "Dolor · Escalas en niños: elección según el paciente",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Lactante de 11 meses en el posoperatorio, irritable. ¿Qué <span class='hy'>escala</span> usas para medir su dolor?",
+ "vignette": "Niño de 5 años con discapacidad intelectual grave, <span class='hy'>no habla</span>, está irritable en el posoperatorio. ¿Qué escala usas para medir su dolor?",
  "options": [
-  "Escala numérica",
-  "Escala visual analógica",
-  "Escala de caras",
-  "Escala FLACC"
+  "Escala NIPS",
+  "Escala FLACC",
+  "Escala de caras revisada (FPS-R)",
+  "Escala numérica de 0 a 10"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "FLACC evalúa cara, piernas, actividad, llanto y consuelo. Sirve cuando el niño no puede expresar la intensidad del dolor.",
  "pearl": "La autoevaluación se recomienda desde los 3 a 4 años, y la escala numérica desde los 7 a 8 años.",
  "trap": "Omitir la medición porque el niño no habla.",
@@ -8117,14 +8417,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
    "texto": "El observador es quien evalúa el comportamiento del niño ante el dolor, por lo que son especialmente útiles en los pacientes que no pueden expresar la intensidad de este"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "En neonatos una de la más recomendada es la Escala de Evaluación del Dolor en Bebés y Recién Nacidos (NIPS)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
+   "texto": "Es el propio paciente el que describe la intensidad del dolor, por lo que se recomienda su uso a partir de los 3 a 4 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 79",
+   "texto": "Para estas es necesario que los niños además de saber contar sepan el significado de los números en la escala, lo que suele darse a partir de los 7 a 8 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
+   "texto": "una de las más usadas es la Escala Cara, Piernas, Actividad, Llanto y Consuelo (FLACC)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: requiere saber contar y entender números.",
-  "No: requiere autoevaluación.",
-  "No: requiere autoevaluación.",
-  "Correcta: se basa en la observación."
+  "No: es la recomendada en neonatos.",
+  "Correcta: puntúa la conducta que observa el evaluador.",
+  "No: es de autoevaluación y él no puede expresar la intensidad.",
+  "No: es de autoevaluación y exige entender los números."
  ]
 },
 {
@@ -8135,27 +8451,51 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niño de 2 años tras una fractura. Tiene <span class='hy'>mandíbula apretada constante, patea, se arquea rígido, llora sin parar y se calma algo al abrazarlo</span>. ¿Cuál es su puntaje FLACC?",
  "options": [
-  "5: dolor moderado",
-  "6: dolor moderado",
-  "9: dolor intenso",
-  "10: dolor intenso"
+  "7 puntos",
+  "8 puntos",
+  "9 puntos",
+  "10 puntos"
  ],
  "correct": 2,
- "whyCorrect": "Cara, piernas, actividad y llanto suman 2 puntos cada uno. El consuelo suma 1 porque se calma con abrazos. El total es 9, y desde 7 el dolor es intenso.",
- "pearl": "Se repite después del analgésico para medir la respuesta.",
+ "whyCorrect": "Cara, piernas, actividad y llanto suman 2 puntos cada uno. El consuelo suma 1 porque se calma con abrazos. El total es 9, y de 7 a 10 el dolor es intenso.",
+ "pearl": "La evaluación del dolor no es un solo momento: se mantiene durante toda la atención.",
  "trap": "Sumar 2 puntos en consuelo cuando el niño aún se calma.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
    "texto": "1-3: Dolor leve; 4-6: Dolor moderado; 7-10: Dolor intenso"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "Frunce el ceño frecuente o constante, mandíbula apretada"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "Pateando / retraídas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "Arqueado / rígido / con sacudidas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "Llora de forma continua, grita o solloza, quejas frecuentes"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 80",
+   "texto": "Se calma con caricias, abrazos o al hablarle"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 78",
+   "texto": "mantenerse a lo largo de la atención médica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: subestima los hallazgos.",
-  "No: subestima los hallazgos.",
+  "No: faltan puntos; cara, piernas, actividad y llanto valen 2 cada uno.",
+  "No: faltan puntos; cara, piernas, actividad y llanto valen 2 cada uno.",
   "Correcta: 2 + 2 + 2 + 2 + 1.",
-  "No: el consuelo suma 1 punto."
+  "No: el consuelo suma 1 porque se calma con abrazos."
  ]
 },
 {
@@ -8164,29 +8504,49 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Perímetro cefálico: caída de percentiles",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Lactante de 6 meses. Su perímetro cefálico estaba en el <span class='hy'>percentil 50 a los 2 meses y hoy está en el 10</span>. La medición se repitió y es correcta. ¿Qué haces?",
+ "vignette": "Lactante de 6 meses. Su perímetro cefálico estaba en el percentil 50 a los 2 meses y <span class='hy'>hoy está en el 10</span>. La medición se repitió y es correcta. ¿Cuál es el paso siguiente?",
  "options": [
-  "Control en 3 meses: sigue sobre el percentil 3",
-  "Tranquilizar si los padres tienen cabeza pequeña",
-  "Iniciar el estudio con resonancia cerebral",
-  "Aumentar el aporte calórico y medir en 2 meses"
+  "Resonancia magnética cerebral",
+  "Ecografía transfontanelar",
+  "Tomografía de cráneo",
+  "Estudio genético dirigido"
  ],
- "correct": 2,
- "whyCorrect": "La caída acelerada indica que el cerebro crece menos de lo esperado, aunque el valor aún sea normal. Se estudia con resonancia cerebral, electroencefalograma y evaluación metabólica básica.",
+ "correct": 0,
+ "whyCorrect": "La caída acelerada de percentiles es una microcefalia postnatal progresiva, aunque el valor aún no baje del percentil 3. Se estudia de forma urgente con resonancia cerebral, electroencefalograma y evaluación metabólica básica.",
  "pearl": "La tendencia de la curva pesa más que una medición aislada.",
  "trap": "Esperar a que baje del percentil 3 para estudiar.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica",
    "texto": "El protocolo diagnóstico inicial debe incluir neuroimagen (resonancia magnética cerebral), electroencefalograma y evaluación metabólica básica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 42",
+   "texto": "un descenso acelerado desde el percentil 50 al 10 entre el segundo y sexto mes de vida constituye un patrón de microcefalia postnatal progresiva"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 42",
+   "texto": "La resonancia magnética (RM) craneal es la técnica de elección"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 42",
+   "texto": "Alternativas como la ecografía transfontanelar son útiles para tamización de ventriculomegalia, mientras que la tomografía computarizada (TC) se reserva para situaciones agudas, ponderando su riesgo de radiación"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 43",
+   "texto": "La tendencia en la gráfica de crecimiento es más importante que una medición aislada"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 36",
+   "texto": "La microcefalia se diagnostica cuando el perímetro cefálico se sitúa por debajo del percentil 3"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la alarma es la caída, no el valor aislado.",
-  "No: la forma familiar sigue una curva estable.",
-  "Correcta: busca la causa de una microcefalia progresiva.",
-  "No: retrasa el diagnóstico."
+  "Correcta: es la técnica de elección y hace parte del estudio de una microcefalia progresiva.",
+  "No: es útil para tamizar ventriculomegalia; aquí el cerebro crece menos.",
+  "No: se reserva para situaciones agudas, por la radiación.",
+  "No: el estudio inicial es neuroimagen, electroencefalograma y evaluación metabólica."
  ]
 },
 {
@@ -8198,26 +8558,46 @@ MP_CONTENIDO.agregar({
  "vignette": "Niño de 9 meses con perímetro cefálico en el percentil 98 desde el nacimiento, <span class='hy'>con curva paralela y desarrollo normal</span>. La fontanela es blanda y su padre tiene la cabeza grande. ¿Qué es más probable?",
  "options": [
   "Hidrocefalia",
-  "Macrocefalia familiar benigna",
+  "Macrocefalia familiar",
   "Hematoma subdural crónico",
-  "Enfermedad por depósito"
+  "Megalencefalia metabólica familiar"
  ],
  "correct": 1,
- "whyCorrect": "La curva estable y paralela, el desarrollo normal y el antecedente familiar apoyan la forma benigna. Es la causa más frecuente de macrocefalia.",
- "pearl": "Cruzar percentiles, la fontanela tensa o el vómito obligan a pedir neuroimagen.",
- "trap": "Pedir tomografía a todo niño con cabeza grande.",
+ "whyCorrect": "La curva estable y paralela en percentiles altos, el desarrollo normal y el antecedente familiar apoyan la macrocefalia familiar benigna, la causa más frecuente de macrocefalia.",
+ "pearl": "La fontanela abombada y tensa o el vómito en escopeta son signos de alarma en un niño con cabeza grande.",
+ "trap": "Pedir neuroimagen con radiación por un percentil aislado.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica",
    "texto": "Se caracteriza por una curva de crecimiento estable y paralela en percentiles altos, con desarrollo neurológico normal y antecedentes familiares positivos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 39",
+   "texto": "Es fundamental diferenciar la macrocefalia familiar benigna, una variante no patológica que constituye la causa más frecuente"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 36",
+   "texto": "un ascenso acelerado a través de los percentiles indica que los mecanismos compensatorios clásicos (redistribución de LCR y sangre venosa) han sido sobrepasados por un aumento patológico de volumen en algún componente"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 39",
+   "texto": "mucopolisacaridosis, donde se acumulan sustratos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 40",
+   "texto": "fontanela abombada y tensa es un signo de alarma cardinal); signos de hipertensión intracraneal: vómitos en escopeta"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, El perímetro cefálico en la práctica pediátrica, p. 42",
+   "texto": "se reserva para situaciones agudas, ponderando su riesgo de radiación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la curva cruzaría percentiles.",
-  "Correcta: es una variante no patológica.",
-  "No: habría aceleración de la curva o síntomas.",
-  "No: suele haber retraso o regresión."
+  "No: se espera un ascenso acelerado a través de los percentiles.",
+  "Correcta: curva paralela, desarrollo normal y antecedente familiar.",
+  "No: un aumento patológico de volumen haría cruzar percentiles.",
+  "No: es un trastorno de depósito; aquí la curva y el desarrollo son normales."
  ]
 },
 {
@@ -8234,68 +8614,88 @@ MP_CONTENIDO.agregar({
   "A los 9 meses"
  ],
  "correct": 2,
- "whyCorrect": "En el lactante sano con lactancia materna exclusiva se inicia a los 6 meses. Con fórmula, total o parcial, puede iniciarse desde los 4 meses.",
+ "whyCorrect": "En el lactante sano con lactancia materna exclusiva se recomienda iniciar la alimentación complementaria a los 6 meses.",
  "pearl": "Antes de los 4 meses aumentan las infecciones; después de los 9 meses, la deficiencia de hierro.",
- "trap": "Aplicar la misma edad a quienes reciben fórmula y a quienes reciben leche materna.",
+ "trap": "Adelantar el inicio por temor a que el niño se desnutra.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
    "texto": "Para lactantes sanos alimentados exclusivamente con leche materna, se recomienda el inicio de la alimentación complementaria a los 6 meses de edad"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 171",
+   "texto": "Precoz (antes de 4 meses) Mayor posibilidad de atragantamiento, aumento de gastroenteritis aguda e infecciones respiratorias, riesgo de sobrepeso posterior"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 171",
+   "texto": "Tardía (después de 9 meses) Aumento progresivo del riesgo de deficiencia de hierro y anemia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: aumenta el riesgo de atragantamiento e infecciones.",
-  "No: es posible si recibe fórmula.",
-  "Correcta: es la edad con lactancia exclusiva.",
-  "No: aumenta el riesgo de anemia."
+  "No: antes de los 4 meses aumentan el atragantamiento y las infecciones.",
+  "No: con lactancia materna exclusiva y buen crecimiento se inicia a los 6 meses.",
+  "Correcta: es la edad recomendada con lactancia materna exclusiva.",
+  "No: la introducción tardía aumenta el riesgo de deficiencia de hierro y anemia."
  ]
 },
 {
  "id": "ped-c239",
  "tipo": "conducta",
- "topic": "Nutrición · Alimentación complementaria: alimento que se evita",
+ "topic": "Nutrición · Alimentación complementaria: alimentos permitidos",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Una madre quiere usar un producto natural para la tos de su hija de <span class='hy'>8 meses</span>. ¿Cuál debe evitar por el riesgo de botulismo?",
+ "vignette": "Lactante sana de 8 meses que ya come purés. La madre pregunta <span class='hy'>cuál de estos puede incluir en su dieta</span>.",
  "options": [
+  "Huevo",
   "Miel de abeja",
-  "Huevo cocido",
-  "Puré de zanahoria",
-  "Yogur natural"
+  "Jugo natural de fruta",
+  "Bebida de almendras"
  ],
  "correct": 0,
- "whyCorrect": "La miel puede contener esporas de Clostridium botulinum, que germinan en el intestino inmaduro. Las memorias aconsejan evitarla en los primeros 2 años.",
- "pearl": "El botulismo del lactante se manifiesta con estreñimiento, llanto débil e hipotonía.",
- "trap": "Creer que un producto natural es seguro a cualquier edad.",
+ "whyCorrect": "El huevo cocido puede darse desde que se inicia la alimentación complementaria; introducir temprano y de forma regular los alérgenos promueve la tolerancia. La miel, los jugos y las bebidas vegetales no se recomiendan.",
+ "pearl": "El alérgeno introducido se ofrece al menos dos veces por semana para mantener la tolerancia.",
+ "trap": "Creer que un jugo natural es una buena opción porque no es industrializado.",
  "cita": [
   {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 172",
+   "texto": "La introducción de alimentos potencialmente alergénicos no debe retrasarse. Alimentos como el huevo cocido, el pescado y el maní (cacahuate), entre otros, pueden introducirse a partir de los 4 meses de edad en lactantes donde se ha considerado el inicio de la AC. La exposición debe ser frecuente, al menos dos veces a la semana, para mantener la tolerancia inmunológica"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 173",
+   "texto": "Jugos (naturales o industrializados) Alto potencial de azúcar y riesgo de desplazamiento de alimentos nutritivos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 173",
+   "texto": "Miel de abeja Potencial contaminación con esporas"
+  },
+  {
    "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
-   "texto": "Miel de abeja Potencial contaminación con esporas de Clostridioides botulinum"
+   "texto": "Bebidas vegetales (almendra, avena, arroz, coco) No son sustitutos adecuados de la leche materna ni de la fórmula"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: puede llevar esporas.",
-  "No: su introducción temprana favorece la tolerancia.",
-  "No: no se asocia con botulismo por esporas.",
-  "No: no se asocia con botulismo por esporas."
+  "Correcta: los alimentos alergénicos no se deben retrasar.",
+  "No: puede contener esporas de Clostridium botulinum.",
+  "No: los jugos aportan mucho azúcar y desplazan alimentos nutritivos.",
+  "No: no sustituye la leche materna ni la fórmula."
  ]
 },
 {
  "id": "ped-c240",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Nutrición · Alimentación complementaria: rechazo de un alimento",
  "difficulty": "basica",
  "src": "udea_ped26",
- "vignette": "Lactante de 8 meses que <span class='hy'>rechazó la ahuyama tres veces</span>. Crece bien y acepta otros alimentos. ¿Qué le aconsejas a la madre?",
+ "vignette": "Lactante de 8 meses que ha rechazado la ahuyama tres veces. Crece bien y acepta otros alimentos. La madre pregunta <span class='hy'>cuántas exposiciones</span> suelen necesitarse para que la acepte. ¿Qué respondes?",
  "options": [
-  "Suspenderla hasta el año",
-  "Mezclarla con azúcar",
-  "Ofrecerla de nuevo, sin forzar",
-  "Darla cuando tenga mucha hambre"
+  "De 3 a 5",
+  "De 6 a 15",
+  "De 16 a 25",
+  "De 26 a 40"
  ],
- "correct": 2,
+ "correct": 1,
  "whyCorrect": "El rechazo a lo nuevo es habitual. Se necesitan entre 6 y 15 exposiciones para que el niño acepte un alimento.",
  "pearl": "El cuidador debe responder a las señales de hambre y saciedad.",
  "trap": "Concluir que el alimento no le gusta tras pocos intentos.",
@@ -8303,14 +8703,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria",
    "texto": "se requieren entre 6 y 15 exposiciones al alimento para favorecer la aceptación"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 172",
+   "texto": "La neofobia es un comportamiento habitual de los lactantes"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 172",
+   "texto": "La exposición repetida es la mejor manera para que los niños pequeños acepten diferentes sabores y texturas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Fundamentos de la alimentación complementaria, p. 173",
+   "texto": "La alimentación perceptiva implica interpretar las señales de hambre y saciedad"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: reduce la variedad de la dieta.",
-  "No: el azúcar se evita en los primeros 2 años.",
-  "Correcta: la exposición repetida mejora la aceptación.",
-  "No: ignora las señales del niño."
+  "No: suelen necesitarse más exposiciones.",
+  "Correcta: es el intervalo descrito para favorecer la aceptación.",
+  "No: supera el intervalo descrito.",
+  "No: supera con creces el intervalo descrito."
  ]
 },
 {
@@ -8318,30 +8730,38 @@ MP_CONTENIDO.agregar({
  "tipo": "diagnostico",
  "topic": "Neonatología · Tamizaje neonatal: hiperplasia suprarrenal",
  "difficulty": "dificil",
- "src": "udea_ped26",
+ "src": "res117_26",
  "vignette": "Recién nacido de 12 días con vómito, deshidratación y mala ganancia de peso. <span class='hy'>Sodio 118 mEq/L y potasio 7,1 mEq/L</span>. ¿Qué prueba confirma la sospecha?",
  "options": [
-  "Cloro en sudor",
-  "17-hidroxiprogesterona",
-  "Fenilalanina plasmática",
-  "Actividad de biotinidasa"
+  "Galactosa-1-fosfato en eritrocitos",
+  "17-hidroxiprogesterona sérica",
+  "Electrolitos en sudor",
+  "TSH y T4 libre séricas"
  ],
  "correct": 1,
- "whyCorrect": "Es una crisis perdedora de sal por hiperplasia suprarrenal congénita. La 17-hidroxiprogesterona está elevada por el déficit de 21-hidroxilasa.",
- "pearl": "Se trata con hidrocortisona, sodio y fludrocortisona, sin esperar el resultado si hay crisis.",
- "trap": "Atribuir el cuadro a estenosis pilórica, que cursa con potasio bajo.",
+ "whyCorrect": "Vómito, mala ganancia de peso, hiponatremia e hiperpotasemia orientan a hiperplasia suprarrenal congénita perdedora de sal. La prueba diagnóstica es la 17-alfa-hidroxiprogesterona sérica.",
+ "pearl": "El tratamiento no se retrasa esperando los resultados; las muestras se toman antes de iniciarlo.",
+ "trap": "Pensar solo en una causa digestiva del vómito y no pedir electrolitos.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
-   "texto": "Deshidratación, emesis, hiponatremia, hiperkalemia, crisis perdedora de sal"
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "hipocortisolismo con hiponatremia, hiperpotasemia, acidosis metabólica"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "A todo niño o niña con un resultado positivo en el tamizaje para hiperplasia suprarrenal congénita, debe tomarse la prueba diagnóstica de determinación sérica de 17 alfa hidroxiprogesterona"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "No se debe retrasar el inicio del tratamiento esperando los resultados de los laboratorios. Pero si deben tomarse de forma previa al inicio del tratamiento."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: evalúa fibrosis quística.",
-  "Correcta: se acumula por el bloqueo enzimático.",
-  "No: evalúa fenilcetonuria.",
-  "No: evalúa déficit de biotinidasa."
+  "No: orienta a galactosemia, no a la crisis perdedora de sal.",
+  "Correcta: es la prueba diagnóstica de la hiperplasia suprarrenal congénita.",
+  "No: confirma fibrosis quística, no explica esta crisis perdedora de sal.",
+  "No: estudia el hipotiroidismo, no la crisis perdedora de sal."
  ]
 },
 {
@@ -8365,14 +8785,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
    "texto": "ictericia, emesis, letargia, hepatomegalia e insuficiencia hepática, sepsis por E.coli"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado, p. 196",
+   "texto": "Ictericia, emesis, hepatomegalia, cataratas, falla del medro Dieta sin galactosa/ lactosa (fórmulas de soya o aminoácidos)"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado, p. 196",
+   "texto": "Emesis, irritabilidad, retraso del desarrollo, convulsiones, hipopigmentación generalizada"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado, p. 196",
+   "texto": "Tos crónica, esteatorrea, infecciones respiratorias recurrentes, íleo meconial, desnutrición"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado, p. 196",
+   "texto": "Hipotonía, letargia, ictericia prolongada, estreñimiento, déficit cognitivo"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado, p. 195",
+   "texto": "déficit de la enzima galactosa-1-fosfato uridiltransferasa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: aparece al recibir lactosa.",
-  "No: no causa falla hepática neonatal.",
-  "No: se manifiesta con íleo meconial y síntomas respiratorios.",
-  "No: no causa cataratas ni sepsis por E. coli."
+  "Correcta: aparece al recibir la lactosa de la leche.",
+  "No: sus síntomas no explican la hepatomegalia ni las cataratas.",
+  "No: cursa con tos crónica, esteatorrea o íleo meconial.",
+  "No: puede dar ictericia y letargia, pero no explica las cataratas ni la sepsis."
  ]
 },
 {
@@ -8380,30 +8820,46 @@ MP_CONTENIDO.agregar({
  "tipo": "conducta",
  "topic": "Neonatología · Tamizaje neonatal: fibrosis quística",
  "difficulty": "residencia",
- "src": "udea_ped26",
- "vignette": "Lactante de 4 semanas con <span class='hy'>tripsinógeno inmunorreactivo elevado</span> en el tamizaje. Está asintomático. ¿Qué prueba confirma el diagnóstico?",
+ "src": "res117_26",
+ "vignette": "Lactante de <span class='hy'>18 días</span>, asintomático. El tamizaje de talón reporta el primer <span class='hy'>tripsinógeno inmunorreactivo en 85 ng/mL</span>. ¿Qué sigue?",
  "options": [
-  "Cloro en sudor",
-  "Radiografía de tórax",
-  "Elastasa fecal",
-  "Cultivo de secreciones"
+  "Medir los electrolitos en sudor",
+  "Repetir el tripsinógeno antes de los 28 días",
+  "Solicitar el estudio genético del gen CFTR",
+  "Repetir el tripsinógeno a los 2 meses de vida"
  ],
- "correct": 0,
- "whyCorrect": "El tripsinógeno inmunorreactivo es una prueba de tamizaje. El diagnóstico se confirma con cloro en sudor de 60 mmol/L o más en dos muestras, y se completa con estudio del gen CFTR.",
- "pearl": "El íleo meconial en un recién nacido obliga a buscar esta enfermedad.",
- "trap": "Diagnosticar solo con el resultado del tamizaje.",
+ "correct": 1,
+ "whyCorrect": "Un primer tripsinógeno inmunorreactivo mayor de 60 ng/mL exige una segunda medición en sangre de talón entre la tercera y la cuarta semana, antes de los 28 días. Si persiste elevado, el tamizaje es positivo y se miden los electrolitos en sudor.",
+ "pearl": "Después de la cuarta semana de vida, la segunda medición pierde validez.",
+ "trap": "Pasar de un primer resultado elevado a la prueba del sudor.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
-   "texto": "Test del sudor (cloro ≥60 mmol/L en 2 muestras), panel genético CFTR"
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "el punto de corte para tamizaje positivo es > 60 ng/ml"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "en los casos en que la TIR-1 salió positiva, realizar una segunda medición (TIR-2) (Descripción CUPS: Tripsinogeno inmunoreactivo) también en sangre de talón, para verificar si entre la tercera y cuarta semana de vida (tomar antes de los 28 días de vida), han descendido los niveles. Si persisten elevados, se confirmaría un tamizaje positivo."
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "Después de la cuarta semana de vida, la TIR-2 pierde validez"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "A todo niño o niña con dos resultados positivos en TIR para tamizaje de fibrosis quística, debe tomarse las pruebas diagnósticas de iontoforesis"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "Diagnóstico confirmado de fibrosis quística: condición establecida cuando un recién nacido con tamizaje positivo presenta resultados elevados de electrolitos en sudor por clorimetría directa y/o indirecta, complementado por un estudio molecular que soporte el diagnóstico."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "Correcta: es la prueba confirmatoria.",
-  "No: puede ser normal al inicio.",
-  "No: evalúa la función del páncreas, no confirma la causa.",
-  "No: identifica gérmenes, no confirma la enfermedad."
+  "No: se miden cuando hay dos resultados elevados de tripsinógeno.",
+  "Correcta: un primer valor elevado exige una segunda medición.",
+  "No: el estudio molecular complementa el sudor elevado, no sigue a un solo valor.",
+  "No: después de la cuarta semana la segunda medición pierde validez."
  ]
 },
 {
@@ -8411,61 +8867,89 @@ MP_CONTENIDO.agregar({
  "tipo": "conducta",
  "topic": "Neonatología · Tamizaje neonatal: negativa de la familia",
  "difficulty": "dificil",
- "src": "udea_ped26",
- "vignette": "Los padres de un recién nacido <span class='hy'>no autorizan la muestra de talón</span>, aun después de explicarles sus beneficios. Según las memorias de la UdeA sobre el tamizaje en Colombia, ¿qué prima?",
+ "src": "res117_26",
+ "vignette": "Los padres de un recién nacido <span class='hy'>no autorizan la muestra de talón</span>, aun después de explicarles sus beneficios. ¿Qué debe hacer el médico según la norma colombiana?",
  "options": [
-  "La autonomía de los padres",
-  "La decisión de la aseguradora",
-  "El interés superior del niño",
-  "La ausencia de síntomas"
+  "Respetar la negativa y registrar el disentimiento",
+  "Registrar el disentimiento y tomar la muestra",
+  "Tomar la muestra si hay antecedentes familiares",
+  "Aplazar la toma hasta que los padres autoricen"
  ],
- "correct": 2,
- "whyCorrect": "El tamizaje es un derecho del recién nacido. El capítulo señala que, si el tutor legal niega el consentimiento, prima el interés superior del niño y se debería proceder.",
- "pearl": "La Ley 1980 de 2019 regula y amplía el tamizaje neonatal.",
+ "correct": 1,
+ "whyCorrect": "Si los representantes no aceptan el tamizaje, se actúa en garantía del interés superior del niño: el profesional de medicina lo realiza y deja en la historia clínica la información dada, el disentimiento y la decisión.",
+ "pearl": "El consentimiento sustituto informado para el tamizaje es escrito.",
  "trap": "Tratar el tamizaje como un examen opcional.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Lo que deberíamos saber sobre el tamizaje neonatal ampliado",
-   "texto": "prima el interés superior del niño y el personal de salud debería proceder con su realización"
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "la persona representante o representantes legales del niño o niña, no acepte la realización del tamizaje, se actuará en garantía al interés superior del niño o niña y en reconocimiento de los límites del consentimiento sustituto; en consecuencia, el profesional"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "de medicina realizará el tamizaje, tras dejar registro en la historia clínica del proceso de información brindado, la manifestación de disentimiento y, finalmente, la decisión de realización del tamizaje teniendo en cuenta el interés superior del niño o niña."
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "El Programa de Tamizaje Neonatal está dirigido a todos los recién nacidos"
+  },
+  {
+   "donde": "Resolución 117 de 2026, Anexo Técnico 1",
+   "texto": "la obligatoriedad del consentimiento informado escrito para el proceso de tamizaje neonatal"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: tiene límites frente a un derecho del niño.",
-  "No: la aseguradora debe garantizar la prueba.",
-  "Correcta: protege al niño de un daño evitable.",
-  "No: el tamizaje busca enfermedad antes de los síntomas."
+  "No: el disentimiento se registra, pero el tamizaje se realiza.",
+  "Correcta: prevalece el interés superior del niño.",
+  "No: el programa está dirigido a todos los recién nacidos.",
+  "No: ante la negativa, el profesional de medicina realiza el tamizaje."
  ]
 },
 {
  "id": "ped-c245",
  "tipo": "diagnostico",
- "topic": "Cardiología · Falla cardíaca: signos en el lactante",
+ "topic": "Cardiología · Falla cardíaca: clase funcional en el lactante",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Lactante de 3 meses que <span class='hy'>suda y se cansa al comer, con mala ganancia de peso</span>. Tiene taquipnea, soplo holosistólico y hepatomegalia. ¿Qué explica mejor el cuadro?",
+ "vignette": "Lactante de 3 meses con falla cardíaca. Cada vez que se alimenta <span class='hy'>suda profusamente y respira muy rápido</span>, y <span class='hy'>no ha ganado peso</span> en el último mes. ¿En qué clase de Ross está?",
  "options": [
-  "Bronquiolitis",
-  "Reflujo gastroesofágico",
-  "Alergia a la proteína de la leche",
-  "Falla cardíaca"
+  "Clase I",
+  "Clase II",
+  "Clase III",
+  "Clase IV"
  ],
- "correct": 3,
- "whyCorrect": "En los lactantes la falla cardíaca se manifiesta con dificultad para alimentarse, sudoración y falla en el crecimiento. El soplo y la hepatomegalia apoyan un cortocircuito de izquierda a derecha.",
- "pearl": "En niños mayores predominan la disnea de esfuerzo y el dolor abdominal.",
- "trap": "Atribuir la mala ganancia de peso a un problema digestivo.",
+ "correct": 2,
+ "whyCorrect": "En la escala de Ross, los bebés con retraso del crecimiento y taquipnea o diaforesis marcadas con la alimentación están en clase III.",
+ "pearl": "La escala NYHA se usa en adultos y en niños mayores de 6 años.",
+ "trap": "Llamar clase IV a unos síntomas que aparecen al alimentarse.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
-   "texto": "en lactantes predominan la dificultad para alimentarse, la diaforesis y fallo en el medro"
+   "donde": "Memorias de Pediatría UdeA 2026, Falla cardíaca aguda, tabla 1, columnas NYHA y Ross",
+   "texto": "Clase II Ligera limitación de la actividad física. Cómodo en reposo. La actividad física ordinaria produce fatiga, palpitaciones y disnea. Taquipnea leve o diaforesis con la alimentación."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Falla cardíaca aguda, tabla 1, columnas NYHA y Ross",
+   "texto": "Clase IV Incapacidad para realizar cualquier actividad física sin molestias. Los síntomas de insuficiencia cardíaca están presentes incluso en reposo. Síntomas en reposo, como taquipnea, retracciones, gruñidos y diaforesis"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Falla cardíaca aguda, tabla 1",
+   "texto": "La escala NYHA (1928) se usa tradicionalmente en adultos o en pacientes pediátricos mayores de 6 años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Falla cardíaca aguda, p. 225, columnas NYHA y Ross",
+   "texto": "Clase III Marcada limitación de la actividad física. Cómodo en reposo. Una actividad menor a la habitual causa fatiga, palpitaciones o disnea. Bebés con retraso del crecimiento y taquipnea o diaforesis marcadas con la alimentación"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Falla cardíaca aguda, tabla 1, columnas NYHA y Ross",
+   "texto": "Clase I Sin limitación de la actividad física. La actividad física ordinaria no causa fatiga excesiva, palpitaciones y disnea Sin limitaciones ni síntomas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es aguda, con sibilancias o crépitos.",
-  "No: no explica el soplo ni la hepatomegalia.",
-  "No: no explica el soplo ni la hepatomegalia.",
-  "Correcta: es la forma típica a esa edad."
+  "No: corresponde a no tener limitaciones ni síntomas.",
+  "No: la taquipnea o la diaforesis al comer son leves.",
+  "Correcta: signos marcados al comer con retraso del crecimiento.",
+  "No: los síntomas aparecen en reposo."
  ]
 },
 {
@@ -8476,58 +8960,90 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niño de 8 años con miocarditis y FEVI de 25 %. Tiene edema pulmonar, <span class='hy'>extremidades frías, oliguria y lactato elevado</span>. PA en el límite inferior normal. Ya recibe furosemida. ¿Qué agregas?",
  "options": [
-  "Bolo de cristaloides de 20 mL/kg",
-  "Un inotrópico como dobutamina",
-  "Propranolol",
-  "Digoxina oral"
+  "Dobutamina",
+  "Levosimendán",
+  "Adrenalina",
+  "Nitroprusiato"
  ],
- "correct": 1,
- "whyCorrect": "Está congestivo y con mala perfusión. En el bajo gasto con compromiso de órganos, la dobutamina o la milrinona son la primera línea.",
- "pearl": "La epinefrina se agrega si hay hipotensión o hipoperfusión refractaria.",
- "trap": "Dar líquidos por la oliguria en un paciente congestionado.",
+ "correct": 0,
+ "whyCorrect": "Está congestivo y mal perfundido, con bajo gasto y compromiso de órganos. La dobutamina y la milrinona son los inotrópicos de primera línea en ese escenario.",
+ "pearl": "La ventilación con presión positiva reduce la poscarga del ventrículo izquierdo.",
+ "trap": "Pasar a un fármaco de segunda línea antes de usar el de primera.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda, p. 227",
    "texto": "Indicados ante bajo gasto con compromiso de órgano blanco o choque cardiogénico"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda, p. 227",
+   "texto": "el uso concomitante con agentes inotrópicos generalmente es necesario"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda, p. 228",
+   "texto": "La ventilación con presión positiva adicionalmente reduce la poscarga ventricular izquierda"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda, p. 227",
+   "texto": "El milrinone inhibe las fosfodiesterasas miocárdicas y vasculares, lo que produce inotropismo, lusitropismo y una disminución de las resistencias arteriales sistémicas y pulmonares y La dobutamina es una catecolamina sintética que actúa principalmente sobre los receptores β1 del miocardio, promoviendo un aumento del inotropismo y el cronotropismo. Ambos son de primera línea ante un paciente con bajo gasto o choque cardiogénico"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "texto": "la epinefrina, sin embargo, se añade ante la presencia de hipotensión e hipoperfusión refractaria"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "texto": "En pacientes con falla cardiaca aguda que no tienen evidencia de hipotensión, especialmente en los que están cursando con edema pulmonar o sobrecarga de volumen. Los vasodilatadores como el nitroprusiato pueden ser usados siempre en combinación con diuréticos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Del diagnóstico a la estabilización: enfoque inicial de falla cardíaca aguda",
+   "texto": "El levosimendán es un agente sensibilizador de calcio que se pega a la troponina cardiaca C causando un cambio en la configuración de la tropomiosina llevando a un incremento en el inotropismo sin aumento en el consumo de oxígeno. La reducción de la poscarga ocurre a través de la vasodilatación periférica. Se debe considerar en pacientes que no responden a la terapia inotrópica de primera línea"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: empeora la congestión.",
-  "Correcta: mejora la contractilidad y la perfusión.",
-  "No: reduce la contractilidad en fase aguda.",
-  "No: no estabiliza el bajo gasto agudo."
+  "Correcta: inotrópico de primera línea en el bajo gasto.",
+  "No: se considera si no responde a la terapia inotrópica de primera línea.",
+  "No: se añade ante hipotensión e hipoperfusión refractarias.",
+  "No: es vasodilatador; lo primero que falta es apoyar la contractilidad."
  ]
 },
 {
  "id": "ped-c247",
- "tipo": "conducta",
+ "tipo": "diagnostico",
  "topic": "Cardiología · Deporte en niños: fiebre y competencia",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Futbolista de 14 años con <span class='hy'>fiebre de 38,6 °C y mialgias</span> desde ayer. Tiene una final hoy y quiere jugar. ¿Qué indicas?",
+ "vignette": "Futbolista de 14 años que anoche tuvo <span class='hy'>fiebre de 38,6 °C</span> y mialgias. Hoy, tras acetaminofén, está afebril y quiere jugar una final. Le dices que no, y su madre pregunta qué problema del corazón te preocupa. ¿Qué respondes?",
  "options": [
-  "Jugar si baja con acetaminofén",
-  "Jugar solo medio tiempo",
-  "No jugar hasta recuperarse",
-  "Jugar si el ECG es normal"
+  "Miocardiopatía hipertrófica",
+  "Endocarditis infecciosa",
+  "Miocarditis",
+  "Síndrome de QT largo"
  ],
  "correct": 2,
  "whyCorrect": "La fiebre puede ser manifestación de una miocarditis y aumenta el riesgo de golpe de calor. Se excluye del deporte hasta la recuperación.",
- "pearl": "Dolor torácico, palpitaciones o disnea después de una infección viral obligan a estudiar miocarditis.",
+ "pearl": "Las infecciones están entre las causas más frecuentes de restricción temporal del deporte.",
  "trap": "Autorizar el juego porque el antipirético bajó la temperatura.",
  "cita": [
   {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 153",
+   "texto": "Entre las causas más frecuentes de restricción temporal se encuentran las enfermedades infecciosas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 153",
+   "texto": "la hipertermia asociada a la fiebre eleva el riesgo de golpe de calor"
+  },
+  {
    "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
-   "texto": "Los niños y adolescentes con fiebre deben ser excluidos de la participación deportiva hasta su recuperación"
+   "texto": "Los niños y adolescentes con fiebre deben ser excluidos de la participación deportiva hasta su recuperación, ya que la fiebre puede ser manifestación de una miocarditis u otras infecciones que incrementan el riesgo de complicaciones graves durante el ejercicio"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el riesgo persiste aunque baje la fiebre.",
-  "No: el riesgo existe con cualquier esfuerzo intenso.",
-  "Correcta: previene complicaciones graves.",
-  "No: un ECG normal no descarta miocarditis."
+  "No: la fiebre orienta a una infección que puede afectar el miocardio.",
+  "No: ante esta fiebre, lo que hay que temer es la miocarditis.",
+  "Correcta: la fiebre puede ser su manifestación.",
+  "No: lo que la fiebre puede anunciar es una miocarditis."
  ]
 },
 {
@@ -8535,30 +9051,42 @@ MP_CONTENIDO.agregar({
  "tipo": "conducta",
  "topic": "Cardiología · Deporte en niños: patrón de preexcitación",
  "difficulty": "avanzada",
- "src": "udea_ped26",
- "vignette": "Nadadora de 13 años, asintomática. El ECG de tamizaje muestra <span class='hy'>PR corto y onda delta</span>. ¿Cuál es el abordaje de primera línea para definir su riesgo?",
+ "src": "aha_deporte25",
+ "vignette": "Nadadora de 13 años, <span class='hy'>asintomática</span>. El ECG de tamizaje muestra <span class='hy'>PR corto y onda delta</span>. ¿Cuál es la conducta?",
  "options": [
-  "Prueba de esfuerzo anual",
-  "Estudio electrofisiológico",
-  "Holter de 24 horas",
-  "Autorizar si sigue asintomática"
+  "Suspender el deporte y programar ablación",
+  "Suspender el deporte hasta definir el riesgo",
+  "Definir el riesgo mientras sigue entrenando",
+  "Autorizar el deporte y controlar con ECG anual"
  ],
- "correct": 1,
- "whyCorrect": "En atletas pediátricos con patrón de Wolff-Parkinson-White, las pruebas no invasivas tienen sensibilidad limitada para excluir vías de alto riesgo. El estudio electrofisiológico, con o sin ablación, es la primera línea.",
- "pearl": "El riesgo de paro súbito es relativamente mayor en atletas jóvenes.",
- "trap": "Creer que la ausencia de síntomas excluye el riesgo.",
+ "correct": 2,
+ "whyCorrect": "En el atleta asintomático con patrón de Wolff-Parkinson-White se hace historia, examen físico y ecocardiograma, y con cardiología del deporte y electrofisiología se decide en conjunto cómo estratificar el riesgo. No se restringe la competencia mientras se evalúa.",
+ "pearl": "La prueba de esfuerzo puede no excluir una vía de alto riesgo en jóvenes.",
+ "trap": "Restringir el deporte por el solo hallazgo del electrocardiograma.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
-   "texto": "Los estudios electrofisiológicos, con o sin ablación, deben ser la primera línea en el abordaje clínico en estos casos"
+   "donde": "AHA/ACC 2025, Wolff-Parkinson-White",
+   "texto": "Competitive athletes with WPW pattern on ECG should undergo a cardiac evaluation including physical examination, personal and family history, and echocardiogram."
+  },
+  {
+   "donde": "AHA/ACC 2025, Wolff-Parkinson-White",
+   "texto": "Asymptomatic competitive athletes with WPW pattern should be seen in consultation with sports cardiology and electrophysiology to discuss the options of noninvasive (exercise stress testing) or invasive risk stratification (electrophysiology study with or without catheter ablation) with SDM, which includes consideration of the age of the competitive athlete and the risks, benefits, and limitations of each modality."
+  },
+  {
+   "donde": "AHA/ACC 2025, Wolff-Parkinson-White",
+   "texto": "Competitive athletes with asymptomatic WPW pattern should not be restricted from competitive sports participation during the clinical evaluation process."
+  },
+  {
+   "donde": "AHA/ACC 2025, Wolff-Parkinson-White",
+   "texto": "noninvasive exercise testing lacks sensitivity and may not exclude the risk of rapidly conducted AF or SCA."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: puede no detectar una vía de alto riesgo.",
-  "Correcta: define el riesgo y permite tratar.",
-  "No: puede no detectar una vía de alto riesgo.",
-  "No: el paro puede ser la primera manifestación."
+  "No: sin síntomas, primero se estratifica el riesgo y no se restringe mientras tanto.",
+  "No: durante la evaluación no se requiere restringir la participación.",
+  "Correcta: se evalúa con cardiología del deporte y electrofisiología sin restringirla.",
+  "No: necesita ecocardiograma y valoración para estratificar el riesgo."
  ]
 },
 {
@@ -8567,29 +9095,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Deporte en niños: soplo dinámico",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Basquetbolista de 15 años con un síncope durante el ejercicio. Tiene un soplo sistólico que <span class='hy'>aumenta con la maniobra de Valsalva</span>. ¿Qué diagnóstico orienta?",
+ "vignette": "Basquetbolista de 15 años con un <span class='hy'>síncope durante el ejercicio</span> y un soplo sistólico que <span class='hy'>aumenta con la maniobra de Valsalva</span>. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Estenosis aórtica valvular",
-  "Soplo inocente",
-  "Comunicación interauricular",
+  "Anomalía congénita de una arteria coronaria",
+  "Miocardiopatía arritmogénica",
+  "Síndrome de QT largo",
   "Miocardiopatía hipertrófica"
  ],
  "correct": 3,
- "whyCorrect": "La maniobra de Valsalva reduce el volumen del ventrículo izquierdo y aumenta la obstrucción dinámica. El síncope de esfuerzo es un síntoma de alarma.",
- "pearl": "Se suspende el deporte y se pide ecocardiograma.",
- "trap": "Llamar inocente a un soplo con síncope de esfuerzo.",
+ "whyCorrect": "El soplo de la miocardiopatía hipertrófica puede aumentar con la maniobra de Valsalva, y el síncope durante el ejercicio es un síntoma de alarma.",
+ "pearl": "Las causas estructurales de muerte súbita suelen ser asintomáticas y cursar con examen físico normal.",
+ "trap": "Llamar inocente a un soplo en un joven con síncope de esfuerzo.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista",
    "texto": "La intensidad de los soplos asociados con la miocardiopatía hipertrófica puede aumentar con la maniobra de Valsalva"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 150",
+   "texto": "síncope de esfuerzo, disnea desproporcionada, dolor torácico o palpitaciones, pueden ser los primeros indicios de una enfermedad cardiovascular oculta"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 149",
+   "texto": "las principales causas de muerte súbita de origen cardiovascular estructural en general son asintomáticas y tienen examen físico normal"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 154",
+   "texto": "Las anomalías de las arterias coronarias son una causa común de muerte súbita en atletas, en parte, debido a las importantes limitaciones en la detección mediante la historia clínica, el examen físico y el ECG"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Tamizaje cardiovascular en el niño deportista, p. 154",
+   "texto": "El síndrome de QT largo (SQTL) es una canalopatía iónica caracterizada por la prolongación del intervalo QT en un ECG en reposo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el soplo disminuye con Valsalva.",
-  "No: no causa síncope de esfuerzo.",
-  "No: el soplo no aumenta con Valsalva.",
-  "Correcta: la obstrucción es dinámica."
+  "No: se detecta mal con la historia y el examen, y no explica este soplo.",
+  "No: el dato que orienta es el soplo que aumenta con Valsalva.",
+  "No: es una canalopatía que se reconoce por el QT prolongado en el ECG.",
+  "Correcta: su soplo puede aumentar con la maniobra de Valsalva."
  ]
 },
 {
@@ -8598,60 +9142,80 @@ MP_CONTENIDO.agregar({
  "topic": "Dermatología · Acné: inicio en edad inusual",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niña de <span class='hy'>5 años con comedones y pápulas en la cara</span>, olor axilar y crecimiento acelerado. ¿Qué haces?",
+ "vignette": "Niña de <span class='hy'>5 años</span> con comedones y pápulas en la cara, olor axilar y crecimiento acelerado. ¿Qué haces?",
  "options": [
-  "Adapaleno y control en 3 meses",
-  "Estudio de exceso de andrógenos",
-  "Cambio de dieta y observación",
-  "Doxiciclina oral por 8 semanas"
+  "Iniciar adapaleno y revisar en tres meses",
+  "Pedir testosterona libre y DHEA-S",
+  "Tratar con tópicos y estudiar si no responde",
+  "Pedir hemograma y enzimas hepáticas"
  ],
  "correct": 1,
- "whyCorrect": "El acné antes de los 7 años sugiere una causa endocrina, como hiperplasia suprarrenal o pubertad precoz. Los otros signos apoyan un exceso de andrógenos.",
- "pearl": "El estudio incluye testosterona, DHEA-S y edad ósea.",
+ "whyCorrect": "El acné antes de los 7 años sugiere una causa endocrina; se solicitan testosterona libre, DHEA-S, LH/FSH y perfil glucémico.",
+ "pearl": "Las pruebas de laboratorio no son de rutina en el acné.",
  "trap": "Tratar la piel y pasar por alto la causa hormonal.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría",
    "texto": "el acné antes de los 7 años sugiere causas endocrinas"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 162",
+   "texto": "En tales casos, se solicitan determinaciones de testosterona libre, DHEA-S, LH/FSH y perfil glucémico."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 162",
+   "texto": "Las pruebas de laboratorio no son de rutina, pero se justifican cuando"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 163",
+   "texto": "Requiere monitoreo de hemograma, colesterol total, triglicéridos, enzimas hepáticas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: trata la piel, pero omite la causa.",
-  "Correcta: busca una enfermedad endocrina.",
-  "No: hay signos de androgenización.",
-  "No: puede dañar los dientes a esa edad y omite la causa."
+  "No: antes de los 7 años hay que buscar una causa endocrina.",
+  "Correcta: estudia la causa endocrina que sugiere la edad.",
+  "No: la edad de inicio obliga a estudiarla desde la primera consulta.",
+  "No: esos controles son los del tratamiento con isotretinoína."
  ]
 },
 {
  "id": "ped-c251",
- "tipo": "conducta",
- "topic": "Dermatología · Acné: isotretinoína",
+ "tipo": "datos",
+ "topic": "Dermatología · Acné: dosis de isotretinoína",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Mujer de 17 años con <span class='hy'>acné noduloquístico y cicatrices</span>, sin respuesta a doxiciclina más adapaleno y peróxido de benzoilo. Vas a iniciar isotretinoína. ¿Qué es indispensable antes?",
+ "vignette": "Mujer de 17 años con <span class='hy'>acné noduloquístico</span> y cicatrices que no respondió a doxiciclina con adapaleno y peróxido de benzoilo. Tiene prueba de embarazo negativa y anticoncepción. ¿Con qué <span class='hy'>dosis inicial</span> de isotretinoína comienzas?",
  "options": [
-  "Biopsia de piel",
-  "Perfil androgénico",
-  "Prueba de embarazo negativa",
-  "Cultivo de las lesiones"
+  "0,05 a 0,1 mg/kg/día",
+  "0,3 a 0,5 mg/kg/día",
+  "0,8 a 1 mg/kg/día",
+  "1,5 a 2 mg/kg/día"
  ],
- "correct": 2,
- "whyCorrect": "La isotretinoína es teratogénica y está contraindicada en el embarazo. Se exige prueba negativa antes y durante el tratamiento, con anticoncepción eficaz.",
- "pearl": "También se vigilan triglicéridos y enzimas hepáticas.",
- "trap": "Limitarse a pedir el perfil lipídico.",
+ "correct": 1,
+ "whyCorrect": "La isotretinoína se inicia en 0,3 a 0,5 mg/kg/día, ajustable hasta 1 mg/kg/día, con una dosis total acumulada de 120 a 150 mg/kg.",
+ "pearl": "Está contraindicada en el embarazo; se vigilan hemograma, lípidos, enzimas hepáticas y pruebas de embarazo.",
+ "trap": "Empezar con la dosis máxima.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría",
-   "texto": "pruebas de embarazo antes y durante el tratamiento"
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 163",
+   "texto": "Dosis inicial: 0,3–0,5 mg/kg/día, ajustable hasta 1 mg/ kg/día. Duración total acumulada: 120–150 mg/kg."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 163",
+   "texto": "Requiere monitoreo de hemograma, colesterol total, triglicéridos, enzimas hepáticas y pruebas de embarazo antes y durante el tratamiento."
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Acné en pediatría, p. 163",
+   "texto": "Está estrictamente contraindicado en embarazo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: el diagnóstico es clínico.",
-  "No: se pide si hay signos de hiperandrogenismo.",
-  "Correcta: el fármaco es teratogénico.",
-  "No: no cambia el tratamiento."
+  "No: está por debajo de la dosis inicial.",
+  "Correcta: es la dosis de inicio, ajustable hasta 1 mg/kg/día.",
+  "No: hasta 1 mg/kg/día se llega con ajustes, no se empieza ahí.",
+  "No: supera el tope de 1 mg/kg/día."
  ]
 },
 {
@@ -8662,27 +9226,47 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Niña de 6 años, sexto día en UCI por sepsis. Desde ayer está <span class='hy'>quieta, no mira a sus padres ni toma sus juguetes; por momentos vuelve a responder</span>. Glucemia, electrolitos y tomografía normales. ¿Qué sospechas?",
  "options": [
-  "Depresión mayor",
+  "Trastorno depresivo",
   "Delirium hipoactivo",
-  "Reacción normal a la hospitalización",
-  "Estado vegetativo"
+  "Delirium mixto",
+  "Trastorno de ansiedad"
  ],
  "correct": 1,
  "whyCorrect": "El inicio agudo y la fluctuación de la atención y la conciencia definen el delirium. La forma hipoactiva se manifiesta con apatía y poco interés por el entorno.",
- "pearl": "Se confunde con sueño, tristeza o buena sedación.",
+ "pearl": "El delirium pediátrico está infradiagnosticado; en el niño crítico mayor de cinco años se puede confirmar con el pCAM-ICU.",
  "trap": "Buscar delirium solo en el niño agitado.",
  "cita": [
   {
-   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría",
-   "texto": "Niño que luce apático y con poco interés por su entorno"
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 114",
+   "texto": "el delirium se concibe como un estado de curso agudo y reversible, caracterizado por una alteración fluctuante de la atención, la consciencia y la cognición"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 114",
+   "texto": "Niño que fluctúa entre un estado hipoactivo e hiperactivo"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 120",
+   "texto": "trastornos del ánimo en los que la ansiedad y depresión son los más prevalentes"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 116",
+   "texto": "el delirium en pediatría sigue estando infradiagnosticado"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 116",
+   "texto": "el pCAM-ICU es el instrumento que ha sido validado para el diagnóstico del delirium pediátrico en niños críticamente enfermos que sean mayores de cinco años"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 114",
+   "texto": "Hipoactivo Niño que luce apático y con poco interés por su entorno"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: no fluctúa ni inicia en un día.",
-  "Correcta: es agudo, fluctuante y con apatía.",
-  "No: no altera la conciencia.",
-  "No: hay períodos de respuesta."
+  "No: el delirium es de curso agudo, con alteración fluctuante de la atención y la conciencia.",
+  "Correcta: apatía y poco interés por el entorno, de inicio agudo y fluctuante.",
+  "No: alterna con períodos hiperactivos, con agitación, que aquí no hay.",
+  "No: está entre los diferenciales, pero no explica la fluctuación de la conciencia."
  ]
 },
 {
@@ -8691,29 +9275,49 @@ MP_CONTENIDO.agregar({
  "topic": "Cuidado crítico · Delirium: sedante de elección",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niño de 5 años en ventilación mecánica que tuvo delirium con midazolam. El dolor está controlado, pero <span class='hy'>aún necesita sedación</span>. ¿Qué sedante prefieres?",
+ "vignette": "Niño de 5 años en ventilación mecánica que tuvo delirium con midazolam. El dolor está controlado, pero <span class='hy'>aún necesita sedación</span>. ¿Qué medicamento prefieres para sedarlo?",
  "options": [
-  "Lorazepam",
-  "Diazepam",
-  "Midazolam en dosis más alta",
-  "Dexmedetomidina"
+  "Lorazepam en infusión continua",
+  "Haloperidol en dosis programada",
+  "Dexmedetomidina en infusión",
+  "Quetiapina en dosis nocturna"
  ],
- "correct": 3,
- "whyCorrect": "La dexmedetomidina puede ayudar a prevenir y manejar el delirium en comparación con las benzodiacepinas, que lo favorecen.",
- "pearl": "Puede causar bradicardia e hipotensión.",
+ "correct": 2,
+ "whyCorrect": "Si el niño necesita sedación, se usa en primer lugar dexmedetomidina, que ayuda a prevenir y manejar el delirium frente a las benzodiacepinas.",
+ "pearl": "La medida inicial del delirium es tratar la causa y aplicar medidas no farmacológicas.",
  "trap": "Cambiar una benzodiacepina por otra.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría",
    "texto": "en caso de requerir sedación, se realice en primer lugar con dexmedetomidina"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 118",
+   "texto": "ha mostrado que puede ayudar a prevenir e incluso favorecer el manejo del delirium"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 120",
+   "texto": "tratando de disminuir el uso de benzodiacepinas, opioides y anticolinérgicos"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 118",
+   "texto": "Un medicamento comúnmente descrito es el haloperidol"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 118",
+   "texto": "Entre los más estudiado en población pediátrica se encuentran la olanzapina, risperidona y quetiapina"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Delirium en pediatría, p. 120",
+   "texto": "La medida inicial para el manejo del delirium es tratar la etiología"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es una benzodiacepina.",
-  "No: es una benzodiacepina.",
-  "No: puede empeorar el delirium.",
-  "Correcta: se asocia con menos delirium."
+  "No: es una benzodiacepina, cuyo uso conviene disminuir.",
+  "No: es un antipsicótico para síntomas del delirium, no para la sedación de primera elección.",
+  "Correcta: se asocia con menos delirium que las benzodiacepinas.",
+  "No: es un antipsicótico para síntomas del delirium, no para la sedación de primera elección."
  ]
 },
 {
@@ -8724,10 +9328,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_ped26",
  "vignette": "Lactante de <span class='hy'>3 meses</span> con dolor intenso posoperatorio. Vas a iniciar morfina intravenosa con monitorización. ¿Qué parte de la dosis calculada das al inicio?",
  "options": [
-  "Del 5 al 10 %",
+  "Del 10 al 20 %",
   "Del 25 al 50 %",
-  "Del 75 al 90 %",
-  "El 100 %"
+  "Del 60 al 75 %",
+  "Del 80 al 90 %"
  ],
  "correct": 1,
  "whyCorrect": "En menores de 6 meses los opioides tienen mayor vida media. La dosis inicial es de 25 a 50 % de la calculada y luego se titula.",
@@ -8737,14 +9341,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría",
    "texto": "en los menores de 6 meses los opioides tienen mayor vida media por lo que la dosis inicial debe ser del 25 al 50 % de la calculada"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 84",
+   "texto": "La dosis de los opioides se debe incrementar gradualmente hasta que sean eficaces, es decir, que proporcionen un alivio adecuado del dolor, con un grado aceptable de efectos colaterales"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Manejo multimodal del dolor agudo en pediatría, p. 85",
+   "texto": "La depresión respiratoria es poco probable cuando los opioides intravenosos se titulan cuidadosamente; sin embargo, siempre que se administren, se debe disponer de inmediato de equipo de reanimación y monitorización, así como del antagonista naloxona que es antídoto específico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: deja el dolor sin control.",
-  "Correcta: compensa la eliminación lenta.",
-  "No: aumenta el riesgo de depresión respiratoria.",
-  "No: aumenta el riesgo de depresión respiratoria."
+  "No: queda por debajo de la dosis inicial recomendada.",
+  "Correcta: en menores de 6 meses los opioides tienen mayor vida media.",
+  "No: supera la dosis inicial recomendada.",
+  "No: supera la dosis inicial recomendada."
  ]
 },
 {
@@ -8753,29 +9365,37 @@ MP_CONTENIDO.agregar({
  "topic": "Bioética · Donación de órganos: consentimiento en menores",
  "difficulty": "dificil",
  "src": "udea_ped26",
- "vignette": "Niño de 10 años con muerte encefálica confirmada por trauma. En vida no expresó ninguna opinión sobre donar. En Colombia, ¿qué se necesita para <span class='hy'>donar sus órganos</span>?",
+ "vignette": "Niño de <span class='hy'>10 años</span> con muerte encefálica confirmada tras un trauma. El equipo de trasplantes lo considera potencial donante. En Colombia, ¿qué se requiere para donar sus órganos?",
  "options": [
-  "Nada más: aplica la presunción legal",
-  "Autorización de los padres",
-  "Autorización del comité de ética",
-  "Orden de un juez"
+  "Aplicar la presunción legal de donación",
+  "Obtener el consentimiento de sus padres",
+  "Obtener el aval del comité de trasplantes",
+  "Pedir la autorización de Bienestar Familiar"
  ],
  "correct": 1,
- "whyCorrect": "La Ley 1805 de 2016 amplió la presunción legal de donación. En menores de edad se necesita el consentimiento de los padres o representantes legales.",
+ "whyCorrect": "La Ley 1805 de 2016 amplió la presunción legal de donación, pero en la población pediátrica exige el consentimiento de los padres o representantes legales.",
  "pearl": "El equipo que diagnostica la muerte encefálica no puede formar parte del programa de trasplantes.",
  "trap": "Aplicar a los niños la presunción legal de los adultos.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
-   "texto": "necesidad de consentimiento por parte de sus padres o representantes legales"
+   "texto": "ampliar la presunción legal de donación de componentes anatómicos cuando una persona durante su vida se ha abstenido de ejercer el derecho que tiene a oponerse a que de su cuerpo se extraigan órganos o tejidos luego de su fallecimiento, pero con la postura sobre la población pediátrica de la necesidad de consentimiento por parte de sus padres o representantes legales"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "La valoración debe ser realizada por dos o más médicos interdependientes, que no formen parte del programa de trasplantes"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría, p. 68",
+   "texto": "en el 2016 se sanciona la ley 1805"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la presunción no reemplaza el permiso en menores.",
-  "Correcta: es el requisito en población pediátrica.",
-  "No: no reemplaza a los padres.",
-  "No: no es el requisito habitual."
+  "No: en menores se necesita el consentimiento de padres o representantes.",
+  "Correcta: es el requisito en la población pediátrica.",
+  "No: la ley exige en menores el consentimiento de padres o representantes.",
+  "No: la ley exige en menores el consentimiento de padres o representantes."
  ]
 },
 {
@@ -8784,29 +9404,41 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Muerte encefálica: prerrequisitos",
  "difficulty": "avanzada",
  "src": "udea_ped26",
- "vignette": "Adolescente de 14 años en coma y sin reflejos del tallo tras un ahogamiento. Está hemodinámicamente estable. <span class='hy'>Temperatura central 30,5 °C</span>. ¿Qué haces antes de evaluar la muerte encefálica?",
+ "vignette": "Adolescente de 14 años en coma y <span class='hy'>sin reflejos del tallo</span> tras un ahogamiento. Está hemodinámicamente estable, con temperatura central de 30,5 °C. El equipo quiere determinar muerte encefálica. ¿Qué debe hacer primero?",
  "options": [
-  "Hacer la prueba de apnea ahora",
-  "Recalentar y luego evaluar",
-  "Declararla: no hay reflejos",
-  "Pedir solo electroencefalograma"
+  "Iniciar la prueba de apnea con preoxigenación",
+  "Recalentar y después hacer el examen clínico",
+  "Hacer el examen mientras se recalienta",
+  "Pedir un electroencefalograma como prueba de certeza"
  ],
  "correct": 1,
- "whyCorrect": "La hipotermia puede simular la muerte encefálica. En Colombia se exige temperatura central mayor de 32 °C, estabilidad, y excluir sedantes, relajantes y trastornos metabólicos.",
- "pearl": "La prueba de apnea es positiva si no respira con una PaCO₂ de 60 mmHg o un aumento de 20 mmHg.",
- "trap": "Declarar la muerte con un factor reversible presente.",
+ "whyCorrect": "La hipotermia es una condición reversible que simula la muerte encefálica. Debe descartarse antes de iniciar la evaluación, junto con intoxicaciones, sedantes, relajantes y trastornos metabólicos.",
+ "pearl": "La actividad motora de origen espinal no invalida el diagnóstico de muerte encefálica.",
+ "trap": "Examinar el tallo con un factor reversible presente.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
-   "texto": "Temperatura corporal central >32 °C"
+   "texto": "Como prerrequisitos antes de iniciar la evaluación de muerte encefálica el paciente debe tener"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "Ausencia de condiciones que la simulan, pero son reversibles: Alteraciones tóxicas exógenas, alteraciones metabólicas, trastornos hidroelectrolíticos, alteración por medicamentos o sustancias depresoras del sistema nervioso central, relajantes musculares o hipotermia"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "En el caso que no sea posible corroborar alguno de los siete signos establecidos debe aplicarse una prueba de certeza"
+  },
+  {
+   "donde": "Memorias de Pediatría UdeA 2026, Donación y trasplante de órganos en pediatría",
+   "texto": "La presencia de actividad motora de origen espinal espontáneo o inducida, no invalida el diagnóstico de la muerte encefálica"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la hipotermia invalida la evaluación.",
-  "Correcta: corrige un factor que la simula.",
-  "No: el coma puede ser reversible.",
-  "No: también se altera con la hipotermia."
+  "No: antes de evaluar hay que corregir la hipotermia.",
+  "Correcta: corrige una condición reversible que la simula.",
+  "No: la hipotermia se corrige antes de evaluar.",
+  "No: la prueba de certeza se usa si no se puede corroborar algún signo."
  ]
 },
 {

@@ -4624,25 +4624,37 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Mujer de 63 años, <span class='hy'>con útero</span>, sin bochornos. Tiene resequedad, ardor y dolor con las relaciones, sin mejoría tras 3 meses de lubricantes e hidratantes. La mucosa vaginal está pálida y delgada. No tiene contraindicación para hormonas. ¿Qué le ofreces?",
  "options": [
-  "Estrógeno oral más progestágeno",
-  "Estrógeno vaginal más progestágeno oral",
-  "Testosterona transdérmica",
-  "Estrógeno vaginal en dosis baja, solo"
+  "Estrógeno oral con progestágeno continuo",
+  "Estrógeno vaginal con progestágeno oral",
+  "Testosterona transdérmica en dosis baja",
+  "Estrógeno vaginal en dosis baja"
  ],
  "correct": 3,
- "whyCorrect": "Es el síndrome urogenital de la menopausia. El estrógeno vaginal en dosis baja casi no se absorbe, así que no necesita progestágeno, aunque la mujer tenga útero.",
+ "whyCorrect": "Es el síndrome urogenital de la menopausia. El estrógeno vaginal en dosis baja no tiene absorción sistémica significativa, así que no necesita progestágeno, aunque la mujer tenga útero.",
  "pearl": "En los casos leves se empieza con lubricantes e hidratantes vaginales.",
  "trap": "Agregar progestágeno por reflejo a toda mujer con útero que recibe estrógeno.",
  "cita": [
   {
    "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
    "texto": "la dosis es baja, no ocurre absorción hormonal sistémica significativa y por tanto no se requiere el uso concomitante de progestágenos en mujeres con útero"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "En mujeres con síntomas leves se recomiendan los lubricantes vaginales"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "puede hacerse una prueba con testosterona transdérmica"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "terapia hormonal es apropiada para el tratamiento de los síntomas vasomotores"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: la vía sistémica es para los síntomas vasomotores.",
-  "No: con dosis vaginal baja el progestágeno sobra.",
+  "No: la vía sistémica se usa para los síntomas vasomotores.",
+  "No: con dosis vaginal baja no se requiere el progestágeno.",
   "No: se considera para el deseo sexual hipoactivo.",
   "Correcta: trata la atrofia sin absorción sistémica significativa."
  ]
@@ -4657,7 +4669,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Terapia hormonal por vía oral",
   "Terapia hormonal por vía transdérmica",
-  "Evitar toda terapia hormonal por su riesgo",
+  "Un antidepresivo en dosis baja",
   "Estrógeno vaginal para los bochornos"
  ],
  "correct": 1,
@@ -4672,14 +4684,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
    "texto": "La terapia hormonal es apropiada para el tratamiento de los síntomas vasomotores en mujeres sanas al momento de la menopausia, dentro de 10 años de ésta y que sean menores de 60 años"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia, figura 1",
+   "texto": "Riesgo ECVA 5-10% o <5% pero ≥2 factores de riesgo"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "aquellas con contraindicaciones o que no deseen recibirla pueden tener beneficio con medicamentos no hormonales"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "no ocurre absorción hormonal sistémica significativa"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia, texto completo",
+   "texto": "No se recomienda usar terapia hormonal Edad ≥60 años o >10 años de iniciar menopausia o riesgo ECVA >10%"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia, texto completo",
+   "texto": "Puede considerar terapia hormonal Riesgo ECVA <5% (bajo riesgo) y ≤1 factor de riesgo ECVA"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: se reserva para riesgo menor de 5 % y máximo un factor de riesgo.",
   "Correcta: es la vía sugerida con riesgo de 5 a 10 %.",
-  "No: se desaconseja cuando el riesgo supera el 10 %.",
-  "No: no se absorbe lo suficiente para tratar los bochornos."
+  "No: los no hormonales son para quien no puede o no desea usar hormonas.",
+  "No: no tiene absorción sistémica significativa."
  ]
 },
 {
@@ -4698,14 +4730,30 @@ MP_CONTENIDO.agregar({
  "correct": 2,
  "whyCorrect": "Los intervalos de 60 días o más, con FSH mayor de 25 UI/L, corresponden a la transición menopáusica tardía.",
  "pearl": "La menopausia se define en retrospectiva, tras 12 meses seguidos sin menstruar.",
- "trap": "Diagnosticar menopausia por la FSH alta: en esta etapa es variable.",
+ "trap": "Diagnosticar menopausia solo por una FSH alta, sin esperar 12 meses sin menstruar.",
  "cita": [
   {
    "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
    "texto": "Durante la transición menopáusica tardía hay mayor variabilidad de los ciclos, siendo infrecuentes (≥60 días)"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "La ocurrencia de la menopausia natural se determina retrospectivamente después de 12 meses consecutivos de amenorrea"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "siendo infrecuentes (≥60 días), y la FSH en fase folicular temprana es >25 IU/L"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "En la etapa reproductiva tardía, cerca al inicio de la transición menopaúsica, los ciclos menstruales empiezan a ser más cortos (frecuentes)"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, pautas de salud en menopausia",
+   "texto": "Durante la transición menopáusica temprana aumenta la variabilidad en la duración de los ciclos menstruales con diferencias de 7 días o más entre ciclos consecutivos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: los ciclos se acortan y no hay pausas largas.",
   "No: los ciclos varían 7 días o más, sin llegar a 60 de separación.",
@@ -6523,8 +6571,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Erupción polimorfa del embarazo",
   "Penfigoide gestacional",
-  "Escabiosis",
-  "Colestasis intrahepática"
+  "Hepatitis por herpes",
+  "Colestasis intrahepática gestacional"
  ],
  "correct": 3,
  "whyCorrect": "El prurito nocturno que empieza en palmas y plantas, sin brote, orienta a colestasis intrahepática. Se confirma con ácidos biliares elevados.",
@@ -6534,13 +6582,37 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 15",
    "texto": "una de las características más relevantes es que es un prurito sin exantema, aunque pueden presentarse escoriaciones por rascado"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "este comienza en las plantas y palmas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "su elevación no es necesaria para el diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Una concentración elevada de ácidos biliares de 19 micromol/L o más durante el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 10",
+   "texto": "Se presenta con fiebre, aparición de vesículas características, dolor abdominal"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "Son pápulas, en ocasiones vesículas o lesiones en diana, muy pruriginosas, localizadas especialmente sobre las estrías"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "Inicia con un prurito muy intenso asociado a placas urticariformes o ampollosas tensas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: produce pápulas, sobre todo encima de las estrías.",
   "No: produce placas y ampollas tensas.",
-  "No: suele dar pápulas y surcos en los pliegues.",
+  "No: cursa con fiebre, vesículas y dolor abdominal.",
   "Correcta: hay prurito palmoplantar sin brote."
  ]
 },
@@ -6553,9 +6625,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Gestante de 33 semanas con prurito intenso en palmas y plantas, sin brote. ALT, bilirrubina y ecografía hepatobiliar son <span class='hy'>normales</span>. No toma medicamentos. ¿Qué examen pides para confirmar la sospecha?",
  "options": [
   "Ácidos biliares totales",
-  "Fosfatasa alcalina",
+  "Transaminasas en dos semanas",
   "Biopsia de piel",
-  "Anticuerpos antimitocondriales"
+  "Serología para hepatitis C"
  ],
  "correct": 0,
  "whyCorrect": "El diagnóstico se apoya en los ácidos biliares totales. Unas transaminasas normales no lo descartan.",
@@ -6565,14 +6637,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 15",
    "texto": "El aumento en los niveles de transaminasas se puede observar en la CIG, sin embargo, su elevación no es necesaria para el diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Una concentración elevada de ácidos biliares de 19 micromol/L o más durante el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "La histopatología de la piel es inespecífica"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Es importante tener en cuenta que la CIG es un diagnóstico de exclusión"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: son la prueba que apoya el diagnóstico.",
-  "No: la placenta también la eleva durante el embarazo.",
-  "No: es inespecífica en esta enfermedad.",
-  "No: estudia la colangitis biliar primaria."
+  "No: unas transaminasas normales no descartan la colestasis.",
+  "No: la histología es inespecífica en esta enfermedad.",
+  "No: ayuda a excluir otras causas, pero no confirma la colestasis."
  ]
 },
 {
@@ -6589,16 +6673,24 @@ MP_CONTENIDO.agregar({
   "A las 39 semanas"
  ],
  "correct": 1,
- "whyCorrect": "Con ácidos biliares de 100 µmol/L o más, el parto se programa a las 36 semanas, porque desde esa edad aumenta el riesgo de muerte fetal.",
- "pearl": "Entre las semanas 34 y 36 solo se considera con prurito intratable, muerte fetal previa por colestasis o empeoramiento hepático.",
+ "whyCorrect": "Con ácidos biliares de 100 µmol/L o más, el parto se programa a las 36 semanas, porque alrededor de esa edad el riesgo de muerte fetal aumenta de forma importante.",
+ "pearl": "Con 100 o más, antes de las 36 semanas solo se considera con prurito intratable, muerte fetal previa por colestasis o enfermedad hepática que empeora.",
  "trap": "Confiar en el monitoreo normal: la muerte fetal suele ser súbita.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 15",
    "texto": "Se recomienda la finalización de la gestación a las 36 semanas si los niveles totales de ácidos biliares son de 100"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "Se puede considerar la finalización de la gestación entre las semanas 34 y 36 en mujeres que presenten niveles de ácidos biliares totales de 100 mmol/L asociado a prurito materno insoportable e incesante que no mejora con farmacoterapia, antecedentes de muerte fetal antes de las 36 semanas de gestación debido a CIG con CIG recurrente en el embarazo actual y/o enfermedad hepática preexistente o aguda con evidencia clínica o de laboratorio de empeoramiento de la función hepática"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "ya que se cree que el mecanismo de la muerte fetal es un evento repentino y no un proceso vascular placentario crónico"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no tiene criterios para adelantarlo tanto.",
   "Correcta: es la edad indicada para ese valor.",
@@ -6612,11 +6704,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Colestasis del embarazo: sospecha sin confirmación",
  "difficulty": "avanzada",
  "src": "udea_gin24",
- "vignette": "Gestante de 35 semanas con prurito palmoplantar y ALT normal. Los <span class='hy'>ácidos biliares están pendientes</span>. El prurito cede en parte con emolientes y el bienestar fetal es normal. Un colega propone inducir el parto a las 36 semanas. ¿Qué haces?",
+ "vignette": "Gestante de 35 semanas con prurito palmoplantar y ALT normal. Los <span class='hy'>ácidos biliares están pendientes</span>. El prurito cede en parte con emolientes y el bienestar fetal es normal. ¿Qué haces?",
  "options": [
-  "Inducir a las 36 semanas sin esperar",
-  "Hacer cesárea a las 36 semanas",
-  "Esperar el resultado antes de decidir la fecha",
+  "Inducir el parto a las 36 semanas",
+  "Esperar nuevas transaminasas y fijar la fecha",
+  "Esperar el resultado antes de fijar la fecha",
   "Dar corticosteroide e inducir en 48 horas"
  ],
  "correct": 2,
@@ -6626,13 +6718,25 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 15",
-   "texto": "gestación en pacientes con diagnóstico clínico de CIG sin confirmación por laboratorio de niveles elevados de ácidos"
+   "texto": "su elevación no es necesaria para el diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "los resultados suelen estar disponibles en un plazo de 4 a 14 días"
+  },
+  {
+   "donde": "Memorias UdeA 2024, texto completo",
+   "texto": "No se recomienda la terminación del embarazo antes de las 37 semanas de gestación en pacientes con diagnóstico clínico de CIG sin confirmación por laboratorio de niveles elevados de ácidos biliares"
+  },
+  {
+   "donde": "Memorias UdeA 2024, texto completo",
+   "texto": "Se recomienda la finalización de la gestación a las 36 semanas si los niveles totales de ácidos biliares son de 100"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: añade prematuridad sin un diagnóstico confirmado.",
-  "No: la colestasis no obliga a hacer cesárea.",
+  "No: la fecha depende de los ácidos biliares, no de las transaminasas.",
   "Correcta: el nivel define el momento del parto.",
   "No: no hay indicación de parto inmediato."
  ]
@@ -6643,16 +6747,16 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Colestasis del embarazo: qué ofrece el ácido ursodesoxicólico",
  "difficulty": "residencia",
  "src": "udea_gin24",
- "vignette": "Le formulas ácido ursodesoxicólico a una gestante de 32 semanas con colestasis y <span class='hy'>ácidos biliares de 46 µmol/L</span>. Ella pregunta qué puede esperar del tratamiento. ¿Qué beneficio es el más realista?",
+ "vignette": "Le formulas ácido ursodesoxicólico a una gestante de 32 semanas con colestasis y <span class='hy'>ácidos biliares de 46 µmol/L</span>. Ella pregunta qué puede esperar del tratamiento. ¿Qué le respondes?",
  "options": [
-  "Menor riesgo de muerte fetal",
-  "Menor riesgo de parto prematuro",
-  "Curación antes del parto",
-  "Alivio leve del prurito"
+  "Una leve reducción del riesgo de muerte fetal",
+  "Un leve descenso de sus ácidos biliares",
+  "Algo menos de complicaciones perinatales",
+  "Una leve disminución del prurito"
  ],
  "correct": 3,
  "whyCorrect": "Puede aliviar un poco el prurito. En los ensayos no redujo los desenlaces perinatales adversos frente al placebo.",
- "pearl": "La dosis es de 10 a 15 mg/kg al día, repartida en 2 o 3 tomas.",
+ "pearl": "La dosis es de 10 a 15 mg/kg al día, que se puede repartir en 2 o 3 tomas.",
  "trap": "Aplazar el parto indicado porque la paciente ya recibe tratamiento.",
  "cita": [
   {
@@ -6661,14 +6765,22 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Memorias UdeA 2024, cap. 15",
-   "texto": "no se observa reducción en resultados perinatales adversos en mujeres que reciben prescripción de ácido"
+   "texto": "no existe evidencia que respalde el uso rutinario de tratamientos médicos para mejorar los niveles elevados de ácidos biliares maternos"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "10-15 mg/kg día, se puede dividir en 2 o 3 dosis diarias"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "La evidencia de ensayos controlados aleatorizados indica que no se observa reducción en resultados perinatales adversos en mujeres que reciben prescripción de ácido ursodesoxicólico (AUDC) en comparación con aquellas que reciben placebo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: no se ha demostrado ese efecto.",
-  "No: no se ha demostrado ese efecto.",
-  "No: la enfermedad se resuelve después del parto.",
+  "No: no hay evidencia de que el tratamiento mejore esos niveles.",
+  "No: no se observa reducción de los desenlaces perinatales adversos.",
   "Correcta: su objetivo es el síntoma materno."
  ]
 },
@@ -6693,9 +6805,37 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 14",
    "texto": "Son pápulas, en ocasiones vesículas o lesiones en diana, muy pruriginosas, localizadas especialmente sobre las estrías"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "No hay afectación del pronóstico de la madre o el feto"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "El tratamiento es sintomático, con corticosteroides tópicos, emolientes y antihistamínicos"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 15",
+   "texto": "prurito sin lesiones dermatológicas asociadas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "Afecta a primigestantes en el último trimestre de la gestación"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "que inicia en la zona periumbilical y posteriormente se extiende a todo el cuerpo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "placas urticariformes o ampollosas tensas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "placas eritematosas con borde pustuloso localizadas especialmente en zonas flexoras"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "Correcta: coincide la distribución y el momento.",
   "No: suele empezar alrededor del ombligo y forma ampollas.",
@@ -6712,7 +6852,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Gestante de 28 semanas con <span class='hy'>placas urticariformes y ampollas tensas que empezaron alrededor del ombligo</span>. La cara está respetada. La inmunofluorescencia directa muestra depósito lineal de C3 en la membrana basal. ¿Cuál es el diagnóstico?",
  "options": [
   "Erupción polimorfa del embarazo",
-  "Pénfigo vulgar",
+  "Erupción atópica del embarazo",
   "Penfigoide gestacional",
   "Impétigo herpetiforme"
  ],
@@ -6724,12 +6864,40 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 14",
    "texto": "que inicia en la zona periumbilical y posteriormente se extiende a todo el cuerpo, casi nunca afecta la cara"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "depósitos de C3 solos o en compañía de IgG en la zona de la membrana basal"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "recurre en el 95% de los embarazos siguientes"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "Hay una asociación clara con enfermedad de Graves"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "La inmunofluorescencia es negativa"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "pápulas escoriadas muy pruriginosas localizadas en las superficies extensoras"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "con signos histológicos de rascado y la inmunofluorescencia es negativa"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "placas eritematosas con borde pustuloso localizadas especialmente en zonas flexoras"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
   "No: su inmunofluorescencia es negativa.",
-  "No: da ampollas flácidas y depósito entre los queratinocitos.",
+  "No: da pápulas escoriadas y su inmunofluorescencia es negativa.",
   "Correcta: coinciden la clínica y la inmunofluorescencia.",
   "No: produce pústulas, no ampollas tensas."
  ]
@@ -6742,10 +6910,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Gestante de 27 semanas con <span class='hy'>penfigoide gestacional extenso</span> en tronco y extremidades, con ampollas nuevas cada día. No hay infección ni signos de enfermedad trofoblástica. ¿Qué tratamiento inicias?",
  "options": [
-  "Metotrexato oral",
+  "Azatioprina oral",
   "Prednisolona oral",
-  "Antihistamínico y emoliente",
-  "Colestiramina oral"
+  "Inducir el parto",
+  "Corticosteroide tópico y emoliente"
  ],
  "correct": 1,
  "whyCorrect": "El corticosteroide oral es el tratamiento de elección. Se inicia con 0,5 mg/kg al día y luego se reduce a la dosis mínima eficaz.",
@@ -6755,14 +6923,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 14",
    "texto": "El tratamiento de elección son los corticosteroides orales inicialmente 0,5 mg/kg/día"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 14",
+   "texto": "se exacerba en el momento del parto o en el postparto inmediato"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-30",
  "porOpcion": [
-  "No: es tóxico para el feto; se reserva para casos asociados a coriocarcinoma.",
+  "No: el tratamiento de elección son los corticosteroides orales.",
   "Correcta: controla la enfermedad extensa.",
-  "No: es insuficiente para una enfermedad extensa.",
-  "No: se usa en la colestasis."
+  "No: el penfigoide se exacerba en el parto y el posparto inmediato.",
+  "No: en el penfigoide la elección es el corticosteroide oral."
  ]
 },
 {
