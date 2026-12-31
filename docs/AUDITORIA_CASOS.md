@@ -190,3 +190,7 @@ el tema conserva el prefijo de la especialidad («Hematología · …»).
 Los hallazgos leves de pistas también se corrigen antes de cerrar, no se anotan como pendientes; y antes de
 cerrar se revisa que toda cifra de las explicaciones esté en la cita o el enunciado (la prueba solo mira los
 casos ya cerrados, así que hay que volver a correr `npm test` después de `bloque.js cerrar`).
+El contraste se hace con el texto completo, no con el resumen: en mi-c532 la tabla de CHEST 2022 clasifica
+la prótesis mitral mecánica sin factores de riesgo como riesgo moderado, al revés de lo que decía el curso,
+y eso no sale en el resumen. En las tablas «qué hay de nuevo» de las guías ESC, no confundir la columna de
+la versión anterior con la vigente.
