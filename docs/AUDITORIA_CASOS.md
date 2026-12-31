@@ -194,3 +194,10 @@ El contraste se hace con el texto completo, no con el resumen: en mi-c532 la tab
 la prótesis mitral mecánica sin factores de riesgo como riesgo moderado, al revés de lo que decía el curso,
 y eso no sale en el resumen. En las tablas «qué hay de nuevo» de las guías ESC, no confundir la columna de
 la versión anterior con la vigente.
+Fallos ya vistos (bloque 7): un enunciado que descarta solo una opción («sin inmunoterapia» frente a una
+encefalitis por inmunoterapia; paciente sin tratamiento frente a un efecto del fármaco; hemoglobina normal frente a
+transfusión); un caso que regala la respuesta de otro desde el enunciado («completó las 4 dosis», «inducción de
+cuatro fármacos», «remitir a un centro con soporte extracorpóreo»); tres opciones que empiezan igual y una sola
+distinta («Terminar…» tres veces y «No usarlo…» una); y un examen que pone la guía en duda («es razonable
+esperar» cuando la otra guía vigente no fija la cifra): se pregunta la conducta en la que ambas coinciden. Las
+tablas en PDF de dos columnas no dan citas literales con la extracción normal: se prueba con `pdftotext -raw`.

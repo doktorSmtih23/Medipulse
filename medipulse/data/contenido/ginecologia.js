@@ -11430,18 +11430,18 @@ MP_CONTENIDO.agregar({
 },
 {
  "id": "gin-c297",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Obstetricia · Paro cardiaco: acceso vascular",
  "difficulty": "basica",
  "src": "aha_esp25",
- "vignette": "Paro en una <span class='hy'>gestante a término</span> que no tiene ningún acceso vascular. ¿Cuál acceso es razonable intentar?",
+ "vignette": "Paro en una <span class='hy'>gestante a término</span> sin acceso vascular. El líder pide canalizar un miembro superior y no la pierna. ¿Cuál es la razón principal?",
  "options": [
-  "Vena femoral",
-  "Vena antecubital",
-  "Tibia proximal",
-  "Vena safena interna"
+  "El útero comprime la cava y frena el paso de los fármacos",
+  "La gestación diluye más los fármacos que van por la pierna",
+  "Las venas de la pierna se trombosan con más facilidad",
+  "Canalizar la pierna obliga a parar las compresiones"
  ],
- "correct": 1,
+ "correct": 0,
  "whyCorrect": "Es razonable usar las extremidades superiores: el útero puede obstruir el retorno de los fármacos puestos en las inferiores.",
  "pearl": "Aplica tanto al acceso venoso como al intraóseo.",
  "trap": "Canalizar en la pierna por costumbre.",
@@ -11457,10 +11457,10 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: está en un miembro inferior.",
-  "Correcta: es un acceso en miembro superior.",
-  "No: está en un miembro inferior.",
-  "No: está en un miembro inferior."
+  "Correcta: la compresión aortocava impide que lleguen a la circulación central.",
+  "No: la razón descrita es la compresión aortocava, no la dilución.",
+  "No: la razón descrita es la compresión aortocava, no la trombosis.",
+  "No: la razón descrita es la compresión aortocava, no las compresiones."
  ]
 },
 {
@@ -11478,7 +11478,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "Es razonable administrar calcio a la embarazada que entra en paro mientras recibe magnesio intravenoso.",
- "pearl": "Además se suspende la infusión de magnesio.",
+ "pearl": "El calcio puede mejorar la hemodinamia en la toxicidad por magnesio.",
  "trap": "Pasar por alto la toxicidad por magnesio como posible causa.",
  "cita": [
   {
@@ -11547,7 +11547,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Paro cardiaco: embolia de líquido amniótico",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "En pleno expulsivo aparecen disnea súbita, hipotensión y sangrado uterino profuso; sospechan embolia de líquido amniótico y la <span class='hy'>frecuencia cardiaca es de 128</span> por minuto. ¿Cuál de estas medidas no se recomienda?",
+ "vignette": "En pleno expulsivo aparecen disnea súbita, hipotensión, frecuencia cardiaca de 128 por minuto y sangrado uterino profuso; sospechan <span class='hy'>embolia de líquido amniótico</span>. ¿Cuál de estas medidas no se recomienda?",
  "options": [
   "Transfusión masiva balanceada",
   "Ácido tranexámico",
