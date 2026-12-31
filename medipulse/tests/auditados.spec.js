@@ -63,16 +63,24 @@ test("Hoy no sugiere una especialidad sin casos para practicar", async ({ page }
   r.sugeridas.forEach(s => expect(r.reales[s], s).toBeGreaterThan(0));
 });
 
+// Una especialidad que hoy no tiene ningún caso auditado (cambia con cada bloque que se audita).
+const sinAuditados = async page => {
+  const s = await page.evaluate(() => SPECS.find(e => !QUESTIONS_BANCO.some(q => q.specialty === e)));
+  expect(s, "ya no queda una especialidad sin auditados: armar la condición en la prueba").toBeTruthy();
+  return s;
+};
+
 test("en Practicar se pueden incluir los casos sin auditar, y los conteos dicen lo que hay", async ({ page }) => {
+  const vacia = await sinAuditados(page);
   await page.evaluate(() => go("banco"));
-  const casilla = page.locator("#qSinAud"), todas = page.locator('#qSpecs [data-sp=""] .cnt'), tox = page.locator('#qSpecs [data-sp="Toxicología"]');
+  const casilla = page.locator("#qSinAud"), todas = page.locator('#qSpecs [data-sp=""] .cnt'), sp = page.locator(`#qSpecs [data-sp="${vacia}"]`);
   await expect(casilla).not.toBeChecked();
   await expect(todas).toHaveText(String(AUDITADOS.length));
-  await expect(tox).toBeDisabled();
+  await expect(sp).toBeDisabled();
   await casilla.check();
   const total = await page.evaluate(() => QUESTIONS.length);
   await expect(todas).toHaveText(String(total));
-  await expect(tox).toBeEnabled();
+  await expect(sp).toBeEnabled();
   await page.reload();
   await page.evaluate(() => go("banco"));
   await expect(casilla).toBeChecked();
@@ -80,9 +88,10 @@ test("en Practicar se pueden incluir los casos sin auditar, y los conteos dicen 
 });
 
 test("una especialidad sin auditados que quedó elegida se puede quitar y explica por qué está vacía", async ({ page }) => {
-  await page.evaluate(() => { prac().specs = ["Toxicología"]; save(); go("banco"); });
+  const vacia = await sinAuditados(page);
+  await page.evaluate(s => { prac().specs = [s]; save(); go("banco"); }, vacia);
   await expect(page.locator("#qSinCasos")).toContainText("sin auditar");
-  await page.locator('#qSpecs [data-sp="Toxicología"]').click();
+  await page.locator(`#qSpecs [data-sp="${vacia}"]`).click();
   await expect(page.locator("#qSinCasos")).toHaveCount(0);
 });
 

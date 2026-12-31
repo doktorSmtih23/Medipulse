@@ -2330,216 +2330,250 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Infectología · Posexposición al VIH: profilaxis",
       "difficulty": "residencia",
-      "src": "gpc_vih_ad",
-      "vignette": "Enfermera de 31 años que se pinchó con la aguja usada en un paciente con VIH. Consulta <span class='hy'>30 horas después</span> del accidente. ¿Qué haces?",
+      "src": "via_vih24",
+      "vignette": "Enfermera de 31 años, con prueba de VIH negativa, que se pinchó con la aguja usada en un paciente con VIH sin resistencia conocida. Consulta <span class='hy'>30 horas después</span> del accidente. ¿Qué haces?",
       "options": [
-        "Iniciar ya dolutegravir + emtricitabina/tenofovir",
-        "Nada: la profilaxis solo sirve en las primeras 24 horas",
-        "Dar solo tenofovir/emtricitabina, sin un tercer fármaco",
-        "Iniciar zidovudina/lamivudina con lopinavir/ritonavir"
+        "Iniciar 3 antirretrovirales por 28 a 30 días",
+        "Pedir carga viral a la fuente y decidir después",
+        "Iniciar 3 antirretrovirales por 12 semanas",
+        "No dar profilaxis y hacer seguimiento con pruebas de VIH"
       ],
       "correct": 0,
-      "whyCorrect": "Está dentro de las 72 horas: se inicia cuanto antes un esquema de 3 medicamentos como DTG + FTC/TDF. La guía desaconseja la columna de zidovudina/lamivudina y el lopinavir/ritonavir por peor tolerancia y adherencia.",
-      "pearl": "Profilaxis posexposición: lo antes posible y nunca después de 72 horas, con 3 medicamentos.",
-      "trap": "Creer que pasadas 24 horas ya no sirve, o usar el viejo esquema AZT/3TC + LPV/r.",
+      "whyCorrect": "Está dentro de las 72 horas: se inicia cuanto antes una profilaxis de 3 medicamentos, con TDF/3TC/DTG como esquema de elección, por 28 a 30 días. Lo ideal es empezar en las primeras 2 horas, pero a las 30 horas todavía está indicada.",
+      "pearl": "Profilaxis posexposición: lo antes posible, nunca después de 72 horas y con 3 medicamentos.",
+      "trap": "Creer que a las 30 horas ya no sirve.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 5",
-          "texto": "La profilaxis debe iniciarse tan pronto como sea posible y nunca más allá de las 72 horas contadas a partir del momento de la exposición."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Prevención, profilaxis posexposición",
+          "texto": "El tratamiento profiláctico debe iniciarse tan pronto como sea posible y nunca más allá de las 72 horas contadas a partir del momento de la exposición."
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 6",
-          "texto": "No se recomienda usar esquemas basados en lamivudina/zidovudina (3TC/AZT) como columna vertebral o con lopinavir /ritonavir (LPV/r) o atazanavir (ATV) con o sin ritonavir como tercer medicamento para profilaxis post-exposición del VIH en adultos con exposición no ocupacional y ocupacional."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 2 (figura)",
+          "texto": "Ideal iniciar la profilaxis dentro de las 2 horas siguientes a la exposición"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 2 (figura)",
+          "texto": "Suministrar profilaxis basada en 3 medicamentos con uno de los siguientes esquemas antes de las 72 horas de ocurrida la exposición Régimen de elección TDF/3TC/DTG"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 2 (figura)",
+          "texto": "Regímenes alternativos: TDF/FTC/DTG, TDF/3TC/RAL, TDF/FTC/RAL, TDF/3TC/EVG/c, TDF/FTC/EVG/c, TDF/FTC/DRV/r"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 2 (figura)",
+          "texto": "Esta profilaxis se debe suministrar por 28 a 30 días"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: dentro de las 72 horas, cuanto antes, con 3 medicamentos como DTG + FTC/TDF.",
-        "No: la profilaxis se puede iniciar hasta las 72 horas; a las 30 todavía sirve.",
-        "No: la profilaxis posexposición usa tres fármacos activos, con dolutegravir como tercero.",
-        "No: la guía no recomienda la columna de zidovudina/lamivudina ni el lopinavir/ritonavir."
-      ],
-      "estado": "pendiente"
+        "Correcta: dentro de las 72 horas, 3 medicamentos por 28 a 30 días.",
+        "No: la profilaxis se inicia tan pronto como sea posible.",
+        "No: se suministra por 28 a 30 días.",
+        "No: se puede iniciar hasta las 72 horas; a las 30 todavía está indicada."
+      ]
     },
     {
       "id": "mi-c50",
       "tipo": "conducta",
       "topic": "Infectología · Inicio de la terapia antirretroviral",
       "difficulty": "basica",
-      "src": "gpc_vih_ad",
+      "src": "via_vih24",
       "vignette": "Hombre de 29 años, asintomático, con diagnóstico confirmado de VIH. Tiene <span class='hy'>CD4 de 480 células/mm³</span>. ¿Cuándo inicias la terapia antirretroviral?",
       "options": [
         "Cuando los CD4 bajen de 350 células/mm³",
         "Cuando aparezca una enfermedad definitoria de sida",
-        "Cuando los CD4 bajen de 200 células/mm³",
-        "Lo antes posible, en las 4 semanas siguientes"
+        "A los 6 meses, tras repetir los CD4",
+        "Desde el momento del diagnóstico"
       ],
       "correct": 3,
-      "whyCorrect": "La guía recomienda iniciar la terapia lo más pronto posible tras el diagnóstico, dentro de las 4 semanas, sin esperar a un umbral de CD4 ni a síntomas.",
-      "pearl": "El inicio del tratamiento no depende del recuento de CD4.",
-      "trap": "Esperar a que bajen los CD4, como en guías antiguas.",
+      "whyCorrect": "Confirmado el diagnóstico, el tratamiento se inicia lo más rápido posible: el inicio temprano va del diagnóstico a las cuatro semanas siguientes, sin esperar a un umbral de CD4 ni a síntomas.",
+      "pearl": "La terapia antirretroviral debe iniciarse desde el momento del diagnóstico.",
+      "trap": "Esperar a que bajen los CD4.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 10",
-          "texto": "Se recomienda iniciar el tratamiento antirretroviral en pacientes adolescentes y adultos (mayores de 18 años) que reciben diagnóstico de infección por VIH lo más pronto posible, dentro de las siguientes 4 semanas al diagnóstico."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmos de tratamiento de adultos",
+          "texto": "Una vez establecido el diagnóstico de infección por VIH, el tratamiento se debe iniciar lo más rápido posible y la persona debe ingresar a una atención integral."
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 5 (figura)",
+          "texto": "Inicio temprano: entre el momento del diagnóstico y cuatro semanas después del diagnóstico."
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Introducción",
+          "texto": "terapia antirretroviral (TAR) de por vida, que debe iniciarse desde el momento del diagnóstico"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: el inicio no depende del recuento de CD4.",
-        "No: no se espera a los síntomas; se inicia dentro de las 4 semanas del diagnóstico.",
-        "No: no se espera a un umbral de CD4.",
-        "Correcta: lo más pronto posible, dentro de las 4 semanas siguientes al diagnóstico."
-      ],
-      "estado": "pendiente"
+        "No: el inicio no espera un umbral de CD4.",
+        "No: no se espera a los síntomas; se inicia desde el diagnóstico.",
+        "No: se inicia lo más rápido posible; el inicio temprano va hasta las cuatro semanas.",
+        "Correcta: se inicia desde el momento del diagnóstico."
+      ]
     },
     {
       "id": "mi-c51",
       "tipo": "conducta",
       "topic": "Infectología · Esquema antirretroviral inicial",
       "difficulty": "dificil",
-      "src": "gpc_vih_ad",
-      "vignette": "Mujer de 34 años, sin tratamiento previo para VIH. Carga viral de <span class='hy'>720.000 copias/mL</span> y <span class='hy'>HLA-B*5701 positivo</span>. Función renal normal. ¿Qué esquema inicial eliges?",
+      "src": "via_vih24",
+      "vignette": "Mujer de 34 años, sin tratamiento previo para VIH, sin otras enfermedades ni medicamentos. Carga viral de 720.000 copias/mL y <span class='hy'>HLA-B*5701 positivo</span>. Función renal normal. ¿Qué esquema inicial eliges?",
       "options": [
-        "Dolutegravir/abacavir/lamivudina en una sola tableta",
-        "Dolutegravir más lamivudina, en terapia dual",
-        "Raltegravir con abacavir/lamivudina",
-        "Dolutegravir + tenofovir/emtricitabina"
+        "Dolutegravir + abacavir/lamivudina",
+        "Dolutegravir + lamivudina",
+        "Raltegravir + abacavir/lamivudina",
+        "Dolutegravir + tenofovir/lamivudina"
       ],
       "correct": 3,
-      "whyCorrect": "DTG + TDF/FTC es un régimen preferido. El HLA-B*5701 positivo descarta los esquemas con abacavir, y la terapia dual DTG + 3TC se evita con carga viral mayor de 500.000.",
-      "pearl": "Antes de usar abacavir se pide HLA-B*5701; la terapia dual no es para cargas virales muy altas.",
-      "trap": "Elegir la tableta única con abacavir sin mirar el HLA-B*5701.",
+      "whyCorrect": "Sin contraindicación para tenofovir ni dolutegravir, se inicia el régimen preferido: dolutegravir/tenofovir/lamivudina. El HLA-B*5701 positivo contraindica el abacavir, y la terapia dual con dolutegravir y lamivudina es para cuando el preferido está contraindicado.",
+      "pearl": "El abacavir está contraindicado en pacientes con HLA-B*5701 positivo.",
+      "trap": "Elegir el esquema con abacavir sin mirar el HLA-B*5701.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 12 (regímenes preferidos)",
-          "texto": "Dolutegravir (DTG) + tenofovir disoproxil fumarato (TDF) / emtricitabina (FTC)"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 10",
+          "texto": "En los casos en que el régimen anterior esté contraindicado se podrán utilizar las siguientes opciones: Otros regímenes preferidos Regímenes alternativos ● Dolutegravir (DTG) + tenofovir alafenamida"
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 12, nota",
-          "texto": "Evitar su uso como terapia inicial en pacientes que tengan carga viral mayor a 500.000"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 10, otros regímenes preferidos",
+          "texto": "● Dolutegravir (DTG) / lamivudina (3TC)"
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 41",
-          "texto": "Se recomienda realizar la determinación del HLA-B*5701 en toda persona viviendo con VIH antes del inicio de terapia antirretroviral que incluya abacavir."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 13",
+          "texto": "Opciones de preferencia de cambio de agentes antirretrovirales por presencia o riesgo de efectos adversos o toxicidad (GPC colombiana)"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 13, abacavir",
+          "texto": "Presencia de HLA-B*5701 Contraindicado en pacientes con HLA-B*5701 positivo. Sustituir con TDF o TAF en combinación con 3TC o FTC, o terapia dual con DTG/3TC."
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 5 (figura), rama «No»",
+          "texto": "¿Hay contraindicación para TDF y/o DTG? … Iniciar TDF/3TC/DTG"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: el HLA-B*5701 positivo descarta los esquemas con abacavir.",
-        "No: la terapia dual se evita con carga viral mayor de 500.000.",
-        "No: el HLA-B*5701 positivo descarta el abacavir.",
-        "Correcta: DTG + TDF/FTC: régimen preferido, sin abacavir y sin terapia dual."
-      ],
-      "estado": "pendiente"
+        "No: el HLA-B*5701 positivo contraindica el abacavir.",
+        "No: es para cuando el preferido está contraindicado; como cambio por abacavir aplica a quien ya lo recibe.",
+        "No: el HLA-B*5701 positivo contraindica el abacavir.",
+        "Correcta: es el régimen preferido y no hay contraindicación."
+      ]
     },
     {
       "id": "mi-c52",
       "tipo": "conducta",
       "topic": "Infectología · Pneumocystis: profilaxis en VIH",
       "difficulty": "dificil",
-      "src": "gpc_vih_ad",
+      "src": "via_vih24",
       "vignette": "Hombre de 40 años con VIH, recién ingresado al programa, con <span class='hy'>CD4 de 260 células/mm³ (16 %)</span> y <span class='hy'>candidiasis orofaríngea</span>. ¿Qué profilaxis indicas?",
       "options": [
         "Trimetoprim sulfametoxazol para Pneumocystis",
-        "Ninguna: los CD4 están por encima de 200",
-        "Fluconazol continuo para prevenir más candidiasis",
+        "Ninguna por ahora; repetir los CD4 en 6 meses",
+        "Fluconazol diario para Candida",
         "Azitromicina semanal para Mycobacterium avium"
       ],
       "correct": 0,
-      "whyCorrect": "La candidiasis orofaríngea es por sí sola criterio de profilaxis para Pneumocystis, aunque los CD4 pasen de 200. La profilaxis primaria de candidiasis no se recomienda, y la de MAC solo aplica con CD4 menores de 50 sin poder iniciar la terapia en 4 semanas.",
-      "pearl": "Profilaxis de Pneumocystis: CD4 < 200, CD4 < 14 %, candidiasis orofaríngea o cualquier enfermedad definitoria de sida.",
+      "whyCorrect": "La candidiasis orofaríngea es por sí sola criterio de profilaxis para Pneumocystis, aunque los CD4 pasen de 200. No se recomienda profilaxis para candidiasis, y la de MAC no aplica con CD4 de 260.",
+      "pearl": "Profilaxis de Pneumocystis: CD4 < 200, CD4 < 14 %, candidiasis orofaríngea o enfermedad definitoria de sida.",
       "trap": "Mirar solo el número de CD4 y olvidar la candidiasis orofaríngea.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 46",
-          "texto": "Se recomienda iniciar la profilaxis primaria para neumonía por Pneumocystis jirovecii con trimetoprim sulfametoxazol* y de manera opcional con dapsona* a toda persona que vive con VIH, incluyendo embarazadas, con o sin tratamiento antirretroviral y que tenga cualquiera de los siguientes criterios: - Recuento de CD4 menor de 200 células/ mm3. - Candidiasis orofaríngea."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 9 (figura)",
+          "texto": "Suministrar a toda persona que vive con VIH, (incluye embarazadas, con o sin TAR y que tenga cualquiera de los siguientes criterios: Recuento de CD 4 menor de 200 células/mm3. Candidiasis orofaríngea. Porcentaje de CD4 menos del 14%. Cualquier enfermedad definitoria de SIDA"
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 48",
-          "texto": "No se recomienda usar profilaxis primaria para candidiasis en personas que viven con VIH."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 9 (figura), notas",
+          "texto": "No se recomienda usar profilaxis para el complejo Mycobacterium avium (MAC) excepto en aquellas personas que por criterio clínico no se les pueda iniciar la TAR en un lapso de cuatro semanas y que tengan recuento de CD4 menor de 50 células/mm3."
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 14, candidiasis",
+          "texto": "Candidiasis No se recomienda profilaxis para candidiasis"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: la candidiasis orofaríngea sola ya indica profilaxis para Pneumocystis.",
-        "No: la candidiasis orofaríngea indica la profilaxis aunque los CD4 pasen de 200.",
-        "No: la profilaxis primaria de candidiasis no se recomienda.",
-        "No: la profilaxis de MAC aplica con CD4 menores de 50 sin poder iniciar la terapia en 4 semanas."
-      ],
-      "estado": "pendiente"
+        "Correcta: la candidiasis orofaríngea sola ya indica esta profilaxis.",
+        "No: la candidiasis orofaríngea la indica aunque los CD4 pasen de 200.",
+        "No: no se recomienda profilaxis para candidiasis.",
+        "No: la profilaxis de MAC se considera con CD4 menores de 50."
+      ]
     },
     {
       "id": "mi-c53",
       "tipo": "conducta",
       "topic": "Infectología · Criptococo: profilaxis en VIH",
       "difficulty": "residencia",
-      "src": "gpc_vih_ad",
-      "vignette": "Hombre de 36 años con VIH recién diagnosticado, sin síntomas neurológicos, con <span class='hy'>CD4 de 80 células/mm³</span>. Ya pediste el antígeno de criptococo en suero. Mientras llega el resultado, ¿qué haces?",
+      "src": "via_vih24",
+      "vignette": "Hombre de 36 años con VIH y CD4 de 80 células/mm³, sin síntomas neurológicos. Recibe fluconazol desde el día en que se le pidió el antígeno de criptococo en suero, que <span class='hy'>resulta negativo</span>. ¿Cuándo suspendes el fluconazol?",
       "options": [
-        "Punción lumbar de rutina antes de decidir",
-        "Anfotericina B más flucitosina por 2 semanas, desde ya",
-        "Fluconazol hasta tener el resultado",
-        "Nada hasta que aparezcan síntomas"
+        "Hoy mismo",
+        "Al superar 100 CD4",
+        "Al superar 200 CD4",
+        "Al iniciar antirretrovirales"
       ],
-      "correct": 2,
-      "whyCorrect": "Con CD4 menores de 100 se inicia profilaxis con fluconazol hasta tener el antígeno sérico; si es negativo, se suspende.",
-      "pearl": "Si el antígeno de criptococo es negativo, la profilaxis se suspende.",
-      "trap": "Esperar síntomas en un paciente con menos de 100 CD4.",
+      "correct": 0,
+      "whyCorrect": "Con CD4 menores de 100 la profilaxis se inicia y se suministra hasta tener el reporte del antígeno; si el resultado es negativo, se suspende.",
+      "pearl": "Antígeno de criptococo negativo: se suspende la profilaxis que se había iniciado a la espera del reporte.",
+      "trap": "Mantener el fluconazol porque los CD4 siguen bajos.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 42",
-          "texto": "Se sugiere que en personas que viven con VIH se inicie profilaxis para criptococo basado en fluconazol, o con itraconazol (en el caso de contraindicación al fluconazol) cuando se tenga un recuento de CD4 inferior a 100 células/mm 3, hasta tener el reporte de antígeno para criptococo en suero, si el resultado es negativo se deberá suspender la profilaxis."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 9 (figura)",
+          "texto": "Iniciar profilaxis basada en fluconazol. Iniciar profilaxis con itraconazol si hay contraindicación a fluconazol) cuando se tenga un recuento de CD4 inferior a 100 células/mm3. La profilaxis se debe iniciar y suministrar hasta tener el reporte de la prueba de antígeno. Si el resultado es negativo se deberá suspender la profilaxis."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: con CD4 menores de 100 se inicia fluconazol mientras llega el antígeno.",
-        "No: es el tratamiento de la meningitis criptocócica confirmada; aquí no hay síntomas ni antígeno positivo.",
-        "Correcta: con CD4 menores de 100, fluconazol hasta tener el antígeno sérico.",
-        "No: con menos de 100 CD4 no se esperan síntomas: profilaxis con fluconazol."
-      ],
-      "estado": "pendiente"
+        "Correcta: con antígeno negativo se suspende la profilaxis.",
+        "No: el resultado negativo la suspende, sin esperar a los CD4.",
+        "No: el resultado negativo la suspende, sin esperar a los CD4.",
+        "No: se suspende con el resultado negativo, no con el inicio antirretroviral."
+      ]
     },
     {
       "id": "mi-c54",
       "tipo": "conducta",
       "topic": "Infectología · Prevención del VIH: PrEP",
       "difficulty": "residencia",
-      "src": "gpc_vih_ad",
-      "vignette": "Hombre de 24 años, VIH negativo, con <span class='hy'>gonorrea hace 3 meses</span> y relaciones sin condón con parejas de estado desconocido. Pide algo para no infectarse. ¿Qué le ofreces?",
+      "src": "via_vih24",
+      "vignette": "Hombre de 24 años, VIH negativo, con función renal normal y sin osteoporosis. Tuvo <span class='hy'>gonorrea hace 3 meses</span> y tiene relaciones sin condón con parejas de estado desconocido. Pide algo para no infectarse. ¿Qué le ofreces?",
       "options": [
-        "Solo condón: la PrEP es para parejas serodiscordantes",
-        "Maraviroc diario como primera opción",
+        "Dolutegravir oral diario",
+        "Maraviroc oral diario",
         "Profilaxis posexposición cada vez que se exponga",
         "Emtricitabina/tenofovir, diaria o a demanda"
       ],
       "correct": 3,
-      "whyCorrect": "Tiene riesgo sustancial (ITS reciente y sexo sin condón con parejas de estado desconocido): se recomienda PrEP con FTC/TDF o FTC/TAF, diaria o a demanda según su preferencia. El maraviroc queda solo si las opciones recomendadas están contraindicadas.",
-      "pearl": "Una ITS reciente es criterio de riesgo sustancial para ofrecer PrEP.",
+      "whyCorrect": "Tiene riesgo sustancial (ITS en los últimos 6 meses y sexo sin condón con parejas de estado desconocido): se ofrece profilaxis preexposición con emtricitabina/tenofovir, diaria o a demanda según su perfil de riesgo y preferencias.",
+      "pearl": "Una ITS en los últimos 6 meses es criterio de riesgo sustancial para ofrecer PrEP.",
       "trap": "Limitar la PrEP a parejas serodiscordantes o usar maraviroc como primera línea.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 1",
-          "texto": "Se recomienda el uso de emtricitabina/tenofovir disoproxil fumarato (FTC/ TDF) diario o emtricitabina/tenofovir alafenamida (FTC/TAF) diario como medicamento para profilaxis preexposición de la infección por VIH en personas mayores de 12 años que se evalúen como de riesgo substancial de adquirir la infección por VIH."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 1 (figura)",
+          "texto": "El riesgo substancial se define como el hecho de haber presentado en los últimos 6 meses anteriores alguno de los siguientes comportamientos en personas de >12 años (incluye población gestante): Antecedentes de una infección de transmisión sexual. Historial de sexo transaccional. Tener relaciones sexuales sin condón con alguien cuyo estado de infección por el VIH sea desconocido o positivo."
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 1, observaciones",
-          "texto": "antecedentes de una infección de transmisión sexual aguda, historial de sexo transaccional, tener relaciones sexuales sin condón con alguien cuyo estado de infección por el VIH sea desconocido o positivo"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 1 (figura), notas",
+          "texto": "La evidencia de PrEP a demanda solo se ha valorado con TDF/FTC, por lo cual debe ser la opción seleccionada en caso de elegir esta opción de posología. La elección del uso diario o a demanda de PrEP debe basarse en el perfil de riesgo y preferencias de los usuarios."
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 4",
-          "texto": "Se recomienda el uso diario o a demanda de los medicamentos recomendados para profilaxis preexposición en personas que se evalúen como de riesgo substancial de infección por VIH de acuerdo con las preferencias del usuario."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 1 (figura)",
+          "texto": "Ofrecer profilaxis pre-exposición (PrEP) en el marco de la prevención combinada (tabla 2)"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 1 (figura), opción 1",
+          "texto": "TDF/3TC o TDF/FTC en población mayor de 12 años"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 1 (figura), opción 3",
+          "texto": "Cuando exista contraindicación en las dos primeras opciones, usar maraviroc o cabotegravir"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la PrEP es para quien tiene riesgo sustancial, no solo para parejas serodiscordantes.",
-        "No: el maraviroc queda solo si las opciones recomendadas están contraindicadas.",
-        "No: con riesgo sustancial y continuo se recomienda la PrEP.",
-        "Correcta: riesgo sustancial: FTC/TDF o FTC/TAF, diaria o a demanda según su preferencia."
-      ],
-      "estado": "pendiente"
+        "No: la profilaxis preexposición oral se hace con TDF/3TC o TDF/FTC.",
+        "No: el maraviroc es para cuando las primeras opciones están contraindicadas.",
+        "No: con riesgo sustancial se ofrece profilaxis preexposición.",
+        "Correcta: riesgo sustancial: TDF/FTC, diaria o a demanda."
+      ]
     },
     {
       "id": "mi-c55",

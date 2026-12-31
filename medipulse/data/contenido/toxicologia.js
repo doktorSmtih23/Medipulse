@@ -886,36 +886,43 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Serpientes y alacranes · Accidente ofídico Bothrópico: dosis del antiveneno según gravedad",
       "difficulty": "residencia",
-      "src": "minsalud_tox_ofidico",
-      "vignette": "Hombre de 32 años, con peso corporal elevado, es mordido en el pie por una serpiente del género Bothrops. A las pocas horas presenta edema progresivo del miembro con hemorragia local y <span class='hy'>tiempos de coagulación aumentados en un 50%</span> (envenenamiento sistémico moderado). Un interno propone calcular la dosis de suero antiofídico en mg/kg, como con cualquier otro fármaco. ¿Es correcta esta conducta?",
+      "src": "udea_antiven25",
+      "vignette": "Hombre de 32 años, de 110 kg, mordido en el pie por una serpiente mapaná (Bothrops). Tiene <span class='hy'>edema de dos segmentos de la extremidad, flictenas hemorrágicas y coagulación prolongada</span>. ¿Cómo defines el número de viales de suero antiofídico?",
       "options": [
-        "Sí, la dosis de antiveneno se calcula por mg/kg según el peso del paciente",
-        "No, primero debe administrarse la dosis máxima sin importar la gravedad del cuadro",
-        "No: la dosis se determina según la gravedad del envenenamiento, no según el peso",
-        "Sí, pero solo si el paciente pesa más de 80 kg"
+        "Por la gravedad y el peso",
+        "Por la gravedad y la edad",
+        "Por la gravedad y la región",
+        "Por la gravedad y el fabricante"
       ],
-      "correct": 2,
-      "whyCorrect": "La dosis de suero antiofídico neutraliza una cantidad de veneno ya inoculado, no se ajusta al peso corporal del paciente. La guía clasifica la gravedad del envenenamiento (ausente, leve, moderado, severo según el edema, la hemorragia y el grado de alteración de los tiempos de coagulación) y fija la dosis mínima necesaria de viales según esa gravedad: para un cuadro sistémico moderado, de 7 a 12 viales por vía endovenosa.",
-      "pearl": "La dosis de antiveneno se define por la gravedad del envenenamiento (según la tabla de viales), no por el peso ni la edad del paciente: un niño y un adulto con el mismo grado de envenenamiento reciben la misma dosis.",
-      "trap": "Calcular la dosis de antiveneno en mg/kg como si fuera un fármaco convencional, cuando la dosis real depende de la gravedad clínica del envenenamiento, no del peso corporal.",
+      "correct": 3,
+      "whyCorrect": "La dosificación depende del tipo de accidente y de su gravedad, igual en niños que en adultos, y del fabricante del antiveneno: los sueros no neutralizan la misma cantidad de veneno.",
+      "pearl": "En el accidente bothrópico los viales van por gravedad y fabricante; en el elapídico, con suero del INS, por región.",
+      "trap": "Calcular el antiveneno por el peso.",
       "cita": [
         {
-          "donde": "Ayerbe S., Guías para el Manejo de Urgencias Toxicológicas, cap. Accidente Ofídico Bothrópico",
-          "texto": "Dosis inicial: dependiente de la severidad del caso y el tipo de antiveneno disponible."
+          "donde": "Uso de antivenenos en pediatría (curso UdeA 2025), dosificación",
+          "texto": "Las indicaciones de dosificación dependen tanto del tipo de accidente como de la clasificación de la gravedad, independientemente de que se trate de un paciente pediátrico o adulto"
         },
         {
-          "donde": "Ayerbe S., Guías para el Manejo de Urgencias Toxicológicas, Tabla 56. Dosis mínima necesaria de SAO Monovalente Bothrópico o Polivalente Bothrópico-Crotálico según severidad del cuadro tóxico en el Accidente Bothrópico",
-          "texto": "Sistémico Leve: 4 a 6 Viales por vía endovenosa. Sistémico Moderado: 7 a 12 viales por vía endovenosa. Sistémico Severo: 13 a 20 viales por vía endovenosa."
+          "donde": "Uso de antivenenos en pediatría (curso UdeA 2025), mensajes indispensables",
+          "texto": "El accidente ofídico bothrópico, lachésico y crotálico se trata con el suero antiviperino polivalente que puede proceder del INS, del Instituto Clodomiro Picado o de los laboratorios Bioclón y Probiol. Su dosificación dependerá de la gravedad del accidente y del fabricante del antiveneno."
+        },
+        {
+          "donde": "Uso de antivenenos en pediatría (curso UdeA 2025), antivenenos disponibles",
+          "texto": "El suero antiofídico antiviperino polivalente del Instituto Clodomiro Picado y del laboratorio Probiol también son de segunda generación, sólo que neutralizan una menor cantidad de veneno por cada 10 mL."
+        },
+        {
+          "donde": "Uso de antivenenos en pediatría (curso UdeA 2025), mensajes indispensables",
+          "texto": "El accidente ofídico elapídico básicamente se trata con el suero anticoral polivalente del INS. Su dosificación dependerá del área geográfica en la que ocurra el accidente, independientemente de la gravedad."
         }
       ],
-      "verificado": "2026-12-14",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la dosis no se calcula en mg/kg; depende de la gravedad del envenenamiento.",
-        "No: la dosis inicial corresponde a la gravedad del caso, no siempre a la dosis máxima.",
-        "Correcta: para envenenamiento sistémico moderado, la dosis es de 7 a 12 viales.",
-        "No: el peso corporal del paciente no modifica la dosis de antiveneno según esta guía."
-      ],
-      "estado": "pendiente"
+        "No: el segundo criterio es el fabricante, no el peso.",
+        "No: es la misma regla en niños y en adultos.",
+        "No: la región define la dosis en el accidente elapídico, no en este.",
+        "Correcta: gravedad del accidente y fabricante del antiveneno."
+      ]
     },
 {
  "id": "tox-c27",
