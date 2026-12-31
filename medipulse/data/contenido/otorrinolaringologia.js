@@ -252,7 +252,8 @@ MP_CONTENIDO.agregar({
         "No: la persistencia debe durar al menos 10 días sin mejoría; a los 6 días aún no se cumple ese criterio.",
         "Correcta: el empeoramiento tras la mejoría de un catarro de 5 a 6 días («doble empeoramiento») es uno de los 2 patrones que definen la ABRS.",
         "No: la actualización ya no reconoce la fiebre alta de inicio, aislada, como un patrón diagnóstico formal de ABRS."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c06",
@@ -287,25 +288,26 @@ MP_CONTENIDO.agregar({
         "Correcta: en el adulto sano sin factores de riesgo de resistencia, se prefiere amoxicilina sola.",
         "No: los macrólidos no se recomiendan para la terapia inicial de la ABRS.",
         "No: el trimetoprim-sulfametoxazol tampoco se recomienda para la terapia inicial de la ABRS."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c07",
-      "tipo": "diagnostico",
+      "tipo": "datos",
       "topic": "Otorrinolaringología · Faringoamigdalitis: sistema de puntuación clínica para decidir a quién hacer la prueba",
       "difficulty": "residencia",
       "src": "idsa_gasfar25",
-      "vignette": "Adulto con dolor de garganta. En la evaluación con un sistema de puntuación clínica (exudado amigdalino, adenopatía cervical anterior dolorosa, temperatura oral mayor de 38,3 °C y ausencia de tos) cumple exactamente <span class='hy'>1 de los 4 criterios</span>. ¿Qué recomienda la guía sobre el uso de estos sistemas de puntuación, y qué indica aproximadamente el puntaje de este paciente?",
+      "vignette": "Adulto con dolor de garganta. Aplicas un modelo clínico de 4 criterios (exudado amigdalino, adenopatía cervical anterior dolorosa, temperatura oral mayor de 38,3 °C y exudado faríngeo) y cumple <span class='hy'>1 de los 4</span>. Según ese modelo, ¿qué probabilidad de estreptococo del grupo A tiene?",
       "options": [
-        "La guía recomienda en contra de cualquier sistema de puntuación por falta de evidencia; debe guiarse solo por juicio clínico",
-        "Se sugiere usar un sistema de puntuación clínica para decidir a quién testear; con 1 criterio, la probabilidad de cultivo positivo es de alrededor del 6,5 %",
-        "El puntaje ya es diagnóstico con 1 criterio; debe iniciarse antibiótico empírico sin hacer ninguna prueba",
-        "Los sistemas de puntuación solo sirven en niños; en adultos no hay evidencia que los respalde"
+        "2,5 %",
+        "6,5 %",
+        "15 %",
+        "32 %"
       ],
       "correct": 1,
-      "whyCorrect": "La guía sugiere (recomendación condicional, certeza muy baja de la evidencia) usar un sistema de puntuación clínica para decidir a quién hacer la prueba de estreptococo del grupo A, porque ayuda sobre todo a identificar a los pacientes con baja probabilidad, en quienes la prueba diagnóstica probablemente no aporte. En el estudio en adultos que cita la guía, la probabilidad de un cultivo de garganta positivo fue de 2,5 % sin ningún criterio, 6,5 % con 1 criterio, 15 % con 2, 32 % con 3 y 55,7 % con los 4.",
-      "pearl": "Faringoamigdalitis: se sugiere un sistema de puntuación clínica para decidir a quién testear. Con 1 de 4 criterios, la probabilidad de cultivo positivo es de ~6,5 %.",
-      "trap": "Tratar el puntaje bajo como diagnóstico y dar antibiótico sin prueba, o descartar de entrada el uso de sistemas de puntuación en adultos.",
+      "whyCorrect": "En el estudio en adultos que cita la guía, la probabilidad fue 2,5 % sin criterios, 6,5 % con uno, 15 % con dos, 32 % con tres y 55,7 % con los cuatro.",
+      "pearl": "El puntaje clínico sirve sobre todo para reconocer a quien tiene baja probabilidad y no se beneficia de la prueba.",
+      "trap": "Tomar el puntaje como diagnóstico y dar antibiótico sin confirmar.",
       "cita": [
         {
           "donde": "Linder JA, Watson ME, Wessels MR, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.",
@@ -314,14 +316,22 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Linder JA, Watson ME, Wessels MR, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.",
           "texto": "The probability of GAS was 2.5% with no criteria present, 6.5% with 1 criterion, 15% with 2 criteria, 32% with 3 criteria, and 55.7% with 4 criteria."
+        },
+        {
+          "donde": "IDSA 2025, guideline on group A streptococcal pharyngitis, clinical scoring systems",
+          "texto": "using a predictive model based on 4 clinical criteria: tonsillar exudates, swollen tender anterior cervical nodes, oral temperature >101°F (>38.3°C), and pharyngeal exudates"
+        },
+        {
+          "donde": "IDSA 2025, guideline on group A streptococcal pharyngitis, clinical scoring systems",
+          "texto": "Clinical scoring systems are most helpful in identifying patients with low probability of GAS pharyngitis, in whom further evaluation by diagnostic testing is unlikely to be helpful"
         }
       ],
-      "verificado": "2026-12-21",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la guía sugiere usar un sistema de puntuación clínica; no recomienda en contra de ellos.",
-        "Correcta: la guía sugiere usar un sistema de puntuación; con 1 criterio, la probabilidad de cultivo positivo es de ~6,5 %.",
-        "No: 1 criterio corresponde a baja probabilidad (~6,5 %); no es diagnóstico ni amerita antibiótico sin prueba.",
-        "No: la recomendación de usar un sistema de puntuación aplica tanto a niños como a adultos."
+        "No: corresponde a no cumplir ningún criterio.",
+        "Correcta: es la cifra reportada con 1 criterio.",
+        "No: corresponde a 2 criterios.",
+        "No: corresponde a 3 criterios."
       ]
     },
     {
@@ -330,15 +340,15 @@ MP_CONTENIDO.agregar({
       "topic": "Otorrinolaringología · Faringoamigdalitis: cuándo igual probar aunque el puntaje clínico sea bajo",
       "difficulty": "basica",
       "src": "idsa_gasfar25",
-      "vignette": "Adolescente con dolor de garganta y un puntaje clínico bajo (solo 1 de 4 criterios). Convive con una persona a la que <span class='hy'>le diagnosticaron infección por estreptococo del grupo A esta semana</span>. ¿Qué recomienda la guía para este paciente?",
+      "vignette": "Adolescente con dolor de garganta y un puntaje clínico bajo (1 de 4 criterios). Convive con una persona a la que <span class='hy'>le diagnosticaron infección por estreptococo del grupo A esta semana</span>. ¿Qué haces?",
       "options": [
-        "No probar: el puntaje clínico bajo no tiene excepciones en esta guía",
-        "Probar solo si en los próximos días el paciente desarrolla fiebre",
-        "Dar antibiótico empírico sin hacer ninguna prueba, por el contacto reciente",
-        "Considerar fuertemente probar de todas formas: es un paciente de alto riesgo"
+        "Manejarlo como viral sin hacer la prueba",
+        "Esperar a que tenga fiebre para probar",
+        "Dar antibiótico sin hacer la prueba",
+        "Hacer la prueba de estreptococo ahora"
       ],
       "correct": 3,
-      "whyCorrect": "La guía señala que los pacientes de alto riesgo deben ser considerados fuertemente para la prueba aunque su puntaje clínico sea bajo. Entre los ejemplos de alto riesgo están la exposición domiciliaria reciente a estreptococo del grupo A (como vivir con alguien recién diagnosticado), un antecedente de fiebre reumática, o signos de una complicación local o sistémica (absceso periamigdalino o retrofaríngeo, escarlatina, síndrome de choque tóxico).",
+      "whyCorrect": "Los pacientes de alto riesgo deben considerarse para la prueba aunque su puntaje sea bajo: exposición en casa al estreptococo del grupo A, fiebre reumática previa o signos de una complicación local o sistémica.",
       "pearl": "Puntaje clínico bajo no es excusa para no testear en pacientes de alto riesgo: exposición domiciliaria reciente, fiebre reumática previa, o signos de complicación.",
       "trap": "Aplicar la regla del puntaje bajo de forma rígida, sin considerar la exposición domiciliaria reciente como motivo para igual hacer la prueba.",
       "cita": [
@@ -347,12 +357,12 @@ MP_CONTENIDO.agregar({
           "texto": "High-risk individuals should be strongly considered for testing even if their clinical scores are low. Examples of high-risk individuals include those presenting with sore throat who have had household exposure to GAS (eg, living or sleeping in the same indoor shared space as a person diagnosed with GAS infection), a history of a previous rheumatic fever diagnosis, or symptoms or signs suggestive of complicated local or systemic GAS infection (eg, peritonsillar or retropharyngeal abscess, scarlet fever, and/or toxic shock syndrome)."
         }
       ],
-      "verificado": "2026-12-21",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la guía señala excepciones de alto riesgo en las que igual se debe considerar fuertemente la prueba.",
-        "No: la indicación de probar en un paciente de alto riesgo no depende de que aparezca fiebre después.",
-        "No: el contacto reciente es motivo para probar, no para tratar sin ninguna prueba.",
-        "Correcta: la exposición domiciliaria reciente a estreptococo del grupo A es un ejemplo de alto riesgo que amerita probar aunque el puntaje sea bajo."
+        "No: el contacto en casa lo hace de alto riesgo.",
+        "No: la exposición ya justifica la prueba, sin esperar otros signos.",
+        "No: el contacto es motivo para probar, no para tratar sin confirmar.",
+        "Correcta: el contacto en casa lo hace de alto riesgo aunque el puntaje sea bajo."
       ]
     },
 {
@@ -379,15 +389,28 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
    "texto": "In patients with AR, we suggest using INCS over INAH"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte I (tratamientos intranasales)",
+   "texto": "we suggest using a fixed combination of an INAH+INCS over an INAH alone"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte I (tratamientos intranasales)",
+   "texto": "Adding an intranasal decongestant to an INCS does not result in an increase in efficacy but is associated with a higher risk of adverse events"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "we suggest using INCS over second‐generation OAH, and second‐generation OAH over LTRA or OcAH",
+   "fuente": "aria26o"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
   "No: el corticoide es preferible al antihistamínico nasal solo.",
   "No: sumarlo no aumenta la eficacia y eleva el riesgo.",
   "Correcta: combinación fija.",
-  "No: es inferior a las opciones nasales."
+  "No: el antileucotrieno es inferior al corticoide intranasal que ya usa."
  ]
 },
 {
@@ -414,14 +437,23 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte I, tratamientos intranasales",
    "texto": "In patients with AR, we recommend using INCS over no treatment"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte I (tratamientos intranasales)",
+   "texto": "Decongestants display a trivial effect on nasal and ocular symptoms and are associated with an increased risk of adverse events"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "we suggest that clinicians do not administer and patients do not use oral decongestants regularly",
+   "fuente": "aria26o"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
-  "No: mantiene el uso prolongado.",
-  "No: empeora el problema.",
-  "No: los descongestionantes orales no se recomiendan de forma regular.",
+  "No: mantiene el descongestionante más allá de los 5 días.",
+  "No: aumenta la exposición a un fármaco que no debe usarse a largo plazo.",
+  "No: los descongestionantes orales tampoco se recomiendan de forma regular.",
   "Correcta: suspender y tratar la inflamación."
  ]
 },
@@ -433,27 +465,40 @@ MP_CONTENIDO.agregar({
  "vignette": "Conductor de transporte público de 45 años con rinitis alérgica <span class='hy'>prefiere una tableta</span> y le preocupa la somnolencia. ¿Cuál es la mejor elección?",
  "options": [
   "Loratadina",
-  "Clorfeniramina",
+  "Cetirizina",
   "Difenhidramina",
   "Hidroxicina"
  ],
  "correct": 0,
- "whyCorrect": "Se recomiendan los antihistamínicos orales de segunda generación por encima de los de primera, que sedan más.",
- "pearl": "Antihistamínico oral: de segunda generación.",
- "trap": "Elegir uno de primera generación por costumbre o precio.",
+ "whyCorrect": "La guía recomienda los antihistamínicos orales de segunda generación por encima de los de primera. Entre los de segunda, describe la loratadina y la fexofenadina como no sedantes y la cetirizina como sedante. La difenhidramina y la hidroxicina son de primera generación.",
+ "pearl": "Si preocupa la somnolencia: un antihistamínico de segunda generación no sedante, como loratadina o fexofenadina.",
+ "trap": "Creer que todos los de segunda generación sedan igual: la cetirizina puede sedar.",
  "cita": [
   {
    "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte II, tratamientos orales y oculares",
    "texto": "In patients with AR, we recommend using second‐generation OAH over first‐generation OAH"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "Loratadine and fexofenadine are non‐sedating"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "Bilastine, ebastine, rupatadine and cetirizine are effective OAHs, with rupatadine acting rapidly and cetirizine being affordable yet sedating"
+  },
+  {
+   "donde": "Killen E, West J Emerg Med 2025, Métodos",
+   "texto": "which first-generation antihistamines the patient received (diphenhydramine or hydroxyzine)",
+   "fuente": "wjem_fgah25"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
-  "Correcta: segunda generación.",
-  "No: primera generación, sedante.",
-  "No: primera generación, sedante.",
-  "No: primera generación, sedante."
+  "Correcta: es de segunda generación y no sedante.",
+  "No: es de segunda generación, pero la guía la describe como sedante.",
+  "No: es de primera generación.",
+  "No: es de primera generación."
  ]
 },
 {
@@ -480,9 +525,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía ARIA-EAACI, revisión 2024-2025, parte II, tratamientos orales y oculares",
    "texto": "In patients with AR, we recommend using INCS over OAH"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "we recommend using OAH over LTRA"
+  },
+  {
+   "donde": "ARIA-EAACI 2024-2025, parte II (tratamientos orales y oculares)",
+   "texto": "we suggest that clinicians do not administer and patients do not use oral decongestants regularly"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
   "No: la combinación no se sugiere.",
@@ -499,10 +552,10 @@ MP_CONTENIDO.agregar({
  "src": "jao_shl24",
  "vignette": "Cuatro pacientes consultan por disminución de la audición de un oído, con otoscopia normal y vía ósea igual a la aérea. ¿Cuál cumple la <span class='hy'>definición de hipoacusia súbita neurosensorial</span>?",
  "options": [
-  "Caída de 20 dB en tres frecuencias seguidas, en 2 días",
-  "Caída de 35 dB en tres frecuencias seguidas, en 2 días",
-  "Caída de 35 dB en una sola frecuencia, en 2 días",
-  "Caída de 35 dB en tres frecuencias seguidas, en 3 semanas"
+  "Caída de 25 dB en tres frecuencias seguidas, en 1 día",
+  "Caída de 35 dB en tres frecuencias seguidas, en 3 días",
+  "Caída de 50 dB en una sola frecuencia, en 2 días",
+  "Caída de 45 dB en tres frecuencias seguidas, en 2 semanas"
  ],
  "correct": 1,
  "whyCorrect": "La definición exige una pérdida neurosensorial de 30 dB o más, en tres frecuencias consecutivas, instaurada en 3 días o menos.",
@@ -512,12 +565,20 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Introducción",
    "texto": "It is defined by the occurrence of sensorineural hearing loss of 30 dB or more in three consecutive frequencies within three days"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Introduction",
+   "texto": "Often, it is accompanied by tinnitus, vertigo, aural fullness"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Abstract",
+   "texto": "including delayed treatment, vertigo, and other health conditions, which indicate poor prognosis"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: la caída es menor de 30 dB.",
-  "Correcta: cumple intensidad, frecuencias y tiempo.",
+  "Correcta: cumple intensidad, frecuencias consecutivas y tiempo.",
   "No: se necesitan tres frecuencias consecutivas.",
   "No: se instauró en más de 3 días."
  ]
@@ -532,7 +593,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Aciclovir oral por 10 días",
   "Pentoxifilina intravenosa por 10 días",
-  "Prednisona 20 mg al día por 5 días",
+  "Prednisona 20 mg al día y descenso gradual",
   "Prednisona 60 mg al día y descenso gradual"
  ],
  "correct": 3,
@@ -547,13 +608,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Otros tratamientos",
    "texto": "does not recommend the use of pharmacological treatments other than steroids, including antiviral agents, thrombolytics, vasodilators, or vasoactive substances"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Systemic corticosteroids",
+   "texto": "This starting dose is then gradually tapered over a period of 10 to 14 days"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Systemic corticosteroids",
+   "texto": "suggest an early treatment with steroids within 2 weeks"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Introduction",
+   "texto": "a natural recovery rate of approximately 32% to 65% has been documented even without specific treatment"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Systemic corticosteroids",
+   "texto": "the recommendation for steroid use is presented as optional"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: los antivirales no se recomiendan.",
   "No: los vasoactivos no se recomiendan.",
-  "No: la dosis y la duración son insuficientes.",
+  "No: la dosis es insuficiente.",
   "Correcta: dosis plena, dentro de las primeras 2 semanas."
  ]
 },
@@ -563,16 +640,16 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: falla al corticoide oral",
  "difficulty": "dificil",
  "src": "jao_shl24",
- "vignette": "Mujer de 52 años con hipoacusia súbita neurosensorial idiopática. Completó <span class='hy'>14 días de prednisona en dosis plena sin mejoría</span> en la audiometría. Han pasado 3 semanas desde el inicio. ¿Qué tratamiento le ofreces como rescate?",
+ "vignette": "Mujer de 52 años con hipoacusia súbita neurosensorial idiopática. Completó <span class='hy'>14 días de corticoide oral en dosis plena sin mejoría</span> en la audiometría. Han pasado 3 semanas desde el inicio. ¿Qué tratamiento le ofreces como rescate?",
  "options": [
-  "Otro ciclo igual de prednisona oral",
+  "Otro ciclo igual de corticoide oral",
   "Valaciclovir más vitamina C",
   "Dexametasona intratimpánica",
   "Trombólisis sistémica"
  ],
  "correct": 2,
  "whyCorrect": "Si no hay mejoría con el corticoide sistémico, se ofrece corticoide intratimpánico como rescate. Logra una concentración local alta con menos efectos sistémicos.",
- "pearl": "Para el rescate se prefiere dexametasona sobre metilprednisolona. El oxígeno hiperbárico se puede combinar con corticoide dentro del primer mes.",
+ "pearl": "Para el rescate se prefiere dexametasona sobre metilprednisolona. El oxígeno hiperbárico puede sumarse al corticoide en las primeras 2 semanas o hacerse dentro del primer mes.",
  "trap": "Repetir el mismo corticoide oral que ya falló.",
  "cita": [
   {
@@ -582,9 +659,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Idiopathic Sudden Sensorineural Hearing Loss, J Audiol Otol 2024, Tabla 1",
    "texto": "dexamethasone is recommended over methylprednisolone as salvage therapy"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Intratympanic steroids",
+   "texto": "To minimize systemic side effects of steroids and maintain higher concentrations locally within the inner ear"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Hyperbaric oxygen therapy",
+   "texto": "The guidelines recommend considering HBOT alongside steroid treatment within 2 weeks of SSNHL onset, or performing HBOT within 1 month of onset"
+  },
+  {
+   "donde": "Contemporary Review of Idiopathic SSNHL (J Audiol Otol 2024), Other treatment modalities",
+   "texto": "does not recommend the use of pharmacological treatments other than steroids, including antiviral agents, thrombolytics"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: ya falló y suma toxicidad sistémica.",
   "No: los antivirales no se recomiendan.",
@@ -613,14 +702,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Topical therapy",
    "texto": "recommend topical antimicrobial or antiseptic therapies as first-line treatment"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "they deliver concentrated medication directly to affected tissue"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "Patients typically note substantial improvement in 72 hours"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Systemic antibiotics",
+   "texto": "Indications for systemic therapy alongside topical treatment include diabetes, immunosuppression, symptoms of NOE, infection spread beyond the EAC, symptoms refractory to topical treatment, or substantial challenges with topical delivery"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no cubre Pseudomonas y se prefiere la vía tópica.",
+  "No: la otitis externa no complicada se trata primero con gotas.",
   "No: la vía sistémica se reserva para casos complicados.",
   "Correcta: es la primera línea.",
-  "No: deja la infección sin tratar."
+  "No: no trata la infección."
  ]
 },
 {
@@ -631,9 +732,9 @@ MP_CONTENIDO.agregar({
  "src": "cfp_otex24",
  "vignette": "Niño de 7 años con otitis externa aguda. En la otoscopia ves un <span class='hy'>tubo de timpanostomía en su sitio</span>. ¿Qué gotas formulas?",
  "options": [
-  "Neomicina con polimixina B",
+  "Neomicina, polimixina B e hidrocortisona",
   "Ofloxacina",
-  "Gentamicina",
+  "Polimixina B con lidocaína",
   "Ácido acético con hidrocortisona"
  ],
  "correct": 1,
@@ -644,14 +745,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Topical therapy",
    "texto": "Quinolone drops are non-ototoxic and recommended for patients with suspected or perforated tympanic membrane"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "Topical aminoglycosides should be avoided in patients with tympanic membrane perforation, suspected perforation, or in situ tympanostomy tubes"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "tubes can remain in situ for 3 years or longer"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Table 1",
+   "texto": "10,000 IU of polymyxin B and 50 mg of lidocaine hydrochloride per mL 35 ≥6 y Instill 3-4 drops 4 times a day for 5-7 days Yes Over the counter"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Table 1",
+   "texto": "Neomycin sulfate 0.35%, 10,000 IU of polymyxin B sulfate, and hydrocortisone 1% 39 ≥2 y 4 drops 3 or 4 times a day for a maximum of 10 days Yes Prescription"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Table 1",
+   "texto": "Acetic acid 2% and hydrocortisone 1% 38 ≥3 y 3-5 drops 3 or 4 times a day Yes Prescription"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Table 1",
+   "texto": "Contraindicated in patients with perforated tympanic membrane"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: contiene un aminoglucósido ototóxico.",
+  "No: figura como ototóxica y no se usa con el tímpano abierto.",
   "Correcta: no es ototóxica.",
-  "No: es un aminoglucósido ototóxico.",
-  "No: figura como ototóxica si el tímpano está abierto."
+  "No: figura como ototóxica y no se usa con el tímpano abierto.",
+  "No: figura como ototóxica y no se usa con el tímpano abierto."
  ]
 },
 {
@@ -675,12 +800,24 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Medicated wick therapy",
    "texto": "Patients with severely edematous ear canals that preclude use of ototopical drops may benefit from medicated wick therapy"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Medicated wick therapy",
+   "texto": "After 24 to 48 hours, replace the wick if the tympanic membrane cannot be seen"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Medicated wick therapy",
+   "texto": "Refrain from using cotton balls as they can disintegrate and be challenging to remove"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "There is limited evidence to support use of topical steroid treatment alone"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: permite que el fármaco llegue.",
-  "No: la infección está limitada al conducto.",
+  "No: la infección no pasa del conducto; primero se logra que las gotas lleguen.",
   "No: se deshace dentro del conducto.",
   "No: el corticoide solo tiene poca evidencia."
  ]
@@ -706,12 +843,32 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Red flags",
    "texto": "granulation tissue may be observed in the EAC. Patients with advanced infections may exhibit facial nerve palsy"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Red flags",
+   "texto": "Necrotizing otitis externa (NOE) is an invasive infection more commonly seen in patients who have diabetes, are older than 65"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Red flags",
+   "texto": "it progresses to osteomyelitis of the skull base"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Red flags",
+   "texto": "Pseudomonas aeruginosa is responsible for more than 90% of cases"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Diagnosis",
+   "texto": "Chronic otitis externa is characterized by painless, mild discomfort and itching"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Otomycosis",
+   "texto": "cottonlike fungal growth"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: muestra crecimiento algodonoso y no paraliza el nervio.",
-  "No: tendría vesículas y no granulación.",
+  "No: se reconoce por un crecimiento algodonoso, que aquí no se describe.",
+  "No: no explica la granulación en un diabético que no respondió a las gotas.",
   "No: es poco dolorosa y con descamación.",
   "Correcta: es la forma invasiva."
  ]
@@ -737,14 +894,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Otomycosis",
    "texto": "Fungal infections may be noted in patients who continue to have symptoms despite completion of antibiotic therapy"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Otomycosis",
+   "texto": "Fungal pathogens Candida albicans and Aspergillus species are most often responsible for otomycosis"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Otomycosis",
+   "texto": "Physical examination will classically show findings of otorrhea, edematous or erythematous EAC, and cottonlike fungal growth"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
+   "texto": "Contact dermatitis is rare after a single course of treatment for AOE"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: explica el aspecto y la evolución.",
-  "No: sería una masa de queratina en el tímpano.",
-  "No: no produce material algodonoso.",
-  "No: tendría dolor intenso y granulación."
+  "No: no explica el material algodonoso que aparece tras el antibiótico.",
+  "No: es rara tras un solo ciclo de tratamiento.",
+  "No: no hay granulación ni factores de riesgo de invasión."
  ]
 },
 {
@@ -766,13 +935,21 @@ MP_CONTENIDO.agregar({
  "trap": "Dar antibiótico oral a todo paciente con otorrea.",
  "cita": [
   {
-   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Systemic antibiotics",
-   "texto": "Indications for systemic therapy alongside topical treatment include diabetes, immunosuppression"
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Systemic antibiotics",
+   "texto": "Indications for systemic therapy alongside topical treatment include diabetes, immunosuppression, symptoms of NOE, infection spread beyond the EAC, symptoms refractory to topical treatment, or substantial challenges with topical delivery"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Symptoms and causes",
+   "texto": "Dermatologic diseases including lupus erythematosus, psoriasis, atopic dermatitis, acne, and seborrheic dermatitis can predispose patients to AOE"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Symptoms and causes",
+   "texto": "Disruption of the cerumen barrier or altering the pH in the EAC through water exposure, trauma (eg, from cotton-tipped swabs, hearing aids, earplugs, excoriation), soap deposits, or alkaline drops can increase the risk of otitis externa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la otorrea sola no es indicación.",
+  "No: la otorrea no figura entre las indicaciones.",
   "No: predispone, pero no exige vía sistémica.",
   "No: predispone, pero no exige vía sistémica.",
   "Correcta: la diabetes aumenta el riesgo de invasión."
@@ -786,10 +963,10 @@ MP_CONTENIDO.agregar({
  "src": "cfp_otex24",
  "vignette": "Hombre de 69 años con diabetes y sospecha de otitis externa necrotizante de pocos días. ¿Qué estudio muestra mejor los <span class='hy'>cambios tempranos de los tejidos blandos</span>?",
  "options": [
-  "Radiografía de mastoides",
+  "Gammagrafía con tecnecio 99",
   "Resonancia magnética",
   "Tomografía computarizada",
-  "Audiometría tonal"
+  "Gammagrafía con galio 67"
  ],
  "correct": 1,
  "whyCorrect": "La resonancia detecta mejor los cambios tempranos de tejidos blandos. La tomografía sirve para ver la erosión ósea, que es más tardía.",
@@ -799,14 +976,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Diagnosis",
    "texto": "magnetic resonance imaging is best for detecting early head and neck soft tissue changes"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Diagnosis",
+   "texto": "computed tomography is ideal for identifying later bony erosion"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Diagnosis",
+   "texto": "Technetium 99 scanning is the most sensitive imaging modality for NOE and identifies early bony disease"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Diagnosis",
+   "texto": "Gallium 67 scintigraphy and indium 111–labelled leukocyte scans detect early stages of NOE bony involvement and are helpful to monitor for disease resolution"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: tiene poca sensibilidad.",
-  "Correcta: detecta cambios tempranos.",
-  "No: muestra mejor la erosión ósea tardía.",
-  "No: no valora la extensión."
+  "No: es la más sensible para el compromiso óseo, no para el tejido blando.",
+  "Correcta: detecta los cambios tempranos de tejidos blandos.",
+  "No: muestra mejor la erosión ósea, que es más tardía.",
+  "No: se usa para el compromiso óseo temprano y para seguir la resolución."
  ]
 },
 {
@@ -830,14 +1019,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Prevention",
    "texto": "drying ears after water exposure with a hair dryer on the cool setting"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Prevention",
+   "texto": "Patients should avoid precipitating factors such as ear scratching, cotton-tipped swabs, or other ear canal trauma"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Prevention",
+   "texto": "using acidifying drops (acetic acid) after ears are dry"
+  },
+  {
+   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Symptoms and causes",
+   "texto": "Cerumen is mildly acidic and produces lysosomes that inhibit microbial growth"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: causa trauma y es un factor desencadenante.",
-  "No: no es una medida preventiva recomendada.",
+  "No: no figura entre las medidas de prevención.",
   "Correcta: reduce la humedad.",
-  "No: no hay indicación de profilaxis oral."
+  "No: la prevención no usa antibiótico oral."
  ]
 },
 {
@@ -861,11 +1062,19 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "Chronic refers to symptoms present for 8 weeks or more"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Definition and terminology",
+   "texto": "symptoms must be frequent, occurring at least twice weekly, and present for more than 8 weeks"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Definition and terminology",
+   "texto": "Laryngopharyngeal symptoms include cough, voice hoarseness/change, throat clearing, excess phlegm in the throat, throat pain/sore throat"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es un cuadro agudo.",
+  "No: todavía no cumple la duración.",
   "No: todavía no cumple la duración.",
   "Correcta: es el umbral del consenso.",
   "No: exige más tiempo del necesario."
@@ -892,14 +1101,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "LPRD cannot be diagnosed based on laryngoscopy findings alone"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
+   "texto": "are non-specific for LPRD and may result from other causes of laryngeal inflammation or be found in healthy, asymptomatic individuals"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
+   "texto": "primarily to rule out alternate laryngeal pathologies including neoplasia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el hallazgo no es específico.",
   "Correcta: exige evidencia objetiva de reflujo.",
-  "No: tampoco sirve para descartarlo.",
-  "No: es un cambio inflamatorio."
+  "No: el reflujo se confirma o se descarta con pruebas objetivas, no con este hallazgo.",
+  "No: se describe como un cambio inespecífico, no como una lesión premaligna."
  ]
 },
 {
@@ -923,12 +1140,24 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "When white-light laryngoscopy is unrevealing in patients with hoarseness, videostroboscopy should be performed"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
+   "texto": "symmetry, amplitude, mucosal wave, and glottic closure, visualized by stroboscopy"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Symptom characterization and medical trials",
+   "texto": "In patients with isolated LPS, esophageal evaluation is recommended instead of empiric medical trials"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Ambulatory reflux monitoring",
+   "texto": "Oropharyngeal pH monitoring alone has poor specificity for LPRD in patients with laryngopharyngeal symptoms"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: trata sin haber buscado otra causa.",
-  "No: no evalúa la vibración de las cuerdas.",
+  "No: no valora la vibración de las cuerdas vocales.",
   "No: tiene poca especificidad.",
   "Correcta: es el siguiente estudio."
  ]
@@ -954,14 +1183,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "twice daily therapy for 3 months is sufficient to determine if there is a symptomatic response"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Symptom characterization and medical trials",
+   "texto": "a trial of medical anti-reflux management, along with dietary and lifestyle modification, is appropriate"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Symptom characterization and medical trials",
+   "texto": "LPS have been shown to decrease with alginate therapy taken four times daily (after meals and before bedtime)"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Ambulatory reflux monitoring",
+   "texto": "LPRD diagnosis is required prior to invasive anti-reflux management"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Neuromodulation",
+   "texto": "may be considered in LPRD patients with suboptimal response to anti-secretory therapy or SLP intervention and in isolated LPS with negative esophageal testing"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la prueba considerada suficiente.",
   "No: es corta y con dosis baja para estos síntomas.",
   "No: exige antes un diagnóstico objetivo.",
-  "No: se reserva para hipersensibilidad laríngea."
+  "No: los neuromoduladores se consideran ante mala respuesta o con estudio esofágico negativo."
  ]
 },
 {
@@ -985,9 +1230,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, sección Symptom Characterization",
    "texto": "In patients with isolated LPS, esophageal evaluation is recommended instead of empiric medical trials"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Abstract",
+   "texto": "The two recommended ambulatory reflux monitoring modalities, 24h pH-impedance and 96h wireless pH monitoring"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no es la primera línea sin evidencia de reflujo.",
   "No: también sería tratar sin diagnóstico.",
@@ -1016,9 +1265,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "in patients with unproven GERD should be performed off acid suppression therapy"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Discussion",
+   "texto": "in order to measure baseline levels of esophageal acid exposure and the nature of reflux episodes"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: ocultaría la exposición ácida.",
   "No: el fármaco altera el resultado.",
@@ -1051,9 +1304,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "should be considered for a disorder of brain-larynx interaction"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Laryngeal behavioral therapy",
+   "texto": "Individuals with LPS can undergo initial laryngeal recalibration therapy (LRT) provided by a voice-specialized speech-language pathologist"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Neuromodulation",
+   "texto": "may be considered in LPRD patients with suboptimal response to anti-secretory therapy or SLP intervention and in isolated LPS with negative esophageal testing"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: actúa sobre la hipersensibilidad laríngea.",
   "No: la exposición ácida es normal.",
@@ -1082,9 +1343,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
    "texto": "LPRD diagnosis is required prior to invasive anti-reflux management"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Upper GI endoscopy",
+   "texto": "may serve as adjunctive evidence for LPRD"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Ambulatory reflux monitoring",
+   "texto": "Distal esophageal acid exposure time (AET) greater than 6.0% on ambulatory reflux monitoring meets criteria for proven GERD"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
+   "texto": "are non-specific for LPRD and may result from other causes of laryngeal inflammation"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, PRO instruments",
+   "texto": "currently available LPRD-specific PRO instruments should not be used to diagnose LPRD due to insufficient specificity"
+  },
+  {
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Ambulatory reflux monitoring",
+   "texto": "Oropharyngeal pH monitoring alone has poor specificity for LPRD in patients with laryngopharyngeal symptoms"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: ese hallazgo es inespecífico.",
   "No: los cuestionarios no son diagnósticos.",
@@ -1098,12 +1379,12 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: caídas sin vértigo",
  "difficulty": "dificil",
  "src": "aa_vppb25",
- "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión de pie y la glucemia son normales. ¿Qué agregas a la evaluación?",
+ "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión de pie y la glucemia son normales. ¿Qué haces ahora?",
  "options": [
-  "Tomografía de cráneo anual",
-  "Maniobras para vértigo posicional",
-  "Betahistina de prueba",
-  "Audiometría de control"
+  "Indicar betahistina a prueba",
+  "Hacer Dix-Hallpike y giro en supino",
+  "Indicar ejercicios de Brandt-Daroff",
+  "Iniciar rehabilitación del equilibrio"
  ],
  "correct": 1,
  "whyCorrect": "En adultos mayores el vértigo posicional puede verse solo como inestabilidad o caídas. Se recomienda buscarlo aunque no haya mareo.",
@@ -1113,14 +1394,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 1",
    "texto": "expert recommendation is BPPV assessment should occur for all older adults with history of falls"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 1: atypical presentation",
+   "texto": "Consider testing for BPPV in patients presenting with unsteadiness, balance dysfunction or falls for BPPV regardless of presence of dizziness or vertigo"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 1: atypical presentation",
+   "texto": "increasing to 39% in those referred to falls clinics [6], with a quarter of these not reporting dizziness in history taking"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Multi-canal",
+   "texto": "guidelines recommended completing tests for horizontal and posterior canal each time you assess for BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 8: medication",
+   "texto": "There are no effective medications to treat BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 9",
+   "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 11",
+   "texto": "Follow-up people who have been treated, to identify any recurrence of BPPV, and to assess need for balance rehabilitation"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no explica el cuadro con examen normal.",
-  "Correcta: puede ser la causa sin vértigo típico.",
-  "No: no mejora esta enfermedad.",
-  "No: no evalúa los canales semicirculares."
+  "No: no mejora los síntomas y deja la causa sin buscar.",
+  "Correcta: el vértigo posicional puede ser la causa aunque no haya vértigo.",
+  "No: tienen efecto limitado y no se aconsejan.",
+  "No: se valora después de tratar; primero hay que buscar la causa."
  ]
 },
 {
@@ -1129,7 +1434,7 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: canal afectado",
  "difficulty": "residencia",
  "src": "aa_vppb25",
- "vignette": "Hombre de 55 años con vértigo breve al acostarse. La maniobra de Dix-Hallpike es positiva. ¿Qué <span class='hy'>canal semicircular</span> se afecta con más frecuencia en esta enfermedad?",
+ "vignette": "Hombre de 55 años con vértigo de segundos al acostarse, por <span class='hy'>vértigo posicional paroxístico benigno</span>. ¿Qué canal semicircular se afecta con más frecuencia en esta enfermedad?",
  "options": [
   "Horizontal",
   "Anterior",
@@ -1144,11 +1449,23 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
    "texto": "This is the most common form of BPPV, accounting for 80%–90% of cases"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Horizontal canal",
+   "texto": "The prevalence of horizontal canal varies in literature from 8% to 46% and is typically assessed using the supine roll test"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Anterior canal",
+   "texto": "The prevalence of anterior canal BPPV is 1%–2% of all BPPV cases"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Multi-canal",
+   "texto": "Multi-canal involvement is present in 5%–20% of BPPV cases"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es el segundo en frecuencia.",
+  "No: es menos frecuente; se busca con la prueba de giro en supino.",
   "No: es 1 a 2 % de los casos.",
   "No: es 5 a 20 % de los casos.",
   "Correcta: es el más frecuente."
@@ -1160,12 +1477,12 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: Dix-Hallpike negativo",
  "difficulty": "dificil",
  "src": "aa_vppb25",
- "vignette": "Mujer de 61 años con vértigo de segundos al <span class='hy'>girarse en la cama hacia ambos lados</span>. Dix-Hallpike negativo a derecha e izquierda. No tiene signos neurológicos. ¿Qué maniobra haces?",
+ "vignette": "Mujer de 61 años con vértigo de segundos al <span class='hy'>girarse en la cama hacia ambos lados</span>. Dix-Hallpike negativo a derecha e izquierda. No tiene signos neurológicos. ¿Qué prueba haces?",
  "options": [
   "Prueba de giro en supino",
-  "Maniobra de Epley",
-  "Ejercicios de Brandt-Daroff",
-  "Maniobra de Semont"
+  "Prueba de decúbito lateral",
+  "Prueba de cabeza colgante profunda",
+  "Dix-Hallpike sobre una almohada"
  ],
  "correct": 0,
  "whyCorrect": "La prueba de giro en supino evalúa el canal horizontal. Se recomienda probar los dos canales en cada evaluación.",
@@ -1175,14 +1492,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 2",
    "texto": "is typically assessed using the supine roll test"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Horizontal canal",
+   "texto": "horizontal canal BPPV results in apogeotropic (away from the ground) and geotropic (towards the ground) horizontal nystagmus"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Multi-canal",
+   "texto": "guidelines recommended completing tests for horizontal and posterior canal each time you assess for BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 6",
+   "texto": "has been found to be a sensitive test for anterior and posterior canals"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Anterior canal",
+   "texto": "Typical tests used are the Dix–Hallpike or the Deep Head Hang"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Table 1",
+   "texto": "Place a pillow under the thoracic spine. Neck extension is achieved using combined cervical and thoracic extension"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: busca compromiso del canal horizontal.",
-  "No: es tratamiento para el canal posterior.",
-  "No: no diagnostican y tienen efecto limitado.",
-  "No: es tratamiento para el canal posterior."
+  "No: evalúa los canales posterior y anterior.",
+  "No: es una prueba para el canal anterior.",
+  "No: es una variante para el canal posterior, que ya se evaluó."
  ]
 },
 {
@@ -1193,27 +1530,47 @@ MP_CONTENIDO.agregar({
  "src": "aa_vppb25",
  "vignette": "Hombre de 70 años con vértigo posicional del canal posterior confirmado. Le <span class='hy'>formularon betahistina y sigue igual</span> a las 3 semanas. No tiene limitación del cuello. ¿Qué haces?",
  "options": [
-  "Doblar la dosis de betahistina",
-  "Cambiarla por cinarizina",
-  "Cambiarla por maniobra de Epley",
-  "Agregarle proclorperazina"
+  "Cambiar a cinarizina",
+  "Hacer la maniobra de Gufoni",
+  "Hacer la maniobra de Epley",
+  "Indicar ejercicios de Brandt-Daroff"
  ],
  "correct": 2,
- "whyCorrect": "Ningún medicamento es eficaz para el vértigo posicional. El tratamiento es la maniobra de reposición.",
+ "whyCorrect": "Ningún medicamento es eficaz para el vértigo posicional. El tratamiento es la maniobra de reposición, que en el canal posterior es la de Epley.",
  "pearl": "Los fármacos además aumentan el riesgo de efectos adversos.",
  "trap": "Rotar supresores vestibulares sin hacer la maniobra.",
  "cita": [
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
    "texto": "There are no effective medications to treat BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Abstract",
+   "texto": "Particle repositioning manoeuvres are the treatment of choice"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Introduction",
+   "texto": "such as the Epley manoeuvre"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 8: medication",
+   "texto": "they do not improve symptoms, are less effective than repositing manoeuvres and risk side effects and adverse reactions"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Solutions for horizontal canal",
+   "texto": "Where the prone position is not possible, the Gufoni manoeuvre is an alternative to the BBQ roll"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 9",
+   "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: más dosis no la hace eficaz.",
   "No: tampoco mejora los síntomas.",
-  "Correcta: mueve los cristales fuera del canal.",
-  "No: tampoco mejora los síntomas."
+  "No: es una maniobra para el canal horizontal.",
+  "Correcta: es la maniobra de reposición para el canal posterior.",
+  "No: tienen efecto limitado y no se aconsejan."
  ]
 },
 {
@@ -1222,7 +1579,7 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: después de la maniobra",
  "difficulty": "dificil",
  "src": "aa_vppb25",
- "vignette": "Mujer de 74 años a quien acabas de hacer la maniobra de Epley. ¿Qué indicas <span class='hy'>justo después</span>?",
+ "vignette": "Mujer de <span class='hy'>74 años</span> a quien acabas de hacer la maniobra de reposición del canal posterior. ¿Qué medida aplicas?",
  "options": [
   "Usar collar cervical 48 horas",
   "Sostenerla sentada 60 segundos",
@@ -1241,9 +1598,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
    "texto": "Head movement restrictions post-manoeuvre are not indicated as they do not improve treatment success"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 7: complications",
+   "texto": "It occurs in up to 10% of manoeuvres to treat posterior canal BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 7: complications",
+   "texto": "nor do they impact recurrence rates"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: la restricción no mejora el resultado.",
   "Correcta: previene la caída por la crisis otolítica.",
@@ -1262,7 +1627,7 @@ MP_CONTENIDO.agregar({
   "Remitir a un especialista en vértigo",
   "Ordenar ejercicios de Brandt-Daroff",
   "Dar cinarizina por 3 meses",
-  "Esperar a que se resuelva solo"
+  "Repetir la misma maniobra cada mes"
  ],
  "correct": 0,
  "whyCorrect": "Si la tercera maniobra no funciona, hay que buscar variantes raras o una causa central.",
@@ -1272,14 +1637,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 10",
    "texto": "If a third repeat repositioning manoeuvre is not effective, refer to a specialist in BPPV management"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 10",
+   "texto": "consideration of complex and less common variants of BPPV or establish alternative causes for dizziness such as central neuro-vestibular causes"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 10",
+   "texto": "Reassess the patient within 4 weeks of treatment"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 9",
+   "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 8: medication",
+   "texto": "There are no effective medications to treat BPPV"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: permite buscar otra variante u otra causa.",
   "No: tienen efecto limitado y no se aconsejan.",
   "No: no hay fármacos eficaces.",
-  "No: retrasa el diagnóstico de otra causa."
+  "No: tras una tercera maniobra sin respuesta se recomienda remitir."
  ]
 },
 {
@@ -1303,9 +1684,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 6",
    "texto": "The side lying test avoids these difficulties and has been found to be a sensitive test for anterior and posterior canals"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Posterior canal",
+   "texto": "This requires 45° rotation and 30° extension of cervical spine and the ability to lie supine from a seated position"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 5",
+   "texto": "The supine roll test (which involves rotating the head and neck to the side whilst lying in the supine position)"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Anterior canal",
+   "texto": "both of which require neck extension to position the head below the horizontal plane"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 6",
+   "texto": "It avoids extension of the back and neck and uses lateral flexion with rotation instead"
+  },
+  {
+   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 6",
+   "texto": "If the side lying test is positive, the Semont manoeuvre can be used as an alternative treatment to the Epley"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: exige extensión del cuello y posición supina.",
   "No: evalúa el canal horizontal y es en supino.",
@@ -1322,26 +1723,46 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 48 años con diabetes. Hace 1 día tiene dolor de garganta intenso, sialorrea y voz apagada. <span class='hy'>La orofaringe se ve casi normal</span>. Saturación 97%, sin estridor. ¿Cómo confirmas el diagnóstico?",
  "options": [
   "Laringoscopia flexible",
-  "Cultivo del exudado faríngeo",
-  "Prueba rápida de estreptococo",
-  "Ecografía de cuello"
+  "Cultivo de la supraglotis",
+  "Radiografía lateral de cuello",
+  "Tomografía computarizada de cuello"
  ],
  "correct": 0,
- "whyCorrect": "El dolor desproporcionado con orofaringe casi normal sugiere epiglotitis. La laringoscopia flexible la confirma.",
+ "whyCorrect": "Dolor de garganta, sialorrea y voz apagada obligan a pensar en epiglotitis aunque la orofaringe se vea poco alterada. La laringoscopia flexible la confirma.",
  "pearl": "En adultos suele empezar con disfagia y pocos signos de alarma.",
  "trap": "Diagnosticar faringitis porque la garganta se ve bien.",
  "cita": [
   {
    "donde": "Journal of Medical Case Reports 2025, epiglotitis en el adulto (revisión), Discusión",
    "texto": "Flexible laryngoscopy, if available, can be used to confirm the diagnosis with certainty"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "The condition may present with symptoms including sore throat, dysphagia, drooling, a muffled voice, and dyspnea"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Case report",
+   "texto": "The oropharyngeal examination revealed a persistence of erythema, as observed the previous day. However, flexible laryngoscopy revealed an erythematous, tense, and swollen epiglottis"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "manipulation of the zone can lead to a rapid onset of airway obstruction"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "Whilst complementary imaging procedures are described (lateral neck radiograph or computed tomography (CT) scan) [5], it is our position that, given the progressive nature of the airway obstruction, immediate therapeutic measures should be implemented if suspected"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "Adults frequently present with dysphagia symptoms"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: muestra la epiglotis inflamada.",
   "No: manipular la zona puede cerrar la vía aérea.",
-  "No: no explica la sialorrea ni la voz apagada.",
-  "No: no es la prueba que da certeza."
+  "No: es un complemento; la certeza la da ver la epiglotis.",
+  "No: es un complemento y no debe retrasar el manejo."
  ]
 },
 {
@@ -1352,10 +1773,10 @@ MP_CONTENIDO.agregar({
  "src": "jmcr_epiglotis25",
  "vignette": "Mujer de 60 años con epiglotitis confirmada. Saturación 96%, <span class='hy'>sin estridor ni dificultad respiratoria</span>. ¿Qué manejo inicias?",
  "options": [
-  "Amoxicilina oral y control en 48 horas",
-  "Azitromicina oral y nebulización en casa",
-  "Ceftriaxona, corticoide y vigilancia hospitalaria",
-  "Traqueostomía inmediata en el quirófano"
+  "Amoxicilina oral con corticoide y control",
+  "Ceftriaxona con corticoide y alta precoz",
+  "Ceftriaxona con corticoide y vigilancia",
+  "Ceftriaxona con corticoide y traqueostomía"
  ],
  "correct": 2,
  "whyCorrect": "Se hospitaliza con antibiótico y corticoide intravenosos y vigilancia estrecha. La vía aérea puede cerrarse con poco aviso.",
@@ -1369,14 +1790,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Journal of Medical Case Reports 2025, epiglotitis en el adulto (revisión), Discusión",
    "texto": "significant airway obstruction with minimal warning"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "Securing ventilation may necessitate aggressive procedures, such as orotracheal intubation or tracheostomy"
+  },
+  {
+   "donde": "J Med Case Reports 2025 (acute epiglottitis in adults), Discussion",
+   "texto": "These include subjective dyspnea and/or objective respiratory effort, respiratory distress, stridor, elevated C-reactive protein, older age, body mass index greater than 25 kg/m^2^, and a history of diabetes mellitus"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: necesita hospitalización y tratamiento intravenoso.",
-  "No: necesita hospitalización y tratamiento intravenoso.",
+  "No: la vía aérea puede cerrarse con poco aviso.",
   "Correcta: trata la infección y vigila la vía aérea.",
-  "No: no tiene obstrucción que la justifique."
+  "No: sin obstrucción no se justifica un procedimiento invasivo."
  ]
 },
 {
@@ -1389,8 +1818,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Laringoscopia directa despierto",
   "Fibroscopio flexible despierto",
-  "Intubación nasal a ciegas",
-  "Máscara laríngea y traslado"
+  "Inducción inhalatoria y laringoscopia",
+  "Inducción con relajante y laringoscopia"
  ],
  "correct": 1,
  "whyCorrect": "La intubación despierto con fibroscopio tuvo el mejor resultado en los casos publicados, aunque se usó en casos menos graves.",
@@ -1400,14 +1829,42 @@ MP_CONTENIDO.agregar({
   {
    "donde": "BJA Open 2024, vía aérea en epiglotitis del adulto, Discusión",
    "texto": "Awake fibreoptic intubation reported the best success rate (100%) and appears to be a logical first-line technique"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "awake fibreoptic intubation was only performed in the less severe cases"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "In contrast, awake laryngoscopy had the worst success rate (52%)"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "Inhalation induction of general anaesthesia was the most common technique in our summary"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "Although we reported a primary failure rate of 25%"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "Traditional dogma states they should be avoided because of the risk of complete airway obstruction from reduced airway tone"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Abstract",
+   "texto": "Tracheal intubation is a high-risk scenario with a 1 in 25 failure rate"
+  },
+  {
+   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
+   "texto": "immediate surgical availability"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: tuvo el peor resultado, cerca de 52%.",
-  "Correcta: conserva la respiración y permite ver la glotis.",
-  "No: el trauma puede cerrar la vía aérea.",
-  "No: no asegura la vía aérea bajo el edema."
+  "No: tuvo el peor resultado publicado, cerca de 52 % de éxito.",
+  "Correcta: tuvo el mejor resultado publicado en casos menos graves.",
+  "No: fue la más usada, pero falló de entrada en 25 %.",
+  "No: es discutida, por el riesgo de obstrucción completa al perder el tono."
  ]
 },
 {
@@ -1480,12 +1937,12 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: tomografía en la evaluación inicial",
  "difficulty": "basica",
  "src": "bsh_hsub26",
- "vignette": "Mujer de 48 años con hipoacusia unilateral de instalación súbita, otoscopia normal y <span class='hy'>examen neurológico sin alteraciones</span>. En urgencias proponen una tomografía de cráneo. ¿Qué respondes?",
+ "vignette": "Mujer de 48 años con hipoacusia unilateral de <span class='hy'>instalación súbita</span>, otoscopia normal y examen neurológico sin alteraciones. ¿Cuál es el papel de la tomografía de cráneo?",
  "options": [
-  "No pedirla de rutina en este cuadro",
-  "Pedirla simple antes de cualquier tratamiento",
-  "Pedirla con contraste para descartar tumor",
-  "Pedirla solo si hay tinnitus asociado"
+  "Reservarla para trauma o signos focales",
+  "Pedirla antes de iniciar el corticoide",
+  "Pedirla con contraste para ver schwannoma",
+  "Descartarla aun si aparecen signos focales"
  ],
  "correct": 0,
  "whyCorrect": "En la hipoacusia súbita presumiblemente idiopática no se debe pedir tomografía de cráneo de rutina: aporta poco y añade radiación y costos.",
@@ -1495,31 +1952,47 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), tomografía",
    "texto": "Clinicians should not routinely obtain computed tomography of the head in the initial evaluation of presumed idiopathic SSNHL"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 3",
+   "texto": "CT has limited diagnostic yield in uncomplicated idiopathic SSNHL"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 3",
+   "texto": "CT should be reserved for selected scenarios such as head trauma, suspected temporal bone fracture, intracranial infection, congenital malformations, prior otologic surgery, focal neurological deficits, MRI contraindication, or MRI unavailability"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 3, Policy level",
+   "texto": "CT should not delay corticosteroid treatment"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 5",
+   "texto": "MRI of the internal auditory canals and brain is the preferred method to investigate vestibular schwannoma"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: su rendimiento es muy bajo.",
-  "No: retrasa sin aportar.",
-  "No: no es el estudio retrococlear.",
-  "No: el tinnitus no la justifica."
+  "Correcta: la tomografía se reserva para casos seleccionados.",
+  "No: no debe retrasar el corticoide.",
+  "No: el estudio preferido para el schwannoma es la resonancia.",
+  "No: los signos focales sí la justifican."
  ]
 },
 {
  "id": "orl-c45",
- "tipo": "conducta",
+ "tipo": "diagnostico",
  "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: estudio retrococlear sin resonancia",
  "difficulty": "residencia",
  "src": "bsh_hsub26",
- "vignette": "Paciente con hipoacusia súbita idiopática y <span class='hy'>marcapasos incompatible con resonancia</span>. Debes estudiar una causa retrococlear. ¿Qué es correcto?",
+ "vignette": "Paciente con hipoacusia súbita idiopática y <span class='hy'>marcapasos incompatible con resonancia</span>. Pides potenciales evocados auditivos del tronco y salen normales. ¿Qué concluyes?",
  "options": [
-  "Potenciales auditivos, sin descartar si son normales",
-  "Potenciales auditivos, que si son normales descartan tumor",
-  "Tomografía simple, que reemplaza a la resonancia",
-  "Ningún estudio, porque el tratamiento no cambia"
+  "Dejan abierta una lesión retrococlear",
+  "Descartan un schwannoma vestibular",
+  "Confirman un origen idiopático",
+  "Permiten suspender el corticoide"
  ],
  "correct": 0,
- "whyCorrect": "La resonancia es el método preferido; los potenciales evocados auditivos se consideran si no está disponible o está contraindicada, pero un resultado negativo no descarta enfermedad retrococlear.",
+ "whyCorrect": "La resonancia es el método preferido. Los potenciales se consideran si no está disponible o está contraindicada, pero un resultado normal no excluye del todo una enfermedad retrococlear.",
  "pearl": "Potenciales normales no excluyen un schwannoma.",
  "trap": "Dar por descartado el tumor con potenciales normales.",
  "cita": [
@@ -1530,28 +2003,36 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), resonancia",
    "texto": "MRI of the internal auditory canals and brain is the preferred method to investigate vestibular schwannoma"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 8",
+   "texto": "Clinicians should offer corticosteroid therapy as initial treatment for SSNHL"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 5, Benefits",
+   "texto": "reduce false reassurance associated with normal ABR findings"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es la alternativa con su límite.",
-  "No: un resultado normal no lo excluye.",
-  "No: no sustituye a la resonancia.",
-  "No: hay que buscar causa retrococlear."
+  "Correcta: un resultado normal no la excluye del todo.",
+  "No: un resultado normal no lo excluye del todo.",
+  "No: con potenciales normales la causa retrococlear sigue sin excluirse.",
+  "No: el corticoide es el tratamiento inicial y este resultado no lo cambia."
  ]
 },
 {
  "id": "orl-c46",
- "tipo": "diagnostico",
+ "tipo": "conducta",
  "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: presentación bilateral",
  "difficulty": "residencia",
  "src": "bsh_hsub26",
- "vignette": "Hombre de 40 años con pérdida auditiva neurosensorial <span class='hy'>bilateral</span> de instalación súbita. ¿Cómo interpretas esta presentación?",
+ "vignette": "Hombre de 40 años con pérdida auditiva neurosensorial <span class='hy'>bilateral</span> de instalación súbita. ¿Cuál es la conducta ante esta presentación?",
  "options": [
-  "Signo de alarma que exige buscar una causa",
-  "Forma habitual de la variante idiopática",
-  "Hallazgo típico de tapón de cerumen",
-  "Curso benigno que permite solo observar"
+  "Buscar causas secundarias y remitir de urgencia",
+  "Tratar como idiopática y estudiar si recurre",
+  "Dar corticoide y diferir el estudio 3 meses",
+  "Pedir tomografía de cráneo antes de decidir si remitir"
  ],
  "correct": 0,
  "whyCorrect": "La hipoacusia súbita bilateral, recurrente o con signos neurológicos es una bandera roja: obliga a buscar causas infecciosas, autoinmunes, vasculares o neurológicas y a remitir con urgencia.",
@@ -1565,14 +2046,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), separación",
    "texto": "Clinicians should distinguish idiopathic unilateral SSNHL from bilateral, recurrent, and neurologically associated presentations"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 2",
+   "texto": "These presentations are more likely to be associated with infectious, autoimmune, vascular, neoplastic, or central nervous system disorders and require individualized diagnostic investigation and, when appropriate, urgent multidisciplinary referral"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 2, Benefits",
+   "texto": "Appropriate evaluation may reduce delays in the diagnosis of potentially serious conditions"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 5",
+   "texto": "MRI of the internal auditory canals and brain is the preferred method to investigate vestibular schwannoma"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: no es la forma idiopática típica.",
-  "No: la idiopática suele ser unilateral.",
-  "No: el tapón produce pérdida conductiva.",
-  "No: retrasa el diagnóstico de la causa."
+  "Correcta: la forma bilateral es una bandera roja.",
+  "No: ser bilateral ya obliga a estudiar, sin esperar a que recurra.",
+  "No: retrasa el diagnóstico de una causa que puede ser grave.",
+  "No: la tomografía no basta y retrasa la remisión."
  ]
 },
 {
@@ -1581,29 +2074,41 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Hipoacusia súbita neurosensorial: antivirales y vasodilatadores",
  "difficulty": "basica",
  "src": "bsh_hsub26",
- "vignette": "Paciente con hipoacusia súbita idiopática inicia corticoide y pregunta si debe añadir <span class='hy'>un antiviral o un vasodilatador</span>. ¿Qué indicas?",
+ "vignette": "Paciente con hipoacusia súbita idiopática <span class='hy'>profunda</span> inicia corticoide y pregunta qué se le puede añadir desde el comienzo. No tiene contraindicaciones. ¿Qué puedes considerar?",
  "options": [
-  "No añadirlos de forma rutinaria",
-  "Añadir aciclovir durante dos semanas",
-  "Añadir pentoxifilina hasta recuperar",
-  "Añadir ambos si hay vértigo"
+  "Oxígeno hiperbárico",
+  "Un antiviral oral",
+  "Un vasodilatador oral",
+  "Un inmunosupresor oral"
  ],
  "correct": 0,
- "whyCorrect": "No se deben prescribir de rutina antivirales, trombolíticos, vasodilatadores ni vasoactivos en la forma idiopática, porque no muestran beneficio auditivo consistente y añaden efectos adversos.",
+ "whyCorrect": "En la pérdida profunda puede considerarse oxígeno hiperbárico junto al corticoide, con evidencia de baja certeza. Antivirales, vasodilatadores e inmunosupresores no se usan de rutina.",
  "pearl": "Idiopática: corticoide sí; antivirales y vasodilatadores no de rutina.",
  "trap": "Sumar fármacos por las teorías viral o vascular.",
  "cita": [
   {
    "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), no rutinarios",
    "texto": "Clinicians should not routinely prescribe antivirals, thrombolytics, vasodilators, vasoactive substances, or related agents for idiopathic SSNHL"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 9",
+   "texto": "Clinicians may consider hyperbaric oxygen therapy combined with corticosteroids as initial therapy in selected patients with profound SSNHL"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 9",
+   "texto": "Its use should be individualized because of low-certainty evidence"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 13",
+   "texto": "Clinicians should not routinely prescribe immunosuppressive agents, immunobiological therapies, neurotrophic factors, stem cell therapies, or other biological agents for SSNHL outside approved indications or research protocols"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: sin beneficio demostrado.",
-  "No: el antiviral no es rutinario.",
-  "No: el vasodilatador no es rutinario.",
-  "No: el vértigo no cambia la recomendación."
+  "Correcta: puede considerarse junto al corticoide en la pérdida profunda.",
+  "No: los antivirales no se prescriben de rutina.",
+  "No: los vasodilatadores no se prescriben de rutina.",
+  "No: no se recomienda fuera de indicaciones aprobadas o investigación."
  ]
 },
 {
@@ -1627,9 +2132,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), seguimiento",
    "texto": "Clinicians should obtain follow-up audiometric evaluation after treatment completion, within 2- to 3-months, and within 6-months after SSNHL onset"
+  },
+  {
+   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 15",
+   "texto": "Follow-up audiometry documents hearing recovery, identifies delayed improvement or deterioration"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es demasiado pronto y corto.",
   "Correcta: son los momentos recomendados.",
