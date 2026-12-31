@@ -127,7 +127,8 @@ MP_CONTENIDO.agregar({
         "No: en la bronquiolitis no se usan salbutamol ni solución salina hipertónica.",
         "No: primero se da oxígeno y soporte; el apoyo ventilatorio se reserva para la falla respiratoria.",
         "No: en la bronquiolitis no se usan corticoides ni antibióticos."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": 22,
@@ -1693,7 +1694,8 @@ MP_CONTENIDO.agregar({
           "No: la sola restricción hídrica no trata la emergencia de una convulsión por hiponatremia.",
           "No: una solución a dosis de mantenimiento, sin bolo hipertónico, no corrige la emergencia aguda.",
           "No: corregir todo el déficit en una hora expone a riesgo de complicaciones por corrección demasiado rápida."
-        ]
+        ],
+        "estado": "pendiente"
       },
       {
         "id": "ped-c153",
@@ -1755,7 +1757,8 @@ MP_CONTENIDO.agregar({
           "Correcta: la ecografía (signo de la diana) y el enema de reducción son el estudio y manejo de elección.",
           "No: la tomografía no es el estudio inicial de elección frente a la ecografía.",
           "No: la cirugía inmediata sin intentar primero el enema no es el manejo de primera línea."
-        ]
+        ],
+        "estado": "pendiente"
       },
       {
         "id": "ped-c155",
@@ -1786,7 +1789,8 @@ MP_CONTENIDO.agregar({
           "No: la contraindicación no depende de repetir la ecografía, sino del antecedente mismo.",
           "Correcta: el antecedente de invaginación intestinal es una contraindicación para la vacuna de rotavirus.",
           "No: no existe un esquema de dosis reducida para sortear esta contraindicación."
-        ]
+        ],
+        "estado": "pendiente"
       },
     {
         "id": "ped-c156",
@@ -2582,7 +2586,8 @@ MP_CONTENIDO.agregar({
         "Correcta: terapia preventiva, con efectividad del 91 % en los niños con infección.",
         "No: está sano con radiografía normal; lo indicado es la terapia preventiva.",
         "No: el riesgo es mayor en los primeros años; se da terapia preventiva ya."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c46",
@@ -2621,7 +2626,8 @@ MP_CONTENIDO.agregar({
         "Correcta: alto riesgo: zidovudina, lamivudina y raltegravir o nevirapina por 6 semanas.",
         "No: la zidovudina sola es el esquema del bajo riesgo.",
         "No: la profilaxis se inicia sin esperar el resultado del niño."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c47",
@@ -2656,7 +2662,8 @@ MP_CONTENIDO.agregar({
         "No: los 3 medicamentos son para el alto riesgo.",
         "Correcta: bajo riesgo: zidovudina oral durante 4 semanas.",
         "No: no se recomienda la zidovudina durante menos de 4 semanas."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c48",
@@ -2691,7 +2698,8 @@ MP_CONTENIDO.agregar({
         "No: en el expuesto perinatal el diagnóstico es virológico, no serológico.",
         "Correcta: carga viral ARN, 2 semanas después de terminar la profilaxis.",
         "No: la ELISA no sirve en el expuesto perinatal; se pide carga viral ARN."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c49",
@@ -2726,7 +2734,8 @@ MP_CONTENIDO.agregar({
         "Correcta: leche de fórmula desde el nacimiento hasta los 12 meses.",
         "No: no se da leche materna aunque el niño reciba profilaxis.",
         "No: se recomienda no dar leche materna."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c50",
@@ -3760,7 +3769,8 @@ MP_CONTENIDO.agregar({
         "No: la radiografía no es necesaria para confirmar la neumonía en el niño ambulatorio.",
         "No: está estable, con saturación de 96 % y tolera la vía oral: se trata en casa.",
         "No: en el niño escolar ambulatorio, la amoxicilina es el tratamiento de elección."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c84",
@@ -5456,7 +5466,8 @@ MP_CONTENIDO.agregar({
         "No: el corte de 94% solo aplica entre 0 y 1500 msnm; a mayor altitud el corte es más bajo.",
         "No: ≤85% corresponde al rango de 3000-3500 msnm, no al de 2001-2500 msnm.",
         "No: la definición de hipoxemia por oximetría no exige cianosis visible asociada."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c160",
@@ -5631,7 +5642,8 @@ MP_CONTENIDO.agregar({
         "No: no intervenir el derrame no está respaldado cuando hay empeoramiento clínico pese a antibiótico adecuado por 72 horas.",
         "No: la cirugía extensa rara vez es necesaria; la mayoría se tratan con drenaje, no con toracotomía de entrada.",
         "No: la presencia de un derrame paraneumónico complicado no descarta causa bacteriana ni justifica suspender antibióticos."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c165",
@@ -5821,7 +5833,8 @@ MP_CONTENIDO.agregar({
         "No: con una variación de solo −4/−2 mmHg no hay hipotensión ortostática clásica, que exige ≥ 20/10 mmHg.",
         "Correcta: en 12-19 años el corte es ≥ 40 lpm sostenido en 10 minutos sin hipotensión ortostática concomitante, y aquí el alza fue de 44 lpm.",
         "No: invierte y reduce el umbral; en adolescentes el criterio es más alto (≥ 40 lpm), no ≥ 20 lpm."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c171",
@@ -6062,7 +6075,8 @@ MP_CONTENIDO.agregar({
         "Correcta: curso de 10 días.",
         "No: la ampicilina no es tratamiento de la sífilis congénita.",
         "No: es un caso de sífilis congénita posible y requiere tratamiento."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c178",
@@ -6093,7 +6107,8 @@ MP_CONTENIDO.agregar({
         "No: igual al materno puede ser paso de anticuerpos.",
         "No: es solo el doble, una dilución.",
         "Correcta: cuatro veces el materno."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ped-c179",
@@ -6128,7 +6143,8 @@ MP_CONTENIDO.agregar({
         "No: el tratamiento materno fue adecuado y a tiempo.",
         "Correcta: menos probable.",
         "No: exige tratamiento adecuado antes del embarazo."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "ped-c180",
@@ -9916,7 +9932,8 @@ MP_CONTENIDO.agregar({
   "No: falta aclarar el diagnóstico.",
   "No: retrasa el diagnóstico de otra glomerulopatía.",
   "Correcta: busca una glomerulopatía por C3."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c272",
@@ -9947,7 +9964,8 @@ MP_CONTENIDO.agregar({
   "No: no modifica el curso renal.",
   "Correcta: es el objetivo principal.",
   "No: el C3 se recupera con el tiempo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c273",
@@ -12778,7 +12796,8 @@ MP_CONTENIDO.agregar({
   "No: el cordón puede dar resultados falsos.",
   "No: los anticuerpos maternos pueden persistir más de 15 meses.",
   "No: las pruebas de IgM comerciales no se recomiendan."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c362",
@@ -12813,7 +12832,8 @@ MP_CONTENIDO.agregar({
   "No: el neonato con signos requiere estudio inmediato.",
   "No: la treponémica neonatal no es interpretable.",
   "No: no evalúa líquido cefalorraquídeo ni huesos."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c363",
@@ -12844,7 +12864,8 @@ MP_CONTENIDO.agregar({
   "No: la dosis única no basta en infección probada.",
   "Correcta: dosis e intervalo de la primera semana.",
   "No: excede la frecuencia y la duración recomendadas."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c364",
@@ -12875,7 +12896,8 @@ MP_CONTENIDO.agregar({
   "No: no garantiza niveles sostenidos del antibiótico.",
   "No: no reemplaza el curso parenteral completo.",
   "No: la serología no define suspender antes de tiempo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c365",
@@ -12906,7 +12928,8 @@ MP_CONTENIDO.agregar({
   "Correcta: se evalúa y se da el curso de 10 días.",
   "No: deja sin tratar una posible infección.",
   "No: se requiere evaluación y curso completo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c366",
@@ -12937,7 +12960,8 @@ MP_CONTENIDO.agregar({
   "No: no basta en un neonato con signos clínicos.",
   "No: no es una alternativa para sífilis congénita.",
   "No: los datos no respaldan tratar solo con ampicilina."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c367",
@@ -12968,7 +12992,8 @@ MP_CONTENIDO.agregar({
   "No: no hay criterios de infección en el neonato.",
   "No: no se recomienda evaluación en este escenario.",
   "No: es difícil de interpretar por anticuerpos maternos."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c368",
@@ -12999,7 +13024,8 @@ MP_CONTENIDO.agregar({
   "Correcta: la persistencia indica infección del lactante.",
   "No: la treponémica puede persistir por IgG materna.",
   "No: a esta edad ya no se explica por paso materno."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c369",
@@ -13030,7 +13056,8 @@ MP_CONTENIDO.agregar({
   "Correcta: la penicilina sigue siendo el tratamiento.",
   "No: no hay datos suficientes para sustituirla.",
   "No: una dosis única de ceftriaxona es inadecuada."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c370",
@@ -13061,7 +13088,8 @@ MP_CONTENIDO.agregar({
   "Correcta: no alcanzó el descenso de cuatro veces.",
   "No: retrasa el tratamiento de un fracaso.",
   "No: bajar una dilución no es respuesta adecuada."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "ped-c371",
@@ -18283,7 +18311,8 @@ MP_CONTENIDO.agregar({
           "texto": "Do not routinely perform upper airway suctioning in babies or children with bronchiolitis. · Consider upper airway suctioning in babies and children who have respiratory distress or feeding difficulties because of upper airway secretions."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "ped-f02",
