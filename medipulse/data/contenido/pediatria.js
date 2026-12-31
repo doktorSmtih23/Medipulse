@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": 5,
@@ -11662,10 +11662,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Recién nacido de 6 días con <span class='hy'>secreción ocular</span> y edema palpebral, con sospecha de conjuntivitis infecciosa. ¿Qué estudio corresponde?",
  "options": [
-  "Ninguno: iniciar gotas y revisar en una semana",
-  "Frotis con tinciones y cultivo de la conjuntiva",
-  "Solo cultivo si no mejora con antibiótico tópico",
-  "Prueba rápida de adenovirus como único examen"
+  "Cultivo y antígeno de adenovirus",
+  "Frotis con tinciones y cultivo",
+  "Frotis con tinciones y antígeno de adenovirus",
+  "Cultivo cuando falle el antibiótico tópico"
  ],
  "correct": 1,
  "whyCorrect": "En toda sospecha de conjuntivitis neonatal infecciosa se indican cultivos, y frotis con Gram y Giemsa.",
@@ -11679,14 +11679,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Diagnostic Tests, frotis",
    "texto": "Smears for cytology and special stains (e.g., Gram, Giemsa) are recommended in cases of suspected infectious neonatal conjunctivitis"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Provider and setting, hospitalización",
+   "texto": "Hospitalization may be necessary to administer parenteral therapy for severe gonococcal conjunctivitis and is mandatory for neonatal conjunctivitis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: puede perder gonococo o clamidia con daño grave.",
+  "No: falta el frotis para las tinciones.",
   "Correcta: identifica el agente antes de decidir.",
-  "No: esperar retrasa un diagnóstico urgente.",
-  "No: no descarta las causas bacterianas."
+  "No: falta el cultivo.",
+  "No: el cultivo se pide en toda sospecha neonatal."
  ]
 },
 {
@@ -11695,12 +11699,12 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Conjuntivitis neonatal gonocócica",
  "difficulty": "residencia",
  "src": "aao_conj23",
- "vignette": "Neonato de 3 días con <span class='hy'>secreción purulenta abundante</span> y diplococos gramnegativos en el Gram. No recibe calcio intravenoso. ¿Qué antibiótico y dosis indica?",
+ "vignette": "Neonato de 3 días con <span class='hy'>secreción purulenta abundante</span> y diplococos gramnegativos en el Gram. ¿Qué antibiótico y dosis indica?",
  "options": [
-  "Ceftriaxona 25 a 50 mg/kg en dosis única, máximo 250 mg",
-  "Eritromicina oral 50 mg/kg al día durante catorce días",
-  "Ungüento de eritromicina al 0,5 % cada seis horas por siete días",
-  "Azitromicina oral 20 mg/kg al día durante tres días"
+  "Ceftriaxona 25 a 50 mg/kg en dosis única",
+  "Ceftriaxona 100 mg/kg al día por siete días",
+  "Eritromicina oral 50 mg/kg al día por 14 días",
+  "Ungüento de eritromicina al 0,5 % en ambos ojos"
  ],
  "correct": 0,
  "whyCorrect": "La oftalmía neonatal por gonococo se trata con ceftriaxona 25 a 50 mg/kg IV o IM en dosis única, sin pasar de 250 mg.",
@@ -11710,14 +11714,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Apéndice 4, neonatos",
    "texto": "25–50 mg/kg intravenous or IM, single dose, not to exceed 250 mg"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Apéndice 4, neonatos",
+   "texto": "Erythromycin base or ethylsuccinate … 50 mg/kg body weight/day orally divided into four doses a day for 14 days"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Prevención",
+   "texto": "Single-use tubes of ophthalmic ointment containing 0.5% erythromycin are used as the standard prophylactic agent to prevent ophthalmia neonatorum"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: tratamiento sistémico en dosis única.",
+  "Correcta: tratamiento sistémico, sin pasar de 250 mg.",
+  "No: la dosis es menor y única.",
   "No: es el esquema para clamidia.",
-  "No: el tópico solo no trata la infección.",
-  "No: es la alternativa para clamidia."
+  "No: es la profilaxis al nacer, no el tratamiento."
  ]
 },
 {
@@ -11726,16 +11738,16 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Conjuntivitis neonatal con calcio intravenoso",
  "difficulty": "avanzada",
  "src": "aao_conj23",
- "vignette": "Neonato con oftalmía gonocócica que está recibiendo <span class='hy'>calcio intravenoso</span>. ¿Qué antibiótico indica?",
+ "vignette": "Recién nacido hospitalizado con nutrición parenteral que incluye calcio intravenoso. Presenta <span class='hy'>conjuntivitis purulenta</span> y se confirma gonococo. ¿Qué esquema eliges?",
  "options": [
-  "Ceftriaxona en la dosis habitual",
-  "Ciprofloxacino oral durante siete días",
-  "Doxiciclina oral durante siete días",
+  "Ceftriaxona en dosis única",
+  "Ceftriaxona cada día por siete días",
+  "Cefotaxima 100 mg/kg al día por siete días",
   "Cefotaxima 100 mg/kg en dosis única"
  ],
  "correct": 3,
  "whyCorrect": "Cuando no puede darse ceftriaxona por la administración simultánea de calcio intravenoso, se usa cefotaxima 100 mg/kg IV o IM en dosis única.",
- "pearl": "La ceftriaxona puede precipitar con el calcio en el neonato.",
+ "pearl": "La infección por gonococo exige antibiótico sistémico.",
  "trap": "Dar ceftriaxona sin revisar los líquidos que recibe.",
  "cita": [
   {
@@ -11745,13 +11757,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Apéndice 4, neonatos",
    "texto": "Cefotaxime 100 mg/kg body weight intravenous or IM, single dose"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Gonococcal Conjunctivitis",
+   "texto": "Systemic antibiotic therapy is necessary to treat gonococcal conjunctivitis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: está contraindicada por el calcio.",
-  "No: las quinolonas no son el esquema neonatal.",
-  "No: las tetraciclinas no se usan en neonatos.",
+  "No: no debe darse con calcio intravenoso.",
+  "No: no debe darse con calcio intravenoso.",
+  "No: es en dosis única, no por siete días.",
   "Correcta: es la alternativa indicada."
  ]
 },
@@ -11763,30 +11779,34 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Lactante de 12 días con conjuntivitis por <span class='hy'>Chlamydia trachomatis</span> confirmada. ¿Cuál es el tratamiento adecuado?",
  "options": [
-  "Doxiciclina oral 4 mg/kg al día durante 7 días",
-  "Ungüento de tetraciclina cada seis horas por 14 días",
-  "Gotas de tobramicina cada cuatro horas por 10 días",
-  "Eritromicina oral 50 mg/kg al día durante 14 días"
+  "Eritromicina en ungüento por 7 días",
+  "Eritromicina en ungüento por 14 días",
+  "Eritromicina oral 50 mg/kg al día por 7 días",
+  "Eritromicina oral 50 mg/kg al día por 14 días"
  ],
  "correct": 3,
  "whyCorrect": "Más de la mitad de estos lactantes tiene infección en nasofaringe, tracto genital o pulmón, por lo que el tratamiento es sistémico: eritromicina 50 mg/kg/día en cuatro dosis por 14 días.",
- "pearl": "Añadir tratamiento tópico no aporta.",
+ "pearl": "No hay datos que apoyen añadir tratamiento tópico.",
  "trap": "Tratar solo el ojo y dejar la neumonía en incubación.",
  "cita": [
   {
-   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
-   "texto": "systemic therapy is indicated"
-  },
-  {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Apéndice 4, neonatos",
    "texto": "50 mg/kg body weight/day orally divided into four doses a day for 14 days"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
+   "texto": "Because more than 50% of infants with chlamydial conjunctivitis may also be infected at other sites such as the nasopharynx, genital tract, or lungs, systemic therapy is indicated"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
+   "texto": "There are no data to support the use of topical therapy in addition to systemic therapy"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la doxiciclina no se usa en neonatos.",
-  "No: el tópico no cubre los otros sitios.",
-  "No: no es activa contra clamidia.",
+  "No: el tópico no trata los otros focos.",
+  "No: el tópico no trata la infección en otros sitios.",
+  "No: el curso es de 14 días.",
   "Correcta: trata el ojo y los otros focos."
  ]
 },
@@ -11796,7 +11816,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Conjuntivitis neonatal: vigilancia con eritromicina",
  "difficulty": "dificil",
  "src": "aao_conj23",
- "vignette": "Lactante de 4 semanas en tratamiento oral con <span class='hy'>eritromicina</span> por conjuntivitis por clamidia empieza con vómito en proyectil y avidez por comer. ¿Qué debe sospechar?",
+ "vignette": "Lactante de 4 semanas en tratamiento con <span class='hy'>eritromicina</span> oral empieza con vómito en proyectil y avidez por comer. ¿Qué debe sospechar?",
  "options": [
   "Invaginación intestinal",
   "Estenosis hipertrófica del píloro",
@@ -11805,7 +11825,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "La eritromicina oral en menores de 6 semanas se ha asociado con estenosis hipertrófica del píloro, que debe vigilarse.",
- "pearl": "El vómito es no bilioso y el lactante queda con hambre.",
+ "pearl": "El riesgo descrito es en lactantes menores de 6 semanas.",
  "trap": "Atribuir el vómito a intolerancia gástrica y seguir sin estudiar.",
  "cita": [
   {
@@ -11813,12 +11833,12 @@ MP_CONTENIDO.agregar({
    "texto": "An association between oral erythromycin and infantile hypertrophic pyloric stenosis has been reported in infants aged less than 6 weeks who were treated with this drug."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: cursa con dolor cólico y deposición con sangre.",
+  "No: no es la asociación descrita con este fármaco.",
   "Correcta: efecto descrito del macrólido a esta edad.",
-  "No: no produce vómito en proyectil de inicio así.",
-  "No: son regurgitaciones sin patrón en proyectil."
+  "No: no es la asociación descrita con este fármaco.",
+  "No: no es lo que este fármaco obliga a descartar."
  ]
 },
 {

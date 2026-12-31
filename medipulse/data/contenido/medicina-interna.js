@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": 1,
@@ -19899,25 +19899,41 @@ MP_CONTENIDO.agregar({
  "options": [
   "Aciclovir intravenoso",
   "Pirimetamina más sulfadiazina",
-  "Anfotericina B liposomal",
+  "Anfotericina B más flucitosina",
   "Ganciclovir intravenoso"
  ],
  "correct": 1,
- "whyCorrect": "Con CD4 menor de 100, lesiones focales en anillo e IgG positiva, la primera sospecha es toxoplasmosis cerebral. Se trata 6 semanas y luego se da profilaxis secundaria.",
- "pearl": "El trimetoprim-sulfametoxazol es la alternativa si no hay pirimetamina.",
- "trap": "Hacer una biopsia antes de una prueba terapéutica.",
+ "whyCorrect": "Con CD4 menor de 100, lesiones focales en anillo e IgG positiva, la toxoplasmosis cerebral es una de las primeras causas a descartar. Se trata 6 semanas y sigue la profilaxis secundaria.",
+ "pearl": "El trimetoprim-sulfametoxazol es otra opción de tratamiento.",
+ "trap": "Atribuir las lesiones a criptococo sin mirar la imagen ni la serología.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
-   "texto": "la toxoplasmosis cerebral es una de las primeras etiologías a descartar"
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, toxoplasmosis (tratamiento)",
+   "texto": "Pirimetamina + sulfadiazina o trimetoprim/sulfametoxazol durante 6 semanas, seguido de profilaxis secundaria."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, toxoplasmosis (imagen)",
+   "texto": "Lesiones en anillo, localizadas a menudo en los ganglios basales o el tálamo."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, encefalitis por herpes",
+   "texto": "Aciclovir intravenoso durante 14-21 días … Encefalitis por virus del"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, meningitis criptocócica (tratamiento)",
+   "texto": "Inducción (2 semanas): Anfotericina liposomal 3-4 mg/kg al día + flucitosina 25 mg/kg cuatro veces al día durante 2 semanas."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026",
+   "texto": "En pacientes con lesiones focales y CD4 <100 células/mm³, la toxoplasmosis cerebral es una de las primeras etiologías a descartar"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: trata la encefalitis por herpes.",
+  "No: es el tratamiento de la encefalitis por herpes.",
   "Correcta: trata la causa más probable.",
-  "No: trata la meningitis criptocócica.",
-  "No: trata la infección por citomegalovirus."
+  "No: es la inducción de la meningitis criptocócica.",
+  "No: no trata la causa que sugieren las lesiones y la serología."
  ]
 },
 {
@@ -19928,27 +19944,31 @@ MP_CONTENIDO.agregar({
  "src": "udea_urg26",
  "vignette": "Mujer de 40 años con VIH y meningitis por criptococo en tratamiento de inducción. Persisten la cefalea y el vómito. La <span class='hy'>presión de apertura es de 38 cmH₂O</span> y la imagen no muestra masas. ¿Qué haces?",
  "options": [
-  "Acetazolamida oral",
+  "Derivación ventriculoperitoneal",
   "Dexametasona intravenosa",
   "Punciones lumbares evacuadoras",
   "Manitol intravenoso"
  ],
  "correct": 2,
- "whyCorrect": "La hipertensión intracraneal por criptococo se maneja con punciones lumbares terapéuticas seriadas. Aumenta la mortalidad si no se controla.",
+ "whyCorrect": "La hipertensión intracraneal por criptococo se maneja con punciones lumbares terapéuticas seriadas.",
  "pearl": "La inducción combina anfotericina B liposomal y flucitosina.",
- "trap": "Usar esteroides o manitol como en el edema por tumor.",
+ "trap": "Buscar un fármaco para bajar la presión y aplazar las punciones.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, meningitis criptocócica (presión alta)",
    "texto": "Punciones lumbares terapéuticas seriadas para la hipertensión intracraneal"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, meningitis criptocócica (tratamiento)",
+   "texto": "Inducción (2 semanas): Anfotericina liposomal 3-4 mg/kg al día + flucitosina 25 mg/kg cuatro veces al día durante 2 semanas."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no se recomienda en este contexto.",
-  "No: no es útil y puede empeorar la infección.",
-  "Correcta: alivia la presión de forma directa.",
-  "No: no corrige el mecanismo."
+  "No: la medida descrita son las punciones seriadas.",
+  "No: no es la medida para esta hipertensión.",
+  "Correcta: es la medida descrita.",
+  "No: no es la medida para esta hipertensión."
  ]
 },
 {
@@ -19966,20 +19986,44 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "El cuadro sugiere leucoencefalopatía multifocal progresiva por virus JC. El tratamiento es iniciar u optimizar la terapia antirretroviral, con vigilancia del síndrome inflamatorio de reconstitución inmune.",
- "pearl": "La toxoplasmosis suele dar lesiones con realce y efecto de masa.",
+ "pearl": "La toxoplasmosis suele dar lesiones en anillo en ganglios basales o tálamo.",
  "trap": "Tratar como toxoplasmosis toda lesión cerebral en VIH.",
  "cita": [
   {
    "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo en el paciente que vive con VIH",
    "texto": "PCR para el virus JC en LCR (E 98 %, S 76 %)"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, leucoencefalopatía (síntomas)",
+   "texto": "Ataxia, hemiparesia, trastornos del movimiento, anomalías conductuales y cognitivas, ceguera cortical, convulsiones."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, leucoencefalopatía (tratamiento)",
+   "texto": "Inicio/optimización del tratamiento … antirretroviral combinado (TARc), pero"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, citomegalovirus (imagen)",
+   "texto": "La hiperintensidad periventricular lineal con realce de gadolinio"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, toxoplasmosis (imagen)",
+   "texto": "Lesiones en anillo, localizadas a menudo en los ganglios basales o el tálamo."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, meningitis criptocócica (pruebas)",
+   "texto": "Antígeno criptocócico … Meningitis criptocócica"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Estado confusional agudo, tabla, leucoencefalopatía (reconstitución)",
+   "texto": "cuidado con el síndrome inflamatorio de reconstitución inmunitaria (SIRI) que requiere corticosteroides."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la criptococosis causa sobre todo meningitis.",
+  "No: es la prueba de la meningitis criptocócica.",
   "Correcta: es el agente de la leucoencefalopatía multifocal.",
-  "No: causa ventriculitis o encefalitis periventricular.",
-  "No: causa lesiones con realce en anillo."
+  "No: el citomegalovirus da realce periventricular lineal.",
+  "No: la toxoplasmosis da lesiones en anillo."
  ]
 },
 {
@@ -19988,29 +20032,37 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · ACV: ictus del despertar",
  "difficulty": "avanzada",
  "src": "udea_urg26",
- "vignette": "Mujer de 66 años que despertó con afasia y hemiparesia derecha; NIHSS 11. Se acostó bien hace 8 horas y la encontraron hace 2. Sin oclusión de gran vaso. La resonancia muestra <span class='hy'>lesión en difusión sin cambios en FLAIR</span>. No tiene contraindicaciones. ¿Qué haces?",
+ "vignette": "Mujer de 66 años que despertó con afasia y hemiparesia derecha; NIHSS 11. Se acostó bien hace 8 horas y la encontraron hace 2. Sin oclusión de gran vaso. La resonancia muestra <span class='hy'>lesión en difusión sin cambios en FLAIR</span>. La TAC no muestra sangrado. ¿Qué haces?",
  "options": [
   "Trombólisis intravenosa",
-  "Solo aspirina: pasaron más de 4,5 horas",
-  "Trombectomía mecánica",
+  "Aspirina más clopidogrel",
+  "Control de la presión y vigilancia",
   "Anticoagulación con heparina"
  ],
  "correct": 0,
- "whyCorrect": "La discordancia entre difusión y FLAIR sugiere un inicio reciente. Permite seleccionar para trombólisis a pacientes con ictus del despertar o de hora desconocida.",
- "pearl": "Si el FLAIR ya es positivo, el infarto probablemente lleva más de 4,5 horas.",
+ "whyCorrect": "En el ictus del despertar, la discordancia entre difusión y FLAIR permite tratar con trombólisis si la paciente llega dentro de las 4,5 horas de encontrarla con síntomas y el NIHSS es menor de 25.",
+ "pearl": "Cuando no se conoce la hora de inicio, la neuroimagen avanzada pesa más.",
  "trap": "Descartar la trombólisis solo porque no se conoce la hora de inicio.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV",
-   "texto": "siempre y cuando existan en la RM cambios de señal en DWI y ausencia de cambios en FLAIR (discordancia DWI/FLAIR)"
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV, criterios de tiempo",
+   "texto": "Tiempo de inicio de los síntomas desconocido, con ingreso al centro asistencial dentro de las 4,5 horas desde el momento en que el paciente es encontrado sintomático, incluyendo los ACV del despertar."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV, imagen",
+   "texto": "En los casos de tiempo de inicio desconocido o ACV del despertar, adquiere especial relevancia la evaluación basada en neuroimagen avanzada."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV, perlas",
+   "texto": "Se recomienda utilizar rt-PA endovenoso (alteplasa) en pacientes con ictus del despertar o con inicio indeterminado y >4.5hr desde la última vez que fueron vistos bien siempre y cuando existan en la RM cambios de señal en DWI y ausencia de cambios en FLAIR (discordancia DWI/FLAIR), en ausencia de ASPECTS ≤7 puntos o NIHSS ≥25"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: la imagen apoya un inicio reciente.",
-  "No: la imagen amplía la selección.",
-  "No: no tiene oclusión de gran vaso.",
-  "No: no es el tratamiento agudo."
+  "Correcta: la imagen permite seleccionarla.",
+  "No: cumple los criterios para trombólisis.",
+  "No: cumple los criterios para trombólisis.",
+  "No: cumple los criterios para trombólisis."
  ]
 },
 {
@@ -20027,21 +20079,21 @@ MP_CONTENIDO.agregar({
   "50 mg"
  ],
  "correct": 1,
- "whyCorrect": "La dosis en el ACV es 0,25 mg/kg con un máximo de 25 mg. Por peso serían 30 mg, así que se aplica el tope.",
- "pearl": "La dosis para el infarto de miocardio es mayor y no se debe usar en el ACV.",
+ "whyCorrect": "La dosis en el ACV es 0,25 mg/kg con un máximo de 25 mg. Con 120 kg el cálculo pasa ese máximo, así que se aplica el tope.",
+ "pearl": "El tenecteplase es una alternativa a la alteplasa como trombolítico.",
  "trap": "Calcular por peso y olvidar el máximo.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV",
-   "texto": "dosis de 0.25 mg/Kg único bolo, dosis maxima de 25 mg"
+   "donde": "Memorias de Urgencias UdeA 2026, Ventanas extendidas en ACV, trombolítico",
+   "texto": "Debemos recordar que no solo contamos con alteplase como trombolitico de elección, el tenecteplase es otro de los medicamentos que podemos utilizar (dosis de 0.25 mg/Kg único bolo, dosis maxima de 25 mg"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es una dosis insuficiente.",
+  "No: queda por debajo de 0,25 mg/kg con su tope.",
   "Correcta: es la dosis máxima.",
   "No: supera el máximo.",
-  "No: supera el máximo y aumenta el sangrado."
+  "No: supera el máximo."
  ]
 },
 {
@@ -20058,21 +20110,33 @@ MP_CONTENIDO.agregar({
   "Siete días antes"
  ],
  "correct": 1,
- "whyCorrect": "La cirugía ortopédica mayor tiene alto riesgo de sangrado: los anticoagulantes orales directos se suspenden dos días antes. Con riesgo bajo o moderado se suspenden un día antes.",
- "pearl": "No se necesita terapia puente con heparina.",
+ "whyCorrect": "La cirugía ortopédica mayor tiene alto riesgo de sangrado: los anticoagulantes orales directos se suspenden dos días antes. Con riesgo bajo se suspenden un día antes.",
+ "pearl": "La terapia puente se plantea en quienes venían con warfarina.",
  "trap": "Aplicar los cinco días de la warfarina a un anticoagulante directo.",
  "cita": [
   {
    "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
    "texto": "Los DOAC se interrumpen 1 día antes de procedimientos con bajo riesgo de sangrado y dos días antes de procedimientos con alto riesgo de sangrado"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, riesgo de sangrado",
+   "texto": "Alto Riesgo de sangrado: cualquier cirugía con anestesia espinal/epidural. Cirugías: ortopédica mayor, oncológica mayor, toraco-abdominal mayor, CPRE, Biopsia renal, etc."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, warfarina",
+   "texto": "La Warfarina se interrumpe 5 días antes de un procedimiento y se puede reanudar la noche de la cirugía en la mayoría de los casos."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, terapia puente",
+   "texto": "Paso 5: si el procedimiento no es urgente, definir si requiere terapia puente (anticoagulación previa con Warfarina)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es el tiempo con riesgo bajo o moderado.",
+  "No: es el tiempo con riesgo bajo.",
   "Correcta: es una cirugía de alto riesgo de sangrado.",
   "No: es el tiempo de la warfarina.",
-  "No: prolonga el riesgo de trombosis."
+  "No: supera el plazo de un anticoagulante directo."
  ]
 },
 {
@@ -20086,55 +20150,67 @@ MP_CONTENIDO.agregar({
   "Esta noche",
   "A las 24 horas de la cirugía",
   "De 48 a 72 horas tras la cirugía",
-  "A los 14 días de la cirugía"
+  "Entre 5 y 7 días tras la cirugía"
  ],
  "correct": 2,
  "whyCorrect": "Después de un procedimiento con alto riesgo de sangrado, el anticoagulante directo se reinicia a las 48 a 72 horas. Con riesgo bajo se reinicia a las 24 horas.",
- "pearl": "Mientras tanto se puede usar tromboprofilaxis en dosis baja.",
- "trap": "Reiniciar pronto porque hace efecto en pocas horas.",
+ "pearl": "La warfarina, en cambio, suele reanudarse la noche de la cirugía.",
+ "trap": "Aplicar al anticoagulante directo el reinicio de la warfarina en la noche de la cirugía.",
  "cita": [
   {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, riesgo de sangrado",
+   "texto": "Alto Riesgo de sangrado: cualquier cirugía con anestesia espinal/epidural. Cirugías: ortopédica mayor, oncológica mayor, toraco-abdominal mayor, CPRE, Biopsia renal, etc."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, warfarina",
+   "texto": "La Warfarina se interrumpe 5 días antes de un procedimiento y se puede reanudar la noche de la cirugía en la mayoría de los casos."
+  },
+  {
    "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
-   "texto": "48 a 72 horas después de los procedimientos con alto riesgo de sangrado"
+   "texto": "Los DOAC se reanudan 24 horas después de los procedimientos con bajo riesgo de sangrado y 48 a 72 horas después de los procedimientos con alto riesgo de sangrado"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el riesgo de sangrado es alto.",
   "No: es el tiempo con riesgo bajo.",
   "Correcta: equilibra sangrado y trombosis.",
-  "No: prolonga el riesgo de embolia."
+  "No: supera las 48 a 72 horas descritas."
  ]
 },
 {
  "id": "mi-c532",
- "tipo": "conducta",
- "topic": "Hematología · Anticoagulación perioperatoria: terapia puente",
+ "tipo": "datos",
+ "topic": "Hematología · Anticoagulación perioperatoria: riesgo tromboembólico",
  "difficulty": "dificil",
  "src": "udea_urg26",
- "vignette": "¿En cuál de estos pacientes que toman warfarina valoras la <span class='hy'>terapia puente con heparina</span> antes de una cirugía electiva?",
+ "vignette": "Antes de una cirugía electiva, ¿cuál de estos pacientes que toman warfarina tiene <span class='hy'>riesgo tromboembólico alto</span>?",
  "options": [
-  "Fibrilación auricular con CHA₂DS₂-VASc de 3",
-  "Prótesis aórtica mecánica sin fibrilación",
-  "Trombosis venosa profunda de hace 2 años",
+  "Fibrilación auricular con CHA₂DS₂-VASc de 5",
+  "Prótesis aórtica mecánica en ritmo sinusal",
+  "Trombosis venosa profunda de hace 6 meses",
   "Prótesis mitral mecánica"
  ],
  "correct": 3,
- "whyCorrect": "La terapia puente se valora con riesgo tromboembólico alto: prótesis mitral mecánica, fibrilación auricular con CHA₂DS₂-VASc de 7 o más, o trombosis en los últimos 3 meses.",
- "pearl": "En los demás casos aumenta el sangrado sin reducir los eventos embólicos.",
- "trap": "Dar heparina a todo paciente que suspende la warfarina.",
+ "whyCorrect": "Son de alto riesgo la prótesis mitral mecánica, la fibrilación auricular con CHA₂DS₂-VASc de 7 o más y la trombosis de los últimos 3 meses.",
+ "pearl": "Antes se define si el procedimiento es urgente.",
+ "trap": "Dar el mismo riesgo a toda prótesis mecánica.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico",
-   "texto": "alto riesgo (Válvula mitral mecánica, fibrilación auricular con CHA2DS2 Vasc score ≥7, TEP/TVP en últimos 3 meses)"
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, riesgo tromboembólico",
+   "texto": "Paso 3: definir el riesgo tromboembólico. Ejemplo: alto riesgo (Válvula mitral mecánica, fibrilación auricular con CHA2DS2 Vasc score ≥7, TEP/TVP en últimos 3 meses) – moderado riesgo (prótesis valvular aórtica + FA) – bajo riesgo (prótesis valvular aórtica sin FA)."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Riesgo isquémico vs hemorrágico, terapia puente",
+   "texto": "Paso 5: si el procedimiento no es urgente, definir si requiere terapia puente (anticoagulación previa con Warfarina)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su riesgo no es alto.",
-  "No: su riesgo es bajo sin fibrilación auricular.",
-  "No: el evento no es reciente.",
-  "Correcta: tiene alto riesgo de trombosis."
+  "No: el corte de alto riesgo es 7 o más.",
+  "No: en ritmo sinusal su riesgo es bajo.",
+  "No: el evento no es de los últimos 3 meses.",
+  "Correcta: es de alto riesgo por sí sola."
  ]
 },
 {
@@ -20145,27 +20221,43 @@ MP_CONTENIDO.agregar({
  "src": "udea_urg26",
  "vignette": "Mujer de 38 años con trasplante renal hace 4 meses. Su creatinina pasó de 1,1 a 1,8 mg/dL. Hace una semana inició <span class='hy'>claritromicina</span>. Tiene temblor. ¿Qué explica mejor el cuadro?",
  "options": [
-  "Rechazo hiperagudo",
-  "Estenosis de la arteria renal",
+  "Infección por virus BK",
+  "Estenosis de la arteria del injerto",
   "Toxicidad por tacrolimus",
-  "Recurrencia de la enfermedad de base"
+  "Toxicidad por micofenolato"
  ],
  "correct": 2,
- "whyCorrect": "Los macrólidos y los azoles elevan los niveles de los inhibidores de la calcineurina, que son nefrotóxicos. Se miden los niveles y se revisan las interacciones.",
- "pearl": "El temblor y la hipertensión apoyan la toxicidad.",
+ "whyCorrect": "Entre la primera semana y los seis meses hay que pensar en toxicidad por inhibidores de la calcineurina. Los macrólidos interactúan con ellos: se miden los niveles y se revisan las interacciones.",
+ "pearl": "Ante la sospecha se miden los niveles y se pide un Doppler renal urgente.",
  "trap": "Tratar un rechazo sin medir los niveles del inmunosupresor.",
  "cita": [
   {
    "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el paciente trasplantado de riñón",
    "texto": "Interacciones (azoles, macrólidos, antiepilépticos, jugo de toronja)"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, etapa temprana",
+   "texto": "(1 semana – 6 meses) Rechazo agudo • Toxicidad por inhibidores de la calcineurina • Infección por virus BK • Complicaciones urológicas"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, etapa tardía",
+   "texto": "(> 6 meses) Rechazo mediado por anticuerpos crónico • Estenosis de la arteria del trasplante renal • Glomerulonefritis • Rechazo tardío • Toxicidad crónica por inhibidores de la calcineurina"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, etapa tardía, resumen",
+   "texto": "Tardío: daño crónico o recurrencia de enfermedad."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, conducta inicial",
+   "texto": "Medición de niveles de tacrolimus o ciclosporina • Revisión de interacciones farmacológicas • Ecografía Doppler renal urgente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ocurre en horas o días tras el trasplante.",
-  "No: es más propia de la etapa tardía.",
-  "Correcta: la claritromicina eleva sus niveles.",
-  "No: es más propia de la etapa tardía."
+  "No: el dato que decide es el macrólido recién iniciado.",
+  "No: no explica el temblor tras iniciar el macrólido.",
+  "Correcta: el macrólido interactúa con el tacrolimus.",
+  "No: el macrólido interactúa con los inhibidores de la calcineurina."
  ]
 },
 {
@@ -20179,24 +20271,40 @@ MP_CONTENIDO.agregar({
   "Ecografía Doppler del injerto",
   "Carga viral de virus BK",
   "Anticuerpos donante específicos",
-  "Biopsia programada en una semana"
+  "Biopsia inmediata del injerto"
  ],
  "correct": 0,
- "whyCorrect": "La anuria súbita en la primera semana obliga a descartar una trombosis arterial o venosa del injerto. El Doppler urgente es el primer estudio.",
+ "whyCorrect": "En la primera semana hay que pensar en una trombosis arterial o venosa del injerto. La conducta inicial incluye un Doppler renal urgente.",
  "pearl": "El tiempo desde el trasplante orienta la causa.",
  "trap": "Atribuir la anuria a necrosis tubular sin evaluar los vasos.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el paciente trasplantado de riñón",
-   "texto": "Ecografía Doppler renal urgente"
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, etapa inmediata",
+   "texto": "Trombosis arterial o venosa • Rechazo hiperagudo"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, conducta inicial",
+   "texto": "Medición de niveles de tacrolimus o ciclosporina • Revisión de interacciones farmacológicas • Ecografía Doppler renal urgente"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, biopsia",
+   "texto": "Toda disfunción del injerto sin causa evidente en imagen requiere biopsia."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, etapa temprana",
+   "texto": "(1 semana – 6 meses) Rechazo agudo • Toxicidad por inhibidores de la calcineurina • Infección por virus BK • Complicaciones urológicas"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Lesión renal aguda en el trasplantado, orientación temporal",
+   "texto": "El tiempo postrasplante orienta la etiología:"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: evalúa el flujo del injerto.",
   "No: esa infección aparece más tarde.",
-  "No: no descarta una trombosis urgente.",
-  "No: retrasa el diagnóstico."
+  "No: es un laboratorio y no evalúa los vasos.",
+  "No: va después, si la imagen no muestra la causa."
  ]
 },
 {
@@ -20205,29 +20313,33 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Paro traumático: toracotomía de reanimación",
  "difficulty": "avanzada",
  "src": "udea_urg26",
- "vignette": "Hombre de 24 años con herida por arma cortopunzante precordial. Pierde el pulso al ingresar; <span class='hy'>lleva 5 minutos de RCP</span>. La ecografía muestra taponamiento. Hay cirujano en la sala. ¿Qué sigue?",
+ "vignette": "Hombre de 24 años con herida por arma cortopunzante precordial. Pierde el pulso al ingresar; <span class='hy'>lleva 5 minutos de RCP</span>. La ecografía muestra taponamiento. Está en la sala de reanimación de un centro de trauma. ¿Qué sigue?",
  "options": [
-  "Continuar RCP y epinefrina cada 3 minutos",
+  "Transfusión masiva y continuar compresiones",
   "Toracotomía de reanimación",
-  "Terminar la reanimación",
-  "Tomografía de tórax"
+  "Pericardiocentesis guiada por ecografía",
+  "Toracostomía bilateral con tubo"
  ],
  "correct": 1,
- "whyCorrect": "En el trauma penetrante de tórax, la toracotomía de reanimación se indica con menos de 15 minutos de RCP. Permite liberar el taponamiento y controlar la lesión.",
+ "whyCorrect": "En el trauma penetrante de tórax con taponamiento, la toracotomía de reanimación se indica con menos de 15 minutos de RCP.",
  "pearl": "En el trauma cerrado el límite es de 10 minutos.",
  "trap": "Tratar el paro traumático como uno de origen cardíaco.",
  "cita": [
   {
-   "donde": "Memorias de Urgencias UdeA 2026, Reanimación del paciente en paro cardiaco de origen traumático",
-   "texto": "Trauma cerrado de tórax RCCP menor 10 minutos Trauma tórax penetrante RCCP menor 15 minutos"
+   "donde": "Memorias de Urgencias UdeA 2026, Paro de origen traumático, toracotomía",
+   "texto": "INDICACIONES DE TORACOTOMÍA DE REANIMACIÓN Signos de vida Taponamiento cardíaco Trauma cerrado de tórax RCCP menor 10 minutos Trauma tórax penetrante RCCP menor 15 minutos"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Paro de origen traumático, objetivo",
+   "texto": "El objetivo del tratamiento es abordar rápidamente las causas potencialmente reversibles."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no corrige la causa mecánica.",
-  "Correcta: corrige una causa reversible.",
-  "No: tiene una causa tratable.",
-  "No: no se traslada a un paciente en paro."
+  "No: no libera el taponamiento.",
+  "Correcta: está indicada con menos de 15 minutos de RCP.",
+  "No: la indicación descrita aquí es la toracotomía.",
+  "No: el hallazgo es un taponamiento."
  ]
 },
 {
@@ -20236,14 +20348,14 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Ecografía en el paro: cuándo interpretar la imagen",
  "difficulty": "residencia",
  "src": "udea_urg26",
- "vignette": "Durante una RCP quieres usar ecografía cardíaca <span class='hy'>sin prolongar las pausas</span>. ¿Cuál es la mejor forma de hacerlo?",
+ "vignette": "Durante una RCP vas a usar ecografía cardíaca con el algoritmo de las <span class='hy'>tres pausas</span>. ¿Qué práctica es la correcta?",
  "options": [
-  "Buscar la ventana cuando se detienen las compresiones",
-  "Pausar 20 segundos para tener buena imagen",
-  "Interpretar en vivo durante la pausa",
-  "Grabar en la pausa e interpretar durante las compresiones"
+  "Poner la sonda al detener las compresiones",
+  "Usar como primera la ventana paraesternal",
+  "Grabar un clip corto y leerlo después",
+  "Leer en vivo durante la pausa de 10 segundos"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La sonda se ubica antes de la pausa, se graba un clip corto y se interpreta al reanudar las compresiones. La pausa no debe pasar de 10 segundos.",
  "pearl": "La ventana subxifoidea interfiere menos con las manos y los parches.",
  "trap": "Buscar una imagen perfecta a costa de la perfusión.",
@@ -20251,14 +20363,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo: guía para la reanimación",
    "texto": "Debe grabar el clip (\"Save\") y analizarlo mientras se reanudan las compresiones"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo, sonda",
+   "texto": "Regla de Oro: La sonda debe estar posicionada antes de que se detengan las compresiones"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo, ventana",
+   "texto": "Ventana subxifoidea: Es la preferida porque no interfiere con las manos del reanimador ni con los parches del desfibrilador."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Ecografía intraparo, pausas",
+   "texto": "El protocolo se basa en dividir la evaluación ecográfica en 3 pasos que coinciden con las pausas de chequeo de ritmo (cada 2 minutos), garantizando que el tiempo de la pausa nunca exceda los 10 segundos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la sonda debe estar ubicada antes.",
-  "No: supera el máximo de 10 segundos.",
-  "No: prolonga la pausa.",
-  "Correcta: separa la captura de la interpretación."
+  "No: la sonda se ubica antes de la pausa.",
+  "No: la preferida es la subxifoidea.",
+  "Correcta: separa la captura de la interpretación.",
+  "No: se graba y se lee al reanudar las compresiones."
  ]
 },
 {
@@ -20284,13 +20408,14 @@ MP_CONTENIDO.agregar({
    "texto": "Estos pacientes tienen mayor supervivencia y requieren un manejo hemodinámico agresivo (vasopresores/inotrópicos)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: tiene mayor supervivencia.",
   "No: el ritmo no es desfibrilable.",
   "No: está en choque profundo.",
   "Correcta: trata la hipotensión extrema."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c538",
@@ -20298,16 +20423,16 @@ MP_CONTENIDO.agregar({
  "topic": "Urgencias · Líquidos en el paciente congestivo: responde pero no tolera",
  "difficulty": "avanzada",
  "src": "udea_urg26",
- "vignette": "Mujer de 68 años con sepsis y falla cardíaca, hipotensa. El gasto sube 14 % al elevar las piernas. La ecografía muestra <span class='hy'>líneas B difusas y congestión venosa grave</span>. ¿Qué haces?",
+ "vignette": "Mujer de 68 años con sepsis y falla cardíaca, hipotensa. La elevación pasiva de las piernas es positiva. La ecografía muestra <span class='hy'>líneas B difusas y congestión venosa grave</span>. ¿Cuál es su perfil y qué haces?",
  "options": [
-  "Bolo de 30 mL/kg",
-  "Iniciar vasopresor",
-  "Diurético como única medida",
-  "Bolos de 500 mL hasta que no responda"
+  "Responde y tolera: dar más volumen",
+  "Responde y no tolera: iniciar vasoactivo",
+  "No responde y no tolera: retirar líquido",
+  "No responde y tolera: manejo conservador"
  ],
  "correct": 1,
- "whyCorrect": "Responde a líquidos, pero no los tolera. En ese perfil se favorecen los vasoactivos y se evita agregar volumen.",
- "pearl": "Responder a líquidos no significa necesitarlos.",
+ "whyCorrect": "Responde a líquidos, pero no los tolera. En ese perfil el manejo es con vasoactivos.",
+ "pearl": "La respuesta a líquidos se valora junto con la tolerancia.",
  "trap": "Dar volumen solo porque la prueba dinámica fue positiva.",
  "cita": [
   {
@@ -20317,14 +20442,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, perfiles hemodinámicos (respuesta, tolerancia, manejo)",
    "texto": "Respuesta a fluidos Tolerancia a fluidos Manejo hemodinámico Presente Presente Volumen Negativo Presente Manejo conservador con líquidos Negativo Negativo Favorecer eliminación Presente Negativo Vasoactivos"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, respuesta",
+   "texto": "Respuesta a fluidos: incremento del gasto cardíaco o del volumen sistólico ≥10–15 % tras aumento de la precarga."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, tolerancia",
+   "texto": "Evaluación de tolerancia a fluidos Derecho: Congestión venosa sistémica VEXUS Izquierdo: Congestión pulmonar POCUS pulmonar"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: agrava la congestión.",
-  "Correcta: mejora la perfusión sin más volumen.",
-  "No: no corrige la hipotensión.",
-  "No: agrava la congestión."
+  "No: la ecografía muestra que no tolera.",
+  "Correcta: la maniobra es positiva y hay congestión.",
+  "No: la maniobra positiva indica que sí responde.",
+  "No: responde y además no tolera."
  ]
 },
 {
@@ -20348,14 +20481,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo",
    "texto": "incremento del gasto cardíaco o del volumen sistólico ≥10–15 % tras aumento de la precarga"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, cifras",
+   "texto": "Hasta el 50 % de los pacientes en UCI no responden a líquidos intravenosos."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, seguimiento de la respuesta",
+   "texto": "Respuesta a líquidos: Evaluación de perfusión à llenado capilar, gasto urinario, nivel de conciencia, presión arterial y frecuencia cardíaca"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Reanimación hídrica en el paciente congestivo, seguimiento de la tolerancia",
+   "texto": "Marcadores de oxigenación tisular à Niveles de lactato y delta de CO2 (arterial – venoso)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: mide el efecto sobre el flujo.",
-  "No: indica presión, no flujo.",
-  "No: cambia más lento y no mide la precarga.",
-  "No: no indica mayor volumen sistólico."
+  "No: la respuesta se define por el flujo, no por la presión.",
+  "No: el lactato sigue la oxigenación de los tejidos.",
+  "No: la frecuencia se usa para seguir la perfusión."
  ]
 },
 {
@@ -20367,57 +20512,73 @@ MP_CONTENIDO.agregar({
  "vignette": "En un puesto de salud rural atiendes a un hombre con herida por machete en el muslo. Tiene <span class='hy'>sangrado pulsátil que no cede con presión directa</span>. ¿Qué haces primero?",
  "options": [
   "Canalizar dos venas y pasar cristaloides",
-  "Intubación orotraqueal",
+  "Ácido tranexámico 1 g intravenoso",
   "Torniquete proximal a la herida",
-  "Explorar y ligar el vaso"
+  "Empaquetar con gasa hemostática"
  ],
  "correct": 2,
- "whyCorrect": "La hemorragia que amenaza la vida se controla antes que la vía aérea y los accesos. En una extremidad se usa un torniquete bien aplicado.",
- "pearl": "Se anota la hora de colocación y se organiza la remisión.",
+ "whyCorrect": "La hemorragia de una extremidad se controla con un torniquete bien aplicado. En la secuencia MARCH el sangrado masivo va primero.",
+ "pearl": "Si el sangrado no es compresible, se usan gasas hemostáticas y empaquetamiento.",
  "trap": "Reponer volumen antes de detener el sangrado.",
  "cita": [
   {
    "donde": "Memorias de Urgencias UdeA 2026, Medicina rural austera",
    "texto": "Hemorragias de extremidades: torniquetes bien aplicados"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Medicina rural austera, hemorragias",
+   "texto": "Hemorragias no compresibles: gasas hemostáticas, empaquetamiento. Ácido tranexámico 1 g temprano"
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Medicina rural austera, prioridades",
+   "texto": "Control inmediato de hemorragia, vía aérea y prevención de hipotermia."
+  },
+  {
+   "donde": "Memorias de Urgencias UdeA 2026, Medicina táctica, secuencia MARCH",
+   "texto": "M (Massive bleeding): control de hemorragias."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: primero se detiene el sangrado.",
-  "No: no hay compromiso de la vía aérea.",
-  "Correcta: detiene la hemorragia de inmediato.",
-  "No: retrasa el control y puede causar más daño."
+  "No: primero se controla el sangrado.",
+  "No: se da temprano, tras el control local.",
+  "Correcta: es la medida para una extremidad.",
+  "No: se describe para el sangrado no compresible."
  ]
 },
 {
  "id": "mi-c541",
  "tipo": "datos",
- "topic": "Cardiología · SCA en el anciano frágil: estrategia invasiva",
+ "topic": "Cardiología · SCA en el anciano: estrategia invasiva",
  "difficulty": "avanzada",
  "src": "udea_urg26",
- "vignette": "Mujer de 84 años con fragilidad marcada y varias comorbilidades. Tiene un infarto sin elevación del ST, <span class='hy'>estable y sin dolor</span>. Según los ensayos recientes, ¿qué beneficio ofrece la estrategia invasiva de rutina?",
+ "vignette": "Mujer de 84 años con varias comorbilidades. Tiene un infarto sin elevación del ST, <span class='hy'>estable y sin dolor</span>. En el primer año, ¿qué beneficio ha mostrado la estrategia invasiva de rutina?",
  "options": [
-  "Reduce la mortalidad al año",
+  "Reduce la muerte o el infarto",
   "Reduce la revascularización urgente",
-  "Reduce la mortalidad cardiovascular",
-  "Reduce los reingresos de toda causa"
+  "Reduce los reingresos por causa cardíaca",
+  "Reduce el ataque cerebrovascular"
  ],
  "correct": 1,
- "whyCorrect": "Los ensayos en ancianos no muestran una reducción significativa de muerte o infarto. Sí hay menos revascularización urgente.",
- "pearl": "La decisión se individualiza según fragilidad, síntomas y preferencias.",
- "trap": "Extrapolar el beneficio en mortalidad de pacientes más jóvenes.",
+ "whyCorrect": "Un metanálisis de ensayos no encontró una reducción significativa de muerte o infarto al año. Sí hubo menos revascularización urgente.",
+ "pearl": "En pacientes frágiles y con comorbilidad tampoco hubo diferencias en muerte, reinfarto o reingreso cardíaco.",
+ "trap": "Dar por hecho que la intervención de rutina baja la mortalidad en el anciano.",
  "cita": [
   {
+   "donde": "Memorias de Urgencias UdeA 2026, Síndrome coronario agudo en el paciente anciano, MOSCA-FRAIL",
+   "texto": "El ensayo MOSCA-FRAIL Incluyó pacientes ≥70 años con mayor carga de comorbilidad. No encontró diferencias significativas en la muerte, el reinfarto o el reingreso cardíaco a los 2.5 años entre los enfoques invasivos y conservadores."
+  },
+  {
    "donde": "Memorias de Urgencias UdeA 2026, Síndrome coronario agudo en el paciente anciano",
-   "texto": "no redujo significativamente el riesgo de muerte o infarto en un año, pero sí disminuyó el riesgo de revascularización urgente"
+   "texto": "Un metanálisis de ECA (1479 pacientes) encontró que el tratamiento invasivo rutinario no redujo significativamente el riesgo de muerte o infarto en un año, pero sí disminuyó el riesgo de revascularización urgente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no hubo diferencia significativa.",
+  "No: no hubo reducción significativa.",
   "Correcta: es el beneficio demostrado.",
-  "No: no se demostró ese beneficio.",
-  "No: no se demostró ese beneficio."
+  "No: no es el beneficio que muestran los ensayos.",
+  "No: no se describe ese beneficio."
  ]
 },
 {
@@ -22426,29 +22587,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: grosor que hace el diagnóstico",
  "difficulty": "residencia",
  "src": "aha_hcm26",
- "vignette": "Hombre de 38 años con soplo sistólico. No tiene hipertensión, estenosis aórtica ni familiares afectados. ¿Qué <span class='hy'>grosor máximo de la pared del ventrículo izquierdo</span> basta para el diagnóstico?",
+ "vignette": "Hombre de 38 años con soplo sistólico. No tiene hipertensión, estenosis aórtica, familiares afectados ni prueba genética. ¿A partir de qué <span class='hy'>grosor máximo de la pared del ventrículo izquierdo</span> se hace el diagnóstico?",
  "options": [
-  "11 mm o más",
-  "13 mm o más",
-  "15 mm o más",
-  "30 mm o más"
+  "11 mm",
+  "13 mm",
+  "15 mm",
+  "30 mm"
  ],
  "correct": 2,
  "whyCorrect": "En un adulto sin otra causa de hipertrofia, 15 mm o más en cualquier segmento hacen el diagnóstico.",
- "pearl": "Entre 13 y 14 mm basta si hay un familiar afectado o una variante genética patogénica.",
+ "pearl": "Entre 13 y 14 mm puede ser diagnóstico si hay un familiar afectado o una prueba genética positiva.",
  "trap": "Usar en un caso sin familia afectada el umbral de los familiares.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
    "texto": "maximal end-diastolic wall thickness of ≥15 mm anywhere in the left ventricle, in the absence of another cause of hypertrophy in adults"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
+   "texto": "More limited hypertrophy (13-14 mm) can be diagnostic when present in family members of a patient with HCM or in conjunction with a positive genetic test identifying a pathogenic or likely pathogenic variant often in a sarcomere gene"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2",
+   "texto": "Massive LVH ≥30 mm in any LV segment"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no alcanza ningún umbral.",
-  "No: exige familiar afectado o variante patogénica.",
+  "No: está por debajo de los umbrales del adulto.",
+  "No: solo sirve con familiar afectado o variante patogénica.",
   "Correcta: es el umbral del adulto sin otra causa.",
-  "No: ese grosor es factor de riesgo de muerte súbita."
+  "No: es el umbral de riesgo de muerte súbita, no de diagnóstico."
  ]
 },
 {
@@ -22461,8 +22630,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Es diagnóstico de la enfermedad",
   "Es una variante normal",
-  "Falta un grosor de 15 mm",
-  "Exige biopsia endomiocárdica"
+  "Falta una hipertrofia mayor para decirlo",
+  "Falta una prueba genética positiva"
  ],
  "correct": 0,
  "whyCorrect": "En un familiar de una persona afectada, un grosor de 13 a 14 mm puede ser diagnóstico.",
@@ -22471,15 +22640,19 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
-   "texto": "More limited hypertrophy (13-14 mm) can be diagnostic when present in family members of a patient with HCM"
+   "texto": "More limited hypertrophy (13-14 mm) can be diagnostic when present in family members of a patient with HCM or in conjunction with a positive genetic test identifying a pathogenic or likely pathogenic variant often in a sarcomere gene"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
+   "texto": "clinical diagnosis of HCM in adult patients can therefore be established by imaging (see Section 6.1, “Clinical Diagnosis”), typically with 2D echocardiography or cardiovascular magnetic resonance (CMR) showing a maximal end-diastolic wall thickness of ≥15 mm anywhere in the left ventricle, in the absence of another cause of hypertrophy in adults"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: el antecedente familiar baja el umbral.",
-  "No: 14 mm no es normal en este contexto.",
-  "No: ese umbral es para quien no tiene familia afectada.",
-  "No: la imagen y la familia bastan."
+  "No: 14 mm no es normal en un familiar de primer grado.",
+  "No: en un familiar afectado basta una hipertrofia más leve.",
+  "No: la prueba genética es otra vía, no un requisito."
  ]
 },
 {
@@ -22488,12 +22661,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: disnea con gradiente bajo en reposo",
  "difficulty": "dificil",
  "src": "aha_hcm26",
- "vignette": "Hombre de 45 años con miocardiopatía hipertrófica y disnea al subir escaleras. El gradiente del tracto de salida es de <span class='hy'>18 mmHg en reposo y 30 mmHg con Valsalva</span>. ¿Qué estudio sigue?",
+ "vignette": "Hombre de 45 años con miocardiopatía hipertrófica y disnea que limita sus actividades. El gradiente del tracto de salida es de <span class='hy'>18 mmHg en reposo y 30 mmHg con Valsalva</span>. ¿Qué estudio sigue?",
  "options": [
   "Ecocardiograma con dobutamina",
   "Ecocardiograma con ejercicio",
   "Gammagrafía de perfusión",
-  "Control en un año"
+  "Control clínico en un año"
  ],
  "correct": 1,
  "whyCorrect": "Si hay síntomas y el gradiente no llega a 50 mmHg en reposo ni con maniobras, se busca con ejercicio. La obstrucción es dinámica.",
@@ -22501,16 +22674,28 @@ MP_CONTENIDO.agregar({
  "trap": "Descartar obstrucción por un gradiente normal en reposo.",
  "cita": [
   {
-   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.2, recomendación 5",
-   "texto": "exercise TTE is recommended for the detection and quantification of dynamic LVOTO"
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.2",
+   "texto": "For symptomatic patients with HCM who do not have a resting or provocable outflow tract peak gradient ≥50 mm Hg on TTE, exercise TTE is recommended for the detection and quantification of dynamic LVOTO"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.2",
+   "texto": "LVOT gradients can be dynamic and can be missed on resting echocardiography in up to 50% of patients with obstructive physiology"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.1",
+   "texto": "Using dobutamine to identify latent LVOTO and eligibility for advanced therapies is not advised due to lack of specificity"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.6",
+   "texto": "myocardial perfusion imaging using single-photon or positron emission tomography has a high rate of false-positive findings for epicardial CAD"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la dobutamina es poco específica aquí.",
-  "Correcta: reproduce la obstrucción del esfuerzo.",
-  "No: da muchos falsos positivos.",
-  "No: los síntomas aún no tienen explicación."
+  "No: no se aconseja por su poca especificidad.",
+  "Correcta: busca la obstrucción durante el esfuerzo.",
+  "No: evalúa perfusión, no obstrucción, y da falsos positivos.",
+  "No: deja sin estudiar los síntomas."
  ]
 },
 {
@@ -22519,28 +22704,44 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: primer fármaco en la obstructiva",
  "difficulty": "residencia",
  "src": "aha_hcm26",
- "vignette": "Mujer de 50 años con miocardiopatía hipertrófica, gradiente de 64 mmHg y <span class='hy'>disnea de esfuerzo</span>. Tiene FEVI de 68 %, FC de 82 lpm y no tiene asma. ¿Con qué inicias?",
+ "vignette": "Mujer de 50 años con miocardiopatía hipertrófica, gradiente de 64 mmHg y <span class='hy'>disnea de esfuerzo</span>. Tiene FEVI de 68 % y PA de 124/76 mmHg. ¿Con qué inicias?",
  "options": [
   "Amlodipino",
-  "Enalapril",
+  "Verapamilo",
   "Digoxina",
   "Metoprolol"
  ],
  "correct": 3,
  "whyCorrect": "El betabloqueador no vasodilatador es la primera línea. Se ajusta hasta lograr efecto o hasta la dosis máxima tolerada.",
- "pearl": "Baja la frecuencia y la contractilidad, y con ello la obstrucción.",
+ "pearl": "El tratamiento se juzga por los síntomas, no por el gradiente medido.",
  "trap": "Tratar la disnea como una falla cardíaca con FEVI reducida.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 1",
    "texto": "nonvasodilating beta blockers, titrated to effectiveness or maximally tolerated doses, are recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "nonvasodilating beta blockers are considered first-line therapy. The calcium channel blockers—verapamil or diltiazem—are reasonable alternatives to beta-blocker therapy"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "eliminate medications that may promote outflow tract obstruction, such as pure vasodilators (eg, dihydropyridine class calcium channel blockers, angiotensinconverting enzyme inhibitors, angiotensin receptor blockers) and high-dose diuretics"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "positive inotropic agents, pure vasodilators, and high-dose diuretics can be considered relatively contraindicated in patients with symptomatic obstructive HCM"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "the success of a given medication is determined by the patient’s symptom response and not the measured gradient"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la vasodilatación aumenta la obstrucción.",
-  "No: la vasodilatación aumenta la obstrucción.",
-  "No: la mayor contractilidad aumenta la obstrucción.",
+  "No: es un vasodilatador y puede aumentar la obstrucción.",
+  "No: es la alternativa si el betabloqueador falla o no se tolera.",
+  "No: puede empeorar los síntomas de la obstrucción.",
   "Correcta: es la primera línea."
  ]
 },
@@ -22550,28 +22751,40 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: fármaco que empeora los síntomas",
  "difficulty": "residencia",
  "src": "aha_hcm26",
- "vignette": "Hombre de 57 años hipertenso, con miocardiopatía hipertrófica obstructiva. Recibe metoprolol. La disnea y el presíncope <span class='hy'>empezaron tras agregar amlodipino</span>. PA de 118/70 mmHg. ¿Qué haces?",
+ "vignette": "Hombre de 57 años hipertenso, con <span class='hy'>miocardiopatía hipertrófica obstructiva</span>. Recibe metoprolol y amlodipino. Refiere disnea y presíncope progresivos. PA de 118/70 mmHg. ¿Qué haces?",
  "options": [
   "Suspender el amlodipino",
   "Agregar losartán",
-  "Agregar hidralazina",
+  "Agregar furosemida en dosis alta",
   "Suspender el metoprolol"
  ],
  "correct": 0,
- "whyCorrect": "Los vasodilatadores bajan la poscarga y aumentan el gradiente. Conviene suspenderlos cuando hay obstrucción con síntomas.",
- "pearl": "Para la hipertensión se prefieren el betabloqueador y el calcioantagonista no dihidropiridínico.",
+ "whyCorrect": "Los vasodilatadores puros pueden empeorar la obstrucción. Si hay síntomas, es razonable suspenderlos.",
+ "pearl": "Sin síntomas de obstrucción, estos fármacos sí pueden usarse para tratar la hipertensión.",
  "trap": "Sumar otro vasodilatador para controlar la presión.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 6",
    "texto": "discontinuation of vasodilators (eg, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, dihydropyridine calcium channel blockers) or digoxin may be reasonable"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "eliminate medications that may promote outflow tract obstruction, such as pure vasodilators (eg, dihydropyridine class calcium channel blockers, angiotensinconverting enzyme inhibitors, angiotensin receptor blockers) and high-dose diuretics"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Examples include the use of diuretics and vasodilators to treat hypertension or protect renal function. Those medications can be used in asymptomatic patients"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Aggressive diuresis can be problematic, as decreasing the preload can augment LVOTO"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: retira la causa probable.",
   "No: es otro vasodilatador.",
-  "No: es otro vasodilatador.",
+  "No: la diuresis agresiva puede aumentar la obstrucción.",
   "No: es el tratamiento de la obstrucción."
  ]
 },
@@ -22581,12 +22794,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: hipotensión aguda sin respuesta a líquidos",
  "difficulty": "avanzada",
  "src": "aha_hcm26",
- "vignette": "Mujer de 61 años con miocardiopatía hipertrófica obstructiva, en recuperación de una colecistectomía. PA de 72/40 mmHg y soplo sistólico intenso. <span class='hy'>No responde a dos bolos de cristaloides</span> y no sangra. ¿Qué usas?",
+ "vignette": "Mujer de 61 años con miocardiopatía hipertrófica obstructiva que recibe metoprolol, en recuperación de una colecistectomía. PA de 72/40 mmHg y soplo sistólico intenso. <span class='hy'>No responde a dos bolos de cristaloides</span> y no sangra. ¿Qué indicas?",
  "options": [
-  "Dobutamina",
-  "Milrinona",
-  "Fenilefrina",
-  "Adrenalina"
+  "Iniciar dobutamina",
+  "Iniciar adrenalina",
+  "Iniciar fenilefrina",
+  "Retirar el metoprolol"
  ],
  "correct": 2,
  "whyCorrect": "Se necesita un vasoconstrictor sin efecto inotrópico. Al subir la poscarga se reduce la obstrucción.",
@@ -22596,14 +22809,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 4",
    "texto": "intravenous phenylephrine (or other vasoconstrictors without inotropic activity), alone or in combination with beta-blocking drugs, is recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Maximizing preload and afterload, while avoiding increases in contractility or heart rate, is the critical focus in treating acute hypotension"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Beta-blockade can also be useful in combination with the vasoconstrictor as it dampens contractility and improves preload by prolonging the diastolic filling period"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "positive inotropic agents, pure vasodilators, and high-dose diuretics can be considered relatively contraindicated in patients with symptomatic obstructive HCM"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el efecto inotrópico agrava la obstrucción.",
-  "No: es inotrópico y vasodilatador.",
+  "No: al subir la contractilidad agrava la obstrucción.",
   "Correcta: sube la poscarga sin inotropismo.",
-  "No: su efecto inotrópico agrava la obstrucción."
+  "No: el betabloqueador puede ayudar junto al vasoconstrictor."
  ]
 },
 {
@@ -22627,14 +22852,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 7",
    "texto": "severe dyspnea at rest, hypotension, very high resting gradients (eg, >100 mm Hg), as well as all children <6 weeks of age, verapamil is potentially harmful"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "This afterload-reducing effect can be particularly dangerous in patients with very high resting gradients (>80-100 mm Hg) and signs of congestive HF"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 4",
+   "texto": "intravenous phenylephrine (or other vasoconstrictors without inotropic activity), alone or in combination with beta-blocking drugs, is recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Beta-blockade can also be useful in combination with the vasoconstrictor as it dampens contractility and improves preload by prolonging the diastolic filling period"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 2",
+   "texto": "for whom beta blockers are ineffective or not tolerated, substitution with nondihydropyridine calcium channel blockers (eg, verapamil,† diltiazem‡) is recommended"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la advertencia no es para este fármaco.",
+  "No: puede ayudar junto a un vasoconstrictor.",
   "Correcta: puede empeorar la hipotensión.",
-  "No: es el vasoconstrictor recomendado.",
-  "No: la advertencia no es para este fármaco."
+  "No: es un vasoconstrictor recomendado si hay hipotensión aguda.",
+  "No: la guía no la marca como dañina en este escenario."
  ]
 },
 {
@@ -22647,8 +22888,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Mavacamten",
   "Sacubitrilo-valsartán",
-  "Ivabradina",
-  "Espironolactona"
+  "Digoxina",
+  "Furosemida en dosis alta"
  ],
  "correct": 0,
  "whyCorrect": "Si persisten los síntomas con betabloqueador o calcioantagonista, se agrega un inhibidor de la miosina o disopiramida, o se ofrece reducción septal.",
@@ -22658,14 +22899,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 3",
    "texto": "adding a myosin inhibitor (adult patients only), or disopyramide"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Mavacamten is a cardiac myosin inhibitor and has been shown to improve LVOT gradients, symptoms, and functional capacity in 30% to 60% of patients with obstructive HCM"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1, recomendación 6",
+   "texto": "discontinuation of vasodilators (eg, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, dihydropyridine calcium channel blockers) or digoxin may be reasonable"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "Aggressive diuresis can be problematic, as decreasing the preload can augment LVOTO"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "a risk evaluation and mitigation strategy is required due to the observed decrease in LVEF <50% in 7% to 10% of patients"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: reduce la contractilidad y el gradiente.",
-  "No: la vasodilatación aumenta la obstrucción.",
-  "No: no es una opción recomendada para la obstrucción.",
-  "No: no reduce la obstrucción."
+  "No: su efecto vasodilatador puede aumentar la obstrucción.",
+  "No: puede empeorar los síntomas de la obstrucción.",
+  "No: la diuresis agresiva puede aumentar la obstrucción."
  ]
 },
 {
@@ -22676,27 +22933,43 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Hombre de 53 años con miocardiopatía hipertrófica obstructiva que recibe mavacamten. En el control la <span class='hy'>FEVI pasó de 66 a 44 %</span>. ¿Qué haces?",
  "options": [
-  "Seguir igual y repetir en un año",
-  "Aumentar la dosis",
-  "Interrumpir el mavacamten",
-  "Agregar verapamilo"
+  "Reducir la dosis de mavacamten y seguir",
+  "Cambiar el mavacamten por disopiramida",
+  "Suspender el mavacamten",
+  "Mantener la dosis y añadir enalapril"
  ],
  "correct": 2,
  "whyCorrect": "El fármaco reduce la contractilidad. Si la FEVI baja de 50 %, se interrumpe; si se recupera, se puede reiniciar con una dosis menor.",
- "pearl": "En los ensayos esto ocurrió hasta en el 10 % de los pacientes.",
+ "pearl": "En los ensayos la FEVI bajó de 50 % en el 7 a 10 % de los pacientes.",
  "trap": "Atribuir la caída a la enfermedad y continuar el fármaco.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 5",
    "texto": "cardiac myosin inhibitors should be discontinued"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, figura 5",
+   "texto": "Cardiac myosin inhibitor should be discontinued if LVEF <50% and can be restarted at a lower dose if the LVEF recovers"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3",
+   "texto": "Mavacamten is a first-in-class myosin inhibitor that decreases myocardial contractility. Given this mechanism of action, mavacamten reduces LVEF"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 6",
+   "texto": "discontinue previously indicated negative inotropic agents (specifically, verapamil, diltiazem, or disopyramide)"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.1",
+   "texto": "a risk evaluation and mitigation strategy is required due to the observed decrease in LVEF <50% in 7% to 10% of patients"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: deja progresar la disfunción.",
-  "No: empeora la disfunción.",
+  "No: con FEVI menor de 50 % se suspende, no se ajusta.",
+  "No: la disopiramida también frena la contracción.",
   "Correcta: la caída puede ser por el fármaco.",
-  "No: agrega otro inotrópico negativo."
+  "No: el inhibidor de la miosina se debe suspender."
  ]
 },
 {
@@ -22707,12 +22980,12 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Mujer de 31 años con miocardiopatía hipertrófica obstructiva controlada con mavacamten. <span class='hy'>Consulta porque planea un embarazo</span>. ¿Qué indicas sobre los fármacos?",
  "options": [
-  "Seguir con mavacamten",
-  "Cambiar a enalapril",
-  "Cambiar a losartán",
-  "Cambiar a un betabloqueador"
+  "Seguir mavacamten y añadir un betabloqueador",
+  "Suspender mavacamten y dar un betabloqueador",
+  "Seguir mavacamten hasta confirmar el embarazo",
+  "Suspender mavacamten y vigilar sin fármacos"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "El mavacamten está contraindicado en el embarazo por su posible efecto teratogénico. Los betabloqueadores tratan la obstrucción, con vigilancia del crecimiento fetal.",
  "pearl": "En la mayoría de los casos la enfermedad estable no contraindica el embarazo.",
  "trap": "Mantener el fármaco porque controló los síntomas.",
@@ -22720,14 +22993,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 11",
    "texto": "use of mavacamten is contraindicated due to potential teratogenic effects"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 2",
+   "texto": "selected beta blockers should be administered for symptoms related to outflow tract obstruction or arrhythmias, with monitoring of fetal growth"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 6",
+   "texto": "it is reasonable to advise that pregnancy is generally safe as part of a shared discussion regarding potential maternal and fetal risks, and initiation of GDMT"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: puede ser teratogénico.",
-  "No: es fetotóxico y vasodilatador.",
-  "No: es fetotóxico y vasodilatador.",
-  "Correcta: trata los síntomas en el embarazo."
+  "No: el mavacamten está contraindicado.",
+  "Correcta: trata los síntomas sin ese riesgo.",
+  "No: puede ser teratogénico y está buscando embarazo.",
+  "No: los síntomas de obstrucción se tratan con betabloqueador."
  ]
 },
 {
@@ -22736,12 +23017,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: vía del parto",
  "difficulty": "residencia",
  "src": "aha_hcm26",
- "vignette": "Gestante de 36 semanas con miocardiopatía hipertrófica, en clase funcional I con metoprolol. El ecocardiograma está estable y <span class='hy'>no hay indicación obstétrica de cesárea</span>. ¿Qué vía del parto recomiendas?",
+ "vignette": "Gestante de 36 semanas con miocardiopatía hipertrófica, en clase funcional I con metoprolol. El <span class='hy'>ecocardiograma está estable</span>. ¿Qué vía del parto recomiendas?",
  "options": [
-  "Cesárea a las 37 semanas",
-  "Parto vaginal",
-  "Cesárea con anestesia general",
-  "Inducción inmediata"
+  "Cesárea electiva para evitar el pujo",
+  "Parto vaginal con analgesia epidural",
+  "Parto vaginal sin analgesia epidural",
+  "Cesárea electiva con anestesia general"
  ],
  "correct": 1,
  "whyCorrect": "El parto vaginal es la primera opción en la mayoría. La cesárea se deja para razones obstétricas o urgencias maternas.",
@@ -22751,14 +23032,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 3",
    "texto": "vaginal delivery is recommended as the first-choice delivery option"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3",
+   "texto": "Valsalva maneuver during labor has also been shown to be well tolerated. Bleeding rates, including serious bleeding requiring transfusions, are higher in women who undergo cesarean section. Therefore, cesarean section should be reserved only for obstetric reasons or for emergency cardiac or other maternal health reasons"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.3, recomendación 8",
+   "texto": "general or epidural anesthesia is reasonable, with precautions to avoid hypotension"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no hay indicación obstétrica.",
-  "Correcta: es la primera opción.",
-  "No: aumenta el riesgo de sangrado sin beneficio.",
-  "No: no hay motivo para terminar la gestación."
+  "No: la maniobra de Valsalva se tolera bien.",
+  "Correcta: es la primera opción y la epidural es aceptable.",
+  "No: la epidural se puede usar si se evita la hipotensión.",
+  "No: la cesárea se reserva para otras razones."
  ]
 },
 {
@@ -22767,29 +23056,33 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: fibrilación auricular con puntaje bajo",
  "difficulty": "residencia",
  "src": "aha_hcm26",
- "vignette": "Hombre de 42 años con miocardiopatía hipertrófica y <span class='hy'>fibrilación auricular paroxística</span>. CHA2DS2-VASc de 0. Función renal normal y sin riesgo de sangrado. ¿Qué indicas para prevenir un ataque cerebrovascular?",
+ "vignette": "Hombre de 42 años con miocardiopatía hipertrófica y <span class='hy'>fibrilación auricular paroxística</span>. CHA2DS2-VASc de 0. ¿Qué indicas como primera línea para prevenir un ataque cerebrovascular?",
  "options": [
-  "Nada, por el puntaje de 0",
-  "Aspirina",
+  "Warfarina con control del INR",
+  "Aspirina y clopidogrel",
   "Apixabán",
-  "Aspirina y clopidogrel"
+  "Ningún antitrombótico por ahora"
  ],
  "correct": 2,
  "whyCorrect": "Con miocardiopatía hipertrófica y fibrilación auricular clínica se anticoagula sin importar el puntaje. Los anticoagulantes directos son la primera línea.",
- "pearl": "La warfarina es la segunda línea.",
+ "pearl": "La fibrilación subclínica de más de 24 horas detectada por dispositivo también se anticoagula.",
  "trap": "Decidir con un puntaje que no aplica a esta enfermedad.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.4, recomendación 1",
    "texto": "anticoagulation is recommended with direct-acting oral anticoagulants (DOACs) as first-line option and vitamin K antagonists as second-line option, independent of CHA2DS2-VASc score"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.4, recomendación 2",
+   "texto": "In patients with HCM and subclinical AF detected by internal or external cardiac device or monitor of >24 hours’ duration for a given episode, anticoagulation is recommended with DOACs as first-line option"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el puntaje no define la decisión aquí.",
+  "No: los antagonistas de la vitamina K son la segunda línea.",
   "No: no reemplaza la anticoagulación.",
-  "Correcta: es la primera línea.",
-  "No: no reemplaza la anticoagulación."
+  "Correcta: es un anticoagulante directo.",
+  "No: el puntaje no define la decisión aquí."
  ]
 },
 {
@@ -22801,9 +23094,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 27 años con miocardiopatía hipertrófica no obstructiva, asintomático. El ecocardiograma muestra un <span class='hy'>septo de 32 mm</span>. No hay arritmias en el Holter. ¿Qué propones para prevenir la muerte súbita?",
  "options": [
   "Desfibrilador implantable",
-  "Amiodarona indefinida",
-  "Ablación septal con alcohol",
-  "Solo control anual"
+  "Betabloqueador y control anual",
+  "Miectomía para reducir el septo",
+  "Amiodarona para prevenir arritmias"
  ],
  "correct": 0,
  "whyCorrect": "La hipertrofia de 30 mm o más es un factor mayor. Con uno o más factores mayores es razonable ofrecer el desfibrilador en decisión compartida.",
@@ -22813,14 +23106,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
    "texto": "Massive LVH ≥30 mm in any LV segment"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
+   "texto": "For adult patients with HCM with ≥1 major risk factors for SCD, it is reasonable to offer an ICD"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 6",
+   "texto": "patients with HCM who are asymptomatic and have normal exercise capacity, SRT is not recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
+   "texto": "Sudden death judged definitively or likely … attributable to HCM in ≥1 first-degree or close"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
+   "texto": "≥1 recent episodes of syncope suspected by clinical history to be arrhythmic … LV systolic dysfunction (EF <50%)"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7, arritmias ventriculares",
+   "texto": "In adults with HCM and symptomatic ventricular arrhythmias or recurrent ICD shocks despite beta-blocker use, antiarrhythmic drug therapy (eg, amiodarone,* dofetilide,† mexiletine,† or sotalol†) is recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 7.2, recomendación 3",
+   "texto": "LV apical aneurysm Apical aneurysm defined as a discrete thin-walled dyskinetic or akinetic segment with transmural scar or LGE of the most distal portion of the LV chamber, independent of size."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: tiene un factor de riesgo mayor.",
-  "No: no reemplaza al desfibrilador.",
-  "No: trata la obstrucción, que no tiene.",
-  "No: deja sin tratar un riesgo alto."
+  "No: deja sin cubrir un factor mayor de muerte súbita.",
+  "No: sin síntomas no se recomienda reducir el septo.",
+  "No: se indica ante arritmias ventriculares sintomáticas o choques, que no tiene."
  ]
 },
 {
@@ -22831,26 +23148,38 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Mujer de 19 años, ciclista de competencia, con una <span class='hy'>variante patogénica en MYBPC3</span> hallada por tamizaje familiar. ECG y ecocardiograma normales, sin síntomas ni muertes súbitas en la familia. ¿Qué recomiendas?",
  "options": [
-  "Desfibrilador preventivo",
-  "Betabloqueador preventivo",
-  "Suspender el deporte",
-  "Seguir compitiendo con controles"
+  "Competir a cualquier intensidad, con desfibrilador",
+  "Competir en baja intensidad, con controles",
+  "Dejar la competencia y controlarse cada año",
+  "Competir a cualquier intensidad, con controles"
  ],
  "correct": 3,
- "whyCorrect": "Quien tiene la variante sin hipertrofia puede competir. El riesgo de muerte súbita es bajo y no se indican desfibrilador ni fármacos preventivos.",
+ "whyCorrect": "Quien tiene la variante sin hipertrofia puede competir. El riesgo de muerte súbita es bajo y no se indica desfibrilador.",
  "pearl": "El adulto repite ECG y ecocardiograma cada 3 a 5 años; el adolescente, cada 1 a 2.",
  "trap": "Tratar la variante genética como si fuera la enfermedad.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 2",
    "texto": "participation in competitive sports of any intensity is reasonable"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 3",
+   "texto": "ICD is not recommended for primary prevention"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 1",
+   "texto": "serial clinical assessment, electrocardiography, and cardiac imaging are recommended at periodic intervals depending on age (every 1-2 years in children and adolescents and every 3-5 years in adults) and change in clinical status"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9",
+   "texto": "Sudden death in genotype-positive, phenotypenegative individuals is rare"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no se recomienda sin hipertrofia.",
-  "No: no hay beneficio demostrado.",
-  "No: la variante sola no lo justifica.",
+  "No: no se recomienda el desfibrilador sin hipertrofia.",
+  "No: se permite cualquier intensidad.",
+  "No: la variante sola no justifica dejar el deporte.",
   "Correcta: el riesgo es bajo sin hipertrofia."
  ]
 },
@@ -22862,12 +23191,12 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "A un hombre de 40 años le diagnostican miocardiopatía hipertrófica <span class='hy'>con una variante patogénica identificada</span>. Tiene un hijo de 8 años con la misma variante, asintomático, con ECG y ecocardiograma normales. ¿Cada cuánto se repiten los estudios?",
  "options": [
+  "Cada 6 meses",
   "Cada 1 a 2 años",
   "Cada 3 a 5 años",
-  "Cada 6 a 8 años",
-  "Solo si hay síntomas"
+  "Cada 6 a 8 años"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "En niños y adolescentes con la variante, la vigilancia es cada 1 a 2 años, porque la hipertrofia puede aparecer con el crecimiento.",
  "pearl": "En adultos el intervalo es de 3 a 5 años.",
  "trap": "Dar de alta por un ecocardiograma normal.",
@@ -22875,14 +23204,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9, recomendación 1",
    "texto": "every 1-2 years in children and adolescents and every 3-5 years in adults"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9",
+   "texto": "Phenotype conversion can occur in young adults; therefore, continued screening into adulthood is warranted"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 2.3",
+   "texto": "The emergence of the HCM phenotype in younger family members who carry a pathogenic or likely pathogenic variant without previously evident LVH at initial screening (ie, genotype-positive/previously phenotype-negative) is well recognized"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.9",
+   "texto": "They need ongoing cardiac surveillance for development of clinical HCM"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.2",
+   "texto": "these data support family screening initiated in childhood and repeated on a periodic basis in children and adults"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
+  "No: es más seguido de lo indicado.",
   "Correcta: es el intervalo en niños portadores.",
   "No: es el intervalo del adulto.",
-  "No: es demasiado largo.",
-  "No: la enfermedad puede avanzar sin síntomas."
+  "No: es demasiado largo."
  ]
 },
 {
@@ -22893,24 +23238,28 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Mujer de 44 años con miocardiopatía hipertrófica. Su <span class='hy'>prueba genética no halló variantes patogénicas</span>. Su hermano de 39 años está asintomático y pregunta qué debe hacerse. ¿Qué le indicas?",
  "options": [
-  "Nada, por la prueba negativa",
+  "Prueba de esfuerzo anual",
   "Panel genético al hermano",
   "Resonancia cardíaca anual",
   "ECG y ecocardiograma"
  ],
  "correct": 3,
  "whyCorrect": "Los familiares de primer grado requieren tamizaje clínico. La prueba genética en cascada solo sirve si hay una variante identificada en la familia.",
- "pearl": "Un resultado negativo en la persona afectada no descarta el origen familiar.",
+ "pearl": "Si la persona afectada no tiene variantes patogénicas, la prueba en cascada a la familia no es útil.",
  "trap": "Tranquilizar a la familia por una prueba sin hallazgos.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.8, recomendación 6",
-   "texto": "both clinical screening (ECG and 2D echocardiogram) and cascade genetic testing (when a pathogenic/ likely pathogenic variant has been identified in the proband) should be offered"
+   "texto": "6. In first-degree relatives of patients with HCM, both clinical screening (ECG and 2D echocardiogram) and cascade genetic testing (when a pathogenic/ likely pathogenic variant has been identified in the proband) should be offered"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 6.8, recomendación 12",
+   "texto": "For patients with HCM who have undergone genetic testing and were found to have no pathogenic variants (ie, harbor only benign or likely benign variants), cascade genetic testing of the family is not useful"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la enfermedad puede ser familiar.",
+  "No: no es el tamizaje inicial.",
   "No: sin una variante conocida no orienta.",
   "No: no es el tamizaje inicial.",
   "Correcta: es el tamizaje de primer grado."
@@ -22924,10 +23273,10 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Hombre de 46 años con miocardiopatía hipertrófica no obstructiva, asintomático y con <span class='hy'>obesidad</span>. No tiene factores de riesgo de muerte súbita. Dejó de caminar por miedo. ¿Qué le recomiendas?",
  "options": [
-  "Evitar todo ejercicio",
-  "Ejercicio leve a moderado",
-  "Desfibrilador antes de caminar",
-  "Solo ejercicios isométricos"
+  "Ejercicio vigoroso para bajar de peso",
+  "Ejercicio leve a moderado para mejorar su estado",
+  "Ejercicio vigoroso cuando haya bajado de peso",
+  "Ejercicio leve a moderado cuando haya bajado de peso"
  ],
  "correct": 1,
  "whyCorrect": "El ejercicio recreativo leve a moderado mejora la capacidad física y la calidad de vida, y se recomienda.",
@@ -22935,16 +23284,20 @@ MP_CONTENIDO.agregar({
  "trap": "Prohibir el ejercicio a todo paciente con esta enfermedad.",
  "cita": [
   {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.1, recomendación 4",
+   "texto": "participation in vigorous* recreational activities is reasonable after an annual comprehensive evaluation and shared decision-making with an expert professional"
+  },
+  {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 9.1, recomendación 1",
-   "texto": "recreational† exercise is beneficial to improve cardiorespiratory fitness, physical functioning, and quality of life"
+   "texto": "mild- to moderate-intensity* recreational† exercise is beneficial to improve cardiorespiratory fitness, physical functioning, and quality of life"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el sedentarismo aumenta su riesgo.",
+  "No: el vigoroso pide evaluación anual antes.",
   "Correcta: tiene beneficio demostrado.",
-  "No: no tiene factores de riesgo que lo indiquen.",
-  "No: suben la presión y no son lo recomendado."
+  "No: el vigoroso se decide con evaluación anual, no según el peso.",
+  "No: el moderado se recomienda sin ese requisito."
  ]
 },
 {
@@ -22955,27 +23308,47 @@ MP_CONTENIDO.agregar({
  "src": "aha_hcm26",
  "vignette": "Hombre de 59 años con miocardiopatía hipertrófica obstructiva, clase funcional III pese a tratamiento óptimo. Tiene además <span class='hy'>enfermedad coronaria de tres vasos</span> con indicación de cirugía. Riesgo quirúrgico bajo. ¿Qué propones?",
  "options": [
-  "Ablación septal con alcohol",
-  "Implante de válvula mitral aislado",
-  "Miectomía con revascularización",
-  "Marcapasos bicameral"
+  "Ablación septal y luego stents",
+  "Puentes coronarios y vigilar el gradiente",
+  "Reemplazo mitral con revascularización",
+  "Miectomía con revascularización"
  ],
- "correct": 2,
+ "correct": 3,
  "whyCorrect": "Si hay otra enfermedad cardíaca que requiere cirugía, se prefiere la miectomía, que resuelve ambos problemas en un tiempo.",
  "pearl": "La ablación con alcohol es para quien tiene contraindicación o riesgo quirúrgico inaceptable.",
  "trap": "Elegir la ablación solo por ser menos invasiva.",
  "cita": [
   {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2",
+   "texto": "surgical myectomy performed by experienced operators provides the opportunity to correct all structural and anatomic issues with a single procedure"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 3",
+   "texto": "alcohol septal ablation in eligible patients,* performed at experienced HCM centers,† is recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 3",
+   "texto": "surgery is contraindicated or the risk is considered unacceptable because of serious comorbidities or advanced age"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 7",
+   "texto": "mitral valve replacement should not be performed for the sole purpose of relief of LVOTO"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 1",
+   "texto": "In patients with obstructive HCM who remain symptomatic despite GDMT, SRT in eligible patients,* performed at experienced HCM centers,† is recommended"
+  },
+  {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 2",
-   "texto": "associated cardiac disease requiring surgical treatment"
+   "texto": "In symptomatic patients with obstructive HCM … who have associated cardiac disease requiring … surgical treatment … multivessel CAD, … valvular aortic stenosis), surgical myectomy, … performed at experienced HCM centers,† is … recommended"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no resuelve la enfermedad coronaria.",
-  "No: no debe hacerse solo para aliviar la obstrucción.",
-  "Correcta: trata las dos enfermedades.",
-  "No: no es el tratamiento de elección."
+  "No: la cirugía permite resolver ambas en un solo tiempo.",
+  "No: la obstrucción sintomática quedaría sin tratar.",
+  "No: la válvula no se reemplaza solo para aliviar la obstrucción.",
+  "Correcta: trata las dos enfermedades."
  ]
 },
 {
@@ -22984,12 +23357,12 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: obstrucción sin síntomas",
  "difficulty": "avanzada",
  "src": "aha_hcm26",
- "vignette": "Mujer de 36 años con miocardiopatía hipertrófica y gradiente de 60 mmHg. Está <span class='hy'>asintomática y su prueba de esfuerzo es normal</span>. No tiene factores de riesgo de muerte súbita. Un familiar pregunta por la miectomía. ¿Qué respondes?",
+ "vignette": "Mujer de 36 años con miocardiopatía hipertrófica y gradiente de 60 mmHg. Está <span class='hy'>asintomática y su prueba de esfuerzo es normal</span>. No tiene factores de riesgo de muerte súbita. Un familiar pregunta por la miectomía. ¿Qué conducta propones?",
  "options": [
-  "No está indicada por ahora",
-  "Se indica por el gradiente",
-  "Se prefiere la ablación septal",
-  "Se indica si acepta el desfibrilador"
+  "Seguir en control periódico",
+  "Hacer la miectomía por el gradiente",
+  "Hacer ablación septal con alcohol",
+  "Aplazar la miectomía hasta superar 100 mmHg"
  ],
  "correct": 0,
  "whyCorrect": "La reducción septal alivia síntomas. En quien no los tiene y conserva la capacidad de ejercicio no se recomienda.",
@@ -22999,14 +23372,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2, recomendación 6",
    "texto": "patients with HCM who are asymptomatic and have normal exercise capacity, SRT is not recommended"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.1.2",
+   "texto": "General eligibility criteria for septal reduction therapy: (a) clinical: severe dyspnea or chest pain (usually NYHA functional class III or class IV), or occasionally other exertional symptoms (eg, syncope, near syncope), when attributable to LVOTO, that interferes with everyday activity or quality of life despite optimal medical therapy; (b) hemodynamic: dynamic LVOT gradient at rest or with physiologic provocation with approximate peak gradient of ≥50 mm Hg"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: expone a riesgo sin beneficio.",
+  "Correcta: intervenir expone a riesgo sin beneficio.",
   "No: el gradiente solo no basta.",
   "No: tampoco se recomienda sin síntomas.",
-  "No: el desfibrilador no cambia esa indicación."
+  "No: sin síntomas la cifra no cambia la decisión."
  ]
 },
 {
@@ -23015,17 +23392,17 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Miocardiopatía hipertrófica: FEVI de 45 %",
  "difficulty": "avanzada",
  "src": "aha_hcm26",
- "vignette": "Hombre de 62 años con miocardiopatía hipertrófica no obstructiva que recibe verapamilo. Consulta por disnea. La <span class='hy'>FEVI bajó a 45 %</span> y la angiotomografía coronaria es normal. ¿Qué haces?",
+ "vignette": "Hombre de 62 años con miocardiopatía hipertrófica no obstructiva que recibe verapamilo. Consulta por disnea. Dos ecocardiogramas muestran que la <span class='hy'>FEVI bajó a 45 %</span> y la angiotomografía coronaria es normal. ¿Qué haces?",
  "options": [
-  "Duplicar la dosis de verapamilo",
-  "Cambiar a mavacamten",
-  "Agregar disopiramida",
-  "Pasar a terapia de FEVI reducida"
+  "Cambiar el verapamilo por disopiramida",
+  "Cambiar el verapamilo por mavacamten",
+  "Cambiar el verapamilo por diltiazem en dosis máxima",
+  "Cambiar el verapamilo por terapia de falla cardíaca"
  ],
  "correct": 3,
- "whyCorrect": "En esta enfermedad, una FEVI menor de 50 % ya es disfunción sistólica importante. Se retira el verapamilo y se inicia la terapia de falla cardíaca con FEVI reducida.",
+ "whyCorrect": "En esta enfermedad, una FEVI menor de 50 % ya es disfunción sistólica importante. Es razonable suspender el verapamilo y se recomienda la terapia de falla cardíaca con FEVI reducida.",
  "pearl": "La FEVI suele sobrestimar la función en el ventrículo hipertrófico.",
- "trap": "Esperar a que baje de 40 % para tratar.",
+ "trap": "Esperar a una caída mayor de la FEVI antes de tratar.",
  "cita": [
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 1",
@@ -23034,14 +23411,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, recomendación 6",
    "texto": "discontinue previously indicated negative inotropic agents (specifically, verapamil, diltiazem, or disopyramide)"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3, figura 5",
+   "texto": "Cardiac myosin inhibitor should be discontinued if LVEF <50% and can be restarted at a lower dose if the LVEF recovers"
+  },
+  {
+   "donde": "Guía AHA/ACC 2026 de miocardiopatía hipertrófica, sección 8.3",
+   "texto": "EF often overestimates myocardial systolic function in patients with HCM"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es un inotrópico negativo.",
-  "No: está contraindicado con FEVI baja.",
-  "No: es un inotrópico negativo.",
-  "Correcta: el umbral aquí es de 50 %."
+  "No: la disopiramida también se suspende con esta fracción.",
+  "No: los inhibidores de la miosina se suspenden con esta fracción.",
+  "No: el diltiazem también se suspende con esta fracción.",
+  "Correcta: por debajo de 50 % hay disfunción sistólica."
  ]
 },
 {
@@ -41818,10 +42203,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Hombre de 30 años con ojo rojo, secreción acuosa y <span class='hy'>adenopatía preauricular</span> tras un cuadro de vía aérea superior; ayer comenzó en el otro ojo. No hay dolor intenso ni baja visual. ¿Qué conducta es la adecuada?",
  "options": [
-  "Lágrimas artificiales, compresas frías e higiene estricta",
-  "Antibiótico tópico de amplio espectro por una semana completa",
-  "Aciclovir oral y oclusión de ambos ojos hasta control",
-  "Corticoide con antibiótico tópico desde el primer día"
+  "Lágrimas, compresas frías e higiene de manos",
+  "Antibiótico de amplio espectro en gotas",
+  "Aciclovir oral y compresas frías",
+  "Corticoide y antibiótico combinados en gotas"
  ],
  "correct": 0,
  "whyCorrect": "La conjuntivitis adenoviral es autolimitada: se manejan los síntomas y se evita el contagio. Los antibióticos deben evitarse.",
@@ -41835,13 +42220,37 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
    "texto": "artificial tears, topical antihistamines, topical steroids, oral analgesics, or cold compresses may be used to mitigate symptoms"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "The majority of cases of acute, infectious conjunctivitis in the adult population are viral and self-limited; these cases do not require antimicrobial treatment"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "this is a hearty virus that can survive for many weeks on a countertop or similar surface"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "Topical corticosteroids are helpful to reduce symptoms and may reduce scarring in severe cases of adenoviral keratoconjunctivitis with marked chemosis or eyelid swelling, epithelial sloughing, or membranous conjunctivitis"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
+   "texto": "Close follow-up is warranted for patients with adenoviral conjunctivitis who are being treated with corticosteroids"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Prevención",
+   "texto": "Infected individuals should be counseled to wash hands frequently, to use a separate towel and pillow, and to avoid close contact with others during the period of contagion"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, herpes simplex",
+   "texto": "Distinctive signs: vesicular rash or ulceration of eyelids … dendritic epithelial keratitis of cornea"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: tratamiento de soporte y control del contagio.",
   "No: es viral; el antibiótico no aporta y puede dañar.",
-  "No: no es un cuadro herpético y la oclusión no sirve.",
+  "No: el cuadro no describe vesículas ni ulceración.",
   "No: el corticoide se reserva para casos graves y con seguimiento."
  ]
 },
@@ -41866,9 +42275,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis",
    "texto": "encouraged to make every attempt to minimize contact with other people for 10 to 14 days from the onset of symptoms in the last eye affected."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Prevención",
+   "texto": "many consider 7 days from the onset of symptoms (in the second eye, when involved) as the contagious period, because the recovery of virus from infected cases is difficult after 7 to 10 days of infection"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Prevención",
+   "texto": "Other studies have suggested that patients should be considered potentially contagious for at least 10 to 14 days"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Prevención",
+   "texto": "wash hands frequently with soap and water (as opposed to sanitizer only"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el virus sigue transmitiéndose mucho más tiempo.",
   "No: algunos usan 7 días, pero la recomendación de contacto es mayor.",
@@ -41884,10 +42305,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Mujer que tuvo una conjuntivitis adenoviral hace <span class='hy'>dos semanas</span>. La secreción mejoró, pero ahora ve borroso y tiene fotofobia. ¿Cuál es la explicación más probable?",
  "options": [
-  "Glaucoma agudo de ángulo cerrado por la infección previa",
-  "Infiltrados subepiteliales corneales de origen adenoviral",
-  "Sobreinfección bacteriana tardía con úlcera corneal central",
-  "Catarata secundaria a la inflamación de la conjuntiva"
+  "Queratitis por herpes simple",
+  "Infiltrados subepiteliales corneales",
+  "Conjuntivitis de inclusión por clamidia",
+  "Cicatriz conjuntival por membranas"
  ],
  "correct": 1,
  "whyCorrect": "Los infiltrados subepiteliales aparecen una o más semanas después del inicio. Si afectan la visión, puede usarse corticoide tópico en la mínima dosis eficaz.",
@@ -41897,45 +42318,69 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis, seguimiento",
    "texto": "patients should be evaluated for the presence of corneal subepithelial infiltrates, which typically occur 1 or more weeks after the onset of conjunctivitis."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis, tratamiento de los infiltrados",
+   "texto": "In mild cases, observation is sufficient. In cases with blurring, photophobia, and decreased vision, topical corticosteroids at the minimum effective dose may be considered"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, herpes simplex",
+   "texto": "Distinctive signs: vesicular rash or ulceration of eyelids … dendritic epithelial keratitis of cornea"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
+   "texto": "follicular conjunctivitis that persists for several weeks"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Adenoviral Conjunctivitis, seguimiento",
+   "texto": "Topical corticosteroids are helpful to reduce symptoms and may reduce scarring in severe cases of adenoviral keratoconjunctivitis with marked chemosis or eyelid swelling, epithelial sloughing, or membranous conjunctivitis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no da este curso ni se relaciona con el adenovirus.",
+  "No: la complicación tardía descrita tras el adenovirus es otra.",
   "Correcta: es la complicación tardía típica.",
-  "No: cursaría con dolor, secreción y defecto epitelial.",
-  "No: una catarata no aparece en dos semanas por esto."
+  "No: es folicular y persistente, no un cuadro que mejoró.",
+  "No: la visión borrosa con fotofobia apunta a la córnea."
  ]
 },
 {
  "id": "mi-c1227",
  "tipo": "conducta",
- "topic": "Infectología · Conjuntivitis herpética: corticoides",
+ "topic": "Infectología · Conjuntivitis herpética: tratamiento tópico",
  "difficulty": "residencia",
  "src": "aao_conj23",
- "vignette": "Hombre con ojo rojo unilateral, <span class='hy'>vesículas en el párpado</span> y antecedente de herpes ocular. ¿Qué fármaco tópico debe evitarse?",
+ "vignette": "Hombre con ojo rojo unilateral, <span class='hy'>vesículas en el párpado</span> y antecedente de herpes ocular. ¿Qué tratamiento tópico indicas?",
  "options": [
-  "Ganciclovir en gel oftálmico",
-  "Lubricante sin conservantes",
-  "Trifluridina en solución",
-  "Corticoide oftálmico"
+  "Ganciclovir en gel al 0,15 %",
+  "Trifluridina en gotas por tres semanas",
+  "Corticoide en gotas por una semana",
+  "Corticoide con antibiótico en gotas"
  ],
- "correct": 3,
- "whyCorrect": "Los corticoides tópicos potencian la infección epitelial por herpes simple. El antiviral tópico (ganciclovir o trifluridina) sí está indicado.",
+ "correct": 0,
+ "whyCorrect": "Los corticoides tópicos potencian la infección epitelial por herpes simple. Los antivirales tópicos (ganciclovir o trifluridina) sí son una opción.",
  "pearl": "La trifluridina causa toxicidad epitelial si se usa más de dos semanas.",
  "trap": "Tratar el ojo rojo con una gota combinada que contiene corticoide.",
  "cita": [
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Herpes Simplex Virus Conjunctivitis",
    "texto": "Topical corticosteroids potentiate HSV epithelial infections and should be avoided."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Herpes Simplex Virus Conjunctivitis",
+   "texto": "Possible topical options include ganciclovir 0.15% gel used three to five times per day297 or trifluridine 1% solution five to eight times per day"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Herpes Simplex Virus Conjunctivitis",
+   "texto": "Topical trifluridine inevitably causes epithelial toxicity if used for more than 2 weeks"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es un antiviral indicado.",
-  "No: es seguro como medida de soporte.",
-  "No: es un antiviral indicado por tiempo limitado.",
-  "Correcta: empeora la infección herpética."
+  "Correcta: es un antiviral tópico indicado.",
+  "No: causa toxicidad epitelial si pasa de dos semanas.",
+  "No: potencia la infección epitelial.",
+  "No: el corticoide potencia la infección epitelial."
  ]
 },
 {
@@ -41944,29 +42389,53 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Conjuntivitis bacteriana leve: elección del antibiótico",
  "difficulty": "basica",
  "src": "aao_conj23",
- "vignette": "Adulto inmunocompetente con conjuntivitis bacteriana <span class='hy'>leve</span> que desea tratamiento. ¿Qué criterio es correcto para elegirlo?",
+ "vignette": "Adulto inmunocompetente con conjuntivitis bacteriana <span class='hy'>leve</span> que desea tratamiento. ¿Con qué criterio eliges el antibiótico tópico?",
  "options": [
-  "Fluoroquinolona de cuarta generación durante tres semanas",
-  "Antibiótico oral, porque el tópico no alcanza bien la conjuntiva",
-  "Tópico de amplio espectro por 5 a 7 días, según costo y acceso",
-  "Vancomicina en gotas preparadas hasta tener el cultivo"
+  "La comodidad de uso y el menor costo",
+  "La generación más nueva de quinolona",
+  "El resultado de un cultivo conjuntival",
+  "La cobertura de estafilococo resistente"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "Ningún antibiótico tópico ha demostrado ser superior: un curso de 5 a 7 días de amplio espectro suele bastar y puede elegirse el más conveniente o barato.",
  "pearl": "La forma leve suele resolver sola; el antibiótico acorta el cuadro.",
- "trap": "Escalar a antibióticos de reserva en una infección autolimitada.",
+ "trap": "Creer que el antibiótico más nuevo cura mejor una infección autolimitada.",
  "cita": [
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Mild Bacterial Conjunctivitis",
    "texto": "Because a 5- to 7-day course of a broad-spectrum topical antibiotic is usually effective, the most convenient or least expensive option can be selected"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Mild Bacterial Conjunctivitis",
+   "texto": "Mild bacterial conjunctivitis is usually self-limited, and it typically resolves spontaneously without specific treatment in immune-competent adults"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Mild Bacterial Conjunctivitis",
+   "texto": "Use of topical antibacterial therapy is associated with earlier clinical and microbiological remission compared with placebo in days 2 to 5 of treatment"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Mild Bacterial Conjunctivitis",
+   "texto": "there is no clinical evidence suggesting the superiority of any particular antibiotic"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Cultures",
+   "texto": "Cultures for routine conjunctivitis (in the absence of listed risk factors) are rarely cost- effective or helpful in deciding on the treatment course"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Moderate to Severe Bacterial Conjunctivitis",
+   "texto": "Moderate to severe bacterial conjunctivitis is characterized by copious purulent discharge, pain, and marked inflammation of the eye"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Moderate to Severe Bacterial Conjunctivitis",
+   "texto": "Methicillin-resistant S. aureus has been isolated with increasing frequency from patients with bacterial conjunctivitis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ni la clase ni la duración se justifican.",
-  "No: el manejo de la forma leve es tópico.",
-  "Correcta: no hay un agente superior.",
-  "No: se reserva para sospecha de resistencia en cuadros graves."
+  "Correcta: ningún antibiótico tópico ha demostrado ser superior.",
+  "No: no hay evidencia de que un agente supere a otro.",
+  "No: en la conjuntivitis de rutina el cultivo rara vez ayuda.",
+  "No: se describe como problema en cuadros moderados a graves."
  ]
 },
 {
@@ -42012,27 +42481,39 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Paciente con conjuntivitis gonocócica que ya recibió tratamiento sistémico. ¿Con qué frecuencia debe <span class='hy'>controlarse</span>?",
  "options": [
-  "Una vez, al terminar el primer mes",
-  "A las dos semanas, si persisten síntomas",
-  "Cada tres a cuatro días durante un mes",
-  "Diariamente hasta que resuelva"
+  "Cada día hasta que resuelva",
+  "Cada 48 horas hasta que resuelva",
+  "Cada 3 o 4 días hasta que resuelva",
+  "Cada semana hasta que resuelva"
  ],
- "correct": 3,
+ "correct": 0,
  "whyCorrect": "Por el riesgo de compromiso corneal y pérdida visual, se evalúa a diario hasta la resolución.",
- "pearl": "Hay que informar y tratar a los contactos sexuales.",
+ "pearl": "Hay que informar a los contactos sexuales y remitirlos.",
  "trap": "Aplicar el control a 3 o 4 días que corresponde a otras conjuntivitis bacterianas.",
  "cita": [
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Gonococcal Conjunctivitis",
    "texto": "Patients with gonococcal conjunctivitis should be seen daily until resolution of the conjunctivitis."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Gonococcal Conjunctivitis",
+   "texto": "For other types of bacterial conjunctivitis, patients should be advised to return for a visit in 3 to 4 days if they note no improvement"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Gonococcal Conjunctivitis",
+   "texto": "Patients and sexual contacts should be informed about the possibility of concomitant disease and should be referred appropriately"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, gonocócica",
+   "texto": "Important sign to detect: corneal infiltrate or ulcer … may lead to corneal perforation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: sería demasiado tarde para detectar perforación.",
-  "No: la córnea puede dañarse en pocos días.",
-  "No: es el control de otras bacterianas sin mejoría.",
-  "Correcta: vigilancia diaria."
+  "Correcta: vigilancia diaria.",
+  "No: el control es diario.",
+  "No: en la gonocócica el control es diario.",
+  "No: el compromiso corneal puede aparecer antes."
  ]
 },
 {
@@ -42043,10 +42524,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Mujer sexualmente activa con conjuntivitis <span class='hy'>folicular persistente por semanas</span> y prueba positiva para Chlamydia trachomatis. ¿Cuál es el manejo?",
  "options": [
-  "Gotas de antibiótico, sin estudiar parejas, y control al mes",
-  "Corticoide tópico con descenso gradual",
+  "Antibiótico tópico y tratar a sus parejas",
+  "Antibiótico sistémico a ella y revalorar",
   "Antibiótico sistémico y tratar a sus parejas",
-  "Ungüento de eritromicina y aislamiento"
+  "Antibiótico tópico a ella y revalorar"
  ],
  "correct": 2,
  "whyCorrect": "La clamidia ocular del adulto responde a tratamiento sistémico, y las parejas sexuales deben tratarse al mismo tiempo.",
@@ -42056,14 +42537,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Chlamydial Conjunctivitis",
    "texto": "Adult conjunctivitis usually responds to systemic therapy, and sexual contacts should be treated at the same time."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Apéndice 4, adultos",
+   "texto": "Chlamydia║ Azithromycin … 1 g orally, single dose"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el tópico no erradica la infección genital asociada.",
-  "No: no elimina la bacteria.",
+  "No: en el adulto el tratamiento descrito es sistémico.",
+  "No: las parejas deben tratarse al mismo tiempo.",
   "Correcta: trata el ojo, el foco genital y la reinfección.",
-  "No: sin tratamiento sistémico ni de parejas, recurre."
+  "No: necesita sistémico y sus parejas también."
  ]
 },
 {
@@ -42074,10 +42559,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Usuaria de lentes de contacto con ojo rojo y compromiso corneal, con <span class='hy'>dolor moderado a intenso</span>. ¿Qué diagnóstico es obligatorio considerar?",
  "options": [
-  "Conjuntivitis alérgica estacional",
+  "Queratitis epitelial herpética",
   "Queratitis por Acanthamoeba",
   "Conjuntivitis papilar gigante",
-  "Síndrome de párpado laxo"
+  "Queratoconjuntivitis límbica superior"
  ],
  "correct": 1,
  "whyCorrect": "En la queratoconjuntivitis asociada a lentes de contacto, el dolor moderado o intenso obliga a considerar queratitis amebiana.",
@@ -42087,14 +42572,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Contact Lens-Related Keratoconjunctivitis",
    "texto": "If moderate or severe pain is present, amoebic keratitis should be considered."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Contact Lens-Related Keratoconjunctivitis",
+   "texto": "In cases of contact lens–related keratoconjunctivitis, contact lens wear should be discontinued until the cornea returns to normal"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, papilar gigante",
+   "texto": "Papillary hypertrophy of superior tarsal conjunctiva (often … mucoid discharge"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, queratoconjuntivitis límbica superior",
+   "texto": "Bilateral superior bulbar conjunctival … injection, laxity, edema, and keratinization"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
+   "texto": "Up to 65% of patients with SLK may have underlying thyroid dysfunction, and many of these have associated ophthalmopathy"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, herpes simplex",
+   "texto": "dendritic epithelial keratitis of cornea"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: cursa con prurito, no con dolor intenso.",
+  "No: se reconoce por vesículas o dendritas.",
   "Correcta: es la causa grave que no debe pasarse por alto.",
-  "No: produce prurito, secreción mucosa e intolerancia al lente.",
-  "No: da irritación matinal sin queratitis dolorosa."
+  "No: se caracteriza por papilas tarsales y secreción mucosa.",
+  "No: compromete la conjuntiva superior y se asocia a tiroides."
  ]
 },
 {
@@ -42118,9 +42623,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
    "texto": "An underlying thyroid disorder should be investigated by means of thyroid antibody tests."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
+   "texto": "Up to 65% of patients with SLK may have underlying thyroid dysfunction, and many of these have associated ophthalmopathy"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
+   "texto": "Systemic treatment of underlying thyroid disease does not have an impact on the SLK, however"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es el estudio de ojo seco autoinmune.",
   "No: es el estudio de alergia, que no da este patrón superior.",
@@ -42136,10 +42649,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Hombre con conjuntivitis alérgica que usa a diario hace meses una <span class='hy'>gota vasoconstrictora</span> de venta libre; al suspenderla el ojo enrojece más. ¿Qué le indica?",
  "options": [
-  "Aumentar la frecuencia de la gota que viene usando",
-  "Mantenerla y sumar un antibiótico tópico de amplio espectro",
-  "Retirarla y usar un antihistamínico y estabilizador tópico",
-  "Cambiarla por un corticoide tópico de uso indefinido"
+  "Mantenerla y sumar un antihistamínico y estabilizador",
+  "Retirarla e iniciar un corticoide tópico",
+  "Retirarla y usar antihistamínico y estabilizador",
+  "Mantenerla y sumar un antihistamínico por vía oral"
  ],
  "correct": 2,
  "whyCorrect": "El uso crónico de vasoconstrictores causa vasodilatación de rebote. En cuadros recurrentes o persistentes se usan estabilizadores de mastocitos, muchos combinados con antihistamínico.",
@@ -42153,14 +42666,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
    "texto": "If the condition is frequently recurrent or persistent, mast-cell stabilizers can be used."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "Many new medications combine antihistamine activity with mast-cell stabilizing properties and can be used for either acute or chronic disease"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "Oral antihistamines are commonly used but may induce or worsen dry eye syndrome and impair the tear film’s protective barrier"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "cold compresses, refrigerated artificial tears"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "If the symptoms are not adequately controlled, a brief course (1 to 2 weeks) of topical corticosteroids with a low side effect profile can be added to the regimen."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: perpetúa el rebote.",
-  "No: no hay infección.",
+  "No: mantener el vasoconstrictor perpetúa el rebote.",
+  "No: el corticoide se usa si no hay control, en curso corto.",
   "Correcta: evita el rebote y controla la alergia.",
-  "No: el corticoide indefinido da glaucoma y catarata."
+  "No: perpetúa el rebote y el oral puede empeorar el ojo seco."
  ]
 },
 {
@@ -42171,10 +42700,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Paciente con conjuntivitis alérgica estacional que sigue sintomática pese a <span class='hy'>antihistamínico y estabilizador tópicos</span> bien usados. ¿Qué puede añadirse?",
  "options": [
-  "Curso breve de un corticoide tópico de bajo riesgo",
-  "Antibiótico tópico de amplio espectro por un mes",
-  "Vasoconstrictor tópico de forma continua",
-  "Antiviral oral durante la temporada"
+  "Corticoide tópico suave por 1 a 2 semanas",
+  "Ciclosporina tópica por 1 a 2 semanas",
+  "Antihistamínico oral por 1 a 2 semanas",
+  "Vasoconstrictor tópico por 1 a 2 semanas"
  ],
  "correct": 0,
  "whyCorrect": "Si no hay control, puede agregarse un corticoide tópico de bajo perfil de efectos adversos por 1 a 2 semanas.",
@@ -42184,14 +42713,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
    "texto": "If the symptoms are not adequately controlled, a brief course (1 to 2 weeks) of topical corticosteroids with a low side effect profile can be added to the regimen."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "In severe cases, topical cyclosporine or tacrolimus can be considered"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "Oral antihistamines are commonly used but may induce or worsen dry eye syndrome and impair the tear film’s protective barrier"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "Chronic use of vasoconstrictor agents can be associated with rebound vasodilation once the agent is stopped"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Seasonal/Perennial Allergic Conjunctivitis",
+   "texto": "If corticosteroids are used in chronic or recurrent conjunctivitis, baseline and periodic measurement of IOP and pupillary dilation should be performed to evaluate for glaucoma"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: corta duración y control.",
-  "No: no es un cuadro infeccioso.",
-  "No: causa rebote.",
-  "No: no tiene indicación."
+  "Correcta: corta duración y bajo riesgo.",
+  "No: se reserva para los casos graves.",
+  "No: puede empeorar el ojo seco.",
+  "No: al suspenderlo puede causar rebote."
  ]
 },
 {
@@ -42200,9 +42745,9 @@ MP_CONTENIDO.agregar({
  "topic": "Alergología · Queratoconjuntivitis vernal",
  "difficulty": "residencia",
  "src": "aao_conj23",
- "vignette": "Niño de 9 años que cada primavera tiene prurito intenso, secreción mucosa filante, <span class='hy'>papilas gigantes en el tarso superior</span> y puntos blanquecinos en el limbo. ¿Cuál es el diagnóstico?",
+ "vignette": "Niño de 9 años con brotes que se repiten cada año de prurito intenso, secreción mucosa filante, <span class='hy'>papilas gigantes en el tarso superior</span> y puntos blanquecinos en el limbo. ¿Cuál es el diagnóstico?",
  "options": [
-  "Queratoconjuntivitis atópica del adulto",
+  "Queratoconjuntivitis atópica",
   "Conjuntivitis por clamidia (tracoma)",
   "Queratoconjuntivitis vernal",
   "Conjuntivitis adenoviral recurrente"
@@ -42219,13 +42764,33 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, vernal",
    "texto": "Onset in childhood; chronic course with acute exacerbations during spring and summer."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, vernal",
+   "texto": "limbal Horner-Trantas dots"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, atópica",
+   "texto": "Bilateral. Eczematoid blepharitis … Later (than vernal) onset"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, tracoma",
+   "texto": "follicular reaction of tarsal conjunctiva, mucoid discharge … Caused by C. trachomatis serotypes A, B, and C"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, adenoviral",
+   "texto": "watery discharge, follicular reaction of inferior tarsal conjunctiva … Self-limited, with improvement of symptoms"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Vernal Conjunctivitis",
+   "texto": "For acute exacerbations of vernal conjunctivitis, topical corticosteroids are usually necessary to control severe symptoms and signs"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: comienza más tarde y con eccema palpebral.",
-  "No: es folicular y cicatricial, sin este patrón estacional.",
-  "Correcta: edad, estacionalidad y hallazgos típicos.",
+  "No: es folicular y cicatricial, sin estos brotes anuales.",
+  "Correcta: edad, brotes anuales y hallazgos típicos.",
   "No: es folicular, acuosa y autolimitada."
  ]
 },
@@ -42237,27 +42802,31 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Hombre de 72 años con conjuntivitis <span class='hy'>unilateral de meses</span>, sin respuesta a varios antibióticos, con pérdida de pestañas y engrosamiento del párpado. ¿Qué procede?",
  "options": [
-  "Otro ciclo de antibiótico de mayor espectro",
-  "Biopsia del párpado de espesor completo",
-  "Corticoide tópico y control en tres meses",
-  "Pruebas cutáneas para aeroalérgenos"
+  "Cultivo y antibiótico según el resultado",
+  "Biopsia palpebral de espesor completo",
+  "Corticoide tópico y nuevo control",
+  "Raspado conjuntival para citología"
  ],
  "correct": 1,
  "whyCorrect": "Una conjuntivitis crónica rebelde puede esconder una neoplasia; ante sospecha de carcinoma sebáceo se indica biopsia palpebral de espesor completo.",
- "pearl": "La biopsia puede salvar la visión y la vida.",
+ "pearl": "La inflamación puede ser crónica y haberse tratado de forma errada.",
  "trap": "Seguir rotando antibióticos.",
  "cita": [
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Diagnostic Tests, biopsia",
    "texto": "In cases of suspected sebaceous carcinoma, a full-thickness eyelid biopsy is indicated."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, carcinoma sebáceo",
+   "texto": "Inflammation may be chronic and mistreated … unresponsive blepharoconjunctivitis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ya fallaron y retrasa el diagnóstico.",
+  "No: ante estos signos hay que descartar una neoplasia.",
   "Correcta: descarta carcinoma sebáceo.",
-  "No: enmascara y demora.",
-  "No: el cuadro unilateral no sugiere alergia."
+  "No: retrasa el diagnóstico de una posible neoplasia.",
+  "No: ante esta sospecha se pide espesor completo."
  ]
 },
 {
@@ -42270,8 +42839,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Diabetes mellitus",
   "Enfermedad tiroidea",
-  "Estado de inmunocompromiso",
-  "Apnea obstructiva del sueño"
+  "Inmunocompromiso",
+  "Apnea del sueño"
  ],
  "correct": 2,
  "whyCorrect": "En el adulto, lesiones grandes y múltiples de molusco con poca reacción conjuntival pueden indicar inmunocompromiso.",
@@ -42281,9 +42850,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Molluscum Contagiosum",
    "texto": "In adults, large and multiple molluscum lesions with relatively little conjunctival inflammation may indicate an immunocompromised state."
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, molusco",
+   "texto": "Immunocompromised state (e.g., … HIV) may predispose to multiple"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Molluscum Contagiosum",
+   "texto": "Treatment to remove the lesions is indicated in symptomatic patients"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Superior Limbic Keratoconjunctivitis",
+   "texto": "Up to 65% of patients with SLK may have underlying thyroid dysfunction, and many of these have associated ophthalmopathy"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, párpado laxo",
+   "texto": "Obesity, sleep apnea … thyroid disease"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no es la asociación descrita.",
   "No: se asocia a la queratoconjuntivitis límbica superior.",

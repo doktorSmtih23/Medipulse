@@ -46,9 +46,11 @@ if (modo === "ver") {
   const sinDocumento = new Set(require("./sin-documento.json"));
   const porFuente = {};
   for (const q of todos) if (cola.has(String(q.id))) (porFuente[q.src] = porFuente[q.src] || []).push(q.id);
+  // Con un mes de margen: no tiene sentido pedir ni reescribir sobre un documento que sale de los 5 años al
+  // cambiar el año. Las leyes y resoluciones vigentes (res…) son la excepción de la regla.
+  const minimo = new Date(Date.now() + 30 * 864e5).getFullYear() - 5;
+  const vencida = src => !/^res\d/.test(src) && Number(fuentes[src].y) < minimo;
   if (modo === "faltan") {
-    // Con un mes de margen: no tiene sentido pedir un documento que sale de los 5 años al cambiar el año.
-    const minimo = new Date(Date.now() + 30 * 864e5).getFullYear() - 5;
     const pendientes = Object.entries(porFuente).filter(([src]) => sinDocumento.has(src)).sort((a, b) => b[1].length - a[1].length);
     const tabla = filas => {
       console.log("| Casos | Documento | Enlace |\n|---|---|---|");
@@ -68,6 +70,9 @@ if (modo === "ver") {
     process.exit(0);
   }
   for (const src of sinDocumento) delete porFuente[src];
+  const cambiar = Object.keys(porFuente).filter(vencida);
+  const sinFuenteVigente = cambiar.reduce((n, src) => n + porFuente[src].length, 0);
+  for (const src of cambiar) delete porFuente[src];
   const orden = Object.entries(porFuente).sort((a, b) =>
     (fuentes[b[0]].soloResumen ? 1 : 0) - (fuentes[a[0]].soloResumen ? 1 : 0) || b[1].length - a[1].length);
   const meta = Number(modo) || 100;
@@ -80,4 +85,5 @@ if (modo === "ver") {
     console.log(`${src} (${f.y})${f.soloResumen ? " [solo resumen]" : ""} · ${ids.length} casos\n  ${f.t}${f.u ? "\n  " + f.u : ""}\n  ${ids.join(" ")}`);
   }
   console.log(`\nBloque: ${n} casos. Quedan por auditar en total: ${cola.size}.`);
+  if (sinFuenteVigente) console.log(`Fuera del bloque: ${sinFuenteVigente} casos con fuente anterior a ${minimo} (${cambiar.join(", ")}). Primero hay que cambiarles la fuente.`);
 }

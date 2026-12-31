@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": 4,
@@ -6947,8 +6947,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Infección primaria en este embarazo",
   "Infección anterior al embarazo",
-  "Infección fetal confirmada",
-  "Reactivación confirmada"
+  "Infección del feto por el virus",
+  "Reactivación durante este embarazo"
  ],
  "correct": 1,
  "whyCorrect": "La avidez alta indica una infección de más de 12 semanas. A las 10 semanas de gestación, eso la ubica antes del embarazo.",
@@ -6962,14 +6962,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 12",
    "texto": "Avidez elevada: infección de > 12 semanas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "recordar que la IgM tiene un patrón de descenso rápido, pero ocasionalmente puede persistir positiva durante más por 12 meses"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "Avidez baja: infección de < 12 semanas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "La amniocentesis con amplificación del ADN viral en líquido amniótico, mediante técnicas de reacción en cadena de la polimerasa (PCR), es el método de elección"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "Debemos tener en cuenta para el diagnóstico de infección materna secundaria, que la Ig M se positiviza en menos del 10 % de los casos, y la viremia suele ser transitoria, por tanto, el diagnóstico de reinfección o reactivación es muy difícil"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: se esperaría una avidez baja.",
   "Correcta: la avidez alta la descarta en este embarazo.",
   "No: la serología materna no diagnostica infección fetal.",
-  "No: estos resultados no permiten confirmarla."
+  "No: con estos resultados no se puede diagnosticar una reactivación."
  ]
 },
 {
@@ -6993,12 +7009,20 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 12",
    "texto": "La amniocentesis debe realizarse como mínimo 6-7 semanas después de la infección materna y siempre después de las 21 semanas de gestación"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "momento a partir del cual el feto excreta una elevada cantidad de virus por la orina"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "hay posibilidad de un resultado falso negativo hasta de un (8 %), por lo cual se recomienda que se realice control ecográfico adicional a las 28 y 36 semanas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: han pasado solo 3 semanas desde la infección.",
-  "No: han pasado solo 5 semanas desde la infección.",
+  "No: no han pasado 6 a 7 semanas desde la infección.",
+  "No: aún no se llega a las 21 semanas de gestación.",
   "Correcta: cumple el intervalo y la edad gestacional.",
   "No: retrasa el diagnóstico sin necesidad."
  ]
@@ -7009,11 +7033,11 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Citomegalovirus en el embarazo: infección fetal con lesiones leves",
  "difficulty": "avanzada",
  "src": "udea_gin24",
- "vignette": "Gestante de 24 semanas con PCR para citomegalovirus <span class='hy'>positiva en líquido amniótico</span>. La neurosonografía muestra solo calcificaciones aisladas, sin microcefalia. Función renal normal. ¿Qué tratamiento propones?",
+ "vignette": "Gestante de 24 semanas con PCR para citomegalovirus <span class='hy'>positiva en líquido amniótico</span>. La neurosonografía muestra lesiones leves: calcificaciones aisladas, sin microcefalia. Función renal normal. ¿Qué conducta propones?",
  "options": [
-  "Ganciclovir IV",
-  "Inmunoglobulina hiperinmune IV",
-  "Valganciclovir oral",
+  "Ganciclovir intravenoso",
+  "Amniocentesis nueva para medir carga",
+  "Vigilancia ecográfica cada dos semanas",
   "Valaciclovir oral en dosis alta"
  ],
  "correct": 3,
@@ -7024,13 +7048,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 12",
    "texto": "En ausencia de lesiones ecográficas o en presencia de lesiones leves proponer tratamiento con valaciclovir 8 g / 24 h hasta el final de la gestación"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "De los tratamientos antivirales que se administran en vida posnatal (ganciclovir, val ganciclovir) están contraindicados durante la gestación por su potencial toxicidad"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "con una reducción de más del 50% en el número de recién nacidos sintomáticos"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "Se recomienda que se realice hemograma y perfil hepático y renal cada 1-2 semanas en gestantes tratadas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: está contraindicado en el embarazo.",
-  "No: solo se usa en investigación.",
-  "No: está contraindicado en el embarazo.",
+  "No: la infección fetal ya está confirmada.",
+  "No: con lesiones leves se propone tratar, además de vigilar.",
   "Correcta: es la opción con respaldo en este caso."
  ]
 },
@@ -7042,10 +7078,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Gestante de 8 semanas, <span class='hy'>IgG negativa para citomegalovirus</span>. Trabaja en un jardín infantil y tiene un hijo de 2 años. ¿Qué medida le recomiendas para evitar la infección?",
  "options": [
-  "Vacuna contra citomegalovirus",
-  "Valaciclovir profiláctico",
+  "Usar tapabocas al atender a los niños",
+  "Aislarse de quienes tengan fiebre o gripa",
   "Lavarse las manos tras cambiar pañales",
-  "Serología mensual y aislamiento del hijo"
+  "Pedir traslado a un cargo sin niños"
  ],
  "correct": 2,
  "whyCorrect": "Los niños pequeños eliminan el virus por la saliva y la orina durante mucho tiempo. Lavarse las manos y no compartir cubiertos ni besos en la boca son las medidas más efectivas.",
@@ -7055,14 +7091,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 12",
    "texto": "Recomendar a las mamás el lavado frecuente de las manos con agua y jabón después del contacto con saliva y orina"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "En la gestante, la primera causa de infección es el contacto con niños menores de 3 años, ya que cuando se infectan, eliminan el virus por la saliva y la orina durante largos periodos de tiempo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "evitar el contacto íntimo con la saliva de los niños pequeños, es decir desaconsejarles los besos en la boca, compartir cubiertos y vasos y otros objetos, que son las medidas más efectivas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 12",
+   "texto": "En todas las gestantes especialmente las seronegativas conocidas, pero también en las gestantes inmunes por el riesgo de infección recurrente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no hay una vacuna comercializada.",
-  "No: no se usa sin infección.",
+  "No: el contagio es por contacto con saliva y orina.",
+  "No: la principal fuente son los niños pequeños.",
   "Correcta: corta la principal vía de contagio.",
-  "No: aislar al hijo no es necesario ni realista."
+  "No: tiene un hijo de 2 años en casa y la exposición sigue."
  ]
 },
 {
@@ -7071,14 +7119,14 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Infección urinaria en el embarazo: antibiótico cerca del término",
  "difficulty": "residencia",
  "src": "udea_gin24",
- "vignette": "Gestante de <span class='hy'>38 semanas</span> con disuria y polaquiuria. Sin fiebre ni dolor lumbar. Uroanálisis con piuria y nitritos. No tiene alergias. ¿Qué antibiótico oral eliges?",
+ "vignette": "Gestante de <span class='hy'>38 semanas</span> con disuria y polaquiuria. Sin fiebre ni dolor lumbar. Uroanálisis con piuria y nitritos. No tiene alergias. ¿Cuál es la conducta?",
  "options": [
-  "Nitrofurantoína por 5 días",
-  "Ciprofloxacina por 3 días",
-  "Trimetoprim-sulfametoxazol por 3 días",
-  "Cefalexina por 5 días"
+  "Nitrofurantoína oral por 5 días",
+  "Cefalexina oral por 5 días",
+  "Fosfomicina oral al llegar el urocultivo",
+  "Cefalexina oral al llegar el urocultivo"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "La cefalexina es una opción segura. La nitrofurantoína se evita desde las 37 semanas porque puede causar anemia hemolítica en el recién nacido.",
  "pearl": "La fosfomicina, 3 g en dosis única, también es una alternativa.",
  "trap": "Formular nitrofurantoína sin revisar la edad gestacional.",
@@ -7086,14 +7134,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 16",
    "texto": "no lo podemos utilizar después de empezar la semana 37 debido a que puede producirse anemia hemolítica en el recién nacido"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "El cultivo de orina puede acompañar el diagnóstico de esta patología, pero no siempre existirá el recurso para realizarlo, y el tratamiento está autorizado sin que exista esta prueba"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16, tratamiento empírico de síntomas urinarios sin urocultivo",
+   "texto": "cefalosporinas de primera generación cómo la cefalexina 500 miligramos cada 6 horas por 5 días"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "fosfomicina 3 gramos dosis única"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "Pielonefritis aguda: La aparición de síntomas urinarios como disuria, polaquiuria, tenesmo vesical, hematuria microscópica y macroscópica más la aparición de dolor en el flanco o en el área lumbar con sensibilidad aumentada a la puño percusión de estas mismas áreas, nos hace pensar en este diagnóstico"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "Cistitis aguda: la aparición de disuria, tenesmo vesical, polaquiuria, hematuria macro y microscópica hace sospechar una cistitis, … la cual exige para su confirmación la presencia de piuria o de nitritos positivos en una muestra única de orina"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: se evita desde las 37 semanas.",
-  "No: las quinolonas se evitan en el embarazo.",
-  "No: se evita cerca del término por riesgo de kernícterus.",
-  "Correcta: es eficaz y segura a esta edad."
+  "Correcta: es cistitis y la cefalexina sirve a esta edad.",
+  "No: el tratamiento se puede iniciar sin el urocultivo.",
+  "No: el tratamiento se puede iniciar sin el urocultivo."
  ]
 },
 {
@@ -7102,12 +7170,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Infección urinaria en el embarazo: dolor lumbar con orina normal",
  "difficulty": "dificil",
  "src": "udea_gin24",
- "vignette": "Gestante de 26 semanas con dolor lumbar derecho de 3 días que <span class='hy'>empeora al levantarse y al girar el tronco</span>. Sin fiebre ni síntomas urinarios. Puño percusión dudosa. El uroanálisis y el Gram de orina son <span class='hy'>normales</span>. ¿Qué haces?",
+ "vignette": "Gestante de 26 semanas con dolor lumbar derecho de 3 días. Sin fiebre ni síntomas urinarios. Puño percusión dudosa. El uroanálisis y el Gram de orina son <span class='hy'>normales</span>. ¿Qué haces?",
  "options": [
-  "Ceftriaxona IV y hospitalización",
-  "Buscar causa musculoesquelética, sin antibiótico",
+  "Hospitalizar e iniciar ceftriaxona intravenosa",
+  "Buscar una causa no urinaria, sin antibiótico",
   "Cefalexina oral y control en 48 horas",
-  "Nitrofurantoína hasta tener el urocultivo"
+  "Hospitalizar y vigilar, sin antibiótico"
  ],
  "correct": 1,
  "whyCorrect": "Un uroanálisis normal hace muy poco probable la pielonefritis. Hay que buscar una causa osteomuscular o digestiva y no dar antibiótico empírico.",
@@ -7116,15 +7184,23 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 16",
-   "texto": "la orientación diagnóstica debe estar derivada al sistema osteo muscular o al sistema gastrointestinal, por lo tanto, en estos casos no es aconsejable empezar antibióticos empíricos"
+   "texto": "Las ausencias de anormalidades en el citoquímico de orina hacen dudar con gran certeza, el diagnóstico de pielonefritis y muy probablemente la orientación diagnóstica debe estar derivada al sistema osteo muscular o al sistema gastrointestinal, por lo tanto, en estos casos no es aconsejable empezar antibióticos empíricos"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "Sepsis de origen urinario: La presencia de fiebre, taquipnea, taquicardia materna, taquicardia fetal, adinamia, anorexia, malestar general, más los síntomas urinarios descritos en la pielonefritis nos obligan a descartar sepsis"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "sin embargo, lo más frecuente es que se presente con los síntomas descritos más malestar general y anorexia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el cuadro no apoya una pielonefritis.",
   "Correcta: la clínica y la orina apuntan a otra causa.",
-  "No: no hay evidencia de infección.",
-  "No: además no trata una infección renal."
+  "No: con la orina normal no se recomienda antibiótico empírico.",
+  "No: no hay signos de pielonefritis ni de sepsis."
  ]
 },
 {
@@ -7133,29 +7209,41 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Infección urinaria en el embarazo: pielonefritis con parto pretérmino",
  "difficulty": "avanzada",
  "src": "udea_gin24",
- "vignette": "Gestante de 30 semanas con <span class='hy'>pielonefritis y trabajo de parto pretérmino</span>. FC 118 lpm, PA 108/66 mmHg, cérvix de 3 cm. Ya recibe ceftriaxona, líquidos, corticosteroide y sulfato de magnesio como neuroprotector. ¿Qué tocolítico eliges si decides frenar las contracciones?",
+ "vignette": "Gestante de 30 semanas con <span class='hy'>pielonefritis y trabajo de parto pretérmino</span>. FC 118 lpm, PA 108/66 mmHg, cérvix de 3 cm y monitoría fetal normal. Ya recibe ceftriaxona, líquidos y corticosteroide. ¿Cuál es la conducta obstétrica?",
  "options": [
-  "Nifedipino",
-  "Terbutalina",
-  "Ritodrina",
-  "Salbutamol"
+  "Uteroinhibir con nifedipino",
+  "Uteroinhibir con terbutalina",
+  "Madurar al feto y dejar avanzar el parto",
+  "Conducir el trabajo de parto vaginal"
  ],
  "correct": 0,
- "whyCorrect": "Se prefiere un calcioantagonista. Los betamiméticos causan más taquicardia cuando hay inflamación y ocultan la evolución de la infección.",
+ "whyCorrect": "Antes de las 34 semanas se puede frenar el parto y madurar al feto. Se prefiere la nifedipina: los betamiméticos causan más taquicardia y no ayudan a seguir la evolución de la infección.",
  "pearl": "La tocólisis busca dar tiempo a la maduración fetal antes de las 34 semanas.",
  "trap": "Usar un betamimético en una paciente infectada y taquicárdica.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 16",
    "texto": "La úteroinhibición se puede realizar con calcio antagonistas tipo nifedipina, los betamiméticos no son una buena alternativa"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "Finalizar la gestación no es parte del tratamiento de la sepsis urinaria, aunque es frecuente que estas pacientes, sobre todo las que están en el tercer trimestre, lleguen a las instituciones con trabajo de parto activo y más de 4 cm de dilatación cervical lo cual conlleva a conducir el trabajo de parto y parto vaginal a menos que este esté contraindicado"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "Si la paciente se presenta con un síndrome de parto pretérmino se puede realizar el tratamiento útero inhibitorio más la maduración fetal en caso que este cuadro clínico se esté presentando antes de las 34 semanas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 16",
+   "texto": "los betamiméticos no son una buena alternativa en este tipo de pacientes, debido a que el evento adverso de taquicardia es más frecuente si hay un proceso inflamatorio de base y, adicional tampoco nos sirve para controlar parámetros clínicos de mejoría o empeoramiento en procesos inflamatorios o infecciosos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: evita la taquicardia del betamimético.",
-  "No: aumenta la taquicardia.",
-  "No: aumenta la taquicardia.",
-  "No: aumenta la taquicardia."
+  "Correcta: antes de las 34 semanas se frena sin sumar taquicardia.",
+  "No: aumenta la taquicardia en una paciente con inflamación.",
+  "No: antes de las 34 semanas se puede uteroinhibir.",
+  "No: con 3 cm y 30 semanas se intenta frenar el parto."
  ]
 },
 {
@@ -7784,8 +7872,8 @@ MP_CONTENIDO.agregar({
  "vignette": "Gestante de 32 semanas, sin síntomas respiratorios. Antes de una cirugía menor le toman gases arteriales: <span class='hy'>pH 7,44, PaCO₂ 30 mmHg, HCO₃ 20 mmol/L y PaO₂ 104 mmHg</span>. ¿Cómo los interpretas?",
  "options": [
   "Acidosis metabólica compensada",
-  "Alcalosis respiratoria del embarazo",
-  "Hiperventilación por embolia",
+  "Alcalosis respiratoria compensada",
+  "Acidosis respiratoria compensada",
   "Alcalosis metabólica compensada"
  ],
  "correct": 1,
@@ -7795,14 +7883,18 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 11",
-   "texto": "alcanza niveles plasmáticos de 28-32 mmHg, y el bicarbonato disminuye a 18-21 mmol/L"
+   "texto": "la hiperventilación fisiológica que se produce, y que se ha sugerido resulta principalmente de la actuación de la progesterona como un estimulante respiratorio, lleva a una alcalosis respiratoria, que es compensada por la excreción renal de bicarbonato"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "La presión parcial de dióxido de carbono en la sangre arterial (PaCO2) alcanza niveles plasmáticos de 28-32 mmHg, y el bicarbonato disminuye a 18-21 mmol/L, manteniendo así un pH arterial en el rango de 7,40 – 7,47"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el pH está en el límite alto, no bajo.",
   "Correcta: son los valores esperados en la gestación.",
-  "No: no tiene síntomas y la PaO₂ es normal.",
+  "No: la PaCO₂ está baja, no alta.",
   "No: el bicarbonato está bajo, no alto."
  ]
 },
@@ -7812,33 +7904,33 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Disnea en el embarazo: PaCO₂ en la crisis asmática",
  "difficulty": "avanzada",
  "src": "udea_gin24",
- "vignette": "Gestante de 29 semanas con crisis asmática. Tras una hora de tratamiento está somnolienta y tiene FR 32/min y SpO₂ 92 % con oxígeno. Los gases muestran <span class='hy'>PaCO₂ 41 mmHg</span>. Un colega dice que ese valor es normal. ¿Qué le respondes?",
+ "vignette": "Gestante de 29 semanas con crisis asmática. Tras una hora de tratamiento está somnolienta y tiene FR 32/min y SpO₂ 92 % con oxígeno. Los gases muestran <span class='hy'>PaCO₂ 41 mmHg</span>. ¿Cómo interpretas ese valor?",
  "options": [
-  "Es normal: puede ir a sala general",
+  "Es alto: compensa la alcalosis del embarazo",
   "Es bajo: indica hiperventilación",
-  "Es alto: indica fallo ventilatorio",
-  "Es esperable en el tercer trimestre"
+  "Es alto: muestra una ventilación insuficiente",
+  "Es normal: refleja respuesta al tratamiento"
  ],
  "correct": 2,
- "whyCorrect": "En la gestante la PaCO₂ normal es de 28 a 32 mmHg. Un valor de 41 con taquipnea y somnolencia indica que se está agotando.",
+ "whyCorrect": "En la gestante la PaCO₂ normal es de 28 a 32 mmHg. Un valor de 41 es alto para ella e indica dificultad para eliminar el CO₂.",
  "pearl": "El valor «normal» de la mujer no gestante es una alarma en el embarazo.",
  "trap": "Leer los gases con los rangos de la mujer no gestante.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 11",
-   "texto": "alcanza niveles plasmáticos de 28-32 mmHg"
+   "texto": "La presión parcial de dióxido de carbono en la sangre arterial (PaCO2) alcanza niveles plasmáticos de 28-32 mmHg, y el bicarbonato disminuye a 18-21 mmol/L"
   },
   {
-   "donde": "Memorias UdeA 2024, cap. 11",
-   "texto": "niveles elevados implican dificultad para la eliminación"
+   "donde": "Memorias UdeA 2024, cap. 11, PaCO2",
+   "texto": "ventilación, de manera que niveles elevados implican dificultad … para la eliminación y, por tanto, de alteración de la ventilación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es alto para una gestante y está empeorando.",
-  "No: la hiperventilación bajaría la PaCO₂.",
-  "Correcta: no logra eliminar el CO₂.",
-  "No: lo esperable es de 28 a 32 mmHg."
+  "No: el embarazo baja la PaCO₂, no la sube.",
+  "No: el valor está por encima del normal del embarazo.",
+  "Correcta: no logra eliminar bien el CO₂.",
+  "No: lo esperable en la gestante es de 28 a 32 mmHg."
  ]
 },
 {
@@ -7850,7 +7942,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 36 años, <span class='hy'>3 semanas después del parto</span>. Desde hace 5 días se despierta ahogada y duerme con tres almohadas. PA 118/76 mmHg, FC 112/min, SpO₂ 94 %, edema de piernas y estertores en las bases. ¿Qué estudio orienta mejor la causa?",
  "options": [
   "Espirometría con broncodilatador",
-  "Ferritina y hemoglobina",
+  "Gases arteriales",
   "Ecografía Doppler de piernas",
   "Ecocardiograma transtorácico"
  ],
@@ -7862,13 +7954,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 11",
    "texto": "despertarse en la noche con disnea o necesitar dormir apoyada en almohadas. Estos síntomas ameritan una investigación urgente para el edema pulmonar y las causas cardíacas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "La presencia de ortopnea, esto es, la disnea que se acentúa en decúbito supino suele sugerir el diagnóstico de patología cardiaca"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Origen cardíaco Edema agudo de pulmón, insuficiencia cardiaca, cardiomiopatía"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "la Sociedad Europea de Cardiología recomienda valores umbrales de ≥ 100 pg/mL para el BNP y ≥ 300 pg/mL para el NT-proBNP, ya que valores más bajos excluyen la insuficiencia cardíaca aguda como causa de la disnea"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Gasometría arterial: … Es la prueba que sirve tanto para la confirmación diagnóstica … Informa de los niveles de PaO2, pCO2, pH, bicarbonato, el exceso de bases y los iones"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el cuadro es de congestión, no de broncoespasmo.",
-  "No: la anemia no explica los estertores.",
-  "No: el cuadro orienta a congestión, no a embolia.",
+  "No: busca broncoespasmo y el cuadro es de congestión.",
+  "No: miden el intercambio de gases, no la función del corazón.",
+  "No: la ortopnea sugiere una causa cardíaca, no una embolia.",
   "Correcta: evalúa la función del ventrículo izquierdo."
  ]
 },
@@ -7883,24 +7991,32 @@ MP_CONTENIDO.agregar({
   "Radiografía de tórax ahora",
   "Radiografía después de la semana 20",
   "Tomografía de tórax con contraste",
-  "Antibiótico sin hacer ninguna imagen"
+  "Antibiótico empírico y control en 48 horas"
  ],
  "correct": 0,
- "whyCorrect": "La dosis fetal de una radiografía de tórax es mínima, cercana a 0,002 mGy. El beneficio de encontrar la causa supera ese riesgo.",
+ "whyCorrect": "Con protección abdominal, la dosis fetal de una radiografía de tórax es mínima, cercana a 0,002 mGy. El beneficio de encontrar la causa supera ese riesgo.",
  "pearl": "La radiografía de tórax debe hacerse en la valoración inicial de toda gestante con disnea.",
  "trap": "Retrasar el diagnóstico de la madre por un riesgo fetal insignificante.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, cap. 11",
-   "texto": "es mínima (aproximadamente 0.002 mGy), y se ve superada por la posibilidad de diagnosticar la causa de la disnea materna"
+   "texto": "la exposición a la radiación fetal de una radiografía de tórax simple con protección abdominal es mínima (aproximadamente 0.002 mGy), y se ve superada por la posibilidad de diagnosticar la causa de la disnea materna"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Se considera la prueba estándar para diagnosticar neumonía"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "debe realizarse en todas las pacientes en la valoración inicial"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: la dosis fetal es mínima y el beneficio es claro.",
   "No: retrasa el diagnóstico de una neumonía.",
-  "No: irradia más y no es el estudio inicial.",
-  "No: la hipoxemia exige confirmar la causa."
+  "No: la prueba estándar para diagnosticar neumonía es la radiografía.",
+  "No: la radiografía va en la valoración inicial."
  ]
 },
 {
@@ -7911,7 +8027,7 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Gestante de 17 semanas con <span class='hy'>falta de aire leve y gradual</span> desde hace un mes. Sube las escaleras de su casa sin detenerse y duerme acostada. FC 86/min, FR 18/min, SpO₂ 98 %. Hemoglobina 12,3 g/dL y auscultación normal. ¿Cuál es la causa más probable?",
  "options": [
-  "Compresión del diafragma por el útero",
+  "Elevación normal del diafragma por el útero",
   "Embolia pulmonar pequeña",
   "Aumento normal de la ventilación",
   "Cardiomiopatía del embarazo"
@@ -7924,12 +8040,36 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 11",
    "texto": "La dificultad respiratoria debida a cambios fisiológicos generalmente ocurre de manera gradual y puede presentarse temprano en el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "muchos casos se presentan antes de un crecimiento uterino significativo. Conviene recordar aquí, que el fondo del útero solo llega hasta el ombligo a las 20 semanas y, en muchas mujeres, nunca interfiere con la mecánica de la respiración"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Las mujeres embarazadas deberían poder subir una escalera sin detenerse debido a problemas en su respiración, incluso si sienten que necesitan recuperar el aliento en la parte superior. Cualquier mujer que no pueda hacer esto debería ser estudiada mediante el protocolo de disnea"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Sin embargo, la disnea no debe atribuirse a este mecanismo solo sin considerar otros posibles factores de riesgo y causas, particularmente si se presenta con un inicio repentino o tardío en el embarazo."
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "La presencia de ortopnea, esto es, la disnea que se acentúa en decúbito supino suele sugerir el diagnóstico de patología cardiaca"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "la presencia de sincope o dolor torácico orientan hacia un origen cardiogénico o una tromboembolia"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "Algunas mujeres son sensibles al cambio fisiológico de aumento de la ventilación durante el embarazo y experimentan esta sensación como falta de aire."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: a esta edad el útero no llega al ombligo.",
-  "No: suele ser súbita, con taquicardia o hipoxemia.",
+  "No: no tiene inicio súbito, dolor torácico ni hipoxemia.",
   "Correcta: es gradual, temprana y sin signos de alarma.",
   "No: daría ortopnea o signos de congestión."
  ]
@@ -7942,9 +8082,9 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Gestante de 38 semanas que requiere anestesia general urgente. Durante la intubación, la SpO₂ <span class='hy'>cae mucho más rápido</span> que en una paciente no gestante. Además del mayor consumo de oxígeno, ¿qué cambio pulmonar lo explica?",
  "options": [
-  "Menor volumen corriente",
-  "Menor capacidad vital",
-  "Menor ventilación por minuto",
+  "Menor volumen corriente en reposo",
+  "Menor capacidad vital pulmonar",
+  "Menor ventilación total por minuto",
   "Menor capacidad residual funcional"
  ],
  "correct": 3,
@@ -7955,9 +8095,25 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, cap. 11",
    "texto": "las mujeres tienden a estar más cerca del límite de su reserva respiratoria en el embarazo tardío y pueden desaturarse rápidamente si se vuelven apnéicas"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "En cuanto a la función pulmonar, la capacidad vital (volumen máximo de gas que puede ser espirado después de una inspiración máxima: la combinación del volumen corriente, el volumen de reserva inspiratorio y el volumen de reserva espiratorio) no cambia en el embarazo"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "La ventilación por minuto (cantidad total de aire que se inhala y exhala en un minuto) aumenta significativamente desde el primer trimestre, llegando a ser un 20-40% superior a la línea de base al término del embarazo (de aproximadamente 7.5 a 10.5 L/min)."
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "un aumento del volumen corriente (cantidad de aire que se mueve durante cada respiración) en un 30-35%"
+  },
+  {
+   "donde": "Memorias UdeA 2024, cap. 11",
+   "texto": "hay una reducción importante en la capacidad residual funcional de hasta 500 mL (aproximadamente un 20%) a término"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: aumenta durante el embarazo.",
   "No: se mantiene casi igual.",
@@ -9767,27 +9923,47 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin26",
  "vignette": "Puérpera de 40 minutos con 900 mL de sangrado medido. <span class='hy'>El útero está firme</span> y hay un desgarro del cuello que sangra activamente. FC 118 lpm, PA 96/60 mmHg. Mientras se prepara la sutura, ¿qué medicamento le das?",
  "options": [
-  "Metilergonovina 0,2 mg intramuscular",
-  "Ácido tranexámico 1 g intravenoso",
-  "Misoprostol 800 µg sublingual",
-  "Carbetocina 100 µg intravenosa"
+  "Metilergonovina intramuscular",
+  "Ácido tranexámico intravenoso",
+  "Factor VII recombinante intravenoso",
+  "Misoprostol rectal"
  ],
  "correct": 1,
- "whyCorrect": "El ácido tranexámico reduce la mortalidad por hemorragia con cualquiera de las causas, no solo con atonía. Se pasa en 10 minutos.",
+ "whyCorrect": "El ácido tranexámico reduce la mortalidad por hemorragia con cualquier causa, no solo con atonía. Se pasa 1 g en 10 minutos.",
  "pearl": "Su efecto baja 10 % por cada 15 minutos de retraso.",
  "trap": "Reservarlo para la atonía o para cuando fallan los uterotónicos.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "donde": "Memorias UdeA 2026, Hemorragia posparto, ácido tranexámico",
    "texto": "es una intervención salvadora de vidas que aplica a cualquier paciente con hemorragia postparto, independientemente de la causa"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el 80 % de las hemorragias postparto son ocasionadas por atonía uterina"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "En él se demostró que la administración de ácido tranexámico disminuye la mortalidad materna secundaria a hemorragia, sin aumentar el riesgo de eventos trombóticos."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "la dosis de ácido tranexámico es de 1 gramo para administrar durante 10 minutos"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto, ácido tranexámico",
+   "texto": "disminuía un 10 % por cada 15 minutos"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "aún la OMS insiste en que no existe evidencia suficiente que respalde su uso de forma sistemática en las pacientes con hemorragia postparto"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el útero ya está contraído.",
+  "No: el útero ya está firme.",
   "Correcta: sirve sin importar la causa del sangrado.",
-  "No: el útero ya está contraído.",
-  "No: el útero ya está contraído."
+  "No: la OMS no ve evidencia suficiente para usarlo de forma sistemática.",
+  "No: el útero ya está firme."
  ]
 },
 {
@@ -9796,7 +9972,7 @@ MP_CONTENIDO.agregar({
  "topic": "Hemorragia posparto · Ventana del ácido tranexámico",
  "difficulty": "basica",
  "src": "udea_gin26",
- "vignette": "Remiten a una puérpera con hemorragia activa. El hospital de origen <span class='hy'>no le dio ácido tranexámico</span> y debes decidir si aún sirve. ¿Después de cuántas horas ya no se espera beneficio?",
+ "vignette": "Remiten a una puérpera con hemorragia activa. El hospital de origen <span class='hy'>no le dio ácido tranexámico</span> y debes decidir si aún sirve. ¿A partir de cuántas horas de retraso en su administración ya no se espera beneficio?",
  "options": [
   "1 hora",
   "2 horas",
@@ -9811,9 +9987,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2026, Hemorragia posparto",
    "texto": "disminuía un 10 % por cada 15 minutos que se retrasara la administración del medicamento, dejándonos sin ningún beneficio luego de 3 horas"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "se necesita una condición sine qua non: la presencia de coágulo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: aún hay beneficio.",
   "No: aún hay beneficio, aunque menor.",
@@ -9829,27 +10009,39 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin26",
  "vignette": "Puérpera con hemorragia por atonía. Recibió oxitocina y <span class='hy'>ácido tranexámico 1 g hace 35 minutos</span>, a los 20 minutos del parto. El sangrado sigue. ¿Qué haces con el ácido tranexámico?",
  "options": [
-  "Repetir 1 g intravenoso en 10 minutos",
-  "Iniciar una infusión de 1 g en 8 horas",
-  "No repetirlo por riesgo de trombosis",
-  "Repetir 1 g después de 3 horas"
+  "Dar otro gramo en 10 minutos",
+  "Dejar una infusión de 1 g en 8 horas",
+  "No dar una segunda dosis",
+  "Esperar una hora y repetirlo"
  ],
  "correct": 0,
  "whyCorrect": "Si el sangrado persiste 30 minutos después de la primera dosis, se da una segunda de 1 g en 10 minutos.",
  "pearl": "El estudio WOMAN no encontró más eventos trombóticos.",
- "trap": "Copiar el esquema de infusión que se usa en trauma.",
+ "trap": "Dejar el ácido tranexámico en infusión continua.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Hemorragia posparto",
-   "texto": "en caso de persistir la hemorragia luego de 30 minutos de haber sido administrado se recomienda administrar una segunda dosis también de 1 gramo"
+   "texto": "en caso de persistir la hemorragia luego de 30 minutos de haber sido administrado se recomienda administrar una segunda dosis también de 1 gramo para administrar durante 10 minutos"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "No existe evidencia del uso de ácido tranexámico en infusión continua"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "En él se demostró que la administración de ácido tranexámico disminuye la mortalidad materna secundaria a hemorragia, sin aumentar el riesgo de eventos trombóticos."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "disminuía un 10 % por cada 15 minutos que se retrasara la administración del medicamento, dejándonos sin ningún beneficio luego de 3 horas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: pasaron más de 30 minutos y sigue sangrando.",
-  "No: no hay evidencia de la infusión en este contexto.",
-  "No: no aumentó la trombosis en el estudio principal.",
-  "No: se pierde la ventana de beneficio."
+  "No: no hay evidencia de la infusión en esta hemorragia.",
+  "No: sigue sangrando pasados 30 minutos y no se halló más trombosis.",
+  "No: con 30 minutos de sangrado persistente ya se repite."
  ]
 },
 {
@@ -9858,12 +10050,12 @@ MP_CONTENIDO.agregar({
  "topic": "Hemorragia posparto · Uterotónico en preeclampsia",
  "difficulty": "residencia",
  "src": "udea_gin26",
- "vignette": "Puérpera con preeclampsia, PA de <span class='hy'>128/80 mmHg con labetalol</span>. Tiene atonía y sigue sangrando pese a masaje, oxitocina en dosis correcta y ácido tranexámico. ¿Qué uterotónico agregas?",
+ "vignette": "Puérpera con preeclampsia, PA de <span class='hy'>128/80 mmHg con labetalol</span>. Tiene atonía y sigue sangrando pese a masaje, oxitocina en dosis correcta y ácido tranexámico. ¿Qué medicamento agregas?",
  "options": [
   "Metilergonovina intramuscular",
-  "Metilergonovina intravenosa lenta",
-  "Misoprostol sublingual",
-  "Oxitocina en bolo rápido"
+  "Factor VII recombinante",
+  "Misoprostol",
+  "Gluconato de calcio intravenoso"
  ],
  "correct": 2,
  "whyCorrect": "La metilergonovina está contraindicada en todo trastorno hipertensivo, aunque la presión esté controlada. El misoprostol es la alternativa.",
@@ -9871,16 +10063,32 @@ MP_CONTENIDO.agregar({
  "trap": "Guiarse por la presión actual y pasar por alto el diagnóstico.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "donde": "Memorias UdeA 2026, Hemorragia posparto, metilergonovina",
    "texto": "está contraindicado en pacientes con diagnóstico de trastorno hipertensivo, independientemente de que tengan las cifras tensionales controladas"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto, metilergonovina",
+   "texto": "en pacientes con antecedentes de ataque cerebrovascular"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "Misoprostol Este medicamento es una herramienta muy usada … La OMS y la FIGO recomiendan su uso al igual que la metilergonovina como un medicamento de segunda línea"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "Factor VII Esta es una opción que ha venido ganando adeptos … aún la OMS insiste en que no existe evidencia suficiente que respalde su uso de forma sistemática en las pacientes con hemorragia postparto"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto, calcio",
+   "texto": "un nivel de calcio ionizado por debajo de 1,16 es un predictor independiente de hemorragia postparto severa, por tanto, se recomendaría hacer reposición del mismo cuando se encuentre por debajo de este nivel"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: tiene un trastorno hipertensivo.",
-  "No: tiene un trastorno hipertensivo; la vía no lo cambia.",
+  "No: la OMS no ve evidencia suficiente para usarlo de forma sistemática.",
   "Correcta: es de segunda línea y no tiene esa contraindicación.",
-  "No: el bolo rápido puede causar hipotensión."
+  "No: se repone cuando el calcio ionizado está bajo."
  ]
 },
 {
@@ -9889,7 +10097,7 @@ MP_CONTENIDO.agregar({
  "topic": "Hemorragia posparto · Fibrinógeno bajo",
  "difficulty": "dificil",
  "src": "udea_gin26",
- "vignette": "Puérpera con hemorragia no masiva que continúa. Hemoglobina 8,6 g/dL, plaquetas 94.000/µL, <span class='hy'>fibrinógeno 130 mg/dL</span> y tiempos de coagulación normales. ¿Qué hemoderivado le transfundes primero?",
+ "vignette": "Puérpera con hemorragia no masiva que continúa. Hemoglobina 8,6 g/dL, plaquetas 94.000/µL, <span class='hy'>fibrinógeno 90 mg/dL</span> y tiempos de coagulación normales. ¿Qué hemoderivado le transfundes primero?",
  "options": [
   "Glóbulos rojos",
   "Plaquetas",
@@ -9904,9 +10112,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2026, Hemorragia posparto",
    "texto": "el punto de corte crítico indicativo de transfusión es 200 mg/dl"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "cuando esta se encuentra por debajo de 7 g/dl, existe la indicación de transfundir unidades de glóbulos rojos"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "cualquier paciente con hemorragia postparto tenga un recuento de plaquetas mayor a 50.000, por tanto, tenerlas por debajo de este rango constituye una indicación de transfundir plaquetas"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "crioprecipitado, que tiene 15 g/l"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "El plasma tiene como desventaja una baja concentración de fibrinógeno, lo cual implica que se requerirían grandes volúmenes para alcanzar el objetivo"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el fibrinógeno es un predictor independiente de hemorragia severa, transfusión masiva"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: la indicación es una hemoglobina menor de 7 g/dL.",
   "No: la indicación es un recuento menor de 50.000/µL.",
@@ -9917,36 +10145,36 @@ MP_CONTENIDO.agregar({
 {
  "id": "gin-c263",
  "tipo": "conducta",
- "topic": "Hemorragia posparto · Elección del líquido",
+ "topic": "Hemorragia posparto · Reanimación con líquidos",
  "difficulty": "residencia",
- "src": "udea_gin26",
- "vignette": "Puérpera en choque por hemorragia: FC 128 lpm, PA 82/50 mmHg. Vas a dar un primer bolo de 4 mL/kg <span class='hy'>mientras llega la sangre</span>. ¿Qué líquido escoges?",
+ "src": "res3280",
+ "vignette": "Puérpera en choque por hemorragia: FC 128 lpm, PA 82/50 mmHg. Vas a iniciar cristaloides <span class='hy'>mientras llega la sangre</span>. ¿Cómo los administras?",
  "options": [
-  "Solución salina al 0,9 % tibia",
-  "Lactato de Ringer tibio",
-  "Lactato de Ringer a temperatura ambiente",
-  "Solución salina al 0,9 % a temperatura ambiente"
+  "500 mL a 39 °C, reevaluando cada 5 minutos",
+  "500 mL a temperatura ambiente, reevaluando cada 15 minutos",
+  "1000 mL a 39 °C, reevaluando cada 15 minutos",
+  "1000 mL a temperatura ambiente, reevaluando cada 5 minutos"
  ],
- "correct": 1,
- "whyCorrect": "Se prefiere una solución balanceada y tibia. La salina puede empeorar la acidosis y el líquido frío causa hipotermia.",
- "pearl": "Acidosis, hipotermia, coagulopatía e hipocalcemia aumentan la mortalidad.",
- "trap": "Creer que un líquido a temperatura ambiente no enfría a la paciente.",
+ "correct": 0,
+ "whyCorrect": "La norma colombiana pide cristaloides a 39 °C en bolos sucesivos de 500 mL, titulando cada 5 minutos la respuesta según los signos de choque.",
+ "pearl": "Evita la hipotermia: mantas precalentadas y líquidos a 39 °C.",
+ "trap": "Pasar litros de líquido antes de reevaluar.",
  "cita": [
   {
-   "donde": "Memorias UdeA 2026, Hemorragia posparto",
-   "texto": "la recomendación es que los líquidos se precalienten y se administren tibios en el contexto de hemorragia postparto"
+   "donde": "Resolución 3280 de 2018, hemorragia obstétrica",
+   "texto": "Reanimar con líquidos endovenosos cristaloides (SSN 0.9% o Hartman) preferentemente a 39 ºC, con bolos iniciales de 500 mL sucesivos titulando cada 5 minutos la respuesta basada en los signos de choque"
   },
   {
-   "donde": "Memorias UdeA 2026, Hemorragia posparto",
-   "texto": "es el Lactato de Ringer, que debería ser la primera opción en pacientes con hemorragia obstétrica"
+   "donde": "Resolución 3280 de 2018, hemorragia obstétrica",
+   "texto": "Evitar la hipotermia con sábanas o mantas precalentadas y la administración de todos los líquidos endovenosos (cristaloides) a 39 ºC"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su exceso de cloro empeora la acidosis.",
-  "Correcta: es balanceado y no enfría a la paciente.",
-  "No: puede causar hipotermia.",
-  "No: aporta exceso de cloro y puede causar hipotermia."
+  "Correcta: bolos de 500 mL titulados cada 5 minutos.",
+  "No: el líquido va a 39 °C y la respuesta se mide cada 5 minutos.",
+  "No: son bolos de 500 mL titulados cada 5 minutos.",
+  "No: el líquido va a 39 °C y en bolos de 500 mL."
  ]
 },
 {
@@ -9963,16 +10191,36 @@ MP_CONTENIDO.agregar({
   "El calcio ionizado"
  ],
  "correct": 3,
- "whyCorrect": "El citrato de los hemoderivados atrapa el calcio, necesario para coagular. Se repone si el calcio ionizado es menor de 1,16.",
- "pearl": "Mide el calcio ionizado con frecuencia durante una transfusión masiva.",
+ "whyCorrect": "El citrato de los glóbulos rojos atrapa el calcio, necesario para coagular. Se repone si el calcio ionizado es menor de 1,16.",
+ "pearl": "Acidosis, hipotermia, coagulopatía e hipocalcemia forman el «diamante de la muerte».",
  "trap": "Seguir transfundiendo sin medir el calcio.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Hemorragia posparto",
    "texto": "un nivel de calcio ionizado por debajo de 1,16 es un predictor independiente de hemorragia postparto severa"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el citrato de sodio que tiene una propiedad muy importante como quelante del calcio; este termina reduciendo la concentración de calcio ionizado lo que lo convierte en un problema para la cascada de la coagulación"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "se recomendaría hacer reposición del mismo cuando se encuentre por debajo de este nivel"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "cualquier paciente con hemorragia postparto tenga un recuento de plaquetas mayor a 50.000, por tanto, tenerlas por debajo de este rango constituye una indicación de transfundir plaquetas"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el fibrinógeno es un predictor independiente de hemorragia severa, transfusión masiva y requerimiento de intervenciones o procedimientos adicionales (28-30). En todos estos casos, el punto de corte crítico indicativo de transfusión es 200 mg/dl"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el diamante de la muerte, compuesto por acidosis, hipotermia, coagulopatía e hipocalcemia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es mayor de 50.000/µL.",
   "No: es mayor de 200 mg/dL.",
@@ -9991,24 +10239,40 @@ MP_CONTENIDO.agregar({
   "Lesión pulmonar aguda por transfusión",
   "Sobrecarga circulatoria por transfusión",
   "Miocardiopatía periparto",
-  "Reacción hemolítica aguda"
+  "Hipocalcemia por citrato"
  ],
  "correct": 0,
- "whyCorrect": "La lesión pulmonar aguda aparece en las primeras 6 horas de la transfusión. Los neutrófilos activados dañan el endotelio y causan edema no cardiogénico.",
- "pearl": "La sobrecarga circulatoria suele dar hipertensión y signos de congestión.",
- "trap": "Dar diurético a todo edema pulmonar tras una transfusión.",
+ "whyCorrect": "La lesión pulmonar aguda aparece en las primeras 6 horas de la transfusión. Los neutrófilos activados dañan el endotelio y causan fuga capilar y edema.",
+ "pearl": "Con un corazón sano, la sobrecarga suele exigir una transfusión masiva.",
+ "trap": "Atribuir a sobrecarga todo edema pulmonar tras una transfusión.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Hemorragia posparto",
    "texto": "se define clínicamente como el inicio de una lesión pulmonar aguda dentro de las 6 horas posteriores a una transfusión"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "En el TRALI, una transfusión activa neutrófilos, lo que provoca leucostasis pulmonar, daño endotelial, fugas capilares y edema pulmonar"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "En TACO, un aumento moderado del volumen sanguíneo y presión capilar pulmonar suele ser causado por transfusiones, que empujan a pacientes con disfunción cardíaca a edema pulmonar"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "En corazones sanos, generalmente se requiere una transfusión masiva para que ocurra edema hidrostático"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Hemorragia posparto",
+   "texto": "el citrato de sodio que tiene una propiedad muy importante como quelante del calcio; este termina reduciendo la concentración de calcio ionizado lo que lo convierte en un problema para la cascada de la coagulación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es un edema no cardiogénico en las primeras 6 horas.",
-  "No: no hay congestión y la presión está baja.",
+  "Correcta: empezó en las primeras 6 horas, sin signos de sobrecarga.",
+  "No: no hay ingurgitación yugular y el corazón es normal.",
   "No: la función cardiaca es normal.",
-  "No: no explica los infiltrados bilaterales."
+  "No: su efecto descrito es sobre el calcio y la coagulación."
  ]
 },
 {
@@ -10017,29 +10281,41 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Infección intraamniótica: fiebre en el trabajo de parto",
  "difficulty": "residencia",
  "src": "udea_gin26",
- "vignette": "Gestante de 39 semanas con 5 cm de dilatación. <span class='hy'>Temperatura oral de 38,2 °C en una sola toma</span>. La frecuencia cardiaca fetal es de 138 lpm, el líquido es claro y los leucocitos son 11.000/µL. ¿Qué haces ahora?",
+ "vignette": "Gestante de 39 semanas con 5 cm de dilatación. En el control de ahora marca <span class='hy'>temperatura oral de 38,2 °C</span>. La frecuencia cardiaca fetal es de 138 lpm, el líquido es claro y los leucocitos son 11.000/µL. ¿Qué haces?",
  "options": [
   "Repetir la temperatura en 30 minutos",
-  "Hacer una amniocentesis",
-  "Indicar una cesárea",
-  "Pedir hemocultivos y esperar el resultado"
+  "Controlar los signos vitales en 4 horas",
+  "Indicar una cesárea por sospecha de infección",
+  "Iniciar ampicilina y gentamicina ahora"
  ],
  "correct": 0,
  "whyCorrect": "Entre 38 y 38,9 °C, la fiebre se confirma con otra toma a los 30 minutos. Con 39 °C o más basta una sola.",
- "pearl": "Fiebre más leucocitosis, flujo cervical purulento o taquicardia fetal hacen sospechar infección intraamniótica.",
+ "pearl": "Fiebre más leucocitosis, drenaje cervical purulento o taquicardia fetal hacen sospechar infección intraamniótica.",
  "trap": "Diagnosticar corioamnionitis con una sola toma de 38,2 °C.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Infección intraamniótica",
-   "texto": "una temperatura oral entre 38 y 38,9 °C que persiste tras repetirse la medición a los 30 minutos"
+   "texto": "La infección intraamniótica sospechada se basa en criterios clínicos e incluye fiebre materna intraparto asociada a uno o más de los siguientes hallazgos: leucocitosis materna, drenaje cervical purulento o taquicardia fetal."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "La infección intraamniótica (IAI) aislada no suele justificar la realización de una cesárea"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "La administración de antibióticos intraparto está indicada ante la sospecha o confirmación de infección intraamniótica, y debe considerarse también en presencia de fiebre materna aislada sin otra etiología documentada."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "La fiebre materna aislada se define como una temperatura oral única ≥39 °C, o una temperatura oral entre 38 y 38,9 °C que persiste tras repetirse la medición a los 30 minutos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: con esta cifra hay que confirmar que la fiebre persiste.",
-  "No: es invasiva y no define la conducta en este momento.",
-  "No: no hay una indicación obstétrica.",
-  "No: retrasa la decisión y aún falta confirmar la fiebre."
+  "No: la nueva toma se hace a los 30 minutos.",
+  "No: la infección intraamniótica aislada no suele justificarla.",
+  "No: con una sola toma de 38,2 °C aún no está confirmada la fiebre."
  ]
 },
 {
@@ -10050,27 +10326,35 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin26",
  "vignette": "Mujer que recibió ampicilina y gentamicina en el trabajo de parto por infección intraamniótica. Tuvo un <span class='hy'>parto vaginal</span> hace 2 horas. Está sin fiebre, el útero no duele y no tiene otros factores de riesgo. ¿Qué haces con los antibióticos?",
  "options": [
-  "Completar 7 días por vía oral",
-  "Completar 48 horas sin fiebre",
-  "Suspenderlos",
-  "Agregar clindamicina por 24 horas"
+  "Dar una dosis más y suspenderlos",
+  "Mantenerlos hasta 48 horas sin fiebre",
+  "No dar más dosis en el posparto",
+  "Pasarlos a vía oral hasta completar 7 días"
  ],
  "correct": 2,
  "whyCorrect": "Después de un parto vaginal sin complicaciones, el riesgo de endometritis es bajo y no se continúan de rutina.",
- "pearl": "Si nace por cesárea se da al menos una dosis más. Con bacteriemia o fiebre persistente se prolongan.",
+ "pearl": "Tras una cesárea se da al menos una dosis más. Con bacteriemia o fiebre persistente se prolongan.",
  "trap": "Completar un ciclo de días como si la infección siguiera activa.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Infección intraamniótica",
    "texto": "Los antibióticos administrados durante el intraparto por sospecha o confirmación de infección intraamniótica no deberían continuarse en el posparto"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "La evidencia sugiere que las mujeres con partos vaginales presentan menor probabilidad de desarrollar endometritis y pueden no requerir antibióticos en el posparto."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "En las mujeres sometidas a cesárea, se recomienda al menos una dosis adicional de antibióticos luego del nacimiento. Sin embargo, al igual que en partos vaginales, la presencia de otros factores de riesgo maternos, como bacteriemia o fiebre persistente en el período posparto, puede guiar la continuación de la terapia antimicrobiana, la duración del tratamiento, o ambas"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no tiene factores para prolongarlos.",
+  "No: la dosis adicional es para quien nace por cesárea.",
   "No: ya no tiene fiebre y el parto fue vaginal.",
-  "Correcta: su riesgo de endometritis es bajo.",
-  "No: la cesárea es la que exige más antibiótico."
+  "Correcta: tras el parto vaginal el riesgo de endometritis es bajo.",
+  "No: no tiene factores de riesgo para prolongarlos."
  ]
 },
 {
@@ -10083,25 +10367,41 @@ MP_CONTENIDO.agregar({
  "options": [
   "Hipoxia de evolución gradual",
   "Sueño profundo fetal",
-  "Inflamación o infección intraamniótica",
-  "Compresión del cordón umbilical"
+  "Inflamación intraamniótica",
+  "Taquicardia por temperatura materna"
  ],
  "correct": 2,
  "whyCorrect": "Un aumento mayor de 10 % en la línea de base, no precedido por desaceleraciones, sugiere inflamación fetal aunque no llegue a 160 lpm.",
- "pearl": "Puede aparecer antes que la fiebre materna.",
+ "pearl": "Estos cambios del trazado ayudan sobre todo cuando la madre no tiene síntomas.",
  "trap": "Considerar normal toda línea de base menor de 160 lpm.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Infección intraamniótica",
-   "texto": "debe suscitar sospecha de inflamación o infección intraamniótica"
+   "texto": "La reducción fisiológica de la variabilidad por sueño profundo fetal puede durar hasta 50 min, pero siempre coexiste con una línea basal normal y, por lo tanto, no ocurre junto con taquicardia."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "Por cada aumento de 1 °C en la temperatura materna, la frecuencia cardiaca fetal se incrementa aproximadamente un 10 % (15)."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "La CTG puede mejorar la detección temprana de inflamación e infección intraamniótica, especialmente en los casos sin síntomas clínicos maternos (corioamnionitis subclínica)."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "una línea basal elevada para la edad gestacional, incluso si es <160 lpm … debe suscitar sospecha de inflamación o infección intraamniótica"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Infección intraamniótica",
+   "texto": "I. Taquicardia fetal o incremento >10 % de la línea basal durante el trabajo de parto (no precedido por … desaceleraciones)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: las desaceleraciones aparecen antes del aumento.",
-  "No: la línea de base es normal y dura hasta 50 minutos.",
+  "No: el aumento no fue precedido por desaceleraciones.",
+  "No: el sueño profundo cursa con línea de base normal.",
   "Correcta: la línea subió sin desaceleraciones previas.",
-  "No: produce desaceleraciones variables."
+  "No: la madre está sin fiebre."
  ]
 },
 {
@@ -10124,15 +10424,35 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Anticoagulación periparto",
-   "texto": "Se prefiere también sobre las HBPM en pacientes con función renal gravemente reducida (depuración de creatinina <30 mL/min)"
+   "texto": "Se prefiere también sobre las HBPM en pacientes con función renal gravemente reducida (depuración de creatinina <30 mL/min) porque la eliminación de las HBPM es exclusivamente por el riñón, mientras que la eliminación de la HNF es por el riñón y el hígado. No cruza la placenta, y la evidencia disponible indica que no hay efectos nocivos en el feto"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "la anticoagulación puede revertirse con sulfato de protamina"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "el efecto anticoagulante probablemente disminuye más rápido después de la suspensión debido a una vida media más corta (1 h)"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Los AOD no están recomendados durante el embarazo y la lactancia"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Su uso durante el embarazo se limita a pacientes con reacciones graves a la heparina, por ejemplo, trombocitopenia inducida por heparina (TIP), y alergia"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto, fondaparinux",
+   "texto": "Aunque los datos sobre el paso placentario son mixtos, fondaparinux se ha usado con éxito durante el embarazo"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: no depende solo del riñón y es segura para el feto.",
   "No: se acumula con esta función renal.",
-  "No: no se recomienda en el embarazo.",
-  "No: se acumula en falla renal y cruza la placenta."
+  "No: los anticoagulantes orales directos no se recomiendan en el embarazo.",
+  "No: su paso por la placenta es incierto y se reserva para reacciones graves."
  ]
 },
 {
@@ -10141,12 +10461,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Anticoagulación: válvula mecánica con dosis baja de warfarina",
  "difficulty": "avanzada",
  "src": "udea_gin26",
- "vignette": "Mujer con <span class='hy'>válvula mitral mecánica</span>, 5 semanas de embarazo. Mantiene el INR en meta con warfarina 4 mg al día. Conoce los riesgos fetales y su prioridad es evitar una trombosis de la válvula. ¿Cuál opción es adecuada?",
+ "vignette": "Portadora de <span class='hy'>prótesis mitral mecánica</span> consulta con embarazo de 5 semanas. Su INR está en rango con 4 mg diarios de warfarina. ¿Qué plan es razonable?",
  "options": [
-  "Cambiar a enoxaparina 40 mg al día",
-  "Cambiar a apixabán 5 mg cada 12 horas",
-  "Continuar warfarina con control del INR",
-  "Suspender y dar aspirina hasta la semana 13"
+  "Enoxaparina 40 mg cada 24 horas",
+  "Apixabán 5 mg cada 12 horas",
+  "Antagonista de vitamina K, en la misma dosis",
+  "Antagonista de vitamina K, a la mitad de la dosis"
  ],
  "correct": 2,
  "whyCorrect": "Con 5 mg al día o menos es razonable continuar la warfarina. El riesgo de embriopatía es bajo y es el anticoagulante que mejor previene la trombosis valvular.",
@@ -10156,14 +10476,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2026, Anticoagulación periparto",
    "texto": "es razonable continuar con warfarina durante los tres trimestres del embarazo si la dosis necesaria para lograr un INR terapéutico es ≤5 mg por día"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "HBPM Profiláctica Peso corporal 50 - 100 kg 4000 UI/días equivalentes a 40 mg/día"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Los AOD no están recomendados durante el embarazo y la lactancia"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "El riesgo es de 0,45 % – 0,9 % en embarazos con warfarina en dosis bajas."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Los AVK, como la warfarina, son conocidos teratógenos, pero demuestran la mayor reducción del riesgo trombótico en pacientes con VPM."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "2. Iniciar HBPM en dosis ajustada durante el primer trimestre, seguido por Warfarina durante el segundo y tercer trimestres."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Se recomienda que las pacientes embarazadas que usan HBPM tengan niveles de anti-Xa controlados semanalmente"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es una dosis profiláctica y no protege la válvula.",
   "No: no se recomienda en el embarazo.",
-  "Correcta: usa una dosis baja y prefiere la mayor protección.",
-  "No: la aspirina sola no protege una válvula mecánica."
+  "Correcta: con dosis baja es razonable seguir y protege mejor la válvula.",
+  "No: el INR saldría de la meta."
  ]
 },
 {
@@ -10172,10 +10516,10 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Anticoagulación: válvula mecánica con dosis alta de warfarina",
  "difficulty": "dificil",
  "src": "udea_gin26",
- "vignette": "Mujer con válvula aórtica mecánica que necesita <span class='hy'>warfarina 8 mg al día</span> para mantener el INR en meta. Tiene 5 semanas de embarazo y función renal normal. Hay disponibilidad de niveles de anti-Xa. ¿Qué haces en el primer trimestre?",
+ "vignette": "Paciente con prótesis aórtica mecánica y 5 semanas de gestación. Requiere <span class='hy'>8 mg diarios de warfarina</span> para sostener el INR en meta y la creatinina es normal. ¿Qué esquema usas hasta terminar el primer trimestre?",
  "options": [
   "Continuar warfarina en la misma dosis",
-  "Enoxaparina en dosis fija cada 24 horas",
+  "Enoxaparina cada 24 horas según anti-Xa",
   "Bajar la warfarina a 5 mg al día",
   "Enoxaparina cada 12 horas según anti-Xa"
  ],
@@ -10187,12 +10531,28 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2026, Anticoagulación periparto",
    "texto": "se cambie Warfarina por HBPM ajustada por dosis antes de las 6 semanas de gestación y durante el primer trimestre"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "El riesgo de embriopatía en el primer trimestre depende de la dosis"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "En mujeres con VPM se sugiere la administración dos veces al día con dosis iniciales ligeramente más altas"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Se recomienda que las pacientes embarazadas que usan HBPM tengan niveles de anti-Xa controlados semanalmente"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "sería razonable cambiar de nuevo a Warfarina o continuar con HBPM ajustada por dosis"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: esa dosis tiene más riesgo de embriopatía.",
-  "No: una válvula mecánica exige ajuste con anti-Xa.",
+  "No: con más de 5 mg al día aumenta el riesgo de embriopatía.",
+  "No: en una válvula mecánica se sugiere dos veces al día.",
   "No: el INR quedaría por debajo de la meta.",
   "Correcta: evita la embriopatía y mantiene la protección."
  ]
@@ -10208,11 +10568,11 @@ MP_CONTENIDO.agregar({
   "Revertir la anticoagulación y dejar seguir el parto vaginal",
   "Revertir la anticoagulación y hacer cesárea",
   "Cambiar a heparina y dejar seguir el parto vaginal",
-  "Cambiar a heparina y hacer cesárea en 36 horas"
+  "Cambiar a heparina y hacer cesárea"
  ],
  "correct": 1,
  "whyCorrect": "La warfarina cruza la placenta y el feto tarda más en normalizar el INR. La cesárea disminuye el riesgo de hemorragia intracraneal en el parto.",
- "pearl": "Se cambia a heparina al menos 2 semanas antes del parto programado.",
+ "pearl": "Se cambia a heparina al menos dos semanas antes del parto programado.",
  "trap": "Pensar que al corregir el INR materno queda corregido el del feto.",
  "cita": [
   {
@@ -10222,14 +10582,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2026, Anticoagulación periparto",
    "texto": "el INR tarda más en normalizarse en el feto y el recién nacido que en la madre"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "se recomienda la realización de una cesárea para reducir el riesgo de hemorragia intracraneal fetal"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto, antagonistas de la vitamina K",
+   "texto": "es imperativo suspender dicha medicación al menos dos semanas antes de la fecha prevista del parto, es decir a las 35 - 36 semanas de gestación"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el feto sigue anticoagulado y puede sangrar.",
   "Correcta: protege a la madre y al feto.",
   "No: el feto sigue anticoagulado y puede sangrar.",
-  "No: el parto está en curso y no da ese tiempo."
+  "No: antes de la cesárea hay que revertir la warfarina."
  ]
 },
 {
@@ -10238,29 +10606,37 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Anticoagulación: lactancia",
  "difficulty": "residencia",
  "src": "udea_gin26",
- "vignette": "Puérpera de 3 días que tuvo un embolismo pulmonar en el embarazo. Debe seguir anticoagulada, <span class='hy'>quiere lactar y no desea inyecciones</span> a largo plazo. No hay riesgo activo de sangrado. ¿Qué anticoagulante oral le ofreces?",
+ "vignette": "Puérpera de 3 días tras cesárea. Tuvo un embolismo pulmonar en el embarazo y recibe heparina. Debe seguir anticoagulada, <span class='hy'>quiere lactar y no desea inyecciones</span> a largo plazo. ¿Qué anticoagulante oral le ofreces y cuándo?",
  "options": [
-  "Apixabán",
-  "Rivaroxabán",
-  "Dabigatrán",
-  "Warfarina"
+  "Warfarina desde hoy",
+  "Warfarina entre el día 7 y el 14",
+  "Apixabán desde hoy",
+  "Apixabán entre el día 7 y el 14"
  ],
- "correct": 3,
- "whyCorrect": "La warfarina es segura durante la lactancia. Los anticoagulantes orales directos no se recomiendan en esta etapa.",
- "pearl": "La enoxaparina se mantiene hasta que el INR esté en meta.",
- "trap": "Reanudar un anticoagulante oral directo apenas termina el embarazo.",
+ "correct": 1,
+ "whyCorrect": "La warfarina es segura durante la lactancia. El paso de heparina a un anticoagulante oral se pospone hasta los días 7 a 14 del posparto.",
+ "pearl": "Los anticoagulantes orales directos no se recomiendan en el embarazo ni en la lactancia.",
+ "trap": "Pasar a la vía oral antes de que cicatrice la herida.",
  "cita": [
   {
    "donde": "Memorias UdeA 2026, Anticoagulación periparto",
    "texto": "Los AOD no están recomendados durante el embarazo y la lactancia"
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "Se recomienda posponer el cambio de la heparina a anticoagulantes orales hasta 7-14 días posparto, cuando el área de la herida quirúrgica haya cicatrizado."
+  },
+  {
+   "donde": "Memorias UdeA 2026, Anticoagulación periparto",
+   "texto": "AVK (Warfarina) Impide la formación en el hígado de los factores activos II, VII, IX y X mediante inhibición de la γ-carboxilación de proteínas precursoras mediada por vitamina K N/A 2 – 10 mg PO QD, dosis titulada para INR 2 – 3 Requerida con TP/INR 3 – 7 días (hasta INR <1,7) Segura durante la gestación luego del primer trimestre; segura durante la lactancia"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es un anticoagulante oral directo.",
-  "No: es un anticoagulante oral directo.",
-  "No: es un anticoagulante oral directo.",
-  "Correcta: es segura durante la lactancia."
+  "No: el paso a un anticoagulante oral se pospone hasta los días 7 a 14.",
+  "Correcta: es segura en la lactancia y el cambio se difiere.",
+  "No: no se recomienda si va a lactar y además es muy pronto.",
+  "No: no se recomienda durante la lactancia."
  ]
 },
 {
@@ -10269,7 +10645,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Imitadores de la preeclampsia: ictericia e hipoglucemia",
  "difficulty": "dificil",
  "src": "udea_gin24",
- "vignette": "Gestante de 35 semanas con una semana de náuseas, vómito e ictericia. PA 118/74 mmHg, sin proteinuria. <span class='hy'>Glucosa 46 mg/dL</span>, INR 2,1, fibrinógeno bajo, creatinina 1,7 mg/dL y bilirrubina a expensas de la directa. No hay hemólisis. ¿Qué tiene?",
+ "vignette": "Gestante de 35 semanas con una semana de náuseas, vómito e ictericia. PA 118/74 mmHg, sin proteinuria. <span class='hy'>Glucosa 46 mg/dL</span>, INR 2,1, fibrinógeno bajo, creatinina 1,7 mg/dL y bilirrubina a expensas de la directa. El frotis no muestra esquistocitos. ¿Qué tiene?",
  "options": [
   "Síndrome HELLP",
   "Hígado graso agudo del embarazo",
@@ -10278,20 +10654,28 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 1,
  "whyCorrect": "La hipoglucemia y la coagulopatía muestran falla en la síntesis hepática. La falta de hipertensión, proteinuria y hemólisis aleja el HELLP.",
- "pearl": "Suele mejorar después del parto, que no debe retrasarse.",
+ "pearl": "Suele mejorar después del parto; si sigue empeorando puede requerir trasplante de hígado.",
  "trap": "Llamar HELLP a toda alteración hepática del tercer trimestre.",
  "cita": [
   {
+   "donde": "Memorias UdeA 2024, dermatosis gestacionales, colestasis",
+   "texto": "Se presenta con prurito grave en el tercer trimestre"
+  },
+  {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
-   "texto": "en ausencia de hipertensión, proteinuria o hemolisis"
+   "texto": "vómitos e hipoglicemia asociados a ictericia (principalmente conjugada). En los paraclínicos se encuentra, hipoglicemia, … falla renal de origen prerrenal, … prolongación en los tiempos de coagulación, reducción de factor V, fibrinógeno y antitrombina III; un cuadro similar a la coagulación intravascular diseminada (no por consumo … de factores sino por falta de síntesis hepática) en ausencia de hipertensión, proteinuria o hemolisis"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Usualmente el cuadro mejora después del parto; en caso de continuar … deterioro puede ser necesario el trasplante hepático"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no hay hemólisis, hipertensión ni proteinuria.",
   "Correcta: hay falla de la síntesis hepática.",
   "No: no hay hemólisis.",
-  "No: cursa con prurito y no causa falla hepática."
+  "No: cursa con prurito intenso, que no describe."
  ]
 },
 {
@@ -10305,24 +10689,44 @@ MP_CONTENIDO.agregar({
   "Actividad de ADAMTS13",
   "Anticuerpos anti-ADN",
   "Relación sFlt-1/PlGF",
-  "Biopsia de médula ósea"
+  "Amonio y glucemia"
  ],
  "correct": 0,
  "whyCorrect": "Anemia microangiopática, síntomas neurológicos y plaquetas menores de 20.000 sugieren púrpura trombocitopénica trombótica. La actividad de ADAMTS13 está ausente.",
- "pearl": "Sin tratamiento, la mortalidad llega a 90 %: no esperes el resultado para tratarla.",
+ "pearl": "Sin tratamiento adecuado, la mortalidad llega al 90 %.",
  "trap": "Atribuir el cuadro a un HELLP con transaminasas casi normales.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
-   "texto": "trombocitopenia profunda (plaquetas < 20.000) y actividad ausente de ADAMTS 13, sugieren PTT"
+   "texto": "Los síntomas neurológicos, cambios visuales, epistaxis, convulsiones, hematuria, esquistositos en extendido de sangre periférica, haptoglobina baja, ictericia (a expensas de bilirrubina indirecta), trombocitopenia profunda (plaquetas < 20.000) y actividad ausente de ADAMTS 13, sugieren PTT"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "muy altos de transaminasas apoyan más el diagnostico de HELLP que PTT-SHU"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora, púrpura trombocitopénica trombótica y síndrome hemolítico urémico",
+   "texto": "mortalidad sin tratamiento adecuado alcanza el 90%"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Lupus Eritematoso Sistémico (LES) exacerbado y Síndrome antifosfolípido (SAF) catastrófico: Puede presentarse con hipertensión, proteinuria, hemolisis autoinmune (Coombs directo positivo)"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "La perfusión uterina disminuida y la isquemia placentaria secundaria tiene como desenlace la secreción de citoquinas y factores angiogénicos (como el aumento en la tirosin quinasa 1 soluble, también conocida como receptor 1 del factor de crecimiento vascular sFLT-1 y el descenso del factor de crecimiento placentario PlGF)"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "vómitos e hipoglicemia asociados a ictericia (principalmente conjugada). … bajos niveles de colesterol y triglicéridos, hiperamonemia, acidosis metabólica, … prolongación en los tiempos de coagulación, reducción de factor V"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: su ausencia confirma la enfermedad.",
   "No: orienta a lupus y el Coombs es negativo.",
-  "No: orienta a preeclampsia y la presión es normal.",
-  "No: la hemólisis microangiopática ya explica el cuadro."
+  "No: mide el desequilibrio de la preeclampsia y no explica esta hemólisis.",
+  "No: orientan a hígado graso y la coagulación es normal."
  ]
 },
 {
@@ -10331,29 +10735,33 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Imitadores de la preeclampsia: hepatitis febril",
  "difficulty": "avanzada",
  "src": "udea_gin24",
- "vignette": "Gestante de 31 semanas con <span class='hy'>fiebre de 39 °C, dolor en el hipocondrio derecho y vesículas vulvares</span>. PA 112/70 mmHg, sin proteinuria. AST 2.100 U/L, LDH alta, plaquetas 90.000/µL y bilirrubina 1,1 mg/dL. ¿Qué inicias mientras llegan los estudios?",
+ "vignette": "Gestante de 31 semanas con fiebre de 39 °C, dolor en el hipocondrio derecho y vesículas vulvares. PA 112/70 mmHg, sin proteinuria. <span class='hy'>AST 2.100 U/L</span>, LDH alta, plaquetas 90.000/µL y bilirrubina 1,1 mg/dL. ¿Qué inicias mientras llegan los estudios?",
  "options": [
   "Dexametasona",
   "Sulfato de magnesio",
   "Aciclovir",
-  "Recambio plasmático"
+  "Ampicilina y gentamicina"
  ],
  "correct": 2,
- "whyCorrect": "Fiebre, transaminasas muy altas y bilirrubina casi normal sugieren hepatitis por herpes. El aciclovir se inicia sin esperar la confirmación.",
- "pearl": "Las vesículas pueden faltar: piensa en ella ante toda falla hepática con fiebre.",
+ "whyCorrect": "Fiebre, vesículas, transaminasas muy altas y bilirrubina casi normal sugieren hepatitis por herpes. Se puede iniciar aciclovir de forma empírica.",
+ "pearl": "Piensa en aciclovir empírico ante una disfunción hepática con fiebre.",
  "trap": "Tratarla como HELLP y retrasar el antiviral.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
    "texto": "Puede considerarse el inicio de aciclovir de forma empírica ante una disfunción hepática febril"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Hepatitis por herpes: Puede ser secundario a infección primaria o reactivación. Se presenta con fiebre, aparición de vesículas características, dolor abdominal, trombocitopenia y elevación de AST y LDH con elevación mínima de bilirrubina, usualmente en ausencia de proteinuria o hipertensión. Aunque es rara, es clave el diagnostico por la alta mortalidad sin inicio de aciclovir"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no trata la infección.",
   "No: no hay preeclampsia.",
   "Correcta: la mortalidad es alta si se retrasa.",
-  "No: es para la púrpura trombótica."
+  "No: las vesículas apuntan a herpes, que se trata con antiviral."
  ]
 },
 {
@@ -10366,7 +10774,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Síndrome nefrótico",
   "Miocardiopatía periparto",
-  "Síndrome de hiperestimulación",
+  "Hígado graso agudo del embarazo",
   "Síndrome de Ballantyne"
  ],
  "correct": 3,
@@ -10377,13 +10785,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
    "texto": "Debe sospecharse ante la presencia de hidrops fetal en la ecografía y polihidramnios"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Síndrome de espejo o síndrome de Ballantyne: Corresponde al desarrollo de signos y síntomas maternos ante un feto hidrópico. Puede ser secundario a isoinmunización, infecciones virales, alteraciones hematológicas y malformaciones fetales. Las madres pueden presentar edema, proteinuria, cifras tensionales elevadas, alteración de la función renal, transaminitis, cefalea y síntomas visuales"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no explica la hidropesía fetal.",
   "No: no explica la hidropesía fetal ni la proteinuria.",
-  "No: aparece al inicio, tras estimular la ovulación.",
+  "No: no explica la hidropesía fetal.",
   "Correcta: la madre refleja el edema del feto."
  ]
 },
@@ -10393,29 +10805,33 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Imitadores de la preeclampsia: convulsión con presión normal",
  "difficulty": "residencia",
  "src": "udea_gin24",
- "vignette": "Puérpera de 6 días, con embarazo y parto normales. Tiene cefalea intensa desde ayer y hoy una convulsión tonicoclónica. <span class='hy'>PA 118/72 mmHg y debilidad del brazo derecho</span>. Se inició sulfato de magnesio. ¿Qué estudio pides primero?",
+ "vignette": "Puérpera de 6 días, con embarazo y parto normales. Tiene cefalea intensa desde ayer y hoy una convulsión tonicoclónica. <span class='hy'>PA 118/72 mmHg y debilidad del brazo derecho</span>. Se inició sulfato de magnesio. ¿Qué haces ahora?",
  "options": [
-  "Electroencefalograma",
-  "Neuroimagen",
-  "Proteinuria de 24 horas",
-  "Punción lumbar"
+  "Completar el sulfato y observar 24 horas",
+  "Pedir una neuroimagen",
+  "Agregar un anticonvulsivante y vigilar",
+  "Pedir proteinuria y pruebas hepáticas"
  ],
  "correct": 1,
- "whyCorrect": "El déficit focal y la presión normal obligan a pedir neuroimagen para descartar trombosis de senos venosos, hemorragia u otra causa.",
+ "whyCorrect": "El déficit focal y la presión normal obligan a pedir neuroimagen para descartar otra causa, como una trombosis de senos venosos.",
  "pearl": "También se pide si la convulsión se repite, el coma se prolonga o el embarazo tiene menos de 20 semanas.",
  "trap": "Aceptar el diagnóstico de eclampsia en toda puérpera que convulsiona.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
-   "texto": "Se recomienda realizar neuroimagen en eclampsia en pacientes con signos neurológicos focales"
+   "texto": "Se recomienda realizar neuroimagen en eclampsia en pacientes con signos neurológicos focales, convulsiones recurrentes, coma prolongado, convulsiones antes de las 20 semanas y convulsiones con cifras tensionales normales"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora, cuadro de imitadores de la preeclampsia",
+   "texto": "Trombosis de senos venosos"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no muestra una lesión estructural.",
+  "No: con déficit focal y presión normal falta descartar otra causa.",
   "Correcta: hay déficit focal y presión normal.",
-  "No: retrasa el diagnóstico de una urgencia.",
-  "No: antes se debe descartar una lesión con efecto de masa."
+  "No: antes de tratar más hay que buscar la causa del déficit.",
+  "No: no explican el déficit del brazo."
  ]
 },
 {
@@ -10426,25 +10842,37 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin24",
  "vignette": "Mujer con parto hace 6 días por síndrome HELLP. Las plaquetas <span class='hy'>bajaron de 62.000 a 28.000/µL</span> desde el tercer día. La creatinina sube, hay esquistocitos y las transaminasas ya son normales. No sangra. ¿Qué haces?",
  "options": [
-  "Esperar: el HELLP tarda en resolverse",
+  "Esperar y repetir el hemograma en 48 horas",
   "Dar dexametasona hasta que suban",
   "Transfundir plaquetas y observar",
   "Buscar otra microangiopatía trombótica"
  ],
  "correct": 3,
  "whyCorrect": "El HELLP debe mejorar después del parto. Si la trombocitopenia persiste tras el tercer día, hay que buscar otra causa, como púrpura trombótica o síndrome hemolítico urémico.",
- "pearl": "Transaminasas normales con falla renal progresiva alejan el HELLP.",
+ "pearl": "Falla renal con esquistocitos orienta a púrpura trombótica o síndrome hemolítico urémico.",
  "trap": "Esperar varios días a que el HELLP ceda.",
  "cita": [
   {
    "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
    "texto": "Debe pensarse en otras causas si después del tercer día de finalizar la gestación persiste la trombocitopenia"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "La caída más marcada de plaquetas sucede en las siguientes 24 horas al parto"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "Los síntomas neurológicos, cambios visuales, epistaxis, convulsiones, hematuria, esquistositos en extendido de sangre periférica, haptoglobina baja, ictericia (a expensas de bilirrubina indirecta), trombocitopenia profunda (plaquetas < 20.000) y actividad ausente de ADAMTS 13, sugieren PTT"
+  },
+  {
+   "donde": "Memorias UdeA 2024, Preeclampsia: otra gran imitadora",
+   "texto": "El fallo renal con necesidad de hemodiálisis, anemia grave, hematuria, niveles muy altos de LDH … haptoglobina baja, elevación leve de transaminasas y actividad detectable de ADAMTS 13, sugieren SHU"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: ya debía estar mejorando.",
-  "No: no corrige la causa y retrasa el estudio.",
+  "No: el curso obliga a buscar otra causa, no a seguir tratando el HELLP.",
   "No: no sangra y no aclara la causa.",
   "Correcta: el curso ya no es el de un HELLP."
  ]
@@ -11692,17 +12120,17 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Cardiopatías congénitas: diabetes pregestacional",
  "difficulty": "residencia",
  "src": "udea_gin26",
- "vignette": "Gestante con diabetes tipo 2 conocida desde antes del embarazo llega en la semana 9 con <span class='hy'>HbA1c de 8,4 %</span>. Sobre el corazón fetal, ¿qué corresponde?",
+ "vignette": "Mujer con diabetes tipo 2 y <span class='hy'>HbA1c de 8,4 %</span> desea embarazarse. ¿Qué HbA1c debe alcanzar antes de concebir para reducir el riesgo de cardiopatía en el hijo?",
  "options": [
-  "Programar ecocardiografía fetal por riesgo aumentado",
-  "Confiar en la ecografía obstétrica básica",
-  "Pedirla solo si aparece polihidramnios",
-  "Descartar el riesgo si la glucemia mejora ahora"
+  "Menor de 5,5 %",
+  "Menor de 6,5 %",
+  "Menor de 7,5 %",
+  "Menor de 8 %"
  ],
- "correct": 0,
- "whyCorrect": "La diabetes pregestacional es la enfermedad metabólica de mayor peso: multiplica por 10 el riesgo de cardiopatía, sobre todo con HbA1c mayor de 6,5 % al concebir.",
- "pearl": "Diabetes previa con HbA1c alta: ecocardiografía fetal.",
- "trap": "Pensar que el riesgo desaparece al controlar la glucemia después.",
+ "correct": 1,
+ "whyCorrect": "La diabetes pregestacional aumenta el riesgo de cardiopatía congénita, sobre todo si la HbA1c supera 6,5 % al concebir. Por eso la meta se logra antes del embarazo.",
+ "pearl": "El control glucémico disminuye el riesgo de defectos estructurales del corazón.",
+ "trap": "Dejar el control glucémico para cuando ya hay embarazo.",
  "cita": [
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, diabetes",
@@ -11711,14 +12139,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, hemoglobina glicosilada",
    "texto": "especialmente si la hemoglobina glicosilada (HbA1C) se encuentra superior a 6,5 % al momento de concebir."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, hemoglobina glicosilada",
+   "texto": "El nivel de hemoglobina glicada está relacionado con un mayor riesgo de defectos estructurales cardíacos, y su control, disminuye el riesgo"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es un factor materno de alto riesgo.",
-  "No: el tamizaje básico detecta pocas cardiopatías.",
-  "No: esperar signos retrasa el diagnóstico.",
-  "No: la cardiogénesis ya ocurrió con la HbA1c alta."
+  "No: el corte descrito es 6,5 %, no uno más estricto.",
+  "Correcta: por encima de ese corte el riesgo es mayor.",
+  "No: sigue por encima del corte de 6,5 %.",
+  "No: también queda por encima del corte de 6,5 %."
  ]
 },
 {
@@ -11729,10 +12161,10 @@ MP_CONTENIDO.agregar({
  "src": "udea_gin26",
  "vignette": "Gestante con síndrome de Sjögren y <span class='hy'>anti-Ro positivo</span>. ¿Cuál es la afectación fetal característica que se debe vigilar?",
  "options": [
-  "Alteración del sistema de conducción con bloqueo",
-  "Anomalía de Ebstein de la válvula tricúspide",
-  "Coartación de la aorta",
-  "Transposición de las grandes arterias"
+  "Bloqueo de la conducción cardíaca",
+  "Miocardiopatía hipertrófica septal",
+  "Taquicardia fetal con cardiomegalia",
+  "Anemia fetal grave con hidrops"
  ],
  "correct": 0,
  "whyCorrect": "Los anticuerpos anti-Ro y anti-La cruzan la placenta después de la semana 16 e inflaman y destruyen el sistema de conducción fetal.",
@@ -11742,14 +12174,34 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, autoanticuerpos",
    "texto": "La presencia de anticuerpos AntiRo (SSA) y Anti-La (SSB) puede causar inflamación del sistema de conducción y bloqueo cardíaco congénito"
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, autoanticuerpos",
+   "texto": "Estos anticuerpos en forma de IgG pasan la barrera placentaria después de la semana 16"
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "En el tercer trimestre aumenta el riesgo de miocardiopatía hipertrófica."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "El hipertiroidismo materno, por paso de inmunoglobulinas puede presentar afectación fetal, comúnmente con taquicardia, cardiomegalia, falla cardíaca e hidrops fetal."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "en circulación fetal hacen reacción Ag-Ac y causan una respuesta inflamatoria que inicialmente da miocarditis, falla cardíaca y posterior destrucción del sistema de conducción."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, infecciones",
+   "texto": "Parvovirus B19: Por anemia fetal severa puede llevar a insuficiencia cardíaca secundaria, así como hidrops fetal no inmune."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la lesión inmune típica.",
-  "No: se asocia con litio y cannabis.",
-  "No: se asocia con síndrome de Turner.",
-  "No: se asocia con diabetes y retinoides."
+  "No: se asocia con diabetes materna.",
+  "No: se asocia con hipertiroidismo materno.",
+  "No: se describe con la infección por parvovirus B19."
  ]
 },
 {
@@ -11773,9 +12225,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, teratógenos",
    "texto": "El litio (anomalía de Ebstein)"
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, 7q11.23",
+   "texto": "Microdeleción en 7q11.23 (síndrome de Williams-Beuren): Se afecta el gen de la elastina. Está asociada casi en un 100 % a estenosis aórtica supravalvular."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Turner",
+   "texto": "A.1.4: Síndrome de Turner (45XO): Alrededor del 20 al 40 % presentan CC, principalmente coartación de aorta y anomalías valvulares aórticas, sobre todo válvula bicúspide."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, autoanticuerpos",
+   "texto": "La presencia de anticuerpos AntiRo (SSA) y Anti-La (SSB) puede causar inflamación del sistema de conducción y bloqueo cardíaco congénito"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la asociación descrita.",
   "No: es propia del síndrome de Williams-Beuren.",
@@ -11789,29 +12253,41 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Cardiopatías congénitas: antiinflamatorios en el tercer trimestre",
  "difficulty": "residencia",
  "src": "udea_gin26",
- "vignette": "Gestante de <span class='hy'>33 semanas</span> pide naproxeno diario por dolor lumbar. ¿Por qué se debe evitar pensando en el corazón fetal?",
+ "vignette": "Gestante de <span class='hy'>33 semanas</span> pide naproxeno diario por dolor lumbar. ¿Qué efecto en el corazón fetal quieres evitar?",
  "options": [
-  "Riesgo de cierre prematuro del conducto arterioso",
-  "Riesgo de anomalía de Ebstein por teratogénesis",
-  "Riesgo de coartación de la aorta",
-  "Riesgo de bloqueo cardíaco por paso de anticuerpos"
+  "Cierre prematuro del conducto arterioso",
+  "Miocardiopatía hipertrófica del feto",
+  "Taquicardia fetal con cardiomegalia",
+  "Miocarditis fetal con falla cardíaca"
  ],
  "correct": 0,
  "whyCorrect": "Los antiinflamatorios no esteroideos en el tercer trimestre pueden cerrar antes de tiempo el conducto arterioso.",
  "pearl": "AINE en tercer trimestre: cierre del ductus.",
- "trap": "Pensar en malformaciones cuando el corazón ya está formado.",
+ "trap": "Dar por inocuo un analgésico común al final del embarazo.",
  "cita": [
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, teratógenos",
    "texto": "el uso de AINES en el tercer trimestre (riesgo de cierre prematuro del ductus arterioso)."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "En el tercer trimestre aumenta el riesgo de miocardiopatía hipertrófica."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "El hipertiroidismo materno, por paso de inmunoglobulinas puede presentar afectación fetal, comúnmente con taquicardia, cardiomegalia, falla cardíaca e hidrops fetal."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "Coxsackie A y B: Tienen gran tropismo por el corazón fetal, puede asociarse a miocarditis y falla cardíaca"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es un efecto funcional tardío.",
-  "No: se forma temprano y se asocia a litio.",
-  "No: no se relaciona con antiinflamatorios.",
-  "No: depende de anticuerpos maternos."
+  "Correcta: es el efecto descrito en el tercer trimestre.",
+  "No: se asocia con diabetes materna.",
+  "No: se asocia con hipertiroidismo materno.",
+  "No: se asocia con infecciones como la de Coxsackie."
  ]
 },
 {
@@ -11820,12 +12296,12 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Cardiopatías congénitas: defecto auriculoventricular",
  "difficulty": "dificil",
  "src": "udea_gin26",
- "vignette": "La ecocardiografía fetal muestra un <span class='hy'>defecto septal auriculoventricular</span>. ¿Cuál es el estudio genético mínimo que se debe ofrecer?",
+ "vignette": "La ecocardiografía fetal muestra un <span class='hy'>defecto septal auriculoventricular</span>. ¿Qué estudio genético ofreces de entrada?",
  "options": [
   "Cariotipo fetal",
-  "Sonda FISH para 22q11.2 únicamente",
-  "Secuenciación del gen TBX5 únicamente",
-  "Ninguno si no hay otras malformaciones"
+  "Sonda FISH para 22q11.2",
+  "Secuenciación del gen TBX5",
+  "Genes del síndrome de Noonan"
  ],
  "correct": 0,
  "whyCorrect": "Ante un defecto septal auriculoventricular se debe realizar como mínimo un cariotipo fetal, por su relación con la trisomía 21 y otras aneuploidías.",
@@ -11834,15 +12310,27 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, trisomía 21",
-   "texto": "Siempre que se encuentre un defecto septal auriculoventricular debemos realizar como mínimo, un cariotipo fetal."
+   "texto": "A.1.1: Trisomía 21 (Síndrome de Down): Es la más frecuente. Entre el 40 % y 55 % de estos niños tienen CC, en quienes destacan los defectos septales auriculoventriculares, ventriculares, auriculares y la Tetralogía de Fallot. Siempre que se encuentre un defecto septal auriculoventricular debemos realizar como mínimo, un cariotipo fetal."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, 22q11.2",
+   "texto": "Está presente en el 75 % de los pacientes con anomalías conotruncales (tronco arterioso, interrupción del arco aórtico, tetralogía de Fallot)"
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Holt-Oram",
+   "texto": "Mutaciones en TBX5, gen que regula los factores de transcripción. El 75 % tiene anomalías cardíacas, usualmente defectos septales con bloqueos progresivos AV."
+  },
+  {
+   "donde": "Memorias UdeA 2026, capítulo de cardiopatías fetales",
+   "texto": "Síndrome de Noonan: Mutaciones en PTPN11 (50 % de los casos), SOS1 y KRAS. Presentan CC en un 90 % de los casos, y son las más frecuentes la estenosis pulmonar y miocardiopatía hipertrófica."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es el estudio mínimo indicado.",
   "No: ese síndrome se asocia a lesiones conotruncales.",
   "No: corresponde a un síndrome con defectos y bloqueos.",
-  "No: la sola lesión ya obliga a estudiar."
+  "No: ese síndrome da estenosis pulmonar y miocardiopatía."
  ]
 },
 {
@@ -11866,9 +12354,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, 22q11.2",
    "texto": "anomalías conotruncales (tronco arterioso, interrupción del arco aórtico, tetralogía de Fallot). La malformación cardíaca es el signo de alarma prenatal más importante para esta deleción"
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, 7q11.23",
+   "texto": "Microdeleción en 7q11.23 (síndrome de Williams-Beuren): Se afecta el gen de la elastina. Está asociada casi en un 100 % a estenosis aórtica supravalvular."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Turner",
+   "texto": "A.1.4: Síndrome de Turner (45XO): Alrededor del 20 al 40 % presentan CC, principalmente coartación de aorta y anomalías valvulares aórticas, sobre todo válvula bicúspide."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Marfan",
+   "texto": "Síndrome de Marfán: Mutaciones en FBN1; conlleva riesgo de dilatación de la raíz aórtica desarrollada a lo largo de la vida o prolapso de válvula mitral. No se hace la detección de la CC en la etapa prenatal."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la asociación conotruncal clásica.",
   "No: se asocia a estenosis aórtica supravalvular.",
@@ -11897,9 +12397,29 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Turner",
    "texto": "principalmente coartación de aorta y anomalías valvulares aórticas, sobre todo válvula bicúspide."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, higroma",
+   "texto": "Higroma quístico: sospecha de síndrome de Turner que se asocia a coartación de aorta y válvula aórtica bicúspide."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, Noonan",
+   "texto": "Síndrome de Noonan: Mutaciones en PTPN11 (50 % de los casos), SOS1 y KRAS. Presentan CC en un 90 % de los casos, y son las más frecuentes la estenosis pulmonar y miocardiopatía hipertrófica."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, trisomía 21",
+   "texto": "A.1.1: Trisomía 21 (Síndrome de Down): Es la más frecuente. Entre el 40 % y 55 % de estos niños tienen CC, en quienes destacan los defectos septales auriculoventriculares, ventriculares, auriculares y la Tetralogía de Fallot. Siempre que se encuentre un defecto septal auriculoventricular debemos realizar como mínimo, un cariotipo fetal."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, trisomías",
+   "texto": "casi todos los fetos con trisomía 18 tienen cardiopatías congénitas (mayor al 75 %), con presentación más frecuente de defecto septal ventricular y troncus arterioso."
+  },
+  {
+   "donde": "Curso de Ginecología y Obstetricia UdeA, capítulo de cardiopatías fetales, teratógenos",
+   "texto": "También drogas de abuso como alcohol (síndrome alcohólico fetal, el 50 % presenta CC), tabaco, tetrahidrocanabinoide (anomalía de Ebstein y CIV)"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: son las lesiones típicas.",
   "No: es el patrón del síndrome de Noonan.",

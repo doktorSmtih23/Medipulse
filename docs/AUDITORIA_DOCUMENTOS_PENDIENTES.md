@@ -103,5 +103,16 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 | RCOG Green-top 43, colestasis del embarazo, 2022 — https://doi.org/10.1111/1471-0528.17206 | gin-c180 a gin-c184 | No está en PubMed Central |
 | NICE NG23, menopausia — https://www.nice.org.uk/guidance/ng23 | gin-c129 a gin-c131 | El sitio no dejó abrirla |
 
+## Para contrastar el bloque 6 (no bloquea la auditoría)
+
+| Documento | Casos | Por qué |
+|---|---|---|
+| 2026 AHA/ASA, ACV isquémico agudo — https://doi.org/10.1161/STR.0000000000000513 | casos de ACV agudo del bloque | El sitio no dejó descargarla |
+| 2024 AHA/ACC, manejo perioperatorio — https://doi.org/10.1161/CIR.0000000000001285 | mi-c532 y casos perioperatorios | Solo resumen |
+| 2025 AHA/ACC, síndrome coronario agudo — https://doi.org/10.1161/CIR.0000000000001309 | mi-c541 | El sitio no dejó descargarla |
+| CHEST 2022, antitrombóticos perioperatorios — https://doi.org/10.1016/j.chest.2022.07.025 | mi-c532 | Solo resumen: no se confirmó qué dice del puente en válvulas mecánicas; el caso pasó a preguntar el riesgo, no la conducta |
+| 2025 ESC/EACTS, valvulopatías — https://doi.org/10.1093/eurheartj/ehaf194 | mi-c532 | No está en PubMed Central; se cambió la opción de prótesis aórtica con fibrilación auricular |
+| ERC 2025, circunstancias especiales — https://doi.org/10.1016/j.resuscitation.2025.110753 | mi-c535 | Solo resumen |
+
 Esta lista la genera `node tools/auditoria/bloque.js faltan` (desde `medipulse/`); la revisión y los reemplazos se
 escriben a mano.
