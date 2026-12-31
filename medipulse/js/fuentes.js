@@ -173,7 +173,7 @@ async function addPdf(f, openAfter, meta){
 }
 
 function itemsOfSource(id){
-  return [...QUESTIONS.filter(q=>q.src===id).map(q=>({t:"q",id:q.id})), ...HYS.filter(h=>h.src===id).map(h=>({t:"h",id:h.id})), ...FLASH.filter(c=>c.src===id).map(c=>({t:"c",id:c.id}))];
+  return [...QUESTIONS.filter(q=>q.src===id && practicable(q)).map(q=>({t:"q",id:q.id})), ...HYS.filter(h=>h.src===id).map(h=>({t:"h",id:h.id})), ...FLASH.filter(c=>c.src===id).map(c=>({t:"c",id:c.id}))];
 }
 function newUserItems(){
   return [...S.userQ.map(q=>({t:"q",id:q.id})), ...S.userH.map(h=>({t:"h",id:h.id})), ...S.userC.map(c=>({t:"c",id:c.id}))].filter(it=>!S.srs[it.t+it.id] && !S.hidden[it.t+it.id]);

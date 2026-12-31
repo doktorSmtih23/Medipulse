@@ -1,6 +1,6 @@
 // Subespecialidades de Medicina Interna (data/especialidades.js) y el buscador del banco (js/banco.js).
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, sinDesborde } = require("./ayudas");
+const { vigilarErrores, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.beforeEach(async ({ page }) => { errores = vigilarErrores(page); await page.goto("/"); await page.click("nav [data-go=banco]"); });
@@ -14,7 +14,7 @@ test("todo caso incluido de Medicina Interna tiene subespecialidad", async ({ pa
 test("al elegir Medicina Interna salen sus subespecialidades y la práctica usa solo la elegida", async ({ page }) => {
   await expect(page.locator("#qSubs")).toHaveCount(0);
   await page.click('#qSpecs [data-sp="Medicina Interna"]');
-  const total = await page.evaluate(() => QUESTIONS.filter(q => subespDe(q) === "Cardiología").length);
+  const total = await page.evaluate(() => QUESTIONS_BANCO.filter(q => subespDe(q) === "Cardiología").length);
   expect(total).toBeGreaterThan(40);
   await page.click('#qSubs [data-sub="Cardiología"]');
   await expect(page.locator("#qDisp")).toContainText(`${total} casos`);
@@ -32,6 +32,7 @@ test("al quitar Medicina Interna se olvida la subespecialidad", async ({ page })
 });
 
 test("el buscador está a la vista en cualquier modo y también limita la práctica al azar", async ({ page }) => {
+  await conTodoElBanco(page);
   await page.fill("#qQuery", "rosacea");
   await expect.poll(() => page.evaluate(() => +document.querySelector("#qDisp").textContent.match(/\d+/)[0])).toBeLessThan(40);
   await page.click("#pr10");

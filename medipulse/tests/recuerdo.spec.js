@@ -53,7 +53,7 @@ test("tras fallar, el resumen ofrece el recuerdo libre: sin opciones, cifras de 
 test("lo que más fallas: errores con seguridad primero, luego lo fallado varias veces y por umbral o dosis", async ({ page }) => {
   await page.goto("/");
   const ids = await page.evaluate(() => {
-    const [a, b, c, d] = QUESTIONS.slice(0, 4).map(q => String(q.id)), t = Date.now();
+    const [a, b, c, d] = QUESTIONS_BANCO.slice(0, 4).map(q => String(q.id)), t = Date.now();
     S.resp = [{id: a, d: t, ok: false, o: 0, ex: 1, c: "seguro"}, {id: c, d: t, ok: false, o: 0, ex: 0, m: "umbral"}];
     S.srs["q" + b] = {b: 0, due: t, n: 3, ok: 1, last: 0}; S.srs["q" + d] = {b: 2, due: t, n: 2, ok: 2, last: 2};
     save(); return {a, b, c, lista: recuerdoVulnerables()};

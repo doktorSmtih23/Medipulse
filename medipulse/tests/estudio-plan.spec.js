@@ -1,7 +1,7 @@
 // Sesión de estudio con IA, fase 1 (estudio-plan.js): documento largo → varias sesiones, pre-test de la IA por
 // sesión (con cita verificada) y recuerdo de la sesión anterior al empezar la siguiente.
 const { test, expect } = require("@playwright/test");
-const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -184,7 +184,7 @@ test.describe("pre-test de la IA por sesión", () => {
   test("si la IA falla, se usa el banco de casos y la sesión sigue", async ({ page }) => {
     errores = vigilarErrores(page);
     await simularIA(page, b => b.tools[0].name === "report_pretest" ? {status: 500} : {tool: "report_preguntas", input: {preguntas: []}});
-    await abrirConClave(page); await docLargo(page, 12);
+    await abrirConClave(page); await conTodoElBanco(page); await docLargo(page, 12);
     await page.fill("#estTema", "Kawasaki");
     await page.click("#estGo");
     await expect(page.locator("#estBox")).toContainText("del banco sobre este tema", {timeout: 20_000});

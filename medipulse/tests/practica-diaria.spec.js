@@ -15,7 +15,7 @@ test.beforeEach(async ({ page }) => {
 
 // Abre una sesión con unas preguntas del banco; devuelve id, correcta y una incorrecta de cada una.
 const abrir = (page, n = 1) => page.evaluate(n => {
-  const qs = QUESTIONS.slice(0, n);
+  const qs = QUESTIONS_BANCO.slice(0, n);
   startSession({label: "x", tag: "norm", stages: [{name: "x", items: qs.map(q => ({t: "q", id: q.id}))}]});
   return qs.map(q => ({id: q.id, ok: q.correct, mal: (q.correct + 1) % q.options.length}));
 }, n);

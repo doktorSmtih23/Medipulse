@@ -26,7 +26,7 @@ function renderEditarCaso(box){
   const opt = (v, l, on) => `<option value="${esc(v)}" ${on ? "selected" : ""}>${esc(l)}</option>`;
   const fila = (q, visto) => { const id = esc(String(q.id));
     return `<div class="qrow"><div style="flex:1;min-width:0"><b class="small" style="overflow-wrap:anywhere">${visto ? esc(q.topic || "Caso clínico") : "Caso sin responder"}</b>
-      <div class="row xs" style="gap:6px;margin-top:2px"><span class="muted">${esc(q.specialty)}</span>${tipoChip(q)}${origenChip(q)}</div>
+      <div class="row xs" style="gap:6px;margin-top:2px"><span class="muted">${esc(q.specialty)}</span>${tipoChip(q)}${origenChip(q)}${auditoriaChip(q)}</div>
       ${visto ? "" : `<div class="xs muted" style="margin-top:2px">${esc(String(q.vignette).replace(/<[^>]+>/g, "").slice(0, 70))}…</div>`}</div>
       <button class="btn sm" data-ed="${id}">✏️ Editar</button></div>
       ${edAviso === String(q.id) ? `<div class="note" style="margin:6px 0">Al editarlo vas a ver la respuesta, y ya no te servirá para practicar. ¿Lo respondes primero?

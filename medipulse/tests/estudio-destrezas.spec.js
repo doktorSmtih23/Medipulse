@@ -1,7 +1,7 @@
 // Fase 2 (estudio-destrezas.js): calibración, nivel de apoyo que se retira, «primero intenta», autoexplicación y
 // confusiones que pasan al pre-test de la sesión siguiente.
 const { test, expect } = require("@playwright/test");
-const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -20,7 +20,7 @@ async function docCorto(page, n = 10){
 const conHistorial = (page, n, ok, control = false) => page.evaluate(({n, ok, control}) => { const D = estD(); for (let i = 0; i < n; i++) D.ses.push({id: "x" + i + (control ? "c" : ""), control, tema: "T", ini: Date.now() - i * 1000, fin: Date.now(), ritmo: "25/5", hora: 10, bloques: 1, completos: 1, min: 10, puntos: 2, auto: [], pausas: 0, rev: {n: 10, ok, parcial: 10 - ok, mal: 0, expl: 0}}); save(); }, {n, ok, control});
 
 test("calibración: se marca seguro/dudo/adivino (opcional) y al cierre se avisan los errores con seguridad", async ({ page }) => {
-  errores = vigilarErrores(page); await page.goto("/");
+  errores = vigilarErrores(page); await page.goto("/"); await conTodoElBanco(page);
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Kawasaki"); await page.click("#estGo");
   const n = await page.evaluate(() => S.estudio.actual.pre.ids.length);

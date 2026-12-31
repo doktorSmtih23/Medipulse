@@ -89,6 +89,8 @@ Pasar los ids aprobados de la cola a la lista de auditados (los que quedan `"pen
 node tools/auditoria/bloque.js cerrar <n> <id> <id>
 ```
 
+`cerrar` también actualiza `data/auditados.js`, la lista con la que la app decide qué casos practicar: hay que subirla junto con el bloque y cambiar `CACHE` en `sw.js`.
+
 Y correr:
 
 ```bash
