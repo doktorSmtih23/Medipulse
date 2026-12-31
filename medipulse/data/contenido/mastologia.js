@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Mastología",
   "prefijo": "mas",
   "paquete": "mastologia",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": "mas-c01",
@@ -440,12 +440,12 @@ MP_CONTENIDO.agregar({
  "topic": "Mastalgia · Estudio inicial",
  "difficulty": "residencia",
  "src": "udea_gin24",
- "vignette": "Mujer de 28 años con dolor en ambas mamas <span class='hy'>la semana previa a la menstruación</span>, desde hace 6 meses. El examen de mamas y axilas es <span class='hy'>normal</span> y no tiene factores de riesgo de cáncer. Teme tener cáncer. ¿Cuál es la conducta?",
+ "vignette": "Mujer de 28 años con dolor en ambas mamas <span class='hy'>la semana previa a la menstruación</span>, desde hace 6 meses. El examen de mamas y axilas es <span class='hy'>normal</span> y no tiene factores de riesgo de cáncer. ¿Cuál es la conducta?",
  "options": [
   "Ecografía mamaria bilateral",
   "Mamografía y ecografía",
-  "Medir prolactina y estradiol",
-  "Tranquilizarla y ajustar el sostén"
+  "Suspender el café y el chocolate",
+  "Explicar, ajustar el sostén y observar"
  ],
  "correct": 3,
  "whyCorrect": "Es una mastalgia cíclica. Con menos de 40 años, examen normal y sin factores de riesgo, no se necesitan imágenes. Explicarle que no hay signos de cáncer y usar un sostén adecuado suele bastar.",
@@ -455,13 +455,37 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
    "texto": "Las mujeres menores de 40 años, con examen físico negativo y sin los factores de riesgo ya mencionados, no requieren estudio imaginológico"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "muy rara vez un cáncer se manifiesta únicamente con dolor. Dicha asociación fluctúa entre 0.4 y 0.6%"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "En la inmensa mayoría de pacientes el examen físico y las imágenes, si estaban indicadas, serán negativos. En estos casos es suficiente con transmitirle tranquilidad a la paciente, dejándole muy claro que no se ha encontrado signos de cáncer"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Un brasier que sea de talla y copa adecuadas proporciona alivio de la mastalgia en 75 a 85% de los casos"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "por el bajo rendimiento y la alta probabilidad de hallazgos no significativos, que terminan generando preocupación innecesaria"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "pero ante una anomalía palpable es imprescindible solicitar ecografía y/o mamografía."
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Las metilxantinas presentes en la cafeína, teobromina (chocolate), teofilina (té) son otros agentes que se han mencionado como causales, pero no se obtiene mejoría consistente al suspenderlos."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se pide si hay una anomalía palpable o factores de riesgo.",
+  "No: se pide ante una anomalía palpable.",
   "No: no se justifica a esta edad con examen normal.",
-  "No: no se ha demostrado una causa hormonal que guíe el manejo.",
+  "No: al suspenderlos no hay mejoría consistente.",
   "Correcta: es suficiente en la gran mayoría de los casos."
  ]
 },
@@ -475,8 +499,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Danazol oral",
   "Diclofenaco tópico",
-  "Tamoxifeno oral",
-  "Furosemida en fase lútea"
+  "Ibuprofeno oral",
+  "Progesterona tópica"
  ],
  "correct": 1,
  "whyCorrect": "Si las medidas locales fallan y el dolor limita la vida diaria, la primera línea es un antiinflamatorio tópico, 2 a 3 veces al día. El diclofenaco y el piroxicam son los más efectivos.",
@@ -486,14 +510,38 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
    "texto": "Los antiinflamatorios tópicos constituyen la primera línea de tratamiento farmacológico."
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Tres ensayos clínicos aleatorizados que compararon con placebo, demostraron que los antiinflamatorios tópicos aplicados 2 a 3 veces al día son efectivos hasta en 92% de casos de mastalgia, y se evitan los efectos secundarios del tratamiento oral o parenteral"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Los que muestran las mejores tasas de respuesta son el diclofenaco y el piroxicam, siendo el ibuprofeno de menor efectividad"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Los tratamientos hormonales se reservan para pacientes con cuadros severos de mastalgia y que hayan recibido los tratamientos previos. Deben ser formulados por especialista, idealmente ginecólogo o mastólogo"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "Danazol Es un derivado de la testosterona … Los efectos colaterales se describen hasta en 30%"
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "La progesterona oral o inyectada no tiene utilidad alguna y es poco utilizada, según la evidencia proveniente de estudios aleatorizados con placebo. Tampoco la crema de progesterona aplicada localmente en las mamas."
+  },
+  {
+   "donde": "Memorias UdeA de Ginecología y Obstetricia 2024, mastalgia",
+   "texto": "También se ha atribuido la retención hídrica sin que se haya demostrado nada al respecto, por lo cual los diuréticos no tienen cabida en su manejo."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es para casos graves y tiene efectos adversos en cerca del 30 %.",
+  "No: es para casos graves y tiene efectos adversos hasta en 30 %.",
   "Correcta: es eficaz y evita los efectos sistémicos.",
-  "No: se reserva para casos graves, por especialista.",
-  "No: los diuréticos no tienen lugar en este manejo."
+  "No: el tópico evita los efectos del tratamiento oral.",
+  "No: la crema de progesterona no ha demostrado utilidad."
  ]
 },
 {

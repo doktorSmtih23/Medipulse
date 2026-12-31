@@ -9,7 +9,8 @@ caso queda `"estado": "pendiente"`. Todos los comandos se corren dentro de `medi
 node tools/auditoria/bloque.js
 ```
 
-Primero las fuentes que solo se leyeron en resumen. Las que no tienen documento completo esperan en
+Quedan fuera del bloque los casos cuya fuente sale de los 5 años (con un mes de margen): antes de auditarlos hay
+que cambiarles la fuente. Primero las fuentes que solo se leyeron en resumen. Las que no tienen documento completo esperan en
 `tools/auditoria/sin-documento.json` y se le piden al autor
 ([AUDITORIA_DOCUMENTOS_PENDIENTES.md](AUDITORIA_DOCUMENTOS_PENDIENTES.md)). Los libros grandes se parten entre
 bloques.
@@ -25,6 +26,7 @@ bloque anota aquí con cuántos llegó:
 | 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
 | 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
 | 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
+| 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve. Quinta, 4 casos de pistas que habían quedado: 1 medio y 2 leves |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -173,3 +175,18 @@ En la tercera y la cuarta revisión: tras reescribir una pregunta, ninguna cita 
 (miocarditis, FLACC): al cambiar la clave se vuelve a comprobar que una cita la nombre; una celda de tabla citada
 sin decir de qué columna es (va en el localizador); y un plazo del curso que la guía vigente acorta (deporte tras
 miocarditis: el curso dice seis meses y la guía AHA/ACC 2025 admite menos de tres en casos seleccionados).
+Fallos ya vistos (bloque 6): la norma colombiana condiciona un fármaco («solo si no se cuenta con…») y el curso no;
+un punto de corte que dos memorias de la misma universidad dan distinto (fibrinógeno 100 o 200 mg/dL: el dato del
+enunciado va donde ambas coinciden); el mismo caso clínico dando la respuesta de otro (un enunciado nombra el
+fármaco, la medida o la cifra que otro pregunta: antes del revisor se leen juntos los casos del mismo tema);
+distractores imposibles para el paciente (teratogenia a las 33 semanas; lesiones estructurales frente a una
+inmune); una cita cortada que pierde el sujeto y parece apoyar un distractor; y un caso de dos fuentes distintas
+en el mismo bloque casi igual tras quitar una frase (correr la prueba de repetidos después de cada tanda). La
+tasa de pistas subió frente al bloque 5: la pasada propia de pistas se hace caso por caso mirando solo enunciado y
+opciones antes de abrir la clave, no con la búsqueda de palabras, que no ve estos fallos.
+También: preguntar una magnitud que el curso da distinta de otras fuentes deja una segunda opción defendible
+(riesgo de cardiopatía con diabetes: se pregunta la meta de control, no cuántas veces); y al reformular un caso
+el tema conserva el prefijo de la especialidad («Hematología · …»).
+Los hallazgos leves de pistas también se corrigen antes de cerrar, no se anotan como pendientes; y antes de
+cerrar se revisa que toda cifra de las explicaciones esté en la cita o el enunciado (la prueba solo mira los
+casos ya cerrados, así que hay que volver a correr `npm test` después de `bloque.js cerrar`).
