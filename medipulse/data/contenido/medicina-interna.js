@@ -20187,12 +20187,12 @@ MP_CONTENIDO.agregar({
  "vignette": "Antes de una cirugía electiva, ¿cuál de estos pacientes que toman warfarina tiene <span class='hy'>riesgo tromboembólico alto</span>?",
  "options": [
   "Fibrilación auricular con CHA₂DS₂-VASc de 5",
-  "Prótesis aórtica mecánica en ritmo sinusal",
+  "Prótesis aórtica mecánica bivalva y fibrilación auricular",
   "Trombosis venosa profunda de hace 6 meses",
-  "Prótesis mitral mecánica"
+  "Prótesis mitral mecánica y fibrilación auricular"
  ],
  "correct": 3,
- "whyCorrect": "Son de alto riesgo la prótesis mitral mecánica, la fibrilación auricular con CHA₂DS₂-VASc de 7 o más y la trombosis de los últimos 3 meses.",
+ "whyCorrect": "La prótesis mitral mecánica con fibrilación auricular es de alto riesgo. También lo son la fibrilación auricular con CHA₂DS₂-VASc de 7 o más y la trombosis de los últimos 3 meses.",
  "pearl": "Antes se define si el procedimiento es urgente.",
  "trap": "Dar el mismo riesgo a toda prótesis mecánica.",
  "cita": [
@@ -20208,9 +20208,9 @@ MP_CONTENIDO.agregar({
  "verificado": "2026-12-31",
  "porOpcion": [
   "No: el corte de alto riesgo es 7 o más.",
-  "No: en ritmo sinusal su riesgo es bajo.",
+  "No: aórtica con fibrilación auricular es de riesgo moderado.",
   "No: el evento no es de los últimos 3 meses.",
-  "Correcta: es de alto riesgo por sí sola."
+  "Correcta: es mitral y además tiene la arritmia."
  ]
 },
 {
