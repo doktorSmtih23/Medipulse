@@ -65,7 +65,7 @@ test("Hoy no sugiere una especialidad sin casos para practicar", async ({ page }
 
 // Una especialidad que hoy no tiene ningún caso auditado (cambia con cada bloque que se audita).
 const sinAuditados = async page => {
-  const s = await page.evaluate(() => SPECS.find(e => !QUESTIONS_BANCO.some(q => q.specialty === e)));
+  const s = await page.evaluate(() => [...SPECS, ...SPECS_MODULOS].find(e => QUESTIONS.some(q => q.specialty === e) && !QUESTIONS_BANCO.some(q => q.specialty === e)));
   expect(s, "ya no queda una especialidad sin auditados: armar la condición en la prueba").toBeTruthy();
   return s;
 };

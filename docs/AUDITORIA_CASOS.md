@@ -110,6 +110,11 @@ Antes, mirar a mano lo que salga de `node tools/auditoria/bloque.js avisos <ids 
 Las pruebas exigen, en todo caso auditado: cifras con respaldo, `porOpcion`, fuente que no sea de solo resumen,
 citas sin escapes. La herramienta de citas comprueba que cada frase esté en el documento.
 
+Si el caso pide una cuenta (NNT, valor predictivo, riesgo relativo), cada resultado se declara en `calculo`
+(`"100 / 2 = 50"`, `"90 % * 10 = 9"`) y la prueba la rehace. Una cita tomada de un documento distinto al `src`
+del caso (p. ej., la definición de NNT en un caso sobre un ensayo) lleva `fuente` con el id de ese documento, y
+`donde` lo nombra.
+
 ## 5. Segundo par de ojos
 
 Un agente de solo lectura revisa el bloque ya corregido, con los textos, en dos pasadas separadas (juntas, la
