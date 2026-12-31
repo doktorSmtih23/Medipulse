@@ -10493,32 +10493,40 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Hombre de 28 años consulta dos horas después de que un <span class='hy'>perro callejero</span> lo mordiera en la mano; la herida atraviesa solo la piel y el animal huyó. Nunca ha recibido vacuna antirrábica. Además del lavado de la herida, ¿cuál es la conducta?",
  "options": [
-  "Vacuna antirrábica junto con inmunoglobulina",
-  "Vacuna antirrábica sin inmunoglobulina",
-  "Observar al paciente y vacunar si hay síntomas",
-  "Inmunoglobulina antirrábica sin vacuna"
+  "Cuatro dosis de vacuna e inmunoglobulina",
+  "Cuatro dosis de vacuna sin inmunoglobulina",
+  "Dos dosis de vacuna e inmunoglobulina",
+  "Dos dosis de vacuna sin inmunoglobulina"
  ],
  "correct": 0,
- "whyCorrect": "La mordedura en manos por un perro no observable es exposición grave, sin importar su profundidad: requiere vacuna e inmunoglobulina.",
+ "whyCorrect": "La mordedura en la mano por un perro no observable es exposición grave, sin importar su profundidad: requiere inmunoglobulina y vacuna los días 0, 3, 7 y 14.",
  "pearl": "Cabeza, cara, cuello, dedos, manos, pies o genitales con animal no observable: exposición grave.",
  "trap": "Clasificarla como leve porque la herida es superficial.",
  "cita": [
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, exposición grave",
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
    "texto": "Mordedura independiente de su extensión o profundidad en áreas altamente inervadas o cercanas a sistema nervioso central (cabeza, cara, cuello, dedos, manos, pies o genitales) causada por un animal perro o gato NO OBSERVABLE (desconocido, callejero o muerto)."
   },
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, conducta en exposición grave",
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
    "texto": "Iniciar esquema de vacunación e inmunoglobulina antirrábica."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), reexposición",
+   "texto": "pero si han transcurrido más de 3 meses se deben aplicar dos (2) dosis intramusculares de vacuna correspondientes a los días 0 y 3"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
-  "Correcta: exposición grave.",
-  "No: en la mano falta la inmunoglobulina.",
-  "No: con síntomas ya no hay prevención eficaz.",
-  "No: la inmunoglobulina no reemplaza la vacuna."
+  "Correcta: es exposición grave y lleva el esquema de cuatro dosis.",
+  "No: en la mano por un perro no observable falta la inmunoglobulina.",
+  "No: las dos dosis son para quien ya estaba vacunado.",
+  "No: faltan dosis para alguien sin vacuna previa y falta la inmunoglobulina."
  ]
 },
 {
@@ -10528,32 +10536,40 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Niña de 9 años mordida en la pantorrilla por el perro de un vecino. El animal <span class='hy'>está vivo, localizable y sin signos de rabia</span>, y su dueño acepta que sea observado. La herida es superficial. Además de lavar y notificar, ¿qué corresponde?",
  "options": [
-  "Vigilar al perro 10 días sin vacunar todavía",
-  "Vacunar ya y suspender si el perro sigue sano",
-  "Vacunar y aplicar inmunoglobulina de inmediato",
-  "Vacunar solo si el perro carece de carné"
+  "Observar al perro sin iniciar vacuna",
+  "Observar al perro e iniciar la vacuna",
+  "Iniciar vacuna e inmunoglobulina",
+  "Iniciar vacuna si el perro no tiene carné"
  ],
  "correct": 0,
- "whyCorrect": "La agresión por perro o gato observable, vivo y sin signos compatibles con rabia se clasifica como no exposición, sin importar el estado de vacunación del animal. Se observa 10 días y se reclasifica si enferma, muere o se pierde.",
+ "whyCorrect": "La agresión por un perro o gato observable, vivo y sin signos de rabia es no exposición, sin importar su estado de vacunación. Se observa 10 días y se reclasifica si enferma, muere o se pierde.",
  "pearl": "Perro observable y sano: observación de 10 días, sin vacuna.",
  "trap": "Decidir según el carné de vacunación del perro.",
  "cita": [
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, no exposición",
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
    "texto": "que sean ocasionados por perro o gato Indistintamente de su estado de vacunación, OBSERVABLE*, VIVO y sin signos compatibles con rabia al momento de la agresión."
   },
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, conducta en no exposición",
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
    "texto": "en caso de pérdida, muerte o presencia de signos de rabia reclasificar exposición."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), responsabilidades",
+   "texto": "para adelantar el seguimiento y observación inmediatos por 10 días si se trata de perros y gatos."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Iniciar esquema de vacunación e inmunoglobulina antirrábica."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
-  "Correcta: no exposición con vigilancia.",
-  "No: no hay indicación de iniciar con el animal observable.",
-  "No: corresponde a exposición grave.",
-  "No: la clasificación no depende del carné del animal."
+  "Correcta: no es exposición mientras el perro siga vivo y sano.",
+  "No: con el perro observable y sano no se inicia la vacuna.",
+  "No: es el manejo de la exposición grave.",
+  "No: la clasificación no depende del estado de vacunación del perro."
  ]
 },
 {
@@ -10564,9 +10580,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 35 años, sana, con una <span class='hy'>única mordedura superficial en el muslo</span> causada por un perro desconocido que no se pudo localizar. ¿Cómo se clasifica la exposición y qué requiere?",
  "options": [
   "Leve: vacuna antirrábica",
+  "Leve: vacuna e inmunoglobulina",
   "Grave: vacuna e inmunoglobulina",
-  "No exposición: solo lavado",
-  "Leve: inmunoglobulina sola"
+  "No exposición: observación sin vacuna"
  ],
  "correct": 0,
  "whyCorrect": "Una mordedura superficial única en tronco o extremidades (sin manos ni pies) por perro o gato no observable es exposición leve: lavado y esquema de vacunación, días 0, 3, 7 y 14.",
@@ -10574,21 +10590,29 @@ MP_CONTENIDO.agregar({
  "trap": "Tratar como grave toda mordedura de perro desconocido.",
  "cita": [
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), Tabla 2, exposición leve",
-   "texto": "en miembros inferiores (muslo o pierna) o miembros superiores (hombro, brazo o antebrazo), lamedura de piel lesionada, arañazo o abrasión en piel expuesta sin sangrado, ocasionada por un perro o gato NO OBSERVABLE (perdido, desconocido, callejero)."
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Iniciar esquema de vacunación antirrábica"
   },
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), esquema de vacunación post exposición",
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Mordedura independiente de su extensión o profundidad en áreas altamente inervadas o cercanas a sistema nervioso central (cabeza, cara, cuello, dedos, manos, pies o genitales) causada por un animal perro o gato NO OBSERVABLE (desconocido, callejero o muerto)."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
    "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), clasificación",
+   "texto": "Mordedura superficial … única en la región del tronco (tórax o abdomen), en miembros inferiores (muslo o pierna) o miembros superiores (hombro, brazo o antebrazo), lamedura de piel lesionada, arañazo o abrasión en piel expuesta sin sangrado, ocasionada por un perro o gato NO OBSERVABLE (perdido, desconocido, callejero)."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "diagnostico",
  "porOpcion": [
-  "Correcta: leve, se vacuna.",
-  "No: no es múltiple, profunda ni en zona muy inervada.",
-  "No: el animal no es observable.",
-  "No: la leve se maneja con vacuna."
+  "Correcta: es una mordedura superficial única en el muslo.",
+  "No: la exposición leve no lleva inmunoglobulina.",
+  "No: no es múltiple, profunda ni en una zona muy inervada.",
+  "No: el perro no se puede observar."
  ]
 },
 {
@@ -10596,7 +10620,7 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Rabia: dosis de inmunoglobulina humana",
  "difficulty": "residencia",
  "src": "msps_rabia22",
- "vignette": "Un adulto de <span class='hy'>70 kg</span> tiene una exposición grave por mordedura de murciélago en el antebrazo. Se usará inmunoglobulina antirrábica humana. ¿Qué dosis total le corresponde?",
+ "vignette": "Un adulto de <span class='hy'>70 kg</span> tiene una exposición grave por la mordedura de un perro que no se puede observar. Se usará inmunoglobulina antirrábica humana. ¿Qué dosis total le corresponde?",
  "options": [
   "700 UI",
   "1400 UI",
@@ -10606,20 +10630,24 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "La inmunoglobulina humana se aplica a 20 UI/kg (70 × 20 = 1400 UI), dentro y alrededor de la herida. La equina purificada se dosifica a 40 UI/kg.",
  "pearl": "Humana 20 UI/kg; equina 40 UI/kg.",
- "trap": "Usar la dosis de la inmunoglobulina equina (2800 UI).",
+ "trap": "Usar la dosis de la inmunoglobulina equina.",
  "cita": [
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), uso de inmunoglobulina",
+   "donde": "Lineamiento de rabia (MSPS), inmunoglobulina",
    "texto": "La inmunoglobulina antirrábica humana que actualmente es la disponible en el país, no requiere prueba de sensibilidad y se aplica a dosis de 20 UI/kg de peso, dentro y alrededor de la herida."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), inmunoglobulina",
+   "texto": "También existe la inmunoglobulina equina purificada que se aplica a dosis de 40 UI/kg peso"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "datos",
  "porOpcion": [
-  "No: corresponde a 10 UI/kg.",
-  "Correcta: 20 UI/kg.",
-  "No: es la dosis de la equina (40 UI/kg).",
-  "No: corresponde a 50 UI/kg."
+  "No: es la mitad de la dosis que corresponde.",
+  "Correcta: son 20 UI por kilo de peso.",
+  "No: es la dosis de la equina, de 40 UI por kilo.",
+  "No: supera la dosis de cualquiera de las dos inmunoglobulinas."
  ]
 },
 {
@@ -10627,12 +10655,12 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Rabia: reexposición tras un esquema completo",
  "difficulty": "dificil",
  "src": "msps_rabia22",
- "vignette": "Hombre de 40 años, inmunocompetente, sufre una nueva mordedura de un perro no observable. Hace <span class='hy'>8 meses completó las 4 dosis</span> posexposición, registradas en su carné. Además del lavado, ¿qué esquema de vacuna corresponde?",
+ "vignette": "Hombre de 40 años, inmunocompetente, sufre una nueva mordedura de un perro no observable. Hace <span class='hy'>8 meses completó el esquema</span> posexposición, registradas en su carné. Además del lavado, ¿qué esquema de vacuna corresponde?",
  "options": [
   "Dos dosis, los días 0 y 3",
   "Cuatro dosis, los días 0, 3, 7 y 14",
-  "Ninguna dosis por estar protegido",
-  "Una sola dosis de refuerzo el día 0"
+  "Ninguna dosis de vacuna",
+  "Una dosis, el día 0"
  ],
  "correct": 0,
  "whyCorrect": "Si pasaron más de 3 meses desde que terminó el esquema posexposición, se aplican dos dosis intramusculares, días 0 y 3, con vacunación documentada. Antes de 3 meses bastaría el lavado.",
@@ -10640,17 +10668,21 @@ MP_CONTENIDO.agregar({
  "trap": "Repetir el esquema completo o confiar en que no necesita nada.",
  "cita": [
   {
-   "donde": "Minsalud, Lineamiento de atención clínica integral para exposición rábica y rabia (2022), re-exposición",
+   "donde": "Lineamiento de rabia (MSPS), reexposición",
    "texto": "pero si han transcurrido más de 3 meses se deben aplicar dos (2) dosis intramusculares de vacuna correspondientes a los días 0 y 3"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), reexposición",
+   "texto": "se recomienda solo el lavado de la herida si han pasado menos de 3 meses de terminado el esquema de vacunación post exposición"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "tipo": "conducta",
  "porOpcion": [
-  "Correcta: dos dosis.",
-  "No: no se reinicia el esquema completo.",
-  "No: eso aplica si pasaron menos de 3 meses.",
-  "No: el esquema es de dos dosis."
+  "Correcta: pasaron más de 3 meses desde el esquema completo.",
+  "No: con el esquema previo documentado no se reinicia completo.",
+  "No: solo lavar aplica si pasaron menos de 3 meses.",
+  "No: la reexposición se maneja con dos dosis."
  ]
 },
 {
@@ -13116,15 +13148,15 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Hombre de 66 años con carcinoma escamocelular de pulmón. Está somnoliento, estreñido y <span class='hy'>deshidratado</span>. Calcio corregido 15,1 mg/dL y creatinina 1,9 mg/dL. No tiene falla cardíaca. ¿Cuál es el tratamiento inicial?",
  "options": [
-  "Furosemida IV y restricción de calcio",
-  "Hidrocortisona IV y calcitonina",
-  "Hemodiálisis urgente",
-  "Solución salina IV y ácido zoledrónico"
+  "Solución salina IV y furosemida",
+  "Solución salina IV y calcitonina",
+  "Solución salina IV sola por 48 horas",
+  "Solución salina IV y zoledronato"
  ],
  "correct": 3,
- "whyCorrect": "La hipercalcemia grave se trata con hidratación vigorosa inmediata y un bifosfonato IV temprano. La calcitonina puede ayudar en las primeras 48 horas, mientras actúa el bifosfonato.",
- "pearl": "Si no responde al bifosfonato, la alternativa es el denosumab.",
- "trap": "Dar un diurético de asa a un paciente deshidratado: empeora el calcio y el riñón.",
+ "whyCorrect": "La hipercalcemia grave se trata con hidratación IV vigorosa inmediata y un bisfosfonato IV temprano, por lo general ácido zoledrónico. La calcitonina puede ayudar en las primeras 48 horas, mientras el bisfosfonato alcanza su efecto.",
+ "pearl": "La hipercalcemia se presenta con alteración mental, debilidad, estreñimiento y deshidratación con lesión renal.",
+ "trap": "Acompañar la hidratación con un diurético de asa: en un paciente mal hidratado empeora el calcio y el riñón.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 2",
@@ -13133,14 +13165,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, tabla 2",
    "texto": "Early intravenous bisphosphonate administration (most commonly zolendronic acid)"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "Supplemental calcitonin can be administered during the first 48 hours while the bisphosphonate is not yet at peak efficacy."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "Loop diuretics are generally now avoided as they can exacerbate hypercalcemia and kidney injury in inadequately hydrated patients."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Presents with altered mental status, generalized muscle weakness and constipation"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Dehydration with ensuing acute kidney injury"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el diurético empeora la deshidratación y la lesión renal.",
-  "No: la calcitonina es un complemento y falta hidratar.",
-  "No: antes se hidrata y se inhibe la resorción ósea.",
-  "Correcta: corrige el volumen y frena la salida de calcio del hueso."
+  "No: el diurético de asa puede empeorar la hipercalcemia y la lesión renal si la hidratación no es suficiente.",
+  "No: la calcitonina es un complemento mientras actúa el bisfosfonato.",
+  "No: el bisfosfonato se da temprano, junto con la hidratación.",
+  "Correcta: corrige el volumen y el bisfosfonato temprano frena la resorción ósea."
  ]
 },
 {
@@ -13164,13 +13212,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, tabla 2",
    "texto": "In patients with hypoalbuminemia, observed serum calcium must be further increased by 0.8*(4.0 – serum albumin) mg/dL"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 2",
+   "texto": "Corresponding serum calcium levels: ◦ Mild: 10.5 mg/dL – 11.9 mg/dL ◦ Moderate: 12.0 mg/dL – 13.9 mg/dL ◦ Severe: ≥14.0 mg/dL"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: la corrección se suma, no se resta.",
   "No: es el valor sin corregir.",
-  "Correcta: 12,6 más 1,6.",
+  "Correcta: suma 0,8 por cada g/dL de albúmina que falta.",
   "No: suma el doble de lo debido."
  ]
 },
@@ -13180,29 +13232,37 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Compresión medular: imagen de elección",
  "difficulty": "residencia",
  "src": "ca_urgonco22",
- "vignette": "Hombre de 71 años con cáncer de próstata y metástasis óseas. Tiene dolor dorsal progresivo de 3 semanas y <span class='hy'>debilidad de ambas piernas</span> desde ayer. Reflejos aumentados. No tiene contraindicación para resonancia. ¿Qué imagen pides?",
+ "vignette": "Hombre de 71 años con cáncer de próstata y metástasis óseas. Tiene dolor dorsal progresivo de 3 semanas y <span class='hy'>debilidad de ambas piernas</span> desde ayer. Reflejos aumentados. ¿Qué imagen pides?",
  "options": [
-  "Radiografía de columna dorsal",
+  "Radiografía de toda la columna",
   "Resonancia de columna dorsal",
   "Resonancia de toda la columna",
-  "Tomografía de columna dorsolumbar"
+  "Tomografía de columna dorsal"
  ],
  "correct": 2,
  "whyCorrect": "Ante la sospecha de compresión medular maligna, tras el examen neurológico se hace resonancia de toda la columna.",
- "pearl": "La tomografía es la alternativa si no tolera la resonancia, pero rinde menos. La retención urinaria y la anestesia perineal son signos tardíos.",
+ "pearl": "La tomografía es la alternativa si no tolera la resonancia, pero rinde menos. La retención urinaria o la anestesia perineal pueden indicar una lesión vascular irreversible de la médula.",
  "trap": "Limitar la imagen a la zona donde duele.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 3",
    "texto": "Comprehensive neurologic examination followed by total spine MRI is the gold standard"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "For patients unable to tolerate MRI, a CT scan with and without IV contrast can be attempted, but the diagnostic yield because of inferior imaging resolution is limited."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Acute sensory loss, urinary retention, constipation, perineal numbness, or sudden inability to walk may suggest irreversible vascular injury and spinal cord infarction."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no muestra la médula ni el espacio epidural.",
-  "No: puede dejar lesiones en otros niveles sin ver.",
+  "No: el estudio de elección es la resonancia.",
+  "No: se estudia toda la columna, no solo el segmento que duele.",
   "Correcta: es el estudio de elección.",
-  "No: es para quien no puede hacerse la resonancia."
+  "No: la tomografía es para quien no puede hacerse la resonancia."
  ]
 },
 {
@@ -13213,27 +13273,35 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Mujer de 58 años con cáncer de mama. La resonancia muestra una <span class='hy'>metástasis en T8 que comprime la médula</span>. Camina con dificultad desde hace 24 horas y el dolor es intenso. Además del analgésico opioide, ¿qué haces ahora?",
  "options": [
-  "Quimioterapia y control en 1 semana",
-  "Dexametasona IV y valoración urgente para cirugía o radioterapia",
-  "Radioterapia programada, sin corticosteroide, para no alterar la imagen",
-  "Ácido zoledrónico y corsé"
+  "Dexametasona IV y radioterapia urgente, y neurocirugía si empeora",
+  "Dexametasona IV e interconsulta urgente a neurocirugía y radioterapia",
+  "Ácido zoledrónico IV y radioterapia urgente, y neurocirugía si empeora",
+  "Ácido zoledrónico IV e interconsulta urgente a neurocirugía y radioterapia"
  ],
  "correct": 1,
  "whyCorrect": "Se inicia dexametasona, 10 mg IV y luego 4 mg cada 6 horas. Al mismo tiempo se consulta de urgencia a neurocirugía y a radioterapia.",
- "pearl": "Si no es candidata a cirugía, se ofrece radioterapia estereotáctica paliativa.",
+ "pearl": "Si la cirugía no está indicada, se ofrece radioterapia estereotáctica paliativa.",
  "trap": "Esperar al déficit completo: la lesión vascular de la médula puede ser irreversible.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 3",
    "texto": "Opiate pain control and dexamethasone 10 mg IV loading dose followed by 4 mg every 6 h are initiated along with urgent neurosurgical and radiation oncology consultation"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "If surgery is not indicated, palliative stereotactic body radiotherapy of 16-24 Gy in 1 fraction or 24-30 Gy in 3 fractions is administered"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Acute sensory loss, urinary retention, constipation, perineal numbness, or sudden inability to walk may suggest irreversible vascular injury and spinal cord infarction."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no descomprime a tiempo.",
-  "Correcta: reduce el edema y define la descompresión.",
-  "No: omitir la dexametasona deja el edema sin tratar.",
-  "No: no resuelve la compresión."
+  "No: la consulta a neurocirugía es urgente y no espera a que empeore.",
+  "Correcta: la dexametasona va junto con la valoración urgente para descomprimir.",
+  "No: falta la dexametasona y neurocirugía no debe esperar.",
+  "No: falta la dexametasona, que se inicia junto con la consulta urgente."
  ]
 },
 {
@@ -13242,29 +13310,37 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Síndrome de vena cava superior con estridor",
  "difficulty": "dificil",
  "src": "ca_urgonco22",
- "vignette": "Hombre de 62 años con masa mediastinal. Tiene edema de cara y cuello, venas dilatadas en el tórax y, desde hoy, <span class='hy'>estridor y confusión</span>. La tomografía muestra obstrucción casi completa de la vena cava superior por compresión. Ya tiene la cabecera elevada y la vía aérea vigilada. ¿Qué lo alivia más rápido?",
+ "vignette": "Hombre de 62 años con masa mediastinal. Tiene edema de cara y cuello, venas dilatadas en el tórax y, desde hoy, <span class='hy'>estridor y confusión</span>. La tomografía muestra obstrucción casi completa de la vena cava superior por compresión. Ya tiene la cabecera elevada y la vía aérea vigilada. ¿Qué intervención puede aliviar antes el estridor y la confusión?",
  "options": [
   "Furosemida IV en dosis altas",
   "Radioterapia fraccionada",
   "Biopsia y quimioterapia al tener el resultado",
-  "Stent venoso urgente"
+  "Stent venoso"
  ],
  "correct": 3,
- "whyCorrect": "El estridor, la alteración mental o el compromiso hemodinámico obligan a restablecer el flujo de urgencia, con stent, trombólisis o trombectomía.",
+ "whyCorrect": "Ante estridor, alteración mental o compromiso hemodinámico, el flujo puede restablecerse de urgencia con stent venoso, trombólisis o trombectomía.",
  "pearl": "El tratamiento definitivo es reducir el tumor, por lo que oncología clínica y radioterapia deben valorarlo pronto.",
  "trap": "Usar diuréticos como tratamiento principal: su uso debe ser mínimo.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 3",
    "texto": "Urgent thrombolysis, thrombectomy, or placement of a venous stent may alleviate stridor, altered mental status, and hemody- namic compromise"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Diuretic use should be minimized"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Medical and radiation oncology consultation should be expedited to initiate systemic therapy because reducing tumor bulk is definitive."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el uso de diuréticos debe ser mínimo.",
-  "No: ayuda a reducir el tumor, pero tarda en aliviar.",
-  "No: es necesaria, pero no resuelve la urgencia.",
-  "Correcta: restablece el flujo de inmediato."
+  "No: en este síndrome el uso de diuréticos debe ser mínimo.",
+  "No: reducir el tumor es el tratamiento definitivo, pero ante estridor y confusión se restablece el flujo de urgencia.",
+  "No: tratan el tumor, pero no restablecen el flujo de urgencia.",
+  "Correcta: restablece el flujo y puede aliviar el estridor y la alteración mental."
  ]
 },
 {
@@ -13273,29 +13349,33 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Masa cerebral y sospecha de linfoma",
  "difficulty": "avanzada",
  "src": "ca_urgonco22",
- "vignette": "Mujer de 64 años con cefalea leve y cambios de conducta de 3 semanas. La resonancia muestra una masa periventricular homogénea que <span class='hy'>sugiere linfoma primario</span>. Está alerta, sin signos de herniación ni desviación de la línea media. ¿Qué conducta evita perder el diagnóstico?",
+ "vignette": "Mujer de 64 años con cefalea leve y cambios de conducta de 3 semanas. La resonancia muestra una masa periventricular homogénea que <span class='hy'>sugiere linfoma primario</span>. Está alerta, sin signos de herniación ni desviación de la línea media. ¿Cuál es el manejo antes de la biopsia?",
  "options": [
-  "Iniciar dexametasona y programar la biopsia",
-  "Hacer punción lumbar antes de cualquier imagen",
-  "No dar dexametasona hasta tomar la biopsia",
-  "Iniciar radioterapia sin biopsia"
+  "Dexametasona y biopsia programada",
+  "Manitol, dexametasona y biopsia programada",
+  "Manitol y biopsia programada, sin corticosteroide",
+  "Biopsia programada, sin corticosteroide"
  ],
- "correct": 2,
- "whyCorrect": "El corticosteroide puede reducir el linfoma y dejar una biopsia sin valor diagnóstico. En una paciente estable se espera a tomar la muestra.",
- "pearl": "En otros tumores con edema cerebral, la dexametasona sí es parte del manejo inicial.",
+ "correct": 3,
+ "whyCorrect": "Cuando se sospecha linfoma no se da dexametasona, porque al reducir la masa puede comprometer la biopsia. El manitol se reserva para la urgencia por efecto de masa.",
+ "pearl": "En otras masas con edema cerebral, la dexametasona sí es parte del manejo.",
  "trap": "Dar dexametasona por reflejo a toda masa cerebral.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 3",
    "texto": "Dexamethasone dosing as above is recommended except when lymphoma is suspected because this can compromise the diagnostic biopsy by shrinking the mass"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Although hypertonic (3%) saline or mannitol can be used emergently to create an osmotic gradient across the blood-brain barrier, the priority is alleviating the mass effect"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: puede reducir la masa y alterar la biopsia.",
-  "No: con hipertensión intracraneal hay riesgo de herniación.",
-  "Correcta: está estable y se protege la muestra.",
-  "No: falta la confirmación del tejido."
+  "No: el corticosteroide puede reducir la masa y comprometer la biopsia.",
+  "No: la dexametasona compromete la biopsia y no hay herniación que justifique el manitol.",
+  "No: el manitol se usa de urgencia, y aquí no hay herniación ni desviación de la línea media.",
+  "Correcta: la paciente está estable y se protege la muestra."
  ]
 },
 {
@@ -13304,28 +13384,32 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Embolia pulmonar masiva con alto riesgo de sangrado",
  "difficulty": "dificil",
  "src": "ca_urgonco22",
- "vignette": "Hombre de 60 años con glioblastoma y <span class='hy'>hemorragia intracraneal hace 10 días</span>. Presenta disnea súbita, PA 74/40 mmHg y saturación de 84 %. La angiotomografía muestra embolia en ambas arterias pulmonares principales. El centro tiene hemodinamia disponible. ¿Qué tratamiento de reperfusión eliges?",
+ "vignette": "Hombre de 60 años con glioblastoma y <span class='hy'>hemorragia intracraneal hace 10 días</span>. Presenta disnea súbita, PA 74/40 mmHg y saturación de 84 %. La angiotomografía muestra embolia en ambas arterias pulmonares principales. El hospital cuenta con todos los servicios. ¿Cuál es el tratamiento de elección?",
  "options": [
   "Alteplasa IV en dosis plena",
   "Trombectomía por catéter",
-  "Apixabán en dosis de carga",
-  "Filtro de vena cava como única medida"
+  "Infusión de heparina no fraccionada",
+  "Filtro de vena cava inferior"
  ],
  "correct": 1,
  "whyCorrect": "La embolia masiva con inestabilidad exige reperfusión. Con alto riesgo de sangrado, se prefiere la trombectomía por catéter a la trombólisis sistémica.",
- "pearl": "El dímero D no ayuda en el paciente con cáncer, porque suele estar alto.",
+ "pearl": "El dímero D no informa en el paciente con cáncer, porque puede estar alto por la enfermedad.",
  "trap": "Dar trombólisis por la inestabilidad sin revisar el riesgo de sangrado.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 3",
    "texto": "Systemic thrombolysis is indicated for massive PE with hemo- dynamic compromise except in patients with a high risk of bleeding for whom catheter- assisted thrombectomy is indicated"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "D-dimer levels are not informative because they can be elevated generally in patients with cancer"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el sangrado intracraneal reciente la contraindica.",
+  "No: el sangrado intracraneal reciente da un riesgo de sangrado alto.",
   "Correcta: reperfunde sin trombólisis sistémica.",
-  "No: no reperfunde a tiempo a un paciente en choque.",
+  "No: anticoagular no basta, porque el paciente en choque necesita reperfusión.",
   "No: no trata la obstrucción que causa el choque."
  ]
 },
@@ -13337,27 +13421,43 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Mujer de 55 años con melanoma tratada con ipilimumab y nivolumab, última dosis hace 2 semanas. Tiene <span class='hy'>9 deposiciones líquidas al día</span> con moco y dolor abdominal. Coprocultivo y prueba de C. difficile negativos; la colonoscopia muestra colitis difusa. ¿Cuál es el tratamiento inicial?",
  "options": [
-  "Loperamida y seguir la inmunoterapia",
-  "Vancomicina oral por 10 días",
-  "Mesalazina oral",
-  "Prednisolona, 1 a 2 mg/kg al día"
+  "Loperamida y difenoxilato",
+  "Vancomicina oral",
+  "Infliximab intravenoso",
+  "Prednisolona oral"
  ],
  "correct": 3,
- "whyCorrect": "Es una colitis inmunomediada. La primera línea de casi todos los efectos inmunomediados es un glucocorticoide en dosis alta, 1 a 2 mg/kg al día.",
- "pearl": "Estos efectos son más frecuentes entre las semanas 12 y 16, pero pueden aparecer con la primera dosis o meses después de terminar.",
+ "whyCorrect": "Es una colitis inmunomediada. La primera línea de los efectos inmunomediados es un glucocorticoide en dosis alta, oral o parenteral, de 1 a 2 mg/kg al día.",
+ "pearl": "Estos efectos alcanzan su pico entre las semanas 12 y 16, pero pueden aparecer desde la primera dosis o incluso después de suspender.",
  "trap": "Tratarla como la diarrea habitual de la quimioterapia.",
  "cita": [
   {
-   "donde": "Oncologic emergencies and urgencies, tabla 5",
-   "texto": "First-line therapy for all irAEs is high-dose glucocorticoids (1-2 mg/kg), either oral or parenteral as clinically indicated"
+   "donde": "Oncologic emergencies and urgencies, toxicidad por inmunoterapia",
+   "texto": "Most irAEs respond to high-dose glucocorticoids (1-2 mg/kg daily), and acute management involves urgently starting therapy in consultation with the primary oncologist."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, toxicidad por inmunoterapia",
+   "texto": "Toxicities peak at 12 to 16 weeks after initiation (around the fourth dose) but have been reported to occur even after the first dose, after many months of treatment, or even after stopping treatment."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5, efectos inmunomediados",
+   "texto": "Second-line immunosuppressants for steroid-refractory patients include: ◦ Infliximab (antitumor necrosis factor-α)"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, diarrea por quimioterapia",
+   "texto": "CID contributes to physical and psychological … distress that negatively affects performance status, and aggressive prophylaxis with loperamide and diphenoxylate/atropine combinations is standard"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, toxicidad por inmunoterapia",
+   "texto": "First-line therapy for all irAEs is high-dose glucocorticoids … (1-2 mg/kg), either oral or parenteral"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: enmascara el cuadro y deja activa la causa.",
+  "No: es el manejo de la diarrea por quimioterapia, y esta colitis es inmunomediada.",
   "No: la prueba de C. difficile es negativa.",
-  "No: no es la primera línea en la colitis inmunomediada.",
-  "Correcta: frena la respuesta inmune."
+  "No: se usa cuando la colitis no responde al corticosteroide.",
+  "Correcta: el glucocorticoide en dosis alta es la primera línea."
  ]
 },
 {
@@ -13368,13 +13468,13 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Hombre de 63 años con melanoma, 10 semanas después de iniciar ipilimumab. Tiene cefalea, fatiga intensa y PA 86/50 mmHg. Sodio 126 mEq/L, potasio 4,3 mEq/L, <span class='hy'>TSH 0,1 mUI/L con T4 libre baja</span>, cortisol matutino muy bajo. ¿Cuál es el diagnóstico más probable?",
  "options": [
-  "Hipofisitis inmunomediada",
-  "Tiroiditis en fase de tirotoxicosis",
+  "Hipofisitis",
+  "Tiroiditis destructiva en fase tóxica",
   "Insuficiencia suprarrenal primaria",
   "Hipotiroidismo primario"
  ],
  "correct": 0,
- "whyCorrect": "La TSH baja con T4 baja indica una falla central. Junto con el cortisol bajo y la cefalea, corresponde a hipofisitis por el inhibidor de punto de control.",
+ "whyCorrect": "La TSH baja con T4 libre baja, sin suplencia, apoya la hipofisitis por el inhibidor de punto de control. La cefalea, la fatiga y el cortisol bajo completan el cuadro.",
  "pearl": "La crisis suprarrenal, con hipotensión e hiponatremia, necesita tratamiento de inmediato.",
  "trap": "Atribuir la fatiga y la cefalea al cáncer.",
  "cita": [
@@ -13385,14 +13485,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, tabla 5",
    "texto": "Adrenal crisis- driven hypotension and hyponatremia require emer- gent intervention"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Mild presentations include headache, fatigue, and general weakness that can be misattributed to the malignancy itself"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Central adrenal insufficiency represents a significant source of morbidity and mortality."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5, tiroiditis",
+   "texto": "Can initially present as thyrotoxicosis but ultimately manifests as hypothyroidism."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: hay falla de los ejes tiroideo y suprarrenal.",
-  "No: la T4 libre estaría alta.",
-  "No: no explica la falla tiroidea central y el potasio suele subir.",
-  "No: la TSH estaría alta."
+  "Correcta: la TSH baja con T4 libre baja y el cortisol bajo indican que fallan los ejes desde la hipófisis.",
+  "No: en la fase tóxica de la tiroiditis hay tirotoxicosis, y aquí la T4 libre está baja.",
+  "No: no explica la TSH baja con T4 libre baja.",
+  "No: no explica la TSH baja."
  ]
 },
 {
@@ -13404,26 +13516,38 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 68 años con cáncer de pulmón, 4 semanas después de la segunda dosis de pembrolizumab. Tiene disnea y síncope. El ECG muestra <span class='hy'>bloqueo auriculoventricular completo</span> y la troponina está muy elevada. Las coronarias son normales y no ha recibido antraciclinas ni radioterapia. ¿Cuál es la causa más probable?",
  "options": [
   "Miocardiopatía por quimioterapia",
-  "Metástasis pericárdica con taponamiento",
-  "Miocarditis por inhibidor de punto de control",
-  "Infarto por embolia coronaria"
+  "Embolia pulmonar submasiva",
+  "Miocarditis por inmunoterapia",
+  "Miositis por inmunoterapia"
  ],
  "correct": 2,
  "whyCorrect": "La miocarditis inmunomediada ocurre en menos del 1 %, pero puede causar falla cardíaca, taquicardia ventricular o bloqueo completo. Se inicia glucocorticoide en dosis alta de inmediato.",
- "pearl": "La miositis puede cursar también con troponina elevada: mide creatina-cinasa.",
+ "pearl": "La miositis puede cursar también con troponina alta, con mialgias, debilidad proximal y enzimas musculares elevadas.",
  "trap": "Descartar la inmunoterapia porque la paciente solo recibió dos dosis.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 5",
-   "texto": "Occurs in <1% but can present with decompensated heart failure or with highly morbid arrhythmias, including ventricular tachycardia or complete atrioventricular block"
+   "texto": "Myocarditis • Occurs in <1% but can present with decompensated heart failure or with highly morbid arrhythmias, including ventricular tachycardia or complete atrioventricular block"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, toxicidad por inmunoterapia",
+   "texto": "Most irAEs respond to high-dose glucocorticoids (1-2 mg/kg daily), and acute management involves urgently starting therapy"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Myositis presents with myalgias and proximal muscle weakness concurrent with elevations in serum muscle enzymes (creatine phosphokinase, aldolase, and, occasionally, troponins)."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, toxicidad por inmunoterapia",
+   "texto": "have been reported to occur even after the first dose"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no recibió antraciclinas ni radioterapia.",
-  "No: no explica el bloqueo completo con troponina tan alta.",
-  "Correcta: es rara y potencialmente mortal.",
-  "No: las coronarias son normales."
+  "No: no explica el bloqueo auriculoventricular completo.",
+  "Correcta: es rara, y causa falla cardíaca o arritmias graves como el bloqueo completo.",
+  "No: cursa con mialgias y debilidad proximal, y no explica el bloqueo."
  ]
 },
 {
@@ -13435,13 +13559,13 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 57 años con linfoma, 9 días después de recibir células CAR-T. Está <span class='hy'>somnoliento, con afasia y temblor</span>, y acaba de convulsionar. No tiene fiebre ni hipotensión. Tomografía, glucemia y electrolitos normales. Ya se controló la convulsión. ¿Qué tratamiento dirigido indicas?",
  "options": [
   "Tocilizumab",
-  "Dexametasona IV",
-  "Inmunoglobulina IV",
-  "Rituximab"
+  "Corticosteroide intravenoso",
+  "Solución salina hipertónica",
+  "Infliximab"
  ],
  "correct": 1,
- "whyCorrect": "Es el síndrome de neurotoxicidad asociado a células inmunitarias. Los casos graves se tratan con corticosteroide IV en dosis alta.",
- "pearl": "Puede aparecer hasta 12 semanas después de la infusión, por lo que la primera consulta puede ser en urgencias.",
+ "whyCorrect": "Es el síndrome de neurotoxicidad asociado a las células CAR-T. Los casos graves se tratan con corticosteroide IV en dosis alta.",
+ "pearl": "Puede manifestarse por primera vez hasta 12 semanas después de la infusión, por lo que la primera consulta puede ser en urgencias.",
  "trap": "Usar tocilizumab: no sirve para prevenir ni tratar la neurotoxicidad.",
  "cita": [
   {
@@ -13451,14 +13575,30 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, tabla 5",
    "texto": "Tocilizumab is not effective in preventing or managing neurotoxicity"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, terapia CAR-T",
+   "texto": "immune cell-associated neurologic syndrome (ICANS) can first manifest up to 12 weeks after infusion, with the initial workup occurring in the ED."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "ICANS manifests as confusion, dysarthria, ataxia, tremors, expressive aphasia, somnolence, memory problems, seizures, or obtundation"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5, efectos inmunomediados",
+   "texto": "Second-line immunosuppressants for steroid-refractory patients include: ◦ Infliximab (antitumor necrosis factor-α)"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 3",
+   "texto": "Although hypertonic (3%) saline or mannitol can be used emergently to create an osmotic gradient across the blood-brain barrier, the priority is alleviating the mass effect"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: trata la liberación de citocinas, no la neurotoxicidad.",
-  "Correcta: es el tratamiento de la forma grave.",
-  "No: no es el tratamiento de esta complicación.",
-  "No: no es el tratamiento de esta complicación."
+  "No: no sirve para prevenir ni tratar la neurotoxicidad.",
+  "Correcta: es el tratamiento de la neurotoxicidad grave.",
+  "No: es para la hipertensión intracraneal, y la tomografía es normal.",
+  "No: se usa en los efectos por inhibidores de punto de control que no responden al corticosteroide."
  ]
 },
 {
@@ -13469,27 +13609,39 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Mujer de 49 años, 2 días después de recibir células CAR-T. T 39,6 °C, PA 80/44 mmHg <span class='hy'>pese a líquidos, oxígeno y vasopresor</span>. Ferritina y proteína C reactiva muy altas. Está orientada. Ya recibe antibiótico empírico y los cultivos son negativos. ¿Qué agregas primero?",
  "options": [
+  "Dexametasona",
   "Infliximab",
-  "Micofenolato",
-  "Globulina antitimocítica",
-  "Tocilizumab"
+  "Tocilizumab",
+  "Micofenolato"
  ],
- "correct": 3,
- "whyCorrect": "Es un síndrome de liberación de citocinas que no cede con soporte. Se indica tocilizumab, que bloquea la interleucina 6, y luego corticosteroide si se necesita.",
- "pearl": "Se parece a la sepsis: se cubre con antibiótico mientras se descarta.",
- "trap": "Seguir solo con soporte cuando ya fracasó.",
+ "correct": 2,
+ "whyCorrect": "Es un síndrome de liberación de citocinas que no cede con soporte. Se indica primero tocilizumab, que bloquea la interleucina 6, y corticosteroide junto con él o después.",
+ "pearl": "La liberación de citocinas puede llegar al colapso hemodinámico.",
+ "trap": "Seguir solo con soporte cuando ya no es suficiente.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 5",
    "texto": "If supportive care measures are insufficient, patients first receive to- cilizumab, then corticosteroids, concurrently or sequentially"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Tocilizumab (anti-interleukin-6)"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "Hemodynamic collapse occurs in 27%-43%."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5, efectos inmunomediados",
+   "texto": "Second-line immunosuppressants for steroid-refractory patients include: ◦ Infliximab (antitumor necrosis factor-α) ◦ Mycophenolate mofetil (nucleic acid depletion)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
-  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
-  "No: se usa en efectos inmunomediados refractarios al corticosteroide.",
-  "Correcta: bloquea la vía principal del síndrome."
+  "No: el corticosteroide va después del tocilizumab o junto con él, no en su lugar.",
+  "No: se usa en los efectos por inhibidores de punto de control que no responden al corticosteroide.",
+  "Correcta: es el primer fármaco cuando el soporte no basta.",
+  "No: se usa en los efectos por inhibidores de punto de control que no responden al corticosteroide."
  ]
 },
 {
@@ -13498,29 +13650,37 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Encefalopatía durante terapia antiangiogénica",
  "difficulty": "dificil",
  "src": "ca_urgonco22",
- "vignette": "Mujer de 61 años con cáncer de colon tratada con <span class='hy'>bevacizumab</span>. Presenta cefalea, visión borrosa, confusión y una convulsión. PA 208/118 mmHg. La tomografía no muestra hemorragia. La resonancia muestra <span class='hy'>edema parietooccipital bilateral</span> en T2. ¿Cuál es el diagnóstico?",
+ "vignette": "Mujer de 61 años con cáncer de colon tratada con <span class='hy'>bevacizumab</span>. Presenta cefalea, visión borrosa, confusión y una convulsión. PA 208/118 mmHg. La tomografía no muestra hemorragia. La resonancia muestra <span class='hy'>edema parietooccipital bilateral</span> en T2, sin masas. ¿Cuál es el diagnóstico?",
  "options": [
   "Encefalopatía posterior reversible",
-  "Metástasis cerebrales múltiples",
-  "Trombosis de senos venosos",
-  "Encefalitis herpética"
+  "Metástasis cerebrales con edema",
+  "Hemorragia por antiangiogénico",
+  "Infarto de circulación posterior"
  ],
  "correct": 0,
  "whyCorrect": "El edema vasogénico parietooccipital bilateral en una paciente con antiangiogénico e hipertensión es típico del síndrome de encefalopatía posterior reversible.",
- "pearl": "No tiene un tratamiento específico: el manejo es de soporte, con control de la presión.",
+ "pearl": "No tiene un tratamiento específico: el manejo suele ser de soporte.",
  "trap": "Quedarse con la tomografía normal y no pedir la resonancia.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 5",
    "texto": "an MRI should be obtained to evaluate for vasogenic edema in the parieto- occipital region bilaterally on T2- weighted images, which is diagnostic"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 5",
+   "texto": "There is no specific treatment for PRES, and care is usually supportive."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, terapias dirigidas",
+   "texto": "Antiangiogenic drugs can also trigger … encephalopathy syndrome (PRES)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: el fármaco, la presión y la imagen coinciden.",
-  "No: se verían lesiones focales, no edema bilateral simétrico.",
-  "No: suele causar infartos o hemorragias de distribución venosa.",
-  "No: afecta sobre todo los lóbulos temporales."
+  "Correcta: coinciden el antiangiogénico, la hipertensión y la imagen.",
+  "No: la resonancia no muestra masas.",
+  "No: la tomografía no muestra sangrado.",
+  "No: el edema parietooccipital bilateral descrito es diagnóstico de encefalopatía posterior reversible."
  ]
 },
 {
@@ -13533,24 +13693,36 @@ MP_CONTENIDO.agregar({
  "options": [
   "Neumonía bacteriana",
   "Linfangitis carcinomatosa",
-  "Edema pulmonar cardiogénico",
+  "Miocardiopatía por radioterapia",
   "Neumonitis por radiación"
  ],
  "correct": 3,
  "whyCorrect": "Aparece entre 3 y 12 semanas después de terminar la radioterapia, con tos seca, disnea y febrícula. Es un diagnóstico de exclusión.",
- "pearl": "Se trata con corticosteroide en descenso lento y oxígeno si lo necesita.",
+ "pearl": "Se trata con corticosteroide en descenso lento y optimizando la oxigenación.",
  "trap": "Formular varios antibióticos sin mirar la fecha ni el campo de la radioterapia.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, tabla 4",
    "texto": "Radiation pneumonitis is a diagnosis of exclusion that typically presents 3- 12 wks after completion of radiotherapy"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 4",
+   "texto": "Initiation of a slow steroid taper and optimization of oxygenation."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, tabla 4",
+   "texto": "Characterized by a low-grade fever, shortness of breath, nonproductive cough, crackles on physical examination."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, cardiotoxicidad",
+   "texto": "Cardiomyopathy as a consequence of cardiac myofibril dropout … from a broad range of cytotoxic chemotherapies … and external- beam radiotherapy to the chest, each in a dose- dependent fashion usually after a latency period of ≥1 year after therapy"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: los estudios son negativos y el patrón sigue el campo irradiado.",
-  "No: no se limita al campo de radiación.",
-  "No: no respeta los bordes del campo irradiado.",
+  "No: los cultivos son negativos y las opacidades siguen el campo irradiado.",
+  "No: las opacidades se limitan al campo irradiado.",
+  "No: la miocardiopatía por radiación suele aparecer al menos 1 año después.",
   "Correcta: coinciden el tiempo, la clínica y la imagen."
  ]
 },
@@ -13562,15 +13734,15 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Hombre de 52 años con cáncer de páncreas que toma <span class='hy'>morfina oral, 120 mg al día</span>. Consulta por una crisis de dolor intenso. Función renal normal. Equivalencia: 10 mg IV de morfina equivalen a 30 mg orales. ¿Cuál es la dosis inicial de rescate de morfina IV?",
  "options": [
-  "1 mg",
+  "2 mg",
   "4 mg",
   "12 mg",
   "40 mg"
  ],
  "correct": 1,
- "whyCorrect": "Los 120 mg orales equivalen a 40 mg IV al día. El rescate inicial es el 10 % de la dosis diaria total: 4 mg IV.",
+ "whyCorrect": "La dosis oral del día se convierte primero a vía venosa con la equivalencia dada. El rescate inicial es el 10 % de ese total: 4 mg IV.",
  "pearl": "En el adulto mayor se usa el 5 %. Si el dolor sigue, la dosis IV se puede repetir a los 15 minutos.",
- "trap": "Calcular el 10 % sobre la dosis oral y darlo por vía IV: serían 12 mg, el triple.",
+ "trap": "Calcular el 10 % sobre la dosis oral y darlo por vía IV: sería el triple.",
  "cita": [
   {
    "donde": "Oncologic emergencies and urgencies, manejo del dolor",
@@ -13579,12 +13751,16 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, tabla 6",
    "texto": "Morphine 10 mg 30 mg"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, manejo del dolor",
+   "texto": "Redosing should be conducted if the pain is still not adequately managed at the expected peak pharmacokinetic concentration (15 minutes for … intravenous opioids"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es una dosis insuficiente.",
-  "Correcta: es el 10 % de 40 mg IV.",
+  "No: es el 5 %, que se usa en el adulto mayor.",
+  "Correcta: es el 10 % de la dosis diaria ya pasada a vía venosa.",
   "No: olvida convertir de oral a IV.",
   "No: es la dosis equivalente de todo el día."
  ]
@@ -13595,14 +13771,14 @@ MP_CONTENIDO.agregar({
  "topic": "Oncología · Dolor por cáncer: depresión respiratoria por opioide",
  "difficulty": "dificil",
  "src": "ca_urgonco22",
- "vignette": "Mujer de 70 años con metástasis óseas y uso crónico de morfina. Tras un aumento de dosis está somnolienta, <span class='hy'>con FR 6 rpm</span> y saturación de 87 %, con pulso firme. Ya recibe oxígeno y ventilación asistida. ¿Cómo administras la naloxona?",
+ "vignette": "Mujer de 70 años con metástasis óseas y uso crónico de morfina. Tras un aumento de dosis está somnolienta, <span class='hy'>con FR 6 rpm</span> y saturación de 87 %, con pulso firme. Ya recibe oxígeno y ventilación asistida. ¿Cómo das la naloxona?",
  "options": [
-  "2 mg IV en bolo, repetidos cada 2 minutos",
-  "0,4 mg IV en bolo único",
-  "0,04 mg IV cada 5 minutos, hasta que respire bien",
-  "No darla, por el riesgo de dolor"
+  "Dosis repetidas de 0,04 mg",
+  "Bolo de 0,4 mg",
+  "Bolo de 2 mg",
+  "Infusión continua desde el inicio"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "Se diluyen 0,4 mg en 10 mL de solución salina y se da 1 mL, es decir 0,04 mg, cada 5 minutos. La meta es recuperar la respiración sin quitar toda la analgesia.",
  "pearl": "Revisa la función renal: la morfina se evita en la lesión renal aguda.",
  "trap": "Revertir por completo el opioide y provocar una crisis de dolor incontrolable.",
@@ -13610,14 +13786,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Oncologic emergencies and urgencies, manejo del dolor",
    "texto": "1 mL of low- dose nalox- one (0.4 mg naloxone in 10 mL normal saline) is admin- istered every 5 minutes until a satisfactory respiratory rate is restored"
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, manejo del dolor",
+   "texto": "More aggressive treatment with naloxone may cause a traumatic return of severe, uncontrollable pain."
+  },
+  {
+   "donde": "Oncologic emergencies and urgencies, manejo del dolor",
+   "texto": "Morphine should be generally avoided in patients with an acute kidney injury."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: puede provocar un dolor grave e incontrolable.",
-  "No: es diez veces la dosis inicial recomendada en este contexto.",
-  "Correcta: es la titulación con dosis bajas.",
-  "No: la depresión respiratoria amenaza la vida."
+  "Correcta: se titula hasta recuperar la respiración sin quitar toda la analgesia.",
+  "No: un tratamiento más agresivo puede devolver un dolor intenso e incontrolable.",
+  "No: es aún más agresivo y puede desencadenar dolor incontrolable.",
+  "No: la dosis inicial se titula hasta lograr una respiración satisfactoria."
  ]
 },
 {
@@ -26277,32 +26461,56 @@ MP_CONTENIDO.agregar({
 {
  "id": "mi-c717",
  "tipo": "diagnostico",
- "topic": "Neurología · Enfermedad de Parkinson: síntomas previos",
+ "topic": "Neurología · Parkinson: síntomas no motores previos",
  "difficulty": "dificil",
  "src": "nejm_parkinson24",
- "vignette": "Hombre de 66 años con temblor de reposo y lentitud en la mano derecha. La esposa cuenta que desde hace 9 años él <span class='hy'>grita y da golpes dormido</span>. ¿Qué trastorno del sueño precede a esta enfermedad?",
+ "vignette": "Hombre de 66 años, aún sin tratamiento, con temblor de reposo y lentitud en la mano derecha. La esposa cuenta que desde hace 9 años él <span class='hy'>grita y da golpes dormido</span>. Además de este trastorno del sueño, ¿qué otro dato de su historia es propio de la fase anterior a los síntomas motores?",
  "options": [
-  "Trastorno de conducta del sueño REM",
-  "Síndrome de piernas inquietas",
-  "Apnea obstructiva del sueño",
-  "Terrores nocturnos"
+  "Pérdida del olfato",
+  "Alucinaciones visuales",
+  "Juego compulsivo",
+  "Caídas repetidas"
  ],
  "correct": 0,
- "whyCorrect": "En este trastorno se pierde la atonía normal del sueño REM y la persona actúa sus sueños. Puede aparecer años antes de los síntomas motores.",
- "pearl": "La pérdida del olfato y el estreñimiento también suelen aparecer antes.",
+ "whyCorrect": "La pérdida del olfato y el trastorno de conducta del sueño REM, en el que se pierde la atonía normal y la persona manotea, a menudo preceden a los síntomas motores por muchos años.",
+ "pearl": "La disfunción autonómica, como el estreñimiento, también suele aparecer antes, a menudo por décadas.",
  "trap": "Tomar los síntomas no motores como algo ajeno a la enfermedad.",
  "cita": [
   {
-   "donde": "NEJM 2024, enfermedad de Parkinson, Definición",
-   "texto": "often predate the onset of motor symptoms by many years"
+   "donde": "Parkinson's disease (NEJM), síntomas no motores",
+   "texto": "Nonmotor symptoms — particularly hyposmia and rapid-eye-movement (REM) sleep behavior disorder, which is characterized by loss of normal atony during REM sleep and limb movements that simulate running or flailing — often predate the onset of motor symptoms by many years"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas no motores",
+   "texto": "autonomic dysfunction (constipation, urogenital disorders, and orthostatic hypotension)"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), curso natural",
+   "texto": "Nonmotor symptoms, including hyposmia, autonomic dysfunction, and REM sleep behavior disorder, precede motor and cognitive dysfunction in most people with Parkinson’s disease, often by decades."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), curso natural",
+   "texto": "Eventually, bilateral bradykinesia, rigidity, tremor, and gait and balance disorders lead to functional impairment and loss of independence"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "development or worsening of hallucinations or behavioral problems"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Dopamine agonists are currently used less commonly than in the past because of their unfavorable side-effect profile; side effects include dose-dependent … nausea, somnolence, sleep attacks, impulse-control disorders, and peripheral edema."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), curso natural",
+   "texto": "The allied entity of dementia with Lewy bodies has predominantly cognitive and psychiatric features, such as visual hallucinations"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es una manifestación previa característica.",
-  "No: causa necesidad de mover las piernas al reposar.",
-  "No: causa ronquido y pausas, no conductas de sueños.",
-  "No: son propios de la infancia y del sueño no REM."
+  "Correcta: la hiposmia suele preceder a los síntomas motores por muchos años.",
+  "No: pueden aparecer con la levodopa y son propias de la demencia con cuerpos de Lewy.",
+  "No: los trastornos del control de impulsos son efecto de los agonistas dopaminérgicos.",
+  "No: la alteración de la marcha y el equilibrio aparece al avanzar la enfermedad."
  ]
 },
 {
@@ -26313,27 +26521,43 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Mujer de 71 años con temblor de manos. El examen no permite distinguir entre <span class='hy'>temblor esencial y enfermedad de Parkinson</span>. ¿Qué estudio ayuda a diferenciarlos?",
  "options": [
-  "Resonancia cerebral simple y contrastada",
-  "Electroencefalograma",
-  "SPECT del transportador de dopamina",
-  "Electromiografía de las manos"
+  "Resonancia magnética cerebral con contraste",
+  "Estudio genético de la variante LRRK2",
+  "SPECT con ioflupano",
+  "Polisomnografía"
  ],
  "correct": 2,
- "whyCorrect": "El SPECT con ioflupano muestra el sistema de dopamina del estriado. Está alterado en Parkinson y normal en el temblor esencial.",
- "pearl": "La resonancia es útil para buscar otros parkinsonismos, como la parálisis supranuclear progresiva.",
- "trap": "Pedir imagen a todos: el diagnóstico es clínico en la mayoría.",
+ "whyCorrect": "El SPECT con ioflupano muestra el sistema de dopamina del estriado y puede diferenciar la enfermedad de Parkinson del temblor esencial, con sensibilidad y especificidad de 90 % o más.",
+ "pearl": "La resonancia es útil para reconocer otros parkinsonismos, como la parálisis supranuclear progresiva o la atrofia multisistémica.",
+ "trap": "Creer que una imagen confirma la enfermedad: los criterios son clínicos y la imagen los complementa.",
  "cita": [
   {
-   "donde": "NEJM 2024, enfermedad de Parkinson, Diagnóstico",
-   "texto": "The sensitivity and specificity of 123I-io flu-"
+   "donde": "Parkinson's disease (NEJM), diagnóstico",
+   "texto": "Although no imaging technique can confirm the diagnosis of Parkinson’s disease, visualization of the striatal dopamine system (mainly with the use of 123I-ioflupane single-photon-emission computed tomography [SPECT] or 18F-labeled fluorodopa positron-emission tomography) can differentiate between Parkinson’s disease and disorders such as essential tremor."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), diagnóstico",
+   "texto": "The sensitivity and specificity of 123I-ioflupane SPECT imaging are 90% or higher"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), diagnóstico",
+   "texto": "These criteria rely on clinical features and are supplemented by special imaging techniques."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), diagnóstico",
+   "texto": "Magnetic resonance imaging (MRI) of the brain can identify changes in basal ganglia or infratentorial structures that are characteristic of other neurodegenerative disorders involving parkinsonism but distinct from Parkinson’s disease, such as progressive supranuclear palsy13 and multiple-system atrophy."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), genética",
+   "texto": "variants in LRRK2 (present in approximately 1 to 2% of all cases and up to 40% of familial cases)"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: suele ser normal en ambos.",
-  "No: no evalúa la vía de la dopamina.",
-  "Correcta: evalúa la vía nigroestriada.",
-  "No: mide el temblor, pero no la vía de la dopamina."
+  "No: la resonancia sirve para reconocer otros parkinsonismos, como la parálisis supranuclear.",
+  "No: la variante está en cerca del 1 a 2 % de los casos.",
+  "Correcta: muestra el sistema de dopamina del estriado y diferencia ambos cuadros.",
+  "No: estudia el sueño; la imagen de la dopamina es la que diferencia ambos temblores."
  ]
 },
 {
@@ -26350,20 +26574,24 @@ MP_CONTENIDO.agregar({
   "Quetiapina"
  ],
  "correct": 3,
- "whyCorrect": "Los antipsicóticos que bloquean el receptor D2 empeoran el parkinsonismo. Se usan quetiapina, clozapina o pimavanserina.",
- "pearl": "La clozapina exige control de neutrófilos.",
+ "whyCorrect": "Otros antipsicóticos que bloquean el receptor D2 empeoran el parkinsonismo y no se usan. Las opciones son quetiapina, clozapina o pimavanserina.",
+ "pearl": "Las otras opciones son la clozapina y la pimavanserina.",
  "trap": "Dar haloperidol por ser el fármaco habitual en urgencias.",
  "cita": [
   {
-   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
-   "texto": "pimavanserin49 or with atypical antipsychotic med- ications (clozapine or quetiapine)"
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Psychiatric symptoms of hallucinations and delusions can be treated with pimavanserin … or with atypical antipsychotic medications (clozapine or quetiapine)."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Other dopamine D2 receptor–blocking antipsychotic agents are not used because they can worsen parkinsonism."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: bloquea D2 y empeora la rigidez.",
-  "No: bloquea D2 y empeora los síntomas motores.",
-  "No: empeora los síntomas motores.",
+  "No: bloquea el receptor D2 y puede empeorar el parkinsonismo.",
+  "No: bloquea el receptor D2 y puede empeorar el parkinsonismo.",
+  "No: es de los antipsicóticos bloqueadores D2 que no se usan en esta enfermedad.",
   "Correcta: es una de las opciones aceptadas."
  ]
 },
@@ -26377,25 +26605,45 @@ MP_CONTENIDO.agregar({
  "options": [
   "Trihexifenidilo",
   "Estimulación cerebral profunda",
-  "Suspender la levodopa por 2 semanas",
-  "Rivastigmina en parche"
+  "Talamotomía por ultrasonido focalizado",
+  "Palidotomía con sonda térmica"
  ],
  "correct": 1,
  "whyCorrect": "La estimulación cerebral profunda está indicada si las fluctuaciones no se controlan con fármacos. Aumenta el tiempo «on» entre 3 y 4 horas al día.",
  "pearl": "No suele mejorar el equilibrio, la marcha congelada ni la cognición.",
- "trap": "Ofrecerla para tratar demencia o caídas.",
+ "trap": "Ofrecer la estimulación profunda para tratar la demencia o la pérdida del equilibrio.",
  "cita": [
   {
-   "donde": "NEJM 2024, enfermedad de Parkinson, Tratamiento quirúrgico",
-   "texto": "motor fluctuations that are poorly controlled by medication"
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Most patients undergoing DBS therapy have motor fluctuations that are poorly controlled by medication, which justifies performing the procedure."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "DBS improves the quality of life and alleviates motor fluctuations (average increase in “on” time, 3 to 4 hours a day) and symptoms that occur in the absence of medication"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Most nonmotor symptoms of Parkinson’s disease (cognitive impairment, mood changes, apathy, and autonomic symptoms) and some motor symptoms (impaired balance and freezing of gait) typically do not improve with the use of DBS"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Older techniques involving direct lesioning with a heated probe (unilateral thalamotomy or pallidotomy) are now used only in rare cases."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "is increasingly being used to treat tremor in patients with Parkinson’s disease, but this approach may have a limited benefit over time and does not treat other symptoms of Parkinson’s disease."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se usa para temblor y puede afectar la cognición.",
-  "Correcta: reduce las fluctuaciones y las discinesias.",
-  "No: empeora los síntomas motores y es riesgoso.",
-  "No: se usa en la demencia por Parkinson."
+  "No: va dirigido al temblor y puede empeorar la cognición en adultos mayores.",
+  "Correcta: se indica cuando los fármacos controlan mal las fluctuaciones.",
+  "No: se dirige al temblor y no trata los demás síntomas.",
+  "No: las técnicas de lesión con sonda caliente se usan solo en casos raros."
  ]
 },
 {
@@ -26407,26 +26655,38 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 76 años con Parkinson desde hace 11 años y <span class='hy'>deterioro cognitivo que ya limita sus actividades</span>. Se descartaron causas reversibles. ¿Qué fármaco tiene mejor respaldo?",
  "options": [
   "Rivastigmina",
-  "Trihexifenidilo",
+  "Rasagilina",
   "Memantina",
-  "Selegilina"
+  "Donepezilo"
  ],
  "correct": 0,
  "whyCorrect": "La rivastigmina es la única clasificada como clínicamente útil para la demencia de esta enfermedad.",
- "pearl": "El beneficio es modesto. También conviene retirar los anticolinérgicos.",
+ "pearl": "La respuesta es modesta. Los anticolinérgicos pueden empeorar la cognición en los adultos mayores.",
  "trap": "Mantener anticolinérgicos para el temblor en una persona con demencia.",
  "cita": [
   {
-   "donde": "NEJM 2024, enfermedad de Parkinson, Síntomas no motores",
-   "texto": "only rivastigmine is classified as clinically useful"
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Parkinson’s disease–related dementia may decrease modestly in response to treatment with acetylcholinesterase inhibitors or memantine, but only rivastigmine is classified as clinically useful"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors, or MAO-B"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 1",
+   "texto": "MAO-B inhibitor … Selegiline … Rasagiline"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es la de mejor respaldo.",
-  "No: es anticolinérgico y empeora la cognición.",
-  "No: su evidencia es menor en esta demencia.",
-  "No: se usa para síntomas motores."
+  "Correcta: es la única clasificada como clínicamente útil en esta demencia.",
+  "No: se usa para los síntomas motores, no para la cognición.",
+  "No: la clasificación de utilidad clínica es para la rivastigmina, no para la memantina.",
+  "No: es de la misma clase, pero la utilidad clínica reconocida es la de la rivastigmina."
  ]
 },
 {
@@ -27465,26 +27725,50 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 52 años con diabetes tipo 2 e hígado graso en la ecografía. No tiene ictericia ni ascitis. <span class='hy'>Quieres saber su riesgo de fibrosis avanzada</span>. ¿Qué haces primero?",
  "options": [
   "Biopsia hepática percutánea",
-  "Calcular el índice FIB-4",
-  "Medir la presión portal por cateterismo",
-  "Tomografía de abdomen con contraste"
+  "Cálculo del índice FIB-4",
+  "Elastografía transitoria",
+  "Elastografía por resonancia"
  ],
  "correct": 1,
- "whyCorrect": "El FIB-4 usa edad, AST, ALT y plaquetas. Si está elevado, sigue la elastografía.",
- "pearl": "Un FIB-4 menor de 1,3 hace poco probable la fibrosis avanzada. En mayores de 65 años el límite es 2,0.",
+ "whyCorrect": "El FIB-4 usa la edad, la AST, la ALT y las plaquetas. Si está elevado, sigue la elastografía.",
+ "pearl": "Un FIB-4 menor de 1,30 ofrece una baja probabilidad de fibrosis avanzada. En mayores de 65 años el límite bajo es 2,0.",
  "trap": "Pedir biopsia a todo paciente con sospecha de cirrosis.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, figura 2",
-   "texto": "Determine Fibrosis-4 Index (FIB-4) score"
+   "donde": "Cirrhosis (JAMA), figura 2",
+   "texto": "it is recommended to stratify risk for all using the FIB-4 followed by elastography for at-risk patients."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "Biopsy is reserved for patients with noninvasive testing that is inconclusive or technically inadequate or when the underlying chronic liver disease is unclear."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "The fibrosis-4 index (FIB-4; age, alanine aminotransferase, aspartate aminotransferase, platelet count) is a widely accepted risk-stratification tool"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "Additional testing is needed in the setting of an elevated FIB-4 score"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "classifies scores as low (<1.30)"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "for patients older than 65 years, the lower risk threshold is 2.0"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "cost and access limit widespread use of magnetic resonance elastography."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se deja para casos dudosos o sin causa clara.",
-  "Correcta: es un cálculo simple para separar el riesgo.",
-  "No: es invasivo y se hace en centros especializados.",
-  "No: no mide la fibrosis."
+  "No: se reserva para pruebas no invasivas no concluyentes o causa incierta.",
+  "Correcta: es el primer paso para estratificar el riesgo.",
+  "No: la elastografía sigue a un FIB-4 elevado.",
+  "No: su acceso es limitado por costo y la elastografía va después del FIB-4."
  ]
 },
 {
@@ -27495,27 +27779,35 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer de 60 años con hepatitis C. El FIB-4 es de 3,1. Se le hace elastografía transitoria. ¿Desde qué <span class='hy'>rigidez hepática</span> se puede confirmar la cirrosis en la mayoría de los casos?",
  "options": [
-  "5 kPa",
   "8 kPa",
-  "15 kPa",
-  "40 kPa"
+  "10 kPa",
+  "12 kPa",
+  "15 kPa"
  ],
- "correct": 2,
+ "correct": 3,
  "whyCorrect": "Una rigidez de 15 kPa o más suele confirmar cirrosis.",
- "pearl": "La inflamación hepática intensa y la congestión por falla cardíaca pueden dar un valor alto falso.",
- "trap": "Confundir el corte de la elastografía transitoria con el de la resonancia, que es más bajo.",
+ "pearl": "La inflamación hepática y la congestión venosa por falla cardíaca pueden dar un valor alto falso.",
+ "trap": "Dar por confirmada la cirrosis con un valor de riesgo intermedio.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, resumen",
+   "donde": "Cirrhosis (JAMA), resumen",
    "texto": "can typically confirm cirrhosis at levels of 15 kPa or greater"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), figura 3",
+   "texto": "Ten to 19 kPa denotes intermediate risk, 15 kPa is the threshold for assuming cirrhosis, 20 kPa is high risk, and 25 kPa is highest risk and assumes clinical portal hypertension."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "Liver inflammation (ie, alanine aminotransferase >120 IU/L68) and central venous congestion from heart failure can also increase liver stiffness, generating false-positives from elastography."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es un valor normal en esta técnica.",
-  "No: puede indicar algo de fibrosis, pero no confirma cirrosis.",
-  "Correcta: es el umbral de confirmación.",
-  "No: es un valor muy superior al umbral."
+  "No: está por debajo del rango de riesgo intermedio.",
+  "No: es riesgo intermedio, por debajo del umbral de confirmación.",
+  "No: sigue siendo riesgo intermedio, por debajo del umbral.",
+  "Correcta: es el umbral para asumir cirrosis."
  ]
 },
 {
@@ -27526,27 +27818,47 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Hombre de 55 años con cirrosis compensada. La elastografía transitoria muestra <span class='hy'>16 kPa y las plaquetas son de 190.000/μl</span>. ¿Qué haces con la endoscopia para buscar várices?",
  "options": [
-  "Hacerla en las próximas 24 horas",
-  "Hacerla ahora y repetirla cada 6 meses",
-  "Ligar várices de forma preventiva",
-  "Aplazarla y seguir sin endoscopia"
+  "Hacer endoscopia y repetirla cada año",
+  "Hacer endoscopia y repetirla cada 3 años",
+  "Aplazar la endoscopia e iniciar carvedilol",
+  "Aplazar la endoscopia, sin carvedilol"
  ],
  "correct": 3,
- "whyCorrect": "Con rigidez menor de 20 kPa y plaquetas mayores de 150.000/μl, el riesgo de várices grandes es muy bajo.",
- "pearl": "Con 25 kPa o más, la hipertensión portal es probable y se considera un betabloqueador no selectivo.",
+ "whyCorrect": "Con rigidez menor de 20 kPa y plaquetas mayores de 150.000/μl, la endoscopia se puede aplazar: en ese grupo se escaparon muy pocas várices de alto riesgo.",
+ "pearl": "Con una rigidez mayor de 25 kPa se considera un betabloqueador no selectivo.",
  "trap": "Hacer endoscopia a todos sin mirar plaquetas y rigidez.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, Hipertensión portal",
-   "texto": "platelet count greater than 150 × 109/L provided a negative likelihood ratio of 0.09"
+   "donde": "Cirrhosis (JAMA), figura 2",
+   "texto": "Screen for varices with endoscopy or defer if VCTE result is <20 kPa and platelet count is >150 x 109/L"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), várices e hipertensión portal",
+   "texto": "LSM less than 20 kPa and platelet count greater than 150 × 109/L provided a negative likelihood ratio of 0.09"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), várices e hipertensión portal",
+   "texto": "only 2.2% of high-risk varices were missed if endoscopy was not performed."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), várices e hipertensión portal",
+   "texto": "every year if decompensated or every 2 to 3 years if compensated"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), figura 2",
+   "texto": "Initiate nonselective β-blockers (eg, carvedilol) if varices are found"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), figura 2",
+   "texto": "Consider nonselective β-blockers if VCTE result is >25 kPa"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ese plazo es para el sangrado agudo.",
-  "No: es una frecuencia excesiva.",
-  "No: no se ligan várices sin haberlas visto.",
-  "Correcta: ambos valores indican riesgo muy bajo."
+  "No: la frecuencia anual es la de la cirrosis descompensada.",
+  "No: las pruebas no invasivas permiten evitarla en este caso.",
+  "No: el betabloqueador se considera con más de 25 kPa o si hay várices.",
+  "Correcta: con estos valores el riesgo de várices de alto riesgo es muy bajo."
  ]
 },
 {
@@ -27557,27 +27869,35 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer de 58 años con cirrosis. La endoscopia muestra <span class='hy'>várices esofágicas grandes que no han sangrado</span>. PA 124/76 mmHg y FC 78. No tiene asma. ¿Qué fármaco prefieres para prevenir el sangrado?",
  "options": [
-  "Metoprolol",
+  "Propranolol",
   "Carvedilol",
-  "Octreotida subcutánea",
-  "Omeprazol"
+  "Octreotida",
+  "Terlipresina"
  ],
  "correct": 1,
- "whyCorrect": "El carvedilol es el betabloqueador preferido. También reduce la resistencia dentro del hígado por su efecto alfa.",
- "pearl": "La dosis óptima es 12,5 mg al día. El propranolol es la alternativa.",
- "trap": "Usar un betabloqueador cardioselectivo, que no reduce bien el flujo esplácnico.",
+ "whyCorrect": "Con várices grandes se prefiere el carvedilol a otros betabloqueadores. Por su efecto alfa también reduce la resistencia dentro del hígado.",
+ "pearl": "La dosis óptima de carvedilol es 12,5 mg al día.",
+ "trap": "Elegir un vasoactivo intravenoso cuando las várices no han sangrado.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, Várices",
-   "texto": "If large varices are encountered oncarvedilol (optimally dosed at 12.5 mg daily) is pre-"
+   "donde": "Cirrhosis (JAMA), várices e hipertensión portal",
+   "texto": "carvedilol (optimally dosed at 12.5 mg daily) is preferred to other β-blockers"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), várices e hipertensión portal",
+   "texto": "carvedilol also reduces intrahepatic resistance."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 2",
+   "texto": "Intravenous octreotide/ terlipressin"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es selectivo y no baja bien la presión portal.",
+  "No: con várices grandes se prefiere el carvedilol.",
   "Correcta: es el preferido con várices grandes.",
   "No: se usa por vía intravenosa en el sangrado activo.",
-  "No: no reduce la presión portal."
+  "No: en las várices se usa en el sangrado activo."
  ]
 },
 {
@@ -27586,29 +27906,41 @@ MP_CONTENIDO.agregar({
  "topic": "Hepatología · Cirrosis: ascitis de inicio reciente",
  "difficulty": "dificil",
  "src": "jama_cirrosis",
- "vignette": "Hombre de 61 años con cirrosis por alcohol y ascitis moderada nueva. Creatinina de 0,8 mg/dl, sodio de 137 y potasio de 4,1 mmol/l. <span class='hy'>La paracentesis descarta infección</span>. ¿Qué diuréticos inicias?",
+ "vignette": "Hombre de 61 años con cirrosis por alcohol y ascitis moderada <span class='hy'>que reapareció</span>. Creatinina de 0,8 mg/dl, sodio de 137 y potasio de 4,1 mmol/l. <span class='hy'>La paracentesis descarta infección</span>. ¿Qué diuréticos inicias?",
  "options": [
-  "Espironolactona y furosemida",
-  "Furosemida sola en dosis alta",
-  "Hidroclorotiazida sola",
-  "Acetazolamida y furosemida"
+  "Espironolactona y furosemida si no responde",
+  "Espironolactona y furosemida desde el inicio",
+  "Furosemida y espironolactona si no responde",
+  "Furosemida sola desde el inicio"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "La combinación de antagonista de aldosterona y diurético de asa resolvió la ascitis en más pacientes que el inicio secuencial, con menos hiperpotasemia.",
  "pearl": "Se recomienda limitar el sodio a menos de 2 g al día, sin descuidar las calorías y la proteína.",
- "trap": "Empezar solo con furosemida, como en la falla cardíaca.",
+ "trap": "Tratar la ascitis que reaparece con un solo diurético.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, resumen",
-   "texto": "combination aldosterone antagonist and loop diuretics were more likely to resolve ascites"
+   "donde": "Cirrhosis (JAMA), resumen",
+   "texto": "Compared with sequential initiation, combination aldosterone antagonist and loop diuretics were more likely to resolve ascites (76% vs 56%) with lower rates of hyperkalemia (4% vs 18%)."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), resumen",
+   "texto": "First-line therapies include carvedilol or propranolol to prevent variceal bleeding, lactulose for hepatic encephalopathy, combination aldosterone antagonists and loop diuretics for ascites"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "Sodium restriction (<2 g/d) is recommended because greater intake may be associated with worse ascites."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "many patients who successfully restrict sodium do not meet daily calorie and protein goals."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es más eficaz y equilibra el potasio.",
-  "No: no actúa sobre la aldosterona, que está elevada.",
-  "No: no es un tratamiento de la ascitis.",
-  "No: no es la combinación recomendada."
+  "No: el inicio secuencial resolvió menos la ascitis y dio más hiperpotasemia.",
+  "Correcta: es la primera línea y resolvió más la ascitis.",
+  "No: la primera línea combina ambos diuréticos desde el inicio.",
+  "No: la primera línea es la combinación, no un diurético de asa solo."
  ]
 },
 {
@@ -27619,27 +27951,43 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer de 56 años con cirrosis, sin encefalopatía. Necesita <span class='hy'>paracentesis cada 10 días a pesar de diuréticos en dosis óptimas</span>. La función cardíaca es normal. ¿Qué paso sigue?",
  "options": [
-  "Duplicar la furosemida",
-  "Restringir líquidos a 500 ml al día",
-  "Remitir para evaluar una derivación TIPS",
-  "Antibiótico profiláctico y control en 6 meses"
+  "Infusiones semanales de albúmina",
+  "Restricción de líquidos",
+  "Derivación portosistémica (TIPS)",
+  "Seguir con paracentesis cada 10 días"
  ],
  "correct": 2,
  "whyCorrect": "Las paracentesis repetidas, a pesar de ajustar los diuréticos, deben llevar a evaluar una derivación portosistémica (TIPS).",
  "pearl": "La TIPS reduce la recurrencia de la ascitis y la mortalidad a 2 años, pero aumenta la encefalopatía.",
- "trap": "Seguir subiendo el diurético hasta causar daño renal.",
+ "trap": "Repetir paracentesis de forma indefinida sin remitir para una TIPS.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, Ascitis",
-   "texto": "should prompt referral for"
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "Multiple paracenteses, despite attempts to optimize diuretic dosage, should prompt referral for TIPS."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "Paracentesis is associated with temporary relief for patients with symptomatic ascites."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "TIPS was associated with reduced risk of recurrent ascites (42% vs 89%) and reduced 2-year mortality (51% vs 65%), but more hepatic encephalopathy episodes per year"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), hiponatremia",
+   "texto": "fluid restriction is reserved for patients with levels less than 125 mmol/L despite optimization."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "albumin infusion is not yet recommended for clinical care."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ya recibe dosis óptimas y puede dañar el riñón.",
-  "No: la restricción se reserva para sodio menor de 125 mmol/l.",
-  "Correcta: reduce la ascitis recurrente.",
-  "No: no resuelve la ascitis refractaria."
+  "No: la infusión semanal aún no se recomienda en la práctica.",
+  "No: se reserva para sodio menor de 125 mmol/l.",
+  "Correcta: las paracentesis repetidas obligan a remitir para TIPS.",
+  "No: la paracentesis solo alivia de forma temporal."
  ]
 },
 {
@@ -27650,27 +27998,43 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Hombre de 63 años con cirrosis y peritonitis bacteriana espontánea adquirida en la comunidad. Ya inició ceftriaxona. ¿Qué <span class='hy'>tratamiento adicional reduce el daño renal y la mortalidad</span>?",
  "options": [
-  "Furosemida intravenosa",
   "Albúmina intravenosa",
-  "Dopamina en dosis baja",
-  "Solución salina hipertónica"
+  "Terlipresina intravenosa",
+  "Norepinefrina intravenosa",
+  "Rifaximina oral"
  ],
- "correct": 1,
- "whyCorrect": "Se administra albúmina 1,5 g/kg el primer día. Redujo el daño renal y la mortalidad a 3 meses.",
- "pearl": "Se vigila la aparición de edema pulmonar durante la infusión.",
+ "correct": 0,
+ "whyCorrect": "Se administra albúmina intravenosa junto con el antibiótico. Frente al antibiótico solo, redujo el daño renal y la mortalidad a 3 meses.",
+ "pearl": "La albúmina puede aumentar el riesgo de edema pulmonar: hay que vigilarlo.",
  "trap": "Dar solo el antibiótico y olvidar la protección renal.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, tabla 2",
-   "texto": "reduces 3-mo mortality in RCT of 126 patients from 41% to 22%"
+   "donde": "Cirrhosis (JAMA), tabla 2",
+   "texto": "albumin infusions can increase risk of pulmonary edema"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), conclusiones",
+   "texto": "terlipressin for hepatorenal syndrome"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), síndrome hepatorrenal",
+   "texto": "norepinephrine, 0.5 to 3 mg/h, was noninferior to terlipressin"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), encefalopatía hepática",
+   "texto": "secondary prophylaxis also includes rifaximin, 550 mg, twice a day."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 2",
+   "texto": "Albumin: compared with antibiotics alone, reduces 3-mo mortality in RCT of 126 patients from 41% to 22%; kidney injury occurred in 33% vs 6%"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: puede empeorar la función renal.",
   "Correcta: reduce el daño renal y la mortalidad.",
-  "No: no ha demostrado proteger el riñón.",
-  "No: no tiene utilidad en este cuadro."
+  "No: es el tratamiento del síndrome hepatorrenal.",
+  "No: se usa en el síndrome hepatorrenal.",
+  "No: se usa en la encefalopatía hepática."
  ]
 },
 {
@@ -27679,29 +28043,41 @@ MP_CONTENIDO.agregar({
  "topic": "Hepatología · Cirrosis: recurrencia de encefalopatía",
  "difficulty": "avanzada",
  "src": "jama_cirrosis",
- "vignette": "Hombre de 66 años con cirrosis. Ingresa por segundo episodio de encefalopatía. <span class='hy'>Toma lactulosa y hace 3 deposiciones blandas al día</span>. No hay infección, sangrado ni estreñimiento. ¿Qué agregas para prevenir otro episodio?",
+ "vignette": "Hombre de 66 años con cirrosis. Ingresa por segundo episodio de encefalopatía. <span class='hy'>Toma lactulosa y hace 3 deposiciones blandas al día</span>. No hay infección, sangrado ni estreñimiento. ¿Qué haces para prevenir otro episodio?",
  "options": [
-  "Rifaximina",
-  "Dieta sin proteínas",
-  "Neomicina intravenosa",
-  "Lorazepam en la noche"
+  "Añadir rifaximina a la lactulosa",
+  "Cambiar la lactulosa por rifaximina",
+  "Subir la lactulosa hasta 5 o 6 deposiciones",
+  "Restringir la proteína de la dieta"
  ],
  "correct": 0,
- "whyCorrect": "La rifaximina 550 mg cada 12 horas, sumada a lactulosa, redujo las hospitalizaciones por encefalopatía.",
+ "whyCorrect": "La rifaximina, 550 mg dos veces al día sumada a la lactulosa, redujo las hospitalizaciones por encefalopatía de 22,6 % a 13,6 %.",
  "pearl": "La meta de la lactulosa es de 2 a 3 deposiciones blandas al día.",
- "trap": "Restringir la proteína: el paciente necesita cerca de 1,25 g/kg al día.",
+ "trap": "Restringir la proteína: se recomienda un aporte de al menos 1 g/kg al día.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, tabla 2",
-   "texto": "rifaximin reduced hospitalization for HE to 13.6% vs 22.6% with placebo"
+   "donde": "Cirrhosis (JAMA), encefalopatía hepática",
+   "texto": "In a 6-month placebo-controlled, double-blind RCT, rifaximin reduced hospitalization for hepatic encephalopathy from 22.6% to 13.6% among 299 patients with prior hepatic encephalopathy taking lactulose."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), encefalopatía hepática",
+   "texto": "secondary prophylaxis also includes rifaximin, 550 mg, twice a day."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), encefalopatía hepática",
+   "texto": "maintenance with sufficient lactulose to achieve 2 to 3 soft bowel movements per day."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), encefalopatía hepática",
+   "texto": "consumption of 1 g of protein per kilogram of actual body weight"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: reduce los reingresos cuando la lactulosa no basta.",
-  "No: empeora la pérdida de músculo y el pronóstico.",
-  "No: es tóxica para el riñón y el oído.",
-  "No: los sedantes pueden precipitar encefalopatía."
+  "Correcta: redujo las hospitalizaciones en quienes ya tomaban lactulosa.",
+  "No: la rifaximina se probó sumada a la lactulosa, no en su reemplazo.",
+  "No: la meta es de 2 a 3 deposiciones blandas al día, que ya cumple.",
+  "No: se recomienda aportar proteína, no restringirla."
  ]
 },
 {
@@ -27712,27 +28088,35 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer de 59 años con cirrosis compensada por hepatitis C <span class='hy'>curada hace 2 años</span>. Pregunta si debe seguir en control por riesgo de cáncer de hígado. ¿Qué recomiendas?",
  "options": [
-  "Suspender los controles",
-  "Tomografía de abdomen con contraste cada 5 años",
+  "Ecografía y alfafetoproteína cada 12 meses",
+  "Alfafetoproteína sola cada 6 meses",
   "Ecografía y alfafetoproteína cada 6 meses",
-  "Biopsia hepática anual"
+  "Alfafetoproteína sola cada 12 meses"
  ],
  "correct": 2,
- "whyCorrect": "Toda persona con cirrosis requiere ecografía y alfafetoproteína cada 6 meses, sin importar la causa.",
- "pearl": "Una masa mayor de 1 cm o alfafetoproteína mayor de 20 ng/ml requiere imagen con contraste en varias fases.",
+ "whyCorrect": "En la cirrosis de cualquier causa se recomienda ecografía y alfafetoproteína cada 6 meses para detectar el hepatocarcinoma temprano.",
+ "pearl": "Una masa mayor de 1 cm o una alfafetoproteína en ascenso o mayor de 20 ng/ml requieren estudio adicional.",
  "trap": "Suspender la tamización porque el virus ya se eliminó.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, Tamización",
-   "texto": "biannual abdominal ultra- sound and serum α-fetoprotein is recommended"
+   "donde": "Cirrhosis (JAMA), tamización de hepatocarcinoma",
+   "texto": "biannual abdominal ultrasound and serum α-fetoprotein is recommended by the American Association for the Study of Liver Diseases to improve early HCC detection in patients with cirrhosis, regardless of etiology."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tamización de hepatocarcinoma",
+   "texto": "Longer screening intervals (ie, annual screening) have not been prospectively compared with semiannual screening."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tamización de hepatocarcinoma",
+   "texto": "greater than 1.0-cm mass on screening ultrasound or with a rising or elevated α-fetoprotein level (cutoff >20 ng/mL) should undergo further diagnostic workup"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el riesgo persiste mientras haya cirrosis.",
-  "No: es un intervalo muy largo.",
-  "Correcta: permite detectar tumores tempranos.",
-  "No: es invasiva y no sirve para tamización."
+  "No: la recomendación es semestral; el intervalo anual no se ha comparado.",
+  "No: la vigilancia recomendada combina ecografía y alfafetoproteína.",
+  "Correcta: se recomienda en toda cirrosis, sin importar la causa.",
+  "No: se recomienda ecografía con alfafetoproteína, y cada 6 meses."
  ]
 },
 {
@@ -27744,26 +28128,50 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 50 años con cirrosis y <span class='hy'>dos copias de la variante C282Y del gen HFE</span>. La ferritina es de 1.900 μg/l y la hemoglobina de 15 g/dl. ¿Cuál es el tratamiento de primera línea?",
  "options": [
   "Ácido ursodesoxicólico",
-  "Prednisona y azatioprina",
-  "Penicilamina",
+  "Trasplante hepático",
+  "Antivirales de acción directa",
   "Flebotomías periódicas"
  ],
  "correct": 3,
  "whyCorrect": "La hemocromatosis se trata con flebotomías hasta una ferritina de 50 a 100 μg/l.",
- "pearl": "Es una enfermedad autosómica recesiva. El tratamiento se asocia a mejor supervivencia.",
+ "pearl": "Es una enfermedad autosómica recesiva. La flebotomía se asoció a mayor supervivencia a 10 años.",
  "trap": "Tratar solo las complicaciones de la cirrosis y no su causa.",
  "cita": [
   {
-   "donde": "JAMA 2023, cirrosis, tabla 3",
+   "donde": "Cirrhosis (JAMA), tabla 3",
    "texto": "Iron depletion (phlebotomy) with a goal of 50-100 μg/L of ferritin"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 3",
+   "texto": "Autosomal recessive inheritance; 2 copies of the C282Y variant of the HFE gene"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 3",
+   "texto": "10-y overall survival was 70% among 66 patients receiving phlebotomy and 20% of 62 untreated patients"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 3",
+   "texto": "Ursodeoxycholic acid (UDCA)"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 3",
+   "texto": "Combination prednisone (20-40 mg/d) and azathioprine (50-150 mg/d)"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 3",
+   "texto": "Direct-acting antivirals (eg, sofosbuvir/ velpatisvir or glecaprevir/pibrentasvir)"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), trasplante",
+   "texto": "Liver transplant is the definitive therapy for decompensated cirrhosis of any cause"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es el tratamiento de la colangitis biliar primaria.",
-  "No: es el tratamiento de la hepatitis autoinmune.",
-  "No: es un quelante de cobre, útil en enfermedad de Wilson.",
-  "Correcta: retira el hierro acumulado."
+  "No: es el tratamiento definitivo de la cirrosis descompensada.",
+  "No: son el tratamiento de la hepatitis C.",
+  "Correcta: es el tratamiento de la hemocromatosis."
  ]
 },
 {
@@ -35254,27 +35662,39 @@ MP_CONTENIDO.agregar({
  "src": "nejm_mieloma26",
  "vignette": "Hombre de 58 años con mieloma sintomático recién diagnosticado, sin comorbilidades y <span class='hy'>candidato a trasplante</span>. ¿Qué inducción es el estándar?",
  "options": [
-  "Ciclofosfamida, bortezomib, talidomida y dexametasona",
-  "Anti-CD38, lenalidomida y dexametasona",
-  "Lenalidomida, bortezomib y dexametasona",
-  "Anti-CD38, bortezomib, lenalidomida y dexametasona"
+  "Anti-CD38 con lenalidomida y dexametasona",
+  "Bortezomib con lenalidomida y dexametasona",
+  "Anti-CD38 con bortezomib, lenalidomida y dexametasona",
+  "Anti-CD38 con ciclofosfamida, lenalidomida y dexametasona"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "La inducción con cuatro fármacos es el estándar. Reemplazó a los esquemas de tres fármacos en la mayoría de los candidatos a trasplante.",
- "pearl": "Se usan 4 a 6 ciclos antes de decidir sobre el trasplante.",
+ "pearl": "La decisión sobre el trasplante puede aplazarse hasta conocer la respuesta a la inducción.",
  "trap": "Quedarse en el triplete, que fue el estándar anterior.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Inducción",
-   "texto": "Four-drug (quadruplet) regimens that combine anti-CD38 monoclonal antibodies, proteasome inhibitors, immunomodulatory drugs"
+   "donde": "Multiple myeloma (NEJM), inducción",
+   "texto": "Four-drug (quadruplet) regimens that combine anti-CD38 monoclonal antibodies, proteasome inhibitors, immunomodulatory drugs, and dexamethasone are standard approaches to induction therapy in transplantation-eligible patients"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), inducción",
+   "texto": "quadruplet therapy has replaced triplet initial therapy in most transplantation-eligible patients."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), inducción",
+   "texto": "with Dara-Rd or Isa-Rd reserved for use in frail patients."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), trasplante",
+   "texto": "the decision regarding transplantation need not be finalized at diagnosis and can be deferred until the response to induction is known."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: tiene cuatro fármacos pero sin anti-CD38, que es parte del estándar.",
-  "No: es el triplete que se reserva al paciente frágil no candidato.",
-  "No: el triplete fue superado por el esquema de cuatro fármacos.",
-  "Correcta: es el esquema de cuatro fármacos."
+  "No: ese triplete se reserva para pacientes frágiles no candidatos.",
+  "No: los cuatro fármacos reemplazaron a los tripletes en la mayoría de candidatos.",
+  "Correcta: es el esquema estándar de cuatro fármacos.",
+  "No: le falta el inhibidor de proteasoma del estándar."
  ]
 },
 {
@@ -35283,29 +35703,41 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Mieloma múltiple: anciano frágil",
  "difficulty": "dificil",
  "src": "nejm_mieloma26",
- "vignette": "Mujer de 83 años con mieloma sintomático nuevo, <span class='hy'>frágil</span>, que camina con ayuda y no es candidata a trasplante. ¿Qué esquema prefieres?",
+ "vignette": "Mujer de 83 años con mieloma sintomático nuevo, <span class='hy'>frágil</span>, que camina con ayuda y no es candidata a trasplante. ¿Qué tratamiento inicial prefieres?",
  "options": [
-  "Cuatro fármacos y trasplante autólogo",
-  "Terapia con células CAR-T de entrada",
-  "Melfalán en dosis altas con rescate autólogo",
-  "Daratumumab, lenalidomida y dexametasona"
+  "Anti-CD38, bortezomib, lenalidomida y dexametasona",
+  "Bortezomib, lenalidomida y dexametasona",
+  "Anti-CD38, lenalidomida y dexametasona",
+  "Anti-CD38 con un anticuerpo biespecífico"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "En pacientes frágiles se reserva un triplete con anti-CD38, lenalidomida y dexametasona.",
  "pearl": "El paciente apto y no candidato a trasplante sí puede recibir cuatro fármacos.",
  "trap": "Aplicar el esquema intensivo sin valorar la fragilidad.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, No candidato a trasplante",
-   "texto": "with Dara-Rd or Isa-Rd reserved for use in frail patients"
+   "donde": "Multiple myeloma (NEJM), inducción",
+   "texto": "with Dara-Rd or Isa-Rd reserved for use in frail patients."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), puntos clave",
+   "texto": "Quadruplet induction (combinations of anti-CD38 antibody, proteasome inhibitor, immunomodulatory drug, and dexamethasone) is now standard therapy for both transplant-eligible and fit, transplantineligible patients."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), primera línea",
+   "texto": "these frontline data derive from small, early-phase studies"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), primera línea",
+   "texto": "teclistamab–daratumumab therapy resulted in deep responses with high MRD negativity"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no es candidata a trasplante.",
-  "No: no es una primera línea establecida.",
-  "No: es la quimioterapia del trasplante y no la tolera.",
-  "Correcta: es el triplete indicado en fragilidad."
+  "No: ese esquema es para el paciente apto; en fragilidad se reserva un triplete.",
+  "No: el triplete reservado para la fragilidad lleva un anti-CD38.",
+  "Correcta: es el triplete reservado para pacientes frágiles.",
+  "No: en primera línea solo hay estudios pequeños y tempranos."
  ]
 },
 {
@@ -35316,27 +35748,35 @@ MP_CONTENIDO.agregar({
  "src": "nejm_mieloma26",
  "vignette": "Hombre de 64 años con mieloma nuevo. Pides estudio citogenético y molecular de las células plasmáticas. ¿Qué hallazgo define <span class='hy'>enfermedad de alto riesgo</span>?",
  "options": [
-  "Hiperdiploidía aislada",
-  "Translocación t(11;14) como única lesión",
-  "Deleción 17p o mutación de TP53",
-  "Deleción 13q aislada"
+  "Translocación t(4;14) sin otra lesión",
+  "Ganancia de 1q sin otra lesión",
+  "Deleción 17p sin otra lesión",
+  "Translocación t(11;14) sin otra lesión"
  ],
  "correct": 2,
- "whyCorrect": "La deleción 17p o la mutación de TP53 define alto riesgo genómico.",
+ "whyCorrect": "La deleción 17p o la mutación de TP53, en al menos el 20 % de las células plasmáticas clonales, define alto riesgo genómico.",
  "pearl": "Dos o más alteraciones de alto riesgo se llaman doble impacto y tienen el peor pronóstico.",
  "trap": "Tomar cualquier alteración citogenética como de alto riesgo.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Estratificación",
-   "texto": "defines high-risk disease as the presence of a del(17p) or TP53 mutation or both"
+   "donde": "Multiple myeloma (NEJM), estratificación de riesgo",
+   "texto": "defines high-risk disease as the presence of a del(17p) or TP53 mutation or both (≥20% of clonal plasma cells); biallelic del(1p);"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), estratificación de riesgo",
+   "texto": "t(4;14), t(14;16), or t(14;20) with 1q gain or amplification or del(1p); or 1q gain or amplification with del(1p)."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), estratificación de riesgo",
+   "texto": "Double-hit myeloma (characterized by two or more high-risk cytogenetic features) carries the poorest prognosis"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se asocia con riesgo estándar.",
-  "No: no define alto riesgo por sí sola.",
-  "Correcta: es criterio de alto riesgo.",
-  "No: aislada no define alto riesgo."
+  "No: cuenta si se acompaña de ganancia de 1q o deleción 1p.",
+  "No: cuenta si se acompaña de deleción 1p o de una de esas translocaciones.",
+  "Correcta: basta por sí sola para definir alto riesgo.",
+  "No: no figura entre las lesiones que definen alto riesgo."
  ]
 },
 {
@@ -35345,29 +35785,49 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Mieloma múltiple: trasplante en riesgo estándar",
  "difficulty": "avanzada",
  "src": "nejm_mieloma26",
- "vignette": "Mujer de 61 años con mieloma de <span class='hy'>riesgo estándar</span>. Tras la inducción de cuatro fármacos logra respuesta completa con enfermedad residual medible negativa. No quiere trasplantarse ahora. ¿Qué es razonable?",
+ "vignette": "Mujer de 61 años con mieloma de <span class='hy'>riesgo estándar</span>. Tras la inducción logra respuesta completa con enfermedad residual medible negativa. Se discute con ella el paso siguiente. ¿Qué es razonable?",
  "options": [
   "Suspender el tratamiento y solo vigilar",
-  "Aplazar el trasplante, decidido con ella",
-  "Trasplante alogénico en primera remisión",
-  "Cambiar de inmediato a un biespecífico"
+  "Aplazar el autólogo y seguir el tratamiento",
+  "Cambiar de inmediato a un biespecífico",
+  "Hacer terapia CAR-T en lugar del autólogo"
  ],
  "correct": 1,
- "whyCorrect": "Con riesgo estándar y respuesta profunda, el trasplante autólogo puede aplazarse. Se recogen las células madre antes.",
+ "whyCorrect": "Con riesgo estándar y respuesta profunda con enfermedad residual negativa, es razonable aplazar el trasplante autólogo como decisión compartida.",
  "pearl": "Con respuesta subóptima o alto riesgo se debe seguir con el trasplante.",
  "trap": "Creer que aplazar el trasplante equivale a dejar de tratar.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Trasplante",
-   "texto": "MRD-negative complete response after four-drug induction can reasonably defer ASCT"
+   "donde": "Multiple myeloma (NEJM), puntos clave",
+   "texto": "patients at standard risk for relapse who have deep MRD-negative responses to quadruplet induction may reasonably defer the procedure."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), trasplante",
+   "texto": "whether to proceed to or defer ASCT is a shared decision informed by depth of response, cytogenetic risk, and patient preference."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), trasplante",
+   "texto": "patients in whom there has been a suboptimal response (MRD-positive or less than a complete response), as well as those with a high-risk or double-hit disease, should proceed to ASCT consolidation."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), figura 2",
+   "texto": "Consolidation 4 to 6 cycles"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), trasplante",
+   "texto": "patients have been randomly assigned to receive ciltacabtagene autoleucel (cilta-cel) CAR T-cell therapy or ASCT"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), primera línea",
+   "texto": "these frontline data derive from small, early-phase studies"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: sigue la consolidación y el mantenimiento.",
-  "Correcta: es una opción aceptada en este grupo.",
-  "No: no es el trasplante usado en primera línea.",
-  "No: se reserva para la recaída."
+  "No: después siguen la consolidación y el mantenimiento.",
+  "Correcta: es razonable en este grupo, con decisión compartida.",
+  "No: los biespecíficos en primera línea solo tienen estudios pequeños y tempranos.",
+  "No: reemplazar el autólogo por CAR-T aún se está probando en ensayos."
  ]
 },
 {
@@ -35378,27 +35838,31 @@ MP_CONTENIDO.agregar({
  "src": "nejm_mieloma26",
  "vignette": "Hombre de 55 años con mieloma, deleción 17p y ganancia de 1q. Tras la inducción tiene <span class='hy'>enfermedad residual medible negativa</span>. ¿Qué plan sigue?",
  "options": [
-  "Aplazar el trasplante por la buena respuesta",
-  "Trasplante, consolidación y doble mantenimiento",
-  "Trasplante y mantenimiento de un solo año",
-  "Consolidación sin trasplante ni mantenimiento posterior"
+  "Trasplante y mantenimiento con un fármaco",
+  "Trasplante y mantenimiento con dos fármacos",
+  "Sin trasplante y mantenimiento con un fármaco",
+  "Sin trasplante y mantenimiento con dos fármacos"
  ],
  "correct": 1,
  "whyCorrect": "En alto riesgo se intensifica cada fase, con trasplante aunque la enfermedad residual sea negativa, y mantenimiento con dos fármacos hasta la progresión.",
- "pearl": "El mantenimiento del riesgo estándar suele ser de 2 a 3 años con lenalidomida.",
+ "pearl": "En riesgo estándar el mantenimiento con lenalidomida suele durar al menos 2 a 3 años.",
  "trap": "Desescalar por una buena respuesta inicial en una enfermedad agresiva.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Alto riesgo",
-   "texto": "ASCT (regardless of postinduction MRD status), up to 4 cycles of qua- druplet consolidation, and doublet maintenance until disease progression"
+   "donde": "Multiple myeloma (NEJM), alto riesgo",
+   "texto": "High-risk multiple myeloma warrants intensified treatment at every phase: Dara-VRd or Isa-VRd induction for 4 to 6 cycles, ASCT (regardless of postinduction MRD status), up to 4 cycles of quadruplet consolidation, and doublet maintenance until disease progression."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), MRD y mantenimiento",
+   "texto": "Standard-risk patients typically continue lenalidomide-based maintenance for at least 2 to 3 years"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la respuesta no anula el alto riesgo.",
-  "Correcta: es el tratamiento intensificado.",
-  "No: el mantenimiento debe seguir hasta la progresión.",
-  "No: omite las dos fases que más pesan en alto riesgo."
+  "No: en alto riesgo el mantenimiento es con dos fármacos.",
+  "Correcta: es el tratamiento intensificado hasta la progresión.",
+  "No: la enfermedad residual negativa no permite omitir el trasplante.",
+  "No: el trasplante se hace aunque la enfermedad residual sea negativa."
  ]
 },
 {
@@ -35409,27 +35873,39 @@ MP_CONTENIDO.agregar({
  "src": "nejm_mieloma26",
  "vignette": "Mujer de 67 años con <span class='hy'>mieloma latente de bajo riesgo</span>, sin daño de órgano ni marcadores que definan mieloma activo. ¿Qué conducta tomas?",
  "options": [
-  "Control activo cada 6 meses",
-  "Cuatro fármacos de inducción",
-  "Trasplante autólogo temprano",
-  "Alta sin nuevos controles"
+  "Vigilancia cada 3 a 4 meses",
+  "Vigilancia cada 6 meses",
+  "Daratumumab en monoterapia",
+  "Inducción y trasplante autólogo"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "El mieloma latente de riesgo bajo se vigila, con control cada 6 meses.",
  "pearl": "En riesgo intermedio el control es cada 3 a 4 meses. En alto riesgo se puede ofrecer daratumumab o un ensayo.",
  "trap": "Tratar como mieloma activo a quien no tiene criterios.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Mieloma latente",
+   "donde": "Multiple myeloma (NEJM), figura 2",
    "texto": "Low risk: every 6 months Intermediate risk: every 3 to 4 months"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), mieloma latente",
+   "texto": "Daratumumab monotherapy is therefore a reasonable option, although enrollment in a clinical trial remains preferred."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), mieloma latente",
+   "texto": "leading to regulatory approval of daratumumab for use in patients with high-risk smoldering multiple myeloma."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), estratificación de riesgo",
+   "texto": "the presence of which defines active multiple myeloma that warrants therapy."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es vigilancia con la periodicidad indicada.",
-  "No: no hay mieloma activo.",
-  "No: no hay indicación de tratamiento intensivo.",
-  "No: puede progresar y requiere seguimiento."
+  "No: esa periodicidad es la del riesgo intermedio.",
+  "Correcta: es la periodicidad del riesgo bajo.",
+  "No: es una opción del mieloma latente de alto riesgo.",
+  "No: sin eventos definitorios no hay mieloma activo que tratar."
  ]
 },
 {
@@ -35441,7 +35917,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 70 años con mieloma en recaída y <span class='hy'>neuropatía periférica dolorosa</span> grado 2. ¿Qué fármaco evitas en el nuevo esquema?",
  "options": [
   "Daratumumab",
-  "Pomalidomida",
+  "Lenalidomida",
   "Bortezomib",
   "Carfilzomib"
  ],
@@ -35451,16 +35927,28 @@ MP_CONTENIDO.agregar({
  "trap": "Elegir por eficacia sin mirar las comorbilidades.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "donde": "Multiple myeloma (NEJM), recaída",
    "texto": "Bortezomib is avoided in neuropathy but indicated in renal dysfunction"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "carfilzomib is avoided in severe cardiac disease or uncontrolled hypertension."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), figura 3",
+   "texto": "Bortezomib-based regimens are less preferable if neuropathy is present."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), figura 3",
+   "texto": "Lenalidomidebased regimens are less preferable if clinically significant renal disease is present."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su toxicidad principal no es la neuropatía.",
-  "No: su toxicidad principal es hematológica.",
-  "Correcta: empeora la neuropatía.",
-  "No: es la alternativa cuando hay neuropatía."
+  "No: la precaución descrita en neuropatía es con el bortezomib.",
+  "No: su limitación descrita es la enfermedad renal significativa.",
+  "Correcta: se evita cuando hay neuropatía.",
+  "No: su limitación descrita es la cardiopatía o la hipertensión sin control."
  ]
 },
 {
@@ -35471,27 +35959,35 @@ MP_CONTENIDO.agregar({
  "src": "nejm_mieloma26",
  "vignette": "Mujer de 72 años con mieloma en recaída, <span class='hy'>hipertensión sin control</span> y falla cardíaca avanzada. ¿Qué fármaco conviene evitar?",
  "options": [
-  "Daratumumab",
-  "Pomalidomida",
   "Carfilzomib",
-  "Dexametasona en dosis baja"
+  "Daratumumab",
+  "Lenalidomida",
+  "Bortezomib"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "El carfilzomib se evita con cardiopatía grave o hipertensión sin control.",
  "pearl": "Con neuropatía, el que se evita es el bortezomib.",
  "trap": "Asumir que todos los inhibidores de proteasoma tienen la misma toxicidad.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
-   "texto": "carfilzomib is avoided in severe car- diac disease or uncontrolled hypertension"
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "carfilzomib is avoided in severe cardiac disease or uncontrolled hypertension."
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "Bortezomib is avoided in neuropathy but indicated in renal dysfunction"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), figura 3",
+   "texto": "Lenalidomidebased regimens are less preferable if clinically significant renal disease is present."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no tiene esa toxicidad cardíaca.",
-  "No: no es el de mayor riesgo cardíaco aquí.",
-  "Correcta: tiene toxicidad cardiovascular.",
-  "No: en dosis baja se puede usar."
+  "Correcta: se evita con cardiopatía grave o hipertensión sin control.",
+  "No: la precaución descrita para este corazón es con el carfilzomib.",
+  "No: su limitación descrita es la enfermedad renal significativa.",
+  "No: su limitación descrita es la neuropatía."
  ]
 },
 {
@@ -35500,60 +35996,76 @@ MP_CONTENIDO.agregar({
  "topic": "Hematología · Mieloma múltiple: t(11;14) en recaída",
  "difficulty": "avanzada",
  "src": "nejm_mieloma26",
- "vignette": "Hombre de 66 años con mieloma en recaída. La citogenética muestra <span class='hy'>t(11;14)</span>. ¿Qué fármaco dirigido debes considerar?",
+ "vignette": "Hombre de 66 años con mieloma en recaída. La citogenética muestra <span class='hy'>t(11;14)</span>. ¿Qué fármaco se asocia de forma específica con este hallazgo?",
  "options": [
+  "Selinexor",
+  "Talquetamab",
   "Venetoclax",
-  "Imatinib",
-  "Rituximab",
-  "Acalabrutinib"
+  "Belantamab mafodotina"
  ],
- "correct": 0,
- "whyCorrect": "En el mieloma con t(11;14) en recaída se deben considerar esquemas con venetoclax, un inhibidor de BCL-2.",
- "pearl": "Es uno de los pocos tratamientos del mieloma guiados por una alteración genética.",
- "trap": "Usar fármacos dirigidos de otras neoplasias de células B.",
+ "correct": 2,
+ "whyCorrect": "En el mieloma en recaída con t(11;14) se deben considerar esquemas con venetoclax, sea cual sea el abordaje elegido.",
+ "pearl": "Puede usarse con o sin un inhibidor de proteasoma.",
+ "trap": "Elegir el siguiente fármaco sin revisar la citogenética.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Recaída",
+   "donde": "Multiple myeloma (NEJM), figura 3",
    "texto": "Venetoclax-based regimens should be considered for t(11;14)"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "venetoclax (with or without a proteasome inhibitor) for t(11;14) disease, selinexor"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "talquetamab to target GPRC5D"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), recaída",
+   "texto": "The BCMA-directed antibody–drug conjugate belantamab mafodotin"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: actúa sobre BCL-2.",
-  "No: actúa sobre BCR-ABL.",
-  "No: las células plasmáticas suelen ser CD20 negativas.",
-  "No: no es un tratamiento establecido del mieloma."
+  "No: es una opción en la recaída, sin relación específica con esta translocación.",
+  "No: se dirige contra GPRC5D, no contra esta alteración.",
+  "Correcta: se debe considerar en la recaída con t(11;14).",
+  "No: es un conjugado dirigido contra BCMA."
  ]
 },
 {
  "id": "mi-c1014",
- "tipo": "conducta",
- "topic": "Hematología · Mieloma múltiple: profilaxis antes de biespecíficos",
+ "tipo": "diagnostico",
+ "topic": "Hematología · Mieloma múltiple: toxicidad de los biespecíficos",
  "difficulty": "avanzada",
  "src": "nejm_mieloma26",
- "vignette": "Mujer de 63 años que inicia un <span class='hy'>anticuerpo biespecífico</span> anti-BCMA por mieloma refractario. ¿Qué premedicación reduce el riesgo de síndrome de liberación de citocinas?",
+ "vignette": "Mujer de 63 años con mieloma refractario recibe un <span class='hy'>anticuerpo biespecífico</span> y presenta disgeusia y cambios en las uñas y la piel. ¿Cuál es el más probable?",
  "options": [
-  "Rituximab",
-  "Inmunoglobulina intravenosa",
-  "Filgrastim",
-  "Tocilizumab"
+  "Teclistamab",
+  "Elranatamab",
+  "Linvoseltamab",
+  "Talquetamab"
  ],
  "correct": 3,
- "whyCorrect": "El tocilizumab, anti-receptor de interleucina 6, dado antes del biespecífico reduce el síndrome de liberación de citocinas.",
- "pearl": "Una dosis de 8 mg/kg lo redujo a cerca del 10%, frente a cerca del 60% con uso reactivo.",
- "trap": "Esperar a que aparezca el síndrome para actuar.",
+ "whyCorrect": "El talquetamab tiene un perfil de toxicidad propio, con disgeusia y cambios ungueales y de la piel.",
+ "pearl": "El tocilizumab antes de la primera dosis reduce el síndrome de liberación de citocinas de los biespecíficos.",
+ "trap": "Atribuir estas molestias a cualquier biespecífico sin mirar cuál recibe.",
  "cita": [
   {
-   "donde": "New England Journal of Medicine 2026, decisiones de tratamiento en mieloma múltiple, Biespecíficos",
-   "texto": "Prophylactic tocilizumab (anti–inter- leukin-6 receptor antibody) is effective when ad- ministered before bispecific antibodies"
+   "donde": "Multiple myeloma (NEJM), toxicidad",
+   "texto": "Talquetamab has a distinct toxic-effects profile of dysgeusia and nail and dermatologic changes"
+  },
+  {
+   "donde": "Multiple myeloma (NEJM), toxicidad",
+   "texto": "Prophylactic tocilizumab (anti–interleukin-6 receptor antibody) is effective when administered before bispecific antibodies to lower the risk of cytokine release syndrome."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no previene este síndrome.",
-  "No: repone anticuerpos, no frena las citocinas.",
-  "No: trata la neutropenia.",
-  "Correcta: bloquea la señal de la interleucina 6."
+  "No: el perfil descrito de disgeusia y cambios de uñas y piel es del talquetamab.",
+  "No: el perfil descrito de disgeusia y cambios de uñas y piel es del talquetamab.",
+  "No: el perfil descrito de disgeusia y cambios de uñas y piel es del talquetamab.",
+  "Correcta: tiene ese perfil de toxicidad propio."
  ]
 },
 {
@@ -35655,29 +36167,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: punto de corte de NT-proBNP según la edad",
  "difficulty": "dificil",
  "src": "esc_ic26",
- "vignette": "Mujer ambulatoria de 68 años con disnea de esfuerzo leve. Su <span class='hy'>NT-proBNP es de 180 pg/mL</span> y el electrocardiograma es normal. ¿Cómo interpretas el péptido?",
+ "vignette": "Mujer ambulatoria de 68 años con disnea de esfuerzo leve y electrocardiograma normal. Su <span class='hy'>NT-proBNP es de 180 pg/mL</span>. ¿Con qué punto de corte debes compararlo?",
  "options": [
-  "Alto: la falla cardíaca es probable",
-  "Bajo para su edad: poco probable",
-  "No sirve en mayores de 65 años",
-  "Confirma fracción de eyección preservada"
+  "125 pg/mL",
+  "250 pg/mL",
+  "500 pg/mL",
+  "2000 pg/mL"
  ],
  "correct": 1,
- "whyCorrect": "El umbral ambulatorio sube con la edad: 125 pg/mL antes de los 50 años, 250 entre los 50 y 75 y 500 después de los 75. A los 68 años, 180 pg/mL no llega al corte.",
+ "whyCorrect": "El umbral ambulatorio sube con la edad: 125 pg/mL antes de los 50 años, 250 entre los 50 y 75 y 500 después de los 75. A los 68 años, 180 pg/mL no alcanza el corte.",
  "pearl": "La obesidad baja el péptido y la disfunción renal lo sube.",
  "trap": "Aplicar 125 pg/mL a cualquier edad.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Péptidos natriuréticos",
-   "texto": "≥250 pg/mL between 50 and 75 years"
+   "donde": "Guía ESC de insuficiencia cardiaca, péptidos natriuréticos",
+   "texto": "≥250 pg/mL between 50 and 75 years, and ≥500 pg/mL over 75 years."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, péptidos natriuréticos",
+   "texto": "≥125 pg/mL for those aged <50 years"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, péptidos natriuréticos",
+   "texto": "NT-proBNP levels exceeding 2000 pg/mL exhibit a two-fold increased risk of early HFH."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, péptidos natriuréticos en obesidad",
+   "texto": "obesity is associated with lower cut-off values for natriuretic peptides"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, péptidos natriuréticos en enfermedad renal",
+   "texto": "Reduced kidney function has been shown to be associated with higher NT-proBNP levels"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: 125 pg/mL es el corte de los menores de 50 años.",
-  "Correcta: a su edad el corte es 250 pg/mL.",
-  "No: sirve, con puntos de corte por edad.",
-  "No: el péptido no define la fracción de eyección."
+  "No: es el corte de los menores de 50 años.",
+  "Correcta: es el corte entre los 50 y los 75 años.",
+  "No: es el corte de los mayores de 75 años.",
+  "No: es un valor de alto riesgo de hospitalización."
  ]
 },
 {
@@ -35686,29 +36214,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: fracción de eyección que se recuperó",
  "difficulty": "avanzada",
  "src": "esc_ic26",
- "vignette": "Hombre de 59 años tratado hace un año por falla cardíaca con <span class='hy'>FEVI de 30 %</span>. Hoy está asintomático y su FEVI es de 55 %. ¿Puede llamarse falla con fracción de eyección preservada?",
+ "vignette": "Hombre de 59 años tratado hace un año por falla cardíaca con <span class='hy'>FEVI de 30 %</span>. Hoy está asintomático y su FEVI es de 55 %. ¿Cómo se clasifica?",
  "options": [
-  "No: antes tuvo una FEVI menor de 50 %",
-  "Sí, porque hoy la FEVI supera el 50 %",
-  "Sí, porque ya no tiene síntomas",
-  "No, porque requiere cateterismo"
+  "Falla con FEVI reducida que mejoró",
+  "Falla con FEVI preservada",
+  "Falla con FEVI levemente reducida",
+  "Falla cardíaca ya resuelta"
  ],
  "correct": 0,
- "whyCorrect": "El diagnóstico de fracción preservada exige que la FEVI no haya sido antes menor de 50 %. Este paciente tiene una fracción que mejoró.",
+ "whyCorrect": "La fracción preservada exige que la FEVI no haya sido antes menor de 50 %. Con 30 % previo y 55 % actual, por encima de 40 % y con un aumento de al menos 10 puntos, es falla con FEVI reducida que mejoró.",
  "pearl": "Que la función mejore no autoriza a suspender el tratamiento.",
  "trap": "Clasificar solo con el último ecocardiograma.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Definición",
-   "texto": "requires that LVEF has not previously been"
+   "donde": "Guía ESC de insuficiencia cardiaca, criterios de FEVI preservada",
+   "texto": "LVEF ≥50% (requires that LVEF has not previously been <50%)"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, FEVI mejorada",
+   "texto": "The current definition of improved LVEF requires an increase of at least 10% in LVEF (absolute) and must be at least above 40%"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, FEVI mejorada",
+   "texto": "it is important to ensure that these patients are still managed with optimal medical therapy"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, continuidad del tratamiento",
+   "texto": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, clasificación",
+   "texto": "The Task Force for the 2026 ESC Guidelines for the management of heart failure has eliminated the phenotype of HFmrEF"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: tuvo una fracción reducida.",
-  "No: cuenta la historia de la FEVI.",
-  "No: los síntomas no definen el fenotipo.",
-  "No: el cateterismo se reserva para casos dudosos."
+  "Correcta: subió desde 30 %, así que no cuenta como preservada.",
+  "No: para preservada la FEVI no puede haber sido antes menor de 50 %.",
+  "No: la guía eliminó esa categoría y su FEVI supera el 50 %.",
+  "No: quien mejora sigue necesitando tratamiento óptimo."
  ]
 },
 {
@@ -35719,27 +36263,31 @@ MP_CONTENIDO.agregar({
  "src": "esc_ic26",
  "vignette": "Mujer de 52 años con falla cardíaca de fracción reducida. Tras un año está <span class='hy'>asintomática y con FEVI normal</span>. Pide suspender los medicamentos. No hubo una causa reversible corregida. ¿Qué haces?",
  "options": [
-  "Suspender el betabloqueador primero",
-  "Dejar solo el diurético a demanda",
-  "Mantener la terapia a la dosis tolerada",
-  "Reducir todas las dosis a la mitad y vigilar"
+  "Mantener todos a la dosis máxima tolerada",
+  "Mantener todos, a la mitad de la dosis",
+  "Retirarlos gradualmente con vigilancia estrecha",
+  "Retirar solo el betabloqueador y vigilar"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "Se recomienda continuar el tratamiento fundamental a la máxima dosis tolerada, incluso si queda asintomática o mejora la FEVI.",
- "pearl": "Retirarlo solo se considera en casos muy seleccionados, con la causa reversible ya tratada y vigilancia estrecha.",
+ "pearl": "El retiro gradual solo se considera en casos muy seleccionados, con normalización completa y la causa reversible tratada.",
  "trap": "Tomar la mejoría como curación.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Continuidad",
-   "texto": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF"
+   "donde": "Guía ESC de insuficiencia cardiaca, continuidad del tratamiento",
+   "texto": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF, including those who become asymptomatic or with LVEF improvement"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, retiro del tratamiento",
+   "texto": "Gradual discontinuation of FMT under frequent clinical, laboratory, and imaging surveillance may be considered in highly selected patients who are asymptomatic with complete normalization of LV function and volume as well as natriuretic peptide levels after specific treatment of reversible causes of HF"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el betabloqueador sostiene la mejoría.",
-  "No: el diurético no modifica el pronóstico.",
-  "Correcta: evita hospitalizaciones y muertes.",
-  "No: la reducción no está indicada."
+  "Correcta: se continúan aunque esté asintomática y haya mejorado.",
+  "No: se recomienda la máxima dosis tolerada.",
+  "No: solo se considera en casos muy seleccionados, tratada una causa reversible.",
+  "No: sin causa reversible tratada no se retira el tratamiento."
  ]
 },
 {
@@ -35748,29 +36296,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: antagonista mineralocorticoide en fracción preservada",
  "difficulty": "dificil",
  "src": "esc_ic26",
- "vignette": "Mujer de 74 años con falla cardíaca y <span class='hy'>FEVI de 60 %</span>. Ya toma empagliflozina y un diurético, pero sigue en clase funcional II. Potasio y función renal permiten más fármacos. ¿Qué agregas?",
+ "vignette": "Mujer de 74 años con falla cardíaca, en ritmo sinusal y con <span class='hy'>FEVI de 60 %</span>. Ya toma empagliflozina y un diurético, pero sigue en clase funcional II. Potasio y función renal permiten más fármacos. ¿Qué agregas?",
  "options": [
-  "Un antagonista mineralocorticoide",
-  "Un inhibidor del receptor y neprilisina",
-  "Un betabloqueador para la disnea",
-  "Digoxina en dosis baja"
+  "Sacubitrilo-valsartán",
+  "Enalapril",
+  "Espironolactona",
+  "Digoxina"
  ],
- "correct": 0,
- "whyCorrect": "El antagonista mineralocorticoide, esteroideo o no esteroideo, se recomienda en la falla sintomática con cualquier fracción de eyección.",
+ "correct": 2,
+ "whyCorrect": "El antagonista mineralocorticoide, como la espironolactona, se recomienda en la falla sintomática con cualquier fracción de eyección.",
  "pearl": "Con fracción preservada, los inhibidores del sistema renina-angiotensina solo se pueden considerar.",
- "trap": "Creer que con fracción preservada no hay tratamiento que cambie desenlaces.",
+ "trap": "Creer que con fracción preservada basta con empagliflozina y diurético.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Terapia en fracción preservada",
-   "texto": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended"
+   "donde": "Guía ESC de insuficiencia cardiaca, fármacos fundamentales",
+   "texto": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended in patients with symptomatic HF independent of LVEF"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, FEVI preservada",
+   "texto": "ACE-I/ARB/ARNI may be considered in patients with symptomatic HFpEF to reduce the risk of HFH."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, glucósidos",
+   "texto": "A cardiac glycoside (digoxin or digitoxin) should be considered in patients with symptomatic HFrEF with LVEF ≤40%"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es recomendación fuerte en cualquier fracción.",
-  "No: tiene un nivel de recomendación menor.",
-  "No: no tiene indicación aquí por sí sola.",
-  "No: no está indicada en ritmo y fracción así."
+  "No: con FEVI preservada solo se puede considerar.",
+  "No: con FEVI preservada solo se puede considerar.",
+  "Correcta: se recomienda en cualquier FEVI.",
+  "No: se considera con FEVI de 40 % o menos."
  ]
 },
 {
@@ -35781,27 +36337,27 @@ MP_CONTENIDO.agregar({
  "src": "esc_ic26",
  "vignette": "Inicias los cuatro fármacos en un paciente con falla cardíaca de fracción reducida, estable. ¿Cada cuánto debes <span class='hy'>intentar subir las dosis</span>?",
  "options": [
+  "Cada 1 a 2 días",
   "Cada 1 a 2 semanas",
-  "Cada 2 a 3 meses",
-  "Solo si reaparecen síntomas",
-  "Cada 6 meses con ecocardiograma"
+  "Cada 1 a 2 meses",
+  "Cada 3 a 6 meses"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "Se recomienda subir la dosis al menos cada 1 a 2 semanas, guiado por síntomas, signos vitales y laboratorios, hasta la dosis objetivo.",
- "pearl": "La titulación rápida reduce hospitalizaciones y muerte.",
- "trap": "Esperar el ecocardiograma de control para titular.",
+ "pearl": "Titular busca reducir las hospitalizaciones y la muerte.",
+ "trap": "Alargar los intervalos porque el paciente está estable.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Titulación",
-   "texto": "Uptitration of FMT at least every 1–2 weeks"
+   "donde": "Guía ESC de insuficiencia cardiaca, titulación",
+   "texto": "Uptitration of FMT at least every 1–2 weeks in patients with HF, guided by symptoms, vital signs, and laboratory findings, to achieve optimal target doses shown to be efficacious in RCTs is recommended to reduce the risk of HFH or death."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
+  "No: el intervalo recomendado es de 1 a 2 semanas.",
   "Correcta: es el intervalo recomendado.",
-  "No: es demasiado lento.",
-  "No: se titula aunque esté estable.",
-  "No: el ecocardiograma no marca el ritmo."
+  "No: es más lento de lo recomendado.",
+  "No: es más lento de lo recomendado."
  ]
 },
 {
@@ -35812,27 +36368,39 @@ MP_CONTENIDO.agregar({
  "src": "esc_ic26",
  "vignette": "Hombre de 63 años en ritmo sinusal, con FEVI de 28 % pese a terapia óptima y clase funcional III. El electrocardiograma muestra <span class='hy'>bloqueo de rama izquierda con QRS de 165 ms</span>. ¿Qué dispositivo indicas?",
  "options": [
-  "Marcapasos bicameral de estimulación derecha",
+  "Marcapasos de estimulación ventricular derecha",
   "Terapia de resincronización cardíaca",
-  "Asistencia ventricular permanente",
-  "Ninguno: solo ajustar el diurético"
+  "Asistencia ventricular izquierda permanente",
+  "Modulación de la contractilidad cardíaca"
  ],
  "correct": 1,
  "whyCorrect": "Con FEVI de 35 % o menos, ritmo sinusal, bloqueo de rama izquierda y QRS de 150 ms o más pese a terapia óptima, la resincronización está recomendada.",
- "pearl": "Con QRS de 130 a 149 ms el nivel de recomendación baja.",
+ "pearl": "La estimulación ventricular derecha puede causar falla con fracción reducida.",
  "trap": "Pensar solo en el desfibrilador y olvidar el QRS.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Resincronización",
-   "texto": "CRT is recommended in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, in SR with LBBB and QRS duration"
+   "donde": "Guía ESC de insuficiencia cardiaca, resincronización",
+   "texto": "CRT is recommended in patients with symptomatic HFrEF, LVEF ≤35%, despite optimal FMT, in SR with LBBB and QRS duration ≥150 ms in order to improve symptoms and reduce the risk of hospitalizations and death."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, estimulación derecha",
+   "texto": "RV pacing leads to HFrEF in some patients."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, asistencia mecánica",
+   "texto": "Durable MCS (LVAD) is recommended in selected patients with advanced HFrEF"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, modulación de la contractilidad",
+   "texto": "cardiac contractility modulation improved the Kansas City Cardiomyopathy Questionnaire (KCCQ) score by 18 points in patients with HFpEF.439 No clinical outcome studies have emerged."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la estimulación derecha puede empeorar la función.",
-  "Correcta: mejora síntomas y mortalidad.",
-  "No: es para falla avanzada seleccionada.",
-  "No: tiene una indicación clara de dispositivo."
+  "No: la estimulación derecha puede llevar a fracción reducida.",
+  "Correcta: mejora síntomas y reduce muertes.",
+  "No: se reserva para la falla avanzada seleccionada.",
+  "No: no hay estudios de desenlaces que la respalden."
  ]
 },
 {
@@ -35841,29 +36409,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: desfibrilador tras un infarto reciente",
  "difficulty": "dificil",
  "src": "esc_ic26",
- "vignette": "Hombre de 58 años con infarto hace <span class='hy'>tres semanas</span> y FEVI de 30 %. No ha tenido arritmias ventriculares. ¿Indicas un desfibrilador implantable de prevención primaria?",
+ "vignette": "Hombre de 58 años con infarto hace <span class='hy'>tres semanas</span> y FEVI de 30 %. No ha tenido arritmias ventriculares. ¿Qué haces con el desfibrilador implantable de prevención primaria?",
  "options": [
-  "Sí, antes del alta hospitalaria",
-  "Sí, por la fracción de eyección",
-  "No, está contraindicado de por vida",
-  "No todavía: es muy pronto"
+  "Implantarlo antes del alta hospitalaria",
+  "Implantarlo al cumplir un mes del infarto",
+  "Reevaluarlo pasados 40 días del infarto",
+  "Reevaluarlo solo si aparece una arritmia"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "En los primeros 40 días después del infarto el desfibrilador de prevención primaria no mejora el pronóstico y no se recomienda.",
- "pearl": "Se reevalúa la FEVI tras la revascularización y la terapia óptima.",
+ "pearl": "Es razonable esperar 3 meses tras subir el tratamiento fundamental antes de considerarlo.",
  "trap": "Indicarlo solo por el valor de la FEVI.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Desfibrilador",
+   "donde": "Guía ESC de insuficiencia cardiaca, desfibrilador tras infarto",
    "texto": "ICD implantation for primary prevention is not recommended within 40 days of an MI"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, momento del desfibrilador",
+   "texto": "primary prevention ICD implantation within 40 days of an MI does not improve outcomes."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, momento del desfibrilador",
+   "texto": "A 3-month period after uptitration of FMT before considering ICD implantation is reasonable."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no ha demostrado beneficio en esta fase.",
-  "No: la FEVI puede recuperarse.",
-  "No: la decisión se revisa después.",
-  "Correcta: deben pasar al menos 40 días."
+  "No: en los primeros 40 días no mejora el pronóstico.",
+  "No: un mes sigue dentro de los primeros 40 días.",
+  "Correcta: antes de ese plazo no se recomienda.",
+  "No: se reconsidera tras optimizar el tratamiento, no solo ante arritmias."
  ]
 },
 {
@@ -35872,29 +36448,41 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: calcioantagonista que se debe evitar",
  "difficulty": "residencia",
  "src": "esc_ic26",
- "vignette": "Hombre de 66 años con falla cardíaca y <span class='hy'>FEVI de 32 %</span>. Persiste con presión alta y alguien propone agregar diltiazem. ¿Qué decides?",
+ "vignette": "Hombre de 66 años con falla cardíaca y <span class='hy'>FEVI de 32 %</span>, euvolémico y con los fármacos fundamentales ya titulados, sigue hipertenso. ¿Qué antihipertensivo es razonable añadir?",
  "options": [
-  "Iniciarlo en dosis baja",
-  "Cambiarlo por verapamilo",
-  "Usarlo solo si la frecuencia es alta",
-  "No usarlo por su efecto inotrópico"
+  "Diltiazem",
+  "Verapamilo",
+  "Amlodipino",
+  "Doxazosina"
  ],
- "correct": 3,
- "whyCorrect": "Verapamilo y diltiazem no se recomiendan con fracción reducida porque su efecto inotrópico negativo puede desencadenar descompensaciones.",
- "pearl": "Primero se optimizan los fármacos fundamentales, que también bajan la presión.",
+ "correct": 2,
+ "whyCorrect": "En fracción reducida, si hace falta otro antihipertensivo pueden considerarse amlodipino o felodipino en el paciente euvolémico. Verapamilo y diltiazem no se recomiendan y los alfabloqueadores tampoco para la presión.",
+ "pearl": "Primero se titulan los fármacos fundamentales, que también bajan la presión.",
  "trap": "Tratar la presión sin mirar la fracción de eyección.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Fármacos a evitar",
-   "texto": "are not recommended in patients with HFrEF due to their negative inotropic effects"
+   "donde": "Guía ESC de insuficiencia cardiaca, hipertensión",
+   "texto": "If additional agents are required, amlodipine or felodipine may be considered provided the patient is euvolaemic."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, hipertensión",
+   "texto": "FMT also lowers blood pressure."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, hipertensión, alfabloqueadores",
+   "texto": "Alpha-blockers may be continued for the treatment of prostatic hyperplasia in the absence of hypotension but are not recommended for the treatment of hypertension in HFrEF."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, calcioantagonistas",
+   "texto": "Non-dihydropyridine calcium channel blockers (verapamil and diltiazem) are not recommended in patients with HFrEF due to their negative inotropic effects"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la dosis no quita el riesgo.",
-  "No: tiene el mismo problema.",
-  "No: la frecuencia alta no cambia la advertencia.",
-  "Correcta: pueden precipitar falla."
+  "No: su efecto inotrópico negativo puede precipitar descompensación.",
+  "No: tiene la misma advertencia que el diltiazem.",
+  "Correcta: puede considerarse si está euvolémico.",
+  "No: los alfabloqueadores no se recomiendan para la presión aquí."
  ]
 },
 {
@@ -35903,29 +36491,33 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: dosis inicial de diurético intravenoso",
  "difficulty": "dificil",
  "src": "esc_ic26",
- "vignette": "Mujer de 70 años que toma <span class='hy'>furosemida 40 mg al día</span> ingresa congestiva y con presión conservada. ¿Qué dosis intravenosa inicial usas?",
+ "vignette": "Mujer de 70 años que toma <span class='hy'>furosemida 40 mg al día</span> ingresa congestiva y con presión conservada. Según la guía europea, ¿qué dosis intravenosa inicial usas?",
  "options": [
   "20 mg de furosemida",
   "40 mg de furosemida",
   "80 mg de furosemida",
-  "600 mg de furosemida"
+  "160 mg de furosemida"
  ],
  "correct": 2,
  "whyCorrect": "En quien ya usa diurético de asa se inicia con el doble de la dosis oral diaria. Sin uso previo, con 40 mg.",
- "pearl": "La enfermedad renal puede exigir una dosis inicial mayor.",
+ "pearl": "La respuesta se vigila con el sodio urinario a las 2 horas y el gasto urinario.",
  "trap": "Repetir por vía venosa la misma dosis que ya toma.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
-   "texto": "or double daily oral dose in chronic users"
+   "donde": "Guía ESC de insuficiencia cardiaca, algoritmo de diuréticos",
+   "texto": "(40 mg furosemide in diuretic naive or double daily oral dose in chronic users)"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, respuesta diurética",
+   "texto": "A satisfactory diuretic response can be defined as a uNa+ content ≥70 mEq/L at 2 h or by a urine output ≥100 mL/h"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es menor que su dosis habitual.",
   "No: es la dosis para quien no toma diurético.",
-  "Correcta: duplica su dosis diaria.",
-  "No: es el máximo diario, no la dosis inicial."
+  "Correcta: es el doble de su dosis oral diaria.",
+  "No: es cuatro veces su dosis, no el doble."
  ]
 },
 {
@@ -35934,29 +36526,49 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: respuesta insuficiente al diurético",
  "difficulty": "avanzada",
  "src": "esc_ic26",
- "vignette": "Hombre de 67 años con descompensación. Dos horas después del diurético intravenoso el <span class='hy'>sodio urinario es de 40 mmol/L</span> y sigue congestivo. ¿Qué sigue?",
+ "vignette": "Hombre de 67 años con descompensación y presión de 125/80. Dos horas después del diurético intravenoso el <span class='hy'>sodio urinario es de 40 mmol/L</span> y sigue congestivo. ¿Qué sigue?",
  "options": [
-  "Esperar 24 horas y revisar primero el peso",
+  "Repetir la misma dosis cada 12 horas",
   "Doblar la dosis del diurético de asa",
-  "Restringir más el sodio y observar",
-  "Suspenderlo e iniciar dobutamina"
+  "Añadir un inotrópico intravenoso",
+  "Iniciar ultrafiltración"
  ],
  "correct": 1,
- "whyCorrect": "Un sodio urinario menor de 70 mmol/L a las 2 horas indica respuesta insuficiente. Se puede doblar la dosis intravenosa o añadir un diurético de otro tipo.",
+ "whyCorrect": "Un sodio urinario menor de 70 mmol/L a las 2 horas indica respuesta insuficiente. Se puede doblar la dosis del diurético de asa o añadir un diurético de otro tipo.",
  "pearl": "También sirve el gasto urinario: la meta es 100 mL por hora o más en las primeras 6 horas.",
  "trap": "Juzgar la respuesta solo al día siguiente con el peso.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descongestión",
-   "texto": "If there is an insufficient diuretic response, the loop diuretic"
+   "donde": "Guía ESC de insuficiencia cardiaca, algoritmo de diuréticos",
+   "texto": "Spot uNa+ at 2 h ≥70 mmol/L"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, algoritmo de diuréticos",
+   "texto": "Repeat the diuretic regime every 12 h until complete decongestion"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, algoritmo de diuréticos",
+   "texto": "Double the dose of loop diuretic OR Consider adding i.v. acetazolamide"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, respuesta diurética",
+   "texto": "by a urine output ≥100 mL/h during the first 6 h"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, inotrópicos",
+   "texto": "Inotropic agents may be considered in patients with DHF, systolic blood pressure <90 mmHg and evidence of hypoperfusion"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, algoritmo de diuréticos",
+   "texto": "Consider ultrafiltration in case of unsuccessful decongestion despite maximal diuretic therapy"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: retrasa la descongestión.",
-  "Correcta: escala temprano según la natriuresis.",
-  "No: no corrige la resistencia al diurético.",
-  "No: no hay hipoperfusión que pida inotrópico."
+  "No: se repite el mismo esquema cuando la respuesta fue suficiente.",
+  "Correcta: la natriuresis es insuficiente.",
+  "No: no tiene hipotensión ni hipoperfusión.",
+  "No: se considera si falla la descongestión tras escalar."
  ]
 },
 {
@@ -35965,29 +36577,33 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: opiáceos en la descompensación",
  "difficulty": "residencia",
  "src": "esc_ic26",
- "vignette": "Mujer de 76 años con edema pulmonar por falla cardíaca. Está disneica, sin dolor ni ansiedad intensa. Un interno propone <span class='hy'>morfina de rutina</span>. ¿Qué respondes?",
+ "vignette": "Mujer de 76 años con edema pulmonar por falla cardíaca, disneica y alerta. El equipo discute el uso de <span class='hy'>morfina</span>. ¿Cuándo sí la considerarías?",
  "options": [
-  "Aplicarla para reducir la precarga y la disnea",
-  "Usarla solo junto con oxígeno",
-  "No usarla de rutina por riesgo de daño",
-  "Darla si la presión es alta"
+  "Si el edema pulmonar es cardiogénico",
+  "Si la presión arterial está elevada",
+  "Si la saturación cae por debajo de 90 %",
+  "Si hay ansiedad intensa que no cede"
  ],
- "correct": 2,
+ "correct": 3,
  "whyCorrect": "Los opiáceos no se recomiendan de rutina en la descompensación. Se reservan para dolor o ansiedad intensos o refractarios.",
  "pearl": "El oxígeno se indica si la saturación está por debajo de 90 %.",
- "trap": "Mantener el esquema antiguo de morfina para todo edema pulmonar.",
+ "trap": "Usar morfina por costumbre en todo edema pulmonar.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Descompensación",
-   "texto": "Routine use of opiates is not recommended in patients with DHF unless severe/intractable pain or anxiety"
+   "donde": "Guía ESC de insuficiencia cardiaca, opiáceos",
+   "texto": "Routine use of opiates is not recommended in patients with DHF unless severe/intractable pain or anxiety, due to risk of harm."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, oxígeno",
+   "texto": "Oxygen is recommended in patients with SpO2 <90% or PaO2 <60 mmHg to correct hypoxaemia."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el beneficio no compensa el riesgo.",
-  "No: el oxígeno no elimina el riesgo.",
-  "Correcta: puede causar daño.",
-  "No: la presión no es la indicación."
+  "No: los opiáceos no se recomiendan de rutina en la descompensación.",
+  "No: la presión no es la indicación.",
+  "No: la hipoxemia se corrige con oxígeno.",
+  "Correcta: se limita a dolor o ansiedad intensos o refractarios."
  ]
 },
 {
@@ -35996,29 +36612,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: anemia y eritropoyetina",
  "difficulty": "avanzada",
  "src": "esc_ic26",
- "vignette": "Hombre de 69 años con falla cardíaca de fracción reducida, hemoglobina de 10,5 g/dL y <span class='hy'>hierro normal</span>. Proponen un estimulante de la eritropoyesis para la anemia. ¿Qué haces?",
+ "vignette": "Hombre de 69 años con falla cardíaca de fracción reducida, hemoglobina de 10,5 g/dL y <span class='hy'>hierro normal</span>. Se discute usar un estimulante de la eritropoyesis para la anemia. ¿Qué haces?",
  "options": [
-  "Iniciarlo con meta de hemoglobina 13",
-  "Iniciarlo en dosis baja y vigilar",
-  "Usarlo solo si la clase es III o IV",
-  "No usarlo: aumenta la trombosis"
+  "Usar el estimulante con meta de 13 g/dL",
+  "Usar el estimulante mientras se estudia la causa",
+  "Estudiar la causa sin usar el estimulante",
+  "Vigilar la hemoglobina sin estudiar la causa"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "En la anemia asociada a falla cardíaca se deben evitar estos agentes: no redujeron muertes ni hospitalizaciones y aumentaron los eventos tromboembólicos.",
- "pearl": "Siempre se debe buscar la causa de la anemia, incluido el déficit de hierro.",
+ "pearl": "La evaluación básica incluye hemograma y estado del hierro.",
  "trap": "Corregir la cifra de hemoglobina como si mejorara el pronóstico.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Anemia",
-   "texto": "agents should be avoided for the treatment of anaemia related"
+   "donde": "Guía ESC de insuficiencia cardiaca, anemia",
+   "texto": "darbepoetin-alpha failed to reduce all-cause death or HFH and showed an increased risk of thromboembolic events."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, anemia",
+   "texto": "erythropoietin-stimulating agents should be avoided for the treatment of anaemia related to HF."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, laboratorios básicos",
+   "texto": "Basic investigations, such as serum urea and electrolytes, creatinine, full blood count, glycated haemoglobin, lipids, iron status [transferrin saturation (TSAT) and ferritin], liver and thyroid function tests, are recommended to assess for and evaluate comorbidities, to provide prognostic information, and to guide potential therapy."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: subir la meta aumenta el riesgo.",
-  "No: la dosis no elimina el riesgo.",
-  "No: la clase funcional no lo justifica.",
-  "Correcta: hay daño sin beneficio."
+  "No: estos fármacos deben evitarse en la anemia de la falla.",
+  "No: estudiar la causa no autoriza el estimulante, que debe evitarse.",
+  "Correcta: no mejoran desenlaces y aumentan la trombosis.",
+  "No: se recomienda evaluar para orientar el tratamiento."
  ]
 },
 {
@@ -36027,29 +36651,45 @@ MP_CONTENIDO.agregar({
  "topic": "Cardiología · Insuficiencia cardíaca: déficit de hierro",
  "difficulty": "residencia",
  "src": "esc_ic26",
- "vignette": "Mujer de 64 años con falla de fracción reducida, fatiga y <span class='hy'>ferritina de 60 ng/mL</span>, con hemoglobina normal. ¿Qué indicas para mejorar síntomas y calidad de vida?",
+ "vignette": "Mujer de 64 años con falla de fracción reducida y fatiga, con hemoglobina normal, <span class='hy'>ferritina de 60 ng/mL</span> y saturación de transferrina de 14 %. ¿Qué indicas para mejorar síntomas y calidad de vida?",
  "options": [
-  "Hierro oral durante tres meses",
-  "Ninguno: no tiene anemia",
-  "Hierro por vía intravenosa",
-  "Transfusión de glóbulos rojos"
+  "Hierro oral",
+  "Hierro intravenoso",
+  "Hierro oral solo si aparece anemia",
+  "Hierro intravenoso solo si aparece anemia"
  ],
- "correct": 2,
- "whyCorrect": "Se recomienda hierro intravenoso en la falla sintomática de fracción reducida con déficit de hierro, aun sin anemia, para mejorar síntomas y calidad de vida.",
- "pearl": "El déficit se define con ferritina menor de 100 ng/mL, o 100 a 299 con saturación menor de 20 %.",
+ "correct": 1,
+ "whyCorrect": "Se recomienda hierro intravenoso en la falla sintomática de fracción reducida con déficit de hierro para mejorar síntomas y calidad de vida.",
+ "pearl": "El déficit se ha definido como ferritina menor de 100 ng/mL, o 100 a 299 con saturación menor de 20 %; la guía apoya ahora usar la saturación menor de 20 %.",
  "trap": "Buscar hierro solo cuando hay anemia.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Hierro",
-   "texto": "supplementation is recommended in patients with symptomatic HFrEF and ID to alleviate HF symp"
+   "donde": "Guía ESC de insuficiencia cardiaca, hierro",
+   "texto": "Intravenous iron supplementation is recommended in patients with symptomatic HFrEF and iron deficiency to alleviate HF symptoms and improve QoL."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, definición de déficit de hierro",
+   "texto": "ID has been defined as either ferritin <100 ng/mL, or ferritin 100–299 ng/mL with TSAT <20%."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, definición de déficit de hierro",
+   "texto": "The Task Force supports the use of this most recent definition of ID"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, definición de déficit de hierro",
+   "texto": "an alternative definition of ID—TSAT <20%—has been proposed"
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, anemia",
+   "texto": "erythropoietin-stimulating agents should be avoided for the treatment of anaemia related to HF."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la vía oral no es la recomendada aquí.",
-  "No: el déficit se trata aunque no haya anemia.",
-  "Correcta: es la vía con beneficio demostrado.",
-  "No: no hay indicación de transfundir."
+  "No: la recomendación es para el hierro intravenoso.",
+  "Correcta: mejora síntomas y calidad de vida.",
+  "No: la indicación depende del déficit y los síntomas, y es por vía venosa.",
+  "No: la indicación depende del déficit de hierro y los síntomas, no de la anemia."
  ]
 },
 {
@@ -36060,27 +36700,31 @@ MP_CONTENIDO.agregar({
  "src": "esc_ic26",
  "vignette": "Hombre de 61 años listo para el alta tras una descompensación, ya sin congestión. ¿Cómo organizas el <span class='hy'>tratamiento de fondo</span>?",
  "options": [
-  "Iniciarlo en la consulta de control a los tres meses",
-  "Iniciar y titular rápido desde antes del alta",
-  "Un fármaco nuevo cada seis semanas",
-  "Solo diurético hasta repetir el eco"
+  "Iniciar antes del alta y titular rápido",
+  "Iniciar antes del alta y titular cada 3 meses",
+  "Iniciar en el control y titular rápido",
+  "Iniciar en el control y titular cada 3 meses"
  ],
- "correct": 1,
+ "correct": 0,
  "whyCorrect": "Se recomienda iniciar y titular rápidamente antes del alta, con controles frecuentes en las primeras 6 semanas, para reducir reingresos y muerte.",
  "pearl": "Antes del alta hay que descartar congestión persistente.",
  "trap": "Dejar la optimización para después.",
  "cita": [
   {
-   "donde": "Guía ESC 2026 de insuficiencia cardíaca, Egreso",
-   "texto": "rapid initiation and uptitration of FMT before discharge"
+   "donde": "Guía ESC de insuficiencia cardiaca, alta",
+   "texto": "An intensive strategy of rapid initiation and uptitration of FMT before discharge and during frequent follow-up visits in the first 6 weeks following an HFH is recommended to reduce the risk of HF rehospitalization or death."
+  },
+  {
+   "donde": "Guía ESC de insuficiencia cardiaca, alta",
+   "texto": "before discharge is recommended in patients hospitalized for DHF to exclude persistent signs of congestion."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se pierde el periodo de mayor riesgo.",
-  "Correcta: reduce reingresos y mortalidad.",
-  "No: la secuencia lenta retrasa el beneficio.",
-  "No: el diurético no modifica el pronóstico."
+  "Correcta: reduce reingresos y muerte.",
+  "No: la titulación debe ser rápida, con controles en las primeras 6 semanas.",
+  "No: se inicia antes del alta.",
+  "No: retrasa el inicio y la titulación."
  ]
 },
 {
@@ -37021,27 +37665,35 @@ MP_CONTENIDO.agregar({
  "src": "aha_esp25",
  "vignette": "Montañista hallado sin pulso tras horas a la intemperie, con temperatura central de 24 °C, <span class='hy'>rigidez y pupilas dilatadas fijas</span>. No hay lesiones letales. ¿Qué haces?",
  "options": [
-  "Reanimar y recalentar a la vez",
-  "Declarar la muerte en el sitio",
-  "Recalentar y reanimar solo si hay pulso",
-  "Esperar la medicina legal"
+  "Recalentar hasta 30 °C y después reanimar",
+  "Reanimar y recalentar de forma simultánea",
+  "Reanimar sin iniciar el recalentamiento",
+  "Declarar la muerte sin iniciar maniobras"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "En hipotermia grave, la rigidez aparente y las pupilas fijas no son signos confiables de muerte: si no hay lesión letal evidente se reanima de forma completa mientras se recalienta.",
  "pearl": "La hipotermia reduce el consumo de oxígeno y permite recuperación neurológica tras paros prolongados.",
  "trap": "Guiarse por los signos habituales de muerte en un paciente congelado.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Reanimación",
-   "texto": "full resuscitative measures should be performed immediately and continued concurrently with rewarming"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "full resuscitative measures should be performed immediately and continued concurrently with rewarming."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, introducción",
+   "texto": "Apparent rigor mortis or fixed dilated pupils may not be reliable signs of death in this setting."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, introducción",
+   "texto": "Hypothermia decreases the body’s metabolic rate and oxygen consumption, improving the chance of survival and neurological recovery even after prolonged cardiac arrest."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: ambas cosas a la vez.",
-  "No: los signos no son confiables.",
-  "No: sin circulación no habrá pulso.",
-  "No: puede haber recuperación."
+  "No: la reanimación no se aplaza hasta recalentar.",
+  "Correcta: ambas se hacen a la vez.",
+  "No: la reanimación va junto con el recalentamiento.",
+  "No: la rigidez y las pupilas fijas no son signos confiables."
  ]
 },
 {
@@ -37050,29 +37702,37 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Hipotermia: desfibrilación",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "Adulto en paro por hipotermia, temperatura 26 °C y fibrilación ventricular. La <span class='hy'>primera descarga no fue efectiva</span>. ¿Qué es razonable con las siguientes?",
+ "vignette": "Adulto en paro por hipotermia, temperatura 26 °C y fibrilación ventricular. <span class='hy'>Tres descargas</span> no han sido efectivas. ¿Qué es razonable hacer con las siguientes?",
  "options": [
-  "Descargas cada 2 minutos sin límite",
-  "Duplicar la energía y repetir ya",
+  "Repetirlas cada 2 minutos",
+  "Diferirlas hasta llegar a 28 °C",
   "Diferirlas hasta llegar a 30 °C",
-  "Suspender la reanimación"
+  "Diferirlas hasta llegar a 34 °C"
  ],
  "correct": 2,
- "whyCorrect": "Puede ser razonable desfibrilar una vez y, si no funciona, diferir nuevas descargas hasta una temperatura central de 30 °C.",
- "pearl": "El corazón hipotérmico responde peor y las descargas repetidas pueden lesionarlo.",
+ "whyCorrect": "Puede ser razonable desfibrilar una vez y, si no funciona, diferir nuevas descargas hasta una temperatura central de 30 °C; tras tres descargas fallidas no se insiste.",
+ "pearl": "El corazón hipotérmico responde peor y las descargas excesivas pueden lesionar el miocardio.",
  "trap": "Seguir el ciclo normotérmico de descargas.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Desfibrilación",
-   "texto": "defibrillate once and if unsuc"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "it may be reasonable to defibrillate once and if unsuccessful, defer further defibrillation until the core temperature is ≥30 °C (86 °F)."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento de la desfibrilación",
+   "texto": "the hypothermic heart may be less responsive to defibrillation"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento de la desfibrilación",
+   "texto": "If VT or VF persists, excessive defibrillation attempts may lead to myocardial injury."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: aumentan el daño miocárdico.",
-  "No: la energía no es el problema.",
-  "Correcta: se recalienta primero.",
-  "No: aún puede recuperarse."
+  "No: insistir puede lesionar el miocardio.",
+  "No: el umbral descrito es 30 °C.",
+  "Correcta: se recalienta antes de volver a descargar.",
+  "No: el umbral descrito es 30 °C."
  ]
 },
 {
@@ -37081,29 +37741,33 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Hipotermia: adrenalina",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "Esquiador rescatado de un alud, sin pulso y muy frío; enfermería alista <span class='hy'>adrenalina</span>. ¿Por debajo de qué temperatura central puede ser razonable aplazarla?",
+ "vignette": "Esquiador rescatado de un alud, sin pulso y muy frío. El equipo decide aplazar la <span class='hy'>adrenalina</span>. ¿Cuál es la razón?",
  "options": [
-  "25 °C",
-  "30 °C",
-  "34 °C",
-  "36 °C"
+  "Se metaboliza lento y puede acumularse",
+  "Se elimina más rápido por la diuresis del frío",
+  "Anula el efecto de las descargas eléctricas",
+  "Enfría más al reducir el flujo de la piel"
  ],
- "correct": 1,
- "whyCorrect": "Puede ser razonable diferir la adrenalina hasta una temperatura central de 30 °C.",
- "pearl": "El metabolismo lento favorece la acumulación y toxicidad del fármaco.",
- "trap": "Administrarla cada 3 a 5 minutos como en normotermia.",
+ "correct": 0,
+ "whyCorrect": "Con la hipotermia el corazón puede responder menos a los fármacos, y el metabolismo enlentecido hace que la adrenalina se acumule y sea tóxica. Puede ser razonable diferirla hasta una temperatura central de 30 °C.",
+ "pearl": "El umbral descrito para diferirla en el adulto es 30 °C.",
+ "trap": "Administrarla igual que en normotermia.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Adrenalina",
-   "texto": "defer administration of epinephrine until"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "It may be reasonable to defer administration of epinephrine until the core temperature is ≥30 °C (86 °F) for adults in hypothermic cardiac arrest."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, texto de apoyo",
+   "texto": "However, hypothermic hearts may be less responsive to cardiovascular drugs, and slowed metabolism due to … hypothermia raises concerns for epinephrine accumulation and toxicity."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es inferior al corte.",
-  "Correcta: es el umbral descrito.",
-  "No: es hipotermia leve.",
-  "No: es casi normotermia."
+  "Correcta: el metabolismo enlentecido lleva a acumulación y toxicidad.",
+  "No: ocurre lo contrario, el metabolismo se enlentece.",
+  "No: las razones descritas son la menor respuesta del corazón frío y la acumulación.",
+  "No: las razones descritas son la menor respuesta del corazón frío y la acumulación."
  ]
 },
 {
@@ -37115,25 +37779,37 @@ MP_CONTENIDO.agregar({
  "vignette": "Excursionista perdido dos noches ingresa en paro y con 23 °C a un hospital de cuarto nivel. ¿Con qué <span class='hy'>método</span> es razonable subir su temperatura?",
  "options": [
   "Mantas térmicas de aire caliente",
-  "Lavado gástrico con agua tibia",
+  "Lavado torácico y peritoneal tibio",
   "Líquidos intravenosos tibios",
   "Soporte vital extracorpóreo"
  ],
  "correct": 3,
  "whyCorrect": "Es razonable recalentar con soporte vital extracorpóreo al adulto en paro por hipotermia; además aporta circulación.",
- "pearl": "Se prefiere la oxigenación por membrana extracorpórea sobre el puente cardiopulmonar.",
- "trap": "Limitarse a medidas externas cuando no hay circulación.",
+ "pearl": "Para recalentar se prefiere la oxigenación por membrana extracorpórea sobre el puente cardiopulmonar.",
+ "trap": "Limitarse a medidas de recalentamiento que no sostienen la circulación.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Soporte extracorpóreo",
-   "texto": "reasonable to rewarm adults in hypothermic cardiac arrest using ECLS"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "It is reasonable to rewarm adults in hypothermic cardiac arrest using ECLS."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, introducción",
+   "texto": "Warming through ECLS is possible at some centers and also provides circulatory support."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, métodos de recalentamiento",
+   "texto": "warm water lavage of the thoracic and peritoneal cavities"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento del soporte extracorpóreo",
+   "texto": "The use of ECMO is preferable over CPB"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es insuficiente en paro.",
-  "No: no es un método eficaz.",
-  "No: son solo complemento.",
+  "No: en paro se prefiere el soporte extracorpóreo, que sostiene la circulación.",
+  "No: recalienta, pero no aporta soporte circulatorio.",
+  "No: recalientan, pero no sostienen la circulación.",
   "Correcta: recalienta y sostiene la circulación."
  ]
 },
@@ -37143,7 +37819,7 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Hipotermia: a qué hospital llevar",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "Paro por hipotermia en zona rural. ¿Hasta qué <span class='hy'>tiempo de traslado</span> puede ser razonable remitir a un centro con soporte extracorpóreo?",
+ "vignette": "Paro por hipotermia en zona rural. ¿Hasta qué <span class='hy'>tiempo de traslado</span> puede ser razonable remitir al centro de referencia?",
  "options": [
   "1 hora",
   "3 horas",
@@ -37152,20 +37828,24 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 2,
  "whyCorrect": "Puede ser razonable trasladar al adulto en paro hipotérmico a un centro con soporte extracorpóreo si se alcanza en 6 horas.",
- "pearl": "Durante rescates difíciles puede hacerse reanimación diferida o intermitente.",
+ "pearl": "Si no es posible reanimar de forma continua en el rescate, se puede hacer diferida o intermitente.",
  "trap": "Descartar la remisión por la duración del paro.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Traslado",
-   "texto": "if it can be reached within 6 hours"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "It may be reasonable to transport adults in hypothermic cardiac arrest to a center with ECLS capability if it can be reached within 6 hours."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "it may be reasonable to perform delayed or intermittent CPR during the resuscitation of adults in hypothermic cardiac arrest to facilitate rapid extraction."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es más restrictivo.",
-  "No: es más restrictivo.",
+  "No: el plazo descrito es de 6 horas.",
+  "No: el plazo descrito es de 6 horas.",
   "Correcta: es el plazo descrito.",
-  "No: excede lo descrito."
+  "No: supera el plazo descrito."
  ]
 },
 {
@@ -37174,29 +37854,37 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Hipotermia: capnografía",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "Durante la reanimación de un adulto hipotérmico, el CO2 espirado es de 8 mmHg. El equipo propone <span class='hy'>terminarla por ese valor</span>. ¿Qué respondes?",
+ "vignette": "Durante la reanimación de un adulto hipotérmico, el CO2 espirado es de 8 mmHg. El equipo discute <span class='hy'>qué hacer con ese valor</span>. ¿Qué indicas?",
  "options": [
-  "No usarlo para predecir el desenlace",
-  "Terminar: es un pronóstico fatal",
-  "Terminar si persiste 20 minutos",
-  "Terminar si el potasio es normal"
+  "Seguir sin usar ese valor como pronóstico",
+  "Seguir solo si el valor sube de 10 mmHg",
+  "Terminar las maniobras en este momento",
+  "Terminar si persiste así por 20 minutos"
  ],
  "correct": 0,
  "whyCorrect": "En el paro hipotérmico no se recomienda usar el CO2 espirado para predecir desenlaces: suele ser más bajo que en normotermia.",
- "pearl": "Sigue siendo útil para confirmar el tubo y vigilar la ventilación.",
- "trap": "Aplicar el umbral de capnografía del paro normotérmico.",
+ "pearl": "El CO2 espirado sigue sirviendo para confirmar el tubo y vigilar la ventilación.",
+ "trap": "Aplicar al paro hipotérmico la lectura de la capnografía del paro normotérmico.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Capnografía",
-   "texto": "not recommended to use end-tidal carbon dioxide"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, recomendaciones",
+   "texto": "It is not recommended to use end-tidal carbon dioxide (ETCO2) to predict outcomes for adults in hypothermic cardiac arrest."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento del CO2 espirado",
+   "texto": "45% of adult survivors had ETCO2 ≤10 mm Hg at hospital admission"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento del CO2 espirado",
+   "texto": "ETCO2 measurement by waveform capnography is utilized for confirmation of correct endotracheal tube placement and monitoring ventilation"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: no es confiable aquí.",
-  "No: puede sobrevivir con valores bajos.",
-  "No: el tiempo no lo valida.",
-  "No: un potasio normal favorece seguir."
+  "Correcta: en hipotermia no predice el desenlace.",
+  "No: en hipotermia no se recomienda usarlo para predecir, suba o no.",
+  "No: hubo sobrevivientes con valores bajos.",
+  "No: este valor no sirve para decidir, aunque persista."
  ]
 },
 {
@@ -37207,10 +37895,10 @@ MP_CONTENIDO.agregar({
  "src": "aha_esp25",
  "vignette": "Niño de 7 años sacado de una piscina, sin respuesta ni respiración. Llega un <span class='hy'>desfibrilador externo</span>. ¿Qué se hace primero?",
  "options": [
-  "Conectar el desfibrilador",
-  "Compresiones abdominales",
-  "Compresiones sin ventilar",
-  "Reanimación con ventilaciones"
+  "Conectar el desfibrilador antes de ventilar",
+  "Comprimir el abdomen para expulsar agua",
+  "Iniciar compresiones sin ventilaciones",
+  "Iniciar reanimación con ventilaciones"
  ],
  "correct": 3,
  "whyCorrect": "En el paro por ahogamiento la reanimación con ventilaciones debe iniciar antes de aplicar el desfibrilador, porque el origen suele ser hipóxico.",
@@ -37218,16 +37906,32 @@ MP_CONTENIDO.agregar({
  "trap": "Aplicar la secuencia del paro súbito del adulto.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Secuencia",
-   "texto": "CPR with breaths should be started before"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, desfibrilador",
+   "texto": "CPR with breaths should be started before AED or defibrillator application."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, reanimación",
+   "texto": "after removal from the water, CPR with breaths and chest compressions should be provided."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, sinopsis",
+   "texto": "Cardiac arrest following drowning is most often due to a hypoxic mechanism"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, desfibrilador",
+   "texto": "AED use is reasonable for adults and children in cardiac arrest following drowning."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, desfibrilador",
+   "texto": "Initial shockable rhythms constitute a minority"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: retrasa la oxigenación.",
-  "No: no expulsan agua y provocan vómito.",
-  "No: las ventilaciones son clave.",
-  "Correcta: primero oxigenar."
+  "No: la reanimación con ventilaciones va primero.",
+  "No: lo indicado es reanimar con ventilaciones y compresiones.",
+  "No: en ahogamiento las ventilaciones son parte de la reanimación.",
+  "Correcta: primero oxigenar y comprimir."
  ]
 },
 {
@@ -37236,29 +37940,41 @@ MP_CONTENIDO.agregar({
  "topic": "Reanimación · Ahogamiento: ventilación en el agua",
  "difficulty": "dificil",
  "src": "aha_esp25",
- "vignette": "Socorrista entrenado alcanza a un bañista <span class='hy'>inconsciente</span> lejos de la orilla; puede ventilar sin ponerse en riesgo. ¿Qué es razonable?",
+ "vignette": "Socorrista entrenado alcanza a un bañista <span class='hy'>inconsciente</span> lejos de la orilla. ¿Qué es razonable?",
  "options": [
-  "Esperar a llegar a tierra",
-  "Hacer compresiones en el agua",
+  "Esperar a llegar a tierra para ventilar",
+  "Hacer compresiones torácicas en el agua",
   "Dar ventilaciones dentro del agua",
-  "Buscar pulso durante un minuto"
+  "Buscar el pulso antes de ventilar"
  ],
  "correct": 2,
  "whyCorrect": "Puede ser razonable que el rescatista entrenado dé ventilaciones en el agua al que no responde, si no compromete su propia seguridad.",
- "pearl": "El ahogamiento progresa de paro respiratorio a paro cardiaco.",
+ "pearl": "El ahogamiento puede progresar de paro respiratorio a paro cardiaco.",
  "trap": "Posponer toda ventilación hasta sacarlo.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Ventilación",
-   "texto": "in-water breaths to an unresponsive"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, ventilación en el agua",
+   "texto": "It may be reasonable for appropriately trained rescuers to provide in-water breaths to an unresponsive adult or child who has drowned if it does not compromise their own safety."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, sinopsis",
+   "texto": "The drowning process involves initial hypoxia that may progress to respiratory arrest followed by cardiac arrest"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, sinopsis",
+   "texto": "not necessarily confirmed in cardiac arrest"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, ahogamiento, sustento",
+   "texto": "When respiratory arrest is addressed by breaths that interrupt the drowning process, the death rate is lower"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se prolonga la hipoxia.",
-  "No: no son efectivas en el agua.",
-  "Correcta: interrumpe la progresión.",
-  "No: retrasa la atención."
+  "No: ventilar en el agua puede interrumpir antes el ahogamiento.",
+  "No: lo que se describe en el agua son las ventilaciones.",
+  "Correcta: es razonable si no arriesga su seguridad.",
+  "No: la ventilación no exige confirmar antes el paro."
  ]
 },
 {
@@ -46817,27 +47533,47 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Hombre de 72 años con lentitud, rigidez y temblor de reposo asimétrico de un año, que ya le <span class='hy'>impide abotonarse y caminar con seguridad</span>. ¿Con qué se inicia el tratamiento principal de los síntomas motores?",
  "options": [
-  "Levodopa oral con un inhibidor de la descarboxilasa",
-  "Trihexifenidilo para controlar primero el temblor",
-  "Estimulación cerebral profunda del núcleo subtalámico",
-  "Selegilina sola con el fin de frenar la progresión"
+  "Levodopa con carbidopa",
+  "Amantadina",
+  "Estimulación del núcleo subtalámico",
+  "Pramipexol"
  ],
  "correct": 0,
- "whyCorrect": "Las formulaciones orales de levodopa son el tratamiento principal de los síntomas motores. Ningún fármaco ha demostrado frenar la progresión.",
- "pearl": "Síntomas motores que limitan: levodopa.",
- "trap": "Dar anticolinérgico a un adulto mayor o esperar neuroprotección de un inhibidor de la MAO-B.",
+ "whyCorrect": "Las formulaciones orales de levodopa son el tratamiento principal de los síntomas motores. Ninguna terapia ha demostrado frenar la progresión.",
+ "pearl": "En algunos pacientes el temblor responde menos a la levodopa que la bradicinesia y la rigidez.",
+ "trap": "Iniciar un anticolinérgico en un adulto mayor o esperar neuroprotección de un inhibidor de la MAO-B.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, tratamiento motor",
-   "texto": "Oral formulations of levodopa are the main treatment for motor symptoms"
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Oral formulations of levodopa are the main treatment for motor symptoms (Table 1), although tremor may be less responsive than bradykinesia and rigidity in some patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), puntos clave",
+   "texto": "No therapy has been proved to slow progression."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Most patients undergoing DBS therapy have motor fluctuations that are poorly controlled by medication, which justifies performing the procedure."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Dopamine agonists are currently used less commonly than in the past because of their unfavorable side-effect profile"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento",
+   "texto": "further study of these agents did not show a protective effect that was independent of their effect on symptoms."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "such as amantadine and istradefylline, can sometimes ameliorate motor fluctuations and reduce … dyskinesia when used as adjunctive therapy"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es el tratamiento principal y el más eficaz.",
-  "No: puede empeorar la cognición en el adulto mayor.",
-  "No: se reserva para fluctuaciones mal controladas con fármacos.",
-  "No: no frena la progresión ni basta con este compromiso."
+  "Correcta: la levodopa oral es el tratamiento principal de los síntomas motores.",
+  "No: no es el tratamiento principal; se usa como complemento.",
+  "No: se indica con fluctuaciones motoras que los fármacos controlan mal.",
+  "No: los agonistas se usan menos que antes por sus efectos adversos."
  ]
 },
 {
@@ -46848,27 +47584,43 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Mujer de 66 años con parkinsonismo que, tras varias semanas con dosis adecuadas de levodopa bien tomadas, <span class='hy'>no muestra ninguna mejoría motora</span> y ha tenido caídas tempranas. ¿Qué debe hacerse ante este hallazgo?",
  "options": [
-  "Concluir que es una forma resistente y operar pronto",
-  "Reconsiderar el diagnóstico de enfermedad de Parkinson",
-  "Añadir un anticolinérgico y mantener el diagnóstico",
-  "Suspender todo seguimiento por falta de opciones"
+  "Indicar estimulación cerebral profunda",
+  "Reconsiderar el diagnóstico",
+  "Añadir un inhibidor de la COMT",
+  "Pedir el estudio genético de LRRK2"
  ],
  "correct": 1,
- "whyCorrect": "La falta de respuesta motora a la levodopa obliga a replantear el diagnóstico; hay otros parkinsonismos, como la parálisis supranuclear o la atrofia multisistémica.",
- "pearl": "Sin respuesta a levodopa: probablemente no es Parkinson idiopático.",
- "trap": "Escalar tratamientos sin revisar el diagnóstico.",
+ "whyCorrect": "Si no hay respuesta motora a la levodopa, puede ser necesario reconsiderar el diagnóstico: hay otros parkinsonismos, como la parálisis supranuclear progresiva y la atrofia multisistémica.",
+ "pearl": "La resonancia ayuda a reconocer esos otros parkinsonismos.",
+ "trap": "Escalar el tratamiento sin revisar el diagnóstico.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, respuesta a levodopa",
-   "texto": "If patients do not have a motor response to levodopa, the diagno-sis may need to be reconsidered."
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "If patients do not have a motor response to levodopa, the diagnosis may need to be reconsidered."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), diagnóstico",
+   "texto": "Magnetic resonance imaging (MRI) of the brain can identify changes in basal ganglia or infratentorial structures that are characteristic of other neurodegenerative disorders involving parkinsonism but distinct from Parkinson’s disease, such as progressive supranuclear palsy13 and multiple-system atrophy."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Most patients undergoing DBS therapy have motor fluctuations that are poorly controlled by medication, which justifies performing the procedure."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), genética",
+   "texto": "variants in LRRK2 (present in approximately 1 to 2% of all cases and up to 40% of familial cases)"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la cirugía no sirve en quien no responde y no es Parkinson.",
-  "Correcta: la no respuesta apunta a otro tipo de parkinsonismo.",
-  "No: añadir fármacos no corrige un diagnóstico dudoso.",
-  "No: requiere estudio y manejo multidisciplinario."
+  "No: la estimulación se ofrece por fluctuaciones mal controladas con fármacos.",
+  "Correcta: la falta de respuesta motora apunta a revisar el diagnóstico.",
+  "No: potencia una levodopa que aquí no ha tenido ningún efecto.",
+  "No: la variante está en pocos casos y no resuelve por qué no hay respuesta."
  ]
 },
 {
@@ -46890,16 +47642,20 @@ MP_CONTENIDO.agregar({
  "trap": "Atribuirlo a deterioro cognitivo o a un problema de personalidad.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, efectos adversos",
-   "texto": "nausea, somnolence, sleep attacks, impulse-con-trol disorders, and peripheral edema."
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Dopamine agonists are currently used less commonly than in the past because of their unfavorable side-effect profile; side effects include dose-dependent … nausea, somnolence, sleep attacks, impulse-control disorders, and peripheral edema."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors, or MAO-B"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es el efecto característico de los agonistas.",
-  "No: actúa potenciando la levodopa y no es el efecto típico.",
-  "No: no es la causa habitual de este trastorno.",
-  "No: se usa sobre todo para discinesias y no explica el cuadro."
+  "Correcta: los trastornos del control de impulsos son un efecto de los agonistas.",
+  "No: potencia la levodopa; el efecto descrito es de los agonistas dopaminérgicos.",
+  "No: el efecto descrito es de los agonistas dopaminérgicos.",
+  "No: el efecto descrito es de los agonistas dopaminérgicos."
  ]
 },
 {
@@ -46910,27 +47666,39 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Mujer de 63 años que lleva cinco años con levodopa. Ahora los síntomas <span class='hy'>reaparecen antes de la siguiente toma</span>, sin discinesias ni alucinaciones. ¿Qué ajuste es apropiado?",
  "options": [
-  "Suspender la levodopa durante varias semanas",
-  "Cambiar la levodopa por un anticolinérgico",
-  "Fraccionar en tomas más frecuentes de levodopa",
-  "Añadir un antipsicótico de dosis baja nocturna"
+  "Añadir un anticolinérgico",
+  "Reducir la dosis total diaria de levodopa",
+  "Dar la levodopa en tomas más frecuentes",
+  "Sustituir la levodopa por amantadina de liberación prolongada"
  ],
  "correct": 2,
  "whyCorrect": "El acortamiento del efecto se maneja aumentando la dosis total o la frecuencia, pasando a liberación prolongada o añadiendo inhibidores de la COMT o de la MAO-B.",
- "pearl": "Fin de dosis: tomas más frecuentes, liberación prolongada o coadyuvante.",
+ "pearl": "Otras opciones son pasar a liberación prolongada o añadir un inhibidor de la COMT o de la MAO-B.",
  "trap": "Retirar la levodopa creyendo que dejó de funcionar.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, fluctuaciones",
-   "texto": "Strategies such as in-creasing the overall dose, increasing the frequen-cy of administration, or adding or switching to extended-release formulations are often used to address these fluctuations."
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Strategies such as increasing the overall dose, increasing the frequency of administration, or adding or switching to extended-release formulations are often used to address these fluctuations."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors, or MAO-B … inhibitors, which block synaptic dopamine metabolism."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "such as amantadine and istradefylline, can sometimes ameliorate motor fluctuations and reduce … dyskinesia when used as adjunctive therapy."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: suspenderla causa empeoramiento grave y no corrige el problema.",
-  "No: son menos eficaces y poco tolerados a esta edad.",
-  "Correcta: acorta los intervalos sin beneficio entre tomas.",
-  "No: no trata las fluctuaciones motoras y puede agravarlas."
+  "No: va dirigido al temblor y puede empeorar la cognición.",
+  "No: ante el acortamiento del efecto se aumenta la dosis o la frecuencia, no se reduce.",
+  "Correcta: es una de las estrategias para el acortamiento del efecto.",
+  "No: la amantadina se usa como complemento de la levodopa para las fluctuaciones."
  ]
 },
 {
@@ -46939,29 +47707,41 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Enfermedad de Parkinson: temblor en un anciano con olvidos",
  "difficulty": "dificil",
  "src": "nejm_parkinson24",
- "vignette": "Hombre de 81 años con enfermedad de Parkinson y <span class='hy'>quejas de memoria</span>. Persiste un temblor de reposo molesto y la familia pide un fármaco específico para el temblor. ¿Cuál conviene evitar?",
+ "vignette": "Hombre de 81 años con enfermedad de Parkinson y <span class='hy'>quejas de memoria</span>. Persiste un temblor de reposo molesto y la familia pide un fármaco específico para el temblor. ¿Cuál de estos conviene evitar?",
  "options": [
-  "Levodopa en dosis ajustada según respuesta",
-  "Biperideno o trihexifenidilo por el temblor",
-  "Fisioterapia y ejercicio regular supervisado",
-  "Rivastigmina si se confirma la demencia"
+  "Levodopa",
+  "Trihexifenidilo",
+  "Rivastigmina",
+  "Carbidopa con entacapona"
  ],
  "correct": 1,
  "whyCorrect": "Los anticolinérgicos para el temblor se usan poco porque pueden empeorar la cognición en los adultos mayores.",
  "pearl": "Anciano con Parkinson y memoria frágil: sin anticolinérgicos.",
- "trap": "Pautar el anticolinérgico porque el síntoma dominante es el temblor.",
+ "trap": "Formular el anticolinérgico porque el síntoma dominante es el temblor.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, anticolinérgicos",
-   "texto": "they may cause worsening cognition in older patients."
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Oral formulations of levodopa are the main treatment for motor symptoms (Table 1), although tremor may be less responsive than bradykinesia and rigidity in some patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "only rivastigmine is classified as clinically useful"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 1",
+   "texto": "Catechol-O-methyltransferase inhibitor"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es la base del tratamiento y puede ajustarse.",
-  "Correcta: los anticolinérgicos pueden empeorar la memoria.",
-  "No: el ejercicio es parte de la base del manejo.",
-  "No: es el inhibidor con utilidad clínica en esta demencia."
+  "No: es el tratamiento principal de los síntomas motores.",
+  "Correcta: los anticolinérgicos pueden empeorar la cognición en el adulto mayor.",
+  "No: es la que tiene utilidad clínica en la demencia de esta enfermedad.",
+  "No: se usa como complemento para las fluctuaciones motoras."
  ]
 },
 {
@@ -46970,33 +47750,49 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Enfermedad de Parkinson: fármaco para frenar la progresión",
  "difficulty": "residencia",
  "src": "nejm_parkinson24",
- "vignette": "Paciente con Parkinson recién diagnosticado pide el medicamento que <span class='hy'>detenga el avance de la enfermedad</span>. ¿Qué se le puede informar con base en la evidencia?",
+ "vignette": "Paciente con Parkinson recién diagnosticado pregunta si existe algo que <span class='hy'>detenga el avance de la enfermedad</span>. ¿Qué se le puede informar con base en la evidencia?",
  "options": [
-  "La rasagilina retrasa la progresión en fases tempranas",
-  "La levodopa temprana frena la pérdida de neuronas",
-  "Ningún fármaco ha demostrado enlentecer la progresión",
-  "Los agonistas dopaminérgicos son neuroprotectores"
+  "Sí, un inhibidor de la MAO-B",
+  "Sí, la levodopa si se inicia pronto",
+  "No con fármacos, pero sí con estimulación cerebral profunda",
+  "No hay tratamiento que lo haya demostrado"
  ],
- "correct": 2,
+ "correct": 3,
  "whyCorrect": "No hay tratamiento farmacológico que enlentezca de forma demostrada la progresión. Los inhibidores de la MAO-B no mostraron protección independiente de su efecto sintomático.",
- "pearl": "Todo el arsenal actual es sintomático.",
+ "pearl": "El ejercicio regular, la dieta sana y el buen sueño se asocian con menor mortalidad en cualquier etapa.",
  "trap": "Ofrecer un inhibidor de la MAO-B como neuroprotector.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, progresión",
-   "texto": "No available pharmaco-logic therapy definitely slows the progression of Parkinson’s disease"
+   "donde": "Parkinson's disease (NEJM), puntos clave",
+   "texto": "No therapy has been proved to slow progression."
   },
   {
-   "donde": "Enfermedad de Parkinson, inhibidores de la MAO-B",
-   "texto": "did not show a protective effect that was independent of their effect on symptoms."
+   "donde": "Parkinson's disease (NEJM), tratamiento",
+   "texto": "No available pharmacologic therapy definitely slows the progression of Parkinson’s disease"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento",
+   "texto": "further study of these agents did not show a protective effect that was independent of their effect on symptoms."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento",
+   "texto": "Regular exercise, a healthy diet, high-quality sleep, and avoidance of adverse exposures have been associated with reduced mortality"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "DBS improves the quality of life and alleviates motor fluctuations (average increase in “on” time, 3 to 4 hours a day) and symptoms that occur in the absence of medication"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Oral formulations of levodopa are the main treatment for motor symptoms (Table 1), although tremor may be less responsive than bradykinesia and rigidity in some patients."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su efecto protector no se ha sostenido.",
-  "No: mejora la función motora sin modificar el curso.",
-  "Correcta: no existe terapia modificadora probada.",
-  "No: tampoco tienen efecto protector demostrado."
+  "No: su efecto protector no fue independiente del efecto sobre los síntomas.",
+  "No: la levodopa trata los síntomas motores y ninguna terapia ha demostrado frenar la enfermedad.",
+  "No: la estimulación alivia síntomas; ninguna terapia ha demostrado frenar la progresión.",
+  "Correcta: ninguna terapia ha demostrado enlentecer la progresión."
  ]
 },
 {
@@ -47005,29 +47801,41 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Enfermedad de Parkinson: hipotensión ortostática",
  "difficulty": "basica",
  "src": "nejm_parkinson24",
- "vignette": "Hombre de 74 años con Parkinson que se <span class='hy'>marea al levantarse</span>; la presión sistólica cae 30 mmHg en bipedestación. ¿Cuál es una medida apropiada?",
+ "vignette": "Hombre de 74 años con Parkinson se <span class='hy'>marea al levantarse</span>. Ya aumentó sal y líquidos y usa medias de compresión, pero sigue con hipotensión ortostática. ¿Qué indicas?",
  "options": [
-  "Restringir la sal y los líquidos para evitar edemas",
-  "Iniciar un diurético tiazídico en dosis baja matutina",
-  "Aumentar líquidos y sal y usar medias de compresión",
-  "Añadir un alfabloqueador antes de acostarse cada noche"
+  "Midodrina",
+  "Tamsulosina",
+  "Aumentar la levodopa",
+  "Entacapona"
  ],
- "correct": 2,
- "whyCorrect": "La disfunción autonómica con hipotensión ortostática se maneja con más líquidos y sal, medias de compresión y, si hace falta, fludrocortisona, midodrina o droxidopa.",
- "pearl": "Hipotensión ortostática del Parkinson: líquidos, sal, compresión y luego fármacos.",
- "trap": "Manejarla como si fuera hipertensión o ignorarla.",
+ "correct": 0,
+ "whyCorrect": "Si las medidas no bastan, se añaden medicamentos que suben la presión, como fludrocortisona, midodrina o droxidopa.",
+ "pearl": "Antes del fármaco van más líquidos, más sal y medias de compresión.",
+ "trap": "Subir la levodopa sin ver que puede bajar más la presión.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, síntomas autonómicos",
-   "texto": "increased fluid intake, additional dietary salt, compression stockings, and medications to increase blood pressure, such as fludrocortisone, midodrine, or droxidopa."
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Autonomic symptoms, including orthostatic hypotension, can be addressed with increased fluid intake, additional dietary salt, compression stockings, and medications to increase blood pressure, such as fludrocortisone, midodrine, or droxidopa."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 2",
+   "texto": "Alpha-blocker: tamsulosin … Signs and symptoms of benign prostatic hyperplasia"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "short half-life of levodopa … Common dose-related side effects include dyskinesia (hyperkinetic involuntary movements), development or worsening of hallucinations or behavioral problems, orthostatic hypotension, and nausea."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: empeora la caída de presión al ponerse de pie.",
-  "No: reduce el volumen y agrava la hipotensión.",
-  "Correcta: son las medidas iniciales recomendadas.",
-  "No: produce más hipotensión ortostática."
+  "Correcta: es uno de los fármacos para subir la presión.",
+  "No: es un alfabloqueador para síntomas prostáticos, no sube la presión.",
+  "No: la levodopa puede causar hipotensión ortostática.",
+  "No: potencia el efecto de la levodopa; no sube la presión."
  ]
 },
 {
@@ -47038,27 +47846,43 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Mujer con Parkinson avanzado y <span class='hy'>sialorrea</span> que le impide conversar y le irrita la piel. ¿Qué opción es adecuada?",
  "options": [
-  "Aumentar la hidratación y esperar que ceda sola",
-  "Atropina en gotas sublinguales o toxina botulínica",
-  "Haloperidol en gotas para reducir la salivación",
-  "Gastrostomía como primera medida del tratamiento"
+  "Piridostigmina por vía oral",
+  "Atropina en gotas sublinguales",
+  "Rivastigmina en parche transdérmico",
+  "Midodrina por vía oral"
  ],
  "correct": 1,
  "whyCorrect": "El babeo se puede tratar con gotas de atropina sublingual o inyección de toxina botulínica en las glándulas salivales.",
- "pearl": "Sialorrea: atropina sublingual o toxina botulínica.",
- "trap": "Usar un antipsicótico por sus efectos secundarios, que empeora el parkinsonismo.",
+ "pearl": "La otra opción es la toxina botulínica en las glándulas salivales.",
+ "trap": "Asumir que el babeo no tiene tratamiento y no ofrecer nada.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, sialorrea",
-   "texto": "Drooling can be managed with sub-lingual atropine drops or salivary-gland botuli-num toxin injections."
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Drooling can be managed with sublingual atropine drops or salivary-gland botulinum toxin injections."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 2",
+   "texto": "Acetylcholinesterase inhibitor: pyridostigmine"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 2",
+   "texto": "off-label use for orthostatic hypotension"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "only rivastigmine is classified as clinically useful"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "medications to increase blood pressure, such as fludrocortisone, midodrine, or droxidopa."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no trata el problema ni evita la irritación.",
-  "Correcta: actúan localmente sobre la producción o el control salival.",
-  "No: bloquea dopamina y empeora los síntomas motores.",
-  "No: no corrige la salivación ni está indicada por ello."
+  "No: en esta enfermedad se usa para la hipotensión ortostática.",
+  "Correcta: es una de las opciones para el babeo.",
+  "No: se usa en la demencia de esta enfermedad.",
+  "No: se usa para subir la presión en la hipotensión ortostática."
  ]
 },
 {
@@ -47067,7 +47891,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · Enfermedad de Parkinson: lo que la cirugía no mejora",
  "difficulty": "dificil",
  "src": "nejm_parkinson24",
- "vignette": "Paciente con fluctuaciones motoras es candidato a <span class='hy'>estimulación cerebral profunda</span> y espera que corrija todos sus problemas. ¿Qué síntoma típicamente no mejora con ella?",
+ "vignette": "Paciente con Parkinson que va a recibir <span class='hy'>estimulación cerebral profunda</span> espera que corrija todos sus problemas. ¿Qué problema típicamente no mejora con ella?",
  "options": [
   "Congelamiento de la marcha y alteración del equilibrio",
   "Tiempo diario sin beneficio entre las dosis de levodopa",
@@ -47075,16 +47899,24 @@ MP_CONTENIDO.agregar({
   "Necesidad de dosis altas de medicación dopaminérgica"
  ],
  "correct": 0,
- "whyCorrect": "La mayoría de los síntomas no motores y algunos motores, como el equilibrio y el congelamiento de la marcha, no suelen mejorar. Sí mejoran las fluctuaciones y permite reducir la medicación.",
+ "whyCorrect": "La mayoría de los síntomas no motores y algunos motores, como el equilibrio y el congelamiento de la marcha, no suelen mejorar. Sí mejoran las fluctuaciones y los síntomas sin medicación, y permite reducir la medicación.",
  "pearl": "Estimulación profunda: ayuda a fluctuaciones, no al equilibrio ni a la cognición.",
  "trap": "Prometer mejoría de las caídas y el congelamiento.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, límites de la estimulación",
-   "texto": "some mo-tor symptoms (impaired balance and freezing of gait) typically do not improve with the use of DBS"
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "Most nonmotor symptoms of Parkinson’s disease (cognitive impairment, mood changes, apathy, and autonomic symptoms) and some motor symptoms (impaired balance and freezing of gait) typically do not improve with the use of DBS"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "DBS improves the quality of life and alleviates motor fluctuations (average increase in “on” time, 3 to 4 hours a day) and symptoms that occur in the absence of medication"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), estimulación profunda",
+   "texto": "it also allows for a reduction in medication (average dose reduction, 50%), especially when the subthalamic nucleus is targeted"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: son síntomas que suelen persistir tras la cirugía.",
   "No: aumenta el tiempo con buen control motor.",
@@ -47100,27 +47932,35 @@ MP_CONTENIDO.agregar({
  "src": "nejm_parkinson24",
  "vignette": "Hombre de 68 años con Parkinson que <span class='hy'>manotea y grita mientras sueña</span> y ya golpeó a su pareja. ¿Qué tratamiento puede considerarse, además de medidas de seguridad?",
  "options": [
-  "Aumentar la levodopa de la noche al doble",
-  "Haloperidol en dosis baja al acostarse",
-  "Melatonina o clonazepam en dosis baja",
-  "Un anticolinérgico antes de dormir cada día"
+  "Una dosis nocturna adicional de levodopa",
+  "Quetiapina en dosis baja",
+  "Clonazepam en dosis baja",
+  "Trihexifenidilo en dosis baja"
  ],
  "correct": 2,
  "whyCorrect": "El sueño alterado y el trastorno de conducta del sueño REM pueden mejorar con terapia cognitivo-conductual, melatonina o clonazepam a dosis baja.",
- "pearl": "Trastorno de conducta del sueño REM: melatonina o clonazepam bajo.",
- "trap": "Tratarlo como psicosis y dar un bloqueador dopaminérgico.",
+ "pearl": "La terapia cognitivo-conductual es otra opción para el sueño alterado.",
+ "trap": "Tratarlo como una psicosis y dar un antipsicótico.",
  "cita": [
   {
-   "donde": "Enfermedad de Parkinson, sueño",
-   "texto": "ameliorated with cognitive be-havioral therapy, melatonin, or low-dose clonaz-epam."
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Disrupted sleep or REM sleep behavior disorder may be ameliorated with cognitive behavioral therapy, melatonin, or low-dose clonazepam."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tratamiento no motor",
+   "texto": "Psychiatric symptoms of hallucinations and delusions can be treated with pimavanserin … or with atypical antipsychotic medications (clozapine or quetiapine)."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no es el tratamiento de la conducta durante el sueño REM.",
-  "No: empeora el parkinsonismo y no corrige el trastorno.",
-  "Correcta: son las opciones descritas para este problema.",
-  "No: puede afectar la cognición y no trata el cuadro."
+  "No: no es un tratamiento descrito para este trastorno del sueño.",
+  "No: se usa para las alucinaciones y los delirios.",
+  "Correcta: es una de las opciones descritas, igual que la melatonina.",
+  "No: va dirigido al temblor y puede afectar la cognición."
  ]
 },
 {
@@ -47757,12 +48597,12 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Rabia: contacto con murciélago",
  "difficulty": "residencia",
  "src": "msps_rabia22",
- "vignette": "Hombre que despierta en una finca y nota un <span class='hy'>murciélago en la habitación</span>; tiene en un dedo un punto apenas visible. No ha sido vacunado contra rabia. ¿Cuál es el manejo?",
+ "vignette": "Hombre que despierta en una finca y nota un <span class='hy'>murciélago en la habitación</span>; tiene en un dedo un punto apenas visible. No ha sido vacunado contra rabia. Además del lavado de la herida, ¿cuál es la conducta?",
  "options": [
-  "Lavado, vacuna e inmunoglobulina antirrábica",
-  "Lavado y vacuna antirrábica sin inmunoglobulina",
-  "Lavado y observación clínica durante diez días",
-  "Lavado y antibiótico, sin profilaxis antirrábica"
+  "Vacuna e inmunoglobulina antirrábica",
+  "Vacuna antirrábica sin inmunoglobulina",
+  "Observación del animal por diez días",
+  "Antibiótico, sin profilaxis antirrábica"
  ],
  "correct": 0,
  "whyCorrect": "El contacto, la mordedura o el arañazo de murciélagos y otros animales silvestres es exposición grave, sin importar la extensión o profundidad.",
@@ -47770,16 +48610,32 @@ MP_CONTENIDO.agregar({
  "trap": "Restar importancia a una lesión diminuta.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, animales silvestres",
-   "texto": "contacto con: Murciélagos, micos, zorros, u otros animales silvestres"
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "**contacto con: Murciélagos, micos, zorros, u otros animales silvestres"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), anamnesis",
+   "texto": "las agresiones por animales potencialmente transmisores de la rabia diferentes a perros o gatos no se consideran observables y se clasifican como exposición grave"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Iniciar esquema de vacunación e inmunoglobulina antirrábica."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), examen físico",
+   "texto": "en la mordedura de murciélago, la herida puede ser casi imperceptible"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Iniciar esquema de vacunación antirrábica"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: corresponde a exposición grave.",
+  "Correcta: la exposición a un murciélago es grave.",
   "No: la vacuna sola es el manejo de la exposición leve.",
-  "No: los animales silvestres no son observables.",
-  "No: deja sin protección frente a una infección letal."
+  "No: los animales silvestres no se consideran observables.",
+  "No: la exposición grave exige profilaxis antirrábica."
  ]
 },
 {
@@ -47792,25 +48648,29 @@ MP_CONTENIDO.agregar({
  "options": [
   "1 a 2 minutos",
   "3 a 5 minutos",
-  "10 a 15 minutos",
-  "30 a 45 minutos"
+  "5 a 9 minutos",
+  "10 a 15 minutos"
  ],
- "correct": 2,
+ "correct": 3,
  "whyCorrect": "El lavado inmediato y minucioso de toda herida debe ser de mínimo 10 a 15 minutos con abundante agua y jabón.",
- "pearl": "Lavar mínimo 10 a 15 minutos: es quizá la medida más importante.",
+ "pearl": "El lavado es quizá la medida más importante para prevenir la infección.",
  "trap": "Limpieza rápida con gasa antes de vacunar.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, lavado",
+   "donde": "Lineamiento de rabia (MSPS), tratamiento de la herida",
    "texto": "el lavado inmediato y minucioso de toda herida debe ser por mínimo 10 a 15 minutos"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tratamiento de la herida",
+   "texto": "es un elemento fundamental y quizás el más importante en la prevención de la infección"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es insuficiente para remover el virus.",
-  "No: sigue por debajo del mínimo.",
-  "Correcta: es el tiempo mínimo indicado.",
-  "No: excede el mínimo y retrasaría la vacunación."
+  "No: está por debajo del mínimo indicado.",
+  "No: está por debajo del mínimo indicado.",
+  "No: se acerca, pero no llega al mínimo indicado.",
+  "Correcta: es el tiempo mínimo."
  ]
 },
 {
@@ -47819,29 +48679,37 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Rabia: sutura en exposición grave",
  "difficulty": "dificil",
  "src": "msps_rabia22",
- "vignette": "Mujer con mordedura profunda en el antebrazo por un perro desconocido; la herida requiere <span class='hy'>punto de aproximación</span>. ¿Cuál es la secuencia correcta?",
+ "vignette": "Mujer con mordedura profunda en el antebrazo por un perro desconocido; hay que aplicar inmunoglobulina y <span class='hy'>cerrar la herida</span>. ¿Cuál es la secuencia correcta?",
  "options": [
-  "Infiltrar inmunoglobulina, esperar una hora y afrontar",
-  "Suturar en forma continua y después infiltrar",
-  "Afrontar primero y aplicar inmunoglobulina al día 7",
-  "No usar inmunoglobulina si la herida se sutura"
+  "Infiltrar inmunoglobulina y afrontar una hora después",
+  "Afrontar con un punto e infiltrar una hora después",
+  "Suturar la herida completa e infiltrar enseguida",
+  "Infiltrar inmunoglobulina y suturar completa enseguida"
  ],
  "correct": 0,
- "whyCorrect": "En la exposición grave se aplica la inmunoglobulina y se espera una hora para que difunda antes de colocar el punto de aproximación.",
+ "whyCorrect": "En la exposición grave se aplica la inmunoglobulina y se espera una hora para que difunda antes de colocar un punto de aproximación.",
  "pearl": "Primero inmunoglobulina, una hora, luego el punto.",
  "trap": "Cerrar la herida antes de infiltrar.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, sutura",
-   "texto": "se debe aplicar inmunoglobulina y esperar una hora para permitir que esta se difunda, antes de colocar punto de aproximación."
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Mordedura profunda**** en cualquier parte del cuerpo"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tratamiento de la herida",
+   "texto": "En casos clasificados como exposición grave se debe aplicar inmunoglobulina y esperar una hora para permitir que esta se difunda, antes de colocar punto de aproximación."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tratamiento de la herida",
+   "texto": "si se requiere sutura solo se debe colocar un punto de aproximación."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: permite que el anticuerpo actúe en el tejido.",
-  "No: el cierre completo y previo atrapa el virus.",
-  "No: la inmunoglobulina no debe diferirse así.",
-  "No: la sutura no anula la indicación."
+  "Correcta: permite que la inmunoglobulina se difunda antes del punto.",
+  "No: el orden es inverso: primero va la inmunoglobulina.",
+  "No: si hay que suturar, solo se pone un punto de aproximación.",
+  "No: hay que esperar la difusión y no suturar por completo."
  ]
 },
 {
@@ -47852,27 +48720,39 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Hombre mordido en la mano por una <span class='hy'>rata doméstica de alcantarilla</span> mientras limpiaba una bodega en la ciudad. ¿Qué profilaxis antirrábica requiere?",
  "options": [
-  "Ninguna; lavado y valorar antibiótico y antitetánica",
-  "Vacuna antirrábica por tratarse de una mano",
-  "Vacuna más inmunoglobulina por ser no observable",
-  "Inmunoglobulina sola infiltrada en la herida"
+  "Vacuna antirrábica",
+  "Vacuna e inmunoglobulina antirrábica",
+  "Inmunoglobulina antirrábica",
+  "Sin profilaxis antirrábica"
  ],
- "correct": 0,
+ "correct": 3,
  "whyCorrect": "La lesión por roedores sinantrópicos (ratas, ratones) y ardillas se clasifica como no exposición a rabia.",
- "pearl": "Ratas, ratones y ardillas: no exposición.",
+ "pearl": "Ratas, ratones y ardillas: no exposición; basta el lavado y valorar antibiótico y antitetánica.",
  "trap": "Aplicar la regla de la zona muy inervada a un roedor urbano.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, no exposición",
+   "donde": "Lineamiento de rabia (MSPS), reservorios",
+   "texto": "estos pueden infectarse, pero no tienen la capacidad de propagar esta enfermedad, por lo cual, no son considerados animales potencialmente transmisores del virus de la rabia"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
    "texto": "Lesión causada por roedores sinantrópicos (ratas, ratones) y ardillas."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), personal asistencial",
+   "texto": "Las agresiones por pequeños roedores no se notifican como casos de agresión por animal potencialmente transmisor de rabia, requiriendo solo el lavado."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Valorar indicación de manejo antibiótico y/o antitetánica"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: no hay indicación de profilaxis antirrábica.",
-  "No: la localización no cambia la especie.",
-  "No: esa regla aplica a otros animales.",
-  "No: la inmunoglobulina nunca se indica aquí sola."
+  "No: la localización en la mano no convierte a la rata en transmisora.",
+  "No: la regla del animal no observable es para animales transmisores.",
+  "No: la rata no es indicación de inmunoglobulina.",
+  "Correcta: las ratas no se consideran transmisoras de rabia."
  ]
 },
 {
@@ -47883,27 +48763,35 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Mujer consulta por una mordedura en la cara ocurrida hace <span class='hy'>12 días</span>. El gato del vecino, responsable de la lesión, está vivo y sin signos de enfermedad. ¿Qué se indica?",
  "options": [
-  "No iniciar profilaxis antirrábica",
-  "Vacuna e inmunoglobulina por ser en la cara",
+  "Vacuna e inmunoglobulina antirrábica",
   "Vacuna antirrábica sin inmunoglobulina",
-  "Observar al gato otros diez días y vacunar"
+  "Sin profilaxis antirrábica",
+  "Nueva observación del gato por diez días"
  ],
- "correct": 0,
+ "correct": 2,
  "whyCorrect": "Si la persona consulta diez o más días después de la agresión y el perro o gato está vivo y sano, se clasifica como no exposición.",
  "pearl": "Diez días después y el animal sano: no hubo transmisión.",
  "trap": "Aplicar profilaxis solo porque la herida fue en la cara.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, consulta tardía",
-   "texto": "en una persona que consulta diez o más días después de ocurrida la agresión o contacto y al momento de la consulta el perro o gato se encuentra vivo y sano."
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "sean ocasionados por un perro o gato en una persona que consulta diez o más días después de ocurrida la agresión o contacto y al momento de la consulta el perro o gato se encuentra vivo y sano."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
+   "texto": "El esquema post exposición se puede suspender eventualmente si se informa que el perro o gato es observable y en los 10 días posteriores a la agresión no ha desarrollado signos, ni ha fallecido."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), responsabilidades",
+   "texto": "para adelantar el seguimiento y observación inmediatos por 10 días si se trata de perros y gatos."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: el animal ya superó el periodo de observación.",
-  "No: la localización no pesa si el animal sigue sano.",
-  "No: tampoco se requiere vacuna.",
-  "No: el periodo de observación ya se cumplió."
+  "No: la cara no pesa si el gato sigue sano pasados diez días.",
+  "No: tampoco requiere vacuna.",
+  "Correcta: ya pasaron diez días y el gato sigue sano.",
+  "No: el periodo de diez días ya se cumplió."
  ]
 },
 {
@@ -47914,27 +48802,39 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Paciente <span class='hy'>trasplantado de riñón, inmunosuprimido</span>, con un arañazo superficial en la pierna por un gato callejero. ¿Qué manejo corresponde?",
  "options": [
-  "Vacuna e inmunoglobulina antirrábica",
-  "Vacuna antirrábica como exposición leve",
-  "Observación del área y antibiótico",
-  "Inmunoglobulina sin vacunar todavía"
+  "Cinco dosis de vacuna e inmunoglobulina",
+  "Cuatro dosis de vacuna e inmunoglobulina",
+  "Cinco dosis de vacuna sin inmunoglobulina",
+  "Cuatro dosis de vacuna sin inmunoglobulina"
  ],
  "correct": 0,
- "whyCorrect": "Todas las exposiciones del paciente inmunocomprometido se consideran graves: se aplica inmunoglobulina junto con la vacuna.",
- "pearl": "Inmunosupresión convierte cualquier exposición en grave.",
+ "whyCorrect": "Toda exposición de una persona inmunocomprometida se considera grave: inmunoglobulina y cinco dosis de vacuna, la quinta entre los días 21 y 28.",
+ "pearl": "La inmunosupresión convierte la exposición en grave, aunque la herida sea superficial.",
  "trap": "Clasificar solo por la herida superficial en la pierna.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, inmunocomprometidos",
+   "donde": "Lineamiento de rabia (MSPS), inmunocomprometidos",
    "texto": "recuerde que todos se consideran como exposición grave"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), inmunocomprometidos",
+   "texto": "Se recomienda aplicación intramuscular de cinco (5) dosis los días 0, 3, 7 y 14, la quinta dosis se debe suministrar entre el día 21 y 28."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), inmunocomprometidos",
+   "texto": "Se recomienda concomitante con el esquema de vacunación post exposición aplicar inmunoglobulina"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: se maneja como exposición grave.",
-  "No: sería así en una persona inmunocompetente.",
-  "No: el gato callejero no puede observarse.",
-  "No: la inmunidad pasiva no reemplaza la vacuna."
+  "Correcta: en inmunocompromiso son cinco dosis e inmunoglobulina.",
+  "No: en inmunocompromiso se añade una quinta dosis.",
+  "No: falta la inmunoglobulina de la exposición grave.",
+  "No: es el manejo de la exposición leve en una persona sana."
  ]
 },
 {
@@ -47943,29 +48843,37 @@ MP_CONTENIDO.agregar({
  "topic": "Infectología · Rabia: días del esquema",
  "difficulty": "basica",
  "src": "msps_rabia22",
- "vignette": "Adulto sin vacunación previa con exposición leve. Se decide vacunar. Contando como <span class='hy'>día 0 el de la consulta</span>, ¿en qué días se aplican las dosis posexposición?",
+ "vignette": "Adulto inmunocompetente y sin vacunación previa con exposición leve. Se decide vacunar. Contando como <span class='hy'>día 0 el de la consulta</span>, ¿en qué días se aplican las dosis posexposición?",
  "options": [
-  "Días 0, 3, 7 y 14",
-  "Días 0, 7 y 21",
   "Días 0 y 3",
+  "Días 0, 7 y 21",
+  "Días 0, 3, 7 y 14",
   "Días 0, 3, 7, 14 y 28"
  ],
- "correct": 0,
+ "correct": 2,
  "whyCorrect": "El esquema posexposición es de cuatro dosis: días 0, 3, 7 y 14.",
  "pearl": "Posexposición: 0, 3, 7, 14.",
- "trap": "Usar el esquema antiguo de cinco dosis o el de reexposición.",
+ "trap": "Usar el esquema de reexposición en una persona que nunca se ha vacunado.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, esquema",
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
    "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), reexposición",
+   "texto": "pero si han transcurrido más de 3 meses se deben aplicar dos (2) dosis intramusculares de vacuna correspondientes a los días 0 y 3"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), inmunocomprometidos",
+   "texto": "Se recomienda aplicación intramuscular de cinco (5) dosis los días 0, 3, 7 y 14, la quinta dosis se debe suministrar entre el día 21 y 28."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es el esquema vigente.",
-  "No: no corresponde a la profilaxis posexposición.",
-  "No: es el de quien ya estaba vacunado.",
-  "No: añade una dosis que no hace parte."
+  "No: es el esquema de quien ya estaba vacunado.",
+  "No: no es el esquema posexposición.",
+  "Correcta: es el esquema posexposición de cuatro dosis.",
+  "No: añade una quinta dosis que corresponde al inmunocomprometido."
  ]
 },
 {
@@ -47976,27 +48884,27 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Exposición grave en un puesto rural sin <span class='hy'>inmunoglobulina</span>. Se aplica la primera dosis de vacuna. ¿Hasta cuándo puede administrarse todavía la inmunoglobulina?",
  "options": [
+  "Hasta 24 horas después",
+  "Hasta 72 horas después",
   "Hasta 7 días después",
-  "Solo dentro de 24 horas",
-  "Hasta 14 días después",
-  "Hasta 72 horas después"
+  "Hasta 14 días después"
  ],
- "correct": 0,
+ "correct": 2,
  "whyCorrect": "Si no está disponible con la primera dosis de vacuna, debe administrarse no después de 7 días.",
- "pearl": "La inmunoglobulina se puede completar hasta el día 7.",
+ "pearl": "La inmunoglobulina se puede completar hasta el séptimo día.",
  "trap": "Darla por perdida si no se puso el primer día.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, plazo",
+   "donde": "Lineamiento de rabia (MSPS), inmunoglobulina",
    "texto": "Si no está disponible la inmunoglobulina antirrábica durante la primera dosis de vacuna, debe ser administrada no posterior a 7 días."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: ese es el plazo máximo.",
-  "No: el margen es mayor.",
-  "No: ya se habría superado el plazo.",
-  "No: es más corto de lo permitido."
+  "No: el plazo máximo es mayor.",
+  "No: el plazo máximo es mayor.",
+  "Correcta: no se administra después de 7 días.",
+  "No: supera el plazo indicado."
  ]
 },
 {
@@ -48007,10 +48915,10 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Un niño mordido en el muslo por un perro con dueño estaba sin profilaxis mientras se observaba al animal. Al <span class='hy'>cuarto día el perro muere</span>. ¿Qué se debe hacer?",
  "options": [
-  "Iniciar vacuna e inmunoglobulina",
-  "Iniciar vacuna sin inmunoglobulina",
-  "Esperar el resultado del laboratorio",
-  "Completar los diez días de vigilancia"
+  "Vacuna e inmunoglobulina antirrábica",
+  "Vacuna antirrábica sin inmunoglobulina",
+  "Esperar la confirmación del laboratorio",
+  "Vigilar síntomas del niño antes de vacunar"
  ],
  "correct": 0,
  "whyCorrect": "El contacto con un perro o gato que durante los 10 días de observación presente signos de rabia, muera o se pierda se clasifica como exposición grave.",
@@ -48018,16 +48926,24 @@ MP_CONTENIDO.agregar({
  "trap": "Esperar confirmación antes de proteger al niño.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, reclasificación",
-   "texto": "durante el periodo de observación de 10 días presente signos de rabia, fallezca o se pierda."
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "**contacto con perro o gato que durante el periodo de observación de 10 días presente signos de rabia, fallezca o se pierda."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tabla 2",
+   "texto": "Iniciar esquema de vacunación e inmunoglobulina antirrábica."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), tratamiento de la rabia",
+   "texto": "No existe un tratamiento curativo efectivo para la rabia una vez que aparecen los signos clínicos"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: pasa a ser exposición grave.",
-  "No: la vacuna sola es insuficiente en este caso.",
-  "No: el retraso puede ser fatal.",
-  "No: la observación ya no es posible."
+  "Correcta: la muerte del perro la convierte en exposición grave.",
+  "No: la exposición grave requiere además inmunoglobulina.",
+  "No: la muerte del perro obliga a iniciar la profilaxis.",
+  "No: la profilaxis se inicia sin esperar síntomas, que ya no tienen cura."
  ]
 },
 {
@@ -48038,27 +48954,35 @@ MP_CONTENIDO.agregar({
  "src": "msps_rabia22",
  "vignette": "Antes de iniciar su rotación en un albergue animal, una estudiante de veterinaria sana, que nunca ha sido mordida, solicita <span class='hy'>protegerse por anticipado</span>. ¿Cómo se la inmuniza por vía intramuscular?",
  "options": [
+  "Una dosis, el día 0",
   "Dos dosis, los días 0 y 7",
-  "Cuatro dosis, días 0, 3, 7 y 14",
-  "Una sola dosis anual de refuerzo",
-  "Cinco dosis en el primer mes"
+  "Tres dosis, los días 0, 7 y 28",
+  "Cuatro dosis, los días 0, 3, 7 y 14"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "La vacunación preexposición en Colombia son dos dosis, los días 0 y 7.",
  "pearl": "Preexposición: días 0 y 7.",
  "trap": "Aplicar el esquema posexposición a quien no se ha expuesto.",
  "cita": [
   {
-   "donde": "Lineamiento de rabia del Minsalud, preexposición",
+   "donde": "Lineamiento de rabia (MSPS), preexposición",
    "texto": "Aplicar dos (2) dosis de vacuna los días 0, y 7"
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), preexposición",
+   "texto": "En paciente inmunocomprometido deben ser tres (3) dosis intramusculares que se aplican en los días 0, 7 y la tercera, entre los días 21 a 28."
+  },
+  {
+   "donde": "Lineamiento de rabia (MSPS), esquema posexposición",
+   "texto": "Aplicar vacuna los días 0, 3, 7 y 14"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
+  "No: la preexposición se compone de dos dosis.",
   "Correcta: es el esquema preexposición.",
-  "No: es el esquema posterior a una exposición.",
-  "No: no es la forma de inmunizar de base.",
-  "No: excede lo recomendado."
+  "No: las tres dosis son del inmunocomprometido.",
+  "No: es el esquema posterior a una exposición."
  ]
 },
 {
@@ -54682,27 +55606,35 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Hombre de 57 años con cirrosis y ascitis conocida, hospitalizado por deshidratación. <span class='hy'>Está afebril y sin dolor abdominal</span>. ¿Qué haces con respecto a la ascitis?",
  "options": [
-  "Pedir ecografía y puncionar si el líquido crece",
+  "Pedir ecografía y puncionar si el líquido aumenta",
   "Hacer paracentesis si aparece fiebre o dolor",
-  "Iniciar ceftriaxona empírica sin puncionar",
-  "Hacer paracentesis diagnóstica al ingreso"
+  "Hacer paracentesis diagnóstica al ingreso",
+  "Iniciar ceftriaxona empírica sin puncionar"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "Hasta un tercio de las peritonitis bacterianas espontáneas cursan sin fiebre ni dolor; por eso se punciona a todo hospitalizado con cirrosis y ascitis.",
  "pearl": "Cirrótico con ascitis que se hospitaliza: paracentesis, con o sin síntomas.",
  "trap": "Esperar fiebre o dolor para puncionar.",
  "cita": [
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: paracentesis",
-   "texto": "Up to one-third of patients with spontaneous bacterial peritonitis do not have fever or pain. Therefore, diagnostic paracentesis is recommended for all hospitalized patients with cirrhosis and ascites."
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "Up to one-third of patients with spontaneous bacterial peritonitis do not have fever or pain."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "diagnostic paracentesis is recommended for all hospitalized patients with cirrhosis and ascites."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), diagnóstico",
+   "texto": "Spontaneous bacterial peritonitis is diagnosed after paracentesis with ascites concentrations of neutrophil count greater than 250/μL."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el volumen no indica si hay infección.",
-  "No: un tercio no presenta fiebre ni dolor.",
-  "No: trata sin diagnóstico y sin cultivo.",
-  "Correcta: detecta una infección que puede ser silenciosa."
+  "No: se punciona a todo hospitalizado con cirrosis y ascitis.",
+  "No: hasta un tercio de las infecciones no dan fiebre ni dolor.",
+  "Correcta: detecta una infección que puede ser silenciosa.",
+  "No: el diagnóstico requiere contar los neutrófilos del líquido."
  ]
 },
 {
@@ -54713,27 +55645,31 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer de 61 años con cirrosis y ascitis termina el tratamiento de su <span class='hy'>primer episodio de peritonitis bacteriana espontánea</span>. Está asintomática. ¿Qué indicas al egreso?",
  "options": [
-  "Un ciclo mensual de ceftriaxona intravenosa",
-  "Control clínico y paracentesis solo si hay fiebre",
-  "Infusiones semanales de albúmina sin antibiótico",
-  "Antibiótico oral supresivo de forma continuada"
+  "Antibiótico oral supresivo de forma continua",
+  "Antibiótico oral solo si aparece fiebre",
+  "Ceftriaxona intravenosa una vez al mes",
+  "Albúmina semanal sin antibiótico"
  ],
- "correct": 3,
+ "correct": 0,
  "whyCorrect": "Después del primer episodio se deja profilaxis secundaria con un antibiótico oral, como trimetoprim-sulfametoxazol o ciprofloxacino.",
  "pearl": "Tras una peritonitis espontánea: profilaxis oral secundaria.",
  "trap": "Dar de alta sin profilaxis porque ya está asintomática.",
  "cita": [
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: profilaxis",
-   "texto": "After a first episode of spontaneous bacterial peritonitis, patients should receive secondary prophylaxis with suppressive oral antibiotics (eg, trimethoprim/sulfamethoxazole or ciprofloxacin)."
+   "donde": "Cirrhosis (JAMA), peritonitis bacteriana espontánea",
+   "texto": "should receive secondary prophylaxis with suppressive oral antibiotics (eg, trimethoprim/sulfamethoxazole or ciprofloxacin)."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "albumin infusion is not yet recommended for clinical care."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la profilaxis recomendada es oral y continua.",
-  "No: deja al paciente sin prevenir la recurrencia.",
-  "No: la albúmina no reemplaza la profilaxis.",
-  "Correcta: es la profilaxis secundaria indicada."
+  "Correcta: es la profilaxis secundaria indicada.",
+  "No: la profilaxis previene la recurrencia y no espera a la fiebre.",
+  "No: la profilaxis indicada es con un antibiótico oral.",
+  "No: la infusión semanal aún no se recomienda en la práctica."
  ]
 },
 {
@@ -54742,33 +55678,45 @@ MP_CONTENIDO.agregar({
  "topic": "Hepatología · Cirrosis: albúmina en el hospitalizado sin indicación",
  "difficulty": "dificil",
  "src": "jama_cirrosis",
- "vignette": "Hombre hospitalizado con cirrosis y albúmina de <span class='hy'>2,6 g/dL</span>, sin peritonitis, síndrome hepatorrenal ni paracentesis de gran volumen. Proponen albúmina diaria hasta superar 3 g/dL. ¿Qué respondes?",
+ "vignette": "Hombre hospitalizado con cirrosis, <span class='hy'>albúmina de 2,6 g/dL</span> y sodio de 134 mmol/l, sin complicaciones agudas. ¿Qué conducta tiene respaldo?",
  "options": [
-  "Indicarla, porque disminuye la mortalidad a 14 días",
-  "Indicarla, porque reduce las infecciones nosocomiales",
-  "Indicarla, porque previene la lesión renal aguda",
-  "No indicarla: no mejora desenlaces y da más edema"
+  "Albúmina diaria hasta superar 3 g/dL",
+  "Albúmina en dos dosis según el peso",
+  "Sin albúmina y sin restringir líquidos",
+  "Sin albúmina y con restricción de líquidos"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "En un ensayo, llevar la albúmina por encima de 3 g/dL no redujo el desenlace compuesto de infección, disfunción renal o muerte y aumentó el edema pulmonar (4% contra 1%).",
- "pearl": "La cifra de albúmina por sí sola no es indicación de infundirla.",
+ "pearl": "En el ensayo, perseguir una cifra de albúmina mayor de 3 g/dL no mejoró los desenlaces.",
  "trap": "Corregir un valor de laboratorio como si fuera un desenlace.",
  "cita": [
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: ensayo",
+   "donde": "Cirrhosis (JAMA), albúmina",
    "texto": "hospitalized patients with cirrhosis and albumin level less than 3.0 g/dL, albumin infusions (mean dose, 200 g) targeted to increase the albumin level to more than 3.0 g/dL did not improve the rate of a composite outcome (new infection, kidney dysfunction, or death) for up to 14 days"
   },
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: edema",
+   "donde": "Cirrhosis (JAMA), albúmina",
    "texto": "The rate of pulmonary edema (4% vs 1%) was higher for the albumin group."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), hiponatremia",
+   "texto": "fluid restriction is reserved for patients with levels less than 125 mmol/L despite optimization."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), peritonitis bacteriana espontánea",
+   "texto": "25% albumin (1.5 g/kg on day 1"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), peritonitis bacteriana espontánea",
+   "texto": "Spontaneous bacterial peritonitis should be treated with guidelinerecommended third-generation cephalosporins such as ceftriaxone, 2 g, daily and intravenous albumin"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no redujo la muerte a 14 días.",
-  "No: no redujo las infecciones nuevas.",
-  "No: no redujo la disfunción renal.",
-  "Correcta: sin beneficio y con más edema pulmonar."
+  "No: no redujo infección, daño renal ni muerte y aumentó el edema pulmonar.",
+  "No: esa dosificación por peso está descrita en la peritonitis bacteriana espontánea.",
+  "Correcta: ni la albúmina baja ni este sodio justifican intervenir.",
+  "No: la restricción se reserva para sodio menor de 125 mmol/l."
  ]
 },
 {
@@ -54779,27 +55727,27 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Hombre de 49 años con cirrosis <span class='hy'>Child-Pugh C de 11 puntos</span> y sangrado variceal agudo, controlado con fármaco vasoactivo, antibiótico y ligadura. ¿Qué intervención dentro de las primeras 72 horas ha mejorado la supervivencia al año?",
  "options": [
-  "Infusión de octreótido prolongada por dos semanas",
-  "Segunda sesión de ligadura endoscópica programada",
-  "Escleroterapia de las várices que hayan quedado",
-  "Derivación portosistémica intrahepática (TIPS)"
+  "Infusión prolongada de octreotida",
+  "Derivación portosistémica (TIPS)",
+  "Segunda sesión de ligadura endoscópica",
+  "Escleroterapia de las várices residuales"
  ],
- "correct": 3,
+ "correct": 1,
  "whyCorrect": "En un ensayo en sangrado variceal agudo, el TIPS preventivo en las primeras 72 horas elevó la supervivencia al año de 61% a 86%.",
  "pearl": "Alto riesgo tras sangrado variceal: pensar en TIPS temprano, sin esperar el resangrado.",
  "trap": "Reservar el TIPS solo para cuando vuelve a sangrar.",
  "cita": [
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: TIPS",
+   "donde": "Cirrhosis (JAMA), tabla 2",
    "texto": "in a randomized trial of 63 patients with acute variceal bleeding, preemptive TIPS within 72 h improved 1-y survival to 86% vs 61% for the control group"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el vasoactivo es de uso corto en el episodio.",
-  "No: es parte del manejo endoscópico, sin ese efecto probado.",
-  "No: no es la medida que mostró ese beneficio.",
-  "Correcta: mejoró la supervivencia en el ensayo."
+  "No: lo que mejoró la supervivencia al año fue la TIPS temprana.",
+  "Correcta: mejoró la supervivencia al año en el ensayo.",
+  "No: lo que mejoró la supervivencia al año fue la TIPS temprana.",
+  "No: lo que mejoró la supervivencia al año fue la TIPS temprana."
  ]
 },
 {
@@ -54810,27 +55758,35 @@ MP_CONTENIDO.agregar({
  "src": "jama_cirrosis",
  "vignette": "Mujer con cirrosis y ascitis pregunta cuánta sal puede consumir. ¿Cuál es el <span class='hy'>límite diario de sodio</span> recomendado?",
  "options": [
-  "Menos de 0,5 g al día",
+  "Menos de 1 g al día",
   "Menos de 2 g al día",
-  "Menos de 4 g al día",
-  "Menos de 6 g al día"
+  "Menos de 3 g al día",
+  "Menos de 4 g al día"
  ],
  "correct": 1,
  "whyCorrect": "Se recomienda restringir el sodio a menos de 2 g al día porque una ingesta mayor se asocia a más ascitis; conviene vigilarlo para no desnutrir.",
  "pearl": "Ascitis: sodio menor de 2 g al día, con vigilancia nutricional.",
- "trap": "Restringir en exceso y empeorar la desnutrición.",
+ "trap": "Restringir la sal sin vigilar que el paciente cumpla sus calorías y proteína.",
  "cita": [
   {
-   "donde": "Tapper EB, Parikh ND. JAMA 2023: sodio",
+   "donde": "Cirrhosis (JAMA), ascitis",
    "texto": "Sodium restriction (<2 g/d) is recommended because greater intake may be associated with worse ascites."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "sodium restriction must be carefully monitored, ideally under the care of a nutritionist."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), ascitis",
+   "texto": "many patients who successfully restrict sodium do not meet daily calorie and protein goals."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: tan estricto favorece la desnutrición.",
+  "No: es más estricto que el límite recomendado.",
   "Correcta: es el límite recomendado.",
-  "No: una ingesta mayor empeora la ascitis.",
-  "No: una ingesta mayor empeora la ascitis."
+  "No: supera el límite recomendado.",
+  "No: supera el límite recomendado."
  ]
 },
 {

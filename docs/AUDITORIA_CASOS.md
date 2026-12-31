@@ -27,6 +27,7 @@ bloque anota aquí con cuántos llegó:
 | 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
 | 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
 | 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve. Quinta, 4 casos de pistas que habían quedado: 1 medio y 2 leves |
+| 7 | 100 | 40 por respaldo, redacción o pistas (5 de gravedad alta: una segunda opción defendible, pasos sin respaldo y casos que se regalaban la respuesta). Revisión de los 40 cambiados: ninguno alto; 10 leves y 3 sugerencias |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -194,3 +195,10 @@ El contraste se hace con el texto completo, no con el resumen: en mi-c532 la tab
 la prótesis mitral mecánica sin factores de riesgo como riesgo moderado, al revés de lo que decía el curso,
 y eso no sale en el resumen. En las tablas «qué hay de nuevo» de las guías ESC, no confundir la columna de
 la versión anterior con la vigente.
+Fallos ya vistos (bloque 7): un enunciado que descarta solo una opción («sin inmunoterapia» frente a una
+encefalitis por inmunoterapia; paciente sin tratamiento frente a un efecto del fármaco; hemoglobina normal frente a
+transfusión); un caso que regala la respuesta de otro desde el enunciado («completó las 4 dosis», «inducción de
+cuatro fármacos», «remitir a un centro con soporte extracorpóreo»); tres opciones que empiezan igual y una sola
+distinta («Terminar…» tres veces y «No usarlo…» una); y un examen que pone la guía en duda («es razonable
+esperar» cuando la otra guía vigente no fija la cifra): se pregunta la conducta en la que ambas coinciden. Las
+tablas en PDF de dos columnas no dan citas literales con la extracción normal: se prueba con `pdftotext -raw`.

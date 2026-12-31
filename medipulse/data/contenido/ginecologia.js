@@ -11319,27 +11319,35 @@ MP_CONTENIDO.agregar({
  "src": "aha_esp25",
  "vignette": "Gestante de 32 semanas en paro cardiaco, con fondo uterino <span class='hy'>por encima del ombligo</span>. Inician compresiones. ¿Qué maniobra se añade?",
  "options": [
-  "Inclinar toda la camilla a la izquierda",
-  "Desplazar el útero a la izquierda con las manos",
-  "Elevar las piernas",
-  "Comprimir en decúbito lateral completo"
+  "Desplazar el útero a la derecha con las manos",
+  "Inclinar a la paciente hacia el lado izquierdo",
+  "Inclinar a la paciente hacia el lado derecho",
+  "Desplazar el útero a la izquierda con las manos"
  ],
- "correct": 1,
+ "correct": 3,
  "whyCorrect": "Con el fondo uterino a la altura del ombligo o por encima se hace desplazamiento manual del útero a la izquierda junto con las compresiones, manteniendo a la paciente en decúbito supino.",
  "pearl": "Alivia la compresión aortocava sin perder calidad de las compresiones.",
  "trap": "Inclinar a la paciente y deteriorar las compresiones.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Posición",
-   "texto": "Manual left lateral uterine displacement should be provided in conjunction with chest compressions"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "Manual left lateral uterine displacement should be provided in conjunction with chest compressions for a pregnant patient in cardiac arrest when the fundal height is at or above the umbilicus."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del desplazamiento uterino",
+   "texto": "alleviates aortocaval compression while allowing the patient to remain in a supine position during the resuscitation."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, técnica de compresión",
+   "texto": "superior chest compression technique when the manikin was placed in a supine as opposed to a left lateral tilt position"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: empeora la técnica de compresión.",
-  "Correcta: libera la vena cava.",
-  "No: no corrige la compresión aortocava.",
-  "No: impide comprimir bien."
+  "No: el desplazamiento recomendado es hacia la izquierda.",
+  "No: inclinada, la técnica de compresión es peor que en supino.",
+  "No: se recomienda el desplazamiento manual, en supino.",
+  "Correcta: alivia la compresión aortocava en decúbito supino."
  ]
 },
 {
@@ -11348,29 +11356,33 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Paro cardiaco: tiempo del parto resucitador",
  "difficulty": "residencia",
  "src": "aha_esp25",
- "vignette": "Mujer con 34 semanas de gestación colapsa sin pulso en la sala de partos. ¿En cuántos minutos se busca <span class='hy'>completar el parto resucitador</span> si no recupera circulación?",
+ "vignette": "Mujer con 34 semanas de gestación colapsa sin pulso en la sala de partos. ¿En qué momento se empieza a preparar el <span class='hy'>parto resucitador</span>?",
  "options": [
-  "5 minutos",
-  "10 minutos",
-  "15 minutos",
-  "30 minutos"
+  "Al confirmar que hay latido fetal",
+  "Al reconocer el paro",
+  "A los 5 minutos de iniciar compresiones",
+  "A los 10 minutos de iniciar compresiones"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "La preparación empieza al reconocer el paro, con la meta de completar el nacimiento a los 5 minutos.",
- "pearl": "Se llama parto resucitador porque hace parte de la reanimación materna.",
- "trap": "Esperar a agotar la reanimación antes de pensar en la cesárea.",
+ "pearl": "El propósito principal del parto es la reanimación de la madre.",
+ "trap": "Pensar en la cesárea solo cuando la reanimación ya ha fracasado.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Tiempo",
-   "texto": "with the goal to complete delivery by 5 minutes"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "Preparation for resuscitative delivery for a pregnant patient in cardiac arrest should begin at the recognition of cardiac arrest, with the goal to complete delivery by 5 minutes."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, propósito del parto resucitador",
+   "texto": "The primary purpose of delivery is for resuscitation of the pregnant patient by relieving aortocaval compression"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es la meta.",
-  "No: la supervivencia cae al demorar.",
-  "No: demasiado tarde.",
-  "No: es el plazo de una urgencia no paro."
+  "No: el objetivo principal del parto es reanimar a la madre.",
+  "Correcta: la preparación empieza de inmediato.",
+  "No: a los 5 minutos se busca tener el parto completo.",
+  "No: se busca tener el parto completo mucho antes."
  ]
 },
 {
@@ -11379,60 +11391,76 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Paro cardiaco: lugar de la cesárea",
  "difficulty": "dificil",
  "src": "aha_esp25",
- "vignette": "Embarazada hospitalizada en un piso de medicina presenta paro. El obstetra propone <span class='hy'>llevarla a cirugía</span> para la histerotomía. ¿Qué indicas?",
+ "vignette": "Embarazada de 33 semanas hospitalizada en un piso de medicina presenta paro. El equipo decide hacer el parto resucitador y discute <span class='hy'>dónde hacerlo</span>. ¿Qué indicas?",
  "options": [
-  "Trasladarla de inmediato",
-  "Trasladar solo si el feto está vivo",
-  "Esperar retorno de circulación",
-  "Operar en el sitio del paro"
+  "Trasladarla a cirugía sin parar las compresiones",
+  "Trasladarla a la sala de partos sin parar las compresiones",
+  "Operar en el piso, sin trasladarla",
+  "Operar en el piso solo si el feto está vivo"
  ],
- "correct": 3,
+ "correct": 2,
  "whyCorrect": "En el paro intrahospitalario el parto resucitador se hace donde ocurrió, sin intentar trasladar a la paciente a cirugía.",
  "pearl": "El traslado retrasa el nacimiento e interrumpe las compresiones.",
- "trap": "Buscar el quirófano ideal a costa del tiempo.",
+ "trap": "Buscar el quirófano ideal a costa del tiempo y de las compresiones.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Lugar",
-   "texto": "should be performed at the location of the arrest, without attempts to move the pregnant patient to the operating room"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "should be performed at the location of the arrest, without attempts to move the pregnant patient to the operating room."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, simulaciones de traslado",
+   "texto": "lower rates of correct chest compressions with higher rates of interruption"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, simulaciones de traslado",
+   "texto": "The teams performing the delivery at the location of the arrest achieved delivery 3.5 minutes faster"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, propósito del parto resucitador",
+   "texto": "The primary purpose of delivery is for resuscitation of the pregnant patient"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: pierde minutos críticos.",
-  "No: el beneficio materno no depende de eso.",
-  "No: la cesárea puede ser lo que permita recuperarla.",
-  "Correcta: sin moverla."
+  "No: no se debe intentar llevarla al quirófano.",
+  "No: el parto se hace donde ocurrió el paro.",
+  "Correcta: se opera donde ocurrió el paro.",
+  "No: el parto busca ante todo reanimar a la madre."
  ]
 },
 {
  "id": "gin-c297",
- "tipo": "conducta",
+ "tipo": "datos",
  "topic": "Obstetricia · Paro cardiaco: acceso vascular",
  "difficulty": "basica",
  "src": "aha_esp25",
- "vignette": "Paro en una gestante a término sin ningún acceso vascular. ¿<span class='hy'>Dónde</span> es razonable canalizar la vena o poner el acceso intraóseo?",
+ "vignette": "Paro en una <span class='hy'>gestante a término</span> sin acceso vascular. El líder pide canalizar un miembro superior y no la pierna. ¿Cuál es la razón principal?",
  "options": [
-  "Vena femoral",
-  "Tibia proximal",
-  "Miembro superior",
-  "Vena safena"
+  "El útero comprime la cava y frena el paso de los fármacos",
+  "La gestación diluye más los fármacos que van por la pierna",
+  "Las venas de la pierna se trombosan con más facilidad",
+  "El fármaco llega antes a la placenta que a la madre"
  ],
- "correct": 2,
+ "correct": 0,
  "whyCorrect": "Es razonable usar las extremidades superiores: el útero puede obstruir el retorno de los fármacos puestos en las inferiores.",
  "pearl": "Aplica tanto al acceso venoso como al intraóseo.",
- "trap": "Elegir la tibia por costumbre.",
+ "trap": "Canalizar en la pierna por costumbre.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Acceso",
-   "texto": "Placing IV or IO access in the upper extremities"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "Placing IV or IO access in the upper extremities as opposed to the lower extremities is reasonable for a pregnant patient in cardiac arrest."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del acceso vascular",
+   "texto": "aortocaval compression likely impedes delivery of resuscitation drugs administered in the lower extremities to the central circulation."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: queda por debajo del útero.",
-  "No: queda por debajo del útero.",
-  "Correcta: llega al corazón.",
-  "No: queda por debajo del útero."
+  "Correcta: la compresión aortocava impide que lleguen a la circulación central.",
+  "No: la razón descrita es la compresión aortocava, no la dilución.",
+  "No: la razón descrita es la compresión aortocava, no la trombosis.",
+  "No: la razón descrita es la compresión aortocava, no el paso a la placenta."
  ]
 },
 {
@@ -11443,27 +11471,31 @@ MP_CONTENIDO.agregar({
  "src": "aha_esp25",
  "vignette": "Gestante con preeclampsia grave en infusión de <span class='hy'>sulfato de magnesio</span> sufre paro cardiaco. ¿Qué fármaco es razonable administrar además de la reanimación?",
  "options": [
+  "Bicarbonato de sodio",
   "Calcio",
-  "Bicarbonato",
   "Atropina",
-  "Labetalol"
+  "Insulina con glucosa"
  ],
- "correct": 0,
+ "correct": 1,
  "whyCorrect": "Es razonable administrar calcio a la embarazada que entra en paro mientras recibe magnesio intravenoso.",
- "pearl": "Además se suspende la infusión de magnesio.",
- "trap": "Atribuir el paro a la hipertensión y pasar por alto la toxicidad.",
+ "pearl": "El calcio puede mejorar la hemodinamia en la toxicidad por magnesio.",
+ "trap": "Pasar por alto la toxicidad por magnesio como posible causa.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Calcio",
-   "texto": "Administration of calcium to a pregnant patient who develops cardiac arrest while receiving IV magnesium sulfate is reasonable"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "Administration of calcium to a pregnant patient who develops cardiac arrest while receiving IV magnesium sulfate is reasonable."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del calcio",
+   "texto": "Calcium administration may improve hemodynamics in the setting of magnesium toxicity"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: antagoniza el magnesio.",
-  "No: no revierte el magnesio.",
-  "No: no es el antídoto.",
-  "No: bajaría más la presión."
+  "No: no es el fármaco indicado para el paro durante la infusión de magnesio.",
+  "Correcta: es el fármaco indicado si recibe magnesio.",
+  "No: tampoco es el indicado en esta situación.",
+  "No: no es el fármaco indicado en esta situación."
  ]
 },
 {
@@ -11472,29 +11504,41 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Paro cardiaco: monitoreo fetal",
  "difficulty": "dificil",
  "src": "aha_esp25",
- "vignette": "Durante la reanimación de una gestante de 30 semanas alguien pide <span class='hy'>colocar el monitor fetal</span> para decidir los siguientes pasos. ¿Qué respondes?",
+ "vignette": "Durante la reanimación de una gestante de 30 semanas que tenía <span class='hy'>monitor fetal</span>, el equipo discute qué hacer con él. ¿Qué indicas?",
  "options": [
-  "Colocarlo y guiarse por él",
-  "Retirarlo y no monitorizar al feto",
-  "Colocarlo tras 10 minutos",
-  "Usar ecografía fetal continua"
+  "Retirar el monitor externo y poner uno interno",
+  "Mantener el monitor y guiarse por el trazado",
+  "Retirar los monitores y no vigilar al feto",
+  "Mantener el monitor, pero sin decidir con él"
  ],
- "correct": 1,
- "whyCorrect": "Durante el paro se retiran los monitores fetales y no se hace monitoreo: la prioridad es la madre.",
- "pearl": "El monitoreo estorba para desfibrilar, comprimir y operar.",
+ "correct": 2,
+ "whyCorrect": "Durante el paro se retiran los monitores fetales, externos e internos, y no se hace monitoreo: la prioridad es la madre.",
+ "pearl": "El monitoreo distrae al equipo y puede retrasar la desfibrilación y el parto resucitador.",
  "trap": "Distraer al equipo con el bienestar fetal mientras la madre no tiene pulso.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Monitoreo",
-   "texto": "fetal monitoring should not be performed for a pregnant patient in cardiac arrest"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, recomendaciones",
+   "texto": "Fetal monitors should be removed, and fetal monitoring should not be performed for a pregnant patient in cardiac arrest."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del monitoreo",
+   "texto": "Fetal monitoring will not change management and may worsen outcomes by distracting the team and limiting timely defibrillation and resuscitative delivery when indicated."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del monitoreo",
+   "texto": "Removal of external and internal fetal monitors at the diagnosis of cardiac arrest avoids these distractions"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embarazo, sustento del monitoreo",
+   "texto": "the importance of prioritizing resuscitation of the pregnant patient"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: retrasa la reanimación.",
-  "Correcta: se prioriza la madre.",
-  "No: tampoco después durante el paro.",
-  "No: interfiere con las maniobras."
+  "No: también se retiran los monitores internos.",
+  "No: el monitoreo distrae y no cambia el manejo.",
+  "Correcta: la prioridad es reanimar a la madre.",
+  "No: los monitores se retiran al diagnosticar el paro."
  ]
 },
 {
@@ -11503,33 +11547,49 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Paro cardiaco: embolia de líquido amniótico",
  "difficulty": "avanzada",
  "src": "aha_esp25",
- "vignette": "En pleno expulsivo aparece disnea súbita, hipotensión y sangrado en sábana; sospechan embolia de líquido amniótico con bradicardia ausente. ¿Cuál de estas <span class='hy'>no se recomienda</span>?",
+ "vignette": "En pleno expulsivo aparecen disnea súbita, hipotensión, frecuencia cardiaca de 128 por minuto y sangrado uterino profuso; sospechan <span class='hy'>embolia de líquido amniótico</span>. ¿Cuál de estas medidas no se recomienda?",
  "options": [
   "Transfusión masiva balanceada",
   "Ácido tranexámico",
   "Atropina",
-  "Soporte extracorpóreo venoarterial"
+  "Oxigenación extracorpórea venoarterial"
  ],
  "correct": 2,
  "whyCorrect": "No se recomienda la atropina si no hay bradicardia; sí la transfusión masiva balanceada y el ácido tranexámico, y es razonable el soporte venoarterial.",
  "pearl": "La coagulación intravascular diseminada es un sello del cuadro.",
- "trap": "Aplicar esquemas empíricos que incluyen atropina a todas.",
+ "trap": "Usar atropina como parte de un esquema fijo aunque no haya bradicardia.",
  "cita": [
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Atropina",
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, recomendaciones",
    "texto": "Use of atropine in the absence of bradycardia is not recommended"
   },
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, Transfusión",
-   "texto": "A massive transfusion protocol with a balanced transfusion strategy"
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, sinopsis",
+   "texto": "The presence of disseminated intravascular coagulation and resultant hemorrhage is a hallmark feature of the disease."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, sustento de la atropina",
+   "texto": "Atropine has been included in this pathway regardless of the presenting rhythm"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "A massive transfusion protocol with a balanced transfusion strategy should be used for peripartum patients with life-threatening suspected amniotic fluid embolism."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "Tranexamic acid should be administered to peripartum patients with life-threatening suspected amniotic fluid embolism."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "It is reasonable to use VA-ECMO for peripartum patients with life-threatening suspected amniotic fluid embolism."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: está indicada.",
-  "No: está indicado.",
-  "Correcta: sin bradicardia no sirve.",
-  "No: es razonable."
+  "No: se recomienda ante sospecha con riesgo vital.",
+  "No: se recomienda ante sospecha con riesgo vital.",
+  "Correcta: sin bradicardia no se recomienda.",
+  "No: es razonable usarla."
  ]
 },
 {
