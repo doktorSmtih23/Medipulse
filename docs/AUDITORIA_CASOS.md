@@ -26,7 +26,7 @@ bloque anota aquí con cuántos llegó:
 | 3 | 100 | 40 por respaldo y distractores (5 con una segunda opción defendible); ninguna clave con la letra equivocada. Segunda pasada (pistas): 36 (29 claras y 7 menores) |
 | 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
 | 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
-| 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve |
+| 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve. Quinta, 4 casos de pistas que habían quedado: 1 medio y 2 leves |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -187,3 +187,6 @@ opciones antes de abrir la clave, no con la búsqueda de palabras, que no ve est
 También: preguntar una magnitud que el curso da distinta de otras fuentes deja una segunda opción defendible
 (riesgo de cardiopatía con diabetes: se pregunta la meta de control, no cuántas veces); y al reformular un caso
 el tema conserva el prefijo de la especialidad («Hematología · …»).
+Los hallazgos leves de pistas también se corrigen antes de cerrar, no se anotan como pendientes; y antes de
+cerrar se revisa que toda cifra de las explicaciones esté en la cita o el enunciado (la prueba solo mira los
+casos ya cerrados, así que hay que volver a correr `npm test` después de `bloque.js cerrar`).

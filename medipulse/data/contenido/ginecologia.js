@@ -10363,7 +10363,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Infección intraamniótica: señales en la monitoría fetal",
  "difficulty": "avanzada",
  "src": "udea_gin26",
- "vignette": "Gestante de 40 semanas en trabajo de parto, sin fiebre. La línea de base fetal <span class='hy'>subió de 130 a 158 lpm sin desaceleraciones previas</span>. Desde hace una hora hay variabilidad reducida y no hay aceleraciones. ¿Qué explica mejor este trazado?",
+ "vignette": "Gestante de 40 semanas en trabajo de parto, con temperatura de 37,3 °C. La línea de base fetal <span class='hy'>subió de 130 a 158 lpm sin desaceleraciones previas</span>. Desde hace una hora hay variabilidad reducida y no hay aceleraciones. ¿Qué explica mejor este trazado?",
  "options": [
   "Hipoxia de evolución gradual",
   "Sueño profundo fetal",
@@ -10401,7 +10401,7 @@ MP_CONTENIDO.agregar({
   "No: el aumento no fue precedido por desaceleraciones.",
   "No: el sueño profundo cursa con línea de base normal.",
   "Correcta: la línea subió sin desaceleraciones previas.",
-  "No: la madre está sin fiebre."
+  "No: cada grado sube la frecuencia cerca de 10 %, y aquí subió mucho más."
  ]
 },
 {
@@ -10645,7 +10645,7 @@ MP_CONTENIDO.agregar({
  "topic": "Obstetricia · Imitadores de la preeclampsia: ictericia e hipoglucemia",
  "difficulty": "dificil",
  "src": "udea_gin24",
- "vignette": "Gestante de 35 semanas con una semana de náuseas, vómito e ictericia. PA 118/74 mmHg, sin proteinuria. <span class='hy'>Glucosa 46 mg/dL</span>, INR 2,1, fibrinógeno bajo, creatinina 1,7 mg/dL y bilirrubina a expensas de la directa. El frotis no muestra esquistocitos. ¿Qué tiene?",
+ "vignette": "Gestante de 35 semanas con una semana de náuseas, vómito e ictericia. PA 118/74 mmHg, sin proteinuria. <span class='hy'>Glucosa 46 mg/dL</span>, INR 2,1, fibrinógeno bajo, creatinina 1,7 mg/dL y bilirrubina a expensas de la directa. ¿Qué tiene?",
  "options": [
   "Síndrome HELLP",
   "Hígado graso agudo del embarazo",
@@ -10653,7 +10653,7 @@ MP_CONTENIDO.agregar({
   "Colestasis del embarazo"
  ],
  "correct": 1,
- "whyCorrect": "La hipoglucemia y la coagulopatía muestran falla en la síntesis hepática. La falta de hipertensión, proteinuria y hemólisis aleja el HELLP.",
+ "whyCorrect": "La hipoglucemia y la coagulopatía muestran falla en la síntesis hepática, propia del hígado graso agudo.",
  "pearl": "Suele mejorar después del parto; si sigue empeorando puede requerir trasplante de hígado.",
  "trap": "Llamar HELLP a toda alteración hepática del tercer trimestre.",
  "cita": [
@@ -10672,9 +10672,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no hay hemólisis, hipertensión ni proteinuria.",
+  "No: la hipoglucemia y la falla de síntesis apuntan a hígado graso.",
   "Correcta: hay falla de la síntesis hepática.",
-  "No: no hay hemólisis.",
+  "No: no explica la falla de síntesis hepática.",
   "No: cursa con prurito intenso, que no describe."
  ]
 },

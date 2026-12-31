@@ -42205,7 +42205,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Lágrimas, compresas frías e higiene de manos",
   "Antibiótico de amplio espectro en gotas",
-  "Aciclovir oral y compresas frías",
+  "Compresas frías mientras llega el cultivo",
   "Corticoide y antibiótico combinados en gotas"
  ],
  "correct": 0,
@@ -42242,15 +42242,15 @@ MP_CONTENIDO.agregar({
    "texto": "Infected individuals should be counseled to wash hands frequently, to use a separate towel and pillow, and to avoid close contact with others during the period of contagion"
   },
   {
-   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Tabla 1, herpes simplex",
-   "texto": "Distinctive signs: vesicular rash or ulceration of eyelids … dendritic epithelial keratitis of cornea"
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Cultures",
+   "texto": "Cultures for routine conjunctivitis (in the absence of listed risk factors) are rarely cost- effective or helpful in deciding on the treatment course"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: tratamiento de soporte y control del contagio.",
   "No: es viral; el antibiótico no aporta y puede dañar.",
-  "No: el cuadro no describe vesículas ni ulceración.",
+  "No: en la conjuntivitis de rutina el cultivo rara vez ayuda.",
   "No: el corticoide se reserva para casos graves y con seguimiento."
  ]
 },

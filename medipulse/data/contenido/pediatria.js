@@ -11662,10 +11662,10 @@ MP_CONTENIDO.agregar({
  "src": "aao_conj23",
  "vignette": "Recién nacido de 6 días con <span class='hy'>secreción ocular</span> y edema palpebral, con sospecha de conjuntivitis infecciosa. ¿Qué estudio corresponde?",
  "options": [
-  "Cultivo y antígeno de adenovirus",
+  "PCR viral de la secreción conjuntival",
   "Frotis con tinciones y cultivo",
-  "Frotis con tinciones y antígeno de adenovirus",
-  "Cultivo cuando falle el antibiótico tópico"
+  "Antígeno rápido de adenovirus",
+  "Cultivo y antígeno de adenovirus"
  ],
  "correct": 1,
  "whyCorrect": "En toda sospecha de conjuntivitis neonatal infecciosa se indican cultivos, y frotis con Gram y Giemsa.",
@@ -11683,14 +11683,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Provider and setting, hospitalización",
    "texto": "Hospitalization may be necessary to administer parenteral therapy for severe gonococcal conjunctivitis and is mandatory for neonatal conjunctivitis"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Diagnostic Tests, pruebas virales",
+   "texto": "Polymerase chain reaction (PCR) may be used to detect viral deoxyribonucleic acid"
+  },
+  {
+   "donde": "Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology, 2023), Diagnostic Tests, pruebas virales",
+   "texto": "A rapid, in-office immunodiagnostic test … using antigen detection is available for adenovirus conjunctivitis"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: falta el frotis para las tinciones.",
+  "No: detecta virus y deja sin buscar las bacterias.",
   "Correcta: identifica el agente antes de decidir.",
-  "No: falta el cultivo.",
-  "No: el cultivo se pide en toda sospecha neonatal."
+  "No: solo detecta adenovirus.",
+  "No: falta el frotis para las tinciones."
  ]
 },
 {
