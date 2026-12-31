@@ -487,8 +487,8 @@ MP_CONTENIDO.agregar({
    "texto": "Bilastine, ebastine, rupatadine and cetirizine are effective OAHs, with rupatadine acting rapidly and cetirizine being affordable yet sedating"
   },
   {
-   "donde": "Killen E, West J Emerg Med 2025, Métodos",
-   "texto": "which first-generation antihistamines the patient received (diphenhydramine or hydroxyzine)",
+   "donde": "West J Emerg Med 2025, métodos (antihistamínicos de primera generación)",
+   "texto": "We developed a data abstraction form to collect the following parameters: patient age; sex; history of cognitive impairment (defined as dementia or traumatic brain injury without return to baseline documented within the EHR); a notation of which first-generation antihistamines the patient received (diphenhydramine or hydroxyzine); any adverse drug effects observed within 48 hours post-administration; and indication for use.",
    "fuente": "wjem_fgah25"
   }
  ],
@@ -767,8 +767,16 @@ MP_CONTENIDO.agregar({
    "texto": "Acetic acid 2% and hydrocortisone 1% 38 ≥3 y 3-5 drops 3 or 4 times a day Yes Prescription"
   },
   {
-   "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Table 1",
-   "texto": "Contraindicated in patients with perforated tympanic membrane"
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Topical therapy",
+   "texto": "* Contraindicated in patients with perforated tympanic membrane"
+  },
+  {
+   "donde": "Can Fam Physician 2024, tabla 1 (encabezado de columnas)",
+   "texto": "TREATMENT CLASS ACTIVE AGENTS POPULATION DOSAGE OTOTOXIC * NOTES"
+  },
+  {
+   "donde": "Can Fam Physician 2024, tabla 1",
+   "texto": "Ofloxacin 0.3% 33 ≥6 mo Ages 6 mo to 13 y: 5 drops daily for 7 days Older than 13 y: 10 drops once daily for 7 days No Prescription"
   }
  ],
  "verificado": "2026-12-31",
@@ -795,7 +803,7 @@ MP_CONTENIDO.agregar({
  "correct": 0,
  "whyCorrect": "La mecha de celulosa o gasa lleva el antibiótico a través del conducto cerrado. Se revisa a las 24 a 48 horas.",
  "pearl": "El algodón se deshace y es difícil de retirar.",
- "trap": "Pasar a la vía intravenosa por un problema de aplicación.",
+ "trap": "Hospitalizar por un conducto cerrado sin intentar antes la mecha.",
  "cita": [
   {
    "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Medicated wick therapy",
@@ -812,12 +820,16 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Ellis J, Can Fam Physician 2024 (Approach to otitis externa), Topical therapy",
    "texto": "There is limited evidence to support use of topical steroid treatment alone"
+  },
+  {
+   "donde": "Canadian Family Physician 2024, Approach to otitis externa, sección Medicated wick therapy",
+   "texto": "Indications for systemic therapy alongside topical treatment include diabetes, immunosuppression, symptoms of NOE, infection spread beyond the EAC, symptoms refractory to topical treatment, or substantial challenges with topical delivery"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: permite que el fármaco llegue.",
-  "No: la infección no pasa del conducto; primero se logra que las gotas lleguen.",
+  "No: no hace falta hospitalizar ni vía IV; la mecha resuelve la aplicación, y si aun así no llegan las gotas se añade antibiótico sistémico.",
   "No: se deshace dentro del conducto.",
   "No: el corticoide solo tiene poca evidencia."
  ]
@@ -961,11 +973,11 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Otitis externa: extensión ósea temprana",
  "difficulty": "avanzada",
  "src": "cfp_otex24",
- "vignette": "Hombre de 69 años con diabetes y sospecha de otitis externa necrotizante de pocos días. ¿Qué estudio muestra mejor los <span class='hy'>cambios tempranos de los tejidos blandos</span>?",
+ "vignette": "Hombre de 69 años con diabetes y sospecha de otitis externa necrotizante de pocos días. La tomografía inicial <span class='hy'>no muestra erosión ósea</span>. Quieres saber hasta dónde llega la inflamación alrededor del conducto. ¿Qué pides?",
  "options": [
   "Gammagrafía con tecnecio 99",
   "Resonancia magnética",
-  "Tomografía computarizada",
+  "Repetir la tomografía en 48 horas",
   "Gammagrafía con galio 67"
  ],
  "correct": 1,
@@ -994,7 +1006,7 @@ MP_CONTENIDO.agregar({
  "porOpcion": [
   "No: es la más sensible para el compromiso óseo, no para el tejido blando.",
   "Correcta: detecta los cambios tempranos de tejidos blandos.",
-  "No: muestra mejor la erosión ósea, que es más tardía.",
+  "No: la tomografía muestra mejor la erosión ósea, que es más tardía.",
   "No: se usa para el compromiso óseo temprano y para seguir la resolución."
  ]
 },
@@ -1088,10 +1100,10 @@ MP_CONTENIDO.agregar({
  "src": "ajg_lpr26",
  "vignette": "Hombre de 44 años con carraspeo de 4 meses, sin pirosis. La laringoscopia muestra <span class='hy'>eritema y engrosamiento interaritenoideo</span>, sin masas. ¿Cómo interpretas el hallazgo?",
  "options": [
-  "Confirma la enfermedad por reflujo",
-  "Es inespecífico y no la confirma",
-  "Descarta un origen por reflujo",
-  "Indica una lesión premaligna"
+  "Apoya con fuerza el diagnóstico de reflujo",
+  "No basta para confirmar el reflujo",
+  "Hace improbable un origen por reflujo",
+  "Sugiere una lesión premaligna temprana"
  ],
  "correct": 1,
  "whyCorrect": "Estos cambios aparecen con otras causas de inflamación y también en personas sanas. Falta una prueba objetiva de reflujo.",
@@ -1103,12 +1115,12 @@ MP_CONTENIDO.agregar({
    "texto": "LPRD cannot be diagnosed based on laryngoscopy findings alone"
   },
   {
-   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
-   "texto": "are non-specific for LPRD and may result from other causes of laryngeal inflammation or be found in healthy, asymptomatic individuals"
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Laryngoscopic findings on white light examination such as infraglottic edema, interarytenoid mucosal hypertrophy, erythematous changes and post-cricoid mucosal edema are non-specific for LPRD and may result from other causes of laryngeal inflammation or be found in healthy, asymptomatic individuals"
   },
   {
-   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
-   "texto": "primarily to rule out alternate laryngeal pathologies including neoplasia"
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Laryngoscopy was agreed by the expert panel to be a necessary step in evaluating LPS, primarily to rule out alternate laryngeal pathologies including neoplasia"
   }
  ],
  "verificado": "2026-12-31",
@@ -1116,7 +1128,7 @@ MP_CONTENIDO.agregar({
   "No: el hallazgo no es específico.",
   "Correcta: exige evidencia objetiva de reflujo.",
   "No: el reflujo se confirma o se descarta con pruebas objetivas, no con este hallazgo.",
-  "No: se describe como un cambio inespecífico, no como una lesión premaligna."
+  "No: se describe como un cambio inespecífico."
  ]
 },
 {
@@ -1250,7 +1262,7 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Reflujo laringofaríngeo: preparación del estudio",
  "difficulty": "dificil",
  "src": "ajg_lpr26",
- "vignette": "Mujer de 50 años que toma omeprazol por carraspeo. <span class='hy'>Nunca se le ha demostrado reflujo</span>. Le pides pH inalámbrico de 96 horas. ¿Qué haces con el omeprazol?",
+ "vignette": "Mujer de 50 años que toma omeprazol por carraspeo. Nunca se le ha demostrado reflujo. Le pides pH inalámbrico de <span class='hy'>96 horas</span>. ¿Qué haces con el omeprazol?",
  "options": [
   "Doblar la dosis durante el estudio",
   "Mantener la misma dosis",
@@ -1263,12 +1275,12 @@ MP_CONTENIDO.agregar({
  "trap": "Medir con el tratamiento puesto y dar por normal un resultado alterado por el fármaco.",
  "cita": [
   {
-   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
-   "texto": "in patients with unproven GERD should be performed off acid suppression therapy"
+   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Discussion",
+   "texto": "in order to measure baseline levels of esophageal acid exposure and the nature of reflux episodes"
   },
   {
    "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Discussion",
-   "texto": "in order to measure baseline levels of esophageal acid exposure and the nature of reflux episodes"
+   "texto": "Ambulatory reflux monitoring for evaluation of LPRD in patients with unproven GERD should be performed off acid suppression therapy"
   }
  ],
  "verificado": "2026-12-31",
@@ -1294,7 +1306,7 @@ MP_CONTENIDO.agregar({
  ],
  "correct": 0,
  "whyCorrect": "Ese resultado predice poca respuesta a la supresión ácida. Se considera un trastorno de la interacción cerebro-laringe y se trata con terapia de voz especializada.",
- "pearl": "Los neuromoduladores ayudan si los síntomas siguen después de la terapia.",
+ "pearl": "Si la respuesta a la terapia es insuficiente, pueden considerarse neuromoduladores.",
  "trap": "Escalar el tratamiento antirreflujo cuando el estudio es normal.",
  "cita": [
   {
@@ -1302,16 +1314,16 @@ MP_CONTENIDO.agregar({
    "texto": "Acid exposure time less than 4.0% on all four days of 96-hour wireless pH monitoring predicts low likelihood of symptom response"
   },
   {
-   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
-   "texto": "should be considered for a disorder of brain-larynx interaction"
-  },
-  {
    "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Laryngeal behavioral therapy",
    "texto": "Individuals with LPS can undergo initial laryngeal recalibration therapy (LRT) provided by a voice-specialized speech-language pathologist"
   },
   {
-   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Neuromodulation",
-   "texto": "may be considered in LPRD patients with suboptimal response to anti-secretory therapy or SLP intervention and in isolated LPS with negative esophageal testing"
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Pharmacologic neuromodulation may attenuate laryngeal hypersensitivity and may be considered in LPRD patients with suboptimal response to anti-secretory therapy or SLP intervention and in isolated LPS with negative esophageal testing"
+  },
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Patients with LPS being evaluated for LPRD who have negative reflux monitoring studies and have had non-response to a trial of acid reducing therapy should be considered for a disorder of brain-larynx interaction, hypervigilance and/or a non-gastrointestinal process"
   }
  ],
  "verificado": "2026-12-31",
@@ -1353,16 +1365,16 @@ MP_CONTENIDO.agregar({
    "texto": "Distal esophageal acid exposure time (AET) greater than 6.0% on ambulatory reflux monitoring meets criteria for proven GERD"
   },
   {
-   "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Role of laryngoscopy",
-   "texto": "are non-specific for LPRD and may result from other causes of laryngeal inflammation"
-  },
-  {
    "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, PRO instruments",
    "texto": "currently available LPRD-specific PRO instruments should not be used to diagnose LPRD due to insufficient specificity"
   },
   {
    "donde": "San Diego Consensus for Laryngopharyngeal Symptoms and LPRD, Ambulatory reflux monitoring",
    "texto": "Oropharyngeal pH monitoring alone has poor specificity for LPRD in patients with laryngopharyngeal symptoms"
+  },
+  {
+   "donde": "San Diego Consensus, Am J Gastroenterol 2026, Tabla 1",
+   "texto": "Laryngoscopic findings on white light examination such as infraglottic edema, interarytenoid mucosal hypertrophy, erythematous changes and post-cricoid mucosal edema are non-specific for LPRD and may result from other causes of laryngeal inflammation or be found in healthy, asymptomatic individuals"
   }
  ],
  "verificado": "2026-12-31",
@@ -1379,12 +1391,12 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: caídas sin vértigo",
  "difficulty": "dificil",
  "src": "aa_vppb25",
- "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión de pie y la glucemia son normales. ¿Qué haces ahora?",
+ "vignette": "Mujer de 78 años con <span class='hy'>tres caídas en 6 meses e inestabilidad</span>. Niega vértigo. El examen neurológico, la presión arterial de pie y la glucemia son normales. ¿Qué haces ahora?",
  "options": [
   "Indicar betahistina a prueba",
-  "Hacer Dix-Hallpike y giro en supino",
+  "Hacer pruebas posicionales diagnósticas",
   "Indicar ejercicios de Brandt-Daroff",
-  "Iniciar rehabilitación del equilibrio"
+  "Pedir resonancia magnética cerebral"
  ],
  "correct": 1,
  "whyCorrect": "En adultos mayores el vértigo posicional puede verse solo como inestabilidad o caídas. Se recomienda buscarlo aunque no haya mareo.",
@@ -1414,10 +1426,6 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 9",
    "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
-  },
-  {
-   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 11",
-   "texto": "Follow-up people who have been treated, to identify any recurrence of BPPV, and to assess need for balance rehabilitation"
   }
  ],
  "verificado": "2026-12-31",
@@ -1425,7 +1433,7 @@ MP_CONTENIDO.agregar({
   "No: no mejora los síntomas y deja la causa sin buscar.",
   "Correcta: el vértigo posicional puede ser la causa aunque no haya vértigo.",
   "No: tienen efecto limitado y no se aconsejan.",
-  "No: se valora después de tratar; primero hay que buscar la causa."
+  "No: el examen neurológico es normal y primero se busca el vértigo posicional."
  ]
 },
 {
@@ -1528,7 +1536,7 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: medicamentos",
  "difficulty": "residencia",
  "src": "aa_vppb25",
- "vignette": "Hombre de 70 años con vértigo posicional del canal posterior confirmado. Le <span class='hy'>formularon betahistina y sigue igual</span> a las 3 semanas. No tiene limitación del cuello. ¿Qué haces?",
+ "vignette": "Hombre de 70 años con vértigo posicional del canal posterior, con Dix-Hallpike positivo. Le <span class='hy'>formularon betahistina y sigue igual</span> a las 3 semanas. No tiene limitación del cuello. ¿Qué haces?",
  "options": [
   "Cambiar a cinarizina",
   "Hacer la maniobra de Gufoni",
@@ -1549,20 +1557,20 @@ MP_CONTENIDO.agregar({
    "texto": "Particle repositioning manoeuvres are the treatment of choice"
   },
   {
-   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Introduction",
-   "texto": "such as the Epley manoeuvre"
-  },
-  {
-   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 8: medication",
-   "texto": "they do not improve symptoms, are less effective than repositing manoeuvres and risk side effects and adverse reactions"
-  },
-  {
-   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Solutions for horizontal canal",
-   "texto": "Where the prone position is not possible, the Gufoni manoeuvre is an alternative to the BBQ roll"
-  },
-  {
    "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 9",
    "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
+   "texto": "Although betahistine, cinnarizine and prochlorperazine are frequently prescribed to people with BPPV, they do not improve symptoms, are less effective than repositing manoeuvres and risk side effects and adverse reactions"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
+   "texto": "The treatment of BPPV is through particle repositioning manoeuvres, such as the Epley manoeuvre"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 8",
+   "texto": "Solutions for horizontal canal: 1. The BBQ roll involves rotation of the head in both directions in the supine position, followed by rolling into the prone position. The use of a wide examination bed and additional staff can make this easier. 2. Where the prone position is not possible, the Gufoni manoeuvre is an alternative to the BBQ roll"
   }
  ],
  "verificado": "2026-12-31",
@@ -1579,15 +1587,15 @@ MP_CONTENIDO.agregar({
  "topic": "Otorrinolaringología · Vértigo posicional paroxístico benigno: después de la maniobra",
  "difficulty": "dificil",
  "src": "aa_vppb25",
- "vignette": "Mujer de <span class='hy'>74 años</span> a quien acabas de hacer la maniobra de reposición del canal posterior. ¿Qué medida aplicas?",
+ "vignette": "Mujer de 74 años a quien <span class='hy'>acabas de hacer una maniobra de reposición</span> por vértigo posicional. ¿Qué medida aplicas?",
  "options": [
-  "Usar collar cervical 48 horas",
-  "Sostenerla sentada 60 segundos",
-  "Dormir sentada 2 noches",
-  "Evitar giros del cuello 7 días"
+  "Indicar betahistina durante dos semanas",
+  "Sostenerla sentada durante 60 segundos",
+  "Indicar ejercicios de Brandt-Daroff en casa",
+  "Evitar giros del cuello durante siete días"
  ],
  "correct": 1,
- "whyCorrect": "Hasta en 10 % de las maniobras aparece una sensación súbita de caída. Sostener a la paciente en el borde de la camilla evita que se caiga.",
+ "whyCorrect": "Hasta en 10 % de las maniobras del canal posterior aparece una sensación súbita de caída. Sostener a la paciente en el borde de la camilla evita que se caiga.",
  "pearl": "Restringir los movimientos no mejora el resultado ni evita recurrencias.",
  "trap": "Dejarla levantarse sola apenas termina la maniobra.",
  "cita": [
@@ -1601,18 +1609,26 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 7: complications",
-   "texto": "It occurs in up to 10% of manoeuvres to treat posterior canal BPPV"
+   "texto": "nor do they impact recurrence rates"
   },
   {
-   "donde": "Age and Ageing 2025 (benign paroxysmal positional vertigo, best practice), Barrier 7: complications",
-   "texto": "nor do they impact recurrence rates"
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "There are no effective medications to treat BPPV"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "Brandt–Daroff Exercises should not be used; these exercises have limited effect on symptoms"
+  },
+  {
+   "donde": "Age and Ageing 2025, Best practice assessment and management of BPPV, sección Barrier 7",
+   "texto": "An otolithic (or postural) crisis is a sudden and severe sensation of imbalance at the end of a repositioning manoeuvre. It occurs in up to 10% of manoeuvres to treat posterior canal BPPV"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la restricción no mejora el resultado.",
+  "No: ningún medicamento es eficaz para el vértigo posicional.",
   "Correcta: previene la caída por la crisis otolítica.",
-  "No: la restricción no mejora el resultado.",
+  "No: tienen efecto limitado y no se aconsejan.",
   "No: la restricción no mejora el resultado."
  ]
 },
@@ -1836,32 +1852,28 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
-   "texto": "In contrast, awake laryngoscopy had the worst success rate (52%)"
-  },
-  {
-   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
    "texto": "Inhalation induction of general anaesthesia was the most common technique in our summary"
-  },
-  {
-   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
-   "texto": "Although we reported a primary failure rate of 25%"
-  },
-  {
-   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
-   "texto": "Traditional dogma states they should be avoided because of the risk of complete airway obstruction from reduced airway tone"
   },
   {
    "donde": "BJA Open 2024 (airway management in adult epiglottitis), Abstract",
    "texto": "Tracheal intubation is a high-risk scenario with a 1 in 25 failure rate"
   },
   {
-   "donde": "BJA Open 2024 (airway management in adult epiglottitis), Discussion",
-   "texto": "immediate surgical availability"
+   "donde": "BJA Open 2024, vía aérea en epiglotitis del adulto, Discusión",
+   "texto": "Although we reported a primary failure rate of 25%, all cases were successfully rescued and the patients survived. This highlights the importance of a back-up plan and immediate surgical availability for inhalation induction success"
+  },
+  {
+   "donde": "BJA Open 2024, vía aérea en epiglotitis del adulto, Discusión",
+   "texto": "In contrast, awake laryngoscopy had the worst success rate (52%) but was mainly performed in the severely obstructed patients in the emergency department or in unfavourable environments"
+  },
+  {
+   "donde": "BJA Open 2024, vía aérea en epiglotitis del adulto, Discusión",
+   "texto": "The use of neuromuscular blocking agents in adult epiglottitis is contentious. Traditional dogma states they should be avoided because of the risk of complete airway obstruction from reduced airway tone"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: tuvo el peor resultado publicado, cerca de 52 % de éxito.",
+  "No: tuvo el peor resultado publicado, cerca de 52 % de éxito, aunque se usó sobre todo en los casos graves.",
   "Correcta: tuvo el mejor resultado publicado en casos menos graves.",
   "No: fue la más usada, pero falló de entrada en 25 %.",
   "No: es discutida, por el riesgo de obstrucción completa al perder el tono."
@@ -1986,10 +1998,10 @@ MP_CONTENIDO.agregar({
  "src": "bsh_hsub26",
  "vignette": "Paciente con hipoacusia súbita idiopática y <span class='hy'>marcapasos incompatible con resonancia</span>. Pides potenciales evocados auditivos del tronco y salen normales. ¿Qué concluyes?",
  "options": [
-  "Dejan abierta una lesión retrococlear",
-  "Descartan un schwannoma vestibular",
-  "Confirman un origen idiopático",
-  "Permiten suspender el corticoide"
+  "No excluyen una lesión retrococlear",
+  "Hacen muy improbable un schwannoma",
+  "No orientan cuando falta la resonancia",
+  "Permiten retirar antes el corticoide"
  ],
  "correct": 0,
  "whyCorrect": "La resonancia es el método preferido. Los potenciales se consideran si no está disponible o está contraindicada, pero un resultado normal no excluye del todo una enfermedad retrococlear.",
@@ -2007,17 +2019,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 8",
    "texto": "Clinicians should offer corticosteroid therapy as initial treatment for SSNHL"
-  },
-  {
-   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 5, Benefits",
-   "texto": "reduce false reassurance associated with normal ABR findings"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: un resultado normal no la excluye del todo.",
   "No: un resultado normal no lo excluye del todo.",
-  "No: con potenciales normales la causa retrococlear sigue sin excluirse.",
+  "No: se consideran cuando la resonancia no está disponible o está contraindicada.",
   "No: el corticoide es el tratamiento inicial y este resultado no lo cambia."
  ]
 },
@@ -2029,13 +2037,13 @@ MP_CONTENIDO.agregar({
  "src": "bsh_hsub26",
  "vignette": "Hombre de 40 años con pérdida auditiva neurosensorial <span class='hy'>bilateral</span> de instalación súbita. ¿Cuál es la conducta ante esta presentación?",
  "options": [
-  "Buscar causas secundarias y remitir de urgencia",
+  "Estudiar causas secundarias y valorar remisión urgente",
   "Tratar como idiopática y estudiar si recurre",
   "Dar corticoide y diferir el estudio 3 meses",
   "Pedir tomografía de cráneo antes de decidir si remitir"
  ],
  "correct": 0,
- "whyCorrect": "La hipoacusia súbita bilateral, recurrente o con signos neurológicos es una bandera roja: obliga a buscar causas infecciosas, autoinmunes, vasculares o neurológicas y a remitir con urgencia.",
+ "whyCorrect": "La hipoacusia súbita bilateral, recurrente o con signos neurológicos es una bandera roja: obliga a buscar causas infecciosas, autoinmunes, vasculares o neurológicas y, cuando corresponda, a remitir con urgencia.",
  "pearl": "Súbita bilateral, recurrente o con signos neurológicos: bandera roja.",
  "trap": "Tratarla como la forma idiopática unilateral.",
  "cita": [
@@ -2065,7 +2073,7 @@ MP_CONTENIDO.agregar({
   "Correcta: la forma bilateral es una bandera roja.",
   "No: ser bilateral ya obliga a estudiar, sin esperar a que recurra.",
   "No: retrasa el diagnóstico de una causa que puede ser grave.",
-  "No: la tomografía no basta y retrasa la remisión."
+  "No: la bandera roja pide un estudio individualizado de la causa, sin condicionar la remisión a una imagen."
  ]
 },
 {
@@ -2079,10 +2087,10 @@ MP_CONTENIDO.agregar({
   "Oxígeno hiperbárico",
   "Un antiviral oral",
   "Un vasodilatador oral",
-  "Un inmunosupresor oral"
+  "Aféresis terapéutica"
  ],
  "correct": 0,
- "whyCorrect": "En la pérdida profunda puede considerarse oxígeno hiperbárico junto al corticoide, con evidencia de baja certeza. Antivirales, vasodilatadores e inmunosupresores no se usan de rutina.",
+ "whyCorrect": "En la pérdida profunda puede considerarse oxígeno hiperbárico junto al corticoide, con evidencia de baja certeza. Antivirales y vasodilatadores no se usan de rutina, y la aféresis no tiene evidencia suficiente para recomendarla de rutina.",
  "pearl": "Idiopática: corticoide sí; antivirales y vasodilatadores no de rutina.",
  "trap": "Sumar fármacos por las teorías viral o vascular.",
  "cita": [
@@ -2099,8 +2107,8 @@ MP_CONTENIDO.agregar({
    "texto": "Its use should be individualized because of low-certainty evidence"
   },
   {
-   "donde": "ABORL-CCF / SBO, guideline on sudden hearing loss (2026), statement 13",
-   "texto": "Clinicians should not routinely prescribe immunosuppressive agents, immunobiological therapies, neurotrophic factors, stem cell therapies, or other biological agents for SSNHL outside approved indications or research protocols"
+   "donde": "Guía brasileña de hipoacusia súbita (ABORL/SBO 2026), no rutinarios",
+   "texto": "despite promising results, current evidence remains insufficient to recommend routine therapeutic apheresis for all patients with ISSNHL"
   }
  ],
  "verificado": "2026-12-31",
@@ -2108,7 +2116,7 @@ MP_CONTENIDO.agregar({
   "Correcta: puede considerarse junto al corticoide en la pérdida profunda.",
   "No: los antivirales no se prescriben de rutina.",
   "No: los vasodilatadores no se prescriben de rutina.",
-  "No: no se recomienda fuera de indicaciones aprobadas o investigación."
+  "No: la evidencia es insuficiente para recomendarla de rutina."
  ]
 },
 {
