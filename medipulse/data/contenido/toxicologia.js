@@ -778,7 +778,7 @@ MP_CONTENIDO.agregar({
         "Suspender la inyección y dar una benzodiacepina",
         "Inyectar más despacio y dar una benzodiacepina",
         "Suspender la inyección y dar propofol a dosis estándar",
-        "Suspender la inyección y observar si la crisis cede"
+        "Inyectar más despacio y observar si la crisis cede"
       ],
       "correct": 0,
       "whyCorrect": "Ante la sospecha de toxicidad sistémica se suspende la inyección y, si hay convulsión, se da una benzodiacepina. La emulsión lipídica al 20 % también está indicada cuando hay convulsiones o cardiotoxicidad grave.",
@@ -812,7 +812,7 @@ MP_CONTENIDO.agregar({
         "Correcta: se corta la exposición y se trata la convulsión.",
         "No: ante la sospecha se suspende la inyección.",
         "No: primero la benzodiacepina; el propofol en dosis baja es alternativa.",
-        "No: la convulsión activa se trata con benzodiacepinas."
+        "No: ante la sospecha se suspende la inyección y la convulsión activa se trata con benzodiacepinas."
       ]
     },
     {
@@ -869,7 +869,7 @@ MP_CONTENIDO.agregar({
         "No lo sustituye: puede causar depresión cardiovascular",
         "Lo sustituye si se ajusta para aportar el mismo volumen de lípido",
         "Sirve de puente a dosis de inducción mientras llega la emulsión",
-        "Lo sustituye si no hay emulsión al 20 % disponible"
+        "No lo sustituye: está contraindicado aunque persistan las convulsiones"
       ],
       "correct": 0,
       "whyCorrect": "El propofol viene en una emulsión lipídica al 10 % y puede producir depresión cardiovascular. Alcanzar con él la dosis de lípido exigiría de 10 a 20 veces la dosis de inducción.",
@@ -895,7 +895,7 @@ MP_CONTENIDO.agregar({
         "Correcta: viene en lípido al 10 % y puede deprimir el sistema cardiovascular.",
         "No: exigiría muchas veces la dosis anestésica.",
         "No: puede producir depresión cardiovascular.",
-        "No: no es un reemplazo adecuado de la emulsión."
+        "No: en dosis baja es una alternativa si la convulsión persiste."
       ]
     },
     {
@@ -906,10 +906,10 @@ MP_CONTENIDO.agregar({
       "src": "hoffman_tox25",
       "vignette": "Hombre de 24 años consume cocaína en una fiesta. Llega a urgencias con <span class='hy'>agitación psicomotora, taquicardia, hipertensión arterial y diaforesis profusa</span>, sin alteración del nivel de consciencia. ¿Qué indicas para la agitación?",
       "options": [
-        "Haloperidol en dosis altas como fármaco de elección",
-        "Benzodiacepina como tratamiento de la agitación",
-        "Betabloqueador no selectivo como tratamiento inicial",
-        "Flumazenil para revertir la excitación central"
+        "Haloperidol",
+        "Benzodiacepina",
+        "Betabloqueador",
+        "Flumazenil"
       ],
       "correct": 1,
       "whyCorrect": "El toxidrome simpaticomimético se caracteriza por taquicardia, hipertensión, diaforesis y midriasis, con agitación psicomotora de origen central; su tratamiento incluye benzodiacepinas para la agitación y, si es necesario, un antihipertensivo adicional para controlar la frecuencia cardíaca y la presión arterial.",
@@ -1133,20 +1133,16 @@ MP_CONTENIDO.agregar({
  "src": "ins_ofid25",
  "vignette": "Mujer de 27 años, mordida por una <span class='hy'>Bothrops juvenil</span> de 30 cm. El acompañante cree que, por ser pequeña, el riesgo es bajo. ¿Qué le respondes?",
  "options": [
+  "Que altera la coagulación menos que una adulta",
   "Que altera la coagulación igual que una adulta",
   "Que altera la coagulación más que una adulta",
-  "Que causa más daño local que una adulta",
-  "Que causa más falla renal que una adulta"
+  "Que altera la coagulación más tarde que una adulta"
  ],
- "correct": 1,
- "whyCorrect": "En la mordedura por Bothrops se pide tiempo de coagulación para evaluar la hemotoxicidad, categorizar la gravedad y hacer seguimiento. En el estudio que cita el artículo, las serpientes jóvenes alteraron más los tiempos de coagulación que las adultas: el tamaño pequeño no descarta alteraciones de la coagulación.",
+ "correct": 2,
+ "whyCorrect": "En la mordedura por Bothrops se pide tiempo de coagulación para evaluar la hemotoxicidad, categorizar la gravedad y hacer seguimiento. En el estudio de venenos in vivo e in vitro que cita el artículo, las serpientes jóvenes alteraron más los tiempos de coagulación que las adultas: el tamaño pequeño no descarta alteraciones de la coagulación.",
  "pearl": "Bothrops pequeña: medir coagulación igual que con un ejemplar grande.",
  "trap": "Suponer que una serpiente pequeña causa un envenenamiento sin importancia.",
  "cita": [
-  {
-   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
-   "texto": "They found that young snakes produce greater alterations in coagulation times than adult snakes."
-  },
   {
    "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
    "texto": "Coagulation time is required in primary health care as part of the paraclinical tests to evaluate hemotoxicity, categorize the severity of snakebite envenomation, and serve as an indicator for clinical followup"
@@ -1154,13 +1150,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
    "texto": "In Bothrops species, “the main effects reported are related to coagulation disorders, hemorrhage and tissue damage”"
+  },
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
+   "texto": "Hatakeyama et al. analyzed venoms of Bothrops species in vivo and in vitro in each life stage and identified differences in their clinical manifestations, severity, and lethality. They found that young snakes produce greater alterations in coagulation times than adult snakes"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "No: en las serpientes jóvenes se describen mayores alteraciones de la coagulación que en las adultas.",
+  "No: en las serpientes jóvenes se describen mayores alteraciones de la coagulación que en las adultas.",
   "Correcta: es la diferencia descrita entre jóvenes y adultas.",
-  "No: la diferencia descrita en las jóvenes está en la coagulación.",
   "No: lo descrito en las jóvenes es una mayor alteración de los tiempos de coagulación."
  ]
 },
@@ -1798,7 +1798,7 @@ MP_CONTENIDO.agregar({
  "options": [
   "Esperar un nivel aún más alto para repetirlo",
   "No repetir: la primera dosis basta",
-  "Reemplazar el carbón por irrigación intestinal",
+  "Dar un catártico para acelerar el tránsito",
   "Administrar una dosis adicional de carbón"
  ],
  "correct": 3,
@@ -1813,13 +1813,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Resumen",
    "texto": "additional-dose AC can be administered to complete decontamination at any point in time following single-dose AC when there is evidence or suspicion of ongoing absorption."
+  },
+  {
+   "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), descontaminación",
+   "texto": "No clinical data support using cathartics, including ipecac syrup, in poisoning because they have not been proven to reduce the bioavailability or toxicity of drugs and do not affect outcomes in the poisoned patient",
+   "fuente": "afp_intox24"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "No: el ascenso ya indica que hay absorción en curso.",
   "No: hay fármaco que todavía se absorbe.",
-  "No: ante absorción en curso está descrita una dosis adicional de carbón.",
+  "No: no hay datos clínicos que apoyen los catárticos en una intoxicación.",
   "Correcta: completa la descontaminación."
  ]
 },
@@ -2631,7 +2636,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Familia con cefalea, náuseas y mareo tras dormir con un calentador a gas en un cuarto cerrado. La <span class='hy'>oximetría de pulso convencional marca 97 %</span>. ¿Cuál es el siguiente paso diagnóstico?",
  "options": [
   "Medir carboxihemoglobina con cooximetría",
-  "Repetir la oximetría de pulso sin oxígeno",
+  "Repetir la oximetría de pulso con otro equipo",
   "Pedir radiografía de tórax y observar",
   "Pedir hemograma y electrolitos en sangre"
  ],
@@ -3256,8 +3261,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Remitir la muestra y esperar el nivel de metanol",
   "Iniciar el antídoto por la sospecha clínica",
-  "Diferir el antídoto mientras el pH no baje de 7",
-  "Iniciar diálisis y dejar el antídoto para después"
+  "Iniciar el antídoto y suspenderlo si el pH es mayor de 7",
+  "Reservar el antídoto para quien tenga alteración de la conciencia"
  ],
  "correct": 1,
  "whyCorrect": "En un brote con confirmación no disponible se recomienda tratar por sospecha clínica sin esperar el laboratorio; los predictores de gravedad sirven para priorizar cuidado intensivo y diálisis, no para decidir si se inicia el antídoto.",
@@ -3275,14 +3280,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
    "texto": "In that setting, pH, bicarbonate, lactate, the anion gap, and the Glasgow Coma Scale are the tools at hand, and in Istanbul lactate and level of consciousness kept their prognostic value in a model without blood gas parameters [9]. They are best used to identify patients who need intensive care, early dialysis, and ophthalmological and neurological follow-up, not to decide whether antidotal treatment starts"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "Because the cut-offs are not validated, we do not recommend any single threshold as a decision rule"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "No: el antídoto no debe esperar al laboratorio.",
   "Correcta: es lo aconsejado cuando no hay confirmación.",
-  "No: ningún umbral de pH está validado para decidirlo.",
-  "No: el antídoto se inicia con la sospecha clínica, sin esperar confirmación."
+  "No: ningún umbral de pH está validado como regla de decisión.",
+  "No: la gravedad sirve para priorizar cuidado intensivo y diálisis, no para decidir si se inicia el antídoto."
  ]
 },
 {

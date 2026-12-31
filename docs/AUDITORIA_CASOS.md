@@ -28,7 +28,7 @@ bloque anota aquí con cuántos llegó:
 | 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
 | 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve. Quinta, 4 casos de pistas que habían quedado: 1 medio y 2 leves |
 | 7 | 100 | 40 por respaldo, redacción o pistas (5 de gravedad alta: una segunda opción defendible, pasos sin respaldo y casos que se regalaban la respuesta). Revisión de los 40 cambiados: ninguno alto; 10 leves y 3 sugerencias |
-| 10 | 112 | Ninguna clave con la letra equivocada; 7 fallos altos (una segunda opción defendible, generalizaciones y casos que se regalaban la respuesta), unos 17 medios y varios leves. Revisión de los 58 cambiados: ninguno alto; 4 medios y 28 leves |
+| 10 | 112 | Ninguna clave con la letra equivocada; 7 fallos altos (una segunda opción defendible, generalizaciones y casos que se regalaban la respuesta), unos 17 medios y varios leves. Revisión de los 58 cambiados: ninguno alto; 4 medios y 28 leves. Tercera vuelta, 15 casos: 1 medio y 8 leves. Cuarta, 8 casos: 1 leve, corregido |
 
 ## 2. Conseguir el documento completo de cada fuente
 
@@ -216,3 +216,6 @@ distractores también lo usan, mal); la clave es la única opción matizada («d
 «confirma» y «descarta»); resaltado en el dato que da la regla; criterio cortado antes de su umbral por un texto de
 dos columnas (se vuelve a extraer el PDF en orden de lectura); superíndices o guiones de fin de línea que quedan
 dentro de la cita.
+Del mismo bloque, en las vueltas siguientes: un arreglo propuesto por el revisor puede crear otra pista (una sola
+opción con otra forma); un distractor no refutado por la fuente puede ser verdadero fuera de ella («menos daño local»
+en serpiente juvenil) y dejar dos respuestas: no se usa.

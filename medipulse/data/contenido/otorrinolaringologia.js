@@ -2040,7 +2040,7 @@ MP_CONTENIDO.agregar({
   "Estudiar causas secundarias y valorar remisión urgente",
   "Tratar como idiopática y estudiar si recurre",
   "Dar corticoide y diferir el estudio 3 meses",
-  "Pedir tomografía de cráneo antes de decidir si remitir"
+  "Pedir tomografía de cráneo urgente como estudio de elección"
  ],
  "correct": 0,
  "whyCorrect": "La hipoacusia súbita bilateral, recurrente o con signos neurológicos es una bandera roja: obliga a buscar causas infecciosas, autoinmunes, vasculares o neurológicas y, cuando corresponda, a remitir con urgencia.",
@@ -2073,7 +2073,7 @@ MP_CONTENIDO.agregar({
   "Correcta: la forma bilateral es una bandera roja.",
   "No: ser bilateral ya obliga a estudiar, sin esperar a que recurra.",
   "No: retrasa el diagnóstico de una causa que puede ser grave.",
-  "No: la bandera roja pide un estudio individualizado de la causa, sin condicionar la remisión a una imagen."
+  "No: la bandera roja pide un estudio individualizado de la causa, no un solo examen por defecto."
  ]
 },
 {
