@@ -8114,10 +8114,10 @@ MP_CONTENIDO.agregar({
 {
  "id": "ped-c227",
  "tipo": "conducta",
- "topic": "Cuidado crítico · Vasoactivos: choque caliente",
+ "topic": "Cuidado crítico · Vasoactivos: elección del vasopresor",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Adolescente de 13 años con pielonefritis y sepsis. Tras los bolos de cristaloides persiste hipotenso, con <span class='hy'>piel caliente, llenado capilar inmediato y pulsos saltones</span>. ¿Qué vasoactivo prefieres?",
+ "vignette": "Adolescente de 13 años con pielonefritis y sepsis. Tras los bolos de cristaloides persiste hipotenso, con <span class='hy'>piel caliente, pulsos saltones y función cardíaca conservada en la ecocardiografía</span>. ¿Qué vasoactivo prefieres?",
  "options": [
   "Dobutamina",
   "Dopamina",
@@ -8125,13 +8125,13 @@ MP_CONTENIDO.agregar({
   "Noradrenalina"
  ],
  "correct": 3,
- "whyCorrect": "Es un choque caliente, con resistencia vascular baja. Se prefiere noradrenalina, que aumenta el tono vascular. En el choque frío se prefiere adrenalina.",
+ "whyCorrect": "Predomina la vasodilatación y la función cardíaca está conservada: se prefiere noradrenalina, que aumenta el tono vascular.",
  "pearl": "La vasopresina se agrega si la vasoplejía no responde a catecolaminas.",
  "trap": "Elegir un inotrópico cuando el problema es la vasodilatación.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
-   "texto": "La adrenalina se prefiere en choque frío, mientras que la noradrenalina se prefiere en choque caliente"
+   "texto": "la noradrenalina se prefiere en choque caliente"
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
@@ -8154,12 +8154,12 @@ MP_CONTENIDO.agregar({
    "texto": "la vasopresina se reserva para casos de choque refractario a catecolaminas"
   }
  ],
- "verificado": "2026-12-30",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: se usa cuando predomina la disfunción miocárdica.",
   "No: no es de primera línea por sus arritmias y menor beneficio.",
   "No: se reserva para el choque que no responde a las catecolaminas.",
-  "Correcta: se prefiere en el choque caliente."
+  "Correcta: predomina la vasodilatación."
  ]
 },
 {

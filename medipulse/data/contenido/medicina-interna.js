@@ -20304,7 +20304,7 @@ MP_CONTENIDO.agregar({
  "topic": "Neurología · ACV: ictus del despertar",
  "difficulty": "avanzada",
  "src": "udea_urg26",
- "vignette": "Mujer de 66 años que despertó con afasia y hemiparesia derecha; NIHSS 11. Se acostó bien hace 8 horas y la encontraron hace 2. Sin oclusión de gran vaso. La resonancia muestra <span class='hy'>lesión en difusión sin cambios en FLAIR</span>. La TAC no muestra sangrado. ¿Qué haces?",
+ "vignette": "Mujer de 66 años que despertó con afasia y hemiparesia derecha; NIHSS 11. Se acostó bien hace 8 horas y la encontraron hace 2. Sin oclusión de gran vaso. La resonancia muestra <span class='hy'>lesión pequeña en difusión sin cambios en FLAIR</span>. La TAC no muestra sangrado. ¿Qué haces?",
  "options": [
   "Trombólisis intravenosa",
   "Aspirina más clopidogrel",
