@@ -250,7 +250,8 @@ MP_CONTENIDO.agregar({
           "texto": "Repeat IM adrenaline after 5 minutes if Airway/Breathing/Circulation problems persist."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": 16,
@@ -1011,7 +1012,8 @@ MP_CONTENIDO.agregar({
         "Correcta: con 25 o más, la doble antiagregación larga aumenta el sangrado sin beneficio isquémico.",
         "No: el corte de alto riesgo es 25, no 40.",
         "No: el corte de alto riesgo es 25, no 50."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c17",
@@ -1042,7 +1044,8 @@ MP_CONTENIDO.agregar({
         "No: el antecedente de AIT contraindica el prasugrel, no este fármaco.",
         "No: el daño clínico neto con AIT previo se describió con prasugrel.",
         "Correcta: con ACV o AIT previo, el prasugrel tuvo daño clínico neto (HR 1,54)."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c18",
@@ -1086,7 +1089,8 @@ MP_CONTENIDO.agregar({
         "No: NNT = 100/2,2 ≈ 46 y NNH = 100/0,6 ≈ 167.",
         "Correcta: 100/2,2 ≈ 46 para evitar un evento y 100/0,6 ≈ 167 para causar un sangrado mayor.",
         "No: con 2,2 % y 0,6 % absolutos salen ≈ 46 y ≈ 167, no 81 y 132."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c19",
@@ -1314,7 +1318,8 @@ MP_CONTENIDO.agregar({
         "No: el corte para el seguimiento es menor de 24, no de 20.",
         "No: el corte para el seguimiento es menor de 24, no de 22.",
         "Correcta: con un MoCA menor de 24 se recomienda una evaluación de seguimiento."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c177",
@@ -2353,7 +2358,8 @@ MP_CONTENIDO.agregar({
         "No: la profilaxis se puede iniciar hasta las 72 horas; a las 30 todavía sirve.",
         "No: la profilaxis posexposición usa tres fármacos activos, con dolutegravir como tercero.",
         "No: la guía no recomienda la columna de zidovudina/lamivudina ni el lopinavir/ritonavir."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c50",
@@ -2384,7 +2390,8 @@ MP_CONTENIDO.agregar({
         "No: no se espera a los síntomas; se inicia dentro de las 4 semanas del diagnóstico.",
         "No: no se espera a un umbral de CD4.",
         "Correcta: lo más pronto posible, dentro de las 4 semanas siguientes al diagnóstico."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c51",
@@ -2423,7 +2430,8 @@ MP_CONTENIDO.agregar({
         "No: la terapia dual se evita con carga viral mayor de 500.000.",
         "No: el HLA-B*5701 positivo descarta el abacavir.",
         "Correcta: DTG + TDF/FTC: régimen preferido, sin abacavir y sin terapia dual."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c52",
@@ -2458,7 +2466,8 @@ MP_CONTENIDO.agregar({
         "No: la candidiasis orofaríngea indica la profilaxis aunque los CD4 pasen de 200.",
         "No: la profilaxis primaria de candidiasis no se recomienda.",
         "No: la profilaxis de MAC aplica con CD4 menores de 50 sin poder iniciar la terapia en 4 semanas."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c53",
@@ -2489,7 +2498,8 @@ MP_CONTENIDO.agregar({
         "No: es el tratamiento de la meningitis criptocócica confirmada; aquí no hay síntomas ni antígeno positivo.",
         "Correcta: con CD4 menores de 100, fluconazol hasta tener el antígeno sérico.",
         "No: con menos de 100 CD4 no se esperan síntomas: profilaxis con fluconazol."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c54",
@@ -2528,7 +2538,8 @@ MP_CONTENIDO.agregar({
         "No: el maraviroc queda solo si las opciones recomendadas están contraindicadas.",
         "No: con riesgo sustancial y continuo se recomienda la PrEP.",
         "Correcta: riesgo sustancial: FTC/TDF o FTC/TAF, diaria o a demanda según su preferencia."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c55",
@@ -5961,7 +5972,8 @@ MP_CONTENIDO.agregar({
         "No: superar 1 mm en una sola derivación no sustituye el requisito de 2 derivaciones contiguas.",
         "No: DII, DIII y aVF forman el territorio inferior, pero el criterio exige que al menos 2 de ellas muestren el cambio, no que se cuenten como una sola unidad.",
         "No: el umbral de 2 mm no aplica a esta derivación; en DII el umbral general es de 1 mm."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c150",
@@ -5996,7 +6008,8 @@ MP_CONTENIDO.agregar({
         "Correcta: ≥2 mm en hombres ≥40 años, ≥2.5 mm en hombres <40 años, y ≥1.5 mm en mujeres de cualquier edad.",
         "No: el umbral en V2-V3 sí depende del sexo y, en los hombres, también de la edad.",
         "No: el umbral en hombres <40 años es 2.5 mm, y en mujeres es 1.5 mm, no 2 mm; además, en hombres sí hay distinción por edad."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c152",
@@ -6027,7 +6040,8 @@ MP_CONTENIDO.agregar({
         "No: existen criterios electrocardiográficos de isquemia aguda sin elevación del ST, como el descenso del ST y la inversión de la onda T.",
         "No: no hay elevación del ST documentada en este trazado; el patrón descrito corresponde a isquemia sin elevación.",
         "No: el umbral de significancia para el descenso horizontal o descendente del ST es de 0.5 mm, no de 2 mm."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c153",
@@ -6663,7 +6677,8 @@ MP_CONTENIDO.agregar({
         "No: la anticoncepción de barrera por sí sola no sustituye la recomendación de evitar el ácido valproico como primera opción en mujeres en edad fértil; la decisión debe incluir discutir alternativas terapéuticas.",
         "No: no existe un umbral de 'después de un primer embarazo' que haga segura la indicación del ácido valproico como primera opción en una mujer en edad fértil.",
         "Correcta: dado el riesgo de teratogenicidad y de reducción del coeficiente intelectual asociado al ácido valproico, debe evitarse como primera opción en mujeres en edad fértil y discutirse alternativas terapéuticas."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c174",
@@ -6729,7 +6744,8 @@ MP_CONTENIDO.agregar({
         "No: el enfriamiento localizado no sustituye la inmersión corporal total, que es el método recomendado en el sitio.",
         "No: la observación sin enfriamiento activo retrasa un tratamiento que debe iniciarse de inmediato en el sitio.",
         "Correcta: la inmersión corporal total en agua fría en el sitio, hasta temperatura rectal menor de 39 °C, es el tratamiento de primera línea."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c176",
@@ -6764,7 +6780,8 @@ MP_CONTENIDO.agregar({
         "No: la solución hipertónica, no la isotónica, es el tratamiento de elección de la hiponatremia dilucional aguda por ejercicio.",
         "No: la furosemida no es el tratamiento descrito para esta hiponatremia dilucional aguda asociada al ejercicio.",
         "Correcta: la solución salina hipertónica al 3% es el tratamiento de elección, sin el riesgo de desmielinización osmótica propio de la corrección de una hiponatremia crónica."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c180",
@@ -6795,7 +6812,8 @@ MP_CONTENIDO.agregar({
         "Correcta: reúne retracción palpebral ≥2 mm, exoftalmos ≥3 mm sobre lo normal y diplopía inconstante — dos o más criterios del grupo moderado a grave.",
         "No: sin neuropatía óptica distiroidea ni ulceración corneal no hay riesgo vital para la visión.",
         "No: la puntuación de actividad clínica mide si la orbitopatía está activa, no su severidad; son dos ejes distintos de clasificación."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c181",
@@ -6830,7 +6848,8 @@ MP_CONTENIDO.agregar({
         "No: los glucocorticoides intravenosos son más eficaces y mejor tolerados que los orales en este nivel de severidad.",
         "Correcta: la combinación de metilprednisolona intravenosa y micofenolato sódico oral es el tratamiento de primera línea recomendado.",
         "No: la monoterapia a la dosis acumulada más alta se reserva para las formas más graves del espectro (diplopía constante, exoftalmos >25 mm), que este caso no tiene."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c182",
@@ -6861,7 +6880,8 @@ MP_CONTENIDO.agregar({
         "Correcta: la neuropatía óptica distiroidea se trata de inmediato con dosis diarias altas de metilprednisolona intravenosa, con descompresión urgente si la respuesta es escasa en 1 a 2 semanas.",
         "No: ese esquema semanal es para la orbitopatía moderada a grave activa, no para la emergencia de la neuropatía óptica distiroidea.",
         "No: la descompresión urgente se reserva para cuando la respuesta a los glucocorticoides intravenosos es ausente o escasa, no como primera medida."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c183",
@@ -6892,7 +6912,8 @@ MP_CONTENIDO.agregar({
         "Correcta: cuando se elige monoterapia para la rinitis alérgica persistente, el corticoide intranasal es la opción preferida.",
         "No: el antagonista de leucotrienos no es la monoterapia de elección para la rinitis alérgica persistente.",
         "No: el descongestionante oral no sustituye al corticoide intranasal como monoterapia preferida; además, su uso prolongado no es la conducta recomendada."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c184",
@@ -6923,7 +6944,8 @@ MP_CONTENIDO.agregar({
         "Correcta: con fenotipo clonal confirmado por citometría y recuento sostenido mayor a 5.000/mm³, el diagnóstico es leucemia linfocítica crónica.",
         "No: no hay datos clínicos (adenopatías, compromiso extraganglionar) que sugieran linfoma no Hodgkin, y la citometría de flujo en sangre periférica ya es suficiente para clasificar este cuadro.",
         "No: la población es monoclonal por citometría de flujo, lo que descarta una reacción leucemoide reactiva."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c185",
@@ -7125,7 +7147,8 @@ MP_CONTENIDO.agregar({
         "No: un ANA positivo a mayor título que 1:40 sí puede ser relevante; no todo título descarta lupus.",
         "Correcta: 1:40 no alcanza el umbral de entrada y es frecuente en población sana.",
         "No: no hay indicación de tratar sin cumplir siquiera el criterio de entrada diagnóstico."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c191",
@@ -7590,7 +7613,8 @@ MP_CONTENIDO.agregar({
             "No: la doxiciclina en monoterapia prolongada no es el manejo recomendado para este cuadro agudo.",
             "No: el corticoide tópico solo, sin isotretinoína, no es el manejo recomendado.",
             "No: la rosácea fulminans requiere tratamiento activo; la observación expectante no es la conducta recomendada."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c206",
@@ -7621,7 +7645,8 @@ MP_CONTENIDO.agregar({
             "No: el metronidazol tópico sí es una opción con perfil de seguridad más favorable en el embarazo.",
             "No: la isotretinoína oral está contraindicada en el embarazo por teratogenicidad.",
             "Correcta: el metronidazol tópico tiene un perfil de seguridad más favorable que la ivermectina tópica durante la gestación."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c207",
@@ -7652,7 +7677,8 @@ MP_CONTENIDO.agregar({
             "No: aumentar la frecuencia de aplicación perpetúa el ciclo de rebote en lugar de resolverlo.",
             "No: duplicar la concentración no está descrito como manejo y no resuelve el rebote.",
             "No: el patrón horario descrito, ligado a cada aplicación, no corresponde a progresión espontánea de la enfermedad."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c208",
@@ -8137,7 +8163,8 @@ MP_CONTENIDO.agregar({
         "No: pedir troponina y dímero D de rutina sin sospecha clínica de SCA o TEP no mejora el rendimiento diagnóstico.",
         "Correcta: los estudios de rutina aportan menos del 1 % frente al 20 % de la prueba de ortostatismo; en historia típica basta educación sobre síncope reflejo.",
         "No: el Doppler carotídeo casi nunca diagnostica síncope y el tilt-test se desestimula cuando la historia ya es típica."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c223",
@@ -8168,7 +8195,8 @@ MP_CONTENIDO.agregar({
         "Correcta: edad ≥ 35 años, pródromo < 5 s, reposo, cianosis y recuperación rápida y completa orientan a síncope cardíaco.",
         "No: palidez, diaforesis y recuperación lenta en posición sentada prolongada orientan a síncope reflejo, no cardíaco.",
         "No: un pródromo > 5 s sugiere síncope reflejo y la confusión prolongada sugiere más bien crisis epiléptica."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c224",
@@ -8230,7 +8258,8 @@ MP_CONTENIDO.agregar({
         "No: el AIT en los últimos 3 meses contraindica la maniobra, sin importar el lado elegido.",
         "No: la antiagregación no elimina la contraindicación por AIT reciente ni por soplo carotídeo no estudiado.",
         "Correcta: el AIT reciente (< 3 meses) y el soplo carotídeo sin estenosis descartada por imagen contraindican el masaje del seno carotídeo."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c226",
@@ -8261,7 +8290,8 @@ MP_CONTENIDO.agregar({
         "No: prolongar el masaje a 30 segundos no es el protocolo estándar (10 segundos por lado) y añade riesgo.",
         "Correcta: hasta el 30 % de los pacientes solo expresan el reflejo anormal en posición vertical, por lo que debe repetirse de pie.",
         "No: no se implanta marcapasos sin documentar antes la pausa o la caída tensional diagnóstica durante el masaje."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c227",
@@ -8521,7 +8551,8 @@ MP_CONTENIDO.agregar({
         "Correcta: criterio mayor (cardiopatía estructural) más criterios menores, en un medio sin unidades de síncope, orientan a hospitalización general.",
         "No: un QTc de 430 ms no cumple el corte mayor de QT largo (> 460 ms) ni indica CDI directo.",
         "No: las escalas de riesgo no sustituyen el juicio clínico ante criterios mayores de alto riesgo."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c235",
@@ -8583,7 +8614,8 @@ MP_CONTENIDO.agregar({
         "No: el síncope situacional sí implica pérdida real de la conciencia y amnesia del período de inconsciencia.",
         "Correcta: la cataplexia conserva la conciencia y no deja amnesia posterior, a diferencia del síncope verdadero.",
         "No: un AIT carotídeo casi nunca causa pérdida de conciencia y se presenta con signos neurológicos focales acusados."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c237",
@@ -8649,7 +8681,8 @@ MP_CONTENIDO.agregar({
         "No: el EEG no forma parte de la evaluación rutinaria del síncope; solo se pide ante alta sospecha de crisis epiléptica.",
         "No: justamente la HO retardada, el POTS y la diferenciación con pseudosíncope/convulsiones son los usos útiles del tilt test.",
         "Correcta: el tilt test no sirve para vigilar la respuesta al tratamiento y un resultado negativo no excluye el síncope reflejo."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c239",
@@ -8750,7 +8783,8 @@ MP_CONTENIDO.agregar({
         "No: el tilt test no evalúa la progresión a bloqueo AV completo en un paciente de 71 años con bloqueo bifascicular.",
         "Correcta: el bloqueo bifascicular es bandera roja; se evalúa estudio adicional del sistema de conducción, y ninguna escala reemplaza el juicio clínico.",
         "No: el CDI no se indica de forma indiscriminada por bloqueo bifascicular aislado con FEVI preservada sin arritmia ventricular documentada."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c242",
@@ -9184,7 +9218,8 @@ MP_CONTENIDO.agregar({
                 "Correcta: la ECTS recomienda iniciar el antirresortivo alternativo 6 meses después de la última inyección.",
                 "No: esperar 18 meses expone a una ventana prolongada de pérdida ósea acelerada sin protección.",
                 "No: la transición debe anticiparse de forma programada, no reactiva a la aparición de fracturas."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c256",
@@ -9215,7 +9250,8 @@ MP_CONTENIDO.agregar({
                 "No: la densitometría no es el criterio de seguimiento a corto plazo propuesto por la guía para esta decisión.",
                 "No: un calendario fijo cada 3 meses no corresponde al esquema de la guía (3-6 meses tras la primera infusión).",
                 "No: la ausencia de laboratorio no justifica suspender el seguimiento; existe una alternativa empírica recomendada."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c257",
@@ -9246,7 +9282,8 @@ MP_CONTENIDO.agregar({
                 "Correcta: evitar vertebroplastia y reiniciar denosumab o zoledronato IV junto con analgesia, dado que el CTX desciende rápidamente al reiniciar tratamiento.",
                 "No: la respuesta de rebote no contraindica reiniciar el antirresortivo; al contrario, reiniciarlo controla el recambio óseo elevado.",
                 "No: el reposo sin tratamiento antirresortivo deja sin controlar el recambio óseo elevado causante del rebote."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c258",
@@ -9277,7 +9314,8 @@ MP_CONTENIDO.agregar({
                 "Correcta: EUGOGO insta a dejar de fumar a todo paciente con Graves, con la evidencia de mayor calidad, sin importar si hay orbitopatía manifiesta.",
                 "No: la recomendación no se pospone a la aparición de signos oculares; aplica desde el diagnóstico de la enfermedad de Graves.",
                 "No: la guía recomienda refrenar el tabaquismo por completo, no una reducción parcial del consumo."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c259",
@@ -9308,7 +9346,8 @@ MP_CONTENIDO.agregar({
                 "Correcta: profilaxis con prednisona oral en dosis bajas, por reunir factores de riesgo para desarrollar orbitopatía de novo tras el yodo radiactivo.",
                 "No: la guía no exige diferir el yodo radiactivo; propone cubrir el riesgo con profilaxis glucocorticoidea concomitante.",
                 "No: el esquema intravenoso semanal es para orbitopatía moderada a grave ya activa, no para profilaxis en quien aún no la tiene."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c260",
@@ -9339,7 +9378,8 @@ MP_CONTENIDO.agregar({
                 "Correcta: selenio oral durante 6 meses en la orbitopatía leve y activa de inicio reciente, que mejora manifestaciones oculares/calidad de vida y suele prevenir la progresión.",
                 "No: la orbitopatía leve y activa de inicio reciente sí tiene una intervención específica recomendada (selenio), más allá de solo observar.",
                 "No: el rituximab es una opción de segunda línea para la orbitopatía moderada a grave activa, no la primera línea de la forma leve."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
           "id": "mi-c261",
@@ -9370,7 +9410,8 @@ MP_CONTENIDO.agregar({
                 "No: el punto de corte validado es ≥3/7, no ≥5/7.",
                 "No: existe un punto de corte intermedio validado (≥3/7), no basta con cualquier puntuación mayor a 0.",
                 "No: el CAS de siete ítems sí tiene su propio punto de corte validado (≥3/7); el de diez ítems es una herramienta distinta para progresión."
-          ]
+          ],
+          "estado": "pendiente"
     },
     {
       "id": "mi-c262",
@@ -9990,7 +10031,8 @@ MP_CONTENIDO.agregar({
         "No: la prueba de amplificación es negativa y no suele supurar el ganglio.",
         "Correcta: chancroide.",
         "No: el chancro suele ser indoloro y la serología es negativa."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c278",
@@ -10021,7 +10063,8 @@ MP_CONTENIDO.agregar({
         "No: el cuadro indoloro y el riesgo obligan a cubrir sífilis.",
         "No: la biopsia se reserva para úlceras atípicas o que no responden.",
         "Correcta: tratamiento presuntivo de sífilis."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "mi-c279",
@@ -10052,7 +10095,8 @@ MP_CONTENIDO.agregar({
         "No: insuficiente.",
         "No: 14 días se usa en la enfermedad pélvica inflamatoria.",
         "Correcta: 21 días."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "mi-c280",
@@ -10418,7 +10462,8 @@ MP_CONTENIDO.agregar({
   "No: no se ofrece aspirina sola para prevenir el ataque cerebrovascular.",
   "No: la antiagregación no reemplaza la anticoagulación.",
   "No: el riesgo es alto."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c290",
@@ -10449,7 +10494,8 @@ MP_CONTENIDO.agregar({
   "No: el puntaje no lo justifica.",
   "No: tampoco está indicado anticoagular con antagonistas de vitamina K.",
   "No: la aspirina no se ofrece para este fin."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c291",
@@ -10484,7 +10530,8 @@ MP_CONTENIDO.agregar({
   "No: no se ofrece para control de frecuencia a largo plazo.",
   "No: el sotalol se excluye como betabloqueador de control de frecuencia.",
   "No: es un fármaco de control del ritmo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c292",
@@ -12948,7 +12995,8 @@ MP_CONTENIDO.agregar({
   "Correcta: es el tamizaje cuando la probabilidad es baja.",
   "No: sirven para clasificar el subtipo.",
   "No: se usa con el diagnóstico ya hecho."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c364",
@@ -12979,7 +13027,8 @@ MP_CONTENIDO.agregar({
   "No: retrasa un estudio que ya está indicado.",
   "No: el TPT puede ser normal en la enfermedad.",
   "Correcta: son las pruebas específicas iniciales."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c365",
@@ -13014,7 +13063,8 @@ MP_CONTENIDO.agregar({
   "Correcta: sangrado anormal y nivel menor de 0,50.",
   "No: la relación actividad/antígeno sería menor de 0,7.",
   "No: no se requieren rangos por grupo sanguíneo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c366",
@@ -13045,7 +13095,8 @@ MP_CONTENIDO.agregar({
   "No: la relación actividad/antígeno es de 1.",
   "Correcta: se necesita una muestra en estado basal.",
   "No: primero se repiten las pruebas básicas."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c367",
@@ -13076,7 +13127,8 @@ MP_CONTENIDO.agregar({
   "No: actúa en horas; el problema es la trombocitopenia.",
   "No: eleva el factor VIII en plasma.",
   "No: libera factor almacenado; no destruye multímeros."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c368",
@@ -13107,7 +13159,8 @@ MP_CONTENIDO.agregar({
   "No: impide el embarazo que desea.",
   "Correcta: controla el sangrado sin impedir la concepción.",
   "No: impide el embarazo que desea."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c369",
@@ -13138,7 +13191,8 @@ MP_CONTENIDO.agregar({
   "No: faltan el factor VIII y la duración mínima.",
   "No: la meta es más alta: 0,50.",
   "Correcta: ambos factores, al menos 3 días."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c370",
@@ -21662,7 +21716,8 @@ MP_CONTENIDO.agregar({
   "No: requiere una biopsia que no se necesita.",
   "No: la respuesta al corticoide no hace el diagnóstico.",
   "Correcta: basta con el cuadro y el anticuerpo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c571",
@@ -21693,7 +21748,8 @@ MP_CONTENIDO.agregar({
   "No: retrasa el estudio.",
   "No: retrasa el estudio.",
   "No: pueden coexistir."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c572",
@@ -21724,7 +21780,8 @@ MP_CONTENIDO.agregar({
   "No: es para riesgo alto.",
   "Correcta: el riesgo es bajo.",
   "No: es para riesgo de progresión."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c573",
@@ -21759,7 +21816,8 @@ MP_CONTENIDO.agregar({
   "Correcta: une el dolor, la hematuria y el riesgo trombótico.",
   "No: no suele causar dolor súbito de un flanco.",
   "No: no hay enfermedad quística conocida."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c574",
@@ -21790,7 +21848,8 @@ MP_CONTENIDO.agregar({
   "No: casi no hay depósitos inmunes.",
   "No: los depósitos son de IgA en el mesangio.",
   "Correcta: el patrón lineal es característico."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c575",
@@ -21821,7 +21880,8 @@ MP_CONTENIDO.agregar({
   "No: no retira el anticuerpo.",
   "Correcta: retira el anticuerpo y frena su producción.",
   "No: se reserva para la enfermedad refractaria."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c576",
@@ -21852,7 +21912,8 @@ MP_CONTENIDO.agregar({
   "Correcta: el daño es irreversible y no hay hemorragia.",
   "No: añade toxicidad sin beneficio renal.",
   "No: añade toxicidad sin beneficio renal."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c577",
@@ -21883,7 +21944,8 @@ MP_CONTENIDO.agregar({
   "No: se usa si además hay ANCA.",
   "No: no previene recaídas aquí.",
   "Correcta: las recaídas son raras."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c578",
@@ -22011,7 +22073,8 @@ MP_CONTENIDO.agregar({
   "No: muchos adultos responden después.",
   "Correcta: es el máximo recomendado.",
   "No: la toxicidad supera el beneficio."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c582",
@@ -22042,7 +22105,8 @@ MP_CONTENIDO.agregar({
   "Correcta: la albúmina normal orienta a forma secundaria.",
   "No: es para la forma primaria.",
   "No: es para la forma primaria."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c583",
@@ -22073,7 +22137,8 @@ MP_CONTENIDO.agregar({
   "No: no es la profilaxis indicada.",
   "Correcta: previene la neumonía por Pneumocystis.",
   "No: no cubre Pneumocystis."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c584",
@@ -22104,7 +22169,8 @@ MP_CONTENIDO.agregar({
   "Correcta: puede diseminarse con el corticoide.",
   "No: no suele elevar los eosinófilos.",
   "No: no suele elevar los eosinófilos."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c585",
@@ -22135,7 +22201,8 @@ MP_CONTENIDO.agregar({
   "No: el inicio no depende de los CD4.",
   "No: retrasa el tratamiento de la causa.",
   "No: no controla el virus."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c586",
@@ -22170,7 +22237,8 @@ MP_CONTENIDO.agregar({
   "No: puede acelerar la replicación viral.",
   "No: no se recomienda con glomerulonefritis.",
   "Correcta: controla la replicación viral."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c587",
@@ -43187,7 +43255,8 @@ MP_CONTENIDO.agregar({
   "No: el tratamiento tópico solo es insuficiente.",
   "No: requiere tratamiento sistémico y hay resistencia a quinolonas.",
   "No: no cubre de forma fiable al gonococo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1230",
@@ -47992,7 +48061,8 @@ MP_CONTENIDO.agregar({
   "No: no evalúa la pérdida del ritmo nocturno.",
   "No: la imagen no diagnostica hipercortisolismo.",
   "No: las pruebas en fase quiescente pueden ser normales."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1374",
@@ -48023,7 +48093,8 @@ MP_CONTENIDO.agregar({
   "No: es demasiado alto y perdería casos leves.",
   "No: corresponde a cortisol poco suprimido.",
   "No: es un valor incompatible con supresión."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1375",
@@ -48058,7 +48129,8 @@ MP_CONTENIDO.agregar({
   "No: un valor aislado de la tarde no diferencia nada.",
   "No: buscar tumor antes de confirmar lleva a incidentalomas.",
   "No: es un procedimiento invasivo sin indicación aquí."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1376",
@@ -48089,7 +48161,8 @@ MP_CONTENIDO.agregar({
   "No: se usa solo si se informa además la cortisona.",
   "No: no evalúa la autonomía de la secreción.",
   "No: sirve para localizar ACTH, no para este tamizaje."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1377",
@@ -48120,7 +48193,8 @@ MP_CONTENIDO.agregar({
   "Correcta: el diagnóstico ya está suficientemente sustentado.",
   "No: no es fiable para lateralizar el tumor.",
   "No: el origen ya está localizado en la hipófisis."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1378",
@@ -48151,7 +48225,8 @@ MP_CONTENIDO.agregar({
   "No: es precisamente su principal fortaleza.",
   "No: distinguir de la fuente ectópica es su objetivo.",
   "No: en esas lesiones se recomienda realizarlo."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1379",
@@ -48186,7 +48261,8 @@ MP_CONTENIDO.agregar({
   "No: la coagulación no se normaliza de inmediato.",
   "No: no es la profilaxis indicada para este riesgo.",
   "No: esperar el evento anula el sentido de la profilaxis."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1380",
@@ -48217,7 +48293,8 @@ MP_CONTENIDO.agregar({
   "No: es inhibidor de la esteroidogénesis sin ese veto.",
   "Correcta: el agonista dopaminérgico puede descompensar.",
   "No: su límite principal es otro, no el psiquiátrico."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1381",
@@ -48248,7 +48325,8 @@ MP_CONTENIDO.agregar({
   "No: su eficacia es inferior a la de los inhibidores suprarrenales.",
   "No: sus datos son retrospectivos y de menor eficacia.",
   "Correcta: tiene la mayor eficacia en ensayos prospectivos."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1382",
@@ -48279,7 +48357,8 @@ MP_CONTENIDO.agregar({
   "No: el hipercortisolismo persistente sigue causando daño.",
   "No: bajar la dosis empeora el control.",
   "No: dejar sin tratamiento expone a las complicaciones."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "mi-c1383",
@@ -58627,7 +58706,8 @@ MP_CONTENIDO.agregar({
           "texto": "Allodynia Pain caused by a normally non-painful stimulus."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "mi-f09",
@@ -58696,7 +58776,8 @@ MP_CONTENIDO.agregar({
           "texto": "Physical examination may help identify the etiology of dementia. For example, focal neurologic abnormalities suggest stroke."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "mi-f10",
@@ -58940,7 +59021,8 @@ MP_CONTENIDO.agregar({
           "texto": "Repeat IM adrenaline after 5 minutes if Airway/Breathing/Circulation problems persist."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": 21,

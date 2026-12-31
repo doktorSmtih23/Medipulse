@@ -1518,7 +1518,8 @@ MP_CONTENIDO.agregar({
         "No: se inicia en cualquier momento del embarazo, sin esperar al segundo trimestre.",
         "No: en el embarazo no se esperan los CD4 para iniciar.",
         "No: se inicia de inmediato tras dos pruebas reactivas."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c41",
@@ -1557,7 +1558,8 @@ MP_CONTENIDO.agregar({
         "No: evita el abacavir sin HLA-B*5701, y el atazanavir con abacavir exige carga viral de hasta 100.000.",
         "No: en la gestante el darunavir/ritonavir va 600/100 mg cada 12 horas.",
         "Correcta: dolutegravir más tenofovir/emtricitabina, régimen preferido sin necesitar el HLA-B*5701."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c42",
@@ -2170,7 +2172,8 @@ MP_CONTENIDO.agregar({
         "No: un embarazo gemelar no explica la ausencia de frecuencia cardíaca fetal ni la β-hCG tan elevada.",
         "Correcta: sangrado, altura uterina mayor que la esperada, ausencia de FCF, hiperémesis y β-hCG muy alta son las manifestaciones típicas de la enfermedad trofoblástica gestacional.",
         "No: la placenta previa oclusiva no se diagnostica a las 14 semanas por este cuadro clínico."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c61",
@@ -2205,7 +2208,8 @@ MP_CONTENIDO.agregar({
         "Correcta: el diagnóstico es clínico, con el antecedente de dilatación indolora y expulsión del embarazo en el segundo trimestre, sin contracciones ni trabajo de parto y sin otra causa evidente.",
         "No: la definición exige, al contrario, la ausencia de otra causa clara como la ruptura de membranas.",
         "No: la insuficiencia cervical se define precisamente por la ausencia de contracciones o trabajo de parto."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c62",
@@ -2799,7 +2803,8 @@ MP_CONTENIDO.agregar({
         "No: las pruebas se toman, pero el tratamiento no espera el resultado.",
         "No: una ecografía normal no descarta la enfermedad.",
         "No: es invasiva y no detecta endometritis."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c80",
@@ -2830,7 +2835,8 @@ MP_CONTENIDO.agregar({
         "Correcta: es el esquema intramuscular u oral recomendado.",
         "No: la azitromicina no reemplaza a la doxiciclina en el esquema recomendado.",
         "No: la quinolona queda para alergia a cefalosporinas con bajo riesgo de gonorrea."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "gin-c81",
@@ -2861,7 +2867,8 @@ MP_CONTENIDO.agregar({
         "Correcta: 60 días.",
         "No: 90 días se usa en otras infecciones, como la sífilis primaria.",
         "No: excede la ventana definida."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "gin-c82",
@@ -11877,7 +11884,8 @@ MP_CONTENIDO.agregar({
   "Correcta: se conserva y se vigila la mejoría clínica temprana.",
   "No: no hay indicación de retiro programado al terminar.",
   "No: el tratamiento empírico no se difiere por los cultivos."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c310",
@@ -11908,7 +11916,8 @@ MP_CONTENIDO.agregar({
   "No: diferir el tratamiento aumenta el riesgo materno y fetal.",
   "Correcta: alto riesgo de morbilidad y parto pretérmino.",
   "No: ni el esquema ni el escenario ambulatorio son adecuados."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c311",
@@ -11947,7 +11956,8 @@ MP_CONTENIDO.agregar({
   "Correcta: cubre los patógenos probables con vigilancia hospitalaria.",
   "No: un solo fármaco no cubre clamidia ni anaerobios.",
   "No: estable y sin ruptura se intenta primero el antibiótico."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c312",
@@ -11978,7 +11988,8 @@ MP_CONTENIDO.agregar({
   "No: la mejoría temprana no autoriza suspender el tratamiento.",
   "No: no es el esquema de continuación del absceso.",
   "Correcta: mantiene cobertura anaerobia hasta los 14 días."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c313",
@@ -12009,7 +12020,8 @@ MP_CONTENIDO.agregar({
   "No: las quinolonas no se recomiendan de entrada y falta revalorar.",
   "Correcta: fracaso ambulatorio obliga a hospitalizar y estudiar.",
   "No: la fiebre y el dolor persistentes no permiten descartar infección."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c314",
@@ -12040,7 +12052,8 @@ MP_CONTENIDO.agregar({
   "No: no hay dato que confirme enfermedad subclínica.",
   "No: el fresco no descarta otras infecciones ni evita las pruebas.",
   "No: nada en el caso sugiere un absceso."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c315",
@@ -12075,7 +12088,8 @@ MP_CONTENIDO.agregar({
   "No: subestima el peso de estos dos microorganismos.",
   "Correcta: alrededor de la mitad tiene alguna prueba positiva.",
   "No: muchas pacientes tienen otros microorganismos implicados."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c316",
@@ -12106,7 +12120,8 @@ MP_CONTENIDO.agregar({
   "No: no es el plazo recomendado para buscar reinfección.",
   "Correcta: a los 3 meses, se haya tratado o no la pareja.",
   "No: un año retrasa la detección de una reinfección."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c317",
@@ -12141,7 +12156,8 @@ MP_CONTENIDO.agregar({
   "Correcta: la reacción cruzada con ceftriaxona es despreciable.",
   "No: deja sin cubrir gonococo y anaerobios.",
   "No: no es un esquema suficiente para la EPI."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c318",
@@ -12172,7 +12188,8 @@ MP_CONTENIDO.agregar({
   "No: no son las exigidas ante una EPI.",
   "Correcta: acompañan a gonococo y clamidia en toda paciente.",
   "No: no aportan al manejo de la enfermedad pélvica."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c319",
@@ -13788,7 +13805,8 @@ MP_CONTENIDO.agregar({
   "No: el cultivo no es específico.",
   "No: la citología no sirve para diagnosticarla.",
   "Correcta: es el tercer criterio."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c367",
@@ -13823,7 +13841,8 @@ MP_CONTENIDO.agregar({
   "No: hay riesgo obstétrico al esperar.",
   "No: el tinidazol se evita en la gestación.",
   "Correcta: reduce síntomas y es seguro."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c368",
@@ -13854,7 +13873,8 @@ MP_CONTENIDO.agregar({
   "No: es el mismo fármaco.",
   "No: es otro nitroimidazol.",
   "Correcta: es otra familia."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c369",
@@ -13893,7 +13913,8 @@ MP_CONTENIDO.agregar({
   "No: no ha mostrado beneficio.",
   "No: pueden aumentar las recaídas.",
   "Correcta: es la terapia supresora."
- ]
+ ],
+ "estado": "pendiente"
 },
 {
  "id": "gin-c370",

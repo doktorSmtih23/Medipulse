@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Otorrinolaringología",
   "prefijo": "orl",
   "paquete": "otorrinolaringologia",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": "cir-c79",
@@ -40,7 +40,8 @@ MP_CONTENIDO.agregar({
         "Correcta: compresión continua del tercio inferior 15 a 20 minutos, inclinado hacia adelante.",
         "No: el manejo es escalonado; se empieza por la compresión digital.",
         "No: la primera medida es la compresión digital del tercio inferior de la nariz."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c80",
@@ -75,7 +76,8 @@ MP_CONTENIDO.agregar({
         "No: si se identifica el sitio, se cauteriza; el taponamiento viene si falla.",
         "Correcta: solo el lado que sangra, y la eléctrica falla menos que la química.",
         "No: la química (nitrato de plata) falló más que la eléctrica: 35,1 % frente a 14,5 %."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c01",
@@ -110,7 +112,8 @@ MP_CONTENIDO.agregar({
         "No: la guía desaconseja explícitamente tratar el VPPB de rutina con antihistamínicos o benzodiacepinas.",
         "No: el nistagmo torsional ascendente con el Dix-Hallpike es diagnóstico de VPPB, no exige descartar causa central con imagen.",
         "No: el canal lateral se sospecha cuando el Dix-Hallpike da nistagmo horizontal o ausente, no torsional ascendente."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c02",
@@ -141,7 +144,8 @@ MP_CONTENIDO.agregar({
         "No: no se recomienda repetir la maniobra de rutina si ya se resolvió el nistagmo.",
         "No: no hay indicación de imagen de columna cervical en este contexto.",
         "Correcta: no hay beneficio demostrado de las restricciones posturales tras el procedimiento exitoso."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c03",
@@ -176,7 +180,8 @@ MP_CONTENIDO.agregar({
         "No: la guía desaconseja la tomografía craneal de rutina como primer paso.",
         "No: la guía desaconseja los antivirales de rutina; además la audiometría debe preceder cualquier tratamiento.",
         "No: la guía desaconseja los laboratorios de rutina en la evaluación inicial."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c04",
@@ -211,7 +216,8 @@ MP_CONTENIDO.agregar({
         "No: la guía recomienda en contra del antiviral oral en monoterapia, sin corticoide.",
         "No: el electrodiagnóstico de rutina no está indicado antes de decidir el tratamiento inicial.",
         "No: la guía no hace ninguna recomendación a favor de la descompresión quirúrgica temprana."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "orl-c05",

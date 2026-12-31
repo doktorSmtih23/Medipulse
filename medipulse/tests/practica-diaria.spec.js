@@ -155,6 +155,8 @@ test("fichas de lo fallado: el núcleo del título de la ficha debe estar en el 
     const c25 = porId("mi-c25"), c146 = porId("mi-c146"), sepsis = porId(2);
     const tina = QUESTIONS.find(q => /Tiña crural vs candidiasis/.test(q.topic || ""));
     const confq = porId("mi-c09");
+    // La ficha de dolor neuropático del banco está retirada (fuente antigua); el cruce se prueba con una de prueba.
+    HYS.push({id: "prueba-np", title: "Dolor neuropático: ficha de prueba", specialty: c25.specialty});
     const resultsPos = [c25, c146, sepsis, tina, confq].map(q => ({t: "q", id: q.id, ok: false}));
     const fPos = fichasDeFallos(resultsPos);
     const tieneTitulo = pre => fPos.fichas.some(h => h.title.startsWith(pre));

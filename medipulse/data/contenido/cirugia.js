@@ -7,7 +7,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": 6,
@@ -46,7 +46,8 @@ MP_CONTENIDO.agregar({
         "No: sin datos de colangitis ni de obstrucción biliar no se pide de rutina; la colecistitis se opera de forma temprana.",
         "No: se reserva para pacientes de alto riesgo quirúrgico; esta paciente puede operarse de forma temprana.",
         "Correcta: colecistitis aguda grado I: antibiótico y colecistectomía laparoscópica temprana."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": 10,
@@ -85,7 +86,8 @@ MP_CONTENIDO.agregar({
         "No: con inestabilidad se descomprime antes de cualquier imagen.",
         "Correcta: descompresión torácica inmediata y luego tubo de tórax.",
         "No: con neumotórax a tensión e inestabilidad se descomprime de inmediato."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": 15,
@@ -171,7 +173,8 @@ MP_CONTENIDO.agregar({
         "No: es una colangitis grave; el drenaje biliar es temprano, no electivo.",
         "No: la urgencia es drenar la vía biliar, no quitar la vesícula.",
         "No: el diagnóstico ya está hecho; lo urgente es soporte, antibiótico y drenaje biliar."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c01",
@@ -214,7 +217,8 @@ MP_CONTENIDO.agregar({
         "No: se ofrece nutrición enteral en las primeras 72 horas; la parenteral solo si la enteral falla.",
         "Correcta: nutrición enteral en las primeras 72 horas, sin antibiótico profiláctico.",
         "No: la CPRE urgente se reserva para colangitis u obstrucción biliar persistente; la pancreatitis biliar sin ellas no la requiere."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c02",
@@ -1869,7 +1873,8 @@ MP_CONTENIDO.agregar({
         "Correcta: grado II por más de 72 horas de síntomas.",
         "No: el grado III exige disfunción de órganos, que no tiene.",
         "No: el grado se define con criterios clínicos y de laboratorio."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c55",
@@ -1904,7 +1909,8 @@ MP_CONTENIDO.agregar({
         "No: el diagnóstico definitivo exige además la imagen.",
         "No: sin imagen es solo sospecha, y el primer estudio es la ecografía.",
         "No: el primer estudio de imagen es la ecografía abdominal."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c56",
@@ -1935,7 +1941,8 @@ MP_CONTENIDO.agregar({
         "Correcta: con Charlson 7 y ASA III, primero tratamiento médico o drenaje y luego colecistectomía.",
         "No: no cumple criterios para cirugía temprana; primero tratamiento médico o drenaje.",
         "No: tras el tratamiento médico o el drenaje está indicada la colecistectomía."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c57",
@@ -1970,7 +1977,8 @@ MP_CONTENIDO.agregar({
         "No: la ictericia y la disfunción neurológica aumentan la mortalidad quirúrgica.",
         "No: si no es candidata a cirugía temprana, se hace drenaje biliar temprano.",
         "No: operar de urgencia con factores predictivos negativos es la trampa."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c58",
@@ -2285,7 +2293,8 @@ MP_CONTENIDO.agregar({
         "Correcta: bilirrubina mayor de 4 mg/dL con colédoco dilatado: CPRE directa.",
         "No: tiene riesgo alto de coledocolitiasis; hay que tratar la vía biliar.",
         "No: ya cumple un criterio de riesgo alto; va directo a CPRE."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c67",
@@ -2320,7 +2329,8 @@ MP_CONTENIDO.agregar({
         "No: tiene riesgo intermedio; se estudia la vía biliar.",
         "No: se confirma con colangiorresonancia o ecoendoscopia.",
         "Correcta: riesgo intermedio: colangiorresonancia o ecoendoscopia."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c68",
@@ -2351,7 +2361,8 @@ MP_CONTENIDO.agregar({
         "Correcta: sin factores de riesgo, colecistectomía sin colangiografía intraoperatoria.",
         "No: sin factores de riesgo no se estudia la vía biliar.",
         "No: sin factores de riesgo se sugiere colecistectomía sin colangiografía."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c69",
@@ -3722,7 +3733,8 @@ MP_CONTENIDO.agregar({
         "Correcta: muestra colecciones, gas y extravasación, y permite guiar un drenaje.",
         "No: la insuflación puede agravar el defecto y no ve colecciones.",
         "No: el gas intestinal limita mucho la evaluación."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c123",
@@ -3753,7 +3765,8 @@ MP_CONTENIDO.agregar({
         "No: un marcador en sangre no localiza nada.",
         "Correcta: tienen buen rendimiento para descartar.",
         "No: la decisión exige clínica e imagen."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c124",
@@ -4172,7 +4185,8 @@ MP_CONTENIDO.agregar({
         "No: ese panel es para signos de infección sistémica o sepsis.",
         "No: la imagen se reserva para presentación atípica o enfermedad compleja.",
         "No: no hay presentación atípica ni sospecha de fístula compleja."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c137",
@@ -4207,7 +4221,8 @@ MP_CONTENIDO.agregar({
         "No: se sugiere no sondear, para evitar daño iatrogénico.",
         "Correcta: presentación atípica con Crohn.",
         "No: falta definir si hay un absceso oculto."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c138",
@@ -4242,7 +4257,8 @@ MP_CONTENIDO.agregar({
         "Correcta: sin tomografía y sin retrasar la cirugía.",
         "No: el problema es el retraso, no el contraste.",
         "No: la resonancia tampoco debe retrasar la cirugía."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c139",
@@ -4281,7 +4297,8 @@ MP_CONTENIDO.agregar({
         "No: la tomografía es para el estable con sospecha de perforación.",
         "Correcta: ubica el objeto y busca neumoperitoneo.",
         "No: antes hay que definir forma, posición y perforación."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c140",
@@ -4312,7 +4329,8 @@ MP_CONTENIDO.agregar({
         "Correcta: estrategia restrictiva y sin sobrecarga.",
         "No: la PAM meta es 65 mm Hg.",
         "No: ambas metas son más altas de lo recomendado."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "cir-c141",
@@ -4343,7 +4361,8 @@ MP_CONTENIDO.agregar({
         "No: el plazo sugerido es de 24 horas.",
         "No: con sangrado activo no se espera tanto.",
         "Correcta: dentro de las 24 horas."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "cir-c142",
@@ -11598,7 +11617,8 @@ MP_CONTENIDO.agregar({
           "texto": "Use open thoracostomy instead of needle decompression if the expertise is available, followed by a chest drain via the thoracostomy in patients who are breathing spontaneously. · Observe patients after chest decompression for signs of recurrence of the tension pneumothorax."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "cir-f01",
@@ -11651,7 +11671,8 @@ MP_CONTENIDO.agregar({
           "texto": "Although Charcot’s triad provides highly specific diagnostic criteria, studies have reported its sensitivity to be on the order of 50 to 70%. … due to the low sensitivity, it is not applicable in using as diagnosis criteria for acute cholangitis."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "cir-f02",
@@ -11762,7 +11783,8 @@ MP_CONTENIDO.agregar({
           "texto": "Although Charcot’s triad provides highly specific diagnostic criteria, studies have reported its sensitivity to be on the order of 50 to 70%. … due to the low sensitivity, it is not applicable in using as diagnosis criteria for acute cholangitis."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": 26,
@@ -11802,7 +11824,8 @@ MP_CONTENIDO.agregar({
           "texto": "Record the following in patients with major trauma in pre‑hospital settings: catastrophic haemorrhage · airway with in‑line spinal immobilisation · breathing · circulation · disability (neurological) · exposure and environment (<C>ABCDE)"
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": 52,
@@ -11828,7 +11851,8 @@ MP_CONTENIDO.agregar({
           "texto": "Use intravenous tranexamic acid as soon as possible in patients with major trauma and active or suspected active bleeding."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     },
     {
       "id": "cir-t02",
@@ -11845,7 +11869,8 @@ MP_CONTENIDO.agregar({
           "texto": "Offer enteral nutrition to anyone with severe or moderately severe acute pancreatitis. Start within 72 hours of presentation and aim to meet their nutritional requirements as soon as possible. · Offer anyone with severe or moderately severe acute pancreatitis parenteral nutrition only if enteral nutrition has failed or is contraindicated."
         }
       ],
-      "verificado": "2026-11-15"
+      "verificado": "2026-11-15",
+      "estado": "pendiente"
     }
   ],
   "revision": "verificada"
