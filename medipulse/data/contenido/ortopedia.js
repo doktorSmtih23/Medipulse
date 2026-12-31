@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ortopedia y Traumatología",
   "prefijo": "ort",
   "paquete": "ortopedia",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": "ort-c01",
@@ -1177,7 +1177,8 @@ MP_CONTENIDO.agregar({
         "No: la axonotmesis sí implica disrupción del axón y la mielina, a diferencia del caso descrito.",
         "No: la neurotmesis implica desconexión completa del nervio, no una debilidad transitoria.",
         "No: el cuarto grado de Sunderland implica disrupción estructural, que no está presente aquí."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ort-c33",
@@ -1208,7 +1209,8 @@ MP_CONTENIDO.agregar({
         "No: la axonotmesis no requiere reparación quirúrgica inmediata; se espera recuperación espontánea.",
         "No: la axonotmesis sí tiene disrupción axonal y amerita seguimiento electrofisiológico, a diferencia de la neurapraxia.",
         "No: en la axonotmesis sí ocurre degeneración walleriana distal a la lesión, tras la disrupción axonal."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ort-c34",
@@ -1239,7 +1241,8 @@ MP_CONTENIDO.agregar({
         "No: los cambios de denervación no aparecen de inmediato; requieren 2-3 semanas para manifestarse.",
         "No: el EMG sí es útil, pero su interpretación depende del momento en que se realice tras la lesión.",
         "No: un EMG normal hecho demasiado pronto no descarta una lesión axonal, por el retraso en los cambios de denervación."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ort-c35",
@@ -1270,7 +1273,8 @@ MP_CONTENIDO.agregar({
         "No: esta combinación invierte la conducta correcta para cada mecanismo de lesión.",
         "No: el trauma contuso no exige exploración inmediata; se espera recuperación espontánea con examen seriado.",
         "No: el trauma penetrante con déficit sí tiene indicación de exploración y reparación inmediata del nervio."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "ort-c37",
@@ -1301,7 +1305,8 @@ MP_CONTENIDO.agregar({
         "No: la reparación directa solo se recomienda cuando los cabos pueden aproximarse sin tensión.",
         "No: una brecha mayor de 2 cm sí cambia la conducta, favoreciendo el injerto sobre la reparación directa.",
         "No: el injerto de nervio es precisamente la conducta indicada cuando la brecha supera los 2 cm bajo tensión."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "ort-c38",

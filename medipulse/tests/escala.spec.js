@@ -15,9 +15,11 @@ const porArchivo = Math.ceil(META / archivos.length);
 // Cada especialidad con sus casos repetidos (ids y enunciados distintos) hasta su parte de la meta.
 function inflar(txt){
   return txt.replace(/MP_CONTENIDO\.agregar\(([\s\S]*)\);\s*$/, (_, json) => {
-    const d = JSON.parse(json), base = d.casos || []; if (!base.length) return _;
-    const casos = [];
-    for (let i = 0; casos.length < porArchivo; i++) { const q = base[i % base.length], k = Math.floor(i / base.length);
+    const d = JSON.parse(json), todos = d.casos || [], base = todos.filter(q => q.estado !== "pendiente");
+    if (!base.length) return _;
+    // Se multiplican los visibles (la meta es de casos que entran al banco); los pendientes viajan una vez, como pesan.
+    const casos = todos.filter(q => q.estado === "pendiente");
+    for (let i = 0, n = 0; n < porArchivo; i++, n++) { const q = base[i % base.length], k = Math.floor(i / base.length);
       casos.push(k ? Object.assign({}, q, {id: `${q.id}-e${k}`, vignette: `${q.vignette} (variante ${k})`}) : q); }
     return `MP_CONTENIDO.agregar(${JSON.stringify(Object.assign({}, d, {casos}))});\n`;
   });

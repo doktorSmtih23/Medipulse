@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Anestesiología",
   "prefijo": "anes",
   "paquete": "anestesiologia",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-31",
   "casos": [
     {
       "id": "cir-c71",
@@ -421,7 +421,8 @@ MP_CONTENIDO.agregar({
         "Correcta: el espasmo de masetero puede ser un signo temprano de susceptibilidad a hipertermia maligna, con riesgo de rabdomiólisis.",
         "No: profundizar la anestesia no es la conducta descrita ante este hallazgo; lo que corresponde es la vigilancia por hipertermia maligna.",
         "No: el espasmo de masetero como signo de susceptibilidad a hipertermia maligna también es relevante en adultos."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "anes-c02",
@@ -452,7 +453,8 @@ MP_CONTENIDO.agregar({
         "No: el dantroleno no se reserva para cuando falle el enfriamiento; ambos se inician a la vez.",
         "Correcta: las tres medidas (eliminar el desencadenante, dantroleno IV, enfriamiento activo) se aplican juntas desde el inicio.",
         "No: el dantroleno solo, sin suspender el desencadenante ni enfriar, no corresponde al manejo inicial recomendado."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "anes-c03",
@@ -483,7 +485,8 @@ MP_CONTENIDO.agregar({
         "Correcta: 1 mg/kg adicional cada 5 minutos, hasta ETCO2 <6 kPa con ventilación minuto normal y temperatura central <38,5 °C.",
         "No: el dantroleno se continúa dando hasta alcanzar las metas de tratamiento, no se suspende tras la dosis inicial.",
         "No: la dosificación se guía por el CO2 espirado y la temperatura central, no únicamente por la frecuencia cardiaca."
-      ]
+      ],
+      "estado": "pendiente"
     },
     {
       "id": "anes-c04",
@@ -514,7 +517,8 @@ MP_CONTENIDO.agregar({
         "No: la furosemida no corresponde al tratamiento de primera línea descrito para esta hiperpotasemia.",
         "No: la diálisis de urgencia no es la primera medida; se inicia con bicarbonato o glucosa con insulina.",
         "Correcta: bicarbonato de sodio y/o glucosa con insulina de primera línea; calcio intravenoso solo en extremis."
-      ]
+      ],
+      "estado": "pendiente"
     },
 {
  "id": "anes-c05",
