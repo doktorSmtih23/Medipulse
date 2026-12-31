@@ -39,7 +39,7 @@ const QMETODO = {
 // Rendimiento por tipo de pregunta (con lo respondido hasta ahora). En «datos» también cuentan las fichas HY.
 function tipoStats(){
   const st = {}; FOCUS.slice(1).forEach(f => st[f.k] = {total: 0, n: 0, ok: 0});
-  QUESTIONS.forEach(q => { const x = st[qKind(q)], r = S.srs["q" + q.id]; x.total++; if (r) { x.n += r.n; x.ok += r.ok; } });
+  QUESTIONS.forEach(q => { const x = st[qKind(q)], r = S.srs["q" + q.id]; if (practicable(q)) x.total++; if (r) { x.n += r.n; x.ok += r.ok; } });
   st.datos.fichas = HYS.length;
   return st;
 }
@@ -68,7 +68,7 @@ function renderFocusBox(){
   const x = st[f.k], p = pct(x), cuantos = f.k === "datos" ? x.total + x.fichas : x.total, poco = cuantos < 3;
   box.innerHTML = `<div class="focusbox">
     <div class="row" style="gap:8px"><b class="small">${esc(f.t)}</b><span class="xs muted">${f.k === "datos" ? `${x.fichas} fichas HY y ${x.total} preguntas` : `${x.total} pregunta${x.total === 1 ? "" : "s"} en tu banco`}${p != null ? ` · <b>${p} %</b> de aciertos` : ""}</span></div>
-    ${poco ? `<p class="xs" style="margin:6px 0 0">Hay pocas preguntas de este tipo en tu banco. Créalas desde tu material: la IA las hará de este tipo.</p>
+    ${poco ? `<p class="xs" style="margin:6px 0 0">Hay pocas preguntas de este tipo en tu banco. Créalas desde tu material: la IA las hará de este tipo.${prac().sinAuditar ? "" : " En Practicar también puedes incluir los casos sin auditar."}</p>
       <div class="row" style="gap:6px;margin-top:6px"><button class="btn sm" data-go="lib">📚 Desde tus PDF</button><button class="btn sm" data-go="apuntes">📓 Desde tus apuntes</button></div>`
       : `<button class="btn primary sm" id="focGo" style="margin-top:8px">🎯 Practicar mi enfoque</button>`}
     <details class="metodo" style="margin-top:8px"><summary>Cómo se piensa una pregunta de ${esc(QMETODO[f.k].t.replace(/^\S+\s/, "").toLowerCase())}</summary>${metodoHTML(f.k)}</details></div>`;
@@ -95,6 +95,8 @@ function nivelChip(q){
   return l ? `<span class="nivel" title="Dificultad: ${esc(l[2])}">📶 ${esc(l[1])}</span>` : "";
 }
 // Rótulo de origen para lo que aportó el usuario (no es una pista: no dice el tema).
+// Lo que no se ha contrastado con su fuente (solo se practica si se pide incluirlo).
+const auditoriaChip = q => estaAuditado(q) ? "" : `<span class="origen">⚠️ Sin auditar</span>`;
 function origenChip(q){
   if (q.editada) return `<span class="origen">✏️ Editada por ti</span>`;
   if (q.externa) return `<span class="origen">📥 Importada por el usuario</span>`;

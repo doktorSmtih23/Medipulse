@@ -2594,148 +2594,176 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Infectología · Profilaxis neonatal del VIH: alto riesgo",
       "difficulty": "dificil",
-      "src": "gpc_vih_ped",
-      "vignette": "Recién nacido de <span class='hy'>39 semanas</span> y 3.100 g. A la madre le diagnosticaron VIH con una <span class='hy'>prueba positiva en el trabajo de parto</span>. ¿Qué profilaxis indicas?",
+      "src": "via_vih24",
+      "vignette": "Una gestante sin controles llega en trabajo de parto y su <span class='hy'>prueba de VIH sale positiva</span>. Nace una niña de <span class='hy'>39 semanas</span> y 3.100 g. ¿Qué antirretrovirales ordenas a la neonata?",
       "options": [
-        "Zidovudina oral sola durante 4 semanas, desde el nacimiento",
-        "Zidovudina, lamivudina y raltegravir o nevirapina",
-        "Zidovudina sola durante 6 semanas",
-        "Ninguna hasta tener la carga viral ARN del recién nacido"
+        "Zidovudina",
+        "Zidovudina, lamivudina y nevirapina",
+        "Zidovudina y lamivudina",
+        "Ninguno hasta tener su carga viral ARN"
       ],
       "correct": 1,
-      "whyCorrect": "Madre con prueba positiva en el intraparto = neonato de alto riesgo. Con más de 37 semanas se usan 3 medicamentos (zidovudina, lamivudina y raltegravir o nevirapina) durante 6 semanas. La profilaxis se inicia sin esperar el resultado del niño.",
-      "pearl": "Alto riesgo: madre sin TAR, solo TAR intraparto, carga viral detectable cerca del parto, infección aguda en la gestación o prueba positiva en el intraparto.",
+      "whyCorrect": "Una prueba positiva intraparto define alto riesgo. Desde las 37 semanas se usan 3 medicamentos: zidovudina y lamivudina por 6 semanas, con nevirapina por 4 semanas o con raltegravir. Se inician en las primeras 6 a 12 horas.",
+      "pearl": "Entre los criterios de alto riesgo: madre sin TAR o solo intraparto, carga viral detectable cerca del parto, infección aguda en la gestación, serología desconocida o prueba positiva intraparto.",
       "trap": "Dar zidovudina sola, que es el esquema del bajo riesgo.",
       "cita": [
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 4",
-          "texto": "Se recomienda el uso de la combinación de tres medicamentos (zidovudina, lamivudina y raltegravir o nevirapina) en neonatos expuestos al VIH mayores a 37 semanas de edad gestacional con alto riesgo de transmisión materno infantil del VIH"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura)",
+          "texto": "Iniciar la profilaxis antirretroviral en las primeras 6 a 12 horas de nacido"
         },
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, glosario: neonatos de alto riesgo",
-          "texto": "madres con seroestatus desconocido o con prueba positiva en el intraparto"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 15 (figura)",
+          "texto": "Definición de alto riesgo para TMI de VIH. Se deben cumplir uno o más de los siguientes criterios: 1. Madres que no recibieron TAR anteparto durante la gestación. 2. Madres que solo recibieron TAR intraparto. 3. Madres que recibieron TAR anteparto e intraparto, pero con CV detectable cerca al parto (2 – 4 semanas antes del parto). 4. Madres con infección retroviral aguda durante la gestación. 5. Madres con estado serológico desconocido o con prueba positiva intraparto. 6. Recién nacido en situación de restablecimiento de derechos con primeras pruebas positivas para VIH."
         },
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, sección 5.1.7.1",
-          "texto": "el panel recomienda la profilaxis durante 6 semanas por considerar que el riesgo de eventos adversos no excede el beneficio de evitar un caso de TMI."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura), rama de alto riesgo",
+          "texto": ">=37 semanas … 3TC/AZT+NVP … 3TC/AZT+RAL"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura), rama de alto riesgo",
+          "texto": ">= 32 semanas y <34 semanas … AZT+3TC"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura)",
+          "texto": "Suministrar profilaxis con AZT de acuerdo con las semanas de gestación al nacimiento"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura), rama de bajo riesgo",
+          "texto": ">= 35 semanas … 4 mg/kg/dosis VO cada 12 horas por 4 semanas"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 18, esquema con nevirapina",
+          "texto": "Zidovudina ● 4 mg/kg/dosis VO cada 12 horas por 6 semanas Lamivudina ● 2 mg/kg/dosis VO cada 12 horas por 6 semanas Nevirapina** ● 6 mg/kg/dosis VO cada 12 horas por 4 semanas"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la zidovudina sola es el esquema del bajo riesgo.",
-        "Correcta: alto riesgo: zidovudina, lamivudina y raltegravir o nevirapina por 6 semanas.",
-        "No: la zidovudina sola es el esquema del bajo riesgo.",
-        "No: la profilaxis se inicia sin esperar el resultado del niño."
-      ],
-      "estado": "pendiente"
+        "No: la zidovudina sin más fármacos es el esquema del bajo riesgo.",
+        "Correcta: alto riesgo desde las 37 semanas: 3 medicamentos.",
+        "No: en alto riesgo es el esquema de 32 a menos de 34 semanas.",
+        "No: la profilaxis se inicia en las primeras 6 a 12 horas de nacido."
+      ]
     },
     {
       "id": "ped-c47",
       "tipo": "conducta",
       "topic": "Infectología · Profilaxis neonatal del VIH: bajo riesgo",
       "difficulty": "residencia",
-      "src": "gpc_vih_ped",
-      "vignette": "Recién nacido a término, hijo de madre con VIH que recibió terapia antirretroviral todo el embarazo, con <span class='hy'>carga viral indetectable a las 37 semanas</span>. ¿Qué profilaxis indicas?",
+      "src": "via_vih24",
+      "vignette": "Recién nacido de 39 semanas, hijo de madre con VIH que recibió terapia antirretroviral todo el embarazo, con <span class='hy'>carga viral indetectable a las 37 semanas</span>. ¿Qué profilaxis indicas?",
       "options": [
-        "Zidovudina más nevirapina durante 6 semanas",
+        "Zidovudina y lamivudina",
         "Zidovudina, lamivudina y raltegravir",
-        "Zidovudina oral durante 4 semanas",
-        "Zidovudina oral durante 2 semanas"
+        "Zidovudina",
+        "Ninguna; hacer seguimiento con carga viral"
       ],
       "correct": 2,
-      "whyCorrect": "Es de bajo riesgo (TAR en la gestación y carga viral indetectable 2 a 4 semanas antes del parto): zidovudina oral 4 mg/kg cada 12 horas durante 4 semanas. No se recomienda agregar nevirapina ni acortar a menos de 4 semanas.",
-      "pearl": "Bajo riesgo = madre con TAR y carga viral indetectable 2 a 4 semanas antes del parto.",
-      "trap": "Acortar la zidovudina a menos de 4 semanas.",
+      "whyCorrect": "Es de bajo riesgo (terapia en la gestación y carga viral no detectable cerca del parto): la guía colombiana indica zidovudina oral 4 mg/kg cada 12 horas durante 4 semanas.",
+      "pearl": "Bajo riesgo: madre con terapia anteparto o intraparto y carga viral no detectable 2 a 4 semanas antes del parto.",
+      "trap": "Sumar fármacos del alto riesgo o no dar profilaxis.",
       "cita": [
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 1",
-          "texto": "Se recomienda utilizar la zidovudina oral durante 4 semanas (4 mg/kg/dosis vía oral cada 12 horas) como profilaxis en neonatos de bajo riesgo de transmisión materno infantil del VIH"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 14 (figura)",
+          "texto": "Criterio para definir bajo riesgo para TMI de VIH: Madres que recibieron TAR anteparto o intraparto y cuya carga viral sea no detectable cerca al parto (2 - 4 semanas antes del parto)"
         },
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 3",
-          "texto": "Se recomienda no usar la profilaxis con zidovudina oral durante menos de 4 semanas en neonatos de bajo riesgo de transmisión materno infantil del VIH."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura)",
+          "texto": "Suministrar profilaxis con AZT de acuerdo con las semanas de gestación al nacimiento"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura), rama de bajo riesgo",
+          "texto": ">= 35 semanas … 4 mg/kg/dosis VO cada 12 horas por 4 semanas"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura), rama de alto riesgo",
+          "texto": ">=37 semanas … 3TC/AZT+NVP … 3TC/AZT+RAL"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: en el bajo riesgo no se recomienda agregar nevirapina.",
+        "No: en el bajo riesgo se da zidovudina, sin otros fármacos.",
         "No: los 3 medicamentos son para el alto riesgo.",
-        "Correcta: bajo riesgo: zidovudina oral durante 4 semanas.",
-        "No: no se recomienda la zidovudina durante menos de 4 semanas."
-      ],
-      "estado": "pendiente"
+        "Correcta: bajo riesgo: zidovudina.",
+        "No: con bajo riesgo también se suministra profilaxis."
+      ]
     },
     {
       "id": "ped-c48",
       "tipo": "diagnostico",
       "topic": "Infectología · Diagnóstico del VIH en el lactante expuesto",
       "difficulty": "dificil",
-      "src": "gpc_vih_ped",
-      "vignette": "Lactante de 7 semanas, hijo de madre con VIH en tratamiento y carga viral indetectable al final del embarazo. <span class='hy'>Terminó la zidovudina hace 2 semanas</span>. En otra institución le hicieron una <span class='hy'>ELISA para VIH que salió reactiva</span>. ¿Qué haces?",
+      "src": "via_vih24",
+      "vignette": "Lactante menor de 3 meses, hijo de madre con VIH en tratamiento y carga viral indetectable al final del embarazo. <span class='hy'>Terminó la profilaxis antirretroviral hace 2 semanas</span>. En otra institución le hicieron una <span class='hy'>ELISA para VIH que salió reactiva</span>. ¿Qué haces?",
       "options": [
-        "Confirmar con Western blot e iniciar tratamiento",
+        "Confirmar con Western blot",
         "Repetir la ELISA a los 6 meses de vida",
         "Pedir carga viral ARN para VIH",
-        "Iniciar tratamiento por la ELISA reactiva"
+        "Iniciar tratamiento antirretroviral"
       ],
       "correct": 2,
-      "whyCorrect": "En el expuesto perinatal las pruebas serológicas no sirven: detectan los anticuerpos de la madre. En el bajo riesgo se pide carga viral ARN a las 2 semanas de terminar la profilaxis.",
-      "pearl": "Menores de 18 meses: el diagnóstico es virológico (carga viral ARN o ADN proviral), no serológico.",
+      "whyCorrect": "Es de bajo riesgo: corresponde pedir carga viral ARN dos semanas después de terminar la profilaxis. El algoritmo diagnóstico de este grupo se guía por cargas virales, no por ELISA.",
+      "pearl": "En el recién nacido de alto riesgo, la carga viral ARN o el ADN proviral también se toman en las primeras 72 horas.",
       "trap": "Tomar la ELISA reactiva como diagnóstico de infección.",
       "cita": [
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 15",
-          "texto": "No se recomienda utilizar las pruebas presuntivas serológicas (ELISA, quimioluminiscencia, prueba rápida) para el diagnóstico de VIH en niños expuestos perinatalmente al Virus de Inmunodeficiencia Humana."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 14 (figura)",
+          "texto": "Criterio para definir bajo riesgo para TMI de VIH: Madres que recibieron TAR anteparto o intraparto y cuya carga viral sea no detectable cerca al parto (2 - 4 semanas antes del parto)"
         },
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 14",
-          "texto": "Se recomienda realizar la carga viral ARN para el diagnóstico de infección por VIH en niños de bajo riesgo*, a las 2 semanas de finalizado el manejo profiláctico**."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 14 (figura)",
+          "texto": "Recién nacido de bajo riesgo … Tomar CV de ARN dos semanas después de terminar la profilaxis"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 14 (figura)",
+          "texto": "Tomar CV ARN a los 4 meses de edad"
+        },
+        {
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 15 (figura)",
+          "texto": "Recién nacido de alto riesgo … Tomar CV de ARN o ADN proviral en las primeras 72 horas de vida"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: en el expuesto perinatal las pruebas serológicas detectan los anticuerpos de la madre.",
-        "No: en el expuesto perinatal el diagnóstico es virológico, no serológico.",
-        "Correcta: carga viral ARN, 2 semanas después de terminar la profilaxis.",
-        "No: la ELISA no sirve en el expuesto perinatal; se pide carga viral ARN."
-      ],
-      "estado": "pendiente"
+        "No: en este grupo se pide carga viral ARN, no Western blot.",
+        "No: lo que sigue es la carga viral ARN, no otra ELISA.",
+        "Correcta: carga viral ARN, 2 semanas después de la profilaxis.",
+        "No: el diagnóstico de este grupo no se define con ELISA."
+      ]
     },
     {
       "id": "ped-c49",
       "tipo": "conducta",
       "topic": "Infectología · Alimentación del hijo de madre con VIH",
       "difficulty": "basica",
-      "src": "gpc_vih_ped",
-      "vignette": "Puérpera con VIH, en terapia antirretroviral y con <span class='hy'>carga viral indetectable</span>, quiere amamantar a su hijo. ¿Qué le recomiendas según la guía colombiana?",
+      "src": "via_vih24",
+      "vignette": "Puérpera en Colombia, con VIH, en terapia antirretroviral y con <span class='hy'>carga viral indetectable</span>, quiere amamantar a su hijo. ¿Qué le recomiendas?",
       "options": [
-        "Lactancia exclusiva: con carga viral indetectable no transmite",
-        "Leche de fórmula hasta los 12 meses, sin leche materna",
-        "Lactancia materna mientras el niño reciba profilaxis",
-        "Lactancia mixta durante los primeros 6 meses"
+        "Leche materna exclusiva durante los primeros 6 meses",
+        "Leche de fórmula desde el nacimiento hasta los 12 meses",
+        "Leche de fórmula hasta los 6 meses y luego suspenderla",
+        "Leche materna mientras el niño reciba profilaxis"
       ],
       "correct": 1,
-      "whyCorrect": "La guía recomienda leche de fórmula desde el nacimiento hasta los 12 meses y no dar leche materna, aunque la madre esté en tratamiento o el niño en profilaxis.",
-      "pearl": "En Colombia, el hijo de madre con VIH recibe fórmula los primeros 12 meses.",
-      "trap": "Permitir la lactancia por la carga viral indetectable.",
+      "whyCorrect": "La guía colombiana recomienda no dar leche materna, aunque la madre reciba tratamiento o el niño esté en profilaxis: leche de fórmula desde el nacimiento hasta los 12 meses.",
+      "pearl": "El hijo de madre con VIH recibe fórmula los primeros 12 meses, sin leche materna.",
+      "trap": "Permitir la lactancia porque la carga viral es indetectable.",
       "cita": [
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 8",
-          "texto": "Dar leche de fórmula* durante todo el periodo de lactancia, desde el nacimiento hasta los 12 meses de edad."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Algoritmo 10 (figura)",
+          "texto": "Independientemente de si la madre recibe tratamiento antirretroviral o si la niña o el niño se encuentra en profilaxis antirretroviral, se recomienda no dar leche materna. Dar leche de fórmula desde el nacimiento hasta los 12 meses de edad."
         },
         {
-          "donde": "GPC VIH niñas, niños y adolescentes 2021, Recomendación 9",
-          "texto": "Independientemente de si la madre recibe tratamiento antirretroviral o si la niña o el niño se encuentra en profilaxis antirretroviral, se recomienda no dar leche materna."
+          "donde": "Vía clínica VIH (MinSalud e IETS), Prevención en pediatría",
+          "texto": "Administración exclusiva de fórmula láctea al recién nacido, desde el momento de su nacimiento hasta los 6 meses de edad y complementaria hasta los 12 meses de vida."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la guía recomienda no dar leche materna aunque la madre esté en tratamiento.",
-        "Correcta: leche de fórmula desde el nacimiento hasta los 12 meses.",
-        "No: no se da leche materna aunque el niño reciba profilaxis.",
-        "No: se recomienda no dar leche materna."
-      ],
-      "estado": "pendiente"
+        "No: no se da leche materna aunque la madre esté en tratamiento.",
+        "Correcta: fórmula desde el nacimiento hasta los 12 meses.",
+        "No: la fórmula va hasta los 12 meses de edad.",
+        "No: no se da leche materna aunque el niño reciba profilaxis."
+      ]
     },
     {
       "id": "ped-c50",
@@ -8086,10 +8114,10 @@ MP_CONTENIDO.agregar({
 {
  "id": "ped-c227",
  "tipo": "conducta",
- "topic": "Cuidado crítico · Vasoactivos: choque caliente",
+ "topic": "Cuidado crítico · Vasoactivos: elección del vasopresor",
  "difficulty": "residencia",
  "src": "udea_ped26",
- "vignette": "Adolescente de 13 años con pielonefritis y sepsis. Tras los bolos de cristaloides persiste hipotenso, con <span class='hy'>piel caliente, llenado capilar inmediato y pulsos saltones</span>. ¿Qué vasoactivo prefieres?",
+ "vignette": "Adolescente de 13 años con pielonefritis y sepsis. Tras los bolos de cristaloides persiste hipotenso, con <span class='hy'>piel caliente, pulsos saltones y función cardíaca conservada en la ecocardiografía</span>. ¿Qué vasoactivo prefieres?",
  "options": [
   "Dobutamina",
   "Dopamina",
@@ -8097,13 +8125,13 @@ MP_CONTENIDO.agregar({
   "Noradrenalina"
  ],
  "correct": 3,
- "whyCorrect": "Es un choque caliente, con resistencia vascular baja. Se prefiere noradrenalina, que aumenta el tono vascular. En el choque frío se prefiere adrenalina.",
+ "whyCorrect": "Predomina la vasodilatación y la función cardíaca está conservada: se prefiere noradrenalina, que aumenta el tono vascular.",
  "pearl": "La vasopresina se agrega si la vasoplejía no responde a catecolaminas.",
  "trap": "Elegir un inotrópico cuando el problema es la vasodilatación.",
  "cita": [
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría",
-   "texto": "La adrenalina se prefiere en choque frío, mientras que la noradrenalina se prefiere en choque caliente"
+   "texto": "la noradrenalina se prefiere en choque caliente"
   },
   {
    "donde": "Memorias de Pediatría UdeA 2026, Vasoactivos en pediatría, p. 107",
@@ -8126,12 +8154,12 @@ MP_CONTENIDO.agregar({
    "texto": "la vasopresina se reserva para casos de choque refractario a catecolaminas"
   }
  ],
- "verificado": "2026-12-30",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: se usa cuando predomina la disfunción miocárdica.",
   "No: no es de primera línea por sus arritmias y menor beneficio.",
   "No: se reserva para el choque que no responde a las catecolaminas.",
-  "Correcta: se prefiere en el choque caliente."
+  "Correcta: predomina la vasodilatación."
  ]
 },
 {

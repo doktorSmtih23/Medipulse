@@ -43,7 +43,7 @@ const recuerdoDeSesion = results => [...new Set(results.filter(r => r.t === "q" 
 // Lo que más fallas: errores con seguridad, casos fallados dos veces o más, fallos por umbral o dosis y lo fallado.
 function recuerdoVulnerables(){
   const aud = ultimaAuditoria(), puntos = {};
-  const suma = (id, p) => { if (qById(id)) puntos[id] = (puntos[id] || 0) + p; };
+  const suma = (id, p) => { const q = qById(id); if (q && practicable(q)) puntos[id] = (puntos[id] || 0) + p; };
   Object.entries(aud).forEach(([id, k]) => { if (k === "peligro") suma(id, 3); });
   Object.entries(S.srs).forEach(([k, r]) => { if (k[0] !== "q") return; const id = k.slice(1);
     if (r.n - r.ok >= 2 && r.last !== 2) suma(id, 2); else if (r.last === 0) suma(id, 1); });
@@ -59,7 +59,7 @@ function renderO(q){
   const {caso, preg} = recuerdoPregunta(q), cifras = recuerdoCifras(q.pearl);
   sess.recCifras = []; sess.recTxt = "";
   $("#sessBody").innerHTML = `<div class="card">
-      <div class="row xs"><span class="tag" style="color:${SPEC_COLOR[q.specialty]}">${esc(q.specialty)}</span><span class="muted">✍️ Recuerdo libre · ${esc(q.topic || "")}</span></div>
+      <div class="row xs"><span class="tag" style="color:${SPEC_COLOR[q.specialty]}">${esc(q.specialty)}</span><span class="muted">✍️ Recuerdo libre · ${esc(q.topic || "")}</span>${auditoriaChip(q)}</div>
       <p class="vignette" style="margin:12px 0 4px">${esc(caso)}</p>
       <p class="small" style="margin:10px 0 6px"><b>Sin opciones:</b> ${esc(preg)} Escribe la conducta y el dato que la decide.</p>
       <textarea id="recTxt" rows="3" placeholder="Tu respuesta, de memoria…"></textarea>

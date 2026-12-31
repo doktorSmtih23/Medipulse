@@ -79,7 +79,7 @@ test("Urología y Mastología vienen incluidas: salen en Casos con sus casos, no
   expect(r).toEqual({esps: ["Urología", "Mastología"], propias: 0, uro: r.uroIncl + 1, masto: r.mastoIncl, uroIncl: r.uroIncl, mastoIncl: r.mastoIncl, diag: false, color: true});
   await page.click("nav [data-go=banco]");
   await expect(page.locator('#qSpecs [data-sp="Urología"]')).toContainText("Urología");
-  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología " + r.mastoIncl);
+  await expect(page.locator('#qSpecs [data-sp="Mastología"]')).toContainText("Mastología " + await page.evaluate(() => QUESTIONS_BANCO.filter(q => q.specialty === "Mastología").length));
 });
 
 test("«Cardiología / Emergencias» (con espacios) se une a «Cardiología» si el usuario tiene las dos", async ({ page }) => {

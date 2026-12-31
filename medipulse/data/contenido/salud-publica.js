@@ -16,15 +16,15 @@ MP_CONTENIDO.agregar({
       "src": "cto_ep",
       "vignette": "Se evalúa una nueva prueba rápida para VIH con <span class='hy'>sensibilidad 99%</span> y <span class='hy'>especificidad 92%</span>. Un comité quiere usarla en población general. ¿Cuál es el uso más adecuado de esta prueba?",
       "options": [
-        "Como prueba de tamizaje, confirmando los positivos con una prueba más específica",
-        "No sirve porque su especificidad es menor a 95%",
-        "Como prueba confirmatoria única antes de iniciar tratamiento",
-        "Solo en población de alto riesgo porque el VPP no depende de la prevalencia"
+        "Tamizar y confirmar los positivos con una prueba más específica",
+        "Confirmar a quienes dieron positivo en otra prueba de tamizaje",
+        "Diagnosticar la infección con el primer resultado positivo",
+        "Diagnosticar a pacientes con síntomas y alta sospecha clínica"
       ],
       "correct": 0,
-      "whyCorrect": "Una sensibilidad muy alta deja pocos falsos negativos: un resultado negativo descarta la enfermedad (SnNout). Por eso es ideal para tamizaje. Los positivos se confirman con una prueba de alta especificidad (SpPin).",
-      "pearl": "SnNout: Sensible + Negativo = descarta. SpPin: Específica + Positivo = confirma. Los valores predictivos SÍ cambian con la prevalencia; la sensibilidad y la especificidad no.",
-      "trap": "Creer que el VPP es fijo. A menor prevalencia, cae el VPP y aumentan los falsos positivos.",
+      "whyCorrect": "Una sensibilidad alta deja escapar pocos enfermos, por eso la prueba sirve para tamizar. Como produce falsos positivos, los positivos se confirman en una segunda fase con una prueba muy específica.",
+      "pearl": "Tamizaje en dos fases: primero la prueba muy sensible y después la muy específica. La sensibilidad y la especificidad no cambian con la prevalencia; los valores predictivos sí.",
+      "trap": "Creer que el valor predictivo positivo es fijo: si la enfermedad es rara, puede caer mucho aunque la sensibilidad sea buena.",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
@@ -33,14 +33,30 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "La sensibilidad y la especificidad no dependen de la prevalencia."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.5",
+          "texto": "Lo ideal es aplicar primero un test muy sensible (que detecta todos los casos posibles de enfermedad; por tanto, se obtienen muchos FP y pocos FN) y en una segunda fase, aplicar un test muy específico (con el que se confirma el diagnóstico de esos posibles enfermos; se obtienen muy pocos FP)"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.4",
+          "texto": "Si lo que se quiere es asegurar el diagnóstico, se ha de emplear un test cuya especificidad sea máxima."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.3",
+          "texto": "Los valores predictivos de un test son variables, dependen de la prevalencia de la enfermedad en la población. La sensibilidad y la especificidad son características propias del test y no se modifican con cambios en la prevalencia"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.3",
+          "texto": "si la prevalencia de una enfermedad es muy pequeña, se puede tener una alta probabilidad de realizar test que den resultados falsos positivos, porque en la mayor parte el test se estará aplicando sobre individuos sanos, incluso con cifras de buena sensibilidad del test, el VPP disminuye, en ocasiones notablemente."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: con sensibilidad alta un negativo descarta; los positivos se confirman con una prueba más específica.",
-        "No: su alta sensibilidad la hace útil para tamizaje, confirmando los positivos.",
-        "No: la confirmación se hace con una prueba de alta especificidad.",
-        "No: el VPP sí depende de la prevalencia."
+        "Correcta: al ser muy sensible sirve para tamizar, y sus falsos positivos se descartan con una prueba más específica.",
+        "No: para asegurar un diagnóstico se usa la prueba de máxima especificidad; esta destaca por su sensibilidad.",
+        "No: en el tamizaje, los posibles enfermos se confirman en una segunda fase con una prueba muy específica.",
+        "No: en un paciente con alta sospecha se busca asegurar el diagnóstico, que pide especificidad máxima, no la mayor sensibilidad."
       ]
     },
     {
@@ -53,25 +69,57 @@ MP_CONTENIDO.agregar({
       "options": [
         "Ensayo clínico · Número necesario a tratar",
         "Casos y controles · Odds ratio",
-        "Transversal · Prevalencia",
-        "Cohorte prospectiva · Riesgo relativo"
+        "Transversal · Razón de prevalencia",
+        "Cohorte histórica · Riesgo relativo"
       ],
       "correct": 1,
-      "whyCorrect": "Se parte del desenlace (con y sin enfermedad) y se busca la exposición hacia atrás: eso es un estudio de casos y controles. No permite calcular incidencia, así que la medida es el odds ratio.",
-      "pearl": "Cohorte: parte de la exposición → RR. Casos y controles: parte de la enfermedad → OR. Útil para enfermedades raras.",
-      "trap": "Calcular riesgo relativo en un estudio de casos y controles: no se puede porque el investigador fija la proporción de casos.",
+      "whyCorrect": "Se parte de pacientes con y sin carcinoma y se busca la exposición hacia atrás: casos y controles. Como no se puede obtener la incidencia, la fuerza de la asociación se calcula con la odds ratio.",
+      "pearl": "Cohorte: se agrupa por exposición y se calcula el riesgo relativo. Casos y controles: se agrupa por enfermedad y se calcula la odds ratio; es ideal para enfermedades raras.",
+      "trap": "Calcular un riesgo relativo en casos y controles: se parte de una población seleccionada y no hay incidencia.",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "Debido a ello, la fuerza de la asociación no se puede calcular directamente, como en el estudio de cohortes, sino de forma indirecta mediante la odds ratio."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 4.3",
+          "texto": "Partiendo de un grupo de individuos enfermos (casos) y de otro comparable a ellos en todo, pero que no tienen la enfermedad (controles)"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 4.3",
+          "texto": "En los estudios de casos-controles no es posible obtener información sobre la incidencia de la enfermedad, ya que se parte de una población seleccionada."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 4.3",
+          "texto": "En esta variante de el estudio de cohortes, el investigador identifica, mediante registros, una cohorte expuesta en el pasado a un factor de riesgo, y otra cohorte no expuesta. Mediante dichos registros (p. ej., historias clínicas) sigue la evolución de ambas cohortes, comparando los resultados."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.2",
+          "texto": "La razón de prevalencia (RP) es la medida de asociación de los estudios transversales."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 4.3",
+          "texto": "las características de los estudios de casos-controles: • Es un estudio longitudinal. • Es retrospectivo. • Va del efecto (enfermedad) a la causa. ● Ventajas Las ventajas de este tipo de estudios se resumen en que: • Es de corta duración. • Es ideal para el estudio de enfermedades raras."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, tema 4, Ideas clave",
+          "texto": "Los estudios experimentales son aquellos en los que el investigador forma parte “activa” del estudio al asignar el factor de estudio."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, tema 4, Ideas clave",
+          "texto": "Los estudios transversales o de prevalencia se caracterizan por la ausencia de seguimiento. En estos estudios solamente “se ve” a los sujetos una única vez."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.2",
+          "texto": "El riesgo relativo (RR) es la medida de asociación en los estudios de cohortes."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: no hay intervención asignada; se parte del desenlace y se busca la exposición hacia atrás.",
-        "Correcta: parte de la enfermedad y busca la exposición hacia atrás: casos y controles, con odds ratio.",
-        "No: se parte de casos y controles y se busca la exposición pasada; la medida es el odds ratio.",
-        "No: la cohorte parte de la exposición; aquí se parte de la enfermedad."
+        "No: en el ensayo el investigador asigna el factor de estudio; aquí solo se revisa una exposición pasada.",
+        "Correcta: se parte de personas con y sin la enfermedad y se busca su exposición previa; la asociación se estima con la odds ratio.",
+        "No: el estudio transversal observa a cada sujeto una sola vez; aquí se parte de quienes tienen o no la enfermedad y se mira hacia atrás.",
+        "No: la cohorte histórica también usa registros del pasado, pero agrupa según la exposición, no según la enfermedad."
       ]
     },
     {
@@ -88,21 +136,36 @@ MP_CONTENIDO.agregar({
         "100"
       ],
       "correct": 2,
-      "whyCorrect": "La reducción absoluta del riesgo (RRA) es 10 % − 8 % = 2 % (0,02). El NNT es 1 / RRA = 1 / 0,02 = 50. El 20 % del anuncio es la reducción relativa del riesgo: 2 / 10.",
-      "pearl": "NNT = 1 / RRA. La reducción relativa (RRR) se ve siempre más grande que la absoluta; para decidir en un paciente, mira la RRA y el NNT.",
+      "whyCorrect": "La reducción absoluta del riesgo (RAR) es 10 % − 8 % = 2 puntos. El NNT es 100 / 2 = 50. El 20 % del anuncio es la reducción relativa: esos 2 puntos divididos entre el 10 % del grupo control.",
+      "pearl": "NNT = 100 / reducción absoluta en puntos. La reducción relativa divide esa diferencia entre el riesgo del grupo control, así que no sirve para calcular el NNT.",
       "trap": "Calcular el NNT con la reducción relativa (1 / 0,20 = 5).",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "Se obtiene como el inverso de la RAR multiplicado por 100, y es el número de pacientes que se deben tratar para prevenir un suceso indeseable adicional."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Reducción absoluta del riesgo (RAR). Es la diferencia entre el porcentaje de eventos en el grupo control y el mismo porcentaje en el grupo experimental."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Reducción relativa del riesgo (RRR). Se define como la diferencia entre el porcentaje de eventos en el grupo control y el mismo porcentaje en el grupo experimental, dividido por el porcentaje de eventos en el grupo control."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: 5 sale de usar la reducción relativa (1/0,20).",
-        "No: el NNT es 1/0,02 = 50.",
-        "Correcta: RRA = 10 % − 8 % = 2 %; NNT = 1/0,02 = 50.",
-        "No: el NNT es 1/0,02 = 50, no 100."
+        "No: 5 sale de invertir la reducción relativa (1/0,20).",
+        "No: 20 sale de tomar la reducción relativa del anuncio como si fuera el NNT.",
+        "Correcta: RAR = 10 % − 8 % = 2 %; NNT = 1/0,02 = 50.",
+        "No: 100 supondría una reducción absoluta de 1 punto; aquí es de 2."
+      ],
+      "calculo": [
+        "10 - 8 = 2",
+        "2 / 10 = 0,20",
+        "2 / 100 = 0,02",
+        "1 / 0,20 = 5",
+        "100 / 2 = 50"
       ]
     },
     {
@@ -111,29 +174,41 @@ MP_CONTENIDO.agregar({
       "topic": "Lectura crítica · Intención de tratar",
       "difficulty": "dificil",
       "src": "cto_ep",
-      "vignette": "En un ensayo clínico aleatorizado de un antihipertensivo, el <span class='hy'>15 % de los pacientes abandonó el tratamiento</span> por efectos adversos, la mayoría en el grupo intervención. Los autores presentan como resultado principal solo a quienes completaron el tratamiento según el protocolo, y muestran un gran beneficio. ¿Qué análisis debió ser el principal para conservar los beneficios de la aleatorización?",
+      "vignette": "En un ensayo clínico aleatorizado de un antihipertensivo, el <span class='hy'>15 % de los pacientes abandonó el tratamiento</span> por efectos adversos, la mayoría en el grupo intervención. Los autores presentan como resultado principal solo a quienes completaron el tratamiento según el protocolo, y muestran un gran beneficio. Un lector objeta que, al excluir a quienes abandonaron, los grupos dejan de ser los que se formaron al azar. ¿Qué análisis debe pedir?",
       "options": [
-        "Análisis por protocolo, con los que completaron el tratamiento",
-        "Análisis de subgrupos por edad para encontrar quién se beneficia",
-        "Análisis solo de los pacientes con buena adherencia al tratamiento",
-        "Análisis por intención de tratar: cada uno en su grupo asignado"
+        "Análisis por protocolo con ajuste por la presión basal",
+        "Análisis de subgrupos según la edad de los pacientes",
+        "Análisis según el tratamiento que cada uno recibió",
+        "Análisis por intención de tratar"
       ],
       "correct": 3,
-      "whyCorrect": "El análisis por intención de tratar incluye a todos los pacientes en el grupo al que fueron aleatorizados, hayan completado o no el tratamiento. Así conserva la comparabilidad que da la aleatorización y refleja lo que pasa en la práctica. Excluir a quienes abandonan, sobre todo si son más en un grupo, rompe esa comparabilidad y exagera el beneficio.",
-      "pearl": "En ensayos de superioridad, el análisis principal es por intención de tratar; el análisis por protocolo es complementario.",
-      "trap": "Creer que el análisis por protocolo es más “real” porque solo cuenta a quienes recibieron el tratamiento.",
+      "whyCorrect": "El análisis por intención de tratar incluye a todos los pacientes en el grupo al que fueron asignados, aunque no hayan terminado el estudio o hayan cambiado de grupo. Las pérdidas posteriores a la aleatorización pueden afectar la validez interna.",
+      "pearl": "Intención de tratar: todos, en el grupo asignado. Por protocolo: únicamente quienes cumplieron o terminaron.",
+      "trap": "Creer que basta con analizar a quienes terminaron: las pérdidas después de aleatorizar pueden dañar la validez interna.",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "Por intención de tratar. El análisis incluye a todos los pacientes que han sido seleccionados y en el grupo en el que fueron asignados, aunque no hayan finalizado el estudio o hayan cambiado de grupo."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Por protocolo. Incluye únicamente a aquellos pacientes que han cumplido los requisitos del protocolo y/o han finalizado el estudio."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Las pérdidas de sujetos incluidos en el EC ocurridas antes de la aleatorización van a afectar a la capacidad de generalización de los resultados, mientras que las pérdidas posaleatorización pueden afectar a la validez interna."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Análisis de subgrupos. Puede ocasionar problemas, especialmente cuando no se tiene previsto desde el principio. Produce comparaciones múltiples, aumenta la probabilidad de resultados espurios y, por tanto, sus resultados deben interpretarse con precaución."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: excluir a quienes abandonan rompe la comparabilidad y exagera el beneficio.",
-        "No: en un ensayo de superioridad, el análisis principal es por intención de tratar.",
-        "No: contar solo a los adherentes rompe la comparabilidad de la aleatorización.",
-        "Correcta: intención de tratar: todos en el grupo asignado, para conservar la aleatorización."
+        "No: sigue dejando por fuera a quienes no finalizaron; ajustar por la presión basal no recupera a los que abandonaron.",
+        "No: los análisis de subgrupos multiplican las comparaciones y sus resultados se interpretan con precaución.",
+        "No: reagrupa a los pacientes por lo que recibieron y no por el grupo al que fueron asignados.",
+        "Correcta: incluye a todos en el grupo al que fueron asignados, hayan terminado o no."
       ]
     },
     {
@@ -157,14 +232,35 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "Por el contrario, si la prevalencia de la enfermedad decrece, aumenta el valor predictivo negativo y se reduce el valor predictivo positivo."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.2",
+          "texto": "Se trata de la proporción de verdaderos positivos entre aquellos que han sido identificados como positivos en una prueba de test"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.3",
+          "texto": "Los valores predictivos de un test son variables, dependen de la prevalencia de la enfermedad en la población. La sensibilidad y la especificidad son características propias del test y no se modifican con cambios en la prevalencia"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.3",
+          "texto": "si la prevalencia de una enfermedad es muy pequeña, se puede tener una alta probabilidad de realizar test que den resultados falsos positivos, porque en la mayor parte el test se estará aplicando sobre individuos sanos, incluso con cifras de buena sensibilidad del test, el VPP disminuye, en ocasiones notablemente."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "Correcta: 9 verdaderos positivos y 99 falsos positivos: VPP = 9/108 ≈ 8 %.",
-        "No: VPP = 9/(9 + 99) ≈ 8 %.",
+        "No: 50 % supondría tantos verdaderos positivos como falsos, y hay 9 frente a 99.",
         "No: 90 % es la sensibilidad, no el valor predictivo positivo.",
         "No: con prevalencia de 1 %, la mayoría de los positivos son falsos: VPP ≈ 8 %."
+      ],
+      "calculo": [
+        "1 % * 1000 = 10",
+        "90 % * 10 = 9",
+        "1000 - 10 = 990",
+        "100 - 90 = 10",
+        "10 % * 990 = 99",
+        "9 + 99 = 108",
+        "9 / 108 = 0,08"
       ]
     },
     {
@@ -173,29 +269,37 @@ MP_CONTENIDO.agregar({
       "topic": "Lectura crítica · Sesgos en tamizaje",
       "difficulty": "dificil",
       "src": "cto_ep",
-      "vignette": "Tras implementar un programa de tamizaje de un cáncer, la <span class='hy'>supervivencia a 5 años desde el diagnóstico aumentó</span> de 40 % a 60 %. Sin embargo, la <span class='hy'>mortalidad por ese cáncer en la población no cambió</span>. ¿Qué explica mejor este hallazgo?",
+      "vignette": "Tras implementar un programa de tamizaje de un cáncer, la <span class='hy'>supervivencia a 5 años desde el diagnóstico aumentó</span> de 40 % a 60 %. La edad media al diagnóstico bajó 2 años y la <span class='hy'>edad media al morir no cambió</span>. ¿Qué explica mejor el aumento de la supervivencia?",
       "options": [
-        "El tratamiento mejoró gracias al diagnóstico más temprano",
-        "Error tipo I por un tamaño de muestra demasiado grande para el estudio",
-        "Sesgo de memoria de los pacientes encuestados en el seguimiento",
-        "Sesgo de anticipación: el diagnóstico se adelantó, la muerte no"
+        "Beneficio real del tratamiento temprano",
+        "Sesgo de duración de la enfermedad",
+        "Sobrediagnóstico de tumores indolentes",
+        "Sesgo de adelanto diagnóstico"
       ],
       "correct": 3,
-      "whyCorrect": "El tamizaje adelanta el momento del diagnóstico. Si la muerte ocurre en la misma fecha, el tiempo medido desde el diagnóstico se alarga y la supervivencia parece mejor, sin beneficio real. Por eso el desenlace que demuestra beneficio de un tamizaje es la mortalidad, no la supervivencia desde el diagnóstico.",
-      "pearl": "Sesgos del tamizaje: anticipación (lead time), duración (length time: detecta más los tumores lentos) y sobrediagnóstico. Se evitan midiendo mortalidad en ensayos aleatorizados.",
+      "whyCorrect": "El diagnóstico se adelantó 2 años y la edad al morir no cambió: el tiempo contado desde el diagnóstico se alarga y la supervivencia parece mejor, aunque el paciente no vive más. Es el sesgo de adelanto diagnóstico (lead time).",
+      "pearl": "Sesgos del tamizaje: adelanto diagnóstico (se vive más tiempo diagnosticado), duración (se detectan las formas más lentas) y sobrediagnóstico (enfermedades que nunca darían síntomas).",
       "trap": "Tomar el aumento de la supervivencia como prueba de que el tamizaje salva vidas.",
       "cita": [
         {
-          "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
-          "texto": "En este caso la prueba de cribado detecta antes la enfermedad, pero no cambia su pronóstico. Por tanto, el paciente no vive más, si no que vive más tiempo diagnosticado."
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 1.6",
+          "texto": "Sesgo de duración (lenth bias). Consiste en que en las pruebas de cribado se suelen detectar las formas más benignas de la enfermedad dado … que suelen tener un curso más larvado."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Sesgo de adelanto diagnóstico (lead time bias). En este caso la prueba de cribado detecta antes la enfermedad, pero no cambia su pronóstico. Por tanto, el paciente no vive más, si no que vive más tiempo diagnosticado."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Sobrediagnóstico. Es el fenómeno que ocurre cuando las personas son diagnosticadas de enfermedades que nunca les causarían síntomas ni les acortarían la vida"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: el desenlace que demuestra el beneficio es la mortalidad, y no cambió.",
-        "No: el diagnóstico se adelantó sin cambiar la fecha de muerte: es sesgo de anticipación.",
-        "No: el hallazgo se explica por el adelanto del diagnóstico, no por la memoria.",
-        "Correcta: el diagnóstico se adelantó sin cambiar la muerte: más tiempo diagnosticado, no más vida."
+        "No: los pacientes mueren a la misma edad, así que no viven más.",
+        "No: ese sesgo consiste en que el tamizaje detecta sobre todo las formas más benignas; aquí el dato es que el diagnóstico se adelantó 2 años.",
+        "No: es diagnosticar enfermedades que nunca acortarían la vida; aquí la edad al morir es la misma y lo que cambió es cuándo se diagnostica.",
+        "Correcta: la prueba detecta antes la enfermedad sin cambiar el pronóstico: se vive más tiempo diagnosticado."
       ]
     },
     {
@@ -206,27 +310,47 @@ MP_CONTENIDO.agregar({
       "src": "cto_ep",
       "vignette": "Un estudio de casos y controles encuentra que tomar <span class='hy'>más de 3 tazas de café al día</span> se asocia con cáncer de páncreas (OR 2,1). En ese estudio, los bebedores de café <span class='hy'>fumaban mucho más</span> que los no bebedores, y el tabaco es causa conocida de cáncer de páncreas. Al ajustar por tabaquismo, la asociación desaparece. ¿Qué fenómeno explica la asociación inicial?",
       "options": [
-        "Confusión por tabaquismo",
-        "Sesgo de selección",
-        "Interacción (modificación del efecto)",
-        "Causalidad inversa"
+        "Factor de confusión",
+        "Clasificación incorrecta no diferencial",
+        "Sesgo de memoria",
+        "Error aleatorio"
       ],
       "correct": 0,
-      "whyCorrect": "Un factor de confusión se asocia con la exposición (los bebedores de café fuman más) y es causa del desenlace (el tabaco causa cáncer de páncreas), sin estar en el camino causal. Al ajustar por él, la asociación aparente desaparece.",
-      "pearl": "La confusión se controla en el diseño (aleatorización, restricción, pareamiento) o en el análisis (estratificación, regresión multivariada).",
-      "trap": "Llamarlo interacción: en la interacción el efecto cambia según el nivel de un tercer factor, no desaparece al ajustar.",
+      "whyCorrect": "El tabaco cumple las condiciones de un factor de confusión: es factor de riesgo de la enfermedad, está asociado con la exposición y no es un paso intermedio entre el café y el cáncer. Al ajustar por él, la asociación aparente desaparece.",
+      "pearl": "La confusión se previene en el diseño (aleatorización, apareamiento, restricción) o se controla en el análisis (estratificación, análisis multivariante).",
+      "trap": "Quedarse con la OR cruda: hay que preguntarse si un tercer factor, asociado con la exposición, es factor de riesgo del desenlace.",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "El sesgo de confusión se debe a la existencia de un factor de confusión, que es esencialmente un factor que está desigualmente distribuido entre los dos grupos de pacientes del estudio, y que se relaciona etiológicamente con la enfermedad final."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "El error de clasificación no diferencial ocasiona una infraestimación (hace que la medida de asociación tienda a 1)"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Sesgo de memoria. Se produce en los estudios de casos-controles. El hecho de padecer la enfermedad hace que se esté más motivado para recordar posibles antecedentes de exposición"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Los errores aleatorios, a diferencia de los errores sistemáticos, se pueden minimizar aumentando el tamaño de la muestra."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Para prevenir los sesgos de confusión, existen distintas técnicas: • Fase de diseño. Aleatorización (estudios experimentales), apareamiento y restricción. • Fase de análisis estadístico. Análisis estratificado (se dividen los datos globales en dos grupos, según la presencia o no del factor de confusión) y análisis multivariante."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 3.1",
+          "texto": "Todo FC debe cumplir tres condiciones: • Ser un factor de riesgo para la enfermedad. • Estar asociado con la exposición. • No ser un paso intermedio entre la exposición y la enfermedad."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: el tabaco se asocia con el café y causa el cáncer; al ajustar, la asociación desaparece.",
-        "No: la asociación desaparece al ajustar por un factor desigualmente distribuido: es confusión.",
-        "No: en la interacción el efecto cambia según un tercer factor; no desaparece al ajustar.",
-        "No: la asociación desaparece al ajustar por tabaquismo: es confusión."
+        "Correcta: el tabaco se asocia con el café y es factor de riesgo del cáncer; al controlarlo, la asociación desaparece.",
+        "No: la clasificación no diferencial acerca la medida de asociación a 1; no crea una asociación que se va al ajustar por tabaco.",
+        "No: es recordar más los antecedentes por estar enfermo; no explica que la asociación desaparezca al ajustar por tabaquismo.",
+        "No: el error aleatorio se reduce aumentando la muestra; aquí la asociación desaparece al controlar un tercer factor."
       ]
     },
     {
@@ -237,27 +361,49 @@ MP_CONTENIDO.agregar({
       "src": "cto_ep",
       "vignette": "Después de un almuerzo comunitario, varias personas presentan vómito y diarrea en las 6 horas siguientes. De <span class='hy'>120 que comieron ensalada de papa, 60 enfermaron</span>; de <span class='hy'>80 que no la comieron, 4 enfermaron</span>. Con el pollo, enfermaron 30 de 100 que lo comieron y 34 de 100 que no. ¿Cuál es el alimento sospechoso y su riesgo relativo?",
       "options": [
+        "Pollo, RR ≈ 1,1",
+        "Ensalada de papa, RR = 15",
         "Pollo, RR ≈ 0,9",
-        "No se puede calcular: falta un grupo control",
-        "Ensalada de papa, RR = 2",
         "Ensalada de papa, RR = 10"
       ],
       "correct": 3,
-      "whyCorrect": "Tasa de ataque en quienes comieron ensalada: 60/120 = 50 %; en quienes no: 4/80 = 5 %. RR = 50 / 5 = 10. Con el pollo, 30 % frente a 34 %: RR ≈ 0,9, sin asociación. En un brote con población definida se comparan tasas de ataque (un estudio de cohorte retrospectivo).",
-      "pearl": "Tasa de ataque = enfermos / expuestos. El alimento sospechoso es el que tiene alta tasa de ataque en los expuestos, baja en los no expuestos y la mayoría de los casos entre quienes lo comieron.",
-      "trap": "Elegir el alimento con más enfermos en números absolutos sin comparar con quienes no lo comieron.",
+      "whyCorrect": "Riesgo de enfermar entre quienes comieron ensalada: 60/120 = 50 %; entre quienes no: 4/80 = 5 %. RR = 50 / 5 = 10. Con el pollo, 30 % frente a 34 %: RR ≈ 0,9. Se agrupa por exposición (qué comió cada uno) y se compara la frecuencia de enfermedad, como en una cohorte histórica.",
+      "pearl": "Riesgo relativo = riesgo en expuestos / riesgo en no expuestos. Mayor que 1 indica factor de riesgo.",
+      "trap": "Elegir el alimento por el número de enfermos, sin comparar con quienes no lo comieron.",
       "cita": [
         {
           "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
           "texto": "El riesgo relativo (RR) es la medida de asociación en los estudios de cohortes."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Riesgo relativo (RR). Es el cociente entre el riesgo de sufrir un determinado evento en el grupo expuesto a un determinado tratamiento y el de sufrir el mismo evento en el grupo control (no expuesto al tratamiento)."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.2",
+          "texto": "RR > 1: factor de riesgo (FR)."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 4.3",
+          "texto": "En esta variante de el estudio de cohortes, el investigador identifica, mediante registros, una cohorte expuesta en el pasado a un factor de riesgo, y otra cohorte no expuesta. Mediante dichos registros (p. ej., historias clínicas) sigue la evolución de ambas cohortes, comparando los resultados."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: con el pollo, 30 % frente a 34 %: RR ≈ 0,9, sin asociación.",
-        "No: el grupo de comparación son quienes no comieron el alimento.",
-        "No: 50 % frente a 5 % da un RR de 10, no de 2.",
-        "Correcta: tasa de ataque de 60/120 = 50 % frente a 4/80 = 5 %: RR = 10."
+        "No: 1,1 sale de invertir la razón del pollo (34/30); con 30 % frente a 34 %, el RR es 0,9.",
+        "No: 15 sale de dividir los enfermos (60/4) sin tener en cuenta cuántos comieron y cuántos no.",
+        "No: ese es el RR del pollo, pero 0,9 no indica riesgo aumentado.",
+        "Correcta: enfermaron 60/120 = 50 % de quienes la comieron y 4/80 = 5 % de quienes no: RR = 10."
+      ],
+      "calculo": [
+        "60 / 120 = 0,5",
+        "0,5 * 100 = 50",
+        "4 / 80 = 0,05",
+        "0,05 * 100 = 5",
+        "30 / 34 = 0,9",
+        "50 / 5 = 10",
+        "34 / 30 = 1,1",
+        "60 / 4 = 15"
       ]
     },
     {
@@ -265,34 +411,34 @@ MP_CONTENIDO.agregar({
       "tipo": "critica",
       "topic": "Epidemiología · Incidencia y prevalencia",
       "difficulty": "residencia",
-      "src": "gordis",
+      "src": "cto_ep",
       "vignette": "Se introduce un tratamiento que <span class='hy'>prolonga la supervivencia</span> de los pacientes con una enfermedad crónica, pero <span class='hy'>no la cura</span>. El número de casos nuevos por año se mantiene igual. ¿Qué ocurrirá con la incidencia y la prevalencia en los próximos años?",
       "options": [
         "Incidencia igual y prevalencia mayor",
         "Incidencia mayor y prevalencia igual",
-        "Las dos disminuyen",
+        "Incidencia igual y prevalencia menor",
         "Incidencia menor y prevalencia menor"
       ],
       "correct": 0,
-      "whyCorrect": "La incidencia mide casos nuevos y no cambia. La prevalencia depende de la incidencia y de la duración de la enfermedad (P ≈ I × D): si los pacientes viven más sin curarse, se acumulan y la prevalencia sube.",
-      "pearl": "P ≈ I × D. Aumentan la prevalencia: más casos nuevos o más duración (tratamientos que no curan, mejor supervivencia). La disminuyen: curación o muerte rápida.",
-      "trap": "Pensar que un mejor tratamiento siempre baja la prevalencia: solo lo hace si cura.",
+      "whyCorrect": "La incidencia cuenta los casos nuevos y no cambia. La prevalencia cuenta todos los casos, antiguos y nuevos, y es más alta cuanto mayores son la incidencia y la duración: si los enfermos viven más sin curarse, se acumulan.",
+      "pearl": "Prevalencia: todos los casos en un momento dado. Incidencia: casos nuevos en un periodo. La prevalencia sube con la incidencia y con la duración.",
+      "trap": "Pensar que un mejor tratamiento siempre baja la prevalencia: si no cura y alarga la vida, la sube.",
       "cita": [
         {
-          "donde": "Gordis Epidemiology 7ª ed., cap. 3 (pp. 43–66), «Relationship between incidence and prevalence»",
-          "texto": "in a steady-state situation, in which the rates are not changing, and in-migration equals out-migration in the populations being examined, and when the prevalence is not too high, the following equation applies: Prevalence = Incidence × Duration of Disease"
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.1",
+          "texto": "Prevalencia (P). Es el número total de casos entre el total de la población. No hace distinción entre casos antiguos y casos nuevos y describe la situación en un momento determinado del tiempo. Su valor es más alto a mayor incidencia y duración de la enfermedad"
         },
         {
-          "donde": "Gordis Epidemiology 7ª ed., cap. 3 (pp. 43–66), «Relationship between incidence and prevalence»",
-          "texto": "there is a higher prevalence in Hitown people than in Lotown people, not because the risk of disease is higher in Hitown people, but because affected Hitown people survive longer; the prevalence of disease (incidence × duration) is therefore higher in Hitown people than in Lotown people."
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.1",
+          "texto": "Incidencia acumulada (IA). Se define como el número de casos nuevos de una enfermedad que se producen en un período de tiempo."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: los casos nuevos no cambian y, al vivir más sin curarse, la prevalencia sube (P ≈ I × D).",
-        "No: la incidencia no cambia: los casos nuevos son los mismos.",
-        "No: el tratamiento no cura; los pacientes se acumulan y la prevalencia sube.",
-        "No: los casos nuevos no cambian y la duración aumenta: la prevalencia sube."
+        "Correcta: los casos nuevos no cambian y, como los enfermos viven más sin curarse, la enfermedad dura más y la prevalencia sube.",
+        "No: los casos nuevos son los mismos; lo que crece es el número total de enfermos.",
+        "No: la prevalencia bajaría si la enfermedad durara menos; aquí dura más.",
+        "No: los casos nuevos no cambian y, como la enfermedad dura más, la prevalencia no baja sino que sube."
       ]
     },
     {
@@ -303,27 +449,46 @@ MP_CONTENIDO.agregar({
       "src": "cto_ep",
       "vignette": "Un ensayo clínico con <span class='hy'>80 pacientes</span> compara dos analgésicos y no encuentra diferencia significativa en el dolor (p = 0,30). Los autores reconocen que el estudio tenía un <span class='hy'>poder estadístico de 40 %</span> para detectar la diferencia que consideraban importante. ¿Cuál es la conclusión correcta?",
       "options": [
-        "Los dos analgésicos son igual de eficaces para el dolor",
-        "El nuevo analgésico es inferior al de comparación",
-        "No se puede concluir que sean iguales: alto riesgo de error tipo II",
-        "Hubo un error tipo I porque el valor de p fue mayor de 0,05 en la comparación"
+        "Se puede asumir que los dos son igual de eficaces",
+        "Se puede dar por probada la no inferioridad",
+        "Puede haberse cometido un error de tipo II",
+        "Puede haberse cometido un error de tipo I"
       ],
       "correct": 2,
-      "whyCorrect": "Con poder de 40 %, el estudio tenía 60 % de probabilidad de no detectar una diferencia real (error tipo II, β). Un resultado no significativo en un estudio con poco poder no demuestra equivalencia: la ausencia de evidencia no es evidencia de ausencia.",
-      "pearl": "Error tipo I (α): encontrar una diferencia que no existe. Error tipo II (β): no encontrar una que sí existe. Poder = 1 − β; se busca ≥ 80 %.",
+      "whyCorrect": "El poder es 1 − β. Con un poder de 40 %, β es 60 %: si la diferencia existe, lo más probable era no detectarla. Con p > 0,05 no hay evidencia suficiente de que sean distintos, y eso no demuestra que sean iguales.",
+      "pearl": "Error tipo I (α): dar por significativo algo que no lo es. Error tipo II (β): no detectar una diferencia que sí existe. Poder = 1 − β, habitualmente 80 %.",
       "trap": "Concluir que los tratamientos son equivalentes porque p > 0,05.",
       "cita": [
         {
-          "donde": "Manual CTO 14.ª ed., Epidemiología y Estadística",
-          "texto": "Se denomina β a la probabilidad de cometer un error tipo II"
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 10.2",
+          "texto": "Error tipo II. Habitualmente del 20%. No se rechaza H0 y esta es falsa (no se aceptan las diferencias y sí las hay). Sería como un falso negativo: se da como no significativo algo que lo es. Se denomina β a la probabilidad de cometer un error tipo II"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 10.2",
+          "texto": "Poder o potencia del test. Habitualmente del 80%. Lo complementario del error β es la “potencia o poder estadístico de un test” (1 – β), que se define como la capacidad que tiene un test de detectar una diferencia cuando esta existe en realidad"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 10.2",
+          "texto": "Error tipo I. Habitualmente del 5%. Se rechaza H0 siendo cierta (se acepta que hay diferencias y, de hecho, no las hay). Es como un falso positivo: dar como significativo algo que no lo es."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 10.1",
+          "texto": "p > 0,05 → no existe suficiente evidencia como para decir que ambos tratamientos son distintos. Las diferencias pueden deberse al azar, con una probabilidad mayor al nivel de exigencia"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.3",
+          "texto": "Los ensayos de no-inferioridad intentan probar que la nueva terapia es igual, o si fuese peor que el tratamiento habitual, la diferencia entre ambos sería muy pequeña e inferior a delta."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: un resultado no significativo con poco poder no demuestra equivalencia.",
-        "No: un resultado no significativo tampoco demuestra inferioridad.",
-        "Correcta: con poder de 40 %, había 60 % de probabilidad de no detectar una diferencia real.",
-        "No: el error tipo I es encontrar una diferencia que no existe; aquí no se encontró ninguna."
+        "No: una p mayor de 0,05 dice que falta evidencia de diferencia, no que sean iguales.",
+        "No: la no inferioridad se prueba con un ensayo diseñado para ello, con un margen delta; un resultado no significativo no la demuestra.",
+        "Correcta: con poder de 40 %, había 60 % de probabilidad de no detectar una diferencia que sí existiera.",
+        "No: el error tipo I es dar por significativa una diferencia que no existe; aquí ninguna se dio por significativa."
+      ],
+      "calculo": [
+        "100 - 40 = 60"
       ]
     },
     {
@@ -335,15 +500,15 @@ MP_CONTENIDO.agregar({
       "src": "udea_mi26",
       "vignette": "Un grupo publica un <span class='hy'>ensayo clínico aleatorizado</span> que compara una alerta de sepsis basada en inteligencia artificial frente al manejo convencional, con mortalidad como desenlace. ¿Qué guía de reporte corresponde a su informe de resultados?",
       "options": [
-        "STROBE",
+        "DECIDE-AI",
         "SPIRIT-AI",
         "PRISMA-AI",
         "CONSORT-AI"
       ],
       "correct": 3,
-      "whyCorrect": "Los informes de resultados de ensayos clínicos que evalúan una intervención con IA usan CONSORT-AI; sus protocolos usan SPIRIT-AI. PRISMA-AI es para revisiones sistemáticas y metaanálisis sobre IA, y STROBE para estudios observacionales.",
-      "pearl": "Guías de reporte por diseño: ECA → CONSORT (protocolo: SPIRIT); observacional → STROBE; revisión sistemática → PRISMA. Con IA, sus extensiones «-AI».",
-      "trap": "Confundir la guía del protocolo (SPIRIT) con la del informe de resultados (CONSORT).",
+      "whyCorrect": "En un ensayo aleatorizado que evalúa una intervención con IA, el protocolo se escribe con SPIRIT-AI y el informe de resultados con CONSORT-AI.",
+      "pearl": "Según la fase: estudios clínicos iniciales, DECIDE-AI; protocolo del ensayo, SPIRIT-AI; resultados, CONSORT-AI; revisiones sistemáticas, PRISMA-AI.",
+      "trap": "Confundir la guía del protocolo (SPIRIT-AI) con la del informe de resultados (CONSORT-AI).",
       "cita": [
         {
           "donde": "Manual de lectura crítica de artículos científicos con inteligencia artificial en medicina interna",
@@ -352,14 +517,18 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Manual de lectura crítica de artículos científicos con inteligencia artificial en medicina interna",
           "texto": "PRISMA-AI (15), diseñada para estandarizar las revisiones sistemáticas y metaanálisis que evalúan intervenciones basadas en IA"
+        },
+        {
+          "donde": "Manual de lectura crítica de artículos científicos con inteligencia artificial en medicina interna",
+          "texto": "Seguridad y utilidad a pequeña escala: Es la transición al entorno clínico real. El estándar DECIDE-AI (5) guía estos estudios prospectivos o pseudoexperimentales, enfocados no solo en la precisión, sino en la utilidad clínica inicial y la seguridad del paciente"
         }
       ],
-      "verificado": "2026-11-21",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: STROBE es para estudios observacionales.",
-        "No: SPIRIT-AI es para los protocolos, no para el informe de resultados.",
-        "No: PRISMA-AI es para revisiones sistemáticas y metaanálisis.",
-        "Correcta: informe de resultados de un ensayo aleatorizado con IA: CONSORT-AI."
+        "No: DECIDE-AI guía los estudios clínicos iniciales, a pequeña escala, de utilidad y seguridad.",
+        "No: SPIRIT-AI es para los protocolos de los ensayos, no para el informe de resultados.",
+        "No: PRISMA-AI es para revisiones sistemáticas y metaanálisis de intervenciones con IA.",
+        "Correcta: el informe de resultados de un ensayo aleatorizado con IA sigue CONSORT-AI."
       ]
     },
     {
@@ -640,29 +809,45 @@ MP_CONTENIDO.agregar({
       "topic": "Salud pública · Mama: tamizaje de cáncer",
       "difficulty": "basica",
       "src": "res3280",
-      "vignette": "Mujer de 52 años, sin antecedentes familiares, en el control de promoción y mantenimiento. ¿Qué tamizaje de mama le corresponde?",
+      "vignette": "Mujer de 52 años, sin antecedentes familiares, en el control de promoción y mantenimiento. Según la ruta colombiana, ¿qué tamizaje de mama le corresponde?",
       "options": [
         "Ecografía mamaria cada año desde los 40 años",
         "Mamografía cada 2 años hasta los 69",
         "Mamografía cada año desde los 40 años de edad",
-        "Solo autoexamen mensual y consulta si nota una masa"
+        "Examen clínico anual y mamografía si el examen es anormal"
       ],
       "correct": 1,
       "whyCorrect": "La ruta de promoción y mantenimiento indica examen clínico de la mama cada año desde los 40 y mamografía de 2 proyecciones cada 2 años entre los 50 y 69 años. Con BI-RADS 1 o 2, se sigue el mismo esquema.",
-      "pearl": "BI-RADS 3: adelantar el seguimiento según la ruta de cáncer de mama. BI-RADS 4 o 5: búsqueda activa y confirmación diagnóstica.",
-      "trap": "Usar la ecografía como tamizaje poblacional.",
+      "pearl": "BI-RADS 3: adelantar el seguimiento según la ruta de cáncer de mama. BI-RADS 4 o 5: búsqueda activa y entrega prioritaria del resultado para ordenar biopsia.",
+      "trap": "Usar la ecografía como tamizaje: la ruta la menciona como examen complementario cuando el examen clínico es anormal.",
       "cita": [
         {
           "donde": "Resolución 3280 de 2018 · Tamización de cáncer de mama",
           "texto": "Mujeres a partir de los 40 años: Examen clínico de la mama cada año. Mujeres de 50 a 69 años: Mamografía de 2 proyecciones cada 2 años."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 10.6",
+          "texto": "Ante resultados NORMALES de la mamografía (BI-RADS 1 Y 2) continuar esquema de tamización cada 2 años hasta los 69 años."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 10.6",
+          "texto": "Ante resultados de mamografía BI-RADS 3 adelantar las intervenciones diagnósticas o de seguimiento en concordancia con lo definido en la Ruta Integral de Atención en salud para la población con riesgo o presencia de cáncer – cáncer de mama."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 10.6",
+          "texto": "En caso de resultados ANORMALES (BI-RADS 4A, 4B, 4C y 5): realizar búsqueda activa de las mujeres y asignar con carácter prioritario la cita de entrega de resultados con profesional de medicina general o enfermería entrenado quien deberá emitir … orden para biopsia"
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 10.9",
+          "texto": "solicitar exámenes complementarios (ecografía de seno y/o mamografía) cuando el examen clínico sea anormal."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: el tamizaje es la mamografía cada 2 años de los 50 a los 69, no la ecografía.",
         "Correcta: mamografía de 2 proyecciones cada 2 años entre los 50 y los 69 años.",
         "No: desde los 40 va el examen clínico anual; la mamografía es cada 2 años de 50 a 69.",
-        "No: le corresponden examen clínico anual y mamografía cada 2 años."
+        "No: entre los 50 y los 69 años la mamografía de tamizaje se hace cada 2 años aunque el examen clínico sea normal."
       ]
     },
     {
@@ -671,29 +856,37 @@ MP_CONTENIDO.agregar({
       "topic": "Salud pública · Colon: tamizaje de cáncer colorrectal",
       "difficulty": "basica",
       "src": "res3280",
-      "vignette": "Hombre de 55 años, sin antecedentes familiares ni síntomas. Nunca se ha tamizado para cáncer colorrectal y en su municipio no hay colonoscopia disponible. ¿Qué le ordenas?",
+      "vignette": "Hombre de 55 años, sin antecedentes familiares ni síntomas. Nunca se ha tamizado para cáncer colorrectal y en su municipio no hay colonoscopia disponible. Según la ruta colombiana, ¿qué le ordenas?",
       "options": [
         "Sangre oculta inmunoquímica cada 2 años",
-        "Colonoscopia cada 10 años, remitiéndolo a otro municipio",
-        "Antígeno carcinoembrionario anual como tamizaje",
-        "Nada hasta que tenga sangrado o cambio del hábito"
+        "Colonoscopia cada 10 años",
+        "Sangre oculta inmunoquímica cada año",
+        "Sigmoidoscopia flexible cada 5 años"
       ],
       "correct": 0,
       "whyCorrect": "Desde los 50 años, el tamizaje es sangre oculta en materia fecal inmunoquímica cada dos años, o colonoscopia cada diez años si está disponible. Quien tiene factores de riesgo pasa a la ruta de cáncer de colon.",
-      "pearl": "Sangre oculta positiva → colonoscopia.",
-      "trap": "Pedir antígeno carcinoembrionario como tamizaje: no sirve para eso.",
+      "pearl": "Con sangre oculta positiva, la ruta pide gestionar de forma prioritaria la colonoscopia, la biopsia o la consulta con el especialista.",
+      "trap": "Repetir la sangre oculta cada año: en la ruta la frecuencia es cada dos años.",
       "cita": [
         {
           "donde": "Resolución 3280 de 2018 · Tamización de cáncer de colon y recto",
           "texto": "Hombres y mujeres iguales o mayores a 50 años: sangre oculta en materia fecal inmunoquímica cada dos años o colonoscopia cada diez años cuando esta se encuentre disponible."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 12.4",
+          "texto": "Ante la presencia de factores de riesgo en el individuo, este debe ser derivado a la ruta integral de atención en salud para la población con riesgo o presencia de cáncer – cáncer de colon"
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 12.4.2",
+          "texto": "Con resultados positivos se los comunicará al paciente y gestionará la realización de la colonoscopia, biopsia o consulta con especialista indicado en forma prioritaria"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "Correcta: sin colonoscopia disponible, sangre oculta inmunoquímica cada 2 años desde los 50.",
-        "No: si no hay colonoscopia disponible el tamizaje se hace con sangre oculta inmunoquímica cada 2 años.",
-        "No: el antígeno carcinoembrionario no sirve como tamizaje.",
-        "No: desde los 50 años se tamiza sin esperar síntomas."
+        "No: la colonoscopia cada 10 años es la alternativa cuando está disponible, y en su municipio no la hay.",
+        "No: la frecuencia de la sangre oculta inmunoquímica en la ruta es cada 2 años.",
+        "No: la ruta define sangre oculta inmunoquímica o colonoscopia."
       ]
     },
     {
@@ -704,27 +897,35 @@ MP_CONTENIDO.agregar({
       "src": "res3280",
       "vignette": "Hombre de 44 años cuyo <span class='hy'>padre tuvo cáncer de próstata</span>. Pregunta si debe tamizarse. ¿Qué le respondes según la ruta?",
       "options": [
-        "No: el tamizaje empieza a los 50 años para todos los hombres",
-        "Sí: tacto rectal desde los 40 por su antecedente",
-        "Solo PSA anual desde ya, sin tacto rectal",
-        "Biopsia de próstata por el antecedente familiar"
+        "No: se empieza a los 50 años",
+        "Sí: con tacto rectal, por ser mayor de 40",
+        "No: se empieza a los 45 años",
+        "Sí: con ecografía transrectal, por ser mayor de 40"
       ],
       "correct": 1,
-      "whyCorrect": "Entre los 50 y 75 años se hace tacto rectal y antígeno prostático cada 5 años, con decisión informada. Con factores de riesgo (antecedente familiar o raza negra) el tacto rectal se ofrece desde los 40 años.",
+      "whyCorrect": "Entre los 50 y 75 años se hace tacto rectal y antígeno prostático cada 5 años, con decisión informada. Con factores de riesgo (antecedente familiar o raza negra) el tacto rectal se ofrece en mayores de 40 años. El antígeno prostático también se solicita en los hombres susceptibles de tamización.",
       "pearl": "PSA y tacto rectal cada 5 años, previa explicación de riesgos y beneficios: decisión compartida.",
       "trap": "Esperar a los 50 años en un hombre con antecedente familiar.",
       "cita": [
         {
           "donde": "Resolución 3280 de 2018 · Tamización de cáncer de próstata",
           "texto": "Hombres entre 50 y 75 años: Examen clínico de la próstata (tacto rectal) cada cinco (5) años; o en mayores de 40 años con factores de riesgo (antecedentes familiares o que sean de raza negra)."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 11.6",
+          "texto": "Hombres entre 50 y 75 años: Antígeno prostático en sangre y la realización del tacto rectal por parte del profesional en medicina general entrenado, con una frecuencia de cada cinco (5) años y previa explicación de los potenciales riesgos y beneficios para el paciente, promoviendo una toma de decisiones concertada."
+        },
+        {
+          "donde": "Resolución 3280 de 2018, 11.6",
+          "texto": "En los hombres susceptibles de tamización, se debe solicitar el antígeno prostático específico (PSA)"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: con antecedente familiar, el tacto rectal se ofrece desde los 40 años.",
-        "Correcta: con antecedente familiar, tacto rectal desde los 40 años.",
-        "No: la ruta ofrece el tacto rectal desde los 40 a quien tiene factores de riesgo.",
-        "No: el tamizaje es el tacto rectal desde los 40, no la biopsia."
+        "No: con antecedente familiar, el tacto rectal se ofrece en mayores de 40 años.",
+        "Correcta: con factores de riesgo como el antecedente familiar, tacto rectal en mayores de 40 años.",
+        "No: la ruta no fija ese inicio; con antecedente familiar el tacto rectal se ofrece en mayores de 40 años.",
+        "No: la ruta tamiza con tacto rectal y antígeno prostático; no incluye la ecografía transrectal."
       ]
     },
     {
@@ -735,12 +936,12 @@ MP_CONTENIDO.agregar({
       "src": "nejm_cdt26",
       "vignette": "En un ensayo con 558 pacientes con TEP de riesgo intermedio-alto, el desenlace compuesto a 7 días (muerte, recurrencia o descompensación) ocurrió en 0,7 % con trombólisis por catéter más anticoagulación y en 6,8 % con anticoagulación sola. ¿Cuántos hay que tratar para evitar un evento?",
       "options": [
-        "Unos 2, porque el riesgo relativo es 0,10",
+        "Unos 6",
+        "Unos 10",
         "Unos 16",
-        "Unos 61",
-        "Unos 147"
+        "Unos 143"
       ],
-      "correct": 1,
+      "correct": 2,
       "whyCorrect": "La reducción absoluta es 6,8 − 0,7 = 6,1 puntos: NNT = 100 / 6,1 ≈ 16. El RR de 0,10 es relativo. La diferencia se debió sobre todo a menos descompensación o colapso cardiorrespiratorio; el sangrado clínicamente relevante fue parecido (4,6 % frente a 5,0 %).",
       "pearl": "NNT = 100 / reducción absoluta en puntos. Mira qué componente del desenlace compuesto explica el efecto.",
       "trap": "Calcular el NNT con el riesgo relativo, o creer que el compuesto bajó por menos muertes.",
@@ -752,14 +953,25 @@ MP_CONTENIDO.agregar({
         {
           "donde": "NEJM 2026, trombólisis por catéter en TEP de riesgo intermedio-alto",
           "texto": "By day 7, clinically relevant bleeding had occurred in 13 patients (4.6%) in the thrombolysis group and in 14 patients (5.0%) in the standard-care group (P = 0.85)"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Número necesario de pacientes a tratar (NNT). Se obtiene como el inverso de la RAR multiplicado por 100, y es el número de pacientes que se deben tratar para prevenir un suceso indeseable adicional.",
+          "fuente": "cto_ep"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: el NNT se calcula con la diferencia absoluta (6,1 puntos), no con el riesgo relativo.",
+        "No: 6,1 es la diferencia absoluta en puntos; el NNT es 100 dividido por ella.",
+        "No: 10 sale de invertir el riesgo relativo (1/0,10); el NNT usa la diferencia absoluta.",
         "Correcta: 6,8 − 0,7 = 6,1 puntos; 100 / 6,1 ≈ 16.",
-        "No: el NNT es 100 / 6,1 ≈ 16.",
-        "No: el NNT es 100 / 6,1 ≈ 16."
+        "No: 143 sale de dividir 100 por el riesgo de un solo grupo (0,7 %) y no por la diferencia."
+      ],
+      "calculo": [
+        "6,8 - 0,7 = 6,1",
+        "1 / 0,10 = 10",
+        "100 / 6,1 = 16",
+        "100 / 0,7 = 143"
       ]
     },
     {
@@ -768,17 +980,17 @@ MP_CONTENIDO.agregar({
       "topic": "Lectura crítica · Diseño factorial (PITSTOP)",
       "difficulty": "residencia",
       "src": "jama_pitstop_ab26",
-      "vignette": "PITSTOP asignó a pacientes con sospecha de sepsis en la ambulancia a ceftriaxona o placebo y, además, a líquidos liberales o usuales; cada comparación se reportó por separado. ¿Qué diseño es?",
+      "vignette": "PITSTOP asignó al azar a pacientes con sospecha de sepsis en la ambulancia a ceftriaxona o placebo y, a quienes tenían acceso venoso, también a líquidos liberales o usuales; cada comparación se reportó por separado. ¿Qué diseño es?",
       "options": [
-        "Ensayo cruzado: cada paciente recibió ambos tratamientos",
-        "Estudio de cohorte con dos exposiciones",
-        "Factorial 2 × 2: dos intervenciones a la vez",
-        "Ensayo por conglomerados de ambulancias"
+        "Ensayo cruzado",
+        "Cohorte con dos exposiciones",
+        "Ensayo factorial 2 × 2",
+        "Ensayo por conglomerados"
       ],
       "correct": 2,
-      "whyCorrect": "Es un ensayo factorial 2 × 2: cada paciente se aleatoriza en dos comparaciones independientes (ceftriaxona o placebo, y líquidos liberales o usuales), lo que permite responder dos preguntas con los mismos participantes. Cada resultado se reporta por separado.",
-      "pearl": "Factorial 2 × 2: dos aleatorizaciones independientes en los mismos pacientes; dos preguntas en un ensayo.",
-      "trap": "Confundirlo con un ensayo cruzado, en el que cada paciente recibe ambos tratamientos en periodos distintos.",
+      "whyCorrect": "Es un ensayo factorial 2 × 2: en la misma muestra se aleatorizan dos comparaciones (ceftriaxona o placebo y, en quienes tenían acceso venoso, líquidos liberales o usuales), lo que permite responder dos preguntas. Cada una se reporta por separado.",
+      "pearl": "Factorial 2 × 2: dos tratamientos evaluados a la vez en la misma muestra, con asignación aleatoria; dos preguntas en un ensayo.",
+      "trap": "Confundirlo con un ensayo cruzado, en el que un mismo paciente recibe los dos tratamientos en momentos distintos.",
       "cita": [
         {
           "donde": "JAMA 2026, PITSTOP-Antibiotics",
@@ -787,14 +999,28 @@ MP_CONTENIDO.agregar({
         {
           "donde": "JAMA 2026, PITSTOP-Antibiotics",
           "texto": "Patients were randomized to receive 1 g of intramuscular ceftriaxone or placebo (and to receive liberal fluids vs usual fluids; reported separately) during prehospital care in the ambulance."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.3",
+          "texto": "En ese tipo de diseño se evalúan simultáneamente dos tratamientos distintos en una misma muestra de sujetos, asignándose aleatoriamente los sujetos a uno de los cuatro grupos posibles",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.3",
+          "texto": "Consiste en que un mismo paciente va a recibir los dos tratamientos objeto de comparación en dos momentos distintos",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "PITSTOP, Introduction",
+          "texto": "The trial also evaluated prehospital treatment with liberal intravenous fluids compared with usual fluid resuscitation among those with intravenous access."
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: no recibió cada uno ambos tratamientos; se aleatorizó en dos comparaciones independientes.",
+        "No: en el cruzado un mismo paciente recibe los dos tratamientos comparados en momentos distintos; aquí no hay periodos sucesivos.",
         "No: es un ensayo aleatorizado, no una cohorte.",
-        "Correcta: factorial 2 × 2, dos aleatorizaciones independientes en los mismos pacientes.",
-        "No: es un ensayo factorial 2 × 2 con aleatorización de pacientes."
+        "Correcta: en el diseño factorial se evalúan a la vez dos tratamientos en la misma muestra, asignados al azar.",
+        "No: se aleatorizaron pacientes, no ambulancias ni servicios."
       ]
     },
     {
@@ -803,15 +1029,15 @@ MP_CONTENIDO.agregar({
       "topic": "Lectura crítica · Antibiótico en la ambulancia (PITSTOP)",
       "difficulty": "dificil",
       "src": "jama_pitstop_ab26",
-      "vignette": "En PITSTOP, la ceftriaxona en la ambulancia frente a placebo tuvo una mortalidad hospitalaria de 18,0 % frente a 18,4 % (RR 0,97; IC 95 % 0,81 a 1,17). Casi todos recibieron antibiótico en urgencias unas 4 horas después. ¿Qué concluyes?",
+      "vignette": "En PITSTOP, la ceftriaxona en la ambulancia frente a placebo tuvo una mortalidad hospitalaria de 18,0 % frente a 18,4 % (RR 0,97; IC 95 % 0,81 a 1,17). La mayoría recibió antibiótico en el hospital, en promedio unas 4 horas después de la llegada del paramédico. ¿Qué concluyes?",
       "options": [
-        "Adelantarlo no bajó la mortalidad",
+        "Que adelantarlo no redujo la mortalidad",
         "Que el antibiótico no sirve en la sepsis",
         "Que la ceftriaxona reduce la mortalidad un 3 %",
         "Que el estudio demostró que son equivalentes"
       ],
       "correct": 0,
-      "whyCorrect": "El IC 95 % incluye 1: no hubo diferencia significativa. Como más del 92 % de ambos grupos recibió antibiótico en el hospital, lo que se evaluó fue adelantarlo a la ambulancia frente a darlo en urgencias, no dar o no dar antibiótico. Un resultado no significativo tampoco demuestra equivalencia.",
+      "whyCorrect": "El IC 95 % incluye 1: no hubo diferencia significativa. Como recibieron antibiótico en el hospital el 92,5 % y el 92,2 % de quienes tenían ese dato en cada grupo, lo que se evaluó fue adelantarlo a la ambulancia frente a darlo en urgencias, no dar o no dar antibiótico. Un resultado no significativo tampoco demuestra equivalencia.",
       "pearl": "Pregunta siempre qué recibió el grupo control: aquí también recibió antibiótico, solo más tarde.",
       "trap": "Concluir que el antibiótico no sirve en la sepsis.",
       "cita": [
@@ -821,19 +1047,34 @@ MP_CONTENIDO.agregar({
         },
         {
           "donde": "JAMA 2026, PITSTOP-Antibiotics",
-          "texto": "Most patients (735 of 795 [92.5%] in the ceftriaxone group and 730 of 792 [92.2%] in placebo group) were treated with antibiotics in the hospital"
+          "texto": "earlier treatment with antibiotics in the ambulance did not reduce mortality compared with usual care provided in the emergency department."
         },
         {
-          "donde": "JAMA 2026, PITSTOP-Antibiotics",
-          "texto": "earlier treatment with antibiotics in the ambulance did not reduce mortality compared with usual care provided in the emergency department."
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 10.1",
+          "texto": "no existe suficiente evidencia como para decir que ambos tratamientos son distintos. Las diferencias pueden deberse al azar, con una probabilidad mayor al nivel de exigencia. No se rechaza H0",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "PITSTOP-Antibiotics, resultados",
+          "texto": "Most patients (735 of 795 [92.5%] in the ceftriaxone group and 730 of 792 [92.2%] in placebo group) were treated with antibiotics in the hospital after a mean (SD) of 247.3 (207.7) minutes after paramedic arrival among patients in the ceftriaxone group and 252.8 (218.0) minutes among the placebo group."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.2",
+          "texto": "Los intervalos de confianza no son significativos si se incluyen en valor nulo, que en el caso de las medidas de asociación es el 1",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.3",
+          "texto": "se demostrará la igualdad siempre y cuando ese intervalo de confianza de la diferencia entre tratamientos esté totalmente incluido dentro del margen delta",
+          "fuente": "cto_ep"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "Correcta: darlo antes, en la ambulancia, no bajó la mortalidad frente a darlo en urgencias.",
         "No: el grupo control también recibió antibiótico en urgencias; se evaluó adelantarlo.",
         "No: el IC 95 % incluye 1; la diferencia no es significativa.",
-        "No: un resultado no significativo no demuestra equivalencia."
+        "No: la equivalencia exige que el intervalo de la diferencia quede dentro de un margen delta; un resultado no significativo no la demuestra."
       ]
     },
     {
@@ -850,8 +1091,8 @@ MP_CONTENIDO.agregar({
         "Unos 60"
       ],
       "correct": 1,
-      "whyCorrect": "NNT = 100 / 13,3 ≈ 7,5: unos 8. El intervalo no incluye 0, así que la diferencia es significativa. Fue un ensayo abierto con evaluación ciega del desenlace; la transformación hemorrágica también fue menor.",
-      "pearl": "Con diferencia absoluta: NNT = 100 / diferencia en puntos. Con diferencias, el valor nulo es 0.",
+      "whyCorrect": "NNT = 100 / 13,3 ≈ 7,5: unos 8. El intervalo no incluye 0, así que la diferencia es significativa. Fue un ensayo abierto con evaluación ciega del desenlace; la transformación hemorrágica también fue menor. La diferencia publicada (13,3) no coincide con la resta de los porcentajes (12,9); con ambas el NNT es de unos 8. El ensayo se detuvo antes de tiempo por falta de financiación y sus autores piden tomar los resultados como generadores de hipótesis, no como cambio de la práctica.",
+      "pearl": "Con diferencia absoluta: NNT = 100 / diferencia en puntos. En las diferencias, el valor nulo es 0.",
       "trap": "Usar el porcentaje de un grupo en vez de la diferencia entre grupos.",
       "cita": [
         {
@@ -861,14 +1102,41 @@ MP_CONTENIDO.agregar({
         {
           "donde": "JAMA Neurology 2026, ensayo HOPE",
           "texto": "investigator-initiated, multicenter, prospective, randomized, open-label clinical trial with blinded end point assessment"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 5.2",
+          "texto": "Número necesario de pacientes a tratar (NNT). Se obtiene como el inverso de la RAR multiplicado por 100, y es el número de pacientes que se deben tratar para prevenir un suceso indeseable adicional.",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.3",
+          "texto": "Los intervalos de confianza no son significativos si incluyen el valor nulo, que en el caso de las medidas de impacto es el 0.",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "Camps-Renom P y cols., JAMA Neurol 2026, resultados",
+          "texto": "The rate of hemorrhagic transformation at 24 hours was lower in the intervention group (48 of 215 participants [22.3%]) compared with the control group (71 of 225 participants [31.6%])"
+        },
+        {
+          "donde": "HOPE, Results",
+          "texto": "The trial was stopped early due to the lack of ongoing funding."
+        },
+        {
+          "donde": "HOPE, Limitations",
+          "texto": "the findings should be interpreted as hypothesis generating rather than practice changing"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: NNT = 100 / 13,3 ≈ 8.",
+        "No: 2 sale de dividir 100 por el 60 % de un grupo; el NNT usa la diferencia (13,3).",
         "Correcta: 100 / 13,3 ≈ 7,5, es decir, unos 8.",
         "No: 13,3 es la diferencia absoluta; el NNT es 100 / 13,3 ≈ 8.",
         "No: 60 % es el resultado de un grupo; el NNT sale de la diferencia (13,3)."
+      ],
+      "calculo": [
+        "100 / 13,3 = 7,5",
+        "60,0 - 47,1 = 12,9",
+        "100 / 12,9 = 7,8"
       ]
     },
     {
@@ -880,7 +1148,7 @@ MP_CONTENIDO.agregar({
       "vignette": "En un metaanálisis con datos individuales, bajar 5 mmHg la presión sistólica redujo los eventos cardiovasculares con HR 0,90 sin variar entre deciles de riesgo. El NNT a 5 años fue 38 en el decil de mayor riesgo y 255 en el de menor riesgo. ¿Cómo se explica?",
       "options": [
         "El tratamiento funciona menos en los de bajo riesgo",
-        "Error estadístico: el NNT debería ser igual",
+        "La presión bajó más en los de mayor riesgo",
         "El NNT bajo indica más efectos adversos",
         "Igual efecto relativo, distinto beneficio absoluto"
       ],
@@ -896,12 +1164,22 @@ MP_CONTENIDO.agregar({
         {
           "donde": "NEJM 2026, BPLTTC",
           "texto": "The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255)."
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.3",
+          "texto": "El número de sujetos necesario para dañar (NND o, en inglés, NNH [numbers needed to harm]), se calcula de forma similar al NNT pero, a diferencia de este último, se emplea para conocer cuántos sujetos se deben tratar para que aparezca un efecto adverso.",
+          "fuente": "cto_ep"
+        },
+        {
+          "donde": "Manual CTO de Medicina y Cirugía, 14.ª ed., Epidemiología y Estadística, 2.3",
+          "texto": "A partir de los parámetros anteriores, puede calcularse el número de sujetos que deberían exponerse al factor preventivo o terapéutico para conseguir una curación, esto es, el número de sujetos necesario para tratar (NNT)",
+          "fuente": "cto_ep"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: el efecto relativo (HR 0,90) no varió entre deciles.",
-        "No: con igual efecto relativo y distinto riesgo basal, el NNT cambia.",
+        "No: el efecto se expresa por cada 5 mmHg de descenso en todos los deciles, así que compara el mismo descenso.",
         "No: el NNT mide beneficio (eventos evitados), no efectos adversos.",
         "Correcta: el mismo efecto relativo da menos beneficio absoluto cuando el riesgo basal es bajo."
       ]

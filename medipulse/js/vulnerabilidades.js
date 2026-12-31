@@ -85,7 +85,7 @@ function rendimiento(specs){
     add(tipo, k, r); add(esp, q.specialty, r); add(celda, q.specialty + "|" + k, r); n += r.n; ok += r.ok; });
   const general = {n, ok};
   // Casos que fallas una y otra vez (dos fallos o más) y que aún no dominas.
-  const repetidos = qs.filter(q => { const r = S.srs["q" + q.id]; return r && r.n - r.ok >= 2 && r.last !== 2; });
+  const repetidos = qs.filter(q => { const r = S.srs["q" + q.id]; return practicable(q) && r && r.n - r.ok >= 2 && r.last !== 2; });
   // Focos: tipo de pregunta en una especialidad, con al menos 3 respuestas y por debajo de lo esperado.
   const ref = Math.min(tasa(general), 0.75);
   const focos = Object.entries(celda).filter(([, x]) => x.n >= 3 && tasa(x) < ref).map(([k, x]) => ({spec: k.split("|")[0], tipo: k.split("|")[1], ...x}))

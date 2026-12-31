@@ -80,15 +80,34 @@ test("nada visible se apoya en una fuente de la que solo se leyó el resumen", (
 const AUDITADOS = Object.values(require("../tools/auditoria/auditados.json").bloques).flat();
 // Cifras sueltas; las que van pegadas a una letra (VEF1, PaCO2) son parte de un nombre.
 const cifras = t => (String(t).match(/(?<![\p{L}\d]|\d[.,])\d+(?:[.,]\d+)?/gu) || []).map(n => n.replace(",", ".").replace(/\.0+$/, ""));
+// Una cifra que sale de una cuenta se declara en «calculo» («100 / 2 = 50») y aquí se rehace: los operandos
+// tienen que estar en el enunciado, la cita, la respuesta o una cuenta anterior (o ser 1, 100 o 1000).
+function rehacerCuentas(q, hay) {
+  const malas = [];
+  for (const cuenta of q.calculo || []) {
+    const m = String(cuenta).match(/^([\d,.]+)( %)? ([-+*/]) ([\d,.]+) = ([\d,.]+)$/);
+    if (!m) { malas.push(cuenta); continue; }
+    const [, a, porCiento, op, b, r] = m, [na, nb, nr] = [a, b, r].map(x => cifras(x)[0]);
+    const x = Number(na) / (porCiento ? 100 : 1), y = Number(nb);
+    const real = op === "+" ? x + y : op === "-" ? x - y : op === "*" ? x * y : x / y;
+    const tolerancia = 0.5 * 10 ** -((nr.split(".")[1] || "").length) + 1e-9;
+    const respaldados = [na, nb].every(n => hay.has(n) || ["1", "100", "1000"].includes(n));
+    if (!respaldados || Math.abs(real - Number(nr)) > tolerancia) malas.push(cuenta);
+    else [na, nb, nr].forEach(n => hay.add(n));
+  }
+  return malas;
+}
 test("en los casos auditados, toda cifra de la explicación está en la cita, el enunciado o la opción", () => {
   const casos = visibles("casos").filter(q => AUDITADOS.includes(String(q.id)));
   expect(casos.map(q => String(q.id)).sort(), "un id auditado no existe o quedó pendiente").toEqual([...AUDITADOS].sort());
   const mal = casos.flatMap(q => {
     const base = [q.vignette, ...q.cita.map(c => c.texto)];
-    const faltan = (texto, ...opciones) => { const hay = new Set(cifras([...base, ...opciones].join(" "))); return cifras(texto).filter(n => !hay.has(n)); };
+    const calculadas = new Set(cifras([...base, q.options[q.correct]].join(" ")));
+    const malas = rehacerCuentas(q, calculadas);
+    const faltan = (texto, ...opciones) => { const hay = new Set([...calculadas, ...cifras(opciones.join(" "))]); return cifras(texto).filter(n => !hay.has(n)); };
     const sueltas = [...faltan([q.whyCorrect, q.pearl, q.trap].join(" "), q.options[q.correct]),
       ...(q.porOpcion || []).flatMap((t, i) => faltan(t, q.options[i], q.options[q.correct]))];
-    return sueltas.length ? [`${q.id}: ${[...new Set(sueltas)].join(" ")}`] : [];
+    return [...malas.map(c => `${q.id}: cuenta sin respaldo o mal hecha «${c}»`), ...(sueltas.length ? [`${q.id}: ${[...new Set(sueltas)].join(" ")}`] : [])];
   });
   expect(mal).toEqual([]);
   expect(casos.filter(q => !q.porOpcion).map(donde), "a un caso auditado le falta porOpcion").toEqual([]);

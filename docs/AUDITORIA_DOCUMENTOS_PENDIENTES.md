@@ -96,7 +96,6 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 
 | Documento | Casos | Por qué |
 |---|---|---|
-| Surviving Sepsis Campaign 2026 — https://doi.org/10.1097/CCM.0000000000007075 | mi-c497 a mi-c499, ped-c227 | No se consiguió ni resumen ni texto |
 | Pediatric and Adult Brain Death/Death by Neurologic Criteria, AAN 2023 — https://doi.org/10.1212/WNL.0000000000207740 | ped-c256 | Solo resumen; se quitaron las cifras discutidas |
 | AGA, reactivación de hepatitis B, 2025 — https://doi.org/10.1053/j.gastro.2024.11.008 | mi-c486 | Solo resumen |
 | ACG, hemorragia digestiva baja, 2023 — https://doi.org/10.14309/ajg.0000000000002130 | mi-c504, mi-c505 | Solo resumen; se quitó el punto de corte de Oakland |
@@ -106,13 +105,15 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 ## Para contrastar el bloque 6 (no bloquea la auditoría)
 
 Ya contrastados con el texto del Drive del usuario (31-12-2026): CHEST 2022, ESC/EACTS 2025, ERC 2025
-(circunstancias especiales), WAKE-UP, AcT, PAUSE y SENIOR-RITA. Siguen faltando:
+(circunstancias especiales), WAKE-UP, AcT, PAUSE, SENIOR-RITA, AHA/ASA 2026 de ACV agudo (mi-c528, mi-c529),
+ACC/AHA 2025 de síndrome coronario agudo (mi-c541; no trata aparte al anciano), Surviving Sepsis 2026 de adultos
+(mi-c497 a mi-c499; en lo leído no aborda sumar un aminoglucósido) y de niños (ped-c227). De AHA/ASA y de Surviving
+Sepsis de adultos se buscó en las primeras 80 páginas, que es lo que deja leer el conector con archivos de más de
+10 MB. Sigue faltando:
 
 | Documento | Casos | Por qué |
 |---|---|---|
-| 2026 AHA/ASA, ACV isquémico agudo — https://doi.org/10.1161/STR.0000000000000513 | casos de ACV agudo del bloque | El sitio no dejó descargarla |
 | 2024 AHA/ACC, manejo perioperatorio — https://doi.org/10.1161/CIR.0000000000001285 | mi-c530 a mi-c532 | Solo resumen |
-| 2025 AHA/ACC, síndrome coronario agudo — https://doi.org/10.1161/CIR.0000000000001309 | mi-c541 | El sitio no dejó descargarla |
 
 Esta lista la genera `node tools/auditoria/bloque.js faltan` (desde `medipulse/`); la revisión y los reemplazos se
 escriben a mano.

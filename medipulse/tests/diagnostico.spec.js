@@ -1,6 +1,6 @@
 // Diagnóstico inicial (diagnostico.js): parte 1 en bloques de 10, candados sin bloquear la app y modo de prueba.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, sinDesborde } = require("./ayudas");
+const { vigilarErrores, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -11,6 +11,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("la selección: hasta 10 casos por área, mezclando tipos de pregunta, siempre los mismos y en bloques de 10 con todas las áreas", async ({ page }) => {
+  await conTodoElBanco(page);   // hay áreas con menos de 10 casos auditados
   const r = await page.evaluate(() => { const p1 = diagP1(), por = {}, tipos = new Set();
     p1.ids.forEach(id => { const q = qById(id); por[q.specialty] = (por[q.specialty] || 0) + 1; tipos.add(qKind(q)); });
     const otra = diagP1().ids.join(); const b1 = new Set(diagBloques(p1)[0].map(id => qById(id).specialty));
@@ -208,6 +209,7 @@ test("sin promesas ni tareas del autor: el perfil no anuncia un control que no e
 });
 
 test("la selección del diagnóstico varía los temas: ningún tema ocupa más de 2 de los 10 casos de un área", async ({ page }) => {
+  await conTodoElBanco(page);
   const r = await page.evaluate(() => { const por = {};
     diagSeleccion().map(qById).forEach(q => { const t = q.specialty + " / " + diagTema(q); por[t] = (por[t] || 0) + 1; });
     return Object.entries(por).filter(([, n]) => n > 2); });

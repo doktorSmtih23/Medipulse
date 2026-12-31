@@ -32,6 +32,10 @@ async function conServidor(page, authResponder, {anon = "anon-publica", restResp
   return llamadas;
 }
 
+// La app practica por defecto solo casos auditados. Las pruebas de otra cosa que necesitan casos concretos del
+// banco entero hacen lo que haría el usuario: marcar «Incluir casos sin auditar» (tests/auditados.spec.js).
+const conTodoElBanco = page => page.evaluate(() => { prac().sinAuditar = true; save(); rebuild(); if (currentView === "banco") renderBanco(); });
+
 const PDF_PRUEBA = path.join(__dirname, "fixtures", "articulo-prueba.pdf");
 
 // Junta los errores de JavaScript de la página. Al final de cada prueba: expect(errores).toEqual([]).
@@ -121,4 +125,4 @@ async function abrirOpciones(page){
   }).toPass({timeout: 15000});
 }
 
-module.exports = { abrirOpciones, PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde, conServidor, token, SESION, b64 };
+module.exports = {conTodoElBanco,  abrirOpciones, PDF_PRUEBA, vigilarErrores, simularIA, simularGemini, abrirConGemini, abrirConClave, subirPdf, sinDesborde, conServidor, token, SESION, b64 };

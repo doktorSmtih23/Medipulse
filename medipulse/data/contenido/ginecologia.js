@@ -1490,76 +1490,70 @@ MP_CONTENIDO.agregar({
       "tipo": "conducta",
       "topic": "Obstetricia · VIH en el embarazo: inicio del tratamiento",
       "difficulty": "basica",
-      "src": "gpc_vih_ad",
+      "src": "via_vih24",
       "vignette": "Gestante de 22 años, de <span class='hy'>10 semanas</span>, con <span class='hy'>dos pruebas de VIH reactivas</span> en el control prenatal. ¿Cuándo inicias la terapia antirretroviral?",
       "options": [
         "De inmediato, tras tomar la muestra de carga viral",
-        "Al terminar el primer trimestre, por teratogenicidad",
-        "Cuando llegue el recuento de CD4",
-        "En la semana 28, como en la profilaxis antigua"
+        "Al terminar el primer trimestre de gestación",
+        "Cuando la carga viral confirme el diagnóstico de VIH",
+        "En la semana 28 de gestación"
       ],
       "correct": 0,
-      "whyCorrect": "En la gestante se inicia la terapia inmediatamente después de dos pruebas reactivas, en cualquier momento del embarazo; antes se toma la muestra para carga viral.",
-      "pearl": "En el embarazo no se espera la confirmación con carga viral ni los CD4 para iniciar.",
-      "trap": "Diferir el inicio hasta el segundo trimestre.",
+      "whyCorrect": "Con dos pruebas reactivas se toma de inmediato la muestra para carga viral y se inicia la profilaxis de la transmisión materno infantil: el inicio de la terapia no se retrasa en la gestante.",
+      "pearl": "En la gestante con dos pruebas reactivas, el tratamiento no espera al resultado de la carga viral.",
+      "trap": "Esperar la carga viral que confirma el diagnóstico antes de iniciar.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 11",
-          "texto": "Se recomienda iniciar el tratamiento antirretroviral en pacientes gestantes que reciben diagnóstico de infección por VIH inmediatamente posterior a dos pruebas reactivas, independientemente del momento del embarazo."
-        },
-        {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 11, observaciones",
-          "texto": "Obtención de muestra previo al inicio de TAR, para estimación de carga viral"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 9, escenario B",
+          "texto": "Tomar muestra inmediatamente para carga viral y genotipo. Remitir a atención integral de VIH. Iniciar profilaxis para TMI de inmediato. En ningún momento se debe retardar el inicio de la TAR en la gestante."
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: iniciar de inmediato tras dos pruebas reactivas, después de tomar la carga viral.",
-        "No: se inicia en cualquier momento del embarazo, sin esperar al segundo trimestre.",
-        "No: en el embarazo no se esperan los CD4 para iniciar.",
-        "No: se inicia de inmediato tras dos pruebas reactivas."
-      ],
-      "estado": "pendiente"
+        "Correcta: se toma la muestra y se inicia de inmediato.",
+        "No: el inicio no se retrasa en la gestante, en ningún momento.",
+        "No: se toma la muestra, pero no se espera su resultado para iniciar.",
+        "No: el inicio no se retrasa en la gestante, en ningún momento."
+      ]
     },
     {
       "id": "gin-c41",
       "tipo": "conducta",
       "topic": "Obstetricia · VIH en el embarazo: esquema",
-      "difficulty": "dificil",
-      "src": "gpc_vih_ad",
-      "vignette": "Gestante de 26 años, de 18 semanas, sin tratamiento previo para VIH, con carga viral de <span class='hy'>250.000 copias/mL</span>. En su hospital el <span class='hy'>HLA-B*5701 tarda 3 semanas</span>. ¿Qué esquema inicias hoy?",
+      "difficulty": "residencia",
+      "src": "via_vih24",
+      "vignette": "Gestante de 26 años, de 18 semanas, <span class='hy'>sin tratamiento previo</span> para VIH y sin comorbilidades, con carga viral de <span class='hy'>250.000 copias/mL</span>. ¿Qué esquema inicias?",
       "options": [
         "Dolutegravir + abacavir/lamivudina",
         "Atazanavir/ritonavir + abacavir/lamivudina",
-        "Darunavir/ritonavir 800/100 mg una vez al día + TDF/FTC",
-        "Dolutegravir + tenofovir/emtricitabina"
+        "Darunavir/ritonavir + tenofovir/emtricitabina",
+        "Dolutegravir + tenofovir/lamivudina"
       ],
       "correct": 3,
-      "whyCorrect": "DTG + TDF/FTC es un régimen preferido en la gestante. Sin HLA-B*5701 disponible de inmediato se evita el abacavir; el atazanavir con abacavir exige carga viral de hasta 100.000, y el darunavir en el embarazo va 600/100 mg cada 12 horas.",
+      "whyCorrect": "En la gestante sin experiencia previa el régimen preferido es dolutegravir/tenofovir/lamivudina; las otras opciones quedan para cuando ese régimen está contraindicado. Además, el atazanavir/ritonavir con abacavir/lamivudina se recomienda con carga viral no mayor de 100.000, y en la gestante el darunavir/ritonavir va 600/100 mg cada 12 horas.",
       "pearl": "En la gestante, el darunavir/ritonavir se da 600/100 mg cada 12 horas.",
-      "trap": "Iniciar abacavir sin el resultado del HLA-B*5701.",
+      "trap": "Elegir un esquema de reserva cuando el preferido no está contraindicado.",
       "cita": [
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 14 (regímenes preferidos)",
-          "texto": "Dolutegravir (DTG) + tenofovir disoproxil fumarato (TDF) / emtricitabina (FTC)"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 12 (gestantes sin experiencia previa)",
+          "texto": "Régimen preferido: Dolutegravir (DTG) / tenofovir disoproxil fumarato (TDF) / lamivudina (3TC) En los casos en que el régimen anterior esté contraindicado se podrán utilizar las siguientes opciones: Otros regímenes preferidos Regímenes alternativos ● Dolutegravir (DTG) + tenofovir disoproxil fumarato (TDF)* / emtricitabina (FTC) ● Dolutegravir (DTG) + abacavir (ABC) / lamivudina (3TC)"
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 14, notas",
-          "texto": "En ausencia del acceso inmediato de la prueba diagnóstica para las gestantes, debiera optarse por alguna de las otras alternativas de primera línea"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 12, notas",
+          "texto": "**La dosis recomendada de DRV /r en gestantes es 600/100 mg cada 12 horas. ***Recomendado en pacientes con carga viral no mayor a 100,000 copias/mL"
         },
         {
-          "donde": "GPC VIH adultos, gestantes y adolescentes 2021, Recomendación 14, notas",
-          "texto": "La dosis recomendada de DRV /r en gestantes es 600/100 mg cada 12 horas"
+          "donde": "Vía clínica VIH (MinSalud e IETS), Tabla 12, regímenes alternativos",
+          "texto": "● Atazanavir/ritonavir (ATZ/r) + abacavir (ABC) / lamivudina (3TC) *** ● Darunavir/ritonavir (DRV/r) + tenofovir disoproxil fumarato (TDF) / emtricitabina (FTC) *"
         }
       ],
-      "verificado": "2026-11-23",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: sin el HLA-B*5701 disponible se evita el abacavir.",
-        "No: evita el abacavir sin HLA-B*5701, y el atazanavir con abacavir exige carga viral de hasta 100.000.",
-        "No: en la gestante el darunavir/ritonavir va 600/100 mg cada 12 horas.",
-        "Correcta: dolutegravir más tenofovir/emtricitabina, régimen preferido sin necesitar el HLA-B*5701."
-      ],
-      "estado": "pendiente"
+        "No: es para cuando el régimen preferido está contraindicado, y aquí no lo está.",
+        "No: es alternativo, y se recomienda con carga viral no mayor de 100.000.",
+        "No: es alternativo; queda para cuando el régimen preferido está contraindicado.",
+        "Correcta: es el régimen preferido en la gestante."
+      ]
     },
     {
       "id": "gin-c42",

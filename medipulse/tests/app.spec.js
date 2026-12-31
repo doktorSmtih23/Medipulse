@@ -1,6 +1,6 @@
 // Flujos principales de la app, sin IA ni internet.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, sinDesborde } = require("./ayudas");
+const { vigilarErrores, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.beforeEach(async ({ page }) => { errores = vigilarErrores(page); await page.goto("/"); });
@@ -63,6 +63,7 @@ test.describe("Estudio", () => {
 
 test.describe("Mi enfoque", () => {
   test("se guarda y propone práctica del tipo elegido", async ({ page }) => {
+    await conTodoElBanco(page);   // lectura crítica todavía no tiene casos auditados
     await page.selectOption("#focusSel", "critica");
     expect(await page.evaluate(() => S.focus)).toBe("critica");
     await expect(page.locator("#focusBox")).toContainText("preguntas en tu banco");
@@ -237,7 +238,7 @@ test.describe("Hoy rediseñado", () => {
 
   test("perla inteligente: primero la de un caso que fallaste; «A mis repasos» agenda el caso para mañana; «Me la sé» la saca 60 días; no se repite en 30", async ({ page }) => {
     await page.goto("/");
-    const fallado = await page.evaluate(() => { const q = QUESTIONS.filter(x => x.pearl)[7];
+    const fallado = await page.evaluate(() => { const q = QUESTIONS_BANCO.filter(x => x.pearl)[7];
       S.srs["q" + q.id] = {b: 0, due: Date.now() + 9e9, n: 1, ok: 0, last: 0}; S.perlas = {vista: {}, sabe: {}, hoy: null}; save(); renderHoy(); return String(q.id); });
     expect(await page.evaluate(() => S.perlas.hoy.id)).toBe(fallado);
     await expect(page.locator("#pearlCard")).toContainText("De un caso que fallaste");

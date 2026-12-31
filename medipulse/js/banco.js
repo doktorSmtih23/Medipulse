@@ -131,7 +131,7 @@ function renderBanco(){
   const pool = base.filter(enEst);
   const deSpecs = QUESTIONS_BANCO.filter(q => enSpec(q) && qCoincide(q, txt));
   const propiasPool = QUESTIONS.filter(q => esPropia(q) && enSpec(q) && qCoincide(q, txt));
-  const mi = QUESTIONS.filter(q => q.specialty === "Medicina Interna");
+  const mi = QUESTIONS.filter(q => q.specialty === "Medicina Interna" && practicable(q));
   const subsHay = [...Object.keys(SUBESPECIALIDADES), "Otros"].map(s => [s, mi.filter(q => subespDe(q) === s).length]).filter(x => x[1]);
   const rd = rendimiento(sp);
   const vpool = P.modo === "vuln" ? vulnPool(deSpecs, rd) : [];
@@ -144,13 +144,18 @@ function renderBanco(){
   const cuentaF = f => deSpecs.filter(q => f(q) && qCoincide(q, txt)).length;
 
   // ---- Arma tu práctica ----
+  // Los conteos dicen lo que de verdad se puede practicar: sin casos sin auditar, salvo que se pidan.
+  const hay = QUESTIONS.filter(practicable), sinAud = QUESTIONS.filter(q => !estaAuditado(q)).length;
+  const nAud = QUESTIONS.filter(q => !esPropia(q) && estaAuditado(q)).length;
   const specsTotal = ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).length;
   $("#qInfo").innerHTML = `<h3 style="font-size:16px">Arma tu práctica</h3>
+    ${sinAud ? `<label class="row check" style="margin:8px 0 10px;gap:8px;align-items:flex-start"><input type="checkbox" id="qSinAud" ${P.sinAuditar ? "checked" : ""}><span class="small"><b>Incluir casos sin auditar</b><br><span class="xs muted">${nAud} casos están auditados: contrastados uno a uno con su fuente. Los otros ${sinAud} no, y pueden tener errores.</span></span></label>` : ""}
     <div class="xs muted" style="margin:4px 0 6px">Especialidades <span id="qSpecsSel">${sp.length ? `(${sp.length} de ${specsTotal} elegidas)` : "(elige una o varias)"}</span></div>
-    <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${QUESTIONS.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = QUESTIONS.filter(q => q.specialty === s).length;
-      return `<button class="chip2 esp${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" style="--c:${SPEC_COLOR[s]}" ${c ? "" : "disabled"}><span class="dot"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
+    <div class="chips" id="qSpecs"><button class="chip2${sp.length ? "" : " on"}" data-sp="">Todas <span class="cnt">${hay.length}</span></button>${ESPS().filter(s => esBasica(s) || QUESTIONS.some(q => q.specialty === s)).map(s => { const c = hay.filter(q => q.specialty === s).length;
+      return `<button class="chip2 esp${sp.includes(s) ? " on" : ""}" data-sp="${esc(s)}" style="--c:${SPEC_COLOR[s]}" ${c || sp.includes(s) ? "" : "disabled"}><span class="dot"></span>${esc(s)} <span class="cnt">${c}</span></button>`; }).join("")}</div>
     ${sp.includes("Medicina Interna") ? `<div class="xs muted" style="margin:10px 0 6px">Subespecialidades de Medicina Interna (${subs.length ? `${subs.length} elegida${subs.length === 1 ? "" : "s"}` : "todas"})</div>
     <div class="chips" id="qSubs"><button class="chip2${subs.length ? "" : " on"}" data-sub="">Todas <span class="cnt">${mi.length}</span></button>${subsHay.map(([s, c]) => `<button class="chip2${subs.includes(s) ? " on" : ""}" data-sub="${esc(s)}">${esc(s)} <span class="cnt">${c}</span></button>`).join("")}</div>` : ""}
+    ${sinAud && !P.sinAuditar && sp.length && !txt && !deSpecs.length && P.modo !== "propias" ? `<div class="note" style="margin-top:8px" id="qSinCasos">En lo elegido no hay casos auditados todavía. Marca «Incluir casos sin auditar» para practicar los demás.</div>` : ""}
     <input type="search" id="qQuery" placeholder="Buscar: infarto, TEP, rosácea…" aria-label="Buscar casos por tema" style="margin-top:10px">
     <div class="xs muted" style="margin:12px 0 6px">Cómo elegir los casos</div>
     <div class="seg seg4" id="qModo">${MODOS_PRAC.map(m => `<button class="${P.modo === m.k ? "on" : ""}" data-modo="${m.k}"><b>${m.t}</b><span>${m.d}</span></button>`).join("")}</div>
@@ -196,6 +201,7 @@ function renderBanco(){
     if (P.specs.length === ESPS().length) P.specs = [];
     if (!P.specs.includes("Medicina Interna")) P.subs = [];
     save(); renderBanco(); });
+  $("#qSinAud") && ($("#qSinAud").onchange = e => { P.sinAuditar = e.target.checked; save(); rebuild(); refreshChips(); renderBanco(); });
   document.querySelectorAll("#qSubs [data-sub]").forEach(b => b.onclick = () => { const s = b.dataset.sub;
     P.subs = !s ? [] : subs.includes(s) ? subs.filter(x => x !== s) : [...subs, s]; save(); renderBanco(); });
   const q0 = $("#qQuery"); q0.value = qQuery;
@@ -244,7 +250,7 @@ function renderBanco(){
   $("#qList").innerHTML = plegable("bqlista", `<b>Ver los casos</b> <span class="xs muted">${lista.length}${P.modo === "filtros" ? " con tus filtros" : P.modo === "vuln" ? " de tus vulnerabilidades" : ""}</span>`, lista.length ? `<p class="xs muted" style="margin:0 0 6px">Sin el tema ni la fuente, para no darte pistas: los ves al responder. Si un caso quedó en la especialidad equivocada, corrígelo con ${ICONO_ETIQUETA}.</p>` + grupos.map(([s, qs]) => `
     <details class="qgrupo" data-pleg="bq_${esc(s)}" ${abierto || PLEG["bq_" + s] ? "open" : ""}><summary><span class="dot" style="background:${SPEC_COLOR[s]}"></span> <b>${esc(s)}</b> <span class="xs muted">${qs.length}</span></summary>
       <div style="margin-top:4px">${qs.map((q, i) => { const e = qEstado(q), id = esc(String(q.id)); return `<div class="qrow">
-        <div style="flex:1;min-width:0" class="row" ><b class="small">Caso ${i + 1}</b>${tipoChip(q)}${origenChip(q)}<span class="xs est ${e.k}">${e.t}</span></div>
+        <div style="flex:1;min-width:0" class="row" ><b class="small">Caso ${i + 1}</b>${tipoChip(q)}${origenChip(q)}${auditoriaChip(q)}<span class="xs est ${e.k}">${e.t}</span></div>
         <button class="iconbtn" data-qe="${id}" aria-label="Cambiar la especialidad del caso ${i + 1}" title="Cambiar especialidad">${ICONO_ETIQUETA}</button>
         <button class="btn sm" data-q1="${id}">Estudiar</button></div>
         ${qEspOpen === String(q.id) ? `<div class="qesp row"><span class="xs">Mover a</span><select data-qesel="${id}">${ESPS().map(x => opt(x, x, x === q.specialty)).join("")}</select></div>` : ""}`; }).join("")}

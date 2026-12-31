@@ -1,7 +1,7 @@
 // Banco de casos (js/banco.js) y la pregunta en sesión: filtros, búsqueda, lista por tema, pasar,
 // archivar y restaurar, cita según el tipo de fuente y especialidad editable.
 const { test, expect } = require("@playwright/test");
-const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.beforeEach(async ({ page }) => { errores = vigilarErrores(page); await page.goto("/");
@@ -10,6 +10,7 @@ test.beforeEach(async ({ page }) => { errores = vigilarErrores(page); await page
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
 
 test("especialidades, tipo y estado; la lista no muestra el tema ni la fuente", async ({ page }) => {
+  await conTodoElBanco(page);
   await expect(page.locator('#qSpecs [data-sp="Medicina Interna"]')).toContainText(/Medicina Interna \d+/);
   await page.click('#qModo [data-modo="filtros"]');   // los filtros viven en «Con mis filtros»
   await page.click('#qTipos [data-qtipo="diagnostico"]');
@@ -27,6 +28,7 @@ test("especialidades, tipo y estado; la lista no muestra el tema ni la fuente", 
 });
 
 test("la búsqueda encuentra un caso por un dato de la explicación o la perla, no solo del enunciado", async ({ page }) => {
+  await conTodoElBanco(page);
   await page.click('#qModo [data-modo="filtros"]');
   await page.fill("#qQuery", "curvas especificas down");
   await expect.poll(() => page.$$eval("#qList [data-q1]", bs => bs.map(b => qById(b.dataset.q1).id))).toEqual(["ped-c13"]);
@@ -170,7 +172,7 @@ test.describe("arma tu práctica", () => {
     await page.click('#qModo [data-modo="vuln"]');
     await expect(page.locator("#qVuln")).toContainText("Conducta en");
     await expect(page.locator("#qVuln")).toContainText("fallaste dos veces o más");
-    const nConducta = await page.evaluate(() => QUESTIONS.filter(q => qKind(q) === "conducta").length);
+    const nConducta = await page.evaluate(() => QUESTIONS_BANCO.filter(q => qKind(q) === "conducta").length);
     await expect(page.locator("#qDisp")).toContainText(`${nConducta} casos de tus vulnerabilidades`);
     await page.fill("#qN", "10"); await page.locator("#qN").dispatchEvent("change");
     await page.click("#pr10");

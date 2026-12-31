@@ -1,7 +1,7 @@
 // Sesión de estudio (estudio.js): pre-test, lectura con pomodoro y plantilla, recuerdo activo, cierre con
 // ficha y post-test; «Cómo estudias» sin IA y con IA (solo cifras).
 const { test, expect } = require("@playwright/test");
-const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde } = require("./ayudas");
+const { abrirOpciones, vigilarErrores, simularIA, abrirConClave, subirPdf, sinDesborde, conTodoElBanco } = require("./ayudas");
 
 let errores;
 test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
@@ -18,7 +18,7 @@ test("la barra tiene Estudio en vez de Simulacro y MBE ya no tiene «Revisión d
 });
 
 test("sesión completa sin IA: pre-test, lectura, recuerdo, ficha y post-test", async ({ page }) => {
-  errores = vigilarErrores(page); await page.goto("/");
+  errores = vigilarErrores(page); await page.goto("/"); await conTodoElBanco(page);
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Kawasaki");
   await page.click("#estGo");
@@ -261,7 +261,7 @@ const dejarUnCaso = (page, tema) => page.evaluate(t => {
 
 test("Estudio con un solo caso de pre-test: singular, y sin documento no pide abrir el documento", async ({ page }) => {
   errores = vigilarErrores(page);
-  await page.goto("/");
+  await page.goto("/"); await conTodoElBanco(page);
   await dejarUnCaso(page, "Bronquiolitis");
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Bronquiolitis");
@@ -275,7 +275,7 @@ test("Estudio con un solo caso de pre-test: singular, y sin documento no pide ab
 
 test("con pre-test, el cierre pone el post-test como paso principal y deja terminar sin él", async ({ page }) => {
   errores = vigilarErrores(page);
-  await page.goto("/");
+  await page.goto("/"); await conTodoElBanco(page);
   await dejarUnCaso(page, "Bronquiolitis");
   await page.click("nav [data-go=estudio]");
   await page.fill("#estTema", "Bronquiolitis");

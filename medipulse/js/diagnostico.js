@@ -318,7 +318,7 @@ function diagEmpezarFoco(){
   startSession({label: "Foco del día", tag: "norm", stages: [{name: `${QMETODO[f.tipo].t} · ${f.area}`, items: f.qs.map(q => ({t: "q", id: q.id}))}]});
 }
 function diagEmpezarPeligro(){
-  const P = diagPerfil(), ids = P ? P.peligroIds.filter(id => qById(id)) : []; if (!ids.length) return;
+  const P = diagPerfil(), ids = P ? P.peligroIds.filter(id => { const q = qById(id); return q && practicable(q); }) : []; if (!ids.length) return;
   startSession({label: "Errores con seguridad", tag: "norm", stages: [{name: "🚨 Errores con seguridad", items: ids.map(id => ({t: "q", id}))}]});
 }
 function diagPerfilHTML(){
@@ -352,7 +352,7 @@ function diagPerfilHTML(){
       <div class="row" style="gap:14px;align-items:center;flex-wrap:nowrap">
         <div class="diagscore" style="--p:${pc}" role="img" aria-label="${pc} % de aciertos"><b>${pc} %</b><span>aciertos</span></div>
         <div style="flex:1;min-width:0"><div class="xs muted">Resultado</div><h2 class="diagtit">${veredicto}</h2>
-          <p class="small" style="margin:0">${P.ok} de ${P.n} casos correctos.${P.n < 30 ? " Con pocos casos el perfil orienta; se afina al terminar." : " Son 10 casos por área: tómalo como orientación."}</p></div>
+          <p class="small" style="margin:0">${P.ok} de ${P.n} casos correctos.${P.n < 30 ? " Con pocos casos el perfil orienta; se afina al terminar." : " Son hasta 10 casos por área: tómalo como orientación."}</p></div>
       </div>
       <h3 class="diagsec" style="margin-top:10px">Hallazgos</h3>
       <div class="stack" style="gap:8px">${hall.map(h => `<div class="hallazgo ${h.c}"><div class="row" style="gap:10px;align-items:flex-start;flex-wrap:nowrap"><span class="hico" aria-hidden="true">${h.ico}</span>

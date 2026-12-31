@@ -59,7 +59,7 @@ test.describe("Especialidades núcleo: lógica", () => {
   test("nucleoItems con un pool más chico que lo pedido: devuelve todo el pool, sin repetir", async ({ page }) => {
     const r = await page.evaluate(() => {
       fijarNucleo(["Urología", "Mastología", "Psiquiatría", "Toxicología"]);
-      const pool = QUESTIONS.filter(q => S.nucleo.specs.includes(q.specialty));
+      const pool = QUESTIONS_BANCO.filter(q => S.nucleo.specs.includes(q.specialty));
       const items = nucleoItems(10000);
       return { pedidos: pool.length, devueltos: items.length, unicos: new Set(items.map(i => i.id)).size };
     });

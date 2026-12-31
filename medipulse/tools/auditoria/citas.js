@@ -1,6 +1,7 @@
 // Comprueba que cada cita sea literal frente al texto completo de su fuente.
 // Uso: node tools/auditoria/citas.js <carpeta-de-textos> [id ...]
-// En la carpeta va un archivo <src>.txt por fuente. Los textos NO se guardan en el repositorio (derechos de autor).
+// En la carpeta va un archivo <src>.txt por fuente. Una cita tomada de otra fuente distinta a la del caso
+// lleva «fuente» con el id de esa fuente, y se comprueba contra ella. Los textos NO se guardan en el repositorio (derechos de autor).
 // Sin ids, revisa todos los auditados. Sale con error si una cita no está o falta el texto de una fuente.
 const fs = require("fs"), path = require("path");
 const { casos, auditados } = require("./comun.js");
@@ -22,10 +23,11 @@ const texto = src => {
 const revisados = casos().filter(q => ids.has(String(q.id)));
 const fallas = [];
 for (const q of revisados) {
-  const t = texto(q.src);
-  if (t === null) { fallas.push(`${q.id}: falta el texto completo de ${q.src}`); continue; }
+  if (texto(q.src) === null) { fallas.push(`${q.id}: falta el texto completo de ${q.src}`); continue; }
   (q.cita || []).forEach((c, i) => {
-    if (!c.texto.split("…").every(parte => t.includes(normal(parte)))) fallas.push(`${q.id}: la cita ${i + 1} no está en ${q.src}`);
+    const src = c.fuente || q.src, t = texto(src);
+    if (t === null) fallas.push(`${q.id}: falta el texto completo de ${src}`);
+    else if (!c.texto.split("…").every(parte => t.includes(normal(parte)))) fallas.push(`${q.id}: la cita ${i + 1} no está en ${src}`);
   });
 }
 for (const id of ids) if (!revisados.some(q => String(q.id) === id)) fallas.push(`${id}: no existe`);

@@ -63,7 +63,7 @@ function renderHoy(){
 function renderDirected(){
   const st = specStats();
   const rank = s => st[s].n < 3 ? -1 + st[s].seen/Math.max(1, st[s].total) : st[s].ok/st[s].n;
-  const top = SPECS.slice().sort((a,b)=>rank(a)-rank(b)).slice(0, 3);
+  const top = SPECS.filter(s=>st[s].total).sort((a,b)=>rank(a)-rank(b)).slice(0, 3);
   $("#directCard").innerHTML = plegable("queestudiar", `<b>🧭 ¿Qué estudiar hoy?</b> <span class="xs muted">${top.length} áreas</span>`, `
     <p class="xs muted" style="margin:4px 0 8px">Primero lo que no has explorado y lo que más fallas.</p>
     ${top.map(s=>{ const x = st[s], pct = x.n >= 3 ? Math.round(x.ok/x.n*100) : null;
@@ -138,7 +138,7 @@ function renderPerla(){
   const p = elegirPerla(); $("#pearlCard").hidden = !p; if (!p) return;
   const m = perlaMotivo(p), r = S.srs["q" + p.id], agendado = r && r.due > Date.now() && r.due - Date.now() <= 1.5 * DAY && r.agendado;
   $("#pearlCard").innerHTML = `<span class="gema" aria-hidden="true">💎</span>
-    <div class="et"><b>PERLA DEL DÍA</b><span class="muted">${esc(p.topic || p.specialty)}</span></div>
+    <div class="et"><b>PERLA DEL DÍA</b><span class="muted">${esc(p.topic || p.specialty)}</span>${auditoriaChip(p)}</div>
     ${m.t ? `<div class="xs" style="margin-top:6px;color:var(--warn);font-weight:700">🎯 ${esc(m.t)}</div>` : ""}
     <div class="perla-txt">${perlaHTML(p.pearl)}</div>
     <div class="row" style="gap:6px"><button class="btn sm primary" id="perlaCaso">🩺 Ponerla a prueba</button>
@@ -199,7 +199,7 @@ function renderRota(st){
 let relHoy = null;
 function relPregunta(){
   const dia = todayKey();
-  if (relHoy && relHoy.dia === dia) { const q = qById(relHoy.id); if (q) return q; }
+  if (relHoy && relHoy.dia === dia) { const q = qById(relHoy.id); if (q && practicable(q)) return q; }
   const corta = q => !S.hidden["q" + q.id] && q.vignette && q.vignette.length < 420 && q.options.every(o => o.length < 90);
   const pool = QUESTIONS_BANCO.filter(corta), nuevos = pool.filter(q => !S.srs["q" + q.id]), base = nuevos.length ? nuevos : pool;
   if (!base.length) return null;
@@ -210,7 +210,7 @@ function relPregunta(){
 function renderRelampago(){
   const box = $("#relCard"), q = relPregunta(); box.hidden = !q; if (!q) return;
   const o = relHoy.o, hecho = o != null, ok = o === q.correct;
-  box.innerHTML = `<div class="rota-k"><b>⚡ Pregunta relámpago</b><span class="muted">${esc(q.specialty)}</span></div>
+  box.innerHTML = `<div class="rota-k"><b>⚡ Pregunta relámpago</b><span class="muted">${esc(q.specialty)}</span>${auditoriaChip(q)}</div>
     <p class="vignette rel-v">${sanitizeVig(q.vignette)}</p>
     <div class="rel-ops">${q.options.map((x, i) => `<button class="rel-op${hecho && i === q.correct ? " ok" : ""}${hecho && i === o && !ok ? " bad" : ""}" data-rel="${i}" ${hecho ? "disabled" : ""}><b>${"ABCDE"[i]}</b> ${esc(x)}</button>`).join("")}</div>
     ${hecho ? `<p class="small rel-fb ${ok ? "ok" : "bad"}"><b>${ok ? "✓ Correcto." : `✗ Era la ${"ABCDE"[q.correct]}. Vuelve en tu repaso.`}</b> ${esc(q.whyCorrect || "")}</p>` : `<p class="xs muted" style="margin:8px 0 0">Responde con un toque: cuenta como cualquier caso.</p>`}`;

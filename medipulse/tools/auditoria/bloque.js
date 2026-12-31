@@ -5,11 +5,22 @@
 //      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
 //      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
 //      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json al bloque n de auditados.json
+//                                                     y actualiza la lista que usa la app (data/auditados.js)
+//      node tools/auditoria/bloque.js app                 solo vuelve a generar data/auditados.js
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const { ROOT, casos } = require("./comun.js");
 
 const todos = casos();
 const [modo, ...resto] = process.argv.slice(2);
+
+// La app no lee tools/: se le deja la lista en data/auditados.js (una prueba comprueba que coincidan).
+function escribirApp(hechos){
+  const ids = Object.values(hechos.bloques).flat();
+  fs.writeFileSync(path.join(ROOT, "data", "auditados.js"),
+    "// Generado por tools/auditoria/bloque.js a partir de tools/auditoria/auditados.json. No editar a mano.\n" +
+    "// Casos contrastados uno a uno con su fuente: por defecto la app solo pone a practicar estos.\n" +
+    `const MP_AUDITADOS = ${JSON.stringify(ids)};\n`);
+}
 
 if (modo === "ver") {
   for (const q of todos.filter(q => resto.includes(String(q.id)))) {
@@ -22,6 +33,9 @@ if (modo === "ver") {
   const delata = /(^|\s)(solo|sola|solos|ya|sin|único|única|siempre|nunca|porque|pues|del todo|desde el inicio)(\s|$|,)/i;
   for (const q of todos.filter(q => resto.includes(String(q.id))))
     q.options.forEach((o, i) => { if (delata.test(o)) console.log(`${q.id} ${"ABCD"[i]}${i === q.correct ? "*" : " "} ${o}`); });
+} else if (modo === "app") {
+  escribirApp(JSON.parse(fs.readFileSync(path.join(__dirname, "auditados.json"), "utf8")));
+  console.log("data/auditados.js actualizado.");
 } else if (modo === "cerrar") {
   const [bloque, ...ids] = resto;
   const leer = f => JSON.parse(fs.readFileSync(path.join(__dirname, f), "utf8"));
@@ -36,6 +50,7 @@ if (modo === "ver") {
   hechos.bloques[bloque] = [...(hechos.bloques[bloque] || []), ...ids];
   escribir("por-auditar.json", cola);
   escribir("auditados.json", hechos);
+  escribirApp(hechos);
   console.log(`Bloque ${bloque}: ${hechos.bloques[bloque].length} casos. Quedan ${cola.ids.length}.`);
 } else {
   const contexto = {};

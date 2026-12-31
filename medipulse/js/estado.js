@@ -26,16 +26,21 @@ try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.
 let HYS = [];
 // QUESTIONS_BANCO: solo el banco oficial, sin lo creado o importado por el usuario (S.userQ). Lo que la
 // app PROPONE sola (Hoy, Núcleo, Practicar al azar/filtros/vulnerabilidades, simulacro, diagnóstico,
-// reconstrucciones, Sesión de estudio) arma su pool desde aquí; lo que el usuario GESTIONA (Explorar el
+// reconstrucciones, Sesión de estudio) arma su pool desde aquí (y sin casos sin auditar, salvo que se pidan); lo que el usuario GESTIONA (Explorar el
 // banco, Editar un caso, Fuentes, Progreso) sigue usando QUESTIONS completo.
 let QUESTIONS_BANCO = [];
 let PROPIAS_IDS = new Set();
 const esPropia = q => PROPIAS_IDS.has(String(q.id));
+// Auditados: casos contrastados uno a uno con su fuente (data/auditados.js). Por defecto la app solo pone a
+// practicar esos y lo que creó el usuario; «Incluir casos sin auditar» (Practicar) abre el resto.
+const AUDITADOS = new Set(MP_AUDITADOS);
+const estaAuditado = q => esPropia(q) || AUDITADOS.has(String(q.id));
+const practicable = q => estaAuditado(q) || !!(S.prac && S.prac.sinAuditar);
 function rebuild(){
   const ov = (k,x) => S.over[k+x.id] ? Object.assign({}, x, S.over[k+x.id], {updated: S.over[k+x.id].upd}) : x;
   QUESTIONS = [...BUILTIN_Q.map(q=>ov("q",q)), ...S.userQ].filter(q=>!S.hidden["q"+q.id]);
   PROPIAS_IDS = new Set(S.userQ.map(q=>String(q.id)));
-  QUESTIONS_BANCO = QUESTIONS.filter(q=>!esPropia(q));
+  QUESTIONS_BANCO = QUESTIONS.filter(q=>!esPropia(q) && practicable(q));
   FLASH = [...BUILTIN_F.map(c=>ov("c",c)), ...S.userC].filter(c=>!S.hidden["c"+c.id]);
   HYS = [...HY_CARDS.map(h=>ov("h",h)), ...(S.userH || [])].filter(h=>!S.hidden["h"+h.id]);
 }
@@ -126,18 +131,18 @@ function ajustarPorConfianza(key, c){
 }
 const isDue = k => S.srs[k] && S.srs[k].due <= Date.now();
 const itemExists = k => k[0]==="q" ? !!qById(k.slice(1)) : k[0]==="h" ? !!hyById(k.slice(1)) : !!cById(k.slice(1));
-const dueKeys = () => Object.keys(S.srs).filter(k=>isDue(k) && itemExists(k)).sort((a,b)=>S.srs[a].due-S.srs[b].due);
+const dueKeys = () => Object.keys(S.srs).filter(k=>isDue(k) && itemExists(k) && (k[0] !== "q" || practicable(qById(k.slice(1))))).sort((a,b)=>S.srs[a].due-S.srs[b].due);
 
 function specStats(){
   const st = {}; ESPS().forEach(s=>st[s]={n:0,ok:0,seen:0,total:0});
-  QUESTIONS.forEach(q=>{ const s=st[q.specialty]; s.total++; const r=S.srs["q"+q.id]; if(r){s.n+=r.n;s.ok+=r.ok;s.seen++;} });
+  QUESTIONS.forEach(q=>{ const s=st[q.specialty], r=S.srs["q"+q.id], hay=practicable(q); if(hay) s.total++; if(r){s.n+=r.n;s.ok+=r.ok; if(hay) s.seen++;} });
   return st;
 }
 function weakestSpec(){
   const st = specStats();
-  const withData = SPECS.filter(s=>st[s].n>=3);
+  const hay = SPECS.filter(s=>st[s].total), withData = hay.filter(s=>st[s].n>=3);
   if (withData.length) return withData.sort((a,b)=>st[a].ok/st[a].n - st[b].ok/st[b].n)[0];
-  return SPECS.slice().sort((a,b)=>st[a].seen/st[a].total - st[b].seen/st[b].total)[0];
+  return hay.sort((a,b)=>st[a].seen/st[a].total - st[b].seen/st[b].total)[0];
 }
 function streak(){
   let n=0, d=new Date();

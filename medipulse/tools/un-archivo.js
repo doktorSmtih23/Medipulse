@@ -51,7 +51,7 @@ const safeCss = s => s.replace(/<\/style/gi, "<\\/style");
 
 // Presupuesto de casos del archivo único: el banco crece (meta: unos 300 casos por especialidad) y los visores
 // se cuelgan con archivos grandes, así que sin --completo cada especialidad básica lleva una muestra que cabe
-// en su parte del presupuesto: primero los casos completos (análisis de cada opción y cita) y, entre ellos,
+// en su parte del presupuesto: primero los auditados, luego los completos (análisis de cada opción y cita) y, entre ellos,
 // los más recientes. El banco completo sigue en la app web.
 const PRESUPUESTO_CASOS = 480 * 1024, N_BASICAS = 4;
 // Recorte de prosa SOLO para el archivo único: no toca porOpcion ni cita (lo que prueban los tests de
@@ -67,10 +67,11 @@ function recortado(q) {
   if (!q.whyCorrect && !q.pearl && !q.trap) return q;
   return Object.assign({}, q, {whyCorrect: truncar(q.whyCorrect, MAX_WHY), pearl: truncar(q.pearl, MAX_PEARL), trap: truncar(q.trap, MAX_TRAP)});
 }
+const AUDITADOS = new Set(Object.values(require("./auditoria/auditados.json").bloques).flat());
 let muestra = {n: 0, total: 0};
 function muestraDe(d) {
   const cupo = PRESUPUESTO_CASOS / N_BASICAS, casos = (d.casos || []).map(recortado);
-  const orden = casos.map((q, i) => [q, i]).sort((a, b) => (+!!(b[0].porOpcion && b[0].cita) - +!!(a[0].porOpcion && a[0].cita)) || b[1] - a[1]);
+  const orden = casos.map((q, i) => [q, i]).sort((a, b) => (AUDITADOS.has(String(b[0].id)) - AUDITADOS.has(String(a[0].id))) || (+!!(b[0].porOpcion && b[0].cita) - +!!(a[0].porOpcion && a[0].cita)) || b[1] - a[1]);
   const dentro = new Set(); let usado = 1;   // corchetes de la lista (cada caso suma además su coma)
   for (const [q, i] of orden) { const b = Buffer.byteLength(JSON.stringify(q)) + 1; if (usado + b > cupo) continue; usado += b; dentro.add(i); }
   muestra.n += dentro.size; muestra.total += casos.length;
