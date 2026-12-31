@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Epidemiología y Estadística",
   "prefijo": "sp",
   "paquete": "salud-publica",
-  "actualizado": "2026-12-31",
+  "actualizado": "2026-12-24",
   "casos": [
     {
       "id": 19,
@@ -395,8 +395,7 @@ MP_CONTENIDO.agregar({
         "No: con probabilidad no alta y dímero D bajo el corte por edad, el TEP ya queda descartado.",
         "No: con el dímero D bajo su corte por edad se descarta el TEP; no se anticoagula.",
         "Correcta: edad × 10 = 800 µg/L; con probabilidad no alta y 650, se descarta sin imagen."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c11",
@@ -431,8 +430,7 @@ MP_CONTENIDO.agregar({
         "No: es un estudio prospectivo de manejo, no de casos y controles.",
         "Correcta: estudio prospectivo de manejo; no hay grupo control con el corte de 500 µg/L.",
         "No: fue prospectivo, y su limitación es la falta de grupo control."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c12",
@@ -467,8 +465,7 @@ MP_CONTENIDO.agregar({
         "No: la seguridad se juzga con el límite superior del IC, que quedó bajo 3 %.",
         "No: el criterio de seguridad era el límite superior del IC 95 %, y se cumplió.",
         "No: se juzga con el límite superior del intervalo, no con el valor puntual."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c13",
@@ -499,8 +496,7 @@ MP_CONTENIDO.agregar({
         "Correcta: 11,6 es la diferencia absoluta en puntos porcentuales y 41,2 % el aumento relativo.",
         "No: 11,6 es una diferencia absoluta de proporciones.",
         "No: 41,2 % es el aumento relativo sobre la proporción con el corte de 500."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c14",
@@ -531,8 +527,7 @@ MP_CONTENIDO.agregar({
         "No: que el desempeño baje en cohortes externas es lo usual.",
         "Correcta: 0,66 a 0,73 es discriminación moderada, y bajar en la validación externa es lo usual.",
         "No: el índice c mide discriminación, no calibración."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c15",
@@ -563,8 +558,7 @@ MP_CONTENIDO.agregar({
         "No: 1 dividido por la diferencia absoluta (0,0259) da ≈ 38.",
         "Correcta: NNH = 1 / diferencia absoluta = 1/0,0259 ≈ 38.",
         "No: 259 sale de ubicar mal la coma; el NNH es ≈ 38."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c16",
@@ -595,8 +589,7 @@ MP_CONTENIDO.agregar({
         "Correcta: un p de interacción bajo indica que el efecto cambia según el subgrupo.",
         "No: un p de interacción de 0,007 indica que el efecto difiere entre subgrupos.",
         "No: el p de interacción compara el efecto entre subgrupos; no mide el poder."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c17",
@@ -631,8 +624,7 @@ MP_CONTENIDO.agregar({
         "Correcta: el infarto bajó 2,3 puntos, casi lo mismo que el compuesto (2,2): él explica el beneficio.",
         "No: los componentes no bajaron igual; el infarto explica casi toda la reducción y la mortalidad no cambió.",
         "No: el compuesto sí es válido, pero se lee mirando cada componente por separado."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "sp-c18",
@@ -935,8 +927,7 @@ MP_CONTENIDO.agregar({
   "No: divide los casos sin usar los denominadores.",
   "Correcta: 0,15 dividido por 0,05.",
   "No: es el odds ratio: (30/170) ÷ (15/285)."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "sp-c27",
@@ -967,8 +958,7 @@ MP_CONTENIDO.agregar({
   "No: compara los números absolutos de expuestos (60 y 60).",
   "No: divide proporciones, no odds.",
   "Correcta: (60 × 140) ÷ (60 × 40)."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "sp-c28",
@@ -999,8 +989,7 @@ MP_CONTENIDO.agregar({
   "No: el odds ratio queda más lejos de 1 que el riesgo relativo.",
   "No: 1,5 es el riesgo relativo; el odds ratio está bien calculado.",
   "Correcta: el desenlace es frecuente y las medidas divergen."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "sp-c29",
@@ -1031,8 +1020,7 @@ MP_CONTENIDO.agregar({
   "Correcta: 40 casos nuevos entre 800 en riesgo.",
   "No: es la prevalencia inicial.",
   "No: es la prevalencia final."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "sp-c30",
@@ -1063,8 +1051,7 @@ MP_CONTENIDO.agregar({
   "No: toma el odds como si fuera riesgo.",
   "No: es 1 menos el odds, que no tiene significado aquí.",
   "No: es la probabilidad de no infectarse."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "sp-c31",
@@ -1095,8 +1082,7 @@ MP_CONTENIDO.agregar({
   "No: el riesgo relativo no informa el riesgo de cada grupo.",
   "Correcta: 2,4 menos 1, por 100.",
   "No: es una medida relativa, no una diferencia absoluta."
- ],
- "estado": "pendiente"
+ ]
 }
 ],
   "fichas": [

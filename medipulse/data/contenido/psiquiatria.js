@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Psiquiatría",
   "prefijo": "psq",
   "paquete": "psiquiatria",
-  "actualizado": "2026-12-31",
+  "actualizado": "2026-12-30",
   "casos": [
     {
       "id": "psq-c01",
@@ -40,8 +40,7 @@ MP_CONTENIDO.agregar({
         "No: no es lo que NICE ofrece; el tratamiento de primera línea es la TCC centrada en el trauma.",
         "No: con síntomas más de 1 mes después del trauma se ofrece tratamiento, no espera.",
         "Correcta: TCC individual centrada en el trauma, por presentarse más de 1 mes después."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "psq-c02",
@@ -80,8 +79,7 @@ MP_CONTENIDO.agregar({
         "No: el debriefing no se ofrece para prevenir el TEPT, sea cual sea el momento.",
         "No: tampoco se ofrecen fármacos, incluidas las benzodiacepinas, para prevenir el TEPT.",
         "No: la recomendación de no ofrecer debriefing incluye el tratamiento, no solo la prevención."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "psq-c03",
@@ -116,8 +114,7 @@ MP_CONTENIDO.agregar({
         "Correcta: venlafaxina o un ISRS como la sertralina, revisando el tratamiento con regularidad.",
         "No: sin psicosis no se indica antipsicótico; el fármaco de primera línea es un ISRS o venlafaxina.",
         "No: si la persona prefiere fármacos, NICE indica considerar venlafaxina o un ISRS."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "psq-c04",
@@ -265,8 +262,7 @@ MP_CONTENIDO.agregar({
         "No: con deterioro moderado se ofrece ISRS o TCC intensiva con exposición.",
         "No: el antipsicótico solo se agrega si falla el ISRS.",
         "Correcta: con deterioro moderado se elige entre un ISRS o TCC intensiva con exposición."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "psq-c08",
@@ -301,8 +297,7 @@ MP_CONTENIDO.agregar({
         "No: con deterioro grave se ofrece el tratamiento combinado, no un solo fármaco.",
         "Correcta: con deterioro grave, ISRS más TCC con exposición y prevención de respuesta.",
         "No: con deterioro grave se requiere TCC intensiva con exposición."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "psq-c09",
@@ -550,8 +545,7 @@ MP_CONTENIDO.agregar({
         "No: no hay exposición a anestésicos inhalados ni succinilcolina en este caso.",
         "No: la toxicidad anticolinérgica cursa con tono y reflejos normales, no con rigidez en tubo de plomo.",
         "Correcta: curso en días, hipocinesia, rigidez en tubo de plomo e hiporreflexia son el cuadro típico de SNM."
-      ],
-      "estado": "pendiente"
+      ]
     },
 {
  "id": "psq-c17",

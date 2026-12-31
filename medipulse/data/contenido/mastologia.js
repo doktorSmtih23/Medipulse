@@ -366,8 +366,7 @@ MP_CONTENIDO.agregar({
         "No: en el sobrediagnóstico sí hay cáncer; en el falso positivo no.",
         "No: el fenómeno descrito es sobrediagnóstico tipo I.",
         "No: el fenómeno descrito es sobrediagnóstico tipo I: el cáncer no se habría manifestado antes de su muerte."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "mas-c12",
@@ -398,8 +397,7 @@ MP_CONTENIDO.agregar({
         "No: las estimaciones más confiables son menores de 10 %.",
         "No: las estimaciones más confiables son menores de 10 %.",
         "Correcta: ajustando por tiempo de adelanto e incidencia de fondo, menos de 10 %."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "mas-c13",
@@ -434,8 +432,7 @@ MP_CONTENIDO.agregar({
         "No: en el sobrediagnóstico sí hay cáncer; aquí la biopsia fue benigna.",
         "No: es una biopsia falsa positiva: el resultado fue benigno.",
         "No: no hubo cáncer que tratar; es una biopsia falsa positiva."
-      ],
-      "estado": "pendiente"
+      ]
     },
 {
  "id": "mas-c14",

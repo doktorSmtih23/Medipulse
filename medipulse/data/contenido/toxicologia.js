@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Toxicología",
   "prefijo": "tox",
   "paquete": "toxicologia",
-  "actualizado": "2026-12-31",
+  "actualizado": "2026-12-30",
   "revision": "verificada",
   "casos": [
     {
@@ -333,8 +333,7 @@ MP_CONTENIDO.agregar({
         "No: repetir la dosis inicial retrasa la atropinización; se duplica.",
         "No: dosis menores retrasan aún más la atropinización; se duplica.",
         "No: con broncorrea y bradicardia la prioridad es la atropina titulada, duplicando la dosis."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c10",
@@ -373,8 +372,7 @@ MP_CONTENIDO.agregar({
         "Correcta: los parámetros vitales están en meta; se deja infusión con el 10–20 % de la carga por hora.",
         "No: la dilatación pupilar puede tardar y es razonable esperarla.",
         "No: tras la carga se mantiene una infusión para no perder la atropinización."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c11",
@@ -409,8 +407,7 @@ MP_CONTENIDO.agregar({
         "No: confusión, fiebre y sin ruidos intestinales indican exceso de atropina, no falta.",
         "No: amarrar a un paciente agitado sin sedar puede llevar a paro por hipertermia.",
         "Correcta: los tres signos indican toxicidad por atropina; se suspende y se reinicia al 70–80 % al ceder."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c12",
@@ -445,8 +442,7 @@ MP_CONTENIDO.agregar({
         "No: el papel de los corticoides en la neumonitis no se conoce y no trata la falla respiratoria.",
         "Correcta: debilidad del cuello con uso de accesorios: medir volúmenes y gases e intubar de forma profiláctica.",
         "No: el síndrome intermedio exige soporte ventilatorio; las oximas no lo revierten."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c13",
@@ -481,8 +477,7 @@ MP_CONTENIDO.agregar({
         "No: es el esquema de pralidoxima para organofosforados; en carbamatos no se recomiendan oximas.",
         "No: la obidoxima también es una oxima; no se recomienda en carbamatos.",
         "No: en carbamatos la inhibición es reversible y las oximas no se indican."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c14",
@@ -843,8 +838,7 @@ MP_CONTENIDO.agregar({
         "No: el síndrome serotoninérgico tiene un espectro de gravedad, de leve a grave, no una presentación idéntica.",
         "Correcta: la hiperreflexia, la rigidez y el clonus tienden a ser más prominentes en las extremidades inferiores.",
         "No: los casos leves suelen ser afebriles; la fiebre no está presente desde el inicio en todos los casos."
-      ],
-      "estado": "pendiente"
+      ]
     },
     {
       "id": "tox-c25",
@@ -914,8 +908,7 @@ MP_CONTENIDO.agregar({
         "No: la dosis inicial corresponde a la gravedad del caso, no siempre a la dosis máxima.",
         "Correcta: para envenenamiento sistémico moderado, la dosis es de 7 a 12 viales.",
         "No: el peso corporal del paciente no modifica la dosis de antiveneno según esta guía."
-      ],
-      "estado": "pendiente"
+      ]
     },
 {
  "id": "tox-c27",
@@ -1047,8 +1040,7 @@ MP_CONTENIDO.agregar({
   "No: hay signos neurológicos y autonómicos.",
   "Correcta: esos signos definen el grupo moderado.",
   "No: no hay compromiso cardiovascular ni coma."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "tox-c31",
@@ -1079,8 +1071,7 @@ MP_CONTENIDO.agregar({
   "Correcta: es compromiso cardiopulmonar.",
   "No: por sí solo no la hace grave.",
   "No: es una manifestación local."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "tox-c32",
@@ -1111,8 +1102,7 @@ MP_CONTENIDO.agregar({
   "No: es una especie de Brasil.",
   "No: es una especie del Viejo Mundo.",
   "Correcta: habita esa región."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "tox-c33",
@@ -1143,8 +1133,7 @@ MP_CONTENIDO.agregar({
   "No: está fuera de los grupos de mayor riesgo.",
   "No: está fuera de los grupos de mayor riesgo.",
   "No: está fuera de los grupos de mayor riesgo."
- ],
- "estado": "pendiente"
+ ]
 },
 {
  "id": "tox-c34",
