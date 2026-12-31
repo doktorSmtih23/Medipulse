@@ -11439,7 +11439,7 @@ MP_CONTENIDO.agregar({
   "El útero comprime la cava y frena el paso de los fármacos",
   "La gestación diluye más los fármacos que van por la pierna",
   "Las venas de la pierna se trombosan con más facilidad",
-  "Canalizar la pierna obliga a parar las compresiones"
+  "El fármaco llega antes a la placenta que a la madre"
  ],
  "correct": 0,
  "whyCorrect": "Es razonable usar las extremidades superiores: el útero puede obstruir el retorno de los fármacos puestos en las inferiores.",
@@ -11460,7 +11460,7 @@ MP_CONTENIDO.agregar({
   "Correcta: la compresión aortocava impide que lleguen a la circulación central.",
   "No: la razón descrita es la compresión aortocava, no la dilución.",
   "No: la razón descrita es la compresión aortocava, no la trombosis.",
-  "No: la razón descrita es la compresión aortocava, no las compresiones."
+  "No: la razón descrita es la compresión aortocava, no el paso a la placenta."
  ]
 },
 {
@@ -11564,24 +11564,24 @@ MP_CONTENIDO.agregar({
    "texto": "Use of atropine in the absence of bradycardia is not recommended"
   },
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, recomendaciones",
-   "texto": "A massive transfusion protocol with a balanced transfusion strategy should be used"
-  },
-  {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, recomendaciones",
-   "texto": "Tranexamic acid should be administered"
-  },
-  {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, recomendaciones",
-   "texto": "It is reasonable to use VA-ECMO for peripartum patients"
-  },
-  {
    "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, sinopsis",
    "texto": "The presence of disseminated intravascular coagulation and resultant hemorrhage is a hallmark feature of the disease."
   },
   {
    "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico, sustento de la atropina",
    "texto": "Atropine has been included in this pathway regardless of the presenting rhythm"
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "A massive transfusion protocol with a balanced transfusion strategy should be used for peripartum patients with life-threatening suspected amniotic fluid embolism."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "Tranexamic acid should be administered to peripartum patients with life-threatening suspected amniotic fluid embolism."
+  },
+  {
+   "donde": "Guía AHA de reanimación en circunstancias especiales, embolia de líquido amniótico",
+   "texto": "It is reasonable to use VA-ECMO for peripartum patients with life-threatening suspected amniotic fluid embolism."
   }
  ],
  "verificado": "2026-12-31",

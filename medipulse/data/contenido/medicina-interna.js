@@ -13273,9 +13273,9 @@ MP_CONTENIDO.agregar({
  "src": "ca_urgonco22",
  "vignette": "Mujer de 58 años con cáncer de mama. La resonancia muestra una <span class='hy'>metástasis en T8 que comprime la médula</span>. Camina con dificultad desde hace 24 horas y el dolor es intenso. Además del analgésico opioide, ¿qué haces ahora?",
  "options": [
-  "Dexametasona IV e interconsulta urgente solo a radioterapia",
+  "Dexametasona IV y radioterapia urgente, y neurocirugía si empeora",
   "Dexametasona IV e interconsulta urgente a neurocirugía y radioterapia",
-  "Ácido zoledrónico IV e interconsulta urgente solo a radioterapia",
+  "Ácido zoledrónico IV y radioterapia urgente, y neurocirugía si empeora",
   "Ácido zoledrónico IV e interconsulta urgente a neurocirugía y radioterapia"
  ],
  "correct": 1,
@@ -13298,9 +13298,9 @@ MP_CONTENIDO.agregar({
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
-  "No: también se consulta de urgencia a neurocirugía.",
+  "No: la consulta a neurocirugía es urgente y no espera a que empeore.",
   "Correcta: la dexametasona va junto con la valoración urgente para descomprimir.",
-  "No: falta la dexametasona y la valoración de neurocirugía.",
+  "No: falta la dexametasona y neurocirugía no debe esperar.",
   "No: falta la dexametasona, que se inicia junto con la consulta urgente."
  ]
 },
@@ -13774,9 +13774,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer de 70 años con metástasis óseas y uso crónico de morfina. Tras un aumento de dosis está somnolienta, <span class='hy'>con FR 6 rpm</span> y saturación de 87 %, con pulso firme. Ya recibe oxígeno y ventilación asistida. ¿Cómo das la naloxona?",
  "options": [
   "Dosis repetidas de 0,04 mg",
-  "Bolo único de 0,4 mg",
-  "Bolo único de 2 mg",
-  "Infusión continua sin dosis inicial"
+  "Bolo de 0,4 mg",
+  "Bolo de 2 mg",
+  "Infusión continua desde el inicio"
  ],
  "correct": 0,
  "whyCorrect": "Se diluyen 0,4 mg en 10 mL de solución salina y se da 1 mL, es decir 0,04 mg, cada 5 minutos. La meta es recuperar la respiración sin quitar toda la analgesia.",
@@ -26655,7 +26655,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre de 76 años con Parkinson desde hace 11 años y <span class='hy'>deterioro cognitivo que ya limita sus actividades</span>. Se descartaron causas reversibles. ¿Qué fármaco tiene mejor respaldo?",
  "options": [
   "Rivastigmina",
-  "Trihexifenidilo",
+  "Rasagilina",
   "Memantina",
   "Donepezilo"
  ],
@@ -26671,12 +26671,20 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Parkinson's disease (NEJM), síntomas motores",
    "texto": "Anticholinergic drugs targeting tremor are less commonly used now than in the past because they may cause worsening cognition in older patients."
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), síntomas motores",
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors, or MAO-B"
+  },
+  {
+   "donde": "Parkinson's disease (NEJM), tabla 1",
+   "texto": "MAO-B inhibitor … Selegiline … Rasagiline"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la única clasificada como clínicamente útil en esta demencia.",
-  "No: es anticolinérgico y puede empeorar la cognición.",
+  "No: se usa para los síntomas motores, no para la cognición.",
   "No: la clasificación de utilidad clínica es para la rivastigmina, no para la memantina.",
   "No: es de la misma clase, pero la utilidad clínica reconocida es la de la rivastigmina."
  ]
@@ -27779,7 +27787,7 @@ MP_CONTENIDO.agregar({
  "correct": 3,
  "whyCorrect": "Una rigidez de 15 kPa o más suele confirmar cirrosis.",
  "pearl": "La inflamación hepática y la congestión venosa por falla cardíaca pueden dar un valor alto falso.",
- "trap": "Confundir el umbral de cirrosis con el nivel que supone hipertensión portal.",
+ "trap": "Dar por confirmada la cirrosis con un valor de riesgo intermedio.",
  "cita": [
   {
    "donde": "Cirrhosis (JAMA), resumen",
@@ -28002,10 +28010,6 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Cirrhosis (JAMA), tabla 2",
-   "texto": "reduces 3-mo mortality in RCT of 126 patients from 41% to 22%; kidney injury occurred in 33% vs 6%"
-  },
-  {
-   "donde": "Cirrhosis (JAMA), tabla 2",
    "texto": "albumin infusions can increase risk of pulmonary edema"
   },
   {
@@ -28019,6 +28023,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Cirrhosis (JAMA), encefalopatía hepática",
    "texto": "secondary prophylaxis also includes rifaximin, 550 mg, twice a day."
+  },
+  {
+   "donde": "Cirrhosis (JAMA), tabla 2",
+   "texto": "Albumin: compared with antibiotics alone, reduces 3-mo mortality in RCT of 126 patients from 41% to 22%; kidney injury occurred in 33% vs 6%"
   }
  ],
  "verificado": "2026-12-31",
@@ -35657,7 +35665,7 @@ MP_CONTENIDO.agregar({
   "Anti-CD38 con lenalidomida y dexametasona",
   "Bortezomib con lenalidomida y dexametasona",
   "Anti-CD38 con bortezomib, lenalidomida y dexametasona",
-  "Ciclofosfamida con lenalidomida y dexametasona"
+  "Anti-CD38 con ciclofosfamida, lenalidomida y dexametasona"
  ],
  "correct": 2,
  "whyCorrect": "La inducción con cuatro fármacos es el estándar. Reemplazó a los esquemas de tres fármacos en la mayoría de los candidatos a trasplante.",
@@ -35686,7 +35694,7 @@ MP_CONTENIDO.agregar({
   "No: ese triplete se reserva para pacientes frágiles no candidatos.",
   "No: los cuatro fármacos reemplazaron a los tripletes en la mayoría de candidatos.",
   "Correcta: es el esquema estándar de cuatro fármacos.",
-  "No: el estándar son cuatro fármacos con anticuerpo anti-CD38."
+  "No: le falta el inhibidor de proteasoma del estándar."
  ]
 },
 {
@@ -36028,7 +36036,7 @@ MP_CONTENIDO.agregar({
 {
  "id": "mi-c1014",
  "tipo": "diagnostico",
- "topic": "Hematología · Mieloma múltiple: profilaxis antes de biespecíficos",
+ "topic": "Hematología · Mieloma múltiple: toxicidad de los biespecíficos",
  "difficulty": "avanzada",
  "src": "nejm_mieloma26",
  "vignette": "Mujer de 63 años con mieloma refractario recibe un <span class='hy'>anticuerpo biespecífico</span> y presenta disgeusia y cambios en las uñas y la piel. ¿Cuál es el más probable?",
@@ -36626,7 +36634,7 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Guía ESC de insuficiencia cardiaca, laboratorios básicos",
-   "texto": "Basic investigations, such as serum urea and electrolytes, creatinine, full blood count, glycated haemoglobin, lipids, iron status [transferrin saturation (TSAT) and ferritin], liver and thyroid function tests, are recommended to assess for and evaluate comorbidities"
+   "texto": "Basic investigations, such as serum urea and electrolytes, creatinine, full blood count, glycated haemoglobin, lipids, iron status [transferrin saturation (TSAT) and ferritin], liver and thyroid function tests, are recommended to assess for and evaluate comorbidities, to provide prognostic information, and to guide potential therapy."
   }
  ],
  "verificado": "2026-12-31",
@@ -37736,12 +37744,12 @@ MP_CONTENIDO.agregar({
  "vignette": "Esquiador rescatado de un alud, sin pulso y muy frío. El equipo decide aplazar la <span class='hy'>adrenalina</span>. ¿Cuál es la razón?",
  "options": [
   "Se metaboliza lento y puede acumularse",
-  "Deja de producir vasoconstricción periférica",
-  "Se degrada antes por la temperatura baja",
+  "Se elimina más rápido por la diuresis del frío",
+  "Anula el efecto de las descargas eléctricas",
   "Enfría más al reducir el flujo de la piel"
  ],
  "correct": 0,
- "whyCorrect": "Con la hipotermia el metabolismo está enlentecido y la adrenalina puede acumularse y ser tóxica. Puede ser razonable diferirla hasta una temperatura central de 30 °C.",
+ "whyCorrect": "Con la hipotermia el corazón puede responder menos a los fármacos, y el metabolismo enlentecido hace que la adrenalina se acumule y sea tóxica. Puede ser razonable diferirla hasta una temperatura central de 30 °C.",
  "pearl": "El umbral descrito para diferirla en el adulto es 30 °C.",
  "trap": "Administrarla igual que en normotermia.",
  "cita": [
@@ -37750,16 +37758,16 @@ MP_CONTENIDO.agregar({
    "texto": "It may be reasonable to defer administration of epinephrine until the core temperature is ≥30 °C (86 °F) for adults in hypothermic cardiac arrest."
   },
   {
-   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, sustento de la adrenalina",
-   "texto": "slowed metabolism due to hypothermia raises concerns for epinephrine accumulation and toxicity."
+   "donde": "Guía AHA de reanimación en circunstancias especiales, hipotermia, texto de apoyo",
+   "texto": "However, hypothermic hearts may be less responsive to cardiovascular drugs, and slowed metabolism due to … hypothermia raises concerns for epinephrine accumulation and toxicity."
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: el metabolismo enlentecido lleva a acumulación y toxicidad.",
-  "No: la razón descrita es la acumulación por metabolismo lento.",
-  "No: ocurre lo contrario, se metaboliza más lento.",
-  "No: la razón descrita es la acumulación, no la pérdida de calor."
+  "No: ocurre lo contrario, el metabolismo se enlentece.",
+  "No: las razones descritas son la menor respuesta del corazón frío y la acumulación.",
+  "No: las razones descritas son la menor respuesta del corazón frío y la acumulación."
  ]
 },
 {
@@ -47557,13 +47565,13 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Parkinson's disease (NEJM), síntomas motores",
-   "texto": "such as amantadine and istradefylline, can sometimes ameliorate motor fluctuations"
+   "texto": "such as amantadine and istradefylline, can sometimes ameliorate motor fluctuations and reduce … dyskinesia when used as adjunctive therapy"
   }
  ],
  "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: la levodopa oral es el tratamiento principal de los síntomas motores.",
-  "No: se usa como complemento para las fluctuaciones motoras.",
+  "No: no es el tratamiento principal; se usa como complemento.",
   "No: se indica con fluctuaciones motoras que los fármacos controlan mal.",
   "No: los agonistas se usan menos que antes por sus efectos adversos."
  ]
@@ -47798,7 +47806,7 @@ MP_CONTENIDO.agregar({
   "Midodrina",
   "Tamsulosina",
   "Aumentar la levodopa",
-  "Amantadina"
+  "Entacapona"
  ],
  "correct": 0,
  "whyCorrect": "Si las medidas no bastan, se añaden medicamentos que suben la presión, como fludrocortisona, midodrina o droxidopa.",
@@ -47815,11 +47823,11 @@ MP_CONTENIDO.agregar({
   },
   {
    "donde": "Parkinson's disease (NEJM), síntomas motores",
-   "texto": "Common dose-related side effects include dyskinesia (hyperkinetic involuntary movements), development or worsening of hallucinations or behavioral problems, orthostatic hypotension, and nausea."
+   "texto": "short half-life of levodopa … Common dose-related side effects include dyskinesia (hyperkinetic involuntary movements), development or worsening of hallucinations or behavioral problems, orthostatic hypotension, and nausea."
   },
   {
    "donde": "Parkinson's disease (NEJM), síntomas motores",
-   "texto": "such as amantadine and istradefylline, can sometimes ameliorate motor fluctuations"
+   "texto": "The effect of levodopa can be enhanced by adding catechol-O-methyltransferase (COMT) inhibitors"
   }
  ],
  "verificado": "2026-12-31",
@@ -47827,7 +47835,7 @@ MP_CONTENIDO.agregar({
   "Correcta: es uno de los fármacos para subir la presión.",
   "No: es un alfabloqueador para síntomas prostáticos, no sube la presión.",
   "No: la levodopa puede causar hipotensión ortostática.",
-  "No: se usa para las fluctuaciones motoras, no para la presión."
+  "No: potencia el efecto de la levodopa; no sube la presión."
  ]
 },
 {
@@ -55697,6 +55705,10 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Cirrhosis (JAMA), peritonitis bacteriana espontánea",
    "texto": "25% albumin (1.5 g/kg on day 1"
+  },
+  {
+   "donde": "Cirrhosis (JAMA), peritonitis bacteriana espontánea",
+   "texto": "Spontaneous bacterial peritonitis should be treated with guidelinerecommended third-generation cephalosporins such as ceftriaxone, 2 g, daily and intravenous albumin"
   }
  ],
  "verificado": "2026-12-31",

@@ -27,6 +27,7 @@ bloque anota aquí con cuántos llegó:
 | 4 | 100 | 28 por respaldo, distractores o redacción (12 de gravedad media); ninguna clave contradice la fuente. Pasada de pistas: 39 (22 claras y 17 leves) |
 | 5 | 100 | 35 por respaldo, distractores o redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 46 (casos distintos). Revisión de los 64 cambiados: 1 cita mezclada, 6 fallos medios y varios leves |
 | 6 | 100 | 24 por respaldo y redacción (2 de gravedad alta); ninguna clave con la letra equivocada. Pasada de pistas: 71 (39 claras y 32 leves). Revisión de los 71 cambiados: 1 fallo alto, 6 medios y 42 leves. Tercera vuelta, 37 casos: 1 alto, 1 medio y varios leves. Cuarta, 4 casos: 1 medio y 1 leve. Quinta, 4 casos de pistas que habían quedado: 1 medio y 2 leves |
+| 7 | 100 | 40 por respaldo, redacción o pistas (5 de gravedad alta: una segunda opción defendible, pasos sin respaldo y casos que se regalaban la respuesta). Revisión de los 40 cambiados: ninguno alto; 10 leves y 3 sugerencias |
 
 ## 2. Conseguir el documento completo de cada fuente
 
