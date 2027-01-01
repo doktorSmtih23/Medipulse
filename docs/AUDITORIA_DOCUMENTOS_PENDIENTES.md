@@ -42,6 +42,7 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 | 3 | Functional (Nonorganic) Enuresis and Daytime Urinary Incontinence in Children and Adolescents: Clinical Guideline for Assessment and Treatment (von Gontard A, Kuwertz-Bröking E) (2023) | https://doi.org/10.1024/1422-4917/a000929 |
 | 3 | Management of pediatric Crohn's disease: an ECCO-ESPGHAN guideline update (Shouval DS et al.) (2026) | https://doi.org/10.1093/ecco-jcc/jjag084 |
 | 3 | Brazilian Psychiatric Association guidelines for the treatment of eating disorders (2026) | https://doi.org/10.47626/1516-4446-2026-5102 |
+| 2 | Clinical Practice Guideline: Adult Sinusitis Update (Payne SC et al., AAO-HNSF) (2025). El resumen ejecutivo indica una primera línea distinta a la de orl-c06: revisarlo con el texto completo | https://doi.org/10.1002/ohn.1344 |
 | 2 | Cryptorchidism (undescended testicle) (Nguyen V et al.) (2023) | https://pubmed.ncbi.nlm.nih.gov/37843945/ |
 | 2 | Temporomandibular disorders: rapid evidence review (Matheson EM et al.) (2023) | https://pubmed.ncbi.nlm.nih.gov/36689971/ |
 | 2 | Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines (2025) | https://doi.org/10.1001/jama.2025.7529 |

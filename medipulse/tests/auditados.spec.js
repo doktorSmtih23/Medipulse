@@ -63,19 +63,25 @@ test("Hoy no sugiere una especialidad sin casos para practicar", async ({ page }
   r.sugeridas.forEach(s => expect(r.reales[s], s).toBeGreaterThan(0));
 });
 
-// Una especialidad que hoy no tiene ningún caso auditado (cambia con cada bloque que se audita).
-const sinAuditados = async page => {
-  const s = await page.evaluate(() => [...SPECS, ...SPECS_MODULOS].find(e => QUESTIONS.some(q => q.specialty === e) && !QUESTIONS_BANCO.some(q => q.specialty === e)));
-  expect(s, "ya no queda una especialidad sin auditados: armar la condición en la prueba").toBeTruthy();
-  return s;
-};
+// Una especialidad sin ningún caso auditado. Con los bloques puede que ya no quede ninguna: entonces se arma
+// la condición quitando, solo en esta sesión, los auditados de una.
+const sinAuditados = page => page.evaluate(() => {
+  const vacia = e => QUESTIONS.some(q => q.specialty === e) && !QUESTIONS_BANCO.some(q => q.specialty === e);
+  let especialidad = [...SPECS, ...SPECS_MODULOS].find(vacia);
+  if (!especialidad) {
+    especialidad = QUESTIONS_BANCO[0].specialty;
+    QUESTIONS.filter(q => q.specialty === especialidad).forEach(q => AUDITADOS.delete(String(q.id)));
+    rebuild();
+  }
+  return {especialidad, auditados: QUESTIONS_BANCO.length};
+});
 
 test("en Practicar se pueden incluir los casos sin auditar, y los conteos dicen lo que hay", async ({ page }) => {
-  const vacia = await sinAuditados(page);
+  const {especialidad: vacia, auditados} = await sinAuditados(page);
   await page.evaluate(() => go("banco"));
   const casilla = page.locator("#qSinAud"), todas = page.locator('#qSpecs [data-sp=""] .cnt'), sp = page.locator(`#qSpecs [data-sp="${vacia}"]`);
   await expect(casilla).not.toBeChecked();
-  await expect(todas).toHaveText(String(AUDITADOS.length));
+  await expect(todas).toHaveText(String(auditados));
   await expect(sp).toBeDisabled();
   await casilla.check();
   const total = await page.evaluate(() => QUESTIONS.length);
@@ -88,7 +94,7 @@ test("en Practicar se pueden incluir los casos sin auditar, y los conteos dicen 
 });
 
 test("una especialidad sin auditados que quedó elegida se puede quitar y explica por qué está vacía", async ({ page }) => {
-  const vacia = await sinAuditados(page);
+  const {especialidad: vacia} = await sinAuditados(page);
   await page.evaluate(s => { prac().specs = [s]; save(); go("banco"); }, vacia);
   await expect(page.locator("#qSinCasos")).toContainText("sin auditar");
   await page.locator(`#qSpecs [data-sp="${vacia}"]`).click();

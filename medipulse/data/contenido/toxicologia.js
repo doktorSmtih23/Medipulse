@@ -14,12 +14,12 @@ MP_CONTENIDO.agregar({
       "topic": "Acetaminofén · Nivel sobre la línea de tratamiento",
       "difficulty": "residencia",
       "src": "dart_apap23",
-      "vignette": "Mujer de 23 años que ingirió acetaminofén en un intento suicida; la hora es confiable. Llega asintomática. El nivel sérico tomado a las <span class='hy'>6 horas</span> de la ingesta es de <span class='hy'>160 µg/mL</span>, por encima de la línea de tratamiento del nomograma. Las transaminasas son normales. ¿Qué haces?",
+      "vignette": "Mujer de 23 años que ingirió acetaminofén en un intento suicida; la hora es confiable. Llega asintomática. El nivel sérico tomado a las <span class='hy'>6 horas</span> de la ingesta es de <span class='hy'>160 µg/mL</span>. Las transaminasas son normales. ¿Qué haces?",
       "options": [
-        "Esperar a que suban las transaminasas para tratar",
-        "Acetilcisteína: al menos 300 mg/kg en 20 a 24 h",
-        "Repetir el nivel en 4 horas antes de decidir",
-        "Carbón activado y alta si sigue asintomática"
+        "Iniciar acetilcisteína cuando suban las transaminasas",
+        "Iniciar acetilcisteína IV desde este momento",
+        "Repetir el nivel en 4 horas y luego decidir",
+        "Dar carbón activado y alta si sigue asintomática"
       ],
       "correct": 1,
       "whyCorrect": "Un nivel tomado entre las 4 y las 24 horas que cae en la línea de tratamiento o por encima obliga a iniciar acetilcisteína, con un esquema que dé al menos 300 mg/kg en las primeras 20 a 24 horas. No se espera a que suban las transaminasas.",
@@ -33,12 +33,20 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, administración de acetilcisteína",
           "texto": "The panel recommended use of a regimen that delivers at least 300 mg/kg orally or intravenously during the first 20 to 24 hours of treatment."
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Figure 2",
+          "texto": "The treatment line (safety line) beginning at 150 μg/mL at 4 hours"
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Figure 2",
+          "texto": "A line beginning at 300 μg/mL at 4 hours was derived as 50% greater than the original nomogram line to denote patients and increased risk of developing liver injury"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: con el nivel sobre la línea se trata ya; no se esperan las transaminasas.",
-        "Correcta: el nivel a las 6 horas está sobre la línea de tratamiento, así que se inicia acetilcisteína (mínimo 300 mg/kg en 20 a 24 h).",
+        "Correcta: 160 µg/mL a las 6 horas queda sobre la línea de tratamiento.",
         "No: un nivel entre 4 y 24 horas sobre la línea ya es indicación de acetilcisteína.",
         "No: el carbón no reemplaza a la acetilcisteína cuando el nivel está sobre la línea."
       ]
@@ -52,9 +60,9 @@ MP_CONTENIDO.agregar({
       "vignette": "Hombre de 31 años hallado en su casa junto a un frasco vacío de acetaminofén. Está somnoliento por alcohol y <span class='hy'>no sabe a qué hora tomó las tabletas</span>: pudo ser anoche o esta mañana. Nivel de acetaminofén <span class='hy'>40 µg/mL</span>; AST y ALT normales. ¿Qué haces?",
       "options": [
         "Graficar el nivel en el nomograma asumiendo 4 horas",
-        "No tratar: 40 µg/mL queda bajo la línea a toda hora",
-        "Repetir el nivel en 4 horas y decidir con ese valor",
-        "Iniciar acetilcisteína hasta cumplir los criterios"
+        "Dar carbón activado y vigilar las transaminasas",
+        "Diferir la acetilcisteína hasta que suban AST o ALT",
+        "Iniciar acetilcisteína sin usar el nomograma"
       ],
       "correct": 3,
       "whyCorrect": "Si la hora de la ingesta no es confiable, no se usa el nomograma: se sigue la ruta de historia desconocida. En ella, un nivel mayor de 10 µg/mL o transaminasas anormales indican acetilcisteína. Ante la duda, el consenso prefiere tratar.",
@@ -66,20 +74,24 @@ MP_CONTENIDO.agregar({
           "texto": "If in doubt, the history should be considered unreliable, and the pathway for unreliable or unknown history should be followed (Figure 1)."
         },
         {
-          "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, figura 1 (historia poco confiable o desconocida)",
+          "donde": "Dart 2023, figura 1 (historia no confiable: esta casilla lleva a dar acetilcisteína)",
           "texto": "Acetaminophen concentration >10 μg/mL or AST/ALT abnormal"
         },
         {
           "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, discusión",
           "texto": "it is recommended that if there is any doubt about the history, the patient receive acetylcysteine."
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Results",
+          "texto": "The nomogram applies only for acute ingestions"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: sin una hora confiable el nomograma no se puede usar.",
-        "No: con la hora desconocida no se compara con la línea; un nivel mayor de 10 µg/mL basta para tratar.",
-        "No: con historia desconocida y un nivel mayor de 10 µg/mL se inicia el tratamiento, no se espera.",
-        "Correcta: historia desconocida y nivel mayor de 10 µg/mL indican acetilcisteína hasta cumplir los criterios para suspenderla."
+        "No: con historia desconocida y un nivel mayor de 10 µg/mL se necesita acetilcisteína.",
+        "No: con historia desconocida basta un nivel mayor de 10 µg/mL para tratar, aunque las transaminasas sean normales.",
+        "Correcta: historia desconocida y nivel mayor de 10 µg/mL indican acetilcisteína."
       ]
     },
     {
@@ -92,7 +104,7 @@ MP_CONTENIDO.agregar({
       "options": [
         "Acetilcisteína hasta los criterios de suspensión",
         "Graficar el nivel en el nomograma de Rumack-Matthew revisado",
-        "No tratar: el nivel es menor de 20 µg/mL",
+        "Iniciar acetilcisteína si el nivel supera 20 µg/mL",
         "Carbón activado en dosis única y nuevo nivel"
       ],
       "correct": 0,
@@ -107,13 +119,17 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, figura 4",
           "texto": "The revised nomogram should not be used for assessment of repeated ingestions that span more than 24 hours."
+        },
+        {
+          "donde": "Dart 2023, figura 4 (ingesta supraterapéutica repetida)",
+          "texto": "Figure 4. Management of Repeated Supratherapeutic Ingestion of Acetaminophen Reliable and accurate history Adult or pediatric patient • Patient history of repeated ingestion and findings consistent with acetaminophen toxicity (repeated vomiting, right upper quadrant abdominal tenderness, or mental health status change) • Ingestion period 24-48 h: 6 g/d or 150 mg/kg/d (whichever is less) • Ingestion period greater than 48 h: 4 g/d or 100 mg/kg/d (whichever is less) Gastrointestinal decontamination not recommended"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "Correcta: la ALT alterada basta para indicar acetilcisteína en la ingesta repetida, aunque el nivel sea bajo.",
         "No: el nomograma no se usa en ingestas repetidas de más de 24 horas.",
-        "No: el nivel menor de 20 µg/mL no excluye; la ALT alterada indica tratar.",
+        "No: con la ALT alterada se trata aunque el nivel sea menor de 20 µg/mL.",
         "No: en la ingesta repetida no se recomienda descontaminación intestinal."
       ]
     },
@@ -123,37 +139,45 @@ MP_CONTENIDO.agregar({
       "topic": "Acetaminofén · Criterios para suspender la acetilcisteína",
       "difficulty": "avanzada",
       "src": "dart_apap23",
-      "vignette": "Hombre de 20 años con sobredosis aguda de acetaminofén que completó <span class='hy'>21 horas de acetilcisteína IV</span>. Antes de terminar la infusión: nivel menor de 10 µg/mL, ALT 380 U/L (ayer 520) e <span class='hy'>INR 2,4</span>. Está bien. ¿Qué haces?",
+      "vignette": "Hombre de 20 años con sobredosis aguda de acetaminofén que lleva <span class='hy'>20 horas de acetilcisteína IV</span>. En este momento: nivel menor de 10 µg/mL, ALT 380 U/L (ayer 520) e <span class='hy'>INR 2,4</span>. Está bien. ¿Qué haces?",
       "options": [
-        "Suspenderla: ya completó el protocolo de 21 horas",
-        "Suspenderla: el nivel ya es menor de 10 µg/mL",
+        "Suspenderla al completar el protocolo de 21 horas",
+        "Suspenderla: el nivel es menor de 10 µg/mL",
         "Seguir a 6,25 mg/kg/h o más y repetir pruebas",
-        "Suspenderla y aplicar vitamina K por el INR"
+        "Bajar la infusión a la mitad hasta que la ALT sea normal"
       ],
       "correct": 2,
-      "whyCorrect": "La acetilcisteína no se suspende por tiempo sino por criterios: nivel menor de 10 µg/mL, INR menor de 2,0, transaminasas normales o en descenso y paciente bien. Con INR de 2,4 se continúa la infusión a 6,25 mg/kg/h o más y se repiten las pruebas cada 12 a 24 horas.",
+      "whyCorrect": "La acetilcisteína no se suspende por tiempo sino por criterios: nivel menor de 10 µg/mL, INR menor de 2,0, transaminasas normales o en descenso del 25 al 50 % desde el pico y paciente bien. Con INR de 2,4 se continúa la infusión a 6,25 mg/kg/h o más y se repiten las pruebas cada 12 a 24 horas.",
       "pearl": "Error frecuente y potencialmente fatal: suspender a las 20 o 21 horas sin reevaluar.",
       "trap": "Suspender al terminar las 21 horas del inserto.",
       "cita": [
         {
-          "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, figura 3 (criterios para suspender)",
-          "texto": "Acetaminophen concentration <10 μg/mL • INR <2.0 • ALT/AST normal for patient or if elevated have decreased"
-        },
-        {
-          "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, figura 3",
-          "texto": "Continue IV NAC at rate of at least 6.25 mg/kg/h • Draw acetaminophen concentration, AST/ALT, and PT/INR every 12-24 h"
-        },
-        {
           "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, administración de acetilcisteína",
           "texto": "A common clinical error is to administer acetylcysteine for a period of 20 or 21 hours and then discontinue without reassessment of the patient."
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Figure 3",
+          "texto": "Continue IV NAC at rate of at least 6.25 mg/kg/h"
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Figure 3",
+          "texto": "Draw acetaminophen concentration, AST/ALT, and PT/INR every 12-24 h"
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Discussion",
+          "texto": "Another potentially fatal error is premature termination of the acetylcysteine infusion"
+        },
+        {
+          "donde": "Dart 2023, figura 3 (criterios de suspensión)",
+          "texto": "• Acetaminophen concentration <10 μg/mL • INR <2.0 • ALT/AST normal for patient or if elevated have decreased from peak (25%-50%) • Patient is clinically well"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la duración la deciden los criterios de suspensión, no las 21 horas.",
+        "No: la duración la deciden los criterios de suspensión, no las horas de infusión.",
         "No: el nivel cumple, pero el INR de 2,4 no (debe ser menor de 2,0).",
         "Correcta: el INR sigue en 2,0 o más, así que se continúa a 6,25 mg/kg/h o más y se repiten las pruebas en 12 a 24 h.",
-        "No: el INR alto refleja el daño hepático y obliga a seguir con acetilcisteína."
+        "No: la infusión no se baja de 6,25 mg/kg/h y no se exige una ALT normal."
       ]
     },
     {
@@ -181,13 +205,25 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Dart RC et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023, discusión",
           "texto": "The panel concluded that the data available did not support a standard recommendation."
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Discussion",
+          "texto": "The addition of fomepizole to acetylcysteine in the treatment of serious acetaminophen ingestions has been proposed"
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Figure 1",
+          "texto": "Single-dose activated charcoal (SDAC) should be considered in patients with acute ingestion of a potentially liver-toxic amount of acetaminophen unless the patient is unable to control airway or has contraindications to its use"
+        },
+        {
+          "donde": "JAMA Netw Open 2023 (consenso de acetaminofén), Enhanced elimination",
+          "texto": "The oral acetylcysteine regimen does not require adjustment during hemodialysis"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: el consenso no encontró datos para recomendar fomepizol de rutina.",
         "Correcta: nivel de 900 µg/mL o más con acidosis y estupor indica hemodiálisis, con la acetilcisteína IV a 12,5 mg/kg/h o más.",
-        "No: lo indicado en este escenario es la hemodiálisis, no el carbón en dosis múltiples.",
+        "No: exige proteger la vía aérea y no reemplaza la diálisis.",
         "No: con estupor, acidosis y nivel de 950 µg/mL hay criterio de hemodiálisis."
       ]
     },
@@ -220,9 +256,13 @@ MP_CONTENIDO.agregar({
         {
           "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), recomendación 4",
           "texto": "Lay and trained rescuers should not delay performing standard resuscitation or activating the emergency response system while administering an opioid antagonist (eg, naloxone) or awaiting the person’s response to an opioid antagonist."
+        },
+        {
+          "donde": "AHA 2025 (circunstancias especiales), opioides",
+          "texto": "Opioid antagonists may require several minutes and repeated doses to reverse respiratory arrest, particularly when administered by the intranasal or IM route"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "Correcta: tiene pulso definido y casi no respira: ventilación con bolsa-máscara más naloxona.",
         "No: hay pulso definido; lo que falta es ventilación, no compresiones.",
@@ -240,8 +280,8 @@ MP_CONTENIDO.agregar({
       "options": [
         "Naloxona intranasal y esperar 2 minutos su efecto",
         "Intubación orotraqueal antes de cualquier otra medida",
-        "Solo ventilaciones hasta que actúe la naloxona IN",
-        "RCP de alta calidad; naloxona sin interrumpirla"
+        "Ventilar con bolsa hasta que actúe la naloxona",
+        "RCP de alta calidad; naloxona si no la interrumpe"
       ],
       "correct": 3,
       "whyCorrect": "En el paro cardiaco por sospecha de opioides, la prioridad es la RCP de alta calidad con compresiones y ventilaciones. La naloxona puede ser razonable siempre que no interfiera con la RCP; sin gasto cardiaco es poco probable que funcione y no revierte la fibrilación ventricular.",
@@ -255,13 +295,17 @@ MP_CONTENIDO.agregar({
         {
           "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), texto de apoyo 1, 2 y 4",
           "texto": "Opioid antagonists are extremely unlikely to benefit an adult or child in cardiac arrest who is not receiving CPR and do not reverse VF."
+        },
+        {
+          "donde": "AHA 2025 (circunstancias especiales), opioides",
+          "texto": "are unlikely to work in the absence of cardiac output"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: no se retrasa la RCP esperando el efecto de la naloxona.",
         "No: sin pulso la prioridad son las compresiones de alta calidad.",
-        "No: sin pulso se dan compresiones y ventilaciones, no solo ventilaciones.",
+        "No: sin pulso se requieren compresiones además de ventilar.",
         "Correcta: en paro, RCP de alta calidad; la naloxona solo si no interfiere con ella."
       ]
     },
@@ -273,10 +317,10 @@ MP_CONTENIDO.agregar({
       "src": "aha_rcp",
       "vignette": "Hombre de 41 años en programa de <span class='hy'>metadona</span> que tomó dosis extra. Llegó con bradipnea y despertó con naloxona IV. A los 40 minutos está alerta, con signos vitales normales, y <span class='hy'>pide el alta</span>. ¿Qué haces?",
       "options": [
-        "Alta: lleva más de 30 minutos despierto",
-        "Alta sin naloxona y cita por consulta externa",
-        "Observarlo: la metadona dura más",
-        "Alta si tolera la vía oral y camina sin ayuda"
+        "Dar alta ahora en compañía de un familiar",
+        "Dar alta con naloxona y cita por consulta externa",
+        "Prolongar la observación en urgencias",
+        "Iniciar infusión de naloxona aunque esté alerta"
       ],
       "correct": 2,
       "whyCorrect": "Tras responder a la naloxona, el adulto se observa en el servicio hasta tener bajo riesgo de recaída de la depresión respiratoria, conciencia normal y signos vitales normales. Con un opioide de acción prolongada como la metadona puede requerirse una observación más larga. Al alta se entrega naloxona con educación.",
@@ -284,24 +328,28 @@ MP_CONTENIDO.agregar({
       "trap": "Dar de alta porque ya despertó: la naloxona se acaba antes que la metadona.",
       "cita": [
         {
-          "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), tras respuesta a antagonistas, recomendación 1",
-          "texto": "Adults with opioid overdose who respond to opioid antagonists (eg, naloxone) should be observed in a health care setting until a low risk of recurrent respiratory depression, normal level of consciousness, and normal vital signs are achieved."
-        },
-        {
           "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), texto de apoyo",
           "texto": "a period of observation may be required to safely discharge an adult with a life-threatening overdose of a long-acting or sustained-release opioid."
         },
         {
-          "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), educación y distribución, recomendación 1",
-          "texto": "Adults who are treated for opioid overdose should receive an opioid antagonist (eg, naloxone) and teaching at the time of discharge from a health care setting."
+          "donde": "AHA 2025 (circunstancias especiales), opioides",
+          "texto": "Adults who are treated for opioid overdose should receive an opioid antagonist (eg, naloxone) and teaching at the time of discharge"
+        },
+        {
+          "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), texto de apoyo",
+          "texto": "Adults with opioid overdose who respond to opioid antagonists (eg, naloxone) should be observed in a health care setting until a low risk of recurrent respiratory depression, normal level of consciousness, and normal vital signs are achieved."
+        },
+        {
+          "donde": "2025 AHA Guidelines for CPR and ECC, Part 10: Special Circumstances (Toxicology: Opioid Overdose), texto de apoyo",
+          "texto": "Treatment options for recurrent respiratory depression include repeat doses of an opioid antagonist or an IV infusion of naloxone"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: con un opioide de acción prolongada no basta un tiempo fijo corto; se observa hasta tener bajo riesgo de recaída.",
-        "No: al alta debe recibir naloxona y educación.",
+        "No: con un opioide de acción prolongada no basta un tiempo corto despierto; se observa hasta tener bajo riesgo de recaída.",
+        "No: entregar naloxona no reemplaza la observación.",
         "Correcta: la metadona es de acción prolongada; se observa hasta tener bajo riesgo de recaída, conciencia y signos vitales normales.",
-        "No: el criterio es el riesgo de recaída de la depresión respiratoria, no tolerar la vía oral."
+        "No: las dosis repetidas o la infusión son para la depresión respiratoria que recae."
       ]
     },
     {
@@ -504,14 +552,22 @@ MP_CONTENIDO.agregar({
       "cita": [
         {
           "donde": "Hoffman RJ, Nillas A. Toxidromes and a general approach to poisoning. Arch Dis Child 2025, toxidrome anticolinérgico",
-          "texto": "Physostigmine may cause cardiac dysrhythmia and death in patients with tricyclic antidepressant (TCA) toxicity. Therefore, physostigmine should only be administered after review of a 12- lead ECG is obtained and is confirmed to be absent of any TCA cardiac effects."
+          "texto": "Atropine, a potent and rapidly acting anticholinergic medication, should be available at the bedside when physostigmine is administered"
         },
         {
-          "donde": "Hoffman RJ, Nillas A. Toxidromes and a general approach to poisoning. Arch Dis Child 2025, toxidrome anticolinérgico",
-          "texto": "Atropine, a potent and rapidly acting anticholinergic medication, should be available at the bedside when physostigmine is administered"
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "Physostigmine may cause cardiac dysrhythmia and death in patients with tricyclic antidepressant (TCA) toxicity"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "12- lead ECG is obtained and is confirmed to be absent of any TCA cardiac effects"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "The anticholinergic toxidrome mnemonic is ‘red as a beet, dry as a bone, blind as a bat, mad as a hatter, and full as a flask"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: el nivel no decide el uso de fisostigmina; el ECG sí.",
         "Correcta: la fisostigmina solo se aplica tras un ECG sin efectos de tricíclicos.",
@@ -525,12 +581,12 @@ MP_CONTENIDO.agregar({
       "topic": "Benzodiacepinas · Uso de flumazenil",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
-      "vignette": "Mujer de 52 años con epilepsia que toma <span class='hy'>alprazolam a diario desde hace años</span>. La traen somnolienta tras tomar muchas tabletas. Responde al estímulo verbal, protege la vía aérea y tiene <span class='hy'>signos vitales normales</span>. ¿Qué haces?",
+      "vignette": "Mujer de 52 años con epilepsia que toma alprazolam a diario desde hace años. La traen somnolienta tras tomar muchas tabletas. Responde al estímulo verbal, protege la vía aérea y tiene <span class='hy'>signos vitales normales</span>. ¿Qué haces?",
       "options": [
         "Flumazenil 0,2 mg IV en bolo",
         "Intubación profiláctica por la sobredosis",
         "Carbón activado por sonda",
-        "Soporte, sin flumazenil"
+        "Soporte y vigilancia estrecha"
       ],
       "correct": 3,
       "whyCorrect": "Coma o somnolencia con signos vitales normales es el toxidrome GABAérgico. El flumazenil puede precipitar abstinencia en pacientes tolerantes y convulsiones; su uso se limita a no tolerantes y se evita en epilepsia. Con depresión del sistema nervioso central, el carbón activado está contraindicado por riesgo de aspiración.",
@@ -544,14 +600,22 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Hoffman RJ, Nillas A. Toxidromes and a general approach to poisoning. Arch Dis Child 2025, descontaminación",
           "texto": "Due to risk of aspiration, AC is contraindicated in patients with compromised airways or CNS depression."
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "The GABAergic toxidrome is described as ‘coma with normal vital signs"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "it may precipitate benzodiazepine withdrawal in tolerant patients, or seizure in any patient"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: es tolerante y tiene epilepsia; el flumazenil puede precipitar abstinencia o convulsiones.",
         "No: responde al estímulo verbal y protege la vía aérea; basta el soporte.",
         "No: con depresión del sistema nervioso central el carbón está contraindicado por aspiración.",
-        "Correcta: soporte sin flumazenil por la tolerancia y la epilepsia."
+        "Correcta: soporte, dada la tolerancia y la epilepsia."
       ]
     },
     {
@@ -573,19 +637,15 @@ MP_CONTENIDO.agregar({
       "trap": "Usar antiarrítmicos IA o IC para el QRS ancho del tricíclico.",
       "cita": [
         {
-          "donde": "Vega IL et al. Acute Medication Poisoning. Am Fam Physician 2024, tabla 5 (toxicidad por bloqueadores de canales de sodio)",
-          "texto": "hypertonic sodium bicarbonate boluses for prolonged QRS interval (> 100 ms in patient with normal baseline QRS), repeat as needed to decrease the QRS interval to < 100 ms"
+          "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), tabla de antídotos, adultos",
+          "texto": "Sodium channel blocker toxicity (e.g., antidysrhythmics, antihistamines, class IA/IC tricyclic antidepressants)22,32 Benzodiazepines for seizures (avoid barbiturates and phenytoin): lorazepam, 2 to 4 mg; hypertonic sodium bicarbonate boluses for seizure; hypertonic sodium bicarbonate boluses for prolonged QRS interval (> 100 ms in patient with normal baseline QRS), repeat as needed to decrease the QRS interval to < 100 ms; may also start an isotonic sodium bicarbonate maintenance fluid infusion after stabilization with hypertonic sodium bicarbonate with a goal serum pH of 7.5 to 7.55"
         },
         {
-          "donde": "Vega IL et al. Acute Medication Poisoning. Am Fam Physician 2024, tabla 5 (toxicidad por bloqueadores de canales de sodio)",
-          "texto": "avoid physostigmine and class IA and IC antidysrhythmics"
-        },
-        {
-          "donde": "Vega IL et al. Acute Medication Poisoning. Am Fam Physician 2024, tabla 5 (toxicidad por bloqueadores de canales de sodio)",
-          "texto": "Benzodiazepines for seizures (avoid barbiturates and phenytoin)"
+          "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), tabla de antídotos, adultos",
+          "texto": "Norepinephrine: 8 to 12 mcg per minute (adjust to maintain a low normal blood pressure), avoid physostigmine and class IA and IC antidysrhythmics"
         }
       ],
-      "verificado": "2026-11-27",
+      "verificado": "2026-12-31",
       "porOpcion": [
         "No: en la toxicidad por tricíclicos se evita la fisostigmina.",
         "No: la procainamida es clase IA, que se evita en esta intoxicación.",
@@ -601,27 +661,39 @@ MP_CONTENIDO.agregar({
       "src": "ajem_last22",
       "vignette": "Durante un bloqueo nervioso periférico con bupivacaína, un paciente presenta colapso cardiovascular súbito, <span class='hy'>sin síntomas neurológicos previos de alerta</span> como parestesias periorales o tinnitus. ¿Qué explica mejor esta presentación?",
       "options": [
-        "Un cociente CC:CNS bajo implica en todo caso que los síntomas neurológicos aparecerán antes y con un mayor margen de seguridad frente a la toxicidad cardiaca esperada",
-        "La bupivacaína tiene un cociente cardiovascular:SNC (CC:CNS) bajo, por lo que el colapso cardiovascular puede preceder o coincidir con los síntomas neurológicos",
-        "La ausencia de síntomas neurológicos previos descarta por completo la toxicidad sistémica por anestésico local en este paciente específico",
-        "Todos los anestésicos locales de tipo amida tienen exactamente el mismo cociente CC:CNS, sin diferencias en el riesgo cardiotóxico entre ellos"
+        "Que la bupivacaína tiene un cociente CC:SNC alto",
+        "Que la bupivacaína tiene un cociente CC:SNC bajo",
+        "Que el cuadro es de otra causa al faltar el pródromo",
+        "Que las amidas comparten un cociente CC:SNC similar"
       ],
       "correct": 1,
-      "whyCorrect": "El cociente CC:CNS compara la dosis necesaria para producir colapso cardiovascular frente a la necesaria para producir convulsiones; los anestésicos con cociente bajo, como la bupivacaína, tienen mayor cardiotoxicidad relativa y pueden progresar rápidamente a colapso cardiovascular sin un aviso neurológico claro.",
-      "pearl": "Cociente CC:CNS bajo (bupivacaína, ropivacaína) = mayor riesgo de colapso cardiovascular, a veces sin aviso neurológico previo.",
-      "trap": "Esperar siempre síntomas neurológicos de alerta antes del colapso cardiovascular, ignorando que un cociente CC:CNS bajo invierte ese margen de seguridad.",
+      "whyCorrect": "El cociente cardiovascular:SNC (CC:SNC) compara la dosis que causa colapso cardiovascular con la que causa convulsiones. Con un cociente bajo, como el de la bupivacaína, la progresión al colapso es más rápida.",
+      "pearl": "Bupivacaína: cociente CC:SNC bajo y colapso que puede llegar con poco aviso.",
+      "trap": "Exigir parestesias o tinnitus antes de pensar en toxicidad sistémica.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
-          "texto": "Those with higher CC:CNS ratios tend to have greater margins of safety, as there is an earlier presentation of CNS symptoms before the onset of cardiac toxicity; conversely, a low CC:CNS ratio is seen in local anesthetics with greater cardiac toxicity at lower tissue concentrations... Bupivacaine and ropivacaine are more likely to cause cardiac dysrhythmias"
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Pharmacokinetics",
+          "texto": "ratio is the drug dose required to cause catastrophic cardiovascular collapse compared to the drug dose required to produce seizures"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Pharmacokinetics",
+          "texto": "Those with higher CC:CNS ratios tend to have greater margins of safety, as there is an earlier presentation of CNS symptoms before the onset of cardiac toxicity"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Presentation",
+          "texto": "approximately 10% will present with cardiovascular symptoms alone"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Pharmacokinetics",
+          "texto": "Bupivacaine demonstrates a more rapid progression from CNS symptoms to cardiovascular collapse compared to levobupivacaine and ropivacaine, and thus, it has a low CC:CNS ratio, followed in order by levobupivacaine, ropivacaine, and lidocaine"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: un cociente CC:CNS bajo reduce el margen de seguridad neurológico, no lo aumenta.",
-        "Correcta: un cociente CC:CNS bajo, como el de la bupivacaína, permite que el colapso cardiovascular preceda o coincida con los síntomas neurológicos.",
-        "No: la toxicidad sistémica por anestésico local puede presentarse como colapso cardiovascular sin síntomas neurológicos previos.",
-        "No: los anestésicos locales amida difieren en su cociente CC:CNS; bupivacaína y ropivacaína son más cardiotóxicas."
+        "No: un cociente alto daría antes los síntomas neurológicos.",
+        "Correcta: el colapso puede llegar con poco aviso neurológico.",
+        "No: puede presentarse solo con signos cardiovasculares.",
+        "No: las amidas difieren en ese cociente."
       ]
     },
     {
@@ -632,27 +704,31 @@ MP_CONTENIDO.agregar({
       "src": "ajem_last22",
       "vignette": "Un paciente tiene parestesias periorales y mareo leve tras la inyección de un anestésico local, <span class='hy'>sin arritmias, hipotensión ni convulsiones</span>. ¿Está indicada la emulsión lipídica al 20% en este momento?",
       "options": [
-        "No: los síntomas leves de toxicidad del SNC no requieren habitualmente emulsión lipídica, pero sí vigilancia estrecha de la progresión",
-        "Sí: la emulsión lipídica al 20% está indicada ante cualquier síntoma de toxicidad por anestésico local, sin importar la gravedad del cuadro",
-        "No: la emulsión lipídica al 20% solo se usa si hay paro cardiaco ya establecido, no antes de ese punto",
-        "Sí, pero solo si el paciente además tiene antecedente de enfermedad hepática o renal conocida"
+        "No por ahora: soporte y vigilancia estrecha",
+        "Sí: el bolo se aplica con el primer síntoma neurológico",
+        "No: se reserva para cuando exista un paro cardiaco",
+        "Sí: una infusión lenta como profilaxis, omitiendo el bolo"
       ],
       "correct": 0,
       "whyCorrect": "Los síntomas leves de toxicidad del SNC (parestesias periorales, cambios visuales o auditivos, mareo, disartria, fasciculaciones) no requieren habitualmente tratamiento con emulsión lipídica al 20%, pero sí vigilancia estrecha ante la posibilidad de progresión a toxicidad grave.",
       "pearl": "Toxicidad leve del SNC: vigilancia estrecha, no emulsión lipídica de entrada; convulsiones o cardiotoxicidad grave: sí amerita emulsión lipídica.",
-      "trap": "Dar emulsión lipídica al 20% a cualquier síntoma leve, o esperar hasta el paro cardiaco para iniciarla, sin reconocer el punto intermedio (convulsiones, arritmias, hipotensión) en que ya está indicada.",
+      "trap": "Dar la emulsión ante cualquier síntoma leve, o esperar el paro para iniciarla.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
-          "texto": "Patients with mild CNS toxicity (e.g., perioral paresthesias, changes in vision/hearing, dizziness, dysarthria, dysgeusia, muscle twitching) do not typically require treatment with lipid emulsion 20%, but they should receive supportive care and be closely monitored for symptom progression."
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "Patients with mild CNS toxicity (e.g., perioral paresthesias, changes in vision/hearing, dizziness, dysarthria, dysgeusia, muscle twitching) do not typically require treatment with lipid emulsion 20%, but they should receive supportive care and be closely monitored for symptom progression"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "Lipid emulsion 20% should be administered in patients with seizures or severe cardiotoxicity (e.g., hemodynamically compromising dysrhythmias, hypotension, cardiac arrest) associated with LAST"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: la toxicidad leve del SNC no requiere habitualmente emulsión lipídica, pero sí vigilancia estrecha.",
-        "No: los síntomas leves de toxicidad del SNC no requieren habitualmente emulsión lipídica al 20%.",
-        "No: la emulsión lipídica también está indicada en convulsiones o cardiotoxicidad grave, antes del paro cardiaco.",
-        "No: la indicación de emulsión lipídica depende de la gravedad del cuadro, no de comorbilidades hepáticas o renales."
+        "Correcta: la toxicidad neurológica leve no suele requerirla.",
+        "No: los síntomas leves no suelen requerirla.",
+        "No: también se indica ante convulsiones o cardiotoxicidad grave.",
+        "No: en este cuadro leve lo indicado es vigilar."
       ]
     },
     {
@@ -661,29 +737,34 @@ MP_CONTENIDO.agregar({
       "topic": "Anestésicos locales · Toxicidad sistémica: dosis de emulsión lipídica según el peso",
       "difficulty": "residencia",
       "src": "ajem_last22",
-      "vignette": "Un paciente de <span class='hy'>85 kg</span> con toxicidad sistémica grave por anestésico local requiere emulsión lipídica al 20%. Según las recomendaciones de la ASRA, ¿cuál es la dosis inicial de bolo recomendada para este peso?",
+      "vignette": "Un paciente de <span class='hy'>85 kg</span> de peso ideal con toxicidad sistémica grave por anestésico local requiere emulsión lipídica al 20%. Según las recomendaciones de la ASRA, ¿cuál es la dosis inicial de bolo recomendada para este peso?",
       "options": [
-        "Bolo de 1.5 mL/kg en 2-3 minutos, seguido de infusión de 0.25 mL/kg/min, igual que en pacientes de menor peso",
-        "Bolo único de 20 mL IV, sin necesidad de infusión posterior en ningún paciente de este peso",
-        "Bolo de 100 mL IV en 2-3 minutos, seguido de infusión de 200-250 mL en 15-20 minutos",
-        "La dosis de emulsión lipídica no depende del peso del paciente, sino únicamente de la gravedad de los síntomas"
+        "1,5 mL/kg en 2-3 min e infusión de 0,25 mL/kg/min",
+        "20 mL en 2-3 min e infusión de 50-100 mL en 15-20 min",
+        "100 mL en 2-3 min e infusión de 200-250 mL en 15-20 min",
+        "250 mL en 2-3 min e infusión de 100-150 mL en 15-20 min"
       ],
       "correct": 2,
-      "whyCorrect": "Para pacientes mayores de 70 kg, la ASRA recomienda un bolo fijo de 100 mL IV en 2-3 minutos, seguido de una infusión de 200-250 mL en 15-20 minutos; la dosificación por mL/kg se reserva para pacientes de 70 kg o menos.",
-      "pearl": ">70 kg: bolo fijo de 100 mL + infusión de 200-250 mL; ≤70 kg: bolo de 1.5 mL/kg + infusión de 0.25 mL/kg/min.",
-      "trap": "Aplicar la dosificación por mL/kg de los pacientes de menor peso a un paciente mayor de 70 kg, en vez de la dosis fija recomendada para ese grupo.",
+      "whyCorrect": "Por encima de 70 kg se da un bolo de 100 mL en 2-3 minutos y luego 200-250 mL en 15-20 minutos; hasta 70 kg se dosifica por kilo. La evidencia para fijar la dosis es limitada.",
+      "pearl": "Lípido al 20 %: más de 70 kg, 100 mL y luego 200-250 mL; con menos peso, 1,5 mL/kg y 0,25 mL/kg/min.",
+      "trap": "Dosificar por kilo a un paciente de más de 70 kg.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022, Tabla 5",
-          "texto": "> 70 kg: bolus dose 100 mL IV over 2–3 min with infusion of 200–250 mL IV over 15–20 min... ≤ 70 kg: bolus dose 1.5 mL/kg IV over 2–3 min with infusion of 0.25 mL/kg/min IV infusion"
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "For those patients >70 kg, ASRA recommends an initial bolus of 100 mL IV over 2–3 min, followed by an infusion of 200–250 mL IV over 15–20 min [4]. For those <70 kg, the bolus dose is 1.5 mL/kg IV over 2–3 min, followed by 0.25 mL/kg/min IV infusion"
+        },
+        {
+          "donde": "AHA 2025 (circunstancias especiales, anestésicos locales)",
+          "texto": "Evidence-based dosing recommendations for ILE are lacking",
+          "fuente": "aha_rcp"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la dosificación por mL/kg se usa en pacientes de 70 kg o menos, no en este paciente de 85 kg.",
-        "No: el bolo recomendado para este peso es de 100 mL, y sí requiere infusión posterior.",
-        "Correcta: en pacientes >70 kg, el bolo recomendado es fijo (100 mL), seguido de una infusión de 200-250 mL.",
-        "No: la dosis de emulsión lipídica sí se ajusta según el peso del paciente, no solo según la gravedad."
+        "No: esa pauta por kilo es para pacientes de menor peso.",
+        "No: es muy inferior al bolo indicado.",
+        "Correcta: por encima de 70 kg las cantidades son fijas.",
+        "No: cambia las cantidades del bolo y de la infusión."
       ]
     },
     {
@@ -692,29 +773,46 @@ MP_CONTENIDO.agregar({
       "topic": "Anestésicos locales · Toxicidad sistémica: primer paso ante convulsiones",
       "difficulty": "residencia",
       "src": "ajem_last22",
-      "vignette": "Un paciente presenta convulsiones durante la inyección de un anestésico local para un bloqueo nervioso. <span class='hy'>Aún se está administrando el anestésico local en el momento de la convulsión</span>. ¿Cuál es el primer paso en el manejo?",
+      "vignette": "Un paciente presenta <span class='hy'>convulsiones</span> durante la inyección de un anestésico local para un bloqueo nervioso. La inyección todavía no ha terminado. ¿Cuál es el primer paso en el manejo?",
       "options": [
-        "Suspender de inmediato la inyección del anestésico local y administrar benzodiacepinas para controlar la convulsión",
-        "Continuar la inyección planeada hasta completar la dosis prevista y solo después evaluar la necesidad de benzodiacepinas",
-        "Administrar propofol en dosis estándar como primera opción para controlar la convulsión en este paciente",
-        "Iniciar de inmediato la emulsión lipídica al 20%, sin necesidad de controlar primero la convulsión activa"
+        "Suspender la inyección y dar una benzodiacepina",
+        "Inyectar más despacio y dar una benzodiacepina",
+        "Suspender la inyección y dar propofol a dosis estándar",
+        "Inyectar más despacio y observar si la crisis cede"
       ],
       "correct": 0,
-      "whyCorrect": "El primer paso ante la sospecha de toxicidad sistémica por anestésico local es suspender la inyección; si el paciente está convulsionando, se administran benzodiacepinas como tratamiento de primera línea para la convulsión.",
-      "pearl": "Primer paso: suspender la inyección del anestésico local; convulsión activa: benzodiacepinas de primera línea.",
-      "trap": "Continuar administrando el anestésico local mientras se maneja la convulsión, retrasando el paso más simple y urgente del manejo.",
+      "whyCorrect": "Ante la sospecha de toxicidad sistémica se suspende la inyección y, si hay convulsión, se da una benzodiacepina. La emulsión lipídica al 20 % también está indicada cuando hay convulsiones o cardiotoxicidad grave.",
+      "pearl": "Toxicidad por anestésico local: suspender la inyección; la convulsión se trata con benzodiacepinas.",
+      "trap": "Seguir inyectando el anestésico mientras se trata la convulsión.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
-          "texto": "If LAST is suspected, the injection should be discontinued... If the patient is actively seizing, benzodiazepines should be administered"
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "If LAST is suspected, the injection should be discontinued"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "If the patient is actively seizing, benzodiazepines should be administered"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "If the patient continues to seize, low-dose propofol or ketamine can be utilized"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "Lipid emulsion 20% should be administered in patients with seizures or severe cardiotoxicity (e.g., hemodynamically compromising dysrhythmias, hypotension, cardiac arrest) associated with LAST"
+        },
+        {
+          "donde": "AHA 2025 (circunstancias especiales, anestésicos locales)",
+          "texto": "Benzodiazepines should be used to treat adults and children with seizures associated with local anesthetic systemic toxicity (LAST)",
+          "fuente": "aha_rcp"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: suspender de inmediato la inyección y administrar benzodiacepinas para la convulsión activa.",
-        "No: la inyección debe suspenderse de inmediato ante la sospecha de toxicidad, no continuarse.",
-        "No: el propofol en dosis estándar no es la primera opción para la convulsión; se prefieren las benzodiacepinas.",
-        "No: la convulsión se controla primero; la emulsión lipídica se reserva según la gravedad del cuadro."
+        "Correcta: se corta la exposición y se trata la convulsión.",
+        "No: ante la sospecha se suspende la inyección.",
+        "No: primero la benzodiacepina; el propofol en dosis baja es alternativa.",
+        "No: ante la sospecha se suspende la inyección y la convulsión activa se trata con benzodiacepinas."
       ]
     },
     {
@@ -723,29 +821,41 @@ MP_CONTENIDO.agregar({
       "topic": "Anestésicos locales · Toxicidad sistémica: paro cardiaco y epinefrina",
       "difficulty": "residencia",
       "src": "ajem_last22",
-      "vignette": "Un paciente en paro cardiaco por toxicidad sistémica de anestésico local requiere soporte vital avanzado. ¿Qué modificación del manejo estándar de paro cardiaco está recomendada en este contexto?",
+      "vignette": "Un paciente en paro cardiaco por toxicidad sistémica de anestésico local requiere soporte vital avanzado. ¿Cómo manejas los vasopresores y antiarrítmicos?",
       "options": [
-        "Usar la dosis estándar de epinefrina en bolo (1 mg IV), igual que en cualquier otro paro cardiaco sin esta causa",
-        "La vasopresina es el vasopresor de elección en el paro cardiaco asociado a toxicidad por anestésico local",
-        "El manejo del paro cardiaco por toxicidad de anestésico local es idéntico al protocolo estándar de SVCA, sin ningún cambio necesario",
-        "Reducir la dosis de epinefrina a menos de 1 microgramo/kg y evitar vasopresina, calcioantagonistas y betabloqueadores"
+        "Adrenalina en bolo de 1 mg, la dosis habitual",
+        "Adrenalina en dosis reducidas, de hasta 1 µg/kg",
+        "Vasopresina en lugar de adrenalina como vasopresor",
+        "Lidocaína como antiarrítmico ante fibrilación ventricular"
       ],
-      "correct": 3,
-      "whyCorrect": "En el paro cardiaco asociado a toxicidad sistémica por anestésico local, se recomienda reducir la dosis de epinefrina a menos de 1 microgramo/kg, pues las dosis estándar en bolo pueden empeorar las arritmias; además, se evitan la vasopresina, los calcioantagonistas y los betabloqueadores, que pueden agravar la hipotensión.",
-      "pearl": "Paro cardiaco por LAST: epinefrina a dosis bajas (<1 mcg/kg); evitar vasopresina, calcioantagonistas y betabloqueadores.",
-      "trap": "Aplicar el protocolo estándar de SVCA sin modificaciones, usando dosis estándar de epinefrina o vasopresina, que pueden empeorar el cuadro en esta causa específica de paro.",
+      "correct": 1,
+      "whyCorrect": "En el paro por toxicidad de anestésico local se reduce la adrenalina a 1 µg/kg o menos, porque los bolos de 1 mg pueden empeorar las arritmias. La recomendación se basa en estudios animales. Se evitan vasopresina, calcioantagonistas y betabloqueadores.",
+      "pearl": "Paro por anestésico local: adrenalina en dosis baja y sin vasopresina, calcioantagonistas ni betabloqueadores.",
+      "trap": "Aplicar el bolo habitual de adrenalina sin considerar la causa del paro.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
-          "texto": "epinephrine dosing should be reduced to <1 μg/kg, as full-bolus doses (i.e., epinephrine [1:10,000] 1 mg IV) can increase the risk of worsened arrhythmic conditions... vasopressin, calcium channel blockers, and beta blockers should be avoided, as they can worsen hypotension"
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "epinephrine dosing should be reduced to <1 μg/kg, as full-bolus doses (i.e., epinephrine [1:10,000] 1 mg IV) can increase the risk of worsened arrhythmic conditions"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "this recommendation for epinephrine dosing is based on animal studies"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "vasopressin, calcium channel blockers, and beta blockers should be avoided, as they can worsen hypotension"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "Among those with ventricular tachycardia or ventricular fibrillation, the first-line treatment is amiodarone, while lidocaine and other sodium channel blocking agents should be avoided"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la dosis estándar en bolo de epinefrina puede empeorar las arritmias en este contexto específico.",
-        "No: la vasopresina debe evitarse en este contexto, no es el vasopresor de elección.",
-        "No: el manejo del paro cardiaco por esta causa sí requiere modificaciones específicas al protocolo estándar.",
-        "Correcta: epinefrina a dosis reducida (<1 mcg/kg) y evitar vasopresina, calcioantagonistas y betabloqueadores."
+        "No: los bolos completos pueden empeorar las arritmias.",
+        "Correcta: es la modificación recomendada en esta intoxicación.",
+        "No: se evita porque puede empeorar la hipotensión.",
+        "No: la lidocaína y otros bloqueadores de sodio se evitan."
       ]
     },
     {
@@ -754,29 +864,38 @@ MP_CONTENIDO.agregar({
       "topic": "Anestésicos locales · Toxicidad sistémica: propofol no sustituye la emulsión lipídica",
       "difficulty": "residencia",
       "src": "ajem_last22",
-      "vignette": "Un residente propone usar propofol en dosis estándar como sustituto de la emulsión lipídica al 20% en un paciente con toxicidad sistémica grave por anestésico local, <span class='hy'>\"ya que ambos son emulsiones lipídicas\"</span>. ¿Qué le corriges?",
+      "vignette": "Un residente propone usar propofol en dosis estándar como sustituto de la emulsión lipídica al 20% en un paciente con toxicidad sistémica grave por anestésico local, <span class='hy'>\"ya que ambos son emulsiones lipídicas\"</span>. ¿Qué le respondes?",
       "options": [
-        "El propofol no es un sustituto adecuado: está preparado en emulsión lipídica al 10%, no al 20%, y puede producir depresión cardiovascular",
-        "Nada: el propofol en dosis estándar es intercambiable con la emulsión lipídica al 20% en este contexto clínico específico",
-        "El propofol es preferible a la emulsión lipídica al 20%, porque tiene mucho menor riesgo de depresión cardiovascular grave en este caso concreto",
-        "La emulsión lipídica al 20% y el propofol deben administrarse en conjunto de rutina para potenciar su efecto terapéutico"
+        "No lo sustituye: puede causar depresión cardiovascular",
+        "Lo sustituye si se ajusta para aportar el mismo volumen de lípido",
+        "Sirve de puente a dosis de inducción mientras llega la emulsión",
+        "No lo sustituye: está contraindicado aunque persistan las convulsiones"
       ],
       "correct": 0,
-      "whyCorrect": "El propofol está preparado en una emulsión lipídica al 10%, no al 20%, y a dosis estándar puede producir depresión cardiovascular, por lo que no es un sustituto adecuado de la emulsión lipídica al 20% en el tratamiento de la toxicidad sistémica por anestésico local.",
-      "pearl": "Propofol ≠ emulsión lipídica al 20%: es emulsión al 10% y puede empeorar la depresión cardiovascular en la toxicidad grave.",
-      "trap": "Confundir el propofol con la emulsión lipídica al 20% por compartir el vehículo lipídico, sin notar la diferencia de concentración ni el riesgo cardiovascular.",
+      "whyCorrect": "El propofol viene en una emulsión lipídica al 10 % y puede producir depresión cardiovascular. Alcanzar con él la dosis de lípido exigiría de 10 a 20 veces la dosis de inducción.",
+      "pearl": "Propofol no es emulsión lipídica al 20 %: no la sustituye en la toxicidad por anestésico local.",
+      "trap": "Tomar el vehículo lipídico del propofol como si fuera el antídoto.",
       "cita": [
         {
-          "donde": "Local anesthetic systemic toxicity: a narrative review for emergency clinicians, Am J Emerg Med 2022",
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
           "texto": "propofol is not a suitable replacement for lipid emulsion 20%, as propofol is prepared in lipid emulsion 10% and can result in cardiovascular depression"
+        },
+        {
+          "donde": "AHA 2025 (circunstancias especiales, anestésicos locales)",
+          "texto": "Attempts to reproduce this dose using propofol (which contains 10 mg/mL propofol in 10% ILE) would be at 10 to 20 times the induction dose for general anesthesia and lead to serious CNS and cardiovascular adverse effects",
+          "fuente": "aha_rcp"
+        },
+        {
+          "donde": "Am J Emerg Med 2022 (Long B et al., toxicidad por anestésicos locales), Management",
+          "texto": "If the patient continues to seize, low-dose propofol or ketamine can be utilized"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "Correcta: el propofol es emulsión lipídica al 10% y puede producir depresión cardiovascular; no sustituye a la emulsión al 20%.",
-        "No: el propofol no es intercambiable con la emulsión lipídica al 20% en este contexto.",
-        "No: el propofol no es preferible; puede empeorar la depresión cardiovascular en la toxicidad grave.",
-        "No: no hay indicación de administrar propofol y emulsión lipídica juntos de forma sistemática."
+        "Correcta: viene en lípido al 10 % y puede deprimir el sistema cardiovascular.",
+        "No: exigiría muchas veces la dosis anestésica.",
+        "No: puede producir depresión cardiovascular.",
+        "No: en dosis baja es una alternativa si la convulsión persiste."
       ]
     },
     {
@@ -785,29 +904,33 @@ MP_CONTENIDO.agregar({
       "topic": "Toxidrome simpaticomimético · Manejo de la agitación",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
-      "vignette": "Hombre de 24 años consume cocaína en una fiesta. Llega a urgencias con <span class='hy'>agitación psicomotora, taquicardia, hipertensión arterial y diaforesis profusa</span>, sin alteración del nivel de consciencia. ¿Cuál es el tratamiento de primera línea para la agitación de este toxidrome?",
+      "vignette": "Hombre de 24 años consume cocaína en una fiesta. Llega a urgencias con <span class='hy'>agitación psicomotora, taquicardia, hipertensión arterial y diaforesis profusa</span>, sin alteración del nivel de consciencia. ¿Qué indicas para la agitación?",
       "options": [
-        "Haloperidol en dosis altas, como manejo de primera línea de cualquier agitación de origen tóxico",
-        "Benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario",
-        "Betabloqueadores no selectivos, como único manejo de la taquicardia y la hipertensión",
-        "Flumazenil, para revertir el efecto estimulante sobre el sistema nervioso central"
+        "Haloperidol",
+        "Benzodiacepina",
+        "Betabloqueador",
+        "Flumazenil"
       ],
       "correct": 1,
       "whyCorrect": "El toxidrome simpaticomimético se caracteriza por taquicardia, hipertensión, diaforesis y midriasis, con agitación psicomotora de origen central; su tratamiento incluye benzodiacepinas para la agitación y, si es necesario, un antihipertensivo adicional para controlar la frecuencia cardíaca y la presión arterial.",
       "pearl": "Toxidrome simpaticomimético (cocaína, anfetaminas): taquicardia, hipertensión, midriasis, diaforesis, agitación. Tratamiento de la agitación: benzodiacepinas; antihipertensivo adicional si es necesario.",
-      "trap": "Usar haloperidol como manejo de primera línea en vez de las benzodiacepinas descritas para la agitación del toxidrome simpaticomimético.",
+      "trap": "Usar haloperidol en vez de benzodiacepinas.",
       "cita": [
         {
-          "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A)",
-          "texto": "Their clinical effects include autonomic hyperactivity including tachycardia, hypertension, diaphoresis and pupillary dilation... psychomotor agitation, and sometimes psychosis. Treatment of the sympathomimetic toxidrome may include benzodiazepines for psychomotor agitation, and if needed antihypertensive medication to lower the heart rate and blood pressure."
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "Their clinical effects include autonomic hyperactivity including tachycardia, hypertension, diaphoresis and pupillary dilation"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "Treatment of the sympathomimetic toxidrome may include benzodiazepines for psychomotor agitation, and if needed antihypertensive medication to lower the heart rate and blood pressure"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: la fuente describe las benzodiacepinas, no el haloperidol, como manejo de la agitación en este toxidrome.",
-        "Correcta: benzodiacepinas para la agitación psicomotora, con antihipertensivo adicional si es necesario para la taquicardia o la hipertensión.",
-        "No: el antihipertensivo se añade solo si es necesario, junto a las benzodiacepinas, no como único manejo aislado.",
-        "No: el flumazenil revierte benzodiacepinas; no tiene un papel en el manejo del toxidrome simpaticomimético."
+        "No: para la agitación de este toxidrome se indican benzodiacepinas.",
+        "Correcta: controlan la agitación; el antihipertensivo se añade si se necesita.",
+        "No: el antihipertensivo se agrega si hace falta, además de la benzodiacepina.",
+        "No: antagoniza benzodiacepinas; no trata este toxidrome."
       ]
     },
     {
@@ -852,17 +975,17 @@ MP_CONTENIDO.agregar({
       "topic": "Toxidromes · Piel seca vs. piel húmeda como dato diferencial",
       "difficulty": "residencia",
       "src": "hoffman_tox25",
-      "vignette": "Un paciente ingresa con delirium, taquicardia y midriasis tras una posible intoxicación de causa no precisada. Al examen físico se encuentra <span class='hy'>piel seca y caliente, sin diaforesis</span>. ¿Qué hallazgo cutáneo permite diferenciar clínicamente el toxidrome anticolinérgico del simpaticomimético?",
+      "vignette": "Un paciente ingresa con delirium, taquicardia y midriasis tras una posible intoxicación de causa no precisada. Al examen físico la <span class='hy'>piel está seca y caliente</span>. ¿Qué toxidrome es el más probable?",
       "options": [
-        "Los dos toxidromes cursan de forma clínicamente idéntica con piel húmeda y diaforética, sin ninguna diferencia cutánea entre ellos",
-        "El toxidrome anticolinérgico cursa con piel seca, mientras que el simpaticomimético cursa con piel húmeda y diaforética",
-        "La piel seca es un hallazgo exclusivo del toxidrome colinérgico, no del anticolinérgico",
-        "La coloración roja o pálida de la piel es el único hallazgo cutáneo relevante para diferenciar estos dos toxidromes"
+        "Toxidrome simpaticomimético",
+        "Toxidrome anticolinérgico",
+        "Toxidrome colinérgico",
+        "Toxidrome GABAérgico"
       ],
       "correct": 1,
-      "whyCorrect": "En la tabla comparativa de toxidromes, el hallazgo cutáneo del toxidrome anticolinérgico es piel seca y enrojecida (sin diaforesis), mientras que el simpaticomimético cursa con piel diaforética y enrojecida; esa presencia o ausencia de diaforesis es un dato clave para diferenciarlos clínicamente.",
-      "pearl": "Piel seca y caliente = anticolinérgico (sin diaforesis). Piel húmeda y diaforética = simpaticomimético (y también el colinérgico, que además cursa con miosis y DUMBELS).",
-      "trap": "Asumir que todos los toxidromes con agitación y midriasis cursan igual con la piel, sin usar la diaforesis (presente o ausente) como dato diferencial.",
+      "whyCorrect": "La taquicardia y la midriasis las comparten el toxidrome anticolinérgico y el simpaticomimético; la piel seca, frente a la diaforética, permite diferenciarlos.",
+      "pearl": "Piel seca y caliente: anticolinérgico. Piel diaforética: simpaticomimético o colinérgico, este último con miosis.",
+      "trap": "Llamar simpaticomimético a un delirium con midriasis sin mirar la piel.",
       "cita": [
         {
           "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
@@ -871,14 +994,22 @@ MP_CONTENIDO.agregar({
         {
           "donde": "Toxidromes and a general approach to poisoning (Hoffman RJ, Nillas A), Tabla 1",
           "texto": "Skin: diaphoretic, flushed"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "The typical scope of clinical effects includes flushing, dry skin and mucous membranes"
+        },
+        {
+          "donde": "Arch Dis Child 2025 (Hoffman y Nillas), Toxidromes",
+          "texto": "Their clinical effects include autonomic hyperactivity including tachycardia, hypertension, diaphoresis and pupillary dilation"
         }
       ],
-      "verificado": "2026-12-08",
+      "verificado": "2026-12-31",
       "porOpcion": [
-        "No: el anticolinérgico cursa con piel seca, no húmeda; sí hay una diferencia cutánea clave entre ambos toxidromes.",
-        "Correcta: piel seca en el anticolinérgico frente a piel húmeda y diaforética en el simpaticomimético.",
-        "No: la piel seca (sin diaforesis) es el hallazgo del toxidrome anticolinérgico, no del colinérgico, que sí es diaforético.",
-        "No: la diaforesis (presente o ausente), no solo el color de la piel, es el dato diferencial clave entre estos toxidromes."
+        "No: cursa con piel diaforética.",
+        "Correcta: delirium, midriasis y piel seca.",
+        "No: cursa con miosis y piel diaforética.",
+        "No: cursa como coma con signos vitales normales."
       ]
     },
     {
@@ -933,7 +1064,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Gestante de 30 semanas, mordida en la mano por una serpiente <span class='hy'>Bothrops</span> hace una hora. Tiene edema hasta el antebrazo y <span class='hy'>tiempos de coagulación prolongados</span>. Está estable y la frecuencia cardiaca fetal es normal. ¿Cuál es la conducta inicial?",
  "options": [
   "Cesárea urgente y antiveneno después del parto",
-  "Plasma fresco, y antiveneno solo si sangra",
+  "Plasma fresco, y antiveneno si aparece sangrado",
   "Observar y repetir las pruebas en seis horas",
   "Antiveneno cuanto antes y vigilancia materno-fetal"
  ],
@@ -951,9 +1082,9 @@ MP_CONTENIDO.agregar({
    "texto": "Ophidian accidents in pregnant women are considered serious events that requires the articulation of emergency medical systems and referral of the mother-fetus binomial to the highest level of care available."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: sin compromiso fetal no hay indicación, y el antiveneno no espera al parto.",
+  "No: la urgencia es el antiveneno; el feto está estable.",
   "No: el envenenamiento ya está establecido; el antiveneno no se condiciona al sangrado.",
   "No: ya hay signos locales y coagulopatía; esperar retrasa el tratamiento.",
   "Correcta: antiveneno lo antes posible, con seguimiento de madre y feto."
@@ -967,10 +1098,10 @@ MP_CONTENIDO.agregar({
  "src": "ins_ofid25",
  "vignette": "Agricultor de 41 años, mordido en el pie por una <span class='hy'>Bothrops</span> hace 40 minutos. Tiene dolor y edema en el pie. En el centro de salud, la sangre en tubo seco <span class='hy'>formó coágulo</span>. ¿Qué indicas para evaluar la hemotoxicidad?",
  "options": [
-  "Ninguna otra prueba: el coágulo la descarta",
-  "Recuento de plaquetas y hemoglobina aislados",
-  "Repetir solo la prueba del tubo seco mañana",
-  "Tiempos de coagulación, con seguimiento clínico"
+  "Seguimiento clínico del edema cada seis horas",
+  "Recuento de plaquetas y hemoglobina",
+  "Prueba del tubo seco a las 24 horas",
+  "Tiempos de coagulación con seguimiento"
  ],
  "correct": 3,
  "whyCorrect": "La sensibilidad y la especificidad de la prueba del todo o nada están en discusión, porque el envenenamiento es dinámico y la coagulación puede cambiar con las horas. Se piden tiempos de coagulación, que sirven para clasificar la gravedad y para el seguimiento.",
@@ -986,9 +1117,9 @@ MP_CONTENIDO.agregar({
    "texto": "However, its sensitivity and specificity are debated as envenomation is a dynamic event, which implies that clinical manifestations and coagulation disturbances may vary over time."
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la prueba tiene sensibilidad discutida y el cuadro puede cambiar en horas.",
+  "No: un coágulo inicial no excluye la hemotoxicidad, que puede cambiar en horas.",
   "No: no reemplazan los tiempos de coagulación para clasificar la gravedad.",
   "No: es la misma prueba con sus límites, y además tarde.",
   "Correcta: clasifican la gravedad y guían el seguimiento."
@@ -1000,29 +1131,37 @@ MP_CONTENIDO.agregar({
  "topic": "Serpientes y alacranes · Accidente ofídico: ejemplar juvenil",
  "difficulty": "dificil",
  "src": "ins_ofid25",
- "vignette": "Mujer de 27 años, mordida por una <span class='hy'>Bothrops juvenil</span> de 30 cm. El acompañante cree que, por ser pequeña, el riesgo es bajo. ¿Qué alteración se ha descrito como mayor con las serpientes jóvenes que con las adultas?",
+ "vignette": "Mujer de 27 años, mordida por una <span class='hy'>Bothrops juvenil</span> de 30 cm. El acompañante cree que, por ser pequeña, el riesgo es bajo. ¿Qué le respondes?",
  "options": [
-  "La de los tiempos de coagulación",
-  "La de la transmisión neuromuscular",
-  "La de la conducción cardiaca",
-  "La de la función hepática"
+  "Que altera la coagulación menos que una adulta",
+  "Que altera la coagulación igual que una adulta",
+  "Que altera la coagulación más que una adulta",
+  "Que altera la coagulación más tarde que una adulta"
  ],
- "correct": 0,
- "whyCorrect": "En el estudio de venenos de Bothrops por etapa de vida que cita el artículo, las serpientes jóvenes produjeron mayores alteraciones de los tiempos de coagulación que las adultas. El tamaño pequeño no descarta hemotoxicidad.",
- "pearl": "Bothrops pequeña: vigilar la coagulación con el mismo cuidado.",
+ "correct": 2,
+ "whyCorrect": "En la mordedura por Bothrops se pide tiempo de coagulación para evaluar la hemotoxicidad, categorizar la gravedad y hacer seguimiento. En el estudio de venenos in vivo e in vitro que cita el artículo, las serpientes jóvenes alteraron más los tiempos de coagulación que las adultas: el tamaño pequeño no descarta alteraciones de la coagulación.",
+ "pearl": "Bothrops pequeña: medir coagulación igual que con un ejemplar grande.",
  "trap": "Suponer que una serpiente pequeña causa un envenenamiento sin importancia.",
  "cita": [
   {
    "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
-   "texto": "They found that young snakes produce greater alterations in coagulation times than adult snakes."
+   "texto": "Coagulation time is required in primary health care as part of the paraclinical tests to evaluate hemotoxicity, categorize the severity of snakebite envenomation, and serve as an indicator for clinical followup"
+  },
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
+   "texto": "In Bothrops species, “the main effects reported are related to coagulation disorders, hemorrhage and tissue damage”"
+  },
+  {
+   "donde": "Pava DM et al., Biomédica 2025;45(3):350-358, Discusión",
+   "texto": "Hatakeyama et al. analyzed venoms of Bothrops species in vivo and in vitro in each life stage and identified differences in their clinical manifestations, severity, and lethality. They found that young snakes produce greater alterations in coagulation times than adult snakes"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
+  "No: en las serpientes jóvenes se describen mayores alteraciones de la coagulación que en las adultas.",
+  "No: en las serpientes jóvenes se describen mayores alteraciones de la coagulación que en las adultas.",
   "Correcta: es la diferencia descrita entre jóvenes y adultas.",
-  "No: la neurotoxicidad es propia de las corales, no de la edad de una Bothrops.",
-  "No: la diferencia descrita está en la coagulación.",
-  "No: la diferencia descrita está en la coagulación."
+  "No: lo descrito en las jóvenes es una mayor alteración de los tiempos de coagulación."
  ]
 },
 {
@@ -1159,9 +1298,9 @@ MP_CONTENIDO.agregar({
  "topic": "Serpientes y alacranes · Escorpiones: dolor local",
  "difficulty": "residencia",
  "src": "toxins_esc22",
- "vignette": "Mujer de 35 años picada por un escorpión en la mano. Tiene <span class='hy'>dolor urente intenso sin signos sistémicos</span>. Ya lavaste la herida. ¿Qué analgesia prefieres al inicio?",
+ "vignette": "Mujer de 35 años picada por un escorpión en la mano. Tiene <span class='hy'>dolor urente moderado sin signos sistémicos</span>. Ya lavaste la herida. ¿Qué analgesia prefieres al inicio?",
  "options": [
-  "Hielo local",
+  "Morfina intravenosa",
   "Acetaminofén oral",
   "Lidocaína con prilocaína tópica",
   "Dexametasona intramuscular"
@@ -1169,19 +1308,31 @@ MP_CONTENIDO.agregar({
  "correct": 2,
  "whyCorrect": "El anestésico tópico controla el dolor local mejor que el acetaminofén y que el frío. Si el dolor es muy intenso, se puede necesitar un opioide.",
  "pearl": "No hacen falta antibióticos profilácticos.",
- "trap": "Dar corticoide: no ayuda y podría favorecer el edema pulmonar.",
+ "trap": "Añadir un corticoide para el dolor local: la revisión no lo recomienda.",
  "cita": [
   {
-   "donde": "Vaucel 2022, sección 5.1",
-   "texto": "The effectiveness of this approach is superior to that of paracetamol or external cooling"
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "Corticosteroids had a limited effect in critically ill envenomated children [118] and also impaired the pulmonary expression of sodium transporters, increasing the risk of pulmonary edema [119]; therefore, we suggest that it should not be recommended"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "such as eutectic mixtures of lidocaine and prilocaine in cream or patch form. The effectiveness of this approach is superior to that of paracetamol or external cooling, such as the application of an ice bladder, according to a Tunisian study"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "In some cases, the pain, described as burning or electric shocks, can be very intense and require the prescription of morphine analgesics"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "local superinfection [9]. This event is rare and does not require prophylactic antibiotics"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es menos eficaz.",
+  "No: el opioide se reserva para el dolor muy intenso.",
   "No: es menos eficaz.",
   "Correcta: es la opción local más eficaz.",
-  "No: no se recomienda."
+  "No: la revisión sugiere no usar corticoides en este envenenamiento."
  ]
 },
 {
@@ -1203,11 +1354,23 @@ MP_CONTENIDO.agregar({
  "trap": "Dar un inhibidor de la enzima convertidora: empeora el pronóstico en la fase inicial.",
  "cita": [
   {
-   "donde": "Vaucel 2022, sección 5.2",
-   "texto": "It is prescribed for hypertension caused by catecholaminergic discharge induced by scorpion venom"
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "including ACE inhibitors and sartans, which worsen the prognosis of patients"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.2 Specific measures",
+   "texto": "Except for nitroglycerin, other vasodilators are not recommended, as they may result in undesirable effects, including the activation of the orthosympathetic system"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.2 Specific measures",
+   "texto": "Dobutamine is indicated for cardiogenic shock"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.1 General measures",
+   "texto": "Prazosin is an alpha blocker. It is prescribed for hypertension caused by catecholaminergic discharge induced by scorpion venom. Its use has been shown to reduce mortality and hospital stays"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: puede empeorar el pronóstico.",
   "Correcta: bloquea el efecto de las catecolaminas.",
@@ -1225,25 +1388,33 @@ MP_CONTENIDO.agregar({
  "options": [
   "Hospitalizar 24 horas",
   "Trasladar a cuidado intensivo",
-  "Aplicar antiveneno preventivo",
+  "Dar salida con antibiótico profiláctico",
   "Dar salida con signos de alarma"
  ],
  "correct": 3,
- "whyCorrect": "Quien sigue asintomático 4 horas o más después de la picadura tiene buen pronóstico y no requiere más vigilancia médica.",
+ "whyCorrect": "Quien sigue asintomático cuatro horas o más después de la picadura tiene buen pronóstico y no requiere más vigilancia médica.",
  "pearl": "Si aparece cualquier signo, la observación se prolonga según la gravedad.",
- "trap": "Aplicar antiveneno sin envenenamiento.",
+ "trap": "Retener o medicar a quien sigue sin síntomas solo por el nombre de la especie.",
  "cita": [
   {
    "donde": "Vaucel 2022, sección 5.3",
    "texto": "The absence of symptoms four hours or more after envenomation is associated with a good prognosis and patients no longer require medical monitoring"
+  },
+  {
+   "donde": "Toxins 2022 (scorpion envenoming), 5.3 Severe envenoming",
+   "texto": "Hospital monitoring is necessary for at least four hours if any sign is observed"
+  },
+  {
+   "donde": "Vaucel 2022, sección 5.3",
+   "texto": "local superinfection [9]. This event is rare and does not require prophylactic antibiotics"
   }
  ],
- "verificado": "2026-12-26",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: superó el periodo de observación.",
   "No: no tiene signos de gravedad.",
-  "No: no hay envenenamiento que tratar.",
-  "Correcta: superó las 4 horas sin síntomas."
+  "No: no se requiere antibiótico profiláctico y no hay envenenamiento.",
+  "Correcta: superó las cuatro horas sin síntomas."
  ]
 },
 {
@@ -1254,10 +1425,10 @@ MP_CONTENIDO.agregar({
  "src": "ctrc_carbon26",
  "vignette": "Mujer de 60 kg ingirió <span class='hy'>15 g</span> de acetaminofén de liberación inmediata hace <span class='hy'>2 horas</span>. Está alerta y protege la vía aérea. Además de los niveles, ¿qué haces con el carbón activado?",
  "options": [
-  "Dar 50 g en dosis única",
-  "Omitirlo porque pasó más de una hora",
+  "Dar 50 g en una toma",
+  "Omitirlo al haber pasado más de una hora",
   "Dar 50 g cada 4 horas por un día",
-  "Darlo solo si el nivel resulta tóxico"
+  "Esperar el nivel de 4 horas para decidirlo"
  ],
  "correct": 0,
  "whyCorrect": "Con 200 mg/kg o más de liberación inmediata se recomienda una dosis única hasta 2 horas y se sugiere hasta 3; la dosis en adultos es de 50 g.",
@@ -1271,14 +1442,26 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Dosis",
    "texto": "The dose of AC for single-dose AC and additional-dose AC is 50 g in adults or 1 g/kg (up to the adult dose) in children."
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For immediate-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 2 h post-ingestion (1, B) and suggest single-dose AC for up to 3 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For both immediate- and modified-release paracetamol ingestions, we recommend against multiple-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Conclusiones",
+   "texto": "The Workgroup recommends the administration of a single-dose of activated charcoal beyond the traditional 1 h post-ingestion time point in selected poisons"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: dosis y ventana adecuadas.",
   "No: la recomendación llega hasta 2 horas.",
   "No: las dosis múltiples no se recomiendan aquí.",
-  "No: esperar el nivel pierde la ventana."
+  "No: el nivel se toma a las 4 horas y para entonces se cierra la ventana."
  ]
 },
 {
@@ -1302,9 +1485,17 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
    "texto": "For modified-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 5 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For modified-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 5 h post-ingestion (1, B) and suggest single-dose AC for up to 6 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Acetaminofén",
+   "texto": "For immediate-release paracetamol ingestions ≥200 mg/kg, we recommend single-dose AC for up to 2 h post-ingestion (1, B) and suggest single-dose AC for up to 3 h post-ingestion"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es la ventana antigua y corta.",
   "No: corresponde a la liberación inmediata.",
@@ -1335,7 +1526,7 @@ MP_CONTENIDO.agregar({
    "texto": "The dose of AC for single-dose AC and additional-dose AC is 50 g in adults or 1 g/kg (up to the adult dose) in children."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es un cuarto de la dosis.",
   "No: es la mitad de la dosis.",
@@ -1352,9 +1543,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre con ingestión reciente de varios fármacos, <span class='hy'>somnoliento</span>, con reflejo nauseoso ausente y sin intubar. ¿Qué haces con el carbón activado?",
  "options": [
   "Darlo por sonda nasogástrica sin intubar",
-  "No darlo mientras la vía aérea esté desprotegida",
+  "No darlo sin proteger la vía aérea",
   "Darlo por boca con ayuda de enfermería",
-  "Dar la mitad de la dosis por boca"
+  "No darlo: la somnolencia anula su efecto"
  ],
  "correct": 1,
  "whyCorrect": "Hay recomendación fuerte contra el carbón en pacientes sin reflejos protectores de la vía aérea que no estén intubados.",
@@ -1364,14 +1555,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Contraindicaciones",
    "texto": "We make a strong recommendation against the administration of AC in patients with absent airway protective reflexes who are not endotracheally intubated"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Contraindicaciones",
+   "texto": "We make a strong recommendation against the administration of AC in patients when their airway protective reflexes are at risk or expected to become absent"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Contraindicaciones",
+   "texto": "pulmonary aspiration of gastric contents containing AC as an infrequent but serious complication often associated with either inadequate airway protection or the placement of a nasogastric tube"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: la sonda sin intubar no protege.",
   "Correcta: el riesgo de aspiración manda.",
   "No: el riesgo es el mismo.",
-  "No: reducir la dosis no elimina el riesgo."
+  "No: el problema es el riesgo de aspiración, no una pérdida de efecto."
  ]
 },
 {
@@ -1384,8 +1583,8 @@ MP_CONTENIDO.agregar({
  "options": [
   "Intubarlo para poder administrarlo",
   "Pasar sonda nasogástrica sin intubar",
-  "No intubar ni sondar solo para darlo",
-  "Sedarlo y administrarlo por sonda"
+  "Prescindir del carbón si no lo acepta",
+  "Retenerlo en urgencias hasta que acepte tomarlo"
  ],
  "correct": 2,
  "whyCorrect": "No se debe intubar solo para dar carbón si no se prevén complicaciones importantes, ni pasar sonda sin intubación con ese único fin.",
@@ -1399,14 +1598,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Sonda",
    "texto": "Nasogastric or orogastric tube insertion without endotracheal intubation should not be performed solely for the purpose of administration of AC."
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Intubación",
+   "texto": "In three studies that evaluated the risks of endotracheal intubation in over 2,200 poisoned patients, the rates of hypotension were between 1.5% and 11.8%, desaturation between 3.4% and 7.1%, and cardiac arrest in 0.4%"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el riesgo supera el beneficio.",
+  "No: el riesgo de intubar supera el beneficio esperado.",
   "No: tampoco se recomienda con ese único fin.",
-  "Correcta: el beneficio esperado es bajo.",
-  "No: sedar pone en riesgo la vía aérea."
+  "Correcta: no se justifica intubar ni sondar solo para darlo.",
+  "No: la negativa no justifica forzarlo; se puede prescindir del carbón."
  ]
 },
 {
@@ -1417,10 +1620,10 @@ MP_CONTENIDO.agregar({
  "src": "ctrc_carbon26",
  "vignette": "Hombre intubado por convulsiones refractarias tras una ingestión masiva de un fármaco <span class='hy'>adsorbible</span>, sin riesgo de perforación ni íleo. ¿Qué es razonable?",
  "options": [
-  "Evitar el carbón por estar intubado",
-  "Pasar sonda y administrar carbón activado",
-  "Esperar la extubación para darlo por boca",
-  "Administrar jarabe de ipecacuana"
+  "Descartar el carbón por estar intubado",
+  "Pasar sonda y dar carbón activado",
+  "Extubar al ceder la crisis y darlo por boca",
+  "Pasar sonda para lavado gástrico, sin dar carbón"
  ],
  "correct": 1,
  "whyCorrect": "Si la intubación está indicada clínicamente, es razonable colocar una sonda nasogástrica u orogástrica para descontaminar con carbón.",
@@ -1430,14 +1633,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Intubación",
    "texto": "insertion of a nasogastric or orogastric tube is reasonable to facilitate gastrointestinal decontamination with AC."
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Buenas prácticas",
+   "texto": "In patients in whom endotracheal intubation is clinically indicated (e.g., compromised or unprotected airway, respiratory failure, significantly diminished level of consciousness, refractory seizures, hemodynamic instability), insertion of a nasogastric or orogastric tube is reasonable to facilitate gastrointestinal decontamination with activated charcoal"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Buenas prácticas",
+   "texto": "In these situations, for which endotracheal intubation has been performed for another indication, the risk-benefit will change in favour of activated charcoal administration"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: la vía aérea protegida lo favorece.",
-  "Correcta: se aprovecha la vía aérea segura.",
-  "No: se pierde la ventana útil.",
-  "No: no es una alternativa recomendada."
+  "No: con la vía aérea protegida, el balance favorece darlo.",
+  "Correcta: se aprovecha la vía aérea ya protegida.",
+  "No: la sonda permite darlo ya, sin perder la protección.",
+  "No: la sonda se aprovecha para descontaminar con carbón."
  ]
 },
 {
@@ -1448,27 +1659,47 @@ MP_CONTENIDO.agregar({
  "src": "ctrc_carbon26",
  "vignette": "Mujer alerta que ingirió una sobredosis de <span class='hy'>litio</span> hace 1 hora. ¿Qué indicas sobre el carbón activado?",
  "options": [
-  "Una dosis única de 50 g",
-  "Dosis repetidas cada 4 horas",
-  "Una dosis seguida de otra a las 4 horas",
-  "No administrarlo"
+  "Dar 50 g en una toma",
+  "Dar dosis múltiples cada 4 horas",
+  "Omitirlo: pasó la ventana útil",
+  "Omitirlo: el carbón no adsorbe el litio"
  ],
  "correct": 3,
  "whyCorrect": "El litio prácticamente no se adsorbe al carbón; se recomienda no usarlo en ninguna de sus modalidades.",
- "pearl": "Tampoco sirve para hierro, etanol, metanol ni etilenglicol.",
+ "pearl": "Tampoco se recomienda para hierro, etanol ni alcoholes tóxicos.",
  "trap": "Dar carbón a toda ingestión temprana.",
  "cita": [
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Litio",
    "texto": "For ingestions of either immediate- or modified-release lithium, we recommend against single-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Litio",
+   "texto": "Two in vitro studies demonstrate trivial adsorption of lithium to AC even at excessive AC:lithium ratios"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Litio",
+   "texto": "For ingestions of either immediate- or modified-release lithium, we recommend against multiple-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Hierro",
+   "texto": "For ingestions of iron, we recommend against single-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Etanol",
+   "texto": "For ingestions of ethanol, we recommend against single-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Alcoholes tóxicos",
+   "texto": "For ingestions of toxic alcohols, we recommend against single-dose AC"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no adsorbe el litio.",
+  "No: casi no adsorbe el litio y solo suma riesgo.",
   "No: tampoco aumenta su eliminación.",
-  "No: repetirlo no cambia la adsorción.",
-  "Correcta: solo aportaría riesgo."
+  "No: la razón no es el tiempo, sino la falta de adsorción.",
+  "Correcta: la guía lo desaconseja en todas sus modalidades."
  ]
 },
 {
@@ -1496,9 +1727,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Hierro",
    "texto": "For ingestions of iron, we recommend against single-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Salicilatos",
+   "texto": "Salicylates are well absorbed to AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Etanol",
+   "texto": "For ingestions of ethanol, we recommend against single-dose AC"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Alcoholes tóxicos",
+   "texto": "For ingestions of toxic alcohols, we recommend against single-dose AC"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: se desaconseja.",
   "No: se absorbe muy rápido y no conviene.",
@@ -1512,15 +1755,15 @@ MP_CONTENIDO.agregar({
  "topic": "Carbón activado · carbamazepina en dosis alta",
  "difficulty": "dificil",
  "src": "ctrc_carbon26",
- "vignette": "Paciente intubado, con peristalsis presente, tras ingerir <span class='hy'>más de 40 mg/kg</span> de carbamazepina. ¿Qué esquema de carbón se sugiere para aumentar su eliminación?",
+ "vignette": "Paciente intubado, con peristalsis presente, tras ingerir <span class='hy'>más de 40 mg/kg</span> de carbamazepina. Ya recibió la primera dosis de carbón. ¿Cómo continúas para aumentar su eliminación?",
  "options": [
-  "Una dosis única en la primera hora",
-  "Dosis múltiples de carbón activado",
-  "Ninguno, porque no se adsorbe",
-  "Una dosis tras la extubación"
+  "Repetir la mitad de la dosis cada 2 horas",
+  "Repetir la dosis completa cada 8 horas",
+  "Repetir la mitad de la dosis cada 6 horas",
+  "No volver a dar carbón tras la primera dosis"
  ],
- "correct": 1,
- "whyCorrect": "Se sugieren dosis múltiples con más de 40 mg/kg; el esquema repite la dosis cada 4 horas o la mitad cada 2.",
+ "correct": 0,
+ "whyCorrect": "Con más de 40 mg/kg se sugieren dosis múltiples: la misma dosis cada 4 horas o la mitad cada 2.",
  "pearl": "Otros candidatos a dosis múltiples: colchicina, dapsona, fenobarbital, fenitoína y teofilina.",
  "trap": "Quedarse con una sola dosis en un fármaco de absorción prolongada.",
  "cita": [
@@ -1531,14 +1774,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Esquema",
    "texto": "The multiple-dose AC regimen begins with the same AC dose as for single-dose AC and repeats with that dose every 4 h or a half-dose every 2 h."
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Resumen",
+   "texto": "Multiple-dose activated charcoal for enhanced elimination is appropriate in poisoning with carbamazepine, cardiac glycosides, colchicine, dapsone, phenobarbital, phenytoin, thallium and theophylline"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no aumenta la eliminación sostenida.",
-  "Correcta: acorta la eliminación.",
-  "No: la carbamazepina sí se adsorbe.",
-  "No: retrasa un tratamiento útil."
+  "Correcta: es uno de los dos esquemas de dosis múltiples.",
+  "No: el intervalo con dosis completa es de 4 horas.",
+  "No: con media dosis el intervalo es de 2 horas.",
+  "No: con esta dosis ingerida se sugieren dosis múltiples."
  ]
 },
 {
@@ -1547,11 +1794,11 @@ MP_CONTENIDO.agregar({
  "topic": "Carbón activado · absorción que continúa",
  "difficulty": "dificil",
  "src": "ctrc_carbon26",
- "vignette": "Recibió una dosis de carbón tras ingerir salicilatos; horas después los <span class='hy'>niveles siguen subiendo</span>. Alerta, con peristalsis. ¿Qué haces?",
+ "vignette": "Recibió una dosis de carbón tras ingerir un fármaco adsorbible; horas después los <span class='hy'>niveles siguen subiendo</span>. Alerta, con peristalsis. ¿Qué haces?",
  "options": [
-  "Administrar jarabe de ipecacuana",
+  "Esperar un nivel aún más alto para repetirlo",
   "No repetir: la primera dosis basta",
-  "Hacer lavado gástrico tardío",
+  "Dar un catártico para acelerar el tránsito",
   "Administrar una dosis adicional de carbón"
  ],
  "correct": 3,
@@ -1560,15 +1807,24 @@ MP_CONTENIDO.agregar({
  "trap": "Pensar que la ventana de tiempo impide repetir.",
  "cita": [
   {
-   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Dosis adicional",
-   "texto": "can be administered to complete decontamination at any point in time following single-dose AC when there is evidence or suspicion of ongoing absorption."
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Resumen",
+   "texto": "If ongoing absorption is suspected, which may occur, for example, with pharmacobezoar formation, certain modified-release preparations, or when drug burden exceeds the limits of solubility, then activated charcoal can be administered beyond 6 h post-ingestion for gastrointestinal decontamination"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Resumen",
+   "texto": "additional-dose AC can be administered to complete decontamination at any point in time following single-dose AC when there is evidence or suspicion of ongoing absorption."
+  },
+  {
+   "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), descontaminación",
+   "texto": "No clinical data support using cathartics, including ipecac syrup, in poisoning because they have not been proven to reduce the bioavailability or toxicity of drugs and do not affect outcomes in the poisoned patient",
+   "fuente": "afp_intox24"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no es una alternativa recomendada.",
-  "No: hay fármaco que aún se absorbe.",
-  "No: no es el paso indicado.",
+  "No: el ascenso ya indica que hay absorción en curso.",
+  "No: hay fármaco que todavía se absorbe.",
+  "No: no hay datos clínicos que apoyen los catárticos en una intoxicación.",
   "Correcta: completa la descontaminación."
  ]
 },
@@ -1578,29 +1834,41 @@ MP_CONTENIDO.agregar({
  "topic": "Carbón activado · verapamilo de liberación modificada",
  "difficulty": "residencia",
  "src": "ctrc_carbon26",
- "vignette": "Intento de autolesión con <span class='hy'>verapamilo de liberación prolongada</span>, el triple de la dosis habitual. Tensión y frecuencia cardiaca normales tres horas después. ¿Cuál es tu indicación?",
+ "vignette": "Intento de autolesión con <span class='hy'>verapamilo de liberación prolongada</span>, el triple de la dosis habitual. Tensión y frecuencia cardiaca normales tres horas después; alerta y protege la vía aérea. ¿Cuál es tu indicación?",
  "options": [
-  "Carbón activado en dosis única",
-  "Observación sin carbón por el tiempo transcurrido",
-  "Carbón en dosis múltiples de rutina",
-  "Jarabe de ipecacuana y observación"
+  "Dar una toma de carbón activado",
+  "Observar y descartar el carbón por el tiempo",
+  "Carbón en dosis múltiples durante un día",
+  "Esperar signos de toxicidad para indicarlo"
  ],
  "correct": 0,
  "whyCorrect": "Para diltiazem o verapamilo de liberación modificada con tres dosis terapéuticas se recomienda la dosis única hasta 3 horas y se sugiere hasta 5.",
- "pearl": "Actuar antes de que aparezcan íleo o inestabilidad.",
+ "pearl": "Actuar antes de que aparezcan íleo o pérdida de los reflejos de la vía aérea.",
  "trap": "Esperar síntomas, cuando ya puede ser inseguro darlo.",
  "cita": [
   {
-   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Calcioantagonistas",
-   "texto": "diltiazem, three therapeutic doses; verapamil, three therapeutic doses), we recommend single-dose AC for up to 3 h post-ingestion"
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Antagonistas del calcio",
+   "texto": "For modified-release calcium-channel blocker ingestions at the following dose thresholds (diltiazem, three therapeutic doses; verapamil, three therapeutic doses), we suggest single-dose AC for up to 5 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Antagonistas del calcio",
+   "texto": "For all three calcium-channel blockers, an individualized risk assessment is required for multiple-dose AC administration"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Contraindicaciones",
+   "texto": "We make a weak recommendation against the administration of AC in patients with absent peristalsis"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Antagonistas del calcio",
+   "texto": "For modified-release calcium-channel blocker ingestions at the following dose thresholds (diltiazem, three therapeutic doses; verapamil, three therapeutic doses), we recommend single-dose AC for up to 3 h post-ingestion"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: está dentro de la ventana.",
+  "Correcta: está dentro de la ventana recomendada.",
   "No: aún está en el plazo recomendado.",
-  "No: las dosis múltiples requieren juicio individual.",
-  "No: no es una alternativa recomendada."
+  "No: las dosis múltiples requieren valorar cada caso.",
+  "No: para entonces puede estar contraindicado o fuera de plazo."
  ]
 },
 {
@@ -1609,28 +1877,40 @@ MP_CONTENIDO.agregar({
  "topic": "Carbón activado · apixabán",
  "difficulty": "dificil",
  "src": "ctrc_carbon26",
- "vignette": "Octogenario con fibrilación auricular se confunde de caja y toma <span class='hy'>60 mg de apixabán</span>. Llega a urgencias a las tres horas, sin hemorragias. ¿Cuál es la mejor medida inicial?",
+ "vignette": "Octogenario con fibrilación auricular se confunde de caja y toma <span class='hy'>60 mg de apixabán</span>. Llega a urgencias a las tres horas, sin hemorragias, alerta y protege la vía aérea. ¿Cuál es la mejor medida inicial?",
  "options": [
-  "Hemodiálisis urgente",
-  "Andexanet alfa de inmediato",
-  "Vitamina K intravenosa",
-  "Carbón activado en dosis única"
+  "Dar carbón en dosis múltiples por un día",
+  "Omitir el carbón al haber pasado una hora",
+  "Omitir el carbón por tratarse de un octogenario",
+  "Dar una toma de carbón activado"
  ],
  "correct": 3,
  "whyCorrect": "Con apixabán desde 40 mg (o rivaroxabán desde 50 mg) se recomienda carbón hasta 1 hora y se sugiere hasta 4.",
  "pearl": "En ancianos aplican las mismas indicaciones y contraindicaciones que en adultos.",
- "trap": "Saltar a la reversión sin sangrado y olvidar la descontaminación.",
+ "trap": "Descartar el carbón por la edad o porque pasó más de una hora.",
  "cita": [
   {
    "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Inhibidores del factor Xa",
    "texto": "For factor Xa inhibitor ingestions at the following dose thresholds (apixaban 40 mg, rivaroxaban 50 mg), we suggest single-dose AC for up to 4 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Inhibidores del factor Xa",
+   "texto": "For factor Xa inhibitor ingestions at the following dose thresholds (apixaban 40 mg, rivaroxaban 50 mg), we recommend single-dose AC for up to 1 h post-ingestion"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Inhibidores del factor Xa",
+   "texto": "For apixaban and rivaroxaban ingestions, we recommend against multiple-dose AC administration"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Inhibidores del factor Xa",
+   "texto": "The elderly: The indications for, and the contraindications against, the administration of single-dose AC, additional-dose AC, and multiple-dose AC in adults are applicable to the elderly"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el fármaco va muy unido a proteínas.",
-  "No: no hay sangrado que justifique revertir.",
-  "No: no actúa sobre los inhibidores directos.",
+  "No: las dosis múltiples se desaconsejan con apixabán.",
+  "No: se sugiere hasta 4 horas después de la ingestión.",
+  "No: en ancianos se usan los mismos criterios que en otros adultos.",
   "Correcta: reduce la absorción restante."
  ]
 },
@@ -1642,12 +1922,12 @@ MP_CONTENIDO.agregar({
  "src": "afp_intox24",
  "vignette": "Mujer con intoxicación por verapamilo y choque, en la que inicias <span class='hy'>insulina regular en dosis altas</span> con dextrosa. ¿Qué debes medir cada 30 minutos?",
  "options": [
-  "Glucosa y potasio",
-  "Glucosa y sodio",
-  "Potasio y fósforo",
-  "Lactato y calcio"
+  "Sodio y calcio séricos",
+  "Fósforo y magnesio séricos",
+  "Lactato y gases arteriales",
+  "Glucosa y potasio séricos"
  ],
- "correct": 0,
+ "correct": 3,
  "whyCorrect": "La insulina en dosis altas puede causar hipoglucemia e hipopotasemia; se vigilan glucosa y potasio cada 30 minutos.",
  "pearl": "Insulina en dosis altas: glucosa y potasio cada media hora.",
  "trap": "Vigilar solo la glucemia y pasar por alto el potasio.",
@@ -1655,14 +1935,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: vigilancia",
    "texto": "administer with 10% dextrose; monitor serum glucose and potassium levels every 30 minutes"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Table 5",
+   "texto": "therapy may cause hypoglycemia and hypokalemia"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: son los efectos adversos esperables.",
-  "No: el sodio no es el riesgo principal.",
-  "No: omite la hipoglucemia.",
-  "No: no detecta la hipoglucemia."
+  "No: los efectos adversos esperables son otros dos.",
+  "No: no detectan la hipoglucemia que puede causar.",
+  "No: no muestran la caída del potasio.",
+  "Correcta: la terapia puede bajar ambos."
  ]
 },
 {
@@ -1674,26 +1958,30 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre con intoxicación por un calcioantagonista, hipotenso a pesar de líquidos, atropina, calcio y vasopresor. Decides usar insulina regular. <span class='hy'>¿Con qué esquema?</span>",
  "options": [
   "0,1 U/kg en bolo y luego 0,1 U/kg/h",
-  "1 U/kg en bolo y luego 0,5 a 1 U/kg/h",
+  "1 U/kg en bolo y luego 0,5 U/kg/h",
   "5 U/kg en bolo y luego 0,1 U/kg/h",
-  "10 U/kg en bolo, sin infusión posterior"
+  "10 U/kg en bolo y luego 0,5 U/kg/h"
  ],
  "correct": 1,
  "whyCorrect": "El esquema es 1 unidad por kilogramo en bolo seguida de 0,5 a 1 unidad por kilogramo por hora, con dextrosa.",
- "pearl": "Dosis de rescate: diez veces la de la cetoacidosis.",
- "trap": "Usar las dosis de la cetoacidosis diabética.",
+ "pearl": "Insulina en dosis altas: bolo de 1 U/kg e infusión de 0,5 a 1 U/kg/h, con dextrosa.",
+ "trap": "Quedarse en las dosis habituales de insulina.",
  "cita": [
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: dosis",
    "texto": "regular insulin, 1 unit per kg IV bolus followed by 0.5 to 1 unit per kg per hour"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Table 5",
+   "texto": "administer with 10% dextrose"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es la dosis de la cetoacidosis.",
+  "No: queda muy por debajo del esquema de dosis alta.",
   "Correcta: es el esquema recomendado.",
   "No: ni el bolo ni la infusión corresponden.",
-  "No: el bolo es excesivo y falta la infusión."
+  "No: el bolo es diez veces el recomendado."
  ]
 },
 {
@@ -1702,12 +1990,12 @@ MP_CONTENIDO.agregar({
  "topic": "Betabloqueadores y calcioantagonistas · latencia de la insulina",
  "difficulty": "dificil",
  "src": "afp_intox24",
- "vignette": "Diez minutos después de iniciar insulina en dosis altas por sobredosis de un betabloqueador, el paciente <span class='hy'>sigue hipotenso</span>. ¿Cuál es la conducta?",
+ "vignette": "Diez minutos después de iniciar insulina en dosis altas por sobredosis de un betabloqueador, el paciente, que ya recibe un vasopresor, <span class='hy'>sigue hipotenso</span>. ¿Cuál es la conducta?",
  "options": [
   "Mantener el vasopresor mientras la insulina actúa",
   "Suspender la insulina por falta de respuesta",
   "Retirar el vasopresor y repetir el bolo de insulina",
-  "Cambiar la insulina por una infusión de flumazenil"
+  "Cambiar la insulina por un bolo de glucagón"
  ],
  "correct": 0,
  "whyCorrect": "El efecto inotrópico de la insulina tarda entre 30 y 60 minutos, por lo que se requiere puente con vasopresores.",
@@ -1719,12 +2007,12 @@ MP_CONTENIDO.agregar({
    "texto": "onset of action is 30 to 60 minutes, therefore bridging with vasopressors is needed"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: hace de puente hasta el efecto.",
   "No: aún no hay tiempo de efecto.",
   "No: deja sin soporte hemodinámico.",
-  "No: el flumazenil no trata esta intoxicación."
+  "No: la insulina aún no ha tenido tiempo de actuar."
  ]
 },
 {
@@ -1750,7 +2038,7 @@ MP_CONTENIDO.agregar({
    "texto": "Empiric therapy should be used in life-threatening cases instead of waiting for a serum level"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no neutraliza el tóxico.",
   "No: retrasa el tratamiento que salva.",
@@ -1781,12 +2069,16 @@ MP_CONTENIDO.agregar({
    "texto": "Digoxin immune fab number of vials is estimated as (digoxin level in ng per mL) × (body weight in kg) ÷ 100"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: resulta de aplicar la fórmula.",
   "No: es el doble de lo calculado.",
   "No: excede con mucho lo calculado.",
-  "No: multiplica mal y divide entre 10."
+  "No: el divisor de la fórmula es 100."
+ ],
+ "calculo": [
+  "4 * 70 = 280",
+  "280 / 100 = 2,8"
  ]
 },
 {
@@ -1810,14 +2102,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: relajante",
    "texto": "A nondepolarizing paralytic such as rocuronium (Zemuron) should be used for patients with hyperkalemia, digoxin toxicity, or rhabdomyolysis"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Stabilization",
+   "texto": "short-acting paralytics such as succinylcholine are preferred because long-acting agents could mask toxin-induced seizures"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es el que se evita en este caso.",
   "Correcta: es no despolarizante.",
-  "No: la atropina no elimina el problema.",
-  "No: empeora las condiciones de intubación."
+  "No: sigue siendo el fármaco que se evita aquí.",
+  "No: la secuencia rápida incluye un relajante."
  ]
 },
 {
@@ -1829,21 +2125,25 @@ MP_CONTENIDO.agregar({
  "vignette": "Joven con intoxicación por aspirina, <span class='hy'>confuso y con glucometría de 95 mg/dL</span>. ¿Qué haces respecto a la glucosa?",
  "options": [
   "Administrar glucagón por vía intramuscular",
-  "No dar dextrosa porque la glucemia es normal",
+  "No dar dextrosa: la glucemia es normal",
   "Administrar dextrosa a pesar de la glucemia",
   "Repetir la glucometría dentro de seis horas"
  ],
  "correct": 2,
- "whyCorrect": "El salicilato puede causar neuroglucopenia con glucemia periférica normal; todo intoxicado con alteración mental debe recibir dextrosa.",
+ "whyCorrect": "El salicilato puede causar neuroglucopenia con glucemia periférica normal; en la intoxicación por salicilatos con alteración mental se da dextrosa aunque la glucemia sea normal.",
  "pearl": "Salicilismo con confusión: dextrosa aunque la glucometría sea normal.",
  "trap": "Confiar en la glucemia capilar.",
  "cita": [
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: dextrosa",
-   "texto": "salicylate toxicity can cause neuroglyco- penia despite the patient having a normal peripheral glucose concentration"
+   "texto": "salicylate toxicity can cause neuroglycopenia despite the patient having a normal peripheral glucose concentration"
+  },
+  {
+   "donde": "Vega IL, et al. Am Fam Physician 2024: dextrosa",
+   "texto": "Give dextrose (e.g., 5% dextrose in water) to all salicylate poisoning patients with altered mental status, regardless of serum glucose level"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no garantiza glucosa al cerebro.",
   "No: el cerebro puede estar sin glucosa.",
@@ -1874,7 +2174,7 @@ MP_CONTENIDO.agregar({
    "texto": "because hypokalemia prevents urine alkalization"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: no interviene en este mecanismo.",
   "No: no impide la alcalinización.",
@@ -1891,26 +2191,34 @@ MP_CONTENIDO.agregar({
  "vignette": "Hombre que ingirió glibenclamida y presenta <span class='hy'>hipoglucemias repetidas</span> a pesar de bolos de dextrosa. ¿Qué agregas?",
  "options": [
   "Octreótide subcutáneo",
-  "Insulina regular",
+  "Insulina regular en infusión",
   "Hidrocortisona intravenosa",
-  "Alta tras el último bolo"
+  "Glucagón intramuscular repetido"
  ],
  "correct": 0,
- "whyCorrect": "El octreótide, 50 microgramos subcutáneos cada 6 horas, frena la liberación de insulina; después se vigila 12 a 24 horas.",
+ "whyCorrect": "La dextrosa sola estimula la liberación de insulina; se añade octreótide, 50 microgramos subcutáneos cada 6 horas, y se vigila 12 a 24 horas tras la última dosis.",
  "pearl": "Sulfonilurea y recaída: octreótide.",
  "trap": "Repetir solo dextrosa, que estimula más insulina.",
  "cita": [
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: antídoto",
    "texto": "Octreotide: 50 mcg per dose subcutaneously every 6 hours; monitor patient for 12 to 24 hours after most recent dose of octreotide"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Table 5",
+   "texto": "Dextrose monotherapy promotes insulin release and can result in prolonged hypoglycemia"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Table 5",
+   "texto": "Glucagon: 1 mg per dose intramuscularly or subcutaneously, may repeat every 20 minutes as needed (glucagon should be considered only as a temporary emergent treatment, such as when IV access is not obtained)"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: frena la secreción de insulina.",
+  "Correcta: evita la recaída que favorece la dextrosa sola.",
   "No: agravaría la hipoglucemia.",
   "No: no es el antídoto de esta intoxicación.",
-  "No: la hipoglucemia puede reaparecer."
+  "No: es solo un puente temporal si no hay acceso venoso."
  ]
 },
 {
@@ -1932,16 +2240,16 @@ MP_CONTENIDO.agregar({
  "trap": "Quelar ante cualquier cifra por encima de lo normal.",
  "cita": [
   {
-   "donde": "Vega IL, et al. Am Fam Physician 2024: umbral",
-   "texto": "deferoxamine (Desferal) is indicated in systemic toxic- ity"
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Table 5",
+   "texto": "deferoxamine (Desferal) is indicated in systemic toxicity (typically > 500 mcg per dL"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: está dentro de lo que se observa.",
+  "No: queda muy por debajo del umbral.",
   "No: aún no alcanza el umbral habitual.",
   "Correcta: es el umbral habitual.",
-  "No: esperar tanto retrasa el antídoto."
+  "No: esperar esa cifra retrasa el antídoto."
  ]
 },
 {
@@ -1958,18 +2266,22 @@ MP_CONTENIDO.agregar({
   "Fisostigmina intravenosa"
  ],
  "correct": 1,
- "whyCorrect": "En la toxicidad por bloqueadores de canales de sodio las convulsiones se tratan con benzodiacepinas; se evitan barbitúricos y fenitoína.",
+ "whyCorrect": "En la toxicidad por bloqueadores de canales de sodio las convulsiones se tratan con benzodiacepinas, y también se usan bolos de bicarbonato hipertónico; se evitan barbitúricos y fenitoína.",
  "pearl": "Convulsión tóxica: benzodiacepina, no fenitoína.",
- "trap": "Usar fenitoína, que también bloquea el canal de sodio.",
+ "trap": "Usar fenitoína como en cualquier otra crisis epiléptica.",
  "cita": [
   {
-   "donde": "Vega IL, et al. Am Fam Physician 2024: convulsiones",
-   "texto": "Benzodiazepines for seizures (avoid barbiturates and phenytoin)"
+   "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), tabla de antídotos, adultos",
+   "texto": "Sodium channel blocker toxicity (e.g., antidysrhythmics, antihistamines, class IA/IC tricyclic antidepressants)22,32 Benzodiazepines for seizures (avoid barbiturates and phenytoin): lorazepam, 2 to 4 mg; hypertonic sodium bicarbonate boluses for seizure"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (intoxicación por medicamentos), tabla de antídotos, adultos",
+   "texto": "Norepinephrine: 8 to 12 mcg per minute (adjust to maintain a low normal blood pressure), avoid physostigmine and class IA and IC antidysrhythmics"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: bloquea canales de sodio y se evita.",
+  "No: se evita en esta toxicidad.",
   "Correcta: es la primera línea.",
   "No: los barbitúricos se evitan aquí.",
   "No: está desaconsejada en este grupo."
@@ -1983,10 +2295,10 @@ MP_CONTENIDO.agregar({
  "src": "afp_intox24",
  "vignette": "Paciente con alteración de conciencia y sospecha de ingesta. El <span class='hy'>tamizaje de tóxicos en orina sale negativo</span>. ¿Cómo lo interpretas?",
  "options": [
-  "Confirma que no hubo ingesta intencional",
-  "Descarta las principales intoxicaciones",
-  "Obliga a buscar solo causas neurológicas",
-  "No descarta que haya una intoxicación"
+  "Hace poco probable una ingesta intencional",
+  "Hace poco probable una intoxicación por fármacos",
+  "Obliga a repetir el tamizaje antes de decidir",
+  "No permite excluir una intoxicación"
  ],
  "correct": 3,
  "whyCorrect": "El tamizaje urinario tiene utilidad limitada: un resultado negativo depende del punto de corte y no excluye la presencia del fármaco.",
@@ -1996,14 +2308,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Vega IL, et al. Am Fam Physician 2024: tamizaje",
    "texto": "a negative screen is based on a predetermined cutoff value, does not exclude the presence of a drug"
+  },
+  {
+   "donde": "Am Fam Physician 2024 (acute medication poisoning), Evaluation",
+   "texto": "Urine toxicology screening is of limited value in the acute treatment of poisoned patients due to its limited sensitivity, specificity, and unreliable clinical correlation with the presenting clinical scenario"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no informa sobre la intención.",
+  "No: la prueba no informa sobre la intención.",
   "No: muchas sustancias no se detectan.",
-  "No: no justifica abandonar la sospecha.",
-  "Correcta: la prueba es limitada."
+  "No: la prueba tiene utilidad limitada para decidir el manejo agudo.",
+  "Correcta: un negativo no excluye el fármaco."
  ]
 },
 {
@@ -2012,7 +2328,7 @@ MP_CONTENIDO.agregar({
  "topic": "Alcoholes tóxicos · Etilenglicol: reconocer la intoxicación",
  "difficulty": "residencia",
  "src": "extrip_eg23",
- "vignette": "Hombre que llega con marcha atáxica, como embriagado, tras ingerir un líquido de su taller. Horas después tiene acidosis metabólica con brecha aniónica alta, lesión renal y <span class='hy'>cristales de oxalato de calcio</span> en la orina. ¿Qué tóxico sospechas?",
+ "vignette": "Hombre que llega con marcha atáxica, como embriagado, tras ingerir un <span class='hy'>líquido de su taller</span>. Horas después tiene acidosis metabólica con brecha aniónica alta, lesión renal y cristales de oxalato de calcio en la orina. ¿Qué tóxico sospechas?",
  "options": [
   "Etilenglicol",
   "Metanol",
@@ -2033,11 +2349,11 @@ MP_CONTENIDO.agregar({
    "texto": "deposition of calcium oxalate crystals in tissues causes AKI and neurological complications"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: explica acidosis, cristales y lesión renal.",
-  "No: su daño característico es visual, sin oxalato.",
-  "No: da cetosis sin acidosis con brecha alta.",
+  "Correcta: explica la acidemia, los cristales y la lesión renal.",
+  "No: no explica los cristales de oxalato de calcio.",
+  "No: el oxalato de calcio orienta a otro alcohol.",
   "No: no produce cristales de oxalato de calcio."
  ]
 },
@@ -2049,10 +2365,10 @@ MP_CONTENIDO.agregar({
  "src": "extrip_eg23",
  "vignette": "Mujer que ingirió anticongelante hace 1 hora. Está alerta, con función renal normal, y hay disponibilidad de antídotos y diálisis. ¿Qué <span class='hy'>antídoto de elección</span> inicias?",
  "options": [
-  "Etanol",
-  "Fomepizol",
-  "Flumazenil",
-  "Azul de metileno"
+  "Etanol intravenoso",
+  "Fomepizol intravenoso",
+  "Bicarbonato de sodio intravenoso",
+  "Piridoxina y tiamina intravenosas"
  ],
  "correct": 1,
  "whyCorrect": "El fomepizol ha reemplazado en gran medida al etanol; ambos compiten por la alcohol deshidrogenasa y frenan la formación de metabolitos tóxicos.",
@@ -2060,20 +2376,28 @@ MP_CONTENIDO.agregar({
  "trap": "Esperar a que aparezca la acidosis para dar el antídoto.",
  "cita": [
   {
-   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: fomepizol",
-   "texto": "has largely replaced ethanol as the antidote of choice for EG poisoning in many countries"
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: mecanismo",
+   "texto": "Ethanol and fomepizole both compete with EG for ADH, so their administration prevents the metabolism of EG"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Standard care",
+   "texto": "Thiamine and pyridoxine are used to facilitate the conversion of glyoxylate to non-toxic metabolites rather than oxalate, but their clinical utility has never been determined"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Standard care",
+   "texto": "Standard care for patients with an EG exposure includes assessment for and treatment of abnormalities of the airway, breathing and circulation, correction of acid–base disorders, and ADH-inhibitor therapy"
   },
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: mecanismo",
-   "texto": "Ethanol and fomepizole both compete with EG for ADH, so their administration prevents the metabolism of EG"
+   "texto": "Fomepizole was approved in the USA in the late 1990s [28] and has largely replaced ethanol as the antidote of choice for EG poisoning in many countries"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: sirve, pero es la alternativa.",
+  "No: compite por la misma enzima, pero es la alternativa.",
   "Correcta: es el antídoto preferido.",
-  "No: antagoniza benzodiacepinas, no alcoholes.",
-  "No: trata la metahemoglobinemia."
+  "No: corrige la acidemia, pero no frena el metabolismo del tóxico.",
+  "No: son coadyuvantes de utilidad no demostrada."
  ]
 },
 {
@@ -2082,29 +2406,37 @@ MP_CONTENIDO.agregar({
  "topic": "Alcoholes tóxicos · Etilenglicol: metabolito de la acidosis",
  "difficulty": "residencia",
  "src": "extrip_eg23",
- "vignette": "En una intoxicación por etilenglicol, el compuesto original es poco tóxico. ¿Qué metabolito contribuye principalmente a la <span class='hy'>acidemia</span>?",
+ "vignette": "En una intoxicación por etilenglicol, el compuesto original es poco tóxico. ¿A qué metabolito se atribuye la <span class='hy'>acidemia</span>?",
  "options": [
-  "Oxalato de calcio",
-  "Formiato",
+  "Oxalato",
+  "Glicolaldehído",
   "Glicolato",
-  "Acetoacetato"
+  "Glioxilato"
  ],
  "correct": 2,
  "whyCorrect": "El glicolato contribuye a la acidemia; el oxalato de calcio se deposita y causa lesión renal y neurológica.",
  "pearl": "Glicolato: acidosis. Oxalato: cristales y daño renal.",
- "trap": "Confundirlo con el formiato, propio del metanol.",
+ "trap": "Atribuir la acidemia al etilenglicol sin metabolizar.",
  "cita": [
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: metabolitos",
    "texto": "glycolate contributes to the acidemia, while deposition of calcium oxalate crystals in tissues causes AKI and neurological complications"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Toxicokinetics",
+   "texto": "Glyoxylate is later metabolized by various pathways to oxalate"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: metabolitos",
+   "texto": "oxidized in the liver by the enzyme alcohol dehydrogenase (ADH) to glycolaldehyde, which is then rapidly converted to glycolate by aldehyde dehydrogenase"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su efecto principal es depositarse en tejidos.",
-  "No: es el metabolito típico del metanol.",
-  "Correcta: es el ácido que más aporta.",
-  "No: es un cuerpo cetónico de la cetoacidosis."
+  "No: su efecto descrito es depositarse en los tejidos.",
+  "No: es intermediario; pasa rápidamente a glicolato.",
+  "Correcta: es el metabolito que aporta la acidemia.",
+  "No: es un paso posterior en la ruta hacia el oxalato."
  ]
 },
 {
@@ -2113,27 +2445,36 @@ MP_CONTENIDO.agregar({
  "topic": "Alcoholes tóxicos · Etilenglicol: indicación clínica de diálisis",
  "difficulty": "residencia",
  "src": "extrip_eg23",
- "vignette": "Hombre con intoxicación confirmada por etilenglicol, que ya recibe fomepizol. Presenta una <span class='hy'>convulsión</span> y queda en coma. ¿Qué haces?",
+ "vignette": "Hombre con intoxicación confirmada por etilenglicol, que ya recibe el antídoto. Presenta una <span class='hy'>convulsión</span> y queda en coma. ¿Qué haces?",
  "options": [
   "Dar carbón activado en dosis repetidas",
-  "Continuar solo el fomepizol y vigilar",
-  "Cambiar el fomepizol por etanol intravenoso",
+  "Mantener el antídoto y vigilar la evolución",
+  "Cambiar el antídoto a etanol intravenoso",
   "Indicar tratamiento extracorpóreo (diálisis)"
  ],
  "correct": 3,
- "whyCorrect": "Los síntomas graves (coma, convulsiones o lesión renal aguda) son indicación recomendada de tratamiento extracorpóreo además del soporte.",
- "pearl": "Coma, convulsiones o lesión renal aguda: diálisis.",
+ "whyCorrect": "Los síntomas graves (coma, convulsiones o lesión renal aguda KDIGO 2 o 3) son indicación recomendada de tratamiento extracorpóreo además del soporte.",
+ "pearl": "Coma, convulsiones o lesión renal aguda KDIGO 2 o 3: diálisis.",
  "trap": "Creer que con el antídoto ya no hace falta dializar.",
  "cita": [
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: indicación",
    "texto": "Recommend ECTR if there are severe clinical features (coma, seizures, or AKI)"
+  },
+  {
+   "donde": "Carbón activado en sobredosis oral (CTRC, 2025/2026), Alcoholes tóxicos",
+   "texto": "For ingestions of toxic alcohols, we recommend against single-dose AC",
+   "fuente": "ctrc_carbon26"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: indicación",
+   "texto": "In patients presenting with EG poisoning and AKI (KDIGO stage 2 or 3), we recommend ECTR"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: no sustituye la depuración extracorpórea.",
-  "No: el antídoto no retira los metabolitos ya formados.",
+  "No: el carbón no se recomienda para los alcoholes tóxicos.",
+  "No: el antídoto frena el metabolismo, pero no basta con síntomas graves.",
   "No: cambiar de antídoto no retira el tóxico.",
   "Correcta: la gravedad clínica obliga a dializar."
  ]
@@ -2144,7 +2485,7 @@ MP_CONTENIDO.agregar({
  "topic": "Alcoholes tóxicos · Etilenglicol: brecha aniónica para dializar",
  "difficulty": "dificil",
  "src": "extrip_eg23",
- "vignette": "Paciente con ingesta de etilenglicol, sin medición de glicolato. ¿Por encima de qué <span class='hy'>brecha aniónica calculada con potasio</span> se recomienda diálisis?",
+ "vignette": "Paciente con ingesta de etilenglicol, en un hospital que no dosifica metabolitos. ¿Por encima de qué <span class='hy'>brecha aniónica calculada con potasio</span> se recomienda diálisis?",
  "options": [
   "12 mmol/L",
   "18 mmol/L",
@@ -2152,8 +2493,8 @@ MP_CONTENIDO.agregar({
   "27 mmol/L"
  ],
  "correct": 3,
- "whyCorrect": "Se recomienda con glicolato mayor de 12 mmol/L o brecha aniónica mayor de 27 mmol/L; entre 23 y 27 la recomendación es condicional.",
- "pearl": "Brecha > 27: diálisis recomendada; 23–27: sugerida.",
+ "whyCorrect": "Se recomienda con glicolato mayor de 12 mmol/L o brecha aniónica (calculada con potasio) mayor de 27 mmol/L; entre 23 y 27 la recomendación es condicional.",
+ "pearl": "Brecha con potasio > 27: diálisis recomendada; 23–27: sugerida.",
  "trap": "Tomar 12 como brecha, cuando es la cifra de glicolato.",
  "cita": [
   {
@@ -2163,9 +2504,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: condicional",
    "texto": "Suggest ECTR if glycolate concentration 8–12 mmol/L or anion gap 23–27 mmol/L"
+  },
+  {
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: umbral",
+   "texto": "We recommend stopping ECTR when the anion gap (calculated as Na+ + K+ − Cl− − HCO3−) is < 18 mmol/L"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: 12 mmol/L es el umbral de glicolato.",
   "No: 18 mmol/L se usa para suspender la diálisis.",
@@ -2194,9 +2539,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: modalidad",
    "texto": "we recommend using intermittent hemodialysis rather than any other type of ECTR"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Modality",
+   "texto": "CKRT is preferable if a patient has marked brain edema"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Dialyzability",
+   "texto": "Low-efficiency techniques like peritoneal dialysis have modest effect on removal of both EG or metabolites"
+  },
+  {
+   "donde": "EXTRIP 2023 (ethylene glycol), Dialyzability",
+   "texto": "As EG has negligible protein binding, no advantage would be expected from therapeutic plasma exchange, liver support devices, and hemoperfusion"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la modalidad recomendada.",
   "No: queda para cuando no hay intermitente.",
@@ -2210,33 +2567,33 @@ MP_CONTENIDO.agregar({
  "topic": "Alcoholes tóxicos · Etilenglicol: cuándo suspender la diálisis",
  "difficulty": "dificil",
  "src": "extrip_eg23",
- "vignette": "Paciente en hemodiálisis por etilenglicol, sin medición de glicolato. La <span class='hy'>brecha aniónica con potasio bajó de 30 a 16 mmol/L</span>. ¿Qué haces con la diálisis?",
+ "vignette": "En un intoxicado con etilenglicol que lleva varias horas en terapia extracorpórea, el control muestra <span class='hy'>Na⁺ + K⁺ − Cl⁻ − HCO₃⁻ de 16 mmol/L</span> (al ingreso, 30). El laboratorio no dosifica metabolitos. ¿Cuál es el siguiente paso?",
  "options": [
-  "Mantenerla hasta que la brecha sea menor de 8",
-  "Suspenderla, porque la brecha ya es menor de 18",
-  "Mantenerla hasta que desaparezcan los cristales",
-  "Mantenerla hasta completar 24 horas seguidas"
+  "Mantenerla hasta una brecha menor de 8",
+  "Suspenderla en este momento",
+  "Mantenerla hasta completar 24 horas",
+  "Suspenderla cuando se aclaren los cristales"
  ],
  "correct": 1,
- "whyCorrect": "Se recomienda detener el tratamiento extracorpóreo cuando la brecha aniónica es menor de 18 mmol/L.",
- "pearl": "Brecha < 18 mmol/L: suspender la diálisis.",
+ "whyCorrect": "Se recomienda detener el tratamiento extracorpóreo cuando la brecha aniónica calculada con potasio es menor de 18 mmol/L.",
+ "pearl": "Brecha con potasio < 18 mmol/L: suspender la diálisis.",
  "trap": "Prolongar la diálisis por tiempo fijo.",
  "cita": [
   {
-   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: suspensión",
-   "texto": "We recommend stopping ECTR when the anion gap"
+   "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: cifra",
+   "texto": "Cessation of ECTR is recommended once the anion gap is < 18 mmol/L"
   },
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: cifra",
-   "texto": "Cessation of ECTR is recommended once the anion gap is < 18 mmol/L"
+   "texto": "We recommend stopping ECTR when the anion gap (calculated as Na+ + K+ − Cl− − HCO3−) is < 18 mmol/L"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: ese umbral no hace parte del criterio.",
-  "Correcta: ya cumple el criterio para detenerla.",
-  "No: la cristaluria no guía la suspensión.",
-  "No: no se define por un tiempo fijo."
+  "Correcta: cumple el criterio para detenerla.",
+  "No: no se define por un tiempo fijo.",
+  "No: la cristaluria no guía la suspensión."
  ]
 },
 {
@@ -2247,9 +2604,9 @@ MP_CONTENIDO.agregar({
  "src": "extrip_eg23",
  "vignette": "Paciente con acidosis tras ingerir anticongelante. El analizador de gases reporta lactato muy alto, pero la <span class='hy'>medición del laboratorio central es casi normal</span>. ¿Cuál es la explicación más probable?",
  "options": [
-  "El fomepizol genera lactato al metabolizarse",
+  "El antídoto genera lactato al metabolizarse",
   "Hay isquemia intestinal que progresa rápidamente",
-  "El glicolato interfiere con la lectura de lactato",
+  "El analizador confunde un metabolito con lactato",
   "El oxalato de calcio bloquea el ciclo de Cori"
  ],
  "correct": 2,
@@ -2259,14 +2616,14 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Ghannoum M, et al. (EXTRIP), Crit Care 2023: interferencia",
-   "texto": "An elevated glycolate concentration can falsely elevate the plasma lactate concentration on some analyzers"
+   "texto": "An elevated glycolate concentration can falsely elevate the plasma lactate concentration on some analyzers [239, 380–384], which has prompted some to suggest using the “lactate gap” as a surrogate of glycolate"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el fomepizol no produce ese artefacto.",
+  "No: la interferencia descrita es la del glicolato.",
   "No: el laboratorio central no la confirmaría normal.",
-  "Correcta: es una interferencia del analizador.",
+  "Correcta: el glicolato interfiere con algunos analizadores.",
   "No: no explica la diferencia entre equipos."
  ]
 },
@@ -2276,12 +2633,12 @@ MP_CONTENIDO.agregar({
  "topic": "Monóxido de carbono · oximetría de pulso engañosa",
  "difficulty": "residencia",
  "src": "jcm_co24",
- "vignette": "Familia con cefalea, náuseas y mareo tras dormir con un calentador a gas en un cuarto cerrado. La <span class='hy'>oximetría de pulso convencional marca 97 %</span>. ¿Qué haces?",
+ "vignette": "Familia con cefalea, náuseas y mareo tras dormir con un calentador a gas en un cuarto cerrado. La <span class='hy'>oximetría de pulso convencional marca 97 %</span>. ¿Cuál es el siguiente paso diagnóstico?",
  "options": [
   "Medir carboxihemoglobina con cooximetría",
-  "Descartar intoxicación por la saturación normal",
+  "Repetir la oximetría de pulso con otro equipo",
   "Pedir radiografía de tórax y observar",
-  "Tratar como gastroenteritis e hidratar"
+  "Pedir hemograma y electrolitos en sangre"
  ],
  "correct": 0,
  "whyCorrect": "El oxímetro convencional lee la carboxihemoglobina como si fuera oxihemoglobina; hay que medir COHb con gasometría o con un cooxímetro.",
@@ -2295,14 +2652,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Savioli G, et al. J Clin Med 2024: cooximetría",
    "texto": "These devices are therefore able to distinguish between oxyhemoglobin, carboxyhemoglobin, and methemoglobin."
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Diagnosis",
+   "texto": "Regular pulse oximeters do not detect the difference between oxyhemoglobin and carboxyhemoglobin and therefore identify carboxyhemoglobin as oxyhemoglobin"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Clinical pictures",
+   "texto": "The presence of these factors and the presence of collective symptoms must raise suspicion of CO poisoning"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es la prueba que identifica la intoxicación.",
-  "No: el oxímetro convencional sobrestima la saturación.",
+  "No: el oxímetro convencional lee la carboxihemoglobina como si fuera oxihemoglobina.",
   "No: no detecta la carboxihemoglobina.",
-  "No: varios afectados a la vez apuntan a un tóxico."
+  "No: no miden la carboxihemoglobina."
  ]
 },
 {
@@ -2326,14 +2691,18 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Savioli G, et al. J Clin Med 2024: antídoto",
    "texto": "The antidote to CO is oxygen, which must be administered in pure form (100%)"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Therapy",
+   "texto": "There is broad agreement that the first treatment is the administration of normobaric oxygen to intoxicated patients"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: es para metahemoglobinemia.",
+  "No: no actúa sobre el monóxido.",
   "Correcta: es el antídoto y se inicia de inmediato.",
-  "No: no aporta la concentración necesaria.",
-  "No: no desplaza el monóxido."
+  "No: no aporta oxígeno puro al 100 %.",
+  "No: no es el antídoto del monóxido."
  ]
 },
 {
@@ -2345,7 +2714,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Mujer expuesta a monóxido, con oxígeno desde hace horas. La <span class='hy'>carboxihemoglobina ya es de 6 %</span>, pero sigue confusa y con ataxia. ¿Qué haces?",
  "options": [
   "Suspender el oxígeno y pedir toxicológico",
-  "Dar de alta porque la carboxihemoglobina bajó",
+  "Dar de alta al haber bajado la carboxihemoglobina",
   "Remitir a un centro con cámara hiperbárica",
   "Observar 6 horas y repetir carboxihemoglobina"
  ],
@@ -2361,9 +2730,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Savioli G, et al. J Clin Med 2024: COHb",
    "texto": "Note that COHb levels are absolutely not an expression of the severity of intoxication"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Therapy",
+   "texto": "Treatment with high-flow normobaric oxygen therapy, using a one-way valve device, must be started from the time of first aid and continued until the patient enters a hyperbaric chamber if this treatment is deemed appropriate"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: el oxígeno no debe suspenderse.",
   "No: la cifra baja no descarta daño.",
@@ -2385,16 +2758,24 @@ MP_CONTENIDO.agregar({
   "25 %"
  ],
  "correct": 3,
- "whyCorrect": "La Undersea and Hyperbaric Medical Society lo recomienda con COHb de 25 % o más, además de los cuadros graves.",
+ "whyCorrect": "La Undersea and Hyperbaric Medical Society lo recomienda con COHb de 25 % o más, además de los cuadros graves, los mayores de 36 años y las exposiciones de 24 horas o más.",
  "pearl": "COHb ≥25 %: indicación de cámara hiperbárica.",
  "trap": "Usar un corte muy bajo, propio de fumadores.",
  "cita": [
   {
-   "donde": "Savioli G, et al. J Clin Med 2024: umbral",
-   "texto": "or with carboxyhemoglobin levels of 25% or higher should also receive hyperbaric oxygen therapy"
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Therapy",
+   "texto": "The Undersea and Hyperbaric Medical Society recommends hyperbaric oxygen therapy for patients with severe CO poisoning, exhibiting symptoms such as transient or prolonged unconsciousness, neurological abnormalities, cardiovascular dysfunction, or severe acidosis"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Exposure",
+   "texto": "In smokers, in fact, there is an increase in COHb levels (which can reach 10–12% in heavy smokers)"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Therapy",
+   "texto": "Patients older than 36 or who have been exposed for 24 h or more (including intermittent exposures) or with carboxyhemoglobin levels of 25% or higher should also receive hyperbaric oxygen therapy"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: está en rangos de fumadores o exposición leve.",
   "No: los fumadores pesados pueden llegar a esa cifra.",
@@ -2408,12 +2789,12 @@ MP_CONTENIDO.agregar({
  "topic": "Monóxido de carbono · embarazo",
  "difficulty": "residencia",
  "src": "jcm_co24",
- "vignette": "Gestante de 30 semanas intoxicada con monóxido, con cefalea y <span class='hy'>desaceleraciones en el monitoreo fetal</span>. Su COHb es de 14 %. ¿Qué indicas?",
+ "vignette": "Gestante de <span class='hy'>30 semanas</span> intoxicada con monóxido, con cefalea y desaceleraciones en el monitoreo fetal. Su COHb es de 14 %. ¿Qué indicas?",
  "options": [
   "Oxígeno al 100 % y remisión para hiperbárica",
-  "Oxígeno al 100 % solo hasta que la madre mejore",
+  "Oxígeno al 100 % hasta que la madre mejore",
   "Cesárea inmediata antes de iniciar el oxígeno",
-  "Alta con control porque la COHb es baja"
+  "Alta con control al ser baja la COHb"
  ],
  "correct": 0,
  "whyCorrect": "El sufrimiento fetal es indicación de oxígeno hiperbárico; el feto alcanza concentraciones más altas y las elimina más lento.",
@@ -2427,13 +2808,21 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Savioli G, et al. J Clin Med 2024: indicación",
    "texto": "Children, pregnant women, and adult patients—regardless of their carboxyhemoglobin values—who have cardiac or neurological toxicity must be transported to specialized centers equipped with a hyperbaric chamber"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Table 5",
+   "texto": "INDICATIONS FOR HYPERBARIC THERAPY Syncope Coma Convulsions Altered mental state Cerebellar signs Carboxyhemoglobin > 25% Fetal distress (in pregnancy)"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Clinical pictures",
+   "texto": "Maternal symptoms do not correlate directly with the severity of fetal symptoms: even in slightly symptomatic mothers, the effects on the fetus can be serious, up to fetal death"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: hay compromiso fetal y neurológico.",
+  "Correcta: el sufrimiento fetal es indicación de cámara.",
   "No: el feto elimina el tóxico más lentamente.",
-  "No: primero se oxigena a la madre.",
+  "No: el antídoto es el oxígeno y no debe aplazarse.",
   "No: la cifra materna no refleja al feto."
  ]
 },
@@ -2458,14 +2847,22 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Savioli G, et al. J Clin Med 2024: tardío",
    "texto": "It generally occurs within 40 days of exposure, although longer latencies, up to 8 months, have also been reported."
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Delayed neurological syndrome",
+   "texto": "is characterized by a neurological clinical picture that arises after acute CO intoxication and after a period of apparent recovery"
+  },
+  {
+   "donde": "J Clin Med 2024 (carbon monoxide poisoning), Therapy",
+   "texto": "Patients with carbon monoxide poisoning should be followed up clinically after discharge"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: su curso es lento y sin este antecedente.",
+  "No: no explica el inicio tras la intoxicación.",
   "Correcta: coincide el intervalo libre y la latencia.",
   "No: no hay datos de nueva exposición.",
-  "No: no hay desnutrición ni alcoholismo."
+  "No: el antecedente orienta a una secuela del monóxido."
  ]
 },
 {
@@ -2474,29 +2871,37 @@ MP_CONTENIDO.agregar({
  "topic": "Cianuro en inhalación de humo · antídoto de elección",
  "difficulty": "residencia",
  "src": "jacepo_hcn26",
- "vignette": "Mujer rescatada de un <span class='hy'>incendio en un espacio cerrado</span>, con hollín en la boca, confusión, hipotensión y lactato muy alto. Ya recibe oxígeno al 100 %. ¿Qué agregas?",
+ "vignette": "Mujer rescatada de un <span class='hy'>incendio en un espacio cerrado</span>, con hollín en la boca, confusión, hipotensión y lactato muy alto. Ya recibe oxígeno suplementario. ¿Qué agregas?",
  "options": [
   "Azul de metileno intravenoso",
-  "Nitrito de sodio intravenoso",
+  "Dimercaprol intramuscular",
   "Hidroxocobalamina intravenosa",
-  "Atropina y pralidoxima"
+  "Tiosulfato de sodio intravenoso"
  ],
  "correct": 2,
  "whyCorrect": "La sospecha de cianuro por humo se trata con oxígeno al 100 % y antídoto oportuno; la hidroxocobalamina es el preferido.",
- "pearl": "Incendio cerrado + alteración mental + lactato alto: pensar en cianuro.",
+ "pearl": "Incendio cerrado + alteración mental + hipotensión: pensar en cianuro.",
  "trap": "Atribuir todo el cuadro al monóxido y no dar antídoto.",
  "cita": [
   {
    "donde": "Dunne R, et al. JACEP Open 2026: antídoto",
    "texto": "Hydroxocobalamin remains the preferred antidote for suspected cyanide poisoning"
+  },
+  {
+   "donde": "JACEP Open 2026 (hydroxocobalamin, scoping review), Introduction",
+   "texto": "Initial prehospital management of suspected HCN toxicity from smoke inhalation focuses on removal from the exposure source, cardiopulmonary support, provision of 100% supplemental oxygen, and administration of timely antidotal therapy to improve the chance of survival"
+  },
+  {
+   "donde": "Dunne R, et al. JACEP Open 2026: antídoto",
+   "texto": "Clinical presentations commonly included altered mental status, loss of consciousness, or the presence of soot around the nose, mouth, or oropharynx. Many patients were hemodynamically unstable"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: trata la metahemoglobinemia.",
-  "No: induce metahemoglobinemia y empeora el transporte.",
+  "No: no es un antídoto del cianuro.",
+  "No: ante la sospecha de cianuro el antídoto preferido es la hidroxocobalamina.",
   "Correcta: es el antídoto preferido ante la sospecha.",
-  "No: son para intoxicación por organofosforados."
+  "No: es un antídoto antiguo; el preferido es otro."
  ]
 },
 {
@@ -2505,15 +2910,15 @@ MP_CONTENIDO.agregar({
  "topic": "Cianuro en inhalación de humo · coexistencia con monóxido",
  "difficulty": "dificil",
  "src": "jacepo_hcn26",
- "vignette": "Bombero con inhalación de humo, <span class='hy'>carboxihemoglobina elevada</span> y sospecha de cianuro. ¿Por qué prefieres hidroxocobalamina a los nitritos?",
+ "vignette": "Bombero con inhalación de humo, <span class='hy'>carboxihemoglobina elevada</span> y sospecha de cianuro. Descartas los nitritos como antídoto. ¿Cuál es la razón principal?",
  "options": [
-  "Actúa al convertir el cianuro en tiocianato en el hígado",
-  "Desplaza al monóxido de la hemoglobina más rápido que el oxígeno",
-  "Permite suspender el oxígeno una vez termina la infusión",
-  "No genera metahemoglobina y conserva el transporte de oxígeno"
+  "Tardan en convertir el cianuro en tiocianato",
+  "Desplazan poco al monóxido de la hemoglobina",
+  "Obligan a suspender el oxígeno mientras pasan",
+  "Forman metahemoglobina y bajan más el oxígeno"
  ],
  "correct": 3,
- "whyCorrect": "A diferencia de los antídotos antiguos, no induce metahemoglobinemia, así que no reduce aún más el transporte de oxígeno ya afectado por el monóxido.",
+ "whyCorrect": "Los antídotos antiguos, como los nitritos, inducen metahemoglobinemia y reducen aún más el transporte de oxígeno. La hidroxocobalamina no lo hace, por lo que se prefiere incluso con monóxido asociado.",
  "pearl": "Con monóxido asociado, evitar antídotos que formen metahemoglobina.",
  "trap": "Sumar metahemoglobinemia a una hipoxia ya establecida.",
  "cita": [
@@ -2526,12 +2931,12 @@ MP_CONTENIDO.agregar({
    "texto": "This cobalt-containing compound binds HCN to form cyanocobalamin, which is excreted in urine."
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: se une al cianuro y forma cianocobalamina.",
-  "No: no actúa sobre la carboxihemoglobina.",
+  "No: la razón descrita es la metahemoglobinemia.",
+  "No: a un antídoto del cianuro no se le pide desplazar el monóxido.",
   "No: el oxígeno se mantiene.",
-  "Correcta: es la ventaja descrita."
+  "Correcta: reducen aún más el transporte de oxígeno ya afectado por el monóxido."
  ]
 },
 {
@@ -2540,7 +2945,7 @@ MP_CONTENIDO.agregar({
  "topic": "Cianuro en inhalación de humo · dosis en el adulto",
  "difficulty": "residencia",
  "src": "jacepo_hcn26",
- "vignette": "Adulto con sospecha de intoxicación por cianuro tras un incendio. ¿Cuál es la <span class='hy'>dosis inicial</span> de hidroxocobalamina?",
+ "vignette": "Adulto con sospecha de intoxicación por cianuro tras un incendio. Se decide administrar el antídoto preferido. ¿Cuál es su <span class='hy'>dosis inicial</span>?",
  "options": [
   "1 g intravenoso en bolo",
   "2,5 g intravenosos en 5 minutos",
@@ -2555,9 +2960,13 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dunne R, et al. JACEP Open 2026: dosis",
    "texto": "For adults: 5 gm IV over 15 minutes"
+  },
+  {
+   "donde": "JACEP Open 2026 (hydroxocobalamin, scoping review), Table 4",
+   "texto": "A second dose (5 gm) may be administered if needed based on the severity of the poisoning and clinical response"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "No: es una cifra menor que la indicada.",
   "No: es la mitad de la dosis inicial.",
@@ -2573,14 +2982,14 @@ MP_CONTENIDO.agregar({
  "src": "jacepo_hcn26",
  "vignette": "Tras el antídoto para cianuro, el paciente tiene <span class='hy'>orina y piel rojizas</span>, sin hipotensión ni broncoespasmo. ¿Qué explica el hallazgo?",
  "options": [
-  "Coloración esperada por la hidroxocobalamina",
-  "Hemólisis intravascular por el antídoto",
-  "Rabdomiólisis por la quemadura",
-  "Anafilaxia en fase inicial"
+  "Color propio del antídoto administrado",
+  "Hemólisis intravascular causada por el antídoto",
+  "Rabdomiólisis secundaria a la quemadura",
+  "Reacción anafiláctica en fase inicial"
  ],
  "correct": 0,
  "whyCorrect": "La cromaturia y la coloración de la piel son efectos esperados y transitorios; el color puede además interferir con pruebas colorimétricas.",
- "pearl": "Tomar las muestras de laboratorio antes del antídoto si es posible.",
+ "pearl": "El color rojo intenso puede interferir con pruebas de laboratorio colorimétricas.",
  "trap": "Interpretar la coloración como una reacción grave.",
  "cita": [
   {
@@ -2590,11 +2999,15 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Dunne R, et al. JACEP Open 2026: laboratorio",
    "texto": "Interference with colorimetric interpretation of certain laboratory tests due to the deep red color"
+  },
+  {
+   "donde": "JACEP Open 2026 (hydroxocobalamin, scoping review), Safety",
+   "texto": "Common and expected effects, such as skin discoloration, chromaturia, and mild elevations in blood pressure, are generally transient and clinically benign"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "Correcta: es un efecto conocido y transitorio.",
+  "Correcta: la hidroxocobalamina tiñe de rojo la piel y la orina de forma transitoria.",
   "No: no es un efecto descrito del antídoto.",
   "No: no explica la piel rojiza tras el antídoto.",
   "No: no hay hipotensión ni broncoespasmo."
@@ -2784,18 +3197,22 @@ MP_CONTENIDO.agregar({
  "cita": [
   {
    "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
-   "texto": "it enters the food chain when distilled beverages are adulterated"
+   "texto": "The tissues most affected are the retina, the optic nerve, and the putamen"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "Methanol poisoning, usually caused by adulterated spirits, leads to severe metabolic acidosis, blindness, and basal ganglia injury"
   },
   {
    "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
-   "texto": "The tissues most affected are the retina, the optic nerve, and the putamen"
+   "texto": "Methanol is a toxic alcohol found in solvents, antifreeze, and fuel, and it enters the food chain when distilled beverages are adulterated"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: cursa con oftalmoparesia, ataxia y confusión.",
-  "No: no explica el compromiso de la visión.",
-  "No: no causa esta acidosis con lesión visual.",
+  "No: no explica el cuadro tras licor adulterado.",
+  "No: la exposición y el daño visual orientan a metanol.",
+  "No: el daño de retina y nervio óptico es propio del metanol.",
   "Correcta: reúne exposición, acidosis y daño visual."
  ]
 },
@@ -2808,26 +3225,30 @@ MP_CONTENIDO.agregar({
  "vignette": "En un paciente intoxicado con metanol, el residente pregunta <span class='hy'>qué produce el daño</span>. ¿Cuál es la respuesta correcta?",
  "options": [
   "El ácido fórmico formado al metabolizarlo en el hígado",
-  "La molécula de metanol que circula sin metabolizar",
+  "La molécula de metanol que circula en su forma original",
   "El ácido oxálico que precipita como cristales en tejidos",
   "La cetona que deriva de la oxidación por el citocromo"
  ],
  "correct": 0,
  "whyCorrect": "El metanol causa poco daño por sí mismo; la deshidrogenasa alcohólica lo convierte en formaldehído y luego en ácido fórmico, que inhibe la respiración mitocondrial y produce acidosis grave.",
  "pearl": "El tóxico es el formato, no el metanol.",
- "trap": "Confundirlo con el ácido oxálico del etilenglicol.",
+ "trap": "Culpar a la molécula de metanol sin metabolizar.",
  "cita": [
   {
    "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
    "texto": "Methanol itself causes little harm. The damage begins when the liver enzyme alcohol dehydrogenase converts it to formaldehyde and then to formic acid"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Introduction",
+   "texto": "Formic acid inhibits mitochondrial respiration [1] and, as it accumulates, causes a severe metabolic acidosis"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
   "Correcta: es el metabolito que causa la lesión.",
   "No: el metanol en sí produce poco daño.",
-  "No: el oxalato es propio del etilenglicol.",
-  "No: no es la vía descrita para su toxicidad."
+  "No: el daño del metanol se debe al ácido fórmico.",
+  "No: la vía descrita es la deshidrogenasa alcohólica."
  ]
 },
 {
@@ -2839,9 +3260,9 @@ MP_CONTENIDO.agregar({
  "vignette": "Varios pacientes llegan tras beber el mismo licor, con acidosis y síntomas visuales. El hospital <span class='hy'>no puede medir metanol en sangre</span>. ¿Cuál es la conducta?",
  "options": [
   "Remitir la muestra y esperar el nivel de metanol",
-  "Tratar por sospecha clínica sin esperar confirmación",
-  "Iniciar antídoto solo si el pH cae por debajo de 7",
-  "Observar 12 horas y tratar si aparece ceguera"
+  "Iniciar el antídoto por la sospecha clínica",
+  "Iniciar el antídoto y suspenderlo si el pH es mayor de 7",
+  "Reservar el antídoto para quien tenga alteración de la conciencia"
  ],
  "correct": 1,
  "whyCorrect": "En un brote con confirmación no disponible se recomienda tratar por sospecha clínica sin esperar el laboratorio; los predictores de gravedad sirven para priorizar cuidado intensivo y diálisis, no para decidir si se inicia el antídoto.",
@@ -2849,20 +3270,28 @@ MP_CONTENIDO.agregar({
  "trap": "Usar un punto de corte pronóstico como condición para tratar.",
  "cita": [
   {
-   "donde": "Revisión integrativa de metanol (De Sá, 2026), implicaciones clínicas",
-   "texto": "the Ministry of Health advised treatment on clinical suspicion without waiting for laboratory confirmation"
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "Acidosis and delay in admission or treatment were associated with visual sequelae in several cohorts"
   },
   {
-   "donde": "Revisión integrativa de metanol (De Sá, 2026), implicaciones clínicas",
-   "texto": "not to decide whether antidotal treatment starts"
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "In Brazil, where most services could not measure serum methanol during the 2025 outbreak, the Ministry of Health advised treatment on clinical suspicion without waiting for laboratory confirmation"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "In that setting, pH, bicarbonate, lactate, the anion gap, and the Glasgow Coma Scale are the tools at hand, and in Istanbul lactate and level of consciousness kept their prognostic value in a model without blood gas parameters [9]. They are best used to identify patients who need intensive care, early dialysis, and ophthalmological and neurological follow-up, not to decide whether antidotal treatment starts"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Abstract",
+   "texto": "Because the cut-offs are not validated, we do not recommend any single threshold as a decision rule"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: el resultado puede llegar demasiado tarde.",
-  "Correcta: la demora empeora el pronóstico.",
-  "No: ningún umbral de pH está validado para decidirlo.",
-  "No: la ceguera es el daño que se quiere evitar."
+  "No: el antídoto no debe esperar al laboratorio.",
+  "Correcta: es lo aconsejado cuando no hay confirmación.",
+  "No: ningún umbral de pH está validado como regla de decisión.",
+  "No: la gravedad sirve para priorizar cuidado intensivo y diálisis, no para decidir si se inicia el antídoto."
  ]
 },
 {
@@ -2873,25 +3302,33 @@ MP_CONTENIDO.agregar({
  "src": "cureus_met26",
  "vignette": "Paciente con intoxicación por metanol y acidosis grave. Además del soporte y la corrección de la acidosis, ¿qué <span class='hy'>tratamiento específico</span> corresponde?",
  "options": [
-  "Administrar flumazenil y vigilar la conciencia",
-  "Dar carbón activado repetido y forzar la diuresis",
+  "Reponer volumen y repetir gases cada hora",
+  "Iniciar hemodiálisis y diferir el antídoto",
   "Bloquear la deshidrogenasa alcohólica y valorar diálisis",
   "Inducir la enzima hepática y esperar la eliminación"
  ],
  "correct": 2,
  "whyCorrect": "El tratamiento combina soporte, corrección de la acidosis, un antídoto que bloquea la deshidrogenasa alcohólica y hemodiálisis en pacientes seleccionados.",
  "pearl": "Antídoto que frena la deshidrogenasa más diálisis cuando esté indicada.",
- "trap": "Pensar en descontaminación digestiva para un alcohol.",
+ "trap": "Quedarse en el soporte sin bloquear la enzima.",
  "cita": [
   {
    "donde": "Revisión integrativa de metanol (De Sá, 2026), introducción",
    "texto": "Treatment combines supportive care, correction of acidosis, an antidote that blocks alcohol dehydrogenase, and hemodialysis in selected patients"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Introduction",
+   "texto": "The damage begins when the liver enzyme alcohol dehydrogenase converts it to formaldehyde and then to formic acid"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Discussion",
+   "texto": "the Ministry of Health advised treatment on clinical suspicion without waiting for laboratory confirmation"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: revierte benzodiacepinas, no alcoholes tóxicos.",
-  "No: no son medidas útiles frente a este alcohol.",
+  "No: el soporte no frena la formación de ácido fórmico.",
+  "No: el antídoto se inicia con la sospecha.",
   "Correcta: impide formar más formato y lo retira.",
   "No: acelerar el metabolismo produciría más tóxico."
  ]
@@ -2905,7 +3342,7 @@ MP_CONTENIDO.agregar({
  "vignette": "Ante un brote de metanol con pocas camas de cuidado intensivo, ¿qué datos se asocian <span class='hy'>de forma más consistente con la muerte</span>?",
  "options": [
   "Patrón electrocardiográfico tipo Brugada al ingreso",
-  "Nivel de metanol en suero y volumen que dice haber bebido",
+  "Nivel de metanol en suero medido al ingreso",
   "Índice neutrófilo linfocito y recuento de plaquetas",
   "Acidosis grave, conciencia deprimida y falla orgánica"
  ],
@@ -2921,12 +3358,16 @@ MP_CONTENIDO.agregar({
   {
    "donde": "Revisión integrativa de metanol (De Sá, 2026), discusión",
    "texto": "Serum methanol gave inconsistent results across cohorts"
+  },
+  {
+   "donde": "Cureus 2026 (acute methanol poisoning, integrative review), Discussion",
+   "texto": "We classify as exploratory the inflammatory indices (each tested in a single cohort), the Brugada-like electrocardiographic pattern"
   }
  ],
- "verificado": "2026-12-27",
+ "verificado": "2026-12-31",
  "porOpcion": [
-  "No: ese hallazgo también es exploratorio.",
-  "No: el metanol sérico no se comportó de forma constante.",
+  "No: procede de una sola cohorte y es exploratorio.",
+  "No: el metanol sérico dio resultados inconsistentes entre cohortes.",
   "No: los índices inflamatorios son exploratorios.",
   "Correcta: se repiten en varias cohortes independientes."
  ]
