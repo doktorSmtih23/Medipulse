@@ -22,6 +22,7 @@ Al abrirla eliges cómo te sientes y la app arma la sesión:
 | 🙂 **Normal** | 25 min | 10 casos (priorizando tu tema débil) + 8 tarjetas, con temporizador. |
 | 🔥 **A tope** | ~90 min | 4 bloques con descansos: repaso espaciado → tema más débil → simulacro cronometrado → cierre con tarjetas. |
 
+- **Las 10 de hoy:** diez casos al día (primero los recién publicados) y un **simulacro semanal de 70** en modo examen.
 - **Repaso espaciado (Leitner):** lo que fallas vuelve a los 10 min; lo que sabes, a los 1, 3, 7, 16 y 35 días.
 - **Recomendación diaria:** repasos pendientes, cuidar la racha o atacar la especialidad con menos aciertos.
 - **Simulacro** sin retroalimentación hasta el final (~72 s por pregunta) y con historial.

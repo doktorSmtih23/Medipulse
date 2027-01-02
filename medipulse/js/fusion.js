@@ -214,6 +214,7 @@ function sincFusionar(loc, rem, base){
     // Meta de preparación (Progreso): claves de casos nuevos por unión, nunca se pierden ni se duplican
     // aunque dos dispositivos marquen el mismo caso como nuevo antes de sincronizar entre sí.
     casosMeta: fusMaxPorClave(loc.casosMeta, rem.casosMeta),
+    diarias: rem.diarias && (!loc.diarias || rem.diarias.dia > loc.diarias.dia) ? rem.diarias : loc.diarias,   // las 10 de hoy
     perlas: {vista: fusMaxPorClave((loc.perlas || {}).vista, (rem.perlas || {}).vista), sabe: fusMaxPorClave((loc.perlas || {}).sabe, (rem.perlas || {}).sabe), hoy: (loc.perlas || {}).hoy},
     estudio: {cfg: (loc.estudio || {}).cfg, ses: estudioSes, informes: estudioInformes, actual: (loc.estudio || {}).actual},
 

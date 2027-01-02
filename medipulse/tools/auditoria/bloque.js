@@ -4,7 +4,7 @@
 //      node tools/auditoria/bloque.js faltan             fuentes sin documento, en Markdown, para pedirlas
 //      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
 //      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
-//      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json al bloque n de auditados.json
+//      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json (o casos nuevos con «lote») al bloque n
 //                                                     y actualiza la lista que usa la app (data/auditados.js)
 //      node tools/auditoria/bloque.js app                 solo vuelve a generar data/auditados.js
 const fs = require("fs"), path = require("path"), vm = require("vm");
@@ -41,9 +41,12 @@ if (modo === "ver") {
   const leer = f => JSON.parse(fs.readFileSync(path.join(__dirname, f), "utf8"));
   const escribir = (f, x) => fs.writeFileSync(path.join(__dirname, f), JSON.stringify(x) + "\n");
   const cola = leer("por-auditar.json"), hechos = leer("auditados.json");
-  const fuera = ids.filter(id => !cola.ids.includes(id));
+  // Un caso nuevo (con «lote») nunca estuvo en la cola: entra directo si todavía no está en otro bloque.
+  const yaHechos = new Set(Object.values(hechos.bloques).flat());
+  const nuevo = id => todos.some(q => String(q.id) === id && q.lote && q.estado !== "pendiente") && !yaHechos.has(id);
+  const fuera = ids.filter(id => !cola.ids.includes(id) && !nuevo(id));
   if (!bloque || !ids.length || fuera.length) {
-    console.error("Uso: cerrar <n> <id ...>; no están en la cola: " + (fuera.join(" ") || "—"));
+    console.error("Uso: cerrar <n> <id ...>; no están en la cola ni son casos nuevos con lote: " + (fuera.join(" ") || "—"));
     process.exit(1);
   }
   cola.ids = cola.ids.filter(id => !ids.includes(id));
