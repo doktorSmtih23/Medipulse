@@ -5,7 +5,7 @@
 Cada pregunta nueva publicada, agrupada por tema. Al repetir un tema se lee su bloque y se pregunta con otro
 enfoque u otro aspecto, en la medida en que el tema lo permita. Un caso que toca dos temas sale en los dos.
 
-**15 preguntas** · 10 de conducta · 3 de diagnóstico · 2 de datos duros · 18 temas de 191.
+**16 preguntas** · 11 de conducta · 3 de diagnóstico · 2 de datos duros · 20 temas de 191.
 
 ## Medicina Interna · SCA sin elevación del ST
 
@@ -102,6 +102,18 @@ enfoque u otro aspecto, en la medida en que el tema lo permita. Un caso que toca
 | Lote | Caso | Enfoque | Qué preguntó | Respuesta correcta | Fuente |
 |---|---|---|---|---|---|
 | 2027-01-02 | gin-c399 | Conducta | Trastornos hipertensivos: hipertensión crónica en la gestante con diabetes | Iniciar nifedipino oral | ada_preg27 |
+
+## Ginecología · RPM
+
+| Lote | Caso | Enfoque | Qué preguntó | Respuesta correcta | Fuente |
+|---|---|---|---|---|---|
+| 2027-01-02 | gin-c400 | Conducta | Ruptura prematura de membranas pretérmino: confirmación cuando las pruebas son dudosas | Medir alfa-1 microglobulina placentaria vaginal | sogc_rpm22 |
+
+## Ginecología · Parto pretérmino
+
+| Lote | Caso | Enfoque | Qué preguntó | Respuesta correcta | Fuente |
+|---|---|---|---|---|---|
+| 2027-01-02 | gin-c400 | Conducta | Ruptura prematura de membranas pretérmino: confirmación cuando las pruebas son dudosas | Medir alfa-1 microglobulina placentaria vaginal | sogc_rpm22 |
 
 ## Psiquiatría y Toxicología · Inhibidores de colinesterasa
 

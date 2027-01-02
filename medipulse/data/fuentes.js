@@ -347,6 +347,7 @@ const SOURCES = [
   {id:"ada_hosp27", t:"16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027", r:"Diabetes Care, 2027;50(Suppl 1):S383-S399", y:2027, k:"guideline", u:"https://doi.org/10.2337/dc27-S016"},
   {id:"burst_tor22", t:"A BURST-BAUS consensus document for best practice in the conduct of scrotal exploration for suspected testicular torsion (FIX-IT)", r:"BJU International, 2022;130:662-670", y:2022, k:"guideline", u:"https://doi.org/10.1111/bju.15818"},
   {id:"ada_preg27", t:"15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2027", r:"Diabetes Care, 2027;50(Suppl 1):S362-S382", y:2027, k:"guideline", u:"https://doi.org/10.2337/dc27-S015"},
+  {id:"sogc_rpm22", t:"Guideline No. 430: Diagnosis and management of preterm prelabour rupture of membranes", r:"J Obstet Gynaecol Can, 2022;44(11):1193-1208", y:2022, k:"guideline", u:"https://doi.org/10.1016/j.jogc.2022.08.014"},
   {id:"ada_soc27", t:"ADA Standards of Care in Diabetes—2027", r:"Diabetes Care, 2027;50(Suppl 1)", y:2027, k:"guideline", u:"https://doi.org/10.2337/dc27-S002"},
   {id:"eta_nod23", t:"2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management (Durante C, Hegedüs L et al.)", r:"European Thyroid Journal, 2023;12(5):e230067", y:2023, k:"guideline", u:"https://doi.org/10.1530/ETJ-23-0067"},
   {id:"pir_tb25", t:"Short Stature for the General Pediatrician (Diaz A et al.)", r:"Pediatrics in Review 2025;46(6):304-316", y:2025, k:"article", u:"https://doi.org/10.1542/pir.2024-006538"},

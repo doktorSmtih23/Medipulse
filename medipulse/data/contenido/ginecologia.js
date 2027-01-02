@@ -14902,6 +14902,70 @@ MP_CONTENIDO.agregar({
   "No: el atenolol no se recomienda en el embarazo."
  ],
  "verificado": "2027-01-02"
+},
+{
+ "id": "gin-c400",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Obstetricia · Ruptura prematura de membranas pretérmino: confirmación cuando las pruebas son dudosas",
+ "difficulty": "residencia",
+ "src": "sogc_rpm22",
+ "vignette": "Primigestante de 27 años con 31 semanas, sin antecedentes de importancia, consulta a urgencias porque desde hace tres horas tiene humedad vaginal persistente que le moja la ropa interior, iniciada poco después de una relación sexual. No refiere contracciones, sangrado ni fiebre. Presión arterial 112/70 mmHg, frecuencia cardíaca 82/min y temperatura 36,8 °C. El útero no duele y la fetocardia es de 142/min. En la especuloscopia estéril no hay líquido en el fondo de saco posterior, tampoco al toser. La prueba de nitrazina es positiva y la de arborización, negativa. La ecografía muestra un índice de líquido amniótico de 11 cm. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Medir prolactina en una muestra de flujo vaginal",
+  "Medir alfa-1 microglobulina placentaria vaginal",
+  "Solicitar leucograma y proteína C reactiva",
+  "Iniciar antibiótico y corticoide antenatal"
+ ],
+ "correct": 1,
+ "whyCorrect": "La clínica es dudosa: no hay líquido visible y las pruebas convencionales se contradicen. En los casos dudosos se debe considerar una prueba comercial, en especial la alfa-1 microglobulina placentaria. La nitrazina puede ser positiva falsa por semen y un volumen de líquido normal no descarta la ruptura.",
+ "pearl": "La acumulación de líquido en la vagina solo se observa en cerca del 60 % de las rupturas pretérmino: no verla no las descarta.",
+ "trap": "Dar por confirmada la ruptura con una nitrazina positiva después de una relación sexual, o descartarla porque el líquido es normal.",
+ "cita": [
+  {
+   "donde": "SOGC 430, recomendación 4",
+   "texto": "Commercial tests, particularly placental alpha microglobulin-1 (PAMG-1), should be considered following conventional tests in equivocal cases"
+  },
+  {
+   "donde": "SOGC 430, pruebas convencionales",
+   "texto": "increased false positive results secondary to vaginal contamination with blood, urine, microorganisms, or semen"
+  },
+  {
+   "donde": "SOGC 430, ruptura previable: la ecografía en el diagnóstico",
+   "texto": "The diagnosis of PPROM is the same across gestations; however, a normal amniotic fluid volume by ultrasound does not rule out PPROM"
+  },
+  {
+   "donde": "SOGC 430, especuloscopia",
+   "texto": "pooling of amniotic fluid in the vaginal vault that is observed in about 60% of PPROM cases"
+  },
+  {
+   "donde": "SOGC 430, antibiótico en la ruptura diagnosticada",
+   "texto": "There is clear evidence to support starting antibiotic therapy at admission for PPROM to increase the latency period for delivery from PPROM"
+  },
+  {
+   "donde": "SOGC 430, recomendación 13",
+   "texto": "Antenatal corticosteroid therapy should be routinely administered to patients with preterm prelabour rupture of membranes at the time of diagnosis when gestational age criteria are met"
+  },
+  {
+   "donde": "SOGC 430, evaluación una vez hecho el diagnóstico",
+   "texto": "Once the diagnosis of PPROM is made, initial investigations should assess maternal and fetal wellbeing"
+  },
+  {
+   "donde": "SOGC 430, tabla 1, prolactina (N, sensibilidad, especificidad, VPP, VPN, exactitud)",
+   "texto": "Prolactin (cut-off 20-30 mIU/mL) … 170 76-95 70-78 72-84 75-93 87"
+  },
+  {
+   "donde": "SOGC 430, tabla 1, PAMG-1 (N, sensibilidad, especificidad, VPP, VPN, exactitud)",
+   "texto": "PAMG-1 … 598 90-100 93-100 98-100 86-100 94-100"
+  }
+ ],
+ "porOpcion": [
+  "No: su especificidad (70-78 %) es menor que la de la alfa-1 microglobulina placentaria (93-100 %), y la guía no la nombra para los casos dudosos.",
+  "Correcta: es la prueba que sigue a las convencionales cuando el resultado es dudoso.",
+  "No: los exámenes maternos se piden una vez hecho el diagnóstico, que aquí falta.",
+  "No: ese manejo es para la ruptura ya diagnosticada, y aquí no está confirmada."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [
