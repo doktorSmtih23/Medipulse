@@ -70,16 +70,6 @@ Van ordenados por número de casos: los primeros de la lista son los que más de
 | 1 | Prevention and treatment of drowning (Mott TF et al.) (2026) | https://pubmed.ncbi.nlm.nih.gov/43062857/ |
 | 1 | Manual detorsion and orchiectomy risk in testicular torsion: an updated systematic review and attempt-based meta-analysis (2026) | https://doi.org/10.1007/s00383-026-06602-4 |
 
-## Para auditar reanimación neonatal (ped-c93 a ped-c98)
-
-Los 6 casos citan el resumen oficial («Highlights») de la AHA 2025 y siguen sin auditar. Buscado en el Drive el 2 de
-enero de 2027: está ese resumen, no la guía completa. No figura en PubMed Central y la revista rechaza la descarga
-automática.
-
-| Casos | Documento | Enlace |
-|---|---|---|
-| 6 | Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of Pediatrics Guidelines (Lee HC, Strand ML, Finan E, et al.) (2025) | https://doi.org/10.1161/CIR.0000000000001367 |
-
 ## No pedir: anteriores a 2022, hay que cambiarles la fuente
 
 | Casos | Documento | Enlace |
