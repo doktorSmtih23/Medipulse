@@ -128,3 +128,13 @@ Sepsis de adultos se buscó en las primeras 80 páginas, que es lo que deja leer
 
 Esta lista la genera `node tools/auditoria/bloque.js faltan` (desde `medipulse/`); la revisión y los reemplazos se
 escriben a mano.
+
+## Temas del lote diario sin fuente reciente
+
+Temas prioritarios que se saltaron porque no hay documento completo de los últimos 5 años a la mano. Con el PDF
+en el Drive entran en un lote siguiente.
+
+| Tema | Qué hace falta | Qué hay hoy |
+|---|---|---|
+| Enfermedad pélvica inflamatoria | Guía de ITS o de EPI de 2022 o posterior | Capítulo de curso sin referencias posteriores a 2019 |
+| Ruptura prematura de membranas | Guía o boletín obstétrico de 2022 o posterior | Capítulo de curso sin referencias posteriores a 2020 y memorias de 2021; la Resolución 3280 solo la menciona de paso |

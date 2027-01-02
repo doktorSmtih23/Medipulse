@@ -11627,6 +11627,58 @@ MP_CONTENIDO.agregar({
   "No: prolonga la hiperventilación y además retira la sedación."
  ],
  "verificado": "2027-01-02"
+},
+{
+ "id": "cir-c352",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Obstrucción intestinal · Radiografía de abdomen no concluyente ante sospecha de vólvulo",
+ "difficulty": "residencia",
+ "src": "wses_volvulo23",
+ "vignette": "Mujer de 78 años institucionalizada, con estreñimiento crónico, consulta por dos días de distensión abdominal progresiva y ausencia de deposiciones y flatos. Presión arterial 122/70 mmHg, frecuencia cardíaca 92 por minuto, temperatura 36,8 °C. El abdomen está distendido y timpánico, sin signos de irritación peritoneal. El lactato y el hemograma son normales. La radiografía simple muestra gran dilatación del colon, sin imagen en grano de café ni aire libre. ¿Cuál es el paso a seguir?",
+ "options": [
+  "Enema de colon con bario",
+  "Destorsión inicial con endoscopio flexible",
+  "Resección urgente del colon sigmoide",
+  "Tomografía de abdomen con contraste intravenoso"
+ ],
+ "correct": 3,
+ "whyCorrect": "Cuando la clínica y la radiografía simple no bastan para confirmar el vólvulo, corresponde una tomografía urgente, que además evalúa isquemia y otras causas de obstrucción del colon, como una neoplasia o una seudoobstrucción.",
+ "pearl": "Radiografía que no define: tomografía urgente antes de actuar.",
+ "trap": "Pasar a la endoscopia terapéutica sin haber confirmado el diagnóstico.",
+ "cita": [
+  {
+   "donde": "WSES, recomendación 3",
+   "texto": "CT imaging can be used in cases where the diagnosis is in doubt, or if ischemia or perforation is suspected."
+  },
+  {
+   "donde": "WSES, cuándo es urgente",
+   "texto": "In cases in which clinical assessment and plain abdominal radiographs are insufficient to confirm the diagnosis of sigmoid volvulus, or if a complication is suspected (e.g., impending ischemia), urgent CT imaging is indicated."
+  },
+  {
+   "donde": "WSES, contraste intravenoso",
+   "texto": "When performing CT imaging, the use of intravenous contrast can facilitate the diagnosis of colonic ischemia"
+  },
+  {
+   "donde": "WSES, otros diagnósticos",
+   "texto": "Other diagnoses that can mimic the presentation of colonic volvulus, such as obstruction due to a neoplasm or pseudo-obstruction, can also be evaluated"
+  },
+  {
+   "donde": "WSES, enema con contraste",
+   "texto": "a water-soluble contrast is much preferred over barium contrast"
+  },
+  {
+   "donde": "WSES, recomendación 5",
+   "texto": "Urgent sigmoid resection is indicated when endoscopic detorsion of the sigmoid colon is not successful and in cases of non-viable or perforated colon."
+  }
+ ],
+ "porOpcion": [
+  "No: si se usa enema se prefiere contraste hidrosoluble, no bario.",
+  "No: primero hay que confirmar el diagnóstico con tomografía.",
+  "No: la resección urgente es para destorsión fallida o colon no viable o perforado.",
+  "Correcta: confirma el diagnóstico y busca isquemia u otra causa."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [

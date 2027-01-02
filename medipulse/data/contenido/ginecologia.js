@@ -14813,6 +14813,42 @@ MP_CONTENIDO.agregar({
   "No: con sangrado recurrente la biopsia no espera un cambio de grosor."
  ],
  "estado": "pendiente"
+},
+{
+ "id": "gin-c398",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Obstetricia · Sífilis gestacional: prueba rápida positiva en el control prenatal",
+ "difficulty": "residencia",
+ "src": "res3280",
+ "vignette": "Mujer de 24 años, primigestante de 14 semanas, asiste a su primer control prenatal en un puesto de salud rural. No tiene síntomas ni lesiones en piel o genitales. La prueba treponémica rápida, hecha en el consultorio, es positiva. No ha recibido tratamiento para sífilis. No tiene antecedente de alergia a medicamentos. Se toma muestra para VDRL. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Esperar el VDRL para decidir el tratamiento",
+  "Hacer prueba de alergia antes de usar penicilina",
+  "Aplicar penicilina benzatínica 2.400.000 UI intramuscular",
+  "Aplicar penicilina benzatínica 1.200.000 UI intramuscular"
+ ],
+ "correct": 2,
+ "whyCorrect": "Con prueba treponémica rápida positiva y sin antecedente de alergia, la penicilina benzatínica se aplica en el mismo momento de conocer el resultado, sin prueba de alergia.",
+ "pearl": "Gestante con prueba rápida positiva: penicilina benzatínica en esa misma consulta.",
+ "trap": "Aplazar la primera dosis hasta tener la prueba no treponémica.",
+ "cita": [
+  {
+   "donde": "Resolución 3280, penicilina en el mismo momento",
+   "texto": "se debe aplicar una dosis de penicilina benzatínica de 2.400.000 UI IM aplicada en el mismo momento de conocer el resultado de la prueba treponémica rápida"
+  },
+  {
+   "donde": "Resolución 3280, prueba de alergia",
+   "texto": "se recomienda NO realizar prueba de alergia a la penicilina"
+  }
+ ],
+ "porOpcion": [
+  "No: la primera dosis no espera el VDRL.",
+  "No: la norma indica no hacer prueba de alergia.",
+  "Correcta: se aplica al conocer la prueba rápida positiva.",
+  "No: la dosis que fija la norma es de 2.400.000 UI."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [
