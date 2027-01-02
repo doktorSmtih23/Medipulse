@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Toxicología",
   "prefijo": "tox",
   "paquete": "toxicologia",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "revision": "verificada",
   "casos": [
     {
@@ -3371,6 +3371,50 @@ MP_CONTENIDO.agregar({
   "No: los índices inflamatorios son exploratorios.",
   "Correcta: se repiten en varias cohortes independientes."
  ]
+},
+{
+ "id": "tox-c90",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Toxicología · Inhibidores de colinesterasa: meta al titular el antídoto",
+ "difficulty": "residencia",
+ "src": "hoffman_tox25",
+ "vignette": "Niño de 3 años llevado a urgencias 30 minutos después de ingerir un insecticida organofosforado guardado en una botella de bebida. Está somnoliento, con pupilas puntiformes, sialorrea, diaforesis, vómito, fasciculaciones y estertores difusos. FC 62 lpm, PA 92/58 mmHg, FR 40/min y SpO2 86 %. Se inicia oxígeno, se aspiran secreciones, se descontamina la piel y se administra atropina intravenosa. El residente pregunta con qué parámetro se ajustan las dosis siguientes. ¿Cuál es la meta principal al titular la atropina?",
+ "options": [
+  "Dilatación completa de las pupilas",
+  "Frecuencia cardíaca mayor de 140",
+  "Resolución de la broncorrea",
+  "Desaparición de las fasciculaciones"
+ ],
+ "correct": 2,
+ "whyCorrect": "La atropina es el antídoto antimuscarínico y se titula hasta lograr el efecto que importa: que desaparezca la broncorrea. Las fasciculaciones son un signo nicotínico, que no corrige un antimuscarínico.",
+ "pearl": "Intoxicación colinérgica: la atropina se titula hasta resolver la broncorrea.",
+ "trap": "Guiar las dosis por las pupilas o la frecuencia cardíaca.",
+ "cita": [
+  {
+   "donde": "Arch Dis Child, antídotos",
+   "texto": "Atropine is administered in a titrated manner to achieve the appropriate antimuscarinic effect, most importantly resolution of bronchorrhoea."
+  },
+  {
+   "donde": "Arch Dis Child, efectos muscarínicos y nicotínicos",
+   "texto": "muscarinic effects result in a ‘wet’ patient and nicotinic effects result in a ‘weak’ patient"
+  },
+  {
+   "donde": "Arch Dis Child, signos nicotínicos",
+   "texto": "Toxicity may also include excess tone at nicotinic receptors, which is described by a less commonly used mnemonic MTWhF (Monday, Tuesday, Wednesday, Thursday, Friday), referring to mydriasis, tachycardia, weakness, hypertension and fasciculations/paralysis."
+  },
+  {
+   "donde": "Arch Dis Child, composición del antídoto",
+   "texto": "Antidotes for cholinergic poisoning include an antimuscarinic component, typically atropine"
+  }
+ ],
+ "porOpcion": [
+  "No: las pupilas no son la meta principal.",
+  "No: la frecuencia cardíaca no es la meta principal.",
+  "Correcta: es el efecto que guía las dosis.",
+  "No: es un signo nicotínico y la atropina es antimuscarínica."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [],

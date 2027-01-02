@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Ginecología",
   "prefijo": "gin",
   "paquete": "starter",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "casos": [
     {
       "id": 4,
@@ -14773,6 +14773,46 @@ MP_CONTENIDO.agregar({
   "No: el seguimiento es serológico.",
   "Correcta: es el criterio del lineamiento."
  ]
+},
+{
+ "id": "gin-c397",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Ginecología · Hemorragia uterina anormal: sangrado posmenopáusico",
+ "difficulty": "residencia",
+ "src": "udea_gin25",
+ "vignette": "Mujer de 66 años, en menopausia hace 14, con diabetes tipo 2 e índice de masa corporal de 37, sin terapia hormonal. Consulta por el <span class='hy'>tercer episodio</span> de sangrado vaginal escaso en dos meses. No usa anticoagulantes ni tamoxifeno y no tiene antecedentes familiares de cáncer ginecológico. El examen con espéculo muestra mucosa atrófica, sin lesiones en vagina ni cuello, y el útero no está aumentado. La ecografía transvaginal informa endometrio homogéneo de 3 mm y ovarios normales. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Controlar clínicamente el sangrado en tres meses",
+  "Tomar una biopsia de endometrio",
+  "Aplicar estrógeno vaginal y repetir ecografía en seis meses",
+  "Repetir la ecografía en tres meses y biopsiar si pasa 4 mm"
+ ],
+ "correct": 1,
+ "whyCorrect": "Un endometrio de hasta 4 mm permite solo vigilar cuando hubo un episodio único, escaso y autolimitado. Aquí el sangrado se repite y además hay edad avanzada, obesidad y diabetes: se requiere biopsia de endometrio.",
+ "pearl": "Sangrado posmenopáusico recurrente: biopsia aunque el endometrio sea delgado.",
+ "trap": "Quedarse con el endometrio delgado y no estudiar un sangrado que se repite.",
+ "cita": [
+  {
+   "donde": "Curso UdeA de Ginecología, recomendaciones finales",
+   "texto": "si la paciente ha presentado un episodio único de escaso volumen autolimitado, y adicionalmente en la evaluación ecográfica tiene un grosor endometrial de hasta 4 mm, sólo requiere vigilancia."
+  },
+  {
+   "donde": "Curso UdeA de Ginecología, cuándo biopsiar",
+   "texto": "En cualquier otro caso, el sangrado abundante, recurrente o persistente, o en caso de grosor endometrial mayor de 4 mm o no evaluable, por el riesgo significativo de cáncer de endometrio requiere biopsia de endometrio"
+  },
+  {
+   "donde": "Curso UdeA de Ginecología, factores de riesgo",
+   "texto": "sin otros factores de riesgos para cáncer de endometrio como edad avanzada, obesidad, uso de estrógenos sin oposición u otras comorbilidades médicas como diabetes mellitus"
+  }
+ ],
+ "porOpcion": [
+  "No: solo vigilar aplica a un episodio único, y este se repite.",
+  "Correcta: el sangrado recurrente obliga a tomar la muestra.",
+  "No: trata la atrofia sin haber estudiado el endometrio.",
+  "No: con sangrado recurrente la biopsia no espera un cambio de grosor."
+ ],
+ "estado": "pendiente"
 }
 ],
   "fichas": [

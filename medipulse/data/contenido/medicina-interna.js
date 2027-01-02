@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Medicina Interna",
   "prefijo": "mi",
   "paquete": "starter",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "casos": [
     {
       "id": 1,
@@ -58093,6 +58093,243 @@ MP_CONTENIDO.agregar({
   "No: es alternativa si no hay PET/TC.",
   "Correcta: es la de elección."
  ]
+},
+{
+ "id": "mi-c1675",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Cardiología · SCA sin elevación del ST: momento de la coronariografía",
+ "difficulty": "residencia",
+ "src": "acc_acs",
+ "vignette": "Hombre de 68 años, diabético e hipertenso, consulta a urgencias de un hospital con hemodinamia disponible por 40 minutos de dolor opresivo retroesternal que cedió con nitroglicerina; lleva 3 horas sin dolor. PA 134/82 mmHg, FC 84 lpm, SpO2 95 %, sin crépitos ni soplos. ECG: infradesnivel del ST de 1 mm de V4 a V6, sin arritmias. Troponina en ascenso. Puntaje GRACE de 156. Ya recibió aspirina, un segundo antiagregante y anticoagulante. ¿Cuál es la estrategia más adecuada?",
+ "options": [
+  "Coronariografía inmediata, en las primeras 2 horas",
+  "Coronariografía programada antes del alta hospitalaria",
+  "Coronariografía dentro de las primeras 24 horas",
+  "Estratificación no invasiva y coronariografía según resultado"
+ ],
+ "correct": 2,
+ "whyCorrect": "Es un síndrome coronario sin elevación del ST de alto riesgo (GRACE mayor de 140, diabetes, troponina en ascenso) pero estable: sin angina refractaria ni inestabilidad hemodinámica o eléctrica. Se recomienda la estrategia invasiva y, por ser de alto riesgo, es razonable hacerla dentro de las 24 horas.",
+ "pearl": "SCA sin elevación del ST estable y de alto riesgo: coronariografía temprana; la inmediata es para angina refractaria o inestabilidad.",
+ "trap": "Llevar de inmediato a sala a todo paciente con troponina positiva, o dejarlo para antes del alta porque ya no tiene dolor.",
+ "cita": [
+  {
+   "donde": "ACC/AHA, recomendaciones de estrategia invasiva",
+   "texto": "In patients with NSTE-ACS who are at high risk‡ of ischemic events, it is reasonable to choose an early invasive strategy (within 24 hours)"
+  },
+  {
+   "donde": "ACC/AHA, estrategia inmediata",
+   "texto": "In patients with NSTE-ACS who have refractory angina or hemodynamic or electrical instability, an immediate invasive strategy with intent to perform revascularization is indicated"
+  },
+  {
+   "donde": "ACC/AHA, factores de alto riesgo",
+   "texto": "factors that favored an earlier invasive approach included a GRACE risk score >140, diabetes, age >75 years, and elevated cardiac biomarkers"
+  },
+  {
+   "donde": "ACC/AHA, pacientes que no son de alto riesgo",
+   "texto": "In patients with NSTE-ACS who are not at high risk and are intended for an invasive strategy, it is reasonable to perform angiography before hospital discharge"
+  },
+  {
+   "donde": "ACC/AHA, vía invasiva",
+   "texto": "In patients with NSTE-ACS who are at intermediate or high risk of ischemic events and are appropriate candidates for revascularization, an invasive approach with the intent to proceed with revascularization is recommended during hospitalization"
+  }
+ ],
+ "porOpcion": [
+  "No: la inmediata es para angina refractaria o inestabilidad hemodinámica o eléctrica, y no las hay.",
+  "No: esperar hasta el alta corresponde a quien no es de alto riesgo.",
+  "Correcta: alto riesgo y estable, invasiva temprana.",
+  "No: con riesgo alto se recomienda la vía invasiva sin condicionarla a una prueba no invasiva."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "mi-c1676",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Gastroenterología · Hemorragia digestiva baja: paciente inestable",
+ "difficulty": "residencia",
+ "src": "htdi_sim24",
+ "vignette": "Hombre de 72 años, con enfermedad diverticular conocida, consulta a un hospital de tercer nivel por tres deposiciones abundantes de sangre roja rutilante en las últimas dos horas y un desmayo. No ha tenido hematemesis. PA 82/50 mmHg, FC 124 lpm, pálido y sudoroso. Se canalizan dos venas gruesas, se aporta oxígeno y se inician hemocomponentes. Veinte minutos después persiste con PA 86/52 mmHg y FC 118 lpm, y vuelve a sangrar por el recto. Hay tomógrafo, endoscopia y quirófano disponibles. ¿Cuál es la conducta más adecuada a continuación?",
+ "options": [
+  "Colonoscopia de urgencia antes de preparar el intestino",
+  "Angiografía por tomografía computarizada de urgencia",
+  "Preparar el colon y hacer colonoscopia en 24 horas",
+  "Llevar a colectomía subtotal de urgencia"
+ ],
+ "correct": 1,
+ "whyCorrect": "Es una hemorragia digestiva baja con inestabilidad que persiste pese a la reanimación: corresponde una angiografía por tomografía urgente para localizar el origen. La colonoscopia preparada es la vía del paciente estable, sin preparación se reserva para fuente anorrectal o de colon distal, y la cirugía para cuando las intervenciones endoscópicas o radiológicas fracasan.",
+ "pearl": "Hemorragia digestiva baja inestable: reanimar y localizar con angiografía por tomografía urgente.",
+ "trap": "Pedir colonoscopia de entrada en un paciente inestable, u operar sin haber localizado el sangrado.",
+ "cita": [
+  {
+   "donde": "VII Simposio de Cirugía General, paciente inestable",
+   "texto": "Si el paciente ingresa inestable hemodinámicamente se debe actuar de forma rápida, canalizando dos venas con un calibre grande"
+  },
+  {
+   "donde": "VII Simposio de Cirugía General, angiografía",
+   "texto": "Estos pacientes se benefician de realizar de forma urgente una angiografía por tomografía para determinar el origen del sangrado"
+  },
+  {
+   "donde": "VII Simposio de Cirugía General, colonoscopia",
+   "texto": "La colonoscopia es la prueba diagnóstica de elección para pacientes hemodinámicamente estables"
+  },
+  {
+   "donde": "VII Simposio de Cirugía General, sin preparación",
+   "texto": "Se debe reservar la colonoscopia sin preparación para el sangrado gastrointestinal inferior cuando la fuente es o se sospecha que se encuentra en el área anorrectal o en el colon distal."
+  },
+  {
+   "donde": "VII Simposio de Cirugía General, cirugía",
+   "texto": "esta opción sólo debe considerarse después de que las intervenciones endoscópicas o radiológicas hayan fracasado"
+  }
+ ],
+ "porOpcion": [
+  "No: sin preparación se reserva para una fuente anorrectal o del colon distal.",
+  "Correcta: es el estudio urgente en el paciente inestable.",
+  "No: la colonoscopia es la prueba de elección cuando está estable.",
+  "No: la cirugía queda para cuando fracasan las intervenciones endoscópicas o radiológicas."
+ ],
+ "estado": "pendiente"
+},
+{
+ "id": "mi-c1678",
+ "tipo": "diagnostico",
+ "lote": "2027-01-02",
+ "topic": "Infectología · Sífilis: estadio en una persona asintomática",
+ "difficulty": "residencia",
+ "src": "jwh_its24",
+ "vignette": "Hombre de 29 años, asintomático, acude a tamización antes de iniciar profilaxis preexposición para VIH. La prueba treponémica es reactiva y el RPR es reactivo 1:32. Hace 7 meses donó sangre y la serología para sífilis fue negativa; nunca ha recibido tratamiento para sífilis. Refiere dos parejas sexuales nuevas desde entonces. No recuerda úlceras ni brotes. El examen de piel, mucosas, genitales, región anal, ganglios y el neurológico son normales. La prueba de VIH es negativa. ¿Cuál es el diagnóstico más probable?",
+ "options": [
+  "Sífilis latente temprana",
+  "Sífilis latente tardía",
+  "Sífilis latente de duración indeterminada",
+  "Sífilis secundaria"
+ ],
+ "correct": 0,
+ "whyCorrect": "Serología reactiva sin ninguna manifestación clínica es sífilis latente. Como tiene una prueba negativa dentro de los últimos 12 meses, la infección se adquirió en ese lapso y es latente temprana.",
+ "pearl": "Sífilis latente temprana: asintomático con una serología negativa conocida dentro de los 12 meses previos.",
+ "trap": "Clasificar como de duración indeterminada sin revisar serologías anteriores.",
+ "cita": [
+  {
+   "donde": "ITS 2024, etapas latentes",
+   "texto": "Latent stages of syphilis have no clinical manifestations, relying on history and laboratory testing for diagnosis"
+  },
+  {
+   "donde": "ITS 2024, temprana y tardía",
+   "texto": "early latent (syphilis infection of <12 months duration), late latent (syphilis infection of ≥12 months), and latent of unknown duration"
+  },
+  {
+   "donde": "ITS 2024, cómo se decide",
+   "texto": "To diagnose early versus late latent syphilis, a person must have a known negative titer within 12 months or known infection timing"
+  },
+  {
+   "donde": "ITS 2024, secundaria",
+   "texto": "Skin rash, mucocutaneous lesions, lymphadenopathy"
+  }
+ ],
+ "porOpcion": [
+  "Correcta: sin manifestaciones y con serología negativa hace 7 meses.",
+  "No: la tardía es de 12 meses o más, y hace 7 meses era negativo.",
+  "No: la fecha se puede acotar con la serología negativa previa.",
+  "No: no hay brote, lesiones mucocutáneas ni adenopatías."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "mi-c1677",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Cardiología · IC con FEVI reducida: mejoría con tratamiento",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 54 años con miocardiopatía dilatada diagnosticada hace 18 meses, cuando ingresó con disnea, edema y fracción de eyección del 28 %; no se encontró una causa reversible. Desde entonces recibe tratamiento médico completo con buena adherencia. Hoy no tiene disnea ni edema, camina una hora sin limitación, PA 112/70 mmHg y FC 62 lpm. El NT-proBNP se normalizó y el ecocardiograma de control muestra fracción de eyección del 48 %. Pregunta si puede dejar los medicamentos. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Mantener el tratamiento completo de forma indefinida",
+  "Retirarlo de forma gradual con controles ecocardiográficos",
+  "Dejar el betabloqueador y suspender los demás fármacos",
+  "Suspenderlo todo y reiniciar si reaparecen los síntomas"
+ ],
+ "correct": 0,
+ "whyCorrect": "La fracción de eyección mejoró, pero eso indica remisión y no curación. Aunque mejoren los síntomas y la fracción, el tratamiento médico óptimo se continúa de por vida. El retiro gradual solo se contempla en casos muy seleccionados, con normalización completa de volúmenes, fracción y péptidos y una causa reversible, que aquí no hay.",
+ "pearl": "Fracción de eyección mejorada: el tratamiento se mantiene; la mejoría es remisión, no curación.",
+ "trap": "Suspender o recortar el tratamiento porque los síntomas y el péptido natriurético se normalizaron.",
+ "cita": [
+  {
+   "donde": "ESC, tratamiento de por vida",
+   "texto": "Even if symptoms and/or LVEF improve, it is recommended that optimal FMT is continued as lifelong treatment."
+  },
+  {
+   "donde": "ESC, excepción",
+   "texto": "Only in very selected cases of HFrEF with complete normalization of LV volumes and LVEF, including natriuretic peptides and in the context of a clear treatable reversible cause of HF, gradual discontinuation may be considered."
+  },
+  {
+   "donde": "ESC, recaída",
+   "texto": "Many patients deemed to have recovered from HFrEF with resolution of symptoms and improvement of LVEF and natriuretic peptide levels will relapse after withdrawal of FMT."
+  },
+  {
+   "donde": "ESC, remisión",
+   "texto": "actual recovery but, rather, remission, which requires FMT to be maintained"
+  }
+ ],
+ "porOpcion": [
+  "Correcta: la mejoría es remisión y el tratamiento se continúa.",
+  "No: el retiro gradual exige normalización completa y una causa reversible clara.",
+  "No: la recomendación es continuar el tratamiento óptimo, no recortarlo.",
+  "No: muchos pacientes recaen al retirar el tratamiento."
+ ],
+ "estado": "pendiente"
+},
+{
+ "calculo": "Los 360 grados son la extensión de la hemorragia descrita en el caso.",
+ "id": "mi-c1679",
+ "tipo": "diagnostico",
+ "lote": "2027-01-02",
+ "topic": "Oftalmología · Trauma ocular: sospecha de globo abierto",
+ "difficulty": "residencia",
+ "src": "tjo_ogi25",
+ "vignette": "Niño de 10 años es llevado a urgencias una hora después de recibir una pedrada en el ojo derecho. Refiere dolor y visión borrosa. El examen externo, hecho sin ejercer presión, muestra <span class='hy'>hemorragia subconjuntival en los 360 grados</span>, cámara anterior estrecha y pupila irregular, en punta. No se ve una herida en la córnea ni en la esclera expuesta, y no hay lesiones en los párpados. El otro ojo es normal. ¿Cuál es el diagnóstico que debe asumirse?",
+ "options": [
+  "Ruptura de la pared del globo ocular",
+  "Contusión con el globo ocular íntegro",
+  "Laceración lamelar de la córnea",
+  "Hemorragia subconjuntival aislada"
+ ],
+ "correct": 0,
+ "whyCorrect": "Tras un golpe contuso, la hemorragia subconjuntival en 360 grados, la cámara anterior estrecha y la pupila en punta sugieren una lesión de globo abierto, que puede existir sin herida visible. Se debe proteger el ojo con un escudo rígido, no presionarlo y pedir valoración urgente por oftalmología.",
+ "pearl": "Hemorragia subconjuntival en 360 grados, cámara anormal o pupila en punta: asumir globo abierto aunque no se vea la herida.",
+ "trap": "Descartar la ruptura porque no se ve una herida.",
+ "cita": [
+  {
+   "donde": "Wong y Yonekawa, signos de sospecha",
+   "texto": "A peaked pupil, shallow or deep anterior chamber, 360° of subconjunctival hemorrhage or hemorrhagic conjunctival chemosis, and hypotony (low or undetectable intraocular pressure) are all suspicious examination findings that may suggest that an OGI is present."
+  },
+  {
+   "donde": "Wong y Yonekawa, formas ocultas",
+   "texto": "However, occult OGI can present without these common findings."
+  },
+  {
+   "donde": "Wong y Yonekawa, definiciones",
+   "texto": "rupture (full-thickness wound of the eye wall by a blunt object)"
+  },
+  {
+   "donde": "Wong y Yonekawa, globo cerrado",
+   "texto": "closed-globe injuries can be further subdivided into contusions (no evident wound) and lamellar laceration (partial-thickness wound to the eye wall)"
+  },
+  {
+   "donde": "Wong y Yonekawa, escudo",
+   "texto": "First, a rigid eye shield should be secured to the superior orbital rim"
+  },
+  {
+   "donde": "Wong y Yonekawa, remisión urgente",
+   "texto": "Where an OGI is suspected, an ophthalmologist should be consulted emergently to examine the eye."
+  }
+ ],
+ "porOpcion": [
+  "Correcta: los tres signos obligan a asumir una herida de espesor total.",
+  "No: la falta de herida visible no descarta la ruptura cuando hay estos signos.",
+  "No: es una herida de espesor parcial y estos signos apuntan a una de espesor total.",
+  "No: en los 360 grados y con los otros hallazgos es un signo de ruptura."
+ ],
+ "estado": "pendiente"
 }
 ],
   "fichas": [

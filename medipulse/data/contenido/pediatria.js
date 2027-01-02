@@ -6,7 +6,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Pediatría",
   "prefijo": "ped",
   "paquete": "starter",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "casos": [
     {
       "id": 5,
@@ -18227,6 +18227,42 @@ MP_CONTENIDO.agregar({
   "Correcta: combina barrera y supervisión.",
   "No: no permite intervenir a tiempo."
  ]
+},
+{
+ "id": "ped-c525",
+ "tipo": "datos",
+ "lote": "2027-01-02",
+ "topic": "Hematología · Drepanocitosis: priapismo",
+ "difficulty": "residencia",
+ "src": "udea_ped26",
+ "vignette": "Niño de 9 años con anemia de células falciformes, hoy asintomático, sin fiebre y con bazo no palpable, en control ambulatorio. Su madre pregunta qué hacer si presenta una erección dolorosa que no cede, como le ocurrió a un primo con la misma enfermedad. Al explicarle los signos de alarma, ¿a partir de cuánto tiempo de duración se le indica consultar a urgencias?",
+ "options": [
+  "Más de 1 hora",
+  "Más de 4 horas",
+  "Más de 8 horas",
+  "Más de 12 horas"
+ ],
+ "correct": 1,
+ "whyCorrect": "El priapismo que dura más de 4 horas es un signo de alarma en el niño con anemia de células falciformes y obliga a consultar por urgencias.",
+ "pearl": "Anemia de células falciformes: el priapismo de más de 4 horas es motivo de urgencias.",
+ "trap": "Esperar en casa a que ceda solo durante muchas horas.",
+ "cita": [
+  {
+   "donde": "Curso UdeA de Pediatría, signos de alarma",
+   "texto": "Priapismo que dura más de 4 horas."
+  },
+  {
+   "donde": "Curso UdeA de Pediatría, signos de alarma",
+   "texto": "debe insistirse en la importancia de consultar por urgencias en caso de los siguientes signos, pues en niños con ECF podrían representar un riesgo vital o complicaciones graves"
+  }
+ ],
+ "porOpcion": [
+  "No: el umbral que se enseña es de más de 4 horas.",
+  "Correcta: es el signo de alarma indicado.",
+  "No: esperar tanto supera el umbral de alarma.",
+  "No: esperar tanto supera el umbral de alarma."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [
