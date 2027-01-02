@@ -18,7 +18,8 @@ function azarDe(texto){
 const revolver = (a, azar) => a.map(x => [azar(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
 
 // Toma n casos de una lista ya ordenada por preferencia, respetando la mezcla de tipos mientras alcance y,
-// mientras se pueda, sin repetir tema («usados»: los temas que la lista ya trae).
+// mientras se pueda, sin repetir tema («usados»: los temas que la lista ya trae). Los tipos escasos eligen
+// tema primero, para que conducta no se los gaste todos; el resultado conserva el orden de la lista.
 function conMezcla(lista, n, mezcla, usados = new Set()){
   const cupo = {}, elegidos = [], ids = new Set(), total = Object.values(mezcla).reduce((a, x) => a + x, 0);
   Object.entries(mezcla).forEach(([t, p]) => cupo[t] = Math.round(n * p / total));
@@ -26,10 +27,12 @@ function conMezcla(lista, n, mezcla, usados = new Set()){
     cupo[qKind(q)]--; elegidos.push(q); ids.add(q.id); temasDe(q).forEach(t => usados.add(t)); } };
   const cabe = q => cupo[qKind(q)] > 0;
   const temaNuevo = q => { const t = temasDe(q); return t.length && !t.some(x => usados.has(x)); };
-  pasada(q => cabe(q) && temaNuevo(q));
+  const holgura = t => lista.filter(q => qKind(q) === t).length / cupo[t];   // casos disponibles por cupo
+  Object.keys(cupo).map(t => [holgura(t), t]).sort((a, b) => a[0] - b[0])
+    .forEach(([, t]) => pasada(q => qKind(q) === t && cabe(q) && temaNuevo(q)));
   pasada(cabe);
   pasada(() => true);
-  return elegidos;
+  return lista.filter(q => ids.has(q.id));
 }
 
 // Reordena los casos para recorrer el temario: uno por tema, empezando por los temas menos practicados (entre

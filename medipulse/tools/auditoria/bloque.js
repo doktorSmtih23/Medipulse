@@ -2,6 +2,7 @@
 // pedido (100 por defecto). Las de sin-documento.json esperan a que llegue el PDF completo.
 // Uso: node tools/auditoria/bloque.js [tamaño]           lista las fuentes y los ids del bloque
 //      node tools/auditoria/bloque.js faltan             fuentes sin documento, en Markdown, para pedirlas
+//      node tools/auditoria/bloque.js tema <texto>       lo que ya se pregunta de un tema (con pendientes): leerlo antes de escribir
 //      node tools/auditoria/bloque.js ciego <id ...>     solo enunciado y opciones, para resolver sin ver la clave
 //      node tools/auditoria/bloque.js ver <id ...>       imprime los casos con clave y explicaciones
 //      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
@@ -23,7 +24,13 @@ function escribirApp(hechos){
     `const MP_AUDITADOS = ${JSON.stringify(ids)};\n`);
 }
 
-if (modo === "ciego") {
+if (modo === "tema") {
+  const { temasDe } = require("../../js/temas.js");
+  const plano = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(), busca = plano(resto.join(" "));
+  const hay = todos.filter(q => busca && plano([q.topic, ...temasDe(q), q.options[q.correct]].join(" ")).includes(busca));
+  for (const q of hay) console.log(`${q.id}${q.estado === "pendiente" ? " (pendiente)" : ""} · ${q.topic}\n    → ${q.options[q.correct]}`);
+  console.log(`\n${hay.length} casos.`);
+} else if (modo === "ciego") {
   for (const q of todos.filter(q => resto.includes(String(q.id)))) {
     console.log(`\n## ${q.id} ${q.src}\n${q.vignette.replace(/<[^>]+>/g, "")}`);
     q.options.forEach((o, i) => console.log(`  ${"ABCD"[i]} ${o}`));

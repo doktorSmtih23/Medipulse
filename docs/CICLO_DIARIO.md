@@ -10,7 +10,9 @@ Antes de empezar se leen [AGENTS.md](../AGENTS.md), [AUDITORIA_CASOS.md](AUDITOR
 2. **Elegir 10 temas** con `node tools/temas-prioritarios.js 60`: primero los que no tienen nada escrito y luego
    los de menos casos, repartidos entre áreas (unos 4 de Medicina Interna y el resto entre Cirugía, Pediatría,
    Ginecología y las demás). Mezcla: 7 de conducta, 2 de diagnóstico, 1 de datos. Sin dos casos del mismo tema en
-   un lote. Antes de escribir se leen los casos que ya hay del tema: el nuevo pregunta otra cosa.
+   un lote. Antes de escribir se leen los casos que ya hay del tema, con
+   `node tools/auditoria/bloque.js tema "<tema>"` (y por la palabra de la respuesta que se piensa preguntar): el
+   nuevo pregunta otra cosa.
 3. **Fuente de cada tema.** Primero el Drive del autor; luego la norma colombiana vigente, PubMed Central, la
    revista o la entidad. Documento completo, de los últimos 5 años, guardado como `<src>.txt` fuera del
    repositorio. Sin documento completo se cambia de tema y la fuente se anota en

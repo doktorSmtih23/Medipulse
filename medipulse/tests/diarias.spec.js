@@ -8,8 +8,10 @@ test.afterEach(() => expect(errores, "errores de JavaScript").toEqual([]));
 test.beforeEach(async ({ page }) => { errores = vigilarErrores(page); await page.goto("/"); });
 
 // Marca como lote de un día (hoy si no se dice) los casos del banco en esas posiciones y devuelve sus id.
+// Antes quita los lotes reales que traiga el contenido: la prueba decide cuáles son los nuevos.
 const lote = (page, posiciones, diasAtras = 0) => page.evaluate(([pos, atras]) => {
   const dia = todayKey(new Date(Date.now() - atras * DAY));
+  QUESTIONS_BANCO.forEach(q => delete q.lote);
   const ids = pos.map(i => { const q = QUESTIONS_BANCO[i]; q.lote = dia; return String(q.id); });
   renderHoy(); return ids;
 }, [posiciones, diasAtras]);
@@ -103,6 +105,14 @@ test("un tema ya practicado espera a que pasen los demás", async ({ page }) => 
   expect(r).toEqual([]);
 });
 
+test("los tipos escasos eligen tema primero, y la mezcla no obliga a repetirlo", async ({ page }) => {
+  const ids = await page.evaluate(() => {
+    const q = (id, tipo, topic) => ({id, tipo, topic, specialty: "Medicina Interna"});
+    return conMezcla([q(1, "conducta", "Asma"), q(2, "diagnostico", "Asma"), q(3, "conducta", "EPOC")], 2, {conducta: 1, diagnostico: 1}).map(x => x.id);
+  });
+  expect(ids).toEqual([2, 3]);
+});
+
 test("el simulacro no repite tema", async ({ page }) => {
   await page.click("#sim70");
   const t = await page.evaluate(() => sess.stages[0].items.map(it => temasDe(qById(it.id))).flat());
@@ -118,6 +128,12 @@ test("las expresiones de los temas no confunden palabras parecidas", async ({ pa
     temasDe({specialty: "Medicina Interna", topic: "Gastroenterología · Hemorragia digestiva baja"}),
     temasDe({specialty: "Medicina Interna", topic: "Infectología · Sífilis latente"}),
     temasDe({specialty: "Ginecología", topic: "Obstetricia · Sífilis en el embarazo"}),
+    temasDe({specialty: "Medicina Interna", topic: "Nefrología · Episodio sistémico de plasmaféresis"}),
+    temasDe({specialty: "Medicina Interna", topic: "Reumatología · Fascitis, antifosfolípido e hiperparatiroidismo"}),
+    temasDe({specialty: "Pediatría", topic: "Pediatría · Invaginación"}),
+    temasDe({specialty: "Medicina Interna", topic: "Endocrinología · Hipotiroidismo y dislipidemia"}),
+    temasDe({specialty: "Medicina Interna", topic: "Gastroenterología · Hematoquecia con choque"}),
+    temasDe({specialty: "Ginecología", topic: "Ginecología · Sangrado posmenopáusico: episodios repetidos"}),
   ]);
   expect(r[0]).not.toContain("Otitis media");
   expect(r[1]).not.toContain("Pie y tobillo");
@@ -128,4 +144,21 @@ test("las expresiones de los temas no confunden palabras parecidas", async ({ pa
   expect(r[5]).toEqual(["HDB"]);
   expect(r[6]).toEqual(["Sífilis"]);
   expect(r[7]).toContain("Sífilis gestacional y congénita");
+  expect(r[8]).toEqual([]);
+  expect(r[9]).toEqual(["Piel y tejidos blandos"]);
+  expect(r[10]).toEqual(["Abdomen agudo pediátrico"]);
+  expect(r[11]).toEqual(["Dislipidemia", "Hipo e hipertiroidismo"]);
+  expect(r[12]).toEqual(["HDB"]);
+  expect(r[13]).toContain("Hemorragia uterina anormal");
+  expect(r[13]).not.toContain("Sodio");
+  const otros = await page.evaluate(() => [
+    "Neonatología · Tamizaje neonatal: galactosemia", "Oncología · Terapia CAR-T: confusión y afasia", "Neumología · Neumonía que no resuelve: radiografía a las tres semanas",
+    "Salud pública · Próstata: tamizaje de cáncer", "Epidemiología · Variable de confusión", "Traumatología · Fractura: radiografía inicial",
+  ].map(topic => temasDe({specialty: "Medicina Interna", topic})));
+  expect(otros[0]).not.toContain("Tamizaje de cáncer");
+  expect(otros[1]).not.toContain("Sesgos y confusión");
+  expect(otros[2]).not.toContain("Radiología osteomuscular");
+  expect(otros[3]).toContain("Tamizaje de cáncer");
+  expect(otros[4]).toContain("Sesgos y confusión");
+  expect(otros[5]).toContain("Radiología osteomuscular");
 });
