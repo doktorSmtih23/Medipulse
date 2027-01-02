@@ -5,7 +5,7 @@ const ROOT = path.join(__dirname, "..", "..");
 function casos(){
   const dir = path.join(ROOT, "data", "contenido"), out = [];
   for (const f of fs.readdirSync(dir).filter(f => !/registro|armar/.test(f))) {
-    const contexto = { MP_CONTENIDO: { agregar: x => out.push(...(x.casos || [])) } };
+    const contexto = { MP_CONTENIDO: { agregar: x => out.push(...(x.casos || []).map(q => Object.assign(q, {specialty: x.especialidad}))) } };
     vm.createContext(contexto);
     vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), contexto);
   }

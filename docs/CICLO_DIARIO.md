@@ -7,9 +7,10 @@ Antes de empezar se leen [AGENTS.md](../AGENTS.md), [AUDITORIA_CASOS.md](AUDITOR
 [ESTILO_PREGUNTAS.md](ESTILO_PREGUNTAS.md). Los comandos se corren dentro de `medipulse/`.
 
 1. **Rama al día.** Partir de `origin/main` en la rama de trabajo; si el lote anterior quedó sin publicar, decirlo.
-2. **Elegir 10 temas** con `node tools/temas-prioritarios.js 40`: los de menos casos auditados, repartidos entre
-   áreas (unos 4 de Medicina Interna y el resto entre Cirugía, Pediatría, Ginecología y las demás). Mezcla: 7 de
-   conducta, 2 de diagnóstico, 1 de datos. Sin dos casos del mismo tema en un lote.
+2. **Elegir 10 temas** con `node tools/temas-prioritarios.js 60`: primero los que no tienen nada escrito y luego
+   los de menos casos, repartidos entre áreas (unos 4 de Medicina Interna y el resto entre Cirugía, Pediatría,
+   Ginecología y las demás). Mezcla: 7 de conducta, 2 de diagnóstico, 1 de datos. Sin dos casos del mismo tema en
+   un lote. Antes de escribir se leen los casos que ya hay del tema: el nuevo pregunta otra cosa.
 3. **Fuente de cada tema.** Primero el Drive del autor; luego la norma colombiana vigente, PubMed Central, la
    revista o la entidad. Documento completo, de los últimos 5 años, guardado como `<src>.txt` fuera del
    repositorio. Sin documento completo se cambia de tema y la fuente se anota en

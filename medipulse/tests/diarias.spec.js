@@ -83,3 +83,49 @@ test("sin diagnóstico el simulacro está cerrado y lleva a él; las 10 de hoy n
   await page.click("#sim70");
   await expect(page.locator("#v-diag")).toHaveClass(/on/);
 });
+
+// Temario: las dos listas se llenan con un caso por tema prioritario, empezando por los menos practicados.
+const temasElegidos = page => page.evaluate(() => S.diarias.ids.map(id => temasDe(qById(id))));
+
+test("las 10 de hoy son de 10 temas distintos de la lista prioritaria", async ({ page }) => {
+  const t = await temasElegidos(page);
+  expect(t.filter(x => x.length)).toHaveLength(10);
+  expect(new Set(t.flat()).size).toBe(t.flat().length);
+});
+
+test("un tema ya practicado espera a que pasen los demás", async ({ page }) => {
+  const r = await page.evaluate(() => {
+    const hechos = S.diarias.ids.map(id => temasDe(qById(id))).flat();
+    S.diarias.ids.forEach(id => { const q = qById(id); grade("q" + id, 2); registrarRespuesta(q, q.correct, true, false); });
+    S.resp.forEach(x => x.d -= DAY); S.diarias.dia = todayKey(new Date(Date.now() - DAY)); renderHoy();
+    return S.diarias.ids.map(id => temasDe(qById(id))).flat().filter(t => hechos.includes(t));
+  });
+  expect(r).toEqual([]);
+});
+
+test("el simulacro no repite tema", async ({ page }) => {
+  await page.click("#sim70");
+  const t = await page.evaluate(() => sess.stages[0].items.map(it => temasDe(qById(it.id))).flat());
+  expect(new Set(t).size).toBe(t.length);
+  expect(t.length).toBeGreaterThanOrEqual(65);
+});
+
+test("las expresiones de los temas no confunden palabras parecidas", async ({ page }) => {
+  const r = await page.evaluate(() => [
+    temasDe({topic: "Hematología · Linfoma y glaucoma"}), temasDe({topic: "Dermatología · Piel y faneras"}),
+    temasDe({topic: "Urgencias · Mordedura humana cada semana"}),
+    temasDe({specialty: "Pediatría", topic: "Pediatría · Neumonía"}), temasDe({specialty: "Medicina Interna", topic: "Infectología · Neumonía"}),
+    temasDe({specialty: "Medicina Interna", topic: "Gastroenterología · Hemorragia digestiva baja"}),
+    temasDe({specialty: "Medicina Interna", topic: "Infectología · Sífilis latente"}),
+    temasDe({specialty: "Ginecología", topic: "Obstetricia · Sífilis en el embarazo"}),
+  ]);
+  expect(r[0]).not.toContain("Otitis media");
+  expect(r[1]).not.toContain("Pie y tobillo");
+  expect(r[2]).not.toContain("Trauma de mano");
+  expect(r[2]).not.toContain("Autoanticuerpos");
+  expect(r[3]).toEqual(["Neumonía pediátrica"]);
+  expect(r[4]).toEqual(["Neumonía"]);
+  expect(r[5]).toEqual(["HDB"]);
+  expect(r[6]).toEqual(["Sífilis"]);
+  expect(r[7]).toContain("Sífilis gestacional y congénita");
+});

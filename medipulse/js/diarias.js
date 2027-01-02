@@ -3,7 +3,7 @@
 // ===================================================================
 // Las 10 se fijan una vez al día (S.diarias): primero los casos nuevos (campo «lote», la fecha en que se
 // publicaron), después los que no se han visto y por último los que hace más que no se repasan. La mezcla de
-// tipos imita la del examen. El azar se siembra con la fecha: dos dispositivos con los mismos datos eligen igual.
+// tipos imita la del examen y cada lista recorre el temario prioritario (temas.js). El azar se siembra con la fecha: dos dispositivos con los mismos datos eligen igual.
 const DIARIAS_N = 10, SIM_N = 70;
 // Casos de cada tipo: 7-2-1 en las diarias y, en el simulacro, la proporción del examen de referencia.
 const DIARIAS_MEZCLA = {conducta: 7, diagnostico: 2, datos: 1};
@@ -17,14 +17,33 @@ function azarDe(texto){
 }
 const revolver = (a, azar) => a.map(x => [azar(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
 
-// Toma n casos de una lista ya ordenada por preferencia, respetando la mezcla de tipos mientras alcance.
-function conMezcla(lista, n, mezcla){
-  const cupo = {}, elegidos = [], usados = new Set(), total = Object.values(mezcla).reduce((a, x) => a + x, 0);
+// Toma n casos de una lista ya ordenada por preferencia, respetando la mezcla de tipos mientras alcance y,
+// mientras se pueda, sin repetir tema («usados»: los temas que la lista ya trae).
+function conMezcla(lista, n, mezcla, usados = new Set()){
+  const cupo = {}, elegidos = [], ids = new Set(), total = Object.values(mezcla).reduce((a, x) => a + x, 0);
   Object.entries(mezcla).forEach(([t, p]) => cupo[t] = Math.round(n * p / total));
-  const tomar = q => { elegidos.push(q); usados.add(q.id); };
-  for (const q of lista) if (elegidos.length < n && cupo[qKind(q)] > 0) { cupo[qKind(q)]--; tomar(q); }
-  for (const q of lista) if (elegidos.length < n && !usados.has(q.id)) tomar(q);
+  const pasada = sirve => { for (const q of lista) if (elegidos.length < n && !ids.has(q.id) && sirve(q)) {
+    cupo[qKind(q)]--; elegidos.push(q); ids.add(q.id); temasDe(q).forEach(t => usados.add(t)); } };
+  const cabe = q => cupo[qKind(q)] > 0;
+  const temaNuevo = q => { const t = temasDe(q); return t.length && !t.some(x => usados.has(x)); };
+  pasada(q => cabe(q) && temaNuevo(q));
+  pasada(cabe);
+  pasada(() => true);
   return elegidos;
+}
+
+// Reordena los casos para recorrer el temario: uno por tema, empezando por los temas menos practicados (entre
+// iguales, los de hace más tiempo); luego otra vuelta. Lo que no está en la lista va al final.
+function porTemario(casos, azar){
+  const hist = new Map(), de = t => hist.get(t) || {n: 0, d: 0};
+  (S.resp || []).forEach(r => { const q = qById(r.id); if (q) temasDe(q).forEach(t => hist.set(t, {n: de(t).n + 1, d: Math.max(de(t).d, r.d)})); });
+  const antes = (a, b) => de(a).n - de(b).n || de(a).d - de(b).d;
+  const grupos = new Map(), resto = [];
+  casos.forEach(q => { const t = temasDe(q).sort(antes)[0];
+    if (!t) resto.push(q); else grupos.has(t) ? grupos.get(t).push(q) : grupos.set(t, [q]); });
+  const temas = revolver([...grupos.keys()], azar).sort(antes), orden = [];
+  for (let k = 0; temas.some(t => grupos.get(t)[k]); k++) temas.forEach(t => { if (grupos.get(t)[k]) orden.push(grupos.get(t)[k]); });
+  return orden.concat(resto);
 }
 
 // Sin ver primero (revueltos); después los vistos, del repaso más atrasado al más lejano. Sin lectura crítica.
@@ -45,8 +64,8 @@ function respuestasDeHoy(ids){
 
 function armarDiarias(){
   const nuevos = nuevosDelLote().slice(0, DIARIAS_N), ya = new Set(nuevos.map(q => q.id));
-  const resto = porPreferencia(QUESTIONS_BANCO.filter(q => !ya.has(q.id)), azarDe(todayKey()));
-  return nuevos.concat(conMezcla(resto, DIARIAS_N - nuevos.length, DIARIAS_MEZCLA)).map(q => String(q.id));
+  const azar = azarDe(todayKey()), resto = porTemario(porPreferencia(QUESTIONS_BANCO.filter(q => !ya.has(q.id)), azar), azar);
+  return nuevos.concat(conMezcla(resto, DIARIAS_N - nuevos.length, DIARIAS_MEZCLA, new Set(nuevos.flatMap(temasDe)))).map(q => String(q.id));
 }
 
 // Las de hoy. Se rehacen al cambiar el día, o si llegó un lote nuevo y todavía no se había respondido ninguna.
@@ -63,7 +82,7 @@ function diariasDeHoy(){
 function empezarSimulacroSemanal(){
   if (!diagHecho()) { toast("🔒 El simulacro se abre con tu diagnóstico."); return go("diag"); }
   const hoy = new Set(diariasDeHoy());
-  const pool = porPreferencia(QUESTIONS_BANCO.filter(q => !hoy.has(String(q.id))), Math.random);
+  const pool = porTemario(porPreferencia(QUESTIONS_BANCO.filter(q => !hoy.has(String(q.id))), Math.random), Math.random);
   const items = shuffle(conMezcla(pool, SIM_N, SIM_MEZCLA)).map(q => ({t: "q", id: q.id}));
   startSession({label: "Simulacro", tag: "fire", stages: [{name: "Simulacro de la semana", items, exam: true, limit: items.length * 72}]});
 }

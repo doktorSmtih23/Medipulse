@@ -11,8 +11,10 @@ apruebes: un caso dudoso que pasa puede costarle el examen. Ante la duda, **rech
 Antes de empezar lee completos: `AGENTS.md` (sección «Contenido médico»), `docs/AUDITORIA_CASOS.md` y
 `docs/ESTILO_PREGUNTAS.md`.
 
-Te dan los ids del lote y la carpeta (fuera del repositorio) con un `<src>.txt` por fuente. Imprime cada caso con
-`node tools/auditoria/bloque.js ver <id ...>` (desde `medipulse/`). No modifiques ningún archivo del repositorio.
+Te dan los ids del lote y la carpeta (fuera del repositorio) con un `<src>.txt` por fuente. Para las pasadas 1 y 2
+imprime los casos **sin la clave** con `node tools/auditoria/bloque.js ciego <id ...>` (desde `medipulse/`) y anota
+tus respuestas; solo después usa `node tools/auditoria/bloque.js ver <id ...>` para las pasadas 3 y 4. No abras los
+archivos de contenido antes de anotar. No modifiques ningún archivo del repositorio.
 
 ## Pasada 1 — Pistas (sin mirar la clave ni las explicaciones)
 

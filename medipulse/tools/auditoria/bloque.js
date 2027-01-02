@@ -2,7 +2,8 @@
 // pedido (100 por defecto). Las de sin-documento.json esperan a que llegue el PDF completo.
 // Uso: node tools/auditoria/bloque.js [tamaño]           lista las fuentes y los ids del bloque
 //      node tools/auditoria/bloque.js faltan             fuentes sin documento, en Markdown, para pedirlas
-//      node tools/auditoria/bloque.js ver <id ...>       imprime los casos para revisarlos uno por uno
+//      node tools/auditoria/bloque.js ciego <id ...>     solo enunciado y opciones, para resolver sin ver la clave
+//      node tools/auditoria/bloque.js ver <id ...>       imprime los casos con clave y explicaciones
 //      node tools/auditoria/bloque.js avisos <id ...>    opciones con palabras que suelen delatar; se miran a mano
 //      node tools/auditoria/bloque.js cerrar <n> <id ...> pasa los ids de por-auditar.json (o casos nuevos con «lote») al bloque n
 //                                                     y actualiza la lista que usa la app (data/auditados.js)
@@ -22,7 +23,12 @@ function escribirApp(hechos){
     `const MP_AUDITADOS = ${JSON.stringify(ids)};\n`);
 }
 
-if (modo === "ver") {
+if (modo === "ciego") {
+  for (const q of todos.filter(q => resto.includes(String(q.id)))) {
+    console.log(`\n## ${q.id} ${q.src}\n${q.vignette.replace(/<[^>]+>/g, "")}`);
+    q.options.forEach((o, i) => console.log(`  ${"ABCD"[i]} ${o}`));
+  }
+} else if (modo === "ver") {
   for (const q of todos.filter(q => resto.includes(String(q.id)))) {
     console.log(`\n## ${q.id} [${q.tipo}] ${q.src}\n${q.vignette}`);
     q.options.forEach((o, i) => console.log(` ${i === q.correct ? "*" : " "}${"ABCD"[i]} ${o} || ${(q.porOpcion || [])[i] || ""}`));
