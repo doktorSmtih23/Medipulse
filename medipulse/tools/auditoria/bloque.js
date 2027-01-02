@@ -67,6 +67,7 @@ if (modo === "tema") {
   escribir("por-auditar.json", cola);
   escribir("auditados.json", hechos);
   escribirApp(hechos);
+  require("../trazabilidad.js").escribir();
   console.log(`Bloque ${bloque}: ${hechos.bloques[bloque].length} casos. Quedan ${cola.ids.length}.`);
 } else {
   const contexto = {};

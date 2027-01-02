@@ -18,6 +18,8 @@ Antes de empezar se leen [AGENTS.md](../AGENTS.md), [AUDITORIA_CASOS.md](AUDITOR
    Cuando ya hayan salido todos se repiten temas, **cada vuelta con un enfoque distinto** al de las anteriores
    (ejemplo del autor: primero diagnóstico, luego conducta y, más cerca del examen, datos duros); la mezcla de
    abajo se ajusta a eso. La meta es repasar el temario varias veces antes del examen.
+   Lo ya publicado está en [TRAZABILIDAD_LOTES.md](TRAZABILIDAD_LOTES.md), por tema, con enfoque, aspecto y
+   respuesta: antes de repetir un tema se lee su bloque.
 3. **Fuente de cada tema.** Primero el Drive del autor; luego la norma colombiana vigente, PubMed Central, la
    revista o la entidad. Documento completo, de los últimos 5 años, guardado como `<src>.txt` fuera del
    repositorio. Sin documento completo se cambia de tema y la fuente se anota en
@@ -26,10 +28,13 @@ Antes de empezar se leen [AGENTS.md](../AGENTS.md), [AUDITORIA_CASOS.md](AUDITOR
 4. **Escribir** cada caso en el archivo de su especialidad, con `"lote": "AAAA-MM-DD"` (hoy en Colombia), el
    siguiente id del prefijo y `cita`, `porOpcion`, `tipo`, `verificado`. La fuente nueva va en `data/fuentes.js`.
 5. **Auditar** con el agente `auditor-preguntas` (`.claude/agents/auditor-preguntas.md`), pasándole los ids y la
-   carpeta de textos. Quien escribe no se aprueba a sí mismo. Se corrige y vuelve a pasar **solo lo cambiado**,
+   carpeta de textos (y, si el tema ya salió, su bloque del registro, para que rechace un enfoque repetido).
+   Quien escribe no se aprueba a sí mismo. Se corrige y vuelve a pasar **solo lo cambiado**,
    hasta tres vueltas; lo que siga rechazado queda `"estado": "pendiente"` y no se publica.
 6. **Cerrar:** `node tools/auditoria/bloque.js cerrar <lote AAAA-MM-DD> <ids aprobados>`, subir `CACHE` en
    `sw.js` y la fecha `actualizado`.
+   `cerrar` vuelve a generar el registro de trazabilidad; si un caso de lote cambia después, se corre
+   `node tools/trazabilidad.js` (una prueba avisa si quedó atrasado).
 7. **Comprobar:** `node tools/auditoria/citas.js <carpeta> <ids>`, `node tools/auditoria/bloque.js avisos <ids>`,
    `npm test` y `npm run revisar`. Si algo falla y no se arregla, no se publica.
 8. **Publicar:** commit, push, PR y merge a `main` cuando las pruebas de GitHub pasen.
