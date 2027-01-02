@@ -4150,275 +4150,187 @@ MP_CONTENIDO.agregar({
     {
       "id": "ped-c93",
       "tipo": "conducta",
-      "topic": "Neonatología · Reanimación neonatal: manejo del cordón en el pretérmino",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: primer paso (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Mujer de 29 años, G2P1, con 26 semanas de gestación, ingresa en trabajo de parto pretérmino; recibió betametasona y sulfato de magnesio. No tiene hipertensión ni diabetes, la ecografía previa mostró placenta de inserción fúndica y no hay sangrado vaginal. Nace por vía vaginal una niña de 860 g que llora de inmediato, mueve las cuatro extremidades y tiene una frecuencia cardíaca de 146 lpm por auscultación. El equipo neonatal tiene lista la cuna de calor radiante y una bolsa de polietileno junto a la mesa de partos. ¿Cuál es el manejo del cordón umbilical más adecuado?",
+      "src": "aha_rcp",
+      "vignette": "En sala de partos, el equipo ya completó el asesoramiento prenatal, la reunión informativa y la comprobación del equipamiento. <span class='hy'>En el instante del nacimiento</span>, ¿cuál es el paso inmediato ANTES de evaluar si es gestación a término, si tiene buen tono y si respira o llora?",
       "options": [
-        "Pinzarlo antes de cumplir 15 segundos de vida",
-        "Pinzarlo cuando cumpla 30 segundos de vida",
-        "Pinzarlo después de 60 segundos de vida",
-        "Ordeñarlo intacto y pinzarlo enseguida"
+        "Colocar el pulsioxímetro en la mano derecha para la lectura del minuto 1",
+        "Iniciar el plan de manejo del cordón umbilical",
+        "Secar, calentar y estimular táctilmente en la cuna de calor radiante",
+        "Aspirar secreciones de boca y nariz con pera de goma de forma rutinaria"
       ],
-      "correct": 2,
-      "whyCorrect": "La niña llora, se mueve y tiene 146 lpm, así que no cumple criterio para ventilación ni requiere reanimación inmediata. En el nacido antes de las 37 semanas en esa situación se recomienda diferir el pinzamiento al menos 60 segundos en lugar de pinzar de inmediato. El ordeño del cordón intacto no debe hacerse con menos de 28 semanas.",
-      "pearl": "Pretérmino que no requiere reanimación: pinzamiento diferido al menos 60 segundos. El ordeño intacto puede ser razonable entre las 28+0 y las 36+6 semanas cuando no se puede diferir.",
-      "trap": "Pinzar pronto para pasar cuanto antes al prematuro extremo a la cuna, u ordeñar el cordón para ganar tiempo.",
+      "correct": 1,
+      "whyCorrect": "El Algoritmo de Reanimación Neonatal AHA 2025 sitúa iniciar el plan de manejo del cordón umbilical como el primer paso inmediato tras el nacimiento, justo antes de evaluar las 3 preguntas (¿gestación a término? ¿buen tono? ¿respira o llora?).",
+      "pearl": "AHA 2025 actualizó el algoritmo para dar protagonismo al manejo del cordón en el momento mismo del nacimiento.",
+      "trap": "Saltar directo a secar/calentar/estimular o a la pulsioximetría, que son pasos posteriores.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, cordón en el pretérmino: recomendación 1",
-          "texto": "For newborn infants born at <37 weeks of gestation who do not require immediate resuscitation, deferred cord clamping for at least 60 seconds is recommended when compared to immediate cord clamping."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, cordón en el pretérmino: recomendación 2",
-          "texto": "For newborn infants born at 28+0 to 36+6 weeks of gestation who do not require immediate resuscitation and in whom deferred cord clamping cannot be performed, intact cord milking may be reasonable."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, cordón en el pretérmino: recomendación 3",
-          "texto": "For newborn infants born at less than 28+0 weeks of gestation, intact cord milking should not be performed."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, ventilación: recomendaciones",
-          "texto": "Ventilation should be provided within 60 seconds after birth in newborn infants who are gasping or apneic or who are persistently bradycardic (heart rate less than 100/min) despite appropriate initial steps."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, cordón en el pretérmino: texto de apoyo",
-          "texto": "demonstrated that newborn infants who received deferred cord clamping for 60 seconds or more (n=1316) had a reduction in mortality compared to those who had immediate cord clamping (<15 seconds)"
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Nacimiento Iniciar el plan de manejo del cordón umbilical ¿Gestación a término? ¿Buen tono? ¿Respira o llora?"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "No: es un pinzamiento inmediato; en menores de 37 semanas que no requieren reanimación se recomienda diferirlo al menos 60 segundos.",
-        "No: no alcanza los 60 segundos recomendados para el pretérmino que no requiere reanimación.",
-        "Correcta: nació antes de las 37 semanas y no requiere reanimación inmediata.",
-        "No: con menos de 28 semanas no se debe ordeñar el cordón intacto."
+        "No: el pulsioxímetro se coloca después, si hay dificultad respiratoria/cianosis persistente o requiere ventilaciones.",
+        "Correcta: el algoritmo coloca el manejo del cordón justo tras el nacimiento, antes de las 3 preguntas de evaluación.",
+        "No: calentar, secar, posicionar y estimular corresponden a la rama 'No' tras evaluar término, tono y respiración.",
+        "No: la aspiración rutinaria no precede al manejo del cordón y solo se hace si es necesario despejar la vía aérea."
       ]
     },
     {
       "id": "ped-c94",
-      "tipo": "datos",
-      "topic": "Neonatología · Reanimación neonatal: hipotermia terapéutica",
+      "tipo": "conducta",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: dificultad respiratoria persistente (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Recién nacido de 39 semanas, extraído por cesárea de urgencia por prolapso de cordón, que necesitó ventilación y compresiones torácicas. Los gases de arteria umbilical mostraron un pH de 6,95. A los 90 minutos de vida está estable y el examen neurológico revela una encefalopatía hipóxico-isquémica moderada. La institución cuenta con unidad neonatal y equipo de enfriamiento. ¿Cuál es el esquema de manejo térmico que corresponde?",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido a término que recibió pasos iniciales (calentar, secar, posicionar, estimular). Al reevaluar dentro del primer minuto, <span class='hy'>no presenta jadeos, boqueos ni apnea</span> y su FC es de 128/min, pero persiste con <span class='hy'>dificultad respiratoria marcada y cianosis central</span>. ¿Cuál es la secuencia indicada?",
       "options": [
-        "30-32 °C, iniciando antes de 6 horas, por 48 horas",
-        "30-32 °C, iniciando antes de 12 horas, por 72 horas",
-        "33,5-34,5 °C, iniciando antes de 12 horas, por 48 horas",
-        "33,5-34,5 °C, iniciando antes de 6 horas, por 72 horas"
+        "Administrar ventilación con presión positiva, pulsioxímetro y evaluar monitor cardíaco",
+        "Colocar pulsioxímetro, administrar oxígeno si es necesario y considerar CPAP",
+        "Pasar a contacto piel con piel con los padres y continuar observación de rutina",
+        "Realizar acciones correctivas de ventilación e intubar de inmediato"
       ],
-      "correct": 3,
-      "whyCorrect": "Nació con 36 semanas o más, recibió reanimación avanzada y tiene encefalopatía hipóxico-isquémica moderada: se le debe ofrecer hipotermia terapéutica con un protocolo definido. La temperatura central se lleva a 33,5-34,5 °C dentro de las primeras 6 horas y se mantiene durante 72 horas.",
-      "pearl": "Desde las 36 semanas, con encefalopatía moderada o grave: 33,5-34,5 °C antes de las 6 horas y durante 72 horas.",
-      "trap": "Esperar la evolución y dejar pasar la ventana de las 6 horas.",
+      "correct": 1,
+      "whyCorrect": "Si no hay jadeos/boqueos/apnea ni FC <100/min pero sí dificultad respiratoria o cianosis persistente, el algoritmo indica exactamente: pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+      "pearl": "Dificultad respiratoria/cianosis con buena FC = pulsioxímetro + O2 si hace falta + considerar CPAP, no VPP.",
+      "trap": "Tratarlo como si tuviera apnea o FC <100/min e iniciar VPP, que corresponde a la otra rama del algoritmo.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, posreanimación: recomendación 1",
-          "texto": "Newborn infants born at ≥36 weeks’ gestational age with moderate to severe HIE should be offered therapeutic hypothermia under clearly defined protocols."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, posreanimación: sinopsis",
-          "texto": "Therapeutic hypothermia, lowering the newborn infant’s core temperature to a target temperature of 33.5 °C to 34.5 °C within 6 hours of birth for a duration of 72 hours"
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, posreanimación: texto de apoyo",
-          "texto": "Infants 36 weeks’ or greater gestational age who receive advanced resuscitation should be examined for evidence of HIE to determine if they meet criteria for therapeutic hypothermia."
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿Presenta dificultad respiratoria o cianosis persistente? Pulsioxímetro Oxígeno si es necesario Considerar CPAP"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "No: la temperatura objetivo es de 33,5 a 34,5 °C y la duración de 72 horas.",
-        "No: la temperatura objetivo es de 33,5 a 34,5 °C y se logra dentro de las 6 horas.",
-        "No: el enfriamiento se logra dentro de las 6 horas y dura 72 horas.",
-        "Correcta: nació con 36 semanas o más y tiene encefalopatía moderada."
+        "No: la ventilación con presión positiva corresponde a la rama de apnea/jadeos o FC <100/min, que este recién nacido no tiene.",
+        "Correcta: con dificultad respiratoria o cianosis persistente, el algoritmo indica pulsioxímetro, oxígeno si es necesario y considerar CPAP.",
+        "No: el contacto piel con piel con atención de rutina es solo si el recién nacido no tiene dificultad respiratoria ni cianosis.",
+        "No: la intubación inmediata no aplica aquí; con FC 128/min no hay bradicardia que la justifique."
       ]
     },
     {
       "id": "ped-c95",
       "tipo": "conducta",
-      "topic": "Neonatología · Reanimación neonatal: ventilación que no es efectiva",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <100/min tras ventilación (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Recién nacida de 38 semanas, hija de madre sin controles prenatales, que nace flácida y apneica después de un expulsivo prolongado. Se seca, se posiciona y se estimula sin respuesta, y antes del minuto de vida se inicia ventilación con presión positiva con mascarilla facial, con FiO2 de 21 % y 40 insuflaciones por minuto. Tras 30 segundos la frecuencia cardíaca pasa de 74 a 76 lpm y el tórax casi no se mueve con las insuflaciones. No salen secreciones ni sangre por la boca y los ruidos cardíacos son rítmicos. ¿Cuál es el paso siguiente más adecuado?",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con apnea al nacer. Se completaron pasos iniciales y se iniciaron ventilaciones con presión positiva con mascarilla facial y pulsioxímetro. Al reevaluar, la <span class='hy'>FC persiste en 82/min</span>. ¿Cuál es el paso siguiente?",
       "options": [
-        "Iniciar compresiones torácicas coordinadas con la ventilación",
-        "Subir la FiO2 a 60 % y ventilar otros 30 segundos",
-        "Aumentar a 90 insuflaciones por minuto",
-        "Reposicionar cabeza y máscara y subir la presión"
+        "Iniciar compresiones torácicas coordinadas 3:1 con oxígeno al 100%",
+        "Acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y monitor cardíaco",
+        "Administrar la primera dosis de adrenalina por catéter venoso umbilical",
+        "Aumentar la FiO2 al 100% y observar 2 minutos sin modificar la mascarilla facial"
       ],
-      "correct": 3,
-      "whyCorrect": "La efectividad de la ventilación se juzga por el aumento de la frecuencia cardíaca y, en menor grado, por el movimiento del tórax; aquí no ocurre ninguno. Cuando las primeras insuflaciones no son efectivas corresponden las maniobras correctivas: reposicionar la vía aérea, ajustar la máscara o sostenerla a dos manos, aspirar, subir la presión inspiratoria o pasar a una vía aérea alternativa.",
-      "pearl": "Si la frecuencia cardíaca no sube con las insuflaciones, se corrige la ventilación antes de escalar.",
-      "trap": "Pasar a compresiones porque la frecuencia sigue baja, cuando todavía no se ha logrado ventilar.",
+      "correct": 1,
+      "whyCorrect": "Si tras ventilar la FC sigue <100/min, el paso obligatorio antes de pasar a compresiones es: acciones correctivas de ventilación, considerar intubación o mascarilla laríngea y colocar monitor cardíaco.",
+      "pearl": "FC <100/min tras VPP → corregir la ventilación y monitorizar con ECG, no saltar directo a compresiones.",
+      "trap": "Pasar directamente a compresiones torácicas o a adrenalina sin antes optimizar la ventilación y monitorizar.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, ventilación: sinopsis",
-          "texto": "The effectiveness of ventilation is assessed by increase in heart rate and, to a lesser extent, by chest movement."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, maniobras correctivas: recomendación 1",
-          "texto": "Ventilation corrective maneuvers can be useful when initial positive pressure inflations are not effective for newborn infants who require ventilation."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, maniobras correctivas: sinopsis",
-          "texto": "Ventilation corrective maneuvers to overcome common challenges to effective ventilation include airway repositioning, mask adjustment or use of the 2-handed mask hold, suctioning, increasing peak inflation pressure, and placement of an alternative airway."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, frecuencia de ventilación: recomendación 1",
-          "texto": "It is reasonable to provide ventilation at a rate of 30 to 60 inflations per minute in newborn infants."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, compresiones: recomendación 1",
-          "texto": "In newborn infants, chest compressions are recommended if the heart rate remains less than 60/min despite 30 seconds of ventilation that inflates the lungs, as evidenced by chest movement."
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <100/min? Sí Acciones correctivas de ventilación Considerar intubación o mascarilla laríngea Monitor cardíaco"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "No: las compresiones se indican con menos de 60 lpm tras una ventilación que insufle los pulmones.",
-        "No: ni la frecuencia cardíaca ni el tórax muestran ventilación efectiva, y eso se corrige con maniobras sobre la ventilación.",
-        "No: la frecuencia recomendada es de 30 a 60 insuflaciones por minuto.",
-        "Correcta: son maniobras correctivas, indicadas cuando las primeras insuflaciones no son efectivas."
+        "No: las compresiones 3:1 solo se inician si la FC es <60/min tras asegurar una ventilación efectiva.",
+        "Correcta: el algoritmo exige corregir la ventilación, considerar vía aérea avanzada y colocar monitor cardíaco antes de compresiones.",
+        "No: la adrenalina se reserva para FC <60/min persistente pese a vía aérea avanzada y compresiones.",
+        "No: subir FiO2 sin corregir la eficacia de la ventilación ni monitorizar con ECG no resuelve la bradicardia."
       ]
     },
     {
       "id": "ped-c96",
       "tipo": "conducta",
-      "topic": "Neonatología · Reanimación neonatal: bradicardia grave antes de las compresiones",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: FC <60/min (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Recién nacido de sexo masculino, de 40 semanas, extraído por cesárea de urgencia por bradicardia fetal, flácido y sin esfuerzo respiratorio. Después de los pasos iniciales recibe ventilación con mascarilla facial y FiO2 de 21 % durante 90 segundos, con dos intentos de mejorarla; el tórax apenas se expande y el monitor cardíaco muestra 50 lpm. El equipo de reanimación avanzada está completo en la sala. No hubo sangrado materno ni del cordón, y los ruidos respiratorios son débiles pero simétricos. ¿Cuál es el paso siguiente más adecuado?",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido en reanimación: ya se hicieron acciones correctivas de ventilación con mascarilla facial y se colocó monitor cardíaco, pero la <span class='hy'>FC desciende a 50/min</span>. ¿Cuál es el bloque completo de acciones indicado?",
       "options": [
-        "Intubar y ventilar 30 segundos antes de reevaluar",
-        "Iniciar compresiones manteniendo la máscara facial",
-        "Canalizar la vena umbilical y pasar adrenalina",
-        "Subir la FiO2 a 100 % y ventilar 30 segundos más"
+        "Continuar ventilación con mascarilla facial, compresiones 15:2 y mantener FiO2 al 21%",
+        "Intubar o mascarilla laríngea, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO",
+        "Administrar adrenalina endotraqueal inmediata y diferir las compresiones torácicas 60 segundos",
+        "Iniciar compresiones torácicas continuas sin pausas con mascarilla facial y colocar CPAP"
       ],
-      "correct": 0,
-      "whyCorrect": "La frecuencia cardíaca está por debajo de 60 lpm, pero las compresiones se recomiendan cuando sigue así a pesar de 30 segundos de ventilación que insufle los pulmones, y aquí el tórax apenas se expande. Antes de comprimir se optimiza la ventilación, incluida una vía aérea alternativa como el tubo endotraqueal, porque las compresiones compiten con una ventilación efectiva.",
-      "pearl": "Menos de 60 lpm no basta para empezar a comprimir: primero 30 segundos de ventilación que expanda el tórax.",
-      "trap": "Comprimir por la cifra de frecuencia cardíaca sin haber logrado insuflar los pulmones.",
+      "correct": 1,
+      "whyCorrect": "Con FC <60/min pese a las acciones correctivas, el algoritmo exige simultáneamente: intubar o mascarilla laríngea, compresiones coordinadas 3:1 con ventilaciones, oxígeno al 100% y acceso venoso umbilical o intraóseo.",
+      "pearl": "FC <60/min en el neonato: vía aérea avanzada + compresiones 3:1 + O2 100% + CVU/IO, todo junto, no por partes.",
+      "trap": "Usar relación 15:2 (la de adultos) o mascarilla facial sola en lugar de vía aérea avanzada.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, compresiones: recomendación 1",
-          "texto": "In newborn infants, chest compressions are recommended if the heart rate remains less than 60/min despite 30 seconds of ventilation that inflates the lungs, as evidenced by chest movement."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, compresiones: sinopsis",
-          "texto": "Ventilation must be optimized before starting chest compressions, including placement of an alternative airway, if possible (intubation or laryngeal mask), as chest compressions compete with delivery of effective ventilation."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, adrenalina: recomendación 1",
-          "texto": "In newborn infants whose heart rate has not increased to 60/min or more after optimizing ventilation and chest compressions, it is recommended to administer intravascular epinephrine (0.01–0.03 mg/kg)."
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "¿FC <60/min? Sí Intubar o colocar mascarilla laríngea Compresiones torácicas Coordinar 3:1 con ventilaciones Oxígeno al 100% CVU o IO"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "Correcta: la ventilación no está insuflando bien los pulmones; se asegura la vía aérea antes de decidir las compresiones.",
-        "No: antes de comprimir hay que optimizar la ventilación, con una vía aérea alternativa si es posible.",
-        "No: la adrenalina es para quien no llega a 60 lpm después de optimizar la ventilación y dar compresiones.",
-        "No: el tórax apenas se expande con la máscara; antes de comprimir corresponde una vía aérea alternativa."
+        "No: en el neonato la relación es 3:1 (no 15:2), requiere vía aérea avanzada y FiO2 al 100%.",
+        "Correcta: vía aérea avanzada, compresiones 3:1 con ventilaciones, oxígeno al 100% y acceso CVU o IO, todo simultáneo.",
+        "No: las compresiones y la vía aérea avanzada preceden a la adrenalina, que se da por CVU o IO.",
+        "No: las compresiones se coordinan 3:1 con ventilaciones; el CPAP no aplica en bradicardia <60/min."
       ]
     },
     {
       "id": "ped-c97",
       "tipo": "conducta",
-      "topic": "Neonatología · Reanimación neonatal: bradicardia que persiste tras la adrenalina",
+      "topic": "Neonatología · Algoritmo de reanimación neonatal: adrenalina y causas reversibles (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Recién nacida de 37 semanas, extraída por cesárea de urgencia por sangrado vaginal abundante y dolor uterino intenso. Está intubada, recibe compresiones torácicas coordinadas con la ventilación con FiO2 de 100 % y tiene un catéter venoso umbilical, por el que recibió adrenalina hace 2 minutos. El tórax se expande bien y los ruidos respiratorios son simétricos. La piel está muy pálida, los pulsos son débiles y la frecuencia cardíaca es de 45 lpm. ¿Cuál es la conducta más adecuada ahora?",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido ya intubado, recibiendo compresiones torácicas coordinadas 3:1 con oxígeno al 100% y con catéter venoso umbilical instalado. Al reevaluar, la <span class='hy'>FC persiste en 45/min</span>. ¿Cuál es el paso siguiente exacto?",
       "options": [
-        "Descomprimir el tórax con aguja",
-        "Repetir la adrenalina cada minuto",
-        "Pasar 10 mL/kg de solución salina",
-        "Cambiar las compresiones a una relación 15 a 2"
+        "Administrar adrenalina por vía CVU o IO cada 3-5 minutos; si la FC sigue <60/min, considerar hipovolemia y neumotórax",
+        "Administrar bicarbonato de sodio IV y repetir adrenalina cada 1-2 minutos",
+        "Suspender las compresiones 30 segundos para hacer radiografía de tórax antes de la adrenalina",
+        "Administrar atropina IV por CVU y cambiar la relación compresión-ventilación a 5:1"
       ],
-      "correct": 2,
-      "whyCorrect": "El sangrado, la palidez, los pulsos débiles y la bradicardia persistente sugieren pérdida de sangre. Con hipovolemia y frecuencia por debajo de 60 lpm pese a ventilación, compresiones y adrenalina, es razonable expandir volumen con solución salina o sangre a 10 a 20 mL/kg; si la pérdida es grande se prefiere sangre O Rh negativo.",
-      "pearl": "Bradicardia que no responde, palidez y pulsos débiles: pensar en pérdida de sangre y expandir 10 a 20 mL/kg.",
-      "trap": "Insistir con más adrenalina sin reconocer que el recién nacido perdió volumen.",
+      "correct": 0,
+      "whyCorrect": "El paso final del algoritmo ante FC persistente <60/min es adrenalina por CVU o IO cada 3-5 minutos y, si continúa <60/min, considerar dos causas reversibles: hipovolemia y neumotórax.",
+      "pearl": "Adrenalina neonatal: cada 3-5 min por CVU/IO; si no responde, pensar en hipovolemia o neumotórax.",
+      "trap": "Usar bicarbonato, atropina, o suspender compresiones para estudios de imagen antes de dar adrenalina.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: sinopsis",
-          "texto": "History and physical exam findings suggestive of blood loss include a pale appearance, weak pulses, and persistent bradycardia (heart rate less than 60/min)."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: recomendación 1",
-          "texto": "It may be reasonable to administer a volume expander to newborn infants with evidence of hypovolemia, based on history and physical examination, who remain bradycardic (heart rate less than 60/min) despite ventilation, chest compressions, and epinephrine."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: recomendación 2",
-          "texto": "It may be reasonable to use normal saline (0.9% sodium chloride) or blood at 10 to 20 mL/kg for volume expansion."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: sinopsis",
-          "texto": "Uncrossmatched type O, Rh negative blood (or crossmatched, if immediately available) is preferred when blood loss is substantial."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: sinopsis",
-          "texto": "Tension pneumothorax requiring thoracentesis or acute blood loss that necessitates volume infusion can be considered."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, adrenalina: recomendación 4",
-          "texto": "In newborn infants receiving epinephrine, it may be reasonable to administer additional doses of epinephrine every 3 to 5 minutes, preferably intravascularly, if the heart rate remains less than 60/min."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, compresiones: relación",
-          "texto": "It may be reasonable to repeatedly deliver 3 compressions followed by a ventilation breath (3:1 ratio) when providing chest compressions to newborn infants."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, volumen: sinopsis",
-          "texto": "Blood may be lost from the placenta into the mother’s circulation, from the cord, or from the infant."
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Algoritmo de reanimación neonatal",
+          "texto": "Adrenalina por vía CVU o IO cada 3-5 minutos Si la FC sigue siendo <60/min: Considerar hipovolemia Considerar neumotórax"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "No: el neumotórax a tensión se considera, pero los ruidos son simétricos y los signos apuntan a pérdida de sangre.",
-        "No: las dosis adicionales de adrenalina son cada 3 a 5 minutos.",
-        "Correcta: hay antecedente y signos de hipovolemia y sigue con menos de 60 lpm pese a ventilación, compresiones y adrenalina.",
-        "No: en las compresiones del recién nacido se usa la relación 3 a 1."
+        "Correcta: adrenalina cada 3-5 minutos por CVU o IO; si persiste <60/min, descartar hipovolemia y neumotórax.",
+        "No: la adrenalina se repite cada 3-5 minutos, no 1-2, y el bicarbonato no forma parte de este paso.",
+        "No: nunca se suspenden las compresiones ni se retrasa la adrenalina para esperar imágenes.",
+        "No: la atropina no está indicada en la bradicardia neonatal hipóxico-isquémica y la relación sigue siendo 3:1."
       ]
     },
     {
       "id": "ped-c98",
       "tipo": "datos",
-      "topic": "Neonatología · Reanimación neonatal: oxígeno según la saturación objetivo",
+      "topic": "Neonatología · Tabla de objetivo de SpO2 en la reanimación (AHA 2025)",
       "difficulty": "residencia",
-      "src": "aha_nrp25",
-      "vignette": "Niño de 36 semanas, nacido por cesárea, que no inició la respiración y recibe ventilación con mascarilla facial con FiO2 de 21 % desde los 50 segundos de vida. El tórax se expande con cada insuflación. A los 3 minutos la frecuencia cardíaca es de 138 lpm y el pulsioxímetro en la mano derecha marca 72 %. ¿Qué FiO2 corresponde en este momento?",
+      "src": "aha_rcp",
+      "vignette": "Recién nacido con pulsioxímetro colocado tras pinzamiento diferido del cordón de 60 segundos. El interno pregunta cuál es la <span class='hy'>meta de saturación al minuto 1</span> y cómo progresa la tabla AHA 2025. ¿Qué responde?",
       "options": [
-        "21 %",
-        "30 %",
-        "60 %",
-        "100 %"
+        "La tabla inicia al minuto 1 con una meta de 60%-65% y sube 5 puntos porcentuales cada minuto hasta llegar a 95% en el minuto 10",
+        "En 2025 la tabla comienza a los 2 minutos (65%-70%) por el pinzamiento ≥60 s, sigue 3 min 70-75%, 4 min 75-80%, 5 min 80-85% y 10 min 85-95%",
+        "En 2025 la tabla comienza a los 2 minutos con una meta de 75%-80% y exige alcanzar al menos 95% antes de cumplirse el minuto 5",
+        "La tabla inicia a los 3 minutos con 70%-75% porque el pulsioxímetro no logra una lectura fiable antes de ese momento"
       ],
-      "correct": 0,
-      "whyCorrect": "La meta de saturación preductal sube en los primeros minutos y a los 3 minutos es de 70 % a 75 %. El oxígeno se titula para alcanzarla y 72 % ya la cumple; en el recién nacido de 35 semanas o más se comienza con 21 %.",
-      "pearl": "Metas preductales: 2 min 65-70 %, 3 min 70-75 %, 4 min 75-80 %, 5 min 80-85 % y 10 min 85-95 %.",
-      "trap": "Juzgar 72 % con la meta de los 10 minutos y subir el oxígeno.",
+      "correct": 1,
+      "whyCorrect": "AHA 2025 modificó la tabla para que inicie a los 2 minutos (65%-70%), porque el pinzamiento diferido ≥60 s hace que no se obtenga lectura rutinaria al minuto 1.",
+      "pearl": "La tabla neonatal ya no empieza al minuto 1; ahora arranca a los 2 minutos por el pinzamiento diferido del cordón.",
+      "trap": "Usar la tabla antigua (minuto 1: 60-65%) o inventar metas de saturación más altas y más tempranas.",
       "cita": [
         {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, Figura 2, tabla de saturación objetivo",
-          "texto": "Target Oxygen Saturation Table 2 min 65%-70% 3 min 70%-75% 4min 75%-80% 5 min 80%-85% 10 min 85%-95%"
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, oxígeno: recomendación 1",
-          "texto": "Oxygen supplementation should be titrated to target oxygen saturation goals in newborn infants receiving respiratory support."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, oxígeno: recomendación 3",
-          "texto": "In term and late preterm newborn infants born at 35 weeks’ or more gestational age receiving respiratory support at birth, it may be reasonable to begin with 21% oxygen."
-        },
-        {
-          "donde": "Guía AHA/AAP 2025 de reanimación neonatal, oxígeno: sinopsis",
-          "texto": "Appropriate sensor placement is preductal, on the infant’s right hand or wrist"
+          "donde": "Aspectos destacados de las Guías AHA 2025 para RCP y ACE, Figura 4: Tabla de objetivo de saturación de oxígeno",
+          "texto": "Tabla de objetivo de saturación de oxígeno 2 min 65%-70% 3 min 70%-75% 4 min 75%-80% 5 min 80%-85% 10 min 85%-95%"
         }
       ],
-      "verificado": "2027-01-02",
+      "verificado": "2026-12-06",
       "porOpcion": [
-        "Correcta: 72 % está dentro de la meta del minuto 3, de 70 % a 75 %.",
-        "No: el oxígeno se titula a la meta de saturación y 72 % ya la cumple a los 3 minutos.",
-        "No: la saturación está en meta; la cifra parece baja, pero es la esperada a esta edad.",
-        "No: en este grupo se comienza con 21 % y se titula a la meta; a los 3 minutos no hay déficit que corregir."
+        "No: esa era la tabla previa, que incluía el minuto 1 (60%-65%); ya no se usa.",
+        "Correcta: la tabla 2025 inicia a los 2 minutos (65%-70%) y sigue la progresión 3-4-5-10 min descrita.",
+        "No: esos umbrales son erróneos y provocarían hiperoxia innecesaria en los primeros minutos.",
+        "No: el pulsioxímetro sí puede leer antes, pero la tabla oficial 2025 inicia exactamente a los 2 minutos (65%-70%)."
       ]
     },
     {
