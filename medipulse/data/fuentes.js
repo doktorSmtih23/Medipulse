@@ -430,6 +430,7 @@ const SOURCES = [
   {id:"eu_hna",   t:"Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERA-EDTA)", r:"European Journal of Endocrinology, 2014", y:2014, k:"guideline", v:"Antigua, pero sigue siendo la guía europea de referencia"},
   {id:"aha_hta25", t:"2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults (Jones DW et al.)", r:"Circulation, 2025;152:e114–e218", y:2025, k:"guideline"},
   {id:"aha_rcp",  t:"2025 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care", r:"Circulation, 2025", y:2025, k:"guideline"},
+  {id:"aha_nrp25", t:"Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care", r:"Circulation, 2025;152(suppl 2):S385–S423 (Lee HC y cols.)", y:2025, k:"guideline", u:"https://doi.org/10.1161/CIR.0000000000001367"},
   {id:"nejm_gca26", t:"Giant-Cell Arteritis (Review Article)", r:"N Engl J Med 2026;395:2133– (Buttgereit F, Ponte C)", y:2026, k:"article"},
   {id:"nrdp_pie26", t:"Diabetic foot disease (Primer)", r:"Nature Reviews Disease Primers 2026;12:80 (Armstrong DG y cols.)", y:2026, k:"article"},
   {id:"acc_lip26", t:"Lipid-Lowering Strategies in the Era of Early Atherosclerosis Detection: 2026 ACC Scientific Statement", r:"J Am Coll Cardiol, 2026 (Greenland P y cols.)", y:2026, k:"guideline"},
