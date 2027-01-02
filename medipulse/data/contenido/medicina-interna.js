@@ -58330,6 +58330,214 @@ MP_CONTENIDO.agregar({
   "No: en los 360 grados y con los otros hallazgos es un signo de ruptura."
  ],
  "estado": "pendiente"
+},
+{
+ "id": "mi-c1680",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Geriatría · Sarcopenia con deprivación androgénica: intervención que la mejora",
+ "difficulty": "residencia",
+ "src": "udea_mi26",
+ "vignette": "Hombre de 76 años con cáncer de próstata, en terapia de deprivación androgénica desde hace 10 meses, consulta porque le cuesta levantarse de la silla y subir escaleras. Su peso está estable y come igual que antes. Toma losartán 50 mg al día. No tiene dolor óseo, déficit neurológico focal ni disnea. El tamizaje con SARC-F es positivo, la fuerza de prensión está disminuida y la velocidad de la marcha es lenta. La creatinina y la TSH son normales. Además de optimizar sus comorbilidades, ¿cuál intervención ha mostrado mejorar masa, fuerza y calidad de vida?",
+ "options": [
+  "Suplemento nutricional oral diario",
+  "Programa de caminata aeróbica diaria",
+  "Acetato de megestrol diario",
+  "Entrenamiento progresivo de resistencia"
+ ],
+ "correct": 3,
+ "whyCorrect": "Con tamizaje positivo, baja fuerza de prensión y marcha lenta hay sarcopenia en un hombre con deprivación androgénica. El ejercicio con énfasis en resistencia mejora masa, fuerza y calidad de vida, y puede revertirla en este contexto.",
+ "pearl": "Sarcopenia con deprivación androgénica: el eje es el ejercicio de resistencia, acompañado de soporte nutricional.",
+ "trap": "Formular un suplemento o un fármaco y dejar por fuera el ejercicio de fuerza.",
+ "cita": [
+  {
+   "donde": "Curso de Medicina Interna, sarcopenia: intervenciones",
+   "texto": "Las intervenciones con mayor sustento incluyen ejercicio con énfasis en resistencia (mejora masa, fuerza y calidad de vida; puede revertir sarcopenia en contextos de quimioterapia o deprivación androgénica) y soporte nutricional (beneficio en algunos ensayos)"
+  },
+  {
+   "donde": "Curso de Medicina Interna, fármacos",
+   "texto": "los agentes farmacológicos continúan en investigación sin aprobación vigente"
+  },
+  {
+   "donde": "Curso de Medicina Interna, abordaje multimodal",
+   "texto": "Un abordaje multimodal y temprano (ejercicio + nutrición + optimización de comorbilidades)"
+  },
+  {
+   "donde": "Curso de Medicina Interna, tamizaje",
+   "texto": "se recomienda tamizar (p. ej., SARC‑F) y clasificar la severidad mediante desempeño físico (SPPB, velocidad de marcha, TUG) y fuerza de prensión"
+  },
+  {
+   "donde": "Curso de Medicina Interna, suplementación",
+   "texto": "suplementación oral cuando la ingesta es insuficiente"
+  }
+ ],
+ "porOpcion": [
+  "No: el suplemento se usa cuando la ingesta es insuficiente, y come igual que antes.",
+  "No: el beneficio descrito es del ejercicio con énfasis en resistencia.",
+  "No: ningún fármaco tiene aprobación vigente para esto.",
+  "Correcta: ejercicio con énfasis en resistencia."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "mi-c1681",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Endocrinología · Hiperglucemia hospitalaria por glucocorticoides: ajuste de insulina",
+ "difficulty": "residencia",
+ "src": "ada_hosp27",
+ "vignette": "Mujer de 67 años con diabetes tipo 2 tratada con metformina, hospitalizada hace tres días por exacerbación de EPOC. Recibe prednisona 40 mg cada mañana y come toda la dieta ordenada. Las glucometrías en ayunas están entre 92 y 99 mg/dL, antes del almuerzo cerca de 210, antes de la cena entre 280 y 310 mg/dL y al acostarse cerca de 260. La creatinina es 0,9 mg/dL, no hay cetosis ni infección nueva. Solo ha recibido insulina rápida de corrección según la glucometría. ¿Cuál es el ajuste más adecuado?",
+ "options": [
+  "Agregar insulina NPH en la mañana",
+  "Agregar insulina glargina a la hora de acostarse",
+  "Aumentar las dosis de la escala de corrección",
+  "Agregar dapagliflozina 10 mg cada mañana"
+ ],
+ "correct": 0,
+ "whyCorrect": "La prednisona matutina da ayunas normales o poco elevadas y un ascenso en la tarde y la noche. La NPH aplicada a la hora del esteroide hace coincidir su acción con esa hiperglucemia. Dejar solo insulina de corrección se desaconseja.",
+ "pearl": "Prednisona en la mañana e hiperglucemia vespertina: NPH junto con la dosis del esteroide.",
+ "trap": "Poner basal nocturna con ayunas por debajo de 100, o dejar solo insulina de corrección, que se desaconseja.",
+ "cita": [
+  {
+   "donde": "ADA Standards, hospital: patrón con prednisona",
+   "texto": "The typical glycemic pattern for individuals treated with daily prednisone or prednisolone administered in the morning is characterized by normal or mild fasting hyperglycemia, with trends of increasing hyperglycemia during the afternoon and peaking in the evening."
+  },
+  {
+   "donde": "ADA Standards, hospital: NPH con el esteroide",
+   "texto": "for individuals treated with once- or twice-daily intermediate-acting glucocorticoids, administering NPH insulin at the time of steroid dosing is a frequently used approach aimed at matching the NPH insulin action"
+  },
+  {
+   "donde": "ADA Standards, hospital: recomendación 16.10",
+   "texto": "For most individuals, sole use of correction or supplemental insulin without basal insulin (formerly referred to as a sliding scale) in the inpatient setting is discouraged."
+  },
+  {
+   "donde": "ADA Standards, hospital: ayunas y riesgo de hipoglucemia",
+   "texto": "Fasting glucose levels <100 mg/dL (<5.6 mmol/L) are predictors of hypoglycemia within the next 24 h"
+  },
+  {
+   "donde": "ADA Standards, hospital: iSGLT2",
+   "texto": "Although sodium–glucose cotransporter 2 (SGLT2) inhibitors are not recommended for glycemic management in the hospital setting"
+  }
+ ],
+ "porOpcion": [
+  "Correcta: la acción de la NPH coincide con el pico por prednisona.",
+  "No: las ayunas ya están por debajo de 100, que predice hipoglucemia.",
+  "No: la insulina de corrección sola se desaconseja.",
+  "No: los iSGLT2 no se recomiendan para controlar la glucemia en el hospital."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "mi-c1682",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Cardiología · IAM con elevación del ST: analgesia en el paciente hipotenso",
+ "difficulty": "residencia",
+ "src": "acc_acs",
+ "vignette": "Hombre de 62 años, hipertenso, con dolor torácico opresivo de 90 minutos. El electrocardiograma muestra elevación del ST en DII, DIII y aVF. Presión arterial 86/52 mmHg, frecuencia cardíaca 58 por minuto, saturación 95 % al aire ambiente, ingurgitación yugular y pulmones limpios. No ha tomado inhibidores de la fosfodiesterasa. Ya recibió los antiagregantes y la anticoagulación, y se activó hemodinamia. El dolor persiste en 8 de 10. ¿Cuál es la medida más adecuada para aliviarlo?",
+ "options": [
+  "Nitroglicerina sublingual 0,4 mg cada 5 minutos",
+  "Ketorolaco intravenoso, 30 mg",
+  "Fentanilo intravenoso, 25 a 50 µg",
+  "Oxígeno por cánula nasal a 4 litros por minuto"
+ ],
+ "correct": 2,
+ "whyCorrect": "La presión sistólica menor de 90 mmHg, con ingurgitación yugular y pulmones limpios en un infarto inferior, hace evitar los nitratos. El fentanilo está indicado para el dolor que no cede con otros antiisquémicos tolerados. La saturación de 95 % no pide oxígeno.",
+ "pearl": "Infarto inferior hipotenso con yugular ingurgitada: sin nitratos; el dolor se trata con opioide titulado.",
+ "trap": "Dar nitroglicerina por reflejo ante el dolor torácico sin mirar la presión.",
+ "cita": [
+  {
+   "donde": "ACC/AHA, nitroglicerina sublingual",
+   "texto": "Use in hemodynamically stable patients with SBP ≥90 mm Hg."
+  },
+  {
+   "donde": "ACC/AHA, tabla 6, nitroglicerina intravenosa",
+   "texto": "Avoid use in suspected RV infarction, SBP <90 mm Hg or a change in SBP >30 mm Hg below baseline."
+  },
+  {
+   "donde": "ACC/AHA, sección 4.2, antiinflamatorios no esteroideos",
+   "texto": "Use of nonaspirin nonsteroidal anti-inflammatory drugs should be avoided for management of suspected or known ischemia pain whenever possible."
+  },
+  {
+   "donde": "ACC/AHA, fentanilo",
+   "texto": "Use for relief of pain that is resistant to other maximally tolerated anti-ischemic medications."
+  },
+  {
+   "donde": "ACC/AHA, dosis de fentanilo",
+   "texto": "25-50 μg; may repeat if needed."
+  },
+  {
+   "donde": "ACC/AHA, oxígeno",
+   "texto": "In patients with ACS and oxygen saturations ≥90%, routine administration of supplemental oxygen is not recommended"
+  }
+ ],
+ "porOpcion": [
+  "No: exige presión sistólica de 90 mmHg o más.",
+  "No: los antiinflamatorios distintos de la aspirina deben evitarse para el dolor isquémico.",
+  "Correcta: opioide titulado para el dolor sin nitratos posibles.",
+  "No: con saturación de 95 % no se recomienda de rutina."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "mi-c1683",
+ "tipo": "diagnostico",
+ "lote": "2027-01-02",
+ "topic": "Cardiología · Falla cardíaca aguda: forma de presentación",
+ "difficulty": "residencia",
+ "src": "esc_ic26",
+ "vignette": "Hombre de 70 años con falla cardíaca y fracción de eyección del 25 %, consulta por tres días de astenia intensa y somnolencia. Presión arterial 104/78 mmHg, frecuencia cardíaca 112 por minuto, frecuencia respiratoria 22, saturación 93 % al aire ambiente y temperatura normal. Está confuso, con extremidades frías, llenado capilar de 5 segundos y diuresis de 15 mL por hora. Tiene crépitos basales e ingurgitación yugular. Lactato 4,1 mmol/L y creatinina 2,1 mg/dL (basal 1,1). No hay foco infeccioso ni sangrado. ¿Cuál es la presentación de su falla cardíaca?",
+ "options": [
+  "Descompensación de predominio izquierdo",
+  "Choque cardiogénico",
+  "Edema agudo de pulmón",
+  "Descompensación de predominio derecho"
+ ],
+ "correct": 1,
+ "whyCorrect": "Hay hipoperfusión de órganos con evidencia clínica y de laboratorio (confusión, frialdad, oliguria, lactato y creatinina altos) por disfunción cardíaca: es choque cardiogénico, aunque la presión se mantenga cerca de lo normal.",
+ "pearl": "Choque cardiogénico se define por hipoperfusión; puede presentarse con presión normal.",
+ "trap": "Descartarlo porque la presión arterial se mantiene cerca de lo normal.",
+ "cita": [
+  {
+   "donde": "ESC, definición de choque cardiogénico",
+   "texto": "Cardiogenic shock is defined as a state of critical end-organ hypoperfusion caused by primary cardiac dysfunction."
+  },
+  {
+   "donde": "ESC, presión normal",
+   "texto": "CS may also present as hypoperfusion with normotension"
+  },
+  {
+   "donde": "ESC, sin punto de corte de presión",
+   "texto": "no specific blood pressure cut-off is defined"
+  },
+  {
+   "donde": "ESC, lactato como medida de hipoperfusión",
+   "texto": "Biochemical manifestation of inadequate tissue perfusion is best measured by arterial lactate"
+  },
+  {
+   "donde": "ESC, tabla 12, columna «Hypoperfusion»",
+   "texto": "Cold, sweaty extremities Pale skin Dizziness Mental confusion Oliguria Narrow pulse pressure Elevated serum lactate Elevated serum creatinine"
+  },
+  {
+   "donde": "ESC, descompensación izquierda",
+   "texto": "is characterized by a gradual onset of signs and symptoms with accumulating congestion as the primary pathophysiological process."
+  },
+  {
+   "donde": "ESC, edema agudo de pulmón",
+   "texto": "Clinical criteria for the diagnosis of APO include signs and symptoms of respiratory distress"
+  },
+  {
+   "donde": "ESC, descompensación derecha aislada",
+   "texto": "Decompensated isolated right-sided HF is characterized by elevated RV and right atrial pressures, leading to systemic congestion"
+  }
+ ],
+ "porOpcion": [
+  "No: ahí domina la congestión; aquí manda la hipoperfusión de órganos.",
+  "Correcta: hipoperfusión sostenida de origen cardíaco, aun sin hipotensión.",
+  "No: se define por dificultad respiratoria marcada; aquí respira 22 veces por minuto y satura 93 %.",
+  "No: tiene crépitos y disfunción del ventrículo izquierdo."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [

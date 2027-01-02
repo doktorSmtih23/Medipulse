@@ -1760,6 +1760,46 @@ MP_CONTENIDO.agregar({
   "No: con puntaje de alto riesgo corresponde explorar, no observar con tratamiento médico."
  ],
  "estado": "pendiente"
+},
+{
+ "id": "uro-c54",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Urología · Escroto agudo: apéndice testicular torcido en la exploración",
+ "difficulty": "residencia",
+ "src": "burst_tor22",
+ "vignette": "Niño de 10 años con dolor escrotal derecho de inicio brusco desde hace 6 horas, con náuseas. No tiene fiebre ni síntomas urinarios. Por sospecha de torsión testicular se lleva a exploración quirúrgica. El cordón espermático está sin rotación y el testículo tiene color normal. Se encuentra un apéndice testicular torcido y necrótico, que se reseca. El epidídimo es normal y no hay deformidad en badajo de campana. ¿Cuál es la conducta con respecto a la fijación testicular?",
+ "options": [
+  "Fijar el testículo del lado derecho",
+  "No fijar ninguno de los dos testículos",
+  "Fijar ambos testículos en el mismo tiempo",
+  "Fijar el testículo del lado izquierdo"
+ ],
+ "correct": 1,
+ "whyCorrect": "Sin torsión del cordón y con otra causa que explica el cuadro, como un apéndice torcido, el testículo no se fija de rutina. La fijación y la exploración del otro lado dependen de que haya deformidad en badajo de campana, que aquí no existe.",
+ "pearl": "Apéndice torcido sin badajo de campana: se reseca y no se fija el testículo.",
+ "trap": "Fijar los dos testículos como si se hubiera encontrado una torsión del cordón.",
+ "cita": [
+  {
+   "donde": "BURST/BAUS, otra causa hallada",
+   "texto": "Where no torsion is found intra‐operatively but other pathology is evident, such as epididymo‐orchitis or a torted testicular appendage, the testis should not be routinely fixed."
+  },
+  {
+   "donde": "BURST/BAUS, badajo de campana",
+   "texto": "If a bell clapper deformity is evident on the symptomatic side, the testis should be fixed in place to prevent future torsion."
+  },
+  {
+   "donde": "BURST/BAUS, lado contralateral",
+   "texto": "In the presence of a bell clapper deformity, if the pathology is anything other than epididymo‐orchitis (to prevent seeding of infection), the contralateral side should then be explored to investigate for a bell clapper on the contralateral side."
+  }
+ ],
+ "porOpcion": [
+  "No: se fijaría ese lado si hubiera badajo de campana.",
+  "Correcta: otra causa evidente y anclaje normal, sin fijación.",
+  "No: no hubo torsión del cordón ni anclaje anormal.",
+  "No: el otro lado se explora cuando hay badajo de campana en el sintomático."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [],

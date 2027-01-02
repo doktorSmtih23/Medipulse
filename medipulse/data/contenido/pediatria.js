@@ -18263,6 +18263,126 @@ MP_CONTENIDO.agregar({
   "No: esperar tanto supera el umbral de alarma."
  ],
  "verificado": "2027-01-02"
+},
+{
+ "id": "ped-c526",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Infectología · Fiebre sin foco: muestra de orina en el lactante febril",
+ "difficulty": "residencia",
+ "src": "aap_ivu26",
+ "vignette": "Niña de 6 semanas, nacida a término y previamente sana, con fiebre de 38,4 °C rectal desde hace 8 horas. Se ve en buen estado, se alimenta bien y no tiene tos, diarrea ni lesiones en la piel; el examen físico no muestra el foco. La orina recogida con bolsa perineal tiene esterasa leucocitaria positiva y 20 leucocitos por campo. No ha recibido antibióticos. Con respecto al estudio de la orina, ¿cuál es el paso a seguir?",
+ "options": [
+  "Sembrar para urocultivo la misma muestra de bolsa",
+  "Cultivar orina tomada por sonda o punción suprapúbica",
+  "Iniciar antibiótico oral con este resultado",
+  "Solicitar ecografía renal y de vías urinarias"
+ ],
+ "correct": 1,
+ "whyCorrect": "En el lactante pequeño febril, una muestra de bolsa sirve para el uroanálisis; si sale positivo, el urocultivo se toma por cateterismo o punción suprapúbica.",
+ "pearl": "Bolsa para tamizar; sonda o punción para cultivar.",
+ "trap": "Sembrar la orina de la bolsa porque ya está recogida.",
+ "cita": [
+  {
+   "donde": "AAP, guía de IVU: muestra en el lactante febril pequeño",
+   "texto": "should obtain urine specimen by bag, spontaneous void, or stimulated void for urinalysis and, if urinalysis is positive, obtain a catheterization or SPA specimen for culture"
+  },
+  {
+   "donde": "AAP, guía de IVU: cuándo va la ecografía",
+   "texto": "in whom a first febrile UTI is diagnosed, the AAP Guideline Panel recommends performing renal and bladder ultrasonography (RBUS)"
+  },
+  {
+   "donde": "AAP, guía de IVU: confirmación",
+   "texto": "Urine culture remains the reference for confirming UTI."
+  }
+ ],
+ "porOpcion": [
+  "No: la bolsa sirve para el uroanálisis, no para el cultivo.",
+  "Correcta: el cultivo exige muestra por cateterismo o punción.",
+  "No: la infección se confirma con urocultivo, que aún no se ha tomado.",
+  "No: la ecografía se hace cuando ya se diagnosticó la infección."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "ped-c527",
+ "tipo": "diagnostico",
+ "lote": "2027-01-02",
+ "topic": "Neumología · Asma pediátrica: gravedad de la exacerbación en el preescolar",
+ "difficulty": "residencia",
+ "src": "gina26",
+ "vignette": "Niño de 3 años con asma y dos exacerbaciones previas, consulta por un día de tos y dificultad para respirar que empezó con un resfriado. En casa recibió salbutamol inhalado con alivio de menos de una hora. Está alerta y sin cianosis; contesta con palabras sueltas, respira 46 veces por minuto, usa los músculos supraclaviculares y tiene sibilancias en inspiración y espiración. La saturación es de 90 % al aire ambiente. No hay estridor ni antecedente de atragantamiento. ¿Cómo se clasifica esta exacerbación?",
+ "options": [
+  "Exacerbación leve",
+  "Exacerbación moderada",
+  "Exacerbación grave",
+  "Exacerbación con riesgo vital"
+ ],
+ "correct": 2,
+ "whyCorrect": "En el niño de 5 años o menos son criterios de gravedad la saturación menor de 92 %, la frecuencia respiratoria mayor de 40 y hablar en palabras; él tiene los tres. No está somnoliento, confuso ni cianótico, que serían datos de riesgo vital.",
+ "pearl": "Preescolar con saturación menor de 92 % o más de 40 respiraciones por minuto: crisis grave.",
+ "trap": "Llamarla moderada porque sigue alerta.",
+ "cita": [
+  {
+   "donde": "GINA, título del cuadro 12-1",
+   "texto": "Initial assessment of acute asthma exacerbations in children 5 years and younger"
+  },
+  {
+   "donde": "GINA, cuadro 12-1, fila saturación (leve, moderada, grave)",
+   "texto": "Oximetry on room air (SpO2)* ≥94% ≥92% <92%"
+  },
+  {
+   "donde": "GINA, cuadro 12-1, fila habla (leve, moderada, grave)",
+   "texto": "Speech† Sentences Phrases Words"
+  },
+  {
+   "donde": "GINA, traslado inmediato",
+   "texto": "Arrange immediate transfer to hospital if severe or life-threatening features, e.g., drowsy, confused or cyanosed, respiratory rate >40/minute, oxygen saturation <92% on room air"
+  },
+  {
+   "donde": "GINA, rasgos de riesgo vital",
+   "texto": "If the child has any feature of life-threatening asthma (drowsy, confused or cyanosed"
+  }
+ ],
+ "porOpcion": [
+  "No: la saturación y la frecuencia respiratoria ya son de gravedad.",
+  "No: la moderada mantiene saturación de 92 % o más.",
+  "Correcta: tiene criterios de gravedad sin datos de riesgo vital.",
+  "No: está alerta y sin cianosis."
+ ],
+ "verificado": "2027-01-02"
+},
+{
+ "id": "ped-c528",
+ "tipo": "datos",
+ "lote": "2027-01-02",
+ "topic": "Oftalmología · Ambliopía: edad para medir la agudeza visual con optotipos",
+ "difficulty": "residencia",
+ "src": "res3280",
+ "vignette": "Niña de 2 años y 4 meses en consulta de valoración integral de primera infancia. Es sana, nació a término y sus padres no notan desviación de los ojos ni dificultad para ver. El reflejo rojo es simétrico y la alineación ocular es normal. La madre pregunta desde qué edad le medirán la agudeza visual con optotipos. Según la norma colombiana, ¿cuál es esa edad?",
+ "options": [
+  "3 años",
+  "4 años",
+  "5 años",
+  "6 años"
+ ],
+ "correct": 0,
+ "whyCorrect": "La norma indica valorar la agudeza visual con optotipos a partir de los 3 años.",
+ "pearl": "Agudeza visual con optotipos: desde los 3 años.",
+ "trap": "Esperar a la edad escolar para medirla por primera vez.",
+ "cita": [
+  {
+   "donde": "Resolución 3280, agudeza visual",
+   "texto": "Se debe valorar la agudeza visual a partir de los tres (3) años de edad usando optotipos morfoscópicos o angulares"
+  }
+ ],
+ "porOpcion": [
+  "Correcta: la norma la fija a partir de los tres años.",
+  "No: la medición empieza un año antes.",
+  "No: esperar a los cinco años retrasa el tamizaje dos años.",
+  "No: la edad escolar es tarde para la primera medición."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [
