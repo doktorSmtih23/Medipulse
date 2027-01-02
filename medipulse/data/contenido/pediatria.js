@@ -18324,6 +18324,10 @@ MP_CONTENIDO.agregar({
  "trap": "Llamarla moderada porque sigue alerta.",
  "cita": [
   {
+   "donde": "GINA, título del cuadro 12-1",
+   "texto": "Initial assessment of acute asthma exacerbations in children 5 years and younger"
+  },
+  {
    "donde": "GINA, cuadro 12-1, fila saturación (leve, moderada, grave)",
    "texto": "Oximetry on room air (SpO2)* ≥94% ≥92% <92%"
   },

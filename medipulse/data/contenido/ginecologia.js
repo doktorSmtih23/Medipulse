@@ -14817,7 +14817,6 @@ MP_CONTENIDO.agregar({
 {
  "id": "gin-c398",
  "tipo": "conducta",
- "lote": "2027-01-02",
  "topic": "Obstetricia · Sífilis gestacional: prueba rápida positiva en el control prenatal",
  "difficulty": "residencia",
  "src": "res3280",
@@ -14847,6 +14846,60 @@ MP_CONTENIDO.agregar({
   "No: la norma indica no hacer prueba de alergia.",
   "Correcta: se aplica al conocer la prueba rápida positiva.",
   "No: la dosis que fija la norma es de 2.400.000 UI."
+ ],
+ "verificado": "2027-01-02",
+ "estado": "pendiente"
+},
+{
+ "id": "gin-c399",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Obstetricia · Trastornos hipertensivos: hipertensión crónica en la gestante con diabetes",
+ "difficulty": "residencia",
+ "src": "ada_preg27",
+ "vignette": "Mujer de 34 años con diabetes tipo 2 e hipertensión crónica, cursa 14 semanas de embarazo. Suspendió el losartán antes de concebir y hoy recibe insulina. En el control la presión arterial es de 152/100 mmHg, cifra similar a la de las tomas en casa durante la última semana. No tiene cefalea, alteraciones visuales ni dolor abdominal. La proteinuria es negativa y la creatinina, 0,6 mg/dL. La ecografía es acorde con la edad gestacional. Con respecto a la presión arterial, ¿cuál es la conducta más adecuada?",
+ "options": [
+  "Vigilar y tratar desde 160/110 mmHg",
+  "Reiniciar el losartán",
+  "Iniciar nifedipino oral",
+  "Iniciar atenolol oral"
+ ],
+ "correct": 2,
+ "whyCorrect": "En la gestante con diabetes e hipertensión crónica el tratamiento se inicia y se ajusta desde 140/90 mmHg. El nifedipino está entre los antihipertensivos eficaces y seguros en el embarazo. El losartán está contraindicado a estas semanas y el atenolol no se recomienda.",
+ "pearl": "Gestante con diabetes e hipertensión crónica: tratar desde 140/90 mmHg.",
+ "trap": "Esperar cifras de 160/110 mmHg, que era el umbral anterior, o volver al antagonista de angiotensina.",
+ "cita": [
+  {
+   "donde": "ADA 2027, embarazo: recomendación 15.22",
+   "texto": "In pregnant individuals with diabetes and chronic hypertension, a blood pressure threshold of 140/90 mmHg is recommended for initiation and titration of therapy"
+  },
+  {
+   "donde": "ADA, embarazo: umbral anterior",
+   "texto": "ACOG issued a practice advisory recommending a blood pressure of 140/90 mmHg as the threshold for initiation or titration of medical therapy for chronic hypertension in pregnancy (205) rather than its previously recommended threshold of 160/110 mmHg"
+  },
+  {
+   "donde": "ADA, fármacos seguros en el embarazo",
+   "texto": "Antihypertensive drugs known to be effective and safe in pregnancy include nifedipine, labetalol, methyldopa, and clonidine."
+  },
+  {
+   "donde": "ADA, atenolol",
+   "texto": "Atenolol is not recommended"
+  },
+  {
+   "donde": "ADA, IECA y antagonistas de angiotensina",
+   "texto": "During pregnancy, treatment with ACE inhibitors and ARBs is contraindicated in the second and third trimesters"
+  },
+  {
+   "donde": "Resolución 3280, atención preconcepcional: cambio de antihipertensivo",
+   "texto": "Sustituir antihipertensivos inhibidores de la enzima convertidora de Angiotensina II, los antagonistas de los receptores de angiotensina II y diuréticos durante la planificación de un embarazo, modificarlos por medicamentos como alfametildopa o nifedipino, entre otros",
+   "fuente": "res3280"
+  }
+ ],
+ "porOpcion": [
+  "No: 160/110 mmHg era el umbral previo; con diabetes se trata desde 140/90.",
+  "No: los antagonistas de angiotensina están contraindicados en el segundo y tercer trimestre.",
+  "Correcta: antihipertensivo seguro en el embarazo, con la presión ya por encima del umbral.",
+  "No: el atenolol no se recomienda en el embarazo."
  ],
  "verificado": "2027-01-02"
 }

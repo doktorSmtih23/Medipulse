@@ -58496,7 +58496,7 @@ MP_CONTENIDO.agregar({
  "correct": 1,
  "whyCorrect": "Hay hipoperfusión de órganos con evidencia clínica y de laboratorio (confusión, frialdad, oliguria, lactato y creatinina altos) por disfunción cardíaca: es choque cardiogénico, aunque la presión se mantenga cerca de lo normal.",
  "pearl": "Choque cardiogénico se define por hipoperfusión; puede presentarse con presión normal.",
- "trap": "Descartarlo porque la presión sistólica está por encima de 90 mmHg.",
+ "trap": "Descartarlo porque la presión arterial se mantiene cerca de lo normal.",
  "cita": [
   {
    "donde": "ESC, definición de choque cardiogénico",
