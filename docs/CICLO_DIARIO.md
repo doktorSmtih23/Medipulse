@@ -8,7 +8,10 @@ Antes de empezar se leen [AGENTS.md](../AGENTS.md), [AUDITORIA_CASOS.md](AUDITOR
 
 1. **Rama al día.** Partir de `origin/main` en la rama de trabajo; si el lote anterior quedó sin publicar, decirlo.
 2. **Elegir 10 temas** con `node tools/temas-prioritarios.js 60`: **solo temas que no hayan salido en un lote**
-   (columna «en lotes» en 0), mientras queden (regla del autor). Primero los que no tienen nada escrito y luego
+   (columna «en lotes» en 0), mientras queden (regla del autor).
+   Cuando ya hayan salido todos se repiten temas, **cada vuelta con un enfoque distinto** al de las anteriores
+   (ejemplo del autor: primero diagnóstico, luego conducta y, más cerca del examen, datos duros); la mezcla de
+   abajo se ajusta a eso. La meta es repasar el temario varias veces antes del examen. Primero los que no tienen nada escrito y luego
    los de menos casos, repartidos entre áreas (unos 4 de Medicina Interna y el resto entre Cirugía, Pediatría,
    Ginecología y las demás). Mezcla: 7 de conducta, 2 de diagnóstico, 1 de datos. Sin dos casos del mismo tema en
    un lote. Antes de escribir se leen los casos que ya hay del tema, con
