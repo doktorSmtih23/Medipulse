@@ -4202,12 +4202,12 @@ MP_CONTENIDO.agregar({
       "src": "aha_nrp25",
       "vignette": "Recién nacido de 39 semanas, extraído por cesárea de urgencia por prolapso de cordón, que necesitó ventilación y compresiones torácicas. Los gases de arteria umbilical mostraron un pH de 6,95. A los 90 minutos de vida está estable y el examen neurológico revela una encefalopatía hipóxico-isquémica moderada. La institución cuenta con unidad neonatal y equipo de enfriamiento. ¿Cuál es el esquema de manejo térmico que corresponde?",
       "options": [
-        "33,5-34,5 °C, iniciando antes de 6 horas, por 72 horas",
-        "33,5-34,5 °C, iniciando antes de 12 horas, por 48 horas",
         "30-32 °C, iniciando antes de 6 horas, por 48 horas",
-        "30-32 °C, iniciando antes de 12 horas, por 72 horas"
+        "30-32 °C, iniciando antes de 12 horas, por 72 horas",
+        "33,5-34,5 °C, iniciando antes de 12 horas, por 48 horas",
+        "33,5-34,5 °C, iniciando antes de 6 horas, por 72 horas"
       ],
-      "correct": 0,
+      "correct": 3,
       "whyCorrect": "Nació con 36 semanas o más, recibió reanimación avanzada y tiene encefalopatía hipóxico-isquémica moderada: se le debe ofrecer hipotermia terapéutica con un protocolo definido. La temperatura central se lleva a 33,5-34,5 °C dentro de las primeras 6 horas y se mantiene durante 72 horas.",
       "pearl": "Desde las 36 semanas, con encefalopatía moderada o grave: 33,5-34,5 °C antes de las 6 horas y durante 72 horas.",
       "trap": "Esperar la evolución y dejar pasar la ventana de las 6 horas.",
@@ -4227,10 +4227,10 @@ MP_CONTENIDO.agregar({
       ],
       "verificado": "2027-01-02",
       "porOpcion": [
-        "Correcta: nació con 36 semanas o más y tiene encefalopatía moderada.",
-        "No: el enfriamiento se logra dentro de las 6 horas y dura 72 horas.",
         "No: la temperatura objetivo es de 33,5 a 34,5 °C y la duración de 72 horas.",
-        "No: la temperatura objetivo es de 33,5 a 34,5 °C y se logra dentro de las 6 horas."
+        "No: la temperatura objetivo es de 33,5 a 34,5 °C y se logra dentro de las 6 horas.",
+        "No: el enfriamiento se logra dentro de las 6 horas y dura 72 horas.",
+        "Correcta: nació con 36 semanas o más y tiene encefalopatía moderada."
       ]
     },
     {
