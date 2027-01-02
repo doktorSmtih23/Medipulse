@@ -128,8 +128,8 @@ fuente antes de aplicarlo. Después el revisor vuelve a mirar solo los casos que
 
 - Subir la versión de `CACHE` en `sw.js` y la fecha `actualizado`.
 - Informar cuántos quedaron aprobados, corregidos y pendientes (y por qué), qué se leyó de cada fuente y los DOI.
-- Capturas a 390 px antes de cualquier PR; no se publica sin el visto bueno del autor.
-- La revisión por un médico que exige AGENTS.md no la puede hacer un agente: se declara como pendiente.
+- Capturas a 390 px antes de cualquier PR; no se publica sin el visto bueno del autor (salvo el lote diario aprobado por el auditor: [CICLO_DIARIO.md](CICLO_DIARIO.md)).
+- No habrá revisión médica (decisión del autor): no se lista como pendiente. Lo que la reemplaza es el cumplimiento estricto de AGENTS.md y de este método; lo que no se pueda sustentar no se publica.
 
 ## Cada error nuevo se vuelve regla
 

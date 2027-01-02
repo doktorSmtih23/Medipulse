@@ -5,7 +5,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Urología",
   "prefijo": "uro",
   "paquete": "urologia",
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-02",
   "casos": [
     {
       "id": "uro-c01",
@@ -1711,6 +1711,55 @@ MP_CONTENIDO.agregar({
   "No: se usa cuando la causa es obstructiva.",
   "No: la biopsia previa puede comprometer la recuperación."
  ]
+},
+{
+ "calculo": "TWIST: tumefacción 2 + testículo duro 2 + reflejo cremastérico ausente 1 + testículo elevado 1 + náuseas o vómito 1 = 7 puntos (alto riesgo: 6 a 7).",
+ "id": "uro-c53",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Urología · Escroto agudo: sospecha de torsión testicular",
+ "difficulty": "residencia",
+ "src": "siams_tt26",
+ "vignette": "Adolescente de 13 años consulta a un hospital de segundo nivel por 3 horas de dolor intenso en el testículo izquierdo, de inicio súbito mientras dormía, con náuseas y dos vómitos. No ha tenido trauma, fiebre ni disuria. El hemiescroto izquierdo está aumentado de volumen, con el testículo duro y más alto que el derecho; no se obtiene reflejo cremastérico en ese lado. Hay cirujano y quirófano disponibles; la ecografía Doppler podría hacerse en dos horas. ¿Cuál es la conducta más adecuada?",
+ "options": [
+  "Pedir ecografía Doppler y decidir según el flujo testicular",
+  "Hacer detorsión manual y observar si cede el dolor",
+  "Llevar a exploración quirúrgica del escroto",
+  "Iniciar antibiótico y analgésico y reevaluar en seis horas"
+ ],
+ "correct": 2,
+ "whyCorrect": "La escala TWIST suma 7 puntos: riesgo alto de torsión. Se lleva directamente a exploración quirúrgica. El Doppler queda para el riesgo intermedio o bajo y la detorsión manual no reemplaza la cirugía.",
+ "pearl": "Dolor escrotal agudo con TWIST de riesgo alto: exploración quirúrgica sin pasar por imágenes.",
+ "trap": "Retrasar la cirugía esperando la ecografía cuando la clínica ya es de alto riesgo.",
+ "cita": [
+  {
+   "donde": "SIAMS-SIEDP, recomendación 7.2",
+   "texto": "We recommend direct surgical exploration for all cases of acute-onset scrotal pain without trauma and a high-risk TWIST score"
+  },
+  {
+   "donde": "SIAMS-SIEDP, escala TWIST",
+   "texto": "Presence of testicular swelling 2 points Presence of hard testicle 2 points Absence of cremasteric reflex 1 point Presence of high-riding testicle 1 point Presence of nausea/vomiting 1 point"
+  },
+  {
+   "donde": "SIAMS-SIEDP, grados de riesgo",
+   "texto": "6–7 points High risk"
+  },
+  {
+   "donde": "SIAMS-SIEDP, recomendación 7.3",
+   "texto": "in cases of acute-onset scrotal pain without trauma and an intermediate or low-risk TWIST score"
+  },
+  {
+   "donde": "SIAMS-SIEDP, recomendación 7.7",
+   "texto": "We recommend against manual detorsion as a substitute for surgical exploration"
+  }
+ ],
+ "porOpcion": [
+  "No: la ecografía es para el riesgo intermedio o bajo.",
+  "No: la detorsión manual no reemplaza la exploración.",
+  "Correcta: riesgo alto, cirugía directa.",
+  "No: con puntaje de alto riesgo corresponde explorar, no observar con tratamiento médico."
+ ],
+ "estado": "pendiente"
 }
 ],
   "fichas": [],

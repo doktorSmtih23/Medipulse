@@ -191,6 +191,10 @@ test("cada caso está completo: 4 opciones distintas, una respuesta, explicació
   expect(mal).toEqual([]);
 });
 
+test("la fecha de lote de un caso, si la tiene, es AAAA-MM-DD", () => {
+  expect(todos("casos").filter(q => q.lote !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(q.lote)).map(donde)).toEqual([]);
+});
+
 test("el enunciado de un caso solo usa el resaltado permitido (<span class='hy'>)", () => {
   // El enunciado se muestra como HTML: cualquier otra etiqueta podría romper la pantalla o ser peligrosa.
   const mal = todos("casos").filter(q => q.vignette.replace(/<span class='hy'>|<\/span>/g, "").match(/[<>]/)).map(donde);

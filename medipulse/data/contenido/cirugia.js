@@ -7,7 +7,7 @@ MP_CONTENIDO.agregar({
   "especialidad": "Cirugía",
   "prefijo": "cir",
   "paquete": "starter",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-02",
   "casos": [
     {
       "id": 6,
@@ -11574,6 +11574,59 @@ MP_CONTENIDO.agregar({
   "No: no puede tragar líquidos.",
   "No: no desimpacta el bolo."
  ]
+},
+{
+ "id": "cir-c351",
+ "tipo": "conducta",
+ "lote": "2027-01-02",
+ "topic": "Trauma · TEC grave: deterioro pupilar antes del traslado",
+ "difficulty": "residencia",
+ "src": "wses_tbi23",
+ "vignette": "Hombre de 27 años, motociclista sin casco, atendido en un hospital sin neurocirugía. Ingresó con Glasgow de 7, fue intubado y la tomografía mostró un hematoma subdural agudo derecho con desviación de la línea media de 8 mm, sin otras lesiones. El centro de referencia ya lo aceptó y la ambulancia llega en 40 minutos. En la espera presenta pupila derecha de 5 mm sin reactividad, antes de 3 mm y reactiva. PA 150/90 mmHg, FC 54 lpm, SpO2 97 %, PaCO2 38 mmHg, glucemia 118 mg/dL y sodio 139 mEq/L. Además de sostener oxigenación y presión, ¿cuál es la conducta más adecuada?",
+ "options": [
+  "Osmoterapia, hiperventilación sostenida y más sedación",
+  "Osmoterapia, hiperventilación breve y suspender sedación",
+  "Osmoterapia, hiperventilación breve y más sedación",
+  "Osmoterapia, hiperventilación sostenida y suspender sedación"
+ ],
+ "correct": 2,
+ "whyCorrect": "Una pupila que se dilata y deja de reaccionar en un trauma grave indica alta probabilidad de hipertensión intracraneal o de herniación mientras espera la neurocirugía. Corresponde osmoterapia, hiperventilación de corta duración y más sedación, manteniendo una presión arterial aceptable. La hiperventilación es solo un puente: la meta habitual de PaCO2 es de 35 a 38 mmHg.",
+ "pearl": "Signos de herniación en espera de neurocirugía: osmoterapia, hiperventilación corta y más sedación.",
+ "trap": "Sostener la hiperventilación como si fuera una meta, o retirar la sedación para volver a examinar.",
+ "cita": [
+  {
+   "donde": "WSES, recomendación 26",
+   "texto": "We recommend osmotherapy as a therapeutic maneuver to be utilized in patients with signs of intracranial hypertension/brain herniation awaiting emergent neurosurgery"
+  },
+  {
+   "donde": "WSES, recomendación 27",
+   "texto": "We recommend short-term hyperventilation as a therapeutic maneuver that should be utilized only in patients with signs of brain herniation awaiting emergent neurosurgery"
+  },
+  {
+   "donde": "WSES, recomendación 28",
+   "texto": "We recommend an increase in sedation, while maintaining an acceptable ABP"
+  },
+  {
+   "donde": "WSES, recomendación 15",
+   "texto": "We recommend against discontinuation of sedation to obtain a reliable neurological evaluation in patients with radiological signs of intracranial hypertension (i.e., midline shift, compression of the basal cisterns, sulcal effacement, etc.)"
+  },
+  {
+   "donde": "WSES, metas ventilatorias",
+   "texto": "maintaining SpO2 > 94% and a PaCO2 of 35–38 mmHg"
+  },
+  {
+   "donde": "Hossain 2023, pupilas",
+   "texto": "Patients presenting with low GCS scores, including extensor posturing and/or dilated pupil(s), have a high likelihood of increased ICP and/or cerebral herniation, requiring temporary ICP-reducing measures.",
+   "fuente": "hossain_tbi23"
+  }
+ ],
+ "porOpcion": [
+  "No: la hiperventilación ante herniación es de corta duración.",
+  "No: con signos radiológicos de hipertensión intracraneal no se suspende la sedación.",
+  "Correcta: son las tres medidas puente ante signos de herniación.",
+  "No: prolonga la hiperventilación y además retira la sedación."
+ ],
+ "verificado": "2027-01-02"
 }
 ],
   "fichas": [

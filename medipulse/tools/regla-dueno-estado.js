@@ -27,6 +27,7 @@ const DUENOS = {
   aiSpend: "ia-costo", aiLevel: "ia-costo", aiProv: "gemini",
   especialidades: "especialidades",
   nucleo: "nucleo",
+  diarias: "diarias",
   recons: "reconstrucciones",
   exam: "estado"
 };

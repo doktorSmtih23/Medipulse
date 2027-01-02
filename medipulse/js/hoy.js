@@ -12,6 +12,7 @@ function renderHoy(){
   $("#hoyFecha").textContent = new Date().toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"}).replace(/^./, c => c.toUpperCase());
   const l = logToday(), st = streak(), due = dueKeys().length;
   renderHoyCard(l, st, due);
+  renderDiarias();
   const weak = weakestSpec();
   // El siguiente paso: un botón grande («Seguir») y debajo por qué se eligió. s = {id, t: lo que hace, sub, por, mas}.
   let s;
